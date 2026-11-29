@@ -213,6 +213,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .regbox summary{font:700 20px "Barlow Condensed",sans-serif}
 .reggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 14px;margin-top:12px}
 .reggrid label{display:flex;flex-direction:column;gap:3px;font-size:14px;font-weight:600}
+.reggrid label small{font-weight:400;font-style:italic;color:var(--mute);font-size:12px;margin-top:-2px}
 .reggrid label span{display:flex;align-items:center;gap:6px;font-weight:400;color:var(--mute)}
 .reggrid input{padding:6px 8px}
 .tpb{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;z-index:1;pointer-events:none}
@@ -357,7 +358,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29o · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29p · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -585,7 +586,16 @@ function computePB(){
   return best;
 }
 let PB={};
-const regLimit=sp=>{const L=regSettings().limits||{};const k=Object.keys(L).find(k=>k.toLowerCase()===(sp||'').trim().toLowerCase());return k?L[k]:null};
+const baseName=n=>(n||'').replace(/\s*\([^)]*\)\s*/g,' ').replace(/\s+/g,' ').trim();
+const latinOf=n=>((n||'').match(/\(([^)]+)\)/)||[])[1]||'';
+const regLimit=sp=>{const L=regSettings().limits||{};const t=baseName(sp).toLowerCase();const k=Object.keys(L).find(k=>baseName(k).toLowerCase()===t);return k?L[k]:null};
+/* Slår ihop gränser sparade som "Abborre (Perca fluviatilis)" med "Abborre"; det latinska namnet sparas separat */
+function mergeRegLimits(st){
+  const L=st.limits||{},lat={...(st.latin||{})},out={};let changed=false;
+  const canon=n=>{const b=baseName(n);const hit=[...SPECIES,...speciesList(),...Object.keys(out)].find(x=>x.toLowerCase()===b.toLowerCase());return hit||b.charAt(0).toUpperCase()+b.slice(1)};
+  for(const [k,v] of Object.entries(L)){const c=canon(k);if(c!==k)changed=true;const la=latinOf(k);if(la&&!lat[c])lat[c]=la;if(out[c]==null||(v!=null&&k.includes('(')))out[c]=v}
+  return {changed,limits:out,latin:lat};
+}
 const isRegga=c=>{if(c.weight==null||c.count>1)return false;const l=regLimit(c.species);return l!=null&&c.weight>=l};
 function pbTags(c){const b=PB[(c.species||'').trim()];let s=isRegga(c)?'<span class="pb reg">Regga</span>':'';if(!b)return s;if(b.w&&b.w.c===c)s+='<span class="pb">PB vikt</span>';if(b.l&&b.l.c===c)s+='<span class="pb">PB längd</span>';return s}
 const catchTxt=c=>[(c.count>1?c.count+' × ':'')+esc(c.species||'Okänd'),c.length!=null?fmt(c.length)+' cm':'',c.weight!=null?fmt(c.weight,2)+' kg':''].filter(Boolean).join(' ');
@@ -795,31 +805,36 @@ function renderWaters(){
   document.querySelectorAll('#waterTable [data-pos]').forEach(b=>b.onclick=()=>openWaterPos(b.dataset.pos));
 }
 function renderRegBox(){
-  const st=regSettings(),L=st.limits||{};
+  const st=regSettings();
+  {const mg=mergeRegLimits(st);if(mg.changed){const rec={id:REG_ID,kind:'settings',limits:mg.limits,latin:mg.latin,updatedAt:new Date().toISOString()};all=all.filter(x=>x.id!==REG_ID).concat(rec);refresh();put('passes',rec).then(()=>autoSync());toast('Reggagränserna slogs ihop med dina arter');setTimeout(render,0);return}}
+  const L=st.limits||{},LAT=st.latin||{};
   const sps=[...new Set([...Object.keys(L),...speciesList(),...SPECIES])].sort((a,b)=>a.localeCompare(b,'sv'));
   $('#regBox').open=$('#regBox').open||!Object.keys(L).length;
   $('#regBody').innerHTML=`<p class="sub" style="margin:8px 0">En fisk räknas som regga när vikten är minst minimivikten för arten i Sportfiskarnas Storfiskregister. Gränserna ändras ibland, så uppdatera dem från <a href="https://www.sportfiskarna.se/fiske/storfiskregistret/regler-och-minimivikter/" target="_blank" rel="noopener">Sportfiskarnas sida</a>. ${st.updatedAt&&Object.keys(L).length?'Senast ändrade '+esc(st.updatedAt.slice(0,10))+'.':'Inga gränser inlagda än.'}</p>
     <label style="display:block;font-size:14px;font-weight:600;margin:10px 0 4px">Klistra in tabellen från Sportfiskarnas sida (valfritt)</label>
     <textarea id="regPaste" rows="3" placeholder="Markera tabellen på sidan, kopiera och klistra in här. Appen fyller i vikterna nedan."></textarea>
     <div class="row" style="margin-top:6px"><button type="button" class="btn small" id="regParse">Läs in från inklistrad text</button><span class="sub" id="regMsg"></span></div>
-    <div class="reggrid">${sps.map(sp=>`<label>${esc(sp)}<span><input data-reg="${esc(sp)}" inputmode="decimal" value="${L[sp]!=null?fmt(L[sp],3):''}" placeholder="–"> kg</span></label>`).join('')}</div>
+    <div class="reggrid">${sps.map(sp=>`<label>${esc(sp)}${LAT[sp]?`<small>${esc(LAT[sp])}</small>`:''}<span><input data-reg="${esc(sp)}" data-latin="${esc(LAT[sp]||'')}" inputmode="decimal" value="${L[sp]!=null?fmt(L[sp],3):''}" placeholder="–"> kg</span></label>`).join('')}</div>
     <div class="row" style="margin-top:10px"><input id="regNew" placeholder="Annan art" style="width:auto;flex:1 1 160px"><button type="button" class="btn small" id="regAdd">Lägg till art</button><button type="button" class="btn small primary" id="regSave">Spara gränser</button></div>`;
-  $('#regAdd').onclick=()=>{const v=$('#regNew').value.trim();if(!v)return;const g=$('#regBody .reggrid');if(g.querySelector(`[data-reg="${CSS.escape(v)}"]`))return;g.insertAdjacentHTML('beforeend',`<label>${esc(v)}<span><input data-reg="${esc(v)}" inputmode="decimal" placeholder="–"> kg</span></label>`);$('#regNew').value=''};
+  $('#regAdd').onclick=()=>{const raw=$('#regNew').value.trim();const v=baseName(raw),la=latinOf(raw);if(!v)return;const g=$('#regBody .reggrid');
+    if([...g.querySelectorAll('[data-reg]')].some(i=>i.dataset.reg.toLowerCase()===v.toLowerCase())){$('#regNew').value='';return}
+    g.insertAdjacentHTML('beforeend',`<label>${esc(v)}${la?`<small>${esc(la)}</small>`:''}<span><input data-reg="${esc(v)}" data-latin="${esc(la)}" inputmode="decimal" placeholder="–"> kg</span></label>`);$('#regNew').value=''};
   $('#regParse').onclick=()=>{
     const txt=$('#regPaste').value;let n=0;const unknown=[];
     for(const line of txt.split(/\n+/)){
       const m=line.match(/^\s*([A-Za-zÅÄÖåäöÉé][A-Za-zÅÄÖåäöÉé .\-()]*?)[\s:\t]+([\d][\d\s.,]*)\s*(kg|g|gram)?\b/i);if(!m)continue;
-      const name=m[1].trim().replace(/\s+/g,' ');let v=parseFloat(m[2].replace(/\s/g,'').replace(',','.'));if(!isFinite(v))continue;
+      const name=baseName(m[1]),la=latinOf(m[1]);if(!name)continue;let v=parseFloat(m[2].replace(/\s/g,'').replace(',','.'));if(!isFinite(v))continue;
       const unit=(m[3]||'').toLowerCase();if(unit==='g'||unit==='gram'||(!unit&&v>=100))v=v/1000;
       let inp=[...document.querySelectorAll('[data-reg]')].find(i=>i.dataset.reg.toLowerCase()===name.toLowerCase());
-      if(!inp){$('#regNew').value=name;$('#regAdd').onclick();inp=[...document.querySelectorAll('[data-reg]')].find(i=>i.dataset.reg===name);unknown.push(name)}
+      if(!inp){$('#regNew').value=la?`${name} (${la})`:name;$('#regAdd').onclick();inp=[...document.querySelectorAll('[data-reg]')].find(i=>i.dataset.reg===name);unknown.push(name)}
+      else if(la&&!inp.dataset.latin)inp.dataset.latin=la;
       if(inp){inp.value=fmt(v,3);n++}
     }
     $('#regMsg').textContent=n?`${n} vikter ifyllda${unknown.length?` (nya arter: ${unknown.join(', ')})`:''}. Kontrollera och tryck Spara gränser.`:'Hittade inga vikter i texten. Fyll i för hand.';
   };
   $('#regSave').onclick=async()=>{
-    const limits={};document.querySelectorAll('[data-reg]').forEach(i=>{const v=num(i.value);if(v!=null&&v>0)limits[i.dataset.reg]=v});
-    const rec={id:REG_ID,kind:'settings',limits,updatedAt:new Date().toISOString()};
+    const limits={},latin={};document.querySelectorAll('[data-reg]').forEach(i=>{const v=num(i.value);if(v!=null&&v>0)limits[i.dataset.reg]=v;if(i.dataset.latin)latin[i.dataset.reg]=i.dataset.latin});
+    const rec={id:REG_ID,kind:'settings',limits,latin,updatedAt:new Date().toISOString()};
     await put('passes',rec);all=all.filter(x=>x.id!==REG_ID).concat(rec);refresh();
     toast(`${Object.keys(limits).length} reggagränser sparade`);render();autoSync();
   };
