@@ -55,6 +55,19 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--lake2);outline-o
 .notice{background:var(--soft);border-radius:8px;padding:10px 14px;margin:14px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
 .list{display:grid;gap:12px;padding-bottom:60px;align-items:start}
 @media(min-width:1280px){.list{grid-template-columns:repeat(auto-fill,minmax(600px,1fr))}.list .card{grid-template-columns:64px minmax(0,1fr) 190px}.list .empty{grid-column:1/-1}}
+.tl{position:fixed;right:max(6px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:84px;z-index:40;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.tl-marks{position:absolute;inset:0}
+.tl-y{position:absolute;right:16px;transform:translateY(-50%);font-size:12px;font-weight:600;color:var(--mute);background:color-mix(in srgb,var(--bg) 80%,transparent);padding:0 4px;border-radius:4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tl-d{position:absolute;right:5px;width:4px;height:4px;border-radius:50%;background:var(--mute);opacity:.55;transform:translateY(-50%)}
+.tl-cur{position:absolute;right:0;left:0;height:0;pointer-events:none}
+.tl-cur::after{content:"";position:absolute;right:0;width:16px;height:2px;background:var(--lake2);transform:translateY(-50%)}
+.tl-cur span{position:absolute;right:20px;transform:translateY(-50%);background:var(--lake2);color:#fff;font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.tl-cur span:empty{display:none}
+.tl-hover{position:absolute;right:20px;transform:translateY(-50%);background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap;pointer-events:none;z-index:2}
+.tl:hover .tl-cur span,.tl.dragging .tl-cur span{opacity:.35}
+body.has-tl #list{padding-right:96px}
+@media(min-width:1660px){body.has-tl #list{padding-right:0}}
+@media(max-width:700px){.tl{width:46px}.tl-y{right:12px;font-size:11px;padding:0 3px}.tl-cur span{right:14px;font-size:12px;padding:2px 7px}.tl-hover{right:14px}body.has-tl #list{padding-right:40px}.tl:not(.dragging) .tl-cur span{display:none}}
 .prose{max-width:75ch;white-space:pre-wrap}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) 220px;gap:16px;align-items:start}
 .card:hover{border-color:var(--lake2)}
@@ -143,6 +156,21 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 @media(max-width:600px){.sscope{grid-template-columns:1fr 1fr}.sscope #speriod{grid-column:1/-1}}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px}
 .kpi{background:var(--soft);border-radius:10px;padding:12px 14px}
+.kbtn{border:1px solid transparent;text-align:left;cursor:pointer;font:inherit;color:inherit;position:relative}
+.kbtn:hover:not(:disabled){border-color:var(--lake2)}
+.kbtn:not(:disabled)::after{content:"›";position:absolute;right:12px;top:10px;font-size:20px;color:var(--mute)}
+.kbtn:disabled{cursor:default}
+.flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:8px}
+.frow2{display:flex;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px;cursor:pointer;font:inherit;color:inherit}
+.frow2:hover{border-color:var(--lake2)}
+.frow2 img,.fnoimg{width:72px;height:72px;border-radius:8px;object-fit:cover;flex:none;background:var(--soft)}
+.ftxt{min-width:0;display:flex;flex-direction:column;gap:2px}
+.ftxt b{font-size:16px}
+.ftitle{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.ftitle .pb{margin:0}
+.hlrow td{background:color-mix(in srgb,var(--fly) 18%,transparent)}
+.hlimg{outline:3px solid var(--fly);outline-offset:2px}
+@media(max-width:600px){.flist{grid-template-columns:1fr}.frow2 img,.fnoimg{width:60px;height:60px}}
 .kpi b{display:block;font:700 30px/1.05 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .kpi span{font-size:13px;color:var(--mute)}
 .cols{display:flex;align-items:flex-end;gap:4px;height:150px;margin-top:12px;border-bottom:1px solid var(--line)}
@@ -389,11 +417,12 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29w · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29y · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
 
+<div id="timeline" class="tl" hidden aria-label="Tidslinje: dra för att hoppa till ett datum"><div class="tl-marks"></div><div class="tl-hover" hidden></div><div class="tl-cur"><span></span></div></div>
 <section class="sheet" id="viewSheet" hidden></section>
 <section class="sheet" id="editSheet" hidden></section>
 
@@ -657,8 +686,55 @@ function render(){
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
   document.querySelectorAll('nav.tabs button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
   ['pass','mask','album','prognos','stats','vatten','rekord','sync'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
+  if(ui.tab!=='pass')buildTimeline();
   ({pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync})[ui.tab]();
   syncUI();
+}
+/* ---------- tidslinje (som i Google Foto) ---------- */
+let TL=null;
+const monLong=d=>{const x=new Date(d+'T12:00:00');return MON[x.getMonth()].charAt(0).toUpperCase()+MON[x.getMonth()].slice(1)+' '+x.getFullYear()};
+function buildTimeline(){
+  const tl=$('#timeline');
+  const cards=ui.tab==='pass'?[...document.querySelectorAll('#list .card')]:[];
+  const on=cards.length>=8&&(ui.sort==='new'||ui.sort==='old');
+  tl.hidden=!on;document.body.classList.toggle('has-tl',on);
+  TL=on?{cards:cards.map(c=>{const p=passes.find(x=>x.id===c.dataset.id);return {el:c,date:p?p.date:''}}),key:''}:null;
+  if(on)layoutTimeline();
+}
+function layoutTimeline(){
+  if(!TL)return;
+  const tl=$('#timeline'),list=$('#list');
+  const hb=document.querySelector('header.top').getBoundingClientRect().bottom,nav=document.querySelector('nav.tabs').getBoundingClientRect().bottom;
+  tl.style.top=Math.max(hb,nav,0)+10+'px';
+  const H=tl.clientHeight,lr=list.getBoundingClientRect(),lt=lr.top+scrollY,lh=Math.max(1,list.scrollHeight);
+  TL.H=H;TL.lt=lt;TL.lh=lh;TL.top=Math.max(nav,0)+10;
+  const key=H+'|'+lh+'|'+TL.cards.length;
+  if(key!==TL.key){
+    TL.key=key;let html='',lastY=-99,lastD=-99,lastYear='',lastMon='';
+    for(const c of TL.cards){
+      c.off=c.el.getBoundingClientRect().top+scrollY-lt;c.y=Math.max(0,Math.min(H,c.off/lh*H));
+      const yr=c.date.slice(0,4),mo=c.date.slice(0,7);
+      if(yr!==lastYear){lastYear=yr;if(c.y-lastY>=18){html+=`<span class="tl-y" style="top:${c.y.toFixed(1)}px">${yr}</span>`;lastY=c.y}}
+      if(mo!==lastMon){lastMon=mo;if(c.y-lastD>=5){html+=`<i class="tl-d" style="top:${c.y.toFixed(1)}px"></i>`;lastD=c.y}}
+    }
+    tl.querySelector('.tl-marks').innerHTML=html;
+  }
+  // nuvarande läge = kortet överst i fönstret
+  const vt=scrollY+TL.top+4;let cur=TL.cards[0];for(const c of TL.cards){if(lt+c.off<=vt)cur=c;else break}
+  const y=Math.max(0,Math.min(H,(vt-lt)/lh*H));
+  const cb=tl.querySelector('.tl-cur');cb.style.top=y.toFixed(1)+'px';cb.querySelector('span').textContent=cur&&cur.date?monLong(cur.date):'';
+}
+function tlAt(y){if(!TL)return null;let best=TL.cards[0];for(const c of TL.cards){if(c.y<=y)best=c;else break}return best}
+function tlScrollTo(y){if(!TL)return;const c=tlAt(y);if(!c)return;window.scrollTo({top:Math.max(0,TL.lt+c.off-TL.top-8),behavior:'instant'})}
+{
+  const tl=$('#timeline'),hv=tl.querySelector('.tl-hover');let drag=false;
+  const yOf=e=>e.clientY-tl.getBoundingClientRect().top;
+  tl.addEventListener('pointerdown',e=>{if(e.button>0)return;drag=true;tl.classList.add('dragging');try{tl.setPointerCapture(e.pointerId)}catch{}tlScrollTo(yOf(e));e.preventDefault()});
+  tl.addEventListener('pointermove',e=>{const y=yOf(e),c=tlAt(y);if(c){hv.hidden=false;hv.style.top=Math.max(0,Math.min(TL.H,y))+'px';hv.textContent=monLong(c.date)}if(drag)tlScrollTo(y)});
+  const stop=()=>{drag=false;tl.classList.remove('dragging')};
+  tl.addEventListener('pointerup',stop);tl.addEventListener('pointercancel',stop);
+  tl.addEventListener('pointerleave',()=>{if(!drag)hv.hidden=true});
+  let tlRaf=0;window.addEventListener('scroll',()=>{if(!TL||tlRaf)return;tlRaf=requestAnimationFrame(()=>{tlRaf=0;layoutTimeline()})},{passive:true});
 }
 function renderList(){
   const q=ui.q.toLowerCase();
@@ -666,7 +742,7 @@ function renderList(){
   const key=p=>p.date+(p.start||'');
   L.sort({new:(a,b)=>key(b).localeCompare(key(a)),old:(a,b)=>key(a).localeCompare(key(b)),most:(a,b)=>nCatch(b)-nCatch(a),big:(a,b)=>biggest(b)-biggest(a)}[ui.sort]);
   const el=$('#list');
-  if(!L.length){el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;return}
+  if(!L.length){el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;buildTimeline();return}
   el.innerHTML=L.map(p=>{
     const d=new Date(p.date+'T12:00:00');const cs=p.catches||[];
     const d2=p.dateEnd&&p.dateEnd>p.date?new Date(p.dateEnd+'T12:00:00'):null;
@@ -683,6 +759,7 @@ function renderList(){
   el.querySelectorAll('.card').forEach(c=>c.onclick=()=>openView(c.dataset.id));
   el.querySelectorAll('[data-spark]').forEach(s=>drawSpark(s,passes.find(x=>x.id===s.dataset.spark)));
   hydrateImgs(el);
+  buildTimeline();
 }
 function drawSpark(box,p){
   const s=p.weather&&p.weather.series;
@@ -905,10 +982,10 @@ function openWaterView(w,selSwim){
   <div class="wrap">
     <h2 style="font-size:clamp(32px,5vw,44px);margin-top:18px">${esc(w)}</h2>
     <div class="kpis wv-kpis">
-      <div class="kpi"><b>${list.length}</b><span>pass, senast ${esc(list[0]?.date||'–')}</span></div>
-      <div class="kpi"><b>${list.length?pct(succ/list.length):'–'}</b><span>av passen gav fisk</span></div>
-      <div class="kpi"><b>${fish}</b><span>fiskar${regs?`, ${regs} reggor`:''}</span></div>
-      <div class="kpi"><b>${big?fmt(big.c.weight,2)+' kg':'–'}</b><span>${big?esc(big.c.species||'')+' · '+esc(big.p.date):'största fisk'}</span></div>
+      <button type="button" class="kpi kbtn" data-kpi="pass"><b>${list.length}</b><span>pass, senast ${esc(list[0]?.date||'–')}</span></button>
+      <button type="button" class="kpi kbtn" data-kpi="succ"${succ?'':' disabled'}><b>${list.length?pct(succ/list.length):'–'}</b><span>av passen gav fisk</span></button>
+      <button type="button" class="kpi kbtn" data-kpi="fish"${fish?'':' disabled'}><b>${fish}</b><span>fiskar${regs?`, ${regs} reggor`:''}</span></button>
+      <button type="button" class="kpi kbtn" data-kpi="big"${big?'':' disabled'}><b>${big?fmt(big.c.weight,2)+' kg':'–'}</b><span>${big?esc(big.c.species||'')+' · '+esc(catchDate(big.c,big.p)):'största fisk'}</span></button>
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
@@ -933,6 +1010,10 @@ function openWaterView(w,selSwim){
   sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit],.drag'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
   sh.querySelectorAll('[data-swedit]').forEach(b=>b.onclick=()=>openSwimEdit(w,b.dataset.swedit));
   sh.querySelectorAll('.prow').forEach(r=>r.onclick=()=>openView(r.dataset.p,back));
+  sh.querySelectorAll('[data-kpi]').forEach(k=>k.onclick=()=>{const t=k.dataset.kpi;
+    if(t==='pass'){closeSheets();Object.assign(ui,{water:w,species:'',q:'',sort:'new'});$('#fq').value='';$('#fsort').value='new';setTab('pass');window.scrollTo(0,0)}
+    else if(t==='succ')openFishList(w,'succ');else if(t==='fish')openFishList(w,'fish');
+    else if(t==='big'&&big)openView(big.p.id,back,big.c.id)});
   const wa=$('#wvAll');if(wa)wa.onclick=()=>{const y=sh.scrollTop;openWaterView(w,null);sh.scrollTop=y};
   hydrateImgs(sh);
   // karta
@@ -999,6 +1080,33 @@ async function mergeSwims(w,fromName,toName){
   let moved=0;
   for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&normS(x.spot)===normS(fromName)){x.spot=toName;x.updatedAt=now;await put('passes',x);moved++}
   refresh();autoSync();return moved;
+}
+function openFishList(w,mode,sort){
+  sort=sort||'w';
+  const sh=$('#viewSheet');if(viewMap){viewMap.remove();viewMap=null}
+  const list=passes.filter(p=>p.water===w);
+  const back=()=>openFishList(w,mode,sort);
+  let body='',title='',sub='';
+  if(mode==='fish'){
+    const rows=list.flatMap(p=>(p.catches||[]).map(c=>({c,p})));
+    rows.sort(sort==='w'?(a,b)=>(b.c.weight??-1)-(a.c.weight??-1)||(b.c.length??-1)-(a.c.length??-1):(a,b)=>(catchDate(b.c,b.p)+(b.c.time||'')).localeCompare(catchDate(a.c,a.p)+(a.c.time||'')));
+    const n=rows.reduce((t,r)=>t+cnt(r.c),0),regs=rows.filter(r=>isRegga(r.c)).length;
+    title=`Fiskar i ${esc(w)}`;sub=`${n} fiskar på ${rows.length} rader${regs?`, varav ${regs} reggor`:''}. Tryck på en fisk för att öppna passet.`;
+    body=`<div class="row" style="margin:10px 0"><span class="sub">Sortera:</span><div class="seg" style="margin:0"><button type="button" data-fs="w" aria-pressed="${sort==='w'}">Tyngst</button><button type="button" data-fs="d" aria-pressed="${sort==='d'}">Nyast</button></div></div>
+      <div class="flist">${rows.map(({c,p})=>{const ph=cPhotos(c)[0];return `<button type="button" class="frow2" data-p="${esc(p.id)}" data-c="${esc(c.id)}">${ph?`<img data-photo="${esc(ph)}" alt="">`:'<span class="fnoimg"></span>'}<span class="ftxt"><span class="ftitle"><b>${catchTxt(c)}</b>${pbTags(c)}</span><span class="sub">${esc(dayLbl(catchDate(c,p)))} ${catchDate(c,p).slice(0,4)}${c.time?' kl '+esc(c.time):''}${p.spot?' · '+esc(p.spot):''}${c.bait||p.bait?' · '+esc(c.bait||p.bait):''}</span>${c.notes?`<span class="sub">${esc(c.notes)}</span>`:''}</span></button>`}).join('')}</div>`;
+  }else{
+    const ok=list.filter(p=>success(p)).sort((a,b)=>b.date.localeCompare(a.date));
+    title=`Pass som gav fisk i ${esc(w)}`;sub=`${ok.length} av ${list.length} pass (${list.length?pct(ok.length/list.length):'–'}). Tryck på ett pass för att öppna det.`;
+    body=`<div class="plist" style="margin-top:10px">${ok.map(p=>`<div class="prow" data-p="${esc(p.id)}"><span class="n">${esc(passRange(p))}</span><span>${esc(p.spot||'–')}</span><span class="pc">${(p.catches||[]).map(c=>catchTxt(c)+pbTags(c)).join(', ')}</span></div>`).join('')}</div>`;
+  }
+  sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← ${esc(w)}</button></div></div>
+  <div class="wrap"><h2 style="font-size:clamp(28px,4.5vw,40px);margin-top:18px">${title}</h2><p class="sub" style="margin:4px 0 0">${sub}</p>${body}<p style="height:30px"></p></div>`;
+  sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
+  sh.querySelector('[data-close]').onclick=()=>openWaterView(w);
+  sh.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>openFishList(w,mode,b.dataset.fs));
+  sh.querySelectorAll('.frow2').forEach(r=>r.onclick=()=>openView(r.dataset.p,back,r.dataset.c));
+  sh.querySelectorAll('.prow').forEach(r=>r.onclick=()=>openView(r.dataset.p,back));
+  lazyImgs(sh);
 }
 function openSwimEdit(w,name){
   const ex=name?findSwim(w,name):null;
@@ -1370,7 +1478,7 @@ async function saveMask(){
 }
 
 /* ---------- detail view ---------- */
-function openView(id,back){
+function openView(id,back,hl){
   const p=passes.find(x=>x.id===id);if(!p)return;
   const sh=$('#viewSheet');const w=p.weather;const d=new Date(p.date+'T12:00:00');
   const cs=p.catches||[];const allPhotos=photoIds(p);
@@ -1381,7 +1489,7 @@ function openView(id,back){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
         ${p.notes?`<h3 style="font-size:24px;margin-top:20px">Anteckningar</h3><p class="prose">${esc(p.notes)}</p>`:''}
@@ -1400,6 +1508,8 @@ function openView(id,back){
   sh.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{const lb=document.createElement('div');lb.className='lightbox';lb.innerHTML=`<img src="${i.src}" alt="">`;lb.onclick=()=>lb.remove();document.body.append(lb)});
   hydrateImgs(sh);
   const ch=sh.querySelector('.chart');if(ch)drawChart(ch,p);
+  if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
+    const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
 }
 function wxBox(w,p){
   return `<div class="wxbox"><div class="wxgrid">
@@ -1841,6 +1951,7 @@ $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))closeSheets()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&tokenValid()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ui.tab==='pass')renderList()},200)});
+$('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
 (async()=>{
   try{dbh=await openDB();all=await getAll('passes');
     const seeded=await getOne('meta','seeded');
