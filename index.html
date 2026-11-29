@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b3954">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Fiskedagbok</title>
+<title>Metedagboken</title>
+<meta name="apple-mobile-web-app-title" content="Metedagboken">
+<meta name="application-name" content="Metedagboken">
+<meta name="description" content="Metedagboken – loggboken för specimen- och karpmetare. Pass, swims, mäskning, väder i efterhand, reggor och personliga rekord.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -30,6 +33,7 @@ a{color:var(--lake2)}
 header.top{background:var(--lake);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:18px}
 .toprow{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
 .top h1{font-size:clamp(34px,6vw,48px)}
+.tagline{margin:2px 0 0;font-size:15px;opacity:.8}
 .totals{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px}
 .totals div{display:flex;flex-direction:column}
 .totals b{font:700 26px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
@@ -295,6 +299,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 @media(max-width:600px){
   header.top{padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:12px}
   .top h1{font-size:30px}
+  .tagline{font-size:13px}
   .toprow{gap:10px}
   .totals{gap:4px 16px;margin-top:6px}
   .totals b{font-size:21px}
@@ -326,7 +331,8 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
   <div class="wrap">
     <div class="toprow">
       <div>
-        <h1>Fiskedagbok</h1>
+        <h1>Metedagboken</h1>
+        <p class="tagline">Loggboken för specimen- och karpmetare</p>
         <div class="totals" id="totals"></div>
       </div>
       <div class="row">
@@ -417,7 +423,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-30b · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-30c · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -1912,7 +1918,7 @@ const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.re
 async function exportAll(){
   const photos=await getAll('photos');
   const out={app:'fiskedagbok',version:2,exportedAt:new Date().toISOString(),passes:all.filter(p=>!p.sample),photos:await Promise.all(photos.map(async p=>({id:p.id,data:await blobToData(p.blob)})))};
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`fiskedagbok-${todayStr()}.json`;a.click();
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();
 }
 async function importAll(file){
   try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
