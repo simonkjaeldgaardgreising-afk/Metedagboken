@@ -180,6 +180,8 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .reason .up{color:var(--reed);font-weight:700}.reason .dn{color:var(--fly);font-weight:700}
 @media(max-width:520px){.fgrid{grid-template-columns:3.6em repeat(4,minmax(0,1fr))}.cell{padding:6px 2px}.cell b{font-size:20px}.cell span{font-size:11px}}
 .mapbox{height:300px;border-radius:12px;border:1px solid var(--line);margin:4px 0 8px;z-index:1}
+#wvMap{height:340px}
+@media(min-width:900px){#wvMap{height:clamp(420px,62vh,620px)}#maskMap{height:clamp(360px,50vh,520px)}.vmap{height:clamp(320px,45vh,460px)}#map{height:clamp(300px,42vh,440px)}}
 .vmap{height:300px;border-radius:12px;border:1px solid var(--line);z-index:1}
 .mdot{width:10px!important;height:10px!important;border-radius:50%}
 .card.mcard{grid-template-columns:64px minmax(0,1fr)}
@@ -218,6 +220,11 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .swim{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);cursor:pointer;display:grid;gap:6px}
 .swim:hover,.swim.sel{border-color:var(--lake2)}
 .swim.sel{outline:2px solid var(--lake2);outline-offset:-1px}
+.swim .drag{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;margin-left:auto}
+.swim.dragging{opacity:.35}
+.swim.ghost{position:fixed;z-index:3000;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:.95;margin:0}
+.swim.droptarget{outline:3px dashed var(--fly);outline-offset:-2px;background:color-mix(in srgb,var(--fly) 10%,var(--card))}
+.mergebar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 72px);z-index:2600;background:var(--card);border:1px solid var(--fly);border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:0 8px 28px rgba(0,0,0,.4);width:min(640px,calc(100vw - 32px));font-size:15px}
 .swim h3{font-size:21px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .swim .thumbs{margin-top:0}
 .swimtag{font:500 12px Barlow,sans-serif;color:var(--mute);white-space:nowrap}
@@ -373,7 +380,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29q · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29s · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -894,13 +901,13 @@ function openWaterView(w,selSwim){
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
     <h2 class="sec">Swims</h2>
-    <p class="sub" style="margin:0">Tryck på en swim för att visa dess pass nedan. ${noSwim?`${noSwim} pass saknar swim.`:''}</p>
+    <p class="sub" style="margin:0">Tryck på en swim för att visa dess pass nedan. Har du döpt samma plats olika? Dra <b>⠿</b> på en swim och släpp den på den andra, så slås de ihop. ${noSwim?`${noSwim} pass saknar swim.`:''}</p>
     <div class="swims">${names.length?names.map(n=>{const r=findSwim(w,n),st=stat(n);return `<div class="swim${selSwim&&normS(selSwim)===normS(n)?' sel':''}" data-swim="${esc(n)}">
       <h3>${esc(n)}<span class="swimtag${r&&r.lat!=null?' ok':''}">${r&&r.lat!=null?'På kartan':'Ej utmarkerad'}</span></h3>
       <span class="sub">${st.ps.length} pass · ${st.fish} fisk · ${st.ps.length?pct(st.succ/st.ps.length)+' med fisk':'–'}${st.last?' · senast '+esc(st.last):''}</span>
       ${r?.notes?`<span class="sub">${esc(r.notes.length>110?r.notes.slice(0,110)+'…':r.notes)}</span>`:''}
       ${(r?.photos||[]).length?`<div class="thumbs">${r.photos.slice(0,5).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}
-      <div><button type="button" class="btn small" data-swedit="${esc(n)}">${r&&r.lat!=null?'Redigera':'Markera på kartan'}</button></div></div>`}).join(''):'<p class="sub">Inga swims än. Lägg till en med + Ny swim, eller skriv swimmens namn när du registrerar ett pass.</p>'}</div>
+      <div class="row"><button type="button" class="btn small" data-swedit="${esc(n)}">${r&&r.lat!=null?'Redigera':'Markera på kartan'}</button>${names.length>1?`<button type="button" class="btn small drag" aria-label="Dra för att slå ihop ${esc(n)} med en annan swim" title="Dra till en annan swim för att slå ihop">⠿ Dra</button>`:''}</div></div>`}).join(''):'<p class="sub">Inga swims än. Lägg till en med + Ny swim, eller skriv swimmens namn när du registrerar ett pass.</p>'}</div>
     <h2 class="sec">${selSwim?`Pass i ${esc(selSwim)} <button type="button" class="btn small" id="wvAll" style="vertical-align:middle;margin-left:8px">Visa alla</button>`:'Alla pass'}</h2>
     <div class="plist">${shown.length?shown.map(p=>`<div class="prow" data-p="${esc(p.id)}"><span class="n">${esc(passRange(p))}</span><span>${esc(p.spot||'–')}</span><span class="pc">${(p.catches||[]).length?(p.catches||[]).map(c=>catchTxt(c)+pbTags(c)).join(', '):'<span class="sub">Blankpass</span>'}</span></div>`).join(''):'<p class="sub">Inga pass.</p>'}</div>
     <p style="height:30px"></p>
@@ -910,7 +917,8 @@ function openWaterView(w,selSwim){
   $('#wvPos').onclick=()=>{closeSheets();openWaterPos(w)};
   $('#wvNewSwim').onclick=()=>openSwimEdit(w,null);
   const back=()=>openWaterView(w,selSwim);
-  sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit]'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
+  sh.querySelectorAll('.swim .drag').forEach(h=>swimDrag(h,sh,w,selSwim));
+  sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit],.drag'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
   sh.querySelectorAll('[data-swedit]').forEach(b=>b.onclick=()=>openSwimEdit(w,b.dataset.swedit));
   sh.querySelectorAll('.prow').forEach(r=>r.onclick=()=>openView(r.dataset.p,back));
   const wa=$('#wvAll');if(wa)wa.onclick=()=>{const y=sh.scrollTop;openWaterView(w,null);sh.scrollTop=y};
@@ -919,7 +927,7 @@ function openWaterView(w,selSwim){
   const pts=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);
   const ref=list.find(p=>p.lat!=null);
   if(window.L&&(pts.length||ref)){
-    viewMap=L.map('wvMap',{scrollWheelZoom:false});addBase(viewMap);
+    viewMap=L.map('wvMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(viewMap);
     const b=[];
     for(const s0 of pts){const st=stat(s0.name);const mk=L.circleMarker([s0.lat,s0.lon],{radius:9,color:'#fff',weight:2,fillColor:selSwim&&normS(selSwim)===normS(s0.name)?'#e8590c':'#2f7d32',fillOpacity:.95}).addTo(viewMap);
       if(mk.bindTooltip)mk.bindTooltip(s0.name,{permanent:true,direction:'top',offset:[0,-8]});
@@ -927,6 +935,55 @@ function openWaterView(w,selSwim){
     if(b.length>1)viewMap.fitBounds(b,{padding:[40,40],maxZoom:17});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
     $('#wvMapNote').textContent=pts.length?'':'Inga swims är utmarkerade än. Tryck Markera på kartan på en swim.';
   }else{$('#wvMap').hidden=true;$('#wvMapNote').textContent=ref||pts.length?'':'Vattnet saknar position. Tryck Position för vattnet för att visa en karta.'}
+}
+/* Dra en swim till en annan för att slå ihop dem (mus och touch via pointer events) */
+function swimDrag(h,sh,w,selSwim){
+  h.onclick=e=>{e.stopPropagation();if(h._dragged)return;toast('Håll in och dra till en annan swim')};
+  h.onpointerdown=e=>{
+    if(e.button>0)return;e.preventDefault();
+    const card=h.closest('.swim'),from=card.dataset.swim,r=card.getBoundingClientRect(),x0=e.clientX,y0=e.clientY;
+    let ghost=null,over=null,moved=false,raf=0;
+    const move=ev=>{
+      const dx=ev.clientX-x0,dy=ev.clientY-y0;
+      if(!moved){if(Math.hypot(dx,dy)<6)return;moved=true;ghost=card.cloneNode(true);ghost.classList.add('ghost');Object.assign(ghost.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px'});document.body.append(ghost);card.classList.add('dragging')}
+      ghost.style.transform=`translate(${dx}px,${dy}px) rotate(1.5deg)`;
+      const el=document.elementFromPoint(ev.clientX,ev.clientY)?.closest('.swim:not(.ghost)');
+      const t=el&&el!==card?el:null;if(over!==t){over?.classList.remove('droptarget');over=t;over?.classList.add('droptarget')}
+      cancelAnimationFrame(raf);const edge=ev.clientY<90?-14:ev.clientY>innerHeight-90?14:0;
+      if(edge){const step=()=>{sh.scrollTop+=edge;raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+    };
+    const end=()=>{cancelAnimationFrame(raf);h.removeEventListener('pointermove',move);h.removeEventListener('pointerup',up);h.removeEventListener('pointercancel',end);ghost?.remove();card.classList.remove('dragging');over?.classList.remove('droptarget')};
+    const up=()=>{const to=over?.dataset.swim;end();if(moved){h._dragged=true;setTimeout(()=>h._dragged=false,400)}if(moved&&to)askMerge(sh,w,from,to,selSwim)};
+    try{h.setPointerCapture(e.pointerId)}catch{}
+    h.addEventListener('pointermove',move);h.addEventListener('pointerup',up);h.addEventListener('pointercancel',end);
+  };
+}
+function askMerge(sh,w,from,to,selSwim){
+  sh.querySelector('.mergebar')?.remove();
+  const nf=passes.filter(p=>normS(p.water)===normS(w)&&normS(p.spot)===normS(from)).length;
+  const bar=document.createElement('div');bar.className='mergebar';
+  bar.innerHTML=`<span>Slå ihop <b>${esc(from)}</b> med <b>${esc(to)}</b>? ${nf} pass flyttas till ${esc(to)}, och ${esc(from)} försvinner.</span><span class="row"><button class="btn small" data-mc>Avbryt</button><button class="btn small primary" data-mok>Slå ihop</button></span>`;
+  sh.append(bar);
+  bar.querySelector('[data-mc]').onclick=()=>bar.remove();
+  bar.querySelector('[data-mok]').onclick=async()=>{bar.remove();const y=sh.scrollTop;const n=await mergeSwims(w,from,to);toast(`${from} slogs ihop med ${to}${n?`, ${n} pass flyttades`:''}`);openWaterView(w,selSwim&&normS(selSwim)===normS(from)?to:selSwim);sh.scrollTop=y};
+}
+async function mergeSwims(w,fromName,toName){
+  const now=new Date().toISOString(),from=findSwim(w,fromName),to=findSwim(w,toName);
+  if(to){
+    const tgt=structuredClone(to);
+    if(from){
+      tgt.photos=[...(tgt.photos||[]),...(from.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];
+      if(tgt.lat==null&&from.lat!=null){tgt.lat=from.lat;tgt.lon=from.lon}
+      if(from.notes&&!(tgt.notes||'').includes(from.notes))tgt.notes=[tgt.notes,from.notes].filter(Boolean).join('\n\n');
+      const t={id:from.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==from.id).concat(t);
+    }
+    tgt.updatedAt=now;await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
+  }else if(from){
+    const tgt={...structuredClone(from),name:toName,updatedAt:now};await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
+  }
+  let moved=0;
+  for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&normS(x.spot)===normS(fromName)){x.spot=toName;x.updatedAt=now;await put('passes',x);moved++}
+  refresh();autoSync();return moved;
 }
 function openSwimEdit(w,name){
   const ex=name?findSwim(w,name):null;
@@ -1139,7 +1196,7 @@ function drawMaskMap(L0){
   const pts=L0.filter(m=>m.lat!=null);
   el.hidden=$('#maskLeg').hidden=!window.L||!pts.length;
   if(el.hidden)return;
-  maskMap=L.map(el,{scrollWheelZoom:false});
+  maskMap=L.map(el,{scrollWheelZoom:true,wheelPxPerZoomLevel:90});
   addBase(maskMap);
   const b=[];
   pts.slice().reverse().forEach(m=>{const a=daysAgo(m.date);const col=a<=3?'#e8590c':a<=14?'#f2a65a':'#7a8f99';
@@ -1179,7 +1236,7 @@ function openMaskView(id){
   sh.querySelectorAll('[data-pass]').forEach(b=>b.onclick=()=>openView(b.dataset.pass));
   sh.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{const lb=document.createElement('div');lb.className='lightbox';lb.innerHTML=`<img src="${i.src}" alt="">`;lb.onclick=()=>lb.remove();document.body.append(lb)});
   hydrateImgs(sh);
-  if(m.lat!=null&&window.L){viewMap=L.map('vmap',{scrollWheelZoom:false}).setView([m.lat,m.lon],17);addBase(viewMap);L.marker([m.lat,m.lon]).addTo(viewMap)}
+  if(m.lat!=null&&window.L){viewMap=L.map('vmap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([m.lat,m.lon],17);addBase(viewMap);L.marker([m.lat,m.lon]).addTo(viewMap)}
 }
 function openMaskEdit(src,copy){
   const isNew=!src||copy;
