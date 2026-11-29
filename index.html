@@ -70,7 +70,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--lake2);outline-o
 .chip.zero{color:var(--mute)}
 .pb{white-space:nowrap;background:var(--fly);color:#fff;border-radius:4px;padding:0 5px;font-size:12px;font-weight:600;margin-left:4px}
 .thumbs{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
-.thumbs img{width:72px;height:54px;object-fit:cover;border-radius:6px;flex:none}
+.thumbs img{width:72px;height:54px;object-fit:cover;border-radius:6px;flex:none;background:var(--soft)}
+.tmore{flex:none;width:54px;height:54px;border-radius:6px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--mute)}
 .spark{height:84px;position:relative}
 .spark svg{position:absolute;inset:0;width:100%;height:100%}
 .spark text{font-size:12px;fill:var(--mute)}
@@ -343,7 +344,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29k · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29l · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -613,7 +614,7 @@ function renderList(){
         <div class="meta">${[p.start&&p.end?esc(p.start)+'–'+esc(p.end):esc(p.start||''),d2?(Math.round((d2-d)/864e5)+' natt'+(d2-d>864e5*1.5?'er':'')):'',p.target?'Mål: '+esc(p.target):'',masksBefore(p,7).length?'Förmäskat':'',esc(p.method||''),p.waterTemp!=null?'Vatten '+fmt(p.waterTemp)+'°':''].filter(Boolean).join(' · ')}</div>
         ${wxLine(p)}
         <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
-        ${(p.photos||[]).length?`<div class="thumbs">${p.photos.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}
+        ${(()=>{const ph=photoIds(p);return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
       <div class="spark" data-spark="${esc(p.id)}"></div>
     </article>`}).join('');
