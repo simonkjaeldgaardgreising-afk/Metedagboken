@@ -43,8 +43,9 @@ header.top{background:var(--lake);color:#fff;padding-top:calc(env(safe-area-inse
 .top .btn.primary{background:var(--fly);border-color:var(--fly)}
 .dot{width:9px;height:9px;border-radius:50%;background:#9ab;display:inline-block}
 .dot.ok{background:#6cc070}.dot.warn{background:#ffb347}
-nav.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:14px;overflow-x:auto;scrollbar-width:none}
-nav.tabs button{border:0;background:none;padding:10px 12px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+nav.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:14px;overflow-x:auto;scrollbar-width:none;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:50;-webkit-overflow-scrolling:touch}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{flex:none;border:0;background:none;padding:12px 12px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
 nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--fly)}
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:16px 0}
 @media(max-width:700px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
@@ -203,6 +204,28 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .lbx-cap{padding:12px max(4vw,16px) calc(env(safe-area-inset-bottom,0px) + 14px);font-size:15px}
 .lbx-cap b{font:700 24px/1.1 "Barlow Condensed",sans-serif;display:block}
 .lbx-cap span{opacity:.8}
+.spark:empty{display:none}
+@media(max-width:600px){
+  header.top{padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:12px}
+  .top h1{font-size:30px}
+  .toprow{gap:10px}
+  .totals{gap:4px 16px;margin-top:6px}
+  .totals b{font-size:21px}
+  .totals span{font-size:12px}
+  .top .btn{min-height:38px;padding:6px 12px;font-size:15px}
+  nav.tabs{margin-top:6px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  nav.tabs button{padding:12px 10px}
+  #waterTable thead,#pbTable thead{display:none}
+  #waterTable tr,#pbTable tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+  #pbTable tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #waterTable td,#pbTable td{border:0;padding:0;font-size:14px;white-space:normal;overflow-wrap:anywhere}
+  #waterTable td:first-child,#waterTable td.pos{grid-column:1/-1}
+  #pbTable td:first-child{grid-column:1}
+  #waterTable td[data-l]::before,#pbTable td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:400}
+  #waterTable td.pos .btn{width:100%}
+  .card{padding:12px 12px;gap:12px}
+  .card h3{font-size:22px}
+}
 .prog{height:6px;background:var(--soft);border-radius:3px;overflow:hidden;margin-top:6px}
 .prog i{display:block;height:100%;background:var(--lake2)}
 details summary{cursor:pointer;font-weight:600}
@@ -306,7 +329,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29 · mäskning, album, Google-synk</p>
+      <p class="sub">Appversion 2026-11-29b · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -549,7 +572,7 @@ function render(){
   const hasSample=passes.some(p=>p.sample);
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
-  document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===ui.tab));
+  document.querySelectorAll('nav.tabs button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
   ['pass','mask','album','prognos','stats','vatten','rekord','sync'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
   ({pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync})[ui.tab]();
   syncUI();
@@ -722,14 +745,14 @@ function renderWaters(){
     for(const c of cs){if(c.species)o.sp[c.species]=(o.sp[c.species]||0)+cnt(c);if(c.bait)o.bait[c.bait]=(o.bait[c.bait]||0)+1;if(!o.best||(c.weight??0)>(o.best.weight??0))o.best=c}}
   const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1])[0]?.[0]||'–';
   const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n);
-  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}</td><td class="n">${o.n}</td><td class="n">${o.c}</td><td class="n">${fmt(o.c/o.n)}</td><td>${esc(top(o.sp))}</td><td>${esc(top(o.bait))}</td><td class="n">${esc(o.last)}</td><td><button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button></td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
+  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${fmt(o.c/o.n)}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos"><button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button></td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
   document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos]'))return;ui.water=r.dataset.w;setTab('pass')});
   document.querySelectorAll('#waterTable [data-pos]').forEach(b=>b.onclick=()=>openWaterPos(b.dataset.pos));
 }
 function renderPB(){
   const rows=Object.entries(PB).sort((a,b)=>a[0].localeCompare(b[0],'sv'));
-  const cell=x=>x?`<td class="n"><b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><div class="sub">${esc(x.p.water||'')} · ${esc(x.p.date)}</div></td>`:'<td class="sub">–</td>';
-  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr class="click" data-p="${esc((b.w||b.l)?.p.id||'')}"><td><b>${esc(s)}</b></td><td class="n">${b.count}</td>${cell(b.w&&{...b.w,k:'w'})}${cell(b.l&&{...b.l,k:'l'})}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
+  const cell=(x,l)=>x?`<td class="n" data-l="${l}"><b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><div class="sub">${esc(x.p.water||'')} · ${esc(x.p.date)}</div></td>`:`<td class="sub" data-l="${l}">–</td>`;
+  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr class="click" data-p="${esc((b.w||b.l)?.p.id||'')}"><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
   document.querySelectorAll('#pbTable tr[data-p]').forEach(r=>r.onclick=()=>r.dataset.p&&openView(r.dataset.p));
 }
 
@@ -1301,7 +1324,9 @@ async function sync(){
     for(const id of localIds)if(!needed.has(id)&&!all.some(p=>p.sample&&photoIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
     if(pushNeeded){syncMsg='Sparar dagboken…';syncUI();const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});if(jf)await driveUpdate(jf.id,body);else await driveCreate('fiskedagbok.json',body)}
     for(const f of files)if(f.name.startsWith('photo-')){const id=f.name.slice(6,-4);if(!needed.has(id)&&Date.now()-Date.parse(f.modifiedTime)>864e5)await gfetch(`${DRIVE}/${f.id}`,{method:'DELETE'}).catch(()=>{})}
-    all=[...merged,...all.filter(p=>p.sample)];refresh();
+    let keep=all.filter(p=>p.sample);
+    if(keep.length&&merged.some(p=>!p.deleted)){for(const x of keep)await del('passes',x.id);keep=[]}
+    all=[...merged,...keep];refresh();
     ls.set('fd_last',started);ls.set('fd_lastshow',new Date().toISOString());
     syncing=false;syncMsg='';render();
   }catch(e){syncing=false;syncMsg='';syncErr=e.message==='login'?'':e.message;if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
@@ -1376,8 +1401,20 @@ async function importAll(file){
   try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
     for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);await put('meta',{k:'seeded',v:true});
     for(const ph of j.photos||[]){const b=await (await fetch(ph.data)).blob();await put('photos',{id:ph.id,blob:b})}
-    let n=0;for(const p of j.passes||[]){const l=all.find(x=>x.id===p.id);if(!l||(p.updatedAt||'')>(l.updatedAt||'')){p.updatedAt=p.updatedAt||new Date().toISOString();await put('passes',p);n++}}
-    all=await getAll('passes');refresh();render();toast(`Importerade ${n} pass`);setTab('pass');autoSync();
+    const norm=w=>(w||'').trim().toLowerCase(),now=new Date().toISOString();let n=0,upd=0,dup=0;const fresh=[],before=all.filter(x=>!x.deleted&&!x.sample&&x.kind!=='mask');
+    for(const p of j.passes||[]){
+      const l=all.find(x=>x.id===p.id);
+      if(l){if((p.updatedAt||'')>(l.updatedAt||'')){for(const k of ['lat','lon','weather','moon'])if(p[k]==null&&l[k]!=null)p[k]=l[k];if(!(p.photos||[]).length&&(l.photos||[]).length)p.photos=l.photos;
+          for(const c of p.catches||[]){const lc=(l.catches||[]).find(x=>x.id===c.id);if(lc&&lc.photoId&&!c.photoId)c.photoId=lc.photoId}
+          await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);upd++}continue}
+      if(!p.deleted&&p.kind!=='mask'&&before.some(x=>norm(x.water)===norm(p.water)&&x.date===p.date)){dup++;continue}
+      if(p.lat==null&&!p.deleted){const ref=all.filter(x=>!x.deleted&&!x.sample&&norm(x.water)===norm(p.water)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(ref){p.lat=ref.lat;p.lon=ref.lon}}
+      p.updatedAt=p.updatedAt||now;await put('passes',p);all.push(p);n++;
+      if(p.kind!=='mask'&&!p.deleted&&p.lat!=null&&!p.weather)fresh.push(p);
+    }
+    all=await getAll('passes');refresh();setTab('pass');
+    toast(`${n} nya${upd?`, ${upd} uppdaterade`:''}${dup?`, ${dup} fanns redan och hoppades över`:''}`);
+    if(fresh.length){const ids=new Set(fresh.map(p=>p.id));await fillWeather(passes.filter(p=>ids.has(p.id)),document.createElement('button'))}else autoSync();
   }catch{toast('Filen kunde inte läsas som en fiskedagbok')}
 }
 async function storageInfo(){try{const e=await navigator.storage.estimate();$('#storageInfo').textContent=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}}
