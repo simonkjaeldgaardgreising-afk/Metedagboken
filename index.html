@@ -109,6 +109,10 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .wxgrid div span{font-size:13px;color:var(--mute)}
 .photos{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .ph{position:relative}
+.ph select{display:block;width:110px;font-size:12px;padding:3px 4px;margin-top:4px;border-radius:6px}
+.cph{position:relative;display:inline-block}
+.cph img{width:56px;height:42px;object-fit:cover;border-radius:6px;display:block}
+.cph button{position:absolute;top:-6px;right:-6px;border:0;border-radius:50%;width:20px;height:20px;font-size:11px;line-height:20px;padding:0;background:rgba(0,0,0,.7);color:#fff;cursor:pointer}
 .ph img{width:110px;height:82px;object-fit:cover;border-radius:8px;display:block}
 .ph button{position:absolute;top:4px;right:4px;border:0;border-radius:50%;width:26px;height:26px;background:rgba(0,0,0,.6);color:#fff;cursor:pointer}
 .hint{background:var(--soft);border-radius:8px;padding:8px 12px;margin-top:10px;font-size:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -195,6 +199,9 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 @media(max-width:520px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 .tile{position:relative;margin:0;cursor:zoom-in;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .tile:hover{border-color:var(--lake2)}
+.pblink{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit;color:inherit}
+.pblink:hover{border-color:var(--lake2)}
+.pbgo{display:block;font-size:12px;color:var(--lake2);margin-top:2px;font-weight:600}
 .tpb{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;z-index:1;pointer-events:none}
 .tpb .pb{margin:0;font-size:12px;padding:2px 7px;border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.35)}
 .tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--soft)}
@@ -311,7 +318,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
   </section>
 
   <section id="tab-vatten" hidden><div class="scroll" style="margin-top:16px"><table id="waterTable"></table></div></section>
-  <section id="tab-rekord" hidden><div class="scroll" style="margin-top:16px"><table id="pbTable"></table></div><p class="sub">Rekord räknas på vikt när den finns, annars på längd. Klicka på en rad för att öppna passet.</p></section>
+  <section id="tab-rekord" hidden><div class="scroll" style="margin-top:16px"><table id="pbTable"></table></div><p class="sub">Tyngst och längst kan komma från olika fiskar. Tryck på ett rekord för att öppna passet där fisken fångades.</p></section>
 
   <section id="tab-sync" hidden>
     <div style="max-width:720px;padding:6px 0 60px">
@@ -336,7 +343,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29g · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29k · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -395,7 +402,9 @@ async function shrink(file){
   c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);
   return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',.84));
 }
-const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).map(c=>c.photoId).filter(Boolean)];
+const cPhotos=c=>c.photos&&c.photos.length?c.photos:(c.photoId?[c.photoId]:[]);
+const setCPhotos=(c,arr)=>{c.photos=arr;if(arr.length)c.photoId=arr[0];else delete c.photoId};
+const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[];
@@ -603,7 +612,7 @@ function renderList(){
       <div><h3>${esc(p.water||'Okänt vatten')}${p.spot?` <small>· ${esc(p.spot)}</small>`:''}${p.sample?'<span class="ex">exempel</span>':''}${p.pbOnly?'<span class="ex">rekordlista</span>':''}</h3>
         <div class="meta">${[p.start&&p.end?esc(p.start)+'–'+esc(p.end):esc(p.start||''),d2?(Math.round((d2-d)/864e5)+' natt'+(d2-d>864e5*1.5?'er':'')):'',p.target?'Mål: '+esc(p.target):'',masksBefore(p,7).length?'Förmäskat':'',esc(p.method||''),p.waterTemp!=null?'Vatten '+fmt(p.waterTemp)+'°':''].filter(Boolean).join(' · ')}</div>
         ${wxLine(p)}
-        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}</span>`).join(''):'<span class="chip zero">Nollpass</span>'}</div>
+        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
         ${(p.photos||[]).length?`<div class="thumbs">${p.photos.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}
       </div>
       <div class="spark" data-spark="${esc(p.id)}"></div>
@@ -765,9 +774,12 @@ function renderWaters(){
 }
 function renderPB(){
   const rows=Object.entries(PB).sort((a,b)=>a[0].localeCompare(b[0],'sv'));
-  const cell=(x,l)=>x?`<td class="n" data-l="${l}"><b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><div class="sub">${esc(x.p.water||'')} · ${esc(x.p.date)}</div></td>`:`<td class="sub" data-l="${l}">–</td>`;
-  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr class="click" data-p="${esc((b.w||b.l)?.p.id||'')}"><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
-  document.querySelectorAll('#pbTable tr[data-p]').forEach(r=>r.onclick=()=>r.dataset.p&&openView(r.dataset.p));
+  const cell=(x,l)=>{if(!x)return `<td class="sub" data-l="${l}">–</td>`;
+    const v=`<b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><div class="sub">${esc(x.p.water||'')} · ${esc(x.p.date)}</div>`;
+    return x.p.pbOnly?`<td class="n" data-l="${l}">${v}<div class="sub">Från rekordlistan, inget pass</div></td>`
+      :`<td class="n" data-l="${l}"><button type="button" class="pblink" data-p="${esc(x.p.id)}" title="Öppna passet">${v}<span class="pbgo">Visa pass ›</span></button></td>`};
+  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
+  document.querySelectorAll('#pbTable [data-p]').forEach(b=>b.onclick=()=>openView(b.dataset.p));
 }
 
 function openWaterPos(w){
@@ -804,7 +816,7 @@ function openWaterPos(w){
 function albumItems(){
   const items=[];
   for(const p of passes){
-    for(const c of p.catches||[])if(c.photoId)items.push({id:c.photoId,p,c,date:p.date,time:c.time||p.start||'',water:p.water});
+    for(const c of p.catches||[])for(const id of cPhotos(c))items.push({id,p,c,date:p.date,time:c.time||p.start||'',water:p.water});
     for(const id of p.photos||[])items.push({id,p,date:p.date,time:p.start||'',water:p.water});
   }
   if(ui.aMask)for(const m of masks)for(const id of m.photos||[])items.push({id,m,date:m.date,time:m.time||'',water:m.water});
@@ -841,7 +853,7 @@ function capTitle(it,pb=true){
   if(it.c)return catchTxt(it.c)+(pb?pbTags(it.c):'');
   if(it.m)return 'Mäskning'+(it.m.spot?' · '+esc(it.m.spot):'');
   const cs=it.p.catches||[];
-  return cs.length?cs.slice(0,2).map(catchTxt).join(', ')+(cs.length>2?' …':''):(it.p.spot?esc(it.p.spot):'Nollpass');
+  return cs.length?cs.slice(0,2).map(catchTxt).join(', ')+(cs.length>2?' …':''):(it.p.spot?esc(it.p.spot):'Blankpass');
 }
 function lazyImgs(root){
   const imgs=[...root.querySelectorAll('img[data-photo]')];
@@ -861,7 +873,7 @@ function openAlbumView(start){
     box.querySelector('#lbxN').textContent=`${i+1} / ${albumList.length}`;
     const im=box.querySelector('#lbxImg');im.removeAttribute('src');const u=await photoURL(it.id);if(u)im.src=u;
     const src=it.p||it.m;
-    const det=it.c?[it.c.time?'kl '+esc(it.c.time):'',it.c.bait?esc(it.c.bait):'',it.c.released?'återutsatt':'',esc(it.c.notes||'')].filter(Boolean).join(' · '):it.m?(it.m.items||[]).map(itemTxt).join(', '):'';
+    const det=it.c?[it.c.time?'kl '+esc(it.c.time):'',it.c.bait?esc(it.c.bait):'',esc(it.c.notes||'')].filter(Boolean).join(' · '):it.m?(it.m.items||[]).map(itemTxt).join(', '):'';
     box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b><span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
     box.querySelector('#lbxOpen').textContent=it.m?'Öppna mäskningen':'Öppna passet';
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===albumList.length-1;
@@ -946,7 +958,7 @@ function openMaskView(id){
         ${same.length>1?`<p class="sub">Totalt i ${esc(m.water)} de 14 dagarna fram till denna: ${sumTxt(same)} (${same.length} tillfällen).</p>`:''}
         ${m.notes?`<h3 style="font-size:24px;margin-top:20px">Kommentarer</h3><p style="white-space:pre-wrap">${esc(m.notes)}</p>`:''}
         <h3 style="font-size:24px;margin-top:20px">Pass efter mäskningen</h3>
-        ${after.length?`<div class="mlinks">${after.map(p=>`<button class="mlink" data-pass="${esc(p.id)}"><b>${esc(p.date)}</b> ${esc(p.spot||'')} <span>${(p.catches||[]).length?(p.catches||[]).map(catchTxt).join(', '):'Nollpass'}</span></button>`).join('')}</div>`:'<p class="sub">Inga pass i samma vatten inom 14 dagar efter.</p>'}
+        ${after.length?`<div class="mlinks">${after.map(p=>`<button class="mlink" data-pass="${esc(p.id)}"><b>${esc(p.date)}</b> ${esc(p.spot||'')} <span>${(p.catches||[]).length?(p.catches||[]).map(catchTxt).join(', '):'Blankpass'}</span></button>`).join('')}</div>`:'<p class="sub">Inga pass i samma vatten inom 14 dagar efter.</p>'}
       </div>
       <div>${m.lat!=null?`${window.L?'<div id="vmap" class="vmap"></div>':''}<p class="sub">${fmt(m.lat,5)}, ${fmt(m.lon,5)} · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=17/${+m.lat}/${+m.lon}" target="_blank" rel="noopener">öppna i karta</a></p>`:'<p class="sub">Ingen position angiven. Öppna Redigera och markera platsen i kartan.</p>'}</div>
     </div>
@@ -1062,7 +1074,7 @@ function openView(id){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.released?'<div class="sub">Återutsatt</div>':''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Nollpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
         ${p.notes?`<h3 style="font-size:24px;margin-top:20px">Anteckningar</h3><p style="white-space:pre-wrap">${esc(p.notes)}</p>`:''}
@@ -1177,7 +1189,7 @@ function openEdit(src){
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eWx').onclick=()=>doWeather(true);
-  $('#eAddCatch').onclick=()=>{collect();E.p.catches.push({id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:'',bait:'',released:false});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
+  $('#eAddCatch').onclick=()=>{collect();E.p.catches.push({id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:'',bait:''});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f))}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
@@ -1235,7 +1247,7 @@ function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),bait:v('e_bait'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
   document.querySelectorAll('.catchrow').forEach(r=>{const c=p.catches.find(x=>x.id===r.dataset.id);if(!c)return;const g=k=>r.querySelector(`[data-k=${k}]`);
-    Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),time:g('time').value,bait:g('bait').value.trim(),released:g('released').checked,notes:g('notes').value.trim()})});
+    Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),time:g('time').value,bait:g('bait').value.trim(),notes:g('notes').value.trim()})});
 }
 function renderCatches(){
   const el=$('#catches');
@@ -1247,19 +1259,26 @@ function renderCatches(){
     <label>Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<input data-k="bait" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
-    <div class="opts"><label><input type="checkbox" data-k="released"${c.released?' checked':''}> Återutsatt</label>
+    <div class="opts">
       <input data-k="notes" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">
-      <label class="btn small">${c.photoId?'Byt bild':'Bild på fisken'}<input type="file" accept="image/*" data-photo-in hidden></label>
-      ${c.photoId?`<img data-photo="${esc(c.photoId)}" alt="" style="width:56px;height:42px;object-fit:cover;border-radius:6px">`:''}
-    </div></div>`).join(''):'<p class="sub" style="margin:0">Ingen fisk ännu – sparas som nollpass.</p>';
+      <label class="btn small">${cPhotos(c).length?'Fler bilder':'Bilder på fisken'}<input type="file" accept="image/*" multiple data-photo-in hidden></label>
+      ${cPhotos(c).map(id=>`<span class="cph"><img data-photo="${esc(id)}" alt=""><button type="button" data-cph="${esc(id)}" aria-label="Ta bort bild">✕</button></span>`).join('')}
+    </div></div>`).join(''):'<p class="sub" style="margin:0">Ingen fisk ännu – sparas som blankpass.</p>';
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.catchrow').dataset.id;E.p.catches=E.p.catches.filter(c=>c.id!==id);renderCatches()});
-  el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const f=inp.files[0];if(!f)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1]}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));c.photoId=id;renderCatches();showHint()});
+  el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const files=[...inp.files];inp.value='';if(!files.length)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);
+    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1]}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id])}
+    renderCatches();showHint()});
+  el.querySelectorAll('[data-cph]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);setCPhotos(c,cPhotos(c).filter(x=>x!==b.dataset.cph));renderCatches()});
+  renderPhotos();
   hydrateImgs(el);
 }
 function renderPhotos(){
   const el=$('#photoList');
-  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button></div>`).join('');
-  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
+  const cs=(E.p.catches||[]).filter(c=>c.species||c.weight!=null||c.length!=null);
+  const sel=id=>cs.length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk"><option value="">Passbild</option>${cs.map(c=>`<option value="${esc(c.id)}">→ ${catchTxt(c)}</option>`).join('')}</select>`:'';
+  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${sel(id)}</div>`).join('');
+  el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
+  el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
 }
 async function doWeather(manual){
@@ -1430,7 +1449,7 @@ async function importAll(file){
     for(const p of j.passes||[]){
       const l=all.find(x=>x.id===p.id);
       if(l){if((p.updatedAt||'')>(l.updatedAt||'')){for(const k of ['lat','lon','weather','moon'])if(p[k]==null&&l[k]!=null)p[k]=l[k];if(!(p.photos||[]).length&&(l.photos||[]).length)p.photos=l.photos;
-          for(const c of p.catches||[]){const lc=(l.catches||[]).find(x=>x.id===c.id);if(lc&&lc.photoId&&!c.photoId)c.photoId=lc.photoId}
+          for(const c of p.catches||[]){const lc=(l.catches||[]).find(x=>x.id===c.id);if(lc&&cPhotos(lc).length&&!cPhotos(c).length)setCPhotos(c,[...cPhotos(lc)])}
           await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);upd++}continue}
       if(!p.deleted&&p.kind!=='mask'&&before.some(x=>norm(x.water)===norm(p.water)&&x.date===p.date)){dup++;continue}
       if(p.lat==null&&!p.deleted){const ref=all.filter(x=>!x.deleted&&!x.sample&&norm(x.water)===norm(p.water)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(ref){p.lat=ref.lat;p.lon=ref.lon}}
