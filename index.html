@@ -99,11 +99,12 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .georesults{display:grid;gap:4px;margin-top:6px}
 .georesults button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 10px;cursor:pointer}
 .catchrow{display:grid;grid-template-columns:2fr .7fr 1fr 1fr 1fr 2fr auto;gap:8px;align-items:end;padding:10px 0;border-bottom:1px solid var(--line)}
+.catchrow.md{grid-template-columns:2fr .6fr .8fr .8fr 1.1fr .9fr 1.6fr auto}
 .catchrow label{font-size:12px;display:flex;flex-direction:column;gap:3px}
 .catchrow .opts{display:flex;gap:8px;align-items:center;flex-wrap:wrap;grid-column:1/-1;font-size:14px}
 .catchrow .opts label{flex-direction:row;align-items:center;gap:6px;font-weight:500;font-size:14px}
 .catchrow .opts input[type=checkbox]{width:20px;height:20px}
-@media(max-width:700px){.catchrow{grid-template-columns:1fr 1fr 1fr 1fr}.catchrow .sp{grid-column:1/4}.catchrow .bt{grid-column:1/-1}}
+@media(max-width:700px){.catchrow,.catchrow.md{grid-template-columns:1fr 1fr 1fr 1fr}.catchrow.md .ln,.catchrow.md .wt,.catchrow.md .dg,.catchrow.md .tm{grid-column:span 2}.catchrow .sp{grid-column:1/4}.catchrow .bt{grid-column:1/-1}}
 .wxbox{background:var(--soft);border-radius:10px;padding:12px 14px;margin-top:10px;font-size:15px}
 .wxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px}
 .wxgrid div b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif}
@@ -202,7 +203,18 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .tile:hover{border-color:var(--lake2)}
 .pblink{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit;color:inherit}
 .pblink:hover{border-color:var(--lake2)}
+.pblink{display:flex;gap:10px;align-items:center}
+.pbimg{width:64px;height:64px;object-fit:cover;border-radius:6px;flex:none;background:var(--soft)}
+.pbtxt{min-width:0}
+@media(max-width:600px){.pbimg{width:52px;height:52px}}
 .pbgo{display:block;font-size:12px;color:var(--lake2);margin-top:2px;font-weight:600}
+.pb.reg{background:var(--reed)}
+.regbox{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:16px}
+.regbox summary{font:700 20px "Barlow Condensed",sans-serif}
+.reggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 14px;margin-top:12px}
+.reggrid label{display:flex;flex-direction:column;gap:3px;font-size:14px;font-weight:600}
+.reggrid label span{display:flex;align-items:center;gap:6px;font-weight:400;color:var(--mute)}
+.reggrid input{padding:6px 8px}
 .tpb{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;z-index:1;pointer-events:none}
 .tpb .pb{margin:0;font-size:12px;padding:2px 7px;border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.35)}
 .tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--soft)}
@@ -232,10 +244,11 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
   nav.tabs button{padding:12px 10px}
   #waterTable thead,#pbTable thead{display:none}
   #waterTable tr,#pbTable tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
-  #pbTable tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #pbTable tr{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #pbTable td:nth-child(-n+3){grid-column:span 2}
+  #pbTable td:nth-child(n+4){grid-column:span 3}
   #waterTable td,#pbTable td{border:0;padding:0;font-size:14px;white-space:normal;overflow-wrap:anywhere}
   #waterTable td:first-child,#waterTable td.pos{grid-column:1/-1}
-  #pbTable td:first-child{grid-column:1}
   #waterTable td[data-l]::before,#pbTable td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:400}
   #waterTable td.pos .btn{width:100%}
   .card{padding:12px 12px;gap:12px}
@@ -319,7 +332,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
   </section>
 
   <section id="tab-vatten" hidden><div class="scroll" style="margin-top:16px"><table id="waterTable"></table></div></section>
-  <section id="tab-rekord" hidden><div class="scroll" style="margin-top:16px"><table id="pbTable"></table></div><p class="sub">Tyngst och längst kan komma från olika fiskar. Tryck på ett rekord för att öppna passet där fisken fångades.</p></section>
+  <section id="tab-rekord" hidden><details id="regBox" class="regbox"><summary>Reggagränser (Storfiskregistret)</summary><div id="regBody"></div></details><div class="scroll" style="margin-top:16px"><table id="pbTable"></table></div><p class="sub">Tyngst och längst kan komma från olika fiskar. Tryck på ett rekord för att öppna passet där fisken fångades.</p></section>
 
   <section id="tab-sync" hidden>
     <div style="max-width:720px;padding:6px 0 60px">
@@ -344,7 +357,7 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
-      <p class="sub">Appversion 2026-11-29l · mäskning, album, Google-synk, säker import</p>
+      <p class="sub">Appversion 2026-11-29o · mäskning, album, Google-synk, säker import</p>
     </div>
   </section>
 </main>
@@ -409,7 +422,9 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[];
-const refresh=()=>{passes=all.filter(p=>!p.deleted&&p.kind!=='mask');masks=all.filter(p=>!p.deleted&&p.kind==='mask')};
+const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask')};
+const REG_ID='settings-reglimits';
+const regSettings=()=>all.find(x=>x.id===REG_ID&&!x.deleted)||{limits:{}};
 let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false};
 try{ui.tab=ls.get('fd_tab')||'pass'}catch{}
 
@@ -490,7 +505,10 @@ function summarize(j,p){
   if(!p.start)series.approx=true;
   return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series};
 }
-const catchIdx=(s,c)=>{for(let i=s.from;i<=s.to;i++)if(+s.time[i].slice(11,13)===parseInt(c.time))return i;return -1};
+const catchIdx=(s,c)=>{for(let i=s.from;i<=s.to;i++)if((!c.date||s.time[i].slice(0,10)===c.date)&&+s.time[i].slice(11,13)===parseInt(c.time))return i;return -1};
+const passDays=p=>{const out=[];if(!p.date)return out;let d=p.date;const end=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;while(d<=end&&out.length<31){out.push(d);d=addDays(d,1)}return out};
+const dayLbl=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.getDate()+' '+MON[x.getMonth()]};
+const catchDate=(c,p)=>c.date||p.date;
 const trendTxt=t=>t==null?'':t>1.5?'↗ stigande':t<-1.5?'↘ fallande':'→ stabilt';
 function wxLine(p){
   const w=p.weather;
@@ -567,7 +585,9 @@ function computePB(){
   return best;
 }
 let PB={};
-function pbTags(c){const b=PB[(c.species||'').trim()];if(!b)return '';let s='';if(b.w&&b.w.c===c)s+='<span class="pb">PB vikt</span>';if(b.l&&b.l.c===c)s+='<span class="pb">PB längd</span>';return s}
+const regLimit=sp=>{const L=regSettings().limits||{};const k=Object.keys(L).find(k=>k.toLowerCase()===(sp||'').trim().toLowerCase());return k?L[k]:null};
+const isRegga=c=>{if(c.weight==null||c.count>1)return false;const l=regLimit(c.species);return l!=null&&c.weight>=l};
+function pbTags(c){const b=PB[(c.species||'').trim()];let s=isRegga(c)?'<span class="pb reg">Regga</span>':'';if(!b)return s;if(b.w&&b.w.c===c)s+='<span class="pb">PB vikt</span>';if(b.l&&b.l.c===c)s+='<span class="pb">PB längd</span>';return s}
 const catchTxt=c=>[(c.count>1?c.count+' × ':'')+esc(c.species||'Okänd'),c.length!=null?fmt(c.length)+' cm':'',c.weight!=null?fmt(c.weight,2)+' kg':''].filter(Boolean).join(' ');
 const biggest=p=>Math.max(0,...(p.catches||[]).map(c=>c.weight??((c.length||0)**3/100000)));
 const watersList=()=>[...new Set(passes.map(p=>p.water).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
@@ -670,6 +690,7 @@ function renderStats(){
     <div class="kpi"><b>${pct(M.ys/L.length)}</b><span>av passen gav ${sp?esc(sp):'fisk'}</span></div>
     <div class="kpi"><b>${fmt(nFish/L.length,2)}</b><span>fisk per pass</span></div>
     <div class="kpi"><b>${hours?fmt(nFish/hours,2):nFish}</b><span>${hours?'fisk per timme':'fiskar totalt'}</span></div>
+    <div class="kpi"><b>${catches.filter(isRegga).length}</b><span>reggor${Object.keys(regSettings().limits||{}).length?'':' (sätt gränser under Rekord)'}</span></div>
     <div class="kpi"><b>${kg.length?fmt(kg.reduce((s,c)=>s+c.weight,0)/kg.length,2)+' kg':'–'}</b><span>snittvikt</span></div>
   </div>
   ${noPos.length?`<div class="notice"><span>${noPos.length} vattendrag saknar position, så deras pass får inget väder: ${esc(noPos.slice(0,6).join(', '))}${noPos.length>6?' m.fl.':''}.</span><button class="btn small" id="goPos">Sätt positioner</button></div>`:''}
@@ -773,14 +794,47 @@ function renderWaters(){
   document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos]'))return;ui.water=r.dataset.w;setTab('pass')});
   document.querySelectorAll('#waterTable [data-pos]').forEach(b=>b.onclick=()=>openWaterPos(b.dataset.pos));
 }
+function renderRegBox(){
+  const st=regSettings(),L=st.limits||{};
+  const sps=[...new Set([...Object.keys(L),...speciesList(),...SPECIES])].sort((a,b)=>a.localeCompare(b,'sv'));
+  $('#regBox').open=$('#regBox').open||!Object.keys(L).length;
+  $('#regBody').innerHTML=`<p class="sub" style="margin:8px 0">En fisk räknas som regga när vikten är minst minimivikten för arten i Sportfiskarnas Storfiskregister. Gränserna ändras ibland, så uppdatera dem från <a href="https://www.sportfiskarna.se/fiske/storfiskregistret/regler-och-minimivikter/" target="_blank" rel="noopener">Sportfiskarnas sida</a>. ${st.updatedAt&&Object.keys(L).length?'Senast ändrade '+esc(st.updatedAt.slice(0,10))+'.':'Inga gränser inlagda än.'}</p>
+    <label style="display:block;font-size:14px;font-weight:600;margin:10px 0 4px">Klistra in tabellen från Sportfiskarnas sida (valfritt)</label>
+    <textarea id="regPaste" rows="3" placeholder="Markera tabellen på sidan, kopiera och klistra in här. Appen fyller i vikterna nedan."></textarea>
+    <div class="row" style="margin-top:6px"><button type="button" class="btn small" id="regParse">Läs in från inklistrad text</button><span class="sub" id="regMsg"></span></div>
+    <div class="reggrid">${sps.map(sp=>`<label>${esc(sp)}<span><input data-reg="${esc(sp)}" inputmode="decimal" value="${L[sp]!=null?fmt(L[sp],3):''}" placeholder="–"> kg</span></label>`).join('')}</div>
+    <div class="row" style="margin-top:10px"><input id="regNew" placeholder="Annan art" style="width:auto;flex:1 1 160px"><button type="button" class="btn small" id="regAdd">Lägg till art</button><button type="button" class="btn small primary" id="regSave">Spara gränser</button></div>`;
+  $('#regAdd').onclick=()=>{const v=$('#regNew').value.trim();if(!v)return;const g=$('#regBody .reggrid');if(g.querySelector(`[data-reg="${CSS.escape(v)}"]`))return;g.insertAdjacentHTML('beforeend',`<label>${esc(v)}<span><input data-reg="${esc(v)}" inputmode="decimal" placeholder="–"> kg</span></label>`);$('#regNew').value=''};
+  $('#regParse').onclick=()=>{
+    const txt=$('#regPaste').value;let n=0;const unknown=[];
+    for(const line of txt.split(/\n+/)){
+      const m=line.match(/^\s*([A-Za-zÅÄÖåäöÉé][A-Za-zÅÄÖåäöÉé .\-()]*?)[\s:\t]+([\d][\d\s.,]*)\s*(kg|g|gram)?\b/i);if(!m)continue;
+      const name=m[1].trim().replace(/\s+/g,' ');let v=parseFloat(m[2].replace(/\s/g,'').replace(',','.'));if(!isFinite(v))continue;
+      const unit=(m[3]||'').toLowerCase();if(unit==='g'||unit==='gram'||(!unit&&v>=100))v=v/1000;
+      let inp=[...document.querySelectorAll('[data-reg]')].find(i=>i.dataset.reg.toLowerCase()===name.toLowerCase());
+      if(!inp){$('#regNew').value=name;$('#regAdd').onclick();inp=[...document.querySelectorAll('[data-reg]')].find(i=>i.dataset.reg===name);unknown.push(name)}
+      if(inp){inp.value=fmt(v,3);n++}
+    }
+    $('#regMsg').textContent=n?`${n} vikter ifyllda${unknown.length?` (nya arter: ${unknown.join(', ')})`:''}. Kontrollera och tryck Spara gränser.`:'Hittade inga vikter i texten. Fyll i för hand.';
+  };
+  $('#regSave').onclick=async()=>{
+    const limits={};document.querySelectorAll('[data-reg]').forEach(i=>{const v=num(i.value);if(v!=null&&v>0)limits[i.dataset.reg]=v});
+    const rec={id:REG_ID,kind:'settings',limits,updatedAt:new Date().toISOString()};
+    await put('passes',rec);all=all.filter(x=>x.id!==REG_ID).concat(rec);refresh();
+    toast(`${Object.keys(limits).length} reggagränser sparade`);render();autoSync();
+  };
+}
 function renderPB(){
+  renderRegBox();
   const rows=Object.entries(PB).sort((a,b)=>a[0].localeCompare(b[0],'sv'));
   const cell=(x,l)=>{if(!x)return `<td class="sub" data-l="${l}">–</td>`;
-    const v=`<b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><div class="sub">${esc(x.p.water||'')} · ${esc(x.p.date)}</div>`;
+    const ph=cPhotos(x.c)[0];
+    const v=`${ph?`<img class="pbimg" data-photo="${esc(ph)}" alt="">`:''}<span class="pbtxt"><b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><span class="sub" style="display:block">${esc(x.p.water||'')} · ${esc(catchDate(x.c,x.p))}</span>`+(x.p.pbOnly?'':'<span class="pbgo">Visa pass ›</span>')+'</span>';
     return x.p.pbOnly?`<td class="n" data-l="${l}">${v}<div class="sub">Från rekordlistan, inget pass</div></td>`
-      :`<td class="n" data-l="${l}"><button type="button" class="pblink" data-p="${esc(x.p.id)}" title="Öppna passet">${v}<span class="pbgo">Visa pass ›</span></button></td>`};
-  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
+      :`<td class="n" data-l="${l}"><button type="button" class="pblink" data-p="${esc(x.p.id)}" title="Öppna passet">${v}</button></td>`};
+  $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Reggor</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td><td class="n" data-l="Reggor">${(()=>{const n=passes.reduce((t,p)=>t+(p.catches||[]).filter(c=>(c.species||'').trim()===s&&isRegga(c)).length,0);const l=regLimit(s);return (n?`<b>${n}</b>`:'0')+(l!=null?`<span class="sub" style="display:block">gräns ${fmt(l,3)} kg</span>`:'')})()}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
   document.querySelectorAll('#pbTable [data-p]').forEach(b=>b.onclick=()=>openView(b.dataset.p));
+  hydrateImgs($('#pbTable'));
 }
 
 function openWaterPos(w){
@@ -817,7 +871,7 @@ function openWaterPos(w){
 function albumItems(){
   const items=[];
   for(const p of passes){
-    for(const c of p.catches||[])for(const id of cPhotos(c))items.push({id,p,c,date:p.date,time:c.time||p.start||'',water:p.water});
+    for(const c of p.catches||[])for(const id of cPhotos(c))items.push({id,p,c,date:catchDate(c,p),time:c.time||p.start||'',water:p.water});
     for(const id of p.photos||[])items.push({id,p,date:p.date,time:p.start||'',water:p.water});
   }
   if(ui.aMask)for(const m of masks)for(const id of m.photos||[])items.push({id,m,date:m.date,time:m.time||'',water:m.water});
@@ -1075,7 +1129,7 @@ function openView(id){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
         ${p.notes?`<h3 style="font-size:24px;margin-top:20px">Anteckningar</h3><p style="white-space:pre-wrap">${esc(p.notes)}</p>`:''}
@@ -1185,6 +1239,7 @@ function openEdit(src){
   sh.querySelector('[data-close]').onclick=closeSheets;
   $('#eForm').onsubmit=e=>{e.preventDefault();save()};
   $('#eSave').onclick=save;
+  ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches()}));
   $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true);if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}};
   $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
@@ -1248,16 +1303,18 @@ function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),bait:v('e_bait'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
   document.querySelectorAll('.catchrow').forEach(r=>{const c=p.catches.find(x=>x.id===r.dataset.id);if(!c)return;const g=k=>r.querySelector(`[data-k=${k}]`);
-    Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),time:g('time').value,bait:g('bait').value.trim(),notes:g('notes').value.trim()})});
+    Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),time:g('time').value,date:g('cdate')?g('cdate').value:'',bait:g('bait').value.trim(),notes:g('notes').value.trim()})});
 }
 function renderCatches(){
   const el=$('#catches');
-  el.innerHTML=E.p.catches.length?E.p.catches.map(c=>`<div class="catchrow" data-id="${esc(c.id)}">
+  const days=passDays(E.p),multi=days.length>1;
+  el.innerHTML=E.p.catches.length?E.p.catches.map(c=>`<div class="catchrow${multi?' md':''}" data-id="${esc(c.id)}">
     <label class="sp">Art<input data-k="species" list="speciesList" value="${esc(c.species)}"></label>
     <label>Antal<input data-k="count" inputmode="numeric" value="${c.count>1?c.count:1}"></label>
-    <label>Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
-    <label>Vikt kg<input data-k="weight" inputmode="decimal" value="${c.weight??''}"></label>
-    <label>Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
+    <label class="ln">Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
+    <label class="wt">Vikt kg<input data-k="weight" inputmode="decimal" value="${c.weight??''}"></label>
+    ${multi?`<label class="dg">Dag<select data-k="cdate"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
+    <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<input data-k="bait" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
     <div class="opts">
@@ -1267,7 +1324,7 @@ function renderCatches(){
     </div></div>`).join(''):'<p class="sub" style="margin:0">Ingen fisk ännu – sparas som blankpass.</p>';
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.catchrow').dataset.id;E.p.catches=E.p.catches.filter(c=>c.id!==id);renderCatches()});
   el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const files=[...inp.files];inp.value='';if(!files.length)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);
-    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1]}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id])}
+    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1];const dd=info.date&&info.date.split(' ')[0];if(!c.date&&dd&&passDays(E.p).length>1&&passDays(E.p).includes(dd))c.date=dd}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id])}
     renderCatches();showHint()});
   el.querySelectorAll('[data-cph]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);setCPhotos(c,cPhotos(c).filter(x=>x!==b.dataset.cph));renderCatches()});
   renderPhotos();
@@ -1452,10 +1509,10 @@ async function importAll(file){
       if(l){if((p.updatedAt||'')>(l.updatedAt||'')){for(const k of ['lat','lon','weather','moon'])if(p[k]==null&&l[k]!=null)p[k]=l[k];if(!(p.photos||[]).length&&(l.photos||[]).length)p.photos=l.photos;
           for(const c of p.catches||[]){const lc=(l.catches||[]).find(x=>x.id===c.id);if(lc&&cPhotos(lc).length&&!cPhotos(c).length)setCPhotos(c,[...cPhotos(lc)])}
           await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);upd++}continue}
-      if(!p.deleted&&p.kind!=='mask'&&before.some(x=>norm(x.water)===norm(p.water)&&x.date===p.date)){dup++;continue}
-      if(p.lat==null&&!p.deleted){const ref=all.filter(x=>!x.deleted&&!x.sample&&norm(x.water)===norm(p.water)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(ref){p.lat=ref.lat;p.lon=ref.lon}}
+      if(!p.deleted&&!p.kind&&before.some(x=>norm(x.water)===norm(p.water)&&x.date===p.date)){dup++;continue}
+      if(p.lat==null&&!p.deleted&&p.kind!=='settings'){const ref=all.filter(x=>!x.deleted&&!x.sample&&norm(x.water)===norm(p.water)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(ref){p.lat=ref.lat;p.lon=ref.lon}}
       p.updatedAt=p.updatedAt||now;await put('passes',p);all.push(p);n++;
-      if(p.kind!=='mask'&&!p.deleted&&p.lat!=null&&!p.weather)fresh.push(p);
+      if(!p.kind&&!p.deleted&&p.lat!=null&&!p.weather)fresh.push(p);
     }
     all=await getAll('passes');refresh();setTab('pass');
     toast(`${n} nya${upd?`, ${upd} uppdaterade`:''}${dup?`, ${dup} fanns redan och hoppades över`:''}`);
