@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b3954">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Metedagboken</title>
+<meta name="apple-mobile-web-app-title" content="Metedagboken">
+<meta name="application-name" content="Metedagboken">
+<meta name="description" content="Metedagboken – loggboken för specimen- och karpmetare. Pass, swims, mäskning, väder i efterhand, reggor och personliga rekord.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="toprow">
+      <div>
+        <h1>Metedagboken</h1>
+        <p class="tagline">Loggboken för specimen- och karpmetare</p>
+        <div class="totals" id="totals"></div>
+      </div>
+      <div class="row">
+        <button class="btn" id="syncPill"><span class="dot" id="syncDot"></span><span id="syncTxt">Synk</span></button>
+        <button class="btn primary" id="newBtn">+ Nytt pass</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="pass">Pass</button>
+    <button role="tab" data-tab="mask">Mäskning</button>
+    <button role="tab" data-tab="album">Album</button>
+    <button role="tab" data-tab="prognos">Prognos</button>
+    <button role="tab" data-tab="stats">Statistik</button>
+    <button role="tab" data-tab="vatten">Vattendrag</button>
+    <button role="tab" data-tab="rekord">Personliga rekord</button>
+    <button role="tab" data-tab="sync">Synk & backup</button>
+  </nav>
+  <div id="sampleNote"></div>
+
+  <section id="tab-pass">
+    <div class="filters">
+      <input class="q" id="fq" type="search" placeholder="Sök bete, plats, anteckning…">
+      <select id="fwater"></select>
+      <select id="fspecies"></select>
+      <select id="fsort">
+        <option value="new">Nyast först</option>
+        <option value="old">Äldst först</option>
+        <option value="most">Flest fångster</option>
+        <option value="big">Största fisk</option>
+      </select>
+    </div>
+    <div id="posNote"></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <section id="tab-mask" hidden>
+    <div class="row" style="justify-content:space-between;margin:16px 0"><select id="mwater" style="width:auto;min-width:210px"></select><button class="btn primary" id="newMask">+ Ny mäskning</button></div>
+    <div id="maskSum"></div>
+    <div id="maskMap" class="mapbox" hidden></div>
+    <div class="leg" id="maskLeg" hidden><span><i class="mdot" style="background:#e8590c"></i>0–3 dagar sedan</span><span><i class="mdot" style="background:#f2a65a"></i>4–14 dagar</span><span><i class="mdot" style="background:#7a8f99"></i>Äldre</span></div>
+    <div class="list" id="maskList" style="margin-top:14px"></div>
+  </section>
+
+  <section id="tab-album" hidden>
+    <div class="filters afilters">
+      <select id="awater"></select><select id="aspecies"></select><select id="ayear"></select>
+      <label class="acheck"><input type="checkbox" id="amask"> Visa mäskbilder</label>
+    </div>
+    <p class="sub" id="acount" style="margin:-6px 0 10px"></p>
+    <div id="album"></div>
+  </section>
+
+  <section id="tab-prognos" hidden>
+    <div class="scope"><select id="pwater"></select><select id="pspecies"></select></div>
+    <div id="prognos"></div>
+  </section>
+
+  <section id="tab-stats" hidden>
+    <div class="scope sscope"><select id="swater"></select><select id="sspecies"></select><select id="speriod" aria-label="Period"></select><span id="srange" class="srange" hidden><input type="date" id="sfrom" aria-label="Från datum"><span>–</span><input type="date" id="sto" aria-label="Till datum"></span></div>
+    <div id="stats"></div>
+  </section>
+
+  <section id="tab-vatten" hidden><div class="scroll" style="margin-top:16px"><table id="waterTable"></table></div></section>
+  <section id="tab-rekord" hidden><details id="regBox" class="regbox"><summary>Reggagränser (Storfiskregistret)</summary><div id="regBody"></div></details><div class="scroll" style="margin-top:16px"><table id="pbTable"></table></div><p class="sub">Tyngst och längst kan komma från olika fiskar. Tryck på ett rekord för att öppna passet där fisken fångades.</p></section>
+
+  <section id="tab-sync" hidden>
+    <div style="max-width:720px;padding:6px 0 60px">
+      <h2 class="sec">Synk mellan mobil och dator</h2>
+      <p>Dagboken synkas via ditt eget molnkonto: Google Drive, Dropbox eller OneDrive. Den sparas i en egen appmapp som bara Metedagboken använder, och ingen annan än du kommer åt den. Logga in med samma konto på alla enheter så har du samma dagbok överallt.</p>
+      <p class="sub">Bilder från Google Foto kräver Google-inloggning, oavsett var du synkar.</p>
+      <div id="syncBox"></div>
+      <details id="cidBox" style="margin-top:16px">
+        <summary>Inställningar för synk (görs en gång av den som driver appen)</summary>
+        <h3 style="font-size:20px;margin-top:12px">Google Drive</h3>
+        <ol class="steps">
+          <li>Gå till <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a> och skapa ett projekt, t.ex. "Fiskedagbok".</li>
+          <li>Under <b>APIs &amp; Services → Library</b>: aktivera <b>Google Drive API</b> och <b>Google Photos Picker API</b>.</li>
+          <li>Under <b>Google Auth Platform</b>: välj målgrupp <b>External</b>, fyll i appnamn och din e-post, och lägg till ditt Gmail-konto som <b>Test user</b>.</li>
+          <li>Under <b>Clients</b>: skapa en klient av typen <b>Web application</b>. Lägg till adressen där appen ligger under <b>Authorized JavaScript origins</b>, t.ex. <code>https://dittnamn.github.io</code>.</li>
+          <li>Kopiera <b>Client ID</b> och klistra in nedan på varje enhet (eller skriv in det i <code>GOOGLE_CLIENT_ID</code> i index.html så gäller det överallt).</li>
+        </ol>
+        <p class="sub">Appen måste ligga på en https-adress (t.ex. GitHub Pages) för att Google-inloggning ska fungera. Google visar en varning om att appen inte är verifierad; välj Avancerat → Fortsätt. Den är bara din.</p>
+        <div class="row"><input id="cidInput" placeholder="xxxxxxxx.apps.googleusercontent.com" style="flex:1 1 280px;width:auto"><button class="btn small" id="cidSave">Spara</button></div>
+        <p class="sub" id="originInfo"></p>
+        <h3 style="font-size:20px;margin-top:18px">Dropbox</h3>
+        <ol class="steps">
+          <li>Gå till <a href="https://www.dropbox.com/developers/apps" target="_blank" rel="noopener">dropbox.com/developers/apps</a> och tryck <b>Create app</b>.</li>
+          <li>Välj <b>Scoped access</b> och <b>App folder</b>, och döp appen till <code>Metedagboken</code>.</li>
+          <li>Under fliken <b>Permissions</b>: kryssa i <code>files.content.read</code> och <code>files.content.write</code> och tryck <b>Submit</b>.</li>
+          <li>Under <b>Settings → OAuth 2 → Redirect URIs</b>: lägg till <code class="redirInfo"></code>.</li>
+          <li>Kopiera <b>App key</b> och klistra in nedan (eller i <code>DROPBOX_APP_KEY</code> i app.js så gäller den för alla).</li>
+        </ol>
+        <p class="sub">Dropbox-appar börjar i utvecklingsläge med plats för 500 användare. Det räcker långt, och appen behöver inte granskas.</p>
+        <div class="row"><input id="dbxKeyInput" placeholder="App key" style="flex:1 1 280px;width:auto"><button class="btn small" id="dbxSave">Spara</button></div>
+        <h3 style="font-size:20px;margin-top:18px">OneDrive</h3>
+        <ol class="steps">
+          <li>Gå till <a href="https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade" target="_blank" rel="noopener">Microsoft Entra – App registrations</a> (logga in med ett Microsoft-konto) och tryck <b>New registration</b>.</li>
+          <li>Namn <code>Metedagboken</code>. Under <b>Supported account types</b>: välj <b>Accounts in any organizational directory and personal Microsoft accounts</b>.</li>
+          <li>Under <b>Redirect URI</b>: välj plattformen <b>Single-page application (SPA)</b> och skriv <code class="redirInfo"></code>. Tryck <b>Register</b>.</li>
+          <li>Under <b>API permissions</b>: lägg till <b>Microsoft Graph → Delegated → Files.ReadWrite.AppFolder</b> (och <code>offline_access</code>).</li>
+          <li>Kopiera <b>Application (client) ID</b> från översikten och klistra in nedan (eller i <code>ONEDRIVE_CLIENT_ID</code> i app.js).</li>
+        </ol>
+        <p class="sub">Med OneDrive behöver man logga in igen ungefär en gång per dygn. Det är en begränsning för webbappar hos Microsoft.</p>
+        <div class="row"><input id="odIdInput" placeholder="Application (client) ID" style="flex:1 1 280px;width:auto"><button class="btn small" id="odSave">Spara</button></div>
+      </details>
+      <h2 class="sec">Säkerhetskopia</h2>
+      <p>Exportera allt, bilder inräknade, till en fil. Bra även om du synkar.</p>
+      <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
+      <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
+      <p class="sub" id="storageInfo"></p>
+      <h2 class="sec">Installera som app</h2>
+      <p>Installerad öppnas Metedagboken i helskärm med egen ikon, och den fungerar även utan täckning vid vattnet. Pass du sparar offline synkas när nätet kommer tillbaka.</p>
+      <div class="row"><button class="btn primary" id="installBtn" hidden>Installera Metedagboken</button><span class="sub" id="installInfo"></span></div>
+      <h2 class="sec" id="feedback">Fel, tips och önskemål</h2>
+      <p>Hittat något som inte fungerar, eller saknar du en funktion? Berätta gärna, så blir Metedagboken bättre.</p>
+      <form id="fbForm" class="fbform" autocomplete="off">
+        <div class="seg" role="group" aria-label="Typ"><button type="button" data-fbt="Fel" aria-pressed="true">Fel</button><button type="button" data-fbt="Önskemål" aria-pressed="false">Önskemål</button><button type="button" data-fbt="Tips" aria-pressed="false">Tips</button></div>
+        <label>Rubrik<input id="fbTitle" maxlength="120" placeholder="t.ex. Kartan laddar inte på iPhone"></label>
+        <label>Beskrivning<textarea id="fbText" rows="5" placeholder="Vad hände, vad förväntade du dig, och hur kan man upprepa det?"></textarea></label>
+        <label class="acheck"><input type="checkbox" id="fbTech" checked> Bifoga teknisk information (appversion, webbläsare, skärmstorlek). Inga pass eller personuppgifter skickas.</label>
+        <div class="row"><button type="button" class="btn primary" id="fbGit">Skicka via GitHub</button><button type="button" class="btn" id="fbMail" hidden>Skicka med e-post</button><button type="button" class="btn" id="fbCopy">Kopiera text</button></div>
+        <p class="sub" id="fbInfo">Via GitHub skapas ett ärende som syns för alla. Det kräver ett gratis GitHub-konto.</p>
+      </form>
+      <p class="sub">Appversion 2026-12-02c · synk via Google Drive, Dropbox eller OneDrive, offline</p>
+    </div>
+  </section>
+</main>
+
+<div id="timeline" class="tl" hidden aria-label="Tidslinje: dra för att hoppa till ett datum"><div class="tl-marks"></div><div class="tl-hover" hidden></div><div class="tl-cur"><span></span></div></div>
+<section class="sheet" id="viewSheet" hidden></section>
+<section class="sheet" id="editSheet" hidden></section>
+
+<datalist id="speciesList"></datalist>
+<datalist id="waterList"></datalist>
+<datalist id="swimList"></datalist>
+<datalist id="baitList"></datalist>
+<datalist id="baitAll"></datalist>
+<datalist id="maskMethodList"><option>Spod</option><option>Spomb</option><option>Kaströr</option><option>Skopa</option><option>Båt</option><option>Betesbåt</option><option>PVA</option><option>För hand</option></datalist>
+<datalist id="methodList"><option>Fluga</option><option>Spinn</option><option>Mete</option><option>Jerk</option><option>Trolling</option><option>Pimpel</option><option>Vertikal</option><option>Haspel</option></datalist>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
