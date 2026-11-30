@@ -74,9 +74,15 @@ body.has-tl #list{padding-right:96px}
 .chip{background:var(--soft);border-radius:14px;padding:3px 10px;font-size:14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px 0;max-width:100%}
 .chip .pb{white-space:nowrap}
 .blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:6px;margin-top:12px}
-.fbform{display:grid;gap:10px;max-width:640px}
-.fbform>label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
-.fbform .acheck{flex-direction:row;font-weight:400;white-space:normal;align-items:flex-start}
+.pinfo{margin:10px 0 6px;font-size:15px}
+.pinfo ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:3px}
+.pinfo li{padding-left:22px;position:relative}
+.pinfo li.pro::before{content:"+";position:absolute;left:4px;color:var(--reed);font-weight:700}
+.pinfo li.con::before{content:"–";position:absolute;left:5px;color:var(--fly);font-weight:700}
+.pcompare{margin:8px 0}
+.pcompare summary{cursor:pointer;font-weight:600}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:8px}
+.pgrid .pinfo{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0;background:var(--card)}
 .bitem{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;cursor:pointer}
 .bitem:has(input:checked){border-color:var(--fly);background:color-mix(in srgb,var(--fly) 10%,var(--card))}
 .bitem input{width:20px;height:20px;margin-top:2px;flex:none}

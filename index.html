@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="app.css?v=2026-12-02d">
+<link rel="stylesheet" href="app.css?v=2026-12-02f">
 </head>
 <body>
 <header class="top">
@@ -142,16 +142,10 @@
       <p>Installerad öppnas Metedagboken i helskärm med egen ikon, och den fungerar även utan täckning vid vattnet. Pass du sparar offline synkas när nätet kommer tillbaka.</p>
       <div class="row"><button class="btn primary" id="installBtn" hidden>Installera Metedagboken</button><span class="sub" id="installInfo"></span></div>
       <h2 class="sec" id="feedback">Fel, tips och önskemål</h2>
-      <p>Hittat något som inte fungerar, eller saknar du en funktion? Berätta gärna, så blir Metedagboken bättre.</p>
-      <form id="fbForm" class="fbform" autocomplete="off">
-        <div class="seg" role="group" aria-label="Typ"><button type="button" data-fbt="Fel" aria-pressed="true">Fel</button><button type="button" data-fbt="Önskemål" aria-pressed="false">Önskemål</button><button type="button" data-fbt="Tips" aria-pressed="false">Tips</button></div>
-        <label>Rubrik<input id="fbTitle" maxlength="120" placeholder="t.ex. Kartan laddar inte på iPhone"></label>
-        <label>Beskrivning<textarea id="fbText" rows="5" placeholder="Vad hände, vad förväntade du dig, och hur kan man upprepa det?"></textarea></label>
-        <label class="acheck"><input type="checkbox" id="fbTech" checked> Bifoga teknisk information (appversion, webbläsare, skärmstorlek). Inga pass eller personuppgifter skickas.</label>
-        <div class="row"><button type="button" class="btn primary" id="fbGit">Skicka via GitHub</button><button type="button" class="btn" id="fbMail" hidden>Skicka med e-post</button><button type="button" class="btn" id="fbCopy">Kopiera text</button></div>
-        <p class="sub" id="fbInfo">Via GitHub skapas ett ärende som syns för alla. Det kräver ett gratis GitHub-konto.</p>
-      </form>
-      <p class="sub">Appversion 2026-12-02d · synk via Google Drive, Dropbox eller OneDrive, offline</p>
+      <p><b>Hittat ett fel eller har en idé?</b> Berätta i vår Facebook-grupp <b>Metedagboken – Testning och diskussion</b>. Där kan du ställa frågor, dela tips och följa vad som är på gång.</p>
+      <div class="row"><a class="btn primary" id="fbGroup" href="https://www.facebook.com/groups/912973525177235" target="_blank" rel="noopener">Gå till Facebook-gruppen</a><button type="button" class="btn" id="fbCopy">Kopiera appversion och enhet</button></div>
+      <p class="sub" id="fbInfo">Gruppen är privat: tryck <b>Gå med</b> så godkänns du. Skriv gärna vilken appversion och vilken telefon eller dator du använder när du rapporterar ett fel. Knappen ovan kopierar det åt dig, så klistrar du bara in det i inlägget.</p>
+      <p class="sub" id="appVer">Appversion 2026-12-02f · synk via Google Drive eller Dropbox, offline</p>
     </div>
   </section>
 </main>
@@ -169,6 +163,6 @@
 <datalist id="methodList"><option>Fluga</option><option>Spinn</option><option>Mete</option><option>Jerk</option><option>Trolling</option><option>Pimpel</option><option>Vertikal</option><option>Haspel</option></datalist>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=2026-12-02d"></script>
+<script src="app.js?v=2026-12-02f"></script>
 </body>
 </html>

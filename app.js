@@ -1,8 +1,5 @@
 {
 /* Skriv in ditt Google Client ID här för att slippa ange det på varje enhet. */
-/* Felrapporter och önskemål: GitHub-repo för ärenden, och e-postadress (lämnas tom tills ägaren valt en) */
-const FEEDBACK_REPO='simonkjaeldgaardgreising-afk/Metedagboken';
-const FEEDBACK_EMAIL='';
 /* Dropbox app key och Microsoft (OneDrive) client ID. Tomma = alternativet visas inte för användarna. */
 const DROPBOX_APP_KEY='xji7m9mcuhyg1tb';
 const ONEDRIVE_CLIENT_ID='';
@@ -1647,6 +1644,21 @@ function renderSync(){
   if(!activeP())$('#cidBox').open=true;
   renderSyncBox();storageInfo();
 }
+/* Förklaring av synkalternativen för användaren */
+const PROV_INFO={
+  google:{who:'För dig som har ett Google-konto (Gmail).',
+    pros:['Samma inloggning ger tillgång till dina bilder i Google Foto','Dagboken ligger i en dold appmapp i din Google Drive'],
+    cons:['Inloggningen gäller ungefär en timme, sedan trycker du Synka för att logga in igen','Google visar en varning om att appen inte är granskad, välj Avancerat → Fortsätt','Medan appen är i testläge kan bara konton som appens ägare godkänt logga in']},
+  dropbox:{who:'För dig som har eller kan skapa ett gratis Dropbox-konto.',
+    pros:['Du förblir inloggad, synken sker automatiskt','Dagboken och dagliga säkerhetskopior syns i Dropbox under Appar/Metedagboken','Fungerar lika bra på iPhone, Android och dator'],
+    cons:['Gratiskontot har 2 GB, vilket räcker för många tusen bilder','Bilder från Google Foto kräver ändå Google-inloggning']},
+  onedrive:{who:'För dig som har ett Microsoft-konto (Outlook, Hotmail, Live eller Windows-inloggning).',
+    pros:['Gratiskontot har 5 GB','Dagboken och dagliga säkerhetskopior syns i OneDrive under Appar/Metedagboken'],
+    cons:['Inloggningen behöver förnyas ungefär en gång per dygn, det är Microsofts regel för webbappar','Bilder från Google Foto kräver ändå Google-inloggning']},
+};
+const PROV_COMMON='För alla alternativ gäller: dagboken sparas i ditt eget konto och ingen annan, inte heller den som driver Metedagboken, kan se den. Du kan logga appen offline, och allt synkas när nätet är tillbaka. Krockskydd och en daglig säkerhetskopia ingår.';
+function provInfoHtml(p,full){const i=PROV_INFO[p.id];if(!i)return '';
+  return `<div class="pinfo">${full?`<b>${esc(p.name)}</b> `:''}<span class="sub">${esc(i.who)}</span><ul>${i.pros.map(x=>`<li class="pro">${esc(x)}</li>`).join('')}${i.cons.map(x=>`<li class="con">${esc(x)}</li>`).join('')}</ul></div>`}
 function renderSyncBox(){
   const b=$('#syncBox');const last=ls.get('fd_lastshow');const n=unsynced();
   const avail=Object.values(PROV).filter(p=>p.configured());
@@ -1655,6 +1667,7 @@ function renderSyncBox(){
   b.innerHTML=`${avail.length>1?`<p style="margin:0 0 6px;font-weight:600">Synka via</p><div class="seg" role="group" aria-label="Synka via" style="margin:0 0 10px">${avail.map(p=>`<button type="button" data-prov="${p.id}" aria-pressed="${p===P}">${esc(p.name)}</button>`).join('')}</div>`:''}
   <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(new Date(last).toLocaleString('sv-SE')):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
     <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
+  b.insertAdjacentHTML('beforeend',`${provInfoHtml(P,false)}${avail.length>1?`<details class="pcompare"><summary>Jämför alternativen</summary><div class="pgrid">${avail.map(p=>provInfoHtml(p,true)).join('')}</div><p class="sub">${esc(PROV_COMMON)}</p></details>`:`<p class="sub">${esc(PROV_COMMON)}</p>`}<p class="sub">Utan synk fungerar appen ändå, men bara på en enhet. Exportera då en säkerhetskopia ibland.</p>`);
   $('#sNow').onclick=loginAndSync;
   const o=$('#sOut');if(o)o.onclick=()=>{P.logout();syncErr='';syncUI();renderSyncBox()};
   b.querySelectorAll('[data-prov]').forEach(x=>x.onclick=()=>{if(x.dataset.prov===P.id)return;ls.set('fd_provider',x.dataset.prov);syncErr='';
@@ -1787,28 +1800,14 @@ $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try
 {const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
  $('#installInfo').textContent=standalone?'Du använder redan den installerade appen.':ios?'På iPhone: tryck på dela-knappen i Safari och välj Lägg till på hemskärmen.':'Finns ingen knapp här: använd webbläsarens meny och välj Installera app eller Lägg till på startskärmen.'}
 
-/* ---------- fel, tips och önskemål ---------- */
+/* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
 {
-  let fbType='Fel';
-  const ver=()=>(document.querySelector('#tab-sync p.sub:last-of-type')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
-  const tech=()=>`Appversion: ${ver()}\nWebbläsare: ${navigator.userAgent}\nSkärm: ${screen.width}×${screen.height}, fönster ${innerWidth}×${innerHeight}\nInstallerad: ${matchMedia('(display-mode: standalone)').matches||navigator.standalone?'ja':'nej'} · Online: ${navigator.onLine?'ja':'nej'}`;
-  const compose=()=>{const t=$('#fbTitle').value.trim(),d=$('#fbText').value.trim();
-    return {title:`[${fbType}] ${t||'(ingen rubrik)'}`,body:`${d||'(ingen beskrivning)'}${$('#fbTech').checked?'\n\n---\n'+tech():''}`,ok:!!(t||d)}};
-  try{const dr=JSON.parse(ls.get('fd_fbdraft')||'{}');if(dr.t)$('#fbTitle').value=dr.t;if(dr.d)$('#fbText').value=dr.d;if(dr.y)fbType=dr.y}catch{}
-  const seg=()=>document.querySelectorAll('[data-fbt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fbt===fbType));seg();
-  const save=()=>ls.set('fd_fbdraft',JSON.stringify({t:$('#fbTitle').value,d:$('#fbText').value,y:fbType}));
-  document.querySelectorAll('[data-fbt]').forEach(b=>b.onclick=()=>{fbType=b.dataset.fbt;seg();save()});
-  $('#fbTitle').oninput=save;$('#fbText').oninput=save;
-  const done=()=>{ls.del('fd_fbdraft');$('#fbInfo').textContent='Tack! Rubrik och text ligger kvar tills du rensar dem, om du vill skicka igen.'};
-  $('#fbMail').hidden=!FEEDBACK_EMAIL;
-  if(FEEDBACK_EMAIL)$('#fbInfo').textContent='Via GitHub skapas ett ärende som syns för alla (kräver GitHub-konto). Med e-post öppnas ditt e-postprogram med texten ifylld.';
-  $('#fbGit').onclick=()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
-    const url=`https://github.com/${FEEDBACK_REPO}/issues/new?title=${encodeURIComponent(c.title)}&body=${encodeURIComponent(c.body)}&labels=${encodeURIComponent(fbType==='Fel'?'bug':'enhancement')}`;
-    window.open(url,'_blank','noopener');done()};
-  $('#fbMail').onclick=()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
-    location.href=`mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent('Metedagboken: '+c.title)}&body=${encodeURIComponent(c.body)}`;done()};
-  $('#fbCopy').onclick=async()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
-    try{await navigator.clipboard.writeText(c.title+'\n\n'+c.body);toast('Texten är kopierad')}catch{toast('Kunde inte kopiera. Markera texten och kopiera själv.')}};
+  const ver=()=>(document.querySelector('#appVer')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
+  const ua=navigator.userAgent;
+  const dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':/Mac OS/.test(ua)?'Mac':'Annan enhet';
+  const br=/Edg\//.test(ua)?'Edge':/SamsungBrowser/.test(ua)?'Samsung Internet':/CriOS|Chrome\//.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'okänd webbläsare';
+  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
+  $('#fbCopy').onclick=async()=>{try{await navigator.clipboard.writeText(info());toast('Kopierat: '+info())}catch{toast(info())}};
 }
 
 /* ---------- boot ---------- */

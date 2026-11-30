@@ -212,13 +212,14 @@ const scenarios = {
   },
   async 'Fel, tips och önskemål'(b, base) {
     const { ctx, page } = await newApp(b, base);
-    await page.evaluate(() => { window.__opened = []; window.open = (u) => { window.__opened.push(u); return null; }; });
-    await page.click('[data-tab=sync]'); await page.click('[data-fbt="Önskemål"]');
-    await page.fill('#fbTitle', 'Nattprognos'); await page.fill('#fbText', 'Visa natten i prognosen');
-    await page.click('#fbGit'); await W(200);
-    const u = await page.evaluate(() => window.__opened[0] || '');
-    check('GitHub-ärende förifyllt', u.includes('/issues/new') && decodeURIComponent(u).includes('[Önskemål] Nattprognos') && decodeURIComponent(u).includes('Appversion'), u.slice(0, 120));
-    check('etikett enhancement', u.includes('labels=enhancement'));
+    await page.click('[data-tab=sync]'); await W(200);
+    const href = await page.getAttribute('#fbGroup', 'href');
+    check('länk till Facebook-gruppen', href === 'https://www.facebook.com/groups/912973525177235', href);
+    check('gruppens namn visas', (await page.textContent('#tab-sync')).includes('Metedagboken – Testning och diskussion'));
+    await page.click('#fbCopy'); await W(200);
+    const t = await page.$$eval('.toast', x => x.map(e => e.textContent).join(' '));
+    const ver = (await page.textContent('#appVer')).match(/Appversion (\S+)/)[1];
+    check('kopierad info innehåller appversion', t.includes('Metedagboken ' + ver), t);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Synk via Dropbox'(b, base) { await cloudScenario(b, base, 'dropbox'); },
