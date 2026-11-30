@@ -334,6 +334,66 @@ const scenarios = {
     check('visa alla pass igen', (await page.$$eval('#list .card', l => l.length)) > n1);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Wraps och riktmärke'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const addFish = async (spot, wraps, mark, weight) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Wrapsjön'); await page.fill('#e_spot', spot); await page.fill('#e_date', '2025-06-10');
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', weight);
+      await page.fill('.catchrow [data-k=wraps]', wraps);
+      return async () => { await page.fill('.catchrow [data-k=mark]', mark); await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    };
+    let done = await addFish('Udden', '14', 'Vänstra eken', '12,5');
+    check('meter visas medan man skriver (14 × 12 fot ≈ 51 m)', (await page.textContent('.catchrow [data-wm]')).includes('51 m'), await page.textContent('.catchrow [data-wm]'));
+    await done();
+    done = await addFish('Udden', '14', 'Vänstra eken', '9');
+    check('riktmärket föreslås från tidigare fångst', await page.$$eval('#markList option', o => o.map(x => x.value).includes('Vänstra eken')));
+    await done();
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.fill('#pWrapFt', '13'); await page.press('#pWrapFt', 'Tab'); await W(200);
+    check('wraplängd kan ändras', (await page.textContent('#pWrapM')).includes('3,96'), await page.textContent('#pWrapM'));
+    await page.click('[data-tab=pass]'); await W(200);
+    done = await addFish('Bryggan', '10', 'Bojen', '7'); await done();
+    await page.click('#list .card:has-text("Bryggan")'); await W(300);
+    check('passvyn visar wraps', (await page.textContent('#viewSheet')).includes('10 wraps mot Bojen') && (await page.textContent('#viewSheet')).includes('≈ 40 m'), await page.textContent('#viewSheet table'));
+    await page.goBack(); await W(300);
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Wrapsjön"] td:first-child'); await W(400);
+    const t = await page.textContent('.wraptab');
+    check('sammanställning per riktmärke', t.includes('Vänstra eken') && t.includes('Bojen'), t);
+    const row = await page.$$eval('.wraptab tbody tr', l => l.map(r => [...r.cells].map(c => c.textContent).join(' | ')));
+    check('två fiskar på samma riktmärke och wraps', row.some(r => r.includes('Vänstra eken') && r.includes('≈ 51 m') && r.includes('| 2 |') && r.includes('12,5 kg')), row);
+    check('tidigare fiskar behåller 12 fot', row.some(r => r.includes('Vänstra eken') && r.includes('51 m')) && row.some(r => r.includes('Bojen') && r.includes('40 m')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Riktmärke med bild och markering'(b, base) {
+    const drive = createDrive();
+    const { ctx, page } = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 } });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Wrapsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-06-10');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=wraps]', '14');
+    check('kameraknappen kräver namn först', await page.$eval('[data-mkcam]', b => b.disabled));
+    await page.fill('.catchrow [data-k=mark]', 'Vänstra eken'); await W(100);
+    await page.click('[data-mkcam]'); await W(200);
+    check('dialogen öppnas', !!(await page.$('#markDlg[open]')) && (await page.textContent('#markDlg')).includes('Vänstra eken'));
+    check('kameran används på mobilen', await page.$eval('#mkCam', i => i.getAttribute('capture') === 'environment'));
+    await page.setInputFiles('#mkPick', { name: 'sikt.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#mkImg', { timeout: 5000 });
+    check('spara kräver markering', await page.$eval('#mkSave', b => b.disabled));
+    const box = await (await page.$('#mkImg')).boundingBox();
+    await page.mouse.click(box.x + box.width * 0.25, box.y + box.height * 0.75); await W(200);
+    const pos = await page.$eval('.mkpin', e => [parseFloat(e.style.left), parseFloat(e.style.top)]);
+    check('markeringen hamnar där man tryckte', Math.abs(pos[0] - 25) < 3 && Math.abs(pos[1] - 75) < 3, pos);
+    await page.click('#mkSave'); await W(400);
+    check('miniatyr visas vid fisken', !!(await page.$('.catchrow .mkthumb img')));
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar miniatyren', !!(await page.$('#viewSheet .mkthumb'))); await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Wrapsjön"] td:first-child'); await W(400);
+    await page.click('.wraptab .mkthumb'); await W(300);
+    check('bilden kan visas från vattendraget', !!(await page.$('#markDlg[open] .mkpin')) && !(await page.$('#mkSave')));
+    await page.click('#mkCancel'); await W(200);
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('#syncPill'); await W(2500);
+    const j = drive.json() || { passes: [] }, mk = j.passes.find(x => x.kind === 'mark');
+    check('riktmärket och bilden synkas', !!mk && mk.name === 'Vänstra eken' && [...drive.files.values()].some(f => f.name.includes(mk.photos[0])), mk);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

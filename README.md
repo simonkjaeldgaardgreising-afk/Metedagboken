@@ -3,7 +3,7 @@
 Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (mobil och dator) och består av en enda fil, `index.html`.
 
 - **Pass**: vattendrag, swim, datum (även flera dygn), tid, målart, metod, bete och rigg, vattentemperatur, egen väderanteckning och anteckningar.
-- **Fångst**: art, antal, längd, vikt, dag och tid, bete, notering och flera bilder per fisk.
+- **Fångst**: art, antal, längd, vikt, dag och tid, bete, wraps och riktmärke (med bild från kastplatsen och markering), notering och flera bilder per fisk.
 - **Väder i efterhand** från Open-Meteo för passets tid och plats (historik från 1940), plus månfas.
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
 - **Mäskning**: datum och tid, beten och mängder, metod, avstånd, djup, karta och bilder. Kopplas till passen efteråt.
