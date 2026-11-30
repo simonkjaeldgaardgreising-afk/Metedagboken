@@ -24,7 +24,7 @@ const VALKOMMEN={
   ],
 };
 const NYHET={
-  id:'2026-12-03e',
+  id:'2026-12-03f',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -32,6 +32,7 @@ const NYHET={
     '<b>Synka med Dropbox</b> i stället för Google. Du förblir inloggad och slipper logga in igen varje timme. Under Synk &amp; backup finns en jämförelse av alternativen.',
     '<b>Facebook-gruppen</b> Metedagboken – Testning och diskussion är platsen för frågor, fel och idéer. Knappen <b>Kopiera appversion och enhet</b> under Synk &amp; backup hjälper dig att beskriva ett fel.',
     '<b>Prognosen</b> visar nu även natten, och vikter visas alltid exakt som du skrivit dem.',
+    '<b>Fiskar utan fångstdag</b>: i flerdygnspass märks fiskar som saknar dag med "dag saknas", och under Pass kan du visa bara de passen och fylla i dagen.',
     '<b>Rättat</b>: diagrammet på passkorten kunde ritas för smalt så att texten klipptes av.',
     'Välkomstinformationen finns kvar under <b>Inställningar</b>.',
   ],
@@ -371,6 +372,17 @@ function tlScrollTo(y){if(!TL)return;const c=tlAt(y);if(!c)return;window.scrollT
 /* Vattendrag utan position: en samlad påminnelse i stället för text på varje pass */
 const missingPos=()=>{const m={};for(const p of passes){if(p.pbOnly||p.sample||p.lat!=null)continue;const w=p.water||'Okänt';(m[w]=m[w]||[]).push(p)}
   return Object.entries(m).filter(([w])=>!passes.some(p=>p.water===w&&p.lat!=null)).map(([w,ps])=>({w,n:ps.length})).sort((a,b)=>b.n-a.n)};
+/* Flerdygnspass där en fisk saknar fångstdag */
+const isMulti=p=>!!(p.dateEnd&&p.dateEnd>p.date);
+const noDay=p=>isMulti(p)&&!p.pbOnly?(p.catches||[]).filter(c=>c.species&&!c.date):[];
+function dayNote(){
+  const el=$('#dayNote');if(!el)return;
+  const L=passes.filter(p=>noDay(p).length),n=L.reduce((t,p)=>t+noDay(p).length,0);
+  if(ui.noDay){el.innerHTML=`<div class="notice"><span>Visar <b>${L.length}</b> pass där ${n} ${n===1?'fisk':'fiskar'} saknar fångstdag. Öppna passet, tryck Redigera och välj dag på fisken.</span><button class="btn small" id="dayAll">Visa alla pass</button></div>`;$('#dayAll').onclick=()=>{ui.noDay=false;renderList()};return}
+  if(!L.length){el.innerHTML='';return}
+  el.innerHTML=`<div class="notice"><span>${n} ${n===1?'fisk':'fiskar'} i ${L.length} flerdygnspass saknar fångstdag.</span><button class="btn small" id="dayShow">Visa dem</button></div>`;
+  $('#dayShow').onclick=()=>{ui.noDay=true;renderList();window.scrollTo({top:$('#list').offsetTop-120,behavior:'smooth'})};
+}
 function posNote(){
   const el=$('#posNote');const miss=missingPos();const n=miss.reduce((t,x)=>t+x.n,0);
   const key=miss.length+'|'+n;
@@ -437,10 +449,10 @@ function openBaitClean(q){
 }
 function renderList(){
   const q=ui.q.toLowerCase();
-  let L=passes.filter(p=>(!ui.water||p.water===ui.water)&&(!ui.species||(p.catches||[]).some(c=>c.species===ui.species))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
+  let L=passes.filter(p=>(!ui.noDay||noDay(p).length)&&(!ui.water||p.water===ui.water)&&(!ui.species||(p.catches||[]).some(c=>c.species===ui.species))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
   const key=p=>p.date+(p.start||'');
   L.sort({new:(a,b)=>key(b).localeCompare(key(a)),old:(a,b)=>key(a).localeCompare(key(b)),most:(a,b)=>nCatch(b)-nCatch(a),big:(a,b)=>biggest(b)-biggest(a)}[ui.sort]);
-  posNote();
+  posNote();dayNote();
   const el=$('#list');
   if(!L.length){el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;buildTimeline();return}
   el.innerHTML=L.map(p=>{
@@ -451,7 +463,7 @@ function renderList(){
       <div><h3>${esc(p.water||'Okänt vatten')}${p.spot?` <small>· ${esc(p.spot)}</small>`:''}${p.sample?'<span class="ex">exempel</span>':''}${p.pbOnly?'<span class="ex">rekordlista</span>':''}</h3>
         <div class="meta">${[p.start&&p.end?esc(p.start)+'–'+esc(p.end):esc(p.start||''),d2?(Math.round((d2-d)/864e5)+' natt'+(d2-d>864e5*1.5?'er':'')):'',p.target?'Mål: '+esc(p.target):'',masksBefore(p,7).length?'Förmäskat':'',esc(p.method||''),p.waterTemp!=null?'Vatten '+fmt(p.waterTemp)+'°':''].filter(Boolean).join(' · ')}</div>
         ${prefs.wx?wxLine(p):''}
-        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
+        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}${d2&&c.species&&!c.date&&!p.pbOnly?'<span class="pb noday">dag saknas</span>':''}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
         ${(()=>{const ph=prefs.thumbs?photoIds(p):[];return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
       ${prefs.spark!=='off'?`<div class="spark" data-spark="${esc(p.id)}"></div>`:''}
@@ -1654,7 +1666,7 @@ function renderCatches(){
     <label>Antal<input data-k="count" inputmode="numeric" value="${c.count>1?c.count:1}"></label>
     <label class="ln">Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
     <label class="wt">Vikt kg<input data-k="weight" inputmode="decimal" value="${c.weight??''}"></label>
-    ${multi?`<label class="dg">Dag<select data-k="cdate"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
+    ${multi?`<label class="dg">Dag<select data-k="cdate"${c.date?'':' class="miss"'} onchange="this.classList.toggle('miss',!this.value)"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
     <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>

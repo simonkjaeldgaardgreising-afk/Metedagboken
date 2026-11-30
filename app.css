@@ -71,6 +71,8 @@ body.has-tl #list{padding-right:96px}
 .wx span{white-space:nowrap}
 .wx .miss{color:var(--fly)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+.catchrow select.miss{border-color:var(--fly);outline:1px dashed var(--fly)}
+.pb.noday{background:transparent;border:1px dashed var(--fly);color:var(--fly)}
 .chip{background:var(--soft);border-radius:14px;padding:3px 10px;font-size:14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px 0;max-width:100%}
 .chip .pb{white-space:nowrap}
 .blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:6px;margin-top:12px}

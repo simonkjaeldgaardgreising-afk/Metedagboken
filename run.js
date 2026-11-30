@@ -245,7 +245,7 @@ const scenarios = {
     // befintlig användare med en ny nyhet
     await page.evaluate(() => localStorage.setItem('fd_news', 'gammal')); await page.reload(); await W(500);
     check('ny nyhet visas för befintliga användare', !!(await page.$('#welcome[open]')) && (await page.textContent('#welcome')).includes('Nytt i Metedagboken') && (await page.textContent('#welcome')).includes('På gång'));
-    await page.click('#wClose'); await page.reload(); await W(500);
+    await page.click('#wClose'); await W(300); await page.reload(); await W(1000);
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.click('[data-tab=installn]'); await page.click('#pWelcome'); await W(200);
     check('kan öppnas igen från Inställningar', (await page.textContent('#welcome')).includes('Välkommen'));
@@ -312,6 +312,26 @@ const scenarios = {
     check('reggagränsen används för stor fisk', (await page.textContent('.wwins')).includes('minst 12 kg (regga)'), await page.textContent('.wwins'));
     await page.selectOption('#wwater', { index: 1 }); await W(200);
     check('filter på vatten', await page.$$eval('.wseg', l => l.length) > 0);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Sök fiskar utan fångstdag'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=pass]'); await W(300);
+    const expected = fixtures().passes.filter(p => p.dateEnd && p.dateEnd > p.date && !p.pbOnly && p.catches.some(c => c.species && !c.date));
+    check('notis om saknad fångstdag', (await page.textContent('#dayNote')).includes('saknar fångstdag'), await page.textContent('#dayNote'));
+    await page.click('#dayShow'); await W(300);
+    const n0 = await page.$$eval('#list .card', l => l.length);
+    check('filtret visar rätt pass', n0 === expected.length, n0 + ' av ' + expected.length);
+    check('fisken märks "dag saknas"', await page.$$eval('#list .card', l => l.every(c => c.textContent.includes('dag saknas'))));
+    await page.click('#list .card'); await W(300); await page.click('#vEdit'); await W(300);
+    check('tom dag markeras i redigeringen', await page.$$eval('select[data-k=cdate].miss', l => l.length) > 0);
+    for (const sel of await page.$$('select[data-k=cdate].miss')) await sel.selectOption({ index: 1 });
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(400); }
+    const n1 = await page.$$eval('#list .card', l => l.length);
+    check('passet försvinner från listan när dagen är satt', n1 === n0 - 1, n0 + ' -> ' + n1);
+    await page.click('#dayAll'); await W(300);
+    check('visa alla pass igen', (await page.$$eval('#list .card', l => l.length)) > n1);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Vikter visas exakt'(b, base) {
