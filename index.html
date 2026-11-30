@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="app.css?v=2026-12-03h">
+<link rel="stylesheet" href="app.css?v=2026-12-03i">
 </head>
 <body>
 <header class="top">
@@ -44,6 +44,7 @@
     <button role="tab" data-tab="stats">Statistik</button>
     <button role="tab" data-tab="vatten">Vattendrag</button>
     <button role="tab" data-tab="rekord">Personliga rekord</button>
+    <button role="tab" data-tab="indiv">Individer</button>
     <button role="tab" data-tab="sync">Synk & backup</button>
     <button role="tab" data-tab="installn">Inställningar</button>
   </nav>
@@ -112,6 +113,11 @@
     </div>
   </section>
 
+  <section id="tab-indiv" hidden>
+    <div class="scope" style="margin-top:14px"><select id="iwater" aria-label="Vattendrag"></select><select id="ispecies" aria-label="Art"></select><select id="isort" aria-label="Sortering"><option value="recent">Senast fångad</option><option value="most">Flest fångster</option><option value="big">Tyngst</option><option value="name">Namn</option></select></div>
+    <div id="indivList"></div>
+  </section>
+
   <section id="tab-sync" hidden>
     <div style="max-width:720px;padding:6px 0 60px">
       <h2 class="sec">Synk mellan mobil och dator</h2>
@@ -164,7 +170,7 @@
       <p><b>Hittat ett fel eller har en idé?</b> Berätta i vår Facebook-grupp <b>Metedagboken – Testning och diskussion</b>. Där kan du ställa frågor, dela tips och följa vad som är på gång.</p>
       <div class="row"><a class="btn primary" id="fbGroup" href="https://www.facebook.com/groups/912973525177235" target="_blank" rel="noopener">Gå till Facebook-gruppen</a><button type="button" class="btn" id="fbCopy">Kopiera appversion och enhet</button></div>
       <p class="sub" id="fbInfo">Gruppen är privat: tryck <b>Gå med</b> så godkänns du. Skriv gärna vilken appversion och vilken telefon eller dator du använder när du rapporterar ett fel. Knappen ovan kopierar det åt dig, så klistrar du bara in det i inlägget.</p>
-      <p class="sub" id="appVer">Appversion 2026-12-03h · synk via Google Drive eller Dropbox, offline</p>
+      <p class="sub" id="appVer">Appversion 2026-12-03i · synk via Google Drive eller Dropbox, offline</p>
     </div>
   </section>
 </main>
@@ -183,8 +189,11 @@
 <datalist id="methodList"><option>Fluga</option><option>Spinn</option><option>Mete</option><option>Jerk</option><option>Trolling</option><option>Pimpel</option><option>Vertikal</option><option>Haspel</option></datalist>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<dialog id="indDlg" class="welcome inddlg" aria-labelledby="indTitle"><div id="indBody"></div></dialog>
+<dialog id="indView" class="welcome indview" aria-labelledby="ivTitle"><div id="ivBody"></div></dialog>
+<dialog id="cmpDlg" class="welcome cmpdlg" aria-label="Jämför bilder"><div id="cmpBody"></div></dialog>
 <dialog id="markDlg" class="welcome markdlg" aria-labelledby="mkTitle"><div id="mkBody"></div></dialog>
 <dialog id="welcome" class="welcome" aria-labelledby="wTitle"><div id="wBody"></div></dialog>
-<script src="app.js?v=2026-12-03h"></script>
+<script src="app.js?v=2026-12-03i"></script>
 </body>
 </html>
