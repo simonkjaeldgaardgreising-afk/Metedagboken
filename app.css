@@ -72,6 +72,14 @@ body.has-tl #list{padding-right:96px}
 .wx .miss{color:var(--fly)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .markdlg{max-width:720px}
+.wvtitle{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wvtitle .btn{margin-bottom:6px}
+.wrlab{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.wrlab input{font:inherit;font-weight:400;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+dialog.welcome{position:fixed}
+.dlgx{position:sticky;top:8px;float:right;margin:8px 8px -44px 0;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.dlgx:hover{background:var(--soft)}
+.welcome h2{padding-right:40px}
 .inddlg,.indview{max-width:760px}
 .cmpdlg{max-width:1100px;width:calc(100% - 20px)}
 #indBody,#ivBody,#cmpBody{padding:20px 20px 16px}
@@ -118,7 +126,8 @@ body.has-tl #list{padding-right:96px}
 .icard{display:flex;gap:12px;text-align:left;font:inherit;color:inherit;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;align-items:center}
 .icard .iph{width:96px;height:72px}
 .icb{display:flex;flex-direction:column;gap:2px;min-width:0}
-.ivhead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ivhead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-right:44px}
+.ivhead h2{padding-right:0}
 .ivnotes{margin:8px 0}
 .ivform{display:grid;gap:8px;margin:10px 0;padding:12px;border-radius:12px;background:var(--soft)}
 .ivform label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}

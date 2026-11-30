@@ -24,7 +24,7 @@ const VALKOMMEN={
   ],
 };
 const NYHET={
-  id:'2026-12-03j',
+  id:'2026-12-03m',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -34,6 +34,9 @@ const NYHET={
     '<b>Prognosen</b> visar nu även natten, och vikter visas alltid exakt som du skrivit dem.',
     '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
     '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
+    '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
+    '<b>Popup-fönster</b> stängs nu genom att trycka utanför dem eller på ✕ i hörnet.',
+    '<b>Sidan på fiskbilden fastställs automatiskt</b> om du har lagt in en Anthropic-nyckel. Gamla bilder kan märkas på en gång under Inställningar.',
     '<b>AI-jämförelse (frivillig)</b>: har du ett eget konto hos Anthropic kan Claude jämföra fjällmönster och kännetecken åt dig. Lägg in din nyckel under Inställningar. Kostnaden dras från ditt eget konto.',
     '<b>Bild på riktmärket</b>: ta en bild från där du kastar och markera riktmärket i bilden, så hittar du samma kastlinje nästa gång. Bilden visas vid fisken och under Vattendrag.',
     '<b>Wraps</b>: ange antal wraps och riktmärke på fisken, så ser du under Vattendrag vilka avstånd som ger fisk i varje swim. Under Inställningar väljer du hur långt ett wrap är (standard 12 fot).',
@@ -701,6 +704,38 @@ function bindWheel(D,mode){
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
 }
 
+/* ---------- byt namn på vatten eller slå ihop två ---------- */
+const allWaters=()=>[...new Set(all.filter(x=>!x.deleted&&x.water).map(x=>x.water.trim()))].sort((a,b)=>a.localeCompare(b,'sv'));
+function openWaterRename(w){
+  const d=$('#markDlg');if(d.open)d.close();
+  const recs=all.filter(x=>!x.deleted&&x.water===w);
+  const cnt=k=>recs.filter(x=>(x.kind||'')===k).length;
+  const parts=[[cnt(''),'pass'],[cnt('mask'),'mäskningar'],[cnt('swim'),'swims'],[cnt('indiv'),'individer'],[cnt('mark'),'riktmärken']].filter(x=>x[0]).map(x=>x.join(' ')).join(', ');
+  $('#mkBody').innerHTML=`<h2 tabindex="-1" autofocus>Byt namn på ${esc(w)}</h2>
+    <p class="sub" style="margin:0 0 12px">${parts||'Inget sparat'} hör till vattnet.</p>
+    <label class="wrlab">Nytt namn<input id="wrName" list="wrList" value="${esc(w)}" autocomplete="off"></label>
+    <datalist id="wrList">${allWaters().filter(x=>x!==w).map(x=>`<option value="${esc(x)}">`).join('')}</datalist>
+    <p class="sub" id="wrInfo">Skriv rätt namn. Väljer du ett vatten som redan finns slås de ihop.</p>
+    <div class="row wbtns"><button type="button" class="btn" id="wrCancel">Avbryt</button><button type="button" class="btn primary" id="wrGo">Byt namn</button></div>`;
+  const upd=()=>{const t=$('#wrName').value.trim(),ex=allWaters().find(x=>x!==w&&normS(x)===normS(t));
+    $('#wrGo').textContent=ex?'Slå ihop':'Byt namn';$('#wrGo').disabled=!t||t===w;
+    $('#wrInfo').innerHTML=ex?`<b>${esc(ex)}</b> finns redan. Allt från ${esc(w)} flyttas dit, och swims med samma namn slås ihop. Gör bara detta om det verkligen är samma vatten.`:'Skriv rätt namn. Väljer du ett vatten som redan finns slås de ihop.'};
+  $('#wrName').oninput=upd;upd();
+  $('#wrCancel').onclick=()=>d.close();
+  $('#wrGo').onclick=async()=>{const t0=$('#wrName').value.trim();if(!t0||t0===w)return;const ex=allWaters().find(x=>x!==w&&normS(x)===normS(t0)),to=ex||t0;
+    if(ex&&!confirm(`Slå ihop ${w} med ${ex}? Det går inte att ångra automatiskt.`))return;
+    const now=new Date().toISOString();let n=0;
+    for(const r of all.filter(x=>!x.deleted&&x.water===w)){
+      if(r.kind==='swim'){const tgt=all.find(x=>!x.deleted&&x.kind==='swim'&&x.water===to&&normS(x.name)===normS(r.name));
+        if(tgt){tgt.photos=[...(tgt.photos||[]),...(r.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];if(tgt.lat==null&&r.lat!=null){tgt.lat=r.lat;tgt.lon=r.lon;if(r.area)tgt.area=r.area}
+          if(r.notes&&!(tgt.notes||'').includes(r.notes))tgt.notes=[tgt.notes,r.notes].filter(Boolean).join('\n\n');tgt.updatedAt=now;await put('passes',tgt);
+          const t={id:r.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==r.id).concat(t);continue}}
+      r.water=to;r.updatedAt=now;await put('passes',r);n++}
+    for(const k of ['water','sWater','pWater','mWater','aWater','iWater','wWater'])if(ui[k]===w)ui[k]=to;
+    refresh();autoSync();d.close();toast(ex?`${w} slogs ihop med ${to}`:`Bytte namn till ${to}`);render();openWaterView(to)};
+  if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+
 /* ---------- individer och återfångster ---------- */
 /* En individ (kind 'indiv') är en enskild fisk. Fångster kopplas med c.indiv. Varje fiskbild
    kan märkas med vilken sida som syns (c.sides[bild] = 'V' eller 'H'), eftersom fjällmönstret
@@ -719,7 +754,7 @@ async function newIndiv(name,c,p){const rec={id:uid(),kind:'indiv',name:name.tri
 /* Kandidater: samma art, helst samma vatten, ordnade efter hur rimlig vikten är och hur nyligen fisken fångades */
 function indivCandidates(c,p){
   const sp=baseName(c.species||'').toLowerCase();
-  return indivs.filter(i=>baseName(i.species||'').toLowerCase()===sp).map(i=>{const st=indivStats(i.id);
+  return indivs.filter(i=>baseName(i.species||'').toLowerCase()===sp&&normS(i.water)===normS(p.water)).map(i=>{const st=indivStats(i.id);
     const sameW=normS(i.water)===normS(p.water);
     let wd=.5;if(c.weight!=null&&st.lastW!=null)wd=Math.abs(c.weight-st.lastW)/Math.max(st.lastW,.1);
     const days=st.last?Math.abs((new Date(p.date||todayStr())-new Date(st.last.d))/864e5):9999;
@@ -740,7 +775,7 @@ function openIndPick(c,p,done){
       <p class="sub" style="margin:0 0 10px">${esc(c.species||'')}${c.weight!=null?', '+fmt(c.weight,3)+' kg':''}${c.length!=null?', '+fmt(c.length)+' cm':''} · ${esc(p.water||'')}${p.date?' · '+esc(p.date):''}</p>
       <div class="iphs">${myPh.length?myPh.slice(0,3).map(x=>photoTile(x)).join(''):'<p class="sub">Fisken har inga bilder. Lägg till en bild på hela sidan så blir det lättare att känna igen den.</p>'}</div>
       ${claudeKey()&&myPh.length&&cands.length?`<div class="aibox"><button type="button" class="btn" id="indAI">🔍 Jämför med AI</button><span class="sub" id="aiStatus">${ai?esc(ai.note||''):'Claude jämför fjällmönster och kännetecken mot de mest troliga individerna. Debiteras ditt Anthropic-konto.'}</span>${ai&&ai.summary?`<p class="aisum">${esc(ai.summary)}</p>`:''}${ai&&ai.photoAdvice?`<p class="sub">📸 ${esc(ai.photoAdvice)}</p>`:''}</div>`:''}
-      <h3 class="wsub">${cands.length?'Möjliga individer':'Inga individer av arten ännu'}</h3>
+      <h3 class="wsub">${cands.length?'Möjliga individer i '+esc(p.water||'vattnet'):'Inga individer av arten i '+esc(p.water||'vattnet')+' ännu'}</h3>
       <div class="icands">${order.slice(0,12).map(({i,st,sameW})=>{const m=aiFor(i.id),ph=indivPhotos(i.id,myPh[0]?.side)[0];
         return `<div class="icand${c.indiv===i.id?' sel':''}">${photoTile(ph)}<div class="icinfo"><b>${esc(i.name)}</b>${sameW?'':` <span class="sub">· ${esc(i.water||'')}</span>`}<br><span class="sub">${st.n} ${st.n===1?'fångst':'fångster'}${st.last?' · senast '+esc(st.last.d)+(st.lastW!=null?', '+fmt(st.lastW,3)+' kg':''):''}</span>${wChange(c,st)}
           ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}</div>
@@ -803,10 +838,10 @@ async function anthropicClient(){
   return new anthropicMod({apiKey:claudeKey(),dangerouslyAllowBrowser:true,maxRetries:1,timeout:180000});
 }
 /* Bilden skalas ned till högst 1568 px på längsta sidan, vilket räcker för fjällmönster */
-async function photoB64(id){
-  const p=await getOne('photos',id);if(!p)return null;
-  const bmp=await createImageBitmap(p.blob).catch(()=>null);if(!bmp)return null;
-  const k=Math.min(1,1568/Math.max(bmp.width,bmp.height));const cv=document.createElement('canvas');cv.width=Math.round(bmp.width*k);cv.height=Math.round(bmp.height*k);
+async function photoB64(id,max=1568){
+  const blob=(E&&E.newBlobs&&E.newBlobs.get(id))||(await getOne('photos',id))?.blob;if(!blob)return null;
+  const bmp=await createImageBitmap(blob).catch(()=>null);if(!bmp)return null;
+  const k=Math.min(1,max/Math.max(bmp.width,bmp.height));const cv=document.createElement('canvas');cv.width=Math.round(bmp.width*k);cv.height=Math.round(bmp.height*k);
   cv.getContext('2d').drawImage(bmp,0,0,cv.width,cv.height);
   return cv.toDataURL('image/jpeg',.88).split(',')[1];
 }
@@ -840,11 +875,18 @@ async function aiIdentify(c,p,myPh,cands){
 }
 async function aiCall(content,ids){
   content.push({type:'text',text:`Bedöm varje kandidat (${ids.map(x=>x[0]).join(', ')}) och svara enligt schemat. Ange kandidaten med dess etikett, t.ex. "K1".`});
+  const {j,usd,tokens}=await aiRequest({system:AI_SYSTEM,content,schema:AI_SCHEMA,effort:'high',max:16000});
+  const map=Object.fromEntries(ids);
+  return {summary:j.summary,photoAdvice:j.photoAdvice,matches:(j.matches||[]).filter(m=>map[m.candidate]).map(m=>({...m,id:map[m.candidate],score:Math.max(0,Math.min(100,Math.round(m.score)))})),
+    note:`Klart. Kostnad ungefär ${fmt(usd*11,1)} kr (${tokens.toLocaleString('sv')} tokens). Du bestämmer själv vilken fisk det är.`};
+}
+/* Ett anrop till Claude med strukturerat svar. Returnerar tolkat svar och ungefärlig kostnad i dollar. */
+async function aiRequest({system,content,schema,effort,max}){
   const client=await anthropicClient(),Anthropic=anthropicMod;
   let r;
   try{
-    r=await client.beta.messages.create({model:AI_MODEL,max_tokens:16000,betas:['server-side-fallback-2026-07-01'],fallbacks:'default',
-      output_config:{effort:'high',format:{type:'json_schema',schema:AI_SCHEMA}},system:AI_SYSTEM,messages:[{role:'user',content}]});
+    r=await client.beta.messages.create({model:AI_MODEL,max_tokens:max,betas:['server-side-fallback-2026-07-01'],fallbacks:'default',
+      output_config:{effort,format:{type:'json_schema',schema}},system,messages:[{role:'user',content}]});
   }catch(e){
     if(e instanceof Anthropic.AuthenticationError||e instanceof Anthropic.PermissionDeniedError)throw new Error('Anthropic godkände inte nyckeln. Kontrollera den under Inställningar.');
     if(e instanceof Anthropic.RateLimitError)throw new Error('För många anrop just nu, eller slut på krediter i ditt Anthropic-konto. Försök igen om en stund.');
@@ -855,18 +897,51 @@ async function aiCall(content,ids){
   if(r.stop_reason==='refusal')throw new Error('Claude avböjde att göra jämförelsen.');
   const txt=(r.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('');
   let j;try{j=JSON.parse(txt)}catch{throw new Error('Kunde inte läsa svaret från Claude. Försök igen.')}
-  const map=Object.fromEntries(ids);
   const u=r.usage||{},usd=((u.input_tokens||0)+(u.cache_creation_input_tokens||0))*4e-6+(u.cache_read_input_tokens||0)*2e-7+(u.output_tokens||0)*2e-5;
-  return {summary:j.summary,photoAdvice:j.photoAdvice,matches:(j.matches||[]).filter(m=>map[m.candidate]).map(m=>({...m,id:map[m.candidate],score:Math.max(0,Math.min(100,Math.round(m.score)))})),
-    note:`Klart. Kostnad ungefär ${fmt(usd*11,1)} kr (${((u.input_tokens||0)+(u.output_tokens||0)).toLocaleString('sv')} tokens). Du bestämmer själv vilken fisk det är.`};
+  return {j,usd,tokens:(u.input_tokens||0)+(u.output_tokens||0)};
+}
+
+/* Vilken sida av fisken syns? Avgörs av Claude på en nedskalad bild, flera bilder per anrop. */
+const SIDE_SCHEMA={type:'object',additionalProperties:false,required:['sides'],properties:{sides:{type:'array',items:{type:'object',additionalProperties:false,required:['image','side'],properties:{image:{type:'string'},side:{type:'string',enum:['V','H','okand']}}}}}};
+const SIDE_SYSTEM=`Du avgör vilken sida av en fisk som syns på fångstbilder från sportfiske. Regel: ligger eller hålls fisken med ryggen uppåt och huvudet pekar åt vänster i bilden syns fiskens vänstra sida (V). Pekar huvudet åt höger syns högra sidan (H). Om fisken ligger med buken uppåt blir det omvänt. Om bilden inte visar en fisk från sidan, visar flera fiskar som går åt olika håll, eller om du är osäker: "okand". Svara för varje bild med dess etikett.`;
+async function aiSides(ids){
+  if(!claudeKey()||!navigator.onLine||!ids.length)return {map:{},usd:0};
+  const content=[],labels=[];
+  for(const [n,id] of ids.entries()){const b=await photoB64(id,768);if(!b)continue;const l='B'+(n+1);labels.push([l,id]);content.push({type:'text',text:l+':'});content.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:b}})}
+  if(!labels.length)return {map:{},usd:0};
+  content.push({type:'text',text:`Vilken sida syns på ${labels.map(x=>x[0]).join(', ')}?`});
+  const {j,usd}=await aiRequest({system:SIDE_SYSTEM,content,schema:SIDE_SCHEMA,effort:'low',max:4000});
+  const lm=Object.fromEntries(labels),map={};
+  for(const x of j.sides||[])if(lm[x.image]&&(x.side==='V'||x.side==='H'))map[lm[x.image]]=x.side;
+  return {map,usd};
+}
+/* Nya bilder i redigeringen får sida automatiskt om man har en nyckel. Man kan alltid ändra själv. */
+async function autoSides(c,ids){
+  if(!claudeKey()||!ids.length)return;
+  try{const {map}=await aiSides(ids);if(!E||!E.p.catches.includes(c))return;let n=0;c.sides=c.sides||{};
+    for(const id of ids)if(map[id]&&!c.sides[id]&&cPhotos(c).includes(id)){c.sides[id]=map[id];n++}
+    if(n){collect();renderCatches();toast(n===1?`Sidan fastställdes: ${SIDE_LBL[map[ids.find(i=>map[i])]]}`:`Sidan fastställdes på ${n} bilder`)}}
+  catch(e){console.warn('Sida kunde inte fastställas',e)}
+}
+/* Märk sida på alla sparade fiskbilder som saknar det */
+const photosWithoutSide=()=>{const L=[];for(const p of passes)if(!p.sample)for(const c of p.catches||[])for(const id of cPhotos(c))if(!(c.sides||{})[id])L.push({p,c,id});return L};
+async function fillSides(btn,st){
+  const L=photosWithoutSide();if(!L.length)return;btn.disabled=true;let done=0,set=0,usd=0;
+  try{for(let i=0;i<L.length;i+=10){const part=L.slice(i,i+10);st.textContent=`Tittar på bild ${i+1}–${Math.min(i+10,L.length)} av ${L.length}…`;
+      const r=await aiSides(part.map(x=>x.id));usd+=r.usd;const touched=new Set();
+      for(const x of part)if(r.map[x.id]){x.c.sides=x.c.sides||{};x.c.sides[x.id]=r.map[x.id];touched.add(x.p);set++}
+      const now=new Date().toISOString();for(const p of touched){p.updatedAt=now;await put('passes',p)}done+=part.length}
+    st.textContent=`Klart. ${set} av ${done} bilder fick en sida, resten var osäkra. Kostnad ungefär ${fmt(usd*11,1)} kr.`;}
+  catch(e){st.innerHTML=`<span class="err">${esc(e.message)}</span>`}
+  refresh();autoSync();btn.disabled=false;
 }
 
 /* Leta efter samma individ bland andra fångster: individens bilder är FRÅGAN, fångsterna kandidater */
 function recapCandidates(i){
   const sp=baseName(i.species||'').toLowerCase(),st=indivStats(i.id),L=[];
-  for(const p of passes)if(!p.pbOnly)for(const c of p.catches||[])if(!c.indiv&&cPhotos(c).length&&baseName(c.species||'').toLowerCase()===sp&&!(c.count>1)){
+  for(const p of passes)if(!p.pbOnly&&normS(p.water)===normS(i.water))for(const c of p.catches||[])if(!c.indiv&&cPhotos(c).length&&baseName(c.species||'').toLowerCase()===sp&&!(c.count>1)){
     const wd=c.weight!=null&&st.lastW!=null?Math.abs(c.weight-st.lastW)/Math.max(st.lastW,.1):.5;
-    L.push({p,c,d:catchDate(c,p),score:(normS(p.water)===normS(i.water)?0:2)+Math.min(wd,1.5)})}
+    L.push({p,c,d:catchDate(c,p),score:Math.min(wd,1.5)})}
   return L.sort((a,b)=>a.score-b.score||b.d.localeCompare(a.d));
 }
 async function aiFindRecaptures(i,batch){
@@ -922,10 +997,10 @@ function openIndView(id){
       <h3 class="wsub">Fångster</h3><div class="scroll"><table><thead><tr><th>Datum</th><th>Vikt</th><th>Längd</th><th>Swim</th><th>Bete</th></tr></thead><tbody>${L.map((x,n)=>{const pw=n?L.slice(0,n).reverse().find(y=>y.c.weight!=null):null;const dw=pw&&x.c.weight!=null?x.c.weight-pw.c.weight:null;
         return `<tr data-ivp="${esc(x.p.id)}"><td class="n">${esc(x.d)}</td><td class="n">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'–'}${dw!=null?` <span class="${dw>=0?'up':'down'}">${dw>=0?'+':''}${fmt(dw,3)}</span>`:''}</td><td class="n">${x.c.length!=null?fmt(x.c.length)+' cm':'–'}</td><td>${esc(x.p.spot||'–')}</td><td>${esc(x.c.bait||'')}</td></tr>`}).join('')}</tbody></table></div>
       ${['V','H',''].filter(s=>byS[s].length).map(s=>`<h3 class="wsub">${s?SIDE_LBL[s]+' sida':'Bilder utan angiven sida'}</h3><div class="iphs">${byS[s].map(ph=>photoTile(ph)).join('')}</div>`).join('')}
-      ${(()=>{const rc=recapCandidates(i);if(!rc.length)return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3><p class="sub">Det finns inga andra ${esc((i.species||'fiskar').toLowerCase())} med bild som inte redan är kopplade till en individ.</p>`;
+      ${(()=>{const rc=recapCandidates(i);if(!rc.length)return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3><p class="sub">Det finns inga andra ${esc((i.species||'fiskar').toLowerCase())} med bild i ${esc(i.water||'samma vatten')} som inte redan är kopplade till en individ.</p>`;
         const aiOn=claudeKey()&&indivPhotos(id).length,res=RS.res,shown=RS.res?rc.filter(x=>RS.res[x.c.id]).sort((a,b)=>RS.res[b.c.id].score-RS.res[a.c.id].score):rc.slice(0,RS.limit);
         return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3>
-        <p class="sub" style="margin:0 0 8px">${rc.length} ${rc.length===1?'fångst':'fångster'} av samma art med bild är inte kopplade till någon individ.${aiOn?'':(claudeKey()?' Lägg till en bild på individen för att kunna söka med AI.':' Med en egen Anthropic-nyckel (Inställningar) kan AI leta åt dig.')}</p>
+        <p class="sub" style="margin:0 0 8px">${rc.length} ${rc.length===1?'fångst':'fångster'} av samma art med bild i ${esc(i.water||'samma vatten')} är inte kopplade till någon individ.${aiOn?'':(claudeKey()?' Lägg till en bild på individen för att kunna söka med AI.':' Med en egen Anthropic-nyckel (Inställningar) kan AI leta åt dig.')}</p>
         ${aiOn?`<div class="aibox"><div class="row"><button type="button" class="btn" id="ivAI">🔍 Sök med AI${RS.done?' bland '+Math.min(8,rc.length-RS.done)+' till':' bland de '+Math.min(8,rc.length)+' troligaste'}</button>${RS.res?'<button type="button" class="btn ghost" id="ivAIclr">Visa alla</button>':''}</div><span class="sub" id="ivAiSt">${esc(RS.note||'Claude jämför individens bilder med fångsterna, 8 åt gången. Debiteras ditt Anthropic-konto.')}</span></div>`:''}
         <div class="icands">${shown.map(x=>{const m=res&&res[x.c.id];return `<div class="icand">${photoTile({id:cPhotos(x.c)[0],side:(x.c.sides||{})[cPhotos(x.c)[0]]||''})}<div class="icinfo"><b>${esc(x.d)}</b> <span class="sub">· ${esc(x.p.water||'')}${x.p.spot?' · '+esc(x.p.spot):''}</span><br><span class="sub">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'ej vägd'}${x.c.length!=null?', '+fmt(x.c.length)+' cm':''}${x.c.bait?' · '+esc(x.c.bait):''}</span>
           ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}</div>
@@ -952,7 +1027,7 @@ function openIndView(id){
     $('#ivDel').onclick=async()=>{if(!confirm(`Ta bort ${i.name}? Fångsterna finns kvar men kopplas loss från individen.`))return;const now=new Date().toISOString();
       for(const p of passes)if((p.catches||[]).some(c=>c.indiv===id)){for(const c of p.catches)if(c.indiv===id)delete c.indiv;p.updatedAt=now;await put('passes',p)}
       const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t);refresh();d.close();autoSync();render();toast('Individen togs bort')};
-    $('#ivMerge').onclick=()=>{const others=indivs.filter(x=>x.id!==id&&baseName(x.species||'').toLowerCase()===baseName(i.species||'').toLowerCase());if(!others.length){toast('Det finns inga andra individer av samma art');return}
+    $('#ivMerge').onclick=()=>{const others=indivs.filter(x=>x.id!==id&&baseName(x.species||'').toLowerCase()===baseName(i.species||'').toLowerCase()&&normS(x.water)===normS(i.water));if(!others.length){toast('Det finns inga andra individer av samma art i samma vatten');return}
       $('#ivBody').insertAdjacentHTML('beforeend',`<div class="ivform"><label>Slå ihop ${esc(i.name)} med<select id="ivMt">${others.map(o=>`<option value="${esc(o.id)}">${esc(o.name)} (${indivStats(o.id).n} fångster)</option>`).join('')}</select></label><p class="sub">Alla fångster flyttas till den valda individen och ${esc(i.name)} tas bort.</p><div class="row"><button type="button" class="btn primary" id="ivMgo">Slå ihop</button></div></div>`);
       $('#ivMgo').onclick=async()=>{const to=$('#ivMt').value,tgt=indivs.find(x=>x.id===to);const now=new Date().toISOString();
         for(const p of passes)if((p.catches||[]).some(c=>c.indiv===id)){for(const c of p.catches)if(c.indiv===id)c.indiv=to;p.updatedAt=now;await put('passes',p)}
@@ -1011,7 +1086,6 @@ function showWelcome(kind){
   }
   $('#wClose').onclick=closeWelcome;
   d.onclose=()=>{ls.set('fd_welcome','1');if(NYHET)ls.set('fd_news',NYHET.id)};
-  d.onclick=e=>{if(e.target===d)closeWelcome()};
   if(d.showModal)d.showModal();else d.setAttribute('open','');
 }
 function closeWelcome(){const d=$('#welcome');if(d.close)d.close();else{d.removeAttribute('open');d.onclose()}}
@@ -1035,10 +1109,12 @@ function renderPrefs(){
    <div class="psect"><h3>AI-identifiering av fiskar</h3>
      <p>Har du ett konto hos <b>Anthropic</b> kan du låta AI-modellen Claude jämföra fjällmönster och kännetecken när du kopplar en fångst till en individ. Det är frivilligt och kostar ungefär 1–2 kr per jämförelse, som dras från ditt eget Anthropic-konto.</p>
      <p class="sub">Nyckeln sparas bara på den här enheten och synkas inte. Bilderna skickas direkt från enheten till Anthropic och inte till någon annan. Skapa en nyckel på console.anthropic.com under API Keys.</p>
-     <div class="row aikey"><input id="pAiKey" type="password" autocomplete="off" placeholder="${claudeKey()?'Nyckel sparad ('+esc(claudeKey().slice(0,10))+'…)':'sk-ant-…'}"><button type="button" class="btn primary" id="pAiSave">Spara</button>${claudeKey()?'<button type="button" class="btn" id="pAiDel">Ta bort</button>':''}</div></div>
+     <div class="row aikey"><input id="pAiKey" type="password" autocomplete="off" placeholder="${claudeKey()?'Nyckel sparad ('+esc(claudeKey().slice(0,10))+'…)':'sk-ant-…'}"><button type="button" class="btn primary" id="pAiSave">Spara</button>${claudeKey()?'<button type="button" class="btn" id="pAiDel">Ta bort</button>':''}</div>
+     ${claudeKey()?`<p class="sub" style="margin-top:12px">Med nyckel märks nya fiskbilder automatiskt med vilken sida av fisken som syns. ${(()=>{const n=photosWithoutSide().length;return n?`${n} sparade ${n===1?'bild saknar':'bilder saknar'} sida.</p><div class="row"><button type="button" class="btn" id="pSides">Fastställ sida på ${n===1?'bilden':'alla '+n+' bilder'}</button><span class="sub" id="pSidesSt">Ungefär ${fmt(Math.max(.1,n*.03),1)} kr.</span></div>`:'Alla sparade fiskbilder har en sida.</p>'})()}`:''}</div>
    <div class="psect"><h3>Information</h3><div class="row"><button type="button" class="btn" id="pWelcome">Visa välkomstinformationen</button>${NYHET?'<button type="button" class="btn" id="pNews">Visa senaste nytt</button>':''}</div></div>`;
   $('#pWrapFt').onchange=e=>{const v=num(e.target.value);if(v&&v>0&&v<=30){prefs.wrapFt=v;savePrefs();$('#pWrapM').textContent=`(≈ ${fmt(v*FT,2)} m)`;toast(`Ett wrap = ${fmt(v)} fot`)}else e.target.value=prefs.wrapFt};
   $('#pAiSave').onclick=()=>{const v=$('#pAiKey').value.trim();if(!v){toast('Klistra in nyckeln först');return}if(!/^sk-ant-/.test(v)){toast('Nyckeln ska börja med sk-ant-');return}ls.set('fd_claude_key',v);toast('Nyckeln sparades på den här enheten');renderPrefs()};
+  if($('#pSides'))$('#pSides').onclick=()=>fillSides($('#pSides'),$('#pSidesSt'));
   if($('#pAiDel'))$('#pAiDel').onclick=()=>{ls.del('fd_claude_key');toast('Nyckeln togs bort');renderPrefs()};
   $('#pWelcome').onclick=()=>showWelcome('welcome');if(NYHET)$('#pNews').onclick=()=>showWelcome('news');
   const demo=passes.filter(p=>p.weather&&p.weather.series).sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];
@@ -1259,7 +1335,7 @@ function openWaterView(w,selSwim){
   const shown=selSwim?list.filter(p=>normS(p.spot)===normS(selSwim)):list;
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Vattendrag</button><button class="btn primary" id="wvNewSwim">+ Nytt swim</button></div></div>
   <div class="wrap">
-    <h2 style="font-size:clamp(32px,5vw,44px);margin-top:18px">${esc(w)}</h2>
+    <div class="wvtitle"><h2 style="font-size:clamp(32px,5vw,44px);margin-top:18px">${esc(w)}</h2><button type="button" class="btn small" id="wvRename">Byt namn / slå ihop</button></div>
     <div class="kpis wv-kpis">
       <button type="button" class="kpi kbtn" data-kpi="pass"><b>${list.length}</b><span>pass, senast ${esc(list[0]?.date||'–')}</span></button>
       <button type="button" class="kpi kbtn" data-kpi="succ"${succ?'':' disabled'}><b>${list.length?pct(succ/list.length):'–'}</b><span>av passen gav fisk</span></button>
@@ -1287,6 +1363,7 @@ function openWaterView(w,selSwim){
   sh.querySelector('[data-close]').onclick=()=>navBack(()=>{closeSheets();setTab('vatten')});
   $('#wvPos').onclick=()=>{closeSheets();openWaterPos(w)};
   $('#wvNewSwim').onclick=()=>openSwimEdit(w,null);
+  $('#wvRename').onclick=()=>openWaterRename(w);
   const back=()=>openWaterView(w,selSwim);
   hydrateImgs(sh);bindMarkThumbs(sh);
   sh.querySelectorAll('.swim .drag').forEach(h=>swimDrag(h,sh,w,selSwim));
@@ -2015,9 +2092,9 @@ function renderCatches(){
   el.querySelectorAll('[data-indview]').forEach(b=>b.onclick=()=>openIndView(b.dataset.indview));
   el.querySelectorAll('[data-k=wraps]').forEach(i=>i.oninput=()=>{const v=num(i.value),m=i.closest('.catchrow').querySelector('[data-wm]');m.textContent=v!=null?'≈ '+fmt(v*prefs.wrapFt*FT,0)+' m':''});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.catchrow').dataset.id;E.p.catches=E.p.catches.filter(c=>c.id!==id);renderCatches()});
-  el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const files=[...inp.files];inp.value='';if(!files.length)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);
-    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1];const dd=info.date&&info.date.split(' ')[0];if(!c.date&&dd&&passDays(E.p).length>1&&passDays(E.p).includes(dd))c.date=dd}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id])}
-    renderCatches();showHint()});
+  el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const files=[...inp.files];inp.value='';if(!files.length)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);const added=[];
+    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1];const dd=info.date&&info.date.split(' ')[0];if(!c.date&&dd&&passDays(E.p).length>1&&passDays(E.p).includes(dd))c.date=dd}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id]);added.push(id)}
+    renderCatches();showHint();autoSides(c,added)});
   el.querySelectorAll('[data-cph]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);setCPhotos(c,cPhotos(c).filter(x=>x!==b.dataset.cph));renderCatches()});
   renderPhotos();
   hydrateImgs(el);
@@ -2427,6 +2504,16 @@ window.addEventListener('popstate',e=>{
   navRestore(d);
 });
 try{history.replaceState({fd:0},'')}catch{}
+
+/* Alla popup-fönster: stäng genom att trycka utanför, med ✕ uppe i hörnet eller med Esc */
+document.querySelectorAll('dialog').forEach(d=>{
+  d.insertAdjacentHTML('afterbegin','<button type="button" class="dlgx" aria-label="Stäng">✕</button>');
+  d.querySelector('.dlgx').addEventListener('click',()=>d.close());
+  let downOut=false;
+  d.addEventListener('pointerdown',e=>{downOut=e.target===d&&outside(e)});
+  d.addEventListener('click',e=>{if(e.target===d&&downOut&&outside(e))d.close();downOut=false});
+  function outside(e){const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom}
+});
 
 /* ---------- offline och installation ---------- */
 window.addEventListener('offline',()=>{syncUI();toast('Du är offline. Allt du sparar finns kvar och synkas när nätet kommer tillbaka.')});
