@@ -26,11 +26,12 @@ function serve() {
 
 async function newApp(browser, base, drive, opts = {}) {
   const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1200, height: 850 }, colorScheme: 'dark', ...(opts.ctx || {}) });
-  await setup(ctx, drive || createDrive());
+  await setup(ctx, drive || createDrive(), { welcome: opts.welcome });
   const page = await ctx.newPage(); page.errors = [];
   page.on('pageerror', e => page.errors.push(e.message));
   if (opts.google !== false) await page.addInitScript(() => localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'));
   await page.goto(base + '/index.html'); await page.waitForTimeout(400);
+  if (opts.welcome !== true && await page.$('#welcome[open]')) await page.click('#wClose');
   if (opts.import !== false) { await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', FIX); await page.waitForTimeout(900); }
   return { ctx, page };
 }
@@ -231,6 +232,88 @@ const scenarios = {
     check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Välkomstruta och nyheter'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, welcome: true, viewport: { width: 390, height: 844 } });
+    check('välkomstrutan visas första gången', !!(await page.$('#welcome[open]')));
+    const t = await page.textContent('#welcome');
+    check('förklarar loggning, synk och hemskärm', ['Nytt pass', 'Dropbox', 'hemskärmen', 'Facebook'].every(x => t.includes(x)));
+    check('rutan ryms på mobilen', await page.$eval('#welcome', d => d.getBoundingClientRect().right <= 390 && d.getBoundingClientRect().left >= 0));
+    await page.click('#wSync'); await W(200);
+    check('"Ställ in synk" öppnar synkfliken', !(await page.$('#welcome[open]')) && !(await page.$eval('#tab-sync', e => e.hidden)));
+    await page.reload(); await W(500);
+    check('visas inte igen', !(await page.$('#welcome[open]')));
+    // befintlig användare med en ny nyhet
+    await page.evaluate(() => localStorage.setItem('fd_news', 'gammal')); await page.reload(); await W(500);
+    check('ny nyhet visas för befintliga användare', !!(await page.$('#welcome[open]')) && (await page.textContent('#welcome')).includes('Nytt i Metedagboken') && (await page.textContent('#welcome')).includes('På gång'));
+    await page.click('#wClose'); await page.reload(); await W(500);
+    check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
+    await page.click('[data-tab=installn]'); await page.click('#pWelcome'); await W(200);
+    check('kan öppnas igen från Inställningar', (await page.textContent('#welcome')).includes('Välkommen'));
+    await page.keyboard.press('Escape'); await W(200);
+    check('stängs med Escape', !(await page.$('#welcome[open]')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Inköpslista med avbockning och synk'(b, base) {
+    const drive = createDrive();
+    const A = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 } }), page = A.page;
+    await page.click('[data-tab=shop]'); await W(200);
+    check('tom lista förklarar', (await page.textContent('#shopList')).includes('Listan är tom'));
+    for (const t of ['Tigernötter', 'Krokar storlek 6', 'Pellets']) { await page.fill('#shopIn', t); await page.press('#shopIn', 'Enter'); await W(150); }
+    const items = () => page.$$eval('#shopList li:not(.done) span', l => l.map(e => e.textContent));
+    check('tre saker i ordning', JSON.stringify(await items()) === JSON.stringify(['Tigernötter', 'Krokar storlek 6', 'Pellets']), await items());
+    check('fältet är tomt och redo för nästa', await page.$eval('#shopIn', e => e.value === '' && document.activeElement === e));
+    check('antal syns på fliken', (await page.textContent('#shopBadge')) === '3');
+    await page.fill('#shopIn', ' tigernötter '); await page.click('#shopForm button'); await W(200);
+    check('dubblett läggs inte till', (await items()).length === 3);
+    await page.check('#shopList li:has-text("Tigernötter") input'); await W(600);
+    check('avbockad flyttas till Handlat', !(await items()).includes('Tigernötter') && (await page.textContent('.sdone')).includes('Tigernötter'));
+    check('antal minskar', (await page.textContent('#shopBadge')) === '2');
+    await page.fill('#shopIn', 'Tigernötter'); await page.press('#shopIn', 'Enter'); await W(200);
+    check('handlad sak kan läggas tillbaka genom att skriva den igen', (await items()).includes('Tigernötter') && !(await page.$('.sdone')));
+    await page.check('#shopList li:has-text("Pellets") input'); await W(600);
+    await page.uncheck('.sdone li:has-text("Pellets") input'); await W(300);
+    check('urbockad kommer tillbaka', (await items()).includes('Pellets'));
+    await page.click('#shopList li:has-text("Krokar") .sdel'); await W(300);
+    check('ta bort', !(await items()).some(x => x.startsWith('Krokar')));
+    await page.check('#shopList li:has-text("Pellets") input'); await W(600); await page.click('#shopClear'); await W(300);
+    check('rensa handlat', !(await page.$('.sdone')) && (await items()).length === 1);
+    await page.reload(); await W(600); await page.click('[data-tab=shop]'); await W(200);
+    check('sparas efter omladdning', JSON.stringify(await items()) === '["Tigernötter"]');
+    check('förslag från tidigare', await page.$$eval('#shopSug option', o => o.map(x => x.value).includes('Pellets')));
+    await page.click('#syncPill'); await W(2500);
+    const B = await newApp(b, base, drive, { import: false }); await B.page.click('#syncPill'); await W(2500);
+    await B.page.click('[data-tab=shop]'); await W(200);
+    check('synkas till andra enheten', JSON.stringify(await B.page.$$eval('#shopList li:not(.done) span', l => l.map(e => e.textContent))) === '["Tigernötter"]');
+    check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
+  },
+  async 'Säsongshjul: mängd- och specimenfiske'(b, base) {
+    if (/const SHOW_WHEEL=false/.test(fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8'))) {
+      const { ctx, page } = await newApp(b, base); await page.click('[data-tab=prognos]'); await W(300);
+      check('hjulet är avstängt och dolt', await page.$eval('#wheel', e => e.hidden && !e.innerHTML));
+      check('inga sidfel', !page.errors.length, page.errors); await ctx.close(); return;
+    }
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=prognos]'); await W(300);
+    check('hjulet ritas med en ring per art', await page.$$eval('.wseg', l => l.length) === 24 * (await page.$$eval('.wwins li', l => l.length)));
+    { const t = await page.textContent('.wwins'); check('Färna och Karp finns', ['Färna', 'Karp'].every(x => t.includes(x)), t); }
+    check('bästa perioder med datum', /\d+ (jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)–\d+/.test(await page.textContent('.wwins')), await page.textContent('.wwins'));
+    check('nu-visare och mitten', (await page.textContent('#wheel svg')).includes('Nu'));
+    await page.click('[data-wmode=spec]'); await W(200);
+    check('specimenläget visar storfiskgräns', (await page.textContent('.wwins')).includes('stor = minst'));
+    check('rubrik Storfiskfönster', (await page.textContent('.wh3')) === 'Storfiskfönster');
+    await page.click('.wseg[data-ws="0"][data-wk="10"]'); await W(150);
+    check('tryck på fält visar detaljer', (await page.textContent('#wInfo')).includes('jun'), await page.textContent('#wInfo'));
+    await page.reload(); await W(600); await page.click('[data-tab=prognos]'); await W(300);
+    check('läget sparas', (await page.textContent('.wh3')) === 'Storfiskfönster');
+    // reggagräns styr vad som räknas som stor fisk
+    await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
+    await page.fill('#regPaste', 'Karp\t12 000'); await page.click('#regParse'); await page.click('#regSave'); await W(400);
+    await page.click('[data-tab=prognos]'); await W(300);
+    check('reggagränsen används för stor fisk', (await page.textContent('.wwins')).includes('minst 12 kg (regga)'), await page.textContent('.wwins'));
+    await page.selectOption('#wwater', { index: 1 }); await W(200);
+    check('filter på vatten', await page.$$eval('.wseg', l => l.length) > 0);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');
@@ -264,7 +347,7 @@ const scenarios = {
   async 'Mobil: inget hamnar utanför skärmen'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { viewport: { width: 375, height: 800 }, ctx: { isMobile: true, hasTouch: true } });
     const over = [];
-    for (const t of ['pass', 'mask', 'album', 'prognos', 'stats', 'vatten', 'rekord', 'sync']) {
+    for (const t of ['pass', 'mask', 'shop', 'album', 'prognos', 'stats', 'vatten', 'rekord', 'sync', 'installn']) {
       await page.click(`[data-tab=${t}]`); await W(250);
       const sw = await page.evaluate(() => document.documentElement.scrollWidth); if (sw > 376) over.push(t + ':' + sw);
     }

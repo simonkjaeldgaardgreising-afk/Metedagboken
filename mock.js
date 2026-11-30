@@ -22,7 +22,12 @@ function createDrive() {
     add(name, body) { const id = 'f' + (++fid); files.set(id, { id, name, body, mt: new Date().toISOString(), v: 1 }); return id; } };
 }
 
-async function setup(ctx, drive) {
+async function setup(ctx, drive, opts = {}) {
+  // Välkomstrutan och nyheten räknas som redan visade, utom i testet för just dem.
+  if (!opts.welcome) {
+    const m = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.js'), 'utf8').match(/const NYHET=\{\s*id:'([^']+)'/);
+    await ctx.addInitScript(id => { localStorage.setItem('fd_welcome', '1'); if (id) localStorage.setItem('fd_news', id); }, m ? m[1] : '');
+  }
   await ctx.route(/fonts\.g|openstreetmap|arcgisonline/, r => r.abort());
   await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.js/, r => r.fulfill({ contentType: 'text/javascript', body: LEAFLET_STUB }));
   await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.css/, r => r.fulfill({ contentType: 'text/css', body: '' }));

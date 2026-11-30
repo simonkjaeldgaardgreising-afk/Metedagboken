@@ -10,6 +10,7 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
 - **Personliga rekord och reggor** enligt Sportfiskarnas Storfiskregister (minimivikterna läggs in i appen).
+- **Inköpslista**: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Synkas mellan enheter.
 - **Album** med alla fångstbilder och en tidslinje på passlistan.
 - **Inställningar** per enhet: ljust eller mörkt tema, vad diagrammet på passkorten visar (lufttryck, temperatur, vind, moln eller nederbörd) och om väderrad och bilder visas.
 - **Synk** mellan mobil och dator via en egen appmapp i ditt Google Drive eller Dropbox, och bilder från Google Foto. Dagböckerna ligger alltid hos användaren själv.
@@ -40,6 +41,15 @@ Google visar "Google har inte verifierat appen". Välj **Avancerat → Fortsätt
 - Vid krock gäller den senast ändrade versionen av ett pass.
 - Exportera en säkerhetskopia (.json, med bilder) då och då under **Synk & backup**.
 - Prognosen är statistik på dina egna pass. Med färre än 25 pass vägs allmänna tumregler in.
+
+## Välkomstruta och nyheter
+
+Överst i `app.js` finns två textblock:
+
+- `VALKOMMEN` visas en gång för den som öppnar appen för första gången.
+- `NYHET` visas en gång för befintliga användare. Skriv nya punkter och byt `id` (t.ex. till dagens datum) så får alla se den vid nästa besök. Sätt `NYHET=null` om det inte finns något nytt.
+
+Båda kan öppnas igen under **Inställningar**.
 
 ## Filer som hör till appen
 
