@@ -96,6 +96,15 @@ body.has-tl #list{padding-right:96px}
 .spark{height:84px;position:relative}
 .spark svg{position:absolute;inset:0;width:100%;height:100%}
 .spark text{font-size:12px;fill:var(--mute)}
+.sparkmiss{margin:0;padding-top:30px;text-align:center;font-size:13px}
+.card-demo{max-width:360px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.psect{margin:22px 0}
+.psect h3{font-size:18px;margin:0 0 8px}
+.pseg{display:flex;flex-wrap:wrap;gap:6px}
+.pseg button{font:inherit;font-size:15px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.pseg button[aria-checked=true]{background:var(--lake2);border-color:var(--lake2);color:#fff;font-weight:600}
+.ptog{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ptog input{width:20px;height:20px;margin-top:3px;accent-color:var(--lake2)}
 .ex{font-size:12px;background:var(--soft);color:var(--mute);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
 .empty{text-align:center;padding:50px 10px;color:var(--mute)}
 .scroll{overflow-x:auto}

@@ -55,6 +55,12 @@ const REG_ID='settings-reglimits';
 const regSettings=()=>all.find(x=>x.id===REG_ID&&!x.deleted)||{limits:{}};
 let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false};
 try{ui.tab=ls.get('fd_tab')||'pass'}catch{}
+/* Inställningar per enhet */
+const PREF_DEF={theme:'auto',spark:'pressure',thumbs:true,wx:true};
+let prefs={...PREF_DEF};try{prefs={...PREF_DEF,...JSON.parse(ls.get('fd_prefs')||'{}')}}catch{}
+const savePrefs=()=>ls.set('fd_prefs',JSON.stringify(prefs));
+function applyTheme(){document.documentElement.style.colorScheme=prefs.theme==='auto'?'':prefs.theme;document.documentElement.dataset.theme=prefs.theme}
+applyTheme();
 
 /* ---------- EXIF (date + GPS from photos) ---------- */
 async function exifInfo(file){
@@ -128,7 +134,8 @@ function summarize(j,p){
   const idx=[];h.time.forEach((t,i)=>{if(t>=pw.from&&t<=pw.to&&h.temperature_2m[i]!=null)idx.push(i)});
   if(!idx.length)return null;
   const a=Math.max(0,idx[0]-3),b=Math.min(h.time.length-1,idx[idx.length-1]+3);
-  const series={time:h.time.slice(a,b+1),temp:h.temperature_2m.slice(a,b+1),pressure:h.pressure_msl.slice(a,b+1),from:idx[0]-a,to:idx[idx.length-1]-a};
+  const sl=k=>(h[k]||[]).slice(a,b+1);
+  const series={time:h.time.slice(a,b+1),temp:sl('temperature_2m'),pressure:sl('pressure_msl'),wind:sl('wind_speed_10m'),gust:sl('wind_gusts_10m'),cloud:sl('cloud_cover'),precip:sl('precipitation'),from:idx[0]-a,to:idx[idx.length-1]-a};
   const di=j.daily&&j.daily.time?j.daily.time.indexOf(p.date):-1;
   if(!p.start)series.approx=true;
   return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series};
@@ -267,10 +274,11 @@ function render(){
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
   document.querySelectorAll('nav.tabs button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
-  ['pass','mask','album','prognos','stats','vatten','rekord','sync'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
+  ['pass','mask','album','prognos','stats','vatten','rekord','sync','installn'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
   if(ui.tab!=='pass')buildTimeline();
   fillBaitAll();
-  ({pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync})[ui.tab]();
+  const TABFN={pass:1,mask:1,album:1,prognos:1,stats:1,vatten:1,rekord:1,sync:1,installn:1};if(!(ui.tab in TABFN)){ui.tab='pass';$('#tab-pass').hidden=false}
+  ({pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync,installn:renderPrefs})[(ui.tab in TABFN)?ui.tab:'pass']();
   syncUI();
 }
 /* ---------- tidslinje (som i Google Foto) ---------- */
@@ -401,29 +409,91 @@ function renderList(){
       <div class="dblock"><b${d2?' style="font-size:26px"':''}>${d.getDate()}${d2?'–'+d2.getDate():''}</b><span>${MON[d.getMonth()]}${d2&&d2.getMonth()!==d.getMonth()?'–'+MON[d2.getMonth()]:''} ${d.getFullYear()}</span></div>
       <div><h3>${esc(p.water||'Okänt vatten')}${p.spot?` <small>· ${esc(p.spot)}</small>`:''}${p.sample?'<span class="ex">exempel</span>':''}${p.pbOnly?'<span class="ex">rekordlista</span>':''}</h3>
         <div class="meta">${[p.start&&p.end?esc(p.start)+'–'+esc(p.end):esc(p.start||''),d2?(Math.round((d2-d)/864e5)+' natt'+(d2-d>864e5*1.5?'er':'')):'',p.target?'Mål: '+esc(p.target):'',masksBefore(p,7).length?'Förmäskat':'',esc(p.method||''),p.waterTemp!=null?'Vatten '+fmt(p.waterTemp)+'°':''].filter(Boolean).join(' · ')}</div>
-        ${wxLine(p)}
+        ${prefs.wx?wxLine(p):''}
         <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
-        ${(()=>{const ph=photoIds(p);return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
+        ${(()=>{const ph=prefs.thumbs?photoIds(p):[];return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
-      <div class="spark" data-spark="${esc(p.id)}"></div>
+      ${prefs.spark!=='off'?`<div class="spark" data-spark="${esc(p.id)}"></div>`:''}
     </article>`}).join('');
   el.querySelectorAll('.card').forEach(c=>c.onclick=()=>openView(c.dataset.id));
   el.querySelectorAll('[data-spark]').forEach(s=>drawSpark(s,passes.find(x=>x.id===s.dataset.spark)));
   hydrateImgs(el);
   buildTimeline();
 }
+/* Diagram på passkortet: användaren väljer vad som visas under Inställningar */
+const SPARK={
+  pressure:{name:'Lufttryck',key:'pressure',lbl:(s,w)=>`${fmt(s.pressure[s.to],0)} hPa${w&&w.trend!=null?' '+trendTxt(w.trend).split(' ')[0]:''}`},
+  temp:{name:'Lufttemperatur',key:'temp',lbl:s=>{const v=s.temp.slice(s.from,s.to+1).filter(x=>x!=null);return v.length?`${fmt(Math.min(...v),0)}–${fmt(Math.max(...v),0)}°`:''}},
+  wind:{name:'Vind och byar',key:'wind',lbl:s=>{const v=s.wind.slice(s.from,s.to+1).filter(x=>x!=null),g=(s.gust||[]).slice(s.from,s.to+1).filter(x=>x!=null);return v.length?`${fmt(v.reduce((x,y)=>x+y,0)/v.length,0)} m/s${g.length?` (byar ${fmt(Math.max(...g),0)})`:''}`:''}},
+  cloud:{name:'Molnighet',key:'cloud',lbl:s=>{const v=s.cloud.slice(s.from,s.to+1).filter(x=>x!=null);return v.length?`${fmt(v.reduce((x,y)=>x+y,0)/v.length,0)} % moln`:''}},
+  precip:{name:'Nederbörd',key:'precip',lbl:s=>{const t=s.precip.slice(s.from,s.to+1).reduce((x,y)=>x+(y||0),0);return t<0.1?'Uppehåll':`${fmt(t,1)} mm`}},
+};
+const sparkHas=(p,m)=>{const s=p.weather&&p.weather.series;return !!(s&&Array.isArray(s[SPARK[m].key]))};
 function drawSpark(box,p){
+  const m=SPARK[prefs.spark]?prefs.spark:'pressure',def=SPARK[m];
   const s=p.weather&&p.weather.series;
-  if(!s||!s.pressure){box.innerHTML='';return}
-  const W=box.clientWidth||220,H=box.clientHeight||84,pad=16;
-  const pr=s.pressure.filter(v=>v!=null);const lo=Math.min(...pr)-.5,hi=Math.max(...pr)+.5;
-  const n=s.time.length-1||1,x=i=>pad/2+i*(W-pad)/n,y=v=>H-18-(v-lo)/(hi-lo)*(H-34);
-  const path=s.pressure.map((v,i)=>v==null?'':(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
-  const cx=(p.catches||[]).filter(c=>c.time).map(c=>{const i=catchIdx(s,c);return i>=0?x(i):null}).filter(v=>v!=null);
-  box.innerHTML=`<svg role="img" aria-label="Lufttryck under passet"><rect x="${x(s.from)}" y="4" width="${Math.max(2,x(s.to)-x(s.from))}" height="${H-22}" fill="var(--soft)" rx="4"/>
-   <path d="${path}" fill="none" stroke="var(--lake2)" stroke-width="2.2" stroke-linejoin="round"/>
-   ${cx.map(v=>`<circle cx="${v}" cy="${H-12}" r="4" fill="var(--fly)"/>`).join('')}
-   <text x="${x(s.from)}" y="${H-1}">${esc(s.time[s.from].slice(11,16))}</text><text x="${W-4}" y="14" text-anchor="end">${fmt(s.pressure[s.to],0)} hPa</text></svg>`;
+  if(!s){box.innerHTML='';return}
+  if(!sparkHas(p,m)){box.innerHTML=`<p class="sub sparkmiss">${esc(def.name)} hämtas…</p>`;wxBackfill(p,box);return}
+  const draw=()=>{
+    if(!box.firstChild)box.innerHTML='<svg></svg>'; /* en tom ruta är dold (:empty) och har då ingen bredd */
+    const W=box.clientWidth,H=box.clientHeight||84,pad=16;if(W<40)return;
+    const arr=s[def.key],n=s.time.length-1||1,x=i=>pad/2+i*(W-pad)/n;
+    const vals=arr.filter(v=>v!=null);if(!vals.length){box.innerHTML='';return}
+    let lo,hi;
+    if(m==='cloud'){lo=0;hi=100}
+    else if(m==='precip'){lo=0;hi=Math.max(1,...vals)}
+    else if(m==='wind'){lo=0;hi=Math.max(4,...vals,...(s.gust||[]).filter(v=>v!=null))}
+    else{lo=Math.min(...vals);hi=Math.max(...vals);const mn=m==='pressure'?1:2;if(hi-lo<mn){const c=(hi+lo)/2;lo=c-mn/2;hi=c+mn/2}}
+    const y=v=>H-18-(v-lo)/(hi-lo||1)*(H-34);
+    const line=a=>a.map((v,i)=>v==null?'':(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+    let g='';
+    if(m==='precip'){const bw=Math.max(2,(W-pad)/n*.7);g=arr.map((v,i)=>v>0.05?`<rect x="${(x(i)-bw/2).toFixed(1)}" y="${y(v).toFixed(1)}" width="${bw.toFixed(1)}" height="${(H-18-y(v)).toFixed(1)}" rx="1.5" fill="var(--lake2)"/>`:'').join('')||`<line x1="${pad/2}" x2="${W-pad/2}" y1="${H-18}" y2="${H-18}" stroke="var(--line)"/>`}
+    else if(m==='cloud'){const d=line(arr);g=`<path d="${d}L${x(n).toFixed(1)} ${H-18}L${x(0).toFixed(1)} ${H-18}Z" fill="var(--lake2)" opacity=".18"/><path d="${d}" fill="none" stroke="var(--lake2)" stroke-width="2.2" stroke-linejoin="round"/>`}
+    else{if(m==='wind'&&s.gust)g=`<path d="${line(s.gust)}" fill="none" stroke="var(--lake2)" stroke-width="1.5" stroke-dasharray="3 3" opacity=".6"/>`;g+=`<path d="${line(arr)}" fill="none" stroke="${m==='temp'?'var(--fly)':'var(--lake2)'}" stroke-width="2.2" stroke-linejoin="round"/>`}
+    const cx=(p.catches||[]).filter(c=>c.time).map(c=>{const i=catchIdx(s,c);return i>=0?x(i):null}).filter(v=>v!=null);
+    box.innerHTML=`<svg role="img" aria-label="${esc(def.name)} under passet"><rect x="${x(s.from)}" y="4" width="${Math.max(2,x(s.to)-x(s.from))}" height="${H-22}" fill="var(--soft)" rx="4"/>
+     ${g}
+     ${cx.map(v=>`<circle cx="${v}" cy="${H-12}" r="4" fill="var(--fly)"/>`).join('')}
+     <text x="${x(s.from)}" y="${H-1}">${esc(s.time[s.from].slice(11,16))}</text><text x="${W-4}" y="14" text-anchor="end">${esc(def.lbl(s,p.weather))}</text></svg>`;
+  };
+  draw();if(window.ResizeObserver){let lw=box.clientWidth;new ResizeObserver(()=>{if(box.isConnected&&box.clientWidth!==lw){lw=box.clientWidth;draw()}}).observe(box)}
+}
+/* Pass med väder från före version 2026-12-02h har bara tryck och temperatur sparat.
+   Övriga serier hämtas i bakgrunden, ett pass i taget, för de kort som visas. */
+const wxQ=[],wxQd=new Set();let wxQrun=false;
+function wxBackfill(p,box){
+  if(p.lat==null||p.sample||wxQd.has(p.id))return;wxQd.add(p.id);wxQ.push(p.id);
+  if(!wxQrun)wxRun();
+}
+async function wxRun(){
+  wxQrun=true;
+  while(wxQ.length){
+    if(!navigator.onLine){wxQ.length=0;break}
+    const id=wxQ.shift(),p=passes.find(x=>x.id===id);if(!p)continue;
+    const box=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);
+    if(!box){wxQd.delete(id);continue}
+    try{p.weather=await fetchWeather(p);p.updatedAt=new Date().toISOString();await put('passes',p);
+      const b=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);if(b)drawSpark(b,p)}
+    catch{const b=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);if(b)b.innerHTML=''}
+    await sleep(250);
+  }
+  wxQrun=false;autoSync();
+}
+
+/* ---------- inställningar ---------- */
+function renderPrefs(){
+  const seg=(k,opts)=>`<div class="pseg" role="radiogroup">${opts.map(([v,l])=>`<button type="button" role="radio" aria-checked="${prefs[k]===v}" data-pref="${k}" data-v="${v}">${l}</button>`).join('')}</div>`;
+  const tog=(k,l,d)=>`<label class="ptog"><input type="checkbox" data-pref="${k}"${prefs[k]?' checked':''}><span><b>${l}</b><br><span class="sub">${d}</span></span></label>`;
+  $('#prefs').innerHTML=`
+   <div class="psect"><h3>Utseende</h3>${seg('theme',[['auto','Som enheten'],['light','Ljust'],['dark','Mörkt']])}<p class="sub">"Som enheten" följer telefonens eller datorns inställning för mörkt läge.</p></div>
+   <div class="psect"><h3>Diagram på passkorten</h3>${seg('spark',[['pressure','Lufttryck'],['temp','Temperatur'],['wind','Vind'],['cloud','Moln'],['precip','Nederbörd'],['off','Inget']])}
+     <p class="sub">Diagrammet visar några timmar före, under (ljust fält) och efter passet. Orange prickar är fångster.</p><div id="prefDemo"></div></div>
+   <div class="psect"><h3>Passkorten</h3>${tog('wx','Väderrad','Väder, vind, tryck och månfas under rubriken.')}${tog('thumbs','Bilder','Små bilder på fångsterna.')}</div>`;
+  const demo=passes.filter(p=>p.weather&&p.weather.series).sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];
+  const dm=$('#prefDemo');
+  if(demo&&prefs.spark!=='off'){dm.innerHTML=`<p class="sub" style="margin:10px 0 2px">Exempel: ${esc(demo.water||'')} ${esc(demo.date)}</p><div class="spark card-demo" data-spark="${esc(demo.id)}"></div>`;drawSpark(dm.querySelector('.spark'),demo)}
+  $('#prefs').querySelectorAll('button[data-pref]').forEach(b=>b.onclick=()=>{prefs[b.dataset.pref]=b.dataset.v;savePrefs();applyTheme();renderPrefs()});
+  $('#prefs').querySelectorAll('input[data-pref]').forEach(b=>b.onchange=()=>{prefs[b.dataset.pref]=b.checked;savePrefs()});
 }
 
 /* ---------- statistics ---------- */
@@ -1834,6 +1904,11 @@ $('#pwater').onchange=e=>{ui.pWater=e.target.value;ui.pSel=null;renderPrognos()}
 $('#pspecies').onchange=e=>{ui.pSpecies=e.target.value;renderPrognos()};
 $('#dbxSave').onclick=()=>{const v=$('#dbxKeyInput').value.trim();if(v)ls.set('fd_dbxkey',v);else ls.del('fd_dbxkey');toast(v?'Dropbox app key sparad':'Dropbox app key borttagen');render()};
 $('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_odid',v);else ls.del('fd_odid');toast(v?'OneDrive client ID sparat':'OneDrive client ID borttaget');render()};
+/* Utvecklarinställningarna för synk visas bara för den som driver appen: öppna sidan med ?admin (stängs av med ?admin=0) */
+{ const q=new URLSearchParams(location.search);
+  if(q.has('admin')){ if(q.get('admin')==='0')ls.del('fd_admin');else ls.set('fd_admin','1') }
+  const builtIn=GOOGLE_CLIENT_ID||DROPBOX_APP_KEY||ONEDRIVE_CLIENT_ID;
+  $('#cidBox').hidden=!(ls.get('fd_admin')||!builtIn); }
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
 $('#exportBtn').onclick=exportAll;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};

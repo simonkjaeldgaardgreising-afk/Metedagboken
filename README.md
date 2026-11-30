@@ -11,7 +11,8 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
 - **Personliga rekord och reggor** enligt Sportfiskarnas Storfiskregister (minimivikterna läggs in i appen).
 - **Album** med alla fångstbilder och en tidslinje på passlistan.
-- **Synk** mellan mobil och dator via en egen appmapp i ditt Google Drive, Dropbox eller OneDrive, och bilder från Google Foto. Dagböckerna ligger alltid hos användaren själv.
+- **Inställningar** per enhet: ljust eller mörkt tema, vad diagrammet på passkorten visar (lufttryck, temperatur, vind, moln eller nederbörd) och om väderrad och bilder visas.
+- **Synk** mellan mobil och dator via en egen appmapp i ditt Google Drive eller Dropbox, och bilder från Google Foto. Dagböckerna ligger alltid hos användaren själv.
 
 ## 1. Publicera appen (GitHub Pages, gratis)
 

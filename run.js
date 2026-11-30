@@ -199,6 +199,38 @@ const scenarios = {
     check('natten beskrivs som natten mot …', /natten mot|inatt/.test(await page.textContent('#why h2')), await page.textContent('#why h2'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Inställningar: tema och diagram på passkort'(b, base) {
+    // de nyaste passen får väder i det gamla formatet (bara tryck och temperatur sparat)
+    const fx = fixtures(); const L = fx.passes.filter(p => !p.pbOnly).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    L.forEach(p => { p.lat = 57.7; p.lon = 12.0; const time = Array.from({ length: 10 }, (_, i) => p.date + 'T' + String(8 + i).padStart(2, '0') + ':00');
+      p.weather = { temp: 12, pressure: 1012, trend: 2, wind: 3, gust: 6, dir: 200, cloud: 40, precip: 0, code: 3, series: { time, temp: time.map((_, i) => 10 + i / 2), pressure: time.map((_, i) => 1010 + i / 3), from: 3, to: 6 } }; });
+    const F2 = path.join(os.tmpdir(), 'metedagboken-fixtures-wx.json'); fs.writeFileSync(F2, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F2); await W(900);
+    await page.click('[data-tab=pass]'); await W(400);
+    const sp = () => page.$$eval('#list .spark', l => (l.find(e => e.innerHTML) || { textContent: '' }).textContent);
+    check('tryck visas som standard', (await sp()).includes('hPa'), await sp());
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.click('[data-pref=theme][data-v=light]');
+    check('ljust tema', await page.evaluate(() => getComputedStyle(document.body).backgroundColor) === 'rgb(255, 255, 255)');
+    await page.click('[data-pref=theme][data-v=dark]');
+    check('mörkt tema', await page.evaluate(() => getComputedStyle(document.body).backgroundColor) !== 'rgb(255, 255, 255)');
+    await page.click('[data-pref=spark][data-v=wind]'); await W(200);
+    check('exempeldiagram i inställningarna', /m\/s|hämtas/.test(await page.textContent('#prefDemo')), await page.textContent('#prefDemo'));
+    await page.click('[data-tab=pass]');
+    check('saknad serie hämtas i bakgrunden', await page.$$eval('#list .spark', l => l.some(e => e.textContent.includes('hämtas'))));
+    await W(2500);
+    check('vind efter hämtning', (await sp()).includes('m/s'), await sp());
+    await page.click('[data-tab=installn]'); await page.click('[data-pref=spark][data-v=precip]'); await page.click('[data-tab=pass]'); await W(300);
+    check('nederbörd på passkortet', /mm|Uppehåll/.test(await sp()), await sp());
+    await page.click('[data-tab=installn]'); await page.click('[data-pref=spark][data-v=off]');
+    await page.uncheck('input[data-pref=wx]'); await page.click('[data-tab=pass]'); await W(300);
+    check('inget diagram', !(await page.$('#list .spark')));
+    check('ingen väderrad', !(await page.$('#list .wx')));
+    await page.reload(); await W(600);
+    check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');
@@ -220,6 +252,11 @@ const scenarios = {
     const t = await page.$$eval('.toast', x => x.map(e => e.textContent).join(' '));
     const ver = (await page.textContent('#appVer')).match(/Appversion (\S+)/)[1];
     check('kopierad info innehåller appversion', t.includes('Metedagboken ' + ver), t);
+    check('utvecklarinställningar dolda för användare', await page.$eval('#cidBox', e => e.hidden));
+    await page.goto(page.url().split('?')[0] + '?admin'); await W(500); await page.click('[data-tab=sync]'); await W(200);
+    check('utvecklarinställningar syns med ?admin', await page.$eval('#cidBox', e => !e.hidden));
+    await page.goto(page.url().split('?')[0] + '?admin=0'); await W(500);
+    check('?admin=0 döljer dem igen', await page.$eval('#cidBox', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Synk via Dropbox'(b, base) { await cloudScenario(b, base, 'dropbox'); },
