@@ -1,5 +1,11 @@
 {
 /* Skriv in ditt Google Client ID här för att slippa ange det på varje enhet. */
+/* Felrapporter och önskemål: GitHub-repo för ärenden, och e-postadress (lämnas tom tills ägaren valt en) */
+const FEEDBACK_REPO='simonkjaeldgaardgreising-afk/Metedagboken';
+const FEEDBACK_EMAIL='';
+/* Dropbox app key och Microsoft (OneDrive) client ID. Tomma = alternativet visas inte för användarna. */
+const DROPBOX_APP_KEY='xji7m9mcuhyg1tb';
+const ONEDRIVE_CLIENT_ID='';
 const GOOGLE_CLIENT_ID='334392087461-85qs6kjn9njbnfv36rjgk1qok228fmgb.apps.googleusercontent.com';
 
 const SPECIES=['Gädda','Abborre','Gös','Öring','Havsöring','Lax','Regnbåge','Harr','Röding','Sik','Braxen','Karp','Sutare','Mört','Id','Asp','Ål','Lake','Torsk','Makrill','Hornfisk'];
@@ -222,7 +228,7 @@ function mergeRegLimits(st){
 }
 const isRegga=c=>{if(c.weight==null||c.count>1)return false;const l=regLimit(c.species);return l!=null&&c.weight>=l};
 function pbTags(c){const b=PB[(c.species||'').trim()];let s=isRegga(c)?'<span class="pb reg">Regga</span>':'';if(!b)return s;if(b.w&&b.w.c===c)s+='<span class="pb">PB vikt</span>';if(b.l&&b.l.c===c)s+='<span class="pb">PB längd</span>';return s}
-const catchTxt=c=>[(c.count>1?c.count+' × ':'')+esc(c.species||'Okänd'),c.length!=null?fmt(c.length)+' cm':'',c.weight!=null?fmt(c.weight,2)+' kg':''].filter(Boolean).join(' ');
+const catchTxt=c=>[(c.count>1?c.count+' × ':'')+esc(c.species||'Okänd'),c.length!=null?fmt(c.length)+' cm':'',c.weight!=null?fmt(c.weight,3)+' kg':''].filter(Boolean).join(' ');
 const biggest=p=>Math.max(0,...(p.catches||[]).map(c=>c.weight??((c.length||0)**3/100000)));
 const watersList=()=>[...new Set(passes.map(p=>p.water).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
 const speciesList=()=>[...new Set(passes.flatMap(p=>(p.catches||[]).map(c=>c.species)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
@@ -513,19 +519,21 @@ function drawPrognos(el,j){
   const M=buildModel(hist.length>=8?hist:modelPasses(passes,sp),sp);
   const scopeTxt=hist.length>=8?`dina ${M.n} pass i ${esc(ui.pWater)}`:`alla dina ${M.n} pass (för få i ${esc(ui.pWater)} än)`;
   const h=j.hourly,now=new Date();const nowKey=localDate(now)+'T'+pad2(now.getHours())+':00';
-  const PARTS=['Gryning','Förmiddag','Eftermiddag','Skymning'];
+  const PARTS=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
   const days=j.daily.time.filter(d=>d>=todayStr()).slice(0,7);
   const grid=days.map(d=>{
     const di=j.daily.time.indexOf(d);
     const sr=hm(j.daily.sunrise[di]?.slice(11,16))??360,ss=hm(j.daily.sunset[di]?.slice(11,16))??1080;
     const H=m=>Math.max(0,Math.min(23,Math.round(m/60)));
-    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,11)],[Math.max(H(sr)+3,12),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)]];
+    const d2=addDays(d,1),di2=j.daily.time.indexOf(d2);
+    const sr2=di2>=0?hm(j.daily.sunrise[di2]?.slice(11,16))??sr:sr;
+    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,11)],[Math.max(H(sr)+3,12),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)],[Math.round(ss/60)+2,24+Math.round(sr2/60)-2]];
     return ranges.map(([a,b],pi)=>{
       a=Math.max(0,a);b=Math.max(a,b);
-      const idx=[];for(let hh=a;hh<=b;hh++){const i=h.time.indexOf(d+'T'+pad2(hh)+':00');if(i>=0&&h.temperature_2m[i]!=null)idx.push(i)}
+      const idx=[];for(let hh=a;hh<=b;hh++){const day=hh>23?d2:d;const i=h.time.indexOf(day+'T'+pad2(hh%24)+':00');if(i>=0&&h.temperature_2m[i]!=null)idx.push(i)}
       if(!idx.length)return null;
       const w=windowStats(h,idx);
-      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi===0?0:pi===3?2:1};
+      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi===0?0:pi===3?2:pi===4?3:1};
       const pr=predict(M,x);
       return {d,pi,a,b,w,x,...pr,past:h.time[idx[idx.length-1]]<nowKey};
     });
@@ -535,16 +543,17 @@ function drawPrognos(el,j){
   const color=p=>p>=M.base?`color-mix(in srgb,var(--reed) ${Math.round(8+(p-M.base)/(1-M.base)*62)}%,var(--card))`:`color-mix(in srgb,var(--fly) ${Math.round((M.base-p)/M.base*38)}%,var(--card))`;
   const word=p=>p>=M.base+.12?'Bra':p<=M.base-.12?'Svagt':'Medel';
   const dl=d=>{const x=new Date(d+'T12:00:00');return d===todayStr()?'Idag':DAYS[x.getDay()]+' '+x.getDate()};
+  const partLbl=c=>{if(c.pi===4){const x=new Date(addDays(c.d,1)+'T12:00:00');return (c.d===todayStr()?'inatt':'natten mot '+DAYS[x.getDay()]+' '+x.getDate())}return dl(c.d)+' '+PARTS[c.pi].toLowerCase()};
   if(!ui.pSel||!cells.find(c=>c.d+c.pi===ui.pSel))ui.pSel=best?best.d+best.pi:null;
   el.innerHTML=`
-   ${best?`<div class="best"><b>${pct(best.p)}</b><div><div style="font-weight:600;font-size:18px">Bäst: ${dl(best.d)} ${PARTS[best.pi].toLowerCase()}, kl ${pad2(best.a)}–${pad2(best.b+1)}</div><div style="opacity:.85;font-size:14px">Chans till ${sp?esc(sp):'fisk'} jämfört med ditt snitt på ${pct(M.base)} i ${esc(ui.pWater)}</div></div></div>`:''}
-   <div class="scroll"><div class="fgrid"><div></div>${PARTS.map(p=>`<div class="h">${p}</div>`).join('')}
+   ${best?`<div class="best"><b>${pct(best.p)}</b><div><div style="font-weight:600;font-size:18px">Bäst: ${partLbl(best)}, kl ${pad2(best.a%24)}–${pad2((best.b+1)%24)}</div><div style="opacity:.85;font-size:14px">Chans till ${sp?esc(sp):'fisk'} jämfört med ditt snitt på ${pct(M.base)} i ${esc(ui.pWater)}</div></div></div>`:''}
+   <div class="scroll"><div class="fgrid"><div></div>${PARTS.map((p,i)=>`<div class="h"><span class="hl">${p}</span><span class="hs">${['Gryn.','Förm.','Efterm.','Skymn.','Natt'][i]}</span></div>`).join('')}
    ${grid.map((row,ri)=>`<div class="d">${dl(days[ri])}<small>${esc(WMO[row.find(Boolean)?.w.code]||'')}</small></div>${row.map(c=>c?`<div class="cell${c.past?' past':''}${ui.pSel===c.d+c.pi?' sel':''}" data-k="${c.d+c.pi}" style="background:${color(c.p)}"><b>${Math.round(c.p*100)}</b><span>${fmt(c.w.temp,0)}° ${fmt(c.w.wind,0)} m/s ${c.w.trend==null?'':c.w.trend<-1.5?'↘':c.w.trend>1.5?'↗':'→'}</span></div>`:'<div></div>').join('')}`).join('')}
    </div></div>
    <div id="why"></div>
    <p class="sub" style="margin-top:14px">Prognosen bygger på ${scopeTxt} och jämför kommande väder (lufttryck och trend, vind, moln, regn, temperatur), tid på dygnet, månfas och säsong med hur det gått tidigare. ${M.n<25?'Med färre än 25 pass vägs även allmänna tumregler in, t.ex. att gryning, skymning och fallande tryck brukar vara bra.':''} Det är sannolikheter, inga löften.</p>`;
   const showWhy=()=>{const c=cells.find(c=>c.d+c.pi===ui.pSel)||grid.flat().find(c=>c&&c.d+c.pi===ui.pSel);const w=$('#why');if(!c){w.innerHTML='';return}
-    w.innerHTML=`<h2 class="sec">${dl(c.d)} ${PARTS[c.pi].toLowerCase()} · ${pct(c.p)} · ${word(c.p)}</h2>
+    w.innerHTML=`<h2 class="sec">${partLbl(c)} · ${pct(c.p)} · ${word(c.p)}</h2>
     <p class="sub" style="margin:2px 0 0">${esc(WMO[c.w.code]||'')}, ${fmt(c.w.temp,0)}°, ${fmt(c.w.wind,0)} m/s ${compass(c.w.dir)}, ${fmt(c.w.pressure,0)} hPa ${trendTxt(c.w.trend)}, ${fmt(c.w.cloud,0)} % moln${c.w.precip>.2?', '+fmt(c.w.precip)+' mm regn':''}, ${esc(moon(c.d).name.toLowerCase())}.</p>
     <div class="reasons">${c.reasons.slice(0,6).map(r=>`<div class="reason"><span class="${r.d>0?'up':'dn'}">${r.d>0?'▲':'▼'}</span><span><b>${esc(r.F.name)}: ${esc(r.F.bins[r.b].toLowerCase())}.</b> ${r.s.n?`${r.s.y} av ${r.s.n} pass gav fisk (${pct(r.s.y/r.s.n)}).`:'Inga egna pass med detta än.'}${Math.abs(r.pr)>.02?' <span class="sub">Tumregel vägs in.</span>':''}</span></div>`).join('')||'<p class="sub">Inget sticker ut – förhållandena liknar ditt snitt.</p>'}</div>`};
   el.querySelectorAll('.cell').forEach(c=>c.onclick=()=>{ui.pSel=c.dataset.k;el.querySelectorAll('.cell').forEach(x=>x.classList.toggle('sel',x===c));showWhy()});
@@ -602,7 +611,7 @@ function renderPB(){
   const rows=Object.entries(PB).sort((a,b)=>a[0].localeCompare(b[0],'sv'));
   const cell=(x,l)=>{if(!x)return `<td class="sub" data-l="${l}">–</td>`;
     const ph=cPhotos(x.c)[0];
-    const v=`${ph?`<img class="pbimg" data-photo="${esc(ph)}" alt="">`:''}<span class="pbtxt"><b>${x.k==='w'?fmt(x.c.weight,2)+' kg':fmt(x.c.length)+' cm'}</b><span class="sub" style="display:block">${esc(x.p.water||'')} · ${esc(catchDate(x.c,x.p))}</span>`+(x.p.pbOnly?'':'<span class="pbgo">Visa pass ›</span>')+'</span>';
+    const v=`${ph?`<img class="pbimg" data-photo="${esc(ph)}" alt="">`:''}<span class="pbtxt"><b>${x.k==='w'?fmt(x.c.weight,3)+' kg':fmt(x.c.length)+' cm'}</b><span class="sub" style="display:block">${esc(x.p.water||'')} · ${esc(catchDate(x.c,x.p))}</span>`+(x.p.pbOnly?'':'<span class="pbgo">Visa pass ›</span>')+'</span>';
     return x.p.pbOnly?`<td class="n" data-l="${l}">${v}<div class="sub">Från rekordlistan, inget pass</div></td>`
       :`<td class="n" data-l="${l}"><button type="button" class="pblink" data-p="${esc(x.p.id)}" title="Öppna passet">${v}</button></td>`};
   $('#pbTable').innerHTML=rows.length?`<thead><tr><th>Art</th><th>Antal</th><th>Reggor</th><th>Tyngst</th><th>Längst</th></tr></thead><tbody>${rows.map(([s,b])=>`<tr><td><b>${esc(s)}</b></td><td class="n" data-l="Antal">${b.count}</td><td class="n" data-l="Reggor">${(()=>{const n=passes.reduce((t,p)=>t+(p.catches||[]).filter(c=>(c.species||'').trim()===s&&isRegga(c)).length,0);const l=regLimit(s);return (n?`<b>${n}</b>`:'0')+(l!=null?`<span class="sub" style="display:block">gräns ${fmt(l,3)} kg</span>`:'')})()}</td>${cell(b.w&&{...b.w,k:'w'},'Tyngst')}${cell(b.l&&{...b.l,k:'l'},'Längst')}</tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga fångster ännu.</td></tr>';
@@ -635,7 +644,7 @@ function openWaterView(w,selSwim){
       <button type="button" class="kpi kbtn" data-kpi="pass"><b>${list.length}</b><span>pass, senast ${esc(list[0]?.date||'–')}</span></button>
       <button type="button" class="kpi kbtn" data-kpi="succ"${succ?'':' disabled'}><b>${list.length?pct(succ/list.length):'–'}</b><span>av passen gav fisk</span></button>
       <button type="button" class="kpi kbtn" data-kpi="fish"${fish?'':' disabled'}><b>${fish}</b><span>fiskar${regs?`, ${regs} reggor`:''}</span></button>
-      <button type="button" class="kpi kbtn" data-kpi="big"${big?'':' disabled'}><b>${big?fmt(big.c.weight,2)+' kg':'–'}</b><span>${big?esc(big.c.species||'')+' · '+esc(catchDate(big.c,big.p)):'största fisk'}</span></button>
+      <button type="button" class="kpi kbtn" data-kpi="big"${big?'':' disabled'}><b>${big?fmt(big.c.weight,3)+' kg':'–'}</b><span>${big?esc(big.c.species||'')+' · '+esc(catchDate(big.c,big.p)):'största fisk'}</span></button>
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
@@ -968,8 +977,8 @@ const mkey=m=>m.date+(m.time||'');
 const premaskFor=(water,date)=>{const ms=masks.filter(m=>m.water===water);if(!ms.length||ms.every(m=>m.date>date))return null;return ms.some(m=>m.date<=date&&m.date>=addDays(date,-7))?1:0};
 const masksBefore=(p,days=14)=>masks.filter(m=>m.water===p.water&&m.date<=(p.dateEnd||p.date)&&m.date>=addDays(p.date,-days)).sort((a,b)=>mkey(a).localeCompare(mkey(b)));
 function sumItems(list){const t={};list.forEach(m=>(m.items||[]).forEach(it=>{if(!it.bait&&it.amount==null)return;const k=(it.bait||'Okänt').toLowerCase()+'|'+(it.unit||'');const o=t[k]||(t[k]={bait:it.bait||'Okänt',unit:it.unit||'',amount:0});o.amount+=it.amount||0}));return Object.values(t).sort((a,b)=>b.amount-a.amount)}
-const itemTxt=it=>((it.amount!=null?fmt(it.amount)+' '+esc(it.unit||'')+' ':'')+esc(it.bait||'')).trim();
-const sumTxt=list=>sumItems(list).map(o=>(o.amount?fmt(o.amount)+' '+esc(o.unit)+' ':'')+esc(o.bait)).join(', ');
+const itemTxt=it=>((it.amount!=null?fmt(it.amount,3)+' '+esc(it.unit||'')+' ':'')+esc(it.bait||'')).trim();
+const sumTxt=list=>sumItems(list).map(o=>(o.amount?fmt(o.amount,3)+' '+esc(o.unit)+' ':'')+esc(o.bait)).join(', ');
 const daysAgo=d=>Math.round((new Date(todayStr())-new Date(d))/864e5);
 const agoTxt=d=>{const n=daysAgo(d);return n<=0?'idag':n===1?'igår':n+' dagar sedan'};
 function renderMask(){
@@ -1024,7 +1033,7 @@ function openMaskView(id){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Mäsk</h3>
-        ${(m.items||[]).length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Mängd</th></tr></thead><tbody>${m.items.map(it=>`<tr><td><b>${esc(it.bait||'Okänt')}</b></td><td class="n">${it.amount!=null?fmt(it.amount)+' '+esc(it.unit||''):'–'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Inget bete angivet.</p>'}
+        ${(m.items||[]).length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Mängd</th></tr></thead><tbody>${m.items.map(it=>`<tr><td><b>${esc(it.bait||'Okänt')}</b></td><td class="n">${it.amount!=null?fmt(it.amount,3)+' '+esc(it.unit||''):'–'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Inget bete angivet.</p>'}
         ${same.length>1?`<p class="sub">Totalt i ${esc(m.water)} de 14 dagarna fram till denna: ${sumTxt(same)} (${same.length} tillfällen).</p>`:''}
         ${m.notes?`<h3 style="font-size:24px;margin-top:20px">Kommentarer</h3><p class="prose">${esc(m.notes)}</p>`:''}
         <h3 style="font-size:24px;margin-top:20px">Pass efter mäskningen</h3>
@@ -1147,7 +1156,7 @@ function openView(id,back,hl){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,2)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th></tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
         ${p.notes?`<h3 style="font-size:24px;margin-top:20px">Anteckningar</h3><p class="prose">${esc(p.notes)}</p>`:''}
@@ -1457,23 +1466,124 @@ async function driveBackup(files,txt){
   const old=files.filter(f=>/^fiskedagbok-backup-\d{4}-\d\d-\d\d\.json$/.test(f.name)&&f.name!==name).sort((a,b)=>b.name.localeCompare(a.name)).slice(6);
   for(const f of old)await gfetch(`${DRIVE}/${f.id}`,{method:'DELETE'}).catch(()=>{});
 }
+/* ---------- lagringsplatser för synk: Google Drive, Dropbox, OneDrive ---------- */
+const redirectUri=()=>location.origin+location.pathname.replace(/index\.html$/,'');
+const b64url=buf=>btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+async function pkcePair(){const v=b64url(crypto.getRandomValues(new Uint8Array(48)));const c=b64url(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)));return {v,c}}
+async function oauthRedirect(p,authUrl,params){
+  const {v,c}=await pkcePair();const state=b64url(crypto.getRandomValues(new Uint8Array(16)));
+  ls.set('fd_pkce',JSON.stringify({p,v,state}));
+  location.href=authUrl+'?'+new URLSearchParams({...params,response_type:'code',redirect_uri:redirectUri(),code_challenge:c,code_challenge_method:'S256',state});
+  return new Promise(()=>{});
+}
+async function tokenPost(url,form){
+  const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(form)});
+  let j={};try{j=await r.json()}catch{}
+  if(!r.ok)throw new Error(j.error_description||j.error||('HTTP '+r.status));
+  return j;
+}
+/* gemensam token-hantering för Dropbox och OneDrive (inloggningen hålls vid liv med refresh token) */
+function tokenStore(pre){
+  return {at:()=>ls.get(pre+'at'),valid:()=>!!ls.get(pre+'at')&&Date.now()<+(ls.get(pre+'exp')||0)-60000,rt:()=>ls.get(pre+'rt'),
+    save:j=>{ls.set(pre+'at',j.access_token);ls.set(pre+'exp',Date.now()+(j.expires_in||3600)*1000);if(j.refresh_token)ls.set(pre+'rt',j.refresh_token)},
+    clear:()=>['at','exp','rt'].forEach(k=>ls.del(pre+k))};
+}
+const dbxKey=()=>ls.get('fd_dbxkey')||DROPBOX_APP_KEY;
+const odId=()=>ls.get('fd_odid')||ONEDRIVE_CLIENT_ID;
+const DBX=tokenStore('fd_dbx_'),OD=tokenStore('fd_od_');
+const OD_AUTH='https://login.microsoftonline.com/common/oauth2/v2.0',OD_SCOPE='Files.ReadWrite.AppFolder offline_access';
+function makeFetcher(store,refresh,name){
+  return async function(url,opt={},retry=true){
+    if(!store.valid()){if(store.rt())await refresh();else throw new Error('login')}
+    const r=await fetch(url,{...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+store.at()}});
+    if(r.status===401&&retry&&store.rt()){ls.del(store===DBX?'fd_dbx_exp':'fd_od_exp');return makeFetcher(store,refresh,name)(url,opt,false)}
+    if(r.status===401){store.clear();throw new Error('login')}
+    return r;
+  };
+}
+const dbxRefresh=async()=>{try{DBX.save(await tokenPost('https://api.dropboxapi.com/oauth2/token',{grant_type:'refresh_token',refresh_token:DBX.rt(),client_id:dbxKey()}))}catch(e){DBX.clear();throw new Error('login')}};
+const odRefresh=async()=>{try{OD.save(await tokenPost(OD_AUTH+'/token',{grant_type:'refresh_token',refresh_token:OD.rt(),client_id:odId(),scope:OD_SCOPE}))}catch(e){OD.clear();throw new Error('login')}};
+const dfetch=makeFetcher(DBX,dbxRefresh,'Dropbox'),ofetch=makeFetcher(OD,odRefresh,'OneDrive');
+const okOr=async(r,who)=>{if(r.ok)return r;let m='';try{const j=await r.json();m=j.error_summary||j.error?.message||''}catch{}throw new Error(`${who} svarade ${r.status}${m?': '+m:''}`)};
+const dbxArg=o=>JSON.stringify(o).replace(/[\u007f-￿]/g,c=>'\\u'+c.charCodeAt(0).toString(16).padStart(4,'0'));
+const DBXAPI='https://api.dropboxapi.com/2',DBXC='https://content.dropboxapi.com/2',GRAPH='https://graph.microsoft.com/v1.0/me/drive';
+const PROV={
+  google:{id:'google',name:'Google Drive',configured:()=>!!clientId(),ready:()=>tokenValid(),
+    ensure:async()=>{if(!tokenValid())throw new Error('login')},login:()=>login(),
+    logout:()=>{try{gTok&&google.accounts.oauth2.revoke(gTok)}catch{}gTok=null;['fd_tok','fd_exp','fd_gconn'].forEach(ls.del)},
+    list:driveList,getText:async id=>(await driveGet(id)).text(),getBlob:async id=>(await driveGet(id)).blob(),
+    create:driveCreate,
+    update:async(id,blob,ver)=>{const m=await driveMeta(id);if(ver!=null&&m.version!=null&&String(m.version)!==String(ver))throw new Error('conflict');await driveUpdate(id,blob)},
+    remove:id=>gfetch(`${DRIVE}/${id}`,{method:'DELETE'})},
+  dropbox:{id:'dropbox',name:'Dropbox',configured:()=>!!dbxKey(),ready:()=>DBX.valid()||!!DBX.rt(),
+    ensure:async()=>{if(!DBX.valid()){if(DBX.rt())await dbxRefresh();else throw new Error('login')}},
+    login:()=>oauthRedirect('dropbox','https://www.dropbox.com/oauth2/authorize',{client_id:dbxKey(),token_access_type:'offline'}),
+    exchange:async(code,v)=>DBX.save(await tokenPost('https://api.dropboxapi.com/oauth2/token',{grant_type:'authorization_code',code,client_id:dbxKey(),code_verifier:v,redirect_uri:redirectUri()})),
+    logout:()=>{if(DBX.at())fetch(DBXAPI+'/auth/token/revoke',{method:'POST',headers:{Authorization:'Bearer '+DBX.at()}}).catch(()=>{});DBX.clear()},
+    list:async()=>{const out=[];let r=await okOr(await dfetch(DBXAPI+'/files/list_folder',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:''})}),'Dropbox'),j=await r.json();
+      for(;;){for(const e of j.entries||[])if(e['.tag']==='file')out.push({id:e.id,name:e.name,modifiedTime:e.server_modified,version:e.rev});
+        if(!j.has_more)break;j=await (await okOr(await dfetch(DBXAPI+'/files/list_folder/continue',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cursor:j.cursor})}),'Dropbox')).json()}
+      return out},
+    getText:async id=>(await okOr(await dfetch(DBXC+'/files/download',{method:'POST',headers:{'Dropbox-API-Arg':dbxArg({path:id})}}),'Dropbox')).text(),
+    getBlob:async id=>(await okOr(await dfetch(DBXC+'/files/download',{method:'POST',headers:{'Dropbox-API-Arg':dbxArg({path:id})}}),'Dropbox')).blob(),
+    create:async(name,blob)=>{const j=await (await okOr(await dfetch(DBXC+'/files/upload',{method:'POST',headers:{'Content-Type':'application/octet-stream','Dropbox-API-Arg':dbxArg({path:'/'+name,mode:'overwrite',mute:true})},body:blob}),'Dropbox')).json();return {id:j.id,name:j.name,modifiedTime:j.server_modified,version:j.rev}},
+    update:async(id,blob,ver)=>{const r=await dfetch(DBXC+'/files/upload',{method:'POST',headers:{'Content-Type':'application/octet-stream','Dropbox-API-Arg':dbxArg({path:id,mode:ver?{'.tag':'update',update:ver}:'overwrite',mute:true,autorename:false})},body:blob});
+      if(r.status===409)throw new Error('conflict');await okOr(r,'Dropbox')},
+    remove:async id=>okOr(await dfetch(DBXAPI+'/files/delete_v2',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:id})}),'Dropbox')},
+  onedrive:{id:'onedrive',name:'OneDrive',configured:()=>!!odId(),ready:()=>OD.valid()||!!OD.rt(),
+    ensure:async()=>{if(!OD.valid()){if(OD.rt())await odRefresh();else throw new Error('login')}},
+    login:()=>oauthRedirect('onedrive',OD_AUTH+'/authorize',{client_id:odId(),scope:OD_SCOPE,response_mode:'query'}),
+    exchange:async(code,v)=>OD.save(await tokenPost(OD_AUTH+'/token',{grant_type:'authorization_code',code,client_id:odId(),code_verifier:v,redirect_uri:redirectUri(),scope:OD_SCOPE})),
+    logout:()=>OD.clear(),
+    list:async()=>{const out=[];let url=GRAPH+'/special/approot/children?$select=id,name,lastModifiedDateTime,eTag,file&$top=1000';
+      while(url){const j=await (await okOr(await ofetch(url),'OneDrive')).json();for(const e of j.value||[])if(e.file)out.push({id:e.id,name:e.name,modifiedTime:e.lastModifiedDateTime,version:e.eTag});url=j['@odata.nextLink']}
+      return out},
+    getText:async id=>(await okOr(await ofetch(`${GRAPH}/items/${id}/content`),'OneDrive')).text(),
+    getBlob:async id=>(await okOr(await ofetch(`${GRAPH}/items/${id}/content`),'OneDrive')).blob(),
+    create:async(name,blob)=>{const j=await (await okOr(await ofetch(`${GRAPH}/special/approot:/${encodeURIComponent(name)}:/content`,{method:'PUT',body:blob}),'OneDrive')).json();return {id:j.id,name:j.name,modifiedTime:j.lastModifiedDateTime,version:j.eTag}},
+    update:async(id,blob,ver)=>{const r=await ofetch(`${GRAPH}/items/${id}/content`,{method:'PUT',headers:ver?{'If-Match':ver}:{},body:blob});if(r.status===412)throw new Error('conflict');await okOr(r,'OneDrive')},
+    remove:async id=>okOr(await ofetch(`${GRAPH}/items/${id}`,{method:'DELETE'}),'OneDrive')},
+};
+const provId=()=>{const v=ls.get('fd_provider');if(v&&PROV[v]&&PROV[v].configured())return v;return PROV.google.configured()?'google':Object.keys(PROV).find(k=>PROV[k].configured())||''};
+const activeP=()=>{const id=provId();return id?PROV[id]:null};
+/* tillbaka från Dropbox/Microsofts inloggningssida */
+async function handleOAuthReturn(){
+  const q=new URLSearchParams(location.search);const code=q.get('code'),state=q.get('state'),err=q.get('error');
+  if(!code&&!err)return false;
+  try{history.replaceState(history.state,'',redirectUri()+location.hash)}catch{}
+  let pk=null;try{pk=JSON.parse(ls.get('fd_pkce')||'null')}catch{}
+  if(!pk||pk.state!==state||!PROV[pk.p]){toast('Inloggningen kunde inte slutföras. Försök igen.');return false}
+  ls.del('fd_pkce');
+  if(err){toast('Inloggningen avbröts');return false}
+  try{await PROV[pk.p].exchange(code,pk.v);ls.set('fd_provider',pk.p);toast(`Inloggad med ${PROV[pk.p].name}`);return true}
+  catch(e){toast('Inloggningen misslyckades: '+e.message);return false}
+}
+/* En säkerhetskopia per dag av dagboksfilen, de senaste sju sparas */
+async function cloudBackup(P,files,txt){
+  const name='fiskedagbok-backup-'+todayStr()+'.json';
+  if(!files.some(f=>f.name===name))await P.create(name,new Blob([txt],{type:'application/json'}));
+  const old=files.filter(f=>/^fiskedagbok-backup-\d{4}-\d\d-\d\d\.json$/.test(f.name)&&f.name!==name).sort((a,b)=>b.name.localeCompare(a.name)).slice(6);
+  for(const f of old)await P.remove(f.id).catch(()=>{});
+}
 async function sync(){
-  if(syncing||!clientId())return;
+  const P=activeP();
+  if(syncing||!P)return;
   if(!navigator.onLine){syncUI();return}
-  if(!tokenValid()){syncUI();return}
+  if(!P.ready()){syncUI();return}
   syncing=true;syncErr='';syncMsg='Synkar…';syncUI();
   try{
+    await P.ensure();
     const started=new Date().toISOString();
     let files,byName,merged,needed,done=false;
     for(let attempt=0;attempt<4&&!done;attempt++){
-      files=await driveList();
+      files=await P.list();
       byName=new Map(files.map(f=>[f.name,f]));
       const jf=byName.get('fiskedagbok.json');
       let remote=[],txt='',ver=null;
       if(jf){
-        ver=jf.version;txt=await (await driveGet(jf.id)).text();
-        let j;try{j=JSON.parse(txt)}catch{throw new Error('Dagboken i Drive gick inte att läsa. Inget skrevs över.')}
-        if(!j||!Array.isArray(j.passes))throw new Error('Dagboken i Drive har fel format. Inget skrevs över.');
+        ver=jf.version;txt=await P.getText(jf.id);
+        let j;try{j=JSON.parse(txt)}catch{throw new Error(`Dagboken i ${P.name} gick inte att läsa. Inget skrevs över.`)}
+        if(!j||!Array.isArray(j.passes))throw new Error(`Dagboken i ${P.name} har fel format. Inget skrevs över.`);
         remote=j.passes;
       }
       const rm=new Map(remote.map(p=>[p.id,p]));
@@ -1485,24 +1595,22 @@ async function sync(){
       needed=new Set(merged.filter(p=>!p.deleted).flatMap(photoIds));
       const localIds=new Set(await getKeys('photos'));
       const up=[...localIds].filter(id=>needed.has(id)&&!byName.has('photo-'+id+'.jpg'));
-      for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await driveCreate('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f)}
+      for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f)}
       const down=[...needed].filter(id=>!localIds.has(id)&&byName.has('photo-'+id+'.jpg'));
-      for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await (await driveGet(byName.get('photo-'+down[i]+'.jpg').id)).blob();await put('photos',{id:down[i],blob:b})}
+      for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b})}
       for(const id of localIds)if(!needed.has(id)&&!all.some(p=>p.sample&&photoIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
       if(pushNeeded){
         syncMsg='Sparar dagboken…';syncUI();
         const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});
         if(jf){
-          const meta=await driveMeta(jf.id);
-          if(ver!=null&&meta.version!=null&&String(meta.version)!==String(ver)){syncMsg='En annan enhet sparade samtidigt, slår ihop igen…';syncUI();continue}
-          await driveBackup(files,txt);
-          await driveUpdate(jf.id,body);
-        }else await driveCreate('fiskedagbok.json',body);
+          await cloudBackup(P,files,txt);
+          try{await P.update(jf.id,body,ver)}catch(e){if(e.message==='conflict'){syncMsg='En annan enhet sparade samtidigt, slår ihop igen…';syncUI();continue}throw e}
+        }else await P.create('fiskedagbok.json',body);
       }
       done=true;
     }
     if(!done)throw new Error('En annan enhet sparar just nu. Försök igen om en stund.');
-    for(const f of files)if(f.name.startsWith('photo-')){const id=f.name.slice(6,-4);if(!needed.has(id)&&Date.now()-Date.parse(f.modifiedTime)>864e5)await gfetch(`${DRIVE}/${f.id}`,{method:'DELETE'}).catch(()=>{})}
+    for(const f of files)if(f.name.startsWith('photo-')){const id=f.name.slice(6,-4);if(!needed.has(id)&&Date.now()-Date.parse(f.modifiedTime)>864e5)await P.remove(f.id).catch(()=>{})}
     // behåll ändringar som gjordes i appen medan synken pågick
     const fin=new Map(merged.map(p=>[p.id,p]));
     for(const x of all)if(!x.sample){const f=fin.get(x.id);if(!f||(x.updatedAt||'')>(f.updatedAt||''))fin.set(x.id,x)}
@@ -1514,8 +1622,8 @@ async function sync(){
     if(all.some(x=>!x.sample&&(x.updatedAt||'')>started))setTimeout(autoSync,500);
   }catch(e){syncing=false;syncMsg='';syncErr=e.message==='login'?'':e.message;if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
 }
-const autoSync=()=>{if(tokenValid())sync();else syncUI()};
-async function loginAndSync(){try{await login();await sync()}catch(e){toast(e.message)}}
+const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
+async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}try{if(!P.ready())await P.login();await sync()}catch(e){toast(e.message==='login'?'Logga in igen':e.message)}}
 function syncUI(){
   const dot=$('#syncDot'),txt=$('#syncTxt');
   const last=ls.get('fd_lastshow');const t=last?new Date(last):null;
@@ -1523,10 +1631,10 @@ function syncUI(){
   const n=unsynced();
   dot.className='dot';
   if(!navigator.onLine){txt.textContent=unsynced()?`Offline · ${unsynced()} väntar`:'Offline';dot.classList.add('warn')}
-  else if(!clientId()){txt.textContent='Synk av'}
+  else if(!activeP()){txt.textContent='Synk av'}
   else if(syncing){txt.textContent=syncMsg||'Synkar…';dot.classList.add('warn')}
   else if(syncErr){txt.textContent='Synkfel';dot.classList.add('warn')}
-  else if(!tokenValid()){txt.textContent=n?`${n} osynkade · Synka`:'Synka';dot.classList.add(n?'warn':'x')}
+  else if(!activeP().ready()){txt.textContent=n?`${n} osynkade · Synka`:'Synka';dot.classList.add(n?'warn':'x')}
   else if(n){txt.textContent=`${n} osynkade`;dot.classList.add('warn')}
   else{txt.textContent=tstr?'Synkad '+tstr:'Synkad';dot.classList.add('ok')}
   if(ui.tab==='sync')renderSyncBox();
@@ -1534,16 +1642,23 @@ function syncUI(){
 function renderSync(){
   $('#cidInput').value=ls.get('fd_cid')||'';
   $('#originInfo').innerHTML=`Den här sidans adress (för Authorized JavaScript origins): <code>${esc(location.origin)}</code>`;
-  if(!clientId())$('#cidBox').open=true;
+  $('#dbxKeyInput').value=ls.get('fd_dbxkey')||'';$('#odIdInput').value=ls.get('fd_odid')||'';
+  document.querySelectorAll('.redirInfo').forEach(e=>e.textContent=redirectUri());
+  if(!activeP())$('#cidBox').open=true;
   renderSyncBox();storageInfo();
 }
 function renderSyncBox(){
   const b=$('#syncBox');const last=ls.get('fd_lastshow');const n=unsynced();
-  if(!clientId()){b.innerHTML='<div class="notice"><span>Synk är inte aktiverad. Gör Google-inställningen nedan (tar ca 10 minuter, en gång).</span></div>';return}
-  b.innerHTML=`<div class="notice"><span>${syncing?esc(syncMsg):tokenValid()?`Inloggad med Google. ${last?'Senast synkad '+esc(new Date(last).toLocaleString('sv-SE')):'Inte synkad än'}.`:'Inte inloggad på den här enheten just nu.'}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
-    <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${tokenValid()?'Synka nu':'Logga in och synka'}</button>${ls.get('fd_gconn')?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
+  const avail=Object.values(PROV).filter(p=>p.configured());
+  if(!avail.length){b.innerHTML='<div class="notice"><span>Synk är inte aktiverad. Gör inställningen för någon av tjänsterna nedan (görs en gång).</span></div>';return}
+  const P=activeP();
+  b.innerHTML=`${avail.length>1?`<p style="margin:0 0 6px;font-weight:600">Synka via</p><div class="seg" role="group" aria-label="Synka via" style="margin:0 0 10px">${avail.map(p=>`<button type="button" data-prov="${p.id}" aria-pressed="${p===P}">${esc(p.name)}</button>`).join('')}</div>`:''}
+  <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(new Date(last).toLocaleString('sv-SE')):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
+    <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
   $('#sNow').onclick=loginAndSync;
-  const o=$('#sOut');if(o)o.onclick=()=>{try{gTok&&google.accounts.oauth2.revoke(gTok)}catch{}gTok=null;['fd_tok','fd_exp','fd_gconn'].forEach(ls.del);syncUI();renderSyncBox()};
+  const o=$('#sOut');if(o)o.onclick=()=>{P.logout();syncErr='';syncUI();renderSyncBox()};
+  b.querySelectorAll('[data-prov]').forEach(x=>x.onclick=()=>{if(x.dataset.prov===P.id)return;ls.set('fd_provider',x.dataset.prov);syncErr='';
+    toast(`Synkar nu via ${PROV[x.dataset.prov].name}. Logga in för att flytta dit dagboken.`);syncUI();renderSyncBox()});
 }
 let gpCancel=false;
 async function pickGooglePhotos(){
@@ -1660,7 +1775,7 @@ try{history.replaceState({fd:0},'')}catch{}
 window.addEventListener('offline',()=>{syncUI();toast('Du är offline. Allt du sparar finns kvar och synkas när nätet kommer tillbaka.')});
 window.addEventListener('online',()=>{
   syncUI();
-  if(tokenValid())sync();else if(unsynced()&&clientId())toast('Nätet är tillbaka. Tryck Synka för att skicka det du sparat.');
+  {const P=activeP();if(P&&P.ready())sync();else if(unsynced()&&P)toast('Nätet är tillbaka. Tryck Synka för att skicka det du sparat.')}
   const since=new Date(Date.now()-14*864e5).toISOString();
   const need=passes.filter(p=>!p.weather&&p.lat!=null&&!p.sample&&!p.pbOnly&&(p.updatedAt||'')>since);
   if(need.length)setTimeout(()=>fillWeather(need,document.createElement('button')),1500);
@@ -1672,10 +1787,34 @@ $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try
 {const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
  $('#installInfo').textContent=standalone?'Du använder redan den installerade appen.':ios?'På iPhone: tryck på dela-knappen i Safari och välj Lägg till på hemskärmen.':'Finns ingen knapp här: använd webbläsarens meny och välj Installera app eller Lägg till på startskärmen.'}
 
+/* ---------- fel, tips och önskemål ---------- */
+{
+  let fbType='Fel';
+  const ver=()=>(document.querySelector('#tab-sync p.sub:last-of-type')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
+  const tech=()=>`Appversion: ${ver()}\nWebbläsare: ${navigator.userAgent}\nSkärm: ${screen.width}×${screen.height}, fönster ${innerWidth}×${innerHeight}\nInstallerad: ${matchMedia('(display-mode: standalone)').matches||navigator.standalone?'ja':'nej'} · Online: ${navigator.onLine?'ja':'nej'}`;
+  const compose=()=>{const t=$('#fbTitle').value.trim(),d=$('#fbText').value.trim();
+    return {title:`[${fbType}] ${t||'(ingen rubrik)'}`,body:`${d||'(ingen beskrivning)'}${$('#fbTech').checked?'\n\n---\n'+tech():''}`,ok:!!(t||d)}};
+  try{const dr=JSON.parse(ls.get('fd_fbdraft')||'{}');if(dr.t)$('#fbTitle').value=dr.t;if(dr.d)$('#fbText').value=dr.d;if(dr.y)fbType=dr.y}catch{}
+  const seg=()=>document.querySelectorAll('[data-fbt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fbt===fbType));seg();
+  const save=()=>ls.set('fd_fbdraft',JSON.stringify({t:$('#fbTitle').value,d:$('#fbText').value,y:fbType}));
+  document.querySelectorAll('[data-fbt]').forEach(b=>b.onclick=()=>{fbType=b.dataset.fbt;seg();save()});
+  $('#fbTitle').oninput=save;$('#fbText').oninput=save;
+  const done=()=>{ls.del('fd_fbdraft');$('#fbInfo').textContent='Tack! Rubrik och text ligger kvar tills du rensar dem, om du vill skicka igen.'};
+  $('#fbMail').hidden=!FEEDBACK_EMAIL;
+  if(FEEDBACK_EMAIL)$('#fbInfo').textContent='Via GitHub skapas ett ärende som syns för alla (kräver GitHub-konto). Med e-post öppnas ditt e-postprogram med texten ifylld.';
+  $('#fbGit').onclick=()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
+    const url=`https://github.com/${FEEDBACK_REPO}/issues/new?title=${encodeURIComponent(c.title)}&body=${encodeURIComponent(c.body)}&labels=${encodeURIComponent(fbType==='Fel'?'bug':'enhancement')}`;
+    window.open(url,'_blank','noopener');done()};
+  $('#fbMail').onclick=()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
+    location.href=`mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent('Metedagboken: '+c.title)}&body=${encodeURIComponent(c.body)}`;done()};
+  $('#fbCopy').onclick=async()=>{const c=compose();if(!c.ok)return toast('Skriv en rubrik eller beskrivning först');
+    try{await navigator.clipboard.writeText(c.title+'\n\n'+c.body);toast('Texten är kopierad')}catch{toast('Kunde inte kopiera. Markera texten och kopiera själv.')}};
+}
+
 /* ---------- boot ---------- */
 function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
 document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
-$('#syncPill').onclick=()=>{if(!clientId())return setTab('sync');if(tokenValid())sync();else loginAndSync()};
+$('#syncPill').onclick=()=>{const P=activeP();if(!P)return setTab('sync');if(P.ready())sync();else loginAndSync()};
 $('#newBtn').onclick=()=>openEdit(null);
 $('#newMask').onclick=()=>openMaskEdit(null);
 $('#awater').onchange=e=>{ui.aWater=e.target.value;renderAlbum()};
@@ -1694,11 +1833,13 @@ $('#sfrom').onchange=e=>{ui.sFrom=e.target.value;renderStats()};
 $('#sto').onchange=e=>{ui.sTo=e.target.value;renderStats()};
 $('#pwater').onchange=e=>{ui.pWater=e.target.value;ui.pSel=null;renderPrognos()};
 $('#pspecies').onchange=e=>{ui.pSpecies=e.target.value;renderPrognos()};
+$('#dbxSave').onclick=()=>{const v=$('#dbxKeyInput').value.trim();if(v)ls.set('fd_dbxkey',v);else ls.del('fd_dbxkey');toast(v?'Dropbox app key sparad':'Dropbox app key borttagen');render()};
+$('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_odid',v);else ls.del('fd_odid');toast(v?'OneDrive client ID sparat':'OneDrive client ID borttaget');render()};
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
 $('#exportBtn').onclick=exportAll;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&tokenValid()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ui.tab==='pass')renderList()},200)});
 $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
 (async()=>{
@@ -1708,7 +1849,8 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
     refresh();navigator.storage?.persist?.();
   }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
   render();
-  if(tokenValid()&&navigator.onLine)sync();
+  const back=await handleOAuthReturn();
+  if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 }

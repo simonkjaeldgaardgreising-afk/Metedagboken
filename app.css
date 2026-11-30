@@ -74,6 +74,9 @@ body.has-tl #list{padding-right:96px}
 .chip{background:var(--soft);border-radius:14px;padding:3px 10px;font-size:14px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px 0;max-width:100%}
 .chip .pb{white-space:nowrap}
 .blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:6px;margin-top:12px}
+.fbform{display:grid;gap:10px;max-width:640px}
+.fbform>label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.fbform .acheck{flex-direction:row;font-weight:400;white-space:normal;align-items:flex-start}
 .bitem{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;cursor:pointer}
 .bitem:has(input:checked){border-color:var(--fly);background:color-mix(in srgb,var(--fly) 10%,var(--card))}
 .bitem input{width:20px;height:20px;margin-top:2px;flex:none}
@@ -191,7 +194,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .fbar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.55}
 .frow .fv{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 /* forecast */
-.fgrid{display:grid;grid-template-columns:5.5em repeat(4,minmax(0,1fr));gap:4px;margin-top:14px}
+.fgrid{display:grid;grid-template-columns:5.5em repeat(5,minmax(0,1fr));gap:4px;margin-top:14px}
 .fgrid .h{font-size:13px;color:var(--mute);text-align:center;padding:4px 0}
 .fgrid .d{font-weight:600;font-size:14px;display:flex;flex-direction:column;justify-content:center;line-height:1.2}
 .fgrid .d small{font-weight:400;color:var(--mute);font-size:12px}
@@ -205,7 +208,10 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .reasons{display:grid;gap:6px;margin-top:10px}
 .reason{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:6px;font-size:15px}
 .reason .up{color:var(--reed);font-weight:700}.reason .dn{color:var(--fly);font-weight:700}
-@media(max-width:520px){.fgrid{grid-template-columns:3.6em repeat(4,minmax(0,1fr))}.cell{padding:6px 2px}.cell b{font-size:20px}.cell span{font-size:11px}}
+.fgrid .hs{display:none}
+@media(max-width:520px){.fgrid .hl{display:none}.fgrid .hs{display:inline}}
+@media(max-width:430px){.cell span{display:none}.cell{min-height:46px;display:flex;align-items:center;justify-content:center}}
+@media(max-width:520px){.fgrid{grid-template-columns:3.1em repeat(5,minmax(0,1fr));gap:3px}.fgrid .h{font-size:11px}.cell{padding:6px 2px}.cell b{font-size:20px}.cell span{font-size:11px}}
 .mapbox{height:300px;border-radius:12px;border:1px solid var(--line);margin:4px 0 8px;z-index:1}
 #wvMap{height:340px}
 @media(min-width:900px){#wvMap{height:clamp(420px,62vh,620px)}#maskMap{height:clamp(360px,50vh,520px)}.vmap{height:clamp(320px,45vh,460px)}#map{height:clamp(300px,42vh,440px)}}
