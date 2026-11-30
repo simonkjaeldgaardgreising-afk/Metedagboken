@@ -470,6 +470,44 @@ const scenarios = {
     check('individen synkas, nyckeln gör det inte', j.passes.some(x => x.kind === 'indiv' && x.name === 'Stora spegeln') && !JSON.stringify(j).includes('sk-ant-test'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Hitta fler fångster av en individ'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const calls = [];
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+    await ctx.route(/api\.anthropic\.com/, async r => {
+      if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
+      calls.push(JSON.parse(r.request().postData()));
+      const out = { summary: 'K1 ser ut att vara samma fisk.', photoAdvice: '', matches: [{ candidate: 'K1', score: 88, verdict: 'samma', reasons: ['Samma fjällrad längs ryggen'], regions: [] }, { candidate: 'K2', score: 12, verdict: 'olik', reasons: ['Annan fjällbild'], regions: [] }] };
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 9000, output_tokens: 900 } }) });
+    });
+    const fish = async (date, weight, name) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', weight);
+      await page.setInputFiles('.catchrow [data-photo-in]', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow .cph');
+      if (name) { await page.click('[data-indpick]'); await page.fill('#indNewName', name); await page.click('#indNew'); await W(300); }
+      await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    };
+    await fish('2019-08-24', '7,65', 'Tjocka spegeln'); await fish('2021-07-02', '9,1'); await fish('2022-06-11', '4,2');
+    await page.click('[data-tab=indiv]'); await page.click('[data-iv]'); await W(300);
+    check('okopplade fångster listas', (await page.$$('#ivBody [data-rlink]')).length === 2 && (await page.textContent('#ivBody')).includes('2 fångster av samma art'));
+    check('utan nyckel ingen AI-knapp men tips', !(await page.$('#ivAI')) && (await page.textContent('#ivBody')).includes('egen Anthropic-nyckel'));
+    await page.click('#ivClose');
+    await page.evaluate(() => localStorage.setItem('fd_claude_key', 'sk-ant-test'));
+    await page.click('[data-iv]'); await W(300);
+    await page.click('#ivAI'); await page.waitForSelector('#ivBody .aires', { timeout: 15000 });
+    const body = calls[0] || { messages: [{ content: [] }] }, cont = body.messages[0].content;
+    check('individens bilder är frågan', cont.some(x => x.type === 'text' && x.text.includes('FRÅGAN är en känd individ: "Tjocka spegeln"')) && cont.filter(x => x.type === 'image').length === 3);
+    const first = await page.textContent('#ivBody .icand');
+    check('bästa träffen överst', first.includes('88 %') && first.includes('2021-07-02'), first);
+    check('antal träffar visas', (await page.textContent('#ivAiSt')).includes('1 möjlig träff'));
+    await page.click('#ivBody [data-rlink]'); await W(400);
+    check('kopplad till individen', (await page.textContent('#ivBody .kpis')).includes('2') && (await page.$$('#ivBody tr[data-ivp]')).length === 2);
+    await page.click('#ivBody [data-rcmp]'); await W(300);
+    check('jämför individen mot fångsten', !!(await page.$('#cmpDlg[open]')) && (await page.textContent('#cmpDlg')).includes('Tjocka spegeln'));
+    await page.click('#cpick'); await W(400);
+    check('koppla från jämförelsen', (await page.$$('#ivBody tr[data-ivp]')).length === 3);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

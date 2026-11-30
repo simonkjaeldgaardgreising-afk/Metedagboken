@@ -24,7 +24,7 @@ const VALKOMMEN={
   ],
 };
 const NYHET={
-  id:'2026-12-03i',
+  id:'2026-12-03j',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -33,6 +33,7 @@ const NYHET={
     '<b>Facebook-gruppen</b> Metedagboken – Testning och diskussion är platsen för frågor, fel och idéer. Knappen <b>Kopiera appversion och enhet</b> under Synk &amp; backup hjälper dig att beskriva ett fel.',
     '<b>Prognosen</b> visar nu även natten, och vikter visas alltid exakt som du skrivit dem.',
     '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
+    '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
     '<b>AI-jämförelse (frivillig)</b>: har du ett eget konto hos Anthropic kan Claude jämföra fjällmönster och kännetecken åt dig. Lägg in din nyckel under Inställningar. Kostnaden dras från ditt eget konto.',
     '<b>Bild på riktmärket</b>: ta en bild från där du kastar och markera riktmärket i bilden, så hittar du samma kastlinje nästa gång. Bilden visas vid fisken och under Vattendrag.',
     '<b>Wraps</b>: ange antal wraps och riktmärke på fisken, så ser du under Vattendrag vilka avstånd som ger fisk i varje swim. Under Inställningar väljer du hur långt ett wrap är (standard 12 fot).',
@@ -763,7 +764,7 @@ function openCompare(left,right,o={}){
   const d=$('#cmpDlg');const st={li:0,ri:0,z:1,x:0,y:0,flip:false};
   const regs=(o.regions||[]);
   const pane=(arr,i,k)=>{const ph=arr[i];return `<div class="cpane"><div class="cview" data-cv="${k}">${ph?`<div class="cinner"><div class="cfit"><img data-photo="${esc(ph.id)}" alt="">${(i===0?regs:[]).map((r,n)=>{const b=k==='l'?r.query:r.candidate;return b?`<span class="creg" style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%"><em>${n+1}</em></span>`:''}).join('')}</div></div>`:'<p class="sub">Ingen bild</p>'}</div>
-    <div class="cbar">${arr.length>1?`<button type="button" class="btn small" data-cprev="${k}">‹</button>`:''}<span class="sub">${ph?[k==='l'?'Ny fångst':esc(ph.d||''),ph.side?SIDE_LBL[ph.side]+' sida':'',ph.w!=null?fmt(ph.w,3)+' kg':''].filter(Boolean).join(' · '):''}${arr.length>1?` (${i+1}/${arr.length})`:''}</span>${arr.length>1?`<button type="button" class="btn small" data-cnext="${k}">›</button>`:''}</div></div>`};
+    <div class="cbar">${arr.length>1?`<button type="button" class="btn small" data-cprev="${k}">‹</button>`:''}<span class="sub">${ph?[k==='l'?esc(o.leftLbl||'Ny fångst'):esc(ph.d||''),ph.side?SIDE_LBL[ph.side]+' sida':'',ph.w!=null?fmt(ph.w,3)+' kg':''].filter(Boolean).join(' · '):''}${arr.length>1?` (${i+1}/${arr.length})`:''}</span>${arr.length>1?`<button type="button" class="btn small" data-cnext="${k}">›</button>`:''}</div></div>`};
   const apply=()=>d.querySelectorAll('.cinner').forEach((el,n)=>{el.style.transform=`translate(${st.x}px,${st.y}px) scale(${st.z})${n===1&&st.flip?' scaleX(-1)':''}`});
   const draw=()=>{
     $('#cmpBody').innerHTML=`<h2 tabindex="-1" autofocus>Jämför${o.title?' med '+esc(o.title):''}</h2>
@@ -798,7 +799,7 @@ const claudeKey=()=>ls.get('fd_claude_key')||'';
 const AI_MODEL='claude-opus-5-5';
 let anthropicMod=null;
 async function anthropicClient(){
-  if(!anthropicMod)anthropicMod=(await import('./vendor/anthropic-sdk-1.8.0.js')).default;
+  if(!anthropicMod){try{anthropicMod=(await import('./anthropic-sdk-1.8.0.js')).default}catch(e){throw new Error(navigator.onLine?'AI-biblioteket saknas på webbplatsen. Filen anthropic-sdk-1.8.0.js behöver laddas upp tillsammans med de andra filerna.':'Du är offline. AI-jämförelsen kräver nät.')}}
   return new anthropicMod({apiKey:claudeKey(),dangerouslyAllowBrowser:true,maxRetries:1,timeout:180000});
 }
 /* Bilden skalas ned till högst 1568 px på längsta sidan, vilket räcker för fjällmönster */
@@ -817,24 +818,27 @@ const AI_SCHEMA={type:'object',additionalProperties:false,required:['matches','s
     regions:{type:'array',items:{type:'object',additionalProperties:false,required:['note','query','candidate'],properties:{note:{type:'string'},
       query:{type:'object',additionalProperties:false,required:['x','y','w','h'],properties:{x:{type:'number'},y:{type:'number'},w:{type:'number'},h:{type:'number'}}},
       candidate:{type:'object',additionalProperties:false,required:['x','y','w','h'],properties:{x:{type:'number'},y:{type:'number'},w:{type:'number'},h:{type:'number'}}}}}}}}}}};
-const AI_SYSTEM=`Du hjälper sportfiskare att känna igen enskilda fiskar (oftast karp) som fångats igen. Du jämför en ny fångst med tidigare fångade individer utifrån bilder.
+const AI_SYSTEM=`Du hjälper sportfiskare att känna igen enskilda fiskar (oftast karp) som fångats igen. Du jämför en fisk (FRÅGAN) med ett antal kandidater utifrån bilder. FRÅGAN kan vara en ny fångst som ska jämföras med kända individer, eller en känd individ som ska jämföras med andra fångster.
 Gå noggrant igenom det som är unikt för individen: fjällmönster (särskilt hos spegelkarp: storlek, form och placering av enskilda fjäll längs ryggen, sidolinjen, stjärtspolen och vid fenorna), luckor och oregelbundenheter i fjällraderna, ärr, skador och läkta sår, fenornas form och skador, munnens form och skador, färgteckning och kroppsform.
 Jämför bara samma sida av fisken med varandra. Om bilderna visar olika sidor, eller om bilderna är för dåliga för en säker bedömning, säg det och sätt en låg poäng.
 Vikt och längd kan ändras mellan fångsterna (tillväxt, lek, årstid), så väg bara in dem som stöd.
 Poäng 0–100 = hur säker du är på att det är samma individ. verdict: "samma" (minst 80), "mojlig" (40–79), "olik" (under 40).
 reasons: 1–4 korta, konkreta skäl på svenska som fiskaren själv kan kontrollera i bilderna.
-regions: upp till 3 områden som matchar (eller skiljer sig), som rutor i procent av bildens bredd och höjd (x,y = övre vänstra hörnet), i den nya fångstens första bild (query) och i kandidatens första bild (candidate), med en kort förklaring (note).
+regions: upp till 3 områden som matchar (eller skiljer sig), som rutor i procent av bildens bredd och höjd (x,y = övre vänstra hörnet), i FRÅGANS första bild (query) och i kandidatens första bild (candidate), med en kort förklaring (note).
 summary: en eller två meningar på svenska. photoAdvice: ett kort tips om hur bilderna kan bli bättre för igenkänning, eller tom sträng.`;
 async function aiIdentify(c,p,myPh,cands){
   const key=claudeKey();if(!key)throw new Error('Lägg in din API-nyckel under Inställningar.');
   if(!navigator.onLine)throw new Error('Du är offline. AI-jämförelsen kräver nät.');
   const side=myPh[0]?.side||'';
-  const content=[{type:'text',text:`NY FÅNGST: ${c.species||''}${c.weight!=null?', '+c.weight+' kg':''}${c.length!=null?', '+c.length+' cm':''}, ${p.water||''}, ${p.date||''}. Bilder:`}];
+  const content=[{type:'text',text:`FRÅGAN är en ny fångst: ${c.species||''}${c.weight!=null?', '+c.weight+' kg':''}${c.length!=null?', '+c.length+' cm':''}, ${p.water||''}, ${p.date||''}. Bilder:`}];
   for(const ph of myPh.slice(0,2)){const b=await photoB64(ph.id);if(b){content.push({type:'text',text:`Ny fångst, ${ph.side?SIDE_LBL[ph.side].toLowerCase()+' sida':'okänd sida'}:`});content.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:b}})}}
   const ids=[];
   for(const [n,{i,st}] of cands.entries()){const label='K'+(n+1);ids.push([label,i.id]);
     content.push({type:'text',text:`KANDIDAT ${label}: "${i.name}", ${st.n} tidigare fångster${st.last?', senast '+st.last.d+(st.lastW!=null?', '+st.lastW+' kg':''):''}.${i.notes?' Kännetecken enligt fiskaren: '+i.notes:''} Bilder:`});
     for(const ph of indivPhotos(i.id,side).slice(0,2)){const b=await photoB64(ph.id);if(b){content.push({type:'text',text:`${label}, ${ph.side?SIDE_LBL[ph.side].toLowerCase()+' sida':'okänd sida'}, ${ph.d}:`});content.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:b}})}}}
+  return aiCall(content,ids);
+}
+async function aiCall(content,ids){
   content.push({type:'text',text:`Bedöm varje kandidat (${ids.map(x=>x[0]).join(', ')}) och svara enligt schemat. Ange kandidaten med dess etikett, t.ex. "K1".`});
   const client=await anthropicClient(),Anthropic=anthropicMod;
   let r;
@@ -855,6 +859,27 @@ async function aiIdentify(c,p,myPh,cands){
   const u=r.usage||{},usd=((u.input_tokens||0)+(u.cache_creation_input_tokens||0))*4e-6+(u.cache_read_input_tokens||0)*2e-7+(u.output_tokens||0)*2e-5;
   return {summary:j.summary,photoAdvice:j.photoAdvice,matches:(j.matches||[]).filter(m=>map[m.candidate]).map(m=>({...m,id:map[m.candidate],score:Math.max(0,Math.min(100,Math.round(m.score)))})),
     note:`Klart. Kostnad ungefär ${fmt(usd*11,1)} kr (${((u.input_tokens||0)+(u.output_tokens||0)).toLocaleString('sv')} tokens). Du bestämmer själv vilken fisk det är.`};
+}
+
+/* Leta efter samma individ bland andra fångster: individens bilder är FRÅGAN, fångsterna kandidater */
+function recapCandidates(i){
+  const sp=baseName(i.species||'').toLowerCase(),st=indivStats(i.id),L=[];
+  for(const p of passes)if(!p.pbOnly)for(const c of p.catches||[])if(!c.indiv&&cPhotos(c).length&&baseName(c.species||'').toLowerCase()===sp&&!(c.count>1)){
+    const wd=c.weight!=null&&st.lastW!=null?Math.abs(c.weight-st.lastW)/Math.max(st.lastW,.1):.5;
+    L.push({p,c,d:catchDate(c,p),score:(normS(p.water)===normS(i.water)?0:2)+Math.min(wd,1.5)})}
+  return L.sort((a,b)=>a.score-b.score||b.d.localeCompare(a.d));
+}
+async function aiFindRecaptures(i,batch){
+  if(!claudeKey())throw new Error('Lägg in din API-nyckel under Inställningar.');
+  if(!navigator.onLine)throw new Error('Du är offline. AI-jämförelsen kräver nät.');
+  const st=indivStats(i.id),ref=indivPhotos(i.id).slice(0,3);
+  const content=[{type:'text',text:`FRÅGAN är en känd individ: "${i.name}", ${i.species||''}, ${i.water||''}, ${st.n} fångster${st.lastW!=null?', senast '+st.lastW+' kg':''}.${i.notes?' Kännetecken enligt fiskaren: '+i.notes:''} Bilder:`}];
+  for(const ph of ref){const b=await photoB64(ph.id);if(b){content.push({type:'text',text:`${i.name}, ${ph.side?SIDE_LBL[ph.side].toLowerCase()+' sida':'okänd sida'}, ${ph.d}:`});content.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:b}})}}
+  const ids=[];
+  for(const [n,x] of batch.entries()){const label='K'+(n+1);ids.push([label,x.c.id]);
+    content.push({type:'text',text:`KANDIDAT ${label}: fångst ${x.d}, ${x.p.water||''}${x.c.weight!=null?', '+x.c.weight+' kg':''}${x.c.length!=null?', '+x.c.length+' cm':''}. Bild:`});
+    const ph=cPhotos(x.c)[0],b=await photoB64(ph);if(b)content.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:b}})}
+  return aiCall(content,ids);
 }
 
 /* ---------- fliken Individer ---------- */
@@ -884,6 +909,7 @@ function growthSvg(L,key,unit){
 }
 function openIndView(id){
   const d=$('#indView');const i=indivs.find(x=>x.id===id);if(!i)return;
+  const RS={limit:10,res:null,done:0,note:''};
   const draw=()=>{const st=indivStats(id),L=st.L;
     const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
     const byS={V:[],H:[],'':[]};for(const ph of indivPhotos(id))byS[ph.side].push(ph);
@@ -896,9 +922,30 @@ function openIndView(id){
       <h3 class="wsub">Fångster</h3><div class="scroll"><table><thead><tr><th>Datum</th><th>Vikt</th><th>Längd</th><th>Swim</th><th>Bete</th></tr></thead><tbody>${L.map((x,n)=>{const pw=n?L.slice(0,n).reverse().find(y=>y.c.weight!=null):null;const dw=pw&&x.c.weight!=null?x.c.weight-pw.c.weight:null;
         return `<tr data-ivp="${esc(x.p.id)}"><td class="n">${esc(x.d)}</td><td class="n">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'–'}${dw!=null?` <span class="${dw>=0?'up':'down'}">${dw>=0?'+':''}${fmt(dw,3)}</span>`:''}</td><td class="n">${x.c.length!=null?fmt(x.c.length)+' cm':'–'}</td><td>${esc(x.p.spot||'–')}</td><td>${esc(x.c.bait||'')}</td></tr>`}).join('')}</tbody></table></div>
       ${['V','H',''].filter(s=>byS[s].length).map(s=>`<h3 class="wsub">${s?SIDE_LBL[s]+' sida':'Bilder utan angiven sida'}</h3><div class="iphs">${byS[s].map(ph=>photoTile(ph)).join('')}</div>`).join('')}
+      ${(()=>{const rc=recapCandidates(i);if(!rc.length)return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3><p class="sub">Det finns inga andra ${esc((i.species||'fiskar').toLowerCase())} med bild som inte redan är kopplade till en individ.</p>`;
+        const aiOn=claudeKey()&&indivPhotos(id).length,res=RS.res,shown=RS.res?rc.filter(x=>RS.res[x.c.id]).sort((a,b)=>RS.res[b.c.id].score-RS.res[a.c.id].score):rc.slice(0,RS.limit);
+        return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3>
+        <p class="sub" style="margin:0 0 8px">${rc.length} ${rc.length===1?'fångst':'fångster'} av samma art med bild är inte kopplade till någon individ.${aiOn?'':(claudeKey()?' Lägg till en bild på individen för att kunna söka med AI.':' Med en egen Anthropic-nyckel (Inställningar) kan AI leta åt dig.')}</p>
+        ${aiOn?`<div class="aibox"><div class="row"><button type="button" class="btn" id="ivAI">🔍 Sök med AI${RS.done?' bland '+Math.min(8,rc.length-RS.done)+' till':' bland de '+Math.min(8,rc.length)+' troligaste'}</button>${RS.res?'<button type="button" class="btn ghost" id="ivAIclr">Visa alla</button>':''}</div><span class="sub" id="ivAiSt">${esc(RS.note||'Claude jämför individens bilder med fångsterna, 8 åt gången. Debiteras ditt Anthropic-konto.')}</span></div>`:''}
+        <div class="icands">${shown.map(x=>{const m=res&&res[x.c.id];return `<div class="icand">${photoTile({id:cPhotos(x.c)[0],side:(x.c.sides||{})[cPhotos(x.c)[0]]||''})}<div class="icinfo"><b>${esc(x.d)}</b> <span class="sub">· ${esc(x.p.water||'')}${x.p.spot?' · '+esc(x.p.spot):''}</span><br><span class="sub">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'ej vägd'}${x.c.length!=null?', '+fmt(x.c.length)+' cm':''}${x.c.bait?' · '+esc(x.c.bait):''}</span>
+          ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}</div>
+          <div class="icbtns">${indivPhotos(id).length?`<button type="button" class="btn small" data-rcmp="${esc(x.c.id)}">Jämför</button>`:''}<button type="button" class="btn small primary" data-rlink="${esc(x.c.id)}">Koppla</button></div></div>`}).join('')}</div>
+        ${!RS.res&&rc.length>RS.limit?`<button type="button" class="btn small" id="ivMore">Visa fler (${rc.length-RS.limit})</button>`:''}`})()}
       <div class="row wbtns"><button type="button" class="btn" id="ivMerge">Slå ihop med…</button><button type="button" class="btn" id="ivDel">Ta bort individ</button><button type="button" class="btn primary" id="ivClose">Stäng</button></div>`;
     hydrateImgs($('#ivBody'));
     $('#ivClose').onclick=()=>d.close();
+    const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
+    if($('#ivMore'))$('#ivMore').onclick=()=>{RS.limit+=20;draw()};
+    if($('#ivAIclr'))$('#ivAIclr').onclick=()=>{RS.res=null;draw()};
+    $('#ivBody').querySelectorAll('[data-rcmp]').forEach(b=>b.onclick=()=>{const x=findC(b.dataset.rcmp);if(!x)return;const m=RS.res&&RS.res[x.c.id];
+      openCompare(indivPhotos(id),cPhotos(x.c).map(ph=>({id:ph,side:(x.c.sides||{})[ph]||'',d:x.d,w:x.c.weight})),{title:x.d,leftLbl:i.name,regions:m&&m.regions,onPick:()=>link(x)})});
+    const link=async x=>{x.c.indiv=id;x.p.updatedAt=new Date().toISOString();await put('passes',x.p);refresh();autoSync();if(RS.res)delete RS.res[x.c.id];toast(`Fångsten ${x.d} kopplades till ${i.name}`);draw();if(ui.tab==='indiv')renderIndivs();if(ui.tab==='pass')renderList()};
+    $('#ivBody').querySelectorAll('[data-rlink]').forEach(b=>b.onclick=()=>{const x=findC(b.dataset.rlink);if(x)link(x)});
+    if($('#ivAI'))$('#ivAI').onclick=async()=>{const rc=recapCandidates(i),batch=rc.slice(RS.done,RS.done+8);if(!batch.length){RS.done=0;return draw()}
+      $('#ivAI').disabled=true;$('#ivAiSt').textContent=`Claude jämför ${batch.length} fångster, det kan ta en halv minut…`;
+      try{const r=await aiFindRecaptures(i,batch);RS.res=RS.res||{};for(const m of r.matches)RS.res[m.id]=m;RS.done+=batch.length;if(RS.done>=rc.length)RS.done=0;
+        const hits=r.matches.filter(m=>m.verdict!=='olik').length;RS.note=(hits?`${hits} ${hits===1?'möjlig träff':'möjliga träffar'}. `:'Inga troliga träffar bland dessa. ')+r.note;draw();$('#ivAI')?.scrollIntoView({block:'start'})}
+      catch(e){$('#ivAI').disabled=false;$('#ivAiSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
     $('#ivBody').querySelectorAll('[data-ivp]').forEach(r=>r.onclick=()=>{d.close();openView(r.dataset.ivp)});
     $('#ivEdit').onclick=()=>{$('#ivBody').insertAdjacentHTML('afterbegin',`<div class="ivform"><label>Namn<input id="ivName" value="${esc(i.name)}"></label><label>Kännetecken<textarea id="ivNotes" rows="3" placeholder="T.ex. tre stora fjäll vid ryggfenan, hack i stjärtfenan">${esc(i.notes||'')}</textarea></label><div class="row"><button type="button" class="btn primary" id="ivSave">Spara</button></div></div>`);$('#ivEdit').remove();
       $('#ivSave').onclick=async()=>{const n=$('#ivName').value.trim();if(!n){toast('Namnet kan inte vara tomt');return}i.name=n;i.notes=$('#ivNotes').value.trim();await saveRec(i);draw();if(ui.tab==='indiv')renderIndivs()}};
