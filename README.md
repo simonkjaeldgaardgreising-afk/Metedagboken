@@ -50,7 +50,7 @@ GitHub Pages behöver de här filerna i repots rot:
 - `sw.js` – gör att appen fungerar offline
 - `manifest.webmanifest` och ikonerna (`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`, `favicon-32.png`) – gör att appen kan installeras med egen ikon
 
-Ladda alltid upp `index.html`, `app.js` och `app.css` tillsammans när du uppdaterar, så att de hör till samma version.
+Ladda alltid upp `index.html`, `app.js` och `app.css` tillsammans när du uppdaterar, så att de hör till samma version. `index.html` hämtar `app.js?v=…` och `app.css?v=…` med versionsnumret, så att webbläsaren aldrig blandar en ny sida med gammal kod. Byt versionsnumret där (och i `sw.js`) vid varje ny version.
 
 ## Tester
 
