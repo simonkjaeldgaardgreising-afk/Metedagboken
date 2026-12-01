@@ -19,12 +19,12 @@ const VALKOMMEN={
     {ikon:'🎣',rubrik:'Så loggar du',text:'Tryck <b>+ Nytt pass</b>. Välj vatten och plats på kartan, datum och tid, och lägg till fångster med vikt, bete och bilder. Väder, lufttryck och månfas hämtas automatiskt för platsen och tiden.<br>Under <b>Vattendrag</b> markerar du dina swims, under <b>Mäskning</b> loggar du förmäskning, och <b>Statistik</b> och <b>Prognos</b> visar vad som fungerar.'},
     {ikon:'🔄',rubrik:'Synka mellan mobil och dator',text:'Allt sparas först i den här webbläsaren. För att ha samma dagbok på flera enheter, och som säkerhetskopia, går du till <b>Synk &amp; backup</b> och loggar in med <b>Dropbox</b> (enklast) eller <b>Google</b>. Dagboken sparas i ditt eget konto och ingen annan kan se den.'},
     {ikon:'📱',rubrik:'Lägg den på hemskärmen',text:'<b>iPhone:</b> Dela-knappen → Lägg till på hemskärmen.<br><b>Android:</b> menyn ⋮ → Installera app eller Lägg till på startskärmen.<br>Appen fungerar även utan nät vid vattnet och synkar när du får täckning.'},
-    {ikon:'🧭',rubrik:'På gång',text:'Ett <b>säsongshjul</b> som visar när på året du har störst chans på fisk, och på stor fisk, för varje art, och möjlighet att planera säsongen i det.'},
+    {ikon:'🧭',rubrik:'Säsongshjulet (beta)',text:'Under <b>Prognos</b> visar hjulet när på året du har störst chans på fisk, och på stor fisk, för varje art. Det utgår från grunddata som successivt ändras efter dina egna registreringar.'},
     {ikon:'💬',rubrik:'Frågor, fel och idéer',text:`Gå med i Facebook-gruppen <a href="${FB_GROUP}" target="_blank" rel="noopener"><b>Metedagboken – Testning och diskussion</b></a>.`},
   ],
 };
 const NYHET={
-  id:'2026-12-04a',
+  id:'2026-12-04d',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -35,6 +35,8 @@ const NYHET={
     '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
     '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
     '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
+    '<b>Säsongshjulet (beta)</b> under Prognos: se när på året det brukar gå bäst för dina arter, i läget Mängdfiske eller Specimenfiske. Hjulet utgår från grunddata som successivt ändras efter dina egna registreringar, och kan i framtiden även bygga på annan data som går att slå på och av.',
+    '<b>Bättre prognos</b>: blankpass med en närbesläktad målart (t.ex. gräskarp) räknas nu med, och säsong och kyla vägs in för månader där du har få egna pass. Karp i december får alltså inte längre hög chans.',
     '<b>Djupkarta från Deeper</b>: exportera mätdata från Lakebook och importera filen under Vattendrag, så visas djupkarta och djupkurvor på sjön. Tryck på kartan för att se djupet.',
     '<b>Plats för betet</b>: med bait boat eller GPS kan du ange var betet låg, på kartan, med koordinater eller från en GPX-fil. Appen visar djupet och avståndet från swimmet, och fångstpunkterna syns på vattnets karta.',
     '<b>Listor med förslag</b> (art, bete, vatten m.m.) visar nu alla alternativ när du trycker i ett fält som redan är ifyllt.',
@@ -48,7 +50,6 @@ const NYHET={
     'Välkomstinformationen finns kvar under <b>Inställningar</b>.',
   ],
   kommande:[
-    '<b>Säsongshjul</b>: se vilka tider på året som är bäst för dina arter, både för mängdfiske och för specimenfiske, där stor fisk räknas från reggagränsen.',
     '<b>Planering i hjulet</b>: lägg in egna planer, t.ex. resor eller mäskningsperioder, ovanpå din statistik.',
   ],
   kommandeNot:'Har du önskemål? Skriv i Facebook-gruppen.',
@@ -234,24 +235,44 @@ const PRIOR={trend:[.3,.1,-.3],tod:[.4,-.2,.4,0],wind:[0,.2,0,-.4],cloud:[-.15,0
 const success=(p,sp)=>(p.catches||[]).some(c=>!sp||c.species===sp);
 const cnt=c=>c.count>1?c.count:1;
 const nCatch=(p,sp)=>(p.catches||[]).filter(c=>!sp||c.species===sp).reduce((s,c)=>s+cnt(c),0);
-const modelPasses=(list,sp)=>list.filter(p=>!p.pbOnly&&(!sp||p.target===sp||success(p,sp)));
+/* Vilka pass räknas som försök på arten? Pass med arten som mål eller fångst, pass utan mål och pass
+   med en närbesläktad målart (t.ex. gräskarp när man tittar på karp). Annars syns bara lyckade pass. */
+const spGroup=s=>{const t=baseName(s||'').toLowerCase();return /karp/.test(t)?'karp':t};
+const relTarget=(t,sp)=>!t||spGroup(t)===spGroup(sp);
+const modelPasses=(list,sp)=>list.filter(p=>!p.pbOnly&&(!sp||success(p,sp)||relTarget(p.target,sp)));
+/* Kallvattenkänsliga arter: tumregel för luft- och vattentemperatur */
+const WARM_SP=new Set(['karp','gräskarp','sutare','ruda','ål','sarv','braxen']);
+const TEMP_PRIOR={temp:[-1.3,-.5,0,.2,.2],wtemp:[-1.4,-.3,.15,.25,.1]};
 function buildModel(list,sp){
   const rows=list.map(p=>({x:featPass(p),y:success(p,sp)?1:0,c:nCatch(p,sp)}));
   const n=rows.length,ys=rows.reduce((s,r)=>s+r.y,0);
   const base=(ys+1)/(n+2);
   const stats={};
   for(const F of FACTORS){const s=F.bins.map(()=>({n:0,y:0,c:0}));for(const r of rows){const b=F.f(r.x);if(b!=null){s[b].n++;s[b].y+=r.y;s[b].c+=r.c}}stats[F.k]=s}
-  return {n,ys,base,stats,rows};
+  const monthN=Array(12).fill(0);for(const r of rows)if(r.x.month!=null)monthN[r.x.month]++;
+  return {n,ys,base,stats,rows,sp,monthN};
+}
+/* Säsongens tumregel för arten (månad), som tonas ut när man har egna pass just den månaden */
+function seasonPrior(M,month){
+  if(!M.sp||month==null)return 0;const pk=priorKey(M.sp);if(!pk)return 0;
+  const prof=SEASON_PRIOR[pk].mangd,mean=prof.reduce((a,b)=>a+b,0)/12,cl=v=>Math.min(.95,Math.max(.03,.04+.9*v));
+  const nM=M.monthN[month]||0,w=6/(nM+6);
+  return .8*(logit(cl(prof[month]))-logit(cl(mean)))*w;
 }
 const logit=x=>Math.log(x/(1-x));
 const smooth=(s,base)=>(s.y+5*base)/(s.n+5);
 function predict(M,x){
-  let lo=logit(M.base);const reasons=[];const pw=Math.max(0,1-M.n/25);
+  let lo=logit(M.base);const reasons=[];
+  const warm=M.sp&&WARM_SP.has((priorKey(M.sp)||baseName(M.sp)).toLowerCase());
   for(const F of FACTORS){
     const b=F.f(x);if(b==null)continue;
     const s=M.stats[F.k][b];
     const own=.35*(logit(smooth(s,M.base))-logit(M.base));
-    const pr=(PRIOR[F.k]?.[b]||0)*pw;
+    /* tumreglerna tonas ut när man har egna pass i just det här läget, inte totalt */
+    const pw=Math.max(0,1-s.n/12);
+    let pr=(PRIOR[F.k]?.[b]||0)*pw;
+    if(warm&&TEMP_PRIOR[F.k])pr+=TEMP_PRIOR[F.k][b]*pw;
+    if(F.k==='season')pr+=seasonPrior(M,x.month);
     lo+=own+pr;
     if(Math.abs(own+pr)>.02)reasons.push({F,b,s,own,pr,d:own+pr});
   }
@@ -588,8 +609,8 @@ async function wxRun(){
 }
 
 /* ---------- säsongshjulet ---------- */
-/* Avstängt i väntan på besked från Sportfiskarna om storfiskdata. Sätt till true för att visa hjulet. */
-const SHOW_WHEEL=false;
+/* Lanserat som beta. Sätt till false för att dölja hjulet. */
+const SHOW_WHEEL=true;
 /* Tumregler per art och månad (jan–dec), 0–1. Används när egen data saknas och tonas ut när
    egen statistik växer. "mangd" = chans till fisk, "spec" = chans till stor fisk.
    Kan ersättas med statistik från Storfiskregistret (senaste 20 åren). */
@@ -661,8 +682,9 @@ function renderWheel(){
   const water=ui.wWater||'',years=ui.wYears==null?0:ui.wYears;
   const D=wheelData(mode,water,years);
   const waters=watersList();
-  const head=`<h2 class="sec">Säsongshjulet</h2>
-   <p class="sub" style="margin-top:-4px">När på året det brukar gå bäst för dina arter, enligt dina egna pass. Ju starkare färg, desto bättre.</p>
+  const head=`<h2 class="sec">Säsongshjulet <span class="beta">Beta</span></h2>
+   <p class="sub" style="margin-top:-4px">När på året det brukar gå bäst för dina arter. Ju starkare färg, desto bättre.</p>
+   <details class="wabout"><summary>Hur fungerar hjulet?</summary><p>Hjulet utgår från en <b>grunddata</b>: allmänna erfarenheter av när olika arter brukar ta, och när de stora fiskarna brukar fångas. Den ändras successivt efter <b>dina egna registreringar</b>. Ju fler pass du loggar en viss tid på året, desto mer bygger hjulet på dina egna resultat och desto mindre på grunddatan. Randiga fält visar var det ännu finns få egna pass.</p><p>I framtiden kan hjulet också bygga på annan data, till exempel storfiskstatistik. Sådan data kommer att gå att slå på och av.</p><p class="sub">Hjulet är en betaversion. Berätta gärna i Facebook-gruppen om något ser konstigt ut.</p></details>
    <div class="wctl"><div class="pseg" role="radiogroup"><button type="button" role="radio" aria-checked="${mode==='mangd'}" data-wmode="mangd">Mängdfiske</button><button type="button" role="radio" aria-checked="${mode==='spec'}" data-wmode="spec">Specimenfiske</button></div>
    <select id="wwater" aria-label="Vattendrag">${opts(waters,water,'Alla vattendrag')}</select>
    <select id="wyears" aria-label="Period"><option value="0"${!years?' selected':''}>Alla år</option><option value="3"${years==3?' selected':''}>Senaste 3 åren</option><option value="5"${years==5?' selected':''}>Senaste 5 åren</option></select></div>`;
@@ -1357,6 +1379,8 @@ function drawPrognos(el,j){
   const hist=modelPasses(passes.filter(p=>p.water===ui.pWater),sp);
   const M=buildModel(hist.length>=8?hist:modelPasses(passes,sp),sp);
   const scopeTxt=hist.length>=8?`dina ${M.n} pass i ${esc(ui.pWater)}`:`alla dina ${M.n} pass (för få i ${esc(ui.pWater)} än)`;
+  const thinMonths=sp&&priorKey(sp)?[...new Set(j.daily.time.filter(d=>d>=todayStr()).slice(0,7).map(d=>+d.slice(5,7)-1))].filter(m=>(M.monthN[m]||0)<3):[];
+  const thinTxt=thinMonths.length?`<p class="notice" style="margin:0 0 10px">Du har ${thinMonths.map(m=>`${M.monthN[m]||0} egna pass i ${['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'][m]}`).join(' och ')}, så prognosen för ${esc(sp.toLowerCase())} bygger mest på tumregler för säsong och temperatur.${WARM_SP.has((priorKey(sp)||'').toLowerCase())?' Den här arten tar sällan när vattnet är kallt, och vid is går det inte att meta alls.':''}</p>`:'';
   const h=j.hourly,now=new Date();const nowKey=localDate(now)+'T'+pad2(now.getHours())+':00';
   const PARTS=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
   const days=j.daily.time.filter(d=>d>=todayStr()).slice(0,7);
@@ -1384,7 +1408,7 @@ function drawPrognos(el,j){
   const dl=d=>{const x=new Date(d+'T12:00:00');return d===todayStr()?'Idag':DAYS[x.getDay()]+' '+x.getDate()};
   const partLbl=c=>{if(c.pi===4){const x=new Date(addDays(c.d,1)+'T12:00:00');return (c.d===todayStr()?'inatt':'natten mot '+DAYS[x.getDay()]+' '+x.getDate())}return dl(c.d)+' '+PARTS[c.pi].toLowerCase()};
   if(!ui.pSel||!cells.find(c=>c.d+c.pi===ui.pSel))ui.pSel=best?best.d+best.pi:null;
-  el.innerHTML=`
+  el.innerHTML=`${thinTxt}
    ${best?`<div class="best"><b>${pct(best.p)}</b><div><div style="font-weight:600;font-size:18px">Bäst: ${partLbl(best)}, kl ${pad2(best.a%24)}–${pad2((best.b+1)%24)}</div><div style="opacity:.85;font-size:14px">Chans till ${sp?esc(sp):'fisk'} jämfört med ditt snitt på ${pct(M.base)} i ${esc(ui.pWater)}</div></div></div>`:''}
    <div class="scroll"><div class="fgrid"><div></div>${PARTS.map((p,i)=>`<div class="h"><span class="hl">${p}</span><span class="hs">${['Gryn.','Förm.','Efterm.','Skymn.','Natt'][i]}</span></div>`).join('')}
    ${grid.map((row,ri)=>`<div class="d">${dl(days[ri])}<small>${esc(WMO[row.find(Boolean)?.w.code]||'')}</small></div>${row.map(c=>c?`<div class="cell${c.past?' past':''}${ui.pSel===c.d+c.pi?' sel':''}" data-k="${c.d+c.pi}" style="background:${color(c.p)}"><b>${Math.round(c.p*100)}</b><span>${fmt(c.w.temp,0)}° ${fmt(c.w.wind,0)} m/s ${c.w.trend==null?'':c.w.trend<-1.5?'↘':c.w.trend>1.5?'↗':'→'}</span></div>`:'<div></div>').join('')}`).join('')}

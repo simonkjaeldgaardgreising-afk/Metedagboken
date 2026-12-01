@@ -42,7 +42,7 @@ nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--f
 input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--lake2);outline-offset:-1px}
 .notice{background:var(--soft);border-radius:8px;padding:10px 14px;margin:14px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
-.list{display:grid;gap:12px;padding-bottom:60px;align-items:start}
+.list{display:grid;gap:12px;padding-bottom:60px;align-items:stretch}
 @media(min-width:1280px){.list{grid-template-columns:repeat(auto-fill,minmax(600px,1fr))}.list .card{grid-template-columns:64px minmax(0,1fr) 190px}.list .empty{grid-column:1/-1}}
 .tl{position:fixed;right:max(6px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:84px;z-index:40;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
 .tl-marks{position:absolute;inset:0}
@@ -216,6 +216,10 @@ dialog.welcome{position:fixed}
 .card-demo{max-width:360px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .psect{margin:22px 0}
 .wheelbox{padding-top:6px}
+.beta{display:inline-block;vertical-align:middle;margin-left:6px;font:700 13px/1 Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--fly);color:#fff}
+.wabout{margin:6px 0 4px;max-width:760px}
+.wabout summary{cursor:pointer;font-weight:600;font-size:15px}
+.wabout p{margin:6px 0}
 .wctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 6px}
 .wctl select{width:auto;max-width:100%;font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 .wgrid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:24px;align-items:start}

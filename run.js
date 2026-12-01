@@ -646,6 +646,30 @@ const scenarios = {
     check('GPX-export av fångstpunkter', txt.includes('<wpt lat="57.700300" lon="11.970100">') && txt.includes('Karp 12 kg'), txt.slice(0, 300));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Prognos: blankpass och säsong räknas'(b, base) {
+    // 30 sommarpass med gräskarp som mål, karp på 4 av dem, inga pass på vintern
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const ps = []; for (let i = 0; i < 30; i++) { const m = 5 + (i % 5), d = 1 + (i % 27);
+      const date = `2025-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      ps.push({ ...tpl, id: 'kv' + i, water: 'Kyrkviken', spot: 'Udden', date, dateEnd: '', start: '18:00', end: '22:00', target: 'Gräskarp', lat: 57.7, lon: 11.97,
+        catches: i % 7 === 0 ? [{ id: 'kc' + i, species: 'Karp', weight: 12, count: 1, length: null, time: '20:00', date: '', bait: 'Boilie', notes: '' }] : [],
+        weather: { temp: 18, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3, sunrise: '04:30', sunset: '21:30' }, photos: [], sample: false }); }
+    fx.passes = ps;
+    const F3 = path.join(os.tmpdir(), 'metedagboken-fixtures-kv.json'); fs.writeFileSync(F3, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F3); await W(900);
+    await page.click('[data-tab=prognos]'); await W(400);
+    await page.selectOption('#pwater', 'Kyrkviken'); await W(300); await page.selectOption('#pspecies', 'Karp'); await W(800);
+    const head = await page.textContent('#prognos');
+    check('snittet räknar med blankpassen', /snitt på 1\d %/.test(head), head.slice(0, 160));
+    const month = new Date().getMonth();
+    if ([10, 11, 0, 1, 2].includes(month)) {
+      const vals = await page.$$eval('#prognos .cell b', l => l.map(e => +e.textContent));
+      check('karp på vintern får låg chans', vals.length > 10 && Math.max(...vals) <= 15, vals.slice(0, 10));
+      check('notis om att egen data saknas för månaden', (await page.textContent('#prognos')).includes('tumregler för säsong') && (await page.textContent('#prognos')).includes('kallt'));
+    }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

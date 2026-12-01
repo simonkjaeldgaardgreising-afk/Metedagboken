@@ -12,6 +12,7 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Plats för betet**: ange var betet låg på kartan, med koordinater eller från en GPX-fil (bait boat, GPS). Fångstpunkterna kan exporteras som GPX.
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
 - **Individer och återfångster**: koppla fångster till enskilda fiskar, med tillväxtkurva, viktförändring och bildjämförelse sida vid sida. Frivillig AI-jämförelse av fjällmönster med Claude via användarens egen Anthropic-nyckel (sparas bara på enheten, debiteras användarens eget konto).
+- **Säsongshjul (beta)** under Prognos: årets halvmånader per art, i läget Mängdfiske eller Specimenfiske (stor fisk = reggagränsen), med toppfönster och nu-visare. Utgår från grunddata (`SEASON_PRIOR` i app.js) som successivt ändras efter egna registreringar.
 - **Personliga rekord och reggor** enligt Sportfiskarnas Storfiskregister (minimivikterna läggs in i appen).
 - **Inköpslista**: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Synkas mellan enheter.
 - **Album** med alla fångstbilder och en tidslinje på passlistan.
