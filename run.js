@@ -587,6 +587,65 @@ const scenarios = {
     check('Hagsjösjön orörd, Hagsjön borta', waters.includes('Hagsjösjön') && !waters.includes('Hagsjön') && !waters.includes('Hagsjön norra'), waters);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Förslagslistan visar alla alternativ'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+    await page.click('#e_water'); await W(100);
+    await page.click('.catchrow [data-k=species]'); await W(100);
+    const st = await page.$eval('.catchrow [data-k=species]', i => [i.value, i.placeholder]);
+    check('fältet töms och visar gamla värdet som gråtext', st[0] === '' && st[1] === 'Karp', st);
+    await page.click('#e_water'); await W(100);
+    check('gamla värdet tillbaka om inget väljs', (await page.$eval('.catchrow [data-k=species]', i => i.value)) === 'Karp');
+    await page.click('.catchrow [data-k=species]'); await page.keyboard.type('Sutare'); await page.click('#e_water'); await W(100);
+    check('nytt val gäller', (await page.$eval('.catchrow [data-k=species]', i => [i.value, i.placeholder].join('|'))) === 'Sutare|');
+    await page.fill('.catchrow [data-k=species]', 'Egen art x'); await page.click('#e_water'); await page.click('.catchrow [data-k=species]'); await W(100);
+    check('egen text töms inte', (await page.$eval('.catchrow [data-k=species]', i => i.value)) === 'Egen art x');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Djupkarta från Deeper och plats för betet'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    page.on('dialog', d => d.accept());
+    // påhittad sjö: ca 300 x 200 m, djupast i mitten (7 m)
+    const c0 = [57.7, 11.97], rows = ['latitude,longitude,depth,time'];
+    for (let y = -100; y <= 100; y += 5) for (let x = -150; x <= 150; x += 3) { const r2 = (x / 150) ** 2 + (y / 100) ** 2; if (r2 > 1) continue;
+      rows.push(`${(c0[0] + y / 111320).toFixed(7)},${(c0[1] + x / (111320 * Math.cos(c0[0] * Math.PI / 180))).toFixed(7)},${(0.5 + 6.5 * (1 - r2)).toFixed(2)},2025-05-01 10:00:00`); }
+    rows.push('0,0,3.2,2025-05-01 10:00:01');
+    const csv = Buffer.from(rows.join('\n'));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Djupsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '12');
+    await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Djupsjön"] td:first-child'); await W(300);
+    check('tips om Deeper när djupkarta saknas', (await page.textContent('#viewSheet .depthbox')).includes('Lakebook'));
+    await page.setInputFiles('#wvDFile', { name: 'lakebook.csv', mimeType: 'text/csv', buffer: csv }); await W(1200);
+    const box = await page.textContent('#viewSheet .depthbox');
+    check('djupdata importerad', /3\s125 mätpunkter/.test(box) && /0,\d–(7|6,\d) m/.test(box), box.slice(0, 200));
+    const calls = await page.evaluate(() => window.__mapCalls);
+    check('djupkarta och djupkurvor på kartan', calls.includes('imageOverlay') && calls.filter(c => c === 'polyline').length >= 3, calls.filter(c => !c.startsWith('tile')).slice(-12));
+    await page.evaluate(c => window.__map._h.click({ latlng: { lat: c[0], lng: c[1] } }), c0); await W(100);
+    check('tryck på kartan visar djupet', /Djup ≈ <b>(7|6,\d) m/.test(await page.evaluate(() => window.__popup || '')), await page.evaluate(() => window.__popup));
+    await page.click('#viewSheet [data-close]'); await W(300);
+    // plats för betet
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Djupsjön")'); await page.click('#vEdit'); await W(300);
+    await page.click('[data-cpos]'); await W(300);
+    check('platsdialogen öppnas med karta och djupskala', !!(await page.$('#posDlg[open]')) && (await page.textContent('#posDlg')).includes('kurvor var'));
+    await page.evaluate(c => window.__map._h.click({ latlng: { lat: c[0] + 20 / 111320, lng: c[1] } }), c0); await W(100);
+    check('djup där betet ligger', /m djup/.test(await page.textContent('#posInfo')), await page.textContent('#posInfo'));
+    await page.fill('#posIn', 'N 57° 42.000\' E 011° 58.200\''); await page.click('#posUse'); await W(100);
+    check('koordinater i grader och minuter', (await page.textContent('#posInfo')).includes('57.70000, 11.97000'), await page.textContent('#posInfo'));
+    const gpx = `<?xml version="1.0"?><gpx version="1.1"><wpt lat="57.7003" lon="11.9701"><name>Plats A</name></wpt><wpt lat="57.7300" lon="11.9000"><name>Långt bort</name></wpt></gpx>`;
+    await page.setInputFiles('#posGpx', { name: 'boat.gpx', mimeType: 'application/gpx+xml', buffer: Buffer.from(gpx) }); await W(200);
+    check('GPX-punkter, närmast först', (await page.textContent('#posWpts [data-wpt="0"]')).includes('Plats A'));
+    await page.click('#posWpts [data-wpt="0"]'); await page.click('#posSave'); await W(200);
+    check('plats och djup på fisken', (await page.textContent('[data-posinfo]')).includes('m djup') && (await page.textContent('[data-cpos]')).includes('Plats satt'));
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) check('passvyn visar plats och djup', (await page.textContent('#viewSheet table')).includes('m djup'));
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Djupsjön"] td:first-child'); await W(300);
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#wvGpx')]);
+    const txt = require('fs').readFileSync(await dl.path(), 'utf8');
+    check('GPX-export av fångstpunkter', txt.includes('<wpt lat="57.700300" lon="11.970100">') && txt.includes('Karp 12 kg'), txt.slice(0, 300));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

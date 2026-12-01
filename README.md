@@ -8,6 +8,8 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
 - **Mäskning**: datum och tid, beten och mängder, metod, avstånd, djup, karta och bilder. Kopplas till passen efteråt.
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
+- **Djupkarta**: importera mätdata från Deeper Lakebook (CSV) per vatten. Djupkarta och djupkurvor visas på satellitkartan, och djupet syns där betet låg.
+- **Plats för betet**: ange var betet låg på kartan, med koordinater eller från en GPX-fil (bait boat, GPS). Fångstpunkterna kan exporteras som GPX.
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
 - **Individer och återfångster**: koppla fångster till enskilda fiskar, med tillväxtkurva, viktförändring och bildjämförelse sida vid sida. Frivillig AI-jämförelse av fjällmönster med Claude via användarens egen Anthropic-nyckel (sparas bara på enheten, debiteras användarens eget konto).
 - **Personliga rekord och reggor** enligt Sportfiskarnas Storfiskregister (minimivikterna läggs in i appen).

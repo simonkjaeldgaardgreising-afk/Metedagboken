@@ -9,9 +9,9 @@ const PNG = fs.readFileSync(path.join(__dirname, '..', 'icon-192.png'));
 // Minimal stand-in för Leaflet som registrerar anrop och klickhanterare
 const LEAFLET_STUB = `(function(){window.__mapCalls=[];const obj=k=>{const o={_h:{},addTo(){return o},setView(){return o},fitBounds(){return o},
 on(ev,f){o._h[ev]=f;if(k==='map')window.__map=o;return o},off(ev){delete o._h[ev];return o},removeLayer(){return o},remove(){},setLatLng(){return o},
-bindPopup(){return o},bindTooltip(){return o}};return o};
+bindPopup(){return o},bindTooltip(){return o},invalidateSize(){return o},setContent(c){window.__popup=c;return o},openOn(){return o}};return o};
 window.L={map:()=>obj('map'),tileLayer:u=>{window.__mapCalls.push('tile:'+u);return obj()},layerGroup:()=>obj(),marker:()=>obj(),circleMarker:()=>obj(),
-polyline:()=>obj(),polygon:p=>{window.__mapCalls.push('polygon:'+p.length);return obj()},control:{layers:()=>{window.__mapCalls.push('layers');return obj()}}}})();`;
+polyline:()=>{window.__mapCalls.push('polyline');return obj()},imageOverlay:(u,b)=>{window.__mapCalls.push('imageOverlay');return obj()},popup:()=>obj(),polygon:p=>{window.__mapCalls.push('polygon:'+p.length);return obj()},control:{layers:()=>{window.__mapCalls.push('layers');return obj()}}}})();`;
 
 function createDrive() {
   const files = new Map(); let fid = 0;

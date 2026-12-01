@@ -24,7 +24,7 @@ const VALKOMMEN={
   ],
 };
 const NYHET={
-  id:'2026-12-03m',
+  id:'2026-12-04a',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -35,6 +35,9 @@ const NYHET={
     '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
     '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
     '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
+    '<b>Djupkarta från Deeper</b>: exportera mätdata från Lakebook och importera filen under Vattendrag, så visas djupkarta och djupkurvor på sjön. Tryck på kartan för att se djupet.',
+    '<b>Plats för betet</b>: med bait boat eller GPS kan du ange var betet låg, på kartan, med koordinater eller från en GPX-fil. Appen visar djupet och avståndet från swimmet, och fångstpunkterna syns på vattnets karta.',
+    '<b>Listor med förslag</b> (art, bete, vatten m.m.) visar nu alla alternativ när du trycker i ett fält som redan är ifyllt.',
     '<b>Popup-fönster</b> stängs nu genom att trycka utanför dem eller på ✕ i hörnet.',
     '<b>Sidan på fiskbilden fastställs automatiskt</b> om du har lagt in en Anthropic-nyckel. Gamla bilder kan märkas på en gång under Inställningar.',
     '<b>AI-jämförelse (frivillig)</b>: har du ett eget konto hos Anthropic kan Claude jämföra fjällmönster och kännetecken åt dig. Lägg in din nyckel under Inställningar. Kostnaden dras från ditt eget konto.',
@@ -98,7 +101,8 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];
-const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv')};
+const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv');depths=all.filter(p=>!p.deleted&&p.kind==='depth')};
+let depths=[];
 let indivs=[];
 let marks=[];
 let shop=[];
@@ -702,6 +706,145 @@ function bindWheel(D,mode){
     $('#wInfo').innerHTML=`<div class="winfo"><b>${esc(d.s)}, ${segLbl(k)}–${segLbl(k,true)}</b><br>${d.n[k]?`${d.n[k]} pass, ${d.hit[k]} ${nm} (${Math.round(d.hit[k]/d.n[k]*100)} %)${d.fish[k]?`, ${d.fish[k]} fiskar`:''}`:'Inga egna pass den här perioden'}${d.best[k]?`<br>Största: ${fmt(d.best[k].weight,3)} kg, ${esc(d.best[k].water||'')} ${esc(d.best[k].date||'')}`:''}${bw?`<br>Bäst i: ${esc(bw[0])}`:''}${d.eff[k]<3?`<br><span class="sub">Lite data: färgen bygger mest på ${d.prior?'allmänna tumregler':'närliggande perioder'}.</span>`:''}</div>`};
   $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');show(ui.wSel[0],ui.wSel[1])});
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
+}
+
+/* ---------- djupkarta (Deeper) och positioner för betet ---------- */
+/* En djupkarta (kind 'depth') per vatten: mätpunkter från t.ex. Deeper Lakebook samlas i ett rutnät
+   (några meter per ruta) med djupet i cm (Int16, -1 = ingen data), sparat som base64 så att det synkas. */
+const M_LAT=111320,mLon=lat=>111320*Math.cos(lat*Math.PI/180);
+const distM=(a,b)=>{const dy=(b.lat-a.lat)*M_LAT,dx=(b.lon-a.lon)*mLon((a.lat+b.lat)/2);return Math.hypot(dx,dy)};
+const depthFor=w=>depths.find(d=>normS(d.water)===normS(w));
+function parseDepthFile(text){
+  const lines=text.replace(/^﻿/,'').split(/\r?\n/).filter(l=>l.trim());if(!lines.length)return [];
+  const h=lines[0],delim=[';','\t',','].map(d=>[d,h.split(d).length]).sort((a,b)=>b[1]-a[1])[0][0];
+  const cells=l=>l.split(delim).map(x=>x.trim().replace(/^"|"$/g,''));
+  const hd=cells(h).map(x=>x.toLowerCase());const hasHead=hd.some(x=>/[a-zåäö]/.test(x)&&!/^[-\d.,e]+$/.test(x));
+  const find=re=>hd.findIndex(x=>re.test(x));
+  let la=0,lo=1,de=2,ft=false;
+  if(hasHead){la=find(/^lat|latitud/);lo=find(/^lon|^lng|longitud/);de=find(/depth|djup/);ft=de>=0&&/ft|feet|fot/.test(hd[de]);if(la<0||lo<0||de<0)throw new Error('Hittar inte kolumnerna för latitud, longitud och djup i filen.')}
+  const num=x=>{if(x==null||x==='')return NaN;return +(delim===','?x:x.replace(',','.'))};
+  const out=[];
+  for(const l of lines.slice(hasHead?1:0)){const c=cells(l);const a=num(c[la]),b=num(c[lo]);let d=num(c[de]);
+    if(!isFinite(a)||!isFinite(b)||!isFinite(d)||(a===0&&b===0)||Math.abs(a)>90||Math.abs(b)>180)continue;
+    d=Math.abs(d)*(ft?.3048:1);if(d<=0||d>300)continue;out.push([a,b,d])}
+  return out;
+}
+const DEPTH_CELL=4,DEPTH_MAX_CELLS=140000;
+function buildDepthGrid(pts){
+  let a0=Infinity,a1=-Infinity,b0=Infinity,b1=-Infinity;for(const [a,b] of pts){if(a<a0)a0=a;if(a>a1)a1=a;if(b<b0)b0=b;if(b>b1)b1=b}
+  const latm=(a0+a1)/2;let cell=DEPTH_CELL,nx,ny;
+  for(;;){nx=Math.max(2,Math.ceil((b1-b0)*mLon(latm)/cell)+3);ny=Math.max(2,Math.ceil((a1-a0)*M_LAT/cell)+3);if(nx*ny<=DEPTH_MAX_CELLS)break;cell*=1.25}
+  const dLat=cell/M_LAT,dLon=cell/mLon(latm),lat0=a0-dLat,lon0=b0-dLon;
+  const sum=new Float64Array(nx*ny),cnt=new Uint32Array(nx*ny);
+  for(const [a,b,d] of pts){const x=Math.floor((b-lon0)/dLon),y=Math.floor((a-lat0)/dLat);if(x<0||y<0||x>=nx||y>=ny)continue;sum[y*nx+x]+=d;cnt[y*nx+x]++}
+  let v=new Float32Array(nx*ny).fill(-1);for(let i=0;i<v.length;i++)if(cnt[i])v[i]=sum[i]/cnt[i];
+  /* fyll små luckor mellan mätlinjerna, men gissa inte långt utanför där det mätts */
+  for(let pass=0;pass<3;pass++){const nv=v.slice();for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const i=y*nx+x;if(v[i]>=0)continue;let s=0,n=0;
+      for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if((dx||dy)&&xx>=0&&yy>=0&&xx<nx&&yy<ny&&v[yy*nx+xx]>=0){s+=v[yy*nx+xx];n++}}
+      if(n>=3)nv[i]=s/n}v=nv}
+  { const sm=v.slice();for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const i=y*nx+x;if(v[i]<0)continue;let s=0,n=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if(xx>=0&&yy>=0&&xx<nx&&yy<ny&&v[yy*nx+xx]>=0){s+=v[yy*nx+xx];n++}}sm[i]=s/n}v=sm }
+  const i16=new Int16Array(nx*ny);let mn=Infinity,mx=0;for(let i=0;i<v.length;i++){if(v[i]<0){i16[i]=-1;continue}const cm=Math.round(v[i]*100);i16[i]=Math.min(32000,cm);if(v[i]<mn)mn=v[i];if(v[i]>mx)mx=v[i]}
+  const by=new Uint8Array(i16.buffer);let bin='';for(let i=0;i<by.length;i+=0x8000)bin+=String.fromCharCode.apply(null,by.subarray(i,i+0x8000));
+  return {lat0,lon0,dLat,dLon,nx,ny,cell:+cell.toFixed(1),vals:btoa(bin),min:+mn.toFixed(2),max:+mx.toFixed(2)};
+}
+const gridCache=new Map();
+function gridVals(g){const k=g.vals.length+'|'+g.vals.slice(0,64)+g.vals.slice(-64);if(gridCache.has(k))return gridCache.get(k);const bin=atob(g.vals),by=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)by[i]=bin.charCodeAt(i);const v=new Int16Array(by.buffer);gridCache.set(k,v);return v}
+function gridPoints(g){const v=gridVals(g),out=[];for(let y=0;y<g.ny;y++)for(let x=0;x<g.nx;x++){const d=v[y*g.nx+x];if(d>=0)out.push([g.lat0+(y+.5)*g.dLat,g.lon0+(x+.5)*g.dLon,d/100])}return out}
+function depthAt(g,lat,lon){if(!g)return null;const v=gridVals(g);const fx=(lon-g.lon0)/g.dLon-.5,fy=(lat-g.lat0)/g.dLat-.5;const x0=Math.floor(fx),y0=Math.floor(fy);
+  const at=(x,y)=>x>=0&&y>=0&&x<g.nx&&y<g.ny?v[y*g.nx+x]:-1;const c=[[x0,y0],[x0+1,y0],[x0,y0+1],[x0+1,y0+1]].map(([x,y])=>at(x,y));
+  if(c.every(d=>d>=0)){const tx=fx-x0,ty=fy-y0;return ((c[0]*(1-tx)+c[1]*tx)*(1-ty)+(c[2]*(1-tx)+c[3]*tx)*ty)/100}
+  const ok=c.filter(d=>d>=0);return ok.length?ok.reduce((a,b)=>a+b,0)/ok.length/100:null}
+const DEPTH_COLS=[[205,245,255],[110,200,240],[40,120,200],[20,60,150],[8,20,80]];
+function depthColor(t){t=Math.max(0,Math.min(1,t))*(DEPTH_COLS.length-1);const i=Math.min(DEPTH_COLS.length-2,Math.floor(t)),f=t-i,a=DEPTH_COLS[i],b=DEPTH_COLS[i+1];return [0,1,2].map(k=>Math.round(a[k]+(b[k]-a[k])*f))}
+function depthImage(g){const v=gridVals(g),cv=document.createElement('canvas');cv.width=g.nx;cv.height=g.ny;const ctx=cv.getContext('2d'),im=ctx.createImageData(g.nx,g.ny);
+  for(let y=0;y<g.ny;y++)for(let x=0;x<g.nx;x++){const d=v[y*g.nx+x],o=((g.ny-1-y)*g.nx+x)*4;if(d<0){im.data[o+3]=0;continue}const c=depthColor((d/100-g.min)/Math.max(.1,g.max-g.min));im.data[o]=c[0];im.data[o+1]=c[1];im.data[o+2]=c[2];im.data[o+3]=175}
+  ctx.putImageData(im,0,0);return cv.toDataURL('image/png')}
+const contourStep=g=>{const r=g.max-g.min;return r<=4?.5:r<=15?1:r<=40?2:5};
+/* Djupkurvor med marching squares på rutnätet */
+function contours(g){const v=gridVals(g),step=contourStep(g),out=[];const P=(x,y)=>[g.lat0+(y+.5)*g.dLat,g.lon0+(x+.5)*g.dLon];
+  for(let lv=Math.ceil(g.min/step)*step;lv<g.max;lv+=step){const L=lv*100,segs=[];
+    for(let y=0;y<g.ny-1;y++)for(let x=0;x<g.nx-1;x++){const a=v[y*g.nx+x],b=v[y*g.nx+x+1],c=v[(y+1)*g.nx+x+1],d=v[(y+1)*g.nx+x];if(a<0||b<0||c<0||d<0)continue;
+      const idx=(a>L?1:0)|(b>L?2:0)|(c>L?4:0)|(d>L?8:0);if(idx===0||idx===15)continue;
+      const lerp=(p,q,vp,vq)=>{const t=(L-vp)/((vq-vp)||1);return [p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]};
+      const A=P(x,y),B=P(x+1,y),Cc=P(x+1,y+1),D=P(x,y+1);
+      const e={t:()=>lerp(A,B,a,b),r:()=>lerp(B,Cc,b,c),b:()=>lerp(D,Cc,d,c),l:()=>lerp(A,D,a,d)};
+      const T={1:['l','t'],2:['t','r'],3:['l','r'],4:['r','b'],5:[['l','t'],['r','b']],6:['t','b'],7:['l','b'],8:['l','b'],9:['t','b'],10:[['t','r'],['l','b']],11:['r','b'],12:['l','r'],13:['t','r'],14:['l','t']}[idx];
+      for(const pr of Array.isArray(T[0])?T:[T])segs.push([e[pr[0]](),e[pr[1]]()])}
+    if(segs.length)out.push({lv,segs})}
+  return out}
+function addDepthLayers(m,g,opt={}){
+  if(!window.L||!g)return {};
+  const bounds=[[g.lat0,g.lon0],[g.lat0+g.ny*g.dLat,g.lon0+g.nx*g.dLon]];
+  const img=L.imageOverlay?L.imageOverlay(depthImage(g),bounds,{opacity:.85,className:'depthimg'}):null;
+  const cl=L.layerGroup?L.layerGroup():null;
+  if(cl)for(const c of contours(g)){const pl=L.polyline(c.segs,{color:'#fff',weight:Math.abs(c.lv%(contourStep(g)*2))<1e-6?1.6:.8,opacity:.75,interactive:false});pl.addTo(cl)}
+  if(img&&opt.img!==false)img.addTo(m);if(cl&&opt.lines!==false)cl.addTo(m);
+  return {img,lines:cl,bounds};
+}
+function depthLegend(g){const st=contourStep(g);return `<div class="dlegend"><span>${fmt(g.min,1)} m</span><span class="dbar" style="background:linear-gradient(90deg,${DEPTH_COLS.map(c=>`rgb(${c})`).join(',')})"></span><span>${fmt(g.max,1)} m</span><span class="sub">· kurvor var ${fmt(st,1)} m</span></div>`}
+async function importDepth(w,file,merge){
+  const text=await file.text();let pts=parseDepthFile(text);
+  if(pts.length<20)throw new Error(pts.length?`Bara ${pts.length} mätpunkter med position hittades. Exportera från Lakebook en karta gjord i läget Boat, Bait boat eller Shore.`:'Hittade inga mätpunkter med position och djup i filen.');
+  const ex=depthFor(w);const n=pts.length;if(merge&&ex)pts=pts.concat(gridPoints(ex.grid));
+  const grid=buildDepthGrid(pts);const now=new Date().toISOString();
+  const rec=ex?structuredClone(ex):{id:uid(),kind:'depth',water:w,createdAt:now};
+  Object.assign(rec,{grid,points:(merge&&ex?(ex.points||0):0)+n,source:file.name,importedAt:now,updatedAt:now});
+  await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();autoSync();return {n,grid};
+}
+
+/* Var betet låg: c.pos = {lat, lon}. Sätts på kartan, med klistrade koordinater eller från en GPX-fil. */
+function parseCoords(t){t=(t||'').trim();if(!t)return null;
+  const at=t.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);if(at)return {lat:+at[1],lon:+at[2]};
+  const dm=t.match(/([NS])?\s*(\d{1,2})[°\s]+(\d{1,2}(?:[.,]\d+)?)['′]?\s*([NS])?[\s,;]+([EWÖV])?\s*(\d{1,3})[°\s]+(\d{1,2}(?:[.,]\d+)?)['′]?\s*([EWÖV])?/i);
+  if(dm){const lat=(+dm[2]+(+dm[3].replace(',','.'))/60)*(/s/i.test(dm[1]||dm[4]||'')?-1:1),lon=(+dm[6]+(+dm[7].replace(',','.'))/60)*(/[wv]/i.test(dm[5]||dm[8]||'')?-1:1);return {lat,lon}}
+  let m=t.includes('.')?t.match(/(-?\d+(?:\.\d+)?)\s*[,;\s]\s*(-?\d+(?:\.\d+)?)/):t.match(/(-?\d+(?:,\d+)?)\s*[;\s]\s*(-?\d+(?:,\d+)?)/);
+  if(!m)return null;const lat=+m[1].replace(',','.'),lon=+m[2].replace(',','.');if(!isFinite(lat)||!isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)return null;return {lat,lon}}
+function parseGpx(text){const doc=new DOMParser().parseFromString(text,'application/xml');const out=[];
+  for(const el of doc.querySelectorAll('wpt,rtept,trkpt')){const lat=+el.getAttribute('lat'),lon=+el.getAttribute('lon');if(!isFinite(lat)||!isFinite(lon))continue;
+    out.push({lat,lon,name:(el.querySelector('name')?.textContent||'').trim(),kind:el.tagName})}
+  const w=out.filter(x=>x.kind==='wpt');return w.length?w:out.slice(-50)}
+const swimPos=(w,sp)=>{const s=findSwim(w,sp);if(!s||s.lat==null)return null;return {lat:+s.lat,lon:+s.lon}};
+function posInfo(pos,w,sp){if(!pos)return '';const parts=[];const s=swimPos(w,sp);if(s){const d=distM(s,pos);parts.push(`${fmt(d,0)} m från swimmet (≈ ${fmt(d/((prefs.wrapFt||12)*FT),1)} wraps)`)}
+  const g=depthFor(w);const dd=g?depthAt(g.grid,pos.lat,pos.lon):null;if(dd!=null)parts.push(`${fmt(dd,1)} m djup`);return parts.join(' · ')}
+const posTxt=p=>`${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`;
+let posMap=null;
+function openPos(c,p,done){
+  const d=$('#posDlg');let pos=c.pos?{...c.pos}:null,wpts=[],mk=null;
+  const w=p.water||'',sp=p.spot||'';const g=depthFor(w);const sw=swimPos(w,sp);
+  $('#posBody').innerHTML=`<h2 id="posTitle" tabindex="-1" autofocus>Var låg betet?</h2>
+    <p class="sub" style="margin:0 0 8px">${esc(c.species||'Fisk')}${c.weight!=null?', '+fmt(c.weight,3)+' kg':''} · ${esc(w)}${sp?' · '+esc(sp):''}</p>
+    <div id="posMap" class="posmap"></div>${g?depthLegend(g.grid):''}
+    <p class="sub" id="posHelp">Tryck på kartan där betet låg, klistra in koordinater från bait boat eller GPS, eller hämta en punkt från en GPX-fil.</p>
+    <p id="posInfo" class="posinfo"></p>
+    <div class="row posrow"><input id="posIn" placeholder="t.ex. 57.70812, 11.97461" autocomplete="off"><button type="button" class="btn" id="posUse">Använd</button><label class="btn">GPX-fil<input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" id="posGpx" hidden></label></div>
+    <div id="posWpts" class="poswpts"></div>
+    <div class="row wbtns">${c.pos?'<button type="button" class="btn" id="posDel">Ta bort plats</button>':''}<button type="button" class="btn" id="posCancel">Avbryt</button><button type="button" class="btn primary" id="posSave">Spara</button></div>`;
+  const show=()=>{$('#posInfo').innerHTML=pos?`<b>📍 ${posTxt(pos)}</b>${posInfo(pos,w,sp)?'<br>'+esc(posInfo(pos,w,sp)):''}`:'<span class="sub">Ingen plats vald.</span>';$('#posSave').disabled=!pos;
+    if(posMap&&window.L&&pos){if(mk)mk.setLatLng([pos.lat,pos.lon]);else{mk=L.circleMarker([pos.lat,pos.lon],{radius:9,color:'#fff',weight:2,fillColor:'#ff7a1f',fillOpacity:1});mk.addTo(posMap)}}};
+  const center=pos||sw||(()=>{const r=passes.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return r?{lat:+r.lat,lon:+r.lon}:p.lat!=null?{lat:+p.lat,lon:+p.lon}:g?{lat:g.grid.lat0+g.grid.ny*g.grid.dLat/2,lon:g.grid.lon0+g.grid.nx*g.grid.dLon/2}:null})();
+  if(posMap){posMap.remove();posMap=null}
+  if(window.L&&center){posMap=L.map('posMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([center.lat,center.lon],pos||sw?17:15);addBase(posMap);
+    if(g)addDepthLayers(posMap,g.grid);
+    if(sw)L.circleMarker([sw.lat,sw.lon],{radius:7,color:'#fff',weight:2,fillColor:'#2f7d32',fillOpacity:1}).addTo(posMap);
+    posMap.on('click',e=>{pos={lat:+e.latlng.lat.toFixed(6),lon:+e.latlng.lng.toFixed(6)};show()});
+    setTimeout(()=>posMap&&posMap.invalidateSize&&posMap.invalidateSize(),60)}
+  else{$('#posMap').hidden=true;$('#posHelp').textContent='Vattnet har ingen position ännu, så kartan kan inte visas. Klistra in koordinater eller hämta en punkt från en GPX-fil.'}
+  $('#posUse').onclick=()=>{const r=parseCoords($('#posIn').value);if(!r){toast('Kunde inte läsa koordinaterna');return}pos={lat:+r.lat.toFixed(6),lon:+r.lon.toFixed(6)};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()};
+  $('#posGpx').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;wpts=parseGpx(await f.text());
+    if(!wpts.length){toast('Hittade inga punkter i filen');return}
+    const ref=sw||center;if(ref)wpts.sort((a,b)=>distM(ref,a)-distM(ref,b));
+    $('#posWpts').innerHTML=`<p class="sub" style="margin:6px 0">${wpts.length} punkter${ref?', närmast först':''}:</p>`+wpts.slice(0,30).map((x,i)=>`<button type="button" class="btn small" data-wpt="${i}">${esc(x.name||'Punkt '+(i+1))}${ref?` · ${fmt(distM(ref,x),0)} m`:''}</button>`).join('');
+    $('#posWpts').querySelectorAll('[data-wpt]').forEach(b=>b.onclick=()=>{const x=wpts[+b.dataset.wpt];pos={lat:+x.lat.toFixed(6),lon:+x.lon.toFixed(6)};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()})};
+  $('#posCancel').onclick=()=>d.close();
+  $('#posSave').onclick=()=>{d.close();done(pos)};
+  if($('#posDel'))$('#posDel').onclick=()=>{d.close();done(null)};
+  d.onclose=()=>{if(posMap){posMap.remove();posMap=null}};
+  if(d.showModal)d.showModal();else d.setAttribute('open','');show();
+}
+function gpxDownload(name,pts){
+  const x=s=>String(s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+  const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Metedagboken" xmlns="http://www.topografix.com/GPX/1/1">\n${pts.map(p=>`  <wpt lat="${p.lat.toFixed(6)}" lon="${p.lon.toFixed(6)}"><name>${x(p.name)}</name>${p.desc?`<desc>${x(p.desc)}</desc>`:''}</wpt>`).join('\n')}\n</gpx>\n`;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([xml],{type:'application/gpx+xml'}));a.download=name.replace(/[^\wåäöÅÄÖ .-]+/g,'_')+'.gpx';document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
 }
 
 /* ---------- byt namn på vatten eller slå ihop två ---------- */
@@ -1344,6 +1487,18 @@ function openWaterView(w,selSwim){
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
+    ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
+      const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
+      const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
+      const mx=Math.max(1,...bins.values());
+      return `<div class="depthbox">
+        ${dg?`${depthLegend(dg.grid)}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}</div>
+          <p class="sub" style="margin:4px 0">Djupkarta från ${esc(dg.source||'ekolod')}: ${(dg.points||0).toLocaleString('sv')} mätpunkter, ${fmt(dg.grid.min,1)}–${fmt(dg.grid.max,1)} m, rutor om ${fmt(dg.grid.cell,1)} m. Tryck på kartan för att se djupet.</p>`
+        :`<p class="sub" style="margin:4px 0">Har du ett Deeper-ekolod? Exportera mätdata från Lakebook (maps.deepersonar.com) som CSV och importera filen här, så visas djupkartan på sjön.</p>`}
+        <div class="row"><label class="btn small">${dg?'Lägg till djupdata':'Importera djupdata (Deeper)'}<input type="file" accept=".csv,.txt,text/csv" id="wvDFile" hidden></label>${dg?'<label class="btn small">Ersätt djupdata<input type="file" accept=".csv,.txt,text/csv" id="wvDRepl" hidden></label><button type="button" class="btn small" id="wvDDel">Ta bort djupkartan</button>':''}${cp.length?`<button type="button" class="btn small" id="wvGpx">Exportera fångstpunkter (GPX)</button>`:''}</div>
+        <span class="sub" id="wvDSt"></span>
+        ${bins.size?`<h3 class="wsub">Djup där fisken togs</h3><div class="dbins">${[...bins.entries()].sort((a,b)=>a[0]-b[0]).map(([k,n])=>{const st=dg.grid.max-dg.grid.min>12?2:1;return `<div class="dbin"><span>${fmt(k,0)}–${fmt(k+st,0)} m</span><span class="dbarv" style="width:${Math.round(n/mx*100)}%"></span><b>${n}</b></div>`}).join('')}</div>`:''}
+      </div>`})()}
     <h2 class="sec">Swims</h2>
     <p class="sub" style="margin:0">Tryck på ett swim för att visa dess pass nedan. Har du döpt samma plats olika? Dra <b>⠿</b> på ett swim och släpp det på det andra, så slås de ihop. ${noSwim?`${noSwim} pass saknar swim.`:''}</p>
     <div class="swims">${names.length?names.map(n=>{const r=findSwim(w,n),st=stat(n);return `<div class="swim${selSwim&&normS(selSwim)===normS(n)?' sel':''}" data-swim="${esc(n)}">
@@ -1379,7 +1534,14 @@ function openWaterView(w,selSwim){
   // karta
   const pts=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);
   const ref=list.find(p=>p.lat!=null);
-  if(window.L&&(pts.length||ref)){
+  {const imp=async(inp,merge)=>{const f=inp.files[0];inp.value='';if(!f)return;$('#wvDSt').textContent='Läser in djupdata…';
+      try{const r=await importDepth(w,f,merge);toast(`${r.n.toLocaleString('sv')} mätpunkter importerade, ${fmt(r.grid.min,1)}–${fmt(r.grid.max,1)} m`);const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y}
+      catch(e){$('#wvDSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
+    const f1=$('#wvDFile');if(f1)f1.onchange=()=>imp(f1,true);const f2=$('#wvDRepl');if(f2)f2.onchange=()=>imp(f2,false);
+    const dl=$('#wvDDel');if(dl)dl.onclick=async()=>{if(!confirm('Ta bort djupkartan för '+w+'?'))return;const g=depthFor(w);const t={id:g.id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==g.id).concat(t);refresh();autoSync();openWaterView(w,selSwim)};
+    const gx=$('#wvGpx');if(gx)gx.onclick=()=>{const pts=[];for(const p of list)for(const c of p.catches||[])if(c.pos)pts.push({lat:c.pos.lat,lon:c.pos.lon,name:`${catchDate(c,p)} ${c.species||''}${c.weight!=null?' '+fmt(c.weight,3)+' kg':''}`.trim(),desc:[p.spot,c.bait].filter(Boolean).join(' · ')});
+      for(const s0 of swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null))pts.push({lat:+s0.lat,lon:+s0.lon,name:'Swim: '+s0.name});gpxDownload(w+' fångstpunkter',pts);toast(`${pts.length} punkter exporterade`)}}
+  if(window.L&&(pts.length||ref||depthFor(w))){
     viewMap=L.map('wvMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(viewMap);
     const b=[];
     for(const s0 of pts){const st=stat(s0.name);const col=selSwim&&normS(selSwim)===normS(s0.name)?'#e8590c':'#2f7d32';
@@ -1388,9 +1550,17 @@ function openWaterView(w,selSwim){
       if(mk.bindTooltip)mk.bindTooltip(s0.name,isArea?{permanent:true,direction:'center',className:'areatip'}:{permanent:true,direction:'top',offset:[0,-8]});
       if(isArea)for(const v of s0.area)b.push(v);
       const pop=document.createElement('div');pop.innerHTML=`<b>${esc(s0.name)}</b><br>${st.ps.length} pass · ${st.fish} fisk<br>`;const a=document.createElement('a');a.href='#';a.textContent='Visa pass';a.onclick=e=>{e.preventDefault();openWaterView(w,s0.name)};pop.append(a);mk.bindPopup(pop);b.push([s0.lat,s0.lon])}
-    if(b.length>1)viewMap.fitBounds(b,{padding:[40,40],maxZoom:17});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
+    const dg=depthFor(w),dl=dg?addDepthLayers(viewMap,dg.grid):{};
+    if(dg&&!b.length){b.push(dl.bounds[0],dl.bounds[1])}
+    const cpl=L.layerGroup?L.layerGroup():null;
+    for(const p of list)for(const c of p.catches||[])if(c.pos){const big=isRegga(c);const cm=L.circleMarker([c.pos.lat,c.pos.lon],{radius:big?8:6,color:'#fff',weight:1.5,fillColor:big?'#d9480f':'#ff922b',fillOpacity:.95});
+      const dd=dg?depthAt(dg.grid,c.pos.lat,c.pos.lon):null;cm.bindPopup(`<b>${catchTxt(c)}</b><br>${esc(catchDate(c,p))}${p.spot?' · '+esc(p.spot):''}${dd!=null?'<br>'+fmt(dd,1)+' m djup':''}`);if(cpl)cm.addTo(cpl)}
+    if(cpl)cpl.addTo(viewMap);
+    if(dg)viewMap.on('click',e=>{const dd=depthAt(dg.grid,e.latlng.lat,e.latlng.lng);if(dd!=null&&L.popup)L.popup().setLatLng(e.latlng).setContent(`Djup ≈ <b>${fmt(dd,1)} m</b>`).openOn(viewMap)});
+    const tg=(id,ly)=>{const el=$(id);if(el&&ly)el.onchange=()=>{if(el.checked)ly.addTo(viewMap);else viewMap.removeLayer(ly)}};tg('#wvDImg',dl.img);tg('#wvDLines',dl.lines);tg('#wvDPts',cpl);
+    if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
     $('#wvMapNote').textContent=pts.length?'':'Inga swims är utmarkerade än. Tryck Markera på kartan på ett swim.';
-  }else{$('#wvMap').hidden=true;$('#wvMapNote').textContent=ref||pts.length?'':'Vattnet saknar position. Tryck Position för vattnet för att visa en karta.'}
+  }else{$('#wvMap').hidden=true;$('#wvMapNote').textContent=ref||pts.length||depthFor(w)?'':'Vattnet saknar position. Tryck Position för vattnet för att visa en karta.'}
 }
 /* Dra ett swim till ett annat för att slå ihop dem (mus och touch via pointer events) */
 function swimDrag(h,sh,w,selSwim){
@@ -1857,7 +2027,7 @@ function openView(id,back,hl){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null)?'<th>Wraps</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th><th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td><td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
         ${p.notes?`<h3 style="font-size:24px;margin-top:20px">Anteckningar</h3><p class="prose">${esc(p.notes)}</p>`:''}
@@ -2073,6 +2243,7 @@ function renderCatches(){
     <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
     <div class="wraprow"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
+    <div class="posline"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button><span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')):'Med bait boat eller GPS i stället för wraps'}</span></div>
     <div class="indrow"><span class="sub">Individ</span><button type="button" class="btn small${c.indiv?' on':''}" data-indpick>${c.indiv?'🐟 '+esc(indivName(c.indiv)):'Koppla till individ…'}</button>${c.indiv?`<button type="button" class="btn small ghost" data-indview="${esc(c.indiv)}">Visa</button>`:''}</div>
     <div class="opts">
       <input data-k="notes" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">
@@ -2087,6 +2258,8 @@ function renderCatches(){
     hydrateImgs(s);bindMarkThumbs(s);s.querySelector('[data-mkcam]').onclick=()=>{const nn=r.querySelector('[data-k=mark]').value.trim();if(!nn){toast('Skriv riktmärkets namn först');return}openMark(w,sp,nn,()=>slot(r))}};
   el.querySelectorAll('.catchrow').forEach(r=>{const i=r.querySelector('[data-k=mark]');if(!i)return;slot(r);i.addEventListener('input',()=>slot(r))});
   el.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);c.sides=c.sides||{};const id=b.dataset.side,n={'':'V','V':'H','H':''}[c.sides[id]||''];if(n)c.sides[id]=n;else delete c.sides[id];renderCatches()});
+  el.querySelectorAll('[data-cpos]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);
+    openPos(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim()},pos=>{if(pos)c.pos=pos;else delete c.pos;renderCatches()})});
   el.querySelectorAll('[data-indpick]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);if(!c.species){toast('Skriv art först');return}
     openIndPick(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim(),date:$('#e_date')?.value||E.p.date},id=>{if(id===undefined)return;if(id)c.indiv=id;else delete c.indiv;renderCatches()})});
   el.querySelectorAll('[data-indview]').forEach(b=>b.onclick=()=>openIndView(b.dataset.indview));
@@ -2504,6 +2677,17 @@ window.addEventListener('popstate',e=>{
   navRestore(d);
 });
 try{history.replaceState({fd:0},'')}catch{}
+
+/* Fält med förslagslista (art, bete, vatten, riktmärke …): webbläsaren visar bara förslag som matchar det som
+   redan står i fältet. Trycker man på ett fält som har ett värde från listan töms det tillfälligt så att hela
+   listan visas, med det gamla värdet som gråtext. Väljer man inget kommer det gamla värdet tillbaka. */
+document.addEventListener('pointerdown',e=>{
+  const i=e.target;if(!(i instanceof HTMLInputElement)||!i.list||i===document.activeElement||!i.value)return;
+  const v=i.value.trim();if(![...i.list.options].some(o=>o.value.trim().toLowerCase()===v.toLowerCase()))return;
+  i.dataset.prevVal=i.value;i.dataset.prevPh=i.placeholder;i.placeholder=i.value;i.value='';
+  const done=()=>{if(i.value===''&&i.dataset.prevVal!=null)i.value=i.dataset.prevVal;i.placeholder=i.dataset.prevPh||'';delete i.dataset.prevVal;delete i.dataset.prevPh;i.removeEventListener('blur',done)};
+  i.addEventListener('blur',done);
+},true);
 
 /* Alla popup-fönster: stäng genom att trycka utanför, med ✕ uppe i hörnet eller med Esc */
 document.querySelectorAll('dialog').forEach(d=>{

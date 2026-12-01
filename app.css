@@ -72,6 +72,25 @@ body.has-tl #list{padding-right:96px}
 .wx .miss{color:var(--fly)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .markdlg{max-width:720px}
+.posdlg{max-width:760px}
+#posBody{padding:20px 20px 16px}
+.posdlg h2{font-size:28px;margin:0 0 4px;outline:none;padding-right:40px}
+.posmap{height:min(48vh,420px);border-radius:10px;overflow:hidden;background:var(--soft)}
+.posinfo{margin:8px 0;font-size:15px}
+.posrow{gap:8px;align-items:center}
+.posrow input{flex:1 1 200px;min-width:0;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.poswpts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.posline{grid-column:1/-1;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.posline .btn.on{border-color:var(--fly)}
+.depthimg{image-rendering:auto}
+.depthbox{margin:8px 0 4px}
+.dlegend{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0;flex-wrap:wrap}
+.dbar{display:inline-block;width:140px;height:10px;border-radius:5px}
+.dtog{gap:14px;font-size:14px}
+.dtog label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.dbins{display:grid;gap:4px;max-width:420px}
+.dbin{display:grid;grid-template-columns:70px 1fr 30px;align-items:center;gap:8px;font-size:14px}
+.dbarv{height:12px;border-radius:6px;background:var(--lake2);min-width:4px}
 .wvtitle{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .wvtitle .btn{margin-bottom:6px}
 .wrlab{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
