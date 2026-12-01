@@ -670,6 +670,52 @@ const scenarios = {
     }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Mäskning: blandningar, mäska igen, kampanj och analys'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    let promptAnswer = 'Höstmix';
+    page.on('dialog', d => d.type() === 'prompt' ? d.accept(promptAnswer) : d.accept());
+    const today = await page.evaluate(() => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
+    const add = (d, n) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
+    await page.click('[data-tab=mask]'); await page.click('#newMask'); await W(300);
+    await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_spot', 'Udden');
+    await page.fill('.itemrow [data-k=bait]', 'Tigernötter'); await page.fill('.itemrow [data-k=amount]', '2');
+    await page.click('#eAddItem'); await page.fill('.itemrow:nth-child(2) [data-k=bait]', 'Pellets'); await page.fill('.itemrow:nth-child(2) [data-k=amount]', '1');
+    await page.fill('#e_mwraps', '14'); await page.fill('#e_mmark', 'Kyrktornet');
+    await page.fill('#e_coords', '57.70100, 11.97200'); await page.click('#eCoords'); await W(100);
+    check('koordinater från bait boat', (await page.inputValue('#e_lat')) === '57.701' && (await page.inputValue('#e_lon')) === '11.972', [await page.inputValue('#e_lat'), await page.inputValue('#e_lon')]);
+    await page.click('#eSaveMix'); await W(300);
+    check('blandning sparad', (await page.textContent('#mixArea')).includes('Höstmix'));
+    await page.click('#eSave'); await W(800);
+    check('kortet visar wraps och riktmärke', (await page.textContent('#maskList')).includes('14 wraps mot Kyrktornet'));
+    await page.click('[data-again]'); await W(300);
+    check('snabbruta med dagens datum och förra mängden', (await page.inputValue('#mqDate')) === today && (await page.inputValue('#mqItems .qrow [data-k=amount]')) === '2');
+    await page.fill('#mqItems .qrow [data-k=amount]', '3'); await page.click('#mqSave'); await W(500);
+    check('mäska igen sparar en ny mäskning', (await page.$$('#maskList .mcard')).length === 2 && (await page.textContent('#maskList')).includes('3 kg Tigernötter'));
+    check('plats och wraps följer med', (await page.$$eval('#maskList .mcard', l => l.filter(c => c.textContent.includes('14 wraps')).length)) === 2);
+    // kampanj
+    await page.click('#campNew'); await W(300);
+    await page.fill('#cName', 'Udden inför passet'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Udden');
+    await page.fill('#cStart', add(today, -2)); await page.fill('#cEnd', add(today, 6)); await page.selectOption('#cEvery', '2');
+    await page.click('#mqBody [data-mix]'); await W(200);
+    check('blandning i kampanjen', (await page.inputValue('#cItems .qrow [data-k=bait]')) === 'Tigernötter' && (await page.textContent('#cSum')).includes('5 tillfällen'), await page.textContent('#cSum'));
+    await page.click('#cSave'); await W(400);
+    check('tidigare mäskningar i swimmet räknas, inget att göra idag', (await page.textContent('#campBox')).includes('2 av 5') && !(await page.textContent('#campBox')).includes('Att mäska idag'), (await page.textContent('#campBox')).slice(0, 200));
+    await page.click('[data-cnow]'); await W(300); await page.click('#mqSave'); await W(500);
+    const cb = await page.textContent('#campBox');
+    check('kampanjen räknar mäskningen', cb.includes('3 av 5') && cb.includes('10 kg hittills'), cb.slice(0, 200));
+    await page.click('#campNew'); await W(300); await page.fill('#cName', 'Viken'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Viken');
+    await page.fill('#cStart', today); await page.fill('#cEnd', add(today, 4)); await page.click('#cSave'); await W(400);
+    check('att mäska idag', /Viken[\s\S]*Att mäska idag/.test(await page.textContent('#campBox')));
+    // analys: pass med och utan mäskning
+    const pass = async (date, fish) => { await page.click('[data-tab=pass]'); await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', date);
+      if (fish) { await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); }
+      await page.click('#eSave'); await W(700); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    await pass(today, true); await pass(add(today, 1), true); await pass(add(today, -20), false); await pass(add(today, -25), false);
+    await page.click('[data-tab=mask]'); await W(300);
+    const an = await page.textContent('#maskAnalysis');
+    check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

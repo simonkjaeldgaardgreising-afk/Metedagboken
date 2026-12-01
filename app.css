@@ -72,6 +72,30 @@ body.has-tl #list{padding-right:96px}
 .wx .miss{color:var(--fly)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .markdlg{max-width:720px}
+.mqdlg{max-width:640px}
+#mqBody{padding:20px 20px 16px}
+.mqdlg h2{font-size:28px;margin:0 0 4px;outline:none;padding-right:40px}
+.qdt{gap:10px;margin-bottom:8px}
+.qdt label,.cform label{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:600}
+.qdt input,.cform input,.cform select,.qrow input,.qrow select{font:inherit;font-weight:400;padding:8px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-width:0}
+.qrow{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:6px;margin:6px 0}
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.cform .w2{grid-column:1/-1}
+.mixbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 6px}
+.mixchip{cursor:pointer;border:1px solid var(--lake2);color:var(--ink);font:inherit;font-size:14px}
+.camphead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0 8px;flex-wrap:wrap}
+.camphead h2{font-size:clamp(24px,6.5vw,34px)!important}
+.campcard{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+.campcard.due{border-color:var(--fly);box-shadow:0 0 0 1px var(--fly) inset}
+.campcard.old{margin:8px 0}
+.camptop{display:flex;justify-content:space-between;gap:6px 10px;align-items:flex-start;flex-wrap:wrap}
+.duetag{background:var(--fly);color:#fff;font-weight:700;font-size:13px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.cprog{height:8px;border-radius:4px;background:var(--soft);margin:10px 0 6px;overflow:hidden}
+.cprog span{display:block;height:100%;background:var(--reed);border-radius:4px}
+.campold summary{cursor:pointer;font-weight:600;margin:6px 0}
+.matab tr.thin td{opacity:.55}
+.mabar{display:inline-block;width:110px;height:10px;border-radius:5px;background:var(--soft);vertical-align:middle;margin-right:6px;overflow:hidden}
+.mabar i{display:block;height:100%;background:var(--lake2)}
 .posdlg{max-width:760px}
 #posBody{padding:20px 20px 16px}
 .posdlg h2{font-size:28px;margin:0 0 4px;outline:none;padding-right:40px}

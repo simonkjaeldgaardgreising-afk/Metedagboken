@@ -6,7 +6,7 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Fångst**: art, antal, längd, vikt, dag och tid, bete, wraps och riktmärke (med bild från kastplatsen och markering), notering och flera bilder per fisk.
 - **Väder i efterhand** från Open-Meteo för passets tid och plats (historik från 1940), plus månfas.
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
-- **Mäskning**: datum och tid, beten och mängder, metod, avstånd, djup, karta och bilder. Kopplas till passen efteråt.
+- **Mäskning**: datum och tid, beten och mängder, metod, wraps och riktmärke, koordinater (bait boat/GPS), karta och bilder. Mäska igen med en knapptryckning, sparade blandningar, mäskningskampanjer med påminnelse om när det är dags, och analysen "Ger mäskningen något?". Kopplas till passen efteråt.
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
 - **Djupkarta**: importera mätdata från Deeper Lakebook (CSV) per vatten. Djupkarta och djupkurvor visas på satellitkartan, och djupet syns där betet låg.
 - **Plats för betet**: ange var betet låg på kartan, med koordinater eller från en GPX-fil (bait boat, GPS). Fångstpunkterna kan exporteras som GPX.

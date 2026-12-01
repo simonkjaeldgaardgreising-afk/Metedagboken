@@ -24,7 +24,7 @@ const VALKOMMEN={
   ],
 };
 const NYHET={
-  id:'2026-12-04d',
+  id:'2026-12-05a',
   titel:'Nytt i Metedagboken',
   punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
@@ -35,6 +35,7 @@ const NYHET={
     '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
     '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
     '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
+    '<b>Mäskning</b>: <b>Mäska igen</b> med en knapptryckning, sparade blandningar, wraps, riktmärke och koordinater från bait boat. Nytt: <b>mäskningskampanjer</b> som visar när det är dags att mäska, och analysen <b>Ger mäskningen något?</b>.',
     '<b>Säsongshjulet (beta)</b> under Prognos: se när på året det brukar gå bäst för dina arter, i läget Mängdfiske eller Specimenfiske. Hjulet utgår från grunddata som successivt ändras efter dina egna registreringar, och kan i framtiden även bygga på annan data som går att slå på och av.',
     '<b>Bättre prognos</b>: blankpass med en närbesläktad målart (t.ex. gräskarp) räknas nu med, och säsong och kyla vägs in för månader där du har få egna pass. Karp i december får alltså inte längre hög chans.',
     '<b>Djupkarta från Deeper</b>: exportera mätdata från Lakebook och importera filen under Vattendrag, så visas djupkarta och djupkurvor på sjön. Tryck på kartan för att se djupet.',
@@ -102,7 +103,8 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];
-const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv');depths=all.filter(p=>!p.deleted&&p.kind==='depth')};
+const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv');depths=all.filter(p=>!p.deleted&&p.kind==='depth');campaigns=all.filter(p=>!p.deleted&&p.kind==='campaign')};
+let campaigns=[];
 let depths=[];
 let indivs=[];
 let marks=[];
@@ -1516,7 +1518,7 @@ function openWaterView(w,selSwim){
       const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
       const mx=Math.max(1,...bins.values());
       return `<div class="depthbox">
-        ${dg?`${depthLegend(dg.grid)}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}</div>
+        ${dg?`${depthLegend(dg.grid)}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}${masks.some(m=>normS(m.water)===normS(w)&&m.lat!=null)?'<label><input type="checkbox" id="wvDMask" checked> Mäskplatser</label>':''}</div>
           <p class="sub" style="margin:4px 0">Djupkarta från ${esc(dg.source||'ekolod')}: ${(dg.points||0).toLocaleString('sv')} mätpunkter, ${fmt(dg.grid.min,1)}–${fmt(dg.grid.max,1)} m, rutor om ${fmt(dg.grid.cell,1)} m. Tryck på kartan för att se djupet.</p>`
         :`<p class="sub" style="margin:4px 0">Har du ett Deeper-ekolod? Exportera mätdata från Lakebook (maps.deepersonar.com) som CSV och importera filen här, så visas djupkartan på sjön.</p>`}
         <div class="row"><label class="btn small">${dg?'Lägg till djupdata':'Importera djupdata (Deeper)'}<input type="file" accept=".csv,.txt,text/csv" id="wvDFile" hidden></label>${dg?'<label class="btn small">Ersätt djupdata<input type="file" accept=".csv,.txt,text/csv" id="wvDRepl" hidden></label><button type="button" class="btn small" id="wvDDel">Ta bort djupkartan</button>':''}${cp.length?`<button type="button" class="btn small" id="wvGpx">Exportera fångstpunkter (GPX)</button>`:''}</div>
@@ -1580,6 +1582,9 @@ function openWaterView(w,selSwim){
     for(const p of list)for(const c of p.catches||[])if(c.pos){const big=isRegga(c);const cm=L.circleMarker([c.pos.lat,c.pos.lon],{radius:big?8:6,color:'#fff',weight:1.5,fillColor:big?'#d9480f':'#ff922b',fillOpacity:.95});
       const dd=dg?depthAt(dg.grid,c.pos.lat,c.pos.lon):null;cm.bindPopup(`<b>${catchTxt(c)}</b><br>${esc(catchDate(c,p))}${p.spot?' · '+esc(p.spot):''}${dd!=null?'<br>'+fmt(dd,1)+' m djup':''}`);if(cpl)cm.addTo(cpl)}
     if(cpl)cpl.addTo(viewMap);
+    const mpl=L.layerGroup?L.layerGroup():null;
+    for(const m of masks.filter(x=>normS(x.water)===normS(w)&&x.lat!=null)){const mm=L.circleMarker([m.lat,m.lon],{radius:5,color:'#fff',weight:1,fillColor:'#9c36b5',fillOpacity:.85});mm.bindPopup(`<b>Mäskning ${esc(m.date)}</b><br>${(m.items||[]).map(itemTxt).join(', ')}`);if(mpl)mm.addTo(mpl)}
+    if(mpl)mpl.addTo(viewMap);const mt=$('#wvDMask');if(mt&&mpl)mt.onchange=()=>{if(mt.checked)mpl.addTo(viewMap);else viewMap.removeLayer(mpl)};
     if(dg)viewMap.on('click',e=>{const dd=depthAt(dg.grid,e.latlng.lat,e.latlng.lng);if(dd!=null&&L.popup)L.popup().setLatLng(e.latlng).setContent(`Djup ≈ <b>${fmt(dd,1)} m</b>`).openOn(viewMap)});
     const tg=(id,ly)=>{const el=$(id);if(el&&ly)el.onchange=()=>{if(el.checked)ly.addTo(viewMap);else viewMap.removeLayer(ly)}};tg('#wvDImg',dl.img);tg('#wvDLines',dl.lines);tg('#wvDPts',cpl);
     if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
@@ -1876,6 +1881,149 @@ const itemTxt=it=>((it.amount!=null?fmt(it.amount,3)+' '+esc(it.unit||'')+' ':''
 const sumTxt=list=>sumItems(list).map(o=>(o.amount?fmt(o.amount,3)+' '+esc(o.unit)+' ':'')+esc(o.bait)).join(', ');
 const daysAgo=d=>Math.round((new Date(todayStr())-new Date(d))/864e5);
 const agoTxt=d=>{const n=daysAgo(d);return n<=0?'idag':n===1?'igår':n+' dagar sedan'};
+/* ---------- sparade blandningar, snabb mäskning, kampanjer och analys ---------- */
+const MIX_ID='settings-mixes';
+const getMixes=()=>(all.find(x=>x.id===MIX_ID&&!x.deleted)||{mixes:[]}).mixes||[];
+async function saveMixes(mixes){const rec={id:MIX_ID,kind:'settings',mixes,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==MIX_ID).concat(rec);refresh();autoSync()}
+const itemsCopy=items=>(items||[]).filter(i=>i.bait||i.amount!=null).map(i=>({id:uid(),bait:i.bait||'',amount:i.amount??null,unit:i.unit||'kg'}));
+const kgOf=items=>(items||[]).reduce((t,i)=>t+(i.amount==null?0:i.unit==='kg'?i.amount:i.unit==='g'?i.amount/1000:0),0);
+const sameSpot=(a,b)=>!a.spot||!b.spot||normS(a.spot)===normS(b.spot);
+function itemRowsHtml(items){return items.map(it=>`<div class="qrow" data-qid="${esc(it.id)}"><input data-k="bait" list="baitList" value="${esc(it.bait||'')}" placeholder="Bete" aria-label="Bete"><input data-k="amount" inputmode="decimal" value="${it.amount??''}" placeholder="Mängd" aria-label="Mängd"><select data-k="unit" aria-label="Enhet">${UNITS.map(u=>`<option${u===it.unit?' selected':''}>${u}</option>`).join('')}</select><button type="button" class="btn small" data-qrm aria-label="Ta bort">✕</button></div>`).join('')}
+function readItemRows(root,items){root.querySelectorAll('.qrow').forEach(r=>{const it=items.find(x=>x.id===r.dataset.qid);if(!it)return;it.bait=r.querySelector('[data-k=bait]').value.trim();it.amount=num(r.querySelector('[data-k=amount]').value);it.unit=r.querySelector('[data-k=unit]').value})}
+function fillBaitList(){$('#baitList').innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('')}
+function mixChips(onPick){const ms=getMixes();return ms.length?`<div class="mixbar"><span class="sub">Blandningar:</span>${ms.map(m=>`<button type="button" class="chip mixchip" data-mix="${esc(m.id)}" title="${esc((m.items||[]).map(itemTxt).join(', '))}">${esc(m.name)}</button>`).join('')}</div>`:''}
+
+/* Snabb mäskning: en liten ruta med dagens datum och mängderna, i stället för hela formuläret */
+function openQuickMask(src,camp){
+  const d=$('#mqDlg');const now=new Date();
+  const base=src||{water:camp?.water||'',spot:camp?.spot||''};
+  const lastInCamp=camp?masks.filter(m=>m.campaign===camp.id).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0]:null;
+  const st={items:itemsCopy(camp&&(camp.items||[]).length?camp.items:(lastInCamp||src||{}).items),date:todayStr(),time:now.toTimeString().slice(0,5)};
+  if(!st.items.length)st.items=[{id:uid(),bait:'',amount:null,unit:'kg'}];
+  const ref=lastInCamp||src||null;
+  fillBaitList();
+  const draw=()=>{
+    $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>Mäska ${src||camp?'igen':''}</h2>
+      <p class="sub" style="margin:0 0 10px">${esc(base.water||'')}${base.spot?' · '+esc(base.spot):''}${camp?` · kampanj <b>${esc(camp.name)}</b>`:''}${ref&&(ref.wraps!=null||ref.mark)?` · ${ref.wraps!=null?fmt(ref.wraps)+' wraps':''}${ref.mark?' mot '+esc(ref.mark):''}`:''}${ref&&ref.lat!=null?' · samma plats som förra gången':''}</p>
+      <div class="row qdt"><label>Datum<input type="date" id="mqDate" value="${st.date}"></label><label>Tid<input type="time" id="mqTime" value="${st.time}"></label></div>
+      ${mixChips()}
+      <div id="mqItems">${itemRowsHtml(st.items)}</div>
+      <button type="button" class="btn small" id="mqAdd">+ Bete</button>
+      <div class="row wbtns"><button type="button" class="btn" id="mqFull">Fler detaljer…</button><button type="button" class="btn primary" id="mqSave">Spara</button></div>`;
+    const rd=()=>{st.date=$('#mqDate').value;st.time=$('#mqTime').value;readItemRows($('#mqItems'),st.items)};
+    $('#mqAdd').onclick=()=>{rd();st.items.push({id:uid(),bait:'',amount:null,unit:st.items[st.items.length-1]?.unit||'kg'});draw()};
+    $('#mqBody').querySelectorAll('[data-qrm]').forEach(b=>b.onclick=()=>{rd();st.items=st.items.filter(i=>i.id!==b.closest('.qrow').dataset.qid);draw()});
+    $('#mqBody').querySelectorAll('[data-mix]').forEach(b=>b.onclick=()=>{rd();const m=getMixes().find(x=>x.id===b.dataset.mix);if(m){st.items=itemsCopy(m.items);draw()}});
+    $('#mqFull').onclick=()=>{rd();d.close();const tmp={...(ref||{kind:'mask',water:base.water,spot:base.spot,lat:null,lon:null,method:'',distance:'',depth:null,notes:'',photos:[]}),items:st.items,campaign:camp?camp.id:ref?.campaign};openMaskEdit(tmp,true)};
+    $('#mqSave').onclick=async()=>{rd();const items=st.items.filter(i=>i.bait||i.amount!=null);if(!items.length){toast('Ange vad du mäskade');return}
+      const now2=new Date().toISOString();
+      const rec={id:uid(),kind:'mask',date:st.date||todayStr(),time:st.time||'',water:base.water||'',spot:base.spot||'',lat:ref?.lat??null,lon:ref?.lon??null,method:ref?.method||'',distance:ref?.distance||'',depth:ref?.depth??null,
+        items,notes:'',photos:[],createdAt:now2,updatedAt:now2};
+      if(ref&&ref.wraps!=null){rec.wraps=ref.wraps;rec.wrapFt=ref.wrapFt||prefs.wrapFt}if(ref&&ref.mark)rec.mark=ref.mark;
+      const cid=camp?camp.id:ref?.campaign;if(cid&&campaigns.some(c=>c.id===cid))rec.campaign=cid;
+      await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();autoSync();d.close();toast('Mäskningen sparades');if(ui.tab==='mask')renderMask();else render()};
+  };
+  draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+
+/* Mäskningskampanj: en plan för hur ofta och hur mycket man mäskar fram till ett pass */
+function campPlan(c){const out=[];const ev=Math.max(1,c.every||1);for(let d=c.start;d<=c.end&&out.length<120;d=addDays(d,ev))out.push(d);return out}
+function campStatus(c){
+  const done=masks.filter(m=>m.campaign===c.id||(!m.campaign&&normS(m.water)===normS(c.water)&&(!c.spot||!m.spot||normS(m.spot)===normS(c.spot))&&m.date>=c.start&&m.date<=c.end)).sort((a,b)=>mkey(a).localeCompare(mkey(b)));
+  const plan=campPlan(c),today=todayStr();
+  const lastDone=done.length?done[done.length-1].date:'';
+  const due=plan.filter(d=>d<=today).pop();
+  const dueNow=!!due&&c.end>=today&&lastDone<due;
+  const next=dueNow?today:plan.find(d=>d>today&&d>lastDone)||null;
+  const kg=done.reduce((t,m)=>t+kgOf(m.items),0);
+  const phase=today<c.start?'kommande':today<=c.end?'pågår':'avslutad';
+  return {done,plan,dueNow,next,kg,phase};
+}
+function campResult(c){
+  const ps=passes.filter(p=>!p.pbOnly&&normS(p.water)===normS(c.water)&&(!c.spot||!p.spot||normS(p.spot)===normS(c.spot)));
+  const inC=ps.filter(p=>p.date>=c.start&&p.date<=addDays(c.end,3));
+  const out=ps.filter(p=>!inC.includes(p));
+  const fpp=L=>L.length?L.reduce((t,p)=>t+nCatch(p),0)/L.length:null;
+  return {n:inC.length,fish:inC.reduce((t,p)=>t+nCatch(p),0),regs:inC.reduce((t,p)=>t+(p.catches||[]).filter(isRegga).length,0),fpp:fpp(inC),fppOther:fpp(out),nOther:out.length};
+}
+function openCampEdit(c){
+  const d=$('#mqDlg');const isNew=!c;
+  const st=c?structuredClone(c):{id:uid(),kind:'campaign',name:'',water:ui.mWater||'',spot:'',start:todayStr(),end:addDays(todayStr(),10),every:2,items:[{id:uid(),bait:'',amount:null,unit:'kg'}]};
+  st.items=itemsCopy(st.items);if(!st.items.length)st.items=[{id:uid(),bait:'',amount:null,unit:'kg'}];
+  fillBaitList();
+  const wl=[...new Set([...passes,...masks].map(x=>x.water).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
+  const draw=()=>{
+    $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${isNew?'Ny mäskningskampanj':'Ändra kampanj'}</h2>
+      <p class="sub" style="margin:0 0 10px">Planera hur ofta och hur mycket du mäskar fram till passet. Appen påminner när det är dags och räknar ihop allt.</p>
+      <div class="cform"><label class="w2">Namn<input id="cName" value="${esc(st.name)}" placeholder="t.ex. Udden inför majpasset"></label>
+        <label>Vattendrag<input id="cWater" list="cWaterList" value="${esc(st.water)}"></label><datalist id="cWaterList">${wl.map(w=>`<option value="${esc(w)}">`).join('')}</datalist>
+        <label>Swim<input id="cSpot" list="cSwimList" value="${esc(st.spot||'')}"></label><datalist id="cSwimList"></datalist>
+        <label>Första mäskningen<input type="date" id="cStart" value="${st.start}"></label>
+        <label>Passet börjar<input type="date" id="cEnd" value="${st.end}"></label>
+        <label>Mäska var<select id="cEvery">${[1,2,3,4,5,7].map(n=>`<option value="${n}"${n===st.every?' selected':''}>${n===1?'dag':n+':e dag'}</option>`).join('')}</select></label></div>
+      <h3 class="wsub">Per tillfälle</h3>${mixChips()}
+      <div id="cItems">${itemRowsHtml(st.items)}</div><button type="button" class="btn small" id="cAdd">+ Bete</button>
+      <p class="sub" id="cSum"></p>
+      <div class="row wbtns">${isNew?'':'<button type="button" class="btn" id="cDel">Ta bort kampanj</button>'}<button type="button" class="btn" id="cCancel">Avbryt</button><button type="button" class="btn primary" id="cSave">Spara</button></div>`;
+    const rd=()=>{st.name=$('#cName').value.trim();st.water=$('#cWater').value.trim();st.spot=$('#cSpot').value.trim();st.start=$('#cStart').value;st.end=$('#cEnd').value;st.every=+$('#cEvery').value;readItemRows($('#cItems'),st.items)};
+    const sum=()=>{rd();const n=st.start&&st.end&&st.end>=st.start?campPlan(st).length:0,kg=kgOf(st.items);$('#cSum').textContent=n?`${n} tillfällen${kg?`, totalt ungefär ${fmt(kg*n,1)} kg`:''}.`:'Kontrollera datumen.'};
+    $('#cSwimList').innerHTML=swimNames(st.water).map(x=>`<option value="${esc(x)}">`).join('');
+    $('#cWater').onchange=()=>{rd();$('#cSwimList').innerHTML=swimNames(st.water).map(x=>`<option value="${esc(x)}">`).join('')};
+    ['cStart','cEnd','cEvery'].forEach(i=>$('#'+i).onchange=sum);$('#cItems').oninput=sum;sum();
+    $('#cAdd').onclick=()=>{rd();st.items.push({id:uid(),bait:'',amount:null,unit:'kg'});draw()};
+    $('#mqBody').querySelectorAll('[data-qrm]').forEach(b=>b.onclick=()=>{rd();st.items=st.items.filter(i=>i.id!==b.closest('.qrow').dataset.qid);draw()});
+    $('#mqBody').querySelectorAll('[data-mix]').forEach(b=>b.onclick=()=>{rd();const m=getMixes().find(x=>x.id===b.dataset.mix);if(m){st.items=itemsCopy(m.items);draw()}});
+    $('#cCancel').onclick=()=>d.close();
+    if($('#cDel'))$('#cDel').onclick=async()=>{if(!confirm('Ta bort kampanjen? Mäskningarna finns kvar.'))return;const now=new Date().toISOString();for(const m of masks.filter(x=>x.campaign===st.id)){delete m.campaign;m.updatedAt=now;await put('passes',m)}
+      const t={id:st.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==st.id).concat(t);refresh();autoSync();d.close();renderMask()};
+    $('#cSave').onclick=async()=>{rd();if(!st.water){toast('Ange vattendrag');return}if(!st.start||!st.end||st.end<st.start){toast('Kontrollera datumen');return}
+      if(!st.name)st.name=(st.spot||st.water)+' '+st.end;st.items=st.items.filter(i=>i.bait||i.amount!=null);
+      const rec={...st,kind:'campaign',createdAt:st.createdAt||new Date().toISOString()};await saveRec(rec);d.close();toast('Kampanjen sparades');renderMask()};
+  };
+  draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+function renderCampaigns(){
+  const el=$('#campBox');if(!el)return;
+  const L=campaigns.filter(c=>!ui.mWater||c.water===ui.mWater).map(c=>({c,s:campStatus(c)}));
+  const act=L.filter(x=>x.s.phase!=='avslutad').sort((a,b)=>a.c.start.localeCompare(b.c.start)),old=L.filter(x=>x.s.phase==='avslutad').sort((a,b)=>b.c.end.localeCompare(a.c.end));
+  const when=d=>d===todayStr()?'idag':d===addDays(todayStr(),1)?'imorgon':d;
+  el.innerHTML=`<div class="camphead"><h2 class="sec" style="margin:0">Mäskningskampanjer</h2><button type="button" class="btn small" id="campNew">+ Ny kampanj</button></div>
+    ${act.map(({c,s})=>{const day=Math.min(s.plan.length,s.plan.filter(d=>d<=todayStr()).length);return `<div class="campcard${s.dueNow?' due':''}">
+      <div class="camptop"><div><b>${esc(c.name)}</b><br><span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – passet ${esc(c.end)} · var ${c.every===1?'dag':c.every+':e dag'}</span></div>
+        ${s.dueNow?'<span class="duetag">Att mäska idag</span>':s.phase==='kommande'?`<span class="sub">Startar ${esc(when(c.start))}</span>`:s.next?`<span class="sub">Nästa: ${esc(when(s.next))}</span>`:''}</div>
+      <div class="cprog"><span style="width:${Math.round(Math.min(1,s.done.length/Math.max(1,s.plan.length))*100)}%"></span></div>
+      <div class="sub">${s.done.length} av ${s.plan.length} tillfällen gjorda${s.kg?` · ${fmt(s.kg,1)} kg hittills`:''}${(c.items||[]).length?` · per gång: ${c.items.map(itemTxt).join(', ')}`:''}</div>
+      <div class="row" style="margin-top:8px"><button type="button" class="btn small${s.dueNow?' primary':''}" data-cnow="${esc(c.id)}">Mäska nu</button><button type="button" class="btn small" data-cedit="${esc(c.id)}">Ändra</button></div></div>`}).join('')}
+    ${!act.length?'<p class="sub" style="margin:4px 0 10px">Planera mäskningen inför ett pass: hur ofta och hur mycket. Appen visar när det är dags och räknar ihop allt.</p>':''}
+    ${old.length?`<details class="campold"><summary>Avslutade kampanjer (${old.length})</summary>${old.map(({c,s})=>{const r=campResult(c);return `<div class="campcard old"><b>${esc(c.name)}</b> <span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – ${esc(c.end)}</span>
+      <div class="sub">${s.done.length} mäskningar${s.kg?`, ${fmt(s.kg,1)} kg`:''} · ${r.n} pass under och direkt efter, ${r.fish} fiskar${r.regs?`, ${r.regs} reggor`:''}${r.fpp!=null&&r.fppOther!=null&&r.nOther>=3?` · ${fmt(r.fpp,1)} fiskar per pass mot ${fmt(r.fppOther,1)} annars`:''}</div>
+      <div class="row" style="margin-top:6px"><button type="button" class="btn small" data-cedit="${esc(c.id)}">Ändra</button></div></div>`}).join('')}</details>`:''}`;
+  $('#campNew').onclick=()=>openCampEdit(null);
+  el.querySelectorAll('[data-cnow]').forEach(b=>b.onclick=()=>{const c=campaigns.find(x=>x.id===b.dataset.cnow);if(c)openQuickMask(null,c)});
+  el.querySelectorAll('[data-cedit]').forEach(b=>b.onclick=()=>{const c=campaigns.find(x=>x.id===b.dataset.cedit);if(c)openCampEdit(c)});
+}
+
+/* Ger mäskningen något? Jämför pass med och utan mäskning de senaste 7 dagarna i samma vatten */
+function renderMaskAnalysis(){
+  const el=$('#maskAnalysis');if(!el)return;
+  const first={};for(const m of masks){if(!first[m.water]||m.date<first[m.water])first[m.water]=m.date}
+  const ps=passes.filter(p=>!p.pbOnly&&first[p.water]&&p.date>=addDays(first[p.water],-30)&&(!ui.mWater||p.water===ui.mWater));
+  if(ps.length<4){el.innerHTML='';return}
+  const rows=ps.map(p=>{const ms=masks.filter(m=>m.water===p.water&&sameSpot(m,p)&&m.date<=p.date&&m.date>=addDays(p.date,-7));
+    const last=ms.map(m=>m.date).sort().pop();return {p,n:ms.length,kg:ms.reduce((t,m)=>t+kgOf(m.items),0),since:last?daysAgoFrom(last,p.date):null,fish:nCatch(p),ok:nCatch(p)>0}});
+  const grp=(name,bins,f)=>{const g=bins.map(b=>({b,L:[]}));for(const r of rows){const i=f(r);if(i!=null&&g[i])g[i].L.push(r)}
+    const mx=Math.max(.1,...g.map(x=>x.L.length?x.L.reduce((t,r)=>t+r.fish,0)/x.L.length:0));
+    return `<h3 class="wsub">${name}</h3><div class="scroll"><table class="matab"><thead><tr><th></th><th>Pass</th><th>Med fångst</th><th>Fiskar per pass</th></tr></thead><tbody>${g.map(x=>{const n=x.L.length,fpp=n?x.L.reduce((t,r)=>t+r.fish,0)/n:0;
+      return `<tr${n<5?' class="thin"':''}><td>${x.b}</td><td class="n">${n}</td><td class="n">${n?Math.round(x.L.filter(r=>r.ok).length/n*100)+' %':'–'}</td><td><span class="mabar"><i style="width:${n?Math.round(fpp/mx*100):0}%"></i></span> ${n?fmt(fpp,1):'–'}</td></tr>`}).join('')}</tbody></table></div>`};
+  el.innerHTML=`<h2 class="sec" style="margin-top:30px">Ger mäskningen något?</h2>
+    <p class="sub">Jämför dina ${rows.length} pass${ui.mWater?' i '+esc(ui.mWater):' i vatten där du mäskar'} utifrån mäskningen de 7 dagarna före passet, i samma vatten och swim. Ljusa rader bygger på färre än 5 pass, tolka dem försiktigt.</p>
+    ${grp('Med eller utan mäskning',['Utan mäskning','Med mäskning'],r=>r.n?1:0)}
+    ${grp('Antal mäskningstillfällen',['Inga','1–2','3–4','5 eller fler'],r=>r.n===0?0:r.n<=2?1:r.n<=4?2:3)}
+    ${rows.some(r=>r.kg)?grp('Mängd senaste 7 dagarna',['Ingen','Under 5 kg','5–15 kg','Över 15 kg'],r=>r.n===0?0:!r.kg?null:r.kg<5?1:r.kg<=15?2:3):''}
+    ${grp('Dagar sedan senaste mäskningen',['Samma dag eller dagen före','2–3 dagar','4–7 dagar'],r=>r.since==null?null:r.since<=1?0:r.since<=3?1:2)}`;
+}
+const daysAgoFrom=(d,ref)=>Math.round((new Date(ref)-new Date(d))/864e5);
+
 function renderMask(){
   const ws=[...new Set(masks.map(m=>m.water).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
   if(ui.mWater&&!ws.includes(ui.mWater))ui.mWater='';
@@ -1890,14 +2038,16 @@ function renderMask(){
   el.innerHTML=L.length?L.map(m=>{const d=new Date(m.date+'T12:00:00');return `<article class="card mcard" data-mid="${esc(m.id)}">
       <div class="dblock"><b>${d.getDate()}</b><span>${MON[d.getMonth()]} ${d.getFullYear()}</span></div>
       <div><h3>${esc(m.water||'Okänt vatten')}${m.spot?` <small>· ${esc(m.spot)}</small>`:''}</h3>
-        <div class="meta">${[m.time?'kl '+esc(m.time):'',esc(m.method||''),m.distance?esc(m.distance):'',m.depth!=null?fmt(m.depth)+' m djup':'',m.lat==null?'ingen position':''].filter(Boolean).join(' · ')}</div>
+        <div class="meta">${[m.time?'kl '+esc(m.time):'',esc(m.method||''),m.wraps!=null?fmt(m.wraps)+' wraps'+(m.mark?' mot '+esc(m.mark):''):'',m.distance?esc(m.distance):'',m.depth!=null?fmt(m.depth)+' m djup':'',m.lat==null?'ingen position':''].filter(Boolean).join(' · ')}</div>
         <div class="chips">${(m.items||[]).map(it=>`<span class="chip">${itemTxt(it)}</span>`).join('')||'<span class="chip zero">Inget bete angivet</span>'}</div>
         ${m.notes?`<p class="sub" style="margin:8px 0 0">${esc(m.notes.length>160?m.notes.slice(0,160)+'…':m.notes)}</p>`:''}
         ${(m.photos||[]).length?`<div class="thumbs">${m.photos.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}
+        <div class="row" style="margin-top:8px"><button type="button" class="btn small" data-again="${esc(m.id)}">↻ Mäska igen</button>${m.campaign&&campaigns.some(c=>c.id===m.campaign)?`<span class="sub">Kampanj: ${esc(campaigns.find(c=>c.id===m.campaign).name)}</span>`:''}</div>
       </div></article>`}).join(''):'<div class="empty">Inga mäskningar ännu.<br>Logga när, var och hur mycket du mäskar. Då syns det på passen efteråt, och statistiken visar om förmäskning ger mer fisk.</div>';
-  el.querySelectorAll('[data-mid]').forEach(c=>c.onclick=()=>openMaskView(c.dataset.mid));
+  el.querySelectorAll('[data-mid]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-again]'))return;openMaskView(c.dataset.mid)});
+  el.querySelectorAll('[data-again]').forEach(b=>b.onclick=e=>{e.stopPropagation();const m=masks.find(x=>x.id===b.dataset.again);if(m)openQuickMask(m)});
   hydrateImgs(el);
-  drawMaskMap(L);
+  drawMaskMap(L);renderCampaigns();renderMaskAnalysis();
 }
 function drawMaskMap(L0){
   const el=$('#maskMap');if(maskMap){maskMap.remove();maskMap=null}
@@ -1941,7 +2091,7 @@ function openMaskView(id){
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack();
   $('#mEdit').onclick=()=>{closeSheets();openMaskEdit(m)};
-  $('#mAgain').onclick=()=>{closeSheets();openMaskEdit(m,true)};
+  $('#mAgain').onclick=()=>openQuickMask(m);
   sh.querySelectorAll('[data-pass]').forEach(b=>b.onclick=()=>openView(b.dataset.pass));
   sh.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{const lb=document.createElement('div');lb.className='lightbox';lb.innerHTML=`<img src="${i.src}" alt="">`;lb.onclick=()=>lb.remove();document.body.append(lb)});
   hydrateImgs(sh);
@@ -1972,16 +2122,22 @@ function openMaskEdit(src,copy){
       <label>Tid<input id="e_start" type="time" value="${esc(p.time||'')}"></label>
       <label>Metod<input id="e_method" list="maskMethodList" value="${esc(p.method||'')}" placeholder="Spod, båt…"></label>
       <label>Djup (m)<input id="e_depth" inputmode="decimal" value="${p.depth??''}"></label>
-      <label class="w2">Avstånd / riktning<input id="e_dist" value="${esc(p.distance||'')}" placeholder="t.ex. 4,6 wraps mot kyrktornet"></label>
+      <label>Wraps<input id="e_mwraps" inputmode="decimal" value="${p.wraps??''}" placeholder="t.ex. 14"></label>
+      <label>Riktmärke<input id="e_mmark" list="markList" value="${esc(p.mark||'')}" placeholder="t.ex. kyrktornet"></label>
+      <label class="w2">Avstånd / riktning (fritext)<input id="e_dist" value="${esc(p.distance||'')}" placeholder="t.ex. vid kanten av vassen"></label>
+      ${campaigns.length?`<label class="w2">Kampanj<select id="e_camp"><option value="">Ingen kampanj</option>${campaigns.filter(c=>campStatus(c).phase!=='avslutad'||c.id===p.campaign).map(c=>`<option value="${esc(c.id)}"${c.id===p.campaign?' selected':''}>${esc(c.name)}</option>`).join('')}</select></label>`:''}
     </div>
     <fieldset><legend>Mäsk</legend>
+      <div id="mixArea"></div>
       <div id="items"></div>
-      <button type="button" class="btn small" id="eAddItem" style="margin-top:8px">+ Lägg till bete</button>
+      <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="eAddItem">+ Lägg till bete</button><button type="button" class="btn small" id="eSaveMix">Spara som blandning</button></div>
     </fieldset>
     <fieldset><legend>Plats</legend>
       <div class="row"><button type="button" class="btn small" id="eGeo">Min position</button>
         <input id="e_search" style="flex:1 1 200px;width:auto" placeholder="Sök sjö eller ort"><button type="button" class="btn small" id="eSearch">Sök</button></div>
       <div class="georesults" id="geoRes"></div>
+      <div class="row" style="margin-top:8px"><input id="e_coords" style="flex:1 1 200px;width:auto" placeholder="Klistra in koordinater från bait boat eller GPS"><button type="button" class="btn small" id="eCoords">Använd</button><label class="btn small">GPX-fil<input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" id="eGpx" hidden></label></div>
+      <div class="poswpts" id="eWpts"></div>
       <div class="row" style="margin-top:8px"><label style="flex:1;font-size:14px">Lat<input id="e_lat" inputmode="decimal" value="${p.lat??''}"></label><label style="flex:1;font-size:14px">Lon<input id="e_lon" inputmode="decimal" value="${p.lon??''}"></label></div>
       <div id="map"></div>
       <p class="sub" style="margin:6px 0 0">Klicka i kartan där mäsket hamnade. Zooma in för exakt placering.</p>
@@ -2003,6 +2159,18 @@ function openMaskEdit(src,copy){
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
   if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Mäskningen togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
+  const drawMix=()=>{$('#mixArea').innerHTML=mixChips()+(getMixes().length?`<p class="sub" style="margin:0 0 6px">Tryck på en blandning för att fylla i mäsket. Håll in eller dubbelklicka för att ta bort den.</p>`:'');
+    $('#mixArea').querySelectorAll('[data-mix]').forEach(b=>{b.onclick=()=>{const m=getMixes().find(x=>x.id===b.dataset.mix);if(m){maskCollect();p.items=itemsCopy(m.items);renderItems();toast(m.name+' ifylld')}};
+      const rm=async()=>{const m=getMixes().find(x=>x.id===b.dataset.mix);if(m&&confirm(`Ta bort blandningen ${m.name}?`)){await saveMixes(getMixes().filter(x=>x.id!==m.id));drawMix()}};b.ondblclick=rm;b.oncontextmenu=e=>{e.preventDefault();rm()}})};
+  drawMix();
+  $('#eSaveMix').onclick=async()=>{maskCollect();const items=p.items.filter(i=>i.bait||i.amount!=null);if(!items.length){toast('Fyll i mäsket först');return}
+    const name=(prompt('Namn på blandningen, t.ex. "Höstmix"')||'').trim();if(!name)return;const ms=getMixes().filter(x=>normS(x.name)!==normS(name));
+    ms.push({id:uid(),name,items:items.map(i=>({bait:i.bait,amount:i.amount,unit:i.unit}))});await saveMixes(ms);drawMix();toast(`Blandningen ${name} sparades`)};
+  $('#eCoords').onclick=()=>{const r=parseCoords($('#e_coords').value);if(!r){toast('Kunde inte läsa koordinaterna');return}setPos(+r.lat.toFixed(6),+r.lon.toFixed(6),true)};
+  $('#eGpx').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const w=parseGpx(await f.text());if(!w.length){toast('Hittade inga punkter i filen');return}
+    $('#eWpts').innerHTML=w.slice(0,30).map((x,i)=>`<button type="button" class="btn small" data-ewpt="${i}">${esc(x.name||'Punkt '+(i+1))}</button>`).join('');
+    $('#eWpts').querySelectorAll('[data-ewpt]').forEach(b=>b.onclick=()=>{const x=w[+b.dataset.ewpt];setPos(+x.lat.toFixed(6),+x.lon.toFixed(6),true)})};
+  {const fm=()=>{const w=$('#e_water').value.trim(),cnt=new Map();for(const x of [...passes.flatMap(q=>q.water===w?(q.catches||[]):[]),...masks.filter(m=>m.water===w)])if(x.mark)cnt.set(x.mark,(cnt.get(x.mark)||0)+1);$('#markList').innerHTML=[...cnt.keys()].map(k=>`<option value="${esc(k)}">`).join('')};$('#e_water').addEventListener('change',fm);fm()}
   renderItems();renderPhotos();initMap();
   {const fill=()=>{$('#swimList').innerHTML=swimNames($('#e_water').value.trim()).map(x=>`<option>${esc(x)}</option>`).join('')};$('#e_water').addEventListener('change',fill);$('#e_spot').addEventListener('focus',()=>setTimeout(fill,0));fill()}
   if(p.lat==null&&p.water)$('#e_water').onchange();
@@ -2010,6 +2178,9 @@ function openMaskEdit(src,copy){
 function maskCollect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),time:v('e_start'),method:v('e_method'),distance:v('e_dist'),depth:num(v('e_depth')),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
+  {const wr=num(v('e_mwraps'));if(wr!=null){p.wrapFt=p.wraps!=null&&p.wrapFt?p.wrapFt:prefs.wrapFt;p.wraps=wr}else{delete p.wraps;delete p.wrapFt}
+   const mk=v('e_mmark');if(mk)p.mark=mk;else delete p.mark;
+   const ce=$('#e_camp');if(ce){if(ce.value)p.campaign=ce.value;else delete p.campaign}}
   document.querySelectorAll('.itemrow').forEach(r=>{const it=p.items.find(x=>x.id===r.dataset.id);if(!it)return;it.bait=r.querySelector('[data-k=bait]').value.trim();it.amount=num(r.querySelector('[data-k=amount]').value);it.unit=r.querySelector('[data-k=unit]').value});
 }
 function renderItems(){
