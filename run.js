@@ -716,6 +716,48 @@ const scenarios = {
     check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Live-läge under passet'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.fill('#lsSpot', 'Udden'); await page.fill('#lsTarget', 'Karp'); await page.click('#lsGo'); await W(400);
+    check('live-läget öppnas', !(await page.$eval('#liveSheet', e => e.hidden)) && (await page.textContent('#liveSheet')).includes('Kyrkviken'));
+    const big = await page.$eval('.lbtn.fish', e => e.getBoundingClientRect().height);
+    check('stor fiskknapp', big >= 120, big);
+    await page.click('[data-ev=run]'); await W(200); await page.click('[data-ev=lost]'); await W(200);
+    check('räknare för runs och tappade', /1\s*runs/.test(await page.textContent('.livecnt')) && /1\s*tappade/.test(await page.textContent('.livecnt')));
+    await page.click('[data-ev=fish]'); await W(300);
+    check('fiskpanel med målarten vald', (await page.textContent('.livefish')).includes('Fisk kl') && !!(await page.$('[data-lfsp="Karp"].primary')));
+    await page.fill('#lfW', '12,5'); await page.click('#lfDone'); await W(300);
+    check('fisken i loggen', (await page.textContent('.livelog')).includes('Karp 12,5 kg'));
+    await page.click('[data-ev=rig]'); await page.fill('#liTxt', 'Pop-up 15 mm'); await page.click('#liOk'); await W(300);
+    check('riggbyte med text', (await page.textContent('.livelog')).includes('Riggbyte – Pop-up 15 mm'));
+    await page.click('#liveMin'); await W(200);
+    check('knappen visar pågående pass', (await page.textContent('#liveBtn')).includes('Pass pågår'));
+    check('passkortet märkt pågår', (await page.textContent('#list')).includes('pågår'));
+    await page.reload(); await W(800);
+    check('pågående pass finns kvar efter omstart', (await page.textContent('#liveBtn')).includes('Pass pågår'));
+    await page.click('#liveBtn'); await W(300);
+    check('händelserna finns kvar', (await page.$$('.livelog .lev')).length === 4);
+    await page.click('#liveEnd'); await W(500);
+    check('formuläret öppnas ifyllt', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('.catchrow [data-k=weight]')) === '12.5' && (await page.inputValue('#e_end')) !== '');
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar händelser', (await page.textContent('#viewSheet')).includes('Händelser') && (await page.textContent('#viewSheet')).includes('Tappad fisk')); await page.goBack(); await W(300); }
+    check('passkortet visar runs', (await page.textContent('#list')).includes('1 runs, 1 tappade') && !(await page.textContent('#list')).includes('pågår'));
+    check('knappen tillbaka till Starta pass', (await page.textContent('#liveBtn')).includes('Starta pass'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Omkrets på fisken'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '15,2'); await page.fill('.catchrow [data-k=length]', '88'); await page.fill('.catchrow [data-k=girth]', '79,5');
+    await page.click('#eSave'); await W(900);
+    if (!(await page.$('#viewSheet:not([hidden])'))) await page.click('#list .card:has-text("Kyrkviken")');
+    await W(300);
+    const t = await page.textContent('#viewSheet table');
+    check('omkrets visas i passvyn', t.includes('Omkrets') && t.includes('79,5 cm'), t);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');
