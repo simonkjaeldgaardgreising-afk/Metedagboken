@@ -734,6 +734,7 @@ const scenarios = {
     check('riggbyte med text', (await page.textContent('.livelog')).includes('Riggbyte – Pop-up 15 mm'));
     await page.click('#liveMin'); await W(200);
     check('knappen visar pågående pass', (await page.textContent('#liveBtn')).includes('Pass pågår'));
+    await page.click('[data-tab=pass]'); await W(200);
     check('passkortet märkt pågår', (await page.textContent('#list')).includes('pågår'));
     await page.reload(); await W(800);
     check('pågående pass finns kvar efter omstart', (await page.textContent('#liveBtn')).includes('Pass pågår'));
@@ -756,6 +757,37 @@ const scenarios = {
     await W(300);
     const t = await page.textContent('#viewSheet table');
     check('omkrets visas i passvyn', t.includes('Omkrets') && t.includes('79,5 cm'), t);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Startsidan Idag och avbryt pass'(b, base) {
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const yr = new Date().getFullYear();
+    fx.passes = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => ({ ...tpl, id: 'id' + i, water: 'Kyrkviken', spot: 'Udden', date: `${yr - 1}-0${5 + (i % 4)}-1${i}`, dateEnd: '', start: '18:00', end: '22:00', target: 'Karp', lat: 57.7, lon: 11.97, sample: false,
+      catches: i % 3 ? [] : [{ id: 'ic' + i, species: 'Karp', weight: 10 + i, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }], weather: { temp: 18, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3 }, photos: [] }));
+    const F4 = path.join(os.tmpdir(), 'metedagboken-fixtures-idag.json'); fs.writeFileSync(F4, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    check('appen öppnas på Idag', !(await page.$eval('#tab-idag', e => e.hidden)) && !!(await page.$('#idStart')));
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F4); await W(900);
+    await page.click('[data-tab=shop]'); await page.fill('#shopIn', 'Tigernötter'); await page.press('#shopIn', 'Enter'); await W(200);
+    await page.click('[data-tab=idag]'); await W(1500);
+    const t = await page.textContent('#idag');
+    check('prognos idag', /Prognos idag[\s\S]*\d+ %/.test(t), t.slice(0, 300));
+    check('inköpslistan', t.includes('1 sak: Tigernötter'));
+    check('senaste passet', t.includes('Senaste passet') && t.includes('Kyrkviken'));
+    check('säsongen', t.includes('Säsongen'));
+    await page.click('[data-go=shop]'); await W(200);
+    check('kortet leder till fliken', !(await page.$eval('#tab-shop', e => e.hidden)));
+    await page.click('[data-tab=idag]'); await page.click('#idStart'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.click('#lsGo'); await W(300);
+    await page.click('[data-ev=fish]'); await page.click('#lfDone'); await W(200);
+    await page.click('#liveMin'); await W(300);
+    check('pågående pass på startsidan', (await page.textContent('#idag')).includes('Pass pågår'));
+    await page.click('#idLive'); await W(300);
+    await page.click('#liveCancel'); await W(500);
+    check('avbrutet pass tas bort', !(await page.textContent('#idag')).includes('Pass pågår') && (await page.textContent('#liveBtn')).includes('Starta pass'));
+    await page.click('[data-tab=pass]'); await W(200);
+    check('inget kvar i passlistan', !(await page.textContent('#list')).includes('pågår') && (await page.$$('#list .card')).length === 10 + (await page.$$eval('#list .card .ex', l => l.filter(e => e.textContent === 'exempel').length)));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Vikter visas exakt'(b, base) {
