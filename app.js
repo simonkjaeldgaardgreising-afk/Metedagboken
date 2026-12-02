@@ -25,6 +25,16 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07b',punkter:[
+    '<b>Senaste dagarnas väder</b> visas också när du startar ett pass och i live-läget, så du ser hur vinden legat på innan du väljer swim.',
+  ]},
+  {id:'2026-12-07a',punkter:[
+    '<b>Vädret dagarna före</b>: passvyn visar temperatur, vind, regn och tryck de tre dagarna före passet, och om vinden legat på mot ditt swim. Under Vattendrag ser du hur fisket gått när vinden blåst mot, längs eller från swimmet.',
+  ]},
+  {id:'2026-12-06d',punkter:[
+    '<b>Vattenföring på gamla pass</b>: för vatten kopplade till SMHI räknas flödet fram även för gamla pass, och syns nu i väderrutan i passvyn.',
+    '<b>Djupkartan i högre upplösning</b>: rutor om 2 m i stället för 4 m, valbart avstånd mellan djupkurvorna ända ner till 10 cm, och djupsiffror på kurvorna. Har du redan importerat en karta: importera filen igen med <b>Ersätt djupdata</b>.',
+  ]},
   {id:'2026-12-06c',punkter:[
     '<b>Station per swim</b>: i långa vattendrag som Emån kan varje swim kopplas till sin närmaste SMHI-station. Stationerna visas som prickar på en karta när du väljer.',
   ]},
@@ -204,7 +214,7 @@ function passWindow(p){
 }
 async function fetchWeather(p){
   const lat=+p.lat,lon=+p.lon,date=p.date,pw=passWindow(p);
-  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-1)}&end_date=${pw.endDate}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
+  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3)}&end_date=${pw.endDate}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
   const age=(new Date(todayStr())-new Date(date))/864e5;
   const fc='https://api.open-meteo.com/v1/forecast?'+qs, ar='https://archive-api.open-meteo.com/v1/archive?'+qs;
   const order=age<0?[fc]:age<60?[fc,ar]:[ar,fc];
@@ -229,6 +239,9 @@ function windowStats(h,idx){
   const t=vals('temperature_2m'),codes=vals('weather_code');
   return {temp:avg(t),tmin:Math.min(...t),tmax:Math.max(...t),pressure:avg(vals('pressure_msl')),trend:pr0!=null&&prb!=null?pr0-prb:null,wind:avg(vals('wind_speed_10m')),gust:Math.max(0,...vals('wind_gusts_10m')),dir:(sx||sy)?(Math.atan2(sx,sy)*180/Math.PI+360)%360:null,cloud:avg(vals('cloud_cover')),humidity:avg(vals('relative_humidity_2m')),precip:vals('precipitation').reduce((x,y)=>x+y,0),code:codes.length?Math.max(...codes):null};
 }
+function preFromHourly(h,date){const pre=[];for(let k=3;k>=1;k--){const d=addDays(date,-k),ix=[];h.time.forEach((t,i)=>{if(t.startsWith(d)&&h.temperature_2m[i]!=null)ix.push(i)});if(ix.length<12)continue;
+    const st=windowStats(h,ix),pr=ix.map(i=>h.pressure_msl[i]).filter(v=>v!=null);pre.push({date:d,temp:st.temp,tmin:st.tmin,tmax:st.tmax,wind:st.wind,gust:st.gust,dir:st.dir,cloud:st.cloud,precip:st.precip,code:st.code,pressure:st.pressure,dp:pr.length>1?pr[pr.length-1]-pr[0]:null})}
+  return pre}
 function summarize(j,p){
   const h=j.hourly;if(!h||!h.time)return null;
   const pw=passWindow(p);
@@ -239,7 +252,9 @@ function summarize(j,p){
   const series={time:h.time.slice(a,b+1),temp:sl('temperature_2m'),pressure:sl('pressure_msl'),wind:sl('wind_speed_10m'),gust:sl('wind_gusts_10m'),cloud:sl('cloud_cover'),precip:sl('precipitation'),from:idx[0]-a,to:idx[idx.length-1]-a};
   const di=j.daily&&j.daily.time?j.daily.time.indexOf(p.date):-1;
   if(!p.start)series.approx=true;
-  return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series};
+  /* dagarna före passet, en sammanfattning per dygn */
+  const pre=preFromHourly(h,p.date);
+  return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series,pre};
 }
 const catchIdx=(s,c)=>{for(let i=s.from;i<=s.to;i++)if((!c.date||s.time[i].slice(0,10)===c.date)&&+s.time[i].slice(11,13)===parseInt(c.time))return i;return -1};
 const passDays=p=>{const out=[];if(!p.date)return out;let d=p.date;const end=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;while(d<=end&&out.length<31){out.push(d);d=addDays(d,1)}return out};
@@ -513,7 +528,7 @@ function posNote(){
 }
 function openMissingPos(){
   navPush({t:'missing'});
-  const sh=$('#viewSheet');if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
   const miss=missingPos();
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button></div></div>
   <div class="wrap"><h2 style="font-size:clamp(28px,4.5vw,40px);margin-top:18px">Vattendrag utan position</h2>
@@ -535,7 +550,7 @@ function baitUsage(){
 function fillBaitAll(){const el=$('#baitAll');if(el)el.innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('')}
 function openBaitClean(q){
   navPush({t:'baits'});
-  const sh=$('#viewSheet');if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
   const all0=baitUsage();q=q||'';
   const list=all0.filter(b=>!q||b.key.includes(normB(q)));
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button></div></div>
@@ -776,6 +791,59 @@ function bindWheel(D,mode){
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
 }
 
+/* ---------- vädret dagarna före passet och vinden mot swimmet ---------- */
+const angDiff=(a,b)=>{const d=Math.abs(((a-b)%360+360)%360);return d>180?360-d:d};
+const bearing=(a,b)=>{const y=Math.sin((b.lon-a.lon)*Math.PI/180)*Math.cos(b.lat*Math.PI/180),x=Math.cos(a.lat*Math.PI/180)*Math.sin(b.lat*Math.PI/180)-Math.sin(a.lat*Math.PI/180)*Math.cos(b.lat*Math.PI/180)*Math.cos((b.lon-a.lon)*Math.PI/180);return (Math.atan2(y,x)*180/Math.PI+360)%360};
+/* Sjöns mitt: djupkartans mitt, annars medelpunkten av utmarkerade swims */
+function waterCenter(w){const g=depthFor(w);if(g){const G=g.grid;return {lat:G.lat0+G.ny*G.dLat/2,lon:G.lon0+G.nx*G.dLon/2}}
+  const ss=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);if(ss.length<2)return null;return {lat:ss.reduce((t,s)=>t+ +s.lat,0)/ss.length,lon:ss.reduce((t,s)=>t+ +s.lon,0)/ss.length}}
+/* Hur vinden står mot swimmet: 'mot' (blåser in mot swimmet), 'från' eller 'längs' */
+function windRel(p,dir){if(dir==null)return null;const c=waterCenter(p.water),s=findSwim(p.water,p.spot),sp=s&&s.lat!=null?{lat:+s.lat,lon:+s.lon}:null;if(!c||!sp||distM(c,sp)<25)return null;
+  const d=angDiff((dir+180)%360,bearing(c,sp));return d<=60?'mot':d>=120?'från':'längs'}
+const DIRL=['nordlig','nordostlig','ostlig','sydostlig','sydlig','sydvästlig','västlig','nordvästlig'];
+const dirWord=d=>d==null?'':DIRL[Math.round(((d%360)+360)%360/45)%8];
+/* Sammanfattning: dominerande vind de dagar före passet då det blåste mer än 2 m/s */
+function preSummary(p){const pre=p.weather&&p.weather.pre;if(!pre||!pre.length)return null;
+  let sx=0,sy=0;for(const d of pre)if(d.dir!=null&&d.wind>=1){sx+=Math.sin(d.dir*Math.PI/180)*d.wind;sy+=Math.cos(d.dir*Math.PI/180)*d.wind}
+  const dir=sx||sy?(Math.atan2(sx,sy)*180/Math.PI+360)%360:null;
+  let run=0;for(let k=pre.length-1;k>=0;k--){const d=pre[k];if(d.dir!=null&&dir!=null&&angDiff(d.dir,dir)<=45&&d.wind>=2)run++;else break}
+  const wind=pre.reduce((t,d)=>t+(d.wind||0),0)/pre.length,rain=pre.reduce((t,d)=>t+(d.precip||0),0);
+  const dp=pre.reduce((t,d)=>t+(d.dp||0),0),tt=pre.length>1&&pre[0].temp!=null&&pre[pre.length-1].temp!=null?pre[pre.length-1].temp-pre[0].temp:null;
+  return {dir,run,wind,rain,dp,tt,rel:run>=2&&wind>=2?windRel(p,dir):null}}
+function preTxt(p){const S=preSummary(p);if(!S)return '';const parts=[];
+  if(S.dir!=null&&S.wind>=2)parts.push(`${dirWord(S.dir).replace(/^./,c=>c.toUpperCase())} vind${S.run>=2?` ${S.run} dagar i rad`:''}, i snitt ${fmt(S.wind,0)} m/s${S.rel==='mot'?', <b>blåste mot ditt swim</b>':S.rel==='från'?', blåste från ditt swim':S.rel==='längs'?', längs ditt swim':''}`);
+  else parts.push('Svag vind');
+  if(S.rain>=1)parts.push(`${fmt(S.rain,0)} mm regn`);if(Math.abs(S.dp)>=4)parts.push(`trycket ${S.dp>0?'steg':'föll'} ${fmt(Math.abs(S.dp),0)} hPa`);if(S.tt!=null&&Math.abs(S.tt)>=3)parts.push(`${S.tt>0?'varmare':'kallare'} (${S.tt>0?'+':''}${fmt(S.tt,0)}°)`);
+  return parts.join(' · ')}
+const arrow=d=>d==null?'':`<span class="warr" style="transform:rotate(${Math.round(d+180)}deg)" title="Vind från ${dirWord(d)}">↑</span>`;
+function preBox(p){const pre=p.weather&&p.weather.pre;if(!pre||!pre.length)return '';const dl=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.getDate()+'/'+(x.getMonth()+1)};
+  return `<h3 style="font-size:20px;margin-top:18px">Dagarna före</h3><p class="sub" style="margin:2px 0 8px">${preTxt(p)}</p>
+   <div class="pregrid">${pre.map((d,k)=>`<div class="preday"><span class="sub">${pre.length-k} ${pre.length-k===1?'dag':'dagar'} före<br>${esc(dl(d.date))}</span><b>${fmt(d.tmin,0)}–${fmt(d.tmax,0)}°</b><span>${esc(WMO[d.code]||'')}</span>
+     <span class="prewind">${arrow(d.dir)} ${fmt(d.wind,0)} m/s ${esc(compass(d.dir))}${d.gust>d.wind+3?` <span class="sub">(byar ${fmt(d.gust,0)})</span>`:''}</span>
+     <span class="sub">${d.precip>=.2?fmt(d.precip,1)+' mm · ':''}${fmt(d.pressure,0)} hPa${d.dp!=null&&Math.abs(d.dp)>=2?(d.dp>0?' ↗':' ↘'):''}</span></div>`).join('')}</div>`}
+/* Senaste dagarnas väder vid ett vatten, för start av pass och live-läget */
+const recentCache=new Map();
+function waterPos(w,spot){const s=spot?findSwim(w,spot):null;if(s&&s.lat!=null)return {lat:+s.lat,lon:+s.lon};
+  const p=passes.filter(x=>normS(x.water)===normS(w)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(p)return {lat:+p.lat,lon:+p.lon};return waterCenter(w)}
+async function recentPre(w,spot){const pos=waterPos(w,spot);if(!pos)return null;const key=pos.lat.toFixed(2)+'|'+pos.lon.toFixed(2)+'|'+todayStr();
+  if(!recentCache.has(key)){const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${pos.lat.toFixed(4)}&longitude=${pos.lon.toFixed(4)}&hourly=${HOURLY}&past_days=3&forecast_days=1&timezone=auto&wind_speed_unit=ms`);
+    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');recentCache.set(key,preFromHourly(j.hourly,todayStr()))}
+  return recentCache.get(key)}
+async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return}
+  if(!waterPos(w,spot)){el.innerHTML=`<p class="sub">Vädret de senaste dagarna visas när vattnet har en position.</p>`;return}
+  el.innerHTML='<p class="sub">Hämtar vädret de senaste dagarna…</p>';
+  try{const pre=await recentPre(w,spot);if(!pre||!pre.length){el.innerHTML='';return}
+    const fake={water:w,spot,date:todayStr(),weather:{pre}};
+    el.innerHTML=preBox(fake).replace('>Dagarna före<','>Senaste dagarna vid '+esc(w)+'<').replace(/före<br>/g,'sedan<br>')}
+  catch{el.innerHTML='<p class="sub">Kunde inte hämta vädret de senaste dagarna. Är du uppkopplad?</p>'}}
+
+/* Statistik per vatten: hur vinden de senaste dagarna stått mot swimmet */
+function preWindStats(w){const ps=passes.filter(p=>normS(p.water)===normS(w)&&!p.pbOnly&&!p.live);const rows=ps.map(p=>({p,S:preSummary(p)})).filter(x=>x.S&&x.S.rel);
+  if(rows.length<4)return '';const keys=[['mot','Vind mot swimmet'],['längs','Vind längs swimmet'],['från','Vind från swimmet']];
+  const st=keys.map(([k,l])=>{const L=rows.filter(r=>r.S.rel===k),n=L.length;return {l,n,ok:L.filter(r=>nCatch(r.p)).length,fish:L.reduce((t,r)=>t+nCatch(r.p),0)}});const mx=Math.max(.1,...st.map(r=>r.n?r.fish/r.n:0));
+  return `<h2 class="sec">Vinden dagarna före</h2><p class="sub">Dina ${rows.length} pass här där vinden låg på från samma håll minst två dagar före passet, uppdelade på om den blåste mot, längs eller från swimmet. Ljusa rader bygger på färre än 5 pass.</p>
+   <div class="scroll"><table class="matab"><thead><tr><th></th><th>Pass</th><th>Med fångst</th><th>Fiskar per pass</th></tr></thead><tbody>${st.map(r=>`<tr${r.n<5?' class="thin"':''}><td>${r.l}</td><td class="n">${r.n}</td><td class="n">${r.n?Math.round(r.ok/r.n*100)+' %':'–'}</td><td><span class="mabar"><i style="width:${r.n?Math.round(r.fish/r.n/mx*100):0}%"></i></span> ${r.n?fmt(r.fish/r.n,1):'–'}</td></tr>`).join('')}</tbody></table></div>`}
+
 /* ---------- vattenföring från SMHI (rinnande vatten) ---------- */
 /* Varje vatten kan kopplas till en mätstation hos SMHI (kind 'waterinfo'). Dygnsvärden hämtas från SMHI:s
    öppna data (hela historiken i en fil, fram till igår) och sparas lokalt i 12 timmar. */
@@ -908,7 +976,7 @@ function parseDepthFile(text){
     d=Math.abs(d)*(ft?.3048:1);if(d<=0||d>300)continue;out.push([a,b,d])}
   return out;
 }
-const DEPTH_CELL=4,DEPTH_MAX_CELLS=140000;
+const DEPTH_CELL=2,DEPTH_MAX_CELLS=200000;
 function buildDepthGrid(pts){
   let a0=Infinity,a1=-Infinity,b0=Infinity,b1=-Infinity;for(const [a,b] of pts){if(a<a0)a0=a;if(a>a1)a1=a;if(b<b0)b0=b;if(b>b1)b1=b}
   const latm=(a0+a1)/2;let cell=DEPTH_CELL,nx,ny;
@@ -918,7 +986,8 @@ function buildDepthGrid(pts){
   for(const [a,b,d] of pts){const x=Math.floor((b-lon0)/dLon),y=Math.floor((a-lat0)/dLat);if(x<0||y<0||x>=nx||y>=ny)continue;sum[y*nx+x]+=d;cnt[y*nx+x]++}
   let v=new Float32Array(nx*ny).fill(-1);for(let i=0;i<v.length;i++)if(cnt[i])v[i]=sum[i]/cnt[i];
   /* fyll små luckor mellan mätlinjerna, men gissa inte långt utanför där det mätts */
-  for(let pass=0;pass<3;pass++){const nv=v.slice();for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const i=y*nx+x;if(v[i]>=0)continue;let s=0,n=0;
+  const passes0=Math.max(3,Math.round(12/cell));
+  for(let pass=0;pass<passes0;pass++){const nv=v.slice();for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const i=y*nx+x;if(v[i]>=0)continue;let s=0,n=0;
       for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if((dx||dy)&&xx>=0&&yy>=0&&xx<nx&&yy<ny&&v[yy*nx+xx]>=0){s+=v[yy*nx+xx];n++}}
       if(n>=3)nv[i]=s/n}v=nv}
   { const sm=v.slice();for(let y=0;y<ny;y++)for(let x=0;x<nx;x++){const i=y*nx+x;if(v[i]<0)continue;let s=0,n=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if(xx>=0&&yy>=0&&xx<nx&&yy<ny&&v[yy*nx+xx]>=0){s+=v[yy*nx+xx];n++}}sm[i]=s/n}v=sm }
@@ -938,29 +1007,47 @@ function depthColor(t){t=Math.max(0,Math.min(1,t))*(DEPTH_COLS.length-1);const i
 function depthImage(g){const v=gridVals(g),cv=document.createElement('canvas');cv.width=g.nx;cv.height=g.ny;const ctx=cv.getContext('2d'),im=ctx.createImageData(g.nx,g.ny);
   for(let y=0;y<g.ny;y++)for(let x=0;x<g.nx;x++){const d=v[y*g.nx+x],o=((g.ny-1-y)*g.nx+x)*4;if(d<0){im.data[o+3]=0;continue}const c=depthColor((d/100-g.min)/Math.max(.1,g.max-g.min));im.data[o]=c[0];im.data[o+1]=c[1];im.data[o+2]=c[2];im.data[o+3]=175}
   ctx.putImageData(im,0,0);return cv.toDataURL('image/png')}
-const contourStep=g=>{const r=g.max-g.min;return r<=4?.5:r<=15?1:r<=40?2:5};
+const autoStep=g=>{const r=g.max-g.min;return r<=4?.25:r<=10?.5:r<=25?1:r<=60?2:5};
+const contourStep=g=>{const v=prefs.depthStep;return v&&v!=='auto'?+v:autoStep(g)};
+/* Mjukad kopia av rutnätet för kurvorna, så att täta kurvor inte blir taggiga */
+const smoothCache=new Map();
+function smoothVals(g,passes=1){const k=g.vals.length+'|'+g.vals.slice(-48)+'|'+passes;if(smoothCache.has(k))return smoothCache.get(k);
+  let v=Float32Array.from(gridVals(g));const W=[1,2,1,2,4,2,1,2,1];
+  for(let r=0;r<passes;r++){const out=new Float32Array(v.length);
+  for(let y=0;y<g.ny;y++)for(let x=0;x<g.nx;x++){const i=y*g.nx+x;if(v[i]<0){out[i]=-1;continue}let s=0,n=0,q=0;
+    for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++,q++){const xx=x+dx,yy=y+dy;if(xx>=0&&yy>=0&&xx<g.nx&&yy<g.ny){const d=v[yy*g.nx+xx];if(d>=0){s+=d*W[q];n+=W[q]}}}out[i]=s/n}v=out}
+  smoothCache.set(k,v);return v}
 /* Djupkurvor med marching squares på rutnätet */
-function contours(g){const v=gridVals(g),step=contourStep(g),out=[];const P=(x,y)=>[g.lat0+(y+.5)*g.dLat,g.lon0+(x+.5)*g.dLon];
-  for(let lv=Math.ceil(g.min/step)*step;lv<g.max;lv+=step){const L=lv*100,segs=[];
-    for(let y=0;y<g.ny-1;y++)for(let x=0;x<g.nx-1;x++){const a=v[y*g.nx+x],b=v[y*g.nx+x+1],c=v[(y+1)*g.nx+x+1],d=v[(y+1)*g.nx+x];if(a<0||b<0||c<0||d<0)continue;
-      const idx=(a>L?1:0)|(b>L?2:0)|(c>L?4:0)|(d>L?8:0);if(idx===0||idx===15)continue;
-      const lerp=(p,q,vp,vq)=>{const t=(L-vp)/((vq-vp)||1);return [p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]};
+function contours(g){const step=contourStep(g),v=smoothVals(g,step<.25?3:step<.5?2:1),S=step*100,lv0=Math.ceil(g.min/step);const P=(x,y)=>[g.lat0+(y+.5)*g.dLat,g.lon0+(x+.5)*g.dLon];
+  const lev=new Map();
+  const T={1:['l','t'],2:['t','r'],3:['l','r'],4:['r','b'],5:[['l','t'],['r','b']],6:['t','b'],7:['l','b'],8:['l','b'],9:['t','b'],10:[['t','r'],['l','b']],11:['r','b'],12:['l','r'],13:['t','r'],14:['l','t']};
+  for(let y=0;y<g.ny-1;y++)for(let x=0;x<g.nx-1;x++){const a=v[y*g.nx+x],b=v[y*g.nx+x+1],c=v[(y+1)*g.nx+x+1],d=v[(y+1)*g.nx+x];if(a<0||b<0||c<0||d<0)continue;
+    const lo=Math.min(a,b,c,d),hi=Math.max(a,b,c,d);
+    for(let k=Math.max(lv0,Math.ceil(lo/S));k*S<hi;k++){const L0=k*S;const idx=(a>L0?1:0)|(b>L0?2:0)|(c>L0?4:0)|(d>L0?8:0);if(idx===0||idx===15)continue;
+      const lerp=(p,q,vp,vq)=>{const t=(L0-vp)/((vq-vp)||1);return [p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]};
       const A=P(x,y),B=P(x+1,y),Cc=P(x+1,y+1),D=P(x,y+1);
       const e={t:()=>lerp(A,B,a,b),r:()=>lerp(B,Cc,b,c),b:()=>lerp(D,Cc,d,c),l:()=>lerp(A,D,a,d)};
-      const T={1:['l','t'],2:['t','r'],3:['l','r'],4:['r','b'],5:[['l','t'],['r','b']],6:['t','b'],7:['l','b'],8:['l','b'],9:['t','b'],10:[['t','r'],['l','b']],11:['r','b'],12:['l','r'],13:['t','r'],14:['l','t']}[idx];
-      for(const pr of Array.isArray(T[0])?T:[T])segs.push([e[pr[0]](),e[pr[1]]()])}
-    if(segs.length)out.push({lv,segs})}
-  return out}
+      const tt=T[idx];let arr=lev.get(k);if(!arr){arr=[];lev.set(k,arr)}
+      for(const pr of Array.isArray(tt[0])?tt:[tt])arr.push([e[pr[0]](),e[pr[1]]()])}}
+  return [...lev.entries()].sort((a,b)=>a[0]-b[0]).map(([k,segs])=>({lv:+(k*step).toFixed(2),segs}))}
+/* Etikettintervall: siffror på var annan, var femte eller var tionde kurva beroende på tätheten */
+const labelStep=st=>st>=1?st:1;
 function addDepthLayers(m,g,opt={}){
   if(!window.L||!g)return {};
   const bounds=[[g.lat0,g.lon0],[g.lat0+g.ny*g.dLat,g.lon0+g.nx*g.dLon]];
   const img=L.imageOverlay?L.imageOverlay(depthImage(g),bounds,{opacity:.85,className:'depthimg'}):null;
   const cl=L.layerGroup?L.layerGroup():null;
-  if(cl)for(const c of contours(g)){const pl=L.polyline(c.segs,{color:'#fff',weight:Math.abs(c.lv%(contourStep(g)*2))<1e-6?1.6:.8,opacity:.75,interactive:false});pl.addTo(cl)}
+  if(cl){const st=contourStep(g),ls=labelStep(st),cs=contours(g);
+    for(const c of cs){const major=Math.abs(c.lv/ls-Math.round(c.lv/ls))<1e-6;const pl=L.polyline(c.segs,{color:'#fff',weight:major?1.7:.7,opacity:major?.85:.55,interactive:false});pl.addTo(cl);
+      /* djupsiffror utspridda längs de tjockare kurvorna */
+      if(major&&L.marker&&L.divIcon){const n=c.segs.length,cnt=Math.min(st<.25?3:5,Math.max(1,Math.round(n/80))),used=[];
+        for(let q=0;q<cnt;q++){const sg=c.segs[Math.floor((q+.5)*n/cnt)];if(!sg)continue;const pt=[(sg[0][0]+sg[1][0])/2,(sg[0][1]+sg[1][1])/2];
+          if(used.some(u=>Math.abs(u[0]-pt[0])<g.dLat*12&&Math.abs(u[1]-pt[1])<g.dLon*12))continue;used.push(pt);
+          L.marker(pt,{icon:L.divIcon({className:'dlab',html:fmt(c.lv,c.lv%1?1:0),iconSize:null}),interactive:false,keyboard:false}).addTo(cl)}}}}
   if(img&&opt.img!==false)img.addTo(m);if(cl&&opt.lines!==false)cl.addTo(m);
   return {img,lines:cl,bounds};
 }
-function depthLegend(g){const st=contourStep(g);return `<div class="dlegend"><span>${fmt(g.min,1)} m</span><span class="dbar" style="background:linear-gradient(90deg,${DEPTH_COLS.map(c=>`rgb(${c})`).join(',')})"></span><span>${fmt(g.max,1)} m</span><span class="sub">· kurvor var ${fmt(st,1)} m</span></div>`}
+function depthLegend(g,sel){const st=contourStep(g);return `<div class="dlegend"><span>${fmt(g.min,1)} m</span><span class="dbar" style="background:linear-gradient(90deg,${DEPTH_COLS.map(c=>`rgb(${c})`).join(',')})"></span><span>${fmt(g.max,1)} m</span>${sel?`<label class="sub">kurvor var <select class="dstep" aria-label="Avstånd mellan djupkurvor">${[['auto','auto ('+(autoStep(g)<1?fmt(autoStep(g)*100,0)+' cm':fmt(autoStep(g),0)+' m')+')'],['2','2 m'],['1','1 m'],['0.5','50 cm'],['0.25','25 cm'],['0.1','10 cm']].map(([v,l])=>`<option value="${v}"${String(prefs.depthStep||'auto')===v?' selected':''}>${l}</option>`).join('')}</select></label>`:`<span class="sub">· kurvor var ${st<1?fmt(st*100,0)+' cm':fmt(st,1)+' m'}</span>`}</div>`}
 async function importDepth(w,file,merge){
   const text=await file.text();let pts=parseDepthFile(text);
   if(pts.length<20)throw new Error(pts.length?`Bara ${pts.length} mätpunkter med position hittades. Exportera från Lakebook en karta gjord i läget Boat, Bait boat eller Shore.`:'Hittade inga mätpunkter med position och djup i filen.');
@@ -1660,7 +1747,7 @@ function openWaterView(w,selSwim){
   navPush({t:'water',w,sel:selSwim||null});
   const list=passes.filter(p=>p.water===w).sort((a,b)=>(b.date+(b.start||'')).localeCompare(a.date+(a.start||'')));
   const names=swimNames(w);
-  const sh=$('#viewSheet');if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
   const fish=list.reduce((t,p)=>t+nCatch(p),0),succ=list.filter(p=>success(p)).length;
   const big=list.flatMap(p=>(p.catches||[]).filter(c=>c.weight!=null&&!(c.count>1)).map(c=>({c,p}))).sort((a,b)=>b.c.weight-a.c.weight)[0];
   const regs=list.reduce((t,p)=>t+(p.catches||[]).filter(isRegga).length,0);
@@ -1679,12 +1766,13 @@ function openWaterView(w,selSwim){
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
     <div id="wvFlow" class="flowbox"></div>
+    ${preWindStats(w)}
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
       const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
       const mx=Math.max(1,...bins.values());
       return `<div class="depthbox">
-        ${dg?`${depthLegend(dg.grid)}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}${masks.some(m=>normS(m.water)===normS(w)&&m.lat!=null)?'<label><input type="checkbox" id="wvDMask" checked> Mäskplatser</label>':''}</div>
+        ${dg?`${depthLegend(dg.grid,true)}${dg.grid.cell>2.5?`<p class="notice" style="margin:6px 0">Djupkartan har rutor om ${fmt(dg.grid.cell,1)} m. Importera filen från Lakebook igen med <b>Ersätt djupdata</b> så blir den mer detaljerad (rutor om 2 m).</p>`:''}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}${masks.some(m=>normS(m.water)===normS(w)&&m.lat!=null)?'<label><input type="checkbox" id="wvDMask" checked> Mäskplatser</label>':''}</div>
           <p class="sub" style="margin:4px 0">Djupkarta från ${esc(dg.source||'ekolod')}: ${(dg.points||0).toLocaleString('sv')} mätpunkter, ${fmt(dg.grid.min,1)}–${fmt(dg.grid.max,1)} m, rutor om ${fmt(dg.grid.cell,1)} m. Tryck på kartan för att se djupet.</p>`
         :`<p class="sub" style="margin:4px 0">Har du ett Deeper-ekolod? Exportera mätdata från Lakebook (maps.deepersonar.com) som CSV och importera filen här, så visas djupkartan på sjön.</p>`}
         <div class="row"><label class="btn small">${dg?'Lägg till djupdata':'Importera djupdata (Deeper)'}<input type="file" accept=".csv,.txt,text/csv" id="wvDFile" hidden></label>${dg?'<label class="btn small">Ersätt djupdata<input type="file" accept=".csv,.txt,text/csv" id="wvDRepl" hidden></label><button type="button" class="btn small" id="wvDDel">Ta bort djupkartan</button>':''}${cp.length?`<button type="button" class="btn small" id="wvGpx">Exportera fångstpunkter (GPX)</button>`:''}</div>
@@ -1753,6 +1841,7 @@ function openWaterView(w,selSwim){
     for(const m of masks.filter(x=>normS(x.water)===normS(w)&&x.lat!=null)){const mm=L.circleMarker([m.lat,m.lon],{radius:5,color:'#fff',weight:1,fillColor:'#9c36b5',fillOpacity:.85});mm.bindPopup(`<b>Mäskning ${esc(m.date)}</b><br>${(m.items||[]).map(itemTxt).join(', ')}`);if(mpl)mm.addTo(mpl)}
     if(mpl)mpl.addTo(viewMap);const mt=$('#wvDMask');if(mt&&mpl)mt.onchange=()=>{if(mt.checked)mpl.addTo(viewMap);else viewMap.removeLayer(mpl)};
     if(dg)viewMap.on('click',e=>{const dd=depthAt(dg.grid,e.latlng.lat,e.latlng.lng);if(dd!=null&&L.popup)L.popup().setLatLng(e.latlng).setContent(`Djup ≈ <b>${fmt(dd,1)} m</b>`).openOn(viewMap)});
+    sh.querySelectorAll('.dstep').forEach(sel=>sel.onchange=()=>{prefs.depthStep=sel.value;savePrefs();const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
     const tg=(id,ly)=>{const el=$(id);if(el&&ly)el.onchange=()=>{if(el.checked)ly.addTo(viewMap);else viewMap.removeLayer(ly)}};tg('#wvDImg',dl.img);tg('#wvDLines',dl.lines);tg('#wvDPts',cpl);
     if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
     $('#wvMapNote').textContent=pts.length?'':'Inga swims är utmarkerade än. Tryck Markera på kartan på ett swim.';
@@ -1810,7 +1899,7 @@ async function mergeSwims(w,fromName,toName){
 function openFishList(w,mode,sort){
   navPush({t:'fish',w,mode,sort:sort||'w'});
   sort=sort||'w';
-  const sh=$('#viewSheet');if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
   const list=passes.filter(p=>p.water===w);
   const back=()=>openFishList(w,mode,sort);
   let body='',title='',sub='';
@@ -2246,8 +2335,10 @@ function openLiveStart(){
       <label>Swim<input id="lsSpot" list="lsSwims" value="${esc(last?.spot||'')}"></label><datalist id="lsSwims"></datalist>
       <label>Målart<input id="lsTarget" list="speciesList" value="${esc(last?.target||'')}"></label>
       <label class="w2">Metod<input id="lsMethod" value="${esc(last?.method||'')}"></label></div>
+    <div id="lsRecent" class="lsrecent"></div>
     <div class="row wbtns"><button type="button" class="btn" id="lsCancel">Avbryt</button><button type="button" class="btn primary" id="lsGo">▶ Starta</button></div>`;
-  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('')};$('#lsWater').onchange=sw;sw();
+  const rec=()=>showRecent($('#lsRecent'),$('#lsWater').value.trim(),$('#lsSpot').value.trim());
+  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=sw;$('#lsSpot').onchange=rec;sw();
   $('#lsCancel').onclick=()=>d.close();
   $('#lsGo').onclick=async()=>{const w=$('#lsWater').value.trim();if(!w){toast('Ange vattendrag');return}
     const sp=$('#lsSpot').value.trim(),sw0=findSwim(w,sp),prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];
@@ -2293,9 +2384,11 @@ function drawLive(){
       <button type="button" class="lbtn" data-ev="mask"><span>🥣</span>Mäskat</button>
       <button type="button" class="lbtn" data-ev="rig"><span>🔧</span>Riggbyte</button>
       <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button></div>`}
+    <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
     <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}</span>${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
     <div class="liveends"><button type="button" class="btn livecancel" id="liveCancel">✕ Avbryt pass</button><button type="button" class="btn liveend" id="liveEnd">■ Avsluta pass</button></div>`;
   $('#liveMin').onclick=closeLive;
+  showRecent($('#liveRecent'),p.water,p.spot);
   sh.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>{const t=b.dataset.ev;
     if(t==='mask'){const last=masks.filter(m=>m.water===p.water&&sameSpot(m,p)).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];liveEvent('mask');openQuickMask(last||{kind:'mask',water:p.water,spot:p.spot,lat:p.lat,lon:p.lon,items:[]});return}
     if(t==='rig'||t==='note'){liveInput=t;drawLive();$('#liTxt')?.focus();return}
@@ -2676,11 +2769,12 @@ function openView(id,back,hl){
       <div><h3 style="font-size:24px">Väder</h3>
         ${p.wxNote||p.waterTemp!=null?`<p style="margin:6px 0">${p.waterTemp!=null?`<b>Vattentemp ${fmt(p.waterTemp)}°</b>${p.wxNote?' · ':''}`:''}${esc(p.wxNote||'')}</p>`:''}
         ${w?wxBox(w,p):`<p class="sub">${p.lat!=null?'Väder är inte hämtat. Öppna Redigera och tryck Hämta väder.':'Lägg till plats för passet så hämtas väder automatiskt.'}</p>`}
+        ${w&&w.pre?preBox(p):w&&p.lat!=null?'<p class="sub" id="preLoading">Hämtar vädret dagarna före…</p>':''}
       </div>
     </div>
     ${allPhotos.length?`<div class="gallery">${allPhotos.map(id=>`<img data-photo="${esc(id)}" alt="Bild från passet">`).join('')}</div>`:''}
   </div>`;
-  sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
+  sh.dataset.pv=id;sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack(back||closeSheets);
   $('#vEdit').onclick=()=>{sh.hidden=true;openEdit(p)};
   sh.querySelectorAll('[data-mask]').forEach(b=>b.onclick=()=>openMaskView(b.dataset.mask));
@@ -2690,6 +2784,8 @@ function openView(id,back,hl){
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
     const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});
+  {const q=passes.find(x=>x.id===id);if(q&&!q.flow&&!q.pbOnly&&winfo(q.water)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&q.weather&&!q.weather.pre&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
 }
 function wxBox(w,p){
   return `<div class="wxbox"><div class="wxgrid">
@@ -2700,6 +2796,7 @@ function wxBox(w,p){
     <div><b>${fmt(w.precip)} mm</b><span>nederbörd</span></div>
     <div><b>${esc(w.sunrise||'–')}/${esc(w.sunset||'–')}</b><span>sol upp/ned</span></div>
     ${p&&p.moon?`<div><b>${p.moon.illum} %</b><span>${esc(p.moon.name)}</span></div>`:''}
+    ${p&&p.flow?`<div class="wxflow"><b>${fmt(p.flow.q,p.flow.q<10?2:1)} m³/s</b><span>vattenföring${p.flow.cls?', '+p.flow.cls+(p.flow.pct!=null?' ('+p.flow.pct+' %)':''):''}${p.flow.tr?', '+p.flow.tr:''}</span></div>`:''}
   </div>
   ${w.series?`<div class="chart"></div><div class="leg"><span><i style="background:var(--lake2)"></i>Lufttryck</span><span><i style="background:var(--fly)"></i>Temperatur</span><span><i style="background:var(--card);height:10px;border:1px solid var(--line)"></i>Passet</span></div>`:''}
   <p class="sub" style="margin:8px 0 0">${w.series&&w.series.approx?'Tid saknas: '+(p.dateEnd&&p.dateEnd>p.date?'räknat 16:00 första dagen till 10:00 sista':'räknat 08–16')+'. ':''}${esc(w.source||'')}${w.fetchedAt?' · hämtat '+esc(w.fetchedAt.slice(0,10)):''}</p></div>`;
@@ -2727,7 +2824,7 @@ function drawChart(box,p){
   };
   draw();const ro=new ResizeObserver(draw);ro.observe(box);
 }
-function closeSheets(){if(viewMap){viewMap.remove();viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){map.remove();map=null;marker=null}E=null}
+function closeSheets(){$('#viewSheet').dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){map.remove();map=null;marker=null}E=null}
 
 /* ---------- editor ---------- */
 let E=null,map=null,marker=null;
