@@ -3,13 +3,15 @@
 Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (mobil och dator) och består av en enda fil, `index.html`.
 
 - **Pass**: vattendrag, swim, datum (även flera dygn), tid, målart, metod, bete och rigg, vattentemperatur, egen väderanteckning och anteckningar.
-- **Startsidan Idag**: dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills.
+- **Startsidan Idag**: dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills. Delarna väljs under Inställningar.
+- **Mitt fiskeår**: årets höjdpunkter som en bild (JPG, story 9:16 eller inlägg 4:5) att dela, med möjlighet att dölja vattennamn.
 - **Live-läge**: starta passet vid vattnet och logga fisk, runs, tappade fiskar, mäskning, riggbyten och anteckningar med stora knappar. Passet sparas löpande och fylls i automatiskt när det avslutas.
 - **Fångst**: art, antal, längd, vikt, dag och tid, bete, wraps och riktmärke (med bild från kastplatsen och markering), notering och flera bilder per fisk.
 - **Väder i efterhand** från Open-Meteo för passets tid och plats (historik från 1940), plus månfas.
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
 - **Mäskning**: datum och tid, beten och mängder, metod, wraps och riktmärke, koordinater (bait boat/GPS), karta och bilder. Mäska igen med en knapptryckning, sparade blandningar, mäskningskampanjer med påminnelse om när det är dags, och analysen "Ger mäskningen något?". Kopplas till passen efteråt.
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
+- **Vattenföring från SMHI** (rinnande vatten): koppla ett vatten till en mätstation och se flödet, om det är lågt/normalt/högt för årstiden, trenden och hur fisket gått vid olika flöden. Data hämtas direkt från SMHI:s öppna data.
 - **Djupkarta**: importera mätdata från Deeper Lakebook (CSV) per vatten. Djupkarta och djupkurvor visas på satellitkartan, och djupet syns där betet låg.
 - **Plats för betet**: ange var betet låg på kartan, med koordinater eller från en GPX-fil (bait boat, GPS). Fångstpunkterna kan exporteras som GPX.
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
@@ -53,7 +55,7 @@ Google visar "Google har inte verifierat appen". Välj **Avancerat → Fortsätt
 Överst i `app.js` finns två textblock:
 
 - `VALKOMMEN` visas en gång för den som öppnar appen för första gången.
-- `NYHET` visas en gång för befintliga användare. Skriv nya punkter och byt `id` (t.ex. till dagens datum) så får alla se den vid nästa besök. Sätt `NYHET=null` om det inte finns något nytt.
+- `NYHETER` är ändringsloggen. Lägg till en post överst med appversionen som `id`, så ser befintliga användare bara det som är nytt sedan deras senaste besök.
 
 Båda kan öppnas igen under **Inställningar**.
 

@@ -25,7 +25,7 @@ function createDrive() {
 async function setup(ctx, drive, opts = {}) {
   // Välkomstrutan och nyheten räknas som redan visade, utom i testet för just dem.
   if (!opts.welcome) {
-    const m = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.js'), 'utf8').match(/const NYHET=\{\s*id:'([^']+)'/);
+    const m = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.js'), 'utf8').match(/const NYHETER=\[\s*\{id:'([^']+)'/);
     await ctx.addInitScript(id => { localStorage.setItem('fd_welcome', '1'); if (id) localStorage.setItem('fd_news', id); }, m ? m[1] : '');
   }
   await ctx.route(/fonts\.g|openstreetmap|arcgisonline/, r => r.abort());

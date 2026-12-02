@@ -6,9 +6,8 @@ const ONEDRIVE_CLIENT_ID='';
 /* =====================================================================
    VÄLKOMSTRUTA OCH NYHETER – ändra texterna här
    - VALKOMMEN visas en gång för den som besöker sidan för första gången.
-   - NYHET visas en gång för befintliga användare. Byt "id" (t.ex. till dagens
-     datum) när du skriver en ny nyhet, så får alla se den igen.
-     Sätt NYHET=null om det inte finns någon nyhet.
+   - NYHETER är ändringsloggen. Lägg till en post överst med nytt id (appversionen),
+     så ser befintliga användare det som är nytt sedan deras senaste besök.
    Texterna får innehålla enkel HTML som <b>fet</b> och <br>.
    ===================================================================== */
 const FB_GROUP='https://www.facebook.com/groups/912973525177235';
@@ -23,41 +22,76 @@ const VALKOMMEN={
     {ikon:'💬',rubrik:'Frågor, fel och idéer',text:`Gå med i Facebook-gruppen <a href="${FB_GROUP}" target="_blank" rel="noopener"><b>Metedagboken – Testning och diskussion</b></a>.`},
   ],
 };
-const NYHET={
-  id:'2026-12-05d',
-  titel:'Nytt i Metedagboken',
-  punkter:[
+/* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
+   Befintliga användare ser bara posterna som är nyare än den de såg senast. */
+const NYHETER=[
+  {id:'2026-12-06b',punkter:[
+    '<b>Ändringsloggen</b> visar nu bara det som är nytt sedan ditt senaste besök. Hela loggen finns under Inställningar → Visa alla nyheter.',
+  ]},
+  {id:'2026-12-06a',punkter:[
+    '<b>Vattenföring från SMHI</b> för rinnande vatten som Mörrumsån och Emån: koppla vattnet till en mätstation under Vattendrag och se flödet nu, om det är lågt eller högt för årstiden, och hur fisket gått vid olika flöden.',
+  ]},
+  {id:'2026-12-05f',punkter:[
+    '<b>Mitt fiskeår</b>: bläddra genom året med dina fiskbilder, och skapa en snygg bild med årets höjdpunkter att dela i sociala medier, som story eller inlägg. Vattennamnen kan döljas. Finns under Statistik, och på startsidan i december och januari.',
+  ]},
+  {id:'2026-12-05d',punkter:[
+    '<b>Startsidan Idag</b>: appen öppnar nu på en översikt med dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills. Härifrån startar du också passet.',
+  ]},
+  {id:'2026-12-05c',punkter:[
+    '<b>Omkrets</b> kan nu anges på fiskarna, bredvid längd och vikt. Det behövs bl.a. vid anmälan av sportfiskerekord.',
+    '<b>Live-läge</b>: tryck <b>▶ Starta pass</b> när du kommer till vattnet. Logga fisk, runs, tappade fiskar, mäskning och riggbyten med stora knappar. Skärmen hålls tänd, och när du avslutar är passet redan ifyllt. Ångrar du dig finns <b>Avbryt pass</b>.',
+  ]},
+  {id:'2026-12-05a',punkter:[
+    '<b>Mäskning</b>: <b>Mäska igen</b> med en knapptryckning, sparade blandningar, wraps, riktmärke och koordinater från bait boat. Nytt: <b>mäskningskampanjer</b> som visar när det är dags att mäska, och analysen <b>Ger mäskningen något?</b>.',
+  ]},
+  {id:'2026-12-04d',punkter:[
+    '<b>Säsongshjulet (beta)</b> under Prognos: se när på året det brukar gå bäst för dina arter, i läget Mängdfiske eller Specimenfiske. Hjulet utgår från grunddata som successivt ändras efter dina egna registreringar, och kan i framtiden även bygga på annan data som går att slå på och av.',
+  ]},
+  {id:'2026-12-04c',punkter:[
+    '<b>Bättre prognos</b>: blankpass med en närbesläktad målart (t.ex. gräskarp) räknas nu med, och säsong och kyla vägs in för månader där du har få egna pass. Karp i december får alltså inte längre hög chans.',
+  ]},
+  {id:'2026-12-04a',punkter:[
+    '<b>Djupkarta från Deeper</b>: exportera mätdata från Lakebook och importera filen under Vattendrag, så visas djupkarta och djupkurvor på sjön. Tryck på kartan för att se djupet.',
+    '<b>Plats för betet</b>: med bait boat eller GPS kan du ange var betet låg, på kartan, med koordinater eller från en GPX-fil. Appen visar djupet och avståndet från swimmet, och fångstpunkterna syns på vattnets karta.',
+  ]},
+  {id:'2026-12-03n',punkter:[
+    '<b>Listor med förslag</b> (art, bete, vatten m.m.) visar nu alla alternativ när du trycker i ett fält som redan är ifyllt.',
+  ]},
+  {id:'2026-12-03m',punkter:[
+    '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
+  ]},
+  {id:'2026-12-03l',punkter:[
+    '<b>Popup-fönster</b> stängs nu genom att trycka utanför dem eller på ✕ i hörnet.',
+  ]},
+  {id:'2026-12-03j',punkter:[
+    '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
+  ]},
+  {id:'2026-12-03i',punkter:[
+    '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
+  ]},
+  {id:'2026-12-03h',punkter:[
+    '<b>Bild på riktmärket</b>: ta en bild från där du kastar och markera riktmärket i bilden, så hittar du samma kastlinje nästa gång. Bilden visas vid fisken och under Vattendrag.',
+  ]},
+  {id:'2026-12-03f',punkter:[
+    '<b>Fiskar utan fångstdag</b>: i flerdygnspass märks fiskar som saknar dag med "dag saknas", och under Pass kan du visa bara de passen och fylla i dagen.',
+  ]},
+  {id:'2026-12-03e',punkter:[
     '<b>Inköpslista</b>: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Listan synkas mellan mobil och dator och föreslår saker du köpt förut.',
     '<b>Inställningar</b>: välj ljust eller mörkt läge, vad diagrammet på passkorten visar (lufttryck, temperatur, vind, moln eller nederbörd) och om väderrad och bilder ska synas på korten.',
     '<b>Synka med Dropbox</b> i stället för Google. Du förblir inloggad och slipper logga in igen varje timme. Under Synk &amp; backup finns en jämförelse av alternativen.',
     '<b>Facebook-gruppen</b> Metedagboken – Testning och diskussion är platsen för frågor, fel och idéer. Knappen <b>Kopiera appversion och enhet</b> under Synk &amp; backup hjälper dig att beskriva ett fel.',
     '<b>Prognosen</b> visar nu även natten, och vikter visas alltid exakt som du skrivit dem.',
-    '<b>Individer och återfångster</b>: koppla fångster till en individ, t.ex. "Stora spegeln", och se tillväxtkurva, viktförändring och alla fångster av fisken under nya fliken <b>Individer</b>. Märk varje fiskbild med vilken sida som syns och jämför bilder sida vid sida.',
-    '<b>Hitta fler fångster av en individ</b>: på individens sida listas fångster av samma art som inte är kopplade, så du kan jämföra och koppla dem. Med egen Anthropic-nyckel kan AI leta åt dig.',
-    '<b>Byt namn på eller slå ihop vatten</b>: öppna ett vatten under Vattendrag och tryck Byt namn / slå ihop, t.ex. för att rätta en felstavning.',
-    '<b>Startsidan Idag</b>: appen öppnar nu på en översikt med dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills. Härifrån startar du också passet.',
-    '<b>Omkrets</b> kan nu anges på fiskarna, bredvid längd och vikt. Det behövs bl.a. vid anmälan av sportfiskerekord.',
-    '<b>Live-läge</b>: tryck <b>▶ Starta pass</b> när du kommer till vattnet. Logga fisk, runs, tappade fiskar, mäskning och riggbyten med stora knappar. Skärmen hålls tänd, och när du avslutar är passet redan ifyllt. Ångrar du dig finns <b>Avbryt pass</b>.',
-    '<b>Mäskning</b>: <b>Mäska igen</b> med en knapptryckning, sparade blandningar, wraps, riktmärke och koordinater från bait boat. Nytt: <b>mäskningskampanjer</b> som visar när det är dags att mäska, och analysen <b>Ger mäskningen något?</b>.',
-    '<b>Säsongshjulet (beta)</b> under Prognos: se när på året det brukar gå bäst för dina arter, i läget Mängdfiske eller Specimenfiske. Hjulet utgår från grunddata som successivt ändras efter dina egna registreringar, och kan i framtiden även bygga på annan data som går att slå på och av.',
-    '<b>Bättre prognos</b>: blankpass med en närbesläktad målart (t.ex. gräskarp) räknas nu med, och säsong och kyla vägs in för månader där du har få egna pass. Karp i december får alltså inte längre hög chans.',
-    '<b>Djupkarta från Deeper</b>: exportera mätdata från Lakebook och importera filen under Vattendrag, så visas djupkarta och djupkurvor på sjön. Tryck på kartan för att se djupet.',
-    '<b>Plats för betet</b>: med bait boat eller GPS kan du ange var betet låg, på kartan, med koordinater eller från en GPX-fil. Appen visar djupet och avståndet från swimmet, och fångstpunkterna syns på vattnets karta.',
-    '<b>Listor med förslag</b> (art, bete, vatten m.m.) visar nu alla alternativ när du trycker i ett fält som redan är ifyllt.',
-    '<b>Popup-fönster</b> stängs nu genom att trycka utanför dem eller på ✕ i hörnet.',
+    '<b>Anpassa startsidan</b> under Inställningar: välj vad som ska visas på Idag.',
     '<b>Sidan på fiskbilden fastställs automatiskt</b> om du har lagt in en Anthropic-nyckel. Gamla bilder kan märkas på en gång under Inställningar.',
     '<b>AI-jämförelse (frivillig)</b>: har du ett eget konto hos Anthropic kan Claude jämföra fjällmönster och kännetecken åt dig. Lägg in din nyckel under Inställningar. Kostnaden dras från ditt eget konto.',
-    '<b>Bild på riktmärket</b>: ta en bild från där du kastar och markera riktmärket i bilden, så hittar du samma kastlinje nästa gång. Bilden visas vid fisken och under Vattendrag.',
     '<b>Wraps</b>: ange antal wraps och riktmärke på fisken, så ser du under Vattendrag vilka avstånd som ger fisk i varje swim. Under Inställningar väljer du hur långt ett wrap är (standard 12 fot).',
-    '<b>Fiskar utan fångstdag</b>: i flerdygnspass märks fiskar som saknar dag med "dag saknas", och under Pass kan du visa bara de passen och fylla i dagen.',
     '<b>Rättat</b>: diagrammet på passkorten kunde ritas för smalt så att texten klipptes av.',
     'Välkomstinformationen finns kvar under <b>Inställningar</b>.',
-  ],
-  kommande:[
+  ]},
+];
+const NYHET={titel:'Nytt i Metedagboken',id:NYHETER[0].id,kommande:[
     '<b>Planering i hjulet</b>: lägg in egna planer, t.ex. resor eller mäskningsperioder, ovanpå din statistik.',
-  ],
-  kommandeNot:'Har du önskemål? Skriv i Facebook-gruppen.',
-};
+  ],kommandeNot:'Har du önskemål? Skriv i Facebook-gruppen.'};
 /* ===================================================================== */
 const GOOGLE_CLIENT_ID='334392087461-85qs6kjn9njbnfv36rjgk1qok228fmgb.apps.googleusercontent.com';
 
@@ -106,7 +140,8 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];
-const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv');depths=all.filter(p=>!p.deleted&&p.kind==='depth');campaigns=all.filter(p=>!p.deleted&&p.kind==='campaign')};
+const refresh=()=>{passes=all.filter(p=>!p.deleted&&!p.kind);masks=all.filter(p=>!p.deleted&&p.kind==='mask');swims=all.filter(p=>!p.deleted&&p.kind==='swim');shop=all.filter(p=>!p.deleted&&p.kind==='shop');marks=all.filter(p=>!p.deleted&&p.kind==='mark');indivs=all.filter(p=>!p.deleted&&p.kind==='indiv');depths=all.filter(p=>!p.deleted&&p.kind==='depth');campaigns=all.filter(p=>!p.deleted&&p.kind==='campaign');waterinfo=all.filter(p=>!p.deleted&&p.kind==='waterinfo')};
+let waterinfo=[];
 let campaigns=[];
 let depths=[];
 let indivs=[];
@@ -118,7 +153,8 @@ let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',
 /* appen öppnas på startsidan Idag, utom när man kommer tillbaka från en inloggning (då samma flik som förut) */
 try{ui.tab=/[?&#](code|state|error)=/.test(location.href)?(ls.get('fd_tab')||'idag'):'idag'}catch{ui.tab='idag'}
 /* Inställningar per enhet */
-const PREF_DEF={theme:'auto',spark:'pressure',thumbs:true,wx:true,wrapFt:12};
+const IDAG_PARTS=[['start','Starta pass och logga i efterhand'],['mask','Att mäska idag'],['year','Mitt fiskeår (december och januari)'],['prognos','Prognos idag'],['season','Säsongen'],['shop','Inköpslista'],['last','Senaste passet'],['flow','Vattenföring (vatten kopplade till SMHI)'],['ytd','Året hittills']];
+const PREF_DEF={theme:'auto',spark:'pressure',thumbs:true,wx:true,wrapFt:12,idag:{}};
 let prefs={...PREF_DEF};try{prefs={...PREF_DEF,...JSON.parse(ls.get('fd_prefs')||'{}')}}catch{}
 const savePrefs=()=>ls.set('fd_prefs',JSON.stringify(prefs));
 function applyTheme(){document.documentElement.style.colorScheme=prefs.theme==='auto'?'':prefs.theme;document.documentElement.dataset.theme=prefs.theme}
@@ -400,6 +436,7 @@ function render(){
   if(ui.tab!=='pass')buildTimeline();
   fillBaitAll();
   const TABFN={idag:1,indiv:1,shop:1,pass:1,mask:1,album:1,prognos:1,stats:1,vatten:1,rekord:1,sync:1,installn:1};if(!(ui.tab in TABFN)){ui.tab='pass';$('#tab-pass').hidden=false}
+  {const ry=renderYearBox;try{ry()}catch{}}
   ({idag:renderIdag,indiv:renderIndivs,shop:renderShop,pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync,installn:renderPrefs})[(ui.tab in TABFN)?ui.tab:'pass']();
   shopBadge();liveBtnUI();
   syncUI();
@@ -734,6 +771,86 @@ function bindWheel(D,mode){
     $('#wInfo').innerHTML=`<div class="winfo"><b>${esc(d.s)}, ${segLbl(k)}–${segLbl(k,true)}</b><br>${d.n[k]?`${d.n[k]} pass, ${d.hit[k]} ${nm} (${Math.round(d.hit[k]/d.n[k]*100)} %)${d.fish[k]?`, ${d.fish[k]} fiskar`:''}`:'Inga egna pass den här perioden'}${d.best[k]?`<br>Största: ${fmt(d.best[k].weight,3)} kg, ${esc(d.best[k].water||'')} ${esc(d.best[k].date||'')}`:''}${bw?`<br>Bäst i: ${esc(bw[0])}`:''}${d.eff[k]<3?`<br><span class="sub">Lite data: färgen bygger mest på ${d.prior?'allmänna tumregler':'närliggande perioder'}.</span>`:''}</div>`};
   $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');show(ui.wSel[0],ui.wSel[1])});
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
+}
+
+/* ---------- vattenföring från SMHI (rinnande vatten) ---------- */
+/* Varje vatten kan kopplas till en mätstation hos SMHI (kind 'waterinfo'). Dygnsvärden hämtas från SMHI:s
+   öppna data (hela historiken i en fil, fram till igår) och sparas lokalt i 12 timmar. */
+const SMHI='https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1';
+const winfo=w=>waterinfo.find(x=>normS(x.water)===normS(w));
+let smhiStations=null;const flowMem=new Map();
+async function smhiStationList(){
+  if(smhiStations)return smhiStations;
+  const c=await getOne('meta','smhi-stations');if(c&&Date.now()-c.v.t<7*864e5){smhiStations=c.v.list;return smhiStations}
+  const r=await fetch(SMHI+'.json');if(!r.ok)throw new Error('SMHI svarade inte');const j=await r.json();
+  smhiStations=(j.station||[]).filter(s=>s.active).map(s=>({id:s.key,name:s.name,river:s.catchmentName||'',lat:s.latitude,lon:s.longitude}));
+  await put('meta',{k:'smhi-stations',v:{t:Date.now(),list:smhiStations}});return smhiStations;
+}
+function parseSmhiCsv(t){const out=[];for(const l of t.split(/\r?\n/)){const m=l.match(/^(\d{4}-\d{2}-\d{2});(-?[\d.]+);/);if(m)out.push([m[1],+m[2]])}return out}
+async function flowSeries(id,force){
+  if(flowMem.has(id)&&!force)return flowMem.get(id);
+  const k='smhi-flow-'+id,c=await getOne('meta',k);
+  if(c&&!force&&(Date.now()-c.v.t<12*36e5||!navigator.onLine)){flowMem.set(id,c.v.days);return c.v.days}
+  try{const r=await fetch(`${SMHI}/station/${id}/period/corrected-archive/data.csv`);if(!r.ok)throw new Error('SMHI svarade inte');
+    const days=parseSmhiCsv(await r.text());if(!days.length)throw new Error('Inga värden från stationen');
+    await put('meta',{k,v:{t:Date.now(),days}});flowMem.set(id,days);return days}
+  catch(e){if(c){flowMem.set(id,c.v.days);return c.v.days}throw e}
+}
+/* Normalt flöde för en dag på året: median av samma datum ±3 dagar de senaste 30 åren */
+function flowNormal(days,date){const md=date.slice(5),y0=+date.slice(0,4);const v=[];
+  for(const [d,q] of days){const y=+d.slice(0,4);if(y<y0-30||y>=y0)continue;const dd=Math.abs((new Date('2001-'+d.slice(5))-new Date('2001-'+md))/864e5);if(dd<=3||dd>=362)v.push(q)}
+  if(v.length<20)return null;v.sort((a,b)=>a-b);return {med:v[Math.floor(v.length/2)],p25:v[Math.floor(v.length*.25)],p75:v[Math.floor(v.length*.75)]}}
+const flowAt=(days,date)=>{let lo=0,hi=days.length-1;while(lo<=hi){const m=(lo+hi)>>1;if(days[m][0]===date)return days[m][1];if(days[m][0]<date)lo=m+1;else hi=m-1}return null};
+function flowInfo(days,date){const q=flowAt(days,date);if(q==null)return null;const q3=flowAt(days,addDays(date,-3)),n=flowNormal(days,date);
+  const cls=!n?null:q<n.p25?'lågt':q>n.p75?'högt':'normalt';const tr=q3==null?null:q>q3*1.08?'stigande':q<q3*.92?'sjunkande':'stabilt';
+  return {q,cls,tr,pct:n?Math.round(q/n.med*100):null,med:n?n.med:null}}
+const flowTxt=f=>f?`${fmt(f.q,f.q<10?2:1)} m³/s${f.cls?` (${f.cls}${f.pct!=null?', '+f.pct+' % av normalt':''})`:''}${f.tr?', '+f.tr:''}`:'';
+/* Sparar flödet på passen i ett vatten så att det syns i passvyn och statistiken */
+async function fillPassFlow(w,days,st){let n=0;const now=new Date().toISOString();
+  for(const p of passes.filter(x=>normS(x.water)===normS(w)&&!x.pbOnly&&!x.live))if(!p.flow||p.flow.station!==st.id){const f=flowInfo(days,p.date);if(!f)continue;
+    p.flow={station:st.id,q:f.q,cls:f.cls,tr:f.tr,pct:f.pct};p.updatedAt=now;await put('passes',p);n++}
+  if(n){refresh();autoSync()}return n}
+function flowSvg(days,from,to,list){const pts=days.filter(([d])=>d>=from&&d<=to);if(pts.length<5)return '';
+  const W=640,Hh=150,ml=40,mb=22,t0=new Date(from).getTime(),t1=new Date(to).getTime(),X=d=>ml+(new Date(d).getTime()-t0)/(t1-t0)*(W-ml-8);
+  const qs=pts.map(p=>p[1]),lo=0,hi=Math.max(...qs)*1.1,Y=q=>8+(1-(q-lo)/(hi-lo||1))*(Hh-mb-8);
+  const path=pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('');
+  const marks=(list||[]).filter(p=>p.date>=from&&p.date<=to).map(p=>`<circle cx="${X(p.date).toFixed(1)}" cy="${Hh-mb+6}" r="4.5" fill="${nCatch(p)?'var(--fly)':'var(--mute)'}"><title>${esc(p.date)}: ${nCatch(p)?nCatch(p)+' fisk':'blankpass'}</title></circle>`).join('');
+  const mo=[];for(let d=new Date(from);d<=new Date(to);d.setMonth(d.getMonth()+1)){const s=d.toISOString().slice(0,7)+'-01';if(s>=from)mo.push(s)}
+  return `<svg viewBox="0 0 ${W} ${Hh}" class="gsvg" role="img" aria-label="Vattenföring"><text x="${ml-6}" y="${Y(hi/1.1)+4}" text-anchor="end" class="gax">${fmt(hi/1.1,0)}</text><text x="${ml-6}" y="${Y(0)}" text-anchor="end" class="gax">0</text>${mo.map(m=>`<line x1="${X(m)}" x2="${X(m)}" y1="8" y2="${Hh-mb}" stroke="var(--line)"/><text x="${X(m)+3}" y="${Hh-4}" class="gax">${MONL[+m.slice(5,7)-1]}</text>`).join('')}<path d="${path}" fill="none" stroke="var(--lake2)" stroke-width="2.2"/>${marks}</svg>`}
+async function renderFlowBox(w,list){
+  const el=$('#wvFlow');if(!el)return;const wi=winfo(w);
+  if(!wi){el.innerHTML=`<h2 class="sec">Vattenföring</h2><p class="sub">Är det ett rinnande vatten? Koppla det till en mätstation hos SMHI så visas flödet nu, vad som är normalt för årstiden och hur fisket gått vid olika flöden.</p><button type="button" class="btn small" id="wvFlowLink">Koppla till SMHI-station</button><div id="wvFlowPick"></div>`;
+    $('#wvFlowLink').onclick=()=>pickStation(w,list);return}
+  el.innerHTML=`<h2 class="sec">Vattenföring <span class="sub" style="font-size:15px;font-weight:400">· SMHI ${esc(wi.stationName)}</span></h2><p class="sub">Hämtar…</p>`;
+  let days;try{days=await flowSeries(wi.station)}catch(e){el.innerHTML=`<h2 class="sec">Vattenföring</h2><p class="err">Kunde inte hämta data från SMHI (${esc(e.message)}).</p>`;return}
+  const last=days[days.length-1],f=flowInfo(days,last[0]);
+  await fillPassFlow(w,days,{id:wi.station});
+  const ps=passes.filter(p=>normS(p.water)===normS(w)&&!p.pbOnly&&!p.live&&p.flow);
+  const grp=(name,keys,fn)=>{const rows=keys.map(k=>{const L=ps.filter(p=>fn(p)===k),n=L.length;return {k,n,ok:L.filter(p=>nCatch(p)).length,fish:L.reduce((t,p)=>t+nCatch(p),0)}});const mx=Math.max(.1,...rows.map(r=>r.n?r.fish/r.n:0));
+    return `<h3 class="wsub">${name}</h3><div class="scroll"><table class="matab"><thead><tr><th></th><th>Pass</th><th>Med fångst</th><th>Fiskar per pass</th></tr></thead><tbody>${rows.map(r=>`<tr${r.n<5?' class="thin"':''}><td>${r.k[0].toUpperCase()+r.k.slice(1)}</td><td class="n">${r.n}</td><td class="n">${r.n?Math.round(r.ok/r.n*100)+' %':'–'}</td><td><span class="mabar"><i style="width:${r.n?Math.round(r.fish/r.n/mx*100):0}%"></i></span> ${r.n?fmt(r.fish/r.n,1):'–'}</td></tr>`).join('')}</tbody></table></div>`};
+  el.innerHTML=`<h2 class="sec">Vattenföring <span class="sub" style="font-size:15px;font-weight:400">· SMHI ${esc(wi.stationName)}</span></h2>
+    <div class="kpis"><div class="kpi"><b>${fmt(f.q,f.q<10?2:1)} m³/s</b><span>${esc(last[0])}</span></div>${f.cls?`<div class="kpi"><b>${f.cls[0].toUpperCase()+f.cls.slice(1)}</b><span>${f.pct} % av normalt för årstiden</span></div>`:''}${f.tr?`<div class="kpi"><b>${f.tr[0].toUpperCase()+f.tr.slice(1)}</b><span>jämfört med för 3 dagar sedan</span></div>`:''}</div>
+    ${flowSvg(days,addDays(last[0],-120),last[0],ps)}
+    <p class="sub">Senaste 4 månaderna. Prickar är dina pass: orange med fångst, grå blankpass.</p>
+    ${ps.length>=4?`<h3 class="wsub" style="margin-top:18px">Fångst och vattenföring</h3><p class="sub">Dina ${ps.length} pass här, efter flödet passdagen jämfört med det normala för årstiden. Ljusa rader bygger på färre än 5 pass.</p>${grp('Flöde',['lågt','normalt','högt'],p=>p.flow.cls)}${grp('Trend',['sjunkande','stabilt','stigande'],p=>p.flow.tr)}`:''}
+    <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="wvFlowChange">Byt station</button><button type="button" class="btn small" id="wvFlowDel">Koppla bort</button></div><div id="wvFlowPick"></div>
+    <p class="sub" style="font-size:12px">Källa: SMHI, öppna data (vattenföring per dygn). De senaste värdena är preliminära.</p>`;
+  $('#wvFlowChange').onclick=()=>pickStation(w,list);
+  $('#wvFlowDel').onclick=async()=>{const t={id:wi.id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==wi.id).concat(t);refresh();autoSync();renderFlowBox(w,list)};
+}
+async function pickStation(w,list){
+  const box=$('#wvFlowPick');box.innerHTML='<p class="sub">Hämtar SMHI:s stationer…</p>';
+  let st;try{st=await smhiStationList()}catch(e){box.innerHTML=`<p class="err">Kunde inte hämta stationer från SMHI. Är du uppkopplad?</p>`;return}
+  const ref=(()=>{const sw=swims.find(s=>normS(s.water)===normS(w)&&s.lat!=null);if(sw)return {lat:+sw.lat,lon:+sw.lon};const p=passes.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return p?{lat:+p.lat,lon:+p.lon}:null})();
+  const draw=q=>{const qq=normS(q||'');let L=st.map(s=>({...s,dist:ref?distM(ref,{lat:s.lat,lon:s.lon}):null}));
+    if(qq)L=L.filter(s=>normS(s.name+' '+s.river).includes(qq));if(ref)L.sort((a,b)=>a.dist-b.dist);else L.sort((a,b)=>a.name.localeCompare(b.name,'sv'));
+    $('#wvStList').innerHTML=L.slice(0,8).map(s=>`<button type="button" class="stbtn" data-st="${esc(s.id)}"><b>${esc(s.name)}</b> <span class="sub">${esc(s.river)}${s.dist!=null?` · ${s.dist<10000?fmt(s.dist/1000,1):fmt(s.dist/1000,0)} km bort`:''}</span></button>`).join('')||'<p class="sub">Ingen station matchar.</p>';
+    $('#wvStList').querySelectorAll('[data-st]').forEach(b=>b.onclick=async()=>{const s=st.find(x=>x.id===b.dataset.st);const ex=winfo(w);
+      const rec=ex?structuredClone(ex):{id:uid(),kind:'waterinfo',water:w,createdAt:new Date().toISOString()};Object.assign(rec,{station:s.id,stationName:s.name,river:s.river});
+      for(const p of passes.filter(x=>normS(x.water)===normS(w)&&x.flow&&x.flow.station!==s.id))delete p.flow;
+      await saveRec(rec);toast(`${w} kopplat till ${s.name}`);renderFlowBox(w,list)})};
+  box.innerHTML=`<div class="stpick"><input id="wvStQ" placeholder="Sök station eller å, t.ex. Mörrumsån" autocomplete="off"><p class="sub" style="margin:6px 0">${ref?'Närmast vattnet först.':'Vattnet har ingen position, sök på namn.'}</p><div id="wvStList"></div></div>`;
+  $('#wvStQ').oninput=e=>draw(e.target.value);draw('');
 }
 
 /* ---------- djupkarta (Deeper) och positioner för betet ---------- */
@@ -1244,8 +1361,14 @@ $('#shopForm').onsubmit=async e=>{e.preventDefault();const i=$('#shopIn');const 
 /* ---------- välkomstruta och nyheter ---------- */
 function showWelcome(kind){
   const d=$('#welcome');if(!d||d.open)return;
-  if(kind==='news'&&NYHET){
-    $('#wBody').innerHTML=`<h2 id="wTitle" tabindex="-1" autofocus>${NYHET.titel}</h2><ul class="wnews">${NYHET.punkter.map(x=>`<li>${x}</li>`).join('')}</ul>
+  if((kind==='news'||kind==='newsall')&&NYHET){
+    const seen=ls.get('fd_news')||'',valid=/^\d{4}-\d{2}-\d{2}[a-z]?$/.test(seen);
+    let E2=kind==='newsall'?NYHETER:valid?NYHETER.filter(n=>n.id>seen):NYHETER.slice(0,1);if(!E2.length)E2=NYHETER.slice(0,1);
+    const more=kind!=='newsall'&&E2.length>8;if(more)E2=E2.slice(0,8);
+    const dl=id=>{const d=new Date(id.slice(0,10)+'T12:00:00');return d.getDate()+' '+['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'][d.getMonth()]};
+    $('#wBody').innerHTML=`<h2 id="wTitle" tabindex="-1" autofocus>${NYHET.titel}</h2><p class="sub" style="margin:-2px 0 8px">${kind==='newsall'?'Alla ändringar, senaste först.':valid&&E2.length>1?'Sedan ditt senaste besök.':''}</p>
+      ${E2.map((n,k)=>`${E2.length>1?`<h3 class="wver">${dl(n.id)} <span class="sub">· version ${esc(n.id)}</span></h3>`:''}<ul class="wnews">${n.punkter.map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}
+      ${more?'<p class="sub">…och fler ändringar tidigare. Hela loggen finns under Inställningar.</p>':''}
       ${(NYHET.kommande||[]).length?`<h3 class="wsub">På gång</h3><ul class="wnews">${NYHET.kommande.map(x=>`<li>${x}</li>`).join('')}</ul>${NYHET.kommandeNot?`<p class="sub">${NYHET.kommandeNot}</p>`:''}`:''}
       <div class="row wbtns"><button type="button" class="btn primary" id="wClose">Okej</button></div>`;
   }else{
@@ -1275,6 +1398,7 @@ function renderPrefs(){
    <div class="psect"><h3>Diagram på passkorten</h3>${seg('spark',[['pressure','Lufttryck'],['temp','Temperatur'],['wind','Vind'],['cloud','Moln'],['precip','Nederbörd'],['off','Inget']])}
      <p class="sub">Diagrammet visar några timmar före, under (ljust fält) och efter passet. Orange prickar är fångster.</p><div id="prefDemo"></div></div>
    <div class="psect"><h3>Passkorten</h3>${tog('wx','Väderrad','Väder, vind, tryck och månfas under rubriken.')}${tog('thumbs','Bilder','Små bilder på fångsterna.')}</div>
+   <div class="psect"><h3>Startsidan Idag</h3><p class="sub" style="margin:0 0 6px">Välj vad som ska visas på startsidan.</p><div class="idset">${IDAG_PARTS.map(([k,l])=>`<label><input type="checkbox" data-idag="${k}"${(prefs.idag||{})[k]!==false?' checked':''}> ${l}</label>`).join('')}</div></div>
    <div class="psect"><h3>Wraps</h3><label class="wrapset">Ett wrap är<input id="pWrapFt" type="number" min="1" max="30" step="0.5" inputmode="decimal" value="${prefs.wrapFt}">fot <span class="sub" id="pWrapM">(≈ ${fmt(prefs.wrapFt*FT,2)} m)</span></label>
      <p class="sub">Standard är 12 fot, ett vanligt avstånd mellan wrapstickorna. Ändringen gäller fiskar du registrerar från och med nu, redan sparade fiskar behåller sin längd.</p></div>
    <div class="psect"><h3>AI-identifiering av fiskar</h3>
@@ -1282,12 +1406,13 @@ function renderPrefs(){
      <p class="sub">Nyckeln sparas bara på den här enheten och synkas inte. Bilderna skickas direkt från enheten till Anthropic och inte till någon annan. Skapa en nyckel på console.anthropic.com under API Keys.</p>
      <div class="row aikey"><input id="pAiKey" type="password" autocomplete="off" placeholder="${claudeKey()?'Nyckel sparad ('+esc(claudeKey().slice(0,10))+'…)':'sk-ant-…'}"><button type="button" class="btn primary" id="pAiSave">Spara</button>${claudeKey()?'<button type="button" class="btn" id="pAiDel">Ta bort</button>':''}</div>
      ${claudeKey()?`<p class="sub" style="margin-top:12px">Med nyckel märks nya fiskbilder automatiskt med vilken sida av fisken som syns. ${(()=>{const n=photosWithoutSide().length;return n?`${n} sparade ${n===1?'bild saknar':'bilder saknar'} sida.</p><div class="row"><button type="button" class="btn" id="pSides">Fastställ sida på ${n===1?'bilden':'alla '+n+' bilder'}</button><span class="sub" id="pSidesSt">Ungefär ${fmt(Math.max(.1,n*.03),1)} kr.</span></div>`:'Alla sparade fiskbilder har en sida.</p>'})()}`:''}</div>
-   <div class="psect"><h3>Information</h3><div class="row"><button type="button" class="btn" id="pWelcome">Visa välkomstinformationen</button>${NYHET?'<button type="button" class="btn" id="pNews">Visa senaste nytt</button>':''}</div></div>`;
+   <div class="psect"><h3>Information</h3><div class="row"><button type="button" class="btn" id="pWelcome">Visa välkomstinformationen</button>${NYHET?'<button type="button" class="btn" id="pNews">Visa alla nyheter</button>':''}</div></div>`;
   $('#pWrapFt').onchange=e=>{const v=num(e.target.value);if(v&&v>0&&v<=30){prefs.wrapFt=v;savePrefs();$('#pWrapM').textContent=`(≈ ${fmt(v*FT,2)} m)`;toast(`Ett wrap = ${fmt(v)} fot`)}else e.target.value=prefs.wrapFt};
   $('#pAiSave').onclick=()=>{const v=$('#pAiKey').value.trim();if(!v){toast('Klistra in nyckeln först');return}if(!/^sk-ant-/.test(v)){toast('Nyckeln ska börja med sk-ant-');return}ls.set('fd_claude_key',v);toast('Nyckeln sparades på den här enheten');renderPrefs()};
   if($('#pSides'))$('#pSides').onclick=()=>fillSides($('#pSides'),$('#pSidesSt'));
   if($('#pAiDel'))$('#pAiDel').onclick=()=>{ls.del('fd_claude_key');toast('Nyckeln togs bort');renderPrefs()};
-  $('#pWelcome').onclick=()=>showWelcome('welcome');if(NYHET)$('#pNews').onclick=()=>showWelcome('news');
+  $('#prefs').querySelectorAll('[data-idag]').forEach(i=>i.onchange=()=>{prefs.idag={...(prefs.idag||{}),[i.dataset.idag]:i.checked};savePrefs()});
+  $('#pWelcome').onclick=()=>showWelcome('welcome');if(NYHET)$('#pNews').onclick=()=>showWelcome('newsall');
   const demo=passes.filter(p=>p.weather&&p.weather.series).sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];
   const dm=$('#prefDemo');
   if(demo&&prefs.spark!=='off'){dm.innerHTML=`<p class="sub" style="margin:10px 0 2px">Exempel: ${esc(demo.water||'')} ${esc(demo.date)}</p><div class="spark card-demo" data-spark="${esc(demo.id)}"></div>`;drawSpark(dm.querySelector('.spark'),demo)}
@@ -1519,6 +1644,7 @@ function openWaterView(w,selSwim){
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
+    <div id="wvFlow" class="flowbox"></div>
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
       const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
@@ -1566,6 +1692,7 @@ function openWaterView(w,selSwim){
   // karta
   const pts=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);
   const ref=list.find(p=>p.lat!=null);
+  renderFlowBox(w,list);
   {const imp=async(inp,merge)=>{const f=inp.files[0];inp.value='';if(!f)return;$('#wvDSt').textContent='Läser in djupdata…';
       try{const r=await importDepth(w,f,merge);toast(`${r.n.toLocaleString('sv')} mätpunkter importerade, ${fmt(r.grid.min,1)}–${fmt(r.grid.max,1)} m`);const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y}
       catch(e){$('#wvDSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
@@ -1887,6 +2014,140 @@ const itemTxt=it=>((it.amount!=null?fmt(it.amount,3)+' '+esc(it.unit||'')+' ':''
 const sumTxt=list=>sumItems(list).map(o=>(o.amount?fmt(o.amount,3)+' '+esc(o.unit)+' ':'')+esc(o.bait)).join(', ');
 const daysAgo=d=>Math.round((new Date(todayStr())-new Date(d))/864e5);
 const agoTxt=d=>{const n=daysAgo(d);return n<=0?'idag':n===1?'igår':n+' dagar sedan'};
+/* ---------- årsrapport: "Mitt fiskeår" som bild att dela ---------- */
+const MONL=['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
+function yearStats(yr){
+  yr=String(yr);
+  const ps=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date&&p.date.startsWith(yr));
+  const cs=ps.flatMap(p=>(p.catches||[]).filter(c=>c.species).map(c=>({c,p,d:catchDate(c,p)})));
+  const n=x=>x.c.count||1,fish=cs.reduce((t,x)=>t+n(x),0);
+  const days=new Set();for(const p of ps)for(const d of passDays(p))if(d.startsWith(yr))days.add(d);
+  const sp=new Map(),bait=new Map(),wat=new Map(),mon=Array(12).fill(0);
+  for(const x of cs){sp.set(x.c.species,(sp.get(x.c.species)||0)+n(x));if(x.c.bait)bait.set(x.c.bait,(bait.get(x.c.bait)||0)+n(x));wat.set(x.p.water,(wat.get(x.p.water)||0)+n(x));mon[+x.d.slice(5,7)-1]+=n(x)}
+  const top=m=>[...m.entries()].sort((a,b)=>b[1]-a[1])[0]||null;
+  const weighed=cs.filter(x=>x.c.weight!=null&&!(x.c.count>1)).sort((a,b)=>b.c.weight-a.c.weight);
+  const big=weighed[0]||null,bigPh=weighed.find(x=>cPhotos(x.c).length)||null;
+  const pbs=Object.entries(PB).filter(([s,b])=>b.w&&catchDate(b.w.c,b.w.p).startsWith(yr)&&!b.w.p.pbOnly).map(([s,b])=>({s,c:b.w.c}));
+  const regs=cs.filter(x=>isRegga(x.c)).length;
+  const recap=new Map();for(const x of cs)if(x.c.indiv&&indivCatches(x.c.indiv).length>1)recap.set(x.c.indiv,(recap.get(x.c.indiv)||0)+1);
+  const topInd=[...recap.entries()].sort((a,b)=>b[1]-a[1])[0];
+  const ev=ps.flatMap(p=>p.events||[]);
+  const mkg=masks.filter(m=>m.date&&m.date.startsWith(yr)).reduce((t,m)=>t+kgOf(m.items),0);
+  const bm=mon.indexOf(Math.max(...mon));
+  return {yr,passes:ps.length,blank:ps.filter(p=>!nCatch(p)).length,days:days.size,fish,species:sp.size,waters:new Set(ps.map(p=>p.water)).size,
+    topSp:top(sp),topBait:top(bait),topWater:top(wat),mon,bestMonth:fish?bm:null,big,bigPh,pbs,regs,recapN:[...recap.values()].reduce((a,b)=>a+b,0),
+    topInd:topInd?{name:indivName(topInd[0]),n:indivCatches(topInd[0]).length}:null,runs:ev.filter(e=>e.type==='run').length,lost:ev.filter(e=>e.type==='lost').length,maskKg:mkg};
+}
+const loadImg=src=>new Promise(r=>{if(!src)return r(null);const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
+function rrect(x,X,Y,W,Hh,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+Hh,r);x.arcTo(X+W,Y+Hh,X,Y+Hh,r);x.arcTo(X,Y+Hh,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
+async function drawYear(cv,S,o){
+  const story=o.format!=='feed',W=1080,Hh=story?1920:1350;cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
+  try{await Promise.all(['700 80px "Barlow Condensed"','600 40px Barlow','500 30px Barlow'].map(f=>document.fonts.load(f)))}catch{}
+  const FC='"Barlow Condensed",Barlow,system-ui,sans-serif',FB='Barlow,system-ui,sans-serif';
+  const g=x.createLinearGradient(0,0,0,Hh);g.addColorStop(0,'#061726');g.addColorStop(.55,'#0d3550');g.addColorStop(.85,'#7a3d22');g.addColorStop(1,'#e8783a');x.fillStyle=g;x.fillRect(0,0,W,Hh);
+  /* solglöd och vattenlinje */
+  const sg=x.createRadialGradient(W/2,Hh*.93,10,W/2,Hh*.93,W*.7);sg.addColorStop(0,'rgba(255,210,150,.55)');sg.addColorStop(1,'rgba(255,140,60,0)');x.fillStyle=sg;x.fillRect(0,0,W,Hh);
+  const t=(s,X,Y,f,c='#f3f7f6',al='left')=>{x.font=f;x.fillStyle=c;x.textAlign=al;x.fillText(s,X,Y)};
+  const fit=(s,maxW,f)=>{x.font=f;let str=String(s);while(x.measureText(str).width>maxW&&str.length>3)str=str.slice(0,-2);return str===String(s)?str:str.slice(0,-1)+'…'};
+  let y=story?120:92;
+  t('METEDAGBOKEN',64,y,`700 34px ${FC}`,'#ffb27a');y+=story?120:92;
+  {let fs=story?112:92;x.font=`700 ${fs}px ${FC}`;while(x.measureText(`Mitt fiskeår ${S.yr}`).width>W-210&&fs>50){fs-=4;x.font=`700 ${fs}px ${FC}`}t(`Mitt fiskeår ${S.yr}`,64,y,`700 ${fs}px ${FC}`)}y+=story?40:28;
+  /* bild på största fisken */
+  const phH=story?540:400;
+  if(o.photo&&S.bigPh){const src=await photoURL(cPhotos(S.bigPh.c)[0]),im=await loadImg(src);
+    if(im){y+=20;x.save();rrect(x,64,y,W-128,phH,36);x.clip();const k=Math.max((W-128)/im.width,phH/im.height),iw=im.width*k,ih=im.height*k;x.drawImage(im,64+(W-128-iw)/2,y+(phH-ih)/2,iw,ih);
+      const sh=x.createLinearGradient(0,y+phH*.55,0,y+phH);sh.addColorStop(0,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(0,0,0,.75)');x.fillStyle=sh;x.fillRect(64,y,W-128,phH);x.restore();
+      const b=S.bigPh.c;t(fit(`${b.species} ${fmt(b.weight,3)} kg`,W-200,`700 ${story?78:64}px ${FC}`),100,y+phH-(story?92:78),`700 ${story?78:64}px ${FC}`);
+      t(fit(`${S.bigPh===S.big?'Årets största':'Årets fångst'} · ${S.bigPh.d}${o.hideWater?'':' · '+S.bigPh.p.water}`,W-200,`500 32px ${FB}`),100,y+phH-40,`500 32px ${FB}`,'#e9eef0');
+      y+=phH}}
+  else if(S.big){y+=40;x.save();rrect(x,64,y,W-128,story?260:200,32);x.fillStyle='rgba(255,255,255,.08)';x.fill();x.restore();
+    t('Årets största',100,y+70,`600 32px ${FB}`,'#ffb27a');t(fit(`${S.big.c.species} ${fmt(S.big.c.weight,3)} kg`,W-200,`700 ${story?92:76}px ${FC}`),100,y+(story?170:150),`700 ${story?92:76}px ${FC}`);
+    t(`${S.big.d}${o.hideWater?'':' · '+S.big.p.water}`,100,y+(story?225:185),`500 30px ${FB}`,'#cfe0e6');y+=story?260:200}
+  /* nyckeltal */
+  y+=story?60:36;const K=[[S.passes,'pass'],[S.days,S.days===1?'dag vid vattnet':'dagar vid vattnet'],[S.fish,'fiskar'],[S.regs,'reggor'],[S.species,S.species===1?'art':'arter'],[o.hideWater?S.pbs.length:S.waters,o.hideWater?'nya PB':S.waters===1?'vatten':'vatten']];
+  const cw=(W-128-40)/3,ch=story?150:124;
+  K.forEach(([v,l],i)=>{const cx=64+(i%3)*(cw+20),cy=y+Math.floor(i/3)*(ch+20);x.save();rrect(x,cx,cy,cw,ch,26);x.fillStyle='rgba(255,255,255,.09)';x.fill();x.restore();
+    t(String(v),cx+28,cy+(story?88:72),`700 ${story?78:62}px ${FC}`);t(l,cx+30,cy+(story?126:106),`500 ${story?27:24}px ${FB}`,'#cfe0e6')});
+  y+=2*ch+20+(story?60:36);
+  /* månader */
+  if(S.fish){const mx=Math.max(...S.mon),bw=(W-128)/12,bh=story?130:100;
+    t(S.bestMonth!=null?`Bästa månaden: ${['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'][S.bestMonth]}`:'',64,y,`600 34px ${FB}`,'#ffd2a0');y+=24;
+    x.fillStyle='rgba(255,255,255,.25)';x.fillRect(64,y+bh,W-128,2);S.mon.forEach((v,i)=>{if(v){const h=Math.max(10,v/mx*bh);x.fillStyle=i===S.bestMonth?'#ff8a3d':'rgba(255,255,255,.4)';x.save();rrect(x,64+i*bw+6,y+bh-h,bw-12,h,8);x.fill();x.restore()}t(MONL[i],64+i*bw+bw/2,y+bh+36,`500 24px ${FB}`,'#cfe0e6','center')});
+    y+=bh+(story?100:76)}
+  /* rader */
+  const lines=[S.topSp&&['Mest fångade',`${S.topSp[0]} · ${S.topSp[1]} st`],S.topBait&&['Bästa bete',`${S.topBait[0]} · ${S.topBait[1]} fiskar`],!o.hideWater&&S.topWater&&['Bästa vatten',S.topWater[0]],
+    S.pbs.length&&['Nya personliga rekord',S.pbs.slice(0,3).map(p=>p.s).join(', ')],S.topInd&&['Mest återfångade',`${S.topInd.name} · ${S.topInd.n} gånger`],S.runs&&['Runs',`${S.runs}${S.lost?` · ${S.lost} tappade`:''}`],S.maskKg>=1&&['Mäskat',`${fmt(S.maskKg,0)} kg`]].filter(Boolean);
+  const room=Math.max(0,Math.floor((Hh-y-100)/(story?90:80)));
+  for(const [k,v] of lines.slice(0,room)){t(k,64,y,`500 28px ${FB}`,'#ffb27a');t(fit(v,W-128,`700 ${story?48:42}px ${FC}`),64,y+(story?46:40),`700 ${story?48:42}px ${FC}`);y+=story?90:80}
+  /* fot */
+  t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
+  /* flöte */
+  const fx=W-120,fy=story?110:80;x.fillStyle='#ff7a1f';rrect(x,fx-6,fy-58,12,26,6);x.fill();x.beginPath();x.moveTo(fx-22,fy-36);x.quadraticCurveTo(fx,fy-46,fx+22,fy-36);x.lineTo(fx+16,fy+10);x.quadraticCurveTo(fx,fy+18,fx-16,fy+10);x.closePath();x.fill();
+  x.fillStyle='#fff';x.beginPath();x.moveTo(fx-22,fy-36);x.quadraticCurveTo(fx,fy-46,fx+22,fy-36);x.lineTo(fx+20,fy-20);x.quadraticCurveTo(fx,fy-28,fx-20,fy-20);x.closePath();x.fill();
+}
+function openYear(yr){
+  const d=$('#yrDlg');const years=[...new Set(passes.filter(p=>!p.pbOnly&&!p.sample&&p.date).map(p=>p.date.slice(0,4)))].sort().reverse();
+  const st={yr:String(yr||years[0]||new Date().getFullYear()),format:'story',photo:true,hideWater:false};
+  const draw=async()=>{const S=yearStats(st.yr);
+    $('#yrBody').innerHTML=`<h2 id="yrTitle" tabindex="-1" autofocus>Mitt fiskeår</h2>
+      <div class="row yrctl"><select id="yrYear" aria-label="År">${(years.length?years:[st.yr]).map(y=>`<option${y===st.yr?' selected':''}>${y}</option>`).join('')}</select>
+        <div class="pseg"><button type="button" role="radio" aria-checked="${st.format==='story'}" data-yf="story">Story 9:16</button><button type="button" role="radio" aria-checked="${st.format==='feed'}" data-yf="feed">Inlägg 4:5</button></div></div>
+      <div class="row yropt"><label><input type="checkbox" id="yrPhoto"${st.photo?' checked':''}> Bild på årets största</label><label><input type="checkbox" id="yrHide"${st.hideWater?' checked':''}> Dölj vattennamn</label></div>
+      <div class="yrprev"><canvas id="yrCanvas"></canvas></div>
+      <p class="sub" id="yrSum">${S.passes} pass, ${S.fish} fiskar, ${S.regs} reggor${S.big?`, största ${esc(catchTxt(S.big.c))}${st.hideWater?'':' i '+esc(S.big.p.water)}`:''}.${S.passes?'':' Inga pass det här året ännu.'}</p>
+      <div class="row wbtns"><button type="button" class="btn" id="yrPlay3">▶ Bläddra genom året</button><button type="button" class="btn" id="yrSave">Spara bild</button>${navigator.share?'<button type="button" class="btn primary" id="yrShare">Dela</button>':''}</div>`;
+    const cv=$('#yrCanvas');await drawYear(cv,S,st);
+    $('#yrYear').onchange=e=>{st.yr=e.target.value;draw()};
+    $('#yrPlay3').onclick=()=>{d.close();openYearStory(st.yr)};
+    $('#yrBody').querySelectorAll('[data-yf]').forEach(b=>b.onclick=()=>{st.format=b.dataset.yf;draw()});
+    $('#yrPhoto').onchange=e=>{st.photo=e.target.checked;draw()};$('#yrHide').onchange=e=>{st.hideWater=e.target.checked;draw()};
+    const blob=()=>new Promise(r=>cv.toBlob(r,'image/jpeg',.92));const name=`Mitt-fiskear-${st.yr}.jpg`;
+    $('#yrSave').onclick=async()=>{const b=await blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)};
+    if($('#yrShare'))$('#yrShare').onclick=async()=>{const b=await blob(),f=new File([b],name,{type:'image/jpeg'});
+      try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:`Mitt fiskeår ${st.yr}`});else $('#yrSave').click()}catch(e){if(e.name!=='AbortError')$('#yrSave').click()}};
+  };
+  draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+/* Bläddra genom fiskeåret: helskärmsbilder som i en story, med fiskbilder */
+function openYearStory(yr){
+  yr=String(yr);const S=yearStats(yr);
+  const ps=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date&&p.date.startsWith(yr));
+  const cs=ps.flatMap(p=>(p.catches||[]).filter(c=>c.species).map(c=>({c,p,d:catchDate(c,p)})));
+  const ph=x=>cPhotos(x.c)[0];
+  const top5=cs.filter(x=>x.c.weight!=null&&!(x.c.count>1)).sort((a,b)=>b.c.weight-a.c.weight).slice(0,5);
+  const withPh=cs.filter(ph).sort((a,b)=>(b.c.weight||0)-(a.c.weight||0)).slice(0,12);
+  const MN=['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
+  const img=(id,cls='')=>id?`<img data-photo="${esc(id)}" alt="" class="${cls}">`:'';
+  const slides=[];
+  slides.push(`<div class="ys-c"><p class="ys-k">METEDAGBOKEN</p><h2 class="ys-h">Ditt fiskeår ${yr}</h2><p class="ys-big">${S.passes} pass</p><p class="ys-p">${S.days} ${S.days===1?'dag':'dagar'} vid vattnet${S.blank?`, varav ${S.blank} blankpass`:''}.</p><p class="ys-hint">Tryck till höger för nästa →</p></div>`);
+  if(S.fish)slides.push(`<div class="ys-c"><p class="ys-k">Det blev</p><p class="ys-mega">${S.fish}</p><p class="ys-h2">${S.fish===1?'fisk':'fiskar'}</p><div class="ys-row"><span><b>${S.species}</b>${S.species===1?'art':'arter'}</span><span><b>${S.waters}</b>vatten</span><span><b>${S.regs}</b>reggor</span></div></div>`);
+  if(S.big){const pid=ph(S.big);
+    slides.push(`<div class="${pid?'ys-photo':'ys-photo nophoto'}">${img(pid,'ys-bg')}<div class="ys-over"><p class="ys-k">Årets största</p><p class="ys-mega2">${esc(S.big.c.species)}<br>${fmt(S.big.c.weight,3)} kg</p><p class="ys-p">${esc(S.big.d)} · ${esc(S.big.p.water)}${S.big.p.spot?' · '+esc(S.big.p.spot):''}${S.big.c.bait?'<br>'+esc(S.big.c.bait):''}</p></div></div>`)}
+  if(S.bigPh&&S.bigPh!==S.big){const pid=ph(S.bigPh);slides.push(`<div class="ys-photo">${img(pid,'ys-bg')}<div class="ys-over"><p class="ys-k">Årets fångst i bild</p><p class="ys-mega2">${esc(S.bigPh.c.species)}<br>${fmt(S.bigPh.c.weight,3)} kg</p><p class="ys-p">${esc(S.bigPh.d)} · ${esc(S.bigPh.p.water)}</p></div></div>`)}
+  if(top5.length>=3)slides.push(`<div class="ys-c"><p class="ys-k">Årets tyngsta</p><div class="ys-list">${top5.map((x,i)=>`<div class="ys-li"><span class="ys-n">${i+1}</span>${ph(x)?img(ph(x),'ys-th'):'<span class="ys-th none">🐟</span>'}<span><b>${esc(x.c.species)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${esc(x.d)} · ${esc(x.p.water)}</span></span></div>`).join('')}</div></div>`);
+  if(S.fish&&S.bestMonth!=null){const mx=Math.max(...S.mon);slides.push(`<div class="ys-c"><p class="ys-k">Bästa månaden</p><h2 class="ys-h">${MN[S.bestMonth].replace(/^./,c=>c.toUpperCase())}</h2><p class="ys-p">${S.mon[S.bestMonth]} ${S.mon[S.bestMonth]===1?'fisk':'fiskar'} den månaden.</p><div class="ys-bars">${S.mon.map((v,i)=>`<span class="${i===S.bestMonth?'on':''}"><i style="height:${v?Math.max(6,Math.round(v/mx*100)):0}%"></i><em>${MONL[i]}</em></span>`).join('')}</div></div>`)}
+  if(S.pbs.length)slides.push(`<div class="ys-c"><p class="ys-k">Nya personliga rekord</p><div class="ys-list">${S.pbs.map(x=>{const pr=passes.find(p=>(p.catches||[]).includes(x.c));return `<div class="ys-li">${cPhotos(x.c)[0]?img(cPhotos(x.c)[0],'ys-th'):'<span class="ys-th none">🏆</span>'}<span><b>${esc(x.s)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${pr?esc(catchDate(x.c,pr))+' · '+esc(pr.water):''}</span></span></div>`}).join('')}</div></div>`);
+  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?indivPhotos(id)[0]:null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
+  if(S.runs||S.maskKg>=1||S.topBait)slides.push(`<div class="ys-c"><p class="ys-k">Bakom kulisserna</p>${S.topBait?`<p class="ys-p">Bästa bete</p><p class="ys-h2">${esc(S.topBait[0])}</p><p class="ys-s">${S.topBait[1]} fiskar</p>`:''}${S.runs?`<p class="ys-p" style="margin-top:28px">Runs</p><p class="ys-h2">${S.runs}${S.lost?` <span class="ys-s">· ${S.lost} tappade</span>`:''}</p>`:''}${S.maskKg>=1?`<p class="ys-p" style="margin-top:28px">Mäskat</p><p class="ys-h2">${fmt(S.maskKg,0)} kg</p>`:''}</div>`);
+  if(withPh.length>=2)slides.push(`<div class="ys-c ys-mos"><p class="ys-k">Året i bilder</p><div class="ys-grid g${Math.min(withPh.length,9)>4?3:2}">${withPh.slice(0,9).map(x=>img(ph(x))).join('')}</div></div>`);
+  slides.push(`<div class="ys-c"><p class="ys-k">Ditt fiskeår ${yr}</p><h2 class="ys-h">Dela med dig</h2><p class="ys-p">Skapa en bild med årets höjdpunkter att lägga upp i sociala medier.</p><button type="button" class="btn primary big" id="ysShare">Skapa bild</button><button type="button" class="btn big ys-again" id="ysAgain">Börja om</button></div>`);
+  const el=$('#yrStory');let i=0,timer=null;
+  const draw=()=>{el.innerHTML=`<div class="ys-prog">${slides.map((_,k)=>`<span class="${k<i?'done':k===i?'cur':''}"><i></i></span>`).join('')}</div><button type="button" class="ys-x" aria-label="Stäng">✕</button><div class="ys-slide">${slides[i]}</div><div class="ys-nav"><button type="button" class="ys-prev" aria-label="Föregående"></button><button type="button" class="ys-next" aria-label="Nästa"></button></div>`;
+    hydrateImgs(el);el.querySelector('.ys-x').onclick=close;
+    el.querySelector('.ys-prev').onclick=()=>go(-1);el.querySelector('.ys-next').onclick=()=>go(1);
+    const sh=$('#ysShare');if(sh){el.querySelector('.ys-nav').hidden=true;sh.onclick=()=>{close();openYear(yr)};$('#ysAgain').onclick=()=>{i=0;draw()}}
+    clearTimeout(timer);if(i<slides.length-1)timer=setTimeout(()=>go(1),7000)};
+  const go=d=>{const n=i+d;if(n<0)return;if(n>=slides.length){close();return}i=n;draw()};
+  const key=e=>{if(el.hidden)return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key==='Escape')close()};
+  let sx=null;el.ontouchstart=e=>{sx=e.touches[0].clientX};el.ontouchend=e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){e.preventDefault();go(dx<0?1:-1)}sx=null};
+  function close(){clearTimeout(timer);el.hidden=true;document.body.style.overflow='';document.removeEventListener('keydown',key)}
+  document.addEventListener('keydown',key);el.hidden=false;document.body.style.overflow='hidden';draw();
+}
+function renderYearBox(){const el=$('#yrBox');if(!el)return;const y=new Date().getFullYear(),m=new Date().getMonth();const yr=m===0?y-1:y;
+  if(!passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){el.innerHTML='';return}
+  el.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen">Skapa bild</button></span></div>`;
+  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr)}
+
 /* ---------- startsidan Idag ---------- */
 let todayFc=null;
 function renderIdag(){
@@ -1905,18 +2166,26 @@ function renderIdag(){
     const now=D.filter(d=>d.wins.some(([a,b])=>((nk-a+HALF)%HALF)<=((b-a+HALF)%HALF)&&((b-a+HALF)%HALF)+1<HALF)).map(d=>d.s);
     let nx=null;for(const d of D)for(const [a,b] of d.wins){if(((b-a+HALF)%HALF)+1>=HALF)continue;const w=(a-nk+HALF)%HALF;if(w>0&&(!nx||w<nx.w))nx={w,s:d.s}}
     if(D.length)wheelTxt=now.length?`<b>${now.map(esc).join(', ')}</b> har ${mode==='spec'?'storfiskfönster':'sin bästa tid'} just nu.`:nx?`Inget toppfönster just nu. Nästa: <b>${esc(nx.s)}</b> om ${Math.max(1,Math.round(nx.w*15.2/7))} veckor.`:''}}catch{}
+  const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
   el.innerHTML=`<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
-    ${lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
+    ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
-    ${due.map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
+    ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
+    ${[11,0].includes(t.getMonth())&&on('year')?'<div id="yrIdag"></div>':''}
     <div class="idgrid">
-      ${card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
-      ${wheelTxt?card('prognos','🧭','Säsongen',wheelTxt):''}
-      ${card('shop','🛒','Inköpslista',shopOpen.length?`${shopOpen.length} ${shopOpen.length===1?'sak':'saker'}: ${shopOpen.slice(0,3).map(x=>esc(x.text)).join(', ')}${shopOpen.length>3?' …':''}`:'Inget att köpa just nu.')}
-      ${last?card('pass','🎣','Senaste passet',`${esc(last.date)} · ${esc(last.water)}${last.spot?' · '+esc(last.spot):''}<br><span class="sub">${(last.catches||[]).length?(last.catches||[]).slice(0,3).map(catchTxt).join(', '):'Blankpass'}</span>`,` data-pid="${esc(last.id)}"`):''}
-      ${card('stats','📈',`${yr} hittills`,`${yp.length} pass · ${ycat.reduce((t,x)=>t+(x.c.count||1),0)} fiskar · ${ycat.filter(x=>isRegga(x.c)).length} reggor${ybig?`<br><span class="sub">Största: ${catchTxt(ybig.c)}, ${esc(ybig.p.water)}</span>`:''}`)}
+      ${!on('prognos')?'':card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
+      ${wheelTxt&&on('season')?card('prognos','🧭','Säsongen',wheelTxt):''}
+      ${!on('shop')?'':card('shop','🛒','Inköpslista',shopOpen.length?`${shopOpen.length} ${shopOpen.length===1?'sak':'saker'}: ${shopOpen.slice(0,3).map(x=>esc(x.text)).join(', ')}${shopOpen.length>3?' …':''}`:'Inget att köpa just nu.')}
+      ${on('flow')?'<div id="idFlow" class="idflow"></div>':''}
+      ${last&&on('last')?card('pass','🎣','Senaste passet',`${esc(last.date)} · ${esc(last.water)}${last.spot?' · '+esc(last.spot):''}<br><span class="sub">${(last.catches||[]).length?(last.catches||[]).slice(0,3).map(catchTxt).join(', '):'Blankpass'}</span>`,` data-pid="${esc(last.id)}"`):''}
+      ${!on('ytd')?'':card('stats','📈',`${yr} hittills`,`${yp.length} pass · ${ycat.reduce((t,x)=>t+(x.c.count||1),0)} fiskar · ${ycat.filter(x=>isRegga(x.c)).length} reggor${ybig?`<br><span class="sub">Största: ${catchTxt(ybig.c)}, ${esc(ybig.p.water)}</span>`:''}`)}
     </div>`;
+  {const yb=$('#yrIdag');if(yb){const yr=t.getMonth()===0?t.getFullYear()-1:t.getFullYear();if(passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){yb.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay2">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen2">Skapa bild</button></span></div>`;$('#yrOpen2').onclick=()=>openYear(yr);$('#yrPlay2').onclick=()=>openYearStory(yr)}}}
+  {const fb=$('#idFlow');const lw=real.find(p=>winfo(p.water))?.water;
+   if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
+     $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
+     const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
   if($('#idLive'))$('#idLive').onclick=openLive;
   if($('#idStart'))$('#idStart').onclick=openLiveStart;
   if($('#idNew'))$('#idNew').onclick=()=>openEdit(null);
@@ -2364,6 +2633,7 @@ function openView(id,back,hl){
       <div>
         <h3 style="font-size:24px">Fångst</h3>
         ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${winfo(p.water)?' · SMHI '+esc(winfo(p.water).stationName):''}</p>`:''}
         ${eventsHtml(p)}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
