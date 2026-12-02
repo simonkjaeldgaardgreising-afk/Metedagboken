@@ -1,6 +1,12 @@
 # Metedagboken
 
-Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (mobil och dator) och består av en enda fil, `index.html`.
+Metedagboken är loggboken för specimen- och karpmetare. Det är en webbapp (PWA) som körs i webbläsaren på mobil och dator, kan installeras på hemskärmen och fungerar offline.
+
+Appen har ingen egen server. Allt sparas i användarens webbläsare (IndexedDB) och synkas till användarens eget Google Drive eller Dropbox. Sidan är dold för sökmotorer (`noindex, nofollow`).
+
+Återkoppling och diskussion sker i Facebook-gruppen **Metedagboken – Testning och diskussion**.
+
+## Funktioner
 
 - **Pass**: vattendrag, swim, datum (även flera dygn), tid, målart, metod, bete och rigg, vattentemperatur, egen väderanteckning och anteckningar.
 - **Startsidan Idag**: dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills. Delarna väljs under Inställningar.
@@ -12,7 +18,7 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
 - **Mäskning**: datum och tid, beten och mängder, metod, wraps och riktmärke, koordinater (bait boat/GPS), karta och bilder. Mäska igen med en knapptryckning, sparade blandningar, mäskningskampanjer med påminnelse om när det är dags, och analysen "Ger mäskningen något?". Kopplas till passen efteråt.
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
-- **Vattenföring från SMHI** (rinnande vatten): koppla ett vatten till en mätstation och se flödet, om det är lågt/normalt/högt för årstiden, trenden och hur fisket gått vid olika flöden. Data hämtas direkt från SMHI:s öppna data.
+- **Vattenföring från SMHI** (rinnande vatten): koppla ett vatten eller en swim till en mätstation och se flödet, om det är lågt/normalt/högt för årstiden, trenden och hur fisket gått vid olika flöden. Flödet syns också per dag under "Dagarna före", när du startar ett pass och i live-läget. Ligger en station inom 4 km föreslår appen den. Data hämtas direkt från SMHI:s öppna data.
 - **Djupkarta**: importera mätdata från Deeper Lakebook (CSV) per vatten. Djupkarta och djupkurvor visas på satellitkartan, och djupet syns där betet låg.
 - **Plats för betet**: ange var betet låg på kartan, med koordinater eller från en GPX-fil (bait boat, GPS). Fångstpunkterna kan exporteras som GPX.
 - **Statistik och prognos**: vad som ger fisk (tryck, trend, tid på dygnet, vind, moln, månfas, vattentemperatur, förmäskning, säsong), filtrerbart på period, vatten och art, och chans till fångst de kommande 7 dagarna.
@@ -24,58 +30,51 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Inställningar** per enhet: ljust eller mörkt tema, vad diagrammet på passkorten visar (lufttryck, temperatur, vind, moln eller nederbörd) och om väderrad och bilder visas.
 - **Synk** mellan mobil och dator via en egen appmapp i ditt Google Drive eller Dropbox, och bilder från Google Foto. Dagböckerna ligger alltid hos användaren själv.
 
-## 1. Publicera appen (GitHub Pages, gratis)
+## Filer
 
-1. Skapa ett repo på GitHub, t.ex. `fiskedagbok`, och lägg upp `index.html`.
-2. Gå till **Settings → Pages** och välj **Deploy from a branch**, branch `main`, mapp `/ (root)`.
-3. Efter någon minut ligger appen på `https://<ditt-användarnamn>.github.io/fiskedagbok/`.
-4. Öppna adressen på telefonen och välj **Lägg till på hemskärmen**.
+Appen består av vanliga statiska filer i repots rot. Det finns inget byggsteg.
 
-## 2. Aktivera Google-synk och Google Foto (en gång, ca 10 min)
+| Fil | Innehåll |
+| --- | --- |
+| `index.html` | Sidans struktur och dialoger |
+| `app.js` | All logik: dagbok, kartor, väder, statistik, synk, ändringslogg |
+| `app.css` | Utseendet, ljust och mörkt tema |
+| `sw.js` | Service worker som gör att appen öppnas utan nät |
+| `manifest.webmanifest` och ikonerna | Gör att appen kan installeras med egen ikon |
+| `anthropic-sdk-1.8.0.js` | Anthropics JavaScript-bibliotek (Apache-2.0, licens i `LICENSE-anthropic-sdk.txt`). Laddas bara när någon använder AI-jämförelsen |
+| `tests/` | Automatiska tester (se nedan) |
+| `.github/workflows/test.yml` | Kör testerna på GitHub vid varje push |
+| `CLAUDE.md` | Arbetsanteckningar för Claude |
 
-1. Gå till <https://console.cloud.google.com/> och skapa ett projekt.
-2. **APIs & Services → Library**: aktivera **Google Drive API** och **Google Photos Picker API**.
-3. **Google Auth Platform**:
-   - *Branding*: appnamn och din e-post.
-   - *Audience*: External. Lägg till ditt Gmail-konto under **Test users**.
-   - *Data access*: lägg till scopes `.../auth/drive.appdata` och `.../auth/photospicker.mediaitems.readonly`.
-4. **Clients → Create client → Web application**. Under **Authorized JavaScript origins** lägger du till `https://<ditt-användarnamn>.github.io`.
-5. Kopiera **Client ID** och skriv in det i `GOOGLE_CLIENT_ID` högst upp i skriptet i `index.html`. Alternativt klistrar du in det under **Synk & backup** i appen på varje enhet.
+Externa källor som appen hämtar direkt från användarens webbläsare:
 
-Google visar "Google har inte verifierat appen". Välj **Avancerat → Fortsätt**. Appen är bara din och kan bara se sina egna filer i Drive.
+- **Open-Meteo**: väder i efterhand och prognos.
+- **SMHI hydroobs**: vattenföring per dygn.
+- **Leaflet 1.9.4** (från unpkg): kartor.
 
-## Bra att veta
+## Publicering
 
-- Data ligger lokalt i webbläsaren (IndexedDB) och synkas till Drive när du är inloggad. Inloggningen gäller ungefär en timme. Därefter trycker du på **Synka** i sidhuvudet.
-- Vid krock gäller den senast ändrade versionen av ett pass.
-- Exportera en säkerhetskopia (.json, med bilder) då och då under **Synk & backup**.
-- Prognosen är statistik på dina egna pass. Med färre än 25 pass vägs allmänna tumregler in.
+Appen publiceras med **GitHub Pages** från grenen `main`, mappen `/ (root)` (**Settings → Pages → Deploy from a branch**). En push till `main` ligger ute efter någon minut.
 
-## Välkomstruta och nyheter
+Öppna adressen på telefonen och välj **Lägg till på hemskärmen** för att installera appen.
 
-Överst i `app.js` finns två textblock:
+## Ny version
 
-- `VALKOMMEN` visas en gång för den som öppnar appen för första gången.
-- `NYHETER` är ändringsloggen. Lägg till en post överst med appversionen som `id`, så ser befintliga användare bara det som är nytt sedan deras senaste besök.
+1. Byt versionsnummer på alla fyra ställen. Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`:
+   - `index.html`: texten "Appversion …" samt `?v=` på `app.js` och `app.css`
+   - `sw.js`: `VERSION`
 
-Båda kan öppnas igen under **Inställningar**.
-
-## Filer som hör till appen
-
-GitHub Pages behöver de här filerna i repots rot:
-
-- `index.html` – sidans struktur
-- `app.js` – appens funktioner
-- `app.css` – utseendet
-- `sw.js` – gör att appen fungerar offline
-- `anthropic-sdk-1.8.0.js` – Anthropics officiella JavaScript-bibliotek (Apache-2.0, licens i `LICENSE-anthropic-sdk.txt`), laddas bara när någon använder AI-jämförelsen
-- `manifest.webmanifest` och ikonerna (`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`, `favicon-32.png`) – gör att appen kan installeras med egen ikon
-
-Ladda alltid upp `index.html`, `app.js` och `app.css` tillsammans när du uppdaterar, så att de hör till samma version. `index.html` hämtar `app.js?v=…` och `app.css?v=…` med versionsnumret, så att webbläsaren aldrig blandar en ny sida med gammal kod. Byt versionsnumret där (och i `sw.js`) vid varje ny version.
+   Det går enklast med `sed`, till exempel:
+   ```
+   sed -i 's/2026-12-07c/2026-12-08a/g' index.html sw.js
+   ```
+   Versionsnumret i `?v=` gör att webbläsaren aldrig blandar en ny sida med gammal kod, och ett nytt `VERSION` i `sw.js` byter offline-cachen.
+2. Lägg till en post överst i `NYHETER` i `app.js`: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök. Överst i `app.js` finns också `VALKOMMEN`, som visas en gång för nya användare. Båda kan öppnas igen under **Inställningar**.
+3. Kör testerna och pusha till `main`.
 
 ## Tester
 
-Mappen `tests/` innehåller automatiska tester som kör igenom appen i en riktig webbläsare med påhittad testdata (ingen riktig dagboksdata) och låtsasversioner av Google, väder och karta:
+Mappen `tests/` innehåller tester som kör appen i en riktig webbläsare (Playwright med Chromium) med påhittad testdata. Open-Meteo, Google Drive och Dropbox ersätts av låtsasversioner i `tests/mock.js`, och testdatan ligger i `tests/fixtures.js`.
 
 ```
 npm install
@@ -83,6 +82,24 @@ npx playwright install chromium
 npm test
 ```
 
-Testerna körs också automatiskt på GitHub vid varje uppladdning (fliken **Actions**). En grön bock betyder att allt fungerar.
+Med `node tests/run.js <filter>` körs bara de tester vars namn matchar filtret. `npm start` startar en enkel lokal server på <http://localhost:8000>.
 
-Lägg aldrig upp exportfiler eller säkerhetskopior av dagboken i repot – det är publikt.
+Testerna körs också automatiskt med **GitHub Actions** vid varje push och pull request (fliken **Actions**). En grön bock betyder att alla tester gick igenom.
+
+## Synk (görs en gång av den som driver appen)
+
+Nycklarna står överst i `app.js` och gäller då för alla användare. De kan också klistras in per enhet under **Synk & backup → Inställningar för synk**, där samma steg finns beskrivna i appen.
+
+- **Dropbox** (`DROPBOX_APP_KEY`): skapa en app på <https://www.dropbox.com/developers/apps> med *Scoped access* och *App folder*, ge den `files.content.read` och `files.content.write`, och lägg till appens adress som redirect URI. Dropbox-appar i utvecklingsläge räcker till 500 användare.
+- **Google Drive och Google Foto** (`GOOGLE_CLIENT_ID`): skapa ett projekt på <https://console.cloud.google.com/>, aktivera **Google Drive API** och **Google Photos Picker API**, lägg till scopes `.../auth/drive.appdata` och `.../auth/photospicker.mediaitems.readonly`, och skapa en klient av typen *Web application* med `https://<ditt-användarnamn>.github.io` under **Authorized JavaScript origins**. Google visar "Google har inte verifierat appen". Välj **Avancerat → Fortsätt**.
+- **OneDrive** (`ONEDRIVE_CLIENT_ID`): förberett men tomt. Så länge nyckeln är tom visas alternativet inte.
+
+## Bra att veta
+
+- Vid krock gäller den senast ändrade versionen av en post. Raderade poster sparas som en markering så att raderingen följer med i synken.
+- Google-inloggningen gäller ungefär en timme, sedan trycker man på **Synka** igen. Dropbox håller sig inloggad.
+- Exportera en säkerhetskopia (.json, med bilder) då och då under **Synk & backup**.
+- Prognosen är statistik på dina egna pass. Med färre än 25 pass vägs allmänna tumregler in.
+- AI-jämförelsen använder bara användarens egen Anthropic-nyckel, som sparas på enheten och aldrig synkas.
+
+**Lägg aldrig exportfiler, säkerhetskopior eller annan personlig data i repot.** Det är publikt. `.gitignore` stoppar de vanligaste filnamnen.
