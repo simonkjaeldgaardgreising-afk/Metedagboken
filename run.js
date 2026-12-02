@@ -1,0 +1,1016 @@
+#!/usr/bin/env node
+// Automatiska tester för Metedagboken. Kör: node tests/run.js  (kräver Playwright med Chromium)
+'use strict';
+const http = require('http'), fs = require('fs'), path = require('path'), os = require('os');
+const { chromium } = require('playwright');
+const { setup, createDrive, PNG, wxOpts } = require('./mock');
+const { fixtures } = require('./fixtures');
+
+const ROOT = path.join(__dirname, '..');
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.json': 'application/json' };
+const FIX = path.join(os.tmpdir(), 'metedagboken-fixtures.json');
+fs.writeFileSync(FIX, JSON.stringify(fixtures()));
+
+let pass = 0, fail = 0; const failures = [];
+function check(name, ok, info) { if (ok) { pass++; console.log('  ✓ ' + name); } else { fail++; failures.push(name); console.log('  ✗ ' + name + (info !== undefined ? '  → ' + JSON.stringify(info) : '')); } }
+
+function serve() {
+  return new Promise(res => {
+    const srv = http.createServer((q, r) => {
+      let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
+      const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+      r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
+    }).listen(0, 'localhost', () => res(srv));
+  });
+}
+
+async function newApp(browser, base, drive, opts = {}) {
+  const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1200, height: 850 }, colorScheme: 'dark', ...(opts.ctx || {}) });
+  await setup(ctx, drive || createDrive(), { welcome: opts.welcome });
+  const page = await ctx.newPage(); page.errors = [];
+  page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
+  if (opts.google !== false) await page.addInitScript(() => localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'));
+  await page.goto(base + '/index.html'); await page.waitForTimeout(400);
+  if (opts.welcome !== true && await page.$('#welcome[open]')) await page.click('#wClose');
+  if (opts.import !== false) { await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', FIX); await page.waitForTimeout(900); }
+  return { ctx, page };
+}
+const W = ms => new Promise(r => setTimeout(r, ms));
+
+const scenarios = {
+  async 'Import och passlista'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    const n = fixtures().passes.length;
+    check('alla testpass importerades', (await page.textContent('#totals')).startsWith(String(n)), await page.textContent('#totals'));
+    check('exempelpass ersattes', !(await page.$('.ex')) || !(await page.textContent('#list')).includes('exempel'));
+    check('tidslinje visas', await page.$eval('#timeline', e => !e.hidden));
+    check('blankpass märks', (await page.textContent('#list')).includes('Blankpass'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Nytt pass med fångst, dag och väder'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden');
+    await page.fill('#e_date', '2025-07-01'); await page.fill('#e_dateEnd', '2025-07-03'); await page.dispatchEvent('#e_dateEnd', 'change');
+    await page.fill('#e_lat', '56.9'); await page.fill('#e_lon', '14.8');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '21,5');
+    await page.selectOption('.catchrow [data-k=cdate]', '2025-07-02'); await page.fill('.catchrow [data-k=time]', '04:10');
+    await page.setInputFiles('.catchrow [data-photo-in]', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }]); await W(500);
+    check('två bilder på fisken', (await page.$$('.catchrow .cph')).length === 2);
+    await page.click('#eSave'); await W(1000);
+    for (const c of await page.$$('#list .card')) { if ((await c.innerText()).includes('21,5')) { await c.click(); break; } }
+    await W(300);
+    const t = await page.textContent('#viewSheet');
+    check('passet visar fisken', t.includes('Karp') && t.includes('21,5'));
+    check('fångstdag visas', t.includes('2 jul'));
+    check('väder hämtat', !!(await page.$('#viewSheet .wxbox')));
+    check('nytt PB markeras', t.includes('PB vikt'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Statistik och periodfilter'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=stats]'); await W(300);
+    const all = await page.$eval('.kpi b', e => +e.textContent);
+    await page.selectOption('#speriod', '2024'); await W(200);
+    const y = await page.$eval('.kpi b', e => +e.textContent);
+    check('helår ger färre pass', y > 0 && y < all, { all, y });
+    check('datumfält dolda vid helår', await page.$eval('#srange', e => e.hidden));
+    await page.selectOption('#speriod', 'custom'); check('datumfält visas', await page.$eval('#srange', e => !e.hidden));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Vattendrag, swims och nyckeltal'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);
+    check('översikten öppnas', (await page.textContent('#viewSheet h2')) === 'Testsjön');
+    check('swims från passen listas', (await page.$$('.swim')).length >= 3);
+    await page.click('[data-swedit="Udden"]'); await W(200);
+    await page.click('.seg [data-mode="area"]');
+    for (const [a, o] of [[56.9, 14.8], [56.9, 14.801], [56.9006, 14.801]]) await page.evaluate(([a, o]) => window.__map._h.click({ latlng: { lat: a, lng: o } }), [a, o]);
+    check('område räknas', (await page.textContent('#areaInfo')).includes('m²'));
+    await page.click('#eSave'); await W(500);
+    check('swim märkt med område', (await page.textContent('[data-swim="Udden"] .swimtag')).startsWith('Område'));
+    await page.click('[data-swedit="N Swimmet"]'); await W(200); await page.fill('#sw_name', 'Norra viken'); await page.dispatchEvent('#sw_name', 'input');
+    await page.click('#eSave'); await W(300);
+    if (await page.isVisible('#eSave')) { await page.click('#eSave'); }   // "Slå ihop" visas bara om målet redan är utmarkerat
+    await W(600);
+    check('swims slogs ihop', !(await page.$('[data-swim="N Swimmet"]')) && !!(await page.$('[data-swim="Norra viken"]')));
+    await page.click('[data-kpi="fish"]'); await W(300);
+    check('fisklista öppnas', (await page.textContent('#viewSheet h2')).startsWith('Fiskar i'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Mäskning kopplas till pass'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    const p = fixtures().passes.find(x => x.water === 'Testsjön');
+    await page.click('[data-tab=mask]'); await page.click('#newMask'); await W(200);
+    await page.fill('#e_water', 'Testsjön'); await page.fill('#e_date', p.date); await page.fill('.itemrow [data-k=bait]', 'Tigernötter'); await page.fill('.itemrow [data-k=amount]', '3');
+    await page.click('#eSave'); await W(500);
+    check('mäskning listas', (await page.textContent('#maskList')).includes('3 kg Tigernötter'));
+    await page.click('[data-tab=pass]'); await page.selectOption('#fwater', 'Testsjön'); await W(200);
+    for (const c of await page.$$('#list .card')) { if ((await c.getAttribute('data-id')) === p.id) { await c.click(); break; } }
+    await W(300); check('passet visar mäskning före', (await page.textContent('#viewSheet')).includes('Mäskning före passet'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Reggor och personliga rekord'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
+    await page.fill('#regPaste', 'Karp (Cyprinus carpio)\t10 000\nFärna (Squalius cephalus)\t2 000 g');
+    await page.click('#regParse'); await page.click('#regSave'); await W(400);
+    const labels = await page.$$eval('[data-reg]', x => x.map(i => i.dataset.reg));
+    check('latinska namn slogs ihop', !labels.some(l => l.includes('(')));
+    check('reggor räknas', (await page.textContent('#pbTable')).includes('gräns 10 kg'));
+    check('rekordlista utan pass märks', (await page.textContent('#pbTable')).includes('Från rekordlistan'));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Rekordsjön'); await page.fill('#e_date', '2010-05-05'); await page.click('#eAddCatch');
+    await page.fill('.catchrow [data-k=species]', 'Gädda'); await page.fill('.catchrow [data-k=weight]', '9,5'); await page.click('#eSave'); await W(900);
+    await page.click('[data-tab=rekord]'); await W(200);
+    check('gammal rekordpost ersatt av riktigt pass', !(await page.textContent('#pbTable')).includes('Från rekordlistan'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Album'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('#list .card'); await page.click('#vEdit'); await page.setInputFiles('#ePhotos', { name: 'p.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.click('#eSave'); await W(600);
+    await page.click('[data-tab=album]'); await W(300);
+    check('bilden syns i albumet', (await page.$$('.tile')).length === 1);
+    await page.click('.tile'); await W(200); check('helskärmsvisning öppnas', !!(await page.$('.lbx')));
+    await page.goBack(); await W(300); check('bakåt stänger bildvisningen', !(await page.$('.lbx')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Beten städas'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=stats]'); await page.click('#baitClean'); await W(300);
+    await page.fill('#bcQ', 'bröd'); await W(200);
+    const before = (await page.$$('.bitem')).length;
+    for (const c of await page.$$('.bitem input')) await c.check();
+    await page.fill('#bcName', 'Bröd'); await page.click('#bcGo'); await W(600);
+    check('brödvarianter slogs ihop', before > 1 && (await page.$$('.bitem')).length === 1, before);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Synk mellan enheter, krock och trasig fil'(b, base) {
+    const drive = createDrive();
+    const A = await newApp(b, base, drive), B = await newApp(b, base, drive, { import: false });
+    await A.page.click('#syncPill'); await W(2500);
+    check('dagboken sparad i Drive', (drive.json() || { passes: [] }).passes.length === fixtures().passes.length);
+    await B.page.click('#syncPill'); await W(2500);
+    check('andra enheten fick passen', (await B.page.textContent('#totals')).startsWith(String(fixtures().passes.length)));
+    drive.hooks.onGet = f => { if (f.name !== 'fiskedagbok.json') return; drive.hooks.onGet = null; const j = JSON.parse(f.body.toString());
+      j.passes.push({ id: 'from-other', date: '2025-08-08', water: 'Annan enhet', catches: [], photos: [], updatedAt: new Date().toISOString() }); f.body = Buffer.from(JSON.stringify(j)); f.v++; };
+    await A.page.click('#newBtn'); await A.page.fill('#e_water', 'Krocksjön'); await A.page.click('#eSave'); await W(2500);
+    const j = drive.json();
+    check('krock: båda ändringarna finns kvar', j.passes.some(p => p.water === 'Krocksjön') && j.passes.some(p => p.id === 'from-other'));
+    check('daglig säkerhetskopia', drive.names().some(n => n.startsWith('fiskedagbok-backup-')));
+    const jf = drive.file('fiskedagbok.json'); jf.body = Buffer.from('{trasig'); const w0 = drive.writes;
+    await A.page.click('#newBtn'); await A.page.fill('#e_water', 'Efter trasig'); await A.page.click('#eSave'); await W(1500);
+    check('trasig fil skrivs inte över', jf.body.toString() === '{trasig' && drive.writes === w0);
+    check('inga sidfel', !A.page.errors.length && !B.page.errors.length, [...A.page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
+  },
+  async 'Offline'(b, base) {
+    const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(700);
+    await page.click('#syncPill'); await W(2500);
+    await ctx.setOffline(true); await page.reload(); await W(900);
+    check('appen öppnas utan nät', (await page.textContent('h1')) === 'Metedagboken');
+    await page.click('#newBtn'); await page.fill('#e_water', 'Offlinesjön'); await page.click('#eSave'); await W(800);
+    check('väntande ändring visas', (await page.textContent('#syncTxt')).includes('väntar'));
+    await ctx.setOffline(false); await W(4000);
+    check('synkas när nätet kommer tillbaka', drive.json().passes.some(p => p.water === 'Offlinesjön'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Bakåt och framåt i webbläsaren'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    const where = () => page.evaluate(() => { const v = document.querySelector('#viewSheet'), e = document.querySelector('#editSheet');
+      return !e.hidden ? 'form' : !v.hidden ? 'vy:' + v.querySelector('h2').textContent.trim() : 'flik:' + document.querySelector('nav.tabs [aria-selected=true]').dataset.tab; });
+    await page.click('[data-tab=stats]'); await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(300);
+    await page.click('[data-kpi="fish"]'); await W(300);
+    await page.goBack(); await W(300); check('bakåt: fisklista → vattendrag', (await where()) === 'vy:Testsjön');
+    await page.goBack(); await W(300); check('bakåt: vattendrag → flik', (await where()) === 'flik:vatten');
+    await page.goForward(); await W(300); check('framåt fungerar', (await where()) === 'vy:Testsjön');
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('[data-tab=pass]'); await page.click('#list .card'); await page.click('#vEdit'); await W(200);
+    await page.goBack(); await W(300); check('bakåt avbryter formulär', (await where()).startsWith('vy:'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Prognos med natt'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testsjön"] [data-pos]'); await W(300);
+    await page.fill('#e_lat', '56.9'); await page.fill('#e_lon', '14.8'); await page.click('#posSave'); await W(3000);
+    await page.click('[data-tab=prognos]'); await W(800);
+    const heads = await page.$$eval('.fgrid .h', x => x.map(e => e.textContent));
+    check('kolumnen Natt finns', heads.some(h => h.startsWith('Natt')), heads);
+    const night = await page.$$eval('.fgrid .cell', x => x.filter(c => c.dataset.k.endsWith('4')).length);
+    check('nätter har prognos', night >= 5, night);
+    await (await page.$('.fgrid .cell[data-k$="4"]:not(.past)')).click(); await W(200);
+    check('natten beskrivs som natten mot …', /natten mot|inatt/.test(await page.textContent('#why h2')), await page.textContent('#why h2'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Inställningar: tema och diagram på passkort'(b, base) {
+    // de nyaste passen får väder i det gamla formatet (bara tryck och temperatur sparat)
+    const fx = fixtures(); const L = fx.passes.filter(p => !p.pbOnly).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    L.forEach(p => { p.lat = 57.7; p.lon = 12.0; const time = Array.from({ length: 10 }, (_, i) => p.date + 'T' + String(8 + i).padStart(2, '0') + ':00');
+      p.weather = { temp: 12, pressure: 1012, trend: 2, wind: 3, gust: 6, dir: 200, cloud: 40, precip: 0, code: 3, series: { time, temp: time.map((_, i) => 10 + i / 2), pressure: time.map((_, i) => 1010 + i / 3), from: 3, to: 6 } }; });
+    const F2 = path.join(os.tmpdir(), 'metedagboken-fixtures-wx.json'); fs.writeFileSync(F2, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F2); await W(900);
+    await page.click('[data-tab=pass]'); await W(400);
+    const sp = () => page.$$eval('#list .spark', l => (l.find(e => e.innerHTML) || { textContent: '' }).textContent);
+    check('tryck visas som standard', (await sp()).includes('hPa'), await sp());
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.click('[data-pref=theme][data-v=light]');
+    check('ljust tema', await page.evaluate(() => getComputedStyle(document.body).backgroundColor) === 'rgb(255, 255, 255)');
+    await page.click('[data-pref=theme][data-v=dark]');
+    check('mörkt tema', await page.evaluate(() => getComputedStyle(document.body).backgroundColor) !== 'rgb(255, 255, 255)');
+    await page.click('[data-pref=spark][data-v=wind]'); await W(200);
+    check('exempeldiagram i inställningarna', /m\/s|hämtas/.test(await page.textContent('#prefDemo')), await page.textContent('#prefDemo'));
+    await page.click('[data-tab=pass]');
+    check('saknad serie hämtas i bakgrunden', await page.$$eval('#list .spark', l => l.some(e => e.textContent.includes('hämtas'))));
+    await W(2500);
+    check('vind efter hämtning', (await sp()).includes('m/s'), await sp());
+    await page.click('[data-tab=installn]'); await page.click('[data-pref=spark][data-v=precip]'); await page.click('[data-tab=pass]'); await W(300);
+    check('nederbörd på passkortet', /mm|Uppehåll/.test(await sp()), await sp());
+    await page.click('[data-tab=installn]'); await page.click('[data-pref=spark][data-v=off]');
+    await page.uncheck('input[data-pref=wx]'); await page.click('[data-tab=pass]'); await W(300);
+    check('inget diagram', !(await page.$('#list .spark')));
+    check('ingen väderrad', !(await page.$('#list .wx')));
+    await page.reload(); await W(600);
+    check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Välkomstruta och nyheter'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, welcome: true, viewport: { width: 390, height: 844 } });
+    check('välkomstrutan visas första gången', !!(await page.$('#welcome[open]')));
+    const t = await page.textContent('#welcome');
+    check('förklarar loggning, synk och hemskärm', ['Nytt pass', 'Dropbox', 'hemskärmen', 'Facebook'].every(x => t.includes(x)));
+    check('rutan ryms på mobilen', await page.$eval('#welcome', d => d.getBoundingClientRect().right <= 390 && d.getBoundingClientRect().left >= 0));
+    await page.click('#wSync'); await W(200);
+    check('"Ställ in synk" öppnar synkfliken', !(await page.$('#welcome[open]')) && !(await page.$eval('#tab-sync', e => e.hidden)));
+    await page.reload(); await W(500);
+    check('visas inte igen', !(await page.$('#welcome[open]')));
+    // befintlig användare med en ny nyhet
+    await page.evaluate(() => localStorage.setItem('fd_news', 'gammal')); await page.reload(); await W(500);
+    check('ny nyhet visas för befintliga användare', !!(await page.$('#welcome[open]')) && (await page.textContent('#welcome')).includes('Nytt i Metedagboken') && (await page.textContent('#welcome')).includes('På gång'));
+    await page.click('#wClose'); await W(300); await page.reload(); await W(1000);
+    check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
+    await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
+    { const t = await page.textContent('#welcome');
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('Vattenföring') && t.includes('Mitt fiskeår') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+    await page.click('#wClose'); await W(300);
+    await page.click('[data-tab=installn]'); await page.click('#pNews'); await W(200);
+    check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));
+    await page.click('#wClose'); await W(200);
+    await page.click('[data-tab=installn]'); await page.click('#pWelcome'); await W(200);
+    check('kan öppnas igen från Inställningar', (await page.textContent('#welcome')).includes('Välkommen'));
+    await page.keyboard.press('Escape'); await W(200);
+    check('stängs med Escape', !(await page.$('#welcome[open]')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Inköpslista med avbockning och synk'(b, base) {
+    const drive = createDrive();
+    const A = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 } }), page = A.page;
+    await page.click('[data-tab=shop]'); await W(200);
+    check('tom lista förklarar', (await page.textContent('#shopList')).includes('Listan är tom'));
+    for (const t of ['Tigernötter', 'Krokar storlek 6', 'Pellets']) { await page.fill('#shopIn', t); await page.press('#shopIn', 'Enter'); await W(150); }
+    const items = () => page.$$eval('#shopList li:not(.done) span', l => l.map(e => e.textContent));
+    check('tre saker i ordning', JSON.stringify(await items()) === JSON.stringify(['Tigernötter', 'Krokar storlek 6', 'Pellets']), await items());
+    check('fältet är tomt och redo för nästa', await page.$eval('#shopIn', e => e.value === '' && document.activeElement === e));
+    check('antal syns på fliken', (await page.textContent('#shopBadge')) === '3');
+    await page.fill('#shopIn', ' tigernötter '); await page.click('#shopForm button'); await W(200);
+    check('dubblett läggs inte till', (await items()).length === 3);
+    await page.check('#shopList li:has-text("Tigernötter") input'); await W(600);
+    check('avbockad flyttas till Handlat', !(await items()).includes('Tigernötter') && (await page.textContent('.sdone')).includes('Tigernötter'));
+    check('antal minskar', (await page.textContent('#shopBadge')) === '2');
+    await page.fill('#shopIn', 'Tigernötter'); await page.press('#shopIn', 'Enter'); await W(200);
+    check('handlad sak kan läggas tillbaka genom att skriva den igen', (await items()).includes('Tigernötter') && !(await page.$('.sdone')));
+    await page.check('#shopList li:has-text("Pellets") input'); await W(600);
+    await page.uncheck('.sdone li:has-text("Pellets") input'); await W(300);
+    check('urbockad kommer tillbaka', (await items()).includes('Pellets'));
+    await page.click('#shopList li:has-text("Krokar") .sdel'); await W(300);
+    check('ta bort', !(await items()).some(x => x.startsWith('Krokar')));
+    await page.check('#shopList li:has-text("Pellets") input'); await W(600); await page.click('#shopClear'); await W(300);
+    check('rensa handlat', !(await page.$('.sdone')) && (await items()).length === 1);
+    await page.reload(); await W(600); await page.click('[data-tab=shop]'); await W(200);
+    check('sparas efter omladdning', JSON.stringify(await items()) === '["Tigernötter"]');
+    check('förslag från tidigare', await page.$$eval('#shopSug option', o => o.map(x => x.value).includes('Pellets')));
+    await page.click('#syncPill'); await W(2500);
+    const B = await newApp(b, base, drive, { import: false }); await B.page.click('#syncPill'); await W(2500);
+    await B.page.click('[data-tab=shop]'); await W(200);
+    check('synkas till andra enheten', JSON.stringify(await B.page.$$eval('#shopList li:not(.done) span', l => l.map(e => e.textContent))) === '["Tigernötter"]');
+    check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
+  },
+  async 'Säsongshjul: mängd- och specimenfiske'(b, base) {
+    if (/const SHOW_WHEEL=false/.test(fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8'))) {
+      const { ctx, page } = await newApp(b, base); await page.click('[data-tab=prognos]'); await W(300);
+      check('hjulet är avstängt och dolt', await page.$eval('#wheel', e => e.hidden && !e.innerHTML));
+      check('inga sidfel', !page.errors.length, page.errors); await ctx.close(); return;
+    }
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=prognos]'); await W(300);
+    check('hjulet ritas med en ring per art', await page.$$eval('.wseg', l => l.length) === 24 * (await page.$$eval('.wwins li', l => l.length)));
+    { const t = await page.textContent('.wwins'); check('Färna och Karp finns', ['Färna', 'Karp'].every(x => t.includes(x)), t); }
+    check('bästa perioder med datum', /\d+ (jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)–\d+/.test(await page.textContent('.wwins')), await page.textContent('.wwins'));
+    check('nu-visare och mitten', (await page.textContent('#wheel svg')).includes('Nu'));
+    await page.click('[data-wmode=spec]'); await W(200);
+    check('specimenläget visar storfiskgräns', (await page.textContent('.wwins')).includes('stor = minst'));
+    check('rubrik Storfiskfönster', (await page.textContent('.wh3')) === 'Storfiskfönster');
+    await page.click('.wseg[data-ws="0"][data-wk="10"]'); await W(150);
+    check('tryck på fält visar detaljer', (await page.textContent('#wInfo')).includes('jun'), await page.textContent('#wInfo'));
+    await page.reload(); await W(600); await page.click('[data-tab=prognos]'); await W(300);
+    check('läget sparas', (await page.textContent('.wh3')) === 'Storfiskfönster');
+    // reggagräns styr vad som räknas som stor fisk
+    await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
+    await page.fill('#regPaste', 'Karp\t12 000'); await page.click('#regParse'); await page.click('#regSave'); await W(400);
+    await page.click('[data-tab=prognos]'); await W(300);
+    check('reggagränsen används för stor fisk', (await page.textContent('.wwins')).includes('minst 12 kg (regga)'), await page.textContent('.wwins'));
+    await page.selectOption('#wwater', { index: 1 }); await W(200);
+    check('filter på vatten', await page.$$eval('.wseg', l => l.length) > 0);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Sök fiskar utan fångstdag'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=pass]'); await W(300);
+    const expected = fixtures().passes.filter(p => p.dateEnd && p.dateEnd > p.date && !p.pbOnly && p.catches.some(c => c.species && !c.date));
+    check('notis om saknad fångstdag', (await page.textContent('#dayNote')).includes('saknar fångstdag'), await page.textContent('#dayNote'));
+    await page.click('#dayShow'); await W(300);
+    const n0 = await page.$$eval('#list .card', l => l.length);
+    check('filtret visar rätt pass', n0 === expected.length, n0 + ' av ' + expected.length);
+    check('fisken märks "dag saknas"', await page.$$eval('#list .card', l => l.every(c => c.textContent.includes('dag saknas'))));
+    await page.click('#list .card'); await W(300); await page.click('#vEdit'); await W(300);
+    check('tom dag markeras i redigeringen', await page.$$eval('select[data-k=cdate].miss', l => l.length) > 0);
+    for (const sel of await page.$$('select[data-k=cdate].miss')) await sel.selectOption({ index: 1 });
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(400); }
+    const n1 = await page.$$eval('#list .card', l => l.length);
+    check('passet försvinner från listan när dagen är satt', n1 === n0 - 1, n0 + ' -> ' + n1);
+    await page.click('#dayAll'); await W(300);
+    check('visa alla pass igen', (await page.$$eval('#list .card', l => l.length)) > n1);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Wraps och riktmärke'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const addFish = async (spot, wraps, mark, weight) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Wrapsjön'); await page.fill('#e_spot', spot); await page.fill('#e_date', '2025-06-10');
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', weight);
+      await page.fill('.catchrow [data-k=wraps]', wraps);
+      return async () => { await page.fill('.catchrow [data-k=mark]', mark); await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    };
+    let done = await addFish('Udden', '14', 'Vänstra eken', '12,5');
+    check('meter visas medan man skriver (14 × 12 fot ≈ 51 m)', (await page.textContent('.catchrow [data-wm]')).includes('51 m'), await page.textContent('.catchrow [data-wm]'));
+    await done();
+    done = await addFish('Udden', '14', 'Vänstra eken', '9');
+    check('riktmärket föreslås från tidigare fångst', await page.$$eval('#markList option', o => o.map(x => x.value).includes('Vänstra eken')));
+    await done();
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.fill('#pWrapFt', '13'); await page.press('#pWrapFt', 'Tab'); await W(200);
+    check('wraplängd kan ändras', (await page.textContent('#pWrapM')).includes('3,96'), await page.textContent('#pWrapM'));
+    await page.click('[data-tab=pass]'); await W(200);
+    done = await addFish('Bryggan', '10', 'Bojen', '7'); await done();
+    await page.click('#list .card:has-text("Bryggan")'); await W(300);
+    check('passvyn visar wraps', (await page.textContent('#viewSheet')).includes('10 wraps mot Bojen') && (await page.textContent('#viewSheet')).includes('≈ 40 m'), await page.textContent('#viewSheet table'));
+    await page.goBack(); await W(300);
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Wrapsjön"] td:first-child'); await W(400);
+    const t = await page.textContent('.wraptab');
+    check('sammanställning per riktmärke', t.includes('Vänstra eken') && t.includes('Bojen'), t);
+    const row = await page.$$eval('.wraptab tbody tr', l => l.map(r => [...r.cells].map(c => c.textContent).join(' | ')));
+    check('två fiskar på samma riktmärke och wraps', row.some(r => r.includes('Vänstra eken') && r.includes('≈ 51 m') && r.includes('| 2 |') && r.includes('12,5 kg')), row);
+    check('tidigare fiskar behåller 12 fot', row.some(r => r.includes('Vänstra eken') && r.includes('51 m')) && row.some(r => r.includes('Bojen') && r.includes('40 m')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Riktmärke med bild och markering'(b, base) {
+    const drive = createDrive();
+    const { ctx, page } = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 } });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Wrapsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-06-10');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=wraps]', '14');
+    check('kameraknappen kräver namn först', await page.$eval('[data-mkcam]', b => b.disabled));
+    await page.fill('.catchrow [data-k=mark]', 'Vänstra eken'); await W(100);
+    await page.click('[data-mkcam]'); await W(200);
+    check('dialogen öppnas', !!(await page.$('#markDlg[open]')) && (await page.textContent('#markDlg')).includes('Vänstra eken'));
+    check('kameran används på mobilen', await page.$eval('#mkCam', i => i.getAttribute('capture') === 'environment'));
+    await page.setInputFiles('#mkPick', { name: 'sikt.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#mkImg', { timeout: 5000 });
+    check('spara kräver markering', await page.$eval('#mkSave', b => b.disabled));
+    const box = await (await page.$('#mkImg')).boundingBox();
+    await page.mouse.click(box.x + box.width * 0.25, box.y + box.height * 0.75); await W(200);
+    const pos = await page.$eval('.mkpin', e => [parseFloat(e.style.left), parseFloat(e.style.top)]);
+    check('markeringen hamnar där man tryckte', Math.abs(pos[0] - 25) < 3 && Math.abs(pos[1] - 75) < 3, pos);
+    await page.click('#mkSave'); await W(400);
+    check('miniatyr visas vid fisken', !!(await page.$('.catchrow .mkthumb img')));
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar miniatyren', !!(await page.$('#viewSheet .mkthumb'))); await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Wrapsjön"] td:first-child'); await W(400);
+    await page.click('.wraptab .mkthumb'); await W(300);
+    check('bilden kan visas från vattendraget', !!(await page.$('#markDlg[open] .mkpin')) && !(await page.$('#mkSave')));
+    await page.click('#mkCancel'); await W(200);
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('#syncPill'); await W(2500);
+    const j = drive.json() || { passes: [] }, mk = j.passes.find(x => x.kind === 'mark');
+    check('riktmärket och bilden synkas', !!mk && mk.name === 'Vänstra eken' && [...drive.files.values()].some(f => f.name.includes(mk.photos[0])), mk);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Individer, återfångster och AI-jämförelse'(b, base) {
+    const drive = createDrive();
+    const { ctx, page } = await newApp(b, base, drive, { import: false });
+    page.on('dialog', d => d.accept());
+    const ai = { calls: [], status: 200 };
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'POST, OPTIONS' };
+    await ctx.route(/api\.anthropic\.com/, async r => {
+      if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
+      const bd = JSON.parse(r.request().postData());
+      if (bd.output_config?.format?.schema?.properties?.sides) return r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify({ sides: [{ image: 'B1', side: 'V' }] }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400, output_tokens: 20 } }) });
+      ai.calls.push({ headers: r.request().headers(), body: bd });
+      if (ai.status !== 200) return r.fulfill({ status: ai.status, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ type: 'error', error: { type: 'authentication_error', message: 'invalid x-api-key' } }) });
+      const out = { summary: 'K1 är troligen samma fisk.', photoAdvice: 'Fota hela sidan rakt från sidan.', matches: [{ candidate: 'K1', score: 92, verdict: 'samma', reasons: ['Tre stora fjäll vid ryggfenans bas'], regions: [{ note: 'Fjällraden vid ryggfenan', query: { x: 10, y: 10, w: 20, h: 20 }, candidate: { x: 12, y: 11, w: 20, h: 20 } }] }] };
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 12000, output_tokens: 1500 } }) });
+    });
+    const fish = async (date, weight) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Karpsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', weight);
+      await page.setInputFiles('.catchrow [data-photo-in]', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow .cph .side');
+      await page.click('.catchrow .cph .side'); await W(150);
+    };
+    const save = async () => { await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    await fish('2024-06-01', '10');
+    check('sida på bilden', (await page.textContent('.catchrow .cph .side')) === 'Vänster');
+    await page.click('[data-indpick]'); await W(200);
+    check('väljaren öppnas', !!(await page.$('#indDlg[open]')) && (await page.textContent('#indDlg')).includes('Inga individer av arten i Karpsjön'));
+    await page.fill('#indNewName', 'Stora spegeln'); await page.click('#indNew'); await W(300);
+    check('fångsten kopplad till ny individ', (await page.textContent('[data-indpick]')).includes('Stora spegeln'));
+    await save();
+    await fish('2025-06-15', '11,2');
+    await page.click('[data-indpick]'); await W(200);
+    const cand = await page.textContent('.icand');
+    check('kandidat med viktförändring', cand.includes('Stora spegeln') && cand.includes('+1,2 kg'), cand);
+    await page.click('[data-icmp]'); await W(300);
+    check('jämförelse sida vid sida', !!(await page.$('#cmpDlg[open]')) && (await page.$$('#cmpDlg .cview img')).length === 2);
+    await page.click('#cflip'); check('spegelvänd', (await page.$eval('#cmpDlg .cpane:nth-child(2) .cinner', e => e.style.transform)).includes('scaleX(-1)'));
+    await page.click('#cpick'); await W(300);
+    check('vald från jämförelsen', (await page.textContent('[data-indpick]')).includes('Stora spegeln') && !(await page.$('#indDlg[open]')));
+    await save();
+    check('individ på passkortet', (await page.textContent('#list')).includes('🐟 Stora spegeln'));
+    await page.click('[data-tab=indiv]'); await W(300);
+    check('fliken Individer', (await page.textContent('#indivList')).includes('2 fångster') && (await page.textContent('#indivList')).includes('1'));
+    await page.click('[data-iv]'); await W(300);
+    check('tillväxtkurva', !!(await page.$('#indView[open] .gsvg circle')));
+    check('fångsttabell med viktökning', (await page.$$('#ivBody tr[data-ivp]')).length === 2 && (await page.textContent('#ivBody table')).includes('+1,2'));
+    check('vikt per år', (await page.textContent('#ivBody .kpis')).includes('per år'));
+    await page.mouse.click(5, 5); await W(200);
+    check('individfönstret stängs med klick utanför', !(await page.$('#indView[open]')));
+    await page.click('[data-iv]'); await W(300);
+    await page.click('#indView .dlgx'); await W(200);
+    check('och med krysset', !(await page.$('#indView[open]')));
+    await page.click('[data-iv]'); await W(300);
+    await page.click('#ivBody h2'); await W(150);
+    check('klick inne i fönstret stänger inte', !!(await page.$('#indView[open]')));
+    await page.click('#ivEdit'); await page.fill('#ivNotes', 'Tre stora fjäll vid ryggfenan'); await page.click('#ivSave'); await W(300);
+    check('kännetecken sparas', (await page.textContent('#ivBody')).includes('Tre stora fjäll'));
+    await page.click('#ivClose');
+    // AI: kräver egen nyckel
+    await page.click('[data-tab=pass]'); await fish('2026-06-20', '12');
+    await page.click('[data-indpick]'); await W(200);
+    check('AI-knapp syns inte utan nyckel', !(await page.$('#indAI')));
+    await page.click('#indClose'); await page.click('#editSheet [data-close]'); await W(300);
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.fill('#pAiKey', 'sk-ant-test-123'); await page.click('#pAiSave'); await W(200);
+    await page.click('[data-tab=pass]'); await fish('2026-06-20', '12');
+    await page.click('[data-indpick]'); await W(200);
+    await page.click('#indAI'); await page.waitForSelector('.aires', { timeout: 15000 });
+    check('AI-resultat visas', (await page.textContent('.aires')).includes('92 %') && (await page.textContent('.aires')).includes('Tre stora fjäll'));
+    check('kostnad visas', (await page.textContent('#aiStatus')).includes('kr'));
+    const call = ai.calls.find(x => x.body.output_config?.format?.schema?.properties?.matches) || { headers: {}, body: {} };
+    const imgs = (call.body.messages?.[0]?.content || []).filter(x => x.type === 'image').length;
+    check('anrop till Claude med bilder', call.body.model === 'claude-opus-5-5' && imgs === 3, { model: call.body.model, imgs });
+    check('egen nyckel och webbläsarläge', (call.headers['x-api-key'] === 'sk-ant-test-123' || call.headers['authorization'] === 'Bearer sk-ant-test-123') && call.headers['anthropic-dangerous-direct-browser-access'] === 'true', Object.fromEntries(Object.entries(call.headers).filter(([k]) => /api-key|anthropic|auth/.test(k))));
+    check('strukturerat svar och reserv', call.body.output_config?.format?.type === 'json_schema' && call.body.fallbacks === 'default' && (call.headers['anthropic-beta'] || '').includes('server-side-fallback-2026-07-01'));
+    check('kännetecknen skickas med', JSON.stringify(call.body).includes('Tre stora fjäll vid ryggfenan'));
+    await page.click('[data-icmp]'); await W(300);
+    check('AI:ns områden ritas i jämförelsen', (await page.$$('#cmpDlg .creg')).length === 2);
+    await page.click('#cclose'); await page.click('#indClose');
+    ai.status = 401; await page.click('[data-indpick]'); await page.click('#indAI'); await W(2500);
+    check('fel nyckel ger begripligt fel', (await page.textContent('#aiStatus')).includes('godkände inte nyckeln'), await page.textContent('#aiStatus'));
+    await page.click('#indClose'); await page.click('#editSheet [data-close]'); await W(300);
+    await page.click('#syncPill'); await W(2500);
+    const j = drive.json() || { passes: [] };
+    check('individen synkas, nyckeln gör det inte', j.passes.some(x => x.kind === 'indiv' && x.name === 'Stora spegeln') && !JSON.stringify(j).includes('sk-ant-test'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Hitta fler fångster av en individ'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const calls = [];
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+    await ctx.route(/api\.anthropic\.com/, async r => {
+      if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
+      calls.push(JSON.parse(r.request().postData()));
+      const out = { summary: 'K1 ser ut att vara samma fisk.', photoAdvice: '', matches: [{ candidate: 'K1', score: 88, verdict: 'samma', reasons: ['Samma fjällrad längs ryggen'], regions: [] }, { candidate: 'K2', score: 12, verdict: 'olik', reasons: ['Annan fjällbild'], regions: [] }] };
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 9000, output_tokens: 900 } }) });
+    });
+    const fish = async (date, weight, name) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', weight);
+      await page.setInputFiles('.catchrow [data-photo-in]', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow .cph');
+      if (name) { await page.click('[data-indpick]'); await page.fill('#indNewName', name); await page.click('#indNew'); await W(300); }
+      await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    };
+    await fish('2019-08-24', '7,65', 'Tjocka spegeln'); await fish('2021-07-02', '9,1'); await fish('2022-06-11', '4,2');
+    await page.click('#newBtn'); await page.fill('#e_water', 'Annan sjö'); await page.fill('#e_date', '2023-05-05'); await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+    await page.setInputFiles('.catchrow [data-photo-in]', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow .cph');
+    await page.click('[data-indpick]'); await W(200);
+    check('väljaren visar inte individer från andra vatten', !(await page.$('#indDlg [data-ipick]')) && (await page.textContent('#indDlg')).includes('Annan sjö'));
+    await page.click('#indClose'); await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=indiv]'); await page.click('[data-iv]'); await W(300);
+    check('okopplade fångster listas', (await page.$$('#ivBody [data-rlink]')).length === 2 && (await page.textContent('#ivBody')).includes('2 fångster av samma art'));
+    check('utan nyckel ingen AI-knapp men tips', !(await page.$('#ivAI')) && (await page.textContent('#ivBody')).includes('egen Anthropic-nyckel'));
+    await page.click('#ivClose');
+    await page.evaluate(() => localStorage.setItem('fd_claude_key', 'sk-ant-test'));
+    await page.click('[data-iv]'); await W(300);
+    await page.click('#ivAI'); await page.waitForSelector('#ivBody .aires', { timeout: 15000 });
+    const body = calls[0] || { messages: [{ content: [] }] }, cont = body.messages[0].content;
+    check('individens bilder är frågan', cont.some(x => x.type === 'text' && x.text.includes('FRÅGAN är en känd individ: "Tjocka spegeln"')) && cont.filter(x => x.type === 'image').length === 3);
+    const first = await page.textContent('#ivBody .icand');
+    check('bästa träffen överst', first.includes('88 %') && first.includes('2021-07-02'), first);
+    check('antal träffar visas', (await page.textContent('#ivAiSt')).includes('1 möjlig träff'));
+    await page.click('#ivBody [data-rlink]'); await W(400);
+    check('kopplad till individen', (await page.textContent('#ivBody .kpis')).includes('2') && (await page.$$('#ivBody tr[data-ivp]')).length === 2);
+    await page.click('#ivBody [data-rcmp]'); await W(300);
+    check('jämför individen mot fångsten', !!(await page.$('#cmpDlg[open]')) && (await page.textContent('#cmpDlg')).includes('Tjocka spegeln'));
+    await page.click('#cpick'); await W(400);
+    check('koppla från jämförelsen', (await page.$$('#ivBody tr[data-ivp]')).length === 3);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Sida på fiskbilden fastställs automatiskt'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const calls = [];
+    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+    await ctx.route(/api\.anthropic\.com/, async r => {
+      if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
+      const bd = JSON.parse(r.request().postData()); calls.push(bd);
+      const labels = bd.messages[0].content.filter(x => x.type === 'text' && /^B\d+:$/.test(x.text)).map(x => x.text.slice(0, -1));
+      const sides = labels.map((l, n) => ({ image: l, side: n % 3 === 2 ? 'okand' : (n % 2 ? 'H' : 'V') }));
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify({ sides }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400 * labels.length, output_tokens: 30 } }) });
+    });
+    const fish = async (date, n) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+      await page.setInputFiles('.catchrow [data-photo-in]', Array.from({ length: n }, (_, i) => ({ name: 'f' + i + '.png', mimeType: 'image/png', buffer: PNG }))); await page.waitForSelector('.catchrow .cph');
+    };
+    const save = async () => { await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    // utan nyckel: inget anrop, manuell knapp
+    await fish('2020-06-01', 3); await W(500);
+    check('utan nyckel frågas ingen AI', calls.length === 0 && (await page.textContent('.catchrow .cph .side')) === 'Sida?');
+    await save();
+    await page.evaluate(() => localStorage.setItem('fd_claude_key', 'sk-ant-test'));
+    await fish('2021-06-01', 2);
+    await page.waitForFunction(() => document.querySelector('.catchrow .cph .side')?.textContent === 'Vänster', null, { timeout: 8000 }).catch(() => {});
+    const sides = await page.$$eval('.catchrow .cph .side', l => l.map(e => e.textContent));
+    check('nya bilder får sida automatiskt', JSON.stringify(sides) === '["Vänster","Höger"]', sides);
+    const sc = calls[0] || { messages: [{ content: [] }] };
+    check('liten bild och låg ansträngning', sc.output_config?.effort === 'low' && sc.messages[0].content.filter(x => x.type === 'image').length === 2 && sc.model === 'claude-opus-5-5');
+    await page.click('.catchrow .cph .side'); check('kan ändras för hand', (await page.textContent('.catchrow .cph .side')) === 'Höger');
+    await save();
+    await page.click('[data-tab=installn]'); await W(300);
+    check('knapp för sparade bilder utan sida', (await page.textContent('#pSides')).includes('3 bilder'));
+    await page.click('#pSides'); await page.waitForFunction(() => /Klart/.test(document.querySelector('#pSidesSt')?.textContent || ''), null, { timeout: 8000 });
+    check('gamla bilder märks, osäkra lämnas', (await page.textContent('#pSidesSt')).includes('2 av 3 bilder'), await page.textContent('#pSidesSt'));
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("2020")'); await page.click('#vEdit'); await W(300);
+    const s2 = await page.$$eval('.catchrow .cph .side', l => l.map(e => e.textContent));
+    check('sparat på fångsten', JSON.stringify(s2) === '["Vänster","Höger","Sida?"]', s2);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Byt namn på och slå ihop vatten'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    page.on('dialog', d => d.accept());
+    const pass = async (water, spot, date) => { await page.click('#newBtn'); await page.fill('#e_water', water); await page.fill('#e_spot', spot); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    await pass('Hagsjön', 'Udden', '2024-06-01'); await pass('Hagsjön', 'Viken', '2024-06-08'); await pass('Hagasjön', 'Udden', '2024-07-01'); await pass('Hagsjösjön', 'Bryggan', '2024-07-02');
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Hagsjön"] td:first-child'); await W(300);
+    await page.click('#wvRename'); await W(200);
+    check('visar vad som hör till vattnet', (await page.textContent('#markDlg')).includes('2 pass'));
+    await page.fill('#wrName', 'Hagsjön norra'); await W(100);
+    check('byt namn när namnet är nytt', (await page.textContent('#wrGo')) === 'Byt namn');
+    await page.click('#wrGo'); await W(600);
+    check('bytte namn', (await page.textContent('#viewSheet h2')).includes('Hagsjön norra'));
+    await page.click('#wvRename'); await W(200);
+    await page.fill('#wrName', 'hagasjön'); await W(100);
+    check('slå ihop när vattnet finns', (await page.textContent('#wrGo')) === 'Slå ihop' && (await page.textContent('#wrInfo')).includes('Hagasjön'));
+    await page.click('#wrGo'); await W(700);
+    check('ihopslaget', (await page.textContent('#viewSheet h2')).includes('Hagasjön') && (await page.textContent('#viewSheet')).includes('3'));
+    const swims = await page.$$eval('#viewSheet .swim h3', l => l.map(e => e.childNodes[0].textContent.trim()));
+    check('swims med samma namn blir ett', swims.filter(x => x === 'Udden').length === 1 && swims.includes('Viken'), swims);
+    await page.click('#viewSheet [data-close]'); await W(300);
+    const waters = await page.$$eval('#waterTable tr[data-w]', l => l.map(r => r.dataset.w));
+    check('Hagsjösjön orörd, Hagsjön borta', waters.includes('Hagsjösjön') && !waters.includes('Hagsjön') && !waters.includes('Hagsjön norra'), waters);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Förslagslistan visar alla alternativ'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+    await page.click('#e_water'); await W(100);
+    await page.click('.catchrow [data-k=species]'); await W(100);
+    const st = await page.$eval('.catchrow [data-k=species]', i => [i.value, i.placeholder]);
+    check('fältet töms och visar gamla värdet som gråtext', st[0] === '' && st[1] === 'Karp', st);
+    await page.click('#e_water'); await W(100);
+    check('gamla värdet tillbaka om inget väljs', (await page.$eval('.catchrow [data-k=species]', i => i.value)) === 'Karp');
+    await page.click('.catchrow [data-k=species]'); await page.keyboard.type('Sutare'); await page.click('#e_water'); await W(100);
+    check('nytt val gäller', (await page.$eval('.catchrow [data-k=species]', i => [i.value, i.placeholder].join('|'))) === 'Sutare|');
+    await page.fill('.catchrow [data-k=species]', 'Egen art x'); await page.click('#e_water'); await page.click('.catchrow [data-k=species]'); await W(100);
+    check('egen text töms inte', (await page.$eval('.catchrow [data-k=species]', i => i.value)) === 'Egen art x');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Djupkarta från Deeper och plats för betet'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    page.on('dialog', d => d.accept());
+    // påhittad sjö: ca 300 x 200 m, djupast i mitten (7 m)
+    const c0 = [57.7, 11.97], rows = ['latitude,longitude,depth,time'];
+    for (let y = -100; y <= 100; y += 5) for (let x = -150; x <= 150; x += 3) { const r2 = (x / 150) ** 2 + (y / 100) ** 2; if (r2 > 1) continue;
+      rows.push(`${(c0[0] + y / 111320).toFixed(7)},${(c0[1] + x / (111320 * Math.cos(c0[0] * Math.PI / 180))).toFixed(7)},${(0.5 + 6.5 * (1 - r2)).toFixed(2)},2025-05-01 10:00:00`); }
+    rows.push('0,0,3.2,2025-05-01 10:00:01');
+    const csv = Buffer.from(rows.join('\n'));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Djupsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '12');
+    await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Djupsjön"] td:first-child'); await W(300);
+    check('tips om Deeper när djupkarta saknas', (await page.textContent('#viewSheet .depthbox')).includes('Lakebook'));
+    await page.setInputFiles('#wvDFile', { name: 'lakebook.csv', mimeType: 'text/csv', buffer: csv }); await W(1200);
+    const box = await page.textContent('#viewSheet .depthbox');
+    check('djupdata importerad', /3\s125 mätpunkter/.test(box) && /0,\d–(7|6,\d) m/.test(box), box.slice(0, 200));
+    const calls = await page.evaluate(() => window.__mapCalls);
+    check('djupkarta och djupkurvor på kartan', calls.includes('imageOverlay') && calls.filter(c => c === 'polyline').length >= 3, calls.filter(c => !c.startsWith('tile')).slice(-12));
+    await page.evaluate(c => window.__map._h.click({ latlng: { lat: c[0], lng: c[1] } }), c0); await W(100);
+    check('tryck på kartan visar djupet', /Djup ≈ <b>(7|6,\d) m/.test(await page.evaluate(() => window.__popup || '')), await page.evaluate(() => window.__popup));
+    await page.click('#viewSheet [data-close]'); await W(300);
+    // plats för betet
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Djupsjön")'); await page.click('#vEdit'); await W(300);
+    await page.click('[data-cpos]'); await W(300);
+    check('platsdialogen öppnas med karta och djupskala', !!(await page.$('#posDlg[open]')) && (await page.textContent('#posDlg')).includes('kurvor var'));
+    await page.evaluate(c => window.__map._h.click({ latlng: { lat: c[0] + 20 / 111320, lng: c[1] } }), c0); await W(100);
+    check('djup där betet ligger', /m djup/.test(await page.textContent('#posInfo')), await page.textContent('#posInfo'));
+    await page.fill('#posIn', 'N 57° 42.000\' E 011° 58.200\''); await page.click('#posUse'); await W(100);
+    check('koordinater i grader och minuter', (await page.textContent('#posInfo')).includes('57.70000, 11.97000'), await page.textContent('#posInfo'));
+    const gpx = `<?xml version="1.0"?><gpx version="1.1"><wpt lat="57.7003" lon="11.9701"><name>Plats A</name></wpt><wpt lat="57.7300" lon="11.9000"><name>Långt bort</name></wpt></gpx>`;
+    await page.setInputFiles('#posGpx', { name: 'boat.gpx', mimeType: 'application/gpx+xml', buffer: Buffer.from(gpx) }); await W(200);
+    check('GPX-punkter, närmast först', (await page.textContent('#posWpts [data-wpt="0"]')).includes('Plats A'));
+    await page.click('#posWpts [data-wpt="0"]'); await page.click('#posSave'); await W(200);
+    check('plats och djup på fisken', (await page.textContent('[data-posinfo]')).includes('m djup') && (await page.textContent('[data-cpos]')).includes('Plats satt'));
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) check('passvyn visar plats och djup', (await page.textContent('#viewSheet table')).includes('m djup'));
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Djupsjön"] td:first-child'); await W(300);
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#wvGpx')]);
+    const txt = require('fs').readFileSync(await dl.path(), 'utf8');
+    check('GPX-export av fångstpunkter', txt.includes('<wpt lat="57.700300" lon="11.970100">') && txt.includes('Karp 12 kg'), txt.slice(0, 300));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Prognos: blankpass och säsong räknas'(b, base) {
+    // 30 sommarpass med gräskarp som mål, karp på 4 av dem, inga pass på vintern
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const ps = []; for (let i = 0; i < 30; i++) { const m = 5 + (i % 5), d = 1 + (i % 27);
+      const date = `2025-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      ps.push({ ...tpl, id: 'kv' + i, water: 'Kyrkviken', spot: 'Udden', date, dateEnd: '', start: '18:00', end: '22:00', target: 'Gräskarp', lat: 57.7, lon: 11.97,
+        catches: i % 7 === 0 ? [{ id: 'kc' + i, species: 'Karp', weight: 12, count: 1, length: null, time: '20:00', date: '', bait: 'Boilie', notes: '' }] : [],
+        weather: { temp: 18, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3, sunrise: '04:30', sunset: '21:30' }, photos: [], sample: false }); }
+    fx.passes = ps;
+    const F3 = path.join(os.tmpdir(), 'metedagboken-fixtures-kv.json'); fs.writeFileSync(F3, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F3); await W(900);
+    await page.click('[data-tab=prognos]'); await W(400);
+    await page.selectOption('#pwater', 'Kyrkviken'); await W(300); await page.selectOption('#pspecies', 'Karp'); await W(800);
+    const head = await page.textContent('#prognos');
+    check('snittet räknar med blankpassen', /snitt på 1\d %/.test(head), head.slice(0, 160));
+    const month = new Date().getMonth();
+    if ([10, 11, 0, 1, 2].includes(month)) {
+      const vals = await page.$$eval('#prognos .cell b', l => l.map(e => +e.textContent));
+      check('karp på vintern får låg chans', vals.length > 10 && Math.max(...vals) <= 15, vals.slice(0, 10));
+      check('notis om att egen data saknas för månaden', (await page.textContent('#prognos')).includes('tumregler för säsong') && (await page.textContent('#prognos')).includes('kallt'));
+    }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Mäskning: blandningar, mäska igen, kampanj och analys'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    let promptAnswer = 'Höstmix';
+    page.on('dialog', d => d.type() === 'prompt' ? d.accept(promptAnswer) : d.accept());
+    const today = await page.evaluate(() => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
+    const add = (d, n) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
+    await page.click('[data-tab=mask]'); await page.click('#newMask'); await W(300);
+    await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_spot', 'Udden');
+    await page.fill('.itemrow [data-k=bait]', 'Tigernötter'); await page.fill('.itemrow [data-k=amount]', '2');
+    await page.click('#eAddItem'); await page.fill('.itemrow:nth-child(2) [data-k=bait]', 'Pellets'); await page.fill('.itemrow:nth-child(2) [data-k=amount]', '1');
+    await page.fill('#e_mwraps', '14'); await page.fill('#e_mmark', 'Kyrktornet');
+    await page.fill('#e_coords', '57.70100, 11.97200'); await page.click('#eCoords'); await W(100);
+    check('koordinater från bait boat', (await page.inputValue('#e_lat')) === '57.701' && (await page.inputValue('#e_lon')) === '11.972', [await page.inputValue('#e_lat'), await page.inputValue('#e_lon')]);
+    await page.click('#eSaveMix'); await W(300);
+    check('blandning sparad', (await page.textContent('#mixArea')).includes('Höstmix'));
+    await page.click('#eSave'); await W(800);
+    check('kortet visar wraps och riktmärke', (await page.textContent('#maskList')).includes('14 wraps mot Kyrktornet'));
+    await page.click('[data-again]'); await W(300);
+    check('snabbruta med dagens datum och förra mängden', (await page.inputValue('#mqDate')) === today && (await page.inputValue('#mqItems .qrow [data-k=amount]')) === '2');
+    await page.fill('#mqItems .qrow [data-k=amount]', '3'); await page.click('#mqSave'); await W(500);
+    check('mäska igen sparar en ny mäskning', (await page.$$('#maskList .mcard')).length === 2 && (await page.textContent('#maskList')).includes('3 kg Tigernötter'));
+    check('plats och wraps följer med', (await page.$$eval('#maskList .mcard', l => l.filter(c => c.textContent.includes('14 wraps')).length)) === 2);
+    // kampanj
+    await page.click('#campNew'); await W(300);
+    await page.fill('#cName', 'Udden inför passet'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Udden');
+    await page.fill('#cStart', add(today, -2)); await page.fill('#cEnd', add(today, 6)); await page.selectOption('#cEvery', '2');
+    await page.click('#mqBody [data-mix]'); await W(200);
+    check('blandning i kampanjen', (await page.inputValue('#cItems .qrow [data-k=bait]')) === 'Tigernötter' && (await page.textContent('#cSum')).includes('5 tillfällen'), await page.textContent('#cSum'));
+    await page.click('#cSave'); await W(400);
+    check('tidigare mäskningar i swimmet räknas, inget att göra idag', (await page.textContent('#campBox')).includes('2 av 5') && !(await page.textContent('#campBox')).includes('Att mäska idag'), (await page.textContent('#campBox')).slice(0, 200));
+    await page.click('[data-cnow]'); await W(300); await page.click('#mqSave'); await W(500);
+    const cb = await page.textContent('#campBox');
+    check('kampanjen räknar mäskningen', cb.includes('3 av 5') && cb.includes('10 kg hittills'), cb.slice(0, 200));
+    await page.click('#campNew'); await W(300); await page.fill('#cName', 'Viken'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Viken');
+    await page.fill('#cStart', today); await page.fill('#cEnd', add(today, 4)); await page.click('#cSave'); await W(400);
+    check('att mäska idag', /Viken[\s\S]*Att mäska idag/.test(await page.textContent('#campBox')));
+    // analys: pass med och utan mäskning
+    const pass = async (date, fish) => { await page.click('[data-tab=pass]'); await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', date);
+      if (fish) { await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); }
+      await page.click('#eSave'); await W(700); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    await pass(today, true); await pass(add(today, 1), true); await pass(add(today, -20), false); await pass(add(today, -25), false);
+    await page.click('[data-tab=mask]'); await W(300);
+    const an = await page.textContent('#maskAnalysis');
+    check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Live-läge under passet'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.fill('#lsSpot', 'Udden'); await page.fill('#lsTarget', 'Karp'); await page.click('#lsGo'); await W(400);
+    check('live-läget öppnas', !(await page.$eval('#liveSheet', e => e.hidden)) && (await page.textContent('#liveSheet')).includes('Kyrkviken'));
+    const big = await page.$eval('.lbtn.fish', e => e.getBoundingClientRect().height);
+    check('stor fiskknapp', big >= 120, big);
+    await page.click('[data-ev=run]'); await W(200); await page.click('[data-ev=lost]'); await W(200);
+    check('räknare för runs och tappade', /1\s*runs/.test(await page.textContent('.livecnt')) && /1\s*tappade/.test(await page.textContent('.livecnt')));
+    await page.click('[data-ev=fish]'); await W(300);
+    check('fiskpanel med målarten vald', (await page.textContent('.livefish')).includes('Fisk kl') && !!(await page.$('[data-lfsp="Karp"].primary')));
+    await page.fill('#lfW', '12,5'); await page.click('#lfDone'); await W(300);
+    check('fisken i loggen', (await page.textContent('.livelog')).includes('Karp 12,5 kg'));
+    await page.click('[data-ev=rig]'); await page.fill('#liTxt', 'Pop-up 15 mm'); await page.click('#liOk'); await W(300);
+    check('riggbyte med text', (await page.textContent('.livelog')).includes('Riggbyte – Pop-up 15 mm'));
+    await page.click('#liveMin'); await W(200);
+    check('knappen visar pågående pass', (await page.textContent('#liveBtn')).includes('Pass pågår'));
+    await page.click('[data-tab=pass]'); await W(200);
+    check('passkortet märkt pågår', (await page.textContent('#list')).includes('pågår'));
+    await page.reload(); await W(800);
+    check('pågående pass finns kvar efter omstart', (await page.textContent('#liveBtn')).includes('Pass pågår'));
+    await page.click('#liveBtn'); await W(300);
+    check('händelserna finns kvar', (await page.$$('.livelog .lev')).length === 4);
+    await page.click('#liveEnd'); await W(500);
+    check('formuläret öppnas ifyllt', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('.catchrow [data-k=weight]')) === '12.5' && (await page.inputValue('#e_end')) !== '');
+    await page.click('#eSave'); await W(900);
+    if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar händelser', (await page.textContent('#viewSheet')).includes('Händelser') && (await page.textContent('#viewSheet')).includes('Tappad fisk')); await page.goBack(); await W(300); }
+    check('passkortet visar runs', (await page.textContent('#list')).includes('1 runs, 1 tappade') && !(await page.textContent('#list')).includes('pågår'));
+    check('knappen tillbaka till Starta pass', (await page.textContent('#liveBtn')).includes('Starta pass'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Omkrets på fisken'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '15,2'); await page.fill('.catchrow [data-k=length]', '88'); await page.fill('.catchrow [data-k=girth]', '79,5');
+    await page.click('#eSave'); await W(900);
+    if (!(await page.$('#viewSheet:not([hidden])'))) await page.click('#list .card:has-text("Kyrkviken")');
+    await W(300);
+    const t = await page.textContent('#viewSheet table');
+    check('omkrets visas i passvyn', t.includes('Omkrets') && t.includes('79,5 cm'), t);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Startsidan Idag och avbryt pass'(b, base) {
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const yr = new Date().getFullYear();
+    fx.passes = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => ({ ...tpl, id: 'id' + i, water: 'Kyrkviken', spot: 'Udden', date: `${yr - 1}-0${5 + (i % 4)}-1${i}`, dateEnd: '', start: '18:00', end: '22:00', target: 'Karp', lat: 57.7, lon: 11.97, sample: false,
+      catches: i % 3 ? [] : [{ id: 'ic' + i, species: 'Karp', weight: 10 + i, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }], weather: { temp: 18, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3 }, photos: [] }));
+    const F4 = path.join(os.tmpdir(), 'metedagboken-fixtures-idag.json'); fs.writeFileSync(F4, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    check('appen öppnas på Idag', !(await page.$eval('#tab-idag', e => e.hidden)) && !!(await page.$('#idStart')));
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F4); await W(900);
+    await page.click('[data-tab=shop]'); await page.fill('#shopIn', 'Tigernötter'); await page.press('#shopIn', 'Enter'); await W(200);
+    await page.click('[data-tab=idag]'); await W(1500);
+    const t = await page.textContent('#idag');
+    check('prognos idag', /Prognos idag[\s\S]*\d+ %/.test(t), t.slice(0, 300));
+    check('inköpslistan', t.includes('1 sak: Tigernötter'));
+    check('senaste passet', t.includes('Senaste passet') && t.includes('Kyrkviken'));
+    check('säsongen', t.includes('Säsongen'));
+    await page.click('[data-go=shop]'); await W(200);
+    check('kortet leder till fliken', !(await page.$eval('#tab-shop', e => e.hidden)));
+    await page.click('[data-tab=idag]'); await page.click('#idStart'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.click('#lsGo'); await W(300);
+    await page.click('[data-ev=fish]'); await page.click('#lfDone'); await W(200);
+    await page.click('#liveMin'); await W(300);
+    check('pågående pass på startsidan', (await page.textContent('#idag')).includes('Pass pågår'));
+    await page.click('#idLive'); await W(300);
+    await page.click('#liveCancel'); await W(500);
+    check('avbrutet pass tas bort', !(await page.textContent('#idag')).includes('Pass pågår') && (await page.textContent('#liveBtn')).includes('Starta pass'));
+    await page.click('[data-tab=pass]'); await W(200);
+    check('inget kvar i passlistan', !(await page.textContent('#list')).includes('pågår') && (await page.$$('#list .card')).length === 10 + (await page.$$eval('#list .card .ex', l => l.filter(e => e.textContent === 'exempel').length)));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Årsrapport och anpassad startsida'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const yr = String(new Date().getFullYear());
+    const pass = async (date, sp, w, water) => { await page.click('#newBtn'); await page.fill('#e_water', water); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', sp); await page.fill('.catchrow [data-k=weight]', w); await page.fill('.catchrow [data-k=bait]', 'Boilie');
+      await page.setInputFiles('.catchrow [data-photo-in]', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow .cph');
+      await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    await pass(yr + '-05-10', 'Karp', '12,5', 'Hemliga sjön'); await pass(yr + '-06-11', 'Karp', '9', 'Hemliga sjön'); await pass(yr + '-06-20', 'Sutare', '3,1', 'Andra sjön');
+    await page.click('[data-tab=stats]'); await W(300);
+    check('knapp för årsrapporten', (await page.textContent('#yrBox')).includes('Mitt fiskeår ' + yr) || new Date().getMonth() === 0);
+    await page.evaluate(y => openYear(y), yr).catch(async () => { await page.click('#yrOpen'); }); await W(1500);
+    const dim = await page.$eval('#yrCanvas', c => [c.width, c.height]);
+    check('story 1080×1920', dim[0] === 1080 && dim[1] === 1920, dim);
+    check('sammanfattning', (await page.textContent('#yrSum')).includes('3 pass, 3 fiskar') && (await page.textContent('#yrSum')).includes('Hemliga sjön'));
+    await page.click('[data-yf=feed]'); await W(1200);
+    check('inlägg 1080×1350', JSON.stringify(await page.$eval('#yrCanvas', c => [c.width, c.height])) === '[1080,1350]');
+    await page.check('#yrHide'); await W(1200);
+    check('dölj vattennamn', !(await page.textContent('#yrSum')).includes('Hemliga sjön'));
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#yrSave')]);
+    const buf = require('fs').readFileSync(await dl.path());
+    check('sparar JPG', dl.suggestedFilename() === `Mitt-fiskear-${yr}.jpg` && buf[0] === 0xFF && buf[1] === 0xD8 && buf.length > 20000, [dl.suggestedFilename(), buf.length]);
+    await page.click('#yrDlg .dlgx'); await W(200);
+    await page.click('[data-tab=stats]'); await W(200);
+    if (await page.$('#yrPlay')) { await page.click('#yrPlay'); await W(500);
+      check('bläddra: story öppnas', !(await page.$eval('#yrStory', e => e.hidden)) && (await page.textContent('#yrStory')).includes('Ditt fiskeår ' + yr));
+      await page.click('.ys-next'); await W(300); check('nästa bild', (await page.textContent('#yrStory')).includes('fiskar'));
+      await page.click('.ys-next'); await W(300); check('årets största med bild', (await page.textContent('#yrStory')).includes('Karp') && (await page.textContent('#yrStory')).includes('12,5 kg') && !!(await page.$('#yrStory .ys-bg')));
+      await page.keyboard.press('Escape'); await W(200); check('stängs med Esc', await page.$eval('#yrStory', e => e.hidden)); }
+    // anpassa startsidan
+    await page.click('[data-tab=installn]'); await W(200);
+    await page.uncheck('[data-idag=shop]'); await page.uncheck('[data-idag=start]'); await W(100);
+    await page.click('[data-tab=idag]'); await W(500);
+    const t = await page.textContent('#idag');
+    check('dolda delar syns inte', !t.includes('Inköpslista') && !(await page.$('#idStart')) && t.includes('Senaste passet'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Vattenföring från SMHI'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    // påhittad station: normalt 10 m³/s, men 3 m³/s i juni 2025 och stigande sista dagarna
+    const rows = []; const d0 = new Date('1995-01-01T12:00:00Z'), d1 = new Date(); let calls = 0;
+    for (let d = new Date(d0); d < d1; d.setUTCDate(d.getUTCDate() + 1)) { const iso = d.toISOString().slice(0, 10);
+      let q = 10 + 4 * Math.sin((d.getUTCMonth() / 12) * 2 * Math.PI); if (iso >= '2025-06-01' && iso <= '2025-06-30') q = 3; if (iso >= '2025-07-01' && iso <= '2025-07-31') q = 25;
+      rows.push(`${iso};${q.toFixed(2)};G;`); }
+    const csv = 'Stationsnamn;StationsId\nTESTÅN;999\n\nDatum (svensk sommartid);Vattenföring (Dygn);Kvalitet;;\n' + rows.join('\n');
+    await ctx.route(/opendata-download-hydroobs\.smhi\.se/, r => { calls++; const u = r.request().url();
+      if (u.endsWith('/parameter/1.json')) return r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ station: [
+        { key: '999', name: 'TESTFORS', catchmentName: 'TESTÅN', latitude: 57.70, longitude: 11.98, active: true },
+        { key: '998', name: 'LÅNGTBORTA', catchmentName: 'NORRÅN', latitude: 65.0, longitude: 20.0, active: true },
+        { key: '997', name: 'NEDLAGD', catchmentName: 'TESTÅN', latitude: 57.70, longitude: 11.97, active: false }] }) });
+      if (u.includes('/station/998/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: { 'access-control-allow-origin': '*' }, body: csv.replace(/;(\d+\.\d+);G;/g, (m, q) => ';' + (q * 2).toFixed(2) + ';G;') });
+      if (u.includes('/station/999/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: { 'access-control-allow-origin': '*' }, body: csv });
+      r.fulfill({ status: 404, body: '' }); });
+    const pass = async (date, fish) => { await page.click('#newBtn'); await page.fill('#e_water', 'Testån'); await page.fill('#e_date', date);
+      if (fish) { await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Havsöring'); }
+      await page.click('#eSave'); await W(700); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); } };
+    for (const [d, f] of [['2025-06-05', true], ['2025-06-12', true], ['2025-06-20', false], ['2025-07-05', false], ['2025-07-15', false], ['2025-09-10', true]]) await pass(d, f);
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(300);
+    check('erbjuder koppling till SMHI', (await page.textContent('#wvFlow')).includes('Koppla till SMHI-station'));
+    await page.click('#wvFlowLink'); await W(500);
+    await page.fill('#wvStQ', 'testån'); await W(200);
+    const opts = await page.$$eval('#wvStList [data-st]', l => l.map(b => b.dataset.st));
+    check('bara aktiva stationer som matchar', JSON.stringify(opts) === '["999"]', opts);
+    await page.click('#wvStList [data-st="999"]'); await W(1200);
+    const t = await page.textContent('#wvFlow');
+    check('flöde nu och jämfört med normalt', /m³\/s/.test(t) && t.includes('% av normalt') && t.includes('TESTFORS'), t.slice(0, 200));
+    check('diagram', !!(await page.$('#wvFlow svg path')));
+    check('fångst vid lågt och högt flöde', /Lågt\s*3\s*67 %/.test(t) && /Högt\s*2\s*0 %/.test(t), t.match(/Flöde[\s\S]{0,200}/)?.[0]);
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Testån") >> nth=-1'); await W(300);
+    check('passvyn visar flödet', /Vattenföring passdagen: 3 m³\/s \(lågt/.test(await page.textContent('#viewSheet')), (await page.textContent('#viewSheet')).match(/Vattenföring[^\n]{0,80}/)?.[0]);
+    await page.goBack(); await W(300);
+    await page.click('[data-tab=idag]'); await W(800);
+    check('startsidan visar flödet', (await page.textContent('#idag')).includes('Vattenföring · Testån'));
+    await page.click('[data-tab=pass]'); await page.click('#newBtn'); await page.fill('#e_water', 'Testån'); await page.fill('#e_spot', 'Nedre'); await page.fill('#e_date', '2025-06-08'); await page.click('#eSave'); await W(700);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(800);
+    check('station per swim listas', (await page.textContent('#wvFlow')).includes('Station per swim') && (await page.textContent('.swstrow')).includes('Samma som vattnet'));
+    await page.click('[data-swst="Nedre"]'); await W(600);
+    check('karta med stationer', !(await page.$eval('#wvStMap', e => e.hidden)));
+    await page.click('#wvStList [data-st="998"]'); await W(1200);
+    check('swimmet har egen station', (await page.textContent('.swstrow')).includes('SMHI LÅNGTBORTA'));
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Nedre")'); await W(300);
+    check('passet i swimmet räknas mot swimmets station', /Vattenföring passdagen: 6 m³\/s[\s\S]*LÅNGTBORTA/.test(await page.textContent('#viewSheet')), (await page.textContent('#viewSheet')).match(/Vattenföring[^\n]{0,120}/)?.[0]);
+    await page.goBack(); await W(300);
+    await page.click('[data-tab=pass]'); await page.click('#newBtn'); await page.fill('#e_water', 'Testån'); await page.fill('#e_date', '2025-07-20'); await page.click('#eSave'); await W(700);
+    if (!(await page.$('#viewSheet:not([hidden])'))) await page.locator('#list .card', { has: page.locator('.dblock b', { hasText: /^20$/ }) }).filter({ hasText: 'Testån' }).first().click();
+    await W(1200);
+    check('nytt pass får flödet direkt i passvyn', /Vattenföring passdagen: 25 m³\/s \(högt/.test(await page.textContent('#viewSheet')), (await page.textContent('#viewSheet')).match(/Vattenföring[^\n]{0,80}/)?.[0]);
+    await page.goBack(); await W(300);
+    const before = calls; await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(600);
+    check('data sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Vädret dagarna före och vind mot swimmet'(b, base) {
+    wxOpts.dir = 270; // västlig vind hela tiden
+    try {
+      const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly), now = new Date().toISOString();
+      const sw = (name, lon) => ({ id: 'sw-' + name, kind: 'swim', water: 'Vindsjön', name, lat: 57.700, lon, notes: '', photos: [], updatedAt: now });
+      const ps = [];
+      for (let i = 0; i < 8; i++) { const east = i < 5; ps.push({ ...tpl, id: 'vs' + i, water: 'Vindsjön', spot: east ? 'Östra' : 'Västra', date: `2025-0${5 + (i % 4)}-1${i}`, dateEnd: '', start: '18:00', end: '22:00', target: 'Karp', lat: 57.700, lon: east ? 11.975 : 11.965, sample: false, photos: [], weather: null,
+        catches: east && i % 2 === 0 ? [{ id: 'vc' + i, species: 'Karp', weight: 10, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }] : [] }); }
+      fx.passes = [sw('Östra', 11.975), sw('Västra', 11.965), ...ps];
+      const F5 = path.join(os.tmpdir(), 'metedagboken-fixtures-vind.json'); fs.writeFileSync(F5, JSON.stringify(fx));
+      const { ctx, page } = await newApp(b, base, null, { import: false });
+      await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F5); await W(4000);
+      await page.click('[data-tab=pass]'); await page.locator('#list .card', { has: page.locator('.dblock b', { hasText: /^10$/ }) }).filter({ hasText: 'Vindsjön' }).first().click(); await W(500);
+      const t = await page.textContent('#viewSheet');
+      check('dagarna före visas', t.includes('Dagarna före') && (await page.$$('#viewSheet .preday')).length === 3, t.match(/Dagarna före[\s\S]{0,200}/)?.[0]);
+      check('västlig vind som blåste mot östra swimmet', /Västlig vind 3 dagar i rad[^·]*blåste mot ditt swim/.test(t), t.match(/Västlig[^\n]{0,120}/)?.[0]);
+      check('vindpil', !!(await page.$('#viewSheet .warr')));
+      await page.goBack(); await W(300);
+      await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Vindsjön"] td:first-child'); await W(500);
+      const v = await page.textContent('#viewSheet');
+      check('statistik mot och från swimmet', /Vind mot swimmet\s*5\s*60 %/.test(v) && /Vind från swimmet\s*3\s*0 %/.test(v), v.match(/Vinden dagarna före[\s\S]{0,400}/)?.[0]);
+      await page.click('#viewSheet [data-close]'); await W(300);
+      await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Vindsjön'); await page.press('#lsWater', 'Tab'); await page.fill('#lsSpot', 'Östra'); await page.press('#lsSpot', 'Tab'); await W(800);
+      const r = await page.textContent('#lsRecent');
+      check('senaste dagarna när passet startas', r.includes('Senaste dagarna vid Vindsjön') && /blåste mot ditt swim/.test(r) && (await page.$$('#lsRecent .preday')).length === 3, r.slice(0, 200));
+      await page.fill('#lsSpot', 'Västra'); await page.press('#lsSpot', 'Tab'); await W(600);
+      check('byter när swimmet byts', /blåste från ditt swim/.test(await page.textContent('#lsRecent')));
+      await page.click('#lsGo'); await W(800);
+      check('i live-läget', (await page.textContent('#liveRecent')).includes('Senaste dagarna vid Vindsjön'));
+      check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    } finally { wxOpts.dir = null; }
+  },
+  async 'Vikter visas exakt'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Färna'); await page.fill('.catchrow [data-k=weight]', '2,675'); await page.click('#eSave'); await W(800);
+    check('passkortet visar 2,675 kg', (await page.textContent('#list')).includes('2,675 kg'));
+    await page.click('[data-tab=rekord]'); await W(200);
+    check('rekordet visar 2,675 kg', (await page.textContent('#pbTable')).includes('2,675 kg'));
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Provån"] td:first-child'); await W(300);
+    check('vattendragsöversikten visar 2,675 kg', (await page.textContent('#viewSheet .wv-kpis')).includes('2,675 kg'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Fel, tips och önskemål'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=sync]'); await W(200);
+    const href = await page.getAttribute('#fbGroup', 'href');
+    check('länk till Facebook-gruppen', href === 'https://www.facebook.com/groups/912973525177235', href);
+    check('gruppens namn visas', (await page.textContent('#tab-sync')).includes('Metedagboken – Testning och diskussion'));
+    await page.click('#fbCopy'); await W(200);
+    const t = await page.$$eval('.toast', x => x.map(e => e.textContent).join(' '));
+    const ver = (await page.textContent('#appVer')).match(/Appversion (\S+)/)[1];
+    check('kopierad info innehåller appversion', t.includes('Metedagboken ' + ver), t);
+    check('utvecklarinställningar dolda för användare', await page.$eval('#cidBox', e => e.hidden));
+    await page.goto(page.url().split('?')[0] + '?admin'); await W(500); await page.click('[data-tab=sync]'); await W(200);
+    check('utvecklarinställningar syns med ?admin', await page.$eval('#cidBox', e => !e.hidden));
+    await page.goto(page.url().split('?')[0] + '?admin=0'); await W(500);
+    check('?admin=0 döljer dem igen', await page.$eval('#cidBox', e => e.hidden));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Synk via Dropbox'(b, base) { await cloudScenario(b, base, 'dropbox'); },
+  async 'Synk via OneDrive'(b, base) { await cloudScenario(b, base, 'onedrive'); },
+  async 'Mobil: inget hamnar utanför skärmen'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { viewport: { width: 375, height: 800 }, ctx: { isMobile: true, hasTouch: true } });
+    const over = [];
+    for (const t of ['pass', 'mask', 'shop', 'album', 'prognos', 'stats', 'vatten', 'rekord', 'sync', 'installn']) {
+      await page.click(`[data-tab=${t}]`); await W(250);
+      const sw = await page.evaluate(() => document.documentElement.scrollWidth); if (sw > 376) over.push(t + ':' + sw);
+    }
+    check('ingen sidled-scroll på någon flik', !over.length, over);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+};
+
+// Dropbox och OneDrive: inloggning via omdirigering, synk mellan två enheter, krock och tyst förnyelse av inloggningen
+async function cloudScenario(b, base, prov) {
+  const { createCloud, setupDropbox, setupOneDrive } = require('./mock');
+  const cloud = createCloud(), name = prov === 'dropbox' ? 'Dropbox' : 'OneDrive';
+  const open = async (doImport) => {
+    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' });
+    await setup(ctx, createDrive()); await (prov === 'dropbox' ? setupDropbox : setupOneDrive)(ctx, cloud);
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
+    await page.addInitScript(() => { localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'); localStorage.setItem('fd_dbxkey', 'test-dbx-key'); localStorage.setItem('fd_odid', 'test-od-id'); });
+    await page.goto(base + '/index.html'); await W(400);
+    if (doImport) { await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', FIX); await W(900); }
+    await page.click('[data-tab=sync]'); await W(200);
+    await page.click(`[data-prov="${prov}"]`); await W(200);
+    await Promise.all([page.waitForURL(u => u.toString().startsWith(base), { timeout: 15000 }).catch(() => {}), page.click('#sNow')]);
+    await W(3000);
+    return { ctx, page };
+  };
+  const A = await open(true);
+  check(`${name}: inloggning via omdirigering`, (await A.page.textContent('#syncBox')).includes('Inloggad med ' + name), await A.page.textContent('#syncBox'));
+  check(`${name}: adressen städad efter inloggning`, !A.page.url().includes('code='), A.page.url());
+  check(`${name}: dagboken sparad i molnet`, (cloud.json() || { passes: [] }).passes.length === fixtures().passes.length);
+  const B = await open(false);
+  check(`${name}: andra enheten fick passen`, (await B.page.textContent('#totals')).startsWith(String(fixtures().passes.length)), await B.page.textContent('#totals'));
+  cloud.hooks.onGet = f => { if (f.name !== 'fiskedagbok.json') return; cloud.hooks.onGet = null; const j = JSON.parse(f.body.toString());
+    j.passes.push({ id: 'other-' + prov, date: '2025-08-08', water: 'Annan enhet', catches: [], photos: [], updatedAt: new Date().toISOString() }); f.body = Buffer.from(JSON.stringify(j)); f.rev++; };
+  await A.page.click('[data-tab=pass]'); await A.page.click('#newBtn'); await A.page.fill('#e_water', 'Krock ' + name); await A.page.click('#eSave'); await W(2500);
+  const j = cloud.json();
+  check(`${name}: krock hanteras, båda ändringarna finns`, j.passes.some(p => p.water === 'Krock ' + name) && j.passes.some(p => p.id === 'other-' + prov));
+  check(`${name}: daglig säkerhetskopia`, cloud.names().some(n => n.startsWith('fiskedagbok-backup-')));
+  cloud.tokens.clear(); await A.page.evaluate(p => localStorage.setItem(p === 'dropbox' ? 'fd_dbx_exp' : 'fd_od_exp', '0'), prov);
+  await A.page.click('#newBtn'); await A.page.fill('#e_water', 'Efter förnyelse ' + name); await A.page.click('#eSave'); await W(2500);
+  check(`${name}: inloggningen förnyas utan att fråga`, cloud.refreshes > 0 && cloud.json().passes.some(p => p.water === 'Efter förnyelse ' + name), cloud.refreshes);
+  check(`${name}: inga sidfel`, !A.page.errors.length && !B.page.errors.length, [...A.page.errors, ...B.page.errors]);
+  await A.ctx.close(); await B.ctx.close();
+}
+
+(async () => {
+  const only = process.argv.slice(2).join(' ').toLowerCase();
+  const srv = await serve(); const base = 'http://localhost:' + srv.address().port;
+  const browser = await chromium.launch();
+  for (const [name, fn] of Object.entries(scenarios)) {
+    if (only && !name.toLowerCase().includes(only)) continue;
+    console.log('\n' + name);
+    try { await fn(browser, base); } catch (e) { check('kördes utan krasch', false, e.message.split('\n')[0]); }
+  }
+  await browser.close(); srv.close();
+  console.log(`\n${pass} godkända, ${fail} misslyckade` + (fail ? ':\n - ' + failures.join('\n - ') : ''));
+  process.exit(fail ? 1 : 0);
+})();

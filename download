@@ -1,0 +1,5 @@
+node_modules/
+# Personliga exportfiler och säkerhetskopior ska aldrig upp i det publika repot
+*-import*.json
+fiskedagbok-*.json
+metedagboken-*.json
