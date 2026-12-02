@@ -3,7 +3,7 @@
 'use strict';
 const http = require('http'), fs = require('fs'), path = require('path'), os = require('os');
 const { chromium } = require('playwright');
-const { setup, createDrive, PNG, wxOpts } = require('./mock');
+const { setup, createDrive, PNG } = require('./mock');
 const { fixtures } = require('./fixtures');
 
 const ROOT = path.join(__dirname, '..');
@@ -890,38 +890,6 @@ const scenarios = {
     const before = calls; await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(600);
     check('data sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
-  },
-  async 'Vädret dagarna före och vind mot swimmet'(b, base) {
-    wxOpts.dir = 270; // västlig vind hela tiden
-    try {
-      const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly), now = new Date().toISOString();
-      const sw = (name, lon) => ({ id: 'sw-' + name, kind: 'swim', water: 'Vindsjön', name, lat: 57.700, lon, notes: '', photos: [], updatedAt: now });
-      const ps = [];
-      for (let i = 0; i < 8; i++) { const east = i < 5; ps.push({ ...tpl, id: 'vs' + i, water: 'Vindsjön', spot: east ? 'Östra' : 'Västra', date: `2025-0${5 + (i % 4)}-1${i}`, dateEnd: '', start: '18:00', end: '22:00', target: 'Karp', lat: 57.700, lon: east ? 11.975 : 11.965, sample: false, photos: [], weather: null,
-        catches: east && i % 2 === 0 ? [{ id: 'vc' + i, species: 'Karp', weight: 10, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }] : [] }); }
-      fx.passes = [sw('Östra', 11.975), sw('Västra', 11.965), ...ps];
-      const F5 = path.join(os.tmpdir(), 'metedagboken-fixtures-vind.json'); fs.writeFileSync(F5, JSON.stringify(fx));
-      const { ctx, page } = await newApp(b, base, null, { import: false });
-      await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F5); await W(4000);
-      await page.click('[data-tab=pass]'); await page.locator('#list .card', { has: page.locator('.dblock b', { hasText: /^10$/ }) }).filter({ hasText: 'Vindsjön' }).first().click(); await W(500);
-      const t = await page.textContent('#viewSheet');
-      check('dagarna före visas', t.includes('Dagarna före') && (await page.$$('#viewSheet .preday')).length === 3, t.match(/Dagarna före[\s\S]{0,200}/)?.[0]);
-      check('västlig vind som blåste mot östra swimmet', /Västlig vind 3 dagar i rad[^·]*blåste mot ditt swim/.test(t), t.match(/Västlig[^\n]{0,120}/)?.[0]);
-      check('vindpil', !!(await page.$('#viewSheet .warr')));
-      await page.goBack(); await W(300);
-      await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Vindsjön"] td:first-child'); await W(500);
-      const v = await page.textContent('#viewSheet');
-      check('statistik mot och från swimmet', /Vind mot swimmet\s*5\s*60 %/.test(v) && /Vind från swimmet\s*3\s*0 %/.test(v), v.match(/Vinden dagarna före[\s\S]{0,400}/)?.[0]);
-      await page.click('#viewSheet [data-close]'); await W(300);
-      await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Vindsjön'); await page.press('#lsWater', 'Tab'); await page.fill('#lsSpot', 'Östra'); await page.press('#lsSpot', 'Tab'); await W(800);
-      const r = await page.textContent('#lsRecent');
-      check('senaste dagarna när passet startas', r.includes('Senaste dagarna vid Vindsjön') && /blåste mot ditt swim/.test(r) && (await page.$$('#lsRecent .preday')).length === 3, r.slice(0, 200));
-      await page.fill('#lsSpot', 'Västra'); await page.press('#lsSpot', 'Tab'); await W(600);
-      check('byter när swimmet byts', /blåste från ditt swim/.test(await page.textContent('#lsRecent')));
-      await page.click('#lsGo'); await W(800);
-      check('i live-läget', (await page.textContent('#liveRecent')).includes('Senaste dagarna vid Vindsjön'));
-      check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
-    } finally { wxOpts.dir = null; }
   },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);

@@ -8,7 +8,6 @@ Metedagboken – loggboken för specimen- och karpmetare. Körs i webbläsaren (
 - **Live-läge**: starta passet vid vattnet och logga fisk, runs, tappade fiskar, mäskning, riggbyten och anteckningar med stora knappar. Passet sparas löpande och fylls i automatiskt när det avslutas.
 - **Fångst**: art, antal, längd, vikt, dag och tid, bete, wraps och riktmärke (med bild från kastplatsen och markering), notering och flera bilder per fisk.
 - **Väder i efterhand** från Open-Meteo för passets tid och plats (historik från 1940), plus månfas.
-- **Vädret dagarna före**: temperatur, vind, regn och tryck de tre dagarna före passet, och om vinden legat på mot swimmet (kräver utmarkerade swims eller djupkarta). Statistik per vatten för vind mot, längs och från swimmet.
 - **Swims**: markera en punkt eller ett område på satellitkartan, med bilder och beskrivning. Slå ihop swims genom att dra dem till varandra.
 - **Mäskning**: datum och tid, beten och mängder, metod, wraps och riktmärke, koordinater (bait boat/GPS), karta och bilder. Mäska igen med en knapptryckning, sparade blandningar, mäskningskampanjer med påminnelse om när det är dags, och analysen "Ger mäskningen något?". Kopplas till passen efteråt.
 - **Vattendrag**: översikt med karta, swims, pass och klickbara nyckeltal.
