@@ -891,6 +891,34 @@ const scenarios = {
     check('data sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Vattenföring dagarna före och tips om station'(b, base) {
+    const rows = []; for (let d = new Date('1995-01-01T12:00:00Z'); d < new Date(); d.setUTCDate(d.getUTCDate() + 1)) { const iso = d.toISOString().slice(0, 10);
+      let q = 10; if (iso >= '2025-06-01' && iso <= '2025-06-30') q = 3; if (iso >= '2025-07-01' && iso <= '2025-07-31') q = 25; rows.push(`${iso};${q.toFixed(2)};G;`); }
+    const csv = 'Stationsnamn;StationsId\nTESTÅN;999\n\nDatum;Vattenföring (Dygn);Kvalitet;;\n' + rows.join('\n');
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    fx.passes = [{ ...tpl, id: 'tf1', water: 'Testån', spot: '', date: '2025-07-02', dateEnd: '', start: '06:00', end: '10:00', target: 'Havsöring', lat: 57.701, lon: 11.981, sample: false, photos: [], weather: null, catches: [] }];
+    const F = path.join(os.tmpdir(), 'metedagboken-fixtures-flode.json'); fs.writeFileSync(F, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await ctx.route(/opendata-download-hydroobs\.smhi\.se/, r => { const u = r.request().url(), H = { 'access-control-allow-origin': '*' };
+      if (u.endsWith('/parameter/1.json')) return r.fulfill({ contentType: 'application/json', headers: H, body: JSON.stringify({ station: [{ key: '999', name: 'TESTFORS', catchmentName: 'TESTÅN', latitude: 57.70, longitude: 11.98, active: true }] }) });
+      if (u.includes('/station/999/')) return r.fulfill({ contentType: 'text/csv', headers: H, body: csv });
+      r.fulfill({ status: 404, body: '' }); });
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', F); await W(3000);
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Testån")'); await W(1500);
+    const h = await page.textContent('#flowHint');
+    check('tips när en SMHI-station ligger nära', h.includes('SMHI mäter vattenföringen i Testån') && h.includes('TESTFORS'), h);
+    await page.click('#flowHint button'); await W(800);
+    check('öppnar vattnet och stationsväljaren', !!(await page.$('#wvStList [data-st="999"]')));
+    await page.click('#wvStList [data-st="999"]'); await W(1200);
+    await page.click('#viewSheet [data-close]'); await W(1500);
+    check('tillbaka till passet', (await page.textContent('#viewSheet h1, #viewSheet h2')).includes('Testån'));
+    const t = await page.textContent('#viewSheet');
+    check('flöde i rutan under passet', /25 m³\/s\s*vattenföring, högt/.test(t), t.match(/[\d,]+ m³\/s\s*vattenföring[^\n]{0,60}/)?.[0]);
+    check('flöde per dag före', (await page.$$eval('#viewSheet .preflow', l => l.map(e => e.textContent.trim()))).join('|') === '3 m³/s|3 m³/s ↗|25 m³/s', await page.$$eval('#viewSheet .preflow', l => l.map(e => e.textContent)));
+    check('sammanfattning av flödet', /vattenföringen steg 733 %/.test(t), t.match(/Dagarna före[\s\S]{0,160}/)?.[0]);
+    check('inget tips när station finns', !(await page.textContent('#flowHint')).trim());
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vädret dagarna före och vind mot swimmet'(b, base) {
     wxOpts.dir = 270; // västlig vind hela tiden
     try {

@@ -25,6 +25,10 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07c',punkter:[
+    '<b>Vattenföring dagarna före</b>: i rinnande vatten visas flödet för varje dag före passet, och om det steg eller sjönk inför passet. Det syns också när du startar ett pass.',
+    'Fiskar du i en å eller älv där SMHI mäter flödet får du ett tips i passet om att koppla vattnet till mätstationen.',
+  ]},
   {id:'2026-12-07b',punkter:[
     '<b>Senaste dagarnas väder</b> visas också när du startar ett pass och i live-läget, så du ser hur vinden legat på innan du väljer swim.',
   ]},
@@ -816,11 +820,16 @@ function preTxt(p){const S=preSummary(p);if(!S)return '';const parts=[];
   if(S.rain>=1)parts.push(`${fmt(S.rain,0)} mm regn`);if(Math.abs(S.dp)>=4)parts.push(`trycket ${S.dp>0?'steg':'föll'} ${fmt(Math.abs(S.dp),0)} hPa`);if(S.tt!=null&&Math.abs(S.tt)>=3)parts.push(`${S.tt>0?'varmare':'kallare'} (${S.tt>0?'+':''}${fmt(S.tt,0)}°)`);
   return parts.join(' · ')}
 const arrow=d=>d==null?'':`<span class="warr" style="transform:rotate(${Math.round(d+180)}deg)" title="Vind från ${dirWord(d)}">↑</span>`;
+function flowPreTxt(p){const fp=p.flow&&p.flow.pre;if(!fp)return '';const ds=Object.keys(fp).sort();if(!ds.length||p.flow.q==null)return '';
+  const q0=fp[ds[0]],ch=q0?(p.flow.q-q0)/q0*100:0;return Math.abs(ch)<8?'vattenföringen stabil':`vattenföringen ${ch>0?'steg':'sjönk'} ${fmt(Math.abs(ch),0)} %`}
 function preBox(p){const pre=p.weather&&p.weather.pre;if(!pre||!pre.length)return '';const dl=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.getDate()+'/'+(x.getMonth()+1)};
-  return `<h3 style="font-size:20px;margin-top:18px">Dagarna före</h3><p class="sub" style="margin:2px 0 8px">${preTxt(p)}</p>
+  const fp=p.flow&&p.flow.pre||{},ft=flowPreTxt(p);
+  const fl=d=>{const q=fp[d.date];if(q==null)return '';const nx=fp[addDays(d.date,1)]??(addDays(d.date,1)===p.date?p.flow.q:null);
+    const tr=nx==null?'':nx>q*1.04?' ↗':nx<q*.96?' ↘':'';return `<span class="preflow">${fq(q)} m³/s${tr}</span>`};
+  return `<h3 style="font-size:20px;margin-top:18px">Dagarna före</h3><p class="sub" style="margin:2px 0 8px">${preTxt(p)}${ft?' · '+ft:''}</p>
    <div class="pregrid">${pre.map((d,k)=>`<div class="preday"><span class="sub">${pre.length-k} ${pre.length-k===1?'dag':'dagar'} före<br>${esc(dl(d.date))}</span><b>${fmt(d.tmin,0)}–${fmt(d.tmax,0)}°</b><span>${esc(WMO[d.code]||'')}</span>
      <span class="prewind">${arrow(d.dir)} ${fmt(d.wind,0)} m/s ${esc(compass(d.dir))}${d.gust>d.wind+3?` <span class="sub">(byar ${fmt(d.gust,0)})</span>`:''}</span>
-     <span class="sub">${d.precip>=.2?fmt(d.precip,1)+' mm · ':''}${fmt(d.pressure,0)} hPa${d.dp!=null&&Math.abs(d.dp)>=2?(d.dp>0?' ↗':' ↘'):''}</span></div>`).join('')}</div>`}
+     <span class="sub">${d.precip>=.2?fmt(d.precip,1)+' mm · ':''}${fmt(d.pressure,0)} hPa${d.dp!=null&&Math.abs(d.dp)>=2?(d.dp>0?' ↗':' ↘'):''}</span>${fl(d)}</div>`).join('')}</div>`}
 /* Senaste dagarnas väder vid ett vatten, för start av pass och live-läget */
 const recentCache=new Map();
 function waterPos(w,spot){const s=spot?findSwim(w,spot):null;if(s&&s.lat!=null)return {lat:+s.lat,lon:+s.lon};
@@ -834,6 +843,7 @@ async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return
   el.innerHTML='<p class="sub">Hämtar vädret de senaste dagarna…</p>';
   try{const pre=await recentPre(w,spot);if(!pre||!pre.length){el.innerHTML='';return}
     const fake={water:w,spot,date:todayStr(),weather:{pre}};
+    const st=stationFor(w,spot);if(st&&st.id){try{const days=await flowSeries(st.id),last=days[days.length-1];if(last&&last[0]>=addDays(todayStr(),-4)){const pf=preFlow(days,todayStr());fake.flow={q:flowAt(days,addDays(todayStr(),-1))??last[1],pre:pf}}}catch{}}
     el.innerHTML=preBox(fake).replace('>Dagarna före<','>Senaste dagarna vid '+esc(w)+'<').replace(/före<br>/g,'sedan<br>')}
   catch{el.innerHTML='<p class="sub">Kunde inte hämta vädret de senaste dagarna. Är du uppkopplad?</p>'}}
 
@@ -876,15 +886,17 @@ function flowInfo(days,date){const q=flowAt(days,date);if(q==null)return null;co
   const cls=!n?null:q<n.p25?'lågt':q>n.p75?'högt':'normalt';const tr=q3==null?null:q>q3*1.08?'stigande':q<q3*.92?'sjunkande':'stabilt';
   return {q,cls,tr,pct:n?Math.round(q/n.med*100):null,med:n?n.med:null}}
 const flowTxt=f=>f?`${fmt(f.q,f.q<10?2:1)} m³/s${f.cls?` (${f.cls}${f.pct!=null?', '+f.pct+' % av normalt':''})`:''}${f.tr?', '+f.tr:''}`:'';
-/* Sparar flödet på passen i ett vatten så att det syns i passvyn och statistiken */
+/* Flödet de tre dagarna före ett datum, {datum: m³/s} */
+function preFlow(days,date){const o={};for(let k=3;k>=1;k--){const d=addDays(date,-k),q=flowAt(days,d);if(q!=null)o[d]=q}return o}
+const fq=q=>fmt(q,q<10?2:1);
 /* Station för ett pass: swimmets egen station om den är vald, annars vattnets */
 function stationFor(w,spot){const wi=winfo(w);if(!wi)return null;const o=spot&&wi.swims?Object.entries(wi.swims).find(([k])=>normS(k)===normS(spot)):null;
   return o?{id:o[1].station,name:o[1].stationName,swim:o[0]}:{id:wi.station,name:wi.stationName}}
 /* Sparar flödet på passen i ett vatten så att det syns i passvyn och statistiken */
 async function fillPassFlow(w){let n=0;const now=new Date().toISOString(),cache=new Map();
-  for(const p of passes.filter(x=>normS(x.water)===normS(w)&&!x.pbOnly&&!x.live)){const st=stationFor(w,p.spot);if(!st||(p.flow&&p.flow.station===st.id))continue;
+  for(const p of passes.filter(x=>normS(x.water)===normS(w)&&!x.pbOnly&&!x.live)){const st=stationFor(w,p.spot);if(!st||(p.flow&&p.flow.station===st.id&&p.flow.pre))continue;
     let days=cache.get(st.id);if(!days){try{days=await flowSeries(st.id)}catch{continue}cache.set(st.id,days)}
-    const f=flowInfo(days,p.date);if(!f)continue;p.flow={station:st.id,stationName:st.name,q:f.q,cls:f.cls,tr:f.tr,pct:f.pct};p.updatedAt=now;await put('passes',p);n++}
+    const f=flowInfo(days,p.date);if(!f)continue;p.flow={station:st.id,stationName:st.name,q:f.q,cls:f.cls,tr:f.tr,pct:f.pct,pre:preFlow(days,p.date)};p.updatedAt=now;await put('passes',p);n++}
   if(n){refresh();autoSync()}return n}
 function flowSvg(days,from,to,list){const pts=days.filter(([d])=>d>=from&&d<=to);if(pts.length<5)return '';
   const W=640,Hh=150,ml=40,mb=22,t0=new Date(from).getTime(),t1=new Date(to).getTime(),X=d=>ml+(new Date(d).getTime()-t0)/(t1-t0)*(W-ml-8);
@@ -2769,6 +2781,7 @@ function openView(id,back,hl){
       <div><h3 style="font-size:24px">Väder</h3>
         ${p.wxNote||p.waterTemp!=null?`<p style="margin:6px 0">${p.waterTemp!=null?`<b>Vattentemp ${fmt(p.waterTemp)}°</b>${p.wxNote?' · ':''}`:''}${esc(p.wxNote||'')}</p>`:''}
         ${w?wxBox(w,p):`<p class="sub">${p.lat!=null?'Väder är inte hämtat. Öppna Redigera och tryck Hämta väder.':'Lägg till plats för passet så hämtas väder automatiskt.'}</p>`}
+        <div id="flowHint"></div>
         ${w&&w.pre?preBox(p):w&&p.lat!=null?'<p class="sub" id="preLoading">Hämtar vädret dagarna före…</p>':''}
       </div>
     </div>
@@ -2784,9 +2797,14 @@ function openView(id,back,hl){
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
     const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});
-  {const q=passes.find(x=>x.id===id);if(q&&!q.flow&&!q.pbOnly&&winfo(q.water)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!winfo(q.water)&&navigator.onLine!==false)flowHint(q).then(h=>{const el=$('#flowHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvFlowLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&winfo(q.water)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&q.weather&&!q.weather.pre&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
 }
+/* Finns en SMHI-station för vattenföring inom 4 km från vattnet är det troligen ett rinnande vatten */
+async function flowHint(p){const pos=waterPos(p.water,p.spot);if(!pos)return '';const st=await smhiStationList();
+  const near=st.map(s=>({s,d:distM(pos,{lat:s.lat,lon:s.lon})})).sort((a,b)=>a.d-b.d)[0];if(!near||near.d>4000)return '';
+  return `<div class="flowhint"><span>💧 SMHI mäter vattenföringen i ${esc(near.s.river?near.s.river[0]+near.s.river.slice(1).toLowerCase():'närheten')} (${esc(near.s.name)}, ${fmt(near.d/1000,1)} km bort). Koppla ${esc(p.water)} till en station så syns flödet här, under passet och dagarna före.</span><button type="button" class="btn small">Koppla</button></div>`}
 function wxBox(w,p){
   return `<div class="wxbox"><div class="wxgrid">
     <div><b>${fmt(w.temp,0)}°</b><span>${esc(WMO[w.code]||'')}, ${fmt(w.tmin,0)}–${fmt(w.tmax,0)}°</span></div>

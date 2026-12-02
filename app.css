@@ -74,6 +74,10 @@ body.has-tl #list{padding-right:96px}
 .markdlg{max-width:720px}
 .flowbox{margin:6px 0 10px}
 .lsrecent{margin-top:12px}
+.preflow{color:var(--lake2);font-size:13px}
+.preflow::before{content:'💧 '}
+.flowhint{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:14px}
+.flowhint .btn{flex:none}
 .lsrecent h3,.liverecent h3{font-size:18px!important;margin:6px 0 2px!important}
 .liverecent{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .liverecent summary{cursor:pointer;font-weight:600}
