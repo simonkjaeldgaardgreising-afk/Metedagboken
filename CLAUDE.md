@@ -1,0 +1,55 @@
+# Metedagboken – arbetsanteckningar för Claude
+
+Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdaterad: när en ny version släpps, uppdatera "Läget nu" och "Idéer".
+
+## Om projektet
+- PWA (loggbok) för karp- och specimenmetare. Publiceras med GitHub Pages från `main`, mappen roten.
+- Ägaren är svensk. **All text i appen och alla svar ska vara på svenska.** Svara kort och konkret.
+- Ingen server. Data ligger i webbläsaren (IndexedDB) och synkas till användarens egen Google Drive eller Dropbox. Ägaren vill inte ha GDPR-ansvar, så ingen egen server och ingen hantering av andras data.
+- Sidan ska inte synas i sökmotorer (meta `noindex, nofollow`).
+- Återkoppling går via Facebook-gruppen "Metedagboken – Testning och diskussion", inte GitHub.
+
+## Arbetssätt
+- Gör ändringen, testa, höj versionen, uppdatera ändringsloggen och pusha direkt till `main`. Ägaren laddar inte längre upp filer för hand.
+- Ta en sak i taget och kontrollera efteråt att inget annat gått sönder.
+- Bygg inga nya funktioner utan ägarens klartecken. Idéer sparas i listan längre ner.
+- **Lägg aldrig exportfiler, säkerhetskopior eller personlig data i repot** (se `.gitignore`).
+- Ingen data som bygger på antaganden eller uppskattningar (till exempel beräknad vattentemperatur). Bara uppmätt eller officiell data.
+- AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
+
+## Version och ändringslogg
+- Versionen står på fyra ställen: tre gånger i `index.html` (Appversion-texten samt `?v=` på `app.js` och `app.css`) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Byt alla med `sed`.
+- Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
+
+## Tester
+- `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Alla tester ska vara gröna före push.
+- `tests/mock.js` innehåller låtsas-API:er för Open-Meteo, Drive och Dropbox. `wxOpts.dir` styr vindriktningen. Övriga externa tjänster mockas med `ctx.route` i testet.
+- Kontrollera utseendet med skärmdumpar i mobilbredd (390 px) och datorbredd.
+
+## Struktur
+- `index.html`, `app.js` (all logik, cirka 3 500 rader), `app.css`, `sw.js` (offline-cache) och `manifest.webmanifest`.
+- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `LICENSE-anthropic-sdk.txt`.
+- Alla poster ligger i IndexedDB-lagret `passes` och skiljs åt med `kind`:
+  - pass (ingen `kind`), `swim`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `settings`
+  - Raderade poster sparas som `{id,deleted,updatedAt}` så att raderingen följer med i synken.
+- Inställningar per enhet ligger i localStorage `fd_prefs`.
+- Externa källor:
+  - Open-Meteo (väder i efterhand och prognos; dagarna före hämtas med start 3 dagar före passet)
+  - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
+  - Leaflet 1.9.4 från unpkg
+
+## Läget nu (version 2026-12-07c)
+- Senast tillagt: vattenföring per dag i "Dagarna före", tips om att koppla vattnet till en SMHI-station när en station ligger inom 4 km, och flöde i senaste dagarnas väder när man startar ett pass och i live-läget.
+- Utrett:
+  - SMHI:s mätningar av vattentemperatur i vattendrag lades ner senast 2003.
+  - SMHI:s modellerade värden (Vattenwebb, S-HYPE) slutar 2024-12-31.
+  - Vattenstånd mäts bara på 10 platser, mest stora sjöar.
+  - Därför finns ingen automatisk vattentemperatur.
+
+## Idéer (bygg inte utan klartecken)
+- Mål för året, satta vid årsskiftet.
+- Förråd (lager) för mäskning.
+- Planering i säsongshjulet.
+- Sportfiskarnas storfiskdata i säsongshjulet, om de svarar ja. Bara de senaste 20 åren.
+- Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
+- Dela erfarenheter från ett vatten med andra. Nej tills vidare.

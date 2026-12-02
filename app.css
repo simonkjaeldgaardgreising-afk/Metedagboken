@@ -73,6 +73,20 @@ body.has-tl #list{padding-right:96px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .markdlg{max-width:720px}
 .flowbox{margin:6px 0 10px}
+.lsrecent{margin-top:12px}
+.preflow{color:var(--lake2);font-size:13px}
+.preflow::before{content:'💧 '}
+.flowhint{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:14px}
+.flowhint .btn{flex:none}
+.lsrecent h3,.liverecent h3{font-size:18px!important;margin:6px 0 2px!important}
+.liverecent{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.liverecent summary{cursor:pointer;font-weight:600}
+.pregrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.pregrid{gap:6px}.preday{padding:8px;font-size:13px}.preday b{font-size:16px}.prewind{flex-wrap:wrap;gap:3px}.preday .sub{font-size:12px}}
+.preday{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:15px}
+.preday b{font:700 20px/1.1 "Barlow Condensed",Barlow,sans-serif}
+.prewind{display:flex;align-items:center;gap:6px}
+.warr{display:inline-block;font-weight:700;font-size:18px;line-height:1;color:var(--lake2)}
 .stpick input{width:100%;font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);margin-top:10px}
 .stbtn{display:block;width:100%;text-align:left;font:inherit;color:inherit;padding:9px 12px;margin:4px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
 .stbtn:hover{border-color:var(--lake2)}
