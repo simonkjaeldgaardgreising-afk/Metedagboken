@@ -13,7 +13,6 @@ bindPopup(){return o},bindTooltip(){return o},invalidateSize(){return o},setCont
 window.L={map:()=>obj('map'),tileLayer:u=>{window.__mapCalls.push('tile:'+u);return obj()},layerGroup:()=>obj(),marker:()=>obj(),circleMarker:()=>obj(),
 polyline:()=>{window.__mapCalls.push('polyline');return obj()},imageOverlay:(u,b)=>{window.__mapCalls.push('imageOverlay');return obj()},popup:()=>obj(),polygon:p=>{window.__mapCalls.push('polygon:'+p.length);return obj()},control:{layers:()=>{window.__mapCalls.push('layers');return obj()}}}})();`;
 
-const wxOpts = { dir: null };
 function createDrive() {
   const files = new Map(); let fid = 0;
   return { files, hooks: {}, writes: 0,
@@ -38,12 +37,12 @@ async function setup(ctx, drive, opts = {}) {
     const u = new URL(r.request().url());
     if (u.host.startsWith('geocoding')) return r.fulfill({ json: { results: [{ name: 'Testsjön', latitude: 56.9, longitude: 14.8, admin1: 'Testlän', country_code: 'SE' }] } });
     const s = u.searchParams.get('start_date'), e = u.searchParams.get('end_date'), days = [];
-    if (!s) { const pd = +(u.searchParams.get('past_days') || 1), fd = +(u.searchParams.get('forecast_days') || 7); for (let i = -pd; i < fd; i++) days.push(new Date(Date.now() + i * 864e5).toISOString().slice(0, 10)); }
+    if (!s) { for (let i = -1; i < 7; i++) days.push(new Date(Date.now() + i * 864e5).toISOString().slice(0, 10)); }
     else { let d = new Date(s + 'T12:00:00Z'); const end = new Date(e + 'T12:00:00Z'); while (d <= end) { days.push(d.toISOString().slice(0, 10)); d = new Date(d.getTime() + 864e5); } }
     const H = { time: [], temperature_2m: [], pressure_msl: [], wind_speed_10m: [], wind_gusts_10m: [], wind_direction_10m: [], cloud_cover: [], precipitation: [], relative_humidity_2m: [], weather_code: [] };
     let k = 0;
     for (const d of days) for (let h = 0; h < 24; h++) { k++; H.time.push(`${d}T${String(h).padStart(2, '0')}:00`); H.temperature_2m.push(5 + h / 3); H.pressure_msl.push(1012 + 8 * Math.sin(k / 14));
-      H.wind_speed_10m.push(2 + (k % 7)); H.wind_gusts_10m.push(9); H.wind_direction_10m.push(wxOpts.dir != null ? wxOpts.dir : (k * 20) % 360); H.cloud_cover.push((k * 13) % 100); H.precipitation.push(k % 11 ? 0 : .6); H.relative_humidity_2m.push(80); H.weather_code.push(k % 11 ? 3 : 61); }
+      H.wind_speed_10m.push(2 + (k % 7)); H.wind_gusts_10m.push(9); H.wind_direction_10m.push((k * 20) % 360); H.cloud_cover.push((k * 13) % 100); H.precipitation.push(k % 11 ? 0 : .6); H.relative_humidity_2m.push(80); H.weather_code.push(k % 11 ? 3 : 61); }
     r.fulfill({ json: { hourly: H, daily: { time: days, sunrise: days.map(d => d + 'T05:30'), sunset: days.map(d => d + 'T20:00') } } });
   });
   await ctx.route(/googleapis\.com|googleusercontent\.com/, async r => {
@@ -128,4 +127,4 @@ async function setupOneDrive(ctx, cloud) {
     r.fulfill({ status: 404, body: '' });
   });
 }
-module.exports = { wxOpts, setup, createDrive, createCloud, setupDropbox, setupOneDrive, PNG };
+module.exports = { setup, createDrive, createCloud, setupDropbox, setupOneDrive, PNG };
