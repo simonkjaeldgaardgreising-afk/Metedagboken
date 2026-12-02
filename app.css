@@ -76,6 +76,12 @@ body.has-tl #list{padding-right:96px}
 .stpick input{width:100%;font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);margin-top:10px}
 .stbtn{display:block;width:100%;text-align:left;font:inherit;color:inherit;padding:9px 12px;margin:4px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
 .stbtn:hover{border-color:var(--lake2)}
+.stbtn.cur{border-color:#2f9e44}
+.stno{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#1971c2;color:#fff;font-size:12px;font-weight:700;align-items:center;justify-content:center;margin-right:8px;vertical-align:1px}
+.stbtn.cur .stno{background:#2f9e44}
+.stmap{height:260px;border-radius:10px;overflow:hidden;margin:6px 0}
+.swst{display:grid;gap:6px}
+.swstrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .idflow:empty{display:none}
 .idset{display:grid;gap:6px}
 .idset label{display:flex;gap:8px;align-items:center;cursor:pointer;font-size:15px}

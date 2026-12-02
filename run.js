@@ -28,7 +28,7 @@ async function newApp(browser, base, drive, opts = {}) {
   const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1200, height: 850 }, colorScheme: 'dark', ...(opts.ctx || {}) });
   await setup(ctx, drive || createDrive(), { welcome: opts.welcome });
   const page = await ctx.newPage(); page.errors = [];
-  page.on('pageerror', e => page.errors.push(e.message));
+  page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
   if (opts.google !== false) await page.addInitScript(() => localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'));
   await page.goto(base + '/index.html'); await page.waitForTimeout(400);
   if (opts.welcome !== true && await page.$('#welcome[open]')) await page.click('#wClose');
@@ -846,6 +846,7 @@ const scenarios = {
         { key: '999', name: 'TESTFORS', catchmentName: 'TESTÅN', latitude: 57.70, longitude: 11.98, active: true },
         { key: '998', name: 'LÅNGTBORTA', catchmentName: 'NORRÅN', latitude: 65.0, longitude: 20.0, active: true },
         { key: '997', name: 'NEDLAGD', catchmentName: 'TESTÅN', latitude: 57.70, longitude: 11.97, active: false }] }) });
+      if (u.includes('/station/998/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: { 'access-control-allow-origin': '*' }, body: csv.replace(/;(\d+\.\d+);G;/g, (m, q) => ';' + (q * 2).toFixed(2) + ';G;') });
       if (u.includes('/station/999/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: { 'access-control-allow-origin': '*' }, body: csv });
       r.fulfill({ status: 404, body: '' }); });
     const pass = async (date, fish) => { await page.click('#newBtn'); await page.fill('#e_water', 'Testån'); await page.fill('#e_date', date);
@@ -869,6 +870,18 @@ const scenarios = {
     await page.goBack(); await W(300);
     await page.click('[data-tab=idag]'); await W(800);
     check('startsidan visar flödet', (await page.textContent('#idag')).includes('Vattenföring · Testån'));
+    await page.click('[data-tab=pass]'); await page.click('#newBtn'); await page.fill('#e_water', 'Testån'); await page.fill('#e_spot', 'Nedre'); await page.fill('#e_date', '2025-06-08'); await page.click('#eSave'); await W(700);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(800);
+    check('station per swim listas', (await page.textContent('#wvFlow')).includes('Station per swim') && (await page.textContent('.swstrow')).includes('Samma som vattnet'));
+    await page.click('[data-swst="Nedre"]'); await W(600);
+    check('karta med stationer', !(await page.$eval('#wvStMap', e => e.hidden)));
+    await page.click('#wvStList [data-st="998"]'); await W(1200);
+    check('swimmet har egen station', (await page.textContent('.swstrow')).includes('SMHI LÅNGTBORTA'));
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Nedre")'); await W(300);
+    check('passet i swimmet räknas mot swimmets station', /Vattenföring passdagen: 6 m³\/s[\s\S]*LÅNGTBORTA/.test(await page.textContent('#viewSheet')), (await page.textContent('#viewSheet')).match(/Vattenföring[^\n]{0,120}/)?.[0]);
+    await page.goBack(); await W(300);
     const before = calls; await page.click('[data-tab=vatten]'); await page.click('#waterTable tr[data-w="Testån"] td:first-child'); await W(600);
     check('data sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
@@ -922,7 +935,7 @@ async function cloudScenario(b, base, prov) {
   const open = async (doImport) => {
     const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' });
     await setup(ctx, createDrive()); await (prov === 'dropbox' ? setupDropbox : setupOneDrive)(ctx, cloud);
-    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
     await page.addInitScript(() => { localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'); localStorage.setItem('fd_dbxkey', 'test-dbx-key'); localStorage.setItem('fd_odid', 'test-od-id'); });
     await page.goto(base + '/index.html'); await W(400);
     if (doImport) { await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', FIX); await W(900); }
