@@ -25,6 +25,10 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07h',punkter:[
+    '<b>Anmälan till Storfiskregistret (test)</b>: reggor får knappen 🏆 Anmäl till Storfiskregistret. Appen visar alla uppgifter, markerar det som saknas (t.ex. kommun, fångstdjup och vågtyp), kopierar dem och öppnar Sportfiskarnas formulär. När du markerat fisken som anmäld syns det på fisken.',
+    'Reggor som inte är anmälda visas på startsidan fram till sista dagen att anmäla, en månad efter fångsten.',
+  ]},
   {id:'2026-12-07g',punkter:[
     '<b>Export till Excel</b>: under Synk &amp; backup finns nu en CSV-fil med en rad per fisk, med väder, bete, rigg, spö och plats.',
     '<b>Påminnelse om säkerhetskopia</b> på startsidan om dagboken inte synkats eller exporterats på 30 dagar.',
@@ -2328,7 +2332,7 @@ function renderIdag(){
   const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
   const gy=t.getFullYear();
-  el.innerHTML=`${backupHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
+  el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
     ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
@@ -2347,7 +2351,7 @@ function renderIdag(){
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
      const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
-  bindBackup();bindGoals(gy);
+  bindBackup();bindGoals(gy);bindSfrIdag();
   if($('#idLive'))$('#idLive').onclick=openLive;
   if($('#idStart'))$('#idStart').onclick=openLiveStart;
   if($('#idNew'))$('#idNew').onclick=()=>openEdit(null);
@@ -2725,6 +2729,62 @@ function openGoals(y,first){
 function maybeAskGoals(){const t=new Date(),y=t.getFullYear();if(t.getMonth()!==0||getGoals(y))return;
   const a=ls.get('fd_goalask')||'';if(a===String(y))return;const m=a.match(/^(\d{4})-later-(\d{4}-\d\d-\d\d)$/);if(m&&+m[1]===y&&(Date.now()-new Date(m[2]).getTime())<7*864e5)return;
   if(!passes.some(p=>!p.sample&&!p.pbOnly))return;if($('#welcome')?.open||$('#mqDlg')?.open)return;openGoals(y,true)}
+/* ---------- anmälan till Storfiskregistret (test) ----------
+   Appen kan inte skicka in själv (inget API). Den samlar uppgifterna, öppnar Sportfiskarnas formulär och håller
+   reda på om fisken är anmäld. Uppgifterna sparas på fisken i c.sfr = {kommun, depth, scale, witness, sent, skip}. */
+const SFR_URL='https://medlem.sportfiskarna.se/web_regfish_new.php';
+const SFR_RULES='https://www.sportfiskarna.se/fiske/storfiskregistret/regler-och-minimivikter/';
+const sfrDeadline=(c,p)=>{const d=new Date(catchDate(c,p)+'T12:00:00');d.setMonth(d.getMonth()+1);return localDate(d)};
+const sfrCandidate=c=>!c.angler&&isRegga(c)||!!(c.sfr&&(c.sfr.sent||c.sfr.skip));
+/* Reggor från den senaste månaden som varken är anmälda eller avfärdade */
+function sfrPending(){const out=[],today=todayStr();for(const p of passes)if(!p.sample&&!p.pbOnly&&!p.live)for(const c of p.catches||[])
+  if(!c.angler&&isRegga(c)&&!(c.sfr&&(c.sfr.sent||c.sfr.skip))&&sfrDeadline(c,p)>=today)out.push({p,c});return out}
+function sfrTag(c){if(!c.sfr)return '';if(c.sfr.sent)return `<span class="pb sfrok">Anmäld ${esc(c.sfr.sent)}</span>`;return ''}
+async function savePassRec(p){p.updatedAt=new Date().toISOString();await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);refresh();autoSync()}
+function sfrFields(p,c){const s=c.sfr||{},pos=c.pos||(p.lat!=null?{lat:p.lat,lon:p.lon}:null);
+  return [
+    ['Art',c.species,true],['Vikt',c.weight!=null?fmt(c.weight,3)+' kg':'',true],['Längd',c.length!=null?fmt(c.length)+' cm':'',true],['Omkrets',c.girth!=null?fmt(c.girth)+' cm':'',false],
+    ['Datum',catchDate(c,p),true],['Klockslag',c.time||'',false],['Fångstplats',[p.water,p.spot].filter(Boolean).join(', '),true],['Kommun',s.kommun||'',true],
+    ['Position',pos?`${(+pos.lat).toFixed(5)}, ${(+pos.lon).toFixed(5)}`:'',false],['Fångstdjup',s.depth!=null&&s.depth!==''?fmt(s.depth)+' m':'',true],
+    ['Fångstman',c.angler||'',false],['Vågtyp',s.scale||'',true],['Vittne vid vägning och mätning',s.witness||'',false],
+    ['Fångstmetod',p.method||'',false],['Bete',c.bait||'',false],['Rigg',c.rig||'',false]]}
+function sfrText(p,c){return sfrFields(p,c).filter(f=>f[1]).map(f=>`${f[0]}: ${f[1]}`).join('\n')+(c.notes?`\nNotering: ${c.notes}`:'')}
+function openSfr(pid,cid,onDone){
+  const p=passes.find(x=>x.id===pid);const c=p&&(p.catches||[]).find(x=>x.id===cid);if(!c)return;
+  const d=$('#mqDlg');const s=c.sfr||{};const ph=cPhotos(c);
+  const lastScale=ls.get('fd_scale')||'';
+  const draw=()=>{const F=sfrFields(p,{...c,sfr:cur()});const miss=F.filter(f=>f[2]&&!f[1]).map(f=>f[0]);
+    $('#sfrList').innerHTML=F.map(f=>`<div class="sfrrow${f[2]&&!f[1]?' miss':''}"><span>${esc(f[0])}${f[2]?' *':''}</span><b>${f[1]?esc(f[1]):f[2]?'Saknas':'<span class="sub">–</span>'}</b></div>`).join('');
+    $('#sfrMiss').innerHTML=miss.length?`Saknas fortfarande: <b>${miss.map(esc).join(', ')}</b>. Fyll i ovan eller i Sportfiskarnas formulär.`:'Alla obligatoriska uppgifter finns.';
+    $('#sfrMiss').classList.toggle('ok',!miss.length)};
+  const cur=()=>({...s,kommun:$('#sfKommun').value.trim(),depth:num($('#sfDepth').value),scale:$('#sfScale').value.trim(),witness:$('#sfWitness').value.trim()});
+  $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>Anmäl till Storfiskregistret</h2>
+    <p class="sub" style="margin:0 0 8px">${esc(catchTxt(c).replace(/<[^>]+>/g,''))} · ${esc(p.water)} · ${esc(catchDate(c,p))}. Anmäl senast <b>${esc(sfrDeadline(c,p))}</b>. Appen kan inte skicka in åt dig, men samlar uppgifterna och håller reda på att det blir gjort.</p>
+    <div class="cform"><label>Kommun<input id="sfKommun" value="${esc(s.kommun||'')}" placeholder="t.ex. Växjö"></label><label>Fångstdjup m<input id="sfDepth" inputmode="decimal" value="${s.depth??''}" placeholder="t.ex. 2,5"></label>
+      <label>Vågtyp<input id="sfScale" value="${esc(s.scale||lastScale)}" placeholder="t.ex. Reuben Heaton 120 lb"></label><label>Vittne vid vägning<input id="sfWitness" value="${esc(s.witness||'')}" placeholder="Krävs för rekord"></label></div>
+    <div class="sfrlist" id="sfrList"></div><p class="sub sfrmiss" id="sfrMiss"></p>
+    <p class="sub">📷 ${ph.length?`${ph.length} bild${ph.length>1?'er':''} på fisken.`:'<b>Ingen bild på fisken.</b>'} Minst ett tydligt foto krävs, gärna med måttband eller annat referensföremål. Vikten anges exakt och vägningen ska göras på en godkänd våg. <a href="${SFR_RULES}" target="_blank" rel="noopener">Regler och minimivikter</a></p>
+    <div class="row sfrbtns"><button type="button" class="btn" id="sfCopy">Kopiera uppgifterna</button>${ph.length?'<button type="button" class="btn" id="sfPhotos">Spara bilderna</button>':''}<a class="btn primary" id="sfOpen" href="${SFR_URL}" target="_blank" rel="noopener">Öppna anmälan hos Sportfiskarna ↗</a></div>
+    <div class="row wbtns"><button type="button" class="btn ghost" id="sfSkip">${s.skip?'Ångra: ska anmälas':'Ska inte anmälas'}</button><button type="button" class="btn" id="sfClose">Stäng</button><button type="button" class="btn primary" id="sfSent">${s.sent?'Anmäld '+esc(s.sent)+' ✓':'Jag har skickat anmälan'}</button></div>`;
+  const store=async extra=>{const q=passes.find(x=>x.id===pid),qc=q&&(q.catches||[]).find(x=>x.id===cid);if(!qc)return;
+    const n={...cur(),...extra};for(const k of Object.keys(n))if(n[k]==null||n[k]==='')delete n[k];
+    if(Object.keys(n).length)qc.sfr=n;else delete qc.sfr;if(n.scale)ls.set('fd_scale',n.scale);await savePassRec(q);Object.assign(c,qc)};
+  ['sfKommun','sfDepth','sfScale','sfWitness'].forEach(i=>$('#'+i).addEventListener('input',draw));draw();
+  $('#sfCopy').onclick=async()=>{await store({});const t=sfrText(p,c);try{await navigator.clipboard.writeText(t);toast('Uppgifterna kopierades')}catch{toast('Kunde inte kopiera. Markera texten i listan i stället.')}};
+  if($('#sfPhotos'))$('#sfPhotos').onclick=async()=>{let i=0;for(const id of ph){const r=await getOne('photos',id);if(!r)continue;i++;
+    const a=document.createElement('a');a.href=URL.createObjectURL(r.blob);a.download=`${(c.species||'fisk').replace(/[^\wåäöÅÄÖ-]+/g,'_')}-${catchDate(c,p)}-${i}.jpg`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);await sleep(300)}
+    toast(i?`${i} bild${i>1?'er':''} sparade`:'Bilderna finns inte på den här enheten')};
+  $('#sfOpen').addEventListener('click',()=>{store({opened:todayStr()})});
+  $('#sfClose').onclick=async()=>{await store({});d.close();onDone&&onDone()};
+  $('#sfSkip').onclick=async()=>{const sk=!s.skip;await store({skip:sk?todayStr():undefined,sent:undefined});d.close();toast(sk?'Fisken ska inte anmälas':'Fisken ska anmälas');onDone&&onDone()};
+  $('#sfSent').onclick=async()=>{if(s.sent){if(!confirm('Ta bort markeringen att fisken är anmäld?'))return;await store({sent:undefined});d.close();onDone&&onDone();return}
+    await store({sent:todayStr(),skip:undefined});d.close();toast('Markerad som anmäld. Sportfiskarna skickar ingen bekräftelse, så spara gärna en skärmdump.');onDone&&onDone()};
+  if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+function sfrIdagHtml(){const L=sfrPending();if(!L.length)return '';
+  return `<div class="notice sfrnote"><span>🏆 <b>${L.length===1?'En regga att anmäla':L.length+' reggor att anmäla'}</b> till Storfiskregistret: ${L.slice(0,3).map(({p,c})=>`${esc(c.species)} ${fmt(c.weight,3)} kg (senast ${esc(sfrDeadline(c,p))})`).join(', ')}.</span>
+    <span class="row">${L.slice(0,3).map(({p,c})=>`<button type="button" class="btn small primary" data-sfrgo="${esc(p.id)}|${esc(c.id)}">Anmäl ${esc(c.species)}</button>`).join('')}</span></div>`}
+function bindSfrIdag(){document.querySelectorAll('[data-sfrgo]').forEach(b=>b.onclick=()=>{const [pid,cid]=b.dataset.sfrgo.split('|');openSfr(pid,cid,()=>renderIdag())})}
 /* Händelser i passvyn */
 function eventsHtml(p){const ev=p.events||[];if(!ev.length)return '';const cnt=t=>ev.filter(e=>e.type===t).length;
   return `<h3 style="font-size:24px;margin-top:20px">Händelser</h3><p class="sub" style="margin:0 0 6px">${[['fish','fisk'],['run','runs'],['lost','tappade']].map(([t,l])=>cnt(t)+' '+l).join(' · ')}</p>
@@ -3071,7 +3131,7 @@ function openView(id,back,hl){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${sfrTag(c)}${sfrCandidate(c)?`<button type="button" class="btn small sfrbtn" data-sfr="${esc(c.id)}">${c.sfr&&c.sfr.sent?'Storfiskanmälan':c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'}</button>`:''}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${p.flow.stationName||winfo(p.water)?' · SMHI '+esc(p.flow.stationName||winfo(p.water).stationName):''}</p>`:''}
         ${rodsViewHtml(p)}
         ${eventsHtml(p)}
@@ -3097,6 +3157,7 @@ function openView(id,back,hl){
   const ch=sh.querySelector('.chart');if(ch)drawChart(ch,p);
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
     const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
+  document.querySelectorAll('#viewSheet [data-sfr]').forEach(b=>b.onclick=e=>{e.stopPropagation();openSfr(p.id,b.dataset.sfr,()=>{const c=(p.catches||[]).find(x=>x.id===b.dataset.sfr);const td=b.closest('td');td.querySelector('.sfrok')?.remove();if(c&&c.sfr&&c.sfr.sent)b.insertAdjacentHTML('beforebegin',sfrTag(c));b.textContent=c&&c.sfr&&c.sfr.sent?'Storfiskanmälan':c&&c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'})});
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});
   {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!winfo(q.water)&&navigator.onLine!==false)flowHint(q).then(h=>{const el=$('#flowHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvFlowLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&winfo(q.water)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}

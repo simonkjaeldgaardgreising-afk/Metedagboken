@@ -915,6 +915,39 @@ const scenarios = {
     check('rutan visas inte igen', !(await page.$('#mqDlg[open]')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Anmälan till Storfiskregistret'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
+    await page.fill('#regPaste', 'Karp\t12 000'); await page.click('#regParse'); await page.click('#regSave'); await W(400);
+    const today = await page.evaluate(() => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Storsjön'); await page.fill('#e_date', today); await page.fill('#e_method', 'Mete');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '14,125'); await page.fill('.catchrow [data-k=length]', '82');
+    await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=1 >> [data-k=species]', 'Karp'); await page.fill('.catchrow >> nth=1 >> [data-k=weight]', '13'); await page.fill('.catchrow >> nth=1 >> [data-k=angler]', 'Ellen');
+    await page.click('#eSave'); await W(900);
+    await page.click('[data-tab=idag]'); await W(400);
+    check('regga att anmäla på startsidan', (await page.textContent('#idag')).includes('En regga att anmäla') && (await page.textContent('#idag')).includes('Karp 14,125 kg'));
+    await page.click('[data-sfrgo]'); await W(300);
+    check('anmälan visar uppgifterna', (await page.textContent('#sfrList')).includes('14,125 kg') && (await page.textContent('#sfrList')).includes('82 cm') && (await page.textContent('#sfrList')).includes('Storsjön'));
+    check('obligatoriska uppgifter som saknas', (await page.textContent('#sfrMiss')).includes('Kommun') && (await page.textContent('#sfrMiss')).includes('Fångstdjup') && (await page.textContent('#sfrMiss')).includes('Vågtyp'));
+    check('länk till Sportfiskarnas formulär', (await page.getAttribute('#sfOpen', 'href')).includes('medlem.sportfiskarna.se'));
+    await page.fill('#sfKommun', 'Växjö'); await page.fill('#sfDepth', '2,5'); await page.fill('#sfScale', 'Reuben Heaton'); await W(100);
+    check('allt obligatoriskt ifyllt', (await page.textContent('#sfrMiss')).includes('Alla obligatoriska'));
+    await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.click('#sfCopy'); await W(300);
+    const clip = await page.evaluate(() => navigator.clipboard.readText());
+    check('uppgifterna kopieras', clip.includes('Vikt: 14,125 kg') && clip.includes('Kommun: Växjö') && clip.includes('Fångstdjup: 2,5 m') && clip.includes('Fångstmetod: Mete'), clip);
+    await page.click('#sfSent'); await W(500);
+    check('markerad som anmäld försvinner från startsidan', !(await page.textContent('#idag')).includes('att anmäla'));
+    await page.click('[data-tab=pass]'); await page.click('#list .card:has-text("Storsjön")'); await W(500);
+    const v = await page.textContent('#viewSheet');
+    check('anmäld syns på fisken', v.includes('Anmäld ' + today));
+    check('andras fiskar får ingen anmälningsknapp', (await page.$$('#viewSheet [data-sfr]')).length === 1);
+    await page.click('#viewSheet [data-sfr]'); await W(300);
+    check('uppgifterna finns kvar', (await page.inputValue('#sfKommun')) === 'Växjö' && (await page.inputValue('#sfScale')) === 'Reuben Heaton');
+    await page.click('#sfClose'); await W(200);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Omkrets på fisken'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');

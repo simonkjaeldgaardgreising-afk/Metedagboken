@@ -703,3 +703,16 @@ p.rigrec:empty{display:none}
 .lfang{align-items:center}
 .lfang .sub{font-size:13px}
 .glsp{margin-bottom:6px}
+/* Anmälan till Storfiskregistret */
+.sfrbtn{display:flex;margin-top:6px;white-space:normal;text-align:left}
+.pb.sfrok{background:#2f9e44;color:#fff}
+.sfrlist{display:grid;gap:2px;margin:12px 0 6px;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.sfrrow{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.sfrrow:last-child{border-bottom:0}
+.sfrrow span{color:var(--mute)}
+.sfrrow b{text-align:right}
+.sfrrow.miss b{color:var(--fly)}
+.sfrmiss{margin:4px 0 8px}
+.sfrmiss.ok{color:#2f9e44}
+.sfrbtns{gap:8px;flex-wrap:wrap;margin:8px 0}
+.sfrnote{margin:14px 0;flex-wrap:wrap}

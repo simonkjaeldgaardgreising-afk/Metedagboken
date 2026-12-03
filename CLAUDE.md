@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07g)
+## Läget nu (version 2026-12-07h)
+- Anmälan till Storfiskregistret som test: `openSfr`, uppgifter i `c.sfr` (kommun, depth, scale, witness, sent, skip), påminnelse på Idag i en månad. Länk till https://medlem.sportfiskarna.se/web_regfish_new.php. Koppling till medlemskontot går inte: bara egen inloggning med lösenord, inget API eller OAuth.
 - Senast tillagt: CSV-export (`exportCsv`), påminnelse om säkerhetskopia på Idag (`fd_lastexport`, `fd_lastshow`, `fd_backupsnooze`), sällskap `p.company` och fångstman `c.angler` (andras fiskar räknas inte i PB eller mål), fliken Tacklebox (`settings-rigs`), mål för året (`settings-goals-ÅÅÅÅ`, ruta i januari, `fd_goalask`).
 - Utrett 2026-12-03: Storfiskregistret har inget API, anmälan görs i webbformulär på medlem.sportfiskarna.se och någon bekräftelse nämns inte. iFiske har ett API men specifikationen kräver NDA. Inget av dem är byggt.
 - Fältet Bete / rigg på passnivå (`p.bait`) är borttaget ur formuläret. Gamla värden behålls och visas.
@@ -55,5 +56,4 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Sportfiskarnas storfiskdata i säsongshjulet, om de svarar ja. Bara de senaste 20 åren.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
-- Hjälp att anmäla till Storfiskregistret: uppgifterna färdiga att kopiera, länk till formuläret, markering "anmäld" och påminnelse inom en månad. Väntar på ägarens svar.
-- Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Väntar på ägarens svar.
+- Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Ägaren: vänta med det tills vidare.
