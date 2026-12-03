@@ -779,6 +779,22 @@ const scenarios = {
     check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Hitta saknade pass: inga dubbletter'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const mk = async (d, s, e) => { await page.click('#newBtn'); await page.fill('#e_water', 'Nattsjön'); await page.fill('#e_date', d); await page.fill('#e_start', s); await page.fill('#e_end', e);
+      await page.fill('#e_lat', '57.1'); await page.fill('#e_lon', '13.2'); await page.click('#eSave'); await W(1200); };
+    await mk('2024-06-01', '20:00', '06:00'); await mk('2024-09-10', '08:00', '12:00');
+    await page.click('[data-tab=sync]'); await page.click('#findMissing'); await W(300);
+    await page.setInputFiles('#fmFiles', [
+      { name: 'natt.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2024-06-02T04:30', 57.1003, 13.2) },
+      { name: 'dagen-efter.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2024-09-11T15:00', 57.1, 13.2004) }]); await W(1200);
+    const txt = await page.textContent('#fmBody');
+    check('nattpass utan slutdatum täcker morgonbilder', txt.includes('1 har redan pass') && (await page.$$('.fmcard')).length === 1, txt.slice(0, 500));
+    check('pass dagen innan visas som möjlig dubblett', txt.includes('Du har ett pass 10 sep 2024 vid Nattsjön') && txt.includes('Samma tur, har redan pass'), txt.slice(0, 700));
+    await page.click('.fmcard [data-fmskip]'); await W(200);
+    check('samma tur avfärdas', !(await page.$('.fmcard')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Hitta saknade pass i bilder'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-07-01');

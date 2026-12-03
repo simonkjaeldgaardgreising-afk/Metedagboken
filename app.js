@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07x',punkter:['<b>Hitta saknade pass</b> hittar fler pass du redan har: nattpass räknas till morgonen efter, och bilder upp till 6 timmar före eller efter passet räknas till det. Finns ett pass några dagar ifrån på samma ställe frågar appen om det är samma tur.']},
   {id:'2026-12-07w',punkter:['<b>Förifyllda uppgifter går att ändra direkt</b>: tryck på till exempel Målart Karp bredvid Mer om passet, så öppnas fältet.']},
   {id:'2026-12-07v',punkter:['<b>Bete går att tömma</b>: tryck på krysset i fältet Bete om du inte minns vilket bete fisken tog.']},
   {id:'2026-12-07u',punkter:['<b>Reggagränserna är ifyllda</b> med Sportfiskarnas minimivikter för Storfiskregistret (gäller från 2023-06-14). Har du sparat egna gränser ligger de kvar, och knappen Fyll i Sportfiskarnas gränser hämtar de officiella.']},
@@ -4113,8 +4114,16 @@ function fmCluster(items){
   for(const c of C){const d=new Set(c.items.map(x=>x.date));c.days=[...d].sort();c.first=c.items[0];c.last=c.items[c.items.length-1];
     const g=c.items.filter(x=>x.lat!=null);if(g.length){c.lat=g.reduce((t,x)=>t+x.lat,0)/g.length;c.lon=g.reduce((t,x)=>t+x.lon,0)/g.length}}
   return C}
-/* Finns redan ett pass de här dagarna (och på samma ställe, om båda har plats)? */
-const fmCovered=c=>passes.some(p=>!p.sample&&passDays(p).some(d=>c.days.includes(d))&&(c.lat==null||p.lat==null||distM(c,{lat:+p.lat,lon:+p.lon})<=FM_NEAR));
+/* Finns redan ett pass för turen? Samma dag, eller inom 6 timmar från passets tider (nattpass utan slutdatum räknas till morgonen efter),
+   och på samma ställe om båda har plats. Passets plats tas från passet, annars från swimmet. */
+const fmMs=(d,t)=>new Date(d+'T'+(t||'12:00')+':00').getTime();
+function fmWin(p){const e=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;let a=fmMs(p.date,p.start||'00:00'),b=fmMs(e,p.end||'23:59');if(b<a)b+=864e5;return [a,b]}
+const fmPassPos=p=>p.lat!=null&&p.lon!=null?{lat:+p.lat,lon:+p.lon}:swimPos(p.water,p.spot);
+const fmNearPos=(c,p)=>{const q=fmPassPos(p);return c.lat==null||!q||distM(c,q)<=FM_NEAR};
+const fmCovered=c=>{const a=fmMs(c.first.date,c.first.time),b=fmMs(c.last.date,c.last.time);
+  return passes.some(p=>{if(p.sample||!p.date||!fmNearPos(c,p))return false;if(passDays(p).some(d=>c.days.includes(d)))return true;const [s,e]=fmWin(p);return a<=e+6*36e5&&b>=s-6*36e5})};
+/* Pass några dagar ifrån som kanske är samma tur (fel datum i passet eller i kameran) */
+const fmMaybe=c=>passes.filter(p=>!p.sample&&p.date&&fmNearPos(c,p)&&Math.abs(fmMs(p.date)-fmMs(c.days[0]))<=2.5*864e5).sort((x,y)=>Math.abs(fmMs(x.date)-fmMs(c.days[0]))-Math.abs(fmMs(y.date)-fmMs(c.days[0])))[0];
 function fmPlace(c){if(c.lat==null)return null;let best=null;for(const k of knownPlaces()){const d=distM(c,k);if(d<=3000&&(!best||d<best.d))best={...k,d}}return best}
 async function fmFromFiles(files){
   const st=$('#fmStatus');let list=[];
@@ -4193,7 +4202,8 @@ function fmRender(){
       const sh=c.items.length<=5?c.items:[0,1,2,3].map(k=>c.items[Math.round(k*(c.items.length-1)/3)]);
       return `<div class="fmcard" data-fm="${i}"><div class="fmthumbs">${sh.map(x=>`<img data-fmimg="${i}-${c.items.indexOf(x)}" alt="Bild ${c.items.indexOf(x)+1}" tabindex="0">`).join('')}${c.items.length>sh.length?`<button type="button" class="fmmore" data-fmall="${i}">+${c.items.length-sh.length}</button>`:''}</div>
         <div class="fmtxt"><b>${esc(when)}</b><span class="sub">${c.items.length} bild${c.items.length===1?'':'er'} · ${pl?`nära ${esc(pl.water)}${pl.spot?' · '+esc(pl.spot):''} (${pl.d<1000?Math.round(pl.d/10)*10+' m':fmt(pl.d/1000,1)+' km'})`:c.lat!=null?`${fmt(c.lat,4)}, ${fmt(c.lon,4)}, inget känt vatten i närheten`:'plats saknas'}</span></div>
-        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button><button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>
+        ${(m=>m?`<p class="sub fmmaybe">Du har ett pass ${esc(shortDate(m.date))}${m.water?' vid '+esc(m.water):''}. Är det samma tur?</p>`:'')(fmMaybe(c))}
+        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button>${fmMaybe(c)?`<button type="button" class="btn small" data-fmskip="${i}">Samma tur, har redan pass</button>`:''}<button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>
       ${L.length>fmUi.show?`<button type="button" class="btn fmshow" id="fmShow">Visa fler (${L.length-fmUi.show} till)</button>`:''}`
     :`<p class="fmnone">${S.clusters.length?'Alla turer i bilderna har redan pass. Inget saknas.':'Inga bilder med tagningstid hittades.'}</p>`);
   fmBind();fmThumbs(b);
