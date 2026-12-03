@@ -38,9 +38,10 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07n)
+## Läget nu (version 2026-12-07o)
 - Hitta tillbaka (`openNav(water)`, `navPts`): helskärmskarta med `watchPosition`, kompass via `deviceorientation(absolute)`/`webkitCompassHeading` (iOS kräver `requestPermission`), avstånd och bäring till vald plats. Knappar `#liveNav` och `#lsNav`. `rmMap` tar bort Leaflet-kartor utan fel mitt i zoomanimation.
 - Fisketyp `p.mode`: '' sjö från land, 'rinn', 'bat', 'is' (`MODES`, `gpsMode`, `suggestMode`, `setFtype`). Fält döljs med CSS via `#eForm[data-ft]` och klasserna `ft-wr`/`ft-gps`, värdena ligger kvar. `prefs.allFields` (Visa alla fält) visar allt.
+- Musik i Wrapped: `wrapped.mp3` (eget stycke, se MUSIK.md och tools/komponera-wrapped.py), förhämtas som blob (`ysPrefetch`), av/på `fd_ysmute`, `navigator.audioSession.type=ambient` för iPhones tysta läge, i sw.js CORE.
 - Wrapped (`openYearStory`) har bilden "Du fiskade inte bara ensam" med sällskap (`p.company`) och andras fiskar (`c.angler`).
 - Utkast av passformuläret i `fd_draft` (sparas 0,5 s efter ändring, bilder i `photos`, återställs vid start, max 14 dagar). Nyheter och mål väntar med `whenIdle` tills inget formulär eller dialog är öppet. Live-läget öppnas igen via `fd_liveopen`.
 - Tidigare platser: `knownPlaces` (swims och pass) visas som prickar och knappar `#prevPlaces` i `initMap`, `baitPlaces` (fisk, utlägg, mäskning) i `openPos`.

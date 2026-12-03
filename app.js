@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07o',punkter:['<b>Musik i Mitt fiskeår</b>: när du bläddrar genom året spelas ett eget stycke gjort för Metedagboken. Stäng av och slå på med 🔊 uppe till höger, appen kommer ihåg valet. På iPhone är det tyst när ljudet är avstängt med knappen på sidan.']},
   {id:'2026-12-07n',punkter:['Mitt fiskeår: bilden Du fiskade inte bara ensam visar nu bilder på alla fiskar som de du fiskade med fick, även fiskar utan vikt.']},
   {id:'2026-12-07m',punkter:['<b>Fisketyp</b>: välj Sjö från land, Rinnande vatten, Båt eller Is överst i passet och när du startar ett pass. Formuläret anpassas: vid is och båt döljs wraps och riktmärke, och knappen Min position nu visas. Appen föreslår samma fisketyp som förra gången i vattnet, eller Rinnande vatten om vattnet är kopplat till SMHI. Vill du se allt slår du på Visa alla fält under Inställningar.']},
   {id:'2026-12-07l',punkter:['<b>Hitta tillbaka</b>: en karta i realtid för is och båt. Den visar var du står, åt vilket håll telefonen pekar och dina tidigare platser i vattnet (hål, utlägg, fiskar, runs, mäskningar och swims), närmast först. Välj en plats så visas avståndet och en pil åt rätt håll. Öppna den med 🧭 Karta under passet eller med Hitta tillbaka när du startar ett pass. På iPhone trycker du på Slå på kompass.']},
@@ -2402,6 +2403,11 @@ function openYear(yr){
   };
   draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
 }
+/* Musik till Mitt fiskeår: wrapped.mp3, ett eget stycke gjort för appen (se MUSIK.md).
+   Hämtas i förväg som blob, så att den kan startas direkt i klicket (krävs i iOS) och fungerar offline. */
+let ysBlobUrl=null,ysBlobP=null;
+function ysPrefetch(){if(ysBlobUrl||ysBlobP)return ysBlobP;ysBlobP=fetch('wrapped.mp3').then(r=>r.ok?r.blob():null).then(b=>{if(b)ysBlobUrl=URL.createObjectURL(b)}).catch(()=>{}).finally(()=>{ysBlobP=null});return ysBlobP}
+const ysMuted=()=>ls.get('fd_ysmute')==='1';
 /* Bläddra genom fiskeåret: helskärmsbilder som i en story, med fiskbilder */
 function openYearStory(yr){
   yr=String(yr);const S=yearStats(yr);
@@ -2431,22 +2437,29 @@ function openYearStory(yr){
   if(S.runs||S.maskKg>=1||S.topBait)slides.push(`<div class="ys-c"><p class="ys-k">Bakom kulisserna</p>${S.topBait?`<p class="ys-p">Bästa bete</p><p class="ys-h2">${esc(S.topBait[0])}</p><p class="ys-s">${S.topBait[1]} fiskar</p>`:''}${S.runs?`<p class="ys-p" style="margin-top:28px">Runs</p><p class="ys-h2">${S.runs}${S.lost?` <span class="ys-s">· ${S.lost} tappade</span>`:''}</p>`:''}${S.maskKg>=1?`<p class="ys-p" style="margin-top:28px">Mäskat</p><p class="ys-h2">${fmt(S.maskKg,0)} kg</p>`:''}</div>`);
   if(withPh.length>=2)slides.push(`<div class="ys-c ys-mos"><p class="ys-k">Året i bilder</p><div class="ys-grid g${Math.min(withPh.length,9)>4?3:2}">${withPh.slice(0,9).map(x=>img(ph(x))).join('')}</div></div>`);
   slides.push(`<div class="ys-c"><p class="ys-k">Ditt fiskeår ${yr}</p><h2 class="ys-h">Dela med dig</h2><p class="ys-p">Skapa en bild med årets höjdpunkter att lägga upp i sociala medier.</p><button type="button" class="btn primary big" id="ysShare">Skapa bild</button><button type="button" class="btn big ys-again" id="ysAgain">Börja om</button></div>`);
-  const el=$('#yrStory');let i=0,timer=null;
-  const draw=()=>{el.innerHTML=`<div class="ys-prog">${slides.map((_,k)=>`<span class="${k<i?'done':k===i?'cur':''}"><i></i></span>`).join('')}</div><button type="button" class="ys-x" aria-label="Stäng">✕</button><div class="ys-slide">${slides[i]}</div><div class="ys-nav"><button type="button" class="ys-prev" aria-label="Föregående"></button><button type="button" class="ys-next" aria-label="Nästa"></button></div>`;
+  const el=$('#yrStory');let i=0,timer=null,au=null;
+  const music=()=>{if(ysMuted())return;try{if(navigator.audioSession)navigator.audioSession.type='ambient'}catch{}
+    if(!au){au=new Audio(ysBlobUrl||'wrapped.mp3');au.loop=true;au.volume=.55}
+    const pr=au.play();if(pr&&pr.catch)pr.catch(()=>{})};
+  const sndClick=e=>{e.stopPropagation();if(ysMuted()){ls.del('fd_ysmute');music()}else{ls.set('fd_ysmute','1');au&&au.pause()}
+    const b=el.querySelector('.ys-snd');b.outerHTML=sndBtn();el.querySelector('.ys-snd').onclick=sndClick};
+  const sndBtn=()=>`<button type="button" class="ys-snd" aria-label="${ysMuted()?'Slå på musiken':'Stäng av musiken'}" aria-pressed="${!ysMuted()}">${ysMuted()?'🔇':'🔊'}</button>`;
+  const draw=()=>{el.innerHTML=`<div class="ys-prog">${slides.map((_,k)=>`<span class="${k<i?'done':k===i?'cur':''}"><i></i></span>`).join('')}</div>${sndBtn()}<button type="button" class="ys-x" aria-label="Stäng">✕</button><div class="ys-slide">${slides[i]}</div><div class="ys-nav"><button type="button" class="ys-prev" aria-label="Föregående"></button><button type="button" class="ys-next" aria-label="Nästa"></button></div>`;
     hydrateImgs(el);el.querySelector('.ys-x').onclick=close;
+    el.querySelector('.ys-snd').onclick=sndClick;
     el.querySelector('.ys-prev').onclick=()=>go(-1);el.querySelector('.ys-next').onclick=()=>go(1);
     const sh=$('#ysShare');if(sh){el.querySelector('.ys-nav').hidden=true;sh.onclick=()=>{close();openYear(yr)};$('#ysAgain').onclick=()=>{i=0;draw()}}
     clearTimeout(timer);if(i<slides.length-1)timer=setTimeout(()=>go(1),7000)};
   const go=d=>{const n=i+d;if(n<0)return;if(n>=slides.length){close();return}i=n;draw()};
   const key=e=>{if(el.hidden)return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key==='Escape')close()};
   let sx=null;el.ontouchstart=e=>{sx=e.touches[0].clientX};el.ontouchend=e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){e.preventDefault();go(dx<0?1:-1)}sx=null};
-  function close(){clearTimeout(timer);el.hidden=true;document.body.style.overflow='';document.removeEventListener('keydown',key)}
-  document.addEventListener('keydown',key);el.hidden=false;document.body.style.overflow='hidden';draw();
+  function close(){clearTimeout(timer);if(au){au.pause();au=null}el.hidden=true;document.body.style.overflow='';document.removeEventListener('keydown',key)}
+  document.addEventListener('keydown',key);el.hidden=false;document.body.style.overflow='hidden';draw();music();
 }
 function renderYearBox(){const el=$('#yrBox');if(!el)return;const y=new Date().getFullYear(),m=new Date().getMonth();const yr=m===0?y-1:y;
   if(!passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){el.innerHTML='';return}
   el.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen">Skapa bild</button></span></div>`;
-  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr)}
+  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr);setTimeout(ysPrefetch,1500)}
 
 /* ---------- startsidan Idag ---------- */
 let todayFc=null;

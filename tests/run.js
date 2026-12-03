@@ -1129,7 +1129,14 @@ const scenarios = {
     check('sparar JPG', dl.suggestedFilename() === `Mitt-fiskear-${yr}.jpg` && buf[0] === 0xFF && buf[1] === 0xD8 && buf.length > 20000, [dl.suggestedFilename(), buf.length]);
     await page.click('#yrDlg .dlgx'); await W(200);
     await page.click('[data-tab=stats]'); await W(200);
+    await page.evaluate(() => { const pl = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__played = this.src; return pl.call(this); }; });
     if (await page.$('#yrPlay')) { await page.click('#yrPlay'); await W(500);
+      check('musik: startar när storyn öppnas', /^blob:|wrapped\.mp3$/.test(await page.evaluate(() => window.__played || '')), await page.evaluate(() => window.__played));
+      check('musik: ljudknapp i story', (await page.textContent('#yrStory .ys-snd')) === '🔊');
+      check('musik: wrapped.mp3 finns', (await page.evaluate(async () => { const r = await fetch('wrapped.mp3'); const b = await r.arrayBuffer(); return r.ok && b.byteLength > 100000; })));
+      await page.click('#yrStory .ys-snd'); await W(100);
+      check('musik: kan stängas av och kommer ihåg det', (await page.textContent('#yrStory .ys-snd')) === '🔇' && (await page.evaluate(() => localStorage.getItem('fd_ysmute'))) === '1');
+      await page.click('#yrStory .ys-snd'); await W(100);
       check('bläddra: story öppnas', !(await page.$eval('#yrStory', e => e.hidden)) && (await page.textContent('#yrStory')).includes('Ditt fiskeår ' + yr));
       await page.click('.ys-next'); await W(300); check('nästa bild', (await page.textContent('#yrStory')).includes('fiskar'));
       await page.click('.ys-next'); await W(300); check('årets största med bild', (await page.textContent('#yrStory')).includes('Karp') && (await page.textContent('#yrStory')).includes('12,5 kg') && !!(await page.$('#yrStory .ys-bg')));
