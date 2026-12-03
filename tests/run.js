@@ -777,9 +777,20 @@ const scenarios = {
     check('förslag nära känt vatten', /10 maj 2023 kl 05:40–07:10[\s\S]*2 bilder · nära Testsjön · Udden/.test(txt));
     check('förslag långt bort är eget', txt.includes('inget känt vatten i närheten'));
     check('förslag utan plats', txt.includes('plats saknas'));
-    const zipCard = (await page.$$('.fmcard'))[2]; await (await zipCard.$('[data-fmskip]')).click(); await W(200);
+    check('nyast först', (await page.textContent('.fmcard')).includes('1 aug 2024'));
+    check('miniatyrer i förslagen', (await page.$$('.fmcard img[src^="blob:"]')).length >= 3, (await page.$$('.fmcard img[src^="blob:"]')).length);
+    await page.click('.fmcard img'); await W(300);
+    check('tryck på bild visar den större', !!(await page.$('#fmDlg .fmbig img[src^="blob:"]')) && (await page.textContent('.fmbig')).includes('1 / 2'));
+    await page.click('.fmbig .next'); await W(200);
+    check('bläddra i turens bilder', (await page.textContent('.fmbig')).includes('2 / 2'));
+    await page.click('#fmbX'); await W(100);
+    await page.selectOption('#fmSort', 'old'); await W(200);
+    check('äldst först', (await page.textContent('.fmcard')).includes('10 maj 2023'));
+    await page.selectOption('#fmYear', '2024'); await W(200);
+    check('filter per år', (await page.$$('.fmcard')).length === 1);
+    const zipCard = (await page.$$('.fmcard'))[0]; await (await zipCard.$('[data-fmskip]')).click(); await W(200);
     check('avfärdat förslag försvinner', (await page.$$('.fmcard')).length === 2 && !(await page.textContent('#fmBody')).includes('plats saknas'));
-    await page.click('.fmcard [data-fmnew]'); await W(1500);
+    for (const c of await page.$$('.fmcard')) if ((await c.innerText()).includes('Testsjön')) { await (await c.$('[data-fmnew]')).click(); break; } await W(1500);
     check('nytt pass ifyllt från bilderna', await page.inputValue('#e_date') === '2023-05-10' && await page.inputValue('#e_start') === '05:40' && await page.inputValue('#e_end') === '07:10' && await page.inputValue('#e_water') === 'Testsjön',
       [await page.inputValue('#e_date'), await page.inputValue('#e_start'), await page.inputValue('#e_end'), await page.inputValue('#e_water')]);
     check('bilderna följer med', (await page.$$('#ePhotoList img, #editSheet .ph img, #editSheet [data-photo]')).length >= 2);
@@ -797,6 +808,7 @@ const scenarios = {
     await page.click('#fmGoogle'); await W(2500);
     const g = await page.textContent('#fmBody');
     check('Google Foto: bara bilder med kamera används', g.includes('3 bilder lästa') && g.includes('1 saknar tagningstid') && g.includes('1 har redan pass') && (await page.$$('.fmcard')).length === 1 && g.includes('plats saknas'), g.slice(0, 500));
+    check('Google Foto: miniatyr hämtas', (await page.$$('.fmcard img[src^="blob:"]')).length === 1);
     await page.click('.fmcard [data-fmnew]'); await W(1500);
     check('Google Foto: passet får datum och bild', await page.inputValue('#e_date') === '2023-06-15' && (await page.$$('#editSheet [data-photo]')).length >= 1);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();

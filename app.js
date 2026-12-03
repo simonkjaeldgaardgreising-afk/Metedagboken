@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07t',punkter:['Hitta saknade pass visar nu bilderna i varje förslag, även från Google Foto. Tryck på en bild för att se den större och bläddra genom turen.','Förslagen visas nyast först. Du kan sortera på äldst först eller flest bilder, välja år och visa fler i omgångar.']},
   {id:'2026-12-07s',punkter:['<b>Hitta saknade pass i bilder</b> (under Synk & backup): välj bilder från dina fisketurer, så visar appen turer som saknar pass. Bildfiler ger tid och plats, och en zip-fil från Google Foto går att välja direkt. Från Google Foto-kopplingen kommer bara datumet. Dagar som redan har pass och bilder utan kamerans tagningstid hoppas över. Inget skapas av sig självt: tryck Skapa pass, fyll i och spara.']},
   {id:'2026-12-07r',punkter:['<b>Enkelt formulär</b>: passet visar nu bara det viktigaste, som plats, tid, art, vikt, bete och bild. Resten finns bakom Mer om passet och Mer… på varje fisk. Fält du redan fyllt i visas alltid. Kartan fälls ihop när platsen är känd.','Förval sparar tryck: ny fisk får klockslaget nu, samma art och bete som förra fisken, och metod och målart hämtas från förra passet i vattnet.','Vill du se alla fält väljer du Avancerat under Inställningar. Hade du Visa alla fält på har du redan Avancerat.']},
   {id:'2026-12-07q',punkter:['<b>Dela en fångst som bild</b>: tryck 📤 Dela som bild vid fisken i passet, eller 📤 Dela i albumet. Kortet görs i samma stil som Mitt fiskeår, som story eller inlägg. Vattennamnet är dolt från början.','<b>Röstanteckning i live-läget</b>: tryck 🎙️ Röstanteckning, prata in vad som hände och tryck Stoppa och spara. Lyssna med ▶ i loggen och på passet. Ljudet synkas som bilderna.','Synkknappen visar nu dag också, till exempel "Synkad i går 21:14".']},
@@ -4124,6 +4125,31 @@ async function fmFromGoogle(win){
     if(!m.createTime||!(md.cameraMake||md.cameraModel)){skip.nodate++;continue}
     const d=new Date(m.createTime);items.push({date:localDate(d),time:d.toTimeString().slice(0,5),lat:null,lon:null,gp:m.mediaFile.baseUrl,name:m.mediaFile.filename})}
   return {items,skip,src:'google',n:all0.length,at:Date.now()}}
+const fmUi={sort:'new',year:'',show:25};
+/* Miniatyr eller större bild av en bild i ett förslag. Från Google Foto hämtas den med inloggningen (adressen gäller en timme). */
+async function fmImgUrl(it,big){
+  if(it.file){if(!it.url)it.url=URL.createObjectURL(it.file);return it.url}
+  const k=big?'bigUrl':'url';if(it[k])return it[k];
+  if(!it.gp||!fmState||Date.now()-fmState.at>55*6e4)return null;
+  const b=await (await gfetch(it.gp+(big?'=w1600-h1600':'=w240-h240-c'))).blob();it[k]=URL.createObjectURL(b);return it[k]}
+let fmQ=Promise.resolve();
+function fmThumbs(root){
+  const S=fmState,load=im=>{const [i,j]=im.dataset.fmimg.split('-').map(Number),it=S.clusters[i].items[j];
+    fmQ=fmQ.then(()=>im.isConnected?fmImgUrl(it,false).then(u=>{if(u)im.src=u;else im.classList.add('gone')}).catch(()=>im.classList.add('gone')):null)};
+  const io=window.IntersectionObserver?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);load(e.target)}}),{rootMargin:'300px'}):null;
+  root.querySelectorAll('[data-fmimg]').forEach(im=>{io?io.observe(im):load(im);im.onclick=()=>{const [i,j]=im.dataset.fmimg.split('-').map(Number);fmBig(S.clusters[i],j)}})}
+/* Större bild, bläddra mellan turens bilder */
+function fmBig(c,j){
+  const box=document.createElement('div');box.className='fmbig';box.setAttribute('role','dialog');
+  box.innerHTML=`<div class="fmbig-top"><span id="fmbN"></span><button type="button" class="btn small" id="fmbX">✕ Stäng</button></div><div class="fmbig-img"><img alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="fmbig-cap" id="fmbCap"></div>`;
+  $('#fmDlg').append(box);
+  const show=async()=>{const it=c.items[j],im=box.querySelector('img');box.querySelector('#fmbN').textContent=`${j+1} / ${c.items.length}`;box.querySelector('#fmbCap').textContent=`${shortDate(it.date)} kl ${it.time}${it.name?' · '+it.name:''}`;
+    box.querySelector('.prev').hidden=j===0;box.querySelector('.next').hidden=j===c.items.length-1;im.removeAttribute('src');
+    try{const u=await fmImgUrl(it,true);if(u)im.src=u;else box.querySelector('#fmbCap').textContent+=' · bilden kunde inte hämtas, välj bilderna igen'}catch{}};
+  const go=d=>{const n=j+d;if(n>=0&&n<c.items.length){j=n;show()}};
+  box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);box.querySelector('#fmbX').onclick=()=>box.remove();
+  box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();box.remove()}});
+  box.tabIndex=-1;box.focus();show()}
 function fmRender(){
   const b=$('#fmBody'),S=fmState,sk=fmSkip();
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
@@ -4133,18 +4159,32 @@ function fmRender(){
     <p class="sub">Bara kamerans tagningstid används. Bilder utan den, som skärmdumpar och bilder som skickats via Messenger eller WhatsApp, hoppas över så att de inte ger fel datum.</p>
     <p class="sub" id="fmStatus" aria-live="polite"></p>`;
   if(!S){b.innerHTML=intro;fmBind();return}
-  const cl=S.clusters.filter(c=>!c.done&&!sk.has(fmKey(c))),cov=S.clusters.filter(c=>fmCovered(c)).length;
-  const props=cl.filter(c=>!fmCovered(c));
+  const cov=S.clusters.filter(c=>fmCovered(c)).length,noPos=S.items.length&&!S.items.some(x=>x.lat!=null);
+  const props=S.clusters.filter(c=>!c.done&&!sk.has(fmKey(c))&&!fmCovered(c));
+  const years=[...new Set(props.map(c=>c.days[0].slice(0,4)))].sort().reverse();if(fmUi.year&&!years.includes(fmUi.year))fmUi.year='';
+  const L=props.filter(c=>!fmUi.year||c.days[0].startsWith(fmUi.year)).sort((a,b)=>fmUi.sort==='many'?b.items.length-a.items.length:fmUi.sort==='old'?a.days[0].localeCompare(b.days[0]):(b.days[0]+b.first.time).localeCompare(a.days[0]+a.first.time));
   const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (bara JPEG stöds, inte HEIC)`:''].filter(Boolean).join(', ');
-  b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+(props.length?`<h3 class="fmh">${props.length} möjliga pass saknas</h3><div class="fmlist">${props.map(c=>{const i=S.clusters.indexOf(c),pl=fmPlace(c),
+  const old=S.src==='google'&&Date.now()-S.at>55*6e4;
+  b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+
+    (noPos?`<p class="sub fmnote">${S.src==='google'?'Bilderna från Google Foto har ingen plats, så förslagen jämförs bara med datum.':'Bilderna saknar plats. Har telefonen platstjänster avstängda för kameran sparas ingen position i bilden.'}</p>`:'')+
+    (old?'<p class="sub fmnote">Bilderna från Google Foto kan inte visas längre (Google släpper dem efter en timme). Välj bilderna igen för att se dem.</p>':'')+
+    (props.length?`<h3 class="fmh">${props.length} möjliga pass saknas</h3>
+      <div class="row fmctl"><select id="fmSort" aria-label="Sortering"><option value="new"${fmUi.sort==='new'?' selected':''}>Nyast först</option><option value="old"${fmUi.sort==='old'?' selected':''}>Äldst först</option><option value="many"${fmUi.sort==='many'?' selected':''}>Flest bilder</option></select>
+        ${years.length>1?`<select id="fmYear" aria-label="År"><option value="">Alla år</option>${years.map(y=>`<option${fmUi.year===y?' selected':''}>${y}</option>`).join('')}</select>`:''}</div>
+      <div class="fmlist">${L.slice(0,fmUi.show).map(c=>{const i=S.clusters.indexOf(c),pl=fmPlace(c),
       d0=c.days[0],d1=c.days[c.days.length-1],when=d0===d1?`${shortDate(d0)} kl ${c.first.time}${c.last.time!==c.first.time?'–'+c.last.time:''}`:`${shortDate(d0)} – ${shortDate(d1)}`;
-      return `<div class="fmcard" data-fm="${i}">${c.items.some(x=>x.file)?`<div class="fmthumbs">${c.items.filter(x=>x.file).slice(0,4).map((x,j)=>`<img data-fmimg="${i}-${c.items.indexOf(x)}" alt="">`).join('')}</div>`:''}
+      const sh=c.items.length<=5?c.items:[0,1,2,3].map(k=>c.items[Math.round(k*(c.items.length-1)/3)]);
+      return `<div class="fmcard" data-fm="${i}"><div class="fmthumbs">${sh.map(x=>`<img data-fmimg="${i}-${c.items.indexOf(x)}" alt="Bild ${c.items.indexOf(x)+1}" tabindex="0">`).join('')}${c.items.length>sh.length?`<button type="button" class="fmmore" data-fmall="${i}">+${c.items.length-sh.length}</button>`:''}</div>
         <div class="fmtxt"><b>${esc(when)}</b><span class="sub">${c.items.length} bild${c.items.length===1?'':'er'} · ${pl?`nära ${esc(pl.water)}${pl.spot?' · '+esc(pl.spot):''} (${pl.d<1000?Math.round(pl.d/10)*10+' m':fmt(pl.d/1000,1)+' km'})`:c.lat!=null?`${fmt(c.lat,4)}, ${fmt(c.lon,4)}, inget känt vatten i närheten`:'plats saknas'}</span></div>
-        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button><button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>`
+        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button><button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>
+      ${L.length>fmUi.show?`<button type="button" class="btn fmshow" id="fmShow">Visa fler (${L.length-fmUi.show} till)</button>`:''}`
     :`<p class="fmnone">${S.clusters.length?'Alla turer i bilderna har redan pass. Inget saknas.':'Inga bilder med tagningstid hittades.'}</p>`);
-  fmBind();
-  b.querySelectorAll('[data-fmimg]').forEach(im=>{const [i,j]=im.dataset.fmimg.split('-').map(Number);const it=S.clusters[i].items[j];if(!it.url)it.url=URL.createObjectURL(it.file);im.src=it.url});
-  b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{const s=fmSkip();s.add(fmKey(S.clusters[+x.dataset.fmskip]));ls.set('fd_photoskip',JSON.stringify([...s].slice(-500)));fmRender()});
+  fmBind();fmThumbs(b);
+  const so=$('#fmSort');if(so)so.onchange=e=>{fmUi.sort=e.target.value;fmUi.show=25;fmRender()};
+  const yr=$('#fmYear');if(yr)yr.onchange=e=>{fmUi.year=e.target.value;fmUi.show=25;fmRender()};
+  const sm=$('#fmShow');if(sm)sm.onclick=()=>{fmUi.show+=25;const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y};
+  b.querySelectorAll('[data-fmall]').forEach(x=>x.onclick=()=>fmBig(S.clusters[+x.dataset.fmall],0));
+  b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{const s=fmSkip();s.add(fmKey(S.clusters[+x.dataset.fmskip]));ls.set('fd_photoskip',JSON.stringify([...s].slice(-2000)));const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y});
   b.querySelectorAll('[data-fmnew]').forEach(x=>x.onclick=()=>fmCreate(S.clusters[+x.dataset.fmnew]));
 }
 function fmBind(){
@@ -4153,7 +4193,7 @@ function fmBind(){
   const g=$('#fmGoogle');if(g)g.onclick=async()=>{let win=null;if(tokenValid())win=window.open('','gphotos');
     try{const r=await fmFromGoogle(win);fmSet(r)}catch(err){if(win&&!win.closed&&gpCancel)win.close();const el=$('#fmStatus');if(el)el.innerHTML=`<span class="err">${esc(err.message==='login'?'Logga in igen och försök på nytt.':err.message)}</span>`}};
 }
-function fmSet(r){if(fmState)for(const c of fmState.clusters)for(const x of c.items)if(x.url)URL.revokeObjectURL(x.url);
+function fmSet(r){if(fmState)for(const c of fmState.clusters)for(const x of c.items){if(x.url)URL.revokeObjectURL(x.url);if(x.bigUrl)URL.revokeObjectURL(x.bigUrl)}fmUi.year='';fmUi.show=25;
   fmState={...r,clusters:fmCluster(r.items)};fmRender()}
 /* Öppnar ett nytt pass ifyllt från bilderna. Det sparas först när användaren trycker Spara. */
 async function fmCreate(c){

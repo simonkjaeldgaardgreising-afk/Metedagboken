@@ -38,8 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07s)
-- Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. HEIC stöds inte.
+## Läget nu (version 2026-12-07t)
+- Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. HEIC stöds inte. Miniatyrer laddas lat (`fmThumbs`, `fmImgUrl`; Google-bilder hämtas med `gfetch` och gäller en timme), större vy `fmBig`, sortering och årsfilter i `fmUi`.
 - Dela en fångst som bild: `openCatchCard(pid,cid,photoId)` och `drawCatch` (samma stil som `drawYear`, dialogen `#yrDlg`). Knappar `[data-cshare]` i passvyn och `#lbxShare` i albumet. Vattennamnet dolt som standard.
 - Röstanteckning i live-läget: `recStart`/`recStop` (MediaRecorder), händelse `note` med `audio` (id i lagret `photos`), `mime`, `dur`. `blobIds(p)` = bilder + ljud och används för synk och städning, `photoIds` bara för bilder. `playAudio` sätter om blobtypen.
 - Synkknappen visar dag via `syncWhen` ("i dag 21:14", "i går 21:14", "3 dec 21:14").
