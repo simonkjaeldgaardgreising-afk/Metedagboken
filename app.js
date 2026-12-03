@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07l',punkter:['<b>Hitta tillbaka</b>: en karta i realtid för is och båt. Den visar var du står, åt vilket håll telefonen pekar och dina tidigare platser i vattnet (hål, utlägg, fiskar, runs, mäskningar och swims), närmast först. Välj en plats så visas avståndet och en pil åt rätt håll. Öppna den med 🧭 Karta under passet eller med Hitta tillbaka när du startar ett pass. På iPhone trycker du på Slå på kompass.']},
   {id:'2026-12-07k',punkter:['<b>Du fiskade inte bara ensam</b>: Mitt fiskeår (bläddra) har en ny bild om sällskapet under året, med vilka du fiskade med flest pass och fiskarna som de du fiskade med fick, med deras största fisk.']},
   {id:'2026-12-07j',punkter:['Kryssrutorna i inställningarna (bl.a. Startsidan Idag) ligger nu ihop med sin text på bred skärm.']},
   {id:'2026-12-07i',punkter:[
@@ -564,7 +565,7 @@ function posNote(){
 }
 function openMissingPos(){
   navPush({t:'missing'});
-  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
   const miss=missingPos();
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button></div></div>
   <div class="wrap"><h2 style="font-size:clamp(28px,4.5vw,40px);margin-top:18px">Vattendrag utan position</h2>
@@ -586,7 +587,7 @@ function baitUsage(){
 function fillBaitAll(){const el=$('#baitAll');if(el)el.innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('')}
 function openBaitClean(q){
   navPush({t:'baits'});
-  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
   const all0=baitUsage();q=q||'';
   const list=all0.filter(b=>!q||b.key.includes(normB(q)));
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button></div></div>
@@ -975,14 +976,14 @@ async function pickStation(w,list,swim){
     if(swim){rec.swims={...(rec.swims||{})};if(s.id===rec.station)delete rec.swims[swim];else rec.swims[swim]={station:s.id,stationName:s.name}}
     else Object.assign(rec,{station:s.id,stationName:s.name,river:s.river});
     for(const p of passes.filter(x=>normS(x.water)===normS(w)&&x.flow&&(!swim||normS(x.spot)===normS(swim))))delete p.flow;
-    await saveRec(rec);if(stMap){stMap.remove();stMap=null}toast(swim?`${swim} kopplat till ${s.name}`:`${w} kopplat till ${s.name}`);renderFlowBox(w,list)};
+    await saveRec(rec);if(stMap){rmMap(stMap);stMap=null}toast(swim?`${swim} kopplat till ${s.name}`:`${w} kopplat till ${s.name}`);renderFlowBox(w,list)};
   const draw=q=>{const qq=normS(q||'');let SL=st.map(s=>({...s,dist:ref?distM(ref,{lat:s.lat,lon:s.lon}):null}));
     if(qq)SL=SL.filter(s=>normS(s.name+' '+s.river).includes(qq));const rv=wi&&wi.river?normS(wi.river):'',same=s=>rv&&normS(s.river)===rv?0:1;if(ref)SL.sort((a,b)=>same(a)-same(b)||a.dist-b.dist);else SL.sort((a,b)=>same(a)-same(b)||a.name.localeCompare(b.name,'sv'));
     const top=SL.slice(0,8);
     $('#wvStList').innerHTML=top.map((s,k)=>`<button type="button" class="stbtn${cur&&cur.id===s.id?' cur':''}" data-st="${esc(s.id)}"><span class="stno">${k+1}</span><b>${esc(s.name)}</b> <span class="sub">${esc(s.river)}${s.dist!=null?` · ${s.dist<10000?fmt(s.dist/1000,1):fmt(s.dist/1000,0)} km bort`:''}${cur&&cur.id===s.id?' · vald':''}</span></button>`).join('')||'<p class="sub">Ingen station matchar.</p>';
     $('#wvStList').querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>choose(st.find(x=>x.id===b.dataset.st)));
     /* karta med stationerna som numrerade prickar */
-    if(stMap){stMap.remove();stMap=null}
+    if(stMap){rmMap(stMap);stMap=null}
     const mb=$('#wvStMap');if(!window.L||!top.length){mb.hidden=true;return}mb.hidden=false;
     stMap=L.map(mb,{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(stMap);const b=[];
     top.forEach((s,k)=>{const m=L.circleMarker([s.lat,s.lon],{radius:11,color:'#fff',weight:2,fillColor:cur&&cur.id===s.id?'#2f9e44':'#1971c2',fillOpacity:.95});
@@ -1102,6 +1103,98 @@ async function importDepth(w,file,merge){
   await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();autoSync();return {n,grid};
 }
 
+/* ---------- hitta tillbaka ----------
+   Karta i realtid: din position (GPS), vilket håll telefonen pekar (kompass) och tidigare platser i vattnet
+   (hål, utlägg, fiskar, runs, mäskningar, swims). Välj en plats för att se avstånd och riktning dit. */
+const VADERSTR=['N','NO','O','SO','S','SV','V','NV'];
+const dirName=b=>VADERSTR[Math.round(((b%360)+360)%360/45)%8];
+function bearingDeg(a,b){const r=Math.PI/180,f1=a.lat*r,f2=b.lat*r,dl=(b.lon-a.lon)*r;
+  const y=Math.sin(dl)*Math.cos(f2),x=Math.cos(f1)*Math.sin(f2)-Math.sin(f1)*Math.cos(f2)*Math.cos(dl);return (Math.atan2(y,x)/r+360)%360}
+const distTxt=m=>m<1000?`${Math.round(m)} m`:`${fmt(m/1000,m<10000?2:1)} km`;
+function navPts(water){
+  const ws=water?[water]:[...new Set(passes.map(p=>p.water).filter(Boolean))];
+  const L=[];
+  for(const w of ws){L.push(...baitPlaces(w,'',null).map(x=>({...x,water:w})));
+    for(const p of passes)if(normS(p.water)===normS(w))for(const e of p.events||[])if(e.pos&&e.pos.lat!=null&&['run','lost','note','mask'].includes(e.type))
+      L.push({lat:+e.pos.lat,lon:+e.pos.lon,date:e.date||p.date,spot:p.spot||'',water:w,label:`${e.date||p.date} ${EV[e.type]?.[1]||''}${e.rod&&rodName(p,e.rod)?' · '+rodName(p,e.rod):''}`,kind:'run'})}
+  const W=new Set(ws.map(normS));
+  L.push(...knownPlaces().filter(x=>W.has(normS(x.water))));
+  return dedupePts(L,3)}
+function openNav(water){
+  water=(water||'').trim();
+  $('#navDlg')?.remove();
+  const d=document.createElement('dialog');d.id='navDlg';d.className='navdlg';
+  d.innerHTML=`<div class="navhead"><div><b>🧭 Hitta tillbaka</b><br><span class="sub">${water?esc(water):'Alla vatten'}</span></div><button type="button" class="btn ghost dlgx" aria-label="Stäng">✕</button></div>
+    <div id="navMap" class="navmap"></div>
+    <div id="navInfo" class="navinfo"></div>
+    <div class="navbtns"><button type="button" class="btn small" id="navFollow" aria-pressed="true">Följ min position</button><button type="button" class="btn small" id="navCompass">Slå på kompass</button></div>
+    <div id="navList" class="poswpts"></div>`;
+  document.body.append(d);
+  const st={me:null,acc:null,head:null,headSrc:'',target:null,follow:true,watch:null},pts=navPts(water);
+  let m=null,meMk=null,accC=null,line=null,tMk=null;
+  const info=()=>{
+    const el=$('#navInfo');if(!el)return;
+    const headTxt=st.head!=null?`Du pekar mot ${dirName(st.head)} (${Math.round(st.head)}°)`:'Kompassen är av: kartan har norr uppåt';
+    const meTxt=st.me?`Din position ±${st.acc||'?'} m · ${headTxt}`:'Väntar på din position …';
+    let t='';
+    if(st.target){const x=st.target;
+      if(st.me){const dm=distM(st.me,x),b=bearingDeg(st.me,x),rel=st.head!=null?b-st.head:b;
+        const near=dm<=Math.max(5,(st.acc||0));
+        t=`<div class="navtgt"><span class="navarrow${near?' here':''}" style="transform:rotate(${near?0:rel}deg)">${near?'◎':'⬆'}</span><div><b>${esc(x.label)}</b><br>${near?'Du är framme (inom GPS-osäkerheten)':`<span class="navdist">${distTxt(dm)}</span> åt ${dirName(b)} (${Math.round(b)}°)${st.head!=null?'':'<br><span class="sub">Pilen visar riktningen med norr uppåt</span>'}`}</div></div>`}
+      else t=`<div class="navtgt"><div><b>${esc(x.label)}</b><br><span class="sub">Avstånd visas när din position har hittats</span></div></div>`}
+    else t=pts.length?'<p class="sub" style="margin:0">Välj en plats på kartan eller i listan för att se avstånd och riktning dit.</p>':'<p class="sub" style="margin:0">Inga sparade platser här ännu. Platser sparas när du loggar fisk, runs och spön med position.</p>';
+    el.innerHTML=`<p class="sub" style="margin:0 0 6px">${meTxt}</p>${t}`;
+    const cone=d.querySelector('.navcone');if(cone){cone.style.display=st.head!=null?'':'none';cone.style.transform=`rotate(${st.head||0}deg)`}
+  };
+  const list=()=>{const el=$('#navList');if(!el)return;
+    const L=st.me?pts.slice().sort((a,b)=>distM(st.me,a)-distM(st.me,b)):pts;
+    el.innerHTML=L.length?`<p class="sub" style="margin:6px 0">${st.me?'Närmast dig':'Tidigare platser'}:</p>`+L.slice(0,12).map((x,i)=>`<button type="button" class="btn small${st.target===x?' primary':''}" data-np="${i}"><i class="pdot" style="background:${ptColor(x.kind)}"></i>${esc(x.label)}${st.me?` · ${distTxt(distM(st.me,x))}`:''}</button>`).join(''):'';
+    el.querySelectorAll('[data-np]').forEach(b=>b.onclick=()=>pick(L[+b.dataset.np]))};
+  const drawTarget=()=>{if(!m)return;
+    if(tMk){m.removeLayer(tMk);tMk=null}if(line){m.removeLayer(line);line=null}
+    if(!st.target)return;
+    tMk=L.circleMarker([st.target.lat,st.target.lon],{radius:11,color:'#ff7a1f',weight:3,fill:false,interactive:false}).addTo(m);
+    if(st.me)line=L.polyline([[st.me.lat,st.me.lon],[st.target.lat,st.target.lon]],{color:'#ff7a1f',weight:3,dashArray:'6 6',interactive:false}).addTo(m)};
+  const pick=x=>{st.target=x;drawTarget();info();list();
+    if(m&&st.me&&!st.follow)m.fitBounds([[st.me.lat,st.me.lon],[x.lat,x.lon]],{padding:[40,40],maxZoom:19})};
+  const onPos=g=>{const first=!st.me;st.me={lat:g.coords.latitude,lon:g.coords.longitude};st.acc=Math.round(g.coords.accuracy||0)||null;
+    if(st.headSrc!=='kompass'&&g.coords.heading!=null&&!isNaN(g.coords.heading)&&(g.coords.speed||0)>0.7){st.head=g.coords.heading;st.headSrc='gps'}
+    if(m){const ll=[st.me.lat,st.me.lon];
+      if(!meMk){meMk=L.marker(ll,{icon:L.divIcon({className:'navme',html:'<div class="navme-in"><i class="navcone"></i><b></b></div>',iconSize:[64,64],iconAnchor:[32,32]}),interactive:false,keyboard:false}).addTo(m);
+        accC=L.circle(ll,{radius:st.acc||10,color:'#4dabf7',weight:1,fillOpacity:.12,interactive:false}).addTo(m)}
+      else{meMk.setLatLng(ll);accC.setLatLng(ll);accC.setRadius?.(st.acc||10)}
+      if(st.follow)m.setView(ll,first?Math.max(m.getZoom?.()||0,17):(m.getZoom?.()||17),{animate:false});
+      drawTarget()}
+    info();if(first||!list.t||Date.now()-list.t>4000){list.t=Date.now();list()}};
+  const onErr=()=>{if(!st.me){const el=$('#navInfo');if(el)el.innerHTML='<p class="sub" style="margin:0">Kunde inte hämta din position. Tillåt platsåtkomst för sidan i telefonens inställningar.</p>'}};
+  const onOri=e=>{let h=null;
+    if(e.webkitCompassHeading!=null)h=e.webkitCompassHeading;
+    else if((e.absolute||e.type==='deviceorientationabsolute')&&e.alpha!=null)h=360-e.alpha;
+    if(h==null||isNaN(h))return;
+    h=(h+(screen.orientation?.angle||window.orientation||0)+360)%360;st.head=h;st.headSrc='kompass';
+    const b=$('#navCompass');if(b&&!b.hidden)b.hidden=true;
+    if(!onOri.t||Date.now()-onOri.t>120){onOri.t=Date.now();info()}};
+  const startCompass=()=>{window.addEventListener('deviceorientationabsolute',onOri);window.addEventListener('deviceorientation',onOri)};
+  const needPerm=typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission==='function';
+  startCompass();if(!needPerm)$('#navCompass').hidden=true;
+  $('#navCompass').onclick=async()=>{try{const r=await DeviceOrientationEvent.requestPermission();if(r==='granted')$('#navCompass').hidden=true;else toast('Kompassen fick inte tillåtelse')}catch{toast('Kompassen gick inte att starta')}};
+  $('#navFollow').onclick=()=>{st.follow=!st.follow;$('#navFollow').setAttribute('aria-pressed',st.follow);if(st.follow&&st.me&&m)m.setView([st.me.lat,st.me.lon])};
+  const close=()=>{if(st.watch!=null)navigator.geolocation?.clearWatch(st.watch);window.removeEventListener('deviceorientationabsolute',onOri);window.removeEventListener('deviceorientation',onOri);
+    const mm=m;m=null;meMk=accC=line=tMk=null;try{mm&&rmMap(mm)}catch{}d.close();d.remove()};
+  d.querySelector('.dlgx').onclick=close;d.addEventListener('cancel',e=>{e.preventDefault();close()});
+  if(d.showModal)d.showModal();else d.setAttribute('open','');
+  if(window.L){
+    const c=pts.length?[pts[0].lat,pts[0].lon]:[62.5,16];
+    m=L.map('navMap',{zoomControl:true}).setView(c,pts.length?16:4);addBase(m);
+    if(pts.length>1)m.fitBounds(pts.map(x=>[x.lat,x.lon]),{padding:[30,30],maxZoom:18});
+    addPtDots(m,pts,pick);
+    m.on('dragstart',()=>{if(st.follow){st.follow=false;$('#navFollow').setAttribute('aria-pressed','false')}});
+    setTimeout(()=>m&&m.invalidateSize(),200);
+  }else $('#navMap').hidden=true;
+  if(navigator.geolocation)st.watch=navigator.geolocation.watchPosition(onPos,onErr,{enableHighAccuracy:true,maximumAge:2000,timeout:30000});
+  else onErr();
+  info();list();
+}
 /* ---------- tidigare platser ----------
    Platser du redan satt, så att de kan väljas igen och visas som prickar på kartan.
    betesplatser: fiskarnas c.pos, spönas s.pos och mäskningarnas position. platser: swims och passens positioner. */
@@ -1157,7 +1250,7 @@ function openPos(c,p,done){
   if(prev.length){$('#posPrev').innerHTML=`<p class="sub" style="margin:6px 0">Tidigare platser i ${esc(w)} (prickarna på kartan)${sp?', '+esc(sp)+' först':''}:</p>`+prev.slice(0,12).map((x,i)=>`<button type="button" class="btn small" data-prev="${i}"><i class="pdot" style="background:${ptColor(x.kind)}"></i>${esc(x.label)}${x.n>1?` (${x.n})`:''}</button>`).join('');
     $('#posPrev').querySelectorAll('[data-prev]').forEach(b=>b.onclick=()=>pick(prev[+b.dataset.prev]))}
   const center=pos||sw||(()=>{const r=passes.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return r?{lat:+r.lat,lon:+r.lon}:p.lat!=null?{lat:+p.lat,lon:+p.lon}:g?{lat:g.grid.lat0+g.grid.ny*g.grid.dLat/2,lon:g.grid.lon0+g.grid.nx*g.grid.dLon/2}:null})();
-  if(posMap){posMap.remove();posMap=null}
+  if(posMap){rmMap(posMap);posMap=null}
   if(window.L&&center){posMap=L.map('posMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([center.lat,center.lon],pos||sw?17:15);addBase(posMap);
     if(g)addDepthLayers(posMap,g.grid);
     if(sw)L.circleMarker([sw.lat,sw.lon],{radius:7,color:'#fff',weight:2,fillColor:'#2f7d32',fillOpacity:1}).addTo(posMap);
@@ -1174,7 +1267,7 @@ function openPos(c,p,done){
   $('#posCancel').onclick=()=>d.close();
   $('#posSave').onclick=()=>{d.close();done(pos)};
   if($('#posDel'))$('#posDel').onclick=()=>{d.close();done(null)};
-  d.onclose=()=>{if(posMap){posMap.remove();posMap=null}};
+  d.onclose=()=>{if(posMap){rmMap(posMap);posMap=null}};
   if(d.showModal)d.showModal();else d.setAttribute('open','');show();
 }
 function gpxDownload(name,pts){
@@ -1822,7 +1915,7 @@ function openWaterView(w,selSwim){
   navPush({t:'water',w,sel:selSwim||null});
   const list=passes.filter(p=>p.water===w).sort((a,b)=>(b.date+(b.start||'')).localeCompare(a.date+(a.start||'')));
   const names=swimNames(w);
-  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
   const fish=list.reduce((t,p)=>t+nCatch(p),0),succ=list.filter(p=>success(p)).length;
   const big=list.flatMap(p=>(p.catches||[]).filter(c=>c.weight!=null&&!(c.count>1)).map(c=>({c,p}))).sort((a,b)=>b.c.weight-a.c.weight)[0];
   const regs=list.reduce((t,p)=>t+(p.catches||[]).filter(isRegga).length,0);
@@ -1974,7 +2067,7 @@ async function mergeSwims(w,fromName,toName){
 function openFishList(w,mode,sort){
   navPush({t:'fish',w,mode,sort:sort||'w'});
   sort=sort||'w';
-  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
   const list=passes.filter(p=>p.water===w);
   const back=()=>openFishList(w,mode,sort);
   let body='',title='',sub='';
@@ -2028,7 +2121,7 @@ function openSwimEdit(w,name){
     ${ex?'<div style="margin:24px 0"><button type="button" class="btn" id="eDel" style="color:var(--fly)">Ta bort swim</button> <span class="sub">Passen behåller swimmets namn.</span></div>':''}
   </form>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
-  sh.querySelector('[data-close]').onclick=()=>navBack(()=>{sh.hidden=true;if(map){map.remove();map=null;marker=null}E=null});
+  sh.querySelector('[data-close]').onclick=()=>navBack(()=>{sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null});
   $('#eGeo').onclick=()=>navigator.geolocation?.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000});
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
@@ -2046,7 +2139,7 @@ function openSwimEdit(w,name){
       tgt.updatedAt=now;await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
       if(ex){const t={id:ex.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==ex.id).concat(t)}
       let moved=0;for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&normS(x.spot)===normS(oldName)){x.spot=tgt.name;x.updatedAt=now;await put('passes',x);moved++}
-      refresh();sh.hidden=true;if(map){map.remove();map=null;marker=null}E=null;toast(`Swimmen slogs ihop, ${moved} pass flyttades till ${tgt.name}`);autoSync();back();return;
+      refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;toast(`Swimmen slogs ihop, ${moved} pass flyttades till ${tgt.name}`);autoSync();back();return;
     }
     p.name=nm;p.notes=$('#sw_notes').value;p.lat=num($('#e_lat').value);p.lon=num($('#e_lon').value);delete p._hintLat;delete p._hintLon;
     {const ar=E.getArea?E.getArea():null;if(ar){p.area=ar;const c=areaCentroid(ar);p.lat=+c[0].toFixed(5);p.lon=+c[1].toFixed(5)}else delete p.area}
@@ -2055,11 +2148,11 @@ function openSwimEdit(w,name){
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);
     let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&normS(x.spot)===normS(oldName)){x.spot=nm;x.updatedAt=now;await put('passes',x);moved++}
-    refresh();sh.hidden=true;if(map){map.remove();map=null;marker=null}E=null;
+    refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;
     toast('Swimmet sparades'+(moved?`, ${moved} pass bytte namn`:''));autoSync();back();
   };
   $('#eForm').onsubmit=e=>{e.preventDefault();doSave()};$('#eSave').onclick=doSave;
-  if(ex)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);sh.hidden=true;if(map){map.remove();map=null;marker=null}E=null;toast('Swimmet togs bort');autoSync();back()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
+  if(ex)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;toast('Swimmet togs bort');autoSync();back()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
   $('#swimList').innerHTML=swimNames(w).filter(x=>normS(x)!==normS(oldName)).map(x=>`<option>${esc(x)}</option>`).join('');
   $('#sw_name').addEventListener('input',()=>{E&&(E.mergeOk=false);$('#eSave').textContent='Spara'});
   renderPhotos();initMap();
@@ -2424,12 +2517,13 @@ function openLiveStart(){
       <label class="w2">Sällskap<input id="lsCompany" list="peopleList" placeholder="Vilka fiskar du med?"></label></div>
     <p class="sub" id="lsRodsTxt" style="margin:4px 0 0"></p>
     <div id="lsRecent" class="lsrecent"></div>
-    <div class="row wbtns"><button type="button" class="btn" id="lsCancel">Avbryt</button><button type="button" class="btn primary" id="lsGo">▶ Starta</button></div>`;
+    <div class="row wbtns"><button type="button" class="btn" id="lsNav">🧭 Hitta tillbaka</button><button type="button" class="btn" id="lsCancel">Avbryt</button><button type="button" class="btn primary" id="lsGo">▶ Starta</button></div>`;
   const rodsTxt=()=>{const L=lastRods($('#lsWater').value.trim(),$('#lsSpot').value.trim()),n=parseInt($('#lsRods').value)||0;
     $('#lsRodsTxt').innerHTML=n?L&&L.rods.length===n?`Spöna läggs ut som förra gången: ${L.rods.map(r=>`<b>${esc(r.name)}</b>${setTxt(r.sets[0])?' '+setTxt(r.sets[0]):''}`).join(', ')}. Ändra under passet genom att trycka på spöt.`:'Du loggar varje spö för sig och väljer spö när du trycker Fisk eller Run.':'Med 0 spön loggar du som tidigare, utan koppling till spön.'};
   const rec=()=>{showRecent($('#lsRecent'),$('#lsWater').value.trim(),$('#lsSpot').value.trim());rodsTxt()};$('#lsRods').oninput=rodsTxt;
   const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=sw;$('#lsSpot').onchange=rec;sw();
   $('#lsCancel').onclick=()=>d.close();
+  $('#lsNav').onclick=()=>openNav($('#lsWater').value.trim());
   $('#lsGo').onclick=async()=>{const w=$('#lsWater').value.trim();if(!w){toast('Ange vattendrag');return}
     const sp=$('#lsSpot').value.trim(),sw0=findSwim(w,sp),prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];
     const now=new Date().toISOString();
@@ -2471,7 +2565,7 @@ function drawLive(){
   const ev=p.events||[],cnt=t=>ev.filter(e=>e.type===t).length;
   const fc=liveFish&&(p.catches||[]).find(c=>c.id===liveFish);
   const spOpts=[...new Set([p.target,...(p.catches||[]).map(c=>c.species),...speciesList().slice(0,4)].filter(Boolean))].slice(0,6);
-  sh.innerHTML=`<div class="livehead"><button type="button" class="btn ghost" id="liveMin">⌄ Minimera</button><div class="livettl"><b>${esc(p.water)}</b>${p.spot?' · '+esc(p.spot):''}<br><span class="sub">Sedan ${esc(p.start)} · <span id="liveElapsed">${elapsedTxt(p)}</span></span></div></div>
+  sh.innerHTML=`<div class="livehead"><button type="button" class="btn ghost" id="liveMin">⌄ Minimera</button><div class="livettl"><b>${esc(p.water)}</b>${p.spot?' · '+esc(p.spot):''}<br><span class="sub">Sedan ${esc(p.start)} · <span id="liveElapsed">${elapsedTxt(p)}</span></span></div><button type="button" class="btn ghost" id="liveNav" title="Hitta tillbaka till tidigare platser">🧭 Karta</button></div>
     <div class="livecnt"><span><b>${cnt('fish')}</b> fisk</span><span><b>${cnt('run')}</b> runs</span><span><b>${cnt('lost')}</b> tappade</span></div>
     ${(p.rods||[]).length?`<div class="rodstrip">${p.rods.map(r=>{const n=ev.filter(e=>e.rod===r.id&&['fish','run','lost'].includes(e.type)).length,s=curSet(r);return `<button type="button" class="rodchip" data-rodedit="${esc(r.id)}"><b>${esc(r.name)}</b><span>${setTxt(s)||'Tryck för att fylla i'}</span>${n?`<em>${n} ⚡</em>`:''}</button>`}).join('')}<button type="button" class="rodchip add" data-rodedit="">+ Spö</button></div>`:''}
     ${liveRodPick?`<div class="livefish"><h3>${EV[liveRodPick][0]} ${EV[liveRodPick][1]}: vilket spö?</h3><div class="rodpick">${p.rods.map(r=>`<button type="button" class="lbtn" data-rodpick="${esc(r.id)}">${esc(r.name)}<small>${setTxt(curSet(r))}</small></button>`).join('')}</div>
@@ -2493,7 +2587,7 @@ function drawLive(){
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
     <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.pos?' 📍':''}</span>${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
     <div class="liveends"><button type="button" class="btn livecancel" id="liveCancel">✕ Avbryt pass</button><button type="button" class="btn liveend" id="liveEnd">■ Avsluta pass</button></div>`;
-  $('#liveMin').onclick=closeLive;
+  $('#liveMin').onclick=closeLive;$('#liveNav').onclick=()=>openNav(p.water);
   showRecent($('#liveRecent'),p.water,p.spot);
   sh.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>{const t=b.dataset.ev;
     if(t==='mask'){const last=masks.filter(m=>m.water===p.water&&sameSpot(m,p)).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];liveEvent('mask');openQuickMask(last||{kind:'mask',water:p.water,spot:p.spot,lat:p.lat,lon:p.lon,items:[]});return}
@@ -3000,7 +3094,7 @@ function renderMask(){
   drawMaskMap(L);renderCampaigns();renderMaskAnalysis();
 }
 function drawMaskMap(L0){
-  const el=$('#maskMap');if(maskMap){maskMap.remove();maskMap=null}
+  const el=$('#maskMap');if(maskMap){rmMap(maskMap);maskMap=null}
   const pts=L0.filter(m=>m.lat!=null);
   el.hidden=$('#maskLeg').hidden=!window.L||!pts.length;
   if(el.hidden)return;
@@ -3245,7 +3339,7 @@ function drawChart(box,p){
   };
   draw();const ro=new ResizeObserver(draw);ro.observe(box);
 }
-function closeSheets(){if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){viewMap.remove();viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){map.remove();map=null;marker=null}E=null}
+function closeSheets(){if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
 
 /* ---------- editor ---------- */
 let E=null,map=null,marker=null;
@@ -3368,6 +3462,8 @@ function showHint(){
   const hp=$('#hPos');if(hp)hp.onclick=()=>{setPos(gps.lat,gps.lon,true);showHint()};
 }
 /* Bakgrundskarta: satellit (Esri World Imagery) som standard, vanlig karta (OpenStreetMap) som alternativ */
+/* Leaflet kastar fel om kartan tas bort mitt i en zoomanimation. */
+function rmMap(m){try{m.stop?.();m.remove();m._animatingZoom=false}catch{}}
 function addBase(m){
   const esri='https://server.arcgisonline.com/ArcGIS/rest/services/';
   const sat=L.layerGroup([

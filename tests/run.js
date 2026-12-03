@@ -1007,6 +1007,34 @@ const scenarios = {
     check('fisken får platsen', (await page.textContent('.catchrow [data-cpos]')).includes('Plats satt'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Hitta tillbaka med karta i realtid'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { permissions: ['geolocation'], geolocation: { latitude: 57.1003, longitude: 14.2, accuracy: 4 } } });
+    page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Isviken'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2026-02-01');
+    await page.fill('#e_lat', '57.1'); await page.fill('#e_lon', '14.2'); await page.dispatchEvent('#e_lon', 'change');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Gädda');
+    await page.click('.catchrow [data-cpos]'); await W(300);
+    await page.fill('#posIn', '57.10050, 14.20080'); await page.click('#posUse'); await page.click('#posSave'); await W(200);
+    await page.click('#eSave'); await W(900);
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Isviken'); await page.dispatchEvent('#lsWater', 'change');
+    await page.click('#lsNav'); await W(800);
+    check('kartan öppnas från passtarten', !!(await page.$('#navDlg[open]')));
+    const l = await page.textContent('#navList');
+    check('tidigare platser sorterade efter avstånd', l.includes('Närmast dig') && l.includes('Gädda') && l.includes('Udden') && / m/.test(l), l);
+    await page.click('#navList [data-np]:has-text("Gädda")'); await W(200);
+    let t = await page.textContent('#navInfo');
+    check('avstånd och riktning till vald plats', /\d+ m åt (N|NO|O|SO|S|SV|V|NV) \(\d+°\)/.test(t) && t.includes('Din position ±4 m'), t);
+    await page.evaluate(() => { const e = new Event('deviceorientationabsolute'); Object.assign(e, { alpha: 270, absolute: true }); window.dispatchEvent(e); }); await W(200);
+    t = await page.textContent('#navInfo');
+    check('kompassen visar vart telefonen pekar', t.includes('Du pekar mot O (90°)'), t);
+    await page.click('#navDlg .dlgx'); await W(200);
+    check('kartan stängs', !(await page.$('#navDlg')));
+    await page.click('#lsGo'); await W(500);
+    await page.click('#liveNav'); await W(500);
+    check('kartan finns i live-läget', !!(await page.$('#navDlg[open]')) && (await page.textContent('#navDlg')).includes('Isviken'));
+    await page.click('#navDlg .dlgx'); await W(200);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Omkrets på fisken'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');

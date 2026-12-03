@@ -38,7 +38,9 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07k)
+## Läget nu (version 2026-12-07l)
+- Hitta tillbaka (`openNav(water)`, `navPts`): helskärmskarta med `watchPosition`, kompass via `deviceorientation(absolute)`/`webkitCompassHeading` (iOS kräver `requestPermission`), avstånd och bäring till vald plats. Knappar `#liveNav` och `#lsNav`. `rmMap` tar bort Leaflet-kartor utan fel mitt i zoomanimation.
+- Nästa: Simon valde fisketyp vid passtart (sjö, rinnande, båt, is) som döljer ovidkommande fält, plus inställningen Visa alla fält.
 - Wrapped (`openYearStory`) har bilden "Du fiskade inte bara ensam" med sällskap (`p.company`) och andras fiskar (`c.angler`).
 - Utkast av passformuläret i `fd_draft` (sparas 0,5 s efter ändring, bilder i `photos`, återställs vid start, max 14 dagar). Nyheter och mål väntar med `whenIdle` tills inget formulär eller dialog är öppet. Live-läget öppnas igen via `fd_liveopen`.
 - Tidigare platser: `knownPlaces` (swims och pass) visas som prickar och knappar `#prevPlaces` i `initMap`, `baitPlaces` (fisk, utlägg, mäskning) i `openPos`.
