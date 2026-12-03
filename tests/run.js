@@ -255,7 +255,7 @@ const scenarios = {
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
     { const t = await page.textContent('#welcome');
-      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('Vattenföring') && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('version 2026-12-07') && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
     await page.click('#wClose'); await W(300);
     await page.click('[data-tab=installn]'); await page.click('#pNews'); await W(200);
     check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));
@@ -852,6 +852,13 @@ const scenarios = {
     await page.click('[data-tab=rekord]'); await W(400);
     const pb = await page.textContent('#pbTable');
     check('andras fiskar räknas inte som personligt rekord', pb.includes('10 kg') && !pb.includes('30 kg'), pb.slice(0, 200));
+    await page.click('[data-tab=stats]'); await W(300);
+    if (await page.$('#yrPlay')) { await page.click('#yrPlay'); await W(400); let t = '';
+      for (let i = 0; i < 12 && !t.includes('inte bara ensam'); i++) { t = await page.textContent('#yrStory'); if (!t.includes('inte bara ensam')) { await page.click('.ys-next'); await W(250); } }
+      check('wrapped: sällskapet visas', t.includes('Du fiskade inte bara ensam') && t.includes('1 av 1 pass med sällskap') && t.includes('Hugo') && t.includes('1 pass tillsammans'), t.slice(0, 300));
+      check('wrapped: andras fiskar', t.includes('Ellen: 1 fisk') && t.includes('Största Karp 30 kg'));
+      await page.keyboard.press('Escape'); await W(200); }
+    else check('wrapped-knapp finns', false);
     await page.click('#liveBtn'); await W(200);
     await page.fill('#lsWater', 'Barnsjön'); await page.fill('#lsCompany', 'Ellen'); await page.click('#lsGo'); await W(400);
     await page.click('[data-ev=fish]'); await W(300);

@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07j)
+## Läget nu (version 2026-12-07k)
+- Wrapped (`openYearStory`) har bilden "Du fiskade inte bara ensam" med sällskap (`p.company`) och andras fiskar (`c.angler`).
 - Utkast av passformuläret i `fd_draft` (sparas 0,5 s efter ändring, bilder i `photos`, återställs vid start, max 14 dagar). Nyheter och mål väntar med `whenIdle` tills inget formulär eller dialog är öppet. Live-läget öppnas igen via `fd_liveopen`.
 - Tidigare platser: `knownPlaces` (swims och pass) visas som prickar och knappar `#prevPlaces` i `initMap`, `baitPlaces` (fisk, utlägg, mäskning) i `openPos`.
 - Anmälan till Storfiskregistret som test: `openSfr`, uppgifter i `c.sfr` (kommun, depth, scale, witness, sent, skip), påminnelse på Idag i en månad. Länk till https://medlem.sportfiskarna.se/web_regfish_new.php. Koppling till medlemskontot går inte: bara egen inloggning med lösenord, inget API eller OAuth.
