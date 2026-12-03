@@ -1131,6 +1131,9 @@ const scenarios = {
     await page.click('[data-tab=stats]'); await W(200);
     await page.evaluate(() => { const pl = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__played = this.src; return pl.call(this); }; });
     if (await page.$('#yrPlay')) { await page.click('#yrPlay'); await W(500);
+      await page.keyboard.press('Escape'); await W(200);
+      await page.click('#yrBox .yrbanner b'); await W(400);
+      check('tryck på bannern öppnar storyn', !(await page.$eval('#yrStory', e => e.hidden)));
       check('musik: startar när storyn öppnas', /^blob:|wrapped\.mp3$/.test(await page.evaluate(() => window.__played || '')), await page.evaluate(() => window.__played));
       check('musik: ljudknapp i story', (await page.textContent('#yrStory .ys-snd')) === '🔊');
       check('musik: wrapped.mp3 finns', (await page.evaluate(async () => { const r = await fetch('wrapped.mp3'); const b = await r.arrayBuffer(); return r.ok && b.byteLength > 100000; })));

@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07p',punkter:['Tryck var som helst på bannern Mitt fiskeår för att bläddra genom året, precis som med ▶ Bläddra.']},
   {id:'2026-12-07o',punkter:['<b>Musik i Mitt fiskeår</b>: när du bläddrar genom året spelas ett eget stycke gjort för Metedagboken. Stäng av och slå på med 🔊 uppe till höger, appen kommer ihåg valet. På iPhone är det tyst när ljudet är avstängt med knappen på sidan.']},
   {id:'2026-12-07n',punkter:['Mitt fiskeår: bilden Du fiskade inte bara ensam visar nu bilder på alla fiskar som de du fiskade med fick, även fiskar utan vikt.']},
   {id:'2026-12-07m',punkter:['<b>Fisketyp</b>: välj Sjö från land, Rinnande vatten, Båt eller Is överst i passet och när du startar ett pass. Formuläret anpassas: vid is och båt döljs wraps och riktmärke, och knappen Min position nu visas. Appen föreslår samma fisketyp som förra gången i vattnet, eller Rinnande vatten om vattnet är kopplat till SMHI. Vill du se allt slår du på Visa alla fält under Inställningar.']},
@@ -2459,7 +2460,10 @@ function openYearStory(yr){
 function renderYearBox(){const el=$('#yrBox');if(!el)return;const y=new Date().getFullYear(),m=new Date().getMonth();const yr=m===0?y-1:y;
   if(!passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){el.innerHTML='';return}
   el.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen">Skapa bild</button></span></div>`;
-  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr);setTimeout(ysPrefetch,1500)}
+  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr);yrBannerTap(el,yr);setTimeout(ysPrefetch,1500)}
+/* Ett tryck var som helst på bannern gör samma sak som ▶ Bläddra (utom på knapparna). */
+function yrBannerTap(box,yr){const b=box.querySelector('.yrbanner');if(!b)return;b.classList.add('tap');
+  b.onclick=e=>{if(e.target.closest('button'))return;openYearStory(yr)}}
 
 /* ---------- startsidan Idag ---------- */
 let todayFc=null;
@@ -2496,7 +2500,7 @@ function renderIdag(){
       ${last&&on('last')?card('pass','🎣','Senaste passet',`${esc(last.date)} · ${esc(last.water)}${last.spot?' · '+esc(last.spot):''}<br><span class="sub">${(last.catches||[]).length?(last.catches||[]).slice(0,3).map(catchTxt).join(', '):'Blankpass'}</span>`,` data-pid="${esc(last.id)}"`):''}
       ${!on('ytd')?'':card('stats','📈',`${yr} hittills`,`${yp.length} pass · ${ycat.reduce((t,x)=>t+(x.c.count||1),0)} fiskar · ${ycat.filter(x=>isRegga(x.c)).length} reggor${ybig?`<br><span class="sub">Största: ${catchTxt(ybig.c)}, ${esc(ybig.p.water)}</span>`:''}`)}
     </div>`;
-  {const yb=$('#yrIdag');if(yb){const yr=t.getMonth()===0?t.getFullYear()-1:t.getFullYear();if(passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){yb.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay2">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen2">Skapa bild</button></span></div>`;$('#yrOpen2').onclick=()=>openYear(yr);$('#yrPlay2').onclick=()=>openYearStory(yr)}}}
+  {const yb=$('#yrIdag');if(yb){const yr=t.getMonth()===0?t.getFullYear()-1:t.getFullYear();if(passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){yb.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay2">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen2">Skapa bild</button></span></div>`;$('#yrOpen2').onclick=()=>openYear(yr);$('#yrPlay2').onclick=()=>openYearStory(yr);yrBannerTap(yb,yr);setTimeout(ysPrefetch,1500)}}}
   {const fb=$('#idFlow');const lw=real.find(p=>winfo(p.water))?.water;
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
