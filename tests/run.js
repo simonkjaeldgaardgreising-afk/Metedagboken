@@ -134,6 +134,19 @@ const scenarios = {
     await W(300); check('passet visar mäskning före', (await page.textContent('#viewSheet')).includes('Mäskning före passet'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Bete kan rensas'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 844 } });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Rensjön'); await page.fill('#e_date', '2025-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=bait]', 'Boilie');
+    check('rensknapp syns med bete', await page.isVisible('.catchrow .bt [data-clr]'));
+    await page.click('.catchrow .bt [data-clr]');
+    check('betet tömt', await page.$eval('.catchrow [data-k=bait]', i => i.value) === '');
+    check('rensknapp dold när tomt', !(await page.isVisible('.catchrow .bt [data-clr]')));
+    await page.click('#eSave'); await W(900);
+    const p = (await idbAll(page, 'passes')).find(x => x.water === 'Rensjön');
+    check('fisken sparad utan bete', p && p.catches[0].bait === '', p && p.catches[0]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Reggagränser förifyllda'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);

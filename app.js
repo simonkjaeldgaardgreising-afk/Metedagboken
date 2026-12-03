@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07v',punkter:['<b>Bete går att tömma</b>: tryck på krysset i fältet Bete om du inte minns vilket bete fisken tog.']},
   {id:'2026-12-07u',punkter:['<b>Reggagränserna är ifyllda</b> med Sportfiskarnas minimivikter för Storfiskregistret (gäller från 2023-06-14). Har du sparat egna gränser ligger de kvar, och knappen Fyll i Sportfiskarnas gränser hämtar de officiella.']},
   {id:'2026-12-07t',punkter:['Hitta saknade pass visar nu bilderna i varje förslag, även från Google Foto. Tryck på en bild för att se den större och bläddra genom turen.','Förslagen visas nyast först. Du kan sortera på äldst först eller flest bilder, välja år och visa fler i omgångar.']},
   {id:'2026-12-07s',punkter:['<b>Hitta saknade pass i bilder</b> (under Synk & backup): välj bilder från dina fisketurer, så visar appen turer som saknar pass. Bildfiler ger tid och plats, och en zip-fil från Google Foto går att välja direkt. Från Google Foto-kopplingen kommer bara datumet. Dagar som redan har pass och bilder utan kamerans tagningstid hoppas över. Inget skapas av sig självt: tryck Skapa pass, fyll i och spara.']},
@@ -2829,7 +2830,7 @@ function openRodEdit(rodId){
   $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${isNew?'Nytt spö':esc(r.name)}</h2>
     <div class="cform"><label class="w2">Namn<input id="reName" value="${esc(r.name)}" placeholder="t.ex. Vänster"></label>
       ${!wrapsShown(p)?'':`<label>Wraps<input id="reWraps" inputmode="decimal" value="${s0.wraps??''}" placeholder="t.ex. 14"></label><label>Riktmärke<input id="reMark" list="markList" value="${esc(s0.mark||'')}" placeholder="t.ex. vänstra eken"></label>`}
-      <label class="w2">Bete<input id="reBait" list="baitAll" value="${esc(s0.bait||'')}"></label>
+      <label class="w2">Bete<span class="clrw"><input id="reBait" list="baitAll" value="${esc(s0.bait||'')}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label>
       <label class="w2">Rigg<input id="reRig" list="rigList" value="${esc(s0.rig||'')}" placeholder="t.ex. Ronnie rig, krok 6, 20 cm"></label><datalist id="rigList">${rigOptions()}</datalist><p class="sub rigrec" id="reRec">${rigRecipe(rigByName(s0.rig))}</p></div>
     <div class="posline"><button type="button" class="btn small" id="reGps">📍 Min position</button><button type="button" class="btn small" id="reMap">På kartan…</button><span class="sub" id="rePos"></span></div>
     <p class="sub" id="reHelp" style="margin:6px 0 0">${gpsMode(p)?'Stå vid '+(p.mode==='is'?'hålet':'spöet')+' och tryck Min position, så sparas platsen med telefonens GPS.':'Plats behövs bara om du inte använder wraps, t.ex. med bait boat.'}</p>
@@ -2860,7 +2861,7 @@ function renderRodsForm(){
     ${rods.map(r=>`<div class="rodf" data-rod="${esc(r.id)}"><div class="row"><input data-rk="name" class="rname" value="${esc(r.name)}" aria-label="Spöets namn"><button type="button" class="btn small" data-rset>+ Byte under passet</button><button type="button" class="btn small ghost" data-rrm aria-label="Ta bort spöt">✕</button></div>
       ${r.sets.map((s,i)=>`<div class="rsetf" data-set="${esc(s.id)}">${i?`<label class="tm">Från<input data-sk="time" type="time" value="${esc(s.time||'')}"></label>`:'<span class="rfrom sub">Från start</span>'}
         <label class="wr ft-wr">Wraps<input data-sk="wraps" inputmode="decimal" value="${s.wraps??''}"></label><label class="mk ft-wr">Riktmärke<input data-sk="mark" list="markList" value="${esc(s.mark||'')}"></label>
-        <label class="bt">Bete<input data-sk="bait" list="baitAll" value="${esc(s.bait||'')}"></label><label class="rg">Rigg<input data-sk="rig" list="rigList" value="${esc(s.rig||'')}"></label>
+        <label class="bt">Bete<span class="clrw"><input data-sk="bait" list="baitAll" value="${esc(s.bait||'')}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label><label class="rg">Rigg<input data-sk="rig" list="rigList" value="${esc(s.rig||'')}"></label>
         <span class="rpos"><button type="button" class="btn small${s.pos?' on':''}" data-spos>📍 ${s.pos?'Plats satt':'Plats'}</button>${i?'<button type="button" class="btn small ghost" data-srm aria-label="Ta bort bytet">✕</button>':''}</span></div>`).join('')}</div>`).join('')}
     <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="eAddRod">+ Lägg till spö</button><span id="rodsLastSlot"></span></div>
     <datalist id="rigList">${rigOptions()}</datalist>`;
@@ -3694,6 +3695,8 @@ function collect(){
     const ro=g('rod');if(ro){if(ro.value)c.rod=ro.value;else delete c.rod}
     const an=g('angler');if(an){const v=an.value.trim();if(v&&!/^(jag|mig|mig själv)$/i.test(v))c.angler=v;else delete c.angler}});
 }
+/* Rensknapp i betesfälten: listfälten i mobilen är svåra att tömma. */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-clr]');if(!b)return;e.preventDefault();const i=b.parentElement.querySelector('input');if(!i)return;i.value='';i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));i.focus()});
 function renderCatches(){
   const el=$('#catches');
   const days=passDays(E.p),multi=days.length>1;
@@ -3706,7 +3709,7 @@ function renderCatches(){
     <label class="gi${CA(c.girth==null)}">Omkrets cm<input data-k="girth" inputmode="decimal" value="${c.girth??''}"></label>
     ${multi?`<label class="dg">Dag<select data-k="cdate"${c.date?'':' class="miss"'} onchange="this.classList.toggle('miss',!this.value)"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
     <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
-    <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
+    <label class="bt">Bete<span class="clrw"><input data-k="bait" list="baitAll" value="${esc(c.bait)}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
     <div class="rodrow${CA(!c.rod&&!c.angler)}">${(E.p.rods||[]).length?`<label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}<label>Fångstman<input data-k="angler" list="peopleList" value="${esc(c.angler||'')}" placeholder="Du själv"></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>
     <div class="wraprow ft-wr${CA(c.wraps==null&&!c.mark)}"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
