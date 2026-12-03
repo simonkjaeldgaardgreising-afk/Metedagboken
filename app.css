@@ -756,3 +756,10 @@ p.rigrec:empty{display:none}
 .poscompact{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 #ePlace:not(.collapsed) .poscompact{display:none}
 #ePlace.collapsed>*:not(legend):not(.poscompact){display:none}
+/* dela fångst, röstanteckning */
+.cshare{display:inline-block;margin-top:6px}
+.lev .audbtn{flex:none;font-variant-numeric:tabular-nums}
+.recpanel h3{display:flex;align-items:center;gap:10px}
+.recdot{width:14px;height:14px;border-radius:50%;background:#e5484d;animation:recpulse 1s ease-in-out infinite}
+@keyframes recpulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.recdot{animation:none}}
