@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07m',punkter:['<b>Fisketyp</b>: välj Sjö från land, Rinnande vatten, Båt eller Is överst i passet och när du startar ett pass. Formuläret anpassas: vid is och båt döljs wraps och riktmärke, och knappen Min position nu visas. Appen föreslår samma fisketyp som förra gången i vattnet, eller Rinnande vatten om vattnet är kopplat till SMHI. Vill du se allt slår du på Visa alla fält under Inställningar.']},
   {id:'2026-12-07l',punkter:['<b>Hitta tillbaka</b>: en karta i realtid för is och båt. Den visar var du står, åt vilket håll telefonen pekar och dina tidigare platser i vattnet (hål, utlägg, fiskar, runs, mäskningar och swims), närmast först. Välj en plats så visas avståndet och en pil åt rätt håll. Öppna den med 🧭 Karta under passet eller med Hitta tillbaka när du startar ett pass. På iPhone trycker du på Slå på kompass.']},
   {id:'2026-12-07k',punkter:['<b>Du fiskade inte bara ensam</b>: Mitt fiskeår (bläddra) har en ny bild om sällskapet under året, med vilka du fiskade med flest pass och fiskarna som de du fiskade med fick, med deras största fisk.']},
   {id:'2026-12-07j',punkter:['Kryssrutorna i inställningarna (bl.a. Startsidan Idag) ligger nu ihop med sin text på bred skärm.']},
@@ -1685,6 +1686,7 @@ function renderPrefs(){
    <div class="psect"><h3>Diagram på passkorten</h3>${seg('spark',[['pressure','Lufttryck'],['temp','Temperatur'],['wind','Vind'],['cloud','Moln'],['precip','Nederbörd'],['off','Inget']])}
      <p class="sub">Diagrammet visar några timmar före, under (ljust fält) och efter passet. Orange prickar är fångster.</p><div id="prefDemo"></div></div>
    <div class="psect"><h3>Passkorten</h3>${tog('wx','Väderrad','Väder, vind, tryck och månfas under rubriken.')}${tog('thumbs','Bilder','Små bilder på fångsterna.')}</div>
+   <div class="psect"><h3>Passformuläret</h3><p class="sub" style="margin:0 0 6px">Formuläret anpassas efter fisketypen du väljer: wraps och riktmärke döljs vid is och båt, och knappen Min position nu visas bara där.</p>${tog('allFields','Visa alla fält','Visa alla fält oavsett fisketyp.')}</div>
    <div class="psect"><h3>Startsidan Idag</h3><p class="sub" style="margin:0 0 6px">Välj vad som ska visas på startsidan.</p><div class="idset">${IDAG_PARTS.map(([k,l])=>`<label><input type="checkbox" data-idag="${k}"${(prefs.idag||{})[k]!==false?' checked':''}> ${l}</label>`).join('')}</div></div>
    <div class="psect"><h3>Wraps</h3><label class="wrapset">Ett wrap är<input id="pWrapFt" type="number" min="1" max="30" step="0.5" inputmode="decimal" value="${prefs.wrapFt}">fot <span class="sub" id="pWrapM">(≈ ${fmt(prefs.wrapFt*FT,2)} m)</span></label>
      <p class="sub">Standard är 12 fot, ett vanligt avstånd mellan wrapstickorna. Ändringen gäller fiskar du registrerar från och med nu, redan sparade fiskar behåller sin längd.</p></div>
@@ -2512,7 +2514,7 @@ function openLiveStart(){
       <label>Swim<input id="lsSpot" list="lsSwims" value="${esc(last?.spot||'')}"></label><datalist id="lsSwims"></datalist>
       <label>Målart<input id="lsTarget" list="speciesList" value="${esc(last?.target||'')}"></label>
       <label class="w2">Metod<input id="lsMethod" value="${esc(last?.method||'')}"></label>
-      <label>Fiske från<select id="lsMode">${Object.entries(MODES).map(([k,t])=>`<option value="${k}"${(last?.mode||'')===k?' selected':''}>${t}</option>`).join('')}</select></label>
+      <label>Fisketyp<select id="lsMode">${Object.entries(MODES).map(([k,t])=>`<option value="${k}"${suggestMode(last?.water||'')===k?' selected':''}>${t}</option>`).join('')}</select></label>
       <label>Antal spön<input id="lsRods" type="number" min="0" max="20" inputmode="numeric" value="${last?.rods?.length||0}"></label>
       <label class="w2">Sällskap<input id="lsCompany" list="peopleList" placeholder="Vilka fiskar du med?"></label></div>
     <p class="sub" id="lsRodsTxt" style="margin:4px 0 0"></p>
@@ -2521,7 +2523,7 @@ function openLiveStart(){
   const rodsTxt=()=>{const L=lastRods($('#lsWater').value.trim(),$('#lsSpot').value.trim()),n=parseInt($('#lsRods').value)||0;
     $('#lsRodsTxt').innerHTML=n?L&&L.rods.length===n?`Spöna läggs ut som förra gången: ${L.rods.map(r=>`<b>${esc(r.name)}</b>${setTxt(r.sets[0])?' '+setTxt(r.sets[0]):''}`).join(', ')}. Ändra under passet genom att trycka på spöt.`:'Du loggar varje spö för sig och väljer spö när du trycker Fisk eller Run.':'Med 0 spön loggar du som tidigare, utan koppling till spön.'};
   const rec=()=>{showRecent($('#lsRecent'),$('#lsWater').value.trim(),$('#lsSpot').value.trim());rodsTxt()};$('#lsRods').oninput=rodsTxt;
-  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=sw;$('#lsSpot').onchange=rec;sw();
+  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=()=>{if(!$('#lsMode').dataset.user)$('#lsMode').value=suggestMode($('#lsWater').value.trim());sw()};$('#lsMode').onchange=()=>{$('#lsMode').dataset.user='1'};$('#lsSpot').onchange=rec;sw();
   $('#lsCancel').onclick=()=>d.close();
   $('#lsNav').onclick=()=>openNav($('#lsWater').value.trim());
   $('#lsGo').onclick=async()=>{const w=$('#lsWater').value.trim();if(!w){toast('Ange vattendrag');return}
@@ -2543,7 +2545,7 @@ async function liveEvent(type,extra={}){
   await liveSave(p);navigator.vibrate?.(60);
   drawLive();
   /* Båt och is: telefonens position sparas på händelsen och fisken (där du står när fisken landas) */
-  if(p.mode&&['fish','run','lost'].includes(type))gpsPos().then(async pos=>{const q=livePass();if(!q)return;const e=(q.events||[]).find(x=>x.id===ev.id);if(!e)return;e.pos=pos;
+  if(gpsMode(p)&&['fish','run','lost'].includes(type))gpsPos().then(async pos=>{const q=livePass();if(!q)return;const e=(q.events||[]).find(x=>x.id===ev.id);if(!e)return;e.pos=pos;
     const cc=c&&(q.catches||[]).find(x=>x.id===c.id);if(cc)cc.pos=pos;await liveSave(q);if(liveFish===c?.id)drawLive()}).catch(()=>{});
 }
 /* Fisk, run och tappad med flera spön: välj spö först. Ett spö väljs automatiskt. */
@@ -2622,11 +2624,16 @@ function drawLive(){
     openEdit(q);toast('Kontrollera passet och tryck Spara, så hämtas vädret')};
 }
 /* ---------- spön och utlägg ----------
-   p.mode: '' (från land), 'bat' eller 'is'. p.rods=[{id,name,sets:[{id,date,time,wraps,wrapFt,mark,bait,rig,pos}]}].
+   p.mode (fisketyp): '' (sjö från land), 'rinn' (rinnande vatten), 'bat' eller 'is'. Båt och is sparar telefonens GPS. p.rods=[{id,name,sets:[{id,date,time,wraps,wrapFt,mark,bait,rig,pos}]}].
    Första uppsättningen gäller från passets start, varje ny från sitt klockslag (byte under passet).
    Fiskar och händelser kopplas med c.rod / ev.rod. Fiskens wraps, bete m.m. kopieras från spöt, så att
    all gammal statistik fortsätter att fungera även utan spön. */
-const MODES={'':'Från land',bat:'Båt',is:'Is'};
+const MODES={'':'Sjö från land',rinn:'Rinnande vatten',bat:'Båt',is:'Is'};
+const gpsMode=p=>!!p&&(p.mode==='bat'||p.mode==='is');
+/* Föreslagen fisketyp för ett vatten: som senaste passet där, annars rinnande vatten om vattnet har en SMHI-station. */
+function suggestMode(w){const L=passes.filter(x=>!x.sample&&!x.live&&normS(x.water)===normS(w)).sort((a,b)=>b.date.localeCompare(a.date));const m=L[0]?.mode||'';return m||(w&&stationFor(w)?'rinn':'')}
+/* Visa wraps och riktmärke? Inte på is eller båt, om inte Visa alla fält är på. */
+const wrapsShown=p=>prefs.allFields||!gpsMode(p);
 const RODSET_KEYS=['wraps','wrapFt','mark','bait','rig','pos'];
 const rodById=(p,id)=>(p.rods||[]).find(r=>r.id===id);
 const rodName=(p,id)=>rodById(p,id)?.name||'';
@@ -2676,11 +2683,11 @@ function openRodEdit(rodId){
   const s0=curSet(r);let pos=s0.pos?{...s0.pos}:null;const d=$('#mqDlg');
   $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${isNew?'Nytt spö':esc(r.name)}</h2>
     <div class="cform"><label class="w2">Namn<input id="reName" value="${esc(r.name)}" placeholder="t.ex. Vänster"></label>
-      ${p.mode==='is'?'':`<label>Wraps<input id="reWraps" inputmode="decimal" value="${s0.wraps??''}" placeholder="t.ex. 14"></label><label>Riktmärke<input id="reMark" list="markList" value="${esc(s0.mark||'')}" placeholder="t.ex. vänstra eken"></label>`}
+      ${!wrapsShown(p)?'':`<label>Wraps<input id="reWraps" inputmode="decimal" value="${s0.wraps??''}" placeholder="t.ex. 14"></label><label>Riktmärke<input id="reMark" list="markList" value="${esc(s0.mark||'')}" placeholder="t.ex. vänstra eken"></label>`}
       <label class="w2">Bete<input id="reBait" list="baitAll" value="${esc(s0.bait||'')}"></label>
       <label class="w2">Rigg<input id="reRig" list="rigList" value="${esc(s0.rig||'')}" placeholder="t.ex. Ronnie rig, krok 6, 20 cm"></label><datalist id="rigList">${rigOptions()}</datalist><p class="sub rigrec" id="reRec">${rigRecipe(rigByName(s0.rig))}</p></div>
     <div class="posline"><button type="button" class="btn small" id="reGps">📍 Min position</button><button type="button" class="btn small" id="reMap">På kartan…</button><span class="sub" id="rePos"></span></div>
-    <p class="sub" id="reHelp" style="margin:6px 0 0">${p.mode?'Stå vid '+(p.mode==='is'?'hålet':'spöet')+' och tryck Min position, så sparas platsen med telefonens GPS.':'Plats behövs bara om du inte använder wraps, t.ex. med bait boat.'}</p>
+    <p class="sub" id="reHelp" style="margin:6px 0 0">${gpsMode(p)?'Stå vid '+(p.mode==='is'?'hålet':'spöet')+' och tryck Min position, så sparas platsen med telefonens GPS.':'Plats behövs bara om du inte använder wraps, t.ex. med bait boat.'}</p>
     <div class="row wbtns">${isNew||p.rods.length<2?'':'<button type="button" class="btn ghost" id="reDel">Ta bort spöt</button>'}<button type="button" class="btn" id="reCancel">Avbryt</button><button type="button" class="btn primary" id="reOk">Spara</button></div>`;
   $('#reRig').oninput=()=>{$('#reRec').innerHTML=rigRecipe(rigByName($('#reRig').value.trim()))};
   const showPos=()=>{$('#rePos').textContent=pos?posInfo(pos,p.water,p.spot)+posAcc(pos)||'Plats satt':'';$('#reMap').textContent=pos?'Ändra på kartan…':'På kartan…'};showPos();
@@ -2704,17 +2711,15 @@ function openRodEdit(rodId){
 /* Spöavsnittet i passformuläret: en rad per uppsättning, byten under passet får eget klockslag. */
 function renderRodsForm(){
   const el=$('#rodsBox');if(!el)return;const p=E.p,rods=p.rods||[];
-  el.innerHTML=`<div class="row" style="align-items:center"><label class="rmode">Fiske från<select id="e_mode">${Object.entries(MODES).map(([k,t])=>`<option value="${k}"${(p.mode||'')===k?' selected':''}>${t}</option>`).join('')}</select></label>
-    ${rods.length?'':'<span class="sub">Logga varje spö för sig med wraps, bete, rigg och plats. Då ser du vad som ger runs per timme.</span>'}</div>
+  el.innerHTML=`${rods.length?'':'<p class="sub" style="margin:0 0 6px">Logga varje spö för sig med wraps, bete, rigg och plats. Då ser du vad som ger runs per timme.</p>'}
     ${rods.map(r=>`<div class="rodf" data-rod="${esc(r.id)}"><div class="row"><input data-rk="name" class="rname" value="${esc(r.name)}" aria-label="Spöets namn"><button type="button" class="btn small" data-rset>+ Byte under passet</button><button type="button" class="btn small ghost" data-rrm aria-label="Ta bort spöt">✕</button></div>
       ${r.sets.map((s,i)=>`<div class="rsetf" data-set="${esc(s.id)}">${i?`<label class="tm">Från<input data-sk="time" type="time" value="${esc(s.time||'')}"></label>`:'<span class="rfrom sub">Från start</span>'}
-        ${p.mode==='is'?'':`<label class="wr">Wraps<input data-sk="wraps" inputmode="decimal" value="${s.wraps??''}"></label><label class="mk">Riktmärke<input data-sk="mark" list="markList" value="${esc(s.mark||'')}"></label>`}
+        <label class="wr ft-wr">Wraps<input data-sk="wraps" inputmode="decimal" value="${s.wraps??''}"></label><label class="mk ft-wr">Riktmärke<input data-sk="mark" list="markList" value="${esc(s.mark||'')}"></label>
         <label class="bt">Bete<input data-sk="bait" list="baitAll" value="${esc(s.bait||'')}"></label><label class="rg">Rigg<input data-sk="rig" list="rigList" value="${esc(s.rig||'')}"></label>
         <span class="rpos"><button type="button" class="btn small${s.pos?' on':''}" data-spos>📍 ${s.pos?'Plats satt':'Plats'}</button>${i?'<button type="button" class="btn small ghost" data-srm aria-label="Ta bort bytet">✕</button>':''}</span></div>`).join('')}</div>`).join('')}
     <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="eAddRod">+ Lägg till spö</button><span id="rodsLastSlot"></span></div>
     <datalist id="rigList">${rigOptions()}</datalist>`;
   const re=()=>{collect();renderRodsForm();renderCatches()};
-  $('#e_mode').onchange=()=>{collect();renderRodsForm()};
   $('#eAddRod').onclick=()=>{collect();const n=(p.rods||[]).length;p.rods=[...(p.rods||[]),newRod(p.mode,n,99)];if(n<3&&p.mode!=='is'){const names=p.rods.map(r=>r.name);if(names.every(x=>/^Spö \d+$|^(Vänster|Mitten|Höger)$/.test(x)))p.rods.forEach((r,i)=>r.name=defRodName(p.mode,i,p.rods.length))}renderRodsForm();renderCatches()};
   rodsLastBtn(true);
   el.querySelectorAll('[data-rset]').forEach(b=>b.onclick=()=>{collect();const r=rodById(p,b.closest('[data-rod]').dataset.rod);const s=curSet(r),n={id:uid(),date:p.date};for(const k of RODSET_KEYS)if(s[k]!=null)n[k]=structuredClone(s[k]);n.time='';r.sets.push(n);re()});
@@ -2728,8 +2733,11 @@ function rodsLastBtn(force){const el=$('#rodsLastSlot');if(!el)return;const p=E.
   const L=!(p.rods||[]).length&&lastRods(($('#e_water')?.value||p.water||'').trim(),($('#e_spot')?.value||p.spot||'').trim());
   if(!force&&!!el.firstChild===!!L)return;
   el.innerHTML=L?'<button type="button" class="btn small" id="eLastRods">Som förra gången</button>':'';
-  if(L)$('#eLastRods').onclick=()=>{collect();const L2=lastRods(p.water,p.spot);if(!L2)return;p.rods=L2.rods;if(!p.mode&&L2.mode)p.mode=L2.mode;renderRodsForm();renderCatches()}}
-function collectRods(){const p=E.p;const m=$('#e_mode');if(m){if(m.value)p.mode=m.value;else delete p.mode}
+  if(L)$('#eLastRods').onclick=()=>{collect();const L2=lastRods(p.water,p.spot);if(!L2)return;p.rods=L2.rods;if(!p.mode&&L2.mode)setFtype(L2.mode);renderRodsForm();renderCatches()}}
+/* Fisketyp i passformuläret. Fält som inte passar döljs med CSS (data-ft på formuläret), värdena finns kvar. */
+function setFtype(m){if(!E)return;if(m)E.p.mode=m;else delete E.p.mode;const f=$('#eForm');if(f)f.dataset.ft=m||'land';
+  document.querySelectorAll('#eForm [data-ft]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ft===(m||'')))}
+function collectRods(){const p=E.p;
   document.querySelectorAll('.rodf').forEach(el=>{const r=rodById(p,el.dataset.rod);if(!r)return;r.name=el.querySelector('[data-rk=name]').value.trim()||r.name;
     el.querySelectorAll('[data-set]').forEach(se=>{const s=r.sets.find(x=>x.id===se.dataset.set);if(!s)return;const g=k=>se.querySelector(`[data-sk=${k}]`);
       if(g('time')){s.time=g('time').value;if(!s.date)s.date=p.date;if(s.date<p.date||(p.dateEnd?s.date>p.dateEnd:s.date>p.date))s.date=p.date}
@@ -3366,7 +3374,7 @@ function openEdit(src,opt={}){
   delete E.p.sample;E.passDraft={isNew,blobIds:opt.blobIds||[]};
   const p=E.p,sh=$('#editSheet');
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>Avbryt</button><h2>${isNew?'Nytt pass':'Redigera pass'}</h2><button class="btn primary" id="eSave">Spara</button></div></div>
-  <form class="wrap" id="eForm" autocomplete="off">
+  <form class="wrap${prefs.allFields?' allf':''}" id="eForm" autocomplete="off" data-ft="${esc(p.mode||'land')}">
     <fieldset style="border-style:dashed"><legend>Bilder</legend>
       <div class="row"><label class="btn small">Ladda upp bilder<input type="file" id="ePhotos" accept="image/*" multiple hidden></label>
       <button type="button" class="btn small" id="eGPhotos" ${clientId()?'':'hidden'}>Från Google Foto</button><span class="sub" id="gpStatus">Börja gärna här: bildens datum, tid och plats kan fylla i passet åt dig.</span></div>
@@ -3374,6 +3382,7 @@ function openEdit(src,opt={}){
       <div class="photos" id="photoList"></div>
     </fieldset>
     <div class="form">
+      <div class="w2 ftype"><span class="flbl">Fisketyp</span><div class="seg" role="radiogroup" aria-label="Fisketyp">${Object.entries(MODES).map(([k,t])=>`<button type="button" data-ft="${k}" aria-pressed="${(p.mode||'')===k}">${t}</button>`).join('')}</div></div>
       <label class="w2">Vattendrag<input id="e_water" list="waterList" required value="${esc(p.water)}" placeholder="t.ex. Mörrumsån"></label>
       <label class="w2">Swim<input id="e_spot" list="swimList" value="${esc(p.spot)}" placeholder="t.ex. Udden">
         <span class="swimtools"><span class="sub" id="swimInfo"></span><label class="btn small">Bilder på swimmet<input type="file" id="eSwimPhotos" accept="image/*" multiple hidden></label></span>
@@ -3419,6 +3428,8 @@ function openEdit(src,opt={}){
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eWx').onclick=()=>doWeather(true);
+  sh.querySelectorAll('.ftype [data-ft]').forEach(b=>b.onclick=()=>{E.ftUser=true;setFtype(b.dataset.ft)});
+  if(isNew&&!src)$('#e_water').addEventListener('change',()=>{if(!E.ftUser)setFtype(suggestMode($('#e_water').value.trim()))});
   E.swimBlobs=new Map();E.swimNew=[];
   const swimUI=()=>{const w=$('#e_water').value.trim(),n=$('#e_spot').value.trim();
     $('#swimList').innerHTML=swimNames(w).map(x=>`<option>${esc(x)}</option>`).join('');
@@ -3532,8 +3543,8 @@ function renderCatches(){
     <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
     <div class="rodrow">${(E.p.rods||[]).length?`<label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}<label>Fångstman<input data-k="angler" list="peopleList" value="${esc(c.angler||'')}" placeholder="Du själv"></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>
-    <div class="wraprow"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
-    <div class="posline"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button>${E.p.mode?'<button type="button" class="btn small" data-cgps>📍 Min position nu</button>':''}<span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')+posAcc(c.pos)):'Med bait boat eller GPS i stället för wraps'}</span></div>
+    <div class="wraprow ft-wr"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
+    <div class="posline"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button><button type="button" class="btn small ft-gps" data-cgps>📍 Min position nu</button><span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')+posAcc(c.pos)):'Med bait boat eller GPS i stället för wraps'}</span></div>
     <div class="indrow"><span class="sub">Individ</span><button type="button" class="btn small${c.indiv?' on':''}" data-indpick>${c.indiv?'🐟 '+esc(indivName(c.indiv)):'Koppla till individ…'}</button>${c.indiv?`<button type="button" class="btn small ghost" data-indview="${esc(c.indiv)}">Visa</button>`:''}</div>
     <div class="opts">
       <input data-k="notes" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">

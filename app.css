@@ -739,3 +739,8 @@ p.rigrec:empty{display:none}
 .navcone{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from -28deg,rgba(77,171,247,.6) 0deg 56deg,transparent 56deg);-webkit-mask:radial-gradient(circle,#000 0 62%,transparent 63%);mask:radial-gradient(circle,#000 0 62%,transparent 63%);transition:transform .15s}
 .livehead #liveNav{margin-left:auto;flex:none}
 .navhead .dlgx{position:static;float:none;margin:0;flex:none}
+#eForm:not(.allf)[data-ft=is] .ft-wr,#eForm:not(.allf)[data-ft=bat] .ft-wr{display:none}
+#eForm:not(.allf)[data-ft=land] .ft-gps,#eForm:not(.allf)[data-ft=rinn] .ft-gps{display:none}
+.ftype{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.ftype .seg{display:flex;margin-top:0}
+.ftype .seg button{flex:1 1 auto;padding:8px 8px}
