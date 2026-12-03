@@ -11,6 +11,30 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const FIX = path.join(os.tmpdir(), 'metedagboken-fixtures.json');
 fs.writeFileSync(FIX, JSON.stringify(fixtures()));
 
+/* Liten JPEG med valfri EXIF (tagningstid och GPS), och en zip utan komprimering, för "Hitta saknade pass". */
+const JPG = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCnRRRXGZH/2Q==', 'base64');
+function jpgExif(date, lat, lon) {
+  if (!date) return JPG;
+  const ents = [[0x8769, 4, 1, 0]]; if (lat != null) ents.push([0x8825, 4, 1, 0]);
+  const b = Buffer.alloc(400); let o = 0; b.write('II', 0); b.writeUInt16LE(42, 2); b.writeUInt32LE(8, 4);
+  const ifd = (at, list) => { b.writeUInt16LE(list.length, at); list.forEach((e, i) => { const p = at + 2 + i * 12; b.writeUInt16LE(e[0], p); b.writeUInt16LE(e[1], p + 2); b.writeUInt32LE(e[2], p + 4); if (typeof e[3] === 'string') b.write(e[3], p + 8, 'latin1'); else b.writeUInt32LE(e[3], p + 8); }); b.writeUInt32LE(0, at + 2 + list.length * 12); return at + 6 + list.length * 12; };
+  const exifAt = 8 + 6 + ents.length * 12; ents[0][3] = exifAt; const dateAt = exifAt + 18;
+  let gpsAt = dateAt + 20; if (lat != null) ents[1][3] = gpsAt;
+  ifd(8, ents); ifd(exifAt, [[0x9003, 2, 20, dateAt]]); b.write(date.replace(/-/g, ':').replace('T', ' ') + ':00\0', dateAt, 'latin1');
+  o = gpsAt + 6 + 4 * 12;
+  if (lat != null) { const rat = v => { const at = o; const d = Math.floor(v), m = Math.floor((v - d) * 60), s = Math.round(((v - d) * 60 - m) * 60 * 1000); [[d, 1], [m, 1], [s, 1000]].forEach(([n, q], i) => { b.writeUInt32LE(n, at + i * 8); b.writeUInt32LE(q, at + i * 8 + 4); }); o += 24; return at; };
+    const la = rat(lat), lo = rat(lon); ifd(gpsAt, [[1, 2, 2, 'N\0'], [2, 5, 3, la], [3, 2, 2, 'E\0'], [4, 5, 3, lo]]); }
+  const tiff = b.subarray(0, Math.max(o, gpsAt)); const app1 = Buffer.concat([Buffer.from([0xFF, 0xE1, 0, 0]), Buffer.from('Exif\0\0', 'latin1'), tiff]); app1.writeUInt16BE(app1.length - 2, 2);
+  return Buffer.concat([JPG.subarray(0, 2), app1, JPG.subarray(2)]);
+}
+function zipStored(files) {
+  const parts = [], cen = []; let off = 0;
+  for (const [name, data] of files) { const n = Buffer.from(name); const h = Buffer.alloc(30); h.writeUInt32LE(0x04034b50, 0); h.writeUInt32LE(data.length, 18); h.writeUInt32LE(data.length, 22); h.writeUInt16LE(n.length, 26);
+    parts.push(h, n, data); const c = Buffer.alloc(46); c.writeUInt32LE(0x02014b50, 0); c.writeUInt32LE(data.length, 20); c.writeUInt32LE(data.length, 24); c.writeUInt16LE(n.length, 28); c.writeUInt32LE(off, 42); cen.push(c, n); off += 30 + n.length + data.length; }
+  const cd = Buffer.concat(cen), e = Buffer.alloc(22); e.writeUInt32LE(0x06054b50, 0); e.writeUInt16LE(files.length, 8); e.writeUInt16LE(files.length, 10); e.writeUInt32LE(cd.length, 12); e.writeUInt32LE(off, 16);
+  return Buffer.concat([...parts, cd, e]);
+}
+
 let pass = 0, fail = 0; const failures = [];
 function check(name, ok, info) { if (ok) { pass++; console.log('  ✓ ' + name); } else { fail++; failures.push(name); console.log('  ✗ ' + name + (info !== undefined ? '  → ' + JSON.stringify(info) : '')); } }
 
@@ -728,6 +752,53 @@ const scenarios = {
     await page.click('[data-tab=mask]'); await W(300);
     const an = await page.textContent('#maskAnalysis');
     check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Hitta saknade pass i bilder'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-07-01');
+    await page.fill('#e_lat', '56.9'); await page.fill('#e_lon', '14.8'); await page.click('#eSave'); await W(1200);
+    await page.click('[data-tab=sync]'); await page.click('#findMissing'); await W(300);
+    check('dialogen öppnas', await page.$eval('#fmDlg', d => d.open));
+    const files = [
+      { name: 'a1.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2023-05-10T05:40', 56.9005, 14.8) },
+      { name: 'a2.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2023-05-10T07:10', 56.9004, 14.8002) },
+      { name: 'har-pass.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2025-07-01T06:00', 56.9, 14.8) },
+      { name: 'messenger.jpg', mimeType: 'image/jpeg', buffer: jpgExif(null) },
+      { name: 'langt-bort.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2023-05-10T06:00', 58.0, 15.0) },
+      { name: 'Photos-001.zip', mimeType: 'application/zip', buffer: zipStored([['Photos/z1.jpg', jpgExif('2024-08-01T12:00')], ['Photos/z2.jpg', jpgExif('2024-08-01T12:30')]]) },
+    ];
+    await page.setInputFiles('#fmFiles', files); await W(1200);
+    const txt = await page.textContent('#fmBody');
+    check('bilder från zip och filer lästa', txt.includes('7 bilder lästa'), txt.slice(0, 600));
+    check('dag med pass räknas som klar', txt.includes('1 har redan pass'));
+    check('bild utan tagningstid hoppas över', txt.includes('1 saknar tagningstid'));
+    check('tre förslag', (await page.$$('.fmcard')).length === 3, (await page.$$('.fmcard')).length);
+    check('förslag nära känt vatten', /10 maj 2023 kl 05:40–07:10[\s\S]*2 bilder · nära Testsjön · Udden/.test(txt));
+    check('förslag långt bort är eget', txt.includes('inget känt vatten i närheten'));
+    check('förslag utan plats', txt.includes('plats saknas'));
+    const zipCard = (await page.$$('.fmcard'))[2]; await (await zipCard.$('[data-fmskip]')).click(); await W(200);
+    check('avfärdat förslag försvinner', (await page.$$('.fmcard')).length === 2 && !(await page.textContent('#fmBody')).includes('plats saknas'));
+    await page.click('.fmcard [data-fmnew]'); await W(1500);
+    check('nytt pass ifyllt från bilderna', await page.inputValue('#e_date') === '2023-05-10' && await page.inputValue('#e_start') === '05:40' && await page.inputValue('#e_end') === '07:10' && await page.inputValue('#e_water') === 'Testsjön',
+      [await page.inputValue('#e_date'), await page.inputValue('#e_start'), await page.inputValue('#e_end'), await page.inputValue('#e_water')]);
+    check('bilderna följer med', (await page.$$('#ePhotoList img, #editSheet .ph img, #editSheet [data-photo]')).length >= 2);
+    await page.click('#eSave'); await W(1500);
+    await page.click('[data-tab=sync]'); await page.click('#findMissing'); await W(300);
+    const txt2 = await page.textContent('#fmBody');
+    check('skapat pass ger inget nytt förslag', (await page.$$('.fmcard')).length === 1 && txt2.includes('2 har redan pass'), txt2.slice(0, 400));
+    await page.setInputFiles('#fmFiles', files); await W(1200);
+    check('ny läsning: avfärdat och skapat syns inte igen', (await page.$$('.fmcard')).length === 1);
+    const cam = { width: 100, height: 100, cameraMake: 'Google', cameraModel: 'Pixel 8' };
+    await ctx.route(/photospicker\.googleapis\.com\/v1\/mediaItems/, r => r.fulfill({ json: { mediaItems: [
+      { id: 'g1', type: 'PHOTO', createTime: '2023-06-15T04:20:00Z', mediaFile: { baseUrl: 'https://lh3.googleusercontent.com/g1', mimeType: 'image/jpeg', mediaFileMetadata: cam } },
+      { id: 'g2', type: 'PHOTO', createTime: '2023-06-15T05:00:00Z', mediaFile: { baseUrl: 'https://lh3.googleusercontent.com/g2', mimeType: 'image/jpeg', mediaFileMetadata: { width: 100, height: 100 } } },
+      { id: 'g3', type: 'PHOTO', createTime: '2025-07-01T05:00:00Z', mediaFile: { baseUrl: 'https://lh3.googleusercontent.com/g3', mimeType: 'image/jpeg', mediaFileMetadata: cam } }] } }));
+    await page.click('#fmGoogle'); await W(2500);
+    const g = await page.textContent('#fmBody');
+    check('Google Foto: bara bilder med kamera används', g.includes('3 bilder lästa') && g.includes('1 saknar tagningstid') && g.includes('1 har redan pass') && (await page.$$('.fmcard')).length === 1 && g.includes('plats saknas'), g.slice(0, 500));
+    await page.click('.fmcard [data-fmnew]'); await W(1500);
+    check('Google Foto: passet får datum och bild', await page.inputValue('#e_date') === '2023-06-15' && (await page.$$('#editSheet [data-photo]')).length >= 1);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Röstanteckning och dela fångst'(b, base) {

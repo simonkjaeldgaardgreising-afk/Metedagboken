@@ -1,6 +1,6 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-07q';
+const VERSION = '2026-12-07r';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort

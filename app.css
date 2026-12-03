@@ -755,3 +755,14 @@ p.rigrec:empty{display:none}
 .recdot{width:14px;height:14px;border-radius:50%;background:#e5484d;animation:recpulse 1s ease-in-out infinite}
 @keyframes recpulse{50%{opacity:.35}}
 @media (prefers-reduced-motion:reduce){.recdot{animation:none}}
+/* hitta saknade pass */
+#fmBody{padding:20px 20px 16px}
+#fmBody h2{font-size:28px;margin:0 0 8px;outline:none;padding-right:40px}
+.fmsum{margin:14px 0 6px;font-weight:600}
+.fmh{font-size:20px;margin:12px 0 8px}
+.fmnone{margin:12px 0;padding:12px;border-radius:10px;background:var(--soft)}
+.fmlist{display:grid;gap:10px}
+.fmcard{border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:8px}
+.fmtxt{display:flex;flex-direction:column;gap:2px}
+.fmthumbs{display:flex;gap:6px}
+.fmthumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;background:var(--soft)}

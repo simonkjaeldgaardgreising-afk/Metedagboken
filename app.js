@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07r',punkter:['<b>Hitta saknade pass i bilder</b> (under Synk & backup): välj bilder från dina fisketurer, så visar appen turer som saknar pass. Bildfiler ger tid och plats, och en zip-fil från Google Foto går att välja direkt. Från Google Foto-kopplingen kommer bara datumet. Dagar som redan har pass och bilder utan kamerans tagningstid hoppas över. Inget skapas av sig självt: tryck Skapa pass, fyll i och spara.']},
   {id:'2026-12-07q',punkter:['<b>Dela en fångst som bild</b>: tryck 📤 Dela som bild vid fisken i passet, eller 📤 Dela i albumet. Kortet görs i samma stil som Mitt fiskeår, som story eller inlägg. Vattennamnet är dolt från början.','<b>Röstanteckning i live-läget</b>: tryck 🎙️ Röstanteckning, prata in vad som hände och tryck Stoppa och spara. Lyssna med ▶ i loggen och på passet. Ljudet synkas som bilderna.','Synkknappen visar nu dag också, till exempel "Synkad i går 21:14".']},
   {id:'2026-12-07p',punkter:['Tryck var som helst på bannern Mitt fiskeår för att bläddra genom året, precis som med ▶ Bläddra.']},
   {id:'2026-12-07o',punkter:['<b>Musik i Mitt fiskeår</b>: när du bläddrar genom året spelas ett eget stycke gjort för Metedagboken. Stäng av och slå på med 🔊 uppe till höger, appen kommer ihåg valet. På iPhone är det tyst när ljudet är avstängt med knappen på sidan.']},
@@ -233,7 +234,7 @@ function tiff(v,t){
   const str=g=>{const p=g.count>4?t+u32(g.vo):g.vo;let s='';for(let i=0;i<g.count-1;i++)s+=String.fromCharCode(v.getUint8(p+i));return s};
   const rat=g=>{const p=t+u32(g.vo),a=[];for(let i=0;i<g.count;i++)a.push(u32(p+i*8)/(u32(p+i*8+4)||1));return a};
   const out={},i0=ifd(u32(t+4));
-  if(i0[0x8769]){const ex=ifd(u32(i0[0x8769].vo));const d=ex[0x9003]||ex[0x9004];if(d)out.date=str(d)}
+  if(i0[0x8769]){const ex=ifd(u32(i0[0x8769].vo));const d=ex[0x9003]||ex[0x9004];if(d){out.date=str(d);out.orig=true}}
   if(!out.date&&i0[0x0132])out.date=str(i0[0x0132]);
   if(out.date&&/^\d{4}:\d\d:\d\d \d\d:\d\d/.test(out.date))out.date=out.date.slice(0,4)+'-'+out.date.slice(5,7)+'-'+out.date.slice(8,10)+' '+out.date.slice(11,16);else delete out.date;
   if(i0[0x8825]){const g=ifd(u32(i0[0x8825].vo));if(g[2]&&g[4]){const dms=a=>a[0]+a[1]/60+a[2]/3600;let la=dms(rat(g[2])),lo=dms(rat(g[4]));if(g[1]&&String.fromCharCode(v.getUint8(g[1].vo))==='S')la=-la;if(g[3]&&String.fromCharCode(v.getUint8(g[3].vo))==='W')lo=-lo;if(la||lo){out.lat=la;out.lon=lo}}}
@@ -4034,6 +4035,116 @@ async function pickGooglePhotos(){
   }
 }
 
+/* ---------- hitta saknade pass i bilder ----------
+   Läser tagningstid (EXIF DateTimeOriginal) och plats ur bildfiler, eller tagningstid ur Google Foto (där tar Google
+   bort platsen). Bilderna grupperas per tur och jämförs med passen. Inget skapas automatiskt: varje förslag öppnas
+   som ett nytt pass som användaren själv sparar. Förslag som avfärdats sparas i fd_photoskip. */
+let fmState=null;
+const FM_NEAR=5000;
+const fmSkip=()=>{try{return new Set(JSON.parse(ls.get('fd_photoskip')||'[]'))}catch{return new Set()}};
+const fmKey=c=>c.days[0]+'|'+(c.lat!=null?c.lat.toFixed(2)+','+c.lon.toFixed(2):'');
+/* Packar upp JPEG-filer ur en zip (som Google Foto ger när man laddar ner flera bilder). */
+async function unzipImages(file){
+  const buf=await file.arrayBuffer(),v=new DataView(buf),out=[];
+  let e=buf.byteLength-22;while(e>=0&&v.getUint32(e,true)!==0x06054b50)e--;if(e<0)return out;
+  let o=v.getUint32(e+16,true);const n=v.getUint16(e+10,true);
+  for(let i=0;i<n&&v.getUint32(o,true)===0x02014b50;i++){
+    const meth=v.getUint16(o+10,true),csz=v.getUint32(o+20,true),nl=v.getUint16(o+28,true),xl=v.getUint16(o+30,true),cl=v.getUint16(o+32,true),lo=v.getUint32(o+42,true);
+    const name=new TextDecoder().decode(new Uint8Array(buf,o+46,nl));o+=46+nl+xl+cl;
+    if(!/\.jpe?g$/i.test(name)||name.startsWith('__MACOSX'))continue;
+    const start=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true),raw=new Blob([new Uint8Array(buf,start,csz)]);
+    try{const blob=meth===0?raw:meth===8&&window.DecompressionStream?await new Response(raw.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob():null;
+      if(blob)out.push(new File([blob],name.split('/').pop(),{type:'image/jpeg'}))}catch{}
+  }
+  return out}
+/* Grupperar bilder till turer: samma tur om det gått kort tid sedan förra bilden och platsen stämmer. */
+function fmCluster(items){
+  items.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  const ms=x=>new Date(x.date+'T'+(x.time||'12:00')+':00').getTime(),C=[];
+  for(const it of items){
+    const ok=c=>{const gap=(ms(it)-ms(c.items[c.items.length-1]))/36e5;return (it.lat==null||c.lat==null||distM(it,c)<=3000)&&gap<=(it.lat!=null&&c.lat!=null?30:14)};
+    /* Helst en tur med samma plats, annars den senaste som passar */
+    const c=C.slice(-6).reverse().find(c=>ok(c)&&it.lat!=null&&c.lat!=null)||C.slice(-6).reverse().find(ok);
+    if(c){c.items.push(it);if(c.lat==null&&it.lat!=null){c.lat=it.lat;c.lon=it.lon}}
+    else C.push({items:[it],lat:it.lat??null,lon:it.lon??null})}
+  for(const c of C){const d=new Set(c.items.map(x=>x.date));c.days=[...d].sort();c.first=c.items[0];c.last=c.items[c.items.length-1];
+    const g=c.items.filter(x=>x.lat!=null);if(g.length){c.lat=g.reduce((t,x)=>t+x.lat,0)/g.length;c.lon=g.reduce((t,x)=>t+x.lon,0)/g.length}}
+  return C}
+/* Finns redan ett pass de här dagarna (och på samma ställe, om båda har plats)? */
+const fmCovered=c=>passes.some(p=>!p.sample&&passDays(p).some(d=>c.days.includes(d))&&(c.lat==null||p.lat==null||distM(c,{lat:+p.lat,lon:+p.lon})<=FM_NEAR));
+function fmPlace(c){if(c.lat==null)return null;let best=null;for(const k of knownPlaces()){const d=distM(c,k);if(d<=3000&&(!best||d<best.d))best={...k,d}}return best}
+async function fmFromFiles(files){
+  const st=$('#fmStatus');let list=[];
+  for(const f of files){if(/\.zip$/i.test(f.name)||f.type==='application/zip'){st.textContent=`Packar upp ${f.name}…`;list.push(...await unzipImages(f))}else list.push(f)}
+  const items=[],skip={nodate:0,unread:0};
+  for(let i=0;i<list.length;i++){if(i%20===0){st.textContent=`Läser bild ${i+1} av ${list.length}…`;await sleep(0)}
+    const f=list[i],x=await exifInfo(f);
+    if(!x){const h=new Uint8Array(await f.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8)skip.nodate++;else skip.unread++;continue}
+    if(!x.orig||!x.date){skip.nodate++;continue}
+    const [date,time]=x.date.split(' ');items.push({date,time,lat:x.lat??null,lon:x.lon??null,file:f,name:f.name})}
+  return {items,skip,src:'file',n:list.length}}
+async function fmFromGoogle(win){
+  const st=$('#fmStatus');gpCancel=false;
+  await login();st.textContent='Öppnar Google Foto…';
+  const s=await (await gfetch('https://photospicker.googleapis.com/v1/sessions',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).json();
+  const uri=s.pickerUri+'/autoclose';if(win&&!win.closed)win.location.href=uri;else win=window.open(uri,'gphotos');
+  st.innerHTML=`Välj bilderna i Google Foto och tryck Klar. ${win?'':`<a class="btn small" href="${esc(uri)}" target="_blank" rel="noopener">Öppna Google Foto</a>`} <button type="button" class="btn small" id="fmGpCancel">Avbryt</button>`;
+  $('#fmGpCancel').onclick=()=>{gpCancel=true};
+  const iv=(parseFloat(s.pollingConfig?.pollInterval)||4)*1000,deadline=Date.now()+(parseFloat(s.pollingConfig?.timeoutIn)||900)*1000;let sess=s;
+  while(!sess.mediaItemsSet){if(gpCancel||Date.now()>deadline)throw new Error('Avbrutet');await sleep(iv);sess=await (await gfetch('https://photospicker.googleapis.com/v1/sessions/'+s.id)).json()}
+  let all0=[],pt='';do{const j=await (await gfetch(`https://photospicker.googleapis.com/v1/mediaItems?sessionId=${s.id}&pageSize=100${pt?'&pageToken='+pt:''}`)).json();all0.push(...(j.mediaItems||[]));pt=j.nextPageToken}while(pt);
+  const items=[],skip={nodate:0,unread:0};
+  for(const m of all0){if(m.type==='VIDEO'||!m.mediaFile?.baseUrl)continue;const md=m.mediaFile.mediaFileMetadata||{};
+    /* Utan kamera i metadatan är bilden troligen omsparad (skärmdump, Messenger m.m.), och då kan tiden vara fel. */
+    if(!m.createTime||!(md.cameraMake||md.cameraModel)){skip.nodate++;continue}
+    const d=new Date(m.createTime);items.push({date:localDate(d),time:d.toTimeString().slice(0,5),lat:null,lon:null,gp:m.mediaFile.baseUrl,name:m.mediaFile.filename})}
+  return {items,skip,src:'google',n:all0.length,at:Date.now()}}
+function fmRender(){
+  const b=$('#fmBody'),S=fmState,sk=fmSkip();
+  const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
+    <p>Välj bilder från dina fisketurer, så letar appen efter turer som saknar pass. Inget skapas av sig självt: du ser förslagen och väljer själv.</p>
+    <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip" multiple hidden></label>${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
+    <p class="sub"><b>Bildfiler</b> ger både tid och plats. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
+    <p class="sub">Bara kamerans tagningstid används. Bilder utan den, som skärmdumpar och bilder som skickats via Messenger eller WhatsApp, hoppas över så att de inte ger fel datum.</p>
+    <p class="sub" id="fmStatus" aria-live="polite"></p>`;
+  if(!S){b.innerHTML=intro;fmBind();return}
+  const cl=S.clusters.filter(c=>!c.done&&!sk.has(fmKey(c))),cov=S.clusters.filter(c=>fmCovered(c)).length;
+  const props=cl.filter(c=>!fmCovered(c));
+  const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (bara JPEG stöds, inte HEIC)`:''].filter(Boolean).join(', ');
+  b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+(props.length?`<h3 class="fmh">${props.length} möjliga pass saknas</h3><div class="fmlist">${props.map(c=>{const i=S.clusters.indexOf(c),pl=fmPlace(c),
+      d0=c.days[0],d1=c.days[c.days.length-1],when=d0===d1?`${shortDate(d0)} kl ${c.first.time}${c.last.time!==c.first.time?'–'+c.last.time:''}`:`${shortDate(d0)} – ${shortDate(d1)}`;
+      return `<div class="fmcard" data-fm="${i}">${c.items.some(x=>x.file)?`<div class="fmthumbs">${c.items.filter(x=>x.file).slice(0,4).map((x,j)=>`<img data-fmimg="${i}-${c.items.indexOf(x)}" alt="">`).join('')}</div>`:''}
+        <div class="fmtxt"><b>${esc(when)}</b><span class="sub">${c.items.length} bild${c.items.length===1?'':'er'} · ${pl?`nära ${esc(pl.water)}${pl.spot?' · '+esc(pl.spot):''} (${pl.d<1000?Math.round(pl.d/10)*10+' m':fmt(pl.d/1000,1)+' km'})`:c.lat!=null?`${fmt(c.lat,4)}, ${fmt(c.lon,4)}, inget känt vatten i närheten`:'plats saknas'}</span></div>
+        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button><button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>`
+    :`<p class="fmnone">${S.clusters.length?'Alla turer i bilderna har redan pass. Inget saknas.':'Inga bilder med tagningstid hittades.'}</p>`);
+  fmBind();
+  b.querySelectorAll('[data-fmimg]').forEach(im=>{const [i,j]=im.dataset.fmimg.split('-').map(Number);const it=S.clusters[i].items[j];if(!it.url)it.url=URL.createObjectURL(it.file);im.src=it.url});
+  b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{const s=fmSkip();s.add(fmKey(S.clusters[+x.dataset.fmskip]));ls.set('fd_photoskip',JSON.stringify([...s].slice(-500)));fmRender()});
+  b.querySelectorAll('[data-fmnew]').forEach(x=>x.onclick=()=>fmCreate(S.clusters[+x.dataset.fmnew]));
+}
+function fmBind(){
+  const f=$('#fmFiles');if(f)f.onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;
+    try{const r=await fmFromFiles(files);fmSet(r)}catch(err){$('#fmStatus').innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}};
+  const g=$('#fmGoogle');if(g)g.onclick=async()=>{let win=null;if(tokenValid())win=window.open('','gphotos');
+    try{const r=await fmFromGoogle(win);fmSet(r)}catch(err){if(win&&!win.closed&&gpCancel)win.close();const el=$('#fmStatus');if(el)el.innerHTML=`<span class="err">${esc(err.message==='login'?'Logga in igen och försök på nytt.':err.message)}</span>`}};
+}
+function fmSet(r){if(fmState)for(const c of fmState.clusters)for(const x of c.items)if(x.url)URL.revokeObjectURL(x.url);
+  fmState={...r,clusters:fmCluster(r.items)};fmRender()}
+/* Öppnar ett nytt pass ifyllt från bilderna. Det sparas först när användaren trycker Spara. */
+async function fmCreate(c){
+  const d=$('#fmDlg'),pl=fmPlace(c),d0=c.days[0],d1=c.days[c.days.length-1];
+  const p={id:uid(),date:d0,start:c.first.time||'',end:c.last.time&&c.last.time!==c.first.time||d1>d0?c.last.time:'',water:pl?pl.water:'',spot:pl?pl.spot:'',lat:c.lat!=null?+c.lat.toFixed(6):null,lon:c.lon!=null?+c.lon.toFixed(6):null,notes:'',photos:[],catches:[]};
+  if(d1>d0)p.dateEnd=d1;
+  c.done=true;d.close();openEdit(p,{isNew:true});
+  const st=$('#gpStatus'),L=c.items.slice(0,20);
+  for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
+    try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
+      await addBlob(await shrink(b));E.hints.push({date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})});renderPhotos()}catch{}}
+  if(st)st.textContent=`${E?E.p.photos.length:0} bild${E&&E.p.photos.length===1?'':'er'} från turen. Fyll i fångsten och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}`;
+  if(!p.water)toast('Skriv in vilket vatten det var');
+}
+function openFindMissing(){const d=$('#fmDlg');fmRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
+
 /* ---------- backup ---------- */
 const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
 async function exportAll(){
@@ -4194,7 +4305,7 @@ $('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_o
   const builtIn=GOOGLE_CLIENT_ID||DROPBOX_APP_KEY||ONEDRIVE_CLIENT_ID;
   $('#cidBox').hidden=!(ls.get('fd_admin')||!builtIn); }
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
-$('#exportBtn').onclick=exportAll;$('#exportCsv').onclick=exportCsv;
+$('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#exportCsv').onclick=exportCsv;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
