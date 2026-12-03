@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07q',punkter:['<b>Dela en fångst som bild</b>: tryck 📤 Dela som bild vid fisken i passet, eller 📤 Dela i albumet. Kortet görs i samma stil som Mitt fiskeår, som story eller inlägg. Vattennamnet är dolt från början.','<b>Röstanteckning i live-läget</b>: tryck 🎙️ Röstanteckning, prata in vad som hände och tryck Stoppa och spara. Lyssna med ▶ i loggen och på passet. Ljudet synkas som bilderna.','Synkknappen visar nu dag också, till exempel "Synkad i går 21:14".']},
   {id:'2026-12-07p',punkter:['Tryck var som helst på bannern Mitt fiskeår för att bläddra genom året, precis som med ▶ Bläddra.']},
   {id:'2026-12-07o',punkter:['<b>Musik i Mitt fiskeår</b>: när du bläddrar genom året spelas ett eget stycke gjort för Metedagboken. Stäng av och slå på med 🔊 uppe till höger, appen kommer ihåg valet. På iPhone är det tyst när ljudet är avstängt med knappen på sidan.']},
   {id:'2026-12-07n',punkter:['Mitt fiskeår: bilden Du fiskade inte bara ensam visar nu bilder på alla fiskar som de du fiskade med fick, även fiskar utan vikt.']},
@@ -190,6 +191,9 @@ async function shrink(file){
 const cPhotos=c=>c.photos&&c.photos.length?c.photos:(c.photoId?[c.photoId]:[]);
 const setCPhotos=(c,arr)=>{c.photos=arr;if(arr.length)c.photoId=arr[0];else delete c.photoId};
 const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
+/* Röstanteckningar (ljud) ligger i samma lager som bilderna och synkas på samma sätt. */
+const audioIds=p=>(p.events||[]).map(e=>e.audio).filter(Boolean);
+const blobIds=p=>[...photoIds(p),...audioIds(p)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];
@@ -2270,7 +2274,7 @@ function openAlbumView(start){
   navPush({t:'lbx'});
   let i=start;
   const box=document.createElement('div');box.className='lbx';box.setAttribute('role','dialog');
-  box.innerHTML=`<div class="lbx-top"><span id="lbxN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="lbxOpen"></button><button class="btn small" id="lbxClose" aria-label="Stäng">✕ Stäng</button></div></div>
+  box.innerHTML=`<div class="lbx-top"><span id="lbxN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="lbxShare" hidden>📤 Dela</button><button class="btn small" id="lbxOpen"></button><button class="btn small" id="lbxClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="lbxImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div>
     <div class="lbx-cap" id="lbxCap"></div>`;
   document.body.append(box);document.body.style.overflow='hidden';
@@ -2282,6 +2286,7 @@ function openAlbumView(start){
     const det=it.c?[it.c.time?'kl '+esc(it.c.time):'',it.c.bait?esc(it.c.bait):'',esc(it.c.notes||'')].filter(Boolean).join(' · '):it.m?(it.m.items||[]).map(itemTxt).join(', '):'';
     box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b><span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
     box.querySelector('#lbxOpen').textContent=it.m?'Öppna mäskningen':'Öppna passet';
+    box.querySelector('#lbxShare').hidden=!(it.c&&it.p&&it.c.species);
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===albumList.length-1;
   };
   const go=d=>{const n=i+d;if(n>=0&&n<albumList.length){i=n;show()}};
@@ -2291,6 +2296,7 @@ function openAlbumView(start){
   document.addEventListener('keydown',key,true);
   box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);
   box.querySelector('#lbxClose').onclick=close;
+  box.querySelector('#lbxShare').onclick=()=>{const it=albumList[i];if(it.c&&it.p)openCatchCard(it.p.id,it.c.id,it.id)};
   box.querySelector('#lbxOpen').onclick=()=>{const it=albumList[i];close(true);it.m?openMaskView(it.m.id):openView(it.p.id)};
   let x0=null;const area=box.querySelector('.lbx-img');
   area.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
@@ -2403,6 +2409,71 @@ function openYear(yr){
       try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:`Mitt fiskeår ${st.yr}`});else $('#yrSave').click()}catch(e){if(e.name!=='AbortError')$('#yrSave').click()}};
   };
   draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+/* ---------- dela en fångst som bild (samma stil som Mitt fiskeår) ---------- */
+const ordSv=n=>n+((n%10===1||n%10===2)&&n%100!==11&&n%100!==12?':a':':e');
+function catchCardInfo(p,c){
+  const tags=[];const b=PB[(c.species||'').trim()];
+  if(b&&((b.w&&b.w.c===c)||(b.l&&b.l.c===c)))tags.push('Personligt rekord');
+  if(isRegga(c))tags.push('Regga');
+  if(c.indiv){const L=indivCatches(c.indiv),i=L.findIndex(x=>x.c===c);if(L.length>1&&i>0)tags.push(`Fångad för ${ordSv(i+1)} gången`)}
+  return {tags,indiv:c.indiv&&indivCatches(c.indiv).length>1?indivName(c.indiv):''}}
+async function drawCatch(cv,p,c,o){
+  const story=o.format!=='feed',W=1080,Hh=story?1920:1350;cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
+  try{await Promise.all(['700 80px "Barlow Condensed"','600 40px Barlow','500 30px Barlow'].map(f=>document.fonts.load(f)))}catch{}
+  const FC='"Barlow Condensed",Barlow,system-ui,sans-serif',FB='Barlow,system-ui,sans-serif';
+  const g=x.createLinearGradient(0,0,0,Hh);g.addColorStop(0,'#061726');g.addColorStop(.55,'#0d3550');g.addColorStop(.85,'#7a3d22');g.addColorStop(1,'#e8783a');x.fillStyle=g;x.fillRect(0,0,W,Hh);
+  const sg=x.createRadialGradient(W/2,Hh*.93,10,W/2,Hh*.93,W*.7);sg.addColorStop(0,'rgba(255,210,150,.55)');sg.addColorStop(1,'rgba(255,140,60,0)');x.fillStyle=sg;x.fillRect(0,0,W,Hh);
+  const t=(s,X,Y,f,col='#f3f7f6',al='left')=>{x.font=f;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)};
+  const fit=(s,maxW,f)=>{x.font=f;let str=String(s);while(x.measureText(str).width>maxW&&str.length>3)str=str.slice(0,-2);return str===String(s)?str:str.slice(0,-1)+'…'};
+  const info=catchCardInfo(p,c);
+  let y=story?120:92;t('METEDAGBOKEN',64,y,`700 34px ${FC}`,'#ffb27a');
+  /* flöte */
+  const fx=W-120,fy=story?110:80;x.fillStyle='#ff7a1f';rrect(x,fx-6,fy-58,12,26,6);x.fill();x.beginPath();x.moveTo(fx-22,fy-36);x.quadraticCurveTo(fx,fy-46,fx+22,fy-36);x.lineTo(fx+16,fy+10);x.quadraticCurveTo(fx,fy+18,fx-16,fy+10);x.closePath();x.fill();
+  x.fillStyle='#fff';x.beginPath();x.moveTo(fx-22,fy-36);x.quadraticCurveTo(fx,fy-46,fx+22,fy-36);x.lineTo(fx+20,fy-20);x.quadraticCurveTo(fx,fy-28,fx-20,fy-20);x.closePath();x.fill();
+  y+=story?50:36;
+  const ph=cPhotos(c)[o.ph];let im=null;if(ph!=null&&o.ph>=0){im=await loadImg(await photoURL(ph))}
+  if(im){const phH=story?1000:620;x.save();rrect(x,64,y,W-128,phH,36);x.clip();const k=Math.max((W-128)/im.width,phH/im.height),iw=im.width*k,ih=im.height*k;x.drawImage(im,64+(W-128-iw)/2,y+(phH-ih)/2,iw,ih);x.restore();y+=phH+(story?100:84)}
+  else y+=story?260:140;
+  /* art och vikt */
+  const main=c.weight!=null?`${fmt(c.weight,3)} kg`:c.length!=null?`${fmt(c.length)} cm`:'';
+  t(fit(c.species||'Fisk',W-128,`600 ${story?52:44}px ${FB}`),64,y,`600 ${story?52:44}px ${FB}`,'#ffd2a0');y+=story?(main?150:20):(main?122:16);
+  if(main){let fs=story?150:120;x.font=`700 ${fs}px ${FC}`;while(x.measureText(main).width>W-128&&fs>60){fs-=6;x.font=`700 ${fs}px ${FC}`}t(main,64,y,`700 ${fs}px ${FC}`)}
+  const sub=[c.weight!=null&&c.length!=null?fmt(c.length)+' cm':'',c.girth!=null?'omkrets '+fmt(c.girth)+' cm':''].filter(Boolean).join(' · ');
+  if(sub){y+=story?58:50;t(sub,64,y,`500 ${story?36:32}px ${FB}`,'#e9eef0')}
+  /* märken */
+  if(info.tags.length){y+=story?44:36;let bx=64;for(const tg of info.tags){x.font=`700 ${story?30:27}px ${FB}`;const w=x.measureText(tg).width+40,bh=story?54:48;if(bx+w>W-64){bx=64;y+=bh+12}
+    x.save();rrect(x,bx,y,w,bh,bh/2);x.fillStyle=tg==='Regga'?'#ffb000':'#ff7a1f';x.fill();x.restore();t(tg,bx+20,y+bh*.68,`700 ${story?30:27}px ${FB}`,tg==='Regga'?'#1a1205':'#fff');bx+=w+12}y+=story?54:48}
+  /* rader */
+  y+=story?80:56;
+  const when=shortDate(catchDate(c,p))+(c.time?' · kl '+c.time:'');
+  const lines=[['Fångad',when],o.bait&&c.bait&&['Bete',c.bait],!o.hideWater&&p.water&&['Vatten',p.water],info.indiv&&['Individ',info.indiv],c.angler&&['Fångad av',c.angler]].filter(Boolean);
+  const room=Math.max(0,Math.floor((Hh-y-90)/(story?96:80)));
+  for(const [k,v] of lines.slice(0,room)){t(k,64,y,`500 28px ${FB}`,'#ffb27a');t(fit(v,W-128,`700 ${story?50:42}px ${FC}`),64,y+(story?50:42),`700 ${story?50:42}px ${FC}`);y+=story?96:80}
+  t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
+}
+function openCatchCard(pid,cid,photoId){
+  const p=passes.find(x=>x.id===pid),c=p&&(p.catches||[]).find(x=>x.id===cid);if(!c)return;
+  const d=$('#yrDlg'),n=cPhotos(c).length;
+  const st={format:'story',ph:n?Math.max(0,cPhotos(c).indexOf(photoId)):-1,hideWater:true,bait:true};
+  const draw=async()=>{
+    $('#yrBody').innerHTML=`<h2 id="yrTitle" tabindex="-1" autofocus>Dela fångsten</h2>
+      <div class="row yrctl"><div class="pseg"><button type="button" role="radio" aria-checked="${st.format==='story'}" data-yf="story">Story 9:16</button><button type="button" role="radio" aria-checked="${st.format==='feed'}" data-yf="feed">Inlägg 4:5</button></div>
+        ${n?`<select id="ccPh" aria-label="Bild">${cPhotos(c).map((_,i)=>`<option value="${i}"${st.ph===i?' selected':''}>Bild ${i+1}</option>`).join('')}<option value="-1"${st.ph<0?' selected':''}>Ingen bild</option></select>`:''}</div>
+      <div class="row yropt"><label><input type="checkbox" id="ccHide"${st.hideWater?' checked':''}> Dölj vattennamn</label>${c.bait?`<label><input type="checkbox" id="ccBait"${st.bait?' checked':''}> Visa bete</label>`:''}</div>
+      <div class="yrprev"><canvas id="yrCanvas"></canvas></div>
+      <p class="sub">${n?'':'Fisken har ingen bild. Lägg till en när du redigerar passet, så kommer den med. '}Bilden skapas på telefonen och delas bara om du själv väljer det.</p>
+      <div class="row wbtns"><button type="button" class="btn" id="yrSave">Spara bild</button>${navigator.share?'<button type="button" class="btn primary" id="yrShare">Dela</button>':''}</div>`;
+    const cv=$('#yrCanvas');await drawCatch(cv,p,c,st);
+    $('#yrBody').querySelectorAll('[data-yf]').forEach(b=>b.onclick=()=>{st.format=b.dataset.yf;draw()});
+    if($('#ccPh'))$('#ccPh').onchange=e=>{st.ph=+e.target.value;draw()};
+    $('#ccHide').onchange=e=>{st.hideWater=e.target.checked;draw()};if($('#ccBait'))$('#ccBait').onchange=e=>{st.bait=e.target.checked;draw()};
+    const blob=()=>new Promise(r=>cv.toBlob(r,'image/jpeg',.92));const name=`${(c.species||'fangst').replace(/[^\wåäöÅÄÖ-]+/g,'-')}-${catchDate(c,p)}.jpg`;
+    $('#yrSave').onclick=async()=>{const b=await blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)};
+    if($('#yrShare'))$('#yrShare').onclick=async()=>{const b=await blob(),f=new File([b],name,{type:'image/jpeg'});
+      try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:c.species||'Fångst'});else $('#yrSave').click()}catch(e){if(e.name!=='AbortError')$('#yrSave').click()}};
+  };
+  draw();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
 }
 /* Musik till Mitt fiskeår: wrapped.mp3, ett eget stycke gjort för appen (se MUSIK.md).
    Hämtas i förväg som blob, så att den kan startas direkt i klicket (krävs i iOS) och fungerar offline. */
@@ -2520,6 +2591,39 @@ const EV={fish:['🐟','Fisk'],run:['⚡','Run'],lost:['💨','Tappad fisk'],mas
 const livePass=()=>passes.find(p=>p.live);
 const hhmm=()=>new Date().toTimeString().slice(0,5);
 let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null;
+/* Röstanteckning i live-läget: MediaRecorder spelar in, ljudet sparas i lagret photos och händelsen får e.audio, e.mime och e.dur (sekunder). */
+let liveRec=null;const REC_MAX=180;
+const recSupported=()=>!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+const durTxt=s=>`${Math.floor(s/60)}:${String(Math.round(s)%60).padStart(2,'0')}`;
+async function recStart(){
+  if(!recSupported()){toast('Inspelning stöds inte i den här webbläsaren');return}
+  let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){toast('Mikrofonen gick inte att använda. Tillåt mikrofonen för sidan och försök igen.');return}
+  const type=['audio/mp4','audio/webm;codecs=opus','audio/webm'].find(t=>MediaRecorder.isTypeSupported?.(t));
+  const rec=new MediaRecorder(stream,type?{mimeType:type}:undefined),chunks=[];
+  rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+  liveRec={rec,stream,chunks,t0:Date.now(),time:hhmm(),date:todayStr(),save:true};
+  liveRec.timer=setInterval(()=>{if(!liveRec)return;const s=(Date.now()-liveRec.t0)/1000;const el=$('#recTime');if(el)el.textContent=durTxt(s);if(s>=REC_MAX)recStop(true)},250);
+  rec.onstop=async()=>{const r=liveRec;liveRec=null;clearInterval(r.timer);r.stream.getTracks().forEach(t=>t.stop());
+    if(!r.save||!r.chunks.length){drawLive();return}
+    const mime=(r.rec.mimeType||r.chunks[0].type||'audio/mp4').split(';')[0],blob=new Blob(r.chunks,{type:mime}),id=uid();
+    await put('photos',{id,blob});
+    await liveEvent('note',{audio:id,mime,dur:Math.max(1,Math.round((Date.now()-r.t0)/1000)),time:r.time,date:r.date});toast('Röstanteckningen sparades')};
+  rec.start(1000);navigator.vibrate?.(40);drawLive();
+}
+function recStop(save){if(!liveRec)return;liveRec.save=save;try{liveRec.rec.state!=='inactive'?liveRec.rec.stop():liveRec.rec.onstop()}catch{liveRec.rec.onstop()}}
+/* Spela upp en röstanteckning. Typen sätts om, eftersom synken kan ge tillbaka filen utan rätt typ. */
+let audioNow=null;
+async function playAudio(e,btn){
+  if(audioNow){const a=audioNow;audioNow=null;a.el.pause();a.btn.textContent=a.lbl;if(a.id===e.audio)return}
+  const r=await getOne('photos',e.audio);if(!r){toast('Ljudet finns inte på den här enheten än. Synka och försök igen.');return}
+  const url=URL.createObjectURL(new Blob([r.blob],{type:e.mime||r.blob.type||'audio/mp4'})),el=new Audio(url),lbl=btn.textContent;
+  audioNow={el,btn,lbl,id:e.audio};btn.textContent='■ Stoppa';
+  const done=()=>{URL.revokeObjectURL(url);if(audioNow&&audioNow.el===el){audioNow=null;btn.textContent=lbl}};
+  el.onended=done;el.onerror=()=>{done();toast('Ljudet gick inte att spela upp på den här enheten')};
+  el.play().catch(()=>{done();toast('Ljudet gick inte att spela upp')});
+}
+const audioBtn=e=>e.audio?`<button type="button" class="btn small audbtn" data-audio="${esc(e.id)}">▶ ${durTxt(e.dur||0)}</button>`:'';
+function bindAudio(root,p){root.querySelectorAll('[data-audio]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const e=(p.events||[]).find(x=>x.id===b.dataset.audio);if(e)playAudio(e,b)})}
 async function liveSave(p){p.updatedAt=new Date().toISOString();await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);refresh()}
 function liveBtnUI(){const b=$('#liveBtn');if(!b)return;const p=livePass();b.classList.toggle('live',!!p);
   if(p){const m=Math.max(0,Math.round((Date.now()-new Date(p.live.started).getTime())/60000));b.textContent=`● Pass pågår ${m>=60?Math.floor(m/60)+' h '+(m%60)+' min':m+' min'}`}else b.textContent='▶ Starta pass'}
@@ -2578,7 +2682,7 @@ function openLive(){
   clearInterval(liveTimer);liveTimer=setInterval(()=>{if(!sh.hidden){const e=$('#liveElapsed');if(e)e.textContent=elapsedTxt(livePass())}liveBtnUI()},30000);
   drawLive();
 }
-function closeLive(){ls.del('fd_liveopen');$('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render()}
+function closeLive(){if(liveRec)recStop(true);if(audioNow){audioNow.el.pause();audioNow=null}ls.del('fd_liveopen');$('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render()}
 const elapsedTxt=p=>{if(!p)return '';const m=Math.max(0,Math.round((Date.now()-new Date(p.live.started).getTime())/60000));return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};
 function drawLive(){
   const p=livePass(),sh=$('#liveSheet');if(!p){closeLive();return}
@@ -2596,6 +2700,8 @@ function drawLive(){
       <div class="lfrow"><label>Vikt kg<input id="lfW" inputmode="decimal" value="${fc.weight??''}" placeholder="0,000"></label><label>Längd cm<input id="lfL" inputmode="decimal" value="${fc.length??''}"></label><label>Omkrets cm<input id="lfG" inputmode="decimal" value="${fc.girth??''}"></label></div>
       <div class="lfrow"><label class="btn big">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}<input type="file" accept="image/*" capture="environment" id="lfPh" hidden></label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
       <button type="button" class="btn ghost" id="lfLater">Fyll i senare</button></div>`
+    :liveRec?`<div class="livefish recpanel"><h3><span class="recdot"></span>Spelar in <span id="recTime">${durTxt((Date.now()-liveRec.t0)/1000)}</span></h3><p class="sub">Prata in vad som hände. Inspelningen stoppas efter ${REC_MAX/60} minuter.</p>
+      <div class="lfrow"><button type="button" class="btn big" id="recCancel">Avbryt</button><button type="button" class="btn big primary" id="recStop">■ Stoppa och spara</button></div></div>`
     :liveInput?`<div class="livefish"><h3>${EV[liveInput][0]} ${EV[liveInput][1]}</h3><input id="liTxt" class="litxt" placeholder="${liveInput==='rig'?'t.ex. bytte till pop-up, 10 cm hår':'Skriv kort vad som hände'}"><div class="lfrow"><button type="button" class="btn big" id="liCancel">Avbryt</button><button type="button" class="btn big primary" id="liOk">Spara</button></div></div>`
     :`<div class="livegrid">
       <button type="button" class="lbtn fish" data-ev="fish"><span>🐟</span>FISK!</button>
@@ -2603,11 +2709,16 @@ function drawLive(){
       <button type="button" class="lbtn" data-ev="lost"><span>💨</span>Tappad fisk</button>
       <button type="button" class="lbtn" data-ev="mask"><span>🥣</span>Mäskat</button>
       <button type="button" class="lbtn" data-ev="rig"><span>🔧</span>Riggbyte</button>
-      <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button></div>`}
+      <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button>
+      ${recSupported()?'<button type="button" class="lbtn" id="recBtn"><span>🎙️</span>Röstanteckning</button>':''}</div>`}
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
-    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.pos?' 📍':''}</span>${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
+    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}${e.pos?' 📍':''}</span>${audioBtn(e)}${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
     <div class="liveends"><button type="button" class="btn livecancel" id="liveCancel">✕ Avbryt pass</button><button type="button" class="btn liveend" id="liveEnd">■ Avsluta pass</button></div>`;
   $('#liveMin').onclick=closeLive;$('#liveNav').onclick=()=>openNav(p.water);
+  if($('#recBtn'))$('#recBtn').onclick=recStart;
+  if($('#recStop'))$('#recStop').onclick=()=>recStop(true);
+  if($('#recCancel'))$('#recCancel').onclick=()=>recStop(false);
+  bindAudio(sh,p);
   showRecent($('#liveRecent'),p.water,p.spot);
   sh.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>{const t=b.dataset.ev;
     if(t==='mask'){const last=masks.filter(m=>m.water===p.water&&sameSpot(m,p)).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];liveEvent('mask');openQuickMask(last||{kind:'mask',water:p.water,spot:p.spot,lat:p.lat,lon:p.lon,items:[]});return}
@@ -2632,7 +2743,7 @@ function drawLive(){
     const q=livePass(),c=q.catches.find(x=>x.id===liveFish);setCPhotos(c,[...cPhotos(c),id]);await liveSave(q);autoSides(c,[id]).catch(()=>{});drawLive()};
   sh.querySelectorAll('[data-lfedit]').forEach(b=>b.onclick=()=>{liveFish=b.dataset.lfedit;liveInput=null;drawLive()});
   sh.querySelectorAll('[data-lrm]').forEach(b=>b.onclick=async()=>{const q=livePass();const e=q.events.find(x=>x.id===b.dataset.lrm);if(!e)return;
-    if(e.catch&&!confirm('Ta bort fisken också?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
+    if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
   $('#liveCancel').onclick=async()=>{if(!confirm('Avbryta passet? Passet och allt du har loggat under det tas bort. Mäskningar du sparat finns kvar.'))return;
     const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;ls.del('fd_liveopen');await removePass(q.id);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();toast('Passet avbröts')};
@@ -2949,7 +3060,7 @@ function bindSfrIdag(){document.querySelectorAll('[data-sfrgo]').forEach(b=>b.on
 /* Händelser i passvyn */
 function eventsHtml(p){const ev=p.events||[];if(!ev.length)return '';const cnt=t=>ev.filter(e=>e.type===t).length;
   return `<h3 style="font-size:24px;margin-top:20px">Händelser</h3><p class="sub" style="margin:0 0 6px">${[['fish','fisk'],['run','runs'],['lost','tappade']].map(([t,l])=>cnt(t)+' '+l).join(' · ')}</p>
-  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}</span></div>`}).join('')}</div>`}
+  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}</span>${audioBtn(e)}</div>`}).join('')}</div>`}
 
 /* ---------- sparade blandningar, snabb mäskning, kampanjer och analys ---------- */
 const MIX_ID='settings-mixes';
@@ -3292,7 +3403,7 @@ function openView(id,back,hl){
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${sfrTag(c)}${sfrCandidate(c)?`<button type="button" class="btn small sfrbtn" data-sfr="${esc(c.id)}">${c.sfr&&c.sfr.sent?'Storfiskanmälan':c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'}</button>`:''}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${sfrTag(c)}${sfrCandidate(c)?`<button type="button" class="btn small sfrbtn" data-sfr="${esc(c.id)}">${c.sfr&&c.sfr.sent?'Storfiskanmälan':c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'}</button>`:''}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}${c.species?`<button type="button" class="btn small cshare" data-cshare="${esc(c.id)}">📤 Dela som bild</button>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${p.flow.stationName||winfo(p.water)?' · SMHI '+esc(p.flow.stationName||winfo(p.water).stationName):''}</p>`:''}
         ${rodsViewHtml(p)}
         ${eventsHtml(p)}
@@ -3318,6 +3429,8 @@ function openView(id,back,hl){
   const ch=sh.querySelector('.chart');if(ch)drawChart(ch,p);
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
     const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
+  bindAudio($('#viewSheet'),p);
+  document.querySelectorAll('#viewSheet [data-cshare]').forEach(b=>b.onclick=e=>{e.stopPropagation();openCatchCard(p.id,b.dataset.cshare)});
   document.querySelectorAll('#viewSheet [data-sfr]').forEach(b=>b.onclick=e=>{e.stopPropagation();openSfr(p.id,b.dataset.sfr,()=>{const c=(p.catches||[]).find(x=>x.id===b.dataset.sfr);const td=b.closest('td');td.querySelector('.sfrok')?.remove();if(c&&c.sfr&&c.sfr.sent)b.insertAdjacentHTML('beforebegin',sfrTag(c));b.textContent=c&&c.sfr&&c.sfr.sent?'Storfiskanmälan':c&&c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'})});
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});
   {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!winfo(q.water)&&navigator.onLine!==false)flowHint(q).then(h=>{const el=$('#flowHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvFlowLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
@@ -3380,7 +3493,7 @@ async function saveDraft(){if(!E||!E.passDraft||$('#editSheet').hidden)return;
 function readDraft(){try{const d=JSON.parse(ls.get('fd_draft')||'null');if(!d||!d.p||Date.now()-Date.parse(d.at)>14*864e5)return null;return d}catch{return null}}
 function clearDraft(){clearTimeout(draftT);ls.del('fd_draft');if(E&&E.passDraft)E.passDraft.blobIds=[]}
 /* Formuläret stängs utan att sparas: ta bort utkastet och bilder som bara fanns i utkastet. */
-function dropDraft(){clearTimeout(draftT);const ids=E.passDraft.blobIds||[],saved=all.find(x=>x.id===E.p.id);const used=new Set(saved?photoIds(saved):[]);
+function dropDraft(){clearTimeout(draftT);const ids=E.passDraft.blobIds||[],saved=all.find(x=>x.id===E.p.id);const used=new Set(saved?blobIds(saved):[]);
   for(const id of ids)if(!used.has(id))del('photos',id).catch(()=>{});ls.del('fd_draft')}
 /* Något pågår (formulär, live-läge eller dialog) – då ska ingen ruta om nyheter dyka upp. */
 const busy=()=>!$('#editSheet').hidden||!$('#liveSheet').hidden||[...document.querySelectorAll('dialog')].some(d=>d.open);
@@ -3619,10 +3732,10 @@ async function save(){
   p.moon=moon(p.date);
   if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
   if(p.lat==null)p.weather=null;
-  const used=new Set(photoIds(p));
+  const used=new Set(blobIds(p));
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});
   const old=all.find(x=>x.id===p.id);
-  if(old)for(const id of photoIds(old))if(!used.has(id))await del('photos',id);
+  if(old)for(const id of blobIds(old))if(!used.has(id))await del('photos',id);
   p.updatedAt=new Date().toISOString();p.createdAt=p.createdAt||p.updatedAt;
   await put('passes',p);
   all=all.filter(x=>x.id!==p.id).concat(p);refresh();
@@ -3635,7 +3748,7 @@ async function save(){
   clearDraft();closeSheets();setTab('pass');toast('Passet sparades');autoSync();
 }
 async function removePass(id){
-  const p=all.find(x=>x.id===id);for(const ph of photoIds(p))await del('photos',ph);
+  const p=all.find(x=>x.id===id);for(const ph of blobIds(p))await del('photos',ph);
   if(p.sample){await del('passes',id);all=all.filter(x=>x.id!==id)}
   else{const t={id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t)}
   refresh();
@@ -3805,13 +3918,13 @@ async function sync(){
       for(const r of remote){const l=m.get(r.id);if(!l||(r.updatedAt||'')>(l.updatedAt||'')){m.set(r.id,r);await put('passes',r)}}
       for(const [id,l] of m){const r=rm.get(id);if(!r||(l.updatedAt||'')>(r.updatedAt||''))pushNeeded=true}
       merged=[...m.values()];
-      needed=new Set(merged.filter(p=>!p.deleted).flatMap(photoIds));
+      needed=new Set(merged.filter(p=>!p.deleted).flatMap(blobIds));
       const localIds=new Set(await getKeys('photos'));
       const up=[...localIds].filter(id=>needed.has(id)&&!byName.has('photo-'+id+'.jpg'));
       for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f)}
       const down=[...needed].filter(id=>!localIds.has(id)&&byName.has('photo-'+id+'.jpg'));
       for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b})}
-      for(const id of localIds)if(!needed.has(id)&&!all.some(p=>p.sample&&photoIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
+      for(const id of localIds)if(!needed.has(id)&&!all.some(p=>p.sample&&blobIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
       if(pushNeeded){
         syncMsg='Sparar dagboken…';syncUI();
         const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});
@@ -3837,10 +3950,13 @@ async function sync(){
 }
 const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
 async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}try{if(!P.ready())await P.login();await sync()}catch(e){toast(e.message==='login'?'Logga in igen':e.message)}}
+/* "i dag 21:14", "i går 21:14" eller "3 dec 21:14" (med år om det inte är i år). */
+function syncWhen(t){const d=localDate(t),hm=t.toTimeString().slice(0,5);if(d===todayStr())return 'i dag '+hm;if(d===addDays(todayStr(),-1))return 'i går '+hm;
+  return t.getDate()+' '+MON[t.getMonth()]+(t.getFullYear()!==new Date().getFullYear()?' '+t.getFullYear():'')+' '+hm}
 function syncUI(){
   const dot=$('#syncDot'),txt=$('#syncTxt');
   const last=ls.get('fd_lastshow');const t=last?new Date(last):null;
-  const tstr=t?(localDate(t)===todayStr()?t.toTimeString().slice(0,5):localDate(t)):'';
+  const tstr=t?syncWhen(t):'';
   const n=unsynced();
   dot.className='dot';
   if(!navigator.onLine){txt.textContent=unsynced()?`Offline · ${unsynced()} väntar`:'Offline';dot.classList.add('warn')}
@@ -3881,7 +3997,7 @@ function renderSyncBox(){
   if(!avail.length){b.innerHTML='<div class="notice"><span>Synk är inte aktiverad. Gör inställningen för någon av tjänsterna nedan (görs en gång).</span></div>';return}
   const P=activeP();
   b.innerHTML=`${avail.length>1?`<p style="margin:0 0 6px;font-weight:600">Synka via</p><div class="seg" role="group" aria-label="Synka via" style="margin:0 0 10px">${avail.map(p=>`<button type="button" data-prov="${p.id}" aria-pressed="${p===P}">${esc(p.name)}</button>`).join('')}</div>`:''}
-  <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(new Date(last).toLocaleString('sv-SE')):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
+  <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(syncWhen(new Date(last))):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
     <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
   b.insertAdjacentHTML('beforeend',`${provInfoHtml(P,false)}${avail.length>1?`<details class="pcompare"><summary>Jämför alternativen</summary><div class="pgrid">${avail.map(p=>provInfoHtml(p,true)).join('')}</div><p class="sub">${esc(PROV_COMMON)}</p></details>`:`<p class="sub">${esc(PROV_COMMON)}</p>`}<p class="sub">Utan synk fungerar appen ändå, men bara på en enhet. Exportera då en säkerhetskopia ibland.</p>`);
   $('#sNow').onclick=loginAndSync;

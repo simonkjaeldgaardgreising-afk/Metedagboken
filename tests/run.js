@@ -36,6 +36,7 @@ async function newApp(browser, base, drive, opts = {}) {
   return { ctx, page };
 }
 const W = ms => new Promise(r => setTimeout(r, ms));
+const idbAll = (page, store) => page.evaluate(st => new Promise(res => { const r = indexedDB.open('fiskedagbok'); r.onsuccess = () => { const q = r.result.transaction(st).objectStore(st).getAll(); q.onsuccess = () => res(q.result.map(x => x.blob ? { id: x.id, size: x.blob.size } : x)); }; }), store);
 
 const scenarios = {
   async 'Import och passlista'(b, base) {
@@ -729,6 +730,37 @@ const scenarios = {
     check('analys med och utan mäskning', an.includes('Ger mäskningen något?') && /Med mäskning\s*2\s*100 %/.test(an) && /Utan mäskning\s*2\s*0 %/.test(an), an.slice(0, 400));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Röstanteckning och dela fångst'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.evaluate(() => { const ac = new AudioContext(), o = ac.createOscillator(); o.start();
+      navigator.mediaDevices.getUserMedia = async () => { const d = ac.createMediaStreamDestination(); o.connect(d); return d.stream; }; });
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Röstsjön'); await page.fill('#lsTarget', 'Karp'); await page.click('#lsGo'); await W(400);
+    check('knapp för röstanteckning', !!(await page.$('#recBtn')));
+    await page.click('#recBtn'); await W(1300);
+    check('inspelning pågår', (await page.textContent('.recpanel')).includes('Spelar in'));
+    await page.click('#recStop'); await W(800);
+    check('röstanteckningen i loggen', (await page.textContent('.livelog')).includes('(röst)') && !!(await page.$('.livelog [data-audio]')));
+    const lp = (await idbAll(page, 'passes')).find(x => x.live), ae = lp.events.find(x => x.audio), blob = (await idbAll(page, 'photos')).find(x => x.id === ae.audio);
+    check('ljudet sparat', blob && blob.size > 0 && ae.dur >= 1 && /^audio\//.test(ae.mime), { ae, blob });
+    await page.click('#recBtn'); await W(600); await page.click('#recCancel'); await W(400);
+    check('avbruten inspelning sparas inte', (await page.$$('.livelog [data-audio]')).length === 1);
+    await page.click('[data-ev=fish]'); await W(200); await page.fill('#lfW', '18,2'); await page.click('#lfDone'); await W(300);
+    await page.click('#liveEnd'); await W(500); await page.click('#eSave'); await W(1200);
+    check('ljudet finns kvar efter att passet sparats', (await idbAll(page, 'photos')).some(x => x.id === ae.audio));
+    await page.click('[data-tab=pass]'); await W(300);
+    for (const c of await page.$$('#list .card')) { if ((await c.innerText()).includes('Röstsjön')) { await c.click(); break; } } await W(500);
+    check('röstanteckningen i passvyn', !!(await page.$('#viewSheet [data-audio]')));
+    await page.click('#viewSheet [data-cshare]'); await W(800);
+    check('delningskort öppnas', await page.$eval('#yrDlg', d => d.open) && (await page.textContent('#yrBody')).includes('Dela fångsten'));
+    const cv = await page.$eval('#yrCanvas', c => [c.width, c.height]);
+    check('kortet är 9:16', cv[0] === 1080 && cv[1] === 1920, cv);
+    await page.click('#yrBody [data-yf=feed]'); await W(600);
+    check('kortet kan bli 4:5', (await page.$eval('#yrCanvas', c => c.height)) === 1350);
+    check('vattennamnet döljs som standard', await page.$eval('#ccHide', e => e.checked));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Live-läge under passet'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());
@@ -1331,6 +1363,7 @@ async function cloudScenario(b, base, prov) {
   };
   const A = await open(true);
   check(`${name}: inloggning via omdirigering`, (await A.page.textContent('#syncBox')).includes('Inloggad med ' + name), await A.page.textContent('#syncBox'));
+  check(`${name}: synktiden visar dag`, /Synkad i dag \d\d:\d\d/.test(await A.page.textContent('#syncTxt')) && /Senast synkad i dag \d\d:\d\d/.test(await A.page.textContent('#syncBox')), await A.page.textContent('#syncTxt'));
   check(`${name}: adressen städad efter inloggning`, !A.page.url().includes('code='), A.page.url());
   check(`${name}: dagboken sparad i molnet`, (cloud.json() || { passes: [] }).passes.length === fixtures().passes.length);
   const B = await open(false);

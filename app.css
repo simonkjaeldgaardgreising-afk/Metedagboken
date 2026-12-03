@@ -748,3 +748,10 @@ p.rigrec:empty{display:none}
 .ys-angph .ys-th{width:52px;height:52px}
 .ys-snd{position:absolute;top:max(22px,calc(env(safe-area-inset-top) + 12px));right:60px;z-index:4;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:18px;cursor:pointer}
 .yrbanner.tap{cursor:pointer}
+/* dela fångst, röstanteckning */
+.cshare{display:inline-block;margin-top:6px}
+.lev .audbtn{flex:none;font-variant-numeric:tabular-nums}
+.recpanel h3{display:flex;align-items:center;gap:10px}
+.recdot{width:14px;height:14px;border-radius:50%;background:#e5484d;animation:recpulse 1s ease-in-out infinite}
+@keyframes recpulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.recdot{animation:none}}
