@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07w',punkter:['<b>Förifyllda uppgifter går att ändra direkt</b>: tryck på till exempel Målart Karp bredvid Mer om passet, så öppnas fältet.']},
   {id:'2026-12-07v',punkter:['<b>Bete går att tömma</b>: tryck på krysset i fältet Bete om du inte minns vilket bete fisken tog.']},
   {id:'2026-12-07u',punkter:['<b>Reggagränserna är ifyllda</b> med Sportfiskarnas minimivikter för Storfiskregistret (gäller från 2023-06-14). Har du sparat egna gränser ligger de kvar, och knappen Fyll i Sportfiskarnas gränser hämtar de officiella.']},
   {id:'2026-12-07t',punkter:['Hitta saknade pass visar nu bilderna i varje förslag, även från Google Foto. Tryck på en bild för att se den större och bläddra genom turen.','Förslagen visas nyast först. Du kan sortera på äldst först eller flest bilder, välja år och visa fler i omgångar.']},
@@ -3582,7 +3583,10 @@ function openEdit(src,opt={}){
   $('#eMore').onclick=()=>{$('#eForm').classList.add('more');setTimeout(()=>map&&map.invalidateSize(),50)};
   $('#ePlaceEdit').onclick=()=>{$('#ePlace').classList.remove('collapsed');setTimeout(()=>{if(map){map.invalidateSize();if(E.p.lat!=null)map.setView([E.p.lat,E.p.lon],Math.max(map.getZoom?.()||0,13))}},60)};
   const moreTxt=()=>{const el=$('#eMoreTxt');if(!el||!E)return;const v=i=>($('#'+i)?.value||'').trim();
-    el.textContent=[v('e_target')&&'Målart '+v('e_target'),v('e_method'),v('e_company')&&'Med '+v('e_company'),(E.p.rods||[]).length&&`${E.p.rods.length} ${E.p.rods.length===1?'spö':'spön'}`].filter(Boolean).join(' · ')};
+    const parts=[v('e_target')&&['e_target','Målart '+v('e_target')],v('e_method')&&['e_method',v('e_method')],v('e_company')&&['e_company','Med '+v('e_company')],(E.p.rods||[]).length&&['',`${E.p.rods.length} ${E.p.rods.length===1?'spö':'spön'}`]].filter(Boolean);
+    const key=JSON.stringify(parts);if(el.dataset.key===key)return;el.dataset.key=key;
+    el.innerHTML=parts.map(([id,t])=>id?`<button type="button" class="mfocus" data-mfocus="${id}" title="Ändra">${esc(t)}</button>`:esc(t)).join(' · ')};
+  $('#eMoreTxt').onclick=e=>{const b=e.target.closest('[data-mfocus]');if(!b)return;$('#eMore').onclick();const i=$('#'+b.dataset.mfocus);if(i){i.focus();i.select?.()}};
   E.moreTxt=moreTxt;['input','change'].forEach(ev=>sh.addEventListener(ev,()=>setTimeout(moreTxt,0)));
   ['e_method','e_target'].forEach(i=>$('#'+i).addEventListener('input',()=>{$('#'+i).dataset.user='1'}));
   if(fresh)$('#e_water').addEventListener('change',()=>{const w=$('#e_water').value.trim();

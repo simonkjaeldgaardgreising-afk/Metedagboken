@@ -1237,6 +1237,8 @@ const scenarios = {
     } else check('redigera öppnas', false);
     await page.click('#newBtn'); await page.fill('#e_water', 'Enkelsjön'); await page.dispatchEvent('#e_water', 'change'); await W(200);
     check('förval: metod från förra passet i vattnet', (await page.inputValue('#e_method')) === 'Bottenmete' && (await page.textContent('#eMoreTxt')).includes('Bottenmete'));
+    await page.click('#eMoreTxt [data-mfocus=e_method]'); await W(150);
+    check('klick på förvalet öppnar fältet', (await page.isVisible('#e_method')) && (await page.evaluate(() => document.activeElement.id)) === 'e_method');
     await page.click('#editSheet [data-close]'); await W(300);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
