@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07q',punkter:['<b>Enkelt formulär</b>: passet visar nu bara det viktigaste, som plats, tid, art, vikt, bete och bild. Resten finns bakom Mer om passet och Mer… på varje fisk. Fält du redan fyllt i visas alltid. Kartan fälls ihop när platsen är känd.','Förval sparar tryck: ny fisk får klockslaget nu, samma art och bete som förra fisken, och metod och målart hämtas från förra passet i vattnet.','Vill du se alla fält väljer du Avancerat under Inställningar. Hade du Visa alla fält på har du redan Avancerat.']},
   {id:'2026-12-07p',punkter:['Tryck var som helst på bannern Mitt fiskeår för att bläddra genom året, precis som med ▶ Bläddra.']},
   {id:'2026-12-07o',punkter:['<b>Musik i Mitt fiskeår</b>: när du bläddrar genom året spelas ett eget stycke gjort för Metedagboken. Stäng av och slå på med 🔊 uppe till höger, appen kommer ihåg valet. På iPhone är det tyst när ljudet är avstängt med knappen på sidan.']},
   {id:'2026-12-07n',punkter:['Mitt fiskeår: bilden Du fiskade inte bara ensam visar nu bilder på alla fiskar som de du fiskade med fick, även fiskar utan vikt.']},
@@ -209,6 +210,9 @@ try{ui.tab=/[?&#](code|state|error)=/.test(location.href)?(ls.get('fd_tab')||'id
 const IDAG_PARTS=[['start','Starta pass och logga i efterhand'],['mask','Att mäska idag'],['year','Mitt fiskeår (december och januari)'],['prognos','Prognos idag'],['season','Säsongen'],['shop','Inköpslista'],['last','Senaste passet'],['flow','Vattenföring (vatten kopplade till SMHI)'],['ytd','Året hittills']];
 const PREF_DEF={theme:'auto',spark:'pressure',thumbs:true,wx:true,wrapFt:12,idag:{}};
 let prefs={...PREF_DEF};try{prefs={...PREF_DEF,...JSON.parse(ls.get('fd_prefs')||'{}')}}catch{}
+/* Formulär: enkelt (standard) eller avancerat. Den som hade Visa alla fält på får avancerat. */
+if(prefs.form!=='enkel'&&prefs.form!=='avancerad')prefs.form=prefs.allFields?'avancerad':'enkel';
+const advForm=()=>prefs.form==='avancerad';
 const savePrefs=()=>ls.set('fd_prefs',JSON.stringify(prefs));
 function applyTheme(){document.documentElement.style.colorScheme=prefs.theme==='auto'?'':prefs.theme;document.documentElement.dataset.theme=prefs.theme}
 applyTheme();
@@ -1689,7 +1693,7 @@ function renderPrefs(){
    <div class="psect"><h3>Diagram på passkorten</h3>${seg('spark',[['pressure','Lufttryck'],['temp','Temperatur'],['wind','Vind'],['cloud','Moln'],['precip','Nederbörd'],['off','Inget']])}
      <p class="sub">Diagrammet visar några timmar före, under (ljust fält) och efter passet. Orange prickar är fångster.</p><div id="prefDemo"></div></div>
    <div class="psect"><h3>Passkorten</h3>${tog('wx','Väderrad','Väder, vind, tryck och månfas under rubriken.')}${tog('thumbs','Bilder','Små bilder på fångsterna.')}</div>
-   <div class="psect"><h3>Passformuläret</h3><p class="sub" style="margin:0 0 6px">Formuläret anpassas efter fisketypen du väljer: wraps och riktmärke döljs vid is och båt, och knappen Min position nu visas bara där.</p>${tog('allFields','Visa alla fält','Visa alla fält oavsett fisketyp.')}</div>
+   <div class="psect"><h3>Passformuläret</h3><p class="sub" style="margin:0 0 6px">Fisketypen styr också: wraps och riktmärke döljs vid is och båt i Enkelt, och knappen Min position nu visas bara där.</p>${seg('form',[['enkel','Enkelt'],['avancerad','Avancerat']])}<p class="sub"><b>Enkelt</b> visar det viktigaste: plats, tid, art, vikt, bete och bild. Resten finns bakom Mer om passet och Mer… på varje fisk, och fält du redan fyllt i visas alltid. <b>Avancerat</b> visar alla fält direkt.</p></div>
    <div class="psect"><h3>Startsidan Idag</h3><p class="sub" style="margin:0 0 6px">Välj vad som ska visas på startsidan.</p><div class="idset">${IDAG_PARTS.map(([k,l])=>`<label><input type="checkbox" data-idag="${k}"${(prefs.idag||{})[k]!==false?' checked':''}> ${l}</label>`).join('')}</div></div>
    <div class="psect"><h3>Wraps</h3><label class="wrapset">Ett wrap är<input id="pWrapFt" type="number" min="1" max="30" step="0.5" inputmode="decimal" value="${prefs.wrapFt}">fot <span class="sub" id="pWrapM">(≈ ${fmt(prefs.wrapFt*FT,2)} m)</span></label>
      <p class="sub">Standard är 12 fot, ett vanligt avstånd mellan wrapstickorna. Ändringen gäller fiskar du registrerar från och med nu, redan sparade fiskar behåller sin längd.</p></div>
@@ -2651,7 +2655,7 @@ const gpsMode=p=>!!p&&(p.mode==='bat'||p.mode==='is');
 /* Föreslagen fisketyp för ett vatten: som senaste passet där, annars rinnande vatten om vattnet har en SMHI-station. */
 function suggestMode(w){const L=passes.filter(x=>!x.sample&&!x.live&&normS(x.water)===normS(w)).sort((a,b)=>b.date.localeCompare(a.date));const m=L[0]?.mode||'';return m||(w&&stationFor(w)?'rinn':'')}
 /* Visa wraps och riktmärke? Inte på is eller båt, om inte Visa alla fält är på. */
-const wrapsShown=p=>prefs.allFields||!gpsMode(p);
+const wrapsShown=p=>advForm()||!gpsMode(p);
 const RODSET_KEYS=['wraps','wrapFt','mark','bait','rig','pos'];
 const rodById=(p,id)=>(p.rods||[]).find(r=>r.id===id);
 const rodName=(p,id)=>rodById(p,id)?.name||'';
@@ -3391,8 +3395,9 @@ function openEdit(src,opt={}){
   E={p:src?structuredClone(src):{id:uid(),date:todayStr(),start:'',end:'',water:'',spot:'',lat:null,lon:null,method:last?.method||'',notes:'',photos:[],catches:[]},newBlobs:new Map(),hints:[]};
   delete E.p.sample;E.passDraft={isNew,blobIds:opt.blobIds||[]};
   const p=E.p,sh=$('#editSheet');
+  const fresh=isNew&&!src,simple=!advForm(),A=v=>fresh||v==null||v===''?' adv':'';E.cMore=new Set();
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>Avbryt</button><h2>${isNew?'Nytt pass':'Redigera pass'}</h2><button class="btn primary" id="eSave">Spara</button></div></div>
-  <form class="wrap${prefs.allFields?' allf':''}" id="eForm" autocomplete="off" data-ft="${esc(p.mode||'land')}">
+  <form class="wrap${simple?' simple':' allf'}" id="eForm" autocomplete="off" data-ft="${esc(p.mode||'land')}">
     <fieldset style="border-style:dashed"><legend>Bilder</legend>
       <div class="row"><label class="btn small">Ladda upp bilder<input type="file" id="ePhotos" accept="image/*" multiple hidden></label>
       <button type="button" class="btn small" id="eGPhotos" ${clientId()?'':'hidden'}>Från Google Foto</button><span class="sub" id="gpStatus">Börja gärna här: bildens datum, tid och plats kan fylla i passet åt dig.</span></div>
@@ -3407,13 +3412,15 @@ function openEdit(src,opt={}){
         <span class="photos" id="swimPhotoList"></span></label>
       <label>Datum<input id="e_date" type="date" required value="${esc(p.date)}"></label>
       <label>Start<input id="e_start" type="time" value="${esc(p.start)}"></label>
-      <label title="Fyll i om passet pågick flera dygn">Slutdatum<input id="e_dateEnd" type="date" value="${esc(p.dateEnd||'')}"></label>
+      <label class="x${A(p.dateEnd)}" title="Fyll i om passet pågick flera dygn">Slutdatum<input id="e_dateEnd" type="date" value="${esc(p.dateEnd||'')}"></label>
       <label>Slut<input id="e_end" type="time" value="${esc(p.end)}"></label>
-      <label>Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
-      <label>Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
-      <label class="w2">Sällskap<input id="e_company" list="peopleList" value="${esc(p.company||'')}" placeholder="Vilka fiskade du med? t.ex. Ellen, Hugo"></label>
+      <label class="x${A(p.target)}">Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
+      <label class="x${A(p.method)}">Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
+      <label class="w2${A(p.company)}">Sällskap<input id="e_company" list="peopleList" value="${esc(p.company||'')}" placeholder="Vilka fiskade du med? t.ex. Ellen, Hugo"></label>
     </div>
-    <fieldset><legend>Plats</legend>
+    <div class="moreline"><button type="button" class="btn small" id="eMore">Mer om passet</button><span class="sub" id="eMoreTxt"></span></div>
+    <fieldset id="ePlace"${simple&&p.lat!=null&&!fresh?' class="collapsed"':''}><legend>Plats</legend>
+      <div class="poscompact"><span id="ePlaceTxt">📍 ${esc(p.spot||p.water||'')} ${p.lat!=null?`(${fmt(p.lat,5)}, ${fmt(p.lon,5)})`:''}</span><button type="button" class="btn small" id="ePlaceEdit">Ändra plats</button></div>
       <div class="row"><button type="button" class="btn small" id="eGeo">Min position</button>
         <input id="e_search" style="flex:1 1 200px;width:auto" placeholder="Sök sjö, å eller ort"><button type="button" class="btn small" id="eSearch">Sök</button></div>
       <div class="georesults" id="geoRes"></div>
@@ -3424,11 +3431,11 @@ function openEdit(src,opt={}){
     </fieldset>
     <fieldset><legend>Väder</legend>
       <div class="row"><button type="button" class="btn small" id="eWx">Hämta väder för passet</button><span class="sub" id="wxStatus">Hämtas automatiskt vid sparning, även för datum långt bakåt i tiden.</span></div>
-      <div class="row" style="margin-top:10px"><label style="flex:0 0 9em;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px">Vattentemp °C<input id="e_wtemp" inputmode="decimal" value="${p.waterTemp??''}"></label>
-        <label style="flex:1 1 240px;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px">Egen väderanteckning<input id="e_wxnote" value="${esc(p.wxNote||'')}" placeholder="t.ex. Pålandsvind, kallfront på väg in"></label></div>
+      <div class="row" style="margin-top:10px"><label class="x${A(p.waterTemp)}" style="flex:0 0 9em;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px">Vattentemp °C<input id="e_wtemp" inputmode="decimal" value="${p.waterTemp??''}"></label>
+        <label class="x${A(p.wxNote)}" style="flex:1 1 240px;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px">Egen väderanteckning<input id="e_wxnote" value="${esc(p.wxNote||'')}" placeholder="t.ex. Pålandsvind, kallfront på väg in"></label></div>
       <div id="wxOut">${p.weather?wxBox(p.weather,p):''}</div>
     </fieldset>
-    <fieldset><legend>Spön</legend><div id="rodsBox"></div></fieldset>
+    <fieldset class="x${(p.rods||[]).length&&!fresh?'':' adv'}"><legend>Spön</legend><div id="rodsBox"></div></fieldset>
     <fieldset><legend>Fångst</legend>
       <div id="catches"></div>
       <button type="button" class="btn small" id="eAddCatch" style="margin-top:10px">+ Lägg till fisk</button>
@@ -3446,6 +3453,18 @@ function openEdit(src,opt={}){
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eWx').onclick=()=>doWeather(true);
+  $('#eMore').onclick=()=>{$('#eForm').classList.add('more');setTimeout(()=>map&&map.invalidateSize(),50)};
+  $('#ePlaceEdit').onclick=()=>{$('#ePlace').classList.remove('collapsed');setTimeout(()=>{if(map){map.invalidateSize();if(E.p.lat!=null)map.setView([E.p.lat,E.p.lon],Math.max(map.getZoom?.()||0,13))}},60)};
+  const moreTxt=()=>{const el=$('#eMoreTxt');if(!el||!E)return;const v=i=>($('#'+i)?.value||'').trim();
+    el.textContent=[v('e_target')&&'Målart '+v('e_target'),v('e_method'),v('e_company')&&'Med '+v('e_company'),(E.p.rods||[]).length&&`${E.p.rods.length} ${E.p.rods.length===1?'spö':'spön'}`].filter(Boolean).join(' · ')};
+  E.moreTxt=moreTxt;['input','change'].forEach(ev=>sh.addEventListener(ev,()=>setTimeout(moreTxt,0)));
+  ['e_method','e_target'].forEach(i=>$('#'+i).addEventListener('input',()=>{$('#'+i).dataset.user='1'}));
+  if(fresh)$('#e_water').addEventListener('change',()=>{const w=$('#e_water').value.trim();
+    const pv=passes.filter(x=>!x.sample&&!x.live&&normS(x.water)===normS(w)).sort((a,b)=>b.date.localeCompare(a.date))[0];
+    if(pv&&pv.method&&!$('#e_method').dataset.user)$('#e_method').value=pv.method;
+    if(pv&&pv.target&&!$('#e_target').dataset.user)$('#e_target').value=pv.target;
+    if(!advForm()&&!(E.p.rods||[]).length){const L=lastRods(w,$('#e_spot').value.trim());if(L&&L.rods.length){collect();E.p.rods=L.rods;if(!E.ftUser&&L.mode)setFtype(L.mode);renderRodsForm();renderCatches()}}
+    moreTxt()});
   sh.querySelectorAll('.ftype [data-ft]').forEach(b=>b.onclick=()=>{E.ftUser=true;setFtype(b.dataset.ft)});
   if(isNew&&!src)$('#e_water').addEventListener('change',()=>{if(!E.ftUser)setFtype(suggestMode($('#e_water').value.trim()))});
   E.swimBlobs=new Map();E.swimNew=[];
@@ -3465,7 +3484,10 @@ function openEdit(src,opt={}){
   $('#eSwimPhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!$('#e_spot').value.trim()){toast('Skriv swimmets namn först');return}
     for(const f of files){const b=await shrink(f);const id=uid();E.swimBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));E.swimNew.push(id)}swimUI()};
   setTimeout(swimUI,0);
-  $('#eAddCatch').onclick=()=>{collect();E.p.catches.push({id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:'',bait:''});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
+  $('#eAddCatch').onclick=()=>{collect();const prevC=E.p.catches[E.p.catches.length-1];
+    const lastBait=prevC?.bait||(passes.filter(x=>!x.sample&&normS(x.water)===normS(E.p.water)).sort((a,b)=>b.date.localeCompare(a.date)).flatMap(x=>(x.catches||[]).map(c=>c.bait)).find(Boolean))||'';
+    const oneRod=(E.p.rods||[]).length===1?curSet(E.p.rods[0]).bait:'';
+    E.p.catches.push({id:uid(),species:E.p.target||prevC?.species||'',count:1,length:null,weight:null,time:E.p.date===todayStr()?hhmm():'',bait:oneRod||lastBait});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f))}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
@@ -3550,22 +3572,24 @@ function collect(){
 function renderCatches(){
   const el=$('#catches');
   const days=passDays(E.p),multi=days.length>1;
-  el.innerHTML=E.p.catches.length?E.p.catches.map(c=>`<div class="catchrow${multi?' md':''}" data-id="${esc(c.id)}">
+  const CA=v=>v?' cadv':'';
+  el.innerHTML=E.p.catches.length?E.p.catches.map(c=>`<div class="catchrow${multi?' md':''}${E.cMore&&E.cMore.has(c.id)?' more':''}" data-id="${esc(c.id)}">
     <label class="sp">Art<input data-k="species" list="speciesList" value="${esc(c.species)}"></label>
-    <label>Antal<input data-k="count" inputmode="numeric" value="${c.count>1?c.count:1}"></label>
-    <label class="ln">Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
+    <label class="x${CA(!(c.count>1))}">Antal<input data-k="count" inputmode="numeric" value="${c.count>1?c.count:1}"></label>
+    <label class="ln${CA(c.length==null)}">Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
     <label class="wt">Vikt kg<input data-k="weight" inputmode="decimal" value="${c.weight??''}"></label>
-    <label class="gi">Omkrets cm<input data-k="girth" inputmode="decimal" value="${c.girth??''}"></label>
+    <label class="gi${CA(c.girth==null)}">Omkrets cm<input data-k="girth" inputmode="decimal" value="${c.girth??''}"></label>
     ${multi?`<label class="dg">Dag<select data-k="cdate"${c.date?'':' class="miss"'} onchange="this.classList.toggle('miss',!this.value)"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
     <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
-    <div class="rodrow">${(E.p.rods||[]).length?`<label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}<label>Fångstman<input data-k="angler" list="peopleList" value="${esc(c.angler||'')}" placeholder="Du själv"></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>
-    <div class="wraprow ft-wr"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
-    <div class="posline"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button><button type="button" class="btn small ft-gps" data-cgps>📍 Min position nu</button><span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')+posAcc(c.pos)):'Med bait boat eller GPS i stället för wraps'}</span></div>
-    <div class="indrow"><span class="sub">Individ</span><button type="button" class="btn small${c.indiv?' on':''}" data-indpick>${c.indiv?'🐟 '+esc(indivName(c.indiv)):'Koppla till individ…'}</button>${c.indiv?`<button type="button" class="btn small ghost" data-indview="${esc(c.indiv)}">Visa</button>`:''}</div>
+    <div class="rodrow${CA(!c.rod&&!c.angler)}">${(E.p.rods||[]).length?`<label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}<label>Fångstman<input data-k="angler" list="peopleList" value="${esc(c.angler||'')}" placeholder="Du själv"></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>
+    <div class="wraprow ft-wr${CA(c.wraps==null&&!c.mark)}"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
+    <div class="posline${CA(!c.pos&&!gpsMode(E.p))}"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button><button type="button" class="btn small ft-gps" data-cgps>📍 Min position nu</button><span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')+posAcc(c.pos)):'Med bait boat eller GPS i stället för wraps'}</span></div>
+    <div class="indrow${CA(!c.indiv)}"><span class="sub">Individ</span><button type="button" class="btn small${c.indiv?' on':''}" data-indpick>${c.indiv?'🐟 '+esc(indivName(c.indiv)):'Koppla till individ…'}</button>${c.indiv?`<button type="button" class="btn small ghost" data-indview="${esc(c.indiv)}">Visa</button>`:''}</div>
     <div class="opts">
-      <input data-k="notes" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">
+      <button type="button" class="btn small ghost cmore" data-cmore>Mer…</button>
+      <input data-k="notes" class="x${CA(!c.notes)}" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">
       <label class="btn small">${cPhotos(c).length?'Fler bilder':'Bilder på fisken'}<input type="file" accept="image/*" multiple data-photo-in hidden></label>
       ${cPhotos(c).map(id=>`<span class="cph"><img data-photo="${esc(id)}" alt=""><button type="button" data-cph="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="side" data-side="${esc(id)}" title="Vilken sida av fisken syns? Tryck för att växla.">${SIDE_LBL[(c.sides||{})[id]||'']}</button></span>`).join('')}
     </div></div>`).join(''):'<p class="sub" style="margin:0">Ingen fisk ännu – sparas som blankpass.</p>';
@@ -3580,6 +3604,7 @@ function renderCatches(){
   el.querySelectorAll('[data-cpos]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);
     openPos(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim()},pos=>{if(pos)c.pos=pos;else delete c.pos;renderCatches()})});
   el.querySelectorAll('[data-k=rod]').forEach(sel=>sel.onchange=()=>{collect();const c=E.p.catches.find(x=>x.id===sel.closest('.catchrow').dataset.id);if(c.rod)fillFromRod(c,E.p);renderCatches()});
+  el.querySelectorAll('[data-cmore]').forEach(b=>b.onclick=()=>{const r=b.closest('.catchrow');r.classList.add('more');E.cMore&&E.cMore.add(r.dataset.id)});
   el.querySelectorAll('[data-cgps]').forEach(b=>b.onclick=async()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);b.textContent='Hämtar…';try{c.pos=await gpsPos();renderCatches()}catch(e){toast(e.message);renderCatches()}});
   el.querySelectorAll('[data-indpick]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);if(!c.species){toast('Skriv art först');return}
     openIndPick(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim(),date:$('#e_date')?.value||E.p.date},id=>{if(id===undefined)return;if(id)c.indiv=id;else delete c.indiv;renderCatches()})});

@@ -807,7 +807,7 @@ const scenarios = {
     await page.click('#lfDone'); await W(300);
     check('fiskens position från telefonen', (await txt('.livelog')).includes('Hål 1') && (await txt('.livelog')).includes('📍'));
     await page.click('#liveEnd'); await W(600);
-    check('is-läget i formuläret', !!(await page.$('#eForm[data-ft=is] .ftype [data-ft=is][aria-pressed=true]')) && (await page.isVisible('[data-cgps]')) && !(await page.isVisible('.catchrow .wraprow')) && (await txt('.catchrow [data-posinfo]')).includes('±4 m'));
+    check('is-läget i formuläret', !!(await page.$('#eForm[data-ft=is] .ftype [data-ft=is][aria-pressed=true]')) && (await page.isVisible('[data-cgps]')) && (await txt('.catchrow [data-posinfo]')).includes('±4 m'));
     await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
     // Som förra gången i formuläret
     await page.click('[data-tab=pass]'); await page.click('#newBtn'); await W(300);
@@ -1041,8 +1041,9 @@ const scenarios = {
   async 'Fisketyp anpassar passformuläret'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());
+    await page.click('[data-tab=installn]'); await W(200); await page.click('button[data-pref=form][data-v=enkel]'); await W(100);
     await page.click('#newBtn'); await page.fill('#e_water', 'Typsjön'); await page.fill('#e_date', '2026-06-01');
-    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=wraps]', '14');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.click('.catchrow [data-cmore]'); await page.fill('.catchrow [data-k=wraps]', '14');
     check('sjö från land är förvalt', !!(await page.$('.ftype [data-ft=""][aria-pressed=true]')) && (await page.isVisible('.catchrow .wraprow')) && !(await page.isVisible('[data-cgps]')));
     await page.click('.ftype [data-ft=is]'); await W(100);
     check('is döljer wraps och visar Min position nu', !(await page.isVisible('.catchrow .wraprow')) && (await page.isVisible('[data-cgps]')));
@@ -1055,13 +1056,48 @@ const scenarios = {
     check('nytt pass föreslår samma fisketyp som förra gången', !!(await page.$('.ftype [data-ft=bat][aria-pressed=true]')));
     await page.click('#editSheet [data-close]'); await W(300);
     await page.click('[data-tab=installn]'); await W(200);
-    await page.check('[data-pref=allFields]'); await W(100);
+    await page.click('button[data-pref=form][data-v=avancerad]'); await W(100);
     await page.click('#newBtn'); await page.click('.ftype [data-ft=is]'); await page.click('#eAddCatch'); await W(100);
     check('Visa alla fält visar wraps även på is', await page.isVisible('.catchrow .wraprow'));
     await page.click('#editSheet [data-close]'); await W(300);
     await page.click('#liveBtn'); await W(200);
     await page.fill('#lsWater', 'Typsjön'); await page.dispatchEvent('#lsWater', 'change'); await W(100);
     check('fisketyp föreslås när passet startar', (await page.inputValue('#lsMode')) === 'bat' && (await page.textContent('#lsMode')).includes('Rinnande vatten'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Enkelt formulär med förval'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('[data-tab=installn]'); await W(200); await page.click('button[data-pref=form][data-v=enkel]'); await W(100);
+    const today = await page.evaluate(() => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
+    await page.click('#newBtn'); await W(200);
+    check('enkelt: få fält i passet', (await page.isVisible('#e_water')) && !(await page.isVisible('#e_target')) && !(await page.isVisible('#e_company')) && !(await page.isVisible('#e_wtemp')) && (await page.isVisible('#eMore')));
+    await page.fill('#e_water', 'Enkelsjön'); await page.fill('#e_date', today); await page.fill('#e_lat', '57.2'); await page.fill('#e_lon', '14.3'); await page.dispatchEvent('#e_lon', 'change');
+    await page.click('#eAddCatch'); await W(100);
+    check('enkelt: art, vikt och bete syns, längd döljs', (await page.isVisible('.catchrow [data-k=weight]')) && (await page.isVisible('.catchrow [data-k=bait]')) && !(await page.isVisible('.catchrow [data-k=length]')) && !(await page.isVisible('.catchrow [data-k=angler]')));
+    check('förval: klockslaget nu när passet är idag', /^\d\d:\d\d$/.test(await page.inputValue('.catchrow [data-k=time]')));
+    await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '12'); await page.fill('.catchrow [data-k=bait]', 'Scopex');
+    await page.click('.catchrow [data-cmore]'); await page.fill('.catchrow [data-k=length]', '80');
+    await page.click('#eAddCatch'); await W(100);
+    check('förval: art och bete från förra fisken', (await page.inputValue('.catchrow >> nth=1 >> [data-k=species]')) === 'Karp' && (await page.inputValue('.catchrow >> nth=1 >> [data-k=bait]')) === 'Scopex');
+    check('Mer… är kvar på fisken efter ny rad', await page.isVisible('.catchrow >> nth=0 >> [data-k=length]'));
+    await page.click('#eMore'); await W(100);
+    check('Mer om passet visar resten', (await page.isVisible('#e_target')) && (await page.isVisible('#e_company')));
+    await page.fill('#e_method', 'Bottenmete');
+    await page.click('#eSave'); await W(900);
+    await page.click('#list .card:has-text("Enkelsjön")'); await W(400);
+    await page.click('#viewSheet [data-edit], #viewSheet button:has-text("Redigera")').catch(() => {}); await W(400);
+    if (!(await page.$eval('#editSheet', e => e.hidden))) {
+      check('fält med värde syns i Enkelt', (await page.isVisible('#e_method')) && (await page.isVisible('.catchrow >> nth=0 >> [data-k=length]')) && !(await page.isVisible('#e_company')));
+      check('kartan är hopfälld när platsen är känd', (await page.isVisible('#ePlaceEdit')) && !(await page.isVisible('#e_lat')));
+      await page.click('#ePlaceEdit'); await W(150);
+      check('Ändra plats visar kartan', await page.isVisible('#e_lat'));
+      await page.click('#editSheet [data-close]'); await W(300);
+      if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    } else check('redigera öppnas', false);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Enkelsjön'); await page.dispatchEvent('#e_water', 'change'); await W(200);
+    check('förval: metod från förra passet i vattnet', (await page.inputValue('#e_method')) === 'Bottenmete' && (await page.textContent('#eMoreTxt')).includes('Bottenmete'));
+    await page.click('#editSheet [data-close]'); await W(300);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Omkrets på fisken'(b, base) {
