@@ -12,6 +12,8 @@ Appen har ingen egen server. Allt sparas i användarens webbläsare (IndexedDB) 
 - **Startsidan Idag**: dagens prognos, säsongen, att mäska idag, inköpslistan, senaste passet och året hittills. Delarna väljs under Inställningar.
 - **Mitt fiskeår**: årets höjdpunkter som en bild (JPG, story 9:16 eller inlägg 4:5) att dela, med möjlighet att dölja vattennamn.
 - **Live-läge**: starta passet vid vattnet och logga fisk, runs, tappade fiskar, mäskning, riggbyten och anteckningar med stora knappar. Passet sparas löpande och fylls i automatiskt när det avslutas.
+- **Spö för spö**: varje spö (valfritt antal) får egna wraps, riktmärke, bete, rigg och plats, och byten under passet sparas med klockslag. I live-läget väljer du spö när du loggar fisk eller run. Statistiken visar runs och fisk per 10 timmar per bete, rigg, avstånd och spö.
+- **Båt och is**: välj "Fiske från" på passet, så sparas telefonens position på varje fisk och run.
 - **Fångst**: art, antal, längd, vikt, dag och tid, bete, wraps och riktmärke (med bild från kastplatsen och markering), notering och flera bilder per fisk.
 - **Väder i efterhand** från Open-Meteo för passets tid och plats (historik från 1940), plus månfas.
 - **Vädret dagarna före**: temperatur, vind, regn och tryck de tre dagarna före passet, och om vinden legat på mot swimmet (kräver utmarkerade swims eller djupkarta). Statistik per vatten för vind mot, längs och från swimmet.

@@ -38,8 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07c)
-- Senast tillagt: vattenföring per dag i "Dagarna före", tips om att koppla vattnet till en SMHI-station när en station ligger inom 4 km, och flöde i senaste dagarnas väder när man startar ett pass och i live-läget.
+## Läget nu (version 2026-12-07e)
+- Senast tillagt: spö för spö (`p.rods` med uppsättningar `sets` och byten med klockslag, `c.rod`/`ev.rod` på fisk och händelser), läget Från land/Båt/Is (`p.mode`) där telefonens GPS sparas på fisk och runs, statistiken "Spön och utlägg" (runs och fisk per 10 timmar), och kartrutor som sparas offline i service workerns cache `mdb-kartrutor` (bara rutor man tittat på, max 3000).
 - Utrett:
   - SMHI:s mätningar av vattentemperatur i vattendrag lades ner senast 2003.
   - SMHI:s modellerade värden (Vattenwebb, S-HYPE) slutar 2024-12-31.

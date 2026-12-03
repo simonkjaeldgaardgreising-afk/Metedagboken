@@ -658,3 +658,29 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 details summary{cursor:pointer;font-weight:600}
 ol.steps li{margin:4px 0}
 code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}
+/* Spön och utlägg */
+.rodrow{grid-column:1/-1;display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.rodrow label{font-size:12px;display:flex;flex-direction:column;gap:3px;min-width:160px}
+.rmode{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px;flex:0 0 12em}
+.rodf{border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:10px;display:grid;gap:8px}
+.rodf .rname{flex:1 1 160px;width:auto;font-weight:700}
+.rsetf{display:flex;gap:8px;align-items:end;flex-wrap:wrap;padding-top:6px;border-top:1px dashed var(--line)}
+.rsetf label{font-size:12px;display:flex;flex-direction:column;gap:3px}
+.rsetf .tm input{width:7em}.rsetf .wr input{width:5em}
+.rsetf .mk,.rsetf .bt,.rsetf .rg{flex:1 1 140px}
+.rsetf .rfrom{font-size:12px;align-self:center;min-width:5em}
+.rsetf .rpos{display:flex;gap:6px}
+.rsetf .btn.on,.posline .btn.on{border-color:var(--fly)}
+.rodstrip{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;flex:0 0 auto}
+.rodchip{flex:0 0 auto;max-width:200px;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;position:relative}
+.rodchip span{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rodchip em{position:absolute;top:6px;right:8px;font-style:normal;font-size:12px;color:var(--fly);font-weight:700}
+.rodchip b{padding-right:34px}
+.rodchip.add{justify-content:center;color:var(--mute);font-weight:600}
+.rodpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.rodpick .lbtn{min-height:84px;font-size:20px}
+.rodpick small{font-size:12px;font-weight:400;color:var(--mute);padding:0 6px;text-align:center}
+.rodlist{display:grid;gap:8px}
+.rodv{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.rset{font-size:15px;margin-top:2px}
+.rset .lt{color:var(--mute);font-variant-numeric:tabular-nums}

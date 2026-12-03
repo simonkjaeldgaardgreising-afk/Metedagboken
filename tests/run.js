@@ -761,6 +761,61 @@ const scenarios = {
     check('knappen tillbaka till Starta pass', (await page.textContent('#liveBtn')).includes('Starta pass'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Spö för spö och is-läge'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { permissions: ['geolocation'], geolocation: { latitude: 57.1, longitude: 14.2, accuracy: 4 } } });
+    page.on('dialog', d => d.accept());
+    const txt = s => page.textContent(s);
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.fill('#lsSpot', 'Udden'); await page.fill('#lsTarget', 'Karp'); await page.fill('#lsRods', '4'); await W(100);
+    check('förklaring om spön vid start', (await txt('#lsRodsTxt')).includes('varje spö'));
+    await page.click('#lsGo'); await W(400);
+    const chips = await page.$$eval('.rodchip:not(.add) b', e => e.map(x => x.textContent));
+    check('fyra spön, inte låst till vänster/mitten/höger', chips.join(',') === 'Spö 1,Spö 2,Spö 3,Spö 4', chips);
+    await page.click('.rodchip >> nth=0'); await W(200);
+    await page.fill('#reName', 'Vänster'); await page.fill('#reWraps', '14'); await page.fill('#reMark', 'Eken'); await page.fill('#reBait', 'Tigernöt'); await page.fill('#reRig', 'Ronnie rig'); await page.click('#reOk'); await W(300);
+    check('spöt visar bete och wraps', (await txt('.rodchip >> nth=0')).includes('Vänster') && (await txt('.rodchip >> nth=0')).includes('Tigernöt') && (await txt('.rodchip >> nth=0')).includes('14 wraps'));
+    await page.click('[data-ev=run]'); await W(200);
+    check('välj spö efter run', (await page.$$('[data-rodpick]')).length === 5 && (await txt('.livefish')).includes('vilket spö'));
+    await page.click('[data-rodpick] >> nth=0'); await W(300);
+    check('run kopplas till spöt', /1\s*runs/.test(await txt('.livecnt')) && (await txt('.livelog')).includes('Run · Vänster'));
+    await page.click('[data-ev=fish]'); await W(200); await page.click('[data-rodpick] >> nth=0'); await W(300);
+    await page.fill('#lfW', '15'); await page.click('#lfDone'); await W(300);
+    check('fisken får spöt i loggen', (await txt('.livelog')).includes('Fisk · Vänster: Karp 15 kg'));
+    await page.click('.rodchip >> nth=0'); await W(200); await page.fill('#reBait', 'Scopex'); await page.click('#reOk'); await W(300);
+    check('betesbyte efter fisk loggas som utlägg', (await txt('.livelog')).includes('Utlägg') && (await txt('.livelog')).includes('Scopex'));
+    await page.click('[data-ev=run]'); await W(200); await page.click('#rpCancel'); await W(200);
+    check('avbryt spöval loggar inget', /1\s*runs/.test(await txt('.livecnt')));
+    await page.click('#liveEnd'); await W(600);
+    check('formuläret har spön', (await page.$$('.rodf')).length === 4 && (await page.$$('.rodf >> nth=0 >> .rsetf')).length === 2);
+    const rodId = await page.$eval('.rodf', e => e.dataset.rod);
+    check('fisken kopplad till spöt med wraps och bete', (await page.inputValue('.catchrow [data-k=rod]')) === rodId && (await page.inputValue('.catchrow [data-k=wraps]')) === '14' && (await page.inputValue('.catchrow [data-k=bait]')) === 'Tigernöt');
+    await page.click('#eSave'); await W(900);
+    await page.click('#list .card >> nth=0'); await W(500);
+    { const v = await txt('#viewSheet'); check('passvyn visar spöna', v.includes('Spön') && v.includes('Vänster') && v.includes('Scopex') && v.includes('🎣 Vänster · Ronnie rig'), v.slice(0, 600)); await page.goBack(); await W(300); }
+    await page.click('[data-tab=stats]'); await W(400);
+    check('statistik per bete', (await txt('#stats')).includes('Spön och utlägg') && (await txt('.rodtab')).includes('Tigernöt'));
+    await page.click('[data-rodby=rig]'); await W(200);
+    check('statistik per rigg', (await txt('.rodtab')).includes('Ronnie rig'));
+    await page.click('[data-rodby=dist]'); await W(200);
+    check('statistik per avstånd', (await txt('.rodtab')).includes('Udden · 14 wraps mot Eken'));
+    // Is-läge: ett spö, positionen tas från telefonen
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Isviken'); await page.selectOption('#lsMode', 'is'); await page.fill('#lsRods', '1'); await page.click('#lsGo'); await W(400);
+    check('hål i is-läget', (await txt('.rodchip >> nth=0')).includes('Hål 1'));
+    await page.click('[data-ev=fish]'); await W(1200);
+    check('ett spö väljs automatiskt', !(await page.$('[data-rodpick]')) && !!(await page.$('#lfW')));
+    await page.click('#lfDone'); await W(300);
+    check('fiskens position från telefonen', (await txt('.livelog')).includes('Hål 1') && (await txt('.livelog')).includes('📍'));
+    await page.click('#liveEnd'); await W(600);
+    check('is-läget i formuläret', (await page.inputValue('#e_mode')) === 'is' && !!(await page.$('[data-cgps]')) && (await txt('.catchrow [data-posinfo]')).includes('±4 m'));
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    // Som förra gången i formuläret
+    await page.click('[data-tab=pass]'); await page.click('#newBtn'); await W(300);
+    await page.fill('#e_water', 'Kyrkviken'); await page.dispatchEvent('#e_water', 'change'); await page.fill('#e_spot', 'Udden'); await page.dispatchEvent('#e_spot', 'change'); await W(200);
+    await page.click('#eLastRods'); await W(200);
+    check('som förra gången hämtar spöna', (await page.$$('.rodf')).length === 4 && (await page.inputValue('.rodf >> nth=0 >> [data-sk=bait]')) === 'Scopex', [(await page.$$('.rodf')).length, await page.evaluate(() => document.querySelector('#rodsBox').innerHTML.slice(0, 300)), page.errors]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Omkrets på fisken'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');
