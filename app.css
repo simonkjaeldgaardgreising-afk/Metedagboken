@@ -748,6 +748,14 @@ p.rigrec:empty{display:none}
 .ys-angph .ys-th{width:52px;height:52px}
 .ys-snd{position:absolute;top:max(22px,calc(env(safe-area-inset-top) + 12px));right:60px;z-index:4;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:18px;cursor:pointer}
 .yrbanner.tap{cursor:pointer}
+#eForm.simple:not(.more) .adv{display:none!important}
+.moreline{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0 14px}
+#eForm:not(.simple) .moreline,#eForm.more .moreline{display:none}
+#eForm.simple .catchrow:not(.more) .cadv{display:none!important}
+#eForm:not(.simple) .cmore,.catchrow.more .cmore{display:none}
+.poscompact{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#ePlace:not(.collapsed) .poscompact{display:none}
+#ePlace.collapsed>*:not(legend):not(.poscompact){display:none}
 /* dela fångst, röstanteckning */
 .cshare{display:inline-block;margin-top:6px}
 .lev .audbtn{flex:none;font-variant-numeric:tabular-nums}

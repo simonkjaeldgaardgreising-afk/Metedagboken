@@ -38,13 +38,13 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07r)
+## Läget nu (version 2026-12-07s)
 - Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. HEIC stöds inte.
 - Dela en fångst som bild: `openCatchCard(pid,cid,photoId)` och `drawCatch` (samma stil som `drawYear`, dialogen `#yrDlg`). Knappar `[data-cshare]` i passvyn och `#lbxShare` i albumet. Vattennamnet dolt som standard.
 - Röstanteckning i live-läget: `recStart`/`recStop` (MediaRecorder), händelse `note` med `audio` (id i lagret `photos`), `mime`, `dur`. `blobIds(p)` = bilder + ljud och används för synk och städning, `photoIds` bara för bilder. `playAudio` sätter om blobtypen.
 - Synkknappen visar dag via `syncWhen` ("i dag 21:14", "i går 21:14", "3 dec 21:14").
 - Hitta tillbaka (`openNav(water)`, `navPts`): helskärmskarta med `watchPosition`, kompass via `deviceorientation(absolute)`/`webkitCompassHeading` (iOS kräver `requestPermission`), avstånd och bäring till vald plats. Knappar `#liveNav` och `#lsNav`. `rmMap` tar bort Leaflet-kartor utan fel mitt i zoomanimation.
-- Fisketyp `p.mode`: '' sjö från land, 'rinn', 'bat', 'is' (`MODES`, `gpsMode`, `suggestMode`, `setFtype`). Fält döljs med CSS via `#eForm[data-ft]` och klasserna `ft-wr`/`ft-gps`, värdena ligger kvar. `prefs.allFields` (Visa alla fält) visar allt.
+- Fisketyp `p.mode`: '' sjö från land, 'rinn', 'bat', 'is' (`MODES`, `gpsMode`, `suggestMode`, `setFtype`). Fält döljs med CSS via `#eForm[data-ft]` och klasserna `ft-wr`/`ft-gps`, värdena ligger kvar. `prefs.form` är 'enkel' (standard) eller 'avancerad' (ersatte allFields). I Enkelt får tomma passfält klassen `adv` (visas med #eMore) och tomma fiskfält `cadv` (visas med [data-cmore]); platsen fälls ihop (#ePlace.collapsed). Testerna kör avancerat som standard (mock.js).
 - Musik i Wrapped: `wrapped.mp3` (eget stycke, se MUSIK.md och tools/komponera-wrapped.py), förhämtas som blob (`ysPrefetch`), av/på `fd_ysmute`, `navigator.audioSession.type=ambient` för iPhones tysta läge, i sw.js CORE.
 - Wrapped (`openYearStory`) har bilden "Du fiskade inte bara ensam" med sällskap (`p.company`) och andras fiskar (`c.angler`).
 - Utkast av passformuläret i `fd_draft` (sparas 0,5 s efter ändring, bilder i `photos`, återställs vid start, max 14 dagar). Nyheter och mål väntar med `whenIdle` tills inget formulär eller dialog är öppet. Live-läget öppnas igen via `fd_liveopen`.

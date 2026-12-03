@@ -29,6 +29,8 @@ async function setup(ctx, drive, opts = {}) {
     const m = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.js'), 'utf8').match(/const NYHETER=\[\s*\{id:'([^']+)'/);
     await ctx.addInitScript(id => { localStorage.setItem('fd_welcome', '1'); if (id) localStorage.setItem('fd_news', id); }, m ? m[1] : '');
   }
+  // Testerna fyller i alla fält, så formuläret är avancerat om inte testet själv valt annat.
+  await ctx.addInitScript(() => { try { const p = JSON.parse(localStorage.getItem('fd_prefs') || '{}'); if (!p.form) { p.form = 'avancerad'; localStorage.setItem('fd_prefs', JSON.stringify(p)); } } catch {} });
   await ctx.route(/fonts\.g|openstreetmap|arcgisonline/, r => r.abort());
   await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.js/, r => r.fulfill({ contentType: 'text/javascript', body: LEAFLET_STUB }));
   await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.css/, r => r.fulfill({ contentType: 'text/css', body: '' }));
