@@ -744,3 +744,5 @@ p.rigrec:empty{display:none}
 .ftype{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
 .ftype .seg{display:flex;margin-top:0}
 .ftype .seg button{flex:1 1 auto;padding:8px 8px}
+.ys-angph{display:flex;gap:8px;margin:8px 0 0 80px}
+.ys-angph .ys-th{width:52px;height:52px}

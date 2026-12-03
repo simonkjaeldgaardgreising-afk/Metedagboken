@@ -843,6 +843,8 @@ const scenarios = {
     await page.fill('#e_company', 'Ellen ,  Hugo');
     await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '30'); await page.fill('.catchrow [data-k=angler]', 'Ellen');
     await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=1 >> [data-k=species]', 'Karp'); await page.fill('.catchrow >> nth=1 >> [data-k=weight]', '10');
+    await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=2 >> [data-k=species]', 'Karp'); await page.fill('.catchrow >> nth=2 >> [data-k=angler]', 'Ellen');
+    await page.setInputFiles('.catchrow >> nth=2 >> [data-photo-in]', { name: 'e.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('.catchrow >> nth=2 >> .cph');
     await page.click('#eSave'); await W(900);
     await page.click('#list .card:has-text("Barnsjön")'); await W(500);
     const v = await page.textContent('#viewSheet');
@@ -856,7 +858,8 @@ const scenarios = {
     if (await page.$('#yrPlay')) { await page.click('#yrPlay'); await W(400); let t = '';
       for (let i = 0; i < 12 && !t.includes('inte bara ensam'); i++) { t = await page.textContent('#yrStory'); if (!t.includes('inte bara ensam')) { await page.click('.ys-next'); await W(250); } }
       check('wrapped: sällskapet visas', t.includes('Du fiskade inte bara ensam') && t.includes('1 av 1 pass med sällskap') && t.includes('Hugo') && t.includes('1 pass tillsammans'), t.slice(0, 300));
-      check('wrapped: andras fiskar', t.includes('Ellen: 1 fisk') && t.includes('Största Karp 30 kg'));
+      check('wrapped: andras fiskar', t.includes('Ellen: 2 fiskar') && t.includes('Största Karp 30 kg'));
+      check('wrapped: bild på andras fisk även utan vikt', (await page.$$('#yrStory .ys-ang img')).length === 1);
       await page.keyboard.press('Escape'); await W(200); }
     else check('wrapped-knapp finns', false);
     await page.click('#liveBtn'); await W(200);

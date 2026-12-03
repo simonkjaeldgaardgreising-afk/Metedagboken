@@ -38,7 +38,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07m)
+## Läget nu (version 2026-12-07n)
 - Hitta tillbaka (`openNav(water)`, `navPts`): helskärmskarta med `watchPosition`, kompass via `deviceorientation(absolute)`/`webkitCompassHeading` (iOS kräver `requestPermission`), avstånd och bäring till vald plats. Knappar `#liveNav` och `#lsNav`. `rmMap` tar bort Leaflet-kartor utan fel mitt i zoomanimation.
 - Fisketyp `p.mode`: '' sjö från land, 'rinn', 'bat', 'is' (`MODES`, `gpsMode`, `suggestMode`, `setFtype`). Fält döljs med CSS via `#eForm[data-ft]` och klasserna `ft-wr`/`ft-gps`, värdena ligger kvar. `prefs.allFields` (Visa alla fält) visar allt.
 - Wrapped (`openYearStory`) har bilden "Du fiskade inte bara ensam" med sällskap (`p.company`) och andras fiskar (`c.angler`).
