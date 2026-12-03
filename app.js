@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07j',punkter:['Kryssrutorna i inställningarna (bl.a. Startsidan Idag) ligger nu ihop med sin text på bred skärm.']},
   {id:'2026-12-07i',punkter:[
     '<b>Inget avbrott när en ny version kommer</b>: passet du skriver sparas löpande som utkast, även bilderna. Om sidan laddas om (ny version eller telefonen stänger appen i bakgrunden) öppnas formuläret igen med allt ifyllt. Nyheterna visas först när du har sparat eller stängt.',
     'Ett pågående livepass öppnas igen efter omladdning om det var öppet.',

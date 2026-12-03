@@ -40,6 +40,7 @@ nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--f
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:16px 0}
 @media(max-width:700px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
 input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
+input[type=checkbox],input[type=radio]{width:auto;flex:none;padding:0;margin:0}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--lake2);outline-offset:-1px}
 .notice{background:var(--soft);border-radius:8px;padding:10px 14px;margin:14px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px}
 .list{display:grid;gap:12px;padding-bottom:60px;align-items:stretch}
