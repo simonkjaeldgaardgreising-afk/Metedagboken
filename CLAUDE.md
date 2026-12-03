@@ -38,7 +38,9 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07h)
+## Läget nu (version 2026-12-07i)
+- Utkast av passformuläret i `fd_draft` (sparas 0,5 s efter ändring, bilder i `photos`, återställs vid start, max 14 dagar). Nyheter och mål väntar med `whenIdle` tills inget formulär eller dialog är öppet. Live-läget öppnas igen via `fd_liveopen`.
+- Tidigare platser: `knownPlaces` (swims och pass) visas som prickar och knappar `#prevPlaces` i `initMap`, `baitPlaces` (fisk, utlägg, mäskning) i `openPos`.
 - Anmälan till Storfiskregistret som test: `openSfr`, uppgifter i `c.sfr` (kommun, depth, scale, witness, sent, skip), påminnelse på Idag i en månad. Länk till https://medlem.sportfiskarna.se/web_regfish_new.php. Koppling till medlemskontot går inte: bara egen inloggning med lösenord, inget API eller OAuth.
 - Senast tillagt: CSV-export (`exportCsv`), påminnelse om säkerhetskopia på Idag (`fd_lastexport`, `fd_lastshow`, `fd_backupsnooze`), sällskap `p.company` och fångstman `c.angler` (andras fiskar räknas inte i PB eller mål), fliken Tacklebox (`settings-rigs`), mål för året (`settings-goals-ÅÅÅÅ`, ruta i januari, `fd_goalask`).
 - Utrett 2026-12-03: Storfiskregistret har inget API, anmälan görs i webbformulär på medlem.sportfiskarna.se och någon bekräftelse nämns inte. iFiske har ett API men specifikationen kräver NDA. Inget av dem är byggt.

@@ -948,6 +948,58 @@ const scenarios = {
     await page.click('#sfClose'); await W(200);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Ny version avbryter inte ett pass som skrivs'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Utkastsjön'); await page.fill('#e_date', '2026-05-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '11,5');
+    await page.setInputFiles('.catchrow [data-photo-in]', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }]); await W(1200);
+    await page.addInitScript(() => { if (!sessionStorage.getItem('t_news')) { sessionStorage.setItem('t_news', '1'); localStorage.setItem('fd_news', '2026-12-05c'); } });
+    await page.reload(); await W(1500);
+    check('formuläret återställs efter omladdning', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('#e_water')) === 'Utkastsjön' && (await page.inputValue('.catchrow [data-k=weight]')) === '11.5');
+    check('bilden finns kvar i utkastet', (await page.$$('.catchrow .cph')).length === 1);
+    check('nyheterna väntar medan formuläret är öppet', !(await page.$('#welcome[open]')));
+    await page.click('#eSave'); await W(3500);
+    check('nyheterna visas när passet är sparat', !!(await page.$('#welcome[open]')));
+    if (await page.$('#welcome[open]')) await page.click('#wClose');
+    check('passet sparades med bilden', (await page.textContent('#list')).includes('Utkastsjön'));
+    await page.reload(); await W(1200);
+    check('inget utkast efter sparat pass', await page.$eval('#editSheet', e => e.hidden));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Avbrutensjön'); await W(800);
+    await page.click('#editSheet [data-close]'); await W(300); await page.reload(); await W(1200);
+    check('inget utkast efter Avbryt', await page.$eval('#editSheet', e => e.hidden));
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Livesjön'); await page.dispatchEvent('#lsWater', 'change'); await W(300); await page.click('#lsGo'); await W(600);
+    await page.reload(); await W(1200);
+    check('live-läget öppnas igen efter omladdning', !(await page.$eval('#liveSheet', e => e.hidden)));
+    await page.click('#liveMin'); await page.reload(); await W(1200);
+    check('minimerat live-läge förblir minimerat', await page.$eval('#liveSheet', e => e.hidden));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Tidigare platser att välja'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Prickviken'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2026-06-01');
+    await page.fill('#e_lat', '57.1'); await page.fill('#e_lon', '14.2'); await page.dispatchEvent('#e_lon', 'change');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+    await page.click('.catchrow [data-cpos]'); await W(300);
+    await page.fill('#posIn', '57.10050, 14.20080'); await page.click('#posUse'); await page.click('#posSave'); await W(200);
+    await page.click('#eSave'); await W(900);
+    await page.click('#newBtn'); await W(300);
+    check('tidigare platser listas under kartan', (await page.textContent('#prevPlaces')).includes('Prickviken'));
+    await page.fill('#e_water', 'Prickviken'); await page.dispatchEvent('#e_water', 'change'); await W(200);
+    check('platser för vattnet', (await page.textContent('#prevPlaces')).includes('Udden'));
+    await page.fill('#e_lat', ''); await page.fill('#e_spot', '');
+    await page.click('#prevPlaces [data-kp] >> nth=0'); await W(200);
+    check('vald plats fyller i position och swim', (await page.inputValue('#e_lat')) === '57.1' && (await page.inputValue('#e_spot')) === 'Udden');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp');
+    await page.click('.catchrow [data-cpos]'); await W(300);
+    check('tidigare betesplatser i dialogen', (await page.textContent('#posPrev')).includes('Karp'));
+    await page.click('#posPrev [data-prev] >> nth=0'); await W(100);
+    check('vald betesplats visas', (await page.textContent('#posInfo')).includes('57.1005'));
+    await page.click('#posSave'); await W(200);
+    check('fisken får platsen', (await page.textContent('.catchrow [data-cpos]')).includes('Plats satt'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Omkrets på fisken'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');

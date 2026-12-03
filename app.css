@@ -716,3 +716,6 @@ p.rigrec:empty{display:none}
 .sfrmiss.ok{color:#2f9e44}
 .sfrbtns{gap:8px;flex-wrap:wrap;margin:8px 0}
 .sfrnote{margin:14px 0;flex-wrap:wrap}
+.pdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;border:1px solid #fff;vertical-align:middle}
+#prevPlaces,#posPrev{display:flex;flex-wrap:wrap;gap:6px}
+#prevPlaces p,#posPrev p{flex-basis:100%}
