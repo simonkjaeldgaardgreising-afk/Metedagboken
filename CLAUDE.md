@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07e)
+## Läget nu (version 2026-12-07f)
+- Fältet Bete / rigg på passnivå (`p.bait`) är borttaget ur formuläret. Gamla värden behålls och visas.
 - Senast tillagt: spö för spö (`p.rods` med uppsättningar `sets` och byten med klockslag, `c.rod`/`ev.rod` på fisk och händelser), läget Från land/Båt/Is (`p.mode`) där telefonens GPS sparas på fisk och runs, statistiken "Spön och utlägg" (runs och fisk per 10 timmar), och kartrutor som sparas offline i service workerns cache `mdb-kartrutor` (bara rutor man tittat på, max 3000).
 - Utrett:
   - SMHI:s mätningar av vattentemperatur i vattendrag lades ner senast 2003.

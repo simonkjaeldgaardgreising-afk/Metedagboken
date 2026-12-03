@@ -25,6 +25,9 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07f',punkter:[
+    'Fältet <b>Bete / rigg</b> för hela passet är borttaget, eftersom bete och rigg nu anges per spö. Det du skrivit in på gamla pass finns kvar och syns i passet och i statistiken.',
+  ]},
   {id:'2026-12-07e',punkter:[
     '<b>Spö för spö</b>: ange hur många spön du fiskar med när du startar passet, så får varje spö egna wraps, riktmärke, bete, rigg och plats. Tryck på spöt för att ändra det. Byter du bete eller rigg under passet sparas bytet med klockslag.',
     'När du trycker <b>Fisk</b>, <b>Run</b> eller <b>Tappad fisk</b> väljer du vilket spö det gällde. Fisken får spöts wraps, bete och rigg automatiskt. Spöna kan också fyllas i efteråt i passet, och <b>Som förra gången</b> hämtar senaste uppsättningen i swimmet.',
@@ -3038,7 +3041,6 @@ function openEdit(src){
       <label>Slut<input id="e_end" type="time" value="${esc(p.end)}"></label>
       <label>Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
       <label>Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
-      <label class="w2">Bete / rigg<input id="e_bait" list="baitAll" value="${esc(p.bait||'')}" placeholder="t.ex. Tigernöt på run rig"></label>
     </div>
     <fieldset><legend>Plats</legend>
       <div class="row"><button type="button" class="btn small" id="eGeo">Min position</button>
@@ -3149,7 +3151,7 @@ async function geoSearch(){
 function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   collectRods();
-  Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),bait:v('e_bait'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
+  Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
   document.querySelectorAll('.catchrow').forEach(r=>{const c=p.catches.find(x=>x.id===r.dataset.id);if(!c)return;const g=k=>r.querySelector(`[data-k=${k}]`);
     Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),girth:num(g('girth').value),time:g('time').value,date:g('cdate')?g('cdate').value:'',bait:g('bait').value.trim(),notes:g('notes').value.trim()});
     const wr=num(g('wraps').value);if(wr!=null){c.wrapFt=c.wraps!=null&&c.wrapFt?c.wrapFt:prefs.wrapFt;c.wraps=wr}else{delete c.wraps;delete c.wrapFt}
