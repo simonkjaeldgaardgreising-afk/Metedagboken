@@ -134,6 +134,18 @@ const scenarios = {
     await W(300); check('passet visar mäskning före', (await page.textContent('#viewSheet')).includes('Mäskning före passet'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Reggagränser förifyllda'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
+    check('karpgränsen är ifylld', await page.$eval('[data-reg=Karp]', i => i.value) === '12');
+    check('färnans gräns är ifylld', await page.$eval('[data-reg="Färna"]', i => i.value) === '2,5');
+    check('källan nämns', (await page.textContent('#regBody')).includes('gäller från 2023-06-14'));
+    check('fredad art saknas', !(await page.$('[data-reg=Mal]')));
+    await page.fill('[data-reg=Karp]', '15'); await page.click('#regSave'); await W(400);
+    check('egen gräns sparas', await page.$eval('[data-reg=Karp]', i => i.value) === '15');
+    await page.click('#regOfficial'); check('knapp fyller i officiella gränser', await page.$eval('[data-reg=Karp]', i => i.value) === '12');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Reggor och personliga rekord'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('[data-tab=rekord]'); await W(200); await page.evaluate(() => document.querySelector('#regBox').open = true);
