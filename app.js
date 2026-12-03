@@ -25,6 +25,13 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07g',punkter:[
+    '<b>Export till Excel</b>: under Synk &amp; backup finns nu en CSV-fil med en rad per fisk, med väder, bete, rigg, spö och plats.',
+    '<b>Påminnelse om säkerhetskopia</b> på startsidan om dagboken inte synkats eller exporterats på 30 dagar.',
+    '<b>Sällskap och fångstman</b>: skriv vilka du fiskade med, och vem som fick fisken om det inte var du. Andras fiskar räknas inte som dina personliga rekord. I live-läget väljer du fångstman med en knapp.',
+    '<b>Tacklebox</b>: en ny flik där du sparar riggar med krok, tafs och sänke. De föreslås när du lägger ut ett spö, och du ser hur varje rigg fiskar.',
+    '<b>Mål för året</b>: i januari får du sätta mål för antal pass, fiskar, reggor, storleksmål per art och egna mål. Startsidan visar hur det går. Målen kan också ändras när som helst.',
+  ]},
   {id:'2026-12-07f',punkter:[
     'Fältet <b>Bete / rigg</b> för hela passet är borttaget, eftersom bete och rigg nu anges per spö. Det du skrivit in på gamla pass finns kvar och syns i passet och i statistiken.',
   ]},
@@ -363,7 +370,7 @@ function informativeness(M,F){return M.stats[F.k].reduce((s,b)=>s+b.n*(smooth(b,
 function computePB(){
   const best={};
   for(const p of passes)for(const c of p.catches||[]){
-    const s=(c.species||'').trim();if(!s)continue;
+    const s=(c.species||'').trim();if(!s||c.angler)continue;
     const b=best[s]||(best[s]={count:0,w:null,l:null});
     b.count++;
     b.count+=cnt(c)-1;if(c.count>1)continue;
@@ -461,18 +468,19 @@ function render(){
    if(ui.sPeriod&&ui.sPeriod!=='custom'&&!yrs.includes(ui.sPeriod))ui.sPeriod='';
    $('#speriod').innerHTML=`<option value="">Hela perioden</option>${yrs.map(y=>`<option value="${y}"${y===ui.sPeriod?' selected':''}>Helår ${y}</option>`).join('')}<option value="custom"${ui.sPeriod==='custom'?' selected':''}>Mellan två datum…</option>`;
    $('#srange').hidden=ui.sPeriod!=='custom';$('#sfrom').value=ui.sFrom;$('#sto').value=ui.sTo}
+  fillPeopleList();
   $('#speciesList').innerHTML=[...new Set([...SPECIES,...species])].map(s=>`<option>${esc(s)}</option>`).join('');
   $('#waterList').innerHTML=[...new Set([...waters,...masks.map(m=>m.water).filter(Boolean)])].map(s=>`<option>${esc(s)}</option>`).join('');
   const hasSample=passes.some(p=>p.sample);
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
   document.querySelectorAll('nav.tabs button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
-  ['idag','pass','mask','shop','album','prognos','stats','vatten','rekord','indiv','sync','installn'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
+  ['idag','pass','mask','tackle','shop','album','prognos','stats','vatten','rekord','indiv','sync','installn'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
   if(ui.tab!=='pass')buildTimeline();
   fillBaitAll();
-  const TABFN={idag:1,indiv:1,shop:1,pass:1,mask:1,album:1,prognos:1,stats:1,vatten:1,rekord:1,sync:1,installn:1};if(!(ui.tab in TABFN)){ui.tab='pass';$('#tab-pass').hidden=false}
+  const TABFN={idag:1,indiv:1,shop:1,tackle:1,pass:1,mask:1,album:1,prognos:1,stats:1,vatten:1,rekord:1,sync:1,installn:1};if(!(ui.tab in TABFN)){ui.tab='pass';$('#tab-pass').hidden=false}
   {const ry=renderYearBox;try{ry()}catch{}}
-  ({idag:renderIdag,indiv:renderIndivs,shop:renderShop,pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync,installn:renderPrefs})[(ui.tab in TABFN)?ui.tab:'pass']();
+  ({idag:renderIdag,indiv:renderIndivs,shop:renderShop,tackle:renderTackle,pass:renderList,mask:renderMask,album:renderAlbum,prognos:renderPrognos,stats:renderStats,vatten:renderWaters,rekord:renderPB,sync:renderSync,installn:renderPrefs})[(ui.tab in TABFN)?ui.tab:'pass']();
   shopBadge();liveBtnUI();
   syncUI();
 }
@@ -1533,6 +1541,7 @@ function maybeWelcome(existing){
   if(!ls.get('fd_welcome')&&!existing)return showWelcome('welcome');
   if(!ls.get('fd_welcome'))ls.set('fd_welcome','1');
   {const seen=ls.get('fd_news')||'';if(NYHET&&seen!==NYHET.id&&!(/^\d{4}-\d{2}-\d{2}[a-z]?$/.test(seen)&&seen>NYHET.id))showWelcome('news')}
+  setTimeout(()=>{try{maybeAskGoals()}catch(e){console.error(e)}},900);
 }
 
 /* ---------- inställningar ---------- */
@@ -2318,10 +2327,12 @@ function renderIdag(){
     if(D.length)wheelTxt=now.length?`<b>${now.map(esc).join(', ')}</b> har ${mode==='spec'?'storfiskfönster':'sin bästa tid'} just nu.`:nx?`Inget toppfönster just nu. Nästa: <b>${esc(nx.s)}</b> om ${Math.max(1,Math.round(nx.w*15.2/7))} veckor.`:''}}catch{}
   const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
-  el.innerHTML=`<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
+  const gy=t.getFullYear();
+  el.innerHTML=`${backupHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
     ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
+    ${goalsCard(gy)}
     ${[11,0].includes(t.getMonth())&&on('year')?'<div id="yrIdag"></div>':''}
     <div class="idgrid">
       ${!on('prognos')?'':card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
@@ -2336,6 +2347,7 @@ function renderIdag(){
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
      const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
+  bindBackup();bindGoals(gy);
   if($('#idLive'))$('#idLive').onclick=openLive;
   if($('#idStart'))$('#idStart').onclick=openLiveStart;
   if($('#idNew'))$('#idNew').onclick=()=>openEdit(null);
@@ -2363,7 +2375,8 @@ function openLiveStart(){
       <label>Målart<input id="lsTarget" list="speciesList" value="${esc(last?.target||'')}"></label>
       <label class="w2">Metod<input id="lsMethod" value="${esc(last?.method||'')}"></label>
       <label>Fiske från<select id="lsMode">${Object.entries(MODES).map(([k,t])=>`<option value="${k}"${(last?.mode||'')===k?' selected':''}>${t}</option>`).join('')}</select></label>
-      <label>Antal spön<input id="lsRods" type="number" min="0" max="20" inputmode="numeric" value="${last?.rods?.length||0}"></label></div>
+      <label>Antal spön<input id="lsRods" type="number" min="0" max="20" inputmode="numeric" value="${last?.rods?.length||0}"></label>
+      <label class="w2">Sällskap<input id="lsCompany" list="peopleList" placeholder="Vilka fiskar du med?"></label></div>
     <p class="sub" id="lsRodsTxt" style="margin:4px 0 0"></p>
     <div id="lsRecent" class="lsrecent"></div>
     <div class="row wbtns"><button type="button" class="btn" id="lsCancel">Avbryt</button><button type="button" class="btn primary" id="lsGo">▶ Starta</button></div>`;
@@ -2377,6 +2390,7 @@ function openLiveStart(){
     const now=new Date().toISOString();
     const p={id:uid(),date:todayStr(),dateEnd:'',start:hhmm(),end:'',water:w,spot:sp,target:$('#lsTarget').value.trim(),method:$('#lsMethod').value.trim(),
       lat:sw0&&sw0.lat!=null?+sw0.lat:prev?prev.lat:null,lon:sw0&&sw0.lon!=null?+sw0.lon:prev?prev.lon:null,notes:'',photos:[],catches:[],events:[],live:{started:now},createdAt:now};
+    {const co=$('#lsCompany').value.split(',').map(x=>x.trim()).filter(Boolean).join(', ');if(co)p.company=co}
     const mode=$('#lsMode').value,nr=Math.max(0,Math.min(20,parseInt($('#lsRods').value)||0));if(mode)p.mode=mode;
     if(nr){const L=lastRods(w,sp);p.rods=L&&L.rods.length===nr?L.rods:Array.from({length:nr},(_,i)=>newRod(mode,i,nr))}
     await liveSave(p);autoSync();d.close();render();openLive()};
@@ -2419,6 +2433,7 @@ function drawLive(){
       <div class="lfrow"><button type="button" class="btn big" id="rpCancel">Avbryt</button><button type="button" class="btn big" data-rodpick="">Vet inte</button></div></div>`
     :fc?`<div class="livefish"><h3>🐟 Fisk kl ${esc(fc.time)}</h3>
       <div class="lfsp">${spOpts.map(s=>`<button type="button" class="btn${fc.species===s?' primary':''}" data-lfsp="${esc(s)}">${esc(s)}</button>`).join('')}<input id="lfSpOther" list="speciesList" placeholder="Annan art" value="${spOpts.includes(fc.species)?'':esc(fc.species||'')}"></div>
+      ${companyList(p).length?`<div class="lfsp lfang"><span class="sub">Fångad av</span><button type="button" class="btn${fc.angler?'':' primary'}" data-lfang="">Jag</button>${companyList(p).map(n=>`<button type="button" class="btn${fc.angler===n?' primary':''}" data-lfang="${esc(n)}">${esc(n)}</button>`).join('')}</div>`:''}
       <div class="lfrow"><label>Vikt kg<input id="lfW" inputmode="decimal" value="${fc.weight??''}" placeholder="0,000"></label><label>Längd cm<input id="lfL" inputmode="decimal" value="${fc.length??''}"></label><label>Omkrets cm<input id="lfG" inputmode="decimal" value="${fc.girth??''}"></label></div>
       <div class="lfrow"><label class="btn big">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}<input type="file" accept="image/*" capture="environment" id="lfPh" hidden></label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
       <button type="button" class="btn ghost" id="lfLater">Fyll i senare</button></div>`
@@ -2451,6 +2466,7 @@ function drawLive(){
   const fcSave=async()=>{const q=livePass();const c=(q.catches||[]).find(x=>x.id===liveFish);if(!c)return;
     const o=$('#lfSpOther')?.value.trim();if(o)c.species=o;c.weight=num($('#lfW')?.value);c.length=num($('#lfL')?.value);c.girth=num($('#lfG')?.value);await liveSave(q)};
   sh.querySelectorAll('[data-lfsp]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);c.species=b.dataset.lfsp;$('#lfSpOther').value='';await liveSave(q);drawLive()});
+  sh.querySelectorAll('[data-lfang]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);if(b.dataset.lfang)c.angler=b.dataset.lfang;else delete c.angler;await liveSave(q);drawLive()});
   if($('#lfDone'))$('#lfDone').onclick=async()=>{await fcSave();liveFish=null;toast('Fisken sparades');drawLive()};
   if($('#lfLater'))$('#lfLater').onclick=async()=>{await fcSave();liveFish=null;drawLive()};
   if($('#lfPh'))$('#lfPh').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;await fcSave();const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
@@ -2519,15 +2535,15 @@ function openRodEdit(rodId){
   const p=livePass();if(!p)return;const isNew=!rodId;
   const r=isNew?newRod(p.mode,(p.rods||[]).length,99):structuredClone(rodById(p,rodId));if(!r)return;
   const s0=curSet(r);let pos=s0.pos?{...s0.pos}:null;const d=$('#mqDlg');
-  const rigs=[...new Set(passes.flatMap(x=>(x.rods||[]).flatMap(rr=>rr.sets.map(s=>s.rig))).filter(Boolean))];
   $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${isNew?'Nytt spö':esc(r.name)}</h2>
     <div class="cform"><label class="w2">Namn<input id="reName" value="${esc(r.name)}" placeholder="t.ex. Vänster"></label>
       ${p.mode==='is'?'':`<label>Wraps<input id="reWraps" inputmode="decimal" value="${s0.wraps??''}" placeholder="t.ex. 14"></label><label>Riktmärke<input id="reMark" list="markList" value="${esc(s0.mark||'')}" placeholder="t.ex. vänstra eken"></label>`}
       <label class="w2">Bete<input id="reBait" list="baitAll" value="${esc(s0.bait||'')}"></label>
-      <label class="w2">Rigg<input id="reRig" list="rigList" value="${esc(s0.rig||'')}" placeholder="t.ex. Ronnie rig, krok 6, 20 cm"></label><datalist id="rigList">${rigs.map(x=>`<option value="${esc(x)}">`).join('')}</datalist></div>
+      <label class="w2">Rigg<input id="reRig" list="rigList" value="${esc(s0.rig||'')}" placeholder="t.ex. Ronnie rig, krok 6, 20 cm"></label><datalist id="rigList">${rigOptions()}</datalist><p class="sub rigrec" id="reRec">${rigRecipe(rigByName(s0.rig))}</p></div>
     <div class="posline"><button type="button" class="btn small" id="reGps">📍 Min position</button><button type="button" class="btn small" id="reMap">På kartan…</button><span class="sub" id="rePos"></span></div>
     <p class="sub" id="reHelp" style="margin:6px 0 0">${p.mode?'Stå vid '+(p.mode==='is'?'hålet':'spöet')+' och tryck Min position, så sparas platsen med telefonens GPS.':'Plats behövs bara om du inte använder wraps, t.ex. med bait boat.'}</p>
     <div class="row wbtns">${isNew||p.rods.length<2?'':'<button type="button" class="btn ghost" id="reDel">Ta bort spöt</button>'}<button type="button" class="btn" id="reCancel">Avbryt</button><button type="button" class="btn primary" id="reOk">Spara</button></div>`;
+  $('#reRig').oninput=()=>{$('#reRec').innerHTML=rigRecipe(rigByName($('#reRig').value.trim()))};
   const showPos=()=>{$('#rePos').textContent=pos?posInfo(pos,p.water,p.spot)+posAcc(pos)||'Plats satt':'';$('#reMap').textContent=pos?'Ändra på kartan…':'På kartan…'};showPos();
   $('#reGps').onclick=async()=>{$('#rePos').textContent='Hämtar position…';try{pos=await gpsPos();showPos()}catch(e){$('#rePos').textContent=e.message}};
   $('#reMap').onclick=()=>openPos({pos},p,np=>{pos=np||null;showPos()});
@@ -2557,7 +2573,7 @@ function renderRodsForm(){
         <label class="bt">Bete<input data-sk="bait" list="baitAll" value="${esc(s.bait||'')}"></label><label class="rg">Rigg<input data-sk="rig" list="rigList" value="${esc(s.rig||'')}"></label>
         <span class="rpos"><button type="button" class="btn small${s.pos?' on':''}" data-spos>📍 ${s.pos?'Plats satt':'Plats'}</button>${i?'<button type="button" class="btn small ghost" data-srm aria-label="Ta bort bytet">✕</button>':''}</span></div>`).join('')}</div>`).join('')}
     <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="eAddRod">+ Lägg till spö</button><span id="rodsLastSlot"></span></div>
-    <datalist id="rigList">${[...new Set(passes.flatMap(x=>(x.rods||[]).flatMap(r=>r.sets.map(s=>s.rig))).filter(Boolean))].map(x=>`<option value="${esc(x)}">`).join('')}</datalist>`;
+    <datalist id="rigList">${rigOptions()}</datalist>`;
   const re=()=>{collect();renderRodsForm();renderCatches()};
   $('#e_mode').onchange=()=>{collect();renderRodsForm()};
   $('#eAddRod').onclick=()=>{collect();const n=(p.rods||[]).length;p.rods=[...(p.rods||[]),newRod(p.mode,n,99)];if(n<3&&p.mode!=='is'){const names=p.rods.map(r=>r.name);if(names.every(x=>/^Spö \d+$|^(Vänster|Mitten|Höger)$/.test(x)))p.rods.forEach((r,i)=>r.name=defRodName(p.mode,i,p.rods.length))}renderRodsForm();renderCatches()};
@@ -2593,6 +2609,122 @@ function rodStatsHtml(L,sp){
   return `<h2 class="sec">Spön och utlägg</h2><p class="sub" style="margin:0 0 6px">Runs och fisk per 10 timmar som spöet legat ute med respektive ${by==='bait'?'bete':by==='rig'?'rigg':by==='dist'?'avstånd':'spö'}. Räknas på pass där du loggat spön (${new Set(seg.map(g=>g.p.id)).size} pass).</p>
     <div class="seg" role="group" style="margin:0 0 10px">${[['bait','Bete'],['rig','Rigg'],['dist','Avstånd'],['rod','Spö']].map(([k,t])=>`<button type="button" aria-pressed="${by===k}" data-rodby="${k}">${t}</button>`).join('')}</div>
     ${rows.length?`<div class="scroll"><table class="rodtab"><thead><tr><th>${by==='bait'?'Bete':by==='rig'?'Rigg':by==='dist'?'Avstånd':'Spö'}</th><th>Timmar</th><th>Runs</th><th>Fisk</th><th>Runs/10 h</th><th>Fisk/10 h</th><th>Största</th></tr></thead><tbody>${rows.map(o=>`<tr><td><b>${esc(o.k)}</b></td><td class="n">${o.h?fmt(o.h,0):'–'}</td><td class="n">${o.runs}</td><td class="n">${o.fish}</td><td class="n">${o.h?fmt(o.runs/o.h*10,1):'–'}</td><td class="n">${o.h?fmt(o.fish/o.h*10,1):'–'}</td><td class="n">${o.big?catchTxt(o.big):''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Inget ifyllt för det här valet än.</p>'}`}
+/* ---------- export till Excel (CSV) ----------
+   En rad per fisk, blankpass får en rad utan fisk. Semikolon och decimalkomma så att svenska Excel öppnar filen direkt. */
+const csvNum=(v,d)=>v==null||v===''||isNaN(v)?'':String(d!=null?Math.round(v*10**d)/10**d:v).replace('.',',');
+const csvCell=v=>{const s=v==null?'':String(v);return /[;"\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+function csvRows(){
+  const head=['Datum','Slutdatum','Start','Slut','Vattendrag','Swim','Fiske från','Målart','Metod','Sällskap','Vattentemp °C','Lufttemp °C','Lufttryck hPa','Trycktrend hPa/3 h','Vind m/s','Vindriktning °','Moln %','Nederbörd mm','Art','Antal','Vikt kg','Längd cm','Omkrets cm','Fångstdag','Tid','Fångstman','Bete','Rigg','Spö','Wraps','Riktmärke','Lat','Lon','Individ','Regga','Notering','Anteckningar om passet'];
+  const rows=[head];
+  const list=passes.filter(p=>!p.sample&&!p.pbOnly&&!p.live).sort((a,b)=>(a.date+(a.start||'')).localeCompare(b.date+(b.start||'')));
+  for(const p of list){const w=p.weather||{};
+    const base=[p.date,p.dateEnd||'',p.start||'',p.end||'',p.water||'',p.spot||'',MODES[p.mode||''],p.target||'',p.method||'',p.company||'',csvNum(p.waterTemp),csvNum(w.temp,1),csvNum(w.pressure,1),csvNum(w.trend,1),csvNum(w.wind,1),csvNum(w.dir,0),csvNum(w.cloud,0),csvNum(w.precip,1)];
+    const cs=p.catches||[];
+    if(!cs.length)rows.push([...base,...Array(head.length-base.length-1).fill(''),p.notes||'']);
+    for(const c of cs){const pos=c.pos||null;
+      rows.push([...base,c.species||'',c.count>1?c.count:1,csvNum(c.weight,3),csvNum(c.length),csvNum(c.girth),c.date||'',c.time||'',c.angler||'',c.bait||p.bait||'',c.rig||'',rodName(p,c.rod),csvNum(c.wraps),c.mark||'',pos?csvNum(pos.lat,6):'',pos?csvNum(pos.lon,6):'',c.indiv?indivName(c.indiv):'',isRegga(c)?'Ja':'',c.notes||'',p.notes||''])}}
+  return rows}
+function exportCsv(){
+  const rows=csvRows();if(rows.length<2){toast('Inga pass att exportera');return}
+  const text='﻿'+rows.map(r=>r.map(csvCell).join(';')).join('\r\n')+'\r\n';
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'}));a.download=`metedagboken-${todayStr()}.csv`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+  ls.set('fd_lastexport',new Date().toISOString());toast(`${rows.length-1} rader exporterade`);
+}
+/* ---------- påminnelse om säkerhetskopia ----------
+   Visas på Idag när det gått mer än 30 dagar sedan senaste synk eller export (och man har egna pass). */
+function backupDue(){
+  const real=passes.filter(p=>!p.sample&&!p.pbOnly);if(real.length<3)return false;
+  const snooze=ls.get('fd_backupsnooze');if(snooze&&snooze>new Date().toISOString())return false;
+  const last=[ls.get('fd_lastshow'),ls.get('fd_lastexport')].filter(Boolean).sort().pop();
+  const ref=last||real.map(p=>p.createdAt||p.updatedAt||'').filter(Boolean).sort()[0];if(!ref)return false;
+  return Date.now()-new Date(ref).getTime()>30*864e5}
+function backupHtml(){if(!backupDue())return '';const last=[ls.get('fd_lastshow'),ls.get('fd_lastexport')].filter(Boolean).sort().pop();
+  return `<div class="notice backupnote"><span>💾 <b>Dags för säkerhetskopia.</b> ${last?`Senast synkad eller exporterad ${esc(last.slice(0,10))}.`:'Dagboken har aldrig synkats eller exporterats.'} Synka med Dropbox eller Google, eller exportera en fil, så finns dagboken kvar om telefonen försvinner.</span>
+    <span class="row"><button type="button" class="btn small primary" id="bkGo">Säkerhetskopiera</button><button type="button" class="btn small ghost" id="bkLater">Påminn om en vecka</button></span></div>`}
+function bindBackup(){const g=$('#bkGo');if(g)g.onclick=()=>setTab('sync');const l=$('#bkLater');if(l)l.onclick=()=>{ls.set('fd_backupsnooze',new Date(Date.now()+7*864e5).toISOString());renderIdag()}}
+/* ---------- sällskap och fångstman ----------
+   p.company: namn, kommaseparerade. c.angler: vem som fick fisken om det inte var du. Andras fiskar räknas inte som dina personliga rekord. */
+const companyList=p=>(p.company||'').split(',').map(s=>s.trim()).filter(Boolean);
+function peopleNames(){const m=new Map();for(const p of passes){for(const n of companyList(p))m.set(n,(m.get(n)||0)+1);for(const c of p.catches||[])if(c.angler)m.set(c.angler,(m.get(c.angler)||0)+1)}
+  return [...m.entries()].sort((a,b)=>b[1]-a[1]).map(([n])=>n)}
+function fillPeopleList(){const d=$('#peopleList');if(d)d.innerHTML=peopleNames().map(n=>`<option value="${esc(n)}">`).join('')}
+/* ---------- tacklebox: riggrecept ----------
+   En post (kind 'settings', id settings-rigs) med riggar {id,name,hook,hooklink,lead,notes}. Namnen föreslås när du väljer rigg på ett spö. */
+const RIGBOX_ID='settings-rigs';
+const getRigs=()=>(all.find(x=>x.id===RIGBOX_ID&&!x.deleted)||{rigs:[]}).rigs||[];
+async function saveRigs(rigs){const rec={id:RIGBOX_ID,kind:'settings',rigs,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==RIGBOX_ID).concat(rec);refresh();autoSync()}
+const rigByName=n=>n?getRigs().find(r=>normS(r.name)===normS(n)):null;
+const rigRecipe=r=>r?[r.hook&&'Krok: '+r.hook,r.hooklink&&'Tafs: '+r.hooklink,r.lead&&'Sänke: '+r.lead,r.notes].filter(Boolean).map(esc).join(' · '):'';
+function rigOptions(){return [...new Set([...getRigs().map(r=>r.name),...passes.flatMap(x=>(x.rods||[]).flatMap(r=>r.sets.map(s=>s.rig)))].filter(Boolean))].map(x=>`<option value="${esc(x)}">`).join('')}
+function rigStats(name){const seg=passes.flatMap(rodSegments).filter(g=>normS(g.s.rig)===normS(name));
+  const h=seg.reduce((t,g)=>t+(g.h||0),0),runs=seg.reduce((t,g)=>t+g.runs,0),fish=seg.reduce((t,g)=>t+g.fish.reduce((n,c)=>n+cnt(c),0),0);return {n:new Set(seg.map(g=>g.p.id)).size,h,runs,fish}}
+function renderTackle(){
+  const el=$('#tackle');if(!el)return;const rigs=getRigs().slice().sort((a,b)=>a.name.localeCompare(b.name,'sv'));
+  el.innerHTML=`<div class="row" style="justify-content:space-between;align-items:center"><p class="sub" style="margin:0;flex:1 1 260px">Spara dina riggar med krok, tafs och sänke. De går sedan att välja när du lägger ut ett spö, och du ser hur varje rigg fiskar.</p><button type="button" class="btn primary" id="rigNew">+ Ny rigg</button></div>
+    <div id="rigForm"></div>
+    ${rigs.length?`<div class="riglist">${rigs.map(r=>{const st=rigStats(r.name);return `<div class="rigcard"><div class="rigtop"><b>${esc(r.name)}</b><span class="row"><button type="button" class="btn small" data-rigedit="${esc(r.id)}">Ändra</button><button type="button" class="btn small ghost" data-rigdel="${esc(r.id)}" aria-label="Ta bort ${esc(r.name)}">✕</button></span></div>
+      ${rigRecipe(r)?`<p class="rigrec">${rigRecipe(r)}</p>`:''}<p class="sub" style="margin:4px 0 0">${st.n?`${st.n} pass · ${st.runs} runs · ${st.fish} fisk${st.h?` · ${fmt(st.runs/st.h*10,1)} runs per 10 h`:''}`:'Inte använd på något spö än.'}</p></div>`}).join('')}</div>`:'<div class="empty">Tackleboxen är tom. Lägg till din första rigg.</div>'}`;
+  const form=r=>{const f=$('#rigForm');r=r||{id:uid(),name:'',hook:'',hooklink:'',lead:'',notes:''};
+    f.innerHTML=`<div class="rigedit"><div class="cform"><label class="w2">Namn<input id="rgName" value="${esc(r.name)}" placeholder="t.ex. Ronnie rig"></label>
+      <label>Krok<input id="rgHook" value="${esc(r.hook||'')}" placeholder="t.ex. Curve Shank 6"></label><label>Tafs<input id="rgLink" value="${esc(r.hooklink||'')}" placeholder="t.ex. 20 cm stiff, 25 lb"></label>
+      <label>Sänke<input id="rgLead" value="${esc(r.lead||'')}" placeholder="t.ex. 3 oz inline"></label><label>Övrigt<input id="rgNotes" value="${esc(r.notes||'')}" placeholder="t.ex. kicker, rig ring"></label></div>
+      <div class="row wbtns"><button type="button" class="btn" id="rgCancel">Avbryt</button><button type="button" class="btn primary" id="rgSave">Spara riggen</button></div></div>`;
+    $('#rgName').focus();$('#rgCancel').onclick=()=>{f.innerHTML=''};
+    $('#rgSave').onclick=async()=>{const name=$('#rgName').value.trim();if(!name){toast('Ge riggen ett namn');return}
+      if(getRigs().some(x=>x.id!==r.id&&normS(x.name)===normS(name))){toast('Det finns redan en rigg med det namnet');return}
+      const n={id:r.id,name,hook:$('#rgHook').value.trim(),hooklink:$('#rgLink').value.trim(),lead:$('#rgLead').value.trim(),notes:$('#rgNotes').value.trim()};
+      await saveRigs([...getRigs().filter(x=>x.id!==r.id),n]);toast('Riggen sparades');renderTackle()}};
+  $('#rigNew').onclick=()=>form(null);
+  el.querySelectorAll('[data-rigedit]').forEach(b=>b.onclick=()=>form(getRigs().find(x=>x.id===b.dataset.rigedit)));
+  el.querySelectorAll('[data-rigdel]').forEach(b=>b.onclick=async()=>{const r=getRigs().find(x=>x.id===b.dataset.rigdel);if(!r||!confirm(`Ta bort ${r.name} ur tackleboxen? Spön där den använts behåller namnet.`))return;await saveRigs(getRigs().filter(x=>x.id!==r.id));renderTackle()});
+}
+/* ---------- mål för året ----------
+   En post per år (kind 'settings', id settings-goals-ÅÅÅÅ) med {pass, fish, regga, species:[{s,kg}], text:[{t,done}]}.
+   Rutan visas i januari tills man sparat eller valt att låta bli. */
+const goalsId=y=>'settings-goals-'+y;
+const getGoals=y=>all.find(x=>x.id===goalsId(y)&&!x.deleted)||null;
+async function saveGoals(y,g){const rec={...g,id:goalsId(y),kind:'settings',year:y,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();autoSync()}
+function goalProgress(y){const g=getGoals(y);if(!g)return null;
+  const P=passes.filter(p=>!p.sample&&!p.pbOnly&&!p.live&&p.date&&p.date.startsWith(String(y)));
+  const mine=P.flatMap(p=>(p.catches||[]).filter(c=>!c.angler));
+  const rows=[];
+  if(g.pass)rows.push({l:'Pass',v:P.length,goal:g.pass});
+  if(g.fish)rows.push({l:'Fiskar',v:mine.reduce((t,c)=>t+cnt(c),0),goal:g.fish});
+  if(g.regga)rows.push({l:'Reggor',v:mine.filter(isRegga).length,goal:g.regga});
+  for(const s of g.species||[]){const best=mine.filter(c=>normS(c.species)===normS(s.s)&&c.weight!=null&&!(c.count>1)).sort((a,b)=>b.weight-a.weight)[0];
+    rows.push({l:`${s.s} över ${fmt(s.kg,3)} kg`,v:best?best.weight:0,goal:s.kg,kg:true,done:!!best&&best.weight>=s.kg,best})}
+  for(const t of g.text||[])rows.push({l:t.t,text:true,done:!!t.done,id:t.id});
+  return {g,rows}}
+function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return '';
+  return `<div class="goalcard"><div class="rigtop"><b>🎯 Mål för ${y}</b><button type="button" class="btn small" id="goalEdit">Ändra</button></div>${gp.rows.map(r=>{
+    const done=r.text||r.kg?r.done:r.v>=r.goal,pc=r.text?(r.done?1:0):Math.min(1,r.goal?r.v/r.goal:0);
+    return `<div class="goalrow${done?' done':''}">${r.text?`<label class="acheck"><input type="checkbox" data-goaltxt="${esc(r.id)}"${r.done?' checked':''}> ${esc(r.l)}</label>`:`<span>${esc(r.l)}</span><span class="n">${r.kg?(r.best?fmt(r.v,3)+' kg':'–'):r.v+' av '+r.goal}${done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(pc*100)}%"></b></i>`}</div>`}).join('')}</div>`}
+function bindGoals(y){const e=$('#goalEdit');if(e)e.onclick=()=>openGoals(y);
+  document.querySelectorAll('[data-goaltxt]').forEach(c=>c.onchange=async()=>{const g=structuredClone(getGoals(y));const t=(g.text||[]).find(x=>x.id===c.dataset.goaltxt);if(t){t.done=c.checked;await saveGoals(y,g);renderIdag()}})}
+function openGoals(y,first){
+  const d=$('#mqDlg');const g=getGoals(y)||{};const prev=y-1,P=passes.filter(p=>!p.sample&&!p.pbOnly&&p.date&&p.date.startsWith(String(prev)));
+  const prevTxt=P.length?`Förra året: ${P.length} pass och ${P.reduce((t,p)=>t+(p.catches||[]).filter(c=>!c.angler).reduce((n,c)=>n+cnt(c),0),0)} fiskar.`:'';
+  const sp=[...(g.species||[]),{s:'',kg:null}],tx=[...(g.text||[]),{id:uid(),t:''}];
+  $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${first?'Gott nytt fiskeår! ':''}Mål för ${y}</h2>
+    <p class="sub" style="margin:0 0 10px">Sätt de mål du vill, resten lämnar du tomma. Appen följer upp dem på startsidan. ${esc(prevTxt)}</p>
+    <div class="cform"><label>Antal pass<input id="glPass" type="number" min="0" inputmode="numeric" value="${g.pass||''}"></label><label>Antal fiskar<input id="glFish" type="number" min="0" inputmode="numeric" value="${g.fish||''}"></label>
+      <label>Antal reggor<input id="glReg" type="number" min="0" inputmode="numeric" value="${g.regga||''}"></label></div>
+    <h3 class="wsub">Storleksmål</h3><div id="glSp">${sp.map(s=>`<div class="row glsp"><input data-gs="s" list="speciesList" placeholder="Art" value="${esc(s.s||'')}" style="flex:1 1 120px;width:auto"><input data-gs="kg" inputmode="decimal" placeholder="Vikt kg" value="${s.kg??''}" style="flex:0 0 7em;width:auto"></div>`).join('')}</div>
+    <h3 class="wsub">Egna mål</h3><div id="glTx">${tx.map(t=>`<div class="row"><input data-gt="${esc(t.id)}" data-done="${t.done?1:''}" placeholder="t.ex. Fiska ett nytt vatten" value="${esc(t.t||'')}" style="flex:1;width:auto"></div>`).join('')}</div>
+    <div class="row wbtns">${first?'<button type="button" class="btn ghost" id="glSkip">Inga mål i år</button>':''}<button type="button" class="btn" id="glCancel">${first?'Senare':'Avbryt'}</button><button type="button" class="btn primary" id="glSave">Spara målen</button></div>`;
+  $('#glCancel').onclick=()=>{if(first)ls.set('fd_goalask',y+'-later-'+todayStr());d.close()};
+  if($('#glSkip'))$('#glSkip').onclick=()=>{ls.set('fd_goalask',String(y));d.close()};
+  $('#glSave').onclick=async()=>{const ni=id=>{const v=parseInt($('#'+id).value);return v>0?v:null};
+    const n={pass:ni('glPass'),fish:ni('glFish'),regga:ni('glReg'),
+      species:[...document.querySelectorAll('.glsp')].map(r=>({s:r.querySelector('[data-gs=s]').value.trim(),kg:num(r.querySelector('[data-gs=kg]').value)})).filter(s=>s.s&&s.kg>0),
+      text:[...document.querySelectorAll('[data-gt]')].map(i=>({id:i.dataset.gt,t:i.value.trim(),done:!!i.dataset.done})).filter(t=>t.t)};
+    await saveGoals(y,n);ls.set('fd_goalask',String(y));d.close();toast('Målen sparades');renderIdag()};
+  if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+/* Rutan efter årsskiftet: i januari, en gång, om året saknar mål och man har fiskat förut. */
+function maybeAskGoals(){const t=new Date(),y=t.getFullYear();if(t.getMonth()!==0||getGoals(y))return;
+  const a=ls.get('fd_goalask')||'';if(a===String(y))return;const m=a.match(/^(\d{4})-later-(\d{4}-\d\d-\d\d)$/);if(m&&+m[1]===y&&(Date.now()-new Date(m[2]).getTime())<7*864e5)return;
+  if(!passes.some(p=>!p.sample&&!p.pbOnly))return;if($('#welcome')?.open||$('#mqDlg')?.open)return;openGoals(y,true)}
 /* Händelser i passvyn */
 function eventsHtml(p){const ev=p.events||[];if(!ev.length)return '';const cnt=t=>ev.filter(e=>e.type===t).length;
   return `<h3 style="font-size:24px;margin-top:20px">Händelser</h3><p class="sub" style="margin:0 0 6px">${[['fish','fisk'],['run','runs'],['lost','tappade']].map(([t,l])=>cnt(t)+' '+l).join(' · ')}</p>
@@ -2935,11 +3067,11 @@ function openView(id,back,hl){
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button><button class="btn" id="vEdit">Redigera</button></div></div>
   <div class="wrap">
     <h2 style="font-size:clamp(32px,5vw,44px);margin-top:18px">${esc(p.water||'Okänt vatten')}${p.spot?` <span style="font-weight:600;color:var(--mute)">· ${esc(p.spot)}</span>`:''}</h2>
-    <p class="meta" style="font-size:16px">${d.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}${p.start?' · '+esc(p.start)+(p.end?'–'+esc(p.end):''):''}${p.dateEnd&&p.dateEnd>p.date?' till '+new Date(p.dateEnd+'T12:00:00').toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}):''}${p.target?' · Mål: '+esc(p.target):''}${p.method?' · '+esc(p.method):''}${p.lat!=null?` · <a href="https://www.openstreetmap.org/?mlat=${+p.lat}&mlon=${+p.lon}#map=14/${+p.lat}/${+p.lon}" target="_blank" rel="noopener">karta</a>`:''}</p>
+    <p class="meta" style="font-size:16px">${d.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}${p.start?' · '+esc(p.start)+(p.end?'–'+esc(p.end):''):''}${p.dateEnd&&p.dateEnd>p.date?' till '+new Date(p.dateEnd+'T12:00:00').toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}):''}${p.target?' · Mål: '+esc(p.target):''}${p.method?' · '+esc(p.method):''}${p.company?' · Med '+esc(p.company):''}${p.lat!=null?` · <a href="https://www.openstreetmap.org/?mlat=${+p.lat}&mlon=${+p.lon}#map=14/${+p.lat}/${+p.lon}" target="_blank" rel="noopener">karta</a>`:''}</p>
     <div class="two">
       <div>
         <h3 style="font-size:24px">Fångst</h3>
-        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
+        ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${p.flow.stationName||winfo(p.water)?' · SMHI '+esc(p.flow.stationName||winfo(p.water).stationName):''}</p>`:''}
         ${rodsViewHtml(p)}
         ${eventsHtml(p)}
@@ -3041,6 +3173,7 @@ function openEdit(src){
       <label>Slut<input id="e_end" type="time" value="${esc(p.end)}"></label>
       <label>Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
       <label>Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
+      <label class="w2">Sällskap<input id="e_company" list="peopleList" value="${esc(p.company||'')}" placeholder="Vilka fiskade du med? t.ex. Ellen, Hugo"></label>
     </div>
     <fieldset><legend>Plats</legend>
       <div class="row"><button type="button" class="btn small" id="eGeo">Min position</button>
@@ -3151,12 +3284,14 @@ async function geoSearch(){
 function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   collectRods();
+  {const co=$('#e_company');if(co){const v=co.value.split(',').map(x=>x.trim()).filter(Boolean).join(', ');if(v)p.company=v;else delete p.company}}
   Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
   document.querySelectorAll('.catchrow').forEach(r=>{const c=p.catches.find(x=>x.id===r.dataset.id);if(!c)return;const g=k=>r.querySelector(`[data-k=${k}]`);
     Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),girth:num(g('girth').value),time:g('time').value,date:g('cdate')?g('cdate').value:'',bait:g('bait').value.trim(),notes:g('notes').value.trim()});
     const wr=num(g('wraps').value);if(wr!=null){c.wrapFt=c.wraps!=null&&c.wrapFt?c.wrapFt:prefs.wrapFt;c.wraps=wr}else{delete c.wraps;delete c.wrapFt}
     const mk=g('mark').value.trim();if(mk)c.mark=mk;else delete c.mark;
-    const ro=g('rod');if(ro){if(ro.value)c.rod=ro.value;else delete c.rod}});
+    const ro=g('rod');if(ro){if(ro.value)c.rod=ro.value;else delete c.rod}
+    const an=g('angler');if(an){const v=an.value.trim();if(v&&!/^(jag|mig|mig själv)$/i.test(v))c.angler=v;else delete c.angler}});
 }
 function renderCatches(){
   const el=$('#catches');
@@ -3171,7 +3306,7 @@ function renderCatches(){
     <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<input data-k="bait" list="baitAll" value="${esc(c.bait)}"></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
-    ${(E.p.rods||[]).length?`<div class="rodrow"><label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>`:''}
+    <div class="rodrow">${(E.p.rods||[]).length?`<label>Spö<select data-k="rod"><option value="">Inget spö</option>${E.p.rods.map(r=>`<option value="${esc(r.id)}"${c.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}<label>Fångstman<input data-k="angler" list="peopleList" value="${esc(c.angler||'')}" placeholder="Du själv"></label>${c.rig?`<span class="sub">Rigg: ${esc(c.rig)}</span>`:''}</div>
     <div class="wraprow"><label>Wraps<input data-k="wraps" inputmode="decimal" value="${c.wraps??''}" placeholder="t.ex. 14"></label><span class="wrapm" data-wm>${c.wraps!=null?'≈ '+fmt(wrapM(c),0)+' m':''}</span><label class="mk">Riktmärke<input data-k="mark" list="markList" value="${esc(c.mark||'')}" placeholder="t.ex. vänstra eken"></label><span class="mkslot" data-mkslot></span></div>
     <div class="posline"><button type="button" class="btn small${c.pos?' on':''}" data-cpos>📍 ${c.pos?'Plats satt':'Plats för betet'}</button>${E.p.mode?'<button type="button" class="btn small" data-cgps>📍 Min position nu</button>':''}<span class="sub" data-posinfo>${c.pos?esc(posInfo(c.pos,(E&&E.p.water)||'',(E&&E.p.spot)||'')+posAcc(c.pos)):'Med bait boat eller GPS i stället för wraps'}</span></div>
     <div class="indrow"><span class="sub">Individ</span><button type="button" class="btn small${c.indiv?' on':''}" data-indpick>${c.indiv?'🐟 '+esc(indivName(c.indiv)):'Koppla till individ…'}</button>${c.indiv?`<button type="button" class="btn small ghost" data-indview="${esc(c.indiv)}">Visa</button>`:''}</div>
@@ -3534,7 +3669,7 @@ const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.re
 async function exportAll(){
   const photos=await getAll('photos');
   const out={app:'fiskedagbok',version:2,exportedAt:new Date().toISOString(),passes:all.filter(p=>!p.sample),photos:await Promise.all(photos.map(async p=>({id:p.id,data:await blobToData(p.blob)})))};
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();ls.set('fd_lastexport',new Date().toISOString());
 }
 async function importAll(file){
   try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
@@ -3689,7 +3824,7 @@ $('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_o
   const builtIn=GOOGLE_CLIENT_ID||DROPBOX_APP_KEY||ONEDRIVE_CLIENT_ID;
   $('#cidBox').hidden=!(ls.get('fd_admin')||!builtIn); }
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
-$('#exportBtn').onclick=exportAll;
+$('#exportBtn').onclick=exportAll;$('#exportCsv').onclick=exportCsv;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});

@@ -38,7 +38,9 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07f)
+## Läget nu (version 2026-12-07g)
+- Senast tillagt: CSV-export (`exportCsv`), påminnelse om säkerhetskopia på Idag (`fd_lastexport`, `fd_lastshow`, `fd_backupsnooze`), sällskap `p.company` och fångstman `c.angler` (andras fiskar räknas inte i PB eller mål), fliken Tacklebox (`settings-rigs`), mål för året (`settings-goals-ÅÅÅÅ`, ruta i januari, `fd_goalask`).
+- Utrett 2026-12-03: Storfiskregistret har inget API, anmälan görs i webbformulär på medlem.sportfiskarna.se och någon bekräftelse nämns inte. iFiske har ett API men specifikationen kräver NDA. Inget av dem är byggt.
 - Fältet Bete / rigg på passnivå (`p.bait`) är borttaget ur formuläret. Gamla värden behålls och visas.
 - Senast tillagt: spö för spö (`p.rods` med uppsättningar `sets` och byten med klockslag, `c.rod`/`ev.rod` på fisk och händelser), läget Från land/Båt/Is (`p.mode`) där telefonens GPS sparas på fisk och runs, statistiken "Spön och utlägg" (runs och fisk per 10 timmar), och kartrutor som sparas offline i service workerns cache `mdb-kartrutor` (bara rutor man tittat på, max 3000).
 - Utrett:
@@ -48,9 +50,10 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
-- Mål för året, satta vid årsskiftet.
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
 - Sportfiskarnas storfiskdata i säsongshjulet, om de svarar ja. Bara de senaste 20 åren.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
+- Hjälp att anmäla till Storfiskregistret: uppgifterna färdiga att kopiera, länk till formuläret, markering "anmäld" och påminnelse inom en månad. Väntar på ägarens svar.
+- Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Väntar på ägarens svar.

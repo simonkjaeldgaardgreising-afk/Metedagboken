@@ -684,3 +684,22 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
 .rodv{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
 .rset{font-size:15px;margin-top:2px}
 .rset .lt{color:var(--mute);font-variant-numeric:tabular-nums}
+/* Tacklebox, mål och säkerhetskopia */
+.riglist{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:12px}
+.rigcard,.rigedit,.goalcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rigedit{margin-top:12px}
+.rigtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rigtop .row{gap:6px;flex-wrap:nowrap}
+.rigrec{margin:6px 0 0;font-size:14px}
+p.rigrec:empty{display:none}
+.goalcard{margin:0 0 14px;display:grid;gap:8px}
+.goalrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;font-size:15px}
+.goalrow .gbar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;display:block}
+.goalrow .gbar b{display:block;height:100%;background:var(--lake2)}
+.goalrow.done .gbar b{background:#2f9e44}
+.goalrow.done .n{color:#2f9e44;font-weight:700}
+.goalrow .acheck{grid-column:1/-1}
+.backupnote{margin:14px 0;flex-wrap:wrap}
+.lfang{align-items:center}
+.lfang .sub{font-size:13px}
+.glsp{margin-bottom:6px}

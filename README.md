@@ -27,6 +27,10 @@ Appen har ingen egen server. Allt sparas i användarens webbläsare (IndexedDB) 
 - **Individer och återfångster**: koppla fångster till enskilda fiskar, med tillväxtkurva, viktförändring och bildjämförelse sida vid sida. Frivillig AI-jämförelse av fjällmönster med Claude via användarens egen Anthropic-nyckel (sparas bara på enheten, debiteras användarens eget konto).
 - **Säsongshjul (beta)** under Prognos: årets halvmånader per art, i läget Mängdfiske eller Specimenfiske (stor fisk = reggagränsen), med toppfönster och nu-visare. Utgår från grunddata (`SEASON_PRIOR` i app.js) som successivt ändras efter egna registreringar.
 - **Personliga rekord och reggor** enligt Sportfiskarnas Storfiskregister (minimivikterna läggs in i appen).
+- **Tacklebox**: spara riggar med krok, tafs och sänke. De föreslås när du lägger ut ett spö, med statistik per rigg.
+- **Sällskap och fångstman**: vilka du fiskade med och vem som fick fisken. Andras fiskar räknas inte som dina rekord.
+- **Mål för året**: sätts i januari (eller när som helst) och följs upp på startsidan.
+- **Export till Excel** (CSV) och påminnelse om säkerhetskopia efter 30 dagar utan synk eller export.
 - **Inköpslista**: skriv upp det du behöver köpa när du kommer på det och bocka av när du handlat. Synkas mellan enheter.
 - **Album** med alla fångstbilder och en tidslinje på passlistan.
 - **Inställningar** per enhet: ljust eller mörkt tema, vad diagrammet på passkorten visar (lufttryck, temperatur, vind, moln eller nederbörd) och om väderrad och bilder visas.

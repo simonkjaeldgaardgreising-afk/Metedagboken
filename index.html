@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="app.css?v=2026-12-07f">
+<link rel="stylesheet" href="app.css?v=2026-12-07g">
 </head>
 <body>
 <header class="top">
@@ -41,6 +41,7 @@
     <button role="tab" data-tab="idag">Idag</button>
     <button role="tab" data-tab="pass">Pass</button>
     <button role="tab" data-tab="mask">Mäskning</button>
+    <button role="tab" data-tab="tackle">Tacklebox</button>
     <button role="tab" data-tab="shop">Inköpslista<span class="tbadge" id="shopBadge" hidden></span></button>
     <button role="tab" data-tab="album">Album</button>
     <button role="tab" data-tab="prognos">Prognos</button>
@@ -80,6 +81,11 @@
     <div class="leg" id="maskLeg" hidden><span><i class="mdot" style="background:#e8590c"></i>0–3 dagar sedan</span><span><i class="mdot" style="background:#f2a65a"></i>4–14 dagar</span><span><i class="mdot" style="background:#7a8f99"></i>Äldre</span></div>
     <div class="list" id="maskList" style="margin-top:14px"></div>
     <div id="maskAnalysis"></div>
+  </section>
+
+  <section id="tab-tackle" hidden>
+    <h2 class="sec" style="margin-top:0">Tacklebox</h2>
+    <div id="tackle"></div>
   </section>
 
   <section id="tab-shop" hidden>
@@ -168,8 +174,9 @@
         <div class="row"><input id="odIdInput" placeholder="Application (client) ID" style="flex:1 1 280px;width:auto"><button class="btn small" id="odSave">Spara</button></div>
       </details>
       <h2 class="sec">Säkerhetskopia</h2>
-      <p>Exportera allt, bilder inräknade, till en fil. Bra även om du synkar.</p>
+      <p>Exportera allt, bilder inräknade, till en fil. Bra även om du synkar. Excel-filen innehåller en rad per fisk (och blankpass) med väder, bete, spö och plats, men inga bilder.</p>
       <div class="row"><button class="btn primary" id="exportBtn">Exportera allt (.json)</button>
+      <button class="btn" id="exportCsv">Exportera till Excel (.csv)</button>
       <label class="btn">Importera fil<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
       <p class="sub" id="storageInfo"></p>
       <h2 class="sec">Installera som app</h2>
@@ -179,7 +186,7 @@
       <p><b>Hittat ett fel eller har en idé?</b> Berätta i vår Facebook-grupp <b>Metedagboken – Testning och diskussion</b>. Där kan du ställa frågor, dela tips och följa vad som är på gång.</p>
       <div class="row"><a class="btn primary" id="fbGroup" href="https://www.facebook.com/groups/912973525177235" target="_blank" rel="noopener">Gå till Facebook-gruppen</a><button type="button" class="btn" id="fbCopy">Kopiera appversion och enhet</button></div>
       <p class="sub" id="fbInfo">Gruppen är privat: tryck <b>Gå med</b> så godkänns du. Skriv gärna vilken appversion och vilken telefon eller dator du använder när du rapporterar ett fel. Knappen ovan kopierar det åt dig, så klistrar du bara in det i inlägget.</p>
-      <p class="sub" id="appVer">Appversion 2026-12-07f · synk via Google Drive eller Dropbox, offline</p>
+      <p class="sub" id="appVer">Appversion 2026-12-07g · synk via Google Drive eller Dropbox, offline</p>
     </div>
   </section>
 </main>
@@ -194,6 +201,7 @@
 <datalist id="baitList"></datalist>
 <datalist id="baitAll"></datalist>
 <datalist id="markList"></datalist>
+<datalist id="peopleList"></datalist>
 <datalist id="maskMethodList"><option>Spod</option><option>Spomb</option><option>Kaströr</option><option>Skopa</option><option>Båt</option><option>Betesbåt</option><option>PVA</option><option>För hand</option></datalist>
 <datalist id="methodList"><option>Fluga</option><option>Spinn</option><option>Mete</option><option>Jerk</option><option>Trolling</option><option>Pimpel</option><option>Vertikal</option><option>Haspel</option></datalist>
 
@@ -208,6 +216,6 @@
 <dialog id="posDlg" class="welcome posdlg" aria-labelledby="posTitle"><div id="posBody"></div></dialog>
 <dialog id="markDlg" class="welcome markdlg" aria-labelledby="mkTitle"><div id="mkBody"></div></dialog>
 <dialog id="welcome" class="welcome" aria-labelledby="wTitle"><div id="wBody"></div></dialog>
-<script src="app.js?v=2026-12-07f"></script>
+<script src="app.js?v=2026-12-07g"></script>
 </body>
 </html>

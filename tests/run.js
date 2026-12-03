@@ -816,6 +816,105 @@ const scenarios = {
     check('som förra gången hämtar spöna', (await page.$$('.rodf')).length === 4 && (await page.inputValue('.rodf >> nth=0 >> [data-sk=bait]')) === 'Scopex', [(await page.$$('.rodf')).length, await page.evaluate(() => document.querySelector('#rodsBox').innerHTML.slice(0, 300)), page.errors]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Export till Excel och påminnelse om säkerhetskopia'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('[data-tab=idag]'); await W(400);
+    check('påminnelse om säkerhetskopia', (await page.textContent('#idag')).includes('Dags för säkerhetskopia'));
+    await page.click('#bkLater'); await W(300);
+    check('påminn om en vecka döljer rutan', !(await page.textContent('#idag')).includes('Dags för säkerhetskopia'));
+    await page.evaluate(() => localStorage.removeItem('fd_backupsnooze'));
+    await page.click('[data-tab=sync]'); await W(300);
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#exportCsv')]);
+    const csv = fs.readFileSync(await dl.path(), 'utf8');
+    const lines = csv.replace(/^﻿/, '').trim().split('\r\n');
+    check('csv har rubrikrad med semikolon', lines[0].startsWith('Datum;Slutdatum;Start;Slut;Vattendrag;Swim'), lines[0].slice(0, 80));
+    check('csv börjar med BOM för Excel', csv.charCodeAt(0) === 0xfeff);
+    const fishRows = lines.slice(1).filter(l => /Gädda|Abborre|Karp|Mört|Braxen/.test(l));
+    check('en rad per fisk med decimalkomma', fishRows.length > 0 && fishRows.some(l => /;\d+,\d+;/.test(l)), fishRows[0]);
+    check('rekordlistans poster är inte med', !csv.includes('Rekordsjön'));
+    await page.click('[data-tab=idag]'); await W(300);
+    check('påminnelsen försvinner efter export', !(await page.textContent('#idag')).includes('Dags för säkerhetskopia'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Sällskap och fångstman'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Barnsjön'); await page.fill('#e_date', '2026-06-01');
+    await page.fill('#e_company', 'Ellen ,  Hugo');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '30'); await page.fill('.catchrow [data-k=angler]', 'Ellen');
+    await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=1 >> [data-k=species]', 'Karp'); await page.fill('.catchrow >> nth=1 >> [data-k=weight]', '10');
+    await page.click('#eSave'); await W(900);
+    await page.click('#list .card:has-text("Barnsjön")'); await W(500);
+    const v = await page.textContent('#viewSheet');
+    check('sällskapet visas i passet', v.includes('Med Ellen, Hugo'), v.slice(0, 300));
+    check('fångstmannen visas på fisken', v.includes('Fångad av Ellen'));
+    await page.goBack(); await W(300);
+    await page.click('[data-tab=rekord]'); await W(400);
+    const pb = await page.textContent('#pbTable');
+    check('andras fiskar räknas inte som personligt rekord', pb.includes('10 kg') && !pb.includes('30 kg'), pb.slice(0, 200));
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Barnsjön'); await page.fill('#lsCompany', 'Ellen'); await page.click('#lsGo'); await W(400);
+    await page.click('[data-ev=fish]'); await W(300);
+    check('välj fångstman i live-läget', (await page.$$('[data-lfang]')).length === 2);
+    await page.click('[data-lfang="Ellen"]'); await W(300);
+    check('fångstman vald', !!(await page.$('[data-lfang="Ellen"].primary')));
+    await page.click('#lfDone'); await page.click('#liveEnd'); await W(600);
+    check('fångstmannen följer med till formuläret', (await page.inputValue('.catchrow [data-k=angler]')) === 'Ellen' && (await page.inputValue('#e_company')) === 'Ellen');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Tacklebox med riggar'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('[data-tab=tackle]'); await W(300);
+    check('tom tacklebox', (await page.textContent('#tackle')).includes('Tackleboxen är tom'));
+    await page.click('#rigNew'); await page.fill('#rgName', 'Ronnie rig'); await page.fill('#rgHook', 'Curve Shank 6'); await page.fill('#rgLink', '20 cm stiff'); await page.fill('#rgLead', '3 oz'); await page.click('#rgSave'); await W(400);
+    check('riggen sparas med recept', (await page.textContent('#tackle')).includes('Krok: Curve Shank 6') && (await page.textContent('#tackle')).includes('Sänke: 3 oz'));
+    await page.click('#rigNew'); await page.fill('#rgName', 'ronnie RIG'); await page.click('#rgSave'); await W(300);
+    check('samma namn två gånger stoppas', (await page.$$('.rigcard')).length === 1);
+    await page.click('#rgCancel');
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Riggsjön'); await page.fill('#lsRods', '2'); await page.click('#lsGo'); await W(400);
+    await page.click('.rodchip >> nth=0'); await W(200);
+    check('riggen föreslås', (await page.$$eval('#rigList option', o => o.map(x => x.value))).includes('Ronnie rig'));
+    await page.fill('#reRig', 'Ronnie rig'); await page.dispatchEvent('#reRig', 'input'); await W(100);
+    check('receptet visas när riggen väljs', (await page.textContent('#reRec')).includes('Curve Shank 6'));
+    await page.click('#reOk'); await W(300);
+    await page.click('[data-ev=run]'); await W(200); await page.click('[data-rodpick] >> nth=0'); await W(300);
+    await page.click('#liveEnd'); await W(600); await page.click('#eSave'); await W(900);
+    await page.click('[data-tab=tackle]'); await W(300);
+    check('riggens statistik', (await page.textContent('.rigcard')).includes('1 pass · 1 runs'));
+    await page.click('[data-rigdel]'); await W(300);
+    check('riggen kan tas bort', (await page.textContent('#tackle')).includes('Tackleboxen är tom'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Mål för året efter årsskiftet'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
+    await ctx.clock.install({ time: new Date('2027-01-03T10:00:00') });
+    await setup(ctx, createDrive(), {});
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+    await page.goto(base + '/index.html'); await W(400);
+    if (await page.$('#welcome[open]')) await page.click('#wClose');
+    await page.click('[data-tab=sync]'); await page.setInputFiles('#importFile', FIX); await W(900);
+    await page.reload(); await W(500); if (await page.$('#welcome[open]')) { await page.click('#wClose'); await page.reload(); await W(500); }
+    await W(1200);
+    check('rutan för årets mål visas i januari', !!(await page.$('#mqDlg[open]')) && (await page.textContent('#mqBody')).includes('Mål för 2027'));
+    await page.fill('#glPass', '2'); await page.fill('#glFish', '5');
+    await page.fill('.glsp [data-gs=s]', 'Karp'); await page.fill('.glsp [data-gs=kg]', '20');
+    await page.fill('[data-gt]', 'Fiska ett nytt vatten'); await page.click('#glSave'); await W(500);
+    await page.click('[data-tab=idag]'); await W(400);
+    const g = await page.textContent('.goalcard');
+    check('målen visas på startsidan', g.includes('Mål för 2027') && g.includes('0 av 2') && g.includes('Karp över 20 kg') && g.includes('Fiska ett nytt vatten'), g);
+    await page.click('[data-goaltxt]'); await W(400);
+    check('eget mål kan bockas av', !!(await page.$('.goalrow.done [data-goaltxt]')));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Målsjön'); await page.fill('#e_date', '2027-01-02');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '21'); await page.click('#eSave'); await W(900);
+    await page.click('[data-tab=idag]'); await W(400);
+    const g2 = await page.textContent('.goalcard');
+    check('målen följs upp', g2.includes('1 av 2') && g2.includes('1 av 5') && g2.includes('21 kg ✓'), g2);
+    await page.reload(); await W(1500);
+    check('rutan visas inte igen', !(await page.$('#mqDlg[open]')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Omkrets på fisken'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', '2025-06-01');
