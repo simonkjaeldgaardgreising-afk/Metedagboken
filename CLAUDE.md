@@ -38,10 +38,11 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07x)
+## Läget nu (version 2026-12-07y)
 - Reggagränser: `REG_OFFICIAL` (Sportfiskarnas minimivikter från 2023-06-14, utan fredade och längdmätta arter) används när användaren inte sparat egna (`regSettings` ger `official:true`). Knappen `#regOfficial` fyller i dem för den som har egna.
 - Betesfälten har rensknapp: `.clrw` med `[data-clr]` (en gemensam klicklyssnare). Listfälten (datalist) är svåra att tömma i mobilen.
 - Sammanfattningen bredvid Mer om passet (`#eMoreTxt`) har knappar `[data-mfocus]` som öppnar och fokuserar fältet. Den ritas bara om när innehållet ändras.
+- Bild till fångst: `[data-newfish]` under passbilderna (`renderPhotos`) skapar en fisk med bilden. Tid och plats kommer från `E.phInfo` (sätts av `addBlob(b,hint)`).
 - Dubblettskydd i Hitta saknade pass: `fmCovered` räknar samma dag eller inom 6 timmar från passets tider (`fmWin`, nattpass utan slutdatum går över midnatt), plats från passet eller swimmet (`fmPassPos`). `fmMaybe` visar pass inom 2,5 dygn som möjlig dubblett.
 - Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. HEIC stöds inte. Miniatyrer laddas lat (`fmThumbs`, `fmImgUrl`; Google-bilder hämtas med `gfetch` och gäller en timme), större vy `fmBig`, sortering och årsfilter i `fmUi`.
 - Dela en fångst som bild: `openCatchCard(pid,cid,photoId)` och `drawCatch` (samma stil som `drawYear`, dialogen `#yrDlg`). Knappar `[data-cshare]` i passvyn och `#lbxShare` i albumet. Vattennamnet dolt som standard.

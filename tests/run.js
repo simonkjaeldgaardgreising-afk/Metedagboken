@@ -835,6 +835,12 @@ const scenarios = {
     check('nytt pass ifyllt från bilderna', await page.inputValue('#e_date') === '2023-05-10' && await page.inputValue('#e_start') === '05:40' && await page.inputValue('#e_end') === '07:10' && await page.inputValue('#e_water') === 'Testsjön',
       [await page.inputValue('#e_date'), await page.inputValue('#e_start'), await page.inputValue('#e_end'), await page.inputValue('#e_water')]);
     check('bilderna följer med', (await page.$$('#ePhotoList img, #editSheet .ph img, #editSheet [data-photo]')).length >= 2);
+    await page.fill('#e_target', 'Karp');
+    await page.click('#photoList [data-newfish] >> nth=1'); await W(300);
+    check('bild blir fångst med bildens klockslag', (await page.$$('.catchrow')).length === 1 && await page.inputValue('.catchrow [data-k=time]') === '07:10' && await page.inputValue('.catchrow [data-k=species]') === 'Karp',
+      [await page.inputValue('.catchrow [data-k=time]'), await page.inputValue('.catchrow [data-k=species]')]);
+    check('bilden flyttad till fisken', (await page.$$('#photoList .ph')).length === 1 && (await page.$$('.catchrow .cph img')).length === 1);
+    await page.fill('.catchrow [data-k=weight]', '13,2');
     await page.click('#eSave'); await W(1500);
     await page.click('[data-tab=sync]'); await page.click('#findMissing'); await W(300);
     const txt2 = await page.textContent('#fmBody');

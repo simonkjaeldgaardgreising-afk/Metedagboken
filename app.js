@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07y',punkter:['<b>Gör en bild till en fångst</b>: tryck + Fångst under en bild i passet. Då skapas en fisk med bilden och klockslaget när bilden togs. Fyll i art och vikt.']},
   {id:'2026-12-07x',punkter:['<b>Hitta saknade pass</b> hittar fler pass du redan har: nattpass räknas till morgonen efter, och bilder upp till 6 timmar före eller efter passet räknas till det. Finns ett pass några dagar ifrån på samma ställe frågar appen om det är samma tur.']},
   {id:'2026-12-07w',punkter:['<b>Förifyllda uppgifter går att ändra direkt</b>: tryck på till exempel Målart Karp bredvid Mer om passet, så öppnas fältet.']},
   {id:'2026-12-07v',punkter:['<b>Bete går att tömma</b>: tryck på krysset i fältet Bete om du inte minns vilket bete fisken tog.']},
@@ -3355,7 +3356,7 @@ function openMaskEdit(src,copy){
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eAddItem').onclick=()=>{maskCollect();const lastU=p.items[p.items.length-1]?.unit||'kg';p.items.push({id:uid(),bait:'',amount:null,unit:lastU});renderItems();const r=document.querySelectorAll('.itemrow');r[r.length-1]?.querySelector('input')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
-    for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f))}
+    for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
   if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Mäskningen togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
@@ -3620,7 +3621,7 @@ function openEdit(src,opt={}){
     const oneRod=(E.p.rods||[]).length===1?curSet(E.p.rods[0]).bait:'';
     E.p.catches.push({id:uid(),species:E.p.target||prevC?.species||'',count:1,length:null,weight:null,time:E.p.date===todayStr()?hhmm():'',bait:oneRod||lastBait});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
-    for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f))}
+    for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
   if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Passet togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
@@ -3629,7 +3630,7 @@ function openEdit(src,opt={}){
   ['e_spot','e_water'].forEach(i=>$('#'+i).addEventListener('change',()=>rodsLastBtn()));
   const ch=sh.querySelector('.chart');if(ch&&p.weather)drawChart(ch,p);
 }
-async function addBlob(b){const id=uid();E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));E.p.photos.push(id)}
+async function addBlob(b,h){const id=uid();E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));E.p.photos.push(id);if(h&&h.date)(E.phInfo||(E.phInfo={}))[id]=h}
 function showHint(){
   if(!E)return;(E.collect||collect)();
   const el=$('#photoHint');const p=E.p;
@@ -3755,7 +3756,13 @@ function renderPhotos(){
   const el=$('#photoList');
   const cs=(E.p.catches||[]).filter(c=>c.species||c.weight!=null||c.length!=null);
   const sel=id=>cs.length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk"><option value="">Passbild</option>${cs.map(c=>`<option value="${esc(c.id)}">→ ${catchTxt(c)}</option>`).join('')}</select>`:'';
-  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${sel(id)}</div>`).join('');
+  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>${sel(id)}</div>`).join('');
+  el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=(E.phInfo||{})[id],[d,tm]=(h&&h.date||'').split(' ');
+    const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
+    if(d&&passDays(E.p).length>1&&passDays(E.p).includes(d))c.date=d;
+    if(h&&h.lat!=null&&gpsMode(E.p))c.pos={lat:h.lat,lon:h.lon};
+    E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[id]);E.p.catches.push(c);renderCatches();renderPhotos();
+    const r=[...document.querySelectorAll('.catchrow')].pop();r?.scrollIntoView({block:'center'});r?.querySelector('[data-k=weight]')?.focus();toast('Ny fångst med bilden. Fyll i art och vikt.')});
   el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
   el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
@@ -4231,7 +4238,7 @@ async function fmCreate(c){
   const st=$('#gpStatus'),L=c.items.slice(0,20);
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
-      await addBlob(await shrink(b));E.hints.push({date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})});renderPhotos()}catch{}}
+      const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);renderPhotos()}catch{}}
   if(st)st.textContent=`${E?E.p.photos.length:0} bild${E&&E.p.photos.length===1?'':'er'} från turen. Fyll i fångsten och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}`;
   if(!p.water)toast('Skriv in vilket vatten det var');
 }
