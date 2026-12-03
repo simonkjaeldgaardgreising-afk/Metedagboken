@@ -1,6 +1,6 @@
 {
-/* Skriv in ditt Google Client ID här för att slippa ange det på varje enhet. */
-/* Dropbox app key och Microsoft (OneDrive) client ID. Tomma = alternativet visas inte för användarna. */
+/* Google Client ID står i GOOGLE_CLIENT_ID längre ner (efter NYHETER). Dropbox app key och Microsoft (OneDrive) client ID står här under. */
+/* Tomma = alternativet visas inte för användarna. */
 const DROPBOX_APP_KEY='xji7m9mcuhyg1tb';
 const ONEDRIVE_CLIENT_ID='';
 /* =====================================================================
@@ -25,6 +25,10 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07d',punkter:[
+    '<b>Kartan utan nät</b>: kartbilder du har tittat på sparas i appen, så att swimkartan syns även vid vattnet utan täckning. Öppna gärna kartan över vattnet hemma innan du åker.',
+    'Rättat hjälptexten för Google-synk.',
+  ]},
   {id:'2026-12-07c',punkter:[
     '<b>Vattenföring dagarna före</b>: i rinnande vatten visas flödet för varje dag före passet, och om det steg eller sjönk inför passet. Det syns också när du startar ett pass.',
     'Fiskar du i en å eller älv där SMHI mäter flödet får du ett tips i passet om att koppla vattnet till mätstationen.',

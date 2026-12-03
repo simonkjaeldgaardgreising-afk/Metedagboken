@@ -1,7 +1,9 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-07c';
+const VERSION = '2026-12-07d';
 const CACHE = 'metedagboken-' + VERSION;
+const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
+const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
 const CORE = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png'];
 
 self.addEventListener('install', e => {
@@ -18,7 +20,12 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  // Inloggning, synk, väder och kartbilder går alltid direkt mot nätet
+  // Kartbilder: från nätet när det går (och sparas), annars från cachen
+  if (/(^|\.)arcgisonline\.com$|(^|\.)tile\.openstreetmap\.org$/.test(url.hostname) && /\/tile\/|\.png$/.test(url.pathname)) {
+    e.respondWith(tile(req));
+    return;
+  }
+  // Inloggning, synk och väder går alltid direkt mot nätet
   if (/googleapis\.com|accounts\.google\.com|googleusercontent\.com|open-meteo\.com|arcgisonline\.com|openstreetmap\.org/.test(url.hostname)) return;
 
   // Själva sidan: nätet först, cachen om man är offline
@@ -49,3 +56,26 @@ self.addEventListener('fetch', e => {
     })));
   }
 });
+
+/* Kartrutor hämtas med CORS så att de kan sparas utan att ta orimligt mycket plats.
+   Bara rutor du faktiskt tittat på sparas, inga hela områden laddas ner i förväg. */
+let tilePuts = 0;
+async function tile(req) {
+  const c = await caches.open(TILES);
+  try {
+    const res = await fetch(req.url, { mode: 'cors', credentials: 'omit' });
+    if (res.ok) {
+      c.put(req.url, res.clone()).then(() => { if (++tilePuts % 100 === 0) trimTiles(c); }).catch(() => {});
+      return res;
+    }
+    return (await c.match(req.url)) || res;
+  } catch (err) {
+    const hit = await c.match(req.url);
+    if (hit) return hit;
+    try { return await fetch(req); } catch (e2) { return new Response('', { status: 504 }); }
+  }
+}
+async function trimTiles(c) {
+  const keys = await c.keys();
+  for (let i = 0; i < keys.length - TILE_MAX; i++) await c.delete(keys[i]);
+}

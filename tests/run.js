@@ -165,8 +165,14 @@ const scenarios = {
     const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
     await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(700);
     await page.click('#syncPill'); await W(2500);
+    const TILE = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/12/1100/2200';
+    await ctx.route(/arcgisonline/, r => r.fulfill({ status: 200, contentType: 'image/png', headers: { 'Access-Control-Allow-Origin': '*' }, body: PNG }));
+    const tileLen = () => page.evaluate(u => fetch(u).then(r => r.ok ? r.arrayBuffer().then(b => b.byteLength) : 0).catch(() => -1), TILE);
+    check('kartruta hämtas via appen', await tileLen() === PNG.length); await W(300);
+    check('kartrutan sparas i appens cache', await page.evaluate(u => caches.open('mdb-kartrutor').then(c => c.match(u)).then(m => !!m), TILE));
     await ctx.setOffline(true); await page.reload(); await W(900);
     check('appen öppnas utan nät', (await page.textContent('h1')) === 'Metedagboken');
+    check('sedd kartruta finns utan nät', await tileLen() === PNG.length);
     await page.click('#newBtn'); await page.fill('#e_water', 'Offlinesjön'); await page.click('#eSave'); await W(800);
     check('väntande ändring visas', (await page.textContent('#syncTxt')).includes('väntar'));
     await ctx.setOffline(false); await W(4000);
@@ -249,7 +255,7 @@ const scenarios = {
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
     { const t = await page.textContent('#welcome');
-      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('Vattenföring') && t.includes('Mitt fiskeår') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('Vattenföring') && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
     await page.click('#wClose'); await W(300);
     await page.click('[data-tab=installn]'); await page.click('#pNews'); await W(200);
     check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));
