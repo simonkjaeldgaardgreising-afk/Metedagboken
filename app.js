@@ -27,7 +27,7 @@ const VALKOMMEN={
 const NYHETER=[
   {id:'2026-12-07i',punkter:[
     '<b>Inget avbrott när en ny version kommer</b>: passet du skriver sparas löpande som utkast, även bilderna. Om sidan laddas om (ny version eller telefonen stänger appen i bakgrunden) öppnas formuläret igen med allt ifyllt. Nyheterna visas först när du har sparat eller stängt.',
-    'Live-läget öppnas igen efter omladdning om det var öppet.',
+    'Ett pågående livepass öppnas igen efter omladdning om det var öppet.',
     '<b>Tidigare platser</b>: när du väljer position på kartan visas platser du använt förut som prickar och som knappar under kartan. Tryck på en för att välja den igen. I dialogen Var låg betet? visas tidigare fisk, utlägg och mäskningar i samma vatten.'
   ]},
   {id:'2026-12-07h',punkter:[
