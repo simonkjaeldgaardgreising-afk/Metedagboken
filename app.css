@@ -858,3 +858,10 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .wpn{color:var(--mute);font-size:13px}
 #editSheet img[data-photo]{cursor:zoom-in}
 .phbox{z-index:2100}
+.people{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:400}
+.people input{flex:1 1 10em;min-width:8em}
+.pchips{display:contents}
+.pchip{display:inline-flex;align-items:center;gap:2px;padding:3px 4px 3px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:15px}
+.pchip button{border:0;background:none;color:var(--mute);font-size:14px;min-width:30px;min-height:30px;padding:0;cursor:pointer}
+.pquick{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+.pquick:empty{display:none}

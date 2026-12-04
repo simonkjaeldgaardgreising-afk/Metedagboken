@@ -1080,7 +1080,17 @@ const scenarios = {
     await page.click('[data-lfang="Ellen"]'); await W(300);
     check('fångstman vald', !!(await page.$('[data-lfang="Ellen"].primary')));
     await page.click('#lfDone'); await page.click('#liveEnd'); await W(600);
-    check('fångstmannen följer med till formuläret', (await page.inputValue('.catchrow [data-k=angler]')) === 'Ellen' && (await page.inputValue('#e_company')) === 'Ellen');
+    check('fångstmannen följer med till formuläret', (await page.inputValue('.catchrow [data-k=angler]')) === 'Ellen' && (await page.textContent('#e_companyBox .pchips')) .includes('Ellen'));
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await page.click('#newBtn'); await W(300); if (await page.isVisible('#eMore')) await page.click('#eMore');
+    check('snabbknappar för sällskap', !!(await page.$('#e_companyBox [data-padd="Ellen"]')) && !!(await page.$('#e_companyBox [data-padd="Hugo"]')));
+    await page.click('#e_companyBox [data-padd="Ellen"]'); await page.click('#e_companyBox [data-padd="Hugo"]');
+    await page.fill('#e_company', 'Sara,'); await W(100);
+    check('flera i sällskapet', (await page.$$('#e_companyBox .pchip')).length === 3 && (await page.inputValue('#e_company')) === '');
+    await page.click('#e_companyBox [data-prm="0"]');
+    check('ta bort ur sällskapet', (await page.textContent('#e_companyBox .pchips')) === 'Hugo✕Sara✕', await page.textContent('#e_companyBox .pchips'));
+    await page.fill('#e_water', 'Barnsjön'); await page.fill('#e_date', '2026-06-02'); await page.click('#eSave'); await W(900);
+    check('sällskapet sparas', (await idbAll(page, 'passes')).some(x => x.date === '2026-06-02' && x.company === 'Hugo, Sara'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Tacklebox med riggar'(b, base) {

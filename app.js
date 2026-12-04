@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08j',punkter:['Sällskap: lägg till flera personer. Välj eller skriv ett namn så läggs det till, och ta bort med krysset. De du fiskat med oftast visas som knappar. Gäller både i passet och när du startar ett pass.']},
   {id:'2026-12-08i',punkter:['Hitta saknade pass: när du sparat eller stängt ett pass som du skapat från listan kommer du tillbaka till listan, på samma ställe. Turen du just gjorde klar är borta.']},
   {id:'2026-12-08h',punkter:['Tryck på en bild i passformuläret för att se den större, till exempel för att se vilket swim den togs vid. Bläddra mellan passets bilder med pilarna eller genom att svepa. Tiden när bilden togs visas under.']},
   {id:'2026-12-08g',punkter:['<b>Hitta saknade pass minns listan</b>: förslagen finns kvar tills du gått igenom dem, även om appen stängs. Nya bilder läggs till i listan. Turer du avfärdat kommer inte tillbaka, även om du väljer bilderna igen i en annan uppsättning.']},
@@ -2706,7 +2707,7 @@ function openLiveStart(){
       <label class="w2">Metod<input id="lsMethod" value="${esc(last?.method||'')}"></label>
       <label>Fisketyp<select id="lsMode">${Object.entries(MODES).map(([k,t])=>`<option value="${k}"${suggestMode(last?.water||'')===k?' selected':''}>${t}</option>`).join('')}</select></label>
       <label>Antal spön<input id="lsRods" type="number" min="0" max="20" inputmode="numeric" value="${last?.rods?.length||0}"></label>
-      <label class="w2">Sällskap<input id="lsCompany" list="peopleList" placeholder="Vilka fiskar du med?"></label></div>
+      <label class="w2">Sällskap${peopleBox('lsCompany','Vilka fiskar du med?')}</label></div>
     <p class="sub" id="lsRodsTxt" style="margin:4px 0 0"></p>
     <div id="lsRecent" class="lsrecent"></div>
     <div class="row wbtns"><button type="button" class="btn" id="lsNav">🧭 Hitta tillbaka</button><button type="button" class="btn" id="lsCancel">Avbryt</button><button type="button" class="btn primary" id="lsGo">▶ Starta</button></div>`;
@@ -2716,12 +2717,13 @@ function openLiveStart(){
   const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=()=>{if(!$('#lsMode').dataset.user)$('#lsMode').value=suggestMode($('#lsWater').value.trim());sw()};$('#lsMode').onchange=()=>{$('#lsMode').dataset.user='1'};$('#lsSpot').onchange=rec;sw();
   $('#lsCancel').onclick=()=>d.close();
   $('#lsNav').onclick=()=>openNav($('#lsWater').value.trim());
+  bindPeople('lsCompany','');
   $('#lsGo').onclick=async()=>{const w=$('#lsWater').value.trim();if(!w){toast('Ange vattendrag');return}
     const sp=$('#lsSpot').value.trim(),sw0=findSwim(w,sp),prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];
     const now=new Date().toISOString();
     const p={id:uid(),date:todayStr(),dateEnd:'',start:hhmm(),end:'',water:w,spot:sp,target:$('#lsTarget').value.trim(),method:$('#lsMethod').value.trim(),
       lat:sw0&&sw0.lat!=null?+sw0.lat:prev?prev.lat:null,lon:sw0&&sw0.lon!=null?+sw0.lon:prev?prev.lon:null,notes:'',photos:[],catches:[],events:[],live:{started:now},createdAt:now};
-    {const co=$('#lsCompany').value.split(',').map(x=>x.trim()).filter(Boolean).join(', ');if(co)p.company=co}
+    {const co=peopleVal('lsCompany');if(co)p.company=co}
     const mode=$('#lsMode').value,nr=Math.max(0,Math.min(20,parseInt($('#lsRods').value)||0));if(mode)p.mode=mode;
     if(nr){const L=lastRods(w,sp);p.rods=L&&L.rods.length===nr?L.rods:Array.from({length:nr},(_,i)=>newRod(mode,i,nr))}
     await liveSave(p);autoSync();d.close();render();openLive()};
@@ -2991,6 +2993,27 @@ function bindBackup(){const g=$('#bkGo');if(g)g.onclick=()=>setTab('sync');const
 const companyList=p=>(p.company||'').split(',').map(s=>s.trim()).filter(Boolean);
 function peopleNames(){const m=new Map();for(const p of passes){for(const n of companyList(p))m.set(n,(m.get(n)||0)+1);for(const c of p.catches||[])if(c.angler)m.set(c.angler,(m.get(c.angler)||0)+1)}
   return [...m.entries()].sort((a,b)=>b[1]-a[1]).map(([n])=>n)}
+/* Sällskap som namnlappar: välj eller skriv ett namn så läggs det till (flera går), ✕ tar bort. Vanliga namn som snabbknappar.
+   Fältet (#id) används bara för att lägga till; peopleVal(id) ger alla namn, även det som står kvar i fältet. */
+const peopleBox=(id,ph)=>`<span class="people" id="${id}Box"><span class="pchips"></span><input id="${id}" list="peopleList" placeholder="${ph}" autocomplete="off"><span class="pquick"></span></span>`;
+const pSplit=s=>(s||'').split(',').map(x=>x.trim()).filter(Boolean);
+function peopleVal(id){const box=$('#'+id+'Box'),inp=$('#'+id);if(!box)return pSplit(inp?.value).join(', ');
+  const out=[];for(const n of [...(box._names||[]),...pSplit(inp.value)])if(!out.some(x=>x.toLowerCase()===n.toLowerCase()))out.push(n);return out.join(', ')}
+function bindPeople(id,initial){const box=$('#'+id+'Box'),inp=$('#'+id);if(!box)return;box._names=pSplit(initial);
+  const fire=()=>inp.dispatchEvent(new Event('change',{bubbles:true}));
+  const draw=()=>{const N=box._names;
+    box.querySelector('.pchips').innerHTML=N.map((n,i)=>`<span class="pchip">${esc(n)}<button type="button" data-prm="${i}" aria-label="Ta bort ${esc(n)}">✕</button></span>`).join('');
+    const q=peopleNames().filter(n=>!N.some(x=>x.toLowerCase()===n.toLowerCase())).slice(0,5);
+    box.querySelector('.pquick').innerHTML=q.map(n=>`<button type="button" class="btn small" data-padd="${esc(n)}">+ ${esc(n)}</button>`).join('');
+    inp.placeholder=N.length?'Lägg till fler':inp.dataset.ph};
+  inp.dataset.ph=inp.placeholder;
+  const take=()=>{const add=pSplit(inp.value);if(!add.length)return;for(const n of add)if(!box._names.some(x=>x.toLowerCase()===n.toLowerCase()))box._names.push(n);inp.value='';draw();fire()};
+  inp.addEventListener('input',e=>{if(e.inputType==='insertReplacementText'||!e.inputType||/,\s*$/.test(inp.value))take()});
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&inp.value.trim()){e.preventDefault();take()}});
+  inp.addEventListener('blur',take);
+  box.addEventListener('click',e=>{const rm=e.target.closest('[data-prm]'),ad=e.target.closest('[data-padd]');if(!rm&&!ad)return;e.preventDefault();
+    if(rm)box._names.splice(+rm.dataset.prm,1);else box._names.push(ad.dataset.padd);draw();fire()});
+  draw()}
 function fillPeopleList(){const d=$('#peopleList');if(d)d.innerHTML=peopleNames().map(n=>`<option value="${esc(n)}">`).join('')}
 /* ---------- tacklebox: riggrecept ----------
    En post (kind 'settings', id settings-rigs) med riggar {id,name,hook,hooklink,lead,notes}. Namnen föreslås när du väljer rigg på ett spö. */
@@ -3593,7 +3616,7 @@ function openEdit(src,opt={}){
       <label>Slut<input id="e_end" type="time" value="${esc(p.end)}"></label>
       <label class="x${A(p.target)}">Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
       <label class="x${A(p.method)}">Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
-      <label class="w2${A(p.company)}">Sällskap<input id="e_company" list="peopleList" value="${esc(p.company||'')}" placeholder="Vilka fiskade du med? t.ex. Ellen, Hugo"></label>
+      <label class="w2${A(p.company)}">Sällskap${peopleBox('e_company','Vilka fiskade du med?')}</label>
     </div>
     <div class="moreline"><button type="button" class="btn small" id="eMore">Mer om passet</button><span class="sub" id="eMoreTxt"></span></div>
     <fieldset id="ePlace"${simple&&p.lat!=null&&!fresh?' class="collapsed"':''}><legend>Plats</legend>
@@ -3622,6 +3645,7 @@ function openEdit(src,opt={}){
   </form>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack();
+  bindPeople('e_company',p.company);
   $('#eForm').onsubmit=e=>{e.preventDefault();save()};
   $('#eSave').onclick=save;
   ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches()}));
@@ -3633,7 +3657,7 @@ function openEdit(src,opt={}){
   $('#eMore').onclick=()=>{$('#eForm').classList.add('more');setTimeout(()=>map&&map.invalidateSize(),50)};
   $('#ePlaceEdit').onclick=()=>{$('#ePlace').classList.remove('collapsed');setTimeout(()=>{if(map){map.invalidateSize();if(E.p.lat!=null)map.setView([E.p.lat,E.p.lon],Math.max(map.getZoom?.()||0,13))}},60)};
   const moreTxt=()=>{const el=$('#eMoreTxt');if(!el||!E)return;const v=i=>($('#'+i)?.value||'').trim();
-    const parts=[v('e_target')&&['e_target','Målart '+v('e_target')],v('e_method')&&['e_method',v('e_method')],v('e_company')&&['e_company','Med '+v('e_company')],(E.p.rods||[]).length&&['',`${E.p.rods.length} ${E.p.rods.length===1?'spö':'spön'}`]].filter(Boolean);
+    const parts=[v('e_target')&&['e_target','Målart '+v('e_target')],v('e_method')&&['e_method',v('e_method')],peopleVal('e_company')&&['e_company','Med '+peopleVal('e_company')],(E.p.rods||[]).length&&['',`${E.p.rods.length} ${E.p.rods.length===1?'spö':'spön'}`]].filter(Boolean);
     const key=JSON.stringify(parts);if(el.dataset.key===key)return;el.dataset.key=key;
     el.innerHTML=parts.map(([id,t])=>id?`<button type="button" class="mfocus" data-mfocus="${id}" title="Ändra">${esc(t)}</button>`:esc(t)).join(' · ')};
   $('#eMoreTxt').onclick=e=>{const b=e.target.closest('[data-mfocus]');if(!b)return;$('#eMore').onclick();const i=$('#'+b.dataset.mfocus);if(i){i.focus();i.select?.()}};
@@ -3740,7 +3764,7 @@ async function geoSearch(){
 function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   collectRods();
-  {const co=$('#e_company');if(co){const v=co.value.split(',').map(x=>x.trim()).filter(Boolean).join(', ');if(v)p.company=v;else delete p.company}}
+  {if($('#e_company')){const v=peopleVal('e_company');if(v)p.company=v;else delete p.company}}
   Object.assign(p,{water:v('e_water'),spot:v('e_spot'),date:v('e_date'),dateEnd:v('e_dateEnd')>v('e_date')?v('e_dateEnd'):'',start:v('e_start'),end:v('e_end'),target:v('e_target'),method:v('e_method'),waterTemp:num(v('e_wtemp')),wxNote:v('e_wxnote'),notes:$('#e_notes').value,lat:num(v('e_lat')),lon:num(v('e_lon'))});
   document.querySelectorAll('.catchrow').forEach(r=>{const c=p.catches.find(x=>x.id===r.dataset.id);if(!c)return;const g=k=>r.querySelector(`[data-k=${k}]`);
     Object.assign(c,{species:g('species').value.trim(),count:Math.max(1,parseInt(g('count').value)||1),length:num(g('length').value),weight:num(g('weight').value),girth:num(g('girth').value),time:g('time').value,date:g('cdate')?g('cdate').value:'',bait:g('bait').value.trim(),notes:g('notes').value.trim()});
