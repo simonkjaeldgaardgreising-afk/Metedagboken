@@ -818,8 +818,11 @@ const scenarios = {
     const txt = await page.textContent('#fmBody');
     check('nattpass utan slutdatum täcker morgonbilder', txt.includes('1 har redan pass') && (await page.$$('.fmcard')).length === 1, txt.slice(0, 500));
     check('pass dagen innan visas som möjlig dubblett', txt.includes('Du har ett pass 10 sep 2024 vid Nattsjön') && txt.includes('Samma tur, har redan pass'), txt.slice(0, 700));
-    await page.click('.fmcard [data-fmskip]'); await W(200);
-    check('samma tur avfärdas', !(await page.$('.fmcard')));
+    await page.click('.fmcard [data-fmadd]'); await W(1500);
+    check('lägg bilderna i det befintliga passet', await page.inputValue('#e_date') === '2024-09-10' && (await page.$$('#photoList .ph')).length === 1 && (await page.textContent('#gpStatus')).includes('1 bild från turen lades till'), await page.textContent('#gpStatus'));
+    await page.click('#eSave'); await W(1500);
+    check('turen borta och tillbaka i listan', await page.$eval('#fmDlg', d => d.open) && !(await page.$('.fmcard')));
+    check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Hitta saknade pass i bilder'(b, base) {
