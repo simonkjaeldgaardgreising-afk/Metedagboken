@@ -370,6 +370,13 @@ const scenarios = {
     check('tryck på fält visar detaljer', (await page.textContent('#wInfo')).includes('jun'), await page.textContent('#wInfo'));
     await W(400);
     check('Storfiskregistret används i specimenläget', (await page.textContent('#wheel')).includes('Sportfiskarnas Storfiskregistret') && await page.isChecked('#wsfr'));
+    await page.click('.wwins li[data-wsp="1"]'); await W(150);
+    check('art lyser upp i hjulet', await page.$eval('.wring[data-wr="1"]', e => e.classList.contains('on') && getComputedStyle(e.querySelector('.wseg')).fill === 'rgb(255, 45, 45)') && !!(await page.$('.wsvg.hl')) && !(await page.$('.wring[data-wr="0"].on')));
+    await page.click('.wwins li[data-wsp="1"]'); await W(150);
+    check('nytt tryck släcker', !(await page.$('.wsvg.hl')) && !(await page.$('.wring.on')));
+    await page.click('.wwins li[data-wsp="0"]'); await W(150);
+    await page.click('.wh3'); await W(150);
+    check('tryck utanför släcker', !(await page.$('.wsvg.hl')) && !(await page.$('.wwins li.on')));
     check('länk till Bli medlem', !!(await page.$('.sfrjoin a[href="https://www.sportfiskarna.se/medlem/bli-medlem/"]')));
     await page.click('.wseg[data-ws="0"][data-wk="8"]'); await W(150);
     check('detaljer visar reggor från registret', /Storfiskregistret: \d+ reggor/.test(await page.textContent('#wInfo')), await page.textContent('#wInfo'));

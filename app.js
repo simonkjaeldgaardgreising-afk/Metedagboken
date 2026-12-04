@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08b',punkter:['<b>Lys upp en art i säsongshjulet</b>: tryck på arten i listan bredvid hjulet, eller i dess ring, så lyser den rött och de andra tonas ner. Tryck igen eller utanför för att släcka.']},
   {id:'2026-12-08a',punkter:['<b>Säsongshjulet lär sig av Storfiskregistret</b>: i läget Specimenfiske bygger hjulet nu på när storfiskarna faktiskt registrerats de senaste 20 åren, för hela Sverige eller ditt län. Datan används med tillstånd från Sportfiskarna. Rutan Storfiskregistret slår av det.']},
   {id:'2026-12-07z',punkter:['<b>Ny meny i mobilen</b>: menyn ligger nu längst ner där tummen når. Idag, Pass och Statistik finns direkt, resten under Mer. Den stora plusknappen i mitten startar ett nytt pass.','Sidhuvudet är mycket smalare, så mer av dagboken får plats. Antal pass och fångster står nu under datumet på Idag.','På datorn är allt som förut.']},
   {id:'2026-12-07y',punkter:['<b>Gör en bild till en fångst</b>: tryck + Fångst under en bild i passet. Då skapas en fisk med bilden och klockslaget när bilden togs. Fyll i art och vikt.']},
@@ -831,14 +832,15 @@ function renderWheel(){
   const arc=(r0,r1,a0,a1)=>{const[p1x,p1y]=pt(r1,a0),[p2x,p2y]=pt(r1,a1),[p3x,p3y]=pt(r0,a1),[p4x,p4y]=pt(r0,a0),lg=a1-a0>Math.PI?1:0;return `M${p1x} ${p1y}A${r1} ${r1} 0 ${lg} 1 ${p2x} ${p2y}L${p3x} ${p3y}A${r0} ${r0} 0 ${lg} 0 ${p4x} ${p4y}Z`};
   const col=mode==='spec'?'var(--fly)':'var(--lake2)';
   let g='';
-  D.forEach((d,i)=>{const r0=R0+i*band+1.5,r1=R0+(i+1)*band-1.5;
+  const hl=D.findIndex(d=>d.s===ui.wSp);
+  D.forEach((d,i)=>{const r0=R0+i*band+1.5,r1=R0+(i+1)*band-1.5;g+=`<g class="wring${i===hl?' on':''}" data-wr="${i}">`;
     for(let k=0;k<HALF;k++){const v=d.sc[k]/d.mx,op=(.06+.94*Math.pow(v,1.6)).toFixed(3),a0=ang(k)+.004,a1=ang(k+1)-.004;
       g+=`<path d="${arc(r0,r1,a0,a1)}" fill="${col}" fill-opacity="${op}" data-ws="${i}" data-wk="${k}" class="wseg${ui.wSel&&ui.wSel[0]===i&&ui.wSel[1]===k?' sel':''}"/>`;
       if(d.eff[k]<3)g+=`<path d="${arc(r0,r1,a0,a1)}" fill="url(#whatch)" pointer-events="none"/>`}
-    const [lx,ly]=pt((r0+r1)/2,ang(0));g+=`<text x="${lx}" y="${(+ly+4).toFixed(1)}" text-anchor="middle" class="wsp">${esc(d.s)}</text>`});
+    const [lx,ly]=pt((r0+r1)/2,ang(0));g+=`<text x="${lx}" y="${(+ly+4).toFixed(1)}" text-anchor="middle" class="wsp">${esc(d.s)}</text></g>`});
   /* toppfönster som bågar utanför ringarna */
   D.forEach((d,i)=>{for(const [a,b] of d.wins){const len=((b-a+HALF)%HALF)+1;if(len>=HALF)continue;const r=R1+8+i*5;const a0=ang(a)+.01,a1=ang(a+len)-.01;const[x0,y0]=pt(r,a0),[x1,y1]=pt(r,a1);
-    g+=`<path d="M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" opacity="${(1-i*.12).toFixed(2)}"/>`}});
+    g+=`<path d="M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" opacity="${(1-i*.12).toFixed(2)}" class="wwin${i===hl?' on':''}" data-wr="${i}"/>`}});
   /* månader */
   for(let m=0;m<12;m++){const a=ang(m*2);const[x0,y0]=pt(R0-4,a),[x1,y1]=pt(R1+40,a);g+=`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="var(--line)" stroke-width="1"/>`;
     const[tx,ty]=pt(R1+52,ang(m*2+1));g+=`<text x="${tx}" y="${(+ty+5).toFixed(1)}" text-anchor="middle" class="wmon">${MON[m]}</text>`}
@@ -849,13 +851,16 @@ function renderWheel(){
   const nowBest=D.filter(d=>d.wins.some(([a,b])=>((nk-a+HALF)%HALF)<=((b-a+HALF)%HALF))).map(d=>d.s);
   const nextTxt=(()=>{if(nowBest.length)return '';let best=null;for(const d of D)for(const [a] of d.wins){const w=((a-nk+HALF)%HALF);if(w>0&&(!best||w<best.w))best={w,s:d.s}}return best?`${esc(best.s)} om ${Math.max(1,Math.round(best.w*15.2/7))} v`:''})();
   const center=`<text x="${c}" y="${c-16}" text-anchor="middle" class="wc1">Nu</text>${nowBest.length?nowBest.slice(0,3).map((s,i)=>`<text x="${c}" y="${c+10+i*24}" text-anchor="middle" class="wc2">${esc(s)}</text>`).join(''):`<text x="${c}" y="${c+6}" text-anchor="middle" class="wc3">Inget toppfönster</text><text x="${c}" y="${c+28}" text-anchor="middle" class="wc3">${nextTxt?'Nästa: '+nextTxt:''}</text>`}`;
-  const svg=`<svg viewBox="0 0 ${S} ${S}" class="wsvg" role="img" aria-label="Säsongshjul"><defs><pattern id="whatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="7" fill="var(--card)" opacity=".35"/></pattern></defs>${g}${center}</svg>`;
-  const winTxt=D.map(d=>{const w=d.wins.filter(([a,b])=>((b-a+HALF)%HALF)+1<HALF);return `<li><b>${esc(d.s)}</b>${mode==='spec'?`<span class="sub"> · stor = ${d.lim?`minst ${fmt(d.lim.kg,3)} kg (${d.lim.how})`:'ingen vikt loggad'}</span>`:''}<br>${w.length?w.map(([a,b])=>`${segLbl(a)}–${segLbl(b,true)}`).join(', '):'Jämnt över året'}${d.tot<10?` <span class="sub">· ${d.sfr?`mest Storfiskregistret (${d.sfr.n} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''})`:'mest tumregler'}, få egna pass</span>`:''}</li>`}).join('');
+  const svg=`<svg viewBox="0 0 ${S} ${S}" class="wsvg${hl>=0?' hl':''}" role="img" aria-label="Säsongshjul"><defs><pattern id="whatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="7" fill="var(--card)" opacity=".35"/></pattern></defs>${g}${center}</svg>`;
+  const winTxt=D.map((d,i)=>{const w=d.wins.filter(([a,b])=>((b-a+HALF)%HALF)+1<HALF);return `<li data-wsp="${i}" class="${i===hl?'on':''}" role="button" tabindex="0" aria-pressed="${i===hl}"><b>${esc(d.s)}</b>${mode==='spec'?`<span class="sub"> · stor = ${d.lim?`minst ${fmt(d.lim.kg,3)} kg (${d.lim.how})`:'ingen vikt loggad'}</span>`:''}<br>${w.length?w.map(([a,b])=>`${segLbl(a)}–${segLbl(b,true)}`).join(', '):'Jämnt över året'}${d.tot<10?` <span class="sub">· ${d.sfr?`mest Storfiskregistret (${d.sfr.n} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''})`:'mest tumregler'}, få egna pass</span>`:''}</li>`}).join('');
   const sfrNote=mode==='spec'&&sfrOn()&&SFR?`<p class="sub">Grunddata: ${esc(SFR.kalla)}, ${SFR.n.toLocaleString('sv-SE')} registreringar ${esc(SFR.fran.slice(0,4))}–${esc(SFR.till.slice(0,4))}. Tack till alla som reggar sina fiskar!</p><p class="sfrjoin">Inte medlem i Sportfiskarna? Medlemskapet stöttar fiskevården och Storfiskregistret. <a href="https://www.sportfiskarna.se/medlem/bli-medlem/" target="_blank" rel="noopener">Bli medlem</a></p>`:'';
   el.innerHTML=head+`<div class="wgrid"><div>${svg}</div><div><h3 class="wh3">${mode==='spec'?'Storfiskfönster':'Bästa perioder'}</h3><ul class="wwins">${winTxt}</ul>
-    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på ett fält för detaljer.</p>${sfrNote}<div id="wInfo"></div></div></div>`;
+    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på en art för att lysa upp den, och på ett fält för detaljer.</p>${sfrNote}<div id="wInfo"></div></div></div>`;
   bindWheel(D,mode);
 }
+/* tryck utanför arterna i säsongshjulet släcker markeringen */
+document.addEventListener('click',e=>{if(ui.wSp==null||e.target.closest('.wwins li[data-wsp],.wseg'))return;ui.wSp=null;const W=$('#wheel');if(!W)return;
+  W.querySelector('.wsvg')?.classList.remove('hl');W.querySelectorAll('.on[data-wr],.on[data-wsp]').forEach(x=>{x.classList.remove('on');if(x.dataset.wsp)x.setAttribute('aria-pressed',false)})});
 function bindWheel(D,mode){
   $('#wheel').querySelectorAll('[data-wmode]').forEach(b=>b.onclick=()=>{prefs.wheel=b.dataset.wmode;savePrefs();ui.wSel=null;renderWheel()});
   const ww=$('#wwater');if(ww)ww.onchange=e=>{ui.wWater=e.target.value;ui.wSel=null;renderWheel()};
@@ -863,10 +868,15 @@ function bindWheel(D,mode){
   const wf=$('#wsfr');if(wf)wf.onchange=e=>{prefs.wheelSfr=e.target.checked;savePrefs();renderWheel()};
   const wl=$('#wlan');if(wl)wl.onchange=e=>{prefs.wheelLan=e.target.value;savePrefs();renderWheel()};
   if(!D)return;
+  const lite=i=>{const s=D[i]&&D[i].s;ui.wSp=ui.wSp===s?null:s;const on=ui.wSp!=null;const W=$('#wheel');
+    W.querySelector('.wsvg').classList.toggle('hl',on);
+    W.querySelectorAll('[data-wr]').forEach(x=>x.classList.toggle('on',on&&+x.dataset.wr===i));
+    W.querySelectorAll('[data-wsp]').forEach(x=>{const o=on&&+x.dataset.wsp===i;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o)})};
+  $('#wheel').querySelectorAll('[data-wsp]').forEach(li=>{li.onclick=e=>{if(!e.target.closest('a'))lite(+li.dataset.wsp)};li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();lite(+li.dataset.wsp)}}});
   const show=(i,k)=>{const d=D[i];if(!d)return;const nm=mode==='spec'?'stora fiskar':'pass med fångst';
     const bw=[...d.wat[k].entries()].sort((a,b)=>b[1]-a[1])[0];
     $('#wInfo').innerHTML=`<div class="winfo"><b>${esc(d.s)}, ${segLbl(k)}–${segLbl(k,true)}</b><br>${d.n[k]?`${d.n[k]} pass, ${d.hit[k]} ${nm} (${Math.round(d.hit[k]/d.n[k]*100)} %)${d.fish[k]?`, ${d.fish[k]} fiskar`:''}`:'Inga egna pass den här perioden'}${d.best[k]?`<br>Största: ${fmt(d.best[k].weight,3)} kg, ${esc(d.best[k].water||'')} ${esc(d.best[k].date||'')}`:''}${bw?`<br>Bäst i: ${esc(bw[0])}`:''}${d.sfr?`<br>Storfiskregistret: ${d.sfr.seg[k]} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''} den här halvmånaden (${esc(SFR.fran.slice(0,4))}–${esc(SFR.till.slice(0,4))})`:''}${d.eff[k]<3?`<br><span class="sub">Lite data: färgen bygger mest på ${d.sfr?'Storfiskregistret':d.prior?'allmänna tumregler':'närliggande perioder'}.</span>`:''}</div>`};
-  $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');show(ui.wSel[0],ui.wSel[1])});
+  $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');if(ui.wSp!==D[ui.wSel[0]].s)lite(ui.wSel[0]);show(ui.wSel[0],ui.wSel[1])});
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
 }
 

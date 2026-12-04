@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08a)
+## Läget nu (version 2026-12-08b)
+- Markerad art i säsongshjulet: `ui.wSp` (artnamn). Tryck på `.wwins li[data-wsp]` växlar, tryck på ett fält (`.wseg`) markerar dess ring, tryck någon annanstans släcker (global klicklyssnare före `bindWheel`). Ringarna ligger i `g.wring[data-wr]`, bågarna `.wwin[data-wr]`; `.wsvg.hl` tonar ner övriga, `.on` blir röd (#ff2d2d) med pulserande glöd.
 - Storfiskregistret i säsongshjulet (Specimenfiske): `storfisk.json` (gjord med `tools/storfisk.py` från en CSV som inte ligger i repot) har antal reggor per art och halvmånad, hela landet och per län (län med minst 10). `loadSfr` hämtar den vid behov (i sw.js CORE), `sfrFor` ger en utjämnad profil (spegel/fjäll/läderkarp räknas som karp, län kräver 30 reggor, annars hela Sverige, under 20 ignoreras). Väger som 4 pass (tumreglerna 2). Av/på `prefs.wheelSfr` (`#wsfr`), län `prefs.wheelLan` (`#wlan`). Under hjulet källtext och `.sfrjoin` med länk till Bli medlem. Datan saknar vikt (bara art, län, vatten, metod, bete, datum).
 - Mobil (max 700 px): `nav.tabs` blir meny längst ner (Idag, Pass, plats för `#newBtn`, Statistik, `#tabMore`). Övriga flikar ligger i `#tabMoreBox` (`.tabmore`, `display:contents` på datorn) och visas med `moreOpen`. `#newBtn` placeras med CSS som rund plusknapp i menyn, `#liveBtn` blir en rund ▶. Siffrorna visas i `.idtot` på Idag. Testerna byter flik med `tab(page, namn)`.
 - Reggagränser: `REG_OFFICIAL` (Sportfiskarnas minimivikter från 2023-06-14, utan fredade och längdmätta arter) används när användaren inte sparat egna (`regSettings` ger `official:true`). Knappen `#regOfficial` fyller i dem för den som har egna.

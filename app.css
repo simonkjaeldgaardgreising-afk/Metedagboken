@@ -834,3 +834,14 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .wsfr input{width:20px;height:20px}
 .sfrjoin{margin:8px 0;padding:10px 12px;border-radius:10px;background:rgba(255,138,61,.12);font-size:14px}
 .sfrjoin a{font-weight:600;white-space:nowrap}
+/* markerad art i säsongshjulet */
+.wring,.wwin{transition:opacity .25s}
+.wsvg.hl .wring:not(.on),.wsvg.hl .wwin:not(.on){opacity:.25}
+.wring.on .wseg{fill:#ff2d2d}
+.wwin.on{stroke:#ff2d2d}
+.wring.on,.wwin.on{filter:drop-shadow(0 0 6px rgba(255,45,45,.9));animation:wglow 1.8s ease-in-out infinite alternate}
+@keyframes wglow{from{filter:drop-shadow(0 0 3px rgba(255,45,45,.6))}to{filter:drop-shadow(0 0 10px rgba(255,45,45,1))}}
+.wring.on .wsp{fill:#fff;font-weight:800}
+.wwins li[data-wsp]{cursor:pointer}
+.wwins li.on{border-color:#ff2d2d;box-shadow:0 0 0 1px #ff2d2d,0 0 12px rgba(255,45,45,.45)}
+@media (prefers-reduced-motion:reduce){.wring.on,.wwin.on{animation:none}}
