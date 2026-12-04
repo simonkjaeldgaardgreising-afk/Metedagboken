@@ -38,9 +38,10 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08d)
-- `#newBtn` i mobilen har `gap:0`: `.btn` har gap 6px som annars knuffar plusset 3 px åt vänster (den dolda texten är ett flexobjekt).
-- Artnamnen i hjulet (`.wsp`) har storlek efter ringbredden (`min(18, band*.62)`), vikt 600 och tunnare kant. Plusset på `#newBtn` i mobilen ritas med CSS-gradienter (tecknet + satt snett i Barlow).
+## Läget nu (version 2026-12-08e)
+- Tvingat mörkt läge i Android (Samsung, Chrome) färgade om appen: ljusa bakgrunder blev mörka och mörka kanter ljusa. Därför `<meta name="color-scheme" content="light dark">`, inga ljusa bakgrundsbilder som ikoner och ingen mörk `stroke` som textkant. Testa med `chromium.launch({args:['--enable-features=WebContentsForceDark']})`.
+- Artnamnen i hjulet (`.wsp`, vikt 500) ligger på en mörk rundad ruta `.wspbg`, storlek efter ringbredden (`min(18, band*.62)`).
+- Plusset på `#newBtn` i mobilen är en inbyggd SVG `.plusi` (dold på datorn), knappen har `gap:0` så att den dolda texten inte knuffar plusset.
 - Markerad art i säsongshjulet: `ui.wSp` (artnamn). Tryck på `.wwins li[data-wsp]` växlar, tryck på ett fält (`.wseg`) markerar dess ring, tryck någon annanstans släcker (global klicklyssnare före `bindWheel`). Ringarna ligger i `g.wring[data-wr]`, bågarna `.wwin[data-wr]`; `.wsvg.hl` tonar ner övriga, `.on` blir röd (#ff2d2d) med pulserande glöd.
 - Storfiskregistret i säsongshjulet (Specimenfiske): `storfisk.json` (gjord med `tools/storfisk.py` från en CSV som inte ligger i repot) har antal reggor per art och halvmånad, hela landet och per län (län med minst 10). `loadSfr` hämtar den vid behov (i sw.js CORE), `sfrFor` ger en utjämnad profil (spegel/fjäll/läderkarp räknas som karp, län kräver 30 reggor, annars hela Sverige, under 20 ignoreras). Väger som 4 pass (tumreglerna 2). Av/på `prefs.wheelSfr` (`#wsfr`), län `prefs.wheelLan` (`#wlan`). Under hjulet källtext och `.sfrjoin` med länk till Bli medlem. Datan saknar vikt (bara art, län, vatten, metod, bete, datum).
 - Mobil (max 700 px): `nav.tabs` blir meny längst ner (Idag, Pass, plats för `#newBtn`, Statistik, `#tabMore`). Övriga flikar ligger i `#tabMoreBox` (`.tabmore`, `display:contents` på datorn) och visas med `moreOpen`. `#newBtn` placeras med CSS som rund plusknapp i menyn, `#liveBtn` blir en rund ▶. Siffrorna visas i `.idtot` på Idag. Testerna byter flik med `tab(page, namn)`.

@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08e',punkter:['Telefoner med tvingat mörkt läge (till exempel Samsung) ändrade appens färger, så att artnamnen i säsongshjulet blev suddiga och plusknappen röd med svart plus. Nu talar appen om att den redan har ett mörkt läge, och artnamnen ligger på en mörk ruta.']},
   {id:'2026-12-08d',punkter:['Plusset på knappen i mobilmenyn sitter nu verkligen mitt i.']},
   {id:'2026-12-08c',punkter:['Artnamnen i säsongshjulet är tunnare och anpassar storleken efter ringarna, så de inte flyter ihop i mobilen. Plusset på knappen i mobilmenyn sitter nu mitt i.']},
   {id:'2026-12-08b',punkter:['<b>Lys upp en art i säsongshjulet</b>: tryck på arten i listan bredvid hjulet, eller i dess ring, så lyser den rött och de andra tonas ner. Tryck igen eller utanför för att släcka.']},
@@ -839,7 +840,7 @@ function renderWheel(){
     for(let k=0;k<HALF;k++){const v=d.sc[k]/d.mx,op=(.06+.94*Math.pow(v,1.6)).toFixed(3),a0=ang(k)+.004,a1=ang(k+1)-.004;
       g+=`<path d="${arc(r0,r1,a0,a1)}" fill="${col}" fill-opacity="${op}" data-ws="${i}" data-wk="${k}" class="wseg${ui.wSel&&ui.wSel[0]===i&&ui.wSel[1]===k?' sel':''}"/>`;
       if(d.eff[k]<3)g+=`<path d="${arc(r0,r1,a0,a1)}" fill="url(#whatch)" pointer-events="none"/>`}
-    const [lx,ly]=pt((r0+r1)/2,ang(0));g+=`<text x="${lx}" y="${(+ly+Math.min(18,band*.62)*.36).toFixed(1)}" text-anchor="middle" class="wsp" style="font-size:${Math.min(18,band*.62).toFixed(1)}px">${esc(d.s)}</text></g>`});
+    const [lx,ly]=pt((r0+r1)/2,ang(0)),fs=Math.min(18,band*.62),tw=d.s.length*fs*.56+10,th=Math.min(band-4,fs*1.3);g+=`<rect class="wspbg" x="${(+lx-tw/2).toFixed(1)}" y="${(+ly-th/2).toFixed(1)}" width="${tw.toFixed(1)}" height="${th.toFixed(1)}" rx="${(th/2).toFixed(1)}"/><text x="${lx}" y="${(+ly+Math.min(18,band*.62)*.36).toFixed(1)}" text-anchor="middle" class="wsp" style="font-size:${Math.min(18,band*.62).toFixed(1)}px">${esc(d.s)}</text></g>`});
   /* toppfönster som bågar utanför ringarna */
   D.forEach((d,i)=>{for(const [a,b] of d.wins){const len=((b-a+HALF)%HALF)+1;if(len>=HALF)continue;const r=R1+8+i*5;const a0=ang(a)+.01,a1=ang(a+len)-.01;const[x0,y0]=pt(r,a0),[x1,y1]=pt(r,a1);
     g+=`<path d="M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" opacity="${(1-i*.12).toFixed(2)}" class="wwin${i===hl?' on':''}" data-wr="${i}"/>`}});

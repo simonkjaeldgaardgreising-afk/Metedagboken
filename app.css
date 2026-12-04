@@ -384,7 +384,8 @@ dialog.welcome{position:fixed}
 .wsvg{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
 .wseg{cursor:pointer;transition:stroke-width .1s}
 .wseg:hover,.wseg.sel{stroke:var(--ink);stroke-width:2}
-.wsp{font-size:16px;font-weight:600;letter-spacing:.03em;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:2.5px;stroke-linejoin:round;pointer-events:none}
+.wsp{font-size:16px;font-weight:500;letter-spacing:.02em;fill:var(--ink);pointer-events:none}
+.wspbg{fill:var(--bg);fill-opacity:.78;pointer-events:none}
 .wmon{font-size:21px;font-weight:600;fill:var(--mute)}
 .wc1{font-size:18px;fill:var(--mute);font-weight:600}
 .wc2{font-size:22px;fill:var(--ink);font-weight:700}
@@ -827,7 +828,7 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
   #tabMore .tbadge{position:absolute;top:8px;left:calc(50% + 8px)}
   #newBtn{position:fixed;z-index:801;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);transform:translateX(-50%);width:58px;height:58px;min-height:0;padding:0;border-radius:50%;font-size:0;border:4px solid var(--bg);box-shadow:0 2px 8px rgba(0,0,0,.35)}
   #newBtn{display:flex;align-items:center;justify-content:center;gap:0}
-  #newBtn::before{content:"";width:24px;height:24px;background:linear-gradient(#fff,#fff) center/100% 3px no-repeat,linear-gradient(#fff,#fff) center/3px 100% no-repeat}
+  #newBtn .plusi{display:block;width:24px;height:24px}
   .toast{bottom:calc(env(safe-area-inset-bottom,0px) + 86px)}
   .tl{bottom:calc(env(safe-area-inset-bottom,0px) + 80px)}
 }
@@ -846,3 +847,4 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .wwins li[data-wsp]{cursor:pointer}
 .wwins li.on{border-color:#ff2d2d;box-shadow:0 0 0 1px #ff2d2d,0 0 12px rgba(255,45,45,.45)}
 @media (prefers-reduced-motion:reduce){.wring.on,.wwin.on{animation:none}}
+.plusi{display:none}
