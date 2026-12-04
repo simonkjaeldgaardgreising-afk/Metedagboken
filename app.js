@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08c',punkter:['Artnamnen i säsongshjulet är tunnare och anpassar storleken efter ringarna, så de inte flyter ihop i mobilen. Plusset på knappen i mobilmenyn sitter nu mitt i.']},
   {id:'2026-12-08b',punkter:['<b>Lys upp en art i säsongshjulet</b>: tryck på arten i listan bredvid hjulet, eller i dess ring, så lyser den rött och de andra tonas ner. Tryck igen eller utanför för att släcka.']},
   {id:'2026-12-08a',punkter:['<b>Säsongshjulet lär sig av Storfiskregistret</b>: i läget Specimenfiske bygger hjulet nu på när storfiskarna faktiskt registrerats de senaste 20 åren, för hela Sverige eller ditt län. Datan används med tillstånd från Sportfiskarna. Rutan Storfiskregistret slår av det.']},
   {id:'2026-12-07z',punkter:['<b>Ny meny i mobilen</b>: menyn ligger nu längst ner där tummen når. Idag, Pass och Statistik finns direkt, resten under Mer. Den stora plusknappen i mitten startar ett nytt pass.','Sidhuvudet är mycket smalare, så mer av dagboken får plats. Antal pass och fångster står nu under datumet på Idag.','På datorn är allt som förut.']},
@@ -837,7 +838,7 @@ function renderWheel(){
     for(let k=0;k<HALF;k++){const v=d.sc[k]/d.mx,op=(.06+.94*Math.pow(v,1.6)).toFixed(3),a0=ang(k)+.004,a1=ang(k+1)-.004;
       g+=`<path d="${arc(r0,r1,a0,a1)}" fill="${col}" fill-opacity="${op}" data-ws="${i}" data-wk="${k}" class="wseg${ui.wSel&&ui.wSel[0]===i&&ui.wSel[1]===k?' sel':''}"/>`;
       if(d.eff[k]<3)g+=`<path d="${arc(r0,r1,a0,a1)}" fill="url(#whatch)" pointer-events="none"/>`}
-    const [lx,ly]=pt((r0+r1)/2,ang(0));g+=`<text x="${lx}" y="${(+ly+4).toFixed(1)}" text-anchor="middle" class="wsp">${esc(d.s)}</text></g>`});
+    const [lx,ly]=pt((r0+r1)/2,ang(0));g+=`<text x="${lx}" y="${(+ly+Math.min(18,band*.62)*.36).toFixed(1)}" text-anchor="middle" class="wsp" style="font-size:${Math.min(18,band*.62).toFixed(1)}px">${esc(d.s)}</text></g>`});
   /* toppfönster som bågar utanför ringarna */
   D.forEach((d,i)=>{for(const [a,b] of d.wins){const len=((b-a+HALF)%HALF)+1;if(len>=HALF)continue;const r=R1+8+i*5;const a0=ang(a)+.01,a1=ang(a+len)-.01;const[x0,y0]=pt(r,a0),[x1,y1]=pt(r,a1);
     g+=`<path d="M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" opacity="${(1-i*.12).toFixed(2)}" class="wwin${i===hl?' on':''}" data-wr="${i}"/>`}});
