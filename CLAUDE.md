@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07y)
+## Läget nu (version 2026-12-07z)
+- Mobil (max 700 px): `nav.tabs` blir meny längst ner (Idag, Pass, plats för `#newBtn`, Statistik, `#tabMore`). Övriga flikar ligger i `#tabMoreBox` (`.tabmore`, `display:contents` på datorn) och visas med `moreOpen`. `#newBtn` placeras med CSS som rund plusknapp i menyn, `#liveBtn` blir en rund ▶. Siffrorna visas i `.idtot` på Idag. Testerna byter flik med `tab(page, namn)`.
 - Reggagränser: `REG_OFFICIAL` (Sportfiskarnas minimivikter från 2023-06-14, utan fredade och längdmätta arter) används när användaren inte sparat egna (`regSettings` ger `official:true`). Knappen `#regOfficial` fyller i dem för den som har egna.
 - Betesfälten har rensknapp: `.clrw` med `[data-clr]` (en gemensam klicklyssnare). Listfälten (datalist) är svåra att tömma i mobilen.
 - Sammanfattningen bredvid Mer om passet (`#eMoreTxt`) har knappar `[data-mfocus]` som öppnar och fokuserar fältet. Den ritas bara om när innehållet ändras.

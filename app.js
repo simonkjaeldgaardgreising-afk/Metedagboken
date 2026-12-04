@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-07z',punkter:['<b>Ny meny i mobilen</b>: menyn ligger nu längst ner där tummen når. Idag, Pass och Statistik finns direkt, resten under Mer. Den stora plusknappen i mitten startar ett nytt pass.','Sidhuvudet är mycket smalare, så mer av dagboken får plats. Antal pass och fångster står nu under datumet på Idag.','På datorn är allt som förut.']},
   {id:'2026-12-07y',punkter:['<b>Gör en bild till en fångst</b>: tryck + Fångst under en bild i passet. Då skapas en fisk med bilden och klockslaget när bilden togs. Fyll i art och vikt.']},
   {id:'2026-12-07x',punkter:['<b>Hitta saknade pass</b> hittar fler pass du redan har: nattpass räknas till morgonen efter, och bilder upp till 6 timmar före eller efter passet räknas till det. Finns ett pass några dagar ifrån på samma ställe frågar appen om det är samma tur.']},
   {id:'2026-12-07w',punkter:['<b>Förifyllda uppgifter går att ändra direkt</b>: tryck på till exempel Målart Karp bredvid Mer om passet, så öppnas fältet.']},
@@ -509,7 +510,8 @@ function render(){
   const hasSample=passes.some(p=>p.sample);
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
-  document.querySelectorAll('nav.tabs button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
+  {const sec=!!document.querySelector(`#tabMoreBox [data-tab="${ui.tab}"]`);$('#tabMore').classList.toggle('cur',sec)}
+  document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>{b.setAttribute('aria-selected',b.dataset.tab===ui.tab);if(b.closest('#tabMoreBox')&&getComputedStyle(b.parentElement).display!=='contents')return;if(b.dataset.tab===ui.tab){const n=b.parentElement;const l=b.offsetLeft-n.offsetLeft,r=l+b.offsetWidth;if(l<n.scrollLeft||r>n.scrollLeft+n.clientWidth)n.scrollLeft=Math.max(0,l-40)}});
   ['idag','pass','mask','tackle','shop','album','prognos','stats','vatten','rekord','indiv','sync','installn'].forEach(t=>$('#tab-'+t).hidden=t!==ui.tab);
   if(ui.tab!=='pass')buildTimeline();
   fillBaitAll();
@@ -533,7 +535,7 @@ function buildTimeline(){
 function layoutTimeline(){
   if(!TL)return;
   const tl=$('#timeline'),list=$('#list');
-  const hb=document.querySelector('header.top').getBoundingClientRect().bottom,nav=document.querySelector('nav.tabs').getBoundingClientRect().bottom;
+  const hb=document.querySelector('header.top').getBoundingClientRect().bottom,nv=document.querySelector('nav.tabs'),nav=getComputedStyle(nv).position==='fixed'?0:nv.getBoundingClientRect().bottom;
   tl.style.top=Math.max(hb,nav,list.getBoundingClientRect().top,0)+10+'px';
   const H=tl.clientHeight,lr=list.getBoundingClientRect(),lt=lr.top+scrollY,lh=Math.max(1,list.scrollHeight);
   TL.H=H;TL.lt=lt;TL.lh=lh;TL.top=Math.max(nav,0)+10;
@@ -1639,7 +1641,7 @@ const shopKey=t=>t.trim().toLowerCase().replace(/\s+/g,' ');
 let shopSyncT;const shopSync=()=>{clearTimeout(shopSyncT);shopSyncT=setTimeout(autoSync,1500)};
 async function shopPut(it){it.updatedAt=new Date().toISOString();await put('passes',it);all=all.filter(x=>x.id!==it.id).concat(it);refresh();shopSync()}
 async function shopDel(ids){const now=new Date().toISOString();for(const id of ids){const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t)}refresh();shopSync()}
-function shopBadge(){const n=shop.filter(x=>!x.done).length,b=$('#shopBadge');if(b){b.hidden=!n;b.textContent=n}}
+function shopBadge(){const n=shop.filter(x=>!x.done).length,b=$('#shopBadge');if(b){b.hidden=!n;b.textContent=n}const m=$('#moreBadge');if(m){m.hidden=!n;m.textContent=n}}
 async function shopAdd(text){
   text=text.trim().replace(/\s+/g,' ');if(!text)return;
   const k=shopKey(text),same=shop.find(x=>shopKey(x.text)===k);
@@ -2577,7 +2579,7 @@ function renderIdag(){
   const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
   const gy=t.getFullYear();
-  el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div>
+  el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div><p class="sub idtot">${$('#totals').textContent?[...$('#totals').children].map(d=>d.textContent.replace(/^(\d+)/,'$1 ')).join(' · '):''}</p>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
     ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
@@ -4375,7 +4377,12 @@ $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try
 
 /* ---------- boot ---------- */
 function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
-document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=()=>{moreOpen(false);setTab(b.dataset.tab)});
+/* Mobil: menyn ligger längst ner, flikar som inte får plats ligger under Mer */
+function moreOpen(on){const n=$('nav.tabs');if(!n)return;n.classList.toggle('open',on);$('#tabMore').setAttribute('aria-expanded',on)}
+$('#tabMore').onclick=()=>moreOpen(!$('nav.tabs').classList.contains('open'));
+document.addEventListener('click',e=>{const n=$('nav.tabs');if(n&&n.classList.contains('open')&&!n.contains(e.target))moreOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')moreOpen(false)});
 $('#syncPill').onclick=()=>{const P=activeP();if(!P)return setTab('sync');if(P.ready())sync();else loginAndSync()};
 $('#newBtn').onclick=()=>openEdit(null);
 $('#liveBtn').onclick=openLiveStart;
