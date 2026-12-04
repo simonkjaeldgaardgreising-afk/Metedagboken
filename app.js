@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08g',punkter:['<b>Hitta saknade pass minns listan</b>: förslagen finns kvar tills du gått igenom dem, även om appen stängs. Nya bilder läggs till i listan. Turer du avfärdat kommer inte tillbaka, även om du väljer bilderna igen i en annan uppsättning.']},
   {id:'2026-12-08f',punkter:['<b>Välj arter i säsongshjulet</b>: under Arter väljer du upp till sex arter, även sådana du inte fångat. Valet gäller för alla vatten. Väljer du inga visas de du fångat mest, som förut.']},
   {id:'2026-12-08e',punkter:['Telefoner med tvingat mörkt läge (till exempel Samsung) ändrade appens färger, så att artnamnen i säsongshjulet blev suddiga och plusknappen röd med svart plus. Nu talar appen om att den redan har ett mörkt läge, och artnamnen ligger på en mörk ruta.']},
   {id:'2026-12-08d',punkter:['Plusset på knappen i mobilmenyn sitter nu verkligen mitt i.']},
@@ -4139,6 +4140,17 @@ let fmState=null;
 const FM_NEAR=5000;
 const fmSkip=()=>{try{return new Set(JSON.parse(ls.get('fd_photoskip')||'[]'))}catch{return new Set()}};
 const fmKey=c=>c.days[0]+'|'+(c.lat!=null?c.lat.toFixed(2)+','+c.lon.toFixed(2):'');
+/* Avfärdade bilder sparas en och en (fd_photoskip2), så att turen hålls borta även om bilderna väljs i en annan uppsättning
+   och turen därför delas upp lite annorlunda. En tur räknas som avfärdad när minst hälften av bilderna är det. */
+const fmPk=x=>x.date+' '+x.time+'|'+(x.name||'');
+const fmSkipP=()=>{try{return new Set(JSON.parse(ls.get('fd_photoskip2')||'[]'))}catch{return new Set()}};
+const fmIsSkipped=(c,sk,sp)=>sk.has(fmKey(c))||c.items.filter(x=>sp.has(fmPk(x))).length*2>=c.items.length;
+function fmDoSkip(c){const s=fmSkip();s.add(fmKey(c));ls.set('fd_photoskip',JSON.stringify([...s].slice(-2000)));
+  const p=fmSkipP();for(const x of c.items)p.add(fmPk(x));ls.set('fd_photoskip2',JSON.stringify([...p].slice(-20000)))}
+/* Listan sparas (utan bilderna själva) i fd_fmlist så att den finns kvar tills man gått igenom den */
+function fmSave(){if(!fmState)return;const S=fmState;
+  ls.set('fd_fmlist',JSON.stringify({src:S.src,n:S.n,skip:S.skip,at:S.at||0,items:S.items.map(({date,time,lat,lon,name,gp})=>({date,time,lat,lon,name,...(gp?{gp}:{})}))}))}
+function fmLoad(){try{const j=JSON.parse(ls.get('fd_fmlist')||'null');if(j&&Array.isArray(j.items)&&j.items.length){fmState={...j,restored:true,clusters:fmCluster(j.items.map(x=>({...x})))}}}catch{}}
 /* Packar upp JPEG-filer ur en zip (som Google Foto ger när man laddar ner flera bilder). */
 async function unzipImages(file){
   const buf=await file.arrayBuffer(),v=new DataView(buf),out=[];
@@ -4229,7 +4241,7 @@ function fmBig(c,j){
   box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();box.remove()}});
   box.tabIndex=-1;box.focus();show()}
 function fmRender(){
-  const b=$('#fmBody'),S=fmState,sk=fmSkip();
+  const b=$('#fmBody'),S=fmState,sk=fmSkip(),sp=fmSkipP();
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
     <p>Välj bilder från dina fisketurer, så letar appen efter turer som saknar pass. Inget skapas av sig självt: du ser förslagen och väljer själv.</p>
     <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip" multiple hidden></label>${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
@@ -4238,13 +4250,16 @@ function fmRender(){
     <p class="sub" id="fmStatus" aria-live="polite"></p>`;
   if(!S){b.innerHTML=intro;fmBind();return}
   const cov=S.clusters.filter(c=>fmCovered(c)).length,noPos=S.items.length&&!S.items.some(x=>x.lat!=null);
-  const props=S.clusters.filter(c=>!c.done&&!sk.has(fmKey(c))&&!fmCovered(c));
+  const props=S.clusters.filter(c=>!c.done&&!fmIsSkipped(c,sk,sp)&&!fmCovered(c));
+  if(!props.length)ls.del('fd_fmlist');
+  const noFile=S.items.some(x=>!x.file&&!x.gp);
   const years=[...new Set(props.map(c=>c.days[0].slice(0,4)))].sort().reverse();if(fmUi.year&&!years.includes(fmUi.year))fmUi.year='';
   const L=props.filter(c=>!fmUi.year||c.days[0].startsWith(fmUi.year)).sort((a,b)=>fmUi.sort==='many'?b.items.length-a.items.length:fmUi.sort==='old'?a.days[0].localeCompare(b.days[0]):(b.days[0]+b.first.time).localeCompare(a.days[0]+a.first.time));
   const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (bara JPEG stöds, inte HEIC)`:''].filter(Boolean).join(', ');
   const old=S.src==='google'&&Date.now()-S.at>55*6e4;
   b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+
     (noPos?`<p class="sub fmnote">${S.src==='google'?'Bilderna från Google Foto har ingen plats, så förslagen jämförs bara med datum.':'Bilderna saknar plats. Har telefonen platstjänster avstängda för kameran sparas ingen position i bilden.'}</p>`:'')+
+    (props.length?`<p class="sub fmnote">Listan sparas tills du gått igenom den${noFile?'. Bilderna själva sparas inte, så efter en omstart visas de inte. Välj samma bilder igen om du vill se dem och få med dem i passen':''}. <button type="button" class="btn small" id="fmClear">Rensa listan</button></p>`:'')+
     (old?'<p class="sub fmnote">Bilderna från Google Foto kan inte visas längre (Google släpper dem efter en timme). Välj bilderna igen för att se dem.</p>':'')+
     (props.length?`<h3 class="fmh">${props.length} möjliga pass saknas</h3>
       <div class="row fmctl"><select id="fmSort" aria-label="Sortering"><option value="new"${fmUi.sort==='new'?' selected':''}>Nyast först</option><option value="old"${fmUi.sort==='old'?' selected':''}>Äldst först</option><option value="many"${fmUi.sort==='many'?' selected':''}>Flest bilder</option></select>
@@ -4263,7 +4278,8 @@ function fmRender(){
   const yr=$('#fmYear');if(yr)yr.onchange=e=>{fmUi.year=e.target.value;fmUi.show=25;fmRender()};
   const sm=$('#fmShow');if(sm)sm.onclick=()=>{fmUi.show+=25;const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y};
   b.querySelectorAll('[data-fmall]').forEach(x=>x.onclick=()=>fmBig(S.clusters[+x.dataset.fmall],0));
-  b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{const s=fmSkip();s.add(fmKey(S.clusters[+x.dataset.fmskip]));ls.set('fd_photoskip',JSON.stringify([...s].slice(-2000)));const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y});
+  const fc=$('#fmClear');if(fc)fc.onclick=()=>{ls.del('fd_fmlist');fmSet(null)};
+  b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{fmDoSkip(S.clusters[+x.dataset.fmskip]);const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y});
   b.querySelectorAll('[data-fmnew]').forEach(x=>x.onclick=()=>fmCreate(S.clusters[+x.dataset.fmnew]));
 }
 function fmBind(){
@@ -4272,8 +4288,12 @@ function fmBind(){
   const g=$('#fmGoogle');if(g)g.onclick=async()=>{let win=null;if(tokenValid())win=window.open('','gphotos');
     try{const r=await fmFromGoogle(win);fmSet(r)}catch(err){if(win&&!win.closed&&gpCancel)win.close();const el=$('#fmStatus');if(el)el.innerHTML=`<span class="err">${esc(err.message==='login'?'Logga in igen och försök på nytt.':err.message)}</span>`}};
 }
-function fmSet(r){if(fmState)for(const c of fmState.clusters)for(const x of c.items){if(x.url)URL.revokeObjectURL(x.url);if(x.bigUrl)URL.revokeObjectURL(x.bigUrl)}fmUi.year='';fmUi.show=25;
-  fmState={...r,clusters:fmCluster(r.items)};fmRender()}
+function fmSet(r){const prev=fmState;if(prev)for(const c of prev.clusters)for(const x of c.items){if(x.url)URL.revokeObjectURL(x.url);if(x.bigUrl)URL.revokeObjectURL(x.bigUrl)}fmUi.year='';fmUi.show=25;
+  if(!r){fmState=null;fmRender();return}
+  /* Nya bilder läggs till i den sparade listan; samma bild två gånger räknas en gång (den nya, som har bilden kvar) */
+  if(prev){const have=new Set(r.items.map(fmPk)),keep=prev.items.filter(x=>!have.has(fmPk(x))).map(({url,bigUrl,...x})=>x);
+    if(keep.length)r={...r,items:[...r.items,...keep],n:r.n+keep.length,skip:{nodate:r.skip.nodate+(prev.skip?.nodate||0),unread:r.skip.unread+(prev.skip?.unread||0)},at:r.at||prev.at}}
+  fmState={...r,clusters:fmCluster(r.items)};fmSave();fmRender()}
 /* Öppnar ett nytt pass ifyllt från bilderna. Det sparas först när användaren trycker Spara. */
 async function fmCreate(c){
   const d=$('#fmDlg'),pl=fmPlace(c),d0=c.days[0],d1=c.days[c.days.length-1];
@@ -4284,10 +4304,10 @@ async function fmCreate(c){
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
       const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);renderPhotos()}catch{}}
-  if(st)st.textContent=`${E?E.p.photos.length:0} bild${E&&E.p.photos.length===1?'':'er'} från turen. Fyll i fångsten och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}`;
+  if(st)st.textContent=`${E?E.p.photos.length:0} bild${E&&E.p.photos.length===1?'':'er'} från turen. Fyll i fångsten och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!x.file&&!x.gp)?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
   if(!p.water)toast('Skriv in vilket vatten det var');
 }
-function openFindMissing(){const d=$('#fmDlg');fmRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
+function openFindMissing(){const d=$('#fmDlg');if(!fmState)fmLoad();fmRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
 
 /* ---------- backup ---------- */
 const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});

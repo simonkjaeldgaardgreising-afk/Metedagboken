@@ -881,10 +881,24 @@ const scenarios = {
       { id: 'g3', type: 'PHOTO', createTime: '2025-07-01T05:00:00Z', mediaFile: { baseUrl: 'https://lh3.googleusercontent.com/g3', mimeType: 'image/jpeg', mediaFileMetadata: cam } }] } }));
     await page.click('#fmGoogle'); await W(2500);
     const g = await page.textContent('#fmBody');
-    check('Google Foto: bara bilder med kamera används', g.includes('3 bilder lästa') && g.includes('1 saknar tagningstid') && g.includes('1 har redan pass') && (await page.$$('.fmcard')).length === 1 && g.includes('plats saknas'), g.slice(0, 500));
-    check('Google Foto: miniatyr hämtas', (await page.$$('.fmcard img[src^="blob:"]')).length === 1);
-    await page.click('.fmcard [data-fmnew]'); await W(1500);
-    check('Google Foto: passet får datum och bild', await page.inputValue('#e_date') === '2023-06-15' && (await page.$$('#editSheet [data-photo]')).length >= 1);
+    const gc = async () => { for (const c of await page.$$('.fmcard')) if ((await c.innerText()).includes('15 jun 2023')) return c; return null; };
+    check('Google Foto: bara bilder med kamera används, läggs till i listan', !!(await gc()) && (await (await gc()).innerText()).includes('1 bild · plats saknas') && (await page.$$('.fmcard')).length === 2, g.slice(0, 900));
+    check('Google Foto: miniatyr hämtas', !!(await (await gc()).$('img[src^="blob:"]')));
+    await page.reload(); await W(800);
+    await tab(page, 'sync'); await page.click('#findMissing'); await W(400);
+    check('listan finns kvar efter omstart', (await page.$$('.fmcard')).length === 2 && (await page.textContent('#fmBody')).includes('Listan sparas tills du gått igenom den'));
+    await (await (await gc()).$('[data-fmskip]')).click(); await W(200);
+    await page.reload(); await W(800);
+    await tab(page, 'sync'); await page.click('#findMissing'); await W(400);
+    check('avfärdad tur är borta efter omstart', (await page.$$('.fmcard')).length === 1 && !(await gc()));
+    await page.click('.fmcard [data-fmnew]'); await W(1200);
+    check('pass från sparad lista utan bilder', await page.inputValue('#e_date') === '2023-05-10' && (await page.textContent('#gpStatus')).includes('fanns inte kvar'), await page.textContent('#gpStatus'));
+    await page.evaluate(() => localStorage.removeItem('fd_draft'));
+    await page.reload(); await W(800);
+    await tab(page, 'sync'); await page.click('#findMissing'); await W(300);
+    check('tur visas igen om passet inte sparades', (await page.$$('.fmcard')).length === 1);
+    await page.click('#fmClear'); await W(200);
+    check('Rensa listan tömmer', !(await page.$('.fmcard')) && await page.evaluate(() => !localStorage.fd_fmlist));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Röstanteckning och dela fångst'(b, base) {
