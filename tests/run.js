@@ -859,7 +859,10 @@ const scenarios = {
     check('äldst först', (await page.textContent('.fmcard')).includes('10 maj 2023'));
     await page.selectOption('#fmYear', '2024'); await W(200);
     check('filter per år', (await page.$$('.fmcard')).length === 1);
-    const zipCard = (await page.$$('.fmcard'))[0]; await (await zipCard.$('[data-fmskip]')).click(); await W(200);
+    const zipCard = (await page.$$('.fmcard'))[0]; await (await zipCard.$('[data-fmmask]')).click(); await W(1500);
+    check('mäskning från bilderna', (await page.textContent('#editSheet h2')).includes('Ny mäskning') && await page.inputValue('#e_date') === '2024-08-01' && (await page.$$('#photoList .ph')).length === 2 && !(await page.$('#photoList [data-newfish]')) && !(await page.$('#eDel')), await page.textContent('#editSheet h2'));
+    await page.fill('#e_water', 'Mäsksjön'); await page.click('#eSave'); await W(1500);
+    check('mäskningen sparad och turen borta', (await idbAll(page, 'passes')).some(x => x.kind === 'mask' && x.date === '2024-08-01' && x.photos.length === 2) && await page.$eval('#fmDlg', d => d.open));
     check('avfärdat förslag försvinner', (await page.$$('.fmcard')).length === 2 && !(await page.textContent('#fmBody')).includes('plats saknas'));
     for (const c of await page.$$('.fmcard')) if ((await c.innerText()).includes('Testsjön')) { await (await c.$('[data-fmnew]')).click(); break; } await W(1500);
     check('nytt pass ifyllt från bilderna', await page.inputValue('#e_date') === '2023-05-10' && await page.inputValue('#e_start') === '05:40' && await page.inputValue('#e_end') === '07:10' && await page.inputValue('#e_water') === 'Testsjön',

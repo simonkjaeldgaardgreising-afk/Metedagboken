@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08l)
+## Läget nu (version 2026-12-08m)
+- Mäskning från Hitta saknade pass: `[data-fmmask]` anropar `fmMask`, som öppnar `openMaskEdit(m,false,true)` (tredje argumentet = ny) med `fmAddPhotos` och `E.fmSkip`; `saveMask` avfärdar turen. I mäskningsformuläret visas inte + Fångst och fiskvalet under bilderna.
 - Hitta saknade pass, Lägg bilderna i det passet: `[data-fmadd]` med `data-pid` (passet från `fmMaybe`) anropar `fmAddTo`, som öppnar passet med `fmAddPhotos` (delas med `fmCreate`) och sätter `E.fmSkip`; `save()` avfärdar turen med `fmDoSkip`.
 - Passbildernas val `[data-move]` listar alla fiskar (`opts()` i `renderPhotos`, även utan art) och byggs om vid `pointerdown`/`focus` efter `collect()`.
 - Sällskap som namnlappar: `peopleBox(id,ph)` + `bindPeople(id,initial)` (namnen i `box._names`, snabbknappar `[data-padd]`, ta bort `[data-prm]`), läses med `peopleVal(id)` (lappar + det som står kvar i fältet). Används för `e_company` och `lsCompany`.

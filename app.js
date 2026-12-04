@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08m',punkter:['Hitta saknade pass: Skapa mäskning gör en mäskning av bilderna, med datum, klockslag, plats och bilder ifyllda. Fyll i vad du mäskade med och spara, så är du tillbaka i listan.']},
   {id:'2026-12-08l',punkter:['Hitta saknade pass: när appen frågar om det är samma tur som ett pass du har finns knappen Lägg bilderna i det passet. Passet öppnas med bilderna tillagda, och när du sparat kommer du tillbaka till listan.']},
   {id:'2026-12-08k',punkter:['Flera bilder till samma fångst: under varje passbild finns Koppla till fisk…, där alla fiskar i passet går att välja, även en ny fisk utan art. Gör till exempel en fångst av första bilden med + Fångst och koppla sedan resten av bilderna till samma fisk.']},
   {id:'2026-12-08j',punkter:['Sällskap: lägg till flera personer. Välj eller skriv ett namn så läggs det till, och ta bort med krysset. De du fiskat med oftast visas som knappar. Gäller både i passet och när du startar ett pass.']},
@@ -3371,9 +3372,9 @@ function openMaskView(id){
   hydrateImgs(sh);
   if(m.lat!=null&&window.L){viewMap=L.map('vmap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([m.lat,m.lon],17);addBase(viewMap);L.marker([m.lat,m.lon]).addTo(viewMap)}
 }
-function openMaskEdit(src,copy){
+function openMaskEdit(src,copy,fresh){
   navPush({t:'edit'});
-  const isNew=!src||copy;
+  const isNew=!src||copy||fresh;
   let p;
   if(src){p=structuredClone(src);if(copy){p.id=uid();p.date=todayStr();p.time='';p.photos=[];p.notes='';delete p.createdAt;p.items=(p.items||[]).map(i=>({...i,id:uid()}))}}
   else{const last=masks.filter(m=>!ui.mWater||m.water===ui.mWater).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];
@@ -3480,6 +3481,7 @@ async function saveMask(){
   await put('passes',p);
   all=all.filter(x=>x.id!==p.id).concat(p);refresh();
   ui.mWater=ui.mWater&&ui.mWater!==p.water?'':ui.mWater;
+  if(E.fmSkip){fmDoSkip(E.fmSkip);E.fmSkip.done=true}
   closeSheets();setTab('mask');toast('Mäskningen sparades');autoSync();
 }
 
@@ -3856,7 +3858,7 @@ function renderPhotos(){
   /* Alla fiskar i passet går att koppla bilden till, även en ny utan art än, så att flera bilder kan höra till samma fångst */
   const opts=()=>`<option value="">Koppla till fisk…</option>${(E.p.catches||[]).map((c,i)=>`<option value="${esc(c.id)}">→ Fisk ${i+1}: ${catchTxt(c)}${c.time?' kl '+esc(c.time):''}</option>`).join('')}`;
   const sel=id=>(E.p.catches||[]).length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk">${opts()}</select>`:'';
-  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>${sel(id)}</div>`).join('');
+  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}</div>`).join('');
   el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=(E.phInfo||{})[id],[d,tm]=(h&&h.date||'').split(' ');
     const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
     if(d&&passDays(E.p).length>1&&passDays(E.p).includes(d))c.date=d;
@@ -4326,7 +4328,7 @@ function fmRender(){
       return `<div class="fmcard" data-fm="${i}"><div class="fmthumbs">${sh.map(x=>`<img data-fmimg="${i}-${c.items.indexOf(x)}" alt="Bild ${c.items.indexOf(x)+1}" tabindex="0">`).join('')}${c.items.length>sh.length?`<button type="button" class="fmmore" data-fmall="${i}">+${c.items.length-sh.length}</button>`:''}</div>
         <div class="fmtxt"><b>${esc(when)}</b><span class="sub">${c.items.length} bild${c.items.length===1?'':'er'} · ${pl?`nära ${esc(pl.water)}${pl.spot?' · '+esc(pl.spot):''} (${pl.d<1000?Math.round(pl.d/10)*10+' m':fmt(pl.d/1000,1)+' km'})`:c.lat!=null?`${fmt(c.lat,4)}, ${fmt(c.lon,4)}, inget känt vatten i närheten`:'plats saknas'}</span></div>
         ${(m=>m?`<p class="sub fmmaybe">Du har ett pass ${esc(shortDate(m.date))}${m.water?' vid '+esc(m.water):''}. Är det samma tur?</p>`:'')(fmMaybe(c))}
-        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button>${(m=>m?`<button type="button" class="btn small" data-fmadd="${i}" data-pid="${esc(m.id)}">Lägg bilderna i det passet</button><button type="button" class="btn small" data-fmskip="${i}">Samma tur, har redan pass</button>`:'')(fmMaybe(c))}<button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>
+        <div class="row"><button type="button" class="btn small primary" data-fmnew="${i}">Skapa pass</button><button type="button" class="btn small" data-fmmask="${i}">Skapa mäskning</button>${(m=>m?`<button type="button" class="btn small" data-fmadd="${i}" data-pid="${esc(m.id)}">Lägg bilderna i det passet</button><button type="button" class="btn small" data-fmskip="${i}">Samma tur, har redan pass</button>`:'')(fmMaybe(c))}<button type="button" class="btn small" data-fmskip="${i}">Inte ett fiskepass</button></div></div>`}).join('')}</div>
       ${L.length>fmUi.show?`<button type="button" class="btn fmshow" id="fmShow">Visa fler (${L.length-fmUi.show} till)</button>`:''}`
     :`<p class="fmnone">${S.clusters.length?'Alla turer i bilderna har redan pass. Inget saknas.':'Inga bilder med tagningstid hittades.'}</p>`);
   fmBind();fmThumbs(b);
@@ -4337,6 +4339,7 @@ function fmRender(){
   const fc=$('#fmClear');if(fc)fc.onclick=()=>{ls.del('fd_fmlist');fmSet(null)};
   b.querySelectorAll('[data-fmskip]').forEach(x=>x.onclick=()=>{fmDoSkip(S.clusters[+x.dataset.fmskip]);const y=b.closest('dialog').scrollTop;fmRender();b.closest('dialog').scrollTop=y});
   b.querySelectorAll('[data-fmnew]').forEach(x=>x.onclick=()=>fmCreate(S.clusters[+x.dataset.fmnew]));
+  b.querySelectorAll('[data-fmmask]').forEach(x=>x.onclick=()=>fmMask(S.clusters[+x.dataset.fmmask]));
   b.querySelectorAll('[data-fmadd]').forEach(x=>x.onclick=()=>fmAddTo(S.clusters[+x.dataset.fmadd],x.dataset.pid));
 }
 function fmBind(){
@@ -4360,13 +4363,22 @@ async function fmCreate(c){
   await fmAddPhotos(c);
   if(!p.water)toast('Skriv in vilket vatten det var');
 }
+/* Mäskning från bilderna: ny mäskning med turens datum, klockslag, plats och bilder. Turen avfärdas när den sparas. */
+async function fmMask(c){
+  const d=$('#fmDlg'),pl=fmPlace(c),last=pl?masks.filter(m=>m.water===pl.water).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0]:null;
+  const m={id:uid(),kind:'mask',date:c.days[0],time:c.first.time||'',water:pl?pl.water:'',spot:pl?pl.spot:'',lat:c.lat!=null?+c.lat.toFixed(6):null,lon:c.lon!=null?+c.lon.toFixed(6):null,
+    method:last?.method||'',distance:'',depth:null,items:[{id:uid(),bait:'',amount:null,unit:'kg'}],notes:'',photos:[]};
+  fmUi.scroll=d.scrollTop;d.close();openMaskEdit(m,false,true);if(!E)return;E.fromFm=true;E.fmSkip=c;
+  await fmAddPhotos(c,'Fyll i vad du mäskade med och tryck Spara.');
+  if(!m.water)toast('Skriv in vilket vatten det var');
+}
 /* Lägger turens bilder i passet som är öppet i formuläret */
-async function fmAddPhotos(c){
+async function fmAddPhotos(c,next){
   const st=$('#gpStatus'),L=c.items.slice(0,20);let n=0;
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
       const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);n++;renderPhotos()}catch{}}
-  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. Koppla dem till fiskarna och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!x.file&&!x.gp)?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
+  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!x.file&&!x.gp)?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
 }
 /* Samma tur som ett pass man redan har: öppna passet och lägg till bilderna. Turen avfärdas när passet sparas. */
 async function fmAddTo(c,pid){
