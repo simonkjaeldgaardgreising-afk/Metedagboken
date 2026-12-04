@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08d',punkter:['Plusset på knappen i mobilmenyn sitter nu verkligen mitt i.']},
   {id:'2026-12-08c',punkter:['Artnamnen i säsongshjulet är tunnare och anpassar storleken efter ringarna, så de inte flyter ihop i mobilen. Plusset på knappen i mobilmenyn sitter nu mitt i.']},
   {id:'2026-12-08b',punkter:['<b>Lys upp en art i säsongshjulet</b>: tryck på arten i listan bredvid hjulet, eller i dess ring, så lyser den rött och de andra tonas ner. Tryck igen eller utanför för att släcka.']},
   {id:'2026-12-08a',punkter:['<b>Säsongshjulet lär sig av Storfiskregistret</b>: i läget Specimenfiske bygger hjulet nu på när storfiskarna faktiskt registrerats de senaste 20 åren, för hela Sverige eller ditt län. Datan används med tillstånd från Sportfiskarna. Rutan Storfiskregistret slår av det.']},
