@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-07z)
+## Läget nu (version 2026-12-08a)
+- Storfiskregistret i säsongshjulet (Specimenfiske): `storfisk.json` (gjord med `tools/storfisk.py` från en CSV som inte ligger i repot) har antal reggor per art och halvmånad, hela landet och per län (län med minst 10). `loadSfr` hämtar den vid behov (i sw.js CORE), `sfrFor` ger en utjämnad profil (spegel/fjäll/läderkarp räknas som karp, län kräver 30 reggor, annars hela Sverige, under 20 ignoreras). Väger som 4 pass (tumreglerna 2). Av/på `prefs.wheelSfr` (`#wsfr`), län `prefs.wheelLan` (`#wlan`). Under hjulet källtext och `.sfrjoin` med länk till Bli medlem. Datan saknar vikt (bara art, län, vatten, metod, bete, datum).
 - Mobil (max 700 px): `nav.tabs` blir meny längst ner (Idag, Pass, plats för `#newBtn`, Statistik, `#tabMore`). Övriga flikar ligger i `#tabMoreBox` (`.tabmore`, `display:contents` på datorn) och visas med `moreOpen`. `#newBtn` placeras med CSS som rund plusknapp i menyn, `#liveBtn` blir en rund ▶. Siffrorna visas i `.idtot` på Idag. Testerna byter flik med `tab(page, namn)`.
 - Reggagränser: `REG_OFFICIAL` (Sportfiskarnas minimivikter från 2023-06-14, utan fredade och längdmätta arter) används när användaren inte sparat egna (`regSettings` ger `official:true`). Knappen `#regOfficial` fyller i dem för den som har egna.
 - Betesfälten har rensknapp: `.clrw` med `[data-clr]` (en gemensam klicklyssnare). Listfälten (datalist) är svåra att tömma i mobilen.
@@ -69,7 +70,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 ## Idéer (bygg inte utan klartecken)
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
-- Sportfiskarnas storfiskdata i säsongshjulet. Sportfiskarna har sagt ja (2026-12-04). Bara de senaste 20 åren. Inga namn eller andra personuppgifter sparas, bara art, datum, vikt och län, och appen får bara en sammanställning per art och vecka.
+- Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
 - Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Ägaren: vänta med det tills vidare.

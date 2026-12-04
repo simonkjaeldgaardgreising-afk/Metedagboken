@@ -368,6 +368,16 @@ const scenarios = {
     check('rubrik Storfiskfönster', (await page.textContent('.wh3')) === 'Storfiskfönster');
     await page.click('.wseg[data-ws="0"][data-wk="10"]'); await W(150);
     check('tryck på fält visar detaljer', (await page.textContent('#wInfo')).includes('jun'), await page.textContent('#wInfo'));
+    await W(400);
+    check('Storfiskregistret används i specimenläget', (await page.textContent('#wheel')).includes('Sportfiskarnas Storfiskregistret') && await page.isChecked('#wsfr'));
+    check('länk till Bli medlem', !!(await page.$('.sfrjoin a[href="https://www.sportfiskarna.se/medlem/bli-medlem/"]')));
+    await page.click('.wseg[data-ws="0"][data-wk="8"]'); await W(150);
+    check('detaljer visar reggor från registret', /Storfiskregistret: \d+ reggor/.test(await page.textContent('#wInfo')), await page.textContent('#wInfo'));
+    await page.selectOption('#wlan', 'Skåne'); await W(200);
+    check('län kan väljas', (await page.inputValue('#wlan')) === 'Skåne');
+    await page.uncheck('#wsfr'); await W(200);
+    check('registret kan slås av', !(await page.textContent('#wheel')).includes('Sportfiskarnas Storfiskregistret') && !(await page.$('#wlan')));
+    await page.check('#wsfr'); await W(200); await page.selectOption('#wlan', ''); await W(200);
     await page.reload(); await W(600); await tab(page, 'prognos'); await W(300);
     check('läget sparas', (await page.textContent('.wh3')) === 'Storfiskfönster');
     // reggagräns styr vad som räknas som stor fisk

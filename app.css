@@ -830,3 +830,7 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
   .toast{bottom:calc(env(safe-area-inset-bottom,0px) + 86px)}
   .tl{bottom:calc(env(safe-area-inset-bottom,0px) + 80px)}
 }
+.wsfr{display:inline-flex;align-items:center;gap:6px;font-size:15px;min-height:40px}
+.wsfr input{width:20px;height:20px}
+.sfrjoin{margin:8px 0;padding:10px 12px;border-radius:10px;background:rgba(255,138,61,.12);font-size:14px}
+.sfrjoin a{font-weight:600;white-space:nowrap}

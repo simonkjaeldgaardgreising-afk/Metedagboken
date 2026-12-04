@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08a',punkter:['<b>Säsongshjulet lär sig av Storfiskregistret</b>: i läget Specimenfiske bygger hjulet nu på när storfiskarna faktiskt registrerats de senaste 20 åren, för hela Sverige eller ditt län. Datan används med tillstånd från Sportfiskarna. Rutan Storfiskregistret slår av det.']},
   {id:'2026-12-07z',punkter:['<b>Ny meny i mobilen</b>: menyn ligger nu längst ner där tummen når. Idag, Pass och Statistik finns direkt, resten under Mer. Den stora plusknappen i mitten startar ett nytt pass.','Sidhuvudet är mycket smalare, så mer av dagboken får plats. Antal pass och fångster står nu under datumet på Idag.','På datorn är allt som förut.']},
   {id:'2026-12-07y',punkter:['<b>Gör en bild till en fångst</b>: tryck + Fångst under en bild i passet. Då skapas en fisk med bilden och klockslaget när bilden togs. Fyll i art och vikt.']},
   {id:'2026-12-07x',punkter:['<b>Hitta saknade pass</b> hittar fler pass du redan har: nattpass räknas till morgonen efter, och bilder upp till 6 timmar före eller efter passet räknas till det. Finns ett pass några dagar ifrån på samma ställe frågar appen om det är samma tur.']},
@@ -753,6 +754,16 @@ const SEASON_PRIOR={
   ruda:{mangd:[0,0,.05,.2,.6,.9,1,.9,.5,.2,0,0],spec:[0,0,.05,.3,.8,1,.7,.6,.4,.1,0,0]},
   sarv:{mangd:[.1,.1,.2,.4,.7,.9,1,.9,.7,.4,.2,.1],spec:[.1,.1,.3,.6,.9,.8,.6,.6,.6,.5,.2,.1]},
 };
+/* Storfiskregistret (storfisk.json, gjord med tools/storfisk.py): antal registreringar per art och halvmånad, hela landet och per län.
+   Används i Specimenfiske i stället för tumreglerna. Med tillstånd från Sportfiskarna. */
+let SFR=null,sfrWait=null;
+function loadSfr(){if(SFR||sfrWait)return sfrWait;sfrWait=fetch('storfisk.json').then(r=>r.ok?r.json():null).then(j=>{SFR=j;if(j&&(ui.tab==='prognos'||ui.tab==='idag'))render()}).catch(()=>{sfrWait=null});return sfrWait}
+const sfrOn=()=>prefs.wheelSfr!==false;
+function sfrFor(s){if(!SFR||!SFR.arter)return null;const t=baseName(s).toLowerCase(),k0=/(spegel|fjäll|läder)karp/.test(t)?'karp':t;
+  const k=Object.keys(SFR.arter).find(a=>a.toLowerCase()===k0);if(!k)return null;const A=SFR.arter[k];
+  const lan=prefs.wheelLan||'',L=lan&&A.lan&&A.lan[lan],useL=L&&L.reduce((a,b)=>a+b,0)>=30;const seg=useL?L:A.seg,n=seg.reduce((a,b)=>a+b,0);if(n<20)return null;
+  const sm=seg.map((v,k)=>.25*seg[(k+23)%24]+.5*v+.25*seg[(k+1)%24]),mx=Math.max(...sm)||1;
+  return {name:k,n,seg,lan:useL?lan:'',prof:sm.map(v=>v/mx)}}
 const priorKey=s=>{const t=baseName(s).toLowerCase();if(SEASON_PRIOR[t])return t;if(/(spegel|fjäll|läder)karp/.test(t))return 'karp';return null};
 const HALF=24,segOf=d=>(+d.slice(5,7)-1)*2+(+d.slice(8,10)>15?1:0);
 const segLbl=(k,end)=>{const m=Math.floor(k/2);if(!end)return (k%2?16:1)+' '+MON[m];return (k%2?new Date(2001,m+1,0).getDate():15)+' '+MON[m]};
@@ -764,6 +775,7 @@ function bigLimit(s){
   return null;
 }
 function wheelData(mode,water,years){
+  if(mode==='spec'&&sfrOn()&&!SFR)loadSfr();
   const now=todayStr(),from=years?addDays(now,-365*years):'';
   const L=passes.filter(p=>!p.pbOnly&&p.date&&(!water||p.water===water)&&(!from||p.date>=from));
   const isSp=(c,s)=>baseName(c.species||'').toLowerCase()===baseName(s).toLowerCase();
@@ -781,10 +793,10 @@ function wheelData(mode,water,years){
       fish[k]+=good.reduce((t,c)=>t+(c.count||1),0);
       for(const c of cs)if(c.weight!=null&&!(c.count>1)&&(!best[k]||c.weight>best[k].weight))best[k]={weight:c.weight,water:p.water,date:catchDate(c,p)}}
     const tot=n.reduce((a,b)=>a+b,0),hits=hit.reduce((a,b)=>a+b,0);
-    const pk=priorKey(s),prof=pk?SEASON_PRIOR[pk][mode]:null;
+    const pk=priorKey(s),prof=pk?SEASON_PRIOR[pk][mode]:null,sfr=mode==='spec'&&sfrOn()?sfrFor(s):null;
     const base=tot?Math.max(.02,hits/tot):(mode==='spec'?.1:.4);
-    const pri=k=>prof?base*(.3+1.4*prof[Math.floor(k/2)]):base;
-    const A=2; /* tumregelns vikt i antal pass: tonas ut när egna pass blir fler */
+    const pri=k=>sfr?base*(.3+1.4*sfr.prof[k]):prof?base*(.3+1.4*prof[Math.floor(k/2)]):base;
+    const A=sfr?4:2; /* grunddatans vikt i antal pass: tonas ut när egna pass blir fler. Storfiskregistret väger mer än tumreglerna. */
     const sc=[],eff=[];
     for(let k=0;k<HALF;k++){const a=(k+HALF-1)%HALF,b=(k+1)%HALF;
       const N=n[k]+.5*(n[a]+n[b]),Hh=hit[k]+.5*(hit[a]+hit[b]);
@@ -795,7 +807,7 @@ function wheelData(mode,water,years){
     if(top.some(x=>!x)){let st=top.findIndex((x,i)=>!x&&top[(i+1)%HALF]);
       for(let i=1;i<=HALF;i++){const k=(st+i)%HALF;if(top[k]&&!top[(k+HALF-1)%HALF])wins.push([k,k]);else if(top[k])wins[wins.length-1][1]=k}}
     else wins.push([0,HALF-1]);
-    return {s,lim,n,hit,fish,best,wat,sc,eff,mx,wins,tot,hits,prior:!!prof};
+    return {s,lim,n,hit,fish,best,wat,sc,eff,mx,wins,tot,hits,prior:!!(prof||sfr),sfr};
   });
 }
 function renderWheel(){
@@ -805,12 +817,14 @@ function renderWheel(){
   const water=ui.wWater||'',years=ui.wYears==null?0:ui.wYears;
   const D=wheelData(mode,water,years);
   const waters=watersList();
+  const lans=SFR?[...new Set(Object.values(SFR.arter).flatMap(a=>Object.keys(a.lan||{})))].sort((a,b)=>a.localeCompare(b,'sv')):[];
+  const sfrCtl=mode==='spec'?`<label class="wsfr"><input type="checkbox" id="wsfr"${sfrOn()?' checked':''}> Storfiskregistret</label>${sfrOn()&&lans.length?`<select id="wlan" aria-label="Län för Storfiskregistret"><option value="">Hela Sverige</option>${lans.map(l=>`<option${prefs.wheelLan===l?' selected':''}>${esc(l)}</option>`).join('')}</select>`:''}`:'';
   const head=`<h2 class="sec">Säsongshjulet <span class="beta">Beta</span></h2>
    <p class="sub" style="margin-top:-4px">När på året det brukar gå bäst för dina arter. Ju starkare färg, desto bättre.</p>
-   <details class="wabout"><summary>Hur fungerar hjulet?</summary><p>Hjulet utgår från en <b>grunddata</b>: allmänna erfarenheter av när olika arter brukar ta, och när de stora fiskarna brukar fångas. Den ändras successivt efter <b>dina egna registreringar</b>. Ju fler pass du loggar en viss tid på året, desto mer bygger hjulet på dina egna resultat och desto mindre på grunddatan. Randiga fält visar var det ännu finns få egna pass.</p><p>I framtiden kan hjulet också bygga på annan data, till exempel storfiskstatistik. Sådan data kommer att gå att slå på och av.</p><p class="sub">Hjulet är en betaversion. Berätta gärna i Facebook-gruppen om något ser konstigt ut.</p></details>
+   <details class="wabout"><summary>Hur fungerar hjulet?</summary><p>Hjulet utgår från en <b>grunddata</b>: allmänna erfarenheter av när olika arter brukar ta, och när de stora fiskarna brukar fångas. Den ändras successivt efter <b>dina egna registreringar</b>. Ju fler pass du loggar en viss tid på året, desto mer bygger hjulet på dina egna resultat och desto mindre på grunddatan. Randiga fält visar var det ännu finns få egna pass.</p><p>I läget <b>Specimenfiske</b> bygger grunddatan på Sportfiskarnas Storfiskregister: när reggorna av varje art registrerats de senaste 20 åren, för hela Sverige eller ett län. Det går att slå av med rutan Storfiskregistret. Datan används med tillstånd från Sportfiskarna. Om ett län har för få reggor av en art används hela Sverige.</p><p class="sub">Hjulet är en betaversion. Berätta gärna i Facebook-gruppen om något ser konstigt ut.</p></details>
    <div class="wctl"><div class="pseg" role="radiogroup"><button type="button" role="radio" aria-checked="${mode==='mangd'}" data-wmode="mangd">Mängdfiske</button><button type="button" role="radio" aria-checked="${mode==='spec'}" data-wmode="spec">Specimenfiske</button></div>
    <select id="wwater" aria-label="Vattendrag">${opts(waters,water,'Alla vattendrag')}</select>
-   <select id="wyears" aria-label="Period"><option value="0"${!years?' selected':''}>Alla år</option><option value="3"${years==3?' selected':''}>Senaste 3 åren</option><option value="5"${years==5?' selected':''}>Senaste 5 åren</option></select></div>`;
+   <select id="wyears" aria-label="Period"><option value="0"${!years?' selected':''}>Alla år</option><option value="3"${years==3?' selected':''}>Senaste 3 åren</option><option value="5"${years==5?' selected':''}>Senaste 5 åren</option></select>${sfrCtl}</div>`;
   if(!D.length){el.innerHTML=head+'<div class="empty">Logga pass med fångster så visas hjulet här.</div>';bindWheel();return}
   const S=600,c=S/2,R0=82,R1=232,band=(R1-R0)/D.length,ang=k=>(k/HALF)*2*Math.PI-Math.PI/2;
   const pt=(r,a)=>[(c+r*Math.cos(a)).toFixed(2),(c+r*Math.sin(a)).toFixed(2)];
@@ -836,19 +850,22 @@ function renderWheel(){
   const nextTxt=(()=>{if(nowBest.length)return '';let best=null;for(const d of D)for(const [a] of d.wins){const w=((a-nk+HALF)%HALF);if(w>0&&(!best||w<best.w))best={w,s:d.s}}return best?`${esc(best.s)} om ${Math.max(1,Math.round(best.w*15.2/7))} v`:''})();
   const center=`<text x="${c}" y="${c-16}" text-anchor="middle" class="wc1">Nu</text>${nowBest.length?nowBest.slice(0,3).map((s,i)=>`<text x="${c}" y="${c+10+i*24}" text-anchor="middle" class="wc2">${esc(s)}</text>`).join(''):`<text x="${c}" y="${c+6}" text-anchor="middle" class="wc3">Inget toppfönster</text><text x="${c}" y="${c+28}" text-anchor="middle" class="wc3">${nextTxt?'Nästa: '+nextTxt:''}</text>`}`;
   const svg=`<svg viewBox="0 0 ${S} ${S}" class="wsvg" role="img" aria-label="Säsongshjul"><defs><pattern id="whatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="7" fill="var(--card)" opacity=".35"/></pattern></defs>${g}${center}</svg>`;
-  const winTxt=D.map(d=>{const w=d.wins.filter(([a,b])=>((b-a+HALF)%HALF)+1<HALF);return `<li><b>${esc(d.s)}</b>${mode==='spec'?`<span class="sub"> · stor = ${d.lim?`minst ${fmt(d.lim.kg,3)} kg (${d.lim.how})`:'ingen vikt loggad'}</span>`:''}<br>${w.length?w.map(([a,b])=>`${segLbl(a)}–${segLbl(b,true)}`).join(', '):'Jämnt över året'}${d.tot<10?' <span class="sub">· mest tumregler, få egna pass</span>':''}</li>`}).join('');
+  const winTxt=D.map(d=>{const w=d.wins.filter(([a,b])=>((b-a+HALF)%HALF)+1<HALF);return `<li><b>${esc(d.s)}</b>${mode==='spec'?`<span class="sub"> · stor = ${d.lim?`minst ${fmt(d.lim.kg,3)} kg (${d.lim.how})`:'ingen vikt loggad'}</span>`:''}<br>${w.length?w.map(([a,b])=>`${segLbl(a)}–${segLbl(b,true)}`).join(', '):'Jämnt över året'}${d.tot<10?` <span class="sub">· ${d.sfr?`mest Storfiskregistret (${d.sfr.n} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''})`:'mest tumregler'}, få egna pass</span>`:''}</li>`}).join('');
+  const sfrNote=mode==='spec'&&sfrOn()&&SFR?`<p class="sub">Grunddata: ${esc(SFR.kalla)}, ${SFR.n.toLocaleString('sv-SE')} registreringar ${esc(SFR.fran.slice(0,4))}–${esc(SFR.till.slice(0,4))}. Tack till alla som reggar sina fiskar!</p><p class="sfrjoin">Inte medlem i Sportfiskarna? Medlemskapet stöttar fiskevården och Storfiskregistret. <a href="https://www.sportfiskarna.se/medlem/bli-medlem/" target="_blank" rel="noopener">Bli medlem</a></p>`:'';
   el.innerHTML=head+`<div class="wgrid"><div>${svg}</div><div><h3 class="wh3">${mode==='spec'?'Storfiskfönster':'Bästa perioder'}</h3><ul class="wwins">${winTxt}</ul>
-    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på ett fält för detaljer.</p><div id="wInfo"></div></div></div>`;
+    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på ett fält för detaljer.</p>${sfrNote}<div id="wInfo"></div></div></div>`;
   bindWheel(D,mode);
 }
 function bindWheel(D,mode){
   $('#wheel').querySelectorAll('[data-wmode]').forEach(b=>b.onclick=()=>{prefs.wheel=b.dataset.wmode;savePrefs();ui.wSel=null;renderWheel()});
   const ww=$('#wwater');if(ww)ww.onchange=e=>{ui.wWater=e.target.value;ui.wSel=null;renderWheel()};
   const wy=$('#wyears');if(wy)wy.onchange=e=>{ui.wYears=+e.target.value;ui.wSel=null;renderWheel()};
+  const wf=$('#wsfr');if(wf)wf.onchange=e=>{prefs.wheelSfr=e.target.checked;savePrefs();renderWheel()};
+  const wl=$('#wlan');if(wl)wl.onchange=e=>{prefs.wheelLan=e.target.value;savePrefs();renderWheel()};
   if(!D)return;
   const show=(i,k)=>{const d=D[i];if(!d)return;const nm=mode==='spec'?'stora fiskar':'pass med fångst';
     const bw=[...d.wat[k].entries()].sort((a,b)=>b[1]-a[1])[0];
-    $('#wInfo').innerHTML=`<div class="winfo"><b>${esc(d.s)}, ${segLbl(k)}–${segLbl(k,true)}</b><br>${d.n[k]?`${d.n[k]} pass, ${d.hit[k]} ${nm} (${Math.round(d.hit[k]/d.n[k]*100)} %)${d.fish[k]?`, ${d.fish[k]} fiskar`:''}`:'Inga egna pass den här perioden'}${d.best[k]?`<br>Största: ${fmt(d.best[k].weight,3)} kg, ${esc(d.best[k].water||'')} ${esc(d.best[k].date||'')}`:''}${bw?`<br>Bäst i: ${esc(bw[0])}`:''}${d.eff[k]<3?`<br><span class="sub">Lite data: färgen bygger mest på ${d.prior?'allmänna tumregler':'närliggande perioder'}.</span>`:''}</div>`};
+    $('#wInfo').innerHTML=`<div class="winfo"><b>${esc(d.s)}, ${segLbl(k)}–${segLbl(k,true)}</b><br>${d.n[k]?`${d.n[k]} pass, ${d.hit[k]} ${nm} (${Math.round(d.hit[k]/d.n[k]*100)} %)${d.fish[k]?`, ${d.fish[k]} fiskar`:''}`:'Inga egna pass den här perioden'}${d.best[k]?`<br>Största: ${fmt(d.best[k].weight,3)} kg, ${esc(d.best[k].water||'')} ${esc(d.best[k].date||'')}`:''}${bw?`<br>Bäst i: ${esc(bw[0])}`:''}${d.sfr?`<br>Storfiskregistret: ${d.sfr.seg[k]} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''} den här halvmånaden (${esc(SFR.fran.slice(0,4))}–${esc(SFR.till.slice(0,4))})`:''}${d.eff[k]<3?`<br><span class="sub">Lite data: färgen bygger mest på ${d.sfr?'Storfiskregistret':d.prior?'allmänna tumregler':'närliggande perioder'}.</span>`:''}</div>`};
   $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');show(ui.wSel[0],ui.wSel[1])});
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
 }
