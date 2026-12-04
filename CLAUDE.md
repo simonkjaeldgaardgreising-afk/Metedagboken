@@ -72,6 +72,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
+- Specimenkartan: var reggor gjorts, och storfiskvatten inom vald radie från telefonens position. Rådatan har vattennamn + län men inga koordinater (3 701 vatten, 2 165 med bara en regga), så namnen måste matchas mot SMHI:s sjöregister (SVAR); osäkra matchningar utelämnas. Kräver nytt ja från Sportfiskarna (gällande tillstånd: art och vecka) och en lägsta gräns (förslag 5 reggor) så att enskildas ställen inte pekas ut.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
 - Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Ägaren: vänta med det tills vidare.
