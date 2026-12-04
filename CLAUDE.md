@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08g)
+## Läget nu (version 2026-12-08h)
+- Större bild i passformuläret: `openPhotoBox(ids,i)` (klass `.lbx.phbox`), öppnas av en global klicklyssnare på `#editSheet img[data-photo]` (passbilder, fiskbilder, swimbilder). Eget historiksteg; popstate-hanteraren anropar `phBoxPop` först så att bakåt bara stänger bilden.
 - Hitta saknade pass sparar listan i `fd_fmlist` (bara tid, plats, filnamn och Google-`gp`, inte bilderna) via `fmSave`, läses med `fmLoad` i `openFindMissing` och tas bort när inget förslag är kvar eller med `#fmClear`. `fmSet` slår ihop nya bilder med den sparade listan (samma `fmPk` = datum, tid och filnamn räknas en gång). Avfärdade bilder sparas en och en i `fd_photoskip2` (`fmDoSkip`); en tur är avfärdad när minst hälften av bilderna är det (`fmIsSkipped`). Gamla `fd_photoskip` (per tur) gäller fortfarande.
 - Artval i säsongshjulet: `prefs.wheelSp` (max 6, gäller oavsett vattenfilter; tomt = de mest fångade som förut). Listan `.wpick` (details, öppen-läget i `ui.wPickOpen`) har egna arter först med antal, sedan `SEASON_PRIOR` och Storfiskregistrets arter. `#wpickAuto` tömmer valet.
 - Tvingat mörkt läge i Android (Samsung, Chrome) färgade om appen: ljusa bakgrunder blev mörka och mörka kanter ljusa. Därför `<meta name="color-scheme" content="light dark">`, inga ljusa bakgrundsbilder som ikoner och ingen mörk `stroke` som textkant. Testa med `chromium.launch({args:['--enable-features=WebContentsForceDark']})`.

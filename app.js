@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08h',punkter:['Tryck på en bild i passformuläret för att se den större, till exempel för att se vilket swim den togs vid. Bläddra mellan passets bilder med pilarna eller genom att svepa. Tiden när bilden togs visas under.']},
   {id:'2026-12-08g',punkter:['<b>Hitta saknade pass minns listan</b>: förslagen finns kvar tills du gått igenom dem, även om appen stängs. Nya bilder läggs till i listan. Turer du avfärdat kommer inte tillbaka, även om du väljer bilderna igen i en annan uppsättning.']},
   {id:'2026-12-08f',punkter:['<b>Välj arter i säsongshjulet</b>: under Arter väljer du upp till sex arter, även sådana du inte fångat. Valet gäller för alla vatten. Väljer du inga visas de du fångat mest, som förut.']},
   {id:'2026-12-08e',punkter:['Telefoner med tvingat mörkt läge (till exempel Samsung) ändrade appens färger, så att artnamnen i säsongshjulet blev suddiga och plusknappen röd med svart plus. Nu talar appen om att den redan har ett mörkt läge, och artnamnen ligger på en mörk ruta.']},
@@ -3798,6 +3799,31 @@ function renderCatches(){
   renderPhotos();
   hydrateImgs(el);
 }
+/* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
+function openPhotoBox(ids,i){
+  const box=document.createElement('div');box.className='lbx phbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Bild');
+  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div>
+    <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
+  document.body.append(box);
+  const show=async()=>{const id=ids[i],h=E&&E.phInfo&&E.phInfo[id];box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
+    const [d,tm]=(h&&h.date||'').split(' ');box.querySelector('#pbCap').textContent=d?`Tagen ${shortDate(d)}${tm?' kl '+tm:''}`:'';
+    const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
+    box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1};
+  const go=d=>{const n=i+d;if(n>=0&&n<ids.length){i=n;show()}};
+  /* Bakåtknappen stänger bara bilden: ett eget historiksteg som popstate-hanteraren lämnar till phBoxPop */
+  const done=()=>{box.remove();document.removeEventListener('keydown',key,true)};
+  try{history.pushState({fd:NI,pb:1},'');phBoxPop=done}catch{}
+  const close=()=>{if(box.isConnected)history.back()};
+  const key=e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}};
+  document.addEventListener('keydown',key,true);
+  box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);box.querySelector('#pbClose').onclick=close;
+  box.querySelector('.lbx-img').addEventListener('click',e=>{if(e.target.classList.contains('lbx-img'))close()});
+  let x0=null;const area=box.querySelector('.lbx-img');
+  area.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  area.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null});
+  show()}
+document.addEventListener('click',e=>{const im=e.target.closest('#editSheet img[data-photo]');if(!im)return;
+  const ids=[...document.querySelectorAll('#editSheet img[data-photo]')].map(x=>x.dataset.photo);openPhotoBox(ids,Math.max(0,ids.indexOf(im.dataset.photo)))});
 function renderPhotos(){
   const el=$('#photoList');
   const cs=(E.p.catches||[]).filter(c=>c.species||c.weight!=null||c.length!=null);
@@ -4352,7 +4378,7 @@ function samples(){
 }
 
 /* ---------- webbläsarens bakåt/framåt ---------- */
-let NAV=[{t:'tab',tab:ui.tab}],NI=0,navRestoring=false,lbxClose=null;
+let NAV=[{t:'tab',tab:ui.tab}],NI=0,navRestoring=false,lbxClose=null,phBoxPop=null;
 const navSame=(a,b)=>!!a&&!!b&&JSON.stringify(a)===JSON.stringify(b);
 function navPush(d){
   if(navRestoring)return;
@@ -4383,6 +4409,7 @@ function navRestore(d){
   }finally{navRestoring=false}
 }
 window.addEventListener('popstate',e=>{
+  if(phBoxPop){const f=phBoxPop;phBoxPop=null;f();return}
   const i=e.state&&e.state.fd!=null?Math.min(e.state.fd,NAV.length-1):0;
   const goingBack=i<NI;NI=i;
   const d=NAV[i];

@@ -307,7 +307,7 @@ const scenarios = {
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
     { const t = await page.textContent('#welcome');
-      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && t.includes('version 2026-12-07') && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && /version 2026-12-0[78]/.test(t) && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
     await page.click('#wClose'); await W(300);
     await tab(page, 'installn'); await page.click('#pNews'); await W(200);
     check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));
@@ -862,6 +862,14 @@ const scenarios = {
     check('nytt pass ifyllt från bilderna', await page.inputValue('#e_date') === '2023-05-10' && await page.inputValue('#e_start') === '05:40' && await page.inputValue('#e_end') === '07:10' && await page.inputValue('#e_water') === 'Testsjön',
       [await page.inputValue('#e_date'), await page.inputValue('#e_start'), await page.inputValue('#e_end'), await page.inputValue('#e_water')]);
     check('bilderna följer med', (await page.$$('#ePhotoList img, #editSheet .ph img, #editSheet [data-photo]')).length >= 2);
+    await page.click('#photoList img[data-photo] >> nth=1'); await W(400);
+    check('tryck på passbild visar den större', !!(await page.$('.phbox img[src^="blob:"]')) && (await page.textContent('.phbox')).includes('2 / 2') && (await page.textContent('.phbox')).includes('kl 07:10'), await page.textContent('.phbox'));
+    await page.click('.phbox .prev'); await W(200);
+    check('bläddra bland passbilderna', (await page.textContent('.phbox')).includes('1 / 2'));
+    await page.keyboard.press('Escape'); await W(300);
+    check('Escape stänger bara bilden', !(await page.$('.phbox')) && !(await page.$eval('#editSheet', e => e.hidden)));
+    await page.click('#photoList img[data-photo] >> nth=0'); await W(300); await page.goBack(); await W(400);
+    check('bakåt stänger bara bilden', !(await page.$('.phbox')) && !(await page.$eval('#editSheet', e => e.hidden)));
     await page.fill('#e_target', 'Karp');
     await page.click('#photoList [data-newfish] >> nth=1'); await W(300);
     check('bild blir fångst med bildens klockslag', (await page.$$('.catchrow')).length === 1 && await page.inputValue('.catchrow [data-k=time]') === '07:10' && await page.inputValue('.catchrow [data-k=species]') === 'Karp',

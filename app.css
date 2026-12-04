@@ -856,3 +856,5 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .wpicklist label{display:flex;align-items:center;gap:6px;min-height:36px}
 .wpicklist input{width:20px;height:20px;flex:none}
 .wpn{color:var(--mute);font-size:13px}
+#editSheet img[data-photo]{cursor:zoom-in}
+.phbox{z-index:2100}
