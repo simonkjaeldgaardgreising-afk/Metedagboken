@@ -877,7 +877,7 @@ const scenarios = {
     check('bilden flyttad till fisken', (await page.$$('#photoList .ph')).length === 1 && (await page.$$('.catchrow .cph img')).length === 1);
     await page.fill('.catchrow [data-k=weight]', '13,2');
     await page.click('#eSave'); await W(1500);
-    await tab(page, 'sync'); await page.click('#findMissing'); await W(300);
+    check('tillbaka i Hitta saknade pass efter sparning', await page.$eval('#fmDlg', d => d.open));
     const txt2 = await page.textContent('#fmBody');
     check('skapat pass ger inget nytt förslag', (await page.$$('.fmcard')).length === 1 && txt2.includes('2 har redan pass'), txt2.slice(0, 400));
     await page.setInputFiles('#fmFiles', files); await W(1200);

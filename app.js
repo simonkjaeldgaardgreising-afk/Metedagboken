@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08i',punkter:['Hitta saknade pass: när du sparat eller stängt ett pass som du skapat från listan kommer du tillbaka till listan, på samma ställe. Turen du just gjorde klar är borta.']},
   {id:'2026-12-08h',punkter:['Tryck på en bild i passformuläret för att se den större, till exempel för att se vilket swim den togs vid. Bläddra mellan passets bilder med pilarna eller genom att svepa. Tiden när bilden togs visas under.']},
   {id:'2026-12-08g',punkter:['<b>Hitta saknade pass minns listan</b>: förslagen finns kvar tills du gått igenom dem, även om appen stängs. Nya bilder läggs till i listan. Turer du avfärdat kommer inte tillbaka, även om du väljer bilderna igen i en annan uppsättning.']},
   {id:'2026-12-08f',punkter:['<b>Välj arter i säsongshjulet</b>: under Arter väljer du upp till sex arter, även sådana du inte fångat. Valet gäller för alla vatten. Väljer du inga visas de du fångat mest, som förut.']},
@@ -3545,7 +3546,7 @@ function drawChart(box,p){
   };
   draw();const ro=new ResizeObserver(draw);ro.observe(box);
 }
-function closeSheets(){if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
+function closeSheets(){const fm=E&&E.fromFm;if(fm)setTimeout(openFindMissing,350);if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
 
 /* ---------- editor ---------- */
 let E=null,map=null,marker=null;
@@ -4325,7 +4326,7 @@ async function fmCreate(c){
   const d=$('#fmDlg'),pl=fmPlace(c),d0=c.days[0],d1=c.days[c.days.length-1];
   const p={id:uid(),date:d0,start:c.first.time||'',end:c.last.time&&c.last.time!==c.first.time||d1>d0?c.last.time:'',water:pl?pl.water:'',spot:pl?pl.spot:'',lat:c.lat!=null?+c.lat.toFixed(6):null,lon:c.lon!=null?+c.lon.toFixed(6):null,notes:'',photos:[],catches:[]};
   if(d1>d0)p.dateEnd=d1;
-  c.done=true;d.close();openEdit(p,{isNew:true});
+  c.done=true;fmUi.scroll=d.scrollTop;d.close();openEdit(p,{isNew:true});if(E)E.fromFm=true;
   const st=$('#gpStatus'),L=c.items.slice(0,20);
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
@@ -4333,7 +4334,9 @@ async function fmCreate(c){
   if(st)st.textContent=`${E?E.p.photos.length:0} bild${E&&E.p.photos.length===1?'':'er'} från turen. Fyll i fångsten och tryck Spara.${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!x.file&&!x.gp)?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
   if(!p.water)toast('Skriv in vilket vatten det var');
 }
-function openFindMissing(){const d=$('#fmDlg');if(!fmState)fmLoad();fmRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
+/* Öppnas också igen när ett pass från listan sparats eller stängts (E.fromFm), på samma ställe i listan */
+function openFindMissing(){const d=$('#fmDlg');if(!fmState)fmLoad();fmRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+  if(fmUi.scroll){const y=fmUi.scroll;fmUi.scroll=0;requestAnimationFrame(()=>{d.scrollTop=y})}}
 
 /* ---------- backup ---------- */
 const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
