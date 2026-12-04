@@ -875,6 +875,10 @@ const scenarios = {
     check('bild blir fångst med bildens klockslag', (await page.$$('.catchrow')).length === 1 && await page.inputValue('.catchrow [data-k=time]') === '07:10' && await page.inputValue('.catchrow [data-k=species]') === 'Karp',
       [await page.inputValue('.catchrow [data-k=time]'), await page.inputValue('.catchrow [data-k=species]')]);
     check('bilden flyttad till fisken', (await page.$$('#photoList .ph')).length === 1 && (await page.$$('.catchrow .cph img')).length === 1);
+    await page.fill('.catchrow [data-k=species]', '');
+    await page.selectOption('#photoList [data-move]', { index: 1 }); await W(300);
+    check('flera bilder till samma fisk, även utan art', (await page.$$('#photoList .ph')).length === 0 && (await page.$$('.catchrow .cph img')).length === 2);
+    await page.fill('.catchrow [data-k=species]', 'Karp');
     await page.fill('.catchrow [data-k=weight]', '13,2');
     await page.click('#eSave'); await W(1500);
     check('tillbaka i Hitta saknade pass efter sparning', await page.$eval('#fmDlg', d => d.open));

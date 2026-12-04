@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08k',punkter:['Flera bilder till samma fångst: under varje passbild finns Koppla till fisk…, där alla fiskar i passet går att välja, även en ny fisk utan art. Gör till exempel en fångst av första bilden med + Fångst och koppla sedan resten av bilderna till samma fisk.']},
   {id:'2026-12-08j',punkter:['Sällskap: lägg till flera personer. Välj eller skriv ett namn så läggs det till, och ta bort med krysset. De du fiskat med oftast visas som knappar. Gäller både i passet och när du startar ett pass.']},
   {id:'2026-12-08i',punkter:['Hitta saknade pass: när du sparat eller stängt ett pass som du skapat från listan kommer du tillbaka till listan, på samma ställe. Turen du just gjorde klar är borta.']},
   {id:'2026-12-08h',punkter:['Tryck på en bild i passformuläret för att se den större, till exempel för att se vilket swim den togs vid. Bläddra mellan passets bilder med pilarna eller genom att svepa. Tiden när bilden togs visas under.']},
@@ -3851,8 +3852,9 @@ document.addEventListener('click',e=>{const im=e.target.closest('#editSheet img[
   const ids=[...document.querySelectorAll('#editSheet img[data-photo]')].map(x=>x.dataset.photo);openPhotoBox(ids,Math.max(0,ids.indexOf(im.dataset.photo)))});
 function renderPhotos(){
   const el=$('#photoList');
-  const cs=(E.p.catches||[]).filter(c=>c.species||c.weight!=null||c.length!=null);
-  const sel=id=>cs.length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk"><option value="">Passbild</option>${cs.map(c=>`<option value="${esc(c.id)}">→ ${catchTxt(c)}</option>`).join('')}</select>`:'';
+  /* Alla fiskar i passet går att koppla bilden till, även en ny utan art än, så att flera bilder kan höra till samma fångst */
+  const opts=()=>`<option value="">Koppla till fisk…</option>${(E.p.catches||[]).map((c,i)=>`<option value="${esc(c.id)}">→ Fisk ${i+1}: ${catchTxt(c)}${c.time?' kl '+esc(c.time):''}</option>`).join('')}`;
+  const sel=id=>(E.p.catches||[]).length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk">${opts()}</select>`:'';
   el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>${sel(id)}</div>`).join('');
   el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=(E.phInfo||{})[id],[d,tm]=(h&&h.date||'').split(' ');
     const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
@@ -3861,6 +3863,7 @@ function renderPhotos(){
     E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[id]);E.p.catches.push(c);renderCatches();renderPhotos();
     const r=[...document.querySelectorAll('.catchrow')].pop();r?.scrollIntoView({block:'center'});r?.querySelector('[data-k=weight]')?.focus();toast('Ny fångst med bilden. Fyll i art och vikt.')});
   el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
+  el.querySelectorAll('[data-move]').forEach(s=>{const upd=()=>{collect();const h=opts();if(s.dataset.h!==h){s.innerHTML=h;s.dataset.h=h}};s.addEventListener('pointerdown',upd);s.addEventListener('focus',upd)});
   el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
 }

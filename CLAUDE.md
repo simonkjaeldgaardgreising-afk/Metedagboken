@@ -38,7 +38,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08j)
+## Läget nu (version 2026-12-08k)
+- Passbildernas val `[data-move]` listar alla fiskar (`opts()` i `renderPhotos`, även utan art) och byggs om vid `pointerdown`/`focus` efter `collect()`.
 - Sällskap som namnlappar: `peopleBox(id,ph)` + `bindPeople(id,initial)` (namnen i `box._names`, snabbknappar `[data-padd]`, ta bort `[data-prm]`), läses med `peopleVal(id)` (lappar + det som står kvar i fältet). Används för `e_company` och `lsCompany`.
 - Efter ett pass från Hitta saknade pass öppnas listan igen: `fmCreate` sätter `E.fromFm` och sparar `fmUi.scroll`, `closeSheets` anropar `openFindMissing` som återställer scrollen.
 - Större bild i passformuläret: `openPhotoBox(ids,i)` (klass `.lbx.phbox`), öppnas av en global klicklyssnare på `#editSheet img[data-photo]` (passbilder, fiskbilder, swimbilder). Eget historiksteg; popstate-hanteraren anropar `phBoxPop` först så att bakåt bara stänger bilden.
