@@ -848,3 +848,11 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .wwins li.on{border-color:#ff2d2d;box-shadow:0 0 0 1px #ff2d2d,0 0 12px rgba(255,45,45,.45)}
 @media (prefers-reduced-motion:reduce){.wring.on,.wwin.on{animation:none}}
 .plusi{display:none}
+.wpick{margin:0 0 8px}
+.wpick summary{cursor:pointer;font-weight:600;padding:6px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wpickbox{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
+.wpickbox .sub{margin:0 0 6px}
+.wpicklist{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:2px 10px;max-height:260px;overflow:auto;margin-top:6px}
+.wpicklist label{display:flex;align-items:center;gap:6px;min-height:36px}
+.wpicklist input{width:20px;height:20px;flex:none}
+.wpn{color:var(--mute);font-size:13px}

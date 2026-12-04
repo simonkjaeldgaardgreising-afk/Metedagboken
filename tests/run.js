@@ -377,6 +377,14 @@ const scenarios = {
     await page.click('.wwins li[data-wsp="0"]'); await W(150);
     await page.click('.wh3'); await W(150);
     check('tryck utanför släcker', !(await page.$('.wsvg.hl')) && !(await page.$('.wwins li.on')));
+    await page.click('.wpick summary'); await W(150);
+    await page.check('[data-wpick="Sutare"]'); await W(250);
+    check('vald art visas i hjulet', (await page.$$eval('.wsp', e => e.map(x => x.textContent))).join() === 'Sutare' && !!(await page.$('.wpick[open]')));
+    await page.selectOption('#wwater', { index: 1 }); await W(250);
+    check('artvalet gäller oavsett vatten', (await page.$$eval('.wsp', e => e.map(x => x.textContent))).join() === 'Sutare');
+    await page.selectOption('#wwater', ''); await W(200);
+    await page.click('#wpickAuto'); await W(250);
+    check('Visa mina vanligaste återställer', (await page.$$eval('.wsp', e => e.length)) > 1 && (await page.evaluate(() => (JSON.parse(localStorage.fd_prefs || '{}').wheelSp || []).length)) === 0);
     check('länk till Bli medlem', !!(await page.$('.sfrjoin a[href="https://www.sportfiskarna.se/medlem/bli-medlem/"]')));
     await page.click('.wseg[data-ws="0"][data-wk="8"]'); await W(150);
     check('detaljer visar reggor från registret', /Storfiskregistret: \d+ reggor/.test(await page.textContent('#wInfo')), await page.textContent('#wInfo'));
