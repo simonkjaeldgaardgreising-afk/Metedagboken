@@ -69,7 +69,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 ## Idéer (bygg inte utan klartecken)
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
-- Sportfiskarnas storfiskdata i säsongshjulet, om de svarar ja. Bara de senaste 20 åren.
+- Sportfiskarnas storfiskdata i säsongshjulet. Sportfiskarna har sagt ja (2026-12-04). Bara de senaste 20 åren. Inga namn eller andra personuppgifter sparas, bara art, datum, vikt och län, och appen får bara en sammanställning per art och vecka.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
 - Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Ägaren: vänta med det tills vidare.
