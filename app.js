@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08o',punkter:['Listan med vatten följer fisketypen: väljer du Sjö visas inte åar och hav, väljer du Å/älv visas inte sjöar och så vidare. Vatten appen inte vet typen på visas alltid. Typen tas från dina tidigare pass och SMHI-stationer, annars från namnet (till exempel -ån, -sjön, -sundet). Exemplet i fältet ändras också.']},
   {id:'2026-12-08n',punkter:['Ny fisketyp: Kust från land. Välj Kust överst i passet eller när du startar ett pass. Knapparna för fisketyp har fått kortare namn: Sjö, Å/älv, Kust, Båt och Is.']},
   {id:'2026-12-08m',punkter:['Hitta saknade pass: Skapa mäskning gör en mäskning av bilderna, med datum, klockslag, plats och bilder ifyllda. Fyll i vad du mäskade med och spara, så är du tillbaka i listan.']},
   {id:'2026-12-08l',punkter:['Hitta saknade pass: när appen frågar om det är samma tur som ett pass du har finns knappen Lägg bilderna i det passet. Passet öppnas med bilderna tillagda, och när du sparat kommer du tillbaka till listan.']},
@@ -2718,7 +2719,7 @@ function openLiveStart(){
   const rodsTxt=()=>{const L=lastRods($('#lsWater').value.trim(),$('#lsSpot').value.trim()),n=parseInt($('#lsRods').value)||0;
     $('#lsRodsTxt').innerHTML=n?L&&L.rods.length===n?`Spöna läggs ut som förra gången: ${L.rods.map(r=>`<b>${esc(r.name)}</b>${setTxt(r.sets[0])?' '+setTxt(r.sets[0]):''}`).join(', ')}. Ändra under passet genom att trycka på spöt.`:'Du loggar varje spö för sig och väljer spö när du trycker Fisk eller Run.':'Med 0 spön loggar du som tidigare, utan koppling till spön.'};
   const rec=()=>{showRecent($('#lsRecent'),$('#lsWater').value.trim(),$('#lsSpot').value.trim());rodsTxt()};$('#lsRods').oninput=rodsTxt;
-  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=()=>{if(!$('#lsMode').dataset.user)$('#lsMode').value=suggestMode($('#lsWater').value.trim());sw()};$('#lsMode').onchange=()=>{$('#lsMode').dataset.user='1'};$('#lsSpot').onchange=rec;sw();
+  const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=()=>{if(!$('#lsMode').dataset.user)$('#lsMode').value=suggestMode($('#lsWater').value.trim());sw()};$('#lsMode').onchange=()=>{$('#lsMode').dataset.user='1';fillWaterListF($('#lsMode').value,$('#lsWater'))};fillWaterListF($('#lsMode').value,$('#lsWater'));$('#lsSpot').onchange=rec;sw();
   $('#lsCancel').onclick=()=>d.close();
   $('#lsNav').onclick=()=>openNav($('#lsWater').value.trim());
   bindPeople('lsCompany','');
@@ -2833,6 +2834,21 @@ function drawLive(){
    all gammal statistik fortsätter att fungera även utan spön. */
 const MODES={'':'Sjö från land',rinn:'Rinnande vatten',kust:'Kust från land',bat:'Båt',is:'Is'};
 const MODES_SHORT={'':'Sjö',rinn:'Å/älv',kust:'Kust',bat:'Båt',is:'Is'};
+/* Vattnets typ för listan med vatten: 'rinn', 'kust', 'sjo' eller null (okänd). I första hand från passen (fisketyp Å/älv
+   eller Kust) och SMHI-stationen, annars från namnets slut. Sjö från land är förvalt och säger därför inget om vattnet. */
+function waterType(w){if(!w)return null;const ms=new Set(passes.filter(x=>normS(x.water)===normS(w)).map(x=>x.mode||''));
+  if(ms.has('rinn')||stationFor(w))return 'rinn';if(ms.has('kust'))return 'kust';
+  const n=w.trim().toLowerCase();
+  if(/(ån|älven|älv|bäcken|bäck|strömmen|ström|forsen|kanalen)$/.test(n))return 'rinn';
+  if(/(sundet|sund|fjorden|fjord|havet|bukten|skärgården|kusten|hamnen)$/.test(n))return 'kust';
+  if(/(sjön|sjö|sjöarna|dammar|dammen|damm|gölen|göl|tjärnen|tjärn|träsket|träsk|vattnet|mossen|gropen)$/.test(n))return 'sjo';
+  return null}
+/* Vattenlistan och exemplet i fältet efter fisketyp: vatten av en annan känd typ visas inte. Båt visar alla, is inte rinnande. */
+const WEX={'':'t.ex. Ringsjön',rinn:'t.ex. Mörrumsån',kust:'t.ex. Öresund',bat:'t.ex. Vänern',is:'t.ex. Ringsjön'};
+function fillWaterListF(m,inp){const ok={'':['sjo'],rinn:['rinn'],kust:['kust'],bat:['sjo','rinn','kust'],is:['sjo','kust']}[m||'']||['sjo','rinn','kust'];
+  const all=[...$('#waterList').options].map(o=>o.value);
+  $('#waterListF').innerHTML=all.filter(w=>{const ty=waterType(w);return !ty||ok.includes(ty)}).map(w=>`<option>${esc(w)}</option>`).join('');
+  if(inp){inp.setAttribute('list','waterListF');inp.placeholder=WEX[m||'']||WEX['']}}
 const gpsMode=p=>!!p&&(p.mode==='bat'||p.mode==='is');
 /* Föreslagen fisketyp för ett vatten: som senaste passet där, annars rinnande vatten om vattnet har en SMHI-station. */
 function suggestMode(w){const L=passes.filter(x=>!x.sample&&!x.live&&normS(x.water)===normS(w)).sort((a,b)=>b.date.localeCompare(a.date));const m=L[0]?.mode||'';return m||(w&&stationFor(w)?'rinn':'')}
@@ -2940,6 +2956,7 @@ function rodsLastBtn(force){const el=$('#rodsLastSlot');if(!el)return;const p=E.
   if(L)$('#eLastRods').onclick=()=>{collect();const L2=lastRods(p.water,p.spot);if(!L2)return;p.rods=L2.rods;if(!p.mode&&L2.mode)setFtype(L2.mode);renderRodsForm();renderCatches()}}
 /* Fisketyp i passformuläret. Fält som inte passar döljs med CSS (data-ft på formuläret), värdena finns kvar. */
 function setFtype(m){if(!E)return;if(m)E.p.mode=m;else delete E.p.mode;const f=$('#eForm');if(f)f.dataset.ft=m||'land';
+  const wi=$('#eForm #e_water');if(wi&&E.p.kind!=='mask')fillWaterListF(m,wi);
   document.querySelectorAll('#eForm [data-ft]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ft===(m||'')))}
 function collectRods(){const p=E.p;
   document.querySelectorAll('.rodf').forEach(el=>{const r=rodById(p,el.dataset.rod);if(!r)return;r.name=el.querySelector('[data-rk=name]').value.trim()||r.name;
@@ -3676,6 +3693,7 @@ function openEdit(src,opt={}){
     if(!advForm()&&!(E.p.rods||[]).length){const L=lastRods(w,$('#e_spot').value.trim());if(L&&L.rods.length){collect();E.p.rods=L.rods;if(!E.ftUser&&L.mode)setFtype(L.mode);renderRodsForm();renderCatches()}}
     moreTxt()});
   sh.querySelectorAll('.ftype [data-ft]').forEach(b=>b.onclick=()=>{E.ftUser=true;setFtype(b.dataset.ft)});
+  fillWaterListF(p.mode||'',$('#e_water'));
   if(isNew&&!src)$('#e_water').addEventListener('change',()=>{if(!E.ftUser)setFtype(suggestMode($('#e_water').value.trim()))});
   E.swimBlobs=new Map();E.swimNew=[];
   const swimUI=()=>{const w=$('#e_water').value.trim(),n=$('#e_spot').value.trim();

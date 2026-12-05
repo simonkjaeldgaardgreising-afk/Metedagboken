@@ -1280,6 +1280,14 @@ const scenarios = {
     check('is döljer wraps och visar Min position nu', !(await page.isVisible('.catchrow .wraprow')) && (await page.isVisible('[data-cgps]')));
     await page.click('.ftype [data-ft=rinn]'); await W(100);
     check('rinnande vatten visar wraps', await page.isVisible('.catchrow .wraprow'));
+    { const wl = () => page.$$eval('#waterListF option', o => o.map(x => x.value));
+      await page.evaluate(() => { document.getElementById('waterList').innerHTML = ['Mörrumsån', 'Ringsjön', 'Öresund', 'Okänt vatten'].map(s => `<option>${s}</option>`).join(''); });
+      await page.click('.ftype [data-ft=""]'); await W(100);
+      check('sjö: inga åar eller hav i listan', JSON.stringify(await wl()) === JSON.stringify(['Ringsjön', 'Okänt vatten']) && (await page.getAttribute('#e_water', 'list')) === 'waterListF', await wl());
+      await page.click('.ftype [data-ft=rinn]'); await W(100);
+      check('å/älv: Mörrumsån och exempel', JSON.stringify(await wl()) === JSON.stringify(['Mörrumsån', 'Okänt vatten']) && (await page.getAttribute('#e_water', 'placeholder')).includes('Mörrumsån'), await wl());
+      await page.click('.ftype [data-ft=kust]'); await W(100);
+      check('kust: bara hav', JSON.stringify(await wl()) === JSON.stringify(['Öresund', 'Okänt vatten']) && (await page.getAttribute('#e_water', 'placeholder')).includes('Öresund'), await wl()); }
     await page.click('.ftype [data-ft=kust]'); await W(100);
     check('kust från land: wraps men ingen GPS-knapp', (await page.isVisible('.catchrow .wraprow')) && !(await page.isVisible('[data-cgps]')) && (await page.getAttribute('.ftype [data-ft=kust]', 'title')) === 'Kust från land');
     await page.click('.ftype [data-ft=bat]'); await page.click('#eSave'); await W(900);
