@@ -872,6 +872,23 @@ const scenarios = {
     check('tryck på passbild visar den större', !!(await page.$('.phbox img[src^="blob:"]')) && (await page.textContent('.phbox')).includes('2 / 2') && (await page.textContent('.phbox')).includes('kl 07:10'), await page.textContent('.phbox'));
     await page.click('.phbox .prev'); await W(200);
     check('bläddra bland passbilderna', (await page.textContent('.phbox')).includes('1 / 2'));
+    { const before = await page.getAttribute('#photoList img[data-photo] >> nth=0', 'data-photo');
+      check('vrid-knapp på passbilden', await page.isVisible('#pbRot'));
+      await page.click('#pbRot'); await W(600);
+      const after = await page.getAttribute('#photoList img[data-photo] >> nth=0', 'data-photo');
+      check('vriden bild får nytt id och visas', after && after !== before && !!(await page.$('.phbox img[src^="blob:"]')), [before, after]);
+      await page.keyboard.press('Escape'); await W(300);
+      const b64 = await page.evaluate(async () => { const c = document.createElement('canvas'); c.width = 40; c.height = 20; c.getContext('2d').fillRect(0, 0, 10, 10); const b = await new Promise(r => c.toBlob(r, 'image/jpeg'));
+        return await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(b); }); });
+      await page.setInputFiles('#ePhotos', { name: 'bred.jpg', mimeType: 'image/jpeg', buffer: Buffer.from(b64, 'base64') }); await W(800);
+      await page.click('#photoList img[data-photo] >> nth=-1'); await W(400);
+      const sz = () => page.$eval('.phbox img', i => i.naturalWidth + 'x' + i.naturalHeight);
+      const s0 = await sz(); await page.click('#pbRot'); await W(700); const s1 = await sz();
+      if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/vrid.png' }); await page.setViewportSize({ width: 1280, height: 900 }); }
+      check('vridningen byter bredd och höjd', s0 === '40x20' && s1 === '20x40', [s0, s1]);
+      await page.keyboard.press('Escape'); await W(300);
+      await page.click('#photoList [data-id] >> nth=-1'); await W(200);
+      await page.click('#photoList img[data-photo] >> nth=0'); await W(300); }
     await page.keyboard.press('Escape'); await W(300);
     check('Escape stänger bara bilden', !(await page.$('.phbox')) && !(await page.$eval('#editSheet', e => e.hidden)));
     await page.click('#photoList img[data-photo] >> nth=0'); await W(300); await page.goBack(); await W(400);

@@ -4125,16 +4125,30 @@ function renderCatches(){
   renderPhotos();
   hydrateImgs(el);
 }
+/* Vrider en bild ett kvarts varv medurs (ny JPEG) */
+async function rotateBlob(b,deg=90){const bmp=await createImageBitmap(b,{imageOrientation:'from-image'}),s=deg%180!==0,c=document.createElement('canvas');
+  c.width=s?bmp.height:bmp.width;c.height=s?bmp.width:bmp.height;const x=c.getContext('2d');x.translate(c.width/2,c.height/2);x.rotate(deg*Math.PI/180);x.drawImage(bmp,-bmp.width/2,-bmp.height/2);
+  return await new Promise((res,rej)=>c.toBlob(o=>o?res(o):rej(new Error('Bilden gick inte att vrida')),'image/jpeg',.9))}
+/* Byter en bild i formuläret mot en vriden kopia med nytt id. Den gamla bilden tas bort när passet sparas (den används inte längre),
+   och den nya synkas som en ny bild. Gäller passets bilder och fiskarnas bilder. */
+const rotatable=id=>!!E&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(c=>cPhotos(c).includes(id)));
+async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
+  const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
+  if(E.phInfo&&E.phInfo[id])E.phInfo[nid]=E.phInfo[id];
+  E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
+  for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}}
+  if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
 /* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
 function openPhotoBox(ids,i){
   const box=document.createElement('div');box.className='lbx phbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Bild');
-  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div>
+  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
   document.body.append(box);
   const show=async()=>{const id=ids[i],h=E&&E.phInfo&&E.phInfo[id];box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
     const [d,tm]=(h&&h.date||'').split(' ');box.querySelector('#pbCap').textContent=d?`Tagen ${shortDate(d)}${tm?' kl '+tm:''}`:'';
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
-    box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1};
+    box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!rotatable(ids[i])};
+  box.querySelector('#pbRot').onclick=async()=>{const b=box.querySelector('#pbRot');if(b.disabled)return;b.disabled=true;try{const n=await rotateInForm(ids[i]);if(n){ids[i]=n;await show()}}catch(e){toast(e.message||'Bilden gick inte att vrida')}b.disabled=false};
   const go=d=>{const n=i+d;if(n>=0&&n<ids.length){i=n;show()}};
   /* Bakåtknappen stänger bara bilden: ett eget historiksteg som popstate-hanteraren lämnar till phBoxPop */
   const done=()=>{box.remove();document.removeEventListener('keydown',key,true)};
