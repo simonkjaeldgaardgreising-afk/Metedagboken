@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08p',punkter:['Vattenstånd och havstemperatur vid kusten från SMHI. Öppna ett kustvatten under Vatten och koppla det till en mätstation (den närmaste föreslås). Då syns vattenståndet och havstemperaturen under passet och dagarna före, om vattnet stiger eller sjunker, och hur fisket gått vid högt och lågt vatten och vid olika temperatur. Gamla pass i vattnet får värdena i efterhand.']},
   {id:'2026-12-08o',punkter:['Listan med vatten följer fisketypen: väljer du Sjö visas inte åar och hav, väljer du Å/älv visas inte sjöar och så vidare. Vatten appen inte vet typen på visas alltid. Typen tas från dina tidigare pass och SMHI-stationer, annars från namnet (till exempel -ån, -sjön, -sundet). Exemplet i fältet ändras också.']},
   {id:'2026-12-08n',punkter:['Ny fisketyp: Kust från land. Välj Kust överst i passet eller när du startar ett pass. Knapparna för fisketyp har fått kortare namn: Sjö, Å/älv, Kust, Båt och Is.']},
   {id:'2026-12-08m',punkter:['Hitta saknade pass: Skapa mäskning gör en mäskning av bilderna, med datum, klockslag, plats och bilder ifyllda. Fyll i vad du mäskade med och spara, så är du tillbaka i listan.']},
@@ -936,10 +937,13 @@ function preBox(p){const pre=p.weather&&p.weather.pre;if(!pre||!pre.length)retur
   const fp=p.flow&&p.flow.pre||{},ft=flowPreTxt(p);
   const fl=d=>{const q=fp[d.date];if(q==null)return '';const nx=fp[addDays(d.date,1)]??(addDays(d.date,1)===p.date?p.flow.q:null);
     const tr=nx==null?'':nx>q*1.04?' ↗':nx<q*.96?' ↘':'';return `<span class="preflow">${fq(q)} m³/s${tr}</span>`};
-  return `<h3 style="font-size:20px;margin-top:18px">Dagarna före</h3><p class="sub" style="margin:2px 0 8px">${preTxt(p)}${ft?' · '+ft:''}</p>
+  const sp=p.sea&&p.sea.pre||{},stp=p.sea&&p.sea.tpre||{},st=seaPreTxt(p);
+  const sl=d=>{const v=sp[d.date],tv=stp[d.date];if(v==null&&tv==null)return '';const nx=v==null?null:sp[addDays(d.date,1)]??(addDays(d.date,1)===p.date?p.sea.lvl:null);
+    const tr=nx==null?'':nx>v+3?' ↗':nx<v-3?' ↘':'';return `<span class="presea">${v!=null?cmS(v)+tr:''}${v!=null&&tv!=null?' · ':''}${tv!=null?fmt(tv,1)+'° i havet':''}</span>`};
+  return `<h3 style="font-size:20px;margin-top:18px">Dagarna före</h3><p class="sub" style="margin:2px 0 8px">${preTxt(p)}${ft?' · '+ft:''}${st?' · '+st:''}</p>
    <div class="pregrid">${pre.map((d,k)=>`<div class="preday"><span class="sub">${pre.length-k} ${pre.length-k===1?'dag':'dagar'} före<br>${esc(dl(d.date))}</span><b>${fmt(d.tmin,0)}–${fmt(d.tmax,0)}°</b><span>${esc(WMO[d.code]||'')}</span>
      <span class="prewind">${arrow(d.dir)} ${fmt(d.wind,0)} m/s ${esc(compass(d.dir))}${d.gust>d.wind+3?` <span class="sub">(byar ${fmt(d.gust,0)})</span>`:''}</span>
-     <span class="sub">${d.precip>=.2?fmt(d.precip,1)+' mm · ':''}${fmt(d.pressure,0)} hPa${d.dp!=null&&Math.abs(d.dp)>=2?(d.dp>0?' ↗':' ↘'):''}</span>${fl(d)}</div>`).join('')}</div>`}
+     <span class="sub">${d.precip>=.2?fmt(d.precip,1)+' mm · ':''}${fmt(d.pressure,0)} hPa${d.dp!=null&&Math.abs(d.dp)>=2?(d.dp>0?' ↗':' ↘'):''}</span>${fl(d)}${sl(d)}</div>`).join('')}</div>`}
 /* Senaste dagarnas väder vid ett vatten, för start av pass och live-läget */
 const recentCache=new Map();
 function waterPos(w,spot){const s=spot?findSwim(w,spot):null;if(s&&s.lat!=null)return {lat:+s.lat,lon:+s.lon};
@@ -954,6 +958,8 @@ async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return
   try{const pre=await recentPre(w,spot);if(!pre||!pre.length){el.innerHTML='';return}
     const fake={water:w,spot,date:todayStr(),weather:{pre}};
     const st=stationFor(w,spot);if(st&&st.id){try{const days=await flowSeries(st.id),last=days[days.length-1];if(last&&last[0]>=addDays(todayStr(),-4)){const pf=preFlow(days,todayStr());fake.flow={q:flowAt(days,addDays(todayStr(),-1))??last[1],pre:pf}}}catch{}}
+    const ss=seaFor(w,spot);if(ss){try{const L=await seaSeries(6,ss.id),T=ss.tid?await seaSeries(5,ss.tid).catch(()=>null):null;const lh=L.h[L.h.length-1];
+      if(lh*36e5>Date.now()-4*864e5)fake.sea={lvl:r1(L.v[L.v.length-1]),pre:seaPre(L,todayStr()),tpre:T?seaPre(T,todayStr(),1):{}}}catch{}}
     el.innerHTML=preBox(fake).replace('>Dagarna före<','>Senaste dagarna vid '+esc(w)+'<').replace(/före<br>/g,'sedan<br>')}
   catch{el.innerHTML='<p class="sub">Kunde inte hämta vädret de senaste dagarna. Är du uppkopplad?</p>'}}
 
@@ -1001,7 +1007,7 @@ function preFlow(days,date){const o={};for(let k=3;k>=1;k--){const d=addDays(dat
 const fq=q=>fmt(q,q<10?2:1);
 /* Station för ett pass: swimmets egen station om den är vald, annars vattnets */
 function stationFor(w,spot){const wi=winfo(w);if(!wi)return null;const o=spot&&wi.swims?Object.entries(wi.swims).find(([k])=>normS(k)===normS(spot)):null;
-  return o?{id:o[1].station,name:o[1].stationName,swim:o[0]}:{id:wi.station,name:wi.stationName}}
+  return o?{id:o[1].station,name:o[1].stationName,swim:o[0]}:wi.station?{id:wi.station,name:wi.stationName}:null}
 /* Sparar flödet på passen i ett vatten så att det syns i passvyn och statistiken */
 async function fillPassFlow(w){let n=0;const now=new Date().toISOString(),cache=new Map();
   for(const p of passes.filter(x=>normS(x.water)===normS(w)&&!x.pbOnly&&!x.live)){const st=stationFor(w,p.spot);if(!st||(p.flow&&p.flow.station===st.id&&p.flow.pre))continue;
@@ -1016,7 +1022,8 @@ function flowSvg(days,from,to,list){const pts=days.filter(([d])=>d>=from&&d<=to)
   const mo=[];for(let d=new Date(from);d<=new Date(to);d.setMonth(d.getMonth()+1)){const s=d.toISOString().slice(0,7)+'-01';if(s>=from)mo.push(s)}
   return `<svg viewBox="0 0 ${W} ${Hh}" class="gsvg" role="img" aria-label="Vattenföring"><text x="${ml-6}" y="${Y(hi/1.1)+4}" text-anchor="end" class="gax">${fmt(hi/1.1,0)}</text><text x="${ml-6}" y="${Y(0)}" text-anchor="end" class="gax">0</text>${mo.map(m=>`<line x1="${X(m)}" x2="${X(m)}" y1="8" y2="${Hh-mb}" stroke="var(--line)"/><text x="${X(m)+3}" y="${Hh-4}" class="gax">${MONL[+m.slice(5,7)-1]}</text>`).join('')}<path d="${path}" fill="none" stroke="var(--lake2)" stroke-width="2.2"/>${marks}</svg>`}
 async function renderFlowBox(w,list){
-  const el=$('#wvFlow');if(!el)return;const wi=winfo(w);
+  const el=$('#wvFlow');if(!el)return;const wi0=winfo(w),wi=wi0&&wi0.station?wi0:null;
+  if(!wi&&waterType(w)==='kust'){el.innerHTML='';return}
   if(!wi){el.innerHTML=`<h2 class="sec">Vattenföring</h2><p class="sub">Är det ett rinnande vatten? Koppla det till en mätstation hos SMHI så visas flödet nu, vad som är normalt för årstiden och hur fisket gått vid olika flöden.</p><button type="button" class="btn small" id="wvFlowLink">Koppla till SMHI-station</button><div id="wvFlowPick"></div>`;
     $('#wvFlowLink').onclick=()=>pickStation(w,list);return}
   el.innerHTML=`<h2 class="sec">Vattenföring <span class="sub" style="font-size:15px;font-weight:400">· SMHI ${esc(wi.stationName)}</span></h2><p class="sub">Hämtar…</p>`;
@@ -1039,7 +1046,7 @@ async function renderFlowBox(w,list){
     <p class="sub" style="font-size:12px">Källa: SMHI, öppna data (vattenföring per dygn). De senaste värdena är preliminära.</p>`;
   $('#wvFlowChange').onclick=()=>pickStation(w,list);
   el.querySelectorAll('[data-swst]').forEach(b=>b.onclick=()=>pickStation(w,list,b.dataset.swst));
-  $('#wvFlowDel').onclick=async()=>{const t={id:wi.id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==wi.id).concat(t);refresh();autoSync();renderFlowBox(w,list)};
+  $('#wvFlowDel').onclick=async()=>{if(wi.sea){const rec=structuredClone(wi);for(const k of ['station','stationName','river','swims'])delete rec[k];await saveRec(rec)}else{const t={id:wi.id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==wi.id).concat(t);refresh();autoSync()}renderFlowBox(w,list)};
 }
 let stMap=null;
 async function pickStation(w,list,swim){
@@ -1075,6 +1082,149 @@ async function pickStation(w,list,swim){
     ${swim&&wi&&cur&&cur.swim?`<button type="button" class="btn small" id="wvStReset">Använd vattnets station (${esc(wi.stationName)})</button>`:''}</div>`;
   $('#wvStQ').oninput=e=>draw(e.target.value);draw('');
   if($('#wvStReset'))$('#wvStReset').onclick=()=>choose({id:wi.station,name:wi.stationName,river:wi.river});
+}
+
+/* ---------- vattenstånd och havstemperatur från SMHI (kust) ---------- */
+/* Ett vatten kan kopplas till en station för havsvattenstånd (parameter 6, cm i RH2000, timvärden). Havstemperaturen
+   (parameter 5) tas från närmaste temperaturstation inom 30 km. Hela arkivet hämtas en gång per station och sparas lokalt
+   (förnyas efter 12 timmar när det behövs). Tiderna i filerna är UTC och sparas som timmar sedan 1970. */
+const OCOBS='https://opendata-download-ocobs.smhi.se/api/version/latest/parameter/';
+const seaSt={},seaMem=new Map();
+async function seaStationList(par){
+  if(seaSt[par])return seaSt[par];
+  const k='ocobs-st-'+par,c=await getOne('meta',k);if(c&&Date.now()-c.v.t<7*864e5)return seaSt[par]=c.v.list;
+  const r=await fetch(OCOBS+par+'.json');if(!r.ok)throw new Error('SMHI svarade inte');const j=await r.json();
+  const list=(j.station||[]).filter(s=>s.active).map(s=>({id:String(s.key),name:s.name,lat:s.latitude,lon:s.longitude}));
+  await put('meta',{k,v:{t:Date.now(),list}});return seaSt[par]=list}
+function parseOcobs(txt){const rows=[],cnt=new Map();
+  for(const l of txt.split(/\r?\n/)){const m=l.match(/^(\d{4})-(\d\d)-(\d\d) (\d\d):00:00;(-?[\d.]+);([A-Z]*);([\d.]*)/);if(!m)continue;
+    const d=m[7]===''?0:+m[7];cnt.set(d,(cnt.get(d)||0)+1);rows.push([Date.UTC(+m[1],m[2]-1,+m[3],+m[4])/36e5,+m[5],d])}
+  /* flera mätdjup för temperaturen: det grundaste som har mest data (inom 3 m) */
+  const ds=[...cnt.keys()].sort((a,b)=>a-b),shallow=ds.filter(d=>d<=ds[0]+3),dep=shallow.sort((a,b)=>cnt.get(b)-cnt.get(a))[0];
+  const f=rows.filter(x=>x[2]===dep).sort((a,b)=>a[0]-b[0]);
+  const h=new Int32Array(f.length),v=new Float32Array(f.length);let n=0;for(const x of f){if(n&&h[n-1]===x[0])continue;h[n]=x[0];v[n]=x[1];n++}
+  return {h:h.slice(0,n),v:v.slice(0,n),depth:dep??0}}
+async function seaSeries(par,id,force){const k='ocobs-'+par+'-'+id;
+  if(seaMem.has(k)&&!force)return seaMem.get(k);
+  const c=await getOne('meta',k);
+  if(c&&!force&&(Date.now()-c.v.t<12*36e5||!navigator.onLine)){seaMem.set(k,c.v);return c.v}
+  try{const r=await fetch(`${OCOBS}${par}/station/${id}/period/corrected-archive/data.csv`);if(!r.ok)throw new Error('SMHI svarade inte');
+    const s=parseOcobs(await r.text());if(!s.h.length)throw new Error('Inga värden från stationen');s.t=Date.now();
+    await put('meta',{k,v:s});seaMem.set(k,s);return s}
+  catch(e){if(c){seaMem.set(k,c.v);return c.v}throw e}}
+const msH=ms=>Math.floor(ms/36e5),mean=v=>v.reduce((a,x)=>a+x,0)/v.length;
+const hIdx=(s,h)=>{let lo=0,hi=s.h.length;while(lo<hi){const m=(lo+hi)>>1;if(s.h[m]<h)lo=m+1;else hi=m}return lo};
+function seaRange(s,a,b){const out=[];for(let i=hIdx(s,a);i<s.h.length&&s.h[i]<=b;i++)out.push(s.v[i]);return out}
+function seaDay(s,d){const a=msH(new Date(d+'T00:00').getTime()),v=seaRange(s,a,a+23);return v.length>=6?mean(v):null}
+const halfM=d=>(+d.slice(5,7)-1)*2+(+d.slice(8,10)>15?1:0);
+/* Normalt vattenstånd per halvmånad vid stationen (alla år) */
+function seaNormals(s){if(s.norm)return s.norm;const B=Array.from({length:24},()=>[]);
+  for(let i=0;i<s.h.length;i++){const d=new Date(s.h[i]*36e5);B[d.getUTCMonth()*2+(d.getUTCDate()>15?1:0)].push(s.v[i])}
+  return s.norm=B.map(a=>{if(a.length<200)return null;a.sort((x,y)=>x-y);return {p25:a[Math.floor(a.length*.25)],med:a[a.length>>1],p75:a[Math.floor(a.length*.75)]}})}
+function seaLvlInfo(L,lvl,date){const o={};const n=seaNormals(L)[halfM(date)];
+  if(n){o.cls=lvl<n.p25?'lågt':lvl>n.p75?'högt':'normalt';o.dev=Math.round(lvl-n.med)}
+  const l3=seaDay(L,addDays(date,-3));if(l3!=null)o.tr=lvl>l3+5?'stigande':lvl<l3-5?'sjunkande':'stabilt';return o}
+const r1=x=>Math.round(x*10)/10;
+function seaPre(s,date,dec){const o={};for(let k=3;k>=1;k--){const d=addDays(date,-k),x=seaDay(s,d);if(x!=null)o[d]=dec?r1(x):Math.round(x)}return o}
+/* Vattenstånd och temperatur under passet */
+function seaPassInfo(p,L,T){const pw=passWindow(p),a=msH(new Date(pw.from).getTime()),b=msH(new Date(pw.to).getTime()),o={};
+  if(L){const v=seaRange(L,a,b);if(v.length){o.lvl=r1(mean(v));o.lmin=r1(Math.min(...v));o.lmax=r1(Math.max(...v));o.ld=r1(v[v.length-1]-v[0]);Object.assign(o,seaLvlInfo(L,o.lvl,p.date));o.pre=seaPre(L,p.date)}}
+  if(T){const v=seaRange(T,a,b);if(v.length){o.temp=r1(mean(v));o.tpre=seaPre(T,p.date,1)}}
+  return o.lvl!=null||o.temp!=null?o:null}
+/* Station för ett pass: swimmets egen om den är vald, annars vattnets */
+function seaFor(w,spot){const wi=winfo(w);if(!wi||!wi.sea)return null;const o=spot&&wi.seaSwims?Object.entries(wi.seaSwims).find(([k])=>normS(k)===normS(spot)):null;
+  return o?{...o[1],swim:o[0]}:wi.sea}
+async function seaTempNear(pos){try{const T=await seaStationList(5);const n=T.map(s=>({s,d:distM(pos,{lat:s.lat,lon:s.lon})})).sort((a,b)=>a.d-b.d)[0];return n&&n.d<=30000?n.s:null}catch{return null}}
+async function fillPassSea(w){let n=0;const now=new Date().toISOString(),cache=new Map();
+  const get=async(par,id)=>{const k=par+'-'+id;if(!cache.has(k)){let s=null;try{s=await seaSeries(par,id)}catch{}cache.set(k,s)}return cache.get(k)};
+  for(const p of passes.filter(x=>normS(x.water)===normS(w)&&!x.pbOnly&&!x.live)){const st=seaFor(w,p.spot);if(!st||(p.sea&&p.sea.station===st.id))continue;
+    const L=await get(6,st.id),T=st.tid?await get(5,st.tid):null;if(!L&&!T)continue;
+    const o=seaPassInfo(p,L,T);if(!o)continue;p.sea={station:st.id,stationName:st.name,tStation:st.tid||null,tName:st.tname||null,...o};p.updatedAt=now;await put('passes',p);n++}
+  if(n){refresh();autoSync()}return n}
+const cmS=x=>(x>0?'+':x<0?'−':'')+fmt(Math.abs(x),0)+' cm';
+const seaTxt=s=>s?[s.lvl!=null?`vattenstånd ${cmS(s.lvl)}${s.cls?` (${s.cls}${s.dev!=null?', '+cmS(s.dev)+' mot normalt':''})`:''}${s.tr?', '+s.tr:''}`:'',s.temp!=null?`havet ${fmt(s.temp,1)}°`:''].filter(Boolean).join(' · '):'';
+function seaPreTxt(p){const s=p.sea;if(!s||!s.pre||s.lvl==null)return '';const ds=Object.keys(s.pre).sort();if(!ds.length)return '';const ch=s.lvl-s.pre[ds[0]];
+  return Math.abs(ch)<5?'vattenståndet stabilt':`vattenståndet ${ch>0?'steg':'sjönk'} ${fmt(Math.abs(ch),0)} cm`}
+async function seaHint(p){if(p.mode!=='kust'&&waterType(p.water)!=='kust')return '';const pos=waterPos(p.water,p.spot);if(!pos)return '';const st=await seaStationList(6);
+  const near=st.map(s=>({s,d:distM(pos,{lat:s.lat,lon:s.lon})})).sort((a,b)=>a.d-b.d)[0];if(!near||near.d>50000)return '';
+  return `<div class="flowhint"><span>🌊 SMHI mäter vattenståndet vid ${esc(near.s.name)} (${fmt(near.d/1000,near.d<10000?1:0)} km bort). Koppla ${esc(p.water)} till stationen så syns vattenstånd och havstemperatur här, under passet och dagarna före.</span><button type="button" class="btn small">Koppla</button></div>`}
+function seaSvg(L,from,to,list){const pts=[];for(let d=from;d<=to;d=addDays(d,1)){const x=seaDay(L,d);if(x!=null)pts.push([d,x])}if(pts.length<5)return '';
+  const W=640,Hh=150,ml=56,mb=22,t0=new Date(from).getTime(),t1=new Date(to).getTime(),X=d=>ml+(new Date(d).getTime()-t0)/(t1-t0)*(W-ml-8);
+  const qs=pts.map(p=>p[1]),lo=Math.min(0,...qs)-5,hi=Math.max(0,...qs)+5,Y=q=>8+(1-(q-lo)/(hi-lo||1))*(Hh-mb-8);
+  const path=pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('');
+  const marks=(list||[]).filter(p=>p.date>=from&&p.date<=to).map(p=>`<circle cx="${X(p.date).toFixed(1)}" cy="${Hh-mb+6}" r="4.5" fill="${nCatch(p)?'var(--fly)':'var(--mute)'}"><title>${esc(p.date)}: ${nCatch(p)?nCatch(p)+' fisk':'blankpass'}</title></circle>`).join('');
+  const mo=[];for(let d=new Date(from);d<=new Date(to);d.setMonth(d.getMonth()+1)){const s=d.toISOString().slice(0,7)+'-01';if(s>=from)mo.push(s)}
+  return `<svg viewBox="0 0 ${W} ${Hh}" class="gsvg" role="img" aria-label="Vattenstånd"><line x1="${ml}" x2="${W-8}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)" stroke-dasharray="4 4"/><text x="${ml-6}" y="${Y(hi-5)+4}" text-anchor="end" class="gax">${cmS(hi-5)}</text><text x="${ml-6}" y="${Y(0)+4}" text-anchor="end" class="gax">0</text><text x="${ml-6}" y="${Y(lo+5)+4}" text-anchor="end" class="gax">${cmS(lo+5)}</text>${mo.map(m=>`<line x1="${X(m)}" x2="${X(m)}" y1="8" y2="${Hh-mb}" stroke="var(--line)"/><text x="${X(m)+3}" y="${Hh-4}" class="gax">${MONL[+m.slice(5,7)-1]}</text>`).join('')}<path d="${path}" fill="none" stroke="var(--lake2)" stroke-width="2.2"/>${marks}</svg>`}
+const TBINS=['under 5°','5–10°','10–15°','15–20°','över 20°'],tBin=t=>t==null?null:TBINS[t<5?0:t<10?1:t<15?2:t<20?3:4];
+async function renderSeaBox(w,list){
+  const el=$('#wvSea');if(!el)return;const wi=winfo(w),st=wi&&wi.sea;
+  if(!st){if(waterType(w)!=='kust'){el.innerHTML='';return}
+    el.innerHTML=`<h2 class="sec">Vattenstånd och havstemperatur</h2><p class="sub">Koppla vattnet till en mätstation hos SMHI så visas vattenståndet och havstemperaturen nu, under dina pass och dagarna före, och hur fisket gått vid högt och lågt vatten.</p><button type="button" class="btn small" id="wvSeaLink">Koppla till SMHI-station</button><div id="wvSeaPick"></div>`;
+    $('#wvSeaLink').onclick=()=>pickSeaStation(w,list);return}
+  el.innerHTML=`<h2 class="sec">Vattenstånd <span class="sub" style="font-size:15px;font-weight:400">· SMHI ${esc(st.name)}</span></h2><p class="sub">Hämtar…</p>`;
+  let L,T=null;try{L=await seaSeries(6,st.id)}catch(e){el.innerHTML=`<h2 class="sec">Vattenstånd</h2><p class="err">Kunde inte hämta data från SMHI (${esc(e.message)}).</p><div class="row"><button type="button" class="btn small" id="wvSeaDel">Koppla bort</button></div>`;$('#wvSeaDel').onclick=()=>seaUnlink(w,list);return}
+  if(st.tid)try{T=await seaSeries(5,st.tid)}catch{}
+  await fillPassSea(w);
+  const lh=L.h[L.h.length-1],lv=L.v[L.v.length-1],ld=new Date(lh*36e5),lday=ld.toISOString().slice(0,10),li=seaLvlInfo(L,lv,lday);
+  const lt=T&&T.h.length?{v:T.v[T.v.length-1],d:new Date(T.h[T.h.length-1]*36e5)}:null;
+  const ps=passes.filter(p=>normS(p.water)===normS(w)&&!p.pbOnly&&!p.live&&p.sea);
+  const grp=(name,keys,fn)=>{const rows=keys.map(k=>{const L2=ps.filter(p=>fn(p)===k),n=L2.length;return {k,n,ok:L2.filter(p=>nCatch(p)).length,fish:L2.reduce((a,p)=>a+nCatch(p),0)}});const mx=Math.max(.1,...rows.map(r=>r.n?r.fish/r.n:0));
+    return `<h3 class="wsub">${name}</h3><div class="scroll"><table class="matab"><thead><tr><th></th><th>Pass</th><th>Med fångst</th><th>Fiskar per pass</th></tr></thead><tbody>${rows.map(r=>`<tr${r.n<5?' class="thin"':''}><td>${r.k[0].toUpperCase()+r.k.slice(1)}</td><td class="n">${r.n}</td><td class="n">${r.n?Math.round(r.ok/r.n*100)+' %':'–'}</td><td><span class="mabar"><i style="width:${r.n?Math.round(r.fish/r.n/mx*100):0}%"></i></span> ${r.n?fmt(r.fish/r.n,1):'–'}</td></tr>`).join('')}</tbody></table></div>`};
+  const sws=swimNames(w),tm=d=>d.toLocaleString('sv-SE',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+  const lvlPs=ps.filter(p=>p.sea.lvl!=null),tPs=ps.filter(p=>p.sea.temp!=null);
+  el.innerHTML=`<h2 class="sec">Vattenstånd <span class="sub" style="font-size:15px;font-weight:400">· SMHI ${esc(st.name)}</span></h2>
+    <div class="kpis"><div class="kpi"><b>${cmS(lv)}</b><span>${esc(tm(ld))}</span></div>${li.cls?`<div class="kpi"><b>${li.cls[0].toUpperCase()+li.cls.slice(1)}</b><span>${cmS(li.dev)} mot normalt för årstiden</span></div>`:''}${li.tr?`<div class="kpi"><b>${li.tr[0].toUpperCase()+li.tr.slice(1)}</b><span>jämfört med för 3 dagar sedan</span></div>`:''}${lt?`<div class="kpi"><b>${fmt(lt.v,1)}°</b><span>havet vid ${esc(st.tname)}</span></div>`:''}</div>
+    ${seaSvg(L,addDays(lday,-90),lday,ps.filter(p=>p.sea.station===st.id))}
+    <p class="sub">Dygnsmedel de senaste 3 månaderna vid ${esc(st.name)} (cm i höjdsystemet RH2000, 0 ≈ medelvattenstånd). Prickar är dina pass: orange med fångst, grå blankpass.</p>
+    ${sws.length?`<h3 class="wsub" style="margin-top:14px">Station per swim</h3><p class="sub" style="margin:0 0 6px">Ett swim kan ligga närmare en annan station. Passen i swimmet räknas då mot den.</p>
+      <div class="swst">${sws.map(n=>{const o=seaFor(w,n);return `<div class="swstrow"><span><b>${esc(n)}</b><br><span class="sub">${o.swim?'SMHI '+esc(o.name):'Samma som vattnet ('+esc(st.name)+')'}</span></span><button type="button" class="btn small" data-seast="${esc(n)}">Välj station</button></div>`}).join('')}</div>`:''}
+    ${lvlPs.length>=4?`<h3 class="wsub" style="margin-top:18px">Fångst och vattenstånd</h3><p class="sub">Dina ${lvlPs.length} pass här, efter vattenståndet under passet jämfört med det normala för årstiden vid stationen. Ljusa rader bygger på färre än 5 pass.</p>${grp('Vattenstånd',['lågt','normalt','högt'],p=>p.sea.cls)}${grp('Trend',['sjunkande','stabilt','stigande'],p=>p.sea.tr)}`:''}
+    ${tPs.length>=4?`${grp('Havstemperatur under passet',TBINS,p=>tBin(p.sea.temp))}`:''}
+    <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="wvSeaChange">Byt station för vattnet</button><button type="button" class="btn small" id="wvSeaDel">Koppla bort</button></div><div id="wvSeaPick"></div>
+    <p class="sub" style="font-size:12px">Källa: SMHI, öppna data (havsvattenstånd och havstemperatur, timvärden${st.tid?`, temperatur från ${esc(st.tname)}`:', ingen temperaturstation inom 30 km'}). Data före juli 2019 och de senaste värdena är inte kvalitetskontrollerade.</p>`;
+  $('#wvSeaChange').onclick=()=>pickSeaStation(w,list);
+  el.querySelectorAll('[data-seast]').forEach(b=>b.onclick=()=>pickSeaStation(w,list,b.dataset.seast));
+  $('#wvSeaDel').onclick=()=>seaUnlink(w,list);
+}
+async function seaUnlink(w,list){const wi=winfo(w);if(!wi)return;const now=new Date().toISOString();
+  if(wi.station){const rec=structuredClone(wi);delete rec.sea;delete rec.seaSwims;await saveRec(rec)}
+  else{const t={id:wi.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==wi.id).concat(t);refresh();autoSync()}
+  renderSeaBox(w,list)}
+let seaMapL=null;
+async function pickSeaStation(w,list,swim){
+  const box=$('#wvSeaPick');box.innerHTML='<p class="sub">Hämtar SMHI:s stationer…</p>';box.scrollIntoView({block:'nearest'});
+  let st;try{st=await seaStationList(6)}catch(e){box.innerHTML=`<p class="err">Kunde inte hämta stationer från SMHI. Är du uppkopplad?</p>`;return}
+  const wi=winfo(w),cur=swim?seaFor(w,swim):wi&&wi.sea?wi.sea:null;
+  const swRec=swim?findSwim(w,swim):null;
+  const ref=swRec&&swRec.lat!=null?{lat:+swRec.lat,lon:+swRec.lon,lbl:swim}:(()=>{const pos=waterPos(w);return pos?{lat:pos.lat,lon:pos.lon,lbl:w}:null})();
+  const choose=async s=>{const ex=winfo(w),now=new Date().toISOString();
+    const tp=await seaTempNear(ref&&swim?ref:{lat:s.lat,lon:s.lon});
+    const val={id:s.id,name:s.name,tid:tp?tp.id:null,tname:tp?tp.name:null};
+    const rec=ex?structuredClone(ex):{id:uid(),kind:'waterinfo',water:w,createdAt:now};
+    if(swim){rec.seaSwims={...(rec.seaSwims||{})};if(rec.sea&&s.id===rec.sea.id)delete rec.seaSwims[swim];else rec.seaSwims[swim]=val}
+    else rec.sea=val;
+    for(const p of passes.filter(x=>normS(x.water)===normS(w)&&x.sea&&(!swim||normS(x.spot)===normS(swim))))delete p.sea;
+    await saveRec(rec);if(seaMapL){rmMap(seaMapL);seaMapL=null}toast(swim?`${swim} kopplat till ${s.name}`:`${w} kopplat till ${s.name}`);renderSeaBox(w,list)};
+  const draw=q=>{const qq=normS(q||'');let SL=st.map(s=>({...s,dist:ref?distM(ref,{lat:s.lat,lon:s.lon}):null}));
+    if(qq)SL=SL.filter(s=>normS(s.name).includes(qq));if(ref)SL.sort((a,b)=>a.dist-b.dist);else SL.sort((a,b)=>a.name.localeCompare(b.name,'sv'));
+    const top=SL.slice(0,8);
+    $('#wvSeaList').innerHTML=top.map((s,k)=>`<button type="button" class="stbtn${cur&&cur.id===s.id?' cur':''}" data-sst="${esc(s.id)}"><span class="stno">${k+1}</span><b>${esc(s.name)}</b> <span class="sub">${s.dist!=null?`${s.dist<10000?fmt(s.dist/1000,1):fmt(s.dist/1000,0)} km bort`:''}${cur&&cur.id===s.id?' · vald':''}</span></button>`).join('')||'<p class="sub">Ingen station matchar.</p>';
+    $('#wvSeaList').querySelectorAll('[data-sst]').forEach(b=>b.onclick=()=>choose(st.find(x=>x.id===b.dataset.sst)));
+    if(seaMapL){rmMap(seaMapL);seaMapL=null}
+    const mb=$('#wvSeaMap');if(!window.L||!top.length){mb.hidden=true;return}mb.hidden=false;
+    seaMapL=L.map(mb,{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(seaMapL);const b=[];
+    top.forEach((s,k)=>{const m=L.circleMarker([s.lat,s.lon],{radius:11,color:'#fff',weight:2,fillColor:cur&&cur.id===s.id?'#2f9e44':'#1971c2',fillOpacity:.95});
+      if(m.bindTooltip)m.bindTooltip(`${k+1}. ${s.name}`,{permanent:k<4,direction:'top',offset:[0,-8]});m.on('click',()=>choose(s));m.addTo(seaMapL);b.push([s.lat,s.lon])});
+    if(ref){L.circleMarker([ref.lat,ref.lon],{radius:8,color:'#fff',weight:2,fillColor:'#ff7a1f',fillOpacity:1}).addTo(seaMapL);b.push([ref.lat,ref.lon])}
+    if(b.length>1)seaMapL.fitBounds(b.slice(0,ref?3:4).concat(ref?[[ref.lat,ref.lon]]:[]),{padding:[30,30],maxZoom:12});else seaMapL.setView(b[0],10);
+    setTimeout(()=>seaMapL&&seaMapL.invalidateSize&&seaMapL.invalidateSize(),60)};
+  box.innerHTML=`<div class="stpick"><h3 class="wsub" style="margin:10px 0 0">${swim?'Station för swimmet '+esc(swim):'Station för '+esc(w)}</h3>
+    <input id="wvSeaQ" placeholder="Sök station, t.ex. Kalmar" autocomplete="off">
+    <p class="sub" style="margin:6px 0">${ref?`Närmast ${esc(ref.lbl)} överst. Orange prick är ${swim&&swRec&&swRec.lat!=null?'swimmet':'vattnet'}, blå prickar är stationer för vattenstånd. Havstemperaturen tas från närmaste station som mäter den.`:'Vattnet har ingen position, sök på namn.'}</p>
+    <div id="wvSeaMap" class="stmap" hidden></div><div id="wvSeaList"></div>
+    ${swim&&cur&&cur.swim&&wi&&wi.sea?`<button type="button" class="btn small" id="wvSeaReset">Använd vattnets station (${esc(wi.sea.name)})</button>`:''}</div>`;
+  $('#wvSeaQ').oninput=e=>draw(e.target.value);draw('');
+  if($('#wvSeaReset'))$('#wvSeaReset').onclick=()=>choose({id:wi.sea.id,name:wi.sea.name,lat:0,lon:0});
 }
 
 /* ---------- djupkarta (Deeper) och positioner för betet ---------- */
@@ -2016,7 +2166,7 @@ function openWaterView(w,selSwim){
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
-    <div id="wvFlow" class="flowbox"></div>
+    <div id="wvFlow" class="flowbox"></div><div id="wvSea" class="flowbox"></div>
     ${preWindStats(w)}
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
@@ -2065,7 +2215,7 @@ function openWaterView(w,selSwim){
   // karta
   const pts=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);
   const ref=list.find(p=>p.lat!=null);
-  renderFlowBox(w,list);
+  renderFlowBox(w,list);renderSeaBox(w,list);
   {const imp=async(inp,merge)=>{const f=inp.files[0];inp.value='';if(!f)return;$('#wvDSt').textContent='Läser in djupdata…';
       try{const r=await importDepth(w,f,merge);toast(`${r.n.toLocaleString('sv')} mätpunkter importerade, ${fmt(r.grid.min,1)}–${fmt(r.grid.max,1)} m`);const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y}
       catch(e){$('#wvDSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
@@ -2646,7 +2796,7 @@ function renderIdag(){
       ${!on('ytd')?'':card('stats','📈',`${yr} hittills`,`${yp.length} pass · ${ycat.reduce((t,x)=>t+(x.c.count||1),0)} fiskar · ${ycat.filter(x=>isRegga(x.c)).length} reggor${ybig?`<br><span class="sub">Största: ${catchTxt(ybig.c)}, ${esc(ybig.p.water)}</span>`:''}`)}
     </div>`;
   {const yb=$('#yrIdag');if(yb){const yr=t.getMonth()===0?t.getFullYear()-1:t.getFullYear();if(passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){yb.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay2">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen2">Skapa bild</button></span></div>`;$('#yrOpen2').onclick=()=>openYear(yr);$('#yrPlay2').onclick=()=>openYearStory(yr);yrBannerTap(yb,yr);setTimeout(ysPrefetch,1500)}}}
-  {const fb=$('#idFlow');const lw=real.find(p=>winfo(p.water))?.water;
+  {const fb=$('#idFlow');const lw=real.find(p=>winfo(p.water)?.station)?.water;
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
      const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
@@ -3519,6 +3669,7 @@ function openView(id,back,hl){
         <h3 style="font-size:24px">Fångst</h3>
         ${cs.length?`<div class="scroll"><table><thead><tr><th>Art</th><th>Längd</th><th>Vikt</th>${cs.some(c=>c.girth!=null)?'<th>Omkrets</th>':''}<th>Tid</th><th>Bete</th>${cs.some(c=>c.wraps!=null||c.pos)?'<th>Plats</th>':''}</tr></thead><tbody>${cs.map(c=>`<tr data-cid="${esc(c.id)}"><td><b>${esc(c.species||'Okänd')}</b>${pbTags(c)}${sfrTag(c)}${sfrCandidate(c)?`<button type="button" class="btn small sfrbtn" data-sfr="${esc(c.id)}">${c.sfr&&c.sfr.sent?'Storfiskanmälan':c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'}</button>`:''}${c.angler?`<div class="sub">Fångad av ${esc(c.angler)}</div>`:''}${c.rod&&rodName(p,c.rod)?`<div class="sub">🎣 ${esc(rodName(p,c.rod))}${c.rig?' · '+esc(c.rig):''}</div>`:''}${c.indiv?`<button type="button" class="ivtag" data-ivtag="${esc(c.indiv)}">🐟 ${esc(indivName(c.indiv))}</button>`:''}${c.notes?`<div class="sub">${esc(c.notes)}</div>`:''}${c.species?`<button type="button" class="btn small cshare" data-cshare="${esc(c.id)}">📤 Dela som bild</button>`:''}</td><td class="n">${c.length!=null?fmt(c.length)+' cm':'–'}</td><td class="n">${c.weight!=null?fmt(c.weight,3)+' kg':'–'}</td>${cs.some(c=>c.girth!=null)?`<td class="n">${c.girth!=null?fmt(c.girth)+' cm':'–'}</td>`:''}<td class="n">${c.date&&passDays(p).length>1?esc(dayLbl(c.date))+(c.time?'<br>':''):''}${esc(c.time||'')}</td><td>${esc(c.bait||'')}</td>${cs.some(c=>c.wraps!=null||c.pos)?`<td><div class="mkcell">${c.mark?markThumb(findMark(p.water,p.spot,c.mark)):''}<span>${wrapTxt(c)}${c.pos?`${c.wraps!=null?'<br>':''}<span class="sub">📍 ${esc(posInfo(c.pos,p.water,p.spot)||posTxt(c.pos))}</span>`:''}</span></div></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="sub">Blankpass – inga fångster registrerade.</p>'}
         ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${p.flow.stationName||winfo(p.water)?' · SMHI '+esc(p.flow.stationName||winfo(p.water).stationName):''}</p>`:''}
+        ${p.sea?`<p class="sub" style="margin-top:${p.flow?4:12}px">🌊 Under passet: ${esc(seaTxt(p.sea))}${p.sea.lmin!=null&&p.sea.lmax-p.sea.lmin>=3?` (${cmS(p.sea.lmin)} till ${cmS(p.sea.lmax)})`:''} · SMHI ${esc(p.sea.stationName||p.sea.tName||'')}</p>`:''}
         ${rodsViewHtml(p)}
         ${eventsHtml(p)}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
@@ -3528,7 +3679,7 @@ function openView(id,back,hl){
       <div><h3 style="font-size:24px">Väder</h3>
         ${p.wxNote||p.waterTemp!=null?`<p style="margin:6px 0">${p.waterTemp!=null?`<b>Vattentemp ${fmt(p.waterTemp)}°</b>${p.wxNote?' · ':''}`:''}${esc(p.wxNote||'')}</p>`:''}
         ${w?wxBox(w,p):`<p class="sub">${p.lat!=null?'Väder är inte hämtat. Öppna Redigera och tryck Hämta väder.':'Lägg till plats för passet så hämtas väder automatiskt.'}</p>`}
-        <div id="flowHint"></div>
+        <div id="flowHint"></div><div id="seaHint"></div>
         ${w&&w.pre?preBox(p):w&&p.lat!=null?'<p class="sub" id="preLoading">Hämtar vädret dagarna före…</p>':''}
       </div>
     </div>
@@ -3547,8 +3698,10 @@ function openView(id,back,hl){
   document.querySelectorAll('#viewSheet [data-cshare]').forEach(b=>b.onclick=e=>{e.stopPropagation();openCatchCard(p.id,b.dataset.cshare)});
   document.querySelectorAll('#viewSheet [data-sfr]').forEach(b=>b.onclick=e=>{e.stopPropagation();openSfr(p.id,b.dataset.sfr,()=>{const c=(p.catches||[]).find(x=>x.id===b.dataset.sfr);const td=b.closest('td');td.querySelector('.sfrok')?.remove();if(c&&c.sfr&&c.sfr.sent)b.insertAdjacentHTML('beforebegin',sfrTag(c));b.textContent=c&&c.sfr&&c.sfr.sent?'Storfiskanmälan':c&&c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'})});
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});
-  {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!winfo(q.water)&&navigator.onLine!==false)flowHint(q).then(h=>{const el=$('#flowHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvFlowLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
-  {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&winfo(q.water)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!stationFor(q.water)&&q.mode!=='kust'&&waterType(q.water)!=='kust'&&navigator.onLine!==false)flowHint(q).then(h=>{const el=$('#flowHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvFlowLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!seaFor(q.water,q.spot)&&navigator.onLine!==false)seaHint(q).then(h=>{const el=$('#seaHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvSeaLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&!q.sea&&!q.pbOnly&&seaFor(q.water,q.spot)&&navigator.onLine!==false)fillPassSea(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.sea&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
+  {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&stationFor(q.water,q.spot)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&q.weather&&!q.weather.pre&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
 }
 /* Finns en SMHI-station för vattenföring inom 4 km från vattnet är det troligen ett rinnande vatten */
@@ -3564,6 +3717,8 @@ function wxBox(w,p){
     <div><b>${fmt(w.precip)} mm</b><span>nederbörd</span></div>
     <div><b>${esc(w.sunrise||'–')}/${esc(w.sunset||'–')}</b><span>sol upp/ned</span></div>
     ${p&&p.moon?`<div><b>${p.moon.illum} %</b><span>${esc(p.moon.name)}</span></div>`:''}
+    ${p&&p.sea&&p.sea.lvl!=null?`<div class="wxflow"><b>${cmS(p.sea.lvl)}</b><span>vattenstånd${p.sea.cls?', '+p.sea.cls:''}${p.sea.tr?', '+p.sea.tr:''}</span></div>`:''}
+    ${p&&p.sea&&p.sea.temp!=null?`<div class="wxflow"><b>${fmt(p.sea.temp,1)}°</b><span>i havet</span></div>`:''}
     ${p&&p.flow?`<div class="wxflow"><b>${fmt(p.flow.q,p.flow.q<10?2:1)} m³/s</b><span>vattenföring${p.flow.cls?', '+p.flow.cls+(p.flow.pct!=null?' ('+p.flow.pct+' %)':''):''}${p.flow.tr?', '+p.flow.tr:''}</span></div>`:''}
   </div>
   ${w.series?`<div class="chart"></div><div class="leg"><span><i style="background:var(--lake2)"></i>Lufttryck</span><span><i style="background:var(--fly)"></i>Temperatur</span><span><i style="background:var(--card);height:10px;border:1px solid var(--line)"></i>Passet</span></div>`:''}

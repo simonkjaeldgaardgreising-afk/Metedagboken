@@ -36,9 +36,11 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Externa källor:
   - Open-Meteo (väder i efterhand och prognos; dagarna före hämtas med start 3 dagar före passet)
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
+  - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08o)
+## Läget nu (version 2026-12-08p)
+- Vattenstånd och havstemperatur vid kusten (SMHI ocobs, `OCOBS`): `wi.sea={id,name,tid,tname}` på waterinfo-posten (vattenståndsstation, parameter 6; temperaturstation, parameter 5, väljs automatiskt inom 30 km med `seaTempNear`), per swim `wi.seaSwims`. `seaFor(w,spot)` ger stationen. Hela arkivet (CSV, UTC) hämtas med `seaSeries(par,id)` och sparas i `meta` som `{h:Int32Array timmar sedan 1970, v:Float32Array}`, förnyas efter 12 h; temperatur från grundaste mätdjupet. `fillPassSea(w)` sparar `p.sea` (lvl, lmin, lmax, cls lågt/normalt/högt mot halvmånadens kvartiler, dev, tr mot 3 dagar före, pre per dag, temp, tpre). Visas i passvyn, väderrutan, Dagarna före (`.presea`), start/live (`showRecent`), vattenvyn `#wvSea` (`renderSeaBox`, `pickSeaStation`, statistik efter nivå, trend och `TBINS`). Tips `#seaHint` för kustpass utan station (inom 50 km). Kustvatten (`waterType`) visar inte vattenföringen. `stationFor` ger null om waterinfo saknar flödesstation.
 - Vattenlistan per fisketyp: `waterType(w)` ('rinn'/'kust'/'sjo'/null; från passens mode, `stationFor`, sedan namnets slut) och `fillWaterListF(m,inp)` fyller `#waterListF` (vatten av annan känd typ bort, okända kvar) och sätter exempel `WEX`. Anropas från `setFtype`, när passformuläret öppnas och för `#lsMode`.
 - Fisketypen `kust` (Kust från land) finns i `MODES`; knapparna i formuläret visar `MODES_SHORT` (Sjö, Å/älv, Kust, Båt, Is) med hela namnet som title. Kust döljer `.ft-gps` som Sjö från land.
 - Mäskning från Hitta saknade pass: `[data-fmmask]` anropar `fmMask`, som öppnar `openMaskEdit(m,false,true)` (tredje argumentet = ny) med `fmAddPhotos` och `E.fmSkip`; `saveMask` avfärdar turen. I mäskningsformuläret visas inte + Fångst och fiskvalet under bilderna.
@@ -86,7 +88,6 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Planering i säsongshjulet.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
 - Specimenkartan: var reggor gjorts, och storfiskvatten inom vald radie från telefonens position. Rådatan har vattennamn + län men inga koordinater (3 701 vatten, 2 165 med bara en regga), så namnen måste matchas mot SMHI:s sjöregister (SVAR); osäkra matchningar utelämnas. Kräver nytt ja från Sportfiskarna (gällande tillstånd: art och vecka) och en lägsta gräns (förslag 5 reggor) så att enskildas ställen inte pekas ut.
-- Vattenstånd och havstemperatur vid kusten (utrett 2026-12-05, väntar på klartecken). SMHI ocobs `https://opendata-download-ocobs.smhi.se/api/version/latest/parameter/{p}/station/{id}/period/{latest-day|corrected-archive}/data.{json|csv}`, CORS tillåtet. Parameter 6 = havsvattenstånd (cm, RH2000, timvärden, 60 aktiva stationer, arkiv från ca 2009 till i går), 5 = havstemperatur (°C, 70 aktiva, flera mätdjup, kvalitetskontrollerat från 2019-07-01). Arkivet är en CSV på ca 4 MB per station (rubrikrader, `;`-separerat, tid i UTC) och bör hämtas en gång per station och sparas lokalt. Upplägg som vattenföringen: station per vatten/swim (närmaste föreslås), värden under passet och dagarna före, statistik vid högt/lågt.
 - Vattentemperatur från temperatur.nu (riktiga givare). Inte utrett, väntar på ägarens svar.
 - Dela erfarenheter från ett vatten med andra. Nej tills vidare.
 - Fiskekort per vatten med giltighetsdatum, påminnelse och länk till iFiske. Ägaren: vänta med det tills vidare.

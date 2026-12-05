@@ -1518,6 +1518,55 @@ const scenarios = {
     check('inget tips när station finns', !(await page.textContent('#flowHint')).trim());
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Vattenstånd och havstemperatur vid kusten'(b, base) {
+    // påhittad station: 0 cm, men -30 cm i juni 2025 och +40 cm i juli 2025; havet 14° vid ytan och 5° på 9 m
+    const lv = [], tp = []; for (let h = Date.UTC(2014, 0, 1); h < Date.now() - 36e5; h += 36e5) { const s = new Date(h).toISOString().replace('T', ' ').slice(0, 19), d = s.slice(0, 10);
+      const v = d >= '2025-06-01' && d <= '2025-06-30' ? -30 : d >= '2025-07-01' && d <= '2025-07-31' ? 40 : 0; lv.push(`${s};${v.toFixed(1)};G;0`);
+      if (d >= '2025-01-01') tp.push(`${s};14.0;G;0`, `${s};5.0;G;9`); }
+    const head = (n, u) => `﻿Stationsnamn;Stationsid;Stationens latitud;Stationens longitud\nTesthamn;35105;57.7;11.98\n\nParameternamn;Enhet\n${n};${u}\n\nDatum Tid (UTC);${n};Kvalitet;Mätdjup (m);;Tidsutsnitt\n`;
+    const L = head('Havsvattenstånd', 'cm') + lv.join('\n'), Tc = head('Havstemperatur', '°C') + tp.join('\n');
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const mk = (id, date, fish) => ({ ...tpl, id, water: 'Testfjorden', spot: '', mode: 'kust', date, dateEnd: '', start: '06:00', end: '10:00', target: 'Havsöring', lat: 57.701, lon: 11.981, sample: false, photos: [], weather: null,
+      catches: fish ? [{ id: id + 'c', species: 'Havsöring', weight: 2, count: 1, length: null, time: '08:00', date: '', bait: '', notes: '' }] : [] });
+    fx.passes = [mk('k1', '2025-07-02', true), mk('k2', '2025-07-01', true), mk('k3', '2025-06-10', false), mk('k4', '2025-06-15', false)];
+    const F = path.join(os.tmpdir(), 'metedagboken-fixtures-kust.json'); fs.writeFileSync(F, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false }); let calls = 0;
+    await ctx.route(/opendata-download-ocobs\.smhi\.se/, r => { calls++; const u = r.request().url(), H = { 'access-control-allow-origin': '*' };
+      const st = [{ key: '35105', name: 'Testhamn', latitude: 57.70, longitude: 11.98, active: true }, { key: '1', name: 'Fjärran', latitude: 65.0, longitude: 22.0, active: true }, { key: '2', name: 'Nedlagd', latitude: 57.70, longitude: 11.98, active: false }];
+      if (/parameter\/[56]\.json$/.test(u)) return r.fulfill({ contentType: 'application/json', headers: H, body: JSON.stringify({ station: st }) });
+      if (u.includes('/parameter/6/station/35105/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: H, body: L });
+      if (u.includes('/parameter/5/station/35105/period/corrected-archive/data.csv')) return r.fulfill({ contentType: 'text/csv', headers: H, body: Tc });
+      r.fulfill({ status: 404, body: '' }); });
+    await tab(page, 'sync'); await page.setInputFiles('#importFile', F); await W(3000);
+    await tab(page, 'pass'); await page.click('#list .card:has-text("Testfjorden")'); await W(1500);
+    const h = await page.textContent('#seaHint');
+    check('tips om station för vattenstånd', h.includes('SMHI mäter vattenståndet vid Testhamn'), h);
+    check('inget tips om vattenföring vid kusten', !(await page.textContent('#flowHint')).trim());
+    await page.click('#seaHint button'); await W(800);
+    const opts = await page.$$eval('#wvSeaList [data-sst]', l => l.map(b => b.dataset.sst));
+    check('stationer, närmast först, bara aktiva', JSON.stringify(opts) === '["35105","1"]', opts);
+    check('ingen vattenföring för kustvatten', !(await page.textContent('#wvFlow')).trim());
+    await page.click('#wvSeaList [data-sst="35105"]'); await W(2500);
+    const wv = await page.textContent('#wvSea');
+    check('vattenstånd nu och temperatur', wv.includes('Testhamn') && /\d cm/.test(wv) && wv.includes('14°'), wv.slice(0, 300));
+    check('diagram över vattenståndet', !!(await page.$('#wvSea svg path')));
+    check('fångst vid högt och lågt vatten', /Lågt\s*2\s*0 %/.test(wv) && /Högt\s*2\s*100 %/.test(wv), wv.match(/Fångst och vattenstånd[\s\S]{0,300}/)?.[0]);
+    check('fångst efter havstemperatur', /10–15°\s*4\s*50 %/.test(wv), wv.match(/Havstemperatur under passet[\s\S]{0,200}/)?.[0]);
+    await page.click('#viewSheet [data-close]'); await W(1500);
+    const t = await page.textContent('#viewSheet');
+    check('passvyn visar vattenstånd och havet', /Under passet: vattenstånd \+40 cm \(högt, \+40 cm mot normalt\), stigande · havet 14°/.test(t), t.match(/Under passet[^\n]{0,140}/)?.[0]);
+    check('vattenstånd i väderrutan', /\+40 cm\s*vattenstånd, högt, stigande/.test(t) && /14°\s*i havet/.test(t), t.match(/\+40 cm\s*vattenstånd[^\n]{0,40}/)?.[0]);
+    const pre = await page.$$eval('#viewSheet .presea', l => l.map(e => e.textContent.trim()));
+    check('vattenstånd per dag före', pre.length === 3 && pre[0].startsWith('−30 cm') && pre[1].startsWith('−30 cm ↗') && pre[2].includes('14° i havet'), pre);
+    check('sammanfattning av vattenståndet', /vattenståndet steg 70 cm/.test(t), t.match(/Dagarna före[\s\S]{0,200}/)?.[0]);
+    check('inget tips när station finns', !(await page.textContent('#seaHint')).trim());
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => document.querySelector('#viewSheet .presea')?.scrollIntoView({ block: 'center' })); await page.screenshot({ path: process.env.SHOT + '/kust-pass.png' }); }
+    await page.goBack(); await W(300);
+    const before = calls; await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testfjorden"] td:first-child'); await W(1000);
+    check('arkivet sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
+    if (process.env.SHOT) { await page.evaluate(() => document.querySelector('#wvSea')?.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/kust-vatten.png' }); }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vädret dagarna före och vind mot swimmet'(b, base) {
     wxOpts.dir = 270; // västlig vind hela tiden
     try {
