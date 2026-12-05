@@ -102,6 +102,22 @@ const scenarios = {
     check('helår ger färre pass', y > 0 && y < all, { all, y });
     check('datumfält dolda vid helår', await page.$eval('#srange', e => e.hidden));
     await page.selectOption('#speriod', 'custom'); check('datumfält visas', await page.$eval('#srange', e => !e.hidden));
+    await page.selectOption('#speriod', ''); await W(300);
+    await page.locator('.cols div[data-tip] >> nth=0').scrollIntoViewIfNeeded(); await W(300);
+    await page.hover('.cols div[data-tip] >> nth=0'); await W(200);
+    const tp = await page.textContent('.tipbox');
+    check('musen över en stapel visar siffrorna', !(await page.$eval('.tipbox', e => e.hidden)) && /fisk(ar)? på \d+ pass/.test(tp), tp);
+    await page.locator('.factor .frow[data-tip] >> nth=0').scrollIntoViewIfNeeded(); await W(300);
+    await page.hover('.factor .frow[data-tip] >> nth=0'); await W(200);
+    const tf = await page.textContent('.tipbox');
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/tip-dator.png' });
+    check('rad i Vad ger fisk visar antal pass och fiskar', /\d+ av \d+ pass gav/.test(tf) && /per pass/.test(tf), tf);
+    await page.mouse.move(2, 2); await W(200);
+    check('rutan försvinner när musen går därifrån', await page.$eval('.tipbox', e => e.hidden));
+    await page.locator('.cols div[data-tip] >> nth=1').scrollIntoViewIfNeeded(); await W(300);
+    await page.click('.cols div[data-tip] >> nth=1'); await W(200); check('tryck visar siffrorna', !(await page.$eval('.tipbox', e => e.hidden)));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.locator('.cols div[data-tip] >> nth=2').scrollIntoViewIfNeeded(); await W(300); await page.click('.cols div[data-tip] >> nth=2'); await W(200); await page.screenshot({ path: process.env.SHOT + '/tip-mobil.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await W(200); }
+    await page.mouse.click(5, 300); await W(200); check('tryck utanför stänger', await page.$eval('.tipbox', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Vattendrag, swims och nyckeltal'(b, base) {

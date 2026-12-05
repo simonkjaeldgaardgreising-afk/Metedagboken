@@ -886,3 +886,9 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .mvrow label.tm{flex:0 0 8.5em}
 .mvrow .mvarr{font-size:20px;align-self:center;color:var(--mute)}
 .mvview{margin:-4px 0 6px}
+
+/* siffrorna bakom staplarna i statistiken */
+.tipbox{position:fixed;z-index:200;max-width:min(320px,calc(100vw - 16px));background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.35);pointer-events:none}
+[data-tip]{cursor:help}
+.cols div[data-tip]:hover i,.cols div[data-tip]:focus i{filter:brightness(1.25)}
+.frow[data-tip]:hover,.frow[data-tip]:focus{background:var(--soft);border-radius:6px;outline:none}

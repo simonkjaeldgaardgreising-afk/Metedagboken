@@ -2001,13 +2001,13 @@ function renderStats(){
   ${missing.length?`<div class="notice"><span>${missing.length} pass har plats men saknar väder. Statistik och prognos blir bättre med väder på alla pass.</span><button class="btn small" id="fillWx">Hämta väder för alla</button></div>`:''}
   <h2 class="sec">Vad ger fisk?</h2>
   <p class="sub" style="margin:0">Andel pass med fångst per förhållande${sp?` (pass med målart eller fångst ${esc(sp)})`:''}. Strecket är ditt snitt (${pct(M.base)}). Bleka rader har färre än tre pass. Ordnat efter var din data visar störst skillnad. ${withW} av ${L.length} pass har väderdata.</p>
-  <div class="factors">${facs.map(F=>{const S=M.stats[F.k];return `<div class="factor"><h3>${F.name}</h3>${S.map((s,i)=>{if(!s.n)return '';const r=s.y/s.n,sm=smooth(s,M.base);const cls=sm>M.base+.05?'up':sm<M.base-.05?'dn':'';return `<div class="frow${s.n<3?' few':''}"><span class="fl">${esc(F.bins[i])}<small>${s.n} pass · ${fmt(s.c/s.n,1)} fisk/pass</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r*100)}%"></i><b style="left:${M.base*100}%"></b></span><span class="fv">${pct(r)}</span></div>`}).join('')}</div>`}).join('')}</div>
+  <div class="factors">${facs.map(F=>{const S=M.stats[F.k];return `<div class="factor"><h3>${F.name}</h3>${S.map((s,i)=>{if(!s.n)return '';const r=s.y/s.n,sm=smooth(s,M.base);const cls=sm>M.base+.05?'up':sm<M.base-.05?'dn':'';const tip=`${esc(F.bins[i])}: ${s.y} av ${s.n} pass gav ${sp?esc(sp):'fisk'} (${pct(r)}). ${s.c} fisk${s.c===1?'':'ar'}, ${fmt(s.c/s.n,1)} per pass. Ditt snitt: ${pct(M.base)} av passen.`;return `<div class="frow${s.n<3?' few':''}" data-tip="${tip}" tabindex="0"><span class="fl">${esc(F.bins[i])}<small>${s.n} pass · ${fmt(s.c/s.n,1)} fisk/pass</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r*100)}%"></i><b style="left:${M.base*100}%"></b></span><span class="fv">${pct(r)}</span></div>`}).join('')}</div>`}).join('')}</div>
   <div class="grid2">
     <div><h2 class="sec">Säsong</h2><p class="sub" style="margin:0">Fisk per pass och månad, alla år. Siffran under är antal pass.</p>
-      <div class="cols">${mo.map(m=>{const v=m.n?m.c/m.n:0;return `<div class="${v===moMax&&v>0?'hi':''}">${m.n?`<em>${fmt(v,1)}</em>`:''}<i style="height:${v/moMax*100}%"></i></div>`}).join('')}</div>
+      <div class="cols">${mo.map((m,i)=>{const v=m.n?m.c/m.n:0;return `<div class="${v===moMax&&v>0?'hi':''}"${m.n?` data-tip="${MONL[i][0].toUpperCase()+MONL[i].slice(1)}: ${m.c} fisk${m.c===1?'':'ar'} på ${m.n} pass, ${fmt(v,2)} per pass" tabindex="0"`:''}>${m.n?`<em>${fmt(v,1)}</em>`:''}<i style="height:${v/moMax*100}%"></i></div>`}).join('')}</div>
       <div class="colx">${mo.map((m,i)=>`<span>${MON[i].slice(0,1).toUpperCase()}<br>${m.n||''}</span>`).join('')}</div></div>
     <div><h2 class="sec">När hugger det?</h2><p class="sub" style="margin:0">Fångster per klockslag (${catches.filter(c=>c.time).length} med tid).</p>
-      <div class="cols">${hr.slice(h0,h1+1).map(v=>`<div class="${v===hrMax&&v>0?'hi':''}">${v?`<em>${v}</em>`:''}<i style="height:${v/hrMax*100}%"></i></div>`).join('')}</div>
+      <div class="cols">${hr.slice(h0,h1+1).map((v,k)=>`<div class="${v===hrMax&&v>0?'hi':''}"${v?` data-tip="Kl ${pad2(h0+k)}–${pad2((h0+k+1)%24)}: ${v} fisk${v===1?'':'ar'} (${pct(v/catches.filter(c=>c.time).length)} av fiskarna med tid)" tabindex="0"`:''}>${v?`<em>${v}</em>`:''}<i style="height:${v/hrMax*100}%"></i></div>`).join('')}</div>
       <div class="colx">${hr.slice(h0,h1+1).map((v,i)=>`<span>${(h0+i)%3===0?pad2(h0+i):''}</span>`).join('')}</div></div>
   </div>
   <h2 class="sec" style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">Bete <button type="button" class="btn small" id="baitClean">Städa beten</button></h2>
@@ -2021,6 +2021,19 @@ function renderStats(){
   const bc=$('#baitClean');if(bc)bc.onclick=()=>openBaitClean();
   const gp=$('#goPos');if(gp)gp.onclick=()=>setTab('vatten');
 }
+/* Siffrorna bakom en stapel: [data-tip] visar en liten ruta när musen är över (dator) eller vid tryck (mobil) */
+const tipBox=(()=>{let el=null,cur=null;
+  const hide=()=>{if(el)el.hidden=true;cur=null};
+  const show=t=>{if(!el){el=document.createElement('div');el.className='tipbox';el.setAttribute('role','tooltip');document.body.append(el)}
+    cur=t;el.textContent=t.dataset.tip;el.hidden=false;const r=t.getBoundingClientRect(),w=el.offsetWidth,h=el.offsetHeight;
+    let x=r.left+r.width/2-w/2;x=Math.max(8,Math.min(x,innerWidth-w-8));let y=r.top-h-8;if(y<8)y=r.bottom+8;el.style.left=x+'px';el.style.top=y+'px'};
+  const fine=matchMedia('(hover:hover) and (pointer:fine)');
+  document.addEventListener('mouseover',e=>{if(!fine.matches)return;const t=e.target.closest('[data-tip]');if(t&&t!==cur)show(t);else if(!t&&cur)hide()});
+  document.addEventListener('click',e=>{const t=e.target.closest('[data-tip]');if(t&&!e.target.closest('button,a,input,select')){if(cur===t&&!fine.matches)hide();else show(t)}else hide()});
+  document.addEventListener('focusin',e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(t)show(t)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+  addEventListener('scroll',hide,true);addEventListener('resize',hide);
+  return {hide}})();
 async function fillWeather(list,btn){
   btn.disabled=true;let ok=0;
   const bar=document.createElement('div');bar.className='toast';document.body.append(bar);
