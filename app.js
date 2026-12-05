@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08q',punkter:['Tappade fiskar går att lägga till i efterhand: tryck + Tappad fisk under Fångst i passet och fyll i tid, orsak, bete och art om du såg den.','I live-läget får du snabbval efter Tappad fisk: vad hände (kroken släppte, linbrott, fastnade …) och vilken art du såg. Du kan hoppa över.','Ny statistik, Landade och tappade: hur stor del av de krokade fiskarna du landar, per bete, rigg, spö och art, och varför de tappades. Syns också per vatten.']},
   {id:'2026-12-08p',punkter:['Vattenstånd och havstemperatur vid kusten från SMHI. Öppna ett kustvatten under Vatten och koppla det till en mätstation (den närmaste föreslås). Då syns vattenståndet och havstemperaturen under passet och dagarna före, om vattnet stiger eller sjunker, och hur fisket gått vid högt och lågt vatten och vid olika temperatur. Gamla pass i vattnet får värdena i efterhand.']},
   {id:'2026-12-08o',punkter:['Listan med vatten följer fisketypen: väljer du Sjö visas inte åar och hav, väljer du Å/älv visas inte sjöar och så vidare. Vatten appen inte vet typen på visas alltid. Typen tas från dina tidigare pass och SMHI-stationer, annars från namnet (till exempel -ån, -sjön, -sundet). Exemplet i fältet ändras också.']},
   {id:'2026-12-08n',punkter:['Ny fisketyp: Kust från land. Välj Kust överst i passet eller när du startar ett pass. Knapparna för fisketyp har fått kortare namn: Sjö, Å/älv, Kust, Båt och Is.']},
@@ -1988,8 +1989,10 @@ function renderStats(){
   <h2 class="sec" style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">Bete <button type="button" class="btn small" id="baitClean">Städa beten</button></h2>
   ${baits.length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Fisk</th><th>Arter</th><th>Största</th></tr></thead><tbody>${baits.map(([b,o])=>`<tr><td><b>${esc(b)}</b></td><td class="n">${o.n}</td><td>${esc([...o.sp].join(', '))}</td><td class="n">${o.big?catchTxt(o.big):''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Fyll i bete på passen eller fångsterna så visas de här.</p>'}
   ${rodStatsHtml(L,sp)}
+  ${landStatsHtml(L,sp)}
   <p style="height:40px"></p>`;
   el.querySelectorAll('[data-rodby]').forEach(b=>b.onclick=()=>{ui.sRodBy=b.dataset.rodby;renderStats()});
+  el.querySelectorAll('[data-lostby]').forEach(b=>b.onclick=()=>{const y=window.scrollY;ui.sLostBy=b.dataset.lostby;renderStats();window.scrollTo(0,y)});
   const fb=$('#fillWx');if(fb)fb.onclick=()=>fillWeather(missing,fb);
   const bc=$('#baitClean');if(bc)bc.onclick=()=>openBaitClean();
   const gp=$('#goPos');if(gp)gp.onclick=()=>setTab('vatten');
@@ -2168,6 +2171,7 @@ function openWaterView(w,selSwim){
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
     <div id="wvFlow" class="flowbox"></div><div id="wvSea" class="flowbox"></div>
     ${preWindStats(w)}
+    ${landStatsHtml(list.filter(p=>!p.pbOnly&&!p.live),'',true)}
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
       const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
@@ -2811,10 +2815,13 @@ function renderIdag(){
 /* ---------- live-läge: logga under passet med stora knappar ---------- */
 /* Ett pågående pass sparas direkt som ett vanligt pass med p.live, så att inget går förlorat om
    telefonen startar om. Händelser (run, tappad fisk, riggbyte …) sparas i p.events. */
+/* Orsaker till en tappad fisk (e.cause på händelsen) */
+const LOST_CAUSES={krok:'Kroken släppte',lina:'Linbrott',fast:'Fastnade',havd:'Vid håven',krokbr:'Kroken rätades/bröts',annat:'Annat'};
+const lostTxt=e=>[e.cause&&LOST_CAUSES[e.cause],e.species?e.species+' (sedd)':'',e.bait?'bete '+e.bait:''].filter(Boolean).join(', ');
 const EV={fish:['🐟','Fisk'],run:['⚡','Run'],lost:['💨','Tappad fisk'],mask:['🥣','Mäskat'],rig:['🔧','Riggbyte'],note:['📝','Anteckning'],rod:['🎣','Utlägg']};
 const livePass=()=>passes.find(p=>p.live);
 const hhmm=()=>new Date().toTimeString().slice(0,5);
-let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null;
+let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null,liveLost=null,liveLostT=null;
 /* Röstanteckning i live-läget: MediaRecorder spelar in, ljudet sparas i lagret photos och händelsen får e.audio, e.mime och e.dur (sekunder). */
 let liveRec=null;const REC_MAX=180;
 const recSupported=()=>!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
@@ -2885,10 +2892,14 @@ function openLiveStart(){
   if(d.showModal)d.showModal();else d.setAttribute('open','');
 }
 let liveRodPick=null;
+/* Snabbvalet efter Tappad fisk stängs av sig självt 45 sekunder efter senaste trycket */
+function liveLostTimer(){clearTimeout(liveLostT);liveLostT=setTimeout(()=>{if(liveLost){liveLost=null;if(!$('#liveSheet').hidden)drawLive()}},45000)}
 async function liveEvent(type,extra={}){
   const p=livePass();if(!p)return;const ev={id:uid(),type,time:hhmm(),date:todayStr(),...extra};if(!ev.rod)delete ev.rod;
+  if(type==='lost'&&ev.rod){const r=rodById(p,ev.rod),s=r?curSet(r):{};if(s.bait)ev.bait=s.bait;if(s.rig)ev.rig=s.rig}
   p.events=[...(p.events||[]),ev];let c=null;
   if(type==='fish'){c={id:uid(),species:p.target||'',count:1,length:null,weight:null,time:ev.time,bait:'',notes:''};if(todayStr()!==p.date)c.date=todayStr();if(ev.rod){c.rod=ev.rod;fillFromRod(c,p)}p.catches=[...(p.catches||[]),c];ev.catch=c.id;liveFish=c.id}
+  if(type==='lost'){liveLost=ev.id;liveLostTimer()}
   await liveSave(p);navigator.vibrate?.(60);
   drawLive();
   /* Båt och is: telefonens position sparas på händelsen och fisken (där du står när fisken landas) */
@@ -2913,6 +2924,7 @@ function drawLive(){
   const p=livePass(),sh=$('#liveSheet');if(!p){closeLive();return}
   const ev=p.events||[],cnt=t=>ev.filter(e=>e.type===t).length;
   const fc=liveFish&&(p.catches||[]).find(c=>c.id===liveFish);
+  const le=!fc&&liveLost&&ev.find(e=>e.id===liveLost);
   const spOpts=[...new Set([p.target,...(p.catches||[]).map(c=>c.species),...speciesList().slice(0,4)].filter(Boolean))].slice(0,6);
   sh.innerHTML=`<div class="livehead"><button type="button" class="btn ghost" id="liveMin">⌄ Minimera</button><div class="livettl"><b>${esc(p.water)}</b>${p.spot?' · '+esc(p.spot):''}<br><span class="sub">Sedan ${esc(p.start)} · <span id="liveElapsed">${elapsedTxt(p)}</span></span></div><button type="button" class="btn ghost" id="liveNav" title="Hitta tillbaka till tidigare platser">🧭 Karta</button></div>
     <div class="livecnt"><span><b>${cnt('fish')}</b> fisk</span><span><b>${cnt('run')}</b> runs</span><span><b>${cnt('lost')}</b> tappade</span></div>
@@ -2925,6 +2937,10 @@ function drawLive(){
       <div class="lfrow"><label>Vikt kg<input id="lfW" inputmode="decimal" value="${fc.weight??''}" placeholder="0,000"></label><label>Längd cm<input id="lfL" inputmode="decimal" value="${fc.length??''}"></label><label>Omkrets cm<input id="lfG" inputmode="decimal" value="${fc.girth??''}"></label></div>
       <div class="lfrow"><label class="btn big">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}<input type="file" accept="image/*" capture="environment" id="lfPh" hidden></label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
       <button type="button" class="btn ghost" id="lfLater">Fyll i senare</button></div>`
+    :le?`<div class="livefish lostpanel"><h3>💨 Tappad fisk kl ${esc(le.time)}${le.rod&&rodName(p,le.rod)?' · '+esc(rodName(p,le.rod)):''}</h3><p class="sub" style="margin:0 0 6px">Vad hände? Du kan hoppa över.</p>
+      <div class="lfsp">${Object.entries(LOST_CAUSES).map(([k,v])=>`<button type="button" class="btn${le.cause===k?' primary':''}" data-llc="${k}">${v}</button>`).join('')}</div>
+      <div class="lfsp"><span class="sub">Såg du arten?</span>${spOpts.map(s=>`<button type="button" class="btn${le.species===s?' primary':''}" data-lls="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+      <div class="lfrow"><button type="button" class="btn big" id="llSkip">Hoppa över</button><button type="button" class="btn big primary" id="llDone">Klar</button></div></div>`
     :liveRec?`<div class="livefish recpanel"><h3><span class="recdot"></span>Spelar in <span id="recTime">${durTxt((Date.now()-liveRec.t0)/1000)}</span></h3><p class="sub">Prata in vad som hände. Inspelningen stoppas efter ${REC_MAX/60} minuter.</p>
       <div class="lfrow"><button type="button" class="btn big" id="recCancel">Avbryt</button><button type="button" class="btn big primary" id="recStop">■ Stoppa och spara</button></div></div>`
     :liveInput?`<div class="livefish"><h3>${EV[liveInput][0]} ${EV[liveInput][1]}</h3><input id="liTxt" class="litxt" placeholder="${liveInput==='rig'?'t.ex. bytte till pop-up, 10 cm hår':'Skriv kort vad som hände'}"><div class="lfrow"><button type="button" class="btn big" id="liCancel">Avbryt</button><button type="button" class="btn big primary" id="liOk">Spara</button></div></div>`
@@ -2937,7 +2953,7 @@ function drawLive(){
       <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button>
       ${recSupported()?'<button type="button" class="lbtn" id="recBtn"><span>🎙️</span>Röstanteckning</button>':''}</div>`}
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
-    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}${e.pos?' 📍':''}</span>${audioBtn(e)}${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
+    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}${e.pos?' 📍':''}</span>${audioBtn(e)}${c?`<button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
     <div class="liveends"><button type="button" class="btn livecancel" id="liveCancel">✕ Avbryt pass</button><button type="button" class="btn liveend" id="liveEnd">■ Avsluta pass</button></div>`;
   $('#liveMin').onclick=closeLive;$('#liveNav').onclick=()=>openNav(p.water);
   if($('#recBtn'))$('#recBtn').onclick=recStart;
@@ -2962,6 +2978,11 @@ function drawLive(){
     const o=$('#lfSpOther')?.value.trim();if(o)c.species=o;c.weight=num($('#lfW')?.value);c.length=num($('#lfL')?.value);c.girth=num($('#lfG')?.value);await liveSave(q)};
   sh.querySelectorAll('[data-lfsp]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);c.species=b.dataset.lfsp;$('#lfSpOther').value='';await liveSave(q);drawLive()});
   sh.querySelectorAll('[data-lfang]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);if(b.dataset.lfang)c.angler=b.dataset.lfang;else delete c.angler;await liveSave(q);drawLive()});
+  const llSet=async(k,v)=>{const q=livePass(),e=(q.events||[]).find(x=>x.id===liveLost);if(!e)return;if(e[k]===v)delete e[k];else e[k]=v;await liveSave(q);liveLostTimer();drawLive()};
+  sh.querySelectorAll('[data-llc]').forEach(b=>b.onclick=()=>llSet('cause',b.dataset.llc));
+  sh.querySelectorAll('[data-lls]').forEach(b=>b.onclick=()=>llSet('species',b.dataset.lls));
+  if($('#llDone'))$('#llDone').onclick=()=>{liveLost=null;clearTimeout(liveLostT);toast('Tappet sparades');drawLive()};
+  if($('#llSkip'))$('#llSkip').onclick=()=>{liveLost=null;clearTimeout(liveLostT);drawLive()};
   if($('#lfDone'))$('#lfDone').onclick=async()=>{await fcSave();liveFish=null;toast('Fisken sparades');drawLive()};
   if($('#lfLater'))$('#lfLater').onclick=async()=>{await fcSave();liveFish=null;drawLive()};
   if($('#lfPh'))$('#lfPh').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;await fcSave();const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
@@ -2970,10 +2991,10 @@ function drawLive(){
   sh.querySelectorAll('[data-lrm]').forEach(b=>b.onclick=async()=>{const q=livePass();const e=q.events.find(x=>x.id===b.dataset.lrm);if(!e)return;
     if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
   $('#liveCancel').onclick=async()=>{if(!confirm('Avbryta passet? Passet och allt du har loggat under det tas bort. Mäskningar du sparat finns kvar.'))return;
-    const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;ls.del('fd_liveopen');await removePass(q.id);autoSync();
+    const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;ls.del('fd_liveopen');await removePass(q.id);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();toast('Passet avbröts')};
   $('#liveEnd').onclick=async()=>{if(!confirm('Avsluta passet?'))return;const q=livePass();const now=hhmm();
-    q.end=now;if(todayStr()>q.date)q.dateEnd=todayStr();delete q.live;liveFish=null;liveInput=null;liveRodPick=null;ls.del('fd_liveopen');await liveSave(q);autoSync();
+    q.end=now;if(todayStr()>q.date)q.dateEnd=todayStr();delete q.live;liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;ls.del('fd_liveopen');await liveSave(q);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();
     openEdit(q);toast('Kontrollera passet och tryck Spara, så hämtas vädret')};
 }
@@ -3116,6 +3137,28 @@ function collectRods(){const p=E.p;
       for(const k of ['mark','bait','rig']){const i=g(k);if(!i)continue;const v=i.value.trim();if(v)s[k]=v;else delete s[k]}})});
   for(const r of p.rods||[]){if(!r.sets.length)r.sets=[{id:uid()}];const [first,...rest]=r.sets;r.sets=[first,...rest.filter(s=>s.time).sort((a,b)=>setKey(a,p).localeCompare(setKey(b,p))),...rest.filter(s=>!s.time)]}
   if(p.rods&&!p.rods.length)delete p.rods}
+/* Statistik: hur stor del av de krokade fiskarna som landas (landade / (landade + tappade)). Räknas bara på pass där
+   tappen loggats: pass med händelser från live-läget eller med minst en tappad fisk. Andras fiskar räknas inte. */
+function landStatsHtml(L,sp,mini){
+  const P=L.filter(p=>(p.events||[]).some(e=>['fish','run','lost'].includes(e.type)));if(!P.some(p=>p.events.some(e=>e.type==='lost')))return '';
+  const rigOf=(p,o)=>o.rig||(o.rod&&rodById(p,o.rod)?setAt(rodById(p,o.rod),p,o.date,o.time).rig||'':'');
+  const items=[];
+  for(const p of P){for(const c of p.catches||[])if(!c.angler&&(!sp||c.species===sp))items.push({land:cnt(c),lost:0,bait:c.bait||'',rig:rigOf(p,c),rod:c.rod?rodName(p,c.rod)||'':'',sp:c.species||''});
+    for(const e of p.events)if(e.type==='lost'&&(!sp||e.species===sp||(!e.species&&p.target===sp)))items.push({land:0,lost:1,bait:e.bait||(e.rod&&rodById(p,e.rod)?setAt(rodById(p,e.rod),p,e.date,e.time).bait||'':''),rig:rigOf(p,e),rod:e.rod?rodName(p,e.rod)||'':'',sp:e.species||'',cause:e.cause||''})}
+  const land=items.reduce((a,x)=>a+x.land,0),lost=items.reduce((a,x)=>a+x.lost,0);if(!lost)return '';
+  const pc=(a,b)=>a+b?Math.round(a/(a+b)*100)+' %':'–';
+  const causes=new Map();for(const x of items)if(x.lost)causes.set(x.cause,(causes.get(x.cause)||0)+1);
+  const cl=[...causes.entries()].sort((a,b)=>b[1]-a[1]),cmx=Math.max(...cl.map(c=>c[1]));
+  const cHtml=`<h3 class="wsub" style="margin-top:12px">Varför de tappades</h3><div class="scroll"><table class="matab"><tbody>${cl.map(([k,n])=>`<tr><td>${esc(k?LOST_CAUSES[k]||k:'Okänd orsak')}</td><td class="n">${n}</td><td><span class="mabar"><i style="width:${Math.round(n/cmx*100)}%"></i></span></td></tr>`).join('')}</tbody></table></div>`;
+  const head=`<h2 class="sec">Landade och tappade</h2><div class="kpis"><div class="kpi"><b>${pc(land,lost)}</b><span>av krokade fiskar landades</span></div><div class="kpi"><b>${land}</b><span>landade</span></div><div class="kpi"><b>${lost}</b><span>tappade</span></div></div>
+    <p class="sub" style="margin:6px 0">Räknas på pass där du loggat tappade fiskar, i live-läget eller i passet (${P.length} pass). Andras fiskar räknas inte.${sp?` Tappade utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
+  if(mini)return head+cHtml;
+  const by=ui.sLostBy||'bait',key={bait:x=>x.bait,rig:x=>x.rig,rod:x=>x.rod,sp:x=>x.sp}[by],lbl={bait:'Bete',rig:'Rigg',rod:'Spö',sp:'Art'}[by];
+  const G=new Map();for(const x of items){const k=key(x)||'';const o=G.get(k)||{k,land:0,lost:0};o.land+=x.land;o.lost+=x.lost;G.set(k,o)}
+  const rows=[...G.values()].filter(o=>o.k||G.size===1).sort((a,b)=>(b.land+b.lost)-(a.land+a.lost)).slice(0,12),none=G.get('');
+  return head+`<div class="seg" role="group" style="margin:4px 0 10px">${[['bait','Bete'],['rig','Rigg'],['rod','Spö'],['sp','Art']].map(([k,l])=>`<button type="button" aria-pressed="${by===k}" data-lostby="${k}">${l}</button>`).join('')}</div>
+    ${rows.length?`<div class="scroll"><table class="matab landtab"><thead><tr><th>${lbl}</th><th>Landade</th><th>Tappade</th><th>Landade av krokade</th></tr></thead><tbody>${rows.map(o=>`<tr${o.land+o.lost<5?' class="thin"':''}><td>${o.k?esc(o.k):'Okänt'}</td><td class="n">${o.land}</td><td class="n">${o.lost}</td><td><span class="mabar"><i style="width:${o.land+o.lost?Math.round(o.land/(o.land+o.lost)*100):0}%"></i></span> ${pc(o.land,o.lost)}</td></tr>`).join('')}</tbody></table></div>${none&&rows.length&&rows[0]!==none?`<p class="sub" style="margin:4px 0">${none.land+none.lost} utan ${lbl.toLowerCase()} är inte med. Ljusa rader bygger på färre än 5 fiskar.</p>`:''}`:`<p class="sub">Inget ${lbl.toLowerCase()} ifyllt på de krokade fiskarna.</p>`}
+    ${cHtml}`}
 /* Statistik: runs och fisk per timme i vattnet, grupperat på bete, rigg eller avstånd. */
 function rodStatsHtml(L,sp){
   const seg=L.flatMap(rodSegments);if(!seg.length)return '';
@@ -3323,7 +3366,7 @@ function bindSfrIdag(){document.querySelectorAll('[data-sfrgo]').forEach(b=>b.on
 /* Händelser i passvyn */
 function eventsHtml(p){const ev=p.events||[];if(!ev.length)return '';const cnt=t=>ev.filter(e=>e.type===t).length;
   return `<h3 style="font-size:24px;margin-top:20px">Händelser</h3><p class="sub" style="margin:0 0 6px">${[['fish','fisk'],['run','runs'],['lost','tappade']].map(([t,l])=>cnt(t)+' '+l).join(' · ')}</p>
-  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}</span>${audioBtn(e)}</div>`}).join('')}</div>`}
+  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}</span>${audioBtn(e)}</div>`}).join('')}</div>`}
 
 /* ---------- sparade blandningar, snabb mäskning, kampanjer och analys ---------- */
 const MIX_ID='settings-mixes';
@@ -3817,6 +3860,8 @@ function openEdit(src,opt={}){
     <fieldset><legend>Fångst</legend>
       <div id="catches"></div>
       <button type="button" class="btn small" id="eAddCatch" style="margin-top:10px">+ Lägg till fisk</button>
+      <div id="lostList"></div>
+      <button type="button" class="btn small" id="eAddLost" style="margin-top:10px">+ Tappad fisk</button>
     </fieldset>
     <fieldset><legend>Anteckningar</legend><textarea id="e_notes" rows="5" placeholder="Vattenstånd, vattenfärg, vad som hände…">${esc(p.notes)}</textarea></fieldset>
     ${isNew?'':'<div style="margin:24px 0"><button type="button" class="btn" id="eDel" style="color:var(--fly)">Ta bort pass</button></div>'}
@@ -3826,7 +3871,7 @@ function openEdit(src,opt={}){
   bindPeople('e_company',p.company);
   $('#eForm').onsubmit=e=>{e.preventDefault();save()};
   $('#eSave').onclick=save;
-  ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches()}));
+  ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches();renderLost()}));
   $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}};
   $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
@@ -3871,12 +3916,16 @@ function openEdit(src,opt={}){
     const lastBait=prevC?.bait||(passes.filter(x=>!x.sample&&normS(x.water)===normS(E.p.water)).sort((a,b)=>b.date.localeCompare(a.date)).flatMap(x=>(x.catches||[]).map(c=>c.bait)).find(Boolean))||'';
     const oneRod=(E.p.rods||[]).length===1?curSet(E.p.rods[0]).bait:'';
     E.p.catches.push({id:uid(),species:E.p.target||prevC?.species||'',count:1,length:null,weight:null,time:E.p.date===todayStr()?hhmm():'',bait:oneRod||lastBait});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
+  $('#eAddLost').onclick=()=>{collect();const days=passDays(E.p),one=(E.p.rods||[]).length===1?E.p.rods[0]:null;
+    const e={id:uid(),type:'lost',date:E.p.date===todayStr()||days.length<2?E.p.date:'',time:E.p.date===todayStr()?hhmm():''};
+    if(one){e.rod=one.id;const s=setAt(one,E.p,e.date,e.time);if(s.bait)e.bait=s.bait;if(s.rig)e.rig=s.rig}
+    E.p.events=[...(E.p.events||[]),e];renderLost();const rows=document.querySelectorAll('.lostrow');rows[rows.length-1]?.querySelector('[data-l=time]')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
   if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Passet togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
-  renderRodsForm();renderCatches();renderPhotos();initMap();
+  renderRodsForm();renderCatches();renderLost();renderPhotos();initMap();
   ['input','change','click'].forEach(t=>sh.addEventListener(t,draftSoon));
   ['e_spot','e_water'].forEach(i=>$('#'+i).addEventListener('change',()=>rodsLastBtn()));
   const ch=sh.querySelector('.chart');if(ch&&p.weather)drawChart(ch,p);
@@ -3951,6 +4000,25 @@ function collect(){
     const mk=g('mark').value.trim();if(mk)c.mark=mk;else delete c.mark;
     const ro=g('rod');if(ro){if(ro.value)c.rod=ro.value;else delete c.rod}
     const an=g('angler');if(an){const v=an.value.trim();if(v&&!/^(jag|mig|mig själv)$/i.test(v))c.angler=v;else delete c.angler}});
+  document.querySelectorAll('.lostrow').forEach(r=>{const e=(p.events||[]).find(x=>x.id===r.dataset.id);if(!e)return;const g=k=>r.querySelector(`[data-l=${k}]`);
+    const set=(k,v)=>{if(v)e[k]=v;else delete e[k]};
+    e.time=g('time').value;if(g('date'))e.date=g('date').value||'';else if(!e.date||!passDays(p).includes(e.date))e.date=p.date;
+    set('cause',g('cause').value);set('species',g('species').value.trim());set('bait',g('bait').value.trim());set('note',g('note').value.trim());if(g('rod'))set('rod',g('rod').value)});
+}
+/* Tappade fiskar i passformuläret: händelser av typen 'lost', samma som knappen i live-läget */
+function renderLost(){const el=$('#lostList');if(!el)return;const L=(E.p.events||[]).filter(e=>e.type==='lost'),days=passDays(E.p),multi=days.length>1,rods=E.p.rods||[];
+  el.innerHTML=L.length?`<h3 class="losth">Tappade fiskar</h3>`+L.map(e=>`<div class="lostrow" data-id="${esc(e.id)}"><span class="losti" aria-hidden="true">💨</span>
+    ${multi?`<label>Dag<select data-l="date"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===e.date?' selected':''}>${dayLbl(d)}</option>`).join('')}</select></label>`:''}
+    <label class="tm">Tid<input data-l="time" type="time" value="${esc(e.time||'')}"></label>
+    ${rods.length?`<label>Spö<select data-l="rod"><option value="">Inget spö</option>${rods.map(r=>`<option value="${esc(r.id)}"${e.rod===r.id?' selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`:''}
+    <label>Orsak<select data-l="cause"><option value="">Vet inte</option>${Object.entries(LOST_CAUSES).map(([k,v])=>`<option value="${k}"${e.cause===k?' selected':''}>${v}</option>`).join('')}</select></label>
+    <label>Art om du såg den<input data-l="species" list="speciesList" value="${esc(e.species||'')}"></label>
+    <label>Bete<span class="clrw"><input data-l="bait" list="baitAll" value="${esc(e.bait||'')}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label>
+    <input data-l="note" class="lnote" placeholder="Notering (valfritt)" value="${esc(e.note||'')}">
+    <button type="button" class="btn small" data-lrmf aria-label="Ta bort tappad fisk">✕</button></div>`).join(''):'';
+  el.querySelectorAll('[data-lrmf]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.lostrow').dataset.id;E.p.events=E.p.events.filter(x=>x.id!==id);renderLost()});
+  el.querySelectorAll('[data-l=rod]').forEach(s=>s.onchange=()=>{collect();const e=E.p.events.find(x=>x.id===s.closest('.lostrow').dataset.id),r=rodById(E.p,e.rod);
+    if(r){const st=setAt(r,E.p,e.date,e.time);if(st.bait)e.bait=st.bait;if(st.rig)e.rig=st.rig;else delete e.rig}renderLost()});
 }
 /* Rensknapp i betesfälten: listfälten i mobilen är svåra att tömma. */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-clr]');if(!b)return;e.preventDefault();const i=b.parentElement.querySelector('input');if(!i)return;i.value='';i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));i.focus()});

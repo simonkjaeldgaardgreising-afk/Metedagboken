@@ -959,6 +959,12 @@ const scenarios = {
     const big = await page.$eval('.lbtn.fish', e => e.getBoundingClientRect().height);
     check('stor fiskknapp', big >= 120, big);
     await page.click('[data-ev=run]'); await W(200); await page.click('[data-ev=lost]'); await W(200);
+    check('snabbval efter tappad fisk', (await page.textContent('.lostpanel')).includes('Vad hände?') && !(await page.$('[data-ev=fish]')));
+    await page.click('[data-llc=lina]'); await page.click('[data-lls="Karp"]'); await W(200);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/tapp-live.png' });
+    check('orsak och art markeras', !!(await page.$('[data-llc=lina].primary')) && !!(await page.$('[data-lls="Karp"].primary')));
+    await page.click('#llDone'); await W(200);
+    check('tappet i loggen med orsak', (await page.textContent('.livelog')).includes('Tappad fisk: Linbrott, Karp (sedd)'));
     check('räknare för runs och tappade', /1\s*runs/.test(await page.textContent('.livecnt')) && /1\s*tappade/.test(await page.textContent('.livecnt')));
     await page.click('[data-ev=fish]'); await W(300);
     check('fiskpanel med målarten vald', (await page.textContent('.livefish')).includes('Fisk kl') && !!(await page.$('[data-lfsp="Karp"].primary')));
@@ -976,10 +982,41 @@ const scenarios = {
     check('händelserna finns kvar', (await page.$$('.livelog .lev')).length === 4);
     await page.click('#liveEnd'); await W(500);
     check('formuläret öppnas ifyllt', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('.catchrow [data-k=weight]')) === '12.5' && (await page.inputValue('#e_end')) !== '');
+    check('tappet syns i formuläret', (await page.inputValue('.lostrow [data-l=cause]')) === 'lina' && (await page.inputValue('.lostrow [data-l=species]')) === 'Karp');
     await page.click('#eSave'); await W(900);
     if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar händelser', (await page.textContent('#viewSheet')).includes('Händelser') && (await page.textContent('#viewSheet')).includes('Tappad fisk')); await page.goBack(); await W(300); }
     check('passkortet visar runs', (await page.textContent('#list')).includes('1 runs, 1 tappade') && !(await page.textContent('#list')).includes('pågår'));
     check('knappen tillbaka till Starta pass', (await page.textContent('#liveBtn')).includes('Starta pass'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Tappade fiskar i passet och statistik'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false }); page.on('dialog', d => d.accept());
+    const mk = async (date, fish, lost) => { await page.click('#newBtn'); await page.fill('#e_water', 'Tappsjön'); await page.fill('#e_date', date); await page.fill('#e_target', 'Karp');
+      for (const bait of fish) { await page.click('#eAddCatch'); await page.fill('.catchrow:last-child [data-k=species]', 'Karp'); await page.fill('.catchrow:last-child [data-k=bait]', bait); }
+      for (const [cause, bait] of lost) { await page.click('#eAddLost'); await W(100); const r = page.locator('.lostrow').last(); await r.locator('[data-l=time]').fill('05:30'); if (cause) await r.locator('[data-l=cause]').selectOption(cause); await r.locator('[data-l=bait]').fill(bait); }
+      await page.click('#eSave'); await W(800); if (await page.$('#viewSheet:not([hidden])')) await page.goBack(); await W(300); };
+    await mk('2025-06-01', ['Boilie', 'Boilie'], [['krok', 'Boilie'], ['lina', 'Majs']]);
+    await mk('2025-06-08', ['Majs'], [['krok', 'Boilie']]);
+    await mk('2025-06-15', ['Boilie'], []); // inga tappade loggade: räknas inte
+    await tab(page, 'pass'); await page.click('#list .card:has-text("Tappsjön") >> nth=-1'); await W(400);
+    const v = await page.textContent('#viewSheet');
+    check('passvyn visar tappade med orsak och bete', /Tappad fisk: Kroken släppte, bete Boilie/.test(v) && /Tappad fisk: Linbrott, bete Majs/.test(v) && /2 fisk · 0 runs · 2 tappade|0 fisk · 0 runs · 2 tappade/.test(v), v.match(/Händelser[\s\S]{0,200}/)?.[0]);
+    await page.click('#vEdit'); await W(500);
+    check('tappade finns kvar vid redigering', (await page.$$('.lostrow')).length === 2);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => document.querySelector('.lostrow').scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-form.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await page.evaluate(() => document.querySelector('.lostrow').scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-form-dator.png' }); }
+    await page.click('.lostrow:last-child [data-lrmf]'); await W(100);
+    check('kan ta bort en tappad', (await page.$$('.lostrow')).length === 1);
+    await page.click('#editSheet [data-close]'); await W(400); if (await page.$('#viewSheet:not([hidden])')) await page.goBack(); await W(300);
+    await tab(page, 'stats'); await W(500);
+    const s = await page.textContent('#stats');
+    check('andel landade', /50 %\s*av krokade fiskar landades/.test(s) && /2 pass/.test(s), s.match(/Landade och tappade[\s\S]{0,200}/)?.[0]);
+    check('per bete', /Boilie\s*2\s*2\s*50 %/.test(s) && /Majs\s*1\s*1\s*50 %/.test(s), s.match(/Landade av krokade[\s\S]{0,120}/)?.[0]);
+    check('orsaker', /Kroken släppte\s*2/.test(s) && /Linbrott\s*1/.test(s));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent.includes('Landade')).scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-stat.png' }); }
+    await page.click('[data-lostby=sp]'); await W(300);
+    check('byter till art', /Art\s*Landade/.test(await page.textContent('#stats')));
+    await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Tappsjön"] td:first-child'); await W(500);
+    check('vattenvyn visar landade och tappade', /50 %\s*av krokade fiskar landades/.test(await page.textContent('#viewSheet')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Spö för spö och is-läge'(b, base) {

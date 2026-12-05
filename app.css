@@ -867,3 +867,13 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .pchip button{border:0;background:none;color:var(--mute);font-size:14px;min-width:30px;min-height:30px;padding:0;cursor:pointer}
 .pquick{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
 .pquick:empty{display:none}
+
+/* tappade fiskar i passformuläret */
+.losth{font-size:16px;margin:16px 0 0}
+.lostrow{display:flex;flex-wrap:wrap;gap:8px;align-items:end;padding:10px 0;border-bottom:1px solid var(--line)}
+.lostrow label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;flex:1 1 130px;min-width:0}
+.lostrow label.tm{flex:0 0 8.5em}
+.landtab td:last-child{white-space:nowrap}
+.lostrow .losti{font-size:20px;align-self:center}
+.lostrow .lnote{flex:1 1 200px;width:auto;padding:6px 8px}
+.landtab .mabar{width:56px}
