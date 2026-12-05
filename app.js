@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08r',punkter:['Hitta saknade pass visar bilderna även efter en omstart och när Google Fotos länkar slutat gälla: små förhandsbilder sparas i telefonen. För bilder i full storlek i passet väljer du samma bilder igen. Bilder du redan tittat på i listan före den här versionen behöver väljas en gång till.','En tappad fisk som läggs till i passet knyts inte längre automatiskt till spöet, precis som en fångst. Välj spö i listan om du vill.']},
   {id:'2026-12-08q',punkter:['Tappade fiskar går att lägga till i efterhand: tryck + Tappad fisk under Fångst i passet och fyll i tid, orsak, bete och art om du såg den.','I live-läget får du snabbval efter Tappad fisk: vad hände (kroken släppte, linbrott, fastnade …) och vilken art du såg. Du kan hoppa över.','Ny statistik, Landade och tappade: hur stor del av de krokade fiskarna du landar, per bete, rigg, spö och art, och varför de tappades. Syns också per vatten.']},
   {id:'2026-12-08p',punkter:['Vattenstånd och havstemperatur vid kusten från SMHI. Öppna ett kustvatten under Vatten och koppla det till en mätstation (den närmaste föreslås). Då syns vattenståndet och havstemperaturen under passet och dagarna före, om vattnet stiger eller sjunker, och hur fisket gått vid högt och lågt vatten och vid olika temperatur. Gamla pass i vattnet får värdena i efterhand.']},
   {id:'2026-12-08o',punkter:['Listan med vatten följer fisketypen: väljer du Sjö visas inte åar och hav, väljer du Å/älv visas inte sjöar och så vidare. Vatten appen inte vet typen på visas alltid. Typen tas från dina tidigare pass och SMHI-stationer, annars från namnet (till exempel -ån, -sjön, -sundet). Exemplet i fältet ändras också.']},
@@ -206,13 +207,13 @@ const getKeys=s=>tx(s,'readonly',st=>st.getAllKeys());
 const urlCache=new Map();
 async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
 async function hydrateImgs(root){for(const img of root.querySelectorAll('img[data-photo]')){const u=await photoURL(img.dataset.photo);if(u)img.src=u;else img.style.visibility='hidden'}}
-async function shrink(file){
+async function shrink(file,max=1800,q=.84){
   const bmp=await createImageBitmap(file,{imageOrientation:'from-image'}).catch(()=>null);
   if(!bmp)return file;
-  const max=1800,k=Math.min(1,max/Math.max(bmp.width,bmp.height));
+  const k=Math.min(1,max/Math.max(bmp.width,bmp.height));
   const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
   c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);
-  return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',.84));
+  return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',q));
 }
 const cPhotos=c=>c.photos&&c.photos.length?c.photos:(c.photoId?[c.photoId]:[]);
 const setCPhotos=(c,arr)=>{c.photos=arr;if(arr.length)c.photoId=arr[0];else delete c.photoId};
@@ -3918,7 +3919,7 @@ function openEdit(src,opt={}){
     E.p.catches.push({id:uid(),species:E.p.target||prevC?.species||'',count:1,length:null,weight:null,time:E.p.date===todayStr()?hhmm():'',bait:oneRod||lastBait});renderCatches();const rows=document.querySelectorAll('.catchrow');rows[rows.length-1]?.querySelector('input')?.focus()};
   $('#eAddLost').onclick=()=>{collect();const days=passDays(E.p),one=(E.p.rods||[]).length===1?E.p.rods[0]:null;
     const e={id:uid(),type:'lost',date:E.p.date===todayStr()||days.length<2?E.p.date:'',time:E.p.date===todayStr()?hhmm():''};
-    if(one){e.rod=one.id;const s=setAt(one,E.p,e.date,e.time);if(s.bait)e.bait=s.bait;if(s.rig)e.rig=s.rig}
+    if(one){const s=setAt(one,E.p,e.date,e.time);if(s.bait)e.bait=s.bait}
     E.p.events=[...(E.p.events||[]),e];renderLost();const rows=document.querySelectorAll('.lostrow');rows[rows.length-1]?.querySelector('[data-l=time]')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
@@ -4518,11 +4519,18 @@ async function fmFromGoogle(win){
   return {items,skip,src:'google',n:all0.length,at:Date.now()}}
 const fmUi={sort:'new',year:'',show:25};
 /* Miniatyr eller större bild av en bild i ett förslag. Från Google Foto hämtas den med inloggningen (adressen gäller en timme). */
+/* Förhandsbilder (ca 480 px) sparas i meta ('fmth:'+fmPk) så att listan visar bilderna även efter en omstart,
+   när bildfilerna inte finns kvar och Google Fotos länkar slutat gälla (efter en timme). */
+const FMTH='fmth:';
+const fmThumbGet=it=>getOne('meta',FMTH+fmPk(it)).then(r=>r&&r.v||null).catch(()=>null);
+const fmThumbPut=(it,b)=>put('meta',{k:FMTH+fmPk(it),v:b}).catch(()=>{});
+const fmThumbClear=()=>tx('meta','readwrite',st=>st.delete(IDBKeyRange.bound(FMTH,FMTH+'\uffff'))).catch(()=>{});
+const fmLive=it=>!!it.file||!!(it.gp&&fmState&&Date.now()-fmState.at<55*6e4);
 async function fmImgUrl(it,big){
-  if(it.file){if(!it.url)it.url=URL.createObjectURL(it.file);return it.url}
   const k=big?'bigUrl':'url';if(it[k])return it[k];
-  if(!it.gp||!fmState||Date.now()-fmState.at>55*6e4)return null;
-  const b=await (await gfetch(it.gp+(big?'=w1600-h1600':'=w240-h240-c'))).blob();it[k]=URL.createObjectURL(b);return it[k]}
+  if(it.file){if(!it.url){it.url=URL.createObjectURL(it.file);fmThumbGet(it).then(async h=>{if(!h)fmThumbPut(it,await shrink(it.file,480,.7))})}return it.url}
+  if(fmLive(it)){const b=await (await gfetch(it.gp+(big?'=w1600-h1600':'=w480-h480'))).blob();if(!big)fmThumbPut(it,b);it[k]=URL.createObjectURL(b);return it[k]}
+  const h=await fmThumbGet(it);if(!h)return null;it.url=it.url||URL.createObjectURL(h);if(big)it.small=true;return it.url}
 let fmQ=Promise.resolve();
 function fmThumbs(root){
   const S=fmState,load=im=>{const [i,j]=im.dataset.fmimg.split('-').map(Number),it=S.clusters[i].items[j];
@@ -4536,7 +4544,7 @@ function fmBig(c,j){
   $('#fmDlg').append(box);
   const show=async()=>{const it=c.items[j],im=box.querySelector('img');box.querySelector('#fmbN').textContent=`${j+1} / ${c.items.length}`;box.querySelector('#fmbCap').textContent=`${shortDate(it.date)} kl ${it.time}${it.name?' · '+it.name:''}`;
     box.querySelector('.prev').hidden=j===0;box.querySelector('.next').hidden=j===c.items.length-1;im.removeAttribute('src');
-    try{const u=await fmImgUrl(it,true);if(u)im.src=u;else box.querySelector('#fmbCap').textContent+=' · bilden kunde inte hämtas, välj bilderna igen'}catch{}};
+    try{const u=await fmImgUrl(it,true);if(u){im.src=u;if(it.small)box.querySelector('#fmbCap').textContent+=' · förhandsbild, välj bilderna igen för full storlek'}else box.querySelector('#fmbCap').textContent+=' · bilden kunde inte hämtas, välj bilderna igen'}catch{}};
   const go=d=>{const n=j+d;if(n>=0&&n<c.items.length){j=n;show()}};
   box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);box.querySelector('#fmbX').onclick=()=>box.remove();
   box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();box.remove()}});
@@ -4552,16 +4560,15 @@ function fmRender(){
   if(!S){b.innerHTML=intro;fmBind();return}
   const cov=S.clusters.filter(c=>fmCovered(c)).length,noPos=S.items.length&&!S.items.some(x=>x.lat!=null);
   const props=S.clusters.filter(c=>!c.done&&!fmIsSkipped(c,sk,sp)&&!fmCovered(c));
-  if(!props.length)ls.del('fd_fmlist');
-  const noFile=S.items.some(x=>!x.file&&!x.gp);
+  if(!props.length){ls.del('fd_fmlist');fmThumbClear()}
+  const noFile=S.items.some(x=>!fmLive(x));
   const years=[...new Set(props.map(c=>c.days[0].slice(0,4)))].sort().reverse();if(fmUi.year&&!years.includes(fmUi.year))fmUi.year='';
   const L=props.filter(c=>!fmUi.year||c.days[0].startsWith(fmUi.year)).sort((a,b)=>fmUi.sort==='many'?b.items.length-a.items.length:fmUi.sort==='old'?a.days[0].localeCompare(b.days[0]):(b.days[0]+b.first.time).localeCompare(a.days[0]+a.first.time));
   const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (bara JPEG stöds, inte HEIC)`:''].filter(Boolean).join(', ');
   const old=S.src==='google'&&Date.now()-S.at>55*6e4;
   b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+
     (noPos?`<p class="sub fmnote">${S.src==='google'?'Bilderna från Google Foto har ingen plats, så förslagen jämförs bara med datum.':'Bilderna saknar plats. Har telefonen platstjänster avstängda för kameran sparas ingen position i bilden.'}</p>`:'')+
-    (props.length?`<p class="sub fmnote">Listan sparas tills du gått igenom den${noFile?'. Bilderna själva sparas inte, så efter en omstart visas de inte. Välj samma bilder igen om du vill se dem och få med dem i passen':''}. <button type="button" class="btn small" id="fmClear">Rensa listan</button></p>`:'')+
-    (old?'<p class="sub fmnote">Bilderna från Google Foto kan inte visas längre (Google släpper dem efter en timme). Välj bilderna igen för att se dem.</p>':'')+
+    (props.length?`<p class="sub fmnote">Listan sparas tills du gått igenom den${noFile?`. ${old?'Google Foto släpper bilderna efter en timme, och bildfiler':'Bildfilerna'} finns inte kvar efter en omstart, så du ser små förhandsbilder. För att få med bilderna i full storlek i passen: välj samma bilder igen. Det du redan avfärdat kommer inte tillbaka`:''}. <button type="button" class="btn small" id="fmClear">Rensa listan</button></p>`:'')+
     (props.length?`<h3 class="fmh">${props.length} möjliga pass saknas</h3>
       <div class="row fmctl"><select id="fmSort" aria-label="Sortering"><option value="new"${fmUi.sort==='new'?' selected':''}>Nyast först</option><option value="old"${fmUi.sort==='old'?' selected':''}>Äldst först</option><option value="many"${fmUi.sort==='many'?' selected':''}>Flest bilder</option></select>
         ${years.length>1?`<select id="fmYear" aria-label="År"><option value="">Alla år</option>${years.map(y=>`<option${fmUi.year===y?' selected':''}>${y}</option>`).join('')}</select>`:''}</div>
@@ -4592,7 +4599,7 @@ function fmBind(){
     try{const r=await fmFromGoogle(win);fmSet(r)}catch(err){if(win&&!win.closed&&gpCancel)win.close();const el=$('#fmStatus');if(el)el.innerHTML=`<span class="err">${esc(err.message==='login'?'Logga in igen och försök på nytt.':err.message)}</span>`}};
 }
 function fmSet(r){const prev=fmState;if(prev)for(const c of prev.clusters)for(const x of c.items){if(x.url)URL.revokeObjectURL(x.url);if(x.bigUrl)URL.revokeObjectURL(x.bigUrl)}fmUi.year='';fmUi.show=25;
-  if(!r){fmState=null;fmRender();return}
+  if(!r){fmState=null;fmThumbClear();fmRender();return}
   /* Nya bilder läggs till i den sparade listan; samma bild två gånger räknas en gång (den nya, som har bilden kvar) */
   if(prev){const have=new Set(r.items.map(fmPk)),keep=prev.items.filter(x=>!have.has(fmPk(x))).map(({url,bigUrl,...x})=>x);
     if(keep.length)r={...r,items:[...r.items,...keep],n:r.n+keep.length,skip:{nodate:r.skip.nodate+(prev.skip?.nodate||0),unread:r.skip.unread+(prev.skip?.unread||0)},at:r.at||prev.at}}
@@ -4621,7 +4628,7 @@ async function fmAddPhotos(c,next){
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
       const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);n++;renderPhotos()}catch{}}
-  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!x.file&&!x.gp)?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
+  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!fmLive(x))?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
 }
 /* Samma tur som ett pass man redan har: öppna passet och lägg till bilderna. Turen avfärdas när passet sparas. */
 async function fmAddTo(c,pid){

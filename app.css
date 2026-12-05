@@ -778,7 +778,7 @@ p.rigrec:empty{display:none}
 .fmthumbs{display:flex;gap:6px}
 .fmthumbs{flex-wrap:wrap}
 .fmthumbs img{width:72px;height:72px;object-fit:cover;border-radius:8px;background:var(--soft);cursor:zoom-in}
-.fmthumbs img.gone{opacity:.35}
+.fmthumbs img.gone{opacity:.35;color:transparent}
 .fmmore{width:72px;height:72px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
 .fmctl{gap:10px;margin:0 0 10px}
 .fmctl select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}

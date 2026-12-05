@@ -905,6 +905,10 @@ const scenarios = {
     await page.reload(); await W(800);
     await tab(page, 'sync'); await page.click('#findMissing'); await W(400);
     check('listan finns kvar efter omstart', (await page.$$('.fmcard')).length === 2 && (await page.textContent('#fmBody')).includes('Listan sparas tills du gått igenom den'));
+    await W(800); check('förhandsbilder visas efter omstart', (await page.$$('.fmcard img[src^="blob:"]')).length >= 2 && (await page.textContent('#fmBody')).includes('små förhandsbilder'), (await page.$$('.fmcard img[src^="blob:"]')).length);
+    await page.click('.fmcard:has-text("inget känt vatten") img'); await W(400);
+    check('stor bild efter omstart är förhandsbilden', !!(await page.$('#fmDlg .fmbig img[src^="blob:"]')) && (await page.textContent('.fmbig')).includes('förhandsbild'));
+    await page.click('#fmbX'); await W(100);
     await (await (await gc()).$('[data-fmskip]')).click(); await W(200);
     await page.reload(); await W(800);
     await tab(page, 'sync'); await page.click('#findMissing'); await W(400);
