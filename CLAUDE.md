@@ -39,7 +39,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08r)
+## Läget nu (version 2026-12-08s)
+- Flera swim i samma pass: `p.moves=[{id,spot,date,time}]` (flyttar efter `p.spot`, klockslag valfritt), `c.spot`/`e.spot` valt swim på fisk och tapp. `passSpots`, `spotAt(p,date,time)`, `spotOf(p,c)`, `inSpot`, `spotsTxt`, `spotHours` (bara när alla flyttar har klockslag och passet start/slut), `renameSpot` (namnbyte och sammanslagning av swim). Formuläret `renderMoves` (`#eMoves`, `.mvrow` med `[data-m=…]`, `#eAddMove`, `[data-mvrm]`), swimval `spotSel` på fisk (`data-k=spot`) och tapp (`data-l=spot`) när passet har flera swim. Live: knappen `data-ev=move` (`liveInput='move'`, `[data-lmv]`, `#liMove`), händelse `move`, rubriken visar nuvarande swim. Vind, vattenföring, vattenstånd och Hitta saknade pass använder fortfarande `p.spot`.
 - Hitta saknade pass sparar förhandsbilder (ca 480 px) i `meta` med nyckeln `fmth:`+`fmPk` (`fmThumbGet`, `fmThumbPut`, städas med `fmThumbClear` när listan rensas eller är klar). `fmLive(it)` = bildfilen finns eller Google-länken gäller (55 min). `fmImgUrl` faller tillbaka på förhandsbilden (stor vy märks med `it.small`). Fullstora bilder till passet kräver att samma bilder väljs igen (`fmSet` slår ihop).
 - Tappad fisk i passformuläret får inte spö automatiskt (bara bete från ett ensamt spö), som en fångst.
 - Tappade fiskar: händelser `type:'lost'` i `p.events` med `cause` (nycklar i `LOST_CAUSES`), `species` (sedd), `bait`, `rig`, `rod`, `note`; text via `lostTxt`. I passformuläret `renderLost` (`#lostList`, `.lostrow` med `[data-l=…]`, `#eAddLost`, ta bort `[data-lrmf]`), läses i `collect`. I live-läget öppnas panelen `.lostpanel` efter Tappad fisk (`liveLost`, `[data-llc]`, `[data-lls]`, `#llDone`, `#llSkip`, stängs efter 45 s med `liveLostTimer`); bete och rigg tas från spöet. Statistik `landStatsHtml(L,sp,mini)`: bara pass med live-händelser eller minst ett tapp, andras fiskar räknas inte, grupper `ui.sLostBy` (`[data-lostby]`), orsaker; kort version i vattenvyn.
@@ -87,6 +88,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
+- Rotera bilder och välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, inte påbörjat.
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.

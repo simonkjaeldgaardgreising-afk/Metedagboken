@@ -984,13 +984,53 @@ const scenarios = {
     check('pågående pass finns kvar efter omstart', (await page.textContent('#liveBtn')).includes('Pass pågår'));
     await page.click('#liveBtn'); await W(300);
     check('händelserna finns kvar', (await page.$$('.livelog .lev')).length === 4);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/swim-live.png' });
+    await page.click('[data-ev=move]'); await W(200); await page.fill('#liTxt', 'Vassen'); await page.click('#liMove'); await W(300);
+    check('flytta till annat swim', (await page.textContent('.livettl')).includes('Vassen') && (await page.textContent('.livelog')).includes('Flyttade till – Vassen'), await page.textContent('.livettl'));
     await page.click('#liveEnd'); await W(500);
     check('formuläret öppnas ifyllt', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('.catchrow [data-k=weight]')) === '12.5' && (await page.inputValue('#e_end')) !== '');
+    check('flytten syns i formuläret', (await page.$$('.mvrow')).length === 1 && (await page.inputValue('.mvrow [data-m=spot]')) === 'Vassen' && (await page.inputValue('.mvrow [data-m=time]')) !== '');
     check('tappet syns i formuläret', (await page.inputValue('.lostrow [data-l=cause]')) === 'lina' && (await page.inputValue('.lostrow [data-l=species]')) === 'Karp');
     await page.click('#eSave'); await W(900);
     if (await page.$('#viewSheet:not([hidden])')) { check('passvyn visar händelser', (await page.textContent('#viewSheet')).includes('Händelser') && (await page.textContent('#viewSheet')).includes('Tappad fisk')); await page.goBack(); await W(300); }
     check('passkortet visar runs', (await page.textContent('#list')).includes('1 runs, 1 tappade') && !(await page.textContent('#list')).includes('pågår'));
     check('knappen tillbaka till Starta pass', (await page.textContent('#liveBtn')).includes('Starta pass'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Flera swim i samma pass'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false }); page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Gäddsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-05-10');
+    await page.fill('#e_start', '06:00'); await page.fill('#e_end', '12:00');
+    await page.click('#eAddMove'); await W(100); await page.locator('.mvrow').last().locator('[data-m=spot]').fill('Vassen'); await page.locator('.mvrow').last().locator('[data-m=time]').fill('08:00'); await page.locator('.mvrow').last().locator('[data-m=time]').dispatchEvent('change');
+    await page.click('#eAddMove'); await W(100); await page.locator('.mvrow').last().locator('[data-m=spot]').fill('Bryggan'); await page.locator('.mvrow').last().locator('[data-m=spot]').dispatchEvent('change'); await W(100);
+    const fish = async (time, spot) => { await page.click('#eAddCatch'); await W(100); const r = page.locator('.catchrow').last(); await r.locator('[data-k=species]').fill('Gädda'); await r.locator('[data-k=weight]').fill('3');
+      if (time) await r.locator('[data-k=time]').fill(time); if (spot) await r.locator('[data-k=spot]').selectOption(spot); };
+    await fish('07:00'); await fish('09:00'); await fish('', 'Bryggan');
+    const o = await page.$$eval('.catchrow:first-child [data-k=spot] option', l => l.map(x => x.textContent));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => document.querySelector('#eMoves').scrollIntoView({ block: 'start' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/swim-form.png' });
+      await page.evaluate(() => document.querySelector('.catchrow [data-k=spot]').scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/swim-fisk.png' }); await page.setViewportSize({ width: 1280, height: 900 }); }
+    check('swimval på fisken', o.join('|') === 'Efter klockslag: Udden|Udden|Vassen|Bryggan', o);
+    await page.click('#eAddLost'); await W(100); await page.locator('.lostrow').last().locator('[data-l=time]').fill('10:00');
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await tab(page, 'pass'); await page.click('#list .card:has-text("Gäddsjön")'); await W(400);
+    const v = await page.textContent('#viewSheet');
+    check('passvyn visar swimmen', v.includes('Udden → Vassen → Bryggan') && /Udden från 06:00 → Vassen från 08:00 → Bryggan/.test(v), v.slice(0, 300));
+    const sp = await page.$$eval('#viewSheet tr[data-cid] td:first-child .sub', l => l.map(e => e.textContent).filter(x => x.startsWith('📍')));
+    check('fiskarna i rätt swim', sp.join('|') === '📍 Udden|📍 Vassen|📍 Bryggan', sp);
+    await page.goBack(); await W(300);
+    check('passkortet visar swimmen', (await page.textContent('#list')).includes('Udden → Vassen → Bryggan'));
+    await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Gäddsjön"] td:first-child'); await W(500);
+    const sw = n => page.textContent(`.swim[data-swim="${n}"]`);
+    check('statistik per swim', /1 pass · 1 fisk/.test(await sw('Udden')) && /1 pass · 1 fisk/.test(await sw('Vassen')) && /1 pass · 1 fisk/.test(await sw('Bryggan')), [await sw('Udden'), await sw('Vassen')]);
+    check('inga timmar utan klockslag på alla flyttar', !(await sw('Udden')).includes(' h när'));
+    await page.click('.swim[data-swim="Vassen"] h3'); await W(300);
+    check('pass i ett swim man flyttat till', (await page.textContent('.plist')).includes('Udden → Vassen → Bryggan'));
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await tab(page, 'pass'); await page.click('#list .card:has-text("Gäddsjön")'); await W(400); await page.click('#vEdit'); await W(500);
+    check('flyttar finns kvar vid redigering', (await page.$$('.mvrow')).length === 2);
+    await page.locator('.mvrow').last().locator('[data-m=time]').fill('11:00'); await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Gäddsjön"] td:first-child'); await W(500);
+    check('timmar per swim', /2 h när/.test(await sw('Udden')) && /3 h när/.test(await sw('Vassen')) && /1 h när/.test(await sw('Bryggan')), [await sw('Udden'), await sw('Vassen'), await sw('Bryggan')]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Tappade fiskar i passet och statistik'(b, base) {

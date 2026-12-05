@@ -877,3 +877,12 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .lostrow .losti{font-size:20px;align-self:center}
 .lostrow .lnote{flex:1 1 200px;width:auto;padding:6px 8px}
 .landtab .mabar{width:56px}
+
+/* flera swim i samma pass */
+.moves{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.mvrow{display:flex;flex-wrap:wrap;gap:8px;align-items:end;width:100%}
+.mvrow label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;min-width:0}
+.mvrow .mvsp{flex:1 1 110px}
+.mvrow label.tm{flex:0 0 8.5em}
+.mvrow .mvarr{font-size:20px;align-self:center;color:var(--mute)}
+.mvview{margin:-4px 0 6px}
