@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08n',punkter:['Ny fisketyp: Kust från land. Välj Kust överst i passet eller när du startar ett pass. Knapparna för fisketyp har fått kortare namn: Sjö, Å/älv, Kust, Båt och Is.']},
   {id:'2026-12-08m',punkter:['Hitta saknade pass: Skapa mäskning gör en mäskning av bilderna, med datum, klockslag, plats och bilder ifyllda. Fyll i vad du mäskade med och spara, så är du tillbaka i listan.']},
   {id:'2026-12-08l',punkter:['Hitta saknade pass: när appen frågar om det är samma tur som ett pass du har finns knappen Lägg bilderna i det passet. Passet öppnas med bilderna tillagda, och när du sparat kommer du tillbaka till listan.']},
   {id:'2026-12-08k',punkter:['Flera bilder till samma fångst: under varje passbild finns Koppla till fisk…, där alla fiskar i passet går att välja, även en ny fisk utan art. Gör till exempel en fångst av första bilden med + Fångst och koppla sedan resten av bilderna till samma fisk.']},
@@ -2826,11 +2827,12 @@ function drawLive(){
     openEdit(q);toast('Kontrollera passet och tryck Spara, så hämtas vädret')};
 }
 /* ---------- spön och utlägg ----------
-   p.mode (fisketyp): '' (sjö från land), 'rinn' (rinnande vatten), 'bat' eller 'is'. Båt och is sparar telefonens GPS. p.rods=[{id,name,sets:[{id,date,time,wraps,wrapFt,mark,bait,rig,pos}]}].
+   p.mode (fisketyp): '' (sjö från land), 'rinn' (rinnande vatten), 'kust' (kust från land), 'bat' eller 'is'. Båt och is sparar telefonens GPS. p.rods=[{id,name,sets:[{id,date,time,wraps,wrapFt,mark,bait,rig,pos}]}].
    Första uppsättningen gäller från passets start, varje ny från sitt klockslag (byte under passet).
    Fiskar och händelser kopplas med c.rod / ev.rod. Fiskens wraps, bete m.m. kopieras från spöt, så att
    all gammal statistik fortsätter att fungera även utan spön. */
-const MODES={'':'Sjö från land',rinn:'Rinnande vatten',bat:'Båt',is:'Is'};
+const MODES={'':'Sjö från land',rinn:'Rinnande vatten',kust:'Kust från land',bat:'Båt',is:'Is'};
+const MODES_SHORT={'':'Sjö',rinn:'Å/älv',kust:'Kust',bat:'Båt',is:'Is'};
 const gpsMode=p=>!!p&&(p.mode==='bat'||p.mode==='is');
 /* Föreslagen fisketyp för ett vatten: som senaste passet där, annars rinnande vatten om vattnet har en SMHI-station. */
 function suggestMode(w){const L=passes.filter(x=>!x.sample&&!x.live&&normS(x.water)===normS(w)).sort((a,b)=>b.date.localeCompare(a.date));const m=L[0]?.mode||'';return m||(w&&stationFor(w)?'rinn':'')}
@@ -3609,7 +3611,7 @@ function openEdit(src,opt={}){
       <div class="photos" id="photoList"></div>
     </fieldset>
     <div class="form">
-      <div class="w2 ftype"><span class="flbl">Fisketyp</span><div class="seg" role="radiogroup" aria-label="Fisketyp">${Object.entries(MODES).map(([k,t])=>`<button type="button" data-ft="${k}" aria-pressed="${(p.mode||'')===k}">${t}</button>`).join('')}</div></div>
+      <div class="w2 ftype"><span class="flbl">Fisketyp</span><div class="seg" role="radiogroup" aria-label="Fisketyp">${Object.entries(MODES).map(([k,t])=>`<button type="button" data-ft="${k}" aria-pressed="${(p.mode||'')===k}" title="${t}">${MODES_SHORT[k]}</button>`).join('')}</div></div>
       <label class="w2">Vattendrag<input id="e_water" list="waterList" required value="${esc(p.water)}" placeholder="t.ex. Mörrumsån"></label>
       <label class="w2">Swim<input id="e_spot" list="swimList" value="${esc(p.spot)}" placeholder="t.ex. Udden">
         <span class="swimtools"><span class="sub" id="swimInfo"></span><label class="btn small">Bilder på swimmet<input type="file" id="eSwimPhotos" accept="image/*" multiple hidden></label></span>

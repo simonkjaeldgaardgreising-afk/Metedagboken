@@ -741,7 +741,7 @@ p.rigrec:empty{display:none}
 .livehead #liveNav{margin-left:auto;flex:none}
 .navhead .dlgx{position:static;float:none;margin:0;flex:none}
 #eForm:not(.allf)[data-ft=is] .ft-wr,#eForm:not(.allf)[data-ft=bat] .ft-wr{display:none}
-#eForm:not(.allf)[data-ft=land] .ft-gps,#eForm:not(.allf)[data-ft=rinn] .ft-gps{display:none}
+#eForm:not(.allf)[data-ft=land] .ft-gps,#eForm:not(.allf)[data-ft=rinn] .ft-gps,#eForm:not(.allf)[data-ft=kust] .ft-gps{display:none}
 .ftype{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
 .ftype .seg{display:flex;margin-top:0}
 .ftype .seg button{flex:1 1 auto;padding:8px 8px}

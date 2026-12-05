@@ -1280,6 +1280,8 @@ const scenarios = {
     check('is döljer wraps och visar Min position nu', !(await page.isVisible('.catchrow .wraprow')) && (await page.isVisible('[data-cgps]')));
     await page.click('.ftype [data-ft=rinn]'); await W(100);
     check('rinnande vatten visar wraps', await page.isVisible('.catchrow .wraprow'));
+    await page.click('.ftype [data-ft=kust]'); await W(100);
+    check('kust från land: wraps men ingen GPS-knapp', (await page.isVisible('.catchrow .wraprow')) && !(await page.isVisible('[data-cgps]')) && (await page.getAttribute('.ftype [data-ft=kust]', 'title')) === 'Kust från land');
     await page.click('.ftype [data-ft=bat]'); await page.click('#eSave'); await W(900);
     let p = await page.evaluate(() => new Promise(r => { const q = indexedDB.open('fiskedagbok'); q.onsuccess = () => { const g = q.result.transaction('passes').objectStore('passes').getAll(); g.onsuccess = () => r(g.result.find(x => x.water === 'Typsjön')); }; }));
     check('fisketypen sparas och dolda värden finns kvar', p && p.mode === 'bat' && p.catches[0].wraps === 14, p && [p.mode, p.catches[0].wraps]);
@@ -1293,6 +1295,7 @@ const scenarios = {
     await page.click('#editSheet [data-close]'); await W(300);
     await page.click('#liveBtn'); await W(200);
     await page.fill('#lsWater', 'Typsjön'); await page.dispatchEvent('#lsWater', 'change'); await W(100);
+    check('kust finns som fisketyp vid start', (await page.textContent('#lsMode')).includes('Kust från land'));
     check('fisketyp föreslås när passet startar', (await page.inputValue('#lsMode')) === 'bat' && (await page.textContent('#lsMode')).includes('Rinnande vatten'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
