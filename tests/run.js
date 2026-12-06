@@ -847,6 +847,34 @@ const scenarios = {
     check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Sortera passlistan på fisk och passlängd'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    const P = fixtures().passes.filter(p => !p.kind && !p.deleted);
+    const mx = k => Math.max(...P.flatMap(p => (p.catches || []).map(c => c[k] || 0)));
+    const topOf = (k, v) => P.find(p => (p.catches || []).some(c => c[k] === v));
+    await tab(page, 'pass');
+    await page.selectOption('#fsort', 'heavy'); await W(300);
+    check('tyngsta fisken först', (await page.getAttribute('#list .card', 'data-id')) === topOf('weight', mx('weight')).id);
+    await page.selectOption('#fsort', 'long'); await W(300);
+    { const L = P.filter(p => (p.catches || []).some(c => c.length)).map(p => p.id); const first = await page.getAttribute('#list .card', 'data-id');
+      check('längsta fisken först', L.length ? first === topOf('length', mx('length')).id : true, [first, mx('length')]); }
+    await page.click('#newBtn'); await page.fill('#e_water', 'Långsjön'); await page.fill('#e_date', '2025-07-01'); await page.fill('#e_dateEnd', '2025-07-05');
+    await page.fill('#e_start', '18:00'); await page.fill('#e_end', '08:00'); await page.click('#eSave'); await W(1200);
+    await page.selectOption('#fsort', 'dur'); await W(300);
+    const c0 = await page.textContent('#list .card');
+    check('längsta passet först med längden', c0.includes('Långsjön') && c0.includes('3,6 dygn'), c0.slice(0, 200));
+    await page.selectOption('#fsort', 'short'); await W(300);
+    check('kortaste passet först', !(await page.textContent('#list .card')).includes('Långsjön'));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Varningssjön'); await page.click('#eAddCatch');
+    await page.fill('.catchrow [data-k=species]', 'Gräskarp'); await page.fill('.catchrow [data-k=weight]', '15200'); await W(150);
+    check('varning för vikt i gram', await page.isVisible('.catchrow .wwarn') && (await page.textContent('.catchrow .wwarn')).includes('15,2 kg'), await page.textContent('.catchrow .wwarn'));
+    await page.fill('.catchrow [data-k=weight]', '45'); await W(150);
+    check('varning för ovanligt tung fisk', (await page.textContent('.catchrow .wwarn')).includes('ovanligt tungt för gräskarp'));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.locator('.catchrow').scrollIntoViewIfNeeded(); await W(200); await page.screenshot({ path: process.env.SHOT + '/vikt-mobil.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/vikt-dator.png' }); }
+    await page.fill('.catchrow [data-k=weight]', '15,2'); await W(150);
+    check('ingen varning för rimlig vikt', !(await page.isVisible('.catchrow .wwarn')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Bildens tid finns kvar efter sparning'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_date', '2023-05-10');

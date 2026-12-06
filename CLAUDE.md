@@ -39,7 +39,9 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08t)
+## Läget nu (version 2026-12-08u)
+- Passlistans sortering `#fsort`: även `heavy`/`long` (`fishMax(p,k)`, följer artfiltret), `dur`/`short` (`passLen(p)` i timmar; utan klockslag hela dygn). Vid `dur`/`short` visas längden först i kortets meta.
+- Varning för felskriven vikt/längd: `weightWarn(sp,w,l)` (≥100 kg = troligen gram, ≥250 cm = troligen mm, mer än 4 × artens gräns i `REG_OFFICIAL`; namn som slutar på karp räknas som Karp utom gräs/silver/marmor/guld/koi). `.wwarn[data-ww]` i fiskraden, uppdateras vid input. Sparar ändå.
 - Vrid bilder: `rotateBlob(b,deg)` (canvas, ny JPEG), `rotateInForm(id)` byter bilden mot en vriden kopia med nytt id (pass- och fiskbilder, `c.sides` och `phInfo` följer med); knappen `#pbRot` i `openPhotoBox`, dold om `!rotatable(id)`. Gamla bilden tas bort vid sparning.
 - Siffrorna bakom statistiken: `[data-tip]` (+`tabindex=0`) på staplar (Säsong, När hugger det?), rader i Vad ger fisk (`.frow`) och tabellrader (`passRowTip` för vind/vattenföring/vattenstånd, landtab, orsaker). En gemensam `tipBox` (`.tipbox`, fixed): hovring när `(hover:hover) and (pointer:fine)`, annars tryck (tryck igen eller utanför stänger), även fokus; scroll/resize/Escape stänger.
 - Bildens tid och plats sparas i `p.phInfo[id]={date,lat,lon}` (`phSet`, `phGet`, `phFill(c,id)` fyller bara tomma fält); sätts av `addBlob`, Google Foto-väljaren och fiskens bildfiler, används av `[data-move]` och `[data-newfish]`. Rensas till använda bilder i `save()`. Äldre pass saknar tiden (shrink tar bort EXIF).

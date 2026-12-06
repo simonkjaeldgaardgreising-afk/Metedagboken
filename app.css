@@ -894,3 +894,4 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .frow[data-tip]:hover,.frow[data-tip]:focus{background:var(--soft);border-radius:6px;outline:none}
 tr[data-tip]:hover td,tr[data-tip]:focus td{background:var(--soft)}
 tr[data-tip]:focus{outline:none}
+.catchrow .wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-radius:8px;background:rgba(255,170,60,.14);border:1px solid rgba(255,170,60,.5);font-size:14px}
