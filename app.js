@@ -3982,7 +3982,14 @@ function openEdit(src,opt={}){
   ['e_spot','e_water'].forEach(i=>$('#'+i).addEventListener('change',()=>rodsLastBtn()));
   const ch=sh.querySelector('.chart');if(ch&&p.weather)drawChart(ch,p);
 }
-async function addBlob(b,h){const id=uid();E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));E.p.photos.push(id);if(h&&h.date)(E.phInfo||(E.phInfo={}))[id]=h}
+/* Bildens tid och plats (EXIF eller Google Foto) sparas med passet i p.phInfo[id], så att den finns kvar när bilden kopplas till en fisk senare */
+function phSet(id,h){if(!E||!h||!h.date)return;(E.p.phInfo||(E.p.phInfo={}))[id]={date:h.date,...(h.lat!=null?{lat:h.lat,lon:h.lon}:{})}}
+const phGet=id=>E&&E.p.phInfo&&E.p.phInfo[id];
+/* Fyller i dag, tid och plats på en fisk från bilden, bara det som saknas */
+function phFill(c,id){const h=phGet(id);if(!h)return false;const [d,tm]=h.date.split(' ');let ch=false;
+  if(!c.time&&tm){c.time=tm;ch=true}if(!c.date&&d&&passDays(E.p).length>1&&passDays(E.p).includes(d)){c.date=d;ch=true}
+  if(!c.pos&&h.lat!=null&&gpsMode(E.p)){c.pos={lat:h.lat,lon:h.lon};ch=true}return ch}
+async function addBlob(b,h){const id=uid();E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));E.p.photos.push(id);phSet(id,h)}
 function showHint(){
   if(!E)return;(E.collect||collect)();
   const el=$('#photoHint');const p=E.p;
@@ -4135,7 +4142,7 @@ function renderCatches(){
   el.querySelectorAll('[data-k=wraps]').forEach(i=>i.oninput=()=>{const v=num(i.value),m=i.closest('.catchrow').querySelector('[data-wm]');m.textContent=v!=null?'≈ '+fmt(v*prefs.wrapFt*FT,0)+' m':''});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.catchrow').dataset.id;E.p.catches=E.p.catches.filter(c=>c.id!==id);renderCatches()});
   el.querySelectorAll('[data-photo-in]').forEach(inp=>inp.onchange=async()=>{const files=[...inp.files];inp.value='';if(!files.length)return;collect();const c=E.p.catches.find(x=>x.id===inp.closest('.catchrow').dataset.id);const added=[];
-    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1];const dd=info.date&&info.date.split(' ')[0];if(!c.date&&dd&&passDays(E.p).length>1&&passDays(E.p).includes(dd))c.date=dd}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));setCPhotos(c,[...cPhotos(c),id]);added.push(id)}
+    for(const f of files){const info=await exifInfo(f);if(info){E.hints.push(info);if(!c.time&&info.date)c.time=info.date.split(' ')[1];const dd=info.date&&info.date.split(' ')[0];if(!c.date&&dd&&passDays(E.p).length>1&&passDays(E.p).includes(dd))c.date=dd}const id=uid();const b=await shrink(f);E.newBlobs.set(id,b);urlCache.set(id,URL.createObjectURL(b));phSet(id,info);setCPhotos(c,[...cPhotos(c),id]);added.push(id)}
     renderCatches();showHint();autoSides(c,added)});
   el.querySelectorAll('[data-cph]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);setCPhotos(c,cPhotos(c).filter(x=>x!==b.dataset.cph));renderCatches()});
   renderPhotos();
@@ -4150,7 +4157,7 @@ async function rotateBlob(b,deg=90){const bmp=await createImageBitmap(b,{imageOr
 const rotatable=id=>!!E&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(c=>cPhotos(c).includes(id)));
 async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
-  if(E.phInfo&&E.phInfo[id])E.phInfo[nid]=E.phInfo[id];
+  if(phGet(id))E.p.phInfo[nid]=phGet(id);
   E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
   for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}}
   if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
@@ -4160,7 +4167,7 @@ function openPhotoBox(ids,i){
   box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
   document.body.append(box);
-  const show=async()=>{const id=ids[i],h=E&&E.phInfo&&E.phInfo[id];box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
+  const show=async()=>{const id=ids[i],h=phGet(id);box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
     const [d,tm]=(h&&h.date||'').split(' ');box.querySelector('#pbCap').textContent=d?`Tagen ${shortDate(d)}${tm?' kl '+tm:''}`:'';
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!rotatable(ids[i])};
@@ -4186,7 +4193,7 @@ function renderPhotos(){
   const opts=()=>`<option value="">Koppla till fisk…</option>${(E.p.catches||[]).map((c,i)=>`<option value="${esc(c.id)}">→ Fisk ${i+1}: ${catchTxt(c)}${c.time?' kl '+esc(c.time):''}</option>`).join('')}`;
   const sel=id=>(E.p.catches||[]).length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk">${opts()}</select>`:'';
   el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}</div>`).join('');
-  el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=(E.phInfo||{})[id],[d,tm]=(h&&h.date||'').split(' ');
+  el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=phGet(id),[d,tm]=(h&&h.date||'').split(' ');
     const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
     if(d&&passDays(E.p).length>1&&passDays(E.p).includes(d))c.date=d;
     if(h&&h.lat!=null&&gpsMode(E.p))c.pos={lat:h.lat,lon:h.lon};
@@ -4194,7 +4201,7 @@ function renderPhotos(){
     const r=[...document.querySelectorAll('.catchrow')].pop();r?.scrollIntoView({block:'center'});r?.querySelector('[data-k=weight]')?.focus();toast('Ny fångst med bilden. Fyll i art och vikt.')});
   el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
   el.querySelectorAll('[data-move]').forEach(s=>{const upd=()=>{collect();const h=opts();if(s.dataset.h!==h){s.innerHTML=h;s.dataset.h=h}};s.addEventListener('pointerdown',upd);s.addEventListener('focus',upd)});
-  el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
+  el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);phFill(c,id);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
 }
 async function doWeather(manual){
@@ -4216,6 +4223,7 @@ async function save(){
   if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
   if(p.lat==null)p.weather=null;
   const used=new Set(blobIds(p));
+  if(p.phInfo){for(const id in p.phInfo)if(!used.has(id))delete p.phInfo[id];if(!Object.keys(p.phInfo).length)delete p.phInfo}
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});
   const old=all.find(x=>x.id===p.id);
   if(old)for(const id of blobIds(old))if(!used.has(id))await del('photos',id);
@@ -4507,8 +4515,9 @@ async function pickGooglePhotos(){
     let items=[],pt='';do{const j=await (await gfetch(`https://photospicker.googleapis.com/v1/mediaItems?sessionId=${s.id}&pageSize=100${pt?'&pageToken='+pt:''}`)).json();items.push(...(j.mediaItems||[]));pt=j.nextPageToken}while(pt);
     items=items.filter(i=>i.type!=='VIDEO'&&i.mediaFile?.baseUrl);
     for(let i=0;i<items.length;i++){if(E!==myE)return;st.textContent=`Hämtar bild ${i+1} av ${items.length}…`;
-      const b=await (await gfetch(items[i].mediaFile.baseUrl+'=w2048-h2048')).blob();await addBlob(await shrink(b));
-      if(items[i].createTime){const d=new Date(items[i].createTime);E.hints.push({date:localDate(d)+' '+d.toTimeString().slice(0,5)})}
+      const b=await (await gfetch(items[i].mediaFile.baseUrl+'=w2048-h2048')).blob();let h=null;
+      if(items[i].createTime){const d=new Date(items[i].createTime);h={date:localDate(d)+' '+d.toTimeString().slice(0,5)};E.hints.push(h)}
+      await addBlob(await shrink(b),h);
       renderPhotos()}
     gfetch('https://photospicker.googleapis.com/v1/sessions/'+s.id,{method:'DELETE'}).catch(()=>{});
     st.textContent=`${items.length} bild${items.length===1?'':'er'} hämtade från Google Foto.`;showHint();

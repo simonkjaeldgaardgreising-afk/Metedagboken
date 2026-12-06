@@ -847,6 +847,23 @@ const scenarios = {
     check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Bildens tid finns kvar efter sparning'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_date', '2023-05-10');
+    await page.setInputFiles('#ePhotos', [{ name: 'a1.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2023-05-10T05:40', 56.9005, 14.8) },
+      { name: 'a2.jpg', mimeType: 'image/jpeg', buffer: jpgExif('2023-05-10T07:10', 56.9004, 14.8002) }]); await W(1200);
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Sutare'); await page.fill('.catchrow [data-k=time]', '');
+    await page.click('#eSave'); await W(1500);
+    const sp = (await idbAll(page, 'passes')).find(x => x.water === 'Testsjön');
+    check('bildernas tid sparas med passet', sp && Object.values(sp.phInfo || {}).map(h => h.date).sort().join() === '2023-05-10 05:40,2023-05-10 07:10', sp && sp.phInfo);
+    await tab(page, 'pass'); await page.click('#list .card:has-text("Testsjön")'); await W(500); await page.click('#vEdit'); await W(800);
+    await page.selectOption('#photoList [data-move] >> nth=1', { index: 1 }); await W(300);
+    check('bilden fyller i fiskens tid när den kopplas senare', await page.inputValue('.catchrow [data-k=time]') === '07:10', await page.inputValue('.catchrow [data-k=time]'));
+    await page.click('#eSave'); await W(1500);
+    const sp2 = (await idbAll(page, 'passes')).find(x => x.water === 'Testsjön');
+    check('tiden ligger kvar på bilden hos fisken', sp2.catches[0].time === '07:10' && Object.keys(sp2.phInfo).length === 2);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Hitta saknade pass i bilder'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-07-01');
