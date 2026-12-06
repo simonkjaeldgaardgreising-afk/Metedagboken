@@ -888,6 +888,19 @@ const scenarios = {
     check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Menyflikarna går att öppna i ny flik'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const href = await page.getAttribute('nav.tabs [data-tab=stats]', 'href');
+    check('fliken är en länk', href === '#stats', href);
+    await tab(page, 'stats'); await W(300);
+    check('vanligt klick byter flik utan #', await page.getAttribute('nav.tabs [data-tab=stats]', 'aria-selected') === 'true' && !page.url().includes('#'), page.url());
+    const p2 = await ctx.newPage(); p2.errors = []; p2.on('pageerror', e => p2.errors.push(e.message));
+    await p2.goto(base + '/index.html#tackle'); await W(600);
+    if (await p2.$('#welcome[open]')) await p2.click('#wClose');
+    check('ny flik öppnas på rätt meny', await p2.getAttribute('nav.tabs [data-tab=tackle]', 'aria-selected') === 'true', await p2.getAttribute('nav.tabs [aria-selected=true]', 'data-tab'));
+    check('# tas bort ur adressen', !p2.url().includes('#'), p2.url());
+    check('inga sidfel', !page.errors.length && !p2.errors.length, [...page.errors, ...p2.errors]); await ctx.close();
+  },
   async 'Sortera passlistan på fisk och passlängd'(b, base) {
     const { ctx, page } = await newApp(b, base);
     const P = fixtures().passes.filter(p => !p.kind && !p.deleted);

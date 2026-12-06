@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="app.css?v=2026-12-08z">
+<link rel="stylesheet" href="app.css?v=2026-12-09a">
 </head>
 <body>
 <header class="top">
@@ -39,22 +39,22 @@
 </header>
 <main class="wrap">
   <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="idag" class="bn"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Idag</span></button>
-    <button role="tab" data-tab="pass" class="bn"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Pass</span></button>
+    <a href="#idag" role="tab" data-tab="idag" class="bn"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Idag</span></a>
+    <a href="#pass" role="tab" data-tab="pass" class="bn"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Pass</span></a>
     <span class="bngap" aria-hidden="true"></span>
-    <button role="tab" data-tab="stats" class="bn bn-stats"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistik</span></button>
+    <a href="#stats" role="tab" data-tab="stats" class="bn bn-stats"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistik</span></a>
     <button type="button" class="bn" id="tabMore" aria-expanded="false" aria-controls="tabMoreBox"><svg class="bi" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Mer</span><span class="tbadge" id="moreBadge" hidden></span></button>
     <div class="tabmore" id="tabMoreBox">
-    <button role="tab" data-tab="mask">Mäskning</button>
-    <button role="tab" data-tab="tackle">Tacklebox</button>
-    <button role="tab" data-tab="shop">Inköpslista<span class="tbadge" id="shopBadge" hidden></span></button>
-    <button role="tab" data-tab="album">Album</button>
-    <button role="tab" data-tab="prognos">Prognos</button>
-    <button role="tab" data-tab="vatten">Vattendrag</button>
-    <button role="tab" data-tab="rekord">Personliga rekord</button>
-    <button role="tab" data-tab="indiv">Individer</button>
-    <button role="tab" data-tab="sync">Synk & backup</button>
-    <button role="tab" data-tab="installn">Inställningar</button>
+    <a href="#mask" role="tab" data-tab="mask">Mäskning</a>
+    <a href="#tackle" role="tab" data-tab="tackle">Tacklebox</a>
+    <a href="#shop" role="tab" data-tab="shop">Inköpslista<span class="tbadge" id="shopBadge" hidden></span></a>
+    <a href="#album" role="tab" data-tab="album">Album</a>
+    <a href="#prognos" role="tab" data-tab="prognos">Prognos</a>
+    <a href="#vatten" role="tab" data-tab="vatten">Vattendrag</a>
+    <a href="#rekord" role="tab" data-tab="rekord">Personliga rekord</a>
+    <a href="#indiv" role="tab" data-tab="indiv">Individer</a>
+    <a href="#sync" role="tab" data-tab="sync">Synk & backup</a>
+    <a href="#installn" role="tab" data-tab="installn">Inställningar</a>
     </div>
   </nav>
   <div id="sampleNote"></div>
@@ -198,7 +198,7 @@
       <p><b>Hittat ett fel eller har en idé?</b> Berätta i vår Facebook-grupp <b>Metedagboken – Testning och diskussion</b>. Där kan du ställa frågor, dela tips och följa vad som är på gång.</p>
       <div class="row"><a class="btn primary" id="fbGroup" href="https://www.facebook.com/groups/912973525177235" target="_blank" rel="noopener">Gå till Facebook-gruppen</a><button type="button" class="btn" id="fbCopy">Kopiera appversion och enhet</button></div>
       <p class="sub" id="fbInfo">Gruppen är privat: tryck <b>Gå med</b> så godkänns du. Skriv gärna vilken appversion och vilken telefon eller dator du använder när du rapporterar ett fel. Knappen ovan kopierar det åt dig, så klistrar du bara in det i inlägget.</p>
-      <p class="sub" id="appVer">Appversion 2026-12-08z · synk via Google Drive eller Dropbox, offline</p>
+      <p class="sub" id="appVer">Appversion 2026-12-09a · synk via Google Drive eller Dropbox, offline</p>
     </div>
   </section>
 </main>
@@ -229,6 +229,6 @@
 <dialog id="posDlg" class="welcome posdlg" aria-labelledby="posTitle"><div id="posBody"></div></dialog>
 <dialog id="markDlg" class="welcome markdlg" aria-labelledby="mkTitle"><div id="mkBody"></div></dialog>
 <dialog id="welcome" class="welcome" aria-labelledby="wTitle"><div id="wBody"></div></dialog>
-<script src="app.js?v=2026-12-08z"></script>
+<script src="app.js?v=2026-12-09a"></script>
 </body>
 </html>

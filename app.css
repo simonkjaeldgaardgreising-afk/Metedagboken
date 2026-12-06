@@ -35,8 +35,8 @@ header.top{background:var(--lake);color:#fff;padding-top:calc(env(safe-area-inse
 .dot.ok{background:#6cc070}.dot.warn{background:#ffb347}
 nav.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:14px;overflow-x:auto;scrollbar-width:none;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:50;-webkit-overflow-scrolling:touch}
 nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs button{flex:none;border:0;background:none;padding:12px 12px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--fly)}
+nav.tabs :is(button,a){flex:none;border:0;background:none;padding:12px 12px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+nav.tabs :is(button,a)[aria-selected=true]{color:var(--ink);border-bottom-color:var(--fly)}
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:16px 0}
 @media(max-width:700px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
 input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
@@ -646,7 +646,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
   .totals span{font-size:12px}
   .top .btn{min-height:38px;padding:6px 12px;font-size:15px}
   nav.tabs{margin-top:6px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
-  nav.tabs button{padding:12px 10px}
+  nav.tabs :is(button,a){padding:12px 10px}
   #waterTable thead,#pbTable thead{display:none}
   #waterTable tr,#pbTable tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
   #pbTable tr{grid-template-columns:repeat(6,minmax(0,1fr))}
@@ -827,8 +827,8 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
   nav.tabs .bngap{grid-row:2}
   nav.tabs.open{box-shadow:0 -8px 30px rgba(0,0,0,.45)}
   nav.tabs.open .tabmore{display:grid}
-  nav.tabs .tabmore button{border:1px solid var(--line);border-radius:10px;padding:12px 10px;min-height:48px;text-align:left;background:var(--soft);color:var(--ink)}
-  nav.tabs .tabmore button[aria-selected=true]{border-color:var(--fly);color:var(--fly)}
+  nav.tabs .tabmore a{border:1px solid var(--line);border-radius:10px;padding:12px 10px;min-height:48px;text-align:left;background:var(--soft);color:var(--ink)}
+  nav.tabs .tabmore a[aria-selected=true]{border-color:var(--fly);color:var(--fly)}
   #tabMore .tbadge{position:absolute;top:8px;left:calc(50% + 8px)}
   #newBtn{position:fixed;z-index:801;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);transform:translateX(-50%);width:58px;height:58px;min-height:0;padding:0;border-radius:50%;font-size:0;border:4px solid var(--bg);box-shadow:0 2px 8px rgba(0,0,0,.35)}
   #newBtn{display:flex;align-items:center;justify-content:center;gap:0}
@@ -900,3 +900,4 @@ tr[data-tip]:focus{outline:none}
 .homelink{color:inherit;text-decoration:none;display:block}
 .homelink:hover h1{opacity:.85}
 #fmDlg.fmdrop{outline:3px dashed var(--acc,#ff8a3d);outline-offset:-8px}
+nav.tabs a{display:inline-block;text-decoration:none}

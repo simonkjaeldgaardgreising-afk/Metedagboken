@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
+  {id:'2026-12-09a',punkter:['Menyflikarna går att öppna i en ny webbläsarflik med högerklick eller Ctrl-klick (Cmd-klick på Mac).']},
+{id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
   {id:'2026-12-08y',punkter:['Hitta saknade pass läser RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). Tid, plats och förhandsbild tas ur filen. Finns samma bild som både RAW och JPEG räknas den en gång.','Välj en hel mapp med undermappar i Hitta saknade pass, på datorn.']},
   {id:'2026-12-08x',punkter:['Rättat: bilder i ett pass som du höll på att fylla i kunde bli tomma efter en stund. Synken städade bort dem eftersom passet inte var sparat än. Bilderna fanns kvar när passet sparades, men nu syns de hela tiden.']},
   {id:'2026-12-08w',punkter:['Statistiken kan begränsas till fiskar av en viss storlek. Välj vikt, längd eller omkrets och skriv ett intervall, till exempel 3–4 kg eller bara från 10 kg. Då visar all statistik vad som ger just de fiskarna. Fiskar utan vikt (eller längd) räknas inte med när filtret är på.']},
@@ -254,6 +255,8 @@ const regSettings=()=>all.find(x=>x.id===REG_ID&&!x.deleted)||regOfficial();
 let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false};
 /* appen öppnas på startsidan Idag, utom när man kommer tillbaka från en inloggning (då samma flik som förut) */
 try{ui.tab=/[?&#](code|state|error)=/.test(location.href)?(ls.get('fd_tab')||'idag'):'idag'}catch{ui.tab='idag'}
+/* Öppnad från en flik-länk (t.ex. #stats i en ny webbläsarflik): börja där och ta bort #flik ur adressen */
+try{const h=location.hash.slice(1);if(/^[a-z]+$/.test(h)&&document.querySelector(`nav.tabs [data-tab="${h}"]`)){ui.tab=h;history.replaceState(history.state,'',location.pathname+location.search)}}catch{}
 /* Inställningar per enhet */
 const IDAG_PARTS=[['start','Starta pass och logga i efterhand'],['mask','Att mäska idag'],['year','Mitt fiskeår (december och januari)'],['prognos','Prognos idag'],['season','Säsongen'],['shop','Inköpslista'],['last','Senaste passet'],['flow','Vattenföring (vatten kopplade till SMHI)'],['ytd','Året hittills']];
 const PREF_DEF={theme:'auto',spark:'pressure',thumbs:true,wx:true,wrapFt:12,idag:{}};
@@ -4965,7 +4968,8 @@ $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try
 
 /* ---------- boot ---------- */
 function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
-document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=()=>{moreOpen(false);setTab(b.dataset.tab)});
+/* Flikarna är länkar (#flik), så att högerklick eller Ctrl-klick kan öppna dem i en ny flik. Vanligt klick byter flik som förut. */
+document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();moreOpen(false);setTab(b.dataset.tab)});
 /* Appnamnet uppe till vänster leder till startsidan (Idag) */
 $('#homeLink').onclick=e=>{e.preventDefault();moreOpen(false);setTab('idag');scrollTo({top:0,behavior:'smooth'})};
 /* Mobil: menyn ligger längst ner, flikar som inte får plats ligger under Mer */
