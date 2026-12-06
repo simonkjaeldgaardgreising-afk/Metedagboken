@@ -1164,7 +1164,13 @@ const scenarios = {
     await page.click('#liveBtn'); await W(300);
     check('händelserna finns kvar', (await page.$$('.livelog .lev')).length === 4);
     if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/swim-live.png' });
-    await page.click('[data-ev=move]'); await W(200); await page.fill('#liTxt', 'Vassen'); await page.click('#liMove'); await W(300);
+    await ctx.grantPermissions(['geolocation']); await ctx.setGeolocation({ latitude: 57.123, longitude: 14.456 });
+    await page.click('[data-ev=move]'); await W(200); await page.fill('#liTxt', 'Vassen'); await page.click('#liMvGps'); await W(400);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => document.querySelector('#liMvPos').scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/mvpin-live.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    check('nål där man står', (await page.textContent('#liMvPos')).includes('Nål satt'), await page.textContent('#liMvPos'));
+    await page.click('#liMove'); await W(300);
+    const vs = (await idbAll(page, 'passes')).find(x => x.kind === 'swim' && x.name === 'Vassen');
+    check('nytt swim sparas med nålen', vs && Math.abs(vs.lat - 57.123) < 1e-4 && Math.abs(vs.lon - 14.456) < 1e-4, vs);
     check('flytta till annat swim', (await page.textContent('.livettl')).includes('Vassen') && (await page.textContent('.livelog')).includes('Flyttade till – Vassen'), await page.textContent('.livettl'));
     await page.click('#liveEnd'); await W(500);
     check('formuläret öppnas ifyllt', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('.catchrow [data-k=weight]')) === '12.5' && (await page.inputValue('#e_end')) !== '');
@@ -1184,6 +1190,10 @@ const scenarios = {
     await page.click('#eAddMove'); await W(100); await page.locator('.mvrow').last().locator('[data-m=spot]').fill('Bryggan'); await page.locator('.mvrow').last().locator('[data-m=spot]').dispatchEvent('change'); await W(100);
     const fish = async (time, spot) => { await page.click('#eAddCatch'); await W(100); const r = page.locator('.catchrow').last(); await r.locator('[data-k=species]').fill('Gädda'); await r.locator('[data-k=weight]').fill('3');
       if (time) await r.locator('[data-k=time]').fill(time); if (spot) await r.locator('[data-k=spot]').selectOption(spot); };
+    await page.locator('.mvrow').last().locator('[data-mvpin]').click(); await W(400);
+    check('nålval för swimmet', (await page.textContent('#posTitle')).includes('Bryggan') && await page.isVisible('#posGps'));
+    await page.fill('#posIn', '57.5, 14.5'); await page.click('#posUse'); await page.click('#posSave'); await W(200);
+    check('knappen visar att nålen är satt', (await page.locator('.mvrow').last().locator('[data-mvpin]').textContent()).includes('✓'));
     await fish('07:00'); await fish('09:00'); await fish('', 'Bryggan');
     const o = await page.$$eval('.catchrow:first-child [data-k=spot] option', l => l.map(x => x.textContent));
     if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => document.querySelector('#eMoves').scrollIntoView({ block: 'start' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/swim-form.png' });
@@ -1192,6 +1202,8 @@ const scenarios = {
     await page.click('#eAddLost'); await W(100); await page.locator('.lostrow').last().locator('[data-l=time]').fill('10:00');
     await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
     await tab(page, 'pass'); await page.click('#list .card:has-text("Gäddsjön")'); await W(400);
+    const br = (await idbAll(page, 'passes')).find(x => x.kind === 'swim' && x.name === 'Bryggan');
+    check('nålen sparas på swimmet', br && br.lat === 57.5 && br.lon === 14.5 && br.water === 'Gäddsjön', br);
     const v = await page.textContent('#viewSheet');
     check('passvyn visar swimmen', v.includes('Udden → Vassen → Bryggan') && /Udden från 06:00 → Vassen från 08:00 → Bryggan/.test(v), v.slice(0, 300));
     const sp = await page.$$eval('#viewSheet tr[data-cid] td:first-child .sub', l => l.map(e => e.textContent).filter(x => x.startsWith('📍')));

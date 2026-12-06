@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-09a',punkter:['Menyflikarna går att öppna i en ny webbläsarflik med högerklick eller Ctrl-klick (Cmd-klick på Mac).']},
+  {id:'2026-12-09b',punkter:['Byter du swim under passet kan du sätta en nål för det nya swimmet direkt: där du står eller på kartan. Det går både i live-läget och i passformuläret, även för swim som inte fanns förut.']},
+{id:'2026-12-09a',punkter:['Menyflikarna går att öppna i en ny webbläsarflik med högerklick eller Ctrl-klick (Cmd-klick på Mac).']},
 {id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
   {id:'2026-12-08y',punkter:['Hitta saknade pass läser RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). Tid, plats och förhandsbild tas ur filen. Finns samma bild som både RAW och JPEG räknas den en gång.','Välj en hel mapp med undermappar i Hitta saknade pass, på datorn.']},
   {id:'2026-12-08x',punkter:['Rättat: bilder i ett pass som du höll på att fylla i kunde bli tomma efter en stund. Synken städade bort dem eftersom passet inte var sparat än. Bilderna fanns kvar när passet sparades, men nu syns de hela tiden.']},
@@ -1536,20 +1537,25 @@ function parseGpx(text){const doc=new DOMParser().parseFromString(text,'applicat
   for(const el of doc.querySelectorAll('wpt,rtept,trkpt')){const lat=+el.getAttribute('lat'),lon=+el.getAttribute('lon');if(!isFinite(lat)||!isFinite(lon))continue;
     out.push({lat,lon,name:(el.querySelector('name')?.textContent||'').trim(),kind:el.tagName})}
   const w=out.filter(x=>x.kind==='wpt');return w.length?w:out.slice(-50)}
+/* Sätt (eller flytta) nålen för ett swim. Swimmet skapas om det inte finns. */
+async function setSwimPos(w,name,pos){w=(w||'').trim();name=(name||'').trim();if(!w||!name||!pos)return;
+  const rec=structuredClone(findSwim(w,name)||{id:uid(),kind:'swim',water:w,name,lat:null,lon:null,notes:'',photos:[]});
+  rec.lat=pos.lat;rec.lon=pos.lon;rec.updatedAt=new Date().toISOString();await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh()}
+const pinSwim=(w,name,cur,done)=>openPos({pos:cur||swimPos(w,name)},{water:w,spot:name},done,{title:'Var ligger '+(name||'swimmet')+'?',what:'swimmet ligger',gps:true,noSwim:true});
 const swimPos=(w,sp)=>{const s=findSwim(w,sp);if(!s||s.lat==null)return null;return {lat:+s.lat,lon:+s.lon}};
 function posInfo(pos,w,sp){if(!pos)return '';const parts=[];const s=swimPos(w,sp);if(s){const d=distM(s,pos);parts.push(`${fmt(d,0)} m från swimmet (≈ ${fmt(d/((prefs.wrapFt||12)*FT),1)} wraps)`)}
   const g=depthFor(w);const dd=g?depthAt(g.grid,pos.lat,pos.lon):null;if(dd!=null)parts.push(`${fmt(dd,1)} m djup`);return parts.join(' · ')}
 const posTxt=p=>`${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`;
 let posMap=null;
-function openPos(c,p,done){
+function openPos(c,p,done,o={}){
   const d=$('#posDlg');let pos=c.pos?{...c.pos}:null,wpts=[],mk=null;
-  const w=p.water||'',sp=p.spot||'';const g=depthFor(w);const sw=swimPos(w,sp);
-  $('#posBody').innerHTML=`<h2 id="posTitle" tabindex="-1" autofocus>Var låg betet?</h2>
+  const w=p.water||'',sp=p.spot||'';const g=depthFor(w);const sw=o.noSwim?null:swimPos(w,sp);
+  $('#posBody').innerHTML=`<h2 id="posTitle" tabindex="-1" autofocus>${esc(o.title||'Var låg betet?')}</h2>
     <p class="sub" style="margin:0 0 8px">${c.species?esc(c.species)+(c.weight!=null?', '+fmt(c.weight,3)+' kg':'')+' · ':''}${esc(w)}${sp?' · '+esc(sp):''}</p>
     <div id="posMap" class="posmap"></div>${g?depthLegend(g.grid):''}
-    <p class="sub" id="posHelp">Tryck på kartan där betet låg, klistra in koordinater från bait boat eller GPS, eller hämta en punkt från en GPX-fil.</p>
+    <p class="sub" id="posHelp">${o.help?esc(o.help)+' ':''}Tryck på kartan där ${o.what||'betet låg'}, klistra in koordinater från bait boat eller GPS, eller hämta en punkt från en GPX-fil.</p>
     <p id="posInfo" class="posinfo"></p>
-    <div class="row posrow"><input id="posIn" placeholder="t.ex. 57.70812, 11.97461" autocomplete="off"><button type="button" class="btn" id="posUse">Använd</button><label class="btn">GPX-fil<input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" id="posGpx" hidden></label></div>
+    <div class="row posrow">${o.gps?'<button type="button" class="btn" id="posGps">📍 Min position</button>':''}<input id="posIn" placeholder="t.ex. 57.70812, 11.97461" autocomplete="off"><button type="button" class="btn" id="posUse">Använd</button><label class="btn">GPX-fil<input type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" id="posGpx" hidden></label></div>
     <div id="posPrev" class="poswpts"></div>
     <div id="posWpts" class="poswpts"></div>
     <div class="row wbtns">${c.pos?'<button type="button" class="btn" id="posDel">Ta bort plats</button>':''}<button type="button" class="btn" id="posCancel">Avbryt</button><button type="button" class="btn primary" id="posSave">Spara</button></div>`;
@@ -1568,6 +1574,7 @@ function openPos(c,p,done){
     posMap.on('click',e=>{pos={lat:+e.latlng.lat.toFixed(6),lon:+e.latlng.lng.toFixed(6)};show()});
     setTimeout(()=>posMap&&posMap.invalidateSize&&posMap.invalidateSize(),60)}
   else{$('#posMap').hidden=true;$('#posHelp').textContent='Vattnet har ingen position ännu, så kartan kan inte visas. Klistra in koordinater eller hämta en punkt från en GPX-fil.'}
+  if($('#posGps'))$('#posGps').onclick=async()=>{try{const g=await gpsPos();pos={lat:g.lat,lon:g.lon};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()}catch(e){toast(e.message)}};
   $('#posUse').onclick=()=>{const r=parseCoords($('#posIn').value);if(!r){toast('Kunde inte läsa koordinaterna');return}pos={lat:+r.lat.toFixed(6),lon:+r.lon.toFixed(6)};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()};
   $('#posGpx').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;wpts=parseGpx(await f.text());
     if(!wpts.length){toast('Hittade inga punkter i filen');return}
@@ -2929,7 +2936,7 @@ const lostTxt=e=>[e.cause&&LOST_CAUSES[e.cause],e.species?e.species+' (sedd)':''
 const EV={fish:['🐟','Fisk'],run:['⚡','Run'],lost:['💨','Tappad fisk'],mask:['🥣','Mäskat'],rig:['🔧','Riggbyte'],note:['📝','Anteckning'],rod:['🎣','Utlägg'],move:['📍','Flyttade till']};
 const livePass=()=>passes.find(p=>p.live);
 const hhmm=()=>new Date().toTimeString().slice(0,5);
-let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null,liveLost=null,liveLostT=null;
+let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null,liveLost=null,liveLostT=null,liveMovePos=null;
 /* Röstanteckning i live-läget: MediaRecorder spelar in, ljudet sparas i lagret photos och händelsen får e.audio, e.mime och e.dur (sekunder). */
 let liveRec=null;const REC_MAX=180;
 const recSupported=()=>!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
@@ -3052,7 +3059,10 @@ function drawLive(){
     :liveRec?`<div class="livefish recpanel"><h3><span class="recdot"></span>Spelar in <span id="recTime">${durTxt((Date.now()-liveRec.t0)/1000)}</span></h3><p class="sub">Prata in vad som hände. Inspelningen stoppas efter ${REC_MAX/60} minuter.</p>
       <div class="lfrow"><button type="button" class="btn big" id="recCancel">Avbryt</button><button type="button" class="btn big primary" id="recStop">■ Stoppa och spara</button></div></div>`
     :liveInput==='move'?`<div class="livefish"><h3>📍 Flytta till swim</h3>${(()=>{const cur=normS(spotAt(p,todayStr(),'23:59')),L=swimNames(p.water).filter(s=>normS(s)!==cur).slice(0,8);return L.length?`<div class="lfsp">${L.map(s=>`<button type="button" class="btn" data-lmv="${esc(s)}">${esc(s)}</button>`).join('')}</div>`:''})()}
-      <input id="liTxt" class="litxt" list="swimList" placeholder="Nytt swim, t.ex. Vassen"><div class="lfrow"><button type="button" class="btn big" id="liCancel">Avbryt</button><button type="button" class="btn big primary" id="liMove">Flytta</button></div></div>`
+      <input id="liTxt" class="litxt" list="swimList" placeholder="Nytt swim, t.ex. Vassen">
+      <div class="lfrow mvpin"><button type="button" class="btn" id="liMvGps">📍 Nål där jag står</button><button type="button" class="btn" id="liMvMap">🗺️ Nål på kartan</button></div>
+      <p class="sub" id="liMvPos">${liveMovePos?'Nål satt: '+posTxt(liveMovePos)+posAcc(liveMovePos):'Nålen är valfri. Den sparas på swimmet du flyttar till.'}</p>
+      <div class="lfrow"><button type="button" class="btn big" id="liCancel">Avbryt</button><button type="button" class="btn big primary" id="liMove">Flytta</button></div></div>`
     :liveInput?`<div class="livefish"><h3>${EV[liveInput][0]} ${EV[liveInput][1]}</h3><input id="liTxt" class="litxt" placeholder="${liveInput==='rig'?'t.ex. bytte till pop-up, 10 cm hår':'Skriv kort vad som hände'}"><div class="lfrow"><button type="button" class="btn big" id="liCancel">Avbryt</button><button type="button" class="btn big primary" id="liOk">Spara</button></div></div>`
     :`<div class="livegrid">
       <button type="button" class="lbtn fish" data-ev="fish"><span>🐟</span>FISK!</button>
@@ -3076,7 +3086,7 @@ function drawLive(){
     if(t==='mask'){const last=masks.filter(m=>m.water===p.water&&sameSpot(m,p)).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];liveEvent('mask');openQuickMask(last||{kind:'mask',water:p.water,spot:p.spot,lat:p.lat,lon:p.lon,items:[]});return}
     if(t==='rig'&&(p.rods||[]).length){liveRodPick='rig';drawLive();return}
     if(t==='rig'||t==='note'){liveInput=t;drawLive();$('#liTxt')?.focus();return}
-    if(t==='move'){liveInput='move';$('#swimList').innerHTML=swimNames(p.water).map(x=>`<option>${esc(x)}</option>`).join('');drawLive();return}
+    if(t==='move'){liveInput='move';liveMovePos=null;$('#swimList').innerHTML=swimNames(p.water).map(x=>`<option>${esc(x)}</option>`).join('');drawLive();return}
     if(['fish','run','lost'].includes(t))return liveRodEvent(t);
     liveEvent(t)});
   sh.querySelectorAll('[data-rodedit]').forEach(b=>b.onclick=()=>openRodEdit(b.dataset.rodedit||null));
@@ -3085,9 +3095,13 @@ function drawLive(){
     liveEvent(t,{rod:id||undefined})});
   if($('#rpCancel'))$('#rpCancel').onclick=()=>{liveRodPick=null;drawLive()};
   if($('#liCancel'))$('#liCancel').onclick=()=>{liveInput=null;drawLive()};
-  const liveMove=async s=>{s=(s||'').trim();if(!s)return;liveInput=null;const q=livePass();q.moves=[...(q.moves||[]),{id:uid(),spot:s,date:todayStr(),time:hhmm()}];await liveEvent('move',{note:s});toast('Flyttade till '+s)};
+  const liveMove=async s=>{s=(s||'').trim();if(!s)return;liveInput=null;const q=livePass();
+    if(liveMovePos){await setSwimPos(q.water,s,liveMovePos);liveMovePos=null}q.moves=[...(q.moves||[]),{id:uid(),spot:s,date:todayStr(),time:hhmm()}];await liveEvent('move',{note:s});toast('Flyttade till '+s)};
   sh.querySelectorAll('[data-lmv]').forEach(b=>b.onclick=()=>liveMove(b.dataset.lmv));
   if($('#liMove'))$('#liMove').onclick=()=>liveMove($('#liTxt').value);
+  const mvPosTxt=()=>{const e=$('#liMvPos');if(e)e.textContent=liveMovePos?'Nål satt: '+posTxt(liveMovePos)+posAcc(liveMovePos):'Nålen är valfri. Den sparas på swimmet du flyttar till.'};
+  if($('#liMvGps'))$('#liMvGps').onclick=async()=>{$('#liMvPos').textContent='Hämtar position…';try{liveMovePos=await gpsPos()}catch(e){toast(e.message)}mvPosTxt()};
+  if($('#liMvMap'))$('#liMvMap').onclick=()=>{const q=livePass(),s=$('#liTxt').value.trim();pinSwim(q.water,s,liveMovePos,pos=>{liveMovePos=pos||null;mvPosTxt()})};
   if($('#liOk'))$('#liOk').onclick=()=>{const t=liveInput;liveInput=null;liveEvent(t,{note:$('#liTxt').value.trim()})};
   const fcSave=async()=>{const q=livePass();const c=(q.catches||[]).find(x=>x.id===liveFish);if(!c)return;
     const o=$('#lfSpOther')?.value.trim();if(o)c.species=o;c.weight=num($('#lfW')?.value);c.length=num($('#lfL')?.value);c.girth=num($('#lfG')?.value);await liveSave(q)};
@@ -4140,14 +4154,19 @@ function collect(){
 const formSpots=()=>passSpots({...E.p,spot:($('#e_spot')?.value||E.p.spot||'').trim()});
 function spotSel(o,attr){const sp=formSpots();if(sp.length<2)return '';const q={...E.p,spot:sp[0]},timed=(E.p.moves||[]).some(m=>m.time&&m.spot),auto=spotAt(q,o.date,o.time)||sp[0];
   return `<label class="spsel">Swim<select ${attr}><option value="">${timed?'Efter klockslag: '+esc(auto):esc(auto)}</option>${sp.filter(s=>timed||normS(s)!==normS(sp[0])).map(s=>`<option value="${esc(s)}"${o.spot&&normS(o.spot)===normS(s)?' selected':''}>${esc(s)}</option>`).join('')}</select></label>`}
+const mvWater=()=>($('#e_water')?.value||E.p.water||'').trim();
 function renderMoves(){const el=$('#eMoves');if(!el)return;const M=E.p.moves||[],days=passDays(E.p),multi=days.length>1;
   el.innerHTML=(M.length?M.map(m=>`<div class="mvrow" data-id="${esc(m.id)}"><span class="mvarr" aria-hidden="true">→</span>
     <label class="mvsp">Flyttade till swim<input data-m="spot" list="swimList" value="${esc(m.spot||'')}" placeholder="t.ex. Vassen"></label>
     ${multi?`<label>Dag<select data-m="date">${days.map(d=>`<option value="${d}"${d===(m.date||E.p.date)?' selected':''}>${dayLbl(d)}</option>`).join('')}</select></label>`:''}
     <label class="tm">Från kl<input data-m="time" type="time" value="${esc(m.time||'')}"></label>
+    <button type="button" class="btn small mvpinb" data-mvpin title="Sätt nålen för swimmet på kartan">${E.mvPins?.[m.id]||swimPos(mvWater(),m.spot||'')?'📍 Nål satt ✓':'📍 Sätt nål för swimmet'}</button>
     <button type="button" class="btn small" data-mvrm aria-label="Ta bort flytten">✕</button></div>`).join('')+`<p class="sub" style="margin:4px 0 0">Klockslaget kan du hoppa över. Med klockslag hamnar fiskarna i rätt swim av sig själva, annars väljer du swim på fisken.</p>`:'')+
     `<button type="button" class="btn small" id="eAddMove">+ Flyttade till annat swim</button>`;
   $('#eAddMove').onclick=()=>{collect();E.p.moves=[...(E.p.moves||[]),{id:uid(),spot:'',date:E.p.date,time:E.p.date===todayStr()?hhmm():''}];renderMoves();const rs=el.querySelectorAll('.mvrow');rs[rs.length-1]?.querySelector('input')?.focus()};
+  el.querySelectorAll('[data-mvpin]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.mvrow').dataset.id,m=E.p.moves.find(x=>x.id===id);
+    if(!(m.spot||'').trim()){toast('Skriv swimmets namn först');b.closest('.mvrow').querySelector('[data-m=spot]').focus();return}
+    pinSwim(mvWater(),m.spot,E.mvPins?.[id],pos=>{E.mvPins={...(E.mvPins||{})};if(pos)E.mvPins[id]=pos;else delete E.mvPins[id];renderMoves()})});
   el.querySelectorAll('[data-mvrm]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.mvrow').dataset.id;E.p.moves=E.p.moves.filter(x=>x.id!==id);renderMoves();renderCatches();renderLost()});
   el.querySelectorAll('.mvrow input,.mvrow select').forEach(i=>i.addEventListener('change',()=>{collect();renderCatches();renderLost()}))}
 /* Tappade fiskar i passformuläret: händelser av typen 'lost', samma som knappen i live-läget */
@@ -4298,6 +4317,7 @@ async function save(){
   if(!p.date){toast('Ange datum');return}
   p.catches=p.catches.filter(c=>c.species||c.length!=null||c.weight!=null);
   if(p.moves){p.moves=p.moves.filter(m=>m.spot);if(!p.moves.length)delete p.moves}
+  for(const m of p.moves||[])if(E.mvPins?.[m.id])await setSwimPos(p.water,m.spot,E.mvPins[m.id]);
   if(p.events)p.events=p.events.filter(e=>!e.catch||p.catches.some(c=>c.id===e.catch)||e.type!=='fish');delete p.live;
   p.moon=moon(p.date);
   if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}

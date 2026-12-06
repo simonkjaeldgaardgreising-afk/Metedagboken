@@ -887,6 +887,7 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 .mvrow .mvsp{flex:1 1 110px}
 .mvrow label.tm{flex:0 0 8.5em}
 .mvrow .mvarr{font-size:20px;align-self:center;color:var(--mute)}
+.mvrow .mvpinb{order:9;margin-left:28px}
 .mvview{margin:-4px 0 6px}
 
 /* siffrorna bakom staplarna i statistiken */
