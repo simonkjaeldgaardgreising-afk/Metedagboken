@@ -892,3 +892,5 @@ nav.tabs [data-tab=stats]{order:1}nav.tabs [data-tab=vatten],nav.tabs [data-tab=
 [data-tip]{cursor:help}
 .cols div[data-tip]:hover i,.cols div[data-tip]:focus i{filter:brightness(1.25)}
 .frow[data-tip]:hover,.frow[data-tip]:focus{background:var(--soft);border-radius:6px;outline:none}
+tr[data-tip]:hover td,tr[data-tip]:focus td{background:var(--soft)}
+tr[data-tip]:focus{outline:none}

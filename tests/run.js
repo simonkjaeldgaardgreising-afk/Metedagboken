@@ -1112,6 +1112,9 @@ const scenarios = {
     check('andel landade', /50 %\s*av krokade fiskar landades/.test(s) && /2 pass/.test(s), s.match(/Landade och tappade[\s\S]{0,200}/)?.[0]);
     check('per bete', /Boilie\s*2\s*2\s*50 %/.test(s) && /Majs\s*1\s*1\s*50 %/.test(s), s.match(/Landade av krokade[\s\S]{0,120}/)?.[0]);
     check('orsaker', /Kroken släppte\s*2/.test(s) && /Linbrott\s*1/.test(s));
+    { const r = page.locator('#stats .landtab tr[data-tip]', { hasText: 'Boilie' }); await r.scrollIntoViewIfNeeded(); await W(200); await r.click(); await W(200);
+      const tt = await page.textContent('.tipbox');
+      check('tryck på tabellrad visar siffrorna', !(await page.$eval('.tipbox', e => e.hidden)) && tt.includes('Boilie: 2 av 4 krokade fiskar landades'), tt); }
     if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent.includes('Landade')).scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-stat.png' }); }
     await page.click('[data-lostby=sp]'); await W(300);
     check('byter till art', /Art\s*Landade/.test(await page.textContent('#stats')));

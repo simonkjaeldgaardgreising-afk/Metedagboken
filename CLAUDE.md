@@ -39,7 +39,12 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08s)
+## Läget nu (version 2026-12-08t)
+- Vrid bilder: `rotateBlob(b,deg)` (canvas, ny JPEG), `rotateInForm(id)` byter bilden mot en vriden kopia med nytt id (pass- och fiskbilder, `c.sides` och `phInfo` följer med); knappen `#pbRot` i `openPhotoBox`, dold om `!rotatable(id)`. Gamla bilden tas bort vid sparning.
+- Siffrorna bakom statistiken: `[data-tip]` (+`tabindex=0`) på staplar (Säsong, När hugger det?), rader i Vad ger fisk (`.frow`) och tabellrader (`passRowTip` för vind/vattenföring/vattenstånd, landtab, orsaker). En gemensam `tipBox` (`.tipbox`, fixed): hovring när `(hover:hover) and (pointer:fine)`, annars tryck (tryck igen eller utanför stänger), även fokus; scroll/resize/Escape stänger.
+- Bildens tid och plats sparas i `p.phInfo[id]={date,lat,lon}` (`phSet`, `phGet`, `phFill(c,id)` fyller bara tomma fält); sätts av `addBlob`, Google Foto-väljaren och fiskens bildfiler, används av `[data-move]` och `[data-newfish]`. Rensas till använda bilder i `save()`. Äldre pass saknar tiden (shrink tar bort EXIF).
+- Slutdatum (`#e_dateEnd`) visar startdatumet från början och följer med när startdatumet ändras, om det inte är ett flerdygnspass; sparas bara om det är senare än startdatumet.
+- Appikonerna ritas med `tools/ikoner.js` (samma flöte som `drawYear`/`drawCatch`).
 - Flera swim i samma pass: `p.moves=[{id,spot,date,time}]` (flyttar efter `p.spot`, klockslag valfritt), `c.spot`/`e.spot` valt swim på fisk och tapp. `passSpots`, `spotAt(p,date,time)`, `spotOf(p,c)`, `inSpot`, `spotsTxt`, `spotHours` (bara när alla flyttar har klockslag och passet start/slut), `renameSpot` (namnbyte och sammanslagning av swim). Formuläret `renderMoves` (`#eMoves`, `.mvrow` med `[data-m=…]`, `#eAddMove`, `[data-mvrm]`), swimval `spotSel` på fisk (`data-k=spot`) och tapp (`data-l=spot`) när passet har flera swim. Live: knappen `data-ev=move` (`liveInput='move'`, `[data-lmv]`, `#liMove`), händelse `move`, rubriken visar nuvarande swim. Vind, vattenföring, vattenstånd och Hitta saknade pass använder fortfarande `p.spot`.
 - Hitta saknade pass sparar förhandsbilder (ca 480 px) i `meta` med nyckeln `fmth:`+`fmPk` (`fmThumbGet`, `fmThumbPut`, städas med `fmThumbClear` när listan rensas eller är klar). `fmLive(it)` = bildfilen finns eller Google-länken gäller (55 min). `fmImgUrl` faller tillbaka på förhandsbilden (stor vy märks med `it.small`). Fullstora bilder till passet kräver att samma bilder väljs igen (`fmSet` slår ihop).
 - Tappad fisk i passformuläret får inte spö automatiskt (bara bete från ett ensamt spö), som en fångst.
@@ -88,7 +93,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
-- Rotera bilder och välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, inte påbörjat.
+- Välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, inte påbörjat (vridning är klar).
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
