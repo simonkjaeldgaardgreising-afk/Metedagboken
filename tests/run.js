@@ -109,6 +109,21 @@ const scenarios = {
     check('datumfält dolda vid helår', await page.$eval('#srange', e => e.hidden));
     await page.selectOption('#speriod', 'custom'); check('datumfält visas', await page.$eval('#srange', e => !e.hidden));
     await page.selectOption('#speriod', ''); await W(300);
+    { const P = fixtures().passes.filter(p => !p.kind && !p.deleted && !p.pbOnly && !p.sample);
+      const kpi = async () => page.textContent('#stats .kpis');
+      const before = await kpi();
+      await page.selectOption('#ssize', 'weight'); await W(200);
+      check('intervallfält visas med enhet', await page.isVisible('#ssizeR') && (await page.textContent('#sunit')) === 'kg');
+      await page.fill('#smin', '1000'); await W(700);
+      check('inga fiskar över 1000 kg', /0 %\s*av passen gav fisk från 1\D?000 kg/.test(await kpi()) && await page.isVisible('.sznote'), (await kpi()).slice(0, 200));
+      const w = P.flatMap(p => (p.catches || []).map(c => c.weight)).filter(x => x != null).sort((a, b) => a - b), mid = w[Math.floor(w.length / 2)];
+      const n = P.filter(p => (p.catches || []).some(c => c.weight != null && c.weight >= mid)).length;
+      await page.fill('#smin', String(mid).replace('.', ',')); await W(700);
+      const k2 = await kpi();
+      check('andel pass med fisk från vald vikt', k2.includes(Math.round(n / P.length * 100) + ' %'), [k2.slice(0, 160), n, P.length, mid]);
+      if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/storlek-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => scrollTo(0, 0)); await W(300); await page.screenshot({ path: process.env.SHOT + '/storlek-mobil.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await W(200); }
+      await page.click('#szClear'); await W(400);
+      check('visa alla storlekar återställer', (await kpi()) === before && !(await page.isVisible('#ssizeR'))); }
     await page.locator('.cols div[data-tip] >> nth=0').scrollIntoViewIfNeeded(); await W(300);
     await page.hover('.cols div[data-tip] >> nth=0'); await W(200);
     const tp = await page.textContent('.tipbox');

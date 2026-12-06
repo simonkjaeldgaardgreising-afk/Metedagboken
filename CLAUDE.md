@@ -39,7 +39,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08v)
+## Läget nu (version 2026-12-08w)
+- Storleksfilter i statistiken: `#ssize` (weight/length/girth) och `#ssizeR` med `#smin`/`#smax` (ui.sSize, sMin, sMax, `syncSizeUi`). `sizeFilter()` ger `{k,ok,txt}`; `renderStats` kopierar passen med bara fiskar inom intervallet, så all statistik räknar som vanligt. Notis `.sznote` med antal fiskar utan värdet och `#szClear`. Landade och tappade döljs när filtret är på (tappade har ingen vikt).
 - Appnamnet i sidhuvudet är länken `#homeLink` (`.homelink`) som går till fliken Idag (`setTab('idag')`).
 - Passlistans sortering `#fsort`: även `heavy`/`long` (`fishMax(p,k)`, följer artfiltret), `dur`/`short` (`passLen(p)` i timmar; utan klockslag hela dygn). Vid `dur`/`short` visas längden först i kortets meta.
 - Varning för felskriven vikt/längd: `weightWarn(sp,w,l)` (≥100 kg = troligen gram, ≥250 cm = troligen mm, mer än 4 × artens gräns i `REG_OFFICIAL`; namn som slutar på karp räknas som Karp utom gräs/silver/marmor/guld/koi). `.wwarn[data-ww]` i fiskraden, uppdateras vid input. Sparar ändå.

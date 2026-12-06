@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08w',punkter:['Statistiken kan begränsas till fiskar av en viss storlek. Välj vikt, längd eller omkrets och skriv ett intervall, till exempel 3–4 kg eller bara från 10 kg. Då visar all statistik vad som ger just de fiskarna. Fiskar utan vikt (eller längd) räknas inte med när filtret är på.']},
   {id:'2026-12-08v',punkter:['Tryck på Metedagboken uppe till vänster för att komma till startsidan.']},
   {id:'2026-12-08u',punkter:['Sortera passlistan på tyngsta fisk, längsta fisk, längsta pass och kortaste pass. Bra för att hitta felskrivna vikter eller datum.','Varning när en vikt eller längd ser felskriven ut, till exempel gram i stället för kilo eller en ovanligt tung fisk för arten. Värdet sparas ändå som du skrev.']},
   {id:'2026-12-08t',punkter:['Vrid bilder: tryck på en bild i passet och sedan ↻ Vrid.','Statistiken visar siffrorna bakom staplar och tabellrader: håll musen över på datorn, tryck i mobilen. Till exempel hur många fiskar och pass en procentsats bygger på.','Bildernas tid och plats sparas med passet. Kopplar du en bild till en fisk senare fylls dag och tid i, även efter att passet sparats. Gäller bilder som läggs in från och med nu.','Slutdatum utgår från startdatumet, så du kan stega fram därifrån.','Ny appikon med samma flöte som på delningsbilderna.']},
@@ -1971,12 +1972,21 @@ function renderPrefs(){
 }
 
 /* ---------- statistics ---------- */
+/* Storleksfilter i statistiken: bara fiskar vars vikt, längd eller omkrets ligger inom intervallet räknas.
+   Passen kopieras med de fiskar som passar, så att all statistik nedströms räknar som vanligt. */
+const SIZE_UNIT={weight:'kg',length:'cm',girth:'cm'},SIZE_NAME={weight:'vikt',length:'längd',girth:'omkrets'};
+function sizeFilter(){const k=ui.sSize;if(!k)return null;const lo=num(ui.sMin),hi=num(ui.sMax);if(lo==null&&hi==null)return null;
+  const ok=c=>{const v=c[k];return v!=null&&(lo==null||v>=lo)&&(hi==null||v<=hi)};
+  const txt=lo!=null&&hi!=null?`${fmt(lo)}–${fmt(hi)} ${SIZE_UNIT[k]}`:lo!=null?`från ${fmt(lo)} ${SIZE_UNIT[k]}`:`upp till ${fmt(hi)} ${SIZE_UNIT[k]}`;
+  return {k,ok,txt}}
 function renderStats(){
-  const sp=ui.sSpecies;
+  const sp=ui.sSpecies,SZ=sizeFilter();
   const per=ui.sPeriod,f=per==='custom'?(ui.sFrom||'0000-01-01'):per?per+'-01-01':'',t=per==='custom'?(ui.sTo||'9999-12-31'):per?per+'-12-31':'';
   const inPer=p=>!per||(p.date<=t&&(p.dateEnd||p.date)>=f);
   const perTxt=!per?'':per==='custom'?`${ui.sFrom?esc(ui.sFrom):'början'} – ${ui.sTo?esc(ui.sTo):'idag'}`:'helår '+per;
-  const L=modelPasses(passes.filter(p=>(!ui.sWater||p.water===ui.sWater)&&inPer(p)),sp);
+  const L0=modelPasses(passes.filter(p=>(!ui.sWater||p.water===ui.sWater)&&inPer(p)),sp);
+  const noSize=SZ?L0.reduce((a,p)=>a+(p.catches||[]).filter(c=>(!sp||c.species===sp)&&c[SZ.k]==null).length,0):0;
+  const L=SZ?L0.map(p=>({...p,catches:(p.catches||[]).filter(SZ.ok)})):L0;
   const el=$('#stats');
   if(!L.length){el.innerHTML=`<div class="empty">${per?'Inga pass under vald period'+(ui.sWater||sp?' med valda filter':'')+'.':'Inga pass att räkna på ännu.'}</div>`;return}
   const M=buildModel(L,sp);
@@ -1999,9 +2009,10 @@ function renderStats(){
   const baits=Object.entries(bait).sort((a,b)=>b[1].n-a[1].n).slice(0,8);
   const facs=FACTORS.filter(F=>M.stats[F.k].some(b=>b.n>0)).sort((a,b)=>informativeness(M,b)-informativeness(M,a));
   el.innerHTML=`
+  ${SZ?`<div class="notice sznote"><span>Bara fiskar med ${SIZE_NAME[SZ.k]} ${SZ.txt}${sp?' ('+esc(sp)+')':''} räknas.${noSize?` ${noSize} fisk${noSize===1?'':'ar'} utan ${SIZE_NAME[SZ.k]} är inte med.`:''}</span><button type="button" class="btn small" id="szClear">Visa alla storlekar</button></div>`:''}
   <div class="kpis">
     <div class="kpi"><b>${L.length}</b><span>pass${perTxt?' '+perTxt:''}${hours?`, ${fmt(hours,0)} timmar`:''}</span></div>
-    <div class="kpi"><b>${pct(M.ys/L.length)}</b><span>av passen gav ${sp?esc(sp):'fisk'}</span></div>
+    <div class="kpi"><b>${pct(M.ys/L.length)}</b><span>av passen gav ${sp?esc(sp):'fisk'}${SZ?' '+SZ.txt:''}</span></div>
     <div class="kpi"><b>${fmt(nFish/L.length,2)}</b><span>fisk per pass</span></div>
     <div class="kpi"><b>${hours?fmt(nFish/hours,2):nFish}</b><span>${hours?'fisk per timme':'fiskar totalt'}</span></div>
     <div class="kpi"><b>${catches.filter(isRegga).length}</b><span>reggor${Object.keys(regSettings().limits||{}).length?'':' (sätt gränser under Personliga rekord)'}</span></div>
@@ -2023,8 +2034,9 @@ function renderStats(){
   <h2 class="sec" style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">Bete <button type="button" class="btn small" id="baitClean">Städa beten</button></h2>
   ${baits.length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Fisk</th><th>Arter</th><th>Största</th></tr></thead><tbody>${baits.map(([b,o])=>`<tr><td><b>${esc(b)}</b></td><td class="n">${o.n}</td><td>${esc([...o.sp].join(', '))}</td><td class="n">${o.big?catchTxt(o.big):''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Fyll i bete på passen eller fångsterna så visas de här.</p>'}
   ${rodStatsHtml(L,sp)}
-  ${landStatsHtml(L,sp)}
+  ${SZ?'':landStatsHtml(L,sp)}
   <p style="height:40px"></p>`;
+  const szc=$('#szClear');if(szc)szc.onclick=()=>{ui.sSize='';ui.sMin='';ui.sMax='';syncSizeUi();renderStats()};
   el.querySelectorAll('[data-rodby]').forEach(b=>b.onclick=()=>{ui.sRodBy=b.dataset.rodby;renderStats()});
   el.querySelectorAll('[data-lostby]').forEach(b=>b.onclick=()=>{const y=window.scrollY;ui.sLostBy=b.dataset.lostby;renderStats();window.scrollTo(0,y)});
   const fb=$('#fillWx');if(fb)fb.onclick=()=>fillWeather(missing,fb);
@@ -4912,6 +4924,9 @@ $('#swater').onchange=e=>{ui.sWater=e.target.value;renderStats()};
 $('#sspecies').onchange=e=>{ui.sSpecies=e.target.value;renderStats()};
 $('#speriod').onchange=e=>{ui.sPeriod=e.target.value;if(ui.sPeriod==='custom'&&!ui.sFrom&&!ui.sTo){ui.sFrom=new Date().getFullYear()+'-01-01';ui.sTo=todayStr()}$('#srange').hidden=ui.sPeriod!=='custom';$('#sfrom').value=ui.sFrom;$('#sto').value=ui.sTo;renderStats()};
 $('#sfrom').onchange=e=>{ui.sFrom=e.target.value;renderStats()};
+function syncSizeUi(){$('#ssize').value=ui.sSize||'';$('#ssizeR').hidden=!ui.sSize;$('#sunit').textContent=SIZE_UNIT[ui.sSize]||'';$('#smin').value=ui.sMin||'';$('#smax').value=ui.sMax||''}
+$('#ssize').onchange=e=>{ui.sSize=e.target.value;syncSizeUi();if(ui.sSize)$('#smin').focus();renderStats()};
+{let tm;const upd=()=>{clearTimeout(tm);tm=setTimeout(()=>{ui.sMin=$('#smin').value;ui.sMax=$('#smax').value;renderStats()},350)};$('#smin').oninput=upd;$('#smax').oninput=upd}
 $('#sto').onchange=e=>{ui.sTo=e.target.value;renderStats()};
 $('#pwater').onchange=e=>{ui.pWater=e.target.value;ui.pSel=null;renderPrognos()};
 $('#pspecies').onchange=e=>{ui.pSpecies=e.target.value;renderPrognos()};
