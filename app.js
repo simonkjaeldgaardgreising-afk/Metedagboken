@@ -3881,7 +3881,7 @@ function openEdit(src,opt={}){
       <div class="w2 moves" id="eMoves"></div>
       <label>Datum<input id="e_date" type="date" required value="${esc(p.date)}"></label>
       <label>Start<input id="e_start" type="time" value="${esc(p.start)}"></label>
-      <label class="x${A(p.dateEnd)}" title="Fyll i om passet pågick flera dygn">Slutdatum<input id="e_dateEnd" type="date" value="${esc(p.dateEnd||'')}"></label>
+      <label class="x${A(p.dateEnd)}" title="Fyll i om passet pågick flera dygn">Slutdatum<input id="e_dateEnd" type="date" value="${esc(p.dateEnd||p.date||'')}"></label>
       <label>Slut<input id="e_end" type="time" value="${esc(p.end)}"></label>
       <label class="x${A(p.target)}">Målart<input id="e_target" list="speciesList" value="${esc(p.target||'')}"></label>
       <label class="x${A(p.method)}">Metod<input id="e_method" list="methodList" value="${esc(p.method)}"></label>
@@ -3919,6 +3919,9 @@ function openEdit(src,opt={}){
   bindPeople('e_company',p.company);
   $('#eForm').onsubmit=e=>{e.preventDefault();save()};
   $('#eSave').onclick=save;
+  /* Slutdatum utgår från startdatumet: samma dag tills man ändrar (sparas bara om det är senare) */
+  {let d0=$('#e_date').value;const de=$('#e_dateEnd'),sync=()=>{const d=$('#e_date').value;if(d&&(!de.value||de.value<=d0||de.value<d))de.value=d;d0=d};
+    $('#e_date').addEventListener('change',sync);['pointerdown','focus'].forEach(t=>de.addEventListener(t,()=>{const d=$('#e_date').value;if(d&&(!de.value||de.value<d))de.value=d}))}
   ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches();renderLost()}));
   $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}};
   $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};

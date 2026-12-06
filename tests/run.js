@@ -77,7 +77,13 @@ const scenarios = {
   async 'Nytt pass med fångst, dag och väder'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden');
+    { const sd = await page.inputValue('#e_date'); check('slutdatum är startdatumet från början', sd && (await page.inputValue('#e_dateEnd')) === sd);
+      await page.fill('#e_date', '2025-06-20'); await page.dispatchEvent('#e_date', 'change');
+      check('slutdatum följer nytt startdatum', (await page.inputValue('#e_dateEnd')) === '2025-06-20'); }
     await page.fill('#e_date', '2025-07-01'); await page.fill('#e_dateEnd', '2025-07-03'); await page.dispatchEvent('#e_dateEnd', 'change');
+    await page.fill('#e_date', '2025-06-30'); await page.dispatchEvent('#e_date', 'change');
+    check('flerdygnspass behåller slutdatum', (await page.inputValue('#e_dateEnd')) === '2025-07-03');
+    await page.fill('#e_date', '2025-07-01'); await page.dispatchEvent('#e_date', 'change');
     await page.fill('#e_lat', '56.9'); await page.fill('#e_lon', '14.8');
     await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Karp'); await page.fill('.catchrow [data-k=weight]', '21,5');
     await page.selectOption('.catchrow [data-k=cdate]', '2025-07-02'); await page.fill('.catchrow [data-k=time]', '04:10');
