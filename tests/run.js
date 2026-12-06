@@ -1183,6 +1183,35 @@ const scenarios = {
     check('vattennamnet döljs som standard', await page.$eval('#ccHide', e => e.checked));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Sedd fisk under passet'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Kyrkviken'); await page.fill('#lsSpot', 'Udden'); await page.fill('#lsTarget', 'Karp'); await page.click('#lsGo'); await W(400);
+    check('ingen knapp när inställningen är av', !(await page.$('[data-ev=seen]')));
+    await page.click('#liveMin'); await W(200);
+    await tab(page, 'installn'); await W(200); await page.check('input[data-pref=seen]'); await W(200);
+    await page.click('#liveBtn'); await W(300);
+    await page.click('[data-ev=seen]'); await W(300);
+    check('panel för sedd fisk', (await page.textContent('.seenpanel')).includes('Sedd fisk kl'));
+    await page.click('[data-lsk=folj]'); await page.click('[data-lss="Karp"]'); await page.click('[data-lsn="1"]'); await page.click('[data-lsn="1"]'); await W(200);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/seen-live.png' });
+    await page.click('#lsDone'); await W(300);
+    check('sedd fisk i loggen', (await page.textContent('.livelog')).includes('Sedd fisk: Följare, Karp, 3 st'), await page.textContent('.livelog'));
+    await page.click('#liveEnd'); await W(600);
+    check('sedd fisk i formuläret', (await page.inputValue('.seenrow [data-s=kind]')) === 'folj' && (await page.inputValue('.seenrow [data-s=n]')) === '3');
+    await page.click('#eAddSeen'); await W(100);
+    const r = page.locator('.seenrow').last(); await r.locator('[data-s=time]').fill('05:30'); await r.locator('[data-s=kind]').selectOption('hopp'); await r.locator('[data-s=species]').fill('Brax');
+    if (process.env.SHOT) { await r.scrollIntoViewIfNeeded(); await W(200); await page.screenshot({ path: process.env.SHOT + '/seen-form.png' }); }
+    await page.click('#eSave'); await W(900);
+    const ps = (await idbAll(page, 'passes')).find(x => x.water === 'Kyrkviken' && !x.kind);
+    const se = (ps.events || []).filter(e => e.type === 'seen');
+    check('två sedda sparas', se.length === 2 && se[0].n === 3 && se[1].kind === 'hopp' && se[1].species === 'Brax' && se[1].time === '05:30' && !se[1].n, se);
+    if (!(await page.$('#viewSheet:not([hidden])'))) { await tab(page, 'pass'); await page.click('#list .card:has-text("Kyrkviken")'); await W(400); }
+    const v = await page.textContent('#viewSheet');
+    check('passvyn visar sedda', v.includes('2 sedda') && v.includes('Sedd fisk: Hopp/plask, Brax'), v.match(/Händelser[\s\S]{0,200}/)?.[0]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Live-läge under passet'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

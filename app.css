@@ -912,3 +912,6 @@ nav.tabs a{display:inline-block;text-decoration:none}
 .wirow.wiex{opacity:.55}
 .nwl{display:flex;flex-direction:column;gap:4px;font-weight:600;margin:8px 0}
 .nwl input{font:inherit;padding:10px}
+.lostrow label.sn{flex:0 0 5em}
+.lsn{align-items:center}
+.lsn b{font-size:20px;min-width:1.5em;text-align:center}
