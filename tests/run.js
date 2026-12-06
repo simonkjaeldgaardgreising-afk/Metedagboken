@@ -865,6 +865,8 @@ const scenarios = {
     check('längsta passet först med längden', c0.includes('Långsjön') && c0.includes('3,6 dygn'), c0.slice(0, 200));
     await page.selectOption('#fsort', 'short'); await W(300);
     check('kortaste passet först', !(await page.textContent('#list .card')).includes('Långsjön'));
+    await tab(page, 'stats'); await page.click('#homeLink'); await W(300);
+    check('appnamnet leder till startsidan', await page.getAttribute('nav.tabs [data-tab=idag]', 'aria-selected') === 'true' && await page.isVisible('#tab-idag'));
     await page.click('#newBtn'); await page.fill('#e_water', 'Varningssjön'); await page.click('#eAddCatch');
     await page.fill('.catchrow [data-k=species]', 'Gräskarp'); await page.fill('.catchrow [data-k=weight]', '15200'); await W(150);
     check('varning för vikt i gram', await page.isVisible('.catchrow .wwarn') && (await page.textContent('.catchrow .wwarn')).includes('15,2 kg'), await page.textContent('.catchrow .wwarn'));

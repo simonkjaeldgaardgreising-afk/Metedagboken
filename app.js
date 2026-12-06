@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08v',punkter:['Tryck på Metedagboken uppe till vänster för att komma till startsidan.']},
   {id:'2026-12-08u',punkter:['Sortera passlistan på tyngsta fisk, längsta fisk, längsta pass och kortaste pass. Bra för att hitta felskrivna vikter eller datum.','Varning när en vikt eller längd ser felskriven ut, till exempel gram i stället för kilo eller en ovanligt tung fisk för arten. Värdet sparas ändå som du skrev.']},
   {id:'2026-12-08t',punkter:['Vrid bilder: tryck på en bild i passet och sedan ↻ Vrid.','Statistiken visar siffrorna bakom staplar och tabellrader: håll musen över på datorn, tryck i mobilen. Till exempel hur många fiskar och pass en procentsats bygger på.','Bildernas tid och plats sparas med passet. Kopplar du en bild till en fisk senare fylls dag och tid i, även efter att passet sparats. Gäller bilder som läggs in från och med nu.','Slutdatum utgår från startdatumet, så du kan stega fram därifrån.','Ny appikon med samma flöte som på delningsbilderna.']},
   {id:'2026-12-08s',punkter:['Flera swim i samma pass. Tryck + Flyttade till annat swim under Swim i passet och skriv vart du flyttade, gärna med klockslag. Med klockslag hamnar fiskarna i rätt swim av sig själva, annars väljer du swim på fisken. I live-läget finns knappen Flytta.','Statistiken per swim räknar fiskarna där de fångades, och visar timmar per swim när flyttarna har klockslag.']},
@@ -4887,6 +4888,8 @@ $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try
 /* ---------- boot ---------- */
 function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
 document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=()=>{moreOpen(false);setTab(b.dataset.tab)});
+/* Appnamnet uppe till vänster leder till startsidan (Idag) */
+$('#homeLink').onclick=e=>{e.preventDefault();moreOpen(false);setTab('idag');scrollTo({top:0,behavior:'smooth'})};
 /* Mobil: menyn ligger längst ner, flikar som inte får plats ligger under Mer */
 function moreOpen(on){const n=$('nav.tabs');if(!n)return;n.classList.toggle('open',on);$('#tabMore').setAttribute('aria-expanded',on)}
 $('#tabMore').onclick=()=>moreOpen(!$('nav.tabs').classList.contains('open'));
