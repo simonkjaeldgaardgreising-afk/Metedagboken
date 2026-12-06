@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08y',punkter:['Hitta saknade pass läser RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). Tid, plats och förhandsbild tas ur filen. Finns samma bild som både RAW och JPEG räknas den en gång.','Välj en hel mapp med undermappar i Hitta saknade pass, på datorn.']},
   {id:'2026-12-08x',punkter:['Rättat: bilder i ett pass som du höll på att fylla i kunde bli tomma efter en stund. Synken städade bort dem eftersom passet inte var sparat än. Bilderna fanns kvar när passet sparades, men nu syns de hela tiden.']},
   {id:'2026-12-08w',punkter:['Statistiken kan begränsas till fiskar av en viss storlek. Välj vikt, längd eller omkrets och skriv ett intervall, till exempel 3–4 kg eller bara från 10 kg. Då visar all statistik vad som ger just de fiskarna. Fiskar utan vikt (eller längd) räknas inte med när filtret är på.']},
   {id:'2026-12-08v',punkter:['Tryck på Metedagboken uppe till vänster för att komma till startsidan.']},
@@ -264,8 +265,43 @@ function applyTheme(){document.documentElement.style.colorScheme=prefs.theme==='
 applyTheme();
 
 /* ---------- EXIF (date + GPS from photos) ---------- */
+/* RAW-filer: de flesta (NEF, CR2, ARW, DNG, ORF, PEF, RW2 …) är byggda som TIFF, med EXIF och en inbyggd JPEG-förhandsbild.
+   Bara början av filen läses för tid och plats. RAF (Fujifilm) har en hel JPEG med EXIF på en känd plats. CR3 stöds inte. */
+const RAW_EXT=/\.(nef|nrw|cr2|arw|srf|sr2|dng|orf|rw2|pef|raf|3fr|erf|kdc|mrw|srw|iiq|cr3)$/i;
+const isRaw=f=>!!f&&RAW_EXT.test(f.name||'');
+const isCr3=f=>/\.cr3$/i.test(f.name||'');
+const tiffMagic=v=>{const b=v.getUint16(0);if(b!==0x4949&&b!==0x4D4D)return false;const m=v.getUint16(2,b===0x4949);return m===42||m===0x4F52||m===0x5352||m===0x55};
+async function rafJpeg(file){const h=await file.slice(0,92).arrayBuffer();if(new TextDecoder().decode(h.slice(0,8))!=='FUJIFILM')return null;const v=new DataView(h);const off=v.getUint32(84),len=v.getUint32(88);return off&&len?file.slice(off,off+len,'image/jpeg'):null}
+/* Läser IFD-kedjan i en TIFF-baserad RAW och ger den största inbyggda JPEG-bilden och orienteringen */
+async function rawPreview(file){
+  if(/\.raf$/i.test(file.name)){const j=await rafJpeg(file);return j?{blob:j,orient:1}:null}
+  for(const size of [1<<20,8<<20]){try{
+    const v=new DataView(await file.slice(0,Math.min(size,file.size)).arrayBuffer());if(!tiffMagic(v))return null;
+    const le=v.getUint16(0)===0x4949,u16=o=>v.getUint16(o,le),u32=o=>v.getUint32(o,le);
+    const val=(e)=>{const ty=u16(e+2),n=u32(e+4);return ty===3?(n===1?u16(e+8):null):ty===4?(n===1?u32(e+8):null):null};
+    const cands=[],seen=new Set();let orient=1;
+    const walk=(off,depth)=>{while(off&&!seen.has(off)&&depth<6){seen.add(off);const n=u16(off),T={};
+        for(let i=0;i<n;i++){const e=off+2+i*12;T[u16(e)]=e}
+        if(depth===0&&T[0x112]&&orient===1)orient=val(T[0x112])||1;
+        if(T[0x201]&&T[0x202])cands.push({off:val(T[0x201]),len:val(T[0x202])});
+        if(T[0x103]&&val(T[0x103])===6&&T[0x111]&&T[0x117])cands.push({off:val(T[0x111]),len:val(T[0x117])});
+        if(T[0x14A]){const e=T[0x14A],k=u32(e+4),p=k===1?e+8:u32(e+8);for(let j=0;j<k;j++)walk(u32(p+j*4),depth+1)}
+        off=u32(off+2+n*12);depth++}};
+    walk(u32(4),0);
+    const ok=cands.filter(c=>c.off&&c.len>100&&c.off+c.len<=file.size).sort((a,b)=>b.len-a.len);
+    for(const c of ok){const b=file.slice(c.off,c.off+c.len,'image/jpeg');const h=new Uint8Array(await b.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8)return {blob:b,orient}}
+    return null}catch(e){if(!(e instanceof RangeError))return null}}
+  return null}
+/* Visbar JPEG för en bild i Hitta saknade pass: vanliga bilder som de är, RAW via den inbyggda förhandsbilden (förminskad och rättvänd) */
+async function fmFileJpeg(it){const f=it.file;if(!isRaw(f))return f;if(it.jpg)return it.jpg;
+  const pr=await rawPreview(f);if(!pr)throw new Error('Ingen förhandsbild i RAW-filen');
+  let b=await shrink(pr.blob);const deg={3:180,6:90,8:270}[pr.orient];if(deg)b=await rotateBlob(b,deg);return it.jpg=b}
 async function exifInfo(file){
   try{
+    if(isCr3(file))return null;
+    if(/\.raf$/i.test(file.name||'')){const j=await rafJpeg(file);return j?await exifInfo(j):null}
+    for(const size of [262144,2<<20]){const v0=new DataView(await file.slice(0,Math.min(size,file.size)).arrayBuffer());
+      if(!tiffMagic(v0))break;try{return tiff(v0,0)}catch(e){if(!(e instanceof RangeError))return null}}
     const v=new DataView(await file.slice(0,262144).arrayBuffer());
     if(v.getUint16(0)!==0xFFD8)return null;
     let o=2;
@@ -4628,13 +4664,16 @@ function fmPlace(c){if(c.lat==null)return null;let best=null;for(const k of know
 async function fmFromFiles(files){
   const st=$('#fmStatus');let list=[];
   for(const f of files){if(/\.zip$/i.test(f.name)||f.type==='application/zip'){st.textContent=`Packar upp ${f.name}…`;list.push(...await unzipImages(f))}else list.push(f)}
-  const items=[],skip={nodate:0,unread:0};
+  const items=[],skip={nodate:0,unread:0,cr3:0};
   for(let i=0;i<list.length;i++){if(i%20===0){st.textContent=`Läser bild ${i+1} av ${list.length}…`;await sleep(0)}
-    const f=list[i],x=await exifInfo(f);
-    if(!x){const h=new Uint8Array(await f.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8)skip.nodate++;else skip.unread++;continue}
+    const f=list[i];if(isCr3(f)){skip.cr3++;continue}const x=await exifInfo(f);
+    if(!x){const h=new Uint8Array(await f.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8||isRaw(f))skip.nodate++;else skip.unread++;continue}
     if(!x.orig||!x.date){skip.nodate++;continue}
     const [date,time]=x.date.split(' ');items.push({date,time,lat:x.lat??null,lon:x.lon??null,file:f,name:f.name})}
-  return {items,skip,src:'file',n:list.length}}
+  /* Samma bild som både RAW och JPEG (samma namn och tid) räknas en gång: JPEG-filen behålls */
+  const base=it=>it.name.replace(/\.[^.]+$/,'').toLowerCase()+'|'+it.date+' '+it.time,jp=new Set(items.filter(it=>!isRaw(it.file)).map(base));
+  const out=items.filter(it=>!isRaw(it.file)||!jp.has(base(it)));
+  return {items:out,skip,src:'file',n:list.length-(items.length-out.length)}}
 async function fmFromGoogle(win){
   const st=$('#fmStatus');gpCancel=false;
   await login();st.textContent='Öppnar Google Foto…';
@@ -4662,7 +4701,7 @@ const fmThumbClear=()=>tx('meta','readwrite',st=>st.delete(IDBKeyRange.bound(FMT
 const fmLive=it=>!!it.file||!!(it.gp&&fmState&&Date.now()-fmState.at<55*6e4);
 async function fmImgUrl(it,big){
   const k=big?'bigUrl':'url';if(it[k])return it[k];
-  if(it.file){if(!it.url){it.url=URL.createObjectURL(it.file);fmThumbGet(it).then(async h=>{if(!h)fmThumbPut(it,await shrink(it.file,480,.7))})}return it.url}
+  if(it.file){if(!it.url){const b=await fmFileJpeg(it);it.url=URL.createObjectURL(b);fmThumbGet(it).then(async h=>{if(!h)fmThumbPut(it,await shrink(b,480,.7))})}return it.url}
   if(fmLive(it)){const b=await (await gfetch(it.gp+(big?'=w1600-h1600':'=w480-h480'))).blob();if(!big)fmThumbPut(it,b);it[k]=URL.createObjectURL(b);return it[k]}
   const h=await fmThumbGet(it);if(!h)return null;it.url=it.url||URL.createObjectURL(h);if(big)it.small=true;return it.url}
 let fmQ=Promise.resolve();
@@ -4687,8 +4726,8 @@ function fmRender(){
   const b=$('#fmBody'),S=fmState,sk=fmSkip(),sp=fmSkipP();
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
     <p>Välj bilder från dina fisketurer, så letar appen efter turer som saknar pass. Inget skapas av sig självt: du ser förslagen och väljer själv.</p>
-    <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip" multiple hidden></label>${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
-    <p class="sub"><b>Bildfiler</b> ger både tid och plats. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
+    <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip,.nef,.nrw,.cr2,.arw,.srf,.sr2,.dng,.orf,.rw2,.pef,.raf,.3fr,.erf,.kdc,.mrw,.srw,.iiq" multiple hidden></label>${'webkitdirectory' in document.createElement('input')&&!/iPhone|iPad|iPod/.test(navigator.userAgent)?'<label class="btn">Välj en mapp<input type="file" id="fmDir" webkitdirectory multiple hidden></label>':''}${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
+    <p class="sub"><b>Bildfiler</b> ger både tid och plats, även RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). <b>Välj en mapp</b> tar med alla bilder i mappen och dess undermappar. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
     <p class="sub">Bara kamerans tagningstid används. Bilder utan den, som skärmdumpar och bilder som skickats via Messenger eller WhatsApp, hoppas över så att de inte ger fel datum.</p>
     <p class="sub" id="fmStatus" aria-live="polite"></p>`;
   if(!S){b.innerHTML=intro;fmBind();return}
@@ -4698,7 +4737,7 @@ function fmRender(){
   const noFile=S.items.some(x=>!fmLive(x));
   const years=[...new Set(props.map(c=>c.days[0].slice(0,4)))].sort().reverse();if(fmUi.year&&!years.includes(fmUi.year))fmUi.year='';
   const L=props.filter(c=>!fmUi.year||c.days[0].startsWith(fmUi.year)).sort((a,b)=>fmUi.sort==='many'?b.items.length-a.items.length:fmUi.sort==='old'?a.days[0].localeCompare(b.days[0]):(b.days[0]+b.first.time).localeCompare(a.days[0]+a.first.time));
-  const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (bara JPEG stöds, inte HEIC)`:''].filter(Boolean).join(', ');
+  const sum=[`${S.n} bild${S.n===1?'':'er'} lästa`,`${S.clusters.length} tur${S.clusters.length===1?'':'er'}`,cov?`${cov} har redan pass`:'',S.skip.nodate?`${S.skip.nodate} saknar tagningstid och hoppades över`:'',S.skip.unread?`${S.skip.unread} kunde inte läsas (JPEG och de flesta RAW-format stöds, inte HEIC)`:'',S.skip.cr3?`${S.skip.cr3} CR3-filer stöds inte än`:''].filter(Boolean).join(', ');
   const old=S.src==='google'&&Date.now()-S.at>55*6e4;
   b.innerHTML=intro+`<p class="fmsum">${esc(sum)}.</p>`+
     (noPos?`<p class="sub fmnote">${S.src==='google'?'Bilderna från Google Foto har ingen plats, så förslagen jämförs bara med datum.':'Bilderna saknar plats. Har telefonen platstjänster avstängda för kameran sparas ingen position i bilden.'}</p>`:'')+
@@ -4729,6 +4768,10 @@ function fmRender(){
 function fmBind(){
   const f=$('#fmFiles');if(f)f.onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;
     try{const r=await fmFromFiles(files);fmSet(r)}catch(err){$('#fmStatus').innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}};
+  /* Hel mapp med undermappar: bara bildfiler tas med (inte zip, sidofiler och liknande) */
+  const fd=$('#fmDir');if(fd)fd.onchange=async e=>{const files=[...e.target.files].filter(x=>/\.(jpe?g)$/i.test(x.name)||isRaw(x));e.target.value='';
+    if(!files.length){$('#fmStatus').textContent='Inga bilder i mappen.';return}
+    try{const r=await fmFromFiles(files);fmSet(r)}catch(err){$('#fmStatus').innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}};
   const g=$('#fmGoogle');if(g)g.onclick=async()=>{let win=null;if(tokenValid())win=window.open('','gphotos');
     try{const r=await fmFromGoogle(win);fmSet(r)}catch(err){if(win&&!win.closed&&gpCancel)win.close();const el=$('#fmStatus');if(el)el.innerHTML=`<span class="err">${esc(err.message==='login'?'Logga in igen och försök på nytt.':err.message)}</span>`}};
 }
@@ -4736,7 +4779,7 @@ function fmSet(r){const prev=fmState;if(prev)for(const c of prev.clusters)for(co
   if(!r){fmState=null;fmThumbClear();fmRender();return}
   /* Nya bilder läggs till i den sparade listan; samma bild två gånger räknas en gång (den nya, som har bilden kvar) */
   if(prev){const have=new Set(r.items.map(fmPk)),keep=prev.items.filter(x=>!have.has(fmPk(x))).map(({url,bigUrl,...x})=>x);
-    if(keep.length)r={...r,items:[...r.items,...keep],n:r.n+keep.length,skip:{nodate:r.skip.nodate+(prev.skip?.nodate||0),unread:r.skip.unread+(prev.skip?.unread||0)},at:r.at||prev.at}}
+    if(keep.length)r={...r,items:[...r.items,...keep],n:r.n+keep.length,skip:{nodate:r.skip.nodate+(prev.skip?.nodate||0),unread:r.skip.unread+(prev.skip?.unread||0),cr3:(r.skip.cr3||0)+(prev.skip?.cr3||0)},at:r.at||prev.at}}
   fmState={...r,clusters:fmCluster(r.items)};fmSave();fmRender()}
 /* Öppnar ett nytt pass ifyllt från bilderna. Det sparas först när användaren trycker Spara. */
 async function fmCreate(c){
@@ -4760,7 +4803,7 @@ async function fmMask(c){
 async function fmAddPhotos(c,next){
   const st=$('#gpStatus'),L=c.items.slice(0,20);let n=0;
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
-    try{const b=it.file?it.file:fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
+    try{const b=it.file?await fmFileJpeg(it):fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
       const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);n++;renderPhotos()}catch{}}
   if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!fmLive(x))?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
 }

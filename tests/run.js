@@ -13,6 +13,18 @@ fs.writeFileSync(FIX, JSON.stringify(fixtures()));
 
 /* Liten JPEG med valfri EXIF (tagningstid och GPS), och en zip utan komprimering, för "Hitta saknade pass". */
 const JPG = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCnRRRXGZH/2Q==', 'base64');
+/* Låtsas-RAW (TIFF-baserad som NEF/ARW): orientering, EXIF-tid, GPS och en inbyggd JPEG-förhandsbild */
+function rawTiff(date, lat, lon, jpeg, orient = 1) {
+  const b = Buffer.alloc(256); b.write('II', 0); b.writeUInt16LE(42, 2); b.writeUInt32LE(8, 4);
+  const ent = (p, tag, type, n, v) => { b.writeUInt16LE(tag, p); b.writeUInt16LE(type, p + 2); b.writeUInt32LE(n, p + 4); if (typeof v === 'string') b.write(v, p + 8, 'latin1'); else if (type === 3 && n === 1) b.writeUInt16LE(v, p + 8); else b.writeUInt32LE(v, p + 8); };
+  b.writeUInt16LE(5, 8);
+  ent(10, 0x112, 3, 1, orient); ent(22, 0x201, 4, 1, 256); ent(34, 0x202, 4, 1, jpeg.length); ent(46, 0x8769, 4, 1, 74); ent(58, 0x8825, 4, 1, 112); b.writeUInt32LE(0, 70);
+  b.writeUInt16LE(1, 74); ent(76, 0x9003, 2, 20, 92); b.writeUInt32LE(0, 88); b.write(date.replace(/-/g, ':').replace('T', ' ') + ':00\0', 92, 'latin1');
+  b.writeUInt16LE(4, 112); ent(114, 1, 2, 2, 'N\0'); ent(126, 2, 5, 3, 166); ent(138, 3, 2, 2, 'E\0'); ent(150, 4, 5, 3, 190); b.writeUInt32LE(0, 162);
+  const rat = (at, v) => { const d = Math.floor(v), m = Math.floor((v - d) * 60), s = Math.round(((v - d) * 60 - m) * 60 * 1000); [[d, 1], [m, 1], [s, 1000]].forEach(([n, q], i) => { b.writeUInt32LE(n, at + i * 8); b.writeUInt32LE(q, at + i * 8 + 4); }); };
+  rat(166, lat); rat(190, lon);
+  return Buffer.concat([b, jpeg]);
+}
 function jpgExif(date, lat, lon) {
   if (!date) return JPG;
   const ents = [[0x8769, 4, 1, 0]]; if (lat != null) ents.push([0x8825, 4, 1, 0]);
@@ -51,7 +63,7 @@ function serve() {
 async function newApp(browser, base, drive, opts = {}) {
   const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1200, height: 850 }, colorScheme: 'dark', ...(opts.ctx || {}) });
   await setup(ctx, drive || createDrive(), { welcome: opts.welcome });
-  const page = await ctx.newPage(); page.errors = [];
+  const page = await ctx.newPage(); page.errors = []; if (process.env.DBG) page.on('console', m => console.log('KONSOL', m.text()));
   page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
   if (opts.google !== false) await page.addInitScript(() => localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'));
   await page.goto(base + '/index.html'); await page.waitForTimeout(400);
@@ -923,6 +935,36 @@ const scenarios = {
     check('tiden ligger kvar på bilden hos fisken', sp2.catches[0].time === '07:10' && Object.keys(sp2.phInfo).length === 2);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'RAW-filer och hel mapp i Hitta saknade pass'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await tab(page, 'sync'); await page.click('#findMissing'); await W(300);
+    const wide = Buffer.from(await page.evaluate(async () => { const c = document.createElement('canvas'); c.width = 40; c.height = 20; c.getContext('2d').fillRect(0, 0, 10, 10); const b = await new Promise(r => c.toBlob(r, 'image/jpeg'));
+      return await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(b); }); }), 'base64');
+    const fs = require('fs'), os = require('os'), path = require('path');
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mdb-raw-')); fs.mkdirSync(path.join(dir, '2023', 'juni'), { recursive: true }); fs.mkdirSync(path.join(dir, '2023', 'juli'), { recursive: true });
+    fs.writeFileSync(path.join(dir, '2023', 'juni', 'DSC_0001.NEF'), rawTiff('2023-06-01T06:10', 56.9, 14.8, wide, 6));
+    fs.writeFileSync(path.join(dir, '2023', 'juni', 'DSC_0002.ARW'), rawTiff('2023-06-01T07:40', 56.9001, 14.8, wide, 1));
+    fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.NEF'), rawTiff('2023-07-02T05:00', 57.2, 15.1, wide, 1));
+    fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.JPG'), jpgExif('2023-07-02T05:00', 57.2, 15.1));
+    fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0004.CR3'), Buffer.from('....ftypcrx '));
+    fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.xmp'), '<x/>');
+    { const j = jpgExif('2023-08-15T19:30', 58.1, 13.2), h = Buffer.alloc(100); h.write('FUJIFILMCCD-RAW ', 0, 'latin1'); h.writeUInt32BE(100, 84); h.writeUInt32BE(j.length, 88);
+      fs.writeFileSync(path.join(dir, 'DSCF0005.RAF'), Buffer.concat([h, j])); }
+    check('knapp för att välja mapp', await page.isVisible('label:has(#fmDir)'));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/raw-mobil.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await W(200); }
+    await page.setInputFiles('#fmDir', dir); await W(1500);
+    const txt = await page.textContent('#fmBody');
+    check('mapp med undermappar läses, RAW+JPEG räknas en gång', txt.includes('5 bilder lästa') && txt.includes('3 turer') && txt.includes('15 aug 2023') && txt.includes('1 CR3-filer stöds inte än'), txt.slice(0, 400));
+    check('RAW ger tid och plats', /1 jun 2023 kl 06:10–07:40[\s\S]*2 bilder/.test(txt), txt.slice(0, 600));
+    const card = page.locator('.fmcard', { hasText: '1 jun 2023' });
+    await card.locator('img').first().scrollIntoViewIfNeeded(); await W(800);
+    const sz = await card.locator('img').first().evaluate(i => i.src.startsWith('blob:') ? i.naturalWidth + 'x' + i.naturalHeight : 'ingen');
+    check('miniatyr från RAW-filens förhandsbild, rättvänd', sz === '20x40', sz);
+    await card.locator('[data-fmnew], button:has-text("Skapa pass")').first().click(); await W(1500);
+    check('RAW-bilder läggs i passet som JPEG', (await page.$$('#photoList img[data-photo]')).length === 2 && await page.inputValue('#e_start') === '06:10');
+    fs.rmSync(dir, { recursive: true, force: true });
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Hitta saknade pass i bilder'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', '2025-07-01');
@@ -947,6 +989,7 @@ const scenarios = {
     check('förslag långt bort är eget', txt.includes('inget känt vatten i närheten'));
     check('förslag utan plats', txt.includes('plats saknas'));
     check('nyast först', (await page.textContent('.fmcard')).includes('1 aug 2024'));
+    await page.locator('.fmcard').last().scrollIntoViewIfNeeded(); await W(600);
     check('miniatyrer i förslagen', (await page.$$('.fmcard img[src^="blob:"]')).length >= 3, (await page.$$('.fmcard img[src^="blob:"]')).length);
     await page.click('.fmcard img'); await W(300);
     check('tryck på bild visar den större', !!(await page.$('#fmDlg .fmbig img[src^="blob:"]')) && (await page.textContent('.fmbig')).includes('1 / 2'));
@@ -1020,7 +1063,7 @@ const scenarios = {
     await page.reload(); await W(800);
     await tab(page, 'sync'); await page.click('#findMissing'); await W(400);
     check('listan finns kvar efter omstart', (await page.$$('.fmcard')).length === 2 && (await page.textContent('#fmBody')).includes('Listan sparas tills du gått igenom den'));
-    await W(800); check('förhandsbilder visas efter omstart', (await page.$$('.fmcard img[src^="blob:"]')).length >= 2 && (await page.textContent('#fmBody')).includes('små förhandsbilder'), (await page.$$('.fmcard img[src^="blob:"]')).length);
+    await W(400); await page.locator('.fmcard').last().scrollIntoViewIfNeeded(); await W(800); check('förhandsbilder visas efter omstart', (await page.$$('.fmcard img[src^="blob:"]')).length >= 2 && (await page.textContent('#fmBody')).includes('små förhandsbilder'), (await page.$$('.fmcard img[src^="blob:"]')).length);
     await page.click('.fmcard:has-text("inget känt vatten") img'); await W(400);
     check('stor bild efter omstart är förhandsbilden', !!(await page.$('#fmDlg .fmbig img[src^="blob:"]')) && (await page.textContent('.fmbig')).includes('förhandsbild'));
     await page.click('#fmbX'); await W(100);
@@ -1331,7 +1374,7 @@ const scenarios = {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
     await ctx.clock.install({ time: new Date('2027-01-03T10:00:00') });
     await setup(ctx, createDrive(), {});
-    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+    const page = await ctx.newPage(); page.errors = []; if (process.env.DBG) page.on('console', m => console.log('KONSOL', m.text())); page.on('pageerror', e => page.errors.push(e.message));
     await page.goto(base + '/index.html'); await W(400);
     if (await page.$('#welcome[open]')) await page.click('#wClose');
     await tab(page, 'sync'); await page.setInputFiles('#importFile', FIX); await W(900);
@@ -1869,7 +1912,7 @@ async function cloudScenario(b, base, prov) {
   const open = async (doImport) => {
     const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' });
     await setup(ctx, createDrive()); await (prov === 'dropbox' ? setupDropbox : setupOneDrive)(ctx, cloud);
-    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
+    const page = await ctx.newPage(); page.errors = []; if (process.env.DBG) page.on('console', m => console.log('KONSOL', m.text())); page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
     await page.addInitScript(() => { localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'); localStorage.setItem('fd_dbxkey', 'test-dbx-key'); localStorage.setItem('fd_odid', 'test-od-id'); });
     await page.goto(base + '/index.html'); await W(400);
     if (doImport) { await tab(page, 'sync'); await page.setInputFiles('#importFile', FIX); await W(900); }

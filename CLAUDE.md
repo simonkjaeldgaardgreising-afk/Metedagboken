@@ -39,7 +39,10 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08x)
+## Läget nu (version 2026-12-08y)
+- RAW i Hitta saknade pass: `RAW_EXT`/`isRaw`, `exifInfo` läser även TIFF-baserade RAW (`tiffMagic`, 256 kB och sedan 2 MB) och RAF (`rafJpeg`: JPEG med EXIF på offset 84/88). `rawPreview(file)` går igenom IFD-kedjan och SubIFD (0x14A) och tar största JPEG (0x201/0x202 eller komprimering 6), plus orientering 0x112. `fmFileJpeg(it)` ger visbar JPEG (förminskad, rättvänd, cache `it.jpg`) och används av `fmImgUrl` och `fmAddPhotos`. CR3 räknas i `skip.cr3` och stöds inte. RAW+JPEG med samma namn och tid räknas en gång (JPEG behålls).
+- Välj mapp: `#fmDir` (`webkitdirectory`, inte på iPhone/iPad), bara jpg och RAW tas med.
+- Lightroom Classic-katalogen (.lrcat, SQLite) är utredd men inte byggd (kräver sql.js).
 - Synkens städning av lokala bilder hoppar över `busyBlobIds()` (öppet formulär: `E.newBlobs`, `E.swimBlobs`, `blobIds(E.p)`, utkastets `blobIds` och `fd_draft`). Förut blev bilderna i ett osparat pass tomma efter en autosynk. `photoURL` faller också tillbaka på `E.newBlobs`.
 - Storleksfilter i statistiken: `#ssize` (weight/length/girth) och `#ssizeR` med `#smin`/`#smax` (ui.sSize, sMin, sMax, `syncSizeUi`). `sizeFilter()` ger `{k,ok,txt}`; `renderStats` kopierar passen med bara fiskar inom intervallet, så all statistik räknar som vanligt. Notis `.sznote` med antal fiskar utan värdet och `#szClear`. Landade och tappade döljs när filtret är på (tappade har ingen vikt).
 - Appnamnet i sidhuvudet är länken `#homeLink` (`.homelink`) som går till fliken Idag (`setTab('idag')`).
