@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-09b',punkter:['Byter du swim under passet kan du sätta en nål för det nya swimmet direkt: där du står eller på kartan. Det går både i live-läget och i passformuläret, även för swim som inte fanns förut.']},
+  {id:'2026-12-09c',punkter:['Vattenstånd vid kusten och vattenföring i rinnande vatten finns nu med under Vad ger fisk? i statistiken: andel pass med fisk vid lågt, normalt och högt vatten, och om det steg eller sjönk inför passet.','Importera vatten (under Vattendrag): ta in dina sparade platser och listor från Google Maps via Google Takeout, eller KML/KMZ från My Maps, GeoJSON och GPX. Vatten som redan finns skapas inte igen. Saknas positionen i filen kan du välja bland sökträffar eller sätta platsen på kartan.']},
+{id:'2026-12-09b',punkter:['Byter du swim under passet kan du sätta en nål för det nya swimmet direkt: där du står eller på kartan. Det går både i live-läget och i passformuläret, även för swim som inte fanns förut.']},
 {id:'2026-12-09a',punkter:['Menyflikarna går att öppna i en ny webbläsarflik med högerklick eller Ctrl-klick (Cmd-klick på Mac).']},
 {id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
   {id:'2026-12-08y',punkter:['Hitta saknade pass läser RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). Tid, plats och förhandsbild tas ur filen. Finns samma bild som både RAW och JPEG räknas den en gång.','Välj en hel mapp med undermappar i Hitta saknade pass, på datorn.']},
@@ -405,8 +406,9 @@ function featPass(p){
   let mid=null;
   if(p.start){const s=hm(p.start);let e=p.end?hm(p.end):s+180;if(e<s)e+=1440;mid=((s+e)/2)%1440}
   if(p.dateEnd&&p.dateEnd>p.date)mid=null;
-  return {premask:premaskFor(p.water,p.date),waterTemp:p.waterTemp??null,trend:w.trend??null,pressure:w.pressure??null,wind:w.wind??null,dir:w.dir??null,cloud:w.cloud??null,precip:p.weather?w.precip:null,temp:w.temp??null,moonp:m.phase,month:+p.date.slice(5,7)-1,tod:todClass(mid,hm(w.sunrise)??360,hm(w.sunset)??1140)};
+  return {premask:premaskFor(p.water,p.date),waterTemp:p.waterTemp??null,trend:w.trend??null,pressure:w.pressure??null,wind:w.wind??null,dir:w.dir??null,cloud:w.cloud??null,precip:p.weather?w.precip:null,temp:w.temp??null,moonp:m.phase,month:+p.date.slice(5,7)-1,tod:todClass(mid,hm(w.sunrise)??360,hm(w.sunset)??1140),seaCls:p.sea?.cls??null,seaTr:p.sea?.tr??null,flowCls:p.flow?.cls??null,flowTr:p.flow?.tr??null};
 }
+const LVL3={'lågt':0,'normalt':1,'högt':2},TR3={'sjunkande':0,'stabilt':1,'stigande':2};
 const FACTORS=[
   {k:'trend',name:'Lufttryckstrend',bins:['Fallande','Stabilt','Stigande'],f:x=>x.trend==null?null:x.trend<-1.5?0:x.trend>1.5?2:1},
   {k:'tod',name:'Tid på dygnet',bins:['Gryning','Dag','Skymning','Natt'],f:x=>x.tod},
@@ -419,6 +421,10 @@ const FACTORS=[
   {k:'moon',name:'Månfas',bins:['Nymåne','Tilltagande','Fullmåne','Avtagande'],f:x=>x.moonp==null?null:x.moonp<.125||x.moonp>=.875?0:x.moonp<.375?1:x.moonp<.625?2:3},
   {k:'premask',name:'Förmäskning',bins:['Ej förmäskat','Förmäskat senaste 7 dagarna'],f:x=>x.premask},
   {k:'wtemp',name:'Vattentemperatur',bins:['Under 10°','10–15°','15–20°','20–24°','Över 24°'],f:x=>x.waterTemp==null?null:x.waterTemp<10?0:x.waterTemp<15?1:x.waterTemp<20?2:x.waterTemp<24?3:4},
+  {k:'sealvl',name:'Vattenstånd (kust)',bins:['Lågt','Normalt','Högt'],f:x=>LVL3[x.seaCls]??null},
+  {k:'seatr',name:'Vattenståndet inför passet',bins:['Sjunkande','Stabilt','Stigande'],f:x=>TR3[x.seaTr]??null},
+  {k:'flowlvl',name:'Vattenföring',bins:['Låg','Normal','Hög'],f:x=>LVL3[x.flowCls]??null},
+  {k:'flowtr',name:'Vattenföringen inför passet',bins:['Sjunkande','Stabil','Stigande'],f:x=>TR3[x.flowTr]??null},
   {k:'season',name:'Säsong',bins:['Vinter','Vår','Sommar','Höst'],f:x=>[0,0,1,1,1,2,2,2,3,3,3,0][x.month]}
 ];
 /* General rules of thumb, used only while you have few own passes (fades out by 25 passes). */
@@ -993,7 +999,7 @@ const angDiff=(a,b)=>{const d=Math.abs(((a-b)%360+360)%360);return d>180?360-d:d
 const bearing=(a,b)=>{const y=Math.sin((b.lon-a.lon)*Math.PI/180)*Math.cos(b.lat*Math.PI/180),x=Math.cos(a.lat*Math.PI/180)*Math.sin(b.lat*Math.PI/180)-Math.sin(a.lat*Math.PI/180)*Math.cos(b.lat*Math.PI/180)*Math.cos((b.lon-a.lon)*Math.PI/180);return (Math.atan2(y,x)*180/Math.PI+360)%360};
 /* Sjöns mitt: djupkartans mitt, annars medelpunkten av utmarkerade swims */
 function waterCenter(w){const g=depthFor(w);if(g){const G=g.grid;return {lat:G.lat0+G.ny*G.dLat/2,lon:G.lon0+G.nx*G.dLon/2}}
-  const ss=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);if(ss.length<2)return null;return {lat:ss.reduce((t,s)=>t+ +s.lat,0)/ss.length,lon:ss.reduce((t,s)=>t+ +s.lon,0)/ss.length}}
+  const ss=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);if(ss.length<2)return wiPos(w);return {lat:ss.reduce((t,s)=>t+ +s.lat,0)/ss.length,lon:ss.reduce((t,s)=>t+ +s.lon,0)/ss.length}}
 /* Hur vinden står mot swimmet: 'mot' (blåser in mot swimmet), 'från' eller 'längs' */
 function windRel(p,dir){if(dir==null)return null;const c=waterCenter(p.water),s=findSwim(p.water,p.spot),sp=s&&s.lat!=null?{lat:+s.lat,lon:+s.lon}:null;if(!c||!sp||distM(c,sp)<25)return null;
   const d=angDiff((dir+180)%360,bearing(c,sp));return d<=60?'mot':d>=120?'från':'längs'}
@@ -1565,9 +1571,9 @@ function openPos(c,p,done,o={}){
   const pick=x=>{pos={lat:+(+x.lat).toFixed(6),lon:+(+x.lon).toFixed(6)};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()};
   if(prev.length){$('#posPrev').innerHTML=`<p class="sub" style="margin:6px 0">Tidigare platser i ${esc(w)} (prickarna på kartan)${sp?', '+esc(sp)+' först':''}:</p>`+prev.slice(0,12).map((x,i)=>`<button type="button" class="btn small" data-prev="${i}"><i class="pdot" style="background:${ptColor(x.kind)}"></i>${esc(x.label)}${x.n>1?` (${x.n})`:''}</button>`).join('');
     $('#posPrev').querySelectorAll('[data-prev]').forEach(b=>b.onclick=()=>pick(prev[+b.dataset.prev]))}
-  const center=pos||sw||(()=>{const r=passes.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return r?{lat:+r.lat,lon:+r.lon}:p.lat!=null?{lat:+p.lat,lon:+p.lon}:g?{lat:g.grid.lat0+g.grid.ny*g.grid.dLat/2,lon:g.grid.lon0+g.grid.nx*g.grid.dLon/2}:null})();
+  const center=pos||sw||(()=>{const r=passes.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return r?{lat:+r.lat,lon:+r.lon}:p.lat!=null?{lat:+p.lat,lon:+p.lon}:g?{lat:g.grid.lat0+g.grid.ny*g.grid.dLat/2,lon:g.grid.lon0+g.grid.nx*g.grid.dLon/2}:o.center||null})();
   if(posMap){rmMap(posMap);posMap=null}
-  if(window.L&&center){posMap=L.map('posMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([center.lat,center.lon],pos||sw?17:15);addBase(posMap);
+  if(window.L&&center){posMap=L.map('posMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([center.lat,center.lon],pos||sw?17:center===o.center?(o.zoom||13):15);addBase(posMap);
     if(g)addDepthLayers(posMap,g.grid);
     if(sw)L.circleMarker([sw.lat,sw.lon],{radius:7,color:'#fff',weight:2,fillColor:'#2f7d32',fillOpacity:1}).addTo(posMap);
     addPtDots(posMap,prev,pick);
@@ -2194,10 +2200,13 @@ function renderWaters(){
   const m={};
   for(const p of passes){const w=p.water||'Okänt';const o=m[w]||(m[w]={n:0,c:0,last:'',sp:{},bait:{},best:null,pos:false,nowx:0});o.n++;const cs=p.catches||[];o.c+=nCatch(p);if(p.date>o.last)o.last=p.date;if(p.lat!=null)o.pos=true;else if(!p.pbOnly)o.nowx++;
     for(const c of cs){if(c.species)o.sp[c.species]=(o.sp[c.species]||0)+cnt(c);if(c.bait)o.bait[c.bait]=(o.bait[c.bait]||0)+1;if(!o.best||(c.weight??0)>(o.best.weight??0))o.best=c}}
+  for(const wi of waterinfo)if(wi.src==='import'&&wi.water&&!Object.keys(m).some(k=>normS(k)===normS(wi.water)))m[wi.water]={n:0,c:0,last:'',sp:{},bait:{},best:null,pos:wi.lat!=null,nowx:0,imp:true};
   const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1])[0]?.[0]||'–';
-  const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n);
-  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${fmt(o.c/o.n)}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos"><button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button></td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
-  document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos]'))return;openWaterView(r.dataset.w)});
+  const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],'sv'));
+  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${(o.n?fmt(o.c/o.n):'–')}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos">${o.imp?`<button class="btn small" data-wipos="${esc(w)}">${o.pos?'Ändra':'Sätt plats'}</button>`:`<button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button>`}</td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
+  document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos],[data-wipos]'))return;openWaterView(r.dataset.w)});
+  document.querySelectorAll('#waterTable [data-wipos]').forEach(b=>b.onclick=()=>{const w=b.dataset.wipos;pinWater(w,wiPos(w),async pos=>{const rec=wiOf(w);if(!rec)return;const n=structuredClone(rec);if(pos){n.lat=pos.lat;n.lon=pos.lon}else{delete n.lat;delete n.lon}n.updatedAt=new Date().toISOString();await put('passes',n);all=all.filter(x=>x.id!==n.id).concat(n);refresh();render();autoSync()})});
+  if($('#wImport'))$('#wImport').onclick=openWaterImport;
   document.querySelectorAll('#waterTable [data-pos]').forEach(b=>b.onclick=()=>openWaterPos(b.dataset.pos));
 }
 function renderRegBox(){
@@ -3765,7 +3774,7 @@ function openMaskEdit(src,copy,fresh){
   sh.querySelector('[data-close]').onclick=()=>navBack();
   $('#eForm').onsubmit=e=>{e.preventDefault();saveMask()};
   $('#eSave').onclick=saveMask;
-  $('#e_water').onchange=()=>{const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=[...masks,...passes].filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}};
+  $('#e_water').onchange=()=>{const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=[...masks,...passes].filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}else{const q=wiPos(w);if(q)setPos(q.lat,q.lon,true,'auto')}};
   $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
@@ -4006,7 +4015,7 @@ function openEdit(src,opt={}){
   {let d0=$('#e_date').value;const de=$('#e_dateEnd'),sync=()=>{const d=$('#e_date').value;if(d&&(!de.value||de.value<=d0||de.value<d))de.value=d;d0=d};
     $('#e_date').addEventListener('change',sync);['pointerdown','focus'].forEach(t=>de.addEventListener(t,()=>{const d=$('#e_date').value;if(d&&(!de.value||de.value<d))de.value=d}))}
   ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches();renderLost()}));
-  $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}};
+  $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}else{const q=wiPos(w);if(q)setPos(q.lat,q.lon,true,'auto')}};
   $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
@@ -4648,17 +4657,100 @@ function fmSave(){if(!fmState)return;const S=fmState;
   ls.set('fd_fmlist',JSON.stringify({src:S.src,n:S.n,skip:S.skip,at:S.at||0,items:S.items.map(({date,time,lat,lon,name,gp})=>({date,time,lat,lon,name,...(gp?{gp}:{})}))}))}
 function fmLoad(){try{const j=JSON.parse(ls.get('fd_fmlist')||'null');if(j&&Array.isArray(j.items)&&j.items.length){fmState={...j,restored:true,clusters:fmCluster(j.items.map(x=>({...x})))}}}catch{}}
 /* Packar upp JPEG-filer ur en zip (som Google Foto ger när man laddar ner flera bilder). */
-async function unzipImages(file){
+/* ---------- Importera vatten: Google Maps (via Google Takeout), KML/KMZ, GeoJSON och GPX ---------- */
+const wiOf=w=>waterinfo.find(x=>normS(x.water)===normS(w));
+const wiPos=w=>{const r=wiOf(w);return r&&r.lat!=null?{lat:+r.lat,lon:+r.lon}:null};
+const SWE={lat:62.5,lon:16};
+const pinWater=(w,cur,done)=>openPos({pos:cur},{water:w},done,{title:'Var ligger '+(w||'vattnet')+'?',what:'vattnet ligger',gps:true,noSwim:true,center:SWE,zoom:5});
+/* Koordinater i en Google Maps-länk: !3d…!4d… (platsen), annars @lat,lon, /search/lat,lon eller q=lat,lon */
+function gmCoords(u){if(!u)return null;try{u=decodeURIComponent(String(u))}catch{u=String(u)}
+  const m=u.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||u.match(/[@/=:](-?\d{1,2}\.\d{3,}),\s*\+?(-?\d{1,3}\.\d{3,})/);if(!m)return null;
+  const lat=+m[1],lon=+m[2];return Math.abs(lat)<=90&&Math.abs(lon)<=180&&(lat||lon)?{lat:+lat.toFixed(6),lon:+lon.toFixed(6)}:null}
+function parseCsvText(t){const R=[];let row=[],f='',q=false;t=t.replace(/^\uFEFF/,'');
+  for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);R.push(row);row=[];f=''}else f+=c}
+  if(f||row.length){row.push(f);R.push(row)}return R}
+/* Läser en fil och ger platser [{name,lat,lon,note,list}] */
+async function placesFrom(name,blob){const ext=(name.match(/\.([a-z]+)$/i)||[])[1]?.toLowerCase(),list=name.split('/').pop().replace(/\.[^.]+$/,''),out=[];
+  if(ext==='zip'||ext==='kmz'){for(const x of await unzipFiles(blob,/\.(json|geojson|csv|kml|gpx)$/i)){if(/review|recension|kommentar|comment/i.test(x.name))continue;out.push(...await placesFrom(ext==='kmz'?list+'.kml':x.name,x.blob))}return out}
+  const txt=await blob.text();
+  if(ext==='json'||ext==='geojson'){let j;try{j=JSON.parse(txt)}catch{return out}
+    for(const f of j&&j.type==='FeatureCollection'?j.features||[]:[]){const pr=f.properties||{},c=f.geometry?.coordinates;
+      let pos=Array.isArray(c)&&(+c[0]||+c[1])?{lat:+(+c[1]).toFixed(6),lon:+(+c[0]).toFixed(6)}:null;pos=pos||gmCoords(pr.google_maps_url||pr['Google Maps URL']);
+      const nm=pr.location?.name||pr.Title||pr.title||pr.name||pr.Name||'';out.push({name:String(nm).trim(),...pos,note:pr.location?.address||'',list})}}
+  else if(ext==='csv'){const R=parseCsvText(txt).filter(r=>r.some(x=>x.trim()));if(!R.length)return out;const h=R[0].map(x=>x.trim().toLowerCase());
+    const col=(...k)=>h.findIndex(x=>k.includes(x)),hasH=col('title','titel','name','namn','url','webbadress')>=0;
+    let ni=col('title','titel','name','namn'),ui=col('url','webbadress','länk'),oi=col('note','anteckning','comment','kommentar');if(ni<0)ni=0;
+    for(const r of hasH?R.slice(1):R){const hi=ui>=0?ui:r.findIndex(x=>/^https?:/.test(x||'')),u=hi>=0?r.slice(hi).join(','):'';const pos=gmCoords(u);const nm=(r[ni]||'').trim();if(!nm&&!pos)continue;out.push({name:nm,...pos,note:(oi>=0?r[oi]:'')||'',list})}}
+  else if(ext==='kml'){const doc=new DOMParser().parseFromString(txt,'application/xml');
+    for(const pm of doc.getElementsByTagName('Placemark')){const nm=(pm.getElementsByTagName('name')[0]?.textContent||'').trim(),c=(pm.getElementsByTagName('coordinates')[0]?.textContent||'').trim().split(/\s+/)[0].split(',');
+      const pos=c.length>=2&&isFinite(+c[0])&&isFinite(+c[1])&&c[0]!==''?{lat:+(+c[1]).toFixed(6),lon:+(+c[0]).toFixed(6)}:null;out.push({name:nm,...pos,note:'',list})}}
+  else if(ext==='gpx'){for(const w of parseGpx(txt))if(w.kind==='wpt')out.push({name:w.name,lat:+w.lat.toFixed(6),lon:+w.lon.toFixed(6),note:'',list})}
+  return out}
+const GEO_KIND={LK:'sjö',LKS:'sjöar',LKN:'sjö',STM:'vattendrag',STMI:'vattendrag',RSV:'reservoar',PND:'damm',PNDS:'dammar',BAY:'vik',COVE:'vik',CHN:'kanal',CNL:'kanal',SD:'sund',INLT:'vik'};
+let wiState=null;
+function openWaterImport(){wiState={rows:[]};const d=$('#wiDlg');wiRender();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
+function wiExisting(){const m=new Map();for(const w of allWaters())m.set(normS(w),w);return m}
+function wiRender(){const d=$('#wiDlg'),S=wiState,ex=wiExisting();
+  for(const r of S.rows){r.exists=ex.get(normS(r.name))||null;if(r.exists)r.on=false}
+  const lists=[...new Set(S.rows.map(r=>r.list))],nOn=S.rows.filter(r=>r.on&&r.name.trim()).length,nEx=S.rows.filter(r=>r.exists).length;
+  const row=(r,i)=>{const pos=r.lat!=null?{lat:r.lat,lon:r.lon}:null;
+    return `<div class="wirow${r.exists?' wiex':''}" data-i="${i}"><input type="checkbox" data-wion aria-label="Ta med ${esc(r.name||'platsen')}"${r.on?' checked':''}${r.exists?' disabled':''}>
+      <div class="wimain"><input data-winame value="${esc(r.name)}" aria-label="Vattnets namn" placeholder="Namn saknas"${r.exists?' disabled':''}>
+      <div class="sub">${r.exists?`Finns redan i dagboken${normS(r.exists)===normS(r.name)&&r.exists!==r.name?' ('+esc(r.exists)+')':''}`:pos?`📍 ${posTxt(pos)}${r.posSrc?' ('+esc(r.posSrc)+')':''}${r.near?' · ligger nära '+esc(r.near):''}`:'Ingen position i filen'}</div>
+      ${r.exists?'':`<div class="wiact">${!pos?`<select data-wigeo aria-label="Position för ${esc(r.name)}"><option value="">${r.geo?'Utan position':'Söker förslag…'}</option>${(r.geo||[]).map((g,k)=>`<option value="${k}">${esc([g.name,GEO_KIND[g.feature_code],g.admin2,g.admin1,g.country_code!=='SE'?g.country:''].filter(Boolean).join(', '))}</option>`).join('')}<option value="map">Välj på kartan…</option></select>`:`<button type="button" class="btn small" data-wimap>Ändra på kartan</button>`}</div>`}</div></div>`};
+  $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Importera vatten</h2>
+    ${S.rows.length?'':`<p class="sub"><b>Från en lista i Google Maps:</b> gå till <a href="https://takeout.google.com/" target="_blank" rel="noopener">takeout.google.com</a>, tryck <i>Avmarkera alla</i>, kryssa i <b>Sparat</b> (dina listor) och <b>Maps (dina platser)</b> (stjärnmärkta platser) och skapa exporten. Välj sedan zip-filen här. En delad länk till listan går inte att läsa, eftersom appen inte har någon server.</p>
+    <p class="sub">KML/KMZ från Google My Maps, GeoJSON och GPX-filer går också.</p>`}
+    <div class="row"><label class="btn${S.rows.length?'':' primary'}">${S.rows.length?'Välj fler filer':'Välj fil'}<input type="file" id="wiFile" accept=".zip,.json,.geojson,.csv,.kml,.kmz,.gpx" multiple hidden></label><span class="sub" id="wiStatus">${esc(S.msg||'')}</span></div>
+    ${S.rows.length?`<p class="sub">${S.rows.length} platser${nEx?`, varav ${nEx} finns redan och läggs inte till`:''}. Vatten utan position kan du ge en plats nu eller senare under Vattendrag. Inget sparas förrän du trycker Lägg till.</p>
+      ${lists.map(l=>{const ix=S.rows.map((r,i)=>r.list===l?i:-1).filter(i=>i>=0);return `<div class="wigrp"><h3>${esc(l)} <span class="sub">(${ix.length})</span> <button type="button" class="btn small" data-wiall="${esc(l)}">Alla</button> <button type="button" class="btn small" data-winone="${esc(l)}">Inga</button></h3>${ix.map(i=>row(S.rows[i],i)).join('')}</div>`}).join('')}`:''}
+    <div class="row wbtns"><button type="button" class="btn" id="wiClose">${S.rows.length?'Avbryt':'Stäng'}</button>${S.rows.length?`<button type="button" class="btn primary" id="wiSave"${nOn?'':' disabled'}>Lägg till ${nOn} vatten</button>`:''}</div>`;
+  $('#wiClose').onclick=()=>d.close();
+  $('#wiFile').onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;S.msg='Läser…';$('#wiStatus').textContent=S.msg;
+    let L=[];try{for(const f of files)L.push(...await placesFrom(f.name,f))}catch(err){S.msg='Filen gick inte att läsa';wiRender();return}
+    const seen=new Set(S.rows.map(r=>normS(r.name)));let added=0;
+    for(const x of L){const k=normS(x.name);if(!k&&x.lat==null)continue;if(k&&seen.has(k)){const o=S.rows.find(r=>normS(r.name)===k);if(o&&o.lat==null&&x.lat!=null){o.lat=x.lat;o.lon=x.lon}continue}if(k)seen.add(k);
+      S.rows.push({name:x.name||'',lat:x.lat??null,lon:x.lon??null,list:x.list||'Fil',on:true,near:null});added++}
+    S.msg=added?'':(L.length?'Inga nya platser i filen':'Hittade inga platser i filen');wiNear();wiRender();wiGeo()};
+  if(!S.rows.length)return;
+  const rowOf=el=>S.rows[+el.closest('.wirow').dataset.i];
+  d.querySelectorAll('[data-wion]').forEach(b=>b.onchange=()=>{rowOf(b).on=b.checked;wiCount()});
+  d.querySelectorAll('[data-winame]').forEach(b=>b.onchange=()=>{rowOf(b).name=b.value.trim();wiRender()});
+  d.querySelectorAll('[data-wiall],[data-winone]').forEach(b=>b.onclick=()=>{const l=b.dataset.wiall??b.dataset.winone;for(const r of S.rows)if(r.list===l&&!r.exists)r.on=b.dataset.wiall!=null;wiRender()});
+  const pick=r=>pinWater(r.name,r.lat!=null?{lat:r.lat,lon:r.lon}:(r.geo&&r.geo[0]?{lat:r.geo[0].latitude,lon:r.geo[0].longitude}:null),pos=>{if(pos){r.lat=pos.lat;r.lon=pos.lon;r.posSrc='vald på kartan'}else{r.lat=r.lon=null;r.posSrc=null}wiNear();wiRender()});
+  d.querySelectorAll('[data-wigeo]').forEach(s=>s.onchange=()=>{const r=rowOf(s);if(s.value==='map'){s.value='';pick(r);return}const g=r.geo?.[+s.value];if(!g)return;r.lat=+(+g.latitude).toFixed(6);r.lon=+(+g.longitude).toFixed(6);r.posSrc='sökträff, kontrollera';wiNear();wiRender()});
+  d.querySelectorAll('[data-wimap]').forEach(b=>b.onclick=()=>pick(rowOf(b)));
+  $('#wiSave').onclick=wiSave}
+function wiCount(){const n=wiState.rows.filter(r=>r.on&&!r.exists&&r.name.trim()).length,b=$('#wiSave');if(b){b.textContent=`Lägg till ${n} vatten`;b.disabled=!n}}
+/* Platser nära ett vatten som redan finns (inom 300 m) kryssas ur, men kan kryssas i igen */
+function wiNear(){const known=allWaters().map(w=>({w,p:waterPos(w)})).filter(x=>x.p);
+  for(const r of wiState.rows){if(r.lat==null||r.exists){r.near=null;continue}const n=known.find(x=>distM(x.p,{lat:r.lat,lon:r.lon})<300);const was=r.near;r.near=n?n.w:null;if(r.near&&!was)r.on=false}}
+/* Förslag på position för platser som saknar den i filen. Användaren väljer själv, inget väljs automatiskt. */
+async function wiGeo(){const S=wiState;for(const r of S.rows){if(S!==wiState)return;if(r.geo||r.lat!=null||r.exists||!r.name)continue;
+  try{const j=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=sv&name='+encodeURIComponent(r.name))).json();
+    r.geo=(j.results||[]).sort((a,b)=>(b.country_code==='SE')-(a.country_code==='SE')||(!!GEO_KIND[b.feature_code])-(!!GEO_KIND[a.feature_code]))}catch{r.geo=[]}
+  if(wiIdle())wiRender()}
+  if(S===wiState&&wiIdle())wiRender()}
+const wiIdle=()=>{const a=document.activeElement;return $('#wiDlg').open&&!(a&&$('#wiDlg').contains(a)&&a.matches('[data-winame],select'))};
+async function wiSave(){const S=wiState,ex=wiExisting(),now=new Date().toISOString();let n=0;
+  for(const r of S.rows){const w=r.name.trim();if(!r.on||!w||ex.has(normS(w)))continue;ex.set(normS(w),w);
+    const rec={id:uid(),kind:'waterinfo',water:w,src:'import',createdAt:now,updatedAt:now};if(r.lat!=null){rec.lat=r.lat;rec.lon=r.lon}
+    await put('passes',rec);all.push(rec);n++}
+  refresh();$('#wiDlg').close();wiState=null;render();toast(n===1?'1 vatten lades till':n+' vatten lades till');autoSync()}
+async function unzipImages(file){return (await unzipFiles(file,/\.jpe?g$/i)).map(x=>new File([x.blob],x.name.split('/').pop(),{type:'image/jpeg'}))}
+/* Packar upp de filer i en zip vars namn matchar re. Ger [{name,blob}] med hela sökvägen i zip-filen. */
+async function unzipFiles(file,re){
   const buf=await file.arrayBuffer(),v=new DataView(buf),out=[];
   let e=buf.byteLength-22;while(e>=0&&v.getUint32(e,true)!==0x06054b50)e--;if(e<0)return out;
   let o=v.getUint32(e+16,true);const n=v.getUint16(e+10,true);
   for(let i=0;i<n&&v.getUint32(o,true)===0x02014b50;i++){
     const meth=v.getUint16(o+10,true),csz=v.getUint32(o+20,true),nl=v.getUint16(o+28,true),xl=v.getUint16(o+30,true),cl=v.getUint16(o+32,true),lo=v.getUint32(o+42,true);
     const name=new TextDecoder().decode(new Uint8Array(buf,o+46,nl));o+=46+nl+xl+cl;
-    if(!/\.jpe?g$/i.test(name)||name.startsWith('__MACOSX'))continue;
+    if(!re.test(name)||name.startsWith('__MACOSX'))continue;
     const start=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true),raw=new Blob([new Uint8Array(buf,start,csz)]);
     try{const blob=meth===0?raw:meth===8&&window.DecompressionStream?await new Response(raw.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob():null;
-      if(blob)out.push(new File([blob],name.split('/').pop(),{type:'image/jpeg'}))}catch{}
+      if(blob)out.push({name,blob})}catch{}
   }
   return out}
 /* Grupperar bilder till turer: samma tur om det gått kort tid sedan förra bilden och platsen stämmer. */

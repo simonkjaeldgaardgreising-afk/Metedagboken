@@ -153,6 +153,43 @@ const scenarios = {
     await page.mouse.click(5, 300); await W(200); check('tryck utanför stänger', await page.$eval('.tipbox', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Importera vatten från Google Maps'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await ctx.route(/geocoding-api\.open-meteo\.com/, r => r.fulfill({ json: { results: [
+      { name: 'Bysjön', feature_code: 'PPL', latitude: 59.1, longitude: 15.1, admin1: 'Örebro', country_code: 'SE' },
+      { name: 'Bysjön', feature_code: 'LK', latitude: 57.25, longitude: 14.75, admin2: 'Vetlanda', admin1: 'Jönköping', country_code: 'SE' } ] } }));
+    const csv = 'Title,Note,URL,Tags,Comment\n,,,,\n"Karpdammen",Bra nattfiske,https://www.google.com/maps/place/Karpdammen/@57.5,14.0,15z/data=!3m1!4b1!4m6!3m5!1s0x0:0x1!8m2!3d57.512345!4d14.054321,,\nBysjön,,https://www.google.com/maps/place/Bysj%C3%B6n/data=!4m2!3m1!1s0x465:0x9,,\nTestsjön,,https://www.google.com/maps/search/57.7,11.9,,\n';
+    const gj = JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [13.5, 56.25] }, properties: { location: { name: 'Gäddviken', address: 'Skåne' }, google_maps_url: 'x' } }] });
+    const rev = JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [12, 58] }, properties: { location: { name: 'Pizzerian' } } }] });
+    await tab(page, 'vatten'); await page.click('#wImport'); await W(200);
+    check('instruktion för Google Takeout', (await page.textContent('#wiBody')).includes('takeout.google.com'));
+    await page.setInputFiles('#wiFile', { name: 'takeout-123.zip', mimeType: 'application/zip', buffer: zipStored([['Takeout/Sparat/Karpvatten.csv', Buffer.from(csv)], ['Takeout/Maps (dina platser)/Sparade platser.json', Buffer.from(gj)], ['Takeout/Maps (dina platser)/Recensioner.json', Buffer.from(rev)]]) });
+    await W(1200);
+    const txt = await page.textContent('#wiBody');
+    check('listorna läses ur zip-filen', txt.includes('Karpvatten') && txt.includes('Sparade platser') && !txt.includes('Pizzerian'), txt.slice(0, 500));
+    check('koordinater ur länken', txt.includes('57.51235') && txt.includes('56.25'), txt.slice(0, 600));
+    check('befintligt vatten skapas inte', await page.isDisabled('.wirow:has([data-winame][value="Testsjön"]) [data-wion]') && txt.includes('Finns redan'));
+    const o = await page.$$eval('.wirow:has([data-winame][value="Bysjön"]) [data-wigeo] option', l => l.map(x => x.textContent));
+    check('sökförslag för plats utan koordinater, sjö först', o[0] === 'Utan position' && o[1].startsWith('Bysjön, sjö, Vetlanda'), o);
+    await page.selectOption('.wirow:has([data-winame][value="Bysjön"]) [data-wigeo]', '0'); await W(200);
+    check('vald sökträff märks', (await page.textContent('.wirow:has([data-winame][value="Bysjön"])')).includes('kontrollera'));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/wimport-m.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/wimport-d.png' }); }
+    check('knappen räknar vattnen', (await page.textContent('#wiSave')).includes('3 vatten'), await page.textContent('#wiSave'));
+    await page.click('#wiSave'); await W(600);
+    const wi = (await idbAll(page, 'passes')).filter(x => x.kind === 'waterinfo' && x.src === 'import');
+    check('vatten sparas med position', wi.length === 3 && wi.find(x => x.water === 'Karpdammen').lat === 57.512345 && wi.find(x => x.water === 'Bysjön').lat === 57.25, wi);
+    check('inget nytt Testsjön', !wi.some(x => x.water === 'Testsjön'));
+    check('vattnen syns under Vattendrag', await page.isVisible('#waterTable tr[data-w="Karpdammen"]') && (await page.textContent('#waterTable tr[data-w="Karpdammen"]')).includes('Ändra'));
+    await page.click('#wImport'); await page.setInputFiles('#wiFile', { name: 'lista.csv', mimeType: 'text/csv', buffer: Buffer.from(csv) }); await W(800);
+    check('importerat vatten skapas inte igen', await page.isDisabled('.wirow:has([data-winame][value="Karpdammen"]) [data-wion]'));
+    await page.click('#wiClose');
+    await page.click('#waterTable tr[data-w="Karpdammen"] td:first-child'); await W(400);
+    check('vattenvyn öppnas utan pass', (await page.textContent('#viewSheet h2')) === 'Karpdammen');
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Karpdammen'); await page.dispatchEvent('#e_water', 'change'); await W(300);
+    check('nytt pass får vattnets position', (await page.inputValue('#e_lat')).startsWith('57.51'), await page.inputValue('#e_lat'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vattendrag, swims och nyckeltal'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);
@@ -1839,6 +1876,10 @@ const scenarios = {
     await page.goBack(); await W(300);
     const before = calls; await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testfjorden"] td:first-child'); await W(1000);
     check('arkivet sparas lokalt, ingen ny hämtning', calls === before, [before, calls]);
+    await page.click('#viewSheet [data-close]'); await W(300); await tab(page, 'stats'); await page.selectOption('#swater', 'Testfjorden'); await W(500);
+    const sv = await page.textContent('.factors');
+    check('vattenstånd i statistiken', /Vattenstånd \(kust\)[\s\S]*Lågt[\s\S]*Högt/.test(sv) && sv.includes('Vattenståndet inför passet'), sv.match(/Vattenstånd[\s\S]{0,200}/)?.[0]);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => [...document.querySelectorAll('.factor h3')].find(h => h.textContent.startsWith('Vattenstånd'))?.scrollIntoView({ block: 'center' })); await W(300); await page.screenshot({ path: process.env.SHOT + '/kust-stats.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
     if (process.env.SHOT) { await page.evaluate(() => document.querySelector('#wvSea')?.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/kust-vatten.png' }); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },

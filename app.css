@@ -902,3 +902,11 @@ tr[data-tip]:focus{outline:none}
 .homelink:hover h1{opacity:.85}
 #fmDlg.fmdrop{outline:3px dashed var(--acc,#ff8a3d);outline-offset:-8px}
 nav.tabs a{display:inline-block;text-decoration:none}
+.wigrp h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px;margin:14px 0 6px}
+.wirow{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.wirow>input[type=checkbox]{width:22px;height:22px;margin-top:8px;flex:0 0 auto}
+.wimain{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.wimain [data-winame]{font:inherit;font-weight:600;padding:6px 8px}
+.wimain .sub{margin:0}
+.wiact select{max-width:100%}
+.wirow.wiex{opacity:.55}
