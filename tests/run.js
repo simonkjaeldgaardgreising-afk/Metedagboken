@@ -250,6 +250,20 @@ const scenarios = {
     check('trasig fil skrivs inte över', jf.body.toString() === '{trasig' && drive.writes === w0);
     check('inga sidfel', !A.page.errors.length && !B.page.errors.length, [...A.page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
   },
+  async 'Synk under ifyllning tar inte bort bilderna i formuläret'(b, base) {
+    const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
+    await page.click('#syncPill'); await W(2500);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Bildsjön');
+    await page.setInputFiles('#ePhotos', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }]); await W(1500);
+    const ids = await page.$$eval('#photoList img[data-photo]', l => l.map(i => i.dataset.photo));
+    await page.evaluate(() => document.getElementById('syncPill').click()); await W(3000);
+    const stored = (await idbAll(page, 'photos')).map(x => x.id);
+    check('bilderna finns kvar i lagret efter synk', ids.length === 2 && ids.every(id => stored.includes(id)), [ids, stored.length]);
+    check('bilderna syns fortfarande i formuläret', await page.$$eval('#editSheet img[data-photo]', l => l.length > 0 && l.every(i => i.src.startsWith('blob:') && i.style.visibility !== 'hidden')));
+    await page.click('#eSave'); await W(2500);
+    check('bilderna sparas med passet', (await idbAll(page, 'passes')).some(p => p.water === 'Bildsjön' && [...(p.photos || []), ...(p.catches || []).flatMap(c => c.photos || (c.photo ? [c.photo] : []))].length === 2));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Offline'(b, base) {
     const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
     await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(700);

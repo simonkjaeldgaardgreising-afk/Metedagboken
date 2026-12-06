@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08x',punkter:['Rättat: bilder i ett pass som du höll på att fylla i kunde bli tomma efter en stund. Synken städade bort dem eftersom passet inte var sparat än. Bilderna fanns kvar när passet sparades, men nu syns de hela tiden.']},
   {id:'2026-12-08w',punkter:['Statistiken kan begränsas till fiskar av en viss storlek. Välj vikt, längd eller omkrets och skriv ett intervall, till exempel 3–4 kg eller bara från 10 kg. Då visar all statistik vad som ger just de fiskarna. Fiskar utan vikt (eller längd) räknas inte med när filtret är på.']},
   {id:'2026-12-08v',punkter:['Tryck på Metedagboken uppe till vänster för att komma till startsidan.']},
   {id:'2026-12-08u',punkter:['Sortera passlistan på tyngsta fisk, längsta fisk, längsta pass och kortaste pass. Bra för att hitta felskrivna vikter eller datum.','Varning när en vikt eller längd ser felskriven ut, till exempel gram i stället för kilo eller en ovanligt tung fisk för arten. Värdet sparas ändå som du skrev.']},
@@ -210,7 +211,13 @@ const del=(s,k)=>tx(s,'readwrite',st=>st.delete(k));
 const getOne=(s,k)=>tx(s,'readonly',st=>st.get(k));
 const getKeys=s=>tx(s,'readonly',st=>st.getAllKeys());
 const urlCache=new Map();
-async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
+async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id)||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
+/* Bilder som används av ett öppet formulär eller ett sparat utkast men inte finns i något sparat pass än.
+   Synkens städning får inte ta bort dem, annars blir bilderna i formuläret tomma. */
+function busyBlobIds(){const s=new Set();
+  if(E){for(const id of E.newBlobs?.keys()||[])s.add(id);for(const id of E.swimBlobs?.keys()||[])s.add(id);if(E.p){try{for(const id of blobIds(E.p))s.add(id)}catch{}}for(const id of E.passDraft?.blobIds||[])s.add(id)}
+  try{const d=JSON.parse(ls.get('fd_draft')||'null');for(const id of d?.blobIds||[])s.add(id)}catch{}
+  return s}
 async function hydrateImgs(root){for(const img of root.querySelectorAll('img[data-photo]')){const u=await photoURL(img.dataset.photo);if(u)img.src=u;else img.style.visibility='hidden'}}
 async function shrink(file,max=1800,q=.84){
   const bmp=await createImageBitmap(file,{imageOrientation:'from-image'}).catch(()=>null);
@@ -4449,7 +4456,8 @@ async function sync(){
       for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f)}
       const down=[...needed].filter(id=>!localIds.has(id)&&byName.has('photo-'+id+'.jpg'));
       for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b})}
-      for(const id of localIds)if(!needed.has(id)&&!all.some(p=>p.sample&&blobIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
+      const busy=busyBlobIds();
+      for(const id of localIds)if(!needed.has(id)&&!busy.has(id)&&!all.some(p=>p.sample&&blobIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
       if(pushNeeded){
         syncMsg='Sparar dagboken…';syncUI();
         const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});
