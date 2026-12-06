@@ -910,3 +910,5 @@ nav.tabs a{display:inline-block;text-decoration:none}
 .wimain .sub{margin:0}
 .wiact select{max-width:100%}
 .wirow.wiex{opacity:.55}
+.nwl{display:flex;flex-direction:column;gap:4px;font-weight:600;margin:8px 0}
+.nwl input{font:inherit;padding:10px}

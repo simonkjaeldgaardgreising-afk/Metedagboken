@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-09c',punkter:['Vattenstånd vid kusten och vattenföring i rinnande vatten finns nu med under Vad ger fisk? i statistiken: andel pass med fisk vid lågt, normalt och högt vatten, och om det steg eller sjönk inför passet.','Importera vatten (under Vattendrag): ta in dina sparade platser och listor från Google Maps via Google Takeout, eller KML/KMZ från My Maps, GeoJSON och GPX. Vatten som redan finns skapas inte igen. Saknas positionen i filen kan du välja bland sökträffar eller sätta platsen på kartan.']},
+  {id:'2026-12-09d',punkter:['+ Nytt vatten under Vattendrag: lägg upp ett vatten med namn och plats utan att registrera ett pass. Swim lägger du sedan till inne i vattnet med + Nytt swim.']},
+{id:'2026-12-09c',punkter:['Vattenstånd vid kusten och vattenföring i rinnande vatten finns nu med under Vad ger fisk? i statistiken: andel pass med fisk vid lågt, normalt och högt vatten, och om det steg eller sjönk inför passet.','Importera vatten (under Vattendrag): ta in dina sparade platser och listor från Google Maps via Google Takeout, eller KML/KMZ från My Maps, GeoJSON och GPX. Vatten som redan finns skapas inte igen. Saknas positionen i filen kan du välja bland sökträffar eller sätta platsen på kartan.']},
 {id:'2026-12-09b',punkter:['Byter du swim under passet kan du sätta en nål för det nya swimmet direkt: där du står eller på kartan. Det går både i live-läget och i passformuläret, även för swim som inte fanns förut.']},
 {id:'2026-12-09a',punkter:['Menyflikarna går att öppna i en ny webbläsarflik med högerklick eller Ctrl-klick (Cmd-klick på Mac).']},
 {id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
@@ -2207,6 +2208,7 @@ function renderWaters(){
   document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos],[data-wipos]'))return;openWaterView(r.dataset.w)});
   document.querySelectorAll('#waterTable [data-wipos]').forEach(b=>b.onclick=()=>{const w=b.dataset.wipos;pinWater(w,wiPos(w),async pos=>{const rec=wiOf(w);if(!rec)return;const n=structuredClone(rec);if(pos){n.lat=pos.lat;n.lon=pos.lon}else{delete n.lat;delete n.lon}n.updatedAt=new Date().toISOString();await put('passes',n);all=all.filter(x=>x.id!==n.id).concat(n);refresh();render();autoSync()})});
   if($('#wImport'))$('#wImport').onclick=openWaterImport;
+  if($('#wNew'))$('#wNew').onclick=openNewWater;
   document.querySelectorAll('#waterTable [data-pos]').forEach(b=>b.onclick=()=>openWaterPos(b.dataset.pos));
 }
 function renderRegBox(){
@@ -4733,6 +4735,22 @@ async function wiGeo(){const S=wiState;for(const r of S.rows){if(S!==wiState)ret
   if(wiIdle())wiRender()}
   if(S===wiState&&wiIdle())wiRender()}
 const wiIdle=()=>{const a=document.activeElement;return $('#wiDlg').open&&!(a&&$('#wiDlg').contains(a)&&a.matches('[data-winame],select'))};
+/* Nytt vatten direkt under Vattendrag: namn och valfri plats. Sparas som waterinfo (src 'import') så att det syns utan pass. */
+function openNewWater(){const d=$('#wiDlg');let pos=null;wiState=null;
+  $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Nytt vatten</h2>
+    <label class="nwl">Namn<input id="nwName" placeholder="t.ex. Karpdammen" autocomplete="off"></label>
+    <p class="sub" id="nwMsg"></p>
+    <div class="row"><button type="button" class="btn" id="nwPos">📍 Sätt plats på kartan</button><span class="sub" id="nwPosTxt">Platsen är valfri, men behövs för väder.</span></div>
+    <p class="sub">Swim lägger du till inne i vattnet med + Nytt swim.</p>
+    <div class="row wbtns"><button type="button" class="btn" id="nwCancel">Avbryt</button><button type="button" class="btn primary" id="nwSave" disabled>Spara</button></div>`;
+  const chk=()=>{const n=$('#nwName').value.trim(),ex=n&&wiExisting().get(normS(n));$('#nwMsg').textContent=ex?`${ex} finns redan.`:'';$('#nwSave').disabled=!n||!!ex};
+  $('#nwName').oninput=chk;
+  $('#nwPos').onclick=()=>pinWater($('#nwName').value.trim(),pos,np=>{pos=np||null;$('#nwPosTxt').textContent=pos?'📍 '+posTxt(pos):'Platsen är valfri, men behövs för väder.';$('#nwPos').textContent=pos?'📍 Ändra plats':'📍 Sätt plats på kartan'});
+  $('#nwCancel').onclick=()=>d.close();
+  $('#nwSave').onclick=async()=>{chk();if($('#nwSave').disabled)return;const w=$('#nwName').value.trim(),now=new Date().toISOString();
+    const rec={id:uid(),kind:'waterinfo',water:w,src:'import',createdAt:now,updatedAt:now};if(pos){rec.lat=pos.lat;rec.lon=pos.lon}
+    await put('passes',rec);all.push(rec);refresh();d.close();render();toast(w+' lades till');autoSync();openWaterView(w)};
+  if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}setTimeout(()=>$('#nwName')?.focus(),50)}
 async function wiSave(){const S=wiState,ex=wiExisting(),now=new Date().toISOString();let n=0;
   for(const r of S.rows){const w=r.name.trim();if(!r.on||!w||ex.has(normS(w)))continue;ex.set(normS(w),w);
     const rec={id:uid(),kind:'waterinfo',water:w,src:'import',createdAt:now,updatedAt:now};if(r.lat!=null){rec.lat=r.lat;rec.lon=r.lon}

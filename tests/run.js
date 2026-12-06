@@ -188,6 +188,19 @@ const scenarios = {
     await page.click('#viewSheet [data-close]'); await W(300);
     await page.click('#newBtn'); await page.fill('#e_water', 'Karpdammen'); await page.dispatchEvent('#e_water', 'change'); await W(300);
     check('nytt pass får vattnets position', (await page.inputValue('#e_lat')).startsWith('57.51'), await page.inputValue('#e_lat'));
+    page.on('dialog', d => d.accept()); await page.click('#editSheet [data-close]'); await W(400);
+    await tab(page, 'vatten'); await page.click('#wNew'); await W(200);
+    await page.fill('#nwName', 'testsjön'); await W(100);
+    check('nytt vatten: namnet finns redan', await page.isDisabled('#nwSave') && (await page.textContent('#nwMsg')).includes('Testsjön finns redan'));
+    await page.fill('#nwName', 'Gölen'); await page.click('#nwPos'); await W(400);
+    await page.fill('#posIn', '58.1, 15.2'); await page.click('#posUse'); await page.click('#posSave'); await W(200);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/nyttvatten.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    await page.click('#nwSave'); await W(600);
+    check('nytt vatten öppnas', (await page.textContent('#viewSheet h2')) === 'Gölen');
+    const g = (await idbAll(page, 'passes')).find(x => x.kind === 'waterinfo' && x.water === 'Gölen');
+    check('nytt vatten sparas med plats', g && g.lat === 58.1 && g.lon === 15.2, g);
+    await page.click('#wvNewSwim'); await W(400); await page.fill('#sw_name', 'Bryggan'); await page.click('#eSave'); await W(600);
+    check('swim i det nya vattnet', (await idbAll(page, 'passes')).some(x => x.kind === 'swim' && x.water === 'Gölen' && x.name === 'Bryggan'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Vattendrag, swims och nyckeltal'(b, base) {
