@@ -39,7 +39,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-08y)
+## Läget nu (version 2026-12-08z)
+- Dra och släpp i `#fmDlg` (klass `.fmdrop` under dragningen): `dropFiles(ents)` går igenom mappar rekursivt via `webkitGetAsEntry`/`readEntries`; jpg, RAW och zip (bara släppt direkt). Flera mappar en i taget slås ihop av `fmSet`.
 - RAW i Hitta saknade pass: `RAW_EXT`/`isRaw`, `exifInfo` läser även TIFF-baserade RAW (`tiffMagic`, 256 kB och sedan 2 MB) och RAF (`rafJpeg`: JPEG med EXIF på offset 84/88). `rawPreview(file)` går igenom IFD-kedjan och SubIFD (0x14A) och tar största JPEG (0x201/0x202 eller komprimering 6), plus orientering 0x112. `fmFileJpeg(it)` ger visbar JPEG (förminskad, rättvänd, cache `it.jpg`) och används av `fmImgUrl` och `fmAddPhotos`. CR3 räknas i `skip.cr3` och stöds inte. RAW+JPEG med samma namn och tid räknas en gång (JPEG behålls).
 - Välj mapp: `#fmDir` (`webkitdirectory`, inte på iPhone/iPad), bara jpg och RAW tas med.
 - Lightroom Classic-katalogen (.lrcat, SQLite) är utredd men inte byggd (kräver sql.js).

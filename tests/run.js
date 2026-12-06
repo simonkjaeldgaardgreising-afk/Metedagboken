@@ -955,6 +955,13 @@ const scenarios = {
     await page.setInputFiles('#fmDir', dir); await W(1500);
     const txt = await page.textContent('#fmBody');
     check('mapp med undermappar läses, RAW+JPEG räknas en gång', txt.includes('5 bilder lästa') && txt.includes('3 turer') && txt.includes('15 aug 2023') && txt.includes('1 CR3-filer stöds inte än'), txt.slice(0, 400));
+    { const dir2 = fs.mkdtempSync(path.join(os.tmpdir(), 'mdb-raw2-')); fs.writeFileSync(path.join(dir2, 'DSC_0100.NEF'), rawTiff('2022-05-20T08:00', 59.3, 18.0, wide, 1));
+      await page.setInputFiles('#fmDir', dir2); await W(1200); const t2 = await page.textContent('#fmBody');
+      check('nästa mapp läggs till i listan', t2.includes('4 turer') && t2.includes('20 maj 2022'), t2.match(/\d+ bilder lästa[^.]*/)?.[0]); fs.rmSync(dir2, { recursive: true, force: true }); }
+    { const b64 = jpgExif('2021-04-10T10:00', 57.7, 12.0).toString('base64');
+      await page.evaluate(b64 => { const u = Uint8Array.from(atob(b64), c => c.charCodeAt(0)), dt = new DataTransfer(); dt.items.add(new File([u], 'slappt.jpg', { type: 'image/jpeg' }));
+        const d = document.getElementById('fmDlg'); d.dispatchEvent(new DragEvent('dragover', { dataTransfer: dt, bubbles: true, cancelable: true })); d.dispatchEvent(new DragEvent('drop', { dataTransfer: dt, bubbles: true, cancelable: true })); }, b64);
+      await W(1200); check('släppta filer läggs till', (await page.textContent('#fmBody')).includes('10 apr 2021')); }
     check('RAW ger tid och plats', /1 jun 2023 kl 06:10–07:40[\s\S]*2 bilder/.test(txt), txt.slice(0, 600));
     const card = page.locator('.fmcard', { hasText: '1 jun 2023' });
     await card.locator('img').first().scrollIntoViewIfNeeded(); await W(800);
@@ -1059,6 +1066,7 @@ const scenarios = {
     const g = await page.textContent('#fmBody');
     const gc = async () => { for (const c of await page.$$('.fmcard')) if ((await c.innerText()).includes('15 jun 2023')) return c; return null; };
     check('Google Foto: bara bilder med kamera används, läggs till i listan', !!(await gc()) && (await (await gc()).innerText()).includes('1 bild · plats saknas') && (await page.$$('.fmcard')).length === 2, g.slice(0, 900));
+    await (await gc()).scrollIntoViewIfNeeded(); await W(800);
     check('Google Foto: miniatyr hämtas', !!(await (await gc()).$('img[src^="blob:"]')));
     await page.reload(); await W(800);
     await tab(page, 'sync'); await page.click('#findMissing'); await W(400);

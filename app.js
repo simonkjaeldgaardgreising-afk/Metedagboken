@@ -25,6 +25,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-08z',punkter:['Hitta saknade pass: välj flera mappar en i taget, de läggs till i listan. På datorn kan du också dra flera mappar och bilder till rutan på en gång.']},
   {id:'2026-12-08y',punkter:['Hitta saknade pass läser RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). Tid, plats och förhandsbild tas ur filen. Finns samma bild som både RAW och JPEG räknas den en gång.','Välj en hel mapp med undermappar i Hitta saknade pass, på datorn.']},
   {id:'2026-12-08x',punkter:['Rättat: bilder i ett pass som du höll på att fylla i kunde bli tomma efter en stund. Synken städade bort dem eftersom passet inte var sparat än. Bilderna fanns kvar när passet sparades, men nu syns de hela tiden.']},
   {id:'2026-12-08w',punkter:['Statistiken kan begränsas till fiskar av en viss storlek. Välj vikt, längd eller omkrets och skriv ett intervall, till exempel 3–4 kg eller bara från 10 kg. Då visar all statistik vad som ger just de fiskarna. Fiskar utan vikt (eller längd) räknas inte med när filtret är på.']},
@@ -4727,7 +4728,7 @@ function fmRender(){
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
     <p>Välj bilder från dina fisketurer, så letar appen efter turer som saknar pass. Inget skapas av sig självt: du ser förslagen och väljer själv.</p>
     <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip,.nef,.nrw,.cr2,.arw,.srf,.sr2,.dng,.orf,.rw2,.pef,.raf,.3fr,.erf,.kdc,.mrw,.srw,.iiq" multiple hidden></label>${'webkitdirectory' in document.createElement('input')&&!/iPhone|iPad|iPod/.test(navigator.userAgent)?'<label class="btn">Välj en mapp<input type="file" id="fmDir" webkitdirectory multiple hidden></label>':''}${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
-    <p class="sub"><b>Bildfiler</b> ger både tid och plats, även RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). <b>Välj en mapp</b> tar med alla bilder i mappen och dess undermappar. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
+    <p class="sub"><b>Bildfiler</b> ger både tid och plats, även RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). <b>Välj en mapp</b> tar med alla bilder i mappen och dess undermappar. Välj fler mappar en i taget, de läggs till i listan. Du kan också dra flera mappar och bilder hit på en gång. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
     <p class="sub">Bara kamerans tagningstid används. Bilder utan den, som skärmdumpar och bilder som skickats via Messenger eller WhatsApp, hoppas över så att de inte ger fel datum.</p>
     <p class="sub" id="fmStatus" aria-live="polite"></p>`;
   if(!S){b.innerHTML=intro;fmBind();return}
@@ -4765,9 +4766,23 @@ function fmRender(){
   b.querySelectorAll('[data-fmmask]').forEach(x=>x.onclick=()=>fmMask(S.clusters[+x.dataset.fmmask]));
   b.querySelectorAll('[data-fmadd]').forEach(x=>x.onclick=()=>fmAddTo(S.clusters[+x.dataset.fmadd],x.dataset.pid));
 }
+/* Går igenom släppta mappar rekursivt (zip tas bara med om den släpps direkt, inte inne i en mapp) */
+async function dropFiles(ents){const out=[];
+  const walk=async(en,top)=>{if(en.isFile){const f=await new Promise((res,rej)=>en.file(res,rej));if(top||!/\.zip$/i.test(f.name))out.push(f)}
+    else if(en.isDirectory){const rd=en.createReader();for(;;){const L=await new Promise((res,rej)=>rd.readEntries(res,rej));if(!L.length)break;for(const x of L)await walk(x,false)}}};
+  for(const en of ents)await walk(en,true);return out}
 function fmBind(){
   const f=$('#fmFiles');if(f)f.onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;
     try{const r=await fmFromFiles(files);fmSet(r)}catch(err){$('#fmStatus').innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}};
+  /* Dra och släpp: flera mappar (med undermappar) och filer på en gång */
+  const dlg=$('#fmDlg');if(dlg&&!dlg._drop){dlg._drop=true;
+    dlg.addEventListener('dragover',e=>{if([...e.dataTransfer.types].includes('Files')){e.preventDefault();dlg.classList.add('fmdrop')}});
+    dlg.addEventListener('dragleave',e=>{if(e.target===dlg)dlg.classList.remove('fmdrop')});
+    dlg.addEventListener('drop',async e=>{e.preventDefault();dlg.classList.remove('fmdrop');const st=$('#fmStatus');
+      const ents=[...e.dataTransfer.items].map(i=>i.webkitGetAsEntry&&i.webkitGetAsEntry()).filter(Boolean),loose=ents.length?[]:[...e.dataTransfer.files];
+      try{if(st)st.textContent='Letar efter bilder i mapparna…';const files=[...loose,...await dropFiles(ents)].filter(x=>/\.(jpe?g|zip)$/i.test(x.name)||isRaw(x));
+        if(!files.length){if(st)st.textContent='Inga bilder hittades.';return}
+        fmSet(await fmFromFiles(files))}catch(err){if(st)st.innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}})}
   /* Hel mapp med undermappar: bara bildfiler tas med (inte zip, sidofiler och liknande) */
   const fd=$('#fmDir');if(fd)fd.onchange=async e=>{const files=[...e.target.files].filter(x=>/\.(jpe?g)$/i.test(x.name)||isRaw(x));e.target.value='';
     if(!files.length){$('#fmStatus').textContent='Inga bilder i mappen.';return}

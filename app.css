@@ -899,3 +899,4 @@ tr[data-tip]:focus{outline:none}
 .catchrow .wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-radius:8px;background:rgba(255,170,60,.14);border:1px solid rgba(255,170,60,.5);font-size:14px}
 .homelink{color:inherit;text-decoration:none;display:block}
 .homelink:hover h1{opacity:.85}
+#fmDlg.fmdrop{outline:3px dashed var(--acc,#ff8a3d);outline-offset:-8px}
