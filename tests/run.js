@@ -938,6 +938,13 @@ const scenarios = {
     check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Bakåt ur passformuläret mitt i en ändring'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.click('#newBtn'); await W(300); await page.fill('#e_water', 'Testsjön');
+    await page.goBack(); await W(300);
+    await page.evaluate(() => { const i = document.querySelector('#e_water'); i?.dispatchEvent(new Event('input', { bubbles: true })); i?.dispatchEvent(new Event('change', { bubbles: true })); }); await W(300);
+    check('inga sidfel efter stängt formulär', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Menyflikarna går att öppna i ny flik'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     const href = await page.getAttribute('nav.tabs [data-tab=stats]', 'href');

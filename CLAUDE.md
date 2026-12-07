@@ -39,7 +39,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-09f)
+## Läget nu (version 2026-12-09g)
+- `#editSheet` har change/input-lyssnare i capture-fasen som stoppar händelser när `E` är null (fält som ändrats när formuläret stängs med bakåt gav sidfel). `knownPlaces` tar med `waterinfo` med position (importerade/nya vatten). `navPts` tar med `seen`-händelser med `pos`.
 - Statistik för sedda fiskar: `seenStatsHtml(L,sp,mini)` efter Landade och tappade i statistiken och kort i vattenvyn. Bara pass med `seen`-händelser; KPI sedda/följare/fångade på samma pass, Vad du såg (per `kind`), Följare per bete (följarnas bete mot fångade på samma bete i pass med följare), När fisken syntes (4-timmarsblock). Sedd fisk har `bait` (formulärets `[data-s=bait]`; live och formulär tar bete och spö från ett ensamt spö).
 - Sedd fisk: händelse `type:'seen'` i `p.events` med `kind` (nycklar i `SEEN_KINDS`), `species`, `n` (antal, bara om >1), `note`, `spot`; text `seenTxt`. Av/på `prefs.seen` (Inställningar → Under passet, standard av). `seenOn(p)` = inställningen eller passet har sedda. Live: knappen `data-ev=seen`, panelen `.seenpanel` (`liveSeen`, `[data-lsk]`, `[data-lss]`, `[data-lsn]`, `#lsDone`, `#lsSkip`, stängs efter 45 s med `liveSeenTimer`). Formuläret: `renderSeen` (`#seenList`, `.lostrow.seenrow` med `[data-s=…]`, `#eAddSeen`, `[data-srmf]`), läses i `collect`. Ingen uppskattad storlek (bara observation).
 - + Nytt vatten (`#wNew`, `openNewWater` i `#wiDlg`): namn (stoppas om det finns), valfri plats via `pinWater`, sparas som `waterinfo` med `src:'import'` och öppnar vattenvyn (där `#wvNewSwim` finns).

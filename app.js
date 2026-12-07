@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-09f',punkter:['Statistik över sedda fiskar: hur många du sett, hur många följare, vad du såg, när fisken syntes och följare per bete jämfört med fångade fiskar. Visas när du loggat sedda fiskar.','Sedd fisk har fått ett betesfält. Med ett enda spö fylls betet i av sig självt.']},
+  {id:'2026-12-09g',punkter:['Importerade och nya vatten syns bland tidigare platser på kartan när du registrerar ett pass, och i Hitta tillbaka.','Positioner för sedda fiskar (båt och is) syns i Hitta tillbaka.','Rättat: att gå bakåt ur passformuläret mitt i en ändring kunde ge fel i bakgrunden.']},
+{id:'2026-12-09f',punkter:['Statistik över sedda fiskar: hur många du sett, hur många följare, vad du såg, när fisken syntes och följare per bete jämfört med fångade fiskar. Visas när du loggat sedda fiskar.','Sedd fisk har fått ett betesfält. Med ett enda spö fylls betet i av sig självt.']},
 {id:'2026-12-09e',punkter:['Sedd fisk: logga fisk du ser men inte fångar, som följare, hopp, bubblor eller fisk i ytan, med art och antal. Slå på det under Inställningar → Under passet. Då får du en knapp i live-läget och + Sedd fisk i passformuläret.']},
 {id:'2026-12-09d',punkter:['+ Nytt vatten under Vattendrag: lägg upp ett vatten med namn och plats utan att registrera ett pass. Swim lägger du sedan till inne i vattnet med + Nytt swim.']},
 {id:'2026-12-09c',punkter:['Vattenstånd vid kusten och vattenföring i rinnande vatten finns nu med under Vad ger fisk? i statistiken: andel pass med fisk vid lågt, normalt och högt vatten, och om det steg eller sjönk inför passet.','Importera vatten (under Vattendrag): ta in dina sparade platser och listor från Google Maps via Google Takeout, eller KML/KMZ från My Maps, GeoJSON och GPX. Vatten som redan finns skapas inte igen. Saknas positionen i filen kan du välja bland sökträffar eller sätta platsen på kartan.']},
@@ -1435,7 +1436,7 @@ function navPts(water){
   const ws=water?[water]:[...new Set(passes.map(p=>p.water).filter(Boolean))];
   const L=[];
   for(const w of ws){L.push(...baitPlaces(w,'',null).map(x=>({...x,water:w})));
-    for(const p of passes)if(normS(p.water)===normS(w))for(const e of p.events||[])if(e.pos&&e.pos.lat!=null&&['run','lost','note','mask'].includes(e.type))
+    for(const p of passes)if(normS(p.water)===normS(w))for(const e of p.events||[])if(e.pos&&e.pos.lat!=null&&['run','lost','note','mask','seen'].includes(e.type))
       L.push({lat:+e.pos.lat,lon:+e.pos.lon,date:e.date||p.date,spot:p.spot||'',water:w,label:`${e.date||p.date} ${EV[e.type]?.[1]||''}${e.rod&&rodName(p,e.rod)?' · '+rodName(p,e.rod):''}`,kind:'run'})}
   const W=new Set(ws.map(normS));
   L.push(...knownPlaces().filter(x=>W.has(normS(x.water))));
@@ -1531,6 +1532,7 @@ function knownPlaces(){
   const L=[];
   for(const s of swims)if(s.lat!=null)L.push({lat:+s.lat,lon:+s.lon,water:s.water,spot:s.name,label:`${s.name} (${s.water})`,kind:'swim',date:'9999'});
   for(const p of passes)if(p.lat!=null&&!p.sample)L.push({lat:+p.lat,lon:+p.lon,water:p.water,spot:p.spot||'',label:`${p.water}${p.spot?' · '+p.spot:''}`,kind:'pass',date:p.date});
+  for(const w of waterinfo)if(w.lat!=null&&w.water)L.push({lat:+w.lat,lon:+w.lon,water:w.water,spot:'',label:w.water,kind:'pass',date:''});
   return dedupePts(L,25)}
 const ptColor=k=>({swim:'#2f7d32',fisk:'#ff7a1f','spö':'#4dabf7','mäsk':'#c08a3e',pass:'#4dabf7'})[k]||'#4dabf7';
 function addPtDots(m,pts,onPick){return pts.map(x=>{const mk=L.circleMarker([x.lat,x.lon],{radius:6,color:'#fff',weight:1.5,fillColor:ptColor(x.kind),fillOpacity:.9,bubblingMouseEvents:false}).addTo(m);
@@ -3983,6 +3985,8 @@ function closeSheets(){const fm=E&&E.fromFm;if(fm)setTimeout(openFindMissing,350
 
 /* ---------- editor ---------- */
 let E=null,map=null,marker=null;
+/* Ett fält kan skicka change/input efter att formuläret stängts (bakåt i mobilen medan fältet var ändrat). Då finns inget E, så händelsen stoppas här. */
+for(const ty of ['change','input'])$('#editSheet').addEventListener(ty,e=>{if(!E)e.stopPropagation()},true);
 /* Utkast: passformuläret sparas löpande i localStorage (fd_draft) så att inget försvinner om sidan laddas om,
    t.ex. när telefonen stänger appen i bakgrunden eller en ny version laddas. Nya bilder sparas direkt i IndexedDB. */
 let draftT=null;
