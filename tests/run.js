@@ -1200,6 +1200,8 @@ const scenarios = {
     check('sedd fisk i loggen', (await page.textContent('.livelog')).includes('Sedd fisk: Följare, Karp, 3 st'), await page.textContent('.livelog'));
     await page.click('#liveEnd'); await W(600);
     check('sedd fisk i formuläret', (await page.inputValue('.seenrow [data-s=kind]')) === 'folj' && (await page.inputValue('.seenrow [data-s=n]')) === '3');
+    await page.locator('.seenrow').first().locator('[data-s=bait]').fill('Spinner 3');
+    await page.click('#eAddCatch'); await W(100); { const c = page.locator('.catchrow').last(); await c.locator('[data-k=species]').fill('Gädda'); await c.locator('[data-k=weight]').fill('4'); await c.locator('[data-k=bait]').fill('Spinner 3'); }
     await page.click('#eAddSeen'); await W(100);
     const r = page.locator('.seenrow').last(); await r.locator('[data-s=time]').fill('05:30'); await r.locator('[data-s=kind]').selectOption('hopp'); await r.locator('[data-s=species]').fill('Brax');
     if (process.env.SHOT) { await r.scrollIntoViewIfNeeded(); await W(200); await page.screenshot({ path: process.env.SHOT + '/seen-form.png' }); }
@@ -1210,6 +1212,12 @@ const scenarios = {
     if (!(await page.$('#viewSheet:not([hidden])'))) { await tab(page, 'pass'); await page.click('#list .card:has-text("Kyrkviken")'); await W(400); }
     const v = await page.textContent('#viewSheet');
     check('passvyn visar sedda', v.includes('2 sedda') && v.includes('Sedd fisk: Hopp/plask, Brax'), v.match(/Händelser[\s\S]{0,200}/)?.[0]);
+    await page.goBack(); await W(300); await tab(page, 'stats'); await W(500);
+    const st = await page.textContent('#stats');
+    check('statistik för sedda', /4\s*sedda fiskar/.test(st) && /3\s*följare/.test(st) && /1\s*fångade på samma pass/.test(st), st.match(/Sedda fiskar[\s\S]{0,200}/)?.[0]);
+    check('följare per bete', /Följare per bete[\s\S]*Spinner 3\s*3\s*1/.test(st), st.match(/Följare per bete[\s\S]{0,250}/)?.[0]);
+    check('vad du såg', /Vad du såg[\s\S]*Följare\s*3[\s\S]*Hopp\/plask\s*1/.test(st));
+    if (process.env.SHOT) { await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent === 'Sedda fiskar')?.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/seen-stats.png' }); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Live-läge under passet'(b, base) {

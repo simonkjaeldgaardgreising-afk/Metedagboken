@@ -25,7 +25,8 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-09e',punkter:['Sedd fisk: logga fisk du ser men inte fångar, som följare, hopp, bubblor eller fisk i ytan, med art och antal. Slå på det under Inställningar → Under passet. Då får du en knapp i live-läget och + Sedd fisk i passformuläret.']},
+  {id:'2026-12-09f',punkter:['Statistik över sedda fiskar: hur många du sett, hur många följare, vad du såg, när fisken syntes och följare per bete jämfört med fångade fiskar. Visas när du loggat sedda fiskar.','Sedd fisk har fått ett betesfält. Med ett enda spö fylls betet i av sig självt.']},
+{id:'2026-12-09e',punkter:['Sedd fisk: logga fisk du ser men inte fångar, som följare, hopp, bubblor eller fisk i ytan, med art och antal. Slå på det under Inställningar → Under passet. Då får du en knapp i live-läget och + Sedd fisk i passformuläret.']},
 {id:'2026-12-09d',punkter:['+ Nytt vatten under Vattendrag: lägg upp ett vatten med namn och plats utan att registrera ett pass. Swim lägger du sedan till inne i vattnet med + Nytt swim.']},
 {id:'2026-12-09c',punkter:['Vattenstånd vid kusten och vattenföring i rinnande vatten finns nu med under Vad ger fisk? i statistiken: andel pass med fisk vid lågt, normalt och högt vatten, och om det steg eller sjönk inför passet.','Importera vatten (under Vattendrag): ta in dina sparade platser och listor från Google Maps via Google Takeout, eller KML/KMZ från My Maps, GeoJSON och GPX. Vatten som redan finns skapas inte igen. Saknas positionen i filen kan du välja bland sökträffar eller sätta platsen på kartan.']},
 {id:'2026-12-09b',punkter:['Byter du swim under passet kan du sätta en nål för det nya swimmet direkt: där du står eller på kartan. Det går både i live-läget och i passformuläret, även för swim som inte fanns förut.']},
@@ -2098,6 +2099,7 @@ function renderStats(){
   ${baits.length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Fisk</th><th>Arter</th><th>Största</th></tr></thead><tbody>${baits.map(([b,o])=>`<tr><td><b>${esc(b)}</b></td><td class="n">${o.n}</td><td>${esc([...o.sp].join(', '))}</td><td class="n">${o.big?catchTxt(o.big):''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Fyll i bete på passen eller fångsterna så visas de här.</p>'}
   ${rodStatsHtml(L,sp)}
   ${SZ?'':landStatsHtml(L,sp)}
+  ${SZ?'':seenStatsHtml(L,sp)}
   <p style="height:40px"></p>`;
   const szc=$('#szClear');if(szc)szc.onclick=()=>{ui.sSize='';ui.sMin='';ui.sMax='';syncSizeUi();renderStats()};
   el.querySelectorAll('[data-rodby]').forEach(b=>b.onclick=()=>{ui.sRodBy=b.dataset.rodby;renderStats()});
@@ -2300,6 +2302,7 @@ function openWaterView(w,selSwim){
     <div id="wvFlow" class="flowbox"></div><div id="wvSea" class="flowbox"></div>
     ${preWindStats(w)}
     ${landStatsHtml(list.filter(p=>!p.pbOnly&&!p.live),'',true)}
+    ${seenStatsHtml(list.filter(p=>!p.pbOnly&&!p.live),'',true)}
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
       const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
@@ -2948,7 +2951,7 @@ const LOST_CAUSES={krok:'Kroken släppte',lina:'Linbrott',fast:'Fastnade',havd:'
 const lostTxt=e=>[e.cause&&LOST_CAUSES[e.cause],e.species?e.species+' (sedd)':'',e.bait?'bete '+e.bait:''].filter(Boolean).join(', ');
 /* Sedd fisk (e.type 'seen'): sådant man ser men inte fångar. Slås på i Inställningar (prefs.seen). */
 const SEEN_KINDS={folj:'Följare',hopp:'Hopp/plask',bubbl:'Bubblor/grumling',yta:'I ytan/simmande',annat:'Annat'};
-const seenTxt=e=>[e.kind&&SEEN_KINDS[e.kind],e.species||'',e.n>1?e.n+' st':''].filter(Boolean).join(', ');
+const seenTxt=e=>[e.kind&&SEEN_KINDS[e.kind],e.species||'',e.n>1?e.n+' st':'',e.bait?'bete '+e.bait:''].filter(Boolean).join(', ');
 const seenOn=p=>prefs.seen||(p?.events||[]).some(e=>e.type==='seen');
 const EV={seen:['👀','Sedd fisk'],fish:['🐟','Fisk'],run:['⚡','Run'],lost:['💨','Tappad fisk'],mask:['🥣','Mäskat'],rig:['🔧','Riggbyte'],note:['📝','Anteckning'],rod:['🎣','Utlägg'],move:['📍','Flyttade till']};
 const livePass=()=>passes.find(p=>p.live);
@@ -3030,6 +3033,7 @@ function liveSeenTimer(){clearTimeout(liveSeenT);liveSeenT=setTimeout(()=>{if(li
 async function liveEvent(type,extra={}){
   const p=livePass();if(!p)return;const ev={id:uid(),type,time:hhmm(),date:todayStr(),...extra};if(!ev.rod)delete ev.rod;
   if(type==='lost'&&ev.rod){const r=rodById(p,ev.rod),s=r?curSet(r):{};if(s.bait)ev.bait=s.bait;if(s.rig)ev.rig=s.rig}
+  if(type==='seen'&&(p.rods||[]).length===1){const r=p.rods[0],s=curSet(r);ev.rod=r.id;if(s.bait)ev.bait=s.bait}
   p.events=[...(p.events||[]),ev];let c=null;
   if(type==='fish'){c={id:uid(),species:p.target||'',count:1,length:null,weight:null,time:ev.time,bait:'',notes:''};if(todayStr()!==p.date)c.date=todayStr();if(ev.rod){c.rod=ev.rod;fillFromRod(c,p)}p.catches=[...(p.catches||[]),c];ev.catch=c.id;liveFish=c.id}
   if(type==='lost'){liveLost=ev.id;liveLostTimer()}
@@ -3299,6 +3303,30 @@ function collectRods(){const p=E.p;
   if(p.rods&&!p.rods.length)delete p.rods}
 /* Statistik: hur stor del av de krokade fiskarna som landas (landade / (landade + tappade)). Räknas bara på pass där
    tappen loggats: pass med händelser från live-läget eller med minst en tappad fisk. Andras fiskar räknas inte. */
+/* Statistik över sedda fiskar: bara pass där sådana loggats. Följare per bete jämförs med fångade fiskar på samma bete i samma pass. */
+function seenStatsHtml(L,sp,mini){
+  const P=L.filter(p=>(p.events||[]).some(e=>e.type==='seen'));if(!P.length)return '';
+  const baitOf=(p,e)=>e.bait||(e.rod&&rodById(p,e.rod)?setAt(rodById(p,e.rod),p,e.date,e.time).bait||'':'');
+  const S=[];for(const p of P)for(const e of p.events)if(e.type==='seen'&&(!sp||e.species===sp||(!e.species&&p.target===sp)))S.push({n:e.n||1,kind:e.kind||'',bait:baitOf(p,e),h:e.time?parseInt(e.time):null});
+  if(!S.length)return '';
+  const sum=a=>a.reduce((s,x)=>s+x.n,0),tot=sum(S),F=S.filter(x=>x.kind==='folj'),fol=sum(F);
+  const caught=P.reduce((s,p)=>s+(p.catches||[]).filter(c=>!c.angler&&(!sp||c.species===sp)).reduce((a,c)=>a+cnt(c),0),0);
+  const bar=(n,mx)=>`<span class="mabar"><i style="width:${Math.round(n/mx*100)}%"></i></span>`;
+  const K=new Map();for(const x of S)K.set(x.kind,(K.get(x.kind)||0)+x.n);const kl=[...K.entries()].sort((a,b)=>b[1]-a[1]),kmx=Math.max(...kl.map(k=>k[1]));
+  const kHtml=`<h3 class="wsub" style="margin-top:12px">Vad du såg</h3><div class="scroll"><table class="matab"><tbody>${kl.map(([k,n])=>`<tr data-tip="${esc(k?SEEN_KINDS[k]||k:'Inte angivet')}: ${n} av ${tot} sedda (${Math.round(n/tot*100)} %)" tabindex="0"><td>${esc(k?SEEN_KINDS[k]||k:'Inte angivet')}</td><td class="n">${n}</td><td>${bar(n,kmx)}</td></tr>`).join('')}</tbody></table></div>`;
+  const head=`<h2 class="sec">Sedda fiskar</h2><div class="kpis"><div class="kpi"><b>${tot}</b><span>sedda fiskar</span></div><div class="kpi"><b>${fol}</b><span>följare</span></div><div class="kpi"><b>${caught}</b><span>fångade på samma pass</span></div></div>
+    <p class="sub" style="margin:6px 0">Räknas på pass där du loggat sedda fiskar (${P.length} pass). Andras fiskar räknas inte.${sp?` Sedda utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
+  if(mini)return head+kHtml;
+  let bHtml='';
+  if(fol){const G=new Map(),add=(k,f,c)=>{const o=G.get(k)||{k,f:0,c:0};o.f+=f;o.c+=c;G.set(k,o)};
+    for(const x of F)add(x.bait,x.n,0);
+    for(const p of P)if((p.events||[]).some(e=>e.type==='seen'&&e.kind==='folj'))for(const c of p.catches||[])if(!c.angler&&(!sp||c.species===sp))add(c.bait||'',0,cnt(c));
+    const rows=[...G.values()].filter(o=>o.k&&o.f).sort((a,b)=>b.f-a.f).slice(0,12),noB=G.get('')?.f||0;
+    if(rows.length)bHtml=`<h3 class="wsub" style="margin-top:12px">Följare per bete</h3><p class="sub" style="margin:0 0 6px">Många följare men få fångade kan betyda att fisken är intresserad men inte hugger. Fångade räknas på pass med följare.</p>
+      <div class="scroll"><table class="matab"><thead><tr><th>Bete</th><th class="n">Följare</th><th class="n">Fångade</th></tr></thead><tbody>${rows.map(o=>`<tr data-tip="${esc(o.k)}: ${o.f} följare och ${o.c} fångade fiskar" tabindex="0"><td>${esc(o.k)}</td><td class="n">${o.f}</td><td class="n">${o.c}</td></tr>`).join('')}</tbody></table></div>${noB?`<p class="sub" style="margin:4px 0 0">${noB} följare utan bete är inte med.</p>`:''}`}
+  const H=[0,0,0,0,0,0];for(const x of S)if(x.h!=null)H[Math.floor(x.h/4)]+=x.n;const hmx=Math.max(...H);
+  const hHtml=hmx?`<h3 class="wsub" style="margin-top:12px">När fisken syntes</h3><div class="scroll"><table class="matab"><tbody>${H.map((n,i)=>n?`<tr data-tip="Kl ${String(i*4).padStart(2,'0')}–${String(i*4+4).padStart(2,'0')}: ${n} sedda" tabindex="0"><td>${String(i*4).padStart(2,'0')}–${String(i*4+4).padStart(2,'0')}</td><td class="n">${n}</td><td>${bar(n,hmx)}</td></tr>`:'').join('')}</tbody></table></div>`:'';
+  return head+kHtml+bHtml+hHtml}
 function landStatsHtml(L,sp,mini){
   const P=L.filter(p=>(p.events||[]).some(e=>['fish','run','lost'].includes(e.type)));if(!P.some(p=>p.events.some(e=>e.type==='lost')))return '';
   const rigOf=(p,o)=>o.rig||(o.rod&&rodById(p,o.rod)?setAt(rodById(p,o.rod),p,o.date,o.time).rig||'':'');
@@ -4088,6 +4116,7 @@ function openEdit(src,opt={}){
     E.p.events=[...(E.p.events||[]),e];renderLost();renderSeen();const rows=document.querySelectorAll('.lostrow');rows[rows.length-1]?.querySelector('[data-l=time]')?.focus()};
   if($('#eAddSeen'))$('#eAddSeen').onclick=()=>{collect();const days=passDays(E.p);
     const e={id:uid(),type:'seen',date:E.p.date===todayStr()||days.length<2?E.p.date:'',time:E.p.date===todayStr()?hhmm():''};
+    if((E.p.rods||[]).length===1){const s=setAt(E.p.rods[0],E.p,e.date,e.time);if(s.bait)e.bait=s.bait}
     E.p.events=[...(E.p.events||[]),e];renderSeen();const rows=document.querySelectorAll('.seenrow');rows[rows.length-1]?.querySelector('[data-s=time]')?.focus()};
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';$('#gpStatus').textContent='Läser in bilder…';
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
@@ -4183,7 +4212,7 @@ function collect(){
   document.querySelectorAll('.seenrow').forEach(r=>{const e=(p.events||[]).find(x=>x.id===r.dataset.id);if(!e)return;const g=k=>r.querySelector(`[data-s=${k}]`);
     const set=(k,v)=>{if(v)e[k]=v;else delete e[k]};
     e.time=g('time').value;if(g('date'))e.date=g('date').value||'';else if(!e.date||!passDays(p).includes(e.date))e.date=p.date;
-    set('kind',g('kind').value);set('species',g('species').value.trim());set('note',g('note').value.trim());const n=Math.round(num(g('n').value)||1);set('n',n>1?n:0);if(g('spot'))set('spot',g('spot').value)});
+    set('kind',g('kind').value);set('species',g('species').value.trim());set('bait',g('bait').value.trim());set('note',g('note').value.trim());const n=Math.round(num(g('n').value)||1);set('n',n>1?n:0);if(g('spot'))set('spot',g('spot').value)});
   document.querySelectorAll('.lostrow:not(.seenrow)').forEach(r=>{const e=(p.events||[]).find(x=>x.id===r.dataset.id);if(!e)return;const g=k=>r.querySelector(`[data-l=${k}]`);
     const set=(k,v)=>{if(v)e[k]=v;else delete e[k]};
     e.time=g('time').value;if(g('date'))e.date=g('date').value||'';else if(!e.date||!passDays(p).includes(e.date))e.date=p.date;
@@ -4217,6 +4246,7 @@ function renderSeen(){const el=$('#seenList');if(!el)return;const L=(E.p.events|
     <label>Vad<select data-s="kind"><option value="">Vet inte</option>${Object.entries(SEEN_KINDS).map(([k,v])=>`<option value="${k}"${e.kind===k?' selected':''}>${v}</option>`).join('')}</select></label>
     <label>Art<input data-s="species" list="speciesList" value="${esc(e.species||'')}"></label>
     <label class="sn">Antal<input data-s="n" type="number" min="1" step="1" inputmode="numeric" value="${e.n||1}"></label>
+    <label>Bete<span class="clrw"><input data-s="bait" list="baitAll" value="${esc(e.bait||'')}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label>
     <input data-s="note" class="lnote" placeholder="Notering (valfritt)" value="${esc(e.note||'')}">
     <button type="button" class="btn small" data-srmf aria-label="Ta bort sedd fisk">✕</button></div>`).join(''):'';
   el.querySelectorAll('[data-srmf]').forEach(b=>b.onclick=()=>{collect();const id=b.closest('.seenrow').dataset.id;E.p.events=E.p.events.filter(x=>x.id!==id);renderSeen()});
