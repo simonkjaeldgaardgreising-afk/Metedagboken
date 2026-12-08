@@ -18,7 +18,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december; nästa version den 9 december blir 09i.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Tester
