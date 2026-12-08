@@ -453,7 +453,7 @@ const scenarios = {
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
     { const t = await page.textContent('#welcome');
-      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && /version 2026-12-0[78]/.test(t) && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && /version 2026-12-0[789]/.test(t) && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
     await page.click('#wClose'); await W(300);
     await tab(page, 'installn'); await page.click('#pNews'); await W(200);
     check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));

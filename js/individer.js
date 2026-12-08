@@ -99,7 +99,7 @@ const claudeKey=()=>ls.get('fd_claude_key')||'';
 const AI_MODEL='claude-opus-5-5';
 let anthropicMod=null;
 async function anthropicClient(){
-  if(!anthropicMod){try{anthropicMod=(await import('./anthropic-sdk-1.8.0.js')).default}catch(e){throw new Error(navigator.onLine?'AI-biblioteket saknas på webbplatsen. Filen anthropic-sdk-1.8.0.js behöver laddas upp tillsammans med de andra filerna.':'Du är offline. AI-jämförelsen kräver nät.')}}
+  if(!anthropicMod){try{anthropicMod=(await import(new URL('anthropic-sdk-1.8.0.js',document.baseURI).href)).default}catch(e){throw new Error(navigator.onLine?'AI-biblioteket saknas på webbplatsen. Filen anthropic-sdk-1.8.0.js behöver laddas upp tillsammans med de andra filerna.':'Du är offline. AI-jämförelsen kräver nät.')}}
   return new anthropicMod({apiKey:claudeKey(),dangerouslyAllowBrowser:true,maxRetries:1,timeout:180000});
 }
 /* Bilden skalas ned till högst 1568 px på längsta sidan, vilket räcker för fjällmönster */
