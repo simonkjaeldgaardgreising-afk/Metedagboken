@@ -1,0 +1,195 @@
+/* Metedagboken – Säkerhetskopia, exempeldata, bakåtknappen, offline och uppstart.
+   Alla filerna i js/ laddas som vanliga skript i ordning efter app.js (se index.html) och delar samma globala namn.
+   Kod som körs direkt vid laddning får bara använda det som finns i samma eller tidigare filer. */
+/* ---------- backup ---------- */
+const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
+async function exportAll(){
+  const photos=await getAll('photos');
+  const out={app:'fiskedagbok',version:2,exportedAt:new Date().toISOString(),passes:all.filter(p=>!p.sample),photos:await Promise.all(photos.map(async p=>({id:p.id,data:await blobToData(p.blob)})))};
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();ls.set('fd_lastexport',new Date().toISOString());
+}
+async function importAll(file){
+  try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
+    for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);await put('meta',{k:'seeded',v:true});
+    for(const ph of j.photos||[]){const b=await (await fetch(ph.data)).blob();await put('photos',{id:ph.id,blob:b})}
+    const norm=w=>(w||'').trim().toLowerCase(),now=new Date().toISOString();let n=0,upd=0,dup=0;const fresh=[],before=all.filter(x=>!x.deleted&&!x.sample&&x.kind!=='mask');
+    for(const p of j.passes||[]){
+      const l=all.find(x=>x.id===p.id);
+      if(l){if((p.updatedAt||'')>(l.updatedAt||'')){for(const k of ['lat','lon','weather','moon'])if(p[k]==null&&l[k]!=null)p[k]=l[k];if(!(p.photos||[]).length&&(l.photos||[]).length)p.photos=l.photos;
+          for(const c of p.catches||[]){const lc=(l.catches||[]).find(x=>x.id===c.id);if(lc&&cPhotos(lc).length&&!cPhotos(c).length)setCPhotos(c,[...cPhotos(lc)])}
+          await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);upd++}continue}
+      if(!p.deleted&&!p.kind&&before.some(x=>norm(x.water)===norm(p.water)&&x.date===p.date)){dup++;continue}
+      if(p.lat==null&&!p.deleted&&(!p.kind||p.kind==='mask')){const ref=all.filter(x=>!x.deleted&&!x.sample&&norm(x.water)===norm(p.water)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(ref){p.lat=ref.lat;p.lon=ref.lon}}
+      p.updatedAt=p.updatedAt||now;await put('passes',p);all.push(p);n++;
+      if(!p.kind&&!p.deleted&&p.lat!=null&&!p.weather)fresh.push(p);
+    }
+    all=await getAll('passes');refresh();setTab('pass');
+    toast(`${n} nya${upd?`, ${upd} uppdaterade`:''}${dup?`, ${dup} fanns redan och hoppades över`:''}`);
+    if(fresh.length){const ids=new Set(fresh.map(p=>p.id));await fillWeather(passes.filter(p=>ids.has(p.id)),document.createElement('button'))}else autoSync();
+  }catch{toast('Filen kunde inte läsas som en fiskedagbok')}
+}
+async function storageInfo(){try{const e=await navigator.storage.estimate();$('#storageInfo').textContent=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}}
+
+/* ---------- sample data (shown until removed, never synced) ---------- */
+function samples(){
+  const mk=(date,start,end,water,spot,lat,lon,method,notes,catches,w)=>({id:uid(),sample:true,date,start,end,water,spot,lat,lon,method,notes,photos:[],catches:catches.map(c=>({id:uid(),released:false,notes:'',...c})),moon:moon(date),weather:w,updatedAt:'2000-01-01'});
+  const ser=(date,sh,eh,p0,dp,t0)=>{const time=[],pressure=[],temp=[];for(let h=sh-3;h<=eh+3;h++){time.push(date+'T'+pad2(h)+':00');pressure.push(+(p0+dp*(h-sh+3)).toFixed(1));temp.push(+(t0+Math.sin((h-6)/24*Math.PI*2)*3).toFixed(1))}return {time,pressure,temp,from:3,to:3+eh-sh}};
+  return [
+    mk('2026-10-18','06:30','11:00','Mörrumsån','Kungsforsen',56.1902,14.7479,'Fluga','Högt och lite färgat vatten efter regnet. Fisken tog i nacken på poolen.',[{species:'Havsöring',length:68,weight:3.2,time:'08:10',bait:'Sunray Shadow 5 cm',released:true},{species:'Havsöring',length:52,weight:1.6,time:'09:40',bait:'Sunray Shadow 5 cm',released:true}],{temp:8,tmin:6,tmax:10,pressure:1004,trend:-2.4,wind:4,gust:9,dir:225,cloud:90,humidity:88,precip:1.2,code:61,sunrise:'07:41',sunset:'17:39',source:'Exempelvärden',series:ser('2026-10-18',6,11,1007.5,-.55,7)}),
+    mk('2026-10-04','07:00','10:00','Mörrumsån','Ljungan',56.1801,14.7512,'Fluga','Klart och kallt, lågt vatten.',[],{temp:6,tmin:3,tmax:9,pressure:1024,trend:1.9,wind:2,gust:4,dir:30,cloud:10,humidity:85,precip:0,code:0,sunrise:'07:12',sunset:'18:17',source:'Exempelvärden',series:ser('2026-10-04',7,10,1021,.4,5)}),
+    mk('2026-09-27','15:00','19:30','Åsnen','Västra delen, vassruggar',56.6372,14.6889,'Jerk','Mycket abborre i ytan vid solnedgång.',[{species:'Gädda',length:91,weight:5.8,time:'18:20',bait:'Svart/orange jerk',released:true},{species:'Abborre',length:38,weight:0.7,time:'17:05',bait:'Spinnare',released:false}],{temp:14,tmin:12,tmax:16,pressure:1016,trend:0.4,wind:3,gust:6,dir:300,cloud:40,humidity:70,precip:0,code:2,sunrise:'06:56',sunset:'18:41',source:'Exempelvärden',series:ser('2026-09-27',15,19,1015.6,.07,13)}),
+    mk('2026-09-12','17:00','21:00','Åsnen','Sunnanö',56.6501,14.7201,'Spinn','Mulet och fallande tryck, bra hugg i skymningen.',[{species:'Gädda',length:78,weight:3.9,time:'19:50',bait:'Svart/orange jerk'},{species:'Abborre',length:31,weight:0.4,time:'18:10',bait:'Spinnare'},{species:'Abborre',length:29,weight:0.35,time:'18:30',bait:'Spinnare'}],{temp:15,tmin:13,tmax:17,pressure:1008,trend:-2.1,wind:4,gust:8,dir:200,cloud:85,humidity:80,precip:0.3,code:3,sunrise:'06:28',sunset:'19:18',source:'Exempelvärden',series:ser('2026-09-12',17,21,1010,-.4,15)}),
+    mk('2026-08-14','05:00','08:00','Ronnebyån','Kallinge',56.2435,15.2856,'Spinn','Lågt vatten, varmt. Inget hugg.',[],{temp:17,tmin:15,tmax:19,pressure:1021,trend:1.8,wind:1,gust:3,dir:90,cloud:10,humidity:80,precip:0,code:0,sunrise:'05:14',sunset:'20:51',source:'Exempelvärden',series:ser('2026-08-14',5,8,1019,.3,16)})
+  ];
+}
+
+/* ---------- webbläsarens bakåt/framåt ---------- */
+let NAV=[{t:'tab',tab:ui.tab}],NI=0,navRestoring=false,lbxClose=null,phBoxPop=null;
+const navSame=(a,b)=>!!a&&!!b&&JSON.stringify(a)===JSON.stringify(b);
+function navPush(d){
+  if(navRestoring)return;
+  const top=NAV[NI];
+  if(navSame(top,d))return;
+  if(top&&(top.t==='edit'||top.t==='lbx')){        // formulär/bildvisning ersätts av vyn man hamnar i
+    if(navSame(NAV[NI-1],d)){history.back();return}
+    NAV[NI]=d;history.replaceState({fd:NI},'');return;
+  }
+  if(top&&top.t===d.t&&(d.t==='water'||d.t==='fish')&&top.w===d.w){NAV[NI]=d;history.replaceState({fd:NI},'');return}  // filter/sortering i samma vy
+  NAV.splice(NI+1);NAV.push(d);NI=NAV.length-1;history.pushState({fd:NI},'');
+}
+function navBack(fallback){if(NI>0)history.back();else (fallback||closeSheets)()}
+function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.lightbox,.mergebar').forEach(x=>x.remove());closeSheets()}
+function navRestore(d){
+  navRestoring=true;
+  try{
+    if(!d)return;
+    if(d.t==='edit'||d.t==='lbx'){setTimeout(()=>history.back(),0);return}   // formulär kan inte återskapas: hoppa förbi
+    closeAllOverlays();
+    if(d.t==='tab'){ui.tab=d.tab;ls.set('fd_tab',d.tab);render()}
+    else if(d.t==='view'){if(passes.some(p=>p.id===d.id))openView(d.id,null,d.hl);else render()}
+    else if(d.t==='water')openWaterView(d.w,d.sel);
+    else if(d.t==='fish')openFishList(d.w,d.mode,d.sort);
+    else if(d.t==='mask'){if(masks.some(m=>m.id===d.id))openMaskView(d.id);else render()}
+    else if(d.t==='missing')openMissingPos();
+    else if(d.t==='baits')openBaitClean();
+  }finally{navRestoring=false}
+}
+window.addEventListener('popstate',e=>{
+  if(phBoxPop){const f=phBoxPop;phBoxPop=null;f();return}
+  const i=e.state&&e.state.fd!=null?Math.min(e.state.fd,NAV.length-1):0;
+  const goingBack=i<NI;NI=i;
+  const d=NAV[i];
+  if(d&&(d.t==='edit'||d.t==='lbx')){if(goingBack)setTimeout(()=>history.back(),0);else setTimeout(()=>history.back(),0);if(lbxClose)lbxClose(true);return}
+  navRestore(d);
+});
+try{history.replaceState({fd:0},'')}catch{}
+
+/* Fält med förslagslista (art, bete, vatten, riktmärke …): webbläsaren visar bara förslag som matchar det som
+   redan står i fältet. Trycker man på ett fält som har ett värde från listan töms det tillfälligt så att hela
+   listan visas, med det gamla värdet som gråtext. Väljer man inget kommer det gamla värdet tillbaka. */
+document.addEventListener('pointerdown',e=>{
+  const i=e.target;if(!(i instanceof HTMLInputElement)||!i.list||i===document.activeElement||!i.value)return;
+  const v=i.value.trim();if(![...i.list.options].some(o=>o.value.trim().toLowerCase()===v.toLowerCase()))return;
+  i.dataset.prevVal=i.value;i.dataset.prevPh=i.placeholder;i.placeholder=i.value;i.value='';
+  const done=()=>{if(i.value===''&&i.dataset.prevVal!=null)i.value=i.dataset.prevVal;i.placeholder=i.dataset.prevPh||'';delete i.dataset.prevVal;delete i.dataset.prevPh;i.removeEventListener('blur',done)};
+  i.addEventListener('blur',done);
+},true);
+
+/* Alla popup-fönster: stäng genom att trycka utanför, med ✕ uppe i hörnet eller med Esc */
+document.querySelectorAll('dialog').forEach(d=>{
+  d.insertAdjacentHTML('afterbegin','<button type="button" class="dlgx" aria-label="Stäng">✕</button>');
+  d.querySelector('.dlgx').addEventListener('click',()=>d.close());
+  let downOut=false;
+  d.addEventListener('pointerdown',e=>{downOut=e.target===d&&outside(e)});
+  d.addEventListener('click',e=>{if(e.target===d&&downOut&&outside(e))d.close();downOut=false});
+  function outside(e){const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom}
+});
+
+/* ---------- offline och installation ---------- */
+window.addEventListener('offline',()=>{syncUI();toast('Du är offline. Allt du sparar finns kvar och synkas när nätet kommer tillbaka.')});
+window.addEventListener('online',()=>{
+  syncUI();
+  {const P=activeP();if(P&&P.ready())sync();else if(unsynced()&&P)toast('Nätet är tillbaka. Tryck Synka för att skicka det du sparat.')}
+  const since=new Date(Date.now()-14*864e5).toISOString();
+  const need=passes.filter(p=>!p.weather&&p.lat!=null&&!p.sample&&!p.pbOnly&&(p.updatedAt||'')>since);
+  if(need.length)setTimeout(()=>fillWeather(need,document.createElement('button')),1500);
+});
+let installEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;const b=$('#installBtn');if(b)b.hidden=false;$('#installInfo').textContent=''});
+window.addEventListener('appinstalled',()=>{installEvt=null;$('#installBtn').hidden=true;$('#installInfo').textContent='Installerad. Öppna Metedagboken från hemskärmen eller startmenyn.'});
+$('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice}catch{}installEvt=null;$('#installBtn').hidden=true};
+{const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ $('#installInfo').textContent=standalone?'Du använder redan den installerade appen.':ios?'På iPhone: tryck på dela-knappen i Safari och välj Lägg till på hemskärmen.':'Finns ingen knapp här: använd webbläsarens meny och välj Installera app eller Lägg till på startskärmen.'}
+
+/* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
+{
+  const ver=()=>(document.querySelector('#appVer')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
+  const ua=navigator.userAgent;
+  const dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':/Mac OS/.test(ua)?'Mac':'Annan enhet';
+  const br=/Edg\//.test(ua)?'Edge':/SamsungBrowser/.test(ua)?'Samsung Internet':/CriOS|Chrome\//.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'okänd webbläsare';
+  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
+  $('#fbCopy').onclick=async()=>{try{await navigator.clipboard.writeText(info());toast('Kopierat: '+info())}catch{toast(info())}};
+}
+
+/* ---------- boot ---------- */
+function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
+/* Flikarna är länkar (#flik), så att högerklick eller Ctrl-klick kan öppna dem i en ny flik. Vanligt klick byter flik som förut. */
+document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();moreOpen(false);setTab(b.dataset.tab)});
+/* Appnamnet uppe till vänster leder till startsidan (Idag) */
+$('#homeLink').onclick=e=>{e.preventDefault();moreOpen(false);setTab('idag');scrollTo({top:0,behavior:'smooth'})};
+/* Mobil: menyn ligger längst ner, flikar som inte får plats ligger under Mer */
+function moreOpen(on){const n=$('nav.tabs');if(!n)return;n.classList.toggle('open',on);$('#tabMore').setAttribute('aria-expanded',on)}
+$('#tabMore').onclick=()=>moreOpen(!$('nav.tabs').classList.contains('open'));
+document.addEventListener('click',e=>{const n=$('nav.tabs');if(n&&n.classList.contains('open')&&!n.contains(e.target))moreOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')moreOpen(false)});
+$('#syncPill').onclick=()=>{const P=activeP();if(!P)return setTab('sync');if(P.ready())sync();else loginAndSync()};
+$('#newBtn').onclick=()=>openEdit(null);
+$('#liveBtn').onclick=openLiveStart;
+$('#newMask').onclick=()=>openMaskEdit(null);
+$('#awater').onchange=e=>{ui.aWater=e.target.value;renderAlbum()};
+$('#aspecies').onchange=e=>{ui.aSpecies=e.target.value;renderAlbum()};
+$('#ayear').onchange=e=>{ui.aYear=e.target.value;renderAlbum()};
+$('#amask').onchange=e=>{ui.aMask=e.target.checked;renderAlbum()};
+$('#mwater').onchange=e=>{ui.mWater=e.target.value;renderMask()};
+$('#fq').oninput=e=>{ui.q=e.target.value;renderList()};
+$('#fwater').onchange=e=>{ui.water=e.target.value;renderList()};
+$('#fspecies').onchange=e=>{ui.species=e.target.value;renderList()};
+$('#fsort').onchange=e=>{ui.sort=e.target.value;renderList()};
+$('#swater').onchange=e=>{ui.sWater=e.target.value;renderStats()};
+$('#sspecies').onchange=e=>{ui.sSpecies=e.target.value;renderStats()};
+$('#speriod').onchange=e=>{ui.sPeriod=e.target.value;if(ui.sPeriod==='custom'&&!ui.sFrom&&!ui.sTo){ui.sFrom=new Date().getFullYear()+'-01-01';ui.sTo=todayStr()}$('#srange').hidden=ui.sPeriod!=='custom';$('#sfrom').value=ui.sFrom;$('#sto').value=ui.sTo;renderStats()};
+$('#sfrom').onchange=e=>{ui.sFrom=e.target.value;renderStats()};
+function syncSizeUi(){$('#ssize').value=ui.sSize||'';$('#ssizeR').hidden=!ui.sSize;$('#sunit').textContent=SIZE_UNIT[ui.sSize]||'';$('#smin').value=ui.sMin||'';$('#smax').value=ui.sMax||''}
+$('#ssize').onchange=e=>{ui.sSize=e.target.value;syncSizeUi();if(ui.sSize)$('#smin').focus();renderStats()};
+{let tm;const upd=()=>{clearTimeout(tm);tm=setTimeout(()=>{ui.sMin=$('#smin').value;ui.sMax=$('#smax').value;renderStats()},350)};$('#smin').oninput=upd;$('#smax').oninput=upd}
+$('#sto').onchange=e=>{ui.sTo=e.target.value;renderStats()};
+$('#pwater').onchange=e=>{ui.pWater=e.target.value;ui.pSel=null;renderPrognos()};
+$('#pspecies').onchange=e=>{ui.pSpecies=e.target.value;renderPrognos()};
+$('#dbxSave').onclick=()=>{const v=$('#dbxKeyInput').value.trim();if(v)ls.set('fd_dbxkey',v);else ls.del('fd_dbxkey');toast(v?'Dropbox app key sparad':'Dropbox app key borttagen');render()};
+$('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_odid',v);else ls.del('fd_odid');toast(v?'OneDrive client ID sparat':'OneDrive client ID borttaget');render()};
+/* Utvecklarinställningarna för synk visas bara för den som driver appen: öppna sidan med ?admin (stängs av med ?admin=0) */
+{ const q=new URLSearchParams(location.search);
+  if(q.has('admin')){ if(q.get('admin')==='0')ls.del('fd_admin');else ls.set('fd_admin','1') }
+  const builtIn=GOOGLE_CLIENT_ID||DROPBOX_APP_KEY||ONEDRIVE_CLIENT_ID;
+  $('#cidBox').hidden=!(ls.get('fd_admin')||!builtIn); }
+$('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
+$('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#exportCsv').onclick=exportCsv;
+$('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
+let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ui.tab==='pass')renderList()},200)});
+$('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
+(async()=>{
+  try{dbh=await openDB();all=await getAll('passes');
+    const seeded=await getOne('meta','seeded');var existingUser=!!seeded||all.some(p=>!p.sample);
+    if(!all.length&&!seeded){for(const p of samples())await put('passes',p);await put('meta',{k:'seeded',v:true});all=await getAll('passes')}
+    refresh();navigator.storage?.persist?.();
+  }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
+  render();
+  try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});toast('Passet du höll på med är återställt')}
+    else if(livePass()&&ls.get('fd_liveopen'))openLive()}catch(e){console.error(e)}
+  try{maybeWelcome(existingUser)}catch{}
+  const back=await handleOAuthReturn();
+  if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();

@@ -1,10 +1,10 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-09g';
+const VERSION = '2026-12-09h';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
-const CORE = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json'];
+const CORE = ['./', './index.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/statistik.js', './js/live.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE).catch(() => {})).then(() => self.skipWaiting()));

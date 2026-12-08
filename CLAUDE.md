@@ -18,7 +18,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står på fyra ställen: tre gånger i `index.html` (Appversion-texten samt `?v=` på `app.js` och `app.css`) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Byt alla med `sed`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Tester
@@ -27,7 +27,20 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Kontrollera utseendet med skärmdumpar i mobilbredd (390 px) och datorbredd.
 
 ## Struktur
-- `index.html`, `app.js` (all logik, cirka 3 500 rader), `app.css`, `sw.js` (offline-cache) och `manifest.webmanifest`.
+- `index.html`, `app.css`, `sw.js` (offline-cache) och `manifest.webmanifest`.
+- Koden är vanliga skript (inte moduler) som delar samma globala namn och laddas i ordning från `index.html`:
+  - `app.js`: NYHETER, inloggningsnycklar, grundfunktioner (`$`, `esc`, `fmt`, datum) och lagring (IndexedDB).
+  - `js/bilder-vader.js`: EXIF, RAW/CR3/HEIC, väder, fångstmodellen, personbästa.
+  - `js/lista.js`: passlistan, tidslinjen, beten.
+  - `js/vatten.js`: säsongshjulet (`SHOW_WHEEL`), dagarna före och vind mot swim, vattenföring, vattenstånd, djupkarta, hitta tillbaka, tidigare platser, namnbyte på vatten.
+  - `js/individer.js`: individer, AI-jämförelse, fliken Individer, inköpslista, välkomstruta, inställningar.
+  - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
+  - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
+  - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
+  - `js/synk.js`: Google, Drive, Dropbox, OneDrive.
+  - `js/import.js`: Hitta saknade pass, importera vatten.
+  - `js/start.js`: säkerhetskopia, exempeldata, bakåtknappen, offline, uppstart.
+  - Kod som körs direkt när en fil laddas får bara använda namn från samma eller tidigare filer (funktioner anropade från händelser går bra). Ny fil: lägg till den i `index.html` och i `CORE` i `sw.js`.
 - `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `LICENSE-anthropic-sdk.txt`.
 - Alla poster ligger i IndexedDB-lagret `passes` och skiljs åt med `kind`:
   - pass (ingen `kind`), `swim`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `settings`
@@ -39,7 +52,12 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-09g)
+## Läget nu (version 2026-12-09h)
+- Kontroll av felskrivna värden: `checkItems()` hittar pass längre än 7 dygn och fångster där `weightWarn` varnar; `openCheck()` visar listan i `#wiDlg` (`.chkrow`, `[data-chkok]` Stämmer sparas i `fd_chkok` med nyckel som innehåller värdena, `[data-chkfix]` Rätta öppnar passet med `E.fromChk` och listan öppnas igen vid stängning). Notisen `.chknote`/`#chkOpen` i statistiken.
+- Vind per swim: `windRel(p,dir,spot)`; `preSummary` ger `rels` (ett per swim) när passet har flyttar, `preTxt` visar "mot Udden, från Vassen", `preWindStats` räknar en rad per pass och swim med fiskarna från det swimmet (`spotOf`). Vattenföring och vattenstånd är fortfarande per pass (`p.spot`).
+- Importera vatten: `wiGeo` söker bara position för ikryssade rader, en i taget (`S.geoBusy`), och körs igen när en rad kryssas i, byter namn eller Markera alla.
+- CR3 och HEIC i Hitta saknade pass: `bmffBoxes` (ISOBMFF), `cr3Parts`/`cr3Exif`/`cr3Preview` (CMT1/2/4 och PRVW/THMB), `heicExif` (iinf/iloc/Exif). `tiff(v,t,kind)` med kind 'exif'/'gps' när IFD0 är EXIF- eller GPS-IFD, ger även `orient`. HEIC visas via `shrink` eller `imgJpeg` (bara där webbläsaren kan avkoda, Safari); annars fel med `heic:true` som räknas i `fmAddPhotos`. `notJpeg(f)` = RAW eller HEIC (JPEG med samma namn och tid behålls).
+- Omslagsbild för pass och individ: skiss visad (stjärnmärkt bild i formuläret, knappen ★ Omslag i bildrutan bredvid Vrid, omslaget först och större i passlistan). Inte byggt, väntar på klartecken.
 - `#editSheet` har change/input-lyssnare i capture-fasen som stoppar händelser när `E` är null (fält som ändrats när formuläret stängs med bakåt gav sidfel). `knownPlaces` tar med `waterinfo` med position (importerade/nya vatten). `navPts` tar med `seen`-händelser med `pos`.
 - Statistik för sedda fiskar: `seenStatsHtml(L,sp,mini)` efter Landade och tappade i statistiken och kort i vattenvyn. Bara pass med `seen`-händelser; KPI sedda/följare/fångade på samma pass, Vad du såg (per `kind`), Följare per bete (följarnas bete mot fångade på samma bete i pass med följare), När fisken syntes (4-timmarsblock). Sedd fisk har `bait` (formulärets `[data-s=bait]`; live och formulär tar bete och spö från ett ensamt spö).
 - Sedd fisk: händelse `type:'seen'` i `p.events` med `kind` (nycklar i `SEEN_KINDS`), `species`, `n` (antal, bara om >1), `note`, `spot`; text `seenTxt`. Av/på `prefs.seen` (Inställningar → Under passet, standard av). `seenOn(p)` = inställningen eller passet har sedda. Live: knappen `data-ev=seen`, panelen `.seenpanel` (`liveSeen`, `[data-lsk]`, `[data-lss]`, `[data-lsn]`, `#lsDone`, `#lsSkip`, stängs efter 45 s med `liveSeenTimer`). Formuläret: `renderSeen` (`#seenList`, `.lostrow.seenrow` med `[data-s=…]`, `#eAddSeen`, `[data-srmf]`), läses i `collect`. Ingen uppskattad storlek (bara observation).
@@ -49,7 +67,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Nål för swim man flyttar till: `setSwimPos(w,name,pos)` skapar/uppdaterar swim-posten, `pinSwim(w,name,cur,done)` öppnar `openPos` med `o={title,what,gps,noSwim}` (`#posGps` = Min position). Live: `#liMvGps`/`#liMvMap` i flytta-panelen, `liveMovePos` sparas på swimmet i `liveMove`. Formuläret: `[data-mvpin]` (`.mvpinb`) per flytt, väntande nålar i `E.mvPins[moveId]`, sparas i `save()`.
 - Menyflikarna är länkar `<a href="#flik" data-tab>` (CSS `nav.tabs :is(button,a)`), så högerklick/Ctrl-klick öppnar i ny flik. Vanligt klick gör `preventDefault` och `setTab`. Vid start läses `location.hash` om den är en giltig flik och tas bort med `replaceState`.
 - Dra och släpp i `#fmDlg` (klass `.fmdrop` under dragningen): `dropFiles(ents)` går igenom mappar rekursivt via `webkitGetAsEntry`/`readEntries`; jpg, RAW och zip (bara släppt direkt). Flera mappar en i taget slås ihop av `fmSet`.
-- RAW i Hitta saknade pass: `RAW_EXT`/`isRaw`, `exifInfo` läser även TIFF-baserade RAW (`tiffMagic`, 256 kB och sedan 2 MB) och RAF (`rafJpeg`: JPEG med EXIF på offset 84/88). `rawPreview(file)` går igenom IFD-kedjan och SubIFD (0x14A) och tar största JPEG (0x201/0x202 eller komprimering 6), plus orientering 0x112. `fmFileJpeg(it)` ger visbar JPEG (förminskad, rättvänd, cache `it.jpg`) och används av `fmImgUrl` och `fmAddPhotos`. CR3 räknas i `skip.cr3` och stöds inte. RAW+JPEG med samma namn och tid räknas en gång (JPEG behålls).
+- RAW i Hitta saknade pass (CR3 och HEIC, se ovan): `RAW_EXT`/`isRaw`, `exifInfo` läser även TIFF-baserade RAW (`tiffMagic`, 256 kB och sedan 2 MB) och RAF (`rafJpeg`: JPEG med EXIF på offset 84/88). `rawPreview(file)` går igenom IFD-kedjan och SubIFD (0x14A) och tar största JPEG (0x201/0x202 eller komprimering 6), plus orientering 0x112. `fmFileJpeg(it)` ger visbar JPEG (förminskad, rättvänd, cache `it.jpg`) och används av `fmImgUrl` och `fmAddPhotos`. RAW+JPEG med samma namn och tid räknas en gång (JPEG behålls).
 - Välj mapp: `#fmDir` (`webkitdirectory`, inte på iPhone/iPad), bara jpg och RAW tas med.
 - Lightroom Classic-katalogen (.lrcat, SQLite) är utredd men inte byggd (kräver sql.js).
 - Synkens städning av lokala bilder hoppar över `busyBlobIds()` (öppet formulär: `E.newBlobs`, `E.swimBlobs`, `blobIds(E.p)`, utkastets `blobIds` och `fd_draft`). Förut blev bilderna i ett osparat pass tomma efter en autosynk. `photoURL` faller också tillbaka på `E.newBlobs`.
@@ -88,7 +106,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Sammanfattningen bredvid Mer om passet (`#eMoreTxt`) har knappar `[data-mfocus]` som öppnar och fokuserar fältet. Den ritas bara om när innehållet ändras.
 - Bild till fångst: `[data-newfish]` under passbilderna (`renderPhotos`) skapar en fisk med bilden. Tid och plats kommer från `E.phInfo` (sätts av `addBlob(b,hint)`).
 - Dubblettskydd i Hitta saknade pass: `fmCovered` räknar samma dag eller inom 6 timmar från passets tider (`fmWin`, nattpass utan slutdatum går över midnatt), plats från passet eller swimmet (`fmPassPos`). `fmMaybe` visar pass inom 2,5 dygn som möjlig dubblett.
-- Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. HEIC stöds inte. Miniatyrer laddas lat (`fmThumbs`, `fmImgUrl`; Google-bilder hämtas med `gfetch` och gäller en timme), större vy `fmBig`, sortering och årsfilter i `fmUi`.
+- Hitta saknade pass i bilder (`openFindMissing`, dialogen `#fmDlg`, knappen `#findMissing` under Synk & backup): bildfiler och zip (`unzipImages`) ger EXIF-tid (bara DateTimeOriginal, `out.orig` i `exifInfo`) och GPS. Google Foto-kopplingen ger bara `createTime` (Google tar bort platsen), och bilder utan `cameraMake/cameraModel` hoppas över. `fmCluster` delar upp i turer, `fmCovered` jämför med passen (samma dag, inom 5 km), avfärdade i `fd_photoskip`. `fmCreate` öppnar ett ifyllt nytt pass, inget sparas automatiskt. Miniatyrer laddas lat (`fmThumbs`, `fmImgUrl`; Google-bilder hämtas med `gfetch` och gäller en timme), större vy `fmBig`, sortering och årsfilter i `fmUi`.
 - Dela en fångst som bild: `openCatchCard(pid,cid,photoId)` och `drawCatch` (samma stil som `drawYear`, dialogen `#yrDlg`). Knappar `[data-cshare]` i passvyn och `#lbxShare` i albumet. Vattennamnet dolt som standard.
 - Röstanteckning i live-läget: `recStart`/`recStop` (MediaRecorder), händelse `note` med `audio` (id i lagret `photos`), `mime`, `dur`. `blobIds(p)` = bilder + ljud och används för synk och städning, `photoIds` bara för bilder. `playAudio` sätter om blobtypen.
 - Synkknappen visar dag via `syncWhen` ("i dag 21:14", "i går 21:14", "3 dec 21:14").
@@ -110,7 +128,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
-- Välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, inte påbörjat (vridning är klar).
+- Välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, skiss visad 2026-12-09 (se Läget nu), inte byggt.
+- Leaflet lokalt i stället för från unpkg (leaflet.js, leaflet.css och markörbilder i `vendor/leaflet/` med licensen, i `CORE`). Förklarat för ägaren, inte beställt.
 - Förråd (lager) för mäskning.
 - Planering i säsongshjulet.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.

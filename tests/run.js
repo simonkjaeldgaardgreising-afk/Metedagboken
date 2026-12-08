@@ -498,7 +498,7 @@ const scenarios = {
     check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
   },
   async 'Säsongshjul: mängd- och specimenfiske'(b, base) {
-    if (/const SHOW_WHEEL=false/.test(fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8'))) {
+    if (/const SHOW_WHEEL=false/.test(fs.readFileSync(path.join(__dirname, '..', 'js', 'vatten.js'), 'utf8'))) {
       const { ctx, page } = await newApp(b, base); await tab(page, 'prognos'); await W(300);
       check('hjulet är avstängt och dolt', await page.$eval('#wheel', e => e.hidden && !e.innerHTML));
       check('inga sidfel', !page.errors.length, page.errors); await ctx.close(); return;
