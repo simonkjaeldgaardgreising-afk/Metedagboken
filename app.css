@@ -915,3 +915,5 @@ nav.tabs a{display:inline-block;text-decoration:none}
 .lostrow label.sn{flex:0 0 5em}
 .lsn{align-items:center}
 .lsn b{font-size:20px;min-width:1.5em;text-align:center}
+.chkrow{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.chkrow .sub{margin:2px 0 0}

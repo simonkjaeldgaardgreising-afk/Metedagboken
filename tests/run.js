@@ -938,6 +938,28 @@ const scenarios = {
     check('bilden sparad i passet', (await idbAll(page, 'passes')).some(x => x.date === '2024-09-10' && (x.photos || []).length === 1));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Kontrollera felskrivna värden'(b, base) {
+    const { ctx, page } = await newApp(b, base); page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Felsjön'); await page.fill('#e_date', '2025-05-01'); await page.fill('#e_dateEnd', '2025-06-20'); await page.fill('#e_start', '08:00'); await page.fill('#e_end', '10:00');
+    await page.click('#eAddCatch'); await W(100); { const c = page.locator('.catchrow').last(); await c.locator('[data-k=species]').fill('Karp'); await c.locator('[data-k=weight]').fill('12500'); }
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await tab(page, 'stats'); await W(400);
+    check('notis om felskrivna värden', (await page.textContent('.chknote')).includes('2 värden ser felskrivna ut'), await page.textContent('.chknote'));
+    await page.click('#chkOpen'); await W(300);
+    const txt = await page.textContent('#wiBody');
+    check('listan visar vikt och passlängd', /12\D?500 kg är mycket/.test(txt) && txt.includes('Passet räcker 50 dygn'), txt.slice(0, 400));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/chk.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    await page.locator('.chkrow:has-text("Passet räcker") [data-chkok]').click(); await W(300);
+    check('stämmer döljer raden', (await page.$$('.chkrow')).length === 1);
+    await page.click('[data-chkfix]'); await W(600);
+    check('rätta öppnar passet', !(await page.$eval('#editSheet', e => e.hidden)) && (await page.inputValue('#e_water')) === 'Felsjön');
+    await page.locator('.catchrow [data-k=weight]').fill('12,5'); await page.click('#eSave'); await W(1200);
+    check('listan stängs när inget är kvar', !(await page.isVisible('#wiDlg')));
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await tab(page, 'stats'); await W(300);
+    check('ingen notis efter rättning', !(await page.$('.chknote')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Bakåt ur passformuläret mitt i en ändring'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await W(300); await page.fill('#e_water', 'Testsjön');

@@ -2084,6 +2084,7 @@ function renderStats(){
     <div class="kpi"><b>${catches.filter(isRegga).length}</b><span>reggor${Object.keys(regSettings().limits||{}).length?'':' (sätt gränser under Personliga rekord)'}</span></div>
     <div class="kpi"><b>${kg.length?fmt(kg.reduce((s,c)=>s+c.weight,0)/kg.length,2)+' kg':'–'}</b><span>snittvikt</span></div>
   </div>
+  ${(()=>{const n=checkItems().length;return n?`<div class="notice chknote"><span>${n===1?'1 värde ser felskrivet ut':n+' värden ser felskrivna ut'} och kan ge konstig statistik, till exempel en vikt i gram eller ett pass som räcker i månader.</span><button class="btn small" id="chkOpen">Visa och rätta</button></div>`:''})()}
   ${noPos.length?`<div class="notice"><span>${noPos.length} vattendrag saknar position, så deras pass får inget väder: ${esc(noPos.slice(0,6).join(', '))}${noPos.length>6?' m.fl.':''}.</span><button class="btn small" id="goPos">Sätt positioner</button></div>`:''}
   ${missing.length?`<div class="notice"><span>${missing.length} pass har plats men saknar väder. Statistik och prognos blir bättre med väder på alla pass.</span><button class="btn small" id="fillWx">Hämta väder för alla</button></div>`:''}
   <h2 class="sec">Vad ger fisk?</h2>
@@ -2109,6 +2110,7 @@ function renderStats(){
   const fb=$('#fillWx');if(fb)fb.onclick=()=>fillWeather(missing,fb);
   const bc=$('#baitClean');if(bc)bc.onclick=()=>openBaitClean();
   const gp=$('#goPos');if(gp)gp.onclick=()=>setTab('vatten');
+  const co=$('#chkOpen');if(co)co.onclick=openCheck;
 }
 /* Siffrorna bakom en stapel: [data-tip] visar en liten ruta när musen är över (dator) eller vid tryck (mobil) */
 const tipBox=(()=>{let el=null,cur=null;
@@ -3981,7 +3983,7 @@ function drawChart(box,p){
   };
   draw();const ro=new ResizeObserver(draw);ro.observe(box);
 }
-function closeSheets(){const fm=E&&E.fromFm;if(fm)setTimeout(openFindMissing,350);if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
+function closeSheets(){const fm=E&&E.fromFm;if(fm)setTimeout(openFindMissing,350);if(E&&E.fromChk)setTimeout(()=>{if(checkItems().length)openCheck()},350);if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
 
 /* ---------- editor ---------- */
 let E=null,map=null,marker=null;
@@ -4275,6 +4277,24 @@ function renderLost(){const el=$('#lostList');if(!el)return;const L=(E.p.events|
 document.addEventListener('click',e=>{const b=e.target.closest('[data-clr]');if(!b)return;e.preventDefault();const i=b.parentElement.querySelector('input');if(!i)return;i.value='';i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));i.focus()});
 /* Varning för vikt eller längd som ser felskriven ut. Bara en varning, värdet sparas som det står.
    Gränser: 100 kg eller mer (troligen gram), 250 cm eller mer (troligen mm), och mer än 4 gånger artens reggagräns. */
+/* Misstänkta värden i sparade pass: samma regler som varningen i formuläret, plus pass som räcker mer än en vecka.
+   Det man markerat som rätt sparas per enhet i fd_chkok. */
+const chkOk=()=>{try{return new Set(JSON.parse(ls.get('fd_chkok')||'[]'))}catch{return new Set()}};
+function checkItems(){const ok=chkOk(),out=[];
+  for(const p of passes){if(p.sample||p.pbOnly||p.live)continue;
+    const h=passLen(p);if(h>24*7){const k='len:'+p.id+':'+p.date+':'+(p.dateEnd||'');if(!ok.has(k))out.push({k,p,txt:`Passet räcker ${fmt(h/24,0)} dygn (${p.date} till ${p.dateEnd||p.date}). Stämmer slutdatumet?`})}
+    for(const c of p.catches||[]){const w=weightWarn(c.species,c.weight,c.length);if(!w)continue;const k='fish:'+p.id+':'+c.id+':'+(c.weight??'')+':'+(c.length??'');if(!ok.has(k))out.push({k,p,c,txt:`${c.species||'Fisk'}: ${w}`})}}
+  return out.sort((a,b)=>b.p.date.localeCompare(a.p.date))}
+function openCheck(){const d=$('#wiDlg'),L=checkItems();wiState=null;
+  $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Kontrollera värden</h2>
+    <p class="sub">Värdena nedan ser felskrivna ut. Tryck Rätta för att öppna passet, eller Stämmer om värdet är rätt så visas det inte igen.</p>
+    ${L.length?L.map((x,i)=>`<div class="chkrow"><div><b>${esc(x.p.date)} · ${esc(x.p.water||'')}</b><p class="sub">${esc(x.txt)}</p></div><div class="row"><button type="button" class="btn small" data-chkok="${i}">Stämmer</button><button type="button" class="btn small primary" data-chkfix="${i}">Rätta</button></div></div>`).join(''):'<p>Inget ser felskrivet ut längre.</p>'}
+    <div class="row wbtns"><button type="button" class="btn" id="chkClose">Stäng</button></div>`;
+  $('#chkClose').onclick=()=>{d.close();render()};
+  d.querySelectorAll('[data-chkok]').forEach(b=>b.onclick=()=>{const s=chkOk();s.add(L[+b.dataset.chkok].k);ls.set('fd_chkok',JSON.stringify([...s]));openCheck()});
+  d.querySelectorAll('[data-chkfix]').forEach(b=>b.onclick=()=>{const x=L[+b.dataset.chkfix];d.close();openEdit(x.p);if(E)E.fromChk=true;
+    if(x.c)setTimeout(()=>{const r=document.querySelector(`.catchrow[data-id="${x.c.id}"]`);if(r){r.scrollIntoView({block:'center'});r.querySelector('[data-k=weight]')?.focus()}},200)});
+  if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
 function weightWarn(sp,w,l){const s=(sp||'').trim().toLowerCase();
   if(w!=null&&w>=100)return `${fmt(w,3)} kg är mycket. Vikten skrivs i kilo: ${fmt(w,0)} g är ${fmt(w/1000,3)} kg.`;
   if(l!=null&&l>=250)return `${fmt(l)} cm är mycket. Längden skrivs i cm: ${fmt(l,0)} mm är ${fmt(l/10,1)} cm.`;
