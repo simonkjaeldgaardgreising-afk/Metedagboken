@@ -276,15 +276,61 @@ applyTheme();
 
 /* ---------- EXIF (date + GPS from photos) ---------- */
 /* RAW-filer: de flesta (NEF, CR2, ARW, DNG, ORF, PEF, RW2 …) är byggda som TIFF, med EXIF och en inbyggd JPEG-förhandsbild.
-   Bara början av filen läses för tid och plats. RAF (Fujifilm) har en hel JPEG med EXIF på en känd plats. CR3 stöds inte. */
+   Bara början av filen läses för tid och plats. RAF (Fujifilm) har en hel JPEG med EXIF på en känd plats.
+   CR3 (Canon) och HEIC/HEIF (iPhone) är ISOBMFF-filer: lådor med storlek och typ. CR3 har EXIF i CMT1/CMT2/CMT4 och en JPEG-förhandsbild i PRVW.
+   HEIC har EXIF som ett eget objekt (iinf/iloc), men bilden är HEVC och kan bara visas där webbläsaren klarar det (Safari). */
 const RAW_EXT=/\.(nef|nrw|cr2|arw|srf|sr2|dng|orf|rw2|pef|raf|3fr|erf|kdc|mrw|srw|iiq|cr3)$/i;
 const isRaw=f=>!!f&&RAW_EXT.test(f.name||'');
 const isCr3=f=>/\.cr3$/i.test(f.name||'');
+const isHeic=f=>!!f&&/\.(heic|heif)$/i.test(f.name||'');
+const notJpeg=f=>isRaw(f)||isHeic(f);
+const fourcc=(v,o)=>String.fromCharCode(v.getUint8(o),v.getUint8(o+1),v.getUint8(o+2),v.getUint8(o+3));
+/* Lådorna mellan start och end i en ISOBMFF-fil (läser bara huvudena) */
+async function bmffBoxes(file,start,end){const out=[];let o=start;
+  while(o+8<=end&&out.length<500){const h=new DataView(await file.slice(o,o+16).arrayBuffer());if(h.byteLength<8)break;
+    let size=h.getUint32(0),hd=8;if(size===1&&h.byteLength>=16){size=Number(h.getBigUint64(8));hd=16}else if(size===0)size=end-o;if(size<hd)break;
+    out.push({type:fourcc(h,4),data:o+hd,end:Math.min(o+size,end)});o+=size}
+  return out}
+const bmffUuid=async(file,b)=>[...new Uint8Array(await file.slice(b.data,b.data+16).arrayBuffer())].map(x=>x.toString(16).padStart(2,'0')).join('');
+/* CR3: metadata (CMT1 = IFD0, CMT2 = EXIF, CMT4 = GPS) och förhandsbilden PRVW (ca 1600 px) eller THMB (160 px) */
+async function cr3Parts(file){const top=await bmffBoxes(file,0,file.size),out={};
+  const moov=top.find(b=>b.type==='moov');
+  if(moov)for(const b of await bmffBoxes(file,moov.data,moov.end))if(b.type==='uuid'&&await bmffUuid(file,b)==='85c0b687820f11e08111f4ce462b6a48')
+    for(const c of await bmffBoxes(file,b.data+16,b.end))if(/^(CMT[124]|THMB)$/.test(c.type))out[c.type]=c;
+  for(const b of top)if(b.type==='uuid'&&await bmffUuid(file,b)==='eaf42b5e1c984b88b9fbb7dc406e4d16')
+    for(const o of [24,16]){const c=(await bmffBoxes(file,b.data+o,b.end)).find(c=>c.type==='PRVW');if(c){out.PRVW=c;break}}
+  return out}
+async function cr3Exif(file){const P=await cr3Parts(file),dv=async b=>b?new DataView(await file.slice(b.data,b.end).arrayBuffer()):null,out={};
+  const c1=await dv(P.CMT1),c2=await dv(P.CMT2),c4=await dv(P.CMT4);
+  if(c2)Object.assign(out,tiff(c2,0,'exif'));if(c1){const i=tiff(c1,0);if(!out.date&&i.date)out.date=i.date;if(i.orient)out.orient=i.orient}if(c4)Object.assign(out,tiff(c4,0,'gps'));
+  return out.date||out.lat!=null?out:null}
+async function cr3Preview(file){const P=await cr3Parts(file);
+  for(const b of [P.PRVW,P.THMB]){if(!b)continue;const h=new Uint8Array(await file.slice(b.data,Math.min(b.data+64,b.end)).arrayBuffer());
+    for(let i=0;i+2<h.length;i++)if(h[i]===0xFF&&h[i+1]===0xD8&&h[i+2]===0xFF){const ex=await cr3Exif(file).catch(()=>null);return {blob:file.slice(b.data+i,b.end,'image/jpeg'),orient:ex&&ex.orient||1}}}
+  return null}
+/* HEIC/HEIF: EXIF-objektet hittas via iinf (typ Exif) och iloc (var i filen det ligger) */
+async function heicExif(file){
+  const meta=(await bmffBoxes(file,0,Math.min(file.size,64<<20))).find(b=>b.type==='meta');if(!meta||meta.end-meta.data>(4<<20))return null;
+  const v=new DataView(await file.slice(meta.data,meta.end).arrayBuffer());
+  const kids=(s,e)=>{const r=[];let o=s;while(o+8<=e){const sz=v.getUint32(o);if(sz<8)break;r.push({t:fourcc(v,o+4),s:o+8,e:Math.min(o+sz,e)});o+=sz}return r};
+  const K=kids(4,v.byteLength),iinf=K.find(k=>k.t==='iinf'),iloc=K.find(k=>k.t==='iloc');if(!iinf||!iloc)return null;
+  let o=iinf.s+4;o+=v.getUint8(iinf.s)?4:2;let exifId=null;
+  for(const b of kids(o,iinf.e)){if(b.t!=='infe')continue;const ver=v.getUint8(b.s);if(ver<2)continue;const w=ver===2?2:4,id=w===2?v.getUint16(b.s+4):v.getUint32(b.s+4);if(fourcc(v,b.s+4+w+2)==='Exif'){exifId=id;break}}
+  if(exifId==null)return null;
+  o=iloc.s;const lv=v.getUint8(o);o+=4;const a=v.getUint8(o),c=v.getUint8(o+1);o+=2;const offS=a>>4,lenS=a&15,baseS=c>>4,idxS=lv?c&15:0;
+  const rd=n=>{const x=n===2?v.getUint16(o):n===4?v.getUint32(o):n===8?Number(v.getBigUint64(o)):0;o+=n;return x};
+  const cnt=rd(lv<2?2:4);
+  for(let i=0;i<cnt;i++){const id=rd(lv<2?2:4),cm=lv?rd(2)&15:0;rd(2);const base=rd(baseS),ec=rd(2);let first=null;
+    for(let j=0;j<ec;j++){if(lv&&idxS)rd(idxS);const eo=rd(offS),el=rd(lenS);if(!first)first={eo,el}}
+    if(id!==exifId)continue;if(cm!==0||!first)return null;
+    const st=base+first.eo,d=new DataView(await file.slice(st,st+Math.min(first.el||1<<20,1<<20)).arrayBuffer());return tiff(d,4+d.getUint32(0))}
+  return null}
 const tiffMagic=v=>{const b=v.getUint16(0);if(b!==0x4949&&b!==0x4D4D)return false;const m=v.getUint16(2,b===0x4949);return m===42||m===0x4F52||m===0x5352||m===0x55};
 async function rafJpeg(file){const h=await file.slice(0,92).arrayBuffer();if(new TextDecoder().decode(h.slice(0,8))!=='FUJIFILM')return null;const v=new DataView(h);const off=v.getUint32(84),len=v.getUint32(88);return off&&len?file.slice(off,off+len,'image/jpeg'):null}
 /* Läser IFD-kedjan i en TIFF-baserad RAW och ger den största inbyggda JPEG-bilden och orienteringen */
 async function rawPreview(file){
   if(/\.raf$/i.test(file.name)){const j=await rafJpeg(file);return j?{blob:j,orient:1}:null}
+  if(isCr3(file))return await cr3Preview(file).catch(()=>null);
   for(const size of [1<<20,8<<20]){try{
     const v=new DataView(await file.slice(0,Math.min(size,file.size)).arrayBuffer());if(!tiffMagic(v))return null;
     const le=v.getUint16(0)===0x4949,u16=o=>v.getUint16(o,le),u32=o=>v.getUint32(o,le);
@@ -303,12 +349,19 @@ async function rawPreview(file){
     return null}catch(e){if(!(e instanceof RangeError))return null}}
   return null}
 /* Visbar JPEG för en bild i Hitta saknade pass: vanliga bilder som de är, RAW via den inbyggda förhandsbilden (förminskad och rättvänd) */
-async function fmFileJpeg(it){const f=it.file;if(!isRaw(f))return f;if(it.jpg)return it.jpg;
+/* Reserv när createImageBitmap inte klarar formatet men <img> gör det (HEIC i Safari) */
+async function imgJpeg(f,max){const u=URL.createObjectURL(f);try{const im=new Image();im.src=u;await im.decode();const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));
+  const c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+  return await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error('jpeg')),'image/jpeg',.84))}finally{URL.revokeObjectURL(u)}}
+async function fmFileJpeg(it){const f=it.file;if(it.jpg)return it.jpg;
+  if(isHeic(f)){let b=await shrink(f,1800);if(b===f)b=await imgJpeg(f,1800).catch(()=>f);if(b===f){const e=new Error('HEIC-bilden kan inte visas i den här webbläsaren');e.heic=true;throw e}return it.jpg=b}
+  if(!isRaw(f))return f;
   const pr=await rawPreview(f);if(!pr)throw new Error('Ingen förhandsbild i RAW-filen');
   let b=await shrink(pr.blob);const deg={3:180,6:90,8:270}[pr.orient];if(deg)b=await rotateBlob(b,deg);return it.jpg=b}
 async function exifInfo(file){
   try{
-    if(isCr3(file))return null;
+    const h=new DataView(await file.slice(0,12).arrayBuffer());
+    if(h.byteLength>=12&&fourcc(h,4)==='ftyp')return fourcc(h,8)==='crx '?await cr3Exif(file):await heicExif(file);
     if(/\.raf$/i.test(file.name||'')){const j=await rafJpeg(file);return j?await exifInfo(j):null}
     for(const size of [262144,2<<20]){const v0=new DataView(await file.slice(0,Math.min(size,file.size)).arrayBuffer());
       if(!tiffMagic(v0))break;try{return tiff(v0,0)}catch(e){if(!(e instanceof RangeError))return null}}
@@ -319,16 +372,19 @@ async function exifInfo(file){
   }catch{}
   return null;
 }
-function tiff(v,t){
+function tiff(v,t,kind){
   const le=v.getUint16(t)===0x4949,u16=p=>v.getUint16(p,le),u32=p=>v.getUint32(p,le);
   const ifd=off=>{const n=u16(t+off),tags={};for(let i=0;i<n;i++){const e=t+off+2+i*12;tags[u16(e)]={count:u32(e+4),vo:e+8}}return tags};
   const str=g=>{const p=g.count>4?t+u32(g.vo):g.vo;let s='';for(let i=0;i<g.count-1;i++)s+=String.fromCharCode(v.getUint8(p+i));return s};
   const rat=g=>{const p=t+u32(g.vo),a=[];for(let i=0;i<g.count;i++)a.push(u32(p+i*8)/(u32(p+i*8+4)||1));return a};
   const out={},i0=ifd(u32(t+4));
-  if(i0[0x8769]){const ex=ifd(u32(i0[0x8769].vo));const d=ex[0x9003]||ex[0x9004];if(d){out.date=str(d);out.orig=true}}
-  if(!out.date&&i0[0x0132])out.date=str(i0[0x0132]);
+  const ex=kind==='exif'?i0:!kind&&i0[0x8769]?ifd(u32(i0[0x8769].vo)):null;
+  if(ex){const d=ex[0x9003]||ex[0x9004];if(d){out.date=str(d);out.orig=true}}
+  if(!kind&&!out.date&&i0[0x0132])out.date=str(i0[0x0132]);
+  if(!kind&&i0[0x112])out.orient=u16(i0[0x112].vo);
   if(out.date&&/^\d{4}:\d\d:\d\d \d\d:\d\d/.test(out.date))out.date=out.date.slice(0,4)+'-'+out.date.slice(5,7)+'-'+out.date.slice(8,10)+' '+out.date.slice(11,16);else delete out.date;
-  if(i0[0x8825]){const g=ifd(u32(i0[0x8825].vo));if(g[2]&&g[4]){const dms=a=>a[0]+a[1]/60+a[2]/3600;let la=dms(rat(g[2])),lo=dms(rat(g[4]));if(g[1]&&String.fromCharCode(v.getUint8(g[1].vo))==='S')la=-la;if(g[3]&&String.fromCharCode(v.getUint8(g[3].vo))==='W')lo=-lo;if(la||lo){out.lat=la;out.lon=lo}}}
+  const gi=kind==='gps'?i0:!kind&&i0[0x8825]?ifd(u32(i0[0x8825].vo)):null;
+  if(gi){const g=gi;if(g[2]&&g[4]){const dms=a=>a[0]+a[1]/60+a[2]/3600;let la=dms(rat(g[2])),lo=dms(rat(g[4]));if(g[1]&&String.fromCharCode(v.getUint8(g[1].vo))==='S')la=-la;if(g[3]&&String.fromCharCode(v.getUint8(g[3].vo))==='W')lo=-lo;if(la||lo){out.lat=la;out.lon=lo}}}
   return out;
 }
 
@@ -4860,7 +4916,7 @@ async function wiSave(){const S=wiState,ex=wiExisting(),now=new Date().toISOStri
     const rec={id:uid(),kind:'waterinfo',water:w,src:'import',createdAt:now,updatedAt:now};if(r.lat!=null){rec.lat=r.lat;rec.lon=r.lon}
     await put('passes',rec);all.push(rec);n++}
   refresh();$('#wiDlg').close();wiState=null;render();toast(n===1?'1 vatten lades till':n+' vatten lades till');autoSync()}
-async function unzipImages(file){return (await unzipFiles(file,/\.jpe?g$/i)).map(x=>new File([x.blob],x.name.split('/').pop(),{type:'image/jpeg'}))}
+async function unzipImages(file){return (await unzipFiles(file,/\.(jpe?g|heic|heif)$/i)).map(x=>new File([x.blob],x.name.split('/').pop(),{type:/\.jpe?g$/i.test(x.name)?'image/jpeg':'image/heic'}))}
 /* Packar upp de filer i en zip vars namn matchar re. Ger [{name,blob}] med hela sökvägen i zip-filen. */
 async function unzipFiles(file,re){
   const buf=await file.arrayBuffer(),v=new DataView(buf),out=[];
@@ -4904,13 +4960,13 @@ async function fmFromFiles(files){
   for(const f of files){if(/\.zip$/i.test(f.name)||f.type==='application/zip'){st.textContent=`Packar upp ${f.name}…`;list.push(...await unzipImages(f))}else list.push(f)}
   const items=[],skip={nodate:0,unread:0,cr3:0};
   for(let i=0;i<list.length;i++){if(i%20===0){st.textContent=`Läser bild ${i+1} av ${list.length}…`;await sleep(0)}
-    const f=list[i];if(isCr3(f)){skip.cr3++;continue}const x=await exifInfo(f);
-    if(!x){const h=new Uint8Array(await f.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8||isRaw(f))skip.nodate++;else skip.unread++;continue}
+    const f=list[i];const x=await exifInfo(f);
+    if(!x){const h=new Uint8Array(await f.slice(0,2).arrayBuffer());if(h[0]===0xFF&&h[1]===0xD8||notJpeg(f))skip.nodate++;else skip.unread++;continue}
     if(!x.orig||!x.date){skip.nodate++;continue}
     const [date,time]=x.date.split(' ');items.push({date,time,lat:x.lat??null,lon:x.lon??null,file:f,name:f.name})}
-  /* Samma bild som både RAW och JPEG (samma namn och tid) räknas en gång: JPEG-filen behålls */
-  const base=it=>it.name.replace(/\.[^.]+$/,'').toLowerCase()+'|'+it.date+' '+it.time,jp=new Set(items.filter(it=>!isRaw(it.file)).map(base));
-  const out=items.filter(it=>!isRaw(it.file)||!jp.has(base(it)));
+  /* Samma bild som både RAW/HEIC och JPEG (samma namn och tid) räknas en gång: JPEG-filen behålls */
+  const base=it=>it.name.replace(/\.[^.]+$/,'').toLowerCase()+'|'+it.date+' '+it.time,jp=new Set(items.filter(it=>!notJpeg(it.file)).map(base));
+  const out=items.filter(it=>!notJpeg(it.file)||!jp.has(base(it)));
   return {items:out,skip,src:'file',n:list.length-(items.length-out.length)}}
 async function fmFromGoogle(win){
   const st=$('#fmStatus');gpCancel=false;
@@ -4964,8 +5020,8 @@ function fmRender(){
   const b=$('#fmBody'),S=fmState,sk=fmSkip(),sp=fmSkipP();
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>
     <p>Välj bilder från dina fisketurer, så letar appen efter turer som saknar pass. Inget skapas av sig självt: du ser förslagen och väljer själv.</p>
-    <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.zip,application/zip,.nef,.nrw,.cr2,.arw,.srf,.sr2,.dng,.orf,.rw2,.pef,.raf,.3fr,.erf,.kdc,.mrw,.srw,.iiq" multiple hidden></label>${'webkitdirectory' in document.createElement('input')&&!/iPhone|iPad|iPod/.test(navigator.userAgent)?'<label class="btn">Välj en mapp<input type="file" id="fmDir" webkitdirectory multiple hidden></label>':''}${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
-    <p class="sub"><b>Bildfiler</b> ger både tid och plats, även RAW-filer (till exempel NEF, CR2, ARW, DNG, ORF och RAF, men inte CR3). <b>Välj en mapp</b> tar med alla bilder i mappen och dess undermappar. Välj fler mappar en i taget, de läggs till i listan. Du kan också dra flera mappar och bilder hit på en gång. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
+    <div class="row"><label class="btn primary">Välj bildfiler<input type="file" id="fmFiles" accept="image/jpeg,.jpg,.jpeg,.heic,.heif,image/heic,image/heif,.cr3,.zip,application/zip,.nef,.nrw,.cr2,.arw,.srf,.sr2,.dng,.orf,.rw2,.pef,.raf,.3fr,.erf,.kdc,.mrw,.srw,.iiq" multiple hidden></label>${'webkitdirectory' in document.createElement('input')&&!/iPhone|iPad|iPod/.test(navigator.userAgent)?'<label class="btn">Välj en mapp<input type="file" id="fmDir" webkitdirectory multiple hidden></label>':''}${clientId()?'<button type="button" class="btn" id="fmGoogle">Från Google Foto</button>':''}</div>
+    <p class="sub"><b>Bildfiler</b> ger både tid och plats, även RAW-filer (till exempel NEF, CR2, CR3, ARW, DNG, ORF och RAF) och HEIC från iPhone. HEIC-bilder visas bara i webbläsare som klarar formatet, till exempel Safari. <b>Välj en mapp</b> tar med alla bilder i mappen och dess undermappar. Välj fler mappar en i taget, de läggs till i listan. Du kan också dra flera mappar och bilder hit på en gång. På datorn kan du söka på till exempel "fisk" på photos.google.com, markera bilderna och välja Ladda ner. Zip-filen går att välja direkt här.${clientId()?' <b>Google Foto</b> ger bara datum, eftersom Google tar bort platsen när en app hämtar bilderna.':''}</p>
     <p class="sub">Bara kamerans tagningstid används. Bilder utan den, som skärmdumpar och bilder som skickats via Messenger eller WhatsApp, hoppas över så att de inte ger fel datum.</p>
     <p class="sub" id="fmStatus" aria-live="polite"></p>`;
   if(!S){b.innerHTML=intro;fmBind();return}
@@ -5017,11 +5073,11 @@ function fmBind(){
     dlg.addEventListener('dragleave',e=>{if(e.target===dlg)dlg.classList.remove('fmdrop')});
     dlg.addEventListener('drop',async e=>{e.preventDefault();dlg.classList.remove('fmdrop');const st=$('#fmStatus');
       const ents=[...e.dataTransfer.items].map(i=>i.webkitGetAsEntry&&i.webkitGetAsEntry()).filter(Boolean),loose=ents.length?[]:[...e.dataTransfer.files];
-      try{if(st)st.textContent='Letar efter bilder i mapparna…';const files=[...loose,...await dropFiles(ents)].filter(x=>/\.(jpe?g|zip)$/i.test(x.name)||isRaw(x));
+      try{if(st)st.textContent='Letar efter bilder i mapparna…';const files=[...loose,...await dropFiles(ents)].filter(x=>/\.(jpe?g|zip)$/i.test(x.name)||notJpeg(x));
         if(!files.length){if(st)st.textContent='Inga bilder hittades.';return}
         fmSet(await fmFromFiles(files))}catch(err){if(st)st.innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}})}
   /* Hel mapp med undermappar: bara bildfiler tas med (inte zip, sidofiler och liknande) */
-  const fd=$('#fmDir');if(fd)fd.onchange=async e=>{const files=[...e.target.files].filter(x=>/\.(jpe?g)$/i.test(x.name)||isRaw(x));e.target.value='';
+  const fd=$('#fmDir');if(fd)fd.onchange=async e=>{const files=[...e.target.files].filter(x=>/\.(jpe?g)$/i.test(x.name)||notJpeg(x));e.target.value='';
     if(!files.length){$('#fmStatus').textContent='Inga bilder i mappen.';return}
     try{const r=await fmFromFiles(files);fmSet(r)}catch(err){$('#fmStatus').innerHTML=`<span class="err">${esc(err.message||'Bilderna gick inte att läsa')}</span>`}};
   const g=$('#fmGoogle');if(g)g.onclick=async()=>{let win=null;if(tokenValid())win=window.open('','gphotos');
@@ -5053,11 +5109,11 @@ async function fmMask(c){
 }
 /* Lägger turens bilder i passet som är öppet i formuläret */
 async function fmAddPhotos(c,next){
-  const st=$('#gpStatus'),L=c.items.slice(0,20);let n=0;
+  const st=$('#gpStatus'),L=c.items.slice(0,20);let n=0,heic=0;
   for(let i=0;i<L.length;i++){const it=L[i];if(st)st.textContent=`Lägger till bild ${i+1} av ${L.length}…`;
     try{const b=it.file?await fmFileJpeg(it):fmState&&Date.now()-fmState.at<55*6e4?await (await gfetch(it.gp+'=w2048-h2048')).blob():null;if(!b)continue;if(!E)return;
-      const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);n++;renderPhotos()}catch{}}
-  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${L.every(x=>!fmLive(x))?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
+      const h={date:it.date+' '+it.time,...(it.lat!=null?{lat:it.lat,lon:it.lon}:{})};await addBlob(await shrink(b),h);E.hints.push(h);n++;renderPhotos()}catch(e){if(e&&e.heic)heic++}}
+  if(st)st.textContent=`${n} bild${n===1?'':'er'} från turen lades till. ${next||'Koppla dem till fiskarna och tryck Spara.'}${c.items.length>20?' Bara de 20 första bilderna togs med.':''}${heic?` ${heic} HEIC-bild${heic===1?'':'er'} kan inte visas i den här webbläsaren. Öppna i Safari, eller spara dem som JPEG.`:''}${L.every(x=>!fmLive(x))?' Bilderna fanns inte kvar efter omstarten. Välj dem igen i Hitta saknade pass, eller lägg till dem här.':''}`;
 }
 /* Samma tur som ett pass man redan har: öppna passet och lägg till bilderna. Turen avfärdas när passet sparas. */
 async function fmAddTo(c,pid){

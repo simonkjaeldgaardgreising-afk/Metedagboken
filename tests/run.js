@@ -39,6 +39,38 @@ function jpgExif(date, lat, lon) {
   const tiff = b.subarray(0, Math.max(o, gpsAt)); const app1 = Buffer.concat([Buffer.from([0xFF, 0xE1, 0, 0]), Buffer.from('Exif\0\0', 'latin1'), tiff]); app1.writeUInt16BE(app1.length - 2, 2);
   return Buffer.concat([JPG.subarray(0, 2), app1, JPG.subarray(2)]);
 }
+/* Liten TIFF (little endian) där IFD0 har de givna fälten: [tagg, typ, antal, tal eller Buffer] */
+function mkTiff(ents) {
+  const n = ents.length, head = Buffer.alloc(8 + 2 + n * 12 + 4); head.write('II', 0); head.writeUInt16LE(42, 2); head.writeUInt32LE(8, 4); head.writeUInt16LE(n, 8);
+  const data = []; let at = head.length;
+  ents.forEach(([tag, type, cnt, v], i) => { const p = 10 + i * 12; head.writeUInt16LE(tag, p); head.writeUInt16LE(type, p + 2); head.writeUInt32LE(cnt, p + 4);
+    if (Buffer.isBuffer(v)) { if (v.length <= 4) v.copy(head, p + 8); else { head.writeUInt32LE(at, p + 8); data.push(v); at += v.length; } } else if (type === 3) head.writeUInt16LE(v, p + 8); else head.writeUInt32LE(v, p + 8); });
+  return Buffer.concat([head, ...data]);
+}
+const exifDate = d => Buffer.from(d.replace(/-/g, ':').replace('T', ' ') + ':00\0', 'latin1');
+const gpsRat = v => { const b = Buffer.alloc(24), d = Math.floor(v), m = Math.floor((v - d) * 60), s = Math.round(((v - d) * 60 - m) * 60 * 1000); [[d, 1], [m, 1], [s, 1000]].forEach(([n, q], i) => { b.writeUInt32LE(n, i * 8); b.writeUInt32LE(q, i * 8 + 4); }); return b; };
+const box = (type, ...parts) => { const body = Buffer.concat(parts), h = Buffer.alloc(8); h.writeUInt32BE(8 + body.length, 0); h.write(type, 4, 'latin1'); return Buffer.concat([h, body]); };
+const hex = h => Buffer.from(h, 'hex');
+/* Låtsas-CR3: ftyp crx, moov med Canons metadata-uuid (CMT1 orientering, CMT2 EXIF-tid, CMT4 GPS) och förhandsbilden PRVW */
+function cr3File(date, lat, lon, jpeg, orient = 1) {
+  const cmt1 = mkTiff([[0x112, 3, 1, orient]]), cmt2 = mkTiff([[0x9003, 2, 20, exifDate(date)]]);
+  const cmt4 = mkTiff([[1, 2, 2, Buffer.from('N\0')], [2, 5, 3, gpsRat(lat)], [3, 2, 2, Buffer.from('E\0')], [4, 5, 3, gpsRat(lon)]]);
+  const prvwHead = Buffer.alloc(12); prvwHead.writeUInt16BE(40, 4); prvwHead.writeUInt16BE(20, 6); prvwHead.writeUInt32BE(jpeg.length, 8);
+  return Buffer.concat([box('ftyp', Buffer.from('crx \0\0\0\x01crx isom', 'latin1')),
+    box('moov', box('uuid', hex('85c0b687820f11e08111f4ce462b6a48'), box('CNCV', Buffer.from('CanonCR3_001/00.09.00/00.00.00')), box('CMT1', cmt1), box('CMT2', cmt2), box('CMT3', Buffer.alloc(8)), box('CMT4', cmt4))),
+    box('uuid', hex('eaf42b5e1c984b88b9fbb7dc406e4d16'), Buffer.alloc(8), box('PRVW', prvwHead, jpeg)), box('mdat', Buffer.alloc(16))]);
+}
+/* Låtsas-HEIC: meta med iinf (hvc1 + Exif) och iloc som pekar in i mdat */
+function heicFile(date, lat, lon) {
+  const j = jpgExif(date, lat, lon), tiff = j.subarray(12, 4 + j.readUInt16BE(4)), exif = Buffer.concat([Buffer.from([0, 0, 0, 6]), Buffer.from('Exif\0\0', 'latin1'), tiff]), img = Buffer.alloc(32);
+  const infe = (id, t) => { const b = Buffer.alloc(13); b.writeUInt8(2, 0); b.writeUInt16BE(id, 4); b.write(t, 8, 'latin1'); return box('infe', b); };
+  const iinf = box('iinf', Buffer.from([0, 0, 0, 0, 0, 2]), infe(1, 'hvc1'), infe(2, 'Exif'));
+  const mk = (o1, o2) => { const b = Buffer.alloc(4 + 2 + 2 + 2 * 14); b.writeUInt8(0x44, 4); b.writeUInt8(0, 5); b.writeUInt16BE(2, 6); let p = 8;
+    for (const [id, off, len] of [[1, o1, img.length], [2, o2, exif.length]]) { b.writeUInt16BE(id, p); b.writeUInt16BE(0, p + 2); b.writeUInt16BE(1, p + 4); b.writeUInt32BE(off, p + 6); b.writeUInt32BE(len, p + 10); p += 14; } return box('iloc', b); };
+  const ftyp = box('ftyp', Buffer.from('heic\0\0\0\0mif1heic', 'latin1')), metaLen = box('meta', Buffer.alloc(4), box('hdlr', Buffer.alloc(25)), iinf, mk(0, 0)).length;
+  const base = ftyp.length + metaLen + 8;
+  return Buffer.concat([ftyp, box('meta', Buffer.alloc(4), box('hdlr', Buffer.alloc(25)), iinf, mk(base, base + img.length)), box('mdat', img, exif)]);
+}
 function zipStored(files) {
   const parts = [], cen = []; let off = 0;
   for (const [name, data] of files) { const n = Buffer.from(name); const h = Buffer.alloc(30); h.writeUInt32LE(0x04034b50, 0); h.writeUInt32LE(data.length, 18); h.writeUInt32LE(data.length, 22); h.writeUInt16LE(n.length, 26);
@@ -1039,7 +1071,6 @@ const scenarios = {
     fs.writeFileSync(path.join(dir, '2023', 'juni', 'DSC_0002.ARW'), rawTiff('2023-06-01T07:40', 56.9001, 14.8, wide, 1));
     fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.NEF'), rawTiff('2023-07-02T05:00', 57.2, 15.1, wide, 1));
     fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.JPG'), jpgExif('2023-07-02T05:00', 57.2, 15.1));
-    fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0004.CR3'), Buffer.from('....ftypcrx '));
     fs.writeFileSync(path.join(dir, '2023', 'juli', 'IMG_0003.xmp'), '<x/>');
     { const j = jpgExif('2023-08-15T19:30', 58.1, 13.2), h = Buffer.alloc(100); h.write('FUJIFILMCCD-RAW ', 0, 'latin1'); h.writeUInt32BE(100, 84); h.writeUInt32BE(j.length, 88);
       fs.writeFileSync(path.join(dir, 'DSCF0005.RAF'), Buffer.concat([h, j])); }
@@ -1047,7 +1078,7 @@ const scenarios = {
     if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/raw-mobil.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await W(200); }
     await page.setInputFiles('#fmDir', dir); await W(1500);
     const txt = await page.textContent('#fmBody');
-    check('mapp med undermappar läses, RAW+JPEG räknas en gång', txt.includes('5 bilder lästa') && txt.includes('3 turer') && txt.includes('15 aug 2023') && txt.includes('1 CR3-filer stöds inte än'), txt.slice(0, 400));
+    check('mapp med undermappar läses, RAW+JPEG räknas en gång', txt.includes('4 bilder lästa') && txt.includes('3 turer') && txt.includes('15 aug 2023'), txt.slice(0, 400));
     { const dir2 = fs.mkdtempSync(path.join(os.tmpdir(), 'mdb-raw2-')); fs.writeFileSync(path.join(dir2, 'DSC_0100.NEF'), rawTiff('2022-05-20T08:00', 59.3, 18.0, wide, 1));
       await page.setInputFiles('#fmDir', dir2); await W(1200); const t2 = await page.textContent('#fmBody');
       check('nästa mapp läggs till i listan', t2.includes('4 turer') && t2.includes('20 maj 2022'), t2.match(/\d+ bilder lästa[^.]*/)?.[0]); fs.rmSync(dir2, { recursive: true, force: true }); }
@@ -1063,6 +1094,36 @@ const scenarios = {
     await card.locator('[data-fmnew], button:has-text("Skapa pass")').first().click(); await W(1500);
     check('RAW-bilder läggs i passet som JPEG', (await page.$$('#photoList img[data-photo]')).length === 2 && await page.inputValue('#e_start') === '06:10');
     fs.rmSync(dir, { recursive: true, force: true });
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'CR3 och HEIC i Hitta saknade pass'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await tab(page, 'sync'); await page.click('#findMissing'); await W(300);
+    const wide = Buffer.from(await page.evaluate(async () => { const c = document.createElement('canvas'); c.width = 40; c.height = 20; c.getContext('2d').fillRect(0, 0, 10, 10); const b = await new Promise(r => c.toBlob(r, 'image/jpeg'));
+      return await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(b); }); }), 'base64');
+    await page.setInputFiles('#fmFiles', [
+      { name: 'IMG_1001.CR3', mimeType: 'application/octet-stream', buffer: cr3File('2023-05-04T06:15', 57.3, 15.2, wide, 6) },
+      { name: 'IMG_1002.CR3', mimeType: 'application/octet-stream', buffer: cr3File('2023-05-04T07:05', 57.3001, 15.2, wide, 1) },
+      { name: 'IMG_2001.HEIC', mimeType: 'image/heic', buffer: heicFile('2023-06-20T21:40', 58.4, 12.6) },
+      { name: 'IMG_2002.HEIC', mimeType: 'image/heic', buffer: heicFile('2023-06-20T22:10', 58.4001, 12.6) },
+      { name: 'IMG_2002.JPG', mimeType: 'image/jpeg', buffer: jpgExif('2023-06-20T22:10', 58.4001, 12.6) }]);
+    await W(1500);
+    const txt = await page.textContent('#fmBody');
+    check('CR3 ger tid och plats', /4 maj 2023 kl 06:15–07:05[\s\S]*2 bilder/.test(txt), txt.slice(0, 500));
+    check('HEIC ger tid och plats, HEIC+JPEG räknas en gång', /20 jun 2023 kl 21:40–22:10[\s\S]*2 bilder/.test(txt) && txt.includes('4 bilder lästa') && !txt.includes('CR3-filer'), txt.slice(0, 500));
+    const card = page.locator('.fmcard', { hasText: '4 maj 2023' });
+    await card.locator('img').first().scrollIntoViewIfNeeded(); await W(800);
+    const sz = await card.locator('img').first().evaluate(i => i.src.startsWith('blob:') ? i.naturalWidth + 'x' + i.naturalHeight : 'ingen');
+    check('miniatyr från CR3-filens förhandsbild, rättvänd', sz === '20x40', sz);
+    await card.locator('[data-fmnew], button:has-text("Skapa pass")').first().click(); await W(1500);
+    check('CR3-bilder läggs i passet som JPEG', (await page.$$('#photoList img[data-photo]')).length === 2 && await page.inputValue('#e_start') === '06:15');
+    page.on('dialog', d => d.accept()); await page.click('#editSheet [data-close]'); await W(800);
+    if (!(await page.isVisible('#fmDlg'))) { await tab(page, 'sync'); await page.click('#findMissing'); await W(500); }
+    const hc = page.locator('.fmcard', { hasText: '20 jun 2023' });
+    await hc.locator('[data-fmnew], button:has-text("Skapa pass")').first().click(); await W(1500);
+    const st = await page.textContent('#gpStatus');
+    check('HEIC som inte kan visas: JPEG-kopian läggs till och HEIC förklaras', (await page.$$('#photoList img[data-photo]')).length === 1 && /1 HEIC-bild kan inte visas/.test(st), st);
+    check('passet får tiden från HEIC', await page.inputValue('#e_start') === '21:40');
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Hitta saknade pass i bilder'(b, base) {
