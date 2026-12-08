@@ -1994,6 +1994,28 @@ const scenarios = {
       check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
     } finally { wxOpts.dir = null; }
   },
+  async 'Vind per swim när man flyttar'(b, base) {
+    wxOpts.dir = 270;
+    try {
+      const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly), now = new Date().toISOString();
+      const sw = (name, lon) => ({ id: 'sw-' + name, kind: 'swim', water: 'Vindsjön', name, lat: 57.700, lon, notes: '', photos: [], updatedAt: now });
+      const fish = (id, spot) => ({ id, species: 'Karp', weight: 10, count: 1, length: null, time: '21:00', date: '', bait: '', notes: '', spot });
+      const ps = [0, 1].map(i => ({ ...tpl, id: 'fm' + i, water: 'Vindsjön', spot: 'Östra', moves: [{ id: 'mv' + i, spot: 'Västra', date: '', time: '20:00' }], date: `2025-06-1${i}`, dateEnd: '', start: '18:00', end: '23:00', target: 'Karp', lat: 57.700, lon: 11.970,
+        catches: [fish('fa' + i, 'Västra'), ...(i === 0 ? [fish('fb' + i, 'Västra')] : [])], events: [] }));
+      fx.passes = [sw('Östra', 11.975), sw('Västra', 11.965), ...ps];
+      const F = path.join(os.tmpdir(), 'metedagboken-fixtures-vindflytt.json'); fs.writeFileSync(F, JSON.stringify(fx));
+      const { ctx, page } = await newApp(b, base, null, { import: false });
+      await tab(page, 'sync'); await page.setInputFiles('#importFile', F); await W(4000);
+      await tab(page, 'pass'); await page.locator('#list .card', { has: page.locator('.dblock b', { hasText: /^10$/ }) }).filter({ hasText: 'Vindsjön' }).first().click(); await W(500);
+      const t = await page.textContent('#viewSheet');
+      check('vinden per swim i passet', /mot Östra, från Västra/.test(t), t.match(/Västlig[^\n]{0,160}/)?.[0]);
+      await page.goBack(); await W(300);
+      await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Vindsjön"] td:first-child'); await W(500);
+      const v = await page.textContent('#viewSheet');
+      check('varje swim räknas för sig', /Vind mot swimmet\s*2\s*0 %/.test(v) && /Vind från swimmet\s*2\s*3 fiskar|Vind från swimmet\s*2\s*100 %/.test(v), v.match(/Vinden dagarna före[\s\S]{0,400}/)?.[0]);
+      check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    } finally { wxOpts.dir = null; }
+  },
   async 'Vikter visas exakt'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Provån'); await page.fill('#e_date', '2025-11-20');

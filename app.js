@@ -1005,7 +1005,7 @@ const bearing=(a,b)=>{const y=Math.sin((b.lon-a.lon)*Math.PI/180)*Math.cos(b.lat
 function waterCenter(w){const g=depthFor(w);if(g){const G=g.grid;return {lat:G.lat0+G.ny*G.dLat/2,lon:G.lon0+G.nx*G.dLon/2}}
   const ss=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);if(ss.length<2)return wiPos(w);return {lat:ss.reduce((t,s)=>t+ +s.lat,0)/ss.length,lon:ss.reduce((t,s)=>t+ +s.lon,0)/ss.length}}
 /* Hur vinden står mot swimmet: 'mot' (blåser in mot swimmet), 'från' eller 'längs' */
-function windRel(p,dir){if(dir==null)return null;const c=waterCenter(p.water),s=findSwim(p.water,p.spot),sp=s&&s.lat!=null?{lat:+s.lat,lon:+s.lon}:null;if(!c||!sp||distM(c,sp)<25)return null;
+function windRel(p,dir,spot=p.spot){if(dir==null)return null;const c=waterCenter(p.water),s=findSwim(p.water,spot),sp=s&&s.lat!=null?{lat:+s.lat,lon:+s.lon}:null;if(!c||!sp||distM(c,sp)<25)return null;
   const d=angDiff((dir+180)%360,bearing(c,sp));return d<=60?'mot':d>=120?'från':'längs'}
 const DIRL=['nordlig','nordostlig','ostlig','sydostlig','sydlig','sydvästlig','västlig','nordvästlig'];
 const dirWord=d=>d==null?'':DIRL[Math.round(((d%360)+360)%360/45)%8];
@@ -1016,9 +1016,12 @@ function preSummary(p){const pre=p.weather&&p.weather.pre;if(!pre||!pre.length)r
   let run=0;for(let k=pre.length-1;k>=0;k--){const d=pre[k];if(d.dir!=null&&dir!=null&&angDiff(d.dir,dir)<=45&&d.wind>=2)run++;else break}
   const wind=pre.reduce((t,d)=>t+(d.wind||0),0)/pre.length,rain=pre.reduce((t,d)=>t+(d.precip||0),0);
   const dp=pre.reduce((t,d)=>t+(d.dp||0),0),tt=pre.length>1&&pre[0].temp!=null&&pre[pre.length-1].temp!=null?pre[pre.length-1].temp-pre[0].temp:null;
-  return {dir,run,wind,rain,dp,tt,rel:run>=2&&wind>=2?windRel(p,dir):null}}
+  const on=run>=2&&wind>=2;
+  /* Flera swim i passet: vinden mot vart och ett av dem (bara de som har en nål) */
+  const rels=on&&(p.moves||[]).length?passSpots(p).map(s=>({spot:s,rel:windRel(p,dir,s)})).filter(x=>x.rel):[];
+  return {dir,run,wind,rain,dp,tt,rel:on?windRel(p,dir):null,rels}}
 function preTxt(p){const S=preSummary(p);if(!S)return '';const parts=[];
-  if(S.dir!=null&&S.wind>=2)parts.push(`${dirWord(S.dir).replace(/^./,c=>c.toUpperCase())} vind${S.run>=2?` ${S.run} dagar i rad`:''}, i snitt ${fmt(S.wind,0)} m/s${S.rel==='mot'?', <b>blåste mot ditt swim</b>':S.rel==='från'?', blåste från ditt swim':S.rel==='längs'?', längs ditt swim':''}`);
+  if(S.dir!=null&&S.wind>=2)parts.push(`${dirWord(S.dir).replace(/^./,c=>c.toUpperCase())} vind${S.run>=2?` ${S.run} dagar i rad`:''}, i snitt ${fmt(S.wind,0)} m/s${S.rels&&S.rels.length>1?', '+S.rels.map(x=>x.rel==='mot'?`<b>mot ${esc(x.spot)}</b>`:x.rel==='från'?`från ${esc(x.spot)}`:`längs ${esc(x.spot)}`).join(', '):S.rel==='mot'?', <b>blåste mot ditt swim</b>':S.rel==='från'?', blåste från ditt swim':S.rel==='längs'?', längs ditt swim':''}`);
   else parts.push('Svag vind');
   if(S.rain>=1)parts.push(`${fmt(S.rain,0)} mm regn`);if(Math.abs(S.dp)>=4)parts.push(`trycket ${S.dp>0?'steg':'föll'} ${fmt(Math.abs(S.dp),0)} hPa`);if(S.tt!=null&&Math.abs(S.tt)>=3)parts.push(`${S.tt>0?'varmare':'kallare'} (${S.tt>0?'+':''}${fmt(S.tt,0)}°)`);
   return parts.join(' · ')}
@@ -1058,10 +1061,14 @@ async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return
 /* Siffrorna bakom en rad i pass-tabellerna (vind, vattenföring, vattenstånd), visas med tipBox */
 const passRowTip=(l,r)=>r.n?` data-tip="${esc(l)}: ${r.ok} av ${r.n} pass gav fisk (${Math.round(r.ok/r.n*100)} %). ${r.fish} fisk${r.fish===1?'':'ar'}, ${fmt(r.fish/r.n,1)} per pass." tabindex="0"`:'';
 /* Statistik per vatten: hur vinden de senaste dagarna stått mot swimmet */
-function preWindStats(w){const ps=passes.filter(p=>normS(p.water)===normS(w)&&!p.pbOnly&&!p.live);const rows=ps.map(p=>({p,S:preSummary(p)})).filter(x=>x.S&&x.S.rel);
+/* En rad per pass och swim: har passet flera swim räknas varje swim för sig med vinden mot just det swimmet och fiskarna som togs där. */
+function preWindStats(w){const ps=passes.filter(p=>normS(p.water)===normS(w)&&!p.pbOnly&&!p.live);const rows=[];
+  for(const p of ps){const S=preSummary(p);if(!S)continue;
+    if(S.rels&&S.rels.length){for(const x of S.rels){const k=normS(x.spot),f=(p.catches||[]).filter(c=>normS(spotOf(p,c))===k).reduce((t,c)=>t+cnt(c),0);rows.push({rel:x.rel,fish:f})}}
+    else if(S.rel)rows.push({rel:S.rel,fish:nCatch(p)})}
   if(rows.length<4)return '';const keys=[['mot','Vind mot swimmet'],['längs','Vind längs swimmet'],['från','Vind från swimmet']];
-  const st=keys.map(([k,l])=>{const L=rows.filter(r=>r.S.rel===k),n=L.length;return {l,n,ok:L.filter(r=>nCatch(r.p)).length,fish:L.reduce((t,r)=>t+nCatch(r.p),0)}});const mx=Math.max(.1,...st.map(r=>r.n?r.fish/r.n:0));
-  return `<h2 class="sec">Vinden dagarna före</h2><p class="sub">Dina ${rows.length} pass här där vinden låg på från samma håll minst två dagar före passet, uppdelade på om den blåste mot, längs eller från swimmet. Ljusa rader bygger på färre än 5 pass.</p>
+  const st=keys.map(([k,l])=>{const L=rows.filter(r=>r.rel===k),n=L.length;return {l,n,ok:L.filter(r=>r.fish).length,fish:L.reduce((t,r)=>t+r.fish,0)}});const mx=Math.max(.1,...st.map(r=>r.n?r.fish/r.n:0));
+  return `<h2 class="sec">Vinden dagarna före</h2><p class="sub">Dina ${rows.length} pass här där vinden låg på från samma håll minst två dagar före passet, uppdelade på om den blåste mot, längs eller från swimmet. Flyttade du under passet räknas varje swim för sig, med fiskarna som togs där. Ljusa rader bygger på färre än 5 pass.</p>
    <div class="scroll"><table class="matab"><thead><tr><th></th><th>Pass</th><th>Med fångst</th><th>Fiskar per pass</th></tr></thead><tbody>${st.map(r=>`<tr${r.n<5?' class="thin"':''}${passRowTip(r.l,r)}><td>${r.l}</td><td class="n">${r.n}</td><td class="n">${r.n?Math.round(r.ok/r.n*100)+' %':'–'}</td><td><span class="mabar"><i style="width:${r.n?Math.round(r.fish/r.n/mx*100):0}%"></i></span> ${r.n?fmt(r.fish/r.n,1):'–'}</td></tr>`).join('')}</tbody></table></div>`}
 
 /* ---------- vattenföring från SMHI (rinnande vatten) ---------- */
