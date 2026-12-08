@@ -4802,7 +4802,7 @@ function wiRender(){const d=$('#wiDlg'),S=wiState,ex=wiExisting();
     return `<div class="wirow${r.exists?' wiex':''}" data-i="${i}"><input type="checkbox" data-wion aria-label="Ta med ${esc(r.name||'platsen')}"${r.on?' checked':''}${r.exists?' disabled':''}>
       <div class="wimain"><input data-winame value="${esc(r.name)}" aria-label="Vattnets namn" placeholder="Namn saknas"${r.exists?' disabled':''}>
       <div class="sub">${r.exists?`Finns redan i dagboken${normS(r.exists)===normS(r.name)&&r.exists!==r.name?' ('+esc(r.exists)+')':''}`:pos?`📍 ${posTxt(pos)}${r.posSrc?' ('+esc(r.posSrc)+')':''}${r.near?' · ligger nära '+esc(r.near):''}`:'Ingen position i filen'}</div>
-      ${r.exists?'':`<div class="wiact">${!pos?`<select data-wigeo aria-label="Position för ${esc(r.name)}"><option value="">${r.geo?'Utan position':'Söker förslag…'}</option>${(r.geo||[]).map((g,k)=>`<option value="${k}">${esc([g.name,GEO_KIND[g.feature_code],g.admin2,g.admin1,g.country_code!=='SE'?g.country:''].filter(Boolean).join(', '))}</option>`).join('')}<option value="map">Välj på kartan…</option></select>`:`<button type="button" class="btn small" data-wimap>Ändra på kartan</button>`}</div>`}</div></div>`};
+      ${r.exists?'':`<div class="wiact">${!pos?`<select data-wigeo aria-label="Position för ${esc(r.name)}"><option value="">${r.geo||!r.on?'Utan position':'Söker förslag…'}</option>${(r.geo||[]).map((g,k)=>`<option value="${k}">${esc([g.name,GEO_KIND[g.feature_code],g.admin2,g.admin1,g.country_code!=='SE'?g.country:''].filter(Boolean).join(', '))}</option>`).join('')}<option value="map">Välj på kartan…</option></select>`:`<button type="button" class="btn small" data-wimap>Ändra på kartan</button>`}</div>`}</div></div>`};
   $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Importera vatten</h2>
     ${S.rows.length?'':`<p class="sub"><b>Från en lista i Google Maps:</b> gå till <a href="https://takeout.google.com/" target="_blank" rel="noopener">takeout.google.com</a>, tryck <i>Avmarkera alla</i>, kryssa i <b>Sparat</b> (dina listor) och <b>Maps (dina platser)</b> (stjärnmärkta platser) och skapa exporten. Välj sedan zip-filen här. En delad länk till listan går inte att läsa, eftersom appen inte har någon server.</p>
     <p class="sub">KML/KMZ från Google My Maps, GeoJSON och GPX-filer går också.</p>`}
@@ -4819,9 +4819,9 @@ function wiRender(){const d=$('#wiDlg'),S=wiState,ex=wiExisting();
     S.msg=added?'':(L.length?'Inga nya platser i filen':'Hittade inga platser i filen');wiNear();wiRender();wiGeo()};
   if(!S.rows.length)return;
   const rowOf=el=>S.rows[+el.closest('.wirow').dataset.i];
-  d.querySelectorAll('[data-wion]').forEach(b=>b.onchange=()=>{rowOf(b).on=b.checked;wiCount()});
-  d.querySelectorAll('[data-winame]').forEach(b=>b.onchange=()=>{rowOf(b).name=b.value.trim();wiRender()});
-  d.querySelectorAll('[data-wiall],[data-winone]').forEach(b=>b.onclick=()=>{const l=b.dataset.wiall??b.dataset.winone;for(const r of S.rows)if(r.list===l&&!r.exists)r.on=b.dataset.wiall!=null;wiRender()});
+  d.querySelectorAll('[data-wion]').forEach(b=>b.onchange=()=>{const r=rowOf(b);r.on=b.checked;wiCount();if(r.on&&!r.geo&&r.lat==null){wiRender();wiGeo()}});
+  d.querySelectorAll('[data-winame]').forEach(b=>b.onchange=()=>{const r=rowOf(b),n=b.value.trim();if(n!==r.name)r.geo=null;r.name=n;wiRender();wiGeo()});
+  d.querySelectorAll('[data-wiall],[data-winone]').forEach(b=>b.onclick=()=>{const l=b.dataset.wiall??b.dataset.winone;for(const r of S.rows)if(r.list===l&&!r.exists)r.on=b.dataset.wiall!=null;wiRender();wiGeo()});
   const pick=r=>pinWater(r.name,r.lat!=null?{lat:r.lat,lon:r.lon}:(r.geo&&r.geo[0]?{lat:r.geo[0].latitude,lon:r.geo[0].longitude}:null),pos=>{if(pos){r.lat=pos.lat;r.lon=pos.lon;r.posSrc='vald på kartan'}else{r.lat=r.lon=null;r.posSrc=null}wiNear();wiRender()});
   d.querySelectorAll('[data-wigeo]').forEach(s=>s.onchange=()=>{const r=rowOf(s);if(s.value==='map'){s.value='';pick(r);return}const g=r.geo?.[+s.value];if(!g)return;r.lat=+(+g.latitude).toFixed(6);r.lon=+(+g.longitude).toFixed(6);r.posSrc='sökträff, kontrollera';wiNear();wiRender()});
   d.querySelectorAll('[data-wimap]').forEach(b=>b.onclick=()=>pick(rowOf(b)));
@@ -4830,11 +4830,13 @@ function wiCount(){const n=wiState.rows.filter(r=>r.on&&!r.exists&&r.name.trim()
 /* Platser nära ett vatten som redan finns (inom 300 m) kryssas ur, men kan kryssas i igen */
 function wiNear(){const known=allWaters().map(w=>({w,p:waterPos(w)})).filter(x=>x.p);
   for(const r of wiState.rows){if(r.lat==null||r.exists){r.near=null;continue}const n=known.find(x=>distM(x.p,{lat:r.lat,lon:r.lon})<300);const was=r.near;r.near=n?n.w:null;if(r.near&&!was)r.on=false}}
-/* Förslag på position för platser som saknar den i filen. Användaren väljer själv, inget väljs automatiskt. */
-async function wiGeo(){const S=wiState;for(const r of S.rows){if(S!==wiState)return;if(r.geo||r.lat!=null||r.exists||!r.name)continue;
-  try{const j=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=sv&name='+encodeURIComponent(r.name))).json();
-    r.geo=(j.results||[]).sort((a,b)=>(b.country_code==='SE')-(a.country_code==='SE')||(!!GEO_KIND[b.feature_code])-(!!GEO_KIND[a.feature_code]))}catch{r.geo=[]}
-  if(wiIdle())wiRender()}
+/* Förslag på position för ikryssade platser som saknar den i filen (bara de som ska sparas, så att stora listor går fort).
+   Användaren väljer själv, inget väljs automatiskt. Bara en sökning i taget; nya ikryssningar tas med i samma varv. */
+async function wiGeo(){const S=wiState;if(!S||S.geoBusy)return;S.geoBusy=true;
+  try{for(;;){if(S!==wiState)return;const r=S.rows.find(r=>r.on&&!r.geo&&r.lat==null&&!r.exists&&r.name);if(!r)break;const nm=r.name;
+  try{const j=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=sv&name='+encodeURIComponent(nm))).json();
+    const g=(j.results||[]).sort((a,b)=>(b.country_code==='SE')-(a.country_code==='SE')||(!!GEO_KIND[b.feature_code])-(!!GEO_KIND[a.feature_code]));if(r.name===nm)r.geo=g}catch{if(r.name===nm)r.geo=[]}
+  if(wiIdle())wiRender()}}finally{S.geoBusy=false}
   if(S===wiState&&wiIdle())wiRender()}
 const wiIdle=()=>{const a=document.activeElement;return $('#wiDlg').open&&!(a&&$('#wiDlg').contains(a)&&a.matches('[data-winame],select'))};
 /* Nytt vatten direkt under Vattendrag: namn och valfri plats. Sparas som waterinfo (src 'import') så att det syns utan pass. */

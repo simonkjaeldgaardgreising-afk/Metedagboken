@@ -155,9 +155,9 @@ const scenarios = {
   },
   async 'Importera vatten från Google Maps'(b, base) {
     const { ctx, page } = await newApp(b, base);
-    await ctx.route(/geocoding-api\.open-meteo\.com/, r => r.fulfill({ json: { results: [
+    let geoN = 0; await ctx.route(/geocoding-api\.open-meteo\.com/, r => { geoN++; return r.fulfill({ json: { results: [
       { name: 'Bysjön', feature_code: 'PPL', latitude: 59.1, longitude: 15.1, admin1: 'Örebro', country_code: 'SE' },
-      { name: 'Bysjön', feature_code: 'LK', latitude: 57.25, longitude: 14.75, admin2: 'Vetlanda', admin1: 'Jönköping', country_code: 'SE' } ] } }));
+      { name: 'Bysjön', feature_code: 'LK', latitude: 57.25, longitude: 14.75, admin2: 'Vetlanda', admin1: 'Jönköping', country_code: 'SE' } ] } }) });
     const csv = 'Title,Note,URL,Tags,Comment\n,,,,\n"Karpdammen",Bra nattfiske,https://www.google.com/maps/place/Karpdammen/@57.5,14.0,15z/data=!3m1!4b1!4m6!3m5!1s0x0:0x1!8m2!3d57.512345!4d14.054321,,\nBysjön,,https://www.google.com/maps/place/Bysj%C3%B6n/data=!4m2!3m1!1s0x465:0x9,,\nTestsjön,,https://www.google.com/maps/search/57.7,11.9,,\n';
     const gj = JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [13.5, 56.25] }, properties: { location: { name: 'Gäddviken', address: 'Skåne' }, google_maps_url: 'x' } }] });
     const rev = JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [12, 58] }, properties: { location: { name: 'Pizzerian' } } }] });
@@ -170,6 +170,7 @@ const scenarios = {
     check('koordinater ur länken', txt.includes('57.51235') && txt.includes('56.25'), txt.slice(0, 600));
     check('befintligt vatten skapas inte', await page.isDisabled('.wirow:has([data-winame][value="Testsjön"]) [data-wion]') && txt.includes('Finns redan'));
     const o = await page.$$eval('.wirow:has([data-winame][value="Bysjön"]) [data-wigeo] option', l => l.map(x => x.textContent));
+    check('bara ikryssade platser utan position söks', geoN === 1, geoN);
     check('sökförslag för plats utan koordinater, sjö först', o[0] === 'Utan position' && o[1].startsWith('Bysjön, sjö, Vetlanda'), o);
     await page.selectOption('.wirow:has([data-winame][value="Bysjön"]) [data-wigeo]', '0'); await W(200);
     check('vald sökträff märks', (await page.textContent('.wirow:has([data-winame][value="Bysjön"])')).includes('kontrollera'));
