@@ -704,6 +704,19 @@ const scenarios = {
     check('tillväxtkurva', !!(await page.$('#indView[open] .gsvg circle')));
     check('fångsttabell med viktökning', (await page.$$('#ivBody tr[data-ivp]')).length === 2 && (await page.textContent('#ivBody table')).includes('+1,2'));
     check('vikt per år', (await page.textContent('#ivBody .kpis')).includes('per år'));
+    { const n = (await page.$$('#ivBody .iphs img[data-photo]')).length;
+      await page.click('#ivBody .iphs img[data-photo] >> nth=0'); await W(400);
+      const cap = await page.textContent('#indView .phbox #pbCap');
+      check('bild på individen öppnas stort i individfönstret', n >= 1 && await page.isVisible('#indView .phbox #pbImg') && /\d{4}-\d\d-\d\d/.test(cap) && !(await page.isVisible('#pbRot')), { n, cap });
+      if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/individ-bild.png' });
+      if (process.env.SHOT) { await page.click('#pbClose'); await W(300); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/individ-mobil.png' }); await page.click('#ivBody .iphs img[data-photo] >> nth=0'); await W(400); await page.screenshot({ path: process.env.SHOT + '/individ-bild-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await W(300); }
+      await page.click('#pbClose'); await W(300);
+      check('stängs utan att individfönstret stängs', !(await page.$('.phbox')) && !!(await page.$('#indView[open]')));
+      await page.click('#ivCard'); await W(800);
+      const sz = await page.$eval('#yrCanvas', c => c.width + 'x' + c.height);
+      check('individen som bild att dela', sz === '1080x1920' && (await page.textContent('#yrBody')).includes('Dela Stora spegeln'), sz);
+      if (process.env.SHOT) { await page.$eval('#yrCanvas', c => { const a = document.createElement('a'); a.id = 'dlx'; a.href = c.toDataURL('image/png'); document.body.append(a); }); const u = await page.$eval('#dlx', a => a.href); require('fs').writeFileSync(process.env.SHOT + '/individ-kort.png', Buffer.from(u.split(',')[1], 'base64')); }
+      await page.keyboard.press('Escape'); await W(300); if (!(await page.$('#indView[open]'))) { await page.click('[data-iv]'); await W(300); } }
     await page.mouse.click(5, 5); await W(200);
     check('individfönstret stängs med klick utanför', !(await page.$('#indView[open]')));
     await page.click('[data-iv]'); await W(300);

@@ -253,7 +253,7 @@ function openIndView(id){
   const draw=()=>{const st=indivStats(id),L=st.L;
     const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
     const byS={V:[],H:[],'':[]};for(const ph of indivPhotos(id))byS[ph.side].push(ph);
-    $('#ivBody').innerHTML=`<div class="ivhead"><h2 id="ivTitle" tabindex="-1" autofocus>${esc(i.name)}</h2><button type="button" class="btn small" id="ivEdit">Ändra</button></div>
+    $('#ivBody').innerHTML=`<div class="ivhead"><h2 id="ivTitle" tabindex="-1" autofocus>${esc(i.name)}</h2><div class="row"><button type="button" class="btn small" id="ivCard">Dela som bild</button><button type="button" class="btn small" id="ivEdit">Ändra</button></div></div>
       <p class="sub" style="margin:0 0 12px">${esc(i.species||'')} · ${esc(i.water||'')}</p>
       <div class="kpis"><div class="kpi"><b>${st.n}</b><span>${st.n===1?'fångst':'fångster'}</span></div>${st.big?`<div class="kpi"><b>${fmt(st.big.c.weight,3)} kg</b><span>tyngst, ${esc(st.big.d)}</span></div>`:''}${st.perYear!=null?`<div class="kpi"><b>${st.perYear>=0?'+':''}${fmt(st.perYear,2)} kg</b><span>per år</span></div>`:''}${span?`<div class="kpi"><b>${span>730?fmt(span/365.25,1)+' år':span+' d'}</b><span>mellan första och senaste</span></div>`:''}</div>
       ${i.notes?`<p class="ivnotes"><b>Kännetecken:</b> ${esc(i.notes)}</p>`:''}
@@ -274,6 +274,11 @@ function openIndView(id){
       <div class="row wbtns"><button type="button" class="btn" id="ivMerge">Slå ihop med…</button><button type="button" class="btn" id="ivDel">Ta bort individ</button><button type="button" class="btn primary" id="ivClose">Stäng</button></div>`;
     hydrateImgs($('#ivBody'));
     $('#ivClose').onclick=()=>d.close();
+    /* Tryck på en bild: alla individens bilder i stort format, i samma ordning som på sidan */
+    const allPh=['V','H',''].flatMap(s=>byS[s]),phOf=new Map(allPh.map(ph=>[ph.id,ph]));
+    $('#ivBody').querySelectorAll('.iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,
+      cap:pid=>{const ph=phOf.get(pid);return ph?[ph.d,ph.w!=null?fmt(ph.w,3)+' kg':'',ph.side?SIDE_LBL[ph.side]+' sida':''].filter(Boolean).join(' · '):''}})});
+    $('#ivCard').onclick=()=>openIndivCard(id);
     const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
     if($('#ivMore'))$('#ivMore').onclick=()=>{RS.limit+=20;draw()};
     if($('#ivAIclr'))$('#ivAIclr').onclick=()=>{RS.res=null;draw()};

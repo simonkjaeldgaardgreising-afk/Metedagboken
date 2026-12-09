@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-09l',punkter:['Tryck på en bild på en individ så visas alla dess bilder i stort format, med datum, vikt och sida. Svep eller använd pilarna för att bläddra.','Dela en individ som bild: knappen Dela som bild i individens fönster gör ett kort med bild, namn, antal fångster, tyngsta vikt, tillväxt per år, viktkurva och fångsterna.']},
   {id:'2026-12-09k',punkter:['Starta pass reagerar nu på första trycket. Förut kunde knappen missa trycket om man just skrivit vattennamnet.']},
   {id:'2026-12-09j',punkter:['Du kan sätta egna etiketter på en fisk, till exempel Stationär eller Vandrande. Du hittar dem under Mer… på fisken och i live-läget när du loggat en fisk. Etiketter du använt förut kommer upp som förslag.','Statistiken och passlistan kan filtreras på en etikett. Under Hantera etiketter i samma lista byter du namn på, slår ihop eller tar bort etiketter. Etiketterna kommer också med i CSV-exporten.']},
   {id:'2026-12-09i',punkter:['Appen räknar nu hur många som använder den, med GoatCounter. Inga cookies, inga IP-adresser och inget från din dagbok skickas, bara att appen öppnats och att enheten varit aktiv en viss dag och månad. Vill du inte räknas stänger du av det under Inställningar → Besöksräkning.']},
