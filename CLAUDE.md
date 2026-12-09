@@ -18,7 +18,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december; nästa version den 9 december blir 09i.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Tester
@@ -52,7 +52,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-09h)
+## Läget nu (version 2026-12-09i)
+- Besöksräknare med GoatCounter (`countVisit`/`gcHit` i `js/start.js`, `GC_CODE`): bild-anrop till `https://<kod>.goatcounter.com/count`, sökvägar `/app` eller `/app-installerad` (öppnad), händelser `enhet/ny`, `enhet/dag`, `enhet/manad` en gång per enhet/dag/månad (flaggor `fd_cnew`, `fd_cday`, `fd_cmon`, bara datum). Räknar bara på `*.github.io` och inte med webdriver; testerna slår på med `fd_counttest`. Av med `prefs.noCount` (Inställningar → Besöksräkning, `#pCount`). Inga cookies, inga dagboksdata. Siffrorna ses i Simons GoatCounter-konto.
 - Kontroll av felskrivna värden: `checkItems()` hittar pass längre än 7 dygn och fångster där `weightWarn` varnar; `openCheck()` visar listan i `#wiDlg` (`.chkrow`, `[data-chkok]` Stämmer sparas i `fd_chkok` med nyckel som innehåller värdena, `[data-chkfix]` Rätta öppnar passet med `E.fromChk` och listan öppnas igen vid stängning). Notisen `.chknote`/`#chkOpen` i statistiken.
 - Vind per swim: `windRel(p,dir,spot)`; `preSummary` ger `rels` (ett per swim) när passet har flyttar, `preTxt` visar "mot Udden, från Vassen", `preWindStats` räknar en rad per pass och swim med fiskarna från det swimmet (`spotOf`). Vattenföring och vattenstånd är fortfarande per pass (`p.spot`).
 - Importera vatten: `wiGeo` söker bara position för ikryssade rader, en i taget (`S.geoBusy`), och körs igen när en rad kryssas i, byter namn eller Markera alla.

@@ -404,6 +404,34 @@ const scenarios = {
     check('natten beskrivs som natten mot …', /natten mot|inatt/.test(await page.textContent('#why h2')), await page.textContent('#why h2'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Besöksräknare (GoatCounter)'(b, base) {
+    const run = async (test) => {
+      const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
+      await setup(ctx, createDrive()); const hits = [];
+      await ctx.route(/goatcounter\.com/, r => { hits.push(new URL(r.request().url())); r.fulfill({ contentType: 'image/gif', body: '' }); });
+      const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+      if (test) await page.addInitScript(() => localStorage.setItem('fd_counttest', '1'));
+      await page.goto(base + '/index.html'); await W(700);
+      return { ctx, page, hits };
+    };
+    const A = await run(false);
+    check('räknar inte på localhost', A.hits.length === 0, A.hits.map(u => u.href)); await A.ctx.close();
+    const { ctx, page, hits } = await run(true);
+    const ps = () => hits.map(u => u.searchParams.get('p'));
+    check('första besöket: öppnad, ny enhet, dag och månad', ['/app', 'enhet/ny', 'enhet/dag', 'enhet/manad'].every(x => ps().includes(x)) && hits.length === 4, ps());
+    check('rätt adress och händelser märkta', hits.every(u => u.hostname === 'metedagboken.goatcounter.com' && u.pathname === '/count') && hits.filter(u => u.searchParams.get('e') === 'true').length === 3);
+    check('inga dagboksdata skickas', hits.every(u => [...u.searchParams.keys()].every(k => ['p', 't', 'e', 's', 'r', 'rnd'].includes(k))), hits.map(u => u.search));
+    hits.length = 0; await page.reload(); await W(700);
+    check('samma dag igen: bara öppnad', ps().join() === '/app', ps());
+    await page.evaluate(() => localStorage.setItem('fd_cday', '2000-01-01')); hits.length = 0; await page.reload(); await W(700);
+    check('ny dag räknas en gång', ps().sort().join() === '/app,enhet/dag', ps());
+    if (await page.$('#welcome[open]')) await page.click('#wClose');
+    await tab(page, 'installn'); await W(200);
+    check('valet finns i Inställningar och är på', await page.isChecked('#pCount'));
+    await page.uncheck('#pCount'); hits.length = 0; await page.reload(); await W(700);
+    check('avstängt: inget skickas', hits.length === 0 && JSON.parse(await page.evaluate(() => localStorage.fd_prefs)).noCount === true, ps());
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Inställningar: tema och diagram på passkort'(b, base) {
     // de nyaste passen får väder i det gamla formatet (bara tryck och temperatur sparat)
     const fx = fixtures(); const L = fx.passes.filter(p => !p.pbOnly).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
