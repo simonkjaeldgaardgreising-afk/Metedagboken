@@ -52,7 +52,9 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-09h)
+## Läget nu (version 2026-12-09i)
+- Individens bilder: i `openIndView` öppnar tryck på `.iphs img` `openPhotoBox(ids,i,{parent:d,noRot:true,cap})` med alla bilder (vänster, höger, utan sida). `openPhotoBox` tar `o.parent` (lägg rutan i en öppen dialog, annars hamnar den bakom), `o.cap(id)` och `o.noRot`.
+- Individen som bild: `#ivCard` (Dela som bild) öppnar `openIndivCard(id)` i `#yrDlg`, ritad av `drawIndiv(cv,i,o)` i `js/statistik.js` (samma stil som `drawCatch`): bild (standard tyngsta fångstens), namn, art, nyckeltal, viktkurva, fångster; story/inlägg, dölj vattennamn.
 - Kontroll av felskrivna värden: `checkItems()` hittar pass längre än 7 dygn och fångster där `weightWarn` varnar; `openCheck()` visar listan i `#wiDlg` (`.chkrow`, `[data-chkok]` Stämmer sparas i `fd_chkok` med nyckel som innehåller värdena, `[data-chkfix]` Rätta öppnar passet med `E.fromChk` och listan öppnas igen vid stängning). Notisen `.chknote`/`#chkOpen` i statistiken.
 - Vind per swim: `windRel(p,dir,spot)`; `preSummary` ger `rels` (ett per swim) när passet har flyttar, `preTxt` visar "mot Udden, från Vassen", `preWindStats` räknar en rad per pass och swim med fiskarna från det swimmet (`spotOf`). Vattenföring och vattenstånd är fortfarande per pass (`p.spot`).
 - Importera vatten: `wiGeo` söker bara position för ikryssade rader, en i taget (`S.geoBusy`), och körs igen när en rad kryssas i, byter namn eller Markera alla.

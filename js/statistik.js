@@ -779,6 +779,72 @@ async function drawCatch(cv,p,c,o){
   for(const [k,v] of lines.slice(0,room)){t(k,64,y,`500 28px ${FB}`,'#ffb27a');t(fit(v,W-128,`700 ${story?50:42}px ${FC}`),64,y+(story?50:42),`700 ${story?50:42}px ${FC}`);y+=story?96:80}
   t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
 }
+/* ---------- individen som bild att dela (samma stil som fångstkortet) ---------- */
+async function drawIndiv(cv,i,o){
+  const story=o.format!=='feed',W=1080,Hh=story?1920:1350;cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
+  try{await Promise.all(['700 80px "Barlow Condensed"','600 40px Barlow','500 30px Barlow'].map(f=>document.fonts.load(f)))}catch{}
+  const FC='"Barlow Condensed",Barlow,system-ui,sans-serif',FB='Barlow,system-ui,sans-serif';
+  const g=x.createLinearGradient(0,0,0,Hh);g.addColorStop(0,'#061726');g.addColorStop(.55,'#0d3550');g.addColorStop(.85,'#7a3d22');g.addColorStop(1,'#e8783a');x.fillStyle=g;x.fillRect(0,0,W,Hh);
+  const sg=x.createRadialGradient(W/2,Hh*.93,10,W/2,Hh*.93,W*.7);sg.addColorStop(0,'rgba(255,210,150,.55)');sg.addColorStop(1,'rgba(255,140,60,0)');x.fillStyle=sg;x.fillRect(0,0,W,Hh);
+  const t=(s,X,Y,f,col='#f3f7f6',al='left')=>{x.font=f;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)};
+  const fit=(s,maxW,f)=>{x.font=f;let str=String(s);while(x.measureText(str).width>maxW&&str.length>3)str=str.slice(0,-2);return str===String(s)?str:str.slice(0,-1)+'…'};
+  const st=indivStats(i.id),L=st.L,phs=indivPhotos(i.id);
+  let y=story?120:92;t('METEDAGBOKEN',64,y,`700 34px ${FC}`,'#ffb27a');t('INDIVID',W-64,y,`700 34px ${FC}`,'#ffb27a','right');
+  y+=story?50:36;
+  const ph=o.ph>=0?phs[o.ph]:null;const im=ph?await loadImg(await photoURL(ph.id)):null;
+  if(im){const phH=story?820:520;x.save();rrect(x,64,y,W-128,phH,36);x.clip();const k=Math.max((W-128)/im.width,phH/im.height),iw=im.width*k,ih=im.height*k;x.drawImage(im,64+(W-128-iw)/2,y+(phH-ih)/2,iw,ih);x.restore();y+=phH+(story?150:116)}
+  else y+=story?200:120;
+  /* namn och art */
+  let fs=story?132:110;x.font=`700 ${fs}px ${FC}`;while(x.measureText(i.name).width>W-128&&fs>60){fs-=6;x.font=`700 ${fs}px ${FC}`}t(i.name,64,y,`700 ${fs}px ${FC}`);
+  y+=story?62:52;t(fit([i.species,o.hideWater?'':i.water].filter(Boolean).join(' · ')||'Fisk',W-128,`600 ${story?44:38}px ${FB}`),64,y,`600 ${story?44:38}px ${FB}`,'#ffd2a0');
+  /* nyckeltal */
+  y+=story?70:52;
+  const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
+  const kp=[[String(st.n),st.n===1?'fångst':'fångster'],st.big&&[fmt(st.big.c.weight,3)+' kg','tyngst'],st.perYear!=null?[(st.perYear>=0?'+':'')+fmt(st.perYear,2)+' kg','per år']:span&&[span>730?fmt(span/365.25,1)+' år':span+' d','mellan första och senaste']].filter(Boolean);
+  const kw=(W-128-(kp.length-1)*20)/kp.length,kh=story?150:128;
+  kp.forEach(([v,l],n)=>{const X=64+n*(kw+20);x.save();rrect(x,X,y,kw,kh,26);x.fillStyle='rgba(255,255,255,.10)';x.fill();x.restore();
+    t(fit(v,kw-36,`700 ${story?64:54}px ${FC}`),X+22,y+(story?78:66),`700 ${story?64:54}px ${FC}`);t(fit(l,kw-36,`500 26px ${FB}`),X+22,y+kh-28,`500 26px ${FB}`,'#ffd2a0')});
+  y+=kh+(story?50:36);
+  /* viktkurva */
+  const ws=L.filter(z=>z.c.weight!=null);
+  if(ws.length>=2&&Hh-y>(story?420:300)){const gh=story?200:150,gx=64,gw=W-128,t0=new Date(ws[0].d).getTime(),t1=new Date(ws[ws.length-1].d).getTime()||t0+1;
+    const v0=Math.min(...ws.map(z=>z.c.weight)),v1=Math.max(...ws.map(z=>z.c.weight)),pad=(v1-v0)*.15||1;
+    const px=z=>gx+30+(t1>t0?(new Date(z.d).getTime()-t0)/(t1-t0):.5)*(gw-60),py=z=>y+gh-20-((z.c.weight-(v0-pad))/((v1+pad)-(v0-pad)))*(gh-40);
+    t('Vikt över tid',64,y,`500 28px ${FB}`,'#ffb27a');y+=20;
+    x.strokeStyle='#ff9a4d';x.lineWidth=6;x.lineJoin='round';x.beginPath();ws.forEach((z,n)=>n?x.lineTo(px(z),py(z)):x.moveTo(px(z),py(z)));x.stroke();
+    for(const z of ws){x.fillStyle='#fff';x.beginPath();x.arc(px(z),py(z),10,0,7);x.fill()}
+    const lb=(z,al)=>t(fmt(z.c.weight,1)+' kg · '+z.d.slice(0,4),px(z),py(z)+(py(z)>y+gh/2?-24:50),`600 26px ${FB}`,'#e9eef0',al);
+    lb(ws[0],'left');lb(ws[ws.length-1],'right');y+=gh+(story?40:24)}
+  /* fångsterna */
+  const rows=[...L].reverse(),rh=story?62:54,room=Math.max(0,Math.floor((Hh-y-100)/rh));
+  if(room){t('Fångster',64,y,`500 28px ${FB}`,'#ffb27a');y+=story?54:46;
+    for(const z of rows.slice(0,room)){t(shortDate(z.d),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
+    if(rows.length>room)t(`+ ${rows.length-room} till`,64,y-8,`500 26px ${FB}`,'#ffd2a0')}
+  t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
+}
+function openIndivCard(id){
+  const i=indivs.find(x=>x.id===id);if(!i)return;const d=$('#yrDlg'),phs=indivPhotos(id),n=phs.length;
+  const big=indivStats(id).big,bi=big?phs.findIndex(p=>cPhotos(big.c).includes(p.id)):-1;
+  const st={format:'story',ph:n?Math.max(0,bi):-1,hideWater:true};
+  const draw=async()=>{
+    $('#yrBody').innerHTML=`<h2 id="yrTitle" tabindex="-1" autofocus>Dela ${esc(i.name)}</h2>
+      <div class="row yrctl"><div class="pseg"><button type="button" role="radio" aria-checked="${st.format==='story'}" data-yf="story">Story 9:16</button><button type="button" role="radio" aria-checked="${st.format==='feed'}" data-yf="feed">Inlägg 4:5</button></div>
+        ${n?`<select id="icPh" aria-label="Bild">${phs.map((p,k)=>`<option value="${k}"${st.ph===k?' selected':''}>Bild ${k+1}: ${esc(p.d)}${p.side?' · '+SIDE_LBL[p.side]:''}</option>`).join('')}<option value="-1"${st.ph<0?' selected':''}>Ingen bild</option></select>`:''}</div>
+      <div class="row yropt"><label><input type="checkbox" id="icHide"${st.hideWater?' checked':''}> Dölj vattennamn</label></div>
+      <div class="yrprev"><canvas id="yrCanvas"></canvas></div>
+      <p class="sub">${n?'':'Individen har inga bilder än. '}Bilden skapas på telefonen och delas bara om du själv väljer det.</p>
+      <div class="row wbtns"><button type="button" class="btn" id="yrSave">Spara bild</button>${navigator.share?'<button type="button" class="btn primary" id="yrShare">Dela</button>':''}</div>`;
+    const cv=$('#yrCanvas');await drawIndiv(cv,i,st);
+    $('#yrBody').querySelectorAll('[data-yf]').forEach(b=>b.onclick=()=>{st.format=b.dataset.yf;draw()});
+    if($('#icPh'))$('#icPh').onchange=e=>{st.ph=+e.target.value;draw()};
+    $('#icHide').onchange=e=>{st.hideWater=e.target.checked;draw()};
+    const blob=()=>new Promise(r=>cv.toBlob(r,'image/jpeg',.92));const name=`${i.name.replace(/[^\wåäöÅÄÖ-]+/g,'-')}.jpg`;
+    $('#yrSave').onclick=async()=>{const b=await blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)};
+    if($('#yrShare'))$('#yrShare').onclick=async()=>{const b=await blob(),f=new File([b],name,{type:'image/jpeg'});
+      try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:i.name});else $('#yrSave').click()}catch(e){if(e.name!=='AbortError')$('#yrSave').click()}};
+  };
+  draw();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+}
 function openCatchCard(pid,cid,photoId){
   const p=passes.find(x=>x.id===pid),c=p&&(p.catches||[]).find(x=>x.id===cid);if(!c)return;
   const d=$('#yrDlg'),n=cPhotos(c).length;
