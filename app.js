@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-09j',punkter:['Du kan sätta egna etiketter på en fisk, till exempel Stationär eller Vandrande. Du hittar dem under Mer… på fisken och i live-läget när du loggat en fisk. Etiketter du använt förut kommer upp som förslag.','Statistiken och passlistan kan filtreras på en etikett. Under Hantera etiketter i samma lista byter du namn på, slår ihop eller tar bort etiketter. Etiketterna kommer också med i CSV-exporten.']},
   {id:'2026-12-09i',punkter:['Appen räknar nu hur många som använder den, med GoatCounter. Inga cookies, inga IP-adresser och inget från din dagbok skickas, bara att appen öppnats och att enheten varit aktiv en viss dag och månad. Vill du inte räknas stänger du av det under Inställningar → Besöksräkning.']},
   {id:'2026-12-09h',punkter:['Statistiken visar värden som ser felskrivna ut, till exempel vikt i gram i stället för kilo eller ett pass som pågår i mer än en vecka. Tryck Rätta för att öppna passet, eller Stämmer om värdet är rätt.','Flyttar du under ett pass räknas vinden för varje swim för sig, både i Dagarna före och i vattnets vindstatistik.','Hitta saknade pass läser nu CR3-filer från Canon och HEIC-bilder från iPhone. HEIC-bilder kan bara visas i webbläsare som klarar formatet, till exempel Safari, men tid och plats läses överallt.','Importera vatten går fortare: position söks bara för de platser du kryssat i.']},
   {id:'2026-12-09g',punkter:['Importerade och nya vatten syns bland tidigare platser på kartan när du registrerar ett pass, och i Hitta tillbaka.','Positioner för sedda fiskar (båt och is) syns i Hitta tillbaka.','Rättat: att gå bakåt ur passformuläret mitt i en ändring kunde ge fel i bakgrunden.']},
@@ -262,7 +263,7 @@ const REG_OFFICIAL=[['Abborre','Perca fluviatilis',1.6],['Asp','Leuciscus aspius
 const regOfficial=()=>({limits:Object.fromEntries(REG_OFFICIAL.map(r=>[r[0],r[2]])),latin:Object.fromEntries(REG_OFFICIAL.map(r=>[r[0],r[1]])),official:true});
 const REG_ID='settings-reglimits';
 const regSettings=()=>all.find(x=>x.id===REG_ID&&!x.deleted)||regOfficial();
-let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false};
+let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false,tag:'',sTag:''};
 /* appen öppnas på startsidan Idag, utom när man kommer tillbaka från en inloggning (då samma flik som förut) */
 try{ui.tab=/[?&#](code|state|error)=/.test(location.href)?(ls.get('fd_tab')||'idag'):'idag'}catch{ui.tab='idag'}
 /* Öppnad från en flik-länk (t.ex. #stats i en ny webbläsarflik): börja där och ta bort #flik ur adressen */

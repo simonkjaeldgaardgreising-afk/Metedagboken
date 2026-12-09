@@ -1584,6 +1584,63 @@ const scenarios = {
     check('sällskapet sparas', (await idbAll(page, 'passes')).some(x => x.date === '2026-06-02' && x.company === 'Hugo, Sara'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Etiketter på fisk'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.click('#newBtn'); await page.fill('#e_water', 'Åsjön'); await page.fill('#e_date', '2026-05-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Piggvar');
+    await page.fill('.catchrow [data-tagin]', 'stationär'); await page.press('.catchrow [data-tagin]', 'Enter'); await W(150);
+    check('etikett blir en lapp', (await page.textContent('.catchrow .tagbox .pchips')).includes('stationär') && (await page.inputValue('.catchrow [data-tagin]')) === '');
+    check('fokus kvar i etikettfältet', await page.evaluate(() => document.activeElement?.matches('[data-tagin]')));
+    await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=1 >> [data-k=species]', 'Piggvar');
+    await page.fill('.catchrow >> nth=1 >> [data-tagin]', 'Stationär,'); await W(150);
+    await page.click('#eAddCatch'); await page.fill('.catchrow >> nth=2 >> [data-k=species]', 'Öring');
+    await page.fill('.catchrow >> nth=2 >> [data-tagin]', 'Vandrande');
+    await page.click('#eSave'); await W(900);
+    const P = (await idbAll(page, 'passes')).find(x => x.water === 'Åsjön');
+    check('etiketterna sparas (även text kvar i fältet)', JSON.stringify(P.catches.map(c => c.tags)) === JSON.stringify([['stationär'], ['Stationär'], ['Vandrande']]), JSON.stringify(P.catches.map(c => c.tags)));
+    if (!(await page.$('#viewSheet:not([hidden])'))) { await page.click('#list .card:has-text("Åsjön")'); await W(500); }
+    check('etiketter visas i passvyn', (await page.$$('#viewSheet .ctag')).length === 3);
+    await page.goBack(); await W(300);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Tomsjön'); await page.fill('#e_date', '2026-05-02');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Piggvar');
+    check('snabbknapp för tidigare etikett', !!(await page.$('.catchrow [data-tadd]')));
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await tab(page, 'pass'); await W(200);
+    check('etikettfilter i passlistan', await page.isVisible('#ftag'));
+    await page.selectOption('#ftag', 'Vandrande'); await W(300);
+    const cards = await page.$$eval('#list .card', els => els.map(e => e.textContent));
+    check('passlistan filtreras på etikett', cards.length === 1 && cards[0].includes('Åsjön'), cards.length);
+    await page.selectOption('#ftag', ''); await W(200);
+    await tab(page, 'stats'); await W(300);
+    const opt = await page.$$eval('#stag option', o => o.map(x => x.value));
+    check('stora och små bokstäver räknas som en etikett', opt.filter(v => v.toLowerCase() === 'stationär').length === 1, opt);
+    await page.selectOption('#stag', opt.find(v => v.toLowerCase() === 'stationär')); await W(400);
+    const st = await page.textContent('#stats');
+    check('statistiken filtreras på etikett', st.includes('Bara fiskar med etiketten') && /\d+ fiskar utan etiketten/.test(st), st.slice(0, 300));
+    await page.click('#tgClear'); await W(300);
+    check('visa alla fiskar', !(await page.textContent('#stats')).includes('Bara fiskar med etiketten'));
+    const csv = await page.evaluate(() => csvRows());
+    const ci = csv[0].indexOf('Etiketter');
+    check('CSV har kolumnen Etiketter', ci > 0 && csv.some(r => r[ci] === 'Vandrande'));
+    await page.selectOption('#stag', '__m'); await W(400);
+    await page.check('.bitem input >> nth=0'); await page.fill('#tcName', 'Stationär'); await page.click('#tcGo'); await W(600);
+    const P2 = (await idbAll(page, 'passes')).find(x => x.water === 'Åsjön');
+    check('byt namn på etikett', P2.catches[0].tags[0] === 'Stationär' && P2.catches[1].tags[0] === 'Stationär');
+    await page.click('#viewSheet [data-close]'); await W(300);
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Ytterån'); await page.press('#lsWater', 'Tab'); await W(300); await page.click('#lsGo'); await W(400);
+    await page.click('[data-ev=fish]'); await W(300);
+    check('etikettknappar i live-läget', (await page.$$('[data-lftag]')).length === 2);
+    await page.click('[data-lftag="Vandrande"]'); await W(300);
+    check('etikett vald i live', !!(await page.$('[data-lftag="Vandrande"].primary')));
+    await page.fill('#lfTagNew', 'Blank'); await page.press('#lfTagNew', 'Enter'); await W(300);
+    check('ny etikett i live', !!(await page.$('[data-lftag="Blank"].primary')));
+    await page.click('#lfDone'); await page.click('#liveEnd'); await W(600);
+    const chips = await page.textContent('.catchrow .tagbox .pchips');
+    check('etiketterna följer med till formuläret', chips.includes('Vandrande') && chips.includes('Blank'), chips);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Tacklebox med riggar'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

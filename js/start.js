@@ -72,6 +72,7 @@ function navRestore(d){
     else if(d.t==='mask'){if(masks.some(m=>m.id===d.id))openMaskView(d.id);else render()}
     else if(d.t==='missing')openMissingPos();
     else if(d.t==='baits')openBaitClean();
+    else if(d.t==='tags')openTagClean();
   }finally{navRestoring=false}
 }
 window.addEventListener('popstate',e=>{
@@ -154,6 +155,8 @@ $('#mwater').onchange=e=>{ui.mWater=e.target.value;renderMask()};
 $('#fq').oninput=e=>{ui.q=e.target.value;renderList()};
 $('#fwater').onchange=e=>{ui.water=e.target.value;renderList()};
 $('#fspecies').onchange=e=>{ui.species=e.target.value;renderList()};
+$('#ftag').onchange=e=>{if(e.target.value==='__m'){e.target.value=ui.tag||'';openTagClean();return}ui.tag=e.target.value;renderList()};
+$('#stag').onchange=e=>{if(e.target.value==='__m'){e.target.value=ui.sTag||'';openTagClean();return}ui.sTag=e.target.value;renderStats()};
 $('#fsort').onchange=e=>{ui.sort=e.target.value;renderList()};
 $('#swater').onchange=e=>{ui.sWater=e.target.value;renderStats()};
 $('#sspecies').onchange=e=>{ui.sSpecies=e.target.value;renderStats()};

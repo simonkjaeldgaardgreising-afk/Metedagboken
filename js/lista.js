@@ -27,6 +27,10 @@ function render(){
   $('#fspecies').innerHTML=opts(species,ui.species,'Alla arter');
   $('#swater').innerHTML=opts(waters,ui.sWater,'Alla vattendrag');
   $('#sspecies').innerHTML=opts(species,ui.sSpecies,'Alla arter');
+  {const T=tagNames();for(const [id,k] of [['ftag','tag'],['stag','sTag']]){const v=ui[k],el=$('#'+id);
+     if(v&&!T.some(t=>normB(t)===normB(v)))T.push(v);
+     el.innerHTML=opts(T,T.find(t=>normB(t)===normB(v))||'','Alla etiketter')+(T.length?'<option value="__m">Hantera etiketter…</option>':'');el.hidden=!T.length}}
+  fillTagList();
   {const yrs=[...new Set(passes.filter(p=>!p.pbOnly).map(p=>p.date.slice(0,4)))].sort().reverse();
    if(ui.sPeriod&&ui.sPeriod!=='custom'&&!yrs.includes(ui.sPeriod))ui.sPeriod='';
    $('#speriod').innerHTML=`<option value="">Hela perioden</option>${yrs.map(y=>`<option value="${y}"${y===ui.sPeriod?' selected':''}>Helår ${y}</option>`).join('')}<option value="custom"${ui.sPeriod==='custom'?' selected':''}>Mellan två datum…</option>`;
@@ -174,7 +178,7 @@ function openBaitClean(q){
 }
 function renderList(){
   const q=ui.q.toLowerCase();
-  let L=passes.filter(p=>(!ui.noDay||noDay(p).length)&&(!ui.water||p.water===ui.water)&&(!ui.species||(p.catches||[]).some(c=>c.species===ui.species))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
+  let L=passes.filter(p=>(!ui.noDay||noDay(p).length)&&(!ui.water||p.water===ui.water)&&(!ui.species||(p.catches||[]).some(c=>c.species===ui.species))&&(!ui.tag||(p.catches||[]).some(c=>hasTag(c,ui.tag)))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
   const key=p=>p.date+(p.start||'');
   L.sort({new:(a,b)=>key(b).localeCompare(key(a)),old:(a,b)=>key(a).localeCompare(key(b)),most:(a,b)=>nCatch(b)-nCatch(a),big:(a,b)=>biggest(b)-biggest(a),
     heavy:(a,b)=>fishMax(b,'weight')-fishMax(a,'weight'),long:(a,b)=>fishMax(b,'length')-fishMax(a,'length'),dur:(a,b)=>passLen(b)-passLen(a),short:(a,b)=>passLen(a)-passLen(b)}[ui.sort]||((a,b)=>key(b).localeCompare(key(a))));

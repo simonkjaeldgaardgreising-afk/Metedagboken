@@ -265,6 +265,14 @@ dialog.welcome{position:fixed}
 .indrow{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .indrow .sub{font-size:12px;min-width:46px}
 .indrow .btn.on{border-color:var(--fly);color:var(--ink)}
+.tagrow{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tagrow .sub{font-size:12px;min-width:46px}
+.tagrow .tagbox{flex:1 1 240px}
+.tagbox .pchip{font-size:14px}
+.ctags{display:flex;flex-wrap:wrap;gap:4px;margin:3px 0}
+.ctag{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:12px;font-weight:400;color:var(--ink)}
+.lftag{align-items:center}
+.lftag input{flex:1 1 8em;min-width:7em;width:auto}
 .cph{position:relative}
 .cph .side{position:absolute;left:2px;bottom:2px;font:600 11px/1 Barlow,sans-serif;padding:3px 5px;border-radius:5px;border:0;background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
 .iph{position:relative;display:inline-block;width:120px;height:84px;border-radius:8px;overflow:hidden;background:var(--soft);flex:none;vertical-align:top}

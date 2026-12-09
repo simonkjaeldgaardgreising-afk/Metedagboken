@@ -178,6 +178,7 @@ function drawLive(){
     :fc?`<div class="livefish"><h3>🐟 Fisk kl ${esc(fc.time)}</h3>
       <div class="lfsp">${spOpts.map(s=>`<button type="button" class="btn${fc.species===s?' primary':''}" data-lfsp="${esc(s)}">${esc(s)}</button>`).join('')}<input id="lfSpOther" list="speciesList" placeholder="Annan art" value="${spOpts.includes(fc.species)?'':esc(fc.species||'')}"></div>
       ${companyList(p).length?`<div class="lfsp lfang"><span class="sub">Fångad av</span><button type="button" class="btn${fc.angler?'':' primary'}" data-lfang="">Jag</button>${companyList(p).map(n=>`<button type="button" class="btn${fc.angler===n?' primary':''}" data-lfang="${esc(n)}">${esc(n)}</button>`).join('')}</div>`:''}
+      ${(()=>{const T=[...cTags(fc)];for(const t of tagNames())if(T.length<6&&!T.some(x=>normB(x)===normB(t)))T.push(t);return `<div class="lfsp lftag"><span class="sub">Etiketter</span>${T.map(t=>`<button type="button" class="btn${hasTag(fc,t)?' primary':''}" data-lftag="${esc(t)}" aria-pressed="${hasTag(fc,t)}">${esc(t)}</button>`).join('')}<input id="lfTagNew" list="tagList" placeholder="${T.length?'Ny etikett':'Etikett, t.ex. Stationär'}" autocomplete="off" enterkeyhint="done"></div>`})()}
       <div class="lfrow"><label>Vikt kg<input id="lfW" inputmode="decimal" value="${fc.weight??''}" placeholder="0,000"></label><label>Längd cm<input id="lfL" inputmode="decimal" value="${fc.length??''}"></label><label>Omkrets cm<input id="lfG" inputmode="decimal" value="${fc.girth??''}"></label></div>
       <div class="lfrow"><label class="btn big">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}<input type="file" accept="image/*" capture="environment" id="lfPh" hidden></label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
       <button type="button" class="btn ghost" id="lfLater">Fyll i senare</button></div>`
@@ -239,8 +240,12 @@ function drawLive(){
   if($('#liMvMap'))$('#liMvMap').onclick=()=>{const q=livePass(),s=$('#liTxt').value.trim();pinSwim(q.water,s,liveMovePos,pos=>{liveMovePos=pos||null;mvPosTxt()})};
   if($('#liOk'))$('#liOk').onclick=()=>{const t=liveInput;liveInput=null;liveEvent(t,{note:$('#liTxt').value.trim()})};
   const fcSave=async()=>{const q=livePass();const c=(q.catches||[]).find(x=>x.id===liveFish);if(!c)return;
-    const o=$('#lfSpOther')?.value.trim();if(o)c.species=o;c.weight=num($('#lfW')?.value);c.length=num($('#lfL')?.value);c.girth=num($('#lfG')?.value);await liveSave(q)};
+    const o=$('#lfSpOther')?.value.trim();if(o)c.species=o;{const ti=$('#lfTagNew');if(ti)takeTagInput(c,ti)}c.weight=num($('#lfW')?.value);c.length=num($('#lfL')?.value);c.girth=num($('#lfG')?.value);await liveSave(q)};
   sh.querySelectorAll('[data-lfsp]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);c.species=b.dataset.lfsp;$('#lfSpOther').value='';await liveSave(q);drawLive()});
+  sh.querySelectorAll('[data-lftag]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish),t=b.dataset.lftag;
+    setTags(c,hasTag(c,t)?cTags(c).filter(x=>normB(x)!==normB(t)):[...cTags(c),t]);await liveSave(q);drawLive()});
+  {const ti=$('#lfTagNew');if(ti){fillTagList();const go=async()=>{if(!ti.value.trim())return;await fcSave();drawLive()};
+    ti.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go()}});ti.addEventListener('input',e=>{if(e.inputType==='insertReplacementText'||!e.inputType)go()})}}
   sh.querySelectorAll('[data-lfang]').forEach(b=>b.onclick=async()=>{await fcSave();const q=livePass(),c=q.catches.find(x=>x.id===liveFish);if(b.dataset.lfang)c.angler=b.dataset.lfang;else delete c.angler;await liveSave(q);drawLive()});
   const llSet=async(k,v)=>{const q=livePass(),e=(q.events||[]).find(x=>x.id===liveLost);if(!e)return;if(e[k]===v)delete e[k];else e[k]=v;await liveSave(q);liveLostTimer();drawLive()};
   sh.querySelectorAll('[data-llc]').forEach(b=>b.onclick=()=>llSet('cause',b.dataset.llc));
@@ -469,7 +474,7 @@ function rodStatsHtml(L,sp){
 const csvNum=(v,d)=>v==null||v===''||isNaN(v)?'':String(d!=null?Math.round(v*10**d)/10**d:v).replace('.',',');
 const csvCell=v=>{const s=v==null?'':String(v);return /[;"\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
 function csvRows(){
-  const head=['Datum','Slutdatum','Start','Slut','Vattendrag','Swim','Fiske från','Målart','Metod','Sällskap','Vattentemp °C','Lufttemp °C','Lufttryck hPa','Trycktrend hPa/3 h','Vind m/s','Vindriktning °','Moln %','Nederbörd mm','Art','Antal','Vikt kg','Längd cm','Omkrets cm','Fångstdag','Tid','Fångstman','Bete','Rigg','Spö','Wraps','Riktmärke','Lat','Lon','Individ','Regga','Notering','Anteckningar om passet'];
+  const head=['Datum','Slutdatum','Start','Slut','Vattendrag','Swim','Fiske från','Målart','Metod','Sällskap','Vattentemp °C','Lufttemp °C','Lufttryck hPa','Trycktrend hPa/3 h','Vind m/s','Vindriktning °','Moln %','Nederbörd mm','Art','Antal','Vikt kg','Längd cm','Omkrets cm','Fångstdag','Tid','Fångstman','Bete','Rigg','Spö','Wraps','Riktmärke','Lat','Lon','Individ','Etiketter','Regga','Notering','Anteckningar om passet'];
   const rows=[head];
   const list=passes.filter(p=>!p.sample&&!p.pbOnly&&!p.live).sort((a,b)=>(a.date+(a.start||'')).localeCompare(b.date+(b.start||'')));
   for(const p of list){const w=p.weather||{};
@@ -477,7 +482,7 @@ function csvRows(){
     const cs=p.catches||[];
     if(!cs.length)rows.push([...base,...Array(head.length-base.length-1).fill(''),p.notes||'']);
     for(const c of cs){const pos=c.pos||null,b2=base.slice();if(passSpots(p).length>1)b2[5]=spotOf(p,c);
-      rows.push([...b2,c.species||'',c.count>1?c.count:1,csvNum(c.weight,3),csvNum(c.length),csvNum(c.girth),c.date||'',c.time||'',c.angler||'',c.bait||p.bait||'',c.rig||'',rodName(p,c.rod),csvNum(c.wraps),c.mark||'',pos?csvNum(pos.lat,6):'',pos?csvNum(pos.lon,6):'',c.indiv?indivName(c.indiv):'',isRegga(c)?'Ja':'',c.notes||'',p.notes||''])}}
+      rows.push([...b2,c.species||'',c.count>1?c.count:1,csvNum(c.weight,3),csvNum(c.length),csvNum(c.girth),c.date||'',c.time||'',c.angler||'',c.bait||p.bait||'',c.rig||'',rodName(p,c.rod),csvNum(c.wraps),c.mark||'',pos?csvNum(pos.lat,6):'',pos?csvNum(pos.lon,6):'',c.indiv?indivName(c.indiv):'',cTags(c).join(', '),isRegga(c)?'Ja':'',c.notes||'',p.notes||''])}}
   return rows}
 function exportCsv(){
   const rows=csvRows();if(rows.length<2){toast('Inga pass att exportera');return}
@@ -523,6 +528,56 @@ function bindPeople(id,initial){const box=$('#'+id+'Box'),inp=$('#'+id);if(!box)
   box.addEventListener('click',e=>{const rm=e.target.closest('[data-prm]'),ad=e.target.closest('[data-padd]');if(!rm&&!ad)return;e.preventDefault();
     if(rm)box._names.splice(+rm.dataset.prm,1);else box._names.push(ad.dataset.padd);draw();fire()});
   draw()}
+/* ---------- etiketter på fisk ----------
+   c.tags: egna etiketter på en fisk, t.ex. ['Stationär']. Fritext utan färdiga val. Stora och små bokstäver räknas som samma (normB).
+   Filter Etikett i statistiken (ui.sTag) och passlistan (ui.tag), kolumn i CSV, byt namn/slå ihop/ta bort i openTagClean. */
+const cTags=c=>Array.isArray(c&&c.tags)?c.tags.filter(Boolean):[];
+const hasTag=(c,t)=>{const k=normB(t);return cTags(c).some(x=>normB(x)===k)};
+const tagSplit=s=>(s||'').split(',').map(x=>x.trim().replace(/\s+/g,' ')).filter(Boolean);
+function setTags(c,L){const out=[];for(const t of L)if(t&&!out.some(x=>normB(x)===normB(t)))out.push(t);if(out.length)c.tags=out;else delete c.tags}
+function tagUsage(){const m=new Map();
+  for(const p of passes)for(const c of p.catches||[])for(const t of cTags(c)){const k=normB(t);let o=m.get(k);if(!o){o={key:k,names:{},fish:0,pass:new Set()};m.set(k,o)}o.names[t]=(o.names[t]||0)+1;o.fish+=cnt(c);o.pass.add(p.id)}
+  return [...m.values()].map(o=>({...o,pass:o.pass.size,name:Object.entries(o.names).sort((a,b)=>b[1]-a[1])[0][0]})).sort((a,b)=>b.fish-a.fish||a.name.localeCompare(b.name,'sv'))}
+const tagNames=()=>tagUsage().map(t=>t.name);
+const tagChips=c=>cTags(c).map(t=>`<span class="ctag">${esc(t)}</span>`).join('');
+function fillTagList(){const d=$('#tagList');if(d)d.innerHTML=tagNames().map(n=>`<option value="${esc(n)}">`).join('')}
+/* Etiketterna som namnlappar i fiskraden. Ändrar c.tags direkt; text som står kvar i fältet tas med av takeTagInput (collect). */
+const tagBox=c=>`<span class="people tagbox" data-tagbox><span class="pchips">${cTags(c).map((t,i)=>`<span class="pchip">${esc(t)}<button type="button" data-trm="${i}" aria-label="Ta bort etiketten ${esc(t)}">✕</button></span>`).join('')}</span><input data-tagin list="tagList" placeholder="${cTags(c).length?'Lägg till fler':'t.ex. Stationär'}" autocomplete="off" enterkeyhint="done"><span class="pquick">${tagNames().filter(n=>!hasTag(c,n)).slice(0,5).map(n=>`<button type="button" class="btn small" data-tadd="${esc(n)}">+ ${esc(n)}</button>`).join('')}</span></span>`;
+function takeTagInput(c,inp){const add=tagSplit(inp.value);if(!add.length)return false;inp.value='';setTags(c,[...cTags(c),...add]);return true}
+function bindTagBoxes(root,find,redraw){
+  root.querySelectorAll('[data-tagbox]').forEach(box=>{const c=find(box),inp=box.querySelector('[data-tagin]');if(!c)return;
+    const take=()=>{if(takeTagInput(c,inp))redraw(box,true)};
+    inp.addEventListener('input',e=>{if(e.inputType==='insertReplacementText'||!e.inputType||/,\s*$/.test(inp.value))take()});
+    inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&inp.value.trim()){e.preventDefault();take()}});
+    box.addEventListener('click',e=>{const rm=e.target.closest('[data-trm]'),ad=e.target.closest('[data-tadd]');if(!rm&&!ad)return;e.preventDefault();
+      if(rm){const L=cTags(c).slice();L.splice(+rm.dataset.trm,1);setTags(c,L)}else setTags(c,[...cTags(c),ad.dataset.tadd]);redraw(box,false)})})}
+function openTagClean(){
+  navPush({t:'tags'});
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
+  const all0=tagUsage();
+  sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button></div></div>
+  <div class="wrap"><h2 style="font-size:clamp(28px,4.5vw,40px);margin-top:18px">Etiketter</h2>
+  <p class="sub" style="margin:4px 0 12px">Kryssa i en etikett för att byta namn på den eller ta bort den från alla fiskar. Kryssar du i flera slås de ihop till en.</p>
+  <div class="blist">${all0.map(b=>`<label class="bitem"><input type="checkbox" value="${esc(b.key)}"><span><b>${esc(b.name)}</b>${Object.keys(b.names).length>1?`<span class="sub"> även skrivet: ${esc(Object.keys(b.names).filter(n=>n!==b.name).join(', '))}</span>`:''}<span class="sub" style="display:block">${b.fish} fisk${b.fish===1?'':'ar'} · ${b.pass} pass</span></span></label>`).join('')||'<p class="sub">Inga etiketter ännu. Du sätter dem på fisken i passformuläret (Mer…) eller i live-läget.</p>'}</div>
+  <p style="height:110px"></p></div>
+  <div class="mergebar" id="tcBar" hidden><span id="tcSel"></span><span class="row" style="flex:1 1 280px"><input id="tcName" list="tagList" placeholder="Nytt namn" style="flex:1 1 160px;width:auto"><button class="btn small primary" id="tcGo">Byt namn</button><button class="btn small" id="tcDel">Ta bort</button></span></div>`;
+  sh.hidden=false;document.body.style.overflow='hidden';fillTagList();
+  sh.querySelector('[data-close]').onclick=()=>navBack();
+  const sel=()=>new Set([...sh.querySelectorAll('.bitem input:checked')].map(i=>i.value));
+  const upd=()=>{const S=sel(),bar=$('#tcBar');bar.hidden=!S.size;if(!S.size)return;const objs=all0.filter(b=>S.has(b.key));
+    $('#tcSel').textContent=S.size===1?`Byt namn på ${objs[0].name}:`:`Slå ihop ${S.size} etiketter till:`;
+    if(!$('#tcName').dataset.touched)$('#tcName').value=objs[0].name;
+    $('#tcGo').textContent=S.size===1?'Byt namn':'Slå ihop'};
+  sh.querySelectorAll('.bitem input').forEach(i=>i.onchange=upd);
+  $('#tcName').oninput=()=>{$('#tcName').dataset.touched=1};
+  const apply=async(name,msg)=>{const S=sel();if(!S.size)return;const now=new Date().toISOString();let changed=0;
+    for(const p of passes){let ch=false;for(const c of p.catches||[]){const L=cTags(c);if(!L.some(t=>S.has(normB(t))))continue;
+      const before=JSON.stringify(L);setTags(c,L.flatMap(t=>S.has(normB(t))?(name?[name]:[]):[t]));if(JSON.stringify(cTags(c))!==before)ch=true}
+      if(ch){p.updatedAt=now;await put('passes',p);changed++}}
+    if(ui.sTag&&S.has(normB(ui.sTag)))ui.sTag=name;if(ui.tag&&S.has(normB(ui.tag)))ui.tag=name;
+    refresh();autoSync();toast(`${msg}, ${changed} pass ändrade`);openTagClean()};
+  $('#tcGo').onclick=()=>{const name=$('#tcName').value.trim().replace(/\s+/g,' ').replace(/,/g,' ');if(!name){toast('Skriv ett namn');return}apply(name,sel().size>1?'Slog ihop till '+name:'Bytte namn till '+name)};
+  $('#tcDel').onclick=()=>{const n=sel().size;apply('',n>1?n+' etiketter togs bort':'Etiketten togs bort')}}
 function fillPeopleList(){const d=$('#peopleList');if(d)d.innerHTML=peopleNames().map(n=>`<option value="${esc(n)}">`).join('')}
 /* ---------- tacklebox: riggrecept ----------
    En post (kind 'settings', id settings-rigs) med riggar {id,name,hook,hooklink,lead,notes}. Namnen föreslås när du väljer rigg på ett spö. */

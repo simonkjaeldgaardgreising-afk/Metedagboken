@@ -16,7 +16,8 @@ function renderStats(){
   const perTxt=!per?'':per==='custom'?`${ui.sFrom?esc(ui.sFrom):'början'} – ${ui.sTo?esc(ui.sTo):'idag'}`:'helår '+per;
   const L0=modelPasses(passes.filter(p=>(!ui.sWater||p.water===ui.sWater)&&inPer(p)),sp);
   const noSize=SZ?L0.reduce((a,p)=>a+(p.catches||[]).filter(c=>(!sp||c.species===sp)&&c[SZ.k]==null).length,0):0;
-  const L=SZ?L0.map(p=>({...p,catches:(p.catches||[]).filter(SZ.ok)})):L0;
+  const TG=ui.sTag||'',noTag=TG?L0.reduce((a,p)=>a+(p.catches||[]).filter(c=>(!sp||c.species===sp)&&!hasTag(c,TG)).length,0):0;
+  const L=SZ||TG?L0.map(p=>({...p,catches:(p.catches||[]).filter(c=>(!SZ||SZ.ok(c))&&(!TG||hasTag(c,TG)))})):L0;
   const el=$('#stats');
   if(!L.length){el.innerHTML=`<div class="empty">${per?'Inga pass under vald period'+(ui.sWater||sp?' med valda filter':'')+'.':'Inga pass att räkna på ännu.'}</div>`;return}
   const M=buildModel(L,sp);
@@ -40,9 +41,10 @@ function renderStats(){
   const facs=FACTORS.filter(F=>M.stats[F.k].some(b=>b.n>0)).sort((a,b)=>informativeness(M,b)-informativeness(M,a));
   el.innerHTML=`
   ${SZ?`<div class="notice sznote"><span>Bara fiskar med ${SIZE_NAME[SZ.k]} ${SZ.txt}${sp?' ('+esc(sp)+')':''} räknas.${noSize?` ${noSize} fisk${noSize===1?'':'ar'} utan ${SIZE_NAME[SZ.k]} är inte med.`:''}</span><button type="button" class="btn small" id="szClear">Visa alla storlekar</button></div>`:''}
+  ${TG?`<div class="notice sznote tgnote"><span>Bara fiskar med etiketten <b>${esc(TG)}</b>${sp?' ('+esc(sp)+')':''} räknas.${noTag?` ${noTag} fisk${noTag===1?'':'ar'} utan etiketten är inte med.`:''}</span><button type="button" class="btn small" id="tgClear">Visa alla fiskar</button></div>`:''}
   <div class="kpis">
     <div class="kpi"><b>${L.length}</b><span>pass${perTxt?' '+perTxt:''}${hours?`, ${fmt(hours,0)} timmar`:''}</span></div>
-    <div class="kpi"><b>${pct(M.ys/L.length)}</b><span>av passen gav ${sp?esc(sp):'fisk'}${SZ?' '+SZ.txt:''}</span></div>
+    <div class="kpi"><b>${pct(M.ys/L.length)}</b><span>av passen gav ${sp?esc(sp):'fisk'}${SZ?' '+SZ.txt:''}${TG?' med etiketten '+esc(TG):''}</span></div>
     <div class="kpi"><b>${fmt(nFish/L.length,2)}</b><span>fisk per pass</span></div>
     <div class="kpi"><b>${hours?fmt(nFish/hours,2):nFish}</b><span>${hours?'fisk per timme':'fiskar totalt'}</span></div>
     <div class="kpi"><b>${catches.filter(isRegga).length}</b><span>reggor${Object.keys(regSettings().limits||{}).length?'':' (sätt gränser under Personliga rekord)'}</span></div>
@@ -65,9 +67,10 @@ function renderStats(){
   <h2 class="sec" style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">Bete <button type="button" class="btn small" id="baitClean">Städa beten</button></h2>
   ${baits.length?`<div class="scroll"><table><thead><tr><th>Bete</th><th>Fisk</th><th>Arter</th><th>Största</th></tr></thead><tbody>${baits.map(([b,o])=>`<tr><td><b>${esc(b)}</b></td><td class="n">${o.n}</td><td>${esc([...o.sp].join(', '))}</td><td class="n">${o.big?catchTxt(o.big):''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Fyll i bete på passen eller fångsterna så visas de här.</p>'}
   ${rodStatsHtml(L,sp)}
-  ${SZ?'':landStatsHtml(L,sp)}
-  ${SZ?'':seenStatsHtml(L,sp)}
+  ${SZ||TG?'':landStatsHtml(L,sp)}
+  ${SZ||TG?'':seenStatsHtml(L,sp)}
   <p style="height:40px"></p>`;
+  const tgc=$('#tgClear');if(tgc)tgc.onclick=()=>{ui.sTag='';render()};
   const szc=$('#szClear');if(szc)szc.onclick=()=>{ui.sSize='';ui.sMin='';ui.sMax='';syncSizeUi();renderStats()};
   el.querySelectorAll('[data-rodby]').forEach(b=>b.onclick=()=>{ui.sRodBy=b.dataset.rodby;renderStats()});
   el.querySelectorAll('[data-lostby]').forEach(b=>b.onclick=()=>{const y=window.scrollY;ui.sLostBy=b.dataset.lostby;renderStats();window.scrollTo(0,y)});
