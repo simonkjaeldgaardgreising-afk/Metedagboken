@@ -118,6 +118,9 @@ function openLiveStart(){
     $('#lsRodsTxt').innerHTML=n?L&&L.rods.length===n?`Spöna läggs ut som förra gången: ${L.rods.map(r=>`<b>${esc(r.name)}</b>${setTxt(r.sets[0])?' '+setTxt(r.sets[0]):''}`).join(', ')}. Ändra under passet genom att trycka på spöt.`:'Du loggar varje spö för sig och väljer spö när du trycker Fisk eller Run.':'Med 0 spön loggar du som tidigare, utan koppling till spön.'};
   const rec=()=>{showRecent($('#lsRecent'),$('#lsWater').value.trim(),$('#lsSpot').value.trim());rodsTxt()};$('#lsRods').oninput=rodsTxt;
   const sw=()=>{$('#lsSwims').innerHTML=swimNames($('#lsWater').value.trim()).map(x=>`<option value="${esc(x)}">`).join('');rec()};$('#lsWater').onchange=()=>{if(!$('#lsMode').dataset.user)$('#lsMode').value=suggestMode($('#lsWater').value.trim());sw()};$('#lsMode').onchange=()=>{$('#lsMode').dataset.user='1';fillWaterListF($('#lsMode').value,$('#lsWater'))};fillWaterListF($('#lsMode').value,$('#lsWater'));$('#lsSpot').onchange=rec;sw();
+  /* Knapparna tar inte fokus från fältet: annars ändrar rutan storlek (väder, spön) när vattenfältet tappar fokus,
+     knappen flyttar sig mellan nedtryck och släpp och trycket försvinner. */
+  d.querySelectorAll('.wbtns button').forEach(x=>x.addEventListener('mousedown',e=>e.preventDefault()));
   $('#lsCancel').onclick=()=>d.close();
   $('#lsNav').onclick=()=>openNav($('#lsWater').value.trim());
   bindPeople('lsCompany','');
@@ -127,7 +130,7 @@ function openLiveStart(){
     const p={id:uid(),date:todayStr(),dateEnd:'',start:hhmm(),end:'',water:w,spot:sp,target:$('#lsTarget').value.trim(),method:$('#lsMethod').value.trim(),
       lat:sw0&&sw0.lat!=null?+sw0.lat:prev?prev.lat:null,lon:sw0&&sw0.lon!=null?+sw0.lon:prev?prev.lon:null,notes:'',photos:[],catches:[],events:[],live:{started:now},createdAt:now};
     {const co=peopleVal('lsCompany');if(co)p.company=co}
-    const mode=$('#lsMode').value,nr=Math.max(0,Math.min(20,parseInt($('#lsRods').value)||0));if(mode)p.mode=mode;
+    const mode=$('#lsMode').dataset.user?$('#lsMode').value:suggestMode(w),nr=Math.max(0,Math.min(20,parseInt($('#lsRods').value)||0));if(mode)p.mode=mode;
     if(nr){const L=lastRods(w,sp);p.rods=L&&L.rods.length===nr?L.rods:Array.from({length:nr},(_,i)=>newRod(mode,i,nr))}
     await liveSave(p);autoSync();d.close();render();openLive()};
   if(d.showModal)d.showModal();else d.setAttribute('open','');

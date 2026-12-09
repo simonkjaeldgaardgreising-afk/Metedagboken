@@ -1629,7 +1629,8 @@ const scenarios = {
     check('byt namn på etikett', P2.catches[0].tags[0] === 'Stationär' && P2.catches[1].tags[0] === 'Stationär');
     await page.click('#viewSheet [data-close]'); await W(300);
     await page.click('#liveBtn'); await W(200);
-    await page.fill('#lsWater', 'Ytterån'); await page.press('#lsWater', 'Tab'); await W(300); await page.click('#lsGo'); await W(400);
+    await page.fill('#lsWater', 'Ytterån'); await page.click('#lsGo'); await W(400);
+    check('Starta fungerar direkt efter vattennamnet', !!(await page.$('#liveSheet:not([hidden])')));
     await page.click('[data-ev=fish]'); await W(300);
     check('etikettknappar i live-läget', (await page.$$('[data-lftag]')).length === 2);
     await page.click('[data-lftag="Vandrande"]'); await W(300);
