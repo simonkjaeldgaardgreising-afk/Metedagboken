@@ -157,6 +157,7 @@ $('#fwater').onchange=e=>{ui.water=e.target.value;renderList()};
 $('#fspecies').onchange=e=>{ui.species=e.target.value;renderList()};
 $('#ftag').onchange=e=>{if(e.target.value==='__m'){e.target.value=ui.tag||'';openTagClean();return}ui.tag=e.target.value;renderList()};
 $('#stag').onchange=e=>{if(e.target.value==='__m'){e.target.value=ui.sTag||'';openTagClean();return}ui.sTag=e.target.value;renderStats()};
+$('#fcatch').onchange=e=>{ui.fCatch=e.target.value;renderList()};
 $('#fsort').onchange=e=>{ui.sort=e.target.value;renderList()};
 $('#swater').onchange=e=>{ui.sWater=e.target.value;renderStats()};
 $('#sspecies').onchange=e=>{ui.sSpecies=e.target.value;renderStats()};

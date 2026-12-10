@@ -31,6 +31,7 @@ function render(){
      if(v&&!T.some(t=>normB(t)===normB(v)))T.push(v);
      el.innerHTML=opts(T,T.find(t=>normB(t)===normB(v))||'','Alla etiketter')+(T.length?'<option value="__m">Hantera etiketter…</option>':'');el.hidden=!T.length}}
   fillTagList();
+  $('#fcatch').innerHTML=Object.entries(FCATCH).map(([v,t])=>`<option value="${v}"${v===ui.fCatch?' selected':''}>${t}</option>`).join('');
   {const yrs=[...new Set(passes.filter(p=>!p.pbOnly).map(p=>p.date.slice(0,4)))].sort().reverse();
    if(ui.sPeriod&&ui.sPeriod!=='custom'&&!yrs.includes(ui.sPeriod))ui.sPeriod='';
    $('#speriod').innerHTML=`<option value="">Hela perioden</option>${yrs.map(y=>`<option value="${y}"${y===ui.sPeriod?' selected':''}>Helår ${y}</option>`).join('')}<option value="custom"${ui.sPeriod==='custom'?' selected':''}>Mellan två datum…</option>`;
@@ -176,13 +177,22 @@ function openBaitClean(q){
     refresh();autoSync();toast(`${sel.size>1?sel.size+' beten slogs ihop till':'Bytte namn till'} ${name}, ${changed} poster ändrade`);openBaitClean($('#bcQ').value);
   };
 }
+/* Filter Fångst i passlistan (ui.fCatch 'yes'/'no'). Räknar bara egna fiskar med art: ett pass där bara sällskapet (c.angler) fick fisk är blankt för dig. Rekordlistans pass (pbOnly) visas inte när filtret är på.
+   Med artfiltret gäller det den arten (Blankpass + Karp = pass utan egen karp).
+   'nophoto' = Fångst utan bild: minst en fisk med art (även sällskapets) saknar egen bild, för att leta bilder från samma dag. */
+const FCATCH={'':'Alla pass',yes:'Med fångst',no:'Blankpass',nophoto:'Fisk utan bild'};
+const ownCatch=(p,sp)=>(p.catches||[]).some(c=>c.species&&!c.angler&&(!sp||c.species===sp));
+const noPhotoCatch=(p,sp)=>(p.catches||[]).some(c=>c.species&&(!sp||c.species===sp)&&!cPhotos(c).length);
 function renderList(){
   const q=ui.q.toLowerCase();
-  let L=passes.filter(p=>(!ui.noDay||noDay(p).length)&&(!ui.water||p.water===ui.water)&&(!ui.species||(p.catches||[]).some(c=>c.species===ui.species))&&(!ui.tag||(p.catches||[]).some(c=>hasTag(c,ui.tag)))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
+  let L=passes.filter(p=>(!ui.noDay||noDay(p).length)&&(!ui.water||p.water===ui.water)&&(!ui.species||ui.fCatch==='no'||(p.catches||[]).some(c=>c.species===ui.species))&&(!ui.fCatch||!p.pbOnly&&(ui.fCatch==='nophoto'?noPhotoCatch(p,ui.species):(ui.fCatch==='yes')===ownCatch(p,ui.species)))&&(!ui.tag||(p.catches||[]).some(c=>hasTag(c,ui.tag)))&&(!q||JSON.stringify([p.water,p.spot,p.method,p.notes,p.catches,p.bait,p.target,p.wxNote]).toLowerCase().includes(q)));
   const key=p=>p.date+(p.start||'');
   L.sort({new:(a,b)=>key(b).localeCompare(key(a)),old:(a,b)=>key(a).localeCompare(key(b)),most:(a,b)=>nCatch(b)-nCatch(a),big:(a,b)=>biggest(b)-biggest(a),
     heavy:(a,b)=>fishMax(b,'weight')-fishMax(a,'weight'),long:(a,b)=>fishMax(b,'length')-fishMax(a,'length'),dur:(a,b)=>passLen(b)-passLen(a),short:(a,b)=>passLen(a)-passLen(b)}[ui.sort]||((a,b)=>key(b).localeCompare(key(a))));
   posNote();dayNote();
+  {const el=$('#fcNote'),sp=ui.species?' '+esc(ui.species.toLowerCase()):'';
+   el.innerHTML=ui.fCatch?`<div class="notice"><span>${{yes:`<b>${L.length}</b> pass med egen${sp?sp:' fångst'}.`,no:`<b>${L.length}</b> pass utan egen${sp?sp:' fisk'}. Fiskar som någon i sällskapet fick räknas inte.`,nophoto:`<b>${L.length}</b> pass där minst en${sp||' fisk'} saknar bild. Leta i bilderna från samma dag och lägg till dem på fisken.`}[ui.fCatch]}</span><button class="btn small" id="fcClear">Visa alla pass</button></div>`:'';
+   if(ui.fCatch)$('#fcClear').onclick=()=>{ui.fCatch='';$('#fcatch').value='';renderList()}}
   const el=$('#list');
   if(!L.length){el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;buildTimeline();return}
   el.innerHTML=L.map(p=>{
@@ -193,7 +203,7 @@ function renderList(){
       <div><h3>${esc(p.water||'Okänt vatten')}${passSpots(p).length?` <small>· ${esc(spotsTxt(p))}</small>`:''}${p.sample?'<span class="ex">exempel</span>':''}${p.pbOnly?'<span class="ex">rekordlista</span>':''}${p.live?'<span class="ex livetag">pågår</span>':''}</h3>
         <div class="meta">${[(ui.sort==='dur'||ui.sort==='short')&&passLen(p)?`<b>${passLen(p)>=48?fmt(passLen(p)/24,1)+' dygn':fmt(passLen(p),1)+' h'}</b>`:'',p.start&&p.end?esc(p.start)+'–'+esc(p.end):esc(p.start||''),d2?(Math.round((d2-d)/864e5)+' natt'+(d2-d>864e5*1.5?'er':'')):'',p.target?'Mål: '+esc(p.target):'',masksBefore(p,7).length?'Förmäskat':'',(p.events||[]).some(e=>e.type==='run'||e.type==='lost')?`${(p.events||[]).filter(e=>e.type==='run').length} runs, ${(p.events||[]).filter(e=>e.type==='lost').length} tappade`:'',esc(p.method||''),p.waterTemp!=null?'Vatten '+fmt(p.waterTemp)+'°':''].filter(Boolean).join(' · ')}</div>
         ${prefs.wx?wxLine(p):''}
-        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${pbTags(c)}${d2&&c.species&&!c.date&&!p.pbOnly?'<span class="pb noday">dag saknas</span>':''}${c.indiv?`<span class="pb ind">🐟 ${esc(indivName(c.indiv))}</span>`:''}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
+        <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${ui.fCatch==='no'&&c.angler?` <span class="sub">(${esc(c.angler)})</span>`:''}${pbTags(c)}${d2&&c.species&&!c.date&&!p.pbOnly?'<span class="pb noday">dag saknas</span>':''}${c.indiv?`<span class="pb ind">🐟 ${esc(indivName(c.indiv))}</span>`:''}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
         ${(()=>{const ph=prefs.thumbs?photoIds(p):[];return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
       ${prefs.spark!=='off'?`<div class="spark" data-spark="${esc(p.id)}"></div>`:''}

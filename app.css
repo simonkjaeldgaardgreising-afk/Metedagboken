@@ -38,6 +38,7 @@ nav.tabs::-webkit-scrollbar{display:none}
 nav.tabs :is(button,a){flex:none;border:0;background:none;padding:12px 12px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
 nav.tabs :is(button,a)[aria-selected=true]{color:var(--ink);border-bottom-color:var(--fly)}
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin:16px 0}
+@media(min-width:701px){#tab-pass .filters{display:flex;flex-wrap:wrap}#tab-pass .filters>*{flex:1 1 10em;width:auto;min-width:0}#tab-pass .filters .q{flex:2 1 16em}}
 @media(max-width:700px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
 input,select,textarea{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:9px 10px;font-size:16px;width:100%}
 input[type=checkbox],input[type=radio]{width:auto;flex:none;padding:0;margin:0}

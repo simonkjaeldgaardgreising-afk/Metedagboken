@@ -1685,6 +1685,30 @@ const scenarios = {
     check('sällskapet sparas', (await idbAll(page, 'passes')).some(x => x.date === '2026-06-02' && x.company === 'Hugo, Sara'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Filtrera pass efter fångst'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(async () => { const now = new Date().toISOString();
+      await put('passes', { id: 'tbarn', date: '2026-07-01', water: 'Barnsjön', catches: [{ id: 'c1', species: 'Karp', weight: 5, angler: 'Ellen' }], updatedAt: now });
+      await put('passes', { id: 'tnoll', date: '2026-07-02', water: 'Nollsjön', catches: [], updatedAt: now });
+      all = await getAll('passes'); refresh(); render(); });
+    await tab(page, 'pass'); await W(300);
+    const P0 = (await idbAll(page, 'passes')).filter(p => !p.deleted && !p.kind), P = P0.filter(p => !p.pbOnly);
+    const ph = c => (c.photos && c.photos.length) || c.photoId;
+    const own = p => (p.catches || []).some(c => c.species && !c.angler), nph = p => (p.catches || []).some(c => c.species && !ph(c));
+    const n = async v => { await page.selectOption('#fcatch', v); await W(250); return (await page.$$('#list .card')).length; };
+    check('alla pass utan filter', await n('') === P0.length);
+    check('pass med fångst', await n('yes') === P.filter(own).length, P.filter(own).length);
+    const blank = await page.$$eval('#list .card h3', e => e.map(x => x.textContent));
+    check('blankpass räknar inte bara andras fisk', await n('no') === P.length - P.filter(own).length && (await page.textContent('#list')).includes('Barnsjön') && (await page.textContent('#list')).includes('Nollsjön') && !blank.some(t => t.includes('Barnsjön')));
+    check('fångst utan bild', await n('nophoto') === P.filter(nph).length && (await page.textContent('#list')).includes('Barnsjön'), P.filter(nph).length);
+    check('antal i notisen', (await page.textContent('#fcNote')).includes(`${P.filter(nph).length} pass där minst en fisk saknar bild`));
+    await page.click('#fcClear'); await W(250);
+    check('Visa alla pass tar bort filtret', (await page.$$('#list .card')).length === P0.length && (await page.inputValue('#fcatch')) === '' && !(await page.textContent('#fcNote')));
+    await page.selectOption('#fspecies', 'Karp'); await W(250);
+    const noKarp = P.filter(p => !(p.catches || []).some(c => c.species === 'Karp' && !c.angler)).length;
+    check('blankpass med art', await n('no') === noKarp, noKarp);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Etiketter på fisk'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

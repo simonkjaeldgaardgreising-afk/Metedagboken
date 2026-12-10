@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-10d',punkter:['Passlistan kan filtreras på fångst: Med fångst, Blankpass eller Fisk utan bild. Fisk utan bild visar pass där någon fisk saknar bild, så att du kan leta i bilderna från samma dag. Fiskar som någon i sällskapet fick räknas inte som din fångst.']},
   {id:'2026-12-10c',punkter:['Rutan runt fisken går att justera: dra i hörnen eller kanterna, eller flytta hela rutan genom att dra inuti den.']},
   {id:'2026-12-10b',punkter:['Nytt under Individer: Sök återfångster. Appen jämför fjällmönstret på alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest, med linjer mellan fjällen som stämmer. Du avgör själv om det är samma fisk. Allt räknas i telefonen eller datorn, utan nät och utan kostnad.','Märk först varje bild med en ruta runt fisken och vilken sida som syns. Det går att göra direkt i sökningen eller med den lilla rutknappen på fiskbilden i passet.']},
   {id:'2026-12-10a',punkter:['Jultema i december: snö, en stjärna och en granrisgirlang med julkulor i sidhuvudet. Det försvinner av sig självt efter nyårsafton och kan stängas av under Inställningar → Utseende.']},
@@ -268,7 +269,7 @@ const REG_OFFICIAL=[['Abborre','Perca fluviatilis',1.6],['Asp','Leuciscus aspius
 const regOfficial=()=>({limits:Object.fromEntries(REG_OFFICIAL.map(r=>[r[0],r[2]])),latin:Object.fromEntries(REG_OFFICIAL.map(r=>[r[0],r[1]])),official:true});
 const REG_ID='settings-reglimits';
 const regSettings=()=>all.find(x=>x.id===REG_ID&&!x.deleted)||regOfficial();
-let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false,tag:'',sTag:''};
+let ui={tab:'pass',q:'',water:'',species:''+'',sort:'new',sWater:'',sSpecies:'',pWater:'',pSpecies:'',mWater:'',sPeriod:'',sFrom:'',sTo:'',aWater:'',aSpecies:'',aYear:'',aMask:false,tag:'',sTag:'',fCatch:''};
 /* appen öppnas på startsidan Idag, utom när man kommer tillbaka från en inloggning (då samma flik som förut) */
 try{ui.tab=/[?&#](code|state|error)=/.test(location.href)?(ls.get('fd_tab')||'idag'):'idag'}catch{ui.tab='idag'}
 /* Öppnad från en flik-länk (t.ex. #stats i en ny webbläsarflik): börja där och ta bort #flik ur adressen */
