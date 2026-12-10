@@ -925,13 +925,11 @@ nav.tabs a{display:inline-block;text-decoration:none}
 .lsn b{font-size:20px;min-width:1.5em;text-align:center}
 .chkrow{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
 .chkrow .sub{margin:2px 0 0}
-/* Jultema (december, html.jul): snö och ljusslinga bara i sidhuvudet, inget i innehållet */
+/* Jultema (december, html.jul): snö och granrisgirlang bara i sidhuvudet, inget i innehållet */
 html.jul header.top{position:relative;background:radial-gradient(1.6px 1.6px at 20px 30px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.2px 1.2px at 90px 70px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(2px 2px at 150px 20px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.3px 1.3px at 210px 95px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.8px 1.8px at 60px 110px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.1px 1.1px at 250px 50px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(2.2px 2.2px at 120px 125px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 185px 60px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.7px 1.7px at 35px 80px,rgba(255,255,255,.7) 50%,transparent 51%),linear-gradient(180deg,#0a3350,var(--lake) 70%);background-size:280px 140px,280px 140px,280px 140px,280px 140px,280px 140px,280px 140px,280px 140px,280px 140px,280px 140px,auto;animation:julsno 26s linear infinite}
-.julljus{position:absolute;left:0;right:0;pointer-events:none}
 @keyframes julsno{to{background-position:60px 140px,40px 140px,80px 140px,30px 140px,70px 140px,50px 140px,90px 140px,20px 140px,55px 140px,0 0}}
-.julljus{bottom:-5px;height:12px;background:radial-gradient(circle at 12px 6px,#ff5a5a 0 3.5px,transparent 4.5px) 0 0/96px 12px,radial-gradient(circle at 36px 6px,#f4c542 0 3.5px,transparent 4.5px) 0 0/96px 12px,radial-gradient(circle at 60px 6px,#6cd26f 0 3.5px,transparent 4.5px) 0 0/96px 12px,radial-gradient(circle at 84px 6px,#7fc8ff 0 3.5px,transparent 4.5px) 0 0/96px 12px;animation:julblink 3.2s ease-in-out infinite}
-html.jul header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,.35);pointer-events:none}
-@keyframes julblink{50%{opacity:.6}}
 .julstar{width:.62em;height:.62em;margin-left:.22em;vertical-align:.32em;filter:drop-shadow(0 0 4px rgba(244,197,66,.7))}
-@media (prefers-reduced-motion:reduce){html.jul header.top,.julljus{animation:none}}
-html:not(.jul) .julljus,html:not(.jul) .julstar{display:none}
+@media (prefers-reduced-motion:reduce){html.jul header.top{animation:none}}
+html:not(.jul) .julgir,html:not(.jul) .julstar{display:none}
+html.jul header.top{padding-bottom:30px}
+.julgir{position:absolute;left:0;right:0;bottom:-12px;display:block;pointer-events:none}

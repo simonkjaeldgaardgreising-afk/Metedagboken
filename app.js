@@ -284,10 +284,18 @@ applyTheme();
 function svToday(){try{return ls.get('fd_juldate')||new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch{return''}}
 const julSeason=()=>/^\d{4}-12-/.test(svToday());
 const julOn=()=>julSeason()&&!prefs.noJul;
+/* Granrisgirlang med julkulor: en ruta på 180 px som upprepas med ett SVG-mönster */
+function julGarland(){
+  let n='',r=0;const rnd=()=>(r=(r*9301+49297)%233280)/233280,G=['#1f5e2c','#2a7a39','#17482a','#3b8f47'];
+  for(let x=-6;x<186;x+=2.2){const y=9+Math.sin(x/180*Math.PI*2)*2;for(const d of[-1,1]){const l=5+rnd()*4,a=(d<0?-1:1)*(0.5+rnd()*0.7);n+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)}l${(Math.cos(a)*l*0.5).toFixed(1)} ${(Math.sin(a)*l).toFixed(1)}" stroke="${G[(rnd()*4)|0]}"/>`}}
+  const ball=(x,c,c2,rr)=>{const cy=31-rr*.2;return `<path d="M${x} 10V${cy-rr-1}" stroke="#c9a640" stroke-width=".9"/><rect x="${x-2}" y="${cy-rr-2.6}" width="4" height="3" rx=".7" fill="#d8b84a"/><circle cx="${x}" cy="${cy}" r="${rr}" fill="${c}"/><circle cx="${x-rr*.35}" cy="${cy-rr*.35}" r="${rr*.28}" fill="${c2}" opacity=".8"/>`};
+  const balls=ball(30,'#c8102e','#ff8a8a',7)+ball(90,'#e0b020','#fff0a0',6)+ball(150,'#1f6fd1','#9cc9ff',6.5);
+  return `<svg class="julgir" aria-hidden="true" width="100%" height="40"><defs><pattern id="julp" width="180" height="40" patternUnits="userSpaceOnUse"><g stroke-width="1.6" stroke-linecap="round" fill="none">${n}</g>${balls}</pattern></defs><rect width="100%" height="40" fill="url(#julp)"/></svg>`;
+}
 function applyJul(){
   const on=julOn(),el=document.documentElement;el.classList.toggle('jul',on);
   const tl=document.querySelector('.tagline');if(tl){tl.dataset.std??=tl.textContent;tl.textContent=on?(+svToday().slice(8)>26?'Gott nytt fiskeår!':'God jul och tight lines!'):tl.dataset.std}
-  const h=document.querySelector('header.top');if(h&&on&&!h.querySelector('.julljus'))h.insertAdjacentHTML('afterbegin','<div class="julljus" aria-hidden="true"></div>');
+  const h=document.querySelector('header.top');if(h&&on&&!h.querySelector('.julgir'))h.insertAdjacentHTML('beforeend',julGarland());
   const h1=document.querySelector('#homeLink h1');if(h1&&on&&!h1.querySelector('.julstar'))h1.insertAdjacentHTML('beforeend','<svg class="julstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.7l7.1-.6z" fill="#f4c542"/></svg>');
 }
 applyJul();
