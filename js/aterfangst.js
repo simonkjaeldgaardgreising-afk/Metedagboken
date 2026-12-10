@@ -1,0 +1,187 @@
+/* Metedagboken – Sök återfångster med fjällmatchning (SIFT), helt i webbläsaren och gratis.
+   Varje fiskbild får en ruta runt fisken (c.boxes[bild]=[x0,y0,x1,y1], andelar 0–1) och en sida (c.sides).
+   Fjällpunkterna räknas i js/fjall-worker.js (js/fjall.js) och sparas lokalt i lagret meta ('fj1:'), likaså
+   resultatet per bildpar ('fjp1:'). Inget skickas någonstans. Svaren (Samma fisk/Inte samma) sparas i
+   posten settings-fjall {no:[fångstpar], log:[[punkter,1|0]]} och synkas, och styr de egna gränserna. */
+
+/* ---------- arbetare ---------- */
+let fjWorkers=null,fjJobN=0;
+function fjPool(){
+  if(fjWorkers)return fjWorkers;
+  const n=Math.max(1,Math.min(4,(navigator.hardwareConcurrency||2)-1)),v=(document.querySelector('script[src*="aterfangst.js"]')?.src||'').split('?')[1]||'';
+  fjWorkers=Array.from({length:n},()=>{const w=new Worker('js/fjall-worker.js'+(v?'?'+v:''));w.busy=0;w.cb=new Map();
+    w.onmessage=e=>{const f=w.cb.get(e.data.job);w.cb.delete(e.data.job);w.busy--;if(f)f(e.data)};
+    w.onerror=e=>{for(const f of w.cb.values())f({error:e.message||'Fel i beräkningen'});w.cb.clear();w.busy=0};return w});
+  return fjWorkers;
+}
+function fjRun(msg,transfer){const ws=fjPool(),w=ws.reduce((a,b)=>a.busy<=b.busy?a:b);
+  return new Promise((res,rej)=>{const job=++fjJobN;w.busy++;w.cb.set(job,d=>d.error?rej(new Error(d.error)):res(d));w.postMessage({...msg,job},transfer||[])})}
+/* kör fn för varje sak, några i taget, tills listan är slut eller S.cancel */
+async function fjMap(items,fn,S){let i=0;const run=async()=>{while(i<items.length&&!(S&&S.cancel)){const it=items[i++];try{await fn(it)}catch(e){console.warn('Fjällmatchning',e)}}};
+  await Promise.all(Array.from({length:fjPool().length*2},run))}
+
+/* ---------- data ---------- */
+const FJ_ID='settings-fjall';
+const fjSet=()=>all.find(x=>x.id===FJ_ID&&!x.deleted)||{no:[],log:[]};
+async function fjSave(o){const rec={id:FJ_ID,kind:'settings',no:o.no||[],log:o.log||[],updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==FJ_ID).concat(rec);refresh();autoSync()}
+const fjPairKey=(a,b)=>[a,b].sort().join('|');
+/* Gränser: standard 30 (stark) och 20 (möjlig), framtagna på 40 bilder av gräskarp. Efter minst 8 svar räknas egna. */
+function fjLimits(){
+  const L=fjSet().log||[];let strong=30,maybe=20;
+  if(L.length>=8){
+    for(let s=20;s<=80;s++){const up=L.filter(x=>x[0]>=s);if(up.length<3)break;if(up.filter(x=>x[1]).length/up.length>=.9){strong=s;break}}
+    const yes=L.filter(x=>x[1]).map(x=>x[0]);if(yes.length)maybe=Math.max(14,Math.min(maybe,...yes));
+  }
+  return {strong,maybe:Math.min(maybe,strong-5),own:L.length>=8,n:L.length};
+}
+/* Alla fiskbilder av en art i ett vatten */
+function fjEntries(w,sp){
+  const L=[],s=baseName(sp||'').toLowerCase();
+  for(const p of passes)if(!p.pbOnly&&!p.sample&&normS(p.water)===normS(w))for(const c of p.catches||[])
+    if(!(c.count>1)&&baseName(c.species||'').toLowerCase()===s)for(const id of cPhotos(c))L.push({p,c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null});
+  return L;
+}
+/* Vatten och arter som har minst två fångster med bild */
+function fjWaters(){const m=new Map();
+  for(const p of passes)if(!p.pbOnly&&!p.sample&&p.water)for(const c of p.catches||[])if(cPhotos(c).length&&c.species&&!(c.count>1)){
+    const k=p.water+'\u0001'+baseName(c.species);m.set(k,(m.get(k)||0)+1)}
+  return [...m.entries()].filter(x=>x[1]>=2).map(([k,n])=>{const [w,sp]=k.split('\u0001');return {w,sp,n}}).sort((a,b)=>b.n-a.n)}
+
+const fjKey=(id,b)=>'fj1:'+id+':'+b.map(v=>(+v).toFixed(3)).join(',');
+/* Fjällpunkter för en bild inom rutan (från lagret om de redan är uträknade) */
+async function fjFeat(id,b){
+  const k=fjKey(id,b),c=await getOne('meta',k).catch(()=>null);if(c&&c.v)return c.v;
+  const rec=await getOne('photos',id);if(!rec||!rec.blob)return null;
+  const bm=await createImageBitmap(rec.blob),sx=b[0]*bm.width,sy=b[1]*bm.height,sw=(b[2]-b[0])*bm.width,sh=(b[3]-b[1])*bm.height;
+  if(sw<20||sh<20){bm.close&&bm.close();return null}
+  const W=1200,H=Math.max(16,Math.min(2400,Math.round(sh*W/sw))),cv=document.createElement('canvas');cv.width=W;cv.height=H;
+  const x=cv.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(bm,sx,sy,sw,sh,0,0,W,H);bm.close&&bm.close();
+  const px=x.getImageData(0,0,W,H).data,g=new Uint8Array(W*H);
+  for(let i=0,j=0;i<g.length;i++,j+=4)g[i]=Math.round(.299*px[j]+.587*px[j+1]+.114*px[j+2]);
+  const {f}=await fjRun({t:'feat',gray:g,w:W,h:H},[g.buffer]);
+  await put('meta',{k,v:f}).catch(()=>{});return f;
+}
+
+/* Jämför alla bilder (samma sida, olika fångster) och ge fångstpar med bästa bildparet */
+async function fjSearch(S,prog){
+  const E0=fjEntries(S.w,S.sp).filter(e=>e.side&&e.box),F=new Map();let n=0;
+  prog(`Räknar fjällpunkter, bild 0 av ${E0.length}…`);
+  await fjMap(E0,async e=>{const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)});prog(`Räknar fjällpunkter, bild ${++n} av ${E0.length}…`)},S);
+  const no=new Set(fjSet().no||[]),jobs=[];
+  for(let i=0;i<E0.length;i++)for(let j=i+1;j<E0.length;j++){const a=E0[i],b=E0[j];
+    if(a.side!==b.side||a.c===b.c||!F.has(a.id)||!F.has(b.id))continue;
+    if(a.c.indiv&&a.c.indiv===b.c.indiv)continue;if(no.has(fjPairKey(a.c.id,b.c.id)))continue;jobs.push([a,b])}
+  const best=new Map();let m=0;
+  await fjMap(jobs,async([a,b])=>{
+    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp1:'+[ka,kb].sort().join('|');
+    let r=(await getOne('meta',pk).catch(()=>null))?.v;
+    if(!r){const x=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:x.score,pr:x.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
+    const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]),ck=fjPairKey(a.c.id,b.c.id),o=best.get(ck);
+    if(!o||r.s>o.s)best.set(ck,{a,b,s:r.s,pr});
+    prog(`Jämför bilder, par ${++m} av ${jobs.length}…`)},S);
+  return {list:[...best.values()].sort((x,y)=>y.s-x.s),photos:E0.length,pairs:jobs.length};
+}
+
+/* Rita två fiskar bredvid varandra med linjer mellan matchande punkter */
+async function fjDraw(cv,it){
+  const load=async e=>{const r=await getOne('photos',e.id);return r&&r.blob?createImageBitmap(r.blob):null};
+  const [A,B]=await Promise.all([load(it.a),load(it.b)]);if(!A||!B)return;
+  /* bredvid varandra på datorn, ovanför varandra i smala fönster */
+  const crop=(bm,b)=>({sx:b[0]*bm.width,sy:b[1]*bm.height,sw:(b[2]-b[0])*bm.width,sh:(b[3]-b[1])*bm.height}),ca=crop(A,it.a.box),cb=crop(B,it.b.box),gap=12,stack=(cv.parentElement?.clientWidth||900)<560;
+  let wa,ha,wb,hb,ox,oy;
+  if(stack){wa=wb=800;ha=Math.round(ca.sh*wa/ca.sw);hb=Math.round(cb.sh*wb/cb.sw);ox=0;oy=ha+gap;cv.width=wa;cv.height=ha+gap+hb}
+  else{ha=hb=260;wa=Math.round(ca.sw*ha/ca.sh);wb=Math.round(cb.sw*hb/cb.sh);ox=wa+gap;oy=0;cv.width=wa+gap+wb;cv.height=ha}
+  const x=cv.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,cv.width,cv.height);
+  x.drawImage(A,ca.sx,ca.sy,ca.sw,ca.sh,0,0,wa,ha);x.drawImage(B,cb.sx,cb.sy,cb.sw,cb.sh,ox,oy,wb,hb);
+  x.strokeStyle='rgba(255,230,0,.75)';x.lineWidth=stack?2:1.5;x.fillStyle='rgba(255,230,0,.95)';
+  for(const [x1,y1,x2,y2] of it.pr){const p=[x1*wa,y1*wa],q=[ox+x2*wb,oy+y2*wb];x.beginPath();x.moveTo(...p);x.lineTo(...q);x.stroke();
+    for(const z of [p,q]){x.beginPath();x.arc(z[0],z[1],2.5,0,7);x.fill()}}
+  A.close&&A.close();B.close&&B.close();
+}
+
+/* ---------- ruta och sida på fiskbilder ---------- */
+/* list: [{p,c,id,side,box}]. o.form: bilderna hör till öppna passformuläret (sparas när passet sparas). done(antal ändrade) */
+function openFishBox(list,i0,done,o={}){
+  const d=$('#fbDlg');let i=i0,box=null,side='',changed=0;
+  const showRect=()=>{const r=$('#fbRect');if(!r)return;if(!box){r.hidden=true;return}r.hidden=false;
+    Object.assign(r.style,{left:box[0]*100+'%',top:box[1]*100+'%',width:(box[2]-box[0])*100+'%',height:(box[3]-box[1])*100+'%'})};
+  const load=()=>{const e=list[i];box=e.box?[...e.box]:null;side=e.side||'';draw()};
+  const finish=()=>{d.close();if(changed&&!o.form){refresh();autoSync()}if(done)done(changed)};
+  const draw=()=>{const e=list[i],last=i>=list.length-1;
+    $('#fbBody').innerHTML=`<h2 id="fbTitle" tabindex="-1" autofocus>Märk fisken</h2>
+      <p class="sub" style="margin:0 0 6px">${list.length>1?`Bild ${i+1} av ${list.length} · `:''}${esc(catchDate(e.c,e.p)||'')} · ${esc(e.c.species||'')}${e.c.weight!=null?' · '+fmt(e.c.weight,3)+' kg':''}</p>
+      <p class="sub" style="margin:0 0 10px">Dra en ruta runt hela fisken, från nosen till stjärten. Välj sedan vilken sida som syns. Huvudet åt vänster med ryggen uppåt betyder vänster sida.</p>
+      <div class="fbouter"><div class="fbwrap" id="fbWrap"><img data-photo="${esc(e.id)}" alt="" id="fbImg" draggable="false"><span class="fbrect" id="fbRect" hidden></span></div></div>
+      <div class="row fbside"><span class="sub">Sida som syns:</span><button type="button" class="btn small${side==='V'?' on':''}" data-fbs="V">Vänster</button><button type="button" class="btn small${side==='H'?' on':''}" data-fbs="H">Höger</button></div>
+      <div class="row wbtns">${list.length>1?'<button type="button" class="btn" id="fbSkip">Hoppa över</button>':''}<button type="button" class="btn" id="fbClose">${list.length>1?'Klar':'Avbryt'}</button><button type="button" class="btn primary" id="fbSave">${list.length>1&&!last?'Spara och nästa':'Spara'}</button></div>`;
+    hydrateImgs($('#fbBody')).then(showRect);
+    const wrap=$('#fbWrap');let st=null;
+    const at=ev=>{const r=$('#fbImg').getBoundingClientRect();return [Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width)),Math.min(1,Math.max(0,(ev.clientY-r.top)/r.height))]};
+    wrap.onpointerdown=ev=>{ev.preventDefault();wrap.setPointerCapture(ev.pointerId);st=at(ev)};
+    wrap.onpointermove=ev=>{if(!st)return;const q=at(ev);box=[Math.min(st[0],q[0]),Math.min(st[1],q[1]),Math.max(st[0],q[0]),Math.max(st[1],q[1])];showRect()};
+    wrap.onpointerup=wrap.onpointercancel=()=>{if(st&&box&&(box[2]-box[0]<.03||box[3]-box[1]<.03))box=e.box?[...e.box]:null;st=null;showRect()};
+    $('#fbBody').querySelectorAll('[data-fbs]').forEach(b=>b.onclick=()=>{side=b.dataset.fbs;$('#fbBody').querySelectorAll('[data-fbs]').forEach(x=>x.classList.toggle('on',x===b))});
+    $('#fbClose').onclick=finish;
+    if($('#fbSkip'))$('#fbSkip').onclick=()=>{if(last)finish();else{i++;load()}};
+    $('#fbSave').onclick=async()=>{
+      if(!box){toast('Dra en ruta runt fisken');return}if(!side){toast('Välj vilken sida som syns');return}
+      e.c.boxes=e.c.boxes||{};e.c.boxes[e.id]=box.map(v=>Math.round(v*1000)/1000);e.c.sides=e.c.sides||{};e.c.sides[e.id]=side;e.box=e.c.boxes[e.id];e.side=side;changed++;
+      if(!o.form){e.p.updatedAt=new Date().toISOString();await put('passes',e.p)}
+      if(last)finish();else{i++;load()}};
+  };
+  load();if(d.showModal&&!d.open)d.showModal();else d.setAttribute('open','');
+}
+
+/* ---------- Sök återfångster ---------- */
+const fjDesc=(e)=>[esc(catchDate(e.c,e.p)||''),e.c.weight!=null?fmt(e.c.weight,3)+' kg':'',e.c.indiv?'🐟 '+esc(indivName(e.c.indiv)):''].filter(Boolean).join(' · ');
+function openRecapSearch(w0,sp0){
+  const d=$('#fjDlg'),W=fjWaters();
+  const S={w:w0||ui.iWater||(W[0]||{}).w||'',sp:sp0||ui.iSpecies||'',res:null,busy:false,cancel:false,prog:'',done:{}};
+  const fixSp=()=>{const L=W.filter(x=>x.w===S.w);if(!L.some(x=>normS(x.sp)===normS(S.sp)))S.sp=(L[0]||{}).sp||''};fixSp();
+  const close=()=>{S.cancel=true;d.close()};
+  const draw=()=>{
+    const ents=S.w&&S.sp?fjEntries(S.w,S.sp):[],todo=ents.filter(e=>!e.side||!e.box),ok=ents.length-todo.length,lim=fjLimits();
+    const items=S.res?S.res.list.filter(x=>x.s>=lim.maybe||S.done[fjPairKey(x.a.c.id,x.b.c.id)]):[];
+    $('#fjBody').innerHTML=`<h2 id="fjTitle" tabindex="-1" autofocus>Sök återfångster</h2>
+      <p class="sub" style="margin:0 0 10px">Appen jämför fjällmönstret på alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest. Allt räknas i telefonen eller datorn, utan nät och utan kostnad. Du avgör själv vad som är samma fisk.</p>
+      ${W.length?`<div class="scope"><select id="fjW" aria-label="Vatten">${[...new Set(W.map(x=>x.w))].map(w=>`<option${w===S.w?' selected':''}>${esc(w)}</option>`).join('')}</select><select id="fjSp" aria-label="Art">${W.filter(x=>x.w===S.w).map(x=>`<option${normS(x.sp)===normS(S.sp)?' selected':''}>${esc(x.sp)}</option>`).join('')}</select></div>
+      <p class="sub" id="fjInfo">${ents.length} ${ents.length===1?'bild':'bilder'} av ${esc(S.sp.toLowerCase())} i ${esc(S.w)}. ${ok} ${ok===1?'har':'har'} ruta och sida${todo.length?`, ${todo.length} saknar`:''}.</p>
+      <div class="row">${todo.length?`<button type="button" class="btn" id="fjMark">Märk bilder (${todo.length} kvar)</button>`:''}<button type="button" class="btn primary" id="fjGo"${ok<2||S.busy?' disabled':''}>${S.res?'Sök igen':'Sök'}</button>${S.busy?'<button type="button" class="btn ghost" id="fjStop">Avbryt</button>':''}</div>
+      ${ok<2&&!S.busy?'<p class="sub">Minst två bilder behöver ruta och sida.</p>':''}
+      <p class="sub" id="fjProg" aria-live="polite">${esc(S.prog)}</p>
+      ${S.res?`<h3 class="wsub">${items.length?`${items.length} ${items.length===1?'möjlig återfångst':'möjliga återfångster'}`:'Inga par som liknar varandra tillräckligt'}</h3>
+        <p class="sub" style="margin:0 0 8px">${S.res.photos} bilder, ${S.res.pairs} jämförda par. <b>Stark</b> = minst ${lim.strong} matchande punkter, <b>möjlig</b> = ${lim.maybe}–${lim.strong-1}. ${lim.own?`Gränserna bygger på dina ${lim.n} svar.`:`Gränserna är provade på 40 bilder av gräskarp och blir dina egna när du har svarat på minst 8 par (${lim.n} hittills).`}</p>
+        <div class="fjlist">${items.map((x,k)=>{const pk=fjPairKey(x.a.c.id,x.b.c.id),dn=S.done[pk],strong=x.s>=lim.strong;
+          return `<div class="fjitem" data-fji="${k}"><div class="fjhead"><span class="fjchip${strong?' strong':''}">${strong?'Stark':'Möjlig'}</span><b>${x.s} matchande punkter</b><span class="sub">${SIDE_LBL[x.a.side]} sida</span></div>
+            <canvas class="fjcv" data-fjcv="${k}"></canvas><div class="fjmeta"><span>${fjDesc(x.a)}</span><span>${fjDesc(x.b)}</span></div>
+            ${dn?`<p class="fjdone">${esc(dn)}</p>`:`<div class="row fjbtns"><button type="button" class="btn small" data-fjcmp="${k}">Jämför</button><button type="button" class="btn small" data-fjno="${k}">Inte samma</button><button type="button" class="btn small primary" data-fjyes="${k}">Samma fisk</button></div>
+            <div class="inew" data-fjnb="${k}" hidden><input data-fjname="${k}" placeholder="Namn på individen, t.ex. Stora gräsen"><button type="button" class="btn" data-fjnew="${k}">Skapa och koppla</button></div>`}</div>`}).join('')}</div>`:''}`
+      :'<p class="sub">Det finns inga vatten med minst två fångster med bild av samma art ännu.</p>'}
+      <div class="row wbtns"><button type="button" class="btn primary" id="fjClose">Stäng</button></div>`;
+    $('#fjClose').onclick=close;
+    if(!W.length)return;
+    $('#fjW').onchange=e=>{S.w=e.target.value;fixSp();S.res=null;S.prog='';draw()};
+    $('#fjSp').onchange=e=>{S.sp=e.target.value;S.res=null;S.prog='';draw()};
+    if($('#fjMark'))$('#fjMark').onclick=()=>openFishBox(todo,0,()=>draw());
+    if($('#fjStop'))$('#fjStop').onclick=()=>{S.cancel=true};
+    $('#fjGo').onclick=async()=>{S.busy=true;S.cancel=false;S.res=null;S.done={};draw();
+      const prog=t=>{S.prog=t;const el=$('#fjProg');if(el)el.textContent=t};
+      try{const r=await fjSearch(S,prog);if(!S.cancel){S.res=r;S.prog=''}else S.prog='Avbrutet.'}
+      catch(e){S.prog='Något gick fel: '+e.message}
+      S.busy=false;if(d.open)draw()};
+    $('#fjBody').querySelectorAll('[data-fjcv]').forEach(cv=>fjDraw(cv,items[+cv.dataset.fjcv]).catch(e=>console.warn(e)));
+    const answer=async(x,same,txt)=>{const s=fjSet(),pk=fjPairKey(x.a.c.id,x.b.c.id),log=[...(s.log||[]),[x.s,same?1:0]].slice(-300),no=[...(s.no||[])];
+      if(!same&&!no.includes(pk))no.push(pk);await fjSave({no,log});S.done[pk]=txt;draw();if(ui.tab==='indiv')renderIndivs()};
+    const link=async(e,id)=>{e.c.indiv=id;e.p.updatedAt=new Date().toISOString();await put('passes',e.p)};
+    $('#fjBody').querySelectorAll('[data-fjno]').forEach(b=>b.onclick=()=>answer(items[+b.dataset.fjno],false,'Sparat: inte samma fisk. Paret visas inte igen.'));
+    $('#fjBody').querySelectorAll('[data-fjcmp]').forEach(b=>b.onclick=()=>{const x=items[+b.dataset.fjcmp],ph=e=>[{id:e.id,side:e.side,d:catchDate(e.c,e.p),w:e.c.weight}];
+      openCompare(ph(x.a),ph(x.b),{title:catchDate(x.b.c,x.b.p),leftLbl:catchDate(x.a.c,x.a.p)})});
+    $('#fjBody').querySelectorAll('[data-fjyes]').forEach(b=>b.onclick=async()=>{const x=items[+b.dataset.fjyes],ia=x.a.c.indiv,ib=x.b.c.indiv;
+      if(ia&&ib&&ia!==ib){if(!confirm(`Slå ihop ${indivName(ib)} med ${indivName(ia)}? Alla fångster flyttas till ${indivName(ia)}.`))return;const nm=indivName(ia);await mergeIndiv(ib,ia);refresh();autoSync();return answer(x,true,`Ihopslagen till ${nm}.`)}
+      if(ia||ib){const id=ia||ib,e=ia?x.b:x.a;await link(e,id);refresh();autoSync();toast(`Kopplad till ${indivName(id)}`);return answer(x,true,`Kopplad till ${indivName(id)}.`)}
+      const nb=$(`[data-fjnb="${b.dataset.fjyes}"]`);nb.hidden=false;nb.querySelector('input').focus()});
+    $('#fjBody').querySelectorAll('[data-fjnew]').forEach(b=>b.onclick=async()=>{const x=items[+b.dataset.fjnew],n=$(`[data-fjname="${b.dataset.fjnew}"]`).value.trim();
+      if(!n){toast('Skriv ett namn på individen');return}const rec=await newIndiv(n,x.a.c,x.a.p);await link(x.a,rec.id);await link(x.b,rec.id);refresh();autoSync();toast(`${n} skapad`);answer(x,true,`Ny individ: ${n}.`)});
+  };
+  draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}

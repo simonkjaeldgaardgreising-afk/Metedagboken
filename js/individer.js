@@ -222,6 +222,12 @@ async function aiFindRecaptures(i,batch){
   return aiCall(content,ids);
 }
 
+/* Flytta alla fångster från individen from till to, ta med kännetecknen och ta bort from */
+async function mergeIndiv(from,to){const i=indivs.find(x=>x.id===from),tgt=indivs.find(x=>x.id===to);if(!tgt)return;const now=new Date().toISOString();
+  for(const p of passes)if((p.catches||[]).some(c=>c.indiv===from)){for(const c of p.catches)if(c.indiv===from)c.indiv=to;p.updatedAt=now;await put('passes',p)}
+  if(i&&i.notes&&!(tgt.notes||'').includes(i.notes)){tgt.notes=[tgt.notes,i.notes].filter(Boolean).join('\n');await saveRec(tgt)}
+  const t={id:from,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==from).concat(t)}
+
 /* ---------- fliken Individer ---------- */
 function renderIndivs(){
   const el=$('#indivList');
@@ -236,6 +242,7 @@ function renderIndivs(){
    :`<div class="empty">Inga individer än. När du registrerar en fisk trycker du <b>Koppla till individ…</b> och ger den ett namn. Fångar du den igen kopplar du den nya fångsten till samma individ, så får du tillväxtkurva och historik.${claudeKey()?'':' Har du ett konto hos Anthropic kan du också låta AI jämföra fjällmönstren, se Inställningar.'}</div>`}`;
   hydrateImgs(el);
   el.querySelectorAll('[data-iv]').forEach(b=>b.onclick=()=>openIndView(b.dataset.iv));
+  $('#iFind').onclick=()=>openRecapSearch();
   $('#iwater').onchange=e=>{ui.iWater=e.target.value;renderIndivs()};$('#ispecies').onchange=e=>{ui.iSpecies=e.target.value;renderIndivs()};$('#isort').onchange=e=>{ui.iSort=e.target.value;renderIndivs()};
 }
 function growthSvg(L,key,unit){
@@ -265,6 +272,7 @@ function openIndView(id){
       ${(()=>{const rc=recapCandidates(i);if(!rc.length)return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3><p class="sub">Det finns inga andra ${esc((i.species||'fiskar').toLowerCase())} med bild i ${esc(i.water||'samma vatten')} som inte redan är kopplade till en individ.</p>`;
         const aiOn=claudeKey()&&indivPhotos(id).length,res=RS.res,shown=RS.res?rc.filter(x=>RS.res[x.c.id]).sort((a,b)=>RS.res[b.c.id].score-RS.res[a.c.id].score):rc.slice(0,RS.limit);
         return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3>
+        <div class="row" style="margin:0 0 8px"><button type="button" class="btn" id="ivFj">Sök med fjällmatchning</button></div>
         <p class="sub" style="margin:0 0 8px">${rc.length} ${rc.length===1?'fångst':'fångster'} av samma art med bild i ${esc(i.water||'samma vatten')} är inte kopplade till någon individ.${aiOn?'':(claudeKey()?' Lägg till en bild på individen för att kunna söka med AI.':' Med en egen Anthropic-nyckel (Inställningar) kan AI leta åt dig.')}</p>
         ${aiOn?`<div class="aibox"><div class="row"><button type="button" class="btn" id="ivAI">🔍 Sök med AI${RS.done?' bland '+Math.min(8,rc.length-RS.done)+' till':' bland de '+Math.min(8,rc.length)+' troligaste'}</button>${RS.res?'<button type="button" class="btn ghost" id="ivAIclr">Visa alla</button>':''}</div><span class="sub" id="ivAiSt">${esc(RS.note||'Claude jämför individens bilder med fångsterna, 8 åt gången. Debiteras ditt Anthropic-konto.')}</span></div>`:''}
         <div class="icands">${shown.map(x=>{const m=res&&res[x.c.id];return `<div class="icand">${photoTile({id:cPhotos(x.c)[0],side:(x.c.sides||{})[cPhotos(x.c)[0]]||''})}<div class="icinfo"><b>${esc(x.d)}</b> <span class="sub">· ${esc(x.p.water||'')}${x.p.spot?' · '+esc(x.p.spot):''}</span><br><span class="sub">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'ej vägd'}${x.c.length!=null?', '+fmt(x.c.length)+' cm':''}${x.c.bait?' · '+esc(x.c.bait):''}</span>
@@ -281,6 +289,7 @@ function openIndView(id){
     $('#ivCard').onclick=()=>openIndivCard(id);
     const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
     if($('#ivMore'))$('#ivMore').onclick=()=>{RS.limit+=20;draw()};
+    if($('#ivFj'))$('#ivFj').onclick=()=>{d.close();openRecapSearch(i.water,i.species)};
     if($('#ivAIclr'))$('#ivAIclr').onclick=()=>{RS.res=null;draw()};
     $('#ivBody').querySelectorAll('[data-rcmp]').forEach(b=>b.onclick=()=>{const x=findC(b.dataset.rcmp);if(!x)return;const m=RS.res&&RS.res[x.c.id];
       openCompare(indivPhotos(id),cPhotos(x.c).map(ph=>({id:ph,side:(x.c.sides||{})[ph]||'',d:x.d,w:x.c.weight})),{title:x.d,leftLbl:i.name,regions:m&&m.regions,onPick:()=>link(x)})});
@@ -299,10 +308,7 @@ function openIndView(id){
       const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t);refresh();d.close();autoSync();render();toast('Individen togs bort')};
     $('#ivMerge').onclick=()=>{const others=indivs.filter(x=>x.id!==id&&baseName(x.species||'').toLowerCase()===baseName(i.species||'').toLowerCase()&&normS(x.water)===normS(i.water));if(!others.length){toast('Det finns inga andra individer av samma art i samma vatten');return}
       $('#ivBody').insertAdjacentHTML('beforeend',`<div class="ivform"><label>Slå ihop ${esc(i.name)} med<select id="ivMt">${others.map(o=>`<option value="${esc(o.id)}">${esc(o.name)} (${indivStats(o.id).n} fångster)</option>`).join('')}</select></label><p class="sub">Alla fångster flyttas till den valda individen och ${esc(i.name)} tas bort.</p><div class="row"><button type="button" class="btn primary" id="ivMgo">Slå ihop</button></div></div>`);
-      $('#ivMgo').onclick=async()=>{const to=$('#ivMt').value,tgt=indivs.find(x=>x.id===to);const now=new Date().toISOString();
-        for(const p of passes)if((p.catches||[]).some(c=>c.indiv===id)){for(const c of p.catches)if(c.indiv===id)c.indiv=to;p.updatedAt=now;await put('passes',p)}
-        if(i.notes&&!(tgt.notes||'').includes(i.notes)){tgt.notes=[tgt.notes,i.notes].filter(Boolean).join('\n');await saveRec(tgt)}
-        const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t);refresh();autoSync();d.close();render();toast(`Ihopslagen med ${tgt.name}`);openIndView(to)};
+      $('#ivMgo').onclick=async()=>{const to=$('#ivMt').value,tgt=indivs.find(x=>x.id===to);await mergeIndiv(id,to);refresh();autoSync();d.close();render();toast(`Ihopslagen med ${tgt.name}`);openIndView(to)};
       $('#ivMt').scrollIntoView({block:'center'})};
   };
   draw();if(d.showModal)d.showModal();else d.setAttribute('open','');

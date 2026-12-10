@@ -776,6 +776,71 @@ const scenarios = {
     check('individen synkas, nyckeln gör det inte', j.passes.some(x => x.kind === 'indiv' && x.name === 'Stora spegeln') && !JSON.stringify(j).includes('sk-ant-test'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Sök återfångster med fjällmatchning'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    /* Påhittade "fiskar": ett fjällmönster med slumpade fläckar. A2 är samma mönster förskjutet, förminskat och ljusare (samma fisk, ny bild). */
+    const img = await page.evaluate(async () => {
+      const pat = seed => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; const c = new OffscreenCanvas(900, 600), x = c.getContext('2d');
+        x.fillStyle = '#6b6440'; x.fillRect(0, 0, 900, 600); x.fillStyle = '#c8c0a0'; x.fillRect(80, 150, 740, 300);
+        for (let i = 0; i < 700; i++) { const g = 40 + r() * 150 | 0; x.fillStyle = `rgb(${g},${g * .9 | 0},${g * .6 | 0})`; x.beginPath(); x.ellipse(90 + r() * 720, 160 + r() * 280, 4 + r() * 14, 3 + r() * 9, r() * 3, 0, 7); x.fill(); }
+        return c; };
+      const jpg = async c => { const b = await c.convertToBlob({ type: 'image/jpeg', quality: .92 }); return btoa(String.fromCharCode(...new Uint8Array(await b.arrayBuffer()))); };
+      const A = pat(12345), B = pat(98765), C = pat(55555), A2 = new OffscreenCanvas(900, 600), x = A2.getContext('2d');
+      x.fillStyle = '#333'; x.fillRect(0, 0, 900, 600); x.filter = 'brightness(1.15)'; x.drawImage(A, 0, 0, 900, 600, 60, 40, 810, 540);
+      return { A: await jpg(A), A2: await jpg(A2), B: await jpg(B), C: await jpg(C) };
+    });
+    const fish = async (date, key) => {
+      await page.click('#newBtn'); await page.fill('#e_water', 'Gräsdammen'); await page.fill('#e_date', date);
+      await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Gräskarp'); await page.fill('.catchrow [data-k=weight]', '12');
+      await page.setInputFiles('.catchrow [data-photo-in]', { name: key + '.jpg', mimeType: 'image/jpeg', buffer: Buffer.from(img[key], 'base64') }); await page.waitForSelector('.catchrow .cph');
+      await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    };
+    await fish('2020-05-10', 'A'); await fish('2020-08-22', 'B'); await fish('2022-06-24', 'A2'); await fish('2023-06-01', 'C');
+    await tab(page, 'indiv'); await page.click('#iFind'); await W(300);
+    check('sökrutan öppnas med vattnet', !!(await page.$('#fjDlg[open]')) && (await page.textContent('#fjInfo')).includes('4 bilder av gräskarp i Gräsdammen'), await page.textContent('#fjBody'));
+    check('sök kräver ruta och sida', await page.isDisabled('#fjGo') && (await page.textContent('#fjMark')).includes('4 kvar'));
+    await page.click('#fjMark'); await W(300);
+    /* ruta från (60,120) till (840,480) i en 900×600-bild, vänster sida */
+    const drag = async (fx0, fy0, fx1, fy1) => { await page.waitForFunction(() => { const i = document.querySelector('#fbImg'); return i && i.complete && i.naturalWidth > 0; });
+      const r = await (await page.$('#fbImg')).boundingBox(); await page.mouse.move(r.x + r.width * fx0, r.y + r.height * fy0); await page.mouse.down();
+      await page.mouse.move(r.x + r.width * (fx0 + fx1) / 2, r.y + r.height * (fy0 + fy1) / 2, { steps: 4 }); await page.mouse.move(r.x + r.width * fx1, r.y + r.height * fy1, { steps: 4 }); await page.mouse.up(); };
+    await page.click('#fbSave'); await W(200);
+    check('sparar inte utan ruta', !!(await page.$('#fbDlg[open]')) && (await page.textContent('#fbBody')).includes('Bild 1 av 4'));
+    for (let k = 0; k < 4; k++) { await drag(.067, .2, .933, .8); await page.click('[data-fbs=V]'); await page.click('#fbSave'); await W(400); }
+    check('rutan stängs efter sista bilden', !(await page.$('#fbDlg[open]')));
+    const P = (await idbAll(page, 'passes')).filter(p => !p.kind && p.water === 'Gräsdammen');
+    const bx = P.map(p => Object.values(p.catches[0].boxes || {})[0]);
+    check('ruta och sida sparade på fångsten', P.length === 4 && P.every(p => Object.values(p.catches[0].sides || {})[0] === 'V') && bx.every(x => x && Math.abs(x[0] - .067) < .02 && Math.abs(x[3] - .8) < .02), bx);
+    check('alla bilder klara', !(await page.$('#fjMark')) && (await page.textContent('#fjInfo')).includes('4 har ruta och sida'));
+    await page.click('#fjGo'); await page.waitForSelector('.fjitem, #fjBody h3', { timeout: 120000 });
+    const items = await page.$$eval('.fjitem', L => L.map(x => x.textContent));
+    check('samma fisk hittas som stark träff', items.length >= 1 && items[0].includes('Stark') && items[0].includes('2020-05-10') && items[0].includes('2022-06-24'), items);
+    check('olika fiskar visas inte', items.length === 1, items);
+    check('bilderna ritas med linjer', await page.$eval('.fjcv', c => c.width > 300 && c.height === 260));
+    const cached = (await idbAll(page, 'meta')).filter(m => /^fj1:|^fjp1:/.test(m.k)).length;
+    check('fjällpunkter och par sparas lokalt', cached >= 4 + 3, cached);
+    if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/aterfangst-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(800); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/aterfangst-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(500); }
+    await page.click('[data-fjyes]'); await page.fill('[data-fjname]', 'Stora gräsen'); await page.click('[data-fjnew]'); await W(600);
+    check('ny individ med båda fångsterna', (await page.textContent('.fjdone')).includes('Ny individ: Stora gräsen'));
+    const iv = (await idbAll(page, 'passes')).find(x => x.kind === 'indiv' && x.name === 'Stora gräsen');
+    const linked = (await idbAll(page, 'passes')).filter(p => !p.kind && (p.catches || []).some(c => iv && c.indiv === iv.id)).map(p => p.date).sort();
+    check('fångsterna kopplade', JSON.stringify(linked) === '["2020-05-10","2022-06-24"]', linked);
+    const st = (await idbAll(page, 'passes')).find(x => x.id === 'settings-fjall');
+    check('svaret sparas för egna gränser', st && st.log.length === 1 && st.log[0][1] === 1 && st.log[0][0] >= 30, st);
+    await page.click('#fjGo'); await W(500); await page.waitForFunction(() => !document.querySelector('#fjStop'), null, { timeout: 60000 });
+    check('kopplade par visas inte igen', !(await page.$('.fjitem')) && (await page.textContent('#fjBody')).includes('Inga par'), await page.textContent('#fjBody'));
+    await page.click('#fjClose'); await W(200);
+    check('individen syns i fliken', (await page.textContent('#indivList')).includes('Stora gräsen'));
+    /* Rutan går också att sätta i passformuläret */
+    await tab(page, 'pass'); { const pid = (await idbAll(page, 'passes')).find(p => p.water === 'Gräsdammen' && p.date === '2022-06-24').id; await page.click(`#list .card[data-id="${pid}"]`); } await W(300); await page.click('#vEdit'); await page.waitForSelector('.catchrow .cph', { timeout: 5000 }).catch(() => {});
+    check('rutknappen visar att rutan finns', await page.$eval('.catchrow .fbx', b => b.classList.contains('on')));
+    await page.click('.catchrow .fbx'); await W(300);
+    check('rutan öppnas från formuläret med sparad ruta', !!(await page.$('#fbDlg[open]')) && await page.isVisible('#fbRect'));
+    await page.click('#fbClose');
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.$eval('.catchrow .cph', e => e.scrollIntoView({ block: 'center' })); await W(300); await page.screenshot({ path: process.env.SHOT + '/formular-mobil.png' }); await page.click('.catchrow .fbx'); await W(500); await page.screenshot({ path: process.env.SHOT + '/ruta-mobil.png' }); await page.click('#fbClose'); }
+    check('inga sidfel', !page.errors.length, page.errors);
+    await ctx.close();
+  },
   async 'Hitta fler fångster av en individ'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     const calls = [];

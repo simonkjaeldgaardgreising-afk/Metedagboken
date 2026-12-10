@@ -767,7 +767,7 @@ function renderCatches(){
       <button type="button" class="btn small ghost cmore" data-cmore>Mer…</button>
       <input data-k="notes" class="x${CA(!c.notes)}" placeholder="Notering (valfritt)" value="${esc(c.notes||'')}" style="flex:1 1 180px;width:auto;padding:6px 8px">
       <label class="btn small">${cPhotos(c).length?'Fler bilder':'Bilder på fisken'}<input type="file" accept="image/*" multiple data-photo-in hidden></label>
-      ${cPhotos(c).map(id=>`<span class="cph"><img data-photo="${esc(id)}" alt=""><button type="button" data-cph="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="side" data-side="${esc(id)}" title="Vilken sida av fisken syns? Tryck för att växla.">${SIDE_LBL[(c.sides||{})[id]||'']}</button></span>`).join('')}
+      ${cPhotos(c).map(id=>`<span class="cph"><img data-photo="${esc(id)}" alt=""><button type="button" data-cph="${esc(id)}" aria-label="Ta bort bild">✕</button><button type="button" class="side" data-side="${esc(id)}" title="Vilken sida av fisken syns? Tryck för att växla.">${SIDE_LBL[(c.sides||{})[id]||'']}</button><button type="button" class="fbx${(c.boxes||{})[id]?' on':''}" data-fbox="${esc(id)}" title="Ruta runt fisken, för Sök återfångster" aria-label="Ruta runt fisken">▭</button></span>`).join('')}
     </div></div>`).join(''):'<p class="sub" style="margin:0">Ingen fisk ännu – sparas som blankpass.</p>';
   {const w=($('#e_water')?.value||E.p.water||'').trim(),sp=($('#e_spot')?.value||E.p.spot||'').trim(),cnt=new Map();
    for(const p of passes)if(normS(p.water)===normS(w))for(const c of p.catches||[])if(c.mark)cnt.set(c.mark,(cnt.get(c.mark)||0)+(normS(p.spot)===normS(sp)?10:1));
@@ -776,6 +776,8 @@ function renderCatches(){
     s.innerHTML=m&&m.photos?`${markThumb(m)}<button type="button" class="btn small" data-mkcam>Ändra bild</button>`:`<button type="button" class="btn small" data-mkcam${n?'':' disabled title="Skriv riktmärkets namn först"'}>📷 Bild på riktmärket</button>`;
     hydrateImgs(s);bindMarkThumbs(s);s.querySelector('[data-mkcam]').onclick=()=>{const nn=r.querySelector('[data-k=mark]').value.trim();if(!nn){toast('Skriv riktmärkets namn först');return}openMark(w,sp,nn,()=>slot(r))}};
   el.querySelectorAll('.catchrow').forEach(r=>{const i=r.querySelector('[data-k=mark]');if(!i)return;slot(r);i.addEventListener('input',()=>slot(r))});
+  el.querySelectorAll('[data-fbox]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id),id=b.dataset.fbox;
+    openFishBox([{p:{...E.p,water:($('#e_water')?.value||E.p.water||'')},c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null}],0,n=>{if(n){renderCatches();draftSoon()}},{form:true})});
   el.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);c.sides=c.sides||{};const id=b.dataset.side,n={'':'V','V':'H','H':''}[c.sides[id]||''];if(n)c.sides[id]=n;else delete c.sides[id];renderCatches()});
   el.querySelectorAll('[data-cpos]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);
     openPos(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim()},pos=>{if(pos)c.pos=pos;else delete c.pos;renderCatches()})});
@@ -810,7 +812,7 @@ async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await get
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
   if(phGet(id))E.p.phInfo[nid]=phGet(id);
   E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
-  for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}}
+  for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}if(c.boxes)delete c.boxes[id]}
   if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
 /* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
 /* o.parent: lägg rutan i en öppen dialog (annars hamnar den bakom), o.cap(id): egen bildtext, o.noRot: ingen Vrid-knapp */

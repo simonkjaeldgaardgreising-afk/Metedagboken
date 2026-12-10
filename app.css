@@ -933,3 +933,27 @@ html.jul header.top{position:relative;background:radial-gradient(1.6px 1.6px at 
 html:not(.jul) .julgir,html:not(.jul) .julstar{display:none}
 html.jul header.top{padding-bottom:30px}
 .julgir{position:absolute;left:0;right:0;bottom:-12px;display:block;pointer-events:none}
+
+/* Sök återfångster (fjällmatchning) och ruta runt fisken */
+.fjdlg,.fbdlg{max-width:900px}
+#fjBody,#fbBody{padding:20px 20px 16px}
+.fjdlg h2,.fbdlg h2{font-size:28px;margin:0 0 4px;outline:none}
+.fjlist{display:grid;gap:12px}
+.fjitem{padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.fjhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.fjchip{font:600 12px/1 Barlow,sans-serif;padding:4px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.fjchip.strong{background:var(--reed);border-color:var(--reed);color:#fff}
+.fjcv{display:block;width:100%;height:auto;border-radius:8px;background:#000}
+.fjmeta{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px;margin:6px 0}
+.fjmeta span+span{text-align:right}
+.fjbtns{justify-content:flex-end}
+.fjdone{margin:4px 0 0;font-weight:600}
+.fbouter{text-align:center;background:#000;border-radius:10px;padding:4px}
+.fbwrap{position:relative;display:inline-block;max-width:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;vertical-align:top}
+.fbwrap img{display:block;max-width:100%;max-height:min(58vh,560px);pointer-events:none}
+.fbrect{position:absolute;border:2px solid #ffe600;box-shadow:0 0 0 9999px rgba(0,0,0,.45);pointer-events:none}
+.fbside{align-items:center;margin-top:10px}
+.fbside .btn.on{border-color:var(--fly);background:var(--soft)}
+.cph .fbx{top:auto;bottom:2px;right:2px;width:auto;height:auto;border-radius:5px;padding:3px 5px;font:600 11px/1 Barlow,sans-serif;background:rgba(0,0,0,.65)}
+.cph .fbx.on{background:#2e7d32}
+@media(max-width:560px){.fjmeta{grid-template-columns:1fr}.fjmeta span+span{text-align:left}.fjbtns .btn{flex:1}}

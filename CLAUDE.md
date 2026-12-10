@@ -18,7 +18,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 13 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 14 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Tester
@@ -34,6 +34,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - `js/lista.js`: passlistan, tidslinjen, beten.
   - `js/vatten.js`: säsongshjulet (`SHOW_WHEEL`), dagarna före och vind mot swim, vattenföring, vattenstånd, djupkarta, hitta tillbaka, tidigare platser, namnbyte på vatten.
   - `js/individer.js`: individer, AI-jämförelse, fliken Individer, inköpslista, välkomstruta, inställningar.
+  - `js/aterfangst.js`: Sök återfångster (fjällmatchning), ruta och sida på fiskbilder. Räknandet sker i `js/fjall-worker.js`, som laddar `js/fjall.js` (SIFT + RANSAC i ren JavaScript, utan beroenden). De två sista laddas inte av `index.html` men ligger i `CORE`.
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
   - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
@@ -52,7 +53,12 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-10a)
+## Läget nu (version 2026-12-10b)
+- Sök återfångster (`#iFind` i fliken Individer, knappen `#ivFj` i individvyn, `openRecapSearch(w,sp)` i `#fjDlg`): jämför alla fiskbilder av samma art i ett vatten (`fjEntries`, `fjWaters`), bara samma sida och olika fångster, inte par som redan hör till samma individ eller är avfärdade. Kräver ruta och sida per bild: `c.boxes[bild]=[x0,y0,x1,y1]` (andelar) och `c.sides`. Rutan sätts i `openFishBox(list,i,done,o)` (`#fbDlg`, dra med pekaren, `[data-fbs]`), från sökningens Märk bilder (`#fjMark`) eller knappen `.fbx[data-fbox]` på fiskbilden i formuläret (`o.form`). Vriden bild tappar rutan.
+  - Metod: SIFT (1500 punkter, CLAHE, rutan skalad till 1200 px bredd) och RANSAC-homografi med tröskel 0,03 av bredden; poäng = antal samstämmiga punkter. Utvärderat 2026-12-10 på Simons 40 gräskarpbilder (5 återfångade fiskar, se /mnt/project-files/graskarp-dinov2/): de 9 översta paren rätt, brus under ca 20. DINOv2 zero-shot fungerade inte (slump). OpenCV.js-paketen på npm saknar SIFT, därför egen kod.
+  - Arbetare `fjPool` (högst 4), `fjRun`, `fjMap`. Fjällpunkter sparas i `meta` med nyckel `fj1:<bild>:<ruta>`, parresultat `fjp1:<nyckelA>|<nyckelB>` (`{a,s,pr}`). Synkas inte.
+  - Svar i posten `settings-fjall` (`fjSet`/`fjSave`): `no` (avfärdade fångstpar `fjPairKey`), `log` ([poäng, 1|0], max 300). `fjLimits()`: stark 30, möjlig 20; efter 8 svar egna gränser. Samma fisk kopplar, skapar ny individ (`[data-fjnew]`) eller slår ihop (`mergeIndiv(from,to)` i individer.js).
+  - `fjDraw` ritar paren bredvid varandra (ovanför varandra under 560 px) med linjer.
 - Jultema i december (svensk tid, `svToday`/`julSeason`/`julOn`/`applyJul` i `app.js`): klassen `jul` på `<html>`, snö som bakgrund i `header.top`, stjärnan `.julstar` vid appnamnet, granrisgirlangen `.julgir` (SVG-mönster från `julGarland()`), undertiteln God jul (till 26/12) / Gott nytt fiskeår. Av med `prefs.noJul` (`#pJul`, visas bara i december). Slutar av sig självt 1 januari, ligger kvar i koden till nästa december. `fd_juldate` låtsas vara ett annat datum (tester, förhandsvisning). Ingen `isolation`/`z-index` på sidhuvudet: det gömde den runda plusknappen i mobilen.
 - Individens bilder: i `openIndView` öppnar tryck på `.iphs img` `openPhotoBox(ids,i,{parent:d,noRot:true,cap})` med alla bilder (vänster, höger, utan sida). `openPhotoBox` tar `o.parent` (lägg rutan i en öppen dialog, annars hamnar den bakom), `o.cap(id)` och `o.noRot`.
 - Individen som bild: `#ivCard` (Dela som bild) öppnar `openIndivCard(id)` i `#yrDlg`, ritad av `drawIndiv(cv,i,o)` i `js/statistik.js` (samma stil som `drawCatch`): bild (standard tyngsta fångstens), namn, art, nyckeltal, viktkurva, fångster; story/inlägg, dölj vattennamn.
@@ -134,6 +140,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
+- Fjällmatchningen som förslag i Koppla till individ (`openIndPick`), föreslaget 2026-12-10. Automatisk fiskruta (detektor) i stället för att dra själv. Frivillig export av bara siffror (poäng + svar) så att standardgränserna kan justeras.
 - Välja vilken bild som ska företräda ett pass, en individ osv. Ägaren vill ha det, skiss visad 2026-12-09 (se Läget nu), inte byggt.
 - Leaflet lokalt i stället för från unpkg (leaflet.js, leaflet.css och markörbilder i `vendor/leaflet/` med licensen, i `CORE`). Förklarat för ägaren, inte beställt.
 - Förråd (lager) för mäskning.
