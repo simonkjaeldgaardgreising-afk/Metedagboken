@@ -109,6 +109,25 @@ const tab = async (page, t) => { const s = `nav.tabs [data-tab=${t}]`; if (!(awa
 const idbAll = (page, store) => page.evaluate(st => new Promise(res => { const r = indexedDB.open('fiskedagbok'); r.onsuccess = () => { const q = r.result.transaction(st).objectStore(st).getAll(); q.onsuccess = () => res(q.result.map(x => x.blob ? { id: x.id, size: x.blob.size } : x)); }; }), store);
 
 const scenarios = {
+  async 'Jultema i december'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const on = () => page.evaluate(() => document.documentElement.classList.contains('jul'));
+    await page.evaluate(() => { localStorage.setItem('fd_juldate', '2026-12-31'); }); await page.reload(); await W(400);
+    check('på nyårsafton', await on() && await page.isVisible('.julljus') && (await page.textContent('.tagline')).includes('nytt'));
+    await page.evaluate(() => { localStorage.setItem('fd_juldate', '2026-12-10'); }); await page.reload(); await W(400);
+    check('god jul före annandagen', (await page.textContent('.tagline')).includes('God jul'));
+    await tab(page, 'installn'); await page.uncheck('#pJul'); await W(100);
+    check('kan stängas av', !(await on()) && (await page.textContent('.tagline')).startsWith('Loggboken'));
+    await page.check('#pJul');
+    await page.evaluate(() => { localStorage.setItem('fd_juldate', '2027-01-01'); }); await page.reload(); await W(400);
+    check('borta 1 januari', !(await on()) && !(await page.isVisible('.julljus')) && (await page.textContent('.tagline')).startsWith('Loggboken'));
+    await page.evaluate(() => { localStorage.setItem('fd_juldate', '2026-12-10'); }); await page.reload(); await W(400);
+    { const { ctx: m, page: mp } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } }); await mp.evaluate(() => localStorage.setItem('fd_juldate', '2026-12-10')); await mp.reload(); await W(400);
+      await mp.click('#newBtn', { timeout: 3000 }); check('plusknappen i mobilen går att trycka på', await mp.isVisible('#editSheet[open], #editSheet.open, #e_water')); await m.close(); }
+    await page.evaluate(() => { localStorage.setItem('fd_juldate', '2027-01-01'); }); await page.reload(); await W(400);
+    await tab(page, 'installn'); check('inget val i januari', !(await page.$('#pJul')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Import och passlista'(b, base) {
     const { ctx, page } = await newApp(b, base);
     const n = fixtures().passes.length;

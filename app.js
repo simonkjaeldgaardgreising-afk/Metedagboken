@@ -280,3 +280,14 @@ const advForm=()=>prefs.form==='avancerad';
 const savePrefs=()=>ls.set('fd_prefs',JSON.stringify(prefs));
 function applyTheme(){document.documentElement.style.colorScheme=prefs.theme==='auto'?'':prefs.theme;document.documentElement.dataset.theme=prefs.theme}
 applyTheme();
+/* Jultema i december (svensk tid). Slutar av sig självt 1 januari. Av med prefs.noJul. fd_juldate (ÅÅÅÅ-MM-DD) låtsas vara ett annat datum, för tester och förhandsvisning. */
+function svToday(){try{return ls.get('fd_juldate')||new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch{return''}}
+const julSeason=()=>/^\d{4}-12-/.test(svToday());
+const julOn=()=>julSeason()&&!prefs.noJul;
+function applyJul(){
+  const on=julOn(),el=document.documentElement;el.classList.toggle('jul',on);
+  const tl=document.querySelector('.tagline');if(tl){tl.dataset.std??=tl.textContent;tl.textContent=on?(+svToday().slice(8)>26?'Gott nytt fiskeår!':'God jul och tight lines!'):tl.dataset.std}
+  const h=document.querySelector('header.top');if(h&&on&&!h.querySelector('.julljus'))h.insertAdjacentHTML('afterbegin','<div class="julljus" aria-hidden="true"></div>');
+  const h1=document.querySelector('#homeLink h1');if(h1&&on&&!h1.querySelector('.julstar'))h1.insertAdjacentHTML('beforeend','<svg class="julstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.7l7.1-.6z" fill="#f4c542"/></svg>');
+}
+applyJul();

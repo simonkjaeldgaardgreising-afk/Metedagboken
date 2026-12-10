@@ -379,7 +379,7 @@ function renderPrefs(){
   const seg=(k,opts)=>`<div class="pseg" role="radiogroup">${opts.map(([v,l])=>`<button type="button" role="radio" aria-checked="${prefs[k]===v}" data-pref="${k}" data-v="${v}">${l}</button>`).join('')}</div>`;
   const tog=(k,l,d)=>`<label class="ptog"><input type="checkbox" data-pref="${k}"${prefs[k]?' checked':''}><span><b>${l}</b><br><span class="sub">${d}</span></span></label>`;
   $('#prefs').innerHTML=`
-   <div class="psect"><h3>Utseende</h3>${seg('theme',[['auto','Som enheten'],['light','Ljust'],['dark','Mörkt']])}<p class="sub">"Som enheten" följer telefonens eller datorns inställning för mörkt läge.</p></div>
+   <div class="psect"><h3>Utseende</h3>${seg('theme',[['auto','Som enheten'],['light','Ljust'],['dark','Mörkt']])}<p class="sub">"Som enheten" följer telefonens eller datorns inställning för mörkt läge.</p>${julSeason()?`<label class="ptog" style="margin-top:10px"><input type="checkbox" id="pJul"${prefs.noJul?'':' checked'}><span><b>Jultema</b><br><span class="sub">Snö och julbelysning i sidhuvudet. Försvinner av sig självt efter nyårsafton.</span></span></label>`:''}</div>
    <div class="psect"><h3>Diagram på passkorten</h3>${seg('spark',[['pressure','Lufttryck'],['temp','Temperatur'],['wind','Vind'],['cloud','Moln'],['precip','Nederbörd'],['off','Inget']])}
      <p class="sub">Diagrammet visar några timmar före, under (ljust fält) och efter passet. Orange prickar är fångster.</p><div id="prefDemo"></div></div>
    <div class="psect"><h3>Passkorten</h3>${tog('wx','Väderrad','Väder, vind, tryck och månfas under rubriken.')}${tog('thumbs','Bilder','Små bilder på fångsterna.')}</div>
@@ -400,6 +400,7 @@ function renderPrefs(){
   if($('#pSides'))$('#pSides').onclick=()=>fillSides($('#pSides'),$('#pSidesSt'));
   if($('#pAiDel'))$('#pAiDel').onclick=()=>{ls.del('fd_claude_key');toast('Nyckeln togs bort');renderPrefs()};
   $('#prefs').querySelectorAll('[data-idag]').forEach(i=>i.onchange=()=>{prefs.idag={...(prefs.idag||{}),[i.dataset.idag]:i.checked};savePrefs()});
+  if($('#pJul'))$('#pJul').onchange=e=>{prefs.noJul=!e.target.checked;savePrefs();applyJul()};
   $('#pCount').onchange=e=>{prefs.noCount=!e.target.checked;savePrefs();toast(e.target.checked?'Besöket räknas':'Besöket räknas inte längre')};
   $('#pWelcome').onclick=()=>showWelcome('welcome');if(NYHET)$('#pNews').onclick=()=>showWelcome('newsall');
   const demo=passes.filter(p=>p.weather&&p.weather.series).sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];
