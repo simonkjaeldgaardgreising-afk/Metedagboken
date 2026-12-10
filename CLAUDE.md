@@ -52,7 +52,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-09l)
+## Läget nu (version 2026-12-10a)
+- Jultema i december (svensk tid, `svToday`/`julSeason`/`julOn`/`applyJul` i `app.js`): klassen `jul` på `<html>`, snö som bakgrund i `header.top`, stjärnan `.julstar` vid appnamnet, granrisgirlangen `.julgir` (SVG-mönster från `julGarland()`), undertiteln God jul (till 26/12) / Gott nytt fiskeår. Av med `prefs.noJul` (`#pJul`, visas bara i december). Slutar av sig självt 1 januari, ligger kvar i koden till nästa december. `fd_juldate` låtsas vara ett annat datum (tester, förhandsvisning). Ingen `isolation`/`z-index` på sidhuvudet: det gömde den runda plusknappen i mobilen.
 - Individens bilder: i `openIndView` öppnar tryck på `.iphs img` `openPhotoBox(ids,i,{parent:d,noRot:true,cap})` med alla bilder (vänster, höger, utan sida). `openPhotoBox` tar `o.parent` (lägg rutan i en öppen dialog, annars hamnar den bakom), `o.cap(id)` och `o.noRot`.
 - Individen som bild: `#ivCard` (Dela som bild) öppnar `openIndivCard(id)` i `#yrDlg`, ritad av `drawIndiv(cv,i,o)` i `js/statistik.js` (samma stil som `drawCatch`): bild (standard tyngsta fångstens), namn, art, nyckeltal, viktkurva, fångster; story/inlägg, dölj vattennamn.
 - Starta pass (`#mqBody`, knapparna `.wbtns`): `mousedown` gör `preventDefault` så att vattenfältet inte tappar fokus (rutan ändrade storlek av `showRecent` och knappen missade trycket). `#lsGo` tar fisketypen från `suggestMode(w)` om användaren inte valt själv.
