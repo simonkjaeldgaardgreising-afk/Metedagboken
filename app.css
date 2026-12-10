@@ -952,6 +952,10 @@ html.jul header.top{padding-bottom:30px}
 .fbwrap{position:relative;display:inline-block;max-width:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;vertical-align:top}
 .fbwrap img{display:block;max-width:100%;max-height:min(58vh,560px);pointer-events:none}
 .fbrect{position:absolute;border:2px solid #ffe600;box-shadow:0 0 0 9999px rgba(0,0,0,.45);pointer-events:none}
+.fbh{position:absolute;width:14px;height:14px;margin:-8px 0 0 -8px;border-radius:50%;background:#ffe600;border:2px solid #000}
+.fbh.nw,.fbh.w,.fbh.sw{left:0}.fbh.n,.fbh.s{left:50%}.fbh.ne,.fbh.e,.fbh.se{left:100%}
+.fbh.nw,.fbh.n,.fbh.ne{top:0}.fbh.w,.fbh.e{top:50%}.fbh.sw,.fbh.s,.fbh.se{top:100%}
+@media(pointer:coarse){.fbh{width:18px;height:18px;margin:-10px 0 0 -10px}}
 .fbside{align-items:center;margin-top:10px}
 .fbside .btn.on{border-color:var(--fly);background:var(--soft)}
 .cph .fbx{top:auto;bottom:2px;right:2px;width:auto;height:auto;border-radius:5px;padding:3px 5px;font:600 11px/1 Barlow,sans-serif;background:rgba(0,0,0,.65)}

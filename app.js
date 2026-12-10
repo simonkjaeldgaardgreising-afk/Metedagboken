@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-10c',punkter:['Rutan runt fisken går att justera: dra i hörnen eller kanterna, eller flytta hela rutan genom att dra inuti den.']},
   {id:'2026-12-10b',punkter:['Nytt under Individer: Sök återfångster. Appen jämför fjällmönstret på alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest, med linjer mellan fjällen som stämmer. Du avgör själv om det är samma fisk. Allt räknas i telefonen eller datorn, utan nät och utan kostnad.','Märk först varje bild med en ruta runt fisken och vilken sida som syns. Det går att göra direkt i sökningen eller med den lilla rutknappen på fiskbilden i passet.']},
   {id:'2026-12-10a',punkter:['Jultema i december: snö, en stjärna och en granrisgirlang med julkulor i sidhuvudet. Det försvinner av sig självt efter nyårsafton och kan stängas av under Inställningar → Utseende.']},
   {id:'2026-12-09l',punkter:['Tryck på en bild på en individ så visas alla dess bilder i stort format, med datum, vikt och sida. Svep eller använd pilarna för att bläddra.','Dela en individ som bild: knappen Dela som bild i individens fönster gör ett kort med bild, namn, antal fångster, tyngsta vikt, tillväxt per år, viktkurva och fångsterna.']},

@@ -110,16 +110,30 @@ function openFishBox(list,i0,done,o={}){
   const draw=()=>{const e=list[i],last=i>=list.length-1;
     $('#fbBody').innerHTML=`<h2 id="fbTitle" tabindex="-1" autofocus>Märk fisken</h2>
       <p class="sub" style="margin:0 0 6px">${list.length>1?`Bild ${i+1} av ${list.length} · `:''}${esc(catchDate(e.c,e.p)||'')} · ${esc(e.c.species||'')}${e.c.weight!=null?' · '+fmt(e.c.weight,3)+' kg':''}</p>
-      <p class="sub" style="margin:0 0 10px">Dra en ruta runt hela fisken, från nosen till stjärten. Välj sedan vilken sida som syns. Huvudet åt vänster med ryggen uppåt betyder vänster sida.</p>
-      <div class="fbouter"><div class="fbwrap" id="fbWrap"><img data-photo="${esc(e.id)}" alt="" id="fbImg" draggable="false"><span class="fbrect" id="fbRect" hidden></span></div></div>
+      <p class="sub" style="margin:0 0 10px">Dra en ruta runt hela fisken, från nosen till stjärten. Justera med handtagen eller flytta hela rutan. Välj sedan vilken sida som syns. Huvudet åt vänster med ryggen uppåt betyder vänster sida.</p>
+      <div class="fbouter"><div class="fbwrap" id="fbWrap"><img data-photo="${esc(e.id)}" alt="" id="fbImg" draggable="false"><span class="fbrect" id="fbRect" hidden>${["nw","n","ne","e","se","s","sw","w"].map(h=>`<i class="fbh ${h}"></i>`).join("")}</span></div></div>
       <div class="row fbside"><span class="sub">Sida som syns:</span><button type="button" class="btn small${side==='V'?' on':''}" data-fbs="V">Vänster</button><button type="button" class="btn small${side==='H'?' on':''}" data-fbs="H">Höger</button></div>
       <div class="row wbtns">${list.length>1?'<button type="button" class="btn" id="fbSkip">Hoppa över</button>':''}<button type="button" class="btn" id="fbClose">${list.length>1?'Klar':'Avbryt'}</button><button type="button" class="btn primary" id="fbSave">${list.length>1&&!last?'Spara och nästa':'Spara'}</button></div>`;
     hydrateImgs($('#fbBody')).then(showRect);
-    const wrap=$('#fbWrap');let st=null;
-    const at=ev=>{const r=$('#fbImg').getBoundingClientRect();return [Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width)),Math.min(1,Math.max(0,(ev.clientY-r.top)/r.height))]};
-    wrap.onpointerdown=ev=>{ev.preventDefault();wrap.setPointerCapture(ev.pointerId);st=at(ev)};
-    wrap.onpointermove=ev=>{if(!st)return;const q=at(ev);box=[Math.min(st[0],q[0]),Math.min(st[1],q[1]),Math.max(st[0],q[0]),Math.max(st[1],q[1])];showRect()};
-    wrap.onpointerup=wrap.onpointercancel=()=>{if(st&&box&&(box[2]-box[0]<.03||box[3]-box[1]<.03))box=e.box?[...e.box]:null;st=null;showRect()};
+    /* Ny ruta: dra utanför. Justera: dra i ett hörn eller en kant (handtagen). Flytta: dra inuti. */
+    const wrap=$('#fbWrap');let drag=null;
+    const R=()=>$('#fbImg').getBoundingClientRect(),cl=v=>Math.min(1,Math.max(0,v));
+    const at=ev=>{const r=R();return [cl((ev.clientX-r.left)/r.width),cl((ev.clientY-r.top)/r.height)]};
+    const hit=(q,r)=>{if(!box)return 'new';const tx=22/r.width,ty=22/r.height,[x0,y0,x1,y1]=box;
+      if(q[0]<x0-tx||q[0]>x1+tx||q[1]<y0-ty||q[1]>y1+ty)return 'new';
+      const m=(Math.abs(q[1]-y0)<ty?'n':Math.abs(q[1]-y1)<ty?'s':'')+(Math.abs(q[0]-x0)<tx?'w':Math.abs(q[0]-x1)<tx?'e':'');
+      return m||'move'};
+    const CUR={new:'crosshair',move:'move',n:'ns-resize',s:'ns-resize',e:'ew-resize',w:'ew-resize',nw:'nwse-resize',se:'nwse-resize',ne:'nesw-resize',sw:'nesw-resize'};
+    wrap.onpointerdown=ev=>{ev.preventDefault();wrap.setPointerCapture(ev.pointerId);const q=at(ev);drag={mode:hit(q,R()),q,orig:box?[...box]:null};wrap.style.cursor=CUR[drag.mode]};
+    wrap.onpointermove=ev=>{const q=at(ev);
+      if(!drag){wrap.style.cursor=CUR[hit(q,R())];return}
+      const {mode,orig}=drag,dx=q[0]-drag.q[0],dy=q[1]-drag.q[1];
+      if(mode==='new')box=[Math.min(drag.q[0],q[0]),Math.min(drag.q[1],q[1]),Math.max(drag.q[0],q[0]),Math.max(drag.q[1],q[1])];
+      else if(mode==='move'){const ddx=Math.min(1-orig[2],Math.max(-orig[0],dx)),ddy=Math.min(1-orig[3],Math.max(-orig[1],dy));box=[orig[0]+ddx,orig[1]+ddy,orig[2]+ddx,orig[3]+ddy]}
+      else{const b=[...orig];if(mode.includes('w'))b[0]=cl(orig[0]+dx);if(mode.includes('e'))b[2]=cl(orig[2]+dx);if(mode.includes('n'))b[1]=cl(orig[1]+dy);if(mode.includes('s'))b[3]=cl(orig[3]+dy);
+        box=[Math.min(b[0],b[2]),Math.min(b[1],b[3]),Math.max(b[0],b[2]),Math.max(b[1],b[3])]}
+      showRect()};
+    wrap.onpointerup=wrap.onpointercancel=()=>{if(drag&&box&&(box[2]-box[0]<.03||box[3]-box[1]<.03))box=drag.orig;drag=null;showRect()};
     $('#fbBody').querySelectorAll('[data-fbs]').forEach(b=>b.onclick=()=>{side=b.dataset.fbs;$('#fbBody').querySelectorAll('[data-fbs]').forEach(x=>x.classList.toggle('on',x===b))});
     $('#fbClose').onclick=finish;
     if($('#fbSkip'))$('#fbSkip').onclick=()=>{if(last)finish();else{i++;load()}};

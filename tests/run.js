@@ -835,8 +835,12 @@ const scenarios = {
     await tab(page, 'pass'); { const pid = (await idbAll(page, 'passes')).find(p => p.water === 'Gräsdammen' && p.date === '2022-06-24').id; await page.click(`#list .card[data-id="${pid}"]`); } await W(300); await page.click('#vEdit'); await page.waitForSelector('.catchrow .cph', { timeout: 5000 }).catch(() => {});
     check('rutknappen visar att rutan finns', await page.$eval('.catchrow .fbx', b => b.classList.contains('on')));
     await page.click('.catchrow .fbx'); await W(300);
-    check('rutan öppnas från formuläret med sparad ruta', !!(await page.$('#fbDlg[open]')) && await page.isVisible('#fbRect'));
-    await page.click('#fbClose');
+    check('rutan öppnas från formuläret med sparad ruta', !!(await page.$('#fbDlg[open]')) && await page.isVisible('#fbRect') && (await page.$$('#fbRect .fbh')).length === 8);
+    await drag(.933, .8, .96, .9); await W(100);
+    await drag(.5, .5, .45, .45); await W(100);
+    await page.click('#fbSave'); await W(300);
+    const nb = await page.evaluate(() => Object.values(E.p.catches[0].boxes)[0]);
+    check('hörnet dras och rutan flyttas', nb && Math.abs(nb[2] - (.96 - .05)) < .02 && Math.abs(nb[3] - (.9 - .05)) < .02 && Math.abs(nb[0] - (.067 - .05)) < .02 && Math.abs(nb[1] - (.2 - .05)) < .02, nb);
     if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.$eval('.catchrow .cph', e => e.scrollIntoView({ block: 'center' })); await W(300); await page.screenshot({ path: process.env.SHOT + '/formular-mobil.png' }); await page.click('.catchrow .fbx'); await W(500); await page.screenshot({ path: process.env.SHOT + '/ruta-mobil.png' }); await page.click('#fbClose'); }
     check('inga sidfel', !page.errors.length, page.errors);
     await ctx.close();
