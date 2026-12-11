@@ -1835,11 +1835,12 @@ const scenarios = {
     await W(1200);
     check('rutan för årets mål visas i januari', !!(await page.$('#mqDlg[open]')) && (await page.textContent('#mqBody')).includes('Mål för 2027'));
     await page.fill('#glPass', '2'); await page.fill('#glFish', '5');
-    await page.fill('.glsp [data-gs=s]', 'Karp'); await page.fill('.glsp [data-gs=kg]', '20');
+    await page.click('#glAddRule'); await page.fill('.glrule [data-r=sp]', 'Karp'); await page.fill('.glrule [data-r=kg]', '20');
+    check('förhandsvisning av fångstmålet', (await page.textContent('.glrule [data-rprev]')).startsWith('En karp över 20 kg'), await page.textContent('.glrule [data-rprev]'));
     await page.fill('[data-gt]', 'Fiska ett nytt vatten'); await page.click('#glSave'); await W(500);
     await tab(page, 'idag'); await W(400);
     const g = await page.textContent('.goalcard');
-    check('målen visas på startsidan', g.includes('Mål för 2027') && g.includes('0 av 2') && g.includes('Karp över 20 kg') && g.includes('Fiska ett nytt vatten'), g);
+    check('målen visas på startsidan', g.includes('Mål för 2027') && g.includes('0 av 2') && g.includes('En karp över 20 kg') && g.includes('Fiska ett nytt vatten'), g);
     await page.click('[data-goaltxt]'); await W(400);
     check('eget mål kan bockas av', !!(await page.$('.goalrow.done [data-goaltxt]')));
     await page.click('#newBtn'); await page.fill('#e_water', 'Målsjön'); await page.fill('#e_date', '2027-01-02');
@@ -1849,6 +1850,25 @@ const scenarios = {
     check('målen följs upp', g2.includes('1 av 2') && g2.includes('1 av 5') && g2.includes('21 kg ✓'), g2);
     await page.reload(); await W(1500);
     check('rutan visas inte igen', !(await page.$('#mqDlg[open]')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Fångstmål med framsteg och diagram'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 844 } });
+    await tab(page, 'idag'); await W(300);
+    await page.click('#goalAdd'); await W(200);
+    // 3 fiskar över 2 kg från 2 olika vatten, alla år
+    await page.click('#glAddRule'); await page.fill('.glrule [data-r=n]', '3'); await page.fill('.glrule [data-r=kg]', '2'); await page.fill('.glrule [data-r=waters]', '2'); await page.selectOption('.glrule [data-r=scope]', 'all');
+    check('texten byggs av valen', (await page.textContent('.glrule [data-rprev]')) === '3 fiskar över 2 kg från 2 olika vatten (alla år)', await page.textContent('.glrule [data-rprev]'));
+    // en karp över 1000 kg (går inte att nå): närmast visas
+    await page.click('#glAddRule'); const r2 = page.locator('.glrule').nth(1); await r2.locator('[data-r=sp]').fill('Karp'); await r2.locator('[data-r=kg]').fill('1000'); await r2.locator('[data-r=scope]').selectOption('all');
+    await page.click('#glSave'); await W(500);
+    const g = await page.textContent('.goalcard');
+    check('fångstmålen visas med framsteg', g.includes('3 fiskar över 2 kg') && /\d+ av 3 fiskar( ✓)? · \d+ av 2 vatten/.test(g) && / %/.test(g), g);
+    check('närmast-raden visar hur långt det är kvar', /Närmast: \S*karp [\d,]+ kg, [\d,\s]+ kg kvar/i.test(g), g);
+    await page.click('.grule >> nth=1'); await W(150);
+    check('diagram med mållinje och fiskar', !!(await page.$('.grule[open] .gchart .gcgoal')) && (await page.$$('.grule[open] .gcdot')).length > 0);
+    await page.reload(); await W(800); await tab(page, 'idag'); await W(300);
+    check('målen för alla år sparas', (await page.$$('.grule')).length === 2);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Anmälan till Storfiskregistret'(b, base) {
