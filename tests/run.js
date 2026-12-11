@@ -2037,6 +2037,41 @@ const scenarios = {
       await page.setViewportSize({ width: 1280, height: 900 }); await W(400); await page.addStyleTag({ content: 'nav.tabs{visibility:hidden}' }); await f.screenshot({ path: process.env.SHOT + '/lufttemp-dator.png' }); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Tid på dygnet räknas på timmar'(b, base) {
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const wx = { temp: 18, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3, sunrise: '04:40', sunset: '21:50' };
+    const C = (id, time, date) => ({ id, species: 'Karp', weight: 12, count: 1, length: null, time, date: date || '', bait: '', notes: '' });
+    const P = (id, date, dateEnd, start, end, catches) => ({ ...tpl, id, water: 'Kyrkviken', spot: 'Udden', date, dateEnd, start, end, target: 'Karp', lat: 57.7, lon: 11.97, sample: false, catches, weather: wx, photos: [] });
+    fx.passes = [
+      P('td1', '2025-07-10', '2025-07-12', '18:00', '10:00', [C('a', '02:00', '2025-07-11'), C('b', '13:00', '2025-07-11'), C('c', '04:30', '2025-07-12')]),
+      P('td2', '2025-08-01', '', '20:00', '06:00', [C('d', '01:00')]),
+      P('td3', '2025-08-09', '', '', '', [C('e', '23:00')]),
+      P('td4', '2025-08-15', '', '07:00', '12:00', [C('f', '')]),
+    ];
+    const F6 = path.join(os.tmpdir(), 'metedagboken-fixtures-tod.json'); fs.writeFileSync(F6, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
+    page.on('dialog', d => d.accept());
+    await tab(page, 'sync'); await page.setInputFiles('#importFile', F6); await W(900);
+    await tab(page, 'stats'); await W(800);
+    const f = page.locator('.todfac');
+    const rows = await f.locator('.fl').allTextContents();
+    const get = n => rows.find(r => r.startsWith(n)) || '';
+    const hrs = rows.reduce((s, r) => s + (+(r.match(/(\d+) tim/) || [0, 0])[1]), 0);
+    check('fisk per dygnsdel efter klockslag', get('Natt').includes('· 2 fisk') && get('Gryning').includes('· 1 fisk') && get('Dag').includes('· 1 fisk'), rows);
+    check('timmar från flerdygnspass och nattpass räknas', hrs >= 54 && hrs <= 56, { hrs, rows });
+    const note = await f.locator('.todnote').textContent();
+    check('pass utan tid och fisk utan klockslag förklaras', note.includes('3 pass räknas') && note.includes('1 pass utan start- och sluttid') && note.includes('1 fisk saknar klockslag'), note);
+    check('gamla Tid på dygnet-rutan är borta', (await page.locator('.factor h3', { hasText: 'Tid på dygnet' }).count()) === 1);
+    if (process.env.SHOT) {
+      /* Fler pass för skärmdumpen: helger med två nätter, mest fisk på natten */
+      const tm = ['23:40', '01:15', '02:50', '03:30', '05:10', '06:20', '11:00', '15:30', '20:45', '00:30', '04:10', '22:15'];
+      fx.passes = Array.from({ length: 24 }, (_, i) => { const d = `2025-${String(5 + (i % 5)).padStart(2, '0')}-${String(3 + i).padStart(2, '0')}`, d2 = new Date(Date.parse(d) + 2 * 864e5).toISOString().slice(0, 10);
+        return P('ts' + i, d, d2, '16:00', '11:00', [0, 1, 2].slice(0, 1 + (i % 3)).map(k => C('tc' + i + k, tm[(i * 3 + k * 5) % tm.length], new Date(Date.parse(d) + (k ? 864e5 : 864e5 * 2)).toISOString().slice(0, 10)))) });
+      fs.writeFileSync(F6, JSON.stringify(fx)); await tab(page, 'sync'); await page.setInputFiles('#importFile', F6); await W(900); await tab(page, 'stats'); await W(800);
+      await page.addStyleTag({ content: '.toast,#toast,.snack{display:none!important}' }); await page.evaluate(() => document.querySelector('.todfac').scrollIntoView({ block: 'center' })); await W(300); await f.screenshot({ path: process.env.SHOT + '/tod-mobil.png' });
+      await page.setViewportSize({ width: 1280, height: 900 }); await W(400); await page.addStyleTag({ content: 'nav.tabs{visibility:hidden}' }); await page.locator('.factors').screenshot({ path: process.env.SHOT + '/tod-dator.png' }); }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Startsidan Idag och avbryt pass'(b, base) {
     const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
     const yr = new Date().getFullYear();

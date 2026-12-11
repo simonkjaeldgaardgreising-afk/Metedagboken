@@ -188,6 +188,53 @@ function wxLine(p){
 
 /* ---------- catch model ---------- */
 function todClass(mid,sr,ss){if(mid==null)return null;if(Math.abs(mid-sr)<=120)return 0;if(Math.abs(mid-ss)<=120)return 2;if(mid>sr&&mid<ss)return 1;return 3}
+/* Tid på dygnet räknat på timmar och fångsttider i stället för passens mittpunkt.
+   Solens upp- och nedgång räknas fram för varje dag och plats (soluppgångsekvationen), så att nätter i flerdygnspass också räknas.
+   Gryning = soluppgång ±2 h, Skymning = solnedgång ±2 h, Dag däremellan, Natt resten. Midnattssol = Dag, polarnatt = Natt. */
+function sunDay(date,lat,lon){
+  const rad=Math.PI/180,J0=Date.UTC(+date.slice(0,4),+date.slice(5,7)-1,+date.slice(8,10))/864e5+2440587.5;
+  const Js=Math.ceil(J0-2451545+0.0008)-lon/360;
+  const M=(357.5291+0.98560028*Js)%360,C=1.9148*Math.sin(M*rad)+0.02*Math.sin(2*M*rad)+0.0003*Math.sin(3*M*rad);
+  const L=(M+C+180+102.9372)%360,Jt=2451545+Js+0.0053*Math.sin(M*rad)-0.0069*Math.sin(2*L*rad);
+  const dec=Math.asin(Math.sin(L*rad)*Math.sin(23.4397*rad));
+  const cw=(Math.sin(-0.833*rad)-Math.sin(lat*rad)*Math.sin(dec))/(Math.cos(lat*rad)*Math.cos(dec));
+  if(cw<-1)return {all:1};if(cw>1)return {all:3};
+  const w=Math.acos(cw)/rad/360,loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
+  return {sr:loc(Jt-w),ss:loc(Jt+w)};
+}
+function todAt(min,s){if(s.all!=null)return s.all;return todClass(min,s.sr,s.ss)}
+function passPos(p){if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return typeof waterPos==='function'?waterPos(p.water,p.spot):null}catch(e){return null}}
+function todStats(L,sp){
+  const o={h:[0,0,0,0],f:[0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0};
+  for(const p of L){
+    const fish=(p.catches||[]).filter(c=>!sp||c.species===sp);
+    if(!p.start||!p.end){o.noTime++;o.fishSkip+=fish.reduce((s,c)=>s+cnt(c),0);continue}
+    const pos=passPos(p);if(!pos){o.noPos++;o.fishSkip+=fish.reduce((s,c)=>s+cnt(c),0);continue}
+    const sun=new Map(),S=d=>{if(!sun.has(d))sun.set(d,sunDay(d,pos.lat,pos.lon));return sun.get(d)};
+    let endD=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;if(endD===p.date&&hm(p.end)<=hm(p.start))endD=addDays(p.date,1);
+    const a=new Date(p.date+'T'+p.start+':00').getTime(),b=new Date(endD+'T'+p.end+':00').getTime();
+    if(!(b>a)||b-a>14*864e5){o.noTime++;o.fishSkip+=fish.reduce((s,c)=>s+cnt(c),0);continue}
+    o.n++;
+    for(let t=a;t<b;t+=6e5){const st=Math.min(6e5,b-t),m=new Date(t+st/2);o.h[todAt(m.getHours()*60+m.getMinutes(),S(localDate(m)))]+=st/36e5}
+    for(const c of fish){
+      if(!c.time){o.fishNoTime+=cnt(c);continue}
+      let d=c.date||p.date;if(!c.date&&endD!==p.date&&hm(c.time)<hm(p.start))d=addDays(p.date,1);
+      o.f[todAt(hm(c.time),S(d))]+=cnt(c);
+    }
+  }
+  return o;
+}
+function todHtml(L,sp){
+  const T=todStats(L,sp),H=T.h.reduce((a,b)=>a+b,0),F=T.f.reduce((a,b)=>a+b,0);
+  const bins=['Gryning','Dag','Skymning','Natt'],rate=i=>T.h[i]?T.f[i]/T.h[i]*10:0,avg=H?F/H*10:0;
+  const mx=Math.max(...bins.map((_,i)=>rate(i)),avg,.01);
+  const skip=[T.noTime?`${T.noTime} pass utan start- och sluttid`:'',T.noPos?`${T.noPos} pass utan position`:''].filter(Boolean).join(' och ');
+  const rows=H?bins.map((b,i)=>{if(!T.h[i])return '';const r=rate(i),cls=T.h[i]>=10&&r>avg*1.15?'up':T.h[i]>=10&&r<avg*.85?'dn':'';
+    const tip=`${b}: ${T.f[i]} fisk${T.f[i]===1?'':'ar'} på ${fmt(T.h[i],0)} timmar, ${fmt(r,2)} per 10 timmar. Ditt snitt: ${fmt(avg,2)} per 10 timmar.`;
+    return `<div class="frow${T.h[i]<10?' few':''}" data-tip="${tip}" tabindex="0"><span class="fl">${b}<small>${fmt(T.h[i],0)} tim · ${T.f[i]} fisk</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r/mx*100)}%"></i><b style="left:${avg/mx*100}%"></b></span><span class="fv">${fmt(r,1)}</span></div>`}).join(''):'<p class="sub" style="margin:0">Fyll i start- och sluttid på passen så räknas timmarna här.</p>';
+  return `<div class="factor todfac"><h3>Tid på dygnet <small class="sub">fisk/10 h</small></h3>${rows}
+    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p></div>`;
+}
 function featPass(p){
   const w=p.weather||{},m=p.moon||moon(p.date);
   let mid=null;
