@@ -454,8 +454,10 @@ function landStatsHtml(L,sp,mini){
   const causes=new Map();for(const x of items)if(x.lost)causes.set(x.cause,(causes.get(x.cause)||0)+1);
   const cl=[...causes.entries()].sort((a,b)=>b[1]-a[1]),cmx=Math.max(...cl.map(c=>c[1]));
   const cHtml=`<h3 class="wsub" style="margin-top:12px">Varför de tappades</h3><div class="scroll"><table class="matab"><tbody>${cl.map(([k,n])=>`<tr data-tip="${esc(k?LOST_CAUSES[k]||k:'Okänd orsak')}: ${n} av ${lost} tappade fiskar (${Math.round(n/lost*100)} %)" tabindex="0"><td>${esc(k?LOST_CAUSES[k]||k:'Okänd orsak')}</td><td class="n">${n}</td><td><span class="mabar"><i style="width:${Math.round(n/cmx*100)}%"></i></span></td></tr>`).join('')}</tbody></table></div>`;
-  const head=`<h2 class="sec">Landade och tappade</h2><div class="kpis"><div class="kpi"><b>${pc(land,lost)}</b><span>av krokade fiskar landades</span></div><div class="kpi"><b>${land}</b><span>landade</span></div><div class="kpi"><b>${lost}</b><span>tappade</span></div></div>
-    <p class="sub" style="margin:6px 0">Räknas på pass där du loggat tappade fiskar, i live-läget eller i passet (${P.length} pass). Andras fiskar räknas inte.${sp?` Tappade utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
+  const own=p=>(p.catches||[]).filter(c=>!c.angler&&(!sp||c.species===sp)).reduce((a,c)=>a+cnt(c),0);
+  const all=L.filter(p=>!p.pbOnly&&!p.live),allFish=all.reduce((a,p)=>a+own(p),0),outFish=allFish-land;
+  const head=`<h2 class="sec">Landade och tappade</h2><div class="kpis"><div class="kpi"><b>${pc(land,lost)}</b><span>av krokade fiskar landades (${P.length} pass med loggade tapp)</span></div><div class="kpi"><b>${land} / ${lost}</b><span>landade / tappade på de passen</span></div><div class="kpi"><b>${allFish}</b><span>landade fiskar totalt</span></div></div>
+    <p class="sub" style="margin:6px 0">Tappade fiskar finns loggade på ${P.length} pass, i live-läget eller i passet. Andelen räknas bara på de passen, eftersom det inte går att veta hur många som tappades på övriga pass.${outFish>0?` ${outFish} av dina ${allFish} landade fiskar är från pass utan loggade tapp och är inte med i andelen.`:''} Andras fiskar räknas inte.${sp?` Tappade utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
   if(mini)return head+cHtml;
   const by=ui.sLostBy||'bait',key={bait:x=>x.bait,rig:x=>x.rig,rod:x=>x.rod,sp:x=>x.sp}[by],lbl={bait:'Bete',rig:'Rigg',rod:'Spö',sp:'Art'}[by];
   const G=new Map();for(const x of items){const k=key(x)||'';const o=G.get(k)||{k,land:0,lost:0};o.land+=x.land;o.lost+=x.lost;G.set(k,o)}
