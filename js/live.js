@@ -26,9 +26,10 @@ function renderIdag(){
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
     ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
-    ${goalsCard(gy)||'<div class="idgoaladd"><button type="button" class="btn small" id="goalAdd">🎯 Sätt upp mål</button></div>'}
+    ${goalNewYearHtml(gy)}${goalsCard(gy)}
     ${[11,0].includes(t.getMonth())&&on('year')?'<div id="yrIdag"></div>':''}
     <div class="idgrid">
+      ${goalProgress(gy)||goalNewYearHtml(gy)?'':`<button type="button" class="icard2 goaladd" id="goalAdd"><span class="ic2">🏆</span><span class="icb2"><b>Mina mål</b><span>Sätt upp egna mål, t.ex. en gräskarp över 15 kg eller reggor på nya arter, och följ hur nära du är.</span></span></button>`}
       ${!on('prognos')?'':card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
       ${wheelTxt&&on('season')?card('prognos','🧭','Säsongen',wheelTxt):''}
       ${!on('shop')?'':card('shop','🛒','Inköpslista',shopOpen.length?`${shopOpen.length} ${shopOpen.length===1?'sak':'saker'}: ${shopOpen.slice(0,3).map(x=>esc(x.text)).join(', ')}${shopOpen.length>3?' …':''}`:'Inget att köpa just nu.')}
@@ -694,14 +695,17 @@ function goalProgress(y){const g=getGoals(y),A=getAllGoals();if(!g&&!A.length)re
   for(const t of G.text||[])rows.push({l:t.t,text:true,done:!!t.done,id:t.id});
   return {g:G,rows}}
 function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return '';
-  return `<div class="goalcard"><div class="rigtop"><b>🎯 Mål för ${y}</b><button type="button" class="btn small" id="goalEdit">Ändra</button></div>${gp.rows.map(r=>{
+  return `<div class="goalcard"><div class="rigtop"><b>🏆 Mål för ${y}</b><button type="button" class="btn small" id="goalEdit">Ändra</button></div>${gp.rows.map(r=>{
     if(r.rule){const R=r.rule,one=R.need===1&&!R.r.waters&&!R.r.spn;
       const multi=R.parts.length>1,v=one?(R.done?(R.best&&R.best.c.weight!=null&&R.r.kg?fmt(R.best.c.weight,3)+' kg':'Klart'):R.near?Math.round(R.pc*100)+' %':'–'):multi?Math.round(R.pc*100)+' %':`${R.n} av ${R.need}`;
       const sub=[multi?R.parts.map(x=>`${x.v} av ${x.goal}${x.l?' '+x.l:''}${x.v>=x.goal?' ✓':''}`).join(' · '):'',R.done?(one&&R.best?`${esc(R.best.c.species)}${R.best.c.weight!=null?' '+fmt(R.best.c.weight,3)+' kg':''}, ${esc(R.best.p.water||'')} ${esc(fmtDay(R.best.d))}`:''):nearTxt(R)].filter(Boolean).join('<br>');
       return `<details class="goalrow grule${R.done?' done':''}"><summary><span>${esc(r.l)}</span><span class="n">${v}${R.done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(R.pc*100)}%"></b></i>${sub?`<span class="gsub">${sub}</span>`:''}</summary>${goalChart(R,y)}</details>`}
     const done=r.text?r.done:r.v>=r.goal,pc=r.text?(r.done?1:0):Math.min(1,r.goal?r.v/r.goal:0);
     return `<div class="goalrow${done?' done':''}">${r.text?`<label class="acheck"><input type="checkbox" data-goaltxt="${esc(r.id)}"${r.done?' checked':''}> ${esc(r.l)}</label>`:`<span>${esc(r.l)}</span><span class="n">${r.v} av ${r.goal}${done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(pc*100)}%"></b></i>`}</div>`}).join('')}</div>`}
-function bindGoals(y){const e=$('#goalEdit');if(e)e.onclick=()=>openGoals(y);const a=$('#goalAdd');if(a)a.onclick=()=>openGoals(y);
+/* I januari: tydlig ruta på Idag tills årets mål är satta eller man valt bort dem */
+function goalNewYearHtml(y){if(new Date().getMonth()!==0||getGoals(y)||ls.get('fd_goalask')===String(y))return '';
+  return `<div class="yrbanner goalban" id="goalBan"><span>🏆</span><span><b>Nytt år, nya mål?</b><br><span class="sub">Sätt upp mål för ${y}: antal pass, en drömfisk eller reggor på nya arter. Här på Idag ser du sedan hur nära du är.</span></span><span class="yrbtns"><button type="button" class="btn small" id="goalNy">Sätt upp mål</button><button type="button" class="btn small ghost" id="goalNo">Inte i år</button></span></div>`}
+function bindGoals(y){const e=$('#goalEdit');if(e)e.onclick=()=>openGoals(y);const a=$('#goalAdd');if(a)a.onclick=()=>openGoals(y);const gn=$('#goalNy');if(gn)gn.onclick=()=>openGoals(y,true);const gb=$('#goalBan');if(gb)gb.onclick=e=>{if(!e.target.closest('button'))openGoals(y,true)};const gx=$('#goalNo');if(gx)gx.onclick=()=>{ls.set('fd_goalask',String(y));renderIdag()};
   document.querySelectorAll('[data-goaltxt]').forEach(c=>c.onchange=async()=>{const g=structuredClone(getGoals(y));const t=(g.text||[]).find(x=>x.id===c.dataset.goaltxt);if(t){t.done=c.checked;await saveGoals(y,g);renderIdag()}})}
 function ruleBox(r){const sc=r.scope||'year';
   return `<div class="glrule" data-rid="${esc(r.id)}"><div class="glprev"><b data-rprev></b><button type="button" class="btn small ghost" data-rdel aria-label="Ta bort målet">✕</button></div>
@@ -720,7 +724,7 @@ function openGoals(y,first){
   const prevTxt=P.length?`Förra året: ${P.length} pass och ${P.reduce((t,p)=>t+(p.catches||[]).filter(c=>!c.angler).reduce((n,c)=>n+cnt(c),0),0)} fiskar.`:'';
   const rules=[...yearRules(g),...getAllGoals()].map(r=>({...r})),olds=new Map(rules.map(r=>[r.id,r]));const tx=[...(g.text||[]),{id:uid(),t:''}];
   const sl=$('#speciesList');if(sl&&!sl.options.length)sl.innerHTML=speciesList().map(s=>`<option value="${esc(s)}">`).join('');
-  $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${first?'Gott nytt fiskeår! ':''}Mål för ${y}</h2>
+  $('#mqBody').innerHTML=`<h2 id="mqTitle" tabindex="-1" autofocus>${first?'Nytt år, nya mål! ':''}Mål för ${y}</h2>
     <p class="sub" style="margin:0 0 10px">Sätt de mål du vill, resten lämnar du tomma. Appen följer upp dem på startsidan. ${esc(prevTxt)}</p>
     <div class="cform"><label>Antal pass<input id="glPass" type="number" min="0" inputmode="numeric" value="${g.pass||''}"></label><label>Antal fiskar<input id="glFish" type="number" min="0" inputmode="numeric" value="${g.fish||''}"></label>
       <label>Antal reggor<input id="glReg" type="number" min="0" inputmode="numeric" value="${g.regga||''}"></label></div>

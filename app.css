@@ -1003,6 +1003,9 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .glrule{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:0 0 8px;background:var(--soft)}
 .glprev{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
 .glform{margin:0}
-.idgoaladd{margin:0 0 14px}
+.goalban{background:linear-gradient(100deg,#0d3550,#1f6f4a 65%,#40c057)}.goalban .sub{color:#d3f9d8}
+.goalban .ghost{color:#fff;border-color:rgba(255,255,255,.5);background:transparent}
 .gcnote{margin:2px 0 0;font-size:12px}
 .glform label.acheck{display:flex;flex-direction:row;align-items:center;gap:8px;text-align:left;font-weight:500}.glform label.acheck input{width:20px;height:20px;flex:none;margin:0}
+.goalban .btn{white-space:nowrap}
+@media(max-width:700px){.goalban{flex-wrap:wrap}.goalban>span:nth-child(2){flex:1 1 200px}.goalban .yrbtns{width:100%;justify-content:flex-start;padding-left:44px}}

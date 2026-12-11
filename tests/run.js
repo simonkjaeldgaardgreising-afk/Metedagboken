@@ -1834,6 +1834,9 @@ const scenarios = {
     await page.reload(); await W(500); if (await page.$('#welcome[open]')) { await page.click('#wClose'); await page.reload(); await W(500); }
     await W(1200);
     check('rutan för årets mål visas i januari', !!(await page.$('#mqDlg[open]')) && (await page.textContent('#mqBody')).includes('Mål för 2027'));
+    await page.click('#glCancel'); await W(300); await tab(page, 'idag'); await W(300);
+    check('ruta Nytt år, nya mål? på Idag i januari', (await page.textContent('#goalBan')).includes('Nytt år, nya mål?'));
+    await page.click('#goalNy'); await W(300);
     await page.fill('#glPass', '2'); await page.fill('#glFish', '5');
     await page.click('#glAddRule'); await page.fill('.glrule [data-r=sp]', 'Karp'); await page.fill('.glrule [data-r=kg]', '20');
     check('förhandsvisning av fångstmålet', (await page.textContent('.glrule [data-rprev]')).startsWith('En karp över 20 kg'), await page.textContent('.glrule [data-rprev]'));
