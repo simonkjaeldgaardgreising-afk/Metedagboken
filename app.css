@@ -962,3 +962,22 @@ html.jul header.top{padding-bottom:30px}
 .cph .fbx{top:auto;bottom:2px;right:2px;width:auto;height:auto;border-radius:5px;padding:3px 5px;font:600 11px/1 Barlow,sans-serif;background:rgba(0,0,0,.65)}
 .cph .fbx.on{background:#2e7d32}
 @media(max-width:560px){.fjmeta{grid-template-columns:1fr}.fjmeta span+span{text-align:left}.fjbtns .btn{flex:1}}
+/* egna planer i säsongshjulet */
+:root{--plresa:light-dark(#7c4dd6,#b794ff);--pltur:light-dark(#c2255c,#f783ac);--plmask:var(--reed);--planna:var(--mute)}
+.pl-resa{--plc:var(--plresa)}.pl-tur{--plc:var(--pltur)}.pl-mask{--plc:var(--plmask)}.pl-annat{--plc:var(--planna)}
+.wplo{fill:var(--plc);fill-opacity:.1;stroke:var(--plc);stroke-width:3;stroke-dasharray:8 5}
+.wplb{fill:var(--plc);cursor:pointer;stroke:var(--bg);stroke-width:1}
+.wplb.sel,.wplb:hover{stroke:var(--ink);stroke-width:1.5}
+.wplo.sel{fill-opacity:.16;stroke-width:3.5}
+.plans{margin-top:14px}
+.pltop{justify-content:space-between;align-items:center;gap:8px}.pltop .wh3{margin:0}
+.pllist{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+.plrow{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.plrow.past{cursor:default;opacity:.8}
+.plrow.sel{border-color:var(--plc,var(--lake2));box-shadow:0 0 0 1px var(--lake2) inset}
+.plmain{flex:1;min-width:0;overflow-wrap:anywhere}
+.pldot{flex:none;width:14px;height:14px;border-radius:4px;background:var(--plc);margin-top:4px}
+.plwhen{font-weight:600}
+.plst{font-size:14px;color:var(--mute)}
+.plbtns{flex:none;gap:6px}
+.plold summary{cursor:pointer;font-weight:600;font-size:15px;margin-top:6px}

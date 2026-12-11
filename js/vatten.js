@@ -99,11 +99,11 @@ function renderWheel(){
   const sfrCtl=mode==='spec'?`<label class="wsfr"><input type="checkbox" id="wsfr"${sfrOn()?' checked':''}> Storfiskregistret</label>${sfrOn()&&lans.length?`<select id="wlan" aria-label="Län för Storfiskregistret"><option value="">Hela Sverige</option>${lans.map(l=>`<option${prefs.wheelLan===l?' selected':''}>${esc(l)}</option>`).join('')}</select>`:''}`:'';
   const head=`<h2 class="sec">Säsongshjulet <span class="beta">Beta</span></h2>
    <p class="sub" style="margin-top:-4px">När på året det brukar gå bäst för dina arter. Ju starkare färg, desto bättre.</p>
-   <details class="wabout"><summary>Hur fungerar hjulet?</summary><p>Hjulet utgår från en <b>grunddata</b>: allmänna erfarenheter av när olika arter brukar ta, och när de stora fiskarna brukar fångas. Den ändras successivt efter <b>dina egna registreringar</b>. Ju fler pass du loggar en viss tid på året, desto mer bygger hjulet på dina egna resultat och desto mindre på grunddatan. Randiga fält visar var det ännu finns få egna pass.</p><p>I läget <b>Specimenfiske</b> bygger grunddatan på Sportfiskarnas Storfiskregister: när reggorna av varje art registrerats de senaste 20 åren, för hela Sverige eller ett län. Det går att slå av med rutan Storfiskregistret. Datan används med tillstånd från Sportfiskarna. Om ett län har för få reggor av en art används hela Sverige.</p><p class="sub">Hjulet är en betaversion. Berätta gärna i Facebook-gruppen om något ser konstigt ut.</p></details>
+   <details class="wabout"><summary>Hur fungerar hjulet?</summary><p>Hjulet utgår från en <b>grunddata</b>: allmänna erfarenheter av när olika arter brukar ta, och när de stora fiskarna brukar fångas. Den ändras successivt efter <b>dina egna registreringar</b>. Ju fler pass du loggar en viss tid på året, desto mer bygger hjulet på dina egna resultat och desto mindre på grunddatan. Randiga fält visar var det ännu finns få egna pass.</p><p><b>Mina planer</b> (under listan) är resor, fisketurer och mäskningsperioder du lägger in själv. De ritas som en färgad kontur ovanpå ringarna och en bana innanför dem, så att du ser hur de ligger mot din statistik. Pågående mäskningskampanjer kommer med av sig själva.</p><p>I läget <b>Specimenfiske</b> bygger grunddatan på Sportfiskarnas Storfiskregister: när reggorna av varje art registrerats de senaste 20 åren, för hela Sverige eller ett län. Det går att slå av med rutan Storfiskregistret. Datan används med tillstånd från Sportfiskarna. Om ett län har för få reggor av en art används hela Sverige.</p><p class="sub">Hjulet är en betaversion. Berätta gärna i Facebook-gruppen om något ser konstigt ut.</p></details>
    <div class="wctl"><div class="pseg" role="radiogroup"><button type="button" role="radio" aria-checked="${mode==='mangd'}" data-wmode="mangd">Mängdfiske</button><button type="button" role="radio" aria-checked="${mode==='spec'}" data-wmode="spec">Specimenfiske</button></div>
    <select id="wwater" aria-label="Vattendrag">${opts(waters,water,'Alla vattendrag')}</select>
    <select id="wyears" aria-label="Period"><option value="0"${!years?' selected':''}>Alla år</option><option value="3"${years==3?' selected':''}>Senaste 3 åren</option><option value="5"${years==5?' selected':''}>Senaste 5 åren</option></select>${sfrCtl}</div>${spCtl}`;
-  if(!D.length){el.innerHTML=head+'<div class="empty">Logga pass med fångster så visas hjulet här.</div>';bindWheel();return}
+  if(!D.length){el.innerHTML=head+'<div class="empty">Logga pass med fångster så visas hjulet här.</div>'+plansHtml(D);bindWheel();bindPlans(D);return}
   const S=600,c=S/2,R0=82,R1=232,band=(R1-R0)/D.length,ang=k=>(k/HALF)*2*Math.PI-Math.PI/2;
   const pt=(r,a)=>[(c+r*Math.cos(a)).toFixed(2),(c+r*Math.sin(a)).toFixed(2)];
   const arc=(r0,r1,a0,a1)=>{const[p1x,p1y]=pt(r1,a0),[p2x,p2y]=pt(r1,a1),[p3x,p3y]=pt(r0,a1),[p4x,p4y]=pt(r0,a0),lg=a1-a0>Math.PI?1:0;return `M${p1x} ${p1y}A${r1} ${r1} 0 ${lg} 1 ${p2x} ${p2y}L${p3x} ${p3y}A${r0} ${r0} 0 ${lg} 0 ${p4x} ${p4y}Z`};
@@ -118,6 +118,8 @@ function renderWheel(){
   /* toppfönster som bågar utanför ringarna */
   D.forEach((d,i)=>{for(const [a,b] of d.wins){const len=((b-a+HALF)%HALF)+1;if(len>=HALF)continue;const r=R1+8+i*5;const a0=ang(a)+.01,a1=ang(a+len)-.01;const[x0,y0]=pt(r,a0),[x1,y1]=pt(r,a1);
     g+=`<path d="M${x0} ${y0}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" opacity="${(1-i*.12).toFixed(2)}" class="wwin${i===hl?' on':''}" data-wr="${i}"/>`}});
+  /* egna planer: kontur ovanpå ringarna och en bana innanför */
+  g+=planSvg(planItems().filter(planShown),c,R0,R1,pt,arc);
   /* månader */
   for(let m=0;m<12;m++){const a=ang(m*2);const[x0,y0]=pt(R0-4,a),[x1,y1]=pt(R1+40,a);g+=`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="var(--line)" stroke-width="1"/>`;
     const[tx,ty]=pt(R1+52,ang(m*2+1));g+=`<text x="${tx}" y="${(+ty+5).toFixed(1)}" text-anchor="middle" class="wmon">${MON[m]}</text>`}
@@ -132,8 +134,8 @@ function renderWheel(){
   const winTxt=D.map((d,i)=>{const w=d.wins.filter(([a,b])=>((b-a+HALF)%HALF)+1<HALF);return `<li data-wsp="${i}" class="${i===hl?'on':''}" role="button" tabindex="0" aria-pressed="${i===hl}"><b>${esc(d.s)}</b>${mode==='spec'?`<span class="sub"> · stor = ${d.lim?`minst ${fmt(d.lim.kg,3)} kg (${d.lim.how})`:'ingen vikt loggad'}</span>`:''}<br>${w.length?w.map(([a,b])=>`${segLbl(a)}–${segLbl(b,true)}`).join(', '):'Jämnt över året'}${d.tot<10?` <span class="sub">· ${d.sfr?`mest Storfiskregistret (${d.sfr.n} reggor${d.sfr.lan?' i '+esc(d.sfr.lan):''})`:'mest tumregler'}, få egna pass</span>`:''}</li>`}).join('');
   const sfrNote=mode==='spec'&&sfrOn()&&SFR?`<p class="sub">Grunddata: ${esc(SFR.kalla)}, ${SFR.n.toLocaleString('sv-SE')} registreringar ${esc(SFR.fran.slice(0,4))}–${esc(SFR.till.slice(0,4))}. Tack till alla som reggar sina fiskar!</p><p class="sfrjoin">Inte medlem i Sportfiskarna? Medlemskapet stöttar fiskevården och Storfiskregistret. <a href="https://www.sportfiskarna.se/medlem/bli-medlem/" target="_blank" rel="noopener">Bli medlem</a></p>`:'';
   el.innerHTML=head+`<div class="wgrid"><div>${svg}</div><div><h3 class="wh3">${mode==='spec'?'Storfiskfönster':'Bästa perioder'}</h3><ul class="wwins">${winTxt}</ul>
-    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på en art för att lysa upp den, och på ett fält för detaljer.</p>${sfrNote}<div id="wInfo"></div></div></div>`;
-  bindWheel(D,mode);
+    <p class="sub">Ringarna inifrån och ut: ${D.map(d=>esc(d.s)).join(', ')}. Randiga fält bygger på färre än 3 pass. Tryck på en art för att lysa upp den, och på ett fält för detaljer.</p>${sfrNote}<div id="wInfo"></div>${plansHtml(D)}</div></div>`;
+  bindWheel(D,mode);bindPlans(D);
 }
 /* tryck utanför arterna i säsongshjulet släcker markeringen */
 document.addEventListener('click',e=>{if(ui.wSp==null||e.target.closest('.wwins li[data-wsp],.wseg'))return;ui.wSp=null;const W=$('#wheel');if(!W)return;
@@ -159,6 +161,71 @@ function bindWheel(D,mode){
   $('#wheel').querySelectorAll('.wseg').forEach(p=>p.onclick=()=>{ui.wSel=[+p.dataset.ws,+p.dataset.wk];$('#wheel').querySelectorAll('.wseg.sel').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');if(ui.wSp!==D[ui.wSel[0]].s)lite(ui.wSel[0]);show(ui.wSel[0],ui.wSel[1])});
   if(ui.wSel)show(ui.wSel[0],ui.wSel[1]);
 }
+
+/* ---------- egna planer i säsongshjulet ----------
+   En post (kind 'settings', id settings-plans) med planer {id,name,type,start,end,water,note}.
+   Mäskningskampanjer som inte är avslutade visas också (ändras under Mäskning). Hjulet visar planer som pågår eller ligger inom ett år. */
+const PLANS_ID='settings-plans';
+const PLAN_TYPES={resa:'Resa',tur:'Fisketur',mask:'Mäskning',annat:'Annat'};
+const getPlans=()=>(all.find(x=>x.id===PLANS_ID&&!x.deleted)||{plans:[]}).plans||[];
+async function savePlans(plans){const rec={id:PLANS_ID,kind:'settings',plans,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==PLANS_ID).concat(rec);refresh();autoSync()}
+function planItems(){const t=todayStr();
+  const own=getPlans().map(p=>({...p}));
+  const camp=campaigns.filter(c=>c.start&&c.end&&c.end>=t).map(c=>({id:'camp:'+c.id,camp:true,name:c.name||'Mäskning',type:'mask',start:c.start,end:c.end,water:c.water||'',note:c.spot?'Swim: '+c.spot:''}));
+  return [...own,...camp].sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))}
+const planLen=p=>Math.round((new Date(p.end+'T12:00:00Z')-new Date(p.start+'T12:00:00Z'))/864e5)+1;
+const planDates=p=>{const f=d=>{const x=new Date(d+'T12:00:00');return x.getDate()+' '+MON[x.getMonth()]},y=p.start.slice(0,4)!==p.end.slice(0,4)||p.start.slice(0,4)!==todayStr().slice(0,4);
+  return p.start===p.end?f(p.start)+(y?' '+p.start.slice(0,4):''):`${f(p.start)}${p.start.slice(0,4)!==p.end.slice(0,4)?' '+p.start.slice(0,4):''}–${f(p.end)}${y?' '+p.end.slice(0,4):''}`};
+function planWhen(p){const t=todayStr();if(p.end<t)return 'har varit';if(p.start<=t)return 'pågår';
+  const n=Math.round((new Date(p.start+'T12:00:00Z')-new Date(t+'T12:00:00Z'))/864e5);return n===1?'i morgon':n<14?`om ${n} dagar`:n<60?`om ${Math.round(n/7)} veckor`:`om ${Math.round(n/30.4)} månader`}
+/* halvmånaderna som planen täcker (högst ett varv) */
+function planSegs(p){const out=[];const k=segOf(p.start),e=segOf(p.end),n=planLen(p)>=350?HALF:(e-k+HALF)%HALF+1;for(let i=0;i<n;i++)out.push((k+i)%HALF);return out}
+/* vad hjulet (din statistik med nuvarande val) säger om perioden: arter i toppfönster och egna pass samma tid på året */
+function planStats(p,D){if(!D||!D.length)return [];const S=planSegs(p);
+  return D.map(d=>{const top=S.some(k=>d.wins.some(([a,b])=>((b-a+HALF)%HALF)+1<HALF&&((k-a+HALF)%HALF)<=((b-a+HALF)%HALF)));
+    const n=S.reduce((t,k)=>t+d.n[k],0),h=S.reduce((t,k)=>t+d.hit[k],0);return {s:d.s,top,n,h}})}
+const planShown=p=>{const t=todayStr();return p.end>=t&&p.start<=addDays(t,365)};
+function planSvg(P,c,R0,R1,pt,arc){
+  const yl=y=>(y%4===0&&y%100!==0)||y%400===0?366:365;
+  const dayAng=d=>{const y=+d.slice(0,4),doy=(Date.UTC(y,+d.slice(5,7)-1,+d.slice(8,10))-Date.UTC(y,0,1))/864e5;return doy/yl(y)*2*Math.PI-Math.PI/2};
+  const lanes=[];let g='',o='';
+  P.forEach((p,i)=>{let lane=lanes.findIndex(e=>e<p.start);if(lane<0){lane=lanes.length;lanes.push('')}lanes[lane]=p.end;lane=Math.min(lane,1);
+    const a0=dayAng(p.start);let a1=dayAng(addDays(p.end,1));while(a1<=a0+.001)a1+=2*Math.PI;a1=Math.min(a1,a0+2*Math.PI-.02);
+    const r1=R0-4-lane*12,r0=r1-10,cls=`wplan pl-${esc(p.type||'annat')}`;
+    o+=`<path d="${arc(R0-1,R1+1,a0,a1)}" class="${cls} wplo" data-wpl="${i}" pointer-events="none"/>`;
+    g+=`<path d="${arc(r0,r1,a0,Math.max(a1,a0+.05))}" class="${cls} wplb" data-wpl="${i}" role="button" tabindex="0" aria-label="${esc(p.name)}, ${esc(planDates(p))}"/>`});
+  return o+g}
+function plansHtml(D){const all0=planItems(),t=todayStr(),now=all0.filter(p=>p.end>=t),old=getPlans().filter(p=>p.end<t).sort((a,b)=>b.start.localeCompare(a.start));
+  const row=(p,i)=>{const top=planStats(p,D).filter(x=>x.top).map(x=>x.s);
+    return `<li class="plrow${i!=null?'':' past'}"${i!=null?` data-plrow="${i}"`:''}><span class="pldot pl-${esc(p.type||'annat')}"></span><div class="plmain"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}${p.camp?' (kampanj)':''}</span><br>${esc(planDates(p))}${p.end>=t?` · <span class="plwhen">${planWhen(p)}</span>`:''}${p.water?` · ${esc(p.water)}`:''}${p.note?`<br><span class="sub">${esc(p.note)}</span>`:''}${p.end>=t&&D&&D.length?`<br><span class="plst">${top.length?`Toppfönster: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter'}</span>`:''}</div>
+      ${p.camp?'':`<span class="row plbtns"><button type="button" class="btn small" data-pledit="${esc(p.id)}">Ändra</button><button type="button" class="btn small ghost" data-pldel="${esc(p.id)}" aria-label="Ta bort ${esc(p.name)}">✕</button></span>`}</li>`};
+  return `<div class="plans" id="wPlans"><div class="row pltop"><h3 class="wh3">Mina planer</h3><button type="button" class="btn small primary" id="plNew">+ Ny plan</button></div>
+    <div id="plForm"></div>
+    ${now.length?`<ul class="pllist">${now.map(p=>row(p,all0.filter(planShown).indexOf(p)<0?null:all0.filter(planShown).indexOf(p))).join('')}</ul>`:'<p class="sub">Lägg in resor, fisketurer eller mäskningsperioder så syns de i hjulet ovanpå din statistik. Mäskningskampanjer kommer med av sig själva.</p>'}
+    ${old.length?`<details class="plold"><summary>Tidigare planer (${old.length})</summary><ul class="pllist">${old.map(p=>row(p,null)).join('')}</ul></details>`:''}</div>`}
+function planForm(p){const f=$('#plForm');if(!f)return;const t=todayStr();p=p||{id:uid(),name:'',type:'resa',start:addDays(t,7),end:addDays(t,9),water:'',note:''};
+  f.innerHTML=`<div class="rigedit"><div class="cform"><label class="w2">Namn<input id="plName" value="${esc(p.name)}" placeholder="t.ex. Resa till Frankrike"></label>
+    <label>Typ<select id="plType">${Object.entries(PLAN_TYPES).map(([k,v])=>`<option value="${k}"${p.type===k?' selected':''}>${v}</option>`).join('')}</select></label>
+    <label>Vatten (valfritt)<input id="plWater" value="${esc(p.water||'')}" list="waterList"></label>
+    <label>Från<input type="date" id="plStart" value="${esc(p.start)}"></label><label>Till<input type="date" id="plEnd" value="${esc(p.end)}"></label>
+    <label class="w2">Anteckning<input id="plNote" value="${esc(p.note||'')}" placeholder="t.ex. boka stuga, mäska varannan dag"></label></div>
+    <div class="row wbtns"><button type="button" class="btn" id="plCancel">Avbryt</button><button type="button" class="btn primary" id="plSave">Spara planen</button></div></div>`;
+  const s=$('#plStart'),e=$('#plEnd');let gap=planLen(p)-1;s.onchange=()=>{if(s.value)e.value=addDays(s.value,Math.max(0,gap))};e.onchange=()=>{if(s.value&&e.value&&e.value>=s.value)gap=planLen({start:s.value,end:e.value})-1};
+  $('#plName').focus();f.scrollIntoView({block:'nearest'});$('#plCancel').onclick=()=>{f.innerHTML=''};
+  $('#plSave').onclick=async()=>{const type=$('#plType').value,start=s.value,end=e.value||start;
+    if(!start){toast('Välj datum');return}if(end<start){toast('Slutdatumet är före startdatumet');return}
+    if(planLen({start,end})>366){toast('En plan kan vara högst ett år');return}
+    const n={id:p.id,name:$('#plName').value.trim()||PLAN_TYPES[type],type,start,end,water:$('#plWater').value.trim(),note:$('#plNote').value.trim()};
+    await savePlans([...getPlans().filter(x=>x.id!==p.id),n]);toast('Planen sparades');renderWheel();$('#wPlans')?.scrollIntoView({block:'nearest'})}}
+function bindPlans(D){const W=$('#wheel');if(!W)return;const P=planItems().filter(planShown);
+  const nb=$('#plNew');if(nb)nb.onclick=()=>{const wl=$('#waterList');if(wl&&!wl.options.length)wl.innerHTML=allWaters().map(w=>`<option value="${esc(w)}">`).join('');planForm(null)};
+  W.querySelectorAll('[data-pledit]').forEach(b=>b.onclick=()=>planForm(getPlans().find(x=>x.id===b.dataset.pledit)));
+  W.querySelectorAll('[data-pldel]').forEach(b=>b.onclick=async()=>{const p=getPlans().find(x=>x.id===b.dataset.pldel);if(!p||!confirm(`Ta bort planen ${p.name}?`))return;await savePlans(getPlans().filter(x=>x.id!==p.id));renderWheel()});
+  const show=i=>{const p=P[i];if(!p)return;const box=$('#wInfo');if(!box)return;const st=planStats(p,D),top=st.filter(x=>x.top).map(x=>x.s);
+    W.querySelectorAll('.wplan.sel,.plrow.sel').forEach(x=>x.classList.remove('sel'));W.querySelectorAll(`[data-wpl="${i}"],[data-plrow="${i}"]`).forEach(x=>x.classList.add('sel'));
+    box.innerHTML=`<div class="winfo"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}</span><br>${esc(planDates(p))} · ${planWhen(p)} · ${planLen(p)} ${planLen(p)===1?'dag':'dagar'}${p.water?`<br>${esc(p.water)}`:''}${p.note?`<br>${esc(p.note)}`:''}${D&&D.length?`<br>${top.length?`Toppfönster då: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter då'}`:''}${st.filter(x=>x.n).map(x=>`<br>${esc(x.s)}: ${x.h} av ${x.n} pass med ${prefs.wheel==='spec'?'stor fisk':'fångst'} samma tid tidigare år`).join('')}</div>`};
+  W.querySelectorAll('.wplb').forEach(x=>{x.onclick=()=>show(+x.dataset.wpl);x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+x.dataset.wpl)}}});
+  W.querySelectorAll('[data-plrow]').forEach(x=>x.onclick=e=>{if(!e.target.closest('button'))show(+x.dataset.plrow)})}
 
 /* ---------- vädret dagarna före passet och vinden mot swimmet ---------- */
 const angDiff=(a,b)=>{const d=Math.abs(((a-b)%360+360)%360);return d>180?360-d:d};

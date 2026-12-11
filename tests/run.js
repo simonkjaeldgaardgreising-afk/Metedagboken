@@ -544,6 +544,37 @@ const scenarios = {
     check('synkas till andra enheten', JSON.stringify(await B.page.$$eval('#shopList li:not(.done) span', l => l.map(e => e.textContent))) === '["Tigernötter"]');
     check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
   },
+  async 'Säsongshjul: egna planer'(b, base) {
+    const drive = createDrive();
+    const A = await newApp(b, base, drive), page = A.page;
+    await tab(page, 'prognos'); await W(300);
+    check('Mina planer visas under hjulet', (await page.textContent('#wPlans')).includes('Lägg in resor'));
+    const d = n => page.evaluate(n => addDays(todayStr(), n), n);
+    await page.click('#plNew'); await W(100);
+    await page.fill('#plName', 'Resa till Frankrike'); await page.selectOption('#plType', 'resa');
+    await page.fill('#plStart', await d(20)); await page.dispatchEvent('#plStart', 'change'); await page.fill('#plEnd', await d(26));
+    await page.fill('#plWater', 'Étang test'); await page.click('#plSave'); await W(300);
+    check('planen ritas i hjulet', (await page.$$('.wplb.pl-resa')).length === 1 && (await page.$$('.wplo.pl-resa')).length === 1);
+    { const t = await page.textContent('.pllist'); check('planen listas med datum och nedräkning', t.includes('Resa till Frankrike') && /om \d+ (dagar|veckor)/.test(t) && t.includes('Étang test') && /Toppfönster|Inget toppfönster/.test(t), t); }
+    await page.click('#plNew'); await page.fill('#plName', 'Fel'); await page.fill('#plStart', await d(5)); await page.fill('#plEnd', await d(2)); await page.click('#plSave'); await W(200);
+    check('slut före start stoppas', (await page.$$('.plrow')).length === 1);
+    await page.click('#plCancel');
+    await page.click('.wplb'); await W(150);
+    check('tryck på planen visar detaljer', (await page.textContent('#wInfo')).includes('7 dagar'), await page.textContent('#wInfo'));
+    await page.click('[data-pledit]'); await page.fill('#plName', 'Frankrike'); await page.click('#plSave'); await W(300);
+    check('planen kan ändras', (await page.textContent('.pllist')).includes('Frankrike') && !(await page.textContent('.pllist')).includes('Resa till'));
+    // mäskningskampanj som pågår kommer med
+    await page.evaluate(async () => { const t = todayStr(); await saveRec({ id: 'kamp1', kind: 'campaign', name: 'Höstmäskning', water: 'Sjön', spot: '', start: t, end: addDays(t, 10), every: 2, items: [] }); renderWheel(); });
+    await W(200);
+    check('mäskningskampanj visas som plan', (await page.textContent('.pllist')).includes('Höstmäskning') && (await page.$$('.wplb.pl-mask')).length === 1);
+    await page.click('#syncPill'); await W(2500);
+    const B = await newApp(b, base, drive, { import: false }); await B.page.click('#syncPill'); await W(2500);
+    await tab(B.page, 'prognos'); await W(300);
+    check('planen synkas', (await B.page.textContent('#wPlans')).includes('Frankrike'));
+    page.once('dialog', x => x.accept()); await page.click('[data-pldel]'); await W(300);
+    check('planen kan tas bort', !(await page.textContent('#wPlans')).includes('Frankrike'));
+    check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
+  },
   async 'Säsongshjul: mängd- och specimenfiske'(b, base) {
     if (/const SHOW_WHEEL=false/.test(fs.readFileSync(path.join(__dirname, '..', 'js', 'vatten.js'), 'utf8'))) {
       const { ctx, page } = await newApp(b, base); await tab(page, 'prognos'); await W(300);
