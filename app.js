@@ -27,6 +27,10 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-11b',punkter:[
+    '<b>Planering i hjulet</b>: lägg in egna planer, t.ex. resor, fisketurer eller mäskningsperioder, under Prognos → Mina planer. De syns i säsongshjulet ovanpå din statistik, med vilka arter som har toppfönster då och hur det gått samma tid tidigare år. Mäskningskampanjer kommer med av sig själva.',
+    '<b>Fångstmål</b>: bygg egna mål av antal, art, vikt eller längd, reggor, olika vatten och olika arter, t.ex. "en gräskarp över 15 kg" eller "10 karpar över 10 kg från 10 olika vatten". Målen kan gälla året, från idag eller alla år. På Idag ser du hur nära du är, och ett tryck på målet visar ett diagram. Knappen <b>🎯 Sätt upp mål</b> finns på Idag.',
+  ]},
   {id:'2026-12-11a',punkter:['Lufttemperatur i statistiken har fler steg: under −5°, −5–0°, 0–5° och vidare upp till 20–25°, 25–30° och över 30°.']},
   {id:'2026-12-10d',punkter:['Passlistan kan filtreras på fångst: Med fångst, Blankpass eller Fisk utan bild. Fisk utan bild visar pass där någon fisk saknar bild, så att du kan leta i bilderna från samma dag. Fiskar som någon i sällskapet fick räknas inte som din fångst.']},
   {id:'2026-12-10c',punkter:['Rutan runt fisken går att justera: dra i hörnen eller kanterna, eller flytta hela rutan genom att dra inuti den.']},
@@ -197,9 +201,7 @@ const NYHETER=[
     'Välkomstinformationen finns kvar under <b>Inställningar</b>.',
   ]},
 ];
-const NYHET={titel:'Nytt i Metedagboken',id:NYHETER[0].id,kommande:[
-    '<b>Planering i hjulet</b>: lägg in egna planer, t.ex. resor eller mäskningsperioder, ovanpå din statistik.',
-  ],kommandeNot:'Har du önskemål? Skriv i Facebook-gruppen.'};
+const NYHET={titel:'Nytt i Metedagboken',id:NYHETER[0].id,kommande:[],kommandeNot:'Har du önskemål? Skriv i Facebook-gruppen.'};
 /* ===================================================================== */
 const GOOGLE_CLIENT_ID='334392087461-85qs6kjn9njbnfv36rjgk1qok228fmgb.apps.googleusercontent.com';
 
