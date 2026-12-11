@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-11a',punkter:['Lufttemperatur i statistiken har fler steg: under −5°, −5–0°, 0–5° och vidare upp till 20–25°, 25–30° och över 30°.']},
   {id:'2026-12-10d',punkter:['Passlistan kan filtreras på fångst: Med fångst, Blankpass eller Fisk utan bild. Fisk utan bild visar pass där någon fisk saknar bild, så att du kan leta i bilderna från samma dag. Fiskar som någon i sällskapet fick räknas inte som din fångst.']},
   {id:'2026-12-10c',punkter:['Rutan runt fisken går att justera: dra i hörnen eller kanterna, eller flytta hela rutan genom att dra inuti den.']},
   {id:'2026-12-10b',punkter:['Nytt under Individer: Sök återfångster. Appen jämför fjällmönstret på alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest, med linjer mellan fjällen som stämmer. Du avgör själv om det är samma fisk. Allt räknas i telefonen eller datorn, utan nät och utan kostnad.','Märk först varje bild med en ruta runt fisken och vilken sida som syns. Det går att göra direkt i sökningen eller med den lilla rutknappen på fiskbilden i passet.']},
