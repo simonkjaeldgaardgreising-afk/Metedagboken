@@ -1875,6 +1875,19 @@ const scenarios = {
     check('målen för alla år sparas', (await page.$$('.grule')).length === 2);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Mål satta i december flyttas till nästa år'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' });
+    await ctx.clock.install({ time: new Date('2026-12-15T10:00:00') });
+    await setup(ctx, createDrive(), {});
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+    await page.goto(base + '/index.html'); await W(400); if (await page.$('#welcome[open]')) await page.click('#wClose');
+    await page.evaluate(async () => { const r = { id: 'settings-goals-2026', kind: 'settings', year: 2026, pass: 30, updatedAt: '2026-12-11T18:00:00.000Z' }; await put('passes', r); all.push(r); refresh();
+      const o = { id: 'settings-goals-2025', kind: 'settings', year: 2025, pass: 10, updatedAt: '2025-12-20T18:00:00.000Z' }; await put('passes', o); all.push(o); refresh(); renderIdag(); });
+    await tab(page, 'idag'); await W(400);
+    check('decembermålen visas som nästa års', (await page.textContent('.goalcard')).includes('Mål för 2027') && (await page.textContent('.goalcard')).includes('0 av 30'), await page.textContent('.goalcard'));
+    check('2026-posten är flyttad', await page.evaluate(() => !getGoals(2026) && getGoals(2027).pass === 30 && getGoals(2025).pass === 10));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Anmälan till Storfiskregistret'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

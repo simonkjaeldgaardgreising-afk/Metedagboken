@@ -22,6 +22,7 @@ function renderIdag(){
   const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
   /* i december gäller nya mål nästa år; årets mål visas tills nästa års är satta */
+  if(t.getMonth()===11)moveDecGoals(t.getFullYear());
   const cy=t.getFullYear(),dec=t.getMonth()===11,gy=dec&&(getGoals(cy+1)||!getGoals(cy))?cy+1:cy,addY=dec?cy+1:cy;
   el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div><p class="sub idtot">${$('#totals').textContent?[...$('#totals').children].map(d=>d.textContent.replace(/^(\d+)/,'$1 ')).join(' · '):''}</p>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
@@ -703,6 +704,10 @@ function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return ''
       return `<details class="goalrow grule${R.done?' done':''}"><summary><span>${esc(r.l)}</span><span class="n">${v}${R.done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(R.pc*100)}%"></b></i>${sub?`<span class="gsub">${sub}</span>`:''}</summary>${goalChart(R,y)}</details>`}
     const done=r.text?r.done:r.v>=r.goal,pc=r.text?(r.done?1:0):Math.min(1,r.goal?r.v/r.goal:0);
     return `<div class="goalrow${done?' done':''}">${r.text?`<label class="acheck"><input type="checkbox" data-goaltxt="${esc(r.id)}"${r.done?' checked':''}> ${esc(r.l)}</label>`:`<span>${esc(r.l)}</span><span class="n">${r.v} av ${r.goal}${done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(pc*100)}%"></b></i>`}</div>`}).join('')}</div>`}
+/* Mål som satts i december gäller nästa år. Före 2026-12-11d sparades de på innevarande år: flytta dem (bara om nästa år saknar mål). */
+function moveDecGoals(cy){const g=getGoals(cy);if(!g||getGoals(cy+1)||!(g.updatedAt>=cy+'-12-01'))return;
+  const now=new Date().toISOString(),{id,year,updatedAt,...rest}=g,rec={...rest,id:goalsId(cy+1),kind:'settings',year:cy+1,updatedAt:now},gone={id:goalsId(cy),deleted:true,updatedAt:now};
+  all=all.filter(x=>x.id!==rec.id&&x.id!==gone.id).concat(rec,gone);refresh();put('passes',rec).then(()=>put('passes',gone)).then(()=>autoSync()).catch(e=>console.error(e))}
 /* I januari: tydlig ruta på Idag tills årets mål är satta eller man valt bort dem */
 function goalNewYearHtml(y){if(new Date().getMonth()!==0||getGoals(y)||ls.get('fd_goalask')===String(y))return '';
   return `<div class="yrbanner goalban" id="goalBan"><span>🏆</span><span><b>Nytt år, nya mål?</b><br><span class="sub">Sätt upp mål för ${y}: antal pass, en drömfisk eller reggor på nya arter. Här på Idag ser du sedan hur nära du är.</span></span><span class="yrbtns"><button type="button" class="btn small" id="goalNy">Sätt upp mål</button><button type="button" class="btn small ghost" id="goalNo">Inte i år</button></span></div>`}

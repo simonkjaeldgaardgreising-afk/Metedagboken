@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-11e',punkter:['<b>Rättat</b>: mål som lagts in i december hamnade på året som snart tar slut. De gäller nu nästa år.']},
   {id:'2026-12-11d',punkter:[
     '<b>Mål</b> är lättare att hitta: rutan <b>Mina mål</b> på Idag är lika stor som de andra. I december sätter du målen för nästa år, och i januari påminner rutan <b>Nytt år, nya mål?</b> om dem.',
   ]},
