@@ -707,12 +707,16 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;ove
 .rigtop .row{gap:6px;flex-wrap:nowrap}
 .rigrec{margin:6px 0 0;font-size:14px}
 p.rigrec:empty{display:none}
-.goalcard{margin:0 0 14px;display:grid;gap:8px}
-.goalrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;font-size:15px}
-.goalrow .gbar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;display:block}
-.goalrow .gbar b{display:block;height:100%;background:var(--lake2)}
-.goalrow.done .gbar b{background:#2f9e44}
-.goalrow.done .n{color:#2f9e44;font-weight:700}
+.goalcard{margin:0 0 14px;display:grid;gap:0}
+.goalcard>.rigtop{margin-bottom:4px}
+.goalrow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:15px;padding:10px 0;border-top:1px solid var(--line)}
+.goalrow .n{font-weight:700;font-variant-numeric:tabular-nums}
+.goalrow .gbar{grid-column:1/-1;height:12px;border-radius:999px;overflow:hidden;display:block;margin:2px 0;
+  background:linear-gradient(90deg,transparent calc(25% - 1px),var(--card) calc(25% - 1px) 25%,transparent 25% calc(50% - 1px),var(--card) calc(50% - 1px) 50%,transparent 50% calc(75% - 1px),var(--card) calc(75% - 1px) 75%,transparent 75%),var(--line);
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.18)}
+.goalrow .gbar b{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--lake2),color-mix(in srgb,var(--lake2) 55%,#7fd3ff));box-shadow:0 0 8px color-mix(in srgb,var(--lake2) 45%,transparent);transition:width .6s ease}
+.goalrow.done .gbar b{background:linear-gradient(90deg,#2f9e44,#69db7c);box-shadow:0 0 8px rgba(64,192,87,.45)}
+.goalrow.done .n{color:light-dark(#2b8a3e,#69db7c)}
 .goalrow .acheck{grid-column:1/-1}
 .backupnote{margin:14px 0;flex-wrap:wrap}
 .lfang{align-items:center}
@@ -984,7 +988,7 @@ html.jul header.top{padding-bottom:30px}
 /* fångstmål */
 .goalrow .gsub{grid-column:1/-1;font-size:13px;color:var(--mute)}
 details.grule{display:block}
-details.grule>summary{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;cursor:pointer;list-style:none}
+details.grule>summary{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;cursor:pointer;list-style:none}
 details.grule>summary::-webkit-details-marker{display:none}
 details.grule>summary>span:first-child::after{content:" ▸";color:var(--mute);font-size:12px}
 details.grule[open]>summary>span:first-child::after{content:" ▾"}

@@ -649,8 +649,9 @@ function ruleProgress(r,y){
   let near=null;if(!done&&big&&n<need){const miss=pool.filter(x=>!hits.includes(x));
     const ratio=x=>{const c=x.c,q=[];if(r.kg)q.push(c.weight!=null?c.weight/r.kg:0);if(r.cm)q.push(c.length!=null?c.length/r.cm:0);if(r.regga){const l=regLimit(c.species);q.push(l&&c.weight!=null?c.weight/l:0)}return Math.min(...q)};
     near=miss.map(x=>({...x,q:ratio(x)})).filter(x=>x.q>0).sort((a,b)=>b.q-a.q)[0]||null}
+  const one=need===1&&!r.waters&&!r.spn;const pc2=one&&!done&&near?Math.min(.99,near.q):pc;
   const best=hits.slice().sort((a,b)=>(b.c.weight||0)-(a.c.weight||0))[0]||null;
-  return {r,need,n,W,S,parts,done,pc,near,best,hits,pool}}
+  return {r,need,n,W,S,parts,done,pc:pc2,near,best,hits,pool}}
 /* diagram över hur man närmar sig ett fångstmål: viktmål visar dina fiskar och bästa hittills mot gränsen, antalsmål visar antalet över tid */
 function goalChart(R,y){const r=R.r,today=todayStr();
   const t0=r.scope==='year'?y+'-01-01':r.scope==='from'?(r.from||today):(R.pool.map(x=>x.d).sort()[0]||today),t1=r.scope==='year'?y+'-12-31':today;
@@ -695,7 +696,7 @@ function goalProgress(y){const g=getGoals(y),A=getAllGoals();if(!g&&!A.length)re
 function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return '';
   return `<div class="goalcard"><div class="rigtop"><b>🎯 Mål för ${y}</b><button type="button" class="btn small" id="goalEdit">Ändra</button></div>${gp.rows.map(r=>{
     if(r.rule){const R=r.rule,one=R.need===1&&!R.r.waters&&!R.r.spn;
-      const multi=R.parts.length>1,v=one?(R.done?(R.best&&R.best.c.weight!=null&&R.r.kg?fmt(R.best.c.weight,3)+' kg':'Klart'):'–'):multi?Math.round(R.pc*100)+' %':`${R.n} av ${R.need}`;
+      const multi=R.parts.length>1,v=one?(R.done?(R.best&&R.best.c.weight!=null&&R.r.kg?fmt(R.best.c.weight,3)+' kg':'Klart'):R.near?Math.round(R.pc*100)+' %':'–'):multi?Math.round(R.pc*100)+' %':`${R.n} av ${R.need}`;
       const sub=[multi?R.parts.map(x=>`${x.v} av ${x.goal}${x.l?' '+x.l:''}${x.v>=x.goal?' ✓':''}`).join(' · '):'',R.done?(one&&R.best?`${esc(R.best.c.species)}${R.best.c.weight!=null?' '+fmt(R.best.c.weight,3)+' kg':''}, ${esc(R.best.p.water||'')} ${esc(fmtDay(R.best.d))}`:''):nearTxt(R)].filter(Boolean).join('<br>');
       return `<details class="goalrow grule${R.done?' done':''}"><summary><span>${esc(r.l)}</span><span class="n">${v}${R.done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(R.pc*100)}%"></b></i>${sub?`<span class="gsub">${sub}</span>`:''}</summary>${goalChart(R,y)}</details>`}
     const done=r.text?r.done:r.v>=r.goal,pc=r.text?(r.done?1:0):Math.min(1,r.goal?r.v/r.goal:0);
