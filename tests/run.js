@@ -495,7 +495,7 @@ const scenarios = {
     check('visas inte igen', !(await page.$('#welcome[open]')));
     // befintlig användare med en ny nyhet
     await page.evaluate(() => localStorage.setItem('fd_news', 'gammal')); await page.reload(); await W(500);
-    check('ny nyhet visas för befintliga användare', !!(await page.$('#welcome[open]')) && (await page.textContent('#welcome')).includes('Nytt i Metedagboken') && (await page.textContent('#welcome')).includes('På gång'));
+    check('ny nyhet visas för befintliga användare', !!(await page.$('#welcome[open]')) && (await page.textContent('#welcome')).includes('Nytt i Metedagboken') && (await page.textContent('#welcome')).includes('På gång') === (await page.evaluate(() => NYHET.kommande.length > 0)));
     await page.click('#wClose'); await W(300); await page.reload(); await W(1000);
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
