@@ -966,6 +966,8 @@ html.jul header.top{padding-bottom:30px}
 .cph .fbx{top:auto;bottom:2px;right:2px;width:auto;height:auto;border-radius:5px;padding:3px 5px;font:600 11px/1 Barlow,sans-serif;background:rgba(0,0,0,.65)}
 .cph .fbx.on{background:#2e7d32}
 @media(max-width:560px){.fjmeta{grid-template-columns:1fr}.fjmeta span+span{text-align:left}.fjbtns .btn{flex:1}}
+.todfac h3 small{font-size:12px;font-weight:400}
+.todfac .todnote{margin:8px 0 0;font-size:12px;line-height:1.35}
 /* egna planer i säsongshjulet */
 :root{--plresa:light-dark(#7c4dd6,#b794ff);--pltur:light-dark(#c2255c,#f783ac);--plmask:var(--reed);--planna:var(--mute)}
 .pl-resa{--plc:var(--plresa)}.pl-tur{--plc:var(--pltur)}.pl-mask{--plc:var(--plmask)}.pl-annat{--plc:var(--planna)}
