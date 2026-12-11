@@ -27,6 +27,9 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-11c',punkter:[
+    '<b>Tid på dygnet</b> i statistiken räknas nu på timmarna du fiskat och fiskarnas klockslag, så att nätter i pass över flera dygn kommer med. Rutan visar fisk per 10 timmar för gryning, dag, skymning och natt. Gryning och skymning följer solens upp- och nedgång på platsen varje dag. Pass utan start- och sluttid och fiskar utan klockslag kan inte delas upp och räknas inte; under rutan står hur många det gäller.'
+  ]},
   {id:'2026-12-11b',punkter:[
     '<b>Planering i hjulet</b>: lägg in egna planer, t.ex. resor, fisketurer eller mäskningsperioder, under Prognos → Mina planer. De syns i säsongshjulet ovanpå din statistik, med vilka arter som har toppfönster då och hur det gått samma tid tidigare år. Mäskningskampanjer kommer med av sig själva.',
     '<b>Fångstmål</b>: bygg egna mål av antal, art, vikt eller längd, reggor, olika vatten och olika arter, t.ex. "en gräskarp över 15 kg" eller "10 karpar över 10 kg från 10 olika vatten". Målen kan gälla året, från idag eller alla år. På Idag ser du hur nära du är, och ett tryck på målet visar ett diagram. Knappen <b>🎯 Sätt upp mål</b> finns på Idag.',
