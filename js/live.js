@@ -21,7 +21,8 @@ function renderIdag(){
     if(D.length)wheelTxt=now.length?`<b>${now.map(esc).join(', ')}</b> har ${mode==='spec'?'storfiskfönster':'sin bästa tid'} just nu.`:nx?`Inget toppfönster just nu. Nästa: <b>${esc(nx.s)}</b> om ${Math.max(1,Math.round(nx.w*15.2/7))} veckor.`:''}}catch{}
   const on=k=>(prefs.idag||{})[k]!==false;
   const card=(tab,icon,title,body,extra='')=>`<button type="button" class="icard2" data-go="${tab}"${extra}><span class="ic2">${icon}</span><span class="icb2"><b>${title}</b><span>${body}</span></span></button>`;
-  const gy=t.getFullYear();
+  /* i december gäller nya mål nästa år; årets mål visas tills nästa års är satta */
+  const cy=t.getFullYear(),dec=t.getMonth()===11,gy=dec&&(getGoals(cy+1)||!getGoals(cy))?cy+1:cy,addY=dec?cy+1:cy;
   el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div><p class="sub idtot">${$('#totals').textContent?[...$('#totals').children].map(d=>d.textContent.replace(/^(\d+)/,'$1 ')).join(' · '):''}</p>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
@@ -29,7 +30,7 @@ function renderIdag(){
     ${goalNewYearHtml(gy)}${goalsCard(gy)}
     ${[11,0].includes(t.getMonth())&&on('year')?'<div id="yrIdag"></div>':''}
     <div class="idgrid">
-      ${goalProgress(gy)||goalNewYearHtml(gy)?'':`<button type="button" class="icard2 goaladd" id="goalAdd"><span class="ic2">🏆</span><span class="icb2"><b>Mina mål</b><span>Sätt upp egna mål, t.ex. en gräskarp över 15 kg eller reggor på nya arter, och följ hur nära du är.</span></span></button>`}
+      ${(goalProgress(gy)&&gy===addY)||goalNewYearHtml(gy)?'':`<button type="button" class="icard2 goaladd" id="goalAdd"><span class="ic2">🏆</span><span class="icb2"><b>${dec?'Mål för '+addY:'Mina mål'}</b><span>Sätt upp egna mål, t.ex. en gräskarp över 15 kg eller reggor på nya arter, och följ hur nära du är.</span></span></button>`}
       ${!on('prognos')?'':card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
       ${wheelTxt&&on('season')?card('prognos','🧭','Säsongen',wheelTxt):''}
       ${!on('shop')?'':card('shop','🛒','Inköpslista',shopOpen.length?`${shopOpen.length} ${shopOpen.length===1?'sak':'saker'}: ${shopOpen.slice(0,3).map(x=>esc(x.text)).join(', ')}${shopOpen.length>3?' …':''}`:'Inget att köpa just nu.')}
@@ -42,7 +43,7 @@ function renderIdag(){
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
      const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
-  bindBackup();bindGoals(gy);bindSfrIdag();
+  bindBackup();bindGoals(gy,addY);bindSfrIdag();
   if($('#idLive'))$('#idLive').onclick=openLive;
   if($('#idStart'))$('#idStart').onclick=openLiveStart;
   if($('#idNew'))$('#idNew').onclick=()=>openEdit(null);
@@ -705,7 +706,7 @@ function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return ''
 /* I januari: tydlig ruta på Idag tills årets mål är satta eller man valt bort dem */
 function goalNewYearHtml(y){if(new Date().getMonth()!==0||getGoals(y)||ls.get('fd_goalask')===String(y))return '';
   return `<div class="yrbanner goalban" id="goalBan"><span>🏆</span><span><b>Nytt år, nya mål?</b><br><span class="sub">Sätt upp mål för ${y}: antal pass, en drömfisk eller reggor på nya arter. Här på Idag ser du sedan hur nära du är.</span></span><span class="yrbtns"><button type="button" class="btn small" id="goalNy">Sätt upp mål</button><button type="button" class="btn small ghost" id="goalNo">Inte i år</button></span></div>`}
-function bindGoals(y){const e=$('#goalEdit');if(e)e.onclick=()=>openGoals(y);const a=$('#goalAdd');if(a)a.onclick=()=>openGoals(y);const gn=$('#goalNy');if(gn)gn.onclick=()=>openGoals(y,true);const gb=$('#goalBan');if(gb)gb.onclick=e=>{if(!e.target.closest('button'))openGoals(y,true)};const gx=$('#goalNo');if(gx)gx.onclick=()=>{ls.set('fd_goalask',String(y));renderIdag()};
+function bindGoals(y,addY=y){const e=$('#goalEdit');if(e)e.onclick=()=>openGoals(y);const a=$('#goalAdd');if(a)a.onclick=()=>openGoals(addY);const gn=$('#goalNy');if(gn)gn.onclick=()=>openGoals(y,true);const gb=$('#goalBan');if(gb)gb.onclick=e=>{if(!e.target.closest('button'))openGoals(y,true)};const gx=$('#goalNo');if(gx)gx.onclick=()=>{ls.set('fd_goalask',String(y));renderIdag()};
   document.querySelectorAll('[data-goaltxt]').forEach(c=>c.onchange=async()=>{const g=structuredClone(getGoals(y));const t=(g.text||[]).find(x=>x.id===c.dataset.goaltxt);if(t){t.done=c.checked;await saveGoals(y,g);renderIdag()}})}
 function ruleBox(r){const sc=r.scope||'year';
   return `<div class="glrule" data-rid="${esc(r.id)}"><div class="glprev"><b data-rprev></b><button type="button" class="btn small ghost" data-rdel aria-label="Ta bort målet">✕</button></div>

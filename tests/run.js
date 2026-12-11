@@ -1859,6 +1859,7 @@ const scenarios = {
     const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 844 } });
     await tab(page, 'idag'); await W(300);
     await page.click('#goalAdd'); await W(200);
+    { const t = new Date(), y = t.getMonth() === 11 ? t.getFullYear() + 1 : t.getFullYear(); check('i december gäller nya mål nästa år', (await page.textContent('#mqTitle')).includes('Mål för ' + y), await page.textContent('#mqTitle')); }
     // 3 fiskar över 2 kg från 2 olika vatten, alla år
     await page.click('#glAddRule'); await page.fill('.glrule [data-r=n]', '3'); await page.fill('.glrule [data-r=kg]', '2'); await page.fill('.glrule [data-r=waters]', '2'); await page.selectOption('.glrule [data-r=scope]', 'all');
     check('texten byggs av valen', (await page.textContent('.glrule [data-rprev]')) === '3 fiskar över 2 kg från 2 olika vatten (alla år)', await page.textContent('.glrule [data-rprev]'));
