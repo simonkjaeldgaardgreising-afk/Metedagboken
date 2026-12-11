@@ -204,7 +204,7 @@ const FACTORS=[
   {k:'dir',name:'Vindriktning',bins:['N','NO','O','SO','S','SV','V','NV'],f:x=>x.dir==null||x.wind<1?null:Math.round(x.dir/45)%8},
   {k:'cloud',name:'Molnighet',bins:['Klart','Halvklart','Mulet'],f:x=>x.cloud==null?null:x.cloud<30?0:x.cloud<=70?1:2},
   {k:'rain',name:'Nederbörd',bins:['Uppehåll','Regn'],f:x=>x.precip==null?null:x.precip>0.2?1:0},
-  {k:'temp',name:'Lufttemperatur',bins:['Under 5°','5–10°','10–15°','15–20°','Över 20°'],f:x=>x.temp==null?null:x.temp<5?0:x.temp<10?1:x.temp<15?2:x.temp<20?3:4},
+  {k:'temp',name:'Lufttemperatur',bins:['Under −5°','−5–0°','0–5°','5–10°','10–15°','15–20°','20–25°','25–30°','Över 30°'],f:x=>x.temp==null?null:x.temp<-5?0:x.temp<0?1:x.temp<5?2:x.temp<10?3:x.temp<15?4:x.temp<20?5:x.temp<25?6:x.temp<30?7:8},
   {k:'moon',name:'Månfas',bins:['Nymåne','Tilltagande','Fullmåne','Avtagande'],f:x=>x.moonp==null?null:x.moonp<.125||x.moonp>=.875?0:x.moonp<.375?1:x.moonp<.625?2:3},
   {k:'premask',name:'Förmäskning',bins:['Ej förmäskat','Förmäskat senaste 7 dagarna'],f:x=>x.premask},
   {k:'wtemp',name:'Vattentemperatur',bins:['Under 10°','10–15°','15–20°','20–24°','Över 24°'],f:x=>x.waterTemp==null?null:x.waterTemp<10?0:x.waterTemp<15?1:x.waterTemp<20?2:x.waterTemp<24?3:4},
@@ -248,7 +248,7 @@ const relTarget=(t,sp)=>!t||spGroup(t)===spGroup(sp);
 const modelPasses=(list,sp)=>list.filter(p=>!p.pbOnly&&!p.live&&(!sp||success(p,sp)||relTarget(p.target,sp)));
 /* Kallvattenkänsliga arter: tumregel för luft- och vattentemperatur */
 const WARM_SP=new Set(['karp','gräskarp','sutare','ruda','ål','sarv','braxen']);
-const TEMP_PRIOR={temp:[-1.3,-.5,0,.2,.2],wtemp:[-1.4,-.3,.15,.25,.1]};
+const TEMP_PRIOR={temp:[-1.3,-1.3,-1.3,-.5,0,.2,.2,.2,.2],wtemp:[-1.4,-.3,.15,.25,.1]};
 function buildModel(list,sp){
   const rows=list.map(p=>({x:featPass(p),y:success(p,sp)?1:0,c:nCatch(p,sp)}));
   const n=rows.length,ys=rows.reduce((s,r)=>s+r.y,0);

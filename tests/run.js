@@ -2019,6 +2019,24 @@ const scenarios = {
     check('omkrets visas i passvyn', t.includes('Omkrets') && t.includes('79,5 cm'), t);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Lufttemperatur i fler steg'(b, base) {
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    const T = [-9, -7, -3, -1, 2, 4, 7, 9, 12, 14, 17, 19, 22, 24, 27, 29, 31, 33];
+    fx.passes = T.map((t, i) => ({ ...tpl, id: 'lt' + i, water: 'Kyrkviken', spot: 'Udden', date: `2025-${String(1 + (i % 12)).padStart(2, '0')}-1${i % 10}`, dateEnd: '', start: '18:00', end: '22:00', target: 'Karp', lat: 57.7, lon: 11.97, sample: false,
+      catches: i % 2 ? [] : [{ id: 'lc' + i, species: 'Karp', weight: 10 + i, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }], weather: { temp: t, pressure: 1013, trend: 0, wind: 3, gust: 6, dir: 200, cloud: 50, precip: 0, code: 3 }, photos: [] }));
+    const F5 = path.join(os.tmpdir(), 'metedagboken-fixtures-lufttemp.json'); fs.writeFileSync(F5, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await tab(page, 'sync'); await page.setInputFiles('#importFile', F5); await W(900);
+    await tab(page, 'stats'); await W(800);
+    const f = page.locator('.factor', { has: page.locator('h3', { hasText: 'Lufttemperatur' }) });
+    const rows = await f.locator('.fl').allTextContents();
+    const want = ['Under −5°', '−5–0°', '0–5°', '5–10°', '10–15°', '15–20°', '20–25°', '25–30°', 'Över 30°'];
+    check('lufttemperatur har nio steg i ordning', rows.length === 9 && want.every((w, i) => rows[i].startsWith(w + '2 pass')), rows);
+    if (process.env.SHOT) { await f.scrollIntoViewIfNeeded(); await f.screenshot({ path: process.env.SHOT + '/lufttemp-mobil.png' });
+      await page.setViewportSize({ width: 1280, height: 900 }); await W(400); await page.addStyleTag({ content: 'nav.tabs{visibility:hidden}' }); await f.screenshot({ path: process.env.SHOT + '/lufttemp-dator.png' }); }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Startsidan Idag och avbryt pass'(b, base) {
     const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
     const yr = new Date().getFullYear();
