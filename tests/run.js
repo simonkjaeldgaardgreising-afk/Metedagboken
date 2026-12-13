@@ -848,7 +848,7 @@ const scenarios = {
     check('samma fisk hittas som stark träff', items.length >= 1 && items[0].includes('Stark') && items[0].includes('2020-05-10') && items[0].includes('2022-06-24'), items);
     check('olika fiskar visas inte', items.length === 1, items);
     check('bilderna ritas med linjer', await page.$eval('.fjcv', c => c.width > 300 && c.height === 260));
-    const cached = (await idbAll(page, 'meta')).filter(m => /^fj1:|^fjp1:/.test(m.k)).length;
+    const cached = (await idbAll(page, 'meta')).filter(m => /^fj2:|^fjp2:/.test(m.k)).length;
     check('fjällpunkter och par sparas lokalt', cached >= 4 + 3, cached);
     if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/aterfangst-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(800); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/aterfangst-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(500); }
     await page.click('[data-fjyes]'); await page.fill('[data-fjname]', 'Stora gräsen'); await page.click('[data-fjnew]'); await W(600);
@@ -857,7 +857,9 @@ const scenarios = {
     const linked = (await idbAll(page, 'passes')).filter(p => !p.kind && (p.catches || []).some(c => iv && c.indiv === iv.id)).map(p => p.date).sort();
     check('fångsterna kopplade', JSON.stringify(linked) === '["2020-05-10","2022-06-24"]', linked);
     const st = (await idbAll(page, 'passes')).find(x => x.id === 'settings-fjall');
-    check('svaret sparas för egna gränser', st && st.log.length === 1 && st.log[0][1] === 1 && st.log[0][0] >= 30, st);
+    check('svaret sparas för egna gränser', st && st.log.length === 1 && st.log[0][1] === 1 && st.log[0][0] >= 30 && st.log[0][2] === 9, st);
+    const lim = await page.evaluate(() => [fjBase([1,2,3]), fjBase([5,6,7,7,7,8,9,12,20,38,6,7]), fjLimits(7), fjLimits(10)]);
+    check('gränserna följer brusnivån', lim[0] === 9 && lim[1] === 7 && lim[2].strong === 18 && lim[2].maybe === 12 && lim[3].strong === 25 && lim[3].maybe === 17, lim);
     await page.click('#fjGo'); await W(500); await page.waitForFunction(() => !document.querySelector('#fjStop'), null, { timeout: 60000 });
     check('kopplade par visas inte igen', !(await page.$('.fjitem')) && (await page.textContent('#fjBody')).includes('Inga par'), await page.textContent('#fjBody'));
     await page.click('#fjClose'); await W(200);

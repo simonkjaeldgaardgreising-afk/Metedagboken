@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-13b',punkter:['<b>Sök återfångster</b> hittar nu även gäddor och andra fiskar med fläckar. Appen räknar dubbelt så många punkter per bild, och gränserna för stark och möjlig följer det som är vanligt i just din sökning i stället för fasta siffror från gräskarp. Par från samma dag får en påminnelse om att kolla så att det inte är bakgrunden som matchar.']},
   {id:'2026-12-13a',punkter:['<b>Rättat</b>: andelen landade i <b>Landade och tappade</b> räknas nu på alla dina fångster mot alla tappade fiskar du loggat, inte bara på passen med tapp.']},
   {id:'2026-12-11e',punkter:['<b>Rättat</b>: mål som lagts in i december hamnade på året som snart tar slut. De gäller nu nästa år.']},
   {id:'2026-12-11d',punkter:[

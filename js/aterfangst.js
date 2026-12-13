@@ -1,8 +1,10 @@
 /* Metedagboken – Sök återfångster med fjällmatchning (SIFT), helt i webbläsaren och gratis.
    Varje fiskbild får en ruta runt fisken (c.boxes[bild]=[x0,y0,x1,y1], andelar 0–1) och en sida (c.sides).
-   Fjällpunkterna räknas i js/fjall-worker.js (js/fjall.js) och sparas lokalt i lagret meta ('fj1:'), likaså
-   resultatet per bildpar ('fjp1:'). Inget skickas någonstans. Svaren (Samma fisk/Inte samma) sparas i
-   posten settings-fjall {no:[fångstpar], log:[[punkter,1|0]]} och synkas, och styr de egna gränserna. */
+   Fjällpunkterna räknas i js/fjall-worker.js (js/fjall.js) och sparas lokalt i lagret meta ('fj2:'), likaså
+   resultatet per bildpar ('fjp2:'). Inget skickas någonstans. Svaren (Samma fisk/Inte samma) sparas i
+   posten settings-fjall {no:[fångstpar], log:[[punkter,1|0,brusnivå]]} och synkas, och styr de egna gränserna.
+   Gränserna räknas mot sökningens brusnivå (medianen av alla jämförda bildpar), eftersom olika arter och
+   bilder ger olika många punkter: gäddor (fläckar) får lägre poäng än gräskarpar (fjäll). */
 
 /* ---------- arbetare ---------- */
 let fjWorkers=null,fjJobN=0;
@@ -25,15 +27,20 @@ const FJ_ID='settings-fjall';
 const fjSet=()=>all.find(x=>x.id===FJ_ID&&!x.deleted)||{no:[],log:[]};
 async function fjSave(o){const rec={id:FJ_ID,kind:'settings',no:o.no||[],log:o.log||[],updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==FJ_ID).concat(rec);refresh();autoSync()}
 const fjPairKey=(a,b)=>[a,b].sort().join('|');
-/* Gränser: standard 30 (stark) och 20 (möjlig), framtagna på 40 bilder av gräskarp. Efter minst 8 svar räknas egna. */
-function fjLimits(){
-  const L=fjSet().log||[];let strong=30,maybe=20;
+/* Gränser i gånger brusnivån: stark 2,5 och möjlig 1,7 (provade på 40 bilder av gräskarp och 8 av gädda).
+   Efter minst 8 svar (med brusnivå, dvs. från version 2026-12-13b) räknas egna. base = sökningens brusnivå. */
+const FJ_BASE=9;
+function fjLimits(base){
+  base=base||FJ_BASE;const L=(fjSet().log||[]).filter(x=>x[2]>0).map(x=>[x[0]/x[2],x[1]]);let strong=2.5,maybe=1.7;
   if(L.length>=8){
-    for(let s=20;s<=80;s++){const up=L.filter(x=>x[0]>=s);if(up.length<3)break;if(up.filter(x=>x[1]).length/up.length>=.9){strong=s;break}}
-    const yes=L.filter(x=>x[1]).map(x=>x[0]);if(yes.length)maybe=Math.max(14,Math.min(maybe,...yes));
+    for(let r=1.5;r<=8;r+=.1){const up=L.filter(x=>x[0]>=r);if(up.length<3)break;if(up.filter(x=>x[1]).length/up.length>=.9){strong=r;break}}
+    const yes=L.filter(x=>x[1]).map(x=>x[0]);if(yes.length)maybe=Math.max(1.3,Math.min(maybe,...yes));
   }
-  return {strong,maybe:Math.min(maybe,strong-5),own:L.length>=8,n:L.length};
+  const st=Math.max(15,Math.ceil(strong*base-1e-9)),mb=Math.max(10,Math.min(st-3,Math.ceil(Math.min(maybe,strong-.3)*base-1e-9)));
+  return {strong:st,maybe:mb,base,own:L.length>=8,n:L.length};
 }
+/* Brusnivå: medianen av alla bildpar i sökningen (de flesta par är olika fiskar). Få par: standardvärdet. */
+function fjBase(all){if(all.length<10)return FJ_BASE;const a=[...all].sort((x,y)=>x-y);return Math.max(6,Math.min(20,a[a.length>>1]))}
 /* Alla fiskbilder av en art i ett vatten */
 function fjEntries(w,sp){
   const L=[],s=baseName(sp||'').toLowerCase();
@@ -47,7 +54,7 @@ function fjWaters(){const m=new Map();
     const k=p.water+'\u0001'+baseName(c.species);m.set(k,(m.get(k)||0)+1)}
   return [...m.entries()].filter(x=>x[1]>=2).map(([k,n])=>{const [w,sp]=k.split('\u0001');return {w,sp,n}}).sort((a,b)=>b.n-a.n)}
 
-const fjKey=(id,b)=>'fj1:'+id+':'+b.map(v=>(+v).toFixed(3)).join(',');
+const fjKey=(id,b)=>'fj2:'+id+':'+b.map(v=>(+v).toFixed(3)).join(',');
 /* Fjällpunkter för en bild inom rutan (från lagret om de redan är uträknade) */
 async function fjFeat(id,b){
   const k=fjKey(id,b),c=await getOne('meta',k).catch(()=>null);if(c&&c.v)return c.v;
@@ -71,15 +78,15 @@ async function fjSearch(S,prog){
   for(let i=0;i<E0.length;i++)for(let j=i+1;j<E0.length;j++){const a=E0[i],b=E0[j];
     if(a.side!==b.side||a.c===b.c||!F.has(a.id)||!F.has(b.id))continue;
     if(a.c.indiv&&a.c.indiv===b.c.indiv)continue;if(no.has(fjPairKey(a.c.id,b.c.id)))continue;jobs.push([a,b])}
-  const best=new Map();let m=0;
+  const best=new Map(),scores=[];let m=0;
   await fjMap(jobs,async([a,b])=>{
-    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp1:'+[ka,kb].sort().join('|');
+    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');
     let r=(await getOne('meta',pk).catch(()=>null))?.v;
     if(!r){const x=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:x.score,pr:x.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
-    const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]),ck=fjPairKey(a.c.id,b.c.id),o=best.get(ck);
+    scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]),ck=fjPairKey(a.c.id,b.c.id),o=best.get(ck);
     if(!o||r.s>o.s)best.set(ck,{a,b,s:r.s,pr});
     prog(`Jämför bilder, par ${++m} av ${jobs.length}…`)},S);
-  return {list:[...best.values()].sort((x,y)=>y.s-x.s),photos:E0.length,pairs:jobs.length};
+  return {list:[...best.values()].sort((x,y)=>y.s-x.s),photos:E0.length,pairs:jobs.length,base:fjBase(scores)};
 }
 
 /* Rita två fiskar bredvid varandra med linjer mellan matchande punkter */
@@ -154,19 +161,19 @@ function openRecapSearch(w0,sp0){
   const fixSp=()=>{const L=W.filter(x=>x.w===S.w);if(!L.some(x=>normS(x.sp)===normS(S.sp)))S.sp=(L[0]||{}).sp||''};fixSp();
   const close=()=>{S.cancel=true;d.close()};
   const draw=()=>{
-    const ents=S.w&&S.sp?fjEntries(S.w,S.sp):[],todo=ents.filter(e=>!e.side||!e.box),ok=ents.length-todo.length,lim=fjLimits();
+    const ents=S.w&&S.sp?fjEntries(S.w,S.sp):[],todo=ents.filter(e=>!e.side||!e.box),ok=ents.length-todo.length,lim=fjLimits(S.res&&S.res.base);
     const items=S.res?S.res.list.filter(x=>x.s>=lim.maybe||S.done[fjPairKey(x.a.c.id,x.b.c.id)]):[];
     $('#fjBody').innerHTML=`<h2 id="fjTitle" tabindex="-1" autofocus>Sök återfångster</h2>
-      <p class="sub" style="margin:0 0 10px">Appen jämför fjällmönstret på alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest. Allt räknas i telefonen eller datorn, utan nät och utan kostnad. Du avgör själv vad som är samma fisk.</p>
+      <p class="sub" style="margin:0 0 10px">Appen jämför mönstret på fisken (fjäll och fläckar) i alla fångstbilder av samma art i ett vatten och visar paren som liknar varandra mest. Allt räknas i telefonen eller datorn, utan nät och utan kostnad. Du avgör själv vad som är samma fisk.</p>
       ${W.length?`<div class="scope"><select id="fjW" aria-label="Vatten">${[...new Set(W.map(x=>x.w))].map(w=>`<option${w===S.w?' selected':''}>${esc(w)}</option>`).join('')}</select><select id="fjSp" aria-label="Art">${W.filter(x=>x.w===S.w).map(x=>`<option${normS(x.sp)===normS(S.sp)?' selected':''}>${esc(x.sp)}</option>`).join('')}</select></div>
       <p class="sub" id="fjInfo">${ents.length} ${ents.length===1?'bild':'bilder'} av ${esc(S.sp.toLowerCase())} i ${esc(S.w)}. ${ok} ${ok===1?'har':'har'} ruta och sida${todo.length?`, ${todo.length} saknar`:''}.</p>
       <div class="row">${todo.length?`<button type="button" class="btn" id="fjMark">Märk bilder (${todo.length} kvar)</button>`:''}<button type="button" class="btn primary" id="fjGo"${ok<2||S.busy?' disabled':''}>${S.res?'Sök igen':'Sök'}</button>${S.busy?'<button type="button" class="btn ghost" id="fjStop">Avbryt</button>':''}</div>
       ${ok<2&&!S.busy?'<p class="sub">Minst två bilder behöver ruta och sida.</p>':''}
       <p class="sub" id="fjProg" aria-live="polite">${esc(S.prog)}</p>
       ${S.res?`<h3 class="wsub">${items.length?`${items.length} ${items.length===1?'möjlig återfångst':'möjliga återfångster'}`:'Inga par som liknar varandra tillräckligt'}</h3>
-        <p class="sub" style="margin:0 0 8px">${S.res.photos} bilder, ${S.res.pairs} jämförda par. <b>Stark</b> = minst ${lim.strong} matchande punkter, <b>möjlig</b> = ${lim.maybe}–${lim.strong-1}. ${lim.own?`Gränserna bygger på dina ${lim.n} svar.`:`Gränserna är provade på 40 bilder av gräskarp och blir dina egna när du har svarat på minst 8 par (${lim.n} hittills).`}</p>
+        <p class="sub" style="margin:0 0 8px">${S.res.photos} bilder, ${S.res.pairs} jämförda par. Olika bilder av olika fiskar får i den här sökningen oftast runt ${lim.base} matchande punkter. <b>Stark</b> = minst ${lim.strong}, <b>möjlig</b> = ${lim.maybe}–${lim.strong-1}. ${lim.own?`Gränserna bygger på dina ${lim.n} svar.`:`Gränserna är provade på gräskarp och gädda och blir dina egna när du har svarat på minst 8 par (${lim.n} hittills).`}</p>
         <div class="fjlist">${items.map((x,k)=>{const pk=fjPairKey(x.a.c.id,x.b.c.id),dn=S.done[pk],strong=x.s>=lim.strong;
-          return `<div class="fjitem" data-fji="${k}"><div class="fjhead"><span class="fjchip${strong?' strong':''}">${strong?'Stark':'Möjlig'}</span><b>${x.s} matchande punkter</b><span class="sub">${SIDE_LBL[x.a.side]} sida</span></div>
+          return `<div class="fjitem" data-fji="${k}"><div class="fjhead"><span class="fjchip${strong?' strong':''}">${strong?'Stark':'Möjlig'}</span><b>${x.s} matchande punkter</b><span class="sub">${SIDE_LBL[x.a.side]} sida</span></div>${catchDate(x.a.c,x.a.p)===catchDate(x.b.c,x.b.p)?'<p class="sub fjsame">Samma dag: kontrollera att det är fisken och inte bakgrunden som matchar.</p>':''}
             <canvas class="fjcv" data-fjcv="${k}"></canvas><div class="fjmeta"><span>${fjDesc(x.a)}</span><span>${fjDesc(x.b)}</span></div>
             ${dn?`<p class="fjdone">${esc(dn)}</p>`:`<div class="row fjbtns"><button type="button" class="btn small" data-fjcmp="${k}">Jämför</button><button type="button" class="btn small" data-fjno="${k}">Inte samma</button><button type="button" class="btn small primary" data-fjyes="${k}">Samma fisk</button></div>
             <div class="inew" data-fjnb="${k}" hidden><input data-fjname="${k}" placeholder="Namn på individen, t.ex. Stora gräsen"><button type="button" class="btn" data-fjnew="${k}">Skapa och koppla</button></div>`}</div>`}).join('')}</div>`:''}`
@@ -184,7 +191,7 @@ function openRecapSearch(w0,sp0){
       catch(e){S.prog='Något gick fel: '+e.message}
       S.busy=false;if(d.open)draw()};
     $('#fjBody').querySelectorAll('[data-fjcv]').forEach(cv=>fjDraw(cv,items[+cv.dataset.fjcv]).catch(e=>console.warn(e)));
-    const answer=async(x,same,txt)=>{const s=fjSet(),pk=fjPairKey(x.a.c.id,x.b.c.id),log=[...(s.log||[]),[x.s,same?1:0]].slice(-300),no=[...(s.no||[])];
+    const answer=async(x,same,txt)=>{const s=fjSet(),pk=fjPairKey(x.a.c.id,x.b.c.id),log=[...(s.log||[]),[x.s,same?1:0,S.res.base]].slice(-300),no=[...(s.no||[])];
       if(!same&&!no.includes(pk))no.push(pk);await fjSave({no,log});S.done[pk]=txt;draw();if(ui.tab==='indiv')renderIndivs()};
     const link=async(e,id)=>{e.c.indiv=id;e.p.updatedAt=new Date().toISOString();await put('passes',e.p)};
     $('#fjBody').querySelectorAll('[data-fjno]').forEach(b=>b.onclick=()=>answer(items[+b.dataset.fjno],false,'Sparat: inte samma fisk. Paret visas inte igen.'));
