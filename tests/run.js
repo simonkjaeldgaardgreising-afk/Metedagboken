@@ -1582,18 +1582,17 @@ const scenarios = {
     await page.click('#editSheet [data-close]'); await W(400); if (await page.$('#viewSheet:not([hidden])')) await page.goBack(); await W(300);
     await tab(page, 'stats'); await W(500);
     const s = await page.textContent('#stats');
-    check('andel landade', /50 %\s*av krokade fiskar landades/.test(s) && /2 pass/.test(s), s.match(/Landade och tappade[\s\S]{0,200}/)?.[0]);
-    check('totalt landade och pass utan tapp', /11\s*landade fiskar totalt/.test(s) && /8 av dina 11 landade fiskar är från pass utan loggade tapp/.test(s), s.match(/Landade och tappade[\s\S]{0,400}/)?.[0]);
-    check('per bete', /Boilie\s*2\s*2\s*50 %/.test(s) && /Majs\s*1\s*1\s*50 %/.test(s), s.match(/Landade av krokade[\s\S]{0,120}/)?.[0]);
+    check('andel landade: alla fångster mot alla tapp', /79 %\s*av krokade fiskar landades/.test(s) && /11\s*landade\s*3\s*tappade/.test(s) && /tappade på 2 pass/.test(s), s.match(/Landade och tappade[\s\S]{0,300}/)?.[0]);
+    check('per bete', /Boilie\s*3\s*2\s*60 %/.test(s) && /Majs\s*1\s*1\s*50 %/.test(s), s.match(/Landade av krokade[\s\S]{0,120}/)?.[0]);
     check('orsaker', /Kroken släppte\s*2/.test(s) && /Linbrott\s*1/.test(s));
     { const r = page.locator('#stats .landtab tr[data-tip]', { hasText: 'Boilie' }); await r.scrollIntoViewIfNeeded(); await W(200); await r.click(); await W(200);
       const tt = await page.textContent('.tipbox');
-      check('tryck på tabellrad visar siffrorna', !(await page.$eval('.tipbox', e => e.hidden)) && tt.includes('Boilie: 2 av 4 krokade fiskar landades'), tt); }
+      check('tryck på tabellrad visar siffrorna', !(await page.$eval('.tipbox', e => e.hidden)) && tt.includes('Boilie: 3 av 5 krokade fiskar landades'), tt); }
     if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent.includes('Landade')).scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-stat.png' }); await page.setViewportSize({ width: 1280, height: 900 }); await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent.includes('Landade')).scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/tapp-stat-dator.png' }); }
     await page.click('[data-lostby=sp]'); await W(300);
     check('byter till art', /Art\s*Landade/.test(await page.textContent('#stats')));
     await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Tappsjön"] td:first-child'); await W(500);
-    check('vattenvyn visar landade och tappade', /50 %\s*av krokade fiskar landades/.test(await page.textContent('#viewSheet')));
+    check('vattenvyn visar landade och tappade', /57 %\s*av krokade fiskar landades/.test(await page.textContent('#viewSheet')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Spö för spö och is-läge'(b, base) {

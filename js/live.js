@@ -418,8 +418,8 @@ function collectRods(){const p=E.p;
       for(const k of ['mark','bait','rig']){const i=g(k);if(!i)continue;const v=i.value.trim();if(v)s[k]=v;else delete s[k]}})});
   for(const r of p.rods||[]){if(!r.sets.length)r.sets=[{id:uid()}];const [first,...rest]=r.sets;r.sets=[first,...rest.filter(s=>s.time).sort((a,b)=>setKey(a,p).localeCompare(setKey(b,p))),...rest.filter(s=>!s.time)]}
   if(p.rods&&!p.rods.length)delete p.rods}
-/* Statistik: hur stor del av de krokade fiskarna som landas (landade / (landade + tappade)). Räknas bara på pass där
-   tappen loggats: pass med händelser från live-läget eller med minst en tappad fisk. Andras fiskar räknas inte. */
+/* Statistik: hur stor del av de krokade fiskarna som landas (landade / (landade + tappade)). Alla egna fångster mot alla
+   loggade tapp (Simon 2026-12-13). Visas när minst en tappad fisk finns. Andras fiskar räknas inte. */
 /* Statistik över sedda fiskar: bara pass där sådana loggats. Följare per bete jämförs med fångade fiskar på samma bete i samma pass. */
 function seenStatsHtml(L,sp,mini){
   const P=L.filter(p=>(p.events||[]).some(e=>e.type==='seen'));if(!P.length)return '';
@@ -445,20 +445,18 @@ function seenStatsHtml(L,sp,mini){
   const hHtml=hmx?`<h3 class="wsub" style="margin-top:12px">När fisken syntes</h3><div class="scroll"><table class="matab"><tbody>${H.map((n,i)=>n?`<tr data-tip="Kl ${String(i*4).padStart(2,'0')}–${String(i*4+4).padStart(2,'0')}: ${n} sedda" tabindex="0"><td>${String(i*4).padStart(2,'0')}–${String(i*4+4).padStart(2,'0')}</td><td class="n">${n}</td><td>${bar(n,hmx)}</td></tr>`:'').join('')}</tbody></table></div>`:'';
   return head+kHtml+bHtml+hHtml}
 function landStatsHtml(L,sp,mini){
-  const P=L.filter(p=>(p.events||[]).some(e=>['fish','run','lost'].includes(e.type)));if(!P.some(p=>p.events.some(e=>e.type==='lost')))return '';
+  L=L.filter(p=>!p.pbOnly&&!p.live);const P=L.filter(p=>(p.events||[]).some(e=>e.type==='lost'));if(!P.length)return '';
   const rigOf=(p,o)=>o.rig||(o.rod&&rodById(p,o.rod)?setAt(rodById(p,o.rod),p,o.date,o.time).rig||'':'');
   const items=[];
-  for(const p of P){for(const c of p.catches||[])if(!c.angler&&(!sp||c.species===sp))items.push({land:cnt(c),lost:0,bait:c.bait||'',rig:rigOf(p,c),rod:c.rod?rodName(p,c.rod)||'':'',sp:c.species||''});
-    for(const e of p.events)if(e.type==='lost'&&(!sp||e.species===sp||(!e.species&&p.target===sp)))items.push({land:0,lost:1,bait:e.bait||(e.rod&&rodById(p,e.rod)?setAt(rodById(p,e.rod),p,e.date,e.time).bait||'':''),rig:rigOf(p,e),rod:e.rod?rodName(p,e.rod)||'':'',sp:e.species||'',cause:e.cause||''})}
+  for(const p of L){for(const c of p.catches||[])if(!c.angler&&(!sp||c.species===sp))items.push({land:cnt(c),lost:0,bait:c.bait||'',rig:rigOf(p,c),rod:c.rod?rodName(p,c.rod)||'':'',sp:c.species||''});
+    for(const e of p.events||[])if(e.type==='lost'&&(!sp||e.species===sp||(!e.species&&p.target===sp)))items.push({land:0,lost:1,bait:e.bait||(e.rod&&rodById(p,e.rod)?setAt(rodById(p,e.rod),p,e.date,e.time).bait||'':''),rig:rigOf(p,e),rod:e.rod?rodName(p,e.rod)||'':'',sp:e.species||'',cause:e.cause||''})}
   const land=items.reduce((a,x)=>a+x.land,0),lost=items.reduce((a,x)=>a+x.lost,0);if(!lost)return '';
   const pc=(a,b)=>a+b?Math.round(a/(a+b)*100)+' %':'–';
   const causes=new Map();for(const x of items)if(x.lost)causes.set(x.cause,(causes.get(x.cause)||0)+1);
   const cl=[...causes.entries()].sort((a,b)=>b[1]-a[1]),cmx=Math.max(...cl.map(c=>c[1]));
   const cHtml=`<h3 class="wsub" style="margin-top:12px">Varför de tappades</h3><div class="scroll"><table class="matab"><tbody>${cl.map(([k,n])=>`<tr data-tip="${esc(k?LOST_CAUSES[k]||k:'Okänd orsak')}: ${n} av ${lost} tappade fiskar (${Math.round(n/lost*100)} %)" tabindex="0"><td>${esc(k?LOST_CAUSES[k]||k:'Okänd orsak')}</td><td class="n">${n}</td><td><span class="mabar"><i style="width:${Math.round(n/cmx*100)}%"></i></span></td></tr>`).join('')}</tbody></table></div>`;
-  const own=p=>(p.catches||[]).filter(c=>!c.angler&&(!sp||c.species===sp)).reduce((a,c)=>a+cnt(c),0);
-  const all=L.filter(p=>!p.pbOnly&&!p.live),allFish=all.reduce((a,p)=>a+own(p),0),outFish=allFish-land;
-  const head=`<h2 class="sec">Landade och tappade</h2><div class="kpis"><div class="kpi"><b>${pc(land,lost)}</b><span>av krokade fiskar landades (${P.length} pass med loggade tapp)</span></div><div class="kpi"><b>${land} / ${lost}</b><span>landade / tappade på de passen</span></div><div class="kpi"><b>${allFish}</b><span>landade fiskar totalt</span></div></div>
-    <p class="sub" style="margin:6px 0">Tappade fiskar finns loggade på ${P.length} pass, i live-läget eller i passet. Andelen räknas bara på de passen, eftersom det inte går att veta hur många som tappades på övriga pass.${outFish>0?` ${outFish} av dina ${allFish} landade fiskar är från pass utan loggade tapp och är inte med i andelen.`:''} Andras fiskar räknas inte.${sp?` Tappade utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
+  const head=`<h2 class="sec">Landade och tappade</h2><div class="kpis"><div class="kpi"><b>${pc(land,lost)}</b><span>av krokade fiskar landades</span></div><div class="kpi"><b>${land}</b><span>landade</span></div><div class="kpi"><b>${lost}</b><span>tappade</span></div></div>
+    <p class="sub" style="margin:6px 0">Alla dina registrerade fångster mot alla tappade fiskar du loggat, i live-läget eller i passet (tappade på ${P.length} pass). Tapp som inte loggats syns inte. Andras fiskar räknas inte.${sp?` Tappade utan art räknas som ${esc(sp)} om det var passets målart.`:''}</p>`;
   if(mini)return head+cHtml;
   const by=ui.sLostBy||'bait',key={bait:x=>x.bait,rig:x=>x.rig,rod:x=>x.rod,sp:x=>x.sp}[by],lbl={bait:'Bete',rig:'Rigg',rod:'Spö',sp:'Art'}[by];
   const G=new Map();for(const x of items){const k=key(x)||'';const o=G.get(k)||{k,land:0,lost:0};o.land+=x.land;o.lost+=x.lost;G.set(k,o)}
