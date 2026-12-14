@@ -1,6 +1,6 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-13b';
+const VERSION = '2026-12-14a';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
@@ -16,14 +16,14 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(CACHE);
     // En fil i taget: misslyckas en (tillfälligt nätfel) sparas resten ändå. addAll sparar inget alls om en enda fil fallerar.
-    await Promise.all(CORE.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
+    await Promise.all(CORE.map(u => withTimeout(c.add(new Request(u, { cache: 'reload' })), 30000).catch(() => {})));
     // Det som förra versionen sparat (kartbibliotek, typsnitt, filer som inte gick att hämta nu) följer med, så att inget försvinner vid en uppdatering
     for (const k of await caches.keys()) {
       if (!k.startsWith('metedagboken-') || k === CACHE) continue;
       const old = await caches.open(k);
       for (const req of await old.keys()) if (!(await c.match(req))) { const res = await old.match(req); if (res) await c.put(req, res).catch(() => {}); }
     }
-    await Promise.all(EXT.map(async u => { if (await c.match(u)) return; try { const res = await fetch(u, { mode: 'no-cors' }); if (res.ok || res.type === 'opaque') await c.put(u, res); } catch {} }));
+    await Promise.all(EXT.map(async u => { if (await c.match(u)) return; try { const res = await withTimeout(fetch(u, { mode: 'no-cors' }), WAIT * 3); if (res.ok || res.type === 'opaque') await c.put(u, res); } catch {} }));
     await self.skipWaiting();
   })());
 });
