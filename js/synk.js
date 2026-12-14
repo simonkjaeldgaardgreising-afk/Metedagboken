@@ -190,7 +190,7 @@ async function sync(){
     for(const x of all)if(!x.sample){const f=fin.get(x.id);if(!f||(x.updatedAt||'')>(f.updatedAt||''))fin.set(x.id,x)}
     let keep=all.filter(p=>p.sample);
     if(keep.length&&merged.some(p=>!p.deleted)){for(const x of keep)await del('passes',x.id);keep=[]}
-    all=[...fin.values(),...keep];refresh();
+    all=[...fin.values(),...keep];refresh();try{await nameIndivs()}catch(e){console.error(e)}
     ls.set('fd_last',started);ls.set('fd_lastshow',new Date().toISOString());
     syncing=false;syncMsg='';render();
     if(all.some(x=>!x.sample&&(x.updatedAt||'')>started))setTimeout(autoSync,500);

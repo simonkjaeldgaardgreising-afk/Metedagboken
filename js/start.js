@@ -212,6 +212,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
     const seeded=await getOne('meta','seeded');var existingUser=!!seeded||all.some(p=>!p.sample);
     if(!all.length&&!seeded){for(const p of samples())await put('passes',p);await put('meta',{k:'seeded',v:true});all=await getAll('passes')}
     refresh();navigator.storage?.persist?.();
+    try{await nameIndivs()}catch(e){console.error(e)}
   }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
   render();
   try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});toast('Passet du höll på med är återställt')}

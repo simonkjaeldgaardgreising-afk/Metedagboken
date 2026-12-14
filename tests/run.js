@@ -734,6 +734,35 @@ const scenarios = {
     check('riktmärket och bilden synkas', !!mk && mk.name === 'Vänstra eken' && [...drive.files.values()].some(f => f.name.includes(mk.photos[0])), mk);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Automatiska namn på individer'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    // Namnlösa individer (äldre data) får namn vid start, ett egnamn som ser ut som "Gräskarp 4" krockar inte
+    await page.evaluate(async () => { const t = '2026-01-01T00:00:00.000Z';
+      for (const r of [{ id: 'i1', kind: 'indiv', name: '', species: 'Gräskarp', water: 'A', createdAt: '2026-01-01' }, { id: 'i2', kind: 'indiv', name: 'gräskarp 4', species: 'Spegelkarp', water: 'A', createdAt: '2026-01-02' }, { id: 'i3', kind: 'indiv', species: 'Gräskarp', water: 'A', createdAt: '2026-01-03' }, { id: 'i4', kind: 'indiv', name: ' ', species: '', water: 'A', createdAt: '2026-01-04' }]) await put('passes', { ...r, updatedAt: t }); });
+    await page.reload(); await W(1200);
+    const nm = () => page.evaluate(() => Object.fromEntries(indivs.map(i => [i.id, i.name])));
+    let n = await nm();
+    check('namnlösa får namn vid start', n.i1 === 'Gräskarp 5' && n.i3 === 'Gräskarp 6' && n.i2 === 'gräskarp 4' && n.i4 === 'Fisk 1', n);
+    // Ny individ utan namn från fångstformuläret
+    await page.click('#newBtn'); await page.fill('#e_water', 'A'); await page.fill('#e_date', '2026-06-01');
+    await page.click('#eAddCatch'); await page.fill('.catchrow [data-k=species]', 'Gräskarp'); await page.fill('.catchrow [data-k=weight]', '9');
+    await page.click('[data-indpick]'); await W(200);
+    check('förslaget syns i fältet', (await page.getAttribute('#indNewName', 'placeholder')).includes('Gräskarp 7'));
+    await page.click('#indNew'); await W(300);
+    check('ny individ utan namn blir Gräskarp 7', (await page.textContent('[data-indpick]')).includes('Gräskarp 7'));
+    await page.click('#eSave'); await W(900); if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    // Ta bort Gräskarp 6: numren byts inte om
+    await page.evaluate(async () => { const i = indivs.find(x => x.id === 'i3'); await put('passes', { id: i.id, deleted: true, updatedAt: new Date().toISOString() }); all = await getAll('passes'); refresh(); });
+    n = await nm(); check('numret står kvar när en annan tas bort', Object.values(n).includes('Gräskarp 7') && Object.values(n).includes('Gräskarp 5'), n);
+    // Byt namn och töm namnet igen
+    await tab(page, 'indiv'); await W(300);
+    await page.click('[data-iv="i1"]'); await W(300);
+    await page.click('#ivEdit'); await page.fill('#ivName', 'Stora gräsen'); await page.click('#ivSave'); await W(300);
+    check('namnet kan bytas', (await nm()).i1 === 'Stora gräsen');
+    await page.click('#ivEdit'); await page.fill('#ivName', ''); await page.click('#ivSave'); await W(300);
+    check('tomt namn ger nästa lediga nummer', (await nm()).i1 === 'Gräskarp 8', await nm());
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Individer, återfångster och AI-jämförelse'(b, base) {
     const drive = createDrive();
     const { ctx, page } = await newApp(b, base, drive, { import: false });

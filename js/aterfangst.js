@@ -184,7 +184,7 @@ function openRecapSearch(w0,sp0){
             <canvas class="fjcv" data-fjcv="${k}"></canvas><div class="fjmeta"><span>${fjDesc(x.a)}</span><span>${fjDesc(x.b)}</span></div>
             ${miss?`<p class="sub fjsnote">${miss} ${miss===1?'bild':'bilder'} av de här fångsterna saknar ruta eller sida och är inte jämförda. Märk dem för att kunna byta sida.</p>`:''}
             ${dn?`<p class="fjdone">${esc(dn)}</p>`:`<div class="row fjbtns"><button type="button" class="btn small" data-fjcmp="${k}">Jämför</button><button type="button" class="btn small" data-fjno="${k}">Inte samma</button><button type="button" class="btn small primary" data-fjyes="${k}">Samma fisk</button></div>
-            <div class="inew" data-fjnb="${k}" hidden><input data-fjname="${k}" placeholder="Namn på individen, t.ex. Stora gräsen"><button type="button" class="btn" data-fjnew="${k}">Skapa och koppla</button></div>`}</div>`}).join('')}</div>`:''}`
+            <div class="inew" data-fjnb="${k}" hidden><input data-fjname="${k}" placeholder="Namn, eller tomt för ${esc(autoIndivName(x.a.c.species))}"><button type="button" class="btn" data-fjnew="${k}">Skapa och koppla</button></div>`}</div>`}).join('')}</div>`:''}`
       :'<p class="sub">Det finns inga vatten med minst två fångster med bild av samma art ännu.</p>'}
       <div class="row wbtns"><button type="button" class="btn primary" id="fjClose">Stäng</button></div>`;
     $('#fjClose').onclick=close;
@@ -216,8 +216,8 @@ function openRecapSearch(w0,sp0){
       if(ia&&ib&&ia!==ib){if(!confirm(`Slå ihop ${indivName(ib)} med ${indivName(ia)}? Alla fångster flyttas till ${indivName(ia)}.`))return;const nm=indivName(ia);await mergeIndiv(ib,ia);refresh();autoSync();return answer(x,true,`Ihopslagen till ${nm}.`)}
       if(ia||ib){const id=ia||ib,e=ia?x.b:x.a;await link(e,id);refresh();autoSync();toast(`Kopplad till ${indivName(id)}`);return answer(x,true,`Kopplad till ${indivName(id)}.`)}
       const nb=$(`[data-fjnb="${b.dataset.fjyes}"]`);nb.hidden=false;nb.querySelector('input').focus()});
-    $('#fjBody').querySelectorAll('[data-fjnew]').forEach(b=>b.onclick=async()=>{const x=items[+b.dataset.fjnew],n=$(`[data-fjname="${b.dataset.fjnew}"]`).value.trim();
-      if(!n){toast('Skriv ett namn på individen');return}const rec=await newIndiv(n,x.a.c,x.a.p);await link(x.a,rec.id);await link(x.b,rec.id);refresh();autoSync();toast(`${n} skapad`);answer(x,true,`Ny individ: ${n}.`)});
+    $('#fjBody').querySelectorAll('[data-fjnew]').forEach(b=>b.onclick=async()=>{const x=items[+b.dataset.fjnew],n0=$(`[data-fjname="${b.dataset.fjnew}"]`).value;
+      const rec=await newIndiv(n0,x.a.c,x.a.p),n=rec.name;await link(x.a,rec.id);await link(x.b,rec.id);refresh();autoSync();toast(`${n} skapad`);answer(x,true,`Ny individ: ${n}.`)});
   };
   draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
 }

@@ -15,7 +15,15 @@ function indivStats(id){const L=indivCatches(id),ws=L.filter(x=>x.c.weight!=null
   let perYear=null;if(ws.length>=2){const a=ws[0],b=ws[ws.length-1];const yrs=(new Date(b.d)-new Date(a.d))/31557600000;if(yrs>=.5)perYear=(b.c.weight-a.c.weight)/yrs}
   return {L,n:L.length,first,last,big,lastW:ws.length?ws[ws.length-1].c.weight:null,perYear}}
 async function saveRec(rec){rec.updatedAt=new Date().toISOString();await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();autoSync()}
-async function newIndiv(name,c,p){const rec={id:uid(),kind:'indiv',name:name.trim(),species:baseName(c.species||''),water:p.water||'',notes:'',createdAt:new Date().toISOString()};await saveRec(rec);return rec}
+/* Automatiskt namn när man inte skriver något: "<Art> <nummer>", t.ex. "Gräskarp 3". Numret är ett mer än det högsta
+   som redan finns i ett namn av typen "<Art> <tal>" (även egna namn och andra arter), så det krockar aldrig. Namnet sparas
+   och står kvar, och kan bytas ut som vilket namn som helst. */
+function autoIndivName(sp,skip){const b=baseName(sp||'')||'Fisk',art=b.charAt(0).toUpperCase()+b.slice(1),re=new RegExp('^'+art.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s+(\\d+)$','i');
+  let mx=0;for(const i of indivs){if(i.id===skip)continue;const m=re.exec((i.name||'').trim());if(m)mx=Math.max(mx,+m[1])}return art+' '+(mx+1)}
+/* Individer utan namn (äldre data, synk) får ett automatiskt namn, i den ordning de skapades */
+async function nameIndivs(){const L=indivs.filter(i=>!(i.name||'').trim()).sort((a,b)=>(a.createdAt||'').localeCompare(b.createdAt||''));
+  for(const i of L){i.name=autoIndivName(i.species,i.id);await saveRec(i)}return L.length}
+async function newIndiv(name,c,p){name=(name||'').trim()||autoIndivName(c.species);const rec={id:uid(),kind:'indiv',name,species:baseName(c.species||''),water:p.water||'',notes:'',createdAt:new Date().toISOString()};await saveRec(rec);return rec}
 /* Kandidater: samma art, helst samma vatten, ordnade efter hur rimlig vikten är och hur nyligen fisken fångades */
 function indivCandidates(c,p){
   const sp=baseName(c.species||'').toLowerCase();
@@ -45,12 +53,12 @@ function openIndPick(c,p,done){
         return `<div class="icand${c.indiv===i.id?' sel':''}">${photoTile(ph)}<div class="icinfo"><b>${esc(i.name)}</b>${sameW?'':` <span class="sub">· ${esc(i.water||'')}</span>`}<br><span class="sub">${st.n} ${st.n===1?'fångst':'fångster'}${st.last?' · senast '+esc(st.last.d)+(st.lastW!=null?', '+fmt(st.lastW,3)+' kg':''):''}</span>${wChange(c,st)}
           ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}</div>
           <div class="icbtns">${myPh.length&&ph?`<button type="button" class="btn small" data-icmp="${esc(i.id)}">Jämför</button>`:''}<button type="button" class="btn small primary" data-ipick="${esc(i.id)}">${c.indiv===i.id?'Vald':'Välj'}</button></div></div>`}).join('')}</div>
-      <div class="inew"><input id="indNewName" placeholder="Namn på ny individ, t.ex. Stora spegeln" value=""><button type="button" class="btn" id="indNew">+ Ny individ</button></div>
+      <div class="inew"><input id="indNewName" placeholder="Namn, eller tomt för ${esc(autoIndivName(c.species))}" value=""><button type="button" class="btn" id="indNew">+ Ny individ</button></div>
       <div class="row wbtns">${c.indiv?'<button type="button" class="btn" id="indNone">Ta bort koppling</button>':''}<button type="button" class="btn primary" id="indClose">Stäng</button></div>`;
     hydrateImgs($('#indBody'));
     $('#indClose').onclick=()=>{d.close();done(undefined)};
     if($('#indNone'))$('#indNone').onclick=()=>{d.close();done(null)};
-    $('#indNew').onclick=async()=>{const n=$('#indNewName').value.trim();if(!n){toast('Skriv ett namn på individen');$('#indNewName').focus();return}const rec=await newIndiv(n,c,p);d.close();toast(`${n} skapad`);done(rec.id)};
+    $('#indNew').onclick=async()=>{const rec=await newIndiv($('#indNewName').value,c,p);d.close();toast(`${rec.name} skapad`);done(rec.id)};
     $('#indBody').querySelectorAll('[data-ipick]').forEach(b=>b.onclick=()=>{d.close();done(b.dataset.ipick)});
     $('#indBody').querySelectorAll('[data-icmp]').forEach(b=>b.onclick=()=>{const m=aiFor(b.dataset.icmp);openCompare(myPh,indivPhotos(b.dataset.icmp,myPh[0]?.side),{title:indivName(b.dataset.icmp),regions:m&&m.regions,onPick:()=>{d.close();done(b.dataset.icmp)}})});
     if($('#indAI'))$('#indAI').onclick=async()=>{const btn=$('#indAI');btn.disabled=true;$('#aiStatus').textContent='Claude analyserar bilderna, det kan ta en halv minut…';
@@ -306,8 +314,8 @@ function openIndView(id){
         const hits=r.matches.filter(m=>m.verdict!=='olik').length;RS.note=(hits?`${hits} ${hits===1?'möjlig träff':'möjliga träffar'}. `:'Inga troliga träffar bland dessa. ')+r.note;draw();$('#ivAI')?.scrollIntoView({block:'start'})}
       catch(e){$('#ivAI').disabled=false;$('#ivAiSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
     $('#ivBody').querySelectorAll('[data-ivp]').forEach(r=>r.onclick=()=>{d.close();openView(r.dataset.ivp)});
-    $('#ivEdit').onclick=()=>{$('#ivBody').insertAdjacentHTML('afterbegin',`<div class="ivform"><label>Namn<input id="ivName" value="${esc(i.name)}"></label><label>Kännetecken<textarea id="ivNotes" rows="3" placeholder="T.ex. tre stora fjäll vid ryggfenan, hack i stjärtfenan">${esc(i.notes||'')}</textarea></label><div class="row"><button type="button" class="btn primary" id="ivSave">Spara</button></div></div>`);$('#ivEdit').remove();
-      $('#ivSave').onclick=async()=>{const n=$('#ivName').value.trim();if(!n){toast('Namnet kan inte vara tomt');return}i.name=n;i.notes=$('#ivNotes').value.trim();await saveRec(i);draw();if(ui.tab==='indiv')renderIndivs()}};
+    $('#ivEdit').onclick=()=>{$('#ivBody').insertAdjacentHTML('afterbegin',`<div class="ivform"><label>Namn<input id="ivName" value="${esc(i.name)}" placeholder="Tomt ger ${esc(autoIndivName(i.species,i.id))}"></label><label>Kännetecken<textarea id="ivNotes" rows="3" placeholder="T.ex. tre stora fjäll vid ryggfenan, hack i stjärtfenan">${esc(i.notes||'')}</textarea></label><div class="row"><button type="button" class="btn primary" id="ivSave">Spara</button></div></div>`);$('#ivEdit').remove();
+      $('#ivSave').onclick=async()=>{const n=$('#ivName').value.trim()||autoIndivName(i.species,i.id);i.name=n;i.notes=$('#ivNotes').value.trim();await saveRec(i);draw();if(ui.tab==='indiv')renderIndivs()}};
     $('#ivDel').onclick=async()=>{if(!confirm(`Ta bort ${i.name}? Fångsterna finns kvar men kopplas loss från individen.`))return;const now=new Date().toISOString();
       for(const p of passes)if((p.catches||[]).some(c=>c.indiv===id)){for(const c of p.catches)if(c.indiv===id)delete c.indiv;p.updatedAt=now;await put('passes',p)}
       const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t);refresh();d.close();autoSync();render();toast('Individen togs bort')};
