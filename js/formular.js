@@ -737,6 +737,39 @@ function openCheck(){const d=$('#wiDlg'),L=checkItems();wiState=null;
   d.querySelectorAll('[data-chkfix]').forEach(b=>b.onclick=()=>{const x=L[+b.dataset.chkfix];d.close();openEdit(x.p);if(E)E.fromChk=true;
     if(x.c)setTimeout(()=>{const r=document.querySelector(`.catchrow[data-id="${x.c.id}"]`);if(r){r.scrollIntoView({block:'center'});r.querySelector('[data-k=weight]')?.focus()}},200)});
   if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
+/* Pass utan tider: start- eller sluttid saknas, så timmar och fisk per 10 h inte kan räknas.
+   Ledtrådar (klockslag på fiskar, händelser och bilder) visas, men tiderna fylls bara i när man själv trycker
+   och sparas när man trycker Spara. Inget gissas. "Vet inte" sparas per enhet i fd_ntskip. */
+const ntSkip=()=>{try{return new Set(JSON.parse(ls.get('fd_ntskip')||'[]'))}catch{return new Set()}};
+function noTimeItems(yr){const sk=ntSkip();
+  return passes.filter(p=>!p.sample&&!p.pbOnly&&!p.live&&p.date&&(!p.start||!p.end)&&!sk.has(p.id)&&(!yr||p.date.startsWith(String(yr))||(p.dateEnd||'').startsWith(String(yr))))
+    .sort((a,b)=>b.date.localeCompare(a.date))}
+function ntClues(p){const L=[],add=(d,t,s)=>{if(d&&/^\d\d:\d\d/.test(t||''))L.push({d,t:t.slice(0,5),s})};
+  for(const c of p.catches||[])add(catchDate(c,p),c.time,c.species?baseName(c.species).toLowerCase():'fisk');
+  for(const e of p.events||[])add(e.date||p.date,e.time,'händelse');
+  for(const v of Object.values(p.phInfo||{})){const m=/^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)/.exec(v&&v.date||'');if(m)add(m[1],m[2],'bild')}
+  L.sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+  const first=L.find(x=>x.d===p.date)||null,last=[...L].reverse().find(x=>x.d===(p.dateEnd||p.date))||null;
+  return {L,first,last}}
+function openNoTimes(yr,done){const d=$('#wiDlg');wiState=null;
+  const draw=()=>{const L=noTimeItems(yr);
+    $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Pass utan tider${yr?' '+esc(String(yr)):''}</h2>
+      <p class="sub">Timmar vid vattnet och fisk per 10 h kan bara räknas på pass med både start- och sluttid. Klockslagen på fiskar, händelser och bilder visas som ledtrådar: passet började senast vid första och slutade tidigast vid sista. Knapparna fyller bara i fältet, och inget sparas förrän du trycker Spara.</p>
+      ${L.length?L.slice(0,60).map(p=>{const C=ntClues(p),fl=C.L.length?`Klockslag i passet: ${C.L.length>1?`${esc(C.L[0].t)}${C.L[0].d!==C.L[C.L.length-1].d?' ('+esc(shortDate(C.L[0].d))+')':''} till ${esc(C.L[C.L.length-1].t)}${C.L[0].d!==C.L[C.L.length-1].d?' ('+esc(shortDate(C.L[C.L.length-1].d))+')':''}`:esc(C.L[0].t)} (${[...new Set(C.L.map(x=>x.s))].slice(0,3).map(esc).join(', ')})`:'Inga klockslag i passet.';
+        return `<div class="chkrow ntrow" data-ntid="${esc(p.id)}"><div><b>${esc(shortDate(p.date))}${p.dateEnd&&p.dateEnd>p.date?' – '+esc(shortDate(p.dateEnd)):''} · ${esc(p.water||'')}${p.spot?' · '+esc(p.spot):''}</b>
+          <p class="sub">${fl}</p>
+          <div class="row nttimes"><label>Start<input type="time" data-nt="start" value="${esc(p.start||'')}"></label><label>Slut<input type="time" data-nt="end" value="${esc(p.end||'')}"></label>
+          ${!p.start&&C.first?`<button type="button" class="btn small" data-ntfill="start" data-v="${esc(C.first.t)}">Start ${esc(C.first.t)}</button>`:''}${!p.end&&C.last?`<button type="button" class="btn small" data-ntfill="end" data-v="${esc(C.last.t)}">Slut ${esc(C.last.t)}</button>`:''}</div></div>
+          <div class="row"><button type="button" class="btn small" data-ntskip>Vet inte</button><button type="button" class="btn small primary" data-ntsave>Spara</button></div></div>`}).join('')+(L.length>60?`<p class="sub">Visar 60 av ${L.length}. Spara några så visas fler.</p>`:'')
+        :'<p>Alla pass har start- och sluttid.</p>'}
+      <div class="row wbtns"><button type="button" class="btn" id="ntClose">Stäng</button></div>`;
+    $('#ntClose').onclick=()=>{d.close();render();if(done)done()};
+    d.querySelectorAll('.ntrow').forEach(r=>{const p=passes.find(x=>x.id===r.dataset.ntid),s=r.querySelector('[data-nt=start]'),e=r.querySelector('[data-nt=end]');
+      r.querySelectorAll('[data-ntfill]').forEach(f=>f.onclick=()=>{const i=f.dataset.ntfill==='start'?s:e;i.value=f.dataset.v;i.focus()});
+      r.querySelector('[data-ntskip]').onclick=()=>{const k=ntSkip();k.add(p.id);ls.set('fd_ntskip',JSON.stringify([...k]));draw()};
+      r.querySelector('[data-ntsave]').onclick=async()=>{const rec=all.find(x=>x.id===p.id);if(!rec)return;rec.start=s.value;rec.end=e.value;await saveRec(rec);draw();toast(s.value&&e.value?'Tiderna sparade':'Sparat. En tid saknas fortfarande.')}});
+  };
+  draw();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}
 function weightWarn(sp,w,l){const s=(sp||'').trim().toLowerCase();
   if(w!=null&&w>=100)return `${fmt(w,3)} kg är mycket. Vikten skrivs i kilo: ${fmt(w,0)} g är ${fmt(w/1000,3)} kg.`;
   if(l!=null&&l>=250)return `${fmt(l)} cm är mycket. Längden skrivs i cm: ${fmt(l,0)} mm är ${fmt(l/10,1)} cm.`;

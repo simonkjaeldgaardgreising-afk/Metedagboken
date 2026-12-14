@@ -1022,6 +1022,43 @@ const scenarios = {
     check('inga sidfel', page.errors.length === 0, page.errors);
     await page.context().close();
   },
+  async 'Pass utan tider'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    const Y = new Date().getFullYear();
+    await page.evaluate(async Y => {
+      const t = new Date().toISOString();
+      for (const p of all) await del('passes', p.id);
+      await put('passes', { id: 'n1', date: `${Y}-06-10`, dateEnd: `${Y}-06-12`, water: 'Sjön', start: '', end: '', photos: [], phInfo: { x: { date: `${Y}-06-10 07:55` } },
+        catches: [{ id: 'c1', species: 'Karp', weight: 10, count: 1, time: '09:15' }, { id: 'c2', species: 'Karp', weight: 11, count: 1, time: '16:40', date: `${Y}-06-12` }, { id: 'c3', species: 'Brax', weight: 2, count: 1, time: '22:00', date: `${Y}-06-11` }], updatedAt: t });
+      await put('passes', { id: 'n2', date: `${Y}-07-01`, water: 'Ån', start: '06:00', end: '', photos: [], catches: [], updatedAt: t });
+      await put('passes', { id: 'n3', date: `${Y}-08-01`, water: 'Ån', start: '06:00', end: '12:00', photos: [], catches: [], updatedAt: t });
+      all = await getAll('passes'); refresh();
+    }, Y);
+    await tab(page, 'stats'); await W(300);
+    check('notis i statistiken', (await page.textContent('.ntnote')).includes('2 pass saknar'));
+    await page.click('#ntOpen'); await W(300);
+    check('två pass i listan', (await page.$$('#wiDlg .ntrow')).length === 2);
+    const r1 = '#wiDlg .ntrow[data-ntid="n1"]';
+    check('ledtrådar från bilder och fiskar', (await page.textContent(r1)).includes('07:55') && (await page.textContent(r1)).includes('16:40'));
+    check('inget ifyllt utan tryck', (await page.inputValue(r1 + ' [data-nt=start]')) === '' && (await page.inputValue(r1 + ' [data-nt=end]')) === '');
+    await page.click(r1 + ' [data-ntfill=start]'); await page.click(r1 + ' [data-ntfill=end]'); await W(100);
+    check('fyll i tar första klockslag första dagen och sista sista dagen', (await page.inputValue(r1 + ' [data-nt=start]')) === '07:55' && (await page.inputValue(r1 + ' [data-nt=end]')) === '16:40');
+    await page.fill(r1 + ' [data-nt=start]', '07:30');
+    await page.click(r1 + ' [data-ntsave]'); await W(300);
+    check('sparat', await page.evaluate(() => { const p = all.find(x => x.id === 'n1'); return p.start === '07:30' && p.end === '16:40'; }) && (await page.$$('#wiDlg .ntrow')).length === 1);
+    await page.click('#wiDlg .ntrow [data-ntskip]'); await W(200);
+    check('vet inte döljer passet', (await page.$$('#wiDlg .ntrow')).length === 0 && (await page.textContent('#wiBody')).includes('Alla pass har'));
+    await page.click('#ntClose'); await W(300);
+    check('notisen borta', !(await page.$('.ntnote')));
+    await page.evaluate(async Y => { await put('passes', { id: 'n4', date: `${Y}-09-01`, water: 'Ån', photos: [], catches: [], updatedAt: 'x' }); all = await getAll('passes'); refresh(); openReport(Y); }, Y); await W(300);
+    check('knapp i bokslutet', (await page.textContent('#rpNt')).includes('1 pass'));
+    await page.click('#rpNt'); await W(300);
+    check('listan öppnas över bokslutet', (await page.$$('#wiDlg[open] .ntrow')).length === 1);
+    await page.fill('#wiDlg [data-nt=start]', '10:00'); await page.fill('#wiDlg [data-nt=end]', '14:00'); await page.click('#wiDlg [data-ntsave]'); await W(300); await page.click('#ntClose'); await W(300);
+    check('bokslutet uppdateras', !(await page.$('#rpNt')) && (await page.textContent('.rpnote')).includes('3 av 4'), await page.textContent('.rpnote'));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
   async 'Individens historia'(b, base) {
     const { page } = await newApp(b, base, null, { import: false });
     // Tre fångster av samma fisk: bilder från båda sidorna, swim med position, etiketter. Datumen räknas från idag.

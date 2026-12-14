@@ -51,6 +51,7 @@ function renderStats(){
     <div class="kpi"><b>${kg.length?fmt(kg.reduce((s,c)=>s+c.weight,0)/kg.length,2)+' kg':'–'}</b><span>snittvikt</span></div>
   </div>
   ${(()=>{const n=checkItems().length;return n?`<div class="notice chknote"><span>${n===1?'1 värde ser felskrivet ut':n+' värden ser felskrivna ut'} och kan ge konstig statistik, till exempel en vikt i gram eller ett pass som räcker i månader.</span><button class="btn small" id="chkOpen">Visa och rätta</button></div>`:''})()}
+  ${(()=>{const n=noTimeItems().length;return n?`<div class="notice ntnote"><span>${n===1?'1 pass saknar':n+' pass saknar'} start- eller sluttid, så timmar och fisk per 10 h räknas inte på ${n===1?'det':'dem'}.</span><button class="btn small" id="ntOpen">Fyll i tider</button></div>`:''})()}
   ${noPos.length?`<div class="notice"><span>${noPos.length} vattendrag saknar position, så deras pass får inget väder: ${esc(noPos.slice(0,6).join(', '))}${noPos.length>6?' m.fl.':''}.</span><button class="btn small" id="goPos">Sätt positioner</button></div>`:''}
   ${missing.length?`<div class="notice"><span>${missing.length} pass har plats men saknar väder. Statistik och prognos blir bättre med väder på alla pass.</span><button class="btn small" id="fillWx">Hämta väder för alla</button></div>`:''}
   <h2 class="sec">Vad ger fisk?</h2>
@@ -77,7 +78,7 @@ function renderStats(){
   const fb=$('#fillWx');if(fb)fb.onclick=()=>fillWeather(missing,fb);
   const bc=$('#baitClean');if(bc)bc.onclick=()=>openBaitClean();
   const gp=$('#goPos');if(gp)gp.onclick=()=>setTab('vatten');
-  const co=$('#chkOpen');if(co)co.onclick=openCheck;
+  const co=$('#chkOpen');if(co)co.onclick=openCheck;const nto=$('#ntOpen');if(nto)nto.onclick=()=>openNoTimes();
 }
 /* Siffrorna bakom en stapel: [data-tip] visar en liten ruta när musen är över (dator) eller vid tryck (mobil) */
 const tipBox=(()=>{let el=null,cur=null;
@@ -1020,7 +1021,7 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
       <button type="button" class="btn small" id="rpPrint">🖨 Skriv ut / PDF</button><button type="button" class="btn small" id="rpStory">▶ Wrapped</button><button type="button" class="btn small" id="rpClose" aria-label="Stäng">✕ Stäng</button></div></div>
   ${!A.ps.length?`<div class="empty">Inga pass ${y}.</div>`:`
   <section><h3>Året i siffror</h3><div class="rptw"><table class="rpt rpkpi"><thead><tr><th></th><th>${y}</th>${B?`<th>${esc(bl)}</th><th>Skillnad</th>`:''}</tr></thead><tbody>${kpis}</tbody></table></div>
-    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}${B?`, ${B.timed} av ${B.ps.length} ${bn>1?'tidigare':'i '+esc(bl)}`:''}). De jämförs bara när minst 80 % av passen har tider. Lägg till tider i passen så blir siffrorna kompletta. Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}</p></section>
+    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}${B?`, ${B.timed} av ${B.ps.length} ${bn>1?'tidigare':'i '+esc(bl)}`:''}). De jämförs bara när minst 80 % av passen har tider. Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}${noTimeItems(y).length?` <button type="button" class="btn small" id="rpNt">Fyll i tider (${noTimeItems(y).length} pass)</button>`:''}</p></section>
   ${A.fish?`<section><h3>Månad för månad</h3>${B?`<div class="rplg"><span><i class="rpa"></i>${y}</span><span><i class="rpb"></i>${esc(bl)}</span></div>`:''}${rapMonSvg(A,B)}</section>`:''}
   ${goals?`<section><h3>Årets mål</h3><ul class="rpgoals">${goals}</ul></section>`:''}
   <section><h3>Per vatten</h3><div class="rptw"><table class="rpt"><thead><tr><th>Vatten</th><th>Pass</th><th>Tim</th><th>Fisk</th><th>/10 h</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th></tr></thead><tbody>${wrows}</tbody></table></div></section>
@@ -1048,6 +1049,7 @@ function openReport(yr){
     el.querySelector('#rpPrint').onclick=()=>window.print();
     el.querySelector('#rpStory').onclick=()=>{close();openYearStory(st.y)};
     el.querySelector('#rpClose').onclick=close;
+    const nt=el.querySelector('#rpNt');if(nt)nt.onclick=()=>openNoTimes(st.y,draw);
     el.querySelectorAll('[data-rpind]').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.dataset.rpind;close();setTimeout(()=>openIndView(id),0)});
     ov.scrollTop=0;};
   draw();ov.querySelector('#rpTitle').focus({preventScroll:true});

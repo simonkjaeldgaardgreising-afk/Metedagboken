@@ -1115,3 +1115,6 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 @media print{html.rapping{color-scheme:light}}
 .rpsub{font-size:12px;font-weight:400;color:var(--mute)}
 .rpt td .rpsub{white-space:normal}@media(max-width:560px){.rpt td .rpsub{font-size:11px}}
+.ntrow{display:block}.ntrow>.row:last-child{justify-content:flex-end;margin-top:6px;gap:6px}
+.nttimes{display:flex;flex-wrap:wrap;align-items:end;gap:6px 8px;margin-top:6px}.nttimes label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);flex:0 0 auto}.nttimes input{width:8.5em;min-height:38px}
+@media print{.rpnote .btn{display:none}}
