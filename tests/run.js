@@ -997,11 +997,13 @@ const scenarios = {
     await tab(page, 'stats'); await W(300);
     check('knapp Bokslut i statistiken', await page.isVisible('#yrRap'));
     await page.evaluate(Y => openReport(Y), Y); await W(300);
-    const kpi = async l => page.$eval('.rpkpi', (t, l) => { const r = [...t.querySelectorAll('tr')].find(r => r.querySelector('th').textContent === l); return [...r.querySelectorAll('td')].map(d => d.textContent.trim()); }, l);
+    const kpi = async l => page.$eval('.rpkpi', (t, l) => { const r = [...t.querySelectorAll('tr')].find(r => r.querySelector('th').textContent.startsWith(l)); return [...r.querySelectorAll('td')].map(d => d.textContent.trim()); }, l);
     check('rubrik och jämförelse', (await page.textContent('#rpTitle')).includes(`jämfört med ${Y - 1}`));
     check('pass mot förra året', (await kpi('Pass')).join('|') === `3|2|+1`, await kpi('Pass'));
     check('sällskapets fisk räknas inte', (await kpi('Fiskar')).join('|') === `3|1|+2`, await kpi('Fiskar'));
-    check('fisk per 10 h bara på pass med tider', (await kpi('Fisk per 10 h')).join('|') === '2|0,5|+1,5' || (await kpi('Fisk per 10 h'))[0] === '2,0', await kpi('Fisk per 10 h'));
+    check('fisk per 10 h bara på pass med tider, ingen jämförelse när för få har tider', (await kpi('Fisk per 10 h')).join('|') === '22 av 3 pass|0,5|–', await kpi('Fisk per 10 h'));
+    check('timmar anger hur många pass som har tider', (await kpi('Timmar vid vattnet')).join('|') === '102 av 3 pass|20|–', await kpi('Timmar vid vattnet'));
+    check('största visar art och datum per år', (await kpi('Största')).join('|') === '12,25 kgKarp12 jun|9,5 kgKarp10 jun|+2,75 kg', await kpi('Största'));
     check('blankpass i procentenheter', (await kpi('Blankpass')).join('|') === '33 %|50 %|−17 %-enh', await kpi('Blankpass'));
     check('mål klart och inte nått', (await page.$$('.rpgoal.ok')).length === 1 && (await page.textContent('.rpgoals')).includes('Närmast: Karp 12,25 kg'));
     check('per vatten', /Sjön\s*1\s*5\s*2/.test(await page.textContent('.rap section:nth-of-type(4)')), await page.textContent('.rap section:nth-of-type(4)'));
@@ -1011,6 +1013,8 @@ const scenarios = {
     check('ingen jämförelse', (await kpi('Pass')).length === 1 && !(await page.$('.rplg')));
     await page.selectOption('#rpYear', String(Y - 1)); await W(200);
     check('byt år', (await page.textContent('#rpTitle')).trim() === String(Y - 1) && (await kpi('Pass'))[0] === '2');
+    check('fisk räknas efter fångstdatum', await page.evaluate(async Y => { await put('passes', { id: 'r6', date: `${Y - 1}-12-30`, water: 'Ån', photos: [], catches: [{ id: 'k6', species: 'Gädda', weight: 30, count: 1, date: `${Y - 2}-12-30` }], updatedAt: 'x' }); all = await getAll('passes'); refresh();
+      return rapStats([Y - 1]).big.c.weight === 9.5 && rapStats([Y - 2]).big.c.weight === 30; }, Y));
     await page.goBack(); await W(300);
     check('bakåt stänger', !(await page.$('.rapov')));
     await page.evaluate(Y => openReport(Y), Y); await W(200); await page.click('#rpStory'); await W(400);

@@ -946,8 +946,9 @@ const rapOwn=c=>c.species&&!c.angler;
 const rapYears=()=>[...new Set(passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date).map(p=>p.date.slice(0,4)))].sort();
 function rapStats(ys){ys=ys.map(String);
   const inY=d=>ys.some(y=>d.startsWith(y));
-  const ps=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date&&inY(p.date));
-  const cs=ps.flatMap(p=>(p.catches||[]).filter(rapOwn).map(c=>({c,p,d:catchDate(c,p)})));
+  const P=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date),ps=P.filter(p=>inY(p.date));
+  /* fiskarna räknas efter fångstdatum (inte passets), så att en fisk aldrig hamnar på fel år */
+  const cs=P.flatMap(p=>(p.catches||[]).filter(rapOwn).map(c=>({c,p,d:catchDate(c,p)}))).filter(x=>inY(x.d));
   const own=p=>(p.catches||[]).filter(rapOwn);
   const timed=ps.filter(p=>p.start&&p.end);
   const days=new Set();for(const p of ps)for(const d of passDays(p))if(inY(d))days.add(d);
@@ -981,10 +982,15 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
     return `<tr><th>${l}</th><td><b>${f(a,dec)}</b></td>${B?`<td>${f(b,bdec)}</td><td>${rapDelta(a,b,Math.max(dec,bdec),unit===' %'?' %-enh':unit,inv)}</td>`:''}</tr>`};
   const cnt1=(l,a,b)=>kp(l,a,B?b/bn:null,0,'',false,bd(0));
   const pa=rapPer10(A.fishT,A.hrs),pb=B&&rapPer10(B.fishT,B.hrs);
-  const kpis=`${cnt1('Pass',A.ps.length,B&&B.ps.length)}${cnt1('Timmar vid vattnet',Math.round(A.hrs),B&&B.hrs)}${cnt1('Dagar vid vattnet',A.days,B&&B.days)}${cnt1('Fiskar',A.fish,B&&B.fish)}
-    ${kp('Fisk per 10 h',pa,pb,1)}${kp('Blankpass',A.ps.length?A.blank/A.ps.length*100:null,B&&B.ps.length?B.blank/B.ps.length*100:null,0,' %',true)}
+  /* timmar finns bara för pass med start- och sluttid; jämför bara när nästan alla pass har tider (gissar aldrig) */
+  const cov=S=>S&&S.ps.length?S.timed/S.ps.length:0,full=x=>x>=.8,okCmp=full(cov(A))&&(!B||full(cov(B)));
+  const hrsRow=(l,a,b,dec)=>{const f=(v,d)=>v==null?'–':fmt(v,d),sub=S=>S.timed<S.ps.length?`<br><span class="rpsub">${S.timed} av ${S.ps.length} pass</span>`:'';
+    return `<tr><th>${l}</th><td><b>${f(a,dec)}</b>${sub(A)}</td>${B?`<td>${f(b,bn>1&&!dec?1:dec)}${sub(B)}</td><td>${okCmp?rapDelta(a,b,Math.max(dec,bn>1?1:0)):'<span class="rpd" title="För få pass med tider för att jämföra">–</span>'}</td>`:''}</tr>`};
+  const kpis=`${cnt1('Pass',A.ps.length,B&&B.ps.length)}${hrsRow('Timmar vid vattnet',Math.round(A.hrs),B&&B.hrs/bn,0)}${cnt1('Dagar vid vattnet',A.days,B&&B.days)}${cnt1('Fiskar',A.fish,B&&B.fish)}
+    ${hrsRow('Fisk per 10 h',pa,pb,1)}${kp('Blankpass',A.ps.length?A.blank/A.ps.length*100:null,B&&B.ps.length?B.blank/B.ps.length*100:null,0,' %',true)}
     ${cnt1('Reggor',A.regs,B&&B.regs)}${cnt1('Arter',A.species,B&&(bn>1?B.ys.reduce((t,x)=>t+rapStats([x]).species,0):B.species))}${cnt1('Vatten',A.waters,B&&(bn>1?B.ys.reduce((t,x)=>t+rapStats([x]).waters,0):B.waters))}
-    ${kp('Snittvikt (vägda)',A.avgW,B&&B.avgW,1,' kg')}${kp('Största',A.big&&A.big.c.weight,B&&B.big&&B.big.c.weight,3,' kg')}`;
+    ${kp('Snittvikt (vägda)',A.avgW,B&&B.avgW,1,' kg')}${(()=>{const f=x=>x?`<b>${fmt(x.c.weight,3)} kg</b><br><span class="rpsub">${esc(baseName(x.c.species))}<br>${+x.d.slice(8,10)} ${MONL[+x.d.slice(5,7)-1]}</span>`:'–';
+      return `<tr><th>Största</th><td>${f(A.big)}</td>${B?`<td>${f(B.big).replace(/<\/?b>/g,'')}</td><td>${rapDelta(A.big&&A.big.c.weight,B.big&&B.big.c.weight,3,' kg')}</td>`:''}</tr>`})()}`;
   /* mål för året */
   const rules=yearRules(getGoals(+y));
   const goals=rules.map(r=>{const R=ruleProgress(r,+y),b=R.best;
@@ -1014,7 +1020,7 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
       <button type="button" class="btn small" id="rpPrint">🖨 Skriv ut / PDF</button><button type="button" class="btn small" id="rpStory">▶ Wrapped</button><button type="button" class="btn small" id="rpClose" aria-label="Stäng">✕ Stäng</button></div></div>
   ${!A.ps.length?`<div class="empty">Inga pass ${y}.</div>`:`
   <section><h3>Året i siffror</h3><div class="rptw"><table class="rpt rpkpi"><thead><tr><th></th><th>${y}</th>${B?`<th>${esc(bl)}</th><th>Skillnad</th>`:''}</tr></thead><tbody>${kpis}</tbody></table></div>
-    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}). Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}</p></section>
+    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}${B?`, ${B.timed} av ${B.ps.length} ${bn>1?'tidigare':'i '+esc(bl)}`:''}). De jämförs bara när minst 80 % av passen har tider. Lägg till tider i passen så blir siffrorna kompletta. Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}</p></section>
   ${A.fish?`<section><h3>Månad för månad</h3>${B?`<div class="rplg"><span><i class="rpa"></i>${y}</span><span><i class="rpb"></i>${esc(bl)}</span></div>`:''}${rapMonSvg(A,B)}</section>`:''}
   ${goals?`<section><h3>Årets mål</h3><ul class="rpgoals">${goals}</ul></section>`:''}
   <section><h3>Per vatten</h3><div class="rptw"><table class="rpt"><thead><tr><th>Vatten</th><th>Pass</th><th>Tim</th><th>Fisk</th><th>/10 h</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th></tr></thead><tbody>${wrows}</tbody></table></div></section>

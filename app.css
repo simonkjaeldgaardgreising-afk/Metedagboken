@@ -1113,3 +1113,5 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 @media(max-width:560px){.rphead h2{font-size:36px}.rpt{font-size:14px}.rpt th,.rpt td{padding:5px}.rpw,.rpf1{display:none}.rpcols{grid-template-columns:1fr}.rpml,.rpv{font-size:24px}}
 @media print{html.rapping body>*:not(.rapov){display:none!important}html.rapping body{overflow:visible!important}.rapov{position:static;overflow:visible;background:#fff;color:#000}.rpbtn{display:none!important}.rap{padding:0;max-width:none}.rap section,.rpt tr{break-inside:avoid}.rpkpi td:nth-child(2){background:#f1f6f7}}
 @media print{html.rapping{color-scheme:light}}
+.rpsub{font-size:12px;font-weight:400;color:var(--mute)}
+.rpt td .rpsub{white-space:normal}@media(max-width:560px){.rpt td .rpsub{font-size:11px}}
