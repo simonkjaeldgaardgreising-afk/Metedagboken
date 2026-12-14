@@ -796,10 +796,10 @@ function openYear(yr){
       <div class="row yropt"><label><input type="checkbox" id="yrPhoto"${st.photo?' checked':''}> Bild på årets största</label><label><input type="checkbox" id="yrHide"${st.hideWater?' checked':''}> Dölj vattennamn</label></div>
       <div class="yrprev"><canvas id="yrCanvas"></canvas></div>
       <p class="sub" id="yrSum">${S.passes} pass, ${S.fish} fiskar, ${S.regs} reggor${S.big?`, största ${esc(catchTxt(S.big.c))}${st.hideWater?'':' i '+esc(S.big.p.water)}`:''}.${S.passes?'':' Inga pass det här året ännu.'}</p>
-      <div class="row wbtns"><button type="button" class="btn" id="yrPlay3">▶ Bläddra genom året</button><button type="button" class="btn" id="yrSave">Spara bild</button>${navigator.share?'<button type="button" class="btn primary" id="yrShare">Dela</button>':''}</div>`;
+      <div class="row wbtns"><button type="button" class="btn" id="yrPlay3">▶ Bläddra genom året</button><button type="button" class="btn" id="yrRap3">Säsongsbokslut</button><button type="button" class="btn" id="yrSave">Spara bild</button>${navigator.share?'<button type="button" class="btn primary" id="yrShare">Dela</button>':''}</div>`;
     const cv=$('#yrCanvas');await drawYear(cv,S,st);
     $('#yrYear').onchange=e=>{st.yr=e.target.value;draw()};
-    $('#yrPlay3').onclick=()=>{d.close();openYearStory(st.yr)};
+    $('#yrPlay3').onclick=()=>{d.close();openYearStory(st.yr)};$('#yrRap3').onclick=()=>{d.close();openReport(st.yr)};
     $('#yrBody').querySelectorAll('[data-yf]').forEach(b=>b.onclick=()=>{st.format=b.dataset.yf;draw()});
     $('#yrPhoto').onchange=e=>{st.photo=e.target.checked;draw()};$('#yrHide').onchange=e=>{st.hideWater=e.target.checked;draw()};
     const blob=()=>new Promise(r=>cv.toBlob(r,'image/jpeg',.92));const name=`Mitt-fiskear-${st.yr}.jpg`;
@@ -940,6 +940,112 @@ function openCatchCard(pid,cid,photoId){
   };
   draw();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
 }
+/* ---------- Säsongsbokslut: året mot förra året (eller snittet av tidigare år), privat och utskrivbart.
+   Wrapped (Mitt fiskeår) är festen att dela; bokslutet är siffrorna. Bara egna fiskar (inte c.angler). */
+const rapOwn=c=>c.species&&!c.angler;
+const rapYears=()=>[...new Set(passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date).map(p=>p.date.slice(0,4)))].sort();
+function rapStats(ys){ys=ys.map(String);
+  const inY=d=>ys.some(y=>d.startsWith(y));
+  const ps=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date&&inY(p.date));
+  const cs=ps.flatMap(p=>(p.catches||[]).filter(rapOwn).map(c=>({c,p,d:catchDate(c,p)})));
+  const own=p=>(p.catches||[]).filter(rapOwn);
+  const timed=ps.filter(p=>p.start&&p.end);
+  const days=new Set();for(const p of ps)for(const d of passDays(p))if(inY(d))days.add(d);
+  const w=cs.filter(x=>x.c.weight!=null&&!(x.c.count>1)).sort((a,b)=>b.c.weight-a.c.weight);
+  const mon=Array(12).fill(0);for(const x of cs)mon[+x.d.slice(5,7)-1]+=cnt(x.c);
+  return {ys,n:ys.length,ps,cs,timed:timed.length,fish:cs.reduce((t,x)=>t+cnt(x.c),0),hrs:timed.reduce((t,p)=>t+passLen(p),0),fishT:timed.reduce((t,p)=>t+own(p).reduce((s,c)=>s+cnt(c),0),0),
+    days:days.size,blank:ps.filter(p=>!own(p).length).length,regs:cs.filter(x=>isRegga(x.c)).length,species:new Set(cs.map(x=>baseName(x.c.species))).size,waters:new Set(ps.map(p=>p.water)).size,
+    avgW:w.length?w.reduce((t,x)=>t+x.c.weight,0)/w.length:null,big:w[0]||null,mon}}
+const rapPer10=(f,h)=>h>0?f/h*10:null;
+function rapDelta(a,b,dec=0,unit='',inv=false){if(a==null||b==null)return '<span class="rpd">–</span>';const d=a-b;if(Math.abs(d)<Math.pow(10,-dec)/2)return '<span class="rpd">±0</span>';
+  return `<span class="rpd ${(inv?d<0:d>0)?'up':'down'}">${d>0?'+':'−'}${fmt(Math.abs(d),dec)}${unit}</span>`}
+function rapGroup(S,key){const m=new Map(),g=k=>m.get(k)||m.set(k,{k,ps:0,hrs:0,fT:0,fish:0,ws:[],big:null,regs:0}).get(k);
+  if(key==='water')for(const p of S.ps){const o=g(p.water||'–'),f=(p.catches||[]).filter(rapOwn);o.ps++;if(p.start&&p.end){o.hrs+=passLen(p);o.fT+=f.reduce((t,c)=>t+cnt(c),0)}}
+  for(const x of S.cs){const o=g(key==='water'?(x.p.water||'–'):baseName(x.c.species));o.fish+=cnt(x.c);if(isRegga(x.c))o.regs++;
+    if(x.c.weight!=null&&!(x.c.count>1)){o.ws.push(x.c.weight);if(!o.big||x.c.weight>o.big.weight)o.big=x.c}}
+  for(const o of m.values())o.avg=o.ws.length?o.ws.reduce((a,b)=>a+b)/o.ws.length:null;
+  return m}
+function rapMonSvg(A,B){const W=640,H=170,bw=W/12,bv=B?B.mon.map(v=>v/B.n):null,mx=Math.max(1,...A.mon,...(bv||[]));
+  let s=`<svg viewBox="0 0 ${W} ${H+26}" class="rpmon" role="img" aria-label="Fiskar per månad"><line x1="0" x2="${W}" y1="${H}" y2="${H}" class="rpax"/>`;
+  for(let i=0;i<12;i++){const x=i*bw,ha=A.mon[i]/mx*(H-18),one=!bv;
+    if(bv&&bv[i]){const hb=bv[i]/mx*(H-18);s+=`<rect x="${x+bw*.14}" y="${H-hb}" width="${bw*.34}" height="${hb}" rx="3" class="rpb" data-tip="${esc(rapLbl(B))}: ${fmt(bv[i],B.n>1?1:0)} fiskar" tabindex="0"/>`}
+    if(A.mon[i]){const bx=one?x+bw*.25:x+bw*.52,ww=one?bw*.5:bw*.34;s+=`<rect x="${bx}" y="${H-ha}" width="${ww}" height="${ha}" rx="3" class="rpa"/><text x="${bx+ww/2}" y="${H-ha-5}" class="rpv">${A.mon[i]}</text>`}
+    s+=`<text x="${x+bw/2}" y="${H+19}" class="rpml">${MONL[i]}</text>`}
+  return s+'</svg>'}
+const rapLbl=B=>!B?'':B.n===1?B.ys[0]:`snitt ${B.ys[0]}–${B.ys[B.ys.length-1]}`;
+function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
+  const earlier=rapYears().filter(x=>x<y);
+  const cys=cmp==='avg'?earlier:cmp&&cmp!=='none'?[cmp]:[];const B=cys.length?rapStats(cys):null,bn=B?B.n:1,bl=rapLbl(B);
+  const bd=v=>bn>1?1:v;   /* decimaler för snitt av flera år */
+  const kp=(l,a,b,dec=0,unit='',inv=false,bdec=dec)=>{const f=(v,d)=>v==null?'–':fmt(v,d)+unit;
+    return `<tr><th>${l}</th><td><b>${f(a,dec)}</b></td>${B?`<td>${f(b,bdec)}</td><td>${rapDelta(a,b,Math.max(dec,bdec),unit===' %'?' %-enh':unit,inv)}</td>`:''}</tr>`};
+  const cnt1=(l,a,b)=>kp(l,a,B?b/bn:null,0,'',false,bd(0));
+  const pa=rapPer10(A.fishT,A.hrs),pb=B&&rapPer10(B.fishT,B.hrs);
+  const kpis=`${cnt1('Pass',A.ps.length,B&&B.ps.length)}${cnt1('Timmar vid vattnet',Math.round(A.hrs),B&&B.hrs)}${cnt1('Dagar vid vattnet',A.days,B&&B.days)}${cnt1('Fiskar',A.fish,B&&B.fish)}
+    ${kp('Fisk per 10 h',pa,pb,1)}${kp('Blankpass',A.ps.length?A.blank/A.ps.length*100:null,B&&B.ps.length?B.blank/B.ps.length*100:null,0,' %',true)}
+    ${cnt1('Reggor',A.regs,B&&B.regs)}${cnt1('Arter',A.species,B&&(bn>1?B.ys.reduce((t,x)=>t+rapStats([x]).species,0):B.species))}${cnt1('Vatten',A.waters,B&&(bn>1?B.ys.reduce((t,x)=>t+rapStats([x]).waters,0):B.waters))}
+    ${kp('Snittvikt (vägda)',A.avgW,B&&B.avgW,1,' kg')}${kp('Största',A.big&&A.big.c.weight,B&&B.big&&B.big.c.weight,3,' kg')}`;
+  /* mål för året */
+  const rules=yearRules(getGoals(+y));
+  const goals=rules.map(r=>{const R=ruleProgress(r,+y),b=R.best;
+    return `<li class="rpgoal${R.done?' ok':''}"><span class="rpgi" aria-hidden="true">${R.done?'✓':'–'}</span><span><b>${esc(ruleTxt(r,+y))}</b><br><span class="sub">${R.done?(b?`Klart. Bästa: ${esc(b.c.species)}${b.c.weight!=null?' '+fmt(b.c.weight,3)+' kg':''}, ${esc(shortDate(b.d))}`:'Klart.')
+      :R.near?`Inte nått. Närmast: ${esc(R.near.c.species)}${R.near.c.weight!=null?' '+fmt(R.near.c.weight,3)+' kg':''} (${Math.round(R.near.q*100)} %)`:`Inte nått. ${R.parts.map(p=>`${p.v} av ${p.goal}${p.l?' '+p.l:''}`).join(', ')}.`}</span></span></li>`}).join('');
+  /* per vatten och art */
+  const WA=rapGroup(A,'water'),WB=B?rapGroup(B,'water'):null,SA=rapGroup(A,'sp'),SB=B?rapGroup(B,'sp'):null;
+  const wrows=[...WA.values()].sort((a,b)=>b.fish-a.fish||b.ps-a.ps).map(o=>{const ob=WB&&WB.get(o.k),r=rapPer10(o.fT,o.hrs),rb=ob&&rapPer10(ob.fT,ob.hrs);
+    return `<tr><th>${esc(o.k)}</th><td>${o.ps}</td><td>${Math.round(o.hrs)}</td><td><b>${o.fish}</b></td><td>${r==null?'–':fmt(r,1)}</td>${B?`<td>${ob?rapDelta(r,rb,1):'<span class="rpd new">nytt</span>'}</td>`:''}<td class="rpw">${o.big?fmt(o.big.weight,3)+' kg':'–'}</td></tr>`}).join('');
+  const isPB=c=>{const b=PBx[(c.species||'').trim()];return !!(b&&b.w&&b.w.c===c)};
+  const srows=[...SA.values()].sort((a,b)=>b.fish-a.fish).map(o=>{const ob=SB&&SB.get(o.k);
+    return `<tr><th>${esc(o.k)}</th><td><b>${o.fish}</b></td>${B?`<td>${ob?fmt(ob.fish/bn,bd(0)):0}</td>`:''}<td>${o.avg==null?'–':fmt(o.avg,1)}</td>${B?`<td>${ob&&ob.avg!=null&&o.avg!=null?rapDelta(o.avg,ob.avg,1):''}</td>`:''}<td class="rpw">${o.big?fmt(o.big.weight,3)+' kg':'–'}${o.big&&isPB(o.big)?' <span class="rppb">PB</span>':''}</td><td>${o.regs||''}</td></tr>`}).join('');
+  /* individer */
+  const ids=[...new Set(A.cs.map(x=>x.c.indiv).filter(Boolean))].filter(id=>indivs.some(i=>i.id===id));
+  const ir=ids.map(id=>{const L=indivCatches(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
+    return {id,L,prev,last,first:L[0],dw:prev&&prev.c.weight!=null&&last.c.weight!=null?last.c.weight-prev.c.weight:null}}).filter(Boolean).sort((a,b)=>b.L.length-a.L.length||(b.dw||0)-(a.dw||0));
+  const rec=ir.filter(r=>r.prev);
+  const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${r.first.d.slice(0,4)}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
+  /* personbästa och beten */
+  const pbs=Object.entries(PBx).filter(([s,b])=>b.w&&A.cs.some(x=>x.c===b.w.c)).map(([s,b])=>({s,c:b.w.c,p:b.w.p})).sort((a,b)=>b.c.weight-a.c.weight);
+  const bm=new Map();for(const x of A.cs)if(x.c.bait)bm.set(x.c.bait,(bm.get(x.c.bait)||0)+cnt(x.c));
+  const bt=[...bm.entries()].sort((a,b)=>b[1]-a[1]).slice(0,6),bmx=bt.length?bt[0][1]:1;
+  const opts=rapYears().filter(x=>x!==y).reverse();
+  return `<div class="rphead"><div><p class="rpk">Säsongsbokslut</p><h2 id="rpTitle" tabindex="-1">${y}${B?` <span class="sub">jämfört med ${esc(bl)}</span>`:''}</h2></div>
+    <div class="row rpbtn"><select id="rpYear" aria-label="År">${rapYears().reverse().map(x=>`<option${x===y?' selected':''}>${x}</option>`).join('')||`<option>${y}</option>`}</select>
+      <select id="rpCmp" aria-label="Jämför med">${opts.map(x=>`<option value="${x}"${cmp===x?' selected':''}>mot ${x}</option>`).join('')}${earlier.length>1?`<option value="avg"${cmp==='avg'?' selected':''}>mot snittet av tidigare år</option>`:''}<option value="none"${!B?' selected':''}>ingen jämförelse</option></select>
+      <button type="button" class="btn small" id="rpPrint">🖨 Skriv ut / PDF</button><button type="button" class="btn small" id="rpStory">▶ Wrapped</button><button type="button" class="btn small" id="rpClose" aria-label="Stäng">✕ Stäng</button></div></div>
+  ${!A.ps.length?`<div class="empty">Inga pass ${y}.</div>`:`
+  <section><h3>Året i siffror</h3><div class="rptw"><table class="rpt rpkpi"><thead><tr><th></th><th>${y}</th>${B?`<th>${esc(bl)}</th><th>Skillnad</th>`:''}</tr></thead><tbody>${kpis}</tbody></table></div>
+    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}). Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}</p></section>
+  ${A.fish?`<section><h3>Månad för månad</h3>${B?`<div class="rplg"><span><i class="rpa"></i>${y}</span><span><i class="rpb"></i>${esc(bl)}</span></div>`:''}${rapMonSvg(A,B)}</section>`:''}
+  ${goals?`<section><h3>Årets mål</h3><ul class="rpgoals">${goals}</ul></section>`:''}
+  <section><h3>Per vatten</h3><div class="rptw"><table class="rpt"><thead><tr><th>Vatten</th><th>Pass</th><th>Tim</th><th>Fisk</th><th>/10 h</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th></tr></thead><tbody>${wrows}</tbody></table></div></section>
+  ${srows?`<section><h3>Per art</h3><div class="rptw"><table class="rpt"><thead><tr><th>Art</th><th>${y}</th>${B?`<th>${esc(bl)}</th>`:''}<th>Snitt kg</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th><th>Reggor</th></tr></thead><tbody>${srows}</tbody></table></div></section>`:''}
+  ${ir.length?`<section><h3>Individer och återfångster</h3><p>${ir.length} ${ir.length===1?'känd individ':'kända individer'} fångade ${y}: <b>${rec.length} återfångade</b> från tidigare och <b>${ir.length-rec.length} nya</b>.</p>
+    ${irows?`<div class="rptw"><table class="rpt"><thead><tr><th>Individ</th><th>Fångster</th><th class="rpf1">Först</th><th>Kg förra → ${y}</th><th>Ändring</th></tr></thead><tbody>${irows}</tbody></table></div>`:''}</section>`:''}
+  <div class="rpcols">
+    <section><h3>Nya personbästa</h3>${pbs.length?`<ul class="rplist">${pbs.map(x=>`<li><b>${esc(x.s)} ${fmt(x.c.weight,3)} kg</b><span class="sub">${esc(shortDate(catchDate(x.c,x.p)))} · ${esc(x.p.water||'')}</span></li>`).join('')}</ul>`:`<p class="sub">Inga nya personbästa ${y}.</p>`}</section>
+    ${bt.length?`<section><h3>Beten som gav fisk</h3>${bt.map(([k,v])=>`<div class="frow rpfr"><span>${esc(k)}</span><span class="rpbar"><i style="width:${v/bmx*100}%"></i></span><span>${v}</span></div>`).join('')}</section>`:''}
+  </div>`}
+  <p class="sub rpfoot">Räknat på enheten från dina egna pass. Inget lämnar telefonen. Metedagboken ${new Date().toLocaleDateString('sv-SE')}.</p>`}
+function openReport(yr){
+  const ys=rapYears();yr=String(yr||ys[ys.length-1]||new Date().getFullYear());
+  const prev=y=>{const e=rapYears().filter(x=>x<y);return e.length?e[e.length-1]:'none'};
+  const st={y:yr,cmp:prev(yr)};
+  navPush({t:'lbx'});
+  const ov=document.createElement('div');ov.className='rapov';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Säsongsbokslut');
+  ov.innerHTML='<div class="rap" id="rap"></div>';document.body.append(ov);document.body.style.overflow='hidden';document.documentElement.classList.add('rapping');
+  const close=fromNav=>{if(!ov.isConnected)return;ov.remove();document.body.style.overflow='';document.documentElement.classList.remove('rapping');document.removeEventListener('keydown',key,true);lbxClose=null;if(fromNav!==true)navBack(()=>{})};
+  lbxClose=close;
+  const key=e=>{if(e.key==='Escape'){e.stopPropagation();close()}};document.addEventListener('keydown',key,true);
+  const draw=()=>{const el=ov.querySelector('#rap');el.innerHTML=rapHtml(st.y,st.cmp);
+    el.querySelector('#rpYear').onchange=e=>{st.y=e.target.value;st.cmp=prev(st.y);draw()};
+    el.querySelector('#rpCmp').onchange=e=>{st.cmp=e.target.value;draw()};
+    el.querySelector('#rpPrint').onclick=()=>window.print();
+    el.querySelector('#rpStory').onclick=()=>{close();openYearStory(st.y)};
+    el.querySelector('#rpClose').onclick=close;
+    el.querySelectorAll('[data-rpind]').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.dataset.rpind;close();setTimeout(()=>openIndView(id),0)});
+    ov.scrollTop=0;};
+  draw();ov.querySelector('#rpTitle').focus({preventScroll:true});
+}
 /* Musik till Mitt fiskeår: wrapped.mp3, ett eget stycke gjort för appen (se MUSIK.md).
    Hämtas i förväg som blob, så att den kan startas direkt i klicket (krävs i iOS) och fungerar offline. */
 let ysBlobUrl=null,ysBlobP=null;
@@ -973,7 +1079,7 @@ function openYearStory(yr){
       slides.push(`<div class="ys-c"><p class="ys-k">Sällskapet</p><h2 class="ys-h">Du fiskade inte bara ensam</h2>${shared?`<p class="ys-p">${shared} av ${ps.length} pass med sällskap.</p>`:''}${ppl.length?`<div class="ys-list">${ppl.map(x=>`<div class="ys-li"><span class="ys-th none">👥</span><span><b>${esc(x.n)}</b><br><span class="ys-s">${x.c} pass tillsammans</span></span></div>`).join('')}</div>`:''}${an.length?`<p class="ys-p" style="margin-top:22px">Fiskar som andra fick</p><div class="ys-list">${an.map(x=>{const ph=x.ph.sort((a,b)=>b.w-a.w).slice(0,4);return `<div class="ys-ang"><div class="ys-li">${ph.length?img(ph[0].f,'ys-th'):'<span class="ys-th none">🐟</span>'}<span><b>${esc(x.n)}: ${x.c} ${x.c===1?'fisk':'fiskar'}</b>${x.big?`<br><span class="ys-s">Största ${esc(x.big.species)} ${fmt(x.big.weight,3)} kg · ${esc(x.p.water)}</span>`:''}</span></div>${ph.length>1?`<div class="ys-angph">${ph.slice(1).map(y=>img(y.f,'ys-th')).join('')}</div>`:''}</div>`}).join('')}</div>`:''}</div>`)}}
   if(S.runs||S.maskKg>=1||S.topBait)slides.push(`<div class="ys-c"><p class="ys-k">Bakom kulisserna</p>${S.topBait?`<p class="ys-p">Bästa bete</p><p class="ys-h2">${esc(S.topBait[0])}</p><p class="ys-s">${S.topBait[1]} fiskar</p>`:''}${S.runs?`<p class="ys-p" style="margin-top:28px">Runs</p><p class="ys-h2">${S.runs}${S.lost?` <span class="ys-s">· ${S.lost} tappade</span>`:''}</p>`:''}${S.maskKg>=1?`<p class="ys-p" style="margin-top:28px">Mäskat</p><p class="ys-h2">${fmt(S.maskKg,0)} kg</p>`:''}</div>`);
   if(withPh.length>=2)slides.push(`<div class="ys-c ys-mos"><p class="ys-k">Året i bilder</p><div class="ys-grid g${Math.min(withPh.length,9)>4?3:2}">${withPh.slice(0,9).map(x=>img(ph(x))).join('')}</div></div>`);
-  slides.push(`<div class="ys-c"><p class="ys-k">Ditt fiskeår ${yr}</p><h2 class="ys-h">Dela med dig</h2><p class="ys-p">Skapa en bild med årets höjdpunkter att lägga upp i sociala medier.</p><button type="button" class="btn primary big" id="ysShare">Skapa bild</button><button type="button" class="btn big ys-again" id="ysAgain">Börja om</button></div>`);
+  slides.push(`<div class="ys-c"><p class="ys-k">Ditt fiskeår ${yr}</p><h2 class="ys-h">Dela med dig</h2><p class="ys-p">Skapa en bild med årets höjdpunkter att lägga upp i sociala medier.</p><button type="button" class="btn primary big" id="ysShare">Skapa bild</button><button type="button" class="btn big ys-again" id="ysRap">Säsongsbokslut</button><button type="button" class="btn big ys-again" id="ysAgain">Börja om</button></div>`);
   const el=$('#yrStory');let i=0,timer=null,au=null;
   const music=()=>{if(ysMuted())return;try{if(navigator.audioSession)navigator.audioSession.type='ambient'}catch{}
     if(!au){au=new Audio(ysBlobUrl||'wrapped.mp3');au.loop=true;au.volume=.55}
@@ -985,7 +1091,7 @@ function openYearStory(yr){
     hydrateImgs(el);el.querySelector('.ys-x').onclick=close;
     el.querySelector('.ys-snd').onclick=sndClick;
     el.querySelector('.ys-prev').onclick=()=>go(-1);el.querySelector('.ys-next').onclick=()=>go(1);
-    const sh=$('#ysShare');if(sh){el.querySelector('.ys-nav').hidden=true;sh.onclick=()=>{close();openYear(yr)};$('#ysAgain').onclick=()=>{i=0;draw()}}
+    const sh=$('#ysShare');if(sh){el.querySelector('.ys-nav').hidden=true;sh.onclick=()=>{close();openYear(yr)};$('#ysAgain').onclick=()=>{i=0;draw()};$('#ysRap').onclick=()=>{close();openReport(yr)}}
     clearTimeout(timer);if(i<slides.length-1)timer=setTimeout(()=>go(1),7000)};
   const go=d=>{const n=i+d;if(n<0)return;if(n>=slides.length){close();return}i=n;draw()};
   const key=e=>{if(el.hidden)return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);else if(e.key==='Escape')close()};
@@ -995,8 +1101,8 @@ function openYearStory(yr){
 }
 function renderYearBox(){const el=$('#yrBox');if(!el)return;const y=new Date().getFullYear(),m=new Date().getMonth();const yr=m===0?y-1:y;
   if(!passes.some(p=>!p.pbOnly&&!p.sample&&p.date&&p.date.startsWith(String(yr)))){el.innerHTML='';return}
-  el.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året och skapa en bild att dela</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen">Skapa bild</button></span></div>`;
-  $('#yrOpen').onclick=()=>openYear(yr);$('#yrPlay').onclick=()=>openYearStory(yr);yrBannerTap(el,yr);setTimeout(ysPrefetch,1500)}
+  el.innerHTML=`<div class="yrbanner"><span>🎉</span><span><b>Mitt fiskeår ${yr}</b><br><span class="sub">Bläddra genom året, skapa en bild att dela eller se bokslutet</span></span><span class="yrbtns"><button type="button" class="btn small" id="yrPlay">▶ Bläddra</button><button type="button" class="btn small" id="yrOpen">Skapa bild</button><button type="button" class="btn small" id="yrRap">Bokslut</button></span></div>`;
+  $('#yrOpen').onclick=()=>openYear(yr);$('#yrRap').onclick=()=>openReport(yr);$('#yrPlay').onclick=()=>openYearStory(yr);yrBannerTap(el,yr);setTimeout(ysPrefetch,1500)}
 /* Ett tryck var som helst på bannern gör samma sak som ▶ Bläddra (utom på knapparna). */
 function yrBannerTap(box,yr){const b=box.querySelector('.yrbanner');if(!b)return;b.classList.add('tap');
   b.onclick=e=>{if(e.target.closest('button'))return;openYearStory(yr)}}

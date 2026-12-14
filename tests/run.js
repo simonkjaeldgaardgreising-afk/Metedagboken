@@ -977,6 +977,47 @@ const scenarios = {
     check('inga sidfel', !page.errors.length, page.errors);
     await ctx.close();
   },
+  async 'Säsongsbokslut'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    const Y = new Date().getFullYear();
+    await page.evaluate(async Y => {
+      const t = new Date().toISOString();
+      for (const p of all) await del('passes', p.id);
+      const P = (id, date, water, start, end, catches) => put('passes', { id, date, water, start, end, photos: [], catches, updatedAt: t });
+      const C = (id, species, weight, o = {}) => ({ id, species, weight, count: 1, bait: 'Boilies', ...o });
+      await P('r1', `${Y - 1}-06-10`, 'Sjön', '06:00', '16:00', [C('k1', 'Karp', 9.5, { indiv: 'i1' })]);
+      await P('r2', `${Y - 1}-07-10`, 'Sjön', '06:00', '16:00', []);
+      await P('r3', `${Y}-06-12`, 'Sjön', '06:00', '11:00', [C('k2', 'Karp', 12.25, { indiv: 'i1' }), C('k3', 'Brax', 2.1, { bait: 'Majs' })]);
+      await P('r4', `${Y}-08-02`, 'Ån', '18:00', '23:00', [C('k4', 'Karp', 6, { angler: 'Elsa' })]);
+      await P('r5', `${Y}-09-01`, 'Ån', '', '', [C('k5', 'Gädda', 5, { bait: 'Mört' })]);
+      await put('passes', { id: 'i1', kind: 'indiv', name: 'Karp 1', species: 'Karp', water: 'Sjön', createdAt: t, updatedAt: t });
+      await put('passes', { id: 'settings-goals-' + Y, kind: 'settings', year: Y, rules: [{ id: 'g1', n: 1, sp: ['Karp'], kg: 12, scope: 'year' }, { id: 'g2', n: 1, sp: ['Karp'], kg: 20, scope: 'year' }], updatedAt: t });
+      all = await getAll('passes'); refresh();
+    }, Y);
+    await tab(page, 'stats'); await W(300);
+    check('knapp Bokslut i statistiken', await page.isVisible('#yrRap'));
+    await page.evaluate(Y => openReport(Y), Y); await W(300);
+    const kpi = async l => page.$eval('.rpkpi', (t, l) => { const r = [...t.querySelectorAll('tr')].find(r => r.querySelector('th').textContent === l); return [...r.querySelectorAll('td')].map(d => d.textContent.trim()); }, l);
+    check('rubrik och jämförelse', (await page.textContent('#rpTitle')).includes(`jämfört med ${Y - 1}`));
+    check('pass mot förra året', (await kpi('Pass')).join('|') === `3|2|+1`, await kpi('Pass'));
+    check('sällskapets fisk räknas inte', (await kpi('Fiskar')).join('|') === `3|1|+2`, await kpi('Fiskar'));
+    check('fisk per 10 h bara på pass med tider', (await kpi('Fisk per 10 h')).join('|') === '2|0,5|+1,5' || (await kpi('Fisk per 10 h'))[0] === '2,0', await kpi('Fisk per 10 h'));
+    check('blankpass i procentenheter', (await kpi('Blankpass')).join('|') === '33 %|50 %|−17 %-enh', await kpi('Blankpass'));
+    check('mål klart och inte nått', (await page.$$('.rpgoal.ok')).length === 1 && (await page.textContent('.rpgoals')).includes('Närmast: Karp 12,25 kg'));
+    check('per vatten', /Sjön\s*1\s*5\s*2/.test(await page.textContent('.rap section:nth-of-type(4)')), await page.textContent('.rap section:nth-of-type(4)'));
+    check('återfångad individ med viktökning', (await page.textContent('.rap')).includes('1 återfångade') && (await page.textContent('.rap')).includes('+2,75 kg'));
+    check('nya personbästa', (await page.textContent('.rplist')).includes('Karp 12,25 kg') && !(await page.textContent('.rplist')).includes('6 kg'));
+    await page.selectOption('#rpCmp', 'none'); await W(200);
+    check('ingen jämförelse', (await kpi('Pass')).length === 1 && !(await page.$('.rplg')));
+    await page.selectOption('#rpYear', String(Y - 1)); await W(200);
+    check('byt år', (await page.textContent('#rpTitle')).trim() === String(Y - 1) && (await kpi('Pass'))[0] === '2');
+    await page.goBack(); await W(300);
+    check('bakåt stänger', !(await page.$('.rapov')));
+    await page.evaluate(Y => openReport(Y), Y); await W(200); await page.click('#rpStory'); await W(400);
+    check('Wrapped från bokslutet', !(await page.$('.rapov')) && await page.isVisible('#yrStory'));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
   async 'Individens historia'(b, base) {
     const { page } = await newApp(b, base, null, { import: false });
     // Tre fångster av samma fisk: bilder från båda sidorna, swim med position, etiketter. Datumen räknas från idag.
