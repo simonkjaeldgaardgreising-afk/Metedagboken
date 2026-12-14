@@ -1013,3 +1013,35 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .glform label.acheck{display:flex;flex-direction:row;align-items:center;gap:8px;text-align:left;font-weight:500}.glform label.acheck input{width:20px;height:20px;flex:none;margin:0}
 .goalban .btn{white-space:nowrap}
 @media(max-width:700px){.goalban{flex-wrap:wrap}.goalban>span:nth-child(2){flex:1 1 200px}.goalban .yrbtns{width:100%;justify-content:flex-start;padding-left:44px}}
+/* Individens historia */
+.ivhero{position:relative}.ivhero .iph{width:100%;height:auto;aspect-ratio:3/2;max-height:440px;border-radius:12px}.ivhero .iph em{font-size:13px;left:8px;bottom:8px}
+.ivhy{position:absolute;right:8px;bottom:8px;font:700 15px/1.3 Barlow,sans-serif;background:rgba(0,0,0,.65);color:#fff;padding:1px 7px;border-radius:4px}
+.ivseg2{margin:0 0 10px}
+.ivstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ivstrip figure{margin:0}.ivstrip .iph{width:100%;height:auto;aspect-ratio:3/2}.ivstrip .iph.none{font-size:12px;text-align:center;padding:4px}
+.ivstrip figcaption{font-size:13px;color:var(--mute);margin-top:2px}.ivstrip figcaption b{color:var(--ink);font:700 16px "Barlow Condensed",sans-serif}
+.ivseg{font-size:15px;fill:var(--mute)}.ivnum{font:700 15px Barlow,sans-serif;fill:#fff}.ivval{font:700 18px "Barlow Condensed",sans-serif;fill:var(--ink)}
+.ivtrend{stroke:var(--lake2);stroke-width:2.5;stroke-dasharray:7 6}.ivestc{fill:var(--card);stroke:var(--lake2);stroke-width:2.5;stroke-dasharray:3 2}
+.ivest{font:700 18px "Barlow Condensed",sans-serif;fill:var(--lake2)}.ivestl{font-size:13px;fill:var(--mute)}
+.ivestbox{margin:0 0 8px;padding:6px 10px;border:1px dashed var(--lake2);border-radius:8px;font-size:15px}.ivestbox b{color:var(--lake2)}
+.ivtl{list-style:none;margin:0;padding:0;position:relative}
+.ivtl:before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.ivtl li{position:relative;padding:0 0 14px 40px}
+.ivdot{position:absolute;left:0;top:4px;width:28px;height:28px;border-radius:50%;background:var(--fly);color:#fff;font:700 14px/28px Barlow,sans-serif;text-align:center}
+.ivcard{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.ivtop{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.ivbadge{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--reed) 18%,transparent);color:var(--reed)}
+.ivbadge.first{background:color-mix(in srgb,var(--lake2) 18%,transparent);color:var(--lake2)}
+.ivvals{display:flex;flex-wrap:wrap;gap:4px 18px;margin:6px 0 2px}.ivvals b{font:700 22px "Barlow Condensed",sans-serif}.ivvals i{font-style:normal;font-weight:600}
+.ivvals i.up{color:var(--reed)}.ivvals i.down{color:var(--fly)}
+.ivmeta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin:2px 0 6px}
+.ivcard .ctags{margin:0 0 6px;display:flex;gap:4px;flex-wrap:wrap}
+.ivcard .iphs{display:flex;gap:6px;flex-wrap:wrap}.ivcard .iph{width:104px;height:70px}
+.ivlink{display:inline-block;margin-top:6px;font-size:14px;color:var(--lake2);font-weight:600;background:none;border:0;padding:4px 0;cursor:pointer}
+.ivmap{height:300px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.ivpin{background:none;border:0}.ivpin span{display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 6px;box-sizing:border-box;border-radius:15px 15px 15px 2px;transform:rotate(0);background:var(--fly);color:#fff;font:700 13px Barlow,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.ivpat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px 18px}
+.ivpat h4{margin:4px 0 2px;font-size:14px;color:var(--mute)}.ivprow{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:2px 0}
+@media(min-width:900px){.indview{max-width:880px}}
+@media(max-width:560px){.ivstrip{grid-template-columns:repeat(3,1fr)}.ivstrip figcaption{font-size:12px}.ivcard .iph{width:calc(50% - 3px);height:auto;aspect-ratio:3/2}.ivbadge{margin-left:0}}
+@media(max-width:560px){.ivhead{flex-wrap:wrap}.ivhead h2{flex:1 1 100%}}

@@ -258,30 +258,85 @@ function renderIndivs(){
   $('#iFind').onclick=()=>openRecapSearch();
   $('#iwater').onchange=e=>{ui.iWater=e.target.value;renderIndivs()};$('#ispecies').onchange=e=>{ui.iSpecies=e.target.value;renderIndivs()};$('#isort').onchange=e=>{ui.iSort=e.target.value;renderIndivs()};
 }
+/* Individens historia: tillväxtdiagram med uppmätta prickar och en streckad, tydligt märkt gissning till idag.
+   Gissningen fortsätter från senaste mätningen med lutningen från en rät linje (minsta kvadrat) genom alla mätningar. Visas bara när mätningarna
+   spänner över minst ett halvår och den senaste är 30 dagar–3 år gammal. */
+const IV_MON=['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
+const ivDay=d=>{const x=new Date(d+'T12:00:00');return x.getDate()+' '+IV_MON[x.getMonth()]+' '+x.getFullYear()};
+function ivGap(a,b){const A=new Date(a+'T12:00:00'),B=new Date(b+'T12:00:00');let m=(B.getFullYear()-A.getFullYear())*12+B.getMonth()-A.getMonth();if(B.getDate()<A.getDate())m--;
+  if(m<1){const n=Math.round((B-A)/864e5);return n+(n===1?' dag':' dagar')}const y=Math.floor(m/12),mm=m%12;
+  return [y?y+' år':'',mm?mm+(mm===1?' månad':' månader'):''].filter(Boolean).join(' och ')}
+function growthEst(L,key){const P=L.filter(x=>x.c[key]!=null);if(P.length<2)return null;const a=P[0],b=P[P.length-1],ms=31557600000;
+  const ta=new Date(a.d+'T12:00:00').getTime(),tb=new Date(b.d+'T12:00:00').getTime(),tn=new Date(todayStr()+'T12:00:00').getTime();
+  if((tb-ta)/ms<.5)return null;const age=(tn-tb)/864e5;if(age<30||age>3*365.25)return null;
+  const T=P.map(x=>new Date(x.d+'T12:00:00').getTime()/ms),V=P.map(x=>x.c[key]),mt=T.reduce((s,t)=>s+t,0)/T.length,mv=V.reduce((s,v)=>s+v,0)/V.length;
+  const rate=T.reduce((s,t,i)=>s+(t-mt)*(V[i]-mv),0)/T.reduce((s,t)=>s+(t-mt)**2,0);return {v:b.c[key]+rate*(tn-tb)/ms,rate,t:tn,tb,vb:b.c[key]}}
 function growthSvg(L,key,unit){
-  const pts=L.filter(x=>x.c[key]!=null).map(x=>({t:new Date(x.d+'T12:00:00').getTime(),v:x.c[key],d:x.d}));if(pts.length<2)return '';
-  const W=640,H=220,ml=46,mr=16,mt=16,mb=30;const t0=pts[0].t,t1=pts[pts.length-1].t||t0+1;let lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v));const pad=Math.max((hi-lo)*.15,hi*.03,.2);lo-=pad;hi+=pad;
-  const X=t=>ml+(t-t0)/Math.max(1,t1-t0)*(W-ml-mr),Y=v=>mt+(1-(v-lo)/(hi-lo))*(H-mt-mb);
-  const path=pts.map((p,n)=>(n?'L':'M')+X(p.t).toFixed(1)+' '+Y(p.v).toFixed(1)).join('');
-  const y0=new Date(t0).getFullYear(),y1=new Date(t1).getFullYear();let yt='';for(let y=y0;y<=y1+1;y++){const t=new Date(y,0,1).getTime();if(t>=t0&&t<=t1)yt+=`<line x1="${X(t)}" x2="${X(t)}" y1="${mt}" y2="${H-mb}" stroke="var(--line)"/><text x="${X(t)+3}" y="${H-10}" class="gax">${y}</text>`}
-  const ticks=[lo+pad,(lo+hi)/2,hi-pad].map(v=>`<text x="${ml-6}" y="${Y(v)+4}" text-anchor="end" class="gax">${fmt(v,key==='weight'?1:0)}</text><line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-dasharray="2 4"/>`).join('');
-  return `<svg viewBox="0 0 ${W} ${H}" class="gsvg" role="img" aria-label="${key==='weight'?'Vikt':'Längd'} över tid">${ticks}${yt}<path d="${path}" fill="none" stroke="var(--${key==='weight'?'fly':'lake2'})" stroke-width="2.5"/>${pts.map(p=>`<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="5" fill="var(--${key==='weight'?'fly':'lake2'})"><title>${p.d}: ${fmt(p.v,3)} ${unit}</title></circle>`).join('')}</svg>`;
+  const pts=L.map((x,n)=>({t:new Date(x.d+'T12:00:00').getTime(),v:x.c[key],d:x.d,n:n+1})).filter(p=>p.v!=null);if(pts.length<2)return '';
+  const E=growthEst(L,key),dec=key==='weight'?3:0;
+  const W=640,H=270,ml=52,mr=E?100:30,mt=30,mb=34,t0=pts[0].t,tN=pts[pts.length-1].t,t1=E?E.t:tN;
+  let lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v),E?E.v:-Infinity);if(E)lo=Math.min(lo,E.v);const pad=Math.max((hi-lo)*.2,hi*.03,.2);lo-=pad;hi+=pad;
+  const X=t=>ml+26+(t-t0)/Math.max(1,t1-t0)*(W-ml-mr-52),Y=v=>mt+(1-(v-lo)/(hi-lo))*(H-mt-mb),col=`var(--${key==='weight'?'fly':'lake2'})`;
+  let g='';const y0=new Date(t0).getFullYear(),y1=new Date(t1).getFullYear(),step=Math.max(1,Math.ceil((y1-y0)/7));
+  for(let y=y0+1;y<=y1;y++){const x=X(new Date(y,0,1).getTime());g+=`<line x1="${x}" x2="${x}" y1="${mt}" y2="${H-mb}" stroke="var(--line)" opacity=".6"/>`;if((y-y0)%step===0&&(y-y0>1||y1-y0<3))g+=`<text x="${x}" y="${H-12}" text-anchor="middle" class="gax">${y}</text>`}
+  g+=`<text x="${X(t0)}" y="${H-12}" text-anchor="middle" class="gax">${y1>y0?y0:fmtDay(pts[0].d)}</text>`;
+  g+=[lo+pad,(lo+hi)/2,hi-pad].map(v=>`<text x="${ml-6}" y="${Y(v)+5}" text-anchor="end" class="gax">${fmt(v,key==='weight'?1:0)}</text><line x1="${ml}" x2="${W-mr+20}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-dasharray="2 4"/>`).join('');
+  for(let k=1;k<pts.length;k++){const a=pts[k-1],b=pts[k],yrs=(b.t-a.t)/31557600000,dv=b.v-a.v;
+    g+=`<line x1="${X(a.t)}" y1="${Y(a.v)}" x2="${X(b.t)}" y2="${Y(b.v)}" stroke="${col}" stroke-width="2.5"/>`;
+    if(X(b.t)-X(a.t)>110)g+=`<text x="${(X(a.t)+X(b.t))/2}" y="${(Y(a.v)+Y(b.v))/2+34}" text-anchor="middle" class="ivseg">${dv>=0?'+':''}${fmt(dv,key==='weight'?1:0)} ${unit}${yrs>=1?` · ${dv>=0?'+':''}${fmt(dv/yrs,1)}/år`:''}</text>`}
+  if(E){g+=`<line x1="${X(E.tb)}" y1="${Y(E.vb)}" x2="${X(E.t)}" y2="${Y(E.v)}" class="ivtrend"/><line x1="${X(E.t)}" x2="${X(E.t)}" y1="${mt}" y2="${H-mb}" stroke="var(--mute)" stroke-dasharray="2 3" opacity=".6"/>
+    <circle cx="${X(E.t)}" cy="${Y(E.v)}" r="9" class="ivestc"><title>Gissning, inte uppmätt</title></circle><text x="${X(E.t)+14}" y="${Y(E.v)+30}" class="ivest">≈${fmt(E.v,key==='weight'?1:0)} ${unit}</text><text x="${X(E.t)+14}" y="${Y(E.v)+48}" class="ivestl">idag, gissning</text>`}
+  g+=pts.map(p=>`<g><circle cx="${X(p.t)}" cy="${Y(p.v)}" r="13" fill="${col}"><title>${p.d}: ${fmt(p.v,dec)} ${unit}</title></circle><text x="${X(p.t)}" y="${Y(p.v)+5}" text-anchor="middle" class="ivnum">${p.n}</text><text x="${X(p.t)}" y="${Y(p.v)-19}" text-anchor="${p.t===tN&&!E?'end':p.t===t0?'start':'middle'}" class="ivval">${fmt(p.v,key==='weight'?1:0)} ${unit}</text></g>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" class="gsvg" role="img" aria-label="${key==='weight'?'Vikt':'Längd'} över tid">${g}</svg>`;
 }
+/* Var fångsten togs: betets/fiskens position, annars swimmets, annars passets eller vattnets */
+function ivPos(x){const c=x.c,p=x.p;if(c.pos&&c.pos.lat!=null)return {lat:+c.pos.lat,lon:+c.pos.lon,exact:true};
+  const sp=spotOf(p,c),sw=sp?findSwim(p.water,sp):null;if(sw&&sw.lat!=null)return {lat:+sw.lat,lon:+sw.lon};
+  if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return waterPos(p.water)||null}catch{return null}}
+function ivCount(L,f){const m=new Map();for(const x of L){const k=f(x);if(k)m.set(k,(m.get(k)||0)+1)}return [...m].sort((a,b)=>b[1]-a[1])}
 function openIndView(id){
   const d=$('#indView');const i=indivs.find(x=>x.id===id);if(!i)return;
-  const RS={limit:10,res:null,done:0,note:''};
-  const draw=()=>{const st=indivStats(id),L=st.L;
+  const RS={limit:10,res:null,done:0,note:''},VS={side:null,key:null};let ivMap=null;
+  d.addEventListener('close',()=>{if(ivMap){rmMap(ivMap);ivMap=null}},{once:true});
+  const draw=()=>{const st=indivStats(id),L=st.L;if(ivMap){rmMap(ivMap);ivMap=null}
     const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
     const byS={V:[],H:[],'':[]};for(const ph of indivPhotos(id))byS[ph.side].push(ph);
+    /* Sida: den användaren valt, annars den med flest bilder */
+    const hasV=byS.V.length>0,hasH=byS.H.length>0,side=VS.side&&(VS.side==='V'?hasV:hasH)?VS.side:hasH&&byS.H.length>byS.V.length?'H':hasV?'V':hasH?'H':'';
+    const phOn=(x,sd)=>cPhotos(x.c).find(ph=>((x.c.sides||{})[ph]||'')===sd),anyPh=x=>cPhotos(x.c)[0];
+    const heroX=[...L].reverse().find(x=>side?phOn(x,side):anyPh(x)),hero=heroX&&(side?phOn(heroX,side):anyPh(heroX));
+    const wN=L.filter(x=>x.c.weight!=null).length,lN=L.filter(x=>x.c.length!=null).length;
+    const key=VS.key==='length'&&lN>=2||wN<2&&lN>=2?'length':'weight',unit=key==='weight'?'kg':'cm',gs=growthSvg(L,key,unit),est=gs&&growthEst(L,key);
+    const pos=L.map(ivPos),hasPos=pos.some(Boolean),todN=['gryning','dag','skymning','natt'];
+    const tod=(x,i)=>{if(!x.c.time||!pos[i])return null;const [h,m]=x.c.time.split(':').map(Number);if(isNaN(h))return null;const r=todAt(h*60+(m||0),sunDay(x.d,pos[i].lat,pos[i].lon));return r==null?null:todN[r]};
+    const pat=[['Swim',ivCount(L,x=>spotOf(x.p,x.c))],['Bete',ivCount(L,x=>x.c.bait&&x.c.bait.trim())],['Månad',ivCount(L,x=>IV_MON[+x.d.slice(5,7)-1])],['Tid på dygnet',ivCount(L.map((x,k)=>({x,k})),o=>tod(o.x,o.k))]].filter(r=>r[1].length);
     $('#ivBody').innerHTML=`<div class="ivhead"><h2 id="ivTitle" tabindex="-1" autofocus>${esc(i.name)}</h2><div class="row"><button type="button" class="btn small" id="ivCard">Dela som bild</button><button type="button" class="btn small" id="ivEdit">Ändra</button></div></div>
-      <p class="sub" style="margin:0 0 12px">${esc(i.species||'')} · ${esc(i.water||'')}</p>
-      <div class="kpis"><div class="kpi"><b>${st.n}</b><span>${st.n===1?'fångst':'fångster'}</span></div>${st.big?`<div class="kpi"><b>${fmt(st.big.c.weight,3)} kg</b><span>tyngst, ${esc(st.big.d)}</span></div>`:''}${st.perYear!=null?`<div class="kpi"><b>${st.perYear>=0?'+':''}${fmt(st.perYear,2)} kg</b><span>per år</span></div>`:''}${span?`<div class="kpi"><b>${span>730?fmt(span/365.25,1)+' år':span+' d'}</b><span>mellan första och senaste</span></div>`:''}</div>
+      <p class="sub" style="margin:0 0 12px">${esc(i.species||'')} · ${esc(i.water||'')}${st.first?` · första gången ${esc(ivDay(st.first.d))}`:''}</p>
+      ${hero?`<div class="ivhero">${photoTile({id:hero,side:side&&(heroX.c.sides||{})[hero]?side:''})}<span class="ivhy">${heroX.d.slice(0,4)}</span></div>`:''}
+      ${L.length>1&&L.some(anyPh)?`<h3 class="wsub">${side?'Samma sida genom åren':'Bilderna genom åren'}</h3>
+        ${hasV&&hasH?`<div class="seg ivseg2"><button type="button" data-ivside="V" aria-pressed="${side==='V'}">Vänster sida</button><button type="button" data-ivside="H" aria-pressed="${side==='H'}">Höger sida</button></div>`:''}
+        <div class="ivstrip">${L.map(x=>{const ph=side?phOn(x,side):anyPh(x);return `<figure>${ph?photoTile({id:ph,side:''}):`<span class="iph none">${side?'Ingen bild från den sidan':'Ingen bild'}</span>`}<figcaption><b>${x.d.slice(0,4)}</b> ${x.c.weight!=null?fmt(x.c.weight,3)+' kg':x.c.length!=null?fmt(x.c.length)+' cm':''}</figcaption></figure>`}).join('')}</div>`:''}
+      <div class="kpis" style="margin-top:14px"><div class="kpi"><b>${st.n}</b><span>${st.n===1?'fångst':'fångster'}</span></div>${st.big?`<div class="kpi"><b>${fmt(st.big.c.weight,3)} kg</b><span>tyngst, ${esc(st.big.d)}</span></div>`:''}${st.perYear!=null?`<div class="kpi"><b>${st.perYear>=0?'+':''}${fmt(st.perYear,2)} kg</b><span>per år</span></div>`:''}${span?`<div class="kpi"><b>${span>730?fmt(span/365.25,1)+' år':span+' d'}</b><span>mellan första och senaste</span></div>`:''}</div>
       ${i.notes?`<p class="ivnotes"><b>Kännetecken:</b> ${esc(i.notes)}</p>`:''}
-      ${growthSvg(L,'weight','kg')?`<h3 class="wsub">Vikt över tid</h3>${growthSvg(L,'weight','kg')}`:'<p class="sub">Tillväxtkurvan visas när fisken är vägd vid minst två fångster.</p>'}
-      ${growthSvg(L,'length','cm')?`<h3 class="wsub">Längd över tid</h3>${growthSvg(L,'length','cm')}`:''}
-      <h3 class="wsub">Fångster</h3><div class="scroll"><table><thead><tr><th>Datum</th><th>Vikt</th><th>Längd</th>${L.some(x=>x.c.girth!=null)?'<th>Omkrets</th>':''}<th>Swim</th><th>Bete</th></tr></thead><tbody>${L.map((x,n)=>{const pw=n?L.slice(0,n).reverse().find(y=>y.c.weight!=null):null;const dw=pw&&x.c.weight!=null?x.c.weight-pw.c.weight:null;
-        return `<tr data-ivp="${esc(x.p.id)}"><td class="n">${esc(x.d)}</td><td class="n">${x.c.weight!=null?fmt(x.c.weight,3)+' kg':'–'}${dw!=null?` <span class="${dw>=0?'up':'down'}">${dw>=0?'+':''}${fmt(dw,3)}</span>`:''}</td><td class="n">${x.c.length!=null?fmt(x.c.length)+' cm':'–'}</td>${L.some(y=>y.c.girth!=null)?`<td class="n">${x.c.girth!=null?fmt(x.c.girth)+' cm':'–'}</td>`:''}<td>${esc(x.p.spot||'–')}</td><td>${esc(x.c.bait||'')}</td></tr>`}).join('')}</tbody></table></div>
-      ${['V','H',''].filter(s=>byS[s].length).map(s=>`<h3 class="wsub">${s?SIDE_LBL[s]+' sida':'Bilder utan angiven sida'}</h3><div class="iphs">${byS[s].map(ph=>photoTile(ph)).join('')}</div>`).join('')}
+      <h3 class="wsub">Tillväxt</h3>
+      ${gs?`${wN>=2&&lN>=2?`<div class="seg ivseg2"><button type="button" data-ivkey="weight" aria-pressed="${key==='weight'}">Vikt</button><button type="button" data-ivkey="length" aria-pressed="${key==='length'}">Längd</button></div>`:''}
+        ${est?`<p class="ivestbox">Uppskattad ${key==='weight'?'vikt':'längd'} idag: <b>≈${fmt(est.v,key==='weight'?1:0)} ${unit}</b> <span class="sub">gissning utifrån trendlinjen, inte uppmätt</span></p>`:''}
+        ${gs}<p class="sub">Hel linje och fyllda prickar: uppmätt vid fångsterna, siffran är fångsten nedanför.${est?` <b>Streckad linje och ihålig ring: gissning.</b> Den fortsätter från senaste mätningen med lutningen från en rak linje genom alla mätningar (${est.rate>=0?'+':''}${fmt(est.rate,key==='weight'?2:1)} ${unit} per år). Den tar inte hänsyn till säsong (vikten skiftar över året) och blir osäkrare ju längre sedan senaste fångsten.`:''}</p>`
+        :'<p class="sub">Tillväxtkurvan visas när fisken är vägd eller mätt vid minst två fångster.</p>'}
+      <h3 class="wsub">Fångster</h3>
+      <ol class="ivtl">${L.map((x,n)=>{const pw=n?L.slice(0,n).reverse().find(y=>y.c.weight!=null):null,pl=n?L.slice(0,n).reverse().find(y=>y.c.length!=null):null;
+        const dw=pw&&x.c.weight!=null?x.c.weight-pw.c.weight:null,dl=pl&&x.c.length!=null?x.c.length-pl.c.length:null,sp=spotOf(x.p,x.c),tags=cTags(x.c);
+        return `<li><span class="ivdot">${n+1}</span><div class="ivcard" data-ivp="${esc(x.p.id)}">
+          <div class="ivtop"><b>${esc(ivDay(x.d))}</b>${x.c.time?` <span class="sub">kl ${esc(x.c.time)}</span>`:''}<span class="ivbadge${n?'':' first'}">${n?'Återfångad efter '+ivGap(L[n-1].d,x.d):'Första fångsten'}</span></div>
+          <div class="sub">${esc(x.p.water||'')}${sp?' · '+esc(sp):''}${x.c.angler?' · fångad av '+esc(x.c.angler):''}</div>
+          <div class="ivvals">${x.c.weight!=null?`<span><b>${fmt(x.c.weight,3)} kg</b>${dw!=null?` <i class="${dw>=0?'up':'down'}">${dw>=0?'+':''}${fmt(dw,3)}</i>`:''}</span>`:''}${x.c.length!=null?`<span><b>${fmt(x.c.length)} cm</b>${dl!=null?` <i class="${dl>=0?'up':'down'}">${dl>=0?'+':''}${fmt(dl)}</i>`:''}</span>`:''}${x.c.girth!=null?`<span><b>${fmt(x.c.girth)} cm</b> omkrets</span>`:''}${x.c.weight==null&&x.c.length==null?'<span class="sub">Inte vägd eller mätt</span>':''}</div>
+          ${x.c.bait||x.c.rig?`<div class="ivmeta">${x.c.bait?`<span>🎣 ${esc(x.c.bait)}</span>`:''}${x.c.rig?`<span>${esc(x.c.rig)}</span>`:''}</div>`:''}
+          ${tags.length?`<div class="ctags">${tags.map(t=>`<span class="ctag">${esc(t)}</span>`).join('')}</div>`:''}
+          ${cPhotos(x.c).length?`<div class="iphs">${cPhotos(x.c).map(ph=>photoTile({id:ph,side:(x.c.sides||{})[ph]||''})).join('')}</div>`:''}
+          <button type="button" class="ivlink" data-ivopen="${esc(x.p.id)}">Öppna passet ›</button></div></li>`}).join('')}</ol>
+      ${hasPos?`<h3 class="wsub">Var den fångats</h3><div id="ivMap" class="ivmap"></div><p class="sub">Nålen sitter där betet låg om du satt ut det på kartan, annars på swimmets position, passets eller vattnets. Siffrorna är fångsterna ovanför.${pos.some(p=>!p)?` ${pos.filter(p=>!p).length} fångst${pos.filter(p=>!p).length===1?'':'er'} saknar position.`:''}</p>`:''}
+      ${pat.length&&L.length>1?`<h3 class="wsub">Så har ${esc(i.name)} fångats</h3><div class="ivpat">${pat.map(([h,r])=>`<div><h4>${h}</h4>${r.map(([k,v])=>`<div class="ivprow"><span>${esc(k)}</span><b>${v}</b></div>`).join('')}</div>`).join('')}</div>
+        <p class="sub">Räknat på fångsterna av just den här fisken.${L.length<6?' Med så få fångster är det en sammanställning, inte statistik.':''}</p>`:''}
       ${(()=>{const rc=recapCandidates(i);if(!rc.length)return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3><p class="sub">Det finns inga andra ${esc((i.species||'fiskar').toLowerCase())} med bild i ${esc(i.water||'samma vatten')} som inte redan är kopplade till en individ.</p>`;
         const aiOn=claudeKey()&&indivPhotos(id).length,res=RS.res,shown=RS.res?rc.filter(x=>RS.res[x.c.id]).sort((a,b)=>RS.res[b.c.id].score-RS.res[a.c.id].score):rc.slice(0,RS.limit);
         return `<h3 class="wsub">Hitta fler fångster av ${esc(i.name)}</h3>
@@ -297,7 +352,7 @@ function openIndView(id){
     $('#ivClose').onclick=()=>d.close();
     /* Tryck på en bild: alla individens bilder i stort format, i samma ordning som på sidan */
     const allPh=['V','H',''].flatMap(s=>byS[s]),phOf=new Map(allPh.map(ph=>[ph.id,ph]));
-    $('#ivBody').querySelectorAll('.iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,
+    $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,
       cap:pid=>{const ph=phOf.get(pid);return ph?[ph.d,ph.w!=null?fmt(ph.w,3)+' kg':'',ph.side?SIDE_LBL[ph.side]+' sida':''].filter(Boolean).join(' · '):''}})});
     $('#ivCard').onclick=()=>openIndivCard(id);
     const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
@@ -313,7 +368,13 @@ function openIndView(id){
       try{const r=await aiFindRecaptures(i,batch);RS.res=RS.res||{};for(const m of r.matches)RS.res[m.id]=m;RS.done+=batch.length;if(RS.done>=rc.length)RS.done=0;
         const hits=r.matches.filter(m=>m.verdict!=='olik').length;RS.note=(hits?`${hits} ${hits===1?'möjlig träff':'möjliga träffar'}. `:'Inga troliga träffar bland dessa. ')+r.note;draw();$('#ivAI')?.scrollIntoView({block:'start'})}
       catch(e){$('#ivAI').disabled=false;$('#ivAiSt').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
-    $('#ivBody').querySelectorAll('[data-ivp]').forEach(r=>r.onclick=()=>{d.close();openView(r.dataset.ivp)});
+    $('#ivBody').querySelectorAll('[data-ivopen]').forEach(r=>r.onclick=()=>{d.close();openView(r.dataset.ivopen)});
+    $('#ivBody').querySelectorAll('[data-ivside]').forEach(b=>b.onclick=()=>{VS.side=b.dataset.ivside;draw()});
+    $('#ivBody').querySelectorAll('[data-ivkey]').forEach(b=>b.onclick=()=>{VS.key=b.dataset.ivkey;draw()});
+    if(hasPos&&window.L&&$('#ivMap'))setTimeout(()=>{const el=$('#ivMap');if(!el||!d.open)return;const LF=window.L;ivMap=LF.map(el,{scrollWheelZoom:false});addBase(ivMap);
+      const grp=new Map();pos.forEach((p,k)=>{if(!p)return;const g=p.lat.toFixed(5)+'|'+p.lon.toFixed(5);if(!grp.has(g))grp.set(g,{p,n:[]});grp.get(g).n.push(k+1)});
+      const ll=[];for(const {p,n} of grp.values()){ll.push([p.lat,p.lon]);LF.marker([p.lat,p.lon],{icon:LF.divIcon({className:'ivpin',html:`<span>${n.join(',')}</span>`,iconSize:[30,30],iconAnchor:[15,30]})}).addTo(ivMap).bindTooltip(n.map(k=>`${k}: ${L[k-1].d}${spotOf(L[k-1].p,L[k-1].c)?' · '+spotOf(L[k-1].p,L[k-1].c):''}`).join('<br>'),{direction:'top'})}
+      if(ll.length>1)ivMap.fitBounds(ll,{padding:[40,40],maxZoom:17});else ivMap.setView(ll[0],16)},50);
     $('#ivEdit').onclick=()=>{$('#ivBody').insertAdjacentHTML('afterbegin',`<div class="ivform"><label>Namn<input id="ivName" value="${esc(i.name)}" placeholder="Tomt ger ${esc(autoIndivName(i.species,i.id))}"></label><label>Kännetecken<textarea id="ivNotes" rows="3" placeholder="T.ex. tre stora fjäll vid ryggfenan, hack i stjärtfenan">${esc(i.notes||'')}</textarea></label><div class="row"><button type="button" class="btn primary" id="ivSave">Spara</button></div></div>`);$('#ivEdit').remove();
       $('#ivSave').onclick=async()=>{const n=$('#ivName').value.trim()||autoIndivName(i.species,i.id);i.name=n;i.notes=$('#ivNotes').value.trim();await saveRec(i);draw();if(ui.tab==='indiv')renderIndivs()}};
     $('#ivDel').onclick=async()=>{if(!confirm(`Ta bort ${i.name}? Fångsterna finns kvar men kopplas loss från individen.`))return;const now=new Date().toISOString();

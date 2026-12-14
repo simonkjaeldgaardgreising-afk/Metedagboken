@@ -807,7 +807,7 @@ const scenarios = {
     check('fliken Individer', (await page.textContent('#indivList')).includes('2 fångster') && (await page.textContent('#indivList')).includes('1'));
     await page.click('[data-iv]'); await W(300);
     check('tillväxtkurva', !!(await page.$('#indView[open] .gsvg circle')));
-    check('fångsttabell med viktökning', (await page.$$('#ivBody tr[data-ivp]')).length === 2 && (await page.textContent('#ivBody table')).includes('+1,2'));
+    check('tidslinje med viktökning', (await page.$$('#ivBody .ivtl [data-ivp]')).length === 2 && (await page.textContent('#ivBody .ivtl')).includes('+1,2') && (await page.textContent('#ivBody .ivtl')).includes('Återfångad efter'));
     check('vikt per år', (await page.textContent('#ivBody .kpis')).includes('per år'));
     { const n = (await page.$$('#ivBody .iphs img[data-photo]')).length;
       await page.click('#ivBody .iphs img[data-photo] >> nth=0'); await W(400);
@@ -977,6 +977,47 @@ const scenarios = {
     check('inga sidfel', !page.errors.length, page.errors);
     await ctx.close();
   },
+  async 'Individens historia'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    // Tre fångster av samma fisk: bilder från båda sidorna, swim med position, etiketter. Datumen räknas från idag.
+    await page.evaluate(async () => {
+      const t = new Date().toISOString(), day = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); };
+      const img = async col => { const c = new OffscreenCanvas(60, 40), x = c.getContext('2d'); x.fillStyle = col; x.fillRect(0, 0, 60, 40); return c.convertToBlob({ type: 'image/jpeg' }); };
+      for (const [id, col] of [['a1', '#a00'], ['a2', '#0a0'], ['b1', '#00a'], ['c1', '#aa0'], ['c2', '#0aa']]) await put('photos', { id: 'ph-' + id, blob: await img(col) });
+      await put('passes', { id: 'sw1', kind: 'swim', water: 'Gräsdammen', name: 'Udden', lat: 57.1, lon: 14.2, updatedAt: t });
+      const C = [[day(1100), '23:40', 'Udden', 12.5, 100, 'Bröd', { 'ph-a1': 'V', 'ph-a2': 'H' }, []], [day(700), '05:20', 'Vassen', 15.1, 106, 'Majs', { 'ph-b1': 'V' }, ['ärr']], [day(200), '14:40', 'Udden', 17.3, 110, 'Bröd', { 'ph-c1': 'H', 'ph-c2': 'V' }, ['ärr']]];
+      let k = 0; for (const [d, tm, sp, w, l, bait, sides, tags] of C) { await put('passes', { id: 'hp' + k, date: d, water: 'Gräsdammen', spot: sp, photos: [], catches: [{ id: 'hc' + k, species: 'Gräskarp', weight: w, length: l, count: 1, time: tm, bait, photos: Object.keys(sides), sides, tags, indiv: 'ivH' }], createdAt: t, updatedAt: t }); k++; }
+      await put('passes', { id: 'ivH', kind: 'indiv', name: 'Gräskarp 1', species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh();
+    });
+    await tab(page, 'indiv'); await W(300); await page.click('[data-iv="ivH"]'); await W(500);
+    const txt = () => page.textContent('#ivBody');
+    check('stor bild överst', !!(await page.$('#ivBody .ivhero img[data-photo]')));
+    check('samma sida genom åren, tre fångster', (await page.$$('#ivBody .ivstrip figure')).length === 3 && !!(await page.$('[data-ivside="V"][aria-pressed=true]')));
+    const strip = () => page.$$eval('#ivBody .ivstrip img[data-photo]', l => l.map(i => i.dataset.photo).join(','));
+    check('vänster sida', (await strip()) === 'ph-a1,ph-b1,ph-c2', await strip());
+    await page.click('[data-ivside="H"]'); await W(300);
+    check('höger sida, saknad bild visas som tom', (await strip()) === 'ph-a2,ph-c1' && (await page.textContent('#ivBody .ivstrip')).includes('Ingen bild från den sidan'), await strip());
+    check('uppskattad vikt idag är märkt som gissning', /Uppskattad vikt idag: ≈1\d,\d kg/.test(await page.textContent('#ivBody .ivestbox')) && (await page.textContent('#ivBody .ivestbox')).includes('inte uppmätt'));
+    { const tr = await page.$eval('#ivBody .gsvg .ivtrend', l => [+l.getAttribute('x1'), +l.getAttribute('y1')]); const last = await page.$$eval('#ivBody .gsvg g circle', c => { const x = c[c.length - 1]; return [+x.getAttribute('cx'), +x.getAttribute('cy')]; });
+      check('trendlinjen börjar i senaste mätningen', Math.abs(tr[0] - last[0]) < .5 && Math.abs(tr[1] - last[1]) < .5, { tr, last }); }
+    check('ihålig ring med gissning', !!(await page.$('#ivBody .gsvg .ivestc')) && (await page.textContent('#ivBody .gsvg')).includes('gissning'));
+    await page.click('[data-ivkey="length"]'); await W(300);
+    check('längd', (await page.textContent('#ivBody .gsvg')).includes('110 cm') && (await page.textContent('#ivBody .ivestbox')).includes('längd'));
+    check('tidslinje', (await page.$$('#ivBody .ivtl li')).length === 3 && (await txt()).includes('Första fångsten') && (await txt()).includes('Återfångad efter 1 år och 1 månad') && (await page.textContent('#ivBody .ivtl')).includes('+2,6'), await page.textContent('#ivBody .ivtl'));
+    check('etiketter och bete på fångsten', (await page.textContent('#ivBody .ivtl li:nth-child(2)')).includes('ärr') && (await page.textContent('#ivBody .ivtl li:nth-child(2)')).includes('Majs'));
+    check('karta', !!(await page.$('#ivBody #ivMap')) && (await page.evaluate(() => window.__mapCalls.some(c => String(c).startsWith('tile:')))));
+    check('så har den fångats', (await txt()).includes('Så har Gräskarp 1 fångats') && /Udden\s*2/.test(await page.textContent('#ivBody .ivpat')) && /natt\s*1/.test(await page.textContent('#ivBody .ivpat')), await page.textContent('#ivBody .ivpat'));
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/historia-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    await page.click('#ivBody [data-ivopen="hp1"]'); await W(400);
+    check('öppna passet', !(await page.$('#indView[open]')) && (await page.textContent('body')).includes('Majs'));
+    // Senaste fångsten nyligen: ingen gissning
+    await page.evaluate(async () => { const p = all.find(x => x.id === 'hp2'); p.date = new Date().toISOString().slice(0, 10); p.updatedAt = new Date().toISOString(); await put('passes', p); all = await getAll('passes'); refresh(); });
+    await page.evaluate(() => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); openIndView('ivH'); }); await W(400);
+    check('ingen gissning när senaste fångsten är färsk', !(await page.$('#ivBody .ivestbox')) && !(await page.$('#ivBody .ivtrend')));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
   async 'Hitta fler fångster av en individ'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     const calls = [];
@@ -1013,11 +1054,11 @@ const scenarios = {
     check('bästa träffen överst', first.includes('88 %') && first.includes('2021-07-02'), first);
     check('antal träffar visas', (await page.textContent('#ivAiSt')).includes('1 möjlig träff'));
     await page.click('#ivBody [data-rlink]'); await W(400);
-    check('kopplad till individen', (await page.textContent('#ivBody .kpis')).includes('2') && (await page.$$('#ivBody tr[data-ivp]')).length === 2);
+    check('kopplad till individen', (await page.textContent('#ivBody .kpis')).includes('2') && (await page.$$('#ivBody .ivtl [data-ivp]')).length === 2);
     await page.click('#ivBody [data-rcmp]'); await W(300);
     check('jämför individen mot fångsten', !!(await page.$('#cmpDlg[open]')) && (await page.textContent('#cmpDlg')).includes('Tjocka spegeln'));
     await page.click('#cpick'); await W(400);
-    check('koppla från jämförelsen', (await page.$$('#ivBody tr[data-ivp]')).length === 3);
+    check('koppla från jämförelsen', (await page.$$('#ivBody .ivtl [data-ivp]')).length === 3);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Sida på fiskbilden fastställs automatiskt'(b, base) {
