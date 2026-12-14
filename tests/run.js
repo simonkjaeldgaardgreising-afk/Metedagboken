@@ -1208,6 +1208,40 @@ const scenarios = {
     }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Liknande dagar'(b, base) {
+    // 6 pass med samma väder som "prognosen" (4 med egen fisk, 1 med bara sällskapets), 6 sommarpass med helt annat väder, ett pass i ett annat vatten
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly); const ps = [];
+    const A = { temp: 6, pressure: 1012, trend: -2, wind: 4, gust: 8, dir: 225, cloud: 70, precip: 0, code: 3 };
+    for (let i = 0; i < 6; i++) ps.push({ ...tpl, id: 'lk' + i, water: 'Kyrkviken', spot: i < 3 ? 'Udden' : 'Bryggan', date: `202${3 + i % 3}-12-0${1 + i}`, dateEnd: '', start: '13:00', end: '17:00', lat: 57.7, lon: 11.97, target: 'Karp',
+      catches: i < 4 ? [{ id: 'lkc' + i, species: 'Karp', weight: 10 + i, count: 1, length: null, time: '15:00', date: '', bait: 'Tigernötter', notes: '' }] : i === 4 ? [{ id: 'lkc4', species: 'Karp', weight: 20, count: 1, angler: 'Kalle', length: null, time: '15:00', date: '', bait: 'Majs', notes: '' }] : [],
+      weather: { ...A }, photos: [], sample: false });
+    for (let i = 0; i < 6; i++) ps.push({ ...tpl, id: 'lo' + i, water: 'Kyrkviken', spot: 'Udden', date: `2025-07-1${i}`, dateEnd: '', start: '05:00', end: '09:00', lat: 57.7, lon: 11.97, target: 'Karp', catches: [],
+      weather: { temp: 24, pressure: 1030, trend: 3, wind: 9, gust: 12, dir: 45, cloud: 0, precip: 0, code: 0 }, photos: [], sample: false });
+    ps.push({ ...tpl, id: 'lx', water: 'Annan sjö', spot: '', date: '2024-12-03', dateEnd: '', start: '13:00', end: '17:00', lat: 58, lon: 12, target: 'Karp', catches: [], weather: { ...A }, photos: [], sample: false });
+    fx.passes = ps;
+    const F3 = path.join(os.tmpdir(), 'metedagboken-fixtures-lk.json'); fs.writeFileSync(F3, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await tab(page, 'sync'); await page.setInputFiles('#importFile', F3); await W(900);
+    const r = await page.evaluate(() => { passes.find(p => p.id === 'lo5').weather = null; const T = { temp: 6, pressure: 1012, trend: -2, wind: 4, dir: 225, cloud: 70, d: '2026-12-05' };
+      const D = likeDays(T, 'Kyrkviken', '', false), D2 = likeDays(T, 'Kyrkviken', '', true), D3 = likeDays({ ...T, pressure: 990, temp: 25 }, 'Kyrkviken', '', false);
+      return { n: D.top.length, yes: D.yes, base: D.base, baseY: D.baseY, noWx: D.noWx, bait: D.topB && D.topB.name, swim: D.topS && D.topS[0], big: D.big && D.big.c.weight, n2: D2.top.length, n3: D3.top.length,
+        ids: D.top.map(x => x.p.id).sort().join(','), sc: D.top[0].sc }; });
+    check('bara pass med liknande väder', r.n === 6 && r.ids === 'lk0,lk1,lk2,lk3,lk4,lk5', r);
+    check('sällskapets fisk räknas inte', r.yes === 4 && r.baseY === 4 && r.big === 13, r);
+    check('pass utan väder räknas inte men anges', r.base === 11 && r.noWx === 1, r);
+    check('bete och swim', r.bait === 'Tigernötter' && r.swim === 'Udden', r);
+    check('alla vatten tar med andra vatten', r.n2 === 7, r);
+    check('helt annat väder ger inga', r.n3 === 0, r);
+    await tab(page, 'prognos'); await W(400); await page.selectOption('#pwater', 'Kyrkviken'); await W(900);
+    const t = await page.textContent('#likeDays');
+    check('rutan visas under prognosen', /Liknande dagar i dagboken/.test(t) && /Prognos .*hPa/.test(t), t.slice(0, 200));
+    await page.click('#likeDays [data-lkall="1"]'); await W(200);
+    check('växeln Alla vatten', await page.$eval('#likeDays [data-lkall="1"]', e => e.classList.contains('on')));
+    const card = await page.$('#likeDays [data-lkp]');
+    if (card) { await card.click(); await W(500); check('passet öppnas', await page.$eval('#viewSheet', e => e.classList.contains('open') || e.open || getComputedStyle(e).display !== 'none').catch(() => false)); await page.evaluate(() => closeSheets()); await W(300); }
+    await tab(page, 'idag'); await W(600);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Mäskning: blandningar, mäska igen, kampanj och analys'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     let promptAnswer = 'Höstmix';

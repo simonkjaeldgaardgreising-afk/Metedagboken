@@ -155,21 +155,90 @@ function drawPrognos(el,j){
   const partLbl=c=>{if(c.pi===4){const x=new Date(addDays(c.d,1)+'T12:00:00');return (c.d===todayStr()?'inatt':'natten mot '+DAYS[x.getDay()]+' '+x.getDate())}return dl(c.d)+' '+PARTS[c.pi].toLowerCase()};
   if(!ui.pSel||!cells.find(c=>c.d+c.pi===ui.pSel))ui.pSel=best?best.d+best.pi:null;
   {const tc=cells.filter(c=>c.d===todayStr()),tb=tc.slice().sort((a,b)=>b.p-a.p)[0];
-   todayFc={day:todayStr(),water:ui.pWater,sp,base:M.base,best:tb?{p:tb.p,lbl:partLbl(tb),a:tb.a,b:tb.b,word:word(tb.p),w:tb.w}:null,next:best?{p:best.p,lbl:partLbl(best)}:null}}
+   todayFc={day:todayStr(),water:ui.pWater,sp,base:M.base,best:tb?{p:tb.p,lbl:partLbl(tb),a:tb.a,b:tb.b,word:word(tb.p),w:tb.w,d:tb.d}:null,next:best?{p:best.p,lbl:partLbl(best),w:best.w,d:best.d}:null}}
   el.innerHTML=`${thinTxt}
    ${best?`<div class="best"><b>${pct(best.p)}</b><div><div style="font-weight:600;font-size:18px">Bäst: ${partLbl(best)}, kl ${pad2(best.a%24)}–${pad2((best.b+1)%24)}</div><div style="opacity:.85;font-size:14px">Chans till ${sp?esc(sp):'fisk'} jämfört med ditt snitt på ${pct(M.base)} i ${esc(ui.pWater)}</div></div></div>`:''}
    <div class="scroll"><div class="fgrid"><div></div>${PARTS.map((p,i)=>`<div class="h"><span class="hl">${p}</span><span class="hs">${['Gryn.','Förm.','Efterm.','Skymn.','Natt'][i]}</span></div>`).join('')}
    ${grid.map((row,ri)=>`<div class="d">${dl(days[ri])}<small>${esc(WMO[row.find(Boolean)?.w.code]||'')}</small></div>${row.map(c=>c?`<div class="cell${c.past?' past':''}${ui.pSel===c.d+c.pi?' sel':''}" data-k="${c.d+c.pi}" style="background:${color(c.p)}"><b>${Math.round(c.p*100)}</b><span>${fmt(c.w.temp,0)}° ${fmt(c.w.wind,0)} m/s ${c.w.trend==null?'':c.w.trend<-1.5?'↘':c.w.trend>1.5?'↗':'→'}</span></div>`:'<div></div>').join('')}`).join('')}
    </div></div>
-   <div id="why"></div>
+   <div id="why"></div><div id="likeDays"></div>
    <p class="sub" style="margin-top:14px">Prognosen bygger på ${scopeTxt} och jämför kommande väder (lufttryck och trend, vind, moln, regn, temperatur), tid på dygnet, månfas och säsong med hur det gått tidigare. ${M.n<25?'Med färre än 25 pass vägs även allmänna tumregler in, t.ex. att gryning, skymning och fallande tryck brukar vara bra.':''} Det är sannolikheter, inga löften.</p>`;
   const showWhy=()=>{const c=cells.find(c=>c.d+c.pi===ui.pSel)||grid.flat().find(c=>c&&c.d+c.pi===ui.pSel);const w=$('#why');if(!c){w.innerHTML='';return}
     w.innerHTML=`<h2 class="sec">${partLbl(c)} · ${pct(c.p)} · ${word(c.p)}</h2>
     <p class="sub" style="margin:2px 0 0">${esc(WMO[c.w.code]||'')}, ${fmt(c.w.temp,0)}°, ${fmt(c.w.wind,0)} m/s ${compass(c.w.dir)}, ${fmt(c.w.pressure,0)} hPa ${trendTxt(c.w.trend)}, ${fmt(c.w.cloud,0)} % moln${c.w.precip>.2?', '+fmt(c.w.precip)+' mm regn':''}, ${esc(moon(c.d).name.toLowerCase())}.</p>
-    <div class="reasons">${c.reasons.slice(0,6).map(r=>`<div class="reason"><span class="${r.d>0?'up':'dn'}">${r.d>0?'▲':'▼'}</span><span><b>${esc(r.F.name)}: ${esc(r.F.bins[r.b].toLowerCase())}.</b> ${r.s.n?`${r.s.y} av ${r.s.n} pass gav fisk (${pct(r.s.y/r.s.n)}).`:'Inga egna pass med detta än.'}${Math.abs(r.pr)>.02?' <span class="sub">Tumregel vägs in.</span>':''}</span></div>`).join('')||'<p class="sub">Inget sticker ut – förhållandena liknar ditt snitt.</p>'}</div>`};
+    <div class="reasons">${c.reasons.slice(0,6).map(r=>`<div class="reason"><span class="${r.d>0?'up':'dn'}">${r.d>0?'▲':'▼'}</span><span><b>${esc(r.F.name)}: ${esc(r.F.bins[r.b].toLowerCase())}.</b> ${r.s.n?`${r.s.y} av ${r.s.n} pass gav fisk (${pct(r.s.y/r.s.n)}).`:'Inga egna pass med detta än.'}${Math.abs(r.pr)>.02?' <span class="sub">Tumregel vägs in.</span>':''}</span></div>`).join('')||'<p class="sub">Inget sticker ut – förhållandena liknar ditt snitt.</p>'}</div>`;likeRender(c,partLbl(c))};
   el.querySelectorAll('.cell').forEach(c=>c.onclick=()=>{ui.pSel=c.dataset.k;el.querySelectorAll('.cell').forEach(x=>x.classList.toggle('sel',x===c));showWhy()});
   showWhy();
 }
+
+/* ---------- liknande dagar: prognosen mot uppmätt väder i tidigare pass ---------- */
+/* Jämför prognosen för en dygnsdel med p.weather (Open-Meteo, uppmätt/historik) i tidigare pass.
+   Varje faktor blir lika (2), nära (1) eller annat (0); vikterna i LIKE_W, lufttrycket väger tyngst.
+   Pass med minst 60 % likhet och tryck inom 6 hPa visas, högst 10. Inget gissas: pass utan väder räknas inte. */
+const LIKE_W={press:3,trend:2,temp:2,wind:1.5,dir:1,moon:1,cloud:.7,season:1.5};
+const likeTrend=t=>t==null?null:t<-1.5?0:t>1.5?2:1;
+const likeMoon=p=>p<.125||p>=.875?0:p<.375?1:p<.625?2:3;
+const likeDoy=d=>{const x=new Date(d+'T12:00:00');return Math.floor((x-new Date(x.getFullYear(),0,1))/864e5)};
+const LIKE_MON=['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
+function likeCmp(T,p){const w=p.weather;if(!w||w.pressure==null||T.pressure==null)return null;const m=p.moon||moon(p.date);const F=[];
+  const add=(k,lbl,txt,lev)=>F.push({k,lbl,txt,lev});
+  const dp=Math.abs(w.pressure-T.pressure);add('press','Tryck',fmt(w.pressure,0)+' hPa',dp<=3?2:dp<=6?1:0);
+  const tc=likeTrend(w.trend),Tc=likeTrend(T.trend);add('trend','Trend',['fallande','stabilt','stigande'][tc]??'–',tc==null||Tc==null?0:tc===Tc?2:Math.abs(tc-Tc)===1?1:0);
+  const dt=w.temp==null||T.temp==null?99:Math.abs(w.temp-T.temp);add('temp','Luft',w.temp==null?'–':fmt(w.temp,0)+'°',dt<=2?2:dt<=4?1:0);
+  const dw=w.wind==null||T.wind==null?99:Math.abs(w.wind-T.wind);add('wind','Vind',w.wind==null?'–':fmt(w.wind,0)+' m/s',dw<=1.5?2:dw<=3?1:0);
+  const da=w.dir==null||T.dir==null?999:Math.abs(((w.dir-T.dir)%360+540)%360-180);add('dir','Från',compass(w.dir)||'–',da<=45?2:da<=90?1:0);
+  const mm=likeMoon(m.phase),Tm=likeMoon(moon(T.d).phase);add('moon','Måne',['nymåne','tilltagande','fullmåne','avtagande'][mm],mm===Tm?2:Math.abs(mm-Tm)%2===1?1:0);
+  const dc=w.cloud==null||T.cloud==null?99:Math.abs(w.cloud-T.cloud);add('cloud','Moln',w.cloud==null?'–':fmt(w.cloud,0)+' %',dc<=20?2:dc<=40?1:0);
+  let dd=Math.abs(likeDoy(p.date)-likeDoy(T.d));dd=Math.min(dd,365-dd);add('season','Årstid',LIKE_MON[+p.date.slice(5,7)-1],dd<=21?2:dd<=45?1:0);
+  const tot=Object.values(LIKE_W).reduce((a,b)=>a+b,0);
+  return {p,F,sc:F.reduce((s,f)=>s+LIKE_W[f.k]*f.lev/2,0)/tot}}
+/* T = {...väder från windowStats, d: datum}. Ger null om inget pass har väder. */
+function likeDays(T,water,sp,all){
+  const own=passes.some(p=>!p.sample&&!p.pbOnly);
+  const pool=modelPasses(passes.filter(p=>(all||p.water===water)&&(!own||!p.sample)&&p.date<todayStr()),sp);
+  const withWx=pool.filter(p=>p.weather&&p.weather.pressure!=null);if(!withWx.length)return null;
+  const fishOf=p=>(p.catches||[]).filter(c=>!c.angler&&c.species&&(!sp||c.species===sp));
+  const top=withWx.map(p=>likeCmp(T,p)).filter(r=>r&&r.sc>=.6&&r.F[0].lev>0).sort((a,b)=>b.sc-a.sc).slice(0,10);
+  top.forEach(r=>r.fish=fishOf(r.p));
+  const yes=top.filter(r=>r.fish.length).length,baseY=withWx.filter(p=>fishOf(p).length).length;
+  const fish=top.flatMap(r=>r.fish.map(c=>({c,p:r.p}))),nf=fish.reduce((t,x)=>t+cnt(x.c),0);
+  const bait={},swim={};fish.forEach(({c,p})=>{if(c.bait){const k=normB(c.bait);(bait[k]=bait[k]||{name:c.bait.trim(),n:0}).n+=cnt(c)}const s=spotOf(p,c);if(s)swim[s]=(swim[s]||0)+cnt(c)});
+  return {top,yes,base:withWx.length,baseY,noWx:pool.length-withWx.length,fish,nf,
+    topB:Object.values(bait).sort((a,b)=>b.n-a.n)[0]||null,topS:Object.entries(swim).sort((a,b)=>b[1]-a[1])[0]||null,
+    big:fish.filter(x=>x.c.weight!=null&&!(x.c.count>1)).sort((a,b)=>b.c.weight-a.c.weight)[0]||null}}
+const likeDate=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.toLocaleDateString('sv-SE',{day:'numeric',month:'short',year:'numeric'})};
+function likeRender(c,lbl){const el=$('#likeDays');if(!el)return;
+  const T={...c.w,d:c.d},all=!!ui.lkAll,sp=ui.pSpecies,D=likeDays(T,ui.pWater,sp,all);
+  const tr=['fallande','stabilt','stigande'][likeTrend(T.trend)]||'';
+  const head=`<div class="lkhead"><h2 class="sec" style="margin:0">Liknande dagar i dagboken</h2><span class="lkseg" role="group"><button type="button" data-lkall="0" class="${all?'':'on'}">${esc(ui.pWater)}</button><button type="button" data-lkall="1" class="${all?'on':''}">Alla vatten</button></span></div>
+    <p class="sub" style="margin:4px 0 0">Prognos ${esc(lbl)}: ${fmt(T.pressure,0)} hPa ${tr}, ${fmt(T.temp,0)}°, ${fmt(T.wind,0)} m/s från ${compass(T.dir)}, ${fmt(T.cloud,0)} % moln, ${esc(moon(T.d).name.toLowerCase())}.</p>`;
+  const foot=`<p class="sub" style="margin-top:12px">Jämför prognosen med det uppmätta vädret (Open-Meteo) under dina tidigare pass: lufttryck och trend, temperatur, vind och vindriktning, moln, månfas och årstid. Lufttrycket väger tyngst och får skilja högst 6 hPa. Visar pass med minst 60 % likhet, högst 10.${D&&D.noWx?` ${D.noWx} pass saknar hämtat väder och är inte med.`:''}</p>`;
+  if(!D||!D.top.length){el.innerHTML=`<section class="lk">${head}<p class="empty" style="margin-top:10px">${D?'Inga av dina pass hade liknande väder.':'Dina pass här saknar hämtat väder. Hämta väder under Synk &amp; backup så kan de jämföras.'}</p>${foot}</section>`;bindLike(c,lbl);return}
+  const n=D.top.length,show=ui.lkMore?D.top:D.top.slice(0,6),spTxt=sp?esc(sp.toLowerCase()):'fisk';
+  el.innerHTML=`<section class="lk">${head}
+   <div class="lksum"><span class="big">${D.yes} av ${n}</span><div><b>liknande pass gav ${spTxt} (${pct(D.yes/n)})</b><div class="vs">Alla dina pass ${all?'':'i '+esc(ui.pWater)+' '}med väder: ${pct(D.baseY/D.base)} (${D.base} pass)</div></div>
+    <div class="lkbar">${D.top.map(r=>`<i class="${r.fish.length?'y':''}"></i>`).join('')}</div></div>
+   ${D.big||D.topB||D.topS?`<div class="lkfacts">
+    ${D.big?`<div class="lkfact"><span class="sub">Största fisken de dagarna</span><b>${esc(D.big.c.species)} ${fmt(D.big.c.weight,1)} kg</b>${esc(D.big.p.date)}${spotOf(D.big.p,D.big.c)?' · '+esc(spotOf(D.big.p,D.big.c)):''}</div>`:''}
+    ${D.topB?`<div class="lkfact"><span class="sub">Bete som gav mest</span><b>${esc(D.topB.name)}</b>${D.topB.n} av ${D.nf} fiskar</div>`:''}
+    ${D.topS?`<div class="lkfact"><span class="sub">Swim som gav mest</span><b>${esc(D.topS[0])}</b>${D.topS[1]} ${D.topS[1]===1?'fisk':'fiskar'}</div>`:''}</div>`:''}
+   <div class="lkleg"><span class="lkc l">lika</span><span class="lkc n">nära</span><span class="lkc">annat</span><span>jämfört med prognosen</span></div>
+   <div class="lklist">${show.map(r=>{const f=r.fish,nfi=f.reduce((t,c)=>t+cnt(c),0);
+    return `<button type="button" class="lkcard" data-lkp="${esc(r.p.id)}"><span class="lktop"><span class="d">${likeDate(r.p.date)}</span><span class="w">${all?esc(r.p.water)+(r.p.spot?' · ':''):''}${esc(r.p.spot||'')}${r.p.start?' · '+esc(r.p.start)+(r.p.end?'–'+esc(r.p.end):''):''}</span>
+     <span class="lkres ${nfi?'y':'n'}">${nfi?nfi+' '+(nfi===1?'fisk':'fiskar'):'Blankpass'}</span></span>
+     ${nfi?`<span class="lkfish">${f.slice(0,3).map(catchTxt).join(', ')}${f.length>3?' …':''}${f[0].bait?` <span class="sub">· ${esc(f[0].bait)}</span>`:''}</span>`:''}
+     <span class="lkchips">${r.F.map(x=>`<span class="lkc${x.lev===2?' l':x.lev===1?' n':''}"><span class="k">${x.lbl}</span> ${esc(x.txt)}</span>`).join('')}<span class="lkmatch">Likhet <span class="m"><i style="width:${Math.round(r.sc*100)}%"></i></span> ${Math.round(r.sc*100)} %</span></span></button>`}).join('')}</div>
+   ${n>6&&!ui.lkMore?`<button type="button" class="btn small lkmore" id="lkMore">Visa alla ${n}</button>`:''}
+   ${foot}</section>`;
+  bindLike(c,lbl)}
+function bindLike(c,lbl){const el=$('#likeDays');
+  el.querySelectorAll('[data-lkall]').forEach(b=>b.onclick=()=>{ui.lkAll=b.dataset.lkall==='1';ui.lkMore=false;likeRender(c,lbl)});
+  el.querySelectorAll('[data-lkp]').forEach(b=>b.onclick=()=>openView(b.dataset.lkp));
+  const m=$('#lkMore');if(m)m.onclick=()=>{ui.lkMore=true;likeRender(c,lbl)}}
+/* Rutan på Idag: dagens bästa dygnsdel, annars den bästa framöver */
+function likeIdagCard(fc,card){const x=fc&&(fc.best||fc.next);if(!x||!x.w||!x.d)return'';
+  const D=likeDays({...x.w,d:x.d},fc.water,fc.sp,false);if(!D||!D.top.length)return'';
+  return card('prognos','🔁','Liknande dagar',`Prognosen ${esc(x.lbl)} liknar <b>${D.top.length}</b> av dina pass. <b>${D.yes}</b> gav ${fc.sp?esc(fc.sp.toLowerCase()):'fisk'} (${pct(D.yes/D.top.length)}, snitt ${pct(D.baseY/D.base)}).<br><span class="sub">${esc(fc.water)}${D.topB?' · mest på '+esc(D.topB.name.toLowerCase()):''}</span>`)}
 
 /* ---------- waters & records ---------- */
 function renderWaters(){

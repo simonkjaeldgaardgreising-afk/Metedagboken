@@ -33,6 +33,7 @@ function renderIdag(){
     <div class="idgrid">
       ${(goalProgress(gy)&&gy===addY)||goalNewYearHtml(gy)?'':`<button type="button" class="icard2 goaladd" id="goalAdd"><span class="ic2">🏆</span><span class="icb2"><b>${dec?'Mål för '+addY:'Mina mål'}</b><span>Sätt upp egna mål, t.ex. en gräskarp över 15 kg eller reggor på nya arter, och följ hur nära du är.</span></span></button>`}
       ${!on('prognos')?'':card('prognos','🎯','Prognos idag',fc&&fc.best?`${esc(fc.best.word)}: <b>${Math.round(fc.best.p*100)} %</b> ${esc(fc.best.lbl)}, kl ${pad2(fc.best.a%24)}–${pad2((fc.best.b+1)%24)}<br><span class="sub">${esc(fc.water||'')}${fc.sp?' · '+esc(fc.sp):''}${fc.best.w?` · ${fmt(fc.best.w.temp,0)}°, ${fmt(fc.best.w.wind,0)} m/s`:''}</span>`:fc&&fc.next?`Bäst framöver: <b>${Math.round(fc.next.p*100)} %</b> ${esc(fc.next.lbl)}`:passes.some(p=>p.lat!=null)?'Hämtar prognos…':'Logga ett pass med plats så visas en prognos här.')}
+      ${on('like')?(()=>{try{return likeIdagCard(fc,card)}catch{return''}})():''}
       ${wheelTxt&&on('season')?card('prognos','🧭','Säsongen',wheelTxt):''}
       ${!on('shop')?'':card('shop','🛒','Inköpslista',shopOpen.length?`${shopOpen.length} ${shopOpen.length===1?'sak':'saker'}: ${shopOpen.slice(0,3).map(x=>esc(x.text)).join(', ')}${shopOpen.length>3?' …':''}`:'Inget att köpa just nu.')}
       ${on('flow')?'<div id="idFlow" class="idflow"></div>':''}
