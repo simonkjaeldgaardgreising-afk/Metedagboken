@@ -2472,7 +2472,7 @@ const scenarios = {
     const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 844 } });
     const nav = await page.$eval('nav.tabs', n => { const r = n.getBoundingClientRect(); return { pos: getComputedStyle(n).position, bottom: Math.round(r.bottom) }; });
     check('menyn ligger längst ner', nav.pos === 'fixed' && nav.bottom === 844, nav);
-    check('sidhuvudet är smalt', await page.$eval('header.top', h => h.getBoundingClientRect().height) < 70);
+    check('sidhuvudet är smalt', await page.$eval('header.top', h => h.getBoundingClientRect().height < (document.documentElement.classList.contains('jul') ? 90 : 70)));
     check('antal pass visas på Idag', /\d+ pass · \d+ fångster/.test(await (await tab(page, 'idag'), page.textContent('.idtot'))));
     check('Mäskning dold tills Mer öppnas', !(await page.isVisible('nav.tabs [data-tab=mask]')));
     await page.click('#tabMore'); await W(150);
