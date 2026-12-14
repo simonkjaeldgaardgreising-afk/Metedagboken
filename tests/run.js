@@ -396,6 +396,32 @@ const scenarios = {
     check('synkas när nätet kommer tillbaka', drive.json().passes.some(p => p.water === 'Offlinesjön'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Offline efter uppdatering och på svagt nät'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(1200);
+    const own = (await page.evaluate(() => caches.keys()));
+    check('appens cache finns', own.some(k => k.startsWith('metedagboken-')), own);
+    check('kartbiblioteket sparas när appen installeras', await page.evaluate(() => caches.match('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js').then(m => !!m)));
+    /* Ny version av appen: den gamla cachen tas bort, men kartbiblioteket och resten ska följa med */
+    const swSrc = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').replace(/const VERSION = '[^']+'/, "const VERSION = 'test-ny'");
+    const SWF = path.join(__dirname, '..', 'sw.js'), swOrig = fs.readFileSync(SWF, 'utf8');
+    try { fs.writeFileSync(SWF, swSrc); await page.evaluate(async () => { const reg = await navigator.serviceWorker.getRegistration(); await reg.update(); });
+    await page.waitForFunction(() => caches.keys().then(k => k.includes('metedagboken-test-ny') && !k.some(x => x.startsWith('metedagboken-') && x !== 'metedagboken-test-ny')), null, { timeout: 15000 }).catch(() => {}); } finally { fs.writeFileSync(SWF, swOrig); }
+    const keys = await page.evaluate(() => caches.keys());
+    check('ny version: bara den nya cachen finns kvar', keys.includes('metedagboken-test-ny') && keys.filter(k => k.startsWith('metedagboken-')).length === 1, keys);
+    await ctx.setOffline(true); await page.reload(); await W(1500);
+    check('öppnas utan nät direkt efter en uppdatering', (await page.textContent('h1')) === 'Metedagboken' && await page.evaluate(() => !!window.L && typeof window.L.map === 'function'), await page.evaluate(() => typeof window.L));
+    check('passen syns utan nät', (await page.$$('#list .card')).length > 0 || (await page.textContent('body')).includes('Testsjön'));
+    await ctx.setOffline(false);
+    /* Svagt nät: förfrågningarna får aldrig något svar. Appen ska öppnas från det sparade inom några sekunder. */
+    const host = new URL(base).host; let hung = 0;
+    const hungU = []; await ctx.route(u => new URL(u).host === host, r => { hung++; hungU.push(r.request().url().replace(base, '') + ' ' + (r.request().serviceWorker() ? 'SW' : 'sida')); });
+    const t0 = Date.now(); await page.reload({ waitUntil: 'commit', timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => document.readyState === 'complete' && typeof countVisit === 'function' && document.body.textContent.includes('Testsjön'), null, { timeout: 20000 }).catch(() => {});
+    const ms = Date.now() - t0;
+    check('öppnas på svagt nät inom 10 sekunder', ms < 10000 && (await page.textContent('body').catch(() => '')).includes('Testsjön'), { ms, hung, hungU, h1: await page.evaluate(() => document.readyState + ' ' + document.body?.innerHTML.length).catch(e => e.message) });
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Bakåt och framåt i webbläsaren'(b, base) {
     const { ctx, page } = await newApp(b, base);
     const where = () => page.evaluate(() => { const v = document.querySelector('#viewSheet'), e = document.querySelector('#editSheet');
