@@ -962,7 +962,9 @@ html.jul header.top{padding-bottom:30px}
 .fbh.nw,.fbh.n,.fbh.ne{top:0}.fbh.w,.fbh.e{top:50%}.fbh.sw,.fbh.s,.fbh.se{top:100%}
 @media(pointer:coarse){.fbh{width:18px;height:18px;margin:-10px 0 0 -10px}}
 .fbside{align-items:center;margin-top:10px}
-.fbside .btn.on{border-color:var(--fly);background:var(--soft)}
+.fbside .btn.on,.fjsides .btn.on,.cside .btn.on{border-color:var(--fly);background:var(--soft)}
+.fjsides{display:inline-flex;gap:4px;flex-wrap:wrap}.cside{margin-top:10px;align-items:center;gap:6px}
+.fjsnote{margin:4px 0 6px}
 .cph .fbx{top:auto;bottom:2px;right:2px;width:auto;height:auto;border-radius:5px;padding:3px 5px;font:600 11px/1 Barlow,sans-serif;background:rgba(0,0,0,.65)}
 .cph .fbx.on{background:#2e7d32}
 @media(max-width:560px){.fjmeta{grid-template-columns:1fr}.fjmeta span+span{text-align:left}.fjbtns .btn{flex:1}}

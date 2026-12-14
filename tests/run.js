@@ -904,6 +904,50 @@ const scenarios = {
     check('inga sidfel', !page.errors.length, page.errors);
     await ctx.close();
   },
+  async 'Byt sida i återfångstsökningen'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    /* Två fångster av samma fisk med bild från båda sidorna, och en annan fisk med bara vänster sida */
+    const n = await page.evaluate(async () => {
+      const pat = seed => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; const c = new OffscreenCanvas(900, 600), x = c.getContext('2d');
+        x.fillStyle = '#6b6440'; x.fillRect(0, 0, 900, 600); x.fillStyle = '#c8c0a0'; x.fillRect(80, 150, 740, 300);
+        for (let i = 0; i < 700; i++) { const g = 40 + r() * 150 | 0; x.fillStyle = `rgb(${g},${g * .9 | 0},${g * .6 | 0})`; x.beginPath(); x.ellipse(90 + r() * 720, 160 + r() * 280, 4 + r() * 14, 3 + r() * 9, r() * 3, 0, 7); x.fill(); }
+        return c; };
+      const moved = c => { const d = new OffscreenCanvas(900, 600), x = d.getContext('2d'); x.fillStyle = '#333'; x.fillRect(0, 0, 900, 600); x.filter = 'brightness(1.15)'; x.drawImage(c, 0, 0, 900, 600, 60, 40, 810, 540); return d; };
+      const L = pat(12345), R = pat(424242), B = pat(98765);
+      const imgs = { l1: L, l2: moved(L), r1: R, r2: moved(R), b: B, u: pat(777) };
+      for (const [id, c] of Object.entries(imgs)) await put('photos', { id: 'ph-' + id, blob: await c.convertToBlob({ type: 'image/jpeg', quality: .92 }) });
+      const box = [.067, .2, .933, .8], now = new Date().toISOString();
+      const mk = (id, date, ph, sides) => ({ id, water: 'Sidviken', date, updatedAt: now, photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: 10, photos: ph.map(x => 'ph-' + x),
+        sides: Object.fromEntries(ph.map((x, i) => ['ph-' + x, sides[i]]).filter(x => x[1])), boxes: Object.fromEntries(ph.map(x => ['ph-' + x, box]).filter((x, i) => sides[i])) }] });
+      const P = [mk('p1', '2021-06-01', ['l1', 'r1'], ['V', 'H']), mk('p2', '2023-07-02', ['l2', 'r2', 'u'], ['V', 'H', '']), mk('p3', '2022-05-05', ['b'], ['V'])];
+      for (const p of P) { await put('passes', p); all.push(p); }
+      refresh(); return passes.filter(p => p.water === 'Sidviken').length;
+    });
+    check('testpassen finns', n === 3, n);
+    await tab(page, 'indiv'); await page.click('#iFind'); await W(300);
+    await page.selectOption('#fjW', 'Sidviken'); await W(200);
+    await page.click('#fjGo'); await page.waitForSelector('.fjitem, #fjBody h3', { timeout: 120000 }); await W(500);
+    const btns = await page.$$eval('.fjitem [data-fjside]', L => L.map(b => b.textContent + (b.classList.contains('on') ? '*' : '')));
+    check('ett par med val av sida', (await page.$$('.fjitem')).length === 1 && btns.length === 2 && btns.some(x => x.startsWith('Vänster')) && btns.some(x => x.startsWith('Höger')) && btns.filter(x => x.endsWith('*')).length === 1, btns);
+    check('bilder utan sida nämns', (await page.textContent('.fjitem')).includes('1 bild av de här fångsterna saknar ruta eller sida'));
+    const pts = async () => page.textContent('.fjitem .fjhead b');
+    const s0 = await pts(), other = btns.find(x => !x.endsWith('*')).startsWith('Vänster') ? 'V' : 'H';
+    const sig = () => page.$eval('.fjcv', c => c.toDataURL());
+    const c0 = await sig();
+    await page.click(`.fjitem [data-side=${other}]`); await W(1200);
+    check('andra sidan visas', await page.$eval(`.fjitem [data-side=${other}]`, b => b.classList.contains('on')) && (await pts()).includes('matchande punkter') && (await sig()) !== c0, [s0, await pts()]);
+    await page.click('[data-fjcmp]'); await W(400);
+    const lbl = async () => page.$$eval('#cmpDlg .cbar .sub', L => L.map(x => x.textContent));
+    const sideTxt = other === 'V' ? 'Vänster sida' : 'Höger sida', otherTxt = other === 'V' ? 'Höger sida' : 'Vänster sida';
+    check('jämförelsen öppnas på vald sida', (await lbl()).every(x => x.includes(sideTxt)) && (await page.$$('#cmpDlg [data-cside]')).length === 2, await lbl());
+    await page.click(`#cmpDlg [data-cside=${other === 'V' ? 'H' : 'V'}]`); await W(300);
+    check('sidbyte i jämförelsen byter båda bilderna', (await lbl()).every(x => x.includes(otherTxt)), await lbl());
+    if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/jamfor-dator.png' }); await page.click('#cclose'); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/sida-dator.png' });
+      await page.setViewportSize({ width: 390, height: 844 }); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(800); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/sida-mobil.png' });
+      await page.click('[data-fjcmp]'); await W(400); await page.screenshot({ path: process.env.SHOT + '/jamfor-mobil.png' }); await page.click('#cclose'); }
+    check('inga sidfel', !page.errors.length, page.errors);
+    await ctx.close();
+  },
   async 'Hitta fler fångster av en individ'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     const calls = [];

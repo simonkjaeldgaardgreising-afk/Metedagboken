@@ -61,7 +61,10 @@ function openIndPick(c,p,done){
 
 /* Jämför bilder sida vid sida: zooma och panorera båda samtidigt, spegelvänd vid behov */
 function openCompare(left,right,o={}){
-  const d=$('#cmpDlg');const st={li:0,ri:0,z:1,x:0,y:0,flip:false};
+  const d=$('#cmpDlg');const st={li:o.li||0,ri:o.ri||0,z:1,x:0,y:0,flip:false};
+  /* Byt sida på båda samtidigt när båda har bilder från vänster och höger sida */
+  const has=(arr,z)=>arr.some(q=>q.side===z),both=['V','H'].filter(z=>has(left,z)&&has(right,z)).length===2;
+  const toSide=(arr,i,z)=>{if((arr[i]||{}).side===z)return i;const j=arr.findIndex(q=>q.side===z);return j<0?i:j};
   const regs=(o.regions||[]);
   const pane=(arr,i,k)=>{const ph=arr[i];return `<div class="cpane"><div class="cview" data-cv="${k}">${ph?`<div class="cinner"><div class="cfit"><img data-photo="${esc(ph.id)}" alt="">${(i===0?regs:[]).map((r,n)=>{const b=k==='l'?r.query:r.candidate;return b?`<span class="creg" style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%"><em>${n+1}</em></span>`:''}).join('')}</div></div>`:'<p class="sub">Ingen bild</p>'}</div>
     <div class="cbar">${arr.length>1?`<button type="button" class="btn small" data-cprev="${k}">‹</button>`:''}<span class="sub">${ph?[k==='l'?esc(o.leftLbl||'Ny fångst'):esc(ph.d||''),ph.side?SIDE_LBL[ph.side]+' sida':'',ph.w!=null?fmt(ph.w,3)+' kg':''].filter(Boolean).join(' · '):''}${arr.length>1?` (${i+1}/${arr.length})`:''}</span>${arr.length>1?`<button type="button" class="btn small" data-cnext="${k}">›</button>`:''}</div></div>`};
@@ -70,6 +73,7 @@ function openCompare(left,right,o={}){
     $('#cmpBody').innerHTML=`<h2 tabindex="-1" autofocus>Jämför${o.title?' med '+esc(o.title):''}</h2>
       <div class="cgrid">${pane(left,st.li,'l')}${pane(right,st.ri,'r')}</div>
       ${regs.length?`<ol class="cregs">${regs.map(r=>`<li>${esc(r.note||'')}</li>`).join('')}</ol>`:''}
+      ${both?`<div class="row cside" role="group" aria-label="Sida"><span class="sub">Sida:</span>${['V','H'].map(z=>{const on=(left[st.li]||{}).side===z&&(right[st.ri]||{}).side===z;return `<button type="button" class="btn small${on?' on':''}" data-cside="${z}" aria-pressed="${on}">${SIDE_LBL[z]}</button>`}).join('')}</div>`:''}
       <div class="row cctl"><label class="sub">Zoom <input type="range" min="1" max="6" step="0.1" value="${st.z}" id="cz"></label><button type="button" class="btn small" id="cflip">${st.flip?'Normal':'Spegelvänd höger'}</button><button type="button" class="btn small" id="creset">Återställ</button></div>
       <p class="sub" style="margin:4px 0 0">Dra i en bild för att flytta båda. Nyp eller använd reglaget för att zooma.</p>
       <div class="row wbtns">${o.onPick?'<button type="button" class="btn primary" id="cpick">Det är samma fisk</button>':''}<button type="button" class="btn" id="cclose">Stäng</button></div>`;
@@ -77,6 +81,7 @@ function openCompare(left,right,o={}){
     $('#cz').oninput=e=>{st.z=+e.target.value;apply()};
     $('#cflip').onclick=()=>{st.flip=!st.flip;draw()};$('#creset').onclick=()=>{st.z=1;st.x=st.y=0;draw()};
     $('#cclose').onclick=()=>d.close();if($('#cpick'))$('#cpick').onclick=()=>{d.close();o.onPick()};
+    d.querySelectorAll('[data-cside]').forEach(b=>b.onclick=()=>{const z=b.dataset.cside;st.li=toSide(left,st.li,z);st.ri=toSide(right,st.ri,z);draw()});
     d.querySelectorAll('[data-cprev],[data-cnext]').forEach(b=>b.onclick=()=>{const k=b.dataset.cprev||b.dataset.cnext,arr=k==='l'?left:right,dir=b.dataset.cprev?-1:1;if(k==='l')st.li=(st.li+dir+arr.length)%arr.length;else st.ri=(st.ri+dir+arr.length)%arr.length;draw()});
     const pts=new Map();let base=null;
     d.querySelectorAll('.cview').forEach(v=>{
