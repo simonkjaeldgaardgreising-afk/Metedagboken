@@ -1059,6 +1059,33 @@ const scenarios = {
     check('inga sidfel', page.errors.length === 0, page.errors);
     await page.context().close();
   },
+  async 'Pass utan tider: vanliga tider'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => {
+      const t = new Date().toISOString();
+      for (const p of all) await del('passes', p.id);
+      const P = (id, date, dateEnd, water, start, end, catches = []) => put('passes', { id, date, dateEnd, water, start, end, photos: [], catches, updatedAt: t });
+      await P('k1', '2026-05-01', '2026-05-02', 'Kyrkviken', '17:00', '12:00'); await P('k2', '2026-05-10', '2026-05-11', 'Kyrkviken', '18:00', '13:00'); await P('k3', '2026-06-01', '2026-06-02', 'Kyrkviken', '17:30', '12:30');
+      await P('d1', '2026-06-05', '', 'Kyrkviken', '06:00', '10:00');
+      await P('u1', '2026-07-01', '2026-07-02', 'Kyrkviken', '', '');
+      await P('u2', '2026-07-08', '2026-07-09', 'Kyrkviken', '', '', [{ id: 'c1', species: 'Karp', weight: 9, count: 1, time: '15:10' }]);
+      await P('u3', '2026-07-20', '', 'Kyrkviken', '', '');
+      await P('u4', '2026-07-21', '2026-07-22', 'Annat', '18:15', '');
+      all = await getAll('passes'); refresh(); openNoTimes();
+    }); await W(300);
+    const row = id => `#wiDlg .ntrow[data-ntid="${id}"]`;
+    check('förslag från samma vatten över natten', (await page.textContent(row('u1') + ' .ntsug')).includes('17:30–12:30') && (await page.textContent(row('u1') + ' .ntsug')).includes('3 pass'), await page.textContent(row('u1')));
+    check('obs när en fisk är före förslaget', (await page.textContent(row('u2') + ' .ntsug.warn')).includes('15:10'));
+    check('inget förslag för dagpass med för lite underlag', !(await page.$(row('u3') + ' .ntsug')));
+    check('bara saknad tid föreslås, alla vatten som reserv', (await page.textContent(row('u4') + ' .ntsug')).includes('18:15–12:30') && !(await page.textContent(row('u4') + ' .ntsug')).includes(' i '), await page.textContent(row('u4') + ' .ntsug'));
+    await page.click(row('u1') + ' [data-ntok]'); await W(300);
+    check('godkänn sparar', await page.evaluate(() => { const p = all.find(x => x.id === 'u1'); return p.start === '17:30' && p.end === '12:30'; }) && !(await page.$(row('u1'))));
+    check('godkänn alla utan obs', (await page.textContent('#ntAll')).includes('(1)'));
+    await page.click('#ntAll'); await W(300);
+    check('alla förslag utan obs sparade, obs kvar', await page.evaluate(() => all.find(x => x.id === 'u4').end === '12:30' && !all.find(x => x.id === 'u2').start) && !!(await page.$(row('u2'))) && !(await page.$('#ntAll')));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
   async 'Individens historia'(b, base) {
     const { page } = await newApp(b, base, null, { import: false });
     // Tre fångster av samma fisk: bilder från båda sidorna, swim med position, etiketter. Datumen räknas från idag.

@@ -751,21 +751,39 @@ function ntClues(p){const L=[],add=(d,t,s)=>{if(d&&/^\d\d:\d\d/.test(t||''))L.pu
   L.sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
   const first=L.find(x=>x.d===p.date)||null,last=[...L].reverse().find(x=>x.d===(p.dateEnd||p.date))||null;
   return {L,first,last}}
+/* Förslag från dina egna pass med tider: medianen av start och slut i samma vatten och samma sorts pass
+   (dagpass eller över natten), avrundat till kvarten. Minst 3 pass, annars alla vatten. Sparas bara när man godkänner. */
+const ntNights=p=>p.dateEnd&&p.dateEnd>p.date?Math.round((new Date(p.dateEnd+'T12:00:00')-new Date(p.date+'T12:00:00'))/864e5):0;
+function ntUsual(p){const over=ntNights(p)>0,typ=q=>ntNights(q)>0===over;
+  const base=passes.filter(q=>q!==p&&!q.sample&&!q.pbOnly&&!q.live&&q.start&&q.end&&typ(q));
+  let L=base.filter(q=>normS(q.water)===normS(p.water)),where=p.water||'';if(L.length<3){L=base;where=''}
+  if(L.length<3)return null;
+  const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+  const q15=m=>{m=Math.round(m/15)*15%1440;return pad2(Math.floor(m/60))+':'+pad2(m%60)};
+  const st=q15(med(L.map(q=>hm(q.start)))),en=q15(med(L.map(q=>hm(q.end))));
+  const C=ntClues(p),start=p.start||st,end=p.end||en;
+  const warn=[!p.start&&C.first&&hm(C.first.t)<hm(st)?`${C.first.s} kl ${C.first.t} är före ${st}`:'',!p.end&&C.last&&hm(C.last.t)>hm(en)&&(over||hm(en)>hm(start))?`${C.last.s} kl ${C.last.t} är efter ${en}`:''].filter(Boolean);
+  return {start,end,n:L.length,where,over,warn}}
 function openNoTimes(yr,done){const d=$('#wiDlg');wiState=null;
   const draw=()=>{const L=noTimeItems(yr);
     $('#wiBody').innerHTML=`<h2 id="wiTitle" tabindex="-1">Pass utan tider${yr?' '+esc(String(yr)):''}</h2>
-      <p class="sub">Timmar vid vattnet och fisk per 10 h kan bara räknas på pass med både start- och sluttid. Klockslagen på fiskar, händelser och bilder visas som ledtrådar: passet började senast vid första och slutade tidigast vid sista. Knapparna fyller bara i fältet, och inget sparas förrän du trycker Spara.</p>
+      <p class="sub">Timmar vid vattnet och fisk per 10 h kan bara räknas på pass med både start- och sluttid. Klockslagen på fiskar, händelser och bilder visas som ledtrådar: passet började senast vid första och slutade tidigast vid sista. Knapparna fyller bara i fältet, och inget sparas förrän du trycker Spara. Har du minst 3 pass med tider får du också ett förslag från dina vanliga tider som du kan godkänna direkt.</p>
       ${L.length?L.slice(0,60).map(p=>{const C=ntClues(p),fl=C.L.length?`Klockslag i passet: ${C.L.length>1?`${esc(C.L[0].t)}${C.L[0].d!==C.L[C.L.length-1].d?' ('+esc(shortDate(C.L[0].d))+')':''} till ${esc(C.L[C.L.length-1].t)}${C.L[0].d!==C.L[C.L.length-1].d?' ('+esc(shortDate(C.L[C.L.length-1].d))+')':''}`:esc(C.L[0].t)} (${[...new Set(C.L.map(x=>x.s))].slice(0,3).map(esc).join(', ')})`:'Inga klockslag i passet.';
+        const U=ntUsual(p);
         return `<div class="chkrow ntrow" data-ntid="${esc(p.id)}"><div><b>${esc(shortDate(p.date))}${p.dateEnd&&p.dateEnd>p.date?' – '+esc(shortDate(p.dateEnd)):''} · ${esc(p.water||'')}${p.spot?' · '+esc(p.spot):''}</b>
           <p class="sub">${fl}</p>
+          ${U?`<div class="ntsug${U.warn.length?' warn':''}"><span>Dina vanliga tider${U.where?' i '+esc(U.where):''} (${U.over?'över natten':'dagpass'}, ${U.n} pass): <b>${esc(U.start)}–${esc(U.end)}</b>${U.warn.length?`<br><span class="sub">Obs: ${U.warn.map(esc).join(', ')}.</span>`:''}</span><button type="button" class="btn small primary" data-ntok data-s="${esc(U.start)}" data-e="${esc(U.end)}">Godkänn</button></div>`:''}
           <div class="row nttimes"><label>Start<input type="time" data-nt="start" value="${esc(p.start||'')}"></label><label>Slut<input type="time" data-nt="end" value="${esc(p.end||'')}"></label>
           ${!p.start&&C.first?`<button type="button" class="btn small" data-ntfill="start" data-v="${esc(C.first.t)}">Start ${esc(C.first.t)}</button>`:''}${!p.end&&C.last?`<button type="button" class="btn small" data-ntfill="end" data-v="${esc(C.last.t)}">Slut ${esc(C.last.t)}</button>`:''}</div></div>
           <div class="row"><button type="button" class="btn small" data-ntskip>Vet inte</button><button type="button" class="btn small primary" data-ntsave>Spara</button></div></div>`}).join('')+(L.length>60?`<p class="sub">Visar 60 av ${L.length}. Spara några så visas fler.</p>`:'')
         :'<p>Alla pass har start- och sluttid.</p>'}
-      <div class="row wbtns"><button type="button" class="btn" id="ntClose">Stäng</button></div>`;
+      <div class="row wbtns">${L.some(p=>{const U=ntUsual(p);return U&&!U.warn.length})?`<button type="button" class="btn primary" id="ntAll">Godkänn alla förslag utan Obs (${L.filter(p=>{const U=ntUsual(p);return U&&!U.warn.length}).length})</button>`:''}<button type="button" class="btn" id="ntClose">Stäng</button></div>`;
     $('#ntClose').onclick=()=>{d.close();render();if(done)done()};
+    const na=$('#ntAll');if(na)na.onclick=async()=>{let n=0;for(const p of L){const U=ntUsual(p);if(!U||U.warn.length)continue;const rec=all.find(x=>x.id===p.id);if(!rec)continue;rec.start=rec.start||U.start;rec.end=rec.end||U.end;rec.updatedAt=new Date().toISOString();await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);n++}
+      refresh();autoSync();draw();toast(n===1?'Tiderna sparade på 1 pass':`Tiderna sparade på ${n} pass`)};
     d.querySelectorAll('.ntrow').forEach(r=>{const p=passes.find(x=>x.id===r.dataset.ntid),s=r.querySelector('[data-nt=start]'),e=r.querySelector('[data-nt=end]');
       r.querySelectorAll('[data-ntfill]').forEach(f=>f.onclick=()=>{const i=f.dataset.ntfill==='start'?s:e;i.value=f.dataset.v;i.focus()});
+      const ok=r.querySelector('[data-ntok]');if(ok)ok.onclick=async()=>{const rec=all.find(x=>x.id===p.id);if(!rec)return;rec.start=rec.start||ok.dataset.s;rec.end=rec.end||ok.dataset.e;await saveRec(rec);draw();toast('Tiderna sparade')};
       r.querySelector('[data-ntskip]').onclick=()=>{const k=ntSkip();k.add(p.id);ls.set('fd_ntskip',JSON.stringify([...k]));draw()};
       r.querySelector('[data-ntsave]').onclick=async()=>{const rec=all.find(x=>x.id===p.id);if(!rec)return;rec.start=s.value;rec.end=e.value;await saveRec(rec);draw();toast(s.value&&e.value?'Tiderna sparade':'Sparat. En tid saknas fortfarande.')}});
   };
