@@ -433,6 +433,7 @@ dialog.welcome{position:fixed}
 .welcome .wver{font-size:18px;margin:14px 0 2px}
 .welcome .wsub{font-size:21px;margin:16px 0 4px}
 .wbtns{justify-content:flex-end;margin-top:14px}
+#iabBody{padding:22px 22px 18px}.iabbtns{justify-content:flex-start;flex-wrap:wrap}.iabdlg a.btn{text-decoration:none}.iabnote{margin-bottom:10px}
 .psect h3{font-size:18px;margin:0 0 8px}
 .pseg{display:flex;flex-wrap:wrap;gap:6px}
 .pseg button{font:inherit;font-size:15px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}

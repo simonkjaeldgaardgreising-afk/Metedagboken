@@ -197,7 +197,30 @@ async function sync(){
   }catch(e){syncing=false;syncMsg='';syncErr=e.message==='login'?'':e.message;if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
 }
 const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
-async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}try{if(!P.ready())await P.login();await sync()}catch(e){toast(e.message==='login'?'Logga in igen':e.message)}}
+async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}
+  if(!P.ready()&&inAppBrowser()&&!await iabHelp('login',P.name))return;
+  try{if(!P.ready())await P.login();await sync()}catch(e){toast(e.message==='login'?'Logga in igen':e.message)}}
+/* Öppnad i en annan apps webbläsare (Messenger m.fl.): Google stoppar inloggning där (sidan blir vit), och det som sparas
+   stannar i den appen. Rutan visar hur man öppnar sidan i Chrome/Safari. Ger true om användaren väljer att fortsätta ändå. */
+function iabHelp(why,prov){
+  const app=inAppBrowser(),d=$('#iabDlg'),url=redirectUri(),u=navigator.userAgent||'',ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1;
+  const andr=/Android/.test(u)||/Android/.test(ls.get('fd_iabtest')||'');
+  const intent='intent://'+url.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(url)+';end';
+  const ext=ios?'Safari':andr?'Chrome':'din vanliga webbläsare';
+  return new Promise(res=>{
+    $('#iabBody').innerHTML=`<h2 id="iabTitle" tabindex="-1">Öppna i ${esc(ext)}</h2>
+      <p>Metedagboken är öppnad inuti ${esc(app)}. ${why==='login'?`Där fungerar inte inloggningen${prov?' till '+esc(prov):''}: Google stoppar inloggning i andra appars webbläsare, så sidan blir vit om du väljer Fortsätt med Google.`:'Där fungerar inte allt, till exempel inloggning med Google för synken.'}</p>
+      <p>Det du sparar här stannar dessutom i ${esc(app)}s webbläsare och syns inte när du öppnar appen i ${esc(ext)}.</p>
+      <div class="row wbtns iabbtns">${andr?`<a class="btn primary" id="iabChrome" href="${esc(intent)}">Öppna i Chrome</a>`:ios?`<a class="btn primary" id="iabSafari" href="${esc('x-safari-'+url)}">Öppna i Safari</a>`:''}<button type="button" class="btn" id="iabCopy">Kopiera länken</button></div>
+      <p class="sub">Fungerar inte knappen? Tryck på <b>⋯</b> uppe till höger och välj <b>Öppna i extern webbläsare</b> (eller Öppna i ${esc(ext)}). Du kan också kopiera länken och klistra in den i ${esc(ext)}. Lägg gärna till appen på hemskärmen därifrån.</p>
+      <div class="row wbtns">${why==='login'?'<button type="button" class="btn" id="iabGo">Försök ändå</button>':''}<button type="button" class="btn" id="iabClose">${why==='login'?'Avbryt':'Stäng'}</button></div>`;
+    let out=false;const done=v=>{out=v;d.close()};
+    d.onclose=()=>{d.onclose=null;res(out)};
+    $('#iabCopy').onclick=async()=>{try{await navigator.clipboard.writeText(url);toast('Länken är kopierad')}catch{prompt('Kopiera länken:',url)}};
+    $('#iabClose').onclick=()=>done(false);
+    const g=$('#iabGo');if(g)g.onclick=()=>done(true);
+    if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+  })}
 /* "i dag 21:14", "i går 21:14" eller "3 dec 21:14" (med år om det inte är i år). */
 function syncWhen(t){const d=localDate(t),hm=t.toTimeString().slice(0,5);if(d===todayStr())return 'i dag '+hm;if(d===addDays(todayStr(),-1))return 'i går '+hm;
   return t.getDate()+' '+MON[t.getMonth()]+(t.getFullYear()!==new Date().getFullYear()?' '+t.getFullYear():'')+' '+hm}
@@ -248,6 +271,7 @@ function renderSyncBox(){
   <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(syncWhen(new Date(last))):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
     <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
   b.insertAdjacentHTML('beforeend',`${provInfoHtml(P,false)}${avail.length>1?`<details class="pcompare"><summary>Jämför alternativen</summary><div class="pgrid">${avail.map(p=>provInfoHtml(p,true)).join('')}</div><p class="sub">${esc(PROV_COMMON)}</p></details>`:`<p class="sub">${esc(PROV_COMMON)}</p>`}<p class="sub">Utan synk fungerar appen ändå, men bara på en enhet. Exportera då en säkerhetskopia ibland.</p>`);
+  if(inAppBrowser()){b.insertAdjacentHTML('afterbegin',`<div class="notice iabnote"><span>⚠️ Appen är öppnad inuti ${esc(inAppBrowser())}. Där fungerar inte inloggning med Google. Öppna den i Chrome eller Safari först.</span><span class="row"><button type="button" class="btn small primary" id="iabOpen">Visa hur</button></span></div>`);$('#iabOpen').onclick=()=>iabHelp('start')}
   $('#sNow').onclick=loginAndSync;
   const o=$('#sOut');if(o)o.onclick=()=>{P.logout();syncErr='';syncUI();renderSyncBox()};
   b.querySelectorAll('[data-prov]').forEach(x=>x.onclick=()=>{if(x.dataset.prov===P.id)return;ls.set('fd_provider',x.dataset.prov);syncErr='';
@@ -256,6 +280,7 @@ function renderSyncBox(){
 let gpCancel=false;
 async function pickGooglePhotos(){
   const st=$('#gpStatus'),myE=E;let win=null;gpCancel=false;
+  if(!tokenValid()&&inAppBrowser()&&!await iabHelp('login','Google'))return;
   if(tokenValid())win=window.open('','gphotos');
   try{
     await login();

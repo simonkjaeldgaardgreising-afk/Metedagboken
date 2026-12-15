@@ -2751,6 +2751,30 @@ const scenarios = {
     check('datorn har flikraden kvar', await D.page.isVisible('nav.tabs [data-tab=mask]') && !(await D.page.isVisible('#tabMore')) && await D.page.isVisible('.tagline'));
     await D.ctx.close();
   },
+  async 'Öppnad i Messenger: hjälp att öppna i Chrome'(b, base) {
+    const UA = 'Mozilla/5.0 (Linux; Android 14; SM-S911B Build/UP1A; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0 Mobile Safari/537.36 [FB_IAB/Orca-Android;FBAV/480.0.0.0;]';
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 800 }, ctx: { userAgent: UA, isMobile: true, hasTouch: true } });
+    await W(900);
+    check('rutan visas vid start', await page.isVisible('#iabDlg[open]'));
+    const txt = await page.textContent('#iabBody');
+    check('rutan nämner Messenger och Chrome', txt.includes('Messenger') && txt.includes('Öppna i Chrome'), txt);
+    const href = await page.getAttribute('#iabChrome', 'href');
+    check('Chrome-länken är en Android-intent till sidan', href.startsWith('intent://') && href.includes('package=com.android.chrome') && href.includes('scheme=https'), href);
+    await page.click('#iabClose'); await W(200);
+    await tab(page, 'sync'); await W(300);
+    check('notis under Synk & backup', await page.isVisible('.iabnote'));
+    const url = page.url();
+    await page.click('#sNow'); await W(400);
+    check('inloggning stoppas med förklaring', await page.isVisible('#iabDlg[open]') && await page.isVisible('#iabGo'));
+    await page.click('#iabClose'); await W(300);
+    check('Avbryt loggar inte in', page.url() === url && !(await page.isVisible('#iabDlg[open]')));
+    await page.reload(); await W(1200);
+    check('rutan visas bara en gång per besök', !(await page.isVisible('#iabDlg[open]')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    const N = await newApp(b, base, null, { import: false }); await W(900);
+    check('vanlig webbläsare: ingen ruta', !(await N.page.isVisible('#iabDlg[open]')) && !(await N.page.evaluate(() => inAppBrowser())));
+    await N.ctx.close();
+  },
   async 'Mobil: inget hamnar utanför skärmen'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { viewport: { width: 375, height: 800 }, ctx: { isMobile: true, hasTouch: true } });
     const over = [];

@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-15c',punkter:['Öppnar du Metedagboken från en länk i <b>Messenger</b>, Facebook eller Instagram hamnar den i appens egen webbläsare. Där stoppar Google inloggningen (sidan blir vit), även när du loggar in i Dropbox med Google. Nu visas en ruta med knappen <b>Öppna i Chrome</b> (Safari på iPhone) och en förklaring, och inloggningen till synken stoppas tills du valt.','Det du sparar i en sådan webbläsare stannar i den appen, så öppna gärna Metedagboken i Chrome eller Safari och lägg den på hemskärmen därifrån.']},
   {id:'2026-12-15b',punkter:['<b>Tid på dygnet</b> i statistiken visar nu vilka klockslag Gryning, Dag, Skymning och Natt motsvarar. Gränserna följer solen och flyttas varje dag, så tabellen visar dagen med längst och dagen med kortast dagsljus bland dina pass, med soluppgång och solnedgång på platsen.']},
   {id:'2026-12-15a',punkter:['<b>Pass utan tider</b> föreslår nu dina vanliga tider: mitten av dina egna start- och sluttider i samma vatten och för samma sorts pass (dagpass eller över natten), avrundat till kvarten. Det kräver minst 3 pass med tider, annars används alla vatten.','Tryck <b>Godkänn</b> på ett pass, eller <b>Godkänn alla förslag</b>. Om en fisk eller bild i passet har ett klockslag utanför förslaget står det Obs, och då ingår passet inte i Godkänn alla.']},
   {id:'2026-12-14h',punkter:['<b>Pass utan tider</b>: en lista över pass som saknar start- eller sluttid, så att timmar vid vattnet och fisk per 10 h blir kompletta. Öppna den med Fyll i tider under Statistik eller i Säsongsbokslutet.','Klockslagen på fiskar, händelser och bilder i passet visas som ledtrådar. Knapparna fyller bara i fältet, du bestämmer tiden och trycker Spara. Vet inte döljer passet från listan.']},
@@ -240,6 +241,19 @@ const localDate=d=>d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()
 const todayStr=()=>localDate(new Date());
 const addDays=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const hm=s=>{if(!s)return null;const [h,m]=s.split(':').map(Number);return h*60+(m||0)};
+/* Inbyggd webbläsare i en annan app (Messenger, Facebook, Instagram m.fl.). Där stoppar Google inloggningen och
+   det som sparas stannar i den appens webbläsare. Ger appens namn eller '' (fd_iabtest låtsas, för tester). */
+function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
+  if(/FB_IAB\/Orca|MessengerForiOS|\bOrca-Android|\bMessenger\b/i.test(u))return 'Messenger';
+  if(/FBAN|FBAV|FB_IAB|FBIOS|FB4A/.test(u))return 'Facebook';
+  if(/Instagram/.test(u))return 'Instagram';
+  if(/Snapchat/.test(u))return 'Snapchat';
+  if(/musical_ly|Bytedance|TikTok/i.test(u))return 'TikTok';
+  if(/LinkedInApp/.test(u))return 'LinkedIn';
+  if(/MicroMessenger/.test(u))return 'WeChat';
+  if(/\bLine\//.test(u))return 'Line';
+  if(/Android/.test(u)&&/; wv\)/.test(u))return 'en annan app';
+  return ''}
 const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),3200)};
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
 

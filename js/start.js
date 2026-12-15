@@ -218,6 +218,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
   try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});toast('Passet du höll på med är återställt')}
     else if(livePass()&&ls.get('fd_liveopen'))openLive()}catch(e){console.error(e)}
   try{maybeWelcome(existingUser)}catch{}
+  try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}
   countVisit();
   const back=await handleOAuthReturn();
   if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
