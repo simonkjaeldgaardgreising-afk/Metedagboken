@@ -205,7 +205,8 @@ function sunDay(date,lat,lon){
 function todAt(min,s){if(s.all!=null)return s.all;return todClass(min,s.sr,s.ss)}
 function passPos(p){if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return typeof waterPos==='function'?waterPos(p.water,p.spot):null}catch(e){return null}}
 function todStats(L,sp){
-  const o={h:[0,0,0,0],f:[0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0};
+  const o={h:[0,0,0,0],f:[0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0,long:null,short:null};
+  const ext=(d,s,w)=>{if(s.all!=null)return;const len=s.ss-s.sr,x={d,s,w};if(!o.long||len>o.long.s.ss-o.long.s.sr)o.long=x;if(!o.short||len<o.short.s.ss-o.short.s.sr)o.short=x};
   for(const p of L){
     const fish=(p.catches||[]).filter(c=>!sp||c.species===sp);
     if(!p.start||!p.end){o.noTime++;o.fishSkip+=fish.reduce((s,c)=>s+cnt(c),0);continue}
@@ -215,6 +216,7 @@ function todStats(L,sp){
     const a=new Date(p.date+'T'+p.start+':00').getTime(),b=new Date(endD+'T'+p.end+':00').getTime();
     if(!(b>a)||b-a>14*864e5){o.noTime++;o.fishSkip+=fish.reduce((s,c)=>s+cnt(c),0);continue}
     o.n++;
+    for(let d=p.date;d<=endD;d=addDays(d,1))ext(d,S(d),p.water);
     for(let t=a;t<b;t+=6e5){const st=Math.min(6e5,b-t),m=new Date(t+st/2);o.h[todAt(m.getHours()*60+m.getMinutes(),S(localDate(m)))]+=st/36e5}
     for(const c of fish){
       if(!c.time){o.fishNoTime+=cnt(c);continue}
@@ -223,6 +225,22 @@ function todStats(L,sp){
     }
   }
   return o;
+}
+/* Klockslagen för varje dygnsdel en viss dag (samma regler som todClass): [från,till] i minuter, null = ingen */
+function todSpans(s){
+  const g=[s.sr-120,s.sr+120],dag=s.sr+120<s.ss-120?[s.sr+120,s.ss-120]:null,sk=[Math.max(s.sr+120,s.ss-120),s.ss+120],n=s.ss+120<s.sr-120+1440?[s.ss+120,s.sr-120+1440]:null;
+  return [g,dag,sk[1]>sk[0]?sk:null,n];
+}
+const todClock=m=>{m=Math.round(((m%1440)+1440)%1440);return pad2(Math.floor(m/60)%24)+':'+pad2(m%60)};
+const todSpanTxt=x=>x?todClock(x[0])+'–'+todClock(x[1]):'ingen';
+function todTimesHtml(T,bins){
+  const cols=[T.long,T.short].filter((x,i,a)=>x&&(i===0||x.d!==a[0].d||x.w!==a[0].w));if(!cols.length)return '';
+  const one=cols.length===1,dl=x=>`${+x.d.slice(8,10)} ${MON[+x.d.slice(5,7)-1]} ${x.d.slice(0,4)}`;
+  const head=cols.map((x,i)=>`<th>${one?'Dina pass':i?'Kortaste dagen':'Längsta dagen'}<small>${dl(x)}${x.w?' · '+esc(x.w):''}</small></th>`).join('');
+  const sp=cols.map(x=>todSpans(x.s));
+  return `<div class="todtimes"><h4>Klockslag</h4><table><thead><tr><th></th>${head}</tr></thead><tbody>${bins.map((b,i)=>`<tr><th>${b}</th>${sp.map(s=>`<td>${todSpanTxt(s[i])}</td>`).join('')}</tr>`).join('')}
+    <tr class="todsun"><th>Sol upp/ned</th>${cols.map(x=>`<td>${todClock(x.s.sr)} / ${todClock(x.s.ss)}</td>`).join('')}</tr></tbody></table>
+    <p class="sub">Gränserna flyttas varje dag med solen och skiljer sig mellan platser. ${one?'Tabellen visar dagen i dina pass.':'Tabellen visar dagen med längst och kortast dagsljus i dina pass; övriga dagar ligger mellan.'}</p></div>`;
 }
 function todHtml(L,sp){
   const T=todStats(L,sp),H=T.h.reduce((a,b)=>a+b,0),F=T.f.reduce((a,b)=>a+b,0);
@@ -233,7 +251,7 @@ function todHtml(L,sp){
     const tip=`${b}: ${T.f[i]} fisk${T.f[i]===1?'':'ar'} på ${fmt(T.h[i],0)} timmar, ${fmt(r,2)} per 10 timmar. Ditt snitt: ${fmt(avg,2)} per 10 timmar.`;
     return `<div class="frow${T.h[i]<10?' few':''}" data-tip="${tip}" tabindex="0"><span class="fl">${b}<small>${fmt(T.h[i],0)} tim · ${T.f[i]} fisk</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r/mx*100)}%"></i><b style="left:${avg/mx*100}%"></b></span><span class="fv">${fmt(r,1)}</span></div>`}).join(''):'<p class="sub" style="margin:0">Fyll i start- och sluttid på passen så räknas timmarna här.</p>';
   return `<div class="factor todfac"><h3>Tid på dygnet <small class="sub">fisk/10 h</small></h3>${rows}
-    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p></div>`;
+    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p>${H?todTimesHtml(T,bins):''}</div>`;
 }
 function featPass(p){
   const w=p.weather||{},m=p.moon||moon(p.date);

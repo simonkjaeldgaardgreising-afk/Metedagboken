@@ -970,6 +970,15 @@ html.jul header.top{padding-bottom:30px}
 @media(max-width:560px){.fjmeta{grid-template-columns:1fr}.fjmeta span+span{text-align:left}.fjbtns .btn{flex:1}}
 .todfac h3 small{font-size:12px;font-weight:400}
 .todfac .todnote{margin:8px 0 0;font-size:12px;line-height:1.35}
+.todtimes{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.todtimes h4{margin:0 0 4px;font-size:13px}
+.todtimes table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+.todtimes th,.todtimes td{text-align:left;padding:3px 6px 3px 0;vertical-align:top;font-weight:400}
+.todtimes tbody th{font-weight:600;white-space:nowrap}
+.todtimes thead th{font-size:12px;color:var(--mute)}
+.todtimes thead small{display:block;font-size:11px}
+.todtimes .todsun th,.todtimes .todsun td{color:var(--mute);border-top:1px dashed var(--line)}
+.todtimes p{margin:6px 0 0;font-size:12px;line-height:1.35}
 /* egna planer i säsongshjulet */
 :root{--plresa:light-dark(#7c4dd6,#b794ff);--pltur:light-dark(#c2255c,#f783ac);--plmask:var(--reed);--planna:var(--mute)}
 .pl-resa{--plc:var(--plresa)}.pl-tur{--plc:var(--pltur)}.pl-mask{--plc:var(--plmask)}.pl-annat{--plc:var(--planna)}

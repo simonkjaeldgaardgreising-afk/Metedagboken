@@ -2414,6 +2414,10 @@ const scenarios = {
     check('timmar från flerdygnspass och nattpass räknas', hrs >= 54 && hrs <= 56, { hrs, rows });
     const note = await f.locator('.todnote').textContent();
     check('pass utan tid och fisk utan klockslag förklaras', note.includes('3 pass räknas') && note.includes('1 pass utan start- och sluttid') && note.includes('1 fisk saknar klockslag'), note);
+    const tt = await f.locator('.todtimes').innerText();
+    check('klockslag per dygnsdel visas', /Längsta dagen/.test(tt) && /Kortaste dagen/.test(tt) && /Gryning\s+\d\d:\d\d–\d\d:\d\d/.test(tt) && /Sol upp/.test(tt), tt);
+    const lg = await page.evaluate(() => { const s = sunDay('2025-07-10', 57.7, 11.97); return todSpans(s).map(todSpanTxt).concat(todClock(s.sr), todClock(s.ss)); });
+    check('längsta dagen i tabellen stämmer med solen', tt.includes('10 jul 2025') && tt.includes(lg[0]) && tt.includes(lg[1]) && tt.includes(lg[4]), { lg, tt });
     check('gamla Tid på dygnet-rutan är borta', (await page.locator('.factor h3', { hasText: 'Tid på dygnet' }).count()) === 1);
     if (process.env.SHOT) {
       /* Fler pass för skärmdumpen: helger med två nätter, mest fisk på natten */
