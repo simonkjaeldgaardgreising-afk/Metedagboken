@@ -222,34 +222,137 @@ const SPARK={
   precip:{name:'Nederbörd',key:'precip',lbl:s=>{const t=s.precip.slice(s.from,s.to+1).reduce((x,y)=>x+(y||0),0);return t<0.1?'Uppehåll':`${fmt(t,1)} mm`}},
 };
 const sparkHas=(p,m)=>{const s=p.weather&&p.weather.series;return !!(s&&Array.isArray(s[SPARK[m].key]))};
+/* Väderrutan som en himmelspanel (passkortet och passvyn): himlens färg efter solhöjden, väderikoner över tiden,
+   sol- och månbågar med upp/ned, kurvan (gul i dagsljus, grå i mörker), fiskar och tappade fiskar på klockslaget. */
+const vxMix=(a,b,f)=>{const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16)),A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*f).toString(16).padStart(2,'0')).join('')};
+const skyCol=a=>a>=6?'#4f7fa8':a>=0?vxMix('#3b6189','#4f7fa8',a/6):a>=-6?vxMix('#22395a','#3b6189',(a+6)/6):a>=-12?vxMix('#152640','#22395a',(a+12)/6):'#152640';
+const skyLine=a=>a>=0?'#ffd84a':a>=-6?vxMix('#c9d5e3','#ffd84a',(a+6)/6):'#c9d5e3';
+const vxSmooth=pts=>{if(!pts.length)return '';let d=`M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+  d+=`C${(p1[0]+(p2[0]-p0[0])/6).toFixed(1)} ${(p1[1]+(p2[1]-p0[1])/6).toFixed(1)} ${(p2[0]-(p3[0]-p1[0])/6).toFixed(1)} ${(p2[1]-(p3[1]-p1[1])/6).toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`}return d};
+const vxHm=t=>{const d=new Date(t);return pad2(d.getHours())+':'+pad2(d.getMinutes())};
+/* månen med rätt fas (0 ny, 0,5 full); på norra halvklotet är den växande månen ljus till höger */
+function moonIco(cx,cy,r,ph){const wax=ph<.5,cres=Math.abs(ph-.5)>.25,rx=(r*Math.abs(Math.cos(2*Math.PI*ph))).toFixed(2);
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#2a3d5a" stroke="#e8ecf4" stroke-opacity=".45"/><path d="M${cx} ${cy-r}A${r} ${r} 0 0 ${wax?1:0} ${cx} ${cy+r}A${rx} ${r} 0 0 ${wax?(cres?0:1):(cres?1:0)} ${cx} ${cy-r}Z" fill="#f1ecd6"/>`}
+function sunIco(cx,cy,r){let ray='';for(let a=0;a<8;a++){const A=a*Math.PI/4;ray+=`M${(cx+Math.cos(A)*(r+2)).toFixed(1)} ${(cy+Math.sin(A)*(r+2)).toFixed(1)}L${(cx+Math.cos(A)*(r+4.5)).toFixed(1)} ${(cy+Math.sin(A)*(r+4.5)).toFixed(1)}`}
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffd84a"/><path d="${ray}" stroke="#ffd84a" stroke-width="1.6" stroke-linecap="round"/>`}
+/* vädertyp: Open-Meteos väderkod (WMO) när den finns, annars molnighet och nederbörd (väder hämtat före 2026-12-19) */
+function wxKind(code,cloud,pr,tmin){
+  if(code>=0){if(code>=95)return 'aska';if(code>=71&&code<=77||code===85||code===86)return 'sno';if(code>=51)return pr>=1||code>=63&&code<=67||code>=81?'regn2':'regn';if(code>=45)return 'dimma';if(code===3)return 'moln';if(code===2)return 'halv';return code===1?'latt':'klart'}
+  if(pr>=0.1)return tmin!=null&&tmin<=0.5?'sno':pr>=1?'regn2':'regn';if(cloud==null)return null;return cloud<15?'klart':cloud<40?'latt':cloud<75?'halv':'moln'}
+const cloudP=(x,y,s,f)=>`<path d="M${x-9*s} ${y+5*s}h${18*s}a${4.5*s} ${4.5*s} 0 0 0 0-${9*s}a${6*s} ${6*s} 0 0 0-${11*s}-${2*s}a${4*s} ${4*s} 0 0 0-${7*s} ${11*s}z" fill="${f}"/>`;
+function wxIcon(x,y,k,night,ph){if(!k)return '';
+  const orb=(cx,cy,r)=>night?moonIco(cx,cy,r+1,ph):sunIco(cx,cy,r);
+  const drops=n=>Array.from({length:n},(_,i)=>`<path d="M${x-5+i*5} ${y+8}l-2.5 5" stroke="#8fd0ff" stroke-width="1.8" stroke-linecap="round"/>`).join('');
+  switch(k){
+    case 'klart':return orb(x,y,5.5);
+    case 'latt':return orb(x-3,y-3,4.5)+cloudP(x+3,y+2,.6,'#f4f7fb');
+    case 'halv':return orb(x-4,y-4,4.5)+cloudP(x+1,y+1,.85,'#f4f7fb');
+    case 'moln':return cloudP(x+3,y-3,.6,'#b9c6d6')+cloudP(x,y,.9,'#eef2f7');
+    case 'dimma':return cloudP(x,y-3,.8,'#dbe3ec')+`<path d="M${x-9} ${y+6}h18M${x-7} ${y+10}h14" stroke="#dbe3ec" stroke-width="1.6" stroke-linecap="round"/>`;
+    case 'regn':return cloudP(x,y-3,.85,'#d6dee8')+drops(2);
+    case 'regn2':return cloudP(x,y-3,.85,'#aeb9c7')+drops(3);
+    case 'sno':return cloudP(x,y-3,.85,'#e4eaf1')+[-5,0,5].map(d=>`<circle cx="${x+d}" cy="${y+10}" r="1.6" fill="#fff"/>`).join('');
+    case 'aska':return cloudP(x,y-3,.85,'#9aa6b6')+`<path d="M${x+1} ${y+5}l-4 6h4l-3 6" fill="none" stroke="#ffd84a" stroke-width="1.8" stroke-linejoin="round"/>`}
+  return ''}
+const fishIco=(cx,cy,c)=>`<path d="M${cx-7} ${cy}C${cx-3} ${cy-5} ${cx+3} ${cy-5} ${cx+6} ${cy}C${cx+3} ${cy+5} ${cx-3} ${cy+5} ${cx-7} ${cy}ZM${cx+5} ${cy}L${cx+10} ${cy-4}L${cx+10} ${cy+4}Z" fill="${c}"/>`;
+const lostIco=cx=>(cy)=>`<path d="M${cx-7} ${cy}C${cx-3} ${cy-5} ${cx+3} ${cy-5} ${cx+6} ${cy}C${cx+3} ${cy+5} ${cx-3} ${cy+5} ${cx-7} ${cy}ZM${cx+5} ${cy}L${cx+10} ${cy-4}L${cx+10} ${cy+4}Z" fill="none" stroke="#fff" stroke-width="1.3"/><path d="M${cx-6} ${cy+6}L${cx+8} ${cy-6}" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>`;
+/* tidpunkt (ms) för en fisk eller händelse med klockslag; utan datum i ett flerdygnspass räknas klockslag före starttiden som nästa dag */
+function evTime(p,o){if(!o.time||!/^\d{1,2}:\d\d/.test(o.time))return null;let t=new Date((o.date||p.date)+'T'+o.time.padStart(5,'0')).getTime();
+  if(!o.date&&p.dateEnd&&p.dateEnd>p.date&&p.start&&o.time.padStart(5,'0')<p.start)t+=864e5;return isNaN(t)?null:t}
+let skyId=0;
+/* o.key = serie (pressure, temp, wind, cloud, precip), o.big = passvyn (temperatur som andra kurva) */
+function skyChart(box,p,o){
+  const s=p.weather.series,m=o.key,def=SPARK[m],id='sky'+(skyId++);
+  const draw=()=>{
+    if(!box.firstChild)box.innerHTML='<svg></svg>'; /* en tom ruta är dold (:empty) och har då ingen bredd */
+    const W=box.clientWidth,pad=14;if(W<60)return;
+    if(!box.dataset.h0)box.dataset.h0=box.clientHeight||236;
+    const n=s.time.length-1||1,tms=s.time.map(t=>new Date(t).getTime()),t0=tms[0],t1=tms[n];
+    const xt=t=>pad+(t-t0)/(t1-t0||1)*(W-2*pad),x=i=>xt(tms[i]);
+    /* fiskar och tappade fiskar på klockslaget; etiketter som krockar läggs på en rad till (högst tre) */
+    const evs=[...(p.catches||[]).map(c=>({t:evTime(p,c),c,lost:false})),...(p.events||[]).filter(e=>e.type==='lost').map(e=>({t:evTime(p,e),c:e,lost:true}))]
+      .filter(e=>e.t!=null&&e.t>=t0&&e.t<=t1).sort((a,b)=>a.t-b.t);
+    const pw=66,rowsOcc=[[],[],[]];
+    for(const f of evs){const X=xt(f.t),a0=Math.max(2,Math.min(W-2-pw,X-pw/2));f.X=X;f.a0=a0;f.row=rowsOcc.findIndex(o=>o.every(([c,d])=>a0+pw<=c-2||a0>=d+2));if(f.row>=0)rowsOcc[f.row].push([a0,a0+pw])}
+    const nRows=Math.max(1,...evs.map(f=>f.row+1)),H=+box.dataset.h0+(nRows-1)*22;
+    if(box.clientHeight!==H)box.style.height=H+'px';
+    const pos=passPos(p);
+    const wy=40,hz=102,skyTop=68,cTop=142,cBot=+box.dataset.h0-52,fy=+box.dataset.h0-34,ay=H-8;
+    /* himlen och kurvans färg efter solhöjden, var 20:e minut */
+    const alts=[];for(let t=t0;t<=t1+1;t+=12e5)alts.push([t,pos?AST.sun(t,pos.lat,pos.lon):10]);
+    const stops=f=>alts.map(([t,a])=>`<stop offset="${((t-t0)/(t1-t0||1)*100).toFixed(2)}%" stop-color="${f(a)}"/>`).join('');
+    /* sol- och månbågar ovanför horisonten */
+    let arcs='',marks='',rs=[];
+    if(pos){
+      for(const [k,f,col] of [['sol',AST.sun,'#ffd84a'],['mane',AST.moon,'#e8ecf4']]){
+        const S=[];for(let t=t0;t<=t1+1;t+=6e5)S.push([t,f(t,pos.lat,pos.lon)]);
+        const mx=Math.max(20,...S.map(v=>v[1])),yv=a=>hz-Math.max(0,a)/mx*(hz-skyTop);
+        let seg=[];const segs=[];for(const [t,a] of S){if(a>0)seg.push([xt(t),yv(a),t]);else if(seg.length){segs.push(seg);seg=[]}}if(seg.length)segs.push(seg);
+        for(const g of segs){if(g.length<2)continue;
+          arcs+=`<path d="${vxSmooth(g)}" fill="none" stroke="${col}" stroke-width="${k==='sol'?2:1.5}"${k==='sol'?'':' stroke-dasharray="3 3"'} opacity="${k==='sol'?.9:.75}" stroke-linecap="round"/>`;
+          const tp=g.reduce((b,v)=>v[1]<b[1]?v:b,g[0]),X=Math.max(pad+4,Math.min(W-pad-4,tp[0])),Y=Math.max(skyTop-4,tp[1]);
+          marks+=k==='sol'?`<circle cx="${X}" cy="${Y}" r="9" fill="#ffd84a" opacity=".25"/>`+sunIco(X,Y,5):moonIco(X,Y,6,AST.phase(tp[2]))}}
+      for(const ev of astroEvents(t0,t1,pos.lat,pos.lon))rs.push({x:xt(ev.t),k:ev.k,up:ev.up,txt:vxHm(ev.t)});
+    }
+    let rsG='';const occ={sol:[],mane:[]};
+    for(const r of rs.sort((a,b)=>(a.k==='mane')-(b.k==='mane')||a.x-b.x)){const w=r.txt.length*5.6+14,a0=Math.max(2,Math.min(W-2-w,r.x-w/2));
+      rsG+=`<circle cx="${r.x.toFixed(1)}" cy="${hz}" r="2.6" fill="${r.k==='sol'?'#ffd84a':'#e8ecf4'}"/>`;
+      if(occ[r.k].every(([c,d])=>a0+w<=c||a0>=d)){occ[r.k].push([a0,a0+w]);rsG+=`<text x="${(a0+w/2).toFixed(1)}" y="${hz+(r.k==='sol'?15:30)}" text-anchor="middle" class="skr ${r.k}">${r.up?'↑':'↓'} ${esc(r.txt)}</text>`}}
+    /* väder över tiden: en ikon per block, minst 38 px mellan ikonerna */
+    let wxG='';
+    {const k=Math.max(1,Math.ceil(38/((W-2*pad)/n)));
+     for(let i=0;i<=n;i+=k){const ix=[];for(let j=i;j<Math.min(n+1,i+k);j++)ix.push(j);
+       const cl=ix.map(j=>s.cloud&&s.cloud[j]).filter(v=>v!=null),pr=ix.reduce((a,j)=>a+((s.precip&&s.precip[j])||0),0),cd=s.code?Math.max(-1,...ix.map(j=>s.code[j]??-1)):-1,tp=ix.map(j=>s.temp&&s.temp[j]).filter(v=>v!=null);
+       const tm=(tms[ix[0]]+tms[ix[ix.length-1]])/2,X=xt(tm);if(X<pad+8||X>W-pad-8)continue;
+       wxG+=wxIcon(X,wy,wxKind(cd,cl.length?cl.reduce((a,b)=>a+b,0)/cl.length:null,pr,tp.length?Math.min(...tp):null),pos?AST.sun(tm,pos.lat,pos.lon)<-0.833:false,AST.phase(tm))}}
+    /* kurvan */
+    const arr=s[def.key],vals=arr.filter(v=>v!=null);if(!vals.length){box.innerHTML='';return}
+    let lo=Math.min(...vals),hi=Math.max(...vals);
+    if(m==='cloud'){lo=0;hi=100}else if(m==='precip'){lo=0;hi=Math.max(1,hi)}else if(m==='wind'){lo=0;hi=Math.max(4,hi,...(s.gust||[]).filter(v=>v!=null))}
+    else{const mn=m==='pressure'?1:2;if(hi-lo<mn){const c=(hi+lo)/2;lo=c-mn/2;hi=c+mn/2}}
+    const y=v=>cBot-(v-lo)/(hi-lo||1)*(cBot-cTop);
+    const ptsOf=(a,yy)=>a.map((v,i)=>v==null?null:[x(i),yy(v)]).filter(Boolean);
+    let curve='';
+    if(m==='precip'){const bw=Math.max(2,(W-2*pad)/n*.7);curve=arr.map((v,i)=>v>0.05?`<rect x="${(x(i)-bw/2).toFixed(1)}" y="${y(v).toFixed(1)}" width="${bw.toFixed(1)}" height="${(cBot-y(v)).toFixed(1)}" rx="1.5" fill="#8fd0ff" opacity=".85"/>`:'').join('')||`<text x="${W/2}" y="${(cTop+cBot)/2}" text-anchor="middle" class="ska">Uppehåll</text>`}
+    else{const pts=ptsOf(arr,y),d=vxSmooth(pts);
+      if(m==='wind'&&s.gust)curve+=`<path d="${vxSmooth(ptsOf(s.gust,y))}" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+      curve+=`<path d="${d}L${pts[pts.length-1][0].toFixed(1)} ${cBot+10}L${pts[0][0].toFixed(1)} ${cBot+10}Z" fill="url(#${id}f)"/><path d="${d}" fill="none" stroke="url(#${id}l)" stroke-width="3" stroke-linecap="round"/>`;
+      if(o.big&&m!=='temp'&&s.temp){const tv=s.temp.filter(v=>v!=null);if(tv.length){let a=Math.min(...tv),b=Math.max(...tv);if(b-a<2){a-=1;b+=1}const yt=v=>cBot-(v-a)/(b-a)*(cBot-cTop);
+        curve+=`<path d="${vxSmooth(ptsOf(s.temp,yt))}" fill="none" stroke="#ffb38a" stroke-width="2" stroke-dasharray="5 4"/><text x="${W-pad}" y="${yt(s.temp[n]??tv[tv.length-1])-6}" text-anchor="end" class="skt">${fmt(s.temp[n]??tv[tv.length-1],0)}°</text>`}}}
+    /* tiden utanför passet tonas ner */
+    const pa=x(s.from),pb=x(s.to);
+    const dim=`<rect x="0" y="0" width="${pa}" height="${H}" fill="#000" opacity=".28"/><rect x="${pb}" y="0" width="${W-pb}" height="${H}" fill="#000" opacity=".28"/><path d="M${pa} ${cTop-8}V${ay-12}M${pb} ${cTop-8}V${ay-12}" stroke="#fff" stroke-opacity=".35"/>`;
+    /* fiskar och tappade fiskar på klockslaget */
+    const vAt=t=>{const f=(t-t0)/36e5,i=Math.max(0,Math.min(n,Math.floor(f))),a=arr[i],b=arr[Math.min(n,i+1)];return a==null?b:b==null?a:a+(b-a)*(f-i)};
+    let fG='';
+    for(const f of evs){const X=f.X,v=m==='precip'?null:vAt(f.t),Y=v!=null?y(v):cBot,col=f.lost?'#8794a6':'#ff8a3d',ry=fy+Math.max(0,f.row)*22;
+      fG+=`<path d="M${X.toFixed(1)} ${Y+6}V${ry-9}" stroke="${f.lost?'#c6cfdb':'#ff9a52'}" stroke-width="1.2" stroke-dasharray="2 2"/><circle cx="${X.toFixed(1)}" cy="${Y.toFixed(1)}" r="${f.lost?5:6}" fill="${f.lost?'none':col}" stroke="#fff" stroke-width="2"/>`;
+      const txt=f.c.time.padStart(5,'0').slice(0,5),a0=f.a0;
+      if(f.row>=0)fG+=`<g><title>${esc(f.lost?'Tappad'+(f.c.species?' '+f.c.species.toLowerCase():'')+(f.c.cause&&LOST_CAUSES[f.c.cause]?', '+LOST_CAUSES[f.c.cause].toLowerCase():''):[f.c.species,f.c.weight?fmt(f.c.weight,f.c.weight%1?2:0)+' kg':''].filter(Boolean).join(' '))} ${esc(txt)}</title><rect x="${a0.toFixed(1)}" y="${ry-9}" width="${pw}" height="18" rx="9" fill="${col}"/>${f.lost?lostIco(a0+13)(ry):fishIco(a0+13,ry,'#fff')}<text x="${(a0+pw-8).toFixed(1)}" y="${ry+4}" text-anchor="end" class="skf">${esc(txt)}</text></g>`}
+    /* tidsaxel: passets start och slut, veckodag vid midnatt */
+    let ax=`<text x="${pa}" y="${ay}" text-anchor="${pa<30?'start':'middle'}" class="ska">${esc(s.time[s.from].slice(11,16))}</text><text x="${pb}" y="${ay}" text-anchor="${pb>W-30?'end':'middle'}" class="ska">${esc(s.time[s.to].slice(11,16))}</text>`;
+    for(let i=1;i<n;i++)if(s.time[i].slice(11,13)==='00'&&Math.abs(x(i)-pa)>46&&Math.abs(x(i)-pb)>46){const dd=new Date(s.time[i]);ax+=`<text x="${x(i)}" y="${ay}" text-anchor="middle" class="skd">${DAYS[dd.getDay()]} ${dd.getDate()}</text>`}
+    const head=`<text x="${pad}" y="19" class="skh">${esc(o.big&&m==='pressure'?'Lufttryck och temperatur':def.name)}</text><text x="${W-pad}" y="19" text-anchor="end" class="skv">${esc(def.lbl(s,p.weather))}</text>`;
+    box.innerHTML=`<svg role="img" aria-label="${esc(def.name)}, väder, sol och måne under passet"><defs>
+      <linearGradient id="${id}s" gradientUnits="userSpaceOnUse" x1="${pad}" x2="${W-pad}" y1="0" y2="0">${stops(skyCol)}</linearGradient>
+      <linearGradient id="${id}l" gradientUnits="userSpaceOnUse" x1="${pad}" x2="${W-pad}" y1="0" y2="0">${stops(skyLine)}</linearGradient>
+      <linearGradient id="${id}f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="${id}v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+      <clipPath id="${id}c"><rect width="${W}" height="${H}" rx="16"/></clipPath></defs>
+      <g clip-path="url(#${id}c)"><rect width="${W}" height="${H}" fill="url(#${id}s)"/><rect width="${W}" height="${H}" fill="url(#${id}v)"/>
+      <path d="M0 ${hz}H${W}" stroke="#fff" stroke-opacity=".35"/>
+      ${arcs}${curve}${dim}${wxG}${marks}${rsG}${fG}${ax}${head}</g></svg>`;
+  };
+  draw();if(window.ResizeObserver){let lw=box.clientWidth;new ResizeObserver(()=>{if(box.isConnected&&box.clientWidth!==lw){lw=box.clientWidth;draw()}}).observe(box)}
+}
 function drawSpark(box,p){
   const m=SPARK[prefs.spark]?prefs.spark:'pressure',def=SPARK[m];
   const s=p.weather&&p.weather.series;
   if(!s){box.innerHTML='';return}
   if(!sparkHas(p,m)){box.innerHTML=`<p class="sub sparkmiss">${esc(def.name)} hämtas…</p>`;wxBackfill(p,box);return}
-  const draw=()=>{
-    if(!box.firstChild)box.innerHTML='<svg></svg>'; /* en tom ruta är dold (:empty) och har då ingen bredd */
-    const W=box.clientWidth,H=box.clientHeight||84,pad=16;if(W<40)return;
-    const arr=s[def.key],n=s.time.length-1||1,x=i=>pad/2+i*(W-pad)/n;
-    const vals=arr.filter(v=>v!=null);if(!vals.length){box.innerHTML='';return}
-    let lo,hi;
-    if(m==='cloud'){lo=0;hi=100}
-    else if(m==='precip'){lo=0;hi=Math.max(1,...vals)}
-    else if(m==='wind'){lo=0;hi=Math.max(4,...vals,...(s.gust||[]).filter(v=>v!=null))}
-    else{lo=Math.min(...vals);hi=Math.max(...vals);const mn=m==='pressure'?1:2;if(hi-lo<mn){const c=(hi+lo)/2;lo=c-mn/2;hi=c+mn/2}}
-    const y=v=>H-18-(v-lo)/(hi-lo||1)*(H-34);
-    const line=a=>a.map((v,i)=>v==null?'':(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
-    let g='';
-    if(m==='precip'){const bw=Math.max(2,(W-pad)/n*.7);g=arr.map((v,i)=>v>0.05?`<rect x="${(x(i)-bw/2).toFixed(1)}" y="${y(v).toFixed(1)}" width="${bw.toFixed(1)}" height="${(H-18-y(v)).toFixed(1)}" rx="1.5" fill="var(--lake2)"/>`:'').join('')||`<line x1="${pad/2}" x2="${W-pad/2}" y1="${H-18}" y2="${H-18}" stroke="var(--line)"/>`}
-    else if(m==='cloud'){const d=line(arr);g=`<path d="${d}L${x(n).toFixed(1)} ${H-18}L${x(0).toFixed(1)} ${H-18}Z" fill="var(--lake2)" opacity=".18"/><path d="${d}" fill="none" stroke="var(--lake2)" stroke-width="2.2" stroke-linejoin="round"/>`}
-    else{if(m==='wind'&&s.gust)g=`<path d="${line(s.gust)}" fill="none" stroke="var(--lake2)" stroke-width="1.5" stroke-dasharray="3 3" opacity=".6"/>`;g+=`<path d="${line(arr)}" fill="none" stroke="${m==='temp'?'var(--fly)':'var(--lake2)'}" stroke-width="2.2" stroke-linejoin="round"/>`}
-    const cx=(p.catches||[]).filter(c=>c.time).map(c=>{const i=catchIdx(s,c);return i>=0?x(i):null}).filter(v=>v!=null);
-    box.innerHTML=`<svg role="img" aria-label="${esc(def.name)} under passet"><rect x="${x(s.from)}" y="4" width="${Math.max(2,x(s.to)-x(s.from))}" height="${H-22}" fill="var(--soft)" rx="4"/>
-     ${g}
-     ${cx.map(v=>`<circle cx="${v}" cy="${H-12}" r="4" fill="var(--fly)"/>`).join('')}
-     <text x="${x(s.from)}" y="${H-1}">${esc(s.time[s.from].slice(11,16))}</text><text x="${W-4}" y="14" text-anchor="end">${esc(def.lbl(s,p.weather))}</text></svg>`;
-  };
-  draw();if(window.ResizeObserver){let lw=box.clientWidth;new ResizeObserver(()=>{if(box.isConnected&&box.clientWidth!==lw){lw=box.clientWidth;draw()}}).observe(box)}
+  /* vädret hämtades för andra tider eller en annan plats (t.ex. tider ifyllda i Pass utan tider): hämta om i bakgrunden */
+  if(p.weather.key&&p.lat!=null&&p.weather.key!==wxKey(p))wxBackfill(p,box);
+  skyChart(box,p,{key:m});
 }
 /* Pass med väder från före version 2026-12-02h har bara tryck och temperatur sparat.
    Övriga serier hämtas i bakgrunden, ett pass i taget, för de kort som visas. */
@@ -267,7 +370,7 @@ async function wxRun(){
     if(!box){wxQd.delete(id);continue}
     try{p.weather=await fetchWeather(p);p.updatedAt=new Date().toISOString();await put('passes',p);
       const b=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);if(b)drawSpark(b,p)}
-    catch{const b=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);if(b)b.innerHTML=''}
+    catch{const b=document.querySelector(`[data-spark="${CSS.escape(id)}"]`);if(b&&!(p.weather&&p.weather.series))b.innerHTML=''}
     await sleep(250);
   }
   wxQrun=false;autoSync();

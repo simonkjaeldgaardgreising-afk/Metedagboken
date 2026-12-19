@@ -398,32 +398,11 @@ function wxBox(w,p){
     ${p&&p.sea&&p.sea.temp!=null?`<div class="wxflow"><b>${fmt(p.sea.temp,1)}°</b><span>i havet</span></div>`:''}
     ${p&&p.flow?`<div class="wxflow"><b>${fmt(p.flow.q,p.flow.q<10?2:1)} m³/s</b><span>vattenföring${p.flow.cls?', '+p.flow.cls+(p.flow.pct!=null?' ('+p.flow.pct+' %)':''):''}${p.flow.tr?', '+p.flow.tr:''}</span></div>`:''}
   </div>
-  ${w.series?`<div class="chart"></div><div class="leg"><span><i style="background:var(--lake2)"></i>Lufttryck</span><span><i style="background:var(--fly)"></i>Temperatur</span><span><i style="background:var(--card);height:10px;border:1px solid var(--line)"></i>Passet</span></div>`:''}
+  ${w.series?`<div class="chart sky"></div><div class="leg"><span><i style="background:#ffd84a"></i>Lufttryck (grå i mörker)</span><span><i style="background:repeating-linear-gradient(90deg,#ff8a3d 0 5px,transparent 5px 8px)"></i>Temperatur</span><span><i style="background:#ffd84a;height:2px"></i>Solen</span><span><i style="background:repeating-linear-gradient(90deg,#b9c4d2 0 3px,transparent 3px 6px)"></i>Månen</span><span><i style="background:#ff8a3d;height:10px;width:10px;border-radius:50%"></i>Fisk</span><span><i style="height:8px;width:8px;border-radius:50%;border:2px solid #8794a6"></i>Tappad</span></div>`:''}
   <p class="sub" style="margin:8px 0 0">${w.series&&w.series.approx?'Tid saknas: '+(p.dateEnd&&p.dateEnd>p.date?'räknat 16:00 första dagen till 10:00 sista':'räknat 08–16')+'. ':''}${esc(w.source||'')}${w.fetchedAt?' · hämtat '+esc(w.fetchedAt.slice(0,10)):''}</p></div>`;
 }
-function drawChart(box,p){
-  const s=p.weather.series;
-  const draw=()=>{
-    const W=box.clientWidth,H=box.clientHeight,ml=36,mr=36,mt=12,mb=24;
-    if(W<80||H<60)return;
-    const n=s.time.length-1||1,x=i=>ml+i*(W-ml-mr)/n;
-    const sc=arr=>{const a=arr.filter(v=>v!=null);let lo=Math.min(...a),hi=Math.max(...a);if(hi-lo<2){lo-=1;hi+=1}return v=>mt+(1-(v-lo)/(hi-lo))*(H-mt-mb)};
-    const yp=sc(s.pressure),yt=sc(s.temp);
-    const line=(arr,y)=>arr.map((v,i)=>v==null?'':(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
-    const step=Math.max(1,Math.ceil(n/(W<520?4:8)/(n>30?6:1))*(n>30?6:1));
-    const multi=s.time[0].slice(0,10)!==s.time[n].slice(0,10);
-    let ticks='';for(let i=0;i<=n;i+=step){const t=s.time[i];ticks+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${multi&&t.slice(11,13)==='00'?esc(+t.slice(8,10)+'/'+ +t.slice(5,7)):esc(t.slice(11,16))}</text>`}
-    const cats=(p.catches||[]).filter(c=>c.time).map(c=>{const i=catchIdx(s,c);return i>=0?`<circle cx="${x(i)}" cy="${H-mb-4}" r="5" fill="var(--fly)"><title>${esc(c.species||'')} ${esc(c.time)}</title></circle>`:''}).join('');
-    box.innerHTML=`<svg role="img" aria-label="Lufttryck och temperatur över passet">
-      <rect x="${x(s.from)}" y="${mt}" width="${Math.max(3,x(s.to)-x(s.from))}" height="${H-mt-mb}" fill="var(--card)" stroke="var(--line)"/>
-      <path d="${line(s.pressure,yp)}" fill="none" stroke="var(--lake2)" stroke-width="2.5"/>
-      <path d="${line(s.temp,yt)}" fill="none" stroke="var(--fly)" stroke-width="2" stroke-dasharray="5 4"/>
-      ${cats}${ticks}
-      <text x="4" y="${yp(s.pressure[0])+4}">${fmt(s.pressure[0],0)}</text>
-      <text x="${W-4}" y="${yt(s.temp[n])+4}" text-anchor="end">${fmt(s.temp[n],0)}°</text></svg>`;
-  };
-  draw();const ro=new ResizeObserver(draw);ro.observe(box);
-}
+/* Passvyns diagram: samma himmelspanel som passkortet, större och med temperaturen som streckad kurva */
+function drawChart(box,p){skyChart(box,p,{key:'pressure',big:true})}
 function closeSheets(){const fm=E&&E.fromFm;if(fm)setTimeout(openFindMissing,350);if(E&&E.fromChk)setTimeout(()=>{if(checkItems().length)openCheck()},350);if(E&&E.passDraft)dropDraft();$('#viewSheet').dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}$('#viewSheet').hidden=true;$('#editSheet').hidden=true;document.body.style.overflow='';if(map){rmMap(map);map=null;marker=null}E=null}
 
 /* ---------- editor ---------- */

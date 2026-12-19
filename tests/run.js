@@ -509,6 +509,34 @@ const scenarios = {
     check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Väderrutan: sol, måne, väder och fiskar'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
+    // astronomi: fullmåne 24 dec 2026 01:28 UTC, nymåne 9 dec 00:52 UTC; solnedgång jämförs med sunDay
+    const a = await page.evaluate(() => { const su = sunDay('2026-06-21', 59.33, 18.07), t0 = new Date('2026-06-21T12:00').getTime(), ev = astroEvents(t0, t0 + 12 * 36e5, 59.33, 18.07).find(e => e.k === 'sol' && !e.up), d = new Date(ev.t);
+      return { full: AST.phase(Date.parse('2026-12-24T01:28Z')), ny: AST.phase(Date.parse('2026-12-09T00:52Z')), kv: AST.phase(Date.parse('2026-12-17T05:43Z')), diff: Math.abs(d.getHours() * 60 + d.getMinutes() - su.ss) }; });
+    check('månens fas räknas för tidpunkten', Math.abs(a.full - .5) < .01 && (a.ny < .01 || a.ny > .99) && Math.abs(a.kv - .25) < .015, a);
+    check('solnedgången stämmer med sunDay', a.diff <= 3, a);
+    // ett nattpass där vädret hämtades innan tiderna fylldes i (standardfönstret 16–10)
+    await page.evaluate(async () => { const now = new Date().toISOString(), date = '2026-09-19';
+      const time = Array.from({ length: 24 }, (_, i) => { const t = new Date(date + 'T13:00'); t.setHours(t.getHours() + i); return t.toLocaleDateString('sv-SE') + 'T' + pad2(t.getHours()) + ':00'; });
+      const p = { id: 'vx1', date, dateEnd: '2026-09-20', start: '19:00', end: '12:00', water: 'Kyrkviken', lat: 59.33, lon: 14.53, photos: [], createdAt: now, updatedAt: now,
+        catches: [{ id: 'c1', species: 'Karp', weight: 11.8, time: '23:40', count: 1 }, { id: 'c2', species: 'Karp', weight: 17.9, time: '05:55', date: '2026-09-20', count: 1 }],
+        events: [{ id: 'e1', type: 'lost', cause: 'krok', time: '02:15', date: '' }],
+        weather: { temp: 14, pressure: 1008, trend: 0, wind: 6, gust: 14, dir: 225, cloud: 80, precip: 1, code: 61, key: '59.330|14.530|2026-09-19|2026-09-20||', series: { time, pressure: time.map((_, i) => 1008 + i / 4), temp: time.map(() => 14), wind: time.map(() => 6), gust: time.map(() => 12), cloud: time.map(() => 80), precip: time.map(() => 0), from: 3, to: 21 } } };
+      await put('passes', p); all = await getAll('passes'); refresh(); });
+    await tab(page, 'pass'); await W(1500);
+    const st = await page.evaluate(() => { const p = passes.find(x => x.id === 'vx1'); return { key: p.weather.key === wxKey(p), start: p.weather.series.time[p.weather.series.from], code: Array.isArray(p.weather.series.code) }; });
+    check('gammalt väder hämtas om med passets tider', st.key && st.start.endsWith('19:00') && st.code, st);
+    const txt = await page.$eval('.card[data-id=vx1] .spark', e => e.textContent);
+    check('klockslag för fångster och tappad fisk', ['23:40', '05:55', '02:15'].every(t => txt.includes(t)), txt);
+    check('passets start och slut på tidsaxeln', txt.includes('19:00') && txt.includes('12:00'), txt);
+    check('sol upp och ned', /↓ 19:1\d/.test(txt) && /↑ 06:[34]\d/.test(txt), txt);
+    check('väderikoner och måne', await page.$eval('.card[data-id=vx1] .spark svg', s => s.innerHTML.includes('#8fd0ff') || s.innerHTML.includes('#eef2f7')) , '');
+    check('tappad fisk har egen etikett', await page.$eval('.card[data-id=vx1] .spark', e => [...e.querySelectorAll('title')].some(t => t.textContent.startsWith('Tappad') && t.textContent.includes('02:15'))));
+    await page.click('.card[data-id=vx1]'); await W(600);
+    check('samma panel i passvyn med temperatur', await page.$eval('#viewSheet .chart.sky', e => e.textContent.includes('Lufttryck och temperatur') && e.textContent.includes('°')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Välkomstruta och nyheter'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, welcome: true, viewport: { width: 390, height: 844 } });
     check('välkomstrutan visas första gången', !!(await page.$('#welcome[open]')));

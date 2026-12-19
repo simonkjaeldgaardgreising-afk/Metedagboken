@@ -377,9 +377,21 @@ dialog.welcome{position:fixed}
 .thumbs{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
 .thumbs img{width:72px;height:54px;object-fit:cover;border-radius:6px;flex:none;background:var(--soft)}
 .tmore{flex:none;width:54px;height:54px;border-radius:6px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--mute)}
-.spark{height:84px;position:relative}
-.spark svg{position:absolute;inset:0;width:100%;height:100%}
+.spark{height:236px;position:relative}
+.spark svg,.chart.sky svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 2px 6px rgba(0,0,0,.18))}
 .spark text{font-size:12px;fill:var(--mute)}
+/* himmelspanelen (skyChart): egna färger, samma i ljust och mörkt tema */
+:is(.spark,.chart.sky) text{font-family:Barlow,system-ui,sans-serif;stroke:none}
+:is(.spark,.chart.sky) text.skh{fill:#dbe6f2;font-size:13px;font-weight:500}
+:is(.spark,.chart.sky) text.skv{fill:#fff;font-size:14px;font-weight:600}
+:is(.spark,.chart.sky) text.skr{font-size:11.5px;font-weight:500;fill:#dfe5ee}
+:is(.spark,.chart.sky) text.skr.sol{fill:#ffe58a}
+:is(.spark,.chart.sky) text.skf{fill:#fff;font-size:12px;font-weight:700}
+:is(.spark,.chart.sky) text.ska{fill:#fff;font-size:12px;font-weight:600}
+:is(.spark,.chart.sky) text.skd{fill:#c6d3e2;font-size:12px}
+:is(.spark,.chart.sky) text.skt{fill:#ffb38a;font-size:12px;font-weight:600}
+.chart.sky{height:280px}
+@media(min-width:761px){.card .spark{grid-column:2/-1;max-width:680px}}
 .sparkmiss{margin:0;padding-top:30px;text-align:center;font-size:13px}
 .card-demo{max-width:360px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .psect{margin:22px 0}

@@ -168,7 +168,7 @@ function summarize(j,p){
   if(!idx.length)return null;
   const a=Math.max(0,idx[0]-3),b=Math.min(h.time.length-1,idx[idx.length-1]+3);
   const sl=k=>(h[k]||[]).slice(a,b+1);
-  const series={time:h.time.slice(a,b+1),temp:sl('temperature_2m'),pressure:sl('pressure_msl'),wind:sl('wind_speed_10m'),gust:sl('wind_gusts_10m'),cloud:sl('cloud_cover'),precip:sl('precipitation'),from:idx[0]-a,to:idx[idx.length-1]-a};
+  const series={time:h.time.slice(a,b+1),temp:sl('temperature_2m'),pressure:sl('pressure_msl'),wind:sl('wind_speed_10m'),gust:sl('wind_gusts_10m'),cloud:sl('cloud_cover'),precip:sl('precipitation'),code:sl('weather_code'),from:idx[0]-a,to:idx[idx.length-1]-a};
   const di=j.daily&&j.daily.time?j.daily.time.indexOf(p.date):-1;
   if(!p.start)series.approx=true;
   /* dagarna före passet, en sammanfattning per dygn */
@@ -202,6 +202,27 @@ function sunDay(date,lat,lon){
   const w=Math.acos(cw)/rad/360,loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
   return {sr:loc(Jt-w),ss:loc(Jt+w)};
 }
+/* Sol- och månhöjd för en tidpunkt (ms) och plats, i grader. Solen och tiden som SunCalc (V. Agafonkin, BSD-licens);
+   månen enligt Meeus, Astronomical Algorithms kap. 47, med de största termerna (upp/ned stämmer inom ett par minuter).
+   phase(t): 0 = ny, 0,25 = första kvarter, 0,5 = full, räknat från vinkeln mellan sol och måne just då. */
+const AST=(()=>{const rad=Math.PI/180,e=rad*23.4397,dd=t=>t/864e5-0.5+2440588-2451545;
+  const ra=(l,b)=>Math.atan2(Math.sin(l)*Math.cos(e)-Math.tan(b)*Math.sin(e),Math.cos(l)),dec=(l,b)=>Math.asin(Math.sin(b)*Math.cos(e)+Math.cos(b)*Math.sin(e)*Math.sin(l));
+  const alt=(H,phi,d)=>Math.asin(Math.sin(phi)*Math.sin(d)+Math.cos(phi)*Math.cos(d)*Math.cos(H)),sid=(d,lw)=>rad*(280.16+360.9856235*d)-lw;
+  const sunL=d=>{const M=rad*(357.5291+0.98560028*d);return M+rad*(1.9148*Math.sin(M)+0.02*Math.sin(2*M)+0.0003*Math.sin(3*M))+rad*102.9372+Math.PI};
+  const sun=(t,lat,lon)=>{const d=dd(t),L=sunL(d);return alt(sid(d,rad*-lon)-ra(L,0),rad*lat,dec(L,0))/rad};
+  const LT=[[0,0,1,0,6288774],[2,0,-1,0,1274027],[2,0,0,0,658314],[0,0,2,0,213618],[0,1,0,0,-185116],[0,0,0,2,-114332],[2,0,-2,0,58793],[2,-1,-1,0,57066],[2,0,1,0,53322],[2,-1,0,0,45758],[0,1,-1,0,-40923],[1,0,0,0,-34720],[0,1,1,0,-30383],[2,0,0,-2,15327],[0,0,1,2,-12528],[0,0,1,-2,10980],[4,0,-1,0,10675],[0,0,3,0,10034],[4,0,-2,0,8548],[2,1,-1,0,-7888],[2,1,0,0,-6766],[1,0,-1,0,-5163],[1,1,0,0,4987],[2,-1,1,0,4036]];
+  const BT=[[0,0,0,1,5128122],[0,0,1,1,280602],[0,0,1,-1,277693],[2,0,0,-1,173237],[2,0,-1,1,55413],[2,0,-1,-1,46271],[2,0,0,1,32573],[0,0,2,1,17198],[2,0,1,-1,9266],[0,0,2,-1,8822]];
+  const moonLB=d=>{const T=d/36525,D=rad*(297.8501921+445267.1114034*T),M=rad*(357.5291092+35999.0502909*T),Mp=rad*(134.9633964+477198.8675055*T),F=rad*(93.2720950+483202.0175233*T);
+    const sum=tb=>tb.reduce((s,[a,b,c,f,k])=>s+k*Math.sin(a*D+b*M+c*Mp+f*F),0)/1e6;
+    return [rad*(218.3164477+481267.88123421*T+sum(LT)),rad*sum(BT)]};
+  const moonA=(t,lat,lon)=>{const d=dd(t),[l,b]=moonLB(d);return alt(sid(d,rad*-lon)-ra(l,b),rad*lat,dec(l,b))/rad};
+  const phase=t=>{const d=dd(t);let f=(moonLB(d)[0]-sunL(d))/(2*Math.PI)%1;return f<0?f+1:f};
+  return {sun,moon:moonA,phase}})();
+/* Upp- och nedgångar mellan t0 och t1 (ms), steg 5 min: solen vid −0,833°, månen vid 0,125° (Meeus) */
+function astroEvents(t0,t1,lat,lon){const out=[],st=3e5;
+  for(const [k,f,h0] of [['sol',AST.sun,-0.833],['mane',AST.moon,0.125]]){let pt=t0,pv=f(t0,lat,lon)-h0;
+    for(let t=t0+st;t<=t1;t+=st){const v=f(t,lat,lon)-h0;if((v>0)!==(pv>0))out.push({k,up:v>0,t:pt+(t-pt)*pv/(pv-v)});pt=t;pv=v}}
+  return out}
 function todAt(min,s){if(s.all!=null)return s.all;return todClass(min,s.sr,s.ss)}
 function passPos(p){if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return typeof waterPos==='function'?waterPos(p.water,p.spot):null}catch(e){return null}}
 function todStats(L,sp){
