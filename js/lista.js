@@ -287,6 +287,9 @@ function skyChart(box,p,o){
       for(const [k,f,col] of [['sol',AST.sun,'#ffd84a'],['mane',AST.moon,'#e8ecf4']]){
         const S=[];for(let t=t0;t<=t1+1;t+=6e5)S.push([t,f(t,pos.lat,pos.lon)]);
         const mx=Math.max(20,...S.map(v=>v[1])),yv=a=>hz-Math.max(0,a)/mx*(hz-skyTop);
+        /* under horisonten: samma båge, svagare, ner till kurvans överkant */
+        const mb=Math.max(20,...S.map(v=>-v[1])),yb=a=>a>=0?yv(a):hz+(-a)/mb*(cTop-8-hz);
+        arcs+=`<path d="${vxSmooth(S.map(([t,a])=>[xt(t),yb(a)]))}" fill="none" stroke="${col}" stroke-width="1.6" stroke-dasharray="2 4" opacity=".6" stroke-linecap="round" clip-path="url(#${id}b)"/>`;
         let seg=[];const segs=[];for(const [t,a] of S){if(a>0)seg.push([xt(t),yv(a),t]);else if(seg.length){segs.push(seg);seg=[]}}if(seg.length)segs.push(seg);
         for(const g of segs){if(g.length<2)continue;
           arcs+=`<path d="${vxSmooth(g)}" fill="none" stroke="${col}" stroke-width="${k==='sol'?2:1.5}"${k==='sol'?'':' stroke-dasharray="3 3"'} opacity="${k==='sol'?.9:.75}" stroke-linecap="round"/>`;
@@ -338,7 +341,7 @@ function skyChart(box,p,o){
       <linearGradient id="${id}l" gradientUnits="userSpaceOnUse" x1="${pad}" x2="${W-pad}" y1="0" y2="0">${stops(skyLine)}</linearGradient>
       <linearGradient id="${id}f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
       <linearGradient id="${id}v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
-      <clipPath id="${id}c"><rect width="${W}" height="${H}" rx="16"/></clipPath></defs>
+      <clipPath id="${id}c"><rect width="${W}" height="${H}" rx="16"/></clipPath><clipPath id="${id}b"><rect y="${hz+1}" width="${W}" height="${cTop-hz}"/></clipPath></defs>
       <g clip-path="url(#${id}c)"><rect width="${W}" height="${H}" fill="url(#${id}s)"/><rect width="${W}" height="${H}" fill="url(#${id}v)"/>
       <path d="M0 ${hz}H${W}" stroke="#fff" stroke-opacity=".35"/>
       ${arcs}${curve}${dim}${wxG}${marks}${rsG}${fG}${ax}${head}</g></svg>`;
