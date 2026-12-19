@@ -524,7 +524,9 @@ const scenarios = {
         events: [{ id: 'e1', type: 'lost', cause: 'krok', time: '02:15', date: '' }],
         weather: { temp: 14, pressure: 1008, trend: 0, wind: 6, gust: 14, dir: 225, cloud: 80, precip: 1, code: 61, key: '59.330|14.530|2026-09-19|2026-09-20||', series: { time, pressure: time.map((_, i) => 1008 + i / 4), temp: time.map(() => 14), wind: time.map(() => 6), gust: time.map(() => 12), cloud: time.map(() => 80), precip: time.map(() => 0), from: 3, to: 21 } } };
       await put('passes', p); all = await getAll('passes'); refresh(); });
-    await tab(page, 'pass'); await W(1500);
+    await tab(page, 'pass'); await W(300);
+    check('väderrutor långt ner ritas inte förrän de närmar sig skärmen', await page.$eval('.card[data-id=vx1] .spark', e => e.getBoundingClientRect().top < innerHeight + 600 || e.innerHTML === '<svg></svg>'));
+    await page.$eval('.card[data-id=vx1]', e => e.scrollIntoView()); await W(1500);
     const st = await page.evaluate(() => { const p = passes.find(x => x.id === 'vx1'); return { key: p.weather.key === wxKey(p), start: p.weather.series.time[p.weather.series.from], code: Array.isArray(p.weather.series.code) }; });
     check('gammalt väder hämtas om med passets tider', st.key && st.start.endsWith('19:00') && st.code, st);
     const txt = await page.$eval('.card[data-id=vx1] .spark', e => e.textContent);

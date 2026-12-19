@@ -206,10 +206,10 @@ function renderList(){
         <div class="chips">${cs.length?cs.map(c=>`<span class="chip">${catchTxt(c)}${ui.fCatch==='no'&&c.angler?` <span class="sub">(${esc(c.angler)})</span>`:''}${pbTags(c)}${d2&&c.species&&!c.date&&!p.pbOnly?'<span class="pb noday">dag saknas</span>':''}${c.indiv?`<span class="pb ind">🐟 ${esc(indivName(c.indiv))}</span>`:''}</span>`).join(''):'<span class="chip zero">Blankpass</span>'}</div>
         ${(()=>{const ph=prefs.thumbs?photoIds(p):[];return ph.length?`<div class="thumbs">${ph.slice(0,6).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
-      ${prefs.spark!=='off'?`<div class="spark" data-spark="${esc(p.id)}"></div>`:''}
+      ${prefs.spark!=='off'&&p.weather&&p.weather.series?`<div class="spark" data-spark="${esc(p.id)}"><svg></svg></div>`:''}
     </article>`}).join('');
   el.querySelectorAll('.card').forEach(c=>c.onclick=()=>{const q=passes.find(x=>x.id===c.dataset.id);if(q&&q.live)openLive();else openView(c.dataset.id)});
-  el.querySelectorAll('[data-spark]').forEach(s=>drawSpark(s,passes.find(x=>x.id===s.dataset.spark)));
+  el.querySelectorAll('[data-spark]').forEach(lazySpark);
   hydrateImgs(el);
   buildTimeline();
 }
@@ -346,8 +346,16 @@ function skyChart(box,p,o){
       <path d="M0 ${hz}H${W}" stroke="#fff" stroke-opacity=".35"/>
       ${arcs}${curve}${dim}${wxG}${marks}${rsG}${fG}${ax}${head}</g></svg>`;
   };
-  draw();if(window.ResizeObserver){let lw=box.clientWidth;new ResizeObserver(()=>{if(box.isConnected&&box.clientWidth!==lw){lw=box.clientWidth;draw()}}).observe(box)}
+  draw();if(skyRO){box._skyW=box.clientWidth;box._skyDraw=draw;skyRO.observe(box)}
 }
+/* En gemensam ResizeObserver för alla paneler (förut en per ruta, som aldrig släpptes) */
+const skyRO=window.ResizeObserver?new ResizeObserver(es=>{for(const e of es){const b=e.target;
+  if(!b.isConnected){skyRO.unobserve(b);continue}if(b._skyDraw&&b.clientWidth!==b._skyW){b._skyW=b.clientWidth;b._skyDraw()}}}):null;
+/* Väderrutorna i passlistan ritas först när kortet närmar sig skärmen. Att rita alla direkt
+   (solens och månens banor för varje pass) gjorde att flikbyten tog flera sekunder i mobilen. */
+const sparkIO=window.IntersectionObserver?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){sparkIO.unobserve(e.target);
+  const p=passes.find(x=>x.id===e.target.dataset.spark);if(p&&e.target.isConnected)drawSpark(e.target,p)}},{rootMargin:'600px 0px'}):null;
+function lazySpark(box){const p=passes.find(x=>x.id===box.dataset.spark);if(!p)return;if(sparkIO)sparkIO.observe(box);else drawSpark(box,p)}
 function drawSpark(box,p){
   const m=SPARK[prefs.spark]?prefs.spark:'pressure',def=SPARK[m];
   const s=p.weather&&p.weather.series;
