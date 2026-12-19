@@ -1142,3 +1142,4 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 @media print{.rpnote .btn{display:none}}
 .ntsug{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:6px 0 2px;padding:6px 10px;border-radius:8px;background:color-mix(in srgb,var(--reed) 12%,transparent);border:1px solid color-mix(in srgb,var(--reed) 40%,transparent);font-size:14px}
 .ntsug.warn{background:color-mix(in srgb,var(--fly) 10%,transparent);border-color:color-mix(in srgb,var(--fly) 45%,transparent)}
+.rpfil{font:600 20px Barlow,sans-serif;color:var(--fly)}

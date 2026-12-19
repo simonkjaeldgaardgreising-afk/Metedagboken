@@ -943,11 +943,18 @@ function openCatchCard(pid,cid,photoId){
 }
 /* ---------- Säsongsbokslut: året mot förra året (eller snittet av tidigare år), privat och utskrivbart.
    Wrapped (Mitt fiskeår) är festen att dela; bokslutet är siffrorna. Bara egna fiskar (inte c.angler). */
-const rapOwn=c=>c.species&&!c.angler;
+/* Filter i bokslutet (vatten och art). Artfiltret räknar spegel-, fjäll- och läderkarp som karp (spMatch). */
+let rapF={w:'',sp:''};
+const rapOwn=c=>c.species&&!c.angler&&(!rapF.sp||spMatch(c.species,rapF.sp));
+function rapOpts(){const P=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date),W=new Map(),S=new Map();
+  for(const p of P){if(p.water)W.set(p.water,(W.get(p.water)||0)+1);for(const c of p.catches||[])if(c.species&&!c.angler){const k=baseName(c.species);S.set(k,(S.get(k)||0)+cnt(c))}}
+  const so=m=>[...m.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'sv')).map(x=>x[0]);
+  const sp=so(S);if(!sp.includes('Karp')&&sp.some(x=>/(spegel|fjäll|läder)karp$/i.test(x)))sp.push('Karp');
+  return {w:so(W),sp}}
 const rapYears=()=>[...new Set(passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date).map(p=>p.date.slice(0,4)))].sort();
 function rapStats(ys){ys=ys.map(String);
   const inY=d=>ys.some(y=>d.startsWith(y));
-  const P=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date),ps=P.filter(p=>inY(p.date));
+  const P=passes.filter(p=>!p.pbOnly&&!p.sample&&!p.live&&p.date&&(!rapF.w||normS(p.water)===normS(rapF.w))),ps=P.filter(p=>inY(p.date));
   /* fiskarna räknas efter fångstdatum (inte passets), så att en fisk aldrig hamnar på fel år */
   const cs=P.flatMap(p=>(p.catches||[]).filter(rapOwn).map(c=>({c,p,d:catchDate(c,p)}))).filter(x=>inY(x.d));
   const own=p=>(p.catches||[]).filter(rapOwn);
@@ -1015,16 +1022,17 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
   const bm=new Map();for(const x of A.cs)if(x.c.bait)bm.set(x.c.bait,(bm.get(x.c.bait)||0)+cnt(x.c));
   const bt=[...bm.entries()].sort((a,b)=>b[1]-a[1]).slice(0,6),bmx=bt.length?bt[0][1]:1;
   const opts=rapYears().filter(x=>x!==y).reverse();
-  return `<div class="rphead"><div><p class="rpk">Säsongsbokslut</p><h2 id="rpTitle" tabindex="-1">${y}${B?` <span class="sub">jämfört med ${esc(bl)}</span>`:''}</h2></div>
+  return `<div class="rphead"><div><p class="rpk">Säsongsbokslut</p><h2 id="rpTitle" tabindex="-1">${y}${rapF.w||rapF.sp?` <span class="rpfil">${[rapF.w,rapF.sp].filter(Boolean).map(esc).join(' · ')}</span>`:''}${B?` <span class="sub">jämfört med ${esc(bl)}</span>`:''}</h2></div>
     <div class="row rpbtn"><select id="rpYear" aria-label="År">${rapYears().reverse().map(x=>`<option${x===y?' selected':''}>${x}</option>`).join('')||`<option>${y}</option>`}</select>
       <select id="rpCmp" aria-label="Jämför med">${opts.map(x=>`<option value="${x}"${cmp===x?' selected':''}>mot ${x}</option>`).join('')}${earlier.length>1?`<option value="avg"${cmp==='avg'?' selected':''}>mot snittet av tidigare år</option>`:''}<option value="none"${!B?' selected':''}>ingen jämförelse</option></select>
+      ${(()=>{const O=rapOpts();return `<select id="rpWater" aria-label="Vatten"><option value="">Alla vatten</option>${O.w.map(x=>`<option${x===rapF.w?' selected':''}>${esc(x)}</option>`).join('')}</select><select id="rpSp" aria-label="Art"><option value="">Alla arter</option>${O.sp.map(x=>`<option${x===rapF.sp?' selected':''}>${esc(x)}</option>`).join('')}</select>`})()}
       <button type="button" class="btn small" id="rpPrint">🖨 Skriv ut / PDF</button><button type="button" class="btn small" id="rpStory">▶ Wrapped</button><button type="button" class="btn small" id="rpClose" aria-label="Stäng">✕ Stäng</button></div></div>
-  ${!A.ps.length?`<div class="empty">Inga pass ${y}.</div>`:`
+  ${!A.ps.length?`<div class="empty">Inga pass ${y}${rapF.w?' i '+esc(rapF.w):''}.</div>`:`
   <section><h3>Året i siffror</h3><div class="rptw"><table class="rpt rpkpi"><thead><tr><th></th><th>${y}</th>${B?`<th>${esc(bl)}</th><th>Skillnad</th>`:''}</tr></thead><tbody>${kpis}</tbody></table></div>
-    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}${B?`, ${B.timed} av ${B.ps.length} ${bn>1?'tidigare':'i '+esc(bl)}`:''}). De jämförs bara när minst 80 % av passen har tider. Sällskapets fiskar räknas inte.${B&&bn>1?' Snittet är antal per år.':''}${noTimeItems(y).length?` <button type="button" class="btn small" id="rpNt">Fyll i tider (${noTimeItems(y).length} pass)</button>`:''}</p></section>
+    <p class="sub rpnote">Timmar och fisk per 10 h räknas bara på pass med start- och sluttid (${A.timed} av ${A.ps.length} i ${y}${B?`, ${B.timed} av ${B.ps.length} ${bn>1?'tidigare':'i '+esc(bl)}`:''}). De jämförs bara när minst 80 % av passen har tider. Sällskapets fiskar räknas inte.${rapF.sp?` Blankpass är pass utan ${esc(rapF.sp.toLowerCase())}.`:''}${B&&bn>1?' Snittet är antal per år.':''}${noTimeItems(y).length?` <button type="button" class="btn small" id="rpNt">Fyll i tider (${noTimeItems(y).length} pass)</button>`:''}</p></section>
   ${A.fish?`<section><h3>Månad för månad</h3>${B?`<div class="rplg"><span><i class="rpa"></i>${y}</span><span><i class="rpb"></i>${esc(bl)}</span></div>`:''}${rapMonSvg(A,B)}</section>`:''}
-  ${goals?`<section><h3>Årets mål</h3><ul class="rpgoals">${goals}</ul></section>`:''}
-  <section><h3>Per vatten</h3><div class="rptw"><table class="rpt"><thead><tr><th>Vatten</th><th>Pass</th><th>Tim</th><th>Fisk</th><th>/10 h</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th></tr></thead><tbody>${wrows}</tbody></table></div></section>
+  ${goals&&!rapF.w&&!rapF.sp?`<section><h3>Årets mål</h3><ul class="rpgoals">${goals}</ul></section>`:''}
+  ${rapF.w?'':`<section><h3>Per vatten</h3><div class="rptw"><table class="rpt"><thead><tr><th>Vatten</th><th>Pass</th><th>Tim</th><th>Fisk</th><th>/10 h</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th></tr></thead><tbody>${wrows}</tbody></table></div></section>`}
   ${srows?`<section><h3>Per art</h3><div class="rptw"><table class="rpt"><thead><tr><th>Art</th><th>${y}</th>${B?`<th>${esc(bl)}</th>`:''}<th>Snitt kg</th>${B?`<th>mot ${esc(bl)}</th>`:''}<th class="rpw">Största</th><th>Reggor</th></tr></thead><tbody>${srows}</tbody></table></div></section>`:''}
   ${ir.length?`<section><h3>Individer och återfångster</h3><p>${ir.length} ${ir.length===1?'känd individ':'kända individer'} fångade ${y}: <b>${rec.length} återfångade</b> från tidigare och <b>${ir.length-rec.length} nya</b>.</p>
     ${irows?`<div class="rptw"><table class="rpt"><thead><tr><th>Individ</th><th>Fångster</th><th class="rpf1">Först</th><th>Kg förra → ${y}</th><th>Ändring</th></tr></thead><tbody>${irows}</tbody></table></div>`:''}</section>`:''}
@@ -1036,7 +1044,7 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
 function openReport(yr){
   const ys=rapYears();yr=String(yr||ys[ys.length-1]||new Date().getFullYear());
   const prev=y=>{const e=rapYears().filter(x=>x<y);return e.length?e[e.length-1]:'none'};
-  const st={y:yr,cmp:prev(yr)};
+  const st={y:yr,cmp:prev(yr)};rapF={w:'',sp:''};
   navPush({t:'lbx'});
   const ov=document.createElement('div');ov.className='rapov';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Säsongsbokslut');
   ov.innerHTML='<div class="rap" id="rap"></div>';document.body.append(ov);document.body.style.overflow='hidden';document.documentElement.classList.add('rapping');
@@ -1046,6 +1054,7 @@ function openReport(yr){
   const draw=()=>{const el=ov.querySelector('#rap');el.innerHTML=rapHtml(st.y,st.cmp);
     el.querySelector('#rpYear').onchange=e=>{st.y=e.target.value;st.cmp=prev(st.y);draw()};
     el.querySelector('#rpCmp').onchange=e=>{st.cmp=e.target.value;draw()};
+    el.querySelector('#rpWater').onchange=e=>{rapF.w=e.target.value;draw()};el.querySelector('#rpSp').onchange=e=>{rapF.sp=e.target.value;draw()};
     el.querySelector('#rpPrint').onclick=()=>window.print();
     el.querySelector('#rpStory').onclick=()=>{close();openYearStory(st.y)};
     el.querySelector('#rpClose').onclick=close;

@@ -1039,6 +1039,11 @@ const scenarios = {
     check('per vatten', /Sjön\s*1\s*5\s*2/.test(await page.textContent('.rap section:nth-of-type(4)')), await page.textContent('.rap section:nth-of-type(4)'));
     check('återfångad individ med viktökning', (await page.textContent('.rap')).includes('1 återfångade') && (await page.textContent('.rap')).includes('+2,75 kg'));
     check('nya personbästa', (await page.textContent('.rplist')).includes('Karp 12,25 kg') && !(await page.textContent('.rplist')).includes('6 kg'));
+    await page.selectOption('#rpWater', 'Sjön'); await W(200);
+    check('filter vatten', (await kpi('Pass')).join('|') === '1|2|−1' && (await page.textContent('#rpTitle')).includes('Sjön') && !(await page.$('.rpgoals')) && !(await page.textContent('.rap')).includes('Per vatten'), await kpi('Pass'));
+    await page.selectOption('#rpWater', ''); await page.selectOption('#rpSp', 'Karp'); await W(200);
+    check('filter art', (await kpi('Fiskar')).join('|') === '1|1|±0' && (await kpi('Blankpass')).join('|') === '67 %|50 %|+17 %-enh' && (await page.textContent('.rpnote')).includes('pass utan karp'), [await kpi('Fiskar'), await kpi('Blankpass')]);
+    await page.selectOption('#rpSp', '');
     await page.selectOption('#rpCmp', 'none'); await W(200);
     check('ingen jämförelse', (await kpi('Pass')).length === 1 && !(await page.$('.rplg')));
     await page.selectOption('#rpYear', String(Y - 1)); await W(200);
