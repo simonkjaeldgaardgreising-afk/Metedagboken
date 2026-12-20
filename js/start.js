@@ -28,7 +28,12 @@ async function importAll(file){
     if(fresh.length){const ids=new Set(fresh.map(p=>p.id));await fillWeather(passes.filter(p=>ids.has(p.id)),document.createElement('button'))}else autoSync();
   }catch{toast('Filen kunde inte läsas som en fiskedagbok')}
 }
-async function storageInfo(){try{const e=await navigator.storage.estimate();$('#storageInfo').textContent=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}}
+async function storageInfo(){const el=$('#storageInfo');if(!el)return;let t='';
+  try{const e=await navigator.storage.estimate();t=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}
+  let pz=null;try{pz=navigator.storage&&navigator.storage.persisted?await navigator.storage.persisted():null}catch{}
+  const synced=!!activeP()?.ready();
+  el.innerHTML=esc(t)+(pz===true?' <span class="pzok">Dagboken är skyddad: webbläsaren rensar den inte av sig själv.</span>'
+    :pz===false?`<span class="pzwarn"><b>Webbläsaren har inte lovat att spara dagboken permanent.</b> Får enheten ont om utrymme kan den rensas. ${synced?'Du synkar, så det som hunnit synkas finns kvar i ditt konto.':'Synka till Dropbox eller Google, så finns allt kvar i ditt eget konto.'} Lägg gärna appen på hemskärmen, då brukar webbläsaren säga ja.</span>`:'')}
 
 /* ---------- sample data (shown until removed, never synced) ---------- */
 function samples(){
@@ -211,7 +216,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
   try{dbh=await openDB();all=await getAll('passes');
     const seeded=await getOne('meta','seeded');var existingUser=!!seeded||all.some(p=>!p.sample);
     if(!all.length&&!seeded){for(const p of samples())await put('passes',p);await put('meta',{k:'seeded',v:true});all=await getAll('passes')}
-    refresh();navigator.storage?.persist?.();
+    refresh();askPersist();
     try{await nameIndivs()}catch(e){console.error(e)}
   }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
   render();

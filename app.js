@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-20a',punkter:['Under <b>Synk &amp; backup</b> ser du nu om webbläsaren lovat att spara dagboken permanent. Har den inte gjort det kan den rensas om telefonen får ont om utrymme, och då får du veta vad du gör: synka till Dropbox eller Google och lägg gärna appen på hemskärmen. Appen ber också om skyddet igen varje gång du sparar ett pass.']},
   {id:'2026-12-19d',punkter:['<b>Säsongsbokslutet</b> kan nu filtreras på vatten och art. Alla siffror, månader, individer, personbästa och beten räknas då bara för det du valt, och jämförelsen med förra året följer med. Väljer du Karp räknas spegel-, fjäll- och läderkarp in.']},
   {id:'2026-12-19c',punkter:['Menyn längst ner reagerar snabbt igen. Den nya väderrutan ritades för alla pass på en gång varje gång du bytte flik, vilket kunde ta flera sekunder i mobilen. Nu ritas rutorna först när du scrollar fram till passet.']},
   {id:'2026-12-19b',punkter:['Sol- och månbågarna i väderrutan fortsätter svagt under horisonten, så du ser hur solen och månen rör sig även när de är nere.']},
@@ -270,6 +271,9 @@ const put=(s,v)=>tx(s,'readwrite',st=>st.put(v));
 const del=(s,k)=>tx(s,'readwrite',st=>st.delete(k));
 const getOne=(s,k)=>tx(s,'readonly',st=>st.get(k));
 const getKeys=s=>tx(s,'readonly',st=>st.getAllKeys());
+/* Be webbläsaren spara dagboken permanent, så att den inte rensas när enheten får ont om utrymme.
+   Chrome och Safari svarar utan att fråga (ja oftare för installerad app), Firefox frågar en gång. Frågas vid start och efter sparat pass. */
+async function askPersist(){try{const s=navigator.storage;if(!s||!s.persist)return null;if(s.persisted&&await s.persisted())return true;return await s.persist()}catch{return null}}
 const urlCache=new Map();
 async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id)||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
 /* Bilder som används av ett öppet formulär eller ett sparat utkast men inte finns i något sparat pass än.

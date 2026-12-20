@@ -364,6 +364,21 @@ const scenarios = {
     check('trasig fil skrivs inte över', jf.body.toString() === '{trasig' && drive.writes === w0);
     check('inga sidfel', !A.page.errors.length && !B.page.errors.length, [...A.page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
   },
+  async 'Skydd mot rensning av lagringen'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 390, height: 800 } }); await setup(ctx, createDrive());
+    await ctx.addInitScript(() => { window.__pz = false; window.__asks = 0;
+      Object.defineProperty(navigator, 'storage', { configurable: true, value: { estimate: async () => ({ usage: 2 * 1048576 }), persisted: async () => window.__pz, persist: async () => { window.__asks++; return window.__pz; } } }); });
+    const page = await ctx.newPage(); const errors = []; page.on('pageerror', e => errors.push(e.message));
+    await page.goto(base + '/index.html'); await W(500); if (await page.$('#welcome[open]')) await page.click('#wClose');
+    check('frågar vid start', await page.evaluate(() => window.__asks) === 1);
+    await tab(page, 'sync'); await W(300);
+    check('varning när skyddet saknas', await page.isVisible('#storageInfo .pzwarn'), await page.textContent('#storageInfo'));
+    await tab(page, 'pass'); await page.click('#newBtn'); await page.fill('#e_water', 'Skyddssjön'); await page.click('#eSave'); await W(1200);
+    check('frågar igen efter sparat pass', await page.evaluate(() => window.__asks) === 2);
+    await page.evaluate(() => { window.__pz = true; }); await tab(page, 'sync'); await W(300);
+    check('skyddad visas', !(await page.isVisible('#storageInfo .pzwarn')) && /skyddad/.test(await page.textContent('#storageInfo')));
+    check('inga sidfel', !errors.length, errors); await ctx.close();
+  },
   async 'Synk under ifyllning tar inte bort bilderna i formuläret'(b, base) {
     const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
     await page.click('#syncPill'); await W(2500);

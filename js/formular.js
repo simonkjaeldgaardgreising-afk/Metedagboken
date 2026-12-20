@@ -922,7 +922,7 @@ async function save(){
     rec.updatedAt=new Date().toISOString();await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();
   }
   if(E.fmSkip){fmDoSkip(E.fmSkip);E.fmSkip.done=true}
-  clearDraft();closeSheets();setTab('pass');toast('Passet sparades');autoSync();
+  clearDraft();closeSheets();setTab('pass');toast('Passet sparades');autoSync();askPersist();
 }
 async function removePass(id){
   const p=all.find(x=>x.id===id);for(const ph of blobIds(p))await del('photos',ph);
