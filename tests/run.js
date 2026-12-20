@@ -907,6 +907,41 @@ const scenarios = {
     check('individen synkas, nyckeln gör det inte', j.passes.some(x => x.kind === 'indiv' && x.name === 'Stora spegeln') && !JSON.stringify(j).includes('sk-ant-test'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Koppla till individ: förslag från fjällmönstret'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => {
+      const pat = seed => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; const c = new OffscreenCanvas(900, 600), x = c.getContext('2d');
+        x.fillStyle = '#6b6440'; x.fillRect(0, 0, 900, 600); x.fillStyle = '#c8c0a0'; x.fillRect(80, 150, 740, 300);
+        for (let i = 0; i < 700; i++) { const g = 40 + r() * 150 | 0; x.fillStyle = `rgb(${g},${g * .9 | 0},${g * .6 | 0})`; x.beginPath(); x.ellipse(90 + r() * 720, 160 + r() * 280, 4 + r() * 14, 3 + r() * 9, r() * 3, 0, 7); x.fill(); }
+        return c; };
+      const A = pat(12345), A2 = new OffscreenCanvas(900, 600), x = A2.getContext('2d'); x.fillStyle = '#333'; x.fillRect(0, 0, 900, 600); x.filter = 'brightness(1.15)'; x.drawImage(A, 0, 0, 900, 600, 60, 40, 810, 540);
+      for (const [id, c] of [['A', A], ['A2', A2], ['B', pat(98765)], ['C', pat(55555)]]) await put('photos', { id: 'ph-' + id, blob: await c.convertToBlob({ type: 'image/jpeg', quality: .92 }) });
+      const t = new Date().toISOString(), bx = [.05, .2, .95, .8];
+      const mk = (id, d, ph, ind, box = true) => ({ id, date: d, water: 'Gräsdammen', photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: 12, count: 1, photos: ['ph-' + ph], sides: box ? { ['ph-' + ph]: 'V' } : {}, boxes: box ? { ['ph-' + ph]: bx } : {}, ...(ind ? { indiv: ind } : {}) }], createdAt: t, updatedAt: t });
+      await put('passes', mk('q1', '2020-05-10', 'B', 'iB')); await put('passes', mk('q2', '2021-05-10', 'A', 'iA')); await put('passes', mk('q3', '2022-06-24', 'A2'));
+      await put('passes', mk('q4', '2023-06-01', 'C', '', false));
+      for (const [id, n] of [['iA', 'Gräskarp 1'], ['iB', 'Gräskarp 2']]) await put('passes', { id, kind: 'indiv', name: n, species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh();
+    });
+    const open = async pid => { await tab(page, 'pass'); await W(300); await page.click(`#list [data-id="${pid}"]`); await W(400); await page.click('#vEdit'); await W(500); await page.click('[data-indpick]'); await W(500); };
+    await open('q3');
+    check('knappen Jämför fjällmönstret', await page.isVisible('#fjIndGo') && (await page.textContent('#fjSug')).includes('de 2 individerna'), await page.textContent('#fjSug'));
+    await page.click('#fjIndGo'); await page.waitForSelector('#fjSug .fjsug, #fjSug >> text=Klart', { timeout: 60000 }).catch(() => {}); await page.waitForFunction(() => /Klart/.test(document.querySelector('#fjSug')?.textContent || ''), null, { timeout: 60000 });
+    const order = await page.$$eval('#indBody [data-icand]', l => l.map(x => x.dataset.icand).join(','));
+    check('rätt individ överst', order === 'iA,iB', order);
+    check('märkt Mest lik och Stark likhet', !!(await page.$('[data-icand="iA"] .fjtop')) && !!(await page.$('[data-icand="iA"] .fjres.stark')), await page.textContent('[data-icand="iA"]'));
+    check('den andra har ingen tydlig likhet', !!(await page.$('[data-icand="iB"] .fjres.ingen')) && !(await page.$('[data-icand="iB"] .fjtop')));
+    await page.click('[data-fjlines="iA"]'); await W(600);
+    check('Visa linjerna ritar paret', await page.isVisible('.fjlbx canvas') && await page.$eval('.fjlbx canvas', c => c.width > 100));
+    await page.click('#fjlClose'); await W(300);
+    check('linjerna stängs, dialogen öppen', !(await page.$('.fjlbx')) && !!(await page.$('#indDlg[open]')));
+    await page.click('[data-ipick="iA"]'); await W(300); await page.click('#eSave'); await W(1000);
+    check('kopplad', await page.evaluate(() => passes.find(p => p.id === 'q3').catches[0].indiv) === 'iA');
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    await open('q4');
+    check('bild utan ruta: Märk bilden', await page.isVisible('#fjMarkMe') && !(await page.$('#fjIndGo')));
+    check('inga sidfel', !page.errors.length, page.errors);
+  },
   async 'Sök återfångster med fjällmatchning'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     /* Påhittade "fiskar": ett fjällmönster med slumpade fläckar. A2 är samma mönster förskjutet, förminskat och ljusare (samma fisk, ny bild). */

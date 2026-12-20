@@ -40,21 +40,38 @@ function photoTile(ph,cls=''){return ph?`<span class="iph ${cls}"><img data-phot
 
 /* Välj individ för en fångst. done(id) anropas med id, null (ingen individ) eller undefined (avbrutet). */
 function openIndPick(c,p,done){
-  const d=$('#indDlg');let ai=null;
-  const myPh=cPhotos(c).map(id=>({id,side:(c.sides||{})[id]||''}));
+  const d=$('#indDlg');let ai=null,myPh=[];
+  /* Fjällmönstret (gratis, i telefonen): FJ.res per individ, FJ.busy under räkningen */
+  const FJ={res:null,busy:false,prog:'',S:null};
+  d.addEventListener('close',()=>{if(FJ.S)FJ.S.cancel=true},{once:true});
   const draw=()=>{
+    myPh=cPhotos(c).map(id=>({id,side:(c.sides||{})[id]||''}));
     const cands=indivCandidates(c,p);
     const aiFor=id=>ai&&ai.matches?ai.matches.find(m=>m.id===id):null;
-    const order=ai&&ai.matches?[...cands].sort((a,b)=>((aiFor(b.i.id)||{}).score||0)-((aiFor(a.i.id)||{}).score||0)):cands;
+    const fjFor=id=>FJ.res&&FJ.res.res[id];
+    let order=ai&&ai.matches?[...cands].sort((a,b)=>((aiFor(b.i.id)||{}).score||0)-((aiFor(a.i.id)||{}).score||0)):cands;
+    if(FJ.res)order=[...order].sort((a,b)=>((fjFor(b.i.id)||{}).s??-1)-((fjFor(a.i.id)||{}).s??-1));
+    const topId=FJ.res&&order[0]&&fjFor(order[0].i.id)&&fjFor(order[0].i.id).lvl!=='ingen'?order[0].i.id:null;
+    const mine=fjMine(c),marked=mine.filter(e=>e.side&&e.box),sides=new Set(marked.map(e=>e.side));
+    const fjN=cands.filter(x=>fjIndEntries(x.i.id,c).some(e=>sides.has(e.side))).length;
+    const sideTxt=[...sides].map(s=>SIDE_LBL[s].toLowerCase()).join(' och ');
+    const fjBox=!cands.length||!mine.length?'':!marked.length?`<div class="fjsug" id="fjSug"><span class="sub">För att jämföra fjällmönstret behöver bilden en ruta runt fisken och vilken sida den visar.</span><button type="button" class="btn" id="fjMarkMe">▭ Märk bilden</button></div>`
+      :FJ.busy?`<div class="fjsug" id="fjSug"><span><b>Jämför fjällmönstret…</b> ${esc(FJ.prog)}</span><div class="fjbar"><i style="width:${FJ.pct||0}%"></i></div><span class="sub">Första gången tar det några sekunder per bild. Punkterna sparas, så nästa gång går det fort.</span></div>`
+      :FJ.res?`<div class="fjsug" id="fjSug"><span>${topId?`<b>Klart.</b> ${esc(indivName(topId))} liknar mest. Du avgör själv om det är samma fisk.`:`<b>Klart.</b> Ingen individ liknar tydligt. Det kan vara en ny fisk, eller så visar bilderna fisken för olika.`}</span><button type="button" class="btn small" id="fjIndGo">Jämför igen</button></div>`
+      :fjN?`<div class="fjsug" id="fjSug"><button type="button" class="btn" id="fjIndGo">🔍 Jämför fjällmönstret</button><span class="sub">Appen jämför bilden (${esc(sideTxt)} sida) med ${fjN===1?'den individ':`de ${fjN} individerna`} i ${esc(p.water||'vattnet')} som har en märkt bild från samma sida. Räknas i telefonen, utan nät och utan kostnad.</span></div>`
+      :`<div class="fjsug" id="fjSug"><span class="sub">Ingen av individerna har en märkt bild från samma sida (${esc(sideTxt)}), så fjällmönstret kan inte jämföras. Märk individernas bilder under Individer → Sök återfångster.</span></div>`;
     $('#indBody').innerHTML=`<h2 id="indTitle" tabindex="-1" autofocus>Vilken fisk är det?</h2>
       <p class="sub" style="margin:0 0 10px">${esc(c.species||'')}${c.weight!=null?', '+fmt(c.weight,3)+' kg':''}${c.length!=null?', '+fmt(c.length)+' cm':''} · ${esc(p.water||'')}${p.date?' · '+esc(p.date):''}</p>
       <div class="iphs">${myPh.length?myPh.slice(0,3).map(x=>photoTile(x)).join(''):'<p class="sub">Fisken har inga bilder. Lägg till en bild på hela sidan så blir det lättare att känna igen den.</p>'}</div>
       ${claudeKey()&&myPh.length&&cands.length?`<div class="aibox"><button type="button" class="btn" id="indAI">🔍 Jämför med AI</button><span class="sub" id="aiStatus">${ai?esc(ai.note||''):'Claude jämför fjällmönster och kännetecken mot de mest troliga individerna. Debiteras ditt Anthropic-konto.'}</span>${ai&&ai.summary?`<p class="aisum">${esc(ai.summary)}</p>`:''}${ai&&ai.photoAdvice?`<p class="sub">📸 ${esc(ai.photoAdvice)}</p>`:''}</div>`:''}
+      ${fjBox}
       <h3 class="wsub">${cands.length?'Möjliga individer i '+esc(p.water||'vattnet'):'Inga individer av arten i '+esc(p.water||'vattnet')+' ännu'}</h3>
       <div class="icands">${order.slice(0,12).map(({i,st,sameW})=>{const m=aiFor(i.id),ph=indivPhotos(i.id,myPh[0]?.side)[0];
-        return `<div class="icand${c.indiv===i.id?' sel':''}">${photoTile(ph)}<div class="icinfo"><b>${esc(i.name)}</b>${sameW?'':` <span class="sub">· ${esc(i.water||'')}</span>`}<br><span class="sub">${st.n} ${st.n===1?'fångst':'fångster'}${st.last?' · senast '+esc(st.last.d)+(st.lastW!=null?', '+fmt(st.lastW,3)+' kg':''):''}</span>${wChange(c,st)}
-          ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}</div>
-          <div class="icbtns">${myPh.length&&ph?`<button type="button" class="btn small" data-icmp="${esc(i.id)}">Jämför</button>`:''}<button type="button" class="btn small primary" data-ipick="${esc(i.id)}">${c.indiv===i.id?'Vald':'Välj'}</button></div></div>`}).join('')}</div>
+        return `<div class="icand${c.indiv===i.id?' sel':''}" data-icand="${esc(i.id)}">${photoTile(ph)}<div class="icinfo"><b>${esc(i.name)}</b>${topId===i.id?'<span class="fjtop">Mest lik</span>':''}${sameW?'':` <span class="sub">· ${esc(i.water||'')}</span>`}<br><span class="sub">${st.n} ${st.n===1?'fångst':'fångster'}${st.last?' · senast '+esc(st.last.d)+(st.lastW!=null?', '+fmt(st.lastW,3)+' kg':''):''}</span>${wChange(c,st)}
+          ${m?`<div class="aires ${m.verdict}"><b>${m.score} %</b> ${{samma:'troligen samma fisk',mojlig:'möjlig',olik:'troligen inte samma'}[m.verdict]||''}${m.reasons&&m.reasons.length?`<ul>${m.reasons.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</div>`:''}
+          ${FJ.res?(()=>{const r=fjFor(i.id);if(!r)return '<div class="fjres ingen"><span class="sub">Ingen märkt bild från samma sida att jämföra</span></div>';
+            return `<div class="fjres ${r.lvl}"><b>${{stark:'Stark likhet',mojlig:'Möjlig',ingen:'Ingen tydlig likhet'}[r.lvl]}</b> <span class="sub">${r.s} ${r.s===1?'punkt':'punkter'} stämmer${r.lvl!=='ingen'?` (vanligt i sökningen: ${FJ.res.base})`:''}</span></div>`})():''}</div>
+          <div class="icbtns">${fjFor(i.id)&&fjFor(i.id).lvl!=='ingen'?`<button type="button" class="btn small" data-fjlines="${esc(i.id)}">Visa linjerna</button>`:myPh.length&&ph?`<button type="button" class="btn small" data-icmp="${esc(i.id)}">Jämför</button>`:''}<button type="button" class="btn small primary" data-ipick="${esc(i.id)}">${c.indiv===i.id?'Vald':'Välj'}</button></div></div>`}).join('')}</div>
       <div class="inew"><input id="indNewName" placeholder="Namn, eller tomt för ${esc(autoIndivName(c.species))}" value=""><button type="button" class="btn" id="indNew">+ Ny individ</button></div>
       <div class="row wbtns">${c.indiv?'<button type="button" class="btn" id="indNone">Ta bort koppling</button>':''}<button type="button" class="btn primary" id="indClose">Stäng</button></div>`;
     hydrateImgs($('#indBody'));
@@ -63,6 +80,12 @@ function openIndPick(c,p,done){
     $('#indNew').onclick=async()=>{const rec=await newIndiv($('#indNewName').value,c,p);d.close();toast(`${rec.name} skapad`);done(rec.id)};
     $('#indBody').querySelectorAll('[data-ipick]').forEach(b=>b.onclick=()=>{d.close();done(b.dataset.ipick)});
     $('#indBody').querySelectorAll('[data-icmp]').forEach(b=>b.onclick=()=>{const m=aiFor(b.dataset.icmp);openCompare(myPh,indivPhotos(b.dataset.icmp,myPh[0]?.side),{title:indivName(b.dataset.icmp),regions:m&&m.regions,onPick:()=>{d.close();done(b.dataset.icmp)}})});
+    if($('#fjMarkMe'))$('#fjMarkMe').onclick=()=>openFishBox(fjMine(c).map(e=>({...e,p})),0,n=>{if(n){FJ.res=null;if(E){renderCatches();draftSoon()}}draw()},{form:true});
+    if($('#fjIndGo'))$('#fjIndGo').onclick=async()=>{if(FJ.busy)return;FJ.busy=true;FJ.res=null;FJ.prog='';FJ.pct=0;const S=FJ.S={cancel:false};draw();
+      try{const r=await fjIndScores(c,cands.map(x=>x.i.id),(k,n)=>{FJ.prog=`bild ${k} av ${n}`;FJ.pct=Math.round(k/n*100);const s=$('#fjSug');if(s&&FJ.busy&&d.open){s.querySelector('span').innerHTML=`<b>Jämför fjällmönstret…</b> ${esc(FJ.prog)}`;s.querySelector('.fjbar i').style.width=FJ.pct+'%'}},S);
+        if(!S.cancel)FJ.res=r}catch(e){toast('Fjällmönstret gick inte att jämföra: '+(e.message||e))}
+      FJ.busy=false;if(d.open)draw()};
+    $('#indBody').querySelectorAll('[data-fjlines]').forEach(b=>b.onclick=()=>{const r=fjFor(b.dataset.fjlines);if(r)fjLinesBox(r,`${r.s} punkter stämmer · ${indivName(b.dataset.fjlines)}`,d)});
     if($('#indAI'))$('#indAI').onclick=async()=>{const btn=$('#indAI');btn.disabled=true;$('#aiStatus').textContent='Claude analyserar bilderna, det kan ta en halv minut…';
       try{ai=await aiIdentify(c,p,myPh,cands.slice(0,5));draw()}catch(e){btn.disabled=false;$('#aiStatus').innerHTML=`<span class="err">${esc(e.message)}</span>`}};
   };

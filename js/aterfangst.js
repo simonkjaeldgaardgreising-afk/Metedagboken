@@ -54,11 +54,13 @@ function fjWaters(){const m=new Map();
     const k=p.water+'\u0001'+baseName(c.species);m.set(k,(m.get(k)||0)+1)}
   return [...m.entries()].filter(x=>x[1]>=2).map(([k,n])=>{const [w,sp]=k.split('\u0001');return {w,sp,n}}).sort((a,b)=>b.n-a.n)}
 
+/* Bilden ur lagret, eller ur det öppna formuläret om den inte är sparad än */
+const fjBlobRec=async id=>(await getOne('photos',id).catch(()=>null))||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);
 const fjKey=(id,b)=>'fj2:'+id+':'+b.map(v=>(+v).toFixed(3)).join(',');
 /* Fjällpunkter för en bild inom rutan (från lagret om de redan är uträknade) */
 async function fjFeat(id,b){
   const k=fjKey(id,b),c=await getOne('meta',k).catch(()=>null);if(c&&c.v)return c.v;
-  const rec=await getOne('photos',id);if(!rec||!rec.blob)return null;
+  const rec=await fjBlobRec(id);if(!rec||!rec.blob)return null;
   const bm=await createImageBitmap(rec.blob),sx=b[0]*bm.width,sy=b[1]*bm.height,sw=(b[2]-b[0])*bm.width,sh=(b[3]-b[1])*bm.height;
   if(sw<20||sh<20){bm.close&&bm.close();return null}
   const W=1200,H=Math.max(16,Math.min(2400,Math.round(sh*W/sw))),cv=document.createElement('canvas');cv.width=W;cv.height=H;
@@ -93,7 +95,7 @@ async function fjSearch(S,prog){
 
 /* Rita två fiskar bredvid varandra med linjer mellan matchande punkter */
 async function fjDraw(cv,it){
-  const load=async e=>{const r=await getOne('photos',e.id);return r&&r.blob?createImageBitmap(r.blob):null};
+  const load=async e=>{const r=await fjBlobRec(e.id);return r&&r.blob?createImageBitmap(r.blob):null};
   const [A,B]=await Promise.all([load(it.a),load(it.b)]);if(!A||!B)return;
   /* bredvid varandra på datorn, ovanför varandra i smala fönster */
   const crop=(bm,b)=>({sx:b[0]*bm.width,sy:b[1]*bm.height,sw:(b[2]-b[0])*bm.width,sh:(b[3]-b[1])*bm.height}),ca=crop(A,it.a.box),cb=crop(B,it.b.box),gap=12,stack=(cv.parentElement?.clientWidth||900)<560;
@@ -220,4 +222,37 @@ function openRecapSearch(w0,sp0){
       const rec=await newIndiv(n0,x.a.c,x.a.p),n=rec.name;await link(x.a,rec.id);await link(x.b,rec.id);refresh();autoSync();toast(`${n} skapad`);answer(x,true,`Ny individ: ${n}.`)});
   };
   draw();if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+
+/* ---------- Förslag i Koppla till individ ---------- */
+/* Fiskens bilder med ruta och sida, och samma för varje möjlig individ (inte den här fångsten). */
+function fjMine(c){return cPhotos(c).map(id=>({c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null}))}
+function fjIndEntries(iid,c){const L=[];for(const x of indivCatches(iid))if(x.c.id!==c.id)for(const id of cPhotos(x.c)){const side=(x.c.sides||{})[id]||'',box=(x.c.boxes||{})[id]||null;if(side&&box)L.push({p:x.p,c:x.c,id,side,box})}return L}
+/* Jämför fiskens märkta bilder med individernas bilder från samma sida. Ger per individ bästa bildparet,
+   nivå (stark/möjlig/ingen) mot gränserna i fjLimits och sökningens brusnivå. */
+async function fjIndScores(c,ids,prog,S){
+  const mine=fjMine(c).filter(e=>e.side&&e.box),cand=ids.map(id=>({id,E:fjIndEntries(id,c).filter(e=>mine.some(m=>m.side===e.side))})).filter(x=>x.E.length);
+  const pics=[...mine,...cand.flatMap(x=>x.E)],F=new Map();let n=0;
+  await fjMap(pics,async e=>{if(!F.has(e.id)){const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)})}prog(++n,pics.length)},S);
+  const res={},scores=[];
+  for(const x of cand){let best=null;
+    for(const a of mine)for(const b of x.E){if(a.side!==b.side||!F.has(a.id)||!F.has(b.id))continue;
+      const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');let r=(await getOne('meta',pk).catch(()=>null))?.v;
+      if(!r){const m=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:m.score,pr:m.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
+      scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]);if(!best||r.s>best.s)best={a,b,s:r.s,pr}}
+    if(best)res[x.id]=best}
+  const base=fjBase(scores),lim=fjLimits(base);
+  for(const id in res){const r=res[id];r.lvl=r.s>=lim.strong?'stark':r.s>=lim.maybe?'mojlig':'ingen'}
+  return {res,base,lim,mine:mine.length,cands:cand.length};
+}
+/* Linjerna mellan fiskens och individens bild, ovanpå den öppna dialogen */
+function fjLinesBox(it,title,parent){
+  const box=document.createElement('div');box.className='lbx phbox fjlbx';box.setAttribute('role','dialog');box.setAttribute('aria-label','Fjällmönstret');
+  box.innerHTML=`<div class="lbx-top"><span style="font-size:14px;opacity:.85">${esc(title)}</span><button class="btn small" id="fjlClose" aria-label="Stäng">✕ Stäng</button></div><div class="fjlwrap"><canvas class="fjcv"></canvas><p class="sub">Överst eller till vänster din fisk, sedan individen. Gula linjer går mellan punkter som stämmer.</p></div>`;
+  (parent||document.body).append(box);
+  const done=()=>{box.remove();document.removeEventListener('keydown',key,true)};
+  try{history.pushState({fd:NI,pb:1},'');phBoxPop=done}catch{}
+  const close=()=>{if(box.isConnected)history.back()};
+  const key=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}};document.addEventListener('keydown',key,true);
+  box.querySelector('#fjlClose').onclick=close;fjDraw(box.querySelector('canvas'),it).catch(e=>console.warn(e));
 }

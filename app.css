@@ -1149,3 +1149,12 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .thumbs img.tcover{width:108px;height:81px}
 #editSheet img.iscover{outline:3px solid var(--fly);outline-offset:-3px}
 #pbCov[aria-pressed=true]{font-weight:700}
+/* Fjällmönstret i Koppla till individ */
+.fjsug{margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--soft);display:grid;gap:6px}
+.fjsug .btn{justify-self:start}
+.fjres{margin-top:6px;padding:6px 8px;border-radius:8px;background:var(--soft);font-size:14px}
+.fjres.stark{border-left:4px solid var(--reed)}.fjres.mojlig{border-left:4px solid #e0a800}.fjres.ingen{border-left:4px solid var(--line)}
+.fjtop{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--reed);color:#fff;margin-left:6px;vertical-align:middle}
+.fjbar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.fjbar i{display:block;height:100%;background:var(--reed);transition:width .2s}
+.fjlbx .fjlwrap{flex:1;overflow:auto;padding:10px;display:grid;gap:8px;align-content:start;justify-items:center}
+.fjlbx canvas{max-width:100%;height:auto;border-radius:8px}

@@ -53,7 +53,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 från unpkg
 
-## Läget nu (version 2026-12-20b)
+## Läget nu (version 2026-12-20c)
+- Fjällförslag i Koppla till individ (2026-12-20c, Simons ja efter skiss i /mnt/project-files/skarmdumpar/individforslag/): `openIndPick` i `js/individer.js` har tillståndet `FJ` och rutan `#fjSug` (`#fjIndGo` Jämför fjällmönstret / Jämför igen, `#fjMarkMe` öppnar `openFishBox` med `o.form` när fiskens bilder saknar ruta/sida). `fjIndScores(c,ids,prog,S)` i `js/aterfangst.js` jämför fiskens märkta bilder (`fjMine`) med individernas (`fjIndEntries`, samma sida, inte samma fångst), bästa par per individ, nivå `stark`/`mojlig`/`ingen` mot `fjLimits(fjBase(...))`. Sorteras efter poäng, `.fjtop` Mest lik (inte vid ingen), `.fjres`, `[data-fjlines]` Visa linjerna öppnar `fjLinesBox` (fjDraw, eget historiksteg via `phBoxPop`). `fjBlobRec` läser även osparade bilder ur `E.newBlobs`. Test 'Koppla till individ: förslag från fjällmönstret'.
 - Omslagsbild (2026-12-20b, Simons ja): pass `p.cover`, `coverIds(p)` i `app.js` (omslaget först, annars första bilden) används av passlistans `.thumbs` (första `img.tcover` större) och passvyns galleri. I formuläret `formCover()`/`markCover()` (`img.iscover`), knappen `#pbCov` i `openPhotoBox` (eller `o.cover={ok,get,set}`); `save()` tar bort omslag som inte finns kvar, `rotateInForm` flyttar det. Individ `i.cover`, `indivCover(id)` i `js/individer.js`: stora bilden i `openIndView` (sidan följer omslaget om användaren inte valt sida), kortet i Individer, `openIndivCard` och Wrapped. Test 'Omslagsbild för pass och individ'.
 - Skydd mot rensning (2026-12-20a): `askPersist()` i `app.js` (persisted, annars `navigator.storage.persist()`) vid start och efter sparat pass i `save()`. `storageInfo()` i `js/start.js` visar `.pzok` (skyddad) eller varningen `.pzwarn` med råd (synka, lägg på hemskärmen; text efter `activeP()?.ready()`). Test 'Skydd mot rensning av lagringen'.
 - Filter i säsongsbokslutet (2026-12-19d, Simons önskan): `rapF={w,sp}` i `js/statistik.js` (nollställs i `openReport`), valen `#rpWater`/`#rpSp` (`rapOpts()`: vatten och arter efter antal, Karp läggs till om bara spegel/fjäll/läderkarp finns). `rapStats` filtrerar pass på vatten (`normS`), `rapOwn` fiskar på art via `spMatch`, så blankpass blir pass utan arten. Med filter visas inte Årets mål, och vattenfilter döljer Per vatten. Rubriken `.rpfil`.
@@ -161,7 +162,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Därför finns ingen automatisk vattentemperatur.
 
 ## Idéer (bygg inte utan klartecken)
-- Fjällmatchningen som förslag i Koppla till individ (`openIndPick`), föreslaget 2026-12-10. Automatisk fiskruta (detektor) i stället för att dra själv. Frivillig export av bara siffror (poäng + svar) så att standardgränserna kan justeras.
+- Automatisk fiskruta (detektor) i stället för att dra själv. Frivillig export av bara siffror (poäng + svar) så att standardgränserna kan justeras.
 - Leaflet lokalt i stället för från unpkg (leaflet.js, leaflet.css och markörbilder i `vendor/leaflet/` med licensen, i `CORE`). Förklarat för ägaren, inte beställt.
 - Förråd (lager) för mäskning.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
