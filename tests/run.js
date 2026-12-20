@@ -1189,12 +1189,21 @@ const scenarios = {
     check('första bilden märkt som omslag i formuläret', await page.$eval('#editSheet img[data-photo="ph-p1"]', i => i.classList.contains('iscover')));
     await page.click('#editSheet .catchrow img[data-photo="ph-f1"]'); await W(400);
     check('knappen Omslag i bildrutan', await page.isVisible('#pbCov') && (await page.textContent('#pbCov')).includes('☆'));
-    await page.click('#pbCov'); await W(200);
-    check('vald som omslag', (await page.textContent('#pbCov')).includes('★') && await page.$eval('#editSheet img[data-photo="ph-f1"]', i => i.classList.contains('iscover')));
-    await page.click('#pbClose'); await W(300); await page.click('#eSave'); await W(1200);
-    check('sparat på passet', await page.evaluate(() => passes.find(p => p.id === 'cp1').cover) === 'ph-f1');
+    await page.click('#pbCov'); await W(500);
+    check('beskärningen öppnas när omslaget väljs', await page.isVisible('.crbox #crMain') && (await page.$$('.crbox .crp img')).length === 2);
+    await page.fill('#crZoom', '2'); await page.dispatchEvent('#crZoom', 'input');
+    { const m = await page.$('#crMain'), bb = await m.boundingBox(); await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await page.mouse.down(); await page.mouse.move(bb.x + bb.width / 2 + 60, bb.y + bb.height / 2 + 20, { steps: 4 }); await page.mouse.up(); }
+    await page.click('#crOk'); await W(400);
+    check('vald som omslag', !(await page.$('.crbox')) && (await page.textContent('#pbCov')).includes('★') && await page.isVisible('#pbCrop') && await page.$eval('#editSheet img[data-photo="ph-f1"]', i => i.classList.contains('iscover')));
+    await page.click('#pbCrop'); await W(400); await page.click('#crCancel'); await W(300);
+    check('Avbryt stänger bara beskärningen', !(await page.$('.crbox')) && await page.isVisible('#pbCov'));
+    await page.click('#pbClose'); await W(300);
+    check('bildrutan stängs efter beskärningen', !(await page.$('.phbox')));
+    await page.click('#eSave'); await W(1200);
+    { const p = await page.evaluate(() => passes.find(p => p.id === 'cp1')); check('sparat på passet med beskärning', p.cover === 'ph-f1' && p.coverCrop && p.coverCrop.z === 2 && p.coverCrop.x < .5, p.coverCrop); }
     await tab(page, 'pass'); await W(300);
     check('omslaget först i passlistan', (await first()) === 'ph-f1 stor', await first());
+    check('omslaget beskuret i passlistan', await page.$eval('#list [data-id="cp1"] .tcov img', i => !!i.dataset.crop && i.style.position === 'absolute' && parseFloat(i.style.width) > 150));
     await page.click('#list [data-id="cp1"]'); await W(400);
     check('omslaget först i passvyn', await page.$eval('#viewSheet .gallery img', i => i.dataset.photo) === 'ph-f1');
     await page.click('#viewSheet [data-close]'); await W(300);
@@ -1203,7 +1212,7 @@ const scenarios = {
     const hero = () => page.$eval('#ivBody .ivhero img[data-photo]', i => i.dataset.photo);
     check('individ utan omslag: senaste bilden', (await hero()) === 'ph-b1', await hero());
     await page.click('#ivBody .ivstrip img[data-photo="ph-a1"]'); await W(400);
-    await page.click('#pbCov'); await W(500);
+    await page.click('#pbCov'); await W(500); await page.click('#crOk'); await W(500);
     check('individens omslag sparas', await page.evaluate(() => indivs.find(i => i.id === 'ivC').cover) === 'ph-a1');
     await page.click('#pbClose'); await W(300);
     check('omslaget är den stora bilden', (await hero()) === 'ph-a1', await hero());

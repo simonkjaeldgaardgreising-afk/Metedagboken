@@ -865,7 +865,7 @@ async function drawIndiv(cv,i,o){
   let y=story?120:92;t('METEDAGBOKEN',64,y,`700 34px ${FC}`,'#ffb27a');t('INDIVID',W-64,y,`700 34px ${FC}`,'#ffb27a','right');
   y+=story?50:36;
   const ph=o.ph>=0?phs[o.ph]:null;const im=ph?await loadImg(await photoURL(ph.id)):null;
-  if(im){const phH=story?820:520;x.save();rrect(x,64,y,W-128,phH,36);x.clip();const k=Math.max((W-128)/im.width,phH/im.height),iw=im.width*k,ih=im.height*k;x.drawImage(im,64+(W-128-iw)/2,y+(phH-ih)/2,iw,ih);x.restore();y+=phH+(story?150:116)}
+  if(im){const phH=story?820:520;x.save();rrect(x,64,y,W-128,phH,36);x.clip();const g=cropGeom(W-128,phH,im.width,im.height,indivCrop(i,ph.id));x.drawImage(im,64+g.L,y+g.T,g.Dw,g.Dh);x.restore();y+=phH+(story?150:116)}
   else y+=story?200:120;
   /* namn och art */
   let fs=story?132:110;x.font=`700 ${fs}px ${FC}`;while(x.measureText(i.name).width>W-128&&fs>60){fs-=6;x.font=`700 ${fs}px ${FC}`}t(i.name,64,y,`700 ${fs}px ${FC}`);

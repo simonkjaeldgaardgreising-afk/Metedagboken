@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-20d',punkter:['<b>Beskär omslaget</b>: när du väljer omslag öppnas en ruta där du ser hur bilden blir. Dra bilden så att huvudet och fisken hamnar rätt och zooma med reglaget. Förhandsvisningen visar både kortet och den stora bilden. Ändra senare med <b>✂ Beskär</b> bredvid Omslag. Beskärningen gäller passlistan, individkortet, den stora bilden och bilden du delar. Originalbilden ändras inte.']},
   {id:'2026-12-20c',punkter:['<b>Koppla till individ</b> kan nu jämföra fjällmönstret: tryck <b>🔍 Jämför fjällmönstret</b>, så jämförs fiskens bild med individernas bilder från samma sida i vattnet. Individerna sorteras efter hur lika de är, den som liknar mest märks <i>Mest lik</i>, och varje individ får Stark likhet, Möjlig eller Ingen tydlig likhet. <b>Visa linjerna</b> visar punkterna som stämmer. Allt räknas i telefonen, utan nät och utan kostnad, och du väljer alltid själv.','Bilden behöver en ruta runt fisken och vilken sida den visar. Saknas det får du knappen <b>Märk bilden</b>.']},
   {id:'2026-12-20b',punkter:['<b>Omslagsbild</b>: välj vilken bild som visas först för ett pass eller en individ. Tryck på en bild i passformuläret och sedan på <b>☆ Omslag</b> bredvid Vrid. Omslaget visas först och större i passlistan och först i passvyn. För en individ trycker du på en bild i individens fönster, så blir den den stora bilden överst, på kortet under Individer och på bilden du delar. Utan valt omslag är det som förut.']},
   {id:'2026-12-20a',punkter:['Under <b>Synk &amp; backup</b> ser du nu om webbläsaren lovat att spara dagboken permanent. Har den inte gjort det kan den rensas om telefonen får ont om utrymme, och då får du veta vad du gör: synka till Dropbox eller Google och lägg gärna appen på hemskärmen. Appen ber också om skyddet igen varje gång du sparar ett pass.']},
@@ -284,6 +285,16 @@ function busyBlobIds(){const s=new Set();
   if(E){for(const id of E.newBlobs?.keys()||[])s.add(id);for(const id of E.swimBlobs?.keys()||[])s.add(id);if(E.p){try{for(const id of blobIds(E.p))s.add(id)}catch{}}for(const id of E.passDraft?.blobIds||[])s.add(id)}
   try{const d=JSON.parse(ls.get('fd_draft')||'null');for(const id of d?.blobIds||[])s.add(id)}catch{}
   return s}
+/* Beskuret omslag: crop={x,y,z} = punkten (andelar av bilden) som ska ligga mitt i rutan och zoom (1 = fyller rutan).
+   Bilden får data-crop och placeras när den laddats, i sin förälder (som har overflow:hidden). Samma räkning i canvas (cropGeom). */
+const cropAttr=c=>c&&c.z?` data-crop="${(+c.x).toFixed(4)},${(+c.y).toFixed(4)},${(+c.z).toFixed(3)}"`:'';
+function cropGeom(Bw,Bh,Iw,Ih,c){const s=Math.max(Bw/Iw,Bh/Ih)*Math.max(1,c&&c.z||1),Dw=Iw*s,Dh=Ih*s,cx=c?c.x:.5,cy=c?c.y:.5;
+  return {Dw,Dh,L:Math.min(0,Math.max(Bw-Dw,Bw/2-cx*Dw)),T:Math.min(0,Math.max(Bh-Dh,Bh/2-cy*Dh))}}
+function applyCrop(img){const d=img.dataset.crop,b=img.parentElement;if(!d||!b||!img.naturalWidth)return;const [x,y,z]=d.split(',').map(Number),Bw=b.clientWidth,Bh=b.clientHeight;if(!Bw||!Bh)return;
+  const g=cropGeom(Bw,Bh,img.naturalWidth,img.naturalHeight,{x,y,z});Object.assign(img.style,{position:'absolute',left:g.L+'px',top:g.T+'px',width:g.Dw+'px',height:g.Dh+'px',maxWidth:'none',maxHeight:'none',objectFit:'fill'});
+  if(cropRO&&!b._cropRO){b._cropRO=1;cropRO.observe(b)}}
+const cropRO=window.ResizeObserver?new ResizeObserver(es=>{for(const e of es){if(!e.target.isConnected){cropRO.unobserve(e.target);continue}const im=e.target.querySelector(':scope>img[data-crop]');if(im)applyCrop(im)}}):null;
+document.addEventListener('load',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.dataset.crop)applyCrop(t)},true);
 async function hydrateImgs(root){for(const img of root.querySelectorAll('img[data-photo]')){const u=await photoURL(img.dataset.photo);if(u)img.src=u;else img.style.visibility='hidden'}}
 async function shrink(file,max=1800,q=.84){
   const bmp=await createImageBitmap(file,{imageOrientation:'from-image'}).catch(()=>null);

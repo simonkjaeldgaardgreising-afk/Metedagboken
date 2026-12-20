@@ -841,20 +841,54 @@ const rotatable=id=>!!E&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(
 async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
   if(phGet(id))E.p.phInfo[nid]=phGet(id);
-  if(E.p.cover===id)E.p.cover=nid;
+  if(E.p.cover===id){E.p.cover=nid;delete E.p.coverCrop}
   E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
   for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}if(c.boxes)delete c.boxes[id]}
   if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
 /* Omslag i passformuläret: E.p.cover. Utan valt omslag räknas första bilden. Märks med .iscover i formuläret. */
 function formCover(){if(!E||!E.p||E.p.kind==='mask')return null;
-  return {ok:id=>photoIds(E.p).includes(id),get:()=>coverIds(E.p)[0],set:id=>{collect();if(id)E.p.cover=id;else delete E.p.cover;markCover();draftSoon()}}}
+  return {ok:id=>photoIds(E.p).includes(id),get:()=>coverIds(E.p)[0],set:id=>{collect();if(id!==E.p.cover)delete E.p.coverCrop;if(id)E.p.cover=id;else delete E.p.cover;markCover();draftSoon()},
+    crop:()=>E.p.coverCrop,setCrop:(id,c)=>{collect();E.p.cover=id;E.p.coverCrop=c;markCover();draftSoon()}}}
 function markCover(){const c=E&&E.p&&E.p.kind!=='mask'?coverIds(E.p)[0]:null;
   document.querySelectorAll('#editSheet img[data-photo]').forEach(im=>{const on=im.dataset.photo===c;im.classList.toggle('iscover',on);if(on)im.title='Omslag';else if(im.title==='Omslag')im.removeAttribute('title')})}
+/* Beskär omslaget: dra bilden och zooma i en ram, med förhandsvisning i de format omslaget visas i.
+   done({x,y,z}) när användaren trycker Klar; Avbryt och bakåt ändrar inget. */
+async function openCoverCrop(id,c0,done,parent){
+  const c={x:c0?c0.x:.5,y:c0?c0.y:.5,z:c0?c0.z:1},u=await photoURL(id);if(!u)return;
+  const box=document.createElement('div');box.className='lbx phbox crbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Beskär omslaget');
+  box.innerHTML=`<div class="lbx-top"><b style="font-size:16px">Beskär omslaget</b><div class="row"><button class="btn small" id="crCancel">Avbryt</button><button class="btn small primary" id="crOk">Klar</button></div></div>
+    <div class="crwrap"><div class="crmain" id="crMain"><img alt=""><span class="crgrid"></span></div>
+      <label class="crzoom"><span>Zoom</span><input type="range" id="crZoom" min="1" max="4" step="0.01" value="${c.z}" aria-label="Zooma"><button class="btn small" id="crReset">Återställ</button></label>
+      <p class="sub">Dra i bilden så att fisken hamnar rätt, och zooma med reglaget. Så här visas omslaget:</p>
+      <div class="crprev"><figure><span class="crp" style="aspect-ratio:4/3"><img alt=""></span><figcaption>Kort och passlistan</figcaption></figure><figure><span class="crp" style="aspect-ratio:3/2"><img alt=""></span><figcaption>Stor bild</figcaption></figure></div></div>`;
+  (parent||document.body).append(box);
+  const imgs=[...box.querySelectorAll('img')],main=box.querySelector('#crMain'),zr=box.querySelector('#crZoom');
+  const paint=()=>{for(const im of imgs){im.dataset.crop=`${c.x},${c.y},${c.z}`;applyCrop(im)}};
+  imgs.forEach(im=>{im.src=u});
+  /* håll punkten inom det som kan visas i huvudramen */
+  const clampC=()=>{const im=imgs[0];if(!im.naturalWidth)return;const Bw=main.clientWidth,Bh=main.clientHeight,g=cropGeom(Bw,Bh,im.naturalWidth,im.naturalHeight,c);
+    const hx=Bw/2/g.Dw,hy=Bh/2/g.Dh;c.x=Math.min(1-hx,Math.max(hx,c.x));c.y=Math.min(1-hy,Math.max(hy,c.y))};
+  let drag=null;
+  main.addEventListener('pointerdown',e=>{const im=imgs[0];if(!im.naturalWidth)return;const g=cropGeom(main.clientWidth,main.clientHeight,im.naturalWidth,im.naturalHeight,c);drag={x:e.clientX,y:e.clientY,cx:c.x,cy:c.y,Dw:g.Dw,Dh:g.Dh};main.setPointerCapture(e.pointerId);e.preventDefault()});
+  main.addEventListener('pointermove',e=>{if(!drag)return;c.x=drag.cx-(e.clientX-drag.x)/drag.Dw;c.y=drag.cy-(e.clientY-drag.y)/drag.Dh;clampC();paint()});
+  main.addEventListener('pointerup',()=>{drag=null});main.addEventListener('pointercancel',()=>{drag=null});
+  main.addEventListener('wheel',e=>{e.preventDefault();c.z=Math.min(4,Math.max(1,c.z*(e.deltaY<0?1.08:1/1.08)));zr.value=c.z;clampC();paint()},{passive:false});
+  zr.oninput=()=>{c.z=+zr.value;clampC();paint()};
+  box.querySelector('#crReset').onclick=()=>{c.x=.5;c.y=.5;c.z=1;zr.value=1;paint()};
+  const fin=()=>{box.remove();document.removeEventListener('keydown',key,true)};
+  /* ovanpå bildrutan: bakåt stänger bara beskärningen, sedan gäller bildrutans steg igen */
+  const prevPop=phBoxPop;try{history.pushState({fd:NI,pb:1},'');phBoxPop=()=>{fin();phBoxPop=prevPop}}catch{}
+  const close=()=>{if(box.isConnected)history.back()};
+  const key=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}};document.addEventListener('keydown',key,true);
+  box.querySelector('#crCancel').onclick=close;
+  box.querySelector('#crOk').onclick=()=>{const r={x:Math.round(c.x*1e4)/1e4,y:Math.round(c.y*1e4)/1e4,z:Math.round(c.z*1e3)/1e3};close();done(r)};
+  imgs[0].addEventListener('load',()=>{clampC();paint()},{once:true});if(imgs[0].complete&&imgs[0].naturalWidth){clampC();paint()}
+}
 /* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
 /* o.parent: lägg rutan i en öppen dialog (annars hamnar den bakom), o.cap(id): egen bildtext, o.noRot: ingen Vrid-knapp */
 function openPhotoBox(ids,i,o={}){
   const box=document.createElement('div');box.className='lbx phbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Bild');
-  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbCov" hidden title="Bilden som visas först för passet eller individen">☆ Omslag</button><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
+  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbCov" hidden title="Bilden som visas först för passet eller individen">☆ Omslag</button><button class="btn small" id="pbCrop" hidden title="Välj hur omslaget beskärs">✂ Beskär</button><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
   (o.parent||document.body).append(box);
   const show=async()=>{const id=ids[i],h=E?phGet(id):null;box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
@@ -862,8 +896,11 @@ function openPhotoBox(ids,i,o={}){
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!!o.noRot||!rotatable(ids[i]);
     const cv=o.cover||formCover(),cb=box.querySelector('#pbCov');cb.hidden=!cv||!cv.ok(ids[i]);
-    if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=on?'★ Omslag':'☆ Omslag';cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}};
-  box.querySelector('#pbCov').onclick=()=>{const cv=o.cover||formCover();if(!cv)return;const on=cv.get()===ids[i];cv.set(on?null:ids[i]);toast(on?'Omslaget togs bort, första bilden visas först':'Bilden är omslag');show()};
+    if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=on?'★ Omslag':'☆ Omslag';cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}
+    box.querySelector('#pbCrop').hidden=!cv||cb.hidden||cv.get()!==ids[i]||!cv.setCrop};
+  const crop=()=>{const cv=o.cover||formCover();if(!cv||!cv.setCrop)return;const id=ids[i];openCoverCrop(id,cv.get()===id?cv.crop():null,c=>{cv.setCrop(id,c);toast('Omslaget är beskuret');show()},o.parent)};
+  box.querySelector('#pbCrop').onclick=crop;
+  box.querySelector('#pbCov').onclick=async()=>{const cv=o.cover||formCover();if(!cv)return;const on=cv.get()===ids[i];await cv.set(on?null:ids[i]);if(on)toast('Omslaget togs bort, första bilden visas först');await show();if(!on&&cv.setCrop)crop()};
   box.querySelector('#pbRot').onclick=async()=>{const b=box.querySelector('#pbRot');if(b.disabled)return;b.disabled=true;try{const n=await rotateInForm(ids[i]);if(n){ids[i]=n;await show()}}catch(e){toast(e.message||'Bilden gick inte att vrida')}b.disabled=false};
   const go=d=>{const n=i+d;if(n>=0&&n<ids.length){i=n;show()}};
   /* Bakåtknappen stänger bara bilden: ett eget historiksteg som popstate-hanteraren lämnar till phBoxPop */

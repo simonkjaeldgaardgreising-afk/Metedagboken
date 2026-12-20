@@ -9,6 +9,8 @@ const SIDE_LBL={'':'Sida?','V':'Vänster','H':'Höger'};
 const indivName=id=>(indivs.find(x=>x.id===id)||{}).name||'Okänd individ';
 function indivCatches(id){const L=[];for(const p of passes)for(const c of p.catches||[])if(c.indiv===id)L.push({p,c,d:catchDate(c,p)});return L.sort((a,b)=>(a.d+(a.c.time||'')).localeCompare(b.d+(b.c.time||'')))}
 /* Individens omslag (i.cover, valt med ★ Omslag i bildrutan), annars första bilden */
+/* Beskärningen gäller bara när bilden är individens valda omslag */
+const indivCrop=(i,phId)=>i&&i.cover===phId?i.coverCrop:null;
 function indivCover(id){const i=indivs.find(x=>x.id===id),L=indivPhotos(id);return (i&&i.cover&&L.find(x=>x.id===i.cover))||L[0]}
 function indivPhotos(id,side){const L=[];for(const x of indivCatches(id).reverse())for(const ph of cPhotos(x.c)){const s=(x.c.sides||{})[ph]||'';L.push({id:ph,side:s,d:x.d,w:x.c.weight})}
   return side?[...L.filter(x=>x.side===side),...L.filter(x=>!x.side),...L.filter(x=>x.side&&x.side!==side)]:L}
@@ -36,7 +38,7 @@ function indivCandidates(c,p){
     return {i,st,sameW,score:(sameW?0:2)+Math.min(wd,1.5)+Math.min(days/3650,.5)}}).sort((a,b)=>a.score-b.score);
 }
 function wChange(c,st){if(c.weight==null||st.lastW==null)return '';const d=c.weight-st.lastW;return ` <span class="${d>=0?'up':'down'}">${d>=0?'+':''}${fmt(d,3)} kg</span>`}
-function photoTile(ph,cls=''){return ph?`<span class="iph ${cls}"><img data-photo="${esc(ph.id)}" alt="">${ph.side?`<em>${SIDE_LBL[ph.side]}</em>`:''}</span>`:'<span class="iph none">Ingen bild</span>'}
+function photoTile(ph,cls='',crop){return ph?`<span class="iph ${cls}"><img data-photo="${esc(ph.id)}"${cropAttr(crop)} alt="">${ph.side?`<em>${SIDE_LBL[ph.side]}</em>`:''}</span>`:'<span class="iph none">Ingen bild</span>'}
 
 /* Välj individ för en fångst. done(id) anropas med id, null (ingen individ) eller undefined (avbrutet). */
 function openIndPick(c,p,done){
@@ -276,7 +278,7 @@ function renderIndivs(){
   L.sort(srt);
   const recaps=L.reduce((t,x)=>t+Math.max(0,x.st.n-1),0),top=[...L].sort((a,b)=>b.st.n-a.st.n)[0];
   el.innerHTML=`<div class="kpis" style="margin:14px 0"><div class="kpi"><b>${L.length}</b><span>individer</span></div><div class="kpi"><b>${recaps}</b><span>återfångster</span></div>${top&&top.st.n>1?`<div class="kpi"><b>${top.st.n}×</b><span>${esc(top.i.name)}</span></div>`:''}</div>
-   ${L.length?`<div class="igrid">${L.map(({i,st})=>{const ph=indivCover(i.id);return `<button type="button" class="icard" data-iv="${esc(i.id)}">${photoTile(ph)}<span class="icb"><b>${esc(i.name)}</b><span class="sub">${esc(i.species||'')} · ${esc(i.water||'')}</span><span>${st.n} ${st.n===1?'fångst':'fångster'}${st.lastW!=null?' · '+fmt(st.lastW,3)+' kg':''}</span>${st.last?`<span class="sub">Senast ${esc(st.last.d)}</span>`:''}</span></button>`}).join('')}</div>`
+   ${L.length?`<div class="igrid">${L.map(({i,st})=>{const ph=indivCover(i.id);return `<button type="button" class="icard" data-iv="${esc(i.id)}">${photoTile(ph,'',ph&&indivCrop(i,ph.id))}<span class="icb"><b>${esc(i.name)}</b><span class="sub">${esc(i.species||'')} · ${esc(i.water||'')}</span><span>${st.n} ${st.n===1?'fångst':'fångster'}${st.lastW!=null?' · '+fmt(st.lastW,3)+' kg':''}</span>${st.last?`<span class="sub">Senast ${esc(st.last.d)}</span>`:''}</span></button>`}).join('')}</div>`
    :`<div class="empty">Inga individer än. När du registrerar en fisk trycker du <b>Koppla till individ…</b> och ger den ett namn. Fångar du den igen kopplar du den nya fångsten till samma individ, så får du tillväxtkurva och historik.${claudeKey()?'':' Har du ett konto hos Anthropic kan du också låta AI jämföra fjällmönstren, se Inställningar.'}</div>`}`;
   hydrateImgs(el);
   el.querySelectorAll('[data-iv]').forEach(b=>b.onclick=()=>openIndView(b.dataset.iv));
@@ -339,7 +341,7 @@ function openIndView(id){
     const pat=[['Swim',ivCount(L,x=>spotOf(x.p,x.c))],['Bete',ivCount(L,x=>x.c.bait&&x.c.bait.trim())],['Månad',ivCount(L,x=>IV_MON[+x.d.slice(5,7)-1])],['Tid på dygnet',ivCount(L.map((x,k)=>({x,k})),o=>tod(o.x,o.k))]].filter(r=>r[1].length);
     $('#ivBody').innerHTML=`<div class="ivhead"><h2 id="ivTitle" tabindex="-1" autofocus>${esc(i.name)}</h2><div class="row"><button type="button" class="btn small" id="ivCard">Dela som bild</button><button type="button" class="btn small" id="ivEdit">Ändra</button></div></div>
       <p class="sub" style="margin:0 0 12px">${esc(i.species||'')} · ${esc(i.water||'')}${st.first?` · första gången ${esc(ivDay(st.first.d))}`:''}</p>
-      ${hero?`<div class="ivhero">${photoTile({id:hero,side:side&&(heroX.c.sides||{})[hero]?side:''})}<span class="ivhy">${heroX.d.slice(0,4)}</span></div>`:''}
+      ${hero?`<div class="ivhero">${photoTile({id:hero,side:side&&(heroX.c.sides||{})[hero]?side:''},'',indivCrop(i,hero))}<span class="ivhy">${heroX.d.slice(0,4)}</span></div>`:''}
       ${L.length>1&&L.some(anyPh)?`<h3 class="wsub">${side?'Samma sida genom åren':'Bilderna genom åren'}</h3>
         ${hasV&&hasH?`<div class="seg ivseg2"><button type="button" data-ivside="V" aria-pressed="${side==='V'}">Vänster sida</button><button type="button" data-ivside="H" aria-pressed="${side==='H'}">Höger sida</button></div>`:''}
         <div class="ivstrip">${L.map(x=>{const ph=side?phOn(x,side):anyPh(x);return `<figure>${ph?photoTile({id:ph,side:''}):`<span class="iph none">${side?'Ingen bild från den sidan':'Ingen bild'}</span>`}<figcaption><b>${x.d.slice(0,4)}</b> ${x.c.weight!=null?fmt(x.c.weight,3)+' kg':x.c.length!=null?fmt(x.c.length)+' cm':''}</figcaption></figure>`}).join('')}</div>`:''}
@@ -379,7 +381,7 @@ function openIndView(id){
     $('#ivClose').onclick=()=>d.close();
     /* Tryck på en bild: alla individens bilder i stort format, i samma ordning som på sidan */
     const allPh=['V','H',''].flatMap(s=>byS[s]),phOf=new Map(allPh.map(ph=>[ph.id,ph]));
-    $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,cover:{ok:pid=>phOf.has(pid),get:()=>indivCover(id)?.id,set:async pid=>{if(pid)i.cover=pid;else delete i.cover;await saveRec(i);draw()}},
+    $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,cover:{ok:pid=>phOf.has(pid),get:()=>indivCover(id)?.id,set:async pid=>{if(pid!==i.cover)delete i.coverCrop;if(pid)i.cover=pid;else delete i.cover;await saveRec(i);draw()},crop:()=>i.coverCrop,setCrop:async(pid,c)=>{i.cover=pid;i.coverCrop=c;await saveRec(i);draw()}},
       cap:pid=>{const ph=phOf.get(pid);return ph?[ph.d,ph.w!=null?fmt(ph.w,3)+' kg':'',ph.side?SIDE_LBL[ph.side]+' sida':''].filter(Boolean).join(' · '):''}})});
     $('#ivCard').onclick=()=>openIndivCard(id);
     const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
