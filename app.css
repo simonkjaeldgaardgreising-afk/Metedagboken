@@ -995,11 +995,12 @@ html.jul header.top{padding-bottom:30px}
 .todtimes .todsun th,.todtimes .todsun td{color:var(--mute);border-top:1px dashed var(--line)}
 .todtimes p{margin:6px 0 0;font-size:12px;line-height:1.35}
 /* egna planer i säsongshjulet */
-:root{--plresa:light-dark(#7c4dd6,#b794ff);--pltur:light-dark(#c2255c,#f783ac);--plmask:var(--reed);--planna:var(--mute)}
-.pl-resa{--plc:var(--plresa)}.pl-tur{--plc:var(--pltur)}.pl-mask{--plc:var(--plmask)}.pl-annat{--plc:var(--planna)}
+:root{--plresa:light-dark(#7c4dd6,#b794ff);--pltur:light-dark(#c2255c,#f783ac);--plkamp:light-dark(#0b7285,#66d9e8);--plmask:var(--reed);--planna:var(--mute)}
+.pl-resa{--plc:var(--plresa)}.pl-tur{--plc:var(--pltur)}.pl-kamp{--plc:var(--plkamp)}.pl-mask{--plc:var(--plmask)}.pl-annat{--plc:var(--planna)}
 .wplo{fill:var(--plc);fill-opacity:.1;stroke:var(--plc);stroke-width:3;stroke-dasharray:8 5}
 .wplb{fill:var(--plc);cursor:pointer;stroke:var(--bg);stroke-width:1}
 .wplb.sel,.wplb:hover{stroke:var(--ink);stroke-width:1.5}
+.plcamp{color:var(--plkamp);font-weight:600}
 .wplo.sel{fill-opacity:.16;stroke-width:3.5}
 .plans{margin-top:14px}
 .pltop{justify-content:space-between;align-items:center;gap:8px}.pltop .wh3{margin:0}

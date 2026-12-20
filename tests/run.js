@@ -628,7 +628,7 @@ const scenarios = {
     check('nyheten visas bara en gång', !(await page.$('#welcome[open]')));
     await page.evaluate(() => localStorage.setItem('fd_news', '2026-12-05c')); await page.reload(); await W(1000);
     { const t = await page.textContent('#welcome');
-      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && /version 2026-12-(0[789]|1\d)/.test(t) && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
+      check('bara nyheter sedan senaste besöket', t.includes('Sedan ditt senaste besök') && /version 2026-12-(0[789]|[12]\d)/.test(t) && t.includes('fler ändringar tidigare') && !t.includes('Live-läge') && !t.includes('Omkrets'), t.slice(0, 300)); }
     await page.click('#wClose'); await W(300);
     await tab(page, 'installn'); await page.click('#pNews'); await W(200);
     check('hela loggen under Inställningar', (await page.textContent('#welcome')).includes('Omkrets') && (await page.textContent('#welcome')).includes('Inköpslista'));
@@ -694,12 +694,20 @@ const scenarios = {
     // mäskningskampanj som pågår kommer med
     await page.evaluate(async () => { const t = todayStr(); await saveRec({ id: 'kamp1', kind: 'campaign', name: 'Höstmäskning', water: 'Sjön', spot: '', start: t, end: addDays(t, 10), every: 2, items: [] }); renderWheel(); });
     await W(200);
+    // kampanj på ett vatten räknar ihop passen
+    await page.evaluate(async () => { const t = todayStr(); await saveRec({ id: 'kp1', date: addDays(t, -3), start: '06:00', end: '16:00', water: 'Kampsjön', catches: [{ id: 'c1', species: 'Karp', weight: 12.4 }, { id: 'c2', species: 'Karp', weight: 9, angler: 'Olle' }] }); await saveRec({ id: 'kp2', date: addDays(t, -1), start: '06:00', end: '16:00', water: 'Kampsjön', catches: [] }); await saveRec({ id: 'kp3', date: addDays(t, -1), water: 'Annat vatten', catches: [{ id: 'c3', species: 'Karp', weight: 20 }] }); refresh(); });
+    await page.click('#plNew'); await page.selectOption('#plType', 'kamp'); await W(50);
+    check('kampanj börjar i dag', (await page.inputValue('#plStart')) === await d(0) && (await page.textContent('#plWLbl')) === 'Vatten');
+    await page.fill('#plStart', await d(-10)); await page.fill('#plName', 'Höstkampanj'); await page.click('#plSave'); await W(200);
+    check('kampanj utan vatten stoppas', !(await page.textContent('.pllist')).includes('Höstkampanj'));
+    await page.fill('#plWater', 'Kampsjön'); await page.click('#plSave'); await W(300);
+    { const t = await page.textContent('.pllist'); check('kampanjen räknar passen i vattnet', t.includes('Höstkampanj') && t.includes('2 pass · 1 fisk · största 12,4 kg karp · 20 h, 0,5 fisk/10 h') && (await page.$$('.wplb.pl-kamp')).length === 1, t); }
     check('mäskningskampanj visas som plan', (await page.textContent('.pllist')).includes('Höstmäskning') && (await page.$$('.wplb.pl-mask')).length === 1);
     await page.click('#syncPill'); await W(2500);
     const B = await newApp(b, base, drive, { import: false }); await B.page.click('#syncPill'); await W(2500);
     await tab(B.page, 'prognos'); await W(300);
     check('planen synkas', (await B.page.textContent('#wPlans')).includes('Frankrike'));
-    page.once('dialog', x => x.accept()); await page.click('[data-pldel]'); await W(300);
+    page.once('dialog', x => x.accept()); await page.click('[data-pldel][aria-label="Ta bort Frankrike"]'); await W(300);
     check('planen kan tas bort', !(await page.textContent('#wPlans')).includes('Frankrike'));
     check('inga sidfel', !page.errors.length && !B.page.errors.length, [...page.errors, ...B.page.errors]); await A.ctx.close(); await B.ctx.close();
   },
