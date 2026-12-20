@@ -335,7 +335,7 @@ function openView(id,back,hl){
   navPush({t:'view',id,hl:hl||null});
   const p=passes.find(x=>x.id===id);if(!p)return;
   const sh=$('#viewSheet');const w=p.weather;const d=new Date(p.date+'T12:00:00');
-  const cs=p.catches||[];const allPhotos=photoIds(p);
+  const cs=p.catches||[];const allPhotos=coverIds(p);
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button><button class="btn" id="vEdit">Redigera</button></div></div>
   <div class="wrap">
     <h2 style="font-size:clamp(32px,5vw,44px);margin-top:18px">${esc(p.water||'Okänt vatten')}${passSpots(p).length?` <span style="font-weight:600;color:var(--mute)">· ${esc(spotsTxt(p))}</span>`:''}</h2>
@@ -841,20 +841,29 @@ const rotatable=id=>!!E&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(
 async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
   if(phGet(id))E.p.phInfo[nid]=phGet(id);
+  if(E.p.cover===id)E.p.cover=nid;
   E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
   for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}if(c.boxes)delete c.boxes[id]}
   if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
+/* Omslag i passformuläret: E.p.cover. Utan valt omslag räknas första bilden. Märks med .iscover i formuläret. */
+function formCover(){if(!E||!E.p||E.p.kind==='mask')return null;
+  return {ok:id=>photoIds(E.p).includes(id),get:()=>coverIds(E.p)[0],set:id=>{collect();if(id)E.p.cover=id;else delete E.p.cover;markCover();draftSoon()}}}
+function markCover(){const c=E&&E.p&&E.p.kind!=='mask'?coverIds(E.p)[0]:null;
+  document.querySelectorAll('#editSheet img[data-photo]').forEach(im=>{const on=im.dataset.photo===c;im.classList.toggle('iscover',on);if(on)im.title='Omslag';else if(im.title==='Omslag')im.removeAttribute('title')})}
 /* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
 /* o.parent: lägg rutan i en öppen dialog (annars hamnar den bakom), o.cap(id): egen bildtext, o.noRot: ingen Vrid-knapp */
 function openPhotoBox(ids,i,o={}){
   const box=document.createElement('div');box.className='lbx phbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Bild');
-  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
+  box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbCov" hidden title="Bilden som visas först för passet eller individen">☆ Omslag</button><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
   (o.parent||document.body).append(box);
   const show=async()=>{const id=ids[i],h=E?phGet(id):null;box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
     const [d,tm]=(h&&h.date||'').split(' ');box.querySelector('#pbCap').textContent=o.cap?o.cap(id):d?`Tagen ${shortDate(d)}${tm?' kl '+tm:''}`:'';
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
-    box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!!o.noRot||!rotatable(ids[i])};
+    box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!!o.noRot||!rotatable(ids[i]);
+    const cv=o.cover||formCover(),cb=box.querySelector('#pbCov');cb.hidden=!cv||!cv.ok(ids[i]);
+    if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=on?'★ Omslag':'☆ Omslag';cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}};
+  box.querySelector('#pbCov').onclick=()=>{const cv=o.cover||formCover();if(!cv)return;const on=cv.get()===ids[i];cv.set(on?null:ids[i]);toast(on?'Omslaget togs bort, första bilden visas först':'Bilden är omslag');show()};
   box.querySelector('#pbRot').onclick=async()=>{const b=box.querySelector('#pbRot');if(b.disabled)return;b.disabled=true;try{const n=await rotateInForm(ids[i]);if(n){ids[i]=n;await show()}}catch(e){toast(e.message||'Bilden gick inte att vrida')}b.disabled=false};
   const go=d=>{const n=i+d;if(n>=0&&n<ids.length){i=n;show()}};
   /* Bakåtknappen stänger bara bilden: ett eget historiksteg som popstate-hanteraren lämnar till phBoxPop */
@@ -885,6 +894,7 @@ function renderPhotos(){
     const r=[...document.querySelectorAll('.catchrow')].pop();r?.scrollIntoView({block:'center'});r?.querySelector('[data-k=weight]')?.focus();toast('Ny fångst med bilden. Fyll i art och vikt.')});
   el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
   el.querySelectorAll('[data-move]').forEach(s=>{const upd=()=>{collect();const h=opts();if(s.dataset.h!==h){s.innerHTML=h;s.dataset.h=h}};s.addEventListener('pointerdown',upd);s.addEventListener('focus',upd)});
+  markCover();
   el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);phFill(c,id);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
 }
@@ -907,6 +917,7 @@ async function save(){
   p.moon=moon(p.date);
   if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
   if(p.lat==null)p.weather=null;
+  if(p.cover&&!photoIds(p).includes(p.cover))delete p.cover;
   const used=new Set(blobIds(p));
   if(p.phInfo){for(const id in p.phInfo)if(!used.has(id))delete p.phInfo[id];if(!Object.keys(p.phInfo).length)delete p.phInfo}
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});

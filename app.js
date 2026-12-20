@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-20b',punkter:['<b>Omslagsbild</b>: välj vilken bild som visas först för ett pass eller en individ. Tryck på en bild i passformuläret och sedan på <b>☆ Omslag</b> bredvid Vrid. Omslaget visas först och större i passlistan och först i passvyn. För en individ trycker du på en bild i individens fönster, så blir den den stora bilden överst, på kortet under Individer och på bilden du delar. Utan valt omslag är det som förut.']},
   {id:'2026-12-20a',punkter:['Under <b>Synk &amp; backup</b> ser du nu om webbläsaren lovat att spara dagboken permanent. Har den inte gjort det kan den rensas om telefonen får ont om utrymme, och då får du veta vad du gör: synka till Dropbox eller Google och lägg gärna appen på hemskärmen. Appen ber också om skyddet igen varje gång du sparar ett pass.']},
   {id:'2026-12-19d',punkter:['<b>Säsongsbokslutet</b> kan nu filtreras på vatten och art. Alla siffror, månader, individer, personbästa och beten räknas då bara för det du valt, och jämförelsen med förra året följer med. Väljer du Karp räknas spegel-, fjäll- och läderkarp in.']},
   {id:'2026-12-19c',punkter:['Menyn längst ner reagerar snabbt igen. Den nya väderrutan ritades för alla pass på en gång varje gång du bytte flik, vilket kunde ta flera sekunder i mobilen. Nu ritas rutorna först när du scrollar fram till passet.']},
@@ -294,6 +295,8 @@ async function shrink(file,max=1800,q=.84){
 const cPhotos=c=>c.photos&&c.photos.length?c.photos:(c.photoId?[c.photoId]:[]);
 const setCPhotos=(c,arr)=>{c.photos=arr;if(arr.length)c.photoId=arr[0];else delete c.photoId};
 const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
+/* Passets bilder med omslaget (p.cover, valt med ★ Omslag) först. Utan valt omslag är första bilden omslag. */
+const coverIds=p=>{const L=photoIds(p);return p.cover&&L.includes(p.cover)?[p.cover,...L.filter(x=>x!==p.cover)]:L};
 /* Röstanteckningar (ljud) ligger i samma lager som bilderna och synkas på samma sätt. */
 const audioIds=p=>(p.events||[]).map(e=>e.audio).filter(Boolean);
 const blobIds=p=>[...photoIds(p),...audioIds(p)];

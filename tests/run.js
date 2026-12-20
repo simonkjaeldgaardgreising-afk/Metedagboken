@@ -1136,6 +1136,44 @@ const scenarios = {
     check('inga sidfel', page.errors.length === 0, page.errors);
     await page.context().close();
   },
+  async 'Omslagsbild för pass och individ'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => {
+      const t = new Date().toISOString(), img = async col => { const c = new OffscreenCanvas(60, 40), x = c.getContext('2d'); x.fillStyle = col; x.fillRect(0, 0, 60, 40); return c.convertToBlob({ type: 'image/jpeg' }); };
+      for (const [id, col] of [['p1', '#a00'], ['p2', '#0a0'], ['f1', '#00a'], ['a1', '#aa0'], ['b1', '#0aa']]) await put('photos', { id: 'ph-' + id, blob: await img(col) });
+      await put('passes', { id: 'cp1', date: '2025-06-01', water: 'Omslagssjön', photos: ['ph-p1', 'ph-p2'], catches: [{ id: 'cc1', species: 'Karp', weight: 10, count: 1, photos: ['ph-f1'] }], createdAt: t, updatedAt: t });
+      await put('passes', { id: 'cp2', date: '2024-06-01', water: 'Omslagssjön', photos: [], catches: [{ id: 'cc2', species: 'Karp', weight: 9, count: 1, photos: ['ph-a1'], sides: { 'ph-a1': 'V' }, indiv: 'ivC' }], createdAt: t, updatedAt: t });
+      await put('passes', { id: 'cp3', date: '2025-07-01', water: 'Omslagssjön', photos: [], catches: [{ id: 'cc3', species: 'Karp', weight: 11, count: 1, photos: ['ph-b1'], sides: { 'ph-b1': 'V' }, indiv: 'ivC' }], createdAt: t, updatedAt: t });
+      await put('passes', { id: 'ivC', kind: 'indiv', name: 'Karp 1', species: 'Karp', water: 'Omslagssjön', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh();
+    });
+    const first = () => page.$eval('#list [data-id="cp1"] .thumbs img', i => i.dataset.photo + (i.classList.contains('tcover') ? ' stor' : ''));
+    await tab(page, 'pass'); await W(300);
+    check('utan omslag: första bilden först och större', (await first()) === 'ph-p1 stor', await first());
+    await page.click('#list [data-id="cp1"]'); await W(400); await page.click('#vEdit'); await W(500);
+    check('första bilden märkt som omslag i formuläret', await page.$eval('#editSheet img[data-photo="ph-p1"]', i => i.classList.contains('iscover')));
+    await page.click('#editSheet .catchrow img[data-photo="ph-f1"]'); await W(400);
+    check('knappen Omslag i bildrutan', await page.isVisible('#pbCov') && (await page.textContent('#pbCov')).includes('☆'));
+    await page.click('#pbCov'); await W(200);
+    check('vald som omslag', (await page.textContent('#pbCov')).includes('★') && await page.$eval('#editSheet img[data-photo="ph-f1"]', i => i.classList.contains('iscover')));
+    await page.click('#pbClose'); await W(300); await page.click('#eSave'); await W(1200);
+    check('sparat på passet', await page.evaluate(() => passes.find(p => p.id === 'cp1').cover) === 'ph-f1');
+    await tab(page, 'pass'); await W(300);
+    check('omslaget först i passlistan', (await first()) === 'ph-f1 stor', await first());
+    await page.click('#list [data-id="cp1"]'); await W(400);
+    check('omslaget först i passvyn', await page.$eval('#viewSheet .gallery img', i => i.dataset.photo) === 'ph-f1');
+    await page.click('#viewSheet [data-close]'); await W(300);
+    // Individ: utan omslag är den senaste fångstens bild stor, välj den äldre som omslag
+    await tab(page, 'indiv'); await W(300); await page.click('[data-iv="ivC"]'); await W(500);
+    const hero = () => page.$eval('#ivBody .ivhero img[data-photo]', i => i.dataset.photo);
+    check('individ utan omslag: senaste bilden', (await hero()) === 'ph-b1', await hero());
+    await page.click('#ivBody .ivstrip img[data-photo="ph-a1"]'); await W(400);
+    await page.click('#pbCov'); await W(500);
+    check('individens omslag sparas', await page.evaluate(() => indivs.find(i => i.id === 'ivC').cover) === 'ph-a1');
+    await page.click('#pbClose'); await W(300);
+    check('omslaget är den stora bilden', (await hero()) === 'ph-a1', await hero());
+    check('inga sidfel', !page.errors.length, page.errors);
+  },
   async 'Individens historia'(b, base) {
     const { page } = await newApp(b, base, null, { import: false });
     // Tre fångster av samma fisk: bilder från båda sidorna, swim med position, etiketter. Datumen räknas från idag.

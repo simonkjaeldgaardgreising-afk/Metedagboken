@@ -897,7 +897,7 @@ async function drawIndiv(cv,i,o){
 }
 function openIndivCard(id){
   const i=indivs.find(x=>x.id===id);if(!i)return;const d=$('#yrDlg'),phs=indivPhotos(id),n=phs.length;
-  const big=indivStats(id).big,bi=big?phs.findIndex(p=>cPhotos(big.c).includes(p.id)):-1;
+  const big=indivStats(id).big,ci=i.cover?phs.findIndex(p=>p.id===i.cover):-1,bi=ci>=0?ci:big?phs.findIndex(p=>cPhotos(big.c).includes(p.id)):-1;
   const st={format:'story',ph:n?Math.max(0,bi):-1,hideWater:true};
   const draw=async()=>{
     $('#yrBody').innerHTML=`<h2 id="yrTitle" tabindex="-1" autofocus>Dela ${esc(i.name)}</h2>
@@ -1087,7 +1087,7 @@ function openYearStory(yr){
   if(top5.length>=3)slides.push(`<div class="ys-c"><p class="ys-k">Årets tyngsta</p><div class="ys-list">${top5.map((x,i)=>`<div class="ys-li"><span class="ys-n">${i+1}</span>${ph(x)?img(ph(x),'ys-th'):'<span class="ys-th none">🐟</span>'}<span><b>${esc(x.c.species)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${esc(x.d)} · ${esc(x.p.water)}</span></span></div>`).join('')}</div></div>`);
   if(S.fish&&S.bestMonth!=null){const mx=Math.max(...S.mon);slides.push(`<div class="ys-c"><p class="ys-k">Bästa månaden</p><h2 class="ys-h">${MN[S.bestMonth].replace(/^./,c=>c.toUpperCase())}</h2><p class="ys-p">${S.mon[S.bestMonth]} ${S.mon[S.bestMonth]===1?'fisk':'fiskar'} den månaden.</p><div class="ys-bars">${S.mon.map((v,i)=>`<span class="${i===S.bestMonth?'on':''}"><i style="height:${v?Math.max(6,Math.round(v/mx*100)):0}%"></i><em>${MONL[i]}</em></span>`).join('')}</div></div>`)}
   if(S.pbs.length)slides.push(`<div class="ys-c"><p class="ys-k">Nya personliga rekord</p><div class="ys-list">${S.pbs.map(x=>{const pr=passes.find(p=>(p.catches||[]).includes(x.c));return `<div class="ys-li">${cPhotos(x.c)[0]?img(cPhotos(x.c)[0],'ys-th'):'<span class="ys-th none">🏆</span>'}<span><b>${esc(x.s)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${pr?esc(catchDate(x.c,pr))+' · '+esc(pr.water):''}</span></span></div>`}).join('')}</div></div>`);
-  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?indivPhotos(id)[0]:null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
+  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?indivCover(id):null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
   {const pm=new Map(),am=new Map();
     for(const p of ps){for(const n of companyList(p)){const k=normS(n);if(!pm.has(k))pm.set(k,{n,c:0});pm.get(k).c++}
       for(const c of p.catches||[])if(c.angler&&c.species){const k=normS(c.angler);if(!am.has(k))am.set(k,{n:c.angler,c:0,big:null,p:null,ph:[]});const a=am.get(k);a.c+=c.count>1?c.count:1;{const f=cPhotos(c)[0];if(f)a.ph.push({f,w:c.weight||0})}if(c.weight!=null&&!(c.count>1)&&(!a.big||c.weight>a.big.weight)){a.big=c;a.p=p}}}

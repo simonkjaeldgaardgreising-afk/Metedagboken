@@ -1145,3 +1145,7 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .rpfil{font:600 20px Barlow,sans-serif;color:var(--fly)}
 /* Skydd mot rensning av lagringen (Synk & backup) */
 #storageInfo .pzwarn{display:block;margin-top:8px;padding:8px 12px;border-radius:8px;background:rgba(255,170,60,.14);border:1px solid rgba(255,170,60,.5);color:var(--text,inherit)}
+/* Omslag: första bilden i passlistan större, valt omslag markerat i formuläret */
+.thumbs img.tcover{width:108px;height:81px}
+#editSheet img.iscover{outline:3px solid var(--fly);outline-offset:-3px}
+#pbCov[aria-pressed=true]{font-weight:700}

@@ -8,6 +8,8 @@
 const SIDE_LBL={'':'Sida?','V':'Vänster','H':'Höger'};
 const indivName=id=>(indivs.find(x=>x.id===id)||{}).name||'Okänd individ';
 function indivCatches(id){const L=[];for(const p of passes)for(const c of p.catches||[])if(c.indiv===id)L.push({p,c,d:catchDate(c,p)});return L.sort((a,b)=>(a.d+(a.c.time||'')).localeCompare(b.d+(b.c.time||'')))}
+/* Individens omslag (i.cover, valt med ★ Omslag i bildrutan), annars första bilden */
+function indivCover(id){const i=indivs.find(x=>x.id===id),L=indivPhotos(id);return (i&&i.cover&&L.find(x=>x.id===i.cover))||L[0]}
 function indivPhotos(id,side){const L=[];for(const x of indivCatches(id).reverse())for(const ph of cPhotos(x.c)){const s=(x.c.sides||{})[ph]||'';L.push({id:ph,side:s,d:x.d,w:x.c.weight})}
   return side?[...L.filter(x=>x.side===side),...L.filter(x=>!x.side),...L.filter(x=>x.side&&x.side!==side)]:L}
 function indivStats(id){const L=indivCatches(id),ws=L.filter(x=>x.c.weight!=null);const last=L[L.length-1],first=L[0];
@@ -251,7 +253,7 @@ function renderIndivs(){
   L.sort(srt);
   const recaps=L.reduce((t,x)=>t+Math.max(0,x.st.n-1),0),top=[...L].sort((a,b)=>b.st.n-a.st.n)[0];
   el.innerHTML=`<div class="kpis" style="margin:14px 0"><div class="kpi"><b>${L.length}</b><span>individer</span></div><div class="kpi"><b>${recaps}</b><span>återfångster</span></div>${top&&top.st.n>1?`<div class="kpi"><b>${top.st.n}×</b><span>${esc(top.i.name)}</span></div>`:''}</div>
-   ${L.length?`<div class="igrid">${L.map(({i,st})=>{const ph=indivPhotos(i.id)[0];return `<button type="button" class="icard" data-iv="${esc(i.id)}">${photoTile(ph)}<span class="icb"><b>${esc(i.name)}</b><span class="sub">${esc(i.species||'')} · ${esc(i.water||'')}</span><span>${st.n} ${st.n===1?'fångst':'fångster'}${st.lastW!=null?' · '+fmt(st.lastW,3)+' kg':''}</span>${st.last?`<span class="sub">Senast ${esc(st.last.d)}</span>`:''}</span></button>`}).join('')}</div>`
+   ${L.length?`<div class="igrid">${L.map(({i,st})=>{const ph=indivCover(i.id);return `<button type="button" class="icard" data-iv="${esc(i.id)}">${photoTile(ph)}<span class="icb"><b>${esc(i.name)}</b><span class="sub">${esc(i.species||'')} · ${esc(i.water||'')}</span><span>${st.n} ${st.n===1?'fångst':'fångster'}${st.lastW!=null?' · '+fmt(st.lastW,3)+' kg':''}</span>${st.last?`<span class="sub">Senast ${esc(st.last.d)}</span>`:''}</span></button>`}).join('')}</div>`
    :`<div class="empty">Inga individer än. När du registrerar en fisk trycker du <b>Koppla till individ…</b> och ger den ett namn. Fångar du den igen kopplar du den nya fångsten till samma individ, så får du tillväxtkurva och historik.${claudeKey()?'':' Har du ett konto hos Anthropic kan du också låta AI jämföra fjällmönstren, se Inställningar.'}</div>`}`;
   hydrateImgs(el);
   el.querySelectorAll('[data-iv]').forEach(b=>b.onclick=()=>openIndView(b.dataset.iv));
@@ -302,9 +304,11 @@ function openIndView(id){
     const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
     const byS={V:[],H:[],'':[]};for(const ph of indivPhotos(id))byS[ph.side].push(ph);
     /* Sida: den användaren valt, annars den med flest bilder */
-    const hasV=byS.V.length>0,hasH=byS.H.length>0,side=VS.side&&(VS.side==='V'?hasV:hasH)?VS.side:hasH&&byS.H.length>byS.V.length?'H':hasV?'V':hasH?'H':'';
+    const cov=i.cover&&indivPhotos(id).find(x=>x.id===i.cover);
+    const hasV=byS.V.length>0,hasH=byS.H.length>0,side=VS.side&&(VS.side==='V'?hasV:hasH)?VS.side:cov&&cov.side?cov.side:hasH&&byS.H.length>byS.V.length?'H':hasV?'V':hasH?'H':'';
     const phOn=(x,sd)=>cPhotos(x.c).find(ph=>((x.c.sides||{})[ph]||'')===sd),anyPh=x=>cPhotos(x.c)[0];
-    const heroX=[...L].reverse().find(x=>side?phOn(x,side):anyPh(x)),hero=heroX&&(side?phOn(heroX,side):anyPh(heroX));
+    const covX=cov&&(!side||cov.side===side)?L.find(x=>cPhotos(x.c).includes(cov.id)):null;
+    const heroX=covX||[...L].reverse().find(x=>side?phOn(x,side):anyPh(x)),hero=covX?cov.id:heroX&&(side?phOn(heroX,side):anyPh(heroX));
     const wN=L.filter(x=>x.c.weight!=null).length,lN=L.filter(x=>x.c.length!=null).length;
     const key=VS.key==='length'&&lN>=2||wN<2&&lN>=2?'length':'weight',unit=key==='weight'?'kg':'cm',gs=growthSvg(L,key,unit),est=gs&&growthEst(L,key);
     const pos=L.map(ivPos),hasPos=pos.some(Boolean),todN=['gryning','dag','skymning','natt'];
@@ -352,7 +356,7 @@ function openIndView(id){
     $('#ivClose').onclick=()=>d.close();
     /* Tryck på en bild: alla individens bilder i stort format, i samma ordning som på sidan */
     const allPh=['V','H',''].flatMap(s=>byS[s]),phOf=new Map(allPh.map(ph=>[ph.id,ph]));
-    $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,
+    $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,cover:{ok:pid=>phOf.has(pid),get:()=>indivCover(id)?.id,set:async pid=>{if(pid)i.cover=pid;else delete i.cover;await saveRec(i);draw()}},
       cap:pid=>{const ph=phOf.get(pid);return ph?[ph.d,ph.w!=null?fmt(ph.w,3)+' kg':'',ph.side?SIDE_LBL[ph.side]+' sida':''].filter(Boolean).join(' · '):''}})});
     $('#ivCard').onclick=()=>openIndivCard(id);
     const findC=cid=>recapCandidates(i).find(x=>x.c.id===cid);
