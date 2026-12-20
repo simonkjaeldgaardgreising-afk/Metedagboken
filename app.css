@@ -641,7 +641,9 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .reggrid label small{font-weight:400;font-style:italic;color:var(--mute);font-size:12px;margin-top:-2px}
 .reggrid label span{display:flex;align-items:center;gap:6px;font-weight:400;color:var(--mute)}
 .reggrid input{padding:6px 8px}
-.tpb{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;z-index:1;pointer-events:none}
+.tile{container-type:inline-size}
+/* Märkena längst ner i bilden (ansiktet sitter oftast upptill) */
+.tpb{position:absolute;top:calc(100cqw - 8px);transform:translateY(-100%);left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;z-index:1;pointer-events:none}
 .tpb .pb{margin:0;font-size:12px;padding:2px 7px;border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.35)}
 .tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--soft)}
 .tile figcaption{padding:7px 9px 8px;font-size:13px;line-height:1.3}

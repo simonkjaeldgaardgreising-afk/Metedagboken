@@ -384,9 +384,11 @@ const scenarios = {
   },
   async 'Album'(b, base) {
     const { ctx, page } = await newApp(b, base);
-    await page.click('#list .card'); await page.click('#vEdit'); await page.setInputFiles('#ePhotos', { name: 'p.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.click('#eSave'); await W(600);
+    await page.click('#list .card'); await page.click('#vEdit'); await page.setInputFiles('#ePhotos', { name: 'p.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.selectOption('#photoList [data-move]', { index: 1 }); await W(300); await page.click('#eSave'); await W(600);
     await tab(page, 'album'); await W(300);
     check('bilden syns i albumet', (await page.$$('.tile')).length === 1);
+    const tb = await page.evaluate(() => { const t = document.querySelector('.tile .tpb'), i = document.querySelector('.tile img'); if (!t) return null; const a = t.getBoundingClientRect(), r = i.getBoundingClientRect(); return { tb: a.bottom, tt: a.top, ib: r.bottom, it: r.top }; });
+    check('märkena ligger längst ner i bilden', tb && tb.tb <= tb.ib && tb.ib - tb.tb < 16 && tb.tt > tb.it + 40, tb);
     await page.click('.tile'); await W(200); check('helskärmsvisning öppnas', !!(await page.$('.lbx')));
     await page.goBack(); await W(300); check('bakåt stänger bildvisningen', !(await page.$('.lbx')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();

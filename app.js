@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-20g',punkter:['Märkena Regga, PB vikt och PB längd i albumet ligger nu längst ner i bilden, så att de inte täcker ansiktet.']},
   {id:'2026-12-20f',punkter:['<b>Anteckningar och tips per vatten</b>: öppna ett vatten under Vattendrag och tryck <b>+ Anteckning</b>. Skriv tips du fått av andra fiskare, regler, parkering eller annat, ange gärna vem tipset kom från och lägg till bilder.','<b>Markörer på kartan</b>: tryck <b>📍 Markör på kartan</b> under vattnets karta och sätt ut en plats med en kommentar, till exempel ett stenrev eller en djup kant. Markörerna syns på kartan och tryck visar kommentaren.']},
   {id:'2026-12-20e',punkter:['Korten under Individer visar inte längre texten Vänster/Höger på bilden.']},
   {id:'2026-12-20d',punkter:['<b>Beskär omslaget</b>: när du väljer omslag öppnas en ruta där du ser hur bilden blir. Dra bilden så att huvudet och fisken hamnar rätt och zooma med reglaget. Förhandsvisningen visar både kortet och den stora bilden. Ändra senare med <b>✂ Beskär</b> bredvid Omslag. Beskärningen gäller passlistan, individkortet, den stora bilden och bilden du delar. Originalbilden ändras inte.']},
