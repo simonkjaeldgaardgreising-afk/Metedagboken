@@ -837,7 +837,7 @@ async function rotateBlob(b,deg=90){const bmp=await createImageBitmap(b,{imageOr
   return await new Promise((res,rej)=>c.toBlob(o=>o?res(o):rej(new Error('Bilden gick inte att vrida')),'image/jpeg',.9))}
 /* Byter en bild i formuläret mot en vriden kopia med nytt id. Den gamla bilden tas bort när passet sparas (den används inte längre),
    och den nya synkas som en ny bild. Gäller passets bilder och fiskarnas bilder. */
-const rotatable=id=>!!E&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(c=>cPhotos(c).includes(id)));
+const rotatable=id=>!!E&&E.p.kind!=='wnote'&&E.p.kind!=='swim'&&((E.p.photos||[]).includes(id)||(E.p.catches||[]).some(c=>cPhotos(c).includes(id)));
 async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
   if(phGet(id))E.p.phInfo[nid]=phGet(id);
@@ -846,10 +846,10 @@ async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await get
   for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}if(c.boxes)delete c.boxes[id]}
   if(E.p.kind==='mask')renderPhotos();else renderCatches();draftSoon();return nid}
 /* Omslag i passformuläret: E.p.cover. Utan valt omslag räknas första bilden. Märks med .iscover i formuläret. */
-function formCover(){if(!E||!E.p||E.p.kind==='mask')return null;
+function formCover(){if(!E||!E.p||['mask','wnote','swim'].includes(E.p.kind))return null;
   return {ok:id=>photoIds(E.p).includes(id),get:()=>coverIds(E.p)[0],set:id=>{collect();if(id!==E.p.cover)delete E.p.coverCrop;if(id)E.p.cover=id;else delete E.p.cover;markCover();draftSoon()},
     crop:()=>E.p.coverCrop,setCrop:(id,c)=>{collect();E.p.cover=id;E.p.coverCrop=c;markCover();draftSoon()}}}
-function markCover(){const c=E&&E.p&&E.p.kind!=='mask'?coverIds(E.p)[0]:null;
+function markCover(){const c=E&&E.p&&!['mask','wnote','swim'].includes(E.p.kind)?coverIds(E.p)[0]:null;
   document.querySelectorAll('#editSheet img[data-photo]').forEach(im=>{const on=im.dataset.photo===c;im.classList.toggle('iscover',on);if(on)im.title='Omslag';else if(im.title==='Omslag')im.removeAttribute('title')})}
 /* Beskär omslaget: dra bilden och zooma i en ram, med förhandsvisning i de format omslaget visas i.
    done({x,y,z}) när användaren trycker Klar; Avbryt och bakåt ändrar inget. */
@@ -922,7 +922,7 @@ function renderPhotos(){
   /* Alla fiskar i passet går att koppla bilden till, även en ny utan art än, så att flera bilder kan höra till samma fångst */
   const opts=()=>`<option value="">Koppla till fisk…</option>${(E.p.catches||[]).map((c,i)=>`<option value="${esc(c.id)}">→ Fisk ${i+1}: ${catchTxt(c)}${c.time?' kl '+esc(c.time):''}</option>`).join('')}`;
   const sel=id=>(E.p.catches||[]).length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk">${opts()}</select>`:'';
-  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}</div>`).join('');
+  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'||E.p.kind==='wnote'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}</div>`).join('');
   el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=phGet(id),[d,tm]=(h&&h.date||'').split(' ');
     const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
     if(d&&passDays(E.p).length>1&&passDays(E.p).includes(d))c.date=d;

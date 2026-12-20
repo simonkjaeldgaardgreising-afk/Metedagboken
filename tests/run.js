@@ -255,6 +255,61 @@ const scenarios = {
     check('swim i det nya vattnet', (await idbAll(page, 'passes')).some(x => x.kind === 'swim' && x.water === 'Gölen' && x.name === 'Bryggan'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Anteckningar och tips per vatten'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);
+    check('tom ruta med förklaring', (await page.textContent('#wvNotes')).includes('tips du fått'));
+    await page.click('#wnNew'); await W(300);
+    await page.click('#eSave'); await W(200);
+    check('tom anteckning sparas inte', !(await idbAll(page, 'passes')).some(x => x.kind === 'wnote'));
+    await page.fill('#wn_date', '2026-06-12'); await page.fill('#wn_from', 'Kalle vid bryggan');
+    await page.fill('#wn_text', 'Djupt vid vassen, 4 m.\nParkera vid ladan.');
+    await page.setInputFiles('#ePhotos', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }]); await W(600);
+    check('två bilder i formuläret', (await page.$$('#photoList .ph')).length === 2);
+    check('ingen fångstknapp på bilderna', !(await page.$('#photoList [data-newfish]')));
+    await page.click('#eSave'); await W(700);
+    let n = (await idbAll(page, 'passes')).find(x => x.kind === 'wnote');
+    check('anteckningen sparas', n && n.water === 'Testsjön' && n.from === 'Kalle vid bryggan' && n.date === '2026-06-12' && n.photos.length === 2, n);
+    const ph = await idbAll(page, 'photos');
+    check('bilderna sparas', n.photos.every(id => ph.some(x => x.id === id)));
+    check('vattenvyn visar anteckningen', !(await page.$('#editSheet:not([hidden])')) && (await page.textContent('#wvNotes .wnote')).includes('Parkera vid ladan') && (await page.textContent('.wnfrom')) === 'Tips från Kalle vid bryggan');
+    check('radbrytning behålls', (await page.$eval('.wntext', e => getComputedStyle(e).whiteSpace)) === 'pre-wrap');
+    await page.click('.wnote img[data-photo]'); await W(300);
+    check('bilden öppnas stor', !!(await page.$('.phbox #pbImg')) && (await page.textContent('#pbCap')).includes('Kalle'));
+    await page.goBack(); await W(300);
+    check('bakåt stänger bara bilden', !(await page.$('.phbox')) && (await page.isVisible('#wvNotes')));
+    if (process.env.SHOT) { for (const [wd, h, nm] of [[390, 844, 'mobil'], [1200, 850, 'dator']]) { await page.setViewportSize({ width: wd, height: h }); await W(300); await page.$eval('#wvNotes', e => { e.scrollIntoView(); document.querySelector('#viewSheet').scrollTop -= 90; }); await W(200); await page.screenshot({ path: process.env.SHOT + '/tips-' + nm + '.png' }); } await page.setViewportSize({ width: 1200, height: 850 }); }
+    for (let i = 0; i < 3; i++) { await page.click('#wnNew'); await W(300); await page.fill('#wn_date', '2026-0' + (7 + i) + '-01'); await page.fill('#wn_text', 'Tips ' + i); await page.click('#eSave'); await W(500); }
+    check('tre visas, knappen Visa alla', (await page.$$('.wnote')).length === 3 && (await page.textContent('#wnAll')).includes('4'));
+    check('nyaste först', (await page.textContent('.wnote .wntext')) === 'Tips 2');
+    await page.click('#wnAll'); await W(300);
+    check('alla visas', (await page.$$('.wnote')).length === 4);
+    await page.click('#wvPin'); await W(400);
+    check('markör: platsväljaren öppnas', await page.isVisible('#posDlg') && (await page.textContent('#posTitle')).includes('markören'));
+    await page.fill('#posIn', '56.9003, 14.8004'); await page.click('#posUse'); await page.click('#posSave'); await W(200);
+    check('markör: platsen visas i formuläret', (await page.textContent('#wnPosTxt')).includes('56.90030'));
+    await page.click('#eSave'); await W(600);
+    let mk = (await idbAll(page, 'passes')).find(x => x.kind === 'wnote' && x.pos);
+    check('markör utan text sparas med plats', mk && mk.pos.lat === 56.9003 && mk.pos.lon === 14.8004 && !mk.text, mk);
+    await page.click('[data-wnedit="' + mk.id + '"]'); await W(400);
+    await page.fill('#wn_text', 'Stenrevet, 2 m. Bra för spöt till vänster.'); await page.click('#eSave'); await W(600);
+    check('markören visas på anteckningen', (await page.$$('.wnote [data-wnmap]')).length === 1);
+    await page.click('[data-wnedit="' + mk.id + '"]'); await W(400); await page.click('#wnPosDel'); await page.click('#eSave'); await W(600);
+    check('platsen kan tas bort', !(await idbAll(page, 'passes')).find(x => x.id === mk.id).pos);
+    if (process.env.SHOT) { await page.click('[data-wnedit="' + n.id + '"]'); await W(400); for (const [wd, h, nm] of [[390, 844, 'mobil'], [1200, 850, 'dator']]) { await page.setViewportSize({ width: wd, height: h }); await W(300); await page.screenshot({ path: process.env.SHOT + '/tips-form-' + nm + '.png' }); } await page.setViewportSize({ width: 1200, height: 850 }); await page.click('#editSheet [data-close]'); await W(400); }
+    await page.click('[data-wnedit="' + n.id + '"]'); await W(400);
+    check('redigera visar texten', (await page.inputValue('#wn_text')).includes('Djupt vid vassen'));
+    await page.click('#photoList button[data-id]'); await page.fill('#wn_text', 'Djupt vid vassen, 5 m.'); await page.click('#eSave'); await W(600);
+    n = (await idbAll(page, 'passes')).find(x => x.id === n.id);
+    check('ändringen sparas och bilden tas bort', n.text === 'Djupt vid vassen, 5 m.' && n.photos.length === 1, n);
+    await page.click('#viewSheet [data-close]'); await W(300);
+    check('vattenlistan visar antal', (await page.textContent('#waterTable tr[data-w="Testsjön"] .wncount')).includes('5 anteckningar'));
+    await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);
+    await page.click('[data-wnedit="' + n.id + '"]'); await W(400);
+    await page.click('#eDel'); await page.click('#eDel'); await W(600);
+    check('anteckningen tas bort', (await idbAll(page, 'passes')).find(x => x.id === n.id)?.deleted === true && (await page.$$('.wnote')).length === 4);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Vattendrag, swims och nyckeltal'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);

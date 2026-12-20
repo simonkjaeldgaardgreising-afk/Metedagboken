@@ -1169,3 +1169,24 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .crbox .sub{color:rgba(255,255,255,.75);width:min(100%,640px);margin:0}
 .crprev{display:flex;gap:12px;width:min(100%,640px)}.crprev figure{margin:0;flex:1}.crprev figcaption{font-size:12px;color:rgba(255,255,255,.75);margin-top:4px}
 .crp{position:relative;display:block;width:100%;overflow:hidden;border-radius:8px;background:#000}.crp img{width:100%;height:100%;object-fit:cover}
+/* Anteckningar och tips per vatten */
+.wnotes{margin-top:6px}
+.wnhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wnhead .sec{margin-bottom:6px}
+.wnlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:4px 0 10px}
+.wnote{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);display:grid;gap:6px;align-content:start}
+.wnmeta{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--mute)}
+.wnwho{display:flex;align-items:center;gap:6px 8px;flex-wrap:wrap;flex:1;min-width:0;padding-top:4px}
+.wnmeta .btn{flex:none;padding:4px 10px}
+.wnfrom{background:var(--soft);color:var(--ink);border-radius:999px;padding:2px 9px;font-weight:600}
+.wntext{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.45}
+.wnote .thumbs{margin-top:0}
+.wncount{color:var(--lake2)}
+.wnote .thumbs img{width:96px;height:72px}
+.wnpin{border:0;background:none;color:var(--lake2);font:600 13px inherit;padding:2px 4px;cursor:pointer}
+.wnmk{background:none;border:0}
+.wnmk span{display:block;font-size:24px;line-height:28px;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.wnpop p{margin:0 0 4px;white-space:pre-wrap;max-width:240px}
+.wnpop .thumbs{margin:6px 0}
+.wnpop .thumbs img{width:64px;height:48px}
+.wnpop .sub{display:block}.wnpop a{display:inline-block;margin-top:6px;font-weight:600}

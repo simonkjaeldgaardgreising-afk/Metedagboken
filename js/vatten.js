@@ -871,3 +871,87 @@ function openWaterRename(w){
     refresh();autoSync();d.close();toast(ex?`${w} slogs ihop med ${to}`:`Bytte namn till ${to}`);render();openWaterView(to)};
   if(d.showModal)d.showModal();else d.setAttribute('open','');
 }
+
+/* ---------- anteckningar och tips per vatten ----------
+   Egna poster med kind 'wnote': {id,kind:'wnote',water,date,from,text,photos:[],pos?:{lat,lon}}. En post per anteckning,
+   så att två enheter som skriver samtidigt inte skriver över varandra i synken. Följer med vid namnbyte (fältet water). */
+const wnotesFor=w=>all.filter(x=>!x.deleted&&x.kind==='wnote'&&normS(x.water)===normS(w)).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.createdAt||'').localeCompare(a.createdAt||''));
+function wnotesHtml(w,showAll){
+  const L=wnotesFor(w),sh=showAll?L:L.slice(0,3);
+  return `<div class="wnotes" id="wvNotes"><div class="wnhead"><h2 class="sec">Anteckningar och tips</h2><button type="button" class="btn small" id="wnNew">+ Anteckning</button></div>
+    ${L.length?`<div class="wnlist">${sh.map(n=>`<article class="wnote" data-wn="${esc(n.id)}">
+      <div class="wnmeta"><div class="wnwho"><span>${n.date?esc(shortDate(n.date)):''}</span>${n.from?`<span class="wnfrom">Tips från ${esc(n.from)}</span>`:''}${n.pos?`<button type="button" class="wnpin" data-wnmap="${esc(n.id)}" title="Visa markören på kartan">📍 På kartan</button>`:''}</div><button type="button" class="btn small ghost" data-wnedit="${esc(n.id)}">Redigera</button></div>
+      ${n.text?`<p class="wntext">${esc(n.text)}</p>`:''}
+      ${(n.photos||[]).length?`<div class="thumbs wnph">${n.photos.map(id=>`<img data-photo="${esc(id)}" data-wnp="${esc(n.id)}" alt="">`).join('')}</div>`:''}
+    </article>`).join('')}</div>${L.length>3?`<button type="button" class="btn small" id="wnAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}`
+    :`<p class="sub" style="margin:0">Spara tips du fått av andra fiskare, regler, parkering, var det är djupt eller bilder från vattnet. Bara du ser dem.</p>`}</div>`;
+}
+function bindWnotes(root,w,reopen){
+  const box=root.querySelector('#wvNotes');if(!box)return;
+  box.querySelector('#wnNew').onclick=()=>openWaterNote(w,null,reopen);
+  const pin=root.querySelector('#wvPin');if(pin)pin.onclick=()=>openWaterNote(w,null,reopen,{pin:true});
+  box.querySelectorAll('[data-wnmap]').forEach(b=>b.onclick=()=>{const m=wnMarkers.get(b.dataset.wnmap),el=$('#wvMap');if(!m||!el||el.hidden||!m.getLatLng)return;
+    el.scrollIntoView({block:'center',behavior:'smooth'});viewMap.setView(m.getLatLng(),Math.max(viewMap.getZoom(),16));m.openPopup()});
+  box.querySelectorAll('[data-wnedit]').forEach(b=>b.onclick=()=>openWaterNote(w,b.dataset.wnedit,reopen));
+  const all2=box.querySelector('#wnAll');if(all2)all2.onclick=()=>{const sa=!ui.wnAll;ui.wnAll=sa;const y=$('#viewSheet').scrollTop;box.outerHTML=wnotesHtml(w,sa);bindWnotes(root,w,reopen);hydrateImgs(root.querySelector('#wvNotes'));$('#viewSheet').scrollTop=y};
+  box.querySelectorAll('img[data-wnp]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>{const n=all.find(x=>x.id===im.dataset.wnp);if(!n)return;const ids=n.photos||[];
+    openPhotoBox(ids,Math.max(0,ids.indexOf(im.dataset.photo)),{noRot:true,cap:()=>[n.date?shortDate(n.date):'',n.from?'Tips från '+n.from:''].filter(Boolean).join(' · ')})}});
+}
+/* Markör på vattnets karta för en anteckning med plats. Lila nål så att den skiljs från swims (grön) och fångster (orange). */
+const wnMarkers=new Map();
+function addWnoteMarker(map,n,w,back){
+  const mk=L.marker&&L.divIcon?L.marker([n.pos.lat,n.pos.lon],{icon:L.divIcon({className:'wnmk',html:'<span>📍</span>',iconSize:[28,28],iconAnchor:[14,26],popupAnchor:[0,-24]})}).addTo(map)
+    :L.circleMarker([n.pos.lat,n.pos.lon],{radius:8,color:'#fff',weight:2,fillColor:'#7048e8',fillOpacity:1}).addTo(map);
+  const t=(n.text||'').split('\n')[0];if(mk.bindTooltip&&t)mk.bindTooltip(t.length>28?t.slice(0,27)+'…':t,{direction:'top',offset:[0,-22]});
+  const pop=document.createElement('div');pop.className='wnpop';
+  pop.innerHTML=`${n.text?`<p>${esc(n.text.length>300?n.text.slice(0,300)+'…':n.text)}</p>`:''}<span class="sub">${[n.date?shortDate(n.date):'',n.from?'Tips från '+esc(n.from):''].filter(Boolean).join(' · ')}</span>${(n.photos||[]).length?`<div class="thumbs">${n.photos.slice(0,3).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}`;
+  const a=document.createElement('a');a.href='#';a.textContent='Redigera';a.onclick=e=>{e.preventDefault();openWaterNote(w,n.id,back)};pop.append(a);
+  mk.bindPopup(pop);if(mk.on)mk.on('popupopen',()=>hydrateImgs(pop));wnMarkers.set(n.id,mk);return mk}
+function openWaterNote(w,id,back,o={}){
+  navPush({t:'edit'});
+  const ex=id?all.find(x=>x.id===id&&!x.deleted):null;
+  const p=ex?structuredClone(ex):{id:uid(),kind:'wnote',water:w,date:todayStr(),from:'',text:'',photos:[]};
+  p.photos=p.photos||[];
+  E={p,newBlobs:new Map(),hints:[]};
+  const sh=$('#editSheet');
+  const close=()=>{sh.hidden=true;E=null};
+  sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>Avbryt</button><h2>${ex?'Anteckning':'Ny anteckning'}</h2><button class="btn primary" id="eSave">Spara</button></div></div>
+  <form class="wrap" id="eForm" autocomplete="off">
+    <p class="sub" style="margin:14px 0 0">${esc(w)}</p>
+    <div class="form"><label>Datum<input type="date" id="wn_date" value="${esc(p.date||'')}"></label>
+      <label>Tips från (valfritt)<input id="wn_from" list="wnFromList" value="${esc(p.from||'')}" placeholder="t.ex. Kalle vid bryggan"></label></div>
+    <datalist id="wnFromList">${[...new Set([...wnFroms(),...peopleNames()])].slice(0,40).map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
+    <fieldset><legend>Anteckning</legend><textarea id="wn_text" rows="7" placeholder="Vad har du fått veta? Djup, botten, bra swims, beten, regler, parkering, fiskekort…">${esc(p.text||'')}</textarea></fieldset>
+    <fieldset><legend>Plats på kartan (valfritt)</legend>
+      <div class="row"><span id="wnPosTxt" style="flex:1 1 180px"></span><button type="button" class="btn small" id="wnPos"></button><button type="button" class="btn small" id="wnPosDel" hidden>Ta bort platsen</button></div>
+      <p class="sub" style="margin:6px 0 0">Med en plats syns anteckningen som en markör på vattnets karta.</p>
+    </fieldset>
+    <fieldset><legend>Bilder</legend>
+      <div class="row"><label class="btn small">Ladda upp bilder<input type="file" id="ePhotos" accept="image/*" multiple hidden></label><span class="sub">Till exempel en karta någon ritat, en skylt eller utsikten.</span></div>
+      <div class="photos" id="photoList"></div>
+    </fieldset>
+    ${ex?'<div style="margin:24px 0"><button type="button" class="btn" id="eDel" style="color:var(--fly)">Ta bort anteckningen</button></div>':''}
+  </form>`;
+  sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
+  sh.querySelector('[data-close]').onclick=()=>navBack(close);
+  $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';for(const f of files)await addBlob(await shrink(f));renderPhotos()};
+  const posUi=()=>{$('#wnPosTxt').innerHTML=p.pos?`<b>📍 ${posTxt(p.pos)}</b>`:'<span class="sub">Ingen plats</span>';$('#wnPos').textContent=p.pos?'Flytta markören':'📍 Sätt ut på kartan';$('#wnPosDel').hidden=!p.pos};
+  const pickPos=()=>openPos({pos:p.pos||null},{water:w,...(wiPos(w)||wnotesFor(w).find(n=>n.pos)?.pos||(()=>{const s0=swims.find(x=>normS(x.water)===normS(w)&&x.lat!=null);return s0?{lat:+s0.lat,lon:+s0.lon}:{}})())},pos=>{if(pos)p.pos={lat:pos.lat,lon:pos.lon};else delete p.pos;posUi()},{title:'Var ska markören stå?',what:'markören ska stå',gps:true,noSwim:true});
+  $('#wnPos').onclick=pickPos;$('#wnPosDel').onclick=()=>{delete p.pos;posUi()};posUi();
+  if(o.pin&&!p.pos)setTimeout(pickPos,50);
+  const doSave=async()=>{
+    p.date=$('#wn_date').value||todayStr();p.from=$('#wn_from').value.trim();p.text=$('#wn_text').value.trim();
+    if(!p.text&&!p.photos.length&&!p.pos){toast('Skriv något, lägg till en bild eller sätt ut en plats');return}
+    if(!p.from)delete p.from;delete p.phInfo;
+    for(const [bid,blob] of E.newBlobs)if(p.photos.includes(bid))await put('photos',{id:bid,blob});
+    if(ex)for(const bid of ex.photos||[])if(!p.photos.includes(bid))await del('photos',bid);
+    const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
+    await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);refresh();
+    close();toast('Anteckningen sparades');autoSync();if(back)back();
+  };
+  $('#eForm').onsubmit=e=>{e.preventDefault();doSave()};$('#eSave').onclick=doSave;
+  if(ex)$('#eDel').onclick=async()=>{const b=$('#eDel');if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tryck igen för att ta bort';return}
+    await removePass(p.id);close();toast('Anteckningen togs bort');autoSync();if(back)back()};
+  renderPhotos();
+}
+const wnFroms=()=>{const m=new Map();for(const x of all)if(!x.deleted&&x.kind==='wnote'&&x.from)m.set(normS(x.from),x.from);return [...m.values()]};

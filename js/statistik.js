@@ -249,7 +249,7 @@ function renderWaters(){
   for(const wi of waterinfo)if(wi.src==='import'&&wi.water&&!Object.keys(m).some(k=>normS(k)===normS(wi.water)))m[wi.water]={n:0,c:0,last:'',sp:{},bait:{},best:null,pos:wi.lat!=null,nowx:0,imp:true};
   const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1])[0]?.[0]||'–';
   const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],'sv'));
-  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${(o.n?fmt(o.c/o.n):'–')}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos">${o.imp?`<button class="btn small" data-wipos="${esc(w)}">${o.pos?'Ändra':'Sätt plats'}</button>`:`<button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button>`}</td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
+  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}${(k=>k?`<div class="sub wncount">${k} ${k>1?'anteckningar':'anteckning'}</div>`:'')(wnotesFor(w).length)}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${(o.n?fmt(o.c/o.n):'–')}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos">${o.imp?`<button class="btn small" data-wipos="${esc(w)}">${o.pos?'Ändra':'Sätt plats'}</button>`:`<button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button>`}</td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
   document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos],[data-wipos]'))return;openWaterView(r.dataset.w)});
   document.querySelectorAll('#waterTable [data-wipos]').forEach(b=>b.onclick=()=>{const w=b.dataset.wipos;pinWater(w,wiPos(w),async pos=>{const rec=wiOf(w);if(!rec)return;const n=structuredClone(rec);if(pos){n.lat=pos.lat;n.lon=pos.lon}else{delete n.lat;delete n.lon}n.updatedAt=new Date().toISOString();await put('passes',n);all=all.filter(x=>x.id!==n.id).concat(n);refresh();render();autoSync()})});
   if($('#wImport'))$('#wImport').onclick=openWaterImport;
@@ -339,7 +339,8 @@ function openWaterView(w,selSwim){
       <button type="button" class="kpi kbtn" data-kpi="big"${big?'':' disabled'}><b>${big?fmt(big.c.weight,3)+' kg':'–'}</b><span>${big?esc(big.c.species||'')+' · '+esc(catchDate(big.c,big.p)):'största fisk'}</span></button>
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
-    <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><button class="btn small" id="wvPos">Position för vattnet</button></div>
+    <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><span class="row" style="gap:8px"><button class="btn small" id="wvPin">📍 Markör på kartan</button><button class="btn small" id="wvPos">Position för vattnet</button></span></div>
+    ${wnotesHtml(w,ui.wnAll)}
     <div id="wvFlow" class="flowbox"></div><div id="wvSea" class="flowbox"></div>
     ${preWindStats(w)}
     ${landStatsHtml(list.filter(p=>!p.pbOnly&&!p.live),'',true)}
@@ -377,6 +378,7 @@ function openWaterView(w,selSwim){
   $('#wvNewSwim').onclick=()=>openSwimEdit(w,null);
   $('#wvRename').onclick=()=>openWaterRename(w);
   const back=()=>openWaterView(w,selSwim);
+  bindWnotes(sh,w,()=>{const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
   hydrateImgs(sh);bindMarkThumbs(sh);
   sh.querySelectorAll('.swim .drag').forEach(h=>swimDrag(h,sh,w,selSwim));
   sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit],.drag'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
@@ -390,7 +392,8 @@ function openWaterView(w,selSwim){
   hydrateImgs(sh);
   // karta
   const pts=swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null);
-  const ref=list.find(p=>p.lat!=null);
+  const ref=list.find(p=>p.lat!=null)||wiPos(w);
+  const wnPts=wnotesFor(w).filter(n=>n.pos);
   renderFlowBox(w,list);renderSeaBox(w,list);
   {const imp=async(inp,merge)=>{const f=inp.files[0];inp.value='';if(!f)return;$('#wvDSt').textContent='Läser in djupdata…';
       try{const r=await importDepth(w,f,merge);toast(`${r.n.toLocaleString('sv')} mätpunkter importerade, ${fmt(r.grid.min,1)}–${fmt(r.grid.max,1)} m`);const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y}
@@ -399,7 +402,7 @@ function openWaterView(w,selSwim){
     const dl=$('#wvDDel');if(dl)dl.onclick=async()=>{if(!confirm('Ta bort djupkartan för '+w+'?'))return;const g=depthFor(w);const t={id:g.id,deleted:true,updatedAt:new Date().toISOString()};await put('passes',t);all=all.filter(x=>x.id!==g.id).concat(t);refresh();autoSync();openWaterView(w,selSwim)};
     const gx=$('#wvGpx');if(gx)gx.onclick=()=>{const pts=[];for(const p of list)for(const c of p.catches||[])if(c.pos)pts.push({lat:c.pos.lat,lon:c.pos.lon,name:`${catchDate(c,p)} ${c.species||''}${c.weight!=null?' '+fmt(c.weight,3)+' kg':''}`.trim(),desc:[p.spot,c.bait].filter(Boolean).join(' · ')});
       for(const s0 of swims.filter(s=>normS(s.water)===normS(w)&&s.lat!=null))pts.push({lat:+s0.lat,lon:+s0.lon,name:'Swim: '+s0.name});gpxDownload(w+' fångstpunkter',pts);toast(`${pts.length} punkter exporterade`)}}
-  if(window.L&&(pts.length||ref||depthFor(w))){
+  if(window.L&&(pts.length||ref||wnPts.length||depthFor(w))){
     viewMap=L.map('wvMap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(viewMap);
     const b=[];
     for(const s0 of pts){const st=stat(s0.name);const col=selSwim&&normS(selSwim)===normS(s0.name)?'#e8590c':'#2f7d32';
@@ -414,13 +417,14 @@ function openWaterView(w,selSwim){
     for(const p of list)for(const c of p.catches||[])if(c.pos){const big=isRegga(c);const cm=L.circleMarker([c.pos.lat,c.pos.lon],{radius:big?8:6,color:'#fff',weight:1.5,fillColor:big?'#d9480f':'#ff922b',fillOpacity:.95});
       const dd=dg?depthAt(dg.grid,c.pos.lat,c.pos.lon):null;cm.bindPopup(`<b>${catchTxt(c)}</b><br>${esc(catchDate(c,p))}${p.spot?' · '+esc(p.spot):''}${dd!=null?'<br>'+fmt(dd,1)+' m djup':''}`);if(cpl)cm.addTo(cpl)}
     if(cpl)cpl.addTo(viewMap);
+    for(const n of wnPts){addWnoteMarker(viewMap,n,w,back);b.push([n.pos.lat,n.pos.lon])}
     const mpl=L.layerGroup?L.layerGroup():null;
     for(const m of masks.filter(x=>normS(x.water)===normS(w)&&x.lat!=null)){const mm=L.circleMarker([m.lat,m.lon],{radius:5,color:'#fff',weight:1,fillColor:'#9c36b5',fillOpacity:.85});mm.bindPopup(`<b>Mäskning ${esc(m.date)}</b><br>${(m.items||[]).map(itemTxt).join(', ')}`);if(mpl)mm.addTo(mpl)}
     if(mpl)mpl.addTo(viewMap);const mt=$('#wvDMask');if(mt&&mpl)mt.onchange=()=>{if(mt.checked)mpl.addTo(viewMap);else viewMap.removeLayer(mpl)};
     if(dg)viewMap.on('click',e=>{const dd=depthAt(dg.grid,e.latlng.lat,e.latlng.lng);if(dd!=null&&L.popup)L.popup().setLatLng(e.latlng).setContent(`Djup ≈ <b>${fmt(dd,1)} m</b>`).openOn(viewMap)});
     sh.querySelectorAll('.dstep').forEach(sel=>sel.onchange=()=>{prefs.depthStep=sel.value;savePrefs();const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
     const tg=(id,ly)=>{const el=$(id);if(el&&ly)el.onchange=()=>{if(el.checked)ly.addTo(viewMap);else viewMap.removeLayer(ly)}};tg('#wvDImg',dl.img);tg('#wvDLines',dl.lines);tg('#wvDPts',cpl);
-    if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
+    if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:wnPts.length?[56,56]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
     $('#wvMapNote').textContent=pts.length?'':'Inga swims är utmarkerade än. Tryck Markera på kartan på ett swim.';
   }else{$('#wvMap').hidden=true;$('#wvMapNote').textContent=ref||pts.length||depthFor(w)?'':'Vattnet saknar position. Tryck Position för vattnet för att visa en karta.'}
 }
