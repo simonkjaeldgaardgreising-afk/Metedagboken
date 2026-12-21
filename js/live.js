@@ -24,7 +24,7 @@ function renderIdag(){
   /* i december gäller nya mål nästa år; årets mål visas tills nästa års är satta */
   if(t.getMonth()===11)moveDecGoals(t.getFullYear());
   const cy=t.getFullYear(),dec=t.getMonth()===11,gy=dec&&(getGoals(cy+1)||!getGoals(cy))?cy+1:cy,addY=dec?cy+1:cy;
-  el.innerHTML=`${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div><p class="sub idtot">${$('#totals').textContent?[...$('#totals').children].map(d=>d.textContent.replace(/^(\d+)/,'$1 ')).join(' · '):''}</p>
+  el.innerHTML=`${moveHtml()}${backupHtml()}${sfrIdagHtml()}<div class="idaghead"><h2 class="sec" style="margin:0">${t.toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())}</h2></div><p class="sub idtot">${$('#totals').textContent?[...$('#totals').children].map(d=>d.textContent.replace(/^(\d+)/,'$1 ')).join(' · '):''}</p>
     ${lp||on('start')?'':'<!--start av-->'}${!lp&&!on('start')?'':lp?`<button type="button" class="livecard" id="idLive"><span class="ldot"></span><span><b>Pass pågår</b><br>${esc(lp.water)}${lp.spot?' · '+esc(lp.spot):''} · sedan ${esc(lp.start)} · ${(lp.catches||[]).length} fisk, ${(lp.events||[]).filter(e=>e.type==='run').length} runs</span><span class="go">Fortsätt ›</span></button>`
       :`<div class="idstart"><button type="button" class="btn primary big" id="idStart">▶ Starta pass</button><button type="button" class="btn big" id="idNew">+ Logga ett pass i efterhand</button></div>`}
     ${(on('mask')?due:[]).map(({c,s})=>`<div class="campcard due"><div class="camptop"><div><b>Att mäska idag</b><br><span class="sub">${esc(c.name)} · ${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${s.done.length} av ${s.plan.length} gjorda</span></div><button type="button" class="btn small primary" data-idcamp="${esc(c.id)}">Mäska nu</button></div></div>`).join('')}
@@ -45,7 +45,7 @@ function renderIdag(){
    if(fb){if(!lw)fb.remove();else{const wi=winfo(lw);flowSeries(wi.station).then(days=>{const last=days[days.length-1],f=flowInfo(days,last[0]);if(!$('#idFlow'))return;
      $('#idFlow').outerHTML=card('vatten','🌊',`Vattenföring · ${esc(lw)}`,`<b>${fmt(f.q,f.q<10?2:1)} m³/s</b>${f.cls?`, ${f.cls}`:''}${f.tr?`, ${f.tr}`:''}<br><span class="sub">SMHI ${esc(wi.stationName)} · ${esc(last[0])}</span>`,` data-fw="${esc(lw)}"`);
      const b=document.querySelector('[data-fw]');if(b)b.onclick=()=>openWaterView(b.dataset.fw)}).catch(()=>{$('#idFlow')?.remove()})}}}
-  bindBackup();bindGoals(gy,addY);bindSfrIdag();
+  bindMove();bindBackup();bindGoals(gy,addY);bindSfrIdag();
   if($('#idLive'))$('#idLive').onclick=openLive;
   if($('#idStart'))$('#idStart').onclick=openLiveStart;
   if($('#idNew'))$('#idNew').onclick=()=>openEdit(null);

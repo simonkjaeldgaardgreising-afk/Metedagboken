@@ -256,6 +256,10 @@ const localDate=d=>d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()
 const todayStr=()=>localDate(new Date());
 const addDays=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const hm=s=>{if(!s)return null;const [h,m]=s.split(':').map(Number);return h*60+(m||0)};
+/* Appen har flyttat till metedagboken.se. Gamla adressen (GitHub Pages) visar rutan "Metedagboken har flyttat"
+   tills användaren flyttat dagboken. fd_movetest låtsas vara på gamla adressen (tester). */
+const NEW_URL='https://metedagboken.se/';
+const oldHost=()=>/\.github\.io$/.test(location.hostname)||!!ls.get('fd_movetest');
 /* Inbyggd webbläsare i en annan app (Messenger, Facebook, Instagram m.fl.). Där stoppar Google inloggningen och
    det som sparas stannar i den appens webbläsare. Ger appens namn eller '' (fd_iabtest låtsas, för tester). */
 function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';

@@ -734,6 +734,7 @@ p.rigrec:empty{display:none}
 .goalrow.done .n{color:light-dark(#2b8a3e,#69db7c)}
 .goalrow .acheck{grid-column:1/-1}
 .backupnote{margin:14px 0;flex-wrap:wrap}
+.movenote{margin:14px 0;flex-wrap:wrap;border-color:var(--lake)}#moveBody{padding:22px 22px 18px}.movesteps{padding-left:22px;margin:10px 0}.movesteps li{margin:0 0 12px}.movesteps .row{margin-top:6px}.movedlg a.btn{text-decoration:none}
 .lfang{align-items:center}
 .lfang .sub{font-size:13px}
 .glsp{margin-bottom:6px}

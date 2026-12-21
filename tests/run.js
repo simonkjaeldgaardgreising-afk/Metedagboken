@@ -3041,6 +3041,32 @@ const scenarios = {
     check('vanlig webbläsare: ingen ruta', !(await N.page.isVisible('#iabDlg[open]')) && !(await N.page.evaluate(() => inAppBrowser())));
     await N.ctx.close();
   },
+  async 'Gamla adressen: Metedagboken har flyttat'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 800 }, ctx: { isMobile: true, hasTouch: true } });
+    check('ingen ruta på vanlig adress', !(await page.isVisible('#moveDlg[open]')) && !(await page.$('.movenote')));
+    await page.evaluate(() => { localStorage.setItem('fd_movetest', '1'); localStorage.setItem('fd_lastshow', new Date().toISOString()); }); await page.reload(); await W(1200);
+    check('rutan öppnas vid start', await page.isVisible('#moveDlg[open]'));
+    const txt = await page.textContent('#moveBody');
+    check('synkvägen med samma konto', txt.includes('Synka här först') && txt.includes('samma Google Drive-konto') && await page.isVisible('#mvSync'), txt);
+    check('länk till nya adressen', (await page.getAttribute('#mvOpen', 'href')) === 'https://metedagboken.se/');
+    await page.screenshot({ path: '/tmp/flytt-mobil.png' });
+    await page.click('#mvLater'); await W(200);
+    await tab(page, 'idag'); await W(300);
+    check('notis på Idag', await page.isVisible('.movenote'));
+    await page.click('#mvHow'); await W(200);
+    check('Så flyttar du öppnar rutan', await page.isVisible('#moveDlg[open]'));
+    await page.click('#mvLater'); await page.reload(); await W(1200);
+    check('öppnas av sig själv bara en gång per dag', !(await page.isVisible('#moveDlg[open]')) && await page.isVisible('.movenote'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    const N = await newApp(b, base, null, { google: false });
+    await N.page.evaluate(() => localStorage.setItem('fd_movetest', '1')); await N.page.reload(); await W(1200);
+    const t2 = await N.page.textContent('#moveBody');
+    check('utan synk: säkerhetskopia och import', await N.page.isVisible('#mvExport') && t2.includes('Importera fil'), t2);
+    const dl = N.page.waitForEvent('download'); await N.page.click('#mvExport');
+    check('exporten laddas ner', /metedagboken-.*\.json$/.test((await dl).suggestedFilename()));
+    await N.page.screenshot({ path: '/tmp/flytt-dator.png' });
+    check('inga sidfel', !N.page.errors.length, N.page.errors); await N.ctx.close();
+  },
   async 'Mobil: inget hamnar utanför skärmen'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { viewport: { width: 375, height: 800 }, ctx: { isMobile: true, hasTouch: true } });
     const over = [];

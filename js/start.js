@@ -1,6 +1,43 @@
 /* Metedagboken – Säkerhetskopia, exempeldata, bakåtknappen, offline och uppstart.
    Alla filerna i js/ laddas som vanliga skript i ordning efter app.js (se index.html) och delar samma globala namn.
    Kod som körs direkt vid laddning får bara använda det som finns i samma eller tidigare filer. */
+/* ---------- flytten till metedagboken.se ----------
+   Visas bara på gamla adressen (oldHost). Dagboken ligger i webbläsaren per adress, så den följer med via synken
+   (samma Google- eller Dropbox-konto) eller via en säkerhetskopia som importeras på nya adressen. */
+function moveReal(){return all.filter(p=>!p.sample&&!p.deleted).length}
+function moveHtml(){if(!oldHost())return '';
+  return `<div class="notice movenote"><span>🏠 <b>Metedagboken har flyttat</b> till <b>metedagboken.se</b>. ${moveReal()?'Ta med dig dagboken dit, det tar en minut.':'Öppna appen där i stället.'}</span>
+    <span class="row"><button type="button" class="btn small primary" id="mvHow">${moveReal()?'Så flyttar du':'Visa'}</button></span></div>`}
+function bindMove(){const b=$('#mvHow');if(b)b.onclick=()=>openMoveDlg()}
+function openMoveDlg(){
+  const d=$('#moveDlg');if(!d)return;const n=moveReal();
+  const draw=()=>{const P=activeP(),ready=P&&P.ready(),last=ls.get('fd_lastshow'),wait=unsynced();
+    const st=!P?'':ready?(wait?`${wait} ändring${wait>1?'ar':''} är inte synkad${wait>1?'e':''} än.`:last?`Allt är synkat (${esc(syncWhen(new Date(last)))}).`:'Inte synkad än.'):`Du är inte inloggad med ${esc(P.name)} här just nu.`;
+    $('#moveBody').innerHTML=`<h2 id="moveTitle" tabindex="-1">Metedagboken har flyttat</h2>
+      <p>Den nya adressen är <b>metedagboken.se</b>. Den här adressen slutar fungera längre fram, så flytta gärna redan nu.</p>
+      <p class="sub">Första gången skriver du in din e-postadress och får en kod till den. Använd samma adress som du är inbjuden som testare med.</p>
+      ${!n?`<p>Du har inga egna pass här, så du kan börja direkt på den nya adressen.</p>`:P&&(P.ready()||ls.get('fd_lastshow'))?`
+      <ol class="movesteps">
+        <li><b>Synka här först</b> med ${esc(P.name)}. <span class="sub">${st}</span><div class="row"><button type="button" class="btn small${ready&&!wait?'':' primary'}" id="mvSync" ${syncing?'disabled':''}>${syncing?'Synkar…':ready?'Synka nu':'Logga in och synka'}</button></div></li>
+        <li><b>Öppna metedagboken.se</b>, gå till <b>Synk &amp; backup</b> och logga in med <b>samma ${esc(P.name)}-konto</b>. Då kommer alla pass och bilder tillbaka.</li>
+        <li><b>Lägg till den nya adressen på hemskärmen</b> och ta bort den gamla ikonen när du sett att allt finns där.</li>
+      </ol>`:`
+      <ol class="movesteps">
+        <li><b>Gör en säkerhetskopia här</b> (en fil med alla pass och bilder). <div class="row"><button type="button" class="btn small primary" id="mvExport">Exportera allt (.json)</button></div></li>
+        <li><b>Öppna metedagboken.se</b>, gå till <b>Synk &amp; backup</b> och välj <b>Importera fil</b> med filen du sparade.</li>
+        <li><b>Lägg till den nya adressen på hemskärmen</b> och ta bort den gamla ikonen när du sett att allt finns där.</li>
+      </ol>
+      <p class="sub">Tips: med synk via Dropbox eller Google följer dagboken med av sig själv, både nu och om du byter telefon.</p>`}
+      <div class="row wbtns"><a class="btn primary" id="mvOpen" href="${NEW_URL}" target="_blank" rel="noopener">Öppna metedagboken.se</a><button type="button" class="btn" id="mvLater">Senare</button></div>`;
+    $('#mvLater').onclick=()=>d.close();
+    const s=$('#mvSync');if(s)s.onclick=async()=>{s.disabled=true;s.textContent='Synkar…';await loginAndSync();draw()};
+    const e=$('#mvExport');if(e)e.onclick=async()=>{e.disabled=true;try{await exportAll();toast('Säkerhetskopian är sparad')}finally{e.disabled=false}};
+  };
+  draw();
+  if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+}
+/* Rutan öppnas av sig själv högst en gång per dag på gamla adressen. */
+function maybeMoveDlg(){if(!oldHost())return;const t=todayStr();if(ls.get('fd_movedlg')===t)return;ls.set('fd_movedlg',t);whenIdle(()=>openMoveDlg())}
 /* ---------- backup ---------- */
 const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
 async function exportAll(){
@@ -224,6 +261,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
     else if(livePass()&&ls.get('fd_liveopen'))openLive()}catch(e){console.error(e)}
   try{maybeWelcome(existingUser)}catch{}
   try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}
+  try{maybeMoveDlg()}catch(e){console.error(e)}
   countVisit();
   const back=await handleOAuthReturn();
   if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
