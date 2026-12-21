@@ -6,7 +6,8 @@ const { chromium } = require('playwright');
 const { setup, createDrive, PNG, wxOpts } = require('./mock');
 const { fixtures } = require('./fixtures');
 
-const ROOT = path.join(__dirname, '..');
+// MDB_ROOT=dist kör testerna mot det byggda (minifierade) i stället för källkoden
+const ROOT = process.env.MDB_ROOT ? path.resolve(__dirname, '..', process.env.MDB_ROOT) : path.join(__dirname, '..');
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.json': 'application/json' };
 const FIX = path.join(os.tmpdir(), 'metedagboken-fixtures.json');
 fs.writeFileSync(FIX, JSON.stringify(fixtures()));
@@ -540,7 +541,7 @@ const scenarios = {
     const own = (await page.evaluate(() => caches.keys()));
     check('appens cache finns', own.some(k => k.startsWith('metedagboken-')), own);
     check('kartbiblioteket sparas när appen installeras', await page.evaluate(() => Promise.all(['vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'vendor/leaflet/images/marker-icon.png'].map(u => caches.match(new URL(u, location.href).href))).then(m => m.every(Boolean))));
-    check('kartbiblioteket hämtas från appen, inte från unpkg', !/unpkg\.com/.test(require('fs').readFileSync(__dirname + '/../index.html', 'utf8')) && /L\.version="1\.9\.4"|version:"1\.9\.4"|"1\.9\.4"/.test(require('fs').readFileSync(__dirname + '/../vendor/leaflet/leaflet.js', 'utf8')));
+    check('kartbiblioteket hämtas från appen, inte från unpkg', !/unpkg\.com/.test(require('fs').readFileSync(path.join(ROOT, 'index.html'), 'utf8')) && /L\.version="1\.9\.4"|version:"1\.9\.4"|"1\.9\.4"/.test(require('fs').readFileSync(__dirname + '/../vendor/leaflet/leaflet.js', 'utf8')));
     check('markörbilderna finns', await page.evaluate(() => fetch('vendor/leaflet/images/marker-icon.png').then(r => r.ok && r.headers.get('content-type').includes('png'))));
     /* Svagt nät: förfrågningarna får aldrig något svar. Appen ska öppnas från det sparade inom några sekunder. */
     const host = new URL(base).host; let hung = 0;
@@ -551,8 +552,8 @@ const scenarios = {
     check('öppnas på svagt nät inom 10 sekunder', ms < 10000 && (await page.textContent('body').catch(() => '')).includes('Testsjön'), { ms, tC, hung, hungU, h1: await page.evaluate(() => [document.readyState, typeof countVisit, document.body.textContent.includes('Testsjön'), document.body.textContent.slice(0, 200)]).catch(e => e.message), err: page.errors });
     await ctx.unroute(weakR); await page.reload(); await W(1500);
     /* Ny version av appen: den gamla cachen tas bort, men kartbiblioteket och resten ska följa med */
-    const swSrc = fs.readFileSync(path.join(__dirname, '..', 'sw.js'), 'utf8').replace(/const VERSION = '[^']+'/, "const VERSION = 'test-ny'");
-    const SWF = path.join(__dirname, '..', 'sw.js'), swOrig = fs.readFileSync(SWF, 'utf8');
+    const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').replace(/const VERSION = '[^']+'/, "const VERSION = 'test-ny'");
+    const SWF = path.join(ROOT, 'sw.js'), swOrig = fs.readFileSync(SWF, 'utf8');
     const tU = Date.now(); try { fs.writeFileSync(SWF, swSrc); await page.evaluate(async () => { const reg = await navigator.serviceWorker.getRegistration(); await reg.update(); });
     for (let n = 0; n < 60; n++) { const k = await page.evaluate(() => caches.keys()); if (k.includes('metedagboken-test-ny') && !k.some(x => x.startsWith('metedagboken-') && x !== 'metedagboken-test-ny')) break; await W(500); } console.log('    uppdatering tog', Date.now() - tU, 'ms'); } finally { fs.writeFileSync(SWF, swOrig); }
     const keys = await page.evaluate(() => caches.keys());

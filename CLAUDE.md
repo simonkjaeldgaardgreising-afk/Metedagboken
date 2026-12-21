@@ -21,6 +21,11 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 - Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 14 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
+## Bygge och publicering
+- `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (noindex, sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
+- `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
+- Flytt planerad (2026-12-21, Simons beslut): Cloudflare Pages med metedagboken.se (köpt hos one.com), bygger från repot med `npm run build` och utmappen `dist`. GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
+
 ## Tester
 - `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Alla tester ska vara gröna före push.
 - `tests/mock.js` innehåller låtsas-API:er för Open-Meteo, Drive och Dropbox. `wxOpts.dir` styr vindriktningen. Övriga externa tjänster mockas med `ctx.route` i testet.

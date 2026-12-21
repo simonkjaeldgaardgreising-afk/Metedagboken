@@ -3,3 +3,4 @@ node_modules/
 *-import*.json
 fiskedagbok-*.json
 metedagboken-*.json
+dist/
