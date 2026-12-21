@@ -1,14 +1,16 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-20h';
+const VERSION = '2026-12-21a';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
-const CORE = ['./', './index.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json'];
+const CORE = ['./', './index.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json',
+  // Kartbiblioteket Leaflet 1.9.4 ligger i appen (vendor/leaflet, BSD-licens), så kartan fungerar även när unpkg är nere
+  './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './vendor/leaflet/images/layers.png', './vendor/leaflet/images/layers-2x.png',
+  './vendor/leaflet/images/marker-icon.png', './vendor/leaflet/images/marker-icon-2x.png', './vendor/leaflet/images/marker-shadow.png'];
 
-// Kartbiblioteket och typsnitten ligger hos andra. De sparas också, så att appen ser ut och fungerar som vanligt utan nät.
-const EXT = ['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
-  'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap'];
+// Typsnitten ligger hos Google. De sparas också, så att appen ser ut som vanligt utan nät.
+const EXT = ['https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap'];
 // Så länge väntar appen på nätet innan den tar det sparade (svagt nät vid vattnet ska inte ge en tom skärm)
 const WAIT = 3000;
 

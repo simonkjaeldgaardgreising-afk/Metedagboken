@@ -137,6 +137,35 @@ const scenarios = {
     check('blankpass märks', (await page.textContent('#list')).includes('Blankpass'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Passlistan visar 50 pass åt gången'(b, base) {
+    const fx = fixtures(); const tpl = fx.passes.find(p => !p.pbOnly);
+    fx.passes = Array.from({ length: 130 }, (_, i) => { const d = new Date(Date.UTC(2024, 0, 1) + i * 3 * 864e5).toISOString().slice(0, 10);
+      return { ...tpl, id: 'ml' + i, water: i % 2 ? 'Kyrkviken' : 'Lillsjön', spot: '', date: d, dateEnd: '', start: '18:00', end: '22:00', sample: false, photos: [], cover: '',
+        catches: i === 3 ? [{ id: 'mlc', species: 'Karp', weight: 12, count: 1, length: null, time: '20:00', date: '', bait: '', notes: '' }] : [] }; });
+    const F = path.join(os.tmpdir(), 'metedagboken-fixtures-manga.json'); fs.writeFileSync(F, JSON.stringify(fx));
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await tab(page, 'sync'); await page.setInputFiles('#importFile', F); await W(900); await tab(page, 'pass'); await W(400);
+    const cnt = () => page.$$eval('#list .card', e => e.length);
+    check('först 50 pass', await cnt() === 50, await cnt());
+    check('knappen visar hur många som är kvar', (await page.textContent('#listMore')).includes('80 kvar'), await page.textContent('#listMore'));
+    await page.click('#listMore button'); await W(300);
+    check('Visa fler lägger till 50', await cnt() === 100, await cnt());
+    await page.evaluate(() => document.querySelector('#listMore').scrollIntoView()); await W(600);
+    check('fler laddas när man scrollar ner', await cnt() === 130 && !(await page.$('#listMore')), await cnt());
+    await page.evaluate(() => { const c = document.querySelectorAll('#list .card')[120]; c.click(); }); await W(400);
+    await page.goBack(); await W(400);
+    check('listan är kvar efter att ett pass öppnats', await cnt() === 130, await cnt());
+    await page.evaluate(() => scrollTo(0, 0)); await W(200);
+    await page.selectOption('#fwater', 'Kyrkviken').catch(() => {}); await W(300);
+    if ((await page.$$('#fwater')).length) check('nytt filter börjar om med 50', await cnt() === 50 && (await page.textContent('#listMore')).includes('15 kvar'), await cnt());
+    await page.selectOption('#fwater', '').catch(() => {}); await W(300);
+    await page.evaluate(() => scrollTo(0, 0));
+    const tl = await page.$('#timeline'); const bb = tl && await tl.boundingBox();
+    if (bb) { await page.mouse.click(bb.x + bb.width / 2, bb.y + bb.height - 3); await W(400); check('tidslinjen tar fram hela listan', await cnt() === 130, await cnt()); }
+    await page.selectOption('#fcatch', 'yes'); await W(300);
+    check('filter med få pass utan Visa fler', await cnt() === 1 && !(await page.$('#listMore')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Nytt pass med fångst, dag och väder'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.click('#newBtn'); await page.fill('#e_water', 'Testsjön'); await page.fill('#e_spot', 'Udden');
@@ -473,7 +502,9 @@ const scenarios = {
     await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(1200);
     const own = (await page.evaluate(() => caches.keys()));
     check('appens cache finns', own.some(k => k.startsWith('metedagboken-')), own);
-    check('kartbiblioteket sparas när appen installeras', await page.evaluate(() => caches.match('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js').then(m => !!m)));
+    check('kartbiblioteket sparas när appen installeras', await page.evaluate(() => Promise.all(['vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'vendor/leaflet/images/marker-icon.png'].map(u => caches.match(new URL(u, location.href).href))).then(m => m.every(Boolean))));
+    check('kartbiblioteket hämtas från appen, inte från unpkg', !/unpkg\.com/.test(require('fs').readFileSync(__dirname + '/../index.html', 'utf8')) && /L\.version="1\.9\.4"|version:"1\.9\.4"|"1\.9\.4"/.test(require('fs').readFileSync(__dirname + '/../vendor/leaflet/leaflet.js', 'utf8')));
+    check('markörbilderna finns', await page.evaluate(() => fetch('vendor/leaflet/images/marker-icon.png').then(r => r.ok && r.headers.get('content-type').includes('png'))));
     /* Svagt nät: förfrågningarna får aldrig något svar. Appen ska öppnas från det sparade inom några sekunder. */
     const host = new URL(base).host; let hung = 0;
     const hungU = [], weakR = u => new URL(u).host === host; await ctx.route(weakR, r => { hung++; hungU.push(r.request().url().replace(base, '') + ' ' + (r.request().serviceWorker() ? 'SW' : 'sida')); });

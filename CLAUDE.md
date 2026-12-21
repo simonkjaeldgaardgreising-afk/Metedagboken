@@ -51,9 +51,11 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - Open-Meteo (väder i efterhand och prognos; dagarna före hämtas med start 3 dagar före passet)
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
-  - Leaflet 1.9.4 från unpkg
+  - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
-## Läget nu (version 2026-12-20h)
+## Läget nu (version 2026-12-21a)
+- Leaflet lokalt (2026-12-21a, Simons ja): `vendor/leaflet/` (leaflet.js utan sourcemap-rad, leaflet.css, images/, LICENSE BSD-2) laddas av `index.html` och ligger i `CORE`; inte längre i `EXT`. Testerna stubbar `vendor/leaflet/leaflet.js|css` i `tests/mock.js`.
+- Passlistan 50 åt gången (2026-12-21a, Simons ja): `renderList` sorterar/filtrerar som förut, sedan `listAppend(n)` (`passCard(p)`, `LIST_STEP` 50, `listL`, `listShown`, `listN`). `#listMore` (`.listmore`, Visa fler pass (X kvar)) observeras av `listIO` (rootMargin 900 px) och fyller på. `listN` behålls tills filter/sökning/sortering ändras (`listKey`). `listAll()` vid pointerdown på tidslinjen. Test 'Passlistan visar 50 pass åt gången'.
 - Kampanj i Mina planer (2026-12-20h, Simons önskan: en pågående kampanj i ett och samma vatten): typen `kamp` i `PLAN_TYPES` (färg `--plkamp`), vatten krävs, ny kampanj föreslår i dag + 90 dagar. `campStats(p)`/`campTxt(p)` i `js/vatten.js` räknar pass i vattnet (`normS`) från start till i dag/slut: pass, egna fiskar, största, timmar och fisk/10 h (bara när alla pass har tider). Visas i listan (`.plcamp`) och i `#wInfo`. Mäskningskampanjer märks nu "(från Mäskning)". Test i 'Säsongshjul: egna planer'.
 - Albumets märken (`.tpb`: Regga, PB vikt, PB längd) ligger längst ner i bilden (2026-12-20g, Simons önskan: täckte ansiktet). `.tile` är container, `top:calc(100cqw - 8px)` + `translateY(-100%)`.
 - Anteckningar, tips och markörer per vatten (2026-12-20f, Simons önskan): poster `kind:'wnote'` {water,date,from,text,photos,pos?} (en post per anteckning, följer med vid namnbyte, bilder synkas via `photos`). I `js/vatten.js`: `wnotesFor(w)`, `wnotesHtml(w,showAll)` (rutan `#wvNotes` under kartan i `openWaterView`, tre senaste, `#wnAll` → `ui.wnAll`), `bindWnotes`, `openWaterNote(w,id,back,{pin})` i `#editSheet` (`#wn_date`, `#wn_from`, `#wn_text`, `#ePhotos`/`renderPhotos`, `#wnPos` via `openPos`, `#wnPosDel`, `#eDel`), `addWnoteMarker` (lila 📍 `.wnmk` med popup, `wnMarkers`, `[data-wnmap]` visar på kartan). Knappen `#wvPin` 📍 Markör på kartan. Vattenlistan visar antal (`.wncount`). Vattenkartan visas även med bara waterinfo-position eller markörer. Bilder i anteckning/swim kan inte vridas eller bli omslag (`rotatable`/`formCover`). Test 'Anteckningar och tips per vatten'.
@@ -168,7 +170,6 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 
 ## Idéer (bygg inte utan klartecken)
 - Automatisk fiskruta (detektor) i stället för att dra själv. Frivillig export av bara siffror (poäng + svar) så att standardgränserna kan justeras.
-- Leaflet lokalt i stället för från unpkg (leaflet.js, leaflet.css och markörbilder i `vendor/leaflet/` med licensen, i `CORE`). Förklarat för ägaren, inte beställt.
 - Förråd (lager) för mäskning.
 - Mer ur Storfiskregistret (beten, vatten, region). Rådatan finns hos ägaren, inte i repot.
 - Specimenkartan: var reggor gjorts, och storfiskvatten inom vald radie från telefonens position. Rådatan har vattennamn + län men inga koordinater (3 701 vatten, 2 165 med bara en regga), så namnen måste matchas mot SMHI:s sjöregister (SVAR); osäkra matchningar utelämnas. Kräver nytt ja från Sportfiskarna (gällande tillstånd: art och vecka) och en lägsta gräns (förslag 5 reggor) så att enskildas ställen inte pekas ut.

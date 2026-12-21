@@ -1193,3 +1193,6 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .wnpop .thumbs{margin:6px 0}
 .wnpop .thumbs img{width:64px;height:48px}
 .wnpop .sub{display:block}.wnpop a{display:inline-block;margin-top:6px;font-weight:600}
+
+/* Visa fler pass längst ner i passlistan */
+.listmore{display:flex;justify-content:center;padding:14px 0 6px}

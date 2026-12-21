@@ -92,7 +92,7 @@ function tlScrollTo(y){if(!TL)return;const c=tlAt(y);if(!c)return;window.scrollT
 {
   const tl=$('#timeline'),hv=tl.querySelector('.tl-hover');let drag=false;
   const yOf=e=>e.clientY-tl.getBoundingClientRect().top;
-  tl.addEventListener('pointerdown',e=>{if(e.button>0)return;drag=true;tl.classList.add('dragging');try{tl.setPointerCapture(e.pointerId)}catch{}tlScrollTo(yOf(e));e.preventDefault()});
+  tl.addEventListener('pointerdown',e=>{if(e.button>0)return;listAll();drag=true;tl.classList.add('dragging');try{tl.setPointerCapture(e.pointerId)}catch{}tlScrollTo(yOf(e));e.preventDefault()});
   tl.addEventListener('pointermove',e=>{const y=yOf(e),c=tlAt(y);if(c){hv.hidden=false;hv.style.top=Math.max(0,Math.min(TL.H,y))+'px';hv.textContent=monLong(c.date)}if(drag)tlScrollTo(y)});
   const stop=()=>{drag=false;tl.classList.remove('dragging')};
   tl.addEventListener('pointerup',stop);tl.addEventListener('pointercancel',stop);
@@ -194,8 +194,15 @@ function renderList(){
    el.innerHTML=ui.fCatch?`<div class="notice"><span>${{yes:`<b>${L.length}</b> pass med egen${sp?sp:' fångst'}.`,no:`<b>${L.length}</b> pass utan egen${sp?sp:' fisk'}. Fiskar som någon i sällskapet fick räknas inte.`,nophoto:`<b>${L.length}</b> pass där minst en${sp||' fisk'} saknar bild. Leta i bilderna från samma dag och lägg till dem på fisken.`}[ui.fCatch]}</span><button class="btn small" id="fcClear">Visa alla pass</button></div>`:'';
    if(ui.fCatch)$('#fcClear').onclick=()=>{ui.fCatch='';$('#fcatch').value='';renderList()}}
   const el=$('#list');
-  if(!L.length){el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;buildTimeline();return}
-  el.innerHTML=L.map(p=>{
+  if(!L.length){listL=[];listShown=0;listIO?.disconnect();el.innerHTML=`<div class="empty">${passes.length?'Inga pass matchar filtret.':'Inga pass ännu. Tryck <b>+ Nytt pass</b> för att logga ditt första.'}</div>`;buildTimeline();return}
+  /* Passlistan ritas LIST_STEP kort åt gången (snabbt även med hundratals pass). Fler läggs till när man närmar sig slutet. */
+  const lk=JSON.stringify([ui.q,ui.noDay,ui.water,ui.species,ui.fCatch,ui.tag,ui.sort]);
+  if(lk!==listKey){listKey=lk;listN=LIST_STEP}
+  listL=L;el.innerHTML='';listShown=0;listAppend(Math.max(listN,LIST_STEP));
+  buildTimeline();
+}
+const LIST_STEP=50;let listL=[],listN=LIST_STEP,listShown=0,listKey='',listIO=null;
+function passCard(p){
     const d=new Date(p.date+'T12:00:00');const cs=p.catches||[];
     const d2=p.dateEnd&&p.dateEnd>p.date?new Date(p.dateEnd+'T12:00:00'):null;
     return `<article class="card" data-id="${esc(p.id)}">
@@ -207,12 +214,32 @@ function renderList(){
         ${(()=>{const ph=prefs.thumbs?coverIds(p):[];return ph.length?`<div class="thumbs">${ph.slice(0,6).map((id,k)=>k?`<img data-photo="${esc(id)}" alt="">`:`<span class="tcov"><img data-photo="${esc(id)}" class="tcover"${id===p.cover?cropAttr(p.coverCrop):''} alt=""></span>`).join('')}${ph.length>6?`<span class="tmore">+${ph.length-6}</span>`:''}</div>`:''})()}
       </div>
       ${prefs.spark!=='off'&&p.weather&&p.weather.series?`<div class="spark" data-spark="${esc(p.id)}"><svg></svg></div>`:''}
-    </article>`}).join('');
-  el.querySelectorAll('.card').forEach(c=>c.onclick=()=>{const q=passes.find(x=>x.id===c.dataset.id);if(q&&q.live)openLive();else openView(c.dataset.id)});
-  el.querySelectorAll('[data-spark]').forEach(lazySpark);
-  hydrateImgs(el);
-  buildTimeline();
+    </article>`}
+/* Lägger till kort till och med n (alla om n är Infinity) och flyttar Visa fler längst ner */
+function listAppend(n){
+  const el=$('#list');if(!el)return;
+  const to=Math.min(listL.length,n);
+  $('#listMore')?.remove();
+  if(to>listShown){
+    const box=document.createElement('div');box.innerHTML=listL.slice(listShown,to).map(passCard).join('');
+    const cards=[...box.children];el.append(...cards);listShown=to;
+    cards.forEach(c=>{c.onclick=()=>{const q=passes.find(x=>x.id===c.dataset.id);if(q&&q.live)openLive();else openView(c.dataset.id)};c.querySelectorAll('[data-spark]').forEach(lazySpark);hydrateImgs(c)});
+  }
+  listN=Math.max(listN,listShown);
+  const left=listL.length-listShown;
+  if(left>0){
+    const m=document.createElement('div');m.id='listMore';m.className='listmore';
+    m.innerHTML=`<button type="button" class="btn">Visa fler pass (${left} kvar)</button>`;
+    m.querySelector('button').onclick=()=>{listAppend(listShown+LIST_STEP);buildTimeline()};
+    el.append(m);
+    if('IntersectionObserver' in window){
+      listIO=listIO||new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)&&ui.tab==='pass'){listAppend(listShown+LIST_STEP);buildTimeline()}},{rootMargin:'900px 0px'});
+      listIO.disconnect();listIO.observe(m);
+    }
+  }else listIO?.disconnect();
 }
+/* Hela listan behövs när man drar i tidslinjen */
+function listAll(){if(listShown<listL.length){listAppend(Infinity);buildTimeline()}}
 /* Diagram på passkortet: användaren väljer vad som visas under Inställningar */
 const SPARK={
   pressure:{name:'Lufttryck',key:'pressure',lbl:(s,w)=>`${fmt(s.pressure[s.to],0)} hPa${w&&w.trend!=null?' '+trendTxt(w.trend).split(' ')[0]:''}`},

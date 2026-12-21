@@ -32,8 +32,8 @@ async function setup(ctx, drive, opts = {}) {
   // Testerna fyller i alla fält, så formuläret är avancerat om inte testet själv valt annat.
   await ctx.addInitScript(() => { try { const p = JSON.parse(localStorage.getItem('fd_prefs') || '{}'); if (!p.form) { p.form = 'avancerad'; localStorage.setItem('fd_prefs', JSON.stringify(p)); } } catch {} });
   await ctx.route(/fonts\.g|openstreetmap|arcgisonline/, r => r.abort());
-  await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.js/, r => r.fulfill({ contentType: 'text/javascript', body: LEAFLET_STUB }));
-  await ctx.route(/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.css/, r => r.fulfill({ contentType: 'text/css', body: '' }));
+  await ctx.route(/vendor\/leaflet\/leaflet\.js/, r => r.fulfill({ contentType: 'text/javascript', body: LEAFLET_STUB }));
+  await ctx.route(/vendor\/leaflet\/leaflet\.css/, r => r.fulfill({ contentType: 'text/css', body: '' }));
   await ctx.route(/accounts\.google\.com\/gsi/, r => r.fulfill({ contentType: 'text/javascript',
     body: `window.google={accounts:{oauth2:{initTokenClient:o=>({requestAccessToken(){setTimeout(()=>o.callback({access_token:'tok',expires_in:3600}),10)}}),revoke(){}}}}` }));
   await ctx.route(/open-meteo/, r => {
