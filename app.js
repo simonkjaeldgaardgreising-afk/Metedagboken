@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-21b',punkter:['<b>Sverigekarta i Vattendrag</b>: överst syns alla dina vatten som nålar. Ju fler pass, desto större nål. Tryck på en nål för att se vattnet och öppna det.','<b>Miljöbilder</b>: under en passbild som inte hör till en fisk kan du välja att den är en miljöbild för vattnet eller för vattnet och swimmet. I live-läget finns knappen <b>🌲 Miljöbild</b>. Bilderna visas i vattnet, på swimmets kort och som bild för vattnet i listan.']},
   {id:'2026-12-21a',punkter:['<b>Kartan följer med appen</b>: kartbiblioteket ligger nu i appen i stället för att hämtas från en annan webbplats. Kartorna fungerar alltså även om den sidan är nere, och utan nät (kartbilder du tittat på sparas som förut).','<b>Snabbare passlista</b>: listan visar 50 pass åt gången och fyller på av sig själv när du scrollar ner, eller med <b>Visa fler pass</b>. Drar du i tidslinjen tas hela listan fram.']},
   {id:'2026-12-20h',punkter:['<b>Kampanj i Mina planer</b> (Prognos → Säsongshjulet): välj typen Kampanj för en längre satsning på ett och samma vatten. Under kampanjen räknas passen i vattnet ihop: antal pass, fiskar, största fisken och fisk per 10 timmar. Kampanjen syns som en egen färg i hjulet.']},
   {id:'2026-12-20g',punkter:['Märkena Regga, PB vikt och PB längd i albumet ligger nu längst ner i bilden, så att de inte täcker ansiktet.']},

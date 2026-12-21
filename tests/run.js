@@ -284,6 +284,43 @@ const scenarios = {
     check('swim i det nya vattnet', (await idbAll(page, 'passes')).some(x => x.kind === 'swim' && x.water === 'Gölen' && x.name === 'Bryggan'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Översiktskarta och miljöbilder'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(async () => { for (const p of passes.filter(p => p.water === 'Testsjön')) { p.lat = 56.9; p.lon = 14.8; await put('passes', p) } refresh() });
+    await tab(page, 'vatten'); await W(400);
+    check('översiktskartan visas', await page.isVisible('#wOvMap'));
+    const pid = await page.evaluate(() => passes.filter(p => p.water === 'Testsjön' && p.spot === 'Udden').sort((a, b) => b.date.localeCompare(a.date))[0].id);
+    await page.evaluate(id => openEdit(passes.find(p => p.id === id)), pid); await W(500);
+    await page.setInputFiles('#ePhotos', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }]); await W(600);
+    const sels = await page.$$('#photoList select[data-env]');
+    check('miljöbildval under passbilderna', sels.length >= 2);
+    const opts = await page.$$eval('#photoList select[data-env]', s => [...s[s.length - 1].options].map(o => o.textContent));
+    check('val för vattnet och swimmet', opts.includes('🌲 Miljöbild: vattnet') && opts.some(o => o.includes('Vattnet + Udden')), opts);
+    const ids = await page.$$eval('#photoList select[data-env]', s => s.slice(-2).map(x => x.dataset.env));
+    await page.selectOption(`#photoList select[data-env="${ids[0]}"]`, 'Udden');
+    await page.selectOption(`#photoList select[data-env="${ids[1]}"]`, '__w');
+    check('vald bild markeras', (await page.$$('#photoList .ph.isenv')).length === 2);
+    await page.click('#eSave'); await W(900);
+    let p = (await idbAll(page, 'passes')).find(x => x.id === pid);
+    check('miljöbilderna sparas', p.env && p.env[ids[0]] === 'Udden' && p.env[ids[1]] === '', p.env);
+    await page.evaluate(() => { closeSheets(); setTab('vatten') }); await W(400);
+    check('bild i vattenlistan', !!(await page.$('#waterTable tr[data-w="Testsjön"] img.wthumb')));
+    await page.evaluate(() => openWaterView('Testsjön')); await W(600);
+    check('galleriet i vattenvyn', (await page.$$('#wvEnv figure')).length === 2 && (await page.textContent('#wvEnv')).includes('Udden'));
+    check('bilden på swimmets kort', (await page.$$('[data-swim="Udden"] .thumbs img')).length >= 1 && !(await page.$('[data-swim="Bryggan"] .thumbs img')));
+    await page.click('#wvEnv figure'); await W(300);
+    check('miljöbilden öppnas stor', !!(await page.$('.phbox #pbImg')));
+    await page.goBack(); await W(300);
+    await page.evaluate(id => { closeSheets(); openEdit(passes.find(p => p.id === id)) }, pid); await W(500);
+    await page.selectOption(`#photoList select[data-env="${ids[1]}"]`, '-'); await page.click('#eSave'); await W(900);
+    p = (await idbAll(page, 'passes')).find(x => x.id === pid);
+    check('miljöbild kan tas bort', p.env && !(ids[1] in p.env) && p.env[ids[0]] === 'Udden', p.env);
+    await page.evaluate(async () => { closeSheets(); const q = { id: uid(), water: 'Testsjön', spot: 'Bryggan', date: todayStr(), start: '06:00', photos: [], catches: [], events: [], live: { started: new Date().toISOString() }, createdAt: new Date().toISOString(), updatedAt: new Date().toISOString() }; await put('passes', q); all.push(q); refresh(); openLive() }); await W(500);
+    await page.setInputFiles('#liEnv', { name: 'c.png', mimeType: 'image/png', buffer: PNG }); await W(700);
+    const lp = (await idbAll(page, 'passes')).find(x => x.live && x.water === 'Testsjön');
+    check('live: miljöbild sparas på vattnet och swimmet', lp && lp.photos.length === 1 && lp.env[lp.photos[0]] === 'Bryggan', lp);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Anteckningar och tips per vatten'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);
