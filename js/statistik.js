@@ -249,7 +249,8 @@ function renderWaters(){
   for(const wi of waterinfo)if(wi.src==='import'&&wi.water&&!Object.keys(m).some(k=>normS(k)===normS(wi.water)))m[wi.water]={n:0,c:0,last:'',sp:{},bait:{},best:null,pos:wi.lat!=null,nowx:0,imp:true};
   const top=o=>Object.entries(o).sort((a,b)=>b[1]-a[1])[0]?.[0]||'–';
   const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],'sv'));
-  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td><b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}${(k=>k?`<div class="sub wncount">${k} ${k>1?'anteckningar':'anteckning'}</div>`:'')(wnotesFor(w).length)}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${(o.n?fmt(o.c/o.n):'–')}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos">${o.imp?`<button class="btn small" data-wipos="${esc(w)}">${o.pos?'Ändra':'Sätt plats'}</button>`:`<button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button>`}</td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
+  $('#waterTable').innerHTML=rows.length?`<thead><tr><th>Vattendrag</th><th>Pass</th><th>Fångster</th><th>Per pass</th><th>Vanligast</th><th>Bästa bete</th><th>Senast</th><th>Position</th></tr></thead><tbody>${rows.map(([w,o])=>`<tr class="click" data-w="${esc(w)}"><td>${(t=>t?`<img class="wthumb" data-photo="${esc(t)}" alt="">`:'')(waterThumb(w))}<b>${esc(w)}</b>${o.best?`<div class="sub">Största: ${catchTxt(o.best)}</div>`:''}${(k=>k?`<div class="sub wncount">${k} ${k>1?'anteckningar':'anteckning'}</div>`:'')(wnotesFor(w).length)}</td><td class="n" data-l="Pass">${o.n}</td><td class="n" data-l="Fångster">${o.c}</td><td class="n" data-l="Per pass">${(o.n?fmt(o.c/o.n):'–')}</td><td data-l="Vanligast">${esc(top(o.sp))}</td><td data-l="Bästa bete">${esc(top(o.bait))}</td><td class="n" data-l="Senast">${esc(o.last)}</td><td class="pos">${o.imp?`<button class="btn small" data-wipos="${esc(w)}">${o.pos?'Ändra':'Sätt plats'}</button>`:`<button class="btn small" data-pos="${esc(w)}">${o.pos?(o.nowx?'Sätt för '+o.nowx+' till':'Ändra'):'Sätt plats'}</button>`}</td></tr>`).join('')}</tbody>`:'<tr><td class="empty">Inga vattendrag ännu.</td></tr>';
+  hydrateImgs($('#waterTable'));renderOverviewMap(rows);
   document.querySelectorAll('#waterTable tr[data-w]').forEach(r=>r.onclick=e=>{if(e.target.closest('[data-pos],[data-wipos]'))return;openWaterView(r.dataset.w)});
   document.querySelectorAll('#waterTable [data-wipos]').forEach(b=>b.onclick=()=>{const w=b.dataset.wipos;pinWater(w,wiPos(w),async pos=>{const rec=wiOf(w);if(!rec)return;const n=structuredClone(rec);if(pos){n.lat=pos.lat;n.lon=pos.lon}else{delete n.lat;delete n.lon}n.updatedAt=new Date().toISOString();await put('passes',n);all=all.filter(x=>x.id!==n.id).concat(n);refresh();render();autoSync()})});
   if($('#wImport'))$('#wImport').onclick=openWaterImport;
@@ -340,6 +341,7 @@ function openWaterView(w,selSwim){
     </div>
     <div id="wvMap" class="mapbox" style="margin-top:14px" ${window.L?'':'hidden'}></div>
     <div class="row" style="justify-content:space-between"><span class="sub" id="wvMapNote"></span><span class="row" style="gap:8px"><button class="btn small" id="wvPin">📍 Markör på kartan</button><button class="btn small" id="wvPos">Position för vattnet</button></span></div>
+    ${envHtml(w,ui.envAll)}
     ${wnotesHtml(w,ui.wnAll)}
     <div id="wvFlow" class="flowbox"></div><div id="wvSea" class="flowbox"></div>
     ${preWindStats(w)}
@@ -363,7 +365,7 @@ function openWaterView(w,selSwim){
       <h3>${esc(n)}<span class="swimtag${r&&r.lat!=null?' ok':''}">${r?.area?.length>2?'Område, '+areaTxt(areaM2(r.area)):r&&r.lat!=null?'På kartan':'Ej utmarkerat'}</span></h3>
       <span class="sub">${st.ps.length} pass · ${st.fish} fisk · ${st.ps.length?pct(st.succ/st.ps.length)+' med fisk':'–'}${st.last?' · senast '+esc(st.last):''}${st.hn?` · ${fmt(st.h,1)} h när du flyttat mellan swim`:''}</span>
       ${r?.notes?`<span class="sub">${esc(r.notes.length>110?r.notes.slice(0,110)+'…':r.notes)}</span>`:''}
-      ${(r?.photos||[]).length?`<div class="thumbs">${r.photos.slice(0,5).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}
+      ${(()=>{const ids=[...(r?.photos||[]),...envPhotos(w,n).map(x=>x.id)];return ids.length?`<div class="thumbs">${ids.slice(0,5).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''})()}
       <div class="row"><button type="button" class="btn small" data-swedit="${esc(n)}">${r&&r.lat!=null?'Redigera':'Markera på kartan'}</button>${names.length>1?`<button type="button" class="btn small drag" aria-label="Dra för att slå ihop ${esc(n)} med ett annat swim" title="Dra till ett annat swim för att slå ihop">⠿ Dra</button>`:''}</div></div>`}).join(''):'<p class="sub">Inga swims än. Lägg till ett med + Nytt swim, eller skriv swimmets namn när du registrerar ett pass.</p>'}</div>
     ${(()=>{const g=new Map();for(const p of shown)for(const c of p.catches||[])if(c.wraps!=null){const sp0=spotOf(p,c);if(selSwim&&normS(sp0)!==normS(selSwim))continue;const k=[sp0,c.mark||'',c.wraps].join('|');const o=g.get(k)||{spot:sp0,mark:c.mark||'',wraps:c.wraps,m:wrapM(c),n:0,big:null,last:''};o.n+=c.count||1;if(c.weight!=null&&(!o.big||c.weight>o.big.weight))o.big=c;const d=catchDate(c,p);if(d>o.last)o.last=d;g.set(k,o)}
       const L=[...g.values()].sort((a,b)=>b.n-a.n||a.wraps-b.wraps);if(!L.length)return '';
@@ -378,6 +380,7 @@ function openWaterView(w,selSwim){
   $('#wvNewSwim').onclick=()=>openSwimEdit(w,null);
   $('#wvRename').onclick=()=>openWaterRename(w);
   const back=()=>openWaterView(w,selSwim);
+  bindEnv(sh,w);
   bindWnotes(sh,w,()=>{const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
   hydrateImgs(sh);bindMarkThumbs(sh);
   sh.querySelectorAll('.swim .drag').forEach(h=>swimDrag(h,sh,w,selSwim));

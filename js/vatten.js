@@ -966,3 +966,37 @@ function openWaterNote(w,id,back,o={}){
   renderPhotos();
 }
 const wnFroms=()=>{const m=new Map();for(const x of all)if(!x.deleted&&x.kind==='wnote'&&x.from)m.set(normS(x.from),x.from);return [...m.values()]};
+
+/* ---------- miljöbilder och översiktskarta ----------
+   Miljöbild = passbild markerad i p.env[id]: '' hör till vattnet, ett swimnamn hör till vattnet och swimmet.
+   Väljs under passbilden i formuläret eller med 🌲 Miljöbild i live-läget. */
+function envPhotos(w,swim){const L=[];
+  for(const p of passes){if(normS(p.water)!==normS(w)||!p.env)continue;
+    for(const id of p.photos||[]){const v=p.env[id];if(v===undefined)continue;if(swim!=null&&normS(v)!==normS(swim))continue;
+      const h=p.phInfo&&p.phInfo[id];L.push({id,p,swim:v,date:(h&&h.date||p.date||'').slice(0,10)})}}
+  return L.sort((a,b)=>b.date.localeCompare(a.date))}
+const envCap=x=>[x.date?shortDate(x.date):'',x.swim].filter(Boolean).join(' · ');
+function envHtml(w,showAll){const L=envPhotos(w);if(!L.length)return '';const sh=showAll?L:L.slice(0,8);
+  return `<div id="wvEnv"><h2 class="sec">Miljöbilder</h2><div class="envgal">${sh.map((x,i)=>`<figure data-envi="${i}"><img data-photo="${esc(x.id)}" alt=""><figcaption>${esc(envCap(x))}</figcaption></figure>`).join('')}</div>${L.length>8?`<button type="button" class="btn small" id="envAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}</div>`}
+function bindEnv(root,w){const box=root.querySelector('#wvEnv');if(!box)return;const L=envPhotos(w);
+  box.querySelectorAll('[data-envi]').forEach(f=>{f.style.cursor='zoom-in';f.onclick=()=>openPhotoBox(L.map(x=>x.id),+f.dataset.envi,{noRot:true,cap:id=>{const x=L.find(y=>y.id===id);return x?envCap(x):''}})});
+  const a=box.querySelector('#envAll');if(a)a.onclick=()=>{ui.envAll=!ui.envAll;const y=$('#viewSheet').scrollTop;box.outerHTML=envHtml(w,ui.envAll);bindEnv(root,w);hydrateImgs(root.querySelector('#wvEnv'));$('#viewSheet').scrollTop=y}}
+/* Bild för vattnet i listan och på översiktskartan: senaste miljöbilden, annars en swimbild eller en bild ur anteckningarna. */
+function waterThumb(w){const e=envPhotos(w)[0];if(e)return e.id;
+  const s=swims.find(x=>normS(x.water)===normS(w)&&(x.photos||[]).length);if(s)return s.photos[0];
+  const n=wnotesFor(w).find(x=>(x.photos||[]).length);return n?n.photos[0]:null}
+let ovMap=null;
+function renderOverviewMap(rows){
+  const el=$('#wOvMap');if(!el)return;if(ovMap){rmMap(ovMap);ovMap=null}
+  const pts=rows.map(([w,o])=>{const p=waterPos(w)||wiPos(w);return p?{w,o,...p}:null}).filter(Boolean);
+  if(!window.L||!pts.length){el.hidden=true;return}el.hidden=false;
+  ovMap=L.map('wOvMap',{scrollWheelZoom:false});addBase(ovMap);
+  const mx=Math.max(1,...pts.map(x=>x.o.n));
+  for(const x of pts){const mk=L.circleMarker([x.lat,x.lon],{radius:6+Math.round(8*Math.sqrt(x.o.n/mx)),color:'#fff',weight:2,fillColor:x.o.n?'#ff7a1f':'#5fb2df',fillOpacity:.95}).addTo(ovMap);
+    if(mk.bindTooltip)mk.bindTooltip(x.w,{direction:'top',offset:[0,-8]});
+    const pop=document.createElement('div');pop.className='ovpop';const th=waterThumb(x.w);
+    pop.innerHTML=`${th?`<img data-photo="${esc(th)}" alt="">`:''}<b>${esc(x.w)}</b><span class="sub">${x.o.n} pass · ${x.o.c} fisk${x.o.last?' · senast '+esc(x.o.last):''}</span>`;
+    const a=document.createElement('a');a.href='#';a.textContent='Öppna vattnet';a.onclick=e=>{e.preventDefault();openWaterView(x.w)};pop.append(a);
+    mk.bindPopup(pop);if(mk.on)mk.on('popupopen',()=>hydrateImgs(pop))}
+  if(pts.length>1)ovMap.fitBounds(pts.map(x=>[x.lat,x.lon]),{padding:[30,30],maxZoom:9});else ovMap.setView([pts[0].lat,pts[0].lon],8);
+  setTimeout(()=>ovMap&&ovMap.invalidateSize&&ovMap.invalidateSize(),60)}

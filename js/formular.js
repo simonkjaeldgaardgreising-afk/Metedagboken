@@ -841,6 +841,7 @@ const rotatable=id=>!!E&&E.p.kind!=='wnote'&&E.p.kind!=='swim'&&((E.p.photos||[]
 async function rotateInForm(id){collect();const b=E.newBlobs.get(id)||(await getOne('photos',id))?.blob;if(!b)return null;
   const nb=await rotateBlob(b),nid=uid();E.newBlobs.set(nid,nb);urlCache.set(nid,URL.createObjectURL(nb));
   if(phGet(id))E.p.phInfo[nid]=phGet(id);
+  if(E.p.env&&E.p.env[id]!==undefined){E.p.env[nid]=E.p.env[id];delete E.p.env[id]}
   if(E.p.cover===id){E.p.cover=nid;delete E.p.coverCrop}
   E.p.photos=(E.p.photos||[]).map(x=>x===id?nid:x);
   for(const c of E.p.catches||[]){const L=cPhotos(c);if(!L.includes(id))continue;setCPhotos(c,L.map(x=>x===id?nid:x));if(c.sides&&c.sides[id]!=null){c.sides[nid]=c.sides[id];delete c.sides[id]}if(c.boxes)delete c.boxes[id]}
@@ -917,12 +918,16 @@ function openPhotoBox(ids,i,o={}){
   show()}
 document.addEventListener('click',e=>{const im=e.target.closest('#editSheet img[data-photo]');if(!im)return;
   const ids=[...document.querySelectorAll('#editSheet img[data-photo]')].map(x=>x.dataset.photo);openPhotoBox(ids,Math.max(0,ids.indexOf(im.dataset.photo)))});
+/* Miljöbild: en passbild som inte hör till en fisk kan visas under vattnet (p.env[id]='') eller vattnet och ett swim (p.env[id]='Udden'). */
+function envOpts(id){const v=E.p.env?E.p.env[id]:undefined,sw=[...new Set([...passSpots(E.p),...(v?[v]:[])])];
+  return `<option value="-"${v===undefined?' selected':''}>Ingen miljöbild</option><option value="__w"${v===''?' selected':''}>🌲 Miljöbild: vattnet</option>${sw.map(n=>`<option value="${esc(n)}"${v===n?' selected':''}>🌲 Vattnet + ${esc(n)}</option>`).join('')}`}
+const envSel=id=>`<select data-env="${esc(id)}" class="envsel" aria-label="Miljöbild">${envOpts(id)}</select>`;
 function renderPhotos(){
   const el=$('#photoList');
   /* Alla fiskar i passet går att koppla bilden till, även en ny utan art än, så att flera bilder kan höra till samma fångst */
   const opts=()=>`<option value="">Koppla till fisk…</option>${(E.p.catches||[]).map((c,i)=>`<option value="${esc(c.id)}">→ Fisk ${i+1}: ${catchTxt(c)}${c.time?' kl '+esc(c.time):''}</option>`).join('')}`;
   const sel=id=>(E.p.catches||[]).length?`<select data-move="${esc(id)}" aria-label="Koppla bilden till en fisk">${opts()}</select>`:'';
-  el.innerHTML=E.p.photos.map(id=>`<div class="ph"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'||E.p.kind==='wnote'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}</div>`).join('');
+  el.innerHTML=E.p.photos.map(id=>`<div class="ph${!E.p.kind&&E.p.env&&E.p.env[id]!==undefined?' isenv':''}"><img data-photo="${esc(id)}" alt=""><button type="button" data-id="${esc(id)}" aria-label="Ta bort bild">✕</button>${E.p.kind==='mask'||E.p.kind==='wnote'?'':`<button type="button" class="btn small phfish" data-newfish="${esc(id)}">+ Fångst</button>`}${E.p.kind==='mask'?'':sel(id)}${E.p.kind?'':envSel(id)}</div>`).join('');
   el.querySelectorAll('[data-newfish]').forEach(b=>b.onclick=()=>{collect();const id=b.dataset.newfish,h=phGet(id),[d,tm]=(h&&h.date||'').split(' ');
     const c={id:uid(),species:E.p.target||'',count:1,length:null,weight:null,time:tm||'',bait:'',notes:''};
     if(d&&passDays(E.p).length>1&&passDays(E.p).includes(d))c.date=d;
@@ -932,7 +937,9 @@ function renderPhotos(){
   el.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{E.p.photos=E.p.photos.filter(x=>x!==b.dataset.id);renderPhotos()});
   el.querySelectorAll('[data-move]').forEach(s=>{const upd=()=>{collect();const h=opts();if(s.dataset.h!==h){s.innerHTML=h;s.dataset.h=h}};s.addEventListener('pointerdown',upd);s.addEventListener('focus',upd)});
   markCover();
-  el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);phFill(c,id);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
+  el.querySelectorAll('[data-env]').forEach(s=>{const upd=()=>{try{collect()}catch{}const h=envOpts(s.dataset.env);if(s.dataset.h!==h){s.innerHTML=h;s.dataset.h=h}};s.addEventListener('pointerdown',upd);s.addEventListener('focus',upd);
+    s.onchange=()=>{const id=s.dataset.env;E.p.env=E.p.env||{};if(s.value==='-')delete E.p.env[id];else E.p.env[id]=s.value==='__w'?'':s.value;s.closest('.ph').classList.toggle('isenv',s.value!=='-');draftSoon()}});
+  el.querySelectorAll('[data-move]').forEach(s=>s.onchange=()=>{if(!s.value)return;if(E.p.env)delete E.p.env[s.dataset.move];collect();const c=E.p.catches.find(x=>x.id===s.value);const id=s.dataset.move;E.p.photos=E.p.photos.filter(x=>x!==id);setCPhotos(c,[...cPhotos(c),id]);phFill(c,id);renderCatches();toast('Bilden kopplades till '+(c.species||'fisken'))});
   hydrateImgs(el);
 }
 async function doWeather(manual){
@@ -957,6 +964,7 @@ async function save(){
   if(p.cover&&!photoIds(p).includes(p.cover))delete p.cover;
   const used=new Set(blobIds(p));
   if(p.phInfo){for(const id in p.phInfo)if(!used.has(id))delete p.phInfo[id];if(!Object.keys(p.phInfo).length)delete p.phInfo}
+  if(p.env){for(const id in p.env)if(!(p.photos||[]).includes(id))delete p.env[id];if(!Object.keys(p.env).length)delete p.env}
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});
   const old=all.find(x=>x.id===p.id);
   if(old)for(const id of blobIds(old))if(!used.has(id))await del('photos',id);

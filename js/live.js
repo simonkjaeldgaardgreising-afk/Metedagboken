@@ -214,6 +214,7 @@ function drawLive(){
       <button type="button" class="lbtn" data-ev="rig"><span>🔧</span>Riggbyte</button>
       <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button>
       <button type="button" class="lbtn" data-ev="move"><span>📍</span>Flytta</button>
+      <label class="lbtn"><span>🌲</span>Miljöbild<input type="file" accept="image/*" id="liEnv" hidden></label>
       ${prefs.seen?'<button type="button" class="lbtn" data-ev="seen"><span>👀</span>Sedd fisk</button>':''}
       ${recSupported()?'<button type="button" class="lbtn" id="recBtn"><span>🎙️</span>Röstanteckning</button>':''}</div>`}
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
@@ -267,6 +268,8 @@ function drawLive(){
   if($('#lsSkip'))$('#lsSkip').onclick=()=>{liveSeen=null;clearTimeout(liveSeenT);drawLive()};
   if($('#lfDone'))$('#lfDone').onclick=async()=>{await fcSave();liveFish=null;toast('Fisken sparades');drawLive()};
   if($('#lfLater'))$('#lfLater').onclick=async()=>{await fcSave();liveFish=null;drawLive()};
+  if($('#liEnv'))$('#liEnv').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
+    const q=livePass(),sp=spotAt(q,todayStr(),'23:59');q.photos=[...(q.photos||[]),id];q.env={...(q.env||{}),[id]:sp||''};await liveSave(q);toast(sp?`Miljöbilden sparades för ${q.water} och ${sp}`:`Miljöbilden sparades för ${q.water}`);drawLive()};
   if($('#lfPh'))$('#lfPh').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;await fcSave();const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
     const q=livePass(),c=q.catches.find(x=>x.id===liveFish);setCPhotos(c,[...cPhotos(c),id]);await liveSave(q);autoSides(c,[id]).catch(()=>{});drawLive()};
   sh.querySelectorAll('[data-lfedit]').forEach(b=>b.onclick=()=>{liveFish=b.dataset.lfedit;liveInput=null;drawLive()});
