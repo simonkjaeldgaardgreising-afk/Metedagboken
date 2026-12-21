@@ -1,0 +1,20 @@
+Metedagboken
+Copyright (c) 2026 Simon (github.com/simonkjaeldgaardgreising-afk). Alla rättigheter förbehållna.
+
+Koden, texterna, bilderna, ljudet och designen i Metedagboken är skyddade av
+upphovsrätt. Det är inte tillåtet att kopiera, ändra, sprida, publicera eller
+sälja hela eller delar av Metedagboken, eller att bygga andra appar eller
+tjänster på den, utan skriftligt tillstånd från upphovsrättsinnehavaren.
+
+Att koden går att läsa på GitHub eller i webbläsaren ger ingen rätt att
+använda den.
+
+Undantag: tredjepartsbibliotek i mappen vendor/ och filen
+anthropic-sdk-1.8.0.js har sina egna licenser:
+- vendor/leaflet/LICENSE (Leaflet, BSD-2-Clause)
+- vendor/anthropic-sdk/LICENSE (Anthropic SDK, Apache-2.0)
+
+English: Copyright (c) 2026 Simon (github.com/simonkjaeldgaardgreising-afk).
+All rights reserved. No permission is granted to copy, modify, distribute or
+use this software or any part of it without prior written permission.
+Third-party components keep their own licenses as listed above.

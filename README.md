@@ -47,7 +47,7 @@ Appen består av vanliga statiska filer i repots rot. Det finns inget byggsteg.
 | `app.css` | Utseendet, ljust och mörkt tema |
 | `sw.js` | Service worker som gör att appen öppnas utan nät |
 | `manifest.webmanifest` och ikonerna | Gör att appen kan installeras med egen ikon |
-| `anthropic-sdk-1.8.0.js` | Anthropics JavaScript-bibliotek (Apache-2.0, licens i `LICENSE-anthropic-sdk.txt`). Laddas bara när någon använder AI-jämförelsen |
+| `anthropic-sdk-1.8.0.js` | Anthropics JavaScript-bibliotek (Apache-2.0, licens i `vendor/anthropic-sdk/LICENSE`). Laddas bara när någon använder AI-jämförelsen |
 | `tests/` | Automatiska tester (se nedan) |
 | `.github/workflows/test.yml` | Kör testerna på GitHub vid varje push |
 | `CLAUDE.md` | Arbetsanteckningar för Claude |
@@ -109,3 +109,7 @@ Nycklarna står överst i `app.js` och gäller då för alla användare. De kan 
 - AI-jämförelsen använder bara användarens egen Anthropic-nyckel, som sparas på enheten och aldrig synkas.
 
 **Lägg aldrig exportfiler, säkerhetskopior eller annan personlig data i repot.** Det är publikt. `.gitignore` stoppar de vanligaste filnamnen.
+
+## Licens
+
+Alla rättigheter förbehållna, se `LICENSE`. Tredjepartsbiblioteken i `vendor/` och `anthropic-sdk-1.8.0.js` har egna licenser.

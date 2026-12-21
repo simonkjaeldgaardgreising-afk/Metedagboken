@@ -42,7 +42,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
   - `js/import.js`: Hitta saknade pass, importera vatten.
   - `js/start.js`: säkerhetskopia, exempeldata, bakåtknappen, offline, uppstart.
   - Kod som körs direkt när en fil laddas får bara använda namn från samma eller tidigare filer (funktioner anropade från händelser går bra). Ny fil: lägg till den i `index.html` och i `CORE` i `sw.js`.
-- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `LICENSE-anthropic-sdk.txt`.
+- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `vendor/anthropic-sdk/LICENSE`. Appens egen licens (`LICENSE`) är "Alla rättigheter förbehållna".
 - Alla poster ligger i IndexedDB-lagret `passes` och skiljs åt med `kind`:
   - pass (ingen `kind`), `swim`, `wnote`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `settings`
   - Raderade poster sparas som `{id,deleted,updatedAt}` så att raderingen följer med i synken.
