@@ -200,7 +200,7 @@ function gcHit(path,ev){
 function countVisit(){
   try{
     if(!GC_CODE||prefs.noCount||!navigator.onLine)return;
-    if(!/\.github\.io$/.test(location.hostname)&&!ls.get('fd_counttest'))return;
+    if(!/\.github\.io$|(^|\.)metedagboken\.se$/.test(location.hostname)&&!ls.get('fd_counttest'))return;
     if(navigator.webdriver&&!ls.get('fd_counttest'))return;
     const pwa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
     gcHit(pwa?'/app-installerad':'/app',false);
