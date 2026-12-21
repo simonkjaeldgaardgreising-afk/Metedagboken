@@ -1,0 +1,7 @@
+// Cloudflare (Workers med statiska filer). Bygget görs med "npm run build" (tools/bygg.js) till dist/,
+// och "npx wrangler deploy" publicerar dist/. Inget serverskript: bara appens filer.
+{
+  "name": "metedagboken",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

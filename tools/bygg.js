@@ -1,4 +1,4 @@
-/* Bygger appen till mappen dist/ för publicering (Cloudflare Pages: byggkommando "npm run build", utmapp "dist").
+/* Bygger appen till mappen dist/ för publicering (Cloudflare: "npm run build", sedan "npx wrangler deploy", se wrangler.jsonc).
    Egna js- och css-filer minifieras (kommentarer bort, lokala namn förkortas). Namn på toppnivå behålls,
    eftersom filerna är vanliga skript som delar globala namn. sw.js kopieras som den är.
    Bara filer som appen behöver tas med: inga tester, verktyg, anteckningar eller CLAUDE.md. */

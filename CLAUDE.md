@@ -24,7 +24,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot. Håll den uppdater
 ## Bygge och publicering
 - `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (noindex, sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
-- Flytt planerad (2026-12-21, Simons beslut): Cloudflare Pages med metedagboken.se (köpt hos one.com), bygger från repot med `npm run build` och utmappen `dist`. GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
+- Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
 
 ## Tester
 - `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Alla tester ska vara gröna före push.
