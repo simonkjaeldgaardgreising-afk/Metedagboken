@@ -349,6 +349,14 @@ const scenarios = {
     const p = (await idbAll(page, 'passes')).find(x => x.id === pid);
     check('valen sparas som miljöbilder', p.env[ids[0]] === '' && p.env[ids[1]] === 'Udden' && p.env[ids[2]] === '', p.env);
     check('galleriet visar dem', (await page.$$('#wvEnv figure')).length === 3);
+    const second = await page.$eval('#wvEnv figure[data-envi="1"] img', e => e.dataset.photo);
+    await page.click('#wvEnv figure[data-envi="1"]'); await W(400);
+    check('knappen I listan i bildvisningen', (await page.textContent('#pbCov')).includes('☆ I listan'));
+    await page.click('#pbCov'); await W(500);
+    check('vald bild sparas för vattnet', (await idbAll(page, 'passes')).find(x => x.kind === 'waterinfo' && x.water === 'Testsjön')?.thumb === second && (await page.textContent('#pbCov')).includes('★ I listan'));
+    check('galleriet märker bilden', await page.$eval('#wvEnv figure[data-envi="1"]', e => e.classList.contains('isthumb')));
+    await page.goBack(); await W(300);
+    check('vattenlistan använder vald bild', await page.evaluate(id => waterThumb('Testsjön') === id, second));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Anteckningar och tips per vatten'(b, base) {

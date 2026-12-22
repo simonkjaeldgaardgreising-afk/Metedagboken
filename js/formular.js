@@ -897,7 +897,7 @@ function openPhotoBox(ids,i,o={}){
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!!o.noRot||!rotatable(ids[i]);
     const cv=o.cover||formCover(),cb=box.querySelector('#pbCov');cb.hidden=!cv||!cv.ok(ids[i]);
-    if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=on?'★ Omslag':'☆ Omslag';cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}
+    if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=(on?'★ ':'☆ ')+(cv.label||'Omslag');if(cv.title)cb.title=cv.title;cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}
     box.querySelector('#pbCrop').hidden=!cv||cb.hidden||cv.get()!==ids[i]||!cv.setCrop};
   const crop=()=>{const cv=o.cover||formCover();if(!cv||!cv.setCrop)return;const id=ids[i];openCoverCrop(id,cv.get()===id?cv.crop():null,c=>{cv.setCrop(id,c);toast('Omslaget är beskuret');show()},o.parent)};
   box.querySelector('#pbCrop').onclick=crop;

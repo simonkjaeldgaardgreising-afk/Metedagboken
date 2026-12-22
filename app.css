@@ -1223,3 +1223,5 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .efbar{position:sticky;bottom:0;background:var(--card);padding:10px 0;border-top:1px solid var(--line);align-items:center}
 @media(max-width:600px){.efgrid{grid-template-columns:repeat(2,1fr)}}
 .efwrap{padding:20px 20px 0}.efwrap h2{padding-right:40px}
+.envgal figure.isthumb{outline:2px solid #ff7a1f;outline-offset:-2px}
+.envgal figure.isthumb figcaption::before{content:'★ I listan · '}

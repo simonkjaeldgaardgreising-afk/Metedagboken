@@ -993,13 +993,20 @@ function envPhotos(w,swim){const L=[];
   return L.sort((a,b)=>b.date.localeCompare(a.date))}
 const envCap=x=>[x.date?shortDate(x.date):'',x.swim].filter(Boolean).join(' · ');
 function envHtml(w,showAll){const L=envPhotos(w),nc=envCands(w).length;if(!L.length&&!nc)return '';const sh=showAll?L:L.slice(0,8);
-  return `<div id="wvEnv"><div class="wnhead"><h2 class="sec">Miljöbilder</h2>${nc?`<button type="button" class="btn small" id="envFind">🔍 Hitta miljöbilder (${nc})</button>`:''}</div>${L.length?'':`<p class="sub" style="margin:0">Du har ${nc} passbilder från ${esc(w)} som inte hör till någon fisk. Tryck på Hitta miljöbilder och välj de som visar vattnet.</p>`}<div class="envgal">${sh.map((x,i)=>`<figure data-envi="${i}"><img data-photo="${esc(x.id)}" alt=""><figcaption>${esc(envCap(x))}</figcaption></figure>`).join('')}</div>${L.length>8?`<button type="button" class="btn small" id="envAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}</div>`}
+  return `<div id="wvEnv"><div class="wnhead"><h2 class="sec">Miljöbilder</h2>${nc?`<button type="button" class="btn small" id="envFind">🔍 Hitta miljöbilder (${nc})</button>`:''}</div>${L.length?'':`<p class="sub" style="margin:0">Du har ${nc} passbilder från ${esc(w)} som inte hör till någon fisk. Tryck på Hitta miljöbilder och välj de som visar vattnet.</p>`}<div class="envgal">${sh.map((x,i)=>`<figure data-envi="${i}"${x.id===waterThumbPick(w)?' class="isthumb"':''}><img data-photo="${esc(x.id)}" alt=""><figcaption>${esc(envCap(x))}</figcaption></figure>`).join('')}</div>${L.length>8?`<button type="button" class="btn small" id="envAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}</div>`}
 function bindEnv(root,w){const box=root.querySelector('#wvEnv');if(!box)return;const L=envPhotos(w);
-  box.querySelectorAll('[data-envi]').forEach(f=>{f.style.cursor='zoom-in';f.onclick=()=>openPhotoBox(L.map(x=>x.id),+f.dataset.envi,{noRot:true,cap:id=>{const x=L.find(y=>y.id===id);return x?envCap(x):''}})});
+  box.querySelectorAll('[data-envi]').forEach(f=>{f.style.cursor='zoom-in';f.onclick=()=>openPhotoBox(L.map(x=>x.id),+f.dataset.envi,{noRot:true,cover:waterThumbCover(w,()=>box.querySelectorAll('[data-envi]').forEach(fg=>{const x=L[+fg.dataset.envi];fg.classList.toggle('isthumb',!!x&&x.id===waterThumbPick(w))})),cap:id=>{const x=L.find(y=>y.id===id);return x?envCap(x):''}})});
   const fb=box.querySelector('#envFind');if(fb)fb.onclick=()=>openEnvFind(w,()=>{const y=$('#viewSheet').scrollTop;openWaterView(w);$('#viewSheet').scrollTop=y});
   const a=box.querySelector('#envAll');if(a)a.onclick=()=>{ui.envAll=!ui.envAll;const y=$('#viewSheet').scrollTop;box.outerHTML=envHtml(w,ui.envAll);bindEnv(root,w);hydrateImgs(root.querySelector('#wvEnv'));$('#viewSheet').scrollTop=y}}
 /* Bild för vattnet i listan och på översiktskartan: senaste miljöbilden, annars en swimbild eller en bild ur anteckningarna. */
-function waterThumb(w){const e=envPhotos(w)[0];if(e)return e.id;
+function waterPics(w){return [...envPhotos(w).map(x=>x.id),...swims.filter(x=>normS(x.water)===normS(w)).flatMap(x=>x.photos||[]),...wnotesFor(w).flatMap(x=>x.photos||[])]}
+/* Användaren kan välja bilden själv (★ I listan i bildvisningen), sparas som waterinfo.thumb. */
+function waterThumbPick(w){const wi=winfo(w);return wi&&wi.thumb&&waterPics(w).includes(wi.thumb)?wi.thumb:null}
+async function setWaterThumb(w,id){const ex=winfo(w),now=new Date().toISOString();
+  const rec=ex?structuredClone(ex):{id:uid(),kind:'waterinfo',water:w,createdAt:now};
+  if(id)rec.thumb=id;else delete rec.thumb;await saveRec(rec)}
+function waterThumbCover(w,after){return {ok:id=>waterPics(w).includes(id),get:()=>waterThumbPick(w),set:async id=>{await setWaterThumb(w,id);if(after)after();toast(id?'Bilden visas för vattnet i listan':'Senaste miljöbilden visas i listan igen')},label:'I listan',title:'Bilden som visas för vattnet i listan och på kartan'}}
+function waterThumb(w){const t=waterThumbPick(w);if(t)return t;const e=envPhotos(w)[0];if(e)return e.id;
   const s=swims.find(x=>normS(x.water)===normS(w)&&(x.photos||[]).length);if(s)return s.photos[0];
   const n=wnotesFor(w).find(x=>(x.photos||[]).length);return n?n.photos[0]:null}
 let ovMap=null;
