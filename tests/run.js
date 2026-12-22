@@ -322,6 +322,35 @@ const scenarios = {
     check('live: miljöbild sparas på vattnet och swimmet', lp && lp.photos.length === 1 && lp.env[lp.photos[0]] === 'Bryggan', lp);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Hitta miljöbilder i ett vatten'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    const pid = await page.evaluate(() => passes.filter(p => p.water === 'Testsjön' && p.spot === 'Udden').sort((a, b) => b.date.localeCompare(a.date))[0].id);
+    const before = await page.evaluate(() => envCands('Testsjön').length);
+    await page.evaluate(id => openEdit(passes.find(p => p.id === id)), pid); await W(500);
+    await page.setInputFiles('#ePhotos', [{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }, { name: 'c.png', mimeType: 'image/png', buffer: PNG }]); await W(700);
+    const ids = await page.$$eval('#photoList select[data-env]', s => s.slice(-3).map(x => x.dataset.env));
+    await page.selectOption(`#photoList select[data-env="${ids[2]}"]`, '__w');
+    await page.click('#eSave'); await W(900);
+    await page.evaluate(() => { closeSheets(); openWaterView('Testsjön') }); await W(600);
+    check('knappen visar antalet förslag', (await page.textContent('#envFind')).includes(`(${before + 2})`));
+    await page.click('#envFind'); await W(500);
+    check('förslagen visas', (await page.$$('#wiDlg .efcell')).length === before + 2);
+    check('redan vald miljöbild föreslås inte', !(await page.$(`#wiDlg img[data-photo="${ids[2]}"]`)));
+    check('Spara är avstängt utan val', await page.isDisabled('#efSave'));
+    await page.click(`#wiDlg .efcell:has(img[data-photo="${ids[0]}"]) .efpick`); await W(200);
+    await page.click(`#wiDlg .efcell:has(img[data-photo="${ids[1]}"]) .efpick`); await W(200);
+    await page.selectOption(`#wiDlg .efcell:has(img[data-photo="${ids[1]}"]) select`, 'Udden');
+    check('två valda', (await page.$$('#wiDlg .efcell.on')).length === 2 && (await page.textContent('#wiDlg .efbar')).includes('2 valda'));
+    await page.click(`#wiDlg .efcell:has(img[data-photo="${ids[0]}"]) .efzoom`); await W(300);
+    check('bilden kan visas stor', !!(await page.$('#wiDlg .phbox #pbImg')));
+    await page.goBack(); await W(300);
+    check('bakåt stänger bara bilden', await page.isVisible('#wiDlg') && !(await page.$('.phbox')));
+    await page.click('#efSave'); await W(800);
+    const p = (await idbAll(page, 'passes')).find(x => x.id === pid);
+    check('valen sparas som miljöbilder', p.env[ids[0]] === '' && p.env[ids[1]] === 'Udden' && p.env[ids[2]] === '', p.env);
+    check('galleriet visar dem', (await page.$$('#wvEnv figure')).length === 3);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Anteckningar och tips per vatten'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'vatten'); await page.click('#waterTable tr[data-w="Testsjön"] td:first-child'); await W(400);

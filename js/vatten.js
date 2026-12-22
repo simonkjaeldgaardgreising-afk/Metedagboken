@@ -992,10 +992,11 @@ function envPhotos(w,swim){const L=[];
       const h=p.phInfo&&p.phInfo[id];L.push({id,p,swim:v,date:(h&&h.date||p.date||'').slice(0,10)})}}
   return L.sort((a,b)=>b.date.localeCompare(a.date))}
 const envCap=x=>[x.date?shortDate(x.date):'',x.swim].filter(Boolean).join(' · ');
-function envHtml(w,showAll){const L=envPhotos(w);if(!L.length)return '';const sh=showAll?L:L.slice(0,8);
-  return `<div id="wvEnv"><h2 class="sec">Miljöbilder</h2><div class="envgal">${sh.map((x,i)=>`<figure data-envi="${i}"><img data-photo="${esc(x.id)}" alt=""><figcaption>${esc(envCap(x))}</figcaption></figure>`).join('')}</div>${L.length>8?`<button type="button" class="btn small" id="envAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}</div>`}
+function envHtml(w,showAll){const L=envPhotos(w),nc=envCands(w).length;if(!L.length&&!nc)return '';const sh=showAll?L:L.slice(0,8);
+  return `<div id="wvEnv"><div class="wnhead"><h2 class="sec">Miljöbilder</h2>${nc?`<button type="button" class="btn small" id="envFind">🔍 Hitta miljöbilder (${nc})</button>`:''}</div>${L.length?'':`<p class="sub" style="margin:0">Du har ${nc} passbilder från ${esc(w)} som inte hör till någon fisk. Tryck på Hitta miljöbilder och välj de som visar vattnet.</p>`}<div class="envgal">${sh.map((x,i)=>`<figure data-envi="${i}"><img data-photo="${esc(x.id)}" alt=""><figcaption>${esc(envCap(x))}</figcaption></figure>`).join('')}</div>${L.length>8?`<button type="button" class="btn small" id="envAll">${showAll?'Visa färre':`Visa alla ${L.length}`}</button>`:''}</div>`}
 function bindEnv(root,w){const box=root.querySelector('#wvEnv');if(!box)return;const L=envPhotos(w);
   box.querySelectorAll('[data-envi]').forEach(f=>{f.style.cursor='zoom-in';f.onclick=()=>openPhotoBox(L.map(x=>x.id),+f.dataset.envi,{noRot:true,cap:id=>{const x=L.find(y=>y.id===id);return x?envCap(x):''}})});
+  const fb=box.querySelector('#envFind');if(fb)fb.onclick=()=>openEnvFind(w,()=>{const y=$('#viewSheet').scrollTop;openWaterView(w);$('#viewSheet').scrollTop=y});
   const a=box.querySelector('#envAll');if(a)a.onclick=()=>{ui.envAll=!ui.envAll;const y=$('#viewSheet').scrollTop;box.outerHTML=envHtml(w,ui.envAll);bindEnv(root,w);hydrateImgs(root.querySelector('#wvEnv'));$('#viewSheet').scrollTop=y}}
 /* Bild för vattnet i listan och på översiktskartan: senaste miljöbilden, annars en swimbild eller en bild ur anteckningarna. */
 function waterThumb(w){const e=envPhotos(w)[0];if(e)return e.id;
@@ -1016,3 +1017,29 @@ function renderOverviewMap(rows){
     mk.bindPopup(pop);if(mk.on)mk.on('popupopen',()=>hydrateImgs(pop))}
   if(pts.length>1)ovMap.fitBounds(pts.map(x=>[x.lat,x.lon]),{padding:[30,30],maxZoom:9});else ovMap.setView([pts[0].lat,pts[0].lon],8);
   setTimeout(()=>ovMap&&ovMap.invalidateSize&&ovMap.invalidateSize(),60)}
+
+/* Hitta miljöbilder: passbilder från vattnet som inte hör till en fisk och inte redan är miljöbilder (fiskbilder ligger i c.photos, inte i p.photos).
+   Inget sparas förrän användaren valt bilder och tryckt Spara. */
+function envCands(w){const L=[];
+  for(const p of passes){if(normS(p.water)!==normS(w))continue;
+    for(const id of p.photos||[]){if(p.env&&p.env[id]!==undefined)continue;const h=p.phInfo&&p.phInfo[id];L.push({id,p,date:(h&&h.date||p.date||'').slice(0,10)})}}
+  return L.sort((a,b)=>b.date.localeCompare(a.date))}
+function openEnvFind(w,done){const d=$('#wiDlg');wiState=null;const L=envCands(w),sel=new Map();
+  const spots=p=>passSpots(p).filter(Boolean);
+  const draw=()=>{
+    $('#wiBody').innerHTML=`<div class="efwrap"><h2 id="wiTitle" tabindex="-1">Hitta miljöbilder</h2>
+      <p class="sub">${L.length} passbilder från ${esc(w)} som inte hör till någon fisk, nyaste först. Tryck på de bilder som visar vattnet eller swimmet. 🔍 visar bilden stor.</p>
+      <div class="efgrid">${L.map((x,i)=>{const on=sel.has(x.id),sp=spots(x.p);return `<div class="efcell${on?' on':''}" data-efi="${i}"><button type="button" class="efpick" aria-pressed="${on}" aria-label="Välj bilden från ${esc(shortDate(x.date))}"><img data-photo="${esc(x.id)}" alt=""><span class="efchk">${on?'✓':''}</span></button><button type="button" class="efzoom" data-efz="${i}" aria-label="Visa stor">🔍</button>
+        <span class="efcap">${esc(x.date?shortDate(x.date):'')}${sp.length?' · '+esc(sp.join(', ')):''}</span>
+        ${on?`<select data-efs="${i}" aria-label="Miljöbild för"><option value="__w">Vattnet</option>${sp.map(n=>`<option value="${esc(n)}"${sel.get(x.id)===n?' selected':''}>Vattnet + ${esc(n)}</option>`).join('')}</select>`:''}</div>`}).join('')}</div>
+      <div class="row wbtns efbar"><span class="sub" style="flex:1">${sel.size?`${sel.size} valda`:'Inga valda än'}</span><button type="button" class="btn" id="efClose">Stäng</button><button type="button" class="btn primary" id="efSave"${sel.size?'':' disabled'}>Spara som miljöbilder</button></div></div>`;
+    hydrateImgs($('#wiBody'));
+    $('#wiBody').querySelectorAll('.efpick').forEach(b=>b.onclick=()=>{const x=L[+b.closest('[data-efi]').dataset.efi];if(sel.has(x.id))sel.delete(x.id);else sel.set(x.id,'');const y=d.scrollTop;draw();d.scrollTop=y});
+    $('#wiBody').querySelectorAll('[data-efs]').forEach(s=>s.onchange=()=>{sel.set(L[+s.dataset.efs].id,s.value==='__w'?'':s.value)});
+    $('#wiBody').querySelectorAll('[data-efz]').forEach(b=>b.onclick=()=>openPhotoBox(L.map(x=>x.id),+b.dataset.efz,{parent:d,noRot:true,cap:id=>{const x=L.find(y=>y.id===id);return x?[x.date?shortDate(x.date):'',spots(x.p).join(', ')].filter(Boolean).join(' · '):''}}));
+    $('#efClose').onclick=()=>d.close();
+    $('#efSave').onclick=async()=>{const now=new Date().toISOString(),ch=new Map();
+      for(const x of L)if(sel.has(x.id)){const p=ch.get(x.p.id)||structuredClone(x.p);p.env={...(p.env||{}),[x.id]:sel.get(x.id)};ch.set(p.id,p)}
+      for(const p of ch.values()){p.updatedAt=now;await put('passes',p);all=all.filter(y=>y.id!==p.id).concat(p)}
+      refresh();autoSync();d.close();toast(`${sel.size} ${sel.size>1?'miljöbilder':'miljöbild'} sparades`);if(done)done()}};
+  draw();if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}

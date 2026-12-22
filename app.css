@@ -1209,3 +1209,17 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 @media(max-width:600px){.envgal{grid-template-columns:repeat(2,1fr)}}
 .photos .ph .envsel{font-size:12px}
 .photos .ph.isenv{outline:2px solid var(--reed);outline-offset:1px;border-radius:8px}
+/* Hitta miljöbilder */
+.efgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.efcell{position:relative;display:grid;gap:4px;align-content:start}
+.efpick{position:relative;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--soft);aspect-ratio:4/3;cursor:pointer}
+.efpick img{width:100%;height:100%;object-fit:cover;display:block}
+.efcell.on .efpick{border-color:var(--reed)}
+.efchk{position:absolute;top:6px;left:6px;width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.35);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.efcell.on .efchk{background:var(--reed)}
+.efzoom{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;cursor:pointer}
+.efcap{font-size:12px;color:var(--mute)}
+.efcell select{font-size:13px;padding:4px}
+.efbar{position:sticky;bottom:0;background:var(--card);padding:10px 0;border-top:1px solid var(--line);align-items:center}
+@media(max-width:600px){.efgrid{grid-template-columns:repeat(2,1fr)}}
+.efwrap{padding:20px 20px 0}.efwrap h2{padding-right:40px}
