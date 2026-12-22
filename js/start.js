@@ -223,22 +223,22 @@ $('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
-/* ---------- besöksräknare (GoatCounter, utan cookies) ----------
+/* ---------- besöksräknare (GoatCounter, utan cookies, bara efter ja) ----------
+   Räknar inget förrän användaren sagt ja (prefs.count: true/false, saknas = inte svarat). Samtycke krävs eftersom
+   datumen i localStorage inte är nödvändiga för appen (LEK 9 kap. 28 §). Beskrivs i integritet.html: ändra där också.
    Skickar bara sökvägar, inga dagboksdata: /app (öppnad), enhet/ny (en gång per enhet),
    enhet/dag (en gång per dag) och enhet/manad (en gång per månad). Flaggorna i localStorage
-   är bara datum, inget id. Räknar bara på den publicerade sidan (inte localhost) och kan
-   stängas av i Inställningar (prefs.noCount). */
+   är bara datum, inget id. Räknar bara på den publicerade sidan (inte localhost). */
 const GC_CODE='metedagboken';
 function gcHit(path,ev){
   const q=new URLSearchParams({p:path,t:'Metedagboken',e:ev?'true':'false',s:[screen.width,screen.height,devicePixelRatio||1].join(','),rnd:Math.random().toString(36).slice(2,8)});
   const r=!ev&&document.referrer&&!document.referrer.startsWith(location.origin)?document.referrer:'';if(r)q.set('r',r);
   const i=new Image();i.src=`https://${GC_CODE}.goatcounter.com/count?${q}`;
 }
+const canCount=()=>!!GC_CODE&&(!!ls.get('fd_counttest')||/\.github\.io$|(^|\.)metedagboken\.se$/.test(location.hostname)&&!navigator.webdriver);
 function countVisit(){
   try{
-    if(!GC_CODE||prefs.noCount||!navigator.onLine)return;
-    if(!/\.github\.io$|(^|\.)metedagboken\.se$/.test(location.hostname)&&!ls.get('fd_counttest'))return;
-    if(navigator.webdriver&&!ls.get('fd_counttest'))return;
+    if(prefs.count!==true||!canCount()||!navigator.onLine)return;
     const pwa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
     gcHit(pwa?'/app-installerad':'/app',false);
     const d=todayStr(),m=d.slice(0,7);
@@ -246,6 +246,26 @@ function countVisit(){
     if(ls.get('fd_cday')!==d){ls.set('fd_cday',d);gcHit('enhet/dag',true)}
     if(ls.get('fd_cmon')!==m){ls.set('fd_cmon',m);gcHit('enhet/manad',true)}
   }catch(e){}
+}
+/* Sparar svaret. Nej tar också bort datumen, så att inget om räkningen ligger kvar på enheten. */
+function setCount(yes){
+  const was=prefs.count===true;prefs.count=!!yes;delete prefs.noCount;savePrefs();
+  if(!yes)['fd_cnew','fd_cday','fd_cmon'].forEach(k=>ls.del(k));else if(!was)countVisit();
+}
+/* Frågan visas en gång, när inget annat är öppet. Stängs rutan utan svar räknas det som nej. */
+function maybeAskCount(){
+  if(prefs.count===undefined&&prefs.noCount)setCount(false);   // den som stängt av räkningen tidigare har redan svarat
+  if(prefs.count!==undefined||!canCount())return;
+  whenIdle(()=>{
+    const d=$('#cntDlg');let yes=false;
+    $('#cntBody').innerHTML=`<h2 id="cntTitle" tabindex="-1" autofocus>Får vi räkna dina besök?</h2>
+      <p>Vi vill veta hur många som använder Metedagboken. Säger du ja sparas tre datum på enheten, och räknetjänsten GoatCounter får veta att appen öppnats. Inget från din dagbok skickas.</p>
+      <p class="sub">Appen fungerar likadant om du säger nej. Du kan ändra dig under Inställningar. <a href="integritet.html" target="_blank" rel="noopener">Läs integritetspolicyn</a></p>
+      <div class="cntbtns"><button type="button" class="btn" id="cntNo">Nej, räkna inte</button><button type="button" class="btn" id="cntYes">Ja, räkna mig</button></div>`;
+    d.onclose=()=>{d.onclose=null;setCount(yes);if(ui.tab==='installn')renderPrefs()};
+    $('#cntNo').onclick=()=>d.close();$('#cntYes').onclick=()=>{yes=true;d.close()};
+    if(d.showModal)d.showModal();else d.setAttribute('open','');
+  });
 }
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ui.tab==='pass')renderList()},200)});
 $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
@@ -262,7 +282,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
   try{maybeWelcome(existingUser)}catch{}
   try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}
   try{maybeMoveDlg()}catch(e){console.error(e)}
-  countVisit();
+  countVisit();try{maybeAskCount()}catch(e){console.error(e)}
   const back=await handleOAuthReturn();
   if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});

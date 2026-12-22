@@ -641,6 +641,12 @@ const scenarios = {
     check('räknar inte på localhost', A.hits.length === 0, A.hits.map(u => u.href)); await A.ctx.close();
     const { ctx, page, hits } = await run(true);
     const ps = () => hits.map(u => u.searchParams.get('p'));
+    const flags = () => page.evaluate(() => ['fd_cnew', 'fd_cday', 'fd_cmon'].filter(k => localStorage.getItem(k)));
+    await page.waitForSelector('#cntDlg[open]', { timeout: 8000 });
+    check('frågar först: inget skickas eller sparas innan svar', hits.length === 0 && !(await flags()).length, [ps(), await flags()]);
+    check('ja och nej ser likadana ut', await page.evaluate(() => { const f = id => { const c = getComputedStyle(document.querySelector(id)), r = document.querySelector(id).getBoundingClientRect(); return [c.backgroundColor, c.color, c.borderColor, Math.round(r.width), Math.round(r.height), Math.round(r.top)].join(); }; return f('#cntNo') === f('#cntYes'); }));
+    check('länk till integritetspolicyn', (await page.getAttribute('#cntDlg a', 'href')) === 'integritet.html');
+    await page.click('#cntYes'); await W(400);
     check('första besöket: öppnad, ny enhet, dag och månad', ['/app', 'enhet/ny', 'enhet/dag', 'enhet/manad'].every(x => ps().includes(x)) && hits.length === 4, ps());
     check('rätt adress och händelser märkta', hits.every(u => u.hostname === 'metedagboken.goatcounter.com' && u.pathname === '/count') && hits.filter(u => u.searchParams.get('e') === 'true').length === 3);
     check('inga dagboksdata skickas', hits.every(u => [...u.searchParams.keys()].every(k => ['p', 't', 'e', 's', 'r', 'rnd'].includes(k))), hits.map(u => u.search));
@@ -651,9 +657,42 @@ const scenarios = {
     if (await page.$('#welcome[open]')) await page.click('#wClose');
     await tab(page, 'installn'); await W(200);
     check('valet finns i Inställningar och är på', await page.isChecked('#pCount'));
-    await page.uncheck('#pCount'); hits.length = 0; await page.reload(); await W(700);
-    check('avstängt: inget skickas', hits.length === 0 && JSON.parse(await page.evaluate(() => localStorage.fd_prefs)).noCount === true, ps());
+    await page.uncheck('#pCount'); check('avstängt: datumen tas bort', !(await flags()).length, await flags()); hits.length = 0; await page.reload(); await W(700);
+    check('avstängt: inget skickas', hits.length === 0 && JSON.parse(await page.evaluate(() => localStorage.fd_prefs)).count === false && !(await page.$('#cntDlg[open]')), ps());
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    /* Nej, stängd ruta och den som stängt av räkningen i en äldre version */
+    const N = await run(true); await N.page.waitForSelector('#cntDlg[open]', { timeout: 8000 }); await N.page.keyboard.press('Escape'); await W(300); await N.page.reload(); await W(1500);
+    check('stängd utan svar räknas som nej, frågar inte igen', N.hits.length === 0 && !(await N.page.$('#cntDlg[open]')));
+    await N.page.evaluate(() => { localStorage.setItem('fd_prefs', '{"noCount":true}'); localStorage.setItem('fd_cday', '2026-12-01'); }); await N.page.reload(); await W(1500);
+    check('tidigare avstängt gäller som nej', N.hits.length === 0 && !(await N.page.$('#cntDlg[open]')) && await N.page.evaluate(() => prefs.count === false && !localStorage.getItem('fd_cday')));
+    await N.ctx.close();
+  },
+  async 'Integritetspolicy'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(1200);
+    await tab(page, 'installn'); check('länk i Inställningar', (await page.getAttribute('#pPolicy', 'href')) === 'integritet.html');
+    const p2 = await ctx.newPage(), ext = []; p2.on('request', r => { if (!r.url().startsWith(base)) ext.push(r.url()); });
+    await p2.goto(base + '/integritet.html');
+    check('sidan öppnas utan anrop till andra', (await p2.textContent('h1')) === 'Integritetspolicy' && !ext.length, ext);
+    await ctx.setOffline(true); await p2.reload(); check('policyn öppnas utan nät', (await p2.textContent('h1')) === 'Integritetspolicy');
+    await page.reload(); await W(1200); check('appen öppnas fortfarande som appen utan nät', (await page.textContent('h1')) === 'Metedagboken');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Offline när värden skickar /index.html vidare till / (Cloudflare)'(b) {
+    const srv = require('http').createServer((q, r) => {
+      let p = decodeURIComponent(new URL(q.url, 'http://x').pathname);
+      if (/\/index\.html$/.test(p)) { r.writeHead(307, { Location: './' }); return r.end(); } if (p === '/integritet.html') { r.writeHead(307, { Location: '/integritet' }); return r.end(); }
+      if (p.endsWith('/')) p += 'index.html'; if (p === '/integritet') p += '.html';
+      const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+      r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
+    });
+    await new Promise(res => srv.listen(0, 'localhost', res)); const base = 'http://localhost:' + srv.address().port;
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(() => navigator.serviceWorker.ready); await W(1500);
+    await ctx.setOffline(true); await page.goto(base + '/').catch(() => {}); await W(1200);
+    check('öppnas utan nät direkt efter installationen', (await page.textContent('h1').catch(() => '')) === 'Metedagboken');
+    await page.goto(base + '/integritet.html').catch(() => {}); check('policyn öppnas utan nät', (await page.textContent('h1').catch(() => '')) === 'Integritetspolicy');
+    await ctx.close(); srv.close();
   },
   async 'Inställningar: tema och diagram på passkort'(b, base) {
     // de nyaste passen får väder i det gamla formatet (bara tryck och temperatur sparat)

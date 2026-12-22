@@ -7,7 +7,7 @@ const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'dist');
 const BANNER = '/*! Metedagboken. Copyright (c) Simon. Alla rättigheter förbehållna. Se LICENSE. */';
 
 // Det som publiceras. Mappar tas med i sin helhet.
-const FILES = ['index.html', 'app.css', 'app.js', 'sw.js', 'manifest.webmanifest', 'storfisk.json', 'wrapped.mp3',
+const FILES = ['index.html', 'integritet.html', 'app.css', 'app.js', 'sw.js', 'manifest.webmanifest', 'storfisk.json', 'wrapped.mp3',
   'anthropic-sdk-1.8.0.js', 'LICENSE', 'apple-touch-icon.png', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 const DIRS = ['js', 'vendor'];
 // Minifieras inte: redan minifierade bibliotek och service workern

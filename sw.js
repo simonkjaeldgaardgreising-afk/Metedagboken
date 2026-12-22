@@ -1,10 +1,10 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-22c';
+const VERSION = '2026-12-22d';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
-const CORE = ['./', './index.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json',
+const CORE = ['./', './index.html', './integritet.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json',
   // Kartbiblioteket Leaflet 1.9.4 ligger i appen (vendor/leaflet, BSD-licens), så kartan fungerar även när unpkg är nere
   './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './vendor/leaflet/images/layers.png', './vendor/leaflet/images/layers-2x.png',
   './vendor/leaflet/images/marker-icon.png', './vendor/leaflet/images/marker-icon-2x.png', './vendor/leaflet/images/marker-shadow.png'];
@@ -18,7 +18,7 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(CACHE);
     // En fil i taget: misslyckas en (tillfälligt nätfel) sparas resten ändå. addAll sparar inget alls om en enda fil fallerar.
-    await Promise.all(CORE.map(u => withTimeout(c.add(new Request(u, { cache: 'reload' })), 30000).catch(() => {})));
+    await Promise.all(CORE.map(u => withTimeout(save(c, u), 30000).catch(() => {})));
     // Det som förra versionen sparat (kartbibliotek, typsnitt, filer som inte gick att hämta nu) följer med, så att inget försvinner vid en uppdatering
     for (const k of await caches.keys()) {
       if (!k.startsWith('metedagboken-') || k === CACHE) continue;
@@ -29,6 +29,14 @@ self.addEventListener('install', e => {
     await self.skipWaiting();
   })());
 });
+
+/* Cloudflare skickar /index.html vidare till / (och /integritet.html till /integritet). Ett svar som har vidarebefordrats
+   får inte användas för att öppna en sida, så det sparas som ett vanligt svar. Annars öppnas appen inte utan nät direkt efter en uppdatering. */
+async function save(c, u) {
+  const res = await fetch(new Request(u, { cache: 'reload' }));
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  await c.put(u, res.redirected ? new Response(await res.blob(), { status: res.status, headers: res.headers }) : res);
+}
 
 const withTimeout = (p, ms) => new Promise((res, rej) => { const t = setTimeout(() => rej(new Error('timeout')), ms); p.then(v => { clearTimeout(t); res(v); }, err => { clearTimeout(t); rej(err); }); });
 // Nätet först, men efter WAIT ms (eller direkt utan nät) det sparade. Nätsvaret sparas ändå när det kommer.
@@ -54,6 +62,12 @@ self.addEventListener('fetch', e => {
   }
   // Inloggning, synk och väder går alltid direkt mot nätet (men inte typsnitten från fonts.googleapis.com, de sparas längre ner)
   if (url.hostname !== 'fonts.googleapis.com' && /googleapis\.com|accounts\.google\.com|googleusercontent\.com|open-meteo\.com|arcgisonline\.com|openstreetmap\.org/.test(url.hostname)) return;
+
+  // Integritetspolicyn är en egen sida och får inte sparas som appens startsida
+  if (url.origin === location.origin && /\/integritet(\.html)?$/.test(url.pathname)) {
+    e.respondWith(netFirst(req, fetch(req), () => caches.match('./integritet.html')));
+    return;
+  }
 
   // Själva sidan: nätet först, cachen om man är offline
   if (req.mode === 'navigate' || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname))) {
