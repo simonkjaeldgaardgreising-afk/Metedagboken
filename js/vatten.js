@@ -643,24 +643,40 @@ function contours(g){const step=contourStep(g),v=smoothVals(g,step<.25?3:step<.5
       const tt=T[idx];let arr=lev.get(k);if(!arr){arr=[];lev.set(k,arr)}
       for(const pr of Array.isArray(tt[0])?tt:[tt])arr.push([e[pr[0]](),e[pr[1]]()])}}
   return [...lev.entries()].sort((a,b)=>a[0]-b[0]).map(([k,segs])=>({lv:+(k*step).toFixed(2),segs}))}
-/* Etikettintervall: siffror på var annan, var femte eller var tionde kurva beroende på tätheten */
-const labelStep=st=>st>=1?st:1;
+/* Avstånd mellan djupsiffrorna på kurvorna (prefs.depthLab). Måste vara en jämn multipel av kurvavståndet, annars gäller auto. */
+const DEPTH_STEPS=[2,1,.5,.25,.2,.1];
+const stepTxt=v=>v<1?fmt(v*100,0)+' cm':fmt(v,1)+' m';
+const isMult=(v,st)=>v>=st-1e-9&&Math.abs(v/st-Math.round(v/st))<1e-6;
+const autoLab=g=>Math.max(contourStep(g),g.max-g.min<=4?.5:1);
+const labelStep=g=>{const v=+prefs.depthLab;return v&&isMult(v,contourStep(g))?v:autoLab(g)};
+/* Djupgrupperna i "Djup där fisken togs" (prefs.depthBin) */
+const autoBin=g=>{const r=g.max-g.min;return r>12?2:r<=4?.5:1};
+const binStep=g=>+prefs.depthBin||autoBin(g);
+const stepSel=(cls,lbl,cur,auto,steps)=>`<select class="${cls}" aria-label="${lbl}"><option value="auto">auto (${stepTxt(auto)})</option>${steps.map(v=>`<option value="${v}"${cur===v?' selected':''}>${stepTxt(v)}</option>`).join('')}</select>`;
+function depthBins(g,dd){if(dd.length<3)return '';const st=binStep(g),dec=st>=1?0:isMult(st,.1)?1:2,m=new Map();for(const v of dd){const k=Math.floor(v/st+1e-6);m.set(k,(m.get(k)||0)+1)}
+  const mx=Math.max(...m.values());
+  return `<h3 class="wsub">Djup där fisken togs</h3><label class="sub dbsel">grupper om ${stepSel('dbinstep','Storlek på djupgrupperna',+prefs.depthBin||0,autoBin(g),DEPTH_STEPS)}</label><div class="dbins">${[...m.entries()].sort((a,b)=>a[0]-b[0]).map(([k,n])=>`<div class="dbin"><span>${fmt(k*st,dec)}–${fmt((k+1)*st,dec)} m</span><span class="dbarv" style="width:${Math.round(n/mx*100)}%"></span><b>${n}</b></div>`).join('')}</div>`}
+/* Döljer siffror som skulle hamna på varandra i den här zoomen (hela och halva metrar går först). Fler syns när man zoomar in. */
+function thinLabels(m,labs){const kept=[];
+  for(const o of labs){const el=o.mk.getElement&&o.mk.getElement();if(!el)continue;const p=m.latLngToLayerPoint(o.pt),hit=kept.some(k=>Math.abs(k.x-p.x)<30&&Math.abs(k.y-p.y)<16);
+    el.style.display=hit?'none':'';if(!hit)kept.push(p)}}
 function addDepthLayers(m,g,opt={}){
   if(!window.L||!g)return {};
   const bounds=[[g.lat0,g.lon0],[g.lat0+g.ny*g.dLat,g.lon0+g.nx*g.dLon]];
   const img=L.imageOverlay?L.imageOverlay(depthImage(g),bounds,{opacity:.85,className:'depthimg'}):null;
   const cl=L.layerGroup?L.layerGroup():null;
-  if(cl){const st=contourStep(g),ls=labelStep(st),cs=contours(g);
-    for(const c of cs){const major=Math.abs(c.lv/ls-Math.round(c.lv/ls))<1e-6;const pl=L.polyline(c.segs,{color:'#fff',weight:major?1.7:.7,opacity:major?.85:.55,interactive:false});pl.addTo(cl);
-      /* djupsiffror utspridda längs de tjockare kurvorna */
-      if(major&&L.marker&&L.divIcon){const n=c.segs.length,cnt=Math.min(st<.25?3:5,Math.max(1,Math.round(n/80))),used=[];
-        for(let q=0;q<cnt;q++){const sg=c.segs[Math.floor((q+.5)*n/cnt)];if(!sg)continue;const pt=[(sg[0][0]+sg[1][0])/2,(sg[0][1]+sg[1][1])/2];
+  if(cl){const st=contourStep(g),ls=labelStep(g),cs=contours(g),labs=[];
+    for(const c of cs){const lab=isMult(c.lv,ls),major=isMult(c.lv,Math.max(ls,.5));const pl=L.polyline(c.segs,{color:'#fff',weight:major?1.7:.7,opacity:major?.85:.55,interactive:false});pl.addTo(cl);
+      /* djupsiffror utspridda längs kurvorna */
+      if(lab&&L.marker&&L.divIcon){const n=c.segs.length,cnt=ls<.5?Math.min(8,Math.max(1,Math.round(n/30))):Math.min(5,Math.max(1,Math.round(n/80))),used=[],off=ls<.5?(c.lv/ls*.618)%1:.5;
+        for(let q=0;q<cnt;q++){const sg=c.segs[Math.floor((q+off)*n/cnt)];if(!sg)continue;const pt=[(sg[0][0]+sg[1][0])/2,(sg[0][1]+sg[1][1])/2];
           if(used.some(u=>Math.abs(u[0]-pt[0])<g.dLat*12&&Math.abs(u[1]-pt[1])<g.dLon*12))continue;used.push(pt);
-          L.marker(pt,{icon:L.divIcon({className:'dlab',html:fmt(c.lv,c.lv%1?1:0),iconSize:null}),interactive:false,keyboard:false}).addTo(cl)}}}}
+          const mk=L.marker(pt,{icon:L.divIcon({className:'dlab',html:fmt(c.lv,isMult(c.lv,1)?0:isMult(c.lv,.1)?1:2),iconSize:null}),interactive:false,keyboard:false});mk.addTo(cl);labs.push({mk,pt,pr:isMult(c.lv,1)?0:isMult(c.lv,.5)?1:2})}}}
+    if(labs.length&&m.latLngToLayerPoint){labs.sort((a,b)=>a.pr-b.pr);const f=()=>thinLabels(m,labs);m.on('zoomend',f);cl.on('add',f)}}
   if(img&&opt.img!==false)img.addTo(m);if(cl&&opt.lines!==false)cl.addTo(m);
   return {img,lines:cl,bounds};
 }
-function depthLegend(g,sel){const st=contourStep(g);return `<div class="dlegend"><span>${fmt(g.min,1)} m</span><span class="dbar" style="background:linear-gradient(90deg,${DEPTH_COLS.map(c=>`rgb(${c})`).join(',')})"></span><span>${fmt(g.max,1)} m</span>${sel?`<label class="sub">kurvor var <select class="dstep" aria-label="Avstånd mellan djupkurvor">${[['auto','auto ('+(autoStep(g)<1?fmt(autoStep(g)*100,0)+' cm':fmt(autoStep(g),0)+' m')+')'],['2','2 m'],['1','1 m'],['0.5','50 cm'],['0.25','25 cm'],['0.1','10 cm']].map(([v,l])=>`<option value="${v}"${String(prefs.depthStep||'auto')===v?' selected':''}>${l}</option>`).join('')}</select></label>`:`<span class="sub">· kurvor var ${st<1?fmt(st*100,0)+' cm':fmt(st,1)+' m'}</span>`}</div>`}
+function depthLegend(g,sel){const st=contourStep(g);return `<div class="dlegend"><span>${fmt(g.min,1)} m</span><span class="dbar" style="background:linear-gradient(90deg,${DEPTH_COLS.map(c=>`rgb(${c})`).join(',')})"></span><span>${fmt(g.max,1)} m</span>${sel?`<label class="sub">kurvor var ${stepSel('dstep','Avstånd mellan djupkurvor',+prefs.depthStep||0,autoStep(g),DEPTH_STEPS)}</label><label class="sub">siffror var ${stepSel('dlabstep','Avstånd mellan djupsiffrorna',labelStep(g)===+prefs.depthLab?+prefs.depthLab:0,autoLab(g),DEPTH_STEPS.filter(v=>isMult(v,st)))}</label>`:`<span class="sub">· kurvor var ${stepTxt(st)}</span>`}</div>`}
 async function importDepth(w,file,merge){
   const text=await file.text();let pts=parseDepthFile(text);
   if(pts.length<20)throw new Error(pts.length?`Bara ${pts.length} mätpunkter med position hittades. Exportera från Lakebook en karta gjord i läget Boat, Bait boat eller Shore.`:'Hittade inga mätpunkter med position och djup i filen.');

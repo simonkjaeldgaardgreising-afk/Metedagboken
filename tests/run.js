@@ -1534,6 +1534,15 @@ const scenarios = {
     check('djupdata importerad', /3\s125 mätpunkter/.test(box) && /0,\d–(7|6,\d) m/.test(box), box.slice(0, 200));
     const calls = await page.evaluate(() => window.__mapCalls);
     check('djupkarta och djupkurvor på kartan', calls.includes('imageOverlay') && calls.filter(c => c === 'polyline').length >= 3, calls.filter(c => !c.startsWith('tile')).slice(-12));
+    // finare steg: kurvor, siffror och djupgrupper ner till 10 cm
+    const opts = c => page.$$eval(`#viewSheet .${c} option`, l => l.map(o => o.value).join());
+    check('siffrorna följer kurvavståndet', (await opts('dstep')) === 'auto,2,1,0.5,0.25,0.2,0.1' && (await opts('dlabstep')) === 'auto,2,1,0.5', await opts('dlabstep'));
+    await page.selectOption('#viewSheet .dstep', '0.1'); await W(200); await page.selectOption('#viewSheet .dlabstep', '0.1'); await W(200);
+    const st = await page.evaluate(() => { const g = depthFor('Djupsjön').grid, sh = { ...g, min: .3, max: 2 };
+      const h = depthBins(sh, [.34, 1.1, 1.14, 1.3]), a = [labelStep(g), prefs.depthLab, h.includes('0–0,5 m'), h.includes('1–1,5 m')];
+      prefs.depthBin = '0.1'; const h2 = depthBins(sh, [.34, 1.1, 1.14, 1.3]); delete prefs.depthBin;
+      prefs.depthStep = '1'; a.push(h2.includes('1,1–1,2 m</span><span class="dbarv" style="width:100%"></span><b>2</b>'), h2.includes('0,3–0,4 m'), labelStep(g)); delete prefs.depthStep; delete prefs.depthLab; a.push(autoLab(sh), autoLab(g)); savePrefs(); return a.join(); });
+    check('siffror och djupgrupper om 10 cm, 50 cm automatiskt i grunda vatten', st === '0.1,0.1,true,true,true,true,1,0.5,1', st);
     await page.evaluate(c => window.__map._h.click({ latlng: { lat: c[0], lng: c[1] } }), c0); await W(100);
     check('tryck på kartan visar djupet', /Djup ≈ <b>(7|6,\d) m/.test(await page.evaluate(() => window.__popup || '')), await page.evaluate(() => window.__popup));
     await page.click('#viewSheet [data-close]'); await W(300);

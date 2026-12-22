@@ -349,15 +349,13 @@ function openWaterView(w,selSwim){
     ${seenStatsHtml(list.filter(p=>!p.pbOnly&&!p.live),'',true)}
     ${(()=>{const dg=depthFor(w),cp=list.flatMap(p=>(p.catches||[]).filter(c=>c.pos).map(c=>({p,c})));
       const dd=dg?cp.map(x=>depthAt(dg.grid,x.c.pos.lat,x.c.pos.lon)).filter(v=>v!=null):[];
-      const bins=new Map();if(dd.length>=3){const st=dg.grid.max-dg.grid.min>12?2:1;for(const v of dd){const k=Math.floor(v/st)*st;bins.set(k,(bins.get(k)||0)+1)}}
-      const mx=Math.max(1,...bins.values());
       return `<div class="depthbox">
         ${dg?`${depthLegend(dg.grid,true)}${dg.grid.cell>2.5?`<p class="notice" style="margin:6px 0">Djupkartan har rutor om ${fmt(dg.grid.cell,1)} m. Importera filen från Lakebook igen med <b>Ersätt djupdata</b> så blir den mer detaljerad (rutor om 2 m).</p>`:''}<div class="row dtog"><label><input type="checkbox" id="wvDImg" checked> Djupkarta</label><label><input type="checkbox" id="wvDLines" checked> Djupkurvor</label>${cp.length?'<label><input type="checkbox" id="wvDPts" checked> Fångstpunkter</label>':''}${masks.some(m=>normS(m.water)===normS(w)&&m.lat!=null)?'<label><input type="checkbox" id="wvDMask" checked> Mäskplatser</label>':''}</div>
           <p class="sub" style="margin:4px 0">Djupkarta från ${esc(dg.source||'ekolod')}: ${(dg.points||0).toLocaleString('sv')} mätpunkter, ${fmt(dg.grid.min,1)}–${fmt(dg.grid.max,1)} m, rutor om ${fmt(dg.grid.cell,1)} m. Tryck på kartan för att se djupet.</p>`
         :`<p class="sub" style="margin:4px 0">Har du ett Deeper-ekolod? Exportera mätdata från Lakebook (maps.deepersonar.com) som CSV och importera filen här, så visas djupkartan på sjön.</p>`}
         <div class="row"><label class="btn small">${dg?'Lägg till djupdata':'Importera djupdata (Deeper)'}<input type="file" accept=".csv,.txt,text/csv" id="wvDFile" hidden></label>${dg?'<label class="btn small">Ersätt djupdata<input type="file" accept=".csv,.txt,text/csv" id="wvDRepl" hidden></label><button type="button" class="btn small" id="wvDDel">Ta bort djupkartan</button>':''}${cp.length?`<button type="button" class="btn small" id="wvGpx">Exportera fångstpunkter (GPX)</button>`:''}</div>
         <span class="sub" id="wvDSt"></span>
-        ${bins.size?`<h3 class="wsub">Djup där fisken togs</h3><div class="dbins">${[...bins.entries()].sort((a,b)=>a[0]-b[0]).map(([k,n])=>{const st=dg.grid.max-dg.grid.min>12?2:1;return `<div class="dbin"><span>${fmt(k,0)}–${fmt(k+st,0)} m</span><span class="dbarv" style="width:${Math.round(n/mx*100)}%"></span><b>${n}</b></div>`}).join('')}</div>`:''}
+        ${dg?depthBins(dg.grid,dd):''}
       </div>`})()}
     <h2 class="sec">Swims</h2>
     <p class="sub" style="margin:0">Tryck på ett swim för att visa dess pass nedan. Har du döpt samma plats olika? Dra <b>⠿</b> på ett swim och släpp det på det andra, så slås de ihop. ${noSwim?`${noSwim} pass saknar swim.`:''}</p>
@@ -425,7 +423,7 @@ function openWaterView(w,selSwim){
     for(const m of masks.filter(x=>normS(x.water)===normS(w)&&x.lat!=null)){const mm=L.circleMarker([m.lat,m.lon],{radius:5,color:'#fff',weight:1,fillColor:'#9c36b5',fillOpacity:.85});mm.bindPopup(`<b>Mäskning ${esc(m.date)}</b><br>${(m.items||[]).map(itemTxt).join(', ')}`);if(mpl)mm.addTo(mpl)}
     if(mpl)mpl.addTo(viewMap);const mt=$('#wvDMask');if(mt&&mpl)mt.onchange=()=>{if(mt.checked)mpl.addTo(viewMap);else viewMap.removeLayer(mpl)};
     if(dg)viewMap.on('click',e=>{const dd=depthAt(dg.grid,e.latlng.lat,e.latlng.lng);if(dd!=null&&L.popup)L.popup().setLatLng(e.latlng).setContent(`Djup ≈ <b>${fmt(dd,1)} m</b>`).openOn(viewMap)});
-    sh.querySelectorAll('.dstep').forEach(sel=>sel.onchange=()=>{prefs.depthStep=sel.value;savePrefs();const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
+    for(const [cls,key] of [['dstep','depthStep'],['dlabstep','depthLab'],['dbinstep','depthBin']])sh.querySelectorAll('.'+cls).forEach(sel=>sel.onchange=()=>{prefs[key]=sel.value;savePrefs();const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
     const tg=(id,ly)=>{const el=$(id);if(el&&ly)el.onchange=()=>{if(el.checked)ly.addTo(viewMap);else viewMap.removeLayer(ly)}};tg('#wvDImg',dl.img);tg('#wvDLines',dl.lines);tg('#wvDPts',cpl);
     if(b.length>1)viewMap.fitBounds(b,{padding:dg?[12,12]:wnPts.length?[56,56]:[40,40],maxZoom:18});else viewMap.setView(b[0]||[ref.lat,ref.lon],b.length?16:14);
     $('#wvMapNote').textContent=pts.length?'':'Inga swims är utmarkerade än. Tryck Markera på kartan på ett swim.';
