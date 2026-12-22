@@ -51,6 +51,7 @@ Appen består av vanliga statiska filer i repots rot. Det finns inget byggsteg.
 | `tests/` | Automatiska tester (se nedan) |
 | `.github/workflows/test.yml` | Kör testerna på GitHub vid varje push |
 | `CLAUDE.md` | Arbetsanteckningar för Claude |
+| `FUNKTIONER.md` | Hur varje funktion är byggd (slås upp vid behov) |
 
 Externa källor som appen hämtar direkt från användarens webbläsare:
 
