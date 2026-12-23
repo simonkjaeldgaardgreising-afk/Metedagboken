@@ -1459,6 +1459,72 @@ const scenarios = {
     check('inga sidfel', page.errors.length === 0, page.errors);
     await page.context().close();
   },
+  async 'Andra fiskares fångster på individen'(b, base) {
+    const drive = createDrive(); const { page } = await newApp(b, base, drive, { import: false });
+    page.on('dialog', d => d.accept());
+    await page.evaluate(async () => {
+      const t = new Date().toISOString(), blob = await new OffscreenCanvas(60, 40).convertToBlob({ type: 'image/jpeg' }).catch(() => null);
+      const mk = async (id, date, w) => { await put('photos', { id: 'ph-' + id, blob }); await put('passes', { id: 'p' + id, date, water: 'Gräsdammen', spot: 'Udden', photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: w, length: 100, count: 1, photos: ['ph-' + id], sides: { ['ph-' + id]: 'V' }, boxes: { ['ph-' + id]: [0, 0, 1, 1] }, indiv: 'ivX' }], createdAt: t, updatedAt: t }); };
+      const c = new OffscreenCanvas(60, 40); c.getContext('2d').fillRect(0, 0, 60, 40); const bl = await c.convertToBlob({ type: 'image/jpeg' });
+      await mk('1', '2024-06-01', 12); await put('photos', { id: 'ph-1', blob: bl });
+      await put('passes', { id: 'swX', kind: 'swim', water: 'Gräsdammen', name: 'Vassen', lat: 57.1, lon: 14.2, updatedAt: t });
+      await put('passes', { id: 'ivX', kind: 'indiv', name: 'Bettan', species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      await put('passes', { id: 'ivY', kind: 'indiv', name: 'Doris', species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); render();
+    });
+    // Allt utanför individen ska vara oförändrat: statistik, PB, pass, bokslut och Wrapped
+    const outside = () => page.evaluate(() => { const y = todayStr().slice(0, 4); return JSON.stringify([passes.length, passes.flatMap(p => p.catches).length, Object.entries(PB).map(([k, v]) => [k, v.w && v.w.c.weight]), rapHtml(y, 'none').length, rapHtml('2024', 'none').length, catchCardInfo(passes[0], passes[0].catches[0])]); });
+    await tab(page, 'stats'); await W(300); const before = await outside();
+    await tab(page, 'indiv'); await W(300); await page.click('[data-iv="ivX"]'); await W(300);
+    check('ingen kurva med en fångst', !(await page.$('#ivBody .gsvg')));
+    await page.click('#ivExt'); await W(200);
+    await page.click('#xSave'); await W(200);
+    check('datum krävs', !!(await page.$('#extDlg[open]')));
+    await page.fill('#xDate', '2025-08-10'); await page.fill('#xWeight', 'abc'); await page.click('#xSave'); await W(200);
+    check('ogiltig vikt stoppas', !!(await page.$('#extDlg[open]')));
+    await page.fill('#xAngler', 'Kalle'); await page.fill('#xTime', '06:15'); await page.fill('#xWeight', '16,25'); await page.fill('#xLength', '108,5'); await page.fill('#xSpot', 'Vassen'); await page.fill('#xBait', 'Majs'); await page.fill('#xNotes', 'Via Messenger');
+    await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#xPhs [data-xs]');
+    await page.click('#xPhs [data-xs]'); check('sida', (await page.textContent('#xPhs [data-xs]')) === 'Vänster');
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-form-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/annan-form-dator.png' }); }
+    await page.click('#xSave'); await W(500);
+    const body = () => page.textContent('#ivBody');
+    check('tillväxtkurvan får punkten', (await page.$$('#ivBody .gsvg circle.ivext')).length === 1 && (await page.textContent('#ivBody .gsvg')).includes('16,3') && (await body()).includes('Gröna prickar'), await page.textContent('#ivBody .gsvg'));
+    check('i tidslinjen med namn', (await page.$$('#ivBody .ivtl li')).length === 2 && (await page.textContent('#ivBody .ivtl li.ivx')).includes('fångad av Kalle') && (await page.textContent('#ivBody .ivtl li.ivx')).includes('+4,25') && (await page.textContent('#ivBody .ivtl li.ivx')).includes('Via Messenger'));
+    check('nyckeltal', (await page.textContent('#ivBody .kpis')).includes('varav 1 av andra'));
+    check('nålen på swimmet', (await page.$$('#ivBody #ivMap')).length === 1);
+    if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/annan-dator.png' }); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-kurva-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-kurva-mobil.png' }); await page.$eval('#ivExt', e => e.scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/annan-lista-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    check('statistik, PB, bokslut och delakort oförändrade', (await outside()) === before, [before, await outside()]);
+    // Ändra
+    await page.click('[data-ivxed]'); await W(200);
+    check('värdena finns kvar', (await page.inputValue('#xWeight')) === '16,25' && (await page.inputValue('#xLength')) === '108,5' && (await page.inputValue('#xAngler')) === 'Kalle');
+    await page.fill('#xWeight', '17'); await page.click('#xSave'); await W(400);
+    check('ändrad, inte dubblerad', await page.evaluate(() => { const o = indivs.find(i => i.id === 'ivX').others; return o.length === 1 && o[0].weight === 17; }));
+    // Avbruten: den nya bilden städas bort
+    const nPh = () => page.evaluate(async () => (await getKeys('photos')).length); const n0 = await nPh();
+    await page.click('#ivExt'); await W(200); await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#xPhs [data-xs]'); await page.click('#xCancel'); await W(400);
+    check('avbruten lämnar inget kvar', (await nPh()) === n0 && await page.evaluate(() => indivs.find(i => i.id === 'ivX').others.length === 1), [n0, await nPh()]);
+    // Fjällmatchning, ruta och namnbyte på swimmet
+    check('bilden finns i fjällsökningen', await page.evaluate(() => fjEntries('Gräsdammen', 'Gräskarp').length === 2 && fjWaters()[0].n === 2));
+    await page.evaluate(async () => { const e = fjEntries('Gräsdammen', 'Gräskarp').find(x => x.p.ext); const box = { ...e, box: [0.1, 0.1, 0.9, 0.9], side: 'H' }; openFishBox([box], 0, null); }); await W(300);
+    await page.click('#fbSave'); await W(300);
+    check('rutan sparas på individen, inget låtsaspass', await page.evaluate(async () => { const o = indivs.find(i => i.id === 'ivX').others[0], L = await getAll('passes'); return o.sides[o.photos[0]] === 'H' && o.boxes[o.photos[0]].length === 4 && !L.some(x => !x.id); }));
+    await page.evaluate(() => renameIndivSpots('Gräsdammen', 'Vassen', 'Stora vassen'));
+    check('swimnamnet följer med', await page.evaluate(() => indivs.find(i => i.id === 'ivX').others[0].spot === 'Stora vassen'));
+    await page.click('#ivClose'); await W(200);
+    check('kortet i listan', (await page.textContent('[data-iv="ivX"]')).includes('2 fångster (1 av andra)'), await page.textContent('[data-iv="ivX"]'));
+    // Synk: posten och bilden följer med, städningen tar inte bort bilden
+    await page.click('#syncPill'); await W(3000);
+    const r = await page.evaluate(async () => { const i = indivs.find(x => x.id === 'ivX'); return { ph: i.others[0].photos[0], local: (await getKeys('photos')).includes(i.others[0].photos[0]) }; });
+    const j = drive.json() || { passes: [] };
+    check('synkas med bild', r.local && !!j.passes.find(x => x.id === 'ivX')?.others?.length && [...drive.files.values()].some(f => f.name === 'photo-' + r.ph + '.jpg'), r);
+    // Slå ihop, ta bort fångsten
+    await page.evaluate(async () => { await mergeIndiv('ivX', 'ivY'); refresh(); openIndView('ivY'); }); await W(300);
+    check('följer med vid ihopslagning', (await page.$$('#ivBody .ivtl li')).length === 2 && await page.evaluate(() => indivs.find(i => i.id === 'ivY').others[0].indiv === 'ivY'));
+    await page.click('[data-ivxed]'); await W(200); await page.click('#xDel'); await page.click('#xDel'); await W(400);
+    check('borttagen med bild', (await page.$$('#ivBody .ivtl li')).length === 1 && await page.evaluate(async id => !indivs.find(i => i.id === 'ivY').others && !(await getKeys('photos')).includes(id), r.ph));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
   async 'Hitta fler fångster av en individ'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     const calls = [];

@@ -262,7 +262,7 @@ dialog.welcome{position:fixed}
 .welcome h2{padding-right:40px}
 .inddlg,.indview{max-width:760px}
 .cmpdlg{max-width:1100px;width:calc(100% - 20px)}
-#indBody,#ivBody,#cmpBody{padding:20px 20px 16px}
+#indBody,#ivBody,#cmpBody,#extBody{padding:20px 20px 16px}
 .inddlg h2,.indview h2,.cmpdlg h2{font-size:28px;margin:0 0 4px;outline:none}
 .indrow{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .indrow .sub{font-size:12px;min-width:46px}
@@ -1069,6 +1069,12 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .ivpin{background:none;border:0}.ivpin span{display:flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 6px;box-sizing:border-box;border-radius:15px 15px 15px 2px;transform:rotate(0);background:var(--fly);color:#fff;font:700 13px Barlow,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .ivpat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px 18px}
 .ivpat h4{margin:4px 0 2px;font-size:14px;color:var(--mute)}.ivprow{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:2px 0}
+.ivfh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;margin-bottom:10px}.ivfh .wsub{margin-bottom:0}
+.ivx .ivdot,.ivpin span.x{background:#2f7d32}.ivx .ivcard{border-style:dashed}.gsvg circle.ivext{fill:#2f7d32}
+.ivxn{margin:4px 0;font-size:14px;white-space:pre-wrap}
+.extform{grid-template-columns:repeat(2,minmax(0,1fr))}.extform .w{grid-column:1/-1}.extform input{width:100%;box-sizing:border-box;min-width:0}
+.extform .xup{display:inline-flex;flex-direction:row;width:auto}
+.xphs{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.xph{width:190px}.xph .iph{width:100%;height:124px}.xph .row{gap:4px;margin-top:4px;flex-wrap:nowrap}.xph .btn{padding:4px 7px}.xphs .sub{flex-basis:100%;margin:0}
 @media(min-width:900px){.indview{max-width:880px}}
 @media(max-width:560px){.ivstrip{grid-template-columns:repeat(3,1fr)}.ivstrip figcaption{font-size:12px}.ivcard .iph{width:calc(50% - 3px);height:auto;aspect-ratio:3/2}.ivbadge{margin-left:0}}
 @media(max-width:560px){.ivhead{flex-wrap:wrap}.ivhead h2{flex:1 1 100%}}

@@ -475,7 +475,7 @@ async function mergeSwims(w,fromName,toName){
     const tgt={...structuredClone(from),name:toName,updatedAt:now};await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
   }
   let moved=0;
-  for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,fromName,toName)){x.updatedAt=now;await put('passes',x);moved++}
+  for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,fromName,toName)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,fromName,toName);
   refresh();autoSync();return moved;
 }
 function openFishList(w,mode,sort){
@@ -552,7 +552,7 @@ function openSwimEdit(w,name){
       const nt=$('#sw_notes').value.trim();if(nt&&!(tgt.notes||'').includes(nt))tgt.notes=[tgt.notes,nt].filter(Boolean).join('\n\n');
       tgt.updatedAt=now;await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
       if(ex){const t={id:ex.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==ex.id).concat(t)}
-      let moved=0;for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,tgt.name)){x.updatedAt=now;await put('passes',x);moved++}
+      let moved=0;for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,tgt.name)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,oldName,tgt.name);
       refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;toast(`Swimmen slogs ihop, ${moved} pass flyttades till ${tgt.name}`);autoSync();back();return;
     }
     p.name=nm;p.notes=$('#sw_notes').value;p.lat=num($('#e_lat').value);p.lon=num($('#e_lon').value);delete p._hintLat;delete p._hintLon;
@@ -561,7 +561,7 @@ function openSwimEdit(w,name){
     if(ex)for(const id of ex.photos||[])if(!p.photos.includes(id))await del('photos',id);
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);
-    let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,nm)){x.updatedAt=now;await put('passes',x);moved++}
+    let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,nm)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,oldName,nm);
     refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;
     toast('Swimmet sparades'+(moved?`, ${moved} pass bytte namn`:''));autoSync();back();
   };
@@ -736,14 +736,14 @@ function yearStats(yr){
   const big=weighed[0]||null,bigPh=weighed.find(x=>cPhotos(x.c).length)||null;
   const pbs=Object.entries(PB).filter(([s,b])=>b.w&&catchDate(b.w.c,b.w.p).startsWith(yr)&&!b.w.p.pbOnly).map(([s,b])=>({s,c:b.w.c}));
   const regs=cs.filter(x=>isRegga(x.c)).length;
-  const recap=new Map();for(const x of cs)if(x.c.indiv&&indivCatches(x.c.indiv).length>1)recap.set(x.c.indiv,(recap.get(x.c.indiv)||0)+1);
+  const recap=new Map();for(const x of cs)if(x.c.indiv&&indivOwn(x.c.indiv).length>1)recap.set(x.c.indiv,(recap.get(x.c.indiv)||0)+1);
   const topInd=[...recap.entries()].sort((a,b)=>b[1]-a[1])[0];
   const ev=ps.flatMap(p=>p.events||[]);
   const mkg=masks.filter(m=>m.date&&m.date.startsWith(yr)).reduce((t,m)=>t+kgOf(m.items),0);
   const bm=mon.indexOf(Math.max(...mon));
   return {yr,passes:ps.length,blank:ps.filter(p=>!nCatch(p)).length,days:days.size,fish,species:sp.size,waters:new Set(ps.map(p=>p.water)).size,
     topSp:top(sp),topBait:top(bait),topWater:top(wat),mon,bestMonth:fish?bm:null,big,bigPh,pbs,regs,recapN:[...recap.values()].reduce((a,b)=>a+b,0),
-    topInd:topInd?{name:indivName(topInd[0]),n:indivCatches(topInd[0]).length}:null,runs:ev.filter(e=>e.type==='run').length,lost:ev.filter(e=>e.type==='lost').length,maskKg:mkg};
+    topInd:topInd?{name:indivName(topInd[0]),n:indivOwn(topInd[0]).length}:null,runs:ev.filter(e=>e.type==='run').length,lost:ev.filter(e=>e.type==='lost').length,maskKg:mkg};
 }
 const loadImg=src=>new Promise(r=>{if(!src)return r(null);const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
 function rrect(x,X,Y,W,Hh,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+Hh,r);x.arcTo(X+W,Y+Hh,X,Y+Hh,r);x.arcTo(X,Y+Hh,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
@@ -821,8 +821,8 @@ function catchCardInfo(p,c){
   const tags=[];const b=PB[(c.species||'').trim()];
   if(b&&((b.w&&b.w.c===c)||(b.l&&b.l.c===c)))tags.push('Personligt rekord');
   if(isRegga(c))tags.push('Regga');
-  if(c.indiv){const L=indivCatches(c.indiv),i=L.findIndex(x=>x.c===c);if(L.length>1&&i>0)tags.push(`Fångad för ${ordSv(i+1)} gången`)}
-  return {tags,indiv:c.indiv&&indivCatches(c.indiv).length>1?indivName(c.indiv):''}}
+  if(c.indiv){const L=indivOwn(c.indiv),i=L.findIndex(x=>x.c===c);if(L.length>1&&i>0)tags.push(`Fångad för ${ordSv(i+1)} gången`)}
+  return {tags,indiv:c.indiv&&indivOwn(c.indiv).length>1?indivName(c.indiv):''}}
 async function drawCatch(cv,p,c,o){
   const story=o.format!=='feed',W=1080,Hh=story?1920:1350;cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
   try{await Promise.all(['700 80px "Barlow Condensed"','600 40px Barlow','500 30px Barlow'].map(f=>document.fonts.load(f)))}catch{}
@@ -878,7 +878,7 @@ async function drawIndiv(cv,i,o){
   /* nyckeltal */
   y+=story?70:52;
   const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
-  const kp=[[String(st.n),st.n===1?'fångst':'fångster'],st.big&&[fmt(st.big.c.weight,3)+' kg','tyngst'],st.perYear!=null?[(st.perYear>=0?'+':'')+fmt(st.perYear,2)+' kg','per år']:span&&[span>730?fmt(span/365.25,1)+' år':span+' d','mellan första och senaste']].filter(Boolean);
+  const kp=[[String(st.n),(st.n===1?'fångst':'fångster')+(st.nExt?`, ${st.nExt} av andra`:'')],st.big&&[fmt(st.big.c.weight,3)+' kg','tyngst'],st.perYear!=null?[(st.perYear>=0?'+':'')+fmt(st.perYear,2)+' kg','per år']:span&&[span>730?fmt(span/365.25,1)+' år':span+' d','mellan första och senaste']].filter(Boolean);
   const kw=(W-128-(kp.length-1)*20)/kp.length,kh=story?150:128;
   kp.forEach(([v,l],n)=>{const X=64+n*(kw+20);x.save();rrect(x,X,y,kw,kh,26);x.fillStyle='rgba(255,255,255,.10)';x.fill();x.restore();
     t(fit(v,kw-36,`700 ${story?64:54}px ${FC}`),X+22,y+(story?78:66),`700 ${story?64:54}px ${FC}`);t(fit(l,kw-36,`500 26px ${FB}`),X+22,y+kh-28,`500 26px ${FB}`,'#ffd2a0')});
@@ -896,7 +896,7 @@ async function drawIndiv(cv,i,o){
   /* fångsterna */
   const rows=[...L].reverse(),rh=story?62:54,room=Math.max(0,Math.floor((Hh-y-100)/rh));
   if(room){t('Fångster',64,y,`500 28px ${FB}`,'#ffb27a');y+=story?54:46;
-    for(const z of rows.slice(0,room)){t(shortDate(z.d),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
+    for(const z of rows.slice(0,room)){t(shortDate(z.d)+(z.ext?' · annan fiskare':''),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
     if(rows.length>room)t(`+ ${rows.length-room} till`,64,y-8,`500 26px ${FB}`,'#ffd2a0')}
   t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
 }
@@ -1018,7 +1018,7 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
     return `<tr><th>${esc(o.k)}</th><td><b>${o.fish}</b></td>${B?`<td>${ob?fmt(ob.fish/bn,bd(0)):0}</td>`:''}<td>${o.avg==null?'–':fmt(o.avg,1)}</td>${B?`<td>${ob&&ob.avg!=null&&o.avg!=null?rapDelta(o.avg,ob.avg,1):''}</td>`:''}<td class="rpw">${o.big?fmt(o.big.weight,3)+' kg':'–'}${o.big&&isPB(o.big)?' <span class="rppb">PB</span>':''}</td><td>${o.regs||''}</td></tr>`}).join('');
   /* individer */
   const ids=[...new Set(A.cs.map(x=>x.c.indiv).filter(Boolean))].filter(id=>indivs.some(i=>i.id===id));
-  const ir=ids.map(id=>{const L=indivCatches(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
+  const ir=ids.map(id=>{const L=indivOwn(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
     return {id,L,prev,last,first:L[0],dw:prev&&prev.c.weight!=null&&last.c.weight!=null?last.c.weight-prev.c.weight:null}}).filter(Boolean).sort((a,b)=>b.L.length-a.L.length||(b.dw||0)-(a.dw||0));
   const rec=ir.filter(r=>r.prev);
   const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${r.first.d.slice(0,4)}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
@@ -1092,7 +1092,7 @@ function openYearStory(yr){
   if(top5.length>=3)slides.push(`<div class="ys-c"><p class="ys-k">Årets tyngsta</p><div class="ys-list">${top5.map((x,i)=>`<div class="ys-li"><span class="ys-n">${i+1}</span>${ph(x)?img(ph(x),'ys-th'):'<span class="ys-th none">🐟</span>'}<span><b>${esc(x.c.species)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${esc(x.d)} · ${esc(x.p.water)}</span></span></div>`).join('')}</div></div>`);
   if(S.fish&&S.bestMonth!=null){const mx=Math.max(...S.mon);slides.push(`<div class="ys-c"><p class="ys-k">Bästa månaden</p><h2 class="ys-h">${MN[S.bestMonth].replace(/^./,c=>c.toUpperCase())}</h2><p class="ys-p">${S.mon[S.bestMonth]} ${S.mon[S.bestMonth]===1?'fisk':'fiskar'} den månaden.</p><div class="ys-bars">${S.mon.map((v,i)=>`<span class="${i===S.bestMonth?'on':''}"><i style="height:${v?Math.max(6,Math.round(v/mx*100)):0}%"></i><em>${MONL[i]}</em></span>`).join('')}</div></div>`)}
   if(S.pbs.length)slides.push(`<div class="ys-c"><p class="ys-k">Nya personliga rekord</p><div class="ys-list">${S.pbs.map(x=>{const pr=passes.find(p=>(p.catches||[]).includes(x.c));return `<div class="ys-li">${cPhotos(x.c)[0]?img(cPhotos(x.c)[0],'ys-th'):'<span class="ys-th none">🏆</span>'}<span><b>${esc(x.s)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${pr?esc(catchDate(x.c,pr))+' · '+esc(pr.water):''}</span></span></div>`}).join('')}</div></div>`);
-  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?indivCover(id):null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
+  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?(indivs.find(i=>i.id===id).cover?indivCover(id):indivPhotos(id).find(x=>!x.ext)):null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
   {const pm=new Map(),am=new Map();
     for(const p of ps){for(const n of companyList(p)){const k=normS(n);if(!pm.has(k))pm.set(k,{n,c:0});pm.get(k).c++}
       for(const c of p.catches||[])if(c.angler&&c.species){const k=normS(c.angler);if(!am.has(k))am.set(k,{n:c.angler,c:0,big:null,p:null,ph:[]});const a=am.get(k);a.c+=c.count>1?c.count:1;{const f=cPhotos(c)[0];if(f)a.ph.push({f,w:c.weight||0})}if(c.weight!=null&&!(c.count>1)&&(!a.big||c.weight>a.big.weight)){a.big=c;a.p=p}}}

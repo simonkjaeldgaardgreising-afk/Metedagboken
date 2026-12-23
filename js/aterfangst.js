@@ -46,12 +46,14 @@ function fjEntries(w,sp){
   const L=[],s=baseName(sp||'').toLowerCase();
   for(const p of passes)if(!p.pbOnly&&!p.sample&&normS(p.water)===normS(w))for(const c of p.catches||[])
     if(!(c.count>1)&&baseName(c.species||'').toLowerCase()===s)for(const id of cPhotos(c))L.push({p,c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null});
+  for(const i of indivs)if(normS(i.water)===normS(w)&&baseName(i.species||'').toLowerCase()===s)for(const c of i.others||[])for(const id of cPhotos(c))L.push({p:extPass(i,c),c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null});
   return L;
 }
 /* Vatten och arter som har minst två fångster med bild */
 function fjWaters(){const m=new Map();
   for(const p of passes)if(!p.pbOnly&&!p.sample&&p.water)for(const c of p.catches||[])if(cPhotos(c).length&&c.species&&!(c.count>1)){
     const k=p.water+'\u0001'+baseName(c.species);m.set(k,(m.get(k)||0)+1)}
+  for(const i of indivs)if(i.water&&i.species)for(const c of i.others||[])if(cPhotos(c).length){const k=i.water+'\u0001'+baseName(i.species);m.set(k,(m.get(k)||0)+1)}
   return [...m.entries()].filter(x=>x[1]>=2).map(([k,n])=>{const [w,sp]=k.split('\u0001');return {w,sp,n}}).sort((a,b)=>b.n-a.n)}
 
 /* Bilden ur lagret, eller ur det öppna formuläret om den inte är sparad än */
@@ -151,14 +153,14 @@ function openFishBox(list,i0,done,o={}){
     $('#fbSave').onclick=async()=>{
       if(!box){toast('Dra en ruta runt fisken');return}if(!side){toast('Välj vilken sida som syns');return}
       e.c.boxes=e.c.boxes||{};e.c.boxes[e.id]=box.map(v=>Math.round(v*1000)/1000);e.c.sides=e.c.sides||{};e.c.sides[e.id]=side;e.box=e.c.boxes[e.id];e.side=side;changed++;
-      if(!o.form){e.p.updatedAt=new Date().toISOString();await put('passes',e.p)}
+      if(e.p.ext)await saveExt(e.p.ext,e.c);else if(!o.form){e.p.updatedAt=new Date().toISOString();await put('passes',e.p)}
       if(last)finish();else{i++;load()}};
   };
   load();if(d.showModal&&!d.open)d.showModal();else d.setAttribute('open','');
 }
 
 /* ---------- Sök återfångster ---------- */
-const fjDesc=(e)=>[esc(catchDate(e.c,e.p)||''),e.c.weight!=null?fmt(e.c.weight,3)+' kg':'',e.c.indiv?'🐟 '+esc(indivName(e.c.indiv)):''].filter(Boolean).join(' · ');
+const fjDesc=(e)=>[esc(catchDate(e.c,e.p)||''),e.p.ext?'fångad av '+esc(extBy(e.c)):'',e.c.weight!=null?fmt(e.c.weight,3)+' kg':'',e.c.indiv?'🐟 '+esc(indivName(e.c.indiv)):''].filter(Boolean).join(' · ');
 /* Fångstparet visat från vald sida (S.side), annars den sida som matchar bäst */
 const fjView=(x,S)=>x.sides[S.side[fjPairKey(x.a.c.id,x.b.c.id)]]||x;
 /* Bilder av de två fångsterna som saknar ruta eller sida */
