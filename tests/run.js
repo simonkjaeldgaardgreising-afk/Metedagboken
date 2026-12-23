@@ -1125,7 +1125,7 @@ const scenarios = {
     });
     const open = async pid => { await tab(page, 'pass'); await W(300); await page.click(`#list [data-id="${pid}"]`); await W(400); await page.click('#vEdit'); await W(500); await page.click('[data-indpick]'); await W(500); };
     await open('q3');
-    check('knappen Jämför fjällmönstret', await page.isVisible('#fjIndGo') && (await page.textContent('#fjSug')).includes('de 2 individerna'), await page.textContent('#fjSug'));
+    check('knappen Jämför fjällmönstret', await page.isVisible('#fjIndGo') && (await page.textContent('#fjSug')).includes('2 individer i Gräsdammen'), await page.textContent('#fjSug'));
     await page.click('#fjIndGo'); await page.waitForSelector('#fjSug .fjsug, #fjSug >> text=Klart', { timeout: 60000 }).catch(() => {}); await page.waitForFunction(() => /Klart/.test(document.querySelector('#fjSug')?.textContent || ''), null, { timeout: 60000 });
     const order = await page.$$eval('#indBody [data-icand]', l => l.map(x => x.dataset.icand).join(','));
     check('rätt individ överst', order === 'iA,iB', order);
@@ -1140,6 +1140,46 @@ const scenarios = {
     if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
     await open('q4');
     check('bild utan ruta: Märk bilden', await page.isVisible('#fjMarkMe') && !(await page.$('#fjIndGo')));
+    check('inga sidfel', !page.errors.length, page.errors);
+  },
+  async 'Koppla till individ: fångster utan namn i fjällmönstret'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => {
+      const pat = seed => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; const c = new OffscreenCanvas(900, 600), x = c.getContext('2d');
+        x.fillStyle = '#6b6440'; x.fillRect(0, 0, 900, 600); x.fillStyle = '#c8c0a0'; x.fillRect(80, 150, 740, 300);
+        for (let i = 0; i < 700; i++) { const g = 40 + r() * 150 | 0; x.fillStyle = `rgb(${g},${g * .9 | 0},${g * .6 | 0})`; x.beginPath(); x.ellipse(90 + r() * 720, 160 + r() * 280, 4 + r() * 14, 3 + r() * 9, r() * 3, 0, 7); x.fill(); }
+        return c; };
+      const A = pat(12345), A2 = new OffscreenCanvas(900, 600), x = A2.getContext('2d'); x.fillStyle = '#333'; x.fillRect(0, 0, 900, 600); x.filter = 'brightness(1.15)'; x.drawImage(A, 0, 0, 900, 600, 60, 40, 810, 540);
+      for (const [id, c] of [['A', A], ['A2', A2], ['B', pat(98765)], ['C', pat(55555)]]) await put('photos', { id: 'ph-' + id, blob: await c.convertToBlob({ type: 'image/jpeg', quality: .92 }) });
+      const t = new Date().toISOString(), bx = [.05, .2, .95, .8];
+      const mk = (id, d, ph, ind, box = true) => ({ id, date: d, water: 'Gräsdammen', photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: 12, count: 1, photos: ['ph-' + ph], sides: box ? { ['ph-' + ph]: 'V' } : {}, boxes: box ? { ['ph-' + ph]: bx } : {}, ...(ind ? { indiv: ind } : {}) }], createdAt: t, updatedAt: t });
+      await put('passes', mk('q1', '2020-05-10', 'B', 'iB')); await put('passes', mk('q2', '2021-05-10', 'A', '')); await put('passes', mk('q3', '2022-06-24', 'A2'));
+      await put('passes', mk('q4', '2023-06-01', 'C', '', false));
+      for (const [id, n] of [['iB', 'Gräskarp 2']]) await put('passes', { id, kind: 'indiv', name: n, species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh();
+    });
+    const open = async pid => { await tab(page, 'pass'); await W(300); await page.click(`#list [data-id="${pid}"]`); await W(400); await page.click('#vEdit'); await W(500); await page.click('[data-indpick]'); await W(500); };
+    await open('q3');
+    check('räknar även fångster utan namn', /1 individ och 1 fångst utan namn/.test(await page.textContent('#fjSug')), await page.textContent('#fjSug'));
+    check('Märk fler bilder för den omärkta', (await page.textContent('#fjMarkMore')).includes('(1)'));
+    check('inga namnlösa i listan före jämförelsen', !(await page.$('[data-nnyes]')));
+    const go = async () => { await page.click('#fjIndGo'); await page.waitForFunction(() => /Klart/.test(document.querySelector('#fjSug')?.textContent || ''), null, { timeout: 60000 }); };
+    await go();
+    const order = await page.$$eval('#indBody [data-icand]', l => l.map(x => x.dataset.icand).join(','));
+    check('fångsten utan namn överst', order === 'c:cq2,iB', order);
+    check('Mest lik, datum och stark likhet', await page.$eval('[data-icand="c:cq2"]', x => /Mest lik/.test(x.textContent) && /2021-05-10/.test(x.textContent) && !!x.querySelector('.fjres.stark')));
+    await page.click('[data-fjlines="c:cq2"]'); await W(500);
+    check('Visa linjerna för fångst utan namn', await page.$eval('.fjlbx canvas', c => c.width > 100)); await page.click('#fjlClose'); await W(300);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/mobil.png' }); await page.setViewportSize({ width: 1200, height: 900 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/dator.png' }); }
+    await page.click('[data-nnyes="c:cq2"]'); await page.fill('[data-nnbox="c:cq2"] input', 'Stora Berta'); await page.click('[data-nnnew="c:cq2"]'); await W(600);
+    await page.click('#eSave'); await W(1000);
+    const r = await page.evaluate(async () => { const n = indivs.find(i => i.name === 'Stora Berta'), db = await getAll('passes'), g = id => db.find(p => p.id === id).catches[0].indiv; return { id: n && n.id, a: g('q2'), b: g('q3'), other: g('q4') }; });
+    check('båda fångsterna kopplade och sparade', !!r.id && r.a === r.id && r.b === r.id && !r.other, r);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    /* fisk som redan har en individ: den andra fångsten kopplas till samma */
+    await page.evaluate(async () => { const p = passes.find(x => x.id === 'q2'); delete p.catches[0].indiv; await put('passes', p); refresh(); });
+    await open('q3'); await go(); await page.click('[data-nnyes="c:cq2"]'); await W(600);
+    check('kopplas till fiskens individ', await page.evaluate(id => passes.find(p => p.id === 'q2').catches[0].indiv === id && indivs.length === 2, r.id));
     check('inga sidfel', !page.errors.length, page.errors);
   },
   async 'Sök återfångster med fjällmatchning'(b, base) {

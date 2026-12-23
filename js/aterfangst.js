@@ -230,27 +230,37 @@ function openRecapSearch(w0,sp0){
 /* Fiskens bilder med ruta och sida, och samma för varje möjlig individ (inte den här fångsten). */
 function fjMine(c){return cPhotos(c).map(id=>({c,id,side:(c.sides||{})[id]||'',box:(c.boxes||{})[id]||null}))}
 function fjIndEntries(iid,c){const L=[];for(const x of indivCatches(iid))if(x.c.id!==c.id)for(const id of cPhotos(x.c)){const side=(x.c.sides||{})[id]||'',box=(x.c.boxes||{})[id]||null;if(side&&box)L.push({p:x.p,c:x.c,id,side,box})}return L}
-/* Jämför fiskens märkta bilder med individernas bilder från samma sida. Ger per individ bästa bildparet,
-   nivå (stark/möjlig/ingen) mot gränserna i fjLimits och sökningens brusnivå. */
-async function fjIndScores(c,ids,prog,S){
-  const mine=fjMine(c).filter(e=>e.side&&e.box),cand=ids.map(id=>({id,E:fjIndEntries(id,c).filter(e=>mine.some(m=>m.side===e.side))})).filter(x=>x.E.length);
-  const pics=[...mine,...cand.flatMap(x=>x.E)],F=new Map();let n=0;
-  await fjMap(pics,async e=>{if(!F.has(e.id)){const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)})}prog(++n,pics.length)},S);
-  const res={},scores=[];
-  for(const x of cand){let best=null;
-    for(const a of mine)for(const b of x.E){if(a.side!==b.side||!F.has(a.id)||!F.has(b.id))continue;
-      const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');let r=(await getOne('meta',pk).catch(()=>null))?.v;
-      if(!r){const m=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:m.score,pr:m.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
-      scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]);if(!best||r.s>best.s)best={a,b,s:r.s,pr}}
-    if(best)res[x.id]=best}
+/* Fångster av samma art i vattnet som inte hör till någon individ, nyast först: [{key,p,c}]. p är formulärets pass, så
+   fiskarna i det tas därifrån (även osparade). Par som fått svaret Inte samma är inte med. */
+const fjNoKey=c=>'c:'+c.id;
+function fjNameless(c,p){
+  if(!normS(p.water))return [];const s=baseName(c.species||'').toLowerCase(),no=new Set(fjSet().no||[]),L=[];
+  for(const q of [p,...passes.filter(x=>x.id!==p.id&&!x.pbOnly&&!x.sample&&normS(x.water)===normS(p.water))])for(const x of q.catches||[])
+    if(x.id!==c.id&&!x.indiv&&!(x.count>1)&&cPhotos(x).length&&baseName(x.species||'').toLowerCase()===s&&!no.has(fjPairKey(c.id,x.id)))L.push({key:fjNoKey(x),p:q,c:x});
+  return L.sort((a,b)=>(catchDate(b.c,b.p)||'').localeCompare(catchDate(a.c,a.p)||''));
+}
+const fjMarked=x=>fjMine(x.c).filter(e=>e.side&&e.box).map(e=>({...e,p:x.p}));
+/* Jämför fiskens märkta bilder med bilder från samma sida av varje kandidat: groups=[{id,E:[bilder]}], en individ eller en
+   fångst utan namn. Ger per kandidat bästa bildparet, nivå (stark/möjlig/ingen) mot gränserna i fjLimits och sökningens brusnivå. */
+async function fjIndScores(c,groups,prog,S){
+  const mine=fjMine(c).filter(e=>e.side&&e.box),cand=groups.map(x=>({id:x.id,E:x.E.filter(e=>mine.some(m=>m.side===e.side))})).filter(x=>x.E.length);
+  const pics=[...mine,...cand.flatMap(x=>x.E)],F=new Map();let n=0,m=0;
+  await fjMap(pics,async e=>{if(!F.has(e.id)){const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)})}prog(++n,pics.length,'bild')},S);
+  const res={},scores=[],jobs=[];
+  for(const x of cand)for(const a of mine)for(const b of x.E)if(a.side===b.side&&F.has(a.id)&&F.has(b.id))jobs.push([x.id,a,b]);
+  await fjMap(jobs,async([id,a,b])=>{
+    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');let r=(await getOne('meta',pk).catch(()=>null))?.v;
+    if(!r){const q=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:q.score,pr:q.pairs.map(z=>z.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
+    scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]);if(!res[id]||r.s>res[id].s)res[id]={a,b,s:r.s,pr};
+    prog(++m,jobs.length,'par')},S);
   const base=fjBase(scores),lim=fjLimits(base);
   for(const id in res){const r=res[id];r.lvl=r.s>=lim.strong?'stark':r.s>=lim.maybe?'mojlig':'ingen'}
   return {res,base,lim,mine:mine.length,cands:cand.length};
 }
-/* Linjerna mellan fiskens och individens bild, ovanpå den öppna dialogen */
+/* Linjerna mellan fiskens och kandidatens bild, ovanpå den öppna dialogen */
 function fjLinesBox(it,title,parent){
   const box=document.createElement('div');box.className='lbx phbox fjlbx';box.setAttribute('role','dialog');box.setAttribute('aria-label','Fjällmönstret');
-  box.innerHTML=`<div class="lbx-top"><span style="font-size:14px;opacity:.85">${esc(title)}</span><button class="btn small" id="fjlClose" aria-label="Stäng">✕ Stäng</button></div><div class="fjlwrap"><canvas class="fjcv"></canvas><p class="sub">Överst eller till vänster din fisk, sedan individen. Gula linjer går mellan punkter som stämmer.</p></div>`;
+  box.innerHTML=`<div class="lbx-top"><span style="font-size:14px;opacity:.85">${esc(title)}</span><button class="btn small" id="fjlClose" aria-label="Stäng">✕ Stäng</button></div><div class="fjlwrap"><canvas class="fjcv"></canvas><p class="sub">Överst eller till vänster din fisk, sedan den andra fångsten. Gula linjer går mellan punkter som stämmer.</p></div>`;
   (parent||document.body).append(box);
   const done=()=>{box.remove();document.removeEventListener('keydown',key,true)};
   try{history.pushState({fd:NI,pb:1},'');phBoxPop=done}catch{}
