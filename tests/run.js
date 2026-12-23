@@ -1499,6 +1499,25 @@ const scenarios = {
     check('värdena finns kvar', (await page.inputValue('#xWeight')) === '16,25' && (await page.inputValue('#xLength')) === '108,5' && (await page.inputValue('#xAngler')) === 'Kalle');
     await page.fill('#xWeight', '17'); await page.click('#xSave'); await W(400);
     check('ändrad, inte dubblerad', await page.evaluate(() => { const o = indivs.find(i => i.id === 'ivX').others; return o.length === 1 && o[0].weight === 17; }));
+    // Vikt i gram: varning, rättas med ett tryck i formuläret och i individvyn
+    await page.click('[data-ivxed]'); await W(200);
+    for (const v of ['21390', '21 390']) { await page.fill('#xWeight', v); check('varning för gram: ' + v, (await page.textContent('#xWarn')).includes('21,39 kg') && await page.isVisible('#xFix'), await page.textContent('#xWarn')); }
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/varning-form.png' });
+    await page.click('#xFix'); check('rättad i formuläret', (await page.inputValue('#xWeight')) === '21,39' && !(await page.isVisible('#xWarn')));
+    await page.fill('#xWeight', '21390'); await page.click('#xSave'); await W(400);
+    check('varning vid kurvan', (await page.textContent('#ivBody .wwarn')).includes('Fångst 2'));
+    if (process.env.SHOT) { await page.$eval('#ivBody .wwarn', e => e.scrollIntoView()); await page.screenshot({ path: process.env.SHOT + '/varning-vy.png' }); }
+    await page.click('[data-ivfix]'); await W(400);
+    check('rättad vid kurvan', await page.evaluate(() => indivs.find(i => i.id === 'ivX').others[0].weight === 21.39) && !(await page.$('#ivBody .wwarn')));
+    // Tre mätningar: trendlinjen syns genom hela diagrammet även när senaste fångsten är nära idag
+    await page.evaluate(async () => { const o = indivs.find(i => i.id === 'ivX').others[0]; const d = new Date(); d.setDate(d.getDate() - 200);
+      await saveExt('ivX', { ...o, id: 'x0', date: '2012-06-10', weight: 13.9, photos: [], angler: 'Pelle' }); await saveExt('ivX', { ...o, date: d.toISOString().slice(0, 10) });
+      const p = passes.find(x => x.id === 'p1'); p.date = '2022-06-20'; p.catches[0].weight = 18.9; await put('passes', p); document.querySelector('#indView').close(); openIndView('ivX'); });
+    await W(300);
+    { const l = await page.$eval('#ivBody .ivreg', e => ['x1', 'x2', 'y1', 'y2'].map(k => +e.getAttribute(k))), ys = await page.$$eval('#ivBody .gsvg g circle', c => c.map(x => +x.getAttribute('cy')));
+      check('trendlinje genom alla mätningar', l[1] - l[0] > 300 && l[3] < l[2], l); check('18,9 kg ligger klart över 13,9 kg', ys[0] - ys[1] > 50 && ys[1] - ys[2] > 20, ys); }
+    if (process.env.SHOT) { await page.$eval('#ivBody .gsvg', e => e.scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/trend-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(200); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/trend-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    await page.evaluate(async () => { const i = indivs.find(i => i.id === 'ivX'); i.others = i.others.filter(x => x.id !== 'x0'); await saveRec(i); });
     // Avbruten: den nya bilden städas bort
     const nPh = () => page.evaluate(async () => (await getKeys('photos')).length); const n0 = await nPh();
     await page.click('#ivExt'); await W(200); await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#xPhs [data-xs]'); await page.click('#xCancel'); await W(400);

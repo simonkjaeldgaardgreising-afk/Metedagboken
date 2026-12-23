@@ -12,6 +12,8 @@ const indivName=id=>(indivs.find(x=>x.id===id)||{}).name||'Okänd individ';
    låtsaspass (p.ext = individens id) och ext:true. indivOwn är bara fångsterna ur dagbokens pass. */
 const extBlobs=new Set();
 const extPass=(i,c)=>({id:'',ext:i.id,water:i.water||'',spot:c.spot||'',date:c.date,photos:[],catches:[c]});
+/* 100 kg eller mer är troligen gram: förslag i kg */
+const gramFix=w=>w>=100?{w:Math.round(w)/1000}:null;
 const extBy=c=>c.angler||'annan fiskare';
 function indivOwn(id){return indivCatches(id).filter(x=>!x.ext)}
 async function saveExt(iid,c){const i=indivs.find(x=>x.id===iid);if(!i)return;const L=i.others||[];i.others=L.some(x=>x.id===c.id)?L.map(x=>x.id===c.id?c:x):[...L,c];await saveRec(i)}
@@ -310,20 +312,23 @@ function growthEst(L,key){const P=L.filter(x=>x.c[key]!=null);if(P.length<2)retu
   const ta=new Date(a.d+'T12:00:00').getTime(),tb=new Date(b.d+'T12:00:00').getTime(),tn=new Date(todayStr()+'T12:00:00').getTime();
   if((tb-ta)/ms<.5)return null;const age=(tn-tb)/864e5;if(age<30||age>3*365.25)return null;
   const T=P.map(x=>new Date(x.d+'T12:00:00').getTime()/ms),V=P.map(x=>x.c[key]),mt=T.reduce((s,t)=>s+t,0)/T.length,mv=V.reduce((s,v)=>s+v,0)/V.length;
-  const rate=T.reduce((s,t,i)=>s+(t-mt)*(V[i]-mv),0)/T.reduce((s,t)=>s+(t-mt)**2,0);return {v:b.c[key]+rate*(tn-tb)/ms,rate,t:tn,tb,vb:b.c[key]}}
+  const rate=T.reduce((s,t,i)=>s+(t-mt)*(V[i]-mv),0)/T.reduce((s,t)=>s+(t-mt)**2,0);return {v:b.c[key]+rate*(tn-tb)/ms,rate,t:tn,tb,vb:b.c[key],line:P.length>2?t=>mv+rate*(t/ms-mt):null}}
 function growthSvg(L,key,unit){
   const pts=L.map((x,n)=>({t:new Date(x.d+'T12:00:00').getTime(),v:x.c[key],d:x.d,n:n+1,by:x.ext?extBy(x.c):''})).filter(p=>p.v!=null);if(pts.length<2)return '';
   const E=growthEst(L,key),dec=key==='weight'?3:0;
   const W=640,H=270,ml=52,mr=E?100:30,mt=30,mb=34,t0=pts[0].t,tN=pts[pts.length-1].t,t1=E?E.t:tN;
-  let lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v),E?E.v:-Infinity);if(E)lo=Math.min(lo,E.v);const pad=Math.max((hi-lo)*.2,hi*.03,.2);lo-=pad;hi+=pad;
+  let lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v),E?E.v:-Infinity);if(E)lo=Math.min(lo,E.v);if(E&&E.line){lo=Math.min(lo,E.line(t0),E.line(tN));hi=Math.max(hi,E.line(t0),E.line(tN))}const pad=Math.max((hi-lo)*.2,hi*.03,.2);lo-=pad;hi+=pad;
   const X=t=>ml+26+(t-t0)/Math.max(1,t1-t0)*(W-ml-mr-52),Y=v=>mt+(1-(v-lo)/(hi-lo))*(H-mt-mb),col=`var(--${key==='weight'?'fly':'lake2'})`;
   let g='';const y0=new Date(t0).getFullYear(),y1=new Date(t1).getFullYear(),step=Math.max(1,Math.ceil((y1-y0)/7));
   for(let y=y0+1;y<=y1;y++){const x=X(new Date(y,0,1).getTime());g+=`<line x1="${x}" x2="${x}" y1="${mt}" y2="${H-mb}" stroke="var(--line)" opacity=".6"/>`;if((y-y0)%step===0&&(y-y0>1||y1-y0<3))g+=`<text x="${x}" y="${H-12}" text-anchor="middle" class="gax">${y}</text>`}
   g+=`<text x="${X(t0)}" y="${H-12}" text-anchor="middle" class="gax">${y1>y0?y0:fmtDay(pts[0].d)}</text>`;
   g+=[lo+pad,(lo+hi)/2,hi-pad].map(v=>`<text x="${ml-6}" y="${Y(v)+5}" text-anchor="end" class="gax">${fmt(v,key==='weight'?1:0)}</text><line x1="${ml}" x2="${W-mr+20}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-dasharray="2 4"/>`).join('');
+  if(E&&E.line)g+=`<line x1="${X(t0)}" y1="${Y(E.line(t0))}" x2="${X(tN)}" y2="${Y(E.line(tN))}" class="ivreg"/>`;
   for(let k=1;k<pts.length;k++){const a=pts[k-1],b=pts[k],yrs=(b.t-a.t)/31557600000,dv=b.v-a.v;
     g+=`<line x1="${X(a.t)}" y1="${Y(a.v)}" x2="${X(b.t)}" y2="${Y(b.v)}" stroke="${col}" stroke-width="2.5"/>`;
-    if(X(b.t)-X(a.t)>110)g+=`<text x="${(X(a.t)+X(b.t))/2}" y="${(Y(a.v)+Y(b.v))/2+34}" text-anchor="middle" class="ivseg">${dv>=0?'+':''}${fmt(dv,key==='weight'?1:0)} ${unit}${yrs>=1?` · ${dv>=0?'+':''}${fmt(dv/yrs,1)}/år`:''}</text>`}
+    /* Texten under linjen bara om den får plats mellan prickarna, annars utan "per år" */
+    const d0=`${dv>=0?'+':''}${fmt(dv,key==='weight'?1:0)} ${unit}`,d1=yrs>=1?`${d0} · ${dv>=0?'+':''}${fmt(dv/yrs,1)}/år`:d0,fits=t=>X(b.t)-X(a.t)>t.length*7.6+30,dt=fits(d1)?d1:fits(d0)?d0:'';
+    if(dt)g+=`<text x="${(X(a.t)+X(b.t))/2}" y="${(Y(a.v)+Y(b.v))/2+34}" text-anchor="middle" class="ivseg">${dt}</text>`}
   if(E){g+=`<line x1="${X(E.tb)}" y1="${Y(E.vb)}" x2="${X(E.t)}" y2="${Y(E.v)}" class="ivtrend"/><line x1="${X(E.t)}" x2="${X(E.t)}" y1="${mt}" y2="${H-mb}" stroke="var(--mute)" stroke-dasharray="2 3" opacity=".6"/>
     <circle cx="${X(E.t)}" cy="${Y(E.v)}" r="9" class="ivestc"><title>Gissning, inte uppmätt</title></circle><text x="${X(E.t)+14}" y="${Y(E.v)+30}" class="ivest">≈${fmt(E.v,key==='weight'?1:0)} ${unit}</text><text x="${X(E.t)+14}" y="${Y(E.v)+48}" class="ivestl">idag, gissning</text>`}
   g+=pts.map(p=>`<g><circle cx="${X(p.t)}" cy="${Y(p.v)}" r="13" fill="${p.by?'var(--reed)':col}"${p.by?' class="ivext"':''}><title>${p.d}: ${fmt(p.v,dec)} ${unit}${p.by?', '+esc(p.by):''}</title></circle><text x="${X(p.t)}" y="${Y(p.v)+5}" text-anchor="middle" class="ivnum">${p.n}</text><text x="${X(p.t)}" y="${Y(p.v)-19}" text-anchor="${p.t===tN&&!E?'end':p.t===t0?'start':'middle'}" class="ivval">${fmt(p.v,key==='weight'?1:0)} ${unit}</text></g>`).join('');
@@ -349,6 +354,8 @@ function openIndView(id){
     const heroX=covX||[...L].reverse().find(x=>side?phOn(x,side):anyPh(x)),hero=covX?cov.id:heroX&&(side?phOn(heroX,side):anyPh(heroX));
     const wN=L.filter(x=>x.c.weight!=null).length,lN=L.filter(x=>x.c.length!=null).length;
     const key=VS.key==='length'&&lN>=2||wN<2&&lN>=2?'length':'weight',unit=key==='weight'?'kg':'cm',gs=growthSvg(L,key,unit),est=gs&&growthEst(L,key);
+    /* Felskriven vikt eller längd (samma regler som i passformuläret). Gram kan rättas med ett tryck. */
+    const odd=L.map((x,k)=>({x,n:k+1,m:weightWarn(x.c.species,x.c.weight,x.c.length),fix:gramFix(x.c.weight)})).filter(o=>o.m&&(o.fix||o.x.c.length>=250));
     const pos=L.map(ivPos),hasPos=pos.some(Boolean),todN=['gryning','dag','skymning','natt'];
     const tod=(x,i)=>{if(!x.c.time||!pos[i])return null;const [h,m]=x.c.time.split(':').map(Number);if(isNaN(h))return null;const r=todAt(h*60+(m||0),sunDay(x.d,pos[i].lat,pos[i].lon));return r==null?null:todN[r]};
     const pat=[['Swim',ivCount(L,x=>spotOf(x.p,x.c))],['Bete',ivCount(L,x=>x.c.bait&&x.c.bait.trim())],['Månad',ivCount(L,x=>IV_MON[+x.d.slice(5,7)-1])],['Tid på dygnet',ivCount(L.map((x,k)=>({x,k})),o=>tod(o.x,o.k))]].filter(r=>r[1].length);
@@ -362,8 +369,9 @@ function openIndView(id){
       ${i.notes?`<p class="ivnotes"><b>Kännetecken:</b> ${esc(i.notes)}</p>`:''}
       <h3 class="wsub">Tillväxt</h3>
       ${gs?`${wN>=2&&lN>=2?`<div class="seg ivseg2"><button type="button" data-ivkey="weight" aria-pressed="${key==='weight'}">Vikt</button><button type="button" data-ivkey="length" aria-pressed="${key==='length'}">Längd</button></div>`:''}
+        ${odd.map(({x,n,m,fix})=>`<div class="wwarn"><span>⚠️ Fångst ${n}: ${esc(m)} Kurvan blir missvisande tills det är rättat.</span>${fix?`<button type="button" class="btn small" data-ivfix="${esc(x.c.id)}">Ändra till ${fmt(fix.w,3)} kg</button>`:''}</div>`).join('')}
         ${est?`<p class="ivestbox">Uppskattad ${key==='weight'?'vikt':'längd'} idag: <b>≈${fmt(est.v,key==='weight'?1:0)} ${unit}</b> <span class="sub">gissning utifrån trendlinjen, inte uppmätt</span></p>`:''}
-        ${gs}<p class="sub">Hel linje och fyllda prickar: uppmätt vid fångsterna, siffran är fångsten nedanför.${L.some(x=>x.ext&&x.c[key]!=null)?' Gröna prickar är andra fiskares fångster.':''}${est?` <b>Streckad linje och ihålig ring: gissning.</b> Den fortsätter från senaste mätningen med lutningen från en rak linje genom alla mätningar (${est.rate>=0?'+':''}${fmt(est.rate,key==='weight'?2:1)} ${unit} per år). Den tar inte hänsyn till säsong (vikten skiftar över året) och blir osäkrare ju längre sedan senaste fångsten.`:''}</p>`
+        ${gs}<p class="sub">Hel linje och fyllda prickar: uppmätt vid fångsterna, siffran är fångsten nedanför.${L.some(x=>x.ext&&x.c[key]!=null)?' Gröna prickar är andra fiskares fångster.':''}${est?` <b>Streckad linje och ihålig ring: gissning.</b> Den fortsätter från senaste mätningen med lutningen från en rak linje genom alla mätningar (${est.rate>=0?'+':''}${fmt(est.rate,key==='weight'?2:1)} ${unit} per år${est.line?', den blå prickade linjen':''}). Den tar inte hänsyn till säsong (vikten skiftar över året) och blir osäkrare ju längre sedan senaste fångsten.`:''}</p>`
         :'<p class="sub">Tillväxtkurvan visas när fisken är vägd eller mätt vid minst två fångster.</p>'}
       <div class="ivfh"><h3 class="wsub">Fångster</h3><button type="button" class="btn small" id="ivExt">+ Annan fiskares fångst</button></div>
       <ol class="ivtl">${L.map((x,n)=>{const pw=n?L.slice(0,n).reverse().find(y=>y.c.weight!=null):null,pl=n?L.slice(0,n).reverse().find(y=>y.c.length!=null):null;
@@ -396,6 +404,8 @@ function openIndView(id){
     const allPh=['V','H',''].flatMap(s=>byS[s]),phOf=new Map(allPh.map(ph=>[ph.id,ph]));
     $('#ivBody').querySelectorAll('.ivhero img[data-photo],.ivstrip img[data-photo],.ivtl .iphs img[data-photo]').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>openPhotoBox(allPh.map(x=>x.id),Math.max(0,allPh.findIndex(x=>x.id===im.dataset.photo)),{parent:d,noRot:true,cover:{ok:pid=>phOf.has(pid),get:()=>indivCover(id)?.id,set:async pid=>{if(pid!==i.cover)delete i.coverCrop;if(pid)i.cover=pid;else delete i.cover;await saveRec(i);draw()},crop:()=>i.coverCrop,setCrop:async(pid,c)=>{i.cover=pid;i.coverCrop=c;await saveRec(i);draw()}},
       cap:pid=>{const ph=phOf.get(pid);return ph?[ph.d,ph.w!=null?fmt(ph.w,3)+' kg':'',ph.side?SIDE_LBL[ph.side]+' sida':'',ph.by?'fångad av '+ph.by:''].filter(Boolean).join(' · '):''}})});
+    $('#ivBody').querySelectorAll('[data-ivfix]').forEach(b=>b.onclick=async()=>{const x=indivCatches(id).find(q=>q.c.id===b.dataset.ivfix),f=x&&gramFix(x.c.weight);if(!f)return;x.c.weight=f.w;
+      if(x.ext)await saveExt(id,x.c);else{x.p.updatedAt=new Date().toISOString();await put('passes',x.p);refresh();autoSync()}toast(`Vikten ändrades till ${fmt(f.w,3)} kg`);exDone()});
     const exDone=()=>{draw();if(ui.tab==='indiv')renderIndivs()};
     $('#ivExt').onclick=()=>openExtCatch(id,null,exDone);
     $('#ivBody').querySelectorAll('[data-ivxed]').forEach(b=>b.onclick=()=>openExtCatch(id,b.dataset.ivxed,exDone));
@@ -447,6 +457,7 @@ function openExtCatch(iid,cid,done){
       <label>Fångad av<input id="xAngler" list="xNames" value="${esc(c.angler||'')}" placeholder="Namn (valfritt)"></label><datalist id="xNames">${names.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
       <label>Datum<input type="date" id="xDate" max="${todayStr()}" value="${esc(c.date||'')}"></label><label>Klockslag<input type="time" id="xTime" value="${esc(c.time||'')}"></label>
       <label>Vikt kg<input id="xWeight" inputmode="decimal" value="${dc(c.weight)}"></label><label>Längd cm<input id="xLength" inputmode="decimal" value="${dc(c.length)}"></label><label>Omkrets cm<input id="xGirth" inputmode="decimal" value="${dc(c.girth)}"></label>
+      <div class="wwarn w" id="xWarn" role="status" hidden></div>
       <label>Swim<input id="xSpot" list="xSpots" value="${esc(c.spot||'')}"></label><datalist id="xSpots">${swimNames(i.water||'').map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
       <label>Bete<input id="xBait" list="baitList" value="${esc(c.bait||'')}"></label>
       <label class="w">Anteckning<textarea id="xNotes" rows="2">${esc(c.notes||'')}</textarea></label>
@@ -454,6 +465,12 @@ function openExtCatch(iid,cid,done){
     </form>
     <div class="row wbtns">${old?'<button type="button" class="btn" id="xDel">Ta bort</button>':''}<button type="button" class="btn" id="xCancel">Avbryt</button><button type="button" class="btn primary" id="xSave">Spara</button></div>`;
   fillBaitList();
+  /* "21 390" ska läsas som 21390, inte som 21 */
+  const xnum=el=>num($('#'+el).value.replace(/\s/g,''));
+  const warn=()=>{const w=xnum('xWeight'),m=weightWarn(i.species,w,xnum('xLength')),f=gramFix(w),el=$('#xWarn');el.hidden=!m;
+    el.innerHTML=m?`<span>⚠️ ${esc(m)}</span>${f?`<button type="button" class="btn small" id="xFix">Ändra till ${fmt(f.w,3)} kg</button>`:''}`:'';
+    if($('#xFix'))$('#xFix').onclick=()=>{$('#xWeight').value=dc(f.w);warn()}};
+  $('#xWeight').oninput=$('#xLength').oninput=warn;warn();
   const phs=()=>{const el=$('#xPhs'),L=cPhotos(c);
     el.innerHTML=L.map(id=>`<div class="xph"><span class="iph"><img data-photo="${esc(id)}" alt=""></span><div class="row"><button type="button" class="btn small" data-xs="${esc(id)}" title="Vilken sida av fisken syns? Tryck för att växla.">${SIDE_LBL[(c.sides||{})[id]||'']}</button><button type="button" class="btn small${(c.boxes||{})[id]?' on':''}" data-xb="${esc(id)}" title="Ruta runt fisken, för fjällmatchningen">▭ Ruta</button><button type="button" class="btn small" data-xr="${esc(id)}" aria-label="Ta bort bild">✕</button></div></div>`).join('')+(L.length?'<p class="sub">Välj sida och dra en ruta runt fisken, så används bilden när du jämför fjällmönstret.</p>':'');
     hydrateImgs(el);
@@ -471,7 +488,7 @@ function openExtCatch(iid,cid,done){
     if(!date){toast('Fyll i datumet, annars går fångsten inte att placera i tillväxtkurvan');$('#xDate').focus();return}
     if(date>todayStr()){toast('Datumet har inte varit än');return}
     c.date=date;for(const [k,el] of [['time','xTime'],['angler','xAngler'],['spot','xSpot'],['bait','xBait'],['notes','xNotes']]){const v=$('#'+el).value.trim();if(v)c[k]=v;else delete c[k]}
-    for(const [k,el,l] of [['weight','xWeight','Vikten'],['length','xLength','Längden'],['girth','xGirth','Omkretsen']]){const t=$('#'+el).value.trim(),v=num(t);if(t&&!(v>0)){toast(l+' måste vara ett tal större än noll');$('#'+el).focus();return}if(v!=null)c[k]=v;else delete c[k]}
+    for(const [k,el,l] of [['weight','xWeight','Vikten'],['length','xLength','Längden'],['girth','xGirth','Omkretsen']]){const t=$('#'+el).value.trim(),v=xnum(el);if(t&&!(v>0)){toast(l+' måste vara ett tal större än noll');$('#'+el).focus();return}if(v!=null)c[k]=v;else delete c[k]}
     saved=true;const keep=new Set(cPhotos(c));await saveExt(iid,c);await drop([...new Set([...added,...(old?cPhotos(old):[])])].filter(x=>!keep.has(x)));
     d.close();toast(old?'Fångsten ändrades':`Fångsten lades till på ${i.name}`);done()};
   $('#xSave').onclick=save;$('#xCancel').onclick=()=>d.close();

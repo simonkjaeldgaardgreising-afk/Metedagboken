@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-23c',punkter:['<b>Tydligare tillväxtkurva</b>: med minst tre mätningar visas trendlinjen genom hela diagrammet, blå och prickad.','<b>Varning för vikt i gram</b>: skriver du till exempel 21390 på en annan fiskares fångst säger appen till, och ett tryck ändrar till 21,39 kg. Samma varning och knapp visas vid kurvan om en vikt redan sparats så.']},
   {id:'2026-12-23b',punkter:['<b>Andra fiskares fångster på en individ</b>: öppna fisken under Individer och tryck <b>+ Annan fiskares fångst</b>. Fyll i datum, vikt, längd, swim, bete och bilder. Fångsten syns med grönt i tillväxtkurvan, historiken och på kartan, och bilden kan användas när du jämför fjällmönstret. Den räknas inte i din statistik, dina rekord eller dina mål.']},
   {id:'2026-12-23a',punkter:['<b>Rätt klocka i vädret</b>: hämtades vädret för ett sommarpass under vintern, eller tvärtom, hamnade det en timme fel, liksom sol upp och ned. Nu räknas sommar- och vintertid rätt. Pass som redan har fel tid hämtas om av sig själva när du ser dem i listan eller öppnar dem.']},
   {id:'2026-12-22c',punkter:['<b>Välj bilden för vattnet</b>: tryck på en miljöbild i vattnet och välj <b>☆ I listan</b>, så visas den bilden i vattenlistan och på kartan. Annars visas den senaste miljöbilden.']},
