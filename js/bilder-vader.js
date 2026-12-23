@@ -443,6 +443,7 @@ function openMark(water,swim,name,onDone,viewOnly){
       :`<div class="row wbtns"><button type="button" class="btn" id="mkEdit">Ändra</button><button type="button" class="btn primary" id="mkCancel">Stäng</button></div>`}`;
     hydrateImgs($('#mkBody'));
     const im=$('#mkBody .mkimg.edit');if(im)im.onclick=e=>{const r=$('#mkImg').getBoundingClientRect();st.x=+((e.clientX-r.left)/r.width*100).toFixed(1);st.y=+((e.clientY-r.top)/r.height*100).toFixed(1);st.x=Math.max(0,Math.min(100,st.x));st.y=Math.max(0,Math.min(100,st.y));draw()};
+    const vi=$('#mkBody .mkimg:not(.edit) img');if(vi){vi.style.cursor='zoom-in';vi.onclick=()=>openPhotoBox([st.photo],0,{parent:d,noRot:true,noCover:true,cap:()=>name})}
     const pick=async inp=>{const f=inp.files[0];inp.value='';if(!f)return;const b=await shrink(f);const id=uid();urlCache.set(id,URL.createObjectURL(b));st.photo=id;st.blob=b;st.x=st.y=null;draw()};
     if($('#mkCam'))$('#mkCam').onchange=e=>pick(e.target);if($('#mkPick'))$('#mkPick').onchange=e=>pick(e.target);
     $('#mkCancel').onclick=()=>d.close();

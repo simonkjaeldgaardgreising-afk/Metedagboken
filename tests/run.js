@@ -497,6 +497,63 @@ const scenarios = {
     await page.goBack(); await W(300); check('bakåt stänger bildvisningen', !(await page.$('.lbx')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Zooma i bilder'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(async () => {
+      const mk = async (id, hue) => { const c = document.createElement('canvas'); c.width = 1800; c.height = 1350; const x = c.getContext('2d');
+        for (let i = 0; i < 18; i++) for (let j = 0; j < 14; j++) { x.fillStyle = `hsl(${hue + i * 6} 45% ${30 + (i + j) % 2 * 25}%)`; x.fillRect(i * 100, j * 100, 100, 100); x.fillStyle = '#fff'; x.font = '30px sans-serif'; x.fillText(i + ',' + j, i * 100 + 20, j * 100 + 60); }
+        await put('photos', { id, blob: await new Promise(r => c.toBlob(r, 'image/jpeg', .9)) }); };
+      await mk('zo-1', 180); await mk('zo-2', 20); const t = new Date().toISOString();
+      await put('passes', { id: 'zp1', date: '2030-05-01', water: 'Zoomsjön', photos: ['zo-1', 'zo-2'], catches: [], createdAt: t, updatedAt: t });
+      await put('passes', { id: 'zm1', kind: 'mask', date: '2030-04-30', water: 'Zoomsjön', items: [], photos: ['zo-1'], createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); render();
+    });
+    const cdp = await ctx.newCDPSession(page);
+    const touch = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x, y, id })) });
+    const drag = async (from, to) => { await touch('touchStart', from); for (let i = 1; i <= 6; i++) await touch('touchMove', from.map((p, n) => [p[0] + (to[n][0] - p[0]) * i / 6, p[1] + (to[n][1] - p[1]) * i / 6])); await touch('touchEnd', []); await W(250); };
+    const tapAt = async (x, y) => { await touch('touchStart', [[x, y]]); await touch('touchEnd', []); };
+    const st = () => page.evaluate(() => { const i = document.querySelector('.lbx-img img'), a = i.parentElement, r = i.getBoundingClientRect(), q = a.getBoundingClientRect(); return { z: +(r.width / i.offsetWidth).toFixed(2), l: Math.round(r.left), t: Math.round(r.top), r: Math.round(r.right), aw: q.width, n: document.querySelector('.lbx-top span').textContent }; });
+    await tab(page, 'pass'); await W(300);
+    await page.click('#list [data-id="zp1"]'); await W(400);
+    await page.click('#viewSheet .gallery img >> nth=0'); await W(400);
+    check('bild i passvyn öppnas i bildrutan', (await st()).z === 1 && (await st()).n === '1 / 2' && !(await page.isVisible('#pbCov')));
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-1-mobil.png' });
+    await drag([[170, 400], [220, 400]], [[95, 400], [295, 400]]);
+    let s = await st(); check('nyp zoomar in', s.z > 3 && s.z < 5, s);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-2-mobil.png' });
+    await drag([[300, 420]], [[180, 420]]);
+    let s2 = await st(); check('dra flyttar bilden utan att bläddra', s2.l < s.l - 60 && s2.n === '1 / 2' && s2.z === s.z, [s, s2]);
+    await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]);
+    s = await st(); check('bilden kan inte dras ur rutan', s.l === 0 && s.r >= s.aw, s);
+    await tapAt(200, 420); await tapAt(200, 420); await W(500);
+    s = await st(); check('dubbeltryck återställer', s.z === 1 && !!(await page.$('.phbox')), s);
+    await tapAt(100, 420); await tapAt(100, 420); await W(500);
+    s = await st(); check('dubbeltryck zoomar in där man trycker', s.z === 3 && Math.abs((100 - s.l) / 390 / 3 - 100 / 390) < .02, s);
+    for (let i = 0; i < 3; i++) await page.click('.zctl [data-z=out]');
+    s = await st(); check('minusknappen zoomar ut', s.z === 1 && await page.isDisabled('.zctl [data-z=out]'), s);
+    await drag([[300, 420]], [[100, 420]]); await W(300);
+    s = await st(); check('svep bläddrar när bilden inte är förstorad', s.n === '2 / 2' && s.z === 1, s);
+    await page.click('.zctl [data-z=in]'); s = await st(); check('plusknappen zoomar in', s.z === 1.5, s);
+    await page.keyboard.press('ArrowLeft'); await W(400); s = await st(); check('ny bild börjar utan zoom', s.n === '1 / 2' && s.z === 1, s);
+    await page.goBack(); await W(400); check('bakåt stänger bara bilden, passet är kvar', !(await page.$('.phbox')) && await page.isVisible('#viewSheet'));
+    await page.setViewportSize({ width: 1280, height: 850 });
+    await page.click('#viewSheet .gallery img >> nth=0'); await W(400);
+    await page.mouse.move(500, 300); await page.mouse.wheel(0, -500); await W(150);
+    s = await st(); check('mushjulet zoomar', s.z > 2.5 && s.z < 3, s);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-dator.png' });
+    await page.mouse.down(); await page.mouse.move(650, 380, { steps: 5 }); await page.mouse.up(); await W(150);
+    s2 = await st(); check('dra med musen flyttar bilden', s2.l - s.l === 150 && !!(await page.$('.phbox')), [s, s2]);
+    await page.keyboard.press('0'); check('tangenten 0 återställer', (await st()).z === 1);
+    await page.mouse.click(20, 400); await W(400); check('klick bredvid bilden stänger', !(await page.$('.phbox')));
+    await page.goBack(); await W(400);
+    await page.evaluate(() => openMaskView('zm1')); await W(400); await page.click('#viewSheet .gallery img'); await W(400);
+    check('mäskningens bild går att zooma', !!(await page.$('.phbox .zctl'))); await page.keyboard.press('Escape'); await W(300); await page.goBack(); await W(300);
+    await tab(page, 'album'); await W(300); await page.click('.tile'); await W(400);
+    await page.mouse.dblclick(640, 400); await W(200); check('dubbelklick zoomar i albumet', (await st()).z === 3, await st());
+    await page.goBack(); await W(300); check('bakåt stänger albumbilden', !(await page.$('.lbx')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Beten städas'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'stats'); await page.click('#baitClean'); await W(300);

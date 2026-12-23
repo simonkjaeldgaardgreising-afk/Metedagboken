@@ -100,7 +100,7 @@ function navPush(d){
   NAV.splice(NI+1);NAV.push(d);NI=NAV.length-1;history.pushState({fd:NI},'');
 }
 function navBack(fallback){if(NI>0)history.back();else (fallback||closeSheets)()}
-function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.lightbox,.mergebar').forEach(x=>x.remove());closeSheets()}
+function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.mergebar').forEach(x=>x.remove());closeSheets()}
 function navRestore(d){
   navRestoring=true;
   try{

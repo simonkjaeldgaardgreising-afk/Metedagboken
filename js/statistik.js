@@ -703,9 +703,7 @@ function openAlbumView(start){
   box.querySelector('#lbxClose').onclick=close;
   box.querySelector('#lbxShare').onclick=()=>{const it=albumList[i];if(it.c&&it.p)openCatchCard(it.p.id,it.c.id,it.id)};
   box.querySelector('#lbxOpen').onclick=()=>{const it=albumList[i];close(true);it.m?openMaskView(it.m.id):openView(it.p.id)};
-  let x0=null;const area=box.querySelector('.lbx-img');
-  area.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-  area.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null});
+  zoomArea(box.querySelector('.lbx-img'),go);
   show();
 }
 
