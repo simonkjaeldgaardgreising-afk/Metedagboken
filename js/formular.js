@@ -379,7 +379,7 @@ function openView(id,back,hl){
   {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!seaFor(q.water,q.spot)&&navigator.onLine!==false)seaHint(q).then(h=>{const el=$('#seaHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvSeaLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&!q.sea&&!q.pbOnly&&seaFor(q.water,q.spot)&&navigator.onLine!==false)fillPassSea(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.sea&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&stationFor(q.water,q.spot)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
-  {const q=passes.find(x=>x.id===id);if(q&&q.weather&&!q.weather.pre&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
+  {const q=passes.find(x=>x.id===id);if(q&&q.weather&&(!q.weather.pre||wxOldDst(q))&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
 }
 /* Finns en SMHI-station för vattenföring inom 4 km från vattnet är det troligen ett rinnande vatten */
 async function flowHint(p){const pos=waterPos(p.water,p.spot);if(!pos)return '';const st=await smhiStationList();
@@ -959,7 +959,7 @@ async function save(){
   for(const m of p.moves||[])if(E.mvPins?.[m.id])await setSwimPos(p.water,m.spot,E.mvPins[m.id]);
   if(p.events)p.events=p.events.filter(e=>!e.catch||p.catches.some(c=>c.id===e.catch)||e.type!=='fish');delete p.live;
   p.moon=moon(p.date);
-  if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
+  if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p)||wxOldDst(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
   if(p.lat==null)p.weather=null;
   if(p.cover&&!photoIds(p).includes(p.cover))delete p.cover;
   const used=new Set(blobIds(p));

@@ -117,7 +117,7 @@ function renderPrognos(){
   const key=ui.pWater+'|'+(+ref.lat).toFixed(2)+'|'+(+ref.lon).toFixed(2)+'|'+todayStr();
   const cached=fcCache.get(key);
   if(!cached){el.innerHTML='<p class="sub">Hämtar väderprognos…</p>';
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${(+ref.lat).toFixed(4)}&longitude=${(+ref.lon).toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=1&forecast_days=7&timezone=auto&wind_speed_unit=ms`).then(r=>r.json()).then(j=>{if(!j.hourly)throw new Error(j.reason||'Inget svar');fcCache.set(key,j);if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${(+ref.lat).toFixed(4)}&longitude=${(+ref.lon).toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=1&forecast_days=7&timezone=auto&wind_speed_unit=ms`).then(r=>r.json()).then(j=>{if(!j.hourly)throw new Error(j.reason||'Inget svar');fcCache.set(key,localTimes(j));if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
     return}
   drawPrognos(el,cached);
 }

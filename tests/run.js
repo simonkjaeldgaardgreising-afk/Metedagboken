@@ -687,6 +687,35 @@ const scenarios = {
     check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Vädret följer sommar- och vintertid'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
+    // Som Open-Meteo: fast förskjutning för hela svaret (den som gäller nu), temperaturen är UTC-timmen
+    const now = new Date(), off = await page.evaluate(() => -new Date().getTimezoneOffset() * 60);
+    await ctx.route(/(archive-)?api\.open-meteo\.com/, r => { const u = new URL(r.request().url()), s = u.searchParams.get('start_date'), e = u.searchParams.get('end_date');
+      const time = [], T = [], days = []; for (let d = Date.parse(s + 'T00:00Z'); d <= Date.parse(e + 'T00:00Z'); d += 864e5) { days.push(new Date(d).toISOString().slice(0, 10));
+        for (let h = 0; h < 24; h++) { const t = d + h * 36e5; time.push(new Date(t).toISOString().slice(0, 16)); T.push(new Date(t - off * 1000).getUTCHours()); } }
+      const sun = z => days.map(d => new Date(Date.parse(d + 'T' + z + 'Z') + off * 1000).toISOString().slice(0, 16)), c = v => time.map(() => v);
+      r.fulfill({ json: { timezone: 'Europe/Stockholm', utc_offset_seconds: off, hourly: { time, temperature_2m: T, relative_humidity_2m: c(80), pressure_msl: c(1010), wind_speed_10m: c(3), wind_gusts_10m: c(5), wind_direction_10m: c(200), cloud_cover: c(50), precipitation: c(1), weather_code: c(3) },
+        daily: { time: days, sunrise: sun('02:53'), sunset: sun('19:02') } } }); });
+    const wx = (date, start, end, dateEnd) => page.evaluate(p => fetchWeather(p), { date, start, end, dateEnd, lat: 59.45, lon: 16.8 });
+    const y = now.getFullYear() - 1, so = await wx(y + '-08-08', '06:00', '10:00'), vi = await wx(y + '-01-15', '19:00', '23:00');
+    const at = (w, h) => w.series.temp[w.series.time.findIndex(t => t.endsWith('T' + h))];
+    check('sommarpass: 06:00 svensk tid är 04 UTC', at(so, '06:00') === 4 && so.sunrise === '04:53' && so.sunset === '21:02', [at(so, '06:00'), so.sunrise, so.sunset]);
+    check('vinterpass: 23:00 svensk tid är 22 UTC', at(vi, '23:00') === 22 && vi.sunrise === '03:53', [at(vi, '23:00'), vi.sunrise]);
+    check('dagarna före är hela dygn', [so, vi].every(w => w.pre.length === 3 && w.pre.every(d => d.precip === 24)), [so.pre.map(d => d.precip), vi.pre.map(d => d.precip)]);
+    const pol = await page.evaluate(() => localTimes({ timezone: 'Europe/Stockholm', utc_offset_seconds: 3600, hourly: { time: ['2026-06-20T00:00'] }, daily: { sunrise: ['2026-06-20T00:00'], sunset: ['2026-06-21T00:00'] } }).daily);
+    check('midnattssol lämnas orörd', pol.sunrise[0] === '2026-06-20T00:00' && pol.sunset[0] === '2026-06-21T00:00', pol);
+    const ok = await wx('2025-10-25', '20:00', '08:00', '2025-10-26'), mr = await wx('2025-03-29', '20:00', '08:00', '2025-03-30');
+    check('natten i oktober: inga dubbla timmar, all nederbörd med', new Set(ok.series.time).size === ok.series.time.length && ok.precip === 14 && at(ok, '08:00') === 7, [ok.precip, at(ok, '08:00')]);
+    check('natten i mars: timmen 02 finns inte', !mr.series.time.includes('2025-03-30T02:00') && mr.precip === 12 && at(mr, '08:00') === 6, [mr.precip, at(mr, '08:00')]);
+    // sparat väder från fel halvår hämtas om när kortet visas, övrigt lämnas i fred
+    await page.evaluate(async w => { const mk = (id, date, f) => ({ id, date, start: '06:00', end: '10:00', water: 'Testsjön', lat: 59.45, lon: 16.8, photos: [], catches: [], updatedAt: f, weather: { ...w, dst: undefined, temp: 99, fetchedAt: f } });
+      for (const p of [mk('fel', '2025-08-08', '2025-12-10T12:00:00Z'), mk('ratt', '2025-08-07', '2025-08-09T12:00:00Z')]) { p.weather.key = wxKey(p); await put('passes', p); } all = await getAll('passes'); refresh(); }, so);
+    await tab(page, 'pass'); for (const id of ['ratt', 'fel']) { await page.$eval(`.card[data-id=${id}]`, e => e.scrollIntoView()); await W(1000); }
+    const s = await page.evaluate(() => Object.fromEntries(passes.map(p => [p.id, p.weather && [p.weather.temp, p.weather.dst || 0]])));
+    check('gammalt fel rättas, rätt väder rörs inte', s.fel[0] === 6 && s.fel[1] === 1 && s.ratt[0] === 99, s);
+    await ctx.close();
+  },
   async 'Väderrutan: sol, måne, väder och fiskar'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
     // astronomi: fullmåne 24 dec 2026 01:28 UTC, nymåne 9 dec 00:52 UTC; solnedgång jämförs med sunDay

@@ -285,7 +285,7 @@ function waterPos(w,spot){const s=spot?findSwim(w,spot):null;if(s&&s.lat!=null)r
   const p=passes.filter(x=>normS(x.water)===normS(w)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(p)return {lat:+p.lat,lon:+p.lon};return waterCenter(w)}
 async function recentPre(w,spot){const pos=waterPos(w,spot);if(!pos)return null;const key=pos.lat.toFixed(2)+'|'+pos.lon.toFixed(2)+'|'+todayStr();
   if(!recentCache.has(key)){const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${pos.lat.toFixed(4)}&longitude=${pos.lon.toFixed(4)}&hourly=${HOURLY}&past_days=3&forecast_days=1&timezone=auto&wind_speed_unit=ms`);
-    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');recentCache.set(key,preFromHourly(j.hourly,todayStr()))}
+    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');recentCache.set(key,preFromHourly(localTimes(j).hourly,todayStr()))}
   return recentCache.get(key)}
 async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return}
   if(!waterPos(w,spot)){el.innerHTML=`<p class="sub">Vädret de senaste dagarna visas när vattnet har en position.</p>`;return}

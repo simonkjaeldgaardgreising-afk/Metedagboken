@@ -388,8 +388,8 @@ function drawSpark(box,p){
   const s=p.weather&&p.weather.series;
   if(!s){box.innerHTML='';return}
   if(!sparkHas(p,m)){box.innerHTML=`<p class="sub sparkmiss">${esc(def.name)} hämtas…</p>`;wxBackfill(p,box);return}
-  /* vädret hämtades för andra tider eller en annan plats (t.ex. tider ifyllda i Pass utan tider): hämta om i bakgrunden */
-  if(p.weather.key&&p.lat!=null&&p.weather.key!==wxKey(p))wxBackfill(p,box);
+  /* vädret hämtades för andra tider eller en annan plats (t.ex. tider ifyllda i Pass utan tider), eller ligger en timme fel (wxOldDst): hämta om i bakgrunden */
+  if(p.lat!=null&&(p.weather.key&&p.weather.key!==wxKey(p)||wxOldDst(p)))wxBackfill(p,box);
   skyChart(box,p,{key:m});
 }
 /* Pass med väder från före version 2026-12-02h har bara tryck och temperatur sparat.

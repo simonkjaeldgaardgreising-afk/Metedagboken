@@ -131,9 +131,29 @@ function passWindow(p){
   if(!multi&&p.end&&eh<sh)endDate=addDays(p.date,1);
   return {from:p.date+'T'+pad2(sh)+':00',to:endDate+'T'+pad2(eh)+':00',endDate};
 }
+/* Open-Meteo räknar alla datum med den tidszon som gäller den dag man frågar (utc_offset_seconds). Ett sommarpass som hämtas
+   på vintern hamnar därför en timme fel. Här räknas varje tid om till platsens klocka den dagen, med sommar- och vintertid. */
+function localTimes(j){
+  const h=j&&j.hourly,off=j&&j.utc_offset_seconds;
+  if(!h||!h.time||!j.timezone||off==null)return j;
+  let f;try{f=new Intl.DateTimeFormat('sv-SE',{timeZone:j.timezone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}catch{return j}
+  const conv=s=>{const t=Date.parse(s+'Z');return isNaN(t)?s:f.format(t-off*1000).replace(' ','T')};
+  /* natten då klockan ställs tillbaka finns timmen 02 två gånger: den första behålls, nederbörden läggs ihop */
+  const time=[],at=[];h.time.forEach((t,i)=>{const c=conv(t);if(c===time[time.length-1]){if(h.precipitation)h.precipitation[at[at.length-1]]+=h.precipitation[i]||0}else{time.push(c);at.push(i)}});
+  for(const k in h)if(k!=='time'&&Array.isArray(h[k]))h[k]=at.map(i=>h[k][i]);
+  h.time=time;
+  /* midnattssol och polarnatt anges som 00:00 både upp och ned, det är inga klockslag */
+  const {sunrise:up,sunset:ned}=j.daily||{};
+  if(up&&ned)up.forEach((s,i)=>{if(!s||!ned[i]||s.endsWith('T00:00')&&ned[i].endsWith('T00:00'))return;up[i]=conv(s);ned[i]=conv(ned[i])});
+  return j;
+}
+/* true om vädret hämtades före rättningen (saknar dst) och under den andra halvan av året, alltså ligger en timme fel */
+const tzOff=t=>new Date(t).getTimezoneOffset();
+const wxOldDst=p=>{const w=p.weather;return !!(w&&!w.dst&&w.fetchedAt&&!p.sample&&tzOff(w.fetchedAt)!==tzOff(p.date+'T12:00'))};
 async function fetchWeather(p){
   const lat=+p.lat,lon=+p.lon,date=p.date,pw=passWindow(p);
-  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3)}&end_date=${pw.endDate}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
+  const x=tzOff(date+'T12:00')!==tzOff(Date.now())||tzOff(pw.endDate+'T12:00')!==tzOff(Date.now())?1:0; /* en dag extra i var ände, så att timmen som flyttas finns med */
+  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3-x)}&end_date=${addDays(pw.endDate,x)}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
   const age=(new Date(todayStr())-new Date(date))/864e5;
   const fc='https://api.open-meteo.com/v1/forecast?'+qs, ar='https://archive-api.open-meteo.com/v1/archive?'+qs;
   const order=age<0?[fc]:age<60?[fc,ar]:[ar,fc];
@@ -142,8 +162,8 @@ async function fetchWeather(p){
     try{
       const r=await fetch(u);const j=await r.json();
       if(!r.ok||j.error)throw new Error(j.reason||('HTTP '+r.status));
-      const w=summarize(j,p);
-      if(w)return {...w,source:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo',fetchedAt:new Date().toISOString(),key:wxKey(p)};
+      const w=summarize(localTimes(j),p);
+      if(w)return {...w,source:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo',fetchedAt:new Date().toISOString(),key:wxKey(p),dst:1};
       lastErr=new Error('Inga värden för den tiden');
     }catch(e){lastErr=e}
   }

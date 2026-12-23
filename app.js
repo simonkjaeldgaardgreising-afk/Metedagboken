@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-23a',punkter:['<b>Rätt klocka i vädret</b>: hämtades vädret för ett sommarpass under vintern, eller tvärtom, hamnade det en timme fel, liksom sol upp och ned. Nu räknas sommar- och vintertid rätt. Pass som redan har fel tid hämtas om av sig själva när du ser dem i listan eller öppnar dem.']},
   {id:'2026-12-22c',punkter:['<b>Välj bilden för vattnet</b>: tryck på en miljöbild i vattnet och välj <b>☆ I listan</b>, så visas den bilden i vattenlistan och på kartan. Annars visas den senaste miljöbilden.']},
   {id:'2026-12-22b',punkter:['<b>Hitta miljöbilder</b>: i ett vatten under Vattendrag visar knappen <b>🔍 Hitta miljöbilder</b> alla passbilder därifrån som inte hör till någon fisk. Tryck på de som visar vattnet, välj gärna swim och spara.']},
   {id:'2026-12-22a',punkter:['<b>Finare steg i djupkartan</b>: välj hur tätt djupsiffrorna på kurvorna ska stå, ner till 10 cm, och hur stora grupperna under <b>Djup där fisken togs</b> ska vara. I grunda vatten (högst 4 m skillnad i djup) är båda 50 cm från början i stället för 1 m. Siffror som skulle hamna på varandra göms tills du zoomar in.']},
