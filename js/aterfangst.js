@@ -1,7 +1,7 @@
 /* Metedagboken – Sök återfångster med fjällmatchning (SIFT), helt i webbläsaren och gratis.
    Varje fiskbild får en ruta runt fisken (c.boxes[bild]=[x0,y0,x1,y1], andelar 0–1) och en sida (c.sides).
-   Fjällpunkterna räknas i js/fjall-worker.js (js/fjall.js) och sparas lokalt i lagret meta ('fj2:'), likaså
-   resultatet per bildpar ('fjp2:'). Inget skickas någonstans. Svaren (Samma fisk/Inte samma) sparas i
+   Fjällpunkterna räknas i js/fjall-worker.js (js/fjall.js) och sparas lokalt i lagret meta ('fj2:', finare 'fj3:'), likaså
+   resultatet per bildpar ('fjp2:', finare 'fjp3:'). Inget skickas någonstans. Svaren (Samma fisk/Inte samma) sparas i
    posten settings-fjall {no:[fångstpar], log:[[punkter,1|0,brusnivå]]} och synkas, och styr de egna gränserna.
    Gränserna räknas mot sökningens brusnivå (medianen av alla jämförda bildpar), eftersom olika arter och
    bilder ger olika många punkter: gäddor (fläckar) får lägre poäng än gräskarpar (fjäll). */
@@ -59,35 +59,49 @@ function fjWaters(){const m=new Map();
 /* Bilden ur lagret, eller ur det öppna formuläret om den inte är sparad än */
 const fjBlobRec=async id=>(await getOne('photos',id).catch(()=>null))||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);
 const fjKey=(id,b)=>'fj2:'+id+':'+b.map(v=>(+v).toFixed(3)).join(',');
-/* Fjällpunkter för en bild inom rutan (från lagret om de redan är uträknade) */
+/* Två uträkningar per bild: rutan skalad till 1200 px bredd och finare, 1800 px. Poängen är medelvärdet: enbart 1800 ger
+   fler säkra gräskarpar men sämre gäddor (mätt 2026-12-23). Höga rutor får lägre bredd så att minnet i telefonen räcker. */
+const FJ_FINE=1800,FJ_MAXPX=1200*2400;
+/* Fjällpunkter för en bild inom rutan (från lagret om de redan är uträknade): {f, f2 (finare, eller null), key} */
 async function fjFeat(id,b){
-  const k=fjKey(id,b),c=await getOne('meta',k).catch(()=>null);if(c&&c.v)return c.v;
+  const key=fjKey(id,b),f=await fjFeatAt(id,b,1200,key);if(!f)return null;
+  return {f,f2:await fjFeatAt(id,b,FJ_FINE,'fj3:'+key.slice(4)),key};
+}
+async function fjFeatAt(id,b,W,k){
+  const c=await getOne('meta',k).catch(()=>null);if(c&&c.v)return c.v;
   const rec=await fjBlobRec(id);if(!rec||!rec.blob)return null;
   const bm=await createImageBitmap(rec.blob),sx=b[0]*bm.width,sy=b[1]*bm.height,sw=(b[2]-b[0])*bm.width,sh=(b[3]-b[1])*bm.height;
-  if(sw<20||sh<20){bm.close&&bm.close();return null}
-  const W=1200,H=Math.max(16,Math.min(2400,Math.round(sh*W/sw))),cv=document.createElement('canvas');cv.width=W;cv.height=H;
+  if(W>1200)W=Math.min(W,Math.floor(Math.sqrt(FJ_MAXPX*sw/sh)));
+  if(sw<20||sh<20||W<1200){bm.close&&bm.close();return null}
+  const H=Math.max(16,Math.min(2400,Math.round(sh*W/sw))),cv=document.createElement('canvas');cv.width=W;cv.height=H;
   const x=cv.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(bm,sx,sy,sw,sh,0,0,W,H);bm.close&&bm.close();
   const px=x.getImageData(0,0,W,H).data,g=new Uint8Array(W*H);
   for(let i=0,j=0;i<g.length;i++,j+=4)g[i]=Math.round(.299*px[j]+.587*px[j+1]+.114*px[j+2]);
   const {f}=await fjRun({t:'feat',gray:g,w:W,h:H},[g.buffer]);
   await put('meta',{k,v:f}).catch(()=>{});return f;
 }
+/* Jämför två bilder (svar från fjFeat): {s: poäng, pr: punktpar [xa,ya,xb,yb] från den uträkning som gav flest} */
+async function fjPair(A,B){
+  const one=async(fa,fb,ka,kb,pre)=>{const pk=pre+[ka,kb].sort().join('|');let r=(await getOne('meta',pk).catch(()=>null))?.v;
+    if(!r){const m=await fjRun({t:'match',a:fa,b:fb});r={a:ka,s:m.score,pr:m.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
+    return {s:r.s,pr:r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]])}};
+  const r=await one(A.f,B.f,A.key,B.key,'fjp2:');if(!A.f2||!B.f2)return r;
+  const q=await one(A.f2,B.f2,'fj3:'+A.key.slice(4),'fj3:'+B.key.slice(4),'fjp3:');
+  return {s:Math.round((r.s+q.s)/2),pr:q.s>r.s?q.pr:r.pr};
+}
 
 /* Jämför alla bilder (samma sida, olika fångster) och ge fångstpar med bästa bildparet */
 async function fjSearch(S,prog){
   const E0=fjEntries(S.w,S.sp).filter(e=>e.side&&e.box),F=new Map();let n=0;
   prog(`Räknar fjällpunkter, bild 0 av ${E0.length}…`);
-  await fjMap(E0,async e=>{const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)});prog(`Räknar fjällpunkter, bild ${++n} av ${E0.length}…`)},S);
+  await fjMap(E0,async e=>{const f=await fjFeat(e.id,e.box);if(f&&f.f.n>=8)F.set(e.id,f);prog(`Räknar fjällpunkter, bild ${++n} av ${E0.length}…`)},S);
   const no=new Set(fjSet().no||[]),jobs=[];
   for(let i=0;i<E0.length;i++)for(let j=i+1;j<E0.length;j++){const a=E0[i],b=E0[j];
     if(a.side!==b.side||a.c===b.c||!F.has(a.id)||!F.has(b.id))continue;
     if(a.c.indiv&&a.c.indiv===b.c.indiv)continue;if(no.has(fjPairKey(a.c.id,b.c.id)))continue;jobs.push([a,b])}
   const best=new Map(),scores=[];let m=0;
   await fjMap(jobs,async([a,b])=>{
-    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');
-    let r=(await getOne('meta',pk).catch(()=>null))?.v;
-    if(!r){const x=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:x.score,pr:x.pairs.map(q=>q.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
-    scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]),ck=fjPairKey(a.c.id,b.c.id),o=best.get(ck);
+    const r=await fjPair(F.get(a.id),F.get(b.id));scores.push(r.s);const pr=r.pr,ck=fjPairKey(a.c.id,b.c.id),o=best.get(ck);
     const it={a,b,s:r.s,pr};
     if(!o){best.set(ck,{...it,sides:{[a.side]:it}})}
     else{const q=o.sides[a.side];if(!q||r.s>q.s)o.sides[a.side]=it;if(r.s>o.s)Object.assign(o,it)}
@@ -245,13 +259,11 @@ const fjMarked=x=>fjMine(x.c).filter(e=>e.side&&e.box).map(e=>({...e,p:x.p}));
 async function fjIndScores(c,groups,prog,S){
   const mine=fjMine(c).filter(e=>e.side&&e.box),cand=groups.map(x=>({id:x.id,E:x.E.filter(e=>mine.some(m=>m.side===e.side))})).filter(x=>x.E.length);
   const pics=[...mine,...cand.flatMap(x=>x.E)],F=new Map();let n=0,m=0;
-  await fjMap(pics,async e=>{if(!F.has(e.id)){const f=await fjFeat(e.id,e.box);if(f&&f.n>=8)F.set(e.id,{f,key:fjKey(e.id,e.box)})}prog(++n,pics.length,'bild')},S);
+  await fjMap(pics,async e=>{if(!F.has(e.id)){const f=await fjFeat(e.id,e.box);if(f&&f.f.n>=8)F.set(e.id,f)}prog(++n,pics.length,'bild')},S);
   const res={},scores=[],jobs=[];
   for(const x of cand)for(const a of mine)for(const b of x.E)if(a.side===b.side&&F.has(a.id)&&F.has(b.id))jobs.push([x.id,a,b]);
   await fjMap(jobs,async([id,a,b])=>{
-    const ka=F.get(a.id).key,kb=F.get(b.id).key,pk='fjp2:'+[ka,kb].sort().join('|');let r=(await getOne('meta',pk).catch(()=>null))?.v;
-    if(!r){const q=await fjRun({t:'match',a:F.get(a.id).f,b:F.get(b.id).f});r={a:ka,s:q.score,pr:q.pairs.map(z=>z.map(v=>Math.round(v*1e4)/1e4))};await put('meta',{k:pk,v:r}).catch(()=>{})}
-    scores.push(r.s);const pr=r.a===ka?r.pr:r.pr.map(q=>[q[2],q[3],q[0],q[1]]);if(!res[id]||r.s>res[id].s)res[id]={a,b,s:r.s,pr};
+    const r=await fjPair(F.get(a.id),F.get(b.id)),pr=r.pr;scores.push(r.s);if(!res[id]||r.s>res[id].s)res[id]={a,b,s:r.s,pr};
     prog(++m,jobs.length,'par')},S);
   const base=fjBase(scores),lim=fjLimits(base);
   for(const id in res){const r=res[id];r.lvl=r.s>=lim.strong?'stark':r.s>=lim.maybe?'mojlig':'ingen'}

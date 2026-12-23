@@ -1280,7 +1280,8 @@ const scenarios = {
     check('samma fisk hittas som stark träff', items.length >= 1 && items[0].includes('Stark') && items[0].includes('2020-05-10') && items[0].includes('2022-06-24'), items);
     check('olika fiskar visas inte', items.length === 1, items);
     check('bilderna ritas med linjer', await page.$eval('.fjcv', c => c.width > 300 && c.height === 260));
-    const cached = (await idbAll(page, 'meta')).filter(m => /^fj2:|^fjp2:/.test(m.k)).length;
+    const cached = (await idbAll(page, 'meta')).filter(m => /^fj2:|^fjp2:/.test(m.k)).length, fine = (await idbAll(page, 'meta')).filter(m => /^fj3:|^fjp3:/.test(m.k)).length;
+    check('finare uträkning för varje bild och par', fine === cached && fine > 0, [cached, fine]);
     check('fjällpunkter och par sparas lokalt', cached >= 4 + 3, cached);
     if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/aterfangst-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(800); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/aterfangst-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(500); }
     await page.click('[data-fjyes]'); await page.fill('[data-fjname]', 'Stora gräsen'); await page.click('[data-fjnew]'); await W(600);
