@@ -173,7 +173,7 @@ function openCompare(left,right,o={}){
 /* ---------- AI-identifiering med Claude (frivillig, användarens egen nyckel) ---------- */
 /* Nyckeln sparas bara på den här enheten och skickas bara till Anthropic. Den synkas aldrig. */
 const claudeKey=()=>ls.get('fd_claude_key')||'';
-const AI_MODEL='claude-opus-5-5';
+const AI_MODEL='claude-opus-5-6';
 let anthropicMod=null;
 async function anthropicClient(){
   if(!anthropicMod){try{anthropicMod=(await import(new URL('anthropic-sdk-1.8.0.js',document.baseURI).href)).default}catch(e){throw new Error(navigator.onLine?'AI-biblioteket saknas på webbplatsen. Filen anthropic-sdk-1.8.0.js behöver laddas upp tillsammans med de andra filerna.':'Du är offline. AI-jämförelsen kräver nät.')}}
@@ -237,7 +237,9 @@ async function aiRequest({system,content,schema,effort,max}){
     throw e;
   }
   if(r.stop_reason==='refusal')throw new Error('Claude avböjde att göra jämförelsen.');
-  const txt=(r.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('');
+  /* Svaret följde inte schemat: det kan vara avklippt och ska inte användas. Inget nytt försök av sig självt, varje anrop kostar. */
+  if(r.stop_reason==='schema_enforcement_failed')throw new Error('Claude gav inget användbart svar den här gången. Försöket kan ändå ha kostat lite. Försök igen.');
+  const txt=(r.content||[]).filter(b=>b.type==='text').at(-1)?.text||'';
   let j;try{j=JSON.parse(txt)}catch{throw new Error('Kunde inte läsa svaret från Claude. Försök igen.')}
   const u=r.usage||{},usd=((u.input_tokens||0)+(u.cache_creation_input_tokens||0))*4e-6+(u.cache_read_input_tokens||0)*2e-7+(u.output_tokens||0)*2e-5;
   return {j,usd,tokens:(u.input_tokens||0)+(u.output_tokens||0)};

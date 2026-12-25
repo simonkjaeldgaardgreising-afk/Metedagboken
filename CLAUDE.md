@@ -62,7 +62,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-25i på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-25j på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

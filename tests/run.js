@@ -1319,11 +1319,12 @@ const scenarios = {
     await ctx.route(/api\.anthropic\.com/, async r => {
       if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
       const bd = JSON.parse(r.request().postData());
-      if (bd.output_config?.format?.schema?.properties?.sides) return r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify({ sides: [{ image: 'B1', side: 'V' }] }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400, output_tokens: 20 } }) });
+      if (bd.output_config?.format?.schema?.properties?.sides) return r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: JSON.stringify({ sides: [{ image: 'B1', side: 'V' }] }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400, output_tokens: 20 } }) });
       ai.calls.push({ headers: r.request().headers(), body: bd });
       if (ai.status !== 200) return r.fulfill({ status: ai.status, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ type: 'error', error: { type: 'authentication_error', message: 'invalid x-api-key' } }) });
+      if (ai.cut) return r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'msg_cut', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: '{"summary":"K1' }], stop_reason: 'schema_enforcement_failed', stop_sequence: null, usage: { input_tokens: 12000, output_tokens: 1500 } }) });
       const out = { summary: 'K1 är troligen samma fisk.', photoAdvice: 'Fota hela sidan rakt från sidan.', matches: [{ candidate: 'K1', score: 92, verdict: 'samma', reasons: ['Tre stora fjäll vid ryggfenans bas'], regions: [{ note: 'Fjällraden vid ryggfenan', query: { x: 10, y: 10, w: 20, h: 20 }, candidate: { x: 12, y: 11, w: 20, h: 20 } }] }] };
-      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 12000, output_tokens: 1500 } }) });
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 12000, output_tokens: 1500 } }) });
     });
     const fish = async (date, weight) => {
       await page.click('#newBtn'); await page.fill('#e_water', 'Karpsjön'); await page.fill('#e_spot', 'Udden'); await page.fill('#e_date', date);
@@ -1394,13 +1395,17 @@ const scenarios = {
     check('kostnad visas', (await page.textContent('#aiStatus')).includes('kr'));
     const call = ai.calls.find(x => x.body.output_config?.format?.schema?.properties?.matches) || { headers: {}, body: {} };
     const imgs = (call.body.messages?.[0]?.content || []).filter(x => x.type === 'image').length;
-    check('anrop till Claude med bilder', call.body.model === 'claude-opus-5-5' && imgs === 3, { model: call.body.model, imgs });
+    check('anrop till Claude med bilder', call.body.model === 'claude-opus-5-6' && imgs === 3, { model: call.body.model, imgs });
     check('egen nyckel och webbläsarläge', (call.headers['x-api-key'] === 'sk-ant-test-123' || call.headers['authorization'] === 'Bearer sk-ant-test-123') && call.headers['anthropic-dangerous-direct-browser-access'] === 'true', Object.fromEntries(Object.entries(call.headers).filter(([k]) => /api-key|anthropic|auth/.test(k))));
     check('strukturerat svar och reserv', call.body.output_config?.format?.type === 'json_schema' && call.body.fallbacks === 'default' && (call.headers['anthropic-beta'] || '').includes('server-side-fallback-2026-07-01'));
     check('kännetecknen skickas med', JSON.stringify(call.body).includes('Tre stora fjäll vid ryggfenan'));
     await page.click('[data-icmp]'); await W(300);
     check('AI:ns områden ritas i jämförelsen', (await page.$$('#cmpDlg .creg')).length === 2);
     await page.click('#cclose'); await page.click('#indClose');
+    ai.cut = true; const before = ai.calls.length; await page.click('[data-indpick]'); await page.click('#indAI'); await W(2500);
+    check('avbrutet svar ger begripligt fel', (await page.textContent('#aiStatus')).includes('inget användbart svar') && !(await page.$('.aires')), await page.textContent('#aiStatus'));
+    check('avbrutet svar skickas inte om av sig självt', ai.calls.length === before + 1, ai.calls.length - before);
+    await page.click('#indClose'); ai.cut = false;
     ai.status = 401; await page.click('[data-indpick]'); await page.click('#indAI'); await W(2500);
     check('fel nyckel ger begripligt fel', (await page.textContent('#aiStatus')).includes('godkände inte nyckeln'), await page.textContent('#aiStatus'));
     await page.click('#indClose'); await page.click('#editSheet [data-close]'); await W(300);
@@ -1895,7 +1900,7 @@ const scenarios = {
       if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
       calls.push(JSON.parse(r.request().postData()));
       const out = { summary: 'K1 ser ut att vara samma fisk.', photoAdvice: '', matches: [{ candidate: 'K1', score: 88, verdict: 'samma', reasons: ['Samma fjällrad längs ryggen'], regions: [] }, { candidate: 'K2', score: 12, verdict: 'olik', reasons: ['Annan fjällbild'], regions: [] }] };
-      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 9000, output_tokens: 900 } }) });
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: JSON.stringify(out) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 9000, output_tokens: 900 } }) });
     });
     const fish = async (date, weight, name) => {
       await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', date);
@@ -1939,7 +1944,7 @@ const scenarios = {
       const bd = JSON.parse(r.request().postData()); calls.push(bd);
       const labels = bd.messages[0].content.filter(x => x.type === 'text' && /^B\d+:$/.test(x.text)).map(x => x.text.slice(0, -1));
       const sides = labels.map((l, n) => ({ image: l, side: n % 3 === 2 ? 'okand' : (n % 2 ? 'H' : 'V') }));
-      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify({ sides }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400 * labels.length, output_tokens: 30 } }) });
+      r.fulfill({ status: 200, headers: { ...cors, 'content-type': 'application/json' }, body: JSON.stringify({ id: 's', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: JSON.stringify({ sides }) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 400 * labels.length, output_tokens: 30 } }) });
     });
     const fish = async (date, n) => {
       await page.click('#newBtn'); await page.fill('#e_water', 'Kyrkviken'); await page.fill('#e_date', date);
@@ -1957,7 +1962,7 @@ const scenarios = {
     const sides = await page.$$eval('.catchrow .cph .side', l => l.map(e => e.textContent));
     check('nya bilder får sida automatiskt', JSON.stringify(sides) === '["Vänster","Höger"]', sides);
     const sc = calls[0] || { messages: [{ content: [] }] };
-    check('liten bild och låg ansträngning', sc.output_config?.effort === 'low' && sc.messages[0].content.filter(x => x.type === 'image').length === 2 && sc.model === 'claude-opus-5-5');
+    check('liten bild och låg ansträngning', sc.output_config?.effort === 'low' && sc.messages[0].content.filter(x => x.type === 'image').length === 2 && sc.model === 'claude-opus-5-6');
     await page.click('.catchrow .cph .side'); check('kan ändras för hand', (await page.textContent('.catchrow .cph .side')) === 'Höger');
     await save();
     await tab(page, 'installn'); await W(300);
