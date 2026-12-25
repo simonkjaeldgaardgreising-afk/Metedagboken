@@ -213,7 +213,7 @@ function openMaskView(id){
   $('#mEdit').onclick=()=>{closeSheets();openMaskEdit(m)};
   $('#mAgain').onclick=()=>openQuickMask(m);
   sh.querySelectorAll('[data-pass]').forEach(b=>b.onclick=()=>openView(b.dataset.pass));
-  sh.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{const lb=document.createElement('div');lb.className='lightbox';lb.innerHTML=`<img src="${i.src}" alt="">`;lb.onclick=()=>lb.remove();document.body.append(lb)});
+  sh.querySelectorAll('.gallery img').forEach((im,i)=>im.onclick=()=>openPhotoBox([...m.photos],i,{noRot:true,noCover:true}));
   hydrateImgs(sh);
   if(m.lat!=null&&window.L){viewMap=L.map('vmap',{scrollWheelZoom:true,wheelPxPerZoomLevel:90}).setView([m.lat,m.lon],17);addBase(viewMap);L.marker([m.lat,m.lon]).addTo(viewMap)}
 }
@@ -366,7 +366,7 @@ function openView(id,back,hl){
   sh.querySelector('[data-close]').onclick=()=>navBack(back||closeSheets);
   $('#vEdit').onclick=()=>{sh.hidden=true;openEdit(p)};
   sh.querySelectorAll('[data-mask]').forEach(b=>b.onclick=()=>openMaskView(b.dataset.mask));
-  sh.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{const lb=document.createElement('div');lb.className='lightbox';lb.innerHTML=`<img src="${i.src}" alt="">`;lb.onclick=()=>lb.remove();document.body.append(lb)});
+  sh.querySelectorAll('.gallery img').forEach((im,i)=>im.onclick=()=>openPhotoBox([...allPhotos],i,{noRot:true,noCover:true}));
   hydrateImgs(sh);
   const ch=sh.querySelector('.chart');if(ch)drawChart(ch,p);
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
@@ -379,7 +379,7 @@ function openView(id,back,hl){
   {const q=passes.find(x=>x.id===id);if(q&&!q.pbOnly&&!seaFor(q.water,q.spot)&&navigator.onLine!==false)seaHint(q).then(h=>{const el=$('#seaHint');if(h&&el&&sh.dataset.pv===id){el.innerHTML=h;el.querySelector('button').onclick=()=>{closeSheets();openWaterView(q.water);setTimeout(()=>{const b=$('#wvSeaLink');if(b){b.scrollIntoView({block:'center'});b.click()}},300)}}}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&!q.sea&&!q.pbOnly&&seaFor(q.water,q.spot)&&navigator.onLine!==false)fillPassSea(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.sea&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
   {const q=passes.find(x=>x.id===id);if(q&&(!q.flow||!q.flow.pre)&&!q.pbOnly&&stationFor(q.water,q.spot)&&navigator.onLine!==false)fillPassFlow(q.water).then(n=>{const r=passes.find(x=>x.id===id);if(n&&r&&r.flow&&!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{})}
-  {const q=passes.find(x=>x.id===id);if(q&&q.weather&&!q.weather.pre&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
+  {const q=passes.find(x=>x.id===id);if(q&&q.weather&&(!q.weather.pre||wxOldDst(q))&&q.lat!=null&&navigator.onLine!==false&&!q.sample)fetchWeather(q).then(async w=>{q.weather=w;q.updatedAt=new Date().toISOString();await put('passes',q);autoSync();if(!$('#viewSheet').hidden&&$('#viewSheet').dataset.pv===id)openView(id,back,hl)}).catch(()=>{const e=$('#preLoading');if(e)e.remove()})}
 }
 /* Finns en SMHI-station för vattenföring inom 4 km från vattnet är det troligen ett rinnande vatten */
 async function flowHint(p){const pos=waterPos(p.water,p.spot);if(!pos)return '';const st=await smhiStationList();
@@ -885,23 +885,72 @@ async function openCoverCrop(id,c0,done,parent){
   box.querySelector('#crOk').onclick=()=>{const r={x:Math.round(c.x*1e4)/1e4,y:Math.round(c.y*1e4)/1e4,z:Math.round(c.z*1e3)/1e3};close();done(r)};
   imgs[0].addEventListener('load',()=>{clampC();paint()},{once:true});if(imgs[0].complete&&imgs[0].naturalWidth){clampC();paint()}
 }
+/* Zoom i de stora bildvisarna: nyp, dubbeltryck, mushjul, knapparna − och + eller tangenterna + - 0. Dra för att flytta en förstorad bild.
+   area = rutan runt bilden (.lbx-img eller .fmbig-img) med en <img>. go(±1) bläddrar när man sveper med fingret i en bild som inte är förstorad.
+   Zoomen nollställs när en ny bild laddas. */
+const ZOOM_MAX=8;
+function zoomArea(area,go){
+  const im=area.querySelector('img'),st={z:1,x:0,y:0},pts=new Map();let base=null,moved=false,multi=false,onImg=false,tap=null;
+  const ctl=document.createElement('div');ctl.className='zctl';ctl.innerHTML='<button type="button" data-z="out" aria-label="Zooma ut" title="Zooma ut">−</button><button type="button" data-z="in" aria-label="Zooma in" title="Zooma in">+</button>';area.append(ctl);
+  const btn=e=>e.target.closest('button');
+  const apply=()=>{st.z=Math.min(ZOOM_MAX,Math.max(1,st.z));
+    const mx=Math.max(0,(im.offsetWidth*st.z-area.clientWidth)/2),my=Math.max(0,(im.offsetHeight*st.z-area.clientHeight)/2);
+    st.x=Math.min(mx,Math.max(-mx,st.x));st.y=Math.min(my,Math.max(-my,st.y));
+    const on=st.z>1.001;if(!on)st.z=1;
+    im.style.transform=on?`translate(${st.x}px,${st.y}px) scale(${st.z})`:'';area.classList.toggle('zoomed',on);
+    ctl.querySelector('[data-z=out]').disabled=!on;ctl.querySelector('[data-z=in]').disabled=st.z>=ZOOM_MAX};
+  /* punkten räknat från rutans mitt, där bildens mitt ligger när den inte är flyttad */
+  const at=p=>{const r=area.getBoundingClientRect();return {x:p.x-r.left-r.width/2,y:p.y-r.top-r.height/2}};
+  /* zooma till z så att det som ligger under punkten c ligger kvar */
+  const zoomTo=(z,c={x:0,y:0})=>{z=Math.min(ZOOM_MAX,Math.max(1,z));const k=z/st.z;st.x=c.x-(c.x-st.x)*k;st.y=c.y-(c.y-st.y)*k;st.z=z;apply()};
+  const reset=()=>{st.z=1;st.x=st.y=0;apply()};
+  const grip=()=>{const P=[...pts.values()].slice(0,2).map(at);return P.length<2?{c:P[0],d:0}:{c:{x:(P[0].x+P[1].x)/2,y:(P[0].y+P[1].y)/2},d:Math.max(10,Math.hypot(P[0].x-P[1].x,P[0].y-P[1].y))}};
+  const rebase=()=>{base=pts.size?{...grip(),z:st.z,x:st.x,y:st.y}:null};
+  area.addEventListener('pointerdown',e=>{if(btn(e)||(e.pointerType==='mouse'&&e.button))return;
+    if(!pts.size){moved=multi=false;onImg=e.target===im}
+    pts.set(e.pointerId,{x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY});if(pts.size>1)multi=moved=true;
+    try{area.setPointerCapture(e.pointerId)}catch{}rebase()});
+  area.addEventListener('pointermove',e=>{const p=pts.get(e.pointerId);if(!p||!base)return;p.x=e.clientX;p.y=e.clientY;
+    if(Math.hypot(p.x-p.x0,p.y-p.y0)>8)moved=true;
+    const g=grip();if(g.d&&base.d){st.z=Math.min(ZOOM_MAX,Math.max(1,base.z*g.d/base.d));const k=st.z/base.z;st.x=g.c.x-(base.c.x-base.x)*k;st.y=g.c.y-(base.c.y-base.y)*k;apply()}
+    else if(st.z>1&&moved){st.x=base.x+g.c.x-base.c.x;st.y=base.y+g.c.y-base.c.y;apply()}});
+  const up=e=>{const p=pts.get(e.pointerId);if(!p)return;pts.delete(e.pointerId);rebase();if(e.type==='pointercancel'||pts.size||multi)return;
+    const dx=e.clientX-p.x0,dy=e.clientY-p.y0;
+    if(moved){tap=null;if(st.z===1&&e.pointerType!=='mouse'&&go&&Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))go(dx<0?1:-1);return}
+    if(!onImg)return;
+    if(tap&&e.timeStamp-tap.t<350&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<40){tap=null;if(st.z>1)reset();else zoomTo(3,at({x:e.clientX,y:e.clientY}))}
+    else tap={t:e.timeStamp,x:e.clientX,y:e.clientY}};
+  area.addEventListener('pointerup',up);area.addEventListener('pointercancel',up);
+  /* ett tryck bredvid bilden stänger visaren, men inte när man dragit, tryckt på bilden eller zoomat in */
+  area.addEventListener('click',e=>{if(!btn(e)&&(moved||onImg||st.z>1))e.stopImmediatePropagation()},true);
+  area.addEventListener('wheel',e=>{e.preventDefault();zoomTo(st.z*Math.exp(-e.deltaY*(e.deltaMode?16:1)*(e.ctrlKey?.01:.002)),at({x:e.clientX,y:e.clientY}))},{passive:false});
+  ctl.querySelector('[data-z=in]').onclick=()=>zoomTo(st.z*1.5);ctl.querySelector('[data-z=out]').onclick=()=>zoomTo(st.z/1.5);
+  const key=e=>{if(!area.isConnected){document.removeEventListener('keydown',key);return}
+    if(e.ctrlKey||e.metaKey||e.altKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName||''))return;
+    if(e.key==='+'||e.key==='=')zoomTo(st.z*1.5);else if(e.key==='-')zoomTo(st.z/1.5);else if(e.key==='0')reset()};
+  document.addEventListener('keydown',key);
+  im.draggable=false;im.addEventListener('load',reset);
+  if(window.ResizeObserver)new ResizeObserver(apply).observe(area);
+  apply();
+}
 /* Större bild i passformuläret: tryck på en bild (passbild, fiskbild eller swimbild), bläddra mellan formulärets bilder */
-/* o.parent: lägg rutan i en öppen dialog (annars hamnar den bakom), o.cap(id): egen bildtext, o.noRot: ingen Vrid-knapp */
+/* o.parent: lägg rutan i en öppen dialog (annars hamnar den bakom), o.cap(id): egen bildtext, o.noRot: ingen Vrid-knapp, o.noCover: ingen Omslag-knapp */
 function openPhotoBox(ids,i,o={}){
   const box=document.createElement('div');box.className='lbx phbox';box.setAttribute('role','dialog');box.setAttribute('aria-label','Bild');
   box.innerHTML=`<div class="lbx-top"><span id="pbN" style="font-size:14px;opacity:.8"></span><div class="row"><button class="btn small" id="pbCov" hidden title="Bilden som visas först för passet eller individen">☆ Omslag</button><button class="btn small" id="pbCrop" hidden title="Välj hur omslaget beskärs">✂ Beskär</button><button class="btn small" id="pbRot" title="Vrid bilden ett kvarts varv medurs">↻ Vrid</button><button class="btn small" id="pbClose" aria-label="Stäng">✕ Stäng</button></div></div>
     <div class="lbx-img"><img id="pbImg" alt=""><button class="lbx-nav prev" aria-label="Föregående">‹</button><button class="lbx-nav next" aria-label="Nästa">›</button></div><div class="lbx-cap" id="pbCap"></div>`;
   (o.parent||document.body).append(box);
+  const coverOf=()=>o.noCover?null:o.cover||formCover();
   const show=async()=>{const id=ids[i],h=E?phGet(id):null;box.querySelector('#pbN').textContent=ids.length>1?`${i+1} / ${ids.length}`:'';
     const [d,tm]=(h&&h.date||'').split(' ');box.querySelector('#pbCap').textContent=o.cap?o.cap(id):d?`Tagen ${shortDate(d)}${tm?' kl '+tm:''}`:'';
     const im=box.querySelector('#pbImg');im.removeAttribute('src');const u=await photoURL(id);if(u)im.src=u;
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===ids.length-1;box.querySelector('#pbRot').hidden=!!o.noRot||!rotatable(ids[i]);
-    const cv=o.cover||formCover(),cb=box.querySelector('#pbCov');cb.hidden=!cv||!cv.ok(ids[i]);
+    const cv=coverOf(),cb=box.querySelector('#pbCov');cb.hidden=!cv||!cv.ok(ids[i]);
     if(cv&&!cb.hidden){const on=cv.get()===ids[i];cb.textContent=(on?'★ ':'☆ ')+(cv.label||'Omslag');if(cv.title)cb.title=cv.title;cb.setAttribute('aria-pressed',on);cb.classList.toggle('primary',on)}
     box.querySelector('#pbCrop').hidden=!cv||cb.hidden||cv.get()!==ids[i]||!cv.setCrop};
-  const crop=()=>{const cv=o.cover||formCover();if(!cv||!cv.setCrop)return;const id=ids[i];openCoverCrop(id,cv.get()===id?cv.crop():null,c=>{cv.setCrop(id,c);toast('Omslaget är beskuret');show()},o.parent)};
+  const crop=()=>{const cv=coverOf();if(!cv||!cv.setCrop)return;const id=ids[i];openCoverCrop(id,cv.get()===id?cv.crop():null,c=>{cv.setCrop(id,c);toast('Omslaget är beskuret');show()},o.parent)};
   box.querySelector('#pbCrop').onclick=crop;
-  box.querySelector('#pbCov').onclick=async()=>{const cv=o.cover||formCover();if(!cv)return;const on=cv.get()===ids[i];await cv.set(on?null:ids[i]);if(on)toast('Omslaget togs bort, första bilden visas först');await show();if(!on&&cv.setCrop)crop()};
+  box.querySelector('#pbCov').onclick=async()=>{const cv=coverOf();if(!cv)return;const on=cv.get()===ids[i];await cv.set(on?null:ids[i]);if(on)toast('Omslaget togs bort, första bilden visas först');await show();if(!on&&cv.setCrop)crop()};
   box.querySelector('#pbRot').onclick=async()=>{const b=box.querySelector('#pbRot');if(b.disabled)return;b.disabled=true;try{const n=await rotateInForm(ids[i]);if(n){ids[i]=n;await show()}}catch(e){toast(e.message||'Bilden gick inte att vrida')}b.disabled=false};
   const go=d=>{const n=i+d;if(n>=0&&n<ids.length){i=n;show()}};
   /* Bakåtknappen stänger bara bilden: ett eget historiksteg som popstate-hanteraren lämnar till phBoxPop */
@@ -911,10 +960,8 @@ function openPhotoBox(ids,i,o={}){
   const key=e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close()}};
   document.addEventListener('keydown',key,true);
   box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);box.querySelector('#pbClose').onclick=close;
+  zoomArea(box.querySelector('.lbx-img'),go);
   box.querySelector('.lbx-img').addEventListener('click',e=>{if(e.target.classList.contains('lbx-img'))close()});
-  let x0=null;const area=box.querySelector('.lbx-img');
-  area.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-  area.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null});
   show()}
 document.addEventListener('click',e=>{const im=e.target.closest('#editSheet img[data-photo]');if(!im)return;
   const ids=[...document.querySelectorAll('#editSheet img[data-photo]')].map(x=>x.dataset.photo);openPhotoBox(ids,Math.max(0,ids.indexOf(im.dataset.photo)))});
@@ -959,7 +1006,7 @@ async function save(){
   for(const m of p.moves||[])if(E.mvPins?.[m.id])await setSwimPos(p.water,m.spot,E.mvPins[m.id]);
   if(p.events)p.events=p.events.filter(e=>!e.catch||p.catches.some(c=>c.id===e.catch)||e.type!=='fish');delete p.live;
   p.moon=moon(p.date);
-  if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
+  if(p.lat!=null&&p.lon!=null&&(!p.weather||p.weather.key!==wxKey(p)||wxOldDst(p))){$('#eSave').disabled=true;const ok=await doWeather(false);$('#eSave').disabled=false;if(!ok&&p.weather&&p.weather.key!==wxKey(p))p.weather=null}
   if(p.lat==null)p.weather=null;
   if(p.cover&&!photoIds(p).includes(p.cover))delete p.cover;
   const used=new Set(blobIds(p));

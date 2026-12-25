@@ -622,7 +622,7 @@ function renderTackle(){
 /* ---------- mål för året och egna fångstmål ----------
    En post per år (kind 'settings', id settings-goals-ÅÅÅÅ) med {pass, fish, regga, rules:[…], text:[{t,done}]} (äldre: species:[{s,kg}]).
    Fångstmål som gäller alla år eller från ett datum ligger i settings-goals-alltid {rules}.
-   Fångstmål (rule): {id, n antal fiskar, sp:[arter] (tomt = alla), kg, cm, regga, waters (olika vatten), spn (olika arter), scope 'year'|'all'|'from', from}.
+   Fångstmål (rule): {id, n antal fiskar, sp:[arter] (tomt = alla), kg, cm, regga, water (bara från det vattnet), waters (antal olika vatten, används inte ihop med water), spn (olika arter), scope 'year'|'all'|'from', from}.
    Rutan visas i januari tills man sparat eller valt att låta bli. */
 const goalsId=y=>'settings-goals-'+y,GOALS_ALL='settings-goals-alltid';
 const getGoals=y=>all.find(x=>x.id===goalsId(y)&&!x.deleted)||null;
@@ -637,7 +637,7 @@ function ruleTxt(r,y){const need=ruleNeed(r),sp=(r.sp||[]).filter(Boolean).map(s
   const what=sp.length?sp.join(' eller '):(r.regga?(need>1?'reggor':'regga'):(need>1?'fiskar':'fisk'));
   const head=sp.length&&r.regga?`${need>1?need+' reggor':'En regga'}: ${what}`:`${need>1?need:sp.length?'En':'En'} ${what}`;
   const sc=r.scope==='all'?' (alla år)':r.scope==='from'&&r.from?` (från ${fmtDay(r.from)})`:r.scope==='year'&&y==null?' (i år)':'';
-  return `${head}${r.kg?` över ${fmt(r.kg,3)} kg`:''}${r.cm?` över ${fmt(r.cm)} cm`:''}${r.waters>1?` från ${r.waters} olika vatten`:''}${r.spn>1?` av ${r.spn} olika arter`:''}${sc}`}
+  return `${head}${r.kg?` över ${fmt(r.kg,3)} kg`:''}${r.cm?` över ${fmt(r.cm)} cm`:''}${r.water?` från ${r.water}`:r.waters>1?` från ${r.waters} olika vatten`:''}${r.spn>1?` av ${r.spn} olika arter`:''}${sc}`}
 const fmtDay=d=>{const x=new Date(d+'T12:00:00');return x.getDate()+' '+MON[x.getMonth()]+(d.slice(0,4)!==todayStr().slice(0,4)?' '+d.slice(0,4):'')};
 /* framsteg för ett fångstmål: bara egna fiskar (inte sällskapets) */
 function ruleProgress(r,y){
@@ -645,8 +645,8 @@ function ruleProgress(r,y){
   const P=passes.filter(p=>!p.sample&&!p.live&&p.date&&(!p.pbOnly||r.scope!=='year'));
   const okSp=c=>!(r.sp||[]).filter(Boolean).length||(r.sp||[]).some(s=>s&&spMatch(c.species,s));
   const big=r.kg||r.cm||r.regga;
-  const pool=[],hits=[];
-  for(const p of P)for(const c of p.catches||[]){if(c.angler||!c.species||!okSp(c))continue;const d=catchDate(c,p);if(!inScope(d))continue;
+  const pool=[],hits=[],wk=normS(r.water);
+  for(const p of P)if(!wk||normS(p.water)===wk)for(const c of p.catches||[]){if(c.angler||!c.species||!okSp(c))continue;const d=catchDate(c,p);if(!inScope(d))continue;
     if(big&&c.count>1)continue;const it={c,p,d};pool.push(it);
     if((!r.kg||(c.weight!=null&&c.weight>=r.kg))&&(!r.cm||(c.length!=null&&c.length>=r.cm))&&(!r.regga||isRegga(c)))hits.push(it)}
   const need=ruleNeed(r),n=hits.reduce((t,x)=>t+cnt(x.c),0),W=new Set(hits.map(x=>normS(x.p.water))),S=new Set(hits.map(x=>normS(baseName(x.c.species))));
@@ -709,9 +709,15 @@ function goalsCard(y){const gp=goalProgress(y);if(!gp||!gp.rows.length)return ''
     const done=r.text?r.done:r.v>=r.goal,pc=r.text?(r.done?1:0):Math.min(1,r.goal?r.v/r.goal:0);
     return `<div class="goalrow${done?' done':''}">${r.text?`<label class="acheck"><input type="checkbox" data-goaltxt="${esc(r.id)}"${r.done?' checked':''}> ${esc(r.l)}</label>`:`<span>${esc(r.l)}</span><span class="n">${r.v} av ${r.goal}${done?' ✓':''}</span><i class="gbar"><b style="width:${Math.round(pc*100)}%"></b></i>`}</div>`}).join('')}</div>`}
 /* Mål som satts i december gäller nästa år. Före 2026-12-11d sparades de på innevarande år: flytta dem (bara om nästa år saknar mål). */
-function moveDecGoals(cy){const g=getGoals(cy);if(!g||getGoals(cy+1)||!(g.updatedAt>=cy+'-12-01'))return;
+function moveDecGoals(cy){const g=getGoals(cy);if(!g||g.keep||getGoals(cy+1)||!(g.updatedAt>=cy+'-12-01'))return;
   const now=new Date().toISOString(),{id,year,updatedAt,...rest}=g,rec={...rest,id:goalsId(cy+1),kind:'settings',year:cy+1,updatedAt:now},gone={id:goalsId(cy),deleted:true,updatedAt:now};
   all=all.filter(x=>x.id!==rec.id&&x.id!==gone.id).concat(rec,gone);refresh();put('passes',rec).then(()=>put('passes',gone)).then(()=>autoSync()).catch(e=>console.error(e))}
+/* Vatten som byter namn eller slås ihop: målen följer med. keep = posten rördes bara av namnbytet, så moveDecGoals ska låta den vara. */
+async function renameGoalWater(w,to){const k=normS(w);
+  for(const g of all.filter(x=>!x.deleted&&x.kind==='settings'&&(x.id===GOALS_ALL||x.id.startsWith('settings-goals-'))&&(x.rules||[]).some(r=>r.water&&normS(r.water)===k))){
+    g.rules=g.rules.map(r=>r.water&&normS(r.water)===k?{...r,water:to}:r);
+    if(g.year&&!(g.updatedAt>=g.year+'-12-01'))g.keep=true;
+    g.updatedAt=new Date().toISOString();await put('passes',g)}}
 /* I januari: tydlig ruta på Idag tills årets mål är satta eller man valt bort dem */
 function goalNewYearHtml(y){if(new Date().getMonth()!==0||getGoals(y)||ls.get('fd_goalask')===String(y))return '';
   return `<div class="yrbanner goalban" id="goalBan"><span>🏆</span><span><b>Nytt år, nya mål?</b><br><span class="sub">Sätt upp mål för ${y}: antal pass, en drömfisk eller reggor på nya arter. Här på Idag ser du sedan hur nära du är.</span></span><span class="yrbtns"><button type="button" class="btn small" id="goalNy">Sätt upp mål</button><button type="button" class="btn small ghost" id="goalNo">Inte i år</button></span></div>`}
@@ -721,13 +727,14 @@ function ruleBox(r){const sc=r.scope||'year';
   return `<div class="glrule" data-rid="${esc(r.id)}"><div class="glprev"><b data-rprev></b><button type="button" class="btn small ghost" data-rdel aria-label="Ta bort målet">✕</button></div>
     <div class="cform glform"><label>Antal fiskar<input data-r="n" type="number" min="1" inputmode="numeric" value="${r.n||1}"></label>
     <label class="w2">Art<input data-r="sp" list="speciesList" placeholder="Alla arter. Flera: Karp, Gräskarp" value="${esc((r.sp||[]).join(', '))}"></label>
+    <label class="w2">Vattendrag<input data-r="water" list="glWaters" autocomplete="off" placeholder="Alla vattendrag" value="${esc(r.water||'')}"><span class="sub" data-rwnew hidden>Vattnet finns inte i dagboken än. Målet räknas när du registrerar pass med samma namn.</span></label>
     <label>Minst vikt kg<input data-r="kg" inputmode="decimal" value="${r.kg??''}"></label><label>Minst längd cm<input data-r="cm" inputmode="decimal" value="${r.cm??''}"></label>
     <label>Från olika vatten<input data-r="waters" type="number" min="0" inputmode="numeric" placeholder="–" value="${r.waters||''}"></label><label>Av olika arter<input data-r="spn" type="number" min="0" inputmode="numeric" placeholder="–" value="${r.spn||''}"></label>
     <label class="acheck w2"><input type="checkbox" data-r="regga"${r.regga?' checked':''}> Bara reggor (fiskar över reggagränsen)</label>
     <label class="w2">Räknas<select data-r="scope"><option value="year"${sc==='year'?' selected':''}>Under året</option><option value="from"${sc==='from'?' selected':''}>Från och med idag</option><option value="all"${sc==='all'?' selected':''}>Alla år, även tidigare fångster</option></select></label></div></div>`}
 function readRule(box,old){const v=k=>box.querySelector(`[data-r=${k}]`),ni=k=>{const x=parseInt(v(k).value);return x>0?x:null};
-  const scope=v('scope').value;
-  return {id:box.dataset.rid,n:ni('n')||1,sp:v('sp').value.split(',').map(s=>s.trim()).filter(Boolean),kg:num(v('kg').value)||null,cm:num(v('cm').value)||null,waters:ni('waters'),spn:ni('spn'),regga:v('regga').checked,scope,
+  const scope=v('scope').value,wt=v('water').value.trim(),water=wt?allWaters().find(x=>normS(x)===normS(wt))||wt:null;
+  return {id:box.dataset.rid,n:ni('n')||1,sp:v('sp').value.split(',').map(s=>s.trim()).filter(Boolean),kg:num(v('kg').value)||null,cm:num(v('cm').value)||null,water,waters:water?null:ni('waters'),spn:ni('spn'),regga:v('regga').checked,scope,
     from:scope==='from'?(old&&old.scope==='from'&&old.from?old.from:todayStr()):undefined}}
 function openGoals(y,first){
   const d=$('#mqDlg');const g=getGoals(y)||{};const prev=y-1,P=passes.filter(p=>!p.sample&&!p.pbOnly&&p.date&&p.date.startsWith(String(prev)));
@@ -738,18 +745,19 @@ function openGoals(y,first){
     <p class="sub" style="margin:0 0 10px">Sätt de mål du vill, resten lämnar du tomma. Appen följer upp dem på startsidan. ${esc(prevTxt)}</p>
     <div class="cform"><label>Antal pass<input id="glPass" type="number" min="0" inputmode="numeric" value="${g.pass||''}"></label><label>Antal fiskar<input id="glFish" type="number" min="0" inputmode="numeric" value="${g.fish||''}"></label>
       <label>Antal reggor<input id="glReg" type="number" min="0" inputmode="numeric" value="${g.regga||''}"></label></div>
-    <h3 class="wsub">Fångstmål</h3><p class="sub" style="margin:0 0 6px">Bygg ihop ett mål av det du vill: antal, art, vikt eller längd, reggor, olika vatten och olika arter. Till exempel en gräskarp över 15 kg, eller 10 karpar över 10 kg från 10 olika vatten.</p>
-    <div id="glRules">${rules.map(ruleBox).join('')}</div><button type="button" class="btn small" id="glAddRule">+ Lägg till fångstmål</button>
+    <h3 class="wsub">Fångstmål</h3><p class="sub" style="margin:0 0 6px">Bygg ihop ett mål av det du vill: antal, art, vattendrag, vikt eller längd, reggor, olika vatten och olika arter. Till exempel en gräskarp över 15 kg från ett visst vatten, eller 10 karpar över 10 kg från 10 olika vatten.</p>
+    <datalist id="glWaters">${allWaters().map(x=>`<option value="${esc(x)}">`).join('')}</datalist><div id="glRules">${rules.map(ruleBox).join('')}</div><button type="button" class="btn small" id="glAddRule">+ Lägg till fångstmål</button>
     <h3 class="wsub">Egna mål</h3><div id="glTx">${tx.map(t=>`<div class="row"><input data-gt="${esc(t.id)}" data-done="${t.done?1:''}" placeholder="t.ex. Fiska ett nytt vatten" value="${esc(t.t||'')}" style="flex:1;width:auto"></div>`).join('')}</div>
     <div class="row wbtns">${first?'<button type="button" class="btn ghost" id="glSkip">Inga mål i år</button>':''}<button type="button" class="btn" id="glCancel">${first?'Senare':'Avbryt'}</button><button type="button" class="btn primary" id="glSave">Spara målen</button></div>`;
-  const prevw=b=>{const r=readRule(b,olds.get(b.dataset.rid));b.querySelector('[data-rprev]').textContent=ruleTxt(r,y)+(r.scope==='year'?` (${y})`:'')};
+  const prevw=b=>{const r=readRule(b,olds.get(b.dataset.rid));b.querySelector('[data-rprev]').textContent=ruleTxt(r,y)+(r.scope==='year'?` (${y})`:'');
+    b.querySelector('[data-rwnew]').hidden=!r.water||allWaters().includes(r.water);const ow=b.querySelector('[data-r=waters]');ow.disabled=!!r.water;if(r.water)ow.value=''};
   const bindR=b=>{prevw(b);b.addEventListener('input',()=>prevw(b));b.addEventListener('change',()=>prevw(b));b.querySelector('[data-rdel]').onclick=()=>b.remove()};
   $('#glRules').querySelectorAll('.glrule').forEach(bindR);
   $('#glAddRule').onclick=()=>{const w=document.createElement('div');w.innerHTML=ruleBox({id:uid(),n:1,scope:'year'});const b=w.firstElementChild;$('#glRules').append(b);bindR(b);b.querySelector('[data-r=sp]').focus()};
   $('#glCancel').onclick=()=>{if(first)ls.set('fd_goalask',y+'-later-'+todayStr());d.close()};
   if($('#glSkip'))$('#glSkip').onclick=()=>{ls.set('fd_goalask',String(y));d.close()};
   $('#glSave').onclick=async()=>{const ni=id=>{const v=parseInt($('#'+id).value);return v>0?v:null};
-    const R=[...document.querySelectorAll('#glRules .glrule')].map(b=>readRule(b,olds.get(b.dataset.rid))).filter(r=>r.sp.length||r.kg||r.cm||r.regga||r.waters||r.spn);
+    const R=[...document.querySelectorAll('#glRules .glrule')].map(b=>readRule(b,olds.get(b.dataset.rid))).filter(r=>r.sp.length||r.kg||r.cm||r.regga||r.water||r.waters||r.spn);
     R.forEach(r=>{for(const k of Object.keys(r))if(r[k]==null||r[k]===false)delete r[k]});
     const n={pass:ni('glPass'),fish:ni('glFish'),regga:ni('glReg'),rules:R.filter(r=>r.scope==='year'),
       text:[...document.querySelectorAll('[data-gt]')].map(i=>({id:i.dataset.gt,t:i.value.trim(),done:!!i.dataset.done})).filter(t=>t.t)};

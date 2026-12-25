@@ -285,7 +285,7 @@ function waterPos(w,spot){const s=spot?findSwim(w,spot):null;if(s&&s.lat!=null)r
   const p=passes.filter(x=>normS(x.water)===normS(w)&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(p)return {lat:+p.lat,lon:+p.lon};return waterCenter(w)}
 async function recentPre(w,spot){const pos=waterPos(w,spot);if(!pos)return null;const key=pos.lat.toFixed(2)+'|'+pos.lon.toFixed(2)+'|'+todayStr();
   if(!recentCache.has(key)){const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${pos.lat.toFixed(4)}&longitude=${pos.lon.toFixed(4)}&hourly=${HOURLY}&past_days=3&forecast_days=1&timezone=auto&wind_speed_unit=ms`);
-    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');recentCache.set(key,preFromHourly(j.hourly,todayStr()))}
+    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');recentCache.set(key,preFromHourly(localTimes(j).hourly,todayStr()))}
   return recentCache.get(key)}
 async function showRecent(el,w,spot){if(!el)return;if(!w){el.innerHTML='';return}
   if(!waterPos(w,spot)){el.innerHTML=`<p class="sub">Vädret de senaste dagarna visas när vattnet har en position.</p>`;return}
@@ -894,6 +894,7 @@ function openWaterRename(w){
           if(r.notes&&!(tgt.notes||'').includes(r.notes))tgt.notes=[tgt.notes,r.notes].filter(Boolean).join('\n\n');tgt.updatedAt=now;await put('passes',tgt);
           const t={id:r.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==r.id).concat(t);continue}}
       r.water=to;r.updatedAt=now;await put('passes',r);n++}
+    await renameGoalWater(w,to);
     for(const k of ['water','sWater','pWater','mWater','aWater','iWater','wWater'])if(ui[k]===w)ui[k]=to;
     refresh();autoSync();d.close();toast(ex?`${w} slogs ihop med ${to}`:`Bytte namn till ${to}`);render();openWaterView(to)};
   if(d.showModal)d.showModal();else d.setAttribute('open','');

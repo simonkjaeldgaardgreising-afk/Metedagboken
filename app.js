@@ -27,7 +27,14 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
-  {id:'2026-12-22d',punkter:['<b>Appen frågar innan den räknar dina besök</b>: inget räknas förrän du sagt ja, och du kan ändra dig under <b>Inställningar</b>.','<b>Integritetspolicy</b>: läs vad som sparas och vart det skickas. Länken finns under <b>Inställningar</b>.']},
+  {id:'2026-12-25b',punkter:['<b>Appen frågar innan den räknar dina besök</b>: inget räknas förrän du sagt ja, och du kan ändra dig under <b>Inställningar</b>.','<b>Integritetspolicy</b>: läs vad som sparas och vart det skickas. Länken finns under <b>Inställningar</b>.','<b>Rättat</b>: appen kunde vägra öppnas utan nät direkt efter en uppdatering på metedagboken.se.']},
+  {id:'2026-12-25a',punkter:['<b>Vattendrag på fångstmålen</b>: välj vilket vatten ett mål gäller, till exempel en gräskarp över 15 kg från Kyrkviken eller en karp från Växjösjön. Bara fångster därifrån räknas, och målet blir klart av sig självt när du registrerar rätt fisk. Vattnet behöver inte finnas i dagboken än. Du hittar valet under <b>Ändra</b> vid dina mål på Idag.']},
+  {id:'2026-12-23f',punkter:['<b>Noggrannare fiskjämförelse</b>: appen räknar nu fjällmönstret på två sätt, varav ett finare, och väger ihop dem. I test på gräskarp gav det färre falska förslag och lika många rätta. Första jämförelsen tar längre tid, eftersom alla märkta bilder räknas en gång till. Bilderna sparas i samma storlek som förut.']},
+  {id:'2026-12-23e',punkter:['<b>Zooma i bilderna</b>: nyp med två fingrar eller dubbeltryck på en stor bild för att se fjäll och detaljer, och dra för att flytta den. På datorn använder du mushjulet eller dubbelklickar. Det fungerar i passen, albumet, mäskningen, individerna, vattnen och på riktmärken.','I ett öppnat pass kan du nu bläddra mellan bilderna genom att svepa.']},
+  {id:'2026-12-23d',punkter:['<b>Jämför även med fiskar utan namn</b>: när du trycker <b>Koppla till individ…</b> och <b>Jämför fjällmönstret</b> kollar appen nu också fångster av samma art i vattnet som inte har något namn. Hittas en träff trycker du <b>Samma fisk</b>, ger den ett namn och båda fångsterna kopplas ihop. Bilderna behöver en ruta runt fisken och vald sida. Med <b>Märk fler bilder</b> märker du dem som saknar det direkt därifrån.']},
+  {id:'2026-12-23c',punkter:['<b>Tydligare tillväxtkurva</b>: med minst tre mätningar visas trendlinjen genom hela diagrammet, blå och prickad.','<b>Varning för vikt i gram</b>: skriver du till exempel 21390 på en annan fiskares fångst säger appen till, och ett tryck ändrar till 21,39 kg. Samma varning och knapp visas vid kurvan om en vikt redan sparats så.']},
+  {id:'2026-12-23b',punkter:['<b>Andra fiskares fångster på en individ</b>: öppna fisken under Individer och tryck <b>+ Annan fiskares fångst</b>. Fyll i datum, vikt, längd, swim, bete och bilder. Fångsten syns med grönt i tillväxtkurvan, historiken och på kartan, och bilden kan användas när du jämför fjällmönstret. Den räknas inte i din statistik, dina rekord eller dina mål.']},
+  {id:'2026-12-23a',punkter:['<b>Rätt klocka i vädret</b>: hämtades vädret för ett sommarpass under vintern, eller tvärtom, hamnade det en timme fel, liksom sol upp och ned. Nu räknas sommar- och vintertid rätt. Pass som redan har fel tid hämtas om av sig själva när du ser dem i listan eller öppnar dem.']},
   {id:'2026-12-22c',punkter:['<b>Välj bilden för vattnet</b>: tryck på en miljöbild i vattnet och välj <b>☆ I listan</b>, så visas den bilden i vattenlistan och på kartan. Annars visas den senaste miljöbilden.']},
   {id:'2026-12-22b',punkter:['<b>Hitta miljöbilder</b>: i ett vatten under Vattendrag visar knappen <b>🔍 Hitta miljöbilder</b> alla passbilder därifrån som inte hör till någon fisk. Tryck på de som visar vattnet, välj gärna swim och spara.']},
   {id:'2026-12-22a',punkter:['<b>Finare steg i djupkartan</b>: välj hur tätt djupsiffrorna på kurvorna ska stå, ner till 10 cm, och hur stora grupperna under <b>Djup där fisken togs</b> ska vara. I grunda vatten (högst 4 m skillnad i djup) är båda 50 cm från början i stället för 1 m. Siffror som skulle hamna på varandra göms tills du zoomar in.']},
@@ -300,6 +307,7 @@ async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=
 function busyBlobIds(){const s=new Set();
   if(E){for(const id of E.newBlobs?.keys()||[])s.add(id);for(const id of E.swimBlobs?.keys()||[])s.add(id);if(E.p){try{for(const id of blobIds(E.p))s.add(id)}catch{}}for(const id of E.passDraft?.blobIds||[])s.add(id)}
   try{const d=JSON.parse(ls.get('fd_draft')||'null');for(const id of d?.blobIds||[])s.add(id)}catch{}
+  for(const id of extBlobs)s.add(id);
   return s}
 /* Beskuret omslag: crop={x,y,z} = punkten (andelar av bilden) som ska ligga mitt i rutan och zoom (1 = fyller rutan).
    Bilden får data-crop och placeras när den laddats, i sin förälder (som har overflow:hidden). Samma räkning i canvas (cropGeom). */
@@ -327,7 +335,8 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 const coverIds=p=>{const L=photoIds(p);return p.cover&&L.includes(p.cover)?[p.cover,...L.filter(x=>x!==p.cover)]:L};
 /* Röstanteckningar (ljud) ligger i samma lager som bilderna och synkas på samma sätt. */
 const audioIds=p=>(p.events||[]).map(e=>e.audio).filter(Boolean);
-const blobIds=p=>[...photoIds(p),...audioIds(p)];
+/* p.others: andra fiskares fångster på en individ (kind 'indiv'), se js/individer.js */
+const blobIds=p=>[...photoIds(p),...audioIds(p),...(p.others||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];

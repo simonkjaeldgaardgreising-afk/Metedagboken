@@ -497,6 +497,63 @@ const scenarios = {
     await page.goBack(); await W(300); check('bakåt stänger bildvisningen', !(await page.$('.lbx')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Zooma i bilder'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(async () => {
+      const mk = async (id, hue) => { const c = document.createElement('canvas'); c.width = 1800; c.height = 1350; const x = c.getContext('2d');
+        for (let i = 0; i < 18; i++) for (let j = 0; j < 14; j++) { x.fillStyle = `hsl(${hue + i * 6} 45% ${30 + (i + j) % 2 * 25}%)`; x.fillRect(i * 100, j * 100, 100, 100); x.fillStyle = '#fff'; x.font = '30px sans-serif'; x.fillText(i + ',' + j, i * 100 + 20, j * 100 + 60); }
+        await put('photos', { id, blob: await new Promise(r => c.toBlob(r, 'image/jpeg', .9)) }); };
+      await mk('zo-1', 180); await mk('zo-2', 20); const t = new Date().toISOString();
+      await put('passes', { id: 'zp1', date: '2030-05-01', water: 'Zoomsjön', photos: ['zo-1', 'zo-2'], catches: [], createdAt: t, updatedAt: t });
+      await put('passes', { id: 'zm1', kind: 'mask', date: '2030-04-30', water: 'Zoomsjön', items: [], photos: ['zo-1'], createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); render();
+    });
+    const cdp = await ctx.newCDPSession(page);
+    const touch = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x, y, id })) });
+    const drag = async (from, to) => { await touch('touchStart', from); for (let i = 1; i <= 6; i++) await touch('touchMove', from.map((p, n) => [p[0] + (to[n][0] - p[0]) * i / 6, p[1] + (to[n][1] - p[1]) * i / 6])); await touch('touchEnd', []); await W(250); };
+    const tapAt = async (x, y) => { await touch('touchStart', [[x, y]]); await touch('touchEnd', []); };
+    const st = () => page.evaluate(() => { const i = document.querySelector('.lbx-img img'), a = i.parentElement, r = i.getBoundingClientRect(), q = a.getBoundingClientRect(); return { z: +(r.width / i.offsetWidth).toFixed(2), l: Math.round(r.left), t: Math.round(r.top), r: Math.round(r.right), aw: q.width, n: document.querySelector('.lbx-top span').textContent }; });
+    await tab(page, 'pass'); await W(300);
+    await page.click('#list [data-id="zp1"]'); await W(400);
+    await page.click('#viewSheet .gallery img >> nth=0'); await W(400);
+    check('bild i passvyn öppnas i bildrutan', (await st()).z === 1 && (await st()).n === '1 / 2' && !(await page.isVisible('#pbCov')));
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-1-mobil.png' });
+    await drag([[170, 400], [220, 400]], [[95, 400], [295, 400]]);
+    let s = await st(); check('nyp zoomar in', s.z > 3 && s.z < 5, s);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-2-mobil.png' });
+    await drag([[300, 420]], [[180, 420]]);
+    let s2 = await st(); check('dra flyttar bilden utan att bläddra', s2.l < s.l - 60 && s2.n === '1 / 2' && s2.z === s.z, [s, s2]);
+    await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]); await drag([[20, 420]], [[380, 420]]);
+    s = await st(); check('bilden kan inte dras ur rutan', s.l === 0 && s.r >= s.aw, s);
+    await tapAt(200, 420); await tapAt(200, 420); await W(500);
+    s = await st(); check('dubbeltryck återställer', s.z === 1 && !!(await page.$('.phbox')), s);
+    await tapAt(100, 420); await tapAt(100, 420); await W(500);
+    s = await st(); check('dubbeltryck zoomar in där man trycker', s.z === 3 && Math.abs((100 - s.l) / 390 / 3 - 100 / 390) < .02, s);
+    for (let i = 0; i < 3; i++) await page.click('.zctl [data-z=out]');
+    s = await st(); check('minusknappen zoomar ut', s.z === 1 && await page.isDisabled('.zctl [data-z=out]'), s);
+    await drag([[300, 420]], [[100, 420]]); await W(300);
+    s = await st(); check('svep bläddrar när bilden inte är förstorad', s.n === '2 / 2' && s.z === 1, s);
+    await page.click('.zctl [data-z=in]'); s = await st(); check('plusknappen zoomar in', s.z === 1.5, s);
+    await page.keyboard.press('ArrowLeft'); await W(400); s = await st(); check('ny bild börjar utan zoom', s.n === '1 / 2' && s.z === 1, s);
+    await page.goBack(); await W(400); check('bakåt stänger bara bilden, passet är kvar', !(await page.$('.phbox')) && await page.isVisible('#viewSheet'));
+    await page.setViewportSize({ width: 1280, height: 850 });
+    await page.click('#viewSheet .gallery img >> nth=0'); await W(400);
+    await page.mouse.move(500, 300); await page.mouse.wheel(0, -500); await W(150);
+    s = await st(); check('mushjulet zoomar', s.z > 2.5 && s.z < 3, s);
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/zoom-dator.png' });
+    await page.mouse.down(); await page.mouse.move(650, 380, { steps: 5 }); await page.mouse.up(); await W(150);
+    s2 = await st(); check('dra med musen flyttar bilden', s2.l - s.l === 150 && !!(await page.$('.phbox')), [s, s2]);
+    await page.keyboard.press('0'); check('tangenten 0 återställer', (await st()).z === 1);
+    await page.mouse.click(20, 400); await W(400); check('klick bredvid bilden stänger', !(await page.$('.phbox')));
+    await page.goBack(); await W(400);
+    await page.evaluate(() => openMaskView('zm1')); await W(400); await page.click('#viewSheet .gallery img'); await W(400);
+    check('mäskningens bild går att zooma', !!(await page.$('.phbox .zctl'))); await page.keyboard.press('Escape'); await W(300); await page.goBack(); await W(300);
+    await tab(page, 'album'); await W(300); await page.click('.tile'); await W(400);
+    await page.mouse.dblclick(640, 400); await W(200); check('dubbelklick zoomar i albumet', (await st()).z === 3, await st());
+    await page.goBack(); await W(300); check('bakåt stänger albumbilden', !(await page.$('.lbx')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Beten städas'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await tab(page, 'stats'); await page.click('#baitClean'); await W(300);
@@ -725,6 +782,35 @@ const scenarios = {
     await page.reload(); await W(600);
     check('inställningar sparas', await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('fd_prefs')); return p.spark === 'off' && p.theme === 'dark' && !p.wx && !document.querySelector('#list .spark'); }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Vädret följer sommar- och vintertid'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
+    // Som Open-Meteo: fast förskjutning för hela svaret (den som gäller nu), temperaturen är UTC-timmen
+    const now = new Date(), off = await page.evaluate(() => -new Date().getTimezoneOffset() * 60);
+    await ctx.route(/(archive-)?api\.open-meteo\.com/, r => { const u = new URL(r.request().url()), s = u.searchParams.get('start_date'), e = u.searchParams.get('end_date');
+      const time = [], T = [], days = []; for (let d = Date.parse(s + 'T00:00Z'); d <= Date.parse(e + 'T00:00Z'); d += 864e5) { days.push(new Date(d).toISOString().slice(0, 10));
+        for (let h = 0; h < 24; h++) { const t = d + h * 36e5; time.push(new Date(t).toISOString().slice(0, 16)); T.push(new Date(t - off * 1000).getUTCHours()); } }
+      const sun = z => days.map(d => new Date(Date.parse(d + 'T' + z + 'Z') + off * 1000).toISOString().slice(0, 16)), c = v => time.map(() => v);
+      r.fulfill({ json: { timezone: 'Europe/Stockholm', utc_offset_seconds: off, hourly: { time, temperature_2m: T, relative_humidity_2m: c(80), pressure_msl: c(1010), wind_speed_10m: c(3), wind_gusts_10m: c(5), wind_direction_10m: c(200), cloud_cover: c(50), precipitation: c(1), weather_code: c(3) },
+        daily: { time: days, sunrise: sun('02:53'), sunset: sun('19:02') } } }); });
+    const wx = (date, start, end, dateEnd) => page.evaluate(p => fetchWeather(p), { date, start, end, dateEnd, lat: 59.45, lon: 16.8 });
+    const y = now.getFullYear() - 1, so = await wx(y + '-08-08', '06:00', '10:00'), vi = await wx(y + '-01-15', '19:00', '23:00');
+    const at = (w, h) => w.series.temp[w.series.time.findIndex(t => t.endsWith('T' + h))];
+    check('sommarpass: 06:00 svensk tid är 04 UTC', at(so, '06:00') === 4 && so.sunrise === '04:53' && so.sunset === '21:02', [at(so, '06:00'), so.sunrise, so.sunset]);
+    check('vinterpass: 23:00 svensk tid är 22 UTC', at(vi, '23:00') === 22 && vi.sunrise === '03:53', [at(vi, '23:00'), vi.sunrise]);
+    check('dagarna före är hela dygn', [so, vi].every(w => w.pre.length === 3 && w.pre.every(d => d.precip === 24)), [so.pre.map(d => d.precip), vi.pre.map(d => d.precip)]);
+    const pol = await page.evaluate(() => localTimes({ timezone: 'Europe/Stockholm', utc_offset_seconds: 3600, hourly: { time: ['2026-06-20T00:00'] }, daily: { sunrise: ['2026-06-20T00:00'], sunset: ['2026-06-21T00:00'] } }).daily);
+    check('midnattssol lämnas orörd', pol.sunrise[0] === '2026-06-20T00:00' && pol.sunset[0] === '2026-06-21T00:00', pol);
+    const ok = await wx('2025-10-25', '20:00', '08:00', '2025-10-26'), mr = await wx('2025-03-29', '20:00', '08:00', '2025-03-30');
+    check('natten i oktober: inga dubbla timmar, all nederbörd med', new Set(ok.series.time).size === ok.series.time.length && ok.precip === 14 && at(ok, '08:00') === 7, [ok.precip, at(ok, '08:00')]);
+    check('natten i mars: timmen 02 finns inte', !mr.series.time.includes('2025-03-30T02:00') && mr.precip === 12 && at(mr, '08:00') === 6, [mr.precip, at(mr, '08:00')]);
+    // sparat väder från fel halvår hämtas om när kortet visas, övrigt lämnas i fred
+    await page.evaluate(async w => { const mk = (id, date, f) => ({ id, date, start: '06:00', end: '10:00', water: 'Testsjön', lat: 59.45, lon: 16.8, photos: [], catches: [], updatedAt: f, weather: { ...w, dst: undefined, temp: 99, fetchedAt: f } });
+      for (const p of [mk('fel', '2025-08-08', '2025-12-10T12:00:00Z'), mk('ratt', '2025-08-07', '2025-08-09T12:00:00Z')]) { p.weather.key = wxKey(p); await put('passes', p); } all = await getAll('passes'); refresh(); }, so);
+    await tab(page, 'pass'); for (const id of ['ratt', 'fel']) { await page.$eval(`.card[data-id=${id}]`, e => e.scrollIntoView()); await W(1000); }
+    const s = await page.evaluate(() => Object.fromEntries(passes.map(p => [p.id, p.weather && [p.weather.temp, p.weather.dst || 0]])));
+    check('gammalt fel rättas, rätt väder rörs inte', s.fel[0] === 6 && s.fel[1] === 1 && s.ratt[0] === 99, s);
+    await ctx.close();
   },
   async 'Väderrutan: sol, måne, väder och fiskar'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
@@ -1135,7 +1221,7 @@ const scenarios = {
     });
     const open = async pid => { await tab(page, 'pass'); await W(300); await page.click(`#list [data-id="${pid}"]`); await W(400); await page.click('#vEdit'); await W(500); await page.click('[data-indpick]'); await W(500); };
     await open('q3');
-    check('knappen Jämför fjällmönstret', await page.isVisible('#fjIndGo') && (await page.textContent('#fjSug')).includes('de 2 individerna'), await page.textContent('#fjSug'));
+    check('knappen Jämför fjällmönstret', await page.isVisible('#fjIndGo') && (await page.textContent('#fjSug')).includes('2 individer i Gräsdammen'), await page.textContent('#fjSug'));
     await page.click('#fjIndGo'); await page.waitForSelector('#fjSug .fjsug, #fjSug >> text=Klart', { timeout: 60000 }).catch(() => {}); await page.waitForFunction(() => /Klart/.test(document.querySelector('#fjSug')?.textContent || ''), null, { timeout: 60000 });
     const order = await page.$$eval('#indBody [data-icand]', l => l.map(x => x.dataset.icand).join(','));
     check('rätt individ överst', order === 'iA,iB', order);
@@ -1150,6 +1236,46 @@ const scenarios = {
     if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
     await open('q4');
     check('bild utan ruta: Märk bilden', await page.isVisible('#fjMarkMe') && !(await page.$('#fjIndGo')));
+    check('inga sidfel', !page.errors.length, page.errors);
+  },
+  async 'Koppla till individ: fångster utan namn i fjällmönstret'(b, base) {
+    const { page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => {
+      const pat = seed => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; const c = new OffscreenCanvas(900, 600), x = c.getContext('2d');
+        x.fillStyle = '#6b6440'; x.fillRect(0, 0, 900, 600); x.fillStyle = '#c8c0a0'; x.fillRect(80, 150, 740, 300);
+        for (let i = 0; i < 700; i++) { const g = 40 + r() * 150 | 0; x.fillStyle = `rgb(${g},${g * .9 | 0},${g * .6 | 0})`; x.beginPath(); x.ellipse(90 + r() * 720, 160 + r() * 280, 4 + r() * 14, 3 + r() * 9, r() * 3, 0, 7); x.fill(); }
+        return c; };
+      const A = pat(12345), A2 = new OffscreenCanvas(900, 600), x = A2.getContext('2d'); x.fillStyle = '#333'; x.fillRect(0, 0, 900, 600); x.filter = 'brightness(1.15)'; x.drawImage(A, 0, 0, 900, 600, 60, 40, 810, 540);
+      for (const [id, c] of [['A', A], ['A2', A2], ['B', pat(98765)], ['C', pat(55555)]]) await put('photos', { id: 'ph-' + id, blob: await c.convertToBlob({ type: 'image/jpeg', quality: .92 }) });
+      const t = new Date().toISOString(), bx = [.05, .2, .95, .8];
+      const mk = (id, d, ph, ind, box = true) => ({ id, date: d, water: 'Gräsdammen', photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: 12, count: 1, photos: ['ph-' + ph], sides: box ? { ['ph-' + ph]: 'V' } : {}, boxes: box ? { ['ph-' + ph]: bx } : {}, ...(ind ? { indiv: ind } : {}) }], createdAt: t, updatedAt: t });
+      await put('passes', mk('q1', '2020-05-10', 'B', 'iB')); await put('passes', mk('q2', '2021-05-10', 'A', '')); await put('passes', mk('q3', '2022-06-24', 'A2'));
+      await put('passes', mk('q4', '2023-06-01', 'C', '', false));
+      for (const [id, n] of [['iB', 'Gräskarp 2']]) await put('passes', { id, kind: 'indiv', name: n, species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh();
+    });
+    const open = async pid => { await tab(page, 'pass'); await W(300); await page.click(`#list [data-id="${pid}"]`); await W(400); await page.click('#vEdit'); await W(500); await page.click('[data-indpick]'); await W(500); };
+    await open('q3');
+    check('räknar även fångster utan namn', /1 individ och 1 fångst utan namn/.test(await page.textContent('#fjSug')), await page.textContent('#fjSug'));
+    check('Märk fler bilder för den omärkta', (await page.textContent('#fjMarkMore')).includes('(1)'));
+    check('inga namnlösa i listan före jämförelsen', !(await page.$('[data-nnyes]')));
+    const go = async () => { await page.click('#fjIndGo'); await page.waitForFunction(() => /Klart/.test(document.querySelector('#fjSug')?.textContent || ''), null, { timeout: 60000 }); };
+    await go();
+    const order = await page.$$eval('#indBody [data-icand]', l => l.map(x => x.dataset.icand).join(','));
+    check('fångsten utan namn överst', order === 'c:cq2,iB', order);
+    check('Mest lik, datum och stark likhet', await page.$eval('[data-icand="c:cq2"]', x => /Mest lik/.test(x.textContent) && /2021-05-10/.test(x.textContent) && !!x.querySelector('.fjres.stark')));
+    await page.click('[data-fjlines="c:cq2"]'); await W(500);
+    check('Visa linjerna för fångst utan namn', await page.$eval('.fjlbx canvas', c => c.width > 100)); await page.click('#fjlClose'); await W(300);
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/mobil.png' }); await page.setViewportSize({ width: 1200, height: 900 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/dator.png' }); }
+    await page.click('[data-nnyes="c:cq2"]'); await page.fill('[data-nnbox="c:cq2"] input', 'Stora Berta'); await page.click('[data-nnnew="c:cq2"]'); await W(600);
+    await page.click('#eSave'); await W(1000);
+    const r = await page.evaluate(async () => { const n = indivs.find(i => i.name === 'Stora Berta'), db = await getAll('passes'), g = id => db.find(p => p.id === id).catches[0].indiv; return { id: n && n.id, a: g('q2'), b: g('q3'), other: g('q4') }; });
+    check('båda fångsterna kopplade och sparade', !!r.id && r.a === r.id && r.b === r.id && !r.other, r);
+    if (await page.$('#viewSheet:not([hidden])')) { await page.goBack(); await W(300); }
+    /* fisk som redan har en individ: den andra fångsten kopplas till samma */
+    await page.evaluate(async () => { const p = passes.find(x => x.id === 'q2'); delete p.catches[0].indiv; await put('passes', p); refresh(); });
+    await open('q3'); await go(); await page.click('[data-nnyes="c:cq2"]'); await W(600);
+    check('kopplas till fiskens individ', await page.evaluate(id => passes.find(p => p.id === 'q2').catches[0].indiv === id && indivs.length === 2, r.id));
     check('inga sidfel', !page.errors.length, page.errors);
   },
   async 'Sök återfångster med fjällmatchning'(b, base) {
@@ -1193,7 +1319,8 @@ const scenarios = {
     check('samma fisk hittas som stark träff', items.length >= 1 && items[0].includes('Stark') && items[0].includes('2020-05-10') && items[0].includes('2022-06-24'), items);
     check('olika fiskar visas inte', items.length === 1, items);
     check('bilderna ritas med linjer', await page.$eval('.fjcv', c => c.width > 300 && c.height === 260));
-    const cached = (await idbAll(page, 'meta')).filter(m => /^fj2:|^fjp2:/.test(m.k)).length;
+    const cached = (await idbAll(page, 'meta')).filter(m => /^fj2:|^fjp2:/.test(m.k)).length, fine = (await idbAll(page, 'meta')).filter(m => /^fj3:|^fjp3:/.test(m.k)).length;
+    check('finare uträkning för varje bild och par', fine === cached && fine > 0, [cached, fine]);
     check('fjällpunkter och par sparas lokalt', cached >= 4 + 3, cached);
     if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/aterfangst-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(800); await page.$eval('.fjitem', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/aterfangst-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await page.click('#fjGo'); await page.waitForSelector('.fjitem', { timeout: 60000 }); await W(500); }
     await page.click('[data-fjyes]'); await page.fill('[data-fjname]', 'Stora gräsen'); await page.click('[data-fjnew]'); await W(600);
@@ -1466,6 +1593,91 @@ const scenarios = {
     await page.evaluate(async () => { const p = all.find(x => x.id === 'hp2'); p.date = new Date().toISOString().slice(0, 10); p.updatedAt = new Date().toISOString(); await put('passes', p); all = await getAll('passes'); refresh(); });
     await page.evaluate(() => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); openIndView('ivH'); }); await W(400);
     check('ingen gissning när senaste fångsten är färsk', !(await page.$('#ivBody .ivestbox')) && !(await page.$('#ivBody .ivtrend')));
+    check('inga sidfel', page.errors.length === 0, page.errors);
+    await page.context().close();
+  },
+  async 'Andra fiskares fångster på individen'(b, base) {
+    const drive = createDrive(); const { page } = await newApp(b, base, drive, { import: false });
+    page.on('dialog', d => d.accept());
+    await page.evaluate(async () => {
+      const t = new Date().toISOString(), blob = await new OffscreenCanvas(60, 40).convertToBlob({ type: 'image/jpeg' }).catch(() => null);
+      const mk = async (id, date, w) => { await put('photos', { id: 'ph-' + id, blob }); await put('passes', { id: 'p' + id, date, water: 'Gräsdammen', spot: 'Udden', photos: [], catches: [{ id: 'c' + id, species: 'Gräskarp', weight: w, length: 100, count: 1, photos: ['ph-' + id], sides: { ['ph-' + id]: 'V' }, boxes: { ['ph-' + id]: [0, 0, 1, 1] }, indiv: 'ivX' }], createdAt: t, updatedAt: t }); };
+      const c = new OffscreenCanvas(60, 40); c.getContext('2d').fillRect(0, 0, 60, 40); const bl = await c.convertToBlob({ type: 'image/jpeg' });
+      await mk('1', '2024-06-01', 12); await put('photos', { id: 'ph-1', blob: bl });
+      await put('passes', { id: 'swX', kind: 'swim', water: 'Gräsdammen', name: 'Vassen', lat: 57.1, lon: 14.2, updatedAt: t });
+      await put('passes', { id: 'ivX', kind: 'indiv', name: 'Bettan', species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      await put('passes', { id: 'ivY', kind: 'indiv', name: 'Doris', species: 'Gräskarp', water: 'Gräsdammen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); render();
+    });
+    // Allt utanför individen ska vara oförändrat: statistik, PB, pass, bokslut och Wrapped
+    const outside = () => page.evaluate(() => { const y = todayStr().slice(0, 4); return JSON.stringify([passes.length, passes.flatMap(p => p.catches).length, Object.entries(PB).map(([k, v]) => [k, v.w && v.w.c.weight]), rapHtml(y, 'none').length, rapHtml('2024', 'none').length, (p => catchCardInfo(p, p.catches[0]))(passes.find(p => p.id === 'p1'))]); });
+    await tab(page, 'stats'); await W(300); const before = await outside();
+    await tab(page, 'indiv'); await W(300); await page.click('[data-iv="ivX"]'); await W(300);
+    check('ingen kurva med en fångst', !(await page.$('#ivBody .gsvg')));
+    await page.click('#ivExt'); await W(200);
+    await page.click('#xSave'); await W(200);
+    check('datum krävs', !!(await page.$('#extDlg[open]')));
+    await page.fill('#xDate', '2025-08-10'); await page.fill('#xWeight', 'abc'); await page.click('#xSave'); await W(200);
+    check('ogiltig vikt stoppas', !!(await page.$('#extDlg[open]')));
+    await page.fill('#xAngler', 'Kalle'); await page.fill('#xTime', '06:15'); await page.fill('#xWeight', '16,25'); await page.fill('#xLength', '108,5'); await page.fill('#xSpot', 'Vassen'); await page.fill('#xBait', 'Majs'); await page.fill('#xNotes', 'Via Messenger');
+    await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#xPhs [data-xs]');
+    await page.click('#xPhs [data-xs]'); check('sida', (await page.textContent('#xPhs [data-xs]')) === 'Vänster');
+    if (process.env.SHOT) { await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-form-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); await W(200); await page.screenshot({ path: process.env.SHOT + '/annan-form-dator.png' }); }
+    await page.click('#xSave'); await W(500);
+    const body = () => page.textContent('#ivBody');
+    check('tillväxtkurvan får punkten', (await page.$$('#ivBody .gsvg circle.ivext')).length === 1 && (await page.textContent('#ivBody .gsvg')).includes('16,3') && (await body()).includes('Gröna prickar'), await page.textContent('#ivBody .gsvg'));
+    check('i tidslinjen med namn', (await page.$$('#ivBody .ivtl li')).length === 2 && (await page.textContent('#ivBody .ivtl li.ivx')).includes('fångad av Kalle') && (await page.textContent('#ivBody .ivtl li.ivx')).includes('+4,25') && (await page.textContent('#ivBody .ivtl li.ivx')).includes('Via Messenger'));
+    check('nyckeltal', (await page.textContent('#ivBody .kpis')).includes('varav 1 av andra'));
+    check('nålen på swimmet', (await page.$$('#ivBody #ivMap')).length === 1);
+    if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '/annan-dator.png' }); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-kurva-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(300); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/annan-kurva-mobil.png' }); await page.$eval('#ivExt', e => e.scrollIntoView()); await W(200); await page.screenshot({ path: process.env.SHOT + '/annan-lista-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    check('statistik, PB, bokslut och delakort oförändrade', (await outside()) === before, [before, await outside()]);
+    // Ändra
+    await page.click('[data-ivxed]'); await W(200);
+    check('värdena finns kvar', (await page.inputValue('#xWeight')) === '16,25' && (await page.inputValue('#xLength')) === '108,5' && (await page.inputValue('#xAngler')) === 'Kalle');
+    await page.fill('#xWeight', '17'); await page.click('#xSave'); await W(400);
+    check('ändrad, inte dubblerad', await page.evaluate(() => { const o = indivs.find(i => i.id === 'ivX').others; return o.length === 1 && o[0].weight === 17; }));
+    // Vikt i gram: varning, rättas med ett tryck i formuläret och i individvyn
+    await page.click('[data-ivxed]'); await W(200);
+    for (const v of ['21390', '21 390']) { await page.fill('#xWeight', v); check('varning för gram: ' + v, (await page.textContent('#xWarn')).includes('21,39 kg') && await page.isVisible('#xFix'), await page.textContent('#xWarn')); }
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/varning-form.png' });
+    await page.click('#xFix'); check('rättad i formuläret', (await page.inputValue('#xWeight')) === '21,39' && !(await page.isVisible('#xWarn')));
+    await page.fill('#xWeight', '21390'); await page.click('#xSave'); await W(400);
+    check('varning vid kurvan', (await page.textContent('#ivBody .wwarn')).includes('Fångst 2'));
+    if (process.env.SHOT) { await page.$eval('#ivBody .wwarn', e => e.scrollIntoView()); await page.screenshot({ path: process.env.SHOT + '/varning-vy.png' }); }
+    await page.click('[data-ivfix]'); await W(400);
+    check('rättad vid kurvan', await page.evaluate(() => indivs.find(i => i.id === 'ivX').others[0].weight === 21.39) && !(await page.$('#ivBody .wwarn')));
+    // Tre mätningar: trendlinjen syns genom hela diagrammet även när senaste fångsten är nära idag
+    await page.evaluate(async () => { const o = indivs.find(i => i.id === 'ivX').others[0]; const d = new Date(); d.setDate(d.getDate() - 200);
+      await saveExt('ivX', { ...o, id: 'x0', date: '2012-06-10', weight: 13.9, photos: [], angler: 'Pelle' }); await saveExt('ivX', { ...o, date: d.toISOString().slice(0, 10) });
+      const p = passes.find(x => x.id === 'p1'); p.date = '2022-06-20'; p.catches[0].weight = 18.9; await put('passes', p); document.querySelector('#indView').close(); openIndView('ivX'); });
+    await W(300);
+    { const l = await page.$eval('#ivBody .ivreg', e => ['x1', 'x2', 'y1', 'y2'].map(k => +e.getAttribute(k))), ys = await page.$$eval('#ivBody .gsvg g circle', c => c.map(x => +x.getAttribute('cy')));
+      check('trendlinje genom alla mätningar', l[1] - l[0] > 300 && l[3] < l[2], l); check('18,9 kg ligger klart över 13,9 kg', ys[0] - ys[1] > 50 && ys[1] - ys[2] > 20, ys); }
+    if (process.env.SHOT) { await page.$eval('#ivBody .gsvg', e => e.scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/trend-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(200); await page.$eval('#ivBody .gsvg', e => e.scrollIntoView({ block: 'center' })); await W(200); await page.screenshot({ path: process.env.SHOT + '/trend-mobil.png' }); await page.setViewportSize({ width: 1200, height: 850 }); }
+    await page.evaluate(async () => { const i = indivs.find(i => i.id === 'ivX'); i.others = i.others.filter(x => x.id !== 'x0'); await saveRec(i); });
+    // Avbruten: den nya bilden städas bort
+    const nPh = () => page.evaluate(async () => (await getKeys('photos')).length); const n0 = await nPh();
+    await page.click('#ivExt'); await W(200); await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PNG }); await page.waitForSelector('#xPhs [data-xs]'); await page.click('#xCancel'); await W(400);
+    check('avbruten lämnar inget kvar', (await nPh()) === n0 && await page.evaluate(() => indivs.find(i => i.id === 'ivX').others.length === 1), [n0, await nPh()]);
+    // Fjällmatchning, ruta och namnbyte på swimmet
+    check('bilden finns i fjällsökningen', await page.evaluate(() => fjEntries('Gräsdammen', 'Gräskarp').length === 2 && fjWaters()[0].n === 2));
+    await page.evaluate(async () => { const e = fjEntries('Gräsdammen', 'Gräskarp').find(x => x.p.ext); const box = { ...e, box: [0.1, 0.1, 0.9, 0.9], side: 'H' }; openFishBox([box], 0, null); }); await W(300);
+    await page.click('#fbSave'); await W(300);
+    check('rutan sparas på individen, inget låtsaspass', await page.evaluate(async () => { const o = indivs.find(i => i.id === 'ivX').others[0], L = await getAll('passes'); return o.sides[o.photos[0]] === 'H' && o.boxes[o.photos[0]].length === 4 && !L.some(x => !x.id); }));
+    await page.evaluate(() => renameIndivSpots('Gräsdammen', 'Vassen', 'Stora vassen'));
+    check('swimnamnet följer med', await page.evaluate(() => indivs.find(i => i.id === 'ivX').others[0].spot === 'Stora vassen'));
+    await page.click('#ivClose'); await W(200);
+    check('kortet i listan', (await page.textContent('[data-iv="ivX"]')).includes('2 fångster (1 av andra)'), await page.textContent('[data-iv="ivX"]'));
+    // Synk: posten och bilden följer med, städningen tar inte bort bilden
+    await page.click('#syncPill'); await W(3000);
+    const r = await page.evaluate(async () => { const i = indivs.find(x => x.id === 'ivX'); return { ph: i.others[0].photos[0], local: (await getKeys('photos')).includes(i.others[0].photos[0]) }; });
+    const j = drive.json() || { passes: [] };
+    check('synkas med bild', r.local && !!j.passes.find(x => x.id === 'ivX')?.others?.length && [...drive.files.values()].some(f => f.name === 'photo-' + r.ph + '.jpg'), r);
+    // Slå ihop, ta bort fångsten
+    await page.evaluate(async () => { await mergeIndiv('ivX', 'ivY'); refresh(); openIndView('ivY'); }); await W(300);
+    check('följer med vid ihopslagning', (await page.$$('#ivBody .ivtl li')).length === 2 && await page.evaluate(() => indivs.find(i => i.id === 'ivY').others[0].indiv === 'ivY'));
+    await page.click('[data-ivxed]'); await W(200); await page.click('#xDel'); await page.click('#xDel'); await W(400);
+    check('borttagen med bild', (await page.$$('#ivBody .ivtl li')).length === 1 && await page.evaluate(async id => !indivs.find(i => i.id === 'ivY').others && !(await getKeys('photos')).includes(id), r.ph));
     check('inga sidfel', page.errors.length === 0, page.errors);
     await page.context().close();
   },
@@ -2509,6 +2721,39 @@ const scenarios = {
     check('diagram med mållinje och fiskar', !!(await page.$('.grule[open] .gchart .gcgoal')) && (await page.$$('.grule[open] .gcdot')).length > 0);
     await page.reload(); await W(800); await tab(page, 'idag'); await W(300);
     check('målen för alla år sparas', (await page.$$('.grule')).length === 2);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Fångstmål från ett visst vattendrag'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
+    await ctx.clock.install({ time: new Date('2027-06-15T10:00:00') });
+    await setup(ctx, createDrive(), {});
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message)); page.on('dialog', d => d.accept());
+    await page.goto(base + '/index.html'); await W(400); if (await page.$('#welcome[open]')) await page.click('#wClose');
+    const add = (id, water, species, weight) => page.evaluate(async a => { const p = { id: a.id, water: a.water, date: '2027-06-10', catches: [{ id: 'c' + a.id, species: a.species, weight: a.weight }], updatedAt: '2027-06-10T18:00:00.000Z' }; await put('passes', p); all.push(p); refresh(); renderIdag(); }, { id, water, species, weight });
+    await add('v1', 'Kyrkviken', 'Karp', 9); await add('v2', 'Storsjön', 'Gräskarp', 17);
+    await tab(page, 'idag'); await W(300); await page.click('#goalAdd'); await W(200);
+    await page.click('#glAddRule'); const r1 = page.locator('.glrule').nth(0);
+    check('vattnen i dagboken går att välja', await page.evaluate(() => { const o = [...document.querySelectorAll('#glWaters option')].map(x => x.value); return o.includes('Kyrkviken') && o.includes('Storsjön'); }));
+    await r1.locator('[data-r=waters]').fill('3'); await r1.locator('[data-r=sp]').fill('Gräskarp'); await r1.locator('[data-r=kg]').fill('15'); await r1.locator('[data-r=water]').fill('kyrkviken');
+    check('målets text har vattnet', (await r1.locator('[data-rprev]').textContent()) === 'En gräskarp över 15 kg från Kyrkviken (2027)', await r1.locator('[data-rprev]').textContent());
+    check('olika vatten stängs av när ett vatten är valt', await r1.locator('[data-r=waters]').isDisabled() && !(await r1.locator('[data-r=waters]').inputValue()) && await r1.locator('[data-rwnew]').isHidden());
+    await page.click('#glAddRule'); const r2 = page.locator('.glrule').nth(1); await r2.locator('[data-r=water]').fill('Växjösjön');
+    check('okänt vatten ger en upplysning', await r2.locator('[data-rwnew]').isVisible());
+    await r2.locator('[data-r=sp]').fill('Karp'); await page.click('#glSave'); await W(500);
+    const st = () => page.evaluate(() => goalProgress(2027).rows.map(r => r.rule.done));
+    check('fisk från andra vatten räknas inte', JSON.stringify(await st()) === '[false,false]', await st());
+    await add('v3', 'Växjösjön', 'Spegelkarp', 6); await W(200);
+    check('målet uppfylls när fisken från rätt vatten finns', JSON.stringify(await st()) === '[false,true]' && (await page.textContent('.goalrow.done')).includes('En karp från Växjösjön'), await st());
+    await add('v4', 'Kyrkviken', 'Gräskarp', 15.5); await W(200);
+    check('viktmålet uppfylls från rätt vatten', JSON.stringify(await st()) === '[true,true]' && (await page.textContent('.goalcard')).includes('15,5 kg'), await st());
+    await page.click('#goalEdit'); await W(200);
+    check('vattnet är kvar när målen öppnas igen', (await page.locator('.glrule [data-r=water]').nth(0).inputValue()) === 'Kyrkviken');
+    await page.click('#glCancel');
+    await page.evaluate(() => openWaterRename('Kyrkviken')); await page.fill('#wrName', 'Kyrkviken norra'); await page.click('#wrGo'); await W(600);
+    check('målet följer med när vattnet byter namn', await page.evaluate(() => getGoals(2027).rules[0].water) === 'Kyrkviken norra' && JSON.stringify(await st()) === '[true,true]' && (await idbAll(page, 'passes')).find(x => x.id === 'settings-goals-2027').rules[0].water === 'Kyrkviken norra');
+    // namnbyte i december får inte flytta årets mål till nästa år
+    await page.clock.setFixedTime(new Date('2027-12-20T10:00:00')); await page.evaluate(() => openWaterRename('Växjösjön')); await page.fill('#wrName', 'Växjö sjö'); await page.click('#wrGo'); await W(600);
+    check('namnbyte i december låter årets mål stå kvar', await page.evaluate(() => { renderIdag(); return !!getGoals(2027) && !getGoals(2028) && getGoals(2027).rules[1].water === 'Växjö sjö'; }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Mål satta i december flyttas till nästa år'(b, base) {
