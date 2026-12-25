@@ -50,7 +50,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/import.js`: Hitta saknade pass, importera vatten.
   - `js/start.js`: säkerhetskopia, exempeldata, bakåtknappen, offline, uppstart.
   - Kod som körs direkt när en fil laddas får bara använda namn från samma eller tidigare filer (funktioner anropade från händelser går bra). Ny fil: lägg till den i `index.html` och i `CORE` i `sw.js`.
-- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `vendor/anthropic-sdk/LICENSE`. Appens egen licens (`LICENSE`) är "Alla rättigheter förbehållna".
+- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov (namnet står även i `LATER` i `sw.js`). Licensen finns i `vendor/anthropic-sdk/LICENSE`. Appens egen licens (`LICENSE`) är "Alla rättigheter förbehållna".
 - Alla poster ligger i IndexedDB-lagret `passes` och skiljs åt med `kind`:
   - pass (ingen `kind`), `swim`, `wnote`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `settings`
   - Raderade poster sparas som `{id,deleted,updatedAt}` så att raderingen följer med i synken.
@@ -62,7 +62,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-25g på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-25h på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

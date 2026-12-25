@@ -1,6 +1,6 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-25g';
+const VERSION = '2026-12-25h';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
@@ -9,6 +9,12 @@ const CORE = ['./', './index.html', './integritet.html', './app.js', './js/bilde
   './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './vendor/leaflet/images/layers.png', './vendor/leaflet/images/layers-2x.png',
   './vendor/leaflet/images/marker-icon.png', './vendor/leaflet/images/marker-icon-2x.png', './vendor/leaflet/images/marker-shadow.png'];
 
+// Sparas först när de används, men följer med till nästa version (byts filnamnet ska det bytas här också)
+const LATER = ['./anthropic-sdk-1.8.0.js'];
+// Stora filer som sällan ändras: finns samma fil redan sparad hämtas den inte igen
+const STATIC = /\.(mp3|png|json)$|\/vendor\//;
+const HOME = new URL('./', self.location).pathname;
+
 // Typsnitten ligger hos Google. De sparas också, så att appen ser ut som vanligt utan nät.
 const EXT = ['https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap'];
 // Så länge väntar appen på nätet innan den tar det sparade (svagt nät vid vattnet ska inte ge en tom skärm)
@@ -16,14 +22,15 @@ const WAIT = 3000;
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
-    const c = await caches.open(CACHE);
+    const c = await caches.open(CACHE), olds = [];
+    for (const k of await caches.keys()) if (k.startsWith('metedagboken-') && k !== CACHE) olds.push(await caches.open(k));
     // En fil i taget: misslyckas en (tillfälligt nätfel) sparas resten ändå. addAll sparar inget alls om en enda fil fallerar.
-    await Promise.all(CORE.map(u => withTimeout(save(c, u), 30000).catch(() => {})));
-    // Det som förra versionen sparat (kartbibliotek, typsnitt, filer som inte gick att hämta nu) följer med, så att inget försvinner vid en uppdatering
-    for (const k of await caches.keys()) {
-      if (!k.startsWith('metedagboken-') || k === CACHE) continue;
-      const old = await caches.open(k);
-      for (const req of await old.keys()) if (!(await c.match(req))) { const res = await old.match(req); if (res) await c.put(req, res).catch(() => {}); }
+    await Promise.all(CORE.map(u => withTimeout(save(c, u, olds), 30000).catch(() => {})));
+    // Det som förra versionen sparat och den här använder (typsnitt, filer som inte gick att hämta nu) följer med, så att inget försvinner
+    // vid en uppdatering. Resten, till exempel förra versionens kod, lämnas så att lagret inte växer för varje version.
+    const own = new Set([...CORE, ...LATER].map(u => new URL(u, self.location).href));
+    for (const old of olds) {
+      for (const req of await old.keys()) if ((own.has(req.url) || new URL(req.url).origin !== location.origin) && !(await c.match(req))) { const res = await old.match(req); if (res) await c.put(req, res).catch(() => {}); }
     }
     await Promise.all(EXT.map(async u => { if (await c.match(u)) return; try { const res = await withTimeout(fetch(u, { mode: 'no-cors' }), WAIT * 3); if (res.ok || res.type === 'opaque') await c.put(u, res); } catch {} }));
     await self.skipWaiting();
@@ -32,7 +39,14 @@ self.addEventListener('install', e => {
 
 /* Cloudflare skickar /index.html vidare till / (och /integritet.html till /integritet). Ett svar som har vidarebefordrats
    får inte användas för att öppna en sida, så det sparas som ett vanligt svar. Annars öppnas appen inte utan nät direkt efter en uppdatering. */
-async function save(c, u) {
+async function save(c, u, olds = []) {
+  if (STATIC.test(u)) for (const o of olds) {
+    const m = await o.match(u), tag = m && m.headers.get('ETag'); if (!tag) continue;
+    const r = await fetch(u, { headers: { 'If-None-Match': tag } });   // 304 = oförändrad
+    if (r.status === 304) return c.put(u, m);
+    if (r.ok && !r.redirected) return c.put(u, r);
+    break;
+  }
   const res = await fetch(new Request(u, { cache: 'reload' }));
   if (!res.ok) throw new Error('HTTP ' + res.status);
   await c.put(u, res.redirected ? new Response(await res.blob(), { status: res.status, headers: res.headers }) : res);
@@ -69,8 +83,15 @@ self.addEventListener('fetch', e => {
     return;
   }
 
+  // En annan fil öppnad direkt i webbläsaren: får inte heller sparas som startsida
+  const home = url.origin === location.origin && (url.pathname === HOME || url.pathname === HOME + 'index.html');
+  if (req.mode === 'navigate' && !home) {
+    e.respondWith(netFirst(req, fetch(req), () => caches.match(req, { ignoreSearch: true }).then(m => m || caches.match('./index.html'))));
+    return;
+  }
+
   // Själva sidan: nätet först, cachen om man är offline
-  if (req.mode === 'navigate' || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname))) {
+  if (home) {
     const net = fetch(req).then(res => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); }
       return res;
@@ -81,7 +102,7 @@ self.addEventListener('fetch', e => {
 
   // Appens kod och utseende: nätet först så att nya versioner alltid följs åt, cachen offline
   if (url.origin === location.origin && /\.(js|css)$/.test(url.pathname) && !url.pathname.endsWith('/sw.js')) {
-    const net = fetch(req).then(res => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); } return res; });
+    const net = fetch(req).then(res => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(url.origin + url.pathname, copy)); } return res; });   // utan ?v=, så att varje fil bara sparas en gång
     e.respondWith(netFirst(req, net, () => caches.match(req, { ignoreSearch: true })));
     return;
   }

@@ -13,6 +13,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const FIX = path.join(os.tmpdir(), 'metedagboken-fixtures.json');
 fs.writeFileSync(FIX, JSON.stringify(fixtures()));
 
+const served = [];   // filer som testservern skickat (inte 304)
 /* Liten JPEG med valfri EXIF (tagningstid och GPS), och en zip utan komprimering, för "Hitta saknade pass". */
 const JPG = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCnRRRXGZH/2Q==', 'base64');
 /* Låtsas-RAW (TIFF-baserad som NEF/ARW): orientering, EXIF-tid, GPS och en inbyggd JPEG-förhandsbild */
@@ -89,7 +90,9 @@ function serve() {
     const srv = http.createServer((q, r) => {
       let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
       const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
-      r.writeHead(200, { ...HEADERS, 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
+      const tag = '"' + require('crypto').createHash('md5').update(fs.readFileSync(f)).digest('hex') + '"';
+      if (q.headers['if-none-match'] === tag) { r.writeHead(304, { ETag: tag }); return r.end(); }
+      served.push(p); r.writeHead(200, { ...HEADERS, ETag: tag, 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
     }).listen(0, 'localhost', () => res(srv));
   });
 }
@@ -654,6 +657,25 @@ const scenarios = {
     check('skyddad visas', !(await page.isVisible('#storageInfo .pzwarn')) && /skyddad/.test(await page.textContent('#storageInfo')));
     check('inga sidfel', !errors.length, errors); await ctx.close();
   },
+  async 'Synk laddar bara ner dagboken när den ändrats'(b, base) {
+    const drive = createDrive(), { ctx, page } = await newApp(b, base, drive);
+    const sy = async () => { const n = drive.reads; await page.evaluate(() => sync()); await W(300); return drive.reads - n; };
+    await page.click('#syncPill'); await W(2500); await sy();
+    check('oförändrad dagbok laddas inte ner', await sy() === 0 && await page.evaluate(() => !syncErr));
+    await page.click('#newBtn'); await page.fill('#e_water', 'Egen ändring'); await page.click('#eSave'); await W(1500);
+    check('egen ändring kommer upp', drive.json().passes.some(p => p.water === 'Egen ändring'));
+    check('ingen nedladdning efter egen ändring', await sy() === 0);
+    const f = drive.file('fiskedagbok.json'), j = drive.json(); j.passes.push({ id: 'annan', date: '2025-08-08', water: 'Annan enhet', catches: [], photos: [], updatedAt: new Date().toISOString() }); f.body = Buffer.from(JSON.stringify(j)); f.v++;
+    check('ändring från annan enhet hämtas', await sy() === 1 && await page.evaluate(() => all.some(p => p.id === 'annan')));
+    await page.evaluate(async () => { await del('passes', 'annan'); all = all.filter(p => p.id !== 'annan'); });
+    check('saknas något här laddas dagboken ner', await sy() === 1 && await page.evaluate(() => all.some(p => p.id === 'annan')) && drive.json().passes.some(p => p.id === 'annan'));
+    // Säkerhetskopian ska innehålla det som låg i molnet även när dagboken inte laddats ner
+    const bk = [...drive.files.values()].find(x => x.name.startsWith('fiskedagbok-backup-')); if (bk) drive.files.delete(bk.id); await sy(); const before = drive.file('fiskedagbok.json').body.toString();
+    await page.click('#newBtn'); await page.fill('#e_water', 'Efter kopian'); await page.click('#eSave'); await W(1500);
+    const nb = [...drive.files.values()].find(x => x.name.startsWith('fiskedagbok-backup-'));
+    check('säkerhetskopian är den förra dagboken', !!nb && nb.body.toString() === before);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Synk raderar inte bilder i pass som sparas eller importeras under synken'(b, base) {
     const drive = createDrive(), ps = fixtures().passes.slice(0, 5);
     ps.forEach((p, i) => { p.photos = ['gammal' + i]; drive.add('photo-gammal' + i + '.jpg', PNG); });
@@ -817,6 +839,13 @@ const scenarios = {
     const ms = Date.now() - t0;
     check('öppnas på svagt nät inom 10 sekunder', ms < 10000 && (await page.textContent('body').catch(() => '')).includes('Testsjön'), { ms, tC, hung, hungU, h1: await page.evaluate(() => [document.readyState, typeof countVisit, document.body.textContent.includes('Testsjön'), document.body.textContent.slice(0, 200)]).catch(e => e.message), err: page.errors });
     await ctx.unroute(weakR); await page.reload(); await W(1500);
+    check('varje fil sparas en gång', await page.evaluate(async k => (await (await caches.open(k)).keys()).every(r => !r.url.includes('?v=')), own.find(k => k.startsWith('metedagboken-'))));
+    /* En annan av appens filer öppnad direkt får inte bli appens startsida */
+    await page.goto(base + '/storfisk.json'); await W(500); await ctx.setOffline(true); await page.goto(base + '/').catch(() => {}); await W(1200);
+    check('startsidan är appen även när en annan fil öppnats', (await page.textContent('h1').catch(() => '')) === 'Metedagboken');
+    await ctx.setOffline(false); await page.reload(); await W(1000);
+    await page.evaluate(async k => { const c = await caches.open(k); await c.put('js/borttagen.js?v=1', new Response('x')); await c.put('anthropic-sdk-1.8.0.js', new Response('sdk')); await c.put('https://fonts.gstatic.com/x.woff2', new Response('f')); }, own.find(k => k.startsWith('metedagboken-')));
+    served.length = 0;
     /* Ny version av appen: den gamla cachen tas bort, men kartbiblioteket och resten ska följa med */
     const swSrc = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').replace(/const VERSION = '[^']+'/, "const VERSION = 'test-ny'");
     const SWF = path.join(ROOT, 'sw.js'), swOrig = fs.readFileSync(SWF, 'utf8');
@@ -824,6 +853,9 @@ const scenarios = {
     for (let n = 0; n < 60; n++) { const k = await page.evaluate(() => caches.keys()); if (k.includes('metedagboken-test-ny') && !k.some(x => x.startsWith('metedagboken-') && x !== 'metedagboken-test-ny')) break; await W(500); } console.log('    uppdatering tog', Date.now() - tU, 'ms'); } finally { fs.writeFileSync(SWF, swOrig); }
     const keys = await page.evaluate(() => caches.keys());
     check('ny version: bara den nya cachen finns kvar', keys.includes('metedagboken-test-ny') && keys.filter(k => k.startsWith('metedagboken-')).length === 1, await page.evaluate(async k => { const r = await navigator.serviceWorker.getRegistration(); return [k, r.active && r.active.state, r.waiting && r.waiting.state, r.installing && r.installing.state]; }, keys));
+    const inNew = await page.evaluate(async () => (await (await caches.open('metedagboken-test-ny')).keys()).map(r => r.url));
+    check('gammal kod följer inte med, men typsnitt och AI-biblioteket', !inNew.some(u => u.includes('borttagen')) && inNew.some(u => u.includes('x.woff2')) && inNew.some(u => u.includes('anthropic-sdk')), inNew);
+    check('oförändrad musik och kartbibliotek hämtas inte igen', served.includes('/app.js') && !served.some(p => /wrapped\.mp3|vendor/.test(p)) && ['wrapped.mp3', 'vendor/leaflet/leaflet.js', 'storfisk.json'].every(f => inNew.includes(base + '/' + f)), served);
     await ctx.setOffline(true); await page.reload(); await W(1500);
     check('öppnas utan nät direkt efter en uppdatering', (await page.textContent('h1')) === 'Metedagboken' && await page.evaluate(() => !!window.L && typeof window.L.map === 'function'), await page.evaluate(() => typeof window.L));
     check('passen syns utan nät', (await page.$$('#list .card')).length > 0 || (await page.textContent('body')).includes('Testsjön'));

@@ -45,11 +45,12 @@ async function gfetch(url,opt={}){
   return r;
 }
 const DRIVE='https://www.googleapis.com/drive/v3/files',UPLOAD='https://www.googleapis.com/upload/drive/v3/files';
-async function driveList(){let files=[],pt='';do{const j=await (await gfetch(`${DRIVE}?spaces=appDataFolder&pageSize=1000&fields=nextPageToken,files(id,name,modifiedTime,version)${pt?'&pageToken='+pt:''}`)).json();files.push(...(j.files||[]));pt=j.nextPageToken}while(pt);return files}
+async function driveList(){let files=[],pt='';do{const j=await (await gfetch(`${DRIVE}?spaces=appDataFolder&pageSize=1000&fields=nextPageToken,files(id,name,modifiedTime,version,sha256Checksum)${pt?'&pageToken='+pt:''}`)).json();files.push(...(j.files||[]).map(f=>({...f,tag:f.sha256Checksum})));pt=j.nextPageToken}while(pt);return files}
 async function driveCreate(name,blob){const fd=new FormData();fd.append('metadata',new Blob([JSON.stringify({name,parents:['appDataFolder']})],{type:'application/json'}));fd.append('file',blob);return (await gfetch(`${UPLOAD}?uploadType=multipart&fields=id,name,modifiedTime`,{method:'POST',body:fd})).json()}
 const driveUpdate=(id,blob)=>gfetch(`${UPLOAD}/${id}?uploadType=media`,{method:'PATCH',body:blob});
 const driveGet=id=>gfetch(`${DRIVE}/${id}?alt=media`);
 const unsynced=()=>{const t=ls.get('fd_last')||'';return all.filter(p=>!p.sample&&(p.updatedAt||'')>t).length};
+const sha256=async blob=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer()))].map(b=>b.toString(16).padStart(2,'0')).join('');
 async function driveMeta(id){return (await gfetch(`${DRIVE}/${id}?fields=id,version,modifiedTime`)).json()}
 /* En säkerhetskopia per dag av dagboksfilen i Drive, de senaste sju sparas */
 async function driveBackup(files,txt){
@@ -107,7 +108,7 @@ const PROV={
     logout:()=>{try{gTok&&google.accounts.oauth2.revoke(gTok)}catch{}gTok=null;['fd_tok','fd_exp','fd_gconn'].forEach(ls.del)},
     list:driveList,getText:async id=>(await driveGet(id)).text(),getBlob:async id=>(await driveGet(id)).blob(),
     create:driveCreate,
-    update:async(id,blob,ver)=>{const m=await driveMeta(id);if(ver!=null&&m.version!=null&&String(m.version)!==String(ver))throw new Error('conflict');await driveUpdate(id,blob)},
+    update:async(id,blob,ver)=>{const m=await driveMeta(id);if(ver!=null&&m.version!=null&&String(m.version)!==String(ver))throw new Error('conflict');await driveUpdate(id,blob);return sha256(blob).catch(()=>'')},
     remove:id=>gfetch(`${DRIVE}/${id}`,{method:'DELETE'})},
   dropbox:{id:'dropbox',name:'Dropbox',configured:()=>!!dbxKey(),ready:()=>DBX.valid()||!!DBX.rt(),
     ensure:async()=>{if(!DBX.valid()){if(DBX.rt())await dbxRefresh();else throw new Error('login')}},
@@ -115,14 +116,14 @@ const PROV={
     exchange:async(code,v)=>DBX.save(await tokenPost('https://api.dropboxapi.com/oauth2/token',{grant_type:'authorization_code',code,client_id:dbxKey(),code_verifier:v,redirect_uri:redirectUri()})),
     logout:()=>{if(DBX.at())fetch(DBXAPI+'/auth/token/revoke',{method:'POST',headers:{Authorization:'Bearer '+DBX.at()}}).catch(()=>{});DBX.clear()},
     list:async()=>{const out=[];let r=await okOr(await dfetch(DBXAPI+'/files/list_folder',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:''})}),'Dropbox'),j=await r.json();
-      for(;;){for(const e of j.entries||[])if(e['.tag']==='file')out.push({id:e.id,name:e.name,modifiedTime:e.server_modified,version:e.rev});
+      for(;;){for(const e of j.entries||[])if(e['.tag']==='file')out.push({id:e.id,name:e.name,modifiedTime:e.server_modified,version:e.rev,tag:e.rev});
         if(!j.has_more)break;j=await (await okOr(await dfetch(DBXAPI+'/files/list_folder/continue',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cursor:j.cursor})}),'Dropbox')).json()}
       return out},
     getText:async id=>(await okOr(await dfetch(DBXC+'/files/download',{method:'POST',headers:{'Dropbox-API-Arg':dbxArg({path:id})}}),'Dropbox')).text(),
     getBlob:async id=>(await okOr(await dfetch(DBXC+'/files/download',{method:'POST',headers:{'Dropbox-API-Arg':dbxArg({path:id})}}),'Dropbox')).blob(),
     create:async(name,blob)=>{const j=await (await okOr(await dfetch(DBXC+'/files/upload',{method:'POST',headers:{'Content-Type':'application/octet-stream','Dropbox-API-Arg':dbxArg({path:'/'+name,mode:'overwrite',mute:true})},body:blob}),'Dropbox')).json();return {id:j.id,name:j.name,modifiedTime:j.server_modified,version:j.rev}},
     update:async(id,blob,ver)=>{const r=await dfetch(DBXC+'/files/upload',{method:'POST',headers:{'Content-Type':'application/octet-stream','Dropbox-API-Arg':dbxArg({path:id,mode:ver?{'.tag':'update',update:ver}:'overwrite',mute:true,autorename:false})},body:blob});
-      if(r.status===409)throw new Error('conflict');await okOr(r,'Dropbox')},
+      if(r.status===409)throw new Error('conflict');return (await (await okOr(r,'Dropbox')).json().catch(()=>({}))).rev},
     remove:async id=>okOr(await dfetch(DBXAPI+'/files/delete_v2',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:id})}),'Dropbox')},
   onedrive:{id:'onedrive',name:'OneDrive',configured:()=>!!odId(),ready:()=>OD.valid()||!!OD.rt(),
     ensure:async()=>{if(!OD.valid()){if(OD.rt())await odRefresh();else throw new Error('login')}},
@@ -130,12 +131,12 @@ const PROV={
     exchange:async(code,v)=>OD.save(await tokenPost(OD_AUTH+'/token',{grant_type:'authorization_code',code,client_id:odId(),code_verifier:v,redirect_uri:redirectUri(),scope:OD_SCOPE})),
     logout:()=>OD.clear(),
     list:async()=>{const out=[];let url=GRAPH+'/special/approot/children?$select=id,name,lastModifiedDateTime,eTag,file&$top=1000';
-      while(url){const j=await (await okOr(await ofetch(url),'OneDrive')).json();for(const e of j.value||[])if(e.file)out.push({id:e.id,name:e.name,modifiedTime:e.lastModifiedDateTime,version:e.eTag});url=j['@odata.nextLink']}
+      while(url){const j=await (await okOr(await ofetch(url),'OneDrive')).json();for(const e of j.value||[])if(e.file)out.push({id:e.id,name:e.name,modifiedTime:e.lastModifiedDateTime,version:e.eTag,tag:e.eTag});url=j['@odata.nextLink']}
       return out},
     getText:async id=>(await okOr(await ofetch(`${GRAPH}/items/${id}/content`),'OneDrive')).text(),
     getBlob:async id=>(await okOr(await ofetch(`${GRAPH}/items/${id}/content`),'OneDrive')).blob(),
     create:async(name,blob)=>{const j=await (await okOr(await ofetch(`${GRAPH}/special/approot:/${encodeURIComponent(name)}:/content`,{method:'PUT',body:blob}),'OneDrive')).json();return {id:j.id,name:j.name,modifiedTime:j.lastModifiedDateTime,version:j.eTag}},
-    update:async(id,blob,ver)=>{const r=await ofetch(`${GRAPH}/items/${id}/content`,{method:'PUT',headers:ver?{'If-Match':ver}:{},body:blob});if(r.status===412)throw new Error('conflict');await okOr(r,'OneDrive')},
+    update:async(id,blob,ver)=>{const r=await ofetch(`${GRAPH}/items/${id}/content`,{method:'PUT',headers:ver?{'If-Match':ver}:{},body:blob});if(r.status===412)throw new Error('conflict');return (await (await okOr(r,'OneDrive')).json().catch(()=>({}))).eTag},
     remove:async id=>okOr(await ofetch(`${GRAPH}/items/${id}`,{method:'DELETE'}),'OneDrive')},
 };
 const provId=()=>{const v=ls.get('fd_provider');if(v&&PROV[v]&&PROV[v].configured())return v;return PROV.google.configured()?'google':Object.keys(PROV).find(k=>PROV[k].configured())||''};
@@ -152,13 +153,23 @@ async function handleOAuthReturn(){
   try{await PROV[pk.p].exchange(code,pk.v);ls.set('fd_provider',pk.p);toast(`Inloggad med ${PROV[pk.p].name}`);return true}
   catch(e){toast('Inloggningen misslyckades: '+e.message);return false}
 }
-/* En säkerhetskopia per dag av dagboksfilen, de senaste sju sparas */
+/* En säkerhetskopia per dag av dagboksfilen, de senaste sju sparas. txt kan vara en funktion som hämtar filen, om den inte redan är nedladdad */
 async function cloudBackup(P,files,txt){
   const name='fiskedagbok-backup-'+todayStr()+'.json';
-  if(!files.some(f=>f.name===name))await P.create(name,new Blob([txt],{type:'application/json'}));
+  if(!files.some(f=>f.name===name)){if(typeof txt==='function')txt=await txt();await P.create(name,new Blob([txt],{type:'application/json'}))}
   const old=files.filter(f=>/^fiskedagbok-backup-\d{4}-\d\d-\d\d\.json$/.test(f.name)&&f.name!==name).sort((a,b)=>b.name.localeCompare(a.name)).slice(6);
   for(const f of old)await P.remove(f.id).catch(()=>{});
 }
+/* Dagboken i molnet laddas bara ner när den ändrats sedan förra synken. tag är filens innehåll (SHA-256 i Drive) eller version
+   (Dropbox, OneDrive), st är [id,updatedAt] för allt i filen. Stämmer inte taggen, eller saknas något här, laddas filen ner som vanligt. */
+const CLOUD_KEY='cloud-seen';
+async function cloudSeen(P,jf,local){
+  if(!jf.tag)return null;
+  const c=(await getOne('meta',CLOUD_KEY).catch(()=>null))?.v;
+  if(!c||c.f!==P.id+':'+jf.id||c.tag!==jf.tag||!Array.isArray(c.st))return null;
+  return c.st.every(([id,t])=>{const l=local.get(id);return l&&(l.updatedAt||'')>=t})?c.st.map(([id,updatedAt])=>({id,updatedAt})):null;
+}
+const cloudSave=(P,jf,tag,list)=>put('meta',{k:CLOUD_KEY,v:{f:P.id+':'+jf.id,tag:tag||'',st:list.map(p=>[p.id,p.updatedAt||''])}}).catch(()=>{});
 async function sync(){
   const P=activeP();
   if(syncing||!P)return;
@@ -175,14 +186,17 @@ async function sync(){
       byName=new Map(files.map(f=>[f.name,f]));
       const jf=byName.get('fiskedagbok.json');
       let remote=[],txt='',ver=null;
-      if(jf){
-        ver=jf.version;txt=await P.getText(jf.id);
+      const m=new Map(all.filter(p=>!p.sample).map(p=>[p.id,p]));
+      const seen=jf?await cloudSeen(P,jf,m):null;
+      if(jf)ver=jf.version;
+      if(seen)remote=seen;
+      else if(jf){
+        txt=await P.getText(jf.id);
         let j;try{j=JSON.parse(txt)}catch{throw new Error(`Dagboken i ${P.name} gick inte att läsa. Inget skrevs över.`)}
         if(!j||!Array.isArray(j.passes))throw new Error(`Dagboken i ${P.name} har fel format. Inget skrevs över.`);
         remote=j.passes;
       }
       const rm=new Map(remote.map(p=>[p.id,p]));
-      const m=new Map(all.filter(p=>!p.sample).map(p=>[p.id,p]));
       let pushNeeded=!jf;
       for(const r of remote){const l=m.get(r.id);if(!l||(r.updatedAt||'')>(l.updatedAt||'')){m.set(r.id,r);await put('passes',r)}}
       for(const [id,l] of m){const r=rm.get(id);if(!r||(l.updatedAt||'')>(r.updatedAt||''))pushNeeded=true}
@@ -201,10 +215,11 @@ async function sync(){
         syncMsg='Sparar dagboken…';syncUI();
         const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});
         if(jf){
-          await cloudBackup(P,files,txt);
-          try{await P.update(jf.id,body,ver)}catch(e){if(e.message==='conflict'){syncMsg='En annan enhet sparade samtidigt, slår ihop igen…';syncUI();continue}throw e}
+          await cloudBackup(P,files,txt||(()=>P.getText(jf.id)));
+          let tag;try{tag=await P.update(jf.id,body,ver)}catch(e){if(e.message==='conflict'){syncMsg='En annan enhet sparade samtidigt, slår ihop igen…';syncUI();continue}throw e}
+          await cloudSave(P,jf,tag,merged);
         }else await P.create('fiskedagbok.json',body);
-      }
+      }else if(!seen)await cloudSave(P,jf,jf.tag,remote);
       done=true;
     }
     if(!done)throw new Error('En annan enhet sparar just nu. Försök igen om en stund.');
