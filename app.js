@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-25d',punkter:['<b>Rättat</b>: nya bilder kunde försvinna om du sparade ett pass, eller importerade en säkerhetskopia, medan en synk pågick.','<b>Besked när lagringen är full</b>: appen säger till om något inte kunde sparas, och det du fyllt i står kvar.','<b>Säkrare kartor</b>: namn från importerade filer visas alltid som vanlig text på kartorna.']},
   {id:'2026-12-25c',punkter:['<b>Synken fortsätter efter skärmlås</b>: avbryts synken för att telefonen låses eller nätet försvinner tar appen upp den igen när du öppnar den, och bara bilderna som är kvar laddas upp. Skärmen hålls också tänd medan bilder synkas.','<b>Rättat</b>: ett kort nätavbrott kunde logga ut dig från Dropbox eller OneDrive.']},
   {id:'2026-12-25b',punkter:['<b>Appen frågar innan den räknar dina besök</b>: inget räknas förrän du sagt ja, och du kan ändra dig under <b>Inställningar</b>.','<b>Integritetspolicy</b>: läs vad som sparas och vart det skickas. Länken finns under <b>Inställningar</b>.','<b>Rättat</b>: appen kunde vägra öppnas utan nät direkt efter en uppdatering på metedagboken.se.']},
   {id:'2026-12-25a',punkter:['<b>Vattendrag på fångstmålen</b>: välj vilket vatten ett mål gäller, till exempel en gräskarp över 15 kg från Kyrkviken eller en karp från Växjösjön. Bara fångster därifrån räknas, och målet blir klart av sig självt när du registrerar rätt fisk. Vattnet behöver inte finnas i dagboken än. Du hittar valet under <b>Ändra</b> vid dina mål på Idag.']},
@@ -292,7 +293,14 @@ const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,
 /* ---------- storage ---------- */
 let dbh;
 const openDB=()=>new Promise((res,rej)=>{const r=indexedDB.open('fiskedagbok',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('passes',{keyPath:'id'});d.createObjectStore('photos',{keyPath:'id'});d.createObjectStore('meta',{keyPath:'k'})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
-const tx=(store,mode,fn)=>new Promise((res,rej)=>{const t=dbh.transaction(store,mode);const s=t.objectStore(store);const r=fn(s);t.oncomplete=()=>res(r&&r.result);t.onerror=()=>rej(t.error)});
+/* Tar utrymmet slut avbryts transaktionen med abort, utan error, så båda måste fångas. Annars väntar sparandet för evigt. */
+const tx=(store,mode,fn)=>new Promise((res,rej)=>{const t=dbh.transaction(store,mode);const s=t.objectStore(store);const r=fn(s);t.oncomplete=()=>res(r&&r.result);
+  const bad=()=>rej(mode==='readwrite'?storeFail(t.error||r?.error):t.error);t.onerror=bad;t.onabort=bad});
+/* Fel när något skulle sparas på enheten: visas en gång, och följer med som e.stored så att anroparen inte visar samma fel igen. */
+let storeFailAt=0;
+function storeFail(err){const e=new Error(err?.name==='QuotaExceededError'?'Lagringen på enheten är full, så ändringen sparades inte. Frigör utrymme och försök igen.':'Ändringen kunde inte sparas på enheten. Försök igen.');
+  e.stored=true;if(Date.now()-storeFailAt>4000){storeFailAt=Date.now();toast(e.message)}return e}
+addEventListener('unhandledrejection',e=>{if(e.reason?.stored)e.preventDefault()});   // användaren har redan fått besked
 const getAll=s=>tx(s,'readonly',st=>st.getAll());
 const put=(s,v)=>tx(s,'readwrite',st=>st.put(v));
 const del=(s,k)=>tx(s,'readwrite',st=>st.delete(k));
@@ -305,10 +313,12 @@ const urlCache=new Map();
 async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id)||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
 /* Bilder som används av ett öppet formulär eller ett sparat utkast men inte finns i något sparat pass än.
    Synkens städning får inte ta bort dem, annars blir bilderna i formuläret tomma. */
+const busyImport=new Set();   // bilder från en säkerhetskopia som håller på att importeras (passen sparas efter bilderna)
 function busyBlobIds(){const s=new Set();
   if(E){for(const id of E.newBlobs?.keys()||[])s.add(id);for(const id of E.swimBlobs?.keys()||[])s.add(id);if(E.p){try{for(const id of blobIds(E.p))s.add(id)}catch{}}for(const id of E.passDraft?.blobIds||[])s.add(id)}
   try{const d=JSON.parse(ls.get('fd_draft')||'null');for(const id of d?.blobIds||[])s.add(id)}catch{}
   for(const id of extBlobs)s.add(id);
+  for(const id of busyImport)s.add(id);
   return s}
 /* Beskuret omslag: crop={x,y,z} = punkten (andelar av bilden) som ska ligga mitt i rutan och zoom (1 = fyller rutan).
    Bilden får data-crop och placeras när den laddats, i sin förälder (som har overflow:hidden). Samma räkning i canvas (cropGeom). */

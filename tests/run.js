@@ -597,6 +597,67 @@ const scenarios = {
     check('skyddad visas', !(await page.isVisible('#storageInfo .pzwarn')) && /skyddad/.test(await page.textContent('#storageInfo')));
     check('inga sidfel', !errors.length, errors); await ctx.close();
   },
+  async 'Synk raderar inte bilder i pass som sparas eller importeras under synken'(b, base) {
+    const drive = createDrive(), ps = fixtures().passes.slice(0, 5);
+    ps.forEach((p, i) => { p.photos = ['gammal' + i]; drive.add('photo-gammal' + i + '.jpg', PNG); });
+    drive.add('fiskedagbok.json', Buffer.from(JSON.stringify({ app: 'fiskedagbok', version: 2, passes: ps })));
+    const { ctx, page } = await newApp(b, base, drive, { import: false });
+    await ctx.route(/drive\/v3\/files\/\w+\?alt=media/, async r => { const f = drive.files.get(r.request().url().match(/files\/(\w+)/)[1]); if (f && f.name.startsWith('photo-')) await W(700); await r.fallback(); });
+    const start = () => page.evaluate(() => { gTok = 'tok'; gExp = Date.now() + 36e5; ls.set('fd_tok', 'tok'); ls.set('fd_exp', gExp); sync(); });
+    const done = () => page.waitForFunction(() => !syncing && !unsynced(), null, { timeout: 20000 });
+    const has = id => page.evaluate(id => getOne('photos', id).then(x => !!x), id);
+    await page.click('#newBtn'); await page.fill('#e_water', 'Synksjön');
+    await (await page.$('#editSheet input[type=file][accept*=image]')).setInputFiles({ name: 'a.png', mimeType: 'image/png', buffer: PNG });
+    await W(1500);   // utkastet sparar bilden i lagret innan synken börjar
+    await start(); await W(900); check('synken pågår när passet sparas', await page.evaluate(() => syncing));
+    await page.click('#eSave'); await W(300);
+    const id = await page.evaluate(() => all.find(x => x.water === 'Synksjön').photos[0]);
+    await done(); check('bilden finns kvar på enheten', await has(id)); check('bilden laddades upp', !!drive.file('photo-' + id + '.jpg'));
+    // bilder som hör till en import ligger i lagret innan passen gör det
+    await page.evaluate(() => { for (const x of ['b1', 'b2']) busyImport.add(x); return Promise.all(['b1', 'b2'].map(id => put('photos', { id, blob: new Blob(['x']) }))); });
+    await start(); await W(200); await done(); check('bilder under import städas inte bort', await has('b1') && await has('b2'));
+    await page.evaluate(() => { busyImport.clear(); return sync(); }); await done(); check('överblivna bilder städas fortfarande', !(await has('b1')) && await has(id));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Namn med HTML-tecken visas som text på kartorna'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 } }); await setup(ctx, createDrive());
+    await ctx.route(/vendor\/leaflet\/leaflet\.(js|css)/, r => r.continue());   // riktiga Leaflet, inte låtsasversionen
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
+    await page.goto(base + '/index.html'); await W(400);
+    await page.evaluate(async () => { const n = 'A <i class="tolkad">b</i>', t = new Date().toISOString(), k = { lat: 56.9, lon: 14.8, updatedAt: t };
+      for (const p of all) await del('passes', p.id);
+      await put('passes', { id: 'h1', kind: 'waterinfo', water: n, ...k }); await put('passes', { id: 'h2', kind: 'swim', water: n, name: n, photos: [], ...k });
+      await put('passes', { id: 'h3', kind: 'wnote', water: n, text: n, date: '2026-01-01', pos: { lat: 56.91, lon: 14.81 }, photos: [], updatedAt: t });
+      await put('passes', { id: 'h4', kind: 'indiv', name: 'Kungen', species: 'Karp', water: n, updatedAt: t });
+      await put('passes', { id: 'h6', kind: 'mask', water: n, spot: n, date: '2026-05-04', items: [], photos: [], ...k, lat: 56.901 });
+      await put('passes', { id: 'h5', date: '2026-05-05', water: n, spot: n, photos: [], ...k, lat: 56.905, catches: [{ id: 'hc', species: 'Karp', weight: 10, indiv: 'h4', photos: [] }] }); });
+    await page.reload(); await W(500);
+    const tips = async where => { let seen = 0; for (const p of await page.$$('.leaflet-interactive')) { if (!(await p.isVisible())) continue; await p.hover({ force: true, timeout: 1000 }).catch(() => {}); await W(80);
+        seen += await page.$$eval('.leaflet-tooltip', e => e.filter(x => x.textContent.includes('<i class=')).length); }
+      check(where + ': namnet visas som text', seen > 0 && !(await page.$('.tolkad')), seen); };
+    await tab(page, 'vatten'); await W(500); await tips('översiktskartan');
+    await page.evaluate(() => openWaterView(swims[0].water)); await W(600); await tips('vattnets karta');
+    await page.evaluate(() => openIndView('h4')); await W(600); await tips('individens karta');
+    await page.evaluate(() => { closeSheets(); openPos({ pos: null }, { water: swims[0].water }, () => {}, {}); }); await W(600); await tips('välj plats');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Full lagring ger besked och inget hänger sig'(b, base) {
+    const drive = createDrive(), { ctx, page } = await newApp(b, base, drive, { import: false });
+    // När utrymmet är slut avbryts transaktionen med abort (inget error). Efterliknas genom att avbryta varje skrivning.
+    await page.evaluate(() => { const org = IDBDatabase.prototype.transaction; window.__full = true;
+      IDBDatabase.prototype.transaction = function (s, m) { const t = org.call(this, s, m); if (m === 'readwrite' && window.__full) { const os = t.objectStore.bind(t);
+        Object.defineProperty(t, 'error', { get: () => new DOMException('fullt', 'QuotaExceededError') });
+        t.objectStore = n => { const st = os(n), put = st.put.bind(st); st.put = v => { const r = put(v); r.addEventListener('success', () => t.abort()); return r; }; return st; }; } return t; }; });
+    await page.click('#newBtn'); await page.fill('#e_water', 'Fulla sjön'); await page.click('#eSave'); await W(700);
+    check('säger att lagringen är full', (await page.$$eval('.toast', e => e.map(x => x.textContent).join(' '))).includes('Lagringen på enheten är full'));
+    check('formuläret är kvar', await page.isVisible('#e_water') && (await page.inputValue('#e_water')) === 'Fulla sjön');
+    drive.add('fiskedagbok.json', Buffer.from(JSON.stringify({ app: 'fiskedagbok', version: 2, passes: fixtures().passes.slice(0, 2) })));
+    await page.evaluate(() => { gTok = 'tok'; gExp = Date.now() + 36e5; ls.set('fd_tok', 'tok'); ls.set('fd_exp', gExp); sync(); }); await W(1500);
+    check('synken hänger inte', await page.evaluate(() => !syncing && syncErr.includes('Lagringen på enheten är full')), await page.evaluate(() => [syncing, syncErr]));
+    await page.evaluate(() => { window.__full = false; }); await page.click('#eSave'); await W(700);
+    check('går att spara när det finns plats', await page.evaluate(() => all.some(x => x.water === 'Fulla sjön')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Synk under ifyllning tar inte bort bilderna i formuläret'(b, base) {
     const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
     await page.click('#syncPill'); await W(2500);

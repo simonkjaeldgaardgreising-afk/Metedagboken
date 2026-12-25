@@ -321,9 +321,9 @@ async function saveMask(){
   const used=new Set(p.photos);
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});
   const old=all.find(x=>x.id===p.id);
-  if(old)for(const id of photoIds(old))if(!used.has(id))await del('photos',id);
   p.updatedAt=new Date().toISOString();p.createdAt=p.createdAt||p.updatedAt;
-  await put('passes',p);
+  await put('passes',p);   // före raderingen, så att bilderna finns kvar om det inte går att spara
+  if(old)for(const id of photoIds(old))if(!used.has(id))await del('photos',id);
   all=all.filter(x=>x.id!==p.id).concat(p);refresh();
   ui.mWater=ui.mWater&&ui.mWater!==p.water?'':ui.mWater;
   if(E.fmSkip){fmDoSkip(E.fmSkip);E.fmSkip.done=true}
@@ -1014,9 +1014,9 @@ async function save(){
   if(p.env){for(const id in p.env)if(!(p.photos||[]).includes(id))delete p.env[id];if(!Object.keys(p.env).length)delete p.env}
   for(const [id,blob] of E.newBlobs)if(used.has(id))await put('photos',{id,blob});
   const old=all.find(x=>x.id===p.id);
-  if(old)for(const id of blobIds(old))if(!used.has(id))await del('photos',id);
   p.updatedAt=new Date().toISOString();p.createdAt=p.createdAt||p.updatedAt;
-  await put('passes',p);
+  await put('passes',p);   // före raderingen, så att bilderna finns kvar om det inte går att spara
+  if(old)for(const id of blobIds(old))if(!used.has(id))await del('photos',id);
   all=all.filter(x=>x.id!==p.id).concat(p);refresh();
   if(p.spot&&(E.swimNew?.length||($('#e_swimpos')?.checked&&p.lat!=null))){
     const rec=structuredClone(findSwim(p.water,p.spot)||{id:uid(),kind:'swim',water:p.water,name:p.spot,lat:null,lon:null,notes:'',photos:[]});

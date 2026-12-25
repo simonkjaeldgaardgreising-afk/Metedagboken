@@ -194,8 +194,9 @@ async function sync(){
       if(up.length||down.length){syncBig=true;syncAwake()}
       for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f);syncTries=0;syncBeat++}
       for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b});syncTries=0;syncBeat++}
-      const busy=busyBlobIds();
-      for(const id of localIds)if(!needed.has(id)&&!busy.has(id)&&!all.some(p=>p.sample&&blobIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
+      // needed räknades ut innan bilderna fördes över. Pass som sparats sedan dess finns i all, så deras bilder får inte städas bort.
+      const busy=busyBlobIds();for(const p of all)if(!p.deleted)for(const id of blobIds(p))busy.add(id);
+      for(const id of localIds)if(!needed.has(id)&&!busy.has(id)){await del('photos',id);urlCache.delete(id)}
       if(pushNeeded){
         syncMsg='Sparar dagboken…';syncUI();
         const body=new Blob([JSON.stringify({app:'fiskedagbok',version:2,updatedAt:started,passes:merged})],{type:'application/json'});
@@ -207,6 +208,7 @@ async function sync(){
       done=true;
     }
     if(!done)throw new Error('En annan enhet sparar just nu. Försök igen om en stund.');
+    for(const p of all)if(!p.deleted&&!p.sample)for(const id of blobIds(p))needed.add(id);   // även det som sparats under synken
     for(const f of files)if(f.name.startsWith('photo-')){const id=f.name.slice(6,-4);if(!needed.has(id)&&Date.now()-Date.parse(f.modifiedTime)>864e5)await P.remove(f.id).catch(()=>{})}
     // behåll ändringar som gjordes i appen medan synken pågick
     const fin=new Map(merged.map(p=>[p.id,p]));
@@ -227,7 +229,7 @@ async function sync(){
       syncTries=0;if(hid||!navigator.onLine){syncUI();return}
     }
     syncErr=e.message==='login'?'':net?`Ingen kontakt med ${P.name}. Tryck Synka för att försöka igen.`:e.message;
-    if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
+    if(syncErr&&!e.stored)toast('Synk misslyckades: '+syncErr);syncUI()}
 }
 const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
 async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}

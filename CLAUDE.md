@@ -62,13 +62,14 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-25c på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-25d på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar
 - Ändras vad appen sparar eller skickar, eller vilka tjänster den använder: uppdatera integritetspolicyn `integritet.html` och datumet där. Börjar besöksräkningen samla in mer måste appen fråga om lov igen.
 - Svar från Open-Meteo ska alltid gå genom `localTimes()`, annars blir tiderna en timme fel över sommar-/vintertid.
 - Bilder som är på väg att sparas skyddas av `busyBlobIds()`. Nya ställen som håller osparade bilder måste läggas till där, annars städar synken bort dem.
+- Leaflets `bindTooltip` och `bindPopup` tolkar text som HTML: använd alltid `esc()` på namn, datum och annan text ur dagboken.
 - Ingen `isolation`/`z-index` på sidhuvudet: det gömmer plusknappen i mobilen.
 - Androids tvingade mörka läge färgar om ljusa bakgrundsbilder och mörk `stroke`. Undvik dem.
 - `openPhotoBox` ovanpå en öppen dialog kräver `o.parent`, annars hamnar rutan bakom.

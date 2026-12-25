@@ -409,7 +409,7 @@ function openWaterView(w,selSwim){
     for(const s0 of pts){const st=stat(s0.name);const col=selSwim&&normS(selSwim)===normS(s0.name)?'#e8590c':'#2f7d32';
       const isArea=s0.area?.length>2&&L.polygon;
       const mk=isArea?L.polygon(s0.area,{color:col,weight:2,fillColor:col,fillOpacity:.3}).addTo(viewMap):L.circleMarker([s0.lat,s0.lon],{radius:9,color:'#fff',weight:2,fillColor:col,fillOpacity:.95}).addTo(viewMap);
-      if(mk.bindTooltip)mk.bindTooltip(s0.name,isArea?{permanent:true,direction:'center',className:'areatip'}:{permanent:true,direction:'top',offset:[0,-8]});
+      if(mk.bindTooltip)mk.bindTooltip(esc(s0.name),isArea?{permanent:true,direction:'center',className:'areatip'}:{permanent:true,direction:'top',offset:[0,-8]});
       if(isArea)for(const v of s0.area)b.push(v);
       const pop=document.createElement('div');pop.innerHTML=`<b>${esc(s0.name)}</b><br>${st.ps.length} pass · ${st.fish} fisk<br>`;const a=document.createElement('a');a.href='#';a.textContent='Visa pass';a.onclick=e=>{e.preventDefault();openWaterView(w,s0.name)};pop.append(a);mk.bindPopup(pop);b.push([s0.lat,s0.lon])}
     const dg=depthFor(w),dl=dg?addDepthLayers(viewMap,dg.grid):{};
@@ -558,9 +558,9 @@ function openSwimEdit(w,name){
     p.name=nm;p.notes=$('#sw_notes').value;p.lat=num($('#e_lat').value);p.lon=num($('#e_lon').value);delete p._hintLat;delete p._hintLon;
     {const ar=E.getArea?E.getArea():null;if(ar){p.area=ar;const c=areaCentroid(ar);p.lat=+c[0].toFixed(5);p.lon=+c[1].toFixed(5)}else delete p.area}
     for(const [id,blob] of E.newBlobs)if(p.photos.includes(id))await put('photos',{id,blob});
-    if(ex)for(const id of ex.photos||[])if(!p.photos.includes(id))await del('photos',id);
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);
+    if(ex)for(const id of ex.photos||[])if(!p.photos.includes(id))await del('photos',id);
     let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,nm)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,oldName,nm);
     refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;
     toast('Swimmet sparades'+(moved?`, ${moved} pass bytte namn`:''));autoSync();back();
@@ -1019,7 +1019,7 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
   const ir=ids.map(id=>{const L=indivOwn(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
     return {id,L,prev,last,first:L[0],dw:prev&&prev.c.weight!=null&&last.c.weight!=null?last.c.weight-prev.c.weight:null}}).filter(Boolean).sort((a,b)=>b.L.length-a.L.length||(b.dw||0)-(a.dw||0));
   const rec=ir.filter(r=>r.prev);
-  const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${r.first.d.slice(0,4)}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
+  const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${esc(r.first.d.slice(0,4))}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
   /* personbästa och beten */
   const pbs=Object.entries(PBx).filter(([s,b])=>b.w&&A.cs.some(x=>x.c===b.w.c)).map(([s,b])=>({s,c:b.w.c,p:b.w.p})).sort((a,b)=>b.c.weight-a.c.weight);
   const bm=new Map();for(const x of A.cs)if(x.c.bait)bm.set(x.c.bait,(bm.get(x.c.bait)||0)+cnt(x.c));

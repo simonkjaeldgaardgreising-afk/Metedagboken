@@ -48,6 +48,7 @@ async function exportAll(){
 async function importAll(file){
   try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
     for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);await put('meta',{k:'seeded',v:true});
+    for(const ph of j.photos||[])busyImport.add(ph.id);
     for(const ph of j.photos||[]){const b=await (await fetch(ph.data)).blob();await put('photos',{id:ph.id,blob:b})}
     const norm=w=>(w||'').trim().toLowerCase(),now=new Date().toISOString();let n=0,upd=0,dup=0;const fresh=[],before=all.filter(x=>!x.deleted&&!x.sample&&x.kind!=='mask');
     for(const p of j.passes||[]){
@@ -63,7 +64,7 @@ async function importAll(file){
     all=await getAll('passes');refresh();setTab('pass');
     toast(`${n} nya${upd?`, ${upd} uppdaterade`:''}${dup?`, ${dup} fanns redan och hoppades över`:''}`);
     if(fresh.length){const ids=new Set(fresh.map(p=>p.id));await fillWeather(passes.filter(p=>ids.has(p.id)),document.createElement('button'))}else autoSync();
-  }catch{toast('Filen kunde inte läsas som en fiskedagbok')}
+  }catch(e){if(!e?.stored)toast('Filen kunde inte läsas som en fiskedagbok')}finally{busyImport.clear()}
 }
 async function storageInfo(){const el=$('#storageInfo');if(!el)return;let t='';
   try{const e=await navigator.storage.estimate();t=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}

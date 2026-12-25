@@ -412,7 +412,7 @@ async function pickStation(w,list,swim){
     const mb=$('#wvStMap');if(!window.L||!top.length){mb.hidden=true;return}mb.hidden=false;
     stMap=L.map(mb,{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(stMap);const b=[];
     top.forEach((s,k)=>{const m=L.circleMarker([s.lat,s.lon],{radius:11,color:'#fff',weight:2,fillColor:cur&&cur.id===s.id?'#2f9e44':'#1971c2',fillOpacity:.95});
-      if(m.bindTooltip)m.bindTooltip(`${k+1}. ${s.name}`,{permanent:k<4,direction:'top',offset:[0,-8]});m.on('click',()=>choose(s));m.addTo(stMap);b.push([s.lat,s.lon])});
+      if(m.bindTooltip)m.bindTooltip(`${k+1}. ${esc(s.name)}`,{permanent:k<4,direction:'top',offset:[0,-8]});m.on('click',()=>choose(s));m.addTo(stMap);b.push([s.lat,s.lon])});
     if(ref){L.circleMarker([ref.lat,ref.lon],{radius:8,color:'#fff',weight:2,fillColor:'#ff7a1f',fillOpacity:1}).addTo(stMap);b.push([ref.lat,ref.lon])}
     if(b.length>1)stMap.fitBounds(b.slice(0,ref?5:4).concat(ref?[[ref.lat,ref.lon]]:[]),{padding:[30,30],maxZoom:13});else stMap.setView(b[0],11);
     setTimeout(()=>stMap&&stMap.invalidateSize&&stMap.invalidateSize(),60)};
@@ -555,7 +555,7 @@ async function pickSeaStation(w,list,swim){
     const mb=$('#wvSeaMap');if(!window.L||!top.length){mb.hidden=true;return}mb.hidden=false;
     seaMapL=L.map(mb,{scrollWheelZoom:true,wheelPxPerZoomLevel:90});addBase(seaMapL);const b=[];
     top.forEach((s,k)=>{const m=L.circleMarker([s.lat,s.lon],{radius:11,color:'#fff',weight:2,fillColor:cur&&cur.id===s.id?'#2f9e44':'#1971c2',fillOpacity:.95});
-      if(m.bindTooltip)m.bindTooltip(`${k+1}. ${s.name}`,{permanent:k<4,direction:'top',offset:[0,-8]});m.on('click',()=>choose(s));m.addTo(seaMapL);b.push([s.lat,s.lon])});
+      if(m.bindTooltip)m.bindTooltip(`${k+1}. ${esc(s.name)}`,{permanent:k<4,direction:'top',offset:[0,-8]});m.on('click',()=>choose(s));m.addTo(seaMapL);b.push([s.lat,s.lon])});
     if(ref){L.circleMarker([ref.lat,ref.lon],{radius:8,color:'#fff',weight:2,fillColor:'#ff7a1f',fillOpacity:1}).addTo(seaMapL);b.push([ref.lat,ref.lon])}
     if(b.length>1)seaMapL.fitBounds(b.slice(0,ref?3:4).concat(ref?[[ref.lat,ref.lon]]:[]),{padding:[30,30],maxZoom:12});else seaMapL.setView(b[0],10);
     setTimeout(()=>seaMapL&&seaMapL.invalidateSize&&seaMapL.invalidateSize(),60)};
@@ -799,7 +799,7 @@ function knownPlaces(){
   return dedupePts(L,25)}
 const ptColor=k=>({swim:'#2f7d32',fisk:'#ff7a1f','spö':'#4dabf7','mäsk':'#c08a3e',pass:'#4dabf7'})[k]||'#4dabf7';
 function addPtDots(m,pts,onPick){return pts.map(x=>{const mk=L.circleMarker([x.lat,x.lon],{radius:6,color:'#fff',weight:1.5,fillColor:ptColor(x.kind),fillOpacity:.9,bubblingMouseEvents:false}).addTo(m);
-  mk.bindTooltip(x.label,{direction:'top'});mk.on('click',()=>onPick(x));return mk})}
+  mk.bindTooltip(esc(x.label),{direction:'top'});mk.on('click',()=>onPick(x));return mk})}
 /* Var betet låg: c.pos = {lat, lon}. Sätts på kartan, med klistrade koordinater eller från en GPX-fil. */
 function parseCoords(t){t=(t||'').trim();if(!t)return null;
   const at=t.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);if(at)return {lat:+at[1],lon:+at[2]};
@@ -930,7 +930,7 @@ const wnMarkers=new Map();
 function addWnoteMarker(map,n,w,back){
   const mk=L.marker&&L.divIcon?L.marker([n.pos.lat,n.pos.lon],{icon:L.divIcon({className:'wnmk',html:'<span>📍</span>',iconSize:[28,28],iconAnchor:[14,26],popupAnchor:[0,-24]})}).addTo(map)
     :L.circleMarker([n.pos.lat,n.pos.lon],{radius:8,color:'#fff',weight:2,fillColor:'#7048e8',fillOpacity:1}).addTo(map);
-  const t=(n.text||'').split('\n')[0];if(mk.bindTooltip&&t)mk.bindTooltip(t.length>28?t.slice(0,27)+'…':t,{direction:'top',offset:[0,-22]});
+  const t=(n.text||'').split('\n')[0];if(mk.bindTooltip&&t)mk.bindTooltip(esc(t.length>28?t.slice(0,27)+'…':t),{direction:'top',offset:[0,-22]});
   const pop=document.createElement('div');pop.className='wnpop';
   pop.innerHTML=`${n.text?`<p>${esc(n.text.length>300?n.text.slice(0,300)+'…':n.text)}</p>`:''}<span class="sub">${[n.date?shortDate(n.date):'',n.from?'Tips från '+esc(n.from):''].filter(Boolean).join(' · ')}</span>${(n.photos||[]).length?`<div class="thumbs">${n.photos.slice(0,3).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''}`;
   const a=document.createElement('a');a.href='#';a.textContent='Redigera';a.onclick=e=>{e.preventDefault();openWaterNote(w,n.id,back)};pop.append(a);
@@ -972,9 +972,9 @@ function openWaterNote(w,id,back,o={}){
     if(!p.text&&!p.photos.length&&!p.pos){toast('Skriv något, lägg till en bild eller sätt ut en plats');return}
     if(!p.from)delete p.from;delete p.phInfo;
     for(const [bid,blob] of E.newBlobs)if(p.photos.includes(bid))await put('photos',{id:bid,blob});
-    if(ex)for(const bid of ex.photos||[])if(!p.photos.includes(bid))await del('photos',bid);
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);refresh();
+    if(ex)for(const bid of ex.photos||[])if(!p.photos.includes(bid))await del('photos',bid);
     close();toast('Anteckningen sparades');autoSync();if(back)back();
   };
   $('#eForm').onsubmit=e=>{e.preventDefault();doSave()};$('#eSave').onclick=doSave;
@@ -1018,7 +1018,7 @@ function renderOverviewMap(rows){
   ovMap=L.map('wOvMap',{scrollWheelZoom:false});addBase(ovMap);
   const mx=Math.max(1,...pts.map(x=>x.o.n));
   for(const x of pts){const mk=L.circleMarker([x.lat,x.lon],{radius:6+Math.round(8*Math.sqrt(x.o.n/mx)),color:'#fff',weight:2,fillColor:x.o.n?'#ff7a1f':'#5fb2df',fillOpacity:.95}).addTo(ovMap);
-    if(mk.bindTooltip)mk.bindTooltip(x.w,{direction:'top',offset:[0,-8]});
+    if(mk.bindTooltip)mk.bindTooltip(esc(x.w),{direction:'top',offset:[0,-8]});
     const pop=document.createElement('div');pop.className='ovpop';const th=waterThumb(x.w);
     pop.innerHTML=`${th?`<img data-photo="${esc(th)}" alt="">`:''}<b>${esc(x.w)}</b><span class="sub">${x.o.n} pass · ${x.o.c} fisk${x.o.last?' · senast '+esc(x.o.last):''}</span>`;
     const a=document.createElement('a');a.href='#';a.textContent='Öppna vattnet';a.onclick=e=>{e.preventDefault();openWaterView(x.w)};pop.append(a);
