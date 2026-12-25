@@ -101,6 +101,16 @@ function navPush(d){
   NAV.splice(NI+1);NAV.push(d);NI=NAV.length-1;history.pushState({fd:NI},'');
 }
 function navBack(fallback){if(NI>0)history.back();else (fallback||closeSheets)()}
+/* Efter Spara eller Ta bort i ett formulär som öppnats från passets eller mäskningens egen vy: gå tillbaka till stället
+   man öppnade vyn från (albumet, Idag, vattendraget …). Annars, t.ex. för nya pass, görs fallback. */
+function navReturn(id,fallback){
+  const own=d=>(d.t==='view'||d.t==='mask')&&d.id===id,skip=d=>d.t==='edit'||d.t==='lbx'||own(d);
+  if(NAV[NI]?.t==='edit'&&NAV[NI-1]&&own(NAV[NI-1])){
+    let i=NI-1;while(i>=0&&skip(NAV[i]))i--;
+    if(i>=0){history.go(i-NI);return}
+  }
+  fallback();
+}
 function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.mergebar').forEach(x=>x.remove());closeSheets()}
 function navRestore(d){
   navRestoring=true;

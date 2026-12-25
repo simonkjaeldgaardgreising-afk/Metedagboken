@@ -518,6 +518,40 @@ const scenarios = {
       for (const [n, w] of [['mobil', 390], ['dator', 1280]]) { await page.setViewportSize({ width: w, height: 800 }); await page.locator('#album').scrollIntoViewIfNeeded(); await W(200); await page.screenshot({ path: `${process.env.SKARM}/album-${n}.png` }); } }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Tillbaka dit man var efter ändring'(b, base) {
+    for (const vp of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+      const { ctx, page } = await newApp(b, base); const n = vp.width + ' px: ';
+      await page.setViewportSize(vp);
+      await page.evaluate(async () => {
+        const c = document.createElement('canvas'); c.width = c.height = 60; c.getContext('2d').fillRect(0, 0, 60, 60);
+        const blob = await new Promise(r => c.toBlob(r, 'image/jpeg')), t = new Date().toISOString();
+        for (let i = 0; i < 40; i++) { const m = String(12 - Math.floor(i / 4)).padStart(2, '0'); await put('photos', { id: 'nr' + i, blob });
+          await put('passes', { id: 'np' + i, date: `2030-${m}-1${i % 4}`, water: 'Albumsjön', photos: ['nr' + i], catches: [], createdAt: t, updatedAt: t }); }
+        await put('photos', { id: 'nrm', blob });
+        await put('passes', { id: 'nm1', kind: 'mask', date: '2030-12-30', water: 'Albumsjön', items: [], photos: ['nrm'], createdAt: t, updatedAt: t });
+        all = await getAll('passes'); refresh(); render();
+      });
+      const st = () => page.evaluate(() => ({ tab: ui.tab, y: Math.round(scrollY), w: ui.aWater, nav: NAV[NI].t, open: !$('#viewSheet').hidden || !$('#editSheet').hidden, lock: document.body.style.overflow }));
+      const openAt = async id => { await page.click(`.tile:has(img[data-photo="${id}"])`); await W(250); await page.click('#lbxOpen'); await W(300); };
+      await tab(page, 'album'); await W(200); await page.selectOption('#awater', 'Albumsjön'); await W(200);
+      await page.locator('.tile:has(img[data-photo="nr30"])').scrollIntoViewIfNeeded(); await W(300);
+      const a = await st(); check(n + 'albumet är nerscrollat', a.y > 300, a);
+      await openAt('nr30'); await page.click('#vEdit'); await W(300); await page.fill('#e_notes', 'Ändrad'); await page.click('#eSave'); await W(700);
+      let s = await st();
+      check(n + 'sparat pass leder tillbaka till albumet', s.tab === 'album' && s.nav === 'tab' && !s.open && !s.lock, s);
+      check(n + 'samma plats och filter i albumet', Math.abs(s.y - a.y) < 5 && s.w === 'Albumsjön', { a, s });
+      check(n + 'ändringen sparades', await page.evaluate(() => passes.find(p => p.id === 'np30').notes === 'Ändrad'));
+      await openAt('nr30'); await page.click('#vEdit'); await W(300); await page.click('#eDel'); await page.click('#eDel'); await W(600); s = await st();
+      check(n + 'borttaget pass leder tillbaka till albumet', s.tab === 'album' && s.nav === 'tab' && !s.open && Math.abs(s.y - a.y) < 400 && !(await page.$('.tile img[data-photo="nr30"]')), s);
+      await page.check('#amask'); await W(200); await openAt('nrm'); await page.click('#mEdit'); await W(300); await page.click('#eSave'); await W(700); s = await st();
+      check(n + 'sparad mäskning leder tillbaka till albumet', s.tab === 'album' && !s.open, s);
+      await page.evaluate(() => { setTab('vatten'); openWaterView('Albumsjön'); openView('np5'); }); await page.click('#vEdit'); await W(300); await page.click('#eSave'); await W(700);
+      check(n + 'från vattendraget tillbaka till vattendraget', await page.evaluate(() => NAV[NI].t === 'water' && !$('#viewSheet').hidden && $('#editSheet').hidden));
+      await page.evaluate(() => { closeSheets(); setTab('album'); openEdit(null); }); await page.fill('#e_water', 'Nysjön'); await page.click('#eSave'); await W(700); s = await st();
+      check(n + 'nytt pass visas i passlistan', s.tab === 'pass' && !s.open, s);
+      check(n + 'inga sidfel', !page.errors.length, page.errors); await ctx.close();
+    }
+  },
   async 'Zooma i bilder'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.setViewportSize({ width: 390, height: 844 });

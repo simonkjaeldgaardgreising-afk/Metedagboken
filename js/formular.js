@@ -278,7 +278,7 @@ function openMaskEdit(src,copy,fresh){
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
-  if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Mäskningen togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
+  if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();navReturn(p.id,render);toast('Mäskningen togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
   const drawMix=()=>{$('#mixArea').innerHTML=mixChips()+(getMixes().length?`<p class="sub" style="margin:0 0 6px">Tryck på en blandning för att fylla i mäsket. Håll in eller dubbelklicka för att ta bort den.</p>`:'');
     $('#mixArea').querySelectorAll('[data-mix]').forEach(b=>{b.onclick=()=>{const m=getMixes().find(x=>x.id===b.dataset.mix);if(m){maskCollect();p.items=itemsCopy(m.items);renderItems();toast(m.name+' ifylld')}};
       const rm=async()=>{const m=getMixes().find(x=>x.id===b.dataset.mix);if(m&&confirm(`Ta bort blandningen ${m.name}?`)){await saveMixes(getMixes().filter(x=>x.id!==m.id));drawMix()}};b.ondblclick=rm;b.oncontextmenu=e=>{e.preventDefault();rm()}})};
@@ -327,7 +327,7 @@ async function saveMask(){
   all=all.filter(x=>x.id!==p.id).concat(p);refresh();
   ui.mWater=ui.mWater&&ui.mWater!==p.water?'':ui.mWater;
   if(E.fmSkip){fmDoSkip(E.fmSkip);E.fmSkip.done=true}
-  closeSheets();setTab('mask');toast('Mäskningen sparades');autoSync();
+  closeSheets();navReturn(p.id,()=>setTab('mask'));toast('Mäskningen sparades');autoSync();
 }
 
 /* ---------- detail view ---------- */
@@ -548,7 +548,7 @@ function openEdit(src,opt={}){
     for(const f of files){const info=await exifInfo(f);if(info)E.hints.push(info);await addBlob(await shrink(f),info)}
     $('#gpStatus').textContent=`${files.length} bild${files.length>1?'er':''} tillagd${files.length>1?'a':''}.`;renderPhotos();showHint()};
   $('#eGPhotos').onclick=pickGooglePhotos;
-  if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();render();toast('Passet togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
+  if(!isNew)$('#eDel').onclick=async()=>{const b=$('#eDel');if(b.dataset.sure){await removePass(p.id);closeSheets();navReturn(p.id,render);toast('Passet togs bort');autoSync()}else{b.dataset.sure=1;b.textContent='Tryck igen för att ta bort'}};
   renderRodsForm();renderMoves();renderCatches();renderLost();renderSeen();renderPhotos();initMap();
   $('#e_spot').addEventListener('change',()=>{collect();renderMoves();renderCatches();renderLost();renderSeen()});
   ['input','change','click'].forEach(t=>sh.addEventListener(t,draftSoon));
@@ -1025,7 +1025,7 @@ async function save(){
     rec.updatedAt=new Date().toISOString();await put('passes',rec);all=all.filter(x=>x.id!==rec.id).concat(rec);refresh();
   }
   if(E.fmSkip){fmDoSkip(E.fmSkip);E.fmSkip.done=true}
-  clearDraft();closeSheets();setTab('pass');toast('Passet sparades');autoSync();askPersist();
+  clearDraft();closeSheets();navReturn(p.id,()=>setTab('pass'));toast('Passet sparades');autoSync();askPersist();
 }
 async function removePass(id){
   const p=all.find(x=>x.id===id);for(const ph of blobIds(p))await del('photos',ph);
