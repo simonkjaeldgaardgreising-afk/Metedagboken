@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-25d',punkter:['<b>Individens namn i albumet</b>: är fisken kopplad till en individ syns namnet under bilden, både i albumet och när du öppnar bilden.']},
   {id:'2026-12-25c',punkter:['<b>Synken fortsätter efter skärmlås</b>: avbryts synken för att telefonen låses eller nätet försvinner tar appen upp den igen när du öppnar den, och bara bilderna som är kvar laddas upp. Skärmen hålls också tänd medan bilder synkas.','<b>Rättat</b>: ett kort nätavbrott kunde logga ut dig från Dropbox eller OneDrive.']},
   {id:'2026-12-25b',punkter:['<b>Appen frågar innan den räknar dina besök</b>: inget räknas förrän du sagt ja, och du kan ändra dig under <b>Inställningar</b>.','<b>Integritetspolicy</b>: läs vad som sparas och vart det skickas. Länken finns under <b>Inställningar</b>.','<b>Rättat</b>: appen kunde vägra öppnas utan nät direkt efter en uppdatering på metedagboken.se.']},
   {id:'2026-12-25a',punkter:['<b>Vattendrag på fångstmålen</b>: välj vilket vatten ett mål gäller, till exempel en gräskarp över 15 kg från Kyrkviken eller en karp från Växjösjön. Bara fångster därifrån räknas, och målet blir klart av sig självt när du registrerar rätt fisk. Vattnet behöver inte finnas i dagboken än. Du hittar valet under <b>Ändra</b> vid dina mål på Idag.']},

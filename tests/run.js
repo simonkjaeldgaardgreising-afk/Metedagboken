@@ -497,6 +497,27 @@ const scenarios = {
     await page.goBack(); await W(300); check('bakåt stänger bildvisningen', !(await page.$('.lbx')));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Individnamn i albumet'(b, base) {
+    const { ctx, page } = await newApp(b, base);
+    await page.evaluate(async () => {
+      const t = new Date().toISOString(), cv = document.createElement('canvas'); cv.width = cv.height = 40; const x = cv.getContext('2d'); x.fillStyle = '#486'; x.fillRect(0, 0, 40, 40);
+      const blob = await new Promise(r => cv.toBlob(r, 'image/jpeg'));
+      for (const id of ['ai1', 'ai2', 'ai3', 'ai4']) await put('photos', { id, blob });
+      await put('passes', { id: 'aiI', kind: 'indiv', name: 'Skorpan <1>', species: 'Gräskarp', water: 'Albumsjön', createdAt: t, updatedAt: t });
+      const f = (id, ph, o) => ({ id, species: 'Gräskarp', weight: 12.2, photos: [ph], ...o });
+      await put('passes', { id: 'aiP', date: '2025-06-21', water: 'Albumsjön', photos: ['ai4'], catches: [f('a', 'ai1', { indiv: 'aiI' }), f('b', 'ai2', {}), f('c', 'ai3', { indiv: 'borta' })], createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); ui.aWater = 'Albumsjön';
+    });
+    await tab(page, 'album'); await W(300);
+    const r = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll('.tile')].map(t => [t.querySelector('img').dataset.photo, t.querySelector('.capind')?.textContent || ''])));
+    check('namnet syns på individens bild och på passbilden', r.ai1 === '🐟 Skorpan <1>' && r.ai4 === '🐟 Skorpan <1>', r);
+    check('inget namn utan individ eller när individen är borta', r.ai2 === '' && r.ai3 === '', r);
+    await page.click('.tile:has([data-photo=ai1])'); await W(200);
+    check('namnet syns i den stora bilden', (await page.textContent('#lbxCap .capind').catch(() => '')) === '🐟 Skorpan <1>');
+    if (process.env.SKARM) { for (const [n, w] of [['mobil', 390], ['dator', 1280]]) { await page.setViewportSize({ width: w, height: 800 }); await W(200); await page.screenshot({ path: `${process.env.SKARM}/stor-${n}.png` }); } await page.goBack(); await W(300);
+      for (const [n, w] of [['mobil', 390], ['dator', 1280]]) { await page.setViewportSize({ width: w, height: 800 }); await page.locator('#album').scrollIntoViewIfNeeded(); await W(200); await page.screenshot({ path: `${process.env.SKARM}/album-${n}.png` }); } }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Zooma i bilder'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.setViewportSize({ width: 390, height: 844 });
