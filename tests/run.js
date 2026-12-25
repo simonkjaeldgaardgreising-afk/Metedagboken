@@ -1571,7 +1571,7 @@ const scenarios = {
       all = await getAll('passes'); refresh(); render();
     });
     // Allt utanför individen ska vara oförändrat: statistik, PB, pass, bokslut och Wrapped
-    const outside = () => page.evaluate(() => { const y = todayStr().slice(0, 4); return JSON.stringify([passes.length, passes.flatMap(p => p.catches).length, Object.entries(PB).map(([k, v]) => [k, v.w && v.w.c.weight]), rapHtml(y, 'none').length, rapHtml('2024', 'none').length, catchCardInfo(passes[0], passes[0].catches[0])]); });
+    const outside = () => page.evaluate(() => { const y = todayStr().slice(0, 4); return JSON.stringify([passes.length, passes.flatMap(p => p.catches).length, Object.entries(PB).map(([k, v]) => [k, v.w && v.w.c.weight]), rapHtml(y, 'none').length, rapHtml('2024', 'none').length, (p => catchCardInfo(p, p.catches[0]))(passes.find(p => p.id === 'p1'))]); });
     await tab(page, 'stats'); await W(300); const before = await outside();
     await tab(page, 'indiv'); await W(300); await page.click('[data-iv="ivX"]'); await W(300);
     check('ingen kurva med en fångst', !(await page.$('#ivBody .gsvg')));
@@ -2682,6 +2682,39 @@ const scenarios = {
     check('diagram med mållinje och fiskar', !!(await page.$('.grule[open] .gchart .gcgoal')) && (await page.$$('.grule[open] .gcdot')).length > 0);
     await page.reload(); await W(800); await tab(page, 'idag'); await W(300);
     check('målen för alla år sparas', (await page.$$('.grule')).length === 2);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Fångstmål från ett visst vattendrag'(b, base) {
+    const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
+    await ctx.clock.install({ time: new Date('2027-06-15T10:00:00') });
+    await setup(ctx, createDrive(), {});
+    const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message)); page.on('dialog', d => d.accept());
+    await page.goto(base + '/index.html'); await W(400); if (await page.$('#welcome[open]')) await page.click('#wClose');
+    const add = (id, water, species, weight) => page.evaluate(async a => { const p = { id: a.id, water: a.water, date: '2027-06-10', catches: [{ id: 'c' + a.id, species: a.species, weight: a.weight }], updatedAt: '2027-06-10T18:00:00.000Z' }; await put('passes', p); all.push(p); refresh(); renderIdag(); }, { id, water, species, weight });
+    await add('v1', 'Kyrkviken', 'Karp', 9); await add('v2', 'Storsjön', 'Gräskarp', 17);
+    await tab(page, 'idag'); await W(300); await page.click('#goalAdd'); await W(200);
+    await page.click('#glAddRule'); const r1 = page.locator('.glrule').nth(0);
+    check('vattnen i dagboken går att välja', await page.evaluate(() => { const o = [...document.querySelectorAll('#glWaters option')].map(x => x.value); return o.includes('Kyrkviken') && o.includes('Storsjön'); }));
+    await r1.locator('[data-r=waters]').fill('3'); await r1.locator('[data-r=sp]').fill('Gräskarp'); await r1.locator('[data-r=kg]').fill('15'); await r1.locator('[data-r=water]').fill('kyrkviken');
+    check('målets text har vattnet', (await r1.locator('[data-rprev]').textContent()) === 'En gräskarp över 15 kg från Kyrkviken (2027)', await r1.locator('[data-rprev]').textContent());
+    check('olika vatten stängs av när ett vatten är valt', await r1.locator('[data-r=waters]').isDisabled() && !(await r1.locator('[data-r=waters]').inputValue()) && await r1.locator('[data-rwnew]').isHidden());
+    await page.click('#glAddRule'); const r2 = page.locator('.glrule').nth(1); await r2.locator('[data-r=water]').fill('Växjösjön');
+    check('okänt vatten ger en upplysning', await r2.locator('[data-rwnew]').isVisible());
+    await r2.locator('[data-r=sp]').fill('Karp'); await page.click('#glSave'); await W(500);
+    const st = () => page.evaluate(() => goalProgress(2027).rows.map(r => r.rule.done));
+    check('fisk från andra vatten räknas inte', JSON.stringify(await st()) === '[false,false]', await st());
+    await add('v3', 'Växjösjön', 'Spegelkarp', 6); await W(200);
+    check('målet uppfylls när fisken från rätt vatten finns', JSON.stringify(await st()) === '[false,true]' && (await page.textContent('.goalrow.done')).includes('En karp från Växjösjön'), await st());
+    await add('v4', 'Kyrkviken', 'Gräskarp', 15.5); await W(200);
+    check('viktmålet uppfylls från rätt vatten', JSON.stringify(await st()) === '[true,true]' && (await page.textContent('.goalcard')).includes('15,5 kg'), await st());
+    await page.click('#goalEdit'); await W(200);
+    check('vattnet är kvar när målen öppnas igen', (await page.locator('.glrule [data-r=water]').nth(0).inputValue()) === 'Kyrkviken');
+    await page.click('#glCancel');
+    await page.evaluate(() => openWaterRename('Kyrkviken')); await page.fill('#wrName', 'Kyrkviken norra'); await page.click('#wrGo'); await W(600);
+    check('målet följer med när vattnet byter namn', await page.evaluate(() => getGoals(2027).rules[0].water) === 'Kyrkviken norra' && JSON.stringify(await st()) === '[true,true]' && (await idbAll(page, 'passes')).find(x => x.id === 'settings-goals-2027').rules[0].water === 'Kyrkviken norra');
+    // namnbyte i december får inte flytta årets mål till nästa år
+    await page.clock.setFixedTime(new Date('2027-12-20T10:00:00')); await page.evaluate(() => openWaterRename('Växjösjön')); await page.fill('#wrName', 'Växjö sjö'); await page.click('#wrGo'); await W(600);
+    check('namnbyte i december låter årets mål stå kvar', await page.evaluate(() => { renderIdag(); return !!getGoals(2027) && !getGoals(2028) && getGoals(2027).rules[1].water === 'Växjö sjö'; }));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Mål satta i december flyttas till nästa år'(b, base) {

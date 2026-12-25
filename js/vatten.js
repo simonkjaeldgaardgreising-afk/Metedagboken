@@ -894,6 +894,7 @@ function openWaterRename(w){
           if(r.notes&&!(tgt.notes||'').includes(r.notes))tgt.notes=[tgt.notes,r.notes].filter(Boolean).join('\n\n');tgt.updatedAt=now;await put('passes',tgt);
           const t={id:r.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==r.id).concat(t);continue}}
       r.water=to;r.updatedAt=now;await put('passes',r);n++}
+    await renameGoalWater(w,to);
     for(const k of ['water','sWater','pWater','mWater','aWater','iWater','wWater'])if(ui[k]===w)ui[k]=to;
     refresh();autoSync();d.close();toast(ex?`${w} slogs ihop med ${to}`:`Bytte namn till ${to}`);render();openWaterView(to)};
   if(d.showModal)d.showModal();else d.setAttribute('open','');
