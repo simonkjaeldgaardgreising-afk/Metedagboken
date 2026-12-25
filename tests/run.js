@@ -3209,7 +3209,7 @@ const scenarios = {
     const C = (id, time, date) => ({ id, species: 'Karp', weight: 12, count: 1, length: null, time, date: date || '', bait: '', notes: '' });
     const P = (id, date, dateEnd, start, end, catches) => ({ ...tpl, id, water: 'Kyrkviken', spot: 'Udden', date, dateEnd, start, end, target: 'Karp', lat: 57.7, lon: 11.97, sample: false, catches, weather: wx, photos: [] });
     fx.passes = [
-      P('td1', '2025-07-10', '2025-07-12', '18:00', '10:00', [C('a', '02:00', '2025-07-11'), C('b', '13:00', '2025-07-11'), C('c', '04:30', '2025-07-12')]),
+      P('td1', '2025-07-10', '2025-07-12', '18:00', '10:00', [C('a', '02:00', '2025-07-11'), C('b', '12:30', '2025-07-11'), C('c', '04:30', '2025-07-12')]),
       P('td2', '2025-08-01', '', '20:00', '06:00', [C('d', '01:00')]),
       P('td3', '2025-08-09', '', '', '', [C('e', '23:00')]),
       P('td4', '2025-08-15', '', '07:00', '12:00', [C('f', '')]),
@@ -3223,14 +3223,18 @@ const scenarios = {
     const rows = await f.locator('.fl').allTextContents();
     const get = n => rows.find(r => r.startsWith(n)) || '';
     const hrs = rows.reduce((s, r) => s + (+(r.match(/(\d+) tim/) || [0, 0])[1]), 0);
-    check('fisk per dygnsdel efter klockslag', get('Natt').includes('· 2 fisk') && get('Gryning').includes('· 1 fisk') && get('Dag').includes('· 1 fisk'), rows);
+    check('fisk per dygnsdel efter klockslag', get('Natt').includes('· 2 fisk') && get('Gryning').includes('· 1 fisk') && get('Förmiddag').includes('· 1 fisk') && get('Eftermiddag').includes('· 0 fisk'), rows);
+    check('dagen är delad i två', rows.length === 5 && !get('Dag'), rows);
+    const w = await page.evaluate(() => { const s = sunDay('2025-12-21', 57.7, 11.97), x = todSpans(s), n = sunDay('2025-06-21', 68.4, 18.8); return { fm: x[1], em: x[2], a: todAt(x[1][1] - 5, s), b: todAt(x[1][1] + 5, s), n: [todAt(600, n), todAt(1000, n)], pn: todAt(720, sunDay('2025-12-21', 69, 20)) }; });
+    check('halvorna är lika långa även på vintern', w.fm && w.em && w.fm[1] === w.em[0] && w.fm[1] - w.fm[0] === w.em[1] - w.em[0] && w.fm[1] - w.fm[0] > 45 && w.a === 1 && w.b === 2, w);
+    check('midnattssol delas i två, polarnatt är natt', w.n[0] === 1 && w.n[1] === 2 && w.pn === 4, w);
     check('timmar från flerdygnspass och nattpass räknas', hrs >= 54 && hrs <= 56, { hrs, rows });
     const note = await f.locator('.todnote').textContent();
     check('pass utan tid och fisk utan klockslag förklaras', note.includes('3 pass räknas') && note.includes('1 pass utan start- och sluttid') && note.includes('1 fisk saknar klockslag'), note);
     const tt = await f.locator('.todtimes').innerText();
     check('klockslag per dygnsdel visas', /Längsta dagen/.test(tt) && /Kortaste dagen/.test(tt) && /Gryning\s+\d\d:\d\d–\d\d:\d\d/.test(tt) && /Sol upp/.test(tt), tt);
     const lg = await page.evaluate(() => { const s = sunDay('2025-07-10', 57.7, 11.97); return todSpans(s).map(todSpanTxt).concat(todClock(s.sr), todClock(s.ss)); });
-    check('längsta dagen i tabellen stämmer med solen', tt.includes('10 jul 2025') && tt.includes(lg[0]) && tt.includes(lg[1]) && tt.includes(lg[4]), { lg, tt });
+    check('längsta dagen i tabellen stämmer med solen', tt.includes('10 jul 2025') && tt.includes(lg[0]) && tt.includes(lg[1]) && tt.includes(lg[2]) && tt.includes(lg[5]), { lg, tt });
     check('gamla Tid på dygnet-rutan är borta', (await page.locator('.factor h3', { hasText: 'Tid på dygnet' }).count()) === 1);
     if (process.env.SHOT) {
       /* Fler pass för skärmdumpen: helger med två nätter, mest fisk på natten */

@@ -206,10 +206,12 @@ function wxLine(p){
 }
 
 /* ---------- catch model ---------- */
-function todClass(mid,sr,ss){if(mid==null)return null;if(Math.abs(mid-sr)<=120)return 0;if(Math.abs(mid-ss)<=120)return 2;if(mid>sr&&mid<ss)return 1;return 3}
+function todClass(mid,sr,ss){if(mid==null)return null;if(Math.abs(mid-sr)<=120)return 0;if(Math.abs(mid-ss)<=120)return 3;if(mid>sr&&mid<ss)return mid<(sr+ss)/2?1:2;return 4}
+const TOD=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
 /* Tid på dygnet räknat på timmar och fångsttider i stället för passens mittpunkt.
    Solens upp- och nedgång räknas fram för varje dag och plats (soluppgångsekvationen), så att nätter i flerdygnspass också räknas.
-   Gryning = soluppgång ±2 h, Skymning = solnedgång ±2 h, Dag däremellan, Natt resten. Midnattssol = Dag, polarnatt = Natt. */
+   Gryning = soluppgång ±2 h, Skymning = solnedgång ±2 h, Natt resten. Dagen däremellan delas mitt på,
+   när solen står som högst (inte kl 12), så att halvorna blir lika långa även när dagen är kort. Midnattssol = För-/Eftermiddag, polarnatt = Natt. */
 function sunDay(date,lat,lon){
   const rad=Math.PI/180,J0=Date.UTC(+date.slice(0,4),+date.slice(5,7)-1,+date.slice(8,10))/864e5+2440587.5;
   const Js=Math.ceil(J0-2451545+0.0008)-lon/360;
@@ -217,8 +219,9 @@ function sunDay(date,lat,lon){
   const L=(M+C+180+102.9372)%360,Jt=2451545+Js+0.0053*Math.sin(M*rad)-0.0069*Math.sin(2*L*rad);
   const dec=Math.asin(Math.sin(L*rad)*Math.sin(23.4397*rad));
   const cw=(Math.sin(-0.833*rad)-Math.sin(lat*rad)*Math.sin(dec))/(Math.cos(lat*rad)*Math.cos(dec));
-  if(cw<-1)return {all:1};if(cw>1)return {all:3};
-  const w=Math.acos(cw)/rad/360,loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
+  const loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
+  if(cw<-1)return {all:1,noon:loc(Jt)};if(cw>1)return {all:4};
+  const w=Math.acos(cw)/rad/360;
   return {sr:loc(Jt-w),ss:loc(Jt+w)};
 }
 /* Sol- och månhöjd för en tidpunkt (ms) och plats, i grader. Solen och tiden som SunCalc (V. Agafonkin, BSD-licens);
@@ -242,10 +245,10 @@ function astroEvents(t0,t1,lat,lon){const out=[],st=3e5;
   for(const [k,f,h0] of [['sol',AST.sun,-0.833],['mane',AST.moon,0.125]]){let pt=t0,pv=f(t0,lat,lon)-h0;
     for(let t=t0+st;t<=t1;t+=st){const v=f(t,lat,lon)-h0;if((v>0)!==(pv>0))out.push({k,up:v>0,t:pt+(t-pt)*pv/(pv-v)});pt=t;pv=v}}
   return out}
-function todAt(min,s){if(s.all!=null)return s.all;return todClass(min,s.sr,s.ss)}
+function todAt(min,s){if(s.all!=null)return s.all===1&&min>=s.noon?2:s.all;return todClass(min,s.sr,s.ss)}
 function passPos(p){if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return typeof waterPos==='function'?waterPos(p.water,p.spot):null}catch(e){return null}}
 function todStats(L,sp){
-  const o={h:[0,0,0,0],f:[0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0,long:null,short:null};
+  const o={h:[0,0,0,0,0],f:[0,0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0,long:null,short:null};
   const ext=(d,s,w)=>{if(s.all!=null)return;const len=s.ss-s.sr,x={d,s,w};if(!o.long||len>o.long.s.ss-o.long.s.sr)o.long=x;if(!o.short||len<o.short.s.ss-o.short.s.sr)o.short=x};
   for(const p of L){
     const fish=(p.catches||[]).filter(c=>!sp||c.species===sp);
@@ -268,8 +271,8 @@ function todStats(L,sp){
 }
 /* Klockslagen för varje dygnsdel en viss dag (samma regler som todClass): [från,till] i minuter, null = ingen */
 function todSpans(s){
-  const g=[s.sr-120,s.sr+120],dag=s.sr+120<s.ss-120?[s.sr+120,s.ss-120]:null,sk=[Math.max(s.sr+120,s.ss-120),s.ss+120],n=s.ss+120<s.sr-120+1440?[s.ss+120,s.sr-120+1440]:null;
-  return [g,dag,sk[1]>sk[0]?sk:null,n];
+  const g=[s.sr-120,s.sr+120],mid=(s.sr+s.ss)/2,dag=s.sr+120<s.ss-120,sk=[Math.max(s.sr+120,s.ss-120),s.ss+120],n=s.ss+120<s.sr-120+1440?[s.ss+120,s.sr-120+1440]:null;
+  return [g,dag?[s.sr+120,mid]:null,dag?[mid,s.ss-120]:null,sk[1]>sk[0]?sk:null,n];
 }
 const todClock=m=>{m=Math.round(((m%1440)+1440)%1440);return pad2(Math.floor(m/60)%24)+':'+pad2(m%60)};
 const todSpanTxt=x=>x?todClock(x[0])+'–'+todClock(x[1]):'ingen';
@@ -284,14 +287,14 @@ function todTimesHtml(T,bins){
 }
 function todHtml(L,sp){
   const T=todStats(L,sp),H=T.h.reduce((a,b)=>a+b,0),F=T.f.reduce((a,b)=>a+b,0);
-  const bins=['Gryning','Dag','Skymning','Natt'],rate=i=>T.h[i]?T.f[i]/T.h[i]*10:0,avg=H?F/H*10:0;
+  const bins=TOD,rate=i=>T.h[i]?T.f[i]/T.h[i]*10:0,avg=H?F/H*10:0;
   const mx=Math.max(...bins.map((_,i)=>rate(i)),avg,.01);
   const skip=[T.noTime?`${T.noTime} pass utan start- och sluttid`:'',T.noPos?`${T.noPos} pass utan position`:''].filter(Boolean).join(' och ');
   const rows=H?bins.map((b,i)=>{if(!T.h[i])return '';const r=rate(i),cls=T.h[i]>=10&&r>avg*1.15?'up':T.h[i]>=10&&r<avg*.85?'dn':'';
     const tip=`${b}: ${T.f[i]} fisk${T.f[i]===1?'':'ar'} på ${fmt(T.h[i],0)} timmar, ${fmt(r,2)} per 10 timmar. Ditt snitt: ${fmt(avg,2)} per 10 timmar.`;
     return `<div class="frow${T.h[i]<10?' few':''}" data-tip="${tip}" tabindex="0"><span class="fl">${b}<small>${fmt(T.h[i],0)} tim · ${T.f[i]} fisk</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r/mx*100)}%"></i><b style="left:${avg/mx*100}%"></b></span><span class="fv">${fmt(r,1)}</span></div>`}).join(''):'<p class="sub" style="margin:0">Fyll i start- och sluttid på passen så räknas timmarna här.</p>';
   return `<div class="factor todfac"><h3>Tid på dygnet <small class="sub">fisk/10 h</small></h3>${rows}
-    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p>${H?todTimesHtml(T,bins):''}</div>`;
+    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. Dagen däremellan delas mitt på, när solen står som högst, i förmiddag och eftermiddag. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p>${H?todTimesHtml(T,bins):''}</div>`;
 }
 function featPass(p){
   const w=p.weather||{},m=p.moon||moon(p.date);
@@ -303,7 +306,7 @@ function featPass(p){
 const LVL3={'lågt':0,'normalt':1,'högt':2},TR3={'sjunkande':0,'stabilt':1,'stigande':2};
 const FACTORS=[
   {k:'trend',name:'Lufttryckstrend',bins:['Fallande','Stabilt','Stigande'],f:x=>x.trend==null?null:x.trend<-1.5?0:x.trend>1.5?2:1},
-  {k:'tod',name:'Tid på dygnet',bins:['Gryning','Dag','Skymning','Natt'],f:x=>x.tod},
+  {k:'tod',name:'Tid på dygnet',bins:TOD,f:x=>x.tod},
   {k:'press',name:'Lufttryck',bins:['Lågtryck <1005','Normalt','Högtryck >1020'],f:x=>x.pressure==null?null:x.pressure<1005?0:x.pressure>1020?2:1},
   {k:'wind',name:'Vindstyrka',bins:['Svag <2 m/s','Måttlig 2–5','Frisk 5–8','Hård >8'],f:x=>x.wind==null?null:x.wind<2?0:x.wind<5?1:x.wind<8?2:3},
   {k:'dir',name:'Vindriktning',bins:['N','NO','O','SO','S','SV','V','NV'],f:x=>x.dir==null||x.wind<1?null:Math.round(x.dir/45)%8},
@@ -320,7 +323,7 @@ const FACTORS=[
   {k:'season',name:'Säsong',bins:['Vinter','Vår','Sommar','Höst'],f:x=>[0,0,1,1,1,2,2,2,3,3,3,0][x.month]}
 ];
 /* General rules of thumb, used only while you have few own passes (fades out by 25 passes). */
-const PRIOR={trend:[.3,.1,-.3],tod:[.4,-.2,.4,0],wind:[0,.2,0,-.4],cloud:[-.15,0,.15],moon:[.1,0,.1,0]};
+const PRIOR={trend:[.3,.1,-.3],tod:[.4,-.2,-.2,.4,0],wind:[0,.2,0,-.4],cloud:[-.15,0,.15],moon:[.1,0,.1,0]};
 /* Flera swim i samma pass: p.moves=[{id,spot,date,time}] är flyttar efter passets första swim (p.spot); klockslaget är valfritt.
    En fisk eller händelse hör till c.spot om det är valt, annars till swimmet man flyttat till vid klockslaget, annars p.spot. */
 const passSpots=p=>{const out=[];for(const s of [p.spot,...(p.moves||[]).map(m=>m.spot)])if(s&&!out.some(x=>normS(x)===normS(s)))out.push(s);return out};

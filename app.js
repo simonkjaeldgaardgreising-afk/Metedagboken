@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-25k',punkter:['<b>Dag är nu förmiddag och eftermiddag</b>: Tid på dygnet i statistiken visar de två för sig. Dagen delas mitt på, när solen står som högst, så att halvorna blir lika långa även på vintern. Klockslagen står under rutan. Prognosen och individernas sidor använder samma indelning.']},
   {id:'2026-12-25j',punkter:['<b>Nyare AI-modell</b>: har du en egen AI-nyckel används nu Claude Opus 5.6 när appen jämför fiskar och avgör vilken sida som syns. Priset per token är detsamma. Anthropic sparar normalt det som skickas till modellen i 30 dagar.']},
   {id:'2026-12-25h',punkter:['<b>Mindre plats och data</b>: appen sparar inte längre kvar gamla versioner av sig själv, hämtar inte om musiken till Mitt fiskeår i onödan och laddar bara ner dagboken från molnet när den ändrats.','<b>Rättat</b>: utan nät kunde appen i sällsynta fall öppna fel sida.']},
   {id:'2026-12-25g',punkter:['<b>Extra skydd</b>: på metedagboken.se kan appen bara prata med de tjänster den använder, som kartorna, vädret och ditt molnkonto, och den kan inte visas inuti andra sidor.','<b>Färre AI-anrop</b>: har du en egen AI-nyckel skickas bilder inte längre till AI när du lägger till dem i live-läget, eftersom svaret inte användes.']},

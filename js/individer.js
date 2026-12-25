@@ -383,8 +383,8 @@ function openIndView(id){
     const key=VS.key==='length'&&lN>=2||wN<2&&lN>=2?'length':'weight',unit=key==='weight'?'kg':'cm',gs=growthSvg(L,key,unit),est=gs&&growthEst(L,key);
     /* Felskriven vikt eller längd (samma regler som i passformuläret). Gram kan rättas med ett tryck. */
     const odd=L.map((x,k)=>({x,n:k+1,m:weightWarn(x.c.species,x.c.weight,x.c.length),fix:gramFix(x.c.weight)})).filter(o=>o.m&&(o.fix||o.x.c.length>=250));
-    const pos=L.map(ivPos),hasPos=pos.some(Boolean),todN=['gryning','dag','skymning','natt'];
-    const tod=(x,i)=>{if(!x.c.time||!pos[i])return null;const [h,m]=x.c.time.split(':').map(Number);if(isNaN(h))return null;const r=todAt(h*60+(m||0),sunDay(x.d,pos[i].lat,pos[i].lon));return r==null?null:todN[r]};
+    const pos=L.map(ivPos),hasPos=pos.some(Boolean);
+    const tod=(x,i)=>{if(!x.c.time||!pos[i])return null;const [h,m]=x.c.time.split(':').map(Number);if(isNaN(h))return null;const r=todAt(h*60+(m||0),sunDay(x.d,pos[i].lat,pos[i].lon));return r==null?null:TOD[r].toLowerCase()};
     const pat=[['Swim',ivCount(L,x=>spotOf(x.p,x.c))],['Bete',ivCount(L,x=>x.c.bait&&x.c.bait.trim())],['Månad',ivCount(L,x=>IV_MON[+x.d.slice(5,7)-1])],['Tid på dygnet',ivCount(L.map((x,k)=>({x,k})),o=>tod(o.x,o.k))]].filter(r=>r[1].length);
     $('#ivBody').innerHTML=`<div class="ivhead"><h2 id="ivTitle" tabindex="-1" autofocus>${esc(i.name)}</h2><div class="row"><button type="button" class="btn small" id="ivCard">Dela som bild</button><button type="button" class="btn small" id="ivEdit">Ändra</button></div></div>
       <p class="sub" style="margin:0 0 12px">${esc(i.species||'')} · ${esc(i.water||'')}${st.first?` · första gången ${esc(ivDay(st.first.d))}`:''}</p>

@@ -129,7 +129,7 @@ function drawPrognos(el,j){
   const thinMonths=sp&&priorKey(sp)?[...new Set(j.daily.time.filter(d=>d>=todayStr()).slice(0,7).map(d=>+d.slice(5,7)-1))].filter(m=>(M.monthN[m]||0)<3):[];
   const thinTxt=thinMonths.length?`<p class="notice" style="margin:0 0 10px">Du har ${thinMonths.map(m=>`${M.monthN[m]||0} egna pass i ${['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'][m]}`).join(' och ')}, så prognosen för ${esc(sp.toLowerCase())} bygger mest på tumregler för säsong och temperatur.${WARM_SP.has((priorKey(sp)||'').toLowerCase())?' Den här arten tar sällan när vattnet är kallt, och vid is går det inte att meta alls.':''}</p>`:'';
   const h=j.hourly,now=new Date();const nowKey=localDate(now)+'T'+pad2(now.getHours())+':00';
-  const PARTS=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
+  const PARTS=TOD;
   const days=j.daily.time.filter(d=>d>=todayStr()).slice(0,7);
   const grid=days.map(d=>{
     const di=j.daily.time.indexOf(d);
@@ -137,13 +137,14 @@ function drawPrognos(el,j){
     const H=m=>Math.max(0,Math.min(23,Math.round(m/60)));
     const d2=addDays(d,1),di2=j.daily.time.indexOf(d2);
     const sr2=di2>=0?hm(j.daily.sunrise[di2]?.slice(11,16))??sr:sr;
-    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,11)],[Math.max(H(sr)+3,12),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)],[Math.round(ss/60)+2,24+Math.round(sr2/60)-2]];
+    const nn=H((sr+ss)/2);
+    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,nn-1)],[Math.max(H(sr)+3,nn),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)],[Math.round(ss/60)+2,24+Math.round(sr2/60)-2]];
     return ranges.map(([a,b],pi)=>{
       a=Math.max(0,a);b=Math.max(a,b);
       const idx=[];for(let hh=a;hh<=b;hh++){const day=hh>23?d2:d;const i=h.time.indexOf(day+'T'+pad2(hh%24)+':00');if(i>=0&&h.temperature_2m[i]!=null)idx.push(i)}
       if(!idx.length)return null;
       const w=windowStats(h,idx);
-      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi===0?0:pi===3?2:pi===4?3:1};
+      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi};
       const pr=predict(M,x);
       return {d,pi,a,b,w,x,...pr,past:h.time[idx[idx.length-1]]<nowKey};
     });
