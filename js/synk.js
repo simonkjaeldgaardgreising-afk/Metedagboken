@@ -5,6 +5,25 @@
 const SCOPES='https://www.googleapis.com/auth/drive.appdata https://www.googleapis.com/auth/photospicker.mediaitems.readonly';
 const clientId=()=>ls.get('fd_cid')||GOOGLE_CLIENT_ID;
 let gTok=ls.get('fd_tok'),gExp=+(ls.get('fd_exp')||0),syncing=false,syncErr='',syncMsg='';
+/* Avbruten synk (skärmlås, tappat nät): fortsätter av sig själv. syncPend = det finns en avbruten synk att ta upp igen,
+   syncBeat räknas upp när något händer, syncAbort avbryter anrop som hängt sig medan telefonen sov. */
+let syncPend=false,syncTries=0,syncTimer=null,syncBeat=0,syncAbort=null,syncLock=null,syncBig=false;
+const SYNC_WAIT=[2000,5000,15000],SYNC_STUCK=45000;
+const syncSignal=()=>syncing&&syncAbort?{signal:syncAbort.signal}:{};
+const isNetErr=e=>e?.name==='AbortError'?!!syncAbort?.signal.aborted:e instanceof TypeError&&/fetch|network|load failed|connection/i.test(e.message);
+/* Skärmen hålls tänd medan bilder synkas, annars pausar telefonen appen när skärmen släcks av sig själv. */
+async function syncAwake(){
+  if(!syncing||!syncBig||syncLock||document.visibilityState!=='visible'||!navigator.wakeLock)return;
+  try{const w=await navigator.wakeLock.request('screen');if(!syncing||syncLock){w.release().catch(()=>{});return}
+    syncLock=w;w.addEventListener('release',()=>{if(syncLock===w)syncLock=null})}catch{}
+}
+function syncAsleep(){syncBig=false;const w=syncLock;syncLock=null;try{w?.release()?.catch(()=>{})}catch{}}
+/* Appen syns igen: ta upp en avbruten synk, eller avbryt ett anrop som inte kommer vidare (då görs ett nytt försök). */
+function syncResume(){
+  syncTries=0;
+  if(syncing){syncAwake();const b=syncBeat,a=syncAbort;setTimeout(()=>{if(syncing&&syncAbort===a&&syncBeat===b)a.abort()},SYNC_STUCK);return}
+  if(activeP()?.ready()&&(syncPend||Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000))sync();
+}
 const tokenValid=()=>gTok&&Date.now()<gExp-60000;
 function loadGIS(){return new Promise((res,rej)=>{if(window.google?.accounts?.oauth2)return res();const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=res;s.onerror=()=>rej(new Error('Kunde inte ladda Google-inloggningen'));document.head.append(s)})}
 async function login(){
@@ -20,7 +39,7 @@ async function login(){
 }
 async function gfetch(url,opt={}){
   if(!tokenValid())throw new Error('login');
-  const r=await fetch(url,{...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+gTok}});
+  const r=await fetch(url,{...syncSignal(),...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+gTok}});syncBeat++;
   if(r.status===401){gTok=null;ls.del('fd_tok');throw new Error('login')}
   if(!r.ok){let m='';try{m=(await r.json()).error?.message||''}catch{}throw new Error(`Google svarade ${r.status}${m?': '+m:''}`)}
   return r;
@@ -50,9 +69,9 @@ async function oauthRedirect(p,authUrl,params){
   return new Promise(()=>{});
 }
 async function tokenPost(url,form){
-  const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(form)});
+  const r=await fetch(url,{...syncSignal(),method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(form)});
   let j={};try{j=await r.json()}catch{}
-  if(!r.ok)throw new Error(j.error_description||j.error||('HTTP '+r.status));
+  if(!r.ok)throw Object.assign(new Error(j.error_description||j.error||('HTTP '+r.status)),{status:r.status});
   return j;
 }
 /* gemensam token-hantering för Dropbox och OneDrive (inloggningen hålls vid liv med refresh token) */
@@ -68,14 +87,16 @@ const OD_AUTH='https://login.microsoftonline.com/common/oauth2/v2.0',OD_SCOPE='F
 function makeFetcher(store,refresh,name){
   return async function(url,opt={},retry=true){
     if(!store.valid()){if(store.rt())await refresh();else throw new Error('login')}
-    const r=await fetch(url,{...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+store.at()}});
+    const r=await fetch(url,{...syncSignal(),...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+store.at()}});syncBeat++;
     if(r.status===401&&retry&&store.rt()){ls.del(store===DBX?'fd_dbx_exp':'fd_od_exp');return makeFetcher(store,refresh,name)(url,opt,false)}
     if(r.status===401){store.clear();throw new Error('login')}
     return r;
   };
 }
-const dbxRefresh=async()=>{try{DBX.save(await tokenPost('https://api.dropboxapi.com/oauth2/token',{grant_type:'refresh_token',refresh_token:DBX.rt(),client_id:dbxKey()}))}catch(e){DBX.clear();throw new Error('login')}};
-const odRefresh=async()=>{try{OD.save(await tokenPost(OD_AUTH+'/token',{grant_type:'refresh_token',refresh_token:OD.rt(),client_id:odId(),scope:OD_SCOPE}))}catch(e){OD.clear();throw new Error('login')}};
+/* Logga bara ut när tjänsten själv nekar, inte när nätet är borta */
+const refreshFail=(store,e)=>{if(e.status>=400&&e.status<500&&e.status!==429){store.clear();throw new Error('login')}throw e};
+const dbxRefresh=async()=>{try{DBX.save(await tokenPost('https://api.dropboxapi.com/oauth2/token',{grant_type:'refresh_token',refresh_token:DBX.rt(),client_id:dbxKey()}))}catch(e){refreshFail(DBX,e)}};
+const odRefresh=async()=>{try{OD.save(await tokenPost(OD_AUTH+'/token',{grant_type:'refresh_token',refresh_token:OD.rt(),client_id:odId(),scope:OD_SCOPE}))}catch(e){refreshFail(OD,e)}};
 const dfetch=makeFetcher(DBX,dbxRefresh,'Dropbox'),ofetch=makeFetcher(OD,odRefresh,'OneDrive');
 const okOr=async(r,who)=>{if(r.ok)return r;let m='';try{const j=await r.json();m=j.error_summary||j.error?.message||''}catch{}throw new Error(`${who} svarade ${r.status}${m?': '+m:''}`)};
 const dbxArg=o=>JSON.stringify(o).replace(/[\u007f-￿]/g,c=>'\\u'+c.charCodeAt(0).toString(16).padStart(4,'0'));
@@ -143,6 +164,7 @@ async function sync(){
   if(syncing||!P)return;
   if(!navigator.onLine){syncUI();return}
   if(!P.ready()){syncUI();return}
+  clearTimeout(syncTimer);syncPend=false;syncAbort=new AbortController();
   syncing=true;syncErr='';syncMsg='Synkar…';syncUI();
   try{
     await P.ensure();
@@ -168,9 +190,10 @@ async function sync(){
       needed=new Set(merged.filter(p=>!p.deleted).flatMap(blobIds));
       const localIds=new Set(await getKeys('photos'));
       const up=[...localIds].filter(id=>needed.has(id)&&!byName.has('photo-'+id+'.jpg'));
-      for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f)}
       const down=[...needed].filter(id=>!localIds.has(id)&&byName.has('photo-'+id+'.jpg'));
-      for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b})}
+      if(up.length||down.length){syncBig=true;syncAwake()}
+      for(let i=0;i<up.length;i++){syncMsg=`Laddar upp bild ${i+1}/${up.length}…`;syncUI();const ph=await getOne('photos',up[i]);const f=await P.create('photo-'+up[i]+'.jpg',ph.blob);byName.set(f.name,f);syncTries=0;syncBeat++}
+      for(let i=0;i<down.length;i++){syncMsg=`Hämtar bild ${i+1}/${down.length}…`;syncUI();const b=await P.getBlob(byName.get('photo-'+down[i]+'.jpg').id);await put('photos',{id:down[i],blob:b});syncTries=0;syncBeat++}
       const busy=busyBlobIds();
       for(const id of localIds)if(!needed.has(id)&&!busy.has(id)&&!all.some(p=>p.sample&&blobIds(p).includes(id))){await del('photos',id);urlCache.delete(id)}
       if(pushNeeded){
@@ -192,9 +215,19 @@ async function sync(){
     if(keep.length&&merged.some(p=>!p.deleted)){for(const x of keep)await del('passes',x.id);keep=[]}
     all=[...fin.values(),...keep];refresh();try{await nameIndivs()}catch(e){console.error(e)}
     ls.set('fd_last',started);ls.set('fd_lastshow',new Date().toISOString());
-    syncing=false;syncMsg='';render();
+    syncing=false;syncMsg='';syncTries=0;syncAsleep();render();
     if(all.some(x=>!x.sample&&(x.updatedAt||'')>started))setTimeout(autoSync,500);
-  }catch(e){syncing=false;syncMsg='';syncErr=e.message==='login'?'':e.message;if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
+  }catch(e){
+    const net=isNetErr(e),hid=document.visibilityState!=='visible';
+    syncing=false;syncMsg='';syncAsleep();
+    if(net){
+      // det som redan laddats upp ligger kvar, så nästa försök tar bara resten
+      syncPend=true;
+      if(syncTries<SYNC_WAIT.length){syncTimer=setTimeout(sync,SYNC_WAIT[syncTries++]);syncUI();return}
+      syncTries=0;if(hid||!navigator.onLine){syncUI();return}
+    }
+    syncErr=e.message==='login'?'':net?`Ingen kontakt med ${P.name}. Tryck Synka för att försöka igen.`:e.message;
+    if(syncErr)toast('Synk misslyckades: '+syncErr);syncUI()}
 }
 const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
 async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}
@@ -233,6 +266,7 @@ function syncUI(){
   if(!navigator.onLine){txt.textContent=unsynced()?`Offline · ${unsynced()} väntar`:'Offline';dot.classList.add('warn')}
   else if(!activeP()){txt.textContent='Synk av'}
   else if(syncing){txt.textContent=syncMsg||'Synkar…';dot.classList.add('warn')}
+  else if(syncPend&&!syncErr&&activeP().ready()){txt.textContent='Synken fortsätter strax…';dot.classList.add('warn')}
   else if(syncErr){txt.textContent='Synkfel';dot.classList.add('warn')}
   else if(!activeP().ready()){txt.textContent=n?`${n} osynkade · Synka`:'Synka';dot.classList.add(n?'warn':'x')}
   else if(n){txt.textContent=`${n} osynkade`;dot.classList.add('warn')}
@@ -268,7 +302,7 @@ function renderSyncBox(){
   if(!avail.length){b.innerHTML='<div class="notice"><span>Synk är inte aktiverad. Gör inställningen för någon av tjänsterna nedan (görs en gång).</span></div>';return}
   const P=activeP();
   b.innerHTML=`${avail.length>1?`<p style="margin:0 0 6px;font-weight:600">Synka via</p><div class="seg" role="group" aria-label="Synka via" style="margin:0 0 10px">${avail.map(p=>`<button type="button" data-prov="${p.id}" aria-pressed="${p===P}">${esc(p.name)}</button>`).join('')}</div>`:''}
-  <div class="notice"><span>${syncing?esc(syncMsg):P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(syncWhen(new Date(last))):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
+  <div class="notice"><span>${syncing?esc(syncMsg):syncPend&&!syncErr&&P.ready()?'Synken avbröts och fortsätter strax.':P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(syncWhen(new Date(last))):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
     <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
   b.insertAdjacentHTML('beforeend',`${provInfoHtml(P,false)}${avail.length>1?`<details class="pcompare"><summary>Jämför alternativen</summary><div class="pgrid">${avail.map(p=>provInfoHtml(p,true)).join('')}</div><p class="sub">${esc(PROV_COMMON)}</p></details>`:`<p class="sub">${esc(PROV_COMMON)}</p>`}<p class="sub">Utan synk fungerar appen ändå, men bara på en enhet. Exportera då en säkerhetskopia ibland.</p>`);
   if(inAppBrowser()){b.insertAdjacentHTML('afterbegin',`<div class="notice iabnote"><span>⚠️ Appen är öppnad inuti ${esc(inAppBrowser())}. Där fungerar inte inloggning med Google. Öppna den i Chrome eller Safari först.</span><span class="row"><button type="button" class="btn small primary" id="iabOpen">Visa hur</button></span></div>`);$('#iabOpen').onclick=()=>iabHelp('start')}

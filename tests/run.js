@@ -629,6 +629,45 @@ const scenarios = {
     check('synkas när nätet kommer tillbaka', drive.json().passes.some(p => p.water === 'Offlinesjön'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Avbruten synk fortsätter själv efter skärmlås'(b, base) {
+    const drive = createDrive(); const { ctx, page } = await newApp(b, base, drive);
+    await page.click('#syncPill'); await W(2500);
+    // Låtsas: skärmlås (visibilityState), wake lock och nätet som dör när telefonen sover
+    await page.evaluate(async () => {
+      window.__vis = 'visible'; Object.defineProperty(document, 'visibilityState', { get: () => window.__vis, configurable: true });
+      window.__wl = { on: 0, off: 0 };
+      Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request: async () => { __wl.on++; const t = new EventTarget(); t.release = async () => { __wl.off++; t.dispatchEvent(new Event('release')); }; return t; } } });
+      const real = window.fetch; window.__dead = false; window.__hang = false; window.__ups = 0; window.__left = 1;
+      window.fetch = (u, o) => {
+        if (window.__hang) return new Promise((_, rej) => o.signal.addEventListener('abort', () => rej(new DOMException('aborted', 'AbortError'))));
+        if (window.__dead) return Promise.reject(new TypeError('Failed to fetch'));
+        if (String(u).includes('uploadType=multipart') && window.__left-- <= 0) { window.__dead = true; window.__vis = 'hidden'; document.dispatchEvent(new Event('visibilitychange')); return Promise.reject(new TypeError('Failed to fetch')); }
+        return real(u, o); };
+      const ids = ['lk1', 'lk2', 'lk3']; for (const id of ids) await put('photos', { id, blob: new Blob([id], { type: 'image/jpeg' }) });
+      const p = { id: 'lasPass', date: '2026-06-01', water: 'Låssjön', catches: [], photos: ids, updatedAt: new Date().toISOString() }; await put('passes', p); all.push(p); refresh(); sync();
+    });
+    await W(1000);
+    const up = () => [...drive.files.values()].filter(f => /^photo-lk\d/.test(f.name)).length, pill = () => page.textContent('#syncTxt');
+    check('första bilden hann upp innan låset', up() === 1, up());
+    check('inget synkfel, fortsätter strax', (await pill()).includes('fortsätter strax'), await pill());
+    check('skärmen hölls tänd och släpptes', await page.evaluate(() => __wl.on === 1 && __wl.off === 1), await page.evaluate(() => __wl));
+    await W(24000);
+    check('inget synkfel fast försöken tog slut under låset', (await pill()).includes('fortsätter strax'), await pill());
+    await page.evaluate(() => { __dead = false; __left = 99; __vis = 'visible'; document.dispatchEvent(new Event('visibilitychange')); }); await W(2500);
+    check('resten laddas upp när telefonen öppnas', up() === 3 && drive.json().passes.some(p => p.id === 'lasPass'), up());
+    check('synkad', (await pill()).startsWith('Synkad'), await pill());
+    // Nätet borta med appen framme: fel först efter försöken, på svenska
+    await page.evaluate(() => { __dead = true; sync(); }); await W(500);
+    check('försöker igen innan fel visas', (await pill()).includes('fortsätter strax'), await pill());
+    await W(23500); check('fel när inget försök lyckas', (await pill()) === 'Synkfel' && (await page.evaluate(() => syncErr)).includes('Ingen kontakt med Google Drive'), await pill());
+    // Ett anrop som hängt sig avbryts och görs om
+    const hung = await page.evaluate(async () => { __dead = false; __hang = true; sync(); await new Promise(r => setTimeout(r, 200)); const was = syncing; syncAbort.abort(); __hang = false; return was; });
+    await W(4500); check('hängt anrop görs om', hung && (await pill()).startsWith('Synkad'), await pill());
+    // Nätfel vid förnyad inloggning loggar inte ut, ett nej från tjänsten gör det
+    const rt = await page.evaluate(async () => { ls.set('fd_dbx_rt', 'x'); __dead = true; try { await dbxRefresh(); } catch {} const a = ls.get('fd_dbx_rt'); const f = window.fetch; window.fetch = async () => new Response('{"error":"invalid_grant"}', { status: 400 }); let m = ''; try { await dbxRefresh(); } catch (e) { m = e.message; } window.fetch = f; return [a, ls.get('fd_dbx_rt'), m]; });
+    check('nätfel loggar inte ut från Dropbox', rt[0] === 'x' && !rt[1] && rt[2] === 'login', rt);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Offline efter uppdatering och på svagt nät'(b, base) {
     const { ctx, page } = await newApp(b, base);
     await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(1200);

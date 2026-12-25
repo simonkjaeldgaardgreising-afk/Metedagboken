@@ -222,7 +222,7 @@ $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_c
 $('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#exportCsv').onclick=exportCsv;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncResume()});
 /* ---------- besöksräknare (GoatCounter, utan cookies, bara efter ja) ----------
    Räknar inget förrän användaren sagt ja (prefs.count: true/false, saknas = inte svarat). Samtycke krävs eftersom
    datumen i localStorage inte är nödvändiga för appen (LEK 9 kap. 28 §). Beskrivs i integritet.html: ändra där också.
