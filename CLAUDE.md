@@ -25,7 +25,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Bygge och publicering
-- `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (noindex, sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
+- `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (från `tools/headers.js`: noindex och CSP; sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
 - Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
 
@@ -62,10 +62,11 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-25f på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-25g på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar
+- Ny extern adress (karta, API, typsnitt): lägg till den i `tools/headers.js`, annars spärras den på metedagboken.se. Skriv ingen kod direkt i HTML (`onclick="…"`), den körs inte där.
 - Ändras vad appen sparar eller skickar, eller vilka tjänster den använder: uppdatera integritetspolicyn `integritet.html` och datumet där. Börjar besöksräkningen samla in mer måste appen fråga om lov igen.
 - Svar från Open-Meteo ska alltid gå genom `localTimes()`, annars blir tiderna en timme fel över sommar-/vintertid.
 - Bilder som är på väg att sparas skyddas av `busyBlobIds()`. Nya ställen som håller osparade bilder måste läggas till där, annars städar synken bort dem.

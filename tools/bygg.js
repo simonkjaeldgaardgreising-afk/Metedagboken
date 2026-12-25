@@ -3,6 +3,7 @@
    eftersom filerna är vanliga skript som delar globala namn. sw.js kopieras som den är.
    Bara filer som appen behöver tas med: inga tester, verktyg, anteckningar eller CLAUDE.md. */
 const fs = require('fs'), path = require('path'), esbuild = require('esbuild');
+const { ALL } = require('./headers');
 const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'dist');
 const BANNER = '/*! Metedagboken. Copyright (c) Simon. Alla rättigheter förbehållna. Se LICENSE. */';
 
@@ -30,8 +31,8 @@ for (const rel of [...FILES, ...DIRS.flatMap(files)]) {
   fs.writeFileSync(dst, BANNER + '\n' + res.code);
   before += code.length; after += res.code.length;
 }
-// Värdens inställningar: ingen sökmotor ska indexera appen, och service workern ska alltid hämtas färsk
+// Värdens inställningar: skyddet i tools/headers.js för alla filer, och service workern ska alltid hämtas färsk
 fs.writeFileSync(path.join(OUT, '_headers'), [
-  '/*', '  X-Robots-Tag: noindex, nofollow', '',
+  '/*', ...Object.entries(ALL).map(([k, v]) => `  ${k}: ${v}`), '',
   '/sw.js', '  Cache-Control: no-cache', ''].join('\n'));
 console.log(`Byggt till dist/: egen kod ${Math.round(before / 1024)} kB → ${Math.round(after / 1024)} kB`);

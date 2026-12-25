@@ -2,6 +2,9 @@
 
 Uppslagsverk för Claude, flyttat från `CLAUDE.md` 2026-12-22. Läses inte automatiskt. Sök efter funktionen i stället för att läsa allt. Nyaste överst, en punkt per funktion på en rad. Datum och version anger när den släpptes.
 
+- Skydd i webbläsaren, CSP (2026-12-25g): reglerna ligger i `tools/headers.js` och skrivs till `dist/_headers` av bygget (gäller metedagboken.se, inte GitHub Pages). Testservern skickar samma huvuden och varje spärrad adress ger ett sidfel i testerna. Service workern lyder under `connect-src`. Riktiga OneDrive hämtar filer från fler adresser, så lägg till dem om OneDrive slås på. Test 'Skyddet i webbläsaren (CSP)'.
+- Förhandsadresser (2026-12-25g): `preview_urls: false` i `wrangler.jsonc`. Cloudflare bygger även arbetsgrenar med `npx wrangler preview`, som misslyckas eftersom `previews`-block saknas. Det röda krysset på grenen påverkar inte `main`.
+- AI i live-läget (2026-12-25g): `autoSides` anropas bara från passformuläret, eftersom svaret kastades bort i live-läget.
 - Bilder skyddas under synk och import (2026-12-25f): `needed` i `sync()` räknas ut före överföringen, så städningen (lokalt och i molnet) kontrollerar även `all` precis innan den raderar. `busyImport` i `app.js` skyddar bilder i en säkerhetskopia som håller på att importeras. Passet, mäskningen, swimmet och anteckningen sparas nu innan borttagna bilder raderas. Test 'Synk raderar inte bilder i pass som sparas eller importeras under synken'.
 - Full lagring (2026-12-25f): `tx()` fångar även `onabort` (vid full lagring kommer inget `onerror`). `storeFail(err)` visar beskedet och märker felet `e.stored`, så att synk och import inte visar det igen. Test 'Full lagring ger besked och inget hänger sig'.
 - Text i kartornas rutor (2026-12-25f): alla `bindTooltip` går genom `esc()`. Test 'Namn med HTML-tecken visas som text på kartorna' kör riktiga Leaflet i stället för låtsasversionen.

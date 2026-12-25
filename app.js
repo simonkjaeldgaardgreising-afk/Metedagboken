@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-25g',punkter:['<b>Extra skydd</b>: på metedagboken.se kan appen bara prata med de tjänster den använder, som kartorna, vädret och ditt molnkonto, och den kan inte visas inuti andra sidor.','<b>Färre AI-anrop</b>: har du en egen AI-nyckel skickas bilder inte längre till AI när du lägger till dem i live-läget, eftersom svaret inte användes.']},
   {id:'2026-12-25f',punkter:['<b>Rättat</b>: nya bilder kunde försvinna om du sparade ett pass, eller importerade en säkerhetskopia, medan en synk pågick.','<b>Besked när lagringen är full</b>: appen säger till om något inte kunde sparas, och det du fyllt i står kvar.','<b>Säkrare kartor</b>: namn från importerade filer visas alltid som vanlig text på kartorna.']},
   {id:'2026-12-25e',punkter:['<b>Tillbaka dit du var</b>: öppnar du ett pass från Albumet och ändrar något hamnar du i Albumet igen när du sparat, på samma ställe och med samma filter. Det gäller också när du öppnat passet från Idag eller ett vattendrag, när du tar bort ett pass och när du ändrar en mäskning.']},
   {id:'2026-12-25d',punkter:['<b>Individens namn i albumet</b>: är fisken kopplad till en individ syns namnet under bilden, både i albumet och när du öppnar bilden.']},

@@ -783,7 +783,7 @@ function renderCatches(){
     <label class="ln${CA(c.length==null)}">Längd cm<input data-k="length" inputmode="decimal" value="${c.length??''}"></label>
     <label class="wt">Vikt kg<input data-k="weight" inputmode="decimal" value="${c.weight??''}"></label>
     <label class="gi${CA(c.girth==null)}">Omkrets cm<input data-k="girth" inputmode="decimal" value="${c.girth??''}"></label>
-    ${multi?`<label class="dg">Dag<select data-k="cdate"${c.date?'':' class="miss"'} onchange="this.classList.toggle('miss',!this.value)"><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
+    ${multi?`<label class="dg">Dag<select data-k="cdate"${c.date?'':' class="miss"'}><option value="">Okänd dag</option>${days.map(d=>`<option value="${d}"${d===c.date?' selected':''}>${dayLbl(d)}</option>`).join('')}${c.date&&!days.includes(c.date)?`<option value="${esc(c.date)}" selected>${esc(dayLbl(c.date))} (utanför passet)</option>`:''}</select></label>`:''}
     <label class="tm">Tid<input data-k="time" type="time" value="${esc(c.time)}"></label>
     <label class="bt">Bete<span class="clrw"><input data-k="bait" list="baitAll" value="${esc(c.bait)}" placeholder=" "><button type="button" class="clr" data-clr aria-label="Rensa bete">✕</button></span></label>
     <button type="button" class="btn small" data-rm aria-label="Ta bort fisk">✕</button>
@@ -811,6 +811,7 @@ function renderCatches(){
   el.querySelectorAll('[data-side]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);c.sides=c.sides||{};const id=b.dataset.side,n={'':'V','V':'H','H':''}[c.sides[id]||''];if(n)c.sides[id]=n;else delete c.sides[id];renderCatches()});
   el.querySelectorAll('[data-cpos]').forEach(b=>b.onclick=()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);
     openPos(c,{...E.p,water:($('#e_water')?.value||E.p.water||'').trim(),spot:($('#e_spot')?.value||E.p.spot||'').trim()},pos=>{if(pos)c.pos=pos;else delete c.pos;renderCatches()})});
+  el.querySelectorAll('[data-k=cdate]').forEach(s=>s.addEventListener('change',()=>s.classList.toggle('miss',!s.value)));
   el.querySelectorAll('[data-k=rod]').forEach(sel=>sel.onchange=()=>{collect();const c=E.p.catches.find(x=>x.id===sel.closest('.catchrow').dataset.id);if(c.rod)fillFromRod(c,E.p);renderCatches()});
   el.querySelectorAll('[data-cmore]').forEach(b=>b.onclick=()=>{const r=b.closest('.catchrow');r.classList.add('more');E.cMore&&E.cMore.add(r.dataset.id)});
   el.querySelectorAll('[data-cgps]').forEach(b=>b.onclick=async()=>{collect();const c=E.p.catches.find(x=>x.id===b.closest('.catchrow').dataset.id);b.textContent='Hämtar…';try{c.pos=await gpsPos();renderCatches()}catch(e){toast(e.message);renderCatches()}});

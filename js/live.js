@@ -271,7 +271,7 @@ function drawLive(){
   if($('#liEnv'))$('#liEnv').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
     const q=livePass(),sp=spotAt(q,todayStr(),'23:59');q.photos=[...(q.photos||[]),id];q.env={...(q.env||{}),[id]:sp||''};await liveSave(q);toast(sp?`Miljöbilden sparades för ${q.water} och ${sp}`:`Miljöbilden sparades för ${q.water}`);drawLive()};
   if($('#lfPh'))$('#lfPh').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;await fcSave();const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
-    const q=livePass(),c=q.catches.find(x=>x.id===liveFish);setCPhotos(c,[...cPhotos(c),id]);await liveSave(q);autoSides(c,[id]).catch(()=>{});drawLive()};
+    const q=livePass(),c=q.catches.find(x=>x.id===liveFish);setCPhotos(c,[...cPhotos(c),id]);await liveSave(q);drawLive()};
   sh.querySelectorAll('[data-lfedit]').forEach(b=>b.onclick=()=>{liveFish=b.dataset.lfedit;liveInput=null;drawLive()});
   sh.querySelectorAll('[data-lrm]').forEach(b=>b.onclick=async()=>{const q=livePass();const e=q.events.find(x=>x.id===b.dataset.lrm);if(!e)return;
     if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
