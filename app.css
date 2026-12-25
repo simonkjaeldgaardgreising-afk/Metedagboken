@@ -649,6 +649,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .tile figcaption{padding:7px 9px 8px;font-size:13px;line-height:1.3}
 .tile figcaption b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tile figcaption span{color:var(--mute)}
+.tile figcaption .capind{display:block;color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lbx{position:fixed;inset:0;background:rgba(5,12,16,.96);z-index:2500;display:grid;grid-template-rows:auto minmax(0,1fr) auto;color:#fff}
 .lbx-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 10px) max(4vw,16px) 10px}
 .lbx-top .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
@@ -663,6 +664,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .lbx-cap{padding:12px max(4vw,16px) calc(env(safe-area-inset-bottom,0px) + 14px);font-size:15px}
 .lbx-cap b{font:700 24px/1.1 "Barlow Condensed",sans-serif;display:block}
 .lbx-cap span{opacity:.8}
+.lbx-cap .capind{display:block;opacity:1;font-weight:600;margin:3px 0 1px}
 .spark:empty{display:none}
 @media(max-width:600px){
   header.top{padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:12px}

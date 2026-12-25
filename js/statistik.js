@@ -656,7 +656,7 @@ function renderAlbum(){
   albumList.forEach((it,i)=>{
     const ym=it.date.slice(0,7);
     if(ym!==cur){if(cur)html+='</div>';cur=ym;const d=new Date(it.date+'T12:00:00');html+=`<h3 class="amonth">${d.toLocaleDateString('sv-SE',{month:'long',year:'numeric'})}</h3><div class="agrid">`}
-    html+=`<figure class="tile" data-i="${i}">${it.c&&pbTags(it.c)?`<div class="tpb">${pbTags(it.c)}</div>`:''}<img data-photo="${esc(it.id)}" alt="" loading="lazy"><figcaption><b>${capTitle(it,false)}</b><span>${esc(it.water||'')} · ${esc(shortDate(it.date))}</span></figcaption></figure>`;
+    html+=`<figure class="tile" data-i="${i}">${it.c&&pbTags(it.c)?`<div class="tpb">${pbTags(it.c)}</div>`:''}<img data-photo="${esc(it.id)}" alt="" loading="lazy"><figcaption><b>${capTitle(it,false)}</b>${capIndiv(it)}<span>${esc(it.water||'')} · ${esc(shortDate(it.date))}</span></figcaption></figure>`;
   });
   el.innerHTML=html+'</div>';
   el.querySelectorAll('.tile').forEach(t=>t.onclick=()=>openAlbumView(+t.dataset.i));
@@ -668,6 +668,12 @@ function capTitle(it,pb=true){
   if(it.m)return 'Mäskning'+(it.m.spot?' · '+esc(it.m.spot):'');
   const cs=it.p.catches||[];
   return cs.length?cs.slice(0,2).map(catchTxt).join(', ')+(cs.length>2?' …':''):(it.p.spot?esc(it.p.spot):'Blankpass');
+}
+/* Individens namn under bilden. På passbilder gäller det samma fiskar som rubriken räknar upp. */
+function capIndiv(it){
+  const cs=it.c?[it.c]:it.p?(it.p.catches||[]).slice(0,2):[];
+  const n=[...new Set(cs.map(c=>c.indiv).filter(id=>id&&indivs.some(x=>x.id===id)))].map(indivName);
+  return n.length?`<span class="capind">🐟 ${esc(n.join(', '))}</span>`:'';
 }
 function lazyImgs(root){
   const imgs=[...root.querySelectorAll('img[data-photo]')];
@@ -689,7 +695,7 @@ function openAlbumView(start){
     const im=box.querySelector('#lbxImg');im.removeAttribute('src');const u=await photoURL(it.id);if(u)im.src=u;
     const src=it.p||it.m;
     const det=it.c?[it.c.time?'kl '+esc(it.c.time):'',it.c.bait?esc(it.c.bait):'',esc(it.c.notes||'')].filter(Boolean).join(' · '):it.m?(it.m.items||[]).map(itemTxt).join(', '):'';
-    box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b><span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
+    box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b>${capIndiv(it)}<span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
     box.querySelector('#lbxOpen').textContent=it.m?'Öppna mäskningen':'Öppna passet';
     box.querySelector('#lbxShare').hidden=!(it.c&&it.p&&it.c.species);
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===albumList.length-1;
