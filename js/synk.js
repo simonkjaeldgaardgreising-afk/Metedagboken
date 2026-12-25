@@ -52,13 +52,6 @@ const driveGet=id=>gfetch(`${DRIVE}/${id}?alt=media`);
 const unsynced=()=>{const t=ls.get('fd_last')||'';return all.filter(p=>!p.sample&&(p.updatedAt||'')>t).length};
 const sha256=async blob=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer()))].map(b=>b.toString(16).padStart(2,'0')).join('');
 async function driveMeta(id){return (await gfetch(`${DRIVE}/${id}?fields=id,version,modifiedTime`)).json()}
-/* En säkerhetskopia per dag av dagboksfilen i Drive, de senaste sju sparas */
-async function driveBackup(files,txt){
-  const name='fiskedagbok-backup-'+todayStr()+'.json';
-  if(!files.some(f=>f.name===name))await driveCreate(name,new Blob([txt],{type:'application/json'}));
-  const old=files.filter(f=>/^fiskedagbok-backup-\d{4}-\d\d-\d\d\.json$/.test(f.name)&&f.name!==name).sort((a,b)=>b.name.localeCompare(a.name)).slice(6);
-  for(const f of old)await gfetch(`${DRIVE}/${f.id}`,{method:'DELETE'}).catch(()=>{});
-}
 /* ---------- lagringsplatser för synk: Google Drive, Dropbox, OneDrive ---------- */
 const redirectUri=()=>location.origin+location.pathname.replace(/index\.html$/,'');
 const b64url=buf=>btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');

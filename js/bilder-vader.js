@@ -195,7 +195,6 @@ function summarize(j,p){
   const pre=preFromHourly(h,p.date);
   return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series,pre};
 }
-const catchIdx=(s,c)=>{for(let i=s.from;i<=s.to;i++)if((!c.date||s.time[i].slice(0,10)===c.date)&&+s.time[i].slice(11,13)===parseInt(c.time))return i;return -1};
 const passDays=p=>{const out=[];if(!p.date)return out;let d=p.date;const end=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;while(d<=end&&out.length<31){out.push(d);d=addDays(d,1)}return out};
 const dayLbl=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.getDate()+' '+MON[x.getMonth()]};
 const catchDate=(c,p)=>c.date||p.date;
