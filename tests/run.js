@@ -154,7 +154,8 @@ const scenarios = {
     const cnt = () => page.$$eval('#list .card', e => e.length);
     check('först 50 pass', await cnt() === 50, await cnt());
     check('knappen visar hur många som är kvar', (await page.textContent('#listMore')).includes('80 kvar'), await page.textContent('#listMore'));
-    await page.click('#listMore button'); await W(300);
+    // Klicka utan att scrolla: page.click rullar fram knappen, och då laddar listan 50 till av sig själv innan klicket träffar
+    await page.$eval('#listMore button', b => b.click()); await W(300);
     check('Visa fler lägger till 50', await cnt() === 100, await cnt());
     await page.evaluate(() => document.querySelector('#listMore').scrollIntoView()); await W(600);
     check('fler laddas när man scrollar ner', await cnt() === 130 && !(await page.$('#listMore')), await cnt());
