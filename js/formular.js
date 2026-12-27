@@ -1002,7 +1002,7 @@ async function save(){
   collect();const p=E.p;
   if(!p.water){toast('Ange vattendrag');$('#e_water').focus();return}
   if(!p.date){toast('Ange datum');return}
-  p.catches=p.catches.filter(c=>c.species||c.length!=null||c.weight!=null);
+  p.catches=p.catches.filter(c=>c.species||c.length!=null||c.weight!=null||cPhotos(c).length);
   if(p.moves){p.moves=p.moves.filter(m=>m.spot);if(!p.moves.length)delete p.moves}
   for(const m of p.moves||[])if(E.mvPins?.[m.id])await setSwimPos(p.water,m.spot,E.mvPins[m.id]);
   if(p.events)p.events=p.events.filter(e=>!e.catch||p.catches.some(c=>c.id===e.catch)||e.type!=='fish');delete p.live;

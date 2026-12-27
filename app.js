@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-27b',punkter:['<b>Kamera i appen på Android:</b> när du tar en bild öppnas kameran nu inne i Metedagboken. Förut kunde telefonen stänga appen medan kameran var öppen, och då försvann bilden. Du kan fortfarande välja bilder ur galleriet.','<b>Rättat:</b> en fisk med bild men utan art, vikt och längd försvann när passet sparades. Nu sparas den.']},
   {id:'2026-12-27a',punkter:['<b>Bilder i live-läget:</b> en bild du tar med kameran kunde försvinna om du tryckte Klar innan den hunnit sparas, eller om telefonens position kom medan kameran var öppen. Det är rättat, och appen visar nu när bilden sparas.','<b>Röstanteckning:</b> klarar telefonen inte det första ljudformatet provar appen nästa. Går inspelningen ändå inte att starta står orsaken kvar på skärmen.']},
   {id:'2026-12-25k',punkter:['<b>Dag är nu förmiddag och eftermiddag</b>: Tid på dygnet i statistiken visar de två för sig. Dagen delas mitt på, när solen står som högst, så att halvorna blir lika långa även på vintern. Klockslagen står under rutan. Prognosen och individernas sidor använder samma indelning.']},
   {id:'2026-12-25j',punkter:['<b>Nyare AI-modell</b>: har du en egen AI-nyckel används nu Claude Opus 5.6 när appen jämför fiskar och avgör vilken sida som syns. Priset per token är detsamma. Anthropic sparar normalt det som skickas till modellen i 30 dagar.']},
@@ -294,7 +295,7 @@ function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
   if(/\bLine\//.test(u))return 'Line';
   if(/Android/.test(u)&&/; wv\)/.test(u))return 'en annan app';
   return ''}
-const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),3200)};
+const toast=(m,ms)=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),ms||3200)};
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
 
 /* ---------- storage ---------- */
