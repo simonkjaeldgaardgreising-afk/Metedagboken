@@ -29,6 +29,8 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
 - Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
 
+- Android-paketet för Google Play (TWA, `se.metedagboken.app`) ligger i `android/`, se `android/LÄSMIG.md`. Signeringsnyckeln får aldrig in i repot. `.well-known/assetlinks.json` kopplar paketet till sidan, byt inte namn på den och ta inte bort den.
+
 ## Tester
 - `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Kör bara berörda tester under arbetet (filter = del av testets namn). Hela sviten körs en gång före push och ska vara grön. Ändras bara anteckningar behövs inga tester.
 - `tests/mock.js` innehåller låtsas-API:er för Open-Meteo, Drive och Dropbox. `wxOpts.dir` styr vindriktningen. Övriga externa tjänster mockas med `ctx.route` i testet.

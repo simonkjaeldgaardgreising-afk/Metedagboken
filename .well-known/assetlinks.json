@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.metedagboken.app",
+      "sha256_cert_fingerprints": [
+        "98:2D:94:8D:16:09:CA:80:9D:8F:03:85:20:77:64:6C:67:93:E9:D1:CD:42:8D:6B:E6:44:8C:A1:12:DC:5F:B3"
+      ]
+    }
+  }
+]
