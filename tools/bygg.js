@@ -10,7 +10,7 @@ const BANNER = '/*! Metedagboken. Copyright (c) Simon. Alla rättigheter förbeh
 // Det som publiceras. Mappar tas med i sin helhet.
 const FILES = ['index.html', 'integritet.html', 'app.css', 'app.js', 'sw.js', 'manifest.webmanifest', 'storfisk.json', 'wrapped.mp3',
   'anthropic-sdk-1.8.0.js', 'LICENSE', 'apple-touch-icon.png', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
-const DIRS = ['js', 'vendor'];
+const DIRS = ['js', 'vendor', '.well-known'];   // .well-known/assetlinks.json kopplar Android-appen till sidan
 // Minifieras inte: redan minifierade bibliotek och service workern
 const KEEP = /^(vendor\/|anthropic-sdk-|sw\.js$)/;
 
