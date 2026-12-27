@@ -2548,6 +2548,50 @@ const scenarios = {
     check('nytt försök sparas och beskedet försvinner', (await live()).catches[0].photos?.length === 1 && await page.$eval('#liveMsg', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Kameran inne i appen på Android'(b, base) {
+    const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { userAgent: UA } });
+    page.on('dialog', d => d.accept());
+    const mock = () => page.evaluate(() => { const c = document.createElement('canvas'); c.width = 640; c.height = 480; const g = c.getContext('2d'); setInterval(() => { g.fillStyle = '#2a6'; g.fillRect(0, 0, 640, 480); g.fillRect(Math.random(), 0, 1, 1); }, 40);
+      window.__tr = []; window.__camErr = null; delete window.ImageCapture;
+      navigator.mediaDevices.getUserMedia = async () => { if (window.__camErr) throw new DOMException('x', window.__camErr); const s = c.captureStream(25); __tr.push(...s.getTracks()); return s; }; });
+    const off = () => page.evaluate(() => __tr.length > 0 && __tr.every(t => t.readyState === 'ended'));
+    const snap = async () => { await page.waitForSelector('[data-c=shot]:not([disabled])'); await W(150); await page.click('[data-c=shot]'); await page.waitForSelector('[data-c=ok]'); };
+    await mock();
+    // Vanligt pass: fångstens bild
+    await page.click('#newBtn'); await W(300); await page.fill('#e_water', 'Kameraviken'); await page.click('#eAddCatch'); await W(200);
+    await page.click('#catches label:has([data-photo-in])'); await W(200);
+    check('val mellan kamera och galleri', (await page.textContent('.camdlg')).includes('Ta bild') && (await page.textContent('.camdlg')).includes('galleriet'));
+    await page.click('[data-c=live]'); await snap();
+    check('kameran släpps när bilden är tagen', await off());
+    await page.click('[data-c=re]'); await snap(); await page.click('[data-c=ok]'); await W(700);
+    check('bilden ligger på fångsten', (await page.$$('#catches .cph')).length === 1 && !(await page.$('.camdlg')));
+    // Avbryt lämnar inget efter sig
+    await page.click('#catches label:has([data-photo-in])'); await page.click('[data-c=live]'); await page.waitForSelector('[data-c=shot]:not([disabled])'); await page.keyboard.press('Escape'); await W(200);
+    check('avbryt stänger och släpper kameran', !(await page.$('.camdlg')) && await off() && !(await page.$('#editSheet[hidden]')));
+    // Galleriet går till telefonens väljare
+    await page.click('#catches label:has([data-photo-in])');
+    const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.click('[data-c=gal]')]);
+    await fc.setFiles([{ name: 'a.png', mimeType: 'image/png', buffer: PNG }, { name: 'b.png', mimeType: 'image/png', buffer: PNG }]); await W(700);
+    check('flera bilder ur galleriet', (await page.$$('#catches .cph')).length === 3 && await page.evaluate(() => !localStorage.fd_cam));
+    // Nekad kamera
+    await page.evaluate(() => { window.__camErr = 'NotAllowedError'; });
+    await page.click('#catches label:has([data-photo-in])'); await page.click('[data-c=live]'); await W(200);
+    check('nekad kamera förklaras', (await page.textContent('.camdlg')).includes('inte tillåten'));
+    const [f2] = await Promise.all([page.waitForEvent('filechooser'), page.click('[data-c=nat]')]);
+    check('telefonens kamera som reserv', !!f2);
+    // Android stänger appen under telefonens kamera
+    await W(700); await page.reload(); await W(500);
+    check('förklarar varför bilden saknas', (await page.textContent('body')).includes('men bilden följde inte med') && await page.inputValue('#e_water') === 'Kameraviken');
+    await mock(); await page.click('#eSave'); await W(1200);
+    check('bilderna sparades med passet', (await idbAll(page, 'passes')).find(x => x.water === 'Kameraviken').catches[0].photos.length === 3);
+    // Live-läget: rakt till kameran
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Kameraviken'); await page.click('#lsGo'); await W(400);
+    await page.click('[data-ev=fish]'); await W(300); await page.click('label[data-ph=fish]'); await snap(); await page.click('[data-c=ok]'); await W(800);
+    const lp = (await idbAll(page, 'passes')).find(x => x.live);
+    check('live-läget: bilden på fisken', lp.catches[0].photos?.length === 1, lp.catches[0]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Röstanteckning och dela fångst'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

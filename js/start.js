@@ -232,7 +232,7 @@ $('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_o
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
 $('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#exportCsv').onclick=exportCsv;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('.camdlg')&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncResume()});
 /* ---------- besöksräknare (GoatCounter, utan cookies, bara efter ja) ----------
    Räknar inget förrän användaren sagt ja (prefs.count: true/false, saknas = inte svarat). Samtycke krävs eftersom
@@ -288,7 +288,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
     try{await nameIndivs()}catch(e){console.error(e)}
   }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
   render();
-  try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});toast('Passet du höll på med är återställt')}
+  try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});const cam=ls.get('fd_cam');ls.del('fd_cam');toast(cam?'Telefonen stängde appen medan kameran eller galleriet var öppet. Passet är återställt, men bilden följde inte med.':'Passet du höll på med är återställt',cam?9000:0)}
     else if(livePass()&&ls.get('fd_liveopen')){livePhLost();openLive()}}catch(e){console.error(e)}
   try{maybeWelcome(existingUser)}catch{}
   try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}

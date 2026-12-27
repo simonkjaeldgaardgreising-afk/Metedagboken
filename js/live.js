@@ -206,7 +206,7 @@ function livePhLost(){
   let h=null;try{h=JSON.parse(ls.get('fd_cam')||'null')}catch{}ls.del('fd_cam');
   if(!h||Date.now()-h.t>36e5)return;
   if(h.fish&&(livePass()?.catches||[]).some(c=>c.id===h.fish))liveFish=h.fish;
-  liveMsg='Telefonen stängde appen medan kameran var öppen, så bilden följde inte med. Försök igen, gärna med andra appar stängda.';
+  liveMsg='Telefonen stängde appen medan kameran eller galleriet var öppet, så bilden följde inte med. Försök igen.';
 }
 async function livePhoto(f,fish){
   const p0=livePass();if(!p0)return;const id=uid();extBlobs.add(id);setLiveMsg('Sparar bilden…');
