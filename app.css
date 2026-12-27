@@ -198,7 +198,10 @@ body.has-tl #list{padding-right:96px}
 .camdlg>video,.camdlg>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .cambar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 16px calc(env(safe-area-inset-bottom,0px) + 20px);background:rgba(0,0,0,.55)}
 .cambar .btn{flex:1 1 0}
-.camshut{flex:none;width:72px;height:72px;border-radius:50%;border:5px solid #fff;background:#ff7a1f;cursor:pointer}
+.camshut{flex:none;width:72px;height:72px;border-radius:50%;padding:0;border:4px solid #fff;background:none;cursor:pointer;display:grid;place-items:center}
+/* Vit cirkel gjord av kantlinje: Androids tvingade mörka läge mörkar ljusa bakgrunder men inte ljusa kanter */
+.camshut::before{content:"";width:0;height:0;border:28px solid #fff;border-radius:50%}
+.camshut:active::before{border-width:25px}
 .camshut:disabled{opacity:.35}
 .camtorch{position:absolute;right:16px;top:calc(env(safe-area-inset-top,0px) + 16px)}
 .camwait{position:absolute;left:24px;right:24px;top:40%;text-align:center;font-size:18px}
