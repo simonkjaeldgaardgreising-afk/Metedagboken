@@ -2521,7 +2521,7 @@ const scenarios = {
     // GPS-läget kommer medan kameran är öppen: rutan ritas om, men filfältet och vikten ska finnas kvar
     await page.click('[data-ev=fish]'); await W(300); await page.fill('#lfW', '9,5');
     await page.evaluate(() => { window.__inp = document.querySelector('#lfPh'); });
-    let fc = await cam('label[data-ph=fish]');
+    let fc = await cam('.lfcam');
     await page.evaluate(() => __gps()); await W(400);
     check('filfältet är kvar när rutan ritas om', await page.evaluate(() => __inp.isConnected));
     check('ifylld vikt är kvar', (await page.inputValue('#lfW')).replace('.', ',') === '9,5', await page.inputValue('#lfW'));
@@ -2532,6 +2532,13 @@ const scenarios = {
     await page.click('#lfDone'); await W(1500);
     let c = (await live()).catches[0];
     check('bilden hamnar på fisken fast Klar trycktes', c.photos?.length === 1 && c.weight === 9.5 && !!c.pos, c);
+    // Bild i efterhand från händelselistan, till rätt fisk
+    await page.evaluate(() => { window.__slow = 0; });
+    await page.click('[data-ev=fish]'); await W(300); await page.evaluate(() => __gps()); await W(200); await page.click('#lfDone'); await W(300);
+    fc = await cam('.livelog .lev:last-child [data-ph=fish]'); await fc.setFiles(img); await W(700);
+    const cs = (await live()).catches;
+    check('bild från händelselistan på rätt fisk', cs[0].photos.length === 2 && !cs[1].photos?.length && (await page.textContent('.livelog .lev:last-child [data-ph=fish]')).includes('2'), cs);
+    await page.evaluate(() => { window.__slow = 900; });
     // Avsluta direkt efter kameran
     fc = await cam('label[data-ph=env]'); await fc.setFiles(img); await page.click('#liveEnd'); await W(1800);
     const p = (await idbAll(page, 'passes')).find(x => x.water === 'Kamerasjön');
@@ -2539,7 +2546,7 @@ const scenarios = {
     await page.click('#eSave'); await W(1200); await page.evaluate(() => { window.__slow = 0; });
     // Android stänger appen medan kameran är öppen
     await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Kamerasjön'); await page.click('#lsGo'); await W(400);
-    await page.click('[data-ev=fish]'); await W(300); await cam('label[data-ph=fish]');
+    await page.click('[data-ev=fish]'); await W(300); await cam('.lfcam');
     await page.reload(); await W(900);
     check('förklarar att bilden inte följde med och öppnar fisken', (await page.textContent('#liveMsg')).includes('stängde appen') && !!(await page.$('#lfW')));
     await page.setInputFiles('#lfPh', { name: 'tom.jpg', mimeType: 'image/jpeg', buffer: Buffer.alloc(0) }); await W(400);
@@ -2587,7 +2594,7 @@ const scenarios = {
     check('bilderna sparades med passet', (await idbAll(page, 'passes')).find(x => x.water === 'Kameraviken').catches[0].photos.length === 3);
     // Live-läget: rakt till kameran
     await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Kameraviken'); await page.click('#lsGo'); await W(400);
-    await page.click('[data-ev=fish]'); await W(300); await page.click('label[data-ph=fish]'); await snap(); await page.click('[data-c=ok]'); await W(800);
+    await page.click('[data-ev=fish]'); await W(300); await page.click('.lfcam'); await snap(); await page.click('[data-c=ok]'); await W(800);
     const lp = (await idbAll(page, 'passes')).find(x => x.live);
     check('live-läget: bilden på fisken', lp.catches[0].photos?.length === 1, lp.catches[0]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();

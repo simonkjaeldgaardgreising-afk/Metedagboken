@@ -206,6 +206,7 @@ body.has-tl #list{padding-right:96px}
 .cammenu .btn.btn{flex:none}
 .cammenu h2{margin:0;outline:none}.cammenu p{margin:0}
 .livemsg{margin:0;padding:12px 14px;border:2px solid var(--fly);border-radius:12px;background:var(--card);font-size:16px}
+.lfcam{border-color:var(--fly)}
 .livefish h3{margin:0;font-size:24px}
 .lfsp{display:flex;flex-wrap:wrap;gap:8px}
 .lfsp .btn{font-size:17px;padding:10px 14px}

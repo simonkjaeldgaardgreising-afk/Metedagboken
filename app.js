@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-27c',punkter:['<b>Bild på fisken i live-läget:</b> knappen ligger nu överst när du tryckt FISK! och finns även vid varje fisk i listan över händelser, så att du kan ta bilden i efterhand.']},
   {id:'2026-12-27b',punkter:['<b>Kamera i appen på Android:</b> när du tar en bild öppnas kameran nu inne i Metedagboken. Förut kunde telefonen stänga appen medan kameran var öppen, och då försvann bilden. Du kan fortfarande välja bilder ur galleriet.','<b>Rättat:</b> en fisk med bild men utan art, vikt och längd försvann när passet sparades. Nu sparas den.']},
   {id:'2026-12-27a',punkter:['<b>Bilder i live-läget:</b> en bild du tar med kameran kunde försvinna om du tryckte Klar innan den hunnit sparas, eller om telefonens position kom medan kameran var öppen. Det är rättat, och appen visar nu när bilden sparas.','<b>Röstanteckning:</b> klarar telefonen inte det första ljudformatet provar appen nästa. Går inspelningen ändå inte att starta står orsaken kvar på skärmen.']},
   {id:'2026-12-25k',punkter:['<b>Dag är nu förmiddag och eftermiddag</b>: Tid på dygnet i statistiken visar de två för sig. Dagen delas mitt på, när solen står som högst, så att halvorna blir lika långa även på vintern. Klockslagen står under rutan. Prognosen och individernas sidor använder samma indelning.']},
