@@ -71,20 +71,45 @@ let liveTimer=null,wakeLock=null,liveFish=null,liveInput=null,liveLost=null,live
 let liveRec=null;const REC_MAX=180;
 const recSupported=()=>!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
 const durTxt=s=>`${Math.floor(s/60)}:${String(Math.round(s)%60).padStart(2,'0')}`;
+/* Besked som står kvar i live-läget (en toast hinner man missa vid vattnet). Tomt = dolt. */
+let liveMsg='';
+const setLiveMsg=m=>{liveMsg=m;const e=$('#liveMsg');if(e){e.textContent=m;e.hidden=!m}};
+const REC_ERR={NotAllowedError:'Mikrofonen är inte tillåten. Tillåt den för metedagboken.se i webbläsarens inställningar, och för webbläsaren under telefonens Inställningar → Appar → Behörigheter.',
+  NotFoundError:'Telefonen hittar ingen mikrofon.',NotReadableError:'Mikrofonen gick inte att starta. Den kan vara upptagen av en annan app eller ett samtal.'};
+let recWait=false;
 async function recStart(){
   if(!recSupported()){toast('Inspelning stöds inte i den här webbläsaren');return}
-  let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){toast('Mikrofonen gick inte att använda. Tillåt mikrofonen för sidan och försök igen.');return}
-  const type=['audio/mp4','audio/webm;codecs=opus','audio/webm'].find(t=>MediaRecorder.isTypeSupported?.(t));
-  const rec=new MediaRecorder(stream,type?{mimeType:type}:undefined),chunks=[];
-  rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
-  liveRec={rec,stream,chunks,t0:Date.now(),time:hhmm(),date:todayStr(),save:true};
+  if(recWait||liveRec)return;
+  recWait=true;setLiveMsg('Väntar på mikrofonen. Svara ja om telefonen frågar om lov.');
+  let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}
+  catch(e){setLiveMsg(REC_ERR[e.name]||`Mikrofonen gick inte att använda (${e.name||e.message}).`);return}
+  finally{recWait=false}
+  setLiveMsg('');
+  if($('#liveSheet').hidden||!livePass()){stream.getTracks().forEach(t=>t.stop());return}
+  recBegin(stream,[...['audio/mp4','audio/webm;codecs=opus','audio/webm'].filter(t=>MediaRecorder.isTypeSupported?.(t)),'']);
+}
+/* isTypeSupported kan säga ja till ett format som telefonen ändå inte klarar. Då provas nästa format i listan ('' = webbläsarens val). */
+function recBegin(stream,types,err){
+  if(!types.length){stream.getTracks().forEach(t=>t.stop());setLiveMsg(`Telefonen kunde inte spela in ljud (${err?.name||'okänt fel'}).`);drawLive();return}
+  const [type,...rest]=types,chunks=[];let rec,failed=null;
+  try{
+    rec=new MediaRecorder(stream,type?{mimeType:type}:undefined);
+    rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+    rec.onerror=e=>{failed=e.error||e};
+    rec.onstop=async()=>{const r=liveRec;if(!r||r.rec!==rec)return;liveRec=null;clearInterval(r.timer);
+      if(failed&&r.save&&!chunks.length){recBegin(stream,rest,failed);return}
+      stream.getTracks().forEach(t=>t.stop());
+      if(!r.save){drawLive();return}
+      if(!chunks.length){setLiveMsg('Inget ljud spelades in. Försök igen.');drawLive();return}
+      const mime=(rec.mimeType||chunks[0].type||'audio/mp4').split(';')[0],blob=new Blob(chunks,{type:mime}),id=uid();
+      try{await put('photos',{id,blob});
+        await liveEvent('note',{audio:id,mime,dur:Math.max(1,Math.round((Date.now()-r.t0)/1000)),time:r.time,date:r.date});toast('Röstanteckningen sparades')}
+      catch(e){setLiveMsg(`Röstanteckningen kunde inte sparas (${e?.name||e}).`);drawLive()}};
+    rec.start(1000);
+  }catch(e){recBegin(stream,rest,e);return}
+  liveRec={rec,t0:Date.now(),time:hhmm(),date:todayStr(),save:true};
   liveRec.timer=setInterval(()=>{if(!liveRec)return;const s=(Date.now()-liveRec.t0)/1000;const el=$('#recTime');if(el)el.textContent=durTxt(s);if(s>=REC_MAX)recStop(true)},250);
-  rec.onstop=async()=>{const r=liveRec;liveRec=null;clearInterval(r.timer);r.stream.getTracks().forEach(t=>t.stop());
-    if(!r.save||!r.chunks.length){drawLive();return}
-    const mime=(r.rec.mimeType||r.chunks[0].type||'audio/mp4').split(';')[0],blob=new Blob(r.chunks,{type:mime}),id=uid();
-    await put('photos',{id,blob});
-    await liveEvent('note',{audio:id,mime,dur:Math.max(1,Math.round((Date.now()-r.t0)/1000)),time:r.time,date:r.date});toast('Röstanteckningen sparades')};
-  rec.start(1000);navigator.vibrate?.(40);drawLive();
+  navigator.vibrate?.(40);drawLive();
 }
 function recStop(save){if(!liveRec)return;liveRec.save=save;try{liveRec.rec.state!=='inactive'?liveRec.rec.stop():liveRec.rec.onstop()}catch{liveRec.rec.onstop()}}
 /* Spela upp en röstanteckning. Typen sätts om, eftersom synken kan ge tillbaka filen utan rätt typ. */
@@ -144,7 +169,7 @@ let liveRodPick=null;
 function liveLostTimer(){clearTimeout(liveLostT);liveLostT=setTimeout(()=>{if(liveLost){liveLost=null;if(!$('#liveSheet').hidden)drawLive()}},45000)}
 function liveSeenTimer(){clearTimeout(liveSeenT);liveSeenT=setTimeout(()=>{if(liveSeen){liveSeen=null;if(!$('#liveSheet').hidden)drawLive()}},45000)}
 async function liveEvent(type,extra={}){
-  const p=livePass();if(!p)return;const ev={id:uid(),type,time:hhmm(),date:todayStr(),...extra};if(!ev.rod)delete ev.rod;
+  const p=livePass();if(!p)return;setLiveMsg('');const ev={id:uid(),type,time:hhmm(),date:todayStr(),...extra};if(!ev.rod)delete ev.rod;
   if(type==='lost'&&ev.rod){const r=rodById(p,ev.rod),s=r?curSet(r):{};if(s.bait)ev.bait=s.bait;if(s.rig)ev.rig=s.rig}
   if(type==='seen'&&(p.rods||[]).length===1){const r=p.rods[0],s=curSet(r);ev.rod=r.id;if(s.bait)ev.bait=s.bait}
   p.events=[...(p.events||[]),ev];let c=null;
@@ -155,7 +180,7 @@ async function liveEvent(type,extra={}){
   drawLive();
   /* Båt och is: telefonens position sparas på händelsen och fisken (där du står när fisken landas) */
   if(gpsMode(p)&&['fish','run','lost','seen'].includes(type))gpsPos().then(async pos=>{const q=livePass();if(!q)return;const e=(q.events||[]).find(x=>x.id===ev.id);if(!e)return;e.pos=pos;
-    const cc=c&&(q.catches||[]).find(x=>x.id===c.id);if(cc)cc.pos=pos;await liveSave(q);if(liveFish===c?.id)drawLive()}).catch(()=>{});
+    const cc=c&&(q.catches||[]).find(x=>x.id===c.id);if(cc)cc.pos=pos;await liveSave(q);if(c&&liveFish===c.id){if(liveFcSave)await liveFcSave();drawLive()}}).catch(()=>{});
 }
 /* Fisk, run och tappad med flera spön: välj spö först. Ett spö väljs automatiskt. */
 function liveRodEvent(type){const p=livePass();const rods=p.rods||[];
@@ -169,8 +194,39 @@ function openLive(){
   clearInterval(liveTimer);liveTimer=setInterval(()=>{if(!sh.hidden){const e=$('#liveElapsed');if(e)e.textContent=elapsedTxt(livePass())}liveBtnUI()},30000);
   drawLive();
 }
-function closeLive(){if(liveRec)recStop(true);if(audioNow){audioNow.el.pause();audioNow=null}ls.del('fd_liveopen');$('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render()}
+function closeLive(){liveMsg='';if(liveRec)recStop(true);if(audioNow){audioNow.el.pause();audioNow=null}ls.del('fd_liveopen');$('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render()}
 const elapsedTxt=p=>{if(!p)return '';const m=Math.max(0,Math.round((Date.now()-new Date(p.live.started).getTime())/60000));return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};
+/* Kamera och miljöbild i live-läget. Filfälten #lfPh och #liEnv ligger utanför #liveSheet i index.html: drawLive ritar om rutan
+   (t.ex. när GPS-läget kommer) och ett borttaget filfält tappar bilden som tas under tiden. Fisken bestäms när kameran öppnas,
+   så att Klar kan tryckas medan bilden sparas. fd_cam finns kvar om Android stängt appen medan kameran var öppen. */
+let livePh=null,livePhSave=Promise.resolve();
+function livePhOpen(fish){livePh={fish};setLiveMsg('');ls.set('fd_cam',JSON.stringify({fish,t:Date.now()}))}
+function livePhDone(){const h=livePh;livePh=null;ls.del('fd_cam');return h}
+function livePhLost(){
+  let h=null;try{h=JSON.parse(ls.get('fd_cam')||'null')}catch{}ls.del('fd_cam');
+  if(!h||Date.now()-h.t>36e5)return;
+  if(h.fish&&(livePass()?.catches||[]).some(c=>c.id===h.fish))liveFish=h.fish;
+  liveMsg='Telefonen stängde appen medan kameran var öppen, så bilden följde inte med. Försök igen, gärna med andra appar stängda.';
+}
+async function livePhoto(f,fish){
+  const p0=livePass();if(!p0)return;const id=uid();extBlobs.add(id);setLiveMsg('Sparar bilden…');
+  try{
+    if(!f.size)throw new Error('filen från kameran var tom');
+    const b=await shrink(f);await put('photos',{id,blob:b});
+    const q=passes.find(x=>x.id===p0.id);if(!q)return;
+    const c=fish&&(q.catches||[]).find(x=>x.id===fish),sp=c?'':spotAt(q,todayStr(),'23:59');
+    if(c)setCPhotos(c,[...cPhotos(c),id]);else{q.photos=[...(q.photos||[]),id];q.env={...(q.env||{}),[id]:sp||''}}
+    await liveSave(q);setLiveMsg('');
+    toast(c?'Bilden sparades på fisken':sp?`Miljöbilden sparades för ${q.water} och ${sp}`:`Miljöbilden sparades för ${q.water}`);
+  }catch(e){setLiveMsg(`Bilden kunde inte sparas (${e?.message||e?.name||e}). Försök igen.`)}
+  finally{extBlobs.delete(id)}
+}
+$('#lfPh').onchange=$('#liEnv').onchange=e=>{const el=e.target,f=el.files[0],h=livePhDone();el.value='';if(!f)return;
+  const fish=el.id==='lfPh'?h?.fish||liveFish:null;
+  livePhSave=(async()=>{if(fish&&fish===liveFish&&liveFcSave)await liveFcSave();await livePhoto(f,fish);
+    if(livePass()&&!$('#liveSheet').hidden&&!liveInput){if(liveFish&&liveFcSave)await liveFcSave();drawLive()}})()};
+$('#lfPh').oncancel=$('#liEnv').oncancel=()=>livePhDone();
+let liveFcSave=null;
 function drawLive(){
   const p=livePass(),sh=$('#liveSheet');if(!p){closeLive();return}
   const ev=p.events||[],cnt=t=>ev.filter(e=>e.type===t).length;
@@ -179,6 +235,7 @@ function drawLive(){
   const spOpts=[...new Set([p.target,...(p.catches||[]).map(c=>c.species),...speciesList().slice(0,4)].filter(Boolean))].slice(0,6);
   sh.innerHTML=`<div class="livehead"><button type="button" class="btn ghost" id="liveMin">⌄ Minimera</button><div class="livettl"><b>${esc(p.water)}</b>${spotAt(p,todayStr(),'23:59')?' · '+esc(spotAt(p,todayStr(),'23:59')):''}<br><span class="sub">Sedan ${esc(p.start)} · <span id="liveElapsed">${elapsedTxt(p)}</span></span></div><button type="button" class="btn ghost" id="liveNav" title="Hitta tillbaka till tidigare platser">🧭 Karta</button></div>
     <div class="livecnt"><span><b>${cnt('fish')}</b> fisk</span><span><b>${cnt('run')}</b> runs</span><span><b>${cnt('lost')}</b> tappade</span></div>
+    <p class="livemsg" id="liveMsg" role="status"${liveMsg?'':' hidden'}>${esc(liveMsg)}</p>
     ${(p.rods||[]).length?`<div class="rodstrip">${p.rods.map(r=>{const n=ev.filter(e=>e.rod===r.id&&['fish','run','lost'].includes(e.type)).length,s=curSet(r);return `<button type="button" class="rodchip" data-rodedit="${esc(r.id)}"><b>${esc(r.name)}</b><span>${setTxt(s)||'Tryck för att fylla i'}</span>${n?`<em>${n} ⚡</em>`:''}</button>`}).join('')}<button type="button" class="rodchip add" data-rodedit="">+ Spö</button></div>`:''}
     ${liveRodPick?`<div class="livefish"><h3>${EV[liveRodPick][0]} ${EV[liveRodPick][1]}: vilket spö?</h3><div class="rodpick">${p.rods.map(r=>`<button type="button" class="lbtn" data-rodpick="${esc(r.id)}">${esc(r.name)}<small>${setTxt(curSet(r))}</small></button>`).join('')}</div>
       <div class="lfrow"><button type="button" class="btn big" id="rpCancel">Avbryt</button><button type="button" class="btn big" data-rodpick="">Vet inte</button></div></div>`
@@ -187,7 +244,7 @@ function drawLive(){
       ${companyList(p).length?`<div class="lfsp lfang"><span class="sub">Fångad av</span><button type="button" class="btn${fc.angler?'':' primary'}" data-lfang="">Jag</button>${companyList(p).map(n=>`<button type="button" class="btn${fc.angler===n?' primary':''}" data-lfang="${esc(n)}">${esc(n)}</button>`).join('')}</div>`:''}
       ${(()=>{const T=[...cTags(fc)];for(const t of tagNames())if(T.length<6&&!T.some(x=>normB(x)===normB(t)))T.push(t);return `<div class="lfsp lftag"><span class="sub">Etiketter</span>${T.map(t=>`<button type="button" class="btn${hasTag(fc,t)?' primary':''}" data-lftag="${esc(t)}" aria-pressed="${hasTag(fc,t)}">${esc(t)}</button>`).join('')}<input id="lfTagNew" list="tagList" placeholder="${T.length?'Ny etikett':'Etikett, t.ex. Stationär'}" autocomplete="off" enterkeyhint="done"></div>`})()}
       <div class="lfrow"><label>Vikt kg<input id="lfW" inputmode="decimal" value="${fc.weight??''}" placeholder="0,000"></label><label>Längd cm<input id="lfL" inputmode="decimal" value="${fc.length??''}"></label><label>Omkrets cm<input id="lfG" inputmode="decimal" value="${fc.girth??''}"></label></div>
-      <div class="lfrow"><label class="btn big">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}<input type="file" accept="image/*" capture="environment" id="lfPh" hidden></label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
+      <div class="lfrow"><label class="btn big" for="lfPh" data-ph="fish">📷 Bild${cPhotos(fc).length?' ('+cPhotos(fc).length+')':''}</label><button type="button" class="btn big primary" id="lfDone">Klar</button></div>
       <button type="button" class="btn ghost" id="lfLater">Fyll i senare</button></div>`
     :le?`<div class="livefish lostpanel"><h3>💨 Tappad fisk kl ${esc(le.time)}${le.rod&&rodName(p,le.rod)?' · '+esc(rodName(p,le.rod)):''}</h3><p class="sub" style="margin:0 0 6px">Vad hände? Du kan hoppa över.</p>
       <div class="lfsp">${Object.entries(LOST_CAUSES).map(([k,v])=>`<button type="button" class="btn${le.cause===k?' primary':''}" data-llc="${k}">${v}</button>`).join('')}</div>
@@ -214,7 +271,7 @@ function drawLive(){
       <button type="button" class="lbtn" data-ev="rig"><span>🔧</span>Riggbyte</button>
       <button type="button" class="lbtn" data-ev="note"><span>📝</span>Anteckning</button>
       <button type="button" class="lbtn" data-ev="move"><span>📍</span>Flytta</button>
-      <label class="lbtn"><span>🌲</span>Miljöbild<input type="file" accept="image/*" id="liEnv" hidden></label>
+      <label class="lbtn" for="liEnv" data-ph="env"><span>🌲</span>Miljöbild</label>
       ${prefs.seen?'<button type="button" class="lbtn" data-ev="seen"><span>👀</span>Sedd fisk</button>':''}
       ${recSupported()?'<button type="button" class="lbtn" id="recBtn"><span>🎙️</span>Röstanteckning</button>':''}</div>`}
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
@@ -268,17 +325,14 @@ function drawLive(){
   if($('#lsSkip'))$('#lsSkip').onclick=()=>{liveSeen=null;clearTimeout(liveSeenT);drawLive()};
   if($('#lfDone'))$('#lfDone').onclick=async()=>{await fcSave();liveFish=null;toast('Fisken sparades');drawLive()};
   if($('#lfLater'))$('#lfLater').onclick=async()=>{await fcSave();liveFish=null;drawLive()};
-  if($('#liEnv'))$('#liEnv').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
-    const q=livePass(),sp=spotAt(q,todayStr(),'23:59');q.photos=[...(q.photos||[]),id];q.env={...(q.env||{}),[id]:sp||''};await liveSave(q);toast(sp?`Miljöbilden sparades för ${q.water} och ${sp}`:`Miljöbilden sparades för ${q.water}`);drawLive()};
-  if($('#lfPh'))$('#lfPh').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;await fcSave();const b=await shrink(f),id=uid();await put('photos',{id,blob:b});
-    const q=livePass(),c=q.catches.find(x=>x.id===liveFish);setCPhotos(c,[...cPhotos(c),id]);await liveSave(q);drawLive()};
+  liveFcSave=fcSave;sh.querySelectorAll('[data-ph]').forEach(b=>b.onclick=()=>livePhOpen(b.dataset.ph==='fish'?liveFish:null));
   sh.querySelectorAll('[data-lfedit]').forEach(b=>b.onclick=()=>{liveFish=b.dataset.lfedit;liveInput=null;drawLive()});
   sh.querySelectorAll('[data-lrm]').forEach(b=>b.onclick=async()=>{const q=livePass();const e=q.events.find(x=>x.id===b.dataset.lrm);if(!e)return;
     if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
   $('#liveCancel').onclick=async()=>{if(!confirm('Avbryta passet? Passet och allt du har loggat under det tas bort. Mäskningar du sparat finns kvar.'))return;
     const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;liveSeen=null;ls.del('fd_liveopen');await removePass(q.id);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();toast('Passet avbröts')};
-  $('#liveEnd').onclick=async()=>{if(!confirm('Avsluta passet?'))return;const q=livePass();const now=hhmm();
+  $('#liveEnd').onclick=async()=>{if(!confirm('Avsluta passet?'))return;await livePhSave;const q=livePass();const now=hhmm();
     q.end=now;if(todayStr()>q.date)q.dateEnd=todayStr();delete q.live;liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;liveSeen=null;ls.del('fd_liveopen');await liveSave(q);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();
     openEdit(q);toast('Kontrollera passet och tryck Spara, så hämtas vädret')};

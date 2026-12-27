@@ -2468,6 +2468,86 @@ const scenarios = {
     check('Rensa listan tömmer', !(await page.$('.fmcard')) && await page.evaluate(() => !localStorage.fd_fmlist));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Röstanteckning som inte kommer igång'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    await page.evaluate(() => { const ac = new AudioContext(), o = ac.createOscillator(); o.start();
+      window.__tracks = []; const mic = async () => { const d = ac.createMediaStreamDestination(); o.connect(d); __tracks.push(...d.stream.getTracks()); return d.stream; };
+      const fail = name => async () => { throw new DOMException('x', name); };
+      window.__mic = m => { navigator.mediaDevices.getUserMedia = m === 'ok' ? mic : m === 'wait' ? () => new Promise(r => { window.__allow = async () => r(await mic()); }) : fail(m); };
+      const MR = window.MediaRecorder; window.__bad = 0; window.__late = 0; window.__used = [];
+      window.MediaRecorder = class extends MR {
+        static isTypeSupported() { return true; }
+        constructor(st, o) { super(st, o && o.mimeType && !MR.isTypeSupported(o.mimeType) ? undefined : o); }
+        start(ms) { __used.push(1); if (__bad > 0) { __bad--; throw new DOMException('x', 'NotSupportedError'); }
+          if (__late > 0) { __late--; setTimeout(() => { this.onerror?.(Object.assign(new Event('error'), { error: new DOMException('x', 'EncodingError') })); this.onstop?.(); }, 50); return; }
+          super.start(ms); } }; });
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Röstsjön'); await page.click('#lsGo'); await W(400);
+    const msg = async () => (await page.$('#liveMsg')) ? page.textContent('#liveMsg') : '';
+    await page.evaluate(() => { __mic('ok'); __bad = 1; }); await page.click('#recBtn'); await W(500);
+    check('nytt försök med nästa ljudformat när det första vägrar', !!(await page.$('.recpanel')));
+    if (await page.$('#recCancel')) await page.click('#recCancel'); await W(300);
+    await page.evaluate(() => { __late = 1; }); await page.click('#recBtn'); await W(500);
+    check('nytt försök när formatet faller direkt efter start', !!(await page.$('.recpanel')));
+    if (await page.$('#recCancel')) await page.click('#recCancel'); await W(300);
+    await page.evaluate(() => { __late = 0; __bad = 99; }); await page.click('#recBtn'); await W(500);
+    check('säger till när inget format fungerar', (await msg()).includes('NotSupportedError') && !(await page.$('.recpanel')), await msg());
+    check('mikrofonen släpps', await page.evaluate(() => __tracks.every(t => t.readyState === 'ended')));
+    await page.evaluate(() => { __bad = 0; __mic('NotAllowedError'); }); await page.click('#recBtn'); await W(300);
+    check('nekad mikrofon förklaras och står kvar', (await msg()).includes('inte tillåten'), await msg());
+    await page.evaluate(() => __mic('NotFoundError')); await page.click('#recBtn'); await W(300);
+    check('ingen mikrofon', (await msg()).includes('ingen mikrofon'), await msg());
+    await page.evaluate(() => __mic('wait')); await page.click('#recBtn'); await W(300);
+    check('väntan på mikrofonen syns', (await msg()).includes('Väntar på mikrofonen'), await msg());
+    if (await page.evaluate(() => !!window.__allow)) await page.evaluate(() => __allow()); await W(500);
+    check('inspelningen börjar när mikrofonen tillåts', !!(await page.$('.recpanel')) && !(await msg()));
+    if (await page.$('#recStop')) { await W(900); await page.click('#recStop'); await W(700); }
+    check('och sparas', (await page.textContent('.livelog')).includes('(röst)'));
+    await page.click('#recBtn'); await W(200); await page.click('#liveMin'); await W(200);
+    await page.evaluate(() => __allow()); await W(400);
+    check('ingen inspelning om live-läget stängts under väntan', await page.evaluate(() => !liveRec && __tracks.every(t => t.readyState === 'ended')));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
+  async 'Kamerabild i live-läget försvinner inte'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    page.on('dialog', d => d.accept());
+    const img = { name: 'k.png', mimeType: 'image/png', buffer: PNG }, live = async () => (await idbAll(page, 'passes')).find(x => x.live);
+    const cam = async sel => { const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.click(sel)]); return fc; };
+    await page.evaluate(() => { navigator.geolocation.getCurrentPosition = ok => { window.__gps = () => ok({ coords: { latitude: 59, longitude: 18, accuracy: 5 } }); };
+      const s = window.createImageBitmap; window.createImageBitmap = async (...a) => { if (window.__slow) await new Promise(r => setTimeout(r, window.__slow)); return s(...a); }; });
+    await page.click('#liveBtn'); await W(200);
+    await page.fill('#lsWater', 'Kamerasjön'); await page.fill('#lsTarget', 'Karp'); await page.selectOption('#lsMode', 'bat'); await page.click('#lsGo'); await W(400);
+    // GPS-läget kommer medan kameran är öppen: rutan ritas om, men filfältet och vikten ska finnas kvar
+    await page.click('[data-ev=fish]'); await W(300); await page.fill('#lfW', '9,5');
+    await page.evaluate(() => { window.__inp = document.querySelector('#lfPh'); });
+    let fc = await cam('label[data-ph=fish]');
+    await page.evaluate(() => __gps()); await W(400);
+    check('filfältet är kvar när rutan ritas om', await page.evaluate(() => __inp.isConnected));
+    check('ifylld vikt är kvar', (await page.inputValue('#lfW')).replace('.', ',') === '9,5', await page.inputValue('#lfW'));
+    // Klar trycks medan bilden sparas
+    await page.evaluate(() => { window.__slow = 900; });
+    await fc.setFiles(img); await W(200);
+    check('visar att bilden sparas', (await page.textContent('#liveMsg')).includes('Sparar bilden'));
+    await page.click('#lfDone'); await W(1500);
+    let c = (await live()).catches[0];
+    check('bilden hamnar på fisken fast Klar trycktes', c.photos?.length === 1 && c.weight === 9.5 && !!c.pos, c);
+    // Avsluta direkt efter kameran
+    fc = await cam('label[data-ph=env]'); await fc.setFiles(img); await page.click('#liveEnd'); await W(1800);
+    const p = (await idbAll(page, 'passes')).find(x => x.water === 'Kamerasjön');
+    check('miljöbilden följer med när passet avslutas direkt', p.photos.length === 1 && !p.live, p.photos);
+    await page.click('#eSave'); await W(1200); await page.evaluate(() => { window.__slow = 0; });
+    // Android stänger appen medan kameran är öppen
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Kamerasjön'); await page.click('#lsGo'); await W(400);
+    await page.click('[data-ev=fish]'); await W(300); await cam('label[data-ph=fish]');
+    await page.reload(); await W(900);
+    check('förklarar att bilden inte följde med och öppnar fisken', (await page.textContent('#liveMsg')).includes('stängde appen') && !!(await page.$('#lfW')));
+    await page.setInputFiles('#lfPh', { name: 'tom.jpg', mimeType: 'image/jpeg', buffer: Buffer.alloc(0) }); await W(400);
+    check('tom fil från kameran ger besked', (await page.textContent('#liveMsg')).includes('var tom'), await page.textContent('#liveMsg'));
+    await page.setInputFiles('#lfPh', img); await W(700);
+    check('nytt försök sparas och beskedet försvinner', (await live()).catches[0].photos?.length === 1 && await page.$eval('#liveMsg', e => e.hidden));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Röstanteckning och dela fångst'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

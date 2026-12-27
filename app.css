@@ -193,6 +193,7 @@ body.has-tl #list{padding-right:96px}
 .lbtn.fish{grid-column:1/-1;min-height:130px;font-size:30px;background:var(--fly);border-color:var(--fly);color:#fff}
 .lbtn.fish span{font-size:42px}
 .livefish{background:var(--card);border:2px solid var(--fly);border-radius:16px;padding:14px;display:grid;gap:10px}
+.livemsg{margin:0;padding:12px 14px;border:2px solid var(--fly);border-radius:12px;background:var(--card);font-size:16px}
 .livefish h3{margin:0;font-size:24px}
 .lfsp{display:flex;flex-wrap:wrap;gap:8px}
 .lfsp .btn{font-size:17px;padding:10px 14px}
