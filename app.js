@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28g',punkter:['<b>Plusknappen i mobilen</b> låter dig nu välja: <b>Starta pass</b> (live) eller <b>Logga ett pass i efterhand</b>. Pågår ett pass kan du fortsätta det därifrån.']},
   {id:'2026-12-28f',punkter:['<b>Android-appen 1.3:</b> rättat att GPS-spårningen inte fick kontakt med appen. Har du 1.1 eller 1.2 laddar du ner den nya under <b>Synk &amp; backup</b> → <b>Android</b> och installerar den ovanpå.']},
   {id:'2026-12-28d',punkter:['<b>Android-appen 1.2</b> öppnas nu alltid i Chrome. På telefoner med Samsung Internet som standard fick GPS-spårningen ingen kontakt och färgerna blev fel. Har du 1.1: synka, ladda ner den nya under <b>Synk &amp; backup</b> → <b>Android</b> och logga in på synken där.']},
   {id:'2026-12-28c',punkter:['Appen känner nu av när det finns en <b>ny version</b>, även om den legat öppen i bakgrunden i flera dagar. Då visas en rad med knappen <b>Uppdatera</b>.']},
