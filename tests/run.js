@@ -2555,6 +2555,26 @@ const scenarios = {
     check('nytt försök sparas och beskedet försvinner', (await live()).catches[0].photos?.length === 1 && await page.$eval('#liveMsg', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Ny version när appen legat i bakgrunden'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { viewport: { width: 390, height: 844 } });
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await W(1200);
+    const resume = min => page.evaluate(m => { updAt = Date.now() - m * 60000; document.dispatchEvent(new Event('visibilitychange')); }, min);
+    await resume(60); await W(1500); check('ingen rad när versionen är den senaste', !(await page.$('#updBar')));
+    const SWF = path.join(ROOT, 'sw.js'), orig = fs.readFileSync(SWF, 'utf8');
+    try {
+      fs.writeFileSync(SWF, orig.replace(/const VERSION = '[^']+'/, "const VERSION = 'test-ny'"));
+      await resume(1); await W(1500); check('frågar inte igen direkt', !(await page.$('#updBar')));
+      await resume(60); await page.waitForSelector('#updBar', { timeout: 25000 }).catch(() => {});
+      check('raden visas när appen tas fram igen', await page.isVisible('#updBar'));
+      if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/nyver.png' });
+      const r = await page.evaluate(() => { const x = document.querySelector('#updBar').getBoundingClientRect(), n = document.elementFromPoint(x.left + 20, x.bottom - 5); return { l: x.left, r: x.right, on: !!n.closest('#updBar') }; });
+      check('raden får plats och täcks inte', r.l >= 0 && r.r <= 390 && r.on, r);
+      await page.click('#updNo'); check('Senare tar bort raden', !(await page.$('#updBar')));
+      await resume(60); await page.waitForSelector('#updBar', { timeout: 10000 }).catch(() => {});
+      await Promise.all([page.waitForEvent('load'), page.click('#updGo')]); check('Uppdatera laddar om sidan', (await page.textContent('h1')) === 'Metedagboken');
+    } finally { fs.writeFileSync(SWF, orig); }
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Installera på Android och iPhone'(b, base) {
     const UA = { and: 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36', ios: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' };
     const errs = [];

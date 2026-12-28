@@ -189,12 +189,35 @@ $('#installInfo').textContent=sparApp()?'Du använder redan Android-appen.':inst
 
 /* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
 {
-  const ver=()=>(document.querySelector('#appVer')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
+  const ver=()=>appVer();
   const ua=navigator.userAgent;
   const dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':/Mac OS/.test(ua)?'Mac':'Annan enhet';
   const br=/Edg\//.test(ua)?'Edge':/SamsungBrowser/.test(ua)?'Samsung Internet':/CriOS|Chrome\//.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'okänd webbläsare';
   const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
   $('#fbCopy').onclick=async()=>{try{await navigator.clipboard.writeText(info());toast('Kopierat: '+info())}catch{toast(info())}};
+}
+
+/* ---------- ny version ---------- */
+/* Telefonen kan ha appen kvar i minnet i flera dagar, och på svagt nät öppnas den sparade versionen. Därför frågar appen efter en ny
+   version varje gång den tas fram (högst var femte minut) och visar en rad när service workern har sparat den. Sidan laddas aldrig om
+   av sig själv, så inget osparat försvinner. */
+let updAt=Date.now();
+const appVer=()=>$('#appVer').textContent.replace(/^Appversion\s*/,'').split(' ·')[0];
+async function updCheck(){
+  if($('#updBar'))return;
+  const keys=await caches.keys().catch(()=>[]),mine='metedagboken-'+appVer();
+  if($('#updBar')||!keys.some(k=>k.startsWith('metedagboken-')&&k>mine))return;
+  const b=document.createElement('div');b.id='updBar';b.setAttribute('role','status');
+  b.innerHTML='<span>Det finns en ny version.</span><button type="button" class="btn primary" id="updGo">Uppdatera</button><button type="button" class="btn" id="updNo">Senare</button>';
+  document.body.append(b);$('#updGo').onclick=()=>location.reload();$('#updNo').onclick=()=>{b.remove();updAt=Date.now()};
+}
+if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
+  navigator.serviceWorker.addEventListener('controllerchange',updCheck);
+  document.addEventListener('visibilitychange',async()=>{
+    if(document.hidden||Date.now()-updAt<3e5)return;updAt=Date.now();
+    try{await (await navigator.serviceWorker.getRegistration())?.update()}catch{}   // utan nät eller utloggad: nästa gång
+    updCheck();
+  });
 }
 
 /* ---------- boot ---------- */
