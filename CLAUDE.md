@@ -47,7 +47,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/aterfangst.js`: Sök återfångster (fjällmatchning), ruta och sida på fiskbilder. Räknandet sker i `js/fjall-worker.js`, som laddar `js/fjall.js` (SIFT + RANSAC i ren JavaScript, utan beroenden). De två sista laddas inte av `index.html` men ligger i `CORE`.
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
   - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
-  - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Syns bara i Android-appen 1.1 och senare.
+  - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Syns bara i Android-appen, fungerar från 1.3.
   - `js/forslag.js`: egna förslagslistor i stället för `<datalist>`, bara på Android.
   - `js/kamera.js`: kameran inne i appen på Android. Nya bildfält (`accept="image/*"`) får den automatiskt.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
@@ -67,7 +67,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-28d på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28e på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

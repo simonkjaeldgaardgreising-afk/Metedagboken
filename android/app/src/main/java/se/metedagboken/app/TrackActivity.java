@@ -17,10 +17,12 @@ public class TrackActivity extends Activity {
     interface Done { void done(String fel); }
 
     static Done done;
+    static boolean seen;   // aktiviteten öppnades (annars stoppades den av Android)
     static String pass, name;   // pass är null när en avbruten spårning ska startas igen
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
+        seen = true;
         if (b != null) return;   // vriden skärm medan Android frågar: svaret kommer ändå
         if (pass == null && !has(Manifest.permission.ACCESS_FINE_LOCATION)) { end("nekad"); return; }
         List<String> need = new ArrayList<>();

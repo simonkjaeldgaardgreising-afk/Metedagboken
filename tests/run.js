@@ -2577,12 +2577,12 @@ const scenarios = {
   },
   async 'Android-appen i Samsung Internet'(b, base) {
     const ua = s => `Mozilla/5.0 (Linux; Android 16; SM-S931B) AppleWebKit/537.36 (KHTML, like Gecko) ${s}Chrome/136.0.0.0 Mobile Safari/537.36`;
-    for (const sam of [true, false]) {
+    for (const [n, sam, hash, want, apk] of [['1.2 i Samsung', true, '#androidapp', 'Synka först', true], ['1.2 i Chrome', false, '#androidapp', 'Installera 1.3 ovanpå', true], ['1.3 utan Chrome', true, '#androidapp-1.3', 'slå på Chrome', false], ['1.3 i Chrome', false, '#androidapp-1.3', 'Söker kontakt', false]]) {
       const { ctx, page } = await newApp(b, base, null, { viewport: { width: 360, height: 780 }, ctx: { userAgent: ua(sam ? 'SamsungBrowser/29.0 ' : '') } });
-      await page.goto(base + '/#androidapp'); await page.reload(); await W(800); const n = sam ? 'Samsung' : 'Chrome';
+      await page.goto(base + '/' + hash); await page.reload(); await W(800);
       await page.evaluate(async () => { const p = { id: 'lv', date: todayStr(), start: '10:00', water: 'Testsjön', live: true, events: [], catches: [], updatedAt: new Date().toISOString() }; await put('passes', p); passes.push(p); openLive(); }); await W(500);
-      const t = await page.textContent('#sparCard'); if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/sam-' + n + '.png' });
-      check(n + ': rätt besked i rutan', sam ? t.includes('Samsung Internet') && await page.isVisible('#sparApk') : t.includes('Får ingen kontakt') && !(await page.$('#sparApk')), t);
+      const t = await page.textContent('#sparCard'); if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/spar-' + n.replace(/ /g, '-') + '.png' });
+      check(n + ': rätt besked i rutan', t.includes(want) && !!(await page.$('#sparApk')) === apk && !!(await page.$('#sparInfo')) === !apk, t);
       check(n + ': rätt besked vid Installera som app', (await page.textContent('#installInfo')).includes('Samsung Internet') === sam);
       check(n + ': inga sidfel', !page.errors.length, page.errors); await ctx.close(); }
   },
@@ -2814,19 +2814,20 @@ const scenarios = {
     check('vilande telefon räknas som kvar, annars glapp', r2[0] === 'swim95' && r2[1] === 'swim5,glapp90', r2);
     // Riktiga Android-appen: kanalen kommer från webbläsaren som ett meddelande med en port
     { const { ctx: c2, page: p2 } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } }); p2.on('dialog', d => d.accept());
-      await p2.goto(base + '/index.html#androidapp'); await p2.reload(); await W(1200);
+      await p2.goto(base + '/index.html#androidapp-1.3'); await p2.reload(); await W(1200);
       check('#androidapp städas ur adressen', !p2.url().includes('#'), p2.url());
       await p2.click('#liveBtn'); await W(200); await p2.fill('#lsWater', 'Spårån'); await p2.click('#lsGo'); await W(400);
-      check('utan kontakt förklaras det', (await p2.textContent('#sparCard')).includes('ingen kontakt med appen'));
+      check('utan kontakt förklaras det', (await p2.textContent('#sparCard')).includes('Söker kontakt med appen') && (await p2.getAttribute('#sparInfo', 'href')).startsWith('intent://felsok#'));
       const hello = bad => p2.evaluate(bad => { const c = new MessageChannel(); window.__n = 0; window.__got = []; const st = p => ({ pa: !!window.__on, pass: window.__on || null, batteri: 70, varfor: null });
         c.port2.onmessage = e => { const q = JSON.parse(e.data); __got.push(q.cmd || 'hej'); if (!q.id) return; let a = st();
           if (q.cmd === 'start') { window.__on = q.pass; a = st(); } if (q.cmd === 'stop') { window.__on = null; a = st(); }
           if (q.cmd === 'read') { const t0 = Date.now() - 4e6, R = [...Array(3200)].map((_, i) => [t0 + i * 1000, 56 + i * 1e-6, 14, 5]).slice(q.fran, q.fran + 1500); a = { rader: R, mer: R.length === 1500 }; }
           c.port2.postMessage(JSON.stringify({ ...a, id: q.id })); };
-        window.dispatchEvent(new MessageEvent('message', { data: '{"metedagboken":"spar"}', origin: bad ? 'https://annan.se' : location.origin, ports: [c.port1] })); }, bad);
-      await hello(true); await W(200); check('annan avsändare släpps inte in', await p2.evaluate(() => !window.MdbSpar));
+        window.dispatchEvent(new MessageEvent('message', { data: '', origin: bad || 'android-app://metedagboken.se/se.metedagboken.app', ports: [c.port1] })); }, bad);
+      for (const o of ['https://annan.se', 'android-app://metedagboken.se/com.annan.app', 'android-app://annan.se/x/se.metedagboken.app']) await hello(o); await W(200); check('annan avsändare släpps inte in', await p2.evaluate(() => !window.MdbSpar));
       await hello(false); await W(300); check('kontakt med appen', (await p2.textContent('#sparCard')).includes('Följ mina rörelser') && await p2.evaluate(() => __got[0] === 'hej'));
       await p2.click('#sparGo'); await p2.click('#sparYes'); await W(600);
+      await p2.evaluate(() => { window.__sv = sparCall('status'); }); await hello(false); await W(200); check('svar når fram när kanalen byts', await p2.evaluate(() => Promise.race([__sv.then(a => a.batteri === 70), new Promise(r => setTimeout(() => r(false), 500))])));
       check('spårning startas och långa spår hämtas i delar', await p2.evaluate(() => sparOn(livePass()) && sparRaw.L.length === 3200), await p2.evaluate(() => sparRaw.L.length));
       check('inga sidfel i appen', !p2.errors.length, p2.errors); await c2.close(); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();

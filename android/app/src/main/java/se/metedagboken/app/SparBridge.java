@@ -25,10 +25,10 @@ import java.util.function.Supplier;
  * (Chrome 115 eller nyare). Webbläsaren släpper bara fram meddelanden om .well-known/assetlinks.json ger appen
  * relationen use_as_origin, och bara till metedagboken.se.
  *
- * Sidan skickar {id, cmd, ...} och får svar med samma id. Appen hälsar tills sidan svarar på hälsningen.
+ * Webbläsaren måste vara uppvärmd först (LauncherActivity). Sidan skickar {id, cmd, ...} och får svar med samma id.
  */
 final class SparBridge extends QualityEnforcer {
-    private static final int ROWS = 1500, HELLOS = 6, TRIES = 3;
+    private static final int ROWS = 1500, TRIES = 6;
 
     private final LauncherActivity act;
     private final Supplier<TwaLauncher> launcher;
@@ -55,44 +55,40 @@ final class SparBridge extends QualityEnforcer {
     @Override public void onNavigationEvent(int event, Bundle extras) {
         super.onNavigationEvent(event, extras);
         if (event != CustomTabsCallback.NAVIGATION_FINISHED) return;
+        SparLog.add("sidan laddad");
+        h.removeCallbacksAndMessages(null);
+        heard = false;
         tries = 0;
-        CustomTabsSession s = session();
-        if (s == null) return;
-        if (!s.validateRelationship(CustomTabsService.RELATION_USE_AS_ORIGIN, origin, null)) channel();
+        channel();
     }
 
     @Override public void onRelationshipValidationResult(int relation, Uri o, boolean ok, Bundle extras) {
         super.onRelationshipValidationResult(relation, o, ok, extras);
-        if (relation == CustomTabsService.RELATION_USE_AS_ORIGIN) channel();
+        SparLog.add("koppling till sidan " + (ok ? "godkänd" : "NEKAD") + " (" + relation + ")");
     }
 
+    /** Webbläsaren kontrollerar kopplingen själv, öppnar kanalen och skickar den till sidan i ett tomt meddelande. Sidan svarar direkt. */
     private void channel() {
+        if (heard || tries++ >= TRIES) return;
         CustomTabsSession s = session();
-        if (s == null || tries++ >= TRIES) return;
-        heard = false;
-        s.requestPostMessageChannel(origin, origin, new Bundle());
+        SparLog.add("ber om kanal: " + (s == null ? "ingen session" : s.requestPostMessageChannel(origin, origin, new Bundle())));
+        h.postDelayed(this::channel, 5000);
     }
 
     @Override public void onMessageChannelReady(Bundle extras) {
         super.onMessageChannelReady(extras);
-        h.removeCallbacksAndMessages(null);
-        hello(HELLOS);
-    }
-
-    private void hello(int left) {
-        if (heard) return;
-        if (left == 0) { channel(); return; }
-        send("{\"metedagboken\":\"spar\"}");
-        h.postDelayed(() -> hello(left - 1), 1500);
+        SparLog.add("kanalen öppen");
     }
 
     private void send(String text) {
         CustomTabsSession s = session();
-        if (s != null) s.postMessage(text, null);
+        int r = s == null ? -99 : s.postMessage(text, null);
+        if (r != CustomTabsService.RESULT_SUCCESS) SparLog.add("svar gick inte fram: " + r);
     }
 
     @Override public void onPostMessage(String message, Bundle extras) {
         super.onPostMessage(message, extras);
+        if (!heard) SparLog.add("sidan svarar");
         heard = true;
         try {
             JSONObject q = new JSONObject(message);
@@ -143,10 +139,19 @@ final class SparBridge extends QualityEnforcer {
     /** Tillstånd och start av tjänsten kräver att appen själv är framme: en genomskinlig aktivitet ovanpå sidan */
     private void track(TrackActivity.Done done) {
         TrackActivity.done = done;
+        TrackActivity.seen = false;
         try { act.startActivity(new Intent(act, TrackActivity.class)); } catch (RuntimeException e) {
-            TrackActivity.done = null;
-            if (done != null) done.done("start");
+            blocked(done);
+            return;
         }
+        // Android kan stoppa aktiviteten utan att säga till
+        h.postDelayed(() -> { if (!TrackActivity.seen) blocked(done); }, 4000);
+    }
+
+    private void blocked(TrackActivity.Done done) {
+        SparLog.add("Android stoppade starten av spårningen");
+        TrackActivity.done = null;
+        if (done != null) done.done("start");
     }
 
     /** Tjänsten stoppas på samma tråd: svaret köas efter den, så att sista raden hinner skrivas */
