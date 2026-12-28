@@ -2745,6 +2745,42 @@ const scenarios = {
     check('testappen: synk förklaras och kopian delas', await page.evaluate(() => document.body.textContent.includes(TESTAPP_SYNK) && __spar.delat.app === 'fiskedagbok' && __spar.delat.passes.length > 0));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Förslagslistor i testappen'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { hasTouch: true } });
+    page.on('dialog', d => d.accept());
+    await page.evaluate(async () => { const n = new Date().toISOString(); const add = async r => { r.id = uid(); r.updatedAt = n; await put('passes', r); all.push(r); };
+      await add({ date: '2026-06-01', water: 'Åsnen', spot: 'Udden', target: 'Karp', catches: [] });
+      for (const w of ['Mörrumsån', 'Lilla Testdammen', 'Provvattnet']) await add({ kind: 'waterinfo', water: w, src: 'import' });
+      await setSwimPos('Åsnen', 'Viken', { lat: 56.6, lon: 14.7 }); refresh(); render(); });
+    check('vatten utan pass finns i listan', await page.evaluate(() => ['Mörrumsån', 'Lilla Testdammen', 'Provvattnet', 'Åsnen'].every(w => [...document.querySelector('#waterList').options].some(o => o.value === w))));
+    await page.click('#liveBtn'); await W(200); await page.click('#lsWater');
+    check('vanliga appen behåller webbläsarens lista', !(await page.$('.flista')) && !!(await page.getAttribute('#lsWater', 'list')));
+    await page.evaluate(() => localStorage.setItem('fd_apptest', '1')); await page.reload(); await W(1200);
+    await page.click('#liveBtn'); await W(200); check('ingen lista innan man trycker', !(await page.$('.flista')));
+    const L = () => page.$$eval('.flista [role=option]', o => o.map(x => x.textContent)), shot = async n => { if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/' + n + '.png' }); };
+    await page.tap('#lsWater'); await W(100);
+    check('tryck visar alla vatten, även annan fisketyp', (await L()).join() === 'Lilla Testdammen,Provvattnet,Åsnen,Mörrumsån,Ronnebyån' && (await page.textContent('.flsub')) === 'Andra fisketyper', await L());
+    check('värdet töms inte', (await page.inputValue('#lsWater')) === 'Mörrumsån'); await shot('forslag-alla');
+    const hit = await page.evaluate(() => { const r = document.querySelector('.flista [role=option]').getBoundingClientRect(), i = document.querySelector('#lsWater').getBoundingClientRect(); const e = document.elementFromPoint(r.x + 20, r.y + 20); return !!e.closest('.flista') && Math.abs(r.left - i.left) < 3 && r.top >= i.bottom && r.top - i.bottom < 10; });
+    check('listan ligger överst, precis under fältet', hit);
+    await page.fill('#lsWater', ''); await page.type('#lsWater', 'mor'); check('filtreras medan man skriver, o hittar ö', (await L()).join() === 'Mörrumsån', await L()); await shot('forslag-skriv');
+    await page.fill('#lsWater', ''); await page.type('#lsWater', 'test'); check('träff inne i namnet', (await L()).join() === 'Lilla Testdammen', await L());
+    await page.fill('#lsWater', ''); await page.type('#lsWater', 'mö'); await page.tap('.flista [role=option]'); await W(100);
+    check('valet hamnar i fältet och listan stängs', (await page.inputValue('#lsWater')) === 'Mörrumsån' && !(await page.$('.flista')));
+    await page.tap('#lsWater'); await page.tap('.flista [data-v="Åsnen"]'); await page.tap('#lsSpot'); await W(100);
+    check('swim för det valda vattnet', (await L()).includes('Udden') && (await L()).includes('Viken'), await L());
+    await page.keyboard.press('Escape'); check('Esc stänger bara listan', !(await page.$('.flista')) && await page.evaluate(() => document.querySelector('#mqDlg').open));
+    await page.fill('#lsTarget', ''); await page.type('#lsTarget', 'havsö'); check('målart', (await L()).includes('Havsöring'), await L()); await page.tap('.flista [role=option]');
+    await page.tap('#lsRods'); check('stängs när man går vidare', !(await page.$('.flista')));
+    await page.evaluate(() => { document.querySelector('#peopleList').innerHTML = '<option value="Anna"><option value="Bertil">'; });
+    await page.tap('#lsCompany'); await W(100); await shot('forslag-sallskap'); await page.tap('.flista [data-v="Bertil"]'); await W(100);
+    check('sällskap blir en namnlapp', (await page.textContent('#lsCompanyBox .pchips')).includes('Bertil') && (await page.inputValue('#lsCompany')) === '');
+    await page.tap('#lsGo'); await W(400); check('passet startas med valen', await page.evaluate(() => { const p = livePass(); return p.water === 'Åsnen' && p.target === 'Havsöring'; }));
+    await page.click('#liveCancel'); await W(400); await page.click('#newBtn'); await W(300); await page.tap('#e_water'); await W(100);
+    check('passformuläret', (await L()).includes('Provvattnet'), await L()); await shot('forslag-form');
+    await page.tap('.flista [data-v="Provvattnet"]'); check('valt i formuläret', (await page.inputValue('#e_water')) === 'Provvattnet');
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Live-läge under passet'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());

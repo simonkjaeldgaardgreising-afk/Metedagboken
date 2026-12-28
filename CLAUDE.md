@@ -48,6 +48,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
   - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
   - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Test, inte släppt.
+  - `js/forslag.js`: egna förslagslistor i stället för `<datalist>`, bara i testappen (`testApp()`).
   - `js/kamera.js`: kameran inne i appen på Android. Nya bildfält (`accept="image/*"`) får den automatiskt.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
   - `js/synk.js`: Google, Drive, Dropbox, OneDrive.

@@ -38,7 +38,7 @@ function render(){
    $('#srange').hidden=ui.sPeriod!=='custom';$('#sfrom').value=ui.sFrom;$('#sto').value=ui.sTo}
   fillPeopleList();
   $('#speciesList').innerHTML=[...new Set([...SPECIES,...species])].map(s=>`<option>${esc(s)}</option>`).join('');
-  $('#waterList').innerHTML=[...new Set([...waters,...masks.map(m=>m.water).filter(Boolean)])].map(s=>`<option>${esc(s)}</option>`).join('');
+  $('#waterList').innerHTML=[...new Set([...waters,...allWaters()])].sort((a,b)=>a.localeCompare(b,'sv')).map(s=>`<option>${esc(s)}</option>`).join('');
   const hasSample=passes.some(p=>p.sample);
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};

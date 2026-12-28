@@ -1277,3 +1277,10 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .spartl ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:3px;color:var(--ink);font-size:15px}.spartl .btn{margin-top:6px}
 .sparpin b{display:grid;place-items:center;width:28px;height:28px;border-radius:14px;border:2px solid #fff;color:#fff;font:700 13px Barlow,sans-serif;white-space:nowrap}
 .sparpin.sk-swim b{background:#2f7d32}.sparpin.sk-stopp b{background:#d9480f}.sparfish{font-size:20px;line-height:24px;text-align:center;filter:drop-shadow(0 0 2px #fff)}
+/* Egna förslagslistor i testappen (js/forslag.js). Pilen ritas här, webbläsarens göms. */
+.egnalistor input::-webkit-calendar-picker-indicator{display:none!important}
+.egnalistor :is(input[list],input[data-flista]){padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0h12L6 8z' fill='%23788b92'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.flista{position:fixed;z-index:4000;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--mute);border-radius:8px;box-shadow:0 8px 24px #0006;font-size:16px;text-align:left}
+.flista [role=option]{padding:11px 12px;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer;overflow-wrap:anywhere}
+.flista [role=option]:last-child{border-bottom:0}.flista [aria-selected=true]{font-weight:700;background:var(--soft)}.flista [role=option]:active{background:var(--line)}
+.flsub{padding:8px 12px 4px;font-size:13px;color:var(--mute);background:var(--soft)}
