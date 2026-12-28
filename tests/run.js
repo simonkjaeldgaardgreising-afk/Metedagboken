@@ -3217,6 +3217,54 @@ const scenarios = {
     check('riggen kan tas bort', (await page.textContent('#tackle')).includes('Tackleboxen är tom'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Tacklebox med beten i kategorier'(b, base) {
+    const drive = createDrive();
+    const { ctx, page } = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 } });
+    const ask = []; page.on('dialog', d => { ask.push(d.message()); d.accept(); });
+    await page.evaluate(async () => {
+      const mk = (id, date, catches) => ({ id, date, water: 'Betessjön', photos: [], catches, updatedAt: '2026-01-01T00:00:00Z' });
+      const L = [mk('tb1', '2026-06-01', [{ id: 'c1', species: 'Karp', weight: 12.4, bait: 'Tigernöt' }, { id: 'c2', species: 'Karp', weight: 9, bait: 'tigernöt' }, { id: 'c3', species: 'Karp', weight: 15, bait: 'Tigernöt', angler: 'Kalle' }]), mk('tb2', '2026-06-08', [{ id: 'c4', species: 'Karp', weight: 8, bait: 'Rosa popup' }, { id: 'c5', species: 'Sutare', weight: 3, bait: 'Fodermajs' }])];
+      for (const p of L) await put('passes', p); all = all.filter(x => !x.sample).concat(L); refresh();
+    });
+    await tab(page, 'tackle'); await W(200); await page.click('[data-tack=bete]'); await W(200);
+    const txt = s => page.textContent(s);
+    check('dagbokens beten visas som inte sorterade', /Fodermajs/.test(await txt('.tbloose')) && /Tigernöt/.test(await txt('.tbloose')) && !(await page.$('[data-pick]')));
+    check('färdiga kategorier för mete, spinn och fluga', /Partiklar/.test(await txt('.tbready')) && /Skeddrag/.test(await txt('.tbready')) && /Genomlöpare/.test(await txt('.tbready')) && /Flugor/.test(await txt('.tbready')));
+    await page.click('[data-ready=boilies]'); await W(300); await page.click('.tbmore summary'); await page.click('[data-ready=partiklar]'); await W(300);
+    check('Boilies får undergruppen Popups', /Popups/.test(await txt('[data-cat=bcat-boilies]')));
+    await page.check('[data-pick="tigernöt"]'); await page.check('[data-pick=fodermajs]'); await page.selectOption('#tbMoveTo', 'bcat-partiklar'); await page.click('#tbMoveGo'); await W(300);
+    const part = await txt('[data-cat=bcat-partiklar]');
+    check('flera beten flyttas på en gång', /Tigernöt/.test(part) && /Fodermajs/.test(part) && !/Tigernöt/.test(await txt('.tbloose')), part);
+    check('bara egna fiskar räknas', /2 beten · 3 fiskar/.test(part) && /2 fiskar, störst 12,4 kg/.test(part), part);
+    await page.click('.tbloose .tbname'); await W(200);
+    await page.selectOption('#btCat', 'bcat-boilies-popups'); await page.setInputFiles('#tbFile', { name: 'a.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.click('#rgSave'); await W(500);
+    check('bete med bild i undergrupp', !!(await page.$('[data-sub=bcat-boilies-popups] img[data-photo][src^=blob]')) && /Rosa popup/.test(await txt('[data-sub=bcat-boilies-popups]')));
+    await page.click('[data-sub=bcat-boilies-popups] [data-tbph]'); await W(200); check('bilden öppnas stor', !!(await page.$('.phbox #pbImg[src]'))); await page.click('#pbClose'); await W(200);
+    await page.click('#btNew'); await page.fill('#btName', 'Paranöt'); await page.selectOption('#btCat', 'bcat-partiklar'); await page.click('[data-ic=not]'); await page.click('#rgSave'); await W(300);
+    check('nytt bete med ikon', /Paranöt/.test(await txt('[data-cat=bcat-partiklar]')));
+    check('nya betet föreslås i betesfälten', (await page.$$eval('#baitAll option', o => o.map(x => x.value))).includes('Paranöt'));
+    await page.click('#btNew'); await page.fill('#btName', 'paraNÖT'); await page.click('#rgSave'); await W(200);
+    check('samma bete två gånger stoppas', !!(await page.$('#tbDlg[open]'))); await page.click('#rgCancel');
+    await page.click('#bcNew'); await page.fill('#bcatName', 'Egen sort'); await page.selectOption('#bcatPar', 'bcat-partiklar'); await page.click('#rgSave'); await W(300);
+    check('egen undergrupp', /Egen sort/.test(await txt('[data-cat=bcat-partiklar] .tbsub')));
+    await page.click('[data-cat=bcat-partiklar] .tbname:has-text("Tigernöt")'); await W(150); await page.fill('#btName', 'Tigernötter'); await page.click('#rgSave'); await W(500);
+    check('namnbyte frågar och ändrar i dagboken', ask.some(x => /även i dagboken/.test(x)) && await page.evaluate(() => passes.find(p => p.id === 'tb1').catches.every(c => c.bait === 'Tigernötter')), ask);
+    await page.evaluate(async () => { await renameBaits(new Set(['tigernötter', 'paranöt']), 'Nötter'); await mergeBaitRecs(new Set(['tigernötter', 'paranöt']), 'Nötter'); renderTackle(); });
+    const mr = await page.evaluate(() => baitRecs().map(r => [r.name, r.cat, r.icon]));
+    check('Städa beten slår ihop även i tackleboxen', mr.length === 3 && mr.some(r => r[0] === 'Nötter' && r[1] === 'bcat-partiklar' && r[2] === 'not'), mr);
+    await page.click('[data-tack=rigg]'); await page.click('#rigNew'); await page.fill('#rgName', 'Ronnie rig'); await page.setInputFiles('#tbFile', { name: 'r.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.click('#rgSave'); await W(400);
+    check('rigg med bild', !!(await page.$('.rigcard img[src^=blob]')));
+    await page.click('[data-rigedit]'); await W(150); await page.fill('#rgHook', 'Nr 6'); await page.click('#rgSave'); await W(400);
+    check('bilden är kvar när riggen ändras', !!(await page.$('.rigcard img[src^=blob]')) && /Nr 6/.test(await txt('.rigcard')));
+    const ids = await page.evaluate(() => all.filter(x => !x.deleted && x.photos && ['bait', 'settings'].includes(x.kind)).flatMap(x => x.photos));
+    check('bilderna räknas som använda (synk och säkerhetskopia)', ids.length === 2 && await page.evaluate(async L => { const k = await getKeys('photos'); return L.every(i => k.includes(i)) && all.flatMap(x => x.deleted ? [] : blobIds(x)).filter(i => L.includes(i)).length === 2; }, ids), ids);
+    await page.click('[data-tack=bete]'); await page.click('[data-cat=bcat-boilies] .tbacts [data-cedit]'); await W(150); await page.click('#tbDel'); await W(400);
+    check('borttagen kategori: betena blir osorterade', !(await page.$('[data-cat=bcat-boilies]')) && /Rosa popup/.test(await txt('.tbloose')));
+    await page.fill('#tbQ', 'foder').catch(() => {}); await page.reload(); await W(500); await tab(page, 'tackle'); await page.click('[data-tack=bete]'); await W(200);
+    check('allt finns kvar efter omstart', /Fodermajs/.test(await txt('[data-cat=bcat-partiklar]')) && /Rosa popup/.test(await txt('.tbloose')));
+    check('ingen sidledsrullning i mobil', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Mål för året efter årsskiftet'(b, base) {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
     await ctx.clock.install({ time: new Date('2027-01-03T10:00:00') });

@@ -10,7 +10,7 @@ const kgOf=items=>(items||[]).reduce((t,i)=>t+(i.amount==null?0:i.unit==='kg'?i.
 const sameSpot=(a,b)=>!a.spot||!b.spot||normS(a.spot)===normS(b.spot);
 function itemRowsHtml(items){return items.map(it=>`<div class="qrow" data-qid="${esc(it.id)}"><input data-k="bait" list="baitList" value="${esc(it.bait||'')}" placeholder="Bete" aria-label="Bete"><input data-k="amount" inputmode="decimal" value="${it.amount??''}" placeholder="Mängd" aria-label="Mängd"><select data-k="unit" aria-label="Enhet">${UNITS.map(u=>`<option${u===it.unit?' selected':''}>${u}</option>`).join('')}</select><button type="button" class="btn small" data-qrm aria-label="Ta bort">✕</button></div>`).join('')}
 function readItemRows(root,items){root.querySelectorAll('.qrow').forEach(r=>{const it=items.find(x=>x.id===r.dataset.qid);if(!it)return;it.bait=r.querySelector('[data-k=bait]').value.trim();it.amount=num(r.querySelector('[data-k=amount]').value);it.unit=r.querySelector('[data-k=unit]').value})}
-function fillBaitList(){$('#baitList').innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('')}
+function fillBaitList(){$('#baitList').innerHTML=baitNames().map(b=>`<option>${esc(b)}</option>`).join('')}
 function mixChips(onPick){const ms=getMixes();return ms.length?`<div class="mixbar"><span class="sub">Blandningar:</span>${ms.map(m=>`<button type="button" class="chip mixchip" data-mix="${esc(m.id)}" title="${esc((m.items||[]).map(itemTxt).join(', '))}">${esc(m.name)}</button>`).join('')}</div>`:''}
 
 /* Snabb mäskning: en liten ruta med dagens datum och mängderna, i stället för hela formuläret */
@@ -226,7 +226,7 @@ function openMaskEdit(src,copy,fresh){
     p={id:uid(),kind:'mask',date:todayStr(),time:new Date().toTimeString().slice(0,5),water:ui.mWater||last?.water||'',spot:'',lat:null,lon:null,method:last?.method||'',distance:'',depth:null,items:[{id:uid(),bait:'',amount:null,unit:'kg'}],notes:'',photos:[]}}
   E={p,newBlobs:new Map(),hints:[],collect:maskCollect};
   const sh=$('#editSheet');
-  $('#baitList').innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('');
+  $('#baitList').innerHTML=baitNames().map(b=>`<option>${esc(b)}</option>`).join('');
   sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>Avbryt</button><h2>${copy?'Mäska igen':isNew?'Ny mäskning':'Redigera mäskning'}</h2><button class="btn primary" id="eSave">Spara</button></div></div>
   <form class="wrap" id="eForm" autocomplete="off">
     <fieldset style="border-style:dashed"><legend>Bilder</legend>
