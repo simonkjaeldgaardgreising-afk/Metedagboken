@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28l',punkter:['Ikonerna <b>Popup-rigg</b> och <b>Jigg</b> i Tacklebox är omritade, så att kroken pekar åt rätt håll.']},
   {id:'2026-12-28k',punkter:['<b>Se var kastet landar:</b> varje swim under <b>Vattendrag</b> har knappen <b>🎯 Kastvy</b>. Lägg in ett foto från swimmet och tryck ut två eller tre landmärken i bilden och på kartan. Sedan siktar du i bilden, väljer antal wraps och ser på kartan var kastet landar, med avståndslinjer i båda. På prov.']},
   {id:'2026-12-28i',punkter:['<b>Android-appen 1.4:</b> knappen <b>Min position</b> och kartan Hitta tillbaka fungerar igen i Android-appen. Ladda ner den under <b>Synk &amp; backup</b> → <b>Android</b> och installera den ovanpå. Kommer ingen position säger appen nu varför.']},
   {id:'2026-12-28h',punkter:['<b>Tacklebox</b> har nu två delar: <b>Riggar</b> och <b>Beten</b>. Sortera betena i egna kategorier med undergrupper, till exempel Boilies → Popups, Partiklar, Skeddrag eller Genomlöpare. Beten som redan finns i dagboken ligger under Inte sorterade: kryssa i flera och flytta dem på en gång.','Riggar, beten och kategorier kan ha en <b>egen bild eller en ikon</b>. Du ser också hur många fiskar varje bete och kategori har gett.']},
