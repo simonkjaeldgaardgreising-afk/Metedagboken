@@ -205,6 +205,12 @@ body.has-tl #list{padding-right:96px}
 .camshut:disabled{opacity:.35}
 .camtorch{position:absolute;right:16px;top:calc(env(safe-area-inset-top,0px) + 16px)}
 .camwait{position:absolute;left:24px;right:24px;top:40%;text-align:center;font-size:18px}
+.camline{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.camline i,.camline u{position:absolute;left:50%;top:50%;height:2px;background:#fff;box-shadow:0 0 3px #000;translate:-50% -50%}
+.camline i{width:70vmin;rotate:var(--q,0deg);opacity:.75}.camline u{width:150vmax;rotate:calc(var(--q,0deg) + var(--t,0deg));background:#ff8a3d}
+.camline.rak i{opacity:0}.camline.rak u{height:4px;background:#3ddc5a}.camshut.rak{border-color:#3ddc5a}
+.camlvl{position:absolute;left:50%;translate:-50% 0;top:calc(env(safe-area-inset-top,0px) + 72px);margin:0;padding:6px 14px;border-radius:16px;background:#000a;font-size:17px;font-weight:600;text-align:center;width:max-content;max-width:calc(100% - 32px)}
+.camlin{position:absolute;left:16px;top:calc(env(safe-area-inset-top,0px) + 16px)}
 .cammenu{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:24px 16px calc(env(safe-area-inset-bottom,0px) + 28px);background:var(--bg);color:var(--ink)}
 .cammenu .btn.btn{flex:none}
 .cammenu h2{margin:0;outline:none}.cammenu p{margin:0}

@@ -16,8 +16,8 @@ android {
         applicationId 'se.metedagboken.test'
         minSdk 24
         targetSdk 36
-        versionCode 3
-        versionName 'test 3'
+        versionCode 4
+        versionName 'test 4'
     }
     androidResources { localeFilters = ['sv'] }
     signingConfigs {

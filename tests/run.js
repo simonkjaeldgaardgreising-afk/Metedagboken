@@ -2555,6 +2555,33 @@ const scenarios = {
     check('nytt försök sparas och beskedet försvinner', (await live()).catches[0].photos?.length === 1 && await page.$eval('#liveMsg', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Hjälplinje i kameran'(b, base) {
+    const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { userAgent: UA } });
+    page.on('dialog', d => d.accept());
+    const mock = () => page.evaluate(() => { const c = document.createElement('canvas'); c.width = 480; c.height = 640; const g = c.getContext('2d'); setInterval(() => { g.fillStyle = '#8bc'; g.fillRect(0, 0, 480, 330); g.fillStyle = '#257'; g.fillRect(0, 330, 480, 310); g.fillRect(Math.random(), 0, 1, 1); }, 40);
+      window.ImageCapture = undefined; navigator.mediaDevices.getUserMedia = async () => c.captureStream(25);
+      // Telefonen rakt upp, vriden v grader medurs: riktningen uppåt i telefonens axlar är (-sin v, cos v)
+      window.__luta = v => { const r = Math.PI / 180, u = [-Math.sin(v * r), Math.cos(v * r)], be = Math.asin(u[1]) / r, c1 = Math.cos(be * r); window.dispatchEvent(new DeviceOrientationEvent('deviceorientation', { alpha: 0, beta: be, gamma: c1 < 1e-6 ? 0 : Math.asin(Math.max(-1, Math.min(1, -u[0] / c1))) / r })); }; });
+    const open = async () => { await page.click('#newBtn'); await W(300); await page.click('#eAddCatch'); await W(200); await page.click('#catches label:has([data-photo-in])'); await page.click('[data-c=live]'); await page.waitForSelector('[data-c=shot]:not([disabled])'); };
+    await mock(); await open(); check('syns inte i vanliga appen', !(await page.$('.camline')));
+    await page.evaluate(() => localStorage.setItem('fd_apptest', '1')); await page.reload(); await W(1200); await mock(); await open();
+    const T = () => page.textContent('.camlvl'), luta = v => page.evaluate(v => __luta(v), v), rak = () => page.evaluate(() => document.querySelector('.camline').classList.contains('rak') && document.querySelector('.camshut').classList.contains('rak'));
+    const ang = () => page.evaluate(() => Math.round(parseFloat(document.querySelector('.camline').style.getPropertyValue('--t'))));
+    const shot = async n => { if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/' + n + '.png' }); };
+    await luta(6); check('snett medurs: horisonten vrids moturs på skärmen', (await ang()) === -6 && (await T()) === '6° snett, vrid åt vänster' && !(await rak()), await T()); await shot('linje-sned');
+    await luta(-4); check('snett moturs', (await ang()) === 4 && (await T()).includes('vrid åt höger'), await T());
+    await luta(0.6); check('rakt blir grönt', await rak() && (await T()) === 'Rakt'); await shot('linje-rak');
+    await luta(93); check('liggande telefon', (await ang()) === -3 && (await page.evaluate(() => document.querySelector('.camline').style.getPropertyValue('--q'))) === '-90deg', await T());
+    check('skärmens rotation räknas in', await page.evaluate(() => { const a = camTilt(0, -90, 90), b = camTilt(0, 90, 270), c = camTilt(0, 0, 0); return a.q === 0 && Math.abs(a.t) < .01 && b.q === 0 && Math.abs(b.t) < .01 && c === null; }));
+    await luta(8); await page.click('[data-c=shot]'); await W(150); check('sned bild tas inte direkt', !(await page.$('[data-c=ok]')) && (await T()).includes('när du håller rakt'));
+    await luta(0); await W(300); await luta(0); await page.waitForSelector('[data-c=ok]'); check('bilden tas när telefonen är rak', true);
+    await page.click('[data-c=re]'); await page.waitForSelector('[data-c=shot]:not([disabled])'); await luta(8); await page.click('[data-c=shot]'); await page.click('[data-c=shot]'); await page.waitForSelector('[data-c=ok]'); check('ett tryck till tar den ändå', true);
+    await page.click('[data-c=re]'); await page.waitForSelector('[data-c=shot]:not([disabled])'); await W(1700); check('utan sensor sägs det', (await T()).includes('svarar inte'));
+    await page.click('[data-c=lin]'); check('går att stänga av', await page.evaluate(() => document.querySelector('.camline').hidden && localStorage.getItem('fd_camlin') === '0'));
+    await luta(8); await page.click('[data-c=shot]'); await page.click('[data-c=ok]'); await W(600); check('bilden sparas på fisken', (await page.$$('#catches .cph')).length === 1);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Kameran inne i appen på Android'(b, base) {
     const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { userAgent: UA } });
