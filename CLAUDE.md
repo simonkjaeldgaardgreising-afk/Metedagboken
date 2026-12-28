@@ -29,7 +29,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
 - Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
 
-- Android-paketet för Google Play (TWA, `se.metedagboken.app`) ligger i `android/`, se `android/LÄSMIG.md`. Signeringsnyckeln får aldrig in i repot. `.well-known/assetlinks.json` kopplar paketet till sidan, byt inte namn på den och ta inte bort den.
+- Android-paketet för Google Play (TWA, `se.metedagboken.app`) ligger i `android/`, se `android/LÄSMIG.md`. Signeringsnyckeln får aldrig in i repot. `.well-known/assetlinks.json` kopplar paketet till sidan, byt inte namn på den och ta inte bort den. Testarna laddar ner `ladda-ner/metedagboken.apk` (Synk & backup): lägg dit det nya paketet när appen ändras.
 
 ## Tester
 - `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Kör bara berörda tester under arbetet (filter = del av testets namn). Hela sviten körs en gång före push och ska vara grön. Ändras bara anteckningar behövs inga tester.
@@ -67,7 +67,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-28a på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28b på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

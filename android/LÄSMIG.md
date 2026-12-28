@@ -18,7 +18,7 @@ Kräver JDK 17+, Gradle 8.13+ och Android SDK (platform 36). Höj `versionCode` 
     MDB_KEYSTORE=/mnt/project-files/android-nyckel ANDROID_HOME=/opt/android-sdk gradle bundleRelease assembleRelease
 
 Resultat: `app/build/outputs/bundle/release/app-release.aab` (till Google Play) och
-`app/build/outputs/apk/release/app-release.apk` (att prova direkt på en telefon).
+`app/build/outputs/apk/release/app-release.apk` (att prova direkt på en telefon). Kopiera apk-filen till `ladda-ner/metedagboken.apk`, som testarna laddar ner från sidan.
 
 ## GPS-spårningen (från 1.1)
 Sidan och appen pratar med varandra med webbläsarens postMessage (`SparBridge.java`, `js/spar.js`). Det kräver Chrome 115 eller nyare

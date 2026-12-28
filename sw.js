@@ -1,6 +1,6 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-28a';
+const VERSION = '2026-12-28b';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
@@ -69,6 +69,7 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.pathname.endsWith('.apk')) return;   // Android-appen laddas ner av webbläsaren och sparas inte här
   // Kartbilder: från nätet när det går (och sparas), annars från cachen
   if (/(^|\.)arcgisonline\.com$|(^|\.)tile\.openstreetmap\.org$/.test(url.hostname) && /\/tile\/|\.png$/.test(url.pathname)) {
     e.respondWith(tile(req));

@@ -19,7 +19,7 @@ const VALKOMMEN={
   delar:[
     {ikon:'🎣',rubrik:'Så loggar du',text:'Tryck <b>+ Nytt pass</b>. Välj vatten och plats på kartan, datum och tid, och lägg till fångster med vikt, bete och bilder. Väder, lufttryck och månfas hämtas automatiskt för platsen och tiden.<br>Under <b>Vattendrag</b> markerar du dina swims, under <b>Mäskning</b> loggar du förmäskning, och <b>Statistik</b> och <b>Prognos</b> visar vad som fungerar.'},
     {ikon:'🔄',rubrik:'Synka mellan mobil och dator',text:'Allt sparas först i den här webbläsaren. För att ha samma dagbok på flera enheter, och som säkerhetskopia, går du till <b>Synk &amp; backup</b> och loggar in med <b>Dropbox</b> (enklast) eller <b>Google</b>. Dagboken sparas i ditt eget konto och ingen annan kan se den.'},
-    {ikon:'📱',rubrik:'Lägg den på hemskärmen',text:'<b>iPhone:</b> Dela-knappen → Lägg till på hemskärmen.<br><b>Android:</b> menyn ⋮ → Installera app eller Lägg till på startskärmen.<br>Appen fungerar även utan nät vid vattnet och synkar när du får täckning.'},
+    {ikon:'📱',rubrik:'Lägg den på hemskärmen',text:'Längst ner under <b>Synk &amp; backup</b> finns två knappar, <b>Android</b> och <b>iPhone</b>, som visar hur du gör.<br>Appen fungerar även utan nät vid vattnet och synkar när du får täckning.'},
     {ikon:'🧭',rubrik:'Säsongshjulet (beta)',text:'Under <b>Prognos</b> visar hjulet när på året du har störst chans på fisk, och på stor fisk, för varje art. Det utgår från grunddata som successivt ändras efter dina egna registreringar.'},
     {ikon:'💬',rubrik:'Frågor, fel och idéer',text:`Gå med i Facebook-gruppen <a href="${FB_GROUP}" target="_blank" rel="noopener"><b>Metedagboken – Testning och diskussion</b></a>.`},
   ],
@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28b',punkter:['<b>Ny Android-app.</b> Under <b>Synk &amp; backup</b> finns nu två knappar, <b>Android</b> och <b>iPhone</b>, som visar hur du installerar Metedagboken. På Android laddar du ner den nya appen, som ersätter den gamla ikonen.','<b>På prov i Android-appen:</b> följ dina rörelser under passet med GPS, även med låst skärm. Appen känner av vilket swim du är vid och visar allt på en karta och en tidslinje.']},
   {id:'2026-12-28a',punkter:['Vatten som du lagt till men inte fiskat i än finns nu med när du väljer vattendrag i ett pass.','På Android visas dina vatten, swims och andra förslag i en tydligare lista. Den filtreras medan du skriver, och vatten av en annan fisketyp ligger sist.','Kameran i appen på Android har fått en vågrät hjälplinje. Slå på den med knappen Hjälplinje: den blir grön när telefonen hålls rakt, och trycker du av för tidigt tas bilden så fort den är rak.']},
   {id:'2026-12-27d',punkter:['Kameraknappen är nu vit, så att den inte ser ut som en knapp för filminspelning.']},
   {id:'2026-12-27c',punkter:['<b>Bild på fisken i live-läget:</b> knappen ligger nu överst när du tryckt FISK! och finns även vid varje fisk i listan över händelser, så att du kan ta bilden i efterhand.']},

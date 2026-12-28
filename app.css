@@ -716,6 +716,7 @@ legend{font:700 20px "Barlow Condensed",sans-serif;padding:0 6px}
 .prog i{display:block;height:100%;background:var(--lake2)}
 details summary{cursor:pointer;font-weight:600}
 ol.steps li{margin:4px 0}
+#instHow{margin-top:10px;padding:4px 14px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);max-width:70ch}#instHow h3{margin:10px 0 4px}
 code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}
 /* Spön och utlägg */
 .rodrow{grid-column:1/-1;display:flex;gap:10px;align-items:end;flex-wrap:wrap}

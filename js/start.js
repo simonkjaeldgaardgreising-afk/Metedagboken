@@ -168,12 +168,24 @@ window.addEventListener('online',()=>{
   const need=passes.filter(p=>!p.weather&&p.lat!=null&&!p.sample&&!p.pbOnly&&(p.updatedAt||'')>since);
   if(need.length)setTimeout(()=>fillWeather(need,document.createElement('button')),1500);
 });
+/* Två knappar: Android laddar ner appen (ladda-ner/metedagboken.apk, byggs i android/), iPhone lägger sidan på hemskärmen.
+   Webbläsarens egen installation erbjuds bara på dator, så att Android inte får två varianter av appen. */
 let installEvt=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;const b=$('#installBtn');if(b)b.hidden=false;$('#installInfo').textContent=''});
+const instOs=/Android/.test(navigator.userAgent)?'and':/iphone|ipad|ipod/i.test(navigator.userAgent)?'ios':'',
+  instOn=()=>matchMedia('(display-mode: standalone)').matches||!!navigator.standalone;
+const INST_HOW={
+  and:()=>`<h3>Android</h3>${instOs==='and'?'<p><a class="btn primary" id="apkLink" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner Android-appen</a></p>':'<p>Öppna <b>metedagboken.se</b> i Chrome på telefonen, gå hit till Synk &amp; backup och tryck Android. Då laddas appen ner direkt i telefonen.</p>'}
+    <ol class="steps"><li>Synka eller exportera dagboken först, så att du har en kopia.</li><li>Ladda ner appen och öppna filen. Android frågar om du tillåter appar från webbläsaren, eftersom appen inte finns i Google Play än.</li><li>Öppna Metedagboken från hemskärmen och kontrollera att dina pass finns där. Appen använder dagboken i Chrome. Har du använt en annan webbläsare loggar du in på synken i appen, så hämtas passen.</li><li>Hade du redan en ikon för Metedagboken kan du ta bort den nu. Rensa inte webbplatsdata om telefonen frågar, för där ligger dagboken.</li></ol>`,
+  ios:()=>`<h3>iPhone</h3><p>${instOs==='ios'?'':'Gör så här på telefonen. '}På iPhone finns ingen fil att ladda ner, utan sidan läggs på hemskärmen och fungerar som en app.</p>
+    <ol class="steps"><li>Öppna <b>metedagboken.se</b> i Safari.</li><li>Tryck på dela-knappen (fyrkanten med en pil uppåt).</li><li>Välj <b>Lägg till på hemskärmen</b> och tryck Lägg till.</li><li>Öppna Metedagboken från hemskärmen och logga in på synken där, så hämtas dina pass.</li></ol>`};
+function instShow(k){const h=$('#instHow'),same=!h.hidden&&h.dataset.k===k;h.hidden=same;h.dataset.k=k;if(!same)h.innerHTML=INST_HOW[k]();
+  $('#instAnd').setAttribute('aria-expanded',!same&&k==='and');$('#instIos').setAttribute('aria-expanded',!same&&k==='ios')}
+$('#instAnd').onclick=()=>instShow('and');$('#instIos').onclick=()=>instShow('ios');
+if(instOs)$(instOs==='and'?'#instAnd':'#instIos').classList.add('primary');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(instOs)return;installEvt=e;$('#installBtn').hidden=false});
 window.addEventListener('appinstalled',()=>{installEvt=null;$('#installBtn').hidden=true;$('#installInfo').textContent='Installerad. Öppna Metedagboken från hemskärmen eller startmenyn.'});
 $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice}catch{}installEvt=null;$('#installBtn').hidden=true};
-{const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
- $('#installInfo').textContent=standalone?'Du använder redan den installerade appen.':ios?'På iPhone: tryck på dela-knappen i Safari och välj Lägg till på hemskärmen.':'Finns ingen knapp här: använd webbläsarens meny och välj Installera app eller Lägg till på startskärmen.'}
+$('#installInfo').textContent=sparApp()?'Du använder redan Android-appen.':instOn()?instOs==='and'?'Du använder den gamla webbvarianten. Tryck Android för att byta till den nya appen, med GPS-spårning under passet.':'Du använder redan den installerade appen.':'Välj din telefon.';
 
 /* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
 {

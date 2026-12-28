@@ -2555,6 +2555,25 @@ const scenarios = {
     check('nytt försök sparas och beskedet försvinner', (await live()).catches[0].photos?.length === 1 && await page.$eval('#liveMsg', e => e.hidden));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Installera på Android och iPhone'(b, base) {
+    const UA = { and: 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36', ios: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' };
+    const errs = [];
+    for (const os of ['and', 'ios', '']) {
+      const { ctx, page } = await newApp(b, base, null, { import: false, viewport: os ? { width: 390, height: 844 } : undefined, ctx: os ? { userAgent: UA[os] } : {} });
+      await tab(page, 'sync'); await W(200); const how = () => page.textContent('#instHow'), n = os || 'dator';
+      check(n + ': båda knapparna, rätt telefon framhävd', await page.isVisible('#instAnd') && await page.isVisible('#instIos') && (await page.$$eval('#instAnd.primary,#instIos.primary', e => e.map(x => x.id).join())) === (os === 'and' ? 'instAnd' : os === 'ios' ? 'instIos' : ''));
+      await page.click('#instIos'); check(n + ': iPhone visar stegen', (await how()).includes('Lägg till på hemskärmen'));
+      await page.click('#instAnd'); check(n + ': Android visar stegen', (await how()).includes('Rensa inte webbplatsdata') && (await page.getAttribute('#instIos', 'aria-expanded')) === 'false');
+      if (process.env.SHOT) { await page.evaluate(() => document.querySelector('#instAnd').scrollIntoView({ block: 'start' })); await page.screenshot({ path: process.env.SHOT + '/inst-' + n + '.png' }); }
+      const off = await page.evaluate(() => { const e = new Event('beforeinstallprompt', { cancelable: true }); window.dispatchEvent(e); return document.querySelector('#installBtn').hidden; });
+      check(n + ': webbläsarens installation bara på dator', off === !!os);
+      if (os === 'and') { const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#apkLink')]); const f = fs.readFileSync(await dl.path());
+        check('appen laddas ner', dl.suggestedFilename() === 'metedagboken.apk' && f.length > 3e5 && f.slice(0, 2).toString() === 'PK', f.length); }
+      else check(n + ': ingen nedladdning', !(await page.$('#apkLink')));
+      await page.click('#instAnd'); check(n + ': går att stänga', await page.isHidden('#instHow'));
+      errs.push(...page.errors); await ctx.close(); }
+    check('inga sidfel', !errs.length, errs);
+  },
   async 'Hjälplinje i kameran'(b, base) {
     const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { userAgent: UA } });

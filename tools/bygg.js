@@ -10,7 +10,7 @@ const BANNER = '/*! Metedagboken. Copyright (c) Simon. Alla rättigheter förbeh
 // Det som publiceras. Mappar tas med i sin helhet.
 const FILES = ['index.html', 'integritet.html', 'app.css', 'app.js', 'sw.js', 'manifest.webmanifest', 'storfisk.json', 'wrapped.mp3',
   'anthropic-sdk-1.8.0.js', 'LICENSE', 'apple-touch-icon.png', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
-const DIRS = ['js', 'vendor', '.well-known'];   // .well-known/assetlinks.json kopplar Android-appen till sidan
+const DIRS = ['js', 'vendor', '.well-known', 'ladda-ner'];   // .well-known/assetlinks.json kopplar Android-appen till sidan
 // Minifieras inte: redan minifierade bibliotek och service workern
 const KEEP = /^(vendor\/|anthropic-sdk-|sw\.js$)/;
 
@@ -34,5 +34,6 @@ for (const rel of [...FILES, ...DIRS.flatMap(files)]) {
 // Värdens inställningar: skyddet i tools/headers.js för alla filer, och service workern ska alltid hämtas färsk
 fs.writeFileSync(path.join(OUT, '_headers'), [
   '/*', ...Object.entries(ALL).map(([k, v]) => `  ${k}: ${v}`), '',
-  '/sw.js', '  Cache-Control: no-cache', ''].join('\n'));
+  '/sw.js', '  Cache-Control: no-cache', '',
+  '/ladda-ner/*', '  Content-Type: application/vnd.android.package-archive', '  Cache-Control: no-cache', ''].join('\n'));
 console.log(`Byggt till dist/: egen kod ${Math.round(before / 1024)} kB → ${Math.round(after / 1024)} kB`);
