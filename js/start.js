@@ -232,7 +232,18 @@ $('#tabMore').onclick=()=>moreOpen(!$('nav.tabs').classList.contains('open'));
 document.addEventListener('click',e=>{const n=$('nav.tabs');if(n&&n.classList.contains('open')&&!n.contains(e.target))moreOpen(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')moreOpen(false)});
 $('#syncPill').onclick=()=>{const P=activeP();if(!P)return setTab('sync');if(P.ready())sync();else loginAndSync()};
-$('#newBtn').onclick=()=>openEdit(null);
+/* Plusknappen: i mobilen väljer man mellan live och efterhand, på datorn ligger Starta pass bredvid så där öppnas formuläret direkt */
+const plusMob=matchMedia('(max-width:700px)');
+function plusOpen(on){const x=$('#plusBox'),b=$('#newBtn');x.hidden=!on;b.classList.toggle('open',on);
+  if(plusMob.matches){b.setAttribute('aria-expanded',on);b.setAttribute('aria-controls','plusBox')}else{b.removeAttribute('aria-expanded');b.removeAttribute('aria-controls')}
+  if(on){moreOpen(false);$('#plusLive').textContent=livePass()?'● Fortsätt pågående pass':'▶ Starta pass';$('#plusLive').focus({preventScroll:true})}}
+$('#newBtn').onclick=()=>plusMob.matches?plusOpen($('#plusBox').hidden):openEdit(null);
+$('#plusLive').onclick=()=>{plusOpen(false);openLiveStart()};
+$('#plusNew').onclick=()=>{plusOpen(false);openEdit(null)};
+document.addEventListener('click',e=>{if(!$('#plusBox').hidden&&!e.target.closest('#plusBox,#newBtn'))plusOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#plusBox').hidden){plusOpen(false);$('#newBtn').focus()}});
+addEventListener('popstate',()=>plusOpen(false));
+plusMob.addEventListener('change',()=>plusOpen(false));plusOpen(false);
 $('#liveBtn').onclick=openLiveStart;
 $('#newMask').onclick=()=>openMaskEdit(null);
 $('#awater').onchange=e=>{ui.aWater=e.target.value;renderAlbum()};

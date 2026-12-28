@@ -57,6 +57,10 @@
     <a href="#installn" role="tab" data-tab="installn">Inställningar</a>
     </div>
   </nav>
+  <div class="plusbox" id="plusBox" role="group" aria-label="Nytt pass" hidden>
+    <button type="button" class="btn primary big" id="plusLive">▶ Starta pass</button>
+    <button type="button" class="btn big" id="plusNew">+ Logga ett pass i efterhand</button>
+  </div>
   <div id="sampleNote"></div>
 
   <section id="tab-idag" hidden><div id="idag"></div></section>
@@ -238,11 +242,13 @@
 <dialog id="mqDlg" class="welcome mqdlg" aria-labelledby="mqTitle"><div id="mqBody"></div></dialog>
 <dialog id="wiDlg" class="welcome yrdlg" aria-labelledby="wiTitle"><div id="wiBody"></div></dialog>
 <dialog id="posDlg" class="welcome posdlg" aria-labelledby="posTitle"><div id="posBody"></div></dialog>
+<dialog id="tbDlg" class="welcome tbdlg" aria-labelledby="tbTitle"><div id="tbDlgBody"></div></dialog>
 <dialog id="markDlg" class="welcome markdlg" aria-labelledby="mkTitle"><div id="mkBody"></div></dialog>
 <dialog id="moveDlg" class="welcome iabdlg movedlg" aria-labelledby="moveTitle"><div id="moveBody"></div></dialog>
 <dialog id="iabDlg" class="welcome iabdlg" aria-labelledby="iabTitle"><div id="iabBody"></div></dialog>
 <dialog id="cntDlg" class="welcome cntdlg" aria-labelledby="cntTitle"><div id="cntBody"></div></dialog>
 <dialog id="welcome" class="welcome" aria-labelledby="wTitle"><div id="wBody"></div></dialog>
+<script src="js/tackle.js?v=2026-12-28i"></script>
 <script src="app.js?v=2026-12-28i"></script>
 <script src="js/bilder-vader.js?v=2026-12-28i"></script>
 <script src="js/lista.js?v=2026-12-28i"></script>

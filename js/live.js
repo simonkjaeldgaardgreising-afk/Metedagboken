@@ -1,4 +1,4 @@
-/* Metedagboken – Idag, live-läget, spön, CSV, sällskap, tacklebox, mål och Storfiskregistret.
+/* Metedagboken – Idag, live-läget, spön, CSV, sällskap, mål och Storfiskregistret.
    Alla filerna i js/ laddas som vanliga skript i ordning efter app.js (se index.html) och delar samma globala namn.
    Kod som körs direkt vid laddning får bara använda det som finns i samma eller tidigare filer. */
 /* ---------- startsidan Idag ---------- */
@@ -648,36 +648,6 @@ function openTagClean(){
   $('#tcGo').onclick=()=>{const name=$('#tcName').value.trim().replace(/\s+/g,' ').replace(/,/g,' ');if(!name){toast('Skriv ett namn');return}apply(name,sel().size>1?'Slog ihop till '+name:'Bytte namn till '+name)};
   $('#tcDel').onclick=()=>{const n=sel().size;apply('',n>1?n+' etiketter togs bort':'Etiketten togs bort')}}
 function fillPeopleList(){const d=$('#peopleList');if(d)d.innerHTML=peopleNames().map(n=>`<option value="${esc(n)}">`).join('')}
-/* ---------- tacklebox: riggrecept ----------
-   En post (kind 'settings', id settings-rigs) med riggar {id,name,hook,hooklink,lead,notes}. Namnen föreslås när du väljer rigg på ett spö. */
-const RIGBOX_ID='settings-rigs';
-const getRigs=()=>(all.find(x=>x.id===RIGBOX_ID&&!x.deleted)||{rigs:[]}).rigs||[];
-async function saveRigs(rigs){const rec={id:RIGBOX_ID,kind:'settings',rigs,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==RIGBOX_ID).concat(rec);refresh();autoSync()}
-const rigByName=n=>n?getRigs().find(r=>normS(r.name)===normS(n)):null;
-const rigRecipe=r=>r?[r.hook&&'Krok: '+r.hook,r.hooklink&&'Tafs: '+r.hooklink,r.lead&&'Sänke: '+r.lead,r.notes].filter(Boolean).map(esc).join(' · '):'';
-function rigOptions(){return [...new Set([...getRigs().map(r=>r.name),...passes.flatMap(x=>(x.rods||[]).flatMap(r=>r.sets.map(s=>s.rig)))].filter(Boolean))].map(x=>`<option value="${esc(x)}">`).join('')}
-function rigStats(name){const seg=passes.flatMap(rodSegments).filter(g=>normS(g.s.rig)===normS(name));
-  const h=seg.reduce((t,g)=>t+(g.h||0),0),runs=seg.reduce((t,g)=>t+g.runs,0),fish=seg.reduce((t,g)=>t+g.fish.reduce((n,c)=>n+cnt(c),0),0);return {n:new Set(seg.map(g=>g.p.id)).size,h,runs,fish}}
-function renderTackle(){
-  const el=$('#tackle');if(!el)return;const rigs=getRigs().slice().sort((a,b)=>a.name.localeCompare(b.name,'sv'));
-  el.innerHTML=`<div class="row" style="justify-content:space-between;align-items:center"><p class="sub" style="margin:0;flex:1 1 260px">Spara dina riggar med krok, tafs och sänke. De går sedan att välja när du lägger ut ett spö, och du ser hur varje rigg fiskar.</p><button type="button" class="btn primary" id="rigNew">+ Ny rigg</button></div>
-    <div id="rigForm"></div>
-    ${rigs.length?`<div class="riglist">${rigs.map(r=>{const st=rigStats(r.name);return `<div class="rigcard"><div class="rigtop"><b>${esc(r.name)}</b><span class="row"><button type="button" class="btn small" data-rigedit="${esc(r.id)}">Ändra</button><button type="button" class="btn small ghost" data-rigdel="${esc(r.id)}" aria-label="Ta bort ${esc(r.name)}">✕</button></span></div>
-      ${rigRecipe(r)?`<p class="rigrec">${rigRecipe(r)}</p>`:''}<p class="sub" style="margin:4px 0 0">${st.n?`${st.n} pass · ${st.runs} runs · ${st.fish} fisk${st.h?` · ${fmt(st.runs/st.h*10,1)} runs per 10 h`:''}`:'Inte använd på något spö än.'}</p></div>`}).join('')}</div>`:'<div class="empty">Tackleboxen är tom. Lägg till din första rigg.</div>'}`;
-  const form=r=>{const f=$('#rigForm');r=r||{id:uid(),name:'',hook:'',hooklink:'',lead:'',notes:''};
-    f.innerHTML=`<div class="rigedit"><div class="cform"><label class="w2">Namn<input id="rgName" value="${esc(r.name)}" placeholder="t.ex. Ronnie rig"></label>
-      <label>Krok<input id="rgHook" value="${esc(r.hook||'')}" placeholder="t.ex. Curve Shank 6"></label><label>Tafs<input id="rgLink" value="${esc(r.hooklink||'')}" placeholder="t.ex. 20 cm stiff, 25 lb"></label>
-      <label>Sänke<input id="rgLead" value="${esc(r.lead||'')}" placeholder="t.ex. 3 oz inline"></label><label>Övrigt<input id="rgNotes" value="${esc(r.notes||'')}" placeholder="t.ex. kicker, rig ring"></label></div>
-      <div class="row wbtns"><button type="button" class="btn" id="rgCancel">Avbryt</button><button type="button" class="btn primary" id="rgSave">Spara riggen</button></div></div>`;
-    $('#rgName').focus();$('#rgCancel').onclick=()=>{f.innerHTML=''};
-    $('#rgSave').onclick=async()=>{const name=$('#rgName').value.trim();if(!name){toast('Ge riggen ett namn');return}
-      if(getRigs().some(x=>x.id!==r.id&&normS(x.name)===normS(name))){toast('Det finns redan en rigg med det namnet');return}
-      const n={id:r.id,name,hook:$('#rgHook').value.trim(),hooklink:$('#rgLink').value.trim(),lead:$('#rgLead').value.trim(),notes:$('#rgNotes').value.trim()};
-      await saveRigs([...getRigs().filter(x=>x.id!==r.id),n]);toast('Riggen sparades');renderTackle()}};
-  $('#rigNew').onclick=()=>form(null);
-  el.querySelectorAll('[data-rigedit]').forEach(b=>b.onclick=()=>form(getRigs().find(x=>x.id===b.dataset.rigedit)));
-  el.querySelectorAll('[data-rigdel]').forEach(b=>b.onclick=async()=>{const r=getRigs().find(x=>x.id===b.dataset.rigdel);if(!r||!confirm(`Ta bort ${r.name} ur tackleboxen? Spön där den använts behåller namnet.`))return;await saveRigs(getRigs().filter(x=>x.id!==r.id));renderTackle()});
-}
 /* ---------- mål för året och egna fångstmål ----------
    En post per år (kind 'settings', id settings-goals-ÅÅÅÅ) med {pass, fish, regga, rules:[…], text:[{t,done}]} (äldre: species:[{s,kg}]).
    Fångstmål som gäller alla år eller från ett datum ligger i settings-goals-alltid {rules}.
