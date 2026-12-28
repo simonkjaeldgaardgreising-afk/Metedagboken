@@ -22,7 +22,8 @@ Resultat: `app/build/outputs/bundle/release/app-release.aab` (till Google Play) 
 
 ## GPS-spårningen (från 1.1)
 Sidan och appen pratar med varandra med webbläsarens postMessage (`SparBridge.java`, `js/spar.js`). Det kräver Chrome 115 eller nyare
-och relationen `use_as_origin` i `assetlinks.json`. Adressen startar med `#androidapp`, så att sidan vet att spårning borde finnas.
+och relationen `use_as_origin` i `assetlinks.json`. Chrome kräver också `warmup()` före, och skickar kanalen till sidan i ett **tomt** meddelande från `android-app://metedagboken.se/se.metedagboken.app`.
+Adressen startar med `#androidapp-<version>` (`launch_url` i `strings.xml`, höj den ihop med `versionName`), så att sidan vet att spårning borde finnas.
 `TrackActivity` frågar om tillstånd och startar `SparService`, som mäter även med låst skärm och skriver till fil (`SparStore`).
 Från 1.2 öppnas sidan alltid i Chrome när den finns (`LauncherActivity`), inte i telefonens standardwebbläsare. I Samsung Internet
 fick sidan ingen kontakt med appen (Simons telefon, 2026-12-28).

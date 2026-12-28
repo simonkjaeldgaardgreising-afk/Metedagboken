@@ -74,6 +74,19 @@
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- Länken Visa felsökning i passet. Visar bara stegen i kontakten med sidan. -->
+        <activity
+            android:name=".InfoActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.Dialog.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="metedagboken" android:host="felsok" />
+            </intent-filter>
+        </activity>
         <service
             android:name=".SparService"
             android:exported="false"

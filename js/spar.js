@@ -19,20 +19,23 @@ const SPAR={
 /* ---------- bryggan till Android-appen ---------- */
 const sparWait=new Map();let sparN=0;
 const sparNative=()=>window.MdbSpar||null;
-/* Android-appen (1.1 och senare) startar sidan med #androidapp och öppnar sedan en kanal hit (SparBridge.java). */
-if(location.hash==='#androidapp'){try{sessionStorage.setItem('fd_androidapp','1')}catch{}
-  try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}}
-const sparApp=()=>{try{return !!sessionStorage.getItem('fd_androidapp')}catch{return false}};
-window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];
-  if(!port||e.origin!==location.origin&&!e.origin.startsWith('android-app://')||!String(e.data).includes('"metedagboken":"spar"'))return;
-  const n={postMessage:m=>port.postMessage(m),onmessage:null};window.MdbSpar=n;
-  port.onmessage=m=>{if(String(m.data).includes('"metedagboken":"spar"'))port.postMessage('{"hej":1}');else n.onmessage?.({data:m.data})};
+/* Android-appen startar sidan med #androidapp-<version>. Sedan öppnar Chrome en kanal (SparBridge.java): ett tomt meddelande med en port.
+   1.1 och 1.2 startar med bara #androidapp och får aldrig någon kontakt. */
+{const m=/^#androidapp(?:-([\d.]+))?$/.exec(location.hash);
+ if(m){try{sessionStorage.setItem('fd_androidapp',m[1]||'1')}catch{}
+  try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}}}
+const sparAppV=()=>{try{return sessionStorage.getItem('fd_androidapp')||''}catch{return ''}},sparApp=()=>!!sparAppV();
+const SPAR_ORIGIN=/^android-app:\/\/[^/]+\/se\.metedagboken\.app\/?$/;
+window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];if(!port||!SPAR_ORIGIN.test(e.origin))return;
+  port.onmessage=m=>sparIn(m.data);   // svaret kan komma i en nyare kanal än frågan
+  window.MdbSpar={postMessage:m=>port.postMessage(m),onmessage:e=>sparIn(e.data)};
   port.postMessage('{"hej":1}');sparErr='';
   if(sparReady){sparRedraw();sparPoll();sparLate().catch(x=>console.error(x))}});
 const sparSamsung=/SamsungBrowser/.test(navigator.userAgent);   // Android-appen före 1.2 öppnades i telefonens standardwebbläsare
 let sparReady=false; // sätts i start.js när dagboken är inläst
+function sparIn(data){let a=null;try{a=JSON.parse(data)}catch{}const w=a&&sparWait.get(a.id);if(w){sparWait.delete(a.id);clearTimeout(w.t);w.ok(a)}}
 function sparCall(cmd,args={},ms=5000){const n=sparNative();if(!n)return Promise.reject(new Error('Spårning finns bara i Android-appen'));
-  if(!n.onmessage)n.onmessage=e=>{let a=null;try{a=JSON.parse(e.data)}catch{}const w=a&&sparWait.get(a.id);if(w){sparWait.delete(a.id);clearTimeout(w.t);w.ok(a)}};
+  if(!n.onmessage)n.onmessage=e=>sparIn(e.data);
   return new Promise((ok,no)=>{const id=++sparN,t=ms?setTimeout(()=>{sparWait.delete(id);no(new Error('Telefonen svarade inte'))},ms):0;
     sparWait.set(id,{ok,t});n.postMessage(JSON.stringify({id,cmd,...args}))})}
 
@@ -48,7 +51,6 @@ function sparThin(P,tol=SPAR.keepM){
     for(let n=i+1;n<j;n++){const f=(P[n].t-a.t)/((b.t-a.t)||1),d=distM(P[n],{lat:a.lat+(b.lat-a.lat)*f,lon:a.lon+(b.lon-a.lon)*f});if(d>m){m=d;k=n}}
     if(k>=0){keep[k]=1;st.push([i,k],[k,j])}}
   return P.filter((_,i)=>keep[i])}
-const sparMid=P=>{const m=k=>{const v=P.map(p=>p[k]).sort((a,b)=>a-b);return v[v.length>>1]};return {lat:m('lat'),lon:m('lon')}};
 /* Gångsträcka: hoppar över GPS-darr genom att bara räkna när man kommit längre bort än osäkerheten */
 function sparDist(P){let s=0,a=P[0];for(const p of P){const d=distM(a,p);if(d>Math.max(8,Math.min(25,p.acc))){s+=d;a=p}}return s}
 /* Besök vid sparade swims. Tiden är första mätpunkten inom gränsen. */
@@ -74,8 +76,10 @@ function sparVisits(P,sw,gaps=[]){
 /* Stopp på platser som inte är sparade swims */
 function sparStops(P){
   const out=[];let i=0;
-  while(i<P.length){let j=i+1,c=P[i];
-    while(j<P.length&&distM(c,P[j])<=SPAR.stopM){j++;c=sparMid(P.slice(i,j))}
+  /* Mitten (medianen) hålls sorterad i stället för att räknas om för varje punkt, annars står telefonen still på långa pass */
+  const ins=(A,v)=>{let l=0,h=A.length;while(l<h){const m=(l+h)>>1;if(A[m]<=v)l=m+1;else h=m}A.splice(l,0,v)};
+  while(i<P.length){let j=i+1,c=P[i];const la=[c.lat],lo=[c.lon];
+    while(j<P.length&&distM(c,P[j])<=SPAR.stopM){ins(la,P[j].lat);ins(lo,P[j].lon);j++;c={lat:la[la.length>>1],lon:lo[lo.length>>1]}}
     if(P[j-1].t-P[i].t>=SPAR.stopMin*6e4){const l=out[out.length-1];
       if(l&&distM(l,c)<SPAR.stopM&&P[i].t-l.b<5*6e4){l.b=P[j-1].t}else out.push({a:P[i].t,b:P[j-1].t,...c});i=j}
     else i++}
@@ -152,9 +156,9 @@ let sparNow=null;
 function sparRedraw(){if($('#liveSheet').hidden)return;if(liveFish||liveInput||liveRodPick||liveRec||liveLost||liveSeen)sparCardUI();else drawLive()}
 const sparCard=p=>sparNative()||sparApp()||p.track?.live?`<div class="sparcard" id="sparCard">${sparCardHtml(p)}</div>`:'';
 function sparCardHtml(p){
-  if(!sparNative()&&sparSamsung)return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">Appen öppnades i Samsung Internet, och där går spårningen inte att använda. Synka först dagboken. Installera sedan den nya Android-appen (1.2), som alltid öppnas i Chrome, och logga in på synken där.</span></div></div>
-    <div class="row"><a class="btn small primary" id="sparApk" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner 1.2</a></div>`;
-  if(!sparNative())return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">Får ingen kontakt med appen än. Vänta några sekunder. Hjälper inte det: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.</span></div></div>`;
+  if(!sparNative()){const old=!sparAppV().includes('.');
+    return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">${old?`Den här versionen av Android-appen får ingen kontakt med GPS:en. Installera 1.3 ovanpå, stäng appen helt och öppna den igen.${sparSamsung?' Synka först: den nya öppnas i Chrome i stället för Samsung Internet, så du loggar in på synken där.':''}`:sparSamsung?'Spårningen fungerar bara när appen öppnas i Chrome. Installera eller slå på Chrome i telefonen och öppna appen igen.':'Söker kontakt med appen. Tar det mer än en halv minut: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.'}</span></div></div>
+    <div class="row">${old?'<a class="btn small primary" id="sparApk" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner 1.3</a>':'<a class="btn small" id="sparInfo" href="intent://felsok#Intent;scheme=metedagboken;package=se.metedagboken.app;end">Visa felsökning</a>'}</div>`}
   const r=sparNow&&sparRaw.id===p.id?sparNow:null,last=r?.P[r.P.length-1];
   if(sparOn(p)){const s=r?.seg[r.seg.length-1],off=[...(r?.ev||[])].reverse().find(e=>e.e==='platsav'||e.e==='platspa')?.e==='platsav';
     return `<div class="sparhd"><span class="spardot${off?' off':''}"></span><div><b>${off?'Platsen är avstängd i telefonen':'Följer dina rörelser'}</b><br><span class="sub">${off?'Slå på Plats i telefonen, så fortsätter mätningen.':last?`${distTxt(r.dist)} · ${s?.k==='swim'?`vid ${esc(s.spot)} sedan ${sparHm(s.a)}`:s?.k==='stopp'?`stilla sedan ${sparHm(s.a)}`:`senaste position ${sparHm(last.t)} (±${last.acc} m)`}`:'Väntar på första positionen …'}</span></div></div>
