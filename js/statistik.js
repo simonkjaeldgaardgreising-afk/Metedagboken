@@ -365,7 +365,7 @@ function openWaterView(w,selSwim){
       <span class="sub">${st.ps.length} pass · ${st.fish} fisk · ${st.ps.length?pct(st.succ/st.ps.length)+' med fisk':'–'}${st.last?' · senast '+esc(st.last):''}${st.hn?` · ${fmt(st.h,1)} h när du flyttat mellan swim`:''}</span>
       ${r?.notes?`<span class="sub">${esc(r.notes.length>110?r.notes.slice(0,110)+'…':r.notes)}</span>`:''}
       ${(()=>{const ids=[...(r?.photos||[]),...envPhotos(w,n).map(x=>x.id)];return ids.length?`<div class="thumbs">${ids.slice(0,5).map(id=>`<img data-photo="${esc(id)}" alt="">`).join('')}</div>`:''})()}
-      <div class="row"><button type="button" class="btn small" data-swedit="${esc(n)}">${r&&r.lat!=null?'Redigera':'Markera på kartan'}</button>${names.length>1?`<button type="button" class="btn small drag" aria-label="Dra för att slå ihop ${esc(n)} med ett annat swim" title="Dra till ett annat swim för att slå ihop">⠿ Dra</button>`:''}</div></div>`}).join(''):'<p class="sub">Inga swims än. Lägg till ett med + Nytt swim, eller skriv swimmets namn när du registrerar ett pass.</p>'}</div>
+      <div class="row"><button type="button" class="btn small" data-swedit="${esc(n)}">${r&&r.lat!=null?'Redigera':'Markera på kartan'}</button><button type="button" class="btn small" data-swkast="${esc(n)}">🎯 Kastvy</button>${names.length>1?`<button type="button" class="btn small drag" aria-label="Dra för att slå ihop ${esc(n)} med ett annat swim" title="Dra till ett annat swim för att slå ihop">⠿ Dra</button>`:''}</div></div>`}).join(''):'<p class="sub">Inga swims än. Lägg till ett med + Nytt swim, eller skriv swimmets namn när du registrerar ett pass.</p>'}</div>
     ${(()=>{const g=new Map();for(const p of shown)for(const c of p.catches||[])if(c.wraps!=null){const sp0=spotOf(p,c);if(selSwim&&normS(sp0)!==normS(selSwim))continue;const k=[sp0,c.mark||'',c.wraps].join('|');const o=g.get(k)||{spot:sp0,mark:c.mark||'',wraps:c.wraps,m:wrapM(c),n:0,big:null,last:''};o.n+=c.count||1;if(c.weight!=null&&(!o.big||c.weight>o.big.weight))o.big=c;const d=catchDate(c,p);if(d>o.last)o.last=d;g.set(k,o)}
       const L=[...g.values()].sort((a,b)=>b.n-a.n||a.wraps-b.wraps);if(!L.length)return '';
       return `<h2 class="sec">Wraps per riktmärke${selSwim?' i '+esc(selSwim):''}</h2><div class="scroll"><table class="wraptab"><thead><tr>${selSwim?'':'<th>Swim</th>'}<th>Riktmärke</th><th>Wraps</th><th>Fiskar</th><th>Största</th><th>Senast</th></tr></thead><tbody>${L.map(o=>`<tr>${selSwim?'':`<td>${esc(o.spot||'–')}</td>`}<td><div class="mkcell">${markThumb(findMark(w,o.spot,o.mark))}<b>${esc(o.mark||'–')}</b></div></td><td class="n">${fmt(o.wraps)} <span class="sub">≈ ${fmt(o.m,0)} m</span></td><td class="n">${o.n}</td><td class="n">${o.big?fmt(o.big.weight,3)+' kg':'–'}</td><td class="n">${esc(o.last)}</td></tr>`).join('')}</tbody></table></div>`})()}
@@ -383,8 +383,9 @@ function openWaterView(w,selSwim){
   bindWnotes(sh,w,()=>{const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y});
   hydrateImgs(sh);bindMarkThumbs(sh);
   sh.querySelectorAll('.swim .drag').forEach(h=>swimDrag(h,sh,w,selSwim));
-  sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit],.drag'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
+  sh.querySelectorAll('[data-swim]').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-swedit],[data-swkast],.drag'))return;const n=c.dataset.swim;const y=sh.scrollTop;openWaterView(w,selSwim&&normS(selSwim)===normS(n)?null:n);sh.scrollTop=y});
   sh.querySelectorAll('[data-swedit]').forEach(b=>b.onclick=()=>openSwimEdit(w,b.dataset.swedit));
+  sh.querySelectorAll('[data-swkast]').forEach(b=>b.onclick=()=>openKast(w,b.dataset.swkast,()=>{const y=sh.scrollTop;openWaterView(w,selSwim);sh.scrollTop=y}));
   sh.querySelectorAll('.prow').forEach(r=>r.onclick=()=>openView(r.dataset.p,back));
   sh.querySelectorAll('[data-kpi]').forEach(k=>k.onclick=()=>{const t=k.dataset.kpi;
     if(t==='pass'){closeSheets();Object.assign(ui,{water:w,species:'',q:'',sort:'new'});$('#fq').value='';$('#fsort').value='new';setTab('pass');window.scrollTo(0,0)}
@@ -466,7 +467,7 @@ async function mergeSwims(w,fromName,toName){
   if(to){
     const tgt=structuredClone(to);
     if(from){
-      tgt.photos=[...(tgt.photos||[]),...(from.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];
+      tgt.photos=[...(tgt.photos||[]),...(from.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];mergeViews(tgt,from);
       if(tgt.lat==null&&from.lat!=null){tgt.lat=from.lat;tgt.lon=from.lon;if(from.area)tgt.area=from.area}
       if(from.notes&&!(tgt.notes||'').includes(from.notes))tgt.notes=[tgt.notes,from.notes].filter(Boolean).join('\n\n');
       const t={id:from.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==from.id).concat(t);
@@ -548,7 +549,7 @@ function openSwimEdit(w,name){
       if(!E.mergeOk){E.mergeOk=true;$('#eSave').textContent='Slå ihop';toast(`${other.name} finns redan. Tryck Slå ihop för att flytta passen och bilderna dit.`);return}
       const now=new Date().toISOString(),tgt=structuredClone(other);
       for(const [id,blob] of E.newBlobs)if(p.photos.includes(id))await put('photos',{id,blob});
-      tgt.photos=[...(tgt.photos||[]),...p.photos.filter(id=>!(tgt.photos||[]).includes(id))];
+      tgt.photos=[...(tgt.photos||[]),...p.photos.filter(id=>!(tgt.photos||[]).includes(id))];mergeViews(tgt,p);
       if(tgt.lat==null&&num($('#e_lat').value)!=null){tgt.lat=num($('#e_lat').value);tgt.lon=num($('#e_lon').value);const ar=E.getArea?.();if(ar)tgt.area=ar}
       const nt=$('#sw_notes').value.trim();if(nt&&!(tgt.notes||'').includes(nt))tgt.notes=[tgt.notes,nt].filter(Boolean).join('\n\n');
       tgt.updatedAt=now;await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
@@ -558,6 +559,7 @@ function openSwimEdit(w,name){
     }
     p.name=nm;p.notes=$('#sw_notes').value;p.lat=num($('#e_lat').value);p.lon=num($('#e_lon').value);delete p._hintLat;delete p._hintLon;
     {const ar=E.getArea?E.getArea():null;if(ar){p.area=ar;const c=areaCentroid(ar);p.lat=+c[0].toFixed(5);p.lon=+c[1].toFixed(5)}else delete p.area}
+    if(p.views){p.views=swimViews(p);if(!p.views.length)delete p.views}
     for(const [id,blob] of E.newBlobs)if(p.photos.includes(id))await put('photos',{id,blob});
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);

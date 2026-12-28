@@ -23,7 +23,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 18 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 19 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Bygge och publicering
@@ -52,6 +52,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, mål, Storfiskregistret.
   - `js/tackle.js`: Tacklebox med riggar, beten, betets kategorier, bilder och ikoner (`TB_ICONS`).
   - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Syns bara i Android-appen, fungerar från 1.3.
+  - `js/kast.js`: Kastvyn (fotot mot kartan), sparas i `views` på swimmet. Nya ställen som slår ihop swims måste anropa `mergeViews()`.
   - `js/forslag.js`: egna förslagslistor i stället för `<datalist>`, bara på Android.
   - `js/kamera.js`: kameran inne i appen på Android. Nya bildfält (`accept="image/*"`) får den automatiskt.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
@@ -71,7 +72,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-28j. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28k (bara i testappen). Detaljer i `FUNKTIONER.md`.
 - Testappen ligger på test.metedagboken.se (Cloudflare, worker `metedagboken-test`, bygger bara grenen `test`, låst till ägaren; bara `/.well-known/assetlinks.json` är öppen).
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 

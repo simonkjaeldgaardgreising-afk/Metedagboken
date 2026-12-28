@@ -1334,3 +1334,43 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .flista [role=option]{padding:11px 12px;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer;overflow-wrap:anywhere}
 .flista [role=option]:last-child{border-bottom:0}.flista [aria-selected=true]{font-weight:700;background:var(--soft)}.flista [role=option]:active{background:var(--line)}
 .flsub{padding:8px 12px 4px;font-size:13px;color:var(--mute);background:var(--soft)}
+/* Kastvyn (js/kast.js): fotot och kartan bredvid varandra, under varandra i mobilen */
+.kastdlg{overflow:auto}
+.kafoto{display:grid;gap:12px;max-width:640px}
+.kaprev{max-width:100%;max-height:34dvh;border-radius:10px;justify-self:start}
+.kaold button{border:2px solid transparent;border-radius:10px;padding:0;background:none;cursor:pointer}
+.kaold button[aria-pressed=true]{border-color:var(--fly)}
+.kagrid{display:grid;gap:10px}
+.kaph{position:relative;overflow:hidden;border-radius:12px;background:var(--soft);user-select:none;-webkit-user-select:none;cursor:crosshair;margin:0 auto}
+.kain{position:absolute}
+.kain img,.kain svg{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block;pointer-events:none}
+.kain path{fill:none;vector-effect:non-scaling-stroke}
+.karing{stroke:#fff;stroke-width:1.6;opacity:.9;filter:drop-shadow(0 0 2px rgba(0,0,0,.8))}
+.kacastl{stroke:#ff7a1f;stroke-width:3}
+.kahor{stroke:#ffe066;stroke-width:2;stroke-dasharray:7 6}
+.kalab{position:absolute;transform:translate(-50%,-100%);font-size:12px;font-weight:700;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000;white-space:nowrap;pointer-events:none;line-height:1.2}
+.kalab.dot,.kalab.land{width:9px;height:9px;border-radius:50%;border:1.5px solid #fff;transform:translate(-50%,-50%)}
+.kalab.land{width:18px;height:18px;background:#ff7a1f;border-width:2px}
+.kalab.name{transform:translate(-50%,-150%)}
+.kazoom{position:absolute;right:8px;top:8px}
+.kref{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:2px solid #fff;color:#fff;font-weight:800;padding:0;cursor:grab;touch-action:none;opacity:.88}
+.kref::after{content:"";position:absolute;inset:-9px}
+.kref.pend{outline:3px solid #ffe066}
+.kamap{height:38dvh;min-height:240px;border-radius:12px;overflow:hidden;background:var(--soft)}
+.kamk span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:2px solid #fff;color:#fff;font-weight:800;font-size:13px}
+.karingl span{display:block;text-align:center;color:#fff;font-weight:700;font-size:12px;text-shadow:0 0 3px #000,0 0 3px #000}
+.leaflet-tooltip.katip{background:none;border:0;box-shadow:none;color:#fff;font-weight:700;text-shadow:0 0 3px #000,0 0 3px #000;padding:0 2px}
+.leaflet-tooltip.katip::before{display:none}
+.kapanel{display:grid;gap:10px;align-content:start}
+.kapanel .row{margin:0}
+.kahelp{grid-column:1/-1;min-height:48px}
+.kahelp,.kares{margin:0;font-size:17px;line-height:1.4}
+.karef{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.karef input:not([type=checkbox]){flex:1 1 90px;min-width:0}
+.karef label{font-size:14px;white-space:nowrap}
+.kanum{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;color:#fff;font-weight:800}
+.kahz label,.kalen{display:flex;gap:10px;align-items:center;font-weight:600}
+.kahz input,.kalen input{flex:1;min-width:0}
+.kalen b{min-width:86px;text-align:right}
+.kacast{display:inline-flex}
+@media(min-width:900px){.kagrid{grid-template-columns:1fr 1fr}.kamap{height:auto;min-height:62dvh}.kapanel{grid-column:1/-1;max-width:900px}}

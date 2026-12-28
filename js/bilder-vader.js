@@ -106,7 +106,7 @@ function tiff(v,t,kind){
   const rat=g=>{const p=t+u32(g.vo),a=[];for(let i=0;i<g.count;i++)a.push(u32(p+i*8)/(u32(p+i*8+4)||1));return a};
   const out={},i0=ifd(u32(t+4));
   const ex=kind==='exif'?i0:!kind&&i0[0x8769]?ifd(u32(i0[0x8769].vo)):null;
-  if(ex){const d=ex[0x9003]||ex[0x9004];if(d){out.date=str(d);out.orig=true}}
+  if(ex){const d=ex[0x9003]||ex[0x9004];if(d){out.date=str(d);out.orig=true}const f=ex[0xA405];if(f&&u16(f.vo))out.f35=u16(f.vo)}
   if(!kind&&!out.date&&i0[0x0132])out.date=str(i0[0x0132]);
   if(!kind&&i0[0x112])out.orient=u16(i0[0x112].vo);
   if(out.date&&/^\d{4}:\d\d:\d\d \d\d:\d\d/.test(out.date))out.date=out.date.slice(0,4)+'-'+out.date.slice(5,7)+'-'+out.date.slice(8,10)+' '+out.date.slice(11,16);else delete out.date;

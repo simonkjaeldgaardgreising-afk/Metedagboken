@@ -890,7 +890,7 @@ function openWaterRename(w){
     const now=new Date().toISOString();let n=0;
     for(const r of all.filter(x=>!x.deleted&&x.water===w)){
       if(r.kind==='swim'){const tgt=all.find(x=>!x.deleted&&x.kind==='swim'&&x.water===to&&normS(x.name)===normS(r.name));
-        if(tgt){tgt.photos=[...(tgt.photos||[]),...(r.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];if(tgt.lat==null&&r.lat!=null){tgt.lat=r.lat;tgt.lon=r.lon;if(r.area)tgt.area=r.area}
+        if(tgt){tgt.photos=[...(tgt.photos||[]),...(r.photos||[]).filter(id=>!(tgt.photos||[]).includes(id))];mergeViews(tgt,r);if(tgt.lat==null&&r.lat!=null){tgt.lat=r.lat;tgt.lon=r.lon;if(r.area)tgt.area=r.area}
           if(r.notes&&!(tgt.notes||'').includes(r.notes))tgt.notes=[tgt.notes,r.notes].filter(Boolean).join('\n\n');tgt.updatedAt=now;await put('passes',tgt);
           const t={id:r.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==r.id).concat(t);continue}}
       r.water=to;r.updatedAt=now;await put('passes',r);n++}

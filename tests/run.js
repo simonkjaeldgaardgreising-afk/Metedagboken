@@ -3490,6 +3490,103 @@ const scenarios = {
     check('fisken får platsen', (await page.textContent('.catchrow [data-cpos]')).includes('Plats satt'));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Kastvyn: fotot mot kartan'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    await ctx.route(/vendor\/leaflet\/leaflet\.(js|css)/, r => r.continue());   // riktiga Leaflet
+    page.on('dialog', d => d.accept());
+    /* Facit räknas här med egna vridmatriser, inte med appens kod. Kameran: 2 m över vattnet, riktning 40°, 2° nedåt, 26 mm (35 mm-motsvarighet), 1600 x 1200. */
+    const R = Math.PI / 180, me = { lat: 57.1, lon: 14.2 }, W0 = 1600, H0 = 1200, fpx = 26 / 43.267 * Math.hypot(W0, H0);
+    const truth = (brg, D, { head = 40, pitch = 2, roll = 0, h = 2 } = {}) => {
+      const a = (brg - head) * R, X = Math.sin(a) * D, Z = Math.cos(a) * D, Y = h;   // y nedåt
+      const p = pitch * R, y1 = Y * Math.cos(p) - Z * Math.sin(p), z1 = Z * Math.cos(p) + Y * Math.sin(p);
+      const r = roll * R, x2 = X * Math.cos(r) - y1 * Math.sin(r), y2 = X * Math.sin(r) + y1 * Math.cos(r);
+      return { x: x2 / z1 * fpx / W0 + .5, y: y2 / z1 * fpx / H0 + .5 };
+    };
+    const geo = (brg, D) => ({ lat: me.lat + D * Math.cos(brg * R) / 111320, lon: me.lon + D * Math.sin(brg * R) / (111320 * Math.cos(me.lat * R)) });
+    const LM = [[15, 90], [45, 140], [66, 75]], refs = o => LM.map(([a, D]) => ({ ...truth(a, D, o), ...geo(a, D), water: true }));
+    const land = [50, 15 * 12 * .3048];
+    const run = (v, p) => page.evaluate(([v, p]) => { const s = kaSolve(v); return s.why ? s : { head: s.head, f: s.cam.f, err: s.err, q: kaToPic(v, s, p) }; }, [v, p]);
+    const V = (o, x = {}) => ({ ...me, ar: H0 / W0, h: 2, f35: 26, hz: { roll: o.roll || 0 }, refs: refs(o), ...x });
+    const px = (q, t) => Math.hypot((q.x - t.x) * W0, (q.y - t.y) * H0);
+    let s = await run(V({}), geo(...land));
+    check('riktningen stämmer med facit', Math.abs(s.head - 40) < .05, s);
+    check('kastet landar på rätt bildpunkt', px(s.q, truth(...land)) < 2, [s, truth(...land)]);
+    s = await run(V({}, { f35: null }), geo(...land));
+    check('bildvinkeln räknas ut ur landmärken när den saknas', Math.abs(s.f / (fpx / W0) - 1) < .01 && px(s.q, truth(...land)) < 3, s);
+    s = await run(V({}, { f35: null, refs: refs({}).slice(0, 2) }), geo(...land));
+    check('två landmärken räcker utan bildvinkel', px(s.q, truth(...land)) < 3 && s.err == null, s);
+    s = await run(V({ roll: 3 }), geo(...land));
+    check('sned bild rättas med lutningen', px(s.q, truth(...land, { roll: 3 })) < 3, [s, truth(...land, { roll: 3 })]);
+    s = await run(V({}, { refs: refs({}).slice(0, 1) }), geo(...land));
+    check('ett landmärke räcker med bildvinkel', px(s.q, truth(...land)) < 2 && s.err == null, s);
+    check('ett landmärke räcker inte utan bildvinkel', (await run(V({}, { f35: null, refs: refs({}).slice(0, 1) }), me)).why === 'två');
+    const bad = refs({}); Object.assign(bad[2], geo(100, 75)); s = await run(V({}, { refs: bad }), geo(...land));
+    check('landmärke på fel ställe upptäcks', s.err > 3, s);
+    const back = await page.evaluate(([v, q]) => { const s = kaSolve(v), a = kaAng(s.cam, q.x - .5, (q.y - .5) * v.ar); return { brg: s.head + a.az, D: v.h / Math.tan(a.dep * Math.PI / 180) }; }, [V({}), truth(...land)]);
+    check('bildpunkt tillbaka till kartan', Math.abs(back.brg - land[0]) < .05 && Math.abs(back.D - land[1]) < .5, back);
+    const cmp = await page.evaluate(([a, l, p]) => kaCompare(a, l, p), [me, geo(50, 60), geo(45, 70)]);
+    check('jämförelsen säger kortare och åt höger', Math.abs(cmp.lon - (60 * Math.cos(5 * R) - 70)) < .3 && Math.abs(cmp.side - 60 * Math.sin(5 * R)) < .3, cmp);
+
+    // Hela flödet med ett ritat foto som har EXIF (26 mm)
+    await page.evaluate(async ([me]) => { await put('passes', { id: 'ks1', kind: 'swim', water: 'Kastsjön', name: 'Udden', lat: me.lat, lon: me.lon, notes: '', photos: [], updatedAt: new Date().toISOString() }); }, [me]);
+    await page.addInitScript(() => { let l; Object.defineProperty(window, 'L', { configurable: true, get: () => l, set: x => { l = x; setTimeout(() => x.Map?.addInitHook(function () { window.__m = this; })); } }); });
+    await page.reload(); await W(500);
+    const jpg = Buffer.from((await page.evaluate(([W0, H0, sky, refs]) => { const c = document.createElement('canvas'); c.width = W0; c.height = H0; const x = c.getContext('2d');
+      const g = x.createLinearGradient(0, 0, 0, H0); g.addColorStop(0, '#7fb2e0'); g.addColorStop(sky, '#dfeaf2'); x.fillStyle = g; x.fillRect(0, 0, W0, H0);
+      const w = x.createLinearGradient(0, sky * H0, 0, H0); w.addColorStop(0, '#7d9db0'); w.addColorStop(1, '#27475a'); x.fillStyle = w; x.fillRect(0, sky * H0, W0, H0);
+      x.fillStyle = '#3f5b3a'; x.beginPath(); x.moveTo(0, sky * H0 + 8); for (let i = 0; i <= 40; i++) x.lineTo(i * W0 / 40, sky * H0 - 40 - 22 * Math.sin(i * 1.3) - 14 * Math.sin(i * 2.9)); x.lineTo(W0, sky * H0 + 8); x.fill();
+      for (const r of refs) { x.fillStyle = '#5a4a32'; x.fillRect(r.x * W0 - 7, r.y * H0 - 80, 14, 80); } return c.toDataURL('image/jpeg', .9).split(',')[1]; }, [W0, H0, truth(40, 1e6).y, refs({})])), 'base64');
+    const t = Buffer.alloc(44); t.write('MM', 0); t.writeUInt16BE(42, 2); t.writeUInt32BE(8, 4); t.writeUInt16BE(1, 8); t.writeUInt16BE(0x8769, 10); t.writeUInt16BE(4, 12); t.writeUInt32BE(1, 14); t.writeUInt32BE(26, 18); t.writeUInt16BE(1, 26); t.writeUInt16BE(0xA405, 28); t.writeUInt16BE(3, 30); t.writeUInt32BE(1, 32); t.writeUInt16BE(26, 36);
+    const app1 = Buffer.concat([Buffer.from([0xFF, 0xE1, 0, 0]), Buffer.from('Exif\0\0'), t]); app1.writeUInt16BE(app1.length - 2, 2);
+    const foto = { name: 'udden.jpg', mimeType: 'image/jpeg', buffer: Buffer.concat([jpg.subarray(0, 2), app1, jpg.subarray(2)]) };
+    await page.evaluate(() => openWaterView('Kastsjön')); await W(500);
+    await page.click('[data-swkast="Udden"]'); await W(200);
+    check('bildsteget öppnas först', await page.isVisible('#kastDlg #kaFile + *, #kastDlg .kafoto'));
+    await page.setInputFiles('#kaFile', foto); await page.waitForSelector('#kaNext');
+    check('platsen hämtas från swimmet', (await page.textContent('#kaPos')).includes('57.10000') && (await page.textContent('#kaPos')).includes('från swimmet'));
+    await page.click('#kaNext'); check('höjden måste fyllas i', !(await page.$('#kaMap')));
+    await page.fill('#kaH', '2'); await page.click('#kaNext'); await W(500);
+    const tapPic = async q => { const r = await page.$eval('#kaIn', e => { const b = e.getBoundingClientRect(); return { x: b.x, y: b.y, w: b.width, h: b.height }; }); await page.mouse.click(r.x + q.x * r.w, r.y + q.y * r.h); await W(60); };
+    const tapMap = async g => { await page.evaluate(g => { __m.setView([g.lat, g.lon], 17, { animate: false }); }, g); await W(80); const r = await page.$eval('#kaMap', e => { e.scrollIntoView({ block: 'center' }); const b = e.getBoundingClientRect(); return { x: b.x, y: b.y }; }); const p = await page.evaluate(g => { const p = __m.latLngToContainerPoint([g.lat, g.lon]); return { x: p.x, y: p.y }; }, g); await page.mouse.click(r.x + p.x, r.y + p.y); await W(350); };
+    const T = refs({}); let n = 0;
+    for (const r of T) { await page.evaluate(() => { document.querySelector('#kastDlg').scrollTop = 0; }); await tapPic(r); if (!n++) check('hjälpen visar nästa steg', (await page.textContent('#kaHelp')).includes('samma plats på kartan')); await tapMap(r); }
+    check('tre landmärken satta', (await page.$$('#kaLab .kref')).length === 3 && (await page.$$('.karef')).length === 3);
+    const kq = await page.textContent('#kaQ'); check('passningen kontrolleras', /stämmer inom [01],\d°/.test(kq), kq);
+    await page.fill('[data-krn="1"]', 'Bryggan <i>');
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '-passa.png' });
+    await page.click('#kaDone'); await W(500);
+    let rec = (await idbAll(page, 'passes')).find(x => x.id === 'ks1');
+    check('kastvyn sparas på swimmet med bilden', rec.views?.length === 1 && rec.photos.includes(rec.views[0].photo) && rec.views[0].f35 === 26, JSON.stringify(rec).slice(0, 400));
+    await page.evaluate(() => { const e = document.querySelector('#kaLen'); e.value = 15; e.dispatchEvent(new Event('input')); }); await W(100);
+    const lp = await page.$eval('.kalab.land', e => ({ x: parseFloat(e.style.left) / 100, y: parseFloat(e.style.top) / 100 }));
+    await page.evaluate(() => { document.querySelector('#kastDlg').scrollTop = 0; });
+    const bx = await page.$eval('#kaIn', e => { const b = e.getBoundingClientRect(); return { x: b.x, y: b.y, w: b.width, h: b.height }; }), goal = truth(...land);
+    await page.mouse.move(bx.x + lp.x * bx.w, bx.y + lp.y * bx.h); await page.mouse.down(); await page.mouse.move(bx.x + goal.x * bx.w, bx.y + goal.y * bx.h, { steps: 4 }); await page.mouse.up(); await W(100);
+    const mark = await page.evaluate(() => { let o = null; __m.eachLayer(l => { if (l instanceof L.CircleMarker && !(l instanceof L.Circle) && l.options.fillColor === '#ff7a1f' && l.options.radius === 8) o = l.getLatLng(); }); return o && { lat: o.lat, lon: o.lng }; });
+    const miss = await page.evaluate(([a, b]) => distM(a, b), [mark, geo(...land)]);
+    check('dra i bilden flyttar kastet på kartan till rätt plats', miss < 2, miss);
+    check('texten visar meter och wraps', /55 m ut.*15 wraps.*åt NO/.test(await page.textContent('#kaRes')), await page.textContent('#kaRes'));
+    check('namn skrivs som text, inte HTML', !(await page.$('#kastDlg .kalab i')) && (await page.textContent('#kaLab')).includes('Bryggan <i>'));
+    check('avståndslinjerna finns i bilden och på kartan', (await page.$$('#kaSvg .karing')).length === 4 && await page.evaluate(() => { let n = 0; __m.eachLayer(l => { if (l instanceof L.Circle) n++; }); return n; }) === 4);
+    if (process.env.SHOT) { await page.screenshot({ path: process.env.SHOT + '-kast.png' }); await page.click('#kaZoom'); await W(100); await page.screenshot({ path: process.env.SHOT + '-zoom.png' }); await page.setViewportSize({ width: 1280, height: 850 }); await page.click('#kaZoom'); await W(400); await page.screenshot({ path: process.env.SHOT + '-dator.png' }); await page.setViewportSize({ width: 390, height: 844 }); await W(200); }
+    await page.fill('#kaName', 'Grundkanten'); await page.click('#kaSave'); await W(200);
+    check('kastet sparas', (await page.textContent('#kaCasts')).includes('Grundkanten · 15 wraps'));
+    check('bilden får plats i mobilen', await page.evaluate(() => document.querySelector('#kastDlg').scrollWidth <= innerWidth));
+    await page.click('#kastDlg .dlgx'); await W(300);
+    check('vyn stängs', !(await page.$('#kastDlg')));
+    // följer med när swimmet slås ihop, och försvinner när bilden tas bort
+    await page.evaluate(async () => { await put('passes', { id: 'ks2', kind: 'swim', water: 'Kastsjön', name: 'Udden 2', lat: null, lon: null, notes: '', photos: [], updatedAt: new Date().toISOString() }); all = await getAll('passes'); refresh(); await mergeSwims('Kastsjön', 'Udden', 'Udden 2'); });
+    rec = (await idbAll(page, 'passes')).find(x => x.id === 'ks2'); check('kastvyn följer med när swims slås ihop', rec.views?.[0]?.casts?.[0]?.name === 'Grundkanten' && rec.photos.length === 1);
+    await page.evaluate(() => { openWaterView('Kastsjön'); openKast('Kastsjön', 'Udden 2'); }); await W(400);
+    check('sparad kastvy öppnas direkt', await page.isVisible('#kaRes') && (await page.textContent('#kaCasts')).includes('Grundkanten'));
+    await page.click('#kaDel'); await W(300);
+    rec = (await idbAll(page, 'passes')).find(x => x.id === 'ks2'); check('kastvyn kan tas bort utan att bilden försvinner', !rec.views && rec.photos.length === 1);
+    // en ny bild som inte sparas städas bort
+    await page.setInputFiles('#kaFile', foto); await page.waitForSelector('#kaNext'); const n1 = (await idbAll(page, 'photos')).length; await page.click('#kastDlg .dlgx'); await W(300);
+    check('osparad bild tas bort när man stänger', (await idbAll(page, 'photos')).length === n1 - 1);
+    check('inga sidfel', !page.errors.length, page.errors);
+    await ctx.close();
+  },
   async 'Hitta tillbaka med karta i realtid'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { permissions: ['geolocation'], geolocation: { latitude: 57.1003, longitude: 14.2, accuracy: 4 } } });
     page.on('dialog', d => d.accept());
