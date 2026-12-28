@@ -284,9 +284,12 @@ const hm=s=>{if(!s)return null;const [h,m]=s.split(':').map(Number);return h*60+
    tills användaren flyttat dagboken. fd_movetest låtsas vara på gamla adressen (tester). */
 const NEW_URL='https://metedagboken.se/';
 const oldHost=()=>/\.github\.io$/.test(location.hostname)||!!ls.get('fd_movetest');
+/* Testappen för spårningen (android/spartest): egen dagbok, ingen synk. fd_apptest låtsas vara i den (tester). */
+const testApp=()=>location.hostname==='appassets.androidplatform.net'||!!ls.get('fd_apptest');
+const TESTAPP_SYNK='Synk och Google Foto fungerar inte i testappen.';
 /* Inbyggd webbläsare i en annan app (Messenger, Facebook, Instagram m.fl.). Där stoppar Google inloggningen och
    det som sparas stannar i den appens webbläsare. Ger appens namn eller '' (fd_iabtest låtsas, för tester). */
-function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
+function inAppBrowser(){if(testApp())return '';const u=ls.get('fd_iabtest')||navigator.userAgent||'';
   if(/FB_IAB\/Orca|MessengerForiOS|\bOrca-Android|\bMessenger\b/i.test(u))return 'Messenger';
   if(/FBAN|FBAV|FB_IAB|FBIOS|FB4A/.test(u))return 'Facebook';
   if(/Instagram/.test(u))return 'Instagram';

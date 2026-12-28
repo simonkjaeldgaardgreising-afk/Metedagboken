@@ -43,6 +43,8 @@ const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.re
 async function exportAll(){
   const photos=await getAll('photos');
   const out={app:'fiskedagbok',version:2,exportedAt:new Date().toISOString(),passes:all.filter(p=>!p.sample),photos:await Promise.all(photos.map(async p=>({id:p.id,data:await blobToData(p.blob)})))};
+  /* Testappen kan inte ladda ner filer: den öppnar Androids delameny i stället */
+  if(testApp()){try{const r=await sparCall('share',{namn:`metedagboken-test-${todayStr()}.json`,text:JSON.stringify(out)},30000);if(!r.ok)throw 0}catch{toast('Säkerhetskopian kunde inte skapas')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();ls.set('fd_lastexport',new Date().toISOString());
 }
 async function importAll(file){

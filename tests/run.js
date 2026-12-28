@@ -2736,6 +2736,13 @@ const scenarios = {
     const r2 = await page.evaluate(M => { const L = [], S = 1e12, at = min => S + min * 6e4; for (let i = 0; i < 30; i++) L.push([S + i * 1e4, 56 + 400 * M, 14, 5]); const v = [...L, { e: 'vila', t: at(5), b: 70 }, [at(95), 56 + 403 * M, 14, 6]];
       return [v, v.filter(x => !x.e)].map(x => sparPack(x, 'Spårån').seg.map(s => s.k + Math.round((s.b - s.a) / 6e4)).join()); }, M);
     check('vilande telefon räknas som kvar, annars glapp', r2[0] === 'swim95' && r2[1] === 'swim5,glapp90', r2);
+    // Testappen är en WebView, men ska inte be användaren öppna Chrome. Synken går inte där och säkerhetskopian går via delamenyn.
+    await page.evaluate(() => { localStorage.setItem('fd_iabtest', 'Mozilla/5.0 (Linux; Android 16; SM-S921B; wv) Chrome/143'); sessionStorage.removeItem('fd_iabseen'); });
+    await page.reload(); await W(1500); check('vanlig WebView får rutan Öppna i Chrome', await page.evaluate(() => document.querySelector('#iabDlg').open));
+    await page.evaluate(() => { localStorage.setItem('fd_apptest', '1'); sessionStorage.removeItem('fd_iabseen'); });
+    await page.reload(); await W(1500); check('testappen får den inte', await page.evaluate(() => !document.querySelector('#iabDlg').open));
+    await page.evaluate(() => loginAndSync()); await page.evaluate(() => exportAll()); await W(200);
+    check('testappen: synk förklaras och kopian delas', await page.evaluate(() => document.body.textContent.includes(TESTAPP_SYNK) && __spar.delat.app === 'fiskedagbok' && __spar.delat.passes.length > 0));
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Live-läge under passet'(b, base) {

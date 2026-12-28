@@ -241,6 +241,7 @@ async function sync(){
 }
 const autoSync=()=>{const P=activeP();if(P&&P.ready())sync();else syncUI()};
 async function loginAndSync(){const P=activeP();if(!P){setTab('sync');return}
+  if(testApp())return toast(TESTAPP_SYNK);
   if(!P.ready()&&inAppBrowser()&&!await iabHelp('login',P.name))return;
   try{if(!P.ready())await P.login();await sync()}catch(e){toast(e.message==='login'?'Logga in igen':e.message)}}
 /* Öppnad i en annan apps webbläsare (Messenger m.fl.): Google stoppar inloggning där (sidan blir vit), och det som sparas
@@ -315,6 +316,7 @@ function renderSyncBox(){
   <div class="notice"><span>${syncing?esc(syncMsg):syncPend&&!syncErr&&P.ready()?'Synken avbröts och fortsätter strax.':P.ready()?`Inloggad med ${esc(P.name)}. ${last?'Senast synkad '+esc(syncWhen(new Date(last))):'Inte synkad än'}.`:`Inte inloggad med ${esc(P.name)} på den här enheten.`}${n?` ${n} ändring${n>1?'ar':''} väntar.`:''}${syncErr?` <span class="err">${esc(syncErr)}</span>`:''}</span>
     <span class="row"><button class="btn small primary" id="sNow" ${syncing?'disabled':''}>${P.ready()?'Synka nu':'Logga in och synka'}</button>${P.ready()?'<button class="btn small" id="sOut">Logga ut</button>':''}</span></div>`;
   b.insertAdjacentHTML('beforeend',`${provInfoHtml(P,false)}${avail.length>1?`<details class="pcompare"><summary>Jämför alternativen</summary><div class="pgrid">${avail.map(p=>provInfoHtml(p,true)).join('')}</div><p class="sub">${esc(PROV_COMMON)}</p></details>`:`<p class="sub">${esc(PROV_COMMON)}</p>`}<p class="sub">Utan synk fungerar appen ändå, men bara på en enhet. Exportera då en säkerhetskopia ibland.</p>`);
+  if(testApp())b.insertAdjacentHTML('afterbegin',`<div class="notice"><span>${TESTAPP_SYNK} Dagboken här är bara till för att prova.</span></div>`);
   if(inAppBrowser()){b.insertAdjacentHTML('afterbegin',`<div class="notice iabnote"><span>⚠️ Appen är öppnad inuti ${esc(inAppBrowser())}. Där fungerar inte inloggning med Google. Öppna den i Chrome eller Safari först.</span><span class="row"><button type="button" class="btn small primary" id="iabOpen">Visa hur</button></span></div>`);$('#iabOpen').onclick=()=>iabHelp('start')}
   $('#sNow').onclick=loginAndSync;
   const o=$('#sOut');if(o)o.onclick=()=>{P.logout();syncErr='';syncUI();renderSyncBox()};
@@ -324,6 +326,7 @@ function renderSyncBox(){
 let gpCancel=false;
 async function pickGooglePhotos(){
   const st=$('#gpStatus'),myE=E;let win=null;gpCancel=false;
+  if(testApp())return toast(TESTAPP_SYNK);
   if(!tokenValid()&&inAppBrowser()&&!await iabHelp('login','Google'))return;
   if(tokenValid())win=window.open('','gphotos');
   try{
