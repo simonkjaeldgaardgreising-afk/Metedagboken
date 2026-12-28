@@ -2585,6 +2585,7 @@ const scenarios = {
       await page.evaluate(async () => { const p = { id: 'lv', date: todayStr(), start: '10:00', water: 'Testsjön', live: true, events: [], catches: [], updatedAt: new Date().toISOString() }; await put('passes', p); passes.push(p); openLive(); }); await W(500);
       const t = await page.textContent('#sparCard'); if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/spar-' + n.replace(/ /g, '-') + '.png' });
       check(n + ': rätt besked i rutan', t.includes(want) && !!(await page.$('#sparApk')) === apk && !!(await page.$('#sparInfo')) === !apk, t);
+      check(n + ': knappen är ifylld', !(await page.innerHTML('#sparCard')).includes('${'));
       check(n + ': rätt besked vid Installera som app', (await page.textContent('#installInfo')).includes('Samsung Internet') === sam);
       check(n + ': inga sidfel', !page.errors.length, page.errors); await ctx.close(); }
   },
@@ -2612,7 +2613,7 @@ const scenarios = {
       await tab(page, 'sync'); await W(200); const how = () => page.textContent('#instHow'), n = os || 'dator';
       check(n + ': båda knapparna, rätt telefon framhävd', await page.isVisible('#instAnd') && await page.isVisible('#instIos') && (await page.$$eval('#instAnd.primary,#instIos.primary', e => e.map(x => x.id).join())) === (os === 'and' ? 'instAnd' : os === 'ios' ? 'instIos' : ''));
       await page.click('#instIos'); check(n + ': iPhone visar stegen', (await how()).includes('Lägg till på hemskärmen'));
-      await page.click('#instAnd'); check(n + ': Android visar stegen', (await how()).includes('Rensa inte webbplatsdata') && (await page.getAttribute('#instIos', 'aria-expanded')) === 'false');
+      await page.click('#instAnd'); check(n + ': Android visar stegen', !(await page.innerHTML('#instHow')).includes('${') && (await how()).includes('Rensa inte webbplatsdata') && (await page.getAttribute('#instIos', 'aria-expanded')) === 'false');
       if (process.env.SHOT) { await page.evaluate(() => document.querySelector('#instAnd').scrollIntoView({ block: 'start' })); await page.screenshot({ path: process.env.SHOT + '/inst-' + n + '.png' }); }
       const off = await page.evaluate(() => { const e = new Event('beforeinstallprompt', { cancelable: true }); window.dispatchEvent(e); return document.querySelector('#installBtn').hidden; });
       check(n + ': webbläsarens installation bara på dator', off === !!os);
@@ -2622,6 +2623,28 @@ const scenarios = {
       await page.click('#instAnd'); check(n + ': går att stänga', await page.isHidden('#instHow'));
       errs.push(...page.errors); await ctx.close(); }
     check('inga sidfel', !errs.length, errs);
+  },
+  async 'Testappen är skild från den skarpa'(b, base) {
+    const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
+    const drive = createDrive(), synk = async page => { await page.click('#syncPill'); await W(1500); };
+    const skarp = await newApp(b, base, drive); await synk(skarp.page);
+    check('skarpa appen har inget testmärke', !(await skarp.page.$('.testmark')) && await skarp.page.evaluate(() => !TESTAPP && APP_PKG === 'se.metedagboken.app' && APP_APK === 'metedagboken.apk'));
+    const fore = drive.names(), body = drive.file('fiskedagbok.json').body.toString(), bilder = [...drive.files.values()].filter(f => f.name.startsWith('photo-')).length;
+    const { ctx, page } = await newApp(b, base, drive, { import: false, viewport: { width: 390, height: 844 }, ctx: { userAgent: UA } });
+    await page.evaluate(() => localStorage.setItem('fd_testapp', '1')); await page.reload(); await W(500);
+    check('testappen är märkt', await page.isVisible('.testmark') && (await page.textContent('h1')).trim() === 'Metedagboken Test');
+    if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/testapp.png' });
+    await synk(page);
+    check('testappen ser inte den skarpa dagboken', await page.evaluate(() => all.filter(p => !p.sample).length) === 0);
+    await page.evaluate(async () => { const p = { id: 'provpass', date: '2026-12-01', water: 'Provsjön', catches: [], photos: [], updatedAt: new Date().toISOString() }; await put('passes', p); all.push(p); refresh(); await sync(); }); await W(800);
+    const t = drive.file('test-fiskedagbok.json');
+    check('testappen sparar i egen fil', !!t && JSON.parse(t.body.toString()).passes.some(p => p.id === 'provpass'), drive.names());
+    check('den skarpa dagboken är orörd', drive.file('fiskedagbok.json').body.toString() === body && fore.every(n => drive.names().includes(n)) && [...drive.files.values()].filter(f => f.name.startsWith('photo-')).length === bilder);
+    await skarp.page.evaluate(() => sync()); await W(1200);
+    check('den skarpa ser inte testpasset och låter testfilen ligga', await skarp.page.evaluate(() => !all.some(p => p.id === 'provpass')) && !!drive.file('test-fiskedagbok.json'));
+    check('testappen läser sin egen fil igen', await page.evaluate(async () => { await del('passes', 'provpass'); await del('meta', CLOUD_KEY); all = []; await sync(); return all.some(p => p.id === 'provpass'); }));
+    await tab(page, 'sync'); await page.click('#instAnd'); check('hämtar testappens paket', (await page.getAttribute('#apkLink', 'href')) === 'ladda-ner/metedagboken-test.apk', await page.evaluate(() => [instOs, $('#instHow').hidden, $('#instHow').innerHTML.slice(0, 200)]));
+    check('inga sidfel', !page.errors.length && !skarp.page.errors.length, [...page.errors, ...skarp.page.errors]); await ctx.close(); await skarp.ctx.close();
   },
   async 'Hjälplinje i kameran'(b, base) {
     const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';

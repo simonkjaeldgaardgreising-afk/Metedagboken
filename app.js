@@ -307,6 +307,11 @@ function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
   return ''}
 const toast=(m,ms)=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),ms||3200)};
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
+/* Testappen (test.metedagboken.se) är samma kod som den skarpa. Bara det här skiljer: märket TEST, egna filer i molnet (js/synk.js),
+   Android-paketets namn och att besök inte räknas. fd_testapp låtsas vara testappen (tester). */
+const TESTAPP=location.hostname==='test.metedagboken.se'||!!ls.get('fd_testapp');
+const APP_HOST=TESTAPP?'test.metedagboken.se':'metedagboken.se',APP_APK=TESTAPP?'metedagboken-test.apk':'metedagboken.apk',APP_PKG='se.metedagboken.app'+(TESTAPP?'.test':'');
+if(TESTAPP)$('#homeLink h1').insertAdjacentHTML('beforeend',' <span class="testmark">Test</span>');
 
 /* ---------- storage ---------- */
 let dbh;

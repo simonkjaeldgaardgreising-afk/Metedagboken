@@ -17,13 +17,14 @@ Kräver JDK 17+, Gradle 8.13+ och Android SDK (platform 36). Höj `versionCode` 
 
     MDB_KEYSTORE=/mnt/project-files/android-nyckel ANDROID_HOME=/opt/android-sdk gradle bundleRelease assembleRelease
 
-Resultat: `app/build/outputs/bundle/release/app-release.aab` (till Google Play) och
-`app/build/outputs/apk/release/app-release.apk` (att prova direkt på en telefon). Kopiera apk-filen till `ladda-ner/metedagboken.apk`, som testarna laddar ner från sidan.
+Bygget ger två appar ur samma kod: `skarp` (metedagboken.se) och `prov` (test.metedagboken.se, paketet `se.metedagboken.app.test`, "Mete Test").
+Resultat: `app/build/outputs/bundle/skarpRelease/app-skarp-release.aab` (till Google Play) och `app/build/outputs/apk/<skarp|prov>/release/app-<skarp|prov>-release.apk`.
+Kopiera apk-filerna till `ladda-ner/metedagboken.apk` och `ladda-ner/metedagboken-test.apk`, som laddas ner från respektive sida. Ny version provas först i testappen.
 
 ## GPS-spårningen (från 1.1)
 Sidan och appen pratar med varandra med webbläsarens postMessage (`SparBridge.java`, `js/spar.js`). Det kräver Chrome 115 eller nyare
 och relationen `use_as_origin` i `assetlinks.json`. Chrome kräver också `warmup()` före, och skickar kanalen till sidan i ett **tomt** meddelande från `android-app://metedagboken.se`.
-Adressen startar med `#androidapp-<version>` (`launch_url` i `strings.xml`, höj den ihop med `versionName`), så att sidan vet att spårning borde finnas.
+Adressen startar med `#androidapp-<version>` (`launch_url`, sätts från `versionName` i `build.gradle`), så att sidan vet att spårning borde finnas.
 `TrackActivity` frågar om tillstånd och startar `SparService`, som mäter även med låst skärm och skriver till fil (`SparStore`).
 Från 1.2 öppnas sidan alltid i Chrome när den finns (`LauncherActivity`), inte i telefonens standardwebbläsare. I Samsung Internet
 fick sidan ingen kontakt med appen (Simons telefon, 2026-12-28).

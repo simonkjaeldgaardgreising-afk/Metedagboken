@@ -1001,6 +1001,7 @@ tr[data-tip]:focus{outline:none}
 .catchrow .wwarn,.indview .wwarn,.extform .wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-radius:8px;background:rgba(255,170,60,.14);border:1px solid rgba(255,170,60,.5);font-size:14px}
 .homelink{color:inherit;text-decoration:none;display:block}
 .homelink:hover h1{opacity:.85}
+.testmark{display:inline-block;vertical-align:middle;background:#ffd23f;color:#1b1b1b;border-radius:6px;padding:.15em .45em;font-size:.45em;line-height:1.2;letter-spacing:.06em;text-transform:uppercase}
 #fmDlg.fmdrop{outline:3px dashed var(--acc,#ff8a3d);outline-offset:-8px}
 nav.tabs a{display:inline-block;text-decoration:none}
 .wigrp h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px;margin:14px 0 6px}

@@ -1,0 +1,11 @@
+// Testappen (test.metedagboken.se): samma kod och bygge som den skarpa, från grenen test.
+// Cloudflare: "npm run build:test", sedan "npx wrangler deploy -c wrangler.test.jsonc". Adressen är låst med Cloudflare Access.
+{
+  "name": "metedagboken-test",
+  "compatibility_date": "2026-12-01",
+  // Bara den låsta adressen: workers.dev och adresser per version ligger utanför låset
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "test.metedagboken.se", "custom_domain": true }],
+  "assets": { "directory": "./dist" }
+}

@@ -19,6 +19,16 @@ android {
         versionCode 5                         // höjs med 1 för varje paket som laddas upp
         versionName '1.4'
     }
+    // Skarp app och testapp: samma kod och samma bygge. Bara paketnamn, adress, namn och ikon skiljer (src/prov/res).
+    flavorDimensions 'slag'
+    productFlavors {
+        skarp { ext.host = 'metedagboken.se' }
+        prov { applicationIdSuffix '.test'; ext.host = 'test.metedagboken.se' }   // ett flavor-namn får inte börja med "test"
+        configureEach {
+            resValue 'string', 'host', ext.host
+            resValue 'string', 'launch_url', "https://${ext.host}/#androidapp-${defaultConfig.versionName}"
+        }
+    }
     androidResources { localeFilters = ['sv'] }   // annars följer bibliotekens 80 språk med i butiken
     signingConfigs {
         if (keyDir) {

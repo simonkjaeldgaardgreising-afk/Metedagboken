@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node tests/run.js",
     "start": "python3 -m http.server 8000",
-    "build": "node tools/bygg.js"
+    "build": "node tools/bygg.js",
+    "build:test": "node tools/bygg.js test"
   },
   "devDependencies": {
     "playwright": "^1.40.0",

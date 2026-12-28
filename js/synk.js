@@ -132,6 +132,10 @@ const PROV={
     update:async(id,blob,ver)=>{const r=await ofetch(`${GRAPH}/items/${id}/content`,{method:'PUT',headers:ver?{'If-Match':ver}:{},body:blob});if(r.status===412)throw new Error('conflict');return (await (await okOr(r,'OneDrive')).json().catch(()=>({}))).eTag},
     remove:async id=>okOr(await ofetch(`${GRAPH}/items/${id}`,{method:'DELETE'}),'OneDrive')},
 };
+/* Testappen har egna filer i molnet (namnen börjar med test-) och ser aldrig den skarpa dagbokens. Den skarpa appen rör inte test-filerna. */
+if(TESTAPP)for(const P of Object.values(PROV)){const {list,create}=P;
+  P.list=async()=>(await list()).filter(f=>f.name.startsWith('test-')).map(f=>({...f,name:f.name.slice(5)}));
+  P.create=async(name,blob)=>({...await create('test-'+name,blob),name})}
 const provId=()=>{const v=ls.get('fd_provider');if(v&&PROV[v]&&PROV[v].configured())return v;return PROV.google.configured()?'google':Object.keys(PROV).find(k=>PROV[k].configured())||''};
 const activeP=()=>{const id=provId();return id?PROV[id]:null};
 /* tillbaka från Dropbox/Microsofts inloggningssida */

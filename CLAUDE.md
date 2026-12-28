@@ -13,9 +13,10 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 - Återkoppling går via Facebook-gruppen "Metedagboken – Testning och diskussion", inte GitHub.
 
 ## Arbetssätt
-- Gör ändringen, testa, höj versionen, uppdatera ändringsloggen och pusha direkt till `main`. Ägaren laddar inte längre upp filer för hand.
+- Gör ändringen, testa, höj versionen, uppdatera ändringsloggen och pusha till grenen `test` (testappen, test.metedagboken.se). När ägaren har provat och sagt ja: slå ihop exakt samma ändring till `main` (skarpa appen). Skillnader mellan apparna får bara gå genom `TESTAPP` i `app.js` och `tools/bygg.js test`.
+- Hämta alltid `origin/main` och `origin/test` först: flera trådar arbetar samtidigt, och `test` kan innehålla annat som ägaren inte godkänt än. Slå därför ihop din egen ändring till `main`, inte hela `test`. Har `main` kommit längre: slå ihop `main` till `test`.
 - Ta en sak i taget och kontrollera efteråt att inget annat gått sönder.
-- Ägarens regel (2026-12-28): en testapp ska vara exakt likadan som den skarpa i grunden (samma kod, samma bygge, båda via Chrome). Prova aldrig något i en app som är byggd på ett annat sätt. Testappen är inte uppsatt än.
+- Ägarens regel (2026-12-28): en testapp ska vara exakt likadan som den skarpa i grunden (samma kod, samma bygge, båda via Chrome). Prova aldrig något i en app som är byggd på ett annat sätt.
 - Bygg inga nya funktioner utan ägarens klartecken. Idéer sparas i listan längre ner.
 - **Lägg aldrig exportfiler, säkerhetskopior eller personlig data i repot** (se `.gitignore`).
 - Ingen data som bygger på antaganden eller uppskattningar (till exempel beräknad vattentemperatur). Bara uppmätt eller officiell data.
@@ -27,6 +28,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 
 ## Bygge och publicering
 - `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (från `tools/headers.js`: noindex och CSP; sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
+- `npm run build:test` bygger testappen: samma filer, men namn, ikoner (`testapp/`, ritas av `tools/testikoner.py`) och paketnamnet i `assetlinks.json` byts. Cloudflare kör den från grenen `test` med `npx wrangler deploy -c wrangler.test.jsonc` (egen worker, `metedagboken-test`).
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
 - Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
 
@@ -69,7 +71,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-28i på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28j. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

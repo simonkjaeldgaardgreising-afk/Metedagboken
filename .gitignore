@@ -16,3 +16,4 @@ nyckel.properties
 *.apk
 # Android-appen som testarna laddar ner (Synk & backup). Signerad, innehåller ingen nyckel.
 !ladda-ner/metedagboken.apk
+!ladda-ner/metedagboken-test.apk
