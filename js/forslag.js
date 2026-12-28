@@ -1,10 +1,10 @@
-/* ---------- egna förslagslistor (bara i testappen) ----------
-   Androids WebView ritar webbläsarens förslagslista (<datalist>) utan bakgrund och pilen går inte att lita på.
-   I testappen tas list-attributet därför bort när man trycker i fältet, och listan ritas här i stället, ur samma
+/* ---------- egna förslagslistor på Android ----------
+   Telefonens egen förslagslista (<datalist>) är svår att träffa och ser olika ut i olika webbläsare. På Android tas
+   list-attributet därför bort när man trycker i fältet, och listan ritas här i stället, ur samma
    <datalist>. Trycker man i fältet visas allt, skriver man visas det som matchar. Samma händelser (input och change)
    skickas som när man väljer i webbläsarens lista, så fältens egen kod är oförändrad. Laddas före start.js, så att
    dess tömning av listfält inte körs när list-attributet är borta. */
-if(testApp()){
+if(/Android/.test(navigator.userAgent)){
   document.documentElement.classList.add('egnalistor');
   let box=null,inp=null,busy=false;
   const fold=s=>s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');

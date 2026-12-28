@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28a',punkter:['Vatten som du lagt till men inte fiskat i än finns nu med när du väljer vattendrag i ett pass.','På Android visas dina vatten, swims och andra förslag i en tydligare lista. Den filtreras medan du skriver, och vatten av en annan fisketyp ligger sist.','Kameran i appen på Android har fått en vågrät hjälplinje. Slå på den med knappen Hjälplinje: den blir grön när telefonen hålls rakt, och trycker du av för tidigt tas bilden så fort den är rak.']},
   {id:'2026-12-27d',punkter:['Kameraknappen är nu vit, så att den inte ser ut som en knapp för filminspelning.']},
   {id:'2026-12-27c',punkter:['<b>Bild på fisken i live-läget:</b> knappen ligger nu överst när du tryckt FISK! och finns även vid varje fisk i listan över händelser, så att du kan ta bilden i efterhand.']},
   {id:'2026-12-27b',punkter:['<b>Kamera i appen på Android:</b> när du tar en bild öppnas kameran nu inne i Metedagboken. Förut kunde telefonen stänga appen medan kameran var öppen, och då försvann bilden. Du kan fortfarande välja bilder ur galleriet.','<b>Rättat:</b> en fisk med bild men utan art, vikt och längd försvann när passet sparades. Nu sparas den.']},
@@ -284,12 +285,9 @@ const hm=s=>{if(!s)return null;const [h,m]=s.split(':').map(Number);return h*60+
    tills användaren flyttat dagboken. fd_movetest låtsas vara på gamla adressen (tester). */
 const NEW_URL='https://metedagboken.se/';
 const oldHost=()=>/\.github\.io$/.test(location.hostname)||!!ls.get('fd_movetest');
-/* Testappen för spårningen (android/spartest): egen dagbok, ingen synk. fd_apptest låtsas vara i den (tester). */
-const testApp=()=>location.hostname==='appassets.androidplatform.net'||!!ls.get('fd_apptest');
-const TESTAPP_SYNK='Synk och Google Foto fungerar inte i testappen.';
 /* Inbyggd webbläsare i en annan app (Messenger, Facebook, Instagram m.fl.). Där stoppar Google inloggningen och
    det som sparas stannar i den appens webbläsare. Ger appens namn eller '' (fd_iabtest låtsas, för tester). */
-function inAppBrowser(){if(testApp())return '';const u=ls.get('fd_iabtest')||navigator.userAgent||'';
+function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
   if(/FB_IAB\/Orca|MessengerForiOS|\bOrca-Android|\bMessenger\b/i.test(u))return 'Messenger';
   if(/FBAN|FBAV|FB_IAB|FBIOS|FB4A/.test(u))return 'Facebook';
   if(/Instagram/.test(u))return 'Instagram';

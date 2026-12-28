@@ -43,8 +43,6 @@ const blobToData=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.re
 async function exportAll(){
   const photos=await getAll('photos');
   const out={app:'fiskedagbok',version:2,exportedAt:new Date().toISOString(),passes:all.filter(p=>!p.sample),photos:await Promise.all(photos.map(async p=>({id:p.id,data:await blobToData(p.blob)})))};
-  /* Testappen kan inte ladda ner filer: den öppnar Androids delameny i stället */
-  if(testApp()){try{const r=await sparCall('share',{namn:`metedagboken-test-${todayStr()}.json`,text:JSON.stringify(out)},30000);if(!r.ok)throw 0}catch{toast('Säkerhetskopian kunde inte skapas')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`metedagboken-${todayStr()}.json`;a.click();ls.set('fd_lastexport',new Date().toISOString());
 }
 async function importAll(file){
@@ -292,7 +290,7 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
   render();
   try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});const cam=ls.get('fd_cam');ls.del('fd_cam');toast(cam?'Telefonen stängde appen medan kameran eller galleriet var öppet. Passet är återställt, men bilden följde inte med.':'Passet du höll på med är återställt',cam?9000:0)}
     else if(livePass()&&ls.get('fd_liveopen')){livePhLost();openLive()}}catch(e){console.error(e)}
-  sparPoll();sparLate().catch(e=>console.error(e));
+  sparReady=true;sparPoll();sparLate().catch(e=>console.error(e));
   try{maybeWelcome(existingUser)}catch{}
   try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}
   try{maybeMoveDlg()}catch(e){console.error(e)}

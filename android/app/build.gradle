@@ -16,8 +16,8 @@ android {
         applicationId 'se.metedagboken.app'   // går aldrig att byta efter första uppladdningen till Google Play
         minSdk 24
         targetSdk 36
-        versionCode 1                         // höjs med 1 för varje paket som laddas upp
-        versionName '1.0'
+        versionCode 2                         // höjs med 1 för varje paket som laddas upp
+        versionName '1.1'
     }
     androidResources { localeFilters = ['sv'] }   // annars följer bibliotekens 80 språk med i butiken
     signingConfigs {
@@ -34,7 +34,7 @@ android {
         release {
             minifyEnabled true
             shrinkResources true
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-spar.pro'
             if (keyDir) signingConfig signingConfigs.upload
         }
     }

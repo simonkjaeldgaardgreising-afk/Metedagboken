@@ -1,4 +1,4 @@
-package se.metedagboken.test;
+package se.metedagboken.app;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -52,15 +52,15 @@ final class SparStore {
                 why == null ? "" : ",\"v\":\"" + why + "\""));
     }
 
-    /** Raderna från och med from, som en JSON-lista */
-    static String read(Context c, String pass, int from) {
+    /** Högst max rader från och med from, som en JSON-lista. Meddelanden till webbläsaren får inte bli för stora. */
+    static String read(Context c, String pass, int from, int max) {
         StringBuilder s = new StringBuilder("[");
         synchronized (LOCK) {
             File f = file(c, pass);
             if (f.exists()) {
                 try (BufferedReader r = new BufferedReader(new InputStreamReader(new FileInputStream(f), StandardCharsets.UTF_8))) {
                     String line;
-                    for (int i = 0; (line = r.readLine()) != null; i++) {
+                    for (int i = 0; (line = r.readLine()) != null && i < from + max; i++) {
                         if (i < from) continue;
                         // En halv rad (telefonen dog mitt i skrivningen) får inte förstöra resten
                         boolean whole = line.startsWith("[") && line.endsWith("]") || line.startsWith("{") && line.endsWith("}");

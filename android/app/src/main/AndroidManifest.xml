@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Trusted Web Activity: visar https://metedagboken.se i helskärm genom telefonens webbläsare.
-     Appen begär inga egna Android-behörigheter. Plats, mikrofon och kamera frågar webbläsaren om, som på webben. -->
+     Behörigheterna gäller bara GPS-spårningen under passet (SparService). Den startas av användaren och syns som en notis
+     hela tiden, så ACCESS_BACKGROUND_LOCATION ("Tillåt alltid") behövs inte. Mikrofon och kamera frågar webbläsaren om. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-feature android:name="android.hardware.location" android:required="false" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
 
     <application
         android:allowBackup="false"
@@ -57,6 +67,19 @@
         </activity>
 
         <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" android:exported="false" />
+
+        <!-- GPS-spårningen under passet -->
+        <activity
+            android:name=".TrackActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <service
+            android:name=".SparService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+        <!-- Webbläsaren lämnar sidans meddelanden till SparBridge genom den här -->
+        <service android:name="androidx.browser.customtabs.PostMessageService" android:exported="true" />
 
         <provider
             android:name="androidx.core.content.FileProvider"

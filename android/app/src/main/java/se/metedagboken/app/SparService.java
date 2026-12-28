@@ -1,4 +1,4 @@
-package se.metedagboken.test;
+package se.metedagboken.app;
 
 import android.annotation.SuppressLint;
 import android.app.Notification;
@@ -185,7 +185,10 @@ public class SparService extends Service implements LocationListener {
     }
 
     private PendingIntent open() {
-        return PendingIntent.getActivity(this, 0, new Intent(this, MainActivity.class), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        // Samma intent som ikonen på hemskärmen: tar fram appen som den är i stället för att starta om sidan
+        Intent i = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setClass(this, LauncherActivity.class)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED);
+        return PendingIntent.getActivity(this, 0, i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }
 
     private void refreshNote() { getSystemService(NotificationManager.class).notify(1, note()); }

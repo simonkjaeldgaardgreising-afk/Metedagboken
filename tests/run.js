@@ -2564,8 +2564,7 @@ const scenarios = {
       // Telefonen rakt upp, vriden v grader medurs: riktningen uppåt i telefonens axlar är (-sin v, cos v)
       window.__luta = v => { const r = Math.PI / 180, u = [-Math.sin(v * r), Math.cos(v * r)], be = Math.asin(u[1]) / r, c1 = Math.cos(be * r); window.dispatchEvent(new DeviceOrientationEvent('deviceorientation', { alpha: 0, beta: be, gamma: c1 < 1e-6 ? 0 : Math.asin(Math.max(-1, Math.min(1, -u[0] / c1))) / r })); }; });
     const open = async () => { await page.click('#newBtn'); await W(300); await page.click('#eAddCatch'); await W(200); await page.click('#catches label:has([data-photo-in])'); await page.click('[data-c=live]'); await page.waitForSelector('[data-c=shot]:not([disabled])'); };
-    await mock(); await open(); check('syns inte i vanliga appen', !(await page.$('.camline')));
-    await page.evaluate(() => localStorage.setItem('fd_apptest', '1')); await page.reload(); await W(1200); await mock(); await open();
+    await mock(); await open(); check('avstängd från början', await page.isHidden('.camline') && await page.isVisible('[data-c=lin]')); await page.click('[data-c=lin]'); check('går att slå på', await page.isVisible('.camline'));
     const T = () => page.textContent('.camlvl'), luta = v => page.evaluate(v => __luta(v), v), rak = () => page.evaluate(() => document.querySelector('.camline').classList.contains('rak') && document.querySelector('.camshut').classList.contains('rak'));
     const ang = () => page.evaluate(() => Math.round(parseFloat(document.querySelector('.camline').style.getPropertyValue('--t'))));
     const shot = async n => { if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/' + n + '.png' }); };
@@ -2703,7 +2702,7 @@ const scenarios = {
       window.MdbSpar = { postMessage(m) { const q = JSON.parse(m); S.cmds.push(q.cmd); if (S.tyst) return; let a = {}; const st = () => ({ pa: !!S.on, pass: S.on, batteri: 80, varfor: S.varfor || null });
         if (q.cmd === 'start') { if (S.fel) a = { fel: S.fel }; else { S.on = q.pass; S.raw[q.pass] = S.raw[q.pass] || []; a = st(); } }
         else if (q.cmd === 'stop') { S.on = null; a = st(); } else if (q.cmd === 'read') a = { rader: (S.raw[q.pass] || []).slice(q.fran) };
-        else if (q.cmd === 'drop') delete S.raw[q.pass]; else if (q.cmd === 'share') S.delat = JSON.parse(q.text); else a = st();
+        else if (q.cmd === 'drop') delete S.raw[q.pass]; else a = st();
         keep(); setTimeout(() => this.onmessage({ data: JSON.stringify({ ...a, id: q.id }) }), 5); } }; };
     await ctx.addInitScript(bridge); await page.evaluate(bridge);
     const M = 1 / 111320;   // en meter i latitud
@@ -2745,7 +2744,7 @@ const scenarios = {
     check('tidslinjen har alla delar och fisken', await page.evaluate(() => { const t = document.querySelector('.spartl').textContent; return ['Nacken', 'Stopp', 'Stenen', 'Havsöring'].every(x => t.includes(x)); }));
     ans = 'Nya nacken'; await page.click('[data-sparswim]'); await W(500);
     check('stopp blir ett swim', await page.evaluate(id => { const q = passes.find(x => x.id === id); return swimPos('Spårån', 'Nya nacken') && passSpots(q).join() === 'Nacken,Nya nacken,Stenen'; }, p.id));
-    await page.click('#sparShare'); await W(200); check('mätfilen delas', await page.evaluate(() => __spar.delat.rader.length > 300));
+    { const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#sparShare')]); check('mätfilen laddas ner', JSON.parse(fs.readFileSync(await dl.path(), 'utf8')).rader.length > 300); }
     await page.click('#sparDel'); await W(500);
     check('spåret kan tas bort, passet finns kvar', await page.evaluate(id => { const q = passes.find(x => x.id === id); return q && !q.track && q.moves.length === 2 && !__spar.raw[id]; }, p.id) && !(await page.$('#sparView')));
     // Telefonen svarar inte när passet avslutas: spåret hämtas nästa gång
@@ -2763,26 +2762,34 @@ const scenarios = {
     const r2 = await page.evaluate(M => { const L = [], S = 1e12, at = min => S + min * 6e4; for (let i = 0; i < 30; i++) L.push([S + i * 1e4, 56 + 400 * M, 14, 5]); const v = [...L, { e: 'vila', t: at(5), b: 70 }, [at(95), 56 + 403 * M, 14, 6]];
       return [v, v.filter(x => !x.e)].map(x => sparPack(x, 'Spårån').seg.map(s => s.k + Math.round((s.b - s.a) / 6e4)).join()); }, M);
     check('vilande telefon räknas som kvar, annars glapp', r2[0] === 'swim95' && r2[1] === 'swim5,glapp90', r2);
-    // Testappen är en WebView, men ska inte be användaren öppna Chrome. Synken går inte där och säkerhetskopian går via delamenyn.
-    await page.evaluate(() => { localStorage.setItem('fd_iabtest', 'Mozilla/5.0 (Linux; Android 16; SM-S921B; wv) Chrome/143'); sessionStorage.removeItem('fd_iabseen'); });
-    await page.reload(); await W(1500); check('vanlig WebView får rutan Öppna i Chrome', await page.evaluate(() => document.querySelector('#iabDlg').open));
-    await page.evaluate(() => { localStorage.setItem('fd_apptest', '1'); sessionStorage.removeItem('fd_iabseen'); });
-    await page.reload(); await W(1500); check('testappen får den inte', await page.evaluate(() => !document.querySelector('#iabDlg').open));
-    await page.evaluate(() => loginAndSync()); await page.evaluate(() => exportAll()); await W(200);
-    check('testappen: synk förklaras och kopian delas', await page.evaluate(() => document.body.textContent.includes(TESTAPP_SYNK) && __spar.delat.app === 'fiskedagbok' && __spar.delat.passes.length > 0));
+    // Riktiga Android-appen: kanalen kommer från webbläsaren som ett meddelande med en port
+    { const { ctx: c2, page: p2 } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } }); p2.on('dialog', d => d.accept());
+      await p2.goto(base + '/index.html#androidapp'); await p2.reload(); await W(1200);
+      check('#androidapp städas ur adressen', !p2.url().includes('#'), p2.url());
+      await p2.click('#liveBtn'); await W(200); await p2.fill('#lsWater', 'Spårån'); await p2.click('#lsGo'); await W(400);
+      check('utan kontakt förklaras det', (await p2.textContent('#sparCard')).includes('ingen kontakt med appen'));
+      const hello = bad => p2.evaluate(bad => { const c = new MessageChannel(); window.__n = 0; window.__got = []; const st = p => ({ pa: !!window.__on, pass: window.__on || null, batteri: 70, varfor: null });
+        c.port2.onmessage = e => { const q = JSON.parse(e.data); __got.push(q.cmd || 'hej'); if (!q.id) return; let a = st();
+          if (q.cmd === 'start') { window.__on = q.pass; a = st(); } if (q.cmd === 'stop') { window.__on = null; a = st(); }
+          if (q.cmd === 'read') { const t0 = Date.now() - 4e6, R = [...Array(3200)].map((_, i) => [t0 + i * 1000, 56 + i * 1e-6, 14, 5]).slice(q.fran, q.fran + 1500); a = { rader: R, mer: R.length === 1500 }; }
+          c.port2.postMessage(JSON.stringify({ ...a, id: q.id })); };
+        window.dispatchEvent(new MessageEvent('message', { data: '{"metedagboken":"spar"}', origin: bad ? 'https://annan.se' : location.origin, ports: [c.port1] })); }, bad);
+      await hello(true); await W(200); check('annan avsändare släpps inte in', await p2.evaluate(() => !window.MdbSpar));
+      await hello(false); await W(300); check('kontakt med appen', (await p2.textContent('#sparCard')).includes('Följ mina rörelser') && await p2.evaluate(() => __got[0] === 'hej'));
+      await p2.click('#sparGo'); await p2.click('#sparYes'); await W(600);
+      check('spårning startas och långa spår hämtas i delar', await p2.evaluate(() => sparOn(livePass()) && sparRaw.L.length === 3200), await p2.evaluate(() => sparRaw.L.length));
+      check('inga sidfel i appen', !p2.errors.length, p2.errors); await c2.close(); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
-  async 'Förslagslistor i testappen'(b, base) {
-    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { hasTouch: true } });
+  async 'Förslagslistor på Android'(b, base) {
+    const UA = 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36';
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { hasTouch: true, userAgent: UA } });
     page.on('dialog', d => d.accept());
     await page.evaluate(async () => { const n = new Date().toISOString(); const add = async r => { r.id = uid(); r.updatedAt = n; await put('passes', r); all.push(r); };
       await add({ date: '2026-06-01', water: 'Åsnen', spot: 'Udden', target: 'Karp', catches: [] });
       for (const w of ['Mörrumsån', 'Lilla Testdammen', 'Provvattnet']) await add({ kind: 'waterinfo', water: w, src: 'import' });
       await setSwimPos('Åsnen', 'Viken', { lat: 56.6, lon: 14.7 }); refresh(); render(); });
     check('vatten utan pass finns i listan', await page.evaluate(() => ['Mörrumsån', 'Lilla Testdammen', 'Provvattnet', 'Åsnen'].every(w => [...document.querySelector('#waterList').options].some(o => o.value === w))));
-    await page.click('#liveBtn'); await W(200); await page.click('#lsWater');
-    check('vanliga appen behåller webbläsarens lista', !(await page.$('.flista')) && !!(await page.getAttribute('#lsWater', 'list')));
-    await page.evaluate(() => localStorage.setItem('fd_apptest', '1')); await page.reload(); await W(1200);
     await page.click('#liveBtn'); await W(200); check('ingen lista innan man trycker', !(await page.$('.flista')));
     const L = () => page.$$eval('.flista [role=option]', o => o.map(x => x.textContent)), shot = async n => { if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/' + n + '.png' }); };
     await page.tap('#lsWater'); await W(100);

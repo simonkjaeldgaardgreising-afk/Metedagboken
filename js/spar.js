@@ -1,5 +1,5 @@
 /* Metedagboken – Spåret: följer dina rörelser under passet med telefonens GPS (bara i Android-appen).
-   Mätningen görs av Android-appen, även med låst skärm (android/spartest, SparService). Den här filen hämtar mätpunkterna,
+   Mätningen görs av Android-appen, även med låst skärm (android/app, SparService). Den här filen hämtar mätpunkterna,
    känner av vilka sparade swims du varit vid och visar tidslinjen och kartan. Laddas efter js/live.js.
    I vanliga webbläsare finns ingen brygga (window.MdbSpar) och då syns inget av det här, utom spår som redan är sparade.
 
@@ -19,6 +19,17 @@ const SPAR={
 /* ---------- bryggan till Android-appen ---------- */
 const sparWait=new Map();let sparN=0;
 const sparNative=()=>window.MdbSpar||null;
+/* Android-appen (1.1 och senare) startar sidan med #androidapp och öppnar sedan en kanal hit (SparBridge.java). */
+if(location.hash==='#androidapp'){try{sessionStorage.setItem('fd_androidapp','1')}catch{}
+  try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}}
+const sparApp=()=>{try{return !!sessionStorage.getItem('fd_androidapp')}catch{return false}};
+window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];
+  if(!port||e.origin!==location.origin&&!e.origin.startsWith('android-app://')||!String(e.data).includes('"metedagboken":"spar"'))return;
+  const n={postMessage:m=>port.postMessage(m),onmessage:null};window.MdbSpar=n;
+  port.onmessage=m=>{if(String(m.data).includes('"metedagboken":"spar"'))port.postMessage('{"hej":1}');else n.onmessage?.({data:m.data})};
+  port.postMessage('{"hej":1}');sparErr='';
+  if(sparReady){sparRedraw();sparPoll();sparLate().catch(x=>console.error(x))}});
+let sparReady=false; // sätts i start.js när dagboken är inläst
 function sparCall(cmd,args={},ms=5000){const n=sparNative();if(!n)return Promise.reject(new Error('Spårning finns bara i Android-appen'));
   if(!n.onmessage)n.onmessage=e=>{let a=null;try{a=JSON.parse(e.data)}catch{}const w=a&&sparWait.get(a.id);if(w){sparWait.delete(a.id);clearTimeout(w.t);w.ok(a)}};
   return new Promise((ok,no)=>{const id=++sparN,t=ms?setTimeout(()=>{sparWait.delete(id);no(new Error('Telefonen svarade inte'))},ms):0;
@@ -124,8 +135,8 @@ function sparNej(p,e){const id=e.id.slice(1);p.moves=(p.moves||[]).filter(m=>m.i
 
 /* ---------- under passet ---------- */
 let sparRaw={id:null,L:[]},sparSt=null,sparBusy=false,sparErr='';
-async function sparFetch(id){if(sparRaw.id!==id)sparRaw={id,L:[]};const box=sparRaw,a=await sparCall('read',{pass:id,fran:box.L.length});
-  if(a.rader?.length)box.L=[...box.L,...a.rader];return box.L}
+async function sparFetch(id){if(sparRaw.id!==id)sparRaw={id,L:[]};const box=sparRaw;let a;
+  do{a=await sparCall('read',{pass:id,fran:box.L.length});if(a.rader?.length)box.L=[...box.L,...a.rader]}while(a.mer&&a.rader?.length);return box.L}
 const sparOn=p=>!!(p&&sparSt&&sparSt.pa&&sparSt.pass===p.id);
 async function sparPoll(){
   const p=livePass();if(!sparNative()||!p||sparBusy)return;sparBusy=true;
@@ -138,8 +149,9 @@ async function sparPoll(){
 let sparNow=null;
 /* Live-rutan ritas bara om när inget håller på att fyllas i */
 function sparRedraw(){if($('#liveSheet').hidden)return;if(liveFish||liveInput||liveRodPick||liveRec||liveLost||liveSeen)sparCardUI();else drawLive()}
-const sparCard=p=>sparNative()||p.track?.live?`<div class="sparcard" id="sparCard">${sparCardHtml(p)}</div>`:'';
+const sparCard=p=>sparNative()||sparApp()||p.track?.live?`<div class="sparcard" id="sparCard">${sparCardHtml(p)}</div>`:'';
 function sparCardHtml(p){
+  if(!sparNative())return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">Får ingen kontakt med appen än. Vänta några sekunder. Hjälper inte det: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.</span></div></div>`;
   const r=sparNow&&sparRaw.id===p.id?sparNow:null,last=r?.P[r.P.length-1];
   if(sparOn(p)){const s=r?.seg[r.seg.length-1],off=[...(r?.ev||[])].reverse().find(e=>e.e==='platsav'||e.e==='platspa')?.e==='platsav';
     return `<div class="sparhd"><span class="spardot${off?' off':''}"></span><div><b>${off?'Platsen är avstängd i telefonen':'Följer dina rörelser'}</b><br><span class="sub">${off?'Slå på Plats i telefonen, så fortsätter mätningen.':last?`${distTxt(r.dist)} · ${s?.k==='swim'?`vid ${esc(s.spot)} sedan ${sparHm(s.a)}`:s?.k==='stopp'?`stilla sedan ${sparHm(s.a)}`:`senaste position ${sparHm(last.t)} (±${last.acc} m)`}`:'Väntar på första positionen …'}</span></div></div>
@@ -221,7 +233,7 @@ function openSpar(p,live){
     <div class="sparscrub">${sparBar(p)}<input type="range" id="sparT" min="${a}" max="${b}" step="1000" value="${b}" aria-label="Tid"><p id="sparTx" class="sub"></p></div>
     ${sparRows(p,live)}
     <p class="sub">Tiderna är när telefonen mätte dig inom ${SPAR.inM} m från swimmets nål. GPS:en kan visa några meter fel, mer under träd.</p>
-    ${live?'':`<div class="row">${sparNative()&&k.done&&!p.sample?'<button type="button" class="btn small" id="sparShare">Dela mätfilen</button>':''}<button type="button" class="btn small" id="sparDel">Ta bort spåret</button></div>`}</div>`;
+    ${live?'':`<div class="row">${sparNative()&&k.done&&!p.sample?'<button type="button" class="btn small" id="sparShare">Ladda ner mätfilen</button>':''}<button type="button" class="btn small" id="sparDel">Ta bort spåret</button></div>`}</div>`;
   document.body.append(d);let m=null,dot=null;
   const close=()=>{const x=m;m=null;try{x&&rmMap(x)}catch{}d.close();d.remove()};
   d.querySelector('.dlgx').onclick=close;d.addEventListener('cancel',e=>{e.preventDefault();close()});
@@ -251,7 +263,7 @@ function openSpar(p,live){
     if(findSwim(q.water,nm)?.lat!=null&&!confirm(`${nm} finns redan. Flytta nålen hit?`))return;
     await setSwimPos(q.water,nm,{lat:s.lat,lon:s.lon});q.track.seg[+x.dataset.sparswim]={k:'swim',spot:nm,a:s.a,b:s.b,dist:0};sparMoves(q,q.track.seg);await savePassRec(q);
     toast(nm+' är sparat');close();sparView(q.id)});
-  if($('#sparShare'))$('#sparShare').onclick=async()=>{try{const a=await sparCall('read',{pass:p.id,fran:0});await sparCall('share',{namn:`spar-${sparDay(k.t0)}.json`,text:JSON.stringify({pass:{vatten:p.water,start:p.start,slut:p.end},swims:sparSwims(p.water),rader:a.rader})})}catch(e){toast(e.message)}};
+  if($('#sparShare'))$('#sparShare').onclick=async()=>{try{const L=await sparFetch(p.id);const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify({pass:{vatten:p.water,start:p.start,slut:p.end},swims:sparSwims(p.water),rader:L})],{type:'application/json'}));l.download=`spar-${sparDay(k.t0)}.json`;l.click()}catch(e){toast(e.message)}};
   if($('#sparDel'))$('#sparDel').onclick=async()=>{if(!confirm('Ta bort spåret? Passet, fiskarna och swimmen finns kvar.'))return;const q=passes.find(y=>y.id===p.id);if(!q)return;
     delete q.track;await savePassRec(q);if(sparNative())sparCall('drop',{pass:q.id}).catch(()=>{});close();sparView(q.id,true);toast('Spåret är borttaget')};
 }
