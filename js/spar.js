@@ -25,13 +25,16 @@ const sparNative=()=>window.MdbSpar||null;
  if(m){try{sessionStorage.setItem('fd_androidapp',m[1]||'1')}catch{}
   try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}}}
 const sparAppV=()=>{try{return sessionStorage.getItem('fd_androidapp')||''}catch{return ''}},sparApp=()=>!!sparAppV();
-const SPAR_ORIGIN=/^android-app:\/\/[^/]+\/se\.metedagboken\.app\/?$/;
-window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];if(!port||!SPAR_ORIGIN.test(e.origin))return;
+/* Avsändaren är sidans egen värd med android-app:// (Chrome klipper bort paketnamnet). Chrome har redan kontrollerat i assetlinks.json att appen får använda den. */
+const SPAR_ORIGIN='android-app://'+location.hostname;
+window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];if(!port)return;
+  if(e.origin!==SPAR_ORIGIN&&!e.origin.startsWith(SPAR_ORIGIN+'/')){sparAvvisad=e.origin||'okänd';if(sparReady)sparRedraw();return}
   port.onmessage=m=>sparIn(m.data);   // svaret kan komma i en nyare kanal än frågan
   window.MdbSpar={postMessage:m=>port.postMessage(m),onmessage:e=>sparIn(e.data)};
   port.postMessage('{"hej":1}');sparErr='';
   if(sparReady){sparRedraw();sparPoll();sparLate().catch(x=>console.error(x))}});
 const sparSamsung=/SamsungBrowser/.test(navigator.userAgent);   // Android-appen före 1.2 öppnades i telefonens standardwebbläsare
+let sparAvvisad=''; // syns i rutan, för felsökning
 let sparReady=false; // sätts i start.js när dagboken är inläst
 function sparIn(data){let a=null;try{a=JSON.parse(data)}catch{}const w=a&&sparWait.get(a.id);if(w){sparWait.delete(a.id);clearTimeout(w.t);w.ok(a)}}
 function sparCall(cmd,args={},ms=5000){const n=sparNative();if(!n)return Promise.reject(new Error('Spårning finns bara i Android-appen'));
@@ -157,7 +160,7 @@ function sparRedraw(){if($('#liveSheet').hidden)return;if(liveFish||liveInput||l
 const sparCard=p=>sparNative()||sparApp()||p.track?.live?`<div class="sparcard" id="sparCard">${sparCardHtml(p)}</div>`:'';
 function sparCardHtml(p){
   if(!sparNative()){const old=!sparAppV().includes('.');
-    return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">${old?`Den här versionen av Android-appen får ingen kontakt med GPS:en. Installera 1.3 ovanpå, stäng appen helt och öppna den igen.${sparSamsung?' Synka först: den nya öppnas i Chrome i stället för Samsung Internet, så du loggar in på synken där.':''}`:sparSamsung?'Spårningen fungerar bara när appen öppnas i Chrome. Installera eller slå på Chrome i telefonen och öppna appen igen.':'Söker kontakt med appen. Tar det mer än en halv minut: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.'}</span></div></div>
+    return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">${old?`Den här versionen av Android-appen får ingen kontakt med GPS:en. Installera 1.3 ovanpå, stäng appen helt och öppna den igen.${sparSamsung?' Synka först: den nya öppnas i Chrome i stället för Samsung Internet, så du loggar in på synken där.':''}`:sparSamsung?'Spårningen fungerar bara när appen öppnas i Chrome. Installera eller slå på Chrome i telefonen och öppna appen igen.':'Söker kontakt med appen. Tar det mer än en halv minut: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.'}${sparAvvisad?` (Avvisad avsändare: ${esc(sparAvvisad)})`:''}</span></div></div>
     <div class="row">${old?'<a class="btn small primary" id="sparApk" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner 1.3</a>':'<a class="btn small" id="sparInfo" href="intent://felsok#Intent;scheme=metedagboken;package=se.metedagboken.app;end">Visa felsökning</a>'}</div>`}
   const r=sparNow&&sparRaw.id===p.id?sparNow:null,last=r?.P[r.P.length-1];
   if(sparOn(p)){const s=r?.seg[r.seg.length-1],off=[...(r?.ev||[])].reverse().find(e=>e.e==='platsav'||e.e==='platspa')?.e==='platsav';

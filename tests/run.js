@@ -2823,8 +2823,8 @@ const scenarios = {
           if (q.cmd === 'start') { window.__on = q.pass; a = st(); } if (q.cmd === 'stop') { window.__on = null; a = st(); }
           if (q.cmd === 'read') { const t0 = Date.now() - 4e6, R = [...Array(3200)].map((_, i) => [t0 + i * 1000, 56 + i * 1e-6, 14, 5]).slice(q.fran, q.fran + 1500); a = { rader: R, mer: R.length === 1500 }; }
           c.port2.postMessage(JSON.stringify({ ...a, id: q.id })); };
-        window.dispatchEvent(new MessageEvent('message', { data: '', origin: bad || 'android-app://metedagboken.se/se.metedagboken.app', ports: [c.port1] })); }, bad);
-      for (const o of ['https://annan.se', 'android-app://metedagboken.se/com.annan.app', 'android-app://annan.se/x/se.metedagboken.app']) await hello(o); await W(200); check('annan avsändare släpps inte in', await p2.evaluate(() => !window.MdbSpar));
+        window.dispatchEvent(new MessageEvent('message', { data: '', origin: bad || 'android-app://localhost', ports: [c.port1] })); }, bad);
+      for (const o of ['https://annan.se', 'null', 'android-app://annan.se', 'android-app://localhost.annan.se']) await hello(o); await W(200); check('annan avsändare släpps inte in', await p2.evaluate(() => !window.MdbSpar && document.querySelector('#sparCard').textContent.includes('Avvisad avsändare')));
       await hello(false); await W(300); check('kontakt med appen', (await p2.textContent('#sparCard')).includes('Följ mina rörelser') && await p2.evaluate(() => __got[0] === 'hej'));
       await p2.click('#sparGo'); await p2.click('#sparYes'); await W(600);
       await p2.evaluate(() => { window.__sv = sparCall('status'); }); await hello(false); await W(200); check('svar når fram när kanalen byts', await p2.evaluate(() => Promise.race([__sv.then(a => a.batteri === 70), new Promise(r => setTimeout(() => r(false), 500))])));
