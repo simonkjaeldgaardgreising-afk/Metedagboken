@@ -4,7 +4,7 @@ const VERSION = '2026-12-27d';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
-const CORE = ['./', './index.html', './integritet.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/kamera.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json',
+const CORE = ['./', './index.html', './integritet.html', './app.js', './js/bilder-vader.js', './js/lista.js', './js/vatten.js', './js/individer.js', './js/aterfangst.js', './js/fjall.js', './js/fjall-worker.js', './js/statistik.js', './js/live.js', './js/spar.js', './js/kamera.js', './js/formular.js', './js/synk.js', './js/import.js', './js/start.js', './app.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './wrapped.mp3', './storfisk.json',
   // Kartbiblioteket Leaflet 1.9.4 ligger i appen (vendor/leaflet, BSD-licens), så kartan fungerar även när unpkg är nere
   './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './vendor/leaflet/images/layers.png', './vendor/leaflet/images/layers-2x.png',
   './vendor/leaflet/images/marker-icon.png', './vendor/leaflet/images/marker-icon-2x.png', './vendor/leaflet/images/marker-shadow.png'];

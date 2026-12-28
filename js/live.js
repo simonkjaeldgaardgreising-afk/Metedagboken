@@ -192,7 +192,7 @@ function openLive(){
   const sh=$('#liveSheet');sh.hidden=false;document.body.style.overflow='hidden';ls.set('fd_liveopen','1');
   try{navigator.wakeLock?.request('screen').then(w=>{wakeLock=w}).catch(()=>{})}catch{}
   clearInterval(liveTimer);liveTimer=setInterval(()=>{if(!sh.hidden){const e=$('#liveElapsed');if(e)e.textContent=elapsedTxt(livePass())}liveBtnUI()},30000);
-  drawLive();
+  drawLive();sparPoll();
 }
 function closeLive(){liveMsg='';if(liveRec)recStop(true);if(audioNow){audioNow.el.pause();audioNow=null}ls.del('fd_liveopen');$('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render()}
 const elapsedTxt=p=>{if(!p)return '';const m=Math.max(0,Math.round((Date.now()-new Date(p.live.started).getTime())/60000));return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};
@@ -237,6 +237,7 @@ function drawLive(){
     <div class="livecnt"><span><b>${cnt('fish')}</b> fisk</span><span><b>${cnt('run')}</b> runs</span><span><b>${cnt('lost')}</b> tappade</span></div>
     <p class="livemsg" id="liveMsg" role="status"${liveMsg?'':' hidden'}>${esc(liveMsg)}</p>
     ${(p.rods||[]).length?`<div class="rodstrip">${p.rods.map(r=>{const n=ev.filter(e=>e.rod===r.id&&['fish','run','lost'].includes(e.type)).length,s=curSet(r);return `<button type="button" class="rodchip" data-rodedit="${esc(r.id)}"><b>${esc(r.name)}</b><span>${setTxt(s)||'Tryck för att fylla i'}</span>${n?`<em>${n} ⚡</em>`:''}</button>`}).join('')}<button type="button" class="rodchip add" data-rodedit="">+ Spö</button></div>`:''}
+    ${sparCard(p)}
     ${liveRodPick?`<div class="livefish"><h3>${EV[liveRodPick][0]} ${EV[liveRodPick][1]}: vilket spö?</h3><div class="rodpick">${p.rods.map(r=>`<button type="button" class="lbtn" data-rodpick="${esc(r.id)}">${esc(r.name)}<small>${setTxt(curSet(r))}</small></button>`).join('')}</div>
       <div class="lfrow"><button type="button" class="btn big" id="rpCancel">Avbryt</button><button type="button" class="btn big" data-rodpick="">Vet inte</button></div></div>`
     :fc?`<div class="livefish"><h3>🐟 Fisk kl ${esc(fc.time)}</h3>
@@ -276,13 +277,13 @@ function drawLive(){
       ${prefs.seen?'<button type="button" class="lbtn" data-ev="seen"><span>👀</span>Sedd fisk</button>':''}
       ${recSupported()?'<button type="button" class="lbtn" id="recBtn"><span>🎙️</span>Röstanteckning</button>':''}</div>`}
     <details class="liverecent"${p.events&&p.events.length?'':' open'}><summary>Vädret senaste dagarna</summary><div id="liveRecent"></div></details>
-    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.type==='seen'&&seenTxt(e)?': '+esc(seenTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}${e.pos?' 📍':''}</span>${audioBtn(e)}${c?`<label class="btn small" for="lfPh" data-ph="fish" data-fish="${esc(c.id)}" title="Ta bild på fisken">📷${cPhotos(c).length?' '+cPhotos(c).length:''}</label><button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
+    <div class="livelog">${ev.slice().reverse().map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.type==='seen'&&seenTxt(e)?': '+esc(seenTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.gps?' (GPS)':''}${e.audio?' (röst)':''}${e.pos?' 📍':''}</span>${audioBtn(e)}${c?`<label class="btn small" for="lfPh" data-ph="fish" data-fish="${esc(c.id)}" title="Ta bild på fisken">📷${cPhotos(c).length?' '+cPhotos(c).length:''}</label><button type="button" class="btn small" data-lfedit="${esc(c.id)}">Ändra</button>`:''}<button type="button" class="btn small ghost" data-lrm="${esc(e.id)}" aria-label="Ta bort">✕</button></div>`}).join('')||'<p class="sub">Inga händelser än. Tryck på en knapp när något händer.</p>'}</div>
     <div class="liveends"><button type="button" class="btn livecancel" id="liveCancel">✕ Avbryt pass</button><button type="button" class="btn liveend" id="liveEnd">■ Avsluta pass</button></div>`;
   $('#liveMin').onclick=closeLive;$('#liveNav').onclick=()=>openNav(p.water);
   if($('#recBtn'))$('#recBtn').onclick=recStart;
   if($('#recStop'))$('#recStop').onclick=()=>recStop(true);
   if($('#recCancel'))$('#recCancel').onclick=()=>recStop(false);
-  bindAudio(sh,p);
+  bindAudio(sh,p);sparBind();
   showRecent($('#liveRecent'),p.water,p.spot);
   sh.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>{const t=b.dataset.ev;
     if(t==='mask'){const last=masks.filter(m=>m.water===p.water&&sameSpot(m,p)).sort((a,b)=>mkey(b).localeCompare(mkey(a)))[0];liveEvent('mask');openQuickMask(last||{kind:'mask',water:p.water,spot:p.spot,lat:p.lat,lon:p.lon,items:[]});return}
@@ -329,11 +330,11 @@ function drawLive(){
   liveFcSave=fcSave;sh.querySelectorAll('[data-ph]').forEach(b=>b.onclick=()=>livePhOpen(b.dataset.fish||null));
   sh.querySelectorAll('[data-lfedit]').forEach(b=>b.onclick=()=>{liveFish=b.dataset.lfedit;liveInput=null;drawLive()});
   sh.querySelectorAll('[data-lrm]').forEach(b=>b.onclick=async()=>{const q=livePass();const e=q.events.find(x=>x.id===b.dataset.lrm);if(!e)return;
-    if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
+    if(e.catch&&!confirm('Ta bort fisken också?'))return;if(e.audio&&!confirm('Ta bort röstanteckningen?'))return;if(e.type==='move'&&e.gps)sparNej(q,e);q.events=q.events.filter(x=>x.id!==e.id);if(e.audio)del('photos',e.audio).catch(()=>{});if(e.catch){q.catches=q.catches.filter(c=>c.id!==e.catch);if(liveFish===e.catch)liveFish=null}await liveSave(q);drawLive()});
   $('#liveCancel').onclick=async()=>{if(!confirm('Avbryta passet? Passet och allt du har loggat under det tas bort. Mäskningar du sparat finns kvar.'))return;
-    const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;liveSeen=null;ls.del('fd_liveopen');await removePass(q.id);autoSync();
+    const q=livePass();liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;liveSeen=null;ls.del('fd_liveopen');if(q.track)await sparCancel(q.id);await removePass(q.id);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();toast('Passet avbröts')};
-  $('#liveEnd').onclick=async()=>{if(!confirm('Avsluta passet?'))return;await livePhSave;const q=livePass();const now=hhmm();
+  $('#liveEnd').onclick=async()=>{if(!confirm('Avsluta passet?'))return;await livePhSave;const q=livePass();await sparFinish(q);const now=hhmm();
     q.end=now;if(todayStr()>q.date)q.dateEnd=todayStr();delete q.live;liveFish=null;liveInput=null;liveRodPick=null;liveLost=null;liveSeen=null;ls.del('fd_liveopen');await liveSave(q);autoSync();
     $('#liveSheet').hidden=true;document.body.style.overflow='';clearInterval(liveTimer);try{wakeLock?.release()}catch{}wakeLock=null;liveBtnUI();render();
     openEdit(q);toast('Kontrollera passet och tryck Spara, så hämtas vädret')};
@@ -883,4 +884,4 @@ function bindSfrIdag(){document.querySelectorAll('[data-sfrgo]').forEach(b=>b.on
 /* Händelser i passvyn */
 function eventsHtml(p){const ev=p.events||[];if(!ev.length)return '';const cnt=t=>ev.filter(e=>e.type===t).length;
   return `<h3 style="font-size:24px;margin-top:20px">Händelser</h3><p class="sub" style="margin:0 0 6px">${[['fish','fisk'],['run','runs'],['lost','tappade'],['seen','sedda']].filter(([t])=>t!=='seen'||cnt(t)).map(([t,l])=>cnt(t)+' '+l).join(' · ')}</p>
-  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.type==='seen'&&seenTxt(e)?': '+esc(seenTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.audio?' (röst)':''}</span>${audioBtn(e)}</div>`}).join('')}</div>`}
+  <div class="evlist">${ev.map(e=>{const c=e.catch&&(p.catches||[]).find(x=>x.id===e.catch);return `<div class="lev"><span class="lt">${p.dateEnd&&p.dateEnd>p.date&&e.date?esc(dayLbl(e.date))+' ':''}${esc(e.time)}</span><span>${EV[e.type][0]} ${EV[e.type][1]}${e.rod&&e.type!=='rod'&&rodName(p,e.rod)?' · '+esc(rodName(p,e.rod)):''}${c?': '+catchTxt(c):''}${e.type==='lost'&&lostTxt(e)?': '+esc(lostTxt(e)):''}${e.type==='seen'&&seenTxt(e)?': '+esc(seenTxt(e)):''}${e.note?' – '+esc(e.note):''}${e.gps?' (GPS)':''}${e.audio?' (röst)':''}</span>${audioBtn(e)}</div>`}).join('')}</div>`}

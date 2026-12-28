@@ -1,0 +1,66 @@
+// TESTAPP för GPS-spårningen. Publiceras aldrig. Installeras bredvid den vanliga appen (eget paketnamn) och har en egen,
+// tom dagbok. Appens filer ligger i paketet, så varken main eller metedagboken.se berörs.
+plugins {
+    id 'com.android.application'
+}
+
+// Egen testnyckel, utanför repot. MDB_TESTNYCKEL pekar på en jks-fil (lösenord och alias: spartest).
+// Samma nyckel måste användas varje gång, annars måste testappen avinstalleras (och tappar sina pass) före uppdatering.
+def keyFile = System.getenv('MDB_TESTNYCKEL')
+
+android {
+    namespace 'se.metedagboken.test'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'se.metedagboken.test'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName 'test 1'
+    }
+    androidResources { localeFilters = ['sv'] }
+    signingConfigs {
+        if (keyFile) {
+            test {
+                storeFile file(keyFile)
+                storePassword 'spartest'
+                keyAlias 'spartest'
+                keyPassword 'spartest'
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            if (keyFile) signingConfig signingConfigs.test
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // Ikonerna delas med den riktiga appen
+    sourceSets.main.res.srcDirs = ['src/main/res', '../app/src/main/res']
+}
+
+// Webbappen (dist/, byggd med "npm run build") plus testappens exempelrundor
+def webb = tasks.register('webbfiler', Copy) {
+    def dist = file("$rootDir/../dist")
+    doFirst { if (!new File(dist, 'index.html').exists()) throw new GradleException('Kör "npm run build" först (dist/ saknas).') }
+    from(dist) { exclude '_headers', '.well-known/**' }
+    from('src/main/webb')
+    into layout.buildDirectory.dir('webb/app')
+    filesMatching('index.html') {
+        filter { line -> line.replace('</body>', '<script src="spar-exempel.js"></script></body>') }
+    }
+    filteringCharset = 'UTF-8'
+}
+android.sourceSets.main.assets.srcDir(layout.buildDirectory.dir('webb'))
+tasks.configureEach { if (it.name ==~ /merge.*Assets|.*[lL]int.*/) it.dependsOn(webb) }
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

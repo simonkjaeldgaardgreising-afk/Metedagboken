@@ -19,3 +19,13 @@ Kräver JDK 17+, Gradle 8.13+ och Android SDK (platform 36). Höj `versionCode` 
 
 Resultat: `app/build/outputs/bundle/release/app-release.aab` (till Google Play) och
 `app/build/outputs/apk/release/app-release.apk` (att prova direkt på en telefon).
+
+## Testappen för GPS-spårning (`spartest/`)
+Publiceras aldrig. Paketnamn `se.metedagboken.test`, installeras bredvid den riktiga appen och har en egen, tom dagbok.
+Webbappen byggs in i paketet, så testet rör varken `main` eller metedagboken.se. Google-inloggning fungerar inte i den (WebView).
+Testnyckeln ligger i projektets filer, `android-test/spartest.jks`. Samma nyckel måste användas vid uppdatering.
+
+    npm run build
+    cd android && MDB_TESTNYCKEL=/mnt/project-files/android-test/spartest.jks ANDROID_HOME=/opt/android-sdk gradle :spartest:assembleRelease
+
+`src/main/webb/spar-exempel.js` lägger in två påhittade rundor (märkta exempel) så att tidslinjen går att titta på direkt.

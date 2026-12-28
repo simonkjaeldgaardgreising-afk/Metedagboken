@@ -348,6 +348,7 @@ function openView(id,back,hl){
         ${p.flow?`<p class="sub" style="margin-top:12px">🌊 Vattenföring passdagen: ${esc(flowTxt(p.flow))}${p.flow.stationName||winfo(p.water)?' · SMHI '+esc(p.flow.stationName||winfo(p.water).stationName):''}</p>`:''}
         ${p.sea?`<p class="sub" style="margin-top:${p.flow?4:12}px">🌊 Under passet: ${esc(seaTxt(p.sea))}${p.sea.lmin!=null&&p.sea.lmax-p.sea.lmin>=3?` (${cmS(p.sea.lmin)} till ${cmS(p.sea.lmax)})`:''} · SMHI ${esc(p.sea.stationName||p.sea.tName||'')}</p>`:''}
         ${rodsViewHtml(p)}
+        ${sparHtml(p)}
         ${eventsHtml(p)}
         ${(()=>{const mb=masksBefore(p);return mb.length?`<h3 style="font-size:24px;margin-top:20px">Mäskning före passet</h3><p class="sub" style="margin:2px 0 6px">Totalt ${sumTxt(mb)||'–'}</p><div class="mlinks">${mb.map(m=>`<button class="mlink" data-mask="${esc(m.id)}"><b>${esc(m.date.slice(5).replace('-','/'))}${m.time?' '+esc(m.time):''}</b> ${esc(m.spot||'')} <span>${(m.items||[]).map(itemTxt).join(', ')}</span></button>`).join('')}</div>`:''})()}
         ${p.bait?`<h3 style="font-size:24px;margin-top:20px">Bete och rigg</h3><p>${esc(p.bait)}</p>`:''}
@@ -372,6 +373,7 @@ function openView(id,back,hl){
   if(hl){const row=sh.querySelector(`tr[data-cid="${CSS.escape(hl)}"]`);if(row){row.classList.add('hlrow');setTimeout(()=>row.scrollIntoView({block:'center'}),50)}
     const c=cs.find(x=>x.id===hl),ph=c&&cPhotos(c);if(ph&&ph.length){const g=sh.querySelector('.gallery');if(g){const imgs=[...g.querySelectorAll('img')];const i=imgs.find(im=>im.dataset.photo===ph[0]);if(i)i.classList.add('hlimg')}}}
   bindAudio($('#viewSheet'),p);
+  {const b=sh.querySelector('[data-spar]');if(b)b.onclick=()=>openSpar(p)}
   document.querySelectorAll('#viewSheet [data-cshare]').forEach(b=>b.onclick=e=>{e.stopPropagation();openCatchCard(p.id,b.dataset.cshare)});
   document.querySelectorAll('#viewSheet [data-sfr]').forEach(b=>b.onclick=e=>{e.stopPropagation();openSfr(p.id,b.dataset.sfr,()=>{const c=(p.catches||[]).find(x=>x.id===b.dataset.sfr);const td=b.closest('td');td.querySelector('.sfrok')?.remove();if(c&&c.sfr&&c.sfr.sent)b.insertAdjacentHTML('beforebegin',sfrTag(c));b.textContent=c&&c.sfr&&c.sfr.sent?'Storfiskanmälan':c&&c.sfr&&c.sfr.skip?'Ska inte anmälas':'🏆 Anmäl till Storfiskregistret'})});
   document.querySelectorAll('#viewSheet [data-ivtag]').forEach(b=>b.onclick=e=>{e.stopPropagation();openIndView(b.dataset.ivtag)});

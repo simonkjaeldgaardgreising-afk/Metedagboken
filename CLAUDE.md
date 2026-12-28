@@ -47,6 +47,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/aterfangst.js`: Sök återfångster (fjällmatchning), ruta och sida på fiskbilder. Räknandet sker i `js/fjall-worker.js`, som laddar `js/fjall.js` (SIFT + RANSAC i ren JavaScript, utan beroenden). De två sista laddas inte av `index.html` men ligger i `CORE`.
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
   - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
+  - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Test, inte släppt.
   - `js/kamera.js`: kameran inne i appen på Android. Nya bildfält (`accept="image/*"`) får den automatiskt.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
   - `js/synk.js`: Google, Drive, Dropbox, OneDrive.

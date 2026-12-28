@@ -2667,6 +2667,77 @@ const scenarios = {
     if (process.env.SHOT) { await page.evaluate(() => [...document.querySelectorAll('#stats h2')].find(h => h.textContent === 'Sedda fiskar')?.scrollIntoView()); await W(300); await page.screenshot({ path: process.env.SHOT + '/seen-stats.png' }); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Spårning under passet med GPS'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+    let ans = ''; page.on('dialog', d => d.type() === 'prompt' ? d.accept(ans) : d.accept());
+    check('syns inte utan Android-appen', await page.evaluate(() => { const p = { water: 'x' }; return sparCard(p) === '' && sparHtml(p) === ''; }));
+    // Låtsasbrygga till Android-appen: spåret ligger i __spar och svaren har samma form som MainActivity.handle
+    const bridge = () => { const S = window.__spar = JSON.parse(localStorage.getItem('__spar') || '{"on":null,"raw":{},"fel":null}'); const keep = () => localStorage.setItem('__spar', JSON.stringify(S)); S.keep = keep; S.cmds = [];
+      window.MdbSpar = { postMessage(m) { const q = JSON.parse(m); S.cmds.push(q.cmd); if (S.tyst) return; let a = {}; const st = () => ({ pa: !!S.on, pass: S.on, batteri: 80, varfor: S.varfor || null });
+        if (q.cmd === 'start') { if (S.fel) a = { fel: S.fel }; else { S.on = q.pass; S.raw[q.pass] = S.raw[q.pass] || []; a = st(); } }
+        else if (q.cmd === 'stop') { S.on = null; a = st(); } else if (q.cmd === 'read') a = { rader: (S.raw[q.pass] || []).slice(q.fran) };
+        else if (q.cmd === 'drop') delete S.raw[q.pass]; else if (q.cmd === 'share') S.delat = JSON.parse(q.text); else a = st();
+        keep(); setTimeout(() => this.onmessage({ data: JSON.stringify({ ...a, id: q.id }) }), 5); } }; };
+    await ctx.addInitScript(bridge); await page.evaluate(bridge);
+    const M = 1 / 111320;   // en meter i latitud
+    await page.evaluate(async M => { for (const [n, m] of [['Nacken', 0], ['Stenen', 400], ['Långt bort', 5000]]) await setSwimPos('Spårån', n, { lat: 56 + m * M, lon: 14 }); }, M);
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Spårån'); await page.fill('#lsSpot', 'Nacken'); await page.fill('#lsTarget', 'Havsöring'); await page.click('#lsGo'); await W(500);
+    check('erbjuds i passet', (await page.textContent('#sparCard')).includes('Följ mina rörelser'));
+    await page.click('#sparGo'); const ask = await page.textContent('#sparDlg');
+    check('frågan säger att det mäts med låst skärm och hur man raderar', ask.includes('även när skärmen är låst') && ask.includes('Ta bort spåret'));
+    await page.click('#sparNo'); check('inget startas utan ja', await page.evaluate(() => !__spar.on && !livePass().track));
+    await page.evaluate(() => { __spar.fel = 'nekad'; }); await page.click('#sparGo'); await page.click('#sparYes'); await W(200);
+    check('nekad plats förklaras', (await page.textContent('#sparCard')).includes('telefonens inställningar') && !(await page.evaluate(() => livePass().track)));
+    await page.evaluate(() => { __spar.fel = null; }); await page.click('#sparGo'); await W(200);
+    check('startas', await page.evaluate(() => __spar.on === livePass().id) && (await page.textContent('#sparCard')).includes('Väntar på första positionen'));
+    /* Tidigare i dag: vid Nacken 20 min, förbi en bäck, stopp 15 min på ett nytt ställe, Stenen 20 min. Ett GPS-hopp på vägen. */
+    await page.evaluate(M => { const p = livePass(), id = p.id, L = __spar.raw[id]; let t = Date.now() - 75 * 6e4, m = 0; const d = new Date(t); p.date = localDate(d); p.start = d.toTimeString().slice(0, 5); window.__t0 = t;
+      const add = (min, v) => { for (let i = 0; i < min * 6; i++) { L.push([t, 56 + m * M, 14 + (i % 3) * 2e-5, 6]); t += 1e4; m += v / 6; } };
+      L.push({ e: 'start', t, b: 80 }); add(20, 0); add(4, 50); L.push([t - 5e3, 56.02, 14, 9]); add(15, 0); window.__stopp = t; add(4, 50); window.__sten = t; add(20, 0); }, M);
+    await page.evaluate(() => sparPoll()); await W(500);
+    let p = await page.evaluate(() => structuredClone(livePass()));
+    check('nytt swim läggs in med tiden man kom fram', p.moves?.length === 1 && p.moves[0].spot === 'Stenen' && p.moves[0].gps, p.moves);
+    const diff = await page.evaluate(m => (sparMs(m.date, m.time) - __sten) / 6e4, p.moves[0]);
+    check('tiden stämmer på två minuter när', Math.abs(diff) <= 2, diff);
+    check('syns i live-läget', (await page.textContent('.livehead')).includes('Stenen') && (await page.textContent('.livelog')).includes('Stenen (GPS)') && (await page.textContent('#sparCard')).includes('vid Stenen'));
+    await page.evaluate(() => sparPoll()); await W(200);
+    check('läggs inte in två gånger', await page.evaluate(() => livePass().moves.length === 1 && livePass().events.length === 1));
+    await page.click('.livelog [data-lrm]'); await W(200); await page.evaluate(() => sparPoll()); await W(300);
+    check('borttagen flytt kommer inte tillbaka', await page.evaluate(() => !livePass().moves && !livePass().events.length));
+    await page.evaluate(() => { const p = livePass(); delete p.track.nej; return sparPoll(); }); await W(300);
+    // Halvfärdig inmatning störs inte när telefonen svarar
+    await page.click('[data-ev=fish]'); await W(200); await page.fill('#lfW', '3,1'); await page.evaluate(() => sparPoll()); await W(200);
+    check('ifylld vikt är kvar när spåret uppdateras', (await page.inputValue('#lfW')) === '3,1'); await page.click('#lfDone'); await W(200);
+    await page.click('#sparShow'); await W(200); check('spåret visas under passet', (await page.textContent('#sparView')).includes('Stenen')); await page.click('#sparView .dlgx');
+    await page.click('#liveEnd'); await W(700); await page.click('#eSave'); await W(1000);
+    p = (await idbAll(page, 'passes')).find(x => x.water === 'Spårån' && !x.kind);
+    check('mätningen stoppas och spåret sparas', await page.evaluate(() => !__spar.on) && p.track.done && !p.track.live && p.track.seg.map(s => s.k + (s.spot || '')).join() === 'swimNacken,gang,stopp,gang,swimStenen', p.track.seg);
+    check('GPS-hoppet räknas inte', p.track.dist > 330 && p.track.dist < 480 && p.track.pts.every(x => x[1] < 56.01), p.track.dist);
+    check('spåret är utglesat', p.track.pts.length < 60, p.track.pts.length);
+    await page.evaluate(id => openView(id), p.id); await W(300); await page.click('[data-spar]'); await W(200);
+    check('tidslinjen har alla delar och fisken', await page.evaluate(() => { const t = document.querySelector('.spartl').textContent; return ['Nacken', 'Stopp', 'Stenen', 'Havsöring'].every(x => t.includes(x)); }));
+    ans = 'Nya nacken'; await page.click('[data-sparswim]'); await W(500);
+    check('stopp blir ett swim', await page.evaluate(id => { const q = passes.find(x => x.id === id); return swimPos('Spårån', 'Nya nacken') && passSpots(q).join() === 'Nacken,Nya nacken,Stenen'; }, p.id));
+    await page.click('#sparShare'); await W(200); check('mätfilen delas', await page.evaluate(() => __spar.delat.rader.length > 300));
+    await page.click('#sparDel'); await W(500);
+    check('spåret kan tas bort, passet finns kvar', await page.evaluate(id => { const q = passes.find(x => x.id === id); return q && !q.track && q.moves.length === 2 && !__spar.raw[id]; }, p.id) && !(await page.$('#sparView')));
+    // Telefonen svarar inte när passet avslutas: spåret hämtas nästa gång
+    await page.evaluate(() => closeSheets()); await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Spårån'); await page.click('#lsGo'); await W(400); await page.click('#sparGo'); await W(300);
+    await page.evaluate(() => { const t = Date.now(); for (let i = 0; i < 30; i++) __spar.raw[livePass().id].push([t - 3e5 + i * 1e4, 56, 14, 5]); __spar.keep(); __spar.tyst = true; });
+    await page.click('#liveEnd'); await W(5800); await page.click('#eSave'); await W(800); await page.reload(); await W(1500);
+    check('spåret hämtas vid nästa start', await page.evaluate(() => { const L = passes.filter(x => x.track); return L.length === 1 && L[0].track.done && L[0].track.pts.length > 0 && !__spar.on; }));
+    // Avbrutet pass lämnar inget kvar
+    await page.click('#liveBtn'); await W(200); await page.fill('#lsWater', 'Spårån'); await page.click('#lsGo'); await W(400); await page.click('#sparGo'); await W(300); await page.click('#liveCancel'); await W(500);
+    check('avbrutet pass raderar spåret', await page.evaluate(() => !__spar.on && Object.keys(__spar.raw).length === 1 && !passes.some(x => x.live)));
+    // Bara förbi ett swim räknas inte, och ett glapp blir ett glapp
+    const r = await page.evaluate(M => { const L = []; let t = 1e12, m = -300; for (let i = 0; i < 60; i++) { L.push([t, 56 + m * M, 14, 5]); t += 1e4; m += 12; } t += 40 * 6e4; for (let i = 0; i < 60; i++) { L.push([t, 56 + m * M, 14, 5]); t += 1e4; m += 12; }
+      return sparPack(L, 'Spårån').seg.map(s => s.k + (s.spot || '')).join(); }, M);
+    check('förbipassage och glapp', r === 'gang,glapp,gang', r);
+    const r2 = await page.evaluate(M => { const L = [], S = 1e12, at = min => S + min * 6e4; for (let i = 0; i < 30; i++) L.push([S + i * 1e4, 56 + 400 * M, 14, 5]); const v = [...L, { e: 'vila', t: at(5), b: 70 }, [at(95), 56 + 403 * M, 14, 6]];
+      return [v, v.filter(x => !x.e)].map(x => sparPack(x, 'Spårån').seg.map(s => s.k + Math.round((s.b - s.a) / 6e4)).join()); }, M);
+    check('vilande telefon räknas som kvar, annars glapp', r2[0] === 'swim95' && r2[1] === 'swim5,glapp90', r2);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Live-läge under passet'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
     page.on('dialog', d => d.accept());
