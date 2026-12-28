@@ -27,13 +27,14 @@ import android.os.SystemClock;
 /**
  * Följer telefonens position under ett pass, även med låst skärm. Startas bara av användaren och visar en notis hela tiden.
  *
- * Rör man sig mäts positionen var tionde sekund. Har man varit kvar inom ungefär 25 meter i tre minuter vilar mätningen:
- * då tas en position var tredje minut, och telefonens rörelsesensor (som nästan inte drar någon ström) väcker den tidigare.
+ * Rör man sig mäts positionen var tionde sekund. Har man varit kvar inom ungefär 25 meter i tio minuter vilar mätningen:
+ * då tas en position var trettionde sekund, och telefonens rörelsesensor väcker den tidigare om den hinner. Med tre minuter
+ * mellan positionerna (test 1–4) saknades ofta den första minuten när man gick vidare, och vägen blev ett rakt streck.
  */
 public class SparService extends Service implements LocationListener {
     static final String START = "start", STOP = "stopp";
     static final String CHANNEL = "spar";
-    private static final long MOVE_MS = 10_000, REST_MS = 180_000, REST_NO_SENSOR_MS = 60_000, STILL_MS = 180_000;
+    private static final long MOVE_MS = 10_000, REST_MS = 30_000, STILL_MS = 600_000;
     private static final float STILL_M = 25;
     private static final int LOW_BATTERY = 15;
 
@@ -100,8 +101,8 @@ public class SparService extends Service implements LocationListener {
     private void rest() {
         rest = true;
         SparStore.event(this, pass, "vila", null);
-        boolean sensor = motion != null && sm.requestTriggerSensor(onMotion, motion);
-        listen(sensor ? REST_MS : REST_NO_SENSOR_MS);
+        if (motion != null) sm.requestTriggerSensor(onMotion, motion);
+        listen(REST_MS);
         if (wake.isHeld()) wake.release();
     }
 
