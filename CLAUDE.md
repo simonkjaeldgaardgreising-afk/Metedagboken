@@ -72,6 +72,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 
 ## Läget nu
 - Version 2026-12-28j. Detaljer i `FUNKTIONER.md`.
+- Testappen ligger på test.metedagboken.se (Cloudflare, worker `metedagboken-test`, bygger bara grenen `test`, låst till ägaren; bara `/.well-known/assetlinks.json` är öppen).
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar
