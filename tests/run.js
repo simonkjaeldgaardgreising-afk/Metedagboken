@@ -2575,6 +2575,17 @@ const scenarios = {
     } finally { fs.writeFileSync(SWF, orig); }
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Android-appen i Samsung Internet'(b, base) {
+    const ua = s => `Mozilla/5.0 (Linux; Android 16; SM-S931B) AppleWebKit/537.36 (KHTML, like Gecko) ${s}Chrome/136.0.0.0 Mobile Safari/537.36`;
+    for (const sam of [true, false]) {
+      const { ctx, page } = await newApp(b, base, null, { viewport: { width: 360, height: 780 }, ctx: { userAgent: ua(sam ? 'SamsungBrowser/29.0 ' : '') } });
+      await page.goto(base + '/#androidapp'); await page.reload(); await W(800); const n = sam ? 'Samsung' : 'Chrome';
+      await page.evaluate(async () => { const p = { id: 'lv', date: todayStr(), start: '10:00', water: 'Testsjön', live: true, events: [], catches: [], updatedAt: new Date().toISOString() }; await put('passes', p); passes.push(p); openLive(); }); await W(500);
+      const t = await page.textContent('#sparCard'); if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + '/sam-' + n + '.png' });
+      check(n + ': rätt besked i rutan', sam ? t.includes('Samsung Internet') && await page.isVisible('#sparApk') : t.includes('Får ingen kontakt') && !(await page.$('#sparApk')), t);
+      check(n + ': rätt besked vid Installera som app', (await page.textContent('#installInfo')).includes('Samsung Internet') === sam);
+      check(n + ': inga sidfel', !page.errors.length, page.errors); await ctx.close(); }
+  },
   async 'Installera på Android och iPhone'(b, base) {
     const UA = { and: 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36', ios: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' };
     const errs = [];

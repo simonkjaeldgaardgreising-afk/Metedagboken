@@ -24,4 +24,6 @@ Resultat: `app/build/outputs/bundle/release/app-release.aab` (till Google Play) 
 Sidan och appen pratar med varandra med webbläsarens postMessage (`SparBridge.java`, `js/spar.js`). Det kräver Chrome 115 eller nyare
 och relationen `use_as_origin` i `assetlinks.json`. Adressen startar med `#androidapp`, så att sidan vet att spårning borde finnas.
 `TrackActivity` frågar om tillstånd och startar `SparService`, som mäter även med låst skärm och skriver till fil (`SparStore`).
+Från 1.2 öppnas sidan alltid i Chrome när den finns (`LauncherActivity`), inte i telefonens standardwebbläsare. I Samsung Internet
+fick sidan ingen kontakt med appen (Simons telefon, 2026-12-28).
 Testappen som användes före 1.1 (`spartest/`) är borttagen, den finns i git-historiken (3b66a8c).

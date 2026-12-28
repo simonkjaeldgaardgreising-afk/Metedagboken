@@ -175,7 +175,7 @@ const instOs=/Android/.test(navigator.userAgent)?'and':/iphone|ipad|ipod/i.test(
   instOn=()=>matchMedia('(display-mode: standalone)').matches||!!navigator.standalone;
 const INST_HOW={
   and:()=>`<h3>Android</h3>${instOs==='and'?'<p><a class="btn primary" id="apkLink" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner Android-appen</a></p>':'<p>Öppna <b>metedagboken.se</b> i Chrome på telefonen, gå hit till Synk &amp; backup och tryck Android. Då laddas appen ner direkt i telefonen.</p>'}
-    <ol class="steps"><li>Synka eller exportera dagboken först, så att du har en kopia.</li><li>Ladda ner appen och öppna filen. Android frågar om du tillåter appar från webbläsaren, eftersom appen inte finns i Google Play än.</li><li>Öppna Metedagboken från hemskärmen och kontrollera att dina pass finns där. Appen använder dagboken i Chrome. Har du använt en annan webbläsare loggar du in på synken i appen, så hämtas passen.</li><li>Hade du redan en ikon för Metedagboken kan du ta bort den nu. Rensa inte webbplatsdata om telefonen frågar, för där ligger dagboken.</li></ol>`,
+    <ol class="steps"><li>Synka eller exportera dagboken först, så att du har en kopia.</li><li>Ladda ner appen och öppna filen. Android frågar om du tillåter appar från webbläsaren, eftersom appen inte finns i Google Play än.</li><li>Öppna Metedagboken från hemskärmen och kontrollera att dina pass finns där. Appen använder dagboken i Chrome. Har du använt en annan webbläsare, till exempel Samsung Internet, loggar du in på synken i appen, så hämtas passen.</li><li>Hade du redan en ikon för Metedagboken kan du ta bort den nu. Rensa inte webbplatsdata om telefonen frågar, för där ligger dagboken.</li></ol>`,
   ios:()=>`<h3>iPhone</h3><p>${instOs==='ios'?'':'Gör så här på telefonen. '}På iPhone finns ingen fil att ladda ner, utan sidan läggs på hemskärmen och fungerar som en app.</p>
     <ol class="steps"><li>Öppna <b>metedagboken.se</b> i Safari.</li><li>Tryck på dela-knappen (fyrkanten med en pil uppåt).</li><li>Välj <b>Lägg till på hemskärmen</b> och tryck Lägg till.</li><li>Öppna Metedagboken från hemskärmen och logga in på synken där, så hämtas dina pass.</li></ol>`};
 function instShow(k){const h=$('#instHow'),same=!h.hidden&&h.dataset.k===k;h.hidden=same;h.dataset.k=k;if(!same)h.innerHTML=INST_HOW[k]();
@@ -185,7 +185,7 @@ if(instOs)$(instOs==='and'?'#instAnd':'#instIos').classList.add('primary');
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(instOs)return;installEvt=e;$('#installBtn').hidden=false});
 window.addEventListener('appinstalled',()=>{installEvt=null;$('#installBtn').hidden=true;$('#installInfo').textContent='Installerad. Öppna Metedagboken från hemskärmen eller startmenyn.'});
 $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice}catch{}installEvt=null;$('#installBtn').hidden=true};
-$('#installInfo').textContent=sparApp()?'Du använder redan Android-appen.':instOn()?instOs==='and'?'Du använder den gamla webbvarianten. Tryck Android för att byta till den nya appen, med GPS-spårning under passet.':'Du använder redan den installerade appen.':'Välj din telefon.';
+$('#installInfo').textContent=sparApp()?sparSamsung?'Du använder Android-appen, men i Samsung Internet. Synka och tryck sedan Android för att hämta den nya versionen, som öppnas i Chrome.':'Du använder redan Android-appen.':instOn()?instOs==='and'?'Du använder den gamla webbvarianten. Tryck Android för att byta till den nya appen, med GPS-spårning under passet.':'Du använder redan den installerade appen.':'Välj din telefon.';
 
 /* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
 {
@@ -193,7 +193,7 @@ $('#installInfo').textContent=sparApp()?'Du använder redan Android-appen.':inst
   const ua=navigator.userAgent;
   const dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':/Mac OS/.test(ua)?'Mac':'Annan enhet';
   const br=/Edg\//.test(ua)?'Edge':/SamsungBrowser/.test(ua)?'Samsung Internet':/CriOS|Chrome\//.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'okänd webbläsare';
-  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
+  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${sparApp()?' · Android-appen':matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
   $('#fbCopy').onclick=async()=>{try{await navigator.clipboard.writeText(info());toast('Kopierat: '+info())}catch{toast(info())}};
 }
 

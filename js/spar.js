@@ -29,6 +29,7 @@ window.addEventListener('message',e=>{const port=e.ports&&e.ports[0];
   port.onmessage=m=>{if(String(m.data).includes('"metedagboken":"spar"'))port.postMessage('{"hej":1}');else n.onmessage?.({data:m.data})};
   port.postMessage('{"hej":1}');sparErr='';
   if(sparReady){sparRedraw();sparPoll();sparLate().catch(x=>console.error(x))}});
+const sparSamsung=/SamsungBrowser/.test(navigator.userAgent);   // Android-appen före 1.2 öppnades i telefonens standardwebbläsare
 let sparReady=false; // sätts i start.js när dagboken är inläst
 function sparCall(cmd,args={},ms=5000){const n=sparNative();if(!n)return Promise.reject(new Error('Spårning finns bara i Android-appen'));
   if(!n.onmessage)n.onmessage=e=>{let a=null;try{a=JSON.parse(e.data)}catch{}const w=a&&sparWait.get(a.id);if(w){sparWait.delete(a.id);clearTimeout(w.t);w.ok(a)}};
@@ -151,6 +152,8 @@ let sparNow=null;
 function sparRedraw(){if($('#liveSheet').hidden)return;if(liveFish||liveInput||liveRodPick||liveRec||liveLost||liveSeen)sparCardUI();else drawLive()}
 const sparCard=p=>sparNative()||sparApp()||p.track?.live?`<div class="sparcard" id="sparCard">${sparCardHtml(p)}</div>`:'';
 function sparCardHtml(p){
+  if(!sparNative()&&sparSamsung)return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">Appen öppnades i Samsung Internet, och där går spårningen inte att använda. Synka först dagboken. Installera sedan den nya Android-appen (1.2), som alltid öppnas i Chrome, och logga in på synken där.</span></div></div>
+    <div class="row"><a class="btn small primary" id="sparApk" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner 1.2</a></div>`;
   if(!sparNative())return `<div class="sparhd"><span aria-hidden="true">🛰️</span><div><b>GPS-spårning</b><br><span class="sub">Får ingen kontakt med appen än. Vänta några sekunder. Hjälper inte det: stäng appen helt och öppna den igen, och se till att Chrome är uppdaterad.</span></div></div>`;
   const r=sparNow&&sparRaw.id===p.id?sparNow:null,last=r?.P[r.P.length-1];
   if(sparOn(p)){const s=r?.seg[r.seg.length-1],off=[...(r?.ev||[])].reverse().find(e=>e.e==='platsav'||e.e==='platspa')?.e==='platsav';

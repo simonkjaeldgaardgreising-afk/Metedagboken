@@ -1265,7 +1265,7 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .envgal figure.isthumb figcaption::before{content:'★ I listan · '}
 /* Spåret: rörelserna under passet (js/spar.js) */
 .sparcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:grid;gap:8px}.sparcard .row{margin:0}
-.sparhd{display:flex;gap:10px;align-items:center;font-size:16px;line-height:1.3}
+.sparhd{display:flex;gap:10px;align-items:center;font-size:16px;line-height:1.3}.sparhd>span:first-child{flex:none}
 .spardot{flex:0 0 12px;height:12px;border-radius:50%;background:var(--reed);box-shadow:0 0 0 4px color-mix(in srgb,var(--reed) 25%,transparent)}.spardot.off{background:var(--mute);box-shadow:none}
 .sparbox{display:grid;gap:6px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 12px 12px;cursor:pointer;margin-top:6px}
 .sparlink{color:var(--lake2);font-weight:600}.sparends{display:flex;justify-content:space-between;color:var(--mute);font-size:13px}
