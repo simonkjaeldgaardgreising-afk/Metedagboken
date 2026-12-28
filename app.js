@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28r',punkter:['Ny ikon och ny färdig kategori i Tacklebox: <b>Plastimitationer</b>. Ikonen <b>Wobbler</b> är omritad.']},
   {id:'2026-12-28q',punkter:['Ikonerna <b>Jigg</b> och <b>Genomlöpare</b> är omritade.']},
   {id:'2026-12-28p',punkter:['Ikonerna <b>Spinnerbait</b> och <b>Krok</b> är omritade, och kroken på <b>Fluga</b> har fått ögat vinklat nedåt.']},
   {id:'2026-12-28o',punkter:['Ikonerna <b>Jerkbait</b> och <b>Ytbete</b> är omritade. Ytbetet är nu en popper med fjäderkrok.']},
