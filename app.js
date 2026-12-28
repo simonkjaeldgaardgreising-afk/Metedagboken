@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28n',punkter:['Ikonen <b>Popup</b> visar nu kulan på kroken, och <b>Partiklar</b> är en blandning av majs, tigernötter och paranötter. <b>Maggot</b> och <b>Mask</b> har fått rätt form, <b>Spinnare</b> och <b>Skeddrag</b> är nya, och trekrokarna på alla beten ser ut som riktiga trekrokar.']},
   {id:'2026-12-28m',punkter:['<b>Nya ikoner i Tacklebox:</b> hårrigg, popup-rigg, zig-rigg, popup, wafter och maggot är omritade och mer lika verkligheten. Majs är nu <b>Fodermajs</b> och <b>Burkmajs</b>, och nöt är <b>Tigernöt</b> och <b>Paranöt</b>.']},
   {id:'2026-12-28l',punkter:['Ikonerna <b>Popup-rigg</b> och <b>Jigg</b> i Tacklebox är omritade, så att kroken pekar åt rätt håll.']},
   {id:'2026-12-28k',punkter:['<b>Se var kastet landar:</b> varje swim under <b>Vattendrag</b> har knappen <b>🎯 Kastvy</b>. Lägg in ett foto från swimmet och tryck ut två eller tre landmärken i bilden och på kartan. Sedan siktar du i bilden, väljer antal wraps och ser på kartan var kastet landar, med avståndslinjer i båda. På prov.']},
