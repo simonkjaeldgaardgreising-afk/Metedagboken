@@ -848,7 +848,7 @@ function openPos(c,p,done,o={}){
     posMap.on('click',e=>{pos={lat:+e.latlng.lat.toFixed(6),lon:+e.latlng.lng.toFixed(6)};show()});
     setTimeout(()=>posMap&&posMap.invalidateSize&&posMap.invalidateSize(),60)}
   else{$('#posMap').hidden=true;$('#posHelp').textContent='Vattnet har ingen position ännu, så kartan kan inte visas. Klistra in koordinater eller hämta en punkt från en GPX-fil.'}
-  if($('#posGps'))$('#posGps').onclick=async()=>{try{const g=await gpsPos();pos={lat:g.lat,lon:g.lon};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()}catch(e){toast(e.message)}};
+  if($('#posGps'))$('#posGps').onclick=async()=>{const b=$('#posGps'),t=b.textContent;b.disabled=true;b.textContent='Hämtar position…';try{const g=await gpsPos();if(!b.isConnected)return;pos={lat:g.lat,lon:g.lon};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()}catch(e){toast(e.message)}finally{b.disabled=false;b.textContent=t}};
   $('#posUse').onclick=()=>{const r=parseCoords($('#posIn').value);if(!r){toast('Kunde inte läsa koordinaterna');return}pos={lat:+r.lat.toFixed(6),lon:+r.lon.toFixed(6)};if(posMap)posMap.setView([pos.lat,pos.lon],17);show()};
   $('#posGpx').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;wpts=parseGpx(await f.text());
     if(!wpts.length){toast('Hittade inga punkter i filen');return}

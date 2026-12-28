@@ -537,7 +537,7 @@ function openSwimEdit(w,name){
   </form>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack(()=>{sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null});
-  $('#eGeo').onclick=()=>navigator.geolocation?.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000});
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';for(const f of files){const info=await exifInfo(f);if(info&&info.lat!=null&&!$('#e_lat').value){setPos(info.lat,info.lon,true);toast('Positionen hämtades från bilden')}await addBlob(await shrink(f))}renderPhotos()};
@@ -613,7 +613,7 @@ function openWaterPos(w){
   </fieldset></div>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack();
-  $('#eGeo').onclick=()=>navigator.geolocation?.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'));
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#posSave').onclick=async()=>{

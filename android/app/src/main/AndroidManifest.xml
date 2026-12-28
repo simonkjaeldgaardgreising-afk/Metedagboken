@@ -87,6 +87,20 @@
                 <data android:scheme="metedagboken" android:host="felsok" />
             </intent-filter>
         </activity>
+        <!-- Sidans egen positionering (Min position) går genom appen -->
+        <service
+            android:name=".DelegationService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.support.customtabs.trusted.TRUSTED_WEB_ACTIVITY_SERVICE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+        <activity
+            android:name="com.google.androidbrowserhelper.locationdelegation.PermissionRequestActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
         <service
             android:name=".SparService"
             android:exported="false"

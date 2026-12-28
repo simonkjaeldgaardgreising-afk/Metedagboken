@@ -27,4 +27,5 @@ Adressen startar med `#androidapp-<version>` (`launch_url` i `strings.xml`, höj
 `TrackActivity` frågar om tillstånd och startar `SparService`, som mäter även med låst skärm och skriver till fil (`SparStore`).
 Från 1.2 öppnas sidan alltid i Chrome när den finns (`LauncherActivity`), inte i telefonens standardwebbläsare. I Samsung Internet
 fick sidan ingen kontakt med appen (Simons telefon, 2026-12-28).
+Appen har behörighet för plats, så Chrome hämtar även sidans egen position (`navigator.geolocation`) genom appen: `DelegationService` (från 1.4).
 Testappen som användes före 1.1 (`spartest/`) är borttagen, den finns i git-historiken (3b66a8c).

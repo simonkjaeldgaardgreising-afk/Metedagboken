@@ -15,6 +15,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 ## Arbetssätt
 - Gör ändringen, testa, höj versionen, uppdatera ändringsloggen och pusha direkt till `main`. Ägaren laddar inte längre upp filer för hand.
 - Ta en sak i taget och kontrollera efteråt att inget annat gått sönder.
+- Ägarens regel (2026-12-28): en testapp ska vara exakt likadan som den skarpa i grunden (samma kod, samma bygge, båda via Chrome). Prova aldrig något i en app som är byggd på ett annat sätt. Testappen är inte uppsatt än.
 - Bygg inga nya funktioner utan ägarens klartecken. Idéer sparas i listan längre ner.
 - **Lägg aldrig exportfiler, säkerhetskopior eller personlig data i repot** (se `.gitignore`).
 - Ingen data som bygger på antaganden eller uppskattningar (till exempel beräknad vattentemperatur). Bara uppmätt eller officiell data.
@@ -67,7 +68,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-28f på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28i på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar

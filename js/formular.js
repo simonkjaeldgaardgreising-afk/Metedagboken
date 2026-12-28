@@ -270,7 +270,7 @@ function openMaskEdit(src,copy,fresh){
   $('#eForm').onsubmit=e=>{e.preventDefault();saveMask()};
   $('#eSave').onclick=saveMask;
   $('#e_water').onchange=()=>{const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=[...masks,...passes].filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}else{const q=wiPos(w);if(q)setPos(q.lat,q.lon,true,'auto')}};
-  $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eAddItem').onclick=()=>{maskCollect();const lastU=p.items[p.items.length-1]?.unit||'kg';p.items.push({id:uid(),bait:'',amount:null,unit:lastU});renderItems();const r=document.querySelectorAll('.itemrow');r[r.length-1]?.querySelector('input')?.focus()};
@@ -495,7 +495,7 @@ function openEdit(src,opt={}){
     $('#e_date').addEventListener('change',sync);['pointerdown','focus'].forEach(t=>de.addEventListener(t,()=>{const d=$('#e_date').value;if(d&&(!de.value||de.value<d))de.value=d}))}
   ['e_date','e_dateEnd'].forEach(i=>$('#'+i).addEventListener('change',()=>{collect();renderCatches();renderLost();renderSeen()}));
   $('#e_water').onchange=()=>{const pv=passes.filter(x=>x.water===$('#e_water').value.trim()).sort((a,b)=>b.date.localeCompare(a.date))[0];if(pv&&!$('#e_target').value)$('#e_target').value=pv.target||'';const w=$('#e_water').value.trim();if($('#e_lat').value)return;const prev=passes.filter(x=>x.water===w&&x.lat!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(prev){setPos(prev.lat,prev.lon,true,'auto');if(!$('#e_spot').value)$('#e_spot').value=prev.spot||''}else{const q=wiPos(w);if(q)setPos(q.lat,q.lon,true,'auto')}};
-  $('#eGeo').onclick=()=>{if(!navigator.geolocation)return toast('Positionering stöds inte här');navigator.geolocation.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000})};
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#eWx').onclick=()=>doWeather(true);

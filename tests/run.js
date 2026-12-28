@@ -2577,7 +2577,7 @@ const scenarios = {
   },
   async 'Android-appen i Samsung Internet'(b, base) {
     const ua = s => `Mozilla/5.0 (Linux; Android 16; SM-S931B) AppleWebKit/537.36 (KHTML, like Gecko) ${s}Chrome/136.0.0.0 Mobile Safari/537.36`;
-    for (const [n, sam, hash, want, apk] of [['1.2 i Samsung', true, '#androidapp', 'Synka först', true], ['1.2 i Chrome', false, '#androidapp', 'Installera 1.3 ovanpå', true], ['1.3 utan Chrome', true, '#androidapp-1.3', 'slå på Chrome', false], ['1.3 i Chrome', false, '#androidapp-1.3', 'Söker kontakt', false]]) {
+    for (const [n, sam, hash, want, apk] of [['1.2 i Samsung', true, '#androidapp', 'Synka först', true], ['1.2 i Chrome', false, '#androidapp', 'Installera 1.4 ovanpå', true], ['1.3 utan Chrome', true, '#androidapp-1.3', 'slå på Chrome', false], ['1.3 i Chrome', false, '#androidapp-1.3', 'Söker kontakt', false]]) {
       const { ctx, page } = await newApp(b, base, null, { viewport: { width: 360, height: 780 }, ctx: { userAgent: ua(sam ? 'SamsungBrowser/29.0 ' : '') } });
       await page.goto(base + '/' + hash); await page.reload(); await W(800);
       await page.evaluate(async () => { const p = { id: 'lv', date: todayStr(), start: '10:00', water: 'Testsjön', live: true, events: [], catches: [], updatedAt: new Date().toISOString() }; await put('passes', p); passes.push(p); openLive(); }); await W(500);
@@ -2585,6 +2585,22 @@ const scenarios = {
       check(n + ': rätt besked i rutan', t.includes(want) && !!(await page.$('#sparApk')) === apk && !!(await page.$('#sparInfo')) === !apk, t);
       check(n + ': rätt besked vid Installera som app', (await page.textContent('#installInfo')).includes('Samsung Internet') === sam);
       check(n + ': inga sidfel', !page.errors.length, page.errors); await ctx.close(); }
+  },
+  async 'Min position utan svar'(b, base) {
+    for (const v of ['1.3', '1.4']) {
+      const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 } });
+      await page.goto(base + '/#androidapp-' + v); await page.reload(); await W(800);
+      await page.evaluate(() => { navigator.geolocation.getCurrentPosition = (ok, no) => { window.__ok = ok; window.__no = no; }; const s = window.setTimeout; window.setTimeout = (f, ms, ...a) => s(f, ms >= 6000 ? ms / 20 : ms, ...a); });
+      await page.evaluate(() => { openPos({}, { water: 'X' }, () => {}, { title: 'Var?', what: '', gps: true, noSwim: true }); }); await W(300);
+      await page.click('#posGps'); check(v + ': knappen visar att den söker', (await page.textContent('#posGps')) === 'Hämtar position…');
+      await page.waitForFunction(() => document.querySelector('#posGps').textContent.includes('Min position'), null, { timeout: 5000 }).catch(() => {});
+      const t = await page.evaluate(() => [...document.querySelectorAll('.toast')].map(x => x.textContent).join());
+      check(v + ': säger varför', t.includes(v === '1.3' ? 'Installera 1.4' : 'Telefonen svarar inte'), t);
+      await page.click('#posGps'); await page.evaluate(() => __ok({ coords: { latitude: 57.1, longitude: 14.2, accuracy: 8 } })); await W(200);
+      check(v + ': svaret används', (await page.textContent('dialog[open]')).includes('57.1') || (await page.inputValue('#posIn')).includes('57.1'));
+      await page.click('#posGps'); await page.evaluate(() => __no({ code: 1 })); await W(100);
+      const n = await page.evaluate(() => [...document.querySelectorAll('.toast')].map(x => x.textContent).join()); check(v + ': nekad plats förklaras', n.includes(v === '1.3' ? 'Installera 1.4' : 'Tillåt Plats'), n);
+      check(v + ': inga sidfel', !page.errors.length, page.errors); await ctx.close(); }
   },
   async 'Installera på Android och iPhone'(b, base) {
     const UA = { and: 'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36', ios: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' };

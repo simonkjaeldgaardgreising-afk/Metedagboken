@@ -383,9 +383,12 @@ function lastRods(water,spot){
   const p=L.find(x=>normS(x.spot)===normS(spot))||L[0];if(!p)return null;
   return {mode:p.mode||'',rods:p.rods.map(r=>{const s=curSet(r),n={id:uid()};for(const k of RODSET_KEYS)if(s[k]!=null&&s[k]!=='')n[k]=structuredClone(s[k]);return {id:uid(),name:r.name,sets:[n]}})}}
 /* Telefonens position, avrundad till cirka en decimeter. */
+/* I Android-appen före 1.4 får sidan ingen position alls, och då kommer inte heller något fel från webbläsaren. */
 function gpsPos(){return new Promise((res,rej)=>{if(!navigator.geolocation)return rej(new Error('Positionering stöds inte här'));
+  const old=sparApp()&&!(parseFloat(sparAppV())>=1.4),fel='Den här versionen av Android-appen kan inte hämta din position. Installera 1.4 under Synk & backup → Android.';
+  setTimeout(()=>rej(new Error(old?fel:'Telefonen svarar inte med någon position. Kontrollera att Plats är på och försök igen.')),old?6000:40000);
   navigator.geolocation.getCurrentPosition(g=>res({lat:+g.coords.latitude.toFixed(6),lon:+g.coords.longitude.toFixed(6),acc:Math.round(g.coords.accuracy||0)||undefined,gps:true}),
-    ()=>rej(new Error('Kunde inte hämta position')),{enableHighAccuracy:true,timeout:15000,maximumAge:5000})})}
+    e=>rej(new Error(old?fel:e?.code===1?'Metedagboken får inte använda din position. Tillåt Plats i telefonens inställningar.':'Kunde inte hämta position')),{enableHighAccuracy:true,timeout:15000,maximumAge:5000})})}
 const posAcc=pos=>pos&&pos.acc?` (±${pos.acc} m)`:'';
 /* Fyll i fiskens uppgifter från spöt som låg ute när den togs. Skriver bara över tomma fält. */
 function fillFromRod(c,p){const r=rodById(p,c.rod);if(!r)return;const s=setAt(r,p,c.date,c.time);
