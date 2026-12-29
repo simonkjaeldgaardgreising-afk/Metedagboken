@@ -61,14 +61,16 @@ function campStatus(c){
 }
 function campResult(c){
   const ps=passes.filter(p=>!p.pbOnly&&normS(p.water)===normS(c.water)&&(!c.spot||!p.spot||normS(p.spot)===normS(c.spot)));
+  const nT=p=>(p.catches||[]).filter(x=>isTarget(x,c.target)).reduce((s,x)=>s+cnt(x),0);   // bara målarten om kampanjen har en
   const inC=ps.filter(p=>p.date>=c.start&&p.date<=addDays(c.end,3));
   const out=ps.filter(p=>!inC.includes(p));
-  const fpp=L=>L.length?L.reduce((t,p)=>t+nCatch(p),0)/L.length:null;
-  return {n:inC.length,fish:inC.reduce((t,p)=>t+nCatch(p),0),regs:inC.reduce((t,p)=>t+(p.catches||[]).filter(isRegga).length,0),fpp:fpp(inC),fppOther:fpp(out),nOther:out.length};
+  const fpp=L=>L.length?L.reduce((t,p)=>t+nT(p),0)/L.length:null;
+  return {n:inC.length,fish:inC.reduce((t,p)=>t+nT(p),0),regs:inC.reduce((t,p)=>t+(p.catches||[]).filter(x=>isTarget(x,c.target)&&isRegga(x)).length,0),fpp:fpp(inC),fppOther:fpp(out),nOther:out.length};
 }
 function openCampEdit(c){
   const d=$('#mqDlg');const isNew=!c;
   const st=c?structuredClone(c):{id:uid(),kind:'campaign',name:'',water:ui.mWater||'',spot:'',start:todayStr(),end:addDays(todayStr(),10),every:2,items:[{id:uid(),bait:'',amount:null,unit:'kg'}]};
+  {const sl=$('#speciesList');if(sl&&!sl.options.length)sl.innerHTML=[...new Set([...SPECIES,...speciesList()])].map(s=>`<option>${esc(s)}</option>`).join('')}
   st.items=itemsCopy(st.items);if(!st.items.length)st.items=[{id:uid(),bait:'',amount:null,unit:'kg'}];
   fillBaitList();
   const wl=[...new Set([...passes,...masks].map(x=>x.water).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv'));
@@ -80,12 +82,13 @@ function openCampEdit(c){
         <label>Swim<input id="cSpot" list="cSwimList" value="${esc(st.spot||'')}"></label><datalist id="cSwimList"></datalist>
         <label>Första mäskningen<input type="date" id="cStart" value="${st.start}"></label>
         <label>Passet börjar<input type="date" id="cEnd" value="${st.end}"></label>
-        <label>Mäska var<select id="cEvery">${[1,2,3,4,5,7].map(n=>`<option value="${n}"${n===st.every?' selected':''}>${n===1?'dag':n+':e dag'}</option>`).join('')}</select></label></div>
+        <label>Mäska var<select id="cEvery">${[1,2,3,4,5,7].map(n=>`<option value="${n}"${n===st.every?' selected':''}>${n===1?'dag':n+':e dag'}</option>`).join('')}</select></label>
+        <label>Målart (valfritt)<input id="cTarget" list="speciesList" value="${esc(st.target||'')}" placeholder="t.ex. Karp"></label></div>
       <h3 class="wsub">Per tillfälle</h3>${mixChips()}
       <div id="cItems">${itemRowsHtml(st.items)}</div><button type="button" class="btn small" id="cAdd">+ Bete</button>
       <p class="sub" id="cSum"></p>
       <div class="row wbtns">${isNew?'':'<button type="button" class="btn" id="cDel">Ta bort kampanj</button>'}<button type="button" class="btn" id="cCancel">Avbryt</button><button type="button" class="btn primary" id="cSave">Spara</button></div>`;
-    const rd=()=>{st.name=$('#cName').value.trim();st.water=$('#cWater').value.trim();st.spot=$('#cSpot').value.trim();st.start=$('#cStart').value;st.end=$('#cEnd').value;st.every=+$('#cEvery').value;readItemRows($('#cItems'),st.items)};
+    const rd=()=>{st.name=$('#cName').value.trim();st.water=$('#cWater').value.trim();st.spot=$('#cSpot').value.trim();st.target=targetList($('#cTarget').value).join(', ');st.start=$('#cStart').value;st.end=$('#cEnd').value;st.every=+$('#cEvery').value;readItemRows($('#cItems'),st.items)};
     const sum=()=>{rd();const n=st.start&&st.end&&st.end>=st.start?campPlan(st).length:0,kg=kgOf(st.items);$('#cSum').textContent=n?`${n} tillfällen${kg?`, totalt ungefär ${fmt(kg*n,1)} kg`:''}.`:'Kontrollera datumen.'};
     $('#cSwimList').innerHTML=swimNames(st.water).map(x=>`<option value="${esc(x)}">`).join('');
     $('#cWater').onchange=()=>{rd();$('#cSwimList').innerHTML=swimNames(st.water).map(x=>`<option value="${esc(x)}">`).join('')};
@@ -109,14 +112,14 @@ function renderCampaigns(){
   const when=d=>d===todayStr()?'idag':d===addDays(todayStr(),1)?'imorgon':d;
   el.innerHTML=`<div class="camphead"><h2 class="sec" style="margin:0">Mäskningskampanjer</h2><button type="button" class="btn small" id="campNew">+ Ny kampanj</button></div>
     ${act.map(({c,s})=>{const day=Math.min(s.plan.length,s.plan.filter(d=>d<=todayStr()).length);return `<div class="campcard${s.dueNow?' due':''}">
-      <div class="camptop"><div><b>${esc(c.name)}</b><br><span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – passet ${esc(c.end)} · var ${c.every===1?'dag':c.every+':e dag'}</span></div>
+      <div class="camptop"><div><b>${esc(c.name)}</b><br><span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – passet ${esc(c.end)} · var ${c.every===1?'dag':c.every+':e dag'}${c.target?' · målart '+esc(c.target.toLowerCase()):''}</span></div>
         ${s.dueNow?'<span class="duetag">Att mäska idag</span>':s.phase==='kommande'?`<span class="sub">Startar ${esc(when(c.start))}</span>`:s.next?`<span class="sub">Nästa: ${esc(when(s.next))}</span>`:''}</div>
       <div class="cprog"><span style="width:${Math.round(Math.min(1,s.done.length/Math.max(1,s.plan.length))*100)}%"></span></div>
       <div class="sub">${s.done.length} av ${s.plan.length} tillfällen gjorda${s.kg?` · ${fmt(s.kg,1)} kg hittills`:''}${(c.items||[]).length?` · per gång: ${c.items.map(itemTxt).join(', ')}`:''}</div>
       <div class="row" style="margin-top:8px"><button type="button" class="btn small${s.dueNow?' primary':''}" data-cnow="${esc(c.id)}">Mäska nu</button><button type="button" class="btn small" data-cedit="${esc(c.id)}">Ändra</button></div></div>`}).join('')}
     ${!act.length?'<p class="sub" style="margin:4px 0 10px">Planera mäskningen inför ett pass: hur ofta och hur mycket. Appen visar när det är dags och räknar ihop allt.</p>':''}
-    ${old.length?`<details class="campold"><summary>Avslutade kampanjer (${old.length})</summary>${old.map(({c,s})=>{const r=campResult(c);return `<div class="campcard old"><b>${esc(c.name)}</b> <span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – ${esc(c.end)}</span>
-      <div class="sub">${s.done.length} mäskningar${s.kg?`, ${fmt(s.kg,1)} kg`:''} · ${r.n} pass under och direkt efter, ${r.fish} fiskar${r.regs?`, ${r.regs} reggor`:''}${r.fpp!=null&&r.fppOther!=null&&r.nOther>=3?` · ${fmt(r.fpp,1)} fiskar per pass mot ${fmt(r.fppOther,1)} annars`:''}</div>
+    ${old.length?`<details class="campold"><summary>Avslutade kampanjer (${old.length})</summary>${old.map(({c,s})=>{const r=campResult(c);return `<div class="campcard old"><b>${esc(c.name)}</b> <span class="sub">${esc(c.water)}${c.spot?' · '+esc(c.spot):''} · ${esc(c.start)} – ${esc(c.end)}${c.target?' · målart '+esc(c.target.toLowerCase()):''}</span>
+      <div class="sub">${s.done.length} mäskningar${s.kg?`, ${fmt(s.kg,1)} kg`:''} · ${r.n} pass under och direkt efter, ${r.fish} ${targetList(c.target).length?esc(targetList(c.target).join(' och ').toLowerCase()):r.fish===1?'fisk':'fiskar'}${r.regs?`, ${r.regs} reggor`:''}${r.fpp!=null&&r.fppOther!=null&&r.nOther>=3?` · ${fmt(r.fpp,1)} ${c.target?'':'fiskar '}per pass mot ${fmt(r.fppOther,1)} annars`:''}</div>
       <div class="row" style="margin-top:6px"><button type="button" class="btn small" data-cedit="${esc(c.id)}">Ändra</button></div></div>`}).join('')}</details>`:''}`;
   $('#campNew').onclick=()=>openCampEdit(null);
   el.querySelectorAll('[data-cnow]').forEach(b=>b.onclick=()=>{const c=campaigns.find(x=>x.id===b.dataset.cnow);if(c)openQuickMask(null,c)});

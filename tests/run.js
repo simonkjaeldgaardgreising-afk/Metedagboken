@@ -1152,6 +1152,11 @@ const scenarios = {
     check('kampanj utan vatten stoppas', !(await page.textContent('.pllist')).includes('Höstkampanj'));
     await page.fill('#plWater', 'Kampsjön'); await page.click('#plSave'); await W(300);
     { const t = await page.textContent('.pllist'); check('kampanjen räknar passen i vattnet', t.includes('Höstkampanj') && t.includes('2 pass · 1 fisk · största 12,4 kg karp · 20 h, 0,5 fisk/10 h') && (await page.$$('.wplb.pl-kamp')).length === 1, t); }
+    await page.evaluate(async () => { const t = todayStr(); await saveRec({ id: 'kp4', date: addDays(t, -2), start: '06:00', end: '16:00', water: 'Kampsjön', catches: [{ id: 'c4', species: 'Braxen', weight: 14, count: 1 }, { id: 'c5', species: 'Spegelkarp', weight: 8 }] }); refresh(); });
+    await page.click('.plrow:has-text("Höstkampanj") [data-pledit]'); await W(100);
+    check('målart finns bara på kampanj', await page.isVisible('#plTarget') && (await page.selectOption('#plType', 'resa'), !(await page.isVisible('#plTarget'))));
+    await page.selectOption('#plType', 'kamp'); await page.fill('#plTarget', 'Karp'); await page.click('#plSave'); await W(300);
+    { const t = await page.textContent('.plrow:has-text("Höstkampanj")'); check('kampanj med målart räknar bara den', t.includes('Målart: Karp') && t.includes('3 pass · 2 karp · största 12,4 kg karp · 30 h, 0,7 per 10 h · 1 av annan art'), t); }
     check('mäskningskampanj visas som plan', (await page.textContent('.pllist')).includes('Höstmäskning') && (await page.$$('.wplb.pl-mask')).length === 1);
     await page.click('#syncPill'); await W(2500);
     const B = await newApp(b, base, drive, { import: false }); await B.page.click('#syncPill'); await W(2500);
@@ -2170,13 +2175,15 @@ const scenarios = {
     // kampanj
     await page.click('#campNew'); await W(300);
     await page.fill('#cName', 'Udden inför passet'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Udden');
-    await page.fill('#cStart', add(today, -2)); await page.fill('#cEnd', add(today, 6)); await page.selectOption('#cEvery', '2');
+    await page.fill('#cStart', add(today, -2)); await page.fill('#cEnd', add(today, 6)); await page.selectOption('#cEvery', '2'); await page.fill('#cTarget', 'Karp');
     await page.click('#mqBody [data-mix]'); await W(200);
     check('blandning i kampanjen', (await page.inputValue('#cItems .qrow [data-k=bait]')) === 'Tigernötter' && (await page.textContent('#cSum')).includes('5 tillfällen'), await page.textContent('#cSum'));
     await page.click('#cSave'); await W(400);
     check('tidigare mäskningar i swimmet räknas, inget att göra idag', (await page.textContent('#campBox')).includes('2 av 5') && !(await page.textContent('#campBox')).includes('Att mäska idag'), (await page.textContent('#campBox')).slice(0, 200));
     await page.click('[data-cnow]'); await W(300); await page.click('#mqSave'); await W(500);
     const cb = await page.textContent('#campBox');
+    check('mäskningskampanjen visar målarten', cb.includes('målart karp'), cb.slice(0, 200));
+    { const r = await page.evaluate(() => { const c = campaigns.find(x => x.name.startsWith('Udden')), P = passes; passes = [{ id: 'x', date: c.start, water: c.water, spot: c.spot, catches: [{ species: 'Karp' }, { species: 'Braxen', count: 5 }] }]; const a = campResult(c).fish, b = campResult({ ...c, target: '' }).fish; passes = P; return [a, b]; }); check('resultatet räknar bara målarten', r[0] === 1 && r[1] === 6, r); }
     check('kampanjen räknar mäskningen', cb.includes('3 av 5') && cb.includes('10 kg hittills'), cb.slice(0, 200));
     await page.click('#campNew'); await W(300); await page.fill('#cName', 'Viken'); await page.fill('#cWater', 'Kyrkviken'); await page.fill('#cSpot', 'Viken');
     await page.fill('#cStart', today); await page.fill('#cEnd', add(today, 4)); await page.click('#cSave'); await W(400);

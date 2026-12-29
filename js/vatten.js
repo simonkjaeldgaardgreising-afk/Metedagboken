@@ -167,19 +167,22 @@ function bindWheel(D,mode){
    Mäskningskampanjer som inte är avslutade visas också (ändras under Mäskning). Hjulet visar planer som pågår eller ligger inom ett år. */
 const PLANS_ID='settings-plans';
 const PLAN_TYPES={resa:'Resa',tur:'Fisketur',kamp:'Kampanj',mask:'Mäskning',annat:'Annat'};
-/* Kampanj = en längre satsning på ett och samma vatten. Passen i vattnet under perioden räknas ihop (bara egna fiskar). */
+/* Kampanj = en längre satsning på ett och samma vatten. Passen i vattnet under perioden räknas ihop (bara egna fiskar).
+   Med målart (`target`, flera skiljs åt med komma) räknas bara den, övriga fiskar visas för sig. */
+const targetList=t=>(t||'').split(',').map(s=>s.trim()).filter(Boolean);
+const isTarget=(c,t)=>{const L=targetList(t);return !L.length||L.some(s=>spMatch(c.species,s))};
 function campStats(p){if(p.type!=='kamp'||!p.water)return null;const t=todayStr(),to=p.end<t?p.end:t;
   const L=passes.filter(x=>normS(x.water)===normS(p.water)&&x.date>=p.start&&x.date<=p.end&&x.date<=to);
-  let fish=0,best=null,hrs=0,nh=0;
-  L.forEach(x=>{(x.catches||[]).filter(c=>c.species&&!c.angler).forEach(c=>{fish+=c.count>1?c.count:1;if(c.weight!=null&&(!best||c.weight>best.weight))best=c});if(x.start&&x.end){hrs+=passLen(x);nh++}});
-  return {n:L.length,fish,best,hrs,nh,blank:L.filter(x=>!ownCatch(x)).length}}
+  let fish=0,other=0,best=null,hrs=0,nh=0;
+  L.forEach(x=>{(x.catches||[]).filter(c=>c.species&&!c.angler).forEach(c=>{const k=c.count>1?c.count:1;if(!isTarget(c,p.target)){other+=k;return}fish+=k;if(c.weight!=null&&(!best||c.weight>best.weight))best=c});if(x.start&&x.end){hrs+=passLen(x);nh++}});
+  return {n:L.length,fish,other,best,hrs,nh,blank:L.filter(x=>!ownCatch(x)).length}}
 function campTxt(p){const s=campStats(p);if(!s)return '';if(!s.n)return p.start>todayStr()?'':'Inga pass i vattnet ännu';
-  return [`${s.n} pass`,`${s.fish} ${s.fish===1?'fisk':'fiskar'}`,s.best?`största ${fmt(s.best.weight,3)} kg${s.best.species?' '+s.best.species.toLowerCase():''}`:'',s.nh===s.n&&s.hrs?`${fmt(Math.round(s.hrs))} h, ${fmt(Math.round(s.fish/s.hrs*100)/10)} fisk/10 h`:''].filter(Boolean).join(' · ')}
+  return [`${s.n} pass`,targetList(p.target).length?`${s.fish} ${targetList(p.target).join(' och ').toLowerCase()}`:`${s.fish} ${s.fish===1?'fisk':'fiskar'}`,s.best?`största ${fmt(s.best.weight,3)} kg${s.best.species?' '+s.best.species.toLowerCase():''}`:'',s.nh===s.n&&s.hrs?`${fmt(Math.round(s.hrs))} h, ${fmt(Math.round(s.fish/s.hrs*100)/10)} ${targetList(p.target).length?'per':'fisk/'}${targetList(p.target).length?' ':''}10 h`:'',s.other?`${s.other} av annan art`:''].filter(Boolean).join(' · ')}
 const getPlans=()=>(all.find(x=>x.id===PLANS_ID&&!x.deleted)||{plans:[]}).plans||[];
 async function savePlans(plans){const rec={id:PLANS_ID,kind:'settings',plans,updatedAt:new Date().toISOString()};await put('passes',rec);all=all.filter(x=>x.id!==PLANS_ID).concat(rec);refresh();autoSync()}
 function planItems(){const t=todayStr();
   const own=getPlans().map(p=>({...p}));
-  const camp=campaigns.filter(c=>c.start&&c.end&&c.end>=t).map(c=>({id:'camp:'+c.id,camp:true,name:c.name||'Mäskning',type:'mask',start:c.start,end:c.end,water:c.water||'',note:c.spot?'Swim: '+c.spot:''}));
+  const camp=campaigns.filter(c=>c.start&&c.end&&c.end>=t).map(c=>({id:'camp:'+c.id,camp:true,name:c.name||'Mäskning',type:'mask',start:c.start,end:c.end,water:c.water||'',target:c.target||'',note:c.spot?'Swim: '+c.spot:''}));
   return [...own,...camp].sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end))}
 const planLen=p=>Math.round((new Date(p.end+'T12:00:00Z')-new Date(p.start+'T12:00:00Z'))/864e5)+1;
 const planDates=p=>{const f=d=>{const x=new Date(d+'T12:00:00');return x.getDate()+' '+MON[x.getMonth()]},y=p.start.slice(0,4)!==p.end.slice(0,4)||p.start.slice(0,4)!==todayStr().slice(0,4);
@@ -205,21 +208,22 @@ function planSvg(P,c,R0,R1,pt,arc){
   return o+g}
 function plansHtml(D){const all0=planItems(),t=todayStr(),now=all0.filter(p=>p.end>=t),old=getPlans().filter(p=>p.end<t).sort((a,b)=>b.start.localeCompare(a.start));
   const row=(p,i)=>{const top=planStats(p,D).filter(x=>x.top).map(x=>x.s);
-    return `<li class="plrow${i!=null?'':' past'}"${i!=null?` data-plrow="${i}"`:''}><span class="pldot pl-${esc(p.type||'annat')}"></span><div class="plmain"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}${p.camp?' (från Mäskning)':''}</span><br>${esc(planDates(p))}${p.end>=t?` · <span class="plwhen">${planWhen(p)}</span>`:''}${p.water?` · ${esc(p.water)}`:''}${campTxt(p)?`<br><span class="plcamp">${esc(campTxt(p))}</span>`:''}${p.note?`<br><span class="sub">${esc(p.note)}</span>`:''}${p.end>=t&&D&&D.length?`<br><span class="plst">${top.length?`Toppfönster: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter'}</span>`:''}</div>
+    return `<li class="plrow${i!=null?'':' past'}"${i!=null?` data-plrow="${i}"`:''}><span class="pldot pl-${esc(p.type||'annat')}"></span><div class="plmain"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}${p.camp?' (från Mäskning)':''}</span><br>${esc(planDates(p))}${p.end>=t?` · <span class="plwhen">${planWhen(p)}</span>`:''}${p.water?` · ${esc(p.water)}`:''}${p.target?`<br>Målart: <b>${esc(p.target)}</b>`:''}${campTxt(p)?`<br><span class="plcamp">${esc(campTxt(p))}</span>`:''}${p.note?`<br><span class="sub">${esc(p.note)}</span>`:''}${p.end>=t&&D&&D.length?`<br><span class="plst">${top.length?`Toppfönster: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter'}</span>`:''}</div>
       ${p.camp?'':`<span class="row plbtns"><button type="button" class="btn small" data-pledit="${esc(p.id)}">Ändra</button><button type="button" class="btn small ghost" data-pldel="${esc(p.id)}" aria-label="Ta bort ${esc(p.name)}">✕</button></span>`}</li>`};
   return `<div class="plans" id="wPlans"><div class="row pltop"><h3 class="wh3">Mina planer</h3><button type="button" class="btn small primary" id="plNew">+ Ny plan</button></div>
     <div id="plForm"></div>
     ${now.length?`<ul class="pllist">${now.map(p=>row(p,all0.filter(planShown).indexOf(p)<0?null:all0.filter(planShown).indexOf(p))).join('')}</ul>`:'<p class="sub">Lägg in resor, fisketurer, kampanjer på ett vatten eller mäskningsperioder så syns de i hjulet ovanpå din statistik. Mäskningskampanjer kommer med av sig själva.</p>'}
     ${old.length?`<details class="plold"><summary>Tidigare planer (${old.length})</summary><ul class="pllist">${old.map(p=>row(p,null)).join('')}</ul></details>`:''}</div>`}
-function planForm(p){const f=$('#plForm');if(!f)return;const t=todayStr();p=p||{id:uid(),name:'',type:'resa',start:addDays(t,7),end:addDays(t,9),water:'',note:''};
+function planForm(p){const f=$('#plForm');if(!f)return;{const sl=$('#speciesList');if(sl&&!sl.options.length)sl.innerHTML=[...new Set([...SPECIES,...speciesList()])].map(s=>`<option>${esc(s)}</option>`).join('')}const t=todayStr();p=p||{id:uid(),name:'',type:'resa',start:addDays(t,7),end:addDays(t,9),water:'',note:''};
   f.innerHTML=`<div class="rigedit"><div class="cform"><label class="w2">Namn<input id="plName" value="${esc(p.name)}" placeholder="t.ex. Resa till Frankrike"></label>
     <label>Typ<select id="plType">${Object.entries(PLAN_TYPES).map(([k,v])=>`<option value="${k}"${p.type===k?' selected':''}>${v}</option>`).join('')}</select></label>
     <label><span id="plWLbl">${p.type==='kamp'?'Vatten':'Vatten (valfritt)'}</span><input id="plWater" value="${esc(p.water||'')}" list="waterList"></label>
     <label>Från<input type="date" id="plStart" value="${esc(p.start)}"></label><label>Till<input type="date" id="plEnd" value="${esc(p.end)}"></label>
+    <label class="w2" id="plTL"${p.type==='kamp'?'':' hidden'}>Målart (valfritt)<input id="plTarget" value="${esc(p.target||'')}" list="speciesList" placeholder="t.ex. Karp"></label>
     <label class="w2">Anteckning<input id="plNote" value="${esc(p.note||'')}" placeholder="t.ex. boka stuga, mäska varannan dag"></label></div>
     <div class="row wbtns"><button type="button" class="btn" id="plCancel">Avbryt</button><button type="button" class="btn primary" id="plSave">Spara planen</button></div></div>`;
   const s=$('#plStart'),e=$('#plEnd'),isNew=!getPlans().some(x=>x.id===p.id);let gap=planLen(p)-1,touched=false;
-  $('#plType').onchange=()=>{const k=$('#plType').value==='kamp';$('#plWLbl').textContent=k?'Vatten':'Vatten (valfritt)';$('#plName').placeholder=k?'t.ex. Höstkampanj i Sjön':'t.ex. Resa till Frankrike';
+  $('#plType').onchange=()=>{const k=$('#plType').value==='kamp';$('#plWLbl').textContent=k?'Vatten':'Vatten (valfritt)';$('#plTL').hidden=!k;$('#plName').placeholder=k?'t.ex. Höstkampanj i Sjön':'t.ex. Resa till Frankrike';
     if(k&&isNew&&!touched){s.value=t;e.value=addDays(t,89);gap=89}};s.oninput=e.oninput=()=>{touched=true};s.onchange=()=>{touched=true;if(s.value)e.value=addDays(s.value,Math.max(0,gap))};e.onchange=()=>{if(s.value&&e.value&&e.value>=s.value)gap=planLen({start:s.value,end:e.value})-1};
   $('#plName').focus();f.scrollIntoView({block:'nearest'});$('#plCancel').onclick=()=>{f.innerHTML=''};
   $('#plSave').onclick=async()=>{const type=$('#plType').value,start=s.value,end=e.value||start;
@@ -227,6 +231,7 @@ function planForm(p){const f=$('#plForm');if(!f)return;const t=todayStr();p=p||{
     if(planLen({start,end})>366){toast('En plan kan vara högst ett år');return}
     if(type==='kamp'&&!$('#plWater').value.trim()){toast('En kampanj behöver ett vatten');$('#plWater').focus();return}
     const n={id:p.id,name:$('#plName').value.trim()||PLAN_TYPES[type],type,start,end,water:$('#plWater').value.trim(),note:$('#plNote').value.trim()};
+    if(type==='kamp'&&$('#plTarget').value.trim())n.target=targetList($('#plTarget').value).join(', ');
     await savePlans([...getPlans().filter(x=>x.id!==p.id),n]);toast('Planen sparades');renderWheel();$('#wPlans')?.scrollIntoView({block:'nearest'})}}
 function bindPlans(D){const W=$('#wheel');if(!W)return;const P=planItems().filter(planShown);
   const nb=$('#plNew');if(nb)nb.onclick=()=>{const wl=$('#waterList');if(wl&&!wl.options.length)wl.innerHTML=allWaters().map(w=>`<option value="${esc(w)}">`).join('');planForm(null)};
@@ -234,7 +239,7 @@ function bindPlans(D){const W=$('#wheel');if(!W)return;const P=planItems().filte
   W.querySelectorAll('[data-pldel]').forEach(b=>b.onclick=async()=>{const p=getPlans().find(x=>x.id===b.dataset.pldel);if(!p||!confirm(`Ta bort planen ${p.name}?`))return;await savePlans(getPlans().filter(x=>x.id!==p.id));renderWheel()});
   const show=i=>{const p=P[i];if(!p)return;const box=$('#wInfo');if(!box)return;const st=planStats(p,D),top=st.filter(x=>x.top).map(x=>x.s);
     W.querySelectorAll('.wplan.sel,.plrow.sel').forEach(x=>x.classList.remove('sel'));W.querySelectorAll(`[data-wpl="${i}"],[data-plrow="${i}"]`).forEach(x=>x.classList.add('sel'));
-    box.innerHTML=`<div class="winfo"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}</span><br>${esc(planDates(p))} · ${planWhen(p)} · ${planLen(p)} ${planLen(p)===1?'dag':'dagar'}${p.water?`<br>${esc(p.water)}`:''}${campTxt(p)?`<br><b>Hittills:</b> ${esc(campTxt(p))}`:''}${p.note?`<br>${esc(p.note)}`:''}${D&&D.length?`<br>${top.length?`Toppfönster då: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter då'}`:''}${st.filter(x=>x.n).map(x=>`<br>${esc(x.s)}: ${x.h} av ${x.n} pass med ${prefs.wheel==='spec'?'stor fisk':'fångst'} samma tid tidigare år`).join('')}</div>`};
+    box.innerHTML=`<div class="winfo"><b>${esc(p.name)}</b> <span class="sub">${esc(PLAN_TYPES[p.type]||'Annat')}</span><br>${esc(planDates(p))} · ${planWhen(p)} · ${planLen(p)} ${planLen(p)===1?'dag':'dagar'}${p.water?`<br>${esc(p.water)}`:''}${p.target?`<br>Målart: ${esc(p.target)}`:''}${campTxt(p)?`<br><b>Hittills:</b> ${esc(campTxt(p))}`:''}${p.note?`<br>${esc(p.note)}`:''}${D&&D.length?`<br>${top.length?`Toppfönster då: ${top.map(esc).join(', ')}`:'Inget toppfönster för dina arter då'}`:''}${st.filter(x=>x.n).map(x=>`<br>${esc(x.s)}: ${x.h} av ${x.n} pass med ${prefs.wheel==='spec'?'stor fisk':'fångst'} samma tid tidigare år`).join('')}</div>`};
   W.querySelectorAll('.wplb').forEach(x=>{x.onclick=()=>show(+x.dataset.wpl);x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+x.dataset.wpl)}}});
   W.querySelectorAll('[data-plrow]').forEach(x=>x.onclick=e=>{if(!e.target.closest('button'))show(+x.dataset.plrow)})}
 
