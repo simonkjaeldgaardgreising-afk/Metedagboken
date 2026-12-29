@@ -117,8 +117,9 @@ function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).map(
 /* Listan att välja kategori ur: dina kategorier och de färdiga som inte är tillagda än, med menyn man står i först.
    Värdet är alltid kategorins id. En färdig kategori skapas av bcatEnsure() först när den används. */
 const readyRows=r=>[{id:'bcat-'+r[0],name:r[1],icon:r[2]},...(r[3]||[]).map(s=>({id:`bcat-${r[0]}-${s[0]}`,name:s[1],icon:s[2]}))];
-const bcatOptions=(T,sel,first)=>[...TB_MENUS].sort((a,b)=>(b[0]===first)-(a[0]===first)).map(([m,l])=>{
-  const L=[...T.top.filter(c=>bcatMenu(T,c)===m).map(c=>[c,...T.subs(c.id)]),...tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(readyRows)].sort((a,b)=>tbSort(a[0],b[0]));
+/* own = kategorin som ändras i rutan Ny/Ändra kategori: då visas bara huvudkategorierna, utan den själv */
+const bcatOptions=(T,sel,first,own)=>[...TB_MENUS].sort((a,b)=>(b[0]===first)-(a[0]===first)).map(([m,l])=>{
+  const L=[...T.top.filter(c=>bcatMenu(T,c)===m).map(c=>[c,...T.subs(c.id)]),...tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(readyRows)].filter(g=>own==null||g[0].id!==own).map(g=>own==null?g:g.slice(0,1)).sort((a,b)=>tbSort(a[0],b[0]));
   return L.length?`<optgroup label="${l}">${L.flat().map(x=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${L.some(g=>g[0]===x)?'':'– '}${esc(x.name)}</option>`).join('')}</optgroup>`:''}).join('');
 const readyOf=id=>tbReadyLeft().find(r=>readyRows(r).some(x=>x.id===id));
 async function bcatEnsure(id){const r=id&&!bcats().by.has(id)&&readyOf(id);if(r)await tbAddReady(r[0])}
@@ -320,15 +321,17 @@ function openBaitDlg(id,o){
 function openBcatDlg(id,parent){
   const T=bcats(),rec=id&&T.by.get(id),c=rec||{name:'',parent},subs=rec?T.subs(rec.id):[],par=T.parentOf(c),menu=rec?bcatMenu(T,rec):TB_MENUS.some(m=>m[0]===ui.tack)?ui.tack:'mete';let pk;
   const d=tbDlg(rec?'Ändra kategori':parent?'Ny undergrupp':'Ny kategori',`<label class="w2">Namn<input id="bcatName" value="${esc(c.name)}" placeholder="${parent?'t.ex. Popups':'t.ex. Partiklar'}"></label>
-    <label class="w2">Ligger under<select id="bcatPar"${subs.length?' disabled':''}><option value="">Ingen, den är en egen kategori</option>${T.top.filter(x=>x.id!==c.id).map(x=>`<option value="${esc(x.id)}"${par&&par.id===x.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select>${subs.length?'<span class="sub">Kategorin har undergrupper och kan därför inte själv ligga under en annan.</span>':''}</label>
+    <label class="w2">Ligger under<select id="bcatPar"${subs.length?' disabled':''}><option value="">Ingen, den är en egen kategori</option>${bcatOptions(T,par?par.id:parent,par?bcatMenu(T,par):menu,c.id||'')}</select>${subs.length?'<span class="sub">Kategorin har undergrupper och kan därför inte själv ligga under en annan.</span>':''}</label>
     <label class="w2" id="bcatMenuL">Huvudmeny<select id="bcatMenu">${TB_MENUS.map(([k,l])=>`<option value="${k}"${k===menu?' selected':''}>${l}</option>`).join('')}</select></label>`,async()=>{
       const name=$('#bcatName').value.trim().replace(/\s+/g,' '),p=subs.length?'':$('#bcatPar').value;if(!name){toast('Ge kategorin ett namn');return}
-      if((p?T.subs(p):T.top).some(x=>x.id!==c.id&&normB(x.name)===normB(name))){toast('Det finns redan en kategori med det namnet');return}
+      const rp=p&&!T.by.has(p)&&readyOf(p);
+      if((rp?readyRows(rp).slice(1):p?T.subs(p):T.top).some(x=>x.id!==c.id&&normB(x.name)===normB(name))){toast('Det finns redan en kategori med det namnet');return}
+      await bcatEnsure(p);
       await pk.commit(st=>saveRec({...(rec||{}),id:rec?rec.id:uid(),kind:'bcat',name,parent:p,menu:p?'':$('#bcatMenu').value,icon:st.icon,photos:st.photo?[st.photo]:[]}));if(!p)ui.tack=$('#bcatMenu').value;toast('Kategorin sparades');return true},
     rec?{label:'Ta bort',run:async()=>{const ids=new Set([rec.id,...subs.map(x=>x.id)]),to=par?par.id:'',L=all.filter(x=>x.kind==='bait'&&!x.deleted&&ids.has(x.cat));
       if(!confirm(`Ta bort ${rec.name}${subs.length?' och dess undergrupper':''}?${L.length?` Betena finns kvar och hamnar ${par?'i '+par.name:'under Inte sorterade'}.`:''}`))return;
       const now=new Date().toISOString();for(const b of L){b.cat=to;b.updatedAt=now;await put('passes',b)}
       const ph=[rec,...subs].flatMap(x=>x.photos||[]);await tbKill([...ids]);await tbDropPhotos(ph);autoSync();toast('Kategorin togs bort');return true}}:null);
-  pk=tbPicker(d,{photo:(c.photos||[])[0],icon:c.icon},TB_BAITIC,()=>{const p=T.by.get($('#bcatPar').value);return p&&p.icon||'lada'});
+  pk=tbPicker(d,{photo:(c.photos||[])[0],icon:c.icon},TB_BAITIC,()=>{const v=$('#bcatPar').value,p=T.by.get(v),r=v&&!p&&readyOf(v);return r?r[2]:p&&p.icon||'lada'});
   const men=()=>{$('#bcatMenuL').hidden=!!$('#bcatPar').value};men();
   $('#bcatPar').onchange=()=>{men();if(!pk.st.photo&&!pk.st.icon)pk.draw()}}

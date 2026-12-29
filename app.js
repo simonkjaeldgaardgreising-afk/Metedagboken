@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-29f',punkter:['<b>Tacklebox:</b> en egen kategori kan nu läggas under vilken kategori som helst, till exempel Popper under Ytbeten, även om den inte är tillagd än.']},
   {id:'2026-12-29e',punkter:['<b>Rättat i Tacklebox:</b> alla kategorier går att välja när du sorterar beten, även Flugor och spinnbetena. Förut syntes bara de som redan var tillagda. Menyn du står i ligger först i listan.']},
   {id:'2026-12-29d',punkter:['<b>Målart på kampanjer.</b> Välj till exempel Karp på en kampanj i Mina planer (Prognos → Säsongshjulet) eller på en mäskningskampanj, så räknas bara den arten i resultatet. Flera arter skiljs åt med komma. I Mina planer visas övriga fiskar för sig.']},
   {id:'2026-12-29c',punkter:['<b>Se vad varje bete har gett.</b> Tryck på ett bete i Tacklebox, så visas alla fångster på det, pass där det inte gav fisk och mäskningar med det. Tryck på en rad för att öppna passet. Knappen Alla fångster i en kategori visar allt på en gång.','<b>Länkar på inköpslistan.</b> Klistra in länken till varan i fältet, med eller utan namn, eller lägg till den efteråt med ✎. Tryck på länken för att öppna webbshopen.']},

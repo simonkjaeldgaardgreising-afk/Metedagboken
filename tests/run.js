@@ -3334,6 +3334,12 @@ const scenarios = {
     check('samma bete två gånger stoppas', !!(await page.$('#tbDlg[open]'))); await page.click('#rgCancel');
     await page.click('.tbmore summary'); await page.click('#bcNew'); await page.fill('#bcatName', 'Trolling'); await page.selectOption('#bcatMenu', 'spinn'); await page.click('#rgSave'); await W(300);
     check('egen kategori hamnar i vald huvudmeny', /Trolling/.test(await txt('.tbtiles')) && await page.getAttribute('[data-tack=spinn]', 'aria-pressed') === 'true');
+    await page.evaluate(() => { ui.tack = 'spinn'; ui.tackCat = ''; renderTackle(); }); await page.evaluate(() => { document.querySelector('.tbmore').open = true; }); await page.click('#bcNew'); await page.fill('#bcatName', 'Popper');
+    { const o = await page.$$eval('#bcatPar optgroup', L => L.map(g => g.label + ':' + [...g.children].map(x => x.textContent).join())), r = await page.evaluate(() => bcats().by.has('bcat-ytbeten'));
+      check('egen kategori kan ligga under alla kategorier', /^Spinn:.*Skeddrag.*Ytbeten/.test(o[0]) && /Partiklar/.test(o[1]) && /Flugor/.test(o[2]) && !/Popups|Nymfer/.test(o.join()), o);
+      await page.selectOption('#bcatPar', 'bcat-ytbeten'); await page.click('#rgSave'); await W(300);
+      check('huvudkategorin skapas när undergruppen sparas', !r && await page.evaluate(() => { const T = bcats(); return T.subs('bcat-ytbeten').map(x => x.name).join() === 'Popper'; }));
+      await page.evaluate(async () => { await tbKill(['bcat-ytbeten', ...bcats().subs('bcat-ytbeten').map(x => x.id)]); renderTackle(); }); }
     await page.click('[data-tack=mete]'); await open('bcat-partiklar'); await page.click('[data-csub]'); await page.fill('#bcatName', 'Egen sort'); check('undergrupper har ingen egen huvudmeny', !(await page.isVisible('#bcatMenu'))); await page.click('#rgSave'); await W(300);
     check('egen undergrupp', /Egen sort/.test(await txt('.tbsubs')));
     await page.click('#tbAll'); await W(200);
