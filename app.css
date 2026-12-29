@@ -444,6 +444,8 @@ dialog.welcome{position:fixed}
 .tbadge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--fly);color:#fff;font-size:12px;line-height:20px;text-align:center;font-weight:700;vertical-align:1px}
 .shopwrap{max-width:640px;padding:14px 0 60px}
 .shopadd{display:flex;gap:8px;position:sticky;top:52px;z-index:5;background:var(--bg);padding:6px 0 10px}
+.smain{flex:1;min-width:0}.slink{display:block;width:fit-content;max-width:calc(100% - 42px);margin:-8px 0 4px 42px;padding:6px 0 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px;font-weight:600;color:var(--lake2);text-decoration:none}
+.sedit form{flex:1;display:grid;gap:10px;padding:12px}.sedit form label{display:grid;gap:4px;font-size:14px;font-weight:600;padding:0}.sedit form input{width:100%;height:auto;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 .shopadd input{flex:1;min-width:0;font:inherit;font-size:17px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .slist{list-style:none;margin:0;padding:0}
 .sitem{display:flex;align-items:center;border-bottom:1px solid var(--line)}
@@ -451,8 +453,8 @@ dialog.welcome{position:fixed}
 .sitem label span{overflow-wrap:anywhere}
 .sitem input{width:24px;height:24px;flex:none;accent-color:var(--reed)}
 .sitem.done label span{text-decoration:line-through;color:var(--mute)}
-.sdel{border:0;background:none;color:var(--mute);font-size:24px;line-height:1;padding:8px 12px;cursor:pointer;border-radius:8px}
-.sdel:hover{background:var(--soft);color:var(--ink)}
+.sdel,.sedb{border:0;background:none;color:var(--mute);font-size:24px;line-height:1;padding:8px 12px;cursor:pointer;border-radius:8px}
+.sdel:hover,.sedb:hover{background:var(--soft);color:var(--ink)}
 .sdone{margin-top:26px}
 .sdone h3{font-size:19px;margin:0}
 .welcome{border:0;border-radius:16px;padding:0;max-width:560px;width:calc(100% - 32px);max-height:calc(100dvh - 32px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.45)}
@@ -761,6 +763,7 @@ button.tbpic{cursor:zoom-in}
 .tbnote>span:first-child{flex:1;display:grid}.tbnote .sub{font-size:13px;line-height:1.3}.tbgo{flex:none;font-weight:600;color:var(--fly)}
 .tbback{font:inherit;font-weight:600;color:var(--lake2);background:none;border:0;padding:8px 12px 8px 0;min-height:44px;cursor:pointer}
 .tbcath{display:flex;align-items:center;gap:12px;margin-top:2px}.tbcath .tbpic{width:56px;height:56px}.tbct{flex:1;min-width:0;display:grid;overflow-wrap:anywhere}.tbct h3{margin:0;font-size:24px;line-height:1.15}.tbcath .btn{flex:none}
+.tbcath h2{margin:0;font-size:clamp(24px,4.5vw,36px);line-height:1.1}.bvh{justify-content:space-between;align-items:center;margin:22px 0 10px}.bvh h3{margin:0;font-size:22px}.frow2.bvp{min-height:56px}
 .tbsubs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .tbsubs button{font:inherit;font-weight:600;color:inherit;min-height:42px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer}
 .tbsubs button span{color:var(--mute);font-weight:400}.tbsubs button[aria-pressed=true]{background:var(--lake2);border-color:var(--lake2);color:light-dark(#fff,#0a1418)}.tbsubs button[aria-pressed=true] span{color:inherit}

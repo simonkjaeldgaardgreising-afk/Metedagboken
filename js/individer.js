@@ -533,26 +533,41 @@ let shopSyncT;const shopSync=()=>{clearTimeout(shopSyncT);shopSyncT=setTimeout(a
 async function shopPut(it){it.updatedAt=new Date().toISOString();await put('passes',it);all=all.filter(x=>x.id!==it.id).concat(it);refresh();shopSync()}
 async function shopDel(ids){const now=new Date().toISOString();for(const id of ids){const t={id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==id).concat(t)}refresh();shopSync()}
 function shopBadge(){const n=shop.filter(x=>!x.done).length,b=$('#shopBadge');if(b){b.hidden=!n;b.textContent=n}const m=$('#moreBadge');if(m){m.hidden=!n;m.textContent=n}}
-async function shopAdd(text){
-  text=text.trim().replace(/\s+/g,' ');if(!text)return;
+/* Länk till produkten: skrivs eller klistras in i samma fält som namnet, eller läggs till med ✎. Bara http(s) sparas.
+   Sidan kan inte hämtas (webbshoppar släpper inte in appen), så en länk utan namn får sitt namn ur adressen. */
+function shopUrl(t){t=(t||'').trim();if(!t)return '';try{const u=new URL(/^https?:\/\//i.test(t)?t:'https://'+t);return /^https?:$/.test(u.protocol)&&/\.[a-z]{2,}$/i.test(u.hostname)?u.href:''}catch{return ''}}
+const shopHost=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return ''}};
+function shopNameFromUrl(u){let s='';try{s=decodeURIComponent(new URL(u).pathname.split('/').filter(x=>/[a-zåäö]{3}/i.test(x)).pop()||'')}catch{}
+  s=s.replace(/\.(html?|php|aspx?)$/i,'').replace(/[-_+]+/g,' ').replace(/\s+/g,' ').trim();return s?s[0].toUpperCase()+s.slice(1):shopHost(u)}
+function shopParse(t){const m=t.match(/(?:https?:\/\/|www\.)\S+/i),url=m?shopUrl(m[0]):'';if(!url)return {text:t.trim(),url:''};
+  return {url,text:t.replace(m[0],' ').replace(/\s+/g,' ').trim()||shopNameFromUrl(url)}}
+async function shopAdd(input){
+  const {text,url}=shopParse(input);if(!text)return;
   const k=shopKey(text),same=shop.find(x=>shopKey(x.text)===k);
-  if(same&&!same.done){toast(`${same.text} står redan på listan`);return}
+  if(same&&!same.done){if(url&&url!==same.url){same.url=url;await shopPut(same);renderShop();toast(`Länken sparades på ${same.text}`)}else toast(`${same.text} står redan på listan`);return}
   {let h=[];try{h=JSON.parse(ls.get('fd_shophist')||'[]')}catch{}h=[text,...h.filter(x=>shopKey(x)!==k)].slice(0,150);ls.set('fd_shophist',JSON.stringify(h))}
-  if(same){same.done=false;same.doneAt=null;same.text=text;same.addedAt=new Date().toISOString();await shopPut(same)}
-  else await shopPut({id:uid(),kind:'shop',text,done:false,addedAt:new Date().toISOString(),createdAt:new Date().toISOString()});
+  if(same){same.done=false;same.doneAt=null;same.text=text;same.addedAt=new Date().toISOString();if(url)same.url=url;await shopPut(same)}
+  else await shopPut({id:uid(),kind:'shop',text,...(url?{url}:{}),done:false,addedAt:new Date().toISOString(),createdAt:new Date().toISOString()});
   renderShop();shopBadge();
 }
 function renderShop(){
+  const sf=$('#shopList [data-sform]'),keep=sf&&sf.dataset.sform===ui.shopEdit?[sf.elements.t.value,sf.elements.u.value]:null;   // en synk ritar om listan mitt i en ändring
   const open=shop.filter(x=>!x.done).sort((a,b)=>(a.addedAt||'').localeCompare(b.addedAt||''));
   const done=shop.filter(x=>x.done).sort((a,b)=>(b.doneAt||'').localeCompare(a.doneAt||''));
-  const row=x=>`<li class="sitem${x.done?' done':''}"><label><input type="checkbox" data-shop="${esc(x.id)}"${x.done?' checked':''}><span>${esc(x.text)}</span></label><button type="button" class="sdel" data-sdel="${esc(x.id)}" aria-label="Ta bort ${esc(x.text)}">×</button></li>`;
+  const row=x=>ui.shopEdit===x.id?`<li class="sitem sedit"><form data-sform="${esc(x.id)}" autocomplete="off"><label>Namn<input name="t" value="${esc(x.text)}"></label><label>Länk till webbshop<input name="u" inputmode="url" value="${esc(x.url||'')}" placeholder="Klistra in adressen"></label><div class="row"><button type="submit" class="btn small primary">Spara</button><button type="button" class="btn small" data-scancel>Avbryt</button></div></form></li>`:`<li class="sitem${x.done?' done':''}"><div class="smain"><label><input type="checkbox" data-shop="${esc(x.id)}"${x.done?' checked':''}><span>${esc(x.text)}</span></label>${shopUrl(x.url)?`<a class="slink" href="${esc(shopUrl(x.url))}" target="_blank" rel="noopener noreferrer" aria-label="Öppna ${esc(x.text)} hos ${esc(shopHost(x.url))}">🔗 ${esc(shopHost(x.url))}</a>`:''}</div><button type="button" class="sedb" data-sed="${esc(x.id)}" aria-label="Ändra ${esc(x.text)} eller lägg till länk" title="Ändra eller lägg till länk">✎</button><button type="button" class="sdel" data-sdel="${esc(x.id)}" aria-label="Ta bort ${esc(x.text)}">×</button></li>`;
   $('#shopList').innerHTML=`${open.length?`<ul class="slist">${open.map(row).join('')}</ul>`:`<div class="empty">${done.length?'Allt är handlat.':'Listan är tom. Skriv upp det du behöver köpa när du kommer på det, och bocka av när du handlat.'}</div>`}
    ${done.length?`<div class="sdone"><div class="row" style="justify-content:space-between;align-items:center"><h3>Handlat (${done.length})</h3><button type="button" class="btn small" id="shopClear">Rensa handlat</button></div><ul class="slist">${done.slice(0,50).map(row).join('')}</ul><p class="sub">Bocka ur en sak för att lägga tillbaka den på listan.</p></div>`:''}`;
+  if(keep){const f=$('#shopList [data-sform]');if(f)[f.elements.t.value,f.elements.u.value]=keep}
   /* förslag: sådant du skrivit förut men som inte står på listan nu */
   let hist=[];try{hist=JSON.parse(ls.get('fd_shophist')||'[]')}catch{}
   const seen=new Set(open.map(o=>shopKey(o.text))),sug=[];for(const t of [...hist,...shop.map(x=>x.text)]){const k=shopKey(t);if(!seen.has(k)){seen.add(k);sug.push(t)}}
   $('#shopSug').innerHTML=sug.map(t=>`<option value="${esc(t)}">`).join('');
   $('#shopList').querySelectorAll('[data-shop]').forEach(c=>c.onchange=async()=>{const it=shop.find(x=>x.id===c.dataset.shop);if(!it)return;it.done=c.checked;it.doneAt=c.checked?new Date().toISOString():null;if(!c.checked)it.addedAt=new Date().toISOString();await shopPut(it);c.closest('li').classList.toggle('done',c.checked);setTimeout(()=>{renderShop();shopBadge()},c.checked?350:0)});
+  $('#shopList').querySelectorAll('[data-sed]').forEach(b=>b.onclick=()=>{ui.shopEdit=b.dataset.sed;renderShop();const f=$('#shopList [data-sform]');if(f)f.elements.u.focus()});
+  $('#shopList').querySelectorAll('[data-scancel]').forEach(b=>b.onclick=()=>{ui.shopEdit='';renderShop()});
+  $('#shopList').querySelectorAll('[data-sform]').forEach(f=>f.onsubmit=async e=>{e.preventDefault();const it=shop.find(x=>x.id===f.dataset.sform),raw=f.elements.u.value.trim(),url=shopUrl(raw),text=f.elements.t.value.trim()||(url?shopNameFromUrl(url):'');
+    if(!it)return;if(!text){toast('Skriv ett namn');return}if(raw&&!url){toast('Länken ser inte ut som en webbadress');return}
+    it.text=text;it.url=url;ui.shopEdit='';await shopPut(it);renderShop();shopBadge()});
   $('#shopList').querySelectorAll('[data-sdel]').forEach(b=>b.onclick=async()=>{await shopDel([b.dataset.sdel]);renderShop();shopBadge()});
   const cl=$('#shopClear');if(cl)cl.onclick=async()=>{await shopDel(done.map(x=>x.id));toast('Handlade saker borttagna');renderShop();shopBadge()};
 }

@@ -177,7 +177,7 @@ function renderBaitBox(el){
   const of=c=>recs.filter(r=>r.cat===c.id),allOf=c=>[c,...T.subs(c.id)].flatMap(of),nB=n=>`${n} bete${n===1?'':'n'}`;
   const count=L=>{const n=L.reduce((t,r)=>t+(F.get(normB(r.name))||{n:0}).n,0);return (L.length?nB(L.length):'Inga beten än')+(n?' · '+fishN(n):'')};
   const meta=(name,r,where)=>{const f=F.get(normB(name));return [where?esc(where):'',f?fishN(f.n)+(f.big?`, störst ${fmt(f.big,3)} kg`:''):'',r&&r.notes?esc(r.notes):''].filter(Boolean).join(' · ')};
-  const row=(name,r,c,o={})=>{const m=meta(name,r,o.where),ph=r&&(r.photos||[])[0],ic=r&&r.icon||(c?bcatIcon(T,c):'');return `<div class="tbbait">${o.pick?`<input type="checkbox" data-pick="${esc(normB(name))}" aria-label="Välj ${esc(name)}"${tbPick.has(normB(name))?' checked':''}>`:''}${ph||ic?tbPic(ph,ic,'',name):''}<button type="button" class="tbname" ${r?`data-bedit="${esc(r.id)}"`:`data-bname="${esc(name)}"`}><b>${esc(name)}</b>${m?`<span class="sub">${m}</span>`:''}</button></div>`};
+  const row=(name,r,c,o={})=>{const m=meta(name,r,o.where),ph=r&&(r.photos||[])[0],ic=r&&r.icon||(c?bcatIcon(T,c):'');return `<div class="tbbait">${o.pick?`<input type="checkbox" data-pick="${esc(normB(name))}" aria-label="Välj ${esc(name)}"${tbPick.has(normB(name))?' checked':''}>`:''}${ph||ic?tbPic(ph,ic,'',name):''}<button type="button" class="tbname" data-bname="${esc(name)}"><b>${esc(name)}</b>${m?`<span class="sub">${m}</span>`:''}</button></div>`};
   const grid=(L,c)=>L.length?`<div class="tbgrid">${L.map(r=>row(r.name,r,c)).join('')}</div>`:'';
   const tiles=L=>`<div class="tbtiles">${L.map(c=>`<button type="button" class="tbtile" data-cat="${esc(c.id)}">${tbPicIn(c,T)}<b>${esc(c.name)}</b><span class="sub">${count(allOf(c))}</span></button>`).join('')}</div>`;
   const back=()=>`<button type="button" class="tbback" id="tbBack">‹ ${esc(TB_MENUS.find(m=>m[0]===menu)[1])}</button>`;
@@ -204,9 +204,9 @@ function renderBaitBox(el){
     return `${back()}<div class="tbcath" data-cat="${esc(c.id)}">${tbPicIn(c,T)}<div class="tbct"><h3>${esc(c.name)}</h3><span class="sub">${count(allOf(c))}</span></div><button type="button" class="btn primary" data-badd="${esc(cur.id)}">+ Bete</button></div>
       ${subs.length?`<div class="tbsubs" role="group" aria-label="Undergrupp">${[['','Alla',allOf(c).length],...subs.map(x=>[x.id,x.name,of(x).length])].map(([id,l,n])=>`<button type="button" data-subsel="${esc(id)}" aria-pressed="${ui.tackSub===id}">${esc(l)} <span>${n}</span></button>`).join('')}</div>`:''}
       <div class="tblist">${list||'<div class="empty">Inga beten än. Tryck + Bete för att lägga till.</div>'}</div>
-      <div class="row tbacts">${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
+      <div class="row tbacts">${allOf(c).some(r=>F.has(normB(r.name)))?`<button type="button" class="btn small" id="tbAll">Alla fångster i ${esc(c.name)}</button>`:''}${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
   function tbLooseHtml(){
-    return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">${T.top.length?'Kryssa i beten och välj vart de ska. Tryck på namnet för att lägga till bild och anteckning.':'Lägg till en kategori först, så kan du sortera in betena.'}</p>
+    return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">${T.top.length?'Kryssa i beten och välj vart de ska. Tryck på namnet för att se fångsterna eller ändra betet.':'Lägg till en kategori först, så kan du sortera in betena.'}</p>
       <div class="tbgrid">${loose.map(x=>row(x.name,x.rec,null,{pick:T.top.length})).join('')}</div>
       ${T.top.length?`<div class="tbmove" id="tbMove"${tbPick.size?'':' hidden'}><span id="tbMoveN"></span><select id="tbMoveTo" aria-label="Kategori">${bcatOptions(T,ui.tackTo)}</select><button type="button" class="btn small primary" id="tbMoveGo">Flytta</button></div>`:''}</section>`}
 
@@ -216,13 +216,45 @@ function renderBaitBox(el){
   const Q=$('#tbQ');if(Q)Q.oninput=()=>{ui.tackQ=Q.value;renderTackle()};
   on('.tbtile',d=>{ui.tack=bcatMenu(T,T.by.get(d.cat));tbOpen(d.cat)});on('[data-subsel]',d=>{ui.tackSub=d.subsel;renderTackle()});
   on('[data-badd]',d=>openBaitDlg(null,{cat:d.badd}));on('[data-csub]',d=>openBcatDlg(null,d.csub));on('[data-cedit]',d=>openBcatDlg(d.cedit,''));
-  on('.tbname',d=>openBaitDlg(d.bedit||null,{name:d.bname||''}));
+  on('.tbname',d=>openBaitView({k:normB(d.bname)}));on('#tbAll',()=>openBaitView({c:cat.id}));
   on('[data-ready]',async(d,b)=>{b.disabled=true;await tbAddReady(d.ready);renderTackle()});
   const upd=()=>{const m=$('#tbMove');if(!m)return;m.hidden=!tbPick.size;$('#tbMoveN').textContent=`${tbPick.size} valda till`};upd();
   el.querySelectorAll('[data-pick]').forEach(i=>i.onchange=()=>{if(i.checked)tbPick.add(i.dataset.pick);else tbPick.delete(i.dataset.pick);upd()});
   if($('#tbMoveGo'))$('#tbMoveGo').onclick=async()=>{const cat=$('#tbMoveTo').value;ui.tackTo=cat;const now=new Date().toISOString(),L=loose.filter(x=>tbPick.has(x.key)).map(x=>({...(x.rec||{id:uid(),kind:'bait',name:x.name}),cat,updatedAt:now}));if(!L.length)return;
     for(const r of L)await put('passes',r);all=all.filter(x=>!L.some(r=>r.id===x.id)).concat(L);tbPick.clear();refresh();autoSync();toast(`${L.length} bete${L.length===1?'':'n'} flyttade till ${(T.by.get(cat)||{}).name||''}`);renderTackle()};
 }
+/* Sidan för ett bete (d.k = normB-namnet) eller en hel kategori (d.c = id): fångsterna, passen utan fisk på betet och
+   mäskningarna. Allt går att trycka på. Antalen räknar bara egna fiskar, andras visas med fångstmannens namn. */
+let bvAt=null;   // [sida, rullning] när ett pass öppnas därifrån, så att man kommer tillbaka till samma ställe
+function openBaitView(d){
+  const T=bcats(),cat=d.c?T.by.get(d.c):null,recs=baitRecs(),rec=d.k?recs.find(r=>normB(r.name)===d.k):null,use=d.k?baitUsage().find(u=>u.key===d.k):null;
+  if(!cat&&!rec&&!use)return false;
+  const sort=d.sort||'w';navPush({t:'bait',...(cat?{c:d.c}:{k:d.k}),sort});
+  const ids=cat?new Set([cat.id,...T.subs(cat.id).map(x=>x.id)]):null,keys=cat?new Set(recs.filter(r=>ids.has(r.cat)).map(r=>normB(r.name))):new Set([d.k]),has=b=>keys.has(normB(b));
+  const rows=passes.flatMap(p=>(p.catches||[]).filter(c=>c.species&&has(c.bait||p.bait)).map(c=>({c,p}))),when=r=>catchDate(r.c,r.p)+(r.c.time||'');
+  rows.sort(sort==='w'?(a,b)=>(b.c.weight??-1)-(a.c.weight??-1)||(b.c.length??-1)-(a.c.length??-1)||when(b).localeCompare(when(a)):(a,b)=>when(b).localeCompare(when(a)));
+  const withFish=new Set(rows.map(r=>r.p.id)),blank=passes.filter(p=>!withFish.has(p.id)&&(has(p.bait)||(p.rods||[]).some(r=>r.sets.some(s=>has(s.bait))))).sort((a,b)=>b.date.localeCompare(a.date));
+  const mk=masks.filter(m=>(m.items||[]).some(i=>has(i.bait))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const n=rows.reduce((t,r)=>t+(r.c.angler?0:cnt(r.c)),0),name=cat?cat.name:rec?rec.name:use.name,own=rec&&T.by.get(rec.cat),par=own&&T.parentOf(own),ph=((rec||cat||{}).photos||[])[0];
+  const day=x=>`${esc(dayLbl(x))} ${x.slice(0,4)}`,spot=p=>`${esc(p.water||'Okänt vatten')}${p.spot?' · '+esc(p.spot):''}`;
+  const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
+  sh.innerHTML=`<div class="sheethead"><div class="wrap"><button class="btn ghost" data-close>← Tillbaka</button>${cat?'':'<button class="btn" id="bvEdit">Ändra betet</button>'}</div></div>
+  <div class="wrap" id="baitView"><div class="tbcath" style="margin-top:18px">${tbPic(ph,rec&&rec.icon||bcatIcon(T,cat||own),'big',name)}<div class="tbct"><h2>${esc(name)}</h2><span class="sub">${[own?(par?esc(par.name)+' › ':'')+esc(own.name):cat?'Alla beten i kategorin':'Inte sorterad',n?fishN(n):''].filter(Boolean).join(' · ')}</span></div></div>
+    ${rec&&rec.notes?`<p style="margin:12px 0 0">${esc(rec.notes)}</p>`:''}
+    ${rows.length?`<div class="row bvh"><h3>Fångster</h3>${rows.length>1?`<div class="seg" style="margin:0"><button type="button" data-bs="w" aria-pressed="${sort==='w'}">Tyngst</button><button type="button" data-bs="d" aria-pressed="${sort==='d'}">Nyast</button></div>`:''}</div>
+      <div class="flist">${rows.map(({c,p})=>{const im=cPhotos(c)[0];return `<button type="button" class="frow2" data-p="${esc(p.id)}" data-c="${esc(c.id)}">${im?`<img data-photo="${esc(im)}" alt="">`:'<span class="fnoimg"></span>'}<span class="ftxt"><span class="ftitle"><b>${catchTxt(c)}</b>${pbTags(c)}</span><span class="sub">${spot(p)}</span><span class="sub">${day(catchDate(c,p))}${c.time?' kl '+esc(c.time):''}${cat?' · '+esc(c.bait||p.bait):''}${c.angler?' · fångad av '+esc(c.angler):''}</span></span></button>`}).join('')}</div>`:`<div class="empty" style="margin-top:18px">Inga fångster på ${cat?'betena i kategorin':'betet'} än.</div>`}
+    ${blank.length?`<div class="row bvh"><h3>Pass utan fisk på ${cat?'betena':'betet'}</h3></div><div class="flist">${blank.map(p=>`<button type="button" class="frow2 bvp" data-p="${esc(p.id)}"><span class="ftxt"><b>${spot(p)}</b><span class="sub">${day(p.date)}${(p.catches||[]).length?' · fisk på annat bete':''}</span></span></button>`).join('')}</div>`:''}
+    ${mk.length?`<div class="row bvh"><h3>Mäskningar</h3></div><div class="flist">${mk.map(m=>`<button type="button" class="frow2 bvp" data-m="${esc(m.id)}"><span class="ftxt"><b>${spot(m)}</b><span class="sub">${m.date?day(m.date):''}</span></span></button>`).join('')}</div>`:''}
+    <p style="height:30px"></p></div>`;
+  sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=bvAt&&bvAt[0]===(d.c||d.k)?bvAt[1]:0;bvAt=null;
+  const mark=()=>{bvAt=[d.c||d.k,sh.scrollTop]},again=()=>openBaitView({...d,sort});
+  sh.querySelector('[data-close]').onclick=()=>navBack();
+  sh.querySelectorAll('[data-bs]').forEach(b=>b.onclick=()=>openBaitView({...d,sort:b.dataset.bs}));
+  sh.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{mark();openView(b.dataset.p,again,b.dataset.c)});
+  sh.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mark();openMaskView(b.dataset.m)});
+  if($('#bvEdit'))$('#bvEdit').onclick=()=>openBaitDlg(rec?rec.id:null,{name,done:k=>{   // namnet kan ha ändrats, eller betet tagits bort
+    if(NAV[NI]&&NAV[NI].t==='bait')NAV[NI]={t:'bait',k,sort};if(!openBaitView({k,sort})&&NI>0)history.back()}});
+  tbBindPics(sh);return true}
 /* Kategorins bild i rutan. Inte en knapp: hela rutan är en. */
 function tbPicIn(c,T){const ph=(c.photos||[])[0];return `<span class="tbpic">${ph?`<img data-photo="${esc(ph)}" alt="">`:tbSvg(bcatIcon(T,c))}</span>`}
 
@@ -271,9 +303,9 @@ function openBaitDlg(id,o){
       let n=0;if(used&&name!==b.name&&confirm(`Byta namn från ${b.name} till ${name} även i dagboken? Det ändras i alla pass, fångster och mäskningar.`))n=await renameBaits(new Set([key]),name);
       const rid=rec?rec.id:uid();await tbKill(same().filter(x=>x!==rid));
       await pk.commit(st=>saveRec({...(rec||{}),id:rid,kind:'bait',name,cat:$('#btCat').value,notes:$('#btNotes').value.trim(),icon:st.icon,photos:st.photo?[st.photo]:[]}));
-      ui.tackQ='';fillBaitAll();toast(n?`Betet sparades, ${n} poster i dagboken ändrade`:'Betet sparades');return true},
+      if(o.done)setTimeout(()=>o.done(nk));else ui.tackQ='';fillBaitAll();toast(n?`Betet sparades, ${n} poster i dagboken ändrade`:'Betet sparades');return true},
     rec?{label:'Ta bort',run:async()=>{if(!confirm(used?`Ta bort ${rec.name} ur tackleboxen? Dagboken ändras inte, så betet visas under Inte sorterade.`:`Ta bort ${rec.name}?`))return;
-      await tbKill(same());await tbDropPhotos(rec.photos||[]);autoSync();toast('Betet togs bort');return true}}:null);
+      await tbKill(same());await tbDropPhotos(rec.photos||[]);autoSync();toast('Betet togs bort');if(o.done)setTimeout(()=>o.done(key));return true}}:null);
   fillBaitAll();
   pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>bcatIcon(T,T.by.get($('#btCat').value)));
   $('#btCat').onchange=()=>{if(!pk.st.photo&&!pk.st.icon)pk.draw()}}

@@ -97,7 +97,7 @@ function navPush(d){
     if(navSame(NAV[NI-1],d)){history.back();return}
     NAV[NI]=d;history.replaceState({fd:NI},'');return;
   }
-  if(top&&top.t===d.t&&(d.t==='water'||d.t==='fish')&&top.w===d.w){NAV[NI]=d;history.replaceState({fd:NI},'');return}  // filter/sortering i samma vy
+  if(top&&top.t===d.t&&(d.t==='water'||d.t==='fish'||d.t==='bait')&&top.w===d.w&&top.k===d.k&&top.c===d.c){NAV[NI]=d;history.replaceState({fd:NI},'');return}  // filter/sortering i samma vy
   NAV.splice(NI+1);NAV.push(d);NI=NAV.length-1;history.pushState({fd:NI},'');
 }
 function navBack(fallback){if(NI>0)history.back();else (fallback||closeSheets)()}
@@ -124,6 +124,7 @@ function navRestore(d){
     else if(d.t==='fish')openFishList(d.w,d.mode,d.sort);
     else if(d.t==='mask'){if(masks.some(m=>m.id===d.id))openMaskView(d.id);else render()}
     else if(d.t==='missing')openMissingPos();
+    else if(d.t==='bait'){if(!openBaitView(d))render()}
     else if(d.t==='baits')openBaitClean();
     else if(d.t==='tags')openTagClean();
   }finally{navRestoring=false}
