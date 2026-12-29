@@ -83,6 +83,15 @@ const BCAT_READY=[
   ['flugor','Flugor','fluga',[['torrflugor','Torrflugor','fluga'],['nymfer','Nymfer','fluga'],['streamers','Streamers','fluga']]],
   ['pirkar','Pirkar','pirk']];
 
+/* Huvudmenyerna. Kategorin har fältet menu; saknas det gäller den färdiga kategorins meny, annars ikonens.
+   Undergrupper följer alltid sin huvudkategori. */
+const TB_MENUS=[['mete','Mete'],['spinn','Spinn'],['ovrigt','Övrigt']];
+const BCAT_SPINN=['skeddrag','genomlopare','spinnare','spinnerbaits','wobbler','jerkbaits','jiggar','ytbeten'],BCAT_OVR=['flugor','pirkar'];
+const readyMenu=k=>BCAT_SPINN.includes(k)?'spinn':BCAT_OVR.includes(k)?'ovrigt':'mete';
+function bcatMenu(T,c){c=T.parentOf(c)||c;if(TB_MENUS.some(m=>m[0]===c.menu))return c.menu;
+  const by=f=>(BCAT_READY.find(f)||[])[0],k=by(r=>c.id==='bcat-'+r[0])||by(r=>normB(r[1])===normB(c.name))||by(r=>r[2]===c.icon);
+  return k?readyMenu(k):c.icon&&c.icon!=='lada'?'mete':'ovrigt'}
+
 /* ---------- riggar ---------- */
 const RIGBOX_ID='settings-rigs';
 const getRigs=()=>(all.find(x=>x.id===RIGBOX_ID&&!x.deleted)||{rigs:[]}).rigs||[];
@@ -103,7 +112,7 @@ function baitNames(){const s=new Set();return [...baitUsage().map(b=>b.name),...
 function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).sort(tbSort),by=new Map(L.map(c=>[c.id,c]));
   const isSub=c=>!!(c.parent&&by.has(c.parent)&&!by.get(c.parent).parent);
   return {by,top:L.filter(c=>!isSub(c)),subs:id=>L.filter(c=>c.parent===id&&isSub(c)),parentOf:c=>isSub(c)?by.get(c.parent):null}}
-const bcatOptions=(T,sel)=>T.top.map(c=>[c,...T.subs(c.id)].map((x,i)=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${i?'– ':''}${esc(x.name)}</option>`).join('')).join('');
+const bcatOptions=(T,sel)=>TB_MENUS.map(([m,l])=>{const L=T.top.filter(c=>bcatMenu(T,c)===m);return L.length?`<optgroup label="${l}">${L.map(c=>[c,...T.subs(c.id)].map((x,i)=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${i?'– ':''}${esc(x.name)}</option>`).join('')).join('')}</optgroup>`:''}).join('');
 const bcatIcon=(T,c)=>c?c.icon||(T.parentOf(c)||{}).icon||'lada':'lada';
 /* Egna fiskar per bete (andras räknas inte, som i resten av statistiken) */
 function baitFish(){const m=new Map();for(const p of passes)for(const c of p.catches||[]){if(c.angler||!c.species)continue;const k=normB(c.bait||p.bait);if(!k)continue;
@@ -130,19 +139,24 @@ async function mergeBaitRecs(keys,name){const nk=normB(name),L=all.filter(x=>x.k
   await tbDropPhotos(L.slice(1).flatMap(x=>x.photos||[]).filter(id=>!r.photos.includes(id)))}
 
 /* ---------- fliken ---------- */
-const tbClosed=()=>{try{return new Set(JSON.parse(ls.get('fd_bcat')||'[]'))}catch{return new Set()}};
 const tbPick=new Set();   // ikryssade beten under Inte sorterade
+/* ui.tack: mete, spinn, ovrigt eller rigg. ui.tackCat: den öppna kategorin ('' = rutorna, 'osorterat' = Inte sorterade).
+   ui.tackSub: vald undergrupp. En öppen kategori är ett eget steg i historiken, så att bakåtknappen går till rutorna. */
+const tbNav=()=>ui.tab==='tackle'&&ui.tackCat?{t:'tab',tab:'tackle',m:ui.tack,c:ui.tackCat}:{t:'tab',tab:'tackle'};
+function tbOpen(cat,sub){ui.tackCat=cat;ui.tackSub=sub||'';ui.tackQ='';navPush(tbNav());renderTackle();tbTop()}
+function tbUp(){const own=NI>0&&NAV[NI]&&NAV[NI].c;ui.tackCat='';renderTackle();tbTop();if(own)history.back()}
+const tbTop=()=>{const y=$('#tab-tackle').getBoundingClientRect().top;if(y<0)scrollTo(0,0)};
 function renderTackle(){
-  const el=$('#tackle');if(!el)return;const tab=ui.tack==='bete'?'bete':'rigg',focus=document.activeElement&&document.activeElement.id==='tbQ';
-  el.innerHTML=`<div class="seg tbseg" role="group" aria-label="Tacklebox">${[['rigg','Riggar'],['bete','Beten']].map(([k,l])=>`<button type="button" aria-pressed="${tab===k}" data-tack="${k}">${l}</button>`).join('')}</div><div id="tbBody"></div>`;
-  el.querySelectorAll('[data-tack]').forEach(b=>b.onclick=()=>{ui.tack=b.dataset.tack;renderTackle()});
-  (tab==='bete'?renderBaitBox:renderRigBox)($('#tbBody'));
+  const el=$('#tackle');if(!el)return;const tab=ui.tack==='rigg'||TB_MENUS.some(m=>m[0]===ui.tack)?ui.tack:(ui.tack='mete'),focus=document.activeElement&&document.activeElement.id==='tbQ';
+  el.innerHTML=`<div class="seg tbseg" role="group" aria-label="Tacklebox">${[...TB_MENUS,['rigg','Riggar']].map(([k,l])=>`<button type="button" aria-pressed="${tab===k}" data-tack="${k}">${l}</button>`).join('')}</div><div id="tbBody"></div>`;
+  el.querySelectorAll('[data-tack]').forEach(b=>b.onclick=()=>{ui.tack=b.dataset.tack;ui.tackQ='';if(ui.tackCat)tbUp();else renderTackle()});
+  (tab==='rigg'?renderRigBox:renderBaitBox)($('#tbBody'));
   if(focus&&$('#tbQ')){const q=$('#tbQ');q.focus();q.setSelectionRange(q.value.length,q.value.length)}
 }
 function tbBindPics(el){hydrateImgs(el);el.querySelectorAll('[data-tbph]').forEach(b=>b.onclick=()=>openPhotoBox([b.dataset.tbph],0,{noRot:true,noCover:true,cap:()=>b.dataset.tbn}))}
 function renderRigBox(el){
   const rigs=getRigs().slice().sort(tbSort);
-  el.innerHTML=`<div class="row tbhead"><p class="sub">Spara dina riggar med krok, tafs och sänke. De går sedan att välja när du lägger ut ett spö, och du ser hur varje rigg fiskar.</p><button type="button" class="btn primary" id="rigNew">+ Ny rigg</button></div>
+  el.innerHTML=`<div class="row tbhead">${rigs.length?`<span class="sub">${rigs.length} rigg${rigs.length===1?'':'ar'}</span>`:'<p class="sub">Spara dina riggar med krok, tafs och sänke. De går sedan att välja när du lägger ut ett spö, och du ser hur varje rigg fiskar.</p>'}<button type="button" class="btn primary" id="rigNew">+ Ny rigg</button></div>
     ${rigs.length?`<div class="riglist">${rigs.map(r=>{const st=rigStats(r.name);return `<div class="rigcard tbrig">${tbPic(r.photo,r.icon||'krok','big',r.name)}<div><div class="rigtop"><b>${esc(r.name)}</b><span class="row"><button type="button" class="btn small" data-rigedit="${esc(r.id)}">Ändra</button><button type="button" class="btn small ghost" data-rigdel="${esc(r.id)}" aria-label="Ta bort ${esc(r.name)}">✕</button></span></div>
       ${rigRecipe(r)?`<p class="rigrec">${rigRecipe(r)}</p>`:''}<p class="sub" style="margin:4px 0 0">${st.n?`${st.n} pass · ${st.runs} runs · ${st.fish} fisk${st.h?` · ${fmt(st.runs/st.h*10,1)} runs per 10 h`:''}`:'Inte använd på något spö än.'}</p></div></div>`}).join('')}</div>`:'<div class="empty">Tackleboxen är tom. Lägg till din första rigg.</div>'}`;
   tbBindPics(el);
@@ -151,48 +165,63 @@ function renderRigBox(el){
   el.querySelectorAll('[data-rigdel]').forEach(b=>b.onclick=async()=>{const r=getRigs().find(x=>x.id===b.dataset.rigdel);if(!r||!confirm(`Ta bort ${r.name} ur tackleboxen? Spön där den använts behåller namnet.`))return;await saveRigs(getRigs().filter(x=>x.id!==r.id));if(r.photo)await tbDropPhotos([r.photo]);renderTackle()});
 }
 const tbReadyLeft=()=>{const have=new Set(all.filter(x=>x.kind==='bcat'&&!x.deleted).flatMap(x=>[x.id,normB(x.name)]));return BCAT_READY.filter(r=>!have.has('bcat-'+r[0])&&!have.has(normB(r[1])))};
-const tbReadyHtml=()=>`<div class="tbready">${tbReadyLeft().map(r=>`<button type="button" class="tbchip" data-ready="${r[0]}">${tbSvg(r[2])}<span>${esc(r[1])}</span></button>`).join('')}</div>`;
+const tbReadyHtml=m=>`<div class="tbready">${tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(r=>`<button type="button" class="tbchip" data-ready="${r[0]}">${tbSvg(r[2])}<span>${esc(r[1])}</span></button>`).join('')}<button type="button" class="tbchip" id="bcNew"><span class="tbplus" aria-hidden="true">+</span><span>Egen kategori</span></button></div>`;
 async function tbAddReady(key){const r=BCAT_READY.find(x=>x[0]===key);if(!r)return;const now=new Date().toISOString(),L=[{id:'bcat-'+r[0],kind:'bcat',name:r[1],icon:r[2],updatedAt:now},...(r[3]||[]).map(s=>({id:`bcat-${r[0]}-${s[0]}`,kind:'bcat',name:s[1],icon:s[2],parent:'bcat-'+r[0],updatedAt:now}))];
   for(const x of L)await put('passes',x);all=all.filter(x=>!L.some(y=>y.id===x.id)).concat(L);refresh();autoSync()}
 function renderBaitBox(el){
-  const T=bcats(),recs=baitRecs(),F=baitFish(),U=baitUsage(),q=normB(ui.tackQ),closed=tbClosed();
-  const known=new Set(recs.map(r=>normB(r.name))),hit=n=>!q||normB(n).includes(q);
-  const loose=[...recs.filter(r=>!T.by.has(r.cat)).map(r=>({key:normB(r.name),name:r.name,rec:r})),...U.filter(u=>!known.has(u.key)).map(u=>({key:u.key,name:u.name}))].filter(x=>hit(x.name)).sort(tbSort);
+  const T=bcats(),recs=baitRecs(),F=baitFish(),q=normB(ui.tackQ),menu=ui.tack,known=new Set(recs.map(r=>normB(r.name)));
+  const loose=[...recs.filter(r=>!T.by.has(r.cat)).map(r=>({key:normB(r.name),name:r.name,rec:r})),...baitUsage().filter(u=>!known.has(u.key)).map(u=>({key:u.key,name:u.name}))].sort(tbSort);
   for(const k of [...tbPick])if(!loose.some(x=>x.key===k))tbPick.delete(k);
-  const meta=(name,r)=>{const f=F.get(normB(name));return [f?fishN(f.n)+(f.big?`, störst ${fmt(f.big,3)} kg`:''):'',r&&r.notes?esc(r.notes):''].filter(Boolean).join(' · ')};
-  const tile=(r,c)=>`<div class="tbbait">${tbPic((r.photos||[])[0],r.icon||bcatIcon(T,c),'',r.name)}<button type="button" class="tbname" data-bedit="${esc(r.id)}"><b>${esc(r.name)}</b>${meta(r.name,r)?`<span class="sub">${meta(r.name,r)}</span>`:''}</button></div>`;
-  const of=c=>recs.filter(r=>r.cat===c.id),sum=L=>L.reduce((t,r)=>t+(F.get(normB(r.name))||{n:0}).n,0);
-  const acts=(c,sub)=>`<button type="button" class="btn small" data-badd="${esc(c.id)}">+ Bete</button>${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small ghost" data-cedit="${esc(c.id)}" aria-label="Ändra ${esc(c.name)}">Ändra</button>`;
-  const cats=T.top.map(c=>{const subs=T.subs(c.id),own=of(c),allB=[...own,...subs.flatMap(of)];
-    const vis=(L,cs)=>cs.some(x=>hit(x.name))?L:L.filter(r=>hit(r.name));
-    const oV=vis(own,[c]),sV=subs.map(s=>({s,L:vis(of(s),[c,s])})).filter(x=>!q||x.L.length||hit(x.s.name)||hit(c.name));
-    if(q&&!oV.length&&!sV.length&&!hit(c.name))return '';const n=sum(allB);
-    return `<details class="tbcat" data-cat="${esc(c.id)}"${q||!closed.has(c.id)?' open':''}><summary>${tbPicIn(c,T)}<span class="tbct"><b>${esc(c.name)}</b><span class="sub">${allB.length} bete${allB.length===1?'':'n'}${n?' · '+fishN(n):''}</span></span></summary>
-      <div class="tbin"><div class="row tbacts">${acts(c)}</div>${oV.length?`<div class="tbgrid">${oV.map(r=>tile(r,c)).join('')}</div>`:''}
-      ${sV.map(({s,L})=>`<div class="tbsub" data-sub="${esc(s.id)}"><div class="tbsubh">${tbPicIn(s,T)}<b>${esc(s.name)}</b><span class="row">${acts(s,true)}</span></div>${L.length?`<div class="tbgrid">${L.map(r=>tile(r,s)).join('')}</div>`:'<p class="sub">Inga beten än.</p>'}</div>`).join('')}
-      ${!own.length&&!subs.length?'<p class="sub">Inga beten än.</p>':''}</div></details>`}).join('');
-  const ready=tbReadyLeft();
-  el.innerHTML=`<div class="row tbhead"><p class="sub">Sortera dina beten i egna kategorier och undergrupper, med bild eller ikon. De föreslås när du fyller i bete på spö, fångst och mäskning.</p><span class="row"><button type="button" class="btn" id="bcNew">+ Ny kategori</button><button type="button" class="btn primary" id="btNew">+ Nytt bete</button></span></div>
-    ${recs.length+loose.length>8||q?`<input id="tbQ" type="search" placeholder="Sök bete eller kategori" aria-label="Sök bete eller kategori" value="${esc(ui.tackQ||'')}">`:''}
-    ${T.top.length?`<div class="tbcats">${cats||(loose.length?'':'<div class="empty">Inga beten hittades.</div>')}</div>`:q?'':`<div class="tbstart"><h3>Börja med en kategori</h3><p class="sub">Tryck på dem du använder. Namn, ikon och undergrupper går att ändra, och du kan göra helt egna med + Ny kategori.</p>${tbReadyHtml()}</div>`}
-    ${loose.length?`<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">${T.top.length?'Kryssa i beten och välj vart de ska. Tryck på namnet för att lägga till bild och anteckning.':'Beten som redan finns i din dagbok. Lägg till en kategori, så kan du sortera in dem.'}</p>
-      <div class="tbgrid">${loose.map(x=>`<div class="tbbait">${T.top.length?`<input type="checkbox" data-pick="${esc(x.key)}" aria-label="Välj ${esc(x.name)}"${tbPick.has(x.key)?' checked':''}>`:''}${x.rec&&((x.rec.photos||[])[0]||x.rec.icon)?tbPic((x.rec.photos||[])[0],x.rec.icon,'',x.name):''}<button type="button" class="tbname" data-bname="${esc(x.name)}"${x.rec?` data-bedit="${esc(x.rec.id)}"`:''}><b>${esc(x.name)}</b>${meta(x.name,x.rec)?`<span class="sub">${meta(x.name,x.rec)}</span>`:''}</button></div>`).join('')}</div>
-      ${T.top.length?`<div class="tbmove" id="tbMove"${tbPick.size?'':' hidden'}><span id="tbMoveN"></span><select id="tbMoveTo" aria-label="Kategori">${bcatOptions(T,ui.tackTo)}</select><button type="button" class="btn small primary" id="tbMoveGo">Flytta</button></div>`:''}</section>`:''}
-    ${T.top.length&&ready.length&&!q?`<details class="tbmore"><summary>Fler färdiga kategorier</summary>${tbReadyHtml()}</details>`:''}`;
+  const of=c=>recs.filter(r=>r.cat===c.id),allOf=c=>[c,...T.subs(c.id)].flatMap(of),nB=n=>`${n} bete${n===1?'':'n'}`;
+  const count=L=>{const n=L.reduce((t,r)=>t+(F.get(normB(r.name))||{n:0}).n,0);return (L.length?nB(L.length):'Inga beten än')+(n?' · '+fishN(n):'')};
+  const meta=(name,r,where)=>{const f=F.get(normB(name));return [where?esc(where):'',f?fishN(f.n)+(f.big?`, störst ${fmt(f.big,3)} kg`:''):'',r&&r.notes?esc(r.notes):''].filter(Boolean).join(' · ')};
+  const row=(name,r,c,o={})=>{const m=meta(name,r,o.where),ph=r&&(r.photos||[])[0],ic=r&&r.icon||(c?bcatIcon(T,c):'');return `<div class="tbbait">${o.pick?`<input type="checkbox" data-pick="${esc(normB(name))}" aria-label="Välj ${esc(name)}"${tbPick.has(normB(name))?' checked':''}>`:''}${ph||ic?tbPic(ph,ic,'',name):''}<button type="button" class="tbname" ${r?`data-bedit="${esc(r.id)}"`:`data-bname="${esc(name)}"`}><b>${esc(name)}</b>${m?`<span class="sub">${m}</span>`:''}</button></div>`};
+  const grid=(L,c)=>L.length?`<div class="tbgrid">${L.map(r=>row(r.name,r,c)).join('')}</div>`:'';
+  const tiles=L=>`<div class="tbtiles">${L.map(c=>`<button type="button" class="tbtile" data-cat="${esc(c.id)}">${tbPicIn(c,T)}<b>${esc(c.name)}</b><span class="sub">${count(allOf(c))}</span></button>`).join('')}</div>`;
+  const back=()=>`<button type="button" class="tbback" id="tbBack">‹ ${esc(TB_MENUS.find(m=>m[0]===menu)[1])}</button>`;
+  const cat=T.top.find(c=>c.id===ui.tackCat);
+  if(ui.tackCat==='osorterat'&&loose.length)el.innerHTML=tbLooseHtml();
+  else if(cat)el.innerHTML=tbCatHtml(cat);
+  else{if(ui.tackCat){const own=NI>0&&NAV[NI]&&NAV[NI].c===ui.tackCat;ui.tackCat='';if(own)history.back()}   // kategorin är borttagen, eller allt är sorterat
+    el.innerHTML=tbMenuHtml()}
+
+  /* Rutorna i en huvudmeny, eller sökträffar från alla menyer */
+  function tbMenuHtml(){
+    const mine=T.top.filter(c=>bcatMenu(T,c)===menu),search=recs.length+loose.length>8||q;
+    const head=`<div class="row tbhead">${search?`<input id="tbQ" type="search" placeholder="Sök bland alla beten" aria-label="Sök bete eller kategori" value="${esc(ui.tackQ||'')}">`:'<span></span>'}<button type="button" class="btn primary" id="btNew">+ Nytt bete</button></div>`;
+    if(q){const cs=T.top.filter(c=>[c,...T.subs(c.id)].some(x=>normB(x.name).includes(q))),bs=recs.filter(r=>T.by.has(r.cat)&&normB(r.name).includes(q)),ls=loose.filter(x=>x.key.includes(q));
+      const path=r=>{const c=T.by.get(r.cat),p=T.parentOf(c);return (p?p.name+' › ':'')+c.name};
+      return head+(cs.length?tiles(cs):'')+(bs.length||ls.length?`<div class="tbgrid">${bs.map(r=>row(r.name,r,T.by.get(r.cat),{where:path(r)})).join('')}${ls.map(x=>row(x.name,x.rec,null,{where:'Inte sorterad'})).join('')}</div>`:'')+(cs.length||bs.length||ls.length?'':'<div class="empty">Inga beten hittades.</div>')}
+    return head+(loose.length?`<button type="button" class="tbnote" id="tbLoose"><span><b>${nB(loose.length)} är inte sortera${loose.length===1?'t':'de'}</b><span class="sub">Finns i dagboken men ligger inte i någon kategori.</span></span><span class="tbgo">Sortera ›</span></button>`:'')
+      +(mine.length?tiles(mine):'')
+      +`<details class="tbmore"${mine.length?'':' open'}><summary>Lägg till kategori</summary>${mine.length?'':'<p class="sub">Tryck på dem du använder. Namn, ikon och undergrupper går att ändra.</p>'}${tbReadyHtml(menu)}</details>`}
+  /* En kategori: undergrupperna som val överst, betena under. Knapparna gäller det som är valt. */
+  function tbCatHtml(c){
+    const subs=T.subs(c.id),sub=subs.find(x=>x.id===ui.tackSub),cur=sub||c,own=of(c);if(!sub)ui.tackSub='';
+    const list=sub?grid(of(sub),sub):grid(own,c)+subs.filter(x=>of(x).length).map(x=>`<div class="tbsub" data-sub="${esc(x.id)}"><h4>${esc(x.name)}</h4>${grid(of(x),x)}</div>`).join('');
+    return `${back()}<div class="tbcath" data-cat="${esc(c.id)}">${tbPicIn(c,T)}<div class="tbct"><h3>${esc(c.name)}</h3><span class="sub">${count(allOf(c))}</span></div><button type="button" class="btn primary" data-badd="${esc(cur.id)}">+ Bete</button></div>
+      ${subs.length?`<div class="tbsubs" role="group" aria-label="Undergrupp">${[['','Alla',allOf(c).length],...subs.map(x=>[x.id,x.name,of(x).length])].map(([id,l,n])=>`<button type="button" data-subsel="${esc(id)}" aria-pressed="${ui.tackSub===id}">${esc(l)} <span>${n}</span></button>`).join('')}</div>`:''}
+      <div class="tblist">${list||'<div class="empty">Inga beten än. Tryck + Bete för att lägga till.</div>'}</div>
+      <div class="row tbacts">${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
+  function tbLooseHtml(){
+    return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">${T.top.length?'Kryssa i beten och välj vart de ska. Tryck på namnet för att lägga till bild och anteckning.':'Lägg till en kategori först, så kan du sortera in betena.'}</p>
+      <div class="tbgrid">${loose.map(x=>row(x.name,x.rec,null,{pick:T.top.length})).join('')}</div>
+      ${T.top.length?`<div class="tbmove" id="tbMove"${tbPick.size?'':' hidden'}><span id="tbMoveN"></span><select id="tbMoveTo" aria-label="Kategori">${bcatOptions(T,ui.tackTo)}</select><button type="button" class="btn small primary" id="tbMoveGo">Flytta</button></div>`:''}</section>`}
+
   tbBindPics(el);
   const on=(s,f)=>el.querySelectorAll(s).forEach(b=>b.onclick=()=>f(b.dataset,b));
-  $('#btNew').onclick=()=>openBaitDlg(null,{});$('#bcNew').onclick=()=>openBcatDlg(null,'');
+  on('#btNew',()=>openBaitDlg(null,{}));on('#bcNew',()=>openBcatDlg(null,''));on('#tbBack',tbUp);on('#tbLoose',()=>tbOpen('osorterat'));
   const Q=$('#tbQ');if(Q)Q.oninput=()=>{ui.tackQ=Q.value;renderTackle()};
+  on('.tbtile',d=>{ui.tack=bcatMenu(T,T.by.get(d.cat));tbOpen(d.cat)});on('[data-subsel]',d=>{ui.tackSub=d.subsel;renderTackle()});
   on('[data-badd]',d=>openBaitDlg(null,{cat:d.badd}));on('[data-csub]',d=>openBcatDlg(null,d.csub));on('[data-cedit]',d=>openBcatDlg(d.cedit,''));
   on('.tbname',d=>openBaitDlg(d.bedit||null,{name:d.bname||''}));
   on('[data-ready]',async(d,b)=>{b.disabled=true;await tbAddReady(d.ready);renderTackle()});
-  el.querySelectorAll('.tbcat').forEach(d=>d.querySelector('summary').addEventListener('click',()=>{const s=tbClosed();if(d.open)s.add(d.dataset.cat);else s.delete(d.dataset.cat);ls.set('fd_bcat',JSON.stringify([...s]))}));
   const upd=()=>{const m=$('#tbMove');if(!m)return;m.hidden=!tbPick.size;$('#tbMoveN').textContent=`${tbPick.size} valda till`};upd();
   el.querySelectorAll('[data-pick]').forEach(i=>i.onchange=()=>{if(i.checked)tbPick.add(i.dataset.pick);else tbPick.delete(i.dataset.pick);upd()});
   if($('#tbMoveGo'))$('#tbMoveGo').onclick=async()=>{const cat=$('#tbMoveTo').value;ui.tackTo=cat;const now=new Date().toISOString(),L=loose.filter(x=>tbPick.has(x.key)).map(x=>({...(x.rec||{id:uid(),kind:'bait',name:x.name}),cat,updatedAt:now}));if(!L.length)return;
     for(const r of L)await put('passes',r);all=all.filter(x=>!L.some(r=>r.id===x.id)).concat(L);tbPick.clear();refresh();autoSync();toast(`${L.length} bete${L.length===1?'':'n'} flyttade till ${(T.by.get(cat)||{}).name||''}`);renderTackle()};
 }
-/* Kategorins bild i rubriken. Inte en knapp: rubriken fälls ut och in när man trycker på den. */
+/* Kategorins bild i rutan. Inte en knapp: hela rutan är en. */
 function tbPicIn(c,T){const ph=(c.photos||[])[0];return `<span class="tbpic">${ph?`<img data-photo="${esc(ph)}" alt="">`:tbSvg(bcatIcon(T,c))}</span>`}
 
 /* ---------- rutorna för att lägga till och ändra ---------- */
@@ -247,15 +276,17 @@ function openBaitDlg(id,o){
   pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>bcatIcon(T,T.by.get($('#btCat').value)));
   $('#btCat').onchange=()=>{if(!pk.st.photo&&!pk.st.icon)pk.draw()}}
 function openBcatDlg(id,parent){
-  const T=bcats(),rec=id&&T.by.get(id),c=rec||{name:'',parent},subs=rec?T.subs(rec.id):[],par=T.parentOf(c);let pk;
+  const T=bcats(),rec=id&&T.by.get(id),c=rec||{name:'',parent},subs=rec?T.subs(rec.id):[],par=T.parentOf(c),menu=rec?bcatMenu(T,rec):TB_MENUS.some(m=>m[0]===ui.tack)?ui.tack:'mete';let pk;
   const d=tbDlg(rec?'Ändra kategori':parent?'Ny undergrupp':'Ny kategori',`<label class="w2">Namn<input id="bcatName" value="${esc(c.name)}" placeholder="${parent?'t.ex. Popups':'t.ex. Partiklar'}"></label>
-    <label class="w2">Ligger under<select id="bcatPar"${subs.length?' disabled':''}><option value="">Ingen, den är en huvudkategori</option>${T.top.filter(x=>x.id!==c.id).map(x=>`<option value="${esc(x.id)}"${par&&par.id===x.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select>${subs.length?'<span class="sub">Kategorin har undergrupper och kan därför inte själv ligga under en annan.</span>':''}</label>`,async()=>{
+    <label class="w2">Ligger under<select id="bcatPar"${subs.length?' disabled':''}><option value="">Ingen, den är en egen kategori</option>${T.top.filter(x=>x.id!==c.id).map(x=>`<option value="${esc(x.id)}"${par&&par.id===x.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select>${subs.length?'<span class="sub">Kategorin har undergrupper och kan därför inte själv ligga under en annan.</span>':''}</label>
+    <label class="w2" id="bcatMenuL">Huvudmeny<select id="bcatMenu">${TB_MENUS.map(([k,l])=>`<option value="${k}"${k===menu?' selected':''}>${l}</option>`).join('')}</select></label>`,async()=>{
       const name=$('#bcatName').value.trim().replace(/\s+/g,' '),p=subs.length?'':$('#bcatPar').value;if(!name){toast('Ge kategorin ett namn');return}
       if((p?T.subs(p):T.top).some(x=>x.id!==c.id&&normB(x.name)===normB(name))){toast('Det finns redan en kategori med det namnet');return}
-      await pk.commit(st=>saveRec({...(rec||{}),id:rec?rec.id:uid(),kind:'bcat',name,parent:p,icon:st.icon,photos:st.photo?[st.photo]:[]}));toast('Kategorin sparades');return true},
+      await pk.commit(st=>saveRec({...(rec||{}),id:rec?rec.id:uid(),kind:'bcat',name,parent:p,menu:p?'':$('#bcatMenu').value,icon:st.icon,photos:st.photo?[st.photo]:[]}));if(!p)ui.tack=$('#bcatMenu').value;toast('Kategorin sparades');return true},
     rec?{label:'Ta bort',run:async()=>{const ids=new Set([rec.id,...subs.map(x=>x.id)]),to=par?par.id:'',L=all.filter(x=>x.kind==='bait'&&!x.deleted&&ids.has(x.cat));
       if(!confirm(`Ta bort ${rec.name}${subs.length?' och dess undergrupper':''}?${L.length?` Betena finns kvar och hamnar ${par?'i '+par.name:'under Inte sorterade'}.`:''}`))return;
       const now=new Date().toISOString();for(const b of L){b.cat=to;b.updatedAt=now;await put('passes',b)}
       const ph=[rec,...subs].flatMap(x=>x.photos||[]);await tbKill([...ids]);await tbDropPhotos(ph);autoSync();toast('Kategorin togs bort');return true}}:null);
   pk=tbPicker(d,{photo:(c.photos||[])[0],icon:c.icon},TB_BAITIC,()=>{const p=T.by.get($('#bcatPar').value);return p&&p.icon||'lada'});
-  $('#bcatPar').onchange=()=>{if(!pk.st.photo&&!pk.st.icon)pk.draw()}}
+  const men=()=>{$('#bcatMenuL').hidden=!!$('#bcatPar').value};men();
+  $('#bcatPar').onchange=()=>{men();if(!pk.st.photo&&!pk.st.icon)pk.draw()}}

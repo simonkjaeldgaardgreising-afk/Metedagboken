@@ -118,7 +118,7 @@ function navRestore(d){
     if(!d)return;
     if(d.t==='edit'||d.t==='lbx'){setTimeout(()=>history.back(),0);return}   // formulär kan inte återskapas: hoppa förbi
     closeAllOverlays();
-    if(d.t==='tab'){ui.tab=d.tab;ls.set('fd_tab',d.tab);render()}
+    if(d.t==='tab'){ui.tab=d.tab;ui.tackCat=d.c||'';if(d.m)ui.tack=d.m;ls.set('fd_tab',d.tab);render()}
     else if(d.t==='view'){if(passes.some(p=>p.id===d.id))openView(d.id,null,d.hl);else render()}
     else if(d.t==='water')openWaterView(d.w,d.sel);
     else if(d.t==='fish')openFishList(d.w,d.mode,d.sort);
@@ -221,7 +221,7 @@ if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
 }
 
 /* ---------- boot ---------- */
-function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ls.set('fd_tab',t);render()}
+function setTab(t){navPush({t:'tab',tab:t});ui.tab=t;ui.tackCat='';ls.set('fd_tab',t);render()}
 /* Flikarna är länkar (#flik), så att högerklick eller Ctrl-klick kan öppna dem i en ny flik. Vanligt klick byter flik som förut. */
 document.querySelectorAll('nav.tabs [data-tab]').forEach(b=>b.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();moreOpen(false);setTab(b.dataset.tab)});
 /* Appnamnet uppe till vänster leder till startsidan (Idag) */
