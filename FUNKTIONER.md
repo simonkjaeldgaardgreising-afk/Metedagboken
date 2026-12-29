@@ -2,6 +2,7 @@
 
 Uppslagsverk för Claude, flyttat från `CLAUDE.md` 2026-12-22. Läses inte automatiskt. Sök efter funktionen i stället för att läsa allt. Nyaste överst, en punkt per funktion på en rad. Datum och version anger när den släpptes.
 
+- Hundfoder under Pellets (2026-12-29g): ikonen `hundfoder` efter ägarens bild. Nya färdiga undergrupper i `BCAT_READY` erbjuds även den som redan har kategorin (`subsLeft`, knappen `data-rsub`), men inte om undergruppen har tagits bort.
 - Välja kategori för ett bete (2026-12-29e): `bcatOptions(T,sel,first)` visar även färdiga kategorier som inte är tillagda (`tbReadyLeft`), med menyn man står i först. Värdet är alltid kategorins id, och `bcatEnsure(id)` skapar den färdiga kategorin först när betet sparas eller flyttas. Samma lista i Ligger under (`#bcatPar`, 2026-12-29f), där bara huvudkategorierna.
 - Målart på kampanjer (2026-12-29d, ägarens önskan): fältet `target` på planen (typ `kamp`, `#plTarget`) och på mäskningskampanjen (`#cTarget`), flera med komma. `isTarget(c,target)` i `js/vatten.js` använder `spMatch` (Karp räknar även spegel-, fjäll- och läderkarp). `campStats` och `campResult` räknar bara målarten, övriga i `other`. Utan målart är allt som förut.
 - Länk på inköpslistan (2026-12-29c, ägarens önskan): fältet `url` på posten (`shop`). `shopParse()` plockar ut en http(s)-adress ur fältet, en länk utan namn får namnet ur adressen (`shopNameFromUrl`, sidan kan inte hämtas). ✎ (`ui.shopEdit`) ändrar namn och länk i raden. `shopUrl()` släpper bara igenom http(s).

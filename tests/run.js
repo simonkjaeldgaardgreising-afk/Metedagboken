@@ -3334,6 +3334,10 @@ const scenarios = {
     check('samma bete två gånger stoppas', !!(await page.$('#tbDlg[open]'))); await page.click('#rgCancel');
     await page.click('.tbmore summary'); await page.click('#bcNew'); await page.fill('#bcatName', 'Trolling'); await page.selectOption('#bcatMenu', 'spinn'); await page.click('#rgSave'); await W(300);
     check('egen kategori hamnar i vald huvudmeny', /Trolling/.test(await txt('.tbtiles')) && await page.getAttribute('[data-tack=spinn]', 'aria-pressed') === 'true');
+    { const r = await page.evaluate(async () => { const f = () => [...new DOMParser().parseFromString('<select>' + bcatOptions(bcats(), '', 'mete') + '</select>', 'text/html').querySelectorAll('option')].map(o => o.textContent + '=' + o.value);
+        await saveRec({ id: 'bcat-pellets', kind: 'bcat', name: 'Pellets', icon: 'pellets' }); const a = f().includes('– Hundfoder=bcat-pellets-hundfoder'); await bcatEnsure('bcat-pellets-hundfoder'); const T = bcats(), b = T.subs('bcat-pellets').map(x => x.name + x.icon).join();
+        await tbKill(['bcat-pellets-hundfoder']); const c = f().some(x => /Hundfoder/.test(x)); await tbKill(['bcat-pellets']); return [a, b, c]; });
+      check('ny färdig undergrupp går att välja i en kategori som redan finns', r[0] && r[1] === 'Hundfoderhundfoder' && !r[2], r); }
     await page.evaluate(() => { ui.tack = 'spinn'; ui.tackCat = ''; renderTackle(); }); await page.evaluate(() => { document.querySelector('.tbmore').open = true; }); await page.click('#bcNew'); await page.fill('#bcatName', 'Popper');
     { const o = await page.$$eval('#bcatPar optgroup', L => L.map(g => g.label + ':' + [...g.children].map(x => x.textContent).join())), r = await page.evaluate(() => bcats().by.has('bcat-ytbeten'));
       check('egen kategori kan ligga under alla kategorier', /^Spinn:.*Skeddrag.*Ytbeten/.test(o[0]) && /Partiklar/.test(o[1]) && /Flugor/.test(o[2]) && !/Popups|Nymfer/.test(o.join()), o);

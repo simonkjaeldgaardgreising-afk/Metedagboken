@@ -34,6 +34,8 @@ const TB_ICONS=(()=>{
   const burk=`<path d="M-5-6C-2-7.5 3-7.5 5.5-6 7-2 6.5 3 4 6.5 1 7.5-2 7.5-4.5 6.5-6.5 3-7-2-5-6z" fill="#dba20c"/><path d="M-5-5.5C-2-7 2-7 4-5.8 5.5-2 5 2.5 2.8 5.8 0 6.8-2.5 6.8-4.2 5.8-6 3-6.3-2-5-5.5z" fill="#ffdc34"/><path d="M-4-4.5C-2-5.5 1-5.5 2.5-4.6 2-2.5-3-2-4.5-2.5z" fill="#fff6bd"/><path d="M-3.5 1C-3.2 2.5-2.8 3.5-2.2 4.3" fill="none" stroke="#fff0a0" stroke-width="1.2" stroke-linecap="round"/>`;
   const tiger=`<circle r="9" fill="#96571f"/><circle cx="-.7" cy="-.9" r="8.1" fill="#e2ab60"/><path d="M-7.2 0C-5 2.5-2 2 0 3.500M1-7.500C3.5-6 5-4 5.800-1.500M-4 5.500C-2 6.5 0 6 2 6.8" fill="none" stroke="#a5642a" stroke-width="1.3" stroke-linecap="round"/><path d="M-1-1l1.800-.6M2.5-3l.8 1.300M-4.5-1.500l1.300.4M-1.5 1.800l-.2.1" stroke="#8a4e1c" stroke-width="1.2" stroke-linecap="round"/><ellipse cx="-3" cy="-5" rx="2.8" ry="1.5" transform="rotate(-25 -3 -5)" fill="#fde7b6"/><path d="M3 2.500l1.500.5 1.700-1 .3 2.200 1 1.300-1.800.8-.9 1.5-1.300-1.5-1.700.1.800-1.800z" fill="#432010"/>`;
   const para=`<path d="M-16 3C-15-6-5-11 5-9 12-7.5 17-2 16 2 14 7 5 9-4 9-11 9-16 7-16 3z" fill="#5a2a17"/><path d="M-13 4C-11-3-3-7 5-6 11-5 14.5-1 13.8 1.5 12 5 4 6.8-4 7-9 7-13 6.5-13 4z" fill="#f0d99a"/><path d="M-10 4C-8 0-2-3.5 4-3.5" fill="none" stroke="#fdf1cc" stroke-width="1.8" stroke-linecap="round"/><path d="M8-6.5C12-5.5 15-1.5 14.5 1.5 12.5 3 9.5 1 9-1.5 8.8-3 7-4.5 8-6.5z" fill="#7a3a1f"/>`;
+  /* Hundfoder: kantrund, torr kula med skrovlig yta */
+  const kula='<path d="M-6-7.5Q0-9.6 6-7.5Q8.8-6 8.8 0Q8.8 6 6.2 7.4Q0 9.4-6.2 7.4Q-8.8 6-8.8 0Q-8.8-6-6-7.5Z" fill="#6b4120"/><path d="M-6-7.5Q0-9.6 6-7.5Q8.2-6.3 8 0Q7.6 4.8 4.8 5.4Q-1 6.8-6 5.2Q-8.8 4-8.8-1Q-8.6-6.2-6-7.5Z" fill="#9c6735"/><path d="M-5.6-6Q-2-8 2-7.2Q3-5.4 .4-4.6Q-3.6-3.6-4.8-1.4Q-6.4 1.6-7.4 0Q-8-3.8-5.6-6Z" fill="#c08c52"/><g fill="#6b4120"><circle cx="-4.6" cy="1.4" r=".9"/><circle cx="1" cy=".4" r=".8"/><circle cx="5" cy="2.4" r=".9"/><circle cx="-1.2" cy="4" r=".8"/></g><g fill="#e0b27a"><circle cx="-2.6" cy="-5" r=".8"/><circle cx="2.4" cy="-5.4" r=".7"/><circle cx="-6.2" cy="-1" r=".7"/><circle cx="3.6" cy="-1" r=".7"/></g>';
   return {
     krok:['Krok',`<ellipse cx="29.2" cy="5.6" rx="2.1" ry="3.1" transform="rotate(-5 29.2 5.6)" fill="none" stroke="#8a6a2c" stroke-width="1.9"/>`+st('M29.6 9.2L31.8 27C33 36.5 28 43.6 22.5 43.6 17 43.6 14.4 39.5 16 35','#6e5220',3.4)+st('M29.6 9.2L31.8 27C33 36.5 28 43.6 22.5 43.6 17 43.6 14.4 39.5 16 35','#d3ab5c',2)+fyll('M14.3 36.8C14.3 32.5 15.2 28.5 16.8 24.8L17.6 31 20.4 37.4 17.6 35.4 17.4 37z','#d3ab5c',' stroke="#6e5220" stroke-width=".7" stroke-linejoin="round"')],
     harrigg:['Hårrigg',st('M38 19C42 19 44 21 47 20','#8a7a4a',1.6)+st('M25 18C21 17 18 15 13 13','#8a7a4a',1.6)+steel('M35 19H27C19 19 16 24 17 30 18 37 27 40 31 32')+st('M31 32l-3.5 1.2','#8796a0',1.4)+`<circle cx="36.5" cy="19" r="2.4" fill="none" stroke="#7f8f98" stroke-width="1.8"/>`+st('M26 19h6','#6b4a2b',4.2)+at(13,16,55,.72,tunna('#f6efda','#c8b88e','#fff'))+at(8,8,55,.72,tunna('#f6efda','#c8b88e','#fff'))],
@@ -51,6 +53,7 @@ const TB_ICONS=(()=>{
     not:['Tigernöt',[[25,12,20,.98],[12,25,-35,1.05],[36,26,70,1.05],[24,35,5,1.2]].map(([x,y,a,k])=>at(x,y,a,k,tiger)).join('')],
     paranot:['Paranöt',at(22,14,-18,1.08,para)+at(27,34,164,1.15,para)],
     plast:['Plastimitationer',steel('M35.2 13C34.8 19.5 31.5 25 26 25.6 20.5 26 17.3 22.7 17.8 18.7 18.2 15.8 20 13 22.3 10.6')+fyll('M20.2 11.5L25 7.4 23.2 13zM19 14.2L22.6 17.4 20.8 13z','#a9b7be')+st('M33 2.5C33.3 6 35.6 8 35.1 13','#4f7f6c',4)+st('M32.8 3.5C33 5.5 34.4 7 34.7 9','#8fb8a6',1.2)+`<circle cx="30.6" cy="25.8" r="1.8" fill="none" stroke="#7f8f98" stroke-width="1.5"/>`+st('M30.6 27.6V30','#7f8f98',2)+`<ellipse cx="30.6" cy="41.8" rx="8.6" ry="4.7" fill="#b81f63"/><ellipse cx="30.200000000000003" cy="41.3" rx="7.9" ry="4" fill="#ff4f9c"/><ellipse cx="27.6" cy="39.8" rx="3" ry="1" fill="#ffc4dd"/>`+`<ellipse cx="31.2" cy="33.6" rx="8.6" ry="4.7" fill="#b81f63"/><ellipse cx="30.8" cy="33.1" rx="7.9" ry="4" fill="#ff4f9c"/><ellipse cx="28.2" cy="31.6" rx="3" ry="1" fill="#ffc4dd"/>`+at(11.2,37,-12,1.28,fyll('M-5-6C-2-7.3 2-7.3 5-6 6.6-4.8 6.3-2.5 5.6 0 5 2.5 4.5 4.5 3.6 6 1.5 7-1.5 7-3.6 6-4.5 4.5-5 2.5-5.6 0-6.3-2.5-6.6-4.8-5-6z','#b81f63',' stroke="#b81f63" stroke-width="1" stroke-linejoin="round"')+fyll('M-4.8-5.5C-2-6.7 1.5-6.7 4-5.5 5.5-4.5 5-2.5 4.4 0 3.9 2.3 3.5 4 2.8 5.2 1 6-1.5 6-3.3 5.2-4 4-4.5 2.3-5 0-5.7-2.5-6-4.5-4.8-5.5z','#ff4f9c')+st('M-3.6-4C-1.8-4.8 0-4.9 1.6-4.5','#ffc4dd',1.3))],
+    hundfoder:['Hundfoder',[[25,9,14,.9],[11,23,-24,.9],[38,22,28,.9],[24,23,-8,1.06],[9,38,12,.9],[38.4,37,-18,.92],[25,39,9,.98]].map(([x,y,a,k])=>at(x,y,a,k,kula)).join('')],
     pellets:['Pellets',[[8,12,-20],[25,9,25],[15,26,10],[31,25,-30],[21,38,-8]].map(([x,y,a])=>`<g transform="rotate(${a} ${x+6} ${y})"><rect x="${x-1}" y="${y-5}" width="15" height="9" rx="2" fill="#7d6242"/><rect x="${x-1}" y="${y-5}" width="4" height="9" rx="2" fill="#a98a63"/></g>`).join('')],
     mask:['Mask',(K=>fyll(K.ut(),'#c9736b',' stroke="#8f423d" stroke-width="1.1" stroke-linejoin="round"')+fyll(K.ut(.3,.42,1.08),'#e9a79d')+st([.08,.13,.18,.23,.28,.47,.52,.57,.62,.67,.72,.77,.82,.87,.92].map(t=>K.ring(t,.8)).join(''),'#a9544d',.8)+st(K.linje(.1,.88,-.4),'#f0b9b1',1.3))(kropp([4,37,8,22,16,24,20,33,24,43,34,42,32,30,30,18,34,9,45,10],t=>4.2*Math.max(.07,Math.min(t<.3?1-(1-t/.3)**2:1,t>.6?1-(1-(1-t)/.4)**2:1))))],
     maggot:['Maggot',larv([5,14,9,4,20,3,27,9])+larv([42,28,46,20,42,9,32,6])+larv([24,41,31,45,41,42,43,33])+larv([13,42,4,37,2,28,7,20])+larv([14,20,21,17,31,22,33,33])],
@@ -78,7 +81,7 @@ const tbPic=(photo,icon,cls='',name='')=>photo?`<button type="button" class="tbp
    Fasta id, så att samma kategori som läggs till på två enheter blir en efter synken. */
 const BCAT_READY=[
   ['boilies','Boilies','boilie',[['bottenboilies','Boilies','boilie'],['popups','Popups','popup'],['wafters','Wafters','wafter']]],
-  ['partiklar','Partiklar','partikel'],['plastimitationer','Plastimitationer','plast'],['pellets','Pellets','pellets'],['naturliga','Mask och maggots','mask'],['deg','Deg och bröd','brod'],['betesfisk','Betesfisk','fisk'],
+  ['partiklar','Partiklar','partikel'],['plastimitationer','Plastimitationer','plast'],['pellets','Pellets','pellets',[['hundfoder','Hundfoder','hundfoder']]],['naturliga','Mask och maggots','mask'],['deg','Deg och bröd','brod'],['betesfisk','Betesfisk','fisk'],
   ['skeddrag','Skeddrag','skeddrag'],['genomlopare','Genomlöpare','genomlopare'],['spinnare','Spinnare','spinnare'],['spinnerbaits','Spinnerbaits','spinnerbait'],['wobbler','Wobbler','wobbler'],['jerkbaits','Jerkbaits','jerk'],['jiggar','Jiggar','jigg'],['ytbeten','Ytbeten','ytbete'],
   ['flugor','Flugor','fluga',[['torrflugor','Torrflugor','fluga'],['nymfer','Nymfer','fluga'],['streamers','Streamers','fluga']]],
   ['pirkar','Pirkar','pirk']];
@@ -117,12 +120,15 @@ function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).map(
 /* Listan att välja kategori ur: dina kategorier och de färdiga som inte är tillagda än, med menyn man står i först.
    Värdet är alltid kategorins id. En färdig kategori skapas av bcatEnsure() först när den används. */
 const readyRows=r=>[{id:'bcat-'+r[0],name:r[1],icon:r[2]},...(r[3]||[]).map(s=>({id:`bcat-${r[0]}-${s[0]}`,name:s[1],icon:s[2]}))];
+/* Färdiga undergrupper som tillkommit efter att du lade till kategorin. En som du tagit bort själv kommer inte tillbaka. */
+const subsLeft=(T,c)=>{const r=BCAT_READY.find(r=>c.id==='bcat-'+r[0]);return r?readyRows(r).slice(1).filter(x=>!all.some(y=>y.id===x.id)&&!T.subs(c.id).some(y=>normB(y.name)===normB(x.name))).map(x=>({...x,parent:c.id})):[]};
+const readyRow=(T,id)=>[...T.top.flatMap(c=>subsLeft(T,c)),...tbReadyLeft().flatMap(readyRows)].find(x=>x.id===id);
 /* own = kategorin som ändras i rutan Ny/Ändra kategori: då visas bara huvudkategorierna, utan den själv */
 const bcatOptions=(T,sel,first,own)=>[...TB_MENUS].sort((a,b)=>(b[0]===first)-(a[0]===first)).map(([m,l])=>{
-  const L=[...T.top.filter(c=>bcatMenu(T,c)===m).map(c=>[c,...T.subs(c.id)]),...tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(readyRows)].filter(g=>own==null||g[0].id!==own).map(g=>own==null?g:g.slice(0,1)).sort((a,b)=>tbSort(a[0],b[0]));
+  const L=[...T.top.filter(c=>bcatMenu(T,c)===m).map(c=>[c,...[...T.subs(c.id),...subsLeft(T,c)].sort(tbSort)]),...tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(readyRows)].filter(g=>own==null||g[0].id!==own).map(g=>own==null?g:g.slice(0,1)).sort((a,b)=>tbSort(a[0],b[0]));
   return L.length?`<optgroup label="${l}">${L.flat().map(x=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${L.some(g=>g[0]===x)?'':'– '}${esc(x.name)}</option>`).join('')}</optgroup>`:''}).join('');
 const readyOf=id=>tbReadyLeft().find(r=>readyRows(r).some(x=>x.id===id));
-async function bcatEnsure(id){const r=id&&!bcats().by.has(id)&&readyOf(id);if(r)await tbAddReady(r[0])}
+async function bcatEnsure(id){const T=bcats();if(!id||T.by.has(id))return;const r=readyOf(id),s=!r&&readyRow(T,id);if(r)await tbAddReady(r[0]);else if(s)await saveRec({...s,kind:'bcat'})}
 const bcatIcon=(T,c)=>c?c.icon||(T.parentOf(c)||{}).icon||'lada':'lada';
 /* Egna fiskar per bete (andras räknas inte, som i resten av statistiken) */
 function baitFish(){const m=new Map();for(const p of passes)for(const c of p.catches||[]){if(c.angler||!c.species)continue;const k=normB(c.bait||p.bait);if(!k)continue;
@@ -212,7 +218,7 @@ function renderBaitBox(el){
     return `${back()}<div class="tbcath" data-cat="${esc(c.id)}">${tbPicIn(c,T)}<div class="tbct"><h3>${esc(c.name)}</h3><span class="sub">${count(allOf(c))}</span></div><button type="button" class="btn primary" data-badd="${esc(cur.id)}">+ Bete</button></div>
       ${subs.length?`<div class="tbsubs" role="group" aria-label="Undergrupp">${[['','Alla',allOf(c).length],...subs.map(x=>[x.id,x.name,of(x).length])].map(([id,l,n])=>`<button type="button" data-subsel="${esc(id)}" aria-pressed="${ui.tackSub===id}">${esc(l)} <span>${n}</span></button>`).join('')}</div>`:''}
       <div class="tblist">${list||'<div class="empty">Inga beten än. Tryck + Bete för att lägga till.</div>'}</div>
-      <div class="row tbacts">${allOf(c).some(r=>F.has(normB(r.name)))?`<button type="button" class="btn small" id="tbAll">Alla fångster i ${esc(c.name)}</button>`:''}${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
+      <div class="row tbacts">${allOf(c).some(r=>F.has(normB(r.name)))?`<button type="button" class="btn small" id="tbAll">Alla fångster i ${esc(c.name)}</button>`:''}${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>${subsLeft(T,c).map(x=>`<button type="button" class="btn small" data-rsub="${esc(x.id)}">+ ${esc(x.name)}</button>`).join('')}`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
   function tbLooseHtml(){
     return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">Kryssa i beten och välj vart de ska. Tryck på namnet för att se fångsterna eller ändra betet.</p>
       <div class="tbgrid">${loose.map(x=>row(x.name,x.rec,null,{pick:true})).join('')}</div>
@@ -224,6 +230,7 @@ function renderBaitBox(el){
   const Q=$('#tbQ');if(Q)Q.oninput=()=>{ui.tackQ=Q.value;renderTackle()};
   on('.tbtile',d=>{ui.tack=bcatMenu(T,T.by.get(d.cat));tbOpen(d.cat)});on('[data-subsel]',d=>{ui.tackSub=d.subsel;renderTackle()});
   on('[data-badd]',d=>openBaitDlg(null,{cat:d.badd}));on('[data-csub]',d=>openBcatDlg(null,d.csub));on('[data-cedit]',d=>openBcatDlg(d.cedit,''));
+  on('[data-rsub]',async(d,b)=>{b.disabled=true;await bcatEnsure(d.rsub);renderTackle()});
   on('.tbname',d=>openBaitView({k:normB(d.bname)}));on('#tbAll',()=>openBaitView({c:cat.id}));
   on('[data-ready]',async(d,b)=>{b.disabled=true;await tbAddReady(d.ready);renderTackle()});
   const upd=()=>{const m=$('#tbMove');if(!m)return;m.hidden=!tbPick.size;$('#tbMoveN').textContent=`${tbPick.size} valda till`};upd();
@@ -316,7 +323,7 @@ function openBaitDlg(id,o){
     rec?{label:'Ta bort',run:async()=>{if(!confirm(used?`Ta bort ${rec.name} ur tackleboxen? Dagboken ändras inte, så betet visas under Inte sorterade.`:`Ta bort ${rec.name}?`))return;
       await tbKill(same());await tbDropPhotos(rec.photos||[]);autoSync();toast('Betet togs bort');if(o.done)setTimeout(()=>o.done(key));return true}}:null);
   fillBaitAll();
-  pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>{const v=$('#btCat').value,r=!T.by.has(v)&&readyOf(v);return r?readyRows(r).find(x=>x.id===v).icon:bcatIcon(T,T.by.get(v))});
+  pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>{const v=$('#btCat').value,r=!T.by.has(v)&&readyRow(T,v);return r?r.icon:bcatIcon(T,T.by.get(v))});
   $('#btCat').onchange=()=>{if(!pk.st.photo&&!pk.st.icon)pk.draw()}}
 function openBcatDlg(id,parent){
   const T=bcats(),rec=id&&T.by.get(id),c=rec||{name:'',parent},subs=rec?T.subs(rec.id):[],par=T.parentOf(c),menu=rec?bcatMenu(T,rec):TB_MENUS.some(m=>m[0]===ui.tack)?ui.tack:'mete';let pk;
