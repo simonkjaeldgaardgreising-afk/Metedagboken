@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-29b',punkter:['Undergruppen Bottenboilies i Tacklebox heter nu <b>Boilies</b>.']},
   {id:'2026-12-29a',punkter:['<b>Tacklebox är lättare att hitta i.</b> Överst finns menyerna <b>Mete</b>, <b>Spinn</b>, <b>Övrigt</b> och <b>Riggar</b>. Kategorierna är rutor: tryck på en för att se betena, och välj undergrupp överst. Sökningen letar bland alla beten. Vilken meny en egen kategori ligger i väljer du under Ändra kategorin.']},
   {id:'2026-12-28r',punkter:['Ny ikon och ny färdig kategori i Tacklebox: <b>Plastimitationer</b>. Ikonen <b>Wobbler</b> är omritad.']},
   {id:'2026-12-28q',punkter:['Ikonerna <b>Jigg</b> och <b>Genomlöpare</b> är omritade.']},

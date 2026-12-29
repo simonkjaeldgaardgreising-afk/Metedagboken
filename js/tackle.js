@@ -77,7 +77,7 @@ const tbPic=(photo,icon,cls='',name='')=>photo?`<button type="button" class="tbp
 /* ---------- färdiga kategorier ----------
    Fasta id, så att samma kategori som läggs till på två enheter blir en efter synken. */
 const BCAT_READY=[
-  ['boilies','Boilies','boilie',[['bottenboilies','Bottenboilies','boilie'],['popups','Popups','popup'],['wafters','Wafters','wafter']]],
+  ['boilies','Boilies','boilie',[['bottenboilies','Boilies','boilie'],['popups','Popups','popup'],['wafters','Wafters','wafter']]],
   ['partiklar','Partiklar','partikel'],['plastimitationer','Plastimitationer','plast'],['pellets','Pellets','pellets'],['naturliga','Mask och maggots','mask'],['deg','Deg och bröd','brod'],['betesfisk','Betesfisk','fisk'],
   ['skeddrag','Skeddrag','skeddrag'],['genomlopare','Genomlöpare','genomlopare'],['spinnare','Spinnare','spinnare'],['spinnerbaits','Spinnerbaits','spinnerbait'],['wobbler','Wobbler','wobbler'],['jerkbaits','Jerkbaits','jerk'],['jiggar','Jiggar','jigg'],['ytbeten','Ytbeten','ytbete'],
   ['flugor','Flugor','fluga',[['torrflugor','Torrflugor','fluga'],['nymfer','Nymfer','fluga'],['streamers','Streamers','fluga']]],
@@ -109,7 +109,9 @@ function baitRecs(){const m=new Map();for(const x of all)if(x.kind==='bait'&&!x.
 /* Namnen som föreslås i betesfälten: använda beten, tackleboxens beten och de vanligaste */
 function baitNames(){const s=new Set();return [...baitUsage().map(b=>b.name),...baitRecs().map(b=>b.name),...BAITS].filter(n=>{const k=normB(n);return !s.has(k)&&s.add(k)})}
 /* top: huvudkategorierna, subs(id): undergrupperna. En undergrupp vars huvudkategori saknas eller själv är en undergrupp visas som huvudkategori. */
-function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).sort(tbSort),by=new Map(L.map(c=>[c.id,c]));
+/* Undergruppen hette Bottenboilies till 2026-12-29b. Redan sparade visas med det nya namnet utan att posten skrivs om. */
+const bcatName=c=>c.id==='bcat-boilies-bottenboilies'&&c.name==='Bottenboilies'?{...c,name:'Boilies'}:c;
+function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).map(bcatName).sort(tbSort),by=new Map(L.map(c=>[c.id,c]));
   const isSub=c=>!!(c.parent&&by.has(c.parent)&&!by.get(c.parent).parent);
   return {by,top:L.filter(c=>!isSub(c)),subs:id=>L.filter(c=>c.parent===id&&isSub(c)),parentOf:c=>isSub(c)?by.get(c.parent):null}}
 const bcatOptions=(T,sel)=>TB_MENUS.map(([m,l])=>{const L=T.top.filter(c=>bcatMenu(T,c)===m);return L.length?`<optgroup label="${l}">${L.map(c=>[c,...T.subs(c.id)].map((x,i)=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${i?'– ':''}${esc(x.name)}</option>`).join('')).join('')}</optgroup>`:''}).join('');

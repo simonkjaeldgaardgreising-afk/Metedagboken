@@ -3278,6 +3278,8 @@ const scenarios = {
     check('färdiga kategorier ligger i rätt huvudmeny', /Partiklar/.test(rdy.mete) && !/Skeddrag/.test(rdy.mete) && /Skeddrag.*Genomlöpare/.test(rdy.spinn) && !/Boilies/.test(rdy.spinn) && /Flugor/.test(rdy.ovrigt), rdy);
     await page.click('[data-ready=boilies]'); await W(300); await page.click('.tbmore summary'); await page.click('[data-ready=partiklar]'); await W(300);
     await open('bcat-boilies'); check('Boilies får undergruppen Popups', /Popups/.test(await txt('.tbsubs')));
+    await page.evaluate(() => { all.find(x => x.id === 'bcat-boilies-bottenboilies').name = 'Bottenboilies'; renderTackle(); });
+    check('gamla Bottenboilies visas som Boilies', /Boilies/.test(await txt('.tbsubs')) && !/Bottenboilies/.test(await txt('#tbBody')), await txt('.tbsubs'));
     await page.goBack(); await W(300);
     check('bakåtknappen går till rutorna', !!(await page.$('.tbtile')) && await page.evaluate(() => ui.tab) === 'tackle');
     await page.click('#tbLoose'); await W(200);
