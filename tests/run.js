@@ -3291,7 +3291,8 @@ const scenarios = {
     const txt = s => page.textContent(s), up = async () => { await page.click('#tbBack'); await W(200); }, open = async (c, sub) => { await page.click(`.tbtile[data-cat=${c}]`); await W(200); if (sub) { await page.click(`[data-subsel=${sub}]`); await W(150); } };
     check('huvudmenyerna', (await page.$$eval('[data-tack]', L => L.map(x => x.textContent).join())) === 'Mete,Spinn,Övrigt,Riggar');
     await page.click('#tbLoose'); await W(200);
-    check('dagbokens beten visas som inte sorterade', /Fodermajs/.test(await txt('.tbloose')) && /Tigernöt/.test(await txt('.tbloose')) && !(await page.$('[data-pick]')));
+    check('dagbokens beten visas som inte sorterade', /Fodermajs/.test(await txt('.tbloose')) && /Tigernöt/.test(await txt('.tbloose')) && !!(await page.$('[data-pick]')));
+    check('alla färdiga kategorier går att välja innan de lagts till', await page.$$eval('#tbMoveTo option', L => { const v = L.map(x => x.value); return ['bcat-flugor', 'bcat-flugor-nymfer', 'bcat-jerkbaits', 'bcat-partiklar'].every(x => v.includes(x)) && !L[0].value; }));
     await up();
     const rdy = {}; for (const m of ['spinn', 'ovrigt', 'mete']) { await page.click(`[data-tack=${m}]`); await W(100); rdy[m] = await txt('.tbready'); }
     check('färdiga kategorier ligger i rätt huvudmeny', /Partiklar/.test(rdy.mete) && !/Skeddrag/.test(rdy.mete) && /Skeddrag.*Genomlöpare/.test(rdy.spinn) && !/Boilies/.test(rdy.spinn) && /Flugor/.test(rdy.ovrigt), rdy);
@@ -3302,7 +3303,7 @@ const scenarios = {
     await page.goBack(); await W(300);
     check('bakåtknappen går till rutorna', !!(await page.$('.tbtile')) && await page.evaluate(() => ui.tab) === 'tackle');
     await page.click('#tbLoose'); await W(200);
-    check('kategorierna är grupperade efter huvudmeny i listan', (await page.$$eval('#tbMoveTo optgroup', L => L.map(x => x.label).join())) === 'Mete');
+    check('kategorierna är grupperade efter huvudmeny i listan', (await page.$$eval('#tbMoveTo optgroup', L => L.map(x => x.label).join())) === 'Mete,Spinn,Övrigt');
     await page.check('[data-pick="tigernöt"]'); await page.check('[data-pick=fodermajs]'); await page.selectOption('#tbMoveTo', 'bcat-partiklar'); await page.click('#tbMoveGo'); await W(300);
     check('flyttade beten försvinner ur Inte sorterade', !/Tigernöt/.test(await txt('.tbloose')) && /Rosa popup/.test(await txt('.tbloose')));
     await up(); await open('bcat-partiklar'); const part = await txt('#tbBody');
@@ -3313,6 +3314,14 @@ const scenarios = {
     await page.selectOption('#btCat', 'bcat-boilies-popups'); await page.setInputFiles('#tbFile', { name: 'a.png', mimeType: 'image/png', buffer: PNG }); await W(400); await page.click('#rgSave'); await W(600);
     check('betets sida uppdateras efter ändring', /Boilies › Popups/.test(await txt('#baitView')) && !!(await page.$('#baitView img[data-photo][src^=blob]')));
     await page.click('#viewSheet [data-close]'); await W(400);
+    { const r = await page.evaluate(async () => { await saveRec({ id: 'flu1', kind: 'bait', name: 'Sunray Shadow' }); ui.tack = 'spinn'; ui.tackCat = ''; ui.tackTo = ''; renderTackle(); return !!all.find(x => x.id === 'bcat-flugor'); });
+      await page.click('#tbLoose'); await W(200); const g = await page.$$eval('#tbMoveTo optgroup', L => L.map(x => x.label).join());
+      await page.check('[data-pick="sunray shadow"]'); await page.click('#tbMoveGo'); await W(150); const kvar = !!(await page.$('[data-pick="sunray shadow"]'));
+      await page.selectOption('#tbMoveTo', 'bcat-flugor-streamers'); await page.click('#tbMoveGo'); await W(300);
+      const e = await page.evaluate(() => [all.find(x => x.id === 'flu1').cat, bcats().by.has('bcat-flugor'), bcats().parentOf(bcats().by.get('bcat-flugor-streamers')).id].join());
+      check('menyn man står i ligger först i listan', g === 'Spinn,Mete,Övrigt', g); check('inget flyttas utan vald kategori', kvar);
+      check('en färdig kategori skapas när den väljs', !r && e === 'bcat-flugor-streamers,true,bcat-flugor', e);
+      await page.evaluate(async () => { await tbKill(['flu1', 'bcat-flugor', 'bcat-flugor-torrflugor', 'bcat-flugor-nymfer', 'bcat-flugor-streamers']); ui.tack = 'mete'; ui.tackCat = ''; renderTackle(); }); await W(200); }
     check('när allt är sorterat visas rutorna', !!(await page.$('.tbtile')) && !(await page.$('#tbLoose')));
     await open('bcat-boilies');
     check('bete med bild i undergrupp', !!(await page.$('[data-sub=bcat-boilies-popups] img[data-photo][src^=blob]')) && /Rosa popup/.test(await txt('[data-sub=bcat-boilies-popups]')));

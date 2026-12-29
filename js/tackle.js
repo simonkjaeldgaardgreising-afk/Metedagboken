@@ -114,7 +114,14 @@ const bcatName=c=>c.id==='bcat-boilies-bottenboilies'&&c.name==='Bottenboilies'?
 function bcats(){const L=all.filter(x=>x.kind==='bcat'&&!x.deleted&&x.name).map(bcatName).sort(tbSort),by=new Map(L.map(c=>[c.id,c]));
   const isSub=c=>!!(c.parent&&by.has(c.parent)&&!by.get(c.parent).parent);
   return {by,top:L.filter(c=>!isSub(c)),subs:id=>L.filter(c=>c.parent===id&&isSub(c)),parentOf:c=>isSub(c)?by.get(c.parent):null}}
-const bcatOptions=(T,sel)=>TB_MENUS.map(([m,l])=>{const L=T.top.filter(c=>bcatMenu(T,c)===m);return L.length?`<optgroup label="${l}">${L.map(c=>[c,...T.subs(c.id)].map((x,i)=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${i?'– ':''}${esc(x.name)}</option>`).join('')).join('')}</optgroup>`:''}).join('');
+/* Listan att välja kategori ur: dina kategorier och de färdiga som inte är tillagda än, med menyn man står i först.
+   Värdet är alltid kategorins id. En färdig kategori skapas av bcatEnsure() först när den används. */
+const readyRows=r=>[{id:'bcat-'+r[0],name:r[1],icon:r[2]},...(r[3]||[]).map(s=>({id:`bcat-${r[0]}-${s[0]}`,name:s[1],icon:s[2]}))];
+const bcatOptions=(T,sel,first)=>[...TB_MENUS].sort((a,b)=>(b[0]===first)-(a[0]===first)).map(([m,l])=>{
+  const L=[...T.top.filter(c=>bcatMenu(T,c)===m).map(c=>[c,...T.subs(c.id)]),...tbReadyLeft().filter(r=>readyMenu(r[0])===m).map(readyRows)].sort((a,b)=>tbSort(a[0],b[0]));
+  return L.length?`<optgroup label="${l}">${L.flat().map(x=>`<option value="${esc(x.id)}"${x.id===sel?' selected':''}>${L.some(g=>g[0]===x)?'':'– '}${esc(x.name)}</option>`).join('')}</optgroup>`:''}).join('');
+const readyOf=id=>tbReadyLeft().find(r=>readyRows(r).some(x=>x.id===id));
+async function bcatEnsure(id){const r=id&&!bcats().by.has(id)&&readyOf(id);if(r)await tbAddReady(r[0])}
 const bcatIcon=(T,c)=>c?c.icon||(T.parentOf(c)||{}).icon||'lada':'lada';
 /* Egna fiskar per bete (andras räknas inte, som i resten av statistiken) */
 function baitFish(){const m=new Map();for(const p of passes)for(const c of p.catches||[]){if(c.angler||!c.species)continue;const k=normB(c.bait||p.bait);if(!k)continue;
@@ -206,9 +213,9 @@ function renderBaitBox(el){
       <div class="tblist">${list||'<div class="empty">Inga beten än. Tryck + Bete för att lägga till.</div>'}</div>
       <div class="row tbacts">${allOf(c).some(r=>F.has(normB(r.name)))?`<button type="button" class="btn small" id="tbAll">Alla fångster i ${esc(c.name)}</button>`:''}${sub?'':`<button type="button" class="btn small" data-csub="${esc(c.id)}">+ Undergrupp</button>`}<button type="button" class="btn small" data-cedit="${esc(cur.id)}">${sub?`Ändra ${esc(sub.name)}`:'Ändra kategorin'}</button></div>`}
   function tbLooseHtml(){
-    return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">${T.top.length?'Kryssa i beten och välj vart de ska. Tryck på namnet för att se fångsterna eller ändra betet.':'Lägg till en kategori först, så kan du sortera in betena.'}</p>
-      <div class="tbgrid">${loose.map(x=>row(x.name,x.rec,null,{pick:T.top.length})).join('')}</div>
-      ${T.top.length?`<div class="tbmove" id="tbMove"${tbPick.size?'':' hidden'}><span id="tbMoveN"></span><select id="tbMoveTo" aria-label="Kategori">${bcatOptions(T,ui.tackTo)}</select><button type="button" class="btn small primary" id="tbMoveGo">Flytta</button></div>`:''}</section>`}
+    return `${back()}<section class="tbloose"><h3>Inte sorterade</h3><p class="sub">Kryssa i beten och välj vart de ska. Tryck på namnet för att se fångsterna eller ändra betet.</p>
+      <div class="tbgrid">${loose.map(x=>row(x.name,x.rec,null,{pick:true})).join('')}</div>
+      <div class="tbmove" id="tbMove"${tbPick.size?'':' hidden'}><span id="tbMoveN"></span><select id="tbMoveTo" aria-label="Kategori"><option value="">Välj kategori</option>${bcatOptions(T,ui.tackTo,menu)}</select><button type="button" class="btn small primary" id="tbMoveGo">Flytta</button></div></section>`}
 
   tbBindPics(el);
   const on=(s,f)=>el.querySelectorAll(s).forEach(b=>b.onclick=()=>f(b.dataset,b));
@@ -220,8 +227,8 @@ function renderBaitBox(el){
   on('[data-ready]',async(d,b)=>{b.disabled=true;await tbAddReady(d.ready);renderTackle()});
   const upd=()=>{const m=$('#tbMove');if(!m)return;m.hidden=!tbPick.size;$('#tbMoveN').textContent=`${tbPick.size} valda till`};upd();
   el.querySelectorAll('[data-pick]').forEach(i=>i.onchange=()=>{if(i.checked)tbPick.add(i.dataset.pick);else tbPick.delete(i.dataset.pick);upd()});
-  if($('#tbMoveGo'))$('#tbMoveGo').onclick=async()=>{const cat=$('#tbMoveTo').value;ui.tackTo=cat;const now=new Date().toISOString(),L=loose.filter(x=>tbPick.has(x.key)).map(x=>({...(x.rec||{id:uid(),kind:'bait',name:x.name}),cat,updatedAt:now}));if(!L.length)return;
-    for(const r of L)await put('passes',r);all=all.filter(x=>!L.some(r=>r.id===x.id)).concat(L);tbPick.clear();refresh();autoSync();toast(`${L.length} bete${L.length===1?'':'n'} flyttade till ${(T.by.get(cat)||{}).name||''}`);renderTackle()};
+  if($('#tbMoveGo'))$('#tbMoveGo').onclick=async()=>{const cat=$('#tbMoveTo').value;if(!cat){toast('Välj en kategori');return}ui.tackTo=cat;await bcatEnsure(cat);const now=new Date().toISOString(),L=loose.filter(x=>tbPick.has(x.key)).map(x=>({...(x.rec||{id:uid(),kind:'bait',name:x.name}),cat,updatedAt:now}));if(!L.length)return;
+    for(const r of L)await put('passes',r);all=all.filter(x=>!L.some(r=>r.id===x.id)).concat(L);tbPick.clear();refresh();autoSync();toast(`${L.length} bete${L.length===1?'':'n'} flyttade till ${(bcats().by.get(cat)||{}).name||''}`);renderTackle()};
 }
 /* Sidan för ett bete (d.k = normB-namnet) eller en hel kategori (d.c = id): fångsterna, passen utan fisk på betet och
    mäskningarna. Allt går att trycka på. Antalen räknar bara egna fiskar, andras visas med fångstmannens namn. */
@@ -296,18 +303,19 @@ function openBaitDlg(id,o){
   const T=bcats(),rec=id&&all.find(x=>x.id===id&&!x.deleted),b=rec||{name:o.name||'',cat:o.cat||''},key=normB(b.name),used=key?baitUsage().find(u=>u.key===key):null;let pk;
   const same=()=>all.filter(x=>x.kind==='bait'&&!x.deleted&&key&&normB(x.name)===key).map(x=>x.id);
   const d=tbDlg(key?'Ändra bete':'Nytt bete',`<label class="w2">Namn<input id="btName"${key?"":' list="baitAll"'} value="${esc(b.name)}" placeholder="t.ex. Tigernöt"></label>
-    <label class="w2">Kategori<select id="btCat"><option value="">Inte sorterad</option>${bcatOptions(T,b.cat)}</select></label>
+    <label class="w2">Kategori<select id="btCat"><option value="">Inte sorterad</option>${bcatOptions(T,b.cat,T.by.has(b.cat)?bcatMenu(T,T.by.get(b.cat)):ui.tack)}</select></label>
     <label class="w2">Anteckning<input id="btNotes" value="${esc(b.notes||'')}" placeholder="t.ex. 15 mm, smak, färg, märke"></label>`,async()=>{
       const name=$('#btName').value.trim().replace(/\s+/g,' '),nk=normB(name);if(!name){toast('Ge betet ett namn');return}
       if(nk!==key&&baitRecs().some(x=>normB(x.name)===nk)){toast('Det finns redan ett bete med det namnet');return}
       let n=0;if(used&&name!==b.name&&confirm(`Byta namn från ${b.name} till ${name} även i dagboken? Det ändras i alla pass, fångster och mäskningar.`))n=await renameBaits(new Set([key]),name);
       const rid=rec?rec.id:uid();await tbKill(same().filter(x=>x!==rid));
+      await bcatEnsure($('#btCat').value);
       await pk.commit(st=>saveRec({...(rec||{}),id:rid,kind:'bait',name,cat:$('#btCat').value,notes:$('#btNotes').value.trim(),icon:st.icon,photos:st.photo?[st.photo]:[]}));
       if(o.done)setTimeout(()=>o.done(nk));else ui.tackQ='';fillBaitAll();toast(n?`Betet sparades, ${n} poster i dagboken ändrade`:'Betet sparades');return true},
     rec?{label:'Ta bort',run:async()=>{if(!confirm(used?`Ta bort ${rec.name} ur tackleboxen? Dagboken ändras inte, så betet visas under Inte sorterade.`:`Ta bort ${rec.name}?`))return;
       await tbKill(same());await tbDropPhotos(rec.photos||[]);autoSync();toast('Betet togs bort');if(o.done)setTimeout(()=>o.done(key));return true}}:null);
   fillBaitAll();
-  pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>bcatIcon(T,T.by.get($('#btCat').value)));
+  pk=tbPicker(d,{photo:(b.photos||[])[0],icon:b.icon},TB_BAITIC,()=>{const v=$('#btCat').value,r=!T.by.has(v)&&readyOf(v);return r?readyRows(r).find(x=>x.id===v).icon:bcatIcon(T,T.by.get(v))});
   $('#btCat').onchange=()=>{if(!pk.st.photo&&!pk.st.icon)pk.draw()}}
 function openBcatDlg(id,parent){
   const T=bcats(),rec=id&&T.by.get(id),c=rec||{name:'',parent},subs=rec?T.subs(rec.id):[],par=T.parentOf(c),menu=rec?bcatMenu(T,rec):TB_MENUS.some(m=>m[0]===ui.tack)?ui.tack:'mete';let pk;
