@@ -48,6 +48,7 @@ async function exportAll(){
 async function importAll(file){
   try{const j=JSON.parse(await file.text());if(j.app!=='fiskedagbok')throw 0;
     for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);await put('meta',{k:'seeded',v:true});
+    for(const ph of j.photos||[])busyImport.add(ph.id);
     for(const ph of j.photos||[]){const b=await (await fetch(ph.data)).blob();await put('photos',{id:ph.id,blob:b})}
     const norm=w=>(w||'').trim().toLowerCase(),now=new Date().toISOString();let n=0,upd=0,dup=0;const fresh=[],before=all.filter(x=>!x.deleted&&!x.sample&&x.kind!=='mask');
     for(const p of j.passes||[]){
@@ -63,7 +64,7 @@ async function importAll(file){
     all=await getAll('passes');refresh();setTab('pass');
     toast(`${n} nya${upd?`, ${upd} uppdaterade`:''}${dup?`, ${dup} fanns redan och hoppades över`:''}`);
     if(fresh.length){const ids=new Set(fresh.map(p=>p.id));await fillWeather(passes.filter(p=>ids.has(p.id)),document.createElement('button'))}else autoSync();
-  }catch{toast('Filen kunde inte läsas som en fiskedagbok')}
+  }catch(e){if(!e?.stored)toast('Filen kunde inte läsas som en fiskedagbok')}finally{busyImport.clear()}
 }
 async function storageInfo(){const el=$('#storageInfo');if(!el)return;let t='';
   try{const e=await navigator.storage.estimate();t=`Använt utrymme på enheten: ${fmt(e.usage/1048576)} MB.`}catch{}
@@ -100,7 +101,17 @@ function navPush(d){
   NAV.splice(NI+1);NAV.push(d);NI=NAV.length-1;history.pushState({fd:NI},'');
 }
 function navBack(fallback){if(NI>0)history.back();else (fallback||closeSheets)()}
-function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.lightbox,.mergebar').forEach(x=>x.remove());closeSheets()}
+/* Efter Spara eller Ta bort i ett formulär som öppnats från passets eller mäskningens egen vy: gå tillbaka till stället
+   man öppnade vyn från (albumet, Idag, vattendraget …). Annars, t.ex. för nya pass, görs fallback. */
+function navReturn(id,fallback){
+  const own=d=>(d.t==='view'||d.t==='mask')&&d.id===id,skip=d=>d.t==='edit'||d.t==='lbx'||own(d);
+  if(NAV[NI]?.t==='edit'&&NAV[NI-1]&&own(NAV[NI-1])){
+    let i=NI-1;while(i>=0&&skip(NAV[i]))i--;
+    if(i>=0){history.go(i-NI);return}
+  }
+  fallback();
+}
+function closeAllOverlays(){if(lbxClose)lbxClose(true);document.querySelectorAll('.mergebar').forEach(x=>x.remove());closeSheets()}
 function navRestore(d){
   navRestoring=true;
   try{
@@ -157,21 +168,56 @@ window.addEventListener('online',()=>{
   const need=passes.filter(p=>!p.weather&&p.lat!=null&&!p.sample&&!p.pbOnly&&(p.updatedAt||'')>since);
   if(need.length)setTimeout(()=>fillWeather(need,document.createElement('button')),1500);
 });
+/* Två knappar: Android laddar ner appen (ladda-ner/metedagboken.apk, byggs i android/), iPhone lägger sidan på hemskärmen.
+   Webbläsarens egen installation erbjuds bara på dator, så att Android inte får två varianter av appen. */
 let installEvt=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;const b=$('#installBtn');if(b)b.hidden=false;$('#installInfo').textContent=''});
+const instOs=/Android/.test(navigator.userAgent)?'and':/iphone|ipad|ipod/i.test(navigator.userAgent)?'ios':'',
+  instOn=()=>matchMedia('(display-mode: standalone)').matches||!!navigator.standalone;
+const INST_HOW={
+  and:()=>`<h3>Android</h3>${instOs==='and'?'<p><a class="btn primary" id="apkLink" href="ladda-ner/metedagboken.apk" download="metedagboken.apk">Ladda ner Android-appen</a></p>':'<p>Öppna <b>metedagboken.se</b> i Chrome på telefonen, gå hit till Synk &amp; backup och tryck Android. Då laddas appen ner direkt i telefonen.</p>'}
+    <ol class="steps"><li>Synka eller exportera dagboken först, så att du har en kopia.</li><li>Ladda ner appen och öppna filen. Android frågar om du tillåter appar från webbläsaren, eftersom appen inte finns i Google Play än.</li><li>Öppna Metedagboken från hemskärmen och kontrollera att dina pass finns där. Appen använder dagboken i Chrome. Har du använt en annan webbläsare, till exempel Samsung Internet, loggar du in på synken i appen, så hämtas passen.</li><li>Hade du redan en ikon för Metedagboken kan du ta bort den nu. Rensa inte webbplatsdata om telefonen frågar, för där ligger dagboken.</li></ol>`,
+  ios:()=>`<h3>iPhone</h3><p>${instOs==='ios'?'':'Gör så här på telefonen. '}På iPhone finns ingen fil att ladda ner, utan sidan läggs på hemskärmen och fungerar som en app.</p>
+    <ol class="steps"><li>Öppna <b>metedagboken.se</b> i Safari.</li><li>Tryck på dela-knappen (fyrkanten med en pil uppåt).</li><li>Välj <b>Lägg till på hemskärmen</b> och tryck Lägg till.</li><li>Öppna Metedagboken från hemskärmen och logga in på synken där, så hämtas dina pass.</li></ol>`};
+function instShow(k){const h=$('#instHow'),same=!h.hidden&&h.dataset.k===k;h.hidden=same;h.dataset.k=k;if(!same)h.innerHTML=INST_HOW[k]();
+  $('#instAnd').setAttribute('aria-expanded',!same&&k==='and');$('#instIos').setAttribute('aria-expanded',!same&&k==='ios')}
+$('#instAnd').onclick=()=>instShow('and');$('#instIos').onclick=()=>instShow('ios');
+if(instOs)$(instOs==='and'?'#instAnd':'#instIos').classList.add('primary');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(instOs)return;installEvt=e;$('#installBtn').hidden=false});
 window.addEventListener('appinstalled',()=>{installEvt=null;$('#installBtn').hidden=true;$('#installInfo').textContent='Installerad. Öppna Metedagboken från hemskärmen eller startmenyn.'});
 $('#installBtn').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice}catch{}installEvt=null;$('#installBtn').hidden=true};
-{const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
- $('#installInfo').textContent=standalone?'Du använder redan den installerade appen.':ios?'På iPhone: tryck på dela-knappen i Safari och välj Lägg till på hemskärmen.':'Finns ingen knapp här: använd webbläsarens meny och välj Installera app eller Lägg till på startskärmen.'}
+$('#installInfo').textContent=sparApp()?sparSamsung?'Du använder Android-appen, men i Samsung Internet. Synka och tryck sedan Android för att hämta den nya versionen, som öppnas i Chrome.':'Du använder redan Android-appen.':instOn()?instOs==='and'?'Du använder den gamla webbvarianten. Tryck Android för att byta till den nya appen, med GPS-spårning under passet.':'Du använder redan den installerade appen.':'Välj din telefon.';
 
 /* ---------- fel, tips och önskemål: Facebook-gruppen ---------- */
 {
-  const ver=()=>(document.querySelector('#appVer')?.textContent||'').replace(/^Appversion\s*/,'').split(' ·')[0];
+  const ver=()=>appVer();
   const ua=navigator.userAgent;
   const dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':/Mac OS/.test(ua)?'Mac':'Annan enhet';
   const br=/Edg\//.test(ua)?'Edge':/SamsungBrowser/.test(ua)?'Samsung Internet':/CriOS|Chrome\//.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/Safari\//.test(ua)?'Safari':'okänd webbläsare';
-  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
+  const info=()=>`Metedagboken ${ver()} · ${dev}, ${br} · skärm ${screen.width}×${screen.height}${sparApp()?' · Android-appen':matchMedia('(display-mode: standalone)').matches||navigator.standalone?' · installerad app':''}`;
   $('#fbCopy').onclick=async()=>{try{await navigator.clipboard.writeText(info());toast('Kopierat: '+info())}catch{toast(info())}};
+}
+
+/* ---------- ny version ---------- */
+/* Telefonen kan ha appen kvar i minnet i flera dagar, och på svagt nät öppnas den sparade versionen. Därför frågar appen efter en ny
+   version varje gång den tas fram (högst var femte minut) och visar en rad när service workern har sparat den. Sidan laddas aldrig om
+   av sig själv, så inget osparat försvinner. */
+let updAt=Date.now();
+const appVer=()=>$('#appVer').textContent.replace(/^Appversion\s*/,'').split(' ·')[0];
+async function updCheck(){
+  if($('#updBar'))return;
+  const keys=await caches.keys().catch(()=>[]),mine='metedagboken-'+appVer();
+  if($('#updBar')||!keys.some(k=>k.startsWith('metedagboken-')&&k>mine))return;
+  const b=document.createElement('div');b.id='updBar';b.setAttribute('role','status');
+  b.innerHTML='<span>Det finns en ny version.</span><button type="button" class="btn primary" id="updGo">Uppdatera</button><button type="button" class="btn" id="updNo">Senare</button>';
+  document.body.append(b);$('#updGo').onclick=()=>location.reload();$('#updNo').onclick=()=>{b.remove();updAt=Date.now()};
+}
+if('serviceWorker' in navigator&&navigator.serviceWorker.controller){
+  navigator.serviceWorker.addEventListener('controllerchange',updCheck);
+  document.addEventListener('visibilitychange',async()=>{
+    if(document.hidden||Date.now()-updAt<3e5)return;updAt=Date.now();
+    try{await (await navigator.serviceWorker.getRegistration())?.update()}catch{}   // utan nät eller utloggad: nästa gång
+    updCheck();
+  });
 }
 
 /* ---------- boot ---------- */
@@ -186,7 +232,18 @@ $('#tabMore').onclick=()=>moreOpen(!$('nav.tabs').classList.contains('open'));
 document.addEventListener('click',e=>{const n=$('nav.tabs');if(n&&n.classList.contains('open')&&!n.contains(e.target))moreOpen(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')moreOpen(false)});
 $('#syncPill').onclick=()=>{const P=activeP();if(!P)return setTab('sync');if(P.ready())sync();else loginAndSync()};
-$('#newBtn').onclick=()=>openEdit(null);
+/* Plusknappen: i mobilen väljer man mellan live och efterhand, på datorn ligger Starta pass bredvid så där öppnas formuläret direkt */
+const plusMob=matchMedia('(max-width:700px)');
+function plusOpen(on){const x=$('#plusBox'),b=$('#newBtn');x.hidden=!on;b.classList.toggle('open',on);
+  if(plusMob.matches){b.setAttribute('aria-expanded',on);b.setAttribute('aria-controls','plusBox')}else{b.removeAttribute('aria-expanded');b.removeAttribute('aria-controls')}
+  if(on){moreOpen(false);$('#plusLive').textContent=livePass()?'● Fortsätt pågående pass':'▶ Starta pass';$('#plusLive').focus({preventScroll:true})}}
+$('#newBtn').onclick=()=>plusMob.matches?plusOpen($('#plusBox').hidden):openEdit(null);
+$('#plusLive').onclick=()=>{plusOpen(false);openLiveStart()};
+$('#plusNew').onclick=()=>{plusOpen(false);openEdit(null)};
+document.addEventListener('click',e=>{if(!$('#plusBox').hidden&&!e.target.closest('#plusBox,#newBtn'))plusOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#plusBox').hidden){plusOpen(false);$('#newBtn').focus()}});
+addEventListener('popstate',()=>plusOpen(false));
+plusMob.addEventListener('change',()=>plusOpen(false));plusOpen(false);
 $('#liveBtn').onclick=openLiveStart;
 $('#newMask').onclick=()=>openMaskEdit(null);
 $('#awater').onchange=e=>{ui.aWater=e.target.value;renderAlbum()};
@@ -221,24 +278,24 @@ $('#odSave').onclick=()=>{const v=$('#odIdInput').value.trim();if(v)ls.set('fd_o
 $('#cidSave').onclick=()=>{const v=$('#cidInput').value.trim();if(v)ls.set('fd_cid',v);else ls.del('fd_cid');toast(v?'Client ID sparat':'Client ID borttaget');render()};
 $('#exportBtn').onclick=exportAll;$('#findMissing').onclick=openFindMissing;$('#exportCsv').onclick=exportCsv;
 $('#importFile').onchange=e=>{if(e.target.files[0])importAll(e.target.files[0]);e.target.value=''};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&activeP()?.ready()&&Date.now()-Date.parse(ls.get('fd_lastshow')||0)>120000)sync()});
-/* ---------- besöksräknare (GoatCounter, utan cookies) ----------
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('.camdlg')&&(!$('#editSheet').hidden||!$('#viewSheet').hidden))navBack()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncResume()});
+/* ---------- besöksräknare (GoatCounter, utan cookies, bara efter ja) ----------
+   Räknar inget förrän användaren sagt ja (prefs.count: true/false, saknas = inte svarat). Samtycke krävs eftersom
+   datumen i localStorage inte är nödvändiga för appen (LEK 9 kap. 28 §). Beskrivs i integritet.html: ändra där också.
    Skickar bara sökvägar, inga dagboksdata: /app (öppnad), enhet/ny (en gång per enhet),
    enhet/dag (en gång per dag) och enhet/manad (en gång per månad). Flaggorna i localStorage
-   är bara datum, inget id. Räknar bara på den publicerade sidan (inte localhost) och kan
-   stängas av i Inställningar (prefs.noCount). */
+   är bara datum, inget id. Räknar bara på den publicerade sidan (inte localhost). */
 const GC_CODE='metedagboken';
 function gcHit(path,ev){
   const q=new URLSearchParams({p:path,t:'Metedagboken',e:ev?'true':'false',s:[screen.width,screen.height,devicePixelRatio||1].join(','),rnd:Math.random().toString(36).slice(2,8)});
   const r=!ev&&document.referrer&&!document.referrer.startsWith(location.origin)?document.referrer:'';if(r)q.set('r',r);
   const i=new Image();i.src=`https://${GC_CODE}.goatcounter.com/count?${q}`;
 }
+const canCount=()=>!!GC_CODE&&(!!ls.get('fd_counttest')||/\.github\.io$|(^|\.)metedagboken\.se$/.test(location.hostname)&&!navigator.webdriver);
 function countVisit(){
   try{
-    if(!GC_CODE||prefs.noCount||!navigator.onLine)return;
-    if(!/\.github\.io$|(^|\.)metedagboken\.se$/.test(location.hostname)&&!ls.get('fd_counttest'))return;
-    if(navigator.webdriver&&!ls.get('fd_counttest'))return;
+    if(prefs.count!==true||!canCount()||!navigator.onLine)return;
     const pwa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
     gcHit(pwa?'/app-installerad':'/app',false);
     const d=todayStr(),m=d.slice(0,7);
@@ -246,6 +303,26 @@ function countVisit(){
     if(ls.get('fd_cday')!==d){ls.set('fd_cday',d);gcHit('enhet/dag',true)}
     if(ls.get('fd_cmon')!==m){ls.set('fd_cmon',m);gcHit('enhet/manad',true)}
   }catch(e){}
+}
+/* Sparar svaret. Nej tar också bort datumen, så att inget om räkningen ligger kvar på enheten. */
+function setCount(yes){
+  const was=prefs.count===true;prefs.count=!!yes;delete prefs.noCount;savePrefs();
+  if(!yes)['fd_cnew','fd_cday','fd_cmon'].forEach(k=>ls.del(k));else if(!was)countVisit();
+}
+/* Frågan visas en gång, när inget annat är öppet. Stängs rutan utan svar räknas det som nej. */
+function maybeAskCount(){
+  if(prefs.count===undefined&&prefs.noCount)setCount(false);   // den som stängt av räkningen tidigare har redan svarat
+  if(prefs.count!==undefined||!canCount())return;
+  whenIdle(()=>{
+    const d=$('#cntDlg');let yes=false;
+    $('#cntBody').innerHTML=`<h2 id="cntTitle" tabindex="-1" autofocus>Får vi räkna dina besök?</h2>
+      <p>Vi vill veta hur många som använder Metedagboken. Säger du ja sparas tre datum på enheten, och räknetjänsten GoatCounter får veta att appen öppnats. Inget från din dagbok skickas.</p>
+      <p class="sub">Appen fungerar likadant om du säger nej. Du kan ändra dig under Inställningar. <a href="integritet.html" target="_blank" rel="noopener">Läs integritetspolicyn</a></p>
+      <div class="cntbtns"><button type="button" class="btn" id="cntNo">Nej, räkna inte</button><button type="button" class="btn" id="cntYes">Ja, räkna mig</button></div>`;
+    d.onclose=()=>{d.onclose=null;setCount(yes);if(ui.tab==='installn')renderPrefs()};
+    $('#cntNo').onclick=()=>d.close();$('#cntYes').onclick=()=>{yes=true;d.close()};
+    if(d.showModal)d.showModal();else d.setAttribute('open','');
+  });
 }
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ui.tab==='pass')renderList()},200)});
 $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
@@ -257,12 +334,13 @@ $('#fsort').addEventListener('change',()=>setTimeout(buildTimeline,0));
     try{await nameIndivs()}catch(e){console.error(e)}
   }catch(e){$('#list').innerHTML='<div class="empty err">Kunde inte öppna lagringen i webbläsaren. Privat läge stöds inte.</div>';return}
   render();
-  try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});toast('Passet du höll på med är återställt')}
-    else if(livePass()&&ls.get('fd_liveopen'))openLive()}catch(e){console.error(e)}
+  try{const d=readDraft();if(d){openEdit(d.p,{isNew:d.isNew,blobIds:d.blobIds||[]});const cam=ls.get('fd_cam');ls.del('fd_cam');toast(cam?'Telefonen stängde appen medan kameran eller galleriet var öppet. Passet är återställt, men bilden följde inte med.':'Passet du höll på med är återställt',cam?9000:0)}
+    else if(livePass()&&ls.get('fd_liveopen')){livePhLost();openLive()}}catch(e){console.error(e)}
+  sparReady=true;sparPoll();sparLate().catch(e=>console.error(e));
   try{maybeWelcome(existingUser)}catch{}
   try{if(inAppBrowser()&&!sessionStorage.getItem('fd_iabseen')){sessionStorage.setItem('fd_iabseen','1');setTimeout(()=>iabHelp('start'),600)}}catch{}
   try{maybeMoveDlg()}catch(e){console.error(e)}
-  countVisit();
+  countVisit();try{maybeAskCount()}catch(e){console.error(e)}
   const back=await handleOAuthReturn();
   if(back){render();sync()}else if(activeP()?.ready()&&navigator.onLine)sync();
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});

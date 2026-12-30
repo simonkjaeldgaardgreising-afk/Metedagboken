@@ -4,3 +4,15 @@ node_modules/
 fiskedagbok-*.json
 metedagboken-*.json
 dist/
+# Android-paketet (android/): byggresultat, och nyckeln som paketet signeras med får aldrig upp i repot
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+nyckel.properties
+*.aab
+*.apk
+# Android-appen som testarna laddar ner (Synk & backup). Signerad, innehåller ingen nyckel.
+!ladda-ner/metedagboken.apk

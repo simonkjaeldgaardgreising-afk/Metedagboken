@@ -3,6 +3,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const sha = b => require('crypto').createHash('sha256').update(b).digest('hex');
 
 const PNG = fs.readFileSync(path.join(__dirname, '..', 'icon-192.png'));
 
@@ -16,7 +17,7 @@ polyline:()=>{window.__mapCalls.push('polyline');return obj()},imageOverlay:(u,b
 const wxOpts = { dir: null };
 function createDrive() {
   const files = new Map(); let fid = 0;
-  return { files, hooks: {}, writes: 0,
+  return { files, hooks: {}, writes: 0, reads: 0,
     json() { const f = [...files.values()].find(f => f.name === 'fiskedagbok.json'); return f ? JSON.parse(f.body.toString()) : null; },
     file(name) { return [...files.values()].find(f => f.name === name); },
     names() { return [...files.values()].map(f => f.name).filter(n => !n.startsWith('photo-')).sort(); },
@@ -56,11 +57,11 @@ async function setup(ctx, drive, opts = {}) {
       return r.fulfill({ json: { id: 'S1', mediaItemsSet: true } });
     }
     if (u.host.startsWith('lh3.')) return r.fulfill({ body: PNG, contentType: 'image/png' });
-    if (u.pathname === '/drive/v3/files' && m === 'GET') return r.fulfill({ json: { files: [...drive.files.values()].map(f => ({ id: f.id, name: f.name, modifiedTime: f.mt, version: String(f.v) })) } });
+    if (u.pathname === '/drive/v3/files' && m === 'GET') return r.fulfill({ json: { files: [...drive.files.values()].map(f => ({ id: f.id, name: f.name, modifiedTime: f.mt, version: String(f.v), sha256Checksum: sha(f.body) })) } });
     const mm = u.pathname.match(/files\/(\w+)/);
     if (m === 'GET' && mm) { const f = drive.files.get(mm[1]); if (!f) return r.fulfill({ status: 404, body: '' });
       if (u.searchParams.get('alt') !== 'media') return r.fulfill({ json: { id: f.id, version: String(f.v), modifiedTime: f.mt } });
-      if (drive.hooks.onGet) drive.hooks.onGet(f); return r.fulfill({ body: f.body }); }
+      if (f.name === 'fiskedagbok.json') drive.reads++; if (drive.hooks.onGet) drive.hooks.onGet(f); return r.fulfill({ body: f.body }); }
     if (m === 'POST') { const s = req.postDataBuffer().toString('latin1'); const name = s.match(/"name":"([^"]+)"/)[1];
       const boundary = s.split('\r\n')[0], part = s.split(boundary)[2], i = part.indexOf('\r\n\r\n');
       const id = drive.add(name, Buffer.from(part.slice(i + 4, part.length - 2), 'latin1')); return r.fulfill({ json: { id, name, modifiedTime: new Date().toISOString() } }); }
@@ -72,7 +73,7 @@ async function setup(ctx, drive, opts = {}) {
 // Gemensam låtsas-molnlagring för Dropbox och OneDrive
 function createCloud() {
   const files = new Map(); let n = 0, tok = 0;
-  return { files, writes: 0, tokens: new Set(), refreshes: 0, hooks: {},
+  return { files, writes: 0, reads: 0, tokens: new Set(), refreshes: 0, hooks: {},
     newToken() { const t = 'at-' + (++tok); this.tokens.add(t); return t; },
     byName(name) { return [...files.values()].find(f => f.name === name); },
     json() { const f = this.byName('fiskedagbok.json'); return f ? JSON.parse(f.body.toString()) : null; },
@@ -97,7 +98,7 @@ async function setupDropbox(ctx, cloud) {
     const meta = f => ({ '.tag': 'file', id: f.id, name: f.name, rev: String(f.rev), server_modified: f.mt });
     if (u.pathname === '/2/files/list_folder') return r.fulfill({ json: { entries: [...cloud.files.values()].map(meta), has_more: false, cursor: 'c' } });
     if (u.pathname === '/2/files/download') { const a = arg(); const f = cloud.files.get(a.path); if (!f) return r.fulfill({ status: 409, json: { error_summary: 'path/not_found/' } });
-      if (cloud.hooks.onGet) cloud.hooks.onGet(f); return r.fulfill({ body: f.body }); }
+      if (f.name === 'fiskedagbok.json') cloud.reads++; if (cloud.hooks.onGet) cloud.hooks.onGet(f); return r.fulfill({ body: f.body }); }
     if (u.pathname === '/2/files/upload') { const a = arg(), body = req.postDataBuffer() || Buffer.from('');
       if (a.path.startsWith('id:')) { const f = cloud.files.get(a.path);
         if (a.mode && a.mode['.tag'] === 'update' && String(f.rev) !== String(a.mode.update)) return r.fulfill({ status: 409, json: { error_summary: 'path/conflict/file/' } });

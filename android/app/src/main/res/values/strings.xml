@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Metedagboken</string>
+    <string name="host" translatable="false">metedagboken.se</string>
+    <string name="launch_url" translatable="false">https://metedagboken.se/#androidapp-1.4</string>
+    <!-- Appens halva av kopplingen till sidan. Sidans halva är .well-known/assetlinks.json -->
+    <string name="asset_statements" translatable="false">[{\"relation\":[\"delegate_permission/common.handle_all_urls\"],\"target\":{\"namespace\":\"web\",\"site\":\"https://metedagboken.se\"}}]</string>
+</resources>

@@ -117,7 +117,7 @@ function renderPrognos(){
   const key=ui.pWater+'|'+(+ref.lat).toFixed(2)+'|'+(+ref.lon).toFixed(2)+'|'+todayStr();
   const cached=fcCache.get(key);
   if(!cached){el.innerHTML='<p class="sub">Hämtar väderprognos…</p>';
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${(+ref.lat).toFixed(4)}&longitude=${(+ref.lon).toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=1&forecast_days=7&timezone=auto&wind_speed_unit=ms`).then(r=>r.json()).then(j=>{if(!j.hourly)throw new Error(j.reason||'Inget svar');fcCache.set(key,j);if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${(+ref.lat).toFixed(4)}&longitude=${(+ref.lon).toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=1&forecast_days=7&timezone=auto&wind_speed_unit=ms`).then(r=>r.json()).then(j=>{if(!j.hourly)throw new Error(j.reason||'Inget svar');fcCache.set(key,localTimes(j));if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
     return}
   drawPrognos(el,cached);
 }
@@ -129,7 +129,7 @@ function drawPrognos(el,j){
   const thinMonths=sp&&priorKey(sp)?[...new Set(j.daily.time.filter(d=>d>=todayStr()).slice(0,7).map(d=>+d.slice(5,7)-1))].filter(m=>(M.monthN[m]||0)<3):[];
   const thinTxt=thinMonths.length?`<p class="notice" style="margin:0 0 10px">Du har ${thinMonths.map(m=>`${M.monthN[m]||0} egna pass i ${['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'][m]}`).join(' och ')}, så prognosen för ${esc(sp.toLowerCase())} bygger mest på tumregler för säsong och temperatur.${WARM_SP.has((priorKey(sp)||'').toLowerCase())?' Den här arten tar sällan när vattnet är kallt, och vid is går det inte att meta alls.':''}</p>`:'';
   const h=j.hourly,now=new Date();const nowKey=localDate(now)+'T'+pad2(now.getHours())+':00';
-  const PARTS=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
+  const PARTS=TOD;
   const days=j.daily.time.filter(d=>d>=todayStr()).slice(0,7);
   const grid=days.map(d=>{
     const di=j.daily.time.indexOf(d);
@@ -137,13 +137,14 @@ function drawPrognos(el,j){
     const H=m=>Math.max(0,Math.min(23,Math.round(m/60)));
     const d2=addDays(d,1),di2=j.daily.time.indexOf(d2);
     const sr2=di2>=0?hm(j.daily.sunrise[di2]?.slice(11,16))??sr:sr;
-    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,11)],[Math.max(H(sr)+3,12),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)],[Math.round(ss/60)+2,24+Math.round(sr2/60)-2]];
+    const nn=H((sr+ss)/2);
+    const ranges=[[H(sr)-1,H(sr)+1],[H(sr)+2,Math.max(H(sr)+2,nn-1)],[Math.max(H(sr)+3,nn),Math.max(H(sr)+3,H(ss)-2)],[H(ss)-1,Math.min(23,H(ss)+1)],[Math.round(ss/60)+2,24+Math.round(sr2/60)-2]];
     return ranges.map(([a,b],pi)=>{
       a=Math.max(0,a);b=Math.max(a,b);
       const idx=[];for(let hh=a;hh<=b;hh++){const day=hh>23?d2:d;const i=h.time.indexOf(day+'T'+pad2(hh%24)+':00');if(i>=0&&h.temperature_2m[i]!=null)idx.push(i)}
       if(!idx.length)return null;
       const w=windowStats(h,idx);
-      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi===0?0:pi===3?2:pi===4?3:1};
+      const x={...w,premask:premaskFor(ui.pWater,d),moonp:moon(d).phase,month:+d.slice(5,7)-1,tod:pi};
       const pr=predict(M,x);
       return {d,pi,a,b,w,x,...pr,past:h.time[idx[idx.length-1]]<nowKey};
     });
@@ -409,7 +410,7 @@ function openWaterView(w,selSwim){
     for(const s0 of pts){const st=stat(s0.name);const col=selSwim&&normS(selSwim)===normS(s0.name)?'#e8590c':'#2f7d32';
       const isArea=s0.area?.length>2&&L.polygon;
       const mk=isArea?L.polygon(s0.area,{color:col,weight:2,fillColor:col,fillOpacity:.3}).addTo(viewMap):L.circleMarker([s0.lat,s0.lon],{radius:9,color:'#fff',weight:2,fillColor:col,fillOpacity:.95}).addTo(viewMap);
-      if(mk.bindTooltip)mk.bindTooltip(s0.name,isArea?{permanent:true,direction:'center',className:'areatip'}:{permanent:true,direction:'top',offset:[0,-8]});
+      if(mk.bindTooltip)mk.bindTooltip(esc(s0.name),isArea?{permanent:true,direction:'center',className:'areatip'}:{permanent:true,direction:'top',offset:[0,-8]});
       if(isArea)for(const v of s0.area)b.push(v);
       const pop=document.createElement('div');pop.innerHTML=`<b>${esc(s0.name)}</b><br>${st.ps.length} pass · ${st.fish} fisk<br>`;const a=document.createElement('a');a.href='#';a.textContent='Visa pass';a.onclick=e=>{e.preventDefault();openWaterView(w,s0.name)};pop.append(a);mk.bindPopup(pop);b.push([s0.lat,s0.lon])}
     const dg=depthFor(w),dl=dg?addDepthLayers(viewMap,dg.grid):{};
@@ -475,7 +476,7 @@ async function mergeSwims(w,fromName,toName){
     const tgt={...structuredClone(from),name:toName,updatedAt:now};await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
   }
   let moved=0;
-  for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,fromName,toName)){x.updatedAt=now;await put('passes',x);moved++}
+  for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,fromName,toName)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,fromName,toName);
   refresh();autoSync();return moved;
 }
 function openFishList(w,mode,sort){
@@ -536,7 +537,7 @@ function openSwimEdit(w,name){
   </form>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack(()=>{sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null});
-  $('#eGeo').onclick=()=>navigator.geolocation?.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'),{enableHighAccuracy:true,timeout:10000});
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#ePhotos').onchange=async e=>{const files=[...e.target.files];e.target.value='';for(const f of files){const info=await exifInfo(f);if(info&&info.lat!=null&&!$('#e_lat').value){setPos(info.lat,info.lon,true);toast('Positionen hämtades från bilden')}await addBlob(await shrink(f))}renderPhotos()};
@@ -552,16 +553,16 @@ function openSwimEdit(w,name){
       const nt=$('#sw_notes').value.trim();if(nt&&!(tgt.notes||'').includes(nt))tgt.notes=[tgt.notes,nt].filter(Boolean).join('\n\n');
       tgt.updatedAt=now;await put('passes',tgt);all=all.filter(x=>x.id!==tgt.id).concat(tgt);
       if(ex){const t={id:ex.id,deleted:true,updatedAt:now};await put('passes',t);all=all.filter(x=>x.id!==ex.id).concat(t)}
-      let moved=0;for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,tgt.name)){x.updatedAt=now;await put('passes',x);moved++}
+      let moved=0;for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,tgt.name)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,oldName,tgt.name);
       refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;toast(`Swimmen slogs ihop, ${moved} pass flyttades till ${tgt.name}`);autoSync();back();return;
     }
     p.name=nm;p.notes=$('#sw_notes').value;p.lat=num($('#e_lat').value);p.lon=num($('#e_lon').value);delete p._hintLat;delete p._hintLon;
     {const ar=E.getArea?E.getArea():null;if(ar){p.area=ar;const c=areaCentroid(ar);p.lat=+c[0].toFixed(5);p.lon=+c[1].toFixed(5)}else delete p.area}
     for(const [id,blob] of E.newBlobs)if(p.photos.includes(id))await put('photos',{id,blob});
-    if(ex)for(const id of ex.photos||[])if(!p.photos.includes(id))await del('photos',id);
     const now=new Date().toISOString();p.updatedAt=now;p.createdAt=p.createdAt||now;
     await put('passes',p);all=all.filter(x=>x.id!==p.id).concat(p);
-    let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,nm)){x.updatedAt=now;await put('passes',x);moved++}
+    if(ex)for(const id of ex.photos||[])if(!p.photos.includes(id))await del('photos',id);
+    let moved=0;if(oldName&&normS(oldName)!==normS(nm))for(const x of [...passes,...masks])if(normS(x.water)===normS(w)&&renameSpot(x,oldName,nm)){x.updatedAt=now;await put('passes',x);moved++}await renameIndivSpots(w,oldName,nm);
     refresh();sh.hidden=true;if(map){rmMap(map);map=null;marker=null}E=null;
     toast('Swimmet sparades'+(moved?`, ${moved} pass bytte namn`:''));autoSync();back();
   };
@@ -612,7 +613,7 @@ function openWaterPos(w){
   </fieldset></div>`;
   sh.hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;
   sh.querySelector('[data-close]').onclick=()=>navBack();
-  $('#eGeo').onclick=()=>navigator.geolocation?.getCurrentPosition(g=>setPos(g.coords.latitude,g.coords.longitude,true),()=>toast('Kunde inte hämta position'));
+  $('#eGeo').onclick=()=>gpsPos().then(g=>setPos(g.lat,g.lon,true),e=>toast(e.message));
   $('#eSearch').onclick=geoSearch;$('#e_search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}};
   ['e_lat','e_lon'].forEach(i=>$('#'+i).onchange=()=>{const a=num($('#e_lat').value),b=num($('#e_lon').value);if(a!=null&&b!=null)setPos(a,b,true)});
   $('#posSave').onclick=async()=>{
@@ -656,7 +657,7 @@ function renderAlbum(){
   albumList.forEach((it,i)=>{
     const ym=it.date.slice(0,7);
     if(ym!==cur){if(cur)html+='</div>';cur=ym;const d=new Date(it.date+'T12:00:00');html+=`<h3 class="amonth">${d.toLocaleDateString('sv-SE',{month:'long',year:'numeric'})}</h3><div class="agrid">`}
-    html+=`<figure class="tile" data-i="${i}">${it.c&&pbTags(it.c)?`<div class="tpb">${pbTags(it.c)}</div>`:''}<img data-photo="${esc(it.id)}" alt="" loading="lazy"><figcaption><b>${capTitle(it,false)}</b><span>${esc(it.water||'')} · ${esc(shortDate(it.date))}</span></figcaption></figure>`;
+    html+=`<figure class="tile" data-i="${i}">${it.c&&pbTags(it.c)?`<div class="tpb">${pbTags(it.c)}</div>`:''}<img data-photo="${esc(it.id)}" alt="" loading="lazy"><figcaption><b>${capTitle(it,false)}</b>${capIndiv(it)}<span>${esc(it.water||'')} · ${esc(shortDate(it.date))}</span></figcaption></figure>`;
   });
   el.innerHTML=html+'</div>';
   el.querySelectorAll('.tile').forEach(t=>t.onclick=()=>openAlbumView(+t.dataset.i));
@@ -668,6 +669,12 @@ function capTitle(it,pb=true){
   if(it.m)return 'Mäskning'+(it.m.spot?' · '+esc(it.m.spot):'');
   const cs=it.p.catches||[];
   return cs.length?cs.slice(0,2).map(catchTxt).join(', ')+(cs.length>2?' …':''):(it.p.spot?esc(it.p.spot):'Blankpass');
+}
+/* Individens namn under bilden. På passbilder gäller det samma fiskar som rubriken räknar upp. */
+function capIndiv(it){
+  const cs=it.c?[it.c]:it.p?(it.p.catches||[]).slice(0,2):[];
+  const n=[...new Set(cs.map(c=>c.indiv).filter(id=>id&&indivs.some(x=>x.id===id)))].map(indivName);
+  return n.length?`<span class="capind">🐟 ${esc(n.join(', '))}</span>`:'';
 }
 function lazyImgs(root){
   const imgs=[...root.querySelectorAll('img[data-photo]')];
@@ -689,7 +696,7 @@ function openAlbumView(start){
     const im=box.querySelector('#lbxImg');im.removeAttribute('src');const u=await photoURL(it.id);if(u)im.src=u;
     const src=it.p||it.m;
     const det=it.c?[it.c.time?'kl '+esc(it.c.time):'',it.c.bait?esc(it.c.bait):'',esc(it.c.notes||'')].filter(Boolean).join(' · '):it.m?(it.m.items||[]).map(itemTxt).join(', '):'';
-    box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b><span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
+    box.querySelector('#lbxCap').innerHTML=`<b>${capTitle(it)}</b>${capIndiv(it)}<span>${esc(it.water||'')}${src.spot?' · '+esc(src.spot):''} · ${esc(shortDate(it.date))}${det?' · '+det:''}</span>`;
     box.querySelector('#lbxOpen').textContent=it.m?'Öppna mäskningen':'Öppna passet';
     box.querySelector('#lbxShare').hidden=!(it.c&&it.p&&it.c.species);
     box.querySelector('.prev').hidden=i===0;box.querySelector('.next').hidden=i===albumList.length-1;
@@ -703,9 +710,7 @@ function openAlbumView(start){
   box.querySelector('#lbxClose').onclick=close;
   box.querySelector('#lbxShare').onclick=()=>{const it=albumList[i];if(it.c&&it.p)openCatchCard(it.p.id,it.c.id,it.id)};
   box.querySelector('#lbxOpen').onclick=()=>{const it=albumList[i];close(true);it.m?openMaskView(it.m.id):openView(it.p.id)};
-  let x0=null;const area=box.querySelector('.lbx-img');
-  area.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-  area.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null});
+  zoomArea(box.querySelector('.lbx-img'),go);
   show();
 }
 
@@ -736,14 +741,14 @@ function yearStats(yr){
   const big=weighed[0]||null,bigPh=weighed.find(x=>cPhotos(x.c).length)||null;
   const pbs=Object.entries(PB).filter(([s,b])=>b.w&&catchDate(b.w.c,b.w.p).startsWith(yr)&&!b.w.p.pbOnly).map(([s,b])=>({s,c:b.w.c}));
   const regs=cs.filter(x=>isRegga(x.c)).length;
-  const recap=new Map();for(const x of cs)if(x.c.indiv&&indivCatches(x.c.indiv).length>1)recap.set(x.c.indiv,(recap.get(x.c.indiv)||0)+1);
+  const recap=new Map();for(const x of cs)if(x.c.indiv&&indivOwn(x.c.indiv).length>1)recap.set(x.c.indiv,(recap.get(x.c.indiv)||0)+1);
   const topInd=[...recap.entries()].sort((a,b)=>b[1]-a[1])[0];
   const ev=ps.flatMap(p=>p.events||[]);
   const mkg=masks.filter(m=>m.date&&m.date.startsWith(yr)).reduce((t,m)=>t+kgOf(m.items),0);
   const bm=mon.indexOf(Math.max(...mon));
   return {yr,passes:ps.length,blank:ps.filter(p=>!nCatch(p)).length,days:days.size,fish,species:sp.size,waters:new Set(ps.map(p=>p.water)).size,
     topSp:top(sp),topBait:top(bait),topWater:top(wat),mon,bestMonth:fish?bm:null,big,bigPh,pbs,regs,recapN:[...recap.values()].reduce((a,b)=>a+b,0),
-    topInd:topInd?{name:indivName(topInd[0]),n:indivCatches(topInd[0]).length}:null,runs:ev.filter(e=>e.type==='run').length,lost:ev.filter(e=>e.type==='lost').length,maskKg:mkg};
+    topInd:topInd?{name:indivName(topInd[0]),n:indivOwn(topInd[0]).length}:null,runs:ev.filter(e=>e.type==='run').length,lost:ev.filter(e=>e.type==='lost').length,maskKg:mkg};
 }
 const loadImg=src=>new Promise(r=>{if(!src)return r(null);const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
 function rrect(x,X,Y,W,Hh,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+Hh,r);x.arcTo(X+W,Y+Hh,X,Y+Hh,r);x.arcTo(X,Y+Hh,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
@@ -821,8 +826,8 @@ function catchCardInfo(p,c){
   const tags=[];const b=PB[(c.species||'').trim()];
   if(b&&((b.w&&b.w.c===c)||(b.l&&b.l.c===c)))tags.push('Personligt rekord');
   if(isRegga(c))tags.push('Regga');
-  if(c.indiv){const L=indivCatches(c.indiv),i=L.findIndex(x=>x.c===c);if(L.length>1&&i>0)tags.push(`Fångad för ${ordSv(i+1)} gången`)}
-  return {tags,indiv:c.indiv&&indivCatches(c.indiv).length>1?indivName(c.indiv):''}}
+  if(c.indiv){const L=indivOwn(c.indiv),i=L.findIndex(x=>x.c===c);if(L.length>1&&i>0)tags.push(`Fångad för ${ordSv(i+1)} gången`)}
+  return {tags,indiv:c.indiv&&indivOwn(c.indiv).length>1?indivName(c.indiv):''}}
 async function drawCatch(cv,p,c,o){
   const story=o.format!=='feed',W=1080,Hh=story?1920:1350;cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
   try{await Promise.all(['700 80px "Barlow Condensed"','600 40px Barlow','500 30px Barlow'].map(f=>document.fonts.load(f)))}catch{}
@@ -878,7 +883,7 @@ async function drawIndiv(cv,i,o){
   /* nyckeltal */
   y+=story?70:52;
   const span=st.first&&st.last&&st.first!==st.last?Math.round((new Date(st.last.d)-new Date(st.first.d))/864e5):0;
-  const kp=[[String(st.n),st.n===1?'fångst':'fångster'],st.big&&[fmt(st.big.c.weight,3)+' kg','tyngst'],st.perYear!=null?[(st.perYear>=0?'+':'')+fmt(st.perYear,2)+' kg','per år']:span&&[span>730?fmt(span/365.25,1)+' år':span+' d','mellan första och senaste']].filter(Boolean);
+  const kp=[[String(st.n),(st.n===1?'fångst':'fångster')+(st.nExt?`, ${st.nExt} av andra`:'')],st.big&&[fmt(st.big.c.weight,3)+' kg','tyngst'],st.perYear!=null?[(st.perYear>=0?'+':'')+fmt(st.perYear,2)+' kg','per år']:span&&[span>730?fmt(span/365.25,1)+' år':span+' d','mellan första och senaste']].filter(Boolean);
   const kw=(W-128-(kp.length-1)*20)/kp.length,kh=story?150:128;
   kp.forEach(([v,l],n)=>{const X=64+n*(kw+20);x.save();rrect(x,X,y,kw,kh,26);x.fillStyle='rgba(255,255,255,.10)';x.fill();x.restore();
     t(fit(v,kw-36,`700 ${story?64:54}px ${FC}`),X+22,y+(story?78:66),`700 ${story?64:54}px ${FC}`);t(fit(l,kw-36,`500 26px ${FB}`),X+22,y+kh-28,`500 26px ${FB}`,'#ffd2a0')});
@@ -896,7 +901,7 @@ async function drawIndiv(cv,i,o){
   /* fångsterna */
   const rows=[...L].reverse(),rh=story?62:54,room=Math.max(0,Math.floor((Hh-y-100)/rh));
   if(room){t('Fångster',64,y,`500 28px ${FB}`,'#ffb27a');y+=story?54:46;
-    for(const z of rows.slice(0,room)){t(shortDate(z.d),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
+    for(const z of rows.slice(0,room)){t(shortDate(z.d)+(z.ext?' · annan fiskare':''),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
     if(rows.length>room)t(`+ ${rows.length-room} till`,64,y-8,`500 26px ${FB}`,'#ffd2a0')}
   t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
 }
@@ -1018,10 +1023,10 @@ function rapHtml(y,cmp){y=String(y);const A=rapStats([y]),PBx=computePB();
     return `<tr><th>${esc(o.k)}</th><td><b>${o.fish}</b></td>${B?`<td>${ob?fmt(ob.fish/bn,bd(0)):0}</td>`:''}<td>${o.avg==null?'–':fmt(o.avg,1)}</td>${B?`<td>${ob&&ob.avg!=null&&o.avg!=null?rapDelta(o.avg,ob.avg,1):''}</td>`:''}<td class="rpw">${o.big?fmt(o.big.weight,3)+' kg':'–'}${o.big&&isPB(o.big)?' <span class="rppb">PB</span>':''}</td><td>${o.regs||''}</td></tr>`}).join('');
   /* individer */
   const ids=[...new Set(A.cs.map(x=>x.c.indiv).filter(Boolean))].filter(id=>indivs.some(i=>i.id===id));
-  const ir=ids.map(id=>{const L=indivCatches(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
+  const ir=ids.map(id=>{const L=indivOwn(id).filter(z=>!z.c.angler),inY=L.filter(z=>z.d.startsWith(y));if(!inY.length)return null;const prev=L.filter(z=>z.d<inY[0].d).pop(),last=inY[inY.length-1];
     return {id,L,prev,last,first:L[0],dw:prev&&prev.c.weight!=null&&last.c.weight!=null?last.c.weight-prev.c.weight:null}}).filter(Boolean).sort((a,b)=>b.L.length-a.L.length||(b.dw||0)-(a.dw||0));
   const rec=ir.filter(r=>r.prev);
-  const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${r.first.d.slice(0,4)}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
+  const irows=rec.map(r=>`<tr><th><a href="#" data-rpind="${esc(r.id)}">${esc(indivName(r.id))}</a></th><td>${r.L.length}</td><td class="rpf1">${esc(r.first.d.slice(0,4))}</td><td>${r.prev.c.weight!=null?fmt(r.prev.c.weight,3):'–'} → <b>${r.last.c.weight!=null?fmt(r.last.c.weight,3):'–'}</b></td><td>${r.dw==null?'–':rapDelta(r.dw,0,2,' kg')}</td></tr>`).join('');
   /* personbästa och beten */
   const pbs=Object.entries(PBx).filter(([s,b])=>b.w&&A.cs.some(x=>x.c===b.w.c)).map(([s,b])=>({s,c:b.w.c,p:b.w.p})).sort((a,b)=>b.c.weight-a.c.weight);
   const bm=new Map();for(const x of A.cs)if(x.c.bait)bm.set(x.c.bait,(bm.get(x.c.bait)||0)+cnt(x.c));
@@ -1092,7 +1097,7 @@ function openYearStory(yr){
   if(top5.length>=3)slides.push(`<div class="ys-c"><p class="ys-k">Årets tyngsta</p><div class="ys-list">${top5.map((x,i)=>`<div class="ys-li"><span class="ys-n">${i+1}</span>${ph(x)?img(ph(x),'ys-th'):'<span class="ys-th none">🐟</span>'}<span><b>${esc(x.c.species)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${esc(x.d)} · ${esc(x.p.water)}</span></span></div>`).join('')}</div></div>`);
   if(S.fish&&S.bestMonth!=null){const mx=Math.max(...S.mon);slides.push(`<div class="ys-c"><p class="ys-k">Bästa månaden</p><h2 class="ys-h">${MN[S.bestMonth].replace(/^./,c=>c.toUpperCase())}</h2><p class="ys-p">${S.mon[S.bestMonth]} ${S.mon[S.bestMonth]===1?'fisk':'fiskar'} den månaden.</p><div class="ys-bars">${S.mon.map((v,i)=>`<span class="${i===S.bestMonth?'on':''}"><i style="height:${v?Math.max(6,Math.round(v/mx*100)):0}%"></i><em>${MONL[i]}</em></span>`).join('')}</div></div>`)}
   if(S.pbs.length)slides.push(`<div class="ys-c"><p class="ys-k">Nya personliga rekord</p><div class="ys-list">${S.pbs.map(x=>{const pr=passes.find(p=>(p.catches||[]).includes(x.c));return `<div class="ys-li">${cPhotos(x.c)[0]?img(cPhotos(x.c)[0],'ys-th'):'<span class="ys-th none">🏆</span>'}<span><b>${esc(x.s)} ${fmt(x.c.weight,3)} kg</b><br><span class="ys-s">${pr?esc(catchDate(x.c,pr))+' · '+esc(pr.water):''}</span></span></div>`}).join('')}</div></div>`);
-  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?indivCover(id):null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
+  if(S.topInd){const id=indivs.find(i=>i.name===S.topInd.name)?.id,p0=id?(indivs.find(i=>i.id===id).cover?indivCover(id):indivPhotos(id).find(x=>!x.ext)):null;slides.push(`<div class="ys-photo">${p0?img(p0.id,'ys-bg'):''}<div class="ys-over"><p class="ys-k">Mest återfångade</p><p class="ys-mega2">${esc(S.topInd.name)}</p><p class="ys-p">Fångad ${S.topInd.n} gånger totalt</p></div></div>`)}
   {const pm=new Map(),am=new Map();
     for(const p of ps){for(const n of companyList(p)){const k=normS(n);if(!pm.has(k))pm.set(k,{n,c:0});pm.get(k).c++}
       for(const c of p.catches||[])if(c.angler&&c.species){const k=normS(c.angler);if(!am.has(k))am.set(k,{n:c.angler,c:0,big:null,p:null,ph:[]});const a=am.get(k);a.c+=c.count>1?c.count:1;{const f=cPhotos(c)[0];if(f)a.ph.push({f,w:c.weight||0})}if(c.weight!=null&&!(c.count>1)&&(!a.big||c.weight>a.big.weight)){a.big=c;a.p=p}}}

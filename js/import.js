@@ -219,7 +219,7 @@ function fmBig(c,j){
   const go=d=>{const n=j+d;if(n>=0&&n<c.items.length){j=n;show()}};
   box.querySelector('.prev').onclick=()=>go(-1);box.querySelector('.next').onclick=()=>go(1);box.querySelector('#fmbX').onclick=()=>box.remove();
   box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();box.remove()}});
-  box.tabIndex=-1;box.focus();show()}
+  zoomArea(box.querySelector('.fmbig-img'),go);box.tabIndex=-1;box.focus();show()}
 function fmRender(){
   const b=$('#fmBody'),S=fmState,sk=fmSkip(),sp=fmSkipP();
   const intro=`<h2 id="fmTitle" tabindex="-1" autofocus>Hitta saknade pass</h2>

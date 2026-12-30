@@ -38,7 +38,7 @@ function render(){
    $('#srange').hidden=ui.sPeriod!=='custom';$('#sfrom').value=ui.sFrom;$('#sto').value=ui.sTo}
   fillPeopleList();
   $('#speciesList').innerHTML=[...new Set([...SPECIES,...species])].map(s=>`<option>${esc(s)}</option>`).join('');
-  $('#waterList').innerHTML=[...new Set([...waters,...masks.map(m=>m.water).filter(Boolean)])].map(s=>`<option>${esc(s)}</option>`).join('');
+  $('#waterList').innerHTML=[...new Set([...waters,...allWaters()])].sort((a,b)=>a.localeCompare(b,'sv')).map(s=>`<option>${esc(s)}</option>`).join('');
   const hasSample=passes.some(p=>p.sample);
   $('#sampleNote').innerHTML=hasSample?`<div class="notice"><span>Pass märkta <b>exempel</b> visar hur dagboken ser ut ifylld och synkas inte. Ta bort dem när du lagt in egna.</span><button class="btn small" id="rmSample">Ta bort exempel</button></div>`:'';
   if(hasSample)$('#rmSample').onclick=async()=>{for(const p of all.filter(p=>p.sample))await del('passes',p.id);all=all.filter(p=>!p.sample);refresh();render()};
@@ -141,7 +141,7 @@ function baitUsage(){
   for(const x of masks)for(const it of x.items||[])add(it.bait,'mask');
   return [...m.values()].map(o=>({...o,name:Object.entries(o.names).sort((a,b)=>b[1]-a[1])[0][0],total:o.pass+o.fish+o.mask})).sort((a,b)=>b.total-a.total||a.name.localeCompare(b.name,'sv'));
 }
-function fillBaitAll(){const el=$('#baitAll');if(el)el.innerHTML=[...new Set([...baitUsage().map(b=>b.name),...BAITS])].map(b=>`<option>${esc(b)}</option>`).join('')}
+function fillBaitAll(){const el=$('#baitAll');if(el)el.innerHTML=baitNames().map(b=>`<option>${esc(b)}</option>`).join('')}
 function openBaitClean(q){
   navPush({t:'baits'});
   const sh=$('#viewSheet');sh.dataset.pv='';if(viewMap){rmMap(viewMap);viewMap=null}
@@ -168,12 +168,7 @@ function openBaitClean(q){
   $('#bcGo').onclick=async()=>{
     const sel=new Set([...sh.querySelectorAll('.bitem input:checked')].map(i=>i.value));const name=$('#bcName').value.trim().replace(/\s+/g,' ');
     if(!sel.size||!name){toast('Skriv ett namn');return}
-    const now=new Date().toISOString();let changed=0;
-    for(const x of [...passes,...masks]){let ch=false;
-      if(x.bait!=null&&sel.has(normB(x.bait))&&x.bait!==name){x.bait=name;ch=true}
-      for(const c of x.catches||[])if(sel.has(normB(c.bait))&&c.bait!==name){c.bait=name;ch=true}
-      for(const it of x.items||[])if(sel.has(normB(it.bait))&&it.bait!==name){it.bait=name;ch=true}
-      if(ch){x.updatedAt=now;await put('passes',x);changed++}}
+    const changed=await renameBaits(sel,name);await mergeBaitRecs(sel,name);
     refresh();autoSync();toast(`${sel.size>1?sel.size+' beten slogs ihop till':'Bytte namn till'} ${name}, ${changed} poster ändrade`);openBaitClean($('#bcQ').value);
   };
 }
@@ -388,8 +383,8 @@ function drawSpark(box,p){
   const s=p.weather&&p.weather.series;
   if(!s){box.innerHTML='';return}
   if(!sparkHas(p,m)){box.innerHTML=`<p class="sub sparkmiss">${esc(def.name)} hämtas…</p>`;wxBackfill(p,box);return}
-  /* vädret hämtades för andra tider eller en annan plats (t.ex. tider ifyllda i Pass utan tider): hämta om i bakgrunden */
-  if(p.weather.key&&p.lat!=null&&p.weather.key!==wxKey(p))wxBackfill(p,box);
+  /* vädret hämtades för andra tider eller en annan plats (t.ex. tider ifyllda i Pass utan tider), eller ligger en timme fel (wxOldDst): hämta om i bakgrunden */
+  if(p.lat!=null&&(p.weather.key&&p.weather.key!==wxKey(p)||wxOldDst(p)))wxBackfill(p,box);
   skyChart(box,p,{key:m});
 }
 /* Pass med väder från före version 2026-12-02h har bara tryck och temperatur sparat.

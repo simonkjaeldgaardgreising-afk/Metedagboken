@@ -3,5 +3,7 @@
 {
   "name": "metedagboken",
   "compatibility_date": "2026-12-01",
+  // Inga egna testadresser per version: de skulle ligga utanför låset (Cloudflare Access)
+  "preview_urls": false,
   "assets": { "directory": "./dist" }
 }

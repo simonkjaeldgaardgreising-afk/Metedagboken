@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Uppladdningsnyckeln ligger aldrig i repot. MDB_KEYSTORE pekar på en mapp utanför repot med
+// metedagboken-upload.jks och nyckel.properties (storePassword, keyAlias, keyPassword).
+def keyDir = System.getenv('MDB_KEYSTORE')
+def keyProps = new Properties()
+if (keyDir) file("$keyDir/nyckel.properties").withInputStream { keyProps.load(it) }
+
+android {
+    namespace 'se.metedagboken.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'se.metedagboken.app'   // går aldrig att byta efter första uppladdningen till Google Play
+        minSdk 24
+        targetSdk 36
+        versionCode 5                         // höjs med 1 för varje paket som laddas upp
+        versionName '1.4'
+    }
+    androidResources { localeFilters = ['sv'] }   // annars följer bibliotekens 80 språk med i butiken
+    signingConfigs {
+        if (keyDir) {
+            upload {
+                storeFile file("$keyDir/metedagboken-upload.jks")
+                storePassword keyProps['storePassword']
+                keyAlias keyProps['keyAlias']
+                keyPassword keyProps['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-spar.pro'
+            if (keyDir) signingConfig signingConfigs.upload
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+    implementation 'com.google.androidbrowserhelper:locationdelegation:1.1.2'   // sidans Min position, se DelegationService
+}

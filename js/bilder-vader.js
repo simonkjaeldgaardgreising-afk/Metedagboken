@@ -131,9 +131,29 @@ function passWindow(p){
   if(!multi&&p.end&&eh<sh)endDate=addDays(p.date,1);
   return {from:p.date+'T'+pad2(sh)+':00',to:endDate+'T'+pad2(eh)+':00',endDate};
 }
+/* Open-Meteo räknar alla datum med den tidszon som gäller den dag man frågar (utc_offset_seconds). Ett sommarpass som hämtas
+   på vintern hamnar därför en timme fel. Här räknas varje tid om till platsens klocka den dagen, med sommar- och vintertid. */
+function localTimes(j){
+  const h=j&&j.hourly,off=j&&j.utc_offset_seconds;
+  if(!h||!h.time||!j.timezone||off==null)return j;
+  let f;try{f=new Intl.DateTimeFormat('sv-SE',{timeZone:j.timezone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}catch{return j}
+  const conv=s=>{const t=Date.parse(s+'Z');return isNaN(t)?s:f.format(t-off*1000).replace(' ','T')};
+  /* natten då klockan ställs tillbaka finns timmen 02 två gånger: den första behålls, nederbörden läggs ihop */
+  const time=[],at=[];h.time.forEach((t,i)=>{const c=conv(t);if(c===time[time.length-1]){if(h.precipitation)h.precipitation[at[at.length-1]]+=h.precipitation[i]||0}else{time.push(c);at.push(i)}});
+  for(const k in h)if(k!=='time'&&Array.isArray(h[k]))h[k]=at.map(i=>h[k][i]);
+  h.time=time;
+  /* midnattssol och polarnatt anges som 00:00 både upp och ned, det är inga klockslag */
+  const {sunrise:up,sunset:ned}=j.daily||{};
+  if(up&&ned)up.forEach((s,i)=>{if(!s||!ned[i]||s.endsWith('T00:00')&&ned[i].endsWith('T00:00'))return;up[i]=conv(s);ned[i]=conv(ned[i])});
+  return j;
+}
+/* true om vädret hämtades före rättningen (saknar dst) och under den andra halvan av året, alltså ligger en timme fel */
+const tzOff=t=>new Date(t).getTimezoneOffset();
+const wxOldDst=p=>{const w=p.weather;return !!(w&&!w.dst&&w.fetchedAt&&!p.sample&&tzOff(w.fetchedAt)!==tzOff(p.date+'T12:00'))};
 async function fetchWeather(p){
   const lat=+p.lat,lon=+p.lon,date=p.date,pw=passWindow(p);
-  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3)}&end_date=${pw.endDate}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
+  const x=tzOff(date+'T12:00')!==tzOff(Date.now())||tzOff(pw.endDate+'T12:00')!==tzOff(Date.now())?1:0; /* en dag extra i var ände, så att timmen som flyttas finns med */
+  const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3-x)}&end_date=${addDays(pw.endDate,x)}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
   const age=(new Date(todayStr())-new Date(date))/864e5;
   const fc='https://api.open-meteo.com/v1/forecast?'+qs, ar='https://archive-api.open-meteo.com/v1/archive?'+qs;
   const order=age<0?[fc]:age<60?[fc,ar]:[ar,fc];
@@ -142,8 +162,8 @@ async function fetchWeather(p){
     try{
       const r=await fetch(u);const j=await r.json();
       if(!r.ok||j.error)throw new Error(j.reason||('HTTP '+r.status));
-      const w=summarize(j,p);
-      if(w)return {...w,source:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo',fetchedAt:new Date().toISOString(),key:wxKey(p)};
+      const w=summarize(localTimes(j),p);
+      if(w)return {...w,source:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo',fetchedAt:new Date().toISOString(),key:wxKey(p),dst:1};
       lastErr=new Error('Inga värden för den tiden');
     }catch(e){lastErr=e}
   }
@@ -175,7 +195,6 @@ function summarize(j,p){
   const pre=preFromHourly(h,p.date);
   return {...windowStats(h,idx),sunrise:di>=0&&j.daily.sunrise[di]?j.daily.sunrise[di].slice(11,16):null,sunset:di>=0&&j.daily.sunset[di]?j.daily.sunset[di].slice(11,16):null,series,pre};
 }
-const catchIdx=(s,c)=>{for(let i=s.from;i<=s.to;i++)if((!c.date||s.time[i].slice(0,10)===c.date)&&+s.time[i].slice(11,13)===parseInt(c.time))return i;return -1};
 const passDays=p=>{const out=[];if(!p.date)return out;let d=p.date;const end=p.dateEnd&&p.dateEnd>p.date?p.dateEnd:p.date;while(d<=end&&out.length<31){out.push(d);d=addDays(d,1)}return out};
 const dayLbl=d=>{const x=new Date(d+'T12:00:00');return DAYS[x.getDay()]+' '+x.getDate()+' '+MON[x.getMonth()]};
 const catchDate=(c,p)=>c.date||p.date;
@@ -187,10 +206,12 @@ function wxLine(p){
 }
 
 /* ---------- catch model ---------- */
-function todClass(mid,sr,ss){if(mid==null)return null;if(Math.abs(mid-sr)<=120)return 0;if(Math.abs(mid-ss)<=120)return 2;if(mid>sr&&mid<ss)return 1;return 3}
+function todClass(mid,sr,ss){if(mid==null)return null;if(Math.abs(mid-sr)<=120)return 0;if(Math.abs(mid-ss)<=120)return 3;if(mid>sr&&mid<ss)return mid<(sr+ss)/2?1:2;return 4}
+const TOD=['Gryning','Förmiddag','Eftermiddag','Skymning','Natt'];
 /* Tid på dygnet räknat på timmar och fångsttider i stället för passens mittpunkt.
    Solens upp- och nedgång räknas fram för varje dag och plats (soluppgångsekvationen), så att nätter i flerdygnspass också räknas.
-   Gryning = soluppgång ±2 h, Skymning = solnedgång ±2 h, Dag däremellan, Natt resten. Midnattssol = Dag, polarnatt = Natt. */
+   Gryning = soluppgång ±2 h, Skymning = solnedgång ±2 h, Natt resten. Dagen däremellan delas mitt på,
+   när solen står som högst (inte kl 12), så att halvorna blir lika långa även när dagen är kort. Midnattssol = För-/Eftermiddag, polarnatt = Natt. */
 function sunDay(date,lat,lon){
   const rad=Math.PI/180,J0=Date.UTC(+date.slice(0,4),+date.slice(5,7)-1,+date.slice(8,10))/864e5+2440587.5;
   const Js=Math.ceil(J0-2451545+0.0008)-lon/360;
@@ -198,8 +219,9 @@ function sunDay(date,lat,lon){
   const L=(M+C+180+102.9372)%360,Jt=2451545+Js+0.0053*Math.sin(M*rad)-0.0069*Math.sin(2*L*rad);
   const dec=Math.asin(Math.sin(L*rad)*Math.sin(23.4397*rad));
   const cw=(Math.sin(-0.833*rad)-Math.sin(lat*rad)*Math.sin(dec))/(Math.cos(lat*rad)*Math.cos(dec));
-  if(cw<-1)return {all:1};if(cw>1)return {all:3};
-  const w=Math.acos(cw)/rad/360,loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
+  const loc=J=>{const d=new Date((J-2440587.5)*864e5);return d.getHours()*60+d.getMinutes()};
+  if(cw<-1)return {all:1,noon:loc(Jt)};if(cw>1)return {all:4};
+  const w=Math.acos(cw)/rad/360;
   return {sr:loc(Jt-w),ss:loc(Jt+w)};
 }
 /* Sol- och månhöjd för en tidpunkt (ms) och plats, i grader. Solen och tiden som SunCalc (V. Agafonkin, BSD-licens);
@@ -223,10 +245,10 @@ function astroEvents(t0,t1,lat,lon){const out=[],st=3e5;
   for(const [k,f,h0] of [['sol',AST.sun,-0.833],['mane',AST.moon,0.125]]){let pt=t0,pv=f(t0,lat,lon)-h0;
     for(let t=t0+st;t<=t1;t+=st){const v=f(t,lat,lon)-h0;if((v>0)!==(pv>0))out.push({k,up:v>0,t:pt+(t-pt)*pv/(pv-v)});pt=t;pv=v}}
   return out}
-function todAt(min,s){if(s.all!=null)return s.all;return todClass(min,s.sr,s.ss)}
+function todAt(min,s){if(s.all!=null)return s.all===1&&min>=s.noon?2:s.all;return todClass(min,s.sr,s.ss)}
 function passPos(p){if(p.lat!=null&&p.lon!=null)return {lat:+p.lat,lon:+p.lon};try{return typeof waterPos==='function'?waterPos(p.water,p.spot):null}catch(e){return null}}
 function todStats(L,sp){
-  const o={h:[0,0,0,0],f:[0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0,long:null,short:null};
+  const o={h:[0,0,0,0,0],f:[0,0,0,0,0],n:0,noTime:0,noPos:0,fishNoTime:0,fishSkip:0,long:null,short:null};
   const ext=(d,s,w)=>{if(s.all!=null)return;const len=s.ss-s.sr,x={d,s,w};if(!o.long||len>o.long.s.ss-o.long.s.sr)o.long=x;if(!o.short||len<o.short.s.ss-o.short.s.sr)o.short=x};
   for(const p of L){
     const fish=(p.catches||[]).filter(c=>!sp||c.species===sp);
@@ -249,8 +271,8 @@ function todStats(L,sp){
 }
 /* Klockslagen för varje dygnsdel en viss dag (samma regler som todClass): [från,till] i minuter, null = ingen */
 function todSpans(s){
-  const g=[s.sr-120,s.sr+120],dag=s.sr+120<s.ss-120?[s.sr+120,s.ss-120]:null,sk=[Math.max(s.sr+120,s.ss-120),s.ss+120],n=s.ss+120<s.sr-120+1440?[s.ss+120,s.sr-120+1440]:null;
-  return [g,dag,sk[1]>sk[0]?sk:null,n];
+  const g=[s.sr-120,s.sr+120],mid=(s.sr+s.ss)/2,dag=s.sr+120<s.ss-120,sk=[Math.max(s.sr+120,s.ss-120),s.ss+120],n=s.ss+120<s.sr-120+1440?[s.ss+120,s.sr-120+1440]:null;
+  return [g,dag?[s.sr+120,mid]:null,dag?[mid,s.ss-120]:null,sk[1]>sk[0]?sk:null,n];
 }
 const todClock=m=>{m=Math.round(((m%1440)+1440)%1440);return pad2(Math.floor(m/60)%24)+':'+pad2(m%60)};
 const todSpanTxt=x=>x?todClock(x[0])+'–'+todClock(x[1]):'ingen';
@@ -265,14 +287,14 @@ function todTimesHtml(T,bins){
 }
 function todHtml(L,sp){
   const T=todStats(L,sp),H=T.h.reduce((a,b)=>a+b,0),F=T.f.reduce((a,b)=>a+b,0);
-  const bins=['Gryning','Dag','Skymning','Natt'],rate=i=>T.h[i]?T.f[i]/T.h[i]*10:0,avg=H?F/H*10:0;
+  const bins=TOD,rate=i=>T.h[i]?T.f[i]/T.h[i]*10:0,avg=H?F/H*10:0;
   const mx=Math.max(...bins.map((_,i)=>rate(i)),avg,.01);
   const skip=[T.noTime?`${T.noTime} pass utan start- och sluttid`:'',T.noPos?`${T.noPos} pass utan position`:''].filter(Boolean).join(' och ');
   const rows=H?bins.map((b,i)=>{if(!T.h[i])return '';const r=rate(i),cls=T.h[i]>=10&&r>avg*1.15?'up':T.h[i]>=10&&r<avg*.85?'dn':'';
     const tip=`${b}: ${T.f[i]} fisk${T.f[i]===1?'':'ar'} på ${fmt(T.h[i],0)} timmar, ${fmt(r,2)} per 10 timmar. Ditt snitt: ${fmt(avg,2)} per 10 timmar.`;
     return `<div class="frow${T.h[i]<10?' few':''}" data-tip="${tip}" tabindex="0"><span class="fl">${b}<small>${fmt(T.h[i],0)} tim · ${T.f[i]} fisk</small></span><span class="fbar"><i class="${cls}" style="width:${Math.max(2,r/mx*100)}%"></i><b style="left:${avg/mx*100}%"></b></span><span class="fv">${fmt(r,1)}</span></div>`}).join(''):'<p class="sub" style="margin:0">Fyll i start- och sluttid på passen så räknas timmarna här.</p>';
   return `<div class="factor todfac"><h3>Tid på dygnet <small class="sub">fisk/10 h</small></h3>${rows}
-    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p>${H?todTimesHtml(T,bins):''}</div>`;
+    <p class="sub todnote">Fisk per 10 timmar du fiskat i varje del av dygnet, efter fiskarnas klockslag. Gryning och skymning är 2 timmar före och efter solens upp- och nedgång på platsen. Dagen däremellan delas mitt på, när solen står som högst, i förmiddag och eftermiddag. ${T.n} pass räknas${skip?`; ${skip} kan inte delas upp och är inte med`:''}.${T.fishNoTime?` ${T.fishNoTime} fisk${T.fishNoTime===1?'':'ar'} saknar klockslag och räknas inte.`:''}</p>${H?todTimesHtml(T,bins):''}</div>`;
 }
 function featPass(p){
   const w=p.weather||{},m=p.moon||moon(p.date);
@@ -284,7 +306,7 @@ function featPass(p){
 const LVL3={'lågt':0,'normalt':1,'högt':2},TR3={'sjunkande':0,'stabilt':1,'stigande':2};
 const FACTORS=[
   {k:'trend',name:'Lufttryckstrend',bins:['Fallande','Stabilt','Stigande'],f:x=>x.trend==null?null:x.trend<-1.5?0:x.trend>1.5?2:1},
-  {k:'tod',name:'Tid på dygnet',bins:['Gryning','Dag','Skymning','Natt'],f:x=>x.tod},
+  {k:'tod',name:'Tid på dygnet',bins:TOD,f:x=>x.tod},
   {k:'press',name:'Lufttryck',bins:['Lågtryck <1005','Normalt','Högtryck >1020'],f:x=>x.pressure==null?null:x.pressure<1005?0:x.pressure>1020?2:1},
   {k:'wind',name:'Vindstyrka',bins:['Svag <2 m/s','Måttlig 2–5','Frisk 5–8','Hård >8'],f:x=>x.wind==null?null:x.wind<2?0:x.wind<5?1:x.wind<8?2:3},
   {k:'dir',name:'Vindriktning',bins:['N','NO','O','SO','S','SV','V','NV'],f:x=>x.dir==null||x.wind<1?null:Math.round(x.dir/45)%8},
@@ -301,7 +323,7 @@ const FACTORS=[
   {k:'season',name:'Säsong',bins:['Vinter','Vår','Sommar','Höst'],f:x=>[0,0,1,1,1,2,2,2,3,3,3,0][x.month]}
 ];
 /* General rules of thumb, used only while you have few own passes (fades out by 25 passes). */
-const PRIOR={trend:[.3,.1,-.3],tod:[.4,-.2,.4,0],wind:[0,.2,0,-.4],cloud:[-.15,0,.15],moon:[.1,0,.1,0]};
+const PRIOR={trend:[.3,.1,-.3],tod:[.4,-.2,-.2,.4,0],wind:[0,.2,0,-.4],cloud:[-.15,0,.15],moon:[.1,0,.1,0]};
 /* Flera swim i samma pass: p.moves=[{id,spot,date,time}] är flyttar efter passets första swim (p.spot); klockslaget är valfritt.
    En fisk eller händelse hör till c.spot om det är valt, annars till swimmet man flyttat till vid klockslaget, annars p.spot. */
 const passSpots=p=>{const out=[];for(const s of [p.spot,...(p.moves||[]).map(m=>m.spot)])if(s&&!out.some(x=>normS(x)===normS(s)))out.push(s);return out};
@@ -418,11 +440,12 @@ function openMark(water,swim,name,onDone,viewOnly){
     const img=st.photo?`<div class="mkimg${st.edit?' edit':''}"><img id="mkImg" ${st.blob?`src="${urlCache.get(st.photo)}"`:`data-photo="${esc(st.photo)}"`} alt="Bild mot ${esc(name)}">${st.x!=null?`<span class="mkpin${st.y>72?' up':''}" style="left:${st.x}%;top:${st.y}%"><span>${esc(name)}</span></span>`:''}</div>`:`<div class="mkempty">Ingen bild ännu. Ställ dig där du kastar ifrån och ta en bild mot riktmärket.</div>`;
     $('#mkBody').innerHTML=`<h2 id="mkTitle" tabindex="-1" autofocus>${esc(name)}</h2><p class="sub" style="margin:0 0 10px">${esc(water||'')}${swim?' · '+esc(swim):''}</p>${img}
       ${st.edit?`${st.photo?`<p class="sub mkhelp">${st.x==null?'<b>Tryck på bilden där riktmärket är.</b>':'Tryck någon annanstans på bilden för att flytta markeringen.'}</p>`:''}
-      <div class="row mkbtns"><label class="btn">📷 Ta bild<input type="file" accept="image/*" capture="environment" id="mkCam" hidden></label><label class="btn">Välj bild<input type="file" accept="image/*" id="mkPick" hidden></label></div>
+      <div class="row mkbtns"><label class="btn">📷 Ta bild<input type="file" accept="image/*" capture="environment" id="mkCam" hidden></label><label class="btn">Välj bild<input type="file" accept="image/*" data-nocam id="mkPick" hidden></label></div>
       <div class="row wbtns">${ex?'<button type="button" class="btn" id="mkDel">Ta bort bilden</button>':''}<button type="button" class="btn" id="mkCancel">Avbryt</button><button type="button" class="btn primary" id="mkSave"${st.photo&&st.x!=null?'':' disabled'}>Spara</button></div>`
       :`<div class="row wbtns"><button type="button" class="btn" id="mkEdit">Ändra</button><button type="button" class="btn primary" id="mkCancel">Stäng</button></div>`}`;
     hydrateImgs($('#mkBody'));
     const im=$('#mkBody .mkimg.edit');if(im)im.onclick=e=>{const r=$('#mkImg').getBoundingClientRect();st.x=+((e.clientX-r.left)/r.width*100).toFixed(1);st.y=+((e.clientY-r.top)/r.height*100).toFixed(1);st.x=Math.max(0,Math.min(100,st.x));st.y=Math.max(0,Math.min(100,st.y));draw()};
+    const vi=$('#mkBody .mkimg:not(.edit) img');if(vi){vi.style.cursor='zoom-in';vi.onclick=()=>openPhotoBox([st.photo],0,{parent:d,noRot:true,noCover:true,cap:()=>name})}
     const pick=async inp=>{const f=inp.files[0];inp.value='';if(!f)return;const b=await shrink(f);const id=uid();urlCache.set(id,URL.createObjectURL(b));st.photo=id;st.blob=b;st.x=st.y=null;draw()};
     if($('#mkCam'))$('#mkCam').onchange=e=>pick(e.target);if($('#mkPick'))$('#mkPick').onchange=e=>pick(e.target);
     $('#mkCancel').onclick=()=>d.close();

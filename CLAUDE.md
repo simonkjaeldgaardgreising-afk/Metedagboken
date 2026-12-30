@@ -15,19 +15,22 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
 ## Arbetssätt
 - Gör ändringen, testa, höj versionen, uppdatera ändringsloggen och pusha direkt till `main`. Ägaren laddar inte längre upp filer för hand.
 - Ta en sak i taget och kontrollera efteråt att inget annat gått sönder.
+- Ägarens regel (2026-12-28): en testapp ska vara exakt likadan som den skarpa i grunden (samma kod, samma bygge, båda via Chrome). Prova aldrig något i en app som är byggd på ett annat sätt. Testappen är inte uppsatt än.
 - Bygg inga nya funktioner utan ägarens klartecken. Idéer sparas i listan längre ner.
 - **Lägg aldrig exportfiler, säkerhetskopior eller personlig data i repot** (se `.gitignore`).
 - Ingen data som bygger på antaganden eller uppskattningar (till exempel beräknad vattentemperatur). Bara uppmätt eller officiell data.
 - AI-funktionen använder enbart användarens egen Anthropic-nyckel (`fd_claude_key` i localStorage, synkas aldrig). Ägaren får aldrig debiteras.
 
 ## Version och ändringslogg
-- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 14 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
+- Versionen står i `index.html` (Appversion-texten och `?v=` på `app.css` och varje skript, 18 ställen) och i `sw.js` (`VERSION`). Formatet är `ÅÅÅÅ-MM-DD` plus en bokstav, till exempel `2026-12-07c`. Datumet ska vara dagens datum (svensk tid). Tar bokstäverna slut fortsätter man med två efter z (`2026-12-08za`, `zb` …), aldrig med nästa dag, eftersom ändringsloggen visar datumet. (Undantag: 2026-12-09a–h släpptes den 8 december.) Byt alla med `sed -i 's/GAMMAL/NY/g' index.html sw.js`.
 - Ändringsloggen ligger i `NYHETER` överst i `app.js`, nyaste först: `{id:'<version>',punkter:[...]}`. Användaren ser bara poster som är nyare än sitt senaste besök.
 
 ## Bygge och publicering
-- `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (noindex, sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
+- `npm run build` (`tools/bygg.js`, esbuild) bygger `dist/`: egna js/css minifieras (namn på toppnivå behålls, filerna är vanliga skript), `sw.js`, `vendor/` och SDK:n kopieras som de är, plus `_headers` (från `tools/headers.js`: noindex och CSP; sw.js utan cache). Tester, verktyg och anteckningar tas inte med. Ny fil i appen: lägg till den i `FILES`/`DIRS` i `tools/bygg.js` om den inte ligger i `js/` eller `vendor/`.
 - `MDB_ROOT=dist node tests/run.js` kör testerna mot bygget (2026-12-21: 947 av 947 gröna).
 - Flytt planerad (2026-12-21, Simons beslut): Cloudflare (Workers med statiska filer, `wrangler.jsonc`, namnet `metedagboken`) med metedagboken.se (köpt hos one.com). Cloudflare bygger från repot: build `npm run build`, deploy `npx wrangler deploy` (publicerar `dist/`). GitHub Pages-adressen ska fungera tills användarna flyttat sina dagböcker.
+
+- Android-paketet för Google Play (TWA, `se.metedagboken.app`) ligger i `android/`, se `android/LÄSMIG.md`. Signeringsnyckeln får aldrig in i repot. `.well-known/assetlinks.json` kopplar paketet till sidan, byt inte namn på den och ta inte bort den. Testarna laddar ner `ladda-ner/metedagboken.apk` (Synk & backup): lägg dit det nya paketet när appen ändras.
 
 ## Tester
 - `npm install`, sedan `node tests/run.js [filter]` (Playwright med Chromium). Kör bara berörda tester under arbetet (filter = del av testets namn). Hela sviten körs en gång före push och ska vara grön. Ändras bara anteckningar behövs inga tester.
@@ -44,15 +47,19 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/individer.js`: individer, AI-jämförelse, fliken Individer, inköpslista, välkomstruta, inställningar.
   - `js/aterfangst.js`: Sök återfångster (fjällmatchning), ruta och sida på fiskbilder. Räknandet sker i `js/fjall-worker.js`, som laddar `js/fjall.js` (SIFT + RANSAC i ren JavaScript, utan beroenden). De två sista laddas inte av `index.html` men ligger i `CORE`.
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
-  - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, tacklebox, mål, Storfiskregistret.
+  - `js/live.js`: Idag, live-läget, spön, CSV, sällskap, mål, Storfiskregistret.
+  - `js/tackle.js`: Tacklebox med riggar, beten, betets kategorier, bilder och ikoner (`TB_ICONS`).
+  - `js/spar.js`: spårning under passet (GPS i Android-appen), swim-avkänning, tidslinje och karta. Syns bara i Android-appen, fungerar från 1.3.
+  - `js/forslag.js`: egna förslagslistor i stället för `<datalist>`, bara på Android.
+  - `js/kamera.js`: kameran inne i appen på Android. Nya bildfält (`accept="image/*"`) får den automatiskt.
   - `js/formular.js`: mäskning och kampanjer, passvyn, passformuläret.
   - `js/synk.js`: Google, Drive, Dropbox, OneDrive.
   - `js/import.js`: Hitta saknade pass, importera vatten.
   - `js/start.js`: säkerhetskopia, exempeldata, bakåtknappen, offline, uppstart.
   - Kod som körs direkt när en fil laddas får bara använda namn från samma eller tidigare filer (funktioner anropade från händelser går bra). Ny fil: lägg till den i `index.html` och i `CORE` i `sw.js`.
-- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov. Licensen finns i `vendor/anthropic-sdk/LICENSE`. Appens egen licens (`LICENSE`) är "Alla rättigheter förbehållna".
+- `anthropic-sdk-1.8.0.js` är Anthropics SDK, inbäddad och laddad med `import()` vid behov (namnet står även i `LATER` i `sw.js`). Licensen finns i `vendor/anthropic-sdk/LICENSE`. Appens egen licens (`LICENSE`) är "Alla rättigheter förbehållna".
 - Alla poster ligger i IndexedDB-lagret `passes` och skiljs åt med `kind`:
-  - pass (ingen `kind`), `swim`, `wnote`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `settings`
+  - pass (ingen `kind`), `swim`, `wnote`, `mask`, `shop`, `mark`, `indiv`, `depth`, `campaign`, `waterinfo`, `bait`, `bcat`, `settings`
   - Raderade poster sparas som `{id,deleted,updatedAt}` så att raderingen följer med i synken.
 - Inställningar per enhet ligger i localStorage `fd_prefs`.
 - Externa källor:
@@ -62,11 +69,15 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-22c på `main`. Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-28i på `main`. Detaljer i `FUNKTIONER.md`.
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 
 ## Fallgropar
+- Ny extern adress (karta, API, typsnitt): lägg till den i `tools/headers.js`, annars spärras den på metedagboken.se. Skriv ingen kod direkt i HTML (`onclick="…"`), den körs inte där.
+- Ändras vad appen sparar eller skickar, eller vilka tjänster den använder: uppdatera integritetspolicyn `integritet.html` och datumet där. Börjar besöksräkningen samla in mer måste appen fråga om lov igen.
+- Svar från Open-Meteo ska alltid gå genom `localTimes()`, annars blir tiderna en timme fel över sommar-/vintertid.
 - Bilder som är på väg att sparas skyddas av `busyBlobIds()`. Nya ställen som håller osparade bilder måste läggas till där, annars städar synken bort dem.
+- Leaflets `bindTooltip` och `bindPopup` tolkar text som HTML: använd alltid `esc()` på namn, datum och annan text ur dagboken.
 - Ingen `isolation`/`z-index` på sidhuvudet: det gömmer plusknappen i mobilen.
 - Androids tvingade mörka läge färgar om ljusa bakgrundsbilder och mörk `stroke`. Undvik dem.
 - `openPhotoBox` ovanpå en öppen dialog kräver `o.parent`, annars hamnar rutan bakom.

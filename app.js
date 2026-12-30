@@ -19,7 +19,7 @@ const VALKOMMEN={
   delar:[
     {ikon:'🎣',rubrik:'Så loggar du',text:'Tryck <b>+ Nytt pass</b>. Välj vatten och plats på kartan, datum och tid, och lägg till fångster med vikt, bete och bilder. Väder, lufttryck och månfas hämtas automatiskt för platsen och tiden.<br>Under <b>Vattendrag</b> markerar du dina swims, under <b>Mäskning</b> loggar du förmäskning, och <b>Statistik</b> och <b>Prognos</b> visar vad som fungerar.'},
     {ikon:'🔄',rubrik:'Synka mellan mobil och dator',text:'Allt sparas först i den här webbläsaren. För att ha samma dagbok på flera enheter, och som säkerhetskopia, går du till <b>Synk &amp; backup</b> och loggar in med <b>Dropbox</b> (enklast) eller <b>Google</b>. Dagboken sparas i ditt eget konto och ingen annan kan se den.'},
-    {ikon:'📱',rubrik:'Lägg den på hemskärmen',text:'<b>iPhone:</b> Dela-knappen → Lägg till på hemskärmen.<br><b>Android:</b> menyn ⋮ → Installera app eller Lägg till på startskärmen.<br>Appen fungerar även utan nät vid vattnet och synkar när du får täckning.'},
+    {ikon:'📱',rubrik:'Lägg den på hemskärmen',text:'Längst ner under <b>Synk &amp; backup</b> finns två knappar, <b>Android</b> och <b>iPhone</b>, som visar hur du gör.<br>Appen fungerar även utan nät vid vattnet och synkar när du får täckning.'},
     {ikon:'🧭',rubrik:'Säsongshjulet (beta)',text:'Under <b>Prognos</b> visar hjulet när på året du har störst chans på fisk, och på stor fisk, för varje art. Det utgår från grunddata som successivt ändras efter dina egna registreringar.'},
     {ikon:'💬',rubrik:'Frågor, fel och idéer',text:`Gå med i Facebook-gruppen <a href="${FB_GROUP}" target="_blank" rel="noopener"><b>Metedagboken – Testning och diskussion</b></a>.`},
   ],
@@ -27,6 +27,34 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-28i',punkter:['<b>Android-appen 1.4:</b> knappen <b>Min position</b> och kartan Hitta tillbaka fungerar igen i Android-appen. Ladda ner den under <b>Synk &amp; backup</b> → <b>Android</b> och installera den ovanpå. Kommer ingen position säger appen nu varför.']},
+  {id:'2026-12-28h',punkter:['<b>Tacklebox</b> har nu två delar: <b>Riggar</b> och <b>Beten</b>. Sortera betena i egna kategorier med undergrupper, till exempel Boilies → Popups, Partiklar, Skeddrag eller Genomlöpare. Beten som redan finns i dagboken ligger under Inte sorterade: kryssa i flera och flytta dem på en gång.','Riggar, beten och kategorier kan ha en <b>egen bild eller en ikon</b>. Du ser också hur många fiskar varje bete och kategori har gett.']},
+  {id:'2026-12-28g',punkter:['<b>Plusknappen i mobilen</b> låter dig nu välja: <b>Starta pass</b> (live) eller <b>Logga ett pass i efterhand</b>. Pågår ett pass kan du fortsätta det därifrån.']},
+  {id:'2026-12-28f',punkter:['<b>Android-appen 1.3:</b> rättat att GPS-spårningen inte fick kontakt med appen. Har du 1.1 eller 1.2 laddar du ner den nya under <b>Synk &amp; backup</b> → <b>Android</b> och installerar den ovanpå.']},
+  {id:'2026-12-28d',punkter:['<b>Android-appen 1.2</b> öppnas nu alltid i Chrome. På telefoner med Samsung Internet som standard fick GPS-spårningen ingen kontakt och färgerna blev fel. Har du 1.1: synka, ladda ner den nya under <b>Synk &amp; backup</b> → <b>Android</b> och logga in på synken där.']},
+  {id:'2026-12-28c',punkter:['Appen känner nu av när det finns en <b>ny version</b>, även om den legat öppen i bakgrunden i flera dagar. Då visas en rad med knappen <b>Uppdatera</b>.']},
+  {id:'2026-12-28b',punkter:['<b>Ny Android-app.</b> Under <b>Synk &amp; backup</b> finns nu två knappar, <b>Android</b> och <b>iPhone</b>, som visar hur du installerar Metedagboken. På Android laddar du ner den nya appen, som ersätter den gamla ikonen.','<b>På prov i Android-appen:</b> följ dina rörelser under passet med GPS, även med låst skärm. Appen känner av vilket swim du är vid och visar allt på en karta och en tidslinje.']},
+  {id:'2026-12-28a',punkter:['Vatten som du lagt till men inte fiskat i än finns nu med när du väljer vattendrag i ett pass.','På Android visas dina vatten, swims och andra förslag i en tydligare lista. Den filtreras medan du skriver, och vatten av en annan fisketyp ligger sist.','Kameran i appen på Android har fått en vågrät hjälplinje. Slå på den med knappen Hjälplinje: den blir grön när telefonen hålls rakt, och trycker du av för tidigt tas bilden så fort den är rak.']},
+  {id:'2026-12-27d',punkter:['Kameraknappen är nu vit, så att den inte ser ut som en knapp för filminspelning.']},
+  {id:'2026-12-27c',punkter:['<b>Bild på fisken i live-läget:</b> knappen ligger nu överst när du tryckt FISK! och finns även vid varje fisk i listan över händelser, så att du kan ta bilden i efterhand.']},
+  {id:'2026-12-27b',punkter:['<b>Kamera i appen på Android:</b> när du tar en bild öppnas kameran nu inne i Metedagboken. Förut kunde telefonen stänga appen medan kameran var öppen, och då försvann bilden. Du kan fortfarande välja bilder ur galleriet.','<b>Rättat:</b> en fisk med bild men utan art, vikt och längd försvann när passet sparades. Nu sparas den.']},
+  {id:'2026-12-27a',punkter:['<b>Bilder i live-läget:</b> en bild du tar med kameran kunde försvinna om du tryckte Klar innan den hunnit sparas, eller om telefonens position kom medan kameran var öppen. Det är rättat, och appen visar nu när bilden sparas.','<b>Röstanteckning:</b> klarar telefonen inte det första ljudformatet provar appen nästa. Går inspelningen ändå inte att starta står orsaken kvar på skärmen.']},
+  {id:'2026-12-25k',punkter:['<b>Dag är nu förmiddag och eftermiddag</b>: Tid på dygnet i statistiken visar de två för sig. Dagen delas mitt på, när solen står som högst, så att halvorna blir lika långa även på vintern. Klockslagen står under rutan. Prognosen och individernas sidor använder samma indelning.']},
+  {id:'2026-12-25j',punkter:['<b>Nyare AI-modell</b>: har du en egen AI-nyckel används nu Claude Opus 5.6 när appen jämför fiskar och avgör vilken sida som syns. Priset per token är detsamma. Anthropic sparar normalt det som skickas till modellen i 30 dagar.']},
+  {id:'2026-12-25h',punkter:['<b>Mindre plats och data</b>: appen sparar inte längre kvar gamla versioner av sig själv, hämtar inte om musiken till Mitt fiskeår i onödan och laddar bara ner dagboken från molnet när den ändrats.','<b>Rättat</b>: utan nät kunde appen i sällsynta fall öppna fel sida.']},
+  {id:'2026-12-25g',punkter:['<b>Extra skydd</b>: på metedagboken.se kan appen bara prata med de tjänster den använder, som kartorna, vädret och ditt molnkonto, och den kan inte visas inuti andra sidor.','<b>Färre AI-anrop</b>: har du en egen AI-nyckel skickas bilder inte längre till AI när du lägger till dem i live-läget, eftersom svaret inte användes.']},
+  {id:'2026-12-25f',punkter:['<b>Rättat</b>: nya bilder kunde försvinna om du sparade ett pass, eller importerade en säkerhetskopia, medan en synk pågick.','<b>Besked när lagringen är full</b>: appen säger till om något inte kunde sparas, och det du fyllt i står kvar.','<b>Säkrare kartor</b>: namn från importerade filer visas alltid som vanlig text på kartorna.']},
+  {id:'2026-12-25e',punkter:['<b>Tillbaka dit du var</b>: öppnar du ett pass från Albumet och ändrar något hamnar du i Albumet igen när du sparat, på samma ställe och med samma filter. Det gäller också när du öppnat passet från Idag eller ett vattendrag, när du tar bort ett pass och när du ändrar en mäskning.']},
+  {id:'2026-12-25d',punkter:['<b>Individens namn i albumet</b>: är fisken kopplad till en individ syns namnet under bilden, både i albumet och när du öppnar bilden.']},
+  {id:'2026-12-25c',punkter:['<b>Synken fortsätter efter skärmlås</b>: avbryts synken för att telefonen låses eller nätet försvinner tar appen upp den igen när du öppnar den, och bara bilderna som är kvar laddas upp. Skärmen hålls också tänd medan bilder synkas.','<b>Rättat</b>: ett kort nätavbrott kunde logga ut dig från Dropbox eller OneDrive.']},
+  {id:'2026-12-25b',punkter:['<b>Appen frågar innan den räknar dina besök</b>: inget räknas förrän du sagt ja, och du kan ändra dig under <b>Inställningar</b>.','<b>Integritetspolicy</b>: läs vad som sparas och vart det skickas. Länken finns under <b>Inställningar</b>.','<b>Rättat</b>: appen kunde vägra öppnas utan nät direkt efter en uppdatering på metedagboken.se.']},
+  {id:'2026-12-25a',punkter:['<b>Vattendrag på fångstmålen</b>: välj vilket vatten ett mål gäller, till exempel en gräskarp över 15 kg från Kyrkviken eller en karp från Växjösjön. Bara fångster därifrån räknas, och målet blir klart av sig självt när du registrerar rätt fisk. Vattnet behöver inte finnas i dagboken än. Du hittar valet under <b>Ändra</b> vid dina mål på Idag.']},
+  {id:'2026-12-23f',punkter:['<b>Noggrannare fiskjämförelse</b>: appen räknar nu fjällmönstret på två sätt, varav ett finare, och väger ihop dem. I test på gräskarp gav det färre falska förslag och lika många rätta. Första jämförelsen tar längre tid, eftersom alla märkta bilder räknas en gång till. Bilderna sparas i samma storlek som förut.']},
+  {id:'2026-12-23e',punkter:['<b>Zooma i bilderna</b>: nyp med två fingrar eller dubbeltryck på en stor bild för att se fjäll och detaljer, och dra för att flytta den. På datorn använder du mushjulet eller dubbelklickar. Det fungerar i passen, albumet, mäskningen, individerna, vattnen och på riktmärken.','I ett öppnat pass kan du nu bläddra mellan bilderna genom att svepa.']},
+  {id:'2026-12-23d',punkter:['<b>Jämför även med fiskar utan namn</b>: när du trycker <b>Koppla till individ…</b> och <b>Jämför fjällmönstret</b> kollar appen nu också fångster av samma art i vattnet som inte har något namn. Hittas en träff trycker du <b>Samma fisk</b>, ger den ett namn och båda fångsterna kopplas ihop. Bilderna behöver en ruta runt fisken och vald sida. Med <b>Märk fler bilder</b> märker du dem som saknar det direkt därifrån.']},
+  {id:'2026-12-23c',punkter:['<b>Tydligare tillväxtkurva</b>: med minst tre mätningar visas trendlinjen genom hela diagrammet, blå och prickad.','<b>Varning för vikt i gram</b>: skriver du till exempel 21390 på en annan fiskares fångst säger appen till, och ett tryck ändrar till 21,39 kg. Samma varning och knapp visas vid kurvan om en vikt redan sparats så.']},
+  {id:'2026-12-23b',punkter:['<b>Andra fiskares fångster på en individ</b>: öppna fisken under Individer och tryck <b>+ Annan fiskares fångst</b>. Fyll i datum, vikt, längd, swim, bete och bilder. Fångsten syns med grönt i tillväxtkurvan, historiken och på kartan, och bilden kan användas när du jämför fjällmönstret. Den räknas inte i din statistik, dina rekord eller dina mål.']},
+  {id:'2026-12-23a',punkter:['<b>Rätt klocka i vädret</b>: hämtades vädret för ett sommarpass under vintern, eller tvärtom, hamnade det en timme fel, liksom sol upp och ned. Nu räknas sommar- och vintertid rätt. Pass som redan har fel tid hämtas om av sig själva när du ser dem i listan eller öppnar dem.']},
   {id:'2026-12-22c',punkter:['<b>Välj bilden för vattnet</b>: tryck på en miljöbild i vattnet och välj <b>☆ I listan</b>, så visas den bilden i vattenlistan och på kartan. Annars visas den senaste miljöbilden.']},
   {id:'2026-12-22b',punkter:['<b>Hitta miljöbilder</b>: i ett vatten under Vattendrag visar knappen <b>🔍 Hitta miljöbilder</b> alla passbilder därifrån som inte hör till någon fisk. Tryck på de som visar vattnet, välj gärna swim och spara.']},
   {id:'2026-12-22a',punkter:['<b>Finare steg i djupkartan</b>: välj hur tätt djupsiffrorna på kurvorna ska stå, ner till 10 cm, och hur stora grupperna under <b>Djup där fisken togs</b> ska vara. I grunda vatten (högst 4 m skillnad i djup) är båda 50 cm från början i stället för 1 m. Siffror som skulle hamna på varandra göms tills du zoomar in.']},
@@ -277,13 +305,20 @@ function inAppBrowser(){const u=ls.get('fd_iabtest')||navigator.userAgent||'';
   if(/\bLine\//.test(u))return 'Line';
   if(/Android/.test(u)&&/; wv\)/.test(u))return 'en annan app';
   return ''}
-const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),3200)};
+const toast=(m,ms)=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),ms||3200)};
 const ls={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
 
 /* ---------- storage ---------- */
 let dbh;
 const openDB=()=>new Promise((res,rej)=>{const r=indexedDB.open('fiskedagbok',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('passes',{keyPath:'id'});d.createObjectStore('photos',{keyPath:'id'});d.createObjectStore('meta',{keyPath:'k'})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
-const tx=(store,mode,fn)=>new Promise((res,rej)=>{const t=dbh.transaction(store,mode);const s=t.objectStore(store);const r=fn(s);t.oncomplete=()=>res(r&&r.result);t.onerror=()=>rej(t.error)});
+/* Tar utrymmet slut avbryts transaktionen med abort, utan error, så båda måste fångas. Annars väntar sparandet för evigt. */
+const tx=(store,mode,fn)=>new Promise((res,rej)=>{const t=dbh.transaction(store,mode);const s=t.objectStore(store);const r=fn(s);t.oncomplete=()=>res(r&&r.result);
+  const bad=()=>rej(mode==='readwrite'?storeFail(t.error||r?.error):t.error);t.onerror=bad;t.onabort=bad});
+/* Fel när något skulle sparas på enheten: visas en gång, och följer med som e.stored så att anroparen inte visar samma fel igen. */
+let storeFailAt=0;
+function storeFail(err){const e=new Error(err?.name==='QuotaExceededError'?'Lagringen på enheten är full, så ändringen sparades inte. Frigör utrymme och försök igen.':'Ändringen kunde inte sparas på enheten. Försök igen.');
+  e.stored=true;if(Date.now()-storeFailAt>4000){storeFailAt=Date.now();toast(e.message)}return e}
+addEventListener('unhandledrejection',e=>{if(e.reason?.stored)e.preventDefault()});   // användaren har redan fått besked
 const getAll=s=>tx(s,'readonly',st=>st.getAll());
 const put=(s,v)=>tx(s,'readwrite',st=>st.put(v));
 const del=(s,k)=>tx(s,'readwrite',st=>st.delete(k));
@@ -296,9 +331,12 @@ const urlCache=new Map();
 async function photoURL(id){if(urlCache.has(id))return urlCache.get(id);const p=await getOne('photos',id)||(E&&E.newBlobs&&E.newBlobs.has(id)?{blob:E.newBlobs.get(id)}:null);if(!p)return null;const u=URL.createObjectURL(p.blob);urlCache.set(id,u);return u}
 /* Bilder som används av ett öppet formulär eller ett sparat utkast men inte finns i något sparat pass än.
    Synkens städning får inte ta bort dem, annars blir bilderna i formuläret tomma. */
+const busyImport=new Set();   // bilder från en säkerhetskopia som håller på att importeras (passen sparas efter bilderna)
 function busyBlobIds(){const s=new Set();
   if(E){for(const id of E.newBlobs?.keys()||[])s.add(id);for(const id of E.swimBlobs?.keys()||[])s.add(id);if(E.p){try{for(const id of blobIds(E.p))s.add(id)}catch{}}for(const id of E.passDraft?.blobIds||[])s.add(id)}
   try{const d=JSON.parse(ls.get('fd_draft')||'null');for(const id of d?.blobIds||[])s.add(id)}catch{}
+  for(const id of extBlobs)s.add(id);
+  for(const id of busyImport)s.add(id);
   return s}
 /* Beskuret omslag: crop={x,y,z} = punkten (andelar av bilden) som ska ligga mitt i rutan och zoom (1 = fyller rutan).
    Bilden får data-crop och placeras när den laddats, i sin förälder (som har overflow:hidden). Samma räkning i canvas (cropGeom). */
@@ -326,7 +364,8 @@ const photoIds=p=>[...(p.photos||[]),...(p.catches||[]).flatMap(cPhotos)];
 const coverIds=p=>{const L=photoIds(p);return p.cover&&L.includes(p.cover)?[p.cover,...L.filter(x=>x!==p.cover)]:L};
 /* Röstanteckningar (ljud) ligger i samma lager som bilderna och synkas på samma sätt. */
 const audioIds=p=>(p.events||[]).map(e=>e.audio).filter(Boolean);
-const blobIds=p=>[...photoIds(p),...audioIds(p)];
+/* p.others: andra fiskares fångster på en individ (kind 'indiv'), se js/individer.js */
+const blobIds=p=>[...photoIds(p),...audioIds(p),...(p.others||[]).flatMap(cPhotos)];
 
 /* all = every record incl. deletion markers; passes = what is shown */
 let all=[],passes=[],masks=[],swims=[];
