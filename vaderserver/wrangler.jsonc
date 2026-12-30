@@ -1,0 +1,12 @@
+// Testserver för gratisvädret. Skild från apparna metedagboken och metedagboken-test.
+{
+  "name": "metedagboken-vader",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "preview_urls": false,
+  // Paketets egen inläsning av wasm fungerar inte i en Worker, så den byts mot src/wasm.js
+  "alias": { "@openmeteo/file-format-wasm": "./src/wasm.js" },
+  "rules": [{ "type": "CompiledWasm", "globs": ["**/*.wasm"], "fallthrough": true }],
+  // Loggen visar processortiden. Bara under testet: adresserna i loggen innehåller plats.
+  "observability": { "enabled": true }
+}
