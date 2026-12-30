@@ -37,6 +37,8 @@ async function setup(ctx, drive, opts = {}) {
   await ctx.route(/vendor\/leaflet\/leaflet\.css/, r => r.fulfill({ contentType: 'text/css', body: '' }));
   await ctx.route(/accounts\.google\.com\/gsi/, r => r.fulfill({ contentType: 'text/javascript',
     body: `window.google={accounts:{oauth2:{initTokenClient:o=>({requestAccessToken(){setTimeout(()=>o.callback({access_token:'tok',expires_in:3600}),10)}}),revoke(){}}}}` }));
+  // Väderservern (wxOpen) svarar inte här, så testerna går på reserven Open-Meteo. Den provas i 'Vädret i Sverige från egen server'
+  await ctx.route(/metedagboken-vader\./, r => r.abort());
   await ctx.route(/open-meteo/, r => {
     const u = new URL(r.request().url());
     if (u.host.startsWith('geocoding')) return r.fulfill({ json: { results: [{ name: 'Testsjön', latitude: 56.9, longitude: 14.8, admin1: 'Testlän', country_code: 'SE' }] } });

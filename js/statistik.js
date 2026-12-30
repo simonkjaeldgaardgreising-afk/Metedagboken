@@ -117,7 +117,7 @@ function renderPrognos(){
   const key=ui.pWater+'|'+(+ref.lat).toFixed(2)+'|'+(+ref.lon).toFixed(2)+'|'+todayStr();
   const cached=fcCache.get(key);
   if(!cached){el.innerHTML='<p class="sub">Hämtar väderprognos…</p>';
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${(+ref.lat).toFixed(4)}&longitude=${(+ref.lon).toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=1&forecast_days=7&timezone=auto&wind_speed_unit=ms`).then(r=>r.json()).then(j=>{if(!j.hourly)throw new Error(j.reason||'Inget svar');fcCache.set(key,localTimes(j));if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
+    wxAround(+ref.lat,+ref.lon,1,7).then(j=>{fcCache.set(key,j);if(ui.tab==='prognos')renderPrognos();else if(ui.tab==='idag'){renderPrognos();renderIdag()}}).catch(e=>{el.innerHTML=`<p class="err">Kunde inte hämta prognos (${esc(e.message)}). Är du uppkopplad?</p>`});
     return}
   drawPrognos(el,cached);
 }
@@ -164,7 +164,7 @@ function drawPrognos(el,j){
    ${grid.map((row,ri)=>`<div class="d">${dl(days[ri])}<small>${esc(WMO[row.find(Boolean)?.w.code]||'')}</small></div>${row.map(c=>c?`<div class="cell${c.past?' past':''}${ui.pSel===c.d+c.pi?' sel':''}" data-k="${c.d+c.pi}" style="background:${color(c.p)}"><b>${Math.round(c.p*100)}</b><span>${fmt(c.w.temp,0)}° ${fmt(c.w.wind,0)} m/s ${c.w.trend==null?'':c.w.trend<-1.5?'↘':c.w.trend>1.5?'↗':'→'}</span></div>`:'<div></div>').join('')}`).join('')}
    </div></div>
    <div id="why"></div><div id="likeDays"></div>
-   <p class="sub" style="margin-top:14px">Prognosen bygger på ${scopeTxt} och jämför kommande väder (lufttryck och trend, vind, moln, regn, temperatur), tid på dygnet, månfas och säsong med hur det gått tidigare. ${M.n<25?'Med färre än 25 pass vägs även allmänna tumregler in, t.ex. att gryning, skymning och fallande tryck brukar vara bra.':''} Det är sannolikheter, inga löften.</p>`;
+   <p class="sub" style="margin-top:14px">Prognosen bygger på ${scopeTxt} och jämför kommande väder (lufttryck och trend, vind, moln, regn, temperatur), tid på dygnet, månfas och säsong med hur det gått tidigare. ${M.n<25?'Med färre än 25 pass vägs även allmänna tumregler in, t.ex. att gryning, skymning och fallande tryck brukar vara bra.':''} Det är sannolikheter, inga löften.${j.credit?' Väder: '+esc(j.credit)+'.':''}</p>`;
   const showWhy=()=>{const c=cells.find(c=>c.d+c.pi===ui.pSel)||grid.flat().find(c=>c&&c.d+c.pi===ui.pSel);const w=$('#why');if(!c){w.innerHTML='';return}
     w.innerHTML=`<h2 class="sec">${partLbl(c)} · ${pct(c.p)} · ${word(c.p)}</h2>
     <p class="sub" style="margin:2px 0 0">${esc(WMO[c.w.code]||'')}, ${fmt(c.w.temp,0)}°, ${fmt(c.w.wind,0)} m/s ${compass(c.w.dir)}, ${fmt(c.w.pressure,0)} hPa ${trendTxt(c.w.trend)}, ${fmt(c.w.cloud,0)} % moln${c.w.precip>.2?', '+fmt(c.w.precip)+' mm regn':''}, ${esc(moon(c.d).name.toLowerCase())}.</p>

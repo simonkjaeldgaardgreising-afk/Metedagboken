@@ -16,6 +16,7 @@ const CSP = {
   'connect-src': ["'self' data: blob:", TILES, 'https://fonts.googleapis.com https://fonts.gstatic.com',
     'https://accounts.google.com https://www.googleapis.com https://photospicker.googleapis.com', GOOGLE_PHOTOS,   // Google: inloggning, Drive, Foto
     'https://api.dropboxapi.com https://content.dropboxapi.com', 'https://login.microsoftonline.com https://graph.microsoft.com',
+    'https://metedagboken-vader.simon-kjaeldgaardgreising.workers.dev',   // vädret i Sverige, se wxOpen
     'https://api.open-meteo.com https://archive-api.open-meteo.com https://geocoding-api.open-meteo.com',
     'https://opendata-download-hydroobs.smhi.se https://opendata-download-ocobs.smhi.se',
     'https://api.anthropic.com', 'https://metedagboken.goatcounter.com'].join(' '),

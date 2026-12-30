@@ -66,13 +66,14 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Raderade poster sparas som `{id,deleted,updatedAt}` så att raderingen följer med i synken.
 - Inställningar per enhet ligger i localStorage `fd_prefs`.
 - Externa källor:
-  - Open-Meteo (väder i efterhand och prognos; dagarna före hämtas med start 3 dagar före passet)
+  - Egen väderserver för Sverige (`wxOpen`, worker `metedagboken-vader`, byggs från grenen claude/project-thread-vwr3mg, ta inte bort den)
+  - Open-Meteo (utanför Sverige och som reserv, väder i efterhand och prognos; dagarna före hämtas med start 3 dagar före passet)
   - SMHI hydroobs parameter 1 (vattenföring per dygn, station per vatten eller per swim)
   - SMHI ocobs parameter 6 och 5 (havsvattenstånd och havstemperatur per timme)
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-29g (bara i testappen). Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-30a (bara i testappen). Detaljer i `FUNKTIONER.md`.
 - Testappen ligger på test.metedagboken.se (Cloudflare, worker `metedagboken-test`, bygger bara grenen `test`, låst till ägaren; bara `/.well-known/assetlinks.json` är öppen).
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 

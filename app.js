@@ -27,6 +27,7 @@ const VALKOMMEN={
 /* Ändringslogg, nyast först. Lägg till en ny post överst med appens versionsnummer som id.
    Befintliga användare ser bara posterna som är nyare än den de såg senast. */
 const NYHETER=[
+  {id:'2026-12-30a',punkter:['<b>Vädret i Sverige hämtas från en ny källa.</b> Det är samma väder som förut, men läst direkt ur Open-Meteos öppna data. Under prognosen och under vädret i passet står varifrån det kommer. Svarar den nya källan inte används den gamla automatiskt.']},
   {id:'2026-12-29g',punkter:['<b>Hundfoder</b> finns som undergrupp till Pellets i Tacklebox, med egen ikon. Har du redan Pellets: välj Hundfoder direkt på betet, eller tryck + Hundfoder i kategorin.']},
   {id:'2026-12-29f',punkter:['<b>Tacklebox:</b> en egen kategori kan nu läggas under vilken kategori som helst, till exempel Popper under Ytbeten, även om den inte är tillagd än.']},
   {id:'2026-12-29e',punkter:['<b>Rättat i Tacklebox:</b> alla kategorier går att välja när du sorterar beten, även Flugor och spinnbetena. Förut syntes bara de som redan var tillagda. Menyn du står i ligger först i listan.']},

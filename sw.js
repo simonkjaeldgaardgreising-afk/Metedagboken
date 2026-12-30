@@ -1,6 +1,6 @@
 /* Metedagboken – gör att appen öppnas även utan nät.
    Själva appen hämtas från nätet när det finns (så nya versioner kommer direkt) och från cachen annars. */
-const VERSION = '2026-12-29g';
+const VERSION = '2026-12-30a';
 const CACHE = 'metedagboken-' + VERSION;
 const TILES = 'mdb-kartrutor';   // kartrutor du tittat på, så att kartan syns vid vattnet utan nät
 const TILE_MAX = 3000;            // ungefär 50–100 MB, de äldsta rensas bort
@@ -76,7 +76,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   // Inloggning, synk och väder går alltid direkt mot nätet (men inte typsnitten från fonts.googleapis.com, de sparas längre ner)
-  if (url.hostname !== 'fonts.googleapis.com' && /googleapis\.com|accounts\.google\.com|googleusercontent\.com|open-meteo\.com|arcgisonline\.com|openstreetmap\.org/.test(url.hostname)) return;
+  if (url.hostname !== 'fonts.googleapis.com' && /googleapis\.com|accounts\.google\.com|googleusercontent\.com|open-meteo\.com|metedagboken-vader\.|arcgisonline\.com|openstreetmap\.org/.test(url.hostname)) return;
 
   // Integritetspolicyn är en egen sida och får inte sparas som appens startsida
   if (url.origin === location.origin && /\/integritet(\.html)?$/.test(url.pathname)) {

@@ -1019,6 +1019,37 @@ const scenarios = {
     check('gammalt fel rättas, rätt väder rörs inte', s.fel[0] === 6 && s.fel[1] === 1 && s.ratt[0] === 99, s);
     await ctx.close();
   },
+  async 'Vädret i Sverige från egen server'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false, ctx: { timezoneId: 'Europe/Stockholm' } });
+    const urls = [], om = []; let lage = 'ok';
+    await ctx.route(/open-meteo\.com/, r => { om.push(r.request().url()); return r.fallback(); });
+    await ctx.route(/metedagboken-vader\./, r => { const u = new URL(r.request().url()), t0 = +u.searchParams.get('fran'), n = +u.searchParams.get('timmar'); urls.push(u);
+      if (lage === 'fel') return r.fulfill({ status: 502, json: { fel: 'nere' } });
+      const time = Array.from({ length: n }, (_, i) => t0 + i * 3600), c = v => time.map(() => v);
+      r.fulfill({ headers: { 'access-control-allow-origin': '*' }, json: { hourly: { time, temperature_2m: time.map((t, i) => lage === 'tomt' && i > n - 5 ? null : t / 3600 % 24), relative_humidity_2m: c(80), pressure_msl: c(1010), wind_speed_10m: c(3), wind_gusts_10m: c(5), wind_direction_10m: c(200), cloud_cover: c(50), precipitation: c(1), weather_code: c(3) } } }); });
+    const wx = (date, start, end, dateEnd, o) => page.evaluate(p => fetchWeather(p), { date, start, end, dateEnd, lat: 59.45, lon: 16.8, ...o });
+    const at = (w, h) => w.series.temp[w.series.time.findIndex(t => t.endsWith('T' + h))], min = s => +s.slice(0, 2) * 60 + +s.slice(3);
+    await page.evaluate(() => { wxDown = 0; }); urls.length = om.length = 0; // appen frågade redan vid start, innan servern svarade
+    const so = await wx('2025-08-08', '06:00', '10:00'), vi = await wx('2025-01-15', '19:00', '23:00');
+    check('rätt timme sommar och vinter', at(so, '06:00') === 4 && at(vi, '23:00') === 22, [at(so, '06:00'), at(vi, '23:00')]);
+    check('historiken används, inte Open-Meteo', !om.length && urls.every(u => u.pathname === '/historik') && /öppna data/.test(so.source), [om, so.source]);
+    check('dagarna före är hela dygn', [so, vi].every(w => w.pre.length === 3 && w.pre.every(d => d.precip === 24)), so.pre.map(d => d.precip));
+    check('solen upp och ned', Math.abs(min(so.sunrise) - (4 * 60 + 57)) < 6 && Math.abs(min(so.sunset) - (20 * 60 + 58)) < 6, [so.sunrise, so.sunset]);
+    const ok = await wx('2025-10-25', '20:00', '08:00', '2025-10-26'), mr = await wx('2025-03-29', '20:00', '08:00', '2025-03-30');
+    check('nätterna då klockan ställs om', ok.precip === 14 && at(ok, '08:00') === 7 && mr.precip === 12 && at(mr, '08:00') === 6, [ok.precip, mr.precip]);
+    urls.length = 0; const la = await wx('2025-07-01', '08:00', '20:00', '2025-07-14');
+    check('långt pass delas i flera frågor', urls.length === 2 && la.precip === 13 * 24 + 13, [urls.length, la.precip]);
+    const nat = await page.evaluate(() => [[55.6, 13], [57.64, 18.29], [65.83, 24.12], [58.4, 14.6], [55.68, 12.57], [56.03, 12.6], [60.1, 19.94], [59.9, 10.75], [55.1, 14.7], [65.85, 24.17], [51.5, 0]].map(a => +inSweden(...a)).join(''));
+    check('Sveriges gräns', nat === '11110000000', nat);
+    const ar = await page.evaluate(async () => { const j = await wxAround(59.45, 16.8, 1, 7); return { n: j.hourly.time.length, d: j.daily.time.length, a: j.hourly.time[0] === addDays(todayStr(), -1) + 'T00:00', b: j.hourly.time.at(-1) === addDays(todayStr(), 6) + 'T23:00' }; });
+    check('prognosen: i går till och med sex dagar fram', ar.d === 8 && ar.a && ar.b && !om.length && urls.at(-1).pathname === '/prognos', ar);
+    urls.length = 0; await wx('2025-08-08', '06:00', '10:00', '', { lat: 55.68, lon: 12.57 });
+    check('utomlands: Open-Meteo direkt', !urls.length && om.length === 1, [urls.length, om.length]);
+    lage = 'tomt'; await wx('2025-08-08', '06:00', '10:00'); check('luckor i svaret: reserven', om.length === 2);
+    lage = 'fel'; urls.length = 0; const re = await wx('2025-08-08', '06:00', '10:00'); await wx('2025-08-09', '06:00', '10:00');
+    check('servern nere: reserven, och servern får vila', om.length === 4 && urls.length === 1 && /historik \(ERA5\)/.test(re.source), [om.length, urls.length, re.source]);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Väderrutan: sol, måne, väder och fiskar'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
     // astronomi: fullmåne 24 dec 2026 01:28 UTC, nymåne 9 dec 00:52 UTC; solnedgång jämförs med sunDay

@@ -147,6 +147,40 @@ function localTimes(j){
   if(up&&ned)up.forEach((s,i)=>{if(!s||!ned[i]||s.endsWith('T00:00')&&ned[i].endsWith('T00:00'))return;up[i]=conv(s);ned[i]=conv(ned[i])});
   return j;
 }
+/* Vädret i Sverige: egen server (vaderserver/ på en egen gren) som läser Open-Meteos öppna data (CC BY 4.0) och svarar med samma
+   timvärden som deras API. Får bara plats och tid, sparar inget. Utanför Sverige, eller om servern inte svarar, används Open-Meteos API. */
+const WX_SERVER='https://metedagboken-vader.simon-kjaeldgaardgreising.workers.dev';
+const WX_CREDIT='Open-Meteo.com, öppna data (CC BY 4.0) från MET Norway, ECMWF och Copernicus';
+/* Sveriges gräns och kust, förenklad (Natural Earth, fri att använda): fastlandet med Öland och Gotland, lon,lat i hundradels grader */
+const SVERIGE=[[1100,5901,1109,5907,1103,5910,1117,5918,1118,5911,1136,5909,1145,5889,1167,5891,1182,5925,1169,5960,1190,5970,1186,5987,1215,5989,1249,6007,1254,6016,1250,6031,1262,6042,1260,6052,1236,6080,1226,6100,1271,6104,1290,6135,1262,6156,1242,6159,1217,6173,1232,6229,1210,6259,1217,6271,1210,6290,1223,6300,1201,6329,1223,6347,1218,6359,1269,6395,1299,6405,1324,6408,1396,6400,1415,6416,1410,6447,1366,6459,1432,6508,1439,6523,1452,6531,1457,6570,1466,6580,1455,6612,1506,6614,1549,6627,1544,6649,1567,6659,1605,6688,1641,6703,1645,6721,1614,6742,1619,6749,1649,6755,1662,6764,1679,6789,1732,6810,1793,6796,1820,6819,1815,6840,1817,6853,1844,6856,1864,6849,1904,6850,2001,6835,2025,6848,2000,6854,2024,6865,2036,6878,2035,6892,2014,6901,2062,6903,2091,6897,2090,6889,2140,6874,2174,6858,2192,6856,2203,6848,2281,6838,2313,6823,2315,6812,2330,6813,2338,6804,2365,6795,2347,6787,2354,6759,2342,6748,2348,6743,2375,6741,2377,6733,2360,6727,2357,6715,2399,6680,2388,6676,2387,6657,2365,6647,2365,6631,2372,6620,2391,6614,2401,6604,2418,6578,2428,6580,2425,6574,2375,6558,2357,6569,2343,6565,2331,6568,2299,6555,2276,6559,2269,6542,2253,6540,2242,6532,2208,6533,2182,6528,2168,6499,2140,6484,2143,6472,2155,6468,2170,6453,2171,6439,2107,6407,2097,6389,2106,6382,2105,6369,2093,6356,2078,6353,2071,6368,2062,6368,2034,6354,1995,6350,1974,6332,1939,6333,1910,6307,1895,6309,1875,6304,1867,6289,1853,6276,1834,6272,1813,6249,1773,6232,1776,6218,1760,6209,1750,6189,1763,6174,1761,6159,1751,6151,1735,6155,1732,6151,1739,6130,1731,6116,1746,6076,1761,6076,1775,6069,1798,6071,1826,6051,1832,6061,1846,6061,1869,6033,1889,6026,1898,6005,1916,5997,1920,5974,1902,5951,1907,5939,1904,5930,1893,5925,1880,5909,1861,5907,1837,5882,1821,5878,1805,5884,1790,5874,1768,5878,1706,5852,1703,5830,1687,5805,1690,5789,1676,5758,1679,5738,1662,5721,1670,5708,1687,5738,1704,5748,1719,5744,1724,5730,1654,5613,1642,5610,1633,5615,1627,5644,1613,5618,1589,5597,1566,5596,1554,5605,1497,5605,1475,5589,1453,5592,1433,5578,1447,5562,1447,5547,1422,5528,1368,5530,1331,5522,1278,5528,1271,5542,1284,5566,1258,5599,1263,5605,1246,5611,1233,5629,1237,5639,1250,5642,1263,5657,1249,5674,1227,5684,1198,5723,1182,5731,1178,5752,1161,5763,1154,5782,1144,5788,1130,5807,1128,5823,1112,5828,1109,5840,1114,5858,1106,5868,1109,5882,1100,5890],[1803,5739,1799,5752,1804,5763,1864,5803,1898,5803,1923,5811,1945,5802,1941,5786,1893,5761,1904,5745,1901,5731,1883,5726,1878,5714,1856,5707,1849,5693,1835,5683,1816,5679,1803,5687,1808,5704,1798,5724],[1939,5847,1945,5834,1933,5824,1917,5824,1907,5836,1908,5845,1915,5851]];
+function inSweden(lat,lon){const x=lon*100,y=lat*100;
+  return SVERIGE.some(a=>{let inne=false;for(let i=0,j=a.length-2;i<a.length;j=i,i+=2)if((a[i+1]>y)!==(a[j+1]>y)&&x<(a[j]-a[i])*(y-a[i+1])/(a[j+1]-a[i+1])+a[i])inne=!inne;return inne})}
+let wxDown=0; /* svarar servern inte får den vila i fem minuter */
+/* kind: 'prognos' eller 'historik'. Hela dygn d0–d1, svensk tid, i samma form som Open-Meteos svar efter localTimes() */
+async function wxOpen(kind,lat,lon,d0,d1){
+  if(!inSweden(lat,lon))throw new Error('Utanför Sverige');
+  if(Date.now()-wxDown<3e5)throw new Error('Väderservern svarar inte');
+  const H=36e5,t0=Date.parse(d0+'T00:00Z')-2*H,n=Math.round((Date.parse(d1+'T22:00Z')-t0)/H)+1,parts=[];
+  for(let i=0;i<n;i+=240)parts.push(`${WX_SERVER}/${kind}?lat=${lat.toFixed(4)}&lon=${lon.toFixed(4)}&fran=${t0/1000+i*3600}&timmar=${Math.min(240,n-i)}`);
+  let R;try{R=await Promise.all(parts.map(async u=>{const r=await fetch(u,{signal:AbortSignal.timeout(10000)});const j=await r.json();if(!r.ok||!j.hourly)throw Object.assign(new Error(j.fel||'HTTP '+r.status),{fraga:r.status===400});return j.hourly}))}
+  catch(e){if(!e.fraga)wxDown=Date.now();throw e}
+  const h={};for(const k of ['time',...HOURLY.split(',')])h[k]=R.flatMap(x=>x[k]);
+  if(h.temperature_2m.some(v=>v==null))throw new Error('Vädret finns inte för hela tiden');
+  const iso=t=>new Date(t).toISOString().slice(0,16);h.time=h.time.map(t=>iso(t*1000));
+  const daily={time:[],sunrise:[],sunset:[]};
+  for(let d=d0;d<=d1;d=addDays(d,1)){const noon=Date.parse(d+'T12:00Z')-lon*24e4,ev=astroEvents(noon-12*H,noon+12*H,lat,lon).filter(e=>e.k==='sol'),up=ev.find(e=>e.up),ned=ev.find(e=>!e.up);
+    daily.time.push(d);daily.sunrise.push(up&&ned?iso(up.t+3e4):d+'T00:00');daily.sunset.push(up&&ned?iso(ned.t+3e4):d+'T00:00')}
+  const j=localTimes({timezone:'Europe/Stockholm',utc_offset_seconds:0,hourly:h,daily}),keep=[];
+  j.hourly.time.forEach((t,i)=>{if(t.slice(0,10)>=d0&&t.slice(0,10)<=d1)keep.push(i)});
+  for(const k in j.hourly)j.hourly[k]=keep.map(i=>j.hourly[k][i]);
+  return {...j,credit:WX_CREDIT};
+}
+/* Dagarna runt idag (prognosen och Senaste dagarna) */
+async function wxAround(lat,lon,past,days){
+  try{return await wxOpen('prognos',lat,lon,addDays(todayStr(),-past),addDays(todayStr(),days-1))}
+  catch{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&hourly=${HOURLY}&daily=sunrise,sunset&past_days=${past}&forecast_days=${days}&timezone=auto&wind_speed_unit=ms`);
+    const j=await r.json();if(!j.hourly)throw new Error(j.reason||'Inget svar');return {...localTimes(j),credit:'Open-Meteo.com (CC BY 4.0)'}}
+}
 /* true om vädret hämtades före rättningen (saknar dst) och under den andra halvan av året, alltså ligger en timme fel */
 const tzOff=t=>new Date(t).getTimezoneOffset();
 const wxOldDst=p=>{const w=p.weather;return !!(w&&!w.dst&&w.fetchedAt&&!p.sample&&tzOff(w.fetchedAt)!==tzOff(p.date+'T12:00'))};
@@ -155,15 +189,15 @@ async function fetchWeather(p){
   const x=tzOff(date+'T12:00')!==tzOff(Date.now())||tzOff(pw.endDate+'T12:00')!==tzOff(Date.now())?1:0; /* en dag extra i var ände, så att timmen som flyttas finns med */
   const qs=`latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}&start_date=${addDays(date,-3-x)}&end_date=${addDays(pw.endDate,x)}&hourly=${HOURLY}&daily=sunrise,sunset&timezone=auto&wind_speed_unit=ms`;
   const age=(new Date(todayStr())-new Date(date))/864e5;
-  const fc='https://api.open-meteo.com/v1/forecast?'+qs, ar='https://archive-api.open-meteo.com/v1/archive?'+qs;
-  const order=age<0?[fc]:age<60?[fc,ar]:[ar,fc];
+  const api=u=>async()=>{const r=await fetch(u);const j=await r.json();if(!r.ok||j.error)throw new Error(j.reason||('HTTP '+r.status));return {...localTimes(j),credit:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo'}};
+  const fc=api('https://api.open-meteo.com/v1/forecast?'+qs), ar=api('https://archive-api.open-meteo.com/v1/archive?'+qs);
+  const egen=()=>wxOpen(age<60?'prognos':'historik',lat,lon,addDays(date,-3),pw.endDate);
+  const order=[egen,...age<0?[fc]:age<60?[fc,ar]:[ar,fc]];
   let lastErr;
-  for(const u of order){
+  for(const get of order){
     try{
-      const r=await fetch(u);const j=await r.json();
-      if(!r.ok||j.error)throw new Error(j.reason||('HTTP '+r.status));
-      const w=summarize(localTimes(j),p);
-      if(w)return {...w,source:u.includes('archive')?'Open-Meteo historik (ERA5)':'Open-Meteo',fetchedAt:new Date().toISOString(),key:wxKey(p),dst:1};
+      const j=await get(),w=summarize(j,p);
+      if(w)return {...w,source:j.credit,fetchedAt:new Date().toISOString(),key:wxKey(p),dst:1};
       lastErr=new Error('Inga värden för den tiden');
     }catch(e){lastErr=e}
   }
