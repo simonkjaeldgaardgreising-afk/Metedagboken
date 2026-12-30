@@ -1050,6 +1050,34 @@ const scenarios = {
     check('servern nere: reserven, och servern får vila', om.length === 4 && urls.length === 1 && /historik \(ERA5\)/.test(re.source), [om.length, urls.length, re.source]);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Platssökning med eget namnregister'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    const filer = [], om = []; let nere = false; const rad = (...x) => x.join('\t');
+    const F = { lan: ['+', rad('Långtjärnen', 's', 59, 12, 'Mo, Tanums kommun', 'SE')], lang: ['+'], 'lang-': [rad('Lång udde', 'v', 59, 12, 'X kommun', 'SE')],
+      langt: [rad('Långtjärnen', 's', 59, 12, 'Mo, Tanums kommun', 'SE'), rad('Långtjärnen', 's', 61, 14.5, 'Venjan, Mora kommun', 'SE'), rad('Långtjärnen', 's', 57.2, 14.1, 'Voxtorp, Värnamo kommun', 'SE'), rad('Långtjärnsbäcken', 'a', 60, 13, 'Y kommun', 'SE')],
+      kop: [rad('Köpenhamn', 'o', 58, 13, 'Vara kommun', 'SE'), rad('Köpenhamn', 'T', 55.68, 12.57, 'Huvudstadsregionen', 'DK', 1153615, 'Copenhagen'), rad('Köping', 'T', 59.5, 16, 'Köpings kommun', 'SE', 18000)],
+      fur: [rad('Fúresø', 's', 55.8, 12.4, 'Huvudstadsregionen', 'DK')], rin: [rad('Västra Ringsjön', 's', 55.9, 13.4, 'Höörs kommun', 'SE'), rad('Ringsjön', 's', 57, 13, 'Marks kommun', 'SE')] };
+    await ctx.route(/open-meteo\.com/, r => { om.push(r.request().url()); return r.fallback(); });
+    await ctx.route(/metedagboken-vader\..*\/platser\//, r => { const f = decodeURIComponent(new URL(r.request().url()).pathname).split('/').pop().replace('.txt', ''); filer.push(f); const h = { 'access-control-allow-origin': '*' };
+      return nere ? r.abort() : F[f] ? r.fulfill({ headers: h, contentType: 'text/plain; charset=utf-8', body: F[f].join('\n') }) : r.fulfill({ status: 404, headers: h, json: { fel: 'Finns inte' } }); });
+    const s = q => page.evaluate(q => placeSearch(q).then(r => r.map(placeTxt)), q);
+    await page.evaluate(async () => { const n = new Date().toISOString(); await put('passes', { id: 'h', date: '2026-06-01', water: 'Hemma', lat: 57.1, lon: 14, photos: [], catches: [], createdAt: n, updatedAt: n }); all = await getAll('passes'); refresh(); });
+    const la = await s('långtjärnen'); check('närmast egna vatten först, delade filer följs', la[0] === 'Långtjärnen, sjö, Voxtorp, Värnamo kommun' && la.length === 3 && filer.join() === 'lan,lang,langt', [la, filer]);
+    check('bara de första bokstäverna skickas', filer.every(f => f.length <= 5));
+    check('kommunen i sökningen', (await s('Långtjärnen Mora')).join() === 'Långtjärnen, sjö, Venjan, Mora kommun');
+    const ko = await s('Köpenhamn'); check('storstad utomlands före byar, annars Sverige först', ko[0] === 'Köpenhamn (Copenhagen), ort, Huvudstadsregionen, Danmark' && ko[1].includes('Vara'), ko);
+    check('annat namn och utan prickar', (await s('furesö'))[0].startsWith('Fúresø') && (await s('kopenhamn')).length === 2);
+    const ri = await s('Ringsjön'); check('Västra Ringsjön hittas på Ringsjön', ri.length === 2 && ri[0].startsWith('Ringsjön'), ri);
+    check('Open-Meteo behövs inte när det finns träffar', !om.some(u => u.includes('geocoding')));
+    check('ingen träff: reserven', (await s('qqqsjön'))[0].startsWith('Testsjön'));
+    nere = true; check('servern nere: reserven', (await s('Åsnen'))[0].startsWith('Testsjön')); nere = false;
+    await page.evaluate(() => openEdit(null)); await W(400);
+    if (await page.$('#e_search')) { await page.fill('#e_search', 'långtjärnen'); await page.click('#eSearch'); await W(400);
+      const t = await page.textContent('#geoRes'); check('källan visas', t.includes('Lantmäteriet och GeoNames'), t);
+      await page.click('#geoRes button >> nth=0'); check('träffen sätter platsen', await page.$eval('#e_lat', e => e.value) === '57.2' && await page.$eval('#e_water', e => e.value) === 'Långtjärnen'); }
+    else check('sökfältet finns', false);
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Väderrutan: sol, måne, väder och fiskar'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false, viewport: { width: 390, height: 844 }, ctx: { timezoneId: 'Europe/Stockholm' } });
     // astronomi: fullmåne 24 dec 2026 01:28 UTC, nymåne 9 dec 00:52 UTC; solnedgång jämförs med sunDay

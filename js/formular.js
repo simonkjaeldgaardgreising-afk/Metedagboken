@@ -619,13 +619,6 @@ function setPos(lat,lon,pan,auto){
   $('#e_lat').value=lat;$('#e_lon').value=lon;
   if(map){if(marker)marker.setLatLng([lat,lon]);else marker=L.marker([lat,lon]).addTo(map);if(pan)map.setView([lat,lon],13)}
 }
-async function geoSearch(){
-  const q=$('#e_search').value.trim();if(!q)return;const out=$('#geoRes');out.textContent='Söker…';const posOnly=E&&E.posOnly;
-  try{const r=await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=sv&name='+encodeURIComponent(q));const j=await r.json();
-    const res=j.results||[];out.innerHTML=res.length?'':'<span class="sub">Inga träffar. Klicka i kartan istället.</span>';
-    res.forEach(g=>{const b=document.createElement('button');b.type='button';b.textContent=[g.name,g.admin2,g.admin1,g.country_code].filter(Boolean).join(', ');b.onclick=()=>{setPos(g.latitude,g.longitude,true);out.innerHTML='';if(!posOnly&&!$('#e_water').value)$('#e_water').value=g.name};out.append(b)});
-  }catch{out.innerHTML='<span class="err">Sökningen misslyckades. Är du uppkopplad?</span>'}
-}
 function collect(){
   const p=E.p,v=id=>$('#'+id).value.trim();
   collectRods();

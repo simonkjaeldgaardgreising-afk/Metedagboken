@@ -46,6 +46,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - `js/bilder-vader.js`: EXIF, RAW/CR3/HEIC, väder, fångstmodellen, personbästa.
   - `js/lista.js`: passlistan, tidslinjen, beten.
   - `js/vatten.js`: säsongshjulet (`SHOW_WHEEL`), dagarna före och vind mot swim, vattenföring, vattenstånd, djupkarta, hitta tillbaka, tidigare platser, namnbyte på vatten.
+  - `js/platssok.js`: platssökning på namn (`placeSearch`, `geoSearch`).
   - `js/individer.js`: individer, AI-jämförelse, fliken Individer, inköpslista, välkomstruta, inställningar.
   - `js/aterfangst.js`: Sök återfångster (fjällmatchning), ruta och sida på fiskbilder. Räknandet sker i `js/fjall-worker.js`, som laddar `js/fjall.js` (SIFT + RANSAC i ren JavaScript, utan beroenden). De två sista laddas inte av `index.html` men ligger i `CORE`.
   - `js/statistik.js`: statistik, prognos, vattendrag och rekord, album, Mitt fiskeår, dela fångst.
@@ -73,7 +74,7 @@ Läses automatiskt i nya Claude-sessioner med det här repot, så håll den kort
   - Leaflet 1.9.4 (ligger i `vendor/leaflet/`)
 
 ## Läget nu
-- Version 2026-12-30a (bara i testappen). Detaljer i `FUNKTIONER.md`.
+- Version 2026-12-30b (bara i testappen). Detaljer i `FUNKTIONER.md`.
 - Testappen ligger på test.metedagboken.se (Cloudflare, worker `metedagboken-test`, bygger bara grenen `test`, låst till ägaren; bara `/.well-known/assetlinks.json` är öppen).
 - Appen ligger på metedagboken.se (Cloudflare, låst med Cloudflare Access för testarna). GitHub Pages-adressen är kvar tills testarna flyttat, sedan görs repot privat.
 

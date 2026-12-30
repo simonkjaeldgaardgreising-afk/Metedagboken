@@ -94,8 +94,7 @@ function wiNear(){const known=allWaters().map(w=>({w,p:waterPos(w)})).filter(x=>
    Användaren väljer själv, inget väljs automatiskt. Bara en sökning i taget; nya ikryssningar tas med i samma varv. */
 async function wiGeo(){const S=wiState;if(!S||S.geoBusy)return;S.geoBusy=true;
   try{for(;;){if(S!==wiState)return;const r=S.rows.find(r=>r.on&&!r.geo&&r.lat==null&&!r.exists&&r.name);if(!r)break;const nm=r.name;
-  try{const j=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=sv&name='+encodeURIComponent(nm))).json();
-    const g=(j.results||[]).sort((a,b)=>(b.country_code==='SE')-(a.country_code==='SE')||(!!GEO_KIND[b.feature_code])-(!!GEO_KIND[a.feature_code]));if(r.name===nm)r.geo=g}catch{if(r.name===nm)r.geo=[]}
+  try{const g=(await placeSearch(nm)).slice(0,8).sort((a,b)=>(b.country_code==='SE')-(a.country_code==='SE')||(!!GEO_KIND[b.feature_code])-(!!GEO_KIND[a.feature_code]));if(r.name===nm)r.geo=g}catch{if(r.name===nm)r.geo=[]}
   if(wiIdle())wiRender()}}finally{S.geoBusy=false}
   if(S===wiState&&wiIdle())wiRender()}
 const wiIdle=()=>{const a=document.activeElement;return $('#wiDlg').open&&!(a&&$('#wiDlg').contains(a)&&a.matches('[data-winame],select'))};
