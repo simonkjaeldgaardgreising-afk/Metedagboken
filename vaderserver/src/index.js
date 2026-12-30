@@ -28,7 +28,7 @@ export class Del extends WorkerEntrypoint {
 
 // Servern anropar sig själv (ctx.exports), så att arbetet delas upp och varje del har egna gränser
 async function hamta(del, st, modell, variabler, p, t0, n) {
-  const delar = await Promise.all(grupper(variabler, 2).map(g => del.serier(modell, g, p, t0, n)));
+  const delar = await Promise.all(grupper(variabler, st.per).map(g => del.serier(modell, g, p, t0, n)));
   delar.forEach(d => bokfor(st, d));
   return Object.assign({}, ...delar.map(d => d.svar));
 }
@@ -84,7 +84,8 @@ export default {
     if (!(lat >= 54.9 && lat <= 70 && lon >= 10 && lon <= 25)) return svara({ fel: "Platsen ligger utanför Sverige" }, 400);
     if (!(Number.isInteger(t0 / 3600) && t0 >= -9e8 && Number.isInteger(n) && n > 0 && n <= 240))
       return svara({ fel: "Fel tid" }, 400);
-    const st = { delar: 0, hamtningar: 0, byte: 0 };
+    // ?per= variabler per del, bara för att mäta processortiden
+    const st = { per: Math.min(6, Math.max(1, tal("per") | 0 || 2)), delar: 0, hamtningar: 0, byte: 0 };
     try {
       const h = await f(ctx.exports.Del, st, lat, lon, t0, n);
       const time = Array.from({ length: n }, (_, i) => t0 + i * 3600);
