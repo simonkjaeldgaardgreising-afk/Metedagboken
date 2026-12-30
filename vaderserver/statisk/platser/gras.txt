@@ -1,0 +1,893 @@
+Grästorp	T	58.3343	12.6914	Grästorps kommun	SE	2946
+Grasse	T	43.6578	6.9254	Provence-Alpes-Côte d'Azur	FR	47581
+Grass Valley	T	39.2191	-121.0611	Kalifornien	US	12944
+Grasberg	T	53.1833	8.9833	Niedersachsen	DE	7697
+Grassau	T	47.7810	12.4536	Bayern	DE	6323
+Grassobbio	T	45.6569	9.7256	Lombardiet	IT	5922
+Grasbrunn	T	48.0791	11.7436	Bayern	DE	5737
+Grasrijk	T	51.4392	5.4154	Noord-Brabant	NL	5375
+Grassano	T	40.6346	16.2779	Basilicate	IT	5363
+Graskop	T	-24.9314	30.8419	Mpumalanga	ZA	4788
+Gråsten	T	54.9192	9.5952	Syddanmark	DK	4291
+Grasonville	T	38.9582	-76.2102	Maryland	US	3425
+Grasmere	T	-46.3784	168.3301	Southland	NZ	3250
+Gräsviken	T	60.1628	24.9159	Nyland	FI	2863	Ruoholahti
+Grasleben	T	52.3064	11.0146	Niedersachsen	DE	2667
+Grasmere	T	-34.0539	150.6660	New South Wales	AU	1922
+Grassington	T	54.0714	-1.9982	England	GB	1792
+Grasmere	T	-35.0181	117.7556	Western Australia	AU	1526
+Grashoek	T	51.3608	5.9431	Limburg	NL	1355
+Grass Lake	T	42.2509	-84.2130	Michigan	US	1166
+Grassy Lake	T	49.8168	-111.7185	Alberta	CA	856
+Graschuh	T	46.8819	15.2748	Steiermark	AT	724
+Grasstree Beach	T	-21.3640	149.3061	Queensland	AU	703
+Les Gras	T	46.9951	6.5445	Bourgogne-Franche-Comté	FR	686
+Grasberg	T	47.8807	13.7300	Oberösterreich	AT	675
+Grassflat	T	41.0026	-78.1145	Pennsylvania	US	511
+Grasanbäcken	a	65.2215	14.8714	Vilhelmina kommun	SE
+Grasansjön	s	65.2000	14.8000	Västerbotten	SE
+Grasmortjärnen	s	62.8078	13.1942	Storsjö, Bergs kommun	SE
+Grassmyrbäcken	a	60.7893	13.5804	Malung, Malung-Sälens kommun	SE
+Grássielåptta	s	65.9503	16.3579	Sorsele kommun	SE
+Gräs-Snarptjärnen	s	61.1609	13.5986	Älvdalen, Älvdalens kommun	SE
+Gräsandbäcken	a	65.2148	19.2007	Malå kommun	SE
+Gräsandselen	s	65.3009	19.9042	Jörn, Skellefteå kommun	SE
+Gräsandselet	a	64.9990	19.6959	Norsjö kommun	SE
+Gräsandtjärnen	s	65.0473	19.5894	Norsjö kommun	SE
+Gräsandträskbäcken	a	65.3006	19.8540	Jörn, Skellefteå kommun	SE
+Gräsbacktjärn	s	60.6500	14.3000	Dalarna	SE
+Gräsbacktjärnen	s	60.6437	14.3039	Järna, Vansbro kommun	SE
+Gräsbacktjärnen	s	62.8673	17.6553	Högsjö, Härnösands kommun	SE
+Gräsbergsbäck	a	60.9833	15.6667	Dalarna	SE
+Gräsbergsbäcken	a	59.8729	13.8005	Sunnemo, Hagfors kommun	SE
+Gräsbergsbäcken	a	60.3801	14.7512	Floda, Gagnefs kommun	SE
+Gräsbergsbäcken	a	60.4466	14.8147	Floda, Gagnefs kommun	SE
+Gräsbergsbäcken	a	60.9928	15.6747	Rättvik, Rättviks kommun	SE
+Gräsbergsbäcken	a	61.2532	15.5625	Ore, Rättviks kommun	SE
+Gräsbergsfly	s	59.8270	13.8333	Sunnemo, Hagfors kommun	SE
+Gräsbergstjärnarna	s	60.3755	14.7523	Floda, Gagnefs kommun	SE
+Gräsbergstjärnen	s	60.1032	12.9600	Fryksände, Torsby kommun	SE
+Gräsbergstjärnen	s	60.1599	13.6178	Ekshärad, Hagfors kommun	SE
+Gräsbergstjärnen	s	60.1830	12.7794	Fryksände, Torsby kommun	SE
+Gräsbergstjärnen	s	60.5063	14.5355	Nås, Vansbro kommun	SE
+Gräsbergstjärnen	s	60.7991	15.6797	Enviken, Falu kommun	SE
+Gräsbergstjärnen	s	60.8786	15.8879	Svärdsjö, Falu kommun	SE
+Gräsbergstjärnen	s	61.2453	15.5853	Ore, Rättviks kommun	SE
+Gräsbergstjärnen	s	61.3045	13.7088	Älvdalen, Älvdalens kommun	SE
+Gräsbergstjärnen	s	61.3618	15.6706	Ovanåker, Ovanåkers kommun	SE
+Gräsbergstjärnen	s	61.5026	15.5497	Ovanåker, Ovanåkers kommun	SE
+Gräsbergsån	a	60.9504	15.3578	Rättvik, Rättviks kommun	SE
+Gräsbäck	a	60.9167	13.0000	Dalarna	SE
+Gräsbäck	a	61.1331	13.9089	Älvdalen, Älvdalens kommun	SE
+Gräsbäcken	a	59.9358	13.7993	Norra Råda, Hagfors kommun	SE
+Gräsbäcken	a	60.0677	13.8057	Gustav Adolf, Hagfors kommun	SE
+Gräsbäcken	a	60.1631	14.9423	Grangärde, Ludvika kommun	SE
+Gräsbäcken	a	60.3264	13.2894	Norra Ny, Torsby kommun	SE
+Gräsbäcken	a	60.4202	13.5136	Norra Ny, Torsby kommun	SE
+Gräsbäcken	a	60.6883	16.1726	Svärdsjö, Falu kommun	SE
+Gräsbäcken	a	60.8855	13.6392	Venjan, Mora kommun	SE
+Gräsbäcken	a	60.9401	13.0095	Lima, Malung-Sälens kommun	SE
+Gräsbäcken	a	60.9594	14.1364	Mora kommun	SE
+Gräsbäcken	a	61.1545	12.8496	Lima, Malung-Sälens kommun	SE
+Gräsbäcken	a	61.1786	13.3081	Transtrand, Malung-Sälens kommun	SE
+Gräsbäcken	a	61.2696	15.0654	Ore, Rättviks kommun	SE
+Gräsbäcken	a	61.5523	14.0993	Mora kommun	SE
+Gräsbäcken	a	61.5734	16.1895	Undersvik, Bollnäs kommun	SE
+Gräsbäcken	a	61.7053	14.3824	Lillhärdal, Härjedalens kommun	SE
+Gräsbäcken	a	61.8776	14.2759	Lillhärdal, Härjedalens kommun	SE
+Gräsbäcken	a	62.0258	13.8321	Sveg, Härjedalens kommun	SE
+Gräsbäcken	a	62.1030	12.6525	Idre, Älvdalens kommun	SE
+Gräsbäcken	a	62.2329	14.4561	Sveg, Härjedalens kommun	SE
+Gräsbäcken	a	62.2906	14.6222	Överhogdal, Härjedalens kommun	SE
+Gräsbäcken	a	62.3081	15.0302	Haverö, Ånge kommun	SE
+Gräsbäcken	a	62.5482	13.8782	Vemdalen, Härjedalens kommun	SE
+Gräsbäcken	a	62.5905	14.2119	Klövsjö, Bergs kommun	SE
+Gräsbäcken	a	62.6114	13.3046	Hede, Härjedalens kommun	SE
+Gräsbäcken	a	62.8854	17.3696	Viksjö, Härnösands kommun	SE
+Gräsbäcken	a	63.2990	16.4974	Edsele, Sollefteå kommun	SE
+Gräsbäcken	a	63.4050	14.4729	Aspås, Krokoms kommun	SE
+Gräsbäcken	a	63.4948	18.3451	Mo, Örnsköldsviks kommun	SE
+Gräsbäcken	a	63.5673	14.7108	Föllinge, Krokoms kommun	SE
+Gräsbäcken	a	63.8149	17.5081	Anundsjö, Örnsköldsviks kommun	SE
+Gräsbäcken	a	63.9273	19.9418	Umeå kommun	SE
+Gräsbäcken	a	64.0628	16.3768	Bodum, Strömsunds kommun	SE
+Gräsbäcken	a	64.5494	18.5602	Lycksele kommun	SE
+Gräsbäcken	a	65.4619	18.2049	Sorsele kommun	SE
+Gräsbäcken	a	65.7477	19.5368	Arvidsjaur, Arvidsjaurs kommun	SE
+Gräsbäckstjärnarna	s	61.9784	12.6922	Idre, Älvdalens kommun	SE
+Gräsbäcktjärnarna	s	64.0634	16.3532	Bodum, Strömsunds kommun	SE
+Gräsbäcktjärnen	s	60.9701	12.9727	Lima, Malung-Sälens kommun	SE
+Gräsdalstjärnen	s	59.8520	13.8033	Sunnemo, Hagfors kommun	SE
+Gräsdaltjärnen	s	63.8868	19.0653	Bjurholm, Bjurholms kommun	SE
+Gräsebäcken	a	60.9428	13.8760	Venjan, Mora kommun	SE
+Gräsedan	a	64.5433	20.2130	Burträsk, Skellefteå kommun	SE
+Gräsfallbäcken	a	60.2211	14.0587	Rämmen, Filipstads kommun	SE
+Gräsflobäcken	a	63.3460	15.9681	Ragunda kommun	SE
+Gräsgyl	s	56.3480	15.0410	Bräkne-Hoby, Ronneby kommun	SE
+Gräsgården	s	60.7119	15.2549	Leksand, Leksands kommun	SE
+Gräsgårdsbäcken	a	60.7128	15.2502	Leksand, Leksands kommun	SE
+Gräsgöl	s	57.4997	13.9240	Bondstorp, Vaggeryds kommun	SE
+Gräsgöl	s	58.1383	15.7933	Tjärstad, Kinda kommun	SE
+Gräsgölebäcken	a	57.2173	16.2745	Fliseryd, Mönsterås kommun	SE
+Gräsgölen	s	56.9629	15.9812	Kråksmåla, Nybro kommun	SE
+Gräsgölen	s	56.9663	12.9781	Torup, Hylte kommun	SE
+Gräsgölen	s	57.2872	15.3148	Lemnhult, Vetlanda kommun	SE
+Gräsgölen	s	57.8504	16.0092	Hycklinge, Kinda kommun	SE
+Gräsgölen	s	58.1210	15.4366	Ulrika, Linköpings kommun	SE
+Gräsgölen	s	58.1440	15.4022	Ulrika, Linköpings kommun	SE
+Gräsgölen	s	58.6500	15.2237	Kristberg, Motala kommun	SE
+Gräsgöljen	s	57.9571	14.0002	Gustav Adolf, Habo kommun	SE
+Gräshamnstjärnen	s	62.6449	18.0786	Säbrå, Härnösands kommun	SE
+Gräshultasjön	s	56.9966	13.4500	Södra Unnaryd, Hylte kommun	SE
+Gräshålet	s	65.6794	19.4941	Arvidsjaur, Arvidsjaurs kommun	SE
+Gräsjögölen	s	58.7597	15.8569	Risinge, Finspångs kommun	SE
+Gräsjön	s	58.7551	15.8645	Risinge, Finspångs kommun	SE
+Gräsken	s	57.3074	13.2820	Sjötofta, Tranemo kommun	SE
+Gräskälbäcken	a	63.2457	16.5756	Helgum, Sollefteå kommun	SE
+Gräskällbäcken	a	62.1375	13.4549	Linsell, Härjedalens kommun	SE
+Gräskärret	s	59.9629	16.5589	Sala kommun	SE
+Gräsköfjärden	s	59.6681	19.0584	Blidö, Norrtälje kommun	SE
+Gräskölbäcken	a	61.4065	13.0234	Transtrand, Malung-Sälens kommun	SE
+Gräslandbäcken	a	63.2344	16.4165	Ragunda kommun	SE
+Gräslidbäcken	a	58.6740	12.1774	Högsäter, Färgelanda kommun	SE
+Gräslidbäcken	a	63.2124	12.1180	Åre kommun	SE
+Gräslidtjärnen	s	60.4164	14.5788	Nås, Vansbro kommun	SE
+Gräsloken	s	61.6181	12.6558	Särna, Älvdalens kommun	SE
+Gräsloken	s	62.7500	14.6134	Berg, Bergs kommun	SE
+Gräsmosjön	s	58.8920	14.5918	Laxå kommun	SE
+Gräsmossasjön	s	58.6739	14.2652	Halna, Töreboda kommun	SE
+Gräsmyrbäcken	a	61.6197	13.5325	Särna, Älvdalens kommun	SE
+Gräsmyrbäcken	a	62.4089	14.2401	Rätan, Bergs kommun	SE
+Gräsmyrbäcken	a	62.8663	15.7791	Nyhem, Bräcke kommun	SE
+Gräsmyrbäcken	a	63.1577	16.0936	Ragunda kommun	SE
+Gräsmyrtjärn	s	62.0333	14.9500	Jämtland	SE
+Gräsmyrtjärnen	s	60.0304	13.8945	Gustav Adolf, Hagfors kommun	SE
+Gräsmyrtjärnen	s	62.0258	14.9188	Ytterhogdal, Härjedalens kommun	SE
+Gräsmyrtjärnen	s	62.0263	14.9547	Ängersjö, Härjedalens kommun	SE
+Gräsmyrtjärnen	s	63.0415	15.6391	Sundsjö, Bräcke kommun	SE
+Gräsmyrtjärnen	s	63.7144	19.6173	Nordmaling, Nordmalings kommun	SE
+Gräsmyrtjärnen	s	64.2924	18.1260	Fredrika, Åsele kommun	SE
+Gräsmyrtjärnen	s	65.4201	17.5703	Sorsele kommun	SE
+Gräsmången	s	59.7618	13.6616	Övre Ullerud, Forshaga kommun	SE
+Gräsplutten	s	64.7056	13.8401	Frostviken, Strömsunds kommun	SE
+Gräsråbäcken	a	62.7928	17.7771	Högsjö, Härnösands kommun	SE
+Gräsråtjärnen	s	62.5457	14.8327	Haverö, Ånge kommun	SE
+Grässelet	s	64.9619	15.4439	Vilhelmina kommun	SE
+Grässjöbäcken	a	58.8709	14.6194	Laxå kommun	SE
+Grässjöbäcken	a	59.1617	14.5033	Nysund, Degerfors kommun	SE
+Grässjöbäcken	a	63.5608	13.5691	Alsen, Krokoms kommun	SE
+Grässjön	s	56.3273	14.2977	Glimåkra, Östra Göinge kommun	SE
+Grässjön	s	56.4291	14.6983	Almundsryd, Tingsryds kommun	SE
+Grässjön	s	56.6365	14.1154	Pjätteryd, Älmhults kommun	SE
+Grässjön	s	56.6492	13.5210	Hinneryd, Markaryds kommun	SE
+Grässjön	s	57.0052	13.8994	Vittaryd, Ljungby kommun	SE
+Grässjön	s	57.9457	12.4851	Alingsås kommun	SE
+Grässjön	s	58.8381	14.4043	Finnerödja, Laxå kommun	SE
+Grässjön	s	58.8651	14.6011	Tived, Laxå kommun	SE
+Grässjön	s	59.1577	14.5039	Nysund, Degerfors kommun	SE
+Grässjön	s	59.4587	11.9761	Holmedal, Årjängs kommun	SE
+Grässjön	s	59.8506	13.7277	Sunnemo, Hagfors kommun	SE
+Grässjön	s	59.9393	13.3278	Sunne kommun	SE
+Grässjön	s	59.9408	14.4089	Hällefors kommun	SE
+Grässjön	s	60.0057	12.8764	Gräsmark, Sunne kommun	SE
+Grässkatabäcken	a	64.0978	19.9213	Umeå kommun	SE
+Grästjärnarna	s	61.3238	15.1263	Ore, Rättviks kommun	SE
+Grästjärnarna	s	61.4189	15.0833	Ore, Rättviks kommun	SE
+Grästjärnarna	s	61.8397	14.8358	Los, Ljusdals kommun	SE
+Grästjärnarna	s	61.9094	14.3632	Lillhärdal, Härjedalens kommun	SE
+Grästjärnbäcken	a	62.6006	15.0071	Bodsjö, Bräcke kommun	SE
+Grästjärnbäcken	a	62.8964	16.1453	Hällesjö, Bräcke kommun	SE
+Grästjärnbäcken	a	62.9425	15.4528	Sundsjö, Bräcke kommun	SE
+Grästjärnbäcken	a	64.2866	20.0915	Sävar, Umeå kommun	SE
+Grästjärnbäcken	a	65.5346	20.5952	Piteå kommun	SE
+Grästjärnen	s	57.5966	12.2440	Lindome, Mölndals kommun	SE
+Grästjärnen	s	57.7373	12.7064	Bollebygd, Bollebygds kommun	SE
+Grästjärnen	s	58.0344	11.9907	Spekeröd, Stenungsunds kommun	SE
+Grästjärnen	s	58.7242	12.3174	Dalskog, Melleruds kommun	SE
+Grästjärnen	s	59.0172	11.9162	Dals-Ed kommun	SE
+Grästjärnen	s	59.5300	12.1932	Silbodal, Årjängs kommun	SE
+Grästjärnen	s	59.5788	15.1052	Nora kommun	SE
+Grästjärnen	s	59.6006	12.0802	Karlanda, Årjängs kommun	SE
+Grästjärnen	s	59.6781	14.6864	Grythyttan, Hällefors kommun	SE
+Grästjärnen	s	59.7374	14.6673	Grythyttan, Hällefors kommun	SE
+Grästjärnen	s	59.8894	15.1201	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Grästjärnen	s	59.8901	15.3567	Malingsbo, Smedjebackens kommun	SE
+Grästjärnen	s	59.9372	13.8013	Norra Råda, Hagfors kommun	SE
+Grästjärnen	s	60.0127	15.9604	Norberg, Norbergs kommun	SE
+Grästjärnen	s	60.0371	15.4748	Söderbärke, Smedjebackens kommun	SE
+Grästjärnen	s	60.0392	14.8275	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Grästjärnen	s	60.0601	13.8084	Gustav Adolf, Hagfors kommun	SE
+Grästjärnen	s	60.0839	13.9676	Gustav Adolf, Hagfors kommun	SE
+Grästjärnen	s	60.0887	12.7305	Gräsmark, Sunne kommun	SE
+Grästjärnen	s	60.0948	13.7211	Gustav Adolf, Hagfors kommun	SE
+Grästjärnen	s	60.2460	13.7573	Gustav Adolf, Hagfors kommun	SE
+Grästjärnen	s	60.9363	16.1968	Ockelbo kommun	SE
+Grästjärnen	s	60.9536	16.5581	Ockelbo kommun	SE
+Grästjärnen	s	61.0296	16.5547	Ockelbo kommun	SE
+Grästjärnen	s	61.0604	16.3131	Hanebo, Bollnäs kommun	SE
+Grästjärnen	s	61.0740	14.7175	Orsa kommun	SE
+Grästjärnen	s	61.1283	14.4052	Våmhus, Mora kommun	SE
+Grästjärnen	s	61.1542	13.6618	Älvdalen, Älvdalens kommun	SE
+Grästjärnen	s	61.2247	14.4973	Orsa kommun	SE
+Grästjärnen	s	61.2678	15.0416	Ore, Rättviks kommun	SE
+Grästjärnen	s	61.5112	15.4886	Voxna, Ovanåkers kommun	SE
+Grästjärnen	s	61.5185	15.2218	Los, Ljusdals kommun	SE
+Grästjärnen	s	61.7046	16.8941	Forsa, Hudiksvalls kommun	SE
+Grästjärnen	s	61.7301	13.0466	Särna, Älvdalens kommun	SE
+Grästjärnen	s	61.9773	15.6526	Ljusdal, Ljusdals kommun	SE
+Grästjärnen	s	62.3837	15.6783	Borgsjö, Ånge kommun	SE
+Grästjärnen	s	62.6232	14.6523	Berg, Bergs kommun	SE
+Grästjärnen	s	62.8945	16.1267	Hällesjö, Bräcke kommun	SE
+Grästjärnen	s	62.9489	15.4693	Sundsjö, Bräcke kommun	SE
+Grästjärnen	s	62.9540	18.1038	Skog, Kramfors kommun	SE
+Grästjärnen	s	62.9835	14.7883	Lockne, Östersunds kommun	SE
+Grästjärnen	s	63.7678	13.0058	Kall, Åre kommun	SE
+Grästjärnen	s	63.7993	15.0646	Gåxsjö, Strömsunds kommun	SE
+Grästjärnen	s	63.8647	19.0954	Bjurholm, Bjurholms kommun	SE
+Grästjärnen	s	63.9447	16.5040	Bodum, Strömsunds kommun	SE
+Grästjärnen	s	63.9982	14.4102	Hotagen, Krokoms kommun	SE
+Grästjärnen	s	64.0061	14.7997	Hotagen, Krokoms kommun	SE
+Grästjärnen	s	64.1540	15.4007	Alanäs, Strömsunds kommun	SE
+Grästjärnen	s	64.5255	18.5764	Lycksele kommun	SE
+Grästjärnen	s	64.8513	19.0747	Lycksele kommun	SE
+Grästjärnen	s	64.8905	18.5322	Lycksele kommun	SE
+Grästjärnen	s	65.5401	20.5773	Piteå kommun	SE
+Grästjärnen	s	65.5847	21.3112	Norrfjärden, Piteå kommun	SE
+Grästjärnen	s	65.6683	21.1752	Älvsby, Älvsbyns kommun	SE
+Grästjärnen	s	65.7303	18.3044	Arjeplog, Arjeplogs kommun	SE
+Grästjärnet	s	57.8104	12.0699	Angered, Göteborgs kommun	SE
+Grästjärnet	s	58.6571	12.1399	Högsäter, Färgelanda kommun	SE
+Grästjärnet	s	58.6785	12.1816	Järbo, Färgelanda kommun	SE
+Grästjärnet	s	58.7106	12.2240	Dalskog, Melleruds kommun	SE
+Grästjärnsbäcken	a	59.1448	12.4139	Laxarby, Bengtsfors kommun	SE
+Grästjärnsbäcken	a	59.6798	14.6871	Grythyttan, Hällefors kommun	SE
+Grästjärnsbäcken	a	61.4190	15.0465	Orsa kommun	SE
+Grästjärnsbäcken	a	61.8372	14.8448	Los, Ljusdals kommun	SE
+Grästorpagölen	s	57.3055	15.3636	Näshult, Vetlanda kommun	SE
+Grästorpasjön	s	58.1010	12.9878	Fölene, Herrljunga kommun	SE
+Grästärnen	s	58.7618	14.6893	Askersund, Askersunds kommun	SE
+Gräsvarpet	s	59.8662	18.9237	Roslags-Bro, Norrtälje kommun	SE
+Gräsvatten	s	57.9531	11.9806	Solberga, Kungälvs kommun	SE
+Gräsvattentjärnen	s	64.2550	14.8275	Ström, Strömsunds kommun	SE
+Gräsvattenån	a	64.2483	14.8242	Ström, Strömsunds kommun	SE
+Gräsvattnet	s	61.8188	14.9113	Ängersjö, Härjedalens kommun	SE
+Gräsvattnet	s	64.2666	14.8150	Ström, Strömsunds kommun	SE
+Gräsvattnet	s	64.2785	14.7891	Ström, Strömsunds kommun	SE
+Gräsvattnet	s	66.0823	14.5519	Tärna, Storumans kommun	SE
+Gräsviggen	s	60.4126	12.7684	Östmark, Torsby kommun	SE
+Gräsviken	s	65.3993	21.8246	Norrfjärden, Piteå kommun	SE
+Gräsviken	s	65.9009	22.6628	Töre, Kalix kommun	SE
+Gräsviken	s	66.7305	19.5499	Jokkmokk, Jokkmokks kommun	SE
+Gräsviksbäcken	a	63.2124	17.9782	Boteå, Sollefteå kommun	SE
+Gräsviksbäcken	a	63.2143	18.0085	Sidensjö, Örnsköldsviks kommun	SE
+Gräsängestjärnen	s	63.5309	17.6822	Anundsjö, Örnsköldsviks kommun	SE
+Gräsängstjärnen	s	59.6572	14.6889	Grythyttan, Hällefors kommun	SE
+Gräsängtjärnen	s	61.3215	13.3389	Älvdalen, Älvdalens kommun	SE
+Gräsån	a	60.2997	14.6960	Floda, Gagnefs kommun	SE
+Gräsåsbäcken	a	61.5218	15.7219	Ovanåker, Ovanåkers kommun	SE
+Gräsåsevattnet	s	58.1321	12.0324	Hjärtum, Lilla Edets kommun	SE
+Gräsåtjärnen	s	60.2917	14.7111	Grangärde, Ludvika kommun	SE
+Gräsöbäck	a	61.3000	12.9667	Dalarna	SE
+Gräsöbäcken	a	61.3383	12.9480	Transtrand, Malung-Sälens kommun	SE
+Gräsögöl	s	57.5389	13.9594	Bondstorp, Vaggeryds kommun	SE
+Gråsalfäbodbäcken	a	60.7530	15.7303	Svärdsjö, Falu kommun	SE
+Gråshultagyl	s	56.4511	14.0369	Loshult, Osby kommun	SE
+Gråshultasjö	s	56.4520	14.0481	Loshult, Osby kommun	SE
+Gråsjälfjärden	s	65.5685	22.1352	Nederluleå, Luleå kommun	SE
+Gråsjöbäcken	a	61.9454	16.6466	Bjuråker, Hudiksvalls kommun	SE
+Gråsjöbäcken	a	62.4191	16.3199	Torp, Ånge kommun	SE
+Gråsjöbäcken	a	63.0226	13.5480	Oviken, Bergs kommun	SE
+Gråsjömyrbäcken	a	64.1165	19.6428	Degerfors, Vindelns kommun	SE
+Gråsjön	s	56.1340	13.4144	Perstorp, Perstorps kommun	SE
+Gråsjön	s	57.9154	12.3019	Östad, Lerums kommun	SE
+Gråsjön	s	59.7524	12.9887	Västra Ämtervik, Sunne kommun	SE
+Gråsjön	s	61.9542	16.6379	Bjuråker, Hudiksvalls kommun	SE
+Gråsjön	s	62.4213	16.3028	Torp, Ånge kommun	SE
+Gråsjön	s	62.9581	12.8758	Storsjö, Bergs kommun	SE
+Gråsjön	s	63.0055	13.5361	Oviken, Bergs kommun	SE
+Gråsjön	s	63.7138	12.8644	Kall, Åre kommun	SE
+Gråsjön	s	64.1304	19.6497	Degerfors, Vindelns kommun	SE
+Gråsjötjärnen	s	61.9577	16.6548	Bjuråker, Hudiksvalls kommun	SE
+Gråsjöån	a	62.9708	12.8351	Storsjö, Bergs kommun	SE
+Gråsjöån	a	63.0089	12.8313	Undersåker, Åre kommun	SE
+Gråsjöån	a	63.6924	12.9019	Kall, Åre kommun	SE
+Gråskaån	a	60.0984	18.5125	Edebo, Norrtälje kommun	SE
+Gråskärsfjärden	s	59.2650	18.8262	Djurö, Värmdö kommun	SE
+Gråssebäcken	a	58.5833	12.4797	Bolstad, Melleruds kommun	SE
+Gråssjöbäcken	a	62.6515	15.7361	Borgsjö, Ånge kommun	SE
+Gråssjöbäcken	a	62.9436	14.8329	Lockne, Östersunds kommun	SE
+Gråssjöbäcken	a	63.0679	14.9529	Brunflo, Östersunds kommun	SE
+Gråssjön	s	61.4708	15.8722	Ovanåker, Ovanåkers kommun	SE
+Gråssjön	s	62.9353	14.8290	Lockne, Östersunds kommun	SE
+Gråstjärnen	s	61.2067	13.6227	Älvdalen, Älvdalens kommun	SE
+Gråströmmen	a	62.2240	14.1032	Sveg, Härjedalens kommun	SE
+Gråstötstjärnen	s	62.5798	12.1551	Tännäs, Härjedalens kommun	SE
+Inre Grästjärnen	s	65.5608	20.5327	Piteå kommun	SE
+Lill-Grasan	s	65.1726	14.8379	Vilhelmina kommun	SE
+Lill-Gräsbacktjärnen	s	62.8736	17.6511	Gudmundrå, Kramfors kommun	SE
+Lill-Grässjön	s	63.5736	13.5623	Alsen, Krokoms kommun	SE
+Lill-Grästjärnbäcken	a	65.0373	19.1952	Norsjö kommun	SE
+Lill-Grästjärnen	s	62.6183	14.9833	Bodsjö, Bräcke kommun	SE
+Lill-Grästjärnen	s	64.2893	20.0601	Sävar, Umeå kommun	SE
+Lill-Grästjärnen	s	65.0332	19.2028	Norsjö kommun	SE
+Lill-Gråssjön	s	63.0713	15.0014	Brunflo, Östersunds kommun	SE
+Lilla Grasansjön	s	65.1667	14.8333	Västerbotten	SE
+Lilla Gräsbergstjärnen	s	60.3429	14.6689	Floda, Gagnefs kommun	SE
+Lilla Gräsbergstjärnen	s	60.5688	14.8600	Leksand, Leksands kommun	SE
+Lilla Gräsbergstjärnen	s	60.8831	15.8895	Svärdsjö, Falu kommun	SE
+Lilla Gräsbergstjärnen	s	61.1515	16.1854	Bollnäs kommun	SE
+Lilla Gräsingetjärnet	s	59.2872	12.5177	Långserud, Säffle kommun	SE
+Lilla Grässjön	s	56.9236	12.9607	Torup, Hylte kommun	SE
+Lilla Grässjön	s	63.5833	13.5667	Jämtland	SE
+Lilla Grästjärnet	s	59.1485	12.4090	Laxarby, Bengtsfors kommun	SE
+Nedre Grästjärnen	s	62.5872	15.2577	Haverö, Ånge kommun	SE
+Nedre Gräsängtjärnen	s	59.8720	13.8642	Sunnemo, Hagfors kommun	SE
+Norra Gräsgässlingen	s	59.2332	14.5969	Degerfors kommun	SE
+Norra Grästjärnet	s	60.9422	12.2921	Norra Finnskoga, Torsby kommun	SE
+Norra Gråsjön	s	63.3833	12.3333	Jämtland	SE
+Norra Gråsjötjärnen	s	59.7413	12.9961	Västra Ämtervik, Sunne kommun	SE
+Stor-Grasan	s	65.2038	14.8079	Vilhelmina kommun	SE
+Stor-Grässjön	s	63.5759	13.5099	Alsen, Krokoms kommun	SE
+Stor-Grästjärnbäcken	a	65.0471	19.1538	Norsjö kommun	SE
+Stor-Grästjärnen	s	62.6097	14.9946	Bodsjö, Bräcke kommun	SE
+Stor-Grästjärnen	s	64.2833	20.0701	Sävar, Umeå kommun	SE
+Stor-Grästjärnen	s	65.0454	19.1727	Norsjö kommun	SE
+Stor-Gråssjön	s	63.0678	14.9847	Brunflo, Östersunds kommun	SE
+Stora Gräsbergstjärnen	s	60.3443	14.6765	Floda, Gagnefs kommun	SE
+Stora Gräsbergstjärnen	s	60.5749	14.8738	Leksand, Leksands kommun	SE
+Stora Gräsbergstjärnen	s	61.1538	16.1865	Bollnäs kommun	SE
+Stora Gräsingetjärnet	s	59.2884	12.5247	Långserud, Säffle kommun	SE
+Stora Grässjön	s	56.9273	12.9626	Torup, Hylte kommun	SE
+Stora Grässjön	s	63.5833	13.5167	Jämtland	SE
+Stora Grästjärnet	s	59.1461	12.4006	Laxarby, Bengtsfors kommun	SE
+Södra Gräsgässlingen	s	59.2302	14.5900	Degerfors kommun	SE
+Södra Grästjärnet	s	60.9399	12.2920	Norra Finnskoga, Torsby kommun	SE
+Södra Gråsjön	s	63.3667	12.3500	Jämtland	SE
+Södra Gråsjötjärnen	s	59.7393	12.9979	Västra Ämtervik, Sunne kommun	SE
+Västra Gråssjön	s	62.7833	15.6500	Jämtland	SE
+Östra Gråssjön	s	62.7667	15.7667	Jämtland	SE
+Övre Grästjärnen	s	62.5903	15.2324	Haverö, Ånge kommun	SE
+Övre Gräsängtjärnen	s	59.8741	13.8706	Sunnemo, Hagfors kommun	SE
+Gras Ven	s	50.9500	5.3333	Provincie Limburg, Flandern	BE
+Grasbach	a	49.8653	6.4700	Rheinland-Pfalz	DE
+Grasbakktjenn	s	60.0336	9.4442	Sigdal, Buskerud	NO
+Grasbakktjørna	s	65.6415	13.5278	Grane, Nordland fylke	NO
+Grasbekk	a	60.1160	9.2406	Rollag, Buskerud	NO
+Grasbekken	a	60.1151	9.2599	Sigdal, Buskerud	NO
+Grasbekken	a	60.2054	12.1800	Kongsvinger, Innlandet fylke	NO
+Grasbekken	a	60.6229	12.3505	Åsnes, Innlandet fylke	NO
+Grasbekken	a	60.8636	11.7209	Elverum, Innlandet fylke	NO
+Grasbekken	a	60.8730	11.4929	Elverum, Innlandet fylke	NO
+Grasbekken	a	61.1437	11.8249	Elverum, Innlandet fylke	NO
+Grasbekken	a	61.1478	10.7924	Ringsaker, Innlandet fylke	NO
+Grasbekken	a	61.2913	12.1056	Trysil, Innlandet fylke	NO
+Grasbekken	a	61.3027	12.6652	Trysil, Innlandet fylke	NO
+Grasbekken	a	61.3284	11.5590	Åmot, Innlandet fylke	NO
+Grasbekken	a	61.7076	11.9638	Engerdal, Innlandet fylke	NO
+Grasbekken	a	61.8092	11.7746	Engerdal, Innlandet fylke	NO
+Grasbekken	a	61.8849	10.9275	Rendalen, Innlandet fylke	NO
+Grasbekken	a	62.1548	9.8621	Folldal, Innlandet fylke	NO
+Grasbekken	a	63.4543	8.5666	Hitra, Trøndelag fylke	NO
+Grasbekken	a	63.5695	11.3681	Stjørdal, Trøndelag fylke	NO
+Grasbekktjern	s	60.1191	9.2316	Rollag, Buskerud	NO
+Grasbekktjørni	s	60.0947	9.1370	Rollag, Buskerud	NO
+Grasbergbekken	a	60.3934	11.8226	Grue, Innlandet fylke	NO
+Grasbergtjennet	s	60.2817	11.9441	Kongsvinger, Innlandet fylke	NO
+Grasbergtjerna	s	60.2504	10.5278	Jevnaker, Akershus fylke	NO
+Grasbergtjerna	s	61.1788	11.7790	Elverum, Innlandet fylke	NO
+Grasbergvatnet	s	63.6745	8.3344	Frøya, Trøndelag fylke	NO
+Grasbotntjørni	s	60.5660	7.1137	Ulvik, Vestland fylke	NO
+Grasbotnvatnet	s	60.5551	7.2311	Eidfjord, Vestland fylke	NO
+Grasdalbekken	a	59.2243	8.6509	Drangedal, Telemark fylke	NO
+Grasdalsbekken	a	59.6578	8.9856	Notodden, Telemark fylke	NO
+Grasdalsbekken	a	60.3980	9.8464	Ringerike, Buskerud	NO
+Grasdalsbekken	a	60.8286	6.2185	Vaksdal, Vestland fylke	NO
+Grasdalsbekken	a	63.9784	10.4654	Åfjord, Trøndelag fylke	NO
+Grasdalsputten	s	60.1824	10.5503	Jevnaker, Akershus fylke	NO
+Grasdalsskartjønna	s	62.0164	7.2787	Stryn, Vestland fylke	NO
+Grasdalstjenn	s	59.0283	8.8427	Drangedal, Telemark fylke	NO
+Grasdalstjenna	s	59.0655	8.9831	Drangedal, Telemark fylke	NO
+Grasdalstjenna	s	59.2303	8.6311	Drangedal, Telemark fylke	NO
+Grasdalstjerna	s	58.9711	9.4528	Bamble, Telemark fylke	NO
+Grasdalstjødn	s	58.2584	6.7419	Flekkefjord, Agder fylke	NO
+Grasdalstjødn	s	58.6833	6.7901	Sirdal, Agder fylke	NO
+Grasdalstjønn	s	58.3384	7.7169	Vennesla, Agder fylke	NO
+Grasdalstjønn	s	58.6671	8.2766	Froland, Agder fylke	NO
+Grasdalstjønn	s	58.8120	8.0052	Åmli, Agder fylke	NO
+Grasdalstjønn	s	59.2270	9.7643	Siljan, Telemark fylke	NO
+Grasdalstjønna	s	63.6729	10.9254	Levanger, Trøndelag fylke	NO
+Grasdalstjønni	s	59.2859	7.5966	Valle, Agder fylke	NO
+Grasdalstjønnin	s	59.0430	7.7851	Bygland, Agder fylke	NO
+Grasdalstjørn	s	59.0314	7.7689	Bygland, Agder fylke	NO
+Grasdalstjørn	s	59.5947	5.3869	Sveio, Vestland fylke	NO
+Grasdalstjørna	s	58.6033	6.6532	Sirdal, Agder fylke	NO
+Grasdalstjørna	s	59.2673	6.0321	Stavanger, Rogaland fylke	NO
+Grasdalstjørna	s	59.4574	6.8205	Suldal, Rogaland fylke	NO
+Grasdalstjørna	s	60.2082	5.7084	Bjørnafjorden, Vestland fylke	NO
+Grasdalstjørna	s	60.5531	5.2042	Alver, Vestland fylke	NO
+Grasdalstjørni	s	58.6971	6.2531	Bjerkreim, Rogaland fylke	NO
+Grasdalstjørni	s	58.8264	7.4065	Åseral, Agder fylke	NO
+Grasdalstjørni	s	59.7761	8.3107	Seljord, Telemark fylke	NO
+Grasdalstjørni	s	59.8981	8.0501	Vinje, Telemark fylke	NO
+Grasdalstjørni	s	60.6516	5.6363	Osterøy, Vestland fylke	NO
+Grasdalstjørnin	s	58.9674	7.6372	Bygland, Agder fylke	NO
+Grasdalsvannet	s	59.1675	9.2953	Skien, Telemark fylke	NO
+Grasdalsvatn	s	58.7212	6.0288	Gjesdal, Rogaland fylke	NO
+Grasdalsvatnet	s	58.3325	6.3414	Sokndal, Rogaland fylke	NO
+Grasdalsvatnet	s	58.4552	7.0454	Kvinesdal, Agder fylke	NO
+Grasdalsvatnet	s	58.7285	5.8990	Gjesdal, Rogaland fylke	NO
+Grasdalsvatnet	s	59.4515	5.6543	Tysvær, Rogaland fylke	NO
+Grasdalsvatnet	s	59.5273	8.5088	Seljord, Telemark fylke	NO
+Grasdalsvatnet	s	60.5533	5.1864	Alver, Vestland fylke	NO
+Grasdalsvatnet	s	60.7178	6.2511	Voss, Vestland fylke	NO
+Grasdalsvatnet	s	61.3872	10.0367	Gausdal, Innlandet fylke	NO
+Grasdalsvatnet	s	62.0080	7.2963	Stryn, Vestland fylke	NO
+Grasdalsvatnet	s	63.7057	8.7060	Frøya, Trøndelag fylke	NO
+Grasdalsvatnet	s	69.8934	22.8520	Alta, Finnmark fylke	NO
+Grasdalsvatnet,nedre	s	59.4023	9.8105	Larvik, Vestfold fylke	NO
+Grasdaltjønni	s	59.5278	8.1226	Tokke, Telemark fylke	NO
+Grasdaltjørna	s	61.0188	4.6803	Solund, Vestland fylke	NO
+Grasdaltjørni	s	58.9646	7.6043	Bygland, Agder fylke	NO
+Grasdalvatnet	s	61.0202	4.6802	Solund, Vestland fylke	NO
+Grasdalåe	a	59.9129	8.9279	Tinn, Telemark fylke	NO
+Grasdokkbekken	a	60.4360	8.8585	Nore og Uvdal, Buskerud	NO
+Graselva	a	69.6676	19.6151	Tromsø, Troms fylke	NO
+Graselva	a	70.2352	28.5391	Nesseby, Finnmark fylke	NO
+Graselva	a	70.4090	28.5853	Tana, Finnmark fylke	NO
+Graselva	a	70.4335	28.2279	Tana, Finnmark fylke	NO
+Grasengtjønna	s	65.8931	12.7617	Vefsn, Nordland fylke	NO
+Grasenseer Bach	a	48.4321	12.9744	Bayern	DE
+Graseteich	s	51.7167	13.5167	Brandenburg	DE
+Grasfjelltjørni	s	58.7105	7.8766	Bygland, Agder fylke	NO
+Grasgjota	a	65.6671	13.5765	Grane, Nordland fylke	NO
+Grashaugtjønnin	s	64.1522	10.9479	Namsos, Trøndelag fylke	NO
+Grashaugtjørna	s	63.2908	9.2162	Heim, Trøndelag fylke	NO
+Grasholbekken	a	63.8979	10.2231	Åfjord, Trøndelag fylke	NO
+Grasholt sjøene	s	59.2446	11.4132	Halden, Østfold fylke	NO
+Grasholtjønna	s	63.7720	12.3786	Verdal, Trøndelag fylke	NO
+Grashopvatnet	s	69.3921	17.3063	Senja, Troms fylke	NO
+Grashtichka Reka	a	42.2629	22.8392	Kyustendil	BG
+Grashøbekken	a	62.2950	9.0358	Lesja, Innlandet fylke	NO
+Graskjerrdalbekken	a	59.1015	8.9852	Drangedal, Telemark fylke	NO
+Graskjærvannet	s	58.1076	7.8057	Kristiansand, Agder fylke	NO
+Graskleivtjern	s	58.5387	8.4222	Froland, Agder fylke	NO
+Graskulpen	s	60.5140	11.7127	Nord-Odal, Innlandet fylke	NO
+Graslaake	s	52.8422	9.3338	Niedersachsen	DE
+Graslibekken	a	58.5373	7.7426	Evje og Hornnes, Agder fylke	NO
+Graslibekken	a	59.9550	9.4245	Flesberg, Buskerud	NO
+Graslibekken	a	62.5907	9.0870	Sunndal, Møre og Romsdal	NO
+Graslibekken	a	63.4553	9.7158	Orkland, Trøndelag fylke	NO
+Graslitjenn	s	58.7680	8.6874	Vegårshei, Agder fylke	NO
+Graslitjern	s	59.8447	11.7970	Aurskog-Høland, Akershus fylke	NO
+Graslitjernet	s	61.3303	10.9690	Stor-Elvdal, Innlandet fylke	NO
+Graslitjønn	s	58.7098	6.6922	Sirdal, Agder fylke	NO
+Graslitjørna	s	63.4901	9.7257	Orkland, Trøndelag fylke	NO
+Graslitjørna	s	63.7817	10.2713	Indre Fosen, Trøndelag fylke	NO
+Graslitjørnin	s	61.5033	9.6184	Nord-Fron, Innlandet fylke	NO
+Grasmere	s	54.4500	-3.0216	England	GB
+Grasmyrbekken	a	58.8250	5.8098	Sandnes, Rogaland fylke	NO
+Grasmyrbekken	a	60.2828	11.5725	Sør-Odal, Innlandet fylke	NO
+Grasmyrbekken	a	63.0042	11.7181	Tydal, Trøndelag fylke	NO
+Grasmyrbekken	a	63.2959	10.4181	Trondheim, Trøndelag fylke	NO
+Grasmyrskogvatnet	s	69.2855	17.8237	Senja, Troms fylke	NO
+Grasmyrtjenn	s	58.8154	8.9149	Vegårshei, Agder fylke	NO
+Grasmyrtjønn	s	58.4905	7.6830	Evje og Hornnes, Agder fylke	NO
+Grassbekktjørna	s	61.5188	12.2091	Trysil, Innlandet fylke	NO
+Grassholme Reservoir	s	54.5953	-2.0986	County Durham, England	GB
+Grassjødalen	a	64.6148	12.2005	Høylandet, Trøndelag fylke	NO
+Grasskogtjørna	s	63.5809	8.4064	Hitra, Trøndelag fylke	NO
+Grasskreda	a	62.1674	6.9702	Stranda, Møre og Romsdal	NO
+Grasstjern	s	60.0979	9.6014	Sigdal, Buskerud	NO
+Grasstjønn	s	58.5380	7.7344	Evje og Hornnes, Agder fylke	NO
+Grastalsee	s	47.1000	11.0000	Tyrolen	AT
+Grasteintjønnene	s	58.5740	8.7849	Arendal, Agder fylke	NO
+Grastjenn	s	59.1554	8.9423	Drangedal, Telemark fylke	NO
+Grastjern	s	59.6723	9.9794	Øvre Eiker, Buskerud	NO
+Grastjern	s	59.7042	11.3518	Indre Østfold, Østfold fylke	NO
+Grastjern	s	59.7755	9.3784	Kongsberg, Buskerud	NO
+Grastjern	s	59.9890	9.8311	Sigdal, Buskerud	NO
+Grastjern	s	60.0628	12.4626	Kongsvinger, Innlandet fylke	NO
+Grastjern	s	60.0888	9.9529	Modum, Buskerud	NO
+Grastjern	s	60.1581	9.8699	Krødsherad, Buskerud	NO
+Grastjern	s	60.4794	10.1903	Gran, Innlandet fylke	NO
+Grastjernet	s	59.8345	10.9884	Enebakk, Akershus fylke	NO
+Grastjernet	s	60.6285	11.5646	Stange, Innlandet fylke	NO
+Grastjernet	s	60.8052	12.1651	Åsnes, Innlandet fylke	NO
+Grastjernet	s	60.9666	11.9437	Elverum, Innlandet fylke	NO
+Grastjernsbekken	a	60.6282	11.5592	Stange, Innlandet fylke	NO
+Grastjernsbekken	a	60.9726	11.9372	Elverum, Innlandet fylke	NO
+Grastjønn	s	58.1201	7.8560	Kristiansand, Agder fylke	NO
+Grastjønn	s	58.3210	6.9058	Kvinesdal, Agder fylke	NO
+Grastjønn	s	58.3223	7.8873	Vennesla, Agder fylke	NO
+Grastjønn	s	58.3996	7.6161	Lindesnes, Agder fylke	NO
+Grastjønn	s	58.4929	7.6883	Evje og Hornnes, Agder fylke	NO
+Grastjønn	s	59.4039	7.7997	Tokke, Telemark fylke	NO
+Grastjønn	s	59.6312	7.9646	Vinje, Telemark fylke	NO
+Grastjønna	s	62.7709	7.2081	Molde, Møre og Romsdal	NO
+Grastjønna	s	64.1471	10.9749	Namsos, Trøndelag fylke	NO
+Grastjønna	s	64.5899	13.1247	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Grastjørn	s	58.3883	6.2394	Sokndal, Rogaland fylke	NO
+Grastjørn	s	58.6459	6.0050	Bjerkreim, Rogaland fylke	NO
+Grastjørn	s	58.8664	6.3126	Gjesdal, Rogaland fylke	NO
+Grastjørn	s	58.8850	8.1325	Åmli, Agder fylke	NO
+Grastjørn	s	59.1909	7.9625	Fyresdal, Telemark fylke	NO
+Grastjørn	s	59.7454	8.9290	Notodden, Telemark fylke	NO
+Grastjørn	s	59.7588	9.3004	Notodden, Telemark fylke	NO
+Grastjørn	s	59.7856	8.8239	Hjartdal, Telemark fylke	NO
+Grastjørn	s	59.7883	8.3196	Tinn, Telemark fylke	NO
+Grastjørn	s	59.9122	6.5530	Ullensvang, Vestland fylke	NO
+Grastjørn	s	60.5505	8.4007	Ål, Buskerud	NO
+Grastjørn	s	61.2483	5.4465	Fjaler, Vestland fylke	NO
+Grastjørn,l	s	58.5138	7.6907	Evje og Hornnes, Agder fylke	NO
+Grastjørna	s	58.0870	7.5905	Lindesnes, Agder fylke	NO
+Grastjørna	s	58.4807	6.2066	Eigersund, Rogaland fylke	NO
+Grastjørna	s	61.1780	5.9110	Høyanger, Vestland fylke	NO
+Grastjørna	s	63.3123	9.2994	Heim, Trøndelag fylke	NO
+Grastjørna	s	63.4923	8.8523	Hitra, Trøndelag fylke	NO
+Grastjørna	s	63.8454	10.3288	Indre Fosen, Trøndelag fylke	NO
+Grastjørna	s	64.6615	12.1760	Høylandet, Trøndelag fylke	NO
+Grastjørnbekken	a	63.4936	8.8642	Hitra, Trøndelag fylke	NO
+Grastjørni	s	59.5173	7.6641	Tokke, Telemark fylke	NO
+Grastjørnin	s	63.4943	8.8591	Hitra, Trøndelag fylke	NO
+Grasvannet	s	58.1872	8.1485	Kristiansand, Agder fylke	NO
+Grasvasstjønna	s	63.7201	8.7455	Frøya, Trøndelag fylke	NO
+Grasvatn	s	58.2416	6.8954	Kvinesdal, Agder fylke	NO
+Grasvatnet	s	58.3278	6.8610	Kvinesdal, Agder fylke	NO
+Grasvatnet	s	58.5450	7.2069	Hægebostad, Agder fylke	NO
+Grasvatnet	s	59.3204	5.2649	Karmøy, Rogaland fylke	NO
+Grasvatnet	s	59.8675	5.3842	Fitjar, Vestland fylke	NO
+Grasvatnet	s	62.2621	6.1345	Ørsta, Møre og Romsdal	NO
+Grasvatnet	s	63.1896	8.3687	Aure, Møre og Romsdal	NO
+Grasvatnet	s	63.4531	8.5627	Hitra, Trøndelag fylke	NO
+Grasvatnet	s	63.7183	8.7380	Frøya, Trøndelag fylke	NO
+Grasvatnet	s	64.1580	10.7529	Åfjord, Trøndelag fylke	NO
+Grasvatnet	s	66.0595	14.4571	Hemnes, Nordland fylke	NO
+Grasvatnet	s	67.3015	15.3269	Fauske, Nordland fylke	NO
+Grasvatnet	s	68.6093	17.8467	Lavangen, Troms fylke	NO
+Grasvatnet	s	70.8397	24.4250	Måsøy, Finnmark fylke	NO
+Grasåsbekken	a	58.8704	8.7929	Gjerstad, Agder fylke	NO
+Grasåsbekken	a	60.6533	12.3435	Åsnes, Innlandet fylke	NO
+Grasåstjenn	s	58.8789	8.8032	Gjerstad, Agder fylke	NO
+Grasåstjernet	s	60.6652	12.3780	Åsnes, Innlandet fylke	NO
+Grasåstjønn	s	58.5837	8.8015	Arendal, Agder fylke	NO
+Grasåstjønn	s	59.7661	8.7410	Hjartdal, Telemark fylke	NO
+Grasåtjørni	s	58.4970	7.5184	Lyngdal, Agder fylke	NO
+Grasørbekken	a	65.6505	13.2507	Grane, Nordland fylke	NO
+Grasøygrovi	a	61.6030	7.6227	Luster, Vestland fylke	NO
+Grasøyvatnet	s	61.5361	7.4132	Luster, Vestland fylke	NO
+Graševačka Reka	a	43.3834	21.0363		RS
+Grašu Dzirnavezers	s	56.9892	26.2858	Cesvaines pagasts, Madonas novads	LV
+Gräsaån	a	60.1571	24.7671	Helsinki sub-region, Nyland	FI		Gräsanoja
+Gräsvikskanalen	a	60.1618	24.9172	Helsinki sub-region, Nyland	FI		Ruoholahdenkanava
+Gråsidbekken	a	60.3687	11.4232	Nord-Odal, Innlandet fylke	NO
+Gråsidvatnet	s	60.5433	5.8013	Vaksdal, Vestland fylke	NO
+Gråsitjønna	s	59.2177	7.8872	Fyresdal, Telemark fylke	NO
+Gråsjøbekken	a	61.8166	10.5820	Stor-Elvdal, Innlandet fylke	NO
+Gråsjøen	s	61.8534	10.5646	Stor-Elvdal, Innlandet fylke	NO
+Gråsjøen	s	62.9116	9.1590	Surnadal, Møre og Romsdal	NO
+Gråsjøen	s	63.2750	10.9477	Selbu, Trøndelag fylke	NO
+Gråskallatjørni	s	60.7039	6.5414	Voss, Vestland fylke	NO
+Gråskalltjennet	s	60.5554	10.1582	Søndre Land, Innlandet fylke	NO
+Gråskalltjørna	s	62.8971	10.4355	Midtre Gauldal, Trøndelag fylke	NO
+Gråskolltjønn	s	58.4761	8.2824	Birkenes, Agder fylke	NO
+Gråstadtjønn	s	58.4817	7.3509	Lyngdal, Agder fylke	NO
+Gråstakktjønna	s	59.0856	8.3411	Fyresdal, Telemark fylke	NO
+Gråstakktjørnane	s	59.0916	8.3348	Fyresdal, Telemark fylke	NO
+Gråstakktjørni	s	59.1065	8.4284	Nissedal, Telemark fylke	NO
+Gråsteinbekken	a	63.7751	9.9040	Ørland, Trøndelag fylke	NO
+Gråsteinelva	a	67.7447	15.0089	Steigen, Nordland fylke	NO
+Gråsteinelva	a	68.9505	17.7524	Salangen, Troms fylke	NO
+Gråsteinsbekken	a	62.7085	7.9674	Molde, Møre og Romsdal	NO
+Gråsteinstjørn	s	59.5288	7.5457	Tokke, Telemark fylke	NO
+Gråsteintjødn	s	58.2991	6.6271	Flekkefjord, Agder fylke	NO
+Gråsteintjønna	s	59.2375	8.4036	Nissedal, Telemark fylke	NO
+Gråsteinvatnet	s	62.1821	7.0808	Fjord, Møre og Romsdal	NO
+Gråsteinvatnet	s	68.8014	17.7780	Lavangen, Troms fylke	NO
+Gråsubekken	a	61.6516	8.6451	Lom, Innlandet fylke	NO
+Nedre Gråsteintjønna	s	61.4480	9.9745	Sør-Fron, Innlandet fylke	NO
+Øvre Grasdalstjødn	s	58.3212	6.6019	Flekkefjord, Agder fylke	NO
+Øvre Grasdalsvann	s	59.4067	9.8217	Larvik, Vestfold fylke	NO
+Gräs	o	59.4995	14.0256	Lungsund, Storfors kommun	SE
+Gräs	o	59.8506	13.7666	Sunnemo, Hagfors kommun	SE
+Gräsa	o	62.5237	15.4625	Borgsjö, Ånge kommun	SE
+Gräsabygget	o	56.1886	13.6290	Hörja, Hässleholms kommun	SE
+Gräsahus	o	55.5270	13.4581	Genarp, Lunds kommun	SE
+Gräsbacka	o	59.3489	17.6221	Ekerö kommun	SE
+Gräsbacken	o	57.9010	12.6631	Skogsbygden, Vårgårda kommun	SE
+Gräsberg	o	58.1200	14.6585	Ödeshög, Ödeshögs kommun	SE
+Gräsberg	o	59.9500	15.3167	Smedjebackens kommun	SE
+Gräsberg	o	60.2258	15.2308	Ludvika kommun	SE
+Gräsberg	o	61.4698	16.1626	Alfta, Ovanåkers kommun	SE
+Gräsberget	o	59.9435	15.3215	Malingsbo, Smedjebackens kommun	SE
+Gräsberget	o	60.3033	14.8069	Grangärde, Ludvika kommun	SE
+Gräsberget	o	60.4291	14.9611	Gagnef, Gagnefs kommun	SE
+Gräsberget	o	60.5126	14.5379	Nås, Vansbro kommun	SE
+Gräsberget	o	60.9387	15.3669	Rättvik, Rättviks kommun	SE
+Gräsbergstorp	o	59.6742	14.9002	Järnboås, Nora kommun	SE
+Gräsbo	o	60.1250	17.1118	Östervåla, Heby kommun	SE
+Gräsbo	o	60.3131	17.9602	Film, Östhammars kommun	SE
+Gräsbo	o	61.4532	15.7924	Ovanåker, Ovanåkers kommun	SE
+Gräsbo skola	o	60.1386	17.1300	Östervåla, Heby kommun	SE
+Gräsbrickan	o	60.8310	13.0558	Lima, Malung-Sälens kommun	SE
+Gräsbrink	o	58.4481	16.6505	Rönö, Norrköpings kommun	SE
+Gräsbråten	o	59.5625	13.2399	Stora Kil, Kils kommun	SE
+Gräsbråten	o	59.6185	12.7864	Brunskog, Arvika kommun	SE
+Gräsbäcken	o	57.9137	12.7134	Skogsbygden, Vårgårda kommun	SE
+Gräsbäcken	o	59.5367	14.6210	Grythyttan, Hällefors kommun	SE
+Gräsbäcken	o	60.4974	17.0499	Hedesunda, Gävle kommun	SE
+Gräsdal	o	56.9073	15.9738	Bäckebo, Nybro kommun	SE
+Gräsdal	o	57.3057	13.1482	Håcksvik, Svenljunga kommun	SE
+Gräsdal	o	59.0071	17.9210	Ösmo, Nynäshamns kommun	SE
+Gräsdalen	o	57.6940	12.3555	Härryda kommun	SE
+Gräsdalen	o	58.2706	16.4763	Ringarum, Valdemarsviks kommun	SE
+Gräsdalen	o	58.6768	16.4259	Krokek, Norrköpings kommun	SE
+Gräsdalen	o	58.7228	16.5535	Kila, Nyköpings kommun	SE
+Gräsdalen	o	59.3765	13.4475	Karlstad, Karlstads kommun	SE
+Gräsdalen	o	64.2642	21.0407	Nysätra, Robertsfors kommun	SE
+Gräsdammen	o	57.9617	11.9165	Jörlanda, Stenungsunds kommun	SE
+Gräselid	o	57.7855	12.9582	Bredared, Borås kommun	SE
+Gräset	o	59.7858	16.3091	Haraker, Västerås kommun	SE
+Gräsfall	o	60.4443	12.7157	Nyskoga, Torsby kommun	SE
+Gräsfallet	o	58.6693	15.3092	Tjällmo, Motala kommun	SE
+Gräsfallet	o	58.6727	14.9567	Västra Ny, Motala kommun	SE
+Gräsfallet	o	58.7871	15.4168	Tjällmo, Motala kommun	SE
+Gräsfallet	o	58.8095	15.0500	Hammar, Askersunds kommun	SE
+Gräsfallet	o	59.3894	14.2466	Bjurtjärn, Storfors kommun	SE
+Gräsfällan	o	57.1275	14.5294	Aneboda, Växjö kommun	SE
+Gräsgärde	o	56.5418	16.1227	Arby, Kalmar kommun	SE
+Gräsgård	o	56.3094	16.5092	Gräsgård, Mörbylånga kommun	SE
+Gräsgårds fiskehamn	o	56.3169	16.5300	Gräsgård, Mörbylånga kommun	SE
+Gräsgöl	o	57.2221	16.2558	Fliseryd, Mönsterås kommun	SE
+Gräshagen	o	56.3107	13.0682	Tåssjö, Ängelholms kommun	SE
+Gräshagen	o	56.6423	16.1002	Ljungby, Kalmar kommun	SE
+Gräshagen	o	57.5649	11.9902	Lindome, Mölndals kommun	SE
+Gräshagen	o	57.7635	14.1372	Jönköping, Jönköpings kommun	SE
+Gräshagen	o	57.9396	15.9413	Hycklinge, Kinda kommun	SE
+Gräshagen	o	58.7136	15.6093	Hällestad, Finspångs kommun	SE
+Gräshagen	o	59.3151	16.0986	Västermo, Eskilstuna kommun	SE
+Gräshallen	o	56.1961	14.4170	Näsum, Bromölla kommun	SE
+Gräsharen	o	60.7919	17.2960	Hille, Gävle kommun	SE
+Gräsheden	o	61.3084	12.9797	Transtrand, Malung-Sälens kommun	SE
+Gräsheden	o	61.3611	15.7183	Ovanåker, Ovanåkers kommun	SE
+Gräsholma	o	56.5246	13.6629	Traryd, Markaryds kommun	SE
+Gräsholma	o	56.5390	13.6562	Traryd, Markaryds kommun	SE
+Gräsholmen	o	57.1016	13.4320	Långaryd, Hylte kommun	SE
+Gräsholmen	o	59.2590	14.3891	Degerfors kommun	SE
+Gräsholmstorp	o	59.2403	14.3907	Degerfors kommun	SE
+Gräshorva	o	58.3046	15.7128	Vist, Linköpings kommun	SE
+Gräshult	o	56.8576	13.4070	Lidhult, Ljungby kommun	SE
+Gräshult	o	56.9976	13.4338	Långaryd, Hylte kommun	SE
+Gräshult	o	57.3309	14.1724	Hagshult, Vaggeryds kommun	SE
+Gräshult	o	58.5087	14.5092	Mölltorp, Karlsborgs kommun	SE
+Gräshöjden	o	59.6091	13.9632	Brattfors, Filipstads kommun	SE
+Gräskastorp	o	59.6947	17.6180	Skokloster, Håbo kommun	SE
+Gräskelid	o	57.3151	13.3021	Sjötofta, Tranemo kommun	SE
+Gräsken	o	59.6787	19.0203	Blidö, Norrtälje kommun	SE
+Gräskulla	o	56.5156	14.6987	Almundsryd, Tingsryds kommun	SE
+Gräskullen	o	56.2223	15.0880	Bräkne-Hoby, Ronneby kommun	SE
+Gräskärr	o	57.4779	12.0519	Vallda, Kungsbacka kommun	SE
+Gräskärr	o	57.6119	12.5602	Hyssna, Marks kommun	SE
+Gräskärr	o	57.7718	12.8682	Sandhult, Borås kommun	SE
+Gräskärr	o	57.7795	12.5335	Ödenäs, Alingsås kommun	SE
+Gräskärr	o	57.8731	12.2435	Stora Lundby, Lerums kommun	SE
+Gräskärr	o	57.8774	12.4721	Hemsjö, Alingsås kommun	SE
+Gräskärr	o	57.8813	12.6069	Alingsås kommun	SE
+Gräskärr	o	57.9347	12.4431	Alingsås kommun	SE
+Gräskärr	o	57.9910	11.6209	Stenkyrka, Tjörns kommun	SE
+Gräskärr	o	58.3615	11.9759	Uddevalla kommun	SE
+Gräskärr	o	58.5163	14.2089	Ransberg, Tibro kommun	SE
+Gräskärret	o	58.5810	15.6425	Stjärnorp, Linköpings kommun	SE
+Gräskärret	o	59.6673	15.5432	Västra Skedvi, Köpings kommun	SE
+Gräskärret	o	60.0197	16.6951	Sala kommun	SE
+Gräskärret	o	60.0683	16.7849	Enåker, Heby kommun	SE
+Gräskö	o	59.6833	19.0167	Norrtälje kommun	SE
+Gräslid	o	57.7265	12.7461	Sandhult, Borås kommun	SE
+Gräsliden	o	65.0561	19.1534	Norsjö kommun	SE
+Gräslidfjället	o	63.2070	12.1633	Åre kommun	SE
+Gräslinge	o	58.6439	16.1337	Kvillinge, Norrköpings kommun	SE
+Gräsljunga	o	56.4351	13.8820	Visseltofta, Osby kommun	SE
+Gräslotten	o	63.5996	13.5525	Offerdal, Krokoms kommun	SE
+Gräslund	o	58.9248	12.3775	Tisselskog, Bengtsfors kommun	SE
+Gräslöten	o	59.0227	16.8530	Helgesta, Flens kommun	SE
+Gräsma	o	55.8609	13.9898	Huaröd, Kristianstads kommun	SE
+Gräsmad	o	58.8695	11.9707	Rölanda, Dals-Ed kommun	SE
+Gräsmaden	o	58.1932	12.3406	Upphärad, Trollhättan kommun	SE
+Gräsmaden	o	58.2173	12.2348	Fors, Trollhättan kommun	SE
+Gräsmaln	o	61.7192	17.1568	Hälsingtuna, Hudiksvalls kommun	SE
+Gräsmaren	o	58.9105	17.3758	Lästringe, Nyköpings kommun	SE
+Gräsmark	o	59.9472	12.9115	Gräsmark, Sunne kommun	SE
+Gräsmarken	o	60.0151	12.8788	Gräsmark, Sunne kommun	SE
+Gräsmarö	o	58.2733	16.9725	Gryt, Valdemarsviks kommun	SE
+Gräsmo	o	56.7091	16.0864	Ljungby, Kalmar kommun	SE
+Gräsmo	o	56.8748	15.2787	Ekeberga, Lessebo kommun	SE
+Gräsmon	o	58.8967	14.5981	Laxå kommun	SE
+Gräsmon	o	62.3597	16.6697	Stöde, Sundsvalls kommun	SE
+Gräsmora	o	60.8989	15.7007	Enviken, Falu kommun	SE
+Gräsmossen	o	57.6538	12.5836	Bollebygd, Bollebygds kommun	SE
+Gräsmossen	o	59.2622	14.3791	Degerfors kommun	SE
+Gräsmossen	o	59.5808	15.5248	Fellingsbro, Lindesbergs kommun	SE
+Gräsmossen	o	60.1037	16.2633	Folkärna, Avesta kommun	SE
+Gräsmyr	o	63.7648	19.5883	Nordmaling, Nordmalings kommun	SE
+Gräsmyran	o	61.3105	15.9940	Alfta, Ovanåkers kommun	SE
+Gräsmyran	o	61.4163	15.7707	Ovanåker, Ovanåkers kommun	SE
+Gräsmyren	o	59.7359	12.5152	Ny, Arvika kommun	SE
+Gräsmången	o	59.7571	13.6997	Älvsbacka, Karlstads kommun	SE
+Gräsnäs	o	58.4789	11.3320	Tossene, Sotenäs kommun	SE
+Gräsnäs	o	58.5610	16.2771	Norrköping, Norrköpings kommun	SE
+Gräsnäs	o	59.4350	15.9069	Björskog, Kungsörs kommun	SE
+Gräsnäs	o	63.9428	20.6891	Bygdeå, Robertsfors kommun	SE
+Gräsryd	o	56.4223	12.9624	Östra Karup, Båstads kommun	SE
+Gräsryd	o	57.6425	12.4690	Björketorp, Härryda kommun	SE
+Gräsryd	o	57.8387	13.6812	Liared, Ulricehamns kommun	SE
+Gräsrödjan	o	58.4236	13.5530	Skärv, Skara kommun	SE
+Grässjöfallet	o	58.8414	14.4073	Finnerödja, Laxå kommun	SE
+Grässjön	o	58.8583	14.5995	Tived, Laxå kommun	SE
+Grässkiftet	o	57.3242	13.5575	Båraryd, Gislaveds kommun	SE
+Grässved	o	57.9084	15.8649	Horn, Kinda kommun	SE
+Grässveden	o	58.3313	16.0525	Björsäter, Åtvidabergs kommun	SE
+Grässvederna	o	57.9789	15.5300	Kisa, Kinda kommun	SE
+Grästjärn	o	59.8895	15.1171	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Grästjärn	o	59.9206	15.4720	Malingsbo, Smedjebackens kommun	SE
+Grästjärn	o	65.7173	19.3485	Arvidsjaur, Arvidsjaurs kommun	SE
+Grästorp	o	56.2088	14.0035	Gryt, Östra Göinge kommun	SE
+Grästorp	o	57.3086	15.3603	Lemnhult, Vetlanda kommun	SE
+Grästorp	o	57.5845	12.8699	Kinnarumma, Borås kommun	SE
+Grästorp	o	57.7385	14.1332	Jönköping, Jönköpings kommun	SE
+Grästorp	o	57.8800	11.9130	Ytterby, Kungälvs kommun	SE
+Grästorp	o	58.0947	12.9735	Fölene, Herrljunga kommun	SE
+Grästorp	o	60.1377	17.1268	Östervåla, Heby kommun	SE
+Grästorp	o	65.1810	18.2393	Lycksele kommun	SE
+Grästäkten	o	61.2710	17.0250	Söderala, Söderhamns kommun	SE
+Gräsudden	o	59.5657	15.1781	Lindesberg, Lindesbergs kommun	SE
+Gräsvik	o	56.1836	15.5894	Karlskrona kommun	SE
+Gräsvik	o	58.7799	14.9727	Hammar, Askersunds kommun	SE
+Gräsvik	o	60.9976	17.1410	Hamrånge, Gävle kommun	SE
+Gräsviken	o	58.2997	12.1656	Trollhättan kommun	SE
+Gräsviken	o	58.6733	15.6636	Hällestad, Finspångs kommun	SE
+Gräsviken	o	58.7857	15.7835	Risinge, Finspångs kommun	SE
+Gräsviken	o	59.7770	13.6669	Övre Ullerud, Forshaga kommun	SE
+Gräsviken	o	61.5498	17.0701	Enånger, Hudiksvalls kommun	SE
+Gräsvikskojan	o	66.7256	19.5548	Jokkmokk, Jokkmokks kommun	SE
+Gräsvreten	o	59.1897	18.1082	Huddinge kommun	SE
+Gräsåker	o	59.2737	17.8048	Ekerö kommun	SE
+Gräsån	o	60.2909	14.7307	Grangärde, Ludvika kommun	SE
+Gräsås	o	56.8954	12.8808	Slättåkra, Halmstads kommun	SE
+Gräsås	o	57.3515	12.5659	Öxnevalla, Marks kommun	SE
+Gräsås	o	58.1196	11.5082	Tegneby, Orust kommun	SE
+Gräsås	o	59.4508	13.5513	Alster, Karlstads kommun	SE
+Gräsås	o	59.5283	13.9353	Väse, Karlstads kommun	SE
+Gräsås	o	59.6892	13.6816	Älvsbacka, Karlstads kommun	SE
+Gräsåsen	o	57.1713	12.8340	Gällared, Falkenbergs kommun	SE
+Gräsåsen	o	57.3375	13.1640	Håcksvik, Svenljunga kommun	SE
+Gräsåsen	o	57.4348	13.3423	Ambjörnarp, Tranemo kommun	SE
+Gräsåsen	o	57.6270	12.5538	Björketorp, Härryda kommun	SE
+Gräsåsen	o	59.9480	14.3283	Gåsborn, Filipstads kommun	SE
+Gräsåsen	o	62.1580	16.5617	Hassela, Nordanstigs kommun	SE
+Gräsåsfallet	o	59.4710	13.5371	Alster, Karlstads kommun	SE
+Gräsåsholmen	o	59.4569	13.5665	Alster, Karlstads kommun	SE
+Gräsö	o	56.5789	14.2011	Stenbrohult, Älmhults kommun	SE
+Gräsö	o	57.4739	13.3045	Tranemo kommun	SE
+Gräsö	o	59.4857	16.0137	Köping, Köpings kommun	SE
+Gräsö	o	60.1092	18.5017	Edebo, Norrtälje kommun	SE
+Gräsö	o	60.3549	18.4660	Östhammars kommun	SE
+Gräsö gård	o	60.3448	18.4673	Gräsö, Östhammars kommun	SE
+Gräsön	o	58.8084	11.6914	Naverstad, Tanums kommun	SE
+Gräsöna	o	58.3111	13.3526	Vinköl, Skara kommun	SE
+Gråsala	o	60.7193	15.7910	Svärdsjö, Falu kommun	SE
+Gråshult	o	56.4489	14.0507	Loshult, Osby kommun	SE
+Gråsilla	o	60.1892	18.7586	Singö, Norrtälje kommun	SE
+Gråsjö	o	58.9990	12.1299	Ärtemark, Bengtsfors kommun	SE
+Gråsjöbacken	o	59.7566	12.9900	Västra Ämtervik, Sunne kommun	SE
+Gråsjön	o	63.7285	12.8542	Kall, Åre kommun	SE
+Gråska	o	60.0849	18.5038	Edebo, Norrtälje kommun	SE
+Gråsmon	o	58.8454	12.1505	Ödskölt, Bengtsfors kommun	SE
+Gråssemad	o	55.4797	14.2879	Östra Nöbbelöv, Simrishamns kommun	SE
+Gråssestaden	o	58.5860	12.4578	Bolstad, Melleruds kommun	SE
+Gråssfall	o	57.6629	15.7709	Vimmerby kommun	SE
+Gråsshult	o	57.6714	15.7021	Södra Vi, Vimmerby kommun	SE
+Gråsshög	o	55.4835	14.2868	Östra Nöbbelöv, Simrishamns kommun	SE
+Gråssjö	o	62.7667	15.7667	Bräcke kommun	SE
+Gråssjön	o	62.7737	15.7518	Bräcke kommun	SE
+Gråssås	o	57.6665	15.6965	Södra Vi, Vimmerby kommun	SE
+Gråsta	o	58.9194	16.8097	Husby-Oppunda, Nyköpings kommun	SE
+Gråsta	o	59.0716	16.8066	Hyltinge, Flens kommun	SE
+Gråsten	o	58.0562	12.6598	Bergstena, Vårgårda kommun	SE
+Gråsten	o	65.4514	21.6568	Norrfjärden, Piteå kommun	SE
+Gråstorp	o	55.5641	13.7981	Röddinge, Sjöbo kommun	SE
+Gråstugan	o	59.3513	16.4082	Eskilstuna kommun	SE
+Gråstugan	o	59.3914	16.6576	Kjula, Eskilstuna kommun	SE
+Gråstugan	o	59.8304	14.9916	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Gråsäter	o	61.3650	15.9128	Ovanåker, Ovanåkers kommun	SE
+Gråsätter	o	58.4591	16.1051	Gårdeby, Söderköpings kommun	SE
+Lilla Gräsryd	o	57.7696	13.7098	Strängsered, Ulricehamns kommun	SE
+Norra Gräs	o	59.8500	13.7500	Hagfors kommun	SE
+Norra Gräsbäcken	o	59.4855	14.0362	Lungsund, Storfors kommun	SE
+Norra Gräshöjden	o	59.8548	12.8300	Gräsmark, Sunne kommun	SE
+Norra Grästjärn	o	61.5300	15.2244	Los, Ljusdals kommun	SE
+Norra Gräsåsen	o	59.8765	13.4202	Norra Råda, Hagfors kommun	SE
+Stora Gräsryd	o	57.7662	13.6944	Strängsered, Ulricehamns kommun	SE
+Södra Gräs	o	59.8500	13.7500	Hagfors kommun	SE
+Södra Gräsbäcken	o	59.4822	14.0427	Lungsund, Storfors kommun	SE
+Södra Grästjärn	o	61.5248	15.2069	Ore, Ljusdals kommun	SE
+Södra Gräsåsen	o	59.8716	13.4196	Norra Råda, Hagfors kommun	SE
+Grasbakken	o	70.0760	28.8043	Nesseby, Finnmark fylke	NO
+Grasdalen	o	59.9059	8.9236	Tinn, Telemark fylke	NO
+Graslia	o	58.2649	7.9778	Vennesla, Agder fylke	NO
+Grasmo	o	60.0500	12.1500	Eidskog, Innlandet fylke	NO
+Grasmoen	o	59.8735	11.7983	Aurskog-Høland, Akershus fylke	NO
+Grasmogrenda	o	60.2320	11.0805	Nannestad, Akershus fylke	NO
+Grasmyr	o	69.2811	17.8913	Senja, Troms fylke	NO
+Grasmyrbotn	o	69.2701	17.9016	Senja, Troms fylke	NO
+Gräsböle	o	60.1724	22.6038	Egentliga Finland	FI
+Gråskov	o	56.2603	9.3305	Silkeborg Kommune, Mittjylland	DK
+Gräsandviken	v	64.5525	19.4415	Degerfors, Vindelns kommun	SE
+Gräsbergsviken	v	60.9450	15.3504	Rättvik, Rättviks kommun	SE
+Gräsbäcksviken	v	60.0718	13.8051	Gustav Adolf, Hagfors kommun	SE
+Gräsbäckviken	v	62.3119	15.0343	Haverö, Ånge kommun	SE
+Gräsdalsviken	v	58.6684	14.6752	Undenäs, Karlsborgs kommun	SE
+Gräshamnen	v	62.6446	18.0749	Säbrå, Härnösands kommun	SE
+Gräsholmaflogen	v	56.0224	15.7756	Torhamn, Karlskrona kommun	SE
+Gräshorvsviken	v	57.5618	16.3149	Hjorted, Västerviks kommun	SE
+Gräshultsviken	v	59.5754	12.6381	Högerud, Arvika kommun	SE
+Gräshålet	v	58.6810	17.4753	Bälinge, Nyköpings kommun	SE
+Gräshålet	v	61.4759	17.1495	Enånger, Hudiksvalls kommun	SE
+Gräshålet	v	61.5661	15.5949	Ovanåker, Ovanåkers kommun	SE
+Gräskagropen	v	59.4226	19.3612	Blidö, Norrtälje kommun	SE
+Gräskarsvik	v	59.6941	17.6214	Skokloster, Håbo kommun	SE
+Gräskelidviken	v	57.3099	13.2909	Sjötofta, Tranemo kommun	SE
+Gräskroken	v	58.2029	16.9196	Gryt, Valdemarsviks kommun	SE
+Gräsköfjärden	v	59.6759	19.0608	Blidö, Norrtälje kommun	SE
+Gräsköfjärden	v	59.6803	19.1069	Rådmansö, Norrtälje kommun	SE
+Gräskösundet	v	59.6868	19.0245	Blidö, Norrtälje kommun	SE
+Gräsmoviken	v	56.8754	15.2536	Herråkra, Uppvidinge kommun	SE
+Gräsrännan	v	55.8448	12.8013	Landskrona kommun	SE
+Grässjan	v	57.1645	15.6222	Fagerhult, Högsby kommun	SE
+Grässjeviken	v	61.9937	17.4061	Jättendal, Nordanstigs kommun	SE
+Grässkärssundet	v	57.1583	12.1560	Lindberg, Varbergs kommun	SE
+Grässkärsviken	v	57.1920	12.1569	Ås, Varbergs kommun	SE
+Grästjärnsviken	v	59.7319	14.6791	Grythyttan, Hällefors kommun	SE
+Gräsvarpet	v	58.0084	16.7167	Östra Ed, Valdemarsviks kommun	SE
+Gräsvarpet	v	64.4747	20.1349	Burträsk, Skellefteå kommun	SE
+Gräsvattensundet	v	64.2743	14.8047	Ström, Strömsunds kommun	SE
+Gräsvattensviken	v	61.8108	14.9608	Los, Ljusdals kommun	SE
+Gräsvik	v	56.1608	14.9960	Åryd, Karlshamns kommun	SE
+Gräsvik	v	57.7210	12.4795	Björketorp, Härryda kommun	SE
+Gräsvik	v	58.7505	13.7280	Torsö, Mariestads kommun	SE
+Gräsvik	v	60.0554	18.3307	Bladåker, Uppsala kommun	SE
+Gräsvikbukten	v	64.5336	21.5016	Bureå, Skellefteå kommun	SE
+Gräsvike sund	v	58.2951	12.1533	Hjärtum, Lilla Edets kommun	SE
+Gräsviken	v	57.2913	13.7160	Gnosjö kommun	SE
+Gräsviken	v	57.5846	18.8188	Gothem, Gotland kommun	SE
+Gräsviken	v	58.7792	14.9725	Hammar, Askersunds kommun	SE
+Gräsviken	v	58.8774	15.2237	Lerbäck, Askersunds kommun	SE
+Gräsviken	v	58.9251	16.8791	Råby-Rönö, Nyköpings kommun	SE
+Gräsviken	v	59.4392	15.0255	Kil, Örebro kommun	SE
+Gräsviken	v	59.5209	12.3302	Glava, Arvika kommun	SE
+Gräsviken	v	59.6055	14.7537	Järnboås, Nora kommun	SE
+Gräsviken	v	59.6492	13.8125	Nyed, Karlstads kommun	SE
+Gräsviken	v	59.7760	18.9502	Rådmansö, Norrtälje kommun	SE
+Gräsviken	v	59.7768	13.6694	Övre Ullerud, Forshaga kommun	SE
+Gräsviken	v	60.3820	14.1067	Äppelbo, Vansbro kommun	SE
+Gräsviken	v	61.4194	15.1873	Ore, Rättviks kommun	SE
+Gräsviken	v	62.1865	17.3709	Njurunda, Sundsvalls kommun	SE
+Gräsviken	v	63.2114	18.0278	Sidensjö, Örnsköldsviks kommun	SE
+Gräsviken	v	63.7184	17.9918	Anundsjö, Örnsköldsviks kommun	SE
+Gräsviken	v	64.5333	21.5108	Bureå, Skellefteå kommun	SE
+Gräsviken	v	65.4009	21.8267	Norrfjärden, Piteå kommun	SE
+Gräsviken	v	65.9041	22.6681	Töre, Kalix kommun	SE
+Gräsviken	v	66.0751	21.8086	Råneå, Bodens kommun	SE
+Gräsviken	v	66.7290	19.5586	Jokkmokk, Jokkmokks kommun	SE
+Gräsängsviken	v	59.6624	14.6820	Grythyttan, Hällefors kommun	SE
+Gräsåviken	v	60.2884	14.7137	Grangärde, Ludvika kommun	SE
+Gräsöbaden	v	60.3512	18.4443	Gräsö, Östhammars kommun	SE
+Gräsörarssundet	v	60.4559	18.1084	Hållnäs, Tierps kommun	SE
+Gräsösundet	v	61.6110	17.3748	Idenor, Hudiksvalls kommun	SE
+Gräsöviken	v	61.6071	17.3801	Idenor, Hudiksvalls kommun	SE
+Gråsandsviken	v	57.5673	12.3776	Sätila, Marks kommun	SE
+Gråsidhålet	v	64.6806	21.3301	Skellefteå kommun	SE
+Gråsjälfjärden	v	65.5699	22.1502	Luleå kommun	SE
+Gråskärsfjärden	v	59.2709	18.8550	Djurö, Värmdö kommun	SE
+Gråsmyrviken	v	60.4982	16.6378	Årsunda, Sandvikens kommun	SE
+Gråsundet	v	62.1574	16.1365	Bjuråker, Hudiksvalls kommun	SE
+Gråsälsviken	v	65.5173	22.3268	Luleå kommun	SE
+Lill-Gräsviken	v	65.4039	21.8407	Norrfjärden, Piteå kommun	SE

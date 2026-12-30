@@ -1,0 +1,161 @@
++
+Karls	o	57.4729	18.2748	Mästerby, Gotland kommun	SE
+Karls	o	60.0710	15.1612	Ludvika kommun	SE
+Karls	o	60.1525	16.2985	Folkärna, Avesta kommun	SE
+Karls	o	60.2055	16.5279	By, Avesta kommun	SE
+Karls	o	60.4033	15.8744	Stora Skedvi, Säters kommun	SE
+Karls	o	61.3393	16.4482	Bollnäs kommun	SE
+Karls	o	61.6298	16.1672	Järvsö, Ljusdals kommun	SE
+Karls	o	61.7882	15.7690	Färila, Ljusdals kommun	SE
+Karls	o	61.7900	15.6611	Färila, Ljusdals kommun	SE
+Karls	o	61.9698	16.3516	Bjuråker, Hudiksvalls kommun	SE
+Karlskrona	T	56.1627	15.5980	Karlskrona kommun	SE	66675
+Karlstad	T	59.4142	13.5517	Karlstads kommun	SE	61492
+Karlskoga	T	59.3188	14.5297	Karlskoga kommun	SE	27490
+Karlshamn	T	56.1784	14.8716	Karlshamns kommun	SE	20112
+Karlsborg	T	58.5314	14.5040	Karlsborgs kommun	SE	3624
+Karlsborg	T	65.8019	23.2972	Kalix kommun	SE
+Karlsvik	T	65.5972	22.0785	Luleå kommun	SE
+Karlsruhe	T	49.0094	8.4044	Baden-Württemberg	DE	283799
+Karlshorst	T	52.4842	13.5319	State of Berlin	DE	28206
+Karlsfeld	T	48.2270	11.4757	Bayern	DE	17920
+Karlstadt	T	49.9603	9.7724	Bayern	DE	15272
+Karlsdorf-Neuthard	T	49.1347	8.5303	Baden-Württemberg	DE	9329
+Karlshuld	T	48.6819	11.2850	Bayern	DE	5012
+Karlskron	T	48.6833	11.4167	Bayern	DE	4661
+Karlshagen	T	54.1111	13.8319	Mecklenburg-Vorpommern	DE	3066
+Karlshus	T	59.3520	10.8723	Østfold fylke	NO	1801
+Karlstetten	T	48.2592	15.5654	Niederösterreich	AT	1460
+Karlstad	T	48.5775	-96.5206	Minnesota	US	733
+Karlštejn	T	49.9374	14.1860	Mellersta Böhmen	CZ	705
+Karlstein	T	48.8833	15.4000	Niederösterreich	AT	610
+Karlshausen	T	50.0238	6.2282	Rheinland-Pfalz	DE	353
+Karlsdorf	T	50.8000	11.8000	Thuringia	DE	104
+Karls grav	a	58.3452	12.3474	Vänersborg, Vänersborgs kommun	SE
+Karls grav	s	58.3382	12.3391	Vänersborg, Vänersborgs kommun	SE
+Karlsaflogarna	s	57.7416	13.1028	Toarp, Borås kommun	SE
+Karlsatjärnen	s	57.5911	12.5505	Hyssna, Marks kommun	SE
+Karlsbergsströmmen	a	61.5524	15.8925	Alfta, Ovanåkers kommun	SE
+Karlsbobäcken	a	61.6782	15.2306	Los, Ljusdals kommun	SE
+Karlsbotjärnen	s	60.6085	15.5086	Stora Kopparberg, Falu kommun	SE
+Karlsbotjärnen	s	60.6519	15.4641	Stora Kopparberg, Falu kommun	SE
+Karlsbotjärnsbäcken	a	60.6527	15.4712	Stora Kopparberg, Falu kommun	SE
+Karlsbäck	a	60.7031	14.9305	Leksand, Leksands kommun	SE
+Karlsbäcken	a	59.9790	12.9371	Sunne kommun	SE
+Karlsbäcken	a	60.8599	12.8123	Norra Finnskoga, Torsby kommun	SE
+Karlsbäcken	a	62.9069	15.1549	Revsund, Bräcke kommun	SE
+Karlsbäcken	a	63.6205	18.9364	Gideå, Örnsköldsviks kommun	SE
+Karlsbäcken	a	63.8589	18.8612	Bjurholm, Bjurholms kommun	SE
+Karlsdalssjön	s	59.4667	14.7167	Örebro	SE
+Karlsforsälven	a	59.3012	12.3040	Sillerud, Årjängs kommun	SE
+Karlsgrav	a	58.3333	12.3500	Västra Götaland	SE
+Karlsgårdstjärnen	s	64.2053	19.7428	Degerfors, Vindelns kommun	SE
+Karlsgöl	s	57.1803	15.0977	Nottebäck, Uppvidinge kommun	SE
+Karlsgöl	s	58.0667	15.1209	Blåvik, Boxholms kommun	SE
+Karlshamnsfjorden	s	56.1459	14.8690	Karlshamn, Karlshamns kommun	SE
+Karlshamnsgölen	s	58.1591	16.3408	Hannäs, Åtvidabergs kommun	SE
+Karlshedaån	a	57.4812	12.7166	Örby, Marks kommun	SE
+Karlsholmsgölen	s	58.0293	15.5626	Kisa, Kinda kommun	SE
+Karlshultabäcken	a	56.4972	15.9794	Söderåkra, Torsås kommun	SE
+Karlsjö	s	59.7360	15.6347	Hed, Skinnskattebergs kommun	SE
+Karlsjön	s	57.6568	14.8805	Eksjö kommun	SE
+Karlsjösjön	s	57.3671	15.2785	Alseda, Vetlanda kommun	SE
+Karlslundsbäcken	a	63.2398	18.4355	Nätra, Örnsköldsviks kommun	SE
+Karlslundstjärnen	s	60.5806	15.7688	Vika, Falu kommun	SE
+Karlsmyrbäck	a	61.5500	16.9333	Gävleborg	SE
+Karlsmyrbäcken	a	61.5565	16.9186	Enånger, Hudiksvalls kommun	SE
+Karlsmyrbäcken	a	62.7406	14.1744	Berg, Bergs kommun	SE
+Karlsrobäcken	a	56.8243	13.8930	Ljungby kommun	SE
+Karlsrogölen	s	57.9678	16.3605	Lofta, Västerviks kommun	SE
+Karlssjö	s	60.1515	15.7596	Söderbärke, Smedjebackens kommun	SE
+Karlssons dammar	s	55.4450	13.8242	Ystad, Ystads kommun	SE
+Karlssonstjärnen	s	65.1342	19.3832	Norsjö kommun	SE
+Karlssonstjärnen	s	65.6683	20.4775	Älvsby, Älvsbyns kommun	SE
+Karlssonstjärnen	s	66.1657	22.8791	Töre, Kalix kommun	SE
+Karlssvedsbäcken	a	61.3488	15.8083	Ovanåker, Ovanåkers kommun	SE
+Karlstads Pråmkanal	a	59.3713	13.5130		SE
+Karlstjärnarna	s	60.9541	14.0436	Mora kommun	SE
+Karlstjärnarna	s	62.0736	13.1124	Linsell, Härjedalens kommun	SE
+Karlstjärnen	s	60.9877	14.7979	Mora kommun	SE
+Karlstjärnen	s	62.1945	14.0476	Sveg, Härjedalens kommun	SE
+Karlstjärnen	s	62.9055	15.1630	Revsund, Bräcke kommun	SE
+Karlstjärnen	s	63.6181	18.9485	Gideå, Örnsköldsviks kommun	SE
+Karlstjärnen	s	63.8938	18.7960	Bjurholm, Bjurholms kommun	SE
+Karlstjärnen	s	64.5017	21.1806	Lövånger, Skellefteå kommun	SE
+Karlstjärnen	s	65.2006	17.9510	Sorsele kommun	SE
+Karlstjärnen	s	65.4412	19.8697	Piteå kommun	SE
+Karlstorpstjärnen	s	59.5551	14.5567	Grythyttan, Hällefors kommun	SE
+Karlstorpsån	a	57.0388	13.2546	Långaryd, Hylte kommun	SE
+Karlströms damm	s	57.7615	13.0127	Gingri, Borås kommun	SE
+Karlsvasslan	a	62.0787	13.1267	Linsell, Härjedalens kommun	SE
+Karlsvikbäcken	a	63.3455	13.4217	Undersåker, Åre kommun	SE
+Karlsviks-Stavarvattnet	s	63.6553	18.8809	Trehörningsjö, Örnsköldsviks kommun	SE
+Karlsviks-Uddervattnet	s	63.6733	18.8734	Trehörningsjö, Örnsköldsviks kommun	SE
+Karlsån	a	60.9877	14.8052	Mora kommun	SE
+Karlsbach	a	49.8458	7.9647	Rheinland-Pfalz	DE
+Karlsburger Au	a	54.6227	9.9329	Schleswig-Holstein	DE
+Karlsbutjønni	s	59.7285	8.0633	Vinje, Telemark fylke	NO
+Karlsdalsbekken	a	59.5332	9.2472	Notodden, Telemark fylke	NO
+Karlsdorfer Teiche	s	52.6074	14.1941	Brandenburg	DE
+Karlsengbekken	a	63.7161	9.7652	Ørland, Trøndelag fylke	NO
+Karlsengvatnet	s	64.5274	11.4269	Namsos, Trøndelag fylke	NO
+Karlsenvatnet	s	68.3825	17.9515	Narvik, Nordland fylke	NO
+Karlsfelder See	s	48.2363	11.4681	Upper Bavaria, Bayern	DE
+Karlsgarde Sø	s	55.6472	8.5843	Varde Kommune, Syddanmark	DK
+Karlshaugbekken	a	61.9644	11.5089	Rendalen, Innlandet fylke	NO
+Karlshaugputtene	s	60.0851	10.7951	Nittedal, Akershus fylke	NO
+Karlskarløken	s	61.8353	5.4684	Bremanger, Vestland fylke	NO
+Karlsrudbekken	a	59.4546	10.2130	Tønsberg, Vestfold fylke	NO
+Karlsrudbekken	a	59.7612	10.8974	Nordre Follo, Akershus fylke	NO
+Karlsrudtjern	s	59.7598	10.9041	Nordre Follo, Akershus fylke	NO
+Karlstadbekken	a	63.3547	10.7868	Malvik, Trøndelag fylke	NO
+Karlstadbekken	a	68.7801	18.4859	Bardu, Troms fylke	NO
+Karlstadbekken	a	68.7829	18.1972	Bardu, Troms fylke	NO
+Karlstadbekken	a	70.2865	26.3785	Lebesby, Finnmark fylke	NO
+Karlstadtjørn,nordre	s	61.6894	10.8734	Stor-Elvdal, Innlandet fylke	NO
+Karlsternweiher	s	49.5386	8.5174	Karlsruhe Region, Baden-Württemberg	DE
+Karlstj,øv	s	60.2631	10.5818	Lunner, Akershus fylke	NO
+Karlstjern	s	59.7110	9.7184	Øvre Eiker, Buskerud	NO
+Karlstjernet	s	59.6036	9.5018	Kongsberg, Buskerud	NO
+Karlstjernet	s	60.2574	10.5837	Lunner, Akershus fylke	NO
+Karlstjønn	s	58.5504	8.5944	Froland, Agder fylke	NO
+Karlstjørni	s	60.5841	8.6031	Ål, Buskerud	NO
+Karlstølbekken	a	58.5120	7.2794	Hægebostad, Agder fylke	NO
+Karlsvannsbekken	a	58.2047	8.1788	Kristiansand, Agder fylke	NO
+Karlsvatn	s	69.8671	29.3003	Sør-Varanger, Finnmark fylke	NO
+Karlsvatnet	s	58.2156	8.1668	Kristiansand, Agder fylke	NO
+Karlsvatnet	s	68.2211	14.4355	Vågan, Nordland fylke	NO
+Karlsá	a	64.3818	-14.7805	Öst	IS
+Karlsåa	a	60.8716	9.9948	Nordre Land, Innlandet fylke	NO
+Karlsåstjern	s	59.0428	11.5976	Halden, Østfold fylke	NO
+Karlsöfladan	s	63.2383	21.1990	Vaasa, Österbotten	FI
+Karlsøyvatnet	s	68.0047	15.7850	Hamarøy, Nordland fylke	NO
+Øvre Karlsøyvatnet	s	68.0072	15.8393	Hamarøy, Nordland fylke	NO
+Karls hus	o	59.0984	12.1035	Ärtemark, Bengtsfors kommun	SE
+Karls schakt	o	59.5375	14.9293	Nora kommun	SE
+Karls-Åby	o	59.3326	14.5308	Karlskoga kommun	SE
+Karlsarvet	o	60.7170	14.9647	Leksand, Leksands kommun	SE
+Karlsarvet	o	61.2668	13.9388	Älvdalen, Älvdalens kommun	SE
+Karlsatorpet	o	56.3512	14.2973	Glimåkra, Östra Göinge kommun	SE
+Karlsbacka	o	57.1183	13.3725	Villstad, Gislaveds kommun	SE
+Karlsbacka	o	64.6206	16.5403	Vilhelmina kommun	SE
+Karlsbacke	o	58.2368	12.4237	Väne-Åsaka, Trollhättan kommun	SE
+Karlsbacke	o	58.4601	12.6033	Vänersnäs, Vänersborgs kommun	SE
+Karlsbacke	o	58.7686	13.7603	Torsö, Mariestads kommun	SE
+Karlsberg	o	55.5121	14.0388	Kverrestad, Tomelilla kommun	SE
+Karlsberg	o	55.8373	13.6604	Hörby kommun	SE
+Karlsberg	o	55.8668	13.0265	Billeberga, Svalövs kommun	SE
+Karlsberg	o	56.1470	15.7594	Ramdala, Karlskrona kommun	SE
+Karlsberg	o	56.1688	14.5013	Näsum, Bromölla kommun	SE
+Karlsberg	o	56.2587	15.5655	Fridlevstad, Karlskrona kommun	SE
+Karlsberg	o	56.3640	15.7273	Augerum, Karlskrona kommun	SE
+Karlsberg	o	56.4691	14.9346	Tingsås, Tingsryds kommun	SE
+Karlsberg	o	56.5190	16.4366	Resmo, Mörbylånga kommun	SE
+Karlsberg	o	56.5347	14.7103	Almundsryd, Tingsryds kommun	SE
+Karlsberg	o	56.5968	14.7493	Urshult, Tingsryds kommun	SE
+Karlsberg	o	56.6821	16.0022	Sankt Sigfrid, Nybro kommun	SE
+Karlsberg	o	56.7331	14.9336	Östra Torsås, Växjö kommun	SE
+Karlsberg	o	56.7523	13.9038	Kånna, Ljungby kommun	SE
+Karlsberg	o	56.7534	16.3011	Åby, Kalmar kommun	SE
+Karlsberg	o	56.7749	12.7420	Rävinge, Halmstads kommun	SE
+Karlsberg	o	56.7858	12.6594	Steninge, Halmstads kommun	SE

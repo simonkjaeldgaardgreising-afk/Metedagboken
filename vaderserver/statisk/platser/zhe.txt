@@ -1,0 +1,127 @@
+Zhengzhou	T	34.7578	113.6486	Henan	CN	6650532
+Zhenjiang	T	32.2109	119.4551	Jiangsu	CN	950516
+Zhengding	T	38.1450	114.5656	Hebei	CN	193524
+Zhenping	T	33.0346	112.2276	Henan	CN	181528
+Zhenzhou	T	32.2803	119.1700	Jiangsu	CN	176006
+Zheleznodorozhnyy	T	55.7440	38.0168	Moskva oblast	RU	141648
+Zhezqazghan	T	47.7941	67.7063	Ulytau Region	KZ	104357
+Zheleznogorsk	T	52.3420	35.3592	Kursk	RU	97900
+Zheleznogorsk	T	56.2511	93.5314	Krasnojarsk	RU	93834
+Zhenlai	T	45.8496	123.1979	Jilin	CN	67760
+Zhefang	T	24.2667	98.2833	Yunnan	CN	51477
+Zhenxi	T	29.8993	107.4645	Chongqing	CN	50017
+Zhengji	T	34.4372	117.0389	Jiangsu	CN	43021
+Zhetysay	T	40.7763	68.3277	Turkistan	KZ	36494
+Zhelou	T	24.9667	105.8167	Guizhou	CN	34250
+Zheleznogorsk-Ilimskiy	T	56.5767	104.1297	Irkutsk	RU	28456
+Zheshan	T	36.1488	118.9514	Shandong	CN	28333
+Zhengxing	T	29.4574	106.1293	Chongqing	CN	27804
+Zheleznovodsk	T	44.1432	43.0048	Stavropol	RU	24632
+Zhendong	T	31.1852	108.3954	Chongqing	CN	18819
+Zherdevka	T	51.8543	41.4549	Stavropol	RU	16019
+Zhen’an	T	31.1523	108.3167	Chongqing	CN	15452
+Zhengyang	T	29.4587	108.7873	Chongqing	CN	12998
+Zhetybay	T	43.5893	52.1031	Mangystau	KZ	11731
+Zheshart	T	62.0731	49.5733	Komi	RU	9534
+Zhezkent	T	50.9311	81.3615	Abai Region	KZ	8896
+Zheleznodorozhnyy	T	57.9053	102.7784	Irkutsk	RU	7629
+Zheleznodorozhnyy	T	55.1018	61.5493	Tjeljabinsk	RU	7337
+Zhelezinka	T	53.5388	75.3133	Pavlodar	KZ	5225
+Zhemtala	T	43.2841	43.6559	Kabardinien-Balkarien	RU	3266
+Zheleznodorozhnyy	T	54.3601	21.3060	Kaliningrad	RU	2984
+Zhelyabovka	T	45.3988	34.7578	Autonoma republiken Krim	UA	2669
+Zherebkove	T	47.8402	29.8747	Odessa oblast	UA	1967
+Zhemchug	T	51.6861	102.4590	Burjatien	RU	1800
+Zhenhaicun	T	24.2589	118.0919	Fujian	CN	1400
+Zhemchuzhina	T	45.2747	34.6578	Autonoma republiken Krim	UA	971
+Zheleznodorozhnoye	T	44.7171	33.8042	Autonoma republiken Krim	UA	970
+Zhelnino	T	56.2023	43.3651	Nizjnij Novgorod	RU	844
+Zhemchuzhnyy	T	54.4976	90.1547	Chakassien	RU	802
+Zhepë	T	40.6778	20.2869	Berat County	AL	779
+Zhecheng Chengguanzhen	T	34.1046	115.3176	Henan	CN
+Zhedao	T	24.8193	98.2763	Yunnan	CN
+Zhegang	T	29.3455	116.7308	Jiangxi	CN
+Zhelang	T	22.6731	115.5674	Guangdong	CN
+Zhelin	T	23.5809	117.1030	Guangdong	CN
+Zhelin	T	29.2097	115.5064	Jiangxi	CN
+Zhelin	T	29.2333	115.4667	Jiangxi	CN
+Zhelin	T	30.8325	121.4692	Shanghai	CN
+Zhemu	T	29.5892	113.1386	Hubei	CN
+Zhencheng	T	21.6100	110.8486	Guangdong	CN
+Zhenchuan	T	33.0873	106.7253	Shaanxi	CN
+Zhendeqiao	T	29.1379	111.8281	Hunan	CN
+Zhendong	T	32.6506	120.1534	Jiangsu	CN
+Zhendong	T	34.1333	120.2167	Jiangsu	CN
+Zhendong	T	46.2899	127.5043	Heilongjiang	CN
+Zhendu	T	28.2035	114.5996	Jiangxi	CN
+Zhengang	T	25.0004	115.3152	Jiangxi	CN
+Zhengchang	T	30.4927	113.0280	Hubei	CN
+Zhengcun	T	28.9545	114.5293	Jiangxi	CN
+Zhengcun	T	29.8595	118.3774	Anhui	CN
+Zhengdian	T	30.3333	114.2500	Hubei	CN
+Zhengdonglu	T	32.1928	119.4705	Jiangsu	CN
+Zhengdun	T	27.4956	118.6978	Fujian	CN
+Zhengfang	T	26.7134	117.7074	Fujian	CN
+Zhengfang	T	28.7010	117.8892	Jiangxi	CN
+Zhengguo	T	23.4133	113.8950	Guangdong	CN
+Zhenghu	T	26.3614	118.0217	Fujian	CN
+Zhengji	T	31.6481	112.3010	Hubei	CN
+Zhengji	T	32.5958	118.9461	Anhui	CN
+Zhengkeng	T	27.9894	119.8040	Zhejiang	CN
+Zhengkou	T	37.3499	115.9574	Hebei	CN
+Zhenglu	T	31.8285	120.0783	Jiangsu	CN
+Zhengmo	T	38.4671	114.7317	Hebei	CN
+Zhengwan	T	29.6393	118.3679	Anhui	CN
+Zhengyang	T	23.9446	117.6020	Fujian	CN
+Zhengyang	T	32.6049	114.3856	Henan	CN
+Zhengyang	T	34.4236	108.9214	Shaanxi	CN
+Zhengyangshan	T	49.2417	126.9877	Heilongjiang	CN
+Zhengyu	T	32.0648	121.3619	Jiangsu	CN
+Zheng’an	T	41.7042	121.9304	Liaoning	CN
+Zhenjiang	T	21.8681	110.7056	Guangdong	CN
+Zhenjiang	T	40.7571	125.4279	Liaoning	CN
+Zhenjiatai	T	29.6929	110.4753	Hunan	CN
+Zhenkou	T	27.3988	116.3429	Jiangxi	CN
+Zhenlong	T	22.2114	110.8742	Guangdong	CN
+Zhenlong	T	22.9403	114.3079	Guangdong	CN
+Zhenluoying	T	40.3397	117.1343	Beijing	CN
+Zhennan	T	28.7015	107.8715	Guizhou	CN
+Zhenqian	T	27.2431	119.0939	Fujian	CN
+Zhenqiao	T	28.8981	117.0355	Jiangxi	CN
+Zhenshan	T	23.3358	112.6748	Guangdong	CN
+Zhenshang	T	28.1000	111.3833	Hunan	CN
+Zhentian	T	24.7782	115.3191	Jiangxi	CN
+Zhentou	T	29.2668	117.4683	Jiangxi	CN
+Zhenwen	T	21.4073	110.6845	Guangdong	CN
+Zhenwu	T	32.6169	119.5761	Jiangsu	CN
+Zhenxiang	T	46.9928	125.7904	Heilongjiang	CN
+Zhenxin	T	31.2461	121.3541	Shanghai	CN
+Zhenxing	T	34.6685	109.1928	Shaanxi	CN
+Zhenxing	T	47.1027	130.6647	Heilongjiang	CN
+Zhenyuan	T	34.3250	108.2000	Shaanxi	CN
+Zhenyuan Chengguanzhen	T	35.6775	107.1964	Gansu	CN
+Zhenze	T	30.9157	120.5001	Jiangsu	CN
+Zhenzhuquan	T	40.5569	116.4168	Beijing	CN
+Zhenzhushan	T	29.1891	117.4612	Jiangxi	CN
+Zhenzhushan	T	44.8925	128.3310	Heilongjiang	CN
+Zhenzi	T	31.4519	110.9786	Hubei	CN
+Zhenziliang	T	39.5714	113.2745	Shanxi	CN
+Zhen’an	T	28.4669	121.1620	Zhejiang	CN
+Zhen’an	T	29.7186	107.1508	Chongqing	CN
+Zherong	T	27.2400	119.8944	Fujian	CN
+Zheshan	T	33.0446	112.3517	Henan	CN
+Zhetang	T	31.7561	118.9155	Jiangsu	CN
+Zhetian	T	27.2342	114.4078	Jiangxi	CN
+Zhexiao	T	32.5199	95.7333	Qinghai	CN
+Zheyuan	T	29.4723	117.8657	Jiangxi	CN
+Zhebriianskyi Lyman	s	45.5026	29.5896	Odessa oblast	UA
+Zheldets	a	50.2443	24.2327	Lviv oblast	UA
+Zhenesh	a	48.3714	24.5504		UA
+Zhenesh	a	48.4500	24.5500		UA
+Zhenska Reka	a	43.2334	23.0890	Montana	BG
+Zherdya	a	49.8741	26.0954	Ternopil oblast	UA
+Zherebets	a	47.6584	35.6802	Zaporizjzja oblast	UA
+Zherebets	a	48.9399	38.0525	Donetsk oblast	UA
+Zheriv	a	50.8451	29.7600	Kyiv Oblast	UA
+Zheriv	a	50.8461	29.7542	Kyiv Oblast	UA
+Zheveda	a	52.1117	31.7834	Tjernihiv oblast	UA

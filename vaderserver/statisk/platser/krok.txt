@@ -1,0 +1,166 @@
++
+Krok	o	57.4627	12.7099	Örby, Marks kommun	SE
+Krok	o	57.7979	12.4779	Hemsjö, Alingsås kommun	SE
+Krok	o	57.8416	12.4828	Hemsjö, Alingsås kommun	SE
+Krok	o	58.1066	11.8766	Ödsmål, Stenungsunds kommun	SE
+Krok	o	58.1809	12.6248	Stora Mellby, Alingsås kommun	SE
+Krok	o	58.4634	13.1140	Hovby, Lidköpings kommun	SE
+Krok	o	62.6936	17.9069	Säbrå, Härnösands kommun	SE
+Krok	o	63.4538	13.3686	Kall, Åre kommun	SE
+Södra Krok	o	57.6992	14.0668	Norrahammar, Jönköpings kommun	SE
+Övre Krok	o	57.4643	12.7084	Örby, Marks kommun	SE
+Krok	o	60.1345	21.7368	Åboland-Turunmaa, Egentliga Finland	FI
+Krok	o	63.8146	22.7102	Jakobstadsregionen, Österbotten	FI
+Krok	v	56.1124	15.7430	Ramdala, Karlskrona kommun	SE
+Stora krok	v	58.1188	16.7620	Gryt, Valdemarsviks kommun	SE
+Södra Krok	v	57.5760	16.6533	Västrum, Västerviks kommun	SE
+Krokek	T	58.6677	16.3695	Norrköpings kommun	SE	5053
+Krokom	T	63.3301	14.4619	Krokoms kommun	SE	1953
+Krokroum	T	5.2111	-5.4094	Lagunes	CI	5410
+Krókos	T	40.2635	21.8176	Västra Makedonien	GR	2687
+Krokeés	T	36.8830	22.5468	Peloponnese	GR	2138
+Krokudden	T	60.1526	24.7647	Nyland	FI	1038	Koukkuniemi
+Krokowa	T	54.7792	18.1616	Pomorze	PL	782
+Krokokro	T	6.6368	-4.7707	Lacs	CI	725
+Krokau	T	54.4022	10.3430	Schleswig-Holstein	DE	485
+Krok Phra	T	15.5559	100.0715	Nakhon Sawan	TH
+Krokstadøra	T	63.4010	9.5006	Trøndelag fylke	NO
+Inre-Kroksjön	s	64.4569	19.0429	Degerfors, Vindelns kommun	SE
+Inre-Kroktjärnen	s	64.4658	19.3328	Degerfors, Vindelns kommun	SE
+Krokabborrtjärnen	s	59.4693	12.5348	Glava, Arvika kommun	SE
+Krokabborrtjärnen	s	61.8402	13.1521	Särna, Älvdalens kommun	SE
+Krokabäcken	a	56.9019	13.0780	Torup, Hylte kommun	SE
+Krokabäcken	a	57.2462	15.5290	Virserum, Hultsfreds kommun	SE
+Krokabäcken	a	58.5891	13.3353	Medelplana, Götene kommun	SE
+Krokabäcken	a	58.8159	14.2395	Älgarås, Töreboda kommun	SE
+Krokabäcken	a	65.4557	20.7785	Piteå kommun	SE
+Krokabäcken	a	65.5600	20.5552	Piteå kommun	SE
+Krokabäcken	a	66.2952	20.7536	Edefors, Bodens kommun	SE
+Krokaforsen	a	65.4152	20.4310	Piteå kommun	SE
+Krokaforsen	a	65.5681	21.0724	Älvsby, Älvsbyns kommun	SE
+Krokaforsen	a	65.7071	19.9509	Arvidsjaur, Arvidsjaurs kommun	SE
+Krokaforsen	a	65.7701	20.8772	Älvsby, Älvsbyns kommun	SE
+Krokaforsen	a	66.4280	19.7666	Jokkmokk, Jokkmokks kommun	SE
+Krokaforsen	s	65.7051	19.9495	Arvidsjaur, Arvidsjaurs kommun	SE
+Krokaforsen	s	66.4260	19.7675	Jokkmokk, Jokkmokks kommun	SE
+Krokaforsselet	a	65.8799	20.3455	Älvsby, Älvsbyns kommun	SE
+Krokagarna	a	60.1190	14.1029	Rämmen, Filipstads kommun	SE
+Krokagylet	s	56.3367	14.5431	Kyrkhult, Olofströms kommun	SE
+Krokagylet	s	56.3392	14.4615	Kyrkhult, Olofströms kommun	SE
+Krokagölen	s	56.4864	14.8406	Urshult, Tingsryds kommun	SE
+Krokamossebäcken	a	57.5967	12.5664	Hyssna, Marks kommun	SE
+Krokan	a	64.5252	19.4762	Degerfors, Vindelns kommun	SE
+Krokan	s	57.4207	15.7737	Målilla, Hultsfreds kommun	SE
+Krokarströmmen	a	60.2766	18.2060	Börstil, Östhammars kommun	SE
+Krokaselet	s	65.8936	19.5729	Arvidsjaur, Arvidsjaurs kommun	SE
+Krokaselforsen	a	66.1999	20.7012	Edefors, Bodens kommun	SE
+Krokasjö	s	57.5869	12.8808	Kinnarumma, Borås kommun	SE
+Krokasjön	s	56.3331	13.3547	Örkelljunga kommun	SE
+Krokasjön	s	57.6117	14.2171	Ödestugu, Jönköpings kommun	SE
+Krokasjön	s	58.4570	13.4275	Ova, Götene kommun	SE
+Krokatjärnen	s	57.6534	12.3402	Härryda kommun	SE
+Krokatjärnen	s	57.7924	12.5911	Töllsjö, Bollebygds kommun	SE
+Krokatjärnen	s	65.3626	20.3453	Piteå kommun	SE
+Krokatjärnen	s	65.9539	22.8655	Töre, Kalix kommun	SE
+Krokaträskbäcken	a	65.4673	20.8616	Piteå kommun	SE
+Krokaträsket	s	65.4845	20.8024	Piteå kommun	SE
+Krokaträsktjärnen	s	65.4925	20.7926	Piteå kommun	SE
+Krokavan	s	62.9567	13.2460	Storsjö, Bergs kommun	SE
+Krokavan	s	63.0739	13.4976	Hallen, Åre kommun	SE
+Krokbäck	a	61.5667	12.4833	Dalarna	SE
+Krokbäcken	a	57.2503	12.7429	Fagered, Falkenbergs kommun	SE
+Krokbäcken	a	57.6448	12.2977	Landvetter, Härryda kommun	SE
+Krokbäcken	a	57.8387	12.2032	Stora Lundby, Lerums kommun	SE
+Krokbäcken	a	59.6955	15.2452	Lindesberg, Lindesbergs kommun	SE
+Krokbäcken	a	59.9870	12.9767	Sunne kommun	SE
+Krokbäcken	a	60.0030	16.1473	Karbenning, Norbergs kommun	SE
+Krokbäcken	a	60.0353	15.8409	Fagersta kommun	SE
+Krokbäcken	a	60.3409	16.3224	By, Avesta kommun	SE
+Krokbäcken	a	60.6639	15.2389	Ål, Leksands kommun	SE
+Krokbäcken	a	61.0571	16.6398	Skog, Ockelbo kommun	SE
+Krokbäcken	a	61.5723	12.4958	Särna, Älvdalens kommun	SE
+Krokbäcken	a	61.5905	16.9005	Enånger, Hudiksvalls kommun	SE
+Krokbäcken	a	61.7003	12.3666	Idre, Älvdalens kommun	SE
+Krokbäcken	a	61.9429	15.1739	Färila, Ljusdals kommun	SE
+Krokbäcken	a	62.4802	14.2587	Klövsjö, Bergs kommun	SE
+Krokbäcken	a	62.5732	12.8640	Tännäs, Härjedalens kommun	SE
+Krokbäcken	a	62.6003	16.7425	Holm, Sundsvalls kommun	SE
+Krokbäcken	a	62.8057	14.4176	Berg, Bergs kommun	SE
+Krokbäcken	a	63.2353	13.5330	Alsen, Krokoms kommun	SE
+Krokbäcken	a	63.2741	16.2339	Ragunda kommun	SE
+Krokbäcken	a	63.3725	19.1034	Grundsunda, Örnsköldsviks kommun	SE
+Krokbäcken	a	63.3885	14.7004	Lit, Östersunds kommun	SE
+Krokbäcken	a	63.4766	15.3721	Hammerdal, Strömsunds kommun	SE
+Krokbäcken	a	63.6062	12.5007	Åre kommun	SE
+Krokbäcken	a	63.8746	14.8507	Laxsjö, Krokoms kommun	SE
+Krokbäcken	a	64.1519	20.3575	Sävar, Umeå kommun	SE
+Krokbäcken	a	64.2549	20.4188	Bygdeå, Robertsfors kommun	SE
+Krokbäcken	a	64.4947	16.1339	Dorotea kommun	SE
+Krokbäcken	a	64.5971	16.4451	Vilhelmina kommun	SE
+Krokbäcken	a	64.7577	15.6105	Dorotea kommun	SE
+Krokbäcken	a	64.8162	18.2144	Lycksele kommun	SE
+Krokbäcken	a	64.8580	16.4569	Vilhelmina kommun	SE
+Krokbäcken	a	64.9605	15.3346	Vilhelmina kommun	SE
+Krokbäcken	a	65.3016	15.7144	Vilhelmina kommun	SE
+Krokbäcken	a	65.4289	16.6325	Tärna, Storumans kommun	SE
+Krokbäcken	a	65.8433	23.2070	Nederkalix, Kalix kommun	SE
+Krokbäcken	a	65.9223	21.3039	Överluleå, Bodens kommun	SE
+Krokbäcken	s	64.5090	16.4105	Vilhelmina kommun	SE
+Krokbäcken	s	64.7830	16.4885	Vilhelmina kommun	SE
+Krokbäckfallet	a	64.1569	20.3624	Sävar, Umeå kommun	SE
+Krokbäcksillret	a	61.7403	12.3792	Idre, Älvdalens kommun	SE
+Krokbäckstjärnarna	s	64.9532	15.3282	Vilhelmina kommun	SE
+Krokdalsbäcken	a	63.1870	15.7813	Stugun, Ragunda kommun	SE
+Krokdyseln	s	60.5819	16.1236	Husby, Hedemora kommun	SE
+Krokebäcken	a	57.3721	13.3781	Ambjörnarp, Tranemo kommun	SE
+Krokebäcken	a	57.9065	11.9019	Kareby, Kungälvs kommun	SE
+Krokedan	a	64.3017	17.2408	Åsele kommun	SE
+Krokedeström	a	56.9650	16.3522	Ålem, Mönsterås kommun	SE
+Krokegyl	s	56.3843	14.2825	Örkened, Osby kommun	SE
+Krokegöl	s	56.8860	15.4570	Lenhovda, Uppvidinge kommun	SE
+Krokegöl	s	56.9321	15.2937	Lenhovda, Uppvidinge kommun	SE
+Krokegöl	s	57.1310	14.7353	Asa, Växjö kommun	SE
+Krokegöl	s	57.3095	16.2615	Döderhult, Oskarshamns kommun	SE
+Kroken	a	60.8083	12.7793	Norra Finnskoga, Torsby kommun	SE
+Kroken	a	62.9201	16.6789	Fors, Ragunda kommun	SE
+Kroken	s	56.3361	14.9429	Hällaryd, Karlshamns kommun	SE
+Kroken	s	58.7060	16.2735	Kvillinge, Norrköpings kommun	SE
+Kroken	s	59.6031	14.8365	Nora kommun	SE
+Kroken	s	63.5254	19.7188	Nordmaling, Nordmalings kommun	SE
+Krokenbäck	a	60.6631	16.9689	Valbo, Gävle kommun	SE
+Krokesund	s	58.8616	11.1753	Tjärnö, Strömstads kommun	SE
+Kroketjärnbäcken	a	62.7485	16.4167	Holm, Sundsvalls kommun	SE
+Kroketjärnen	s	62.7416	16.4301	Holm, Sundsvalls kommun	SE
+Krokevatten	s	58.1381	11.4939	Morlanda, Orust kommun	SE
+Krokevattnet	s	58.2518	12.0363	Forshälla, Uddevalla kommun	SE
+Krokfjorden	s	56.4869	15.1296	Södra Sandsjö, Tingsryds kommun	SE
+Krokfjärden	s	61.2321	15.8636	Alfta, Ovanåkers kommun	SE
+Krokflobäcken	a	62.9355	15.7966	Nyhem, Bräcke kommun	SE
+Krokflotjärnen	s	62.9330	15.7914	Nyhem, Bräcke kommun	SE
+Krokflugen	s	61.5924	15.4574	Ovanåker, Ovanåkers kommun	SE
+Krokforsbäcken	a	66.1587	22.8161	Töre, Kalix kommun	SE
+Krokforsen	a	60.7503	14.1507	Venjan, Mora kommun	SE
+Krokforsen	a	62.3052	17.1982	Tuna, Sundsvalls kommun	SE
+Krokforsen	a	63.2087	15.9677	Ragunda kommun	SE
+Krokforsen	a	63.5434	18.3216	Björna, Örnsköldsviks kommun	SE
+Krokforsen	a	63.7649	19.6820	Nordmaling, Nordmalings kommun	SE
+Krokforsen	a	63.8803	19.4800	Bjurholm, Bjurholms kommun	SE
+Krokforsen	a	64.1209	15.9789	Tåsjö, Strömsunds kommun	SE
+Krokforsen	a	64.1401	18.0965	Fredrika, Åsele kommun	SE
+Krokforsen	a	64.3139	17.1655	Åsele kommun	SE
+Krokforsen	a	64.5541	20.3186	Burträsk, Skellefteå kommun	SE
+Krokforsen	a	65.0011	19.7538	Norsjö kommun	SE
+Krokforsen	a	65.1582	17.7654	Sorsele kommun	SE
+Krokforsen	a	65.1683	21.1114	Byske, Skellefteå kommun	SE
+Krokforsen	a	65.2096	20.8309	Piteå kommun	SE
+Krokforsen	a	65.2822	17.8669	Sorsele kommun	SE
+Krokforsen	a	65.3278	19.9798	Jörn, Skellefteå kommun	SE
+Krokforsen	a	65.6284	21.2301	Älvsby, Älvsbyns kommun	SE
+Krokforsen	a	65.6618	18.1437	Arjeplog, Arjeplogs kommun	SE
+Krokforsen	a	65.8948	20.7882	Älvsby, Älvsbyns kommun	SE
+Krokforsen	a	66.0655	22.2738	Råneå, Luleå kommun	SE
+Krokforsen	a	66.0736	22.5131	Töre, Kalix kommun	SE
+Krokforsen	a	66.1474	22.5831	Töre, Kalix kommun	SE
+Krokforsen	a	66.1625	22.8036	Töre, Kalix kommun	SE
+Krokforsen	a	66.1872	22.3279	Överkalix kommun	SE
+Krokforsen	a	66.5262	22.4462	Överkalix kommun	SE

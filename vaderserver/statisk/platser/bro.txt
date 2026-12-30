@@ -1,0 +1,204 @@
++
+Bro	T	59.5195	17.6481	Upplands-Bro kommun	SE	8266
+Norra Bro	T	59.2284	15.2454	Örebro kommun	SE	880
+Bro	o	55.7648	12.9781	Barsebäck, Kävlinge kommun	SE
+Bro	o	56.5772	15.2150	Linneryd, Tingsryds kommun	SE
+Bro	o	57.1150	14.2894	Gällaryd, Värnamo kommun	SE
+Bro	o	57.1398	13.2474	Södra Hestra, Gislaveds kommun	SE
+Bro	o	57.1452	15.6594	Fagerhult, Högsby kommun	SE
+Bro	o	57.2189	12.4293	Stamnared, Varbergs kommun	SE
+Bro	o	57.3050	12.6962	Gunnarsjö, Varbergs kommun	SE
+Bro	o	57.6668	15.8375	Vimmerby kommun	SE
+Bro	o	57.6690	18.4810	Gotland	SE
+Bro	o	57.9202	15.9079	Hycklinge, Kinda kommun	SE
+Bro	o	58.0273	13.2857	Eriksberg, Herrljunga kommun	SE
+Bro	o	58.0713	13.3591	Grolanda, Falköpings kommun	SE
+Bro	o	58.1493	11.4698	Morlanda, Orust kommun	SE
+Bro	o	58.1868	14.2058	Södra Fågelås, Hjo kommun	SE
+Bro	o	58.1938	14.7495	Stora Åby, Ödeshögs kommun	SE
+Bro	o	58.2269	11.6974	Torp, Orust kommun	SE
+Bro	o	58.3772	11.6858	Skredsvik, Uddevalla kommun	SE
+Bro	o	58.4392	13.6384	Istrum, Skara kommun	SE
+Bro	o	58.4431	16.4221	Skönberga, Söderköpings kommun	SE
+Bro	o	58.4913	13.9556	Locketorp, Skövde kommun	SE
+Bro	o	58.5398	13.0686	Gösslunda, Lidköpings kommun	SE
+Bro	o	58.6007	14.4785	Undenäs, Karlsborgs kommun	SE
+Bro	o	58.8688	14.8766	Askersund, Askersunds kommun	SE
+Bro	o	58.8798	16.8972	Råby-Rönö, Nyköpings kommun	SE
+Bro	o	58.8847	14.5623	Finnerödja, Laxå kommun	SE
+Bro	o	58.8979	15.4485	Bo, Hallsbergs kommun	SE
+Bro	o	58.9035	16.7331	Husby-Oppunda, Nyköpings kommun	SE
+Bro	o	58.9322	17.7630	Sorunda, Nynäshamns kommun	SE
+Bro	o	59.0850	16.2916	Floda, Katrineholms kommun	SE
+Bro	o	59.3084	14.1101	Kristinehamn, Kristinehamns kommun	SE
+Bro	o	59.4678	13.6678	Östra Fågelvik, Karlstads kommun	SE
+Bro	o	59.7368	16.7169	Sevalla, Västerås kommun	SE
+Bro	o	59.8882	18.4679	Edsbro, Norrtälje kommun	SE
+Bro	o	60.0170	16.2716	Västerfärnebo, Sala kommun	SE
+Bro	o	60.2361	17.9229	Film, Östhammars kommun	SE
+Bro	o	60.2748	17.4144	Tierp, Tierps kommun	SE
+Bro	o	60.3057	16.7614	Österfärnebo, Sandvikens kommun	SE
+Bro	o	60.4436	16.1322	Husby, Hedemora kommun	SE
+Bro	o	60.4593	15.4661	Stora Tuna, Borlänge kommun	SE
+Bro	o	60.5992	16.5290	Ovansjö, Sandvikens kommun	SE
+Bro	o	61.8192	17.2119	Rogsta, Hudiksvalls kommun	SE
+Bro	o	62.3254	17.0304	Attmar, Sundsvalls kommun	SE
+Södra Bro	o	59.1890	15.2221	Gällersta, Örebro kommun	SE
+Västra Bro	o	58.6710	11.3243	Tanum, Tanums kommun	SE
+Västra bro	o	56.7305	15.1992	Hovmantorp, Lessebo kommun	SE
+Östra Bro	o	58.6751	11.3312	Tanum, Tanums kommun	SE
+Bro	o	54.8399	10.4177	Ærø Kommune, Syddanmark	DK
+Bro	o	54.9510	9.8952	Sønderborg Kommune, Syddanmark	DK
+Bro	o	55.5144	9.9869	Middelfart Kommune, Syddanmark	DK
+Bro	o	60.1145	24.4405	Helsinki sub-region, Nyland	FI
+Bro	o	63.5000	22.5500	Jakobstadsregionen, Österbotten	FI
+Bromölla	T	56.0839	14.4742	Bromölla kommun	SE	7854
+Broby	T	56.2528	14.0614	Östra Göinge kommun	SE	3104
+Brösarp	T	55.7239	14.1121	Tomelilla kommun	SE	719
+Broaryd	T	57.1206	13.2606	Gislaveds kommun	SE
+Brodalen	T	58.4176	11.4754	Lysekils kommun	SE
+Brokind	T	58.2140	15.6848	Linköpings kommun	SE
+Brömsebro	T	56.2987	15.9930	Karlskrona kommun	SE
+Brooklyn	T	40.6501	-73.9496	New York	US	2736074
+Bronx	T	40.8499	-73.8664	New York	US	1385108	The Bronx
+Brownsville	T	25.9017	-97.4975	Texas	US	186738
+Brovary	T	50.5110	30.7911	Kyiv Oblast	UA	109806
+Broken Arrow	T	36.0526	-95.7908	Oklahoma	US	106563
+Brockton	T	42.0834	-71.0184	Massachusetts	US	95314
+Brooklyn Park	T	45.0941	-93.3563	Minnesota	US	79149
+Brookes Point	T	8.7720	117.8371	Mimaropa	PH	76715
+Brownsville	T	40.6609	-73.9201	New York	US	74497
+Brossard	T	45.4501	-73.4658	Quebec	CA	69575
+Broomfield	T	39.9205	-105.0867	Colorado	US	65065
+Brookline	T	42.3318	-71.1212	Massachusetts	US	58732
+North Atlanta	T	33.8584	-84.3402	Georgia	US	51910	Brookhaven
+Bronkhorstspruit	T	-25.8102	28.7425	Gauteng	ZA	41209
+Brookfield	T	43.0606	-88.1065	Wisconsin	US	38025
+Bron	T	45.7386	4.9130	Auvergne-Rhône-Alpes	FR	37825
+Bromsgrove	T	52.3357	-2.0598	England	GB	34755
+Brooklyn Center	T	45.0761	-93.3327	Minnesota	US	30770
+Brodnica	T	53.2597	19.3965	Kujawy-Pomorze	PL	27341
+Brodowski	T	-20.9914	-47.6586	São Paulo	BR	25201
+Brooklin	T	43.9583	-78.9597	Ontario	CA	25000
+Brownsburg	T	39.8434	-86.3978	Indiana	US	24996
+Brotas	T	-22.2842	-48.1267	São Paulo	BR	23898
+Brockville	T	44.5913	-75.6870	Ontario	CA	23886
+Brookings	T	44.3114	-96.7984	South Dakota	US	23657
+Broadstairs	T	51.3584	1.4419	England	GB	23283
+Brody	T	50.0885	25.1461	Lviv oblast	UA	23134
+Broadmoor	T	49.1500	-123.1333	British Columbia	CA	23050
+Brooklyn Heights	T	40.6954	-73.9938	New York	US	20256
+Brøndbyvester	T	55.6455	12.4101	Huvudstadsregionen	DK	20000
+Brough	T	53.7286	-0.5722	England	GB	19904
+Broadview Heights	T	41.3139	-81.6851	Ohio	US	19229
+Bronte	T	37.7886	14.8338	Sicilien	IT	19074
+Brownwood	T	31.7093	-98.9912	Texas	US	19031
+Brookfield	T	41.8239	-87.8517	Illinois	US	18944
+Brook Park	T	41.3984	-81.8046	Ohio	US	18809
+Bronnitsy	T	55.4211	38.2619	Moskva oblast	RU	18645
+Brookhaven-Amesbury	T	43.7013	-79.4856	Ontario	CA	17757
+Broken Hill	T	-31.9652	141.4512	New South Wales	AU	17456
+Brockley	T	51.4637	-0.0365	England	GB	17156
+Broad Ripple	T	39.8667	-86.1416	Indiana	US	17041
+Brocklehurst	T	50.7082	-120.4134	British Columbia	CA	16713
+Broxburn	T	55.9342	-3.4713	Skottland	GB	15970
+Brownsville	T	25.8218	-80.2412	Florida	US	15313
+Bromborough	T	53.3485	-2.9794	England	GB	14850
+Brokopondo	T	5.0559	-54.9804		SR	14662
+Broome	T	-17.9554	122.2392	Western Australia	AU	14660
+Brooks	T	50.5834	-111.8851	Alberta	CA	14451
+Brooklyn Park	T	39.2284	-76.6164	Maryland	US	14373
+Brookside	T	39.6671	-75.7269	Delaware	US	14353
+Brownhills	T	52.6333	-1.9333	England	GB	13441
+Brookswood	T	49.0667	-122.6667	British Columbia	CA	13336
+Broxbourne	T	51.7471	-0.0192	England	GB	13298
+Broadfield	T	51.0971	-0.2066	England	GB	13000
+Brønderslev	T	57.2702	9.9410	Nordjylland	DK	12549
+Broadmeadows	T	-37.6801	144.9188	Victoria	AU	12524
+Brookhaven	T	31.5791	-90.4407	Mississippi	US	12414
+Broadlands	T	39.0182	-77.5203	Virginia	US	12313
+Brown Deer	T	43.1633	-87.9645	Wisconsin	US	12102
+Brøndby Strand	T	55.6178	12.4222	Huvudstadsregionen	DK	11915
+Broadview North	T	43.6888	-79.3556	Ontario	CA	11499
+Broussard	T	30.1471	-91.9612	Louisiana	US	11303
+Browns Mills	T	39.9726	-74.5829	New Jersey	US	11223
+Brou akpaousso	T	6.9092	-4.0558	Comoé District	CI	10914
+Brooklyn	T	41.4398	-81.7354	Ohio	US	10899
+Broomall	T	39.9815	-75.3566	Pennsylvania	US	10789
+Brookfield	T	-37.7008	144.5602	Victoria	AU	10782
+Browns Bay	T	-36.7193	174.7367	Auckland	NZ	10760
+Brow of the Hill	T	49.2021	-122.9202	British Columbia	CA	10631
+Broudoukou-Kpenda	T	5.5231	-5.5141	Goh-Djiboua	CI	10408
+Brobo	T	7.6403	-4.8254	Vallée du Bandama	CI	10382
+Broadstone	T	50.7572	-1.9941	England	GB	10289
+Brotas de Macaúbas	T	-11.9989	-42.6258	Bahia	BR	10130
+Brownsville	T	35.5940	-89.2623	Tennessee	US	9876
+Brownfield	T	33.1812	-102.2743	Texas	US	9736
+Brock Hall	T	38.8501	-76.7611	Maryland	US	9552
+Brooklyn	T	39.2304	-76.6022	Maryland	US	9549
+Brouafla-nattis	T	7.5962	-6.5184	Sassandra-Marahoue	CI	9529
+Brod	T	45.1375	17.9872	Srpska	BA	9249
+Brookdale	T	40.8337	-74.1829	New Jersey	US	9239
+Broukro	T	6.6464	-4.2230	Comoé District	CI	8954
+Broughton Astley	T	52.5279	-1.2177	England	GB	8940
+Broadbeach	T	-28.0278	153.4334	Queensland	AU	8738
+Broadwater	T	50.8289	-0.3759	England	GB	8442
+Broni	T	45.0639	9.2599	Lombardiet	IT	8420
+Brockport	T	43.2137	-77.9392	New York	US	8357
+Brookland	T	38.9329	-76.9841	District of Columbia	US	8259
+Brobacka	T	60.2781	24.9834	Nyland	FI	8241	Siltamäki
+Brookhaven	T	39.8693	-75.3824	Pennsylvania	US	8078
+Broadview	T	41.8639	-87.8534	Illinois	US	7918
+Brooke	T	-0.3341	35.3254	Kericho	KE	7896
+Brooksville	T	28.5555	-82.3899	Florida	US	7854
+Broadbeach Waters	T	-28.0350	153.4250	Queensland	AU	7833
+Brozan	T	6.3987	-5.5031	Goh-Djiboua	CI	7427
+Broekhoven	T	51.5480	5.0918	Noord-Brabant	NL	7420
+Broadview Park	T	26.0995	-80.2087	Florida	US	7125
+Brombach	T	47.6331	7.6951	Baden-Württemberg	DE	7033
+Broumov	T	50.5857	16.3318	Hradec Králové Region	CZ	6998
+Brook Highland	T	33.4357	-86.6739	Alabama	US	6746
+Brownsburg-Chatham	T	45.6834	-74.4159	Quebec	CA	6664
+Broşteni	T	47.2333	25.7000	Suceava	RO	6578
+Bronte	T	-33.9020	151.2656	New South Wales	AU	6553
+Brook Farm	T	42.2886	-71.1630	Massachusetts	US	6551
+Brookings	T	42.0526	-124.2840	Oregon	US	6476
+Bronxville	T	40.9382	-73.8321	New York	US	6438
+Broek op Langedijk	T	52.6742	4.8056	Nordholland	NL	6165
+Broughton	T	53.1630	-2.9931	Wales	GB	5974
+Brookville	T	39.8367	-84.4113	Ohio	US	5900
+Broitzem	T	52.2346	10.4772	Niedersachsen	DE	5853
+Broseley	T	52.6132	-2.4827	England	GB	5644
+Lac-Brome	T	45.2168	-72.5158	Quebec	CA	5629
+Brouagui	T	5.6508	-6.8242	Bas-Sassandra	CI	5530
+Broshniv-Osada	T	48.9976	24.1942	Ivano-Frankivsk oblast	UA	5482
+Broubrou	T	5.7248	-4.8237	Lagunes	CI	5471
+Brouta	T	7.2495	-6.1845	Sassandra-Marahoue	CI	5438
+Brownsfield	T	30.5466	-91.1207	Louisiana	US	5401
+Brotton	T	54.5666	-0.9393	England	GB	5394
+Brookhaven	T	39.6118	-79.9045	West Virginia	US	5171
+Brookshire	T	29.7861	-95.9511	Texas	US	5120
+Brønnøysund	T	65.4749	12.2128	Nordland fylke	NO	5045
+Brochier	T	-29.5453	-51.5861	Rio Grande do Sul	BR	4966
+Brolo	T	38.1562	14.8280	Sicilien	IT	4949
+Brookdale	T	33.5068	-80.8234	South Carolina	US	4873
+Brownsweg	T	5.0043	-55.1533	Brokopondo	SR	4793
+Brooklyn Park	T	-34.9285	138.5363	South Australia	AU	4766
+Brou-sur-Chantereine	T	48.8833	2.6333	Île-de-France	FR	4682
+Broughton	T	53.5667	-0.5500	England	GB	4677
+Bromham	T	52.1451	-0.5291	England	GB	4670
+Brookline	T	42.7348	-71.6581	New Hampshire	US	4650
+Brørup	T	55.4819	9.0176	Syddanmark	DK	4596
+Bronschhofen	T	47.4783	9.0345	Saint Gallen	CH	4489
+Brou-Attakro	T	6.6774	-3.8037	Comoé District	CI	4473
+Brookridge	T	28.5511	-82.4920	Florida	US	4420
+Broadwater	T	-33.6630	115.2842	Western Australia	AU	4418
+Brookfield	T	39.7845	-93.0735	Missouri	US	4358
+Brownsville	T	32.4871	-92.1543	Louisiana	US	4317
+Brouafla	T	7.2443	-6.6834	Sassandra-Marahoue	CI	4270
+Broadford	T	-37.2028	145.0484	Victoria	AU	4234
+Broadmoor	T	37.6866	-122.4827	Kalifornien	US	4176
+Broken Bow	T	34.0293	-94.7391	Oklahoma	US	4131
+Bromyard	T	52.1902	-2.5088	England	GB	4117
+Broechem	T	51.1813	4.6018	Flandern	BE	4090
+Broadview Court	T	22.2427	114.1657	Southern District	HK	4087

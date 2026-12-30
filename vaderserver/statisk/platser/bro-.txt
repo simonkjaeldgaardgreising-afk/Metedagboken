@@ -1,0 +1,59 @@
+Bro	T	59.5195	17.6481	Upplands-Bro kommun	SE	8266
+Norra Bro	T	59.2284	15.2454	Örebro kommun	SE	880
+Bro sjö	s	57.3061	12.7046	Gunnarsjö, Varbergs kommun	SE
+Bro-Pelles tjärn	s	60.3531	14.6114	Nås, Vansbro kommun	SE
+Bro	o	55.7648	12.9781	Barsebäck, Kävlinge kommun	SE
+Bro	o	56.5772	15.2150	Linneryd, Tingsryds kommun	SE
+Bro	o	57.1150	14.2894	Gällaryd, Värnamo kommun	SE
+Bro	o	57.1398	13.2474	Södra Hestra, Gislaveds kommun	SE
+Bro	o	57.1452	15.6594	Fagerhult, Högsby kommun	SE
+Bro	o	57.2189	12.4293	Stamnared, Varbergs kommun	SE
+Bro	o	57.3050	12.6962	Gunnarsjö, Varbergs kommun	SE
+Bro	o	57.6668	15.8375	Vimmerby kommun	SE
+Bro	o	57.6690	18.4810	Gotland	SE
+Bro	o	57.9202	15.9079	Hycklinge, Kinda kommun	SE
+Bro	o	58.0273	13.2857	Eriksberg, Herrljunga kommun	SE
+Bro	o	58.0713	13.3591	Grolanda, Falköpings kommun	SE
+Bro	o	58.1493	11.4698	Morlanda, Orust kommun	SE
+Bro	o	58.1868	14.2058	Södra Fågelås, Hjo kommun	SE
+Bro	o	58.1938	14.7495	Stora Åby, Ödeshögs kommun	SE
+Bro	o	58.2269	11.6974	Torp, Orust kommun	SE
+Bro	o	58.3772	11.6858	Skredsvik, Uddevalla kommun	SE
+Bro	o	58.4392	13.6384	Istrum, Skara kommun	SE
+Bro	o	58.4431	16.4221	Skönberga, Söderköpings kommun	SE
+Bro	o	58.4913	13.9556	Locketorp, Skövde kommun	SE
+Bro	o	58.5398	13.0686	Gösslunda, Lidköpings kommun	SE
+Bro	o	58.6007	14.4785	Undenäs, Karlsborgs kommun	SE
+Bro	o	58.8688	14.8766	Askersund, Askersunds kommun	SE
+Bro	o	58.8798	16.8972	Råby-Rönö, Nyköpings kommun	SE
+Bro	o	58.8847	14.5623	Finnerödja, Laxå kommun	SE
+Bro	o	58.8979	15.4485	Bo, Hallsbergs kommun	SE
+Bro	o	58.9035	16.7331	Husby-Oppunda, Nyköpings kommun	SE
+Bro	o	58.9322	17.7630	Sorunda, Nynäshamns kommun	SE
+Bro	o	59.0850	16.2916	Floda, Katrineholms kommun	SE
+Bro	o	59.3084	14.1101	Kristinehamn, Kristinehamns kommun	SE
+Bro	o	59.4678	13.6678	Östra Fågelvik, Karlstads kommun	SE
+Bro	o	59.7368	16.7169	Sevalla, Västerås kommun	SE
+Bro	o	59.8882	18.4679	Edsbro, Norrtälje kommun	SE
+Bro	o	60.0170	16.2716	Västerfärnebo, Sala kommun	SE
+Bro	o	60.2361	17.9229	Film, Östhammars kommun	SE
+Bro	o	60.2748	17.4144	Tierp, Tierps kommun	SE
+Bro	o	60.3057	16.7614	Österfärnebo, Sandvikens kommun	SE
+Bro	o	60.4436	16.1322	Husby, Hedemora kommun	SE
+Bro	o	60.4593	15.4661	Stora Tuna, Borlänge kommun	SE
+Bro	o	60.5992	16.5290	Ovansjö, Sandvikens kommun	SE
+Bro	o	61.8192	17.2119	Rogsta, Hudiksvalls kommun	SE
+Bro	o	62.3254	17.0304	Attmar, Sundsvalls kommun	SE
+Bro Annex	o	57.6709	18.4705	Bro, Gotland kommun	SE
+Bro gård	o	60.3698	17.5549	Tolfta, Tierps kommun	SE
+Bro tallar	o	56.4878	15.8847	Gullabo, Torsås kommun	SE
+Bro-Erkes	o	61.3632	15.8402	Ovanåker, Ovanåkers kommun	SE
+Södra Bro	o	59.1890	15.2221	Gällersta, Örebro kommun	SE
+Västra Bro	o	58.6710	11.3243	Tanum, Tanums kommun	SE
+Västra bro	o	56.7305	15.1992	Hovmantorp, Lessebo kommun	SE
+Östra Bro	o	58.6751	11.3312	Tanum, Tanums kommun	SE
+Bro	o	54.8399	10.4177	Ærø Kommune, Syddanmark	DK
+Bro	o	54.9510	9.8952	Sønderborg Kommune, Syddanmark	DK
+Bro	o	55.5144	9.9869	Middelfart Kommune, Syddanmark	DK
+Bro	o	60.1145	24.4405	Helsinki sub-region, Nyland	FI
+Bro	o	63.5000	22.5500	Jakobstadsregionen, Österbotten	FI

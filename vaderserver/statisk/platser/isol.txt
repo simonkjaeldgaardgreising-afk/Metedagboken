@@ -1,0 +1,88 @@
+Isola	T	45.4902	9.1900	Lombardiet	IT	22859
+Isola di Capo Rizzuto	T	38.9584	17.0924	Kalabrien	IT	11045
+Isola del Liri	T	41.6868	13.5968	Lazio	IT	10805
+Isola della Scala	T	45.2694	11.0082	Veneto	IT	8348
+Isola delle Femmine	T	38.1912	13.2469	Sicilien	IT	7100
+Isola Vicentina	T	45.6293	11.4461	Veneto	IT	4340
+Isola Rizza	T	45.2923	11.1990	Veneto	IT	2387
+Isola del Gran Sasso d'Italia	T	42.5032	13.6572	Abruzzo	IT	2162
+Isola d'Asti	T	44.8332	8.1802	Piedmont	IT	2041
+Giglio	T	42.3579	10.9072	Toscana	IT	1406	Isola del Giglio
+Isola Dovarese	T	45.1729	10.3088	Lombardiet	IT	1176
+Isolaccia	T	46.4890	10.2941	Lombardiet	IT	1147
+Isola D'Arbia	T	43.2586	11.3787	Toscana	IT	1060
+Isola del Cantone	T	44.6478	8.9575	Ligurien	IT	943
+Isolalta	T	45.3371	10.9227	Veneto	IT	758
+Isola	T	33.2621	-90.5923	Mississippi	US	664
+Isola	T	43.7127	10.8763	Toscana	IT	639
+Isola	T	44.1857	7.0529	Provence-Alpes-Côte d'Azur	FR	589
+Isolabona	T	43.8808	7.6399	Ligurien	IT	502
+Isola Sant'Antonio	T	45.0302	8.8493	Piedmont	IT	412
+Isolabella	T	44.9064	7.9090	Piedmont	IT	382
+Isola del Piano	T	43.7378	12.7841	The Marches	IT	379
+Isole Tremiti	T	42.1208	15.5042	Apulien	IT	367
+Isola	T	46.2557	13.1791	Friuli Venezia Giulia	IT	203
+Isola di Fondra	T	45.9786	9.7474	Lombardiet	IT	184
+Isolantto	s	67.7495	20.2484	Kiruna kommun	SE
+Isolompolo	s	67.3526	20.6439	Gällivare kommun	SE
+Isolahti	s	64.6018	24.3952	Raahe, Norra Österbotten	FI
+Isolahti	s	66.8733	26.2046	Rovaniemi, Lappland	FI
+Isolammakko	s	62.5100	27.1136	Sisä-Savo, Landskapet Norra Savolax	FI
+Isolammi	s	60.6327	25.2733	Helsinki sub-region, Nyland	FI
+Isolammi	s	60.6633	23.7116	Salo, Egentliga Finland	FI
+Isolammi	s	61.0722	25.8484	Lahti, Päijänne-Tavastland	FI
+Isolammi	s	61.3952	22.5739	Birkaland	FI
+Isolammi	s	61.4541	23.6007	Tampere, Birkaland	FI
+Isolammi	s	61.4698	23.8804	Tampere, Birkaland	FI
+Isolammi	s	61.5755	22.3005	Pori, Satakunta	FI
+Isolammi	s	61.9331	24.7793	Jämsä, Mellersta Finland	FI
+Isolammi	s	61.9365	24.5179	Ylä-Pirkanmaa, Birkaland	FI
+Isolammi	s	62.3937	21.8337	Suupohja, Södra Österbotten	FI
+Isolammi	s	62.6778	23.1588	Seinäjoki, Södra Österbotten	FI
+Isolampare	s	63.5516	28.9621	Pielisen Karjala, Norra Karelen	FI
+Isolampi	a	63.4718	24.7449	Kaustinen, Mellersta Österbotten	FI
+Isolampi	s	61.2826	28.4553	Imatra, Södra Karelen	FI
+Isolampi	s	61.5664	22.2473	Pori, Satakunta	FI
+Isolampi	s	62.3709	24.0844	Keuruu, Mellersta Finland	FI
+Isolampi	s	62.3823	24.4037	Keuruu, Mellersta Finland	FI
+Isolampi	s	62.5318	25.5825	Jyväskylä, Mellersta Finland	FI
+Isolampi	s	62.5941	28.8164	Joensuu, Norra Karelen	FI
+Isolampi	s	62.6598	25.6407	Äänekoski, Mellersta Finland	FI
+Isolampi	s	62.6724	28.8815	Joensuu, Norra Karelen	FI
+Isolampi	s	62.7529	27.3719	Kuopio, Landskapet Norra Savolax	FI
+Isolampi	s	62.8932	29.2990	Joensuu, Norra Karelen	FI
+Isolampi	s	63.3873	24.8486	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Isolampi	s	64.1031	28.2588	Kajaani, Kajanaland	FI
+Isolampi	s	64.4162	29.4138	Kehys-Kainuu, Kajanaland	FI
+Isolampi	s	64.4841	29.6015	Kehys-Kainuu, Kajanaland	FI
+Isolampi	s	64.8210	25.1461	Oulu, Norra Österbotten	FI
+Isolampi	s	65.2151	27.9758	Oulunkaari, Norra Österbotten	FI
+Isolampi	s	65.8377	26.7508	Rovaniemi, Lappland	FI
+Isolampi	s	66.1025	26.9903	Rovaniemi, Lappland	FI
+Isolampi	s	66.1392	26.3270	Rovaniemi, Lappland	FI
+Isolampi	s	66.1662	26.3189	Rovaniemi, Lappland	FI
+Isolampi	s	66.3124	26.0051	Rovaniemi, Lappland	FI
+Isolampi	s	66.5652	28.4008	Itä-Lappi, Lappland	FI
+Isolampi	s	66.6845	26.9653	Itä-Lappi, Lappland	FI
+Isolampi	s	68.8689	25.8712	Pohjois-Lappi, Lappland	FI
+Isolanoja	a	65.0485	24.7945	Oulu, Norra Österbotten	FI
+Isolansuvanto	a	65.0586	25.9144	Oulu, Norra Österbotten	FI
+Isolantto	s	67.3764	23.7872	Tunturi-Lappi, Lappland	FI
+Isolauas	s	62.7734	27.3788	Landskapet Norra Savolax	FI
+Isole	a	47.8708	-3.5447	Finistère, Bretagne	FR
+Isolommol	s	68.3174	23.2202	Tunturi-Lappi, Lappland	FI
+Isolompolo	s	67.9583	23.7191	Tunturi-Lappi, Lappland	FI
+Isolompolo	s	68.0937	23.5285	Tunturi-Lappi, Lappland	FI
+Isoluiska	a	64.0467	24.7517	Ylivieska, Norra Österbotten	FI
+Isoluoma	a	62.4232	22.4702	Suupohja, Södra Österbotten	FI
+Isoluoma	a	62.4543	21.7085	Suupohja, Södra Österbotten	FI
+Isoluoma	a	62.8595	22.9281	Seinäjoki, Södra Österbotten	FI
+Isoluoma	a	62.9907	22.9553	Seinäjoki, Södra Österbotten	FI
+Isolähde	s	60.6319	24.0844	Egentliga Tavastland	FI
+Rio Isola	a	43.6167	10.4667	Toscana	IT
+Isola	o	65.9167	27.0333	Rovaniemi, Lappland	FI
+Isola	o	66.8333	28.6667	Itä-Lappi, Lappland	FI
+Isolahti	o	61.4332	24.3701	Tampere, Birkaland	FI
+Isolahti	o	62.5078	26.0430	Jyväskylä, Mellersta Finland	FI
+Isoluoma	o	62.9667	22.9500	Seinäjoki, Södra Österbotten	FI
+Isolahti	v	67.8192	20.7765	Kiruna kommun	SE

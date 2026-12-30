@@ -1,0 +1,120 @@
+Salsomaggiore	T	44.8159	9.9864	Emilia-Romagna	IT	15754	Salsomaggiore Terme
+Salsipuedes	T	19.4055	-70.3799	Hermanas Mirabal	DO	11675
+Salsipuedes	T	-31.1379	-64.2928	Córdoba	AR	6411
+Sălsig	T	47.5333	23.3000	Maramureș	RO	3097
+Salses-le-Château	T	42.8333	2.9167	Occitanie	FR	2740
+Salsburgh	T	55.8428	-3.8726	Skottland	GB	1540
+Rio Salso-Case Bernardi	T	43.8344	12.6903	The Marches	IT	1425
+Salsacate	T	-31.3184	-65.0900	Córdoba	AR	1205
+Salsadella	T	40.4179	0.1751	Valencia	ES	810
+Lilla Salsjön	s	58.5711	15.3007	Brunneby, Motala kommun	SE
+Lilla Salstern	s	58.6336	15.1113	Kristberg, Motala kommun	SE
+Norra Sälsen	s	60.3667	14.4000	Dalarna	SE
+Salshultabäcken	a	57.3325	15.2006	Korsberga, Vetlanda kommun	SE
+Salshultasjön	s	57.3318	15.1751	Bäckseda, Vetlanda kommun	SE
+Salsjön	s	56.2186	15.1427	Bräkne-Hoby, Ronneby kommun	SE
+Salsjön	s	57.5610	12.2954	Fjärås, Kungsbacka kommun	SE
+Salsjön	s	57.9658	12.3143	Östad, Lerums kommun	SE
+Salsjön	s	58.5678	15.2976	Brunneby, Motala kommun	SE
+Salsjön	s	63.3771	16.7602	Edsele, Sollefteå kommun	SE
+Salsjötjärnen	s	63.3627	16.7768	Helgum, Sollefteå kommun	SE
+Salstern	s	58.6284	15.0801	Motala kommun	SE
+Salstjärnen	s	60.9282	16.3211	Ockelbo kommun	SE
+Salstjärnen	s	62.2164	17.5870	Njurunda, Sundsvalls kommun	SE
+Salstjärnen	s	63.8725	18.7425	Bjurholm, Bjurholms kommun	SE
+Salstjärnet	s	59.6457	12.2811	Köla, Eda kommun	SE
+Salsviksbäcken	a	63.1315	18.5187	Nätra, Örnsköldsviks kommun	SE
+Salsåviken	s	62.8230	14.6054	Hackås, Bergs kommun	SE
+Sälsbäcken	a	60.3638	14.4227	Nås, Vansbro kommun	SE
+Sälsbäcken	a	60.8168	13.6710	Malung, Malung-Sälens kommun	SE
+Sälsjöarna	s	60.7986	14.3534	Sollerön, Mora kommun	SE
+Sälsjöbäcken	a	59.1694	14.2187	Visnum, Kristinehamns kommun	SE
+Sälsjön	s	57.8355	12.7801	Bredared, Borås kommun	SE
+Sälsjön	s	59.2178	14.2888	Visnum, Kristinehamns kommun	SE
+Sälsjön	s	59.7991	12.9067	Gräsmark, Sunne kommun	SE
+Sälsjön	s	61.8179	14.3259	Lillhärdal, Härjedalens kommun	SE
+Sälsjötjärnen	s	59.2169	14.2736	Visnum, Kristinehamns kommun	SE
+Sälsjötjärnen	s	61.8210	14.3072	Lillhärdal, Härjedalens kommun	SE
+Sälsklinttjärnen	s	60.3657	14.4291	Nås, Vansbro kommun	SE
+Sälsmyrbäcken	a	60.6575	13.6421	Malung, Malung-Sälens kommun	SE
+Sälsmyrbäcken	a	60.8354	13.4926	Lima, Malung-Sälens kommun	SE
+Sälsmyrbäcken	a	60.9689	13.2744	Lima, Malung-Sälens kommun	SE
+Sälstjärnen	s	58.7732	11.3957	Tanum, Tanums kommun	SE
+Sälströmmen	a	62.2685	14.0693	Sveg, Härjedalens kommun	SE
+Sälsvalla	a	61.0833	13.0833	Dalarna	SE
+Sälsvallen	a	61.1235	13.0915	Transtrand, Malung-Sälens kommun	SE
+Sälsvallen	s	61.1201	13.0767	Transtrand, Malung-Sälens kommun	SE
+Södra Sälsen	s	60.3598	14.4257	Nås, Vansbro kommun	SE
+Lago Salso	s	41.5500	15.8667	Apulien	IT
+Nedre Salsvatn	s	69.3786	17.8940	Senja, Troms fylke	NO
+Nedre Salsvatnet	s	62.8026	9.0973	Surnadal, Møre og Romsdal	NO
+Salskarelva	a	61.2117	5.9388	Høyanger, Vestland fylke	NO
+Salstjønn	s	58.1684	6.6942	Farsund, Agder fylke	NO
+Salstjønn	s	58.6164	8.5290	Froland, Agder fylke	NO
+Salstjørna	s	62.8189	9.0647	Surnadal, Møre og Romsdal	NO
+Salsvatnet	s	63.6874	10.0438	Indre Fosen, Trøndelag fylke	NO
+Salsvatnet	s	66.0000	12.3325	Herøy, Nordland fylke	NO
+Salsvatnet	s	70.6617	23.6919	Hammerfest, Finnmark fylke	NO
+Salsvatnet,øvre	s	62.8009	9.0645	Surnadal, Møre og Romsdal	NO
+Øvre Salsvatn	s	69.3759	17.8877	Senja, Troms fylke	NO
+Lilla Salshult	o	57.3283	15.1819	Korsberga, Vetlanda kommun	SE
+Norra Salsäter	o	59.6388	16.0658	Munktorp, Köpings kommun	SE
+Sals	o	66.1388	22.4925	Töre, Kalix kommun	SE
+Salsbacken	o	58.1246	11.6634	Stala, Orust kommun	SE
+Salsberg	o	59.0192	14.8947	Viby, Hallsbergs kommun	SE
+Salsberg	o	59.4317	16.8223	Helgarö, Strängnäs kommun	SE
+Salsborg	o	58.3459	12.5932	Sal, Grästorps kommun	SE
+Salsbro	o	59.0468	14.9061	Viby, Hallsbergs kommun	SE
+Salsbäck	o	58.5035	16.7832	Jonsberg, Norrköpings kommun	SE
+Salsgården	o	65.9083	22.1754	Råneå, Luleå kommun	SE
+Salshult	o	57.3213	15.3663	Nye, Vetlanda kommun	SE
+Salshult	o	57.3273	15.1871	Korsberga, Vetlanda kommun	SE
+Salsjö	o	63.3832	16.7302	Edsele, Sollefteå kommun	SE
+Salsjövallen	o	56.2203	15.1403	Bräkne-Hoby, Ronneby kommun	SE
+Salskog	o	55.9947	13.9818	Träne, Kristianstads kommun	SE
+Salslund	o	59.4297	16.8200	Helgarö, Strängnäs kommun	SE
+Salsnäs	o	57.3043	15.9720	Mörlunda, Hultsfreds kommun	SE
+Salsnäs	o	57.3650	15.7154	Gårdveda, Hultsfreds kommun	SE
+Salsnäs	o	57.3881	16.0953	Kristdala, Oskarshamns kommun	SE
+Salsryd	o	56.8578	14.5402	Blädinge, Alvesta kommun	SE
+Salsta	o	59.0522	16.5851	Flen, Flens kommun	SE
+Salsta	o	59.0851	15.6532	Lännäs, Örebro kommun	SE
+Salsta	o	59.2807	16.1500	Öja, Eskilstuna kommun	SE
+Salsta	o	59.7182	17.5873	Skokloster, Håbo kommun	SE
+Salsta	o	60.0133	17.5539	Björklinge, Uppsala kommun	SE
+Salsta	o	60.0454	17.7406	Lena, Uppsala kommun	SE
+Salstad	o	58.3466	12.5713	Flo, Grästorps kommun	SE
+Salstad gård	o	58.3519	12.5968	Sal, Grästorps kommun	SE
+Salstersvik	o	58.6290	15.0551	Västra Ny, Motala kommun	SE
+Salstorp	o	58.1580	13.2679	Trävattna, Falköpings kommun	SE
+Salsäter	o	59.6325	16.0621	Munktorp, Köpings kommun	SE
+Salsåker	o	62.9926	18.2758	Nordingrå, Kramfors kommun	SE
+Salsån	o	62.8315	14.6033	Hackås, Bergs kommun	SE
+Stora Salshult	o	57.3281	15.1739	Korsberga, Vetlanda kommun	SE
+Sälshög	o	55.5609	13.9638	Tryde, Tomelilla kommun	SE
+Sälshögs boställe	o	55.5662	13.9706	Tryde, Tomelilla kommun	SE
+Sälsjöbacke	o	57.8371	12.7816	Bredared, Borås kommun	SE
+Sälsjöhult	o	57.8336	12.7708	Bredared, Borås kommun	SE
+Sälsjön	o	59.2054	14.2904	Visnum, Kristinehamns kommun	SE
+Sälsjön	o	59.8129	12.9200	Gräsmark, Sunne kommun	SE
+Sälsriset	o	60.3734	14.4049	Nås, Vansbro kommun	SE
+Sälsten	o	62.6430	17.9588	Härnösand, Härnösands kommun	SE
+Sälsänge	o	60.9663	13.3151	Lima, Malung-Sälens kommun	SE
+Sälsänget	o	60.9667	13.3333	Malung-Sälens kommun	SE
+Sälsätern	o	61.1617	13.1489	Transtrand, Malung-Sälens kommun	SE
+Sälsätern	o	61.1627	13.1890	Transtrand, Malung-Sälens kommun	SE
+Sälsåsen	o	59.4105	14.0055	Ölme, Kristinehamns kommun	SE
+Sälsåsfallet	o	59.4251	14.0380	Ölme, Kristinehamns kommun	SE
+Salsbruket	o	64.8008	11.8639	Nærøysund, Trøndelag fylke	NO
+Salsnes	o	64.6878	11.4346	Namsos, Trøndelag fylke	NO
+Salstaviken	v	59.2707	16.1548	Öja, Eskilstuna kommun	SE
+Salstenshålet	v	63.7531	20.8571	Holmön, Umeå kommun	SE
+Salstenskroken	v	58.7290	17.1099	Nikolai, Nyköpings kommun	SE
+Salsviken	v	63.1284	18.5263	Nätra, Örnsköldsviks kommun	SE
+Salsviken	v	65.1874	21.8931	Piteå kommun	SE
+Salsängsviken	v	59.2498	17.3318	Taxinge, Nykvarns kommun	SE
+Salsåviken	v	62.8244	14.6121	Hackås, Bergs kommun	SE
+Sälsnäsviken	v	60.9369	14.5113	Mora kommun	SE
+Sälsvik	v	58.3511	11.4135	Lyse, Lysekils kommun	SE
+Sälsviken	v	60.6043	13.6191	Malung, Malung-Sälens kommun	SE
+Sålsättersviken	v	58.4192	16.8698	Sankt Anna, Söderköpings kommun	SE

@@ -1,0 +1,562 @@
+Östergärdsbäcken	a	57.8703	12.6415	Alingsås kommun	SE
+Östergårdsbäcken	a	61.6200	16.7204	Nianfors, Hudiksvalls kommun	SE
+Östergårdsdammen	s	60.9132	15.2907	Rättvik, Rättviks kommun	SE
+Östergårdstjärnen	s	57.7875	12.4760	Skallsjö, Lerums kommun	SE
+Östergårdstjärnen	s	57.8149	12.5757	Ödenäs, Alingsås kommun	SE
+Östergöl	s	57.5074	16.0863	Vena, Hultsfreds kommun	SE
+Östergöl	s	58.1065	16.1242	Gärdserum, Åtvidabergs kommun	SE
+Östergölen	s	56.5892	15.3280	Älmeboda, Tingsryds kommun	SE
+Östergölen	s	57.9663	15.4103	Tidersrum, Kinda kommun	SE
+Ostergehrenstrom	a	53.7728	8.8643	Niedersachsen	DE
+Lilla Östergården	o	57.8318	13.2506	Södra Ving, Ulricehamns kommun	SE
+Lilla Östergården	o	58.3474	14.9744	Appuna, Mjölby kommun	SE
+Nedre Östergården	o	58.4633	14.9707	Hagebyhöga, Vadstena kommun	SE
+Stora Östergård	o	58.7269	11.3597	Tanum, Tanums kommun	SE
+Stora Östergården	o	57.8912	14.3849	Skärstad, Jönköpings kommun	SE
+Östergensjö	o	63.4614	18.0616	Anundsjö, Örnsköldsviks kommun	SE
+Östergensjöbodarna	o	63.3875	18.1324	Sidensjö, Örnsköldsviks kommun	SE
+Östergläntan	o	60.3501	18.4655	Gräsö, Östhammars kommun	SE
+Östergraninge	o	62.9907	17.1725	Graninge, Sollefteå kommun	SE
+Östergransjö	o	63.1605	16.9458	Helgum, Sollefteå kommun	SE
+Östergrav	o	60.8364	15.1374	Rättvik, Rättviks kommun	SE
+Östergrens	o	59.6886	13.2868	Östra Ämtervik, Sunne kommun	SE
+Östergrimnäs	o	62.8684	15.2711	Revsund, Bräcke kommun	SE
+Östergruvan	o	59.8362	15.6018	Skinnskatteberg, Skinnskattebergs kommun	SE
+Östergrängsjö	o	62.0463	17.1570	Gnarp, Nordanstigs kommun	SE
+Östergyllen	o	57.7829	13.3007	Södra Ving, Ulricehamns kommun	SE
+Östergärde	o	57.5609	11.9799	Släp, Kungsbacka kommun	SE
+Östergärde	o	57.7500	11.8667	Göteborgs stad	SE
+Östergärde	o	59.8571	18.7737	Roslags-Bro, Norrtälje kommun	SE
+Östergärdet	o	57.6138	12.4873	Sätila, Marks kommun	SE
+Östergärdet	o	57.6880	13.6045	Grönahög, Ulricehamns kommun	SE
+Östergärdet	o	57.7009	14.1369	Barnarp, Jönköpings kommun	SE
+Östergärdet	o	58.0179	13.4512	Brismene, Falköpings kommun	SE
+Östergård	o	55.3749	13.4370	Lilla Beddinge, Trelleborgs kommun	SE
+Östergård	o	55.3903	13.4833	Tullstorp, Trelleborgs kommun	SE
+Östergård	o	55.4963	13.8334	Sövestad, Ystads kommun	SE
+Östergård	o	55.6461	13.2519	Kyrkheddinge, Staffanstorps kommun	SE
+Östergård	o	55.7782	13.3122	Gårdstånga, Eslövs kommun	SE
+Östergård	o	55.8002	13.7358	Östra Sallerup, Hörby kommun	SE
+Östergård	o	55.8317	13.1355	Norrvidinge, Svalövs kommun	SE
+Östergård	o	55.8645	13.8756	Svensköp, Hörby kommun	SE
+Östergård	o	55.8852	13.4071	Stehag, Eslövs kommun	SE
+Östergård	o	55.9025	13.1957	Torrlösa, Svalövs kommun	SE
+Östergård	o	55.9890	13.7325	Häglinge, Hässleholms kommun	SE
+Östergård	o	55.9929	13.0128	Kågeröd, Svalövs kommun	SE
+Östergård	o	56.0172	12.8555	Frillestad, Helsingborg kommun	SE
+Östergård	o	56.0535	13.0284	Södra Vram, Bjuvs kommun	SE
+Östergård	o	56.0574	14.2545	Nosaby, Kristianstads kommun	SE
+Östergård	o	56.1074	13.9354	Vinslöv, Hässleholms kommun	SE
+Östergård	o	56.1138	14.3950	Ivö, Kristianstads kommun	SE
+Östergård	o	56.1239	13.0120	Kvidinge, Åstorps kommun	SE
+Östergård	o	56.1403	12.8677	Strövelstorp, Ängelholms kommun	SE
+Östergård	o	56.2070	14.1079	Knislinge, Östra Göinge kommun	SE
+Östergård	o	56.2527	14.1210	Östra Broby, Östra Göinge kommun	SE
+Östergård	o	56.3440	14.2159	Glimåkra, Östra Göinge kommun	SE
+Östergård	o	56.9358	13.0805	Torup, Hylte kommun	SE
+Östergård	o	56.9475	13.7486	Bolmsö, Ljungby kommun	SE
+Östergård	o	57.0015	12.3786	Tvååker, Varbergs kommun	SE
+Östergård	o	57.0509	13.4971	Jälluntofta, Hylte kommun	SE
+Östergård	o	57.2144	12.3019	Ås, Varbergs kommun	SE
+Östergård	o	57.2329	15.4178	Näshult, Vetlanda kommun	SE
+Östergård	o	57.4991	15.0121	Vetlanda kommun	SE
+Östergård	o	57.5810	15.6028	Hässleby, Eksjö kommun	SE
+Östergård	o	57.7079	11.8993	Göteborg, Göteborgs kommun	SE
+Östergård	o	57.8183	11.7590	Torsby, Kungälvs kommun	SE
+Östergård	o	57.8210	11.8606	Harestad, Kungälvs kommun	SE
+Östergård	o	57.8408	11.7420	Torsby, Kungälvs kommun	SE
+Östergård	o	57.8792	11.9396	Ytterby, Kungälvs kommun	SE
+Östergård	o	57.9014	11.9251	Kareby, Kungälvs kommun	SE
+Östergård	o	57.9118	11.8701	Kareby, Kungälvs kommun	SE
+Östergård	o	57.9256	11.9286	Kareby, Kungälvs kommun	SE
+Östergård	o	57.9420	11.9057	Solberga, Kungälvs kommun	SE
+Östergård	o	57.9439	11.7947	Solberga, Kungälvs kommun	SE
+Östergård	o	57.9557	12.0771	Romelanda, Kungälvs kommun	SE
+Östergård	o	57.9777	11.6415	Stenkyrka, Tjörns kommun	SE
+Östergård	o	58.0053	11.6071	Stenkyrka, Tjörns kommun	SE
+Östergård	o	58.0135	11.8457	Jörlanda, Stenungsunds kommun	SE
+Östergård	o	58.0169	11.8725	Spekeröd, Stenungsunds kommun	SE
+Östergård	o	58.0264	11.7260	Valla, Tjörns kommun	SE
+Östergård	o	58.0412	11.5309	Klövedal, Tjörns kommun	SE
+Östergård	o	58.0593	11.8402	Norum, Stenungsunds kommun	SE
+Östergård	o	58.0643	11.7176	Valla, Tjörns kommun	SE
+Östergård	o	58.0676	12.2460	Ale-Skövde, Lilla Edets kommun	SE
+Östergård	o	58.0716	11.9645	Ucklum, Stenungsunds kommun	SE
+Östergård	o	58.0864	11.5294	Tegneby, Orust kommun	SE
+Östergård	o	58.0887	11.9976	Ucklum, Stenungsunds kommun	SE
+Östergård	o	58.0921	11.7742	Norum, Stenungsunds kommun	SE
+Östergård	o	58.1023	11.9899	Ucklum, Stenungsunds kommun	SE
+Östergård	o	58.1385	11.7837	Långelanda, Orust kommun	SE
+Östergård	o	58.1511	11.5333	Tegneby, Orust kommun	SE
+Östergård	o	58.1621	11.4427	Morlanda, Orust kommun	SE
+Östergård	o	58.1864	11.6128	Röra, Orust kommun	SE
+Östergård	o	58.2223	11.6606	Röra, Orust kommun	SE
+Östergård	o	58.2228	11.5169	Morlanda, Orust kommun	SE
+Östergård	o	58.2322	11.6092	Röra, Orust kommun	SE
+Östergård	o	58.3759	11.5312	Brastad, Lysekils kommun	SE
+Östergård	o	58.4552	11.3744	Tossene, Sotenäs kommun	SE
+Östergård	o	58.4799	11.5692	Bro, Lysekils kommun	SE
+Östergård	o	58.5104	11.3932	Bottna, Tanums kommun	SE
+Östergård	o	58.5259	11.5577	Svarteborg, Munkedals kommun	SE
+Östergård	o	58.6957	11.3634	Tanum, Tanums kommun	SE
+Östergård	o	58.7964	11.5462	Naverstad, Tanums kommun	SE
+Östergård	o	58.9956	11.4434	Skee, Strömstads kommun	SE
+Östergård	o	63.9743	19.6003	Vännäs kommun	SE
+Östergårde	o	57.5139	18.2496	Stenkumla, Gotland kommun	SE
+Östergårde	o	57.5254	18.1907	Tofta, Gotland kommun	SE
+Östergården	o	55.5054	14.2455	Vallby, Simrishamns kommun	SE
+Östergården	o	55.5205	14.2895	Bolshög, Simrishamns kommun	SE
+Östergården	o	55.9401	14.1387	Köpinge, Kristianstads kommun	SE
+Östergården	o	55.9606	13.2545	Ask, Svalövs kommun	SE
+Östergården	o	56.0527	14.0364	Önnestad, Kristianstads kommun	SE
+Östergården	o	56.1134	15.7610	Ramdala, Karlskrona kommun	SE
+Östergården	o	56.4820	15.7628	Gullabo, Torsås kommun	SE
+Östergården	o	56.4942	15.9383	Torsås kommun	SE
+Östergården	o	56.5159	15.2362	Älmeboda, Tingsryds kommun	SE
+Östergården	o	56.5433	13.9853	Göteryd, Älmhults kommun	SE
+Östergården	o	56.5482	15.4628	Långasjö, Emmaboda kommun	SE
+Östergården	o	56.6100	15.3680	Ljuder, Lessebo kommun	SE
+Östergården	o	56.6158	12.9566	Trönninge, Halmstads kommun	SE
+Östergården	o	56.6461	13.5709	Hinneryd, Markaryds kommun	SE
+Östergården	o	56.6636	13.9158	Hamneda, Ljungby kommun	SE
+Östergården	o	56.6656	16.6358	Norra Möckleby, Mörbylånga kommun	SE
+Östergården	o	56.6852	15.2053	Linneryd, Tingsryds kommun	SE
+Östergården	o	56.7122	14.6470	Skatelöv, Alvesta kommun	SE
+Östergården	o	56.7368	13.8646	Hamneda, Ljungby kommun	SE
+Östergården	o	56.7805	14.0194	Södra Ljunga, Ljungby kommun	SE
+Östergården	o	56.7885	13.3480	Lidhult, Ljungby kommun	SE
+Östergården	o	56.8145	13.6010	Odensjö, Ljungby kommun	SE
+Östergården	o	56.8178	14.6041	Öja, Växjö kommun	SE
+Östergården	o	56.8778	13.4046	Femsjö, Hylte kommun	SE
+Östergården	o	56.8865	13.5964	Odensjö, Ljungby kommun	SE
+Östergården	o	56.9287	13.7401	Bolmsö, Ljungby kommun	SE
+Östergården	o	56.9692	13.8193	Tannåker, Ljungby kommun	SE
+Östergården	o	57.0197	13.8550	Dannäs, Värnamo kommun	SE
+Östergården	o	57.0813	13.7129	Ås, Gislaveds kommun	SE
+Östergården	o	57.0953	13.5407	Kållerstad, Gislaveds kommun	SE
+Östergården	o	57.1033	13.8091	Torskinge, Värnamo kommun	SE
+Östergården	o	57.1185	13.3990	Villstad, Gislaveds kommun	SE
+Östergården	o	57.1416	14.1461	Voxtorp, Värnamo kommun	SE
+Östergården	o	57.1472	14.4517	Slätthög, Alvesta kommun	SE
+Östergården	o	57.2177	15.4548	Näshult, Vetlanda kommun	SE
+Östergården	o	57.2192	13.4113	Villstad, Gislaveds kommun	SE
+Östergården	o	57.2341	12.4549	Grimmared, Varbergs kommun	SE
+Östergården	o	57.2424	14.2516	Fryele, Värnamo kommun	SE
+Östergården	o	57.2443	15.2912	Näshult, Vetlanda kommun	SE
+Östergården	o	57.2512	13.6244	Anderstorp, Gislaveds kommun	SE
+Östergården	o	57.2578	12.6889	Karl Gustav, Varbergs kommun	SE
+Östergården	o	57.2642	15.3894	Näshult, Vetlanda kommun	SE
+Östergården	o	57.2720	15.1765	Korsberga, Vetlanda kommun	SE
+Östergården	o	57.2855	15.1493	Korsberga, Vetlanda kommun	SE
+Östergården	o	57.2944	15.1261	Korsberga, Vetlanda kommun	SE
+Östergården	o	57.2973	12.5996	Kungsäter, Varbergs kommun	SE
+Östergården	o	57.3001	13.5889	Båraryd, Gislaveds kommun	SE
+Östergården	o	57.3073	14.2224	Fryele, Värnamo kommun	SE
+Östergården	o	57.3193	12.6881	Gunnarsjö, Varbergs kommun	SE
+Östergården	o	57.3234	13.5201	Båraryd, Gislaveds kommun	SE
+Östergården	o	57.3243	12.5337	Istorp, Marks kommun	SE
+Östergården	o	57.3456	14.0604	Åker, Vaggeryds kommun	SE
+Östergården	o	57.3586	15.2322	Nye, Vetlanda kommun	SE
+Östergården	o	57.3705	13.6563	Källeryd, Gnosjö kommun	SE
+Östergården	o	57.3892	15.2902	Alseda, Vetlanda kommun	SE
+Östergården	o	57.3989	14.9147	Nävelsjö, Vetlanda kommun	SE
+Östergården	o	57.3994	12.7250	Torestorp, Marks kommun	SE
+Östergården	o	57.4023	14.1770	Tofteryd, Vaggeryds kommun	SE
+Östergården	o	57.4121	12.5101	Surteby-Kattunga, Marks kommun	SE
+Östergården	o	57.4122	13.5595	Norra Hestra, Gislaveds kommun	SE
+Östergården	o	57.4156	15.2000	Alseda, Vetlanda kommun	SE
+Östergården	o	57.4157	15.3681	Alseda, Vetlanda kommun	SE
+Östergården	o	57.4259	14.0336	Åker, Vaggeryds kommun	SE
+Östergården	o	57.4372	15.3687	Ökna, Vetlanda kommun	SE
+Östergården	o	57.4438	15.1696	Skede, Vetlanda kommun	SE
+Östergården	o	57.4477	11.9425	Vallda, Kungsbacka kommun	SE
+Östergården	o	57.4519	13.4680	Mossebo, Tranemo kommun	SE
+Östergården	o	57.4636	13.9937	Åker, Vaggeryds kommun	SE
+Östergården	o	57.4652	15.1858	Skede, Vetlanda kommun	SE
+Östergården	o	57.4710	12.4701	Fotskäl, Marks kommun	SE
+Östergården	o	57.4735	15.2450	Alseda, Vetlanda kommun	SE
+Östergården	o	57.4744	14.3161	Svenarum, Vaggeryds kommun	SE
+Östergården	o	57.4757	12.6974	Örby, Marks kommun	SE
+Östergården	o	57.4789	12.5011	Fotskäl, Marks kommun	SE
+Östergården	o	57.4821	12.6735	Örby, Marks kommun	SE
+Östergården	o	57.4826	12.9638	Redslared, Svenljunga kommun	SE
+Östergården	o	57.4895	15.3366	Skede, Vetlanda kommun	SE
+Östergården	o	57.4904	12.7851	Örby, Marks kommun	SE
+Östergården	o	57.4972	15.0089	Vetlanda kommun	SE
+Östergården	o	57.5051	15.3128	Skede, Vetlanda kommun	SE
+Östergården	o	57.5057	12.4544	Sätila, Marks kommun	SE
+Östergården	o	57.5141	14.3319	Svenarum, Vaggeryds kommun	SE
+Östergården	o	57.5200	13.2163	Ullasjö, Svenljunga kommun	SE
+Östergården	o	57.5458	12.5348	Hyssna, Marks kommun	SE
+Östergården	o	57.5571	14.1908	Byarum, Vaggeryds kommun	SE
+Östergården	o	57.5610	12.6182	Hyssna, Marks kommun	SE
+Östergården	o	57.5693	14.1686	Byarum, Vaggeryds kommun	SE
+Östergården	o	57.5744	12.8611	Kinnarumma, Borås kommun	SE
+Östergården	o	57.5797	13.9828	Bondstorp, Vaggeryds kommun	SE
+Östergården	o	57.6064	14.3486	Ödestugu, Jönköpings kommun	SE
+Östergården	o	57.6104	12.4880	Sätila, Marks kommun	SE
+Östergården	o	57.6175	12.5949	Hyssna, Marks kommun	SE
+Östergården	o	57.6315	13.5200	Dalstorp, Tranemo kommun	SE
+Östergården	o	57.6394	11.9861	Mölndal, Mölndals kommun	SE
+Östergården	o	57.6547	14.1016	Månsarp, Jönköpings kommun	SE
+Östergården	o	57.6551	12.6888	Seglora, Borås kommun	SE
+Östergården	o	57.6581	12.5117	Björketorp, Härryda kommun	SE
+Östergården	o	57.6758	14.3211	Rogberga, Jönköpings kommun	SE
+Östergården	o	57.6881	12.2628	Landvetter, Härryda kommun	SE
+Östergården	o	57.6903	13.6059	Grönahög, Ulricehamns kommun	SE
+Östergården	o	57.6913	12.6217	Bollebygd, Bollebygds kommun	SE
+Östergården	o	57.6978	12.3398	Härryda kommun	SE
+Östergården	o	57.7026	12.1926	Landvetter, Härryda kommun	SE
+Östergården	o	57.7128	15.0886	Eksjö kommun	SE
+Östergården	o	57.7229	14.1970	Barnarp, Jönköpings kommun	SE
+Östergården	o	57.7277	12.6443	Bollebygd, Bollebygds kommun	SE
+Östergården	o	57.7457	13.1262	Toarp, Borås kommun	SE
+Östergården	o	57.7509	11.8668	Björlanda, Göteborgs kommun	SE
+Östergården	o	57.7514	13.0997	Toarp, Borås kommun	SE
+Östergården	o	57.7523	14.5415	Järsnäs, Jönköpings kommun	SE
+Östergården	o	57.7524	12.8751	Sandhult, Borås kommun	SE
+Östergården	o	57.7533	14.2814	Rogberga, Jönköpings kommun	SE
+Östergården	o	57.7537	14.4496	Lekeryd, Jönköpings kommun	SE
+Östergården	o	57.7610	11.8319	Björlanda, Göteborgs kommun	SE
+Östergården	o	57.7651	13.8672	Bottnaryd, Jönköpings kommun	SE
+Östergården	o	57.7670	12.8286	Sandhult, Borås kommun	SE
+Östergården	o	57.7694	13.2135	Äspered, Borås kommun	SE
+Östergården	o	57.7727	14.3908	Lekeryd, Jönköpings kommun	SE
+Östergården	o	57.7772	15.8445	Djursdala, Vimmerby kommun	SE
+Östergården	o	57.7854	12.4745	Skallsjö, Lerums kommun	SE
+Östergården	o	57.7880	16.0225	Locknevi, Vimmerby kommun	SE
+Östergården	o	57.7910	13.1853	Rångedala, Borås kommun	SE
+Östergården	o	57.7922	13.0246	Gingri, Borås kommun	SE
+Östergården	o	57.7942	13.1262	Rångedala, Borås kommun	SE
+Östergården	o	57.7947	12.9290	Bredared, Borås kommun	SE
+Östergården	o	57.7999	14.5791	Järsnäs, Jönköpings kommun	SE
+Östergården	o	57.8118	14.7338	Bälaryd, Aneby kommun	SE
+Östergården	o	57.8155	12.6242	Töllsjö, Bollebygds kommun	SE
+Östergården	o	57.8176	12.5660	Ödenäs, Alingsås kommun	SE
+Östergården	o	57.8182	12.8781	Bredared, Borås kommun	SE
+Östergården	o	57.8286	13.2495	Södra Ving, Ulricehamns kommun	SE
+Östergården	o	57.8396	15.2551	Sund, Ydre kommun	SE
+Östergården	o	57.8431	14.1052	Bankeryd, Jönköpings kommun	SE
+Östergården	o	57.8480	12.9079	Vänga, Borås kommun	SE
+Östergården	o	57.8483	13.0744	Fristad, Borås kommun	SE
+Östergården	o	57.8511	13.9703	Habo kommun	SE
+Östergården	o	57.8649	13.5902	Knätte, Ulricehamns kommun	SE
+Östergården	o	57.8704	13.0349	Borgstena, Borås kommun	SE
+Östergården	o	57.8711	12.5642	Alingsås kommun	SE
+Östergården	o	57.8847	13.0258	Borgstena, Borås kommun	SE
+Östergården	o	57.8912	11.7912	Hålta, Kungälvs kommun	SE
+Östergården	o	57.8941	15.7759	Horn, Kinda kommun	SE
+Östergården	o	57.9011	12.5844	Alingsås kommun	SE
+Östergården	o	57.9086	13.4555	Dalum, Ulricehamns kommun	SE
+Östergården	o	57.9154	11.8121	Solberga, Kungälvs kommun	SE
+Östergården	o	57.9198	13.3640	Möne, Ulricehamns kommun	SE
+Östergården	o	57.9269	12.8432	Nårunga, Vårgårda kommun	SE
+Östergården	o	57.9312	12.8090	Nårunga, Vårgårda kommun	SE
+Östergården	o	57.9313	15.6598	Kisa, Kinda kommun	SE
+Östergården	o	57.9347	12.8964	Ljur, Vårgårda kommun	SE
+Östergården	o	57.9357	14.4297	Ölmstad, Jönköpings kommun	SE
+Östergården	o	57.9368	14.0369	Gustav Adolf, Habo kommun	SE
+Östergården	o	57.9378	15.4034	Norra Vi, Ydre kommun	SE
+Östergården	o	57.9380	12.7391	Horla, Vårgårda kommun	SE
+Östergården	o	57.9390	12.7024	Horla, Vårgårda kommun	SE
+Östergården	o	57.9419	14.8113	Linderås, Tranås kommun	SE
+Östergården	o	57.9448	12.1898	Starrkärr, Ale kommun	SE
+Östergården	o	57.9511	12.6063	Bälinge, Alingsås kommun	SE
+Östergården	o	57.9511	13.2165	Od, Herrljunga kommun	SE
+Östergården	o	57.9573	14.4281	Gränna, Jönköpings kommun	SE
+Östergården	o	57.9639	13.0901	Molla, Herrljunga kommun	SE
+Östergården	o	57.9666	12.6443	Hol, Vårgårda kommun	SE
+Östergården	o	57.9683	11.6351	Stenkyrka, Tjörns kommun	SE
+Östergården	o	57.9698	14.1070	Gustav Adolf, Habo kommun	SE
+Östergården	o	57.9707	14.5881	Vireda, Aneby kommun	SE
+Östergården	o	57.9721	11.6055	Stenkyrka, Tjörns kommun	SE
+Östergården	o	57.9736	13.2124	Alboga, Herrljunga kommun	SE
+Östergården	o	57.9823	12.9151	Ornunga, Vårgårda kommun	SE
+Östergården	o	57.9900	12.7920	Siene, Vårgårda kommun	SE
+Östergården	o	57.9946	12.7558	Siene, Vårgårda kommun	SE
+Östergården	o	57.9983	12.9445	Asklanda, Vårgårda kommun	SE
+Östergården	o	57.9991	13.2587	Alboga, Herrljunga kommun	SE
+Östergården	o	58.0020	12.8874	Kvinnestad, Vårgårda kommun	SE
+Östergården	o	58.0066	14.5776	Gränna, Jönköpings kommun	SE
+Östergården	o	58.0110	14.7337	Adelöv, Tranås kommun	SE
+Östergården	o	58.0216	12.7985	Kullings-Skövde, Vårgårda kommun	SE
+Östergården	o	58.0253	13.2740	Eriksberg, Herrljunga kommun	SE
+Östergården	o	58.0266	13.4563	Brismene, Falköpings kommun	SE
+Östergården	o	58.0269	13.0100	Jällby, Herrljunga kommun	SE
+Östergården	o	58.0402	14.6274	Adelöv, Tranås kommun	SE
+Östergården	o	58.0573	15.7853	Hägerstad, Kinda kommun	SE
+Östergården	o	58.0608	12.7722	Kullings-Skövde, Vårgårda kommun	SE
+Östergården	o	58.0637	12.9294	Remmene, Herrljunga kommun	SE
+Östergården	o	58.0638	15.6784	Västra Eneby, Kinda kommun	SE
+Östergården	o	58.0654	15.2396	Malexander, Boxholms kommun	SE
+Östergården	o	58.0687	13.5346	Kinneved, Falköpings kommun	SE
+Östergården	o	58.0692	13.0077	Tarsled, Herrljunga kommun	SE
+Östergården	o	58.0698	12.9063	Bråttensby, Herrljunga kommun	SE
+Östergården	o	58.0709	13.9182	Härja, Tidaholms kommun	SE
+Östergården	o	58.0715	12.2111	Ale-Skövde, Lilla Edets kommun	SE
+Östergården	o	58.0814	15.3992	Ulrika, Linköpings kommun	SE
+Östergården	o	58.0870	12.8209	Södra Härene, Vårgårda kommun	SE
+Östergården	o	58.0877	14.7023	Adelöv, Tranås kommun	SE
+Östergården	o	58.0926	14.3923	Visingsö, Jönköpings kommun	SE
+Östergården	o	58.0935	12.9175	Eggvena, Herrljunga kommun	SE
+Östergården	o	58.0963	12.9484	Fölene, Herrljunga kommun	SE
+Östergården	o	58.0992	12.7966	Södra Härene, Vårgårda kommun	SE
+Östergården	o	58.0993	13.3185	Floby, Falköpings kommun	SE
+Östergården	o	58.1086	14.8424	Trehörna, Ödeshögs kommun	SE
+Östergården	o	58.1154	13.6263	Slöta, Falköpings kommun	SE
+Östergården	o	58.1220	12.7883	Fåglum, Essunga kommun	SE
+Östergården	o	58.1288	12.9258	Västerbitterna, Vara kommun	SE
+Östergården	o	58.1293	13.3164	Floby, Falköpings kommun	SE
+Östergården	o	58.1322	12.9857	Västerbitterna, Vara kommun	SE
+Östergården	o	58.1326	12.8794	Lekåsa, Essunga kommun	SE
+Östergården	o	58.1401	14.2150	Södra Fågelås, Hjo kommun	SE
+Östergården	o	58.1429	13.3562	Sörby, Falköpings kommun	SE
+Östergården	o	58.1438	14.7483	Stora Åby, Ödeshögs kommun	SE
+Östergården	o	58.1449	12.6554	Stora Mellby, Alingsås kommun	SE
+Östergården	o	58.1488	15.7515	Tjärstad, Kinda kommun	SE
+Östergården	o	58.1524	14.2030	Södra Fågelås, Hjo kommun	SE
+Östergården	o	58.1692	16.7276	Gryt, Valdemarsviks kommun	SE
+Östergården	o	58.1743	13.5064	Marka, Falköpings kommun	SE
+Östergården	o	58.1748	15.2022	Åsbo, Boxholms kommun	SE
+Östergården	o	58.1752	12.3219	Upphärad, Trollhättan kommun	SE
+Östergården	o	58.1791	15.7278	Tjärstad, Kinda kommun	SE
+Östergården	o	58.1797	12.2681	Rommele, Trollhättan kommun	SE
+Östergården	o	58.1817	15.3933	Ulrika, Linköpings kommun	SE
+Östergården	o	58.1821	13.0999	Larv, Vara kommun	SE
+Östergården	o	58.1834	13.4145	Gökhem, Falköpings kommun	SE
+Östergården	o	58.1886	12.2067	Fors, Trollhättan kommun	SE
+Östergården	o	58.2043	15.8877	Åtvid, Åtvidabergs kommun	SE
+Östergården	o	58.2093	16.1717	Gärdserum, Åtvidabergs kommun	SE
+Östergården	o	58.2216	14.6288	Ödeshög, Ödeshögs kommun	SE
+Östergården	o	58.2222	16.6656	Gryt, Valdemarsviks kommun	SE
+Östergården	o	58.2231	15.9876	Åtvid, Åtvidabergs kommun	SE
+Östergården	o	58.2370	16.2343	Yxnerum, Åtvidabergs kommun	SE
+Östergården	o	58.2422	12.9460	Naum, Vara kommun	SE
+Östergården	o	58.2458	15.5160	Nykil, Linköpings kommun	SE
+Östergården	o	58.2505	12.8569	Södra Kedum, Vara kommun	SE
+Östergården	o	58.2568	16.1373	Yxnerum, Åtvidabergs kommun	SE
+Östergården	o	58.2581	14.8009	Rök, Ödeshögs kommun	SE
+Östergården	o	58.2581	14.9567	Rinna, Boxholms kommun	SE
+Östergården	o	58.2624	15.6301	Vårdnäs, Linköpings kommun	SE
+Östergården	o	58.2625	13.7278	Borgunda, Falköpings kommun	SE
+Östergården	o	58.2657	15.4414	Gammalkil, Linköpings kommun	SE
+Östergården	o	58.2736	15.4995	Nykil, Linköpings kommun	SE
+Östergården	o	58.2749	12.5422	Norra Björke, Trollhättan kommun	SE
+Östergården	o	58.2815	14.8921	Väderstad, Mjölby kommun	SE
+Östergården	o	58.2819	14.6641	Västra Tollstad, Ödeshögs kommun	SE
+Östergården	o	58.2850	12.4490	Väne-Åsaka, Trollhättan kommun	SE
+Östergården	o	58.2881	14.9771	Rinna, Boxholms kommun	SE
+Östergården	o	58.2961	14.9546	Rinna, Boxholms kommun	SE
+Östergården	o	58.3017	16.0975	Björsäter, Åtvidabergs kommun	SE
+Östergården	o	58.3076	15.0196	Hogstad, Mjölby kommun	SE
+Östergården	o	58.3100	14.9607	Väderstad, Mjölby kommun	SE
+Östergården	o	58.3244	15.3982	Gammalkil, Linköpings kommun	SE
+Östergården	o	58.3259	14.8766	Kumla, Mjölby kommun	SE
+Östergården	o	58.3263	15.0818	Högby, Mjölby kommun	SE
+Östergården	o	58.3264	15.0369	Hogstad, Mjölby kommun	SE
+Östergården	o	58.3269	15.2010	Mjölby kommun	SE
+Östergården	o	58.3335	15.3054	Östra Tollstad, Mjölby kommun	SE
+Östergården	o	58.3339	15.1045	Mjölby kommun	SE
+Östergården	o	58.3347	15.3578	Östra Tollstad, Mjölby kommun	SE
+Östergården	o	58.3369	16.0652	Björsäter, Åtvidabergs kommun	SE
+Östergården	o	58.3372	12.9566	Levene, Vara kommun	SE
+Östergården	o	58.3480	15.0800	Högby, Mjölby kommun	SE
+Östergården	o	58.3524	12.9404	Levene, Vara kommun	SE
+Östergården	o	58.3557	15.2607	Veta, Mjölby kommun	SE
+Östergården	o	58.3678	15.2326	Herrberga, Mjölby kommun	SE
+Östergården	o	58.3698	15.1412	Högby, Mjölby kommun	SE
+Östergården	o	58.3718	15.2694	Veta, Mjölby kommun	SE
+Östergården	o	58.3743	12.6304	Sal, Grästorps kommun	SE
+Östergården	o	58.3773	14.8906	Hov, Vadstena kommun	SE
+Östergården	o	58.3790	15.8363	Bankekind, Linköpings kommun	SE
+Östergården	o	58.3800	12.7897	Håle, Grästorps kommun	SE
+Östergården	o	58.3835	15.0461	Skänninge, Mjölby kommun	SE
+Östergården	o	58.3856	16.8203	Sankt Anna, Söderköpings kommun	SE
+Östergården	o	58.3863	14.9997	Bjälbo, Mjölby kommun	SE
+Östergården	o	58.3971	15.1267	Allhelgona, Mjölby kommun	SE
+Östergården	o	58.3996	13.9175	Forsby, Skövde kommun	SE
+Östergården	o	58.4006	14.9218	Hov, Vadstena kommun	SE
+Östergården	o	58.4029	13.9732	Sventorp, Skövde kommun	SE
+Östergården	o	58.4041	15.2317	Normlösa, Mjölby kommun	SE
+Östergården	o	58.4079	14.7935	Herrestad, Vadstena kommun	SE
+Östergården	o	58.4091	14.8197	Herrestad, Vadstena kommun	SE
+Östergården	o	58.4163	15.8398	Askeby, Linköpings kommun	SE
+Östergården	o	58.4208	13.4894	Skånings-Åsaka, Skara kommun	SE
+Östergården	o	58.4222	15.9307	Örtomta, Linköpings kommun	SE
+Östergården	o	58.4240	15.2559	Normlösa, Mjölby kommun	SE
+Östergården	o	58.4260	15.4043	Västerlösa, Linköpings kommun	SE
+Östergården	o	58.4290	15.8755	Askeby, Linköpings kommun	SE
+Östergården	o	58.4292	15.6413	Linköping, Linköpings kommun	SE
+Östergården	o	58.4393	16.5627	Skällvik, Söderköpings kommun	SE
+Östergården	o	58.4401	15.3911	Björkeberg, Linköpings kommun	SE
+Östergården	o	58.4402	14.2469	Tibro kommun	SE
+Östergården	o	58.4431	15.0046	Fivelstad, Motala kommun	SE
+Östergården	o	58.4445	15.2844	Älvestad, Motala kommun	SE
+Östergården	o	58.4459	13.0699	Kållands-Åsaka, Lidköpings kommun	SE
+Östergården	o	58.4492	15.5288	Kaga, Linköpings kommun	SE
+Östergården	o	58.4502	16.7004	Rönö, Norrköpings kommun	SE
+Östergården	o	58.4521	12.3274	Frändefors, Vänersborgs kommun	SE
+Östergården	o	58.4538	15.2656	Älvestad, Motala kommun	SE
+Östergården	o	58.4621	15.3340	Älvestad, Motala kommun	SE
+Östergården	o	58.4632	15.4353	Flistad, Linköpings kommun	SE
+Östergården	o	58.4662	15.9418	Gistad, Linköpings kommun	SE
+Östergården	o	58.4783	15.0853	Västra Stenby, Motala kommun	SE
+Östergården	o	58.4786	15.0457	Västra Stenby, Motala kommun	SE
+Östergården	o	58.4844	15.0006	Västra Stenby, Motala kommun	SE
+Östergården	o	58.4856	13.1124	Råda, Lidköpings kommun	SE
+Östergården	o	58.4948	15.4265	Flistad, Linköpings kommun	SE
+Östergården	o	58.5152	15.0896	Motala kommun	SE
+Östergården	o	58.5168	16.4599	Kuddby, Norrköpings kommun	SE
+Östergården	o	58.5175	13.9809	Väring, Skövde kommun	SE
+Östergården	o	58.5240	15.1167	Ask, Motala kommun	SE
+Östergården	o	58.5242	16.3948	Tåby, Norrköpings kommun	SE
+Östergården	o	58.5247	16.5845	Häradshammar, Norrköpings kommun	SE
+Östergården	o	58.5326	16.4157	Kuddby, Norrköpings kommun	SE
+Östergården	o	58.5496	16.5358	Östra Stenby, Norrköpings kommun	SE
+Östergården	o	58.5498	11.4619	Kville, Tanums kommun	SE
+Östergården	o	58.5544	16.4115	Konungsund, Norrköpings kommun	SE
+Östergården	o	58.5664	14.0183	Götlunda, Skövde kommun	SE
+Östergården	o	58.5697	15.0781	Motala kommun	SE
+Östergården	o	58.5709	11.6915	Hede, Munkedals kommun	SE
+Östergården	o	58.5759	14.9727	Motala kommun	SE
+Östergården	o	58.5814	15.8022	Vånga, Norrköpings kommun	SE
+Östergården	o	58.5820	15.9408	Kullerstad, Norrköpings kommun	SE
+Östergården	o	58.5846	15.1601	Kristberg, Motala kommun	SE
+Östergården	o	58.5860	15.2082	Kristberg, Motala kommun	SE
+Östergården	o	58.5871	14.4873	Undenäs, Karlsborgs kommun	SE
+Östergården	o	58.5884	11.3575	Kville, Tanums kommun	SE
+Östergården	o	58.5954	11.4410	Kville, Tanums kommun	SE
+Östergården	o	58.5994	16.3024	Dagsberg, Norrköpings kommun	SE
+Östergården	o	58.6046	15.0881	Motala kommun	SE
+Östergården	o	58.6090	13.9863	Hjälstad, Töreboda kommun	SE
+Östergården	o	58.6167	13.8760	Ekby, Mariestads kommun	SE
+Östergården	o	58.6404	13.9098	Utby, Mariestads kommun	SE
+Östergården	o	58.6525	14.1130	Fägre, Töreboda kommun	SE
+Östergården	o	58.6525	17.0071	Tunaberg, Nyköpings kommun	SE
+Östergården	o	58.6684	13.8682	Ullervad, Mariestads kommun	SE
+Östergården	o	58.6735	12.4899	Järn, Melleruds kommun	SE
+Östergården	o	58.6792	15.0747	Västra Ny, Motala kommun	SE
+Östergården	o	58.6804	16.9348	Bergshammar, Nyköpings kommun	SE
+Östergården	o	58.6829	11.3699	Tanum, Tanums kommun	SE
+Östergården	o	58.6895	15.2006	Godegård, Motala kommun	SE
+Östergården	o	58.7054	16.9660	Nikolai, Nyköpings kommun	SE
+Östergården	o	58.7062	11.3530	Tanum, Tanums kommun	SE
+Östergården	o	58.7198	15.6549	Hällestad, Finspångs kommun	SE
+Östergården	o	58.7248	14.1667	Töreboda kommun	SE
+Östergården	o	58.7314	17.1467	Svärta, Nyköpings kommun	SE
+Östergården	o	58.7366	16.7404	Lunda, Nyköpings kommun	SE
+Östergården	o	58.7394	16.8800	Tuna, Nyköpings kommun	SE
+Östergården	o	58.7407	15.8811	Risinge, Finspångs kommun	SE
+Östergården	o	58.7418	16.7907	Lunda, Nyköpings kommun	SE
+Östergården	o	58.7432	11.7974	Krokstad, Munkedals kommun	SE
+Östergården	o	58.7457	14.1682	Fredsberg, Töreboda kommun	SE
+Östergården	o	58.7585	11.2737	Tanum, Tanums kommun	SE
+Östergården	o	58.8184	14.0922	Lyrestad, Mariestads kommun	SE
+Östergården	o	58.8275	16.5173	Björkvik, Katrineholms kommun	SE
+Östergården	o	58.8279	14.0401	Lyrestad, Mariestads kommun	SE
+Östergården	o	58.8492	14.1194	Lyrestad, Mariestads kommun	SE
+Östergården	o	58.8799	16.1209	Skedevi, Finspångs kommun	SE
+Östergården	o	58.8968	17.1128	Spelvik, Nyköpings kommun	SE
+Östergården	o	58.9083	17.0951	Spelvik, Nyköpings kommun	SE
+Östergården	o	58.9105	11.3723	Skee, Strömstads kommun	SE
+Östergården	o	58.9119	17.0041	Lid, Nyköpings kommun	SE
+Östergården	o	58.9243	17.0653	Ludgo, Nyköpings kommun	SE
+Östergården	o	58.9376	14.8928	Snavlunda, Askersunds kommun	SE
+Östergården	o	58.9425	15.8723	Skedevi, Finspångs kommun	SE
+Östergården	o	58.9637	16.6356	Blacksta, Flens kommun	SE
+Östergården	o	58.9809	15.8011	Skedevi, Finspångs kommun	SE
+Östergården	o	58.9969	15.7835	Västra Vingåker, Vingåkers kommun	SE
+Östergården	o	58.9989	14.0918	Amnehärad, Gullspångs kommun	SE
+Östergården	o	59.0142	15.9837	Västra Vingåker, Vingåkers kommun	SE
+Östergården	o	59.0445	14.9244	Viby, Hallsbergs kommun	SE
+Östergården	o	59.0986	18.1228	Västerhaninge, Haninge kommun	SE
+Östergården	o	59.1042	17.2715	Kattnäs, Gnesta kommun	SE
+Östergården	o	59.1101	14.0432	Visnums-Kil, Kristinehamns kommun	SE
+Östergården	o	59.1122	15.0233	Hardemo, Kumla kommun	SE
+Östergården	o	59.1515	18.2520	Österhaninge, Haninge kommun	SE
+Östergården	o	59.1530	12.7625	Tveta, Säffle kommun	SE
+Östergården	o	59.1612	16.1270	Julita, Katrineholms kommun	SE
+Östergården	o	59.1789	16.6869	Dunker, Flens kommun	SE
+Östergården	o	59.1796	15.0746	Täby, Örebro kommun	SE
+Östergården	o	59.2033	14.7662	Kvistbro, Lekebergs kommun	SE
+Östergården	o	59.2495	15.7673	Götlunda, Arboga kommun	SE
+Östergården	o	59.2500	14.8268	Hidinge, Lekebergs kommun	SE
+Östergården	o	59.2689	16.6666	Ärla, Eskilstuna kommun	SE
+Östergården	o	59.2845	17.3912	Överenhörna, Södertälje kommun	SE
+Östergården	o	59.3075	16.5388	Stenkvista, Eskilstuna kommun	SE
+Östergården	o	59.3185	16.3722	Gillberga, Eskilstuna kommun	SE
+Östergården	o	59.3219	16.3136	Gillberga, Eskilstuna kommun	SE
+Östergården	o	59.4091	17.7114	Hilleshög, Ekerö kommun	SE
+Östergården	o	59.4354	14.5661	Karlskoga kommun	SE
+Östergården	o	59.4595	14.5101	Karlskoga kommun	SE
+Östergården	o	59.5184	18.6399	Ljusterö, Österåkers kommun	SE
+Östergården	o	59.5778	16.2708	Hallstahammar, Hallstahammars kommun	SE
+Östergården	o	59.5835	15.8753	Kolsva, Köpings kommun	SE
+Östergården	o	59.5847	15.5180	Fellingsbro, Lindesbergs kommun	SE
+Östergården	o	59.5987	16.7087	Irsta, Västerås kommun	SE
+Östergården	o	59.6207	16.0212	Odensvi, Köpings kommun	SE
+Östergården	o	59.6301	13.7351	Nyed, Karlstads kommun	SE
+Östergården	o	59.6363	18.5234	Riala, Norrtälje kommun	SE
+Östergården	o	59.6409	15.9175	Odensvi, Köpings kommun	SE
+Östergården	o	59.6635	18.2518	Kårsta, Vallentuna kommun	SE
+Östergården	o	59.6650	19.1840	Rådmansö, Norrtälje kommun	SE
+Östergården	o	59.6703	17.4286	Hjälsta, Enköpings kommun	SE
+Östergården	o	59.6891	15.9429	Gunnilbo, Skinnskattebergs kommun	SE
+Östergården	o	59.7040	18.1221	Skepptuna, Sigtuna kommun	SE
+Östergården	o	59.7070	18.8437	Frötuna, Norrtälje kommun	SE
+Östergården	o	59.7108	18.9961	Rådmansö, Norrtälje kommun	SE
+Östergården	o	59.7240	18.5335	Husby-Sjuhundra, Norrtälje kommun	SE
+Östergården	o	59.7384	18.5494	Husby-Sjuhundra, Norrtälje kommun	SE
+Östergården	o	59.7550	15.3126	Ramsberg, Lindesbergs kommun	SE
+Östergården	o	59.7640	15.7037	Skinnskatteberg, Skinnskattebergs kommun	SE
+Östergården	o	59.7871	18.6706	Estuna, Norrtälje kommun	SE
+Östergården	o	59.8028	15.8553	Gunnilbo, Skinnskattebergs kommun	SE
+Östergården	o	59.8432	18.8626	Roslags-Bro, Norrtälje kommun	SE
+Östergården	o	59.8481	19.0151	Björkö-Arholma, Norrtälje kommun	SE
+Östergården	o	59.9482	18.8671	Väddö, Norrtälje kommun	SE
+Östergården	o	60.0765	16.6508	Möklinta, Sala kommun	SE
+Östergården	o	60.0771	18.7765	Väddö, Norrtälje kommun	SE
+Östergården	o	60.1048	18.2465	Ekeby, Östhammars kommun	SE
+Östergården	o	60.1301	18.7792	Singö, Norrtälje kommun	SE
+Östergården	o	60.1724	18.2303	Hökhuvud, Östhammars kommun	SE
+Östergården	o	60.2214	18.1856	Hökhuvud, Östhammars kommun	SE
+Östergården	o	60.2640	18.1923	Valö, Östhammars kommun	SE
+Östergården	o	60.3595	12.8598	Östmark, Torsby kommun	SE
+Östergården	o	60.4741	18.4259	Gräsö, Östhammars kommun	SE
+Östergården	o	61.0955	16.7082	Skog, Söderhamns kommun	SE
+Östergården	o	61.2104	16.5159	Hanebo, Bollnäs kommun	SE
+Östergården	o	61.2715	16.9952	Söderala, Söderhamns kommun	SE
+Östergården	o	61.2753	16.9672	Söderala, Söderhamns kommun	SE
+Östergården	o	61.2844	16.7580	Mo, Söderhamns kommun	SE
+Östergården	o	61.2903	16.5174	Hanebo, Bollnäs kommun	SE
+Östergården	o	61.3291	16.7708	Mo, Söderhamns kommun	SE
+Östergården	o	61.3696	16.6033	Rengsjö, Bollnäs kommun	SE
+Östergården	o	61.3728	16.8927	Trönö, Söderhamns kommun	SE
+Östergården	o	61.4044	16.8224	Trönö, Söderhamns kommun	SE
+Östergården	o	61.4076	16.5491	Bollnäs kommun	SE
+Östergården	o	61.4555	16.4308	Arbrå, Bollnäs kommun	SE
+Östergården	o	61.5548	16.8060	Enånger, Hudiksvalls kommun	SE
+Östergården	o	61.5710	16.5113	Arbrå, Bollnäs kommun	SE
+Östergården	o	61.5779	16.4072	Arbrå, Bollnäs kommun	SE
+Östergården	o	62.1548	16.9355	Hassela, Nordanstigs kommun	SE
+Östergården	o	66.1367	22.1477	Råneå, Luleå kommun	SE
+Östergårds	o	60.3821	16.8382	Hedesunda, Gävle kommun	SE
+Östergårds	o	60.3925	16.8722	Hedesunda, Gävle kommun	SE
+Östergårds	o	60.6451	17.0304	Valbo, Gävle kommun	SE
+Östergårds	o	61.3862	15.9500	Ovanåker, Ovanåkers kommun	SE
+Östergöl	o	56.5879	15.3351	Älmeboda, Tingsryds kommun	SE
+Övre Östergård	o	58.7607	11.2691	Tanum, Tanums kommun	SE
+Övre Östergården	o	58.4679	14.9807	Hagebyhöga, Vadstena kommun	SE
+Östergård	o	59.9466	22.7202	Åboland-Turunmaa, Egentliga Finland	FI
+Østergårde	o	55.9253	10.1605	Odder Kommune, Mittjylland	DK
+Østergårde	o	56.7067	10.0692	Mariagerfjord Kommune, Nordjylland	DK
+Østergårde	o	56.9006	10.1473	Ålborg Kommune, Nordjylland	DK
+Österglo	v	57.5982	16.7191	Västrum, Västerviks kommun	SE
+Österglo	v	58.1673	16.6734	Gryt, Valdemarsviks kommun	SE
+Österglo	v	58.3747	16.8513	Sankt Anna, Söderköpings kommun	SE
+Österglo	v	59.1531	18.4700	Dalarö, Haninge kommun	SE
+Östergårdshamnen	v	60.1240	18.7801	Singö, Norrtälje kommun	SE
+Östergårdsviken	v	57.9758	14.5891	Vireda, Aneby kommun	SE
+Östergårdsviken	v	59.0543	15.9935	Västra Vingåker, Vingåkers kommun	SE
+Östergårdsviken	v	59.7506	18.8669	Frötuna, Norrtälje kommun	SE
+Östergårdsviken	v	61.8410	15.0170	Los, Ljusdals kommun	SE

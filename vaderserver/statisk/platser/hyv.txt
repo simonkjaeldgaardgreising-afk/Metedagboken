@@ -1,0 +1,88 @@
+Hyvinge	T	60.6333	24.8667	Nyland	FI	43515
+Hyvelbäcken	a	57.1367	12.8576	Gällared, Falkenbergs kommun	SE
+Hyvelbäcken	a	57.3650	13.4028	Sjötofta, Tranemo kommun	SE
+Hyvelbäcken	a	57.4621	12.9774	Redslared, Svenljunga kommun	SE
+Hyvelträsket	s	64.2946	18.2928	Fredrika, Åsele kommun	SE
+Hyvelträsket	s	64.2968	18.3260	Fredrika, Lycksele kommun	SE
+Hyvlabäcken	a	57.0511	13.6134	Ås, Gislaveds kommun	SE
+Hyvlabäcken	a	57.4019	13.2380	Ambjörnarp, Tranemo kommun	SE
+Hyvlabäcken	a	57.6580	14.4276	Forserum, Nässjö kommun	SE
+Hyvatnet	s	61.5929	5.8073	Sunnfjord, Vestland fylke	NO
+Hyvelänoja	a	60.3980	23.9325	Helsinki sub-region, Nyland	FI
+Hyvikkälänjoki	a	60.8711	24.5567	Hämeenlinna, Egentliga Tavastland	FI
+Hyvikkälänjärvi	s	61.1420	24.5879	Hämeenlinna, Egentliga Tavastland	FI
+Hyvikkää	s	60.9758	28.1700	Lappeenranta, Södra Karelen	FI
+Hyvikäs	s	61.1078	26.5088	Kouvola, Kymmenedalen	FI
+Hyvä-Paavila	s	63.4565	30.4573	Pielisen Karjala, Norra Karelen	FI
+Hyvä-Valkeainen	s	65.9219	28.0845	Itä-Lappi, Lappland	FI
+Hyvä-Valkee	s	60.9205	24.8814	Egentliga Tavastland	FI
+Hyväjoki	a	62.1312	27.4089	Pieksämäki, Södra Savolax	FI
+Hyväjoki	a	65.3265	29.0698	Kehys-Kainuu, Kajanaland	FI
+Hyväjoki	a	65.9335	28.5719	Koillismaa, Norra Österbotten	FI
+Hyväjoki	a	66.0419	27.4839	Itä-Lappi, Lappland	FI
+Hyväjärvi	s	62.1660	27.3665	Pieksämäki, Södra Savolax	FI
+Hyväjärvi	s	62.4247	27.7929	Varkaus, Landskapet Norra Savolax	FI
+Hyväjärvi	s	65.3256	29.1009	Kajanaland	FI
+Hyväjärvi	s	65.8823	28.6327	Koillismaa, Norra Österbotten	FI
+Hyväjärvi	s	66.0558	27.5689	Itä-Lappi, Lappland	FI
+Hyväkalainen	s	64.3173	29.0185	Kehys-Kainuu, Kajanaland	FI
+Hyväkalaisenlampi	s	64.3637	29.0938	Kehys-Kainuu, Kajanaland	FI
+Hyvälammi	s	60.7711	24.5191	Hämeenlinna, Egentliga Tavastland	FI
+Hyvälampi	s	61.3701	26.6056	Mikkeli, Södra Savolax	FI
+Hyvälampi	s	63.4659	30.4268	Pielisen Karjala, Norra Karelen	FI
+Hyvälampi	s	65.6787	29.5701	Koillismaa, Norra Österbotten	FI
+Hyvälampi	s	65.9060	28.5896	Koillismaa, Norra Österbotten	FI
+Hyvälänkoski	a	61.0784	24.6492	Hämeenlinna, Egentliga Tavastland	FI
+Hyvänlamminpuro	a	65.6823	29.5922	Koillismaa, Norra Österbotten	FI
+Hyvänlehdonlampi	s	64.1792	29.9666	Kehys-Kainuu, Kajanaland	FI
+Hyvänleivänoja	a	65.7305	27.5044	Oulunkaari, Norra Österbotten	FI
+Hyvänmurronlampi	s	64.5902	29.9916	Kehys-Kainuu, Kajanaland	FI
+Hyvänmännikönjärvi	s	67.5549	24.6243	Tunturi-Lappi, Lappland	FI
+Hyvänmännikönoja	a	67.5621	24.6779	Tunturi-Lappi, Lappland	FI
+Hyvänojanlampi	s	65.4532	29.4780	Kehys-Kainuu, Kajanaland	FI
+Hyvänvuotisenlampi	s	65.1304	29.4567	Kehys-Kainuu, Kajanaland	FI
+Hyväoja	a	63.7840	24.7362	Ylivieska, Norra Österbotten	FI
+Hyväoja	a	65.4506	29.4970	Kehys-Kainuu, Kajanaland	FI
+Hyväpuro	a	65.1342	28.3469	Kehys-Kainuu, Kajanaland	FI
+Hyvärisenlampi	s	62.1624	24.4538	Ylä-Pirkanmaa, Birkaland	FI
+Hyvärisenlampi	s	64.4129	29.9359	Kehys-Kainuu, Kajanaland	FI
+Hyväsalmi	s	62.2167	28.7667	Södra Savolax	FI
+Hyvätjärvet	s	65.4258	28.7974	Kajanaland	FI
+Hyvölänjärvi	s	61.6618	28.2939	Mikkeli, Södra Savolax	FI
+Hyvölänlampi	s	61.7881	27.8350	Pieksämäki, Södra Savolax	FI
+Hyvölänpuro	a	63.2745	28.3749	Kuopio, Landskapet Norra Savolax	FI
+Hyvösenlampi	s	64.1525	29.6568	Kehys-Kainuu, Kajanaland	FI
+Hyvösenlampi	s	64.8575	27.9611	Kehys-Kainuu, Kajanaland	FI
+Hyvösenpuro	a	64.1655	29.6285	Kehys-Kainuu, Kajanaland	FI
+Hyvena	o	59.3850	16.9039	Vansö, Strängnäs kommun	SE
+Hyvena	o	59.4388	16.6777	Jäder, Eskilstuna kommun	SE
+Hyvlartorpet	o	60.0513	16.7650	Enåker, Heby kommun	SE
+Hyvlinge	o	59.7469	17.0697	Torstuna, Enköpings kommun	SE
+Hyvägen	o	60.5635	13.2056	Dalby, Torsby kommun	SE
+Hjulböle	o	61.5278	21.8146	Pori, Satakunta	FI		Hyvelä
+Hjulböleviken	o	61.5146	21.7999	Pori, Satakunta	FI		Hyvelänviiki
+Hyvelä	o	60.3905	23.9467	Helsinki sub-region, Nyland	FI
+Hyvikkälä	o	60.8810	24.5183	Hämeenlinna, Egentliga Tavastland	FI
+Hyvikkälä	o	61.1000	24.6167	Hämeenlinna, Egentliga Tavastland	FI
+Hyvilemp	o	60.2983	22.2033	Åboland-Turunmaa, Egentliga Finland	FI
+Hyvinge	o	60.6320	24.8606	Helsinki sub-region, Nyland	FI		Hyvinkää
+Hyvinkäänkylä	o	60.6018	24.8197	Helsinki sub-region, Nyland	FI
+Hyviänniemi	o	62.1199	27.9795	Varkaus, Landskapet Norra Savolax	FI
+Hyväluoma	o	63.4251	23.9643	Kaustinen, Mellersta Österbotten	FI
+Hyvämäki	o	60.5583	24.7752	Helsinki sub-region, Nyland	FI
+Hyväneula	o	60.9973	25.1762	Lahti, Päijänne-Tavastland	FI
+Hyväniemi	o	61.5307	26.5064	Mikkeli, Södra Savolax	FI
+Hyväniemi	o	66.0748	28.4607	Itä-Lappi, Lappland	FI
+Hyväri	o	65.7167	27.3500	Oulunkaari, Norra Österbotten	FI
+Hyvärilä	o	61.0991	27.9273	Lappeenranta, Södra Karelen	FI
+Hyvärilä	o	64.2738	25.6928	Haapavesi-Siikalatva, Norra Österbotten	FI
+Hyvärilänniemi	o	62.6623	27.6338	Varkaus, Landskapet Norra Savolax	FI
+Hyvärinmäki	o	60.9845	28.6692	Lappeenranta, Södra Karelen	FI
+Hyvättilä	o	61.0621	28.5101	Lappeenranta, Södra Karelen	FI
+Hyvölä	o	62.9139	26.7257	Sisä-Savo, Landskapet Norra Savolax	FI
+Hyvölänkylä	o	63.2333	28.3833	Kuopio, Landskapet Norra Savolax	FI
+Hyvölänkylä	o	64.1215	28.2151	Kajaani, Kajanaland	FI
+Hyvölänmäki	o	62.4368	28.2990	Joensuu, Norra Karelen	FI
+Hyvölänniemi	o	62.2557	29.2913	Savonlinna, Södra Savolax	FI
+Hyvölänranta	o	64.2610	26.3312	Haapavesi-Siikalatva, Norra Österbotten	FI
+Hyvönmäki	o	61.9342	29.9442	Keski-Karjala, Norra Karelen	FI

@@ -1,0 +1,42 @@
+Damville	T	48.8693	1.0746	Normandie	FR	2154
+Damvix	T	46.3152	-0.7343	Pays de la Loire	FR	755
+Damvillers	T	49.3437	5.4011	Grand Est	FR	701
+Damvann	s	59.6036	9.8379	Kongsberg, Buskerud	NO
+Damvann	s	59.6152	10.3594	Drammen, Buskerud	NO
+Damvanna	s	59.5762	9.8676	Kongsberg, Buskerud	NO
+Damvannet	s	59.8231	10.1424	Lier, Buskerud	NO
+Damvassbekken	a	62.9962	8.7361	Surnadal, Møre og Romsdal	NO
+Damvassbekken	a	63.1361	10.2069	Melhus, Trøndelag fylke	NO
+Damvassbekken	a	63.1752	10.3635	Melhus, Trøndelag fylke	NO
+Damvassbekken	a	63.3071	9.4106	Trøndelag fylke	NO
+Damvassbekken	a	69.2585	18.8703	Balsfjord, Troms fylke	NO
+Damvatn	s	59.6485	11.6478	Marker, Østfold fylke	NO
+Damvatn	s	59.7160	9.1507	Notodden, Telemark fylke	NO
+Damvatnet	s	59.2260	9.9965	Larvik, Vestfold fylke	NO
+Damvatnet	s	59.8674	9.5502	Flesberg, Buskerud	NO
+Damvatnet	s	59.9071	10.3637	Lier, Buskerud	NO
+Damvatnet	s	62.7890	8.5478	Sunndal, Møre og Romsdal	NO
+Damvatnet	s	62.9972	9.4822	Rindal, Trøndelag fylke	NO
+Damvatnet	s	63.0019	8.7494	Surnadal, Møre og Romsdal	NO
+Damvatnet	s	63.0975	10.0756	Melhus, Trøndelag fylke	NO
+Damvatnet	s	63.3091	9.3694	Orkland, Trøndelag fylke	NO
+Damvatnet	s	63.3436	8.5906	Aure, Møre og Romsdal	NO
+Damvatnet	s	63.4370	10.2133	Trondheim, Trøndelag fylke	NO
+Damvatnet	s	63.4609	9.2470	Hitra, Trøndelag fylke	NO
+Damvatnet	s	63.7030	10.0144	Indre Fosen, Trøndelag fylke	NO
+Damvatnet	s	63.7762	10.1340	Indre Fosen, Trøndelag fylke	NO
+Damvatnet	s	63.8537	10.6661	Steinkjer, Trøndelag fylke	NO
+Damvatnet	s	67.0829	15.1196	Bodø, Nordland fylke	NO
+Damvatnet	s	68.2401	14.4327	Vågan, Nordland fylke	NO
+Damvatnet	s	69.2073	18.5399	Målselv, Troms fylke	NO
+Damvatnet	s	69.7774	30.2187	Sør-Varanger, Finnmark fylke	NO
+Damvatnet	s	69.8370	19.0431	Tromsø, Troms fylke	NO
+Damvatnet,in	s	63.6983	8.6800	Frøya, Trøndelag fylke	NO
+Damvatnet,l	s	63.0747	9.9259	Orkland, Trøndelag fylke	NO
+Damvatnet,l	s	63.1660	10.3661	Melhus, Trøndelag fylke	NO
+Damvatnet,store	s	63.0787	9.9253	Orkland, Trøndelag fylke	NO
+Damvatnet,store	s	63.1556	10.3654	Melhus, Trøndelag fylke	NO
+Damvatnet,store	s	63.5140	8.8026	Hitra, Trøndelag fylke	NO
+Nedre Damvatn	s	69.2568	18.8720	Balsfjord, Troms fylke	NO
+Øvre Damvatn	s	69.2535	18.8427	Balsfjord, Troms fylke	NO
+Øvre Damvatn	s	69.7449	30.1457	Sør-Varanger, Finnmark fylke	NO

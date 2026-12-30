@@ -1,0 +1,533 @@
+Jordbro	T	59.1431	18.1324	Haninge kommun	SE	10757
+Jörlanda	T	57.9849	11.8261	Stenungsunds kommun	SE	1465
+Jörn	T	65.0609	20.0446	Skellefteå kommun	SE	777
+Jorhat	T	26.7575	94.2031	Assam	IN	126736
+Jora	T	26.3421	77.8092	Madhya Pradesh	IN	42153
+Jordan	T	22.3054	114.1700	Yau Tsim Mong District	HK	41537
+Jora Khurd	T	26.4893	77.9758	Madhya Pradesh	IN	32087
+Jordaan	T	52.3744	4.8806	Nordholland	NL	19485
+Corat	T	40.5718	49.7051	Sumqayit	AZ	18500	Jorat
+Jorf	T	31.4944	-4.4060	Drâa-Tafilalet	MA	13433
+Jork	T	53.5320	9.6808	Niedersachsen	DE	12014
+Jordânia	T	-15.9003	-40.1781	Minas Gerais	BR	10304
+Jorge Jiménez Cantú	T	19.3097	-98.8467	Mexiko	MX	9475
+Jordão	T	-9.4342	-71.8839	Acre	BR	9222
+Jorethang	T	27.1070	88.3233	Sikkim	IN	9009
+Jordan	T	10.6584	122.5963	Västra Visayas	PH	8255
+Jørpeland	T	59.0225	6.0408	Rogaland fylke	NO	7230
+Jordan	T	44.6669	-93.6269	Minnesota	US	6076
+Jordanstown	T	54.6833	-5.9000	Nordirland	GB	5494
+Jordanów	T	49.6493	19.8298	Lillpolens vojvodskap	PL	5194
+Jordan Springs	T	-33.7214	150.7287	New South Wales	AU	5111
+Jorois	T	62.1782	27.8316	Landskapet Norra Savolax	FI	4543	Joroinen
+Jorada	T	20.9174	85.1227	Odisha	IN	4428
+Jorochito	T	-18.0561	-63.4279	Santa Cruz	BO	4013
+Joroan	T	13.4885	123.6189	Bikolregionen	PH	2596
+Jorobas	T	19.8239	-99.2483	Mexiko	MX	2439
+Jorăşti	T	45.9833	27.8667	Galați	RO	1944
+Jordan	T	43.0653	-76.4730	New York	US	1333
+Jorăști	T	45.7148	27.2633	Vrancea	RO	1314
+Jördenstorf	T	53.8782	12.6162	Mecklenburg-Vorpommern	DE	1213
+Río Jordán	T	17.2461	-91.9331	Chiapas	MX	1197
+Jordanów Śląski	T	50.8642	16.8687	Nedre Schlesiens vojvodskap	PL	1000
+Jora de Jos	T	47.4664	29.1070	Raionul Dubăsari	MD	999
+Jörl	T	54.6000	9.3000	Schleswig-Holstein	DE	883
+La Jordana	T	19.7962	-99.9957	Mexiko	MX	872
+Joroches (Joroches Nuevo)	T	20.3297	-101.5092	Guanajuato	MX	800
+Jorba	T	41.6019	1.5475	Katalonien	ES	665
+Jordans	T	51.6150	-0.5920	England	GB	660
+Jormannsdorf	T	47.3472	16.2219	Burgenland	AT	657
+Jordtveit	T	58.2719	8.5068	Agder fylke	NO	653
+Jorge L. Tamayo (Poblado Dos)	T	17.2456	-94.6508	Veracruz	MX	578
+Jorobamba	T	-5.8529	-78.6137	Amazonas	PE	544
+Jora de Mijloc	T	47.4761	29.0940	Orhei rajon	MD	540
+Jorquera	T	39.1667	-1.5167	Kastilien-La Mancha	ES	503
+Jordan	T	47.3208	-106.9101	Montana	US	399
+Jordán	T	6.7330	-73.0959	Santander	CO	112
+Jorcas	T	40.5427	-0.7531	Aragonien	ES	38
+Jordão	T	-9.1920	-71.9488	Acre	BR
+Jorok Dalam	T	-8.4112	117.1353	West Nusa Tenggara	ID
+Jorong	T	-3.9860	114.9518	Kalimantan Selatan	ID
+Jorong Lauk	T	-8.5666	116.5751	West Nusa Tenggara	ID
+Jorowaru Daya	T	-8.7872	116.4814	West Nusa Tenggara	ID
+Inre Joranträsket	s	64.9590	17.3422	Stensele, Storumans kommun	SE
+Joranbäcken	a	64.9443	17.4320	Stensele, Storumans kommun	SE
+Joranmyrtjärnen	s	64.9318	17.4129	Stensele, Storumans kommun	SE
+Jorbasoagasjávri	s	67.4630	19.3941	Gällivare kommun	SE
+Jorbasoagasjávri	s	67.4662	19.3321	Gällivare kommun	SE
+Jorborsjön	s	65.7675	16.6466	Sorsele kommun	SE
+Jorbträsket	s	65.4756	17.2849	Sorsele kommun	SE
+Jordabrograven	a	65.9326	22.3853	Råneå, Luleå kommun	SE
+Jordalsvalltjärnen	s	61.6325	14.7700	Hamra, Ljusdals kommun	SE
+Jordanbäcken	a	59.7222	14.5422	Grythyttan, Hällefors kommun	SE
+Jordantjärnen	s	59.7126	14.5506	Grythyttan, Hällefors kommun	SE
+Jordavatjärnen	s	63.2165	18.9675	Grundsunda, Örnsköldsviks kommun	SE
+Jordbergaån	a	55.3864	13.4103	Källstorp, Trelleborgs kommun	SE
+Jordbrobäcken	a	59.2176	16.0950	Julita, Katrineholms kommun	SE
+Jordbrosbäcken	a	57.7078	13.0512	Toarp, Borås kommun	SE
+Jordbräntbäcken	a	63.4677	14.5098	Rödön, Krokoms kommun	SE
+Jordegöl	s	57.2215	15.6589	Fagerhult, Högsby kommun	SE
+Jordgylet	s	56.2747	14.7752	Asarum, Karlshamns kommun	SE
+Jordgylet	s	56.3358	14.4807	Kyrkhult, Olofströms kommun	SE
+Jordhamn	s	57.0975	16.8676	Borgholms kommun	SE
+Jordkulletjärnen	s	66.3765	20.5557	Jokkmokk, Jokkmokks kommun	SE
+Jordmyrtjärnen	s	63.5897	19.8192	Hörnefors, Umeå kommun	SE
+Jordsjön	s	57.9831	15.7481	Västra Eneby, Kinda kommun	SE
+Jordsjön	s	59.5714	18.6060	Roslags-Kulla, Österåkers kommun	SE
+Jordsjön	s	64.4066	19.7145	Degerfors, Vindelns kommun	SE
+Jordsjötjärnen	s	64.3984	19.7376	Degerfors, Vindelns kommun	SE
+Jordstadgöl	s	58.0051	16.1498	Dalhem, Västerviks kommun	SE
+Jordstorpsbäcken	a	58.5915	14.1284	Ekeskog, Töreboda kommun	SE
+Jorefjorden	s	58.5801	11.2920	Kville, Tanums kommun	SE
+Jorikalamp	s	60.3255	12.5112	Östmark, Torsby kommun	SE
+Jorimjohka	a	67.9000	19.4690	Kiruna kommun	SE
+Jorimjávri	s	67.9089	19.4463	Kiruna kommun	SE
+Jormbybäcken	a	64.7069	13.9205	Frostviken, Strömsunds kommun	SE
+Jormi	s	67.6287	18.7531	Gällivare kommun	SE
+Jormijoki	a	67.4530	21.4503	Gällivare kommun	SE
+Jormijärvi	s	67.4476	21.4046	Gällivare kommun	SE
+Jorpebierkiejohke	a	62.8077	12.6342	Storsjö, Bergs kommun	SE
+Jorpojoki	a	66.9843	21.2102	Gällivare kommun	SE
+Jorshemsbäcken	a	57.8355	15.2815	Sund, Ydre kommun	SE
+Jorvajärvi	s	67.9576	21.8646	Kiruna kommun	SE
+Jorälven	a	58.5582	11.3439	Kville, Tanums kommun	SE
+Jörboken	s	65.4374	17.8719	Sorsele kommun	SE
+Jörbokforsen	a	65.4221	17.8915	Sorsele kommun	SE
+Jörbokforsen	s	65.4211	17.8571	Sorsele kommun	SE
+Jörken	s	60.1478	15.6312	Söderbärke, Smedjebackens kommun	SE
+Jörktjärnen	s	64.3099	21.0648	Nysätra, Robertsfors kommun	SE
+Jörlandaån	a	57.9757	11.9091	Jörlanda, Stenungsunds kommun	SE
+Jörlovsälven	a	58.9829	11.3374	Skee, Strömstads kommun	SE
+Jörnsträsk	s	65.0333	20.1500	Västerbotten	SE
+Jörnsträsket	s	65.0239	20.1399	Jörn, Skellefteå kommun	SE
+Jörntjärnen	s	63.8513	15.9154	Fjällsjö, Strömsunds kommun	SE
+Jörrviken	s	64.1621	21.0245	Bygdeå, Robertsfors kommun	SE
+Jörrviksbäcken	a	64.1678	21.0131	Bygdeå, Robertsfors kommun	SE
+Jörrvikssanden	a	64.1653	21.0203	Bygdeå, Robertsfors kommun	SE
+Lill-Jorm	s	64.6933	14.0544	Frostviken, Strömsunds kommun	SE
+Lill-Jorm	s	64.7018	13.9917	Frostviken, Strömsunds kommun	SE
+Lilla Jordgölen	s	58.0633	15.1074	Blåvik, Boxholms kommun	SE
+Stor-Jorm	s	64.6607	14.0777	Frostviken, Strömsunds kommun	SE
+Stora Jordgölen	s	58.0656	15.1175	Blåvik, Boxholms kommun	SE
+Stora Jordsbergstjärnen	s	57.7360	12.4810	Bollebygd, Bollebygds kommun	SE
+Västra Jordbacktjärnen	s	59.8445	13.6737	Sunnemo, Hagfors kommun	SE
+Västra Jordbäcken	a	66.1406	14.8014	Tärna, Storumans kommun	SE
+Yttre Joranträsket	s	64.9307	17.4607	Stensele, Storumans kommun	SE
+Östra Jordbacktjärnen	s	59.8444	13.6807	Sunnemo, Hagfors kommun	SE
+Östra Jordbäcken	a	66.1368	14.8224	Tärna, Storumans kommun	SE
+Jora	a	61.6975	9.7055	Nord-Fron, Innlandet fylke	NO
+Jora	a	62.9611	9.8096	Rennebu, Trøndelag fylke	NO
+Joranoja	a	60.6139	23.3446	Egentliga Finland	FI
+Jorba-Beavrragajávri	s	66.2457	15.2991	Rana, Nordland fylke	NO
+Jorbagálšajávri	s	69.7681	29.1078	Sør-Varanger, Finnmark fylke	NO
+Jorbajavri	s	70.4195	26.4135	Lebesby, Finnmark fylke	NO
+Jorbajohka	a	70.3510	30.7642	Vardø kommune, Finnmark fylke	NO
+Jorbajárláddot	s	69.0480	23.0616	Kautokeino, Finnmark fylke	NO
+Jorbajávri	s	67.6683	16.1700	Hamarøy, Nordland fylke	NO
+Jorbajávri	s	69.4018	19.9927	Storfjord, Troms fylke	NO
+Jorbajávri	s	70.3139	30.5699	Vardø kommune, Finnmark fylke	NO
+Jorbajávri	s	70.6969	28.7285	Berlevåg kommune, Finnmark fylke	NO
+Jorbajävri	s	70.4329	25.6379	Porsanger, Finnmark fylke	NO
+Jorbaluoppal	s	68.8012	25.1621	Kautokeino, Finnmark fylke	NO
+Jorbaluoppal	s	69.6551	27.0756	Pohjois-Lappi, Lappland	FI
+Jorbaláttu	s	69.4312	23.7246	Kautokeino, Finnmark fylke	NO
+Jorbasavu	a	68.8939	25.4260	Egentliga Tavastland	FI
+Jorbbsââv	a	69.6085	28.5676	Pohjois-Lappi, Lappland	FI
+Jorbesjávri	s	68.0355	17.7322	Narvik, Nordland fylke	NO
+Jorbmejohka	a	70.2288	28.7392	Nesseby, Finnmark fylke	NO
+Jorda	a	61.5567	9.7730	Nord-Fron, Innlandet fylke	NO
+Jordaan	a	53.2790	5.9125	Friesland	NL
+Jordalsbekken	a	62.7685	8.2283	Molde, Møre og Romsdal	NO
+Jordalselva	a	62.7686	8.3261	Møre og Romsdal	NO
+Jordalsvatn	s	58.8607	7.9045	Bygland, Agder fylke	NO
+Jordalsvatnet	s	60.4334	5.3398	Bergen, Vestland fylke	NO
+Jordalsvatnet	s	61.3900	6.6319	Sogndal, Vestland fylke	NO
+Jordalsvatnet,øvre	s	60.4157	5.3955	Bergen, Vestland fylke	NO
+Jordan	a	51.1059	10.9488	Thuringia	DE
+Jordan	a	51.6167	9.2833	Nordrhein-Westfalen	DE
+Jordan	a	53.0000	18.7000	Kujawy-Pomorze	PL
+Jordan	a	54.4479	9.8695	Schleswig-Holstein	DE
+Jordanas	a	55.1912	21.9970	Pagėgiai, Tauragė	LT
+Jordanbach	a	52.8020	9.4976	Niedersachsen	DE
+Jordaninoja	a	61.4739	28.2538	Mikkeli, Södra Savolax	FI
+Jordaninoja	a	61.5542	23.4815	Tampere, Birkaland	FI
+Jordaninoja	a	63.0134	22.7035	Seinäjoki, Södra Österbotten	FI
+Jordaninpuro	a	63.2447	26.8728	Ylä-Savo, Landskapet Norra Savolax	FI
+Jordaninpuro	a	63.7059	26.1959	Nivala-Haapajärvi, Norra Österbotten	FI
+Jordaninpuro	a	64.1060	25.9953	Haapavesi-Siikalatva, Norra Österbotten	FI
+Jordanne	a	44.8939	2.4464	Cantal, Auvergne-Rhône-Alpes	FR
+Jordansbach	a	51.7741	11.1076	Sachsen-Anhalt	DE
+Jordanselva	a	69.9803	21.2265	Kvænangen, Troms fylke	NO
+Jordavatnet,in	s	59.6192	6.1494	Etne, Vestland fylke	NO
+Jordbekken	a	62.9522	8.6964	Surnadal, Møre og Romsdal	NO
+Jordbekken	a	65.9146	12.7539	Vefsn, Nordland fylke	NO
+Jordbekken	a	66.1369	13.7743	Hemnes, Nordland fylke	NO
+Jordbekken	a	66.3970	15.1334	Rana, Nordland fylke	NO
+Jordbekken	a	66.4164	14.1852	Rana, Nordland fylke	NO
+Jordbekken	a	68.6721	17.9545	Lavangen, Troms fylke	NO
+Jordbekken	a	68.6817	15.4759	Sortland, Nordland fylke	NO
+Jordbekken	a	68.9599	15.7349	Andøy, Nordland fylke	NO
+Jordbekken	a	69.1024	18.9227	Målselv, Troms fylke	NO
+Jordbekken	a	69.1666	19.1826	Balsfjord, Troms fylke	NO
+Jordbekkvatnet,store	s	66.4083	15.1036	Rana, Nordland fylke	NO
+Jordbro Å	a	56.5763	9.2477	Mittjylland	DK
+Jordbrubekken	a	68.6794	17.9524	Lavangen, Troms fylke	NO
+Jordbruelva	a	65.8034	14.4981	Hattfjelldal, Nordland fylke	NO
+Jordbruelva	a	67.8526	15.9560	Hamarøy, Nordland fylke	NO
+Jordbruelva	a	69.1210	18.0558	Sørreisa, Troms fylke	NO
+Jordbrutjernet	s	60.4758	11.8129	Grue, Innlandet fylke	NO
+Jordbrutjønna	s	66.3413	14.6174	Rana, Nordland fylke	NO
+Jordbrutjørna	s	61.3463	12.4634	Trysil, Innlandet fylke	NO
+Jordbruvatnan	s	65.3684	13.0731	Nordland fylke	NO
+Jordbruvatnet	s	68.9037	17.9310	Salangen, Troms fylke	NO
+Jordbruvatnet	s	69.1252	18.2749	Sørreisa, Troms fylke	NO
+Jordbruvatnet,nedre	s	65.3574	13.0912	Grane, Nordland fylke	NO
+Jordbruvatnet,øvre	s	65.3753	13.0735	Grane, Nordland fylke	NO
+Jordbærelva	a	67.9353	15.5946	Steigen, Nordland fylke	NO
+Jordbærtjernet	s	59.6050	10.3746	Drammen, Buskerud	NO
+Jordbærvatnet	s	69.2088	18.5692	Målselv, Troms fylke	NO
+Jorddalselva	a	69.0713	16.8971	Senja, Troms fylke	NO
+Jordelva	a	68.2422	14.3278	Vågan, Nordland fylke	NO
+Jordelva	a	68.8061	17.8382	Lavangen, Troms fylke	NO
+Jordelva	a	69.2886	18.7142	Balsfjord, Troms fylke	NO
+Jordelva	a	69.3754	18.4567	Senja, Troms fylke	NO
+Jordelva	a	70.7025	27.1244	Lebesby, Finnmark fylke	NO
+Jordembekken	a	66.6398	13.4981	Rødøy, Nordland fylke	NO
+Jordendsvatnet	s	68.3162	14.0997	Vågan, Nordland fylke	NO
+Jordengbekken	a	65.8590	13.4702	Vefsn, Nordland fylke	NO
+Jordengelva	a	65.9093	12.7369	Vefsn, Nordland fylke	NO
+Jordesbekken	a	58.6313	8.2130	Froland, Agder fylke	NO
+Jordesbekken	a	60.4690	9.3264	Flå, Buskerud	NO
+Jordestjern	s	59.6705	9.4385	Kongsberg, Buskerud	NO
+Jordestjønn	s	58.3697	7.9817	Iveland, Agder fylke	NO
+Jordestjønn	s	58.6302	8.2089	Froland, Agder fylke	NO
+Jordestjønn	s	58.6354	8.3413	Froland, Agder fylke	NO
+Jordetjønn	s	58.2221	8.0193	Kristiansand, Agder fylke	NO
+Jordetjørn	s	58.3634	6.7161	Flekkefjord, Agder fylke	NO
+Jordevatnet	s	61.1907	5.1802	Hyllestad, Vestland fylke	NO
+Jordfallbekken	a	58.2698	8.1584	Kristiansand, Agder fylke	NO
+Jordgrobekken	a	59.8849	8.4885	Tinn, Telemark fylke	NO
+Jordmyrtjennane	s	58.8907	9.1811	Kragerø, Telemark fylke	NO
+Jordsbekk	a	59.0727	8.7796	Drangedal, Telemark fylke	NO
+Jordskredbekken	a	64.6673	13.3059	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Jordsmyrtjønn	s	58.8363	8.5879	Åmli, Agder fylke	NO
+Jordstjenn	s	59.0936	9.4578	Skien, Telemark fylke	NO
+Jordstjønn	s	58.4247	6.9131	Kvinesdal, Agder fylke	NO
+Jordstjørn	s	58.6491	8.3115	Froland, Agder fylke	NO
+Jordstjørn	s	58.7557	8.6667	Vegårshei, Agder fylke	NO
+Jordsvann	s	58.2489	6.7383	Flekkefjord, Agder fylke	NO
+Jordsvatnet	s	59.8914	5.8491	Kvinnherad, Vestland fylke	NO
+Jordtjern	s	58.5693	8.8864	Tvedestrand, Agder fylke	NO
+Jordtjønn	s	58.0595	7.5629	Lindesnes, Agder fylke	NO
+Jordtjønn	s	59.1134	8.0338	Fyresdal, Telemark fylke	NO
+Jordtjønne	s	62.0448	9.9901	Folldal, Innlandet fylke	NO
+Jordtjørn	s	59.5878	8.1222	Vinje, Telemark fylke	NO
+Jordtorvtjørn	s	59.0759	7.6432	Valle, Agder fylke	NO
+Jordvatnet	s	69.3699	18.4532	Senja, Troms fylke	NO
+Jordvatnet,l	s	69.2966	18.7403	Balsfjord, Troms fylke	NO
+Jordåstjenn	s	58.3444	8.3860	Grimstad, Agder fylke	NO
+Joreiddalstjønn	s	58.4165	8.1503	Birkenes, Agder fylke	NO
+Joreidtjønn	s	58.4209	8.1368	Birkenes, Agder fylke	NO
+Jorestjenn	s	58.5376	8.4310	Froland, Agder fylke	NO
+Jorestjønn	s	58.1542	8.0885	Kristiansand, Agder fylke	NO
+Joresåi	a	59.2246	7.5568	Valle, Agder fylke	NO
+Jorfjelltjørna	s	62.9433	9.8538	Rennebu, Trøndelag fylke	NO
+Jorhonjoki	a	62.9534	31.0518	Joensuu, Norra Karelen	FI
+Jorhonjärvi	s	62.9475	31.1009	Joensuu, Norra Karelen	FI
+Jori	a	62.0667	9.0833	Dovre, Innlandet fylke	NO
+Jorisåne	a	61.1970	8.3528	Vang, Innlandet fylke	NO
+Jorkanjärvi	s	63.1925	31.2390	Joensuu, Norra Karelen	FI
+Jorkanlamminpuro	a	63.2146	31.2381	Pielisen Karjala, Norra Karelen	FI
+Jorkanlammit	s	63.1977	31.2011	Pielisen Karjala, Norra Karelen	FI
+Jorkanlampi	s	63.0719	31.3571	Joensuu, Norra Karelen	FI
+Jorkanpuro	a	63.1505	31.2320	Joensuu, Norra Karelen	FI
+Jorker Hauptwettern	a	53.5175	9.6705	Niedersachsen	DE
+Jorkonlammet	s	66.7407	28.0508	Itä-Lappi, Lappland	FI
+Jorkteich	s	51.3500	14.6667	Sachsen	DE
+Jorle	a	44.1576	0.6277	Lot-et-Garonne, New Aquitaine	FR
+Jorma	s	62.7379	27.5620	Kuopio, Landskapet Norra Savolax	FI
+Jormalampi	s	63.0359	28.2908	Kuopio, Landskapet Norra Savolax	FI
+Jormasenjoki	a	64.2924	29.0013	Kehys-Kainuu, Kajanaland	FI
+Jormasenlampi	s	64.2983	28.9801	Kehys-Kainuu, Kajanaland	FI
+Jormasjoki	a	64.1303	28.0801	Kajanaland	FI
+Jormasjärvi	s	64.0616	28.1651	Kajanaland	FI
+Jormonjoki	a	62.6054	30.5586	Joensuu, Norra Karelen	FI
+Jormua	s	65.9300	28.9897	Koillismaa, Norra Österbotten	FI
+Jormunen	s	63.5397	26.5287	Ylä-Savo, Landskapet Norra Savolax	FI
+Jornanlammit	s	65.0872	29.4869	Kehys-Kainuu, Kajanaland	FI
+Joroisselkä	s	62.1514	27.9192	Landskapet Norra Savolax	FI
+Joroisvirta	a	62.1542	27.8715	Varkaus, Landskapet Norra Savolax	FI
+Jorojärvi	s	64.3573	29.0164	Kehys-Kainuu, Kajanaland	FI
+Joronpuro	a	64.3452	29.0081	Kehys-Kainuu, Kajanaland	FI
+Jorospuro	a	64.4886	27.7238	Kajaani, Kajanaland	FI
+Jorpajärvi	s	69.7873	27.0069	Lappland	FI
+Jorranjohka	a	69.5338	20.5130	Kåfjord, Troms fylke	NO
+Jorranjohka	a	70.2218	28.3952	Nesseby, Finnmark fylke	NO
+Jorranjohkka	a	70.2216	23.3142	Alta, Finnmark fylke	NO
+Jorranjávrrit	s	70.2018	28.4002	Nesseby, Finnmark fylke	NO
+Jorransiste	a	70.1174	28.5051	Nesseby, Finnmark fylke	NO
+Jorregoatnil	a	69.6808	25.9329	Pohjois-Lappi, Lappland	FI
+Jorri	s	60.6874	23.5985	Egentliga Finland	FI
+Jorrinjávrrit	s	70.1968	28.3870	Nesseby, Finnmark fylke	NO
+Jorrinoja	a	60.6999	23.5996	Egentliga Tavastland	FI
+Jorrinoja	a	61.7849	23.3360	Luoteis-Pirkanmaa, Birkaland	FI
+Jorsbekkjen	a	58.4453	7.3649	Lyngdal, Agder fylke	NO
+Jorsdalsvatnet	s	58.1652	7.5090	Lindesnes, Agder fylke	NO
+Jorstadtjern	s	60.3747	10.5207	Gran, Innlandet fylke	NO
+Jorstadvann	s	58.5848	8.8488	Tvedestrand, Agder fylke	NO
+Jortinpuro	a	66.0909	28.5877	Itä-Lappi, Lappland	FI
+Jorttaaninpuro	a	62.4904	29.3051	Joensuu, Norra Karelen	FI
+Jorundstjørn	s	58.7180	7.7392	Bygland, Agder fylke	NO
+Jorundtjønn	s	58.8193	8.2562	Åmli, Agder fylke	NO
+Jorunstjørn	s	58.4172	7.5640	Lindesnes, Agder fylke	NO
+Joruntjørna	s	58.7160	6.1243	Bjerkreim, Rogaland fylke	NO
+Joruntjørnene	s	58.4546	6.1027	Eigersund, Rogaland fylke	NO
+Jorvanjärvi	s	66.0275	29.4663	Koillismaa, Norra Österbotten	FI
+Jorvaperänjärvi	s	67.8948	25.0857	Tunturi-Lappi, Lappland	FI
+Jorvapuolijärvi	s	69.3457	28.2464	Pohjois-Lappi, Lappland	FI
+Jorvasjärvi	s	65.0167	27.3004	Kajanaland	FI
+Jorvatnet	s	62.9488	9.8553	Rennebu, Trøndelag fylke	NO
+Jorwerter Feart	a	53.1482	5.7176	Friesland	NL
+Jorønningsbekken	a	64.1768	12.5736	Snåase - Snåsa, Trøndelag fylke	NO
+Jorģu Dīķi	s	56.8267	21.8950	Snēpeles pagasts, Kuldīga Municipality	LV
+Jöriseen	s	46.7786	9.9677	Region Prättigau / Davos, Graubünden	CH
+Jörkinlampi	s	64.1710	28.3661	Kajaani, Kajanaland	FI
+Jörlau	a	54.5994	9.3076	Schleswig-Holstein	DE
+Jøranbekken	a	59.5406	11.6921	Marker, Østfold fylke	NO
+Jørandtjønn	s	59.6488	8.6555	Hjartdal, Telemark fylke	NO
+Jøranrudmoen	a	59.6841	9.7282	Øvre Eiker, Buskerud	NO
+Jøranvannet,store	s	59.6369	10.0937	Holmestrand, Vestfold fylke	NO
+Jøranvatnet	s	60.8890	8.0070	Ål, Buskerud	NO
+Jørenstadvatnet	s	58.0230	7.0854	Lindesnes, Agder fylke	NO
+Jørenvatnet	s	68.6848	18.2352	Bardu, Troms fylke	NO
+Jørgendalvatna	s	69.7981	30.2916	Sør-Varanger, Finnmark fylke	NO
+Jørgenhola	s	68.6084	16.1551	Tjeldsund, Troms fylke	NO
+Jørgensrudtjern	s	59.7464	10.9383	Nordre Follo, Akershus fylke	NO
+Jørgenvågvatnet	s	63.1563	8.0596	Aure, Møre og Romsdal	NO
+Jørlandsdalselva	a	68.7288	14.7288	Bø, Nordland fylke	NO
+Jørlandsdalsvatnet	s	68.7203	14.7573	Bø, Nordland fylke	NO
+Jørlandselva	a	68.7202	14.6939	Bø, Nordland fylke	NO
+Jørlandsvatnet	s	68.7214	14.7021	Bø, Nordland fylke	NO
+Jørmelandsvatnet	s	59.2127	6.2703	Hjelmeland, Rogaland fylke	NO
+Jørngjølet	a	62.0949	6.8777	Stranda, Møre og Romsdal	NO
+Jørnholltjønna	s	70.2503	19.5175	Karlsøy, Troms fylke	NO
+Jørnlivatnet	s	63.7832	9.6550	Ørland, Trøndelag fylke	NO
+Jørnsbekken	a	59.8857	11.6072	Aurskog-Høland, Akershus fylke	NO
+Jørnslåttelva	a	70.8684	28.9246	Berlevåg kommune, Finnmark fylke	NO
+Jørnsætertjernet	s	60.8806	12.1479	Våler, Innlandet fylke	NO
+Jørnvatnet	s	67.9766	15.1864	Steigen, Nordland fylke	NO
+Jørnåsvatnet	s	59.6408	6.0971	Etne, Vestland fylke	NO
+Jørongrovi	a	61.0209	7.4705	Lærdal, Vestland fylke	NO
+Jøronnattbekken	a	59.4734	8.9036	Seljord, Telemark fylke	NO
+Jøronnattjønna	s	59.4894	8.9008	Midt-Telemark, Telemark fylke	NO
+Jøronstjørn	s	58.7469	7.9426	Bygland, Agder fylke	NO
+Jørstadelva	a	64.1822	12.1659	Trøndelag fylke	NO
+Jørstadtjenn	s	59.8054	11.8698	Aurskog-Høland, Akershus fylke	NO
+Jørundfettjerne	s	60.9096	8.3621	Hemsedal, Buskerud	NO
+Jørundgil	a	60.9704	8.6592	Vang, Innlandet fylke	NO
+Jørundgilbekken	a	60.9724	8.6651	Vang, Innlandet fylke	NO
+Jørundgrovi	a	61.0268	7.4940	Lærdal, Vestland fylke	NO
+Jørundlitjørn	s	58.8704	7.6506	Bygland, Agder fylke	NO
+Jørundstjønn	s	58.4741	8.2496	Birkenes, Agder fylke	NO
+Jørundtjørn	s	58.9558	8.2002	Åmli, Agder fylke	NO
+Jørundvatnet	s	63.5259	8.3785	Hitra, Trøndelag fylke	NO
+Jørungbekken	a	61.3419	7.7543	Årdal, Vestland fylke	NO
+Jørångevatnet	s	61.7092	6.1327	Gloppen, Vestland fylke	NO
+Nedre Jordavatnet	s	59.6231	6.1358	Etne, Vestland fylke	NO
+Río Jorge	a	38.5340	-3.6294	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Øvre Jorangergrovi	a	61.3833	7.2681	Luster, Vestland fylke	NO
+Øvre Jordalsvatnet	s	60.4157	5.3948	Bergen, Vestland fylke	NO
+Joragården	o	56.2493	15.0915	Bräkne-Hoby, Ronneby kommun	SE
+Joranträsk	o	64.9611	17.3914	Stensele, Storumans kommun	SE
+Jorarp	o	57.5950	14.1306	Byarum, Vaggeryds kommun	SE
+Jordal	o	57.9777	11.9136	Jörlanda, Stenungsunds kommun	SE
+Jordalen	o	59.1493	11.9448	Nössemark, Dals-Ed kommun	SE
+Jordan	o	58.5680	11.9753	Färgelanda kommun	SE
+Jordan	o	59.7151	14.5498	Grythyttan, Hällefors kommun	SE
+Jordans	o	58.6300	14.4036	Undenäs, Karlsborgs kommun	SE
+Jordans	o	60.5814	16.4577	Ovansjö, Sandvikens kommun	SE
+Jordansbo	o	60.1594	17.5574	Vendel, Tierps kommun	SE
+Jordansgården	o	58.7719	14.0973	Fredsberg, Töreboda kommun	SE
+Jordanstorp	o	56.8685	15.6233	Hälleberga, Nybro kommun	SE
+Jordanstorp	o	57.7496	14.2255	Jönköping, Jönköpings kommun	SE
+Jordanstorp	o	58.0226	14.5132	Gränna, Jönköpings kommun	SE
+Jordanstorp	o	59.0898	16.9260	Hyltinge, Gnesta kommun	SE
+Jordanstorp	o	59.0913	16.9531	Gryt, Gnesta kommun	SE
+Jordarna	o	61.9034	17.0946	Harmånger, Nordanstigs kommun	SE
+Jordas	o	59.5188	14.3000	Lungsund, Storfors kommun	SE
+Jordbackabo	o	56.2366	13.0728	Össjö, Ängelholms kommun	SE
+Jordberg	o	57.9880	15.7516	Västra Eneby, Kinda kommun	SE
+Jordberg	o	58.9302	17.5465	Trosa-Vagnhärad, Trosa kommun	SE
+Jordberg	o	59.9634	13.1928	Lysvik, Sunne kommun	SE
+Jordberg	o	60.6908	14.5854	Siljansnäs, Leksands kommun	SE
+Jordberga	o	55.4160	13.4165	Källstorp, Trelleborgs kommun	SE
+Jordberga	o	56.0532	13.0342	Södra Vram, Bjuvs kommun	SE
+Jordbetåsen	o	60.0731	15.1993	Norrbärke, Smedjebackens kommun	SE
+Jordboden	o	55.5316	13.5203	Slimminge, Skurups kommun	SE
+Jordboden	o	56.0854	13.2707	Riseberga, Klippans kommun	SE
+Jordboden	o	56.1068	13.4267	Perstorp, Perstorps kommun	SE
+Jordboen	o	55.8069	13.5081	Gudmuntorp, Höörs kommun	SE
+Jordbro	o	57.1962	12.2554	Torpa, Varbergs kommun	SE
+Jordbro	o	57.4929	12.0356	Vallda, Kungsbacka kommun	SE
+Jordbro	o	58.2110	16.5011	Ringarum, Valdemarsviks kommun	SE
+Jordbro	o	58.7770	16.8484	Stigtomta, Nyköpings kommun	SE
+Jordbro	o	58.8999	16.8010	Husby-Oppunda, Nyköpings kommun	SE
+Jordbro	o	58.9291	17.5481	Trosa-Vagnhärad, Trosa kommun	SE
+Jordbro	o	58.9827	16.6068	Vadsbro, Flens kommun	SE
+Jordbro industriområde	o	59.1376	18.1146	Österhaninge, Haninge kommun	SE
+Jordbrokärret	o	60.0057	16.6720	Sala kommun	SE
+Jordbron	o	58.1911	12.3089	Upphärad, Trollhättan kommun	SE
+Jordbron	o	58.2939	15.2289	Västra Harg, Mjölby kommun	SE
+Jordbron	o	58.6065	15.2293	Kristberg, Motala kommun	SE
+Jordbron	o	58.8791	14.6754	Askersund, Askersunds kommun	SE
+Jordbron	o	58.8831	12.5593	Ånimskog, Åmåls kommun	SE
+Jordbron	o	58.8958	11.9417	Dals-Ed kommun	SE
+Jordbron	o	59.2104	14.7607	Kvistbro, Lekebergs kommun	SE
+Jordbron	o	59.2202	16.0983	Julita, Katrineholms kommun	SE
+Jordbron	o	59.8372	14.5046	Hällefors kommun	SE
+Jordbron	o	60.0168	16.3642	Västerfärnebo, Sala kommun	SE
+Jordbron	o	60.0266	17.4965	Skuttunge, Uppsala kommun	SE
+Jordbron	o	61.1804	16.7922	Skog, Söderhamns kommun	SE
+Jordbroskogen	o	55.7458	12.9895	Löddeköpinge, Kävlinge kommun	SE
+Jordbrostugan	o	58.9156	17.5135	Trosa-Vagnhärad, Trosa kommun	SE
+Jordbrotorp	o	58.7776	16.8380	Stigtomta, Nyköpings kommun	SE
+Jordbärsfallet	o	60.5727	12.7069	Södra Finnskoga, Torsby kommun	SE
+Jorddal	o	58.3149	16.3658	Ringarum, Valdemarsviks kommun	SE
+Jordeberg	o	57.0100	15.8107	Kråksmåla, Nybro kommun	SE
+Jordeberg	o	58.1189	15.4908	Ulrika, Linköpings kommun	SE
+Jordeke	o	57.9784	15.7493	Västra Eneby, Kinda kommun	SE
+Jordfall	o	58.3263	11.5821	Bokenäs, Uddevalla kommun	SE
+Jordfall	o	58.4591	11.4747	Bro, Lysekils kommun	SE
+Jordfallsslätten	o	58.1629	12.0753	Hjärtum, Lilla Edets kommun	SE
+Jordgöl	o	56.2797	14.7723	Asarum, Karlshamns kommun	SE
+Jordhammar	o	58.0959	11.8133	Norum, Stenungsunds kommun	SE
+Jordholmen	o	55.4850	13.0841	Mellan-Grevie, Vellinge kommun	SE
+Jordkulan	o	57.7668	15.0826	Askeryd, Aneby kommun	SE
+Jordkulan	o	58.8295	13.7243	Torsö, Mariestads kommun	SE
+Jordkull	o	55.9837	13.0262	Halmstad, Svalövs kommun	SE
+Jordkullen	o	57.7377	15.9862	Frödinge, Vimmerby kommun	SE
+Jordkullen	o	59.5833	14.2500	Storfors kommun	SE
+Jordkullängen	o	59.5723	14.2516	Storfors kommun	SE
+Jordmarken	o	59.4324	16.0621	Kungs-Barkarö, Kungsörs kommun	SE
+Jordmarken	o	59.5039	16.2515	Rytterne, Västerås kommun	SE
+Jordmyran	o	61.2658	16.4608	Hanebo, Bollnäs kommun	SE
+Jordsbacka	o	57.0317	12.7229	Okome, Falkenbergs kommun	SE
+Jordsberg	o	58.3754	15.0850	Skänninge, Mjölby kommun	SE
+Jordsberga	o	59.1973	15.1170	Mosjö, Örebro kommun	SE
+Jordsbo	o	57.1603	13.4871	Reftele, Gislaveds kommun	SE
+Jordsbol	o	59.1333	14.2667	Kristinehamns kommun	SE
+Jordsfälle	o	58.3006	14.9999	Rinna, Boxholms kommun	SE
+Jordshult	o	57.6943	14.0172	Månsarp, Jönköpings kommun	SE
+Jordsläta	o	56.7843	16.6784	Gärdslösa, Borgholms kommun	SE
+Jordsten	o	57.9854	15.7497	Västra Eneby, Kinda kommun	SE
+Jordstorp	o	57.8536	14.3490	Skärstad, Jönköpings kommun	SE
+Jordstorp	o	58.5882	14.1220	Bällefors, Töreboda kommun	SE
+Jordstorp	o	59.1926	13.0432	Bro, Säffle kommun	SE
+Jordsö	o	56.5391	13.7694	Traryd, Markaryds kommun	SE
+Jordtorp	o	56.6840	16.5802	Algutsrum, Mörbylånga kommun	SE
+Jordtorpslund	o	56.6855	16.5862	Algutsrum, Mörbylånga kommun	SE
+Jordvallstorp	o	58.9609	16.2120	Stora Malm, Katrineholms kommun	SE
+Jordås	o	57.7583	12.5170	Bollebygd, Bollebygds kommun	SE
+Jordåsahult	o	57.7671	12.4801	Bollebygd, Bollebygds kommun	SE
+Jordåsen	o	60.5499	17.0515	Valbo, Gävle kommun	SE
+Jordö	o	56.1544	15.4278	Ronneby kommun	SE
+Jorehed	o	58.5726	11.3024	Kville, Tanums kommun	SE
+Jorgástak	o	68.2826	21.4811	Karesuando, Kiruna kommun	SE
+Joristorp	o	58.8014	14.7606	Askersund, Askersunds kommun	SE
+Joristorp	o	58.9306	14.6668	Laxå kommun	SE
+Jormlien	o	64.7304	13.9444	Frostviken, Strömsunds kommun	SE
+Jormvattnet	o	64.7200	14.0507	Frostviken, Strömsunds kommun	SE
+Jormön	o	64.7036	14.0254	Frostviken, Strömsunds kommun	SE
+Jorred	o	57.4933	12.2312	Fjärås, Kungsbacka kommun	SE
+Jorsla	o	60.0740	12.5303	Bogen, Arvika kommun	SE
+Jorsla	o	60.9995	12.2390	Norra Finnskoga, Torsby kommun	SE
+Jorsnäs	o	57.9719	14.5144	Gränna, Jönköpings kommun	SE
+Jorstorp	o	57.5929	13.6297	Ljungsarp, Tranemo kommun	SE
+Jorstorp	o	58.3053	15.7472	Vist, Linköpings kommun	SE
+Jorstorp	o	58.3800	15.8803	Bankekind, Linköpings kommun	SE
+Jortorp	o	58.9688	11.2978	Skee, Strömstads kommun	SE
+Jortslunda	o	60.0562	18.0371	Alunda, Östhammars kommun	SE
+Jöransberg	o	57.7734	14.2942	Hakarp, Jönköpings kommun	SE
+Jörgen	o	58.1506	11.8619	Ödsmål, Stenungsunds kommun	SE
+Jörgenshem	o	56.4329	13.5706	Markaryd, Markaryds kommun	SE
+Jörlov	o	58.9724	11.3293	Skee, Strömstads kommun	SE
+Jörlö	o	59.5310	15.9238	Köping, Köpings kommun	SE
+Jörn-Jonsbodarna	o	62.4697	14.2428	Klövsjö, Bergs kommun	SE
+Jörnbodarna	o	63.9274	15.3592	Ström, Strömsunds kommun	SE
+Jörns	o	58.7594	14.5342	Tived, Laxå kommun	SE
+Jörsötorpet	o	60.4116	17.2432	Söderfors, Tierps kommun	SE
+Lilla Jordberga	o	55.4085	13.4225	Källstorp, Trelleborgs kommun	SE
+Lilla Jordfällan	o	58.0140	14.8045	Linderås, Tranås kommun	SE
+Lilla Jordmålen	o	58.1586	15.0933	Blåvik, Boxholms kommun	SE
+Lilla Jore	o	58.5654	11.3383	Kville, Tanums kommun	SE
+Lilla Jorsnäs	o	57.9768	14.5167	Gränna, Jönköpings kommun	SE
+Norra Jorstorp	o	58.0642	14.5299	Gränna, Jönköpings kommun	SE
+Norra Jörlov	o	58.9756	11.3293	Skee, Strömstads kommun	SE
+Stora Jordberga	o	55.4223	13.4369	Källstorp, Trelleborgs kommun	SE
+Stora Jordfällan	o	58.0166	14.8219	Linderås, Tranås kommun	SE
+Stora Jore	o	58.5607	11.3312	Kville, Tanums kommun	SE
+Södra Jordkullen	o	59.5785	14.2554	Storfors kommun	SE
+Södra Jorstorp	o	58.0058	14.4625	Gränna, Jönköpings kommun	SE
+Västra Jordal	o	57.9765	11.9112	Jörlanda, Stenungsunds kommun	SE
+Västra Jordkullen	o	59.5854	14.2585	Storfors kommun	SE
+Yttre Jordala	o	58.1501	12.5032	Stora Mellby, Alingsås kommun	SE
+Östra Jordal	o	57.9769	11.9172	Jörlanda, Stenungsunds kommun	SE
+Östra Jordkullen	o	59.5780	14.2732	Storfors kommun	SE
+Östra Jörnsmarken	o	65.0201	20.2404	Jörn, Skellefteå kommun	SE
+Övre Jordala	o	58.1582	12.5547	Stora Mellby, Alingsås kommun	SE
+Jørlunde	o	55.8315	12.1698	Frederikssund Kommune, Huvudstadsregionen	DK	299
+Joramo	o	62.0833	9.1000	Dovre, Innlandet fylke	NO
+Jordal	o	60.0500	6.5333	Ullensvang, Vestland fylke	NO
+Jordal	o	61.3333	6.7000	Sogndal, Vestland fylke	NO
+Jordalen	o	60.8778	6.7213	Voss, Vestland fylke	NO
+Jordalsbø	o	58.8537	7.8242	Bygland, Agder fylke	NO
+Jordansby	o	59.9862	23.1839	Raaseporin, Nyland	FI
+Jordasändan	o	60.6260	26.3012	Loviisa, Nyland	FI
+Jordbjerg	o	54.7888	11.0367	Lolland Kommune, Själland	DK
+Jordbroen	o	57.2002	10.3103	Brønderslev Kommune, Nordjylland	DK
+Jordet	o	59.0221	10.0148	Larvik, Vestfold fylke	NO
+Jordet	o	59.1219	10.4206	Færder, Vestfold fylke	NO
+Jordet	o	61.4213	12.1408	Trysil, Innlandet fylke	NO
+Jordhøj	o	55.8549	12.1688	Frederikssund Kommune, Huvudstadsregionen	DK
+Jordløse	o	55.1989	10.1556	Assens Kommune, Syddanmark	DK
+Jordrup	o	55.5580	9.3122	Kolding Kommune, Syddanmark	DK
+Jorløse	o	55.6106	11.2985	Kalundborg Kommune, Själland	DK
+Jormala	o	62.3167	30.9000	Joensuu, Norra Karelen	FI
+Jormasjoki	o	64.1039	28.1335	Kajaani, Kajanaland	FI
+Jormasjokisuu	o	64.1307	28.0912	Kajaani, Kajanaland	FI
+Jormua	o	64.2974	28.0101	Kajaani, Kajanaland	FI
+Joroisniemi	o	62.1394	27.8847	Varkaus, Landskapet Norra Savolax	FI
+Jorosensoppi	o	61.4232	29.2682	Imatra, Södra Karelen	FI
+Jorrenjárga	o	69.4393	25.2423	Karasjok, Finnmark fylke	NO
+Jorv	o	60.2220	24.6889	Helsinki sub-region, Nyland	FI		Jorvi
+Jorvas	o	60.1362	24.5106	Helsinki sub-region, Nyland	FI
+Jörala	o	63.1128	22.2722	Vaasa, Österbotten	FI
+Jørem	o	64.4574	12.1885	Grong, Trøndelag fylke	NO
+Jørenstad	o	58.0255	7.0756	Lindesnes, Agder fylke	NO
+Jørenvik	o	70.1442	19.9336	Karlsøy, Troms fylke	NO
+Jørgensø	o	55.5690	10.4307	Nordfyns Kommune, Syddanmark	DK
+Jørland	o	68.7333	14.7000	Bø, Nordland fylke	NO
+Jørnbustølen	o	60.7161	8.4501	Ål, Buskerud	NO
+Jørsby	o	56.8864	8.8868	Morsø Kommune, Nordjylland	DK
+Jørslev	o	55.2963	12.1771	Faxe Kommune, Själland	DK
+Jørstad	o	59.1781	11.2095	Sarpsborg, Østfold fylke	NO
+Jørstad	o	59.3000	5.9833	Stavanger, Rogaland fylke	NO
+Jørstadmoen	o	61.1456	10.3846	Lillehammer, Innlandet fylke	NO
+Jordbroviken	v	57.0216	13.4642	Jälluntofta, Hylte kommun	SE
+Jordbroviken	v	59.2885	12.4812	Långserud, Säffle kommun	SE
+Jordbroviken	v	59.4468	16.6103	Sundby, Eskilstuna kommun	SE
+Jordbrånevik	v	57.2002	14.9722	Ramkvilla, Vetlanda kommun	SE
+Jordbärlandsviken	v	64.5971	21.3448	Bureå, Skellefteå kommun	SE
+Jordfallsbukten	v	58.3309	11.5747	Bokenäs, Uddevalla kommun	SE
+Jordhammarsviken	v	58.1015	11.8315	Ödsmål, Stenungsunds kommun	SE
+Jordhamn	v	57.0970	16.8843	Persnäs, Borgholms kommun	SE
+Jordkojaggan	v	63.8152	18.4181	Björna, Örnsköldsviks kommun	SE
+Jordsjöviken	v	64.4107	19.7134	Degerfors, Vindelns kommun	SE
+Jordösund	v	56.1516	15.4236	Listerby, Ronneby kommun	SE
+Jorefjorden	v	58.5727	11.2965	Kville, Tanums kommun	SE
+Jormi	v	67.6292	18.7555	Gällivare kommun	SE
+Jormlibotten	v	64.7245	13.9728	Frostviken, Strömsunds kommun	SE
+Jörn	v	58.9840	18.1456	Muskö, Haninge kommun	SE
+Jörnviken	v	64.2107	15.6156	Alanäs, Strömsunds kommun	SE
+Jörrviken	v	64.1643	21.0215	Bygdeå, Robertsfors kommun	SE
+Jörviken	v	64.1305	15.1369	Ström, Strömsunds kommun	SE

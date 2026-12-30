@@ -1,0 +1,613 @@
+Koumassi	T	5.2972	-3.9675	Abidjan Autonomous District	CI	412282
+Koutiala	T	12.3872	-5.4651	Sikasso	ML	218031
+Koudougou	T	12.2519	-2.3669	Centre-Ouest	BF	160239
+Kousséri	T	12.0769	15.0306	Nordligaste regionen	CM	139024
+Kouvola	T	60.8667	26.7000	Kymmenedalen	FI	78094
+Koulikoro	T	12.8627	-7.5598		ML	64128
+Koumra	T	8.9159	17.5505	Mandoul	TD	54109
+Koupéla	T	12.1786	-0.3510	Centre-Est	BF	49372
+Koumbia	T	11.8000	-13.5000	Boke Region	GN	45970
+Kouango	T	4.9934	19.9619	Ouaka	CF	36575
+Kouroussa	T	10.6500	-9.8833	Kankan Region	GN	36295
+Koungheul	T	13.9833	-14.8000	Kaffrine	SN	31149
+Koulamoutou	T	-1.1367	12.4640	Ogooué-Lolo	GA	30830
+Kouandé	T	6.4000	2.0667	Atlantique	BJ	27197
+Kourou	T	5.1628	-52.6427	Guyane	GF	24029
+Kouri	T	12.1840	-4.8028	Sikasso	ML	22991
+Koundara	T	12.4833	-13.3000	Boke Region	GN	22326
+Koungneul Sossé	T	13.9667	-14.8167	Kaffrine	SN	20942
+Koungou	T	-12.7336	45.2042		YT	18118
+Kouka	T	13.4345	-1.6136	Centre-Nord	BF	17286
+Koumpentoum	T	13.9833	-14.5667	Tambacounda	SN	15723
+Kouibly	T	7.2560	-7.2351	Montagnes	CI	15335
+Kouto	T	9.8903	-6.4092	Savanes	CI	14245
+Kouaméfra	T	6.5921	-5.4240	Goh-Djiboua	CI	11237
+Kouétinfla	T	6.6122	-6.0604	Sassandra-Marahoue	CI	10872
+Kounkané	T	12.9333	-14.0833	Kolda	SN	10798
+Kouta	T	5.4885	-5.2325	Goh-Djiboua	CI	10266
+Kouassi-Kouassikro	T	7.3414	-4.6771	Lacs	CI	10102
+Koubia	T	11.5863	-11.8948	Labé Region	GN	9909
+Koun Sat	T	10.6006	104.2796	Kampot	KH	9277
+Koulaéoué	T	7.0443	-7.8859	Montagnes	CI	8651
+Kouassi-Datékro	T	7.8175	-3.5256	Zanzan	CI	7965
+Koufália	T	40.7778	22.5719	Mellersta Makedonien	GR	7850
+Koulouan	T	6.9531	-7.6989	Montagnes	CI	7785
+Koujiang	T	26.0433	108.8625	Guizhou	CN	7477
+Koun-Fao	T	7.4876	-3.2525	Zanzan	CI	7114
+Kounahiri	T	7.7909	-5.8348	Woroba	CI	7107
+Koudougou	T	6.9353	-5.6663	Sassandra-Marahoue	CI	6924
+Koutouba	T	32.9400	104.9422	Gansu	CN	6808
+Kouan Houlé	T	7.3928	-8.2609	Montagnes	CI	6406
+Kouniohou	T	7.6667	0.8000	Plateaux	TG	5979
+Koumoudji	T	6.6445	-5.6374	Sassandra-Marahoue	CI	5773
+Kouk Trab	T	11.4046	104.8461	Kandal	KH	5464
+Koukoguhé	T	6.9106	-6.5657	Sassandra-Marahoue	CI	5226
+Kouénoufla Don	T	7.3545	-6.7515	Sassandra-Marahoue	CI	5213
+Koulalé	T	7.9580	-8.0686	Montagnes	CI	4736
+Koutoukro	T	5.6168	-3.5829	Lagunes	CI	4636
+Koudouyou	T	5.7638	-6.5119	Bas-Sassandra	CI	4556
+Koumibara	T	36.0557	138.4782	Nagano prefektur	JP	4353
+Koulikoro	T	7.8082	-7.1574	Montagnes	CI	4336
+Koupéro	T	5.8840	-6.8457	Bas-Sassandra	CI	4288
+Kou Loab	T	12.5409	106.0625	Kratie	KH	4037
+Kouakro	T	5.4440	-2.9064	Comoé District	CI	4005
+Kouego	T	8.0425	-6.7422	Woroba	CI	3947
+Kouadioukro	T	7.2553	-3.7675	Lacs	CI	3944
+Kouléyo	T	7.1674	-6.6721	Sassandra-Marahoue	CI	3672
+Koutsopódi	T	37.6843	22.7136	Peloponnese	GR	3254
+Koumac	T	-20.5667	164.2833	North Province	NC	3060
+Kouatchienkro	T	6.8919	-3.6123	Comoé District	CI	3030
+Kouasililié	T	5.7154	-5.5605	Goh-Djiboua	CI	2924
+Koudekerke	T	51.4817	3.5542	Zeeland	NL	2880
+Kouakouamékrou	T	7.2609	-3.0538	Zanzan	CI	2845
+Koudum	T	52.9155	5.4483	Friesland	NL	2820
+Kouafla	T	7.6075	-5.8760	Sassandra-Marahoue	CI	2700
+Kouakouagui	T	5.9301	-6.8018	Bas-Sassandra	CI	2575
+Koua	T	7.5057	-7.2702	Montagnes	CI	2450
+Kouata	T	7.8926	-5.8281	Woroba	CI	2413
+Kouakou	T	6.9985	-5.5124	Sassandra-Marahoue	CI	2374
+Kourou	T	8.8333	-4.3333	Savanes	CI	2330
+Kouroundiala	T	9.0984	-4.7593	Savanes	CI	2324
+Koundoudougou	T	8.3947	-4.6636	Vallée du Bandama	CI	2306
+Kouassianiaguéné	T	7.3889	-3.0375	Zanzan	CI	2252
+Koumbala	T	9.5210	-5.1746	Savanes	CI	2219
+Kouakoussekro	T	7.2901	-4.1545	Lacs	CI	2171
+Koupéla	T	7.0614	-5.7611	Sassandra-Marahoue	CI	2145
+Kouassi-Nawa	T	8.1185	-2.9109	Zanzan	CI	2144
+Kouakoudougou	T	7.7704	-4.2449	Lacs	CI	2096
+Kountze	T	30.3716	-94.3124	Texas	US	2083
+Kouaméagui	T	5.4752	-6.4727	Bas-Sassandra	CI	2079
+Kouakoukrakro	T	7.4738	-3.2510	Zanzan	CI	2065
+Kourula	T	61.0463	28.1307	Södra Karelen	FI	2010
+Kouakou-Kankrou	T	7.9690	-3.6277	Zanzan	CI	2007
+Kouassiblékro	T	7.6727	-4.9463	Vallée du Bandama	CI	1993
+Kouts	T	41.3167	-87.0259	Indiana	US	1967
+Kouvarás	T	37.8271	23.9672	Attica	GR	1932
+Kouakro	T	6.6514	-4.4382	Comoé District	CI	1895
+Koulaéré	T	7.3830	-7.2057	Montagnes	CI	1879
+Kouassidiotékro	T	7.1335	-3.9585	Lacs	CI	1860
+Koussorokaha	T	9.6375	-5.1226	Savanes	CI	1849
+Kouk Thlok	T	10.9033	105.0331	Takeo	KH	1827
+Kouroukono-Dioulasso	T	8.0537	-4.4461	Vallée du Bandama	CI	1810
+Koutiourou	T	7.4333	-7.3500	Montagnes	CI	1790
+Koulotyokaha	T	9.6076	-5.4187	Savanes	CI	1775
+Kouřim	T	50.0031	14.9770	Mellersta Böhmen	CZ	1772
+Kouadiotékro	T	6.5611	-4.7425	Comoé District	CI	1752
+Koubi	T	7.1283	-5.1806	Lacs	CI	1724
+Kouroulingué	T	10.1694	-7.2912	Denguélé	CI	1670
+Kouayaguiépleu	T	6.9460	-8.2982	Montagnes	CI	1652
+Kouaïsséizra	T	7.5592	-5.9118	Sassandra-Marahoue	CI	1628
+Kouarabo	T	7.8049	-5.6980	Vallée du Bandama	CI	1617
+Koulopankaha	T	8.8198	-5.7409	Savanes	CI	1611
+Kouassissérénou	T	7.6527	-2.9074	Zanzan	CI	1608
+Kouitongouiné II	T	7.3583	-7.6441	Montagnes	CI	1597
+Kouadiokro	T	6.6151	-3.8194	Lacs	CI	1582
+Koulokaha	T	8.9045	-5.0348	Vallée du Bandama	CI	1577
+Kouamé-Lékro	T	7.3155	-4.0730	Lacs	CI	1565
+Kouassidougou	T	8.0262	-3.4574	Zanzan	CI	1559
+Kougbèré	T	8.4147	-5.8149	Woroba	CI	1554
+Kouban	T	10.2439	-7.4153	Denguélé	CI	1546
+Koumokro	T	7.0139	-4.4700	Lacs	CI	1542
+Kouamékro	T	6.1916	-4.4392	Lagunes	CI	1520
+Kouafo-Akidom	T	8.2047	-2.8485	Zanzan	CI	1497
+Koundé	T	10.0191	-6.1631	Savanes	CI	1497
+Koumouékro	T	7.8510	-3.6938	Zanzan	CI	1481
+Kouandi-Ndakro	T	7.5790	-4.0010	Lacs	CI	1462
+Koudébo Dan	T	7.7396	-5.5267	Vallée du Bandama	CI	1462
+Kouroukouna	T	9.2890	-5.1985	Vallée du Bandama	CI	1427
+Kouohara	T	8.4550	-4.6693	Vallée du Bandama	CI	1419
+Koutoukounou	T	7.1463	-4.0181	Lacs	CI	1411
+Koubéba	T	6.2635	-4.5550	Comoé District	CI	1409
+Kouadjannikro	T	7.6298	-4.7497	Vallée du Bandama	CI	1402
+Kouassikro	T	7.6000	-4.3500	Lacs	CI	1400
+Kouassi Kouamékro	T	7.9189	-5.7087	Vallée du Bandama	CI	1398
+Kouépleu	T	7.2034	-7.9370	Montagnes	CI	1396
+Koua	T	-11.4051	43.3471	Grande Comore	KM	1391
+Koulousson	T	10.6937	-6.3682	Savanes	CI	1385
+Kouwovogo	T	9.6288	-5.5514	Savanes	CI	1336
+Kouadio-Sakassou	T	7.4822	-5.5757	Vallée du Bandama	CI	1322
+Kouadiokrou	T	7.0950	-3.0353	Zanzan	CI	1320
+Kouadjokro	T	6.0040	-4.5190	Lagunes	CI	1296
+Kouablazra	T	7.2803	-6.2473	Sassandra-Marahoue	CI	1284
+Kouakro-Mizron	T	7.8345	-5.0789	Vallée du Bandama	CI	1271
+Kouadiokoto	T	7.9619	-3.4691	Zanzan	CI	1260
+Kouénoufla	T	7.4550	-6.3398	Sassandra-Marahoue	CI	1258
+Kouamé-Akaffoukro	T	7.1179	-4.8613	Lacs	CI	1231
+Kouroudoufla	T	6.6029	-6.0446	Sassandra-Marahoue	CI	1231
+Kouinfla	T	7.5414	-5.9668	Sassandra-Marahoue	CI	1213
+Koulokakaha	T	9.4656	-5.5738	Savanes	CI	1200
+Kouyatouo	T	7.0546	-8.0935	Montagnes	CI	1200
+Koulinlé	T	7.1501	-7.5207	Montagnes	CI	1196
+Kouisra	T	7.1421	-7.4537	Montagnes	CI	1177
+Koûta Boûyya	T	11.0161	41.9619	Dikhil	DJ	1161
+Kouloúra	T	40.5465	22.3179	Mellersta Makedonien	GR	1156
+Kout na Šumavě	T	49.4025	13.0021	Plzeň Region	CZ	1140
+Kouassi-Ngatakro	T	7.3840	-3.9942	Lacs	CI	1134
+Koutselió	T	39.5881	20.9120	Epirus	GR	1118
+Kouloukorosso	T	9.4742	-4.9740	Savanes	CI	1104
+Kouadio-Etienkro	T	6.7947	-4.7495	Lacs	CI	1103
+Kouassi-Badoukro	T	7.4093	-3.2060	Zanzan	CI	1090
+Kouréfla	T	7.5222	-5.9785	Sassandra-Marahoue	CI	1079
+Kouléa	T	7.4100	-7.3990	Montagnes	CI	1061
+Krokudden	T	60.1526	24.7647	Nyland	FI	1038	Koukkuniemi
+Kountiguisso	T	8.5175	-7.3733	Woroba	CI	1034
+Kouadioagui	T	5.3468	-6.6295	Bas-Sassandra	CI	1031
+Kouadio-Kissikro	T	7.4410	-3.0224	Zanzan	CI	1027
+Kouassi-Périta	T	6.9360	-5.6435	Sassandra-Marahoue	CI	1026
+Kouatoutou	T	7.7142	-3.0701	Zanzan	CI	1025
+Kouakro	T	7.7972	-4.8325	Vallée du Bandama	CI	1022
+Koukouritié	T	7.8164	-5.3177	Vallée du Bandama	CI	999
+Kouadiodongokro	T	7.4000	-3.0333	Zanzan	CI	996
+Koumbara	T	8.7298	-7.0336	Woroba	CI	989
+Kounouman	T	9.4195	-6.3624	Savanes	CI	967
+Kounice	T	50.1077	14.8559	Mellersta Böhmen	CZ	948
+Kouadjo Ndrikro	T	7.4179	-4.6658	Lacs	CI	937
+Kouadio-Kouassikro	T	5.7039	-3.4226	Lagunes	CI	935
+Kouassikro	T	7.5475	-3.9568	Lacs	CI	933
+Kouyabli	T	6.5405	-8.4138	Montagnes	CI	922
+Kouakro-Bovouanso	T	7.8434	-3.4547	Zanzan	CI	903
+Kouakou Lékikro	T	6.8261	-4.5987	Lacs	CI	899
+Kouklia	T	34.7099	32.5733	Eparchía Páfou	CY	892
+Koufóvouno	T	41.3553	26.4369	Östra Makedonien och Thrakien	GR	883
+Kouadro Gbangakro	T	7.4450	-4.9847	Lacs	CI	819
+Kouabo	T	7.5062	-4.9435	Vallée du Bandama	CI	812
+Koumala	T	-21.6167	149.2500	Queensland	AU	808
+Kouassikouma	T	8.0495	-3.0993	Zanzan	CI	807
+Kouadi Prikro	T	7.4402	-5.1201	Vallée du Bandama	CI	805
+Kouakou Kouadjokro	T	7.5557	-4.6861	Vallée du Bandama	CI	792
+Kouadiokro	T	7.6820	-3.4946	Zanzan	CI	786
+Koutsourás	T	35.0334	25.9473	Kreta	GR	775
+Kouroukoro	T	7.9490	-6.4225	Woroba	CI	772
+Kouadiokro	T	7.7534	-5.4022	Vallée du Bandama	CI	768
+Kouanzra	T	7.2165	-6.1772	Sassandra-Marahoue	CI	767
+Koulomia	T	8.0438	-4.1865	Vallée du Bandama	CI	764
+Koumabo	T	7.6053	-5.4081	Vallée du Bandama	CI	735
+Kouamébonikro	T	7.7111	-3.3660	Zanzan	CI	733
+Kouaminakro	T	7.7847	-4.3897	Lacs	CI	718
+Kouassi Golikro	T	7.7600	-5.1940	Vallée du Bandama	CI	712
+Kouassi Kokro	T	7.3810	-5.3840	Vallée du Bandama	CI	698
+Kouassi Nguessankro	T	7.0644	-4.8507	Lacs	CI	668
+Kouakou Krémékro	T	7.9894	-5.2924	Vallée du Bandama	CI	662
+Kouéro	T	9.7852	-3.4583	Zanzan	CI	659
+Kouadio-Tanoukro	T	7.5275	-5.0750	Vallée du Bandama	CI	657
+Kouadiokro	T	7.9448	-5.4353	Vallée du Bandama	CI	655
+Kouadjo Miankro	T	7.7556	-5.0120	Vallée du Bandama	CI	655
+Kouassiblédiékro	T	7.4515	-5.0980	Vallée du Bandama	CI	655
+Kouakou Oussoukro	T	7.5158	-5.0947	Vallée du Bandama	CI	654
+Kouamé Yaokro	T	7.6945	-5.2170	Vallée du Bandama	CI	644
+Kourbini	T	9.2629	-2.8615	Zanzan	CI	639
+Kouamé-Dari	T	7.6714	-2.9282	Zanzan	CI	636
+Kouami-Kofikro	T	7.5244	-4.0213	Lacs	CI	631
+Koumabo	T	7.5226	-5.0612	Vallée du Bandama	CI	620
+Koubikro	T	6.9322	-4.6382	Lacs	CI	589
+Kouyafla	T	7.4859	-6.2125	Sassandra-Marahoue	CI	579
+Koumingékaha	T	9.4399	-5.5131	Savanes	CI	576
+Kouamé-Boussikro	T	7.4842	-4.0150	Lacs	CI	569
+Kouassikrokouri	T	7.5639	-3.9191	Lacs	CI	569
+Koutsounári	T	35.0149	25.8294	Kreta	GR	566
+Kouassibilédougou	T	7.7364	-3.7267	Zanzan	CI	562
+Kouakoublékro	T	7.6893	-5.3079	Vallée du Bandama	CI	561
+Kourtési	T	37.9778	21.3198	West Greece	GR	554
+Kouffouo	T	8.0247	-2.9521	Zanzan	CI	549
+Kouébo-Kan	T	7.4812	-5.5751	Vallée du Bandama	CI	547
+Kouloumitan	T	9.6186	-4.2079	Zanzan	CI	537
+Koúmani	T	37.7907	21.7538	West Greece	GR	529
+Kouamé-Bonou	T	6.6764	-5.1222	Lacs	CI	522
+Kouakoutankrou	T	7.4944	-2.9997	Zanzan	CI	519
+Koubi	T	7.0338	-5.6364	Sassandra-Marahoue	CI	518
+Kouadio-Amanikro	T	7.6872	-4.3531	Lacs	CI	515
+Kouakou Ebinikro	T	7.0043	-4.7476	Lacs	CI	512
+Kouami Konlankro	T	7.4706	-4.7900	Lacs	CI	506
+Koubri	T	12.1979	-1.4066	Centre	BF
+Koujiahe	T	34.7188	107.0644	Shaanxi	CN
+Koula	T	13.1138	-7.6523	Koulikoro	ML
+Koumandjanbougou	T	11.4466	-8.9755	Kankan Region	GN
+Koun Mom	T	13.5777	106.7729	Ratanakiri	KH
+Kouqian	T	43.6648	126.4989	Jilin	CN
+Koutou	T	38.6045	114.3838	Hebei	CN
+Kouzhen	T	34.7089	108.6975	Shaanxi	CN
+Kou’an	T	32.3082	119.8757	Jiangsu	CN
+Kougstasjön	s	63.4134	13.7790	Alsen, Krokoms kommun	SE
+Koukkujoki	a	67.6573	21.5515	Kiruna kommun	SE
+Koukkujärvi	s	66.6204	23.5582	Övertorneå kommun	SE
+Koukkujärvi	s	67.3438	20.6844	Gällivare kommun	SE
+Koukkujärvi	s	67.3722	22.0215	Tärendö, Pajala kommun	SE
+Koukkujärvi	s	67.5990	22.5976	Junosuando, Pajala kommun	SE
+Koukkuoja	a	66.6130	23.5585	Övertorneå kommun	SE
+Koulusjoki	a	68.2713	22.3004	Karesuando, Kiruna kommun	SE
+Koulusjokki	a	68.2675	22.2609	Karesuando, Kiruna kommun	SE
+Koulusjärvi	s	68.2667	22.3002	Karesuando, Kiruna kommun	SE
+Kouluslompolo	s	68.2605	22.3231	Karesuando, Kiruna kommun	SE
+Koutajoki	a	66.8667	21.6167	Norrbotten	SE
+Koutelisjärvet	s	67.3953	20.6468	Gällivare kommun	SE
+Koutnahanautsijoki	a	68.7103	21.3757	Karesuando, Kiruna kommun	SE
+Koutojoki	a	66.8784	21.4458	Gällivare kommun	SE
+Koutojoki	a	67.8326	22.4530	Kiruna kommun	SE
+Koutojärvi	s	66.1194	23.4939	Hietaniemi, Övertorneå kommun	SE
+Koutojärvi	s	66.8862	21.3130	Gällivare kommun	SE
+Koutojärvi	s	67.6633	21.6091	Kiruna kommun	SE
+Koutooja	a	66.1223	23.5062	Hietaniemi, Övertorneå kommun	SE
+Kouttajoki	a	68.5215	21.9373	Karesuando, Kiruna kommun	SE
+Kouttalahti	s	68.5215	21.9611	Karesuando, Kiruna kommun	SE
+Kouttaniva	s	68.5839	21.7868	Karesuando, Kiruna kommun	SE
+Koubeek	a	50.7576	4.0614	Flandern	BE
+Koudanoja	a	66.5815	28.8047	Itä-Lappi, Lappland	FI
+Koudebeek	a	51.2167	4.4833	Provincie Antwerpen, Flandern	BE
+Koudevaart	a	53.2502	5.6292	Friesland	NL
+Koudoumís Réma	a	35.1801	25.9255	Kreta	GR
+Koudumervaart	a	52.9117	5.4304	Friesland	NL
+Koudéles Réma	a	39.1072	22.3910	Central Greece	GR
+Kouerjoki	a	64.9580	27.7346	Kehys-Kainuu, Kajanaland	FI
+Kouerjärvi	s	64.9368	27.7918	Kehys-Kainuu, Kajanaland	FI
+Kouerjärvi	s	65.9333	27.7667	Lappland	FI
+Koufáras Réma	a	35.2742	24.3004	Kreta	GR
+Koufós Réma	a	38.3959	26.1359	Chios, North Aegean	GR
+Kouhinjoki	a	62.0247	26.3565	Mikkeli, Södra Savolax	FI
+Kouhinlampi	s	62.0463	26.3378	Mikkeli, Södra Savolax	FI
+Kouhinoja	a	60.4975	23.9400	Helsinki sub-region, Nyland	FI
+Koukaslampi	s	62.5865	30.5777	Joensuu, Norra Karelen	FI
+Koukelolampi	s	63.8780	28.7859	Kajaani, Kajanaland	FI
+Koukeroinen	s	63.4912	25.0461	Nivala-Haapajärvi, Norra Österbotten	FI
+Koukerolammit	s	62.0616	23.4930	Tampere, Birkaland	FI
+Koukerolampi	s	63.3660	24.4176	Kaustinen, Mellersta Österbotten	FI
+Koukerolampi	s	64.3809	29.0214	Kehys-Kainuu, Kajanaland	FI
+Koukerolampi	s	64.3875	29.1222	Kehys-Kainuu, Kajanaland	FI
+Koukerolampi	s	64.3916	28.9363	Kehys-Kainuu, Kajanaland	FI
+Koukeronlampi	s	64.2970	28.8870	Kehys-Kainuu, Kajanaland	FI
+Koukinkorvenoja	a	64.1573	23.7499	Ylivieska, Norra Österbotten	FI
+Koukistonjärvi	s	65.3532	25.5319	Oulunkaari, Norra Österbotten	FI
+Koukjärvenoja	a	61.3396	26.3198	Lahti, Päijänne-Tavastland	FI
+Koukjärvi	s	60.5825	25.6913	Porvoo, Nyland	FI
+Koukjärvi	s	61.3400	26.3168	Lahti, Päijänne-Tavastland	FI
+Koukkajoki	a	61.3558	26.4266	Mikkeli, Södra Savolax	FI
+Koukkalammit	s	61.2927	26.3922	Lahti, Päijänne-Tavastland	FI
+Koukkallaanselkä	s	60.7402	27.9648	Lappeenranta, Södra Karelen	FI
+Koukkarinlampi	s	62.1943	30.5614	Keski-Karjala, Norra Karelen	FI
+Koukkelonpuro	a	62.9460	28.7221	Koillis-Savo, Landskapet Norra Savolax	FI
+Koukkeronlampi	s	64.3513	29.1015	Kehys-Kainuu, Kajanaland	FI
+Koukku-Käyränen	s	63.4905	25.1165	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koukkuinjoki	a	61.6494	29.5755	Imatra, Södra Karelen	FI
+Koukkujoki	a	61.3092	26.1274	Lahti, Päijänne-Tavastland	FI
+Koukkujoki	a	62.8847	30.2687	Joensuu, Norra Karelen	FI
+Koukkujoki	a	62.9351	25.5068	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koukkujärvi	s	60.8148	25.5208	Lahti, Päijänne-Tavastland	FI
+Koukkujärvi	s	61.1422	24.8949	Hämeenlinna, Egentliga Tavastland	FI
+Koukkujärvi	s	61.3028	24.8488	Tampere, Birkaland	FI
+Koukkujärvi	s	61.4194	23.8938	Tampere, Birkaland	FI
+Koukkujärvi	s	61.4338	23.7954	Tampere, Birkaland	FI
+Koukkujärvi	s	61.4377	25.2190	Lahti, Päijänne-Tavastland	FI
+Koukkujärvi	s	61.4459	26.4147	Mikkeli, Södra Savolax	FI
+Koukkujärvi	s	61.4667	22.7962	Lounais-Pirkanmaa, Birkaland	FI
+Koukkujärvi	s	61.5227	23.5099	Tampere, Birkaland	FI
+Koukkujärvi	s	61.6183	24.1369	Tampere, Birkaland	FI
+Koukkujärvi	s	61.6359	24.1213	Tampere, Birkaland	FI
+Koukkujärvi	s	61.6595	24.2264	Tampere, Birkaland	FI
+Koukkujärvi	s	61.6866	24.4549	Tampere, Birkaland	FI
+Koukkujärvi	s	61.8042	25.0267	Jämsä, Mellersta Finland	FI
+Koukkujärvi	s	61.8278	24.7731	Jämsä, Mellersta Finland	FI
+Koukkujärvi	s	62.0795	25.3350	Jyväskylä, Mellersta Finland	FI
+Koukkujärvi	s	62.0944	24.2917	Ylä-Pirkanmaa, Birkaland	FI
+Koukkujärvi	s	62.9102	25.5536	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koukkujärvi	s	66.0390	26.1295	Rovaniemi, Lappland	FI
+Koukkujärvi	s	66.0844	26.5692	Lappland	FI
+Koukkujärvi	s	66.2232	24.4851	Kemi-Tornio, Lappland	FI
+Koukkukoski	a	62.0463	23.5820	Tampere, Birkaland	FI
+Koukkukoski	a	63.3366	28.7800	Joensuu, Norra Karelen	FI
+Koukkulammi	s	60.5850	24.1060	Nyland	FI
+Koukkulammi	s	61.5757	21.9928	Pori, Satakunta	FI
+Koukkulammi	s	61.6840	24.4712	Tampere, Birkaland	FI
+Koukkulammi	s	61.7303	25.2118	Tampere, Birkaland	FI
+Koukkulammi	s	61.9765	24.0807	Ylä-Pirkanmaa, Birkaland	FI
+Koukkulammi	s	62.0404	25.1383	Jämsä, Mellersta Finland	FI
+Koukkulammi	s	62.0663	24.8818	Jämsä, Mellersta Finland	FI
+Koukkulammi	s	62.0830	23.7222	Ylä-Pirkanmaa, Birkaland	FI
+Koukkulamminpuro	a	62.0749	24.8900	Jämsä, Mellersta Finland	FI
+Koukkulammit	s	61.8993	25.2800	Jämsä, Mellersta Finland	FI
+Koukkulammit	s	62.1323	24.7820	Keuruu, Mellersta Finland	FI
+Koukkulammit	s	62.3839	24.4858	Keuruu, Mellersta Finland	FI
+Koukkulammit	s	62.4744	30.8272	Joensuu, Norra Karelen	FI
+Koukkulammit	s	62.6458	26.4884	Äänekoski, Mellersta Finland	FI
+Koukkulampi	s	61.0718	27.9959	Lappeenranta, Södra Karelen	FI
+Koukkulampi	s	61.7039	29.0405	Savonlinna, Södra Savolax	FI
+Koukkulampi	s	62.2288	25.0160	Keuruu, Mellersta Finland	FI
+Koukkulampi	s	62.2298	24.7410	Keuruu, Mellersta Finland	FI
+Koukkulampi	s	62.2769	25.4135	Jyväskylä, Mellersta Finland	FI
+Koukkulampi	s	62.3956	26.8937	Pieksämäki, Södra Savolax	FI
+Koukkulampi	s	62.4408	24.2461	Keuruu, Mellersta Finland	FI
+Koukkulampi	s	62.4575	25.1435	Keuruu, Mellersta Finland	FI
+Koukkulampi	s	62.5338	24.9219	Keuruu, Mellersta Finland	FI
+Koukkulampi	s	62.6775	25.4432	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koukkulampi	s	62.7268	26.6497	Sisä-Savo, Landskapet Norra Savolax	FI
+Koukkulampi	s	62.8777	31.1498	Joensuu, Norra Karelen	FI
+Koukkulampi	s	62.8888	30.3263	Joensuu, Norra Karelen	FI
+Koukkulampi	s	63.2771	30.3463	Pielisen Karjala, Norra Karelen	FI
+Koukkulampi	s	63.3591	28.4702	Koillis-Savo, Landskapet Norra Savolax	FI
+Koukkulampi	s	63.3925	24.4153	Mellersta Österbotten	FI
+Koukkulampi	s	63.4910	25.1603	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koukkulampi	s	63.7165	24.9080	Ylivieska, Norra Österbotten	FI
+Koukkulampi	s	63.8571	29.6263	Pielisen Karjala, Norra Karelen	FI
+Koukkulampi	s	63.8617	30.1392	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	63.8854	30.2033	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	63.9400	29.2283	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	63.9663	30.2343	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	64.1061	29.3601	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	64.1257	30.2668	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	64.1868	28.8835	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	64.3108	29.3167	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	65.1601	29.8151	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	65.4432	29.4383	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	65.4722	29.6990	Kehys-Kainuu, Kajanaland	FI
+Koukkulampi	s	65.5902	29.6628	Koillismaa, Norra Österbotten	FI
+Koukkulampi	s	65.6895	29.8352	Koillismaa, Norra Österbotten	FI
+Koukkulampi	s	65.7402	29.7676	Koillismaa, Norra Österbotten	FI
+Koukkulampi	s	65.8741	29.6396	Koillismaa, Norra Österbotten	FI
+Koukkulampi	s	66.0077	29.1621	Koillismaa, Norra Österbotten	FI
+Koukkulampi	s	66.3821	27.2416	Itä-Lappi, Lappland	FI
+Koukkulanlammit	s	66.8100	25.6358	Lappland	FI
+Koukkulanmutka	a	63.9733	23.6796	Kokkola, Mellersta Österbotten	FI
+Koukkuluoma	a	62.2744	23.3685	Ylä-Pirkanmaa, Birkaland	FI
+Koukkuluoma	a	62.8597	23.2777	Seinäjoki, Södra Österbotten	FI
+Koukkuluoma	a	63.1473	22.7914	Seinäjoki, Södra Österbotten	FI
+Koukkunen	s	63.5010	25.0383	Nivala-Haapajärvi, Norra Österbotten	FI
+Koukkuoja	a	60.9521	26.7863	Kouvola, Kymmenedalen	FI
+Koukkuoja	a	61.0404	26.2297	Lahti, Päijänne-Tavastland	FI
+Koukkuoja	a	62.0281	25.3022	Jämsä, Mellersta Finland	FI
+Koukkuoja	a	62.0788	23.5930	Tampere, Birkaland	FI
+Koukkuoja	a	66.0696	26.5855	Rovaniemi, Lappland	FI
+Koukkuoja	a	66.2019	24.5061	Kemi-Tornio, Lappland	FI
+Koukkuoja	a	67.5323	28.4736	Itä-Lappi, Lappland	FI
+Koukkupuro	a	62.6460	30.6934	Joensuu, Norra Karelen	FI
+Koukkupuro	a	65.6923	29.8255	Koillismaa, Norra Österbotten	FI
+Koukkupuro	a	65.7412	29.7347	Koillismaa, Norra Österbotten	FI
+Koukkupuro	a	65.7737	30.0553	Koillismaa, Norra Österbotten	FI
+Koukkusenpuro	a	63.5060	25.0226	Nivala-Haapajärvi, Norra Österbotten	FI
+Koukkustenkoski	a	61.0453	24.8430	Hämeenlinna, Egentliga Tavastland	FI
+Koukkusuvanto	a	65.8189	25.3210	Kemi-Tornio, Lappland	FI
+Koukkusuvanto	a	67.5370	28.4708	Itä-Lappi, Lappland	FI
+Kouklampi	s	61.4604	28.9587	Imatra, Södra Karelen	FI
+Koukojoki	a	64.7007	29.4605	Kehys-Kainuu, Kajanaland	FI
+Koukokoski	a	64.6652	25.6016	Oulu, Norra Österbotten	FI
+Koukolampi	s	62.3112	28.1975	Varkaus, Landskapet Norra Savolax	FI
+Koukolampi	s	62.5041	31.0714	Joensuu, Norra Karelen	FI
+Koukolampi	s	63.4226	29.8152	Pielisen Karjala, Norra Karelen	FI
+Koukolampi	s	63.4963	26.5110	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukolampi	s	63.8828	29.3539	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	63.9246	27.0341	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukolampi	s	63.9308	29.5062	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	63.9507	29.8383	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	63.9740	27.0809	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukolampi	s	64.1823	30.1536	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	64.1961	29.2843	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	64.3583	29.3342	Kehys-Kainuu, Kajanaland	FI
+Koukolampi	s	64.6731	29.3903	Kehys-Kainuu, Kajanaland	FI
+Koukonen	s	62.3613	26.7558	Jyväskylä, Mellersta Finland	FI
+Koukopuro	a	63.4861	26.5112	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukopuro	a	63.7611	26.9080	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukopuro	a	63.9293	29.5384	Kehys-Kainuu, Kajanaland	FI
+Koukopuro	a	64.0095	28.1886	Kajaani, Kajanaland	FI
+Koukopuro	a	64.1101	26.7471	Haapavesi-Siikalatva, Norra Österbotten	FI
+Koukopuro	a	64.1754	30.1499	Kehys-Kainuu, Kajanaland	FI
+Koukopuro	a	64.2035	29.2692	Kehys-Kainuu, Kajanaland	FI
+Koukopuro	a	64.3049	28.5498	Kajaani, Kajanaland	FI
+Koukopuro	a	64.3493	29.3103	Kehys-Kainuu, Kajanaland	FI
+Koukoumaníri Potamós	a	40.0167	21.0000		GR
+Koukovirta	a	63.4768	26.5821	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukoúra Réma	a	38.2219	25.9152	Chios, North Aegean	GR
+Koukun Koukku	s	63.7694	24.5538	Ylivieska, Norra Österbotten	FI
+Koukunjoki	a	62.4022	26.9506	Pieksämäki, Södra Savolax	FI
+Koukunjoki	a	63.5770	27.3258	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukunjärvi	s	63.7576	24.4172	Kaustinen, Mellersta Österbotten	FI
+Koukunlampi	s	63.5551	27.3606	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukunlampi	s	66.2598	26.7136	Rovaniemi, Lappland	FI
+Koukunoja	a	60.7690	25.2264	Helsinki sub-region, Nyland	FI
+Koukunoja	a	65.7029	27.9233	Koillismaa, Norra Österbotten	FI
+Koukunoja	a	68.3692	23.6459	Tunturi-Lappi, Lappland	FI
+Koukunpuro	a	63.5682	27.3686	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukunpuro	a	63.6178	27.7675	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukístra Réma	a	38.2920	23.6969		GR
+Kouliainen	s	63.5604	29.8289	Pielisen Karjala, Norra Karelen	FI
+Kouliaislampi	s	63.5755	29.7653	Pielisen Karjala, Norra Karelen	FI
+Koululampi	s	62.4429	25.6853	Jyväskylä, Mellersta Finland	FI
+Koulumajärvi	s	67.4464	25.6121	Tunturi-Lappi, Lappland	FI
+Koulunjoki	a	62.7988	26.1658	Äänekoski, Mellersta Finland	FI
+Koulunlampi	s	61.4681	29.3296	Imatra, Södra Karelen	FI
+Koulunlampi	s	62.3088	25.6093	Jyväskylä, Mellersta Finland	FI
+Koulunoja	a	61.8223	23.1789	Luoteis-Pirkanmaa, Birkaland	FI
+Kouluslammit	s	67.2070	29.2391	Itä-Lappi, Lappland	FI
+Koum Träsket	s	60.1740	21.7715	Åboland-Turunmaa, Egentliga Finland	FI
+Koumanoja	a	61.0138	22.0684	Satakunta	FI
+Koumpourgianítiko Réma	a	39.2994	21.4664	Nomós Kardhítsas, Thessaly	GR
+Kourajoki	a	61.0940	22.6833	Satakunta	FI
+Kourajoki	a	61.5160	22.7638	Lounais-Pirkanmaa, Birkaland	FI
+Kourajärvi	s	61.5416	22.7680	Birkaland	FI
+Kourajärvi	s	61.7019	22.5436	Pohjois-Satakunta, Satakunta	FI
+Kourajärvi	s	61.7743	24.5742	Ylä-Pirkanmaa, Birkaland	FI
+Kourajärvi	s	61.9072	24.9078	Jämsä, Mellersta Finland	FI
+Kourajärvi	s	62.1776	23.8750	Ylä-Pirkanmaa, Birkaland	FI
+Kourajärvi	s	62.2749	23.6351	Ylä-Pirkanmaa, Birkaland	FI
+Kourajärvi	s	62.6558	23.9825	Kuusiokunnat, Södra Österbotten	FI
+Kourakoski	a	61.5237	22.7585	Lounais-Pirkanmaa, Birkaland	FI
+Kouranjärvi	s	62.8059	25.3386	Österbotten	FI
+Kouranpuro	a	62.7830	25.4174	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kouraoja	a	62.1708	25.4176	Jyväskylä, Mellersta Finland	FI
+Kourapuro	a	62.6272	24.0080	Kuusiokunnat, Södra Österbotten	FI
+Kourapuro	a	62.6633	23.9665	Kuusiokunnat, Södra Österbotten	FI
+Kourijärvi	s	61.5545	22.1498	Satakunta	FI
+Kourijärvi	s	65.2069	25.4628	Oulu, Norra Österbotten	FI
+Kourilampi	s	65.0973	26.0009	Oulu, Norra Österbotten	FI
+Kourilampi	s	65.1720	27.6151	Oulunkaari, Norra Österbotten	FI
+Kourilampi	s	65.3160	25.5847	Oulu, Norra Österbotten	FI
+Kourilampi	s	65.3229	25.4991	Oulunkaari, Norra Österbotten	FI
+Kourilampi	s	65.5761	25.8338	Oulunkaari, Norra Österbotten	FI
+Kourinjärvi	s	64.1939	23.8471	Ylivieska, Norra Österbotten	FI
+Kourinjärvi	s	64.5860	25.3947	Raahe, Norra Österbotten	FI
+Kourinlampi	s	63.0497	30.4124	Pielisen Karjala, Norra Karelen	FI
+Kourinoja	a	61.5368	22.0744	Pori, Satakunta	FI
+Kourinoja	a	64.9384	25.7257	Oulu, Norra Österbotten	FI
+Kourioja	a	64.2007	24.5290	Ylivieska, Norra Österbotten	FI
+Kourioja	a	65.1078	25.9788	Oulu, Norra Österbotten	FI
+Kourislammit	s	62.8708	30.0115	Joensuu, Norra Karelen	FI
+Kourounoin	a	38.5845	25.9049	Chios, North Aegean	GR
+Kourouníon Réma	a	38.5887	25.9050	Chios, North Aegean	GR
+Kouroupitoú Réma	a	35.5422	24.1969	Kreta	GR
+Kourtaliótis Potamós	a	35.1527	24.4738	Kreta	GR
+Kourtalokharákia	a	35.2667	23.6000	Kreta	GR
+Kourujoki	a	62.5789	27.0541	Sisä-Savo, Landskapet Norra Savolax	FI
+Kourujärvet	s	64.5344	26.6069	Norra Österbotten	FI
+Kourujärvi	s	61.1129	21.5467	Satakunta	FI
+Kourujärvi	s	62.5689	26.9998	Sisä-Savo, Landskapet Norra Savolax	FI
+Kourukivenoja	a	63.0632	22.2049	Vaasa, Österbotten	FI
+Kourulammi	s	61.1417	21.8268	Rauma, Satakunta	FI
+Kourulamminoja	a	61.1212	21.8392	Rauma, Satakunta	FI
+Kourulammit	s	66.5186	28.7138	Itä-Lappi, Lappland	FI
+Kourulampi	s	61.7357	28.3356	Savonlinna, Södra Savolax	FI
+Kourulampi	s	62.4282	23.6238	Kuusiokunnat, Södra Österbotten	FI
+Kourulampi	s	62.7725	25.2411	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kourulampi	s	62.8715	28.3322	Koillis-Savo, Landskapet Norra Savolax	FI
+Kourulampi	s	63.0171	27.5959	Kuopio, Landskapet Norra Savolax	FI
+Kourulampi	s	63.1755	25.3160	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kourulampi	s	63.2318	25.7294	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kourulampi	s	63.2376	30.4211	Pielisen Karjala, Norra Karelen	FI
+Kourulampi	s	63.5825	25.3089	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kourulampi	s	63.6128	25.0737	Nivala-Haapajärvi, Norra Österbotten	FI
+Kourulampi	s	63.9381	29.1622	Kajaani, Kajanaland	FI
+Kourulampi	s	64.0065	30.0794	Kehys-Kainuu, Kajanaland	FI
+Kourulampi	s	64.0459	30.0267	Kehys-Kainuu, Kajanaland	FI
+Kourulampi	s	64.2925	27.6541	Kajaani, Kajanaland	FI
+Kourulampi	s	64.2977	28.2894	Kajaani, Kajanaland	FI
+Kourulampi	s	64.5630	24.9429	Raahe, Norra Österbotten	FI
+Kourulampi	s	65.1463	28.4164	Kehys-Kainuu, Kajanaland	FI
+Kourulampi	s	66.3707	29.2991	Koillismaa, Norra Österbotten	FI
+Kourunpuro	a	63.1965	30.1581	Pielisen Karjala, Norra Karelen	FI
+Kouruoja	a	61.2607	26.9927	Mikkeli, Södra Savolax	FI
+Kouruoja	a	61.7932	27.3505	Mikkeli, Södra Savolax	FI
+Kourupuro	a	62.4327	24.4859	Keuruu, Mellersta Finland	FI
+Kourupuro	a	63.5681	26.8021	Ylä-Savo, Landskapet Norra Savolax	FI
+Kourupuro	a	63.7566	29.2178	Pielisen Karjala, Norra Karelen	FI
+Kousajärvi	s	67.9474	25.0762	Tunturi-Lappi, Lappland	FI
+Kousanjärvi	s	61.3461	26.4483	Södra Savolax	FI
+Kousaoja	a	67.8798	25.1540	Tunturi-Lappi, Lappland	FI
+Kousioja	a	67.4546	27.0834	Pohjois-Lappi, Lappland	FI
+Kousloú Réma	a	41.2667	23.5000		GR
+Koussanlampi	s	61.4675	29.4862	Imatra, Södra Karelen	FI
+Koussanlampi	s	62.9442	30.0594	Joensuu, Norra Karelen	FI
+Koussanoja	a	61.4883	29.4961	Imatra, Södra Karelen	FI
+Kousujärvenoja	a	68.4690	24.4362	Tunturi-Lappi, Lappland	FI
+Kousukka	s	68.5298	22.2034	Lappland	FI
+Koutajoki	a	63.0320	26.4953	Ylä-Savo, Landskapet Norra Savolax	FI
+Koutajoki	a	66.5081	29.1395	Lappland	FI
+Koutajärvi	s	63.1454	26.3067	Landskapet Norra Savolax	FI
+Koutajärvi	s	66.5686	28.8570	Lappland	FI
+Koutalampi	s	63.7869	29.7072	Pielisen Karjala, Norra Karelen	FI
+Koutalampi	s	64.2731	27.5034	Kajaani, Kajanaland	FI
+Koutalampi	s	66.5631	28.8417	Itä-Lappi, Lappland	FI
+Koutalatva	a	66.6135	28.7988	Itä-Lappi, Lappland	FI
+Koutavaaranjärvi	s	68.9399	27.0037	Pohjois-Lappi, Lappland	FI
+Koutelokummunoja	a	67.0032	28.3435	Itä-Lappi, Lappland	FI
+Koutelonjoki	a	67.0207	27.8873	Lappland	FI
+Kouterbeek	a	50.8000	3.7667	Provincie Oost-Vlaanderen, Flandern	BE
+Kouterkensbeek	a	50.9415	3.8618	Provincie Oost-Vlaanderen, Flandern	BE
+Kouterojoki	a	67.4672	28.5404	Lappland	FI
+Kouterolampi	s	67.4160	28.6786	Itä-Lappi, Lappland	FI
+Koutifarína Réma	a	37.3506	22.1467	Peloponnese	GR
+Kouto-oja	a	66.8368	28.8976	Itä-Lappi, Lappland	FI
+Koutokeino-oja	a	68.3962	25.3396	Pohjois-Lappi, Lappland	FI
+Koutokeino-ojansuunniva	a	68.3966	25.3390	Pohjois-Lappi, Lappland	FI
+Koutolampi	s	66.8332	28.8999	Itä-Lappi, Lappland	FI
+Koutuanjärvi	s	65.4213	26.0628	Norra Österbotten	FI
+Koutuanoja	a	65.3481	26.0743	Oulu, Norra Österbotten	FI
+Koutujärvi	s	67.7789	27.7231	Pohjois-Lappi, Lappland	FI
+Koutusjoki	a	66.6065	24.3279	Torniolaakso, Lappland	FI
+Koutusjärvi	s	66.6655	24.2447	Lappland	FI
+Koutuslompolo	s	66.6892	24.2143	Torniolaakso, Lappland	FI
+Kouvalanjärvi	s	61.3330	24.5066	Tampere, Birkaland	FI
+Kouvanjoki	a	65.8129	27.3793	Oulunkaari, Norra Österbotten	FI
+Kouvanjärvi	s	63.1578	25.1002	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kouvanjärvi	s	65.8216	27.7019	Norra Österbotten	FI
+Kouvanlampi	s	63.1397	25.0917	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kouvanniva	a	65.8158	27.3781	Oulunkaari, Norra Österbotten	FI
+Kouverlampi	s	66.1402	28.8697	Koillismaa, Norra Österbotten	FI
+Kouverpuro	a	66.1529	28.8329	Koillismaa, Norra Österbotten	FI
+Kouvolanlampi	s	60.3391	24.1127	Helsinki sub-region, Nyland	FI
+Kouvolanoja	a	62.0977	26.1040	Jyväskylä, Mellersta Finland	FI
+Kouvolanselkä	s	60.3275	24.1447	Helsinki sub-region, Nyland	FI
+Kouzouroúnis Réma	a	38.5098	23.1645		GR
+Kouários Réma	a	39.1833	22.6667		GR
+Kouřimka	a	50.0469	15.0217	Mellersta Böhmen	CZ
+Koúndouros Réma	a	40.3000	23.5500		GR
+Koúris	a	34.6460	32.8990		GB
+Koútsis Potamós	a	39.6667	20.5333		GR
+Kougsta	o	63.3833	14.8833	Östersunds kommun	SE
+Kougsta	o	63.4179	13.7714	Alsen, Krokoms kommun	SE
+Koutojärvi	o	66.1041	23.4782	Hietaniemi, Övertorneå kommun	SE
+Östra Koutojärvi	o	66.1127	23.5081	Hietaniemi, Övertorneå kommun	SE
+Kouhi	o	62.0337	26.3447	Mikkeli, Södra Savolax	FI
+Kouhinsalo	o	61.8850	25.6535	Jyväskylä, Mellersta Finland	FI
+Kouki	o	60.5150	27.4427	Kotka-Hamina, Kymmenedalen	FI
+Koukjärvi	o	60.6527	25.8111	Porvoo, Nyland	FI
+Koukkela	o	60.8454	21.7181	Vakka-Suomi, Egentliga Finland	FI
+Koukku	o	61.0325	27.9021	Lappeenranta, Södra Karelen	FI
+Koukku	o	61.9000	22.2667	Pohjois-Satakunta, Satakunta	FI
+Koukkujoki	o	62.8937	30.2832	Joensuu, Norra Karelen	FI
+Koukkuluoma	o	63.1419	22.7689	Seinäjoki, Södra Österbotten	FI
+Koukkuniemi	o	63.2965	29.9208	Pielisen Karjala, Norra Karelen	FI
+Koukkuvaara	o	62.6385	30.7084	Joensuu, Norra Karelen	FI
+Kouklonkulma	o	61.0324	22.0025	Rauma, Satakunta	FI
+Koukokoski	o	63.4798	29.7496	Pielisen Karjala, Norra Karelen	FI
+Koukomäki	o	63.7383	26.9129	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukunjoki	o	63.5687	27.3413	Ylä-Savo, Landskapet Norra Savolax	FI
+Koukunkylä	o	61.8961	22.2675	Pohjois-Satakunta, Satakunta	FI
+Koukunmaa	o	60.8040	25.2908	Lahti, Päijänne-Tavastland	FI
+Koulumäki	o	61.9252	25.1778	Jämsä, Mellersta Finland	FI
+Koulunkulma	o	60.4279	24.8762	Helsinki sub-region, Nyland	FI
+Koum	o	60.1716	21.7646	Åboland-Turunmaa, Egentliga Finland	FI
+Kouma	o	60.8982	21.5871	Vakka-Suomi, Egentliga Finland	FI
+Koura	o	62.7197	23.0972	Seinäjoki, Södra Österbotten	FI
+Kouraniemi	o	61.5297	22.7540	Lounais-Pirkanmaa, Birkaland	FI
+Kourankulma	o	61.7057	22.5598	Pohjois-Satakunta, Satakunta	FI
+Kouri	o	63.8739	23.4277	Kokkola, Mellersta Österbotten	FI
+Kourilehto	o	65.9699	24.1607	Kemi-Tornio, Lappland	FI
+Kourujärvi	o	63.7861	23.3688	Kokkola, Mellersta Österbotten	FI
+Kourukoski	o	63.7582	29.2210	Pielisen Karjala, Norra Karelen	FI
+Kourula	o	60.9500	27.0333	Kouvola, Kymmenedalen	FI
+Kourulehto	o	64.0833	28.6500	Kajaani, Kajanaland	FI
+Kousa	o	61.3323	26.3986	Mikkeli, Södra Savolax	FI
+Kousa	o	61.9535	29.8838	Keski-Karjala, Norra Karelen	FI
+Koussa	o	62.9492	30.0548	Joensuu, Norra Karelen	FI
+Kousted	o	56.5157	9.9006	Randers Kommune, Mittjylland	DK
+Koutajärvi	o	63.1544	26.2578	Ylä-Savo, Landskapet Norra Savolax	FI
+Koutaniemi	o	64.2646	27.5777	Kajaani, Kajanaland	FI
+Koutelo	o	66.9860	28.3899	Itä-Lappi, Lappland	FI
+Koutonen	o	63.9085	23.9251	Kokkola, Mellersta Österbotten	FI
+Koutosperä	o	64.2392	24.2821	Ylivieska, Norra Österbotten	FI
+Koutti	o	60.4927	24.8843	Helsinki sub-region, Nyland	FI
+Koutus	o	66.6684	24.1828	Torniolaakso, Lappland	FI
+Kouva	o	65.8345	27.6979	Oulunkaari, Norra Österbotten	FI
+Kouvala	o	60.9708	24.2572	Hämeenlinna, Egentliga Tavastland	FI
+Kouvanjoki	o	65.8269	27.4560	Oulunkaari, Norra Österbotten	FI
+Kouvoinen	o	60.6160	21.4839	Vakka-Suomi, Egentliga Finland	FI
+Kouvola	o	60.3353	24.1400	Helsinki sub-region, Nyland	FI
+Kouvola	o	61.0063	28.6097	Lappeenranta, Södra Karelen	FI
+Kouvola	o	61.0406	22.9952	Lounais-Pirkanmaa, Birkaland	FI
+Kouttalahti	v	68.5214	21.9685	Karesuando, Kiruna kommun	SE
+Kouttaniva	v	68.5862	21.7878	Karesuando, Kiruna kommun	SE

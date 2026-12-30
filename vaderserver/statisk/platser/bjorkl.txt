@@ -1,0 +1,576 @@
+Björklinge	T	60.0317	17.5559	Uppsala kommun	SE
+Björklandstjärnen	s	66.5271	22.9660	Överkalix kommun	SE
+Björklandtjärnen	s	66.1624	22.8853	Töre, Kalix kommun	SE
+Björklidbäcken	a	63.4043	18.6635	Själevad, Örnsköldsviks kommun	SE
+Björklidbäcken	a	64.1698	20.4374	Bygdeå, Robertsfors kommun	SE
+Björklidbäcken	a	64.6739	20.1716	Burträsk, Skellefteå kommun	SE
+Björklidbäcken	a	64.8297	18.9634	Lycksele kommun	SE
+Björklidbäcken	a	64.9550	20.3448	Jörn, Skellefteå kommun	SE
+Björklidbäcken	a	64.9849	17.5426	Stensele, Storumans kommun	SE
+Björklidbäcken	a	65.5090	18.1431	Sorsele kommun	SE
+Björklidforsen	a	65.4137	20.4229	Piteå kommun	SE
+Björklidforsen	s	65.4150	20.3931	Piteå kommun	SE
+Björklidmyrbäcken	a	64.9514	17.4826	Stensele, Storumans kommun	SE
+Björklidmyrbäcken	a	65.3905	18.5379	Malå kommun	SE
+Björklidselet	a	65.4095	20.4084	Piteå kommun	SE
+Björklidselet	s	65.4082	20.4065	Piteå kommun	SE
+Björklidtjärnarna	s	64.9966	18.2132	Lycksele kommun	SE
+Björklidtjärnen	s	64.9932	17.5433	Stensele, Storumans kommun	SE
+Björklidtjärnen	s	65.3936	20.3409	Piteå kommun	SE
+Björklidtjärnen	s	65.4057	18.5170	Malå kommun	SE
+Björklidtjärnen	s	65.5054	18.1531	Sorsele kommun	SE
+Björklidtjärnet	s	60.0086	12.4594	Eda kommun	SE
+Björklingeån	a	59.9425	17.6214	Ärentuna, Uppsala kommun	SE
+Björklingeån	a	60.0387	17.4876	Björklinge, Uppsala kommun	SE
+Björkljustern	s	60.3036	15.5691	Gustafs, Säters kommun	SE
+Björklokbäcken	a	62.1450	13.9214	Linsell, Härjedalens kommun	SE
+Björklundbäcken	a	64.8134	20.3916	Skellefteå kommun	SE
+Björklundsbäcken	a	64.2177	20.1112	Umeå kommun	SE
+Björklundsbäcken	a	65.8815	20.7005	Älvsby, Älvsbyns kommun	SE
+Björklundsforsen	a	65.9762	19.4046	Arvidsjaur, Arvidsjaurs kommun	SE
+Björklundtjärnen	s	63.7960	15.1741	Gåxsjö, Strömsunds kommun	SE
+Björklången	s	58.6464	14.4652	Undenäs, Karlsborgs kommun	SE
+Björklången	s	58.8819	15.6356	Regna, Finspångs kommun	SE
+Björklången	s	59.8000	12.0333	Värmland	SE
+Björklången	s	60.1064	13.3125	Ekshärad, Hagfors kommun	SE
+Lill-Björklidbäcken	a	64.8486	18.9254	Lycksele kommun	SE
+Stor-Björklidbäcken	a	64.8462	18.9491	Lycksele kommun	SE
+Stor-Björklidtjärnen	s	64.8599	18.9423	Lycksele kommun	SE
+Björklundinoja	a	68.4974	26.7495	Pohjois-Lappi, Lappland	FI
+Bjørklauvtjørna	s	62.2521	11.0535	Tolga, Innlandet fylke	NO
+Bjørklibekken	a	62.8939	10.4489	Midtre Gauldal, Trøndelag fylke	NO
+Bjørklibekken	a	63.3994	11.2140	Stjørdal, Trøndelag fylke	NO
+Bjørklibekken	a	63.9560	10.4927	Åfjord, Trøndelag fylke	NO
+Bjørklibekken	a	64.1046	12.2360	Snåase - Snåsa, Trøndelag fylke	NO
+Bjørklibekken	a	65.3516	12.3855	Sømna, Nordland fylke	NO
+Bjørklibekken	a	65.8480	14.2100	Hattfjelldal, Nordland fylke	NO
+Bjørklibekken	a	65.8950	13.2975	Vefsn, Nordland fylke	NO
+Bjørklibekkjen	a	65.5435	12.3138	Brønnøy, Nordland fylke	NO
+Bjørklidalsbekken	a	63.6092	10.3420	Trøndelag fylke	NO
+Bjørklitjønna	s	64.1515	11.1313	Namsos, Trøndelag fylke	NO
+Bjørklitjønna	s	64.4438	10.6853	Flatanger, Trøndelag fylke	NO
+Bjørklivatnet	s	63.4993	8.8430	Hitra, Trøndelag fylke	NO
+Bjørklivatnet	s	64.6198	11.7045	Namsos, Trøndelag fylke	NO
+Bjørklivatnet	s	64.9273	11.6902	Nærøysund, Trøndelag fylke	NO
+Bjørklundsbekken	a	61.4027	11.1178	Stor-Elvdal, Innlandet fylke	NO
+Bjørkløvtjønnbekken	a	62.2510	11.0555	Tolga, Innlandet fylke	NO
+Björkland	o	65.3753	18.6089	Malå kommun	SE
+Björklandet	o	65.1727	19.2175	Malå kommun	SE
+Björkled	o	60.4257	15.6166	Gustafs, Säters kommun	SE
+Björklid	o	55.6920	13.8056	Vollsjö, Sjöbo kommun	SE
+Björklid	o	55.9238	14.1766	Köpinge, Kristianstads kommun	SE
+Björklid	o	57.9083	14.6277	Vireda, Aneby kommun	SE
+Björklid	o	58.4002	11.4449	Bro, Lysekils kommun	SE
+Björklid	o	58.4134	15.8776	Askeby, Linköpings kommun	SE
+Björklid	o	58.9185	11.1409	Tjärnö, Strömstads kommun	SE
+Björklid	o	59.3474	17.1787	Toresund, Strängnäs kommun	SE
+Björklid	o	59.9083	18.2027	Knutby, Uppsala kommun	SE
+Björklid	o	63.3209	14.8138	Lit, Östersunds kommun	SE
+Björklida	o	59.1764	16.7218	Dunker, Flens kommun	SE
+Björklida	o	59.2290	16.9714	Länna, Strängnäs kommun	SE
+Björkliddal	o	59.0965	16.3974	Floda, Katrineholms kommun	SE
+Björkliden	o	55.3647	13.3341	Hemmesdynge, Trelleborgs kommun	SE
+Björkliden	o	55.4799	14.0849	Hannas, Simrishamns kommun	SE
+Björkliden	o	55.5129	13.5361	Slimminge, Skurups kommun	SE
+Björkliden	o	55.5475	12.9448	Bunkeflo, Malmö kommun	SE
+Björkliden	o	55.6290	14.0033	Tranås, Tomelilla kommun	SE
+Björkliden	o	55.6342	13.2324	Nevishög, Staffanstorps kommun	SE
+Björkliden	o	55.6869	14.0236	Eljaröd, Tomelilla kommun	SE
+Björkliden	o	55.8254	13.0696	Dagstorp, Kävlinge kommun	SE
+Björkliden	o	55.8928	13.2539	Västra Strö, Eslövs kommun	SE
+Björkliden	o	56.2516	13.2150	Rya, Örkelljunga kommun	SE
+Björkliden	o	56.3997	15.3990	Tving, Karlskrona kommun	SE
+Björkliden	o	56.4863	13.1527	Ysby, Laholms kommun	SE
+Björkliden	o	56.4913	14.7601	Almundsryd, Tingsryds kommun	SE
+Björkliden	o	56.5960	13.9907	Pjätteryd, Älmhults kommun	SE
+Björkliden	o	56.6223	16.0983	Ljungby, Kalmar kommun	SE
+Björkliden	o	56.8196	16.1426	Åby, Kalmar kommun	SE
+Björkliden	o	57.0345	14.8011	Tjureda, Växjö kommun	SE
+Björkliden	o	57.1552	13.8397	Forsheda, Värnamo kommun	SE
+Björkliden	o	57.2352	15.0480	Södra Solberga, Vetlanda kommun	SE
+Björkliden	o	57.2931	13.8490	Kulltorp, Gnosjö kommun	SE
+Björkliden	o	57.3147	14.5614	Hjälmseryd, Sävsjö kommun	SE
+Björkliden	o	57.4255	14.3161	Svenarum, Vaggeryds kommun	SE
+Björkliden	o	57.4596	14.9072	Nävelsjö, Vetlanda kommun	SE
+Björkliden	o	57.4759	12.4676	Fotskäl, Marks kommun	SE
+Björkliden	o	57.4816	13.0425	Svenljunga kommun	SE
+Björkliden	o	57.5900	16.2017	Tuna, Vimmerby kommun	SE
+Björkliden	o	57.5907	15.2426	Edshult, Eksjö kommun	SE
+Björkliden	o	57.5916	14.5488	Malmbäck, Nässjö kommun	SE
+Björkliden	o	57.5968	16.3250	Hjorted, Västerviks kommun	SE
+Björkliden	o	57.6802	14.9729	Eksjö kommun	SE
+Björkliden	o	57.6920	15.9033	Frödinge, Vimmerby kommun	SE
+Björkliden	o	57.7513	14.9277	Flisby, Nässjö kommun	SE
+Björkliden	o	57.7761	16.2197	Blackstad, Västerviks kommun	SE
+Björkliden	o	57.8370	16.2588	Hallingeberg, Västerviks kommun	SE
+Björkliden	o	57.8848	15.9604	Hycklinge, Kinda kommun	SE
+Björkliden	o	57.8904	14.7556	Lommaryd, Aneby kommun	SE
+Björkliden	o	57.9304	15.6166	Kisa, Kinda kommun	SE
+Björkliden	o	57.9516	14.8485	Linderås, Tranås kommun	SE
+Björkliden	o	57.9724	16.2563	Dalhem, Västerviks kommun	SE
+Björkliden	o	57.9786	16.3104	Överum, Västerviks kommun	SE
+Björkliden	o	57.9990	11.9068	Jörlanda, Stenungsunds kommun	SE
+Björkliden	o	58.0256	12.4151	Långared, Alingsås kommun	SE
+Björkliden	o	58.0565	12.2733	Hålanda, Ale kommun	SE
+Björkliden	o	58.1105	11.8915	Ödsmål, Stenungsunds kommun	SE
+Björkliden	o	58.1325	14.1863	Södra Fågelås, Hjo kommun	SE
+Björkliden	o	58.1406	15.6663	Tjärstad, Kinda kommun	SE
+Björkliden	o	58.1553	16.0667	Gärdserum, Åtvidabergs kommun	SE
+Björkliden	o	58.2161	13.1751	Larv, Vara kommun	SE
+Björkliden	o	58.2183	13.4695	Vilske-Kleva, Falköpings kommun	SE
+Björkliden	o	58.2273	13.6572	Valtorp, Falköpings kommun	SE
+Björkliden	o	58.2286	15.5379	Nykil, Linköpings kommun	SE
+Björkliden	o	58.2413	14.1243	Fröjered, Tidaholms kommun	SE
+Björkliden	o	58.2545	14.7779	Rök, Ödeshögs kommun	SE
+Björkliden	o	58.2574	15.5870	Skeda, Linköpings kommun	SE
+Björkliden	o	58.2732	13.6502	Segerstad, Falköpings kommun	SE
+Björkliden	o	58.2826	13.1887	Kvänum, Vara kommun	SE
+Björkliden	o	58.2951	15.8718	Grebo, Åtvidabergs kommun	SE
+Björkliden	o	58.2964	15.5564	Skeda, Linköpings kommun	SE
+Björkliden	o	58.3670	16.4273	Skönberga, Söderköpings kommun	SE
+Björkliden	o	58.3740	11.3455	Askum, Sotenäs kommun	SE
+Björkliden	o	58.3830	16.5727	Skällvik, Söderköpings kommun	SE
+Björkliden	o	58.4080	14.9777	Orlunda, Vadstena kommun	SE
+Björkliden	o	58.4342	15.4651	Ledberg, Linköpings kommun	SE
+Björkliden	o	58.4385	14.9369	Sankt Per, Vadstena kommun	SE
+Björkliden	o	58.4395	12.9266	Gillstad, Lidköpings kommun	SE
+Björkliden	o	58.4526	12.7831	Friel, Lidköpings kommun	SE
+Björkliden	o	58.4732	14.4044	Brevik, Karlsborgs kommun	SE
+Björkliden	o	58.4788	13.9861	Locketorp, Skövde kommun	SE
+Björkliden	o	58.4850	16.0589	Skärkind, Norrköpings kommun	SE
+Björkliden	o	58.5025	13.9727	Väring, Skövde kommun	SE
+Björkliden	o	58.5027	16.2770	Drothem, Söderköpings kommun	SE
+Björkliden	o	58.5183	11.4697	Bärfendal, Munkedals kommun	SE
+Björkliden	o	58.5214	16.0139	Kimstad, Norrköpings kommun	SE
+Björkliden	o	58.5349	15.3576	Klockrike, Motala kommun	SE
+Björkliden	o	58.5458	13.4277	Kinne-Kleva, Götene kommun	SE
+Björkliden	o	58.5553	16.2960	Norrköping, Norrköpings kommun	SE
+Björkliden	o	58.5635	15.5153	Stjärnorp, Linköpings kommun	SE
+Björkliden	o	58.5649	15.3825	Ljung, Linköpings kommun	SE
+Björkliden	o	58.5683	15.8479	Vånga, Norrköpings kommun	SE
+Björkliden	o	58.5887	15.1973	Kristberg, Motala kommun	SE
+Björkliden	o	58.5915	16.4623	Östra Stenby, Norrköpings kommun	SE
+Björkliden	o	58.5943	13.3632	Medelplana, Götene kommun	SE
+Björkliden	o	58.6383	16.6210	Kvarsebo, Norrköpings kommun	SE
+Björkliden	o	58.6460	15.8193	Risinge, Finspångs kommun	SE
+Björkliden	o	58.6492	14.0253	Trästena, Töreboda kommun	SE
+Björkliden	o	58.6567	14.9694	Västra Ny, Motala kommun	SE
+Björkliden	o	58.6587	15.0673	Västra Ny, Motala kommun	SE
+Björkliden	o	58.6664	14.2282	Halna, Töreboda kommun	SE
+Björkliden	o	58.6841	15.3354	Tjällmo, Motala kommun	SE
+Björkliden	o	58.7048	15.1488	Godegård, Motala kommun	SE
+Björkliden	o	58.7185	14.9798	Hammar, Askersunds kommun	SE
+Björkliden	o	58.7245	16.1644	Simonstorp, Norrköpings kommun	SE
+Björkliden	o	58.7256	15.3673	Tjällmo, Motala kommun	SE
+Björkliden	o	58.7403	14.0166	Färed, Mariestads kommun	SE
+Björkliden	o	58.7531	16.7239	Lunda, Nyköpings kommun	SE
+Björkliden	o	58.7635	13.9327	Hassle, Mariestads kommun	SE
+Björkliden	o	58.7892	16.7473	Stigtomta, Nyköpings kommun	SE
+Björkliden	o	58.8523	16.0540	Skedevi, Finspångs kommun	SE
+Björkliden	o	58.8559	17.1889	Bogsta, Nyköpings kommun	SE
+Björkliden	o	58.9103	15.7028	Regna, Finspångs kommun	SE
+Björkliden	o	58.9179	17.0961	Ludgo, Nyköpings kommun	SE
+Björkliden	o	58.9422	12.3448	Tisselskog, Bengtsfors kommun	SE
+Björkliden	o	58.9431	16.1045	Östra Vingåker, Katrineholms kommun	SE
+Björkliden	o	58.9578	16.8520	Årdala, Flens kommun	SE
+Björkliden	o	58.9624	17.8579	Ösmo, Nynäshamns kommun	SE
+Björkliden	o	59.0012	18.1319	Muskö, Haninge kommun	SE
+Björkliden	o	59.0311	11.3341	Näsinge, Strömstads kommun	SE
+Björkliden	o	59.0475	16.9728	Hyltinge, Flens kommun	SE
+Björkliden	o	59.0552	15.8062	Västra Vingåker, Vingåkers kommun	SE
+Björkliden	o	59.0721	16.7100	Helgesta, Flens kommun	SE
+Björkliden	o	59.0919	16.0313	Österåker, Vingåkers kommun	SE
+Björkliden	o	59.0935	17.5375	Överjärna, Södertälje kommun	SE
+Björkliden	o	59.1083	17.8743	Grödinge, Botkyrka kommun	SE
+Björkliden	o	59.1411	14.6747	Kvistbro, Lekebergs kommun	SE
+Björkliden	o	59.1653	17.7217	Östertälje, Södertälje kommun	SE
+Björkliden	o	59.1785	16.0404	Julita, Katrineholms kommun	SE
+Björkliden	o	59.1810	18.6713	Nämdö, Värmdö kommun	SE
+Björkliden	o	59.1821	15.0269	Kräcklinge, Lekebergs kommun	SE
+Björkliden	o	59.2105	18.0111	Huddinge kommun	SE
+Björkliden	o	59.2430	12.0631	Blomskog, Årjängs kommun	SE
+Björkliden	o	59.2433	15.0430	Vintrosa, Örebro kommun	SE
+Björkliden	o	59.2648	16.3660	Gillberga, Eskilstuna kommun	SE
+Björkliden	o	59.2690	17.1990	Mariefred, Strängnäs kommun	SE
+Björkliden	o	59.3130	15.9399	Västermo, Eskilstuna kommun	SE
+Björkliden	o	59.3249	16.3049	Gillberga, Eskilstuna kommun	SE
+Björkliden	o	59.3372	16.5293	Stenkvista, Eskilstuna kommun	SE
+Björkliden	o	59.3821	17.6899	Hilleshög, Ekerö kommun	SE
+Björkliden	o	59.4073	15.8878	Arboga kommun	SE
+Björkliden	o	59.4213	11.8327	Västra Fågelvik, Årjängs kommun	SE
+Björkliden	o	59.4581	15.3183	Frövi, Lindesbergs kommun	SE
+Björkliden	o	59.4871	13.6426	Alster, Karlstads kommun	SE
+Björkliden	o	59.4898	15.9784	Köping, Köpings kommun	SE
+Björkliden	o	59.4965	17.6841	Bro, Upplands-Bro kommun	SE
+Björkliden	o	59.4999	18.6359	Ljusterö, Österåkers kommun	SE
+Björkliden	o	59.5016	17.5642	Låssa, Upplands-Bro kommun	SE
+Björkliden	o	59.5076	17.3222	Veckholm, Enköpings kommun	SE
+Björkliden	o	59.5108	12.6558	Glava, Arvika kommun	SE
+Björkliden	o	59.5119	16.2011	Munktorp, Köpings kommun	SE
+Björkliden	o	59.5812	15.6875	Västra Skedvi, Köpings kommun	SE
+Björkliden	o	59.5990	17.4376	Övergran, Håbo kommun	SE
+Björkliden	o	59.6028	12.6477	Arvika kommun	SE
+Björkliden	o	59.6438	16.9615	Tillinge, Enköpings kommun	SE
+Björkliden	o	59.6476	14.8760	Järnboås, Nora kommun	SE
+Björkliden	o	59.6486	13.6909	Nyed, Karlstads kommun	SE
+Björkliden	o	59.6650	12.9120	Brunskog, Arvika kommun	SE
+Björkliden	o	59.7236	16.9629	Frösthult, Enköpings kommun	SE
+Björkliden	o	59.7422	18.2138	Gottröra, Norrtälje kommun	SE
+Björkliden	o	59.7432	17.5341	Dalby, Uppsala kommun	SE
+Björkliden	o	59.7432	17.7848	Knivsta kommun	SE
+Björkliden	o	59.7542	17.5768	Dalby, Uppsala kommun	SE
+Björkliden	o	59.7719	16.9976	Torstuna, Enköpings kommun	SE
+Björkliden	o	59.8096	15.1653	Ramsberg, Lindesbergs kommun	SE
+Björkliden	o	59.8201	18.9098	Vätö, Norrtälje kommun	SE
+Björkliden	o	59.8205	15.6620	Skinnskatteberg, Skinnskattebergs kommun	SE
+Björkliden	o	59.8865	16.9395	Vittinge, Heby kommun	SE
+Björkliden	o	59.8892	16.6986	Norrby, Sala kommun	SE
+Björkliden	o	59.8969	17.1933	Järlåsa, Uppsala kommun	SE
+Björkliden	o	59.9011	18.2618	Knutby, Uppsala kommun	SE
+Björkliden	o	60.0160	16.0173	Karbenning, Norbergs kommun	SE
+Björkliden	o	60.0195	13.7017	Hagfors kommun	SE
+Björkliden	o	60.0687	15.5397	Söderbärke, Smedjebackens kommun	SE
+Björkliden	o	60.0747	16.3832	Västerfärnebo, Sala kommun	SE
+Björkliden	o	60.0916	12.4978	Bogen, Arvika kommun	SE
+Björkliden	o	60.0998	16.4281	Möklinta, Sala kommun	SE
+Björkliden	o	60.1014	17.1848	Harbo, Heby kommun	SE
+Björkliden	o	60.1146	15.1832	Ludvika kommun	SE
+Björkliden	o	60.1435	16.6090	Möklinta, Sala kommun	SE
+Björkliden	o	60.1492	13.4331	Ekshärad, Hagfors kommun	SE
+Björkliden	o	61.4236	16.7780	Trönö, Söderhamns kommun	SE
+Björkliden	o	62.6437	12.4326	Härjedalens kommun	SE
+Björkliden	o	63.0229	17.6780	Ytterlännäs, Kramfors kommun	SE
+Björkliden	o	63.1180	17.7752	Styrnäs, Kramfors kommun	SE
+Björkliden	o	64.5199	16.6175	Vilhelmina kommun	SE
+Björkliden	o	64.6804	20.1399	Burträsk, Skellefteå kommun	SE
+Björkliden	o	64.9082	19.7082	Norsjö kommun	SE
+Björkliden	o	64.9856	18.7290	Lycksele kommun	SE
+Björkliden	o	65.0719	19.8549	Jörn, Skellefteå kommun	SE
+Björkliden	o	65.1131	16.5183	Stensele, Storumans kommun	SE
+Björkliden	o	65.2190	19.0502	Malå kommun	SE
+Björkliden	o	65.3544	19.5570	Arvidsjaur, Arvidsjaurs kommun	SE
+Björkliden	o	65.3943	20.3938	Piteå kommun	SE
+Björkliden	o	65.4935	18.1647	Sorsele kommun	SE
+Björkliden	o	65.6545	19.1267	Arvidsjaur, Arvidsjaurs kommun	SE
+Björkliden	o	65.8883	17.3495	Arjeplog, Arjeplogs kommun	SE
+Björkliden	o	66.3461	20.7519	Jokkmokk, Jokkmokks kommun	SE
+Björkliden	o	68.4073	18.6949	Kiruna kommun	SE
+Björkliden Fjällby	o	68.4054	18.6871	Kiruna kommun	SE
+Björklinge	o	59.6892	15.1567	Linde, Lindesbergs kommun	SE
+Björklund	o	56.5658	15.8456	Karlslunda, Kalmar kommun	SE
+Björklund	o	56.6103	15.8113	Oskar, Nybro kommun	SE
+Björklund	o	56.8123	14.7044	Vederslöv, Växjö kommun	SE
+Björklund	o	56.9681	16.3998	Ålem, Mönsterås kommun	SE
+Björklund	o	57.8827	16.3643	Gamleby, Västerviks kommun	SE
+Björklund	o	57.9239	16.2881	Gamleby, Västerviks kommun	SE
+Björklund	o	57.9493	16.6452	Loftahammar, Västerviks kommun	SE
+Björklund	o	57.9993	16.4368	Västra Ed, Västerviks kommun	SE
+Björklund	o	58.0064	14.7225	Adelöv, Tranås kommun	SE
+Björklund	o	58.0136	14.6287	Adelöv, Tranås kommun	SE
+Björklund	o	58.0318	16.5199	Västra Ed, Västerviks kommun	SE
+Björklund	o	58.1001	15.8140	Kättilstad, Kinda kommun	SE
+Björklund	o	58.1232	16.0137	Åtvid, Åtvidabergs kommun	SE
+Björklund	o	58.1449	15.7678	Tjärstad, Kinda kommun	SE
+Björklund	o	58.1709	15.1846	Åsbo, Boxholms kommun	SE
+Björklund	o	58.1943	16.2933	Hannäs, Åtvidabergs kommun	SE
+Björklund	o	58.2010	12.8194	Essunga kommun	SE
+Björklund	o	58.2055	16.7710	Gryt, Valdemarsviks kommun	SE
+Björklund	o	58.2298	15.0095	Ekeby, Boxholms kommun	SE
+Björklund	o	58.2383	15.0804	Ekeby, Boxholms kommun	SE
+Björklund	o	58.2389	15.8710	Grebo, Åtvidabergs kommun	SE
+Björklund	o	58.2416	15.3586	Östra Tollstad, Mjölby kommun	SE
+Björklund	o	58.2610	16.5229	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.2667	16.6141	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.2688	14.8672	Väderstad, Mjölby kommun	SE
+Björklund	o	58.2728	15.5867	Vårdnäs, Linköpings kommun	SE
+Björklund	o	58.2728	15.6611	Vårdnäs, Linköpings kommun	SE
+Björklund	o	58.2806	16.4075	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.2817	15.5082	Nykil, Linköpings kommun	SE
+Björklund	o	58.2849	15.3258	Östra Tollstad, Mjölby kommun	SE
+Björklund	o	58.3026	15.5888	Skeda, Linköpings kommun	SE
+Björklund	o	58.3063	15.0561	Hogstad, Mjölby kommun	SE
+Björklund	o	58.3153	16.3626	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.3168	15.5717	Skeda, Linköpings kommun	SE
+Björklund	o	58.3239	15.2409	Sya, Mjölby kommun	SE
+Björklund	o	58.3286	15.4496	Vikingstad, Linköpings kommun	SE
+Björklund	o	58.3361	16.5353	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.3393	15.4723	Vikingstad, Linköpings kommun	SE
+Björklund	o	58.3458	16.7746	Sankt Anna, Söderköpings kommun	SE
+Björklund	o	58.3562	16.4827	Ringarum, Valdemarsviks kommun	SE
+Björklund	o	58.3573	15.9276	Bankekind, Linköpings kommun	SE
+Björklund	o	58.3603	15.2134	Herrberga, Mjölby kommun	SE
+Björklund	o	58.3644	15.7500	Linköping, Linköpings kommun	SE
+Björklund	o	58.3660	16.2256	Östra Ryd, Söderköpings kommun	SE
+Björklund	o	58.3779	15.3616	Sjögestad, Linköpings kommun	SE
+Björklund	o	58.3980	15.2443	Normlösa, Mjölby kommun	SE
+Björklund	o	58.4003	16.3822	Skönberga, Söderköpings kommun	SE
+Björklund	o	58.4010	15.5437	Kärna, Linköpings kommun	SE
+Björklund	o	58.4267	16.4831	Mogata, Söderköpings kommun	SE
+Björklund	o	58.4443	15.9763	Gistad, Linköpings kommun	SE
+Björklund	o	58.4489	15.7222	Rystad, Linköpings kommun	SE
+Björklund	o	58.4504	15.1553	Vallerstad, Mjölby kommun	SE
+Björklund	o	58.4537	16.1310	Gårdeby, Söderköpings kommun	SE
+Björklund	o	58.4538	15.7958	Törnevalla, Linköpings kommun	SE
+Björklund	o	58.4606	15.6783	Rystad, Linköpings kommun	SE
+Björklund	o	58.4713	16.5441	Å, Norrköpings kommun	SE
+Björklund	o	58.4746	15.1839	Fornåsa, Motala kommun	SE
+Björklund	o	58.4942	15.1446	Ask, Motala kommun	SE
+Björklund	o	58.4998	16.7372	Jonsberg, Norrköpings kommun	SE
+Björklund	o	58.5041	16.3673	Tåby, Norrköpings kommun	SE
+Björklund	o	58.5112	16.1127	Västra Husby, Söderköpings kommun	SE
+Björklund	o	58.5217	15.5347	Vreta kloster, Linköpings kommun	SE
+Björklund	o	58.5282	16.4401	Kuddby, Norrköpings kommun	SE
+Björklund	o	58.5329	15.4640	Ljung, Linköpings kommun	SE
+Björklund	o	58.5476	15.6175	Stjärnorp, Linköpings kommun	SE
+Björklund	o	58.5537	16.6447	Häradshammar, Norrköpings kommun	SE
+Björklund	o	58.5600	16.2900	Norrköping, Norrköpings kommun	SE
+Björklund	o	58.5672	16.5341	Östra Husby, Norrköpings kommun	SE
+Björklund	o	58.5810	16.3855	Konungsund, Norrköpings kommun	SE
+Björklund	o	58.5824	16.2942	Dagsberg, Norrköpings kommun	SE
+Björklund	o	58.6740	15.9748	Risinge, Finspångs kommun	SE
+Björklund	o	58.6744	15.3347	Tjällmo, Motala kommun	SE
+Björklund	o	58.6894	16.6318	Kila, Nyköpings kommun	SE
+Björklund	o	58.7275	16.9969	Nikolai, Nyköpings kommun	SE
+Björklund	o	58.7311	15.4355	Tjällmo, Motala kommun	SE
+Björklund	o	58.7386	16.5880	Kila, Nyköpings kommun	SE
+Björklund	o	58.7585	15.5061	Hällestad, Finspångs kommun	SE
+Björklund	o	58.8141	17.0258	Helgona, Nyköpings kommun	SE
+Björklund	o	58.8588	15.6940	Regna, Finspångs kommun	SE
+Björklund	o	59.0148	16.6140	Vadsbro, Flens kommun	SE
+Björklund	o	59.0434	16.9708	Hyltinge, Flens kommun	SE
+Björklund	o	59.0523	17.5762	Hölö, Södertälje kommun	SE
+Björklund	o	59.0524	13.0897	Botilsäter, Säffle kommun	SE
+Björklund	o	59.0636	17.5022	Överjärna, Södertälje kommun	SE
+Björklund	o	59.0843	16.6733	Mellösa, Flens kommun	SE
+Björklund	o	59.0905	16.1751	Floda, Katrineholms kommun	SE
+Björklund	o	59.1299	18.1194	Österhaninge, Haninge kommun	SE
+Björklund	o	59.1352	16.9224	Gryt, Gnesta kommun	SE
+Björklund	o	59.1458	16.3233	Floda, Katrineholms kommun	SE
+Björklund	o	59.1675	16.1780	Julita, Katrineholms kommun	SE
+Björklund	o	59.1700	16.2416	Näshulta, Eskilstuna kommun	SE
+Björklund	o	59.1791	18.0519	Huddinge kommun	SE
+Björklund	o	59.1983	14.9216	Knista, Lekebergs kommun	SE
+Björklund	o	59.2053	18.0046	Huddinge kommun	SE
+Björklund	o	59.2139	17.2668	Taxinge, Nykvarns kommun	SE
+Björklund	o	59.2156	16.7087	Dunker, Flens kommun	SE
+Björklund	o	59.2699	16.5025	Husby-Rekarne, Eskilstuna kommun	SE
+Björklund	o	59.2756	16.4197	Husby-Rekarne, Eskilstuna kommun	SE
+Björklund	o	59.2758	16.6685	Ärla, Eskilstuna kommun	SE
+Björklund	o	59.2854	16.1345	Öja, Eskilstuna kommun	SE
+Björklund	o	59.3033	15.9464	Västermo, Eskilstuna kommun	SE
+Björklund	o	59.3102	15.9078	Arboga kommun	SE
+Björklund	o	59.3118	13.9687	Ölme, Kristinehamns kommun	SE
+Björklund	o	59.3264	15.0300	Kil, Örebro kommun	SE
+Björklund	o	59.3414	15.3402	Rinkaby, Örebro kommun	SE
+Björklund	o	59.3533	13.2393	Segerstad, Karlstads kommun	SE
+Björklund	o	59.3889	15.5778	Fellingsbro, Lindesbergs kommun	SE
+Björklund	o	59.3939	12.7918	Gillberga, Säffle kommun	SE
+Björklund	o	59.3957	16.3175	Råby-Rekarne, Eskilstuna kommun	SE
+Björklund	o	59.4095	12.0081	Holmedal, Årjängs kommun	SE
+Björklund	o	59.4181	15.2605	Axberg, Örebro kommun	SE
+Björklund	o	59.4303	15.4931	Fellingsbro, Lindesbergs kommun	SE
+Björklund	o	59.4616	15.5066	Fellingsbro, Lindesbergs kommun	SE
+Björklund	o	59.4646	13.8356	Väse, Karlstads kommun	SE
+Björklund	o	59.4766	15.1682	Ervalla, Örebro kommun	SE
+Björklund	o	59.4797	14.9250	Viker, Nora kommun	SE
+Björklund	o	59.4830	18.5529	Ljusterö, Österåkers kommun	SE
+Björklund	o	59.4936	15.4037	Fellingsbro, Lindesbergs kommun	SE
+Björklund	o	59.5111	13.9443	Väse, Karlstads kommun	SE
+Björklund	o	59.5255	15.4034	Fellingsbro, Lindesbergs kommun	SE
+Björklund	o	59.5301	14.9191	Nora kommun	SE
+Björklund	o	59.5521	15.0280	Nora kommun	SE
+Björklund	o	59.5835	15.1922	Lindesberg, Lindesbergs kommun	SE
+Björklund	o	59.6111	14.9577	Nora kommun	SE
+Björklund	o	59.6433	18.1585	Frösunda, Vallentuna kommun	SE
+Björklund	o	59.6568	17.6654	Haga, Sigtuna kommun	SE
+Björklund	o	59.6829	14.8028	Järnboås, Nora kommun	SE
+Björklund	o	59.6904	15.0375	Linde, Lindesbergs kommun	SE
+Björklund	o	59.7143	17.8077	Knivsta kommun	SE
+Björklund	o	59.7259	18.2681	Närtuna, Norrtälje kommun	SE
+Björklund	o	59.7368	18.9235	Rådmansö, Norrtälje kommun	SE
+Björklund	o	59.7426	15.1253	Linde, Lindesbergs kommun	SE
+Björklund	o	59.7581	17.9652	Husby-Långhundra, Knivsta kommun	SE
+Björklund	o	59.7592	18.9253	Rådmansö, Norrtälje kommun	SE
+Björklund	o	59.7668	18.4024	Rimbo, Norrtälje kommun	SE
+Björklund	o	59.7692	14.5899	Grythyttan, Hällefors kommun	SE
+Björklund	o	59.7805	15.3667	Ramsberg, Lindesbergs kommun	SE
+Björklund	o	59.7852	18.5342	Lohärad, Norrtälje kommun	SE
+Björklund	o	59.8033	18.3346	Fasterna, Norrtälje kommun	SE
+Björklund	o	59.8072	17.4365	Ramsta, Uppsala kommun	SE
+Björklund	o	59.8087	15.0976	Ramsberg, Lindesbergs kommun	SE
+Björklund	o	59.8152	17.2762	Skogs-Tibble, Uppsala kommun	SE
+Björklund	o	59.8288	18.5014	Lohärad, Norrtälje kommun	SE
+Björklund	o	59.8351	18.7449	Roslags-Bro, Norrtälje kommun	SE
+Björklund	o	59.8557	17.0822	Österunda, Enköpings kommun	SE
+Björklund	o	59.8937	17.0345	Vittinge, Heby kommun	SE
+Björklund	o	59.9039	18.2631	Knutby, Uppsala kommun	SE
+Björklund	o	59.9242	18.1894	Knutby, Uppsala kommun	SE
+Björklund	o	59.9274	18.1226	Almunge, Uppsala kommun	SE
+Björklund	o	59.9378	16.8427	Västerlövsta, Heby kommun	SE
+Björklund	o	59.9679	17.5053	Bälinge, Uppsala kommun	SE
+Björklund	o	59.9725	16.9979	Västerlövsta, Heby kommun	SE
+Björklund	o	59.9746	16.9169	Västerlövsta, Heby kommun	SE
+Björklund	o	59.9764	18.5384	Edebo, Norrtälje kommun	SE
+Björklund	o	59.9814	18.2565	Bladåker, Uppsala kommun	SE
+Björklund	o	59.9857	17.2634	Jumkil, Uppsala kommun	SE
+Björklund	o	60.0063	17.9522	Stavby, Uppsala kommun	SE
+Björklund	o	60.0415	16.7821	Enåker, Heby kommun	SE
+Björklund	o	60.0456	16.5147	Möklinta, Sala kommun	SE
+Björklund	o	60.0495	17.3459	Bälinge, Uppsala kommun	SE
+Björklund	o	60.0505	13.7074	Hagfors kommun	SE
+Björklund	o	60.0532	18.6708	Häverö, Norrtälje kommun	SE
+Björklund	o	60.0877	18.5127	Edebo, Norrtälje kommun	SE
+Björklund	o	60.0924	18.4632	Harg, Östhammars kommun	SE
+Björklund	o	60.1401	18.3756	Harg, Östhammars kommun	SE
+Björklund	o	60.1412	16.9831	Nora, Heby kommun	SE
+Björklund	o	60.1585	18.2015	Hökhuvud, Östhammars kommun	SE
+Björklund	o	60.1787	18.2190	Hökhuvud, Östhammars kommun	SE
+Björklund	o	60.3193	18.3074	Börstil, Östhammars kommun	SE
+Björklund	o	63.3477	12.5911	Åre kommun	SE
+Björklund	o	64.1605	20.0999	Umeå kommun	SE
+Björklund	o	64.8670	19.0403	Lycksele kommun	SE
+Björklund	o	65.0056	18.9691	Norsjö kommun	SE
+Björklund	o	65.0238	21.2079	Byske, Skellefteå kommun	SE
+Björklund	o	65.1498	21.1530	Byske, Skellefteå kommun	SE
+Björklund	o	65.4877	18.4921	Arvidsjaur, Arvidsjaurs kommun	SE
+Björklund	o	66.1411	20.4726	Jokkmokk, Jokkmokks kommun	SE
+Björklund	o	66.1841	17.2905	Arjeplog, Arjeplogs kommun	SE
+Björklunda	o	55.4064	13.2547	Bösarp, Trelleborgs kommun	SE
+Björklunda	o	55.6190	14.1919	Sankt Olof, Simrishamns kommun	SE
+Björklunda	o	55.7906	14.1742	Maglehem, Kristianstads kommun	SE
+Björklunda	o	56.0614	13.8559	Nävlinge, Hässleholms kommun	SE
+Björklunda	o	56.1452	13.7636	Hässleholm, Hässleholms kommun	SE
+Björklunda	o	56.1817	13.7424	Vankiva, Hässleholms kommun	SE
+Björklunda	o	56.1867	13.5785	Hörja, Hässleholms kommun	SE
+Björklunda	o	56.2029	12.7185	Farhult, Höganäs kommun	SE
+Björklunda	o	56.2101	13.4877	Röke, Hässleholms kommun	SE
+Björklunda	o	56.5399	16.1220	Arby, Kalmar kommun	SE
+Björklunda	o	56.6453	14.9443	Väckelsång, Tingsryds kommun	SE
+Björklunda	o	57.0527	18.2976	Öja, Gotland kommun	SE
+Björklunda	o	57.2148	15.5313	Virserum, Hultsfreds kommun	SE
+Björklunda	o	57.7302	14.9826	Eksjö kommun	SE
+Björklunda	o	57.8225	14.8749	Bredestad, Aneby kommun	SE
+Björklunda	o	57.8908	15.2132	Asby, Ydre kommun	SE
+Björklunda	o	57.9564	15.0853	Torpa, Ydre kommun	SE
+Björklunda	o	58.0526	14.4984	Gränna, Jönköpings kommun	SE
+Björklunda	o	58.1720	14.9042	Rinna, Boxholms kommun	SE
+Björklunda	o	58.1921	16.2924	Hannäs, Åtvidabergs kommun	SE
+Björklunda	o	58.2089	15.5816	Vårdnäs, Linköpings kommun	SE
+Björklunda	o	58.2354	16.0575	Åtvid, Åtvidabergs kommun	SE
+Björklunda	o	58.3151	15.5260	Skeda, Linköpings kommun	SE
+Björklunda	o	58.3932	12.9459	Järpås, Lidköpings kommun	SE
+Björklunda	o	58.3992	14.1319	Tibro kommun	SE
+Björklunda	o	58.4260	12.7689	Tun, Lidköpings kommun	SE
+Björklunda	o	58.4458	12.9770	Gillstad, Lidköpings kommun	SE
+Björklunda	o	58.4622	11.7316	Foss, Munkedals kommun	SE
+Björklunda	o	58.4686	12.9536	Väla, Lidköpings kommun	SE
+Björklunda	o	58.4828	15.8608	Törnevalla, Linköpings kommun	SE
+Björklunda	o	58.5216	12.9529	Söne, Lidköpings kommun	SE
+Björklunda	o	58.5506	11.5671	Svarteborg, Munkedals kommun	SE
+Björklunda	o	58.6084	13.1820	Otterstad, Lidköpings kommun	SE
+Björklunda	o	58.6152	13.9826	Hjälstad, Töreboda kommun	SE
+Björklunda	o	58.6928	15.3523	Tjällmo, Motala kommun	SE
+Björklunda	o	58.7014	15.0944	Godegård, Motala kommun	SE
+Björklunda	o	58.7828	12.4994	Skållerud, Melleruds kommun	SE
+Björklunda	o	58.8156	16.5325	Björkvik, Katrineholms kommun	SE
+Björklunda	o	58.8213	16.7576	Stigtomta, Nyköpings kommun	SE
+Björklunda	o	58.8566	15.9046	Skedevi, Finspångs kommun	SE
+Björklunda	o	58.9269	14.0768	Amnehärad, Gullspångs kommun	SE
+Björklunda	o	58.9426	17.1030	Ludgo, Nyköpings kommun	SE
+Björklunda	o	58.9648	16.4025	Lerbo, Katrineholms kommun	SE
+Björklunda	o	59.0225	14.7932	Viby, Hallsbergs kommun	SE
+Björklunda	o	59.0301	16.5105	Sköldinge, Katrineholms kommun	SE
+Björklunda	o	59.0486	16.7852	Helgesta, Flens kommun	SE
+Björklunda	o	59.0493	15.7919	Västra Vingåker, Vingåkers kommun	SE
+Björklunda	o	59.0570	16.6247	Flen, Flens kommun	SE
+Björklunda	o	59.0862	15.7487	Västra Vingåker, Vingåkers kommun	SE
+Björklunda	o	59.0916	15.2445	Kumla kommun	SE
+Björklunda	o	59.1063	15.8182	Västra Vingåker, Vingåkers kommun	SE
+Björklunda	o	59.1268	18.0051	Västerhaninge, Haninge kommun	SE
+Björklunda	o	59.1302	15.9933	Österåker, Vingåkers kommun	SE
+Björklunda	o	59.1406	14.9686	Hackvad, Lekebergs kommun	SE
+Björklunda	o	59.1451	15.4779	Asker, Örebro kommun	SE
+Björklunda	o	59.1465	14.1972	Visnum, Kristinehamns kommun	SE
+Björklunda	o	59.1718	15.9780	Julita, Katrineholms kommun	SE
+Björklunda	o	59.1880	15.5312	Stora Mellösa, Örebro kommun	SE
+Björklunda	o	59.2191	15.4083	Stora Mellösa, Örebro kommun	SE
+Björklunda	o	59.2203	15.4805	Stora Mellösa, Örebro kommun	SE
+Björklunda	o	59.2294	15.2008	Örebro kommun	SE
+Björklunda	o	59.2345	15.2816	Örebro kommun	SE
+Björklunda	o	59.2448	15.0430	Vintrosa, Örebro kommun	SE
+Björklunda	o	59.2801	17.4741	Ytterenhörna, Södertälje kommun	SE
+Björklunda	o	59.3067	15.2908	Rinkaby, Örebro kommun	SE
+Björklunda	o	59.3092	15.1125	Örebro kommun	SE
+Björklunda	o	59.3245	17.0173	Strängnäs kommun	SE
+Björklunda	o	59.3277	15.6071	Lillkyrka, Örebro kommun	SE
+Björklunda	o	59.3838	17.5762	Munsö, Ekerö kommun	SE
+Björklunda	o	59.4447	16.0721	Kungs-Barkarö, Kungsörs kommun	SE
+Björklunda	o	59.4509	15.4463	Frövi, Lindesbergs kommun	SE
+Björklunda	o	59.4544	15.3273	Frövi, Lindesbergs kommun	SE
+Björklunda	o	59.4565	14.7821	Viker, Nora kommun	SE
+Björklunda	o	59.4814	15.4438	Fellingsbro, Lindesbergs kommun	SE
+Björklunda	o	59.5172	15.4814	Fellingsbro, Lindesbergs kommun	SE
+Björklunda	o	59.5257	18.1116	Vallentuna kommun	SE
+Björklunda	o	59.5379	17.5650	Låssa, Upplands-Bro kommun	SE
+Björklunda	o	59.5556	15.5926	Fellingsbro, Lindesbergs kommun	SE
+Björklunda	o	59.6664	15.1117	Linde, Lindesbergs kommun	SE
+Björklunda	o	59.6938	18.2029	Närtuna, Norrtälje kommun	SE
+Björklunda	o	59.6973	17.9742	Vidbo, Sigtuna kommun	SE
+Björklunda	o	59.7247	13.3344	Östra Ämtervik, Sunne kommun	SE
+Björklunda	o	59.7297	18.9848	Rådmansö, Norrtälje kommun	SE
+Björklunda	o	59.7367	14.5198	Grythyttan, Hällefors kommun	SE
+Björklunda	o	59.7458	17.7072	Alsike, Knivsta kommun	SE
+Björklunda	o	59.7486	14.7396	Hjulsjö, Hällefors kommun	SE
+Björklunda	o	59.7751	13.2751	Östra Ämtervik, Sunne kommun	SE
+Björklunda	o	59.8066	13.1978	Sunne kommun	SE
+Björklunda	o	59.8546	16.7811	Tärna, Sala kommun	SE
+Björklunda	o	59.8938	17.4691	Börje, Uppsala kommun	SE
+Björklunda	o	59.9232	16.9903	Vittinge, Heby kommun	SE
+Björklunda	o	59.9512	16.5490	Sala kommun	SE
+Björklunda	o	59.9564	13.1462	Sunne kommun	SE
+Björklunda	o	59.9642	13.4703	Norra Råda, Hagfors kommun	SE
+Björklunda	o	60.0101	13.0669	Lysvik, Sunne kommun	SE
+Björklunda	o	60.0212	16.8882	Huddunge, Heby kommun	SE
+Björklunda	o	60.0396	13.1533	Lysvik, Sunne kommun	SE
+Björklunda	o	60.0592	16.6190	Möklinta, Sala kommun	SE
+Björklunda	o	60.0882	17.7228	Tensta, Uppsala kommun	SE
+Björklunda	o	60.0887	13.1163	Fryksände, Torsby kommun	SE
+Björklunda	o	60.1202	15.1116	Ludvika kommun	SE
+Björklunda	o	60.3423	18.4880	Gräsö, Östhammars kommun	SE
+Björklunda	o	60.4762	15.5661	Torsång, Borlänge kommun	SE
+Björklunda	o	60.4909	16.5692	Torsåker, Hofors kommun	SE
+Björklunda	o	60.8853	16.7862	Ockelbo kommun	SE
+Björklunda	o	60.9081	17.0281	Hamrånge, Gävle kommun	SE
+Björklunda	o	61.0539	16.6907	Skog, Ockelbo kommun	SE
+Björklunda	o	61.1995	16.5213	Hanebo, Bollnäs kommun	SE
+Björklunda	o	62.9037	17.9183	Bjärtrå, Kramfors kommun	SE
+Björklunda	o	63.8636	15.1493	Gåxsjö, Strömsunds kommun	SE
+Björklunda	o	64.8663	18.6028	Lycksele kommun	SE
+Björklunda	o	64.9049	19.3547	Norsjö kommun	SE
+Björklunda	o	66.3693	18.6210	Arjeplog, Arjeplogs kommun	SE
+Björklunden	o	55.4864	14.1272	Hammenhög, Simrishamns kommun	SE
+Björklunden	o	56.8959	14.1570	Ryssby, Ljungby kommun	SE
+Björklunden	o	58.2541	14.9963	Ekeby, Boxholms kommun	SE
+Björklunden	o	58.2657	11.8497	Forshälla, Uddevalla kommun	SE
+Björklunden	o	58.5929	11.3434	Kville, Tanums kommun	SE
+Björklunden	o	58.7265	16.3545	Krokek, Norrköpings kommun	SE
+Björklunden	o	58.8686	14.0823	Lyrestad, Mariestads kommun	SE
+Björklunden	o	58.9330	17.9177	Nynäshamn, Nynäshamns kommun	SE
+Björklunden	o	59.7005	17.8069	Knivsta kommun	SE
+Björklunden	o	60.6320	15.5872	Stora Kopparberg, Falu kommun	SE
+Björklunds	o	61.7813	15.9207	Färila, Ljusdals kommun	SE
+Björklundstorp	o	60.0332	13.5229	Ekshärad, Hagfors kommun	SE
+Björklycke	o	57.9410	15.1459	Torpa, Ydre kommun	SE
+Lilla Björklund	o	58.2264	16.6139	Ringarum, Valdemarsviks kommun	SE
+Lilla Björklunda	o	59.2820	17.4833	Ytterenhörna, Södertälje kommun	SE
+Norra Björklund	o	58.1744	15.1848	Åsbo, Boxholms kommun	SE
+Norra Björklångsberg	o	60.0954	13.3180	Ekshärad, Hagfors kommun	SE
+Stora Björklund	o	58.2241	16.6048	Ringarum, Valdemarsviks kommun	SE
+Södra Björklund	o	59.4605	14.8582	Viker, Nora kommun	SE
+Södra Björklångsberg	o	60.0805	13.3155	Ekshärad, Hagfors kommun	SE
+Västra Björklund	o	59.5982	15.3439	Lindesberg, Lindesbergs kommun	SE
+Östra Björklund	o	59.5989	15.3418	Lindesberg, Lindesbergs kommun	SE
+Bjørkli	o	69.1333	18.8333	Målselv, Troms fylke	NO
+Bjørkli	o	69.2667	18.8667	Balsfjord, Troms fylke	NO
+Bjørkli	o	69.5333	20.6667	Kåfjord, Troms fylke	NO
+Björklundaviken	v	59.2834	17.4802	Ytterenhörna, Södertälje kommun	SE

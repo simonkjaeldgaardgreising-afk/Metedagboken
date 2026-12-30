@@ -1,0 +1,160 @@
++
+Björk	o	58.7751	13.8144	Torsö, Mariestads kommun	SE
+Björk	o	59.4200	13.8645	Väse, Karlstads kommun	SE
+Björk	o	59.5243	16.0337	Köping, Köpings kommun	SE
+Björk	o	59.7354	17.5110	Holm, Uppsala kommun	SE
+Björk	o	59.7627	16.8331	Simtuna, Enköpings kommun	SE
+Björk	o	59.8510	18.0931	Almunge, Uppsala kommun	SE
+Björk	o	60.2092	16.5891	By, Avesta kommun	SE
+Björk	o	63.6549	18.1549	Anundsjö, Örnsköldsviks kommun	SE
+Bjørk	o	61.5333	7.7167	Luster, Vestland fylke	NO
+Björkö	T	57.7346	11.6818	Öckerö kommun	SE	1495
+Björketorp	T	57.4284	12.5235	Marks kommun	SE	514
+Björklinge	T	60.0317	17.5559	Uppsala kommun	SE
+Björkvik	T	58.8335	16.5213	Katrineholms kommun	SE
+Björköby	T	57.5232	14.9085	Vetlanda kommun	SE
+Björkby	T	60.3224	25.0586	Nyland	FI	5702	Koivukylä
+Björkhagen	T	60.2984	25.0038	Nyland	FI	3581	Koivuhaka
+Bjørkelangen	T	59.8836	11.5640	Akershus fylke	NO	2346
+Björkas	T	60.4236	22.3120	Egentliga Finland	FI	1761	Koivula
+Björk-Larsbäcken	a	60.6712	14.0169	Venjan, Mora kommun	SE
+Björka älv	a	59.9485	13.2146	Sunne kommun	SE
+Björkabäcken	a	60.5251	15.0796	Gagnef, Gagnefs kommun	SE
+Björkadammen	s	55.6620	13.6302	Björka, Sjöbo kommun	SE
+Björkagölen	s	56.4729	15.2519	Älmeboda, Tingsryds kommun	SE
+Björkagölen	s	57.2065	14.5357	Hjälmseryd, Sävsjö kommun	SE
+Björkan	a	60.0746	13.2874	Ekshärad, Hagfors kommun	SE
+Björkan	s	60.0615	13.2800	Lysvik, Sunne kommun	SE
+Björkan	s	60.2879	15.6321	Gustafs, Säters kommun	SE
+Björkan	s	60.8177	15.7038	Enviken, Falu kommun	SE
+Björkarn	s	59.7336	18.4646	Skederid, Norrtälje kommun	SE
+Björkasjö	s	57.0941	12.5982	Köinge, Falkenbergs kommun	SE
+Björkasjön	s	56.8387	12.8001	Getinge, Halmstads kommun	SE
+Björkasjön	s	59.5873	15.2880	Lindesberg, Lindesbergs kommun	SE
+Björkaån	a	55.6582	13.6512	Björka, Sjöbo kommun	SE
+Björkbacktjärnen	s	64.7662	18.6605	Lycksele kommun	SE
+Björkbacktjärnen	s	65.4123	16.2974	Stensele, Storumans kommun	SE
+Björkbergsbäcken	a	66.0009	20.2520	Jokkmokk, Jokkmokks kommun	SE
+Björkbergsbäcken	a	66.2090	21.3865	Råneå, Bodens kommun	SE
+Björkbergstjärnarna	s	66.2002	21.4125	Råneå, Bodens kommun	SE
+Björkbergstjärnen	s	65.2421	17.1723	Stensele, Storumans kommun	SE
+Björkbergstjärnen	s	65.7094	21.3386	Överluleå, Bodens kommun	SE
+Björkbergsån	a	60.7648	15.0557	Leksand, Leksands kommun	SE
+Björkbergtjärnen	s	66.3180	20.7279	Edefors, Bodens kommun	SE
+Björkbornskanalen	a	59.3385	14.5423	Karlskoga kommun	SE
+Björkboröningsbäcken	a	62.5255	15.8318	Borgsjö, Ånge kommun	SE
+Björkbrobäcken	a	59.5305	13.9983	Väse, Karlstads kommun	SE
+Björkbrännbäcken	a	63.1424	16.9295	Helgum, Sollefteå kommun	SE
+Björkbäcken	a	59.6047	14.4085	Kroppa, Filipstads kommun	SE
+Björkbäcken	a	60.3038	14.2859	Nås, Vansbro kommun	SE
+Björkbäcken	a	60.3127	15.6275	Silvberg, Säters kommun	SE
+Björkbäcken	a	60.6602	14.1419	Järna, Vansbro kommun	SE
+Björkbäcken	a	60.8748	16.9779	Hamrånge, Gävle kommun	SE
+Björkbäcken	a	61.4064	14.8056	Orsa kommun	SE
+Björkbäcken	a	61.7088	13.4194	Särna, Älvdalens kommun	SE
+Björkbäcken	a	61.7614	15.9332	Färila, Ljusdals kommun	SE
+Björkbäcken	a	62.4070	16.1220	Torp, Ånge kommun	SE
+Björkbäcken	a	63.1105	16.6389	Fors, Ragunda kommun	SE
+Björkbäcken	a	63.3045	17.0445	Resele, Sollefteå kommun	SE
+Björkbäcken	a	63.7020	17.6668	Anundsjö, Örnsköldsviks kommun	SE
+Björkbäcken	a	63.7806	17.4406	Anundsjö, Örnsköldsviks kommun	SE
+Björkbäcken	a	63.8394	14.0253	Hotagen, Krokoms kommun	SE
+Björkbäcken	a	63.9704	18.0168	Åsele kommun	SE
+Björkbäcken	a	64.0986	18.2383	Fredrika, Åsele kommun	SE
+Björkbäcken	a	64.3949	20.0976	Degerfors, Vindelns kommun	SE
+Björkbäcken	a	64.3950	19.9082	Degerfors, Vindelns kommun	SE
+Björkbäcken	a	64.8001	17.5894	Stensele, Storumans kommun	SE
+Björkbäcken	a	65.0990	20.4269	Jörn, Skellefteå kommun	SE
+Björkbäcken	a	65.1685	21.0980	Byske, Skellefteå kommun	SE
+Björkbäcken	a	65.1924	21.0686	Hortlax, Piteå kommun	SE
+Björkbäcken	a	65.4459	18.6284	Arvidsjaur, Arvidsjaurs kommun	SE
+Björkbäcken	a	65.4573	20.1514	Piteå kommun	SE
+Björkbäcken	a	66.0886	21.1710	Edefors, Bodens kommun	SE
+Björkbäcken	a	66.2666	22.2540	Överkalix kommun	SE
+Björkbäcken	a	66.5361	21.9042	Gällivare kommun	SE
+Björkbäcken	a	66.6781	20.1658	Jokkmokk, Jokkmokks kommun	SE
+Björkbäcken	a	67.6262	20.9564	Kiruna kommun	SE
+Björkdalsbäcken	a	60.6321	15.8755	Sundborn, Falu kommun	SE
+Björkdammen	s	58.4873	11.8905	Torp, Färgelanda kommun	SE
+Björkebacka sjö	s	57.8679	12.6271	Alingsås kommun	SE
+Björkegöl	s	57.0993	15.4781	Åseda, Uppvidinge kommun	SE
+Björkegöl	s	57.2058	14.1967	Fryele, Värnamo kommun	SE
+Björkegöl	s	57.2546	15.0057	Bäckaby, Vetlanda kommun	SE
+Björkegöl	s	57.2730	15.5996	Virserum, Hultsfreds kommun	SE
+Björkegölen	s	56.2495	15.6906	Augerum, Karlskrona kommun	SE
+Björkegölen	s	56.3047	15.7940	Augerum, Karlskrona kommun	SE
+Björkegölen	s	56.3739	15.6965	Augerum, Karlskrona kommun	SE
+Björkekärrsbäcken	a	56.9367	15.8022	Älghult, Uppvidinge kommun	SE
+Björkelundsgölen	s	57.9792	15.4392	Tidersrum, Kinda kommun	SE
+Björkelundstjärnen	s	58.6805	12.1936	Järbo, Färgelanda kommun	SE
+Björkelången	s	59.7968	12.0582	Skillingmark, Eda kommun	SE
+Björkemyr	s	58.3260	11.4336	Lyse, Lysekils kommun	SE
+Björken	s	57.6864	12.8437	Borås kommun	SE
+Björken	s	58.6132	15.0794	Motala kommun	SE
+Björken	s	58.8333	15.7333	Östergötland	SE
+Björken	s	58.8568	17.3527	Bälinge, Nyköpings kommun	SE
+Björken	s	59.1700	16.6191	Lilla Malma, Flens kommun	SE
+Björken	s	59.6321	15.5251	Fellingsbro, Lindesbergs kommun	SE
+Björken	s	59.6831	14.8080	Järnboås, Nora kommun	SE
+Björken	s	59.7333	18.4667	Stockholm	SE
+Björken	s	59.8953	13.2085	Sunne kommun	SE
+Björken	s	59.9186	14.9728	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Björken	s	60.2567	15.0049	Grangärde, Ludvika kommun	SE
+Björkeredsbäck	a	56.5167	13.3333	Halland	SE
+Björkeredsbäcken	a	56.5271	13.3371	Knäred, Laholms kommun	SE
+Björkern	s	58.0046	15.9958	Oppeby, Kinda kommun	SE
+Björkern	s	58.0235	15.9432	Oppeby, Kinda kommun	SE
+Björkerydssjön	s	56.2622	15.5110	Fridlevstad, Karlskrona kommun	SE
+Björkerödsbäcken	a	55.9299	13.8899	Västra Vram, Kristianstads kommun	SE
+Björkesjö	s	56.8668	15.1063	Furuby, Växjö kommun	SE
+Björkesjö	s	57.1682	15.5130	Åseda, Uppvidinge kommun	SE
+Björkesjö	s	57.4764	13.3997	Tranemo kommun	SE
+Björkesjö	s	58.9459	12.4183	Tisselskog, Bengtsfors kommun	SE
+Björkesjö	s	59.0209	12.1059	Ärtemark, Bengtsfors kommun	SE
+Björkesjöbäcken	a	56.2383	14.9031	Hällaryd, Karlshamns kommun	SE
+Björkesjön	s	56.2473	14.8989	Hällaryd, Karlshamns kommun	SE
+Björkesjön	s	56.2629	14.7031	Jämshög, Olofströms kommun	SE
+Björkesjön	s	56.2699	14.8397	Asarum, Karlshamns kommun	SE
+Björkesjön	s	56.3297	14.6102	Kyrkhult, Olofströms kommun	SE
+Björkesjön	s	56.5124	14.5492	Härlunda, Älmhults kommun	SE
+Björkesjön	s	56.5732	14.6933	Almundsryd, Tingsryds kommun	SE
+Björkesjön	s	57.1934	12.7187	Ullared, Falkenbergs kommun	SE
+Björkesjön	s	57.2858	12.5607	Kungsäter, Varbergs kommun	SE
+Björkesjön	s	57.3398	13.0998	Håcksvik, Svenljunga kommun	SE
+Björkesjön	s	57.5130	13.6699	Öreryd, Gislaveds kommun	SE
+Björkesjön	s	57.6458	12.7615	Seglora, Borås kommun	SE
+Björkesjön	s	57.7096	12.3772	Härryda kommun	SE
+Björkesjön	s	58.8324	15.7294	Regna, Finspångs kommun	SE
+Björkesåkrasjön	s	55.5273	13.4003	Börringe, Svedala kommun	SE
+Björkesåkraån	a	55.5411	13.3838	Genarp, Lunds kommun	SE
+Björketjärnen	s	57.6439	12.6164	Bollebygd, Bollebygds kommun	SE
+Björketjärnen	s	57.8506	12.7535	Töllsjö, Bollebygds kommun	SE
+Björketjärnen	s	59.5605	11.7753	Töcksmark, Årjängs kommun	SE
+Björketjärnen	s	59.6042	11.9656	Östervallskog, Årjängs kommun	SE
+Björketjärnstjärnen	s	59.2988	12.6292	Långserud, Säffle kommun	SE
+Björkevattnet	s	58.3983	11.8718	Herrestad, Uddevalla kommun	SE
+Björkevattnet	s	58.4059	11.8262	Herrestad, Uddevalla kommun	SE
+Björkeån	a	58.2826	12.5029	Norra Björke, Trollhättan kommun	SE
+Björkeån	a	60.7614	17.1918	Hille, Gävle kommun	SE
+Björkeöga	s	57.9279	12.6291	Bälinge, Alingsås kommun	SE
+Björkfjärd	s	60.4941	18.0006	Hållnäs, Tierps kommun	SE
+Björkfljottjärnen	s	61.2288	13.4880	Älvdalen, Älvdalens kommun	SE
+Björkfors	a	60.7363	14.1279	Venjan, Mora kommun	SE
+Björkforsen	a	65.3787	20.5265	Piteå kommun	SE
+Björkforsen	a	65.9195	23.4614	Nederkalix, Kalix kommun	SE
+Björkforsen	s	65.3793	20.4983	Piteå kommun	SE
+Björkgöl	s	57.5107	13.9650	Bondstorp, Vaggeryds kommun	SE
+Björkgöl	s	57.5556	16.5296	Misterhult, Oskarshamns kommun	SE
+Björkgölen	s	56.3308	15.3458	Hjortsberga, Ronneby kommun	SE
+Björkgölen	s	56.8872	15.8450	Madesjö, Nybro kommun	SE
+Björkgölen	s	57.5956	16.4765	Hjorted, Västerviks kommun	SE
+Björkgölen	s	57.6377	16.3888	Hjorted, Västerviks kommun	SE
+Björkharsviken	s	60.8928	17.2202	Hamrånge, Gävle kommun	SE
+Björkholmsbäcken	a	60.0549	16.6223	Möklinta, Sala kommun	SE
+Björkholmstjärnen	s	65.3022	17.7247	Sorsele kommun	SE
+Björkholmstjärnen	s	65.7769	17.5740	Arjeplog, Arjeplogs kommun	SE
+Björkholmtjärnarna	s	66.2205	22.4453	Överkalix kommun	SE
+Björkhultasjön	s	57.2496	12.8472	Älvsered, Falkenbergs kommun	SE
+Björkhultbäcken	a	59.8114	13.7005	Sunnemo, Hagfors kommun	SE
+Björkhultebäcken	a	57.8443	15.6601	Södra Vi, Vimmerby kommun	SE
+Björkhultsjöbäcken	a	62.6762	17.6602	Stigsjö, Härnösands kommun	SE

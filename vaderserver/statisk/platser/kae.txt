@@ -1,0 +1,65 @@
+Kaesong	T	37.9708	126.5544		KP	338155	Kaesŏng
+Kaech’ŏn	T	39.7006	125.8933	South Pyongan	KP	319554
+Kaédi	T	16.1507	-13.5058	Gorgol	MR	56283
+Kaélé	T	10.1092	14.4508	Nordligaste regionen	CM	32853
+Kaeng Khoi	T	14.5862	100.9976	Saraburi	TH	30332
+Kaeng Khro	T	16.1086	102.2581	Chaiyaphum	TH	29056
+Kaerla	T	60.4792	22.2653	Egentliga Finland	FI	2182
+Kaerepere	T	58.9656	24.8436	Rapla län	EE	544
+Kaeo	T	-35.1000	173.7833	Northland	NZ	508
+Kae Dam	T	16.0240	103.3844	Maha Sarakham	TH
+Kaem	T	-9.7732	123.8661	East Nusa Tenggara	ID
+Kaeng Hang Maeo	T	13.0072	101.9042	Chanthaburi	TH
+Kaeng Krachan	T	12.9074	99.6479	Phetchaburi	TH
+Kaeng Sanam Nang	T	15.7495	102.2548	Nakhon Ratchasima	TH
+Kaev Seima	T	12.1874	106.8806	Mondolkiri	KH
+Käenjärvi	s	68.4374	22.4178	Karesuando, Kiruna kommun	SE
+Käenlompolo	s	68.4378	22.4057	Karesuando, Kiruna kommun	SE
+Kåen	s	59.6011	15.4323	Fellingsbro, Lindesbergs kommun	SE
+Kaelbaach	a	49.5153	6.0658	Esch-sur-Alzette	LU
+Käenlampi	s	62.9196	30.9327	Joensuu, Norra Karelen	FI
+Käenluoma	a	62.8251	22.9413	Seinäjoki, Södra Österbotten	FI
+Käenniemenselkä	s	61.4047	27.5836	Mikkeli, Södra Savolax	FI
+Käenoja	a	62.8305	23.0142	Seinäjoki, Södra Österbotten	FI
+Käeskaarteenlampi	s	66.2192	28.7563	Koillismaa, Norra Österbotten	FI
+Kælkbekken	a	60.8793	8.8254	Hemsedal, Buskerud	NO
+Kælken	s	61.0162	9.2812	Nord-Aurdal, Innlandet fylke	NO
+Kælvetjedne	s	60.8411	9.3749	Nord-Aurdal, Innlandet fylke	NO
+Kælvetjednet	s	60.9227	9.5279	Nord-Aurdal, Innlandet fylke	NO
+Kælvetjednet	s	60.9912	9.4331	Nord-Aurdal, Innlandet fylke	NO
+Kælvetjednputten	s	60.9835	9.4201	Nord-Aurdal, Innlandet fylke	NO
+Kærbæk	a	55.7076	8.7404	Varde Kommune, Syddanmark	DK
+Kæværæinen	s	60.2650	12.4171	Kongsvinger, Innlandet fylke	NO
+Kærbøl	o	55.3582	8.7449	Esbjerg Kommune, Syddanmark	DK	322
+Käenkoski	o	62.9151	30.9520	Joensuu, Norra Karelen	FI
+Käenmäki	o	61.5333	25.7500	Lahti, Päijänne-Tavastland	FI
+Käenmäki	o	62.0300	23.0343	Luoteis-Pirkanmaa, Birkaland	FI
+Käetty	o	60.5874	22.5211	Egentliga Finland	FI
+Kædeby	o	54.8451	10.6882	Langeland Kommune, Syddanmark	DK
+Kædeby Haver	o	54.8757	10.6772	Langeland Kommune, Syddanmark	DK
+Kæderup	o	55.3333	12.1122	Faxe Kommune, Själland	DK
+Kæderup	o	56.0167	12.2500	Gribskov Kommune, Huvudstadsregionen	DK
+Kællingeby	o	55.0501	15.0118	Bornholm Kommune, Huvudstadsregionen	DK
+Kæpsmark	o	56.5199	9.7380	Viborg Kommune, Mittjylland	DK
+Kær	o	54.9379	9.7960	Sønderborg Kommune, Syddanmark	DK
+Kær	o	56.6527	8.8188	Skive Kommune, Mittjylland	DK
+Kærby	o	55.0987	14.7639	Bornholm Kommune, Huvudstadsregionen	DK
+Kærby	o	55.4843	9.9271	Middelfart Kommune, Syddanmark	DK
+Kærby	o	55.5315	10.0861	Nordfyns Kommune, Syddanmark	DK
+Kærby	o	55.6593	11.1753	Kalundborg Kommune, Själland	DK
+Kærby	o	56.2333	8.2333	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Kærby	o	56.3608	10.6502	Norddjurs Kommune, Mittjylland	DK
+Kærby	o	56.6006	10.0628	Randers Kommune, Mittjylland	DK
+Kærbæk	o	55.7275	8.8082	Varde Kommune, Syddanmark	DK
+Kærbølling	o	55.2278	8.7122	Tønder Kommune, Syddanmark	DK
+Kærbølling	o	55.7005	9.4037	Vejle Kommune, Syddanmark	DK
+Kærende	o	56.4027	10.5432	Syddjurs Kommune, Mittjylland	DK
+Kærgård	o	54.9843	8.7072	Tønder Kommune, Syddanmark	DK
+Kærgård	o	55.6838	8.1852	Varde Kommune, Syddanmark	DK
+Kærsgård Strand	o	57.5281	9.8826	Hjørring Kommune, Nordjylland	DK
+Kærsholm	o	56.2948	10.7625	Syddjurs Kommune, Mittjylland	DK
+Kærsholm	o	56.9622	10.1559	Ålborg Kommune, Nordjylland	DK
+Kærsing	o	55.5000	8.4833	Esbjerg Kommune, Syddanmark	DK
+Kærum	o	55.2593	9.9476	Assens Kommune, Syddanmark	DK
+Kærup	o	55.6510	8.3613	Varde Kommune, Syddanmark	DK
+Kærup	o	57.0922	9.0161	Thisted Kommune, Nordjylland	DK

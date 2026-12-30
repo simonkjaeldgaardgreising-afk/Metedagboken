@@ -1,0 +1,460 @@
+Stora Le	S	59.1208	11.8913	flera kommuner	SE
+Le Havre	T	49.4935	0.1079	Normandie	FR	185972
+Le Mans	T	48.0021	0.2025	Pays de la Loire	FR	144515
+Le Vieux-Longueuil	T	45.5372	-73.5077	Quebec	CA	135218
+Le Plateau-Mont-Royal	T	45.5283	-73.5808	Quebec	CA	105813
+Le Kram	T	36.8358	10.3164	Tunis	TN	88302
+Le Sud-Ouest	T	45.4719	-73.5899	Quebec	CA	86347
+Le Tampon	T	-21.2766	55.5177	Reunion	RE	81943
+Le Bardo	T	36.8106	10.1348	Tunis	TN	71961
+Le Blanc-Mesnil	T	48.9387	2.4614	Île-de-France	FR	48077
+Le Cannet	T	43.5766	7.0191	Provence-Alpes-Côte d'Azur	FR	43353
+Le Lamentin	T	14.6134	-60.9996	Martinique	MQ	40581
+Le Plateau	T	14.6622	-17.4397	Dakar	SN	34713
+Le Port	T	-20.9375	55.2942	Reunion	RE	33336
+Le Perreux-sur-Marne	T	48.8500	2.5000	Île-de-France	FR	32015
+Le Chesnay	T	48.8222	2.1221	Île-de-France	FR	29154
+Le Gosier	T	16.2062	-61.4931	Guadeloupe	GP	28698
+Le Kremlin-Bicêtre	T	48.8147	2.3607	Île-de-France	FR	27867
+Le Grand-Quevilly	T	49.4008	1.0458	Normandie	FR	26522
+Le Creusot	T	46.8071	4.4163	Bourgogne-Franche-Comté	FR	25590
+Le Bouscat	T	44.8649	-0.5986	New Aquitaine	FR	24232
+Le Robert	T	14.6775	-60.9423	Martinique	MQ	23814
+Le Puy-en-Velay	T	45.0437	3.8852	Auvergne-Rhône-Alpes	FR	22718
+Le Moule	T	16.3316	-61.3466	Guadeloupe	GP	22692
+Le Petit-Quevilly	T	49.4134	1.0615	Normandie	FR	22691
+Le Plessis-Robinson	T	48.7889	2.2708	Île-de-France	FR	22510
+Le Mée-sur-Seine	T	48.5316	2.6283	Île-de-France	FR	22058
+Le François	T	14.6151	-60.9031	Martinique	MQ	19682
+Le Plessis-Trévise	T	48.8107	2.5736	Île-de-France	FR	18618
+Le Pré-Saint-Gervais	T	48.8855	2.4042	Île-de-France	FR	17786
+Le Roux	T	-33.8906	19.1033	Västra Kapprovinsen	ZA	17432
+Le Vésinet	T	48.8928	2.1331	Île-de-France	FR	16740
+Le Camas	T	43.2947	5.3941	Provence-Alpes-Côte d'Azur	FR	16585
+Le Pecq	T	48.8932	2.1037	Île-de-France	FR	16534
+Le Pontet	T	43.9612	4.8601	Provence-Alpes-Côte d'Azur	FR	16182
+Le Hochet	T	-20.1386	57.5301	Pamplemousses	MU	15662
+Le Plateau	T	45.4351	-75.7803	Quebec	CA	15000
+Le Chambon-Feugerolles	T	45.3914	4.3215	Auvergne-Rhône-Alpes	FR	13371
+Le Raincy	T	48.8992	2.5230	Île-de-France	FR	13246
+Le Bourget	T	48.9340	2.4358	Île-de-France	FR	12690
+Le Pradet	T	43.1054	6.0235	Provence-Alpes-Côte d'Azur	FR	12343
+Le Pont-de-Claix	T	45.1232	5.6978	Auvergne-Rhône-Alpes	FR	11963
+Le Relecq-Kerhuon	T	48.4082	-4.3968	Bretagne	FR	11911
+Le Portel	T	50.7056	1.5757	Hauts-de-France	FR	11100
+Le Gros-Morne	T	14.7000	-61.0000	Martinique	MQ	11025
+Le Cabot	T	43.2588	5.4173	Provence-Alpes-Côte d'Azur	FR	10942
+Le Locle	T	47.0562	6.7491	Neuchâtel	CH	10216
+Le Grand-Saconnex	T	46.2319	6.1209	Genève	CH	9781
+Le Mars	T	42.7942	-96.1656	Iowa	US	9761
+Le Passage	T	44.2014	0.6035	New Aquitaine	FR	9434
+Le Merlan	T	43.3387	5.4077	Provence-Alpes-Côte d'Azur	FR	9112
+Le Haillan	T	44.8716	-0.6769	New Aquitaine	FR	8880
+Le Teil	T	44.5453	4.6822	Auvergne-Rhône-Alpes	FR	8620
+Le Beausset	T	43.1982	5.8027	Provence-Alpes-Côte d'Azur	FR	8568
+Le Taillan-Médoc	T	44.9043	-0.6700	New Aquitaine	FR	8505
+Le Muy	T	43.4728	6.5664	Provence-Alpes-Côte d'Azur	FR	8474
+Le Lorrain	T	14.8326	-61.0555	Martinique	MQ	8341
+Le Roeulx	T	50.5037	4.1116	Vallonien	BE	7968
+Le Luc	T	43.3945	6.3125	Provence-Alpes-Côte d'Azur	FR	7953
+Le Marin	T	14.4716	-60.8699	Martinique	MQ	7943
+Le Krib	T	36.3280	9.1361	Siliana	TN	7841
+Le Vauclin	T	14.5454	-60.8383	Martinique	MQ	7812
+Le Crès	T	43.6476	3.9388	Occitanie	FR	7621
+Le Coteau	T	46.0192	4.0923	Auvergne-Rhône-Alpes	FR	7571
+Le Canet	T	43.3261	5.3723	Provence-Alpes-Côte d'Azur	FR	7431
+Le Plessis-Bouchard	T	49.0000	2.2333	Île-de-France	FR	7420
+Le Chapitre	T	43.3005	5.3843	Provence-Alpes-Côte d'Azur	FR	7080
+Le Thor	T	43.9294	4.9954	Provence-Alpes-Côte d'Azur	FR	7055
+Le Blanc	T	46.6337	1.0627	Centre-Val de Loire	FR	7026
+Le Mesnil-Saint-Denis	T	48.7448	1.9559	Île-de-France	FR	6915
+Le Péage-de-Roussillon	T	45.3738	4.7973	Auvergne-Rhône-Alpes	FR	6869
+Le Rheu	T	48.1019	-1.7956	Bretagne	FR	6601
+Le Mesnil-le-Roi	T	48.9382	2.1255	Île-de-France	FR	6515
+Le Grazie di Ancona	T	43.6008	13.5153	The Marches	IT	6385
+Le Mesnil-Esnard	T	49.4132	1.1452	Normandie	FR	6380
+Le Soler	T	42.6818	2.7931	Occitanie	FR	6377
+Le Grau-du-Roi	T	43.5388	4.1356	Occitanie	FR	6368
+Le Poiré-sur-Vie	T	46.7687	-1.5091	Pays de la Loire	FR	6273
+Le Perray-en-Yvelines	T	48.6944	1.8564	Île-de-France	FR	6206
+Le Pharo	T	43.2914	5.3583	Provence-Alpes-Côte d'Azur	FR	6153
+Le Tréport	T	50.0598	1.3758	Normandie	FR	6062
+Le Palais-sur-Vienne	T	45.8639	1.3231	New Aquitaine	FR	5944
+Le Lavandou	T	43.1370	6.3660	Provence-Alpes-Côte d'Azur	FR	5902
+Le Pian-Médoc	T	44.9552	-0.6702	New Aquitaine	FR	5897
+Le Touquet-Paris-Plage	T	50.5243	1.5857	Hauts-de-France	FR	5696
+Le Trait	T	49.4689	0.8163	Normandie	FR	5506
+Le Morne-Rouge	T	14.7761	-61.1356	Martinique	MQ	5469
+Le Pouliguen	T	47.2719	-2.4332	Pays de la Loire	FR	5438
+Le Loroux-Bottereau	T	47.2380	-1.3496	Pays de la Loire	FR	5326
+Le Mont-sur-Lausanne	T	46.5581	6.6315	Vaud	CH	5270
+Le Teich	T	44.6339	-1.0244	New Aquitaine	FR	5237
+Le Poinçonnet	T	46.7641	1.7179	Centre-Val de Loire	FR	5120
+Le Cendre	T	45.7224	3.1871	Auvergne-Rhône-Alpes	FR	5072
+Le Puy-Sainte-Réparade	T	43.6639	5.4349	Provence-Alpes-Côte d'Azur	FR	5041
+Le Piol	T	43.7054	7.2533	Provence-Alpes-Côte d'Azur	FR	4984
+Le Châtelet-en-Brie	T	48.5070	2.7916	Île-de-France	FR	4968
+Le Boulou	T	42.5242	2.8334	Occitanie	FR	4952
+Le Quesnoy	T	50.2480	3.6366	Hauts-de-France	FR	4897
+Le Redon	T	43.2460	5.4289	Provence-Alpes-Côte d'Azur	FR	4888
+LeMoyne	T	45.5001	-73.4936	Quebec	CA	4855	Le Moyne
+Le Port-Marly	T	48.8902	2.1114	Île-de-France	FR	4640
+Le Cap d'Agde	T	43.2780	3.5136	Occitanie	FR	4600
+Le Croisic	T	47.2928	-2.5180	Pays de la Loire	FR	4593
+Le Houlme	T	49.5097	1.0354	Normandie	FR	4468
+Le Lude	T	47.6465	0.1566	Pays de la Loire	FR	4465
+Le Ban Saint-Martin	T	49.1225	6.1511	Grand Est	FR	4332
+Le Roy	T	42.9784	-77.9842	New York	US	4288
+Le Landeron	T	47.0570	7.0705	Neuchâtel	CH	4278
+Le Bourget-du-Lac	T	45.6536	5.8549	Auvergne-Rhône-Alpes	FR	4263
+Le Barp	T	44.6078	-0.7732	New Aquitaine	FR	4230
+Le Pellerin	T	47.1986	-1.7547	Pays de la Loire	FR	4147
+Le May-sur-Èvre	T	47.1365	-0.8927	Pays de la Loire	FR	4125
+Le Castellet	T	43.2029	5.7766	Provence-Alpes-Côte d'Azur	FR	4114
+Le Versoud	T	45.2199	5.8650	Auvergne-Rhône-Alpes	FR	4092
+Le Rove	T	43.3699	5.2511	Provence-Alpes-Côte d'Azur	FR	4084
+Le Chenit	T	46.6069	6.2306	Vaud	CH	4062
+Le Thillot	T	47.8794	6.7628	Grand Est	FR	4032
+Le Plessis-Pâté	T	48.6108	2.3232	Île-de-France	FR	4031
+Le Sueur	T	44.4614	-93.9152	Minnesota	US	3999
+Le Claire	T	41.5986	-90.3435	Iowa	US	3982
+Le Cannet-des-Maures	T	43.3924	6.3397	Provence-Alpes-Côte d'Azur	FR	3980
+Le Neubourg	T	49.1505	0.9102	Normandie	FR	3947
+Le Thillay	T	49.0066	2.4722	Île-de-France	FR	3887
+Le Val	T	43.4393	6.0733	Provence-Alpes-Côte d'Azur	FR	3850
+Le Barcarès	T	42.7877	3.0366	Occitanie	FR	3831
+Le Cheylard	T	44.9062	4.4241	Auvergne-Rhône-Alpes	FR	3774
+Le Revest-les-Eaux	T	43.1761	5.9267	Provence-Alpes-Côte d'Azur	FR	3733
+Le Vaudreuil	T	49.2541	1.2096	Normandie	FR	3612
+Le Cellier	T	47.3196	-1.3472	Pays de la Loire	FR	3596
+Le Roy	T	40.3520	-88.7642	Illinois	US	3582
+Le Rouret	T	43.6787	7.0152	Provence-Alpes-Côte d'Azur	FR	3575
+Le Breuil	T	46.8065	4.4695	Bourgogne-Franche-Comté	FR	3529
+Le Fenouiller	T	46.7195	-1.9004	Pays de la Loire	FR	3430
+Le Bourg-d'Oisans	T	45.0548	6.0337	Auvergne-Rhône-Alpes	FR	3352
+Le Folgoët	T	48.5638	-4.3383	Bretagne	FR	3286
+Le Casine-Perignano-Spinelli	T	43.6000	10.5833	Toscana	IT	3263
+Le Bosc-Roger-en-Roumois	T	49.2833	0.9333	Normandie	FR	3151
+Le Plessis-Belleville	T	49.0950	2.7561	Hauts-de-France	FR	3120
+Le Coudray	T	48.4211	1.5006	Centre-Val de Loire	FR	3045
+Le Faouët	T	48.0330	-3.4905	Bretagne	FR	3032
+Le Boupère	T	46.7957	-0.9264	Pays de la Loire	FR	2985
+Le Coudray-Montceaux	T	48.5638	2.5001	Île-de-France	FR	2956
+Le Touvet	T	45.3591	5.9528	Auvergne-Rhône-Alpes	FR	2955
+Le Nouvion-en-Thiérache	T	50.0162	3.7851	Hauts-de-France	FR	2951
+Le Bugue	T	44.9185	0.9271	New Aquitaine	FR	2928
+Le Chambon-sur-Lignon	T	45.0610	4.3024	Auvergne-Rhône-Alpes	FR	2923
+Le Tignet	T	43.6398	6.8463	Provence-Alpes-Côte d'Azur	FR	2909
+Le Rughe	T	42.0688	12.3762	Lazio	IT	2879
+Le Pouzin	T	44.7517	4.7480	Auvergne-Rhône-Alpes	FR	2849
+Le Pont-de-Beauvoisin	T	45.5369	5.6733	Auvergne-Rhône-Alpes	FR	2829
+Le Bar-sur-Loup	T	43.7000	6.9833	Provence-Alpes-Côte d'Azur	FR	2805
+Le Bignon	T	47.0985	-1.4910	Pays de la Loire	FR	2793
+Le Molay-Littry	T	49.2426	-0.8724	Normandie	FR	2790
+Le Landreau	T	47.2044	-1.3055	Pays de la Loire	FR	2674
+Le Palais	T	47.3463	-3.1558	Bretagne	FR	2645
+Le Pallet	T	47.1384	-1.3361	Pays de la Loire	FR	2574
+Le Grand-Lemps	T	45.3965	5.4201	Auvergne-Rhône-Alpes	FR	2566
+Le Plan-de-la-Tour	T	43.3333	6.5500	Provence-Alpes-Côte d'Azur	FR	2558
+Le Cailar	T	43.6759	4.2362	Occitanie	FR	2517
+Le Conquet	T	48.3605	-4.7709	Bretagne	FR	2516
+Le Crotoy	T	50.2160	1.6250	Hauts-de-France	FR	2481
+Le Center	T	44.3894	-93.7302	Minnesota	US	2459
+Le Bois-Plage-en-Ré	T	46.1862	-1.3924	New Aquitaine	FR	2401
+Le Tholonet	T	43.5218	5.5111	Provence-Alpes-Côte d'Azur	FR	2383
+Le Grand-Bornand	T	45.9421	6.4308	Auvergne-Rhône-Alpes	FR	2331
+Le Cheylas	T	45.3706	5.9928	Auvergne-Rhône-Alpes	FR	2276
+Le Louroux Béconnais	T	47.5215	-0.8856	Pays de la Loire	FR	2225
+Le Mesnil-en-Thelle	T	49.1783	2.2857	Hauts-de-France	FR	2170
+Le Bois-d'Oingt	T	45.9172	4.5826	Auvergne-Rhône-Alpes	FR	2161
+Le Buisson-de-Cadouin	T	44.8500	0.9167	New Aquitaine	FR	2143
+Le Dorat	T	46.2145	1.0816	New Aquitaine	FR	2134
+Le Plessis-Grammoire	T	47.4993	-0.4302	Pays de la Loire	FR	2123
+Le Grand-Lucé	T	47.8652	0.4688	Pays de la Loire	FR	2023
+Le Sourn	T	48.0427	-2.9891	Bretagne	FR	2008
+Le Longeron	T	47.0185	-1.0576	Pays de la Loire	FR	2004
+Le Theil-Bocage	T	48.8833	-0.7167	Normandie	FR	1955
+Le Tallud	T	46.6307	-0.2976	New Aquitaine	FR	1939
+Le Gua	T	45.7263	-0.9440	New Aquitaine	FR	1936
+Le Russey	T	47.1606	6.7291	Bourgogne-Franche-Comté	FR	1936
+Le Fuilet	T	47.2835	-1.1131	Pays de la Loire	FR	1925
+Le Pêchereau	T	46.5768	1.5474	Centre-Val de Loire	FR	1906
+Le Lardin-Saint-Lazare	T	45.1333	1.2167	New Aquitaine	FR	1900
+Le Monastère	T	44.3417	2.5796	Occitanie	FR	1900
+Le Thuit-Signol	T	49.2649	0.9391	Normandie	FR	1873
+Le Meux	T	49.3672	2.7437	Hauts-de-France	FR	1860
+Le Gua	T	45.0167	5.6167	Auvergne-Rhône-Alpes	FR	1839
+Le Syndicat	T	48.0173	6.6844	Grand Est	FR	1837
+Le Monastier-sur-Gazeille	T	44.9333	4.0000	Auvergne-Rhône-Alpes	FR	1835
+Le Mont-Dore	T	45.5764	2.8089	Auvergne-Rhône-Alpes	FR	1787	Mont-Dore
+Le Vigen	T	45.7518	1.2886	New Aquitaine	FR	1748
+Le Faou	T	48.2946	-4.1793	Bretagne	FR	1703
+Le Temple-de-Bretagne	T	47.3287	-1.7914	Pays de la Loire	FR	1665
+Le Grand	T	37.2285	-120.2482	Kalifornien	US	1659
+Le Val-Saint-Père	T	48.6618	-1.3765	Normandie	FR	1656
+Le Bourgneuf-la-Forêt	T	48.1642	-0.9706	Pays de la Loire	FR	1650
+Le Thoronet	T	43.4517	6.3039	Provence-Alpes-Côte d'Azur	FR	1649
+Le Porge	T	44.8731	-1.0925	New Aquitaine	FR	1641
+Le Fousseret	T	43.2818	1.0658	Occitanie	FR	1640
+Le Grazie	T	44.0670	9.8339	Ligurien	IT	1628
+Le Perrier	T	46.8200	-1.9934	Pays de la Loire	FR	1625
+Le Noirmont	T	47.2246	6.9578	Kanton Jura	CH	1617
+Le Drennec	T	48.5344	-4.3724	Bretagne	FR	1614
+Le Bousquet-d'Orb	T	43.6925	3.1660	Occitanie	FR	1601
+Le Tholy	T	48.0823	6.7435	Grand Est	FR	1592
+Le Plessis-Brion	T	49.4642	2.8910	Hauts-de-France	FR	1568
+Le Pouget	T	43.5920	3.5245	Occitanie	FR	1521
+Le Val-Saint-Germain	T	48.5660	2.0647	Île-de-France	FR	1513
+Le Roux	T	50.3888	4.6240	Vallonien	BE	1510
+Le Fleix	T	44.8750	0.2512	New Aquitaine	FR	1480
+Le Fauga	T	43.3967	1.2941	Occitanie	FR	1472
+Le Mayet-de-Montagne	T	46.0709	3.6667	Auvergne-Rhône-Alpes	FR	1457
+Le Mas-d'Agenais	T	44.4111	0.2174	New Aquitaine	FR	1431
+Le Teilleul	T	48.5376	-0.8730	Normandie	FR	1422
+Le Fief-Sauvin	T	47.2214	-1.0421	Pays de la Loire	FR	1407
+Le Champ-Saint-Père	T	46.5084	-1.3463	Pays de la Loire	FR	1404
+Le Pertre	T	48.0337	-1.0373	Bretagne	FR	1374
+Le Trévoux	T	47.8947	-3.6417	Bretagne	FR	1374
+Le Mesnil-en-Vallée	T	47.3655	-0.9348	Pays de la Loire	FR	1364
+Le Sequestre	T	43.9108	2.1180	Occitanie	FR	1336
+Le Verdon-sur-Mer	T	45.5463	-1.0616	New Aquitaine	FR	1334
+Le Vieil-Baugé	T	47.5319	-0.1189	Pays de la Loire	FR	1333
+Le Puy-Notre-Dame	T	47.1251	-0.2349	Pays de la Loire	FR	1326
+Le Grand-Bourg	T	46.1602	1.6449	New Aquitaine	FR	1312
+Le Minihic-sur-Rance	T	48.5766	-2.0122	Bretagne	FR	1303
+Le Vigan-en-Quercy	T	44.7415	1.4388	Occitanie	FR	1276
+Le Forna	T	40.9248	12.9690	Lazio	IT	1268
+Le Doulieu	T	50.6819	2.7174	Hauts-de-France	FR	1267
+Le Thou	T	46.0842	-0.9173	New Aquitaine	FR	1249
+Le Champ-près-Froges	T	45.2805	5.9398	Auvergne-Rhône-Alpes	FR	1242
+Le Pin-en-Mauges	T	47.2536	-0.8992	Pays de la Loire	FR	1237
+Le Theil-de-Bretagne	T	47.9199	-1.4297	Bretagne	FR	1237
+Le Pin	T	45.4558	5.5050	Auvergne-Rhône-Alpes	FR	1202
+Le Houga	T	43.7749	-0.1806	Occitanie	FR	1200
+Le Donjon	T	46.3506	3.7927	Auvergne-Rhône-Alpes	FR	1191
+Le Garric	T	44.0097	2.1624	Occitanie	FR	1188
+Le Fœil	T	48.4282	-2.9151	Bretagne	FR	1186
+Le Breil-sur-Mérize	T	48.0078	0.4767	Pays de la Loire	FR	1181
+Le Crest	T	45.6867	3.1273	Auvergne-Rhône-Alpes	FR	1178
+Le Pizou	T	45.0251	0.0622	New Aquitaine	FR	1156
+Le Châtelet	T	46.6425	2.2823	Centre-Val de Loire	FR	1147
+Le Ménil	T	47.9048	6.7821	Grand Est	FR	1142
+Le Vieux-Marché	T	48.6000	-3.4500	Bretagne	FR	1138
+Le Pin	T	48.9152	2.6284	Île-de-France	FR	1137
+Le Bic	T	48.3755	-68.6941	Quebec	CA	1115
+Le Vaud	T	46.4775	6.2360	Vaud	CH	1104
+Le Castella	T	38.9101	17.0222	Kalabrien	IT	1102
+Le Monêtier-les-Bains	T	44.9760	6.5090	Provence-Alpes-Côte d'Azur	FR	1101
+Le Vivier-sur-Mer	T	48.6024	-1.7754	Bretagne	FR	1097
+Le Mesnil-sur-Oger	T	48.9471	4.0226	Grand Est	FR	1094
+Le Luart	T	48.0697	0.5866	Pays de la Loire	FR	1093
+Le Langon	T	46.4379	-0.9500	Pays de la Loire	FR	1090
+Le Perréon	T	46.0632	4.6005	Auvergne-Rhône-Alpes	FR	1085
+Le Grand-Pressigny	T	46.9202	0.8038	Centre-Val de Loire	FR	1080
+Le Pin	T	46.8628	-0.6551	New Aquitaine	FR	1066
+Le Broc	T	43.8088	7.1688	Provence-Alpes-Côte d'Azur	FR	1063
+Le Manoir	T	49.3135	1.2046	Normandie	FR	1051
+Le Gâvre	T	47.5206	-1.7482	Pays de la Loire	FR	1026
+Le Malzieu-Ville	T	44.8556	3.3301	Occitanie	FR	1023
+Le Breuil-sur-Couze	T	45.4686	3.2631	Auvergne-Rhône-Alpes	FR	1020
+Le Sappey-en-Chartreuse	T	45.2623	5.7748	Auvergne-Rhône-Alpes	FR	1007
+Le Brusquet	T	44.1613	6.3092	Provence-Alpes-Côte d'Azur	FR	1003
+Le Poujol-sur-Orb	T	43.5795	3.0604	Occitanie	FR	1003
+Le Plessis-Macé	T	47.5430	-0.6744	Pays de la Loire	FR	1001
+Le'auva'a	T	-13.8000	-171.8500		WS	999
+Le Mesnil-Mauger	T	49.0841	0.0157	Normandie	FR	992
+Le Bény-Bocage	T	48.9365	-0.8389	Normandie	FR	991
+Le Tremblay-sur-Mauldre	T	48.7782	1.8778	Île-de-France	FR	988
+Le Gouray	T	48.3276	-2.4881	Bretagne	FR	983
+Le Merlerault	T	48.7004	0.2857	Normandie	FR	983
+Le Puiset-Doré	T	47.2314	-1.1152	Pays de la Loire	FR	981
+Le Montat	T	44.3804	1.4485	Occitanie	FR	980
+Le Chesne	T	49.5134	4.7642	Grand Est	FR	974
+Le Temple-sur-Lot	T	44.3793	0.5247	New Aquitaine	FR	973
+Le Mesnil-Aubry	T	49.0519	2.3988	Île-de-France	FR	962
+Le Grand-Village-Plage	T	45.8610	-1.2373	New Aquitaine	FR	958
+Le Petit-Bornand-les-Glières	T	46.0005	6.3960	Auvergne-Rhône-Alpes	FR	958
+Le Sap	T	48.8944	0.3382	Normandie	FR	957
+Le Grand	T	42.0069	-92.7755	Iowa	US	946
+Le Coudray-Saint-Germer	T	49.4120	1.8386	Hauts-de-France	FR	936
+Le Val-de-Guéblange	T	48.9810	6.9633	Grand Est	FR	934
+Le Coudray-Macouard	T	47.1947	-0.1194	Pays de la Loire	FR	932
+Le Tronchet	T	48.4862	-1.8387	Bretagne	FR	932
+Le Tour-du-Parc	T	47.5256	-2.6459	Bretagne	FR	922
+Le Roy	T	43.5097	-92.5038	Minnesota	US	921
+Le Roc-Saint-André	T	47.8639	-2.4496	Bretagne	FR	916
+Le Rouget	T	44.8545	2.2317	Auvergne-Rhône-Alpes	FR	912
+Le Cozze	T	43.5963	13.3139	The Marches	IT	908
+Le Vigean	T	45.2269	2.3536	Auvergne-Rhône-Alpes	FR	893
+Le Gros-Theil	T	49.2263	0.8419	Normandie	FR	892
+Le Breuil-en-Auge	T	49.2288	0.2248	Normandie	FR	891
+Le Poët-Laval	T	44.5366	5.0146	Auvergne-Rhône-Alpes	FR	891
+Le Bardon	T	47.8449	1.6523	Centre-Val de Loire	FR	887
+Le Magny	T	46.5680	1.9560	Centre-Val de Loire	FR	867
+Le Coux	T	44.8339	0.9729	New Aquitaine	FR	865
+Le Lonzac	T	45.4639	1.7287	New Aquitaine	FR	849
+Le Merzer	T	48.5762	-3.0677	Bretagne	FR	840
+Le Bosc	T	43.7100	3.3847	Occitanie	FR	835
+Le Fresne-Camilly	T	49.2596	-0.4877	Normandie	FR	828
+Le Martinet	T	44.2535	4.0843	Occitanie	FR	828
+Le Fossat	T	43.1739	1.4082	Occitanie	FR	826
+Le Grand-Serre	T	45.2694	5.1043	Auvergne-Rhône-Alpes	FR	821
+Le Deschaux	T	46.9526	5.5016	Bourgogne-Franche-Comté	FR	816
+Le Vieil-Évreux	T	49.0045	1.2375	Normandie	FR	807
+Le Bonhomme	T	48.1720	7.1161	Grand Est	FR	806
+Le Fidelaire	T	48.9495	0.8146	Normandie	FR	801
+Le Bouveret	T	46.3832	6.8596	Valais	CH	800
+Le Mêle-sur-Sarthe	T	48.5127	0.3550	Normandie	FR	798
+Le Val-David	T	48.9833	1.2500	Normandie	FR	790
+Le Vaudoué	T	48.3570	2.5184	Île-de-France	FR	787
+Le Vigeant	T	46.2246	0.6500	New Aquitaine	FR	777
+Le Busseau	T	46.5800	-0.5948	New Aquitaine	FR	776
+Le Monastier-Pin-Moriès	T	44.5167	3.2500	Occitanie	FR	771
+Le Mesnil-Amelot	T	49.0179	2.5943	Île-de-France	FR	767
+Le Juch	T	48.0659	-4.2562	Bretagne	FR	761
+Le Tourne	T	44.7110	-0.4010	New Aquitaine	FR	750
+Le Goulet	T	47.7057	-64.7128	New Brunswick	CA	749
+Le Saint	T	48.0901	-3.5617	Bretagne	FR	749
+Le Bez	T	43.6085	2.4754	Occitanie	FR	747
+Le Gué-de-Longroi	T	48.5012	1.7200	Centre-Val de Loire	FR	747
+Le Horps	T	48.3959	-0.4617	Pays de la Loire	FR	747
+Le Haut-Corlay	T	48.3215	-3.0567	Bretagne	FR	745
+Le Bocasse	T	49.6000	1.0833	Normandie	FR	742
+Le Parcq	T	50.3788	2.0976	Hauts-de-France	FR	732
+Le Mesnil-Théribus	T	49.3014	1.9870	Hauts-de-France	FR	729
+Le Chevain	T	48.4323	0.1262	Pays de la Loire	FR	721
+Le Hinglé	T	48.3930	-2.0789	Bretagne	FR	720
+Le Subdray	T	47.0121	2.2948	Centre-Val de Loire	FR	716
+Le Plessis-Grohan	T	48.9472	1.1325	Normandie	FR	711
+Le Cergne	T	46.1217	4.3101	Auvergne-Rhône-Alpes	FR	710
+Le Collet-de-Dèze	T	44.2454	3.9225	Occitanie	FR	710
+Le Marillais	T	47.3575	-1.0769	Pays de la Loire	FR	707
+Le Croisty	T	48.0652	-3.3638	Bretagne	FR	705
+Le Gué-de-la-Chaîne	T	48.3740	0.5202	Normandie	FR	705
+Le Fresne-sur-Loire	T	47.4009	-0.9283	Pays de la Loire	FR	700
+Le Passage	T	45.5336	5.5124	Auvergne-Rhône-Alpes	FR	698
+Le Douhet	T	45.8194	-0.5691	New Aquitaine	FR	682
+Le Pin	T	49.2112	0.3346	Normandie	FR	681
+Le Girouard	T	46.5683	-1.6001	Pays de la Loire	FR	678
+Le Poiré-sur-Velluire	T	46.4114	-0.8963	Pays de la Loire	FR	677
+Le Castéra	T	43.6735	1.1409	Occitanie	FR	673
+Le Fouilloux	T	45.1903	-0.1264	New Aquitaine	FR	669
+Le Tronquay	T	49.2257	-0.8200	Normandie	FR	667
+Le Quesnel	T	49.7764	2.6247	Hauts-de-France	FR	666
+Le Bernard	T	46.4384	-1.4707	Pays de la Loire	FR	663
+Le Pian-sur-Garonne	T	44.5859	-0.2123	New Aquitaine	FR	657
+Le Pin-la-Garenne	T	48.4431	0.5472	Normandie	FR	652
+Le Pin	T	47.3500	-2.1667	Pays de la Loire	FR	649
+Le Châtelard	T	45.6861	6.1366	Auvergne-Rhône-Alpes	FR	645
+Le Cheix	T	45.5439	2.9991	Auvergne-Rhône-Alpes	FR	643
+Le Botteghe	T	43.7438	10.8165	Toscana	IT	637
+Le Ferré	T	48.4925	-1.2942	Bretagne	FR	637
+Le Rochereau	T	46.7077	0.1537	New Aquitaine	FR	633
+Le Broc	T	45.5008	3.2439	Auvergne-Rhône-Alpes	FR	626
+Le Thuit-Anger	T	49.2740	0.9693	Normandie	FR	624
+Le Veurdre	T	46.7561	3.0398	Auvergne-Rhône-Alpes	FR	620
+Le’anpu Miaozudongzuxiang	T	26.4944	109.9028	Hunan	CN	620
+Le Guerno	T	47.5833	-2.4083	Bretagne	FR	619
+Le Moustoir	T	48.2664	-3.5056	Bretagne	FR	610
+Le Chay	T	45.6388	-0.8955	New Aquitaine	FR	607
+Le Barroux	T	44.1363	5.0996	Provence-Alpes-Côte d'Azur	FR	605
+Le Petit-Fougeray	T	47.9278	-1.6092	Bretagne	FR	602
+Le Cloître-Saint-Thégonnec	T	48.4801	-3.7948	Bretagne	FR	599
+Le Tilleul	T	49.6804	0.2111	Normandie	FR	599
+Le Mesnil-sous-Jumièges	T	49.4111	0.8597	Normandie	FR	595
+Le Mont-Saint-Adrien	T	49.4459	2.0047	Hauts-de-France	FR	594
+Le Boulay-Morin	T	49.0833	1.1833	Normandie	FR	591
+Le Nayrac	T	44.6129	2.6630	Occitanie	FR	591
+Le Hézo	T	47.5857	-2.7021	Bretagne	FR	583
+Le Quillio	T	48.2407	-2.8833	Bretagne	FR	578
+Le Loroux	T	48.3946	-1.0655	Bretagne	FR	576
+Le Theil	T	49.6099	-1.4703	Normandie	FR	576
+Le Maisnil	T	50.6151	2.8853	Hauts-de-France	FR	575
+Le Change	T	45.1966	0.8947	New Aquitaine	FR	573
+Le Plessier-Rozainvillers	T	49.7513	2.5537	Hauts-de-France	FR	573
+Le Selve	T	40.7744	14.7808	Kampanien	IT	571
+Le Brignon	T	44.9352	3.8801	Auvergne-Rhône-Alpes	FR	569
+Le Vernet	T	43.1852	1.6020	Occitanie	FR	569
+Le Lorey	T	49.0934	-1.3071	Normandie	FR	567
+Le Cambout	T	48.0592	-2.6110	Bretagne	FR	564
+Le Gault-Saint-Denis	T	48.2333	1.4833	Centre-Val de Loire	FR	564
+Le Mesnil-au-Val	T	49.6061	-1.5254	Normandie	FR	564
+Le Cloître-Pleyben	T	48.2571	-3.8901	Bretagne	FR	562
+Le Sel-de-Bretagne	T	47.9000	-1.6167	Bretagne	FR	558
+Le Neufbourg	T	48.6557	-0.9485	Normandie	FR	552
+Le Fay	T	46.6673	5.3297	Bourgogne-Franche-Comté	FR	545
+Le Temple	T	44.8790	-0.9909	New Aquitaine	FR	542
+Le Crestet	T	45.0144	4.6549	Auvergne-Rhône-Alpes	FR	537
+Le Dévoluy	T	44.6936	5.9406	Provence-Alpes-Côte d'Azur	FR	537
+Le Pas	T	48.4297	-0.7007	Pays de la Loire	FR	536
+Le Clerjus	T	47.9621	6.3241	Grand Est	FR	528
+Le Mesnil-Guillaume	T	49.1047	0.2879	Normandie	FR	527
+Le Vrétot	T	49.4517	-1.7105	Normandie	FR	527
+Le Châtelet-sur-Retourne	T	49.4156	4.2787	Grand Est	FR	525
+Le Tourneur	T	48.9638	-0.8195	Normandie	FR	525
+Le Boulay	T	47.6058	0.8585	Centre-Val de Loire	FR	523
+Le Gué-de-Velluire	T	46.3728	-0.9215	Pays de la Loire	FR	518
+Le Vauroux	T	49.3793	1.9243	Hauts-de-France	FR	516
+Le Dézert	T	49.2040	-1.1651	Normandie	FR	514
+Le Montet	T	46.4089	3.0553	Auvergne-Rhône-Alpes	FR	512
+Le Coudray-sur-Thelle	T	49.3055	2.1245	Hauts-de-France	FR	507
+Le Bouchage	T	45.6724	5.5209	Auvergne-Rhône-Alpes	FR	503
+Le Perchay	T	49.1106	1.9330	Île-de-France	FR	503
+Le Grand-Celland	T	48.6810	-1.1849	Normandie	FR	502
+Le Plessis-Mériot	T	48.5150	3.4381	Grand Est	FR	501
+Le Chambon	T	44.8667	4.2833	Auvergne-Rhône-Alpes	FR	55
+Le Hocq	T	49.1682	-2.0618	St Clement	JE
+Le Vigan	T	43.9911	3.6065	Occitanie	FR
+Le’an	T	28.0914	111.5886	Hunan	CN
+Lilla Le	s	58.9048	11.9315	Dals-Ed kommun	SE
+Lilla Le	s	59.3428	12.0617	Silbodal, Årjängs kommun	SE
+Stora Le	s	59.4276	11.9470	Holmedal, Årjängs kommun	SE
+Stora Le & Foxen	s	59.3038	11.8652	Årjängs kommun	SE
+Etang le Marnant	s	46.7701	3.7746	Nièvre, Bourgogne-Franche-Comté	FR
+Le Cric Ruisseau	a	50.9561	1.8314	Hauts-de-France	FR
+Le Gollié d'Arbey	s	46.1140	7.4760	Hérens District, Valais	CH
+Le Gouillé Vert	s	46.1458	7.3591	Hérens District, Valais	CH
+Le Grand Courant	a	50.4366	3.7816	Province du Hainaut, Vallonien	BE
+Le Grand Lac (Lac Bramant)	s	45.2000	6.1833	Savoie, Auvergne-Rhône-Alpes	FR
+Le Grand Morinval	s	48.8745	5.0302	Meuse, Grand Est	FR
+Le Grand Sequis	a	50.4323	3.7587	Province du Hainaut, Vallonien	BE
+Le Grand Vivier	s	49.1441	2.3837	Val d'Oise, Île-de-France	FR
+Le Grand Étang	s	46.3722	0.9199	Vienne, New Aquitaine	FR
+Le Grand Étang	s	47.3675	2.2202	Cher, Centre-Val de Loire	FR
+Le Grand Étang	s	47.7093	3.0690	Yonne, Bourgogne-Franche-Comté	FR
+Le Grand Étang	s	48.5909	4.9304	Haute-Marne, Grand Est	FR
+Le Grand Étang	s	50.7357	4.4915	Vallonien	BE
+Le Lac	a	50.7333	3.8667	Province du Hainaut, Vallonien	BE
+Le Lac Bleu	s	46.0506	7.4802	Hérens District, Valais	CH
+Le Lac Noir	s	45.6168	6.9662	Aostadalen	IT
+Le Large	a	50.5409	3.4573	Province du Hainaut, Vallonien	BE
+Le Loc'h	s	47.7050	-3.2075	Morbihan, Bretagne	FR
+Le Loclat	s	47.0186	6.9967	Neuchâtel District, Neuchâtel	CH
+Le Lohbach	a	48.1866	7.3821	Haut-Rhin, Grand Est	FR
+Le Lou	s	45.2898	6.5294	Savoie, Auvergne-Rhône-Alpes	FR
+Le Louché	s	46.1758	7.5009	Hérens District, Valais	CH
+Le Louché	s	46.2820	7.4468	Sierre District, Valais	CH
+Le Lutzelbach	a	48.2007	7.3153	Haut-Rhin, Grand Est	FR
+Le Léman	s	46.4707	6.5281		CH
+Le Merdanel	a	44.7033	6.6351	Hautes-Alpes, Provence-Alpes-Côte d'Azur	FR
+Le Muhlbach	a	48.2440	7.4358	Bas-Rhin, Grand Est	FR
+Le Petit Riau	s	46.6436	1.2487	Indre, Centre-Val de Loire	FR
+Le Petit Vouard	a	45.8611	5.7287	Auvergne-Rhône-Alpes	FR
+Le Petit Étang	s	47.8677	2.3642	Loiret, Centre-Val de Loire	FR
+Le Petite Camargue	s	46.3809	6.8677	Monthey District, Valais	CH
+Le Pisseau Rau	a	49.3449	-0.6455	Normandie	FR
+Le Prunelli	a	41.9052	8.7984	South Corsica, Korsika	FR
+Le Pô	a	44.7000	7.1670	Provincia di Cuneo, Piedmont	IT
+Le Rhone	a	46.4016	8.1398	Goms District, Valais	CH
+Le Rivaud Ruisseau	a	45.6278	-1.0525	Charente-Maritime, New Aquitaine	FR
+Le Séran	a	45.8569	5.7194	Auvergne-Rhône-Alpes	FR
+Le Thiou	a	45.8984	6.1140	Haute-Savoie, Auvergne-Rhône-Alpes	FR
+Le Valentin	a	42.9749	-0.3965	Pyrénées-Atlantiques, New Aquitaine	FR
+Le Vieil	s	48.8241	4.8194	Marne, Grand Est	FR
+Le Wimereux	a	50.7705	1.6068	Pas-de-Calais, Hauts-de-France	FR
+Lé de Rina	s	46.7205	11.8351	Sydtyrolen	IT
+le Chajoux	a	48.0086	6.8827	Vosges, Grand Est	FR
+le Wassieu	a	49.2983	5.1391	Meuse, Grand Est	FR
+Étang le Comte	s	47.3333	1.3667	Loire-et-Cher, Centre-Val de Loire	FR
+Étang le Roi	s	49.0804	4.8332	Marne, Grand Est	FR
+Le bruk	o	58.9188	11.9381	Dals-Ed kommun	SE

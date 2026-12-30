@@ -1,0 +1,617 @@
+Knäred	T	56.5228	13.3127	Laholms kommun	SE	1211
+Knåda	T	61.3843	15.8879	Ovanåkers kommun	SE
+Knaresborough	T	54.0091	-1.4685	England	GB	14740
+Knaphill	T	51.3201	-0.6158	England	GB	8635
+Knarvik	T	60.5453	5.2821	Vestland fylke	NO	5875
+Knappskog	T	60.3791	5.0560	Vestland fylke	NO	1640
+Knappstad	T	59.6242	11.0327	Østfold fylke	NO	1133
+Knabstrup	T	55.6642	11.5513	Själland	DK	1105
+Knappenrode	T	51.4033	14.3202	Sachsen	DE	713
+Knau	T	50.6503	11.7197	Thuringia	DE	692
+Knapendorf	T	51.3759	11.9384	Sachsen-Anhalt	DE	548
+Knabben	s	65.6540	18.5866	Arvidsjaur, Arvidsjaurs kommun	SE
+Knabbtjärnbäcken	a	65.1696	19.5283	Norsjö kommun	SE
+Knabbtjärnen	s	65.1710	19.5431	Norsjö kommun	SE
+Knackatjärnarna	s	63.9992	18.9922	Bjurholm, Bjurholms kommun	SE
+Knackbergstjärnen	s	65.8137	20.6970	Älvsby, Älvsbyns kommun	SE
+Knacktjärnen	s	65.9683	20.3153	Älvsby, Älvsbyns kommun	SE
+Knackåsbäcken	a	63.0029	15.5556	Nyhem, Bräcke kommun	SE
+Knaggen	s	58.1150	14.0804	Daretorp, Tidaholms kommun	SE
+Knagängesbäcken	a	64.9076	20.3082	Jörn, Skellefteå kommun	SE
+Knalbäck	a	60.3833	14.7833	Dalarna	SE
+Knalbäcken	a	60.3823	14.7813	Floda, Gagnefs kommun	SE
+Knallagylet	s	56.3706	14.7983	Ringamåla, Karlshamns kommun	SE
+Knallagölen	s	56.3107	15.5669	Fridlevstad, Karlskrona kommun	SE
+Knallagölen	s	57.0981	15.3831	Åseda, Uppvidinge kommun	SE
+Knallasbenningån	a	60.1640	16.0585	Grytnäs, Avesta kommun	SE
+Knallebäcken	a	57.5945	13.0480	Sexdrega, Svenljunga kommun	SE
+Knallforsen	a	59.3213	15.3698	Glanshammar, Örebro kommun	SE
+Knallkällan	a	61.5948	12.4709	Särna, Älvdalens kommun	SE
+Knalltjärnen	s	61.8706	15.2421	Los, Ljusdals kommun	SE
+Knalltjärnen	s	62.1337	12.8441	Idre, Älvdalens kommun	SE
+Knalltjärnen	s	65.1012	20.2853	Jörn, Skellefteå kommun	SE
+Knalltjärnen	s	66.2035	21.3013	Råneå, Bodens kommun	SE
+Knalltjärnsbäcken	a	61.8612	15.2591	Los, Ljusdals kommun	SE
+Knallvallen	a	61.1194	13.3971	Transtrand, Malung-Sälens kommun	SE
+Knapabäcken	a	57.4139	11.9952	Onsala, Kungsbacka kommun	SE
+Knapasjöå	a	57.3043	12.8301	Mjöbäck, Svenljunga kommun	SE
+Knapasjöån	a	57.3000	12.8167	Västra Götaland	SE
+Knapebäcken	a	57.3943	11.9584	Onsala, Kungsbacka kommun	SE
+Knaperbäcken	a	61.0958	15.2639	Ore, Rättviks kommun	SE
+Knaplegölen	s	57.5353	16.0092	Vena, Hultsfreds kommun	SE
+Knappbobäcken	a	60.7723	14.3625	Sollerön, Mora kommun	SE
+Knappbotjärnen	s	60.7637	14.3737	Sollerön, Mora kommun	SE
+Knappedalstjärnen	s	58.9026	11.4548	Skee, Strömstads kommun	SE
+Knappedsviken	a	59.3984	14.4148	Karlskoga kommun	SE
+Knappen	s	61.5040	16.6589	Bollnäs kommun	SE
+Knapperbergsbäcken	a	63.4247	16.3791	Edsele, Sollefteå kommun	SE
+Knapperbergstjärnen	s	63.4305	16.3743	Edsele, Sollefteå kommun	SE
+Knappetjärnen	s	57.7603	12.7315	Sandhult, Borås kommun	SE
+Knappforsälven	a	59.3995	14.4235	Karlskoga kommun	SE
+Knappgöl	s	57.6161	16.3943	Hjorted, Västerviks kommun	SE
+Knapphålstjärnen	s	62.7605	15.4524	Bräcke kommun	SE
+Knappnålstjärnen	s	63.3393	18.7783	Arnäs, Örnsköldsviks kommun	SE
+Knappnålstjärnet	s	58.5762	12.0601	Färgelanda kommun	SE
+Knappsjön	s	59.3833	13.7500	Värmland	SE
+Knappskvalen	a	61.5001	16.6657	Bollnäs kommun	SE
+Knappstensvallen	a	60.8871	13.4449	Lima, Malung-Sälens kommun	SE
+Knappstorpa gyl	s	56.3533	14.1129	Glimåkra, Östra Göinge kommun	SE
+Knapptjärnbäcken	a	64.1414	17.9950	Fredrika, Åsele kommun	SE
+Knapptjärnen	s	60.1709	15.7383	Söderbärke, Smedjebackens kommun	SE
+Knapptjärnen	s	60.2672	15.6695	Säter, Säters kommun	SE
+Knapptjärnen	s	60.3212	15.7416	Säter, Säters kommun	SE
+Knapptjärnen	s	60.4630	16.1804	Husby, Hedemora kommun	SE
+Knapptjärnen	s	60.4832	14.6664	Floda, Gagnefs kommun	SE
+Knapptjärnen	s	64.1379	17.9668	Fredrika, Åsele kommun	SE
+Knapptjärnen	s	64.9923	20.2046	Jörn, Skellefteå kommun	SE
+Knapptorpsbäcken	a	59.4825	14.9498	Viker, Nora kommun	SE
+Knappåsbäcken	a	61.8275	16.3382	Delsbo, Hudiksvalls kommun	SE
+Knappåsälven	a	60.1788	13.1906	Ekshärad, Hagfors kommun	SE
+Knarkebäcken	a	58.5872	13.7356	Lugnås, Mariestads kommun	SE
+Knarkegölen	s	58.7922	15.1087	Hammar, Askersunds kommun	SE
+Knarpbäcken	a	60.5604	15.9278	Vika, Falu kommun	SE
+Knarrabäcken	a	57.0108	12.8044	Vessige, Falkenbergs kommun	SE
+Knarrbysjön	s	59.0229	12.4570	Edsleskog, Åmåls kommun	SE
+Knarrbyån	a	58.9754	12.4707	Fröskog, Åmåls kommun	SE
+Knarretjärnet	s	59.0359	12.2825	Laxarby, Bengtsfors kommun	SE
+Knarrgölen	s	57.9636	15.9259	Hycklinge, Kinda kommun	SE
+Knarttjärnen	s	60.8191	13.0083	Dalby, Torsby kommun	SE
+Knasmyrbäcken	a	60.9901	14.0842	Mora kommun	SE
+Knasslefallet	a	59.1423	14.7834	Kvistbro, Lekebergs kommun	SE
+Knattdalstjärnen	s	59.5694	11.7254	Töcksmark, Årjängs kommun	SE
+Knattetjärnen	s	59.3744	12.2848	Sillerud, Årjängs kommun	SE
+Knattetjärnen	s	59.6146	12.2551	Järnskog, Eda kommun	SE
+Knattjärnen	s	59.4673	12.3724	Glava, Arvika kommun	SE
+Knausbäck	a	61.5896	13.9727	Älvdalen, Älvdalens kommun	SE
+Knavramålasjön	s	57.4072	14.3879	Vrigstad, Sävsjö kommun	SE
+Knä sjö	s	58.8374	12.0981	Ödskölt, Bengtsfors kommun	SE
+Knäbbesgölen	s	57.3808	14.6318	Sävsjö kommun	SE
+Knäbergstjärnen	s	64.6484	20.5200	Burträsk, Skellefteå kommun	SE
+Knäbergstjärnen	s	64.9466	17.4638	Stensele, Storumans kommun	SE
+Knäbäcken	a	55.7517	14.1688	Ravlunda, Simrishamns kommun	SE
+Knäbäcken	a	62.0078	16.2562	Bjuråker, Hudiksvalls kommun	SE
+Knäbäcken	a	63.4524	16.2172	Ramsele, Sollefteå kommun	SE
+Knäktängen	s	57.6363	13.5956	Dalstorp, Tranemo kommun	SE
+Knäpelbäcken	a	62.0020	14.0220	Sveg, Härjedalens kommun	SE
+Knäppabäcken	a	59.5240	14.8281	Nora kommun	SE
+Knäppingesjön	s	64.5645	18.3849	Lycksele kommun	SE
+Knäppmorasjön	s	59.7912	15.9189	Gunnilbo, Skinnskattebergs kommun	SE
+Knäpptjärnarna	s	61.3807	15.2111	Ore, Rättviks kommun	SE
+Knäpptottan	s	58.0651	15.0879	Blåvik, Boxholms kommun	SE
+Knäråbäcken	a	62.3684	17.1640	Selånger, Sundsvalls kommun	SE
+Knärån	a	61.3346	13.8747	Älvdalen, Älvdalens kommun	SE
+Knäsjöbäcken	a	63.0725	17.1283	Graninge, Sollefteå kommun	SE
+Knäsjöbäcken	a	63.7209	18.0387	Anundsjö, Örnsköldsviks kommun	SE
+Knäsjön	s	56.7319	15.1945	Hovmantorp, Lessebo kommun	SE
+Knäsjön	s	59.2459	12.8844	Kila, Säffle kommun	SE
+Knäsjön	s	63.0421	17.2639	Sollefteå kommun	SE
+Knäsjön	s	63.7731	17.9823	Anundsjö, Örnsköldsviks kommun	SE
+Knäsjötjärnarna	s	63.0664	17.1369	Graninge, Sollefteå kommun	SE
+Knäsjötjärnen	s	63.0380	17.2384	Sollefteå kommun	SE
+Knäsmyr	s	58.7192	11.2092	Tanum, Tanums kommun	SE
+Knätjärnarna	s	60.5679	15.9427	Vika, Falu kommun	SE
+Knättbäcken	a	61.8888	15.0263	Ängersjö, Härjedalens kommun	SE
+Knättbäcken	a	62.3227	13.9276	Vemdalen, Härjedalens kommun	SE
+Knättjärnen	s	62.0750	15.2189	Ytterhogdal, Härjedalens kommun	SE
+Knättjärnen	s	62.3874	13.2731	Hede, Härjedalens kommun	SE
+Knättjärnen	s	62.8222	13.0505	Storsjö, Bergs kommun	SE
+Knäverborrbäcken	a	64.3845	16.3058	Dorotea kommun	SE
+Knävertaskbäcken	a	64.2527	16.5873	Dorotea kommun	SE
+Knäviktjärnen	s	63.7788	16.9838	Junsele, Sollefteå kommun	SE
+Knåkåtjärnen	s	60.7400	14.1949	Sollerön, Mora kommun	SE
+Knållstjärnet	s	59.5388	12.5187	Glava, Arvika kommun	SE
+Knåpen	a	62.2541	14.0744	Vemdalen, Härjedalens kommun	SE
+Knåptjärnen	s	61.8544	17.0407	Ilsbo, Nordanstigs kommun	SE
+Lill-Knackåstjärnen	s	63.0166	15.5381	Sundsjö, Bräcke kommun	SE
+Lill-Knärån	a	61.3159	13.9090	Älvdalen, Älvdalens kommun	SE
+Lill-Knäsjö	s	61.3836	13.8734	Älvdalen, Älvdalens kommun	SE
+Lill-Knäsjötjärnen	s	63.0482	17.2456	Sollefteå kommun	SE
+Lilla Knapegölen	s	58.1009	15.9907	Kättilstad, Kinda kommun	SE
+Lilla Knapptjärnen	s	60.1785	15.6172	Söderbärke, Smedjebackens kommun	SE
+Lilla Knärån	a	61.3000	13.8833	Dalarna	SE
+Norra Knapptjärnen	s	60.2069	15.8133	Hedemora kommun	SE
+Norra Knådtrågstjärnen	s	59.5015	12.2117	Silbodal, Årjängs kommun	SE
+Stor-Knäsjö	s	61.3986	13.8609	Älvdalen, Älvdalens kommun	SE
+Stora Knapegölen	s	58.0998	15.9915	Kättilstad, Kinda kommun	SE
+Stora Knapptjärnen	s	60.1803	15.6142	Söderbärke, Smedjebackens kommun	SE
+Stora Knärån	a	61.2833	13.8833	Dalarna	SE
+Stora Knäsjön	s	61.4000	13.8500	Dalarna	SE
+Södra Knapptjärnen	s	60.2021	15.8150	Hedemora kommun	SE
+Södra Knådtrågstjärnen	s	59.4995	12.2131	Silbodal, Årjängs kommun	SE
+Västra Knävatten	s	58.6688	11.7080	Krokstad, Munkedals kommun	SE
+Östra Knävatten	s	58.6645	11.7164	Krokstad, Munkedals kommun	SE
+Knaapilanjärvi	s	60.3312	21.9721	Turku, Egentliga Finland	FI
+Knabbekken	a	66.3243	14.8232	Rana, Nordland fylke	NO
+Knabbåga	a	66.4973	13.9711	Rana, Nordland fylke	NO
+Knaben	s	58.3585	8.2935	Birkenes, Agder fylke	NO
+Knabetjenn	s	58.4118	8.4572	Grimstad, Agder fylke	NO
+Knabevanna	s	58.4179	8.4426	Grimstad, Agder fylke	NO
+Knabevassbekken	a	58.4093	8.4546	Grimstad, Agder fylke	NO
+Knakklibekken	a	63.6183	10.1651	Indre Fosen, Trøndelag fylke	NO
+Knappagh Water	a	54.0325	-6.9658	An Cabhán, Ulster	IE
+Knappaghbeg Lough	s	53.7621	-9.5016	Mayo County, Connacht	IE
+Knappaghmore Lough	s	53.7647	-9.5452	Mayo County, Connacht	IE
+Knappatjødno	s	59.6731	5.8374	Etne, Vestland fylke	NO
+Knappatjørna	s	60.3285	5.2632	Bergen, Vestland fylke	NO
+Knappavatna	s	60.5167	9.9333	Ringerike, Buskerud	NO
+Knappbekken	a	60.9917	11.9212	Elverum, Innlandet fylke	NO
+Knappbekken	a	61.4252	9.9596	Sør-Fron, Innlandet fylke	NO
+Knappbekken	a	61.5131	11.3830	Rendalen, Innlandet fylke	NO
+Knappelva	a	60.0890	5.7615	Bjørnafjorden, Vestland fylke	NO
+Knappelva	a	61.4275	10.1386	Ringebu, Innlandet fylke	NO
+Knappengraben	a	47.4500	14.5500	Steiermark	AT
+Knappengraben	a	47.5667	14.3667	Steiermark	AT
+Knappengraben	a	47.6667	14.5000	Steiermark	AT
+Knappenkarsee	s	47.2667	13.6667	Salzburg	AT
+Knappensee	s	51.3811	14.3070	Sachsen	DE
+Knappenseen	s	47.2833	13.6667	Steiermark	AT
+Knappentjernet	s	59.9074	11.2001	Lillestrøm, Akershus fylke	NO
+Knappersætertjennet	s	60.4834	11.5795	Nord-Odal, Innlandet fylke	NO
+Knappetjernet	s	61.1577	8.5853	Vang, Innlandet fylke	NO
+Knappholtstjønn	s	58.3723	8.1743	Birkenes, Agder fylke	NO
+Knappkjølbekken	a	61.0042	11.9071	Elverum, Innlandet fylke	NO
+Knapplakktjønna	s	61.3516	12.6610	Trysil, Innlandet fylke	NO
+Knapprørselva	a	62.4795	7.1971	Vestnes, Møre og Romsdal	NO
+Knapptjern	s	60.3056	10.8532	Lunner, Akershus fylke	NO
+Knapptjern	s	60.7733	12.3179	Åsnes, Innlandet fylke	NO
+Knapptjernet	s	60.5812	12.1434	Åsnes, Innlandet fylke	NO
+Knapptjernet	s	60.6962	10.1479	Søndre Land, Innlandet fylke	NO
+Knapptjønna	s	61.3533	10.6123	Øyer, Innlandet fylke	NO
+Knapptjønnet	s	61.3573	10.1826	Øyer, Innlandet fylke	NO
+Knapptjørn	s	58.4611	6.5094	Lund, Rogaland fylke	NO
+Knapptjørna	s	62.7513	9.7349	Rennebu, Trøndelag fylke	NO
+Knapptjørnet	s	61.3939	10.4374	Øyer, Innlandet fylke	NO
+Knappåstjønn	s	58.5362	7.7508	Evje og Hornnes, Agder fylke	NO
+Knappåstjørnene	s	62.3721	10.8469	Tolga, Innlandet fylke	NO
+Knarkebakktjønnet	s	61.3744	10.4844	Øyer, Innlandet fylke	NO
+Knarrebekken	a	59.0838	8.7202	Drangedal, Telemark fylke	NO
+Knarrestadbekken	a	58.2364	8.1379	Kristiansand, Agder fylke	NO
+Knartjønn	s	58.0874	7.0237	Lyngdal, Agder fylke	NO
+Knasborg Å	a	57.5800	10.4237	Nordjylland	DK
+Knattbekken	a	59.9975	11.9938	Eidskog, Innlandet fylke	NO
+Knattbekken	a	60.3897	10.7400	Gran, Innlandet fylke	NO
+Knatterudbekken	a	59.3269	11.2556	Sarpsborg, Østfold fylke	NO
+Knatterudtjern	s	59.7259	11.1406	Enebakk, Akershus fylke	NO
+Knattetjednet	s	60.9431	8.9945	Nord-Aurdal, Innlandet fylke	NO
+Knattjern	s	59.6462	9.8824	Øvre Eiker, Buskerud	NO
+Knattjern	s	60.0266	11.9493	Eidskog, Innlandet fylke	NO
+Knattjerna	s	60.7071	11.6332	Våler, Innlandet fylke	NO
+Knattputten	s	60.3952	10.7321	Gran, Innlandet fylke	NO
+Knattsjøen	s	60.7726	9.8553	Nordre Land, Innlandet fylke	NO
+Knattøyvatnet	s	60.7738	9.8641	Nordre Land, Innlandet fylke	NO
+Knausbekk	a	58.6095	8.8018	Tvedestrand, Agder fylke	NO
+Knausbekken	a	62.2214	10.9711	Tynset, Innlandet fylke	NO
+Knausbekken	a	62.4042	10.4992	Tynset, Innlandet fylke	NO
+Knausbekken	a	63.2913	10.6238	Trondheim, Trøndelag fylke	NO
+Knausbekken	a	66.4236	14.5139	Rana, Nordland fylke	NO
+Knausegrova	a	61.7836	6.0669	Gloppen, Vestland fylke	NO
+Knausetjødn	s	58.6268	6.8169	Sirdal, Agder fylke	NO
+Knausloken	s	62.4743	10.8829	Tolga, Innlandet fylke	NO
+Knaustjønna	s	62.2916	11.4224	Tolga, Innlandet fylke	NO
+Knaustjønna	s	63.1842	8.4533	Aure, Møre og Romsdal	NO
+Knaustjørna,s	s	62.2883	10.9234	Tynset, Innlandet fylke	NO
+Knausupys	a	55.1840	23.5107		LT
+Knausvatnet	s	67.5596	15.8923	Sørfold, Nordland fylke	NO
+Knausvatnet	s	69.2634	28.9729	Sør-Varanger, Finnmark fylke	NO
+Knausvatnet	s	69.9225	19.7218	Karlsøy, Troms fylke	NO
+Nedre Knabevann	s	58.4124	8.4462	Grimstad, Agder fylke	NO
+River Knaik	a	56.2333	-3.8667	Perth and Kinross, Skottland	GB
+Øvre Knabevann	s	58.4192	8.4436	Grimstad, Agder fylke	NO
+Øvre Knallerdalsvatnet	s	67.0394	15.6771	Saltdal, Nordland fylke	NO
+Knabbalyckan	o	57.6341	14.9325	Höreda, Eksjö kommun	SE
+Knabbarp	o	57.6390	15.8083	Vimmerby kommun	SE
+Knabbarödje	o	57.0796	15.0732	Sjösås, Växjö kommun	SE
+Knabben	o	60.2721	12.8197	Östmark, Torsby kommun	SE
+Knabben	o	65.2726	21.0708	Piteå kommun	SE
+Knabben	o	65.4483	20.8973	Piteå kommun	SE
+Knabben	o	65.5259	20.6655	Piteå kommun	SE
+Knabben	o	65.6642	21.4668	Nederluleå, Luleå kommun	SE
+Knabben	o	65.6964	21.8601	Nederluleå, Luleå kommun	SE
+Knabben	o	66.0884	22.8787	Töre, Kalix kommun	SE
+Knabben	o	66.0986	22.4965	Töre, Kalix kommun	SE
+Knabben	o	66.1307	22.2636	Råneå, Luleå kommun	SE
+Knabben	o	66.2838	20.8205	Edefors, Bodens kommun	SE
+Knabben	o	67.8466	20.3887	Kiruna kommun	SE
+Knabberödje	o	57.2559	15.0840	Korsberga, Vetlanda kommun	SE
+Knabbtorp	o	59.7928	13.9566	Färnebo, Filipstads kommun	SE
+Knaberg	o	57.4608	11.9921	Vallda, Kungsbacka kommun	SE
+Knaborg	o	59.4924	18.4460	Österåker, Österåkers kommun	SE
+Knaby	o	60.1664	17.9748	Morkarla, Östhammars kommun	SE
+Knackarbo	o	59.9102	17.4152	Börje, Uppsala kommun	SE
+Knackbacken	o	61.1676	15.2175	Ore, Rättviks kommun	SE
+Knackerud	o	59.0380	15.4017	Svennevad, Hallsbergs kommun	SE
+Knackhammar	o	59.0275	17.2027	Björnlunda, Gnesta kommun	SE
+Knackholmen	o	59.2683	18.1732	Nacka kommun	SE
+Knafta	o	64.4494	18.6381	Lycksele kommun	SE
+Knaften	o	64.4310	16.0152	Dorotea kommun	SE
+Knaften	o	64.4534	18.6635	Lycksele kommun	SE
+Knagersten	o	58.3290	15.6176	Skeda, Linköpings kommun	SE
+Knaggabo	o	56.9867	14.2287	Rydaholm, Värnamo kommun	SE
+Knaggahus	o	56.0701	12.7893	Kropp, Helsingborg kommun	SE
+Knaggalid	o	56.3158	14.7315	Ringamåla, Karlshamns kommun	SE
+Knaggatorp	o	56.2929	14.1807	Glimåkra, Östra Göinge kommun	SE
+Knaggberg	o	60.2595	12.6787	Östmark, Torsby kommun	SE
+Knaggebo	o	57.8651	13.7581	Bjurbäck, Mullsjö kommun	SE
+Knaggebo	o	59.7272	14.2218	Färnebo, Filipstads kommun	SE
+Knaggen	o	59.7949	12.8194	Mangskog, Arvika kommun	SE
+Knaggen	o	60.3039	12.6038	Östmark, Torsby kommun	SE
+Knaggälve	o	61.8606	16.3801	Delsbo, Hudiksvalls kommun	SE
+Knaggården	o	58.1312	13.5715	Luttra, Falköpings kommun	SE
+Knaggås	o	58.1698	12.5598	Stora Mellby, Alingsås kommun	SE
+Knalbo fäbod	o	60.4245	16.3469	Torsåker, Hofors kommun	SE
+Knalla	o	58.8000	15.0667	Askersunds kommun	SE
+Knalladal	o	56.5029	15.1423	Södra Sandsjö, Tingsryds kommun	SE
+Knallaholm	o	56.6997	15.0973	Nöbbele, Växjö kommun	SE
+Knallalt	o	56.8592	13.2970	Femsjö, Hylte kommun	SE
+Knallarehyttan	o	56.0394	13.2463	Riseberga, Klippans kommun	SE
+Knallarp	o	57.9734	15.4068	Tidersrum, Kinda kommun	SE
+Knallasbenning	o	60.1667	16.0255	Norberg, Norbergs kommun	SE
+Knallasbenning	o	60.1674	16.0794	Grytnäs, Avesta kommun	SE
+Knallbacken	o	62.0711	17.2917	Gnarp, Nordanstigs kommun	SE
+Knallboda	o	59.4830	17.8052	Järfälla kommun	SE
+Knallborg	o	59.4885	18.0178	Täby kommun	SE
+Knalleberg	o	56.8505	13.3129	Femsjö, Hylte kommun	SE
+Knalleberg	o	59.2793	17.8161	Ekerö kommun	SE
+Knallebo	o	62.5921	16.4090	Torp, Ånge kommun	SE
+Knalleborg	o	56.7880	14.8844	Östra Torsås, Växjö kommun	SE
+Knalleborg	o	59.4886	17.0415	Aspö, Strängnäs kommun	SE
+Knallehall	o	56.5826	14.7683	Urshult, Tingsryds kommun	SE
+Knallekasen	o	59.3173	11.9252	Trankil, Årjängs kommun	SE
+Knallen	o	56.4779	13.2988	Knäred, Laholms kommun	SE
+Knallen	o	56.6121	13.2134	Veinge, Laholms kommun	SE
+Knallen	o	56.6788	13.5563	Torpa, Ljungby kommun	SE
+Knallen	o	57.5005	13.3078	Tranemo kommun	SE
+Knallen	o	57.8268	13.4452	Timmele, Ulricehamns kommun	SE
+Knallen	o	57.8374	11.9933	Rödbo, Göteborgs kommun	SE
+Knallen	o	58.0902	14.9026	Säby, Tranås kommun	SE
+Knallen	o	58.0960	13.0184	Fölene, Herrljunga kommun	SE
+Knallen	o	58.1463	15.7828	Tjärstad, Kinda kommun	SE
+Knallen	o	58.1851	16.7909	Gryt, Valdemarsviks kommun	SE
+Knallen	o	58.2180	15.0307	Ekeby, Boxholms kommun	SE
+Knallen	o	58.3300	16.8385	Sankt Anna, Söderköpings kommun	SE
+Knallen	o	58.6678	15.7636	Risinge, Finspångs kommun	SE
+Knallen	o	58.7406	15.8298	Risinge, Finspångs kommun	SE
+Knallen	o	58.7939	16.7599	Stigtomta, Nyköpings kommun	SE
+Knallen	o	62.0279	16.2792	Bjuråker, Hudiksvalls kommun	SE
+Knallen	o	62.1055	16.6769	Hassela, Nordanstigs kommun	SE
+Knallen	o	62.6280	12.3650	Tännäs, Härjedalens kommun	SE
+Knallen	o	62.8385	14.3813	Berg, Bergs kommun	SE
+Knalls	o	61.3806	16.3442	Bollnäs kommun	SE
+Knalls	o	61.4700	16.1694	Alfta, Ovanåkers kommun	SE
+Knalls	o	61.7679	15.9921	Ljusdal, Ljusdals kommun	SE
+Knallsnäs	o	56.8749	13.3173	Femsjö, Hylte kommun	SE
+Knallstorp	o	57.2776	12.6312	Karl Gustav, Varbergs kommun	SE
+Knalltorp	o	56.7929	15.8373	Madesjö, Nybro kommun	SE
+Knalltorp	o	59.4273	16.2775	Tumbo, Eskilstuna kommun	SE
+Knaltarna	o	57.4277	12.4554	Surteby-Kattunga, Marks kommun	SE
+Knalten	o	57.5366	12.8485	Skephult, Marks kommun	SE
+Knalten	o	57.6280	12.5123	Björketorp, Härryda kommun	SE
+Knalten	o	57.8772	13.3290	Hällstad, Ulricehamns kommun	SE
+Knalten	o	58.1424	11.8778	Ödsmål, Stenungsunds kommun	SE
+Knalten	o	58.3393	11.7906	Herrestad, Uddevalla kommun	SE
+Knapabo	o	56.8891	13.3445	Femsjö, Hylte kommun	SE
+Knapagården	o	56.6612	14.9104	Väckelsång, Tingsryds kommun	SE
+Knapagården	o	56.6846	14.5751	Västra Torsås, Alvesta kommun	SE
+Knapagården	o	56.9984	14.5948	Moheda, Alvesta kommun	SE
+Knapagården	o	57.6815	13.4814	Gällstad, Ulricehamns kommun	SE
+Knapagården	o	57.8547	13.3657	Timmele, Ulricehamns kommun	SE
+Knapagården	o	57.9075	13.3361	Hällstad, Ulricehamns kommun	SE
+Knapagården	o	58.0417	13.8784	Utvängstorp, Mullsjö kommun	SE
+Knapagården	o	58.1055	13.6050	Slöta, Falköpings kommun	SE
+Knapagården	o	58.2555	13.7158	Dala, Falköpings kommun	SE
+Knapagården	o	58.3885	15.0073	Bjälbo, Mjölby kommun	SE
+Knapamo	o	56.8227	14.4771	Blädinge, Alvesta kommun	SE
+Knapanäs	o	56.6861	15.1399	Linneryd, Tingsryds kommun	SE
+Knaparydet	o	57.3811	11.9590	Onsala, Kungsbacka kommun	SE
+Knapasjö	o	57.3161	12.8309	Mjöbäck, Svenljunga kommun	SE
+Knapatorp	o	56.4876	14.6261	Almundsryd, Tingsryds kommun	SE
+Knapatorp	o	57.5782	13.0019	Sexdrega, Svenljunga kommun	SE
+Knape	o	57.8713	13.4447	Timmele, Ulricehamns kommun	SE
+Knapegården	o	56.8051	16.3513	Ryssby, Kalmar kommun	SE
+Knapegården	o	57.3926	11.9593	Onsala, Kungsbacka kommun	SE
+Knapegården	o	57.6378	11.9491	Askim, Göteborgs kommun	SE
+Knapegården	o	57.9130	11.8145	Hålta, Kungälvs kommun	SE
+Knapegården	o	58.2446	13.1977	Edsvära, Vara kommun	SE
+Knapegården	o	58.5906	13.8620	Ekby, Mariestads kommun	SE
+Knapegården	o	58.6580	13.6991	Björsäter, Mariestads kommun	SE
+Knaperbacken	o	60.2338	16.5631	By, Avesta kommun	SE
+Knaperbacken	o	61.1448	16.6960	Skog, Söderhamns kommun	SE
+Knaperud	o	59.5236	12.5975	Glava, Arvika kommun	SE
+Knapetorp	o	58.4918	14.9968	Hagebyhöga, Vadstena kommun	SE
+Knapla	o	57.8377	15.5240	Norra Vi, Ydre kommun	SE
+Knaplarp	o	57.5848	15.3289	Bellö, Eksjö kommun	SE
+Knaplet	o	56.6241	13.6428	Hinneryd, Markaryds kommun	SE
+Knapnöte	o	57.4503	15.3273	Alseda, Vetlanda kommun	SE
+Knappa	o	58.9997	13.1989	Millesvik, Säffle kommun	SE
+Knappagård	o	56.8385	12.6906	Slöinge, Falkenbergs kommun	SE
+Knappagård	o	56.8705	12.5994	Skrea, Falkenbergs kommun	SE
+Knappagården	o	58.0387	13.3717	Jäla, Falköpings kommun	SE
+Knapparp	o	57.7860	15.1051	Västra Ryd, Ydre kommun	SE
+Knappatorp	o	56.3762	14.6982	Ringamåla, Karlshamns kommun	SE
+Knappatorp	o	57.0236	14.6619	Ör, Växjö kommun	SE
+Knappatorpet	o	56.4012	14.2586	Örkened, Osby kommun	SE
+Knappatorpet	o	57.8878	15.2087	Asby, Ydre kommun	SE
+Knappbacken	o	60.6065	15.0806	Gagnef, Gagnefs kommun	SE
+Knapped	o	59.3950	14.3909	Bjurtjärn, Storfors kommun	SE
+Knappekulla	o	58.1445	16.4912	Tryserum, Valdemarsviks kommun	SE
+Knappemåla	o	58.1939	16.4359	Hannäs, Åtvidabergs kommun	SE
+Knappens	o	59.9097	18.4195	Edsbro, Norrtälje kommun	SE
+Knappens	o	59.9272	14.9481	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Knappens	o	60.0801	16.1974	Folkärna, Avesta kommun	SE
+Knappens	o	60.3363	17.9410	Österlövsta, Tierps kommun	SE
+Knappens	o	61.9572	16.3864	Bjuråker, Hudiksvalls kommun	SE
+Knapperbacken	o	59.5848	17.6188	Håbo-Tibble, Upplands-Bro kommun	SE
+Knappevad	o	57.7189	14.8173	Norra Solberga, Nässjö kommun	SE
+Knappforsen	o	59.4054	14.4236	Karlskoga kommun	SE
+Knappgården	o	61.7316	12.9849	Särna, Älvdalens kommun	SE
+Knapphagen	o	59.5488	17.1925	Vallby, Enköpings kommun	SE
+Knapphestra	o	57.6823	13.2520	Dannike, Borås kommun	SE
+Knappla	o	58.0543	15.0542	Blåvik, Boxholms kommun	SE
+Knappshem	o	57.4843	15.0413	Vetlanda kommun	SE
+Knappsmåla	o	56.6088	15.5436	Vissefjärda, Emmaboda kommun	SE
+Knappsmåla	o	56.6602	15.7410	Örsjö, Nybro kommun	SE
+Knappstad	o	59.3559	13.4468	Karlstad, Karlstads kommun	SE
+Knappstad	o	59.5286	12.6038	Glava, Arvika kommun	SE
+Knappstakan	o	58.5908	12.0326	Färgelanda kommun	SE
+Knappstorp	o	56.3517	14.1107	Glimåkra, Östra Göinge kommun	SE
+Knappstorp	o	57.6509	18.5818	Fole, Gotland kommun	SE
+Knappsås	o	57.1966	12.6341	Källsjö, Falkenbergs kommun	SE
+Knapptibble	o	59.7225	16.9789	Frösthult, Enköpings kommun	SE
+Knapptjärn	o	60.1766	15.6193	Söderbärke, Smedjebackens kommun	SE
+Knapptorp	o	59.4820	14.9369	Viker, Nora kommun	SE
+Knapptorpet	o	62.1143	16.6076	Hassela, Nordanstigs kommun	SE
+Knappås	o	58.3603	11.7437	Herrestad, Uddevalla kommun	SE
+Knappåsen	o	59.4687	13.2060	Nor, Karlstads kommun	SE
+Knappåsen	o	60.2037	13.2510	Ekshärad, Hagfors kommun	SE
+Knaprahult	o	58.5887	15.6864	Vånga, Norrköpings kommun	SE
+Knapsholm	o	56.6817	13.9066	Hamneda, Ljungby kommun	SE
+Knaptorp	o	57.9512	12.1504	Starrkärr, Ale kommun	SE
+Knaptorp	o	58.6669	16.9191	Tunaberg, Nyköpings kommun	SE
+Knapängen	o	58.6012	13.3866	Medelplana, Götene kommun	SE
+Knarfällan	o	57.1673	16.4035	Fliseryd, Mönsterås kommun	SE
+Knarkagården	o	58.5446	13.4338	Kinne-Kleva, Götene kommun	SE
+Knarkebo äng	o	58.8079	15.1184	Hammar, Askersunds kommun	SE
+Knarken	o	59.0949	14.1447	Visnum, Kristinehamns kommun	SE
+Knarra	o	60.2557	18.2874	Hökhuvud, Östhammars kommun	SE
+Knarrbacken	o	59.5503	17.5188	Kalmar, Håbo kommun	SE
+Knarrbyn	o	58.9976	12.4556	Fröskog, Åmåls kommun	SE
+Knarrebo	o	56.8462	16.1636	Åby, Kalmar kommun	SE
+Knarremyren	o	58.5167	12.4768	Gestad, Vänersborgs kommun	SE
+Knarrevik	o	57.9651	11.6551	Stenkyrka, Tjörns kommun	SE
+Knarrevik	o	58.2746	11.5487	Bokenäs, Uddevalla kommun	SE
+Knarrevik	o	58.3532	11.4627	Brastad, Lysekils kommun	SE
+Knarrevik	o	58.4715	11.5859	Håby, Munkedals kommun	SE
+Knarrevik	o	58.9859	11.1484	Skee, Strömstads kommun	SE
+Knarrhult	o	57.1270	12.8626	Gällared, Falkenbergs kommun	SE
+Knarrnäs	o	58.3345	11.6973	Högås, Uddevalla kommun	SE
+Knarrvik	o	58.5986	11.4830	Kville, Tanums kommun	SE
+Knarrås	o	59.0792	11.3665	Lommeland, Strömstads kommun	SE
+Knarrö	o	56.6516	16.2756	Hossmo, Kalmar kommun	SE
+Knarsbo	o	58.2541	16.5470	Ringarum, Valdemarsviks kommun	SE
+Knarsta	o	59.2254	15.4602	Stora Mellösa, Örebro kommun	SE
+Knarstatorp	o	59.2291	15.4506	Stora Mellösa, Örebro kommun	SE
+Knartarna	o	57.9380	12.0357	Romelanda, Kungälvs kommun	SE
+Knarten	o	59.5130	12.2957	Silbodal, Årjängs kommun	SE
+Knartorp	o	57.3265	16.3197	Döderhult, Oskarshamns kommun	SE
+Knarven	o	58.1937	12.5708	Stora Mellby, Alingsås kommun	SE
+Knasrudan	o	60.4862	16.8047	Årsunda, Sandvikens kommun	SE
+Knastorp	o	57.5783	16.0964	Tuna, Vimmerby kommun	SE
+Knastås	o	57.3718	11.9792	Onsala, Kungsbacka kommun	SE
+Knaten	o	57.3329	14.7887	Skepperstad, Sävsjö kommun	SE
+Knattarna	o	59.0619	11.3373	Lommeland, Strömstads kommun	SE
+Knattebråten	o	59.9087	12.2576	Eda kommun	SE
+Knattegården	o	58.5242	11.3505	Svenneby, Tanums kommun	SE
+Knatten	o	57.4145	12.1891	Fjärås, Kungsbacka kommun	SE
+Knatten	o	58.5592	11.4843	Kville, Tanums kommun	SE
+Knatten	o	58.7708	11.5825	Naverstad, Tanums kommun	SE
+Knatten	o	58.7887	11.8283	Gesäter, Dals-Ed kommun	SE
+Knatten	o	58.7903	11.5467	Naverstad, Tanums kommun	SE
+Knatten	o	58.8133	11.3922	Lur, Tanums kommun	SE
+Knatten	o	58.8233	11.3720	Lur, Tanums kommun	SE
+Knatten	o	58.8590	11.3300	Skee, Strömstads kommun	SE
+Knatten	o	58.9692	11.1774	Skee, Strömstads kommun	SE
+Knatten	o	59.0443	11.3905	Näsinge, Strömstads kommun	SE
+Knatten	o	59.2333	12.5218	Svanskog, Säffle kommun	SE
+Knatten	o	59.2483	12.3723	Sillerud, Årjängs kommun	SE
+Knatten	o	59.7530	12.4996	Ny, Arvika kommun	SE
+Knatten	o	59.9123	12.2636	Eda kommun	SE
+Knatteröd	o	58.9016	11.1692	Tjärnö, Strömstads kommun	SE
+Knatthäll	o	59.3384	15.7301	Götlunda, Arboga kommun	SE
+Knatthällan	o	58.5072	11.7734	Valbo-Ryr, Munkedals kommun	SE
+Knatthällen	o	58.7474	12.1201	Järbo, Färgelanda kommun	SE
+Knattorp	o	59.4808	15.2567	Ervalla, Örebro kommun	SE
+Knavagården	o	56.9534	12.5421	Vinberg, Falkenbergs kommun	SE
+Knavalycke	o	56.2037	12.5965	Väsby, Höganäs kommun	SE
+Knaverholmen	o	55.5626	13.3772	Genarp, Lunds kommun	SE
+Knavershus	o	55.9303	13.1765	Torrlösa, Svalövs kommun	SE
+Knaverstad	o	57.9500	11.8000	Kungälvs kommun	SE
+Knavmuren	o	60.4033	16.6451	Österfärnebo, Sandvikens kommun	SE
+Knavrabo	o	57.2451	13.2159	Burseryd, Gislaveds kommun	SE
+Knavraås	o	57.7833	12.3175	Lerum, Lerums kommun	SE
+Knaxeröd	o	58.6170	11.4634	Kville, Tanums kommun	SE
+Knäa	o	55.6534	14.2468	Södra Mellby, Simrishamns kommun	SE
+Knäberg	o	59.9905	13.8721	Gustav Adolf, Hagfors kommun	SE
+Knäbergstorpet	o	60.6166	13.0678	Dalby, Torsby kommun	SE
+Knäbäck	o	55.7500	14.1833	Simrishamns kommun	SE
+Knäbäckshusen	o	55.6431	14.3110	Rörum, Simrishamns kommun	SE
+Knäck	o	58.0392	15.6645	Västra Eneby, Kinda kommun	SE
+Knäcke	o	59.0851	12.2470	Ärtemark, Bengtsfors kommun	SE
+Knäckeberg	o	56.9071	12.7165	Årstad, Falkenbergs kommun	SE
+Knäckekärr	o	55.3914	13.1598	Trelleborg, Trelleborgs kommun	SE
+Knäckeröd	o	58.6176	11.7483	Hede, Munkedals kommun	SE
+Knäfta	o	62.8943	17.8480	Gudmundrå, Kramfors kommun	SE
+Knähammar	o	58.4129	11.6582	Skredsvik, Uddevalla kommun	SE
+Knällinge	o	56.6598	14.2462	Stenbrohult, Älmhults kommun	SE
+Knällinge	o	59.1148	15.3700	Sköllersta, Hallsbergs kommun	SE
+Knällsberg	o	56.4370	14.9766	Tingsås, Tingsryds kommun	SE
+Knällås	o	58.1548	12.6739	Stora Mellby, Alingsås kommun	SE
+Knäm	o	58.7615	11.2618	Tanum, Tanums kommun	SE
+Knäpp	o	57.7923	15.2398	Sund, Ydre kommun	SE
+Knäpp-Hans	o	61.1034	15.2636	Ore, Rättviks kommun	SE
+Knäppa	o	59.1175	12.9470	Säffle kommun	SE
+Knäppa	o	63.0087	18.2778	Ullånger, Kramfors kommun	SE
+Knäppan	o	60.1483	13.7903	Gustav Adolf, Hagfors kommun	SE
+Knäppe	o	56.0945	12.9420	Norra Vram, Bjuvs kommun	SE
+Knäppe	o	59.1543	17.5927	Tveta, Södertälje kommun	SE
+Knäppe	o	59.9565	18.0329	Tuna, Uppsala kommun	SE
+Knäppekasen	o	59.3701	11.9977	Blomskog, Årjängs kommun	SE
+Knäppeltorp	o	58.3253	14.2524	Hjo kommun	SE
+Knäppen	o	57.1275	14.5355	Aneboda, Växjö kommun	SE
+Knäppen	o	57.6644	14.5041	Forserum, Nässjö kommun	SE
+Knäppen	o	59.8895	13.7123	Sunnemo, Hagfors kommun	SE
+Knäppen	o	60.5522	12.9584	Dalby, Torsby kommun	SE
+Knäppen	o	62.9070	14.2970	Myssjö, Bergs kommun	SE
+Knäppen	o	64.0612	15.5479	Ström, Strömsunds kommun	SE
+Knäppesvik	o	58.0138	15.8854	Oppeby, Kinda kommun	SE
+Knäppet	o	57.6852	15.1498	Hult, Eksjö kommun	SE
+Knäppet	o	58.1112	11.9628	Ucklum, Stenungsunds kommun	SE
+Knäppet	o	58.1375	14.0251	Daretorp, Tidaholms kommun	SE
+Knäppet	o	58.2519	13.2578	Norra Vånga, Vara kommun	SE
+Knäppet	o	58.2612	14.0663	Fridene, Hjo kommun	SE
+Knäppet	o	58.2827	13.1349	Kvänum, Vara kommun	SE
+Knäppet	o	58.3501	14.2453	Hjo kommun	SE
+Knäppet	o	58.5410	14.4344	Undenäs, Karlsborgs kommun	SE
+Knäppet	o	59.3604	18.5545	Värmdö kommun	SE
+Knäppinge	o	56.9363	16.7849	Alböke, Borgholms kommun	SE
+Knäppinge	o	59.0363	17.2449	Frustuna, Gnesta kommun	SE
+Knäppinge	o	59.0928	16.8163	Hyltinge, Flens kommun	SE
+Knäppingen	o	64.5490	18.3812	Lycksele kommun	SE
+Knäpplan	o	58.2952	14.2652	Hjo kommun	SE
+Knäppleberg	o	58.5433	12.3763	Brålanda, Vänersborgs kommun	SE
+Knäppmora	o	59.7930	15.9287	Gunnilbo, Skinnskattebergs kommun	SE
+Knäppnäs	o	65.3555	17.7730	Sorsele kommun	SE
+Knäppstorp	o	57.4660	18.2682	Mästerby, Gotland kommun	SE
+Knäppåsen	o	59.9440	12.4527	Eda kommun	SE
+Knäryd	o	57.7417	14.1879	Barnarp, Jönköpings kommun	SE
+Knäsjö	o	63.7642	18.0074	Anundsjö, Örnsköldsviks kommun	SE
+Knästorp	o	55.6754	13.1984	Knästorp, Staffanstorps kommun	SE
+Knästorp	o	55.8260	13.4758	Gudmuntorp, Höörs kommun	SE
+Knästorps kvarn	o	55.6700	13.1894	Knästorp, Staffanstorps kommun	SE
+Knätte	o	57.8608	13.5549	Knätte, Ulricehamns kommun	SE
+Knätten	o	62.1841	14.2630	Sveg, Härjedalens kommun	SE
+Knätten	o	62.3908	13.2902	Hede, Härjedalens kommun	SE
+Knättesholm	o	56.2833	13.3493	Örkelljunga kommun	SE
+Knättkojan	o	62.3147	13.9273	Vemdalen, Härjedalens kommun	SE
+Knättkvarnen	o	62.1728	14.2599	Sveg, Härjedalens kommun	SE
+Knävelsby	o	57.4001	14.7873	Vallsjö, Sävsjö kommun	SE
+Knävland	o	62.3916	17.1620	Selånger, Sundsvalls kommun	SE
+Knådmans	o	61.3671	15.8604	Ovanåker, Ovanåkers kommun	SE
+Knåll	o	59.5168	12.0520	Karlanda, Årjängs kommun	SE
+Knåll	o	59.5497	12.5331	Arvika kommun	SE
+Knållsviken	o	59.5326	12.4911	Glava, Arvika kommun	SE
+Knåpa	o	61.3166	15.9273	Alfta, Ovanåkers kommun	SE
+Knåpa	o	61.6901	16.2618	Järvsö, Ljusdals kommun	SE
+Knåpans	o	61.8252	16.8201	Norrbo, Hudiksvalls kommun	SE
+Knåparbodarna	o	60.9899	15.1172	Rättvik, Rättviks kommun	SE
+Knåpargårdarna	o	60.9683	15.1328	Rättvik, Rättviks kommun	SE
+Knåpbodarna	o	60.6722	15.3445	Ål, Leksands kommun	SE
+Knåpet	o	59.2614	16.9999	Länna, Strängnäs kommun	SE
+Knåpet	o	59.6636	16.6533	Hubbo, Västerås kommun	SE
+Knåpet	o	59.6758	18.2936	Kårsta, Vallentuna kommun	SE
+Knåpet	o	59.7115	17.4617	Fittja, Enköpings kommun	SE
+Knås	o	60.9580	13.9209	Venjan, Mora kommun	SE
+Knåsen	o	60.2927	15.8564	Hedemora kommun	SE
+Knåtebo	o	58.3371	16.7816	Sankt Anna, Söderköpings kommun	SE
+Knåtebo	o	61.4234	16.3638	Bollnäs kommun	SE
+Knåttorp	o	58.8579	14.8627	Askersund, Askersunds kommun	SE
+Lilla Knallhult	o	56.8573	13.2850	Femsjö, Hylte kommun	SE
+Lilla Knapetorp	o	58.1700	13.1369	Larv, Vara kommun	SE
+Lilla Knapparp	o	57.7243	14.8388	Norra Solberga, Nässjö kommun	SE
+Lilla Knappemåla	o	58.1949	16.4344	Hannäs, Åtvidabergs kommun	SE
+Nedre Knalla	o	58.7948	15.0714	Hammar, Askersunds kommun	SE
+Nedre Knaverstad	o	57.9521	11.7885	Solberga, Kungälvs kommun	SE
+Nedre Knätten	o	62.3521	14.6876	Rätan, Bergs kommun	SE
+Norra Knatthäll	o	59.3402	15.7291	Götlunda, Arboga kommun	SE
+Norra Knäsjön	o	63.0500	17.2833	Sollefteå kommun	SE
+Ostra Knall	o	59.4430	16.5946	Sundby, Eskilstuna kommun	SE
+Stora Knapetorp	o	58.1705	13.1410	Larv, Vara kommun	SE
+Stora Knapparp	o	57.7284	14.8387	Norra Solberga, Nässjö kommun	SE
+Stora Knåpet	o	59.2046	16.8907	Dunker, Flens kommun	SE
+Södra Knatthäll	o	59.3378	15.7112	Götlunda, Arboga kommun	SE
+Västra Knåll	o	59.5506	12.5409	Glava, Arvika kommun	SE
+Östra Knåll	o	59.5517	12.5594	Glava, Arvika kommun	SE
+Övre Knalla	o	58.7999	15.0608	Hammar, Askersunds kommun	SE
+Övre Knaverstad	o	57.9552	11.7977	Solberga, Kungälvs kommun	SE
+Övre Knätten	o	62.3445	14.6884	Rätan, Bergs kommun	SE
+Knaapi	o	60.3617	22.7323	Egentliga Finland	FI
+Knaapila	o	60.3300	21.9687	Turku, Egentliga Finland	FI
+Knaben	o	58.6655	7.0665	Kvinesdal, Agder fylke	NO
+Knagstrup	o	56.3314	10.2366	Syddjurs Kommune, Mittjylland	DK
+Knahtilanloukko	o	62.7325	22.4173	Seinäjoki, Södra Österbotten	FI
+Knai	o	60.4167	11.0500	Hurdal, Akershus fylke	NO
+Knaplund	o	55.8806	8.8002	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Knappa	o	60.1009	24.1558	Raaseporin, Nyland	FI
+Knappen	o	55.0593	9.4614	Aabenraa Kommune, Syddanmark	DK
+Knapper	o	60.4688	11.6221	Nord-Odal, Innlandet fylke	NO
+Knapplund	o	67.2393	14.6213	Bodø, Nordland fylke	NO
+Knappom	o	60.6354	12.0452	Åsnes, Innlandet fylke	NO
+Knappstad	o	61.5833	5.5000	Kinn, Vestland fylke	NO
+Knappåsvollan	o	62.4044	11.1540	Tolga, Innlandet fylke	NO
+Knardrup	o	55.7741	12.2885	Egedal Kommune, Huvudstadsregionen	DK
+Knarrberg	o	59.2094	10.4513	Færder, Vestfold fylke	NO
+Knarrdalstrand	o	59.1335	9.6223	Porsgrunn, Telemark fylke	NO
+Knarreborg	o	55.3167	10.2167	Assens Kommune, Syddanmark	DK
+Knarrevik	o	60.3707	5.1532	Øygarden, Vestland fylke	NO
+Knarrlaget	o	63.6643	9.0803	Hitra, Trøndelag fylke	NO
+Knarrviki	o	60.5253	4.8767	Øygarden, Vestland fylke	NO
+Knarrviki	o	60.7828	5.0761	Alver, Vestland fylke	NO
+Knatten	o	59.3153	10.4921	Tønsberg, Vestfold fylke	NO
+Knatten	o	59.4158	10.3960	Horten, Vestfold fylke	NO
+Knausen	o	64.8489	13.0293	Namsskogan, Trøndelag fylke	NO
+Knåpnäs	o	62.4020	21.2728	Sydösterbotten, Österbotten	FI
+Knabbviken	v	57.1124	16.5750	Mönsterås kommun	SE
+Knabbviken	v	61.0006	17.2644	Hamrånge, Gävle kommun	SE
+Knaborgsviken	v	59.4926	18.4490	Österåker, Österåkers kommun	SE
+Knaggaviken	v	56.3361	14.7308	Ringamåla, Karlshamns kommun	SE
+Knallaviken	v	56.6801	13.5491	Torpa, Ljungby kommun	SE
+Knallaviken	v	61.6575	15.7489	Järvsö, Ljusdals kommun	SE
+Knallekil	v	57.3698	11.9757	Onsala, Kungsbacka kommun	SE
+Knallviken	v	63.1383	16.0340	Ragunda kommun	SE
+Knapens hål	v	59.3037	18.2892	Nacka kommun	SE
+Knaperviken	v	59.0432	12.7210	Åmål, Åmåls kommun	SE
+Knapperstensbukten	v	59.2713	13.1505	Ed, Grums kommun	SE
+Knappforssundet	v	59.3940	14.4285	Karlskoga kommun	SE
+Knappstadflagan	v	59.4726	12.5466	Glava, Arvika kommun	SE
+Knappstadviken	v	59.4909	12.5366	Glava, Arvika kommun	SE
+Knarhamnen	v	57.8228	16.7591	Loftahammar, Västerviks kommun	SE
+Knarrbyviken	v	58.9882	12.4342	Fröskog, Åmåls kommun	SE
+Knarrevik	v	57.6147	11.9001	Göteborg, Göteborgs kommun	SE
+Knarrevike kile	v	58.2684	11.5447	Dragsmark, Uddevalla kommun	SE
+Knarrhamn	v	59.1805	18.6867	Nämdö, Värmdö kommun	SE
+Knarrnäsviken	v	60.9150	14.7919	Mora kommun	SE
+Knarrviken	v	57.8324	11.6909	Torsby, Kungälvs kommun	SE
+Knarrviken	v	57.8368	16.4700	Törnsfall, Västerviks kommun	SE
+Knarrviken	v	59.4698	16.7018	Helgarö, Strängnäs kommun	SE
+Knaverburet	v	62.6553	18.0357	Säbrå, Härnösands kommun	SE
+Knäbergsviken	v	59.9895	13.8455	Gustav Adolf, Hagfors kommun	SE
+Knäppbäck	v	61.1709	15.5591	Rättvik, Rättviks kommun	SE
+Knäppefors	v	57.4496	12.8258	Örby, Marks kommun	SE
+Knäppesviksviken	v	58.0115	15.8780	Oppeby, Kinda kommun	SE
+Knäppeviken	v	58.5467	15.0997	Motala kommun	SE
+Knäppviken	v	57.7028	18.7838	Othem, Gotland kommun	SE
+Knästorpsviken	v	57.4247	15.9046	Målilla, Hultsfreds kommun	SE
+Knäviken	v	59.3864	18.2613	Östra Ryd, Vaxholms kommun	SE
+Knäviken	v	64.4731	19.4458	Degerfors, Vindelns kommun	SE
+Knållsviken	v	59.5267	12.4855	Glava, Arvika kommun	SE
+Knåsviken	v	60.9501	13.9352	Venjan, Mora kommun	SE
+Knåteboviken	v	58.3363	16.7775	Sankt Anna, Söderköpings kommun	SE

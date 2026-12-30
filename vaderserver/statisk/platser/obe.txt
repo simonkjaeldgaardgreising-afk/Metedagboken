@@ -1,0 +1,576 @@
+Oberhausen	T	51.4781	6.8625	Nordrhein-Westfalen	DE	219176
+Oberá	T	-27.4868	-55.1199	Misiones	AR	56528
+Oberursel	T	50.2073	8.5775	Hessen	DE	46736
+Obertshausen	T	50.0714	8.8512	Hessen	DE	25316
+Oberschöneweide	T	52.4611	13.5211	State of Berlin	DE	23638
+Oberkirch	T	48.5324	8.0786	Baden-Württemberg	DE	20375
+Oberasbach	T	49.4228	10.9577	Bayern	DE	17306
+Oberwinterthur (Kreis 2)	T	47.5169	8.7686	Zürich	CH	16356
+Ober-Ramstadt	T	49.8308	8.7489	Hessen	DE	15367
+Oberndorf	T	48.2905	8.5722	Baden-Württemberg	DE	14740
+Oberhaching	T	48.0245	11.5974	Bayern	DE	12470
+Obernai	T	48.4631	7.4810	Grand Est	FR	12138
+Oberschleißheim	T	48.2500	11.5667	Bayern	DE	11290
+Oberricklingen	T	52.3386	9.7092	Niedersachsen	DE	10610
+Oberderdingen	T	49.0656	8.8031	Baden-Württemberg	DE	10515
+Oberwil	T	47.5141	7.5579	Basel-Landschaft	CH	10187
+Oberzent	T	49.5677	8.9737	Hessen	DE	10153
+Obernkirchen	T	52.2721	9.1291	Niedersachsen	DE	10120
+Oberhausen-Rheinhausen	T	49.2739	8.4717	Baden-Württemberg	DE	9420
+Oberstdorf	T	47.4072	10.2794	Bayern	DE	9279
+Obernburg am Main	T	49.8358	9.1310	Bayern	DE	8853
+Oberkochen	T	48.7838	10.1052	Baden-Württemberg	DE	8373
+Oberlin	T	41.2939	-82.2174	Ohio	US	8350
+Oberstenfeld	T	49.0261	9.3208	Baden-Württemberg	DE	8046
+Obersiggenthal	T	47.4875	8.2965	Aargau	CH	7990
+Oberwart	T	47.2897	16.2060	Burgenland	AT	7799
+Oberriet	T	47.3209	9.5681	Saint Gallen	CH	7675
+Oberentfelden	T	47.3564	8.0459	Aargau	CH	7553
+Ober-Saulheim	T	49.8638	8.1353	Rheinland-Pfalz	DE	7325
+Oberstaufen	T	47.5557	10.0224	Bayern	DE	7190
+Obertraubling	T	48.9667	12.1667	Bayern	DE	7037
+Oberkassel	T	50.7138	7.1664	Nordrhein-Westfalen	DE	7000
+Oberlungwitz	T	50.7823	12.7079	Sachsen	DE	6794
+Oberthal	T	49.5126	7.0838	Saarland	DE	6581
+Obernbeck	T	52.2018	8.7040	Nordrhein-Westfalen	DE	6523
+Obergünzburg	T	47.8454	10.4182	Bayern	DE	6424
+Oberndorf bei Salzburg	T	47.9391	12.9511	Salzburg	AT	6102
+Ober-Mörlen	T	50.3735	8.6909	Hessen	DE	5967
+Oberweimar	T	50.9655	11.3482	Thuringia	DE	5947
+Oberkotzau	T	50.2624	11.9348	Bayern	DE	5920
+Oberengstringen	T	47.4084	8.4651	Zürich	CH	5805
+Oberuzwil	T	47.4308	9.1272	Saint Gallen	CH	5616
+Oberboihingen	T	48.6500	9.3667	Baden-Württemberg	DE	5435
+Oberwinterthur (Kreis 2) / Guggenbühl	T	47.5134	8.7600	Zürich	CH	5376
+Oberwinterthur (Kreis 2) / Talacker	T	47.5060	8.7515	Zürich	CH	5375
+Oberwaltersdorf	T	47.9757	16.3219	Niederösterreich	AT	5353
+Oberammergau	T	47.5981	11.0669	Bayern	DE	5344
+Oberthulba	T	50.1990	9.9588	Bayern	DE	5151
+Oberding	T	48.3167	11.8500	Bayern	DE	5101
+Oberhaid	T	48.1759	14.0150	Oberösterreich	AT	5041
+Oberviechtach	T	49.4581	12.4167	Bayern	DE	5022
+Obersontheim	T	49.0567	9.8992	Baden-Württemberg	DE	4810
+Obetz	T	39.8790	-82.9507	Ohio	US	4761
+Oberhausbergen	T	48.6061	7.6885	Grand Est	FR	4758
+Oberaudorf	T	47.6482	12.1724	Bayern	DE	4756
+Oberwagram	T	48.2016	15.6492	Niederösterreich	AT	4745
+Oberhaid	T	50.1261	11.8051	Bayern	DE	4680
+Obercorn	T	49.5136	5.8961	Esch-sur-Alzette	LU	4666
+Oberrieden	T	47.2744	8.5784	Zürich	CH	4413
+Oberteuringen	T	47.7241	9.4698	Baden-Württemberg	DE	4304
+Oberpleis	T	50.7075	7.2739	Nordrhein-Westfalen	DE	4285
+Obertrum am See	T	47.9372	13.0772	Salzburg	AT	4158
+Oberalm	T	47.7000	13.1000	Salzburg	AT	4145
+Ober-Olm	T	49.9372	8.1889	Rheinland-Pfalz	DE	4133
+Oberrohrdorf	T	47.4183	8.3198	Aargau	CH	4001
+Obernzell	T	48.5549	13.6373	Bayern	DE	3843
+Oberschöna	T	50.8976	13.2538	Sachsen	DE	3764
+Oberrot	T	49.0144	9.6672	Baden-Württemberg	DE	3713
+Ober-Grafendorf	T	48.1504	15.5453	Niederösterreich	AT	3668
+Oberjettingen	T	48.5747	8.7764	Baden-Württemberg	DE	3571
+Oberglatt	T	47.4758	8.5190	Zürich	CH	3564
+Oberaula	T	50.8500	9.4667	Hessen	DE	3481
+Oberon	T	-33.7040	149.8591	New South Wales	AU	3234
+Oberkirch	T	47.1564	8.1157	Luzern	CH	3228
+Oberperfuss	T	47.2445	11.2476	Tyrolen	AT	3221
+Oberwesel	T	50.1078	7.7252	Rheinland-Pfalz	DE	3128
+Oberhoffen-sur-Moder	T	48.7837	7.8635	Grand Est	FR	3119
+Oberriexingen	T	48.9265	9.0270	Baden-Württemberg	DE	3029
+Oberndorf an der Melk	T	48.0630	15.2190	Niederösterreich	AT	2980
+Oberelsbach	T	50.4412	10.1169	Bayern	DE	2970
+Obermichelbach	T	49.5312	10.9089	Bayern	DE	2970
+Obertyn	T	48.6995	25.1690	Ivano-Frankivsk oblast	UA	2957
+Oberreichenbach	T	48.7333	8.6667	Baden-Württemberg	DE	2922
+Oberried	T	47.9333	7.9500	Baden-Württemberg	DE	2904
+Oberburg	T	47.0367	7.6274	Bern	CH	2901
+Obermeilen	T	47.2657	8.6557	Zürich	CH	2871
+Oberdiessbach	T	46.8412	7.6173	Bern	CH	2860
+Oberwolfach	T	48.3167	8.2167	Baden-Württemberg	DE	2758
+Oberschneiding	T	48.7957	12.6420	Bayern	DE	2745
+Oberbiel	T	50.5532	8.4280	Hessen	DE	2694
+Obernzenn	T	49.4519	10.4667	Bayern	DE	2679
+Oberharmersbach	T	48.3736	8.1254	Baden-Württemberg	DE	2558
+Oberhausen	T	48.7220	11.1115	Bayern	DE	2558
+Obertaufkirchen	T	48.2605	12.2790	Bayern	DE	2424
+Oberhausen	T	48.1769	16.5851	Niederösterreich	AT	2403
+Obergurig	T	51.1329	14.4049	Sachsen	DE	2361
+Oberndorf in Tirol	T	47.5000	12.3833	Tyrolen	AT	2361
+Oberndorf	T	48.6692	10.8675	Bayern	DE	2355
+Oberdorla	T	51.1658	10.4216	Thuringia	DE	2296
+Obercunnersdorf	T	50.9171	13.5602	Sachsen	DE	2249
+Oberdorf	T	47.3935	7.7517	Basel-Landschaft	CH	2248
+Oberpframmern	T	48.0220	11.8133	Bayern	DE	2188
+Obertrubach	T	49.7000	11.3500	Bayern	DE	2185
+Oberau	T	47.4434	12.0489	Tyrolen	AT	2172
+Oberpullendorf	T	47.5035	16.5045	Burgenland	AT	2130
+Oberhausen	T	47.7833	11.1333	Bayern	DE	2094
+Oberleichtersbach	T	50.2833	9.8000	Bayern	DE	2077
+Obergösgen	T	47.3654	7.9517	Solothurn	CH	2076
+Obergriesbach	T	48.4231	11.0685	Bayern	DE	2050
+Oberschaeffolsheim	T	48.5864	7.6502	Grand Est	FR	2050
+Oberndorf in der Ebene	T	48.2704	15.6898	Niederösterreich	AT	2034
+Oberdischingen	T	48.3000	9.8333	Baden-Württemberg	DE	2006
+Oberhofen im Inntal	T	47.2982	11.0861	Tyrolen	AT	1976
+Oberrieden / Berg	T	47.2763	8.5726	Zürich	CH	1961
+Oberurnen	T	47.1141	9.0587	Glarus	CH	1932
+Oberlunkhofen	T	47.3124	8.3924	Aargau	CH	1880
+Oberwinterthur (Kreis 2) / Zinzikon	T	47.5195	8.7564	Zürich	CH	1842
+Obernheim-Kirchenarnbach	T	49.3500	7.5833	Rheinland-Pfalz	DE	1831
+Obernbreit	T	49.6586	10.1642	Bayern	DE	1829
+Oberegg	T	47.4253	9.5513	Appenzell Innerrhoden	CH	1827
+Oberbuchsiten	T	47.3133	7.7684	Solothurn	CH	1807
+Oberrieden / Mitte	T	47.2724	8.5802	Zürich	CH	1807
+Obersiebenbrunn	T	48.2654	16.7108	Niederösterreich	AT	1774
+Oberlin	T	39.8183	-100.5282	Kansas	US	1761
+Oberlin	T	30.6202	-92.7626	Louisiana	US	1752
+Obernberg am Inn	T	48.3213	13.3343	Oberösterreich	AT	1729
+Oberdachstetten	T	49.4167	10.4333	Bayern	DE	1720
+Oberröblingen	T	51.4370	11.3075	Sachsen-Anhalt	DE	1701
+Oberstreu	T	50.4034	10.2878	Bayern	DE	1689
+Obersüßbach	T	48.6167	11.9500	Bayern	DE	1682
+Obergum	T	53.3333	6.5167	Groningen	NL	1675
+Oberweißbach	T	50.5823	11.1438	Thuringia	DE	1653
+Oberottmarshausen	T	48.2372	10.8575	Bayern	DE	1648
+Obersdorf	T	48.3667	16.5167	Niederösterreich	AT	1643
+Oberbergkirchen	T	48.3000	12.3833	Bayern	DE	1629
+Oberhof	T	50.7043	10.7272	Thuringia	DE	1626
+Obermeitingen	T	48.1469	10.8063	Bayern	DE	1600
+Oberrotweil	T	48.0899	7.6360	Baden-Württemberg	DE	1600
+Oberhaslach	T	48.5504	7.3321	Grand Est	FR	1592
+Obermieming	T	47.3085	10.9743	Tyrolen	AT	1592
+Oberstadion	T	48.1860	9.6924	Baden-Württemberg	DE	1577
+Oberreute	T	47.5630	9.9445	Bayern	DE	1566
+Oberndorf	T	53.7517	9.1438	Niedersachsen	DE	1556
+Obernheim	T	48.1630	8.8611	Baden-Württemberg	DE	1554
+Obermodern-Zutzendorf	T	48.8500	7.5333	Grand Est	FR	1542
+Oberwinterthur (Kreis 2) / Hegi	T	47.5072	8.7706	Zürich	CH	1539
+Oberlichtenau	T	51.2188	13.9899	Sachsen	DE	1538
+Oberbronn	T	48.9402	7.6070	Grand Est	FR	1511
+Oberschefflenz	T	49.4156	9.2823	Baden-Württemberg	DE	1505
+Oberschweinbach	T	48.2382	11.1557	Bayern	DE	1480
+Oberengstringen / Sonnenberg	T	47.4121	8.4605	Zürich	CH	1477
+Oberpremstätten	T	46.9744	15.4044	Steiermark	AT	1475
+Obejo	T	38.1326	-4.8002	Andalusien	ES	1464
+Obersöchering	T	47.7333	11.2167	Bayern	DE	1454
+Oberbipp	T	47.2607	7.6636	Bern	CH	1440
+Oberschwarzach	T	49.8605	10.4100	Bayern	DE	1425
+Oberglatt / Oberglatt (Dorfkern)	T	47.4760	8.5193	Zürich	CH	1406
+Obergäu	T	47.5896	13.1762	Salzburg	AT	1397
+Oberglatt / Bahnhofquartier	T	47.4714	8.5129	Zürich	CH	1333
+Oberhelfenschwil	T	47.3567	9.1108	Saint Gallen	CH	1318
+Oberscheinfeld	T	49.7083	10.4342	Bayern	DE	1315
+Obermaßfeld-Grimmenthal	T	50.5290	10.4396	Thuringia	DE	1281
+Obenheim	T	48.3597	7.6920	Grand Est	FR	1276
+Oberotterbach	T	49.0704	7.9695	Rheinland-Pfalz	DE	1275
+Oberengstringen / Zentrum	T	47.4071	8.4628	Zürich	CH	1271
+Obermarchtal	T	48.2328	9.5724	Baden-Württemberg	DE	1268
+Oberostendorf	T	47.9436	10.7427	Bayern	DE	1268
+Oberrüti	T	47.1667	8.3944	Aargau	CH	1268
+Obeliai	T	55.9689	25.1565	Panevėžys	LT	1247
+Oberrieden	T	48.0889	10.4261	Bayern	DE	1247
+Oberwiera	T	50.8891	12.5442	Sachsen	DE	1227
+Oberneukirchen	T	48.4640	14.2227	Oberösterreich	AT	1209
+Oberreichenbach	T	49.5895	10.7689	Bayern	DE	1204
+Ober-Flörsheim	T	49.6831	8.1553	Rheinland-Pfalz	DE	1187
+Obermoschel	T	49.7280	7.7727	Rheinland-Pfalz	DE	1183
+Obecnice	T	49.7161	13.9473	Mellersta Böhmen	CZ	1174
+Oberfell	T	50.2604	7.4446	Rheinland-Pfalz	DE	1165
+Oberschützen	T	47.3514	16.2073	Burgenland	AT	1156
+Oberhergheim	T	47.9667	7.3952	Grand Est	FR	1149
+Oberpöring	T	48.7018	12.8248	Bayern	DE	1143
+Oberwölbling	T	48.3172	15.5917	Niederösterreich	AT	1138
+Oberengstringen / Rauchacher	T	47.4092	8.4563	Zürich	CH	1126
+Oberschrot	T	46.7413	7.2815	Fribourg	CH	1099
+Oberelbert	T	50.3917	7.8172	Rheinland-Pfalz	DE	1072
+Oberzissen	T	50.4500	7.2000	Rheinland-Pfalz	DE	1069
+Oberseifersdorf	T	50.9431	14.8039	Sachsen	DE	1061
+Oberpleichfeld	T	49.8769	10.0868	Bayern	DE	1051
+Obermehler	T	51.2700	10.5975	Thuringia	DE	1049
+Obersinn	T	50.2088	9.6154	Bayern	DE	1048
+Oberlangkampfen	T	47.5213	12.0886	Tyrolen	AT	1025
+Obernfeld	T	51.5500	10.2333	Niedersachsen	DE	1022
+Oberhonnefeld-Gierend	T	50.5559	7.5225	Rheinland-Pfalz	DE	999
+Oberhart	T	48.1846	14.0550	Oberösterreich	AT	994
+Ober-Hilbersheim	T	49.9000	8.0289	Rheinland-Pfalz	DE	990
+Oberheldrungen	T	51.2833	11.2500	Thuringia	DE	987
+Oberschönegg	T	48.1085	10.2985	Bayern	DE	985
+Obermaiselstein	T	47.4500	10.2333	Bayern	DE	981
+Obere Klaus	T	47.3921	13.6500	Steiermark	AT	977
+Oberstraß	T	48.0039	13.7097	Oberösterreich	AT	963
+Oberdorf im Burgenland	T	47.2167	16.2167	Burgenland	AT	959
+Oberengstringen / Kirchweg	T	47.4051	8.4726	Zürich	CH	948
+Obervogau	T	46.7450	15.5847	Steiermark	AT	948
+Obernholz	T	52.7664	10.5971	Niedersachsen	DE	944
+Oberdorf Andervenne	T	52.5145	7.5820	Niedersachsen	DE	935
+Oberschönau	T	50.7167	10.6167	Thuringia	DE	928
+Oberlangen	T	52.8494	7.2757	Niedersachsen	DE	926
+Oberdiebach	T	50.0333	7.7833	Rheinland-Pfalz	DE	920
+Oberweningen	T	47.5023	8.4070	Zürich	CH	919
+Oberdreis	T	50.6257	7.6659	Rheinland-Pfalz	DE	917
+Oberellen	T	50.9486	10.1853	Thuringia	DE	909
+Obergebra	T	51.4136	10.5799	Thuringia	DE	901
+Oberkempten	T	47.3285	8.8204	Zürich	CH	900
+Oberlienz	T	46.8472	12.7314	Tyrolen	AT	892
+Oberönz	T	47.1779	7.6949	Bern	CH	879
+Oberhehenfeld	T	47.9286	13.6249	Oberösterreich	AT	876
+Oberstammheim	T	47.6324	8.7996	Zürich	CH	863
+Oberhasli / Birch	T	47.4694	8.5008	Zürich	CH	858
+Oberrohrbach	T	48.4000	16.3000	Niederösterreich	AT	852
+Oberbillig	T	49.7094	6.5066	Rheinland-Pfalz	DE	851
+Oberndorf	T	47.6167	12.2167	Tyrolen	AT	850
+Oberbalm	T	46.8736	7.4028	Bern	CH	849
+Oberengstringen / Eggbühl	T	47.4069	8.4725	Zürich	CH	843
+Obersaasheim	T	47.9898	7.5576	Grand Est	FR	843
+Oberglatt / Bellen-Grafschaft	T	47.4799	8.5247	Zürich	CH	825
+Oberloisdorf	T	47.4474	16.5076	Burgenland	AT	824
+Oberroth	T	48.1758	10.1891	Bayern	DE	824
+Oberwinterthur (Kreis 2) / Hegmatten	T	47.5098	8.7627	Zürich	CH	820
+Oberneukirchen	T	48.1833	12.5167	Bayern	DE	810
+Obersaifen	T	47.3230	15.8000	Steiermark	AT	808
+Oberhain	T	50.6333	11.1333	Thuringia	DE	799
+Oberanven	T	49.6574	6.2430	Luxembourg	LU	796
+Obere Fellach	T	46.6290	13.8090	Kärnten	AT	796
+Oberiberg	T	47.0384	8.7792	Schwyz	CH	786
+Oberroßla	T	51.0224	11.4792	Thuringia	DE	772
+Oberschöckl	T	47.1500	15.4833	Steiermark	AT	762
+Oberdresselndorf	T	50.7124	8.1369	Nordrhein-Westfalen	DE	760
+Obersaxen	T	46.7500	9.1000	Graubünden	CH	757
+Oberirsen	T	50.7167	7.5833	Rheinland-Pfalz	DE	754
+Oberfeistritz	T	47.2580	15.7030	Steiermark	AT	753
+Oberlahr	T	50.6230	7.5169	Rheinland-Pfalz	DE	749
+Oberrod	T	50.5850	8.1272	Rheinland-Pfalz	DE	736
+Obergrünburg	T	47.9512	14.2549	Oberösterreich	AT	724
+Oberbettingen	T	50.2833	6.6333	Rheinland-Pfalz	DE	717
+Oberickelsheim	T	49.6000	10.1333	Bayern	DE	713
+Oberneuberg	T	47.3167	15.8667	Steiermark	AT	708
+Oberheimbach	T	50.0167	7.7833	Rheinland-Pfalz	DE	705
+Ober-Ohringen	T	47.5265	8.7138	Zürich	CH	700
+Oberems	T	50.2366	8.4042	Hessen	DE	700
+Obergrochlitz	T	50.6412	12.1786	Thuringia	DE	700
+Oberembrach	T	47.4878	8.6183	Zürich	CH	694
+Obersimten	T	49.1667	7.5833	Rheinland-Pfalz	DE	679
+Obergänserndorf	T	48.4167	16.3667	Niederösterreich	AT	675
+Oberndorf bei Schwanenstadt	T	48.0556	13.7568	Oberösterreich	AT	667
+Oberweg	T	47.1333	11.5167	Tyrolen	AT	663
+Oberleuken	T	49.5062	6.4669	Saarland	DE	657
+Oberhaag	T	46.6869	15.3320	Steiermark	AT	650
+Oberstadtfeld	T	50.1762	6.7692	Rheinland-Pfalz	DE	646
+Oberwang	T	47.8667	13.4333	Oberösterreich	AT	646
+Oberraden	T	50.5500	7.5333	Rheinland-Pfalz	DE	645
+Oberrieden / See	T	47.2746	8.5824	Zürich	CH	645
+Oberreidenbach	T	49.7068	7.4613	Rheinland-Pfalz	DE	640
+Obervellach	T	46.9367	13.2042	Kärnten	AT	638
+Oberdürenbach	T	50.4667	7.1667	Rheinland-Pfalz	DE	628
+Obertressen	T	47.6167	13.7833	Steiermark	AT	625
+Oberlödla	T	50.9953	12.3880	Thuringia	DE	618
+Oberröppisch	T	50.8333	12.0667	Thuringia	DE	616
+Obertraun	T	47.5574	13.6865	Oberösterreich	AT	616
+Oberpiesting	T	47.8759	16.0988	Niederösterreich	AT	612
+Oberzeiring	T	47.2500	14.4833	Steiermark	AT	611
+Oberkail	T	50.0333	6.6833	Rheinland-Pfalz	DE	609
+Obersulz	T	48.5000	16.6667	Niederösterreich	AT	601
+Oberschauersberg	T	48.1273	14.0100	Oberösterreich	AT	598
+Oberdorf	T	47.5596	7.3059	Grand Est	FR	595
+Oberweid	T	50.5904	10.0638	Thuringia	DE	590
+Oberlin	T	40.2415	-76.8147	Pennsylvania	US	588
+Oberahr	T	50.5000	7.8667	Rheinland-Pfalz	DE	587
+Obererbach	T	50.7247	7.6577	Rheinland-Pfalz	DE	583
+Oberpetersdorf	T	47.6155	16.3765	Burgenland	AT	581
+Oberweis	T	49.9667	6.4167	Rheinland-Pfalz	DE	578
+Obermillstatt	T	46.8139	13.6019	Kärnten	AT	576
+Oberaich	T	47.4000	15.2167	Steiermark	AT	575
+Oberwinterthur (Kreis 2) / Grüze	T	47.4983	8.7572	Zürich	CH	575
+Oberurff-Schiffelborn	T	51.0365	9.1625	Hessen	DE	572
+Oberletzen	T	47.5167	10.7000	Tyrolen	AT	561
+Oberroßbach	T	50.7941	8.2422	Hessen	DE	557
+Oberhittnau	T	47.3586	8.8237	Zürich	CH	551
+Obererbach	T	50.4500	7.9667	Rheinland-Pfalz	DE	550
+Oberlangenberg	T	47.6360	13.1887	Salzburg	AT	544
+Obersdorf	T	51.5209	11.3257	Sachsen-Anhalt	DE	544
+Oberentzen	T	47.9432	7.3760	Grand Est	FR	536
+Oberndorf	T	47.9506	13.8539	Oberösterreich	AT	535
+Oberdürnten	T	47.2794	8.8616	Zürich	CH	534
+Obernalb	T	48.7465	15.9392	Niederösterreich	AT	534
+Oberpöllnitz	T	50.7448	11.8804	Thuringia	DE	529
+Oberbrombach	T	49.7000	7.2667	Rheinland-Pfalz	DE	526
+Oberpuchenau	T	48.3221	14.2246	Oberösterreich	AT	526
+Ober-Höri	T	47.5040	8.4975	Zürich	CH	523
+Obersülzen	T	49.5683	8.2114	Rheinland-Pfalz	DE	520
+Oberbairing	T	48.3667	14.3000	Oberösterreich	AT	519
+Oberkrimml	T	47.2167	12.1667	Salzburg	AT	518
+Obedišće	T	45.6340	16.5482	Zagreb	HR	516
+Oberrieden	T	51.3090	9.9259	Hessen	DE	509
+Oberradlberg	T	48.2415	15.6680	Niederösterreich	AT	502
+Oberweg	T	47.1500	14.6333	Steiermark	AT	493
+Oberwiesen	T	49.7000	7.9667	Rheinland-Pfalz	DE	474
+Obergröningen	T	48.8945	9.9094	Baden-Württemberg	DE	459
+Obertilliach	T	46.7106	12.6144	Tyrolen	AT	452
+Oberdorf am Hochegg	T	46.9786	15.7217	Steiermark	AT	445
+Oberwambach	T	50.6667	7.6500	Rheinland-Pfalz	DE	445
+Oberarnbach	T	49.3833	7.5833	Rheinland-Pfalz	DE	440
+Obernhof	T	50.3167	7.8500	Rheinland-Pfalz	DE	438
+Oberwölz Stadt	T	47.2012	14.2832	Steiermark	AT	420
+Oberstadt	T	50.5553	10.5984	Thuringia	DE	417
+Oberbösa	T	51.2893	11.0170	Thuringia	DE	398
+Oberpierscheid	T	50.0667	6.3667	Rheinland-Pfalz	DE	385
+Obertiefenbach	T	50.2420	7.8897	Rheinland-Pfalz	DE	382
+Obernberg am Brenner	T	47.0167	11.4167	Tyrolen	AT	381
+Oberroßbach	T	50.6544	8.0397	Rheinland-Pfalz	DE	381
+Oberkirn	T	49.8833	7.3667	Rheinland-Pfalz	DE	364
+Oberehe-Stroheich	T	50.2833	6.7667	Rheinland-Pfalz	DE	358
+Oberdrauburg	T	46.7431	12.9703	Kärnten	AT	346
+Oberhambach	T	49.6833	7.1667	Rheinland-Pfalz	DE	300
+Oberöfflingen	T	50.0667	6.8667	Rheinland-Pfalz	DE	300
+Oberweiler-Tiefenbach	T	49.6000	7.6167	Rheinland-Pfalz	DE	298
+Oberbodnitz	T	50.8000	11.6667	Thuringia	DE	286
+Oberrettenbach	T	47.1500	15.8000	Steiermark	AT	276
+Ober Kostenz	T	49.9500	7.3500	Rheinland-Pfalz	DE	275
+Oberstaufenbach	T	49.5160	7.5099	Rheinland-Pfalz	DE	272
+Oberalben	T	49.5833	7.4000	Rheinland-Pfalz	DE	270
+Obersteinebach	T	50.5909	7.4984	Rheinland-Pfalz	DE	259
+Oberstreit	T	49.8000	7.7000	Rheinland-Pfalz	DE	257
+Oberndorf	T	49.7167	7.8167	Rheinland-Pfalz	DE	255
+Oberbachheim	T	50.2463	7.7480	Rheinland-Pfalz	DE	228
+Oberwallmenach	T	50.1667	7.8333	Rheinland-Pfalz	DE	208
+Oberscheidweiler	T	50.0833	6.9333	Rheinland-Pfalz	DE	204
+Oberoppurg	T	50.7000	11.6833	Thuringia	DE	201
+Oberreißen	T	51.0870	11.4129	Thuringia	DE	199
+Oberhofen am Irrsee	T	47.9500	13.3000	Oberösterreich	AT	193
+Oberwies	T	50.2886	7.7806	Rheinland-Pfalz	DE	188
+Oberelz	T	50.2667	7.0500	Rheinland-Pfalz	DE	176
+Oberfischbach	T	50.2491	7.9552	Rheinland-Pfalz	DE	176
+Oberhausen an der Appel	T	49.7167	7.8667	Rheinland-Pfalz	DE	171
+Obergeckler	T	49.9735	6.2920	Rheinland-Pfalz	DE	170
+Oberwörresbach	T	49.7833	7.3167	Rheinland-Pfalz	DE	163
+Oberstorcha	T	46.9667	15.8000	Steiermark	AT	152
+Oberweiler	T	50.0500	6.4500	Rheinland-Pfalz	DE	148
+Oberhosenbach	T	49.8167	7.3333	Rheinland-Pfalz	DE	144
+Obernau	T	50.6667	7.5667	Rheinland-Pfalz	DE	144
+Oberlascheid	T	50.2500	6.3000	Rheinland-Pfalz	DE	140
+Oberschlettenbach	T	49.1461	7.8719	Rheinland-Pfalz	DE	135
+Oberkurzheim	T	47.2333	14.5833	Steiermark	AT	107
+Oberstedem	T	49.9333	6.5167	Rheinland-Pfalz	DE	79
+Oberlauch	T	50.1667	6.4167	Rheinland-Pfalz	DE	67
+Obelobel	T	-8.2654	116.5491	West Nusa Tenggara	ID
+Oberau	T	47.5598	11.1392	Bayern	DE
+Oberdolling	T	48.8294	11.5933	Bayern	DE
+Obere Warnow	T	53.5243	11.8884	Mecklenburg-Vorpommern	DE
+Oberhaid	T	49.9325	10.8147	Bayern	DE
+Oberhausen	T	49.0969	8.0583	Rheinland-Pfalz	DE
+Oberhof	T	47.4487	8.0027	Aargau	CH
+Oberhünigen	T	46.8805	7.6570	Bern	CH
+Oberkulm	T	47.2991	8.1224	Aargau	CH
+Oberneisen	T	50.3255	8.0772	Rheinland-Pfalz	DE
+Oberweiler im Tal	T	49.5833	7.5500	Rheinland-Pfalz	DE
+Obesi	T	-9.7273	124.2760	East Nusa Tenggara	ID
+Ōbêh	T	34.3697	63.1764	Herat	AF
+Öbergsbäcken	a	61.2840	14.9003	Orsa kommun	SE
+Öbergsforsen	a	65.9494	23.4635	Nederkalix, Kalix kommun	SE
+Öbergstjärnen	s	61.9280	16.6758	Bjuråker, Hudiksvalls kommun	SE
+Öbergstjärnen	s	63.8973	18.9913	Bjurholm, Bjurholms kommun	SE
+Obeck	a	53.2976	9.3788	Niedersachsen	DE
+Obek	a	53.6318	10.4021	Schleswig-Holstein	DE
+Obekken	a	59.4378	10.0944	Tønsberg, Vestfold fylke	NO
+Obekken	a	60.5784	11.9245	Åsnes, Innlandet fylke	NO
+Obelaukis	a	56.2582	24.8085	Biržai, Panevėžys	LT
+Obelaukių I Tvenkinys	s	56.1952	24.8270	Biržai, Panevėžys	LT
+Obelaukių I Tvenkinys	s	56.1975	24.7947	Biržai, Panevėžys	LT
+Obelaukių II Tvenkinys	s	56.1974	24.8514	Biržai, Panevėžys	LT
+Obelinė	a	55.5487	24.2796	Panevėžys District Municipality, Panevėžys	LT
+Obelis	a	55.2699	23.9586	Kėdainiai, Kaunas	LT
+Obelis	a	55.5396	24.3995	Panevėžys District Municipality, Panevėžys	LT
+Obeliupė	a	55.3395	24.8154	Ukmergė, Vilnius	LT
+Obeliškių Tvenkinys	s	56.3254	22.0380	Mažeikiai, Telšiai	LT
+Obelių Ežeras	s	55.9387	25.7924	Rokiškis, Panevėžys	LT
+Obelteka	a	55.3182	24.7458	Ukmergė, Vilnius	LT
+Obeltis	a	54.5719	24.2961		LT
+Obelupis	a	54.6182	22.9710	Vilkaviškis District Municipality, Marijampolė	LT
+Obelynė	a	55.5965	22.7163	Kelmė, Šiauliai	LT
+Obelynės Ežeras	s	55.2920	25.6391	Moletai, Utena	LT
+Obelytė	a	54.3667	23.7500		LT
+Obelė	a	54.7882	24.5103	Kaišiadorys, Kaunas	LT
+Obelė	a	55.9088	23.5843	Pakruojis, Šiauliai	LT
+Obelė	a	55.9790	23.7571	Pakruojis, Šiauliai	LT
+Ober Bandsee	s	46.4701	9.5560	Region Viamala, Graubünden	CH
+Ober Cluner See	s	46.8601	9.7172	Region Prättigau / Davos, Graubünden	CH
+Ober Gerlossee	s	47.1592	12.1328	Politischer Bezirk Zell am See, Salzburg	AT
+Ober Hahnebalzer Teich	s	51.7833	10.3000	Niedersachsen	DE
+Ober Prätschsee	s	46.8009	9.6779	Region Plessur, Graubünden	CH
+Ober Schwarzsee	s	46.4183	9.4646	Region Viamala, Graubünden	CH
+Ober Surettasee	s	46.5378	9.3533	Region Viamala, Graubünden	CH
+Ober-Eider	s	54.3088	9.6742	Schleswig-Holstein	DE
+Ober-Mooser-Teich	s	50.4552	9.3592	Hessen	DE
+Ober-Rosenhofer Teich	s	48.5667	14.6740	Oberösterreich	AT
+Oberaar	a	46.5581	8.2797		CH
+Oberaarsee	s	46.5431	8.2575	Interlaken-Oberhasli District, Bern	CH
+Oberalpsee	s	46.6601	8.6631	Uri	CH
+Oberbach	a	50.0959	7.7123	Rheinland-Pfalz	DE
+Oberbach	a	50.3346	7.7620	Rheinland-Pfalz	DE
+Oberbach	a	50.6833	6.5667	Nordrhein-Westfalen	DE
+Oberbarkhauser Kanal	a	53.3713	9.0107	Niedersachsen	DE
+Oberbergbach	a	47.1000	11.2833	Tyrolen	AT
+Oberblegisee	s	46.9802	9.0132	Glarus	CH
+Oberbockhartsee	s	47.0817	13.0330	Salzburg	AT
+Oberdorfer Bach	a	46.9833	15.7500	Steiermark	AT
+Obere Argen	a	47.6545	9.7455	Baden-Württemberg	DE
+Obere Bommerweier	s	47.6183	9.1561	Thurgau	CH
+Obere Delvenau	a	53.4681	10.6388	Schleswig-Holstein	DE
+Obere Eiter	a	52.8402	9.0198	Niedersachsen	DE
+Obere Havel	a	53.2692	12.9962	Mecklenburg-Vorpommern	DE
+Obere Havel-Wasserstraße	a	52.8500	13.4000	Brandenburg	DE
+Obere Lee	a	52.4372	7.1338	Niedersachsen	DE
+Obere Milde	a	52.7026	11.3150	Sachsen-Anhalt	DE
+Obere Rothenmühlenau	a	53.9963	10.1584	Schleswig-Holstein	DE
+Obere Saaletalsperre	s	50.4675	11.6959	Thuringia	DE
+Obere Trave	a	53.8500	10.6500	Schleswig-Holstein	DE
+Obere Welse	a	53.1120	14.3552	Brandenburg	DE
+Obere Wittgeeste	a	53.5797	8.8333	Niedersachsen	DE
+Obere Wublitz	s	52.4634	12.9544	Brandenburg	DE
+Obere-Havel-Wasserstraße	a	53.2405	13.0486	Mecklenburg-Vorpommern	DE
+Obere-Untere Welse	a	53.1482	14.3620	Brandenburg	DE
+Obereiweggerbach	a	47.3167	14.3667	Steiermark	AT
+Oberer Alten Teich	s	51.1833	13.6500	Sachsen	DE
+Oberer Altteich	s	51.3298	14.3543	Sachsen	DE
+Oberer Ausgraben	s	54.1774	10.4477	Schleswig-Holstein	DE
+Oberer Bahnteich	s	51.4000	14.4667	Sachsen	DE
+Oberer Beetzsee	s	52.4993	12.6803	Brandenburg	DE
+Oberer Chatzensee	s	47.4339	8.4976	Bezirk Dielsdorf, Zürich	CH
+Oberer Fabrikweiher	s	47.1271	9.0615	Glarus	CH
+Oberer Geisalpsee	s	47.4227	10.3292	Bayern	DE
+Oberer Giglachsee	s	47.2833	13.6500	Steiermark	AT
+Oberer Grabenweiher	s	47.6909	10.0405	Tübingen Region, Baden-Württemberg	DE
+Oberer Grünhainer Teich	s	51.3500	14.4833	Sachsen	DE
+Oberer Herrnsee	s	49.7500	10.9167	Bayern	DE
+Oberer Inselsee	s	47.6400	10.2821	Bayern	DE
+Oberer Kaltenbachsee	s	47.2792	14.0653	Steiermark	AT
+Oberer Klaffersee	s	47.3000	13.8000	Steiermark	AT
+Oberer Kleineisersee	s	47.1500	12.6667	Salzburg	AT
+Oberer Landgraben	a	51.5500	14.1500		DE
+Oberer Landschitzsee	s	47.2667	13.8500	Salzburg	AT
+Oberer Landwiersee	s	47.2667	13.7167	Salzburg	AT
+Oberer Libnower Mühlbach	a	53.9114	13.7776	Mecklenburg-Vorpommern	DE
+Oberer Markweiher	s	49.2667	12.1500	Bayern	DE
+Oberer Metzenweiher	s	50.5667	9.8000	Hessen	DE
+Oberer Miltensee	s	53.1381	13.3278	Brandenburg	DE
+Oberer Muldenteich	s	50.3833	12.4000	Sachsen	DE
+Oberer Murgsee	s	47.0393	9.1544	Wahlkreis Sarganserland, Saint Gallen	CH
+Oberer Märetschisee	s	46.2554	7.6505	Leuk District, Valais	CH
+Oberer Mühlteich	s	50.4500	12.1500	Sachsen	DE
+Oberer Nassenwieser Teich	s	51.8000	10.3833	Niedersachsen	DE
+Oberer Neuteich	s	51.3500	14.2833	Sachsen	DE
+Oberer Rotgüldensee	s	47.0833	13.4000	Salzburg	AT
+Oberer Runditzteich	s	51.4500	13.0333	Sachsen	DE
+Oberer Schlossweiher	s	47.7167	9.9000	Baden-Württemberg	DE
+Oberer Schwarzhorn See	s	47.0593	13.2782	Politischer Bezirk Spittal an der Drau, Kärnten	AT
+Oberer Schwarzsee	s	47.1057	13.3539	Politischer Bezirk Tamsweg, Salzburg	AT
+Oberer Schönalmsee	s	47.2333	13.6000	Salzburg	AT
+Oberer See	s	47.6667	9.7667	Baden-Württemberg	DE
+Oberer See	s	48.6827	9.0133	Regierungsbezirk Stuttgart, Baden-Württemberg	DE
+Oberer Seifenteich	s	50.3532	11.6178	Bayern	DE
+Oberer Semsenteich	s	51.3667	14.3500	Sachsen	DE
+Oberer Sonntagkarsee	s	47.3000	13.8333	Steiermark	AT
+Oberer Spiegeltaler Teich	s	51.8500	10.3500	Niedersachsen	DE
+Oberer Spinnsee	s	47.0667	10.5333	Tyrolen	AT
+Oberer Stinkersee	s	47.8142	16.7933	Burgenland	AT
+Oberer Stockshagenbach	a	52.7214	7.8767	Niedersachsen	DE
+Oberer Talweiher	s	47.4512	7.9293	Bezirk Sissach, Basel-Landschaft	CH
+Oberer Teich	s	51.3652	14.3395	Sachsen	DE
+Oberer Tännelbach	a	47.7819	12.1002	Bayern	DE
+Oberer Wald-Teich	s	51.1426	13.7173	Sachsen	DE
+Oberer Weiher	s	47.8512	9.8559	Baden-Württemberg	DE
+Oberer Weißenbachgraben	a	47.6500	14.1333	Oberösterreich	AT
+Oberer Zwenberger See	s	46.9557	13.3107	Politischer Bezirk Spittal an der Drau, Kärnten	AT
+Oberer Zwieflersee	s	47.2467	14.0450	Steiermark	AT
+Oberes Moos	s	47.4879	9.1929	Wahlkreis Wil, Saint Gallen	CH
+Oberes Weier	s	47.4879	9.1929	Saint Gallen	CH
+Obergrund Ache	a	47.3833	12.3000	Tyrolen	AT
+Oberhammelwarder Tief	a	53.2565	8.4625	Niedersachsen	DE
+Oberhauserbach	a	47.4167	13.7333	Steiermark	AT
+Oberhausgraben	a	47.3833	13.7500	Steiermark	AT
+Oberhofteich	s	48.8069	15.6944	Niederösterreich	AT
+Oberhoresee	s	46.5036	7.8732	Interlaken-Oberhasli District, Bern	CH
+Oberhüttenbach	a	47.2833	13.6000	Salzburg	AT
+Oberhüttensee	s	47.2833	13.6000	Salzburg	AT
+Oberkastavensee	s	53.2075	13.2214	Brandenburg	DE
+Oberlabillbach	a	46.9167	15.6333	Steiermark	AT
+Oberlandtief	a	53.1220	7.2501	Niedersachsen	DE
+Oberlanger Schloot	a	52.8752	7.1158	Niedersachsen	DE
+Oberlüßbach	a	48.8721	15.3033	Niederösterreich	AT
+Obernachkanal	a	47.5707	11.3071	Bayern	DE
+Obernau	a	50.9000	8.1000	Nordrhein-Westfalen	DE
+Obernaustausee	s	50.9161	8.1456	Nordrhein-Westfalen	DE
+Obernberger See	s	46.9833	11.4000	Tyrolen	AT
+Oberpfuhl See	s	53.2143	13.3200	Brandenburg	DE
+Oberrieder Bach	a	51.3123	9.9270	Hessen	DE
+Obers Sulsseewli	s	46.6120	7.8491	Interlaken-Oberhasli District, Bern	CH
+Oberschöcklbach	a	47.1333	15.4833	Steiermark	AT
+Obersee	s	46.7846	9.6816	Region Plessur, Graubünden	CH
+Obersee	s	46.7857	8.5985	Uri	CH
+Obersee	s	46.7945	8.5748	Uri	CH
+Obersee	s	46.7957	8.5760	Uri	CH
+Obersee	s	46.7970	8.5766	Uri	CH
+Obersee	s	46.8687	9.0268	Glarus	CH
+Obersee	s	46.8912	12.2059	Sydtyrolen	IT
+Obersee	s	46.8931	12.2064	Tyrolen	AT
+Obersee	s	47.0869	9.0138	Glarus	CH
+Obersee	s	47.2109	8.8630	Saint Gallen	CH
+Obersee	s	47.3500	13.6000	Steiermark	AT
+Obersee	s	47.3500	13.8167	Steiermark	AT
+Obersee	s	47.5160	12.9881	Bayern	DE
+Obersee	s	47.5620	10.6778	Bayern	DE
+Obersee	s	47.5833	9.4667		AT
+Obersee	s	47.8000	15.0667	Niederösterreich	AT
+Obersee	s	47.8003	9.8802	Baden-Württemberg	DE
+Obersee	s	51.4333	14.4500	Sachsen	DE
+Obersee	s	52.5486	13.4893	State of Berlin	DE
+Obersee	s	52.7602	13.5525	Brandenburg	DE
+Obersee	s	53.1448	14.3746	Brandenburg	DE
+Oberseitsee	s	46.9422	12.2764	Tyrolen	AT
+Oberst See	s	47.0453	9.5747	Region Landquart, Graubünden	CH
+Oberstattbach	a	47.1667	12.8167	Salzburg	AT
+Oberstockensee	s	46.6872	7.5206	Frutigen-Niedersimmental District, Bern	CH
+Oberstputten	s	60.1982	10.7788	Nannestad, Akershus fylke	NO
+Obersts Seewji	s	46.5306	8.2671	Goms District, Valais	CH
+Obersulzbach	a	47.2333	12.2500	Salzburg	AT
+Obertalbach	a	47.3833	13.6833	Steiermark	AT
+Oberteich	s	51.3500	14.6667	Sachsen	DE
+Oberteich	s	51.4084	14.7903	Sachsen	DE
+Oberteich	s	51.7667	14.0167	Brandenburg	DE
+Oberteich	s	51.8167	14.4833	Brandenburg	DE
+Oberteich	s	51.8387	14.4124	Brandenburg	DE
+Oberteich	s	52.9833	10.6444	Niedersachsen	DE
+Oberteich	s	53.8459	10.9299	Mecklenburg-Vorpommern	DE
+Oberteich	s	54.1592	10.7297	Schleswig-Holstein	DE
+Oberteisendorfer Ache	a	47.8535	12.8117	Bayern	DE
+Oberthalbach	a	47.4167	10.4167	Bayern	DE
+Obertrumer See	s	47.9667	13.1000	Salzburg	AT
+Oberuckersee	s	53.1870	13.8632	Brandenburg	DE
+Oberuckerseegraben	a	53.1933	13.8539	Brandenburg	DE
+Oberwarnow	a	54.0833	12.1500	Mecklenburg-Vorpommern	DE
+Oberweier Bach	a	48.3780	7.8924	Baden-Württemberg	DE
+Oberweiher	s	48.7184	11.6749	Bayern	DE
+Oberwinterbach	a	49.7000	10.6667	Bayern	DE
+Obesta	a	51.6025	34.0413	Sumy oblast	UA
+Obeļovas Ezers	s	56.9031	27.5767	Baltinavas novads, Balvi Municipality	LV
+Obėlių Ežeras	s	55.3122	24.7264	Ukmergė, Vilnius	LT
+Lilla Oberöd	o	56.1112	13.6843	Matteröd, Hässleholms kommun	SE
+Oberga	o	57.9968	14.8218	Linderås, Tranås kommun	SE
+Stora Oberöd	o	56.1177	13.6777	Matteröd, Hässleholms kommun	SE
+Öberg	o	58.2205	11.8283	Myckleby, Orust kommun	SE
+Öberg	o	65.4648	18.4189	Malå kommun	SE
+Öberga	o	58.7869	16.9631	Helgona, Nyköpings kommun	SE
+Öberga	o	65.4414	20.4062	Piteå kommun	SE
+Öberget	o	65.5146	18.2692	Sorsele kommun	SE
+Öberget	o	66.0453	17.8520	Arjeplog, Arjeplogs kommun	SE
+Öbergs	o	58.1327	13.2875	Floby, Falköpings kommun	SE
+Öbergs	o	60.4375	15.8996	Stora Skedvi, Säters kommun	SE
+Öbergs	o	60.6463	16.9827	Valbo, Gävle kommun	SE
+Öbergs	o	61.4155	15.7531	Ovanåker, Ovanåkers kommun	SE
+Öbergs soldattorp	o	61.7458	16.1203	Järvsö, Ljusdals kommun	SE
+Öbergsbodarna	o	62.9196	16.2997	Hällesjö, Bräcke kommun	SE
+Öbergstorpet	o	63.3927	19.1246	Grundsunda, Örnsköldsviks kommun	SE
+Øbening	o	55.0974	9.2387	Aabenraa Kommune, Syddanmark	DK
+Norra Öberg hamn	v	58.4406	11.2357	Askum, Sotenäs kommun	SE
+Södra Öberg hamn	v	58.4341	11.2354	Askum, Sotenäs kommun	SE
+Öberg sand	v	58.4432	11.2396	Askum, Sotenäs kommun	SE
+Öbergsviken	v	59.8097	19.1224	Björkö-Arholma, Norrtälje kommun	SE

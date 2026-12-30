@@ -1,0 +1,856 @@
+Solberg	T	63.7890	17.6284	Örnsköldsviks kommun	SE
+Solberga	T	57.7335	14.7541	Nässjö kommun	SE
+Solbiate Olona	T	45.6503	8.8820	Lombardiet	IT	5380
+Solbjerg	T	56.0427	10.0863	Mittjylland	DK	4832
+Solbiate Arno	T	45.7196	8.8137	Lombardiet	IT	3016
+Solbiate	T	45.7897	8.9331	Lombardiet	IT	1673
+Norra Solbergstjärnen	s	59.9176	13.7128	Norra Råda, Hagfors kommun	SE
+Solbackabäcken	a	59.5367	14.9680	Nora kommun	SE
+Solbaijávri	s	67.3159	20.1696	Gällivare kommun	SE
+Solbergagölen	s	57.5340	16.4348	Hjorted, Västerviks kommun	SE
+Solbergasjön	s	57.7634	15.2562	Västra Ryd, Ydre kommun	SE
+Solbergasjön	s	57.8482	13.1491	Fänneslunda, Ulricehamns kommun	SE
+Solbergasjön	s	58.9521	17.3004	Torsåker, Gnesta kommun	SE
+Solbergasjön	s	58.9754	15.9638	Västra Vingåker, Vingåkers kommun	SE
+Solbergasjön	s	59.4952	18.3665	Österåker, Österåkers kommun	SE
+Solbergatjärnen	s	59.2119	14.4474	Nysund, Degerfors kommun	SE
+Solbergatjärnen	s	60.6872	15.1972	Ål, Leksands kommun	SE
+Solbergaån	a	59.0976	16.9635	Gryt, Gnesta kommun	SE
+Solbergsbäcken	a	58.3083	11.9206	Forshälla, Uddevalla kommun	SE
+Solbergsbäcken	a	63.0645	14.7532	Brunflo, Östersunds kommun	SE
+Solbergsselet	a	63.7878	17.8252	Anundsjö, Örnsköldsviks kommun	SE
+Solbergstjärnarna	s	60.1271	14.4308	Säfsnäs, Ludvika kommun	SE
+Solbergsvattnet	s	63.4963	15.4164	Hammerdal, Strömsunds kommun	SE
+Solbergsån	a	57.9632	12.0807	Romelanda, Kungälvs kommun	SE
+Solbergsån	a	63.7438	17.6806	Anundsjö, Örnsköldsviks kommun	SE
+Solbodbäcken	a	60.9376	14.0309	Mora kommun	SE
+Solbäcken	a	61.5325	15.4517	Voxna, Ovanåkers kommun	SE
+Solbäcken	a	66.6696	21.1564	Gällivare kommun	SE
+Södra Solbergstjärnen	s	59.9130	13.7180	Sunnemo, Hagfors kommun	SE
+Nedre Solbjørvatnet	s	62.7996	8.0250	Molde, Møre og Romsdal	NO
+Solbakkelva	a	69.9534	23.0776	Alta, Finnmark fylke	NO
+Solbarmtjønn	s	58.3928	6.9278	Kvinesdal, Agder fylke	NO
+Solbekken	a	63.8095	10.9062	Inderøy, Trøndelag fylke	NO
+Solberg Ån	a	60.0785	24.1812	Nyland	FI
+Solbergbekken	a	59.2923	9.3892	Skien, Telemark fylke	NO
+Solbergbekken	a	59.6256	10.6739	Vestby, Akershus fylke	NO
+Solbergbekken	a	59.6491	10.9799	Indre Østfold, Østfold fylke	NO
+Solbergdammen	s	59.1487	10.0060	Larvik, Vestfold fylke	NO
+Solbergdammen	s	59.5449	10.3699	Drammen, Buskerud	NO
+Solbergelva	a	59.3166	9.9668	Larvik, Vestfold fylke	NO
+Solbergelva	a	59.7867	10.0755	Drammen, Buskerud	NO
+Solbergelva	a	69.1647	17.8658	Senja, Troms fylke	NO
+Solbergkulpen	s	59.7385	10.8973	Nordre Follo, Akershus fylke	NO
+Solbergsetertjern	s	60.1264	10.0157	Ringerike, Buskerud	NO
+Solbergtjern	s	60.0894	10.0808	Ringerike, Buskerud	NO
+Solbergtjernet	s	59.4862	10.9950	Våler, Østfold fylke	NO
+Solbergtjørn	s	59.6059	9.1800	Notodden, Telemark fylke	NO
+Solbergtjørnane	s	58.6538	8.4621	Åmli, Agder fylke	NO
+Solbergvann	s	58.4629	8.7354	Arendal, Agder fylke	NO
+Solbergvannet	s	59.8012	10.0284	Drammen, Buskerud	NO
+Solbergvatn	s	59.8996	10.8665	Oslo	NO
+Solbergvatnet	s	58.6544	5.8193	Time, Rogaland fylke	NO
+Solbergvatnet	s	58.7964	8.8859	Vegårshei, Agder fylke	NO
+Solbergvatnet	s	59.3334	9.9965	Larvik, Vestfold fylke	NO
+Solbergvatnet	s	69.1787	17.8551	Senja, Troms fylke	NO
+Solbjerg Sø	s	56.0536	10.0674	Mittjylland	DK
+Solbjørgagrovi	a	60.8633	6.7904	Aurland, Vestland fylke	NO
+Solbjørgsvatnet	s	58.3901	6.9882	Kvinesdal, Agder fylke	NO
+Solbjørgsvatnet,stora	s	60.1907	6.2163	Ullensvang, Vestland fylke	NO
+Solbjørgsvatnet,vesla	s	60.1972	6.2090	Ullensvang, Vestland fylke	NO
+Solbjørgvatnet	s	60.3054	6.7254	Ullensvang, Vestland fylke	NO
+Solbjørnvatnet	s	68.0026	13.1451	Flakstad, Nordland fylke	NO
+Solbjørstjønn	s	58.3097	6.8972	Kvinesdal, Agder fylke	NO
+Solbjørstjørn	s	58.3311	6.5437	Lund, Rogaland fylke	NO
+Solbjørstjørnane	s	58.3465	7.4116	Lyngdal, Agder fylke	NO
+Solbjørtjønna	s	59.4758	9.1400	Midt-Telemark, Telemark fylke	NO
+Solbjørvatna	s	62.8023	8.0205	Molde, Møre og Romsdal	NO
+Solbjørvatnet	s	59.4630	9.1536	Midt-Telemark, Telemark fylke	NO
+Solbottj.	s	59.1021	9.8781	Larvik, Vestfold fylke	NO
+Solbottjernet	s	59.7396	10.9276	Nordre Follo, Akershus fylke	NO
+Solbutjernane	s	58.6890	8.8587	Tvedestrand, Agder fylke	NO
+Sølbekken	a	62.7958	10.9326	Midtre Gauldal, Trøndelag fylke	NO
+Sølbæk	a	55.1807	8.8219	Syddanmark	DK
+Lilla Solberga	o	56.8717	16.7275	Köping, Borgholms kommun	SE
+Lilla Solberga	o	58.0336	13.2627	Eriksberg, Herrljunga kommun	SE
+Lilla Solberga	o	58.3168	14.1407	Korsberga, Hjo kommun	SE
+Lilla Solberga	o	59.1157	16.7175	Lilla Malma, Flens kommun	SE
+Lilla Solbjärge	o	57.3576	18.2724	Fröjel, Gotland kommun	SE
+Nedre Solberg	o	58.9427	11.3260	Skee, Strömstads kommun	SE
+Norra Solberg	o	58.6151	11.4258	Kville, Tanums kommun	SE
+Norra Solberga	o	57.7221	14.8443	Norra Solberga, Nässjö kommun	SE
+Solbacka	o	55.4360	13.3115	Anderslöv, Trelleborgs kommun	SE
+Solbacka	o	55.5220	13.9839	Ullstorp, Tomelilla kommun	SE
+Solbacka	o	55.9921	12.7682	Helsingborg kommun	SE
+Solbacka	o	55.9964	14.0592	Vä, Kristianstads kommun	SE
+Solbacka	o	56.0611	13.1091	Stenestad, Svalövs kommun	SE
+Solbacka	o	56.1909	15.0214	Åryd, Karlshamns kommun	SE
+Solbacka	o	56.2161	13.5582	Hörja, Hässleholms kommun	SE
+Solbacka	o	56.3801	15.1162	Backaryd, Ronneby kommun	SE
+Solbacka	o	56.4062	13.9348	Osby kommun	SE
+Solbacka	o	56.4703	15.4722	Eringsboda, Ronneby kommun	SE
+Solbacka	o	56.5676	15.4607	Långasjö, Emmaboda kommun	SE
+Solbacka	o	56.5682	13.5332	Hinneryd, Markaryds kommun	SE
+Solbacka	o	56.7192	13.9580	Södra Ljunga, Ljungby kommun	SE
+Solbacka	o	56.7767	16.0535	Kristvalla, Nybro kommun	SE
+Solbacka	o	56.7947	16.2541	Åby, Kalmar kommun	SE
+Solbacka	o	56.8121	13.7116	Angelstad, Ljungby kommun	SE
+Solbacka	o	56.9941	13.7637	Bolmsö, Ljungby kommun	SE
+Solbacka	o	57.0049	14.6677	Ör, Växjö kommun	SE
+Solbacka	o	57.0780	13.7013	Ås, Gislaveds kommun	SE
+Solbacka	o	57.0833	14.7048	Berg, Växjö kommun	SE
+Solbacka	o	57.2773	16.2434	Döderhult, Oskarshamns kommun	SE
+Solbacka	o	57.3573	15.8574	Mörlunda, Hultsfreds kommun	SE
+Solbacka	o	57.4166	13.7500	Åsenhöga, Gnosjö kommun	SE
+Solbacka	o	57.4758	16.2663	Kristdala, Oskarshamns kommun	SE
+Solbacka	o	57.4919	12.6022	Berghem, Marks kommun	SE
+Solbacka	o	57.5557	14.9211	Björkö, Vetlanda kommun	SE
+Solbacka	o	57.5846	14.8091	Nässjö kommun	SE
+Solbacka	o	57.6063	14.6825	Nässjö kommun	SE
+Solbacka	o	57.6585	16.1797	Hjorted, Västerviks kommun	SE
+Solbacka	o	57.6914	15.6264	Rumskulla, Vimmerby kommun	SE
+Solbacka	o	57.7413	14.5508	Barkeryd, Nässjö kommun	SE
+Solbacka	o	57.7904	16.4420	Törnsfall, Västerviks kommun	SE
+Solbacka	o	57.8061	13.3970	Ulricehamn, Ulricehamns kommun	SE
+Solbacka	o	57.8092	14.4445	Svarttorp, Jönköpings kommun	SE
+Solbacka	o	57.8306	15.1025	Västra Ryd, Ydre kommun	SE
+Solbacka	o	57.8892	15.3315	Norra Vi, Ydre kommun	SE
+Solbacka	o	57.9002	15.8266	Horn, Kinda kommun	SE
+Solbacka	o	57.9037	14.8254	Frinnaryd, Aneby kommun	SE
+Solbacka	o	57.9200	14.7447	Lommaryd, Aneby kommun	SE
+Solbacka	o	57.9395	16.2594	Odensvi, Västerviks kommun	SE
+Solbacka	o	57.9494	14.6644	Vireda, Aneby kommun	SE
+Solbacka	o	57.9597	14.4122	Ölmstad, Jönköpings kommun	SE
+Solbacka	o	57.9887	15.6087	Kisa, Kinda kommun	SE
+Solbacka	o	58.0616	16.6168	Östra Ed, Valdemarsviks kommun	SE
+Solbacka	o	58.1008	13.5289	Kinneved, Falköpings kommun	SE
+Solbacka	o	58.1138	14.8356	Trehörna, Ödeshögs kommun	SE
+Solbacka	o	58.1468	16.7297	Gryt, Valdemarsviks kommun	SE
+Solbacka	o	58.1520	16.4836	Tryserum, Valdemarsviks kommun	SE
+Solbacka	o	58.1820	15.0197	Ekeby, Boxholms kommun	SE
+Solbacka	o	58.2012	16.7778	Gryt, Valdemarsviks kommun	SE
+Solbacka	o	58.2213	16.2597	Hannäs, Åtvidabergs kommun	SE
+Solbacka	o	58.2363	16.2409	Yxnerum, Åtvidabergs kommun	SE
+Solbacka	o	58.2467	16.5343	Ringarum, Valdemarsviks kommun	SE
+Solbacka	o	58.2502	15.0658	Ekeby, Boxholms kommun	SE
+Solbacka	o	58.2889	14.2667	Hjo kommun	SE
+Solbacka	o	58.2929	14.7894	Rök, Ödeshögs kommun	SE
+Solbacka	o	58.2994	16.8511	Sankt Anna, Söderköpings kommun	SE
+Solbacka	o	58.3386	16.2476	Östra Ryd, Söderköpings kommun	SE
+Solbacka	o	58.3440	14.2916	Grevbäck, Hjo kommun	SE
+Solbacka	o	58.3859	15.0587	Skänninge, Mjölby kommun	SE
+Solbacka	o	58.3932	15.5022	Kärna, Linköpings kommun	SE
+Solbacka	o	58.3991	16.2047	Östra Ryd, Söderköpings kommun	SE
+Solbacka	o	58.4025	14.9761	Bjälbo, Mjölby kommun	SE
+Solbacka	o	58.4235	15.8781	Askeby, Linköpings kommun	SE
+Solbacka	o	58.4253	12.9308	Gillstad, Lidköpings kommun	SE
+Solbacka	o	58.4458	13.3870	Hangelösa, Götene kommun	SE
+Solbacka	o	58.4684	15.8598	Törnevalla, Linköpings kommun	SE
+Solbacka	o	58.4797	16.0468	Skärkind, Norrköpings kommun	SE
+Solbacka	o	58.4826	15.9061	Gistad, Linköpings kommun	SE
+Solbacka	o	58.4870	15.8549	Östra Skrukeby, Linköpings kommun	SE
+Solbacka	o	58.5195	16.1406	Västra Husby, Söderköpings kommun	SE
+Solbacka	o	58.5541	14.0586	Götlunda, Skövde kommun	SE
+Solbacka	o	58.5573	15.7516	Vånga, Norrköpings kommun	SE
+Solbacka	o	58.5736	12.0588	Färgelanda kommun	SE
+Solbacka	o	58.5742	16.5041	Östra Stenby, Norrköpings kommun	SE
+Solbacka	o	58.6042	13.9514	Sveneby, Töreboda kommun	SE
+Solbacka	o	58.6079	14.9856	Västra Ny, Motala kommun	SE
+Solbacka	o	58.6346	14.9584	Västra Ny, Motala kommun	SE
+Solbacka	o	58.6709	12.0814	Högsäter, Färgelanda kommun	SE
+Solbacka	o	58.7314	15.5644	Hällestad, Finspångs kommun	SE
+Solbacka	o	58.7859	15.2944	Godegård, Motala kommun	SE
+Solbacka	o	58.8155	15.5793	Hällestad, Finspångs kommun	SE
+Solbacka	o	58.8796	16.8621	Råby-Rönö, Nyköpings kommun	SE
+Solbacka	o	58.9026	15.6947	Regna, Finspångs kommun	SE
+Solbacka	o	58.9197	17.0965	Ludgo, Nyköpings kommun	SE
+Solbacka	o	58.9230	15.4884	Bo, Hallsbergs kommun	SE
+Solbacka	o	58.9693	16.1814	Stora Malm, Katrineholms kommun	SE
+Solbacka	o	58.9937	16.8386	Årdala, Flens kommun	SE
+Solbacka	o	59.0171	16.4107	Sköldinge, Katrineholms kommun	SE
+Solbacka	o	59.0533	15.7971	Västra Vingåker, Vingåkers kommun	SE
+Solbacka	o	59.0915	16.0277	Österåker, Vingåkers kommun	SE
+Solbacka	o	59.1089	12.1727	Ärtemark, Bengtsfors kommun	SE
+Solbacka	o	59.1090	16.9393	Gryt, Gnesta kommun	SE
+Solbacka	o	59.1323	17.5472	Tveta, Södertälje kommun	SE
+Solbacka	o	59.1940	17.6752	Östertälje, Södertälje kommun	SE
+Solbacka	o	59.2532	15.3818	Örebro kommun	SE
+Solbacka	o	59.2641	16.7702	Ärla, Eskilstuna kommun	SE
+Solbacka	o	59.2869	12.0284	Blomskog, Årjängs kommun	SE
+Solbacka	o	59.2963	16.5170	Stenkvista, Eskilstuna kommun	SE
+Solbacka	o	59.3362	15.5382	Lillkyrka, Örebro kommun	SE
+Solbacka	o	59.3741	15.8226	Arboga kommun	SE
+Solbacka	o	59.3886	18.3304	Östra Ryd, Vaxholms kommun	SE
+Solbacka	o	59.4297	13.8117	Väse, Karlstads kommun	SE
+Solbacka	o	59.4342	17.7830	Järfälla kommun	SE
+Solbacka	o	59.4493	15.5879	Fellingsbro, Lindesbergs kommun	SE
+Solbacka	o	59.4606	18.5690	Ljusterö, Österåkers kommun	SE
+Solbacka	o	59.4714	15.5691	Fellingsbro, Lindesbergs kommun	SE
+Solbacka	o	59.4738	13.7168	Östra Fågelvik, Karlstads kommun	SE
+Solbacka	o	59.5013	12.6908	Stavnäs, Arvika kommun	SE
+Solbacka	o	59.5167	13.0869	Frykerud, Kils kommun	SE
+Solbacka	o	59.5325	13.1536	Frykerud, Kils kommun	SE
+Solbacka	o	59.5340	12.4864	Glava, Arvika kommun	SE
+Solbacka	o	59.5364	14.6384	Nora kommun	SE
+Solbacka	o	59.5439	18.2545	Össeby-Garn, Vallentuna kommun	SE
+Solbacka	o	59.5517	11.7445	Töcksmark, Årjängs kommun	SE
+Solbacka	o	59.5611	15.8438	Kolsva, Köpings kommun	SE
+Solbacka	o	59.5612	11.8287	Töcksmark, Årjängs kommun	SE
+Solbacka	o	59.5864	17.6650	Håbo-Tibble, Upplands-Bro kommun	SE
+Solbacka	o	59.6251	17.6374	Håtuna, Upplands-Bro kommun	SE
+Solbacka	o	59.6263	18.6819	Länna, Norrtälje kommun	SE
+Solbacka	o	59.6301	16.5022	Västerås kommun	SE
+Solbacka	o	59.6467	14.4812	Grythyttan, Hällefors kommun	SE
+Solbacka	o	59.6886	13.4440	Övre Ullerud, Forshaga kommun	SE
+Solbacka	o	59.6985	15.8319	Gunnilbo, Skinnskattebergs kommun	SE
+Solbacka	o	59.6985	18.5410	Husby-Sjuhundra, Norrtälje kommun	SE
+Solbacka	o	59.7019	18.0776	Skepptuna, Sigtuna kommun	SE
+Solbacka	o	59.7053	14.7666	Hjulsjö, Hällefors kommun	SE
+Solbacka	o	59.7547	17.4615	Balingsta, Uppsala kommun	SE
+Solbacka	o	59.7585	13.2490	Östra Ämtervik, Sunne kommun	SE
+Solbacka	o	59.7768	18.7324	Estuna, Norrtälje kommun	SE
+Solbacka	o	59.7859	17.1579	Nysätra, Enköpings kommun	SE
+Solbacka	o	59.8304	13.1578	Sunne kommun	SE
+Solbacka	o	59.8874	12.1719	Köla, Eda kommun	SE
+Solbacka	o	59.9133	18.2244	Knutby, Uppsala kommun	SE
+Solbacka	o	59.9563	18.1367	Faringe, Uppsala kommun	SE
+Solbacka	o	60.0008	12.3900	Eda kommun	SE
+Solbacka	o	60.1497	16.9521	Nora, Heby kommun	SE
+Solbacka	o	60.1780	14.4385	Säfsnäs, Ludvika kommun	SE
+Solbacka	o	60.2103	16.2631	Folkärna, Avesta kommun	SE
+Solbacka	o	60.3228	13.0058	Vitsand, Torsby kommun	SE
+Solbacka	o	60.4082	15.8507	Stora Skedvi, Säters kommun	SE
+Solbacka	o	60.4611	16.0794	Husby, Hedemora kommun	SE
+Solbacka	o	60.5282	15.3171	Stora Tuna, Borlänge kommun	SE
+Solbacka	o	60.6119	15.7552	Stora Kopparberg, Falu kommun	SE
+Solbacka	o	60.6162	16.9403	Valbo, Gävle kommun	SE
+Solbacka	o	61.1000	16.7066	Skog, Söderhamns kommun	SE
+Solbacka	o	61.2648	17.1424	Söderala, Söderhamns kommun	SE
+Solbacka	o	61.2975	16.5492	Segersta, Bollnäs kommun	SE
+Solbacka	o	61.3246	15.8651	Alfta, Ovanåkers kommun	SE
+Solbacka	o	61.3417	16.6133	Rengsjö, Bollnäs kommun	SE
+Solbacka	o	61.6493	15.7798	Järvsö, Ljusdals kommun	SE
+Solbacka	o	61.7624	15.8109	Färila, Ljusdals kommun	SE
+Solbacka	o	61.7952	15.7910	Färila, Ljusdals kommun	SE
+Solbacka	o	62.0304	15.9083	Ljusdal, Ljusdals kommun	SE
+Solbacka	o	62.5060	17.3615	Timrå kommun	SE
+Solbacka	o	63.0527	17.7160	Torsåker, Kramfors kommun	SE
+Solbacka	o	63.1349	18.2205	Vibyggerå, Kramfors kommun	SE
+Solbacka	o	63.3900	13.8358	Alsen, Krokoms kommun	SE
+Solbacka	o	64.4925	21.3763	Lövånger, Skellefteå kommun	SE
+Solbacka	o	65.7262	17.6317	Arjeplog, Arjeplogs kommun	SE
+Solbacka	o	65.8262	20.3299	Älvsby, Älvsbyns kommun	SE
+Solbacka	o	65.8624	22.6782	Töre, Kalix kommun	SE
+Solbacka	o	65.8880	22.9701	Nederkalix, Kalix kommun	SE
+Solbacken	o	55.4407	13.8116	Ystad, Ystads kommun	SE
+Solbacken	o	55.4953	14.1942	Vallby, Simrishamns kommun	SE
+Solbacken	o	55.5675	13.0940	Malmö kommun	SE
+Solbacken	o	55.5872	12.9776	Malmö kommun	SE
+Solbacken	o	55.6141	13.9767	Tranås, Tomelilla kommun	SE
+Solbacken	o	55.6325	13.1704	Tottarp, Staffanstorps kommun	SE
+Solbacken	o	55.7065	14.0010	Eljaröd, Tomelilla kommun	SE
+Solbacken	o	55.7176	13.5363	Harlösa, Eslövs kommun	SE
+Solbacken	o	55.7382	14.0010	Brösarp, Tomelilla kommun	SE
+Solbacken	o	56.0058	13.2838	Röstånga, Svalövs kommun	SE
+Solbacken	o	56.2027	13.5965	Hörja, Hässleholms kommun	SE
+Solbacken	o	56.2200	14.1642	Hjärsås, Östra Göinge kommun	SE
+Solbacken	o	56.2306	15.9133	Jämjö, Karlskrona kommun	SE
+Solbacken	o	56.2471	15.9642	Kristianopel, Karlskrona kommun	SE
+Solbacken	o	56.2514	13.5203	Röke, Hässleholms kommun	SE
+Solbacken	o	56.4795	13.6185	Markaryd, Markaryds kommun	SE
+Solbacken	o	56.4903	15.2213	Älmeboda, Tingsryds kommun	SE
+Solbacken	o	56.5296	14.8308	Urshult, Tingsryds kommun	SE
+Solbacken	o	56.6021	14.9795	Väckelsång, Tingsryds kommun	SE
+Solbacken	o	56.6187	14.1271	Pjätteryd, Älmhults kommun	SE
+Solbacken	o	56.6271	15.9733	Mortorp, Kalmar kommun	SE
+Solbacken	o	56.6819	13.8390	Hamneda, Ljungby kommun	SE
+Solbacken	o	56.7004	14.6400	Skatelöv, Alvesta kommun	SE
+Solbacken	o	56.7134	12.9319	Övraby, Halmstads kommun	SE
+Solbacken	o	56.7343	13.8643	Hamneda, Ljungby kommun	SE
+Solbacken	o	56.7951	14.1004	Ryssby, Ljungby kommun	SE
+Solbacken	o	56.8048	13.3456	Lidhult, Ljungby kommun	SE
+Solbacken	o	56.8126	16.0028	Kristvalla, Nybro kommun	SE
+Solbacken	o	56.8309	13.7589	Angelstad, Ljungby kommun	SE
+Solbacken	o	56.8950	13.3280	Femsjö, Hylte kommun	SE
+Solbacken	o	56.9185	13.8479	Berga, Ljungby kommun	SE
+Solbacken	o	56.9329	16.8773	Löt, Borgholms kommun	SE
+Solbacken	o	56.9864	13.3592	Långaryd, Hylte kommun	SE
+Solbacken	o	57.0032	15.5549	Älghult, Uppvidinge kommun	SE
+Solbacken	o	57.0437	16.4314	Mönsterås kommun	SE
+Solbacken	o	57.0536	15.1269	Sjösås, Växjö kommun	SE
+Solbacken	o	57.1180	14.2901	Gällaryd, Värnamo kommun	SE
+Solbacken	o	57.2109	13.3019	Burseryd, Gislaveds kommun	SE
+Solbacken	o	57.2823	16.4650	Oskarshamn, Oskarshamns kommun	SE
+Solbacken	o	57.2875	15.5319	Virserum, Hultsfreds kommun	SE
+Solbacken	o	57.3131	13.9208	Kävsjö, Gnosjö kommun	SE
+Solbacken	o	57.4271	16.4766	Misterhult, Oskarshamns kommun	SE
+Solbacken	o	57.4491	12.6107	Berghem, Marks kommun	SE
+Solbacken	o	57.4574	12.8480	Redslared, Svenljunga kommun	SE
+Solbacken	o	57.5339	12.5328	Hyssna, Marks kommun	SE
+Solbacken	o	57.5620	15.9697	Vena, Hultsfreds kommun	SE
+Solbacken	o	57.5776	12.5020	Hyssna, Marks kommun	SE
+Solbacken	o	57.6121	11.7937	Styrsö, Göteborgs kommun	SE
+Solbacken	o	57.6422	16.5902	Västrum, Västerviks kommun	SE
+Solbacken	o	57.6584	13.4031	Södra Säm, Ulricehamns kommun	SE
+Solbacken	o	57.6908	12.2755	Härryda kommun	SE
+Solbacken	o	57.6928	13.0736	Toarp, Borås kommun	SE
+Solbacken	o	57.7355	12.1913	Lerum, Lerums kommun	SE
+Solbacken	o	57.7539	15.8834	Djursdala, Vimmerby kommun	SE
+Solbacken	o	57.7902	14.0879	Järstorp, Jönköpings kommun	SE
+Solbacken	o	57.8203	13.4254	Ulricehamn, Ulricehamns kommun	SE
+Solbacken	o	57.8258	13.7585	Bottnaryd, Jönköpings kommun	SE
+Solbacken	o	57.8388	16.7286	Loftahammar, Västerviks kommun	SE
+Solbacken	o	57.8918	11.9971	Ytterby, Kungälvs kommun	SE
+Solbacken	o	57.8924	14.3646	Skärstad, Jönköpings kommun	SE
+Solbacken	o	57.8951	16.7134	Loftahammar, Västerviks kommun	SE
+Solbacken	o	57.9005	11.9059	Kareby, Kungälvs kommun	SE
+Solbacken	o	57.9121	14.0974	Habo kommun	SE
+Solbacken	o	57.9139	16.6943	Loftahammar, Västerviks kommun	SE
+Solbacken	o	57.9149	13.0452	Molla, Herrljunga kommun	SE
+Solbacken	o	57.9278	11.7965	Solberga, Kungälvs kommun	SE
+Solbacken	o	57.9337	13.8279	Sandhem, Mullsjö kommun	SE
+Solbacken	o	57.9415	12.0144	Romelanda, Kungälvs kommun	SE
+Solbacken	o	57.9447	14.0464	Gustav Adolf, Habo kommun	SE
+Solbacken	o	57.9630	16.7008	Loftahammar, Västerviks kommun	SE
+Solbacken	o	58.0011	14.5087	Gränna, Jönköpings kommun	SE
+Solbacken	o	58.0301	16.4616	Västra Ed, Västerviks kommun	SE
+Solbacken	o	58.0331	13.2673	Eriksberg, Herrljunga kommun	SE
+Solbacken	o	58.0352	11.7504	Valla, Tjörns kommun	SE
+Solbacken	o	58.0647	15.6013	Västra Eneby, Kinda kommun	SE
+Solbacken	o	58.0761	12.5117	Erska, Alingsås kommun	SE
+Solbacken	o	58.0870	14.8976	Säby, Tranås kommun	SE
+Solbacken	o	58.0989	11.9667	Ucklum, Stenungsunds kommun	SE
+Solbacken	o	58.1173	11.8409	Ödsmål, Stenungsunds kommun	SE
+Solbacken	o	58.1626	16.0216	Åtvid, Åtvidabergs kommun	SE
+Solbacken	o	58.1742	15.6798	Vårdnäs, Linköpings kommun	SE
+Solbacken	o	58.1813	16.0567	Åtvid, Åtvidabergs kommun	SE
+Solbacken	o	58.1837	12.3402	Upphärad, Trollhättan kommun	SE
+Solbacken	o	58.2029	13.8811	Acklinga, Tidaholms kommun	SE
+Solbacken	o	58.2051	12.8144	Essunga kommun	SE
+Solbacken	o	58.2202	13.1989	Edsvära, Vara kommun	SE
+Solbacken	o	58.2770	14.0519	Fridene, Hjo kommun	SE
+Solbacken	o	58.2776	15.0968	Ekeby, Boxholms kommun	SE
+Solbacken	o	58.2812	14.8996	Rinna, Boxholms kommun	SE
+Solbacken	o	58.2913	15.7251	Vist, Linköpings kommun	SE
+Solbacken	o	58.2984	12.0456	Forshälla, Uddevalla kommun	SE
+Solbacken	o	58.3325	15.0474	Hogstad, Mjölby kommun	SE
+Solbacken	o	58.3356	12.2747	Vänersborg, Vänersborgs kommun	SE
+Solbacken	o	58.3368	15.9033	Värna, Åtvidabergs kommun	SE
+Solbacken	o	58.3458	13.6104	Bolum, Falköpings kommun	SE
+Solbacken	o	58.3458	15.4489	Vikingstad, Linköpings kommun	SE
+Solbacken	o	58.3652	13.3453	Marum, Skara kommun	SE
+Solbacken	o	58.3817	11.3635	Askum, Sotenäs kommun	SE
+Solbacken	o	58.3970	16.7459	Sankt Anna, Söderköpings kommun	SE
+Solbacken	o	58.4150	11.4422	Bro, Lysekils kommun	SE
+Solbacken	o	58.4170	11.3880	Tossene, Sotenäs kommun	SE
+Solbacken	o	58.4195	15.2206	Normlösa, Mjölby kommun	SE
+Solbacken	o	58.4238	15.9087	Örtomta, Linköpings kommun	SE
+Solbacken	o	58.4416	13.9303	Sventorp, Skövde kommun	SE
+Solbacken	o	58.4449	14.1796	Ransberg, Tibro kommun	SE
+Solbacken	o	58.4587	12.0280	Torp, Färgelanda kommun	SE
+Solbacken	o	58.4658	11.3212	Tossene, Sotenäs kommun	SE
+Solbacken	o	58.4677	11.4183	Tossene, Sotenäs kommun	SE
+Solbacken	o	58.4751	13.9671	Locketorp, Skövde kommun	SE
+Solbacken	o	58.4770	15.6430	Rystad, Linköpings kommun	SE
+Solbacken	o	58.4860	11.4743	Bärfendal, Munkedals kommun	SE
+Solbacken	o	58.4879	11.6799	Foss, Munkedals kommun	SE
+Solbacken	o	58.4930	16.9566	Jonsberg, Norrköpings kommun	SE
+Solbacken	o	58.5081	14.3496	Ransberg, Tibro kommun	SE
+Solbacken	o	58.5176	13.4140	Husaby, Götene kommun	SE
+Solbacken	o	58.5221	13.8961	Horn, Skövde kommun	SE
+Solbacken	o	58.5300	16.1755	Norrköping, Norrköpings kommun	SE
+Solbacken	o	58.5301	16.7900	Jonsberg, Norrköpings kommun	SE
+Solbacken	o	58.5314	15.4048	Ljung, Linköpings kommun	SE
+Solbacken	o	58.5315	15.2502	Lönsås, Motala kommun	SE
+Solbacken	o	58.5379	15.6268	Stjärnorp, Linköpings kommun	SE
+Solbacken	o	58.5392	13.4095	Husaby, Götene kommun	SE
+Solbacken	o	58.5419	11.9952	Ödeborg, Färgelanda kommun	SE
+Solbacken	o	58.5433	15.1055	Motala kommun	SE
+Solbacken	o	58.5629	16.3370	Furingstad, Norrköpings kommun	SE
+Solbacken	o	58.5840	11.9775	Färgelanda kommun	SE
+Solbacken	o	58.5946	14.5024	Undenäs, Karlsborgs kommun	SE
+Solbacken	o	58.6324	14.1887	Fägre, Töreboda kommun	SE
+Solbacken	o	58.6457	11.7862	Krokstad, Munkedals kommun	SE
+Solbacken	o	58.6473	13.1380	Otterstad, Lidköpings kommun	SE
+Solbacken	o	58.6919	15.1054	Godegård, Motala kommun	SE
+Solbacken	o	58.7050	11.5220	Mo, Tanums kommun	SE
+Solbacken	o	58.7157	16.9621	Nikolai, Nyköpings kommun	SE
+Solbacken	o	58.7169	16.6099	Kila, Nyköpings kommun	SE
+Solbacken	o	58.7365	12.1174	Järbo, Färgelanda kommun	SE
+Solbacken	o	58.7377	11.6325	Naverstad, Tanums kommun	SE
+Solbacken	o	58.7830	13.8103	Torsö, Mariestads kommun	SE
+Solbacken	o	58.7830	14.7469	Askersund, Askersunds kommun	SE
+Solbacken	o	58.8436	14.1075	Lyrestad, Mariestads kommun	SE
+Solbacken	o	58.8562	17.4039	Västerljung, Trosa kommun	SE
+Solbacken	o	58.8593	11.2466	Skee, Strömstads kommun	SE
+Solbacken	o	58.8735	12.1552	Ödskölt, Bengtsfors kommun	SE
+Solbacken	o	58.8980	11.3235	Skee, Strömstads kommun	SE
+Solbacken	o	58.9017	14.3163	Hova, Gullspångs kommun	SE
+Solbacken	o	58.9052	16.8111	Husby-Oppunda, Nyköpings kommun	SE
+Solbacken	o	58.9181	14.9027	Askersund, Askersunds kommun	SE
+Solbacken	o	58.9340	17.7657	Sorunda, Nynäshamns kommun	SE
+Solbacken	o	58.9482	17.3252	Torsåker, Gnesta kommun	SE
+Solbacken	o	58.9757	14.7642	Snavlunda, Askersunds kommun	SE
+Solbacken	o	58.9800	12.6536	Tösse, Åmåls kommun	SE
+Solbacken	o	58.9811	11.2160	Skee, Strömstads kommun	SE
+Solbacken	o	58.9856	17.7655	Sorunda, Nynäshamns kommun	SE
+Solbacken	o	58.9944	16.4191	Lerbo, Katrineholms kommun	SE
+Solbacken	o	59.0080	11.1337	Hogdal, Strömstads kommun	SE
+Solbacken	o	59.0085	11.1906	Hogdal, Strömstads kommun	SE
+Solbacken	o	59.0091	11.2966	Näsinge, Strömstads kommun	SE
+Solbacken	o	59.0146	16.6419	Forssa, Flens kommun	SE
+Solbacken	o	59.0255	17.3226	Frustuna, Gnesta kommun	SE
+Solbacken	o	59.0282	17.6776	Mörkö, Södertälje kommun	SE
+Solbacken	o	59.0294	11.2355	Hogdal, Strömstads kommun	SE
+Solbacken	o	59.0428	18.3780	Ornö, Haninge kommun	SE
+Solbacken	o	59.0539	18.0329	Västerhaninge, Haninge kommun	SE
+Solbacken	o	59.0558	16.1655	Floda, Katrineholms kommun	SE
+Solbacken	o	59.0565	17.5051	Hölö, Södertälje kommun	SE
+Solbacken	o	59.0630	15.1661	Hallsberg, Hallsbergs kommun	SE
+Solbacken	o	59.0754	11.2032	Hogdal, Strömstads kommun	SE
+Solbacken	o	59.0849	17.3964	Vårdinge, Södertälje kommun	SE
+Solbacken	o	59.1220	18.2406	Österhaninge, Haninge kommun	SE
+Solbacken	o	59.1252	17.1341	Gåsinge-Dillnäs, Gnesta kommun	SE
+Solbacken	o	59.1255	18.0393	Västerhaninge, Haninge kommun	SE
+Solbacken	o	59.1286	17.2513	Kattnäs, Gnesta kommun	SE
+Solbacken	o	59.1376	17.4249	Turinge, Nykvarns kommun	SE
+Solbacken	o	59.1432	17.6653	Tveta, Södertälje kommun	SE
+Solbacken	o	59.1562	13.1568	Södra Ny, Säffle kommun	SE
+Solbacken	o	59.1681	17.8071	Grödinge, Botkyrka kommun	SE
+Solbacken	o	59.1813	16.7877	Dunker, Flens kommun	SE
+Solbacken	o	59.1947	15.5705	Stora Mellösa, Örebro kommun	SE
+Solbacken	o	59.2024	16.1491	Julita, Katrineholms kommun	SE
+Solbacken	o	59.2070	18.0100	Huddinge kommun	SE
+Solbacken	o	59.2080	17.8459	Botkyrka kommun	SE
+Solbacken	o	59.2083	14.8593	Knista, Lekebergs kommun	SE
+Solbacken	o	59.2281	18.0369	Huddinge kommun	SE
+Solbacken	o	59.2298	16.8145	Dunker, Flens kommun	SE
+Solbacken	o	59.2375	17.6552	Salem, Södertälje kommun	SE
+Solbacken	o	59.2444	17.4445	Ytterenhörna, Södertälje kommun	SE
+Solbacken	o	59.2462	16.3959	Näshulta, Eskilstuna kommun	SE
+Solbacken	o	59.2762	16.6899	Ärla, Eskilstuna kommun	SE
+Solbacken	o	59.2770	15.8542	Arboga kommun	SE
+Solbacken	o	59.2910	17.3857	Överenhörna, Södertälje kommun	SE
+Solbacken	o	59.3022	16.3581	Gillberga, Eskilstuna kommun	SE
+Solbacken	o	59.3074	17.1733	Toresund, Strängnäs kommun	SE
+Solbacken	o	59.3140	15.7675	Götlunda, Arboga kommun	SE
+Solbacken	o	59.3239	14.1194	Kristinehamn, Kristinehamns kommun	SE
+Solbacken	o	59.3468	13.9320	Ölme, Kristinehamns kommun	SE
+Solbacken	o	59.3645	17.8517	Stockholm, Stockholms kommun	SE
+Solbacken	o	59.3663	15.0430	Kil, Örebro kommun	SE
+Solbacken	o	59.3724	17.6109	Munsö, Ekerö kommun	SE
+Solbacken	o	59.3865	17.7038	Hilleshög, Ekerö kommun	SE
+Solbacken	o	59.4074	17.4730	Adelsö, Ekerö kommun	SE
+Solbacken	o	59.4179	15.4456	Ödeby, Örebro kommun	SE
+Solbacken	o	59.4293	15.4973	Fellingsbro, Lindesbergs kommun	SE
+Solbacken	o	59.4432	15.1503	Axberg, Örebro kommun	SE
+Solbacken	o	59.4487	17.8380	Järfälla kommun	SE
+Solbacken	o	59.4608	14.8720	Viker, Nora kommun	SE
+Solbacken	o	59.4669	15.1477	Ervalla, Örebro kommun	SE
+Solbacken	o	59.4758	15.4205	Fellingsbro, Lindesbergs kommun	SE
+Solbacken	o	59.4852	13.8510	Väse, Karlstads kommun	SE
+Solbacken	o	59.4861	18.3901	Österåker, Österåkers kommun	SE
+Solbacken	o	59.4868	16.0350	Köping, Köpings kommun	SE
+Solbacken	o	59.5122	16.1889	Munktorp, Köpings kommun	SE
+Solbacken	o	59.5143	13.1126	Frykerud, Kils kommun	SE
+Solbacken	o	59.5199	16.7356	Kärrbo, Västerås kommun	SE
+Solbacken	o	59.5343	17.7494	Västra Ryd, Upplands-Bro kommun	SE
+Solbacken	o	59.5375	14.9707	Nora kommun	SE
+Solbacken	o	59.5444	17.3594	Hacksta, Enköpings kommun	SE
+Solbacken	o	59.5612	14.7378	Nora kommun	SE
+Solbacken	o	59.5683	18.2480	Össeby-Garn, Vallentuna kommun	SE
+Solbacken	o	59.5791	15.5711	Fellingsbro, Lindesbergs kommun	SE
+Solbacken	o	59.5803	12.7373	Högerud, Arvika kommun	SE
+Solbacken	o	59.5826	17.3535	Löt, Enköpings kommun	SE
+Solbacken	o	59.5889	15.8325	Kolsva, Köpings kommun	SE
+Solbacken	o	59.5947	15.2681	Lindesberg, Lindesbergs kommun	SE
+Solbacken	o	59.5986	18.0707	Markim, Vallentuna kommun	SE
+Solbacken	o	59.6040	11.8031	Östervallskog, Årjängs kommun	SE
+Solbacken	o	59.6054	18.6767	Länna, Norrtälje kommun	SE
+Solbacken	o	59.6125	13.1325	Frykerud, Kils kommun	SE
+Solbacken	o	59.6181	15.2168	Lindesberg, Lindesbergs kommun	SE
+Solbacken	o	59.6429	18.0589	Lunda, Sigtuna kommun	SE
+Solbacken	o	59.6537	12.1382	Järnskog, Eda kommun	SE
+Solbacken	o	59.6624	17.2393	Litslena, Enköpings kommun	SE
+Solbacken	o	59.6648	12.6995	Arvika kommun	SE
+Solbacken	o	59.6723	12.5390	Arvika kommun	SE
+Solbacken	o	59.6771	13.6680	Älvsbacka, Karlstads kommun	SE
+Solbacken	o	59.7094	15.1601	Linde, Lindesbergs kommun	SE
+Solbacken	o	59.7123	15.3757	Ramsberg, Lindesbergs kommun	SE
+Solbacken	o	59.7246	13.1180	Västra Ämtervik, Sunne kommun	SE
+Solbacken	o	59.7286	18.8125	Frötuna, Norrtälje kommun	SE
+Solbacken	o	59.7356	13.2397	Östra Ämtervik, Sunne kommun	SE
+Solbacken	o	59.7479	18.1024	Gottröra, Norrtälje kommun	SE
+Solbacken	o	59.7542	17.7374	Alsike, Knivsta kommun	SE
+Solbacken	o	59.7740	12.5494	Gunnarskog, Arvika kommun	SE
+Solbacken	o	59.8004	17.6728	Danmark, Uppsala kommun	SE
+Solbacken	o	59.8053	17.4294	Ramsta, Uppsala kommun	SE
+Solbacken	o	59.8117	18.9666	Vätö, Norrtälje kommun	SE
+Solbacken	o	59.8347	16.9358	Altuna, Enköpings kommun	SE
+Solbacken	o	59.8352	15.0064	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Solbacken	o	59.8447	17.4735	Vänge, Uppsala kommun	SE
+Solbacken	o	59.8486	16.3756	Fläckebo, Sala kommun	SE
+Solbacken	o	59.8685	16.4678	Kila, Sala kommun	SE
+Solbacken	o	59.9040	17.4976	Börje, Uppsala kommun	SE
+Solbacken	o	59.9269	18.5858	Ununge, Norrtälje kommun	SE
+Solbacken	o	59.9414	18.1636	Faringe, Uppsala kommun	SE
+Solbacken	o	59.9531	16.9818	Västerlövsta, Heby kommun	SE
+Solbacken	o	59.9534	16.8914	Västerlövsta, Heby kommun	SE
+Solbacken	o	59.9585	17.8805	Rasbo, Uppsala kommun	SE
+Solbacken	o	59.9604	17.3758	Jumkil, Uppsala kommun	SE
+Solbacken	o	59.9738	16.3203	Västerfärnebo, Sala kommun	SE
+Solbacken	o	59.9968	16.7214	Norrby, Sala kommun	SE
+Solbacken	o	60.0019	13.6023	Norra Råda, Hagfors kommun	SE
+Solbacken	o	60.0532	16.5542	Möklinta, Sala kommun	SE
+Solbacken	o	60.0535	15.6199	Söderbärke, Smedjebackens kommun	SE
+Solbacken	o	60.1528	17.0436	Nora, Heby kommun	SE
+Solbacken	o	60.2003	15.1679	Ludvika kommun	SE
+Solbacken	o	60.2301	18.5345	Börstil, Östhammars kommun	SE
+Solbacken	o	60.2523	16.0270	Hedemora kommun	SE
+Solbacken	o	60.2645	18.3313	Börstil, Östhammars kommun	SE
+Solbacken	o	60.2692	14.9777	Grangärde, Ludvika kommun	SE
+Solbacken	o	60.2781	18.3618	Börstil, Östhammars kommun	SE
+Solbacken	o	60.3290	15.8628	Hedemora kommun	SE
+Solbacken	o	60.4890	18.3923	Gräsö, Östhammars kommun	SE
+Solbacken	o	60.5521	16.5422	Ovansjö, Sandvikens kommun	SE
+Solbacken	o	60.5590	17.4310	Älvkarleby kommun	SE
+Solbacken	o	60.6912	12.9295	Dalby, Torsby kommun	SE
+Solbacken	o	61.0337	16.7463	Skog, Ockelbo kommun	SE
+Solbacken	o	61.7898	15.9070	Färila, Ljusdals kommun	SE
+Solbacken	o	62.4211	17.2359	Selånger, Sundsvalls kommun	SE
+Solbacken	o	62.5078	17.3865	Timrå kommun	SE
+Solbacken	o	62.5741	17.0149	Indal, Sundsvalls kommun	SE
+Solbacken	o	63.0015	17.4620	Ytterlännäs, Kramfors kommun	SE
+Solbacken	o	63.3375	14.4504	Rödön, Krokoms kommun	SE
+Solbacken	o	63.3884	18.3767	Mo, Örnsköldsviks kommun	SE
+Solbacken	o	64.2506	20.6700	Bygdeå, Robertsfors kommun	SE
+Solbacken	o	64.7392	19.0532	Lycksele kommun	SE
+Solbacken	o	65.0055	20.1765	Jörn, Skellefteå kommun	SE
+Solbacken	o	65.5038	21.3713	Norrfjärden, Piteå kommun	SE
+Solbacken	o	65.8549	20.4403	Älvsby, Älvsbyns kommun	SE
+Solbacken	o	66.0301	22.0157	Råneå, Luleå kommun	SE
+Solbaddet	o	59.3142	15.3087	Rinkaby, Örebro kommun	SE
+Solbaddet	o	59.3884	18.0238	Solna kommun	SE
+Solbaddet	o	59.4477	16.0789	Kungs-Barkarö, Kungsörs kommun	SE
+Solbaddet	o	59.5750	18.5119	Roslags-Kulla, Österåkers kommun	SE
+Solbaddet	o	59.5886	16.8398	Kungsåra, Västerås kommun	SE
+Solbaddet	o	59.8577	18.7669	Roslags-Bro, Norrtälje kommun	SE
+Solbaddet	o	59.9760	18.5763	Edebo, Norrtälje kommun	SE
+Solbaddet	o	60.0858	18.1950	Ekeby, Östhammars kommun	SE
+Solbaddet	o	60.1623	18.1844	Skäfthammar, Östhammars kommun	SE
+Solberg	o	57.0128	13.8513	Dannäs, Värnamo kommun	SE
+Solberg	o	57.5798	12.4948	Hyssna, Marks kommun	SE
+Solberg	o	57.7848	11.8824	Säve, Göteborgs kommun	SE
+Solberg	o	57.9544	12.0741	Romelanda, Kungälvs kommun	SE
+Solberg	o	58.2938	11.9252	Forshälla, Uddevalla kommun	SE
+Solberg	o	58.5052	11.6226	Håby, Munkedals kommun	SE
+Solberg	o	58.5203	12.3557	Brålanda, Vänersborgs kommun	SE
+Solberg	o	58.6500	12.0500	Färgelanda kommun	SE
+Solberg	o	58.7036	11.7663	Krokstad, Munkedals kommun	SE
+Solberg	o	58.7333	12.4568	Holm, Melleruds kommun	SE
+Solberg	o	58.8108	11.8633	Gesäter, Dals-Ed kommun	SE
+Solberg	o	58.9413	11.3281	Skee, Strömstads kommun	SE
+Solberg	o	59.0111	11.3224	Näsinge, Strömstads kommun	SE
+Solberg	o	59.0843	11.2267	Hogdal, Strömstads kommun	SE
+Solberg	o	59.2272	12.4266	Sillerud, Årjängs kommun	SE
+Solberg	o	59.3042	13.0335	Ed, Grums kommun	SE
+Solberg	o	59.3185	13.2356	Segerstad, Karlstads kommun	SE
+Solberg	o	59.3237	14.9457	Tysslinge, Örebro kommun	SE
+Solberg	o	59.4083	13.7627	Väse, Karlstads kommun	SE
+Solberg	o	59.4499	13.4591	Grava, Karlstads kommun	SE
+Solberg	o	59.4856	17.3930	Veckholm, Enköpings kommun	SE
+Solberg	o	59.5045	13.1634	Frykerud, Kils kommun	SE
+Solberg	o	59.5853	13.5762	Nedre Ullerud, Forshaga kommun	SE
+Solberg	o	59.5908	13.6458	Nyed, Karlstads kommun	SE
+Solberg	o	59.9622	13.1588	Lysvik, Sunne kommun	SE
+Solberg	o	59.9959	17.3149	Bälinge, Uppsala kommun	SE
+Solberg	o	60.0368	16.9922	Huddunge, Heby kommun	SE
+Solberg	o	60.0787	17.2229	Harbo, Heby kommun	SE
+Solberg	o	60.1650	13.3893	Ekshärad, Hagfors kommun	SE
+Solberg	o	61.3665	16.9992	Norrala, Söderhamns kommun	SE
+Solberg	o	61.6693	17.1853	Idenor, Hudiksvalls kommun	SE
+Solberg	o	62.2564	17.3567	Njurunda, Sundsvalls kommun	SE
+Solberg	o	62.6518	17.6789	Stigsjö, Härnösands kommun	SE
+Solberg	o	63.0688	14.7723	Brunflo, Östersunds kommun	SE
+Solberg	o	63.1459	17.7395	Boteå, Sollefteå kommun	SE
+Solberg	o	63.5078	15.3725	Hammerdal, Strömsunds kommun	SE
+Solberg	o	63.9399	16.7008	Junsele, Sollefteå kommun	SE
+Solberg	o	63.9452	19.1960	Bjurholm, Bjurholms kommun	SE
+Solberg	o	64.8209	15.1981	Dorotea kommun	SE
+Solberg	o	65.6555	21.5470	Nederluleå, Luleå kommun	SE
+Solberg	o	65.7453	15.3597	Tärna, Storumans kommun	SE
+Solberg	o	65.7603	15.3343	Tärna, Storumans kommun	SE
+Solberg	o	66.0076	18.1076	Arjeplog, Arjeplogs kommun	SE
+Solberga	o	55.4527	13.5741	Solberga, Skurups kommun	SE
+Solberga	o	55.7575	13.4121	Holmby, Eslövs kommun	SE
+Solberga	o	55.8340	13.5138	Bosjökloster, Höörs kommun	SE
+Solberga	o	55.8833	13.8752	Svensköp, Hörby kommun	SE
+Solberga	o	56.2149	14.0139	Gryt, Östra Göinge kommun	SE
+Solberga	o	56.2557	15.7380	Augerum, Karlskrona kommun	SE
+Solberga	o	56.3411	16.5038	Gräsgård, Mörbylånga kommun	SE
+Solberga	o	56.8349	13.4542	Lidhult, Ljungby kommun	SE
+Solberga	o	56.9640	16.3972	Ålem, Mönsterås kommun	SE
+Solberga	o	57.0773	16.1839	Långemåla, Högsby kommun	SE
+Solberga	o	57.0892	15.9561	Högsby kommun	SE
+Solberga	o	57.2151	16.4459	Döderhult, Oskarshamns kommun	SE
+Solberga	o	57.2404	15.0448	Södra Solberga, Vetlanda kommun	SE
+Solberga	o	57.2564	12.3505	Veddige, Varbergs kommun	SE
+Solberga	o	57.4405	12.5258	Surteby-Kattunga, Marks kommun	SE
+Solberga	o	57.5027	15.3113	Skede, Vetlanda kommun	SE
+Solberga	o	57.5142	11.9469	Släp, Kungsbacka kommun	SE
+Solberga	o	57.6923	13.6025	Grönahög, Ulricehamns kommun	SE
+Solberga	o	57.7385	16.1785	Blackstad, Västerviks kommun	SE
+Solberga	o	57.7675	15.2557	Västra Ryd, Ydre kommun	SE
+Solberga	o	57.7719	13.0288	Gingri, Borås kommun	SE
+Solberga	o	57.8180	16.1593	Blackstad, Västerviks kommun	SE
+Solberga	o	57.8464	13.1198	Tärby, Borås kommun	SE
+Solberga	o	57.8614	14.0896	Habo kommun	SE
+Solberga	o	57.9047	14.4200	Skärstad, Jönköpings kommun	SE
+Solberga	o	57.9411	11.8008	Kungälvs kommun	SE
+Solberga	o	57.9627	16.3763	Lofta, Västerviks kommun	SE
+Solberga	o	57.9833	13.6000	Falköpings kommun	SE
+Solberga	o	57.9876	16.1912	Dalhem, Västerviks kommun	SE
+Solberga	o	58.0133	16.5831	Västra Ed, Västerviks kommun	SE
+Solberga	o	58.0152	15.9013	Oppeby, Kinda kommun	SE
+Solberga	o	58.0339	13.2578	Eriksberg, Herrljunga kommun	SE
+Solberga	o	58.1216	16.0960	Gärdserum, Åtvidabergs kommun	SE
+Solberga	o	58.1248	15.4444	Ulrika, Linköpings kommun	SE
+Solberga	o	58.1534	12.4970	Stora Mellby, Alingsås kommun	SE
+Solberga	o	58.1643	16.6844	Gryt, Valdemarsviks kommun	SE
+Solberga	o	58.1648	15.8290	Kättilstad, Kinda kommun	SE
+Solberga	o	58.1869	12.1877	Fors, Trollhättan kommun	SE
+Solberga	o	58.1926	16.7483	Gryt, Valdemarsviks kommun	SE
+Solberga	o	58.2291	13.8321	Kungslena, Tidaholms kommun	SE
+Solberga	o	58.2434	12.2522	Gärdhem, Trollhättan kommun	SE
+Solberga	o	58.2885	15.7218	Vist, Linköpings kommun	SE
+Solberga	o	58.2903	15.4515	Nykil, Linköpings kommun	SE
+Solberga	o	58.3022	16.3240	Ringarum, Valdemarsviks kommun	SE
+Solberga	o	58.3122	16.0699	Björsäter, Åtvidabergs kommun	SE
+Solberga	o	58.3150	14.8004	Svanshals, Ödeshögs kommun	SE
+Solberga	o	58.3401	15.2052	Veta, Mjölby kommun	SE
+Solberga	o	58.3425	13.3140	Vinköl, Skara kommun	SE
+Solberga	o	58.3510	15.5107	Slaka, Linköpings kommun	SE
+Solberga	o	58.3761	15.8693	Bankekind, Linköpings kommun	SE
+Solberga	o	58.3974	16.3788	Skönberga, Söderköpings kommun	SE
+Solberga	o	58.4049	13.6885	Varnhem, Skara kommun	SE
+Solberga	o	58.4162	14.8031	Örberga, Vadstena kommun	SE
+Solberga	o	58.4188	14.8965	Vadstena kommun	SE
+Solberga	o	58.4253	16.4600	Mogata, Söderköpings kommun	SE
+Solberga	o	58.4739	16.2612	Drothem, Söderköpings kommun	SE
+Solberga	o	58.4758	15.9119	Gistad, Linköpings kommun	SE
+Solberga	o	58.5110	13.7873	Berg, Skövde kommun	SE
+Solberga	o	58.5159	16.2975	Norrköping, Norrköpings kommun	SE
+Solberga	o	58.5455	16.5984	Häradshammar, Norrköpings kommun	SE
+Solberga	o	58.5580	13.5206	Kinne-Vedum, Götene kommun	SE
+Solberga	o	58.5663	16.2362	Norrköping, Norrköpings kommun	SE
+Solberga	o	58.5901	16.4956	Östra Stenby, Norrköpings kommun	SE
+Solberga	o	58.5945	13.1565	Sunnersberg, Lidköpings kommun	SE
+Solberga	o	58.6853	14.1120	Töreboda kommun	SE
+Solberga	o	58.6889	15.2749	Tjällmo, Motala kommun	SE
+Solberga	o	58.7011	11.2427	Tanum, Tanums kommun	SE
+Solberga	o	58.7259	14.7736	Hammar, Askersunds kommun	SE
+Solberga	o	58.7578	15.4816	Hällestad, Finspångs kommun	SE
+Solberga	o	58.7670	16.9283	Nikolai, Nyköpings kommun	SE
+Solberga	o	58.7790	17.1330	Svärta, Nyköpings kommun	SE
+Solberga	o	58.7876	14.0326	Lyrestad, Mariestads kommun	SE
+Solberga	o	58.8326	16.8043	Nykyrka, Nyköpings kommun	SE
+Solberga	o	58.8464	16.7555	Nykyrka, Nyköpings kommun	SE
+Solberga	o	58.8611	15.1501	Lerbäck, Askersunds kommun	SE
+Solberga	o	58.8723	14.8452	Askersund, Askersunds kommun	SE
+Solberga	o	58.9214	16.7048	Bettna, Flens kommun	SE
+Solberga	o	58.9399	17.9378	Nynäshamn, Nynäshamns kommun	SE
+Solberga	o	58.9440	17.3236	Torsåker, Gnesta kommun	SE
+Solberga	o	58.9480	15.7110	Regna, Finspångs kommun	SE
+Solberga	o	58.9508	17.5041	Trosa-Vagnhärad, Trosa kommun	SE
+Solberga	o	58.9596	12.2034	Steneby, Bengtsfors kommun	SE
+Solberga	o	58.9673	14.7395	Snavlunda, Askersunds kommun	SE
+Solberga	o	58.9770	15.9676	Västra Vingåker, Vingåkers kommun	SE
+Solberga	o	58.9844	17.0271	Ripsa, Nyköpings kommun	SE
+Solberga	o	59.0004	17.6745	Mörkö, Södertälje kommun	SE
+Solberga	o	59.0020	16.4438	Sköldinge, Katrineholms kommun	SE
+Solberga	o	59.0284	17.5246	Hölö, Södertälje kommun	SE
+Solberga	o	59.0327	14.9472	Viby, Hallsbergs kommun	SE
+Solberga	o	59.0336	18.0825	Muskö, Haninge kommun	SE
+Solberga	o	59.0348	17.7793	Sorunda, Nynäshamns kommun	SE
+Solberga	o	59.0354	16.8585	Helgesta, Flens kommun	SE
+Solberga	o	59.0528	15.5375	Asker, Örebro kommun	SE
+Solberga	o	59.0684	14.5167	Skagershult, Laxå kommun	SE
+Solberga	o	59.0688	15.1631	Hallsberg, Hallsbergs kommun	SE
+Solberga	o	59.0956	17.5961	Ytterjärna, Södertälje kommun	SE
+Solberga	o	59.1025	16.2443	Floda, Katrineholms kommun	SE
+Solberga	o	59.1028	16.9647	Gryt, Gnesta kommun	SE
+Solberga	o	59.1059	16.6426	Mellösa, Flens kommun	SE
+Solberga	o	59.1083	17.9850	Västerhaninge, Haninge kommun	SE
+Solberga	o	59.1133	16.7150	Lilla Malma, Flens kommun	SE
+Solberga	o	59.1210	18.1458	Österhaninge, Haninge kommun	SE
+Solberga	o	59.1349	17.7340	Grödinge, Botkyrka kommun	SE
+Solberga	o	59.1641	16.6912	Dunker, Flens kommun	SE
+Solberga	o	59.1685	15.9742	Julita, Katrineholms kommun	SE
+Solberga	o	59.2198	14.4564	Degerfors kommun	SE
+Solberga	o	59.2268	18.3048	Tyresö kommun	SE
+Solberga	o	59.2511	14.9266	Hidinge, Örebro kommun	SE
+Solberga	o	59.2562	17.1081	Åker, Strängnäs kommun	SE
+Solberga	o	59.2569	18.7555	Djurö, Värmdö kommun	SE
+Solberga	o	59.2665	17.4772	Ytterenhörna, Södertälje kommun	SE
+Solberga	o	59.2880	18.0032	Stockholm, Stockholms kommun	SE
+Solberga	o	59.2893	16.1751	Öja, Eskilstuna kommun	SE
+Solberga	o	59.3193	15.2984	Rinkaby, Örebro kommun	SE
+Solberga	o	59.3221	16.3818	Gillberga, Eskilstuna kommun	SE
+Solberga	o	59.3341	17.0184	Strängnäs kommun	SE
+Solberga	o	59.3406	15.5922	Lillkyrka, Örebro kommun	SE
+Solberga	o	59.3601	16.9251	Härad, Strängnäs kommun	SE
+Solberga	o	59.3730	18.3856	Värmdö, Vaxholms kommun	SE
+Solberga	o	59.4103	17.6520	Färentuna, Ekerö kommun	SE
+Solberga	o	59.4282	16.8844	Fogdö, Strängnäs kommun	SE
+Solberga	o	59.4955	18.3416	Österåker, Österåkers kommun	SE
+Solberga	o	59.5278	17.2781	Kungs-Husby, Enköpings kommun	SE
+Solberga	o	59.5599	18.1028	Vallentuna kommun	SE
+Solberga	o	59.5828	15.4901	Fellingsbro, Lindesbergs kommun	SE
+Solberga	o	59.6185	18.4361	Riala, Norrtälje kommun	SE
+Solberga	o	59.6281	15.8977	Odensvi, Köpings kommun	SE
+Solberga	o	59.6783	15.1885	Lindesberg, Lindesbergs kommun	SE
+Solberga	o	59.6804	17.4670	Kulla, Enköpings kommun	SE
+Solberga	o	59.6937	18.2123	Närtuna, Norrtälje kommun	SE
+Solberga	o	59.7003	16.4119	Skultuna, Västerås kommun	SE
+Solberga	o	59.7207	18.0075	Vidbo, Sigtuna kommun	SE
+Solberga	o	59.7217	16.8186	Bred, Enköpings kommun	SE
+Solberga	o	59.7462	12.1678	Köla, Eda kommun	SE
+Solberga	o	59.8526	18.6778	Söderby-Karl, Norrtälje kommun	SE
+Solberga	o	59.9665	18.1093	Faringe, Uppsala kommun	SE
+Solberga	o	60.0788	17.6283	Viksta, Uppsala kommun	SE
+Solberga	o	60.1581	17.5712	Vendel, Tierps kommun	SE
+Solberga	o	60.1602	17.5322	Vendel, Tierps kommun	SE
+Solberga	o	60.2752	18.6456	Gräsö, Östhammars kommun	SE
+Solberga	o	60.4185	15.5850	Gustafs, Säters kommun	SE
+Solberga	o	60.4422	18.4137	Gräsö, Östhammars kommun	SE
+Solberga	o	60.4511	16.0476	Husby, Hedemora kommun	SE
+Solberga	o	60.5120	16.4668	Torsåker, Hofors kommun	SE
+Solberga	o	60.6987	15.2205	Ål, Leksands kommun	SE
+Solberga	o	60.9777	15.2282	Boda, Rättviks kommun	SE
+Solberga	o	61.8724	15.7325	Färila, Ljusdals kommun	SE
+Solberga gård	o	59.0990	16.9725	Gryt, Gnesta kommun	SE
+Solbergahagen	o	59.6326	15.9085	Odensvi, Köpings kommun	SE
+Solbergahus	o	56.1650	13.1076	Klippan, Klippans kommun	SE
+Solbergamarken	o	56.8818	16.6993	Köping, Borgholms kommun	SE
+Solbergastaden	o	59.6574	12.6059	Arvika kommun	SE
+Solbergastugan	o	58.9478	17.3157	Torsåker, Gnesta kommun	SE
+Solbergatorp	o	58.7516	15.4773	Hällestad, Finspångs kommun	SE
+Solbergatorp	o	59.2390	17.2896	Taxinge, Nykvarns kommun	SE
+Solbergavallen	o	60.5829	16.3090	Torsåker, Hofors kommun	SE
+Solberget	o	56.3369	12.8894	Hjärnarp, Ängelholms kommun	SE
+Solberget	o	56.6436	14.2784	Virestad, Älmhults kommun	SE
+Solberget	o	57.3162	15.5755	Virserum, Hultsfreds kommun	SE
+Solberget	o	57.3788	16.1911	Kristdala, Oskarshamns kommun	SE
+Solberget	o	57.4917	16.2376	Kristdala, Oskarshamns kommun	SE
+Solberget	o	57.8880	16.2939	Gamleby, Västerviks kommun	SE
+Solberget	o	57.8983	15.7765	Horn, Kinda kommun	SE
+Solberget	o	57.9038	15.9732	Hycklinge, Kinda kommun	SE
+Solberget	o	57.9149	16.1187	Odensvi, Västerviks kommun	SE
+Solberget	o	58.0302	16.3559	Västra Ed, Västerviks kommun	SE
+Solberget	o	58.1369	16.2021	Gärdserum, Åtvidabergs kommun	SE
+Solberget	o	58.1616	15.6038	Tjärstad, Kinda kommun	SE
+Solberget	o	58.1640	16.4916	Tryserum, Valdemarsviks kommun	SE
+Solberget	o	58.2279	16.5970	Ringarum, Valdemarsviks kommun	SE
+Solberget	o	58.2302	16.3512	Hannäs, Åtvidabergs kommun	SE
+Solberget	o	58.4996	15.4789	Vreta kloster, Linköpings kommun	SE
+Solberget	o	59.5718	18.2116	Vada, Vallentuna kommun	SE
+Solberget	o	59.6350	17.6028	Håtuna, Upplands-Bro kommun	SE
+Solberget	o	60.1040	18.0641	Alunda, Östhammars kommun	SE
+Solberget	o	63.3371	18.2110	Sidensjö, Örnsköldsviks kommun	SE
+Solberget	o	66.6577	21.2443	Gällivare kommun	SE
+Solbergshöjden	o	60.1306	14.3901	Säfsnäs, Ludvika kommun	SE
+Solbergsliden	o	59.9190	12.5626	Gunnarskog, Arvika kommun	SE
+Solbergssätern	o	60.1705	13.3003	Ekshärad, Hagfors kommun	SE
+Solbergssätern	o	60.2593	13.6343	Ekshärad, Hagfors kommun	SE
+Solbergssätter	o	59.9803	13.2298	Lysvik, Sunne kommun	SE
+Solbergstorp	o	59.4117	14.4254	Karlskoga kommun	SE
+Solbjörka	o	57.1054	14.9897	Hornaryd, Växjö kommun	SE
+Solbjörke	o	58.6610	15.3267	Kristberg, Motala kommun	SE
+Solblink	o	59.3539	15.1917	Hovsta, Örebro kommun	SE
+Solbo	o	56.2153	13.8430	Stoby, Hässleholms kommun	SE
+Solbo	o	57.4426	12.7408	Örby, Marks kommun	SE
+Solbo	o	58.3795	11.4277	Bro, Lysekils kommun	SE
+Solbo	o	59.3588	13.2387	Segerstad, Karlstads kommun	SE
+Solbo	o	59.5029	15.6479	Fellingsbro, Lindesbergs kommun	SE
+Solbo	o	59.6214	16.7161	Irsta, Västerås kommun	SE
+Solbo	o	59.6789	16.9884	Sparrsätra, Enköpings kommun	SE
+Solbo	o	59.7145	16.6720	Tortuna, Västerås kommun	SE
+Solbo	o	59.7349	16.9911	Frösthult, Enköpings kommun	SE
+Solbo	o	59.7619	18.3982	Rimbo, Norrtälje kommun	SE
+Solbo	o	59.8001	16.5511	Romfartuna, Västerås kommun	SE
+Solbo	o	59.8038	16.7054	Tärna, Sala kommun	SE
+Solbo	o	59.8307	16.6323	Kumla, Sala kommun	SE
+Solbo	o	59.8392	17.2759	Skogs-Tibble, Uppsala kommun	SE
+Solbo	o	59.8400	16.9437	Altuna, Enköpings kommun	SE
+Solbo	o	59.8550	18.1928	Almunge, Uppsala kommun	SE
+Solbo	o	59.8558	16.9674	Vittinge, Heby kommun	SE
+Solbo	o	59.8668	16.7913	Tärna, Sala kommun	SE
+Solbo	o	59.8961	17.3777	Vänge, Uppsala kommun	SE
+Solboda	o	59.5768	17.8669	Norrsunda, Sigtuna kommun	SE
+Solbodarna	o	60.9289	14.0166	Mora kommun	SE
+Solborg	o	57.2244	14.5652	Hjälmseryd, Sävsjö kommun	SE
+Solbotorpet	o	60.5244	17.8078	Hållnäs, Tierps kommun	SE
+Solbrink	o	59.3419	17.8473	Lovö, Ekerö kommun	SE
+Solbrinken	o	59.3114	17.0909	Strängnäs kommun	SE
+Solbrinken	o	59.4319	17.1245	Överselö, Strängnäs kommun	SE
+Solbrinken	o	59.9549	16.3432	Västerfärnebo, Sala kommun	SE
+Solbräcke	o	57.8324	11.9624	Rödbo, Göteborgs kommun	SE
+Solbräcke	o	57.8886	11.9425	Kareby, Kungälvs kommun	SE
+Solbräcke	o	58.5033	11.3296	Svenneby, Tanums kommun	SE
+Solbräcke	o	58.5937	11.3424	Kville, Tanums kommun	SE
+Solbräcke	o	58.7459	11.3450	Tanum, Tanums kommun	SE
+Solbrännan	o	59.3867	13.7799	Väse, Karlstads kommun	SE
+Solby	o	59.4242	16.5220	Vallby, Eskilstuna kommun	SE
+Solbyn	o	57.5079	11.9701	Släp, Kungsbacka kommun	SE
+Solbäcken	o	59.0619	15.8820	Västra Vingåker, Vingåkers kommun	SE
+Stora Solberga	o	56.8676	16.7301	Köping, Borgholms kommun	SE
+Stora Solberga	o	58.3061	14.1534	Korsberga, Hjo kommun	SE
+Stora Solbjärge	o	57.3540	18.2657	Fröjel, Gotland kommun	SE
+Södra Solberg	o	58.6112	11.4462	Kville, Tanums kommun	SE
+Västra Solberg	o	58.5006	11.6233	Håby, Munkedals kommun	SE
+Västra Solberga	o	60.6893	15.1841	Ål, Leksands kommun	SE
+Västra Solbergshöjden	o	60.1161	14.3938	Säfsnäs, Ludvika kommun	SE
+Östra Solberg	o	58.5073	11.6274	Håby, Munkedals kommun	SE
+Östra Solbergshöjden	o	60.1235	14.4057	Säfsnäs, Ludvika kommun	SE
+Övre Solberg	o	58.9412	11.3332	Skee, Strömstads kommun	SE
+Solbacka	o	60.0853	22.4122	Åboland-Turunmaa, Egentliga Finland	FI
+Solbacka	o	60.0867	23.6467	Raaseporin, Nyland	FI
+Solbacka	o	60.3940	22.7045	Egentliga Finland	FI
+Solbakk	o	59.0336	5.9445	Strand, Rogaland fylke	NO
+Solbakken	o	59.0667	9.7500	Porsgrunn, Telemark fylke	NO
+Solbakken	o	59.5236	10.3405	Holmestrand, Vestfold fylke	NO
+Solbakken	o	59.5666	10.2588	Holmestrand, Vestfold fylke	NO
+Solbakken	o	59.6176	10.0116	Holmestrand, Vestfold fylke	NO
+Solbakken	o	63.8833	10.8667	Steinkjer, Trøndelag fylke	NO
+Solbakken	o	69.0500	17.9667	Sørreisa, Troms fylke	NO
+Solberg	o	58.6167	8.8667	Tvedestrand, Agder fylke	NO
+Solberg	o	59.0239	9.9273	Larvik, Vestfold fylke	NO
+Solberg	o	59.1000	9.1000	Drangedal, Telemark fylke	NO
+Solberg	o	59.1500	10.1500	Sandefjord, Vestfold fylke	NO
+Solberg	o	59.2639	10.0941	Vestfold fylke	NO
+Solberg	o	59.3000	9.3667	Skien, Telemark fylke	NO
+Solberg	o	59.4010	10.4249	Vestfold fylke	NO
+Solberg	o	59.7177	10.7909	Ås, Akershus fylke	NO
+Solberg	o	59.7455	5.2693	Bømlo, Vestland fylke	NO
+Solberg	o	60.1143	24.1059	Raaseporin, Nyland	FI
+Solberg	o	62.9333	10.2333	Midtre Gauldal, Trøndelag fylke	NO
+Solberg	o	69.1650	17.8637	Senja, Troms fylke	NO
+Solberg Østre	o	59.3993	10.4252	Vestfold fylke	NO
+Solbergelva	o	59.7634	10.0787	Drammen, Buskerud	NO
+Solbergfoss	o	59.6333	11.2000	Indre Østfold, Østfold fylke	NO
+Solbergskogen	o	59.5010	10.2982	Holmestrand, Vestfold fylke	NO
+Solbergstua	o	59.3905	10.1982	Vestfold fylke	NO
+Solbjerg	o	55.4810	11.3480	Kalundborg Kommune, Själland	DK
+Solbjerg	o	55.4924	8.6103	Esbjerg Kommune, Syddanmark	DK
+Solbjerg	o	56.8093	10.1409	Rebild Kommune, Nordjylland	DK
+Solbjerg	o	56.8485	8.6995	Morsø Kommune, Nordjylland	DK
+Solbo	o	63.3379	22.4105	Vaasa, Österbotten	FI
+Solbu	o	63.2156	9.7935	Orkland, Trøndelag fylke	NO
+Sølberget	o	63.2778	9.7157	Orkland, Trøndelag fylke	NO
+Solbergaviken	v	58.9197	16.7214	Bettna, Flens kommun	SE
+Solbergaviken	v	58.9453	15.7121	Regna, Finspångs kommun	SE
+Solbergaviken	v	58.9849	17.0178	Ripsa, Nyköpings kommun	SE
+Solbergsviken	v	59.4832	17.3825	Veckholm, Enköpings kommun	SE
+Solbergsviken	v	63.0730	14.7836	Brunflo, Östersunds kommun	SE
+Solbergsviken	v	63.8664	17.5917	Anundsjö, Örnsköldsviks kommun	SE
+Solbodviken	v	60.9283	14.0117	Mora kommun	SE

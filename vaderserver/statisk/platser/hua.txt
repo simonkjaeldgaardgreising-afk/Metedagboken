@@ -1,0 +1,644 @@
+Huaröd	T	55.8409	13.9734	Kristianstads kommun	SE
+Huai'an	T	33.5886	119.0192	Jiangsu	CN	4556230
+Huainan	T	32.6264	116.9969	Anhui	CN	3033528
+Huaibei	T	33.9744	116.7917	Anhui	CN	1113321
+Huangshi	T	30.2471	115.0481	Hubei	CN	688090
+Huangpu	T	31.2378	121.4781	Shanghai	CN	656200
+Huambo	T	-12.7761	15.7392		AO	595304
+Huaihua	T	27.5634	110.0040	Hunan	CN	552622
+Huangshan	T	29.7114	118.3125	Anhui	CN	460786
+Huancayo	T	-12.0687	-75.2103	Junín	PE	456250
+Huanggang	T	30.4514	114.8704	Hubei	CN	366769
+Huayin	T	34.5653	110.0664	Shaanxi	CN	263352
+Huanren	T	41.2647	125.3667	Liaoning	CN	229953
+Huanggang	T	23.6770	116.9996	Guangdong	CN	225956
+Huánuco	T	-9.9288	-76.2399		PE	196627
+Huadian	T	42.9721	126.7411	Jilin	CN	139047
+Hua Hin	T	12.5707	99.9588	Prachuap Khiri Khan	TH	126355
+Huangzhou	T	30.4500	114.8000	Hubei	CN	122563
+Huaraz	T	-9.5261	-77.5287	Ancash	PE	118836
+Huacheng	T	24.0670	115.6131	Guangdong	CN	101165
+Hualien City	T	23.9769	121.6044	Taiwan	TW	99458
+Huazhou	T	21.6333	110.5833	Guangdong	CN	91701
+Huaidian	T	33.4333	115.0333	Henan	CN	89978
+Huaicheng	T	23.9195	112.1763	Guangdong	CN	89294
+Hualpén	T	-36.7891	-73.1017	Biobio	CL	86639
+Huaiyang	T	37.7615	114.5170	Hebei	CN	81861
+Huanglou	T	36.6471	118.6055	Shandong	CN	80055
+Huai Khwang	T	13.7768	100.5790	Bangkok	TH	78175
+Huankou	T	34.8700	116.6697	Jiangsu	CN	77758
+Huangmei	T	30.1924	116.0250	Hubei	CN	77633
+Huayuan	T	28.2863	117.2066	Jiangxi	CN	73732
+Huangchuan	T	32.1390	115.0429	Henan	CN	72663
+Huashan	T	34.6300	116.7358	Jiangsu	CN	71281
+Huamak	T	13.7578	100.6474	Bangkok	TH	67798
+Huajing	T	31.1220	121.4493	Shanghai	CN	67415
+Huanan	T	46.2362	130.5464	Heilongjiang	CN	66087
+Huanghua	T	35.8892	119.4578	Shandong	CN	65646
+Huaiyuan Chengguanzhen	T	32.9589	117.1657	Anhui	CN	65530
+Huaral	T	-11.4950	-77.2078	Lima	PE	62174
+Huangpi	T	30.8845	114.3779	Hubei	CN	57554
+Huauchinango	T	20.1738	-98.0549	Puebla	MX	56206
+Huangnihe	T	43.5583	128.0239	Jilin	CN	54959
+Huacho	T	-11.1172	-77.6058	Lima	PE	54545
+Hualong	T	36.9459	118.5886	Shandong	CN	52660
+Huamantla	T	19.3145	-97.9252	Tlaxcala	MX	51996
+Huancavelica	T	-12.7869	-74.9730		PE	49570
+Huangji	T	34.4333	116.9833	Jiangsu	CN	43038
+Huaquillas	T	-3.4752	-80.2308	El Oro	EC	39757
+Huangdi	T	38.8090	77.4486	Xinjiang	CN	34658
+Huatusco	T	19.1488	-96.9676	Veracruz	MX	31305
+Huatabampo	T	26.8265	-109.6421	Sonora	MX	30475
+Huatugou	T	38.2554	90.8679	Qinghai	CN	27000
+Hualmay	T	-11.0964	-77.6139	Lima	PE	26658
+Hualqui	T	-36.9727	-72.9356	Biobio	CL	24333
+Huamachuco	T	-7.8000	-78.0667	La Libertad	PE	21768
+Huaura	T	-11.0700	-77.5994	Lima	PE	20723
+Huangshan	T	26.8263	100.2191	Yunnan	CN	20136
+Huanta	T	-12.9333	-74.2500	Ayacucho	PE	18627
+Huai Yot	T	7.7894	99.6347	Trang	TH	16586
+Huarmey	T	-10.0681	-78.1522	Ancash	PE	16172
+Hualin	T	34.8256	104.7520	Gansu	CN	16103
+Huanuni	T	-18.2890	-66.8358	Oruro	BO	15492
+Huangsha	T	30.2636	107.3762	Chongqing	CN	14091
+Huangshui	T	30.2449	108.3895	Chongqing	CN	13563
+Huai Mek	T	16.5897	103.2355	Kalasin	TH	12352
+Huangmen	T	34.8448	106.1770	Gansu	CN	12194
+Huangjia	T	29.1240	108.0569	Chongqing	CN	11900
+Hua Sai	T	8.0441	100.3059	Provins Nakhon Si Thammarat	TH	11236
+Huangbai	T	30.9130	108.5825	Chongqing	CN	10949
+Huangchen	T	33.5831	105.6016	Gansu	CN	10635
+Huautla de Jiménez	T	18.1315	-96.8409	Puebla	MX	10528
+Huangxi	T	29.7678	108.5997	Chongqing	CN	9862
+La Huacana	T	18.9622	-101.8079	Michoacán de Ocampo	MX	9395
+Huaxing	T	29.5998	106.0696	Chongqing	CN	9316
+Huangzhu	T	33.9676	105.6827	Gansu	CN	9186
+Huasco	T	-28.4660	-71.2228	Atacama	CL	8977
+Huangping	T	33.3216	105.3322	Gansu	CN	8930
+Huancabamba	T	-5.2386	-79.4506	Piura	PE	8553
+La Huaca	T	-4.9117	-80.9600	Piura	PE	8468
+Huangying	T	29.2139	107.6853	Chongqing	CN	7955
+Huangtian	T	22.6289	113.8389	Guangdong	CN	7841
+Huancané	T	-15.2005	-69.7631	Puno	PE	7544
+Huanchaquito Alto	T	-8.0879	-79.0975	La Libertad	PE	7282
+Huafla	T	6.5637	-5.7997	Sassandra-Marahoue	CI	6782
+Huandacareo	T	19.9886	-101.2761	Michoacán de Ocampo	MX	6736
+Huantuo	T	39.2263	117.3239	Tianjin	CN	6561
+Huatian	T	28.9538	108.7046	Chongqing	CN	6378
+Huamuxtitlán	T	17.8024	-98.5639	Guerrero	MX	6063
+Huayan	T	30.2568	105.6423	Chongqing	CN	6050
+Huai Khot	T	15.2910	99.6166	Uthai Thani	TH	5940
+Huayucachi	T	-12.1382	-75.2232	Junín	PE	5827
+Huapinol	T	17.9229	-92.9109	Tabasco	MX	5768
+Hualahuises	T	24.8850	-99.6741	Nuevo León	MX	5687
+Hualañe	T	-34.9754	-71.8025	Maule Region	CL	5594
+Huanímaro	T	20.3679	-101.4988	Guanajuato	MX	5505
+Huayacocotla	T	20.5367	-98.4808	Veracruz	MX	5211
+Huasahuasi	T	-11.2653	-75.6472	Junín	PE	5146
+Huatai	T	31.3054	109.6515	Chongqing	CN	5028
+Huanggang	T	22.5180	114.0581	Guangdong	CN	5003
+Huangpu	T	22.7152	113.8389	Guangdong	CN	5000
+Huayu Estate	T	22.7192	113.8262	Guangdong	CN	5000
+Huarancante	T	-15.7680	-71.4595	Arequipa	PE	4638
+Huarichancara	T	-15.6397	-71.0611	Arequipa	PE	4445
+Huari	T	-9.3472	-77.1707	Ancash	PE	4406
+Huayna Alcalde	T	-14.2699	-71.0960	Cusco	PE	4298
+Huamancaca Chico	T	-12.0799	-75.2452	Junín	PE	4019
+Huangyangtan	T	38.2500	105.9833	Ningxia	CN	3984
+Huarte	T	42.8304	-1.5909	Navarra	ES	3879
+Huazulco	T	18.7529	-98.7754	Morelos	MX	3847
+Huautla	T	21.0314	-98.2873	Hidalgo	MX	3755
+Huanghe	T	29.8400	108.3645	Chongqing	CN	3740
+Huangala	T	-4.8415	-80.5995	Piura	PE	3739
+Huáncito	T	19.8490	-102.0679	Michoacán de Ocampo	MX	3722
+Huatajata	T	-16.2089	-68.7004	La Paz	BO	3700
+Huatecalco	T	18.6794	-99.1443	Morelos	MX	3332
+Huangcaotuo	T	39.1794	117.3216	Tianjin	CN	3170
+Huazuntlán	T	18.1567	-94.7931	Veracruz	MX	3160
+Huangzhuang	T	39.4817	117.5136	Tianjin	CN	3076
+Huaqingbei	T	22.5471	114.0873	Guangdong	CN	3021
+Huaquechula	T	18.7712	-98.5446	Puebla	MX	3005
+Huajicori	T	22.6367	-105.3197	Nayarit	MX	3004
+Huangzhuang	T	39.3147	117.0533	Tianjin	CN	2908
+Huangzhuang	T	39.3428	117.0551	Tianjin	CN	2908
+Huara	T	-19.9963	-69.7720	Región de Tarapacá	CL	2858
+Huamuchapa	T	16.9447	-99.3172	Guerrero	MX	2841
+Huangtian	T	26.4385	118.6240	Fujian	CN	2820
+Huangqiao	T	27.0219	110.8406	Hunan	CN	2600
+Hualcaltzinco	T	19.4006	-98.1600	Tlaxcala	MX	2599
+Huajintepec	T	16.6100	-98.2303	Oaxaca	MX	2567
+Huaniqueo de Morales	T	19.8987	-101.5046	Michoacán de Ocampo	MX	2566
+Huahuaxtla	T	19.9163	-97.6372	Puebla	MX	2471
+Huancullani	T	-16.6298	-69.3218	Puno	PE	2469
+Huaqiao	T	27.7081	110.1419	Hunan	CN	2240
+Huacapa y Amestoy	T	18.0532	-93.1982	Tabasco	MX	2146
+Huafu	T	22.5546	114.0649	Guangdong	CN	2102
+Huaxcaleca	T	19.2340	-97.0770	Puebla	MX	2081
+Huangmapu	T	22.6697	113.8599	Guangdong	CN	2075
+Huaxtla	T	20.7323	-103.6620	Jalisco	MX	2039
+Huajúmbaro	T	19.6815	-100.7411	Michoacán de Ocampo	MX	2037
+Huangtukuang	T	26.9153	110.4078	Hunan	CN	1990
+Huajoyuca	T	18.5124	-97.9374	Puebla	MX	1922
+Huanglong	T	26.5414	110.9344	Hunan	CN	1920
+Huangmaoyuan	T	27.4042	110.4747	Hunan	CN	1910
+Huamúchil	T	16.3694	-94.6686	Oaxaca	MX	1828
+Huajintlán	T	18.6097	-99.4244	Morelos	MX	1792
+Huangxikou	T	27.7189	110.3850	Hunan	CN	1770
+Huachuca City	T	31.6279	-110.3340	Arizona	US	1755
+Huapacal 2da. Sección (Punta Brava)	T	18.1972	-93.1719	Tabasco	MX	1750
+Huangjinjing	T	27.5856	110.8913	Hunan	CN	1710
+Huanusco	T	21.7723	-102.9722	Zacatecas	MX	1695
+Huay-Pix	T	18.5166	-88.4261	Quintana Roo	MX	1649
+Huautepec	T	18.1018	-96.7973	Oaxaca	MX	1620
+Huachichil	T	25.2114	-100.8259	Coahuila	MX	1616
+Huarina	T	-16.1907	-68.6009	La Paz	BO	1616
+Huáscato	T	20.4797	-102.2471	Jalisco	MX	1561
+Huayuan	T	26.9136	110.5358	Hunan	CN	1540
+Huazantlán del Río	T	16.2184	-95.1292	Oaxaca	MX	1514
+Huachinantla	T	18.2817	-98.9680	Puebla	MX	1465
+Huatasani	T	-15.0596	-69.8015	Puno	PE	1412
+Huay Max	T	20.0417	-88.5259	Quintana Roo	MX	1399
+Huai’an Shequ	T	26.0824	119.2447	Fujian	CN	1350
+Huajúmbaro	T	19.8699	-100.6050	Michoacán de Ocampo	MX	1281
+Huayacanes	T	17.9158	-95.2794	Veracruz	MX	1279
+La Huánica	T	19.4573	-99.5031	Mexiko	MX	1242
+Huaqiu	T	28.1166	106.6022	Guizhou	CN	1212
+Huapacal 1ra. Sección	T	17.9267	-93.7664	Tabasco	MX	1164
+Hualfín	T	-27.2253	-66.8332	Catamarca	AR	1095
+Huanguitío	T	19.3971	-100.4871	Michoacán de Ocampo	MX	1075
+Hualula	T	20.7087	-98.8362	Hidalgo	MX	1031
+Huajimic	T	21.6833	-104.3162	Nayarit	MX	1028
+Huanchillas	T	-33.6666	-63.6365	Córdoba	AR	1020
+Huaquirca	T	-14.3399	-72.8946	Apurímac	PE	962
+Huachinera	T	30.2102	-108.9586	Sonora	MX	938
+Huásabas	T	29.9083	-109.3010	Sonora	MX	935
+Huajojutla (El Azul)	T	18.5789	-99.5728	Guerrero	MX	931
+Huanca	T	-16.0329	-71.8779	Arequipa	PE	929
+Huaja	T	-6.5991	-76.7379	San Martín	PE	920
+Huanipaca	T	-13.4918	-72.9336	Apurímac	PE	910
+Huachocolpa	T	-13.0318	-74.9471	Huancavelica	PE	892
+Huacapampa	T	-6.9253	-78.1330	Cajamarca	PE	891
+Huacao	T	20.0436	-101.0226	Michoacán de Ocampo	MX	888
+Huaccana	T	-13.3879	-73.6900	Apurímac	PE	887
+Huanal	T	17.3056	-92.7228	Chiapas	MX	886
+Huazamota	T	22.5250	-104.4967	Durango	MX	877
+Huántar	T	-9.4519	-77.1752	Ancash	PE	859
+Huatlatlauca	T	18.6815	-98.0504	Puebla	MX	854
+Huanca Huanca	T	-12.9173	-74.6106	Huancavelica	PE	853
+Huautla	T	18.4400	-99.0247	Morelos	MX	852
+Huaynacotas	T	-15.1272	-72.8104	Arequipa	PE	849
+Huapacal 2da. Sección	T	17.9006	-93.7722	Tabasco	MX	844
+Huazalingo	T	20.9808	-98.5078	Hidalgo	MX	842
+Huangjin Yaozuxiang	T	26.4197	110.5550	Hunan	CN	840
+Huangjin’ao	T	27.6533	109.9492	Hunan	CN	830
+Huacachi	T	-9.3164	-76.9358	Ancash	PE	829
+Huata	T	-15.6151	-69.9715	Puno	PE	823
+Huaytará	T	-13.6044	-75.3531	Huancavelica	PE	818
+Huancas	T	-6.1737	-77.8647	Amazonas	PE	803
+Huaristemba	T	21.6605	-105.1570	Nayarit	MX	788
+Huaribamba	T	-12.2795	-74.9382	Huancavelica	PE	787
+Huanacastal	T	16.4744	-94.4674	Oaxaca	MX	783
+Huaracayo	T	-11.3519	-75.6274	Junín	PE	758
+Huanta	T	-3.4883	-72.0524	Loreto	PE	756
+Huasimal	T	-5.1521	-80.1669	Piura	PE	755
+Huachos	T	-13.2200	-75.5336	Huancavelica	PE	754
+Huanuara	T	-17.3136	-70.3222	Tacna	PE	750
+Huasicaj	T	-6.2196	-79.2946	Lambayeque	PE	735
+Huachis	T	-9.4099	-77.1004	Ancash	PE	734
+Huabal	T	-5.6128	-78.8996	Cajamarca	PE	732
+Huandoval	T	-8.3309	-77.9749	Ancash	PE	709
+Huanchuy	T	-9.3612	-78.1536	Ancash	PE	695
+Huaypira	T	-4.6448	-80.5383	Piura	PE	695
+Huacaltzingo	T	18.7994	-97.8608	Puebla	MX	693
+Huasicancha	T	-12.3319	-75.2822	Junín	PE	691
+La Huaca	T	-11.5273	-77.1986	Lima	PE	687
+Huatajo	T	20.1789	-101.4712	Michoacán de Ocampo	MX	683
+Huasta	T	-10.1236	-77.1464	Ancash	PE	681
+Huambo	T	-6.4290	-77.5379	Amazonas	PE	680
+Huayllapampa	T	-10.0552	-77.5352	Ancash	PE	679
+Huarán	T	-13.3125	-72.0284	Cusco	PE	649
+Huautla	T	17.8532	-100.1027	Guerrero	MX	646
+Huanchar	T	-11.8736	-75.3189	Junín	PE	644
+Huantashiri	T	-11.2069	-74.5225	Junín	PE	639
+Huapango	T	20.3653	-100.6834	Guanajuato	MX	630
+Hualcán	T	-9.2560	-77.6138	Ancash	PE	629
+Huancaya	T	-12.2034	-75.7993	Lima	PE	629
+Huarango Mocho	T	-14.1927	-75.6964	Ica	PE	625
+Huarapa	T	-9.7704	-76.2068	Huánuco	PE	622
+Huanacastal	T	16.1447	-93.8331	Chiapas	MX	605
+Huaxtla	T	19.8461	-97.5036	Puebla	MX	600
+Huaylillas	T	-8.1868	-77.3448	La Libertad	PE	598
+Huamantanga	T	-11.4998	-76.7490	Lima	PE	595
+Huancacarpa Alto	T	-5.1335	-79.5244	Piura	PE	594
+La Huapilla	T	20.4219	-99.3725	Hidalgo	MX	593
+Huapaque 1ra. Sección (Huapacón)	T	17.7469	-93.2581	Chiapas	MX	587
+Huayo	T	-10.4896	-76.3723	Pasco	PE	584
+Huayllahuara	T	-12.4095	-75.1783	Huancavelica	PE	581
+Huazalingo	T	21.2447	-98.8467	San Luis Potosí	MX	581
+Huamuchititán (El Huamuchito)	T	16.7465	-98.9560	Guerrero	MX	576
+Huaylas	T	-8.8723	-77.8930	Ancash	PE	576
+Huancaraylla	T	-13.7187	-74.1021	Ayacucho	PE	573
+Huaca Rajada	T	-6.7996	-79.6015	Lambayeque	PE	566
+Huambo	T	-13.6795	-74.1916	Ayacucho	PE	565
+Huangashanga	T	-6.8649	-78.2873	Cajamarca	PE	561
+Huapalegcan	T	19.9529	-97.6682	Puebla	MX	560
+Huancas	T	-13.4769	-73.3722	Apurímac	PE	559
+Huacho	T	-9.3063	-77.9505	Ancash	PE	557
+Huamanguilla	T	-14.0742	-75.6895	Ica	PE	557
+Huantán	T	-12.4567	-75.8121	Lima	PE	549
+Huanchán	T	-9.9427	-76.4917	Huánuco	PE	547
+Huazalinguillo	T	20.9909	-98.2472	Hidalgo	MX	545
+Huayana	T	-14.0507	-73.6093	Apurímac	PE	539
+Huasca de Ocampo	T	20.2039	-98.5760	Hidalgo	MX	538
+Huaylla	T	-10.1492	-76.1899	Huánuco	PE	534
+Huancayoc	T	-9.5046	-76.9976	Ancash	PE	533
+Huambo	T	-15.7304	-72.1081	Arequipa	PE	530
+Huayllapampa	T	-7.2166	-78.5350	Cajamarca	PE	524
+Huaynamota	T	21.9221	-104.5127	Nayarit	MX	523
+Huacoy	T	-11.8561	-77.0082	Lima	PE	522
+Huamanquiquia	T	-13.7285	-74.2731	Ayacucho	PE	518
+Huayllati	T	-13.9286	-72.4850	Apurímac	PE	515
+Huapango	T	19.9756	-99.6853	Mexiko	MX	505
+Huacchis	T	-9.2003	-76.7878	Ancash	PE	485
+Huambalpa	T	-13.7497	-73.9311	Ayacucho	PE	433
+Huayán	T	-9.8751	-77.7082	Ancash	PE	428
+Huancaray	T	-13.7586	-73.5275	Apurímac	PE	409
+Huallanca	T	-8.8183	-77.8619	Ancash	PE	400
+Huanchay	T	-9.7333	-77.8333	Ancash	PE	398
+Huacaña	T	-14.1736	-73.8864	Ayacucho	PE	395
+Huancano	T	-13.6000	-75.6167	Ica	PE	355
+Huaros	T	-11.4066	-76.5755	Lima	PE	341
+Huacllán	T	-9.7979	-77.6755	Ancash	PE	332
+Huaripampa	T	-8.9517	-77.8149	Ancash	PE	331
+Huangascar	T	-12.8996	-75.8311	Lima	PE	309
+Huaso	T	-8.2245	-78.4138	La Libertad	PE	301
+Huayllacayán	T	-10.2450	-77.4350	Ancash	PE	258
+Huayacundo Arma	T	-13.5340	-75.3147	Huancavelica	PE	250
+Huacaschuque	T	-8.3065	-78.0047	Ancash	PE	242
+Huampara	T	-12.3500	-76.1833	Lima	PE	241
+Huata	T	-9.0161	-77.8608	Ancash	PE	228
+Huasmín	T	-6.8376	-78.2450	Cajamarca	PE	216
+Huayllo	T	-14.1325	-73.2686	Apurímac	PE	178
+Huamatambo	T	-13.0946	-75.6774	Huancavelica	PE	174
+Huanchay	T	-10.5313	-77.4221	Ancash	PE	64
+Hua Taphan	T	15.6971	104.4916	Amnat Charoen	TH
+Huabeitun	T	38.6989	112.1005	Shanxi	CN
+Huabu	T	29.0182	118.3484	Zhejiang	CN
+Huac Huas	T	-14.1314	-74.9422	Ayacucho	PE
+Huacao	T	31.2069	121.2867	Shanghai	CN
+Huacar	T	-10.1603	-76.2369	Huánuco	PE
+Huacaybamba	T	-9.0382	-76.9529	Huánuco	PE
+Huachac	T	-12.0201	-75.3414	Junín	PE
+Huachacalla	T	-18.7930	-68.2616	Oruro	BO
+Huacheng	T	24.7885	102.8062	Yunnan	CN
+Huachocolpa	T	-12.0482	-74.5946	Huancavelica	PE
+Huachuan	T	47.0219	130.7113	Heilongjiang	CN
+Huachón	T	-10.6364	-75.9490	Pasco	PE
+Huacrachuco	T	-8.6500	-77.0833	Huánuco	PE
+Huacrapuquio	T	-12.1736	-75.2190	Junín	PE
+Huacun	T	28.5877	118.2945	Jiangxi	CN
+Huada	T	26.1007	119.2872	Fujian	CN
+Huadi	T	23.0977	113.2224	Guangdong	CN
+Huadian	T	41.2994	125.7772	Jilin	CN
+Huadong	T	23.4363	113.3229	Guangdong	CN
+Huafeng	T	25.0017	117.5275	Fujian	CN
+Huagai	T	31.5463	104.5553	Sichuan	CN
+Huagang	T	32.6102	119.8633	Jiangsu	CN
+Huage	T	29.2978	112.6583	Hunan	CN
+Huagu	T	30.9151	119.2948	Anhui	CN
+Huaguang	T	47.5229	126.4212	Heilongjiang	CN
+Huaguo	T	32.6428	110.6744	Hubei	CN
+Huaguoshan	T	34.6417	119.2333	Jiangsu	CN
+Huahai	T	40.3030	97.7364	Gansu	CN
+Huahu	T	23.0315	116.3520	Guangdong	CN
+Huai Krachao	T	14.3275	99.6677	Kanchanaburi	TH
+Huai Phueng	T	16.6504	103.9100	Kalasin	TH
+Huai Rat	T	14.9604	103.1891	Buri Ram	TH
+Huai Thalaeng	T	14.9970	102.6475	Nakhon Ratchasima	TH
+Huai Thap Than	T	15.0533	104.0275	Sisaket	TH
+Huaibei	T	40.3918	116.6946	Beijing	CN
+Huaibin	T	32.4671	115.4117	Henan	CN
+Huaidao	T	38.6785	112.2414	Shanxi	CN
+Huaihe	T	32.3464	113.5884	Hubei	CN
+Huaihelu	T	34.7112	113.6302	Henan	CN
+Huaikan	T	31.0706	119.6812	Zhejiang	CN
+Huailai	T	40.4044	115.5195	Hebei	CN
+Huailu	T	29.3433	120.3817	Zhejiang	CN
+Huainan	T	25.9891	117.7289	Fujian	CN
+Huaishu	T	33.2511	113.7252	Henan	CN
+Huaitu	T	26.1918	116.4697	Fujian	CN
+Huaiya	T	34.2075	107.8726	Shaanxi	CN
+Huaiyang	T	33.7495	114.8786	Henan	CN
+Huaizhong	T	27.0876	114.3595	Jiangxi	CN
+Huai’an	T	36.5835	107.8184	Gansu	CN
+Huai’an	T	40.6798	114.3770	Hebei	CN
+Huajiahe	T	31.4619	114.5294	Hubei	CN
+Huajialing	T	35.3793	105.0092	Gansu	CN
+Huajie	T	28.9233	119.9676	Zhejiang	CN
+Huajlaya	T	-20.6000	-64.5500	Chuquisaca	BO
+Huakoulongtan	T	24.5013	103.4134	Yunnan	CN
+Hualgayoc	T	-6.7643	-78.6069	Cajamarca	PE
+Hualhuas	T	-11.9715	-75.2506	Junín	PE
+Hualin	T	29.3687	115.9511	Jiangxi	CN
+Hualin	T	44.6829	129.6752	Heilongjiang	CN
+Hualingang	T	28.7063	116.6931	Jiangxi	CN
+Hualinsi	T	31.0038	111.6099	Hubei	CN
+Huallanca	T	-9.8980	-76.9409	Ancash	PE
+Huallhua	T	-12.4204	-74.4891	Ayacucho	PE
+Hualong	T	23.0452	113.4489	Guangdong	CN
+Hualong	T	32.1292	106.4625	Sichuan	CN
+Hualongyan	T	32.0626	110.5438	Hubei	CN
+Huama	T	33.7367	104.5397	Gansu	CN
+Huamachi	T	37.7852	107.4032	Ningxia	CN
+Huamali	T	-11.8072	-75.4244	Junín	PE
+Huamanguilla	T	-13.0112	-74.1733	Ayacucho	PE
+Huambi	T	-2.5365	-78.1632	Morona Santiago	EC
+Huambos	T	-6.4527	-78.9609	Cajamarca	PE
+Huamboya	T	-1.9456	-77.9910	Morona Santiago	EC
+Huameung	T	20.1489	103.8589	Houaphan	LA
+Huamin	T	47.1232	123.4531	Heilongjiang	CN
+Huaming	T	39.1617	117.3119	Tianjin	CN
+Huaminglou	T	28.0528	112.6142	Hunan	CN
+Huamu	T	31.2109	121.5439	Shanghai	CN
+Huancabamba	T	-10.3500	-75.5333	Pasco	PE
+Huancabamba	T	-13.7338	-73.3502	Apurímac	PE
+Huancaní	T	-11.8642	-75.4136	Junín	PE
+Huancapallac	T	-9.8941	-76.4146	Huánuco	PE
+Huancapi	T	-13.7567	-74.0667	Ayacucho	PE
+Huancarama	T	-13.6453	-73.0864	Apurímac	PE
+Huancarane	T	-13.5050	-71.6540	Cusco	PE
+Huancarqui	T	-16.0958	-72.4728	Arequipa	PE
+Huancaspata	T	-8.4567	-77.2983	La Libertad	PE
+Huanchaco	T	-8.0814	-79.1191	La Libertad	PE
+Huancheng	T	22.4723	113.3726	Guangdong	CN
+Huancheng	T	33.0145	112.5395	Henan	CN
+Huancheng	T	36.5756	107.2960	Gansu	CN
+Huancheng	T	40.5281	95.7659	Gansu	CN
+Huancuilou	T	37.5004	122.1140	Shandong	CN
+Huancán	T	-12.1063	-75.2170	Junín	PE
+Huandiqiao	T	30.2095	114.8234	Hubei	CN
+Huando	T	-12.5643	-74.9473	Huancavelica	PE
+Huanfeng	T	31.7167	118.1000	Anhui	CN
+Huangbai	T	25.9553	116.0060	Jiangxi	CN
+Huangbai	T	27.1865	119.7842	Fujian	CN
+Huangban	T	28.2538	109.1600	Guizhou	CN
+Huangbao	T	31.8274	111.3398	Hubei	CN
+Huangbao	T	35.0038	109.0249	Shaanxi	CN
+Huangbayi	T	32.7548	106.1267	Shaanxi	CN
+Huangbei	T	24.4115	115.7381	Guangdong	CN
+Huangbei	T	26.6922	115.8489	Jiangxi	CN
+Huangbei	T	27.3018	116.1242	Jiangxi	CN
+Huangben	T	24.6927	112.6847	Guangdong	CN
+Huangbizhuang	T	38.2505	114.3133	Hebei	CN
+Huangbu	T	22.7540	114.9566	Guangdong	CN
+Huangbu	T	23.9797	115.2999	Guangdong	CN
+Huangbu	T	26.7421	116.6533	Fujian	CN
+Huangca	T	24.1722	114.2237	Guangdong	CN
+Huangcai	T	28.1567	112.1211	Hunan	CN
+Huangcheng	T	28.3602	115.5616	Jiangxi	CN
+Huangcheng	T	37.6094	101.2006	Qinghai	CN
+Huangchi	T	31.3016	118.6004	Anhui	CN
+Huangcun	T	23.1290	113.4078	Guangdong	CN
+Huangcun	T	23.8355	115.2265	Guangdong	CN
+Huangcun	T	28.5107	120.0490	Zhejiang	CN
+Huangcun	T	29.7708	116.3200	Jiangxi	CN
+Huangcun	T	30.0145	118.4037	Anhui	CN
+Huangcun	T	30.6087	118.3270	Anhui	CN
+Huangdai	T	31.4362	120.5560	Jiangsu	CN
+Huangdao	T	34.0679	113.1591	Henan	CN
+Huangdi	T	40.2348	120.2662	Liaoning	CN
+Huangdimiao	T	33.7676	113.9857	Henan	CN
+Huangdu	T	28.4032	107.7443	Guizhou	CN
+Huangdu	T	31.2767	121.2078	Shanghai	CN
+Huangduobu	T	36.3068	106.0662	Ningxia	CN
+Huangfang	T	26.9797	116.8792	Fujian	CN
+Huanggang	T	23.0751	112.5100	Guangdong	CN
+Huanggang	T	24.1333	113.4989	Guangdong	CN
+Huanggang	T	28.4835	114.5435	Jiangxi	CN
+Huanggang	T	28.8607	114.7643	Jiangxi	CN
+Huanggang	T	29.1561	117.0034	Jiangxi	CN
+Huanggangshan	T	28.0106	117.7415	Jiangxi	CN
+Huangge	T	22.8285	113.5063	Guangdong	CN
+Huanggexi	T	27.8541	103.8611	Yunnan	CN
+Huanggong	T	44.5830	84.7702	Xinjiang	CN
+Huanggu	T	28.5808	117.9810	Jiangxi	CN
+Huanggu	T	29.2810	118.5605	Zhejiang	CN
+Huangguan	T	37.4433	122.1474	Shandong	CN
+Huanghe	T	34.5667	98.3167	Qinghai	CN
+Huanghou	T	33.4800	112.7570	Henan	CN
+Huanghu	T	30.4505	119.8065	Zhejiang	CN
+Huanghua	T	24.2092	112.9010	Guangdong	CN
+Huanghua	T	29.8626	116.5947	Jiangxi	CN
+Huanghua	T	30.8598	111.3785	Hubei	CN
+Huanghua	T	38.3721	117.3480	Hebei	CN
+Huanghuai	T	24.4684	115.7751	Guangdong	CN
+Huanghuatala	T	42.6572	120.7769	Inner Mongolia	CN
+Huanghuatan	T	39.6536	113.8419	Shanxi	CN
+Huanghuatang	T	32.9125	118.7798	Jiangsu	CN
+Huangji	T	32.3114	112.1326	Hubei	CN
+Huangjiabu	T	30.1436	120.9557	Zhejiang	CN
+Huangjiakou	T	30.0693	113.5498	Hubei	CN
+Huangjiang	T	22.9160	114.0040	Guangdong	CN
+Huangjiapu	T	29.1133	111.2876	Hunan	CN
+Huangjiazhai	T	36.8678	101.7129	Qinghai	CN
+Huangjin	T	23.9936	116.3741	Guangdong	CN
+Huangjin	T	29.7767	115.4818	Jiangxi	CN
+Huangjin	T	30.3786	108.0016	Chongqing	CN
+Huangjinbu	T	28.4792	116.8029	Jiangxi	CN
+Huangjindong	T	28.6516	114.0549	Hunan	CN
+Huangjindong	T	29.9518	109.0769	Hubei	CN
+Huangjing	T	31.6518	121.1050	Jiangsu	CN
+Huangjingba	T	28.0136	103.9985	Yunnan	CN
+Huangkeng	T	25.0585	113.8190	Guangdong	CN
+Huangkeng	T	25.2243	114.5054	Guangdong	CN
+Huangli	T	25.9117	117.3758	Fujian	CN
+Huangli	T	31.6355	119.7121	Jiangsu	CN
+Huanglian	T	28.4883	107.0081	Guizhou	CN
+Huangliang	T	31.2639	110.8256	Hubei	CN
+Huangliang	T	34.0935	108.8945	Shaanxi	CN
+Huangliao	T	27.9461	119.8860	Zhejiang	CN
+Huanglin	T	25.9180	115.6209	Jiangxi	CN
+Huangling	T	21.8344	111.1544	Guangdong	CN
+Huangling	T	29.7999	116.5652	Jiangxi	CN
+Huangliu	T	18.5026	108.7892	Hainan	CN
+Huanglong	T	29.0281	114.0318	Jiangxi	CN
+Huanglong	T	31.9739	112.4558	Hubei	CN
+Huanglong	T	32.6828	110.5649	Hubei	CN
+Huangludian	T	33.2563	112.6356	Henan	CN
+Huangma	T	28.3521	116.0120	Jiangxi	CN
+Huangmao	T	28.1077	114.0727	Jiangxi	CN
+Huangmao	T	32.0919	106.3971	Sichuan	CN
+Huangmei	T	30.0790	115.9388	Hubei	CN
+Huangmu	T	31.0772	118.3587	Anhui	CN
+Huangnaihai	T	35.6157	102.0055	Qinghai	CN
+Huangnan	T	28.5291	120.6813	Zhejiang	CN
+Huangni	T	42.5564	127.2965	Jilin	CN
+Huangnibao	T	39.7182	98.8195	Gansu	CN
+Huangpo	T	21.3168	110.5882	Guangdong	CN
+Huangpu	T	22.7167	113.3366	Guangdong	CN
+Huangpu	T	23.1086	113.4565	Guangdong	CN
+Huangpu	T	25.4320	113.1737	Guangdong	CN
+Huangqi	T	24.1684	114.2216	Guangdong	CN
+Huangqi	T	26.3240	119.8837	Fujian	CN
+Huangqiang	T	23.1514	115.4186	Guangdong	CN
+Huangqiao	T	27.3167	115.0435	Jiangxi	CN
+Huangqiao	T	27.7795	119.7973	Zhejiang	CN
+Huangqiao	T	32.2407	120.2328	Jiangsu	CN
+Huangqu	T	40.2782	94.7027	Gansu	CN
+Huangrangping	T	28.6833	111.0000	Hunan	CN
+Huangsangkou	T	30.0142	115.3280	Hubei	CN
+Huangsha	T	24.1709	114.8436	Guangdong	CN
+Huangsha	T	28.9229	114.6715	Jiangxi	CN
+Huangsha	T	33.1330	106.7869	Shaanxi	CN
+Huangshagang	T	28.3159	115.3675	Jiangxi	CN
+Huangshaling	T	28.2436	117.9528	Jiangxi	CN
+Huangshan	T	29.5732	120.3245	Zhejiang	CN
+Huangshanguan	T	37.5438	120.2757	Shandong	CN
+Huangshankou	T	33.0409	113.3170	Henan	CN
+Huangshapu	T	29.7420	114.6799	Hubei	CN
+Huangshe	T	24.8067	115.8367	Guangdong	CN
+Huangshi	T	23.2097	113.2633	Guangdong	CN
+Huangshi	T	24.3401	115.2625	Guangdong	CN
+Huangshi	T	25.3779	119.0724	Fujian	CN
+Huangshi	T	26.2416	115.9343	Jiangxi	CN
+Huangshi	T	29.1823	111.1951	Hunan	CN
+Huangshi	T	31.0002	108.7186	Chongqing	CN
+Huangtan	T	26.6771	117.3205	Fujian	CN
+Huangtan	T	29.2961	121.3583	Zhejiang	CN
+Huangtan	T	29.5224	117.0784	Jiangxi	CN
+Huangtan	T	30.6608	113.0848	Hubei	CN
+Huangtan	T	30.9035	113.5710	Hubei	CN
+Huangtang	T	23.6924	114.9913	Guangdong	CN
+Huangtang	T	26.0394	112.0350	Hunan	CN
+Huangtang	T	31.7838	119.6895	Jiangsu	CN
+Huangtian	T	23.4464	112.5317	Guangdong	CN
+Huangtian	T	23.8765	114.9866	Guangdong	CN
+Huangtian	T	27.7656	118.9331	Zhejiang	CN
+Huangtian	T	29.7197	118.6439	Anhui	CN
+Huangtianfan	T	29.1675	120.1361	Zhejiang	CN
+Huangtong	T	19.8350	109.8439	Hainan	CN
+Huangtu	T	28.7039	108.2640	Guizhou	CN
+Huangtu	T	31.8744	120.0365	Jiangsu	CN
+Huangtudian	T	28.7325	111.6811	Hunan	CN
+Huangtugang	T	27.8954	115.2283	Jiangxi	CN
+Huangtugang	T	31.3838	115.0762	Hubei	CN
+Huangtuling	T	40.4132	122.7914	Liaoning	CN
+Huangwan	T	30.3671	120.7953	Zhejiang	CN
+Huangwei	T	29.6888	118.6400	Anhui	CN
+Huangwu	T	29.0845	121.1661	Zhejiang	CN
+Huangxi	T	28.3341	116.8767	Jiangxi	CN
+Huangxiekou	T	30.0330	112.8526	Hubei	CN
+Huangyang	T	28.2963	120.3515	Zhejiang	CN
+Huangyang	T	28.2967	107.0747	Guizhou	CN
+Huangyang	T	32.2388	106.3687	Sichuan	CN
+Huangyangcheng	T	41.4317	112.3844	Inner Mongolia	CN
+Huangyuan Chengguanzhen	T	36.6875	101.2708	Qinghai	CN
+Huangze	T	29.5789	120.9236	Zhejiang	CN
+Huangzhai	T	29.4486	119.9957	Zhejiang	CN
+Huangzhai	T	38.0751	112.6595	Shanxi	CN
+Huangzhan	T	31.5793	114.4983	Hubei	CN
+Huangzhawan	T	40.3837	97.0626	Gansu	CN
+Huangzhu	T	19.4785	110.4387	Hainan	CN
+Huangzhuang	T	28.4773	116.9517	Jiangxi	CN
+Huangzhuzhou	T	29.1174	112.0847	Hunan	CN
+Huang’ao	T	28.9796	114.8060	Jiangxi	CN
+Huaniao	T	30.8503	122.6914	Zhejiang	CN
+Huanoquite	T	-13.6828	-72.0167	Cusco	PE
+Huanshan	T	29.9314	119.9246	Zhejiang	CN
+Huanshan	T	47.7243	130.6461	Heilongjiang	CN
+Huansheng	T	46.8121	127.3210	Heilongjiang	CN
+Huanshi	T	22.5936	113.0666	Guangdong	CN
+Huanxi	T	26.1740	119.3538	Fujian	CN
+Huanxi	T	26.5638	113.6010	Hunan	CN
+Huanza	T	-11.6567	-76.5033	Lima	PE
+Huapi	T	38.3116	114.5564	Hebei	CN
+Huaping	T	25.0130	113.5729	Guangdong	CN
+Huaping	T	28.0392	107.7928	Guizhou	CN
+Huaping	T	30.4432	109.9881	Hubei	CN
+Huaqiao	T	27.5949	118.7167	Fujian	CN
+Huaqiao	T	28.5161	117.0429	Jiangxi	CN
+Huaqiao	T	28.5349	114.9594	Jiangxi	CN
+Huaqiao	T	28.9234	121.4771	Zhejiang	CN
+Huaqiao	T	30.0128	115.7169	Hubei	CN
+Huaqiao	T	30.3604	107.6948	Chongqing	CN
+Huaqiao	T	31.1871	118.6923	Anhui	CN
+Huaqiao	T	31.3016	121.0846	Jiangsu	CN
+Huaranchal	T	-7.6833	-78.4500	La Libertad	PE
+Huarango	T	-5.2728	-78.7758	Cajamarca	PE
+Huariaca	T	-10.4417	-76.1903	Pasco	PE
+Huaricolca	T	-11.5117	-75.6522	Junín	PE
+Huaripampa	T	-11.8082	-75.4714	Junín	PE
+Huarmaca	T	-5.5658	-79.5219	Piura	PE
+Huaro	T	-13.6883	-71.6358	Cusco	PE
+Huarocondo	T	-13.4133	-72.2064	Cusco	PE
+Huarong	T	30.5333	114.7333	Hubei	CN
+Huashan	T	23.4500	113.2675	Guangdong	CN
+Huashan	T	30.5428	114.5141	Hubei	CN
+Huashan	T	41.8844	126.8661	Jilin	CN
+Huashan	T	46.2271	127.3660	Heilongjiang	CN
+Huashanzi	T	41.6266	112.2722	Inner Mongolia	CN
+Huashe	T	30.1128	120.4823	Zhejiang	CN
+Huashi	T	22.7660	111.6853	Guangdong	CN
+Huashi	T	31.8344	120.4634	Jiangsu	CN
+Huashixia	T	35.1167	98.8000	Qinghai	CN
+Huashu	T	41.9908	127.2175	Jilin	CN
+Huata	T	-19.0167	-65.2500	Chuquisaca	BO
+Huatan	T	28.2630	120.8163	Zhejiang	CN
+Huatan	T	30.3289	118.5381	Anhui	CN
+Huatanshan	T	28.7109	117.8151	Jiangxi	CN
+Huating	T	25.3816	118.8879	Fujian	CN
+Huating	T	28.4339	117.4422	Jiangxi	CN
+Huating	T	31.4624	121.2371	Shanghai	CN
+Huaxi	T	29.1949	120.1591	Zhejiang	CN
+Huaxi	T	31.1992	113.8595	Hubei	CN
+Huaxiang	T	39.8314	116.3253	Beijing	CN
+Huaxijie	T	24.0750	103.0140	Yunnan	CN
+Huaxin	T	31.2469	121.2182	Shanghai	CN
+Huaxing	T	25.6933	117.8858	Fujian	CN
+Huaxu	T	34.2249	109.1823	Shaanxi	CN
+Huaya	T	33.6574	105.6529	Gansu	CN
+Huayang	T	30.0709	118.5903	Anhui	CN
+Huayang	T	31.9517	119.1628	Jiangsu	CN
+Huayang	T	34.4155	109.9939	Shaanxi	CN
+Huayhuay	T	-11.7235	-75.9051	Junín	PE
+Huayllabamba	T	-13.3381	-72.0653	Cusco	PE
+Huayllabamba	T	-8.5360	-77.5677	Ancash	PE
+Huayllas	T	-19.1697	-65.3261	Chuquisaca	BO
+Huayllay	T	-11.0037	-76.3645	Pasco	PE
+Huayllay Grande	T	-12.9424	-74.7018	Huancavelica	PE
+Huayllán	T	-8.8581	-77.4357	Ancash	PE
+Huayrapata	T	-15.3214	-69.3414	Puno	PE
+Huayuan	T	28.5881	109.4758	Hunan	CN
+Huayuan	T	29.5964	115.3205	Jiangxi	CN
+Huayuan	T	31.3142	114.0178	Hubei	CN
+Huayuan	T	32.7224	113.3196	Henan	CN
+Huayuan	T	33.9661	103.7677	Gansu	CN
+Huayuan	T	34.0750	119.4500	Jiangsu	CN
+Huayuan	T	46.9772	124.9104	Heilongjiang	CN
+Huayuandao	T	39.1485	117.1423	Tianjin	CN
+Huayuankou	T	42.2867	127.0633	Jilin	CN
+Huayuanli	T	29.9650	117.0147	Anhui	CN
+Huayue	T	24.6210	102.7522	Yunnan	CN
+Huayun	T	27.5761	114.1350	Jiangxi	CN
+Huazangsi	T	36.9765	103.1352	Gansu	CN
+Huazhai	T	38.6219	100.3583	Gansu	CN
+Huazhaizi	T	38.5000	101.2167	Gansu	CN
+Huazhou	T	34.5152	109.7576	Shaanxi	CN
+Huazhu	T	34.7860	109.1957	Shaanxi	CN
+Huazhuang	T	31.4833	120.3430	Jiangsu	CN
+Huabergsgölen	s	58.6028	15.5744	Stjärnorp, Linköpings kommun	SE
+Huaspjället	s	56.3660	15.2165	Backaryd, Ronneby kommun	SE
+Huarelva	a	61.8246	5.5224	Bremanger, Vestland fylke	NO
+Huaren	a	63.1634	10.4295	Melhus, Trøndelag fylke	NO
+Huarvatnet	s	61.8136	5.5009	Bremanger, Vestland fylke	NO
+Huáššijáávráš	s	68.7636	28.6721	Pohjois-Lappi, Lappland	FI
+Huáššijáávráš	s	68.8343	28.5232	Pohjois-Lappi, Lappland	FI
+Huáššijáávráš	s	68.8365	28.5631	Pohjois-Lappi, Lappland	FI
+Huáššijáávráš	s	69.0009	26.7362	Pohjois-Lappi, Lappland	FI
+Huáššijävri	s	68.8866	26.2130	Pohjois-Lappi, Lappland	FI
+Huáššiluobbâlâš	s	69.3960	28.3646	Pohjois-Lappi, Lappland	FI
+Huáššilááduš	s	69.2254	27.3092	Pohjois-Lappi, Lappland	FI
+Huåna	a	58.3872	7.6729	Vennesla, Agder fylke	NO
+Hualt	o	56.8512	13.7587	Angelstad, Ljungby kommun	SE
+Hualtet	o	56.4901	13.6353	Markaryd, Markaryds kommun	SE
+Huatorpet	o	60.6038	12.2847	Åsnes, Innlandet fylke	NO

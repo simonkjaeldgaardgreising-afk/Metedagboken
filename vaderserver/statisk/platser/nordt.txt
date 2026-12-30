@@ -1,0 +1,161 @@
+Nordtjärn	s	60.0167	14.7000		SE
+Nordtjärnen	s	57.6261	12.0619	Mölndal, Mölndals kommun	SE
+Nordtjärnen	s	59.1011	11.3204	Lommeland, Strömstads kommun	SE
+Nordtjärnen	s	59.7416	15.4907	Ramsberg, Lindesbergs kommun	SE
+Nordtjärnen	s	59.9855	15.2636	Norrbärke, Smedjebackens kommun	SE
+Nordtjärnen	s	60.0882	14.4504	Säfsnäs, Ludvika kommun	SE
+Nordtjärnen	s	60.2743	13.9320	Malung, Malung-Sälens kommun	SE
+Nordtjärnen	s	62.8110	13.7216	Åsarne, Bergs kommun	SE
+Nordtjärnen	s	62.8145	13.8775	Myssjö, Bergs kommun	SE
+Nordtjärnen	s	65.0406	16.8958	Stensele, Storumans kommun	SE
+Nordtjärnen	s	65.2180	17.0443	Stensele, Storumans kommun	SE
+Nordtjärnen	s	66.0194	20.0370	Jokkmokk, Jokkmokks kommun	SE
+Nordtjärnet	s	59.8024	11.9814	Skillingmark, Eda kommun	SE
+Nordtjärnsbäcken	a	60.0771	14.4648	Säfsnäs, Ludvika kommun	SE
+Nordtjärnsälven	a	59.9929	14.7159	Hällefors kommun	SE
+Nordtorpsbäcken	a	59.6779	12.8248	Brunskog, Arvika kommun	SE
+Nordtorpstjärnen	s	59.3974	12.5924	Stavnäs, Arvika kommun	SE
+Nordträsket	s	65.5430	16.6628	Sorsele kommun	SE
+Nordtärnen	s	58.7751	14.5562	Tived, Laxå kommun	SE
+Norra Nordtjärnen	s	60.0111	14.7012	Säfsnäs, Ludvika kommun	SE
+Nördtjärnbäcken	a	63.9888	19.3567	Bjurholm, Bjurholms kommun	SE
+Nördtjärnbäcken	a	65.0232	19.2643	Norsjö kommun	SE
+Nördtjärnen	s	63.2535	18.5843	Nätra, Örnsköldsviks kommun	SE
+Nördtjärnen	s	63.5699	16.0569	Ramsele, Sollefteå kommun	SE
+Nördtjärnen	s	63.6196	16.7344	Junsele, Sollefteå kommun	SE
+Nördtjärnen	s	63.6832	16.6043	Ramsele, Sollefteå kommun	SE
+Nördtjärnen	s	63.9934	19.3501	Bjurholm, Bjurholms kommun	SE
+Nördtjärnen	s	64.0554	20.5691	Sävar, Umeå kommun	SE
+Nördtjärnen	s	64.1046	16.2485	Tåsjö, Strömsunds kommun	SE
+Nördtjärnen	s	64.1549	16.6512	Dorotea kommun	SE
+Nördtjärnen	s	64.2518	20.8132	Bygdeå, Robertsfors kommun	SE
+Nördtjärnen	s	64.2586	15.8140	Tåsjö, Strömsunds kommun	SE
+Nördtjärnen	s	64.4039	21.3725	Lövånger, Skellefteå kommun	SE
+Nördtjärnen	s	64.9269	19.1964	Norsjö kommun	SE
+Nördtjärnen	s	64.9447	19.5995	Norsjö kommun	SE
+Nördtjärnen	s	65.0183	19.2618	Norsjö kommun	SE
+Nördtjärnen	s	65.0354	18.8703	Malå kommun	SE
+Nördtjärnen	s	66.0209	22.9091	Töre, Kalix kommun	SE
+Nördträsket	s	64.3162	20.3034	Sävar, Umeå kommun	SE
+Nördträsket	s	64.3840	21.1323	Lövånger, Skellefteå kommun	SE
+Nördträsket	s	64.6958	20.9154	Skellefteå kommun	SE
+Nördträsket	s	65.0247	20.7568	Byske, Skellefteå kommun	SE
+Södra Nordtjärnen	s	60.0001	14.7081	Hällefors kommun	SE
+Nordtindtjørna	s	66.0101	13.5525	Vefsn, Nordland fylke	NO
+Nordtjenn	s	58.5845	8.8730	Tvedestrand, Agder fylke	NO
+Nordtjenn	s	59.1931	9.3858	Skien, Telemark fylke	NO
+Nordtjenna	s	58.4417	8.6548	Arendal, Agder fylke	NO
+Nordtjern	s	58.6750	8.9317	Tvedestrand, Agder fylke	NO
+Nordtjern	s	58.6989	8.7657	Vegårshei, Agder fylke	NO
+Nordtjern	s	60.3814	10.9598	Hurdal, Akershus fylke	NO
+Nordtjern	s	60.4032	9.4507	Flå, Buskerud	NO
+Nordtjern	s	60.5260	9.2917	Nesbyen, Buskerud	NO
+Nordtjernet	s	60.2852	9.7595	Ringerike, Buskerud	NO
+Nordtjernet	s	60.3000	10.6694	Lunner, Akershus fylke	NO
+Nordtjernet	s	60.3977	10.4685	Gran, Innlandet fylke	NO
+Nordtjernet	s	60.6843	11.6034	Løten, Innlandet fylke	NO
+Nordtjernet	s	60.7044	10.7252	Vestre Toten, Innlandet fylke	NO
+Nordtjuvtjønna	s	62.5970	10.1602	Tynset, Innlandet fylke	NO
+Nordtjødn	s	58.2063	6.7423	Farsund, Agder fylke	NO
+Nordtjønn	s	58.3286	7.0775	Kvinesdal, Agder fylke	NO
+Nordtjønn	s	58.3388	7.6851	Vennesla, Agder fylke	NO
+Nordtjønn	s	58.6581	7.7809	Evje og Hornnes, Agder fylke	NO
+Nordtjønn	s	59.9659	8.3504	Tinn, Telemark fylke	NO
+Nordtjønna	s	58.0920	7.4730	Lindesnes, Agder fylke	NO
+Nordtjønna	s	63.7095	10.2375	Indre Fosen, Trøndelag fylke	NO
+Nordtjønna	s	63.9125	12.0945	Verdal, Trøndelag fylke	NO
+Nordtjønna	s	64.1644	10.7631	Namsos, Trøndelag fylke	NO
+Nordtjønna	s	64.2516	12.1564	Snåase - Snåsa, Trøndelag fylke	NO
+Nordtjønna	s	64.8762	13.8581	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Nordtjønna	s	65.5607	14.0308	Hattfjelldal, Nordland fylke	NO
+Nordtjønna	s	65.5650	14.1512	Hattfjelldal, Nordland fylke	NO
+Nordtjønna	s	66.3576	14.2049	Rana, Nordland fylke	NO
+Nordtjønna	s	68.3926	14.4599	Vågan, Nordland fylke	NO
+Nordtjønnbekken	a	64.8732	13.8567	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Nordtjørn	s	62.5888	10.6146	Tynset, Innlandet fylke	NO
+Nordtjørna	s	58.9410	6.2155	Sandnes, Rogaland fylke	NO
+Nordtjørna	s	58.9608	8.7751	Nissedal, Telemark fylke	NO
+Nordtjørna	s	64.0412	10.3380	Åfjord, Trøndelag fylke	NO
+Nordtjørna	s	65.5668	14.2999	Hattfjelldal, Nordland fylke	NO
+Nordtjørna	s	65.6352	14.1152	Hattfjelldal, Nordland fylke	NO
+Nordtjørna	s	65.6386	13.4950	Grane, Nordland fylke	NO
+Nordtjørni	s	60.2499	9.0358	Nore og Uvdal, Buskerud	NO
+Nordtorpbekken	a	61.1562	9.0087	Øystre Slidre, Innlandet fylke	NO
+Nordtrolltjørna	s	65.5546	12.6299	Brønnøy, Nordland fylke	NO
+Nedre Nordtorp	o	59.3972	12.6106	Stavnäs, Arvika kommun	SE
+Nordtag	o	57.8591	11.9037	Ytterby, Kungälvs kommun	SE
+Nordtaga	o	58.1743	11.8317	Långelanda, Orust kommun	SE
+Nordtakan	o	57.8958	11.8985	Kareby, Kungälvs kommun	SE
+Nordtakan	o	58.1442	11.7758	Långelanda, Orust kommun	SE
+Nordtjärn	o	59.0264	12.2542	Laxarby, Bengtsfors kommun	SE
+Nordtjärnskojan	o	66.0200	19.9950	Jokkmokk, Jokkmokks kommun	SE
+Nordtomten	o	59.3237	12.8351	Gillberga, Säffle kommun	SE
+Nordtomten	o	59.4251	12.9577	Värmskog, Grums kommun	SE
+Nordtomten	o	59.4571	12.9664	Värmskog, Grums kommun	SE
+Nordtomten	o	59.4724	12.9005	Värmskog, Grums kommun	SE
+Nordtomten	o	59.4769	12.7885	Stavnäs, Arvika kommun	SE
+Nordtomten	o	59.4920	12.9286	Värmskog, Grums kommun	SE
+Nordtomten	o	59.4955	12.8675	Värmskog, Grums kommun	SE
+Nordtomten	o	59.5059	12.8855	Värmskog, Grums kommun	SE
+Nordtomten	o	59.5417	12.7567	Stavnäs, Arvika kommun	SE
+Nordtomten	o	59.5560	12.8491	Stavnäs, Arvika kommun	SE
+Nordtomten	o	59.5567	12.8915	Värmskog, Grums kommun	SE
+Nordtomten	o	59.5872	12.6606	Högerud, Arvika kommun	SE
+Nordtomten	o	59.5960	12.8000	Högerud, Arvika kommun	SE
+Nordtomten	o	59.5994	12.7194	Högerud, Arvika kommun	SE
+Nordtomten	o	59.6669	12.5319	Arvika kommun	SE
+Nordtomten	o	59.7047	12.6327	Arvika kommun	SE
+Nordtomten	o	59.8405	12.4351	Eda kommun	SE
+Nordtomten	o	59.8478	12.8013	Mangskog, Arvika kommun	SE
+Nordtomten	o	59.9462	12.3473	Eda kommun	SE
+Nordtorp	o	57.7301	12.7910	Sandhult, Borås kommun	SE
+Nordtorp	o	57.8167	13.0407	Fristad, Borås kommun	SE
+Nordtorp	o	57.9139	13.2544	Murum, Ulricehamns kommun	SE
+Nordtorp	o	57.9441	14.0044	Gustav Adolf, Habo kommun	SE
+Nordtorp	o	57.9678	13.8602	Sandhem, Mullsjö kommun	SE
+Nordtorp	o	58.1884	13.9789	Agnetorp, Tidaholms kommun	SE
+Nordtorp	o	58.2292	12.4260	Väne-Åsaka, Trollhättan kommun	SE
+Nordtorp	o	58.3393	14.2702	Hjo kommun	SE
+Nordtorp	o	58.4423	13.2530	Lindärva, Lidköpings kommun	SE
+Nordtorp	o	58.4819	13.0285	Mellby, Lidköpings kommun	SE
+Nordtorp	o	58.4867	12.8653	Tådene, Lidköpings kommun	SE
+Nordtorp	o	58.5725	12.3895	Brålanda, Vänersborgs kommun	SE
+Nordtorp	o	58.6243	13.5534	Forshem, Götene kommun	SE
+Nordtorp	o	58.6444	13.8383	Ullervad, Mariestads kommun	SE
+Nordtorp	o	58.6573	14.5136	Undenäs, Karlsborgs kommun	SE
+Nordtorp	o	58.6618	13.9262	Utby, Mariestads kommun	SE
+Nordtorp	o	58.6680	14.2063	Halna, Töreboda kommun	SE
+Nordtorp	o	58.6778	13.9149	Ullervad, Mariestads kommun	SE
+Nordtorp	o	58.6922	13.1168	Otterstad, Lidköpings kommun	SE
+Nordtorp	o	58.7093	13.8986	Hassle, Mariestads kommun	SE
+Nordtorp	o	58.7219	14.0642	Fredsberg, Töreboda kommun	SE
+Nordtorp	o	58.7594	13.7488	Torsö, Mariestads kommun	SE
+Nordtorp	o	58.7701	14.1912	Fredsberg, Töreboda kommun	SE
+Nordtorp	o	58.8286	14.3243	Älgarås, Töreboda kommun	SE
+Nordtorp	o	59.0838	11.2553	Hogdal, Strömstads kommun	SE
+Nordtorp	o	59.1279	14.1019	Visnums-Kil, Kristinehamns kommun	SE
+Nordtorp	o	59.2768	12.7503	Gillberga, Säffle kommun	SE
+Nordtorp	o	59.2823	17.0557	Åker, Strängnäs kommun	SE
+Nordtorp	o	60.0076	14.7850	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nordtorpet	o	57.9659	13.5280	Humla, Ulricehamns kommun	SE
+Nordtorpet	o	57.9835	13.5934	Solberga, Falköpings kommun	SE
+Nordtorpet	o	58.2909	14.2001	Hjo kommun	SE
+Nordtorpet	o	58.3890	15.9969	Örtomta, Linköpings kommun	SE
+Nordtorpet	o	59.6664	12.4960	Arvika kommun	SE
+Nordtorpet	o	59.6750	12.8244	Brunskog, Arvika kommun	SE
+Nordtorpet	o	60.5980	12.7280	Södra Finnskoga, Torsby kommun	SE
+Nordtorpet	o	63.2922	14.6433	Ås, Krokoms kommun	SE
+Nordtorpssätern	o	60.2741	13.2395	Norra Ny, Torsby kommun	SE
+Nordtäkten	o	60.5659	15.2158	Gagnef, Gagnefs kommun	SE
+Nordtäppan	o	59.6592	17.5290	Häggeby, Håbo kommun	SE
+Nordtången	o	58.1182	13.2501	Hällestad, Falköpings kommun	SE
+Västra Nordtorp	o	58.9840	13.1187	Millesvik, Säffle kommun	SE
+Östra Nordtorp	o	58.9839	13.1378	Millesvik, Säffle kommun	SE
+Övre Nordtorp	o	59.3967	12.6300	Stavnäs, Säffle kommun	SE
+Övre Nordtorp	o	59.3990	12.5870	Stavnäs, Arvika kommun	SE
+Nordtun	o	66.7902	13.5012	Meløy, Nordland fylke	NO
+Nordtømme	o	63.1333	10.2333	Melhus, Trøndelag fylke	NO
+Nordtømmesvollan	o	63.0656	10.0484	Melhus, Trøndelag fylke	NO
+Nordtomtviken	v	59.5539	12.8936	Värmskog, Grums kommun	SE
+Nördträsket	v	64.6552	19.5007	Burträsk, Skellefteå kommun	SE
+Nördträsket	v	65.1019	20.1088	Jörn, Skellefteå kommun	SE

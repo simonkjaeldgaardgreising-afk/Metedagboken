@@ -1,0 +1,188 @@
+Qingdao	T	36.0649	120.3804	Shandong	CN	7172451
+Qingyang	T	35.7098	107.6445	Gansu	CN	2125400
+Qingyuan	T	23.7000	113.0333	Guangdong	CN	1738424
+Qinzhou	T	21.9825	108.6506	Guangxi	CN	1296300
+Qingpu	T	31.1539	121.1141	Shanghai	CN	1271424
+Qinhuangdao	T	39.9410	119.5894	Hebei	CN	759718
+Qingshan	T	40.6631	109.8817	Inner Mongolia	CN	719255
+Qina	T	26.1642	32.7267	Qena	EG	252883
+Qingzhou	T	36.6967	118.4797	Shandong	CN	236406
+Qingnian	T	36.8409	115.7109	Shandong	CN	110046
+Qincheng	T	27.2127	116.5301	Jiangxi	CN	99987
+Qinggang	T	29.4677	106.2362	Chongqing	CN	78582
+Qingquan	T	30.4511	115.2559	Hubei	CN	76154
+Qingyang	T	37.4958	121.2581	Shandong	CN	65622
+Qinggang	T	46.6983	126.0921	Heilongjiang	CN	64182
+Qingshuping	T	27.3808	112.0206	Hunan	CN	62800
+Qingfu	T	28.4370	104.5162	Sichuan	CN	56650
+Qinnan	T	33.2531	119.9133	Jiangsu	CN	55975
+Qingxichang	T	28.4042	108.9044	Chongqing	CN	53552
+Qing’an	T	33.9694	117.8806	Jiangsu	CN	48234
+Qingshanquan	T	34.4164	117.3631	Jiangsu	CN	44314
+Qina	T	26.3094	100.6251	Yunnan	CN	36823
+Qingxi	T	29.7971	107.4575	Chongqing	CN	29285
+Qingshizui	T	37.4667	101.4333	Qinghai	CN	28561
+Qinglian	T	31.1906	109.2369	Chongqing	CN	26969
+Qingnian	T	28.8650	106.8381	Chongqing	CN	22162
+Qingping	T	29.9770	106.5206	Chongqing	CN	21160
+Qingfeng	T	29.3394	105.8268	Chongqing	CN	19627
+Qingyang	T	29.5274	107.2007	Chongqing	CN	16197
+Qinglong	T	30.7798	109.2564	Chongqing	CN	15335
+Qingshui	T	24.9387	98.4597	Yunnan	CN	14986
+Qingsheng	T	29.3183	105.5110	Chongqing	CN	13636
+Qinting	T	34.7332	106.3537	Gansu	CN	13478
+Qingjiang	T	29.2834	105.4734	Chongqing	CN	9928
+Qinglong	T	30.1668	107.7847	Chongqing	CN	9327
+Qingliu	T	29.5910	105.3273	Chongqing	CN	9172
+Qinglong	T	29.7777	106.1368	Chongqing	CN	9087
+Qingguang	T	39.1988	117.0331	Tianjin	CN	7448
+Qingyuan	T	28.9498	107.3571	Chongqing	CN	7407
+Qingquan	T	28.7987	108.3856	Chongqing	CN	5459
+Qinglang	T	27.1247	108.7328	Guizhou	CN	2895
+Qingshancun	T	36.1541	120.6832	Shandong	CN	2233
+Qingxi	T	26.4311	110.3549	Hunan	CN	1910
+Qingjiangqiao	T	26.6044	110.9853	Hunan	CN	1090
+Qingtuozi	T	39.1233	117.7475	Tianjin	CN	538
+Qinbeiqu	T	22.0050	108.6349	Guangxi	CN
+Qincheng	T	34.5803	105.7272	Gansu	CN
+Qindu	T	34.1025	108.7508	Shaanxi	CN
+Qindu	T	34.3419	108.7082	Shaanxi	CN
+Qingban	T	28.5095	117.5720	Jiangxi	CN
+Qingban	T	28.5167	117.5333	Jiangxi	CN
+Qingcheng	T	35.9989	107.8855	Gansu	CN
+Qingchengzi	T	40.7303	123.6050	Liaoning	CN
+Qingchuan	T	45.4443	128.1049	Heilongjiang	CN
+Qingciyao	T	39.6198	113.7676	Shanxi	CN
+Qingcun	T	30.9247	121.5799	Shanghai	CN
+Qingdeli	T	44.9026	82.0763	Xinjiang	CN
+Qingduizi	T	41.4456	121.9085	Liaoning	CN
+Qingfa	T	46.3359	130.1141	Heilongjiang	CN
+Qingfeng	T	32.0462	110.9674	Hubei	CN
+Qingfeng	T	35.9039	115.1046	Henan	CN
+Qingfenglin	T	27.7878	105.1457	Yunnan	CN
+Qinggang	T	28.2521	121.2847	Zhejiang	CN
+Qinggis Han	T	47.7500	122.8333	Inner Mongolia	CN
+Qinggou	T	33.7040	119.3988	Jiangsu	CN
+Qinghaihu	T	36.8383	100.8208	Qinghai	CN
+Qinghe	T	33.2507	112.9053	Henan	CN
+Qinghe	T	40.0297	116.3333	Beijing	CN
+Qinghe	T	41.4387	125.9287	Jilin	CN
+Qinghe	T	46.1821	129.3108	Heilongjiang	CN
+Qinghe	T	46.6680	90.3803	Xinjiang	CN
+Qinghecheng	T	41.4546	124.2252	Liaoning	CN
+Qinghu	T	28.3453	117.3516	Jiangxi	CN
+Qinghua	T	29.4190	117.7743	Jiangxi	CN
+Qinghua	T	34.1841	108.0285	Shaanxi	CN
+Qinghua	T	34.4257	107.8363	Shaanxi	CN
+Qinghua	T	40.6643	122.2118	Liaoning	CN
+Qinghuazhen	T	35.1715	113.0654	Henan	CN
+Qingjiang	T	28.2765	121.1013	Zhejiang	CN
+Qingjiang	T	29.1921	114.7871	Jiangxi	CN
+Qingjiangyi	T	35.6774	105.4392	Gansu	CN
+Qingkeng	T	24.4200	112.9061	Guangdong	CN
+Qingkenpao	T	46.4083	125.4411	Heilongjiang	CN
+Qingkou	T	25.8941	119.3862	Fujian	CN
+Qingkou	T	34.8483	119.1084	Jiangsu	CN
+Qinglian	T	24.4644	112.7553	Guangdong	CN
+Qingliang	T	25.9016	118.9206	Fujian	CN
+Qingliangfeng	T	30.1393	119.0283	Zhejiang	CN
+Qinglin	T	28.9543	111.4689	Hunan	CN
+Qinglin	T	32.7759	106.0346	Sichuan	CN
+Qinglong	T	24.4428	102.9825	Yunnan	CN
+Qinglong	T	28.2629	108.1123	Guizhou	CN
+Qinglong	T	30.6208	118.9000	Anhui	CN
+Qinglong	T	30.9330	108.6970	Chongqing	CN
+Qinglong	T	31.7867	120.0068	Jiangsu	CN
+Qinglong	T	38.8818	99.6959	Gansu	CN
+Qinglong	T	40.4033	118.9460	Hebei	CN
+Qinglonghu	T	39.7736	116.0342	Beijing	CN
+Qinglung	T	31.1616	90.6661	Tibet	CN
+Qingminghe	T	31.0354	113.6892	Hubei	CN
+Qingmuguan	T	29.6753	106.2953	Chongqing	CN
+Qingnianlu	T	24.2231	103.0981	Yunnan	CN
+Qingping	T	21.6248	109.9190	Guangdong	CN
+Qingping	T	29.0282	110.2281	Hunan	CN
+Qingpingjie	T	34.5373	113.3726	Henan	CN
+Qingqiaoyi	T	33.3290	106.9762	Shaanxi	CN
+Qingqu	T	32.8768	110.6280	Hubei	CN
+Qingquan	T	38.7931	101.0887	Gansu	CN
+Qingshan	T	29.4389	114.0193	Hubei	CN
+Qingshan	T	29.6942	116.6979	Anhui	CN
+Qingshan	T	32.2522	119.0733	Jiangsu	CN
+Qingshan	T	32.7311	110.9137	Hubei	CN
+Qingshan	T	45.0891	126.8995	Jilin	CN
+Qingshan	T	45.7372	122.8624	Jilin	CN
+Qingshan	T	45.8265	130.6916	Heilongjiang	CN
+Qingshan	T	48.6419	129.8955	Heilongjiang	CN
+Qingshandi	T	29.0841	118.3939	Zhejiang	CN
+Qingshanhu	T	30.2506	119.8121	Zhejiang	CN
+Qingshi	T	30.3112	115.6917	Hubei	CN
+Qingshi	T	41.3594	126.5130	Jilin	CN
+Qingshiling	T	40.4753	122.4140	Liaoning	CN
+Qingshu	T	32.9363	106.9032	Shaanxi	CN
+Qingshui	T	28.5465	117.8854	Jiangxi	CN
+Qingshui	T	28.6001	109.4819	Hunan	CN
+Qingshui	T	30.7051	108.9681	Chongqing	CN
+Qingshui	T	31.3181	118.4774	Anhui	CN
+Qingshui	T	34.4596	103.9027	Gansu	CN
+Qingshui	T	39.3833	99.1333	Gansu	CN
+Qingshui	T	39.9442	115.6148	Beijing	CN
+Qingshuihe	T	33.8038	97.1363	Qinghai	CN
+Qingshuihe	T	39.7220	113.1078	Shanxi	CN
+Qingshuiping	T	28.7729	109.2849	Hunan	CN
+Qingshuitang	T	29.7977	109.0694	Hubei	CN
+Qingsong	T	44.4142	127.3572	Heilongjiang	CN
+Qingtaiping	T	30.4834	110.2172	Hubei	CN
+Qingtan	T	28.8597	112.8444	Hunan	CN
+Qingtang	T	24.2149	113.8449	Guangdong	CN
+Qingtang	T	26.4408	115.8630	Jiangxi	CN
+Qingtangpu	T	28.0520	111.7632	Hunan	CN
+Qingtong	T	38.3828	114.3497	Henan	CN
+Qingu	T	32.4259	109.8276	Hubei	CN
+Qingxi	T	22.8371	114.1648	Guangdong	CN
+Qingxi	T	23.5375	114.9540	Guangdong	CN
+Qingxi	T	24.5241	116.5851	Guangdong	CN
+Qingxi	T	25.2295	115.6139	Jiangxi	CN
+Qingxi	T	28.3045	117.8639	Jiangxi	CN
+Qingxi	T	49.3252	127.1395	Heilongjiang	CN
+Qingxiu	T	22.7888	108.4921	Guangxi	CN
+Qingyang	T	31.7653	120.2519	Jiangsu	CN
+Qingyang	T	36.2071	113.4172	Shanxi	CN
+Qingyang	T	45.3662	128.7918	Heilongjiang	CN
+Qingyanghu	T	44.0825	88.9651	Xinjiang	CN
+Qingyangyi	T	33.0844	106.3901	Shaanxi	CN
+Qingyuan	T	27.4016	119.4900	Fujian	CN
+Qingyuan	T	28.1172	112.9985	Hunan	CN
+Qingyuan	T	35.1367	104.2221	Gansu	CN
+Qingyuan	T	37.6175	112.3258	Shanxi	CN
+Qingyuan	T	38.7688	115.4847	Hebei	CN
+Qingyun	T	25.3901	113.1765	Guangdong	CN
+Qingyun	T	27.9854	116.3565	Jiangxi	CN
+Qingyun	T	28.6621	116.9247	Jiangxi	CN
+Qingyundian	T	39.6769	116.5069	Beijing	CN
+Qingzhou	T	24.3552	114.8033	Guangdong	CN
+Qingzhou	T	26.5315	117.9772	Fujian	CN
+Qingzhou	T	38.5787	116.8280	Hebei	CN
+Qing’an	T	46.8778	127.5011	Heilongjiang	CN
+Qing’anping	T	29.2808	110.1550	Hunan	CN
+Qinhe	T	34.9203	108.5928	Shaanxi	CN
+Qinhe	T	36.5014	112.3247	Shanxi	CN
+Qinhong	T	32.0114	118.7965	Jiangsu	CN
+Qinjia	T	46.7961	126.9997	Heilongjiang	CN
+Qinjiang	T	26.3299	116.3347	Jiangxi	CN
+Qinlan	T	32.6014	119.1664	Anhui	CN
+Qinlao	T	47.0333	127.5558	Heilongjiang	CN
+Qinling Jieban	T	34.3868	109.2493	Shaanxi	CN
+Qinnan	T	21.9417	108.6537	Guangxi	CN
+Qinnanqu	T	21.9429	108.6537	Guangxi	CN
+Qinshan	T	30.4346	120.9231	Zhejiang	CN
+Qinshi	T	29.9693	112.6002	Hubei	CN
+Qintang	T	23.1305	109.4482	Guangxi	CN
+Qintang	T	29.7148	119.5639	Zhejiang	CN
+Qinting	T	27.1241	113.9490	Jiangxi	CN
+Qintong	T	32.6497	120.0923	Jiangsu	CN
+Qinxi	T	30.7294	118.4911	Anhui	CN
+Qinxu	T	34.3677	103.9944	Gansu	CN
+Qinyang	T	27.3853	119.3906	Fujian	CN
+Qinyang	T	35.0906	112.9280	Henan	CN
+Qinzao	T	32.0638	120.8622	Jiangsu	CN

@@ -1,0 +1,81 @@
+Hüven	T	52.7860	7.5519	Niedersachsen	DE	567
+Huvan	s	59.6964	18.4603	Skederid, Norrtälje kommun	SE
+Huvatjärnen	s	57.6248	12.2986	Landvetter, Härryda kommun	SE
+Huvdaby bäck	a	57.6641	12.3983	Härryda kommun	SE
+Huvegöl	s	57.3013	16.2972	Döderhult, Oskarshamns kommun	SE
+Huverbäcken	a	56.8570	12.8231	Asige, Falkenbergs kommun	SE
+Huvkijávri	s	67.9448	17.9524	Gällivare kommun	SE
+Huvsjöbäcken	a	63.4002	18.1370	Anundsjö, Örnsköldsviks kommun	SE
+Huvsjön	s	60.0467	18.2650	Ekeby, Östhammars kommun	SE
+Huvsjön	s	63.4063	18.1175	Anundsjö, Örnsköldsviks kommun	SE
+Huvtjärnbäcken	a	65.4902	20.1182	Piteå kommun	SE
+Huvudbäcken	a	64.2530	15.1681	Ström, Strömsunds kommun	SE
+Huvudgingstjärnet	s	59.0156	12.2056	Ärtemark, Bengtsfors kommun	SE
+Huvudgölen	s	57.5395	14.2074	Byarum, Vaggeryds kommun	SE
+Huvudhedtjärnen	s	65.8516	21.4556	Överluleå, Bodens kommun	SE
+Huvudnästjärnen	s	63.9719	15.0195	Ström, Strömsunds kommun	SE
+Huvudsjöbäcken	a	64.7649	16.4196	Vilhelmina kommun	SE
+Huvudsjöbäcken	s	64.8311	16.2888	Vilhelmina kommun	SE
+Huvudsjön	s	58.8310	14.7260	Askersund, Askersunds kommun	SE
+Huvudsjön	s	64.8748	16.2515	Vilhelmina kommun	SE
+Huvudskärsfjärd	s	59.0052	18.5462	Ornö, Haninge kommun	SE
+Huvudspjället	s	56.3667	15.2000	Blekinge	SE
+Huvudtjärnarna	s	60.9806	13.7896	Venjan, Mora kommun	SE
+Huvulsvikbäcken	a	63.3016	14.2508	Rödön, Krokoms kommun	SE
+Inre Huvträsket	s	65.4830	20.1828	Piteå kommun	SE
+Lill-Huvbergtjärnen	s	65.4899	20.1335	Piteå kommun	SE
+Lill-Huvudtjärnen	s	63.5884	17.7823	Anundsjö, Örnsköldsviks kommun	SE
+Stor-Huvudtjärnen	s	63.5851	17.7891	Anundsjö, Örnsköldsviks kommun	SE
+Yttre Huvträsket	s	65.4779	20.1550	Piteå kommun	SE
+Huvannet	s	59.5405	11.6863	Marker, Østfold fylke	NO
+Huvenhoopssee	s	53.3740	9.1037	Niedersachsen	DE
+Huvetjørn	s	59.1613	8.6194	Nissedal, Telemark fylke	NO
+Huvetjørna	s	60.7805	5.3612	Masfjorden, Vestland fylke	NO
+Huvetjørni	s	60.5336	6.8509	Ulvik, Vestland fylke	NO
+Huvhpienjaevrieh	s	63.9927	12.5343	Snåase - Snåsa, Trøndelag fylke	NO
+Huvilammi	s	60.7878	25.0132	Riihimäki, Egentliga Tavastland	FI
+Huvudsjöbäcken	a	63.5198	23.1986	Jakobstadsregionen, Österbotten	FI
+Huvudsjön	s	63.4860	23.2343	Österbotten	FI
+Huvvaláttu	s	70.1698	28.8291	Nesseby, Finnmark fylke	NO
+Huvvájohka	a	68.5276	25.1640	Pohjois-Lappi, Lappland	FI
+Huvvájávri	s	68.5144	25.1361	Pohjois-Lappi, Lappland	FI
+Huvaborg	o	59.6995	18.4552	Skederid, Norrtälje kommun	SE
+Huvan	o	59.6940	18.4375	Rö, Norrtälje kommun	SE
+Huvboda	o	59.5838	18.5835	Roslags-Kulla, Österåkers kommun	SE
+Huvdaby	o	57.6587	12.3861	Härryda kommun	SE
+Huvden	o	57.9034	12.3522	Östad, Lerums kommun	SE
+Huvens	o	61.9521	16.3498	Bjuråker, Hudiksvalls kommun	SE
+Huveröd	o	58.1334	11.9704	Ucklum, Stenungsunds kommun	SE
+Huvhult	o	56.9664	12.4241	Morup, Falkenbergs kommun	SE
+Huviken	o	58.9618	16.1708	Stora Malm, Katrineholms kommun	SE
+Huvsjöstugan	o	63.4083	18.1167	Anundsjö, Örnsköldsviks kommun	SE
+Huvträsk	o	65.4841	20.1708	Piteå kommun	SE
+Huvud	o	57.8818	12.1057	Nödinge, Ale kommun	SE
+Huvud	o	58.7475	14.7404	Askersund, Askersunds kommun	SE
+Huvudet	o	57.6215	12.2178	Lindome, Mölndals kommun	SE
+Huvudet	o	58.2115	11.6575	Röra, Orust kommun	SE
+Huvudet	o	58.5065	15.8782	Lillkyrka, Linköpings kommun	SE
+Huvudgingen	o	59.0232	12.2104	Ärtemark, Bengtsfors kommun	SE
+Huvudgården	o	57.1827	15.4580	Åseda, Uppvidinge kommun	SE
+Huvudgården	o	58.6511	13.6817	Björsäter, Mariestads kommun	SE
+Huvudhult	o	56.7152	15.4942	Algutsboda, Emmaboda kommun	SE
+Huvudhultakvarn	o	56.7151	15.5267	Algutsboda, Emmaboda kommun	SE
+Huvudhultaö	o	56.7226	15.4757	Algutsboda, Emmaboda kommun	SE
+Huvudshemmet	o	58.1083	14.0096	Velinga, Tidaholms kommun	SE
+Huvudshemmet	o	58.1125	14.0464	Daretorp, Tidaholms kommun	SE
+Huvudsta	o	57.4331	12.5277	Surteby-Kattunga, Marks kommun	SE
+Huvudsta	o	59.3529	17.9943	Solna kommun	SE
+Huvudsta gård	o	59.3446	17.9948	Solna kommun	SE
+Huvudstad	o	58.4440	14.9338	Sankt Per, Vadstena kommun	SE
+Huvudstorp	o	55.8362	13.0620	Dagstorp, Kävlinge kommun	SE
+Huvudtoftan	o	58.2586	11.9662	Forshälla, Uddevalla kommun	SE
+Huvududden	o	57.9958	16.8036	Loftahammar, Västerviks kommun	SE
+Huvulsviken	o	63.2890	14.2213	Näskott, Krokoms kommun	SE
+Huvåsen	o	65.4656	20.1721	Piteå kommun	SE
+Norra Huveröd	o	58.1283	11.9751	Ucklum, Stenungsunds kommun	SE
+Huvikumpu	o	61.2303	28.9532	Imatra, Södra Karelen	FI
+Huvudasundet	v	58.6734	14.7009	Undenäs, Karlsborgs kommun	SE
+Huvudskärsfjärd	v	59.0048	18.5627	Ornö, Haninge kommun	SE
+Huvudståndsbukten	v	57.1783	16.5605	Döderhult, Oskarshamns kommun	SE
+Huvudvarpen	v	58.6270	16.7445	Kvarsebo, Norrköpings kommun	SE
+Huvviken	v	58.7730	17.4647	Bälinge, Nyköpings kommun	SE

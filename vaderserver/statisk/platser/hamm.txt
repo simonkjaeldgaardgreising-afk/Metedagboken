@@ -1,0 +1,785 @@
+Hammar	T	56.0300	14.2123	Kristianstads kommun	SE	3311
+Hammarstrand	T	63.1138	16.3434	Ragunda kommun	SE	1116
+Hammerdal	T	63.5866	15.3475	Strömsunds kommun	SE	1043
+Hammenhög	T	55.5035	14.1607	Simrishamns kommun	SE	879
+Hammarby	T	60.5484	16.5677	Sandvikens kommun	SE	533
+Hammar	T	58.8146	14.9584	Askersunds kommun	SE
+Hamm	T	51.6803	7.8209	Nordrhein-Westfalen	DE	178967
+Hammanskraal	T	-25.4089	28.2870	Nordvästprovinsen	ZA	112950
+Hammamet	T	36.4000	10.6167	Nabeul	TN	106326
+Hamma Bouziane	T	36.4121	6.5960	Constantine	DZ	83603
+Hammond	T	41.5834	-87.5000	Indiana	US	77614
+The Hammocks	T	25.6715	-80.4445	Florida	US	51003
+Hammam-Lif	T	36.7287	10.3416	Ben Arous	TN	44207
+Hammam Sousse	T	35.8609	10.6031	Sousse	TN	42691
+Hamm	T	53.5549	10.0574	Hamburg	DE	37989
+Hammamet	T	35.4486	7.9518	Tébessa	DZ	28536
+Hamminkeln	T	51.7326	6.5903	Nordrhein-Westfalen	DE	27433
+Hammam Bou Hadjar	T	35.3789	-0.9678	Aïn Témouchent	DZ	25912
+Hamme	T	51.0982	4.1371	Flandern	BE	22891
+Hammond	T	30.5046	-90.4629	Louisiana	US	20480
+Hammonton	T	39.6365	-74.8024	New Jersey	US	14618
+Hammond	T	49.2193	-122.6533	British Columbia	CA	12709
+Hammelburg	T	50.1163	9.8914	Bayern	DE	12004
+Hammerfest	T	70.6631	23.6809	Finnmark fylke	NO	11448
+Hammam el Rhezez	T	36.8748	11.1084	Nabeul	TN	9087
+Hammam Righa	T	36.3797	2.3989	Aïn Defla	DZ	8488
+Hammel	T	56.2576	9.8632	Mittjylland	DK	7373
+Hammonds Plains	T	44.7339	-63.7755	Nova Scotia	CA	6242
+Hammerbrook	T	53.5453	10.0304	Hamburg	DE	5069
+Hammond Park	T	-32.1685	115.8504	Western Australia	AU	4782
+Hammersbach	T	50.2167	8.9833	Hessen	DE	4772
+Hammarbacken	T	60.4410	22.3060	Egentliga Finland	FI	3949	Vasaramäki
+Hammondville	T	-33.9483	150.9521	New South Wales	AU	3464
+Hamm (Sieg)	T	50.7653	7.6776	Rheinland-Pfalz	DE	3406
+Hammerum	T	56.1336	9.0612	Mittjylland	DK	3025
+Hammah	T	53.6179	9.3670	Niedersachsen	DE	2859
+Hamme-Mille	T	50.7802	4.7173	Vallonien	BE	2652
+Hammond	T	44.9789	-92.4357	Wisconsin	US	1898
+Hamm	T	49.6069	6.1686	Luxembourg	LU	1557
+Hammarland	T	60.2167	19.7500	Ålands landsbygd	AX	1395
+Hammerbrücke	T	50.4350	12.4150	Sachsen	DE	1395
+Hammoor	T	53.7138	10.3220	Schleswig-Holstein	DE	1121
+Hamme	T	50.9140	4.2780	Flandern	BE	839
+Hammondsport	T	42.4079	-77.2236	New York	US	644
+Hammon	T	35.6328	-99.3818	Oklahoma	US	592
+Hammond	T	46.2001	-123.9515	Oregon	US	589
+Hammer an der Uecker	T	53.6011	13.9804	Mecklenburg-Vorpommern	DE	547
+Hammerstein	T	50.4833	7.3500	Rheinland-Pfalz	DE	355
+Hammerstedt	T	50.9542	11.4543	Thuringia	DE	166
+Hamm	T	50.0167	6.4167	Rheinland-Pfalz	DE
+Hammersmith	T	51.4938	-0.2288	England	GB
+Ḩammām Damt	T	14.0903	44.6701	Ad-Dali	YE
+Ḩammām Wāşil	T	35.0744	36.0868	Tartus	SY
+Ḩammām ‘Alī	T	14.6637	44.1476	Dhamar	YE
+Hammalbäcken	a	62.4437	17.2744	Skön, Sundsvalls kommun	SE
+Hammar-Karls bäck	a	60.4694	15.3212	Stora Tuna, Borlänge kommun	SE
+Hammaravan	s	62.8626	13.2964	Storsjö, Bergs kommun	SE
+Hammarbacksån	a	59.7433	15.0270	Linde, Lindesbergs kommun	SE
+Hammarbergsforsen	a	65.5234	19.4357	Arvidsjaur, Arvidsjaurs kommun	SE
+Hammarbergsströmmen	a	63.3473	15.7100	Borgvattnet, Ragunda kommun	SE
+Hammarbergstjärnen	s	65.5250	19.4684	Arvidsjaur, Arvidsjaurs kommun	SE
+Hammarbergsviken	s	63.5736	13.6842	Offerdal, Krokoms kommun	SE
+Hammarbolsdiket	a	60.0735	18.2908	Ekeby, Östhammars kommun	SE
+Hammarbotjärnen	s	61.4097	15.0415	Orsa kommun	SE
+Hammarby göl	s	56.8956	15.3172	Lenhovda, Uppvidinge kommun	SE
+Hammarby sjö	s	59.3074	18.0979	Stockholm, Stockholms kommun	SE
+Hammarbybäcken	a	59.3796	15.0915	Kil, Örebro kommun	SE
+Hammarbysjön	s	59.3072	18.1003	Stockholm	SE
+Hammarbyträsk	s	59.2780	17.4216	Ytterenhörna, Södertälje kommun	SE
+Hammarbyån	a	56.1868	15.8185	Jämjö, Karlskrona kommun	SE
+Hammarbyån	a	59.5269	15.1280	Nora kommun	SE
+Hammarbyån	a	60.5395	16.5652	Ovansjö, Sandvikens kommun	SE
+Hammarbäcken	a	57.2380	13.2309	Burseryd, Gislaveds kommun	SE
+Hammarbäcken	a	57.2702	13.6863	Anderstorp, Gislaveds kommun	SE
+Hammarbäcken	a	57.3184	13.7298	Gnosjö kommun	SE
+Hammarbäcken	a	58.0353	13.8336	Sandhem, Mullsjö kommun	SE
+Hammarbäcken	a	58.0472	13.8526	Kymbo, Tidaholms kommun	SE
+Hammarbäcken	a	59.1539	16.9578	Gryt, Gnesta kommun	SE
+Hammarbäcken	a	59.6243	14.4036	Kroppa, Filipstads kommun	SE
+Hammarbäcken	a	59.6746	14.6280	Grythyttan, Hällefors kommun	SE
+Hammarbäcken	a	60.0428	15.4330	Söderbärke, Smedjebackens kommun	SE
+Hammarbäcken	a	60.3219	13.3916	Norra Ny, Torsby kommun	SE
+Hammarbäcken	a	61.2751	15.9270	Alfta, Ovanåkers kommun	SE
+Hammarbäcken	a	61.9409	15.0668	Ängersjö, Härjedalens kommun	SE
+Hammarbäcken	a	62.0305	13.5377	Linsell, Härjedalens kommun	SE
+Hammarbäcken	a	62.9977	14.0186	Oviken, Bergs kommun	SE
+Hammarbäcken	a	63.0607	13.9864	Marby, Åre kommun	SE
+Hammardammen	a	60.9639	16.4457	Ockelbo kommun	SE
+Hammardammen	s	60.1482	17.8987	Morkarla, Östhammars kommun	SE
+Hammardammen	s	60.5562	16.2858	Torsåker, Hofors kommun	SE
+Hammardammen	s	60.8416	16.6627	Ockelbo kommun	SE
+Hammaren	s	56.6713	15.1866	Linneryd, Tingsryds kommun	SE
+Hammaren	s	57.0756	13.0562	Drängsered, Hylte kommun	SE
+Hammaretjärnen	s	59.0823	11.9922	Nössemark, Dals-Ed kommun	SE
+Hammarfallet	a	63.2573	13.3295	Undersåker, Åre kommun	SE
+Hammargölen	s	57.1749	16.1205	Högsby kommun	SE
+Hammargölen	s	57.4615	14.4591	Hylletofta, Sävsjö kommun	SE
+Hammarkestjärnen	s	61.5425	14.9876	Hamra, Ljusdals kommun	SE
+Hammarkorsbäcken	a	62.9203	14.5276	Hackås, Bergs kommun	SE
+Hammarkulltjärnen	s	64.2637	17.2243	Åsele kommun	SE
+Hammarlandsbäcken	a	62.2102	13.3009	Hede, Härjedalens kommun	SE
+Hammarloken	s	63.0553	13.9839	Marby, Åre kommun	SE
+Hammarmyrbäcken	a	62.4416	14.8037	Haverö, Ånge kommun	SE
+Hammarmyrtjärnen	s	62.4369	14.7894	Rätan, Bergs kommun	SE
+Hammarmyrtjärnet	s	60.7451	12.6865	Södra Finnskoga, Torsby kommun	SE
+Hammarmölledammen	s	56.0939	13.7080	Brönnestad, Hässleholms kommun	SE
+Hammars ränna	a	55.3971	14.0482	Valleberga, Ystads kommun	SE
+Hammarsboån	a	57.2495	16.1902	Döderhult, Oskarshamns kommun	SE
+Hammarsbäcken	a	60.3811	13.3358	Norra Ny, Torsby kommun	SE
+Hammarsjö	s	57.2500	16.2667	Kalmar	SE
+Hammarsjöbäcken	a	62.4944	16.6621	Stöde, Sundsvalls kommun	SE
+Hammarsjögöl	s	58.0644	16.2506	Ukna, Västerviks kommun	SE
+Hammarsjökuttan	s	62.5033	16.6755	Stöde, Sundsvalls kommun	SE
+Hammarsjön	s	55.9797	14.2246	Gustav Adolf, Kristianstads kommun	SE
+Hammarsjön	s	56.3033	15.7318	Augerum, Karlskrona kommun	SE
+Hammarsjön	s	56.5434	13.7237	Traryd, Markaryds kommun	SE
+Hammarsjön	s	57.2474	16.2587	Döderhult, Oskarshamns kommun	SE
+Hammarsjön	s	57.4530	13.6569	Källeryd, Gnosjö kommun	SE
+Hammarsjön	s	58.0414	13.8370	Sandhem, Mullsjö kommun	SE
+Hammarsjön	s	58.0662	16.2562	Ukna, Västerviks kommun	SE
+Hammarsjön	s	58.2518	16.1084	Björsäter, Åtvidabergs kommun	SE
+Hammarsjön	s	59.5108	15.4233	Fellingsbro, Lindesbergs kommun	SE
+Hammarsjön	s	60.8440	16.6736	Ockelbo kommun	SE
+Hammarsjön	s	61.7623	12.3371	Idre, Älvdalens kommun	SE
+Hammarsjön	s	62.2170	13.1087	Hede, Härjedalens kommun	SE
+Hammarsjön	s	62.4988	16.6775	Stöde, Sundsvalls kommun	SE
+Hammarsjön	s	62.9997	13.2798	Oviken, Bergs kommun	SE
+Hammarsjön	s	64.2979	20.2604	Sävar, Umeå kommun	SE
+Hammarsjötjärnarna	s	62.2380	13.0999	Hede, Härjedalens kommun	SE
+Hammarsjötjärnen	s	64.3056	20.2533	Sävar, Umeå kommun	SE
+Hammarskogsån	a	59.7153	15.0755	Linde, Lindesbergs kommun	SE
+Hammarssjön	s	63.0865	16.1771	Ragunda kommun	SE
+Hammarstjärnen	s	61.0955	13.4059	Transtrand, Malung-Sälens kommun	SE
+Hammarstjärnen	s	61.1591	13.3615	Transtrand, Malung-Sälens kommun	SE
+Hammarstjärnen	s	61.2399	13.3146	Transtrand, Malung-Sälens kommun	SE
+Hammarstjärnen	s	62.4864	12.5580	Tännäs, Härjedalens kommun	SE
+Hammarstjärnen	s	63.0291	17.7730	Torsåker, Kramfors kommun	SE
+Hammarströmsfallet	a	62.9461	16.7070	Fors, Ragunda kommun	SE
+Hammarsundbäcken	a	63.5788	15.0960	Hammerdal, Strömsunds kommun	SE
+Hammarsån	a	59.1557	15.3790	Asker, Örebro kommun	SE
+Hammartjärnarna	s	63.0072	13.3333	Oviken, Bergs kommun	SE
+Hammartjärnarna	s	66.0746	19.7724	Jokkmokk, Jokkmokks kommun	SE
+Hammartjärnbäcken	a	63.5894	13.9349	Offerdal, Krokoms kommun	SE
+Hammartjärnen	s	59.1072	12.0143	Torrskog, Bengtsfors kommun	SE
+Hammartjärnen	s	59.3312	12.6722	Långserud, Säffle kommun	SE
+Hammartjärnen	s	59.4345	12.7339	Stavnäs, Arvika kommun	SE
+Hammartjärnen	s	59.6826	15.5639	Västra Skedvi, Köpings kommun	SE
+Hammartjärnen	s	59.9430	15.2651	Ramsberg, Lindesbergs kommun	SE
+Hammartjärnen	s	60.3712	13.3443	Norra Ny, Torsby kommun	SE
+Hammartjärnen	s	61.8896	14.9558	Ängersjö, Härjedalens kommun	SE
+Hammartjärnen	s	62.9381	14.7120	Näs, Östersunds kommun	SE
+Hammartjärnen	s	62.9496	16.3136	Håsjö, Bräcke kommun	SE
+Hammartjärnen	s	63.5915	13.9216	Offerdal, Krokoms kommun	SE
+Hammartjärnen	s	64.0547	14.2307	Hotagen, Krokoms kommun	SE
+Hammartjärnet	s	58.8554	12.2828	Tisselskog, Bengtsfors kommun	SE
+Hammartjärnet	s	59.2920	12.5390	Långserud, Säffle kommun	SE
+Hammartjärnsbäcken	a	59.6697	15.5498	Västra Skedvi, Köpings kommun	SE
+Hammarträsket	s	66.0378	17.3398	Arjeplog, Arjeplogs kommun	SE
+Hammarviksfjärden	s	60.5709	18.0075	Hållnäs, Tierps kommun	SE
+Hammarån	a	58.1375	16.2063	Gärdserum, Åtvidabergs kommun	SE
+Hammarån	a	58.6697	15.5056	Hällestad, Finspångs kommun	SE
+Hammarösjön	s	59.3527	13.5233	Hammarö kommun	SE
+Hammarösjön	s	59.3555	13.5532	Hammarö kommun	SE
+Hammarösjön	s	59.3803	13.6138	Karlstad, Karlstads kommun	SE
+Hammasoja	a	66.8459	21.4576	Gällivare kommun	SE
+Hammasoja	s	66.8430	21.4536	Gällivare kommun	SE
+Hammeln	s	58.8498	12.3503	Dalskog, Melleruds kommun	SE
+Hammelströmmen	a	58.8536	12.3590	Tisselskog, Bengtsfors kommun	SE
+Hammerdalssjön	s	63.5886	15.4028	Hammerdal, Strömsunds kommun	SE
+Hammerumssjön	s	57.8023	15.1993	Västra Ryd, Ydre kommun	SE
+Hammesjö	s	57.5708	12.8025	Fritsla, Marks kommun	SE
+Hammondsbäck	a	64.0167	19.1500	Västerbotten	SE
+Hammonsbäcken	a	64.0544	19.1499	Bjurholm, Bjurholms kommun	SE
+Hämmen	s	61.0272	15.7823	Enviken, Falu kommun	SE
+Hämmensån	a	58.8805	11.3450	Skee, Strömstads kommun	SE
+Lill-Hammarsträsket	s	66.2823	21.3983	Råneå, Bodens kommun	SE
+Lill-Hammartjärnen	s	63.5751	16.9434	Junsele, Sollefteå kommun	SE
+Lilla Hammaretjärnen	s	59.0837	11.9814	Nössemark, Dals-Ed kommun	SE
+Lilla Hammarsjö	s	57.4766	15.7792	Målilla, Hultsfreds kommun	SE
+Lilla Hammarsjön	s	58.1533	16.1006	Gärdserum, Åtvidabergs kommun	SE
+Lilla Hammartjärnen	s	60.0090	15.8956	Fagersta kommun	SE
+Stor-Hammarsträsket	s	66.2743	21.4229	Råneå, Bodens kommun	SE
+Stor-Hammartjärnen	s	63.5714	16.9175	Junsele, Sollefteå kommun	SE
+Stora Hammarsjö	s	57.4466	15.7312	Målilla, Hultsfreds kommun	SE
+Stora Hammarsjön	s	58.1462	16.1020	Gärdserum, Åtvidabergs kommun	SE
+Stora Hammarsundet	s	58.8205	14.9498	Hammar, Askersunds kommun	SE
+Stora Hammartjärn	s	60.0167	15.9000	Västmanland	SE
+Stora Hammartjärnen	s	60.0079	15.9018	Fagersta kommun	SE
+Övre Hammardammen	s	61.3682	15.4792	Voxna, Ovanåkers kommun	SE
+Hammaer Bach	a	51.4333	10.9333	Thuringia	DE
+Hammar-elva	a	63.2093	8.8960	Heim, Trøndelag fylke	NO
+Hammarbekken	a	61.3359	12.3107	Trysil, Innlandet fylke	NO
+Hammarbekken	a	62.5544	9.0653	Sunndal, Møre og Romsdal	NO
+Hammarbekken	a	62.8391	8.6163	Sunndal, Møre og Romsdal	NO
+Hammarbekken	a	63.0484	9.7392	Orkland, Trøndelag fylke	NO
+Hammarbekken	a	66.2595	13.6787	Rana, Nordland fylke	NO
+Hammarbekken	a	66.3030	14.2073	Rana, Nordland fylke	NO
+Hammarbekken	a	66.7889	14.6015	Beiarn, Nordland fylke	NO
+Hammarbekken	a	69.3421	19.2017	Balsfjord, Troms fylke	NO
+Hammardalsbekken	a	63.9574	11.9688	Steinkjer, Trøndelag fylke	NO
+Hammardalstjønna	s	63.8146	10.2104	Ørland, Trøndelag fylke	NO
+Hammarelva	a	62.8730	8.0937	Gjemnes, Møre og Romsdal	NO
+Hammarelva	a	67.7969	15.2825	Steigen, Nordland fylke	NO
+Hammarelva	a	67.8123	15.7478	Steigen, Nordland fylke	NO
+Hammarelva	a	67.8433	16.0138	Hamarøy, Nordland fylke	NO
+Hammarelva	a	69.2277	19.1371	Balsfjord, Troms fylke	NO
+Hammarelva	a	69.5917	20.2594	Lyngen, Troms fylke	NO
+Hammarhaugtjørna	s	66.2180	14.9908	Rana, Nordland fylke	NO
+Hammarhavetjønna	s	66.2179	15.0134	Rana, Nordland fylke	NO
+Hammarholtjørna	s	63.3476	11.2021	Stjørdal, Trøndelag fylke	NO
+Hammarinoja	a	61.5021	24.6660	Tampere, Birkaland	FI
+Hammarlangtjernet	s	60.3702	10.2374	Jevnaker, Akershus fylke	NO
+Hammarlitjønna	s	67.4068	15.3884	Fauske, Nordland fylke	NO
+Hammarlivatnet	s	65.2410	12.7546	Brønnøy, Nordland fylke	NO
+Hammarløkan	a	62.8724	8.0856	Gjemnes, Møre og Romsdal	NO
+Hammarnakkvatnet	s	70.5990	23.0216	Hammerfest, Finnmark fylke	NO
+Hammarneselva	a	70.1429	29.0200	Nesseby, Finnmark fylke	NO
+Hammarsboda Träsk	s	60.0457	22.4071	Egentliga Finland	FI
+Hammarsjobekken	a	61.3162	12.8303	Trysil, Innlandet fylke	NO
+Hammarsjøbekken	a	62.0705	12.0745	Engerdal, Innlandet fylke	NO
+Hammarsjøen	s	62.0765	12.0601	Engerdal, Innlandet fylke	NO
+Hammarsskorstjørna	s	61.9184	10.9977	Rendalen, Innlandet fylke	NO
+Hammarstjørna	s	61.0752	5.7235	Høyanger, Vestland fylke	NO
+Hammarstjørna	s	61.4300	5.3429	Askvoll, Vestland fylke	NO
+Hammarstøylvatnet	s	62.3218	5.9214	Hareid, Møre og Romsdal	NO
+Hammarsvatnet	s	60.1271	6.1966	Ullensvang, Vestland fylke	NO
+Hammarsvatnet	s	60.7620	4.7190	Fedje, Vestland fylke	NO
+Hammarsvatnet	s	60.7845	4.8910	Austrheim, Vestland fylke	NO
+Hammarsvatnet	s	61.2385	5.9436	Høyanger, Vestland fylke	NO
+Hammarsvatnet	s	62.0210	7.1453	Stranda, Møre og Romsdal	NO
+Hammarteigelva	a	68.0424	13.0884	Flakstad, Nordland fylke	NO
+Hammartindvatnet	s	62.4669	7.3771	Rauma, Møre og Romsdal	NO
+Hammartjenn	s	58.7209	9.0569	Risør, Agder fylke	NO
+Hammartjernet	s	60.3433	10.6754	Gran, Innlandet fylke	NO
+Hammartjernet	s	60.5869	8.7964	Nesbyen, Buskerud	NO
+Hammartjernet	s	60.7693	9.0015	Gol, Buskerud	NO
+Hammartjerni	s	60.8229	8.8392	Gol, Buskerud	NO
+Hammartjønna	s	62.5645	8.9354	Sunndal, Møre og Romsdal	NO
+Hammartjørna	s	61.0964	5.4451	Høyanger, Vestland fylke	NO
+Hammartjørna	s	62.6338	11.8650	Røros, Trøndelag fylke	NO
+Hammartjørna	s	63.2241	9.1404	Heim, Trøndelag fylke	NO
+Hammartjørni	s	60.5991	6.2398	Voss, Vestland fylke	NO
+Hammarträsket	s	60.5110	25.9487	Loviisa, Nyland	FI
+Hammarvatnet	s	63.7200	8.8038	Frøya, Trøndelag fylke	NO
+Hammarvatnet	s	66.9033	14.6919	Beiarn, Nordland fylke	NO
+Hammarvatnet	s	68.3630	17.1363	Narvik, Nordland fylke	NO
+Hammarvatnet	s	68.9720	15.1347	Øksnes, Nordland fylke	NO
+Hammarvatnet	s	69.5338	29.6781	Sør-Varanger, Finnmark fylke	NO
+Hammaråga	a	67.3308	15.2893	Fauske, Nordland fylke	NO
+Hammaråsbekken	a	63.0787	9.9983	Melhus, Trøndelag fylke	NO
+Hammasjoki	a	68.1010	28.1802	Pohjois-Lappi, Lappland	FI
+Hammasjoki	a	68.5342	27.0677	Pohjois-Lappi, Lappland	FI
+Hammasjärvi	s	62.4534	29.9914	Joensuu, Norra Karelen	FI
+Hammasjärvi	s	65.9206	24.3219	Kemi-Tornio, Lappland	FI
+Hammasjärvi	s	68.6846	26.8747	Lappland	FI
+Hammasjärvi	s	69.2845	28.1548	Lappland	FI
+Hammaslampi	s	62.7077	29.6012	Joensuu, Norra Karelen	FI
+Hammaslampi	s	63.5603	29.2113	Pielisen Karjala, Norra Karelen	FI
+Hammaslampi	s	65.9990	27.5256	Itä-Lappi, Lappland	FI
+Hammaslampi	s	67.5152	27.9445	Itä-Lappi, Lappland	FI
+Hammasoja	a	65.5491	29.0185	Koillismaa, Norra Österbotten	FI
+Hammasoja	a	65.8980	24.3444	Kemi-Tornio, Lappland	FI
+Hamme	a	53.1724	8.7434	Niedersachsen	DE
+Hammeheitjønnene	s	58.6720	8.5097	Froland, Agder fylke	NO
+Hammeldalsbekken	a	63.8189	10.2242	Indre Fosen, Trøndelag fylke	NO
+Hammer-bekken	a	62.6887	9.1412	Oppdal, Trøndelag fylke	NO
+Hammerbach	a	49.5084	11.3895	Bayern	DE
+Hammerbach	a	51.6034	12.5820		DE
+Hammerbach	a	53.5330	10.9458	Mecklenburg-Vorpommern	DE
+Hammerbekken	a	62.7082	9.4344	Oppdal, Trøndelag fylke	NO
+Hammerbekken	a	62.8561	10.0628	Rennebu, Trøndelag fylke	NO
+Hammerbekken	a	63.3052	10.1609	Skaun, Trøndelag fylke	NO
+Hammerelva	a	64.2543	12.1360	Snåase - Snåsa, Trøndelag fylke	NO
+Hammerer-Graben	a	47.7145	12.4926	Bayern	DE
+Hammerfließ	a	53.0527	13.5289	Brandenburg	DE
+Hammergraben	a	47.5834	10.7579	Bayern	DE
+Hammergraben	a	51.4739	13.6927	Brandenburg	DE
+Hammergraben	a	53.7001	14.1089	Mecklenburg-Vorpommern	DE
+Hammergraben Kleinau	a	52.7983	11.5402	Sachsen-Anhalt	DE
+Hammerkjelda	a	61.2151	12.2382	Trysil, Innlandet fylke	NO
+Hammerleide	a	53.6605	7.5674	Niedersachsen	DE
+Hammermånbekken	a	62.1515	10.4654	Alvdal, Innlandet fylke	NO
+Hammersannetjønna	s	61.2819	12.2276	Trysil, Innlandet fylke	NO
+Hammersee	s	52.1609	14.4453	Brandenburg	DE
+Hammersee	s	53.6742	6.9428	Niedersachsen	DE
+Hammersetvatnet	s	61.5217	4.9420	Kinn, Vestland fylke	NO
+Hammersmarkvatn	s	58.6299	6.5649	Sirdal, Agder fylke	NO
+Hammerstadvatnet	s	63.6102	8.8779	Hitra, Trøndelag fylke	NO
+Hammerstjennet	s	60.1639	12.4903	Kongsvinger, Innlandet fylke	NO
+Hammerstrom	a	51.8162	14.4031	Brandenburg	DE
+Hammerteich	s	51.4367	14.3123	Sachsen	DE
+Hammerteich	s	51.6000	13.5500	Brandenburg	DE
+Hammertjønn	s	58.1010	7.1823	Lindesnes, Agder fylke	NO
+Hammertjønna	s	62.6427	11.3170	Røros, Trøndelag fylke	NO
+Hammertjønna	s	63.9655	12.1994	Steinkjer, Trøndelag fylke	NO
+Hammertjørna	s	62.9085	9.8158	Rennebu, Trøndelag fylke	NO
+Hammertjørna	s	63.3430	10.6130	Trondheim, Trøndelag fylke	NO
+Hammervassbekken	a	62.9477	10.1141	Midtre Gauldal, Trøndelag fylke	NO
+Hammervatnet	s	63.6138	11.0041	Levanger, Trøndelag fylke	NO
+Hammerweiher	s	49.6240	11.9800	Bayern	DE
+Hammeråa	a	62.5018	9.2567	Oppdal, Trøndelag fylke	NO
+Hammeråsdyplene	s	59.5049	11.5814	Marker, Østfold fylke	NO
+Hammetjønn	s	58.6595	8.5114	Froland, Agder fylke	NO
+Hammonjoki	a	61.0706	25.3555	Lahti, Päijänne-Tavastland	FI
+Hammonjärvi	s	61.8983	23.8672	Ylä-Pirkanmaa, Birkaland	FI
+Hammyrsvatnet	s	60.4751	5.0915	Askøy, Vestland fylke	NO
+Håmmårbekken	a	62.3031	11.6910	Os, Innlandet fylke	NO
+Håmmårbekken	a	63.1438	9.7164	Orkland, Trøndelag fylke	NO
+Håmmårdalsbekken	a	63.0875	10.0984	Melhus, Trøndelag fylke	NO
+Håmmårsbekken	a	63.9378	12.1035	Steinkjer, Trøndelag fylke	NO
+Håmmårsjordbekken	a	59.2411	7.9844	Fyresdal, Telemark fylke	NO
+Håmmårstjønna	s	63.9808	11.8286	Steinkjer, Trøndelag fylke	NO
+Håmmårstjønna	s	63.9871	12.1435	Steinkjer, Trøndelag fylke	NO
+Håmmårstubekken	a	62.8940	10.4602	Midtre Gauldal, Trøndelag fylke	NO
+Håmmårtjønna	s	62.2730	11.4228	Tolga, Innlandet fylke	NO
+Håmmårtjørna	s	62.7174	10.7717	Midtre Gauldal, Trøndelag fylke	NO
+Håmmårvatnet	s	62.9447	10.1106	Midtre Gauldal, Trøndelag fylke	NO
+Håmmårvollbekken	a	63.0414	11.4344	Tydal, Trøndelag fylke	NO
+Hammal	o	62.4389	17.2836	Skön, Sundsvalls kommun	SE
+Hammantorp	o	58.3187	15.9811	Björsäter, Åtvidabergs kommun	SE
+Hammantorp	o	58.3827	16.6029	Skällvik, Söderköpings kommun	SE
+Hammar	o	55.4065	14.0207	Ingelstorp, Ystads kommun	SE
+Hammar	o	57.5427	15.1216	Mellby, Eksjö kommun	SE
+Hammar	o	57.6263	11.8825	Göteborg, Göteborgs kommun	SE
+Hammar	o	57.8238	11.8602	Harestad, Kungälvs kommun	SE
+Hammar	o	57.8881	16.4086	Gamleby, Västerviks kommun	SE
+Hammar	o	57.9510	11.8539	Solberga, Kungälvs kommun	SE
+Hammar	o	58.0337	11.7343	Valla, Tjörns kommun	SE
+Hammar	o	59.0094	18.1405	Muskö, Haninge kommun	SE
+Hammar	o	59.1056	18.0536	Västerhaninge, Haninge kommun	SE
+Hammar	o	59.1589	15.3908	Asker, Örebro kommun	SE
+Hammar	o	59.2079	13.0145	Bro, Säffle kommun	SE
+Hammar	o	59.3283	13.5033	Hammarö kommun	SE
+Hammar	o	59.3305	15.5245	Lillkyrka, Örebro kommun	SE
+Hammar	o	59.3571	12.8497	Gillberga, Säffle kommun	SE
+Hammar	o	59.3806	13.8090	Väse, Karlstads kommun	SE
+Hammar	o	59.3912	17.5587	Munsö, Ekerö kommun	SE
+Hammar	o	59.5153	12.7309	Stavnäs, Arvika kommun	SE
+Hammar	o	59.8295	12.3331	Eda kommun	SE
+Hammar	o	61.3142	15.9691	Alfta, Ovanåkers kommun	SE
+Hammar	o	61.3539	15.9389	Alfta, Ovanåkers kommun	SE
+Hammar	o	61.3564	16.0574	Alfta, Ovanåkers kommun	SE
+Hammar	o	61.3725	16.1427	Alfta, Ovanåkers kommun	SE
+Hammar	o	61.3974	15.8235	Ovanåker, Ovanåkers kommun	SE
+Hammar	o	62.4967	16.1308	Torp, Ånge kommun	SE
+Hammar	o	63.0196	17.7592	Ytterlännäs, Kramfors kommun	SE
+Hammar	o	63.1873	16.9012	Helgum, Sollefteå kommun	SE
+Hammar	o	64.1838	17.2709	Åsele kommun	SE
+Hammar Falckskagården	o	63.0234	17.7731	Ytterlännäs, Kramfors kommun	SE
+Hammarbacken	o	59.0668	15.1402	Hallsberg, Hallsbergs kommun	SE
+Hammarbacken	o	59.1143	17.6546	Ytterjärna, Södertälje kommun	SE
+Hammarbacken	o	59.4777	18.5553	Ljusterö, Österåkers kommun	SE
+Hammarbacken	o	59.5222	18.4401	Österåker, Österåkers kommun	SE
+Hammarbacken	o	59.5646	16.3134	Säby, Hallstahammars kommun	SE
+Hammarbacken	o	59.6152	15.4256	Ramsberg, Lindesbergs kommun	SE
+Hammarbacken	o	59.7228	18.5259	Husby-Sjuhundra, Norrtälje kommun	SE
+Hammarbacken	o	59.7419	15.0234	Linde, Lindesbergs kommun	SE
+Hammarbacken	o	59.9174	18.2737	Knutby, Uppsala kommun	SE
+Hammarbacken	o	60.1356	14.3934	Säfsnäs, Ludvika kommun	SE
+Hammarbacken	o	60.1573	15.1524	Ludvika kommun	SE
+Hammarbacken	o	60.1603	15.1869	Ludvika kommun	SE
+Hammarbacken	o	60.4057	17.7665	Österlövsta, Tierps kommun	SE
+Hammarbacken	o	60.5126	16.4833	Torsåker, Hofors kommun	SE
+Hammarbacken	o	61.3913	16.3755	Bollnäs kommun	SE
+Hammarbacken	o	61.5654	16.4801	Arbrå, Bollnäs kommun	SE
+Hammarbacken	o	61.7679	16.0306	Järvsö, Ljusdals kommun	SE
+Hammarbacken	o	62.1045	16.7477	Hassela, Nordanstigs kommun	SE
+Hammarbacken	o	62.4386	16.4432	Torp, Ånge kommun	SE
+Hammarbackstorp	o	59.7403	15.0288	Linde, Lindesbergs kommun	SE
+Hammarberg	o	57.2039	14.0948	Värnamo kommun	SE
+Hammarberg	o	59.9579	17.8213	Rasbo, Uppsala kommun	SE
+Hammarberget	o	57.5024	14.4257	Svenarum, Vaggeryds kommun	SE
+Hammarberget	o	60.1000	15.0839	Ludvika kommun	SE
+Hammarberget	o	61.9682	17.3101	Jättendal, Nordanstigs kommun	SE
+Hammarbergsvallen	o	62.5355	13.2002	Hede, Härjedalens kommun	SE
+Hammarbo	o	57.6110	18.7720	Gothem, Gotland kommun	SE
+Hammarbo	o	57.6457	18.3480	Visby, Gotland kommun	SE
+Hammarbo	o	58.7156	11.2927	Tanum, Tanums kommun	SE
+Hammarbo	o	59.1447	17.7936	Grödinge, Botkyrka kommun	SE
+Hammarbo	o	59.5494	16.7409	Kärrbo, Västerås kommun	SE
+Hammarbo	o	59.9163	17.2092	Järlåsa, Uppsala kommun	SE
+Hammarbo	o	61.9207	17.1243	Harmånger, Nordanstigs kommun	SE
+Hammarboda	o	59.4160	15.0248	Kil, Örebro kommun	SE
+Hammarboda	o	60.1941	17.5426	Vendel, Tierps kommun	SE
+Hammarbodarna	o	61.4067	16.1829	Alfta, Ovanåkers kommun	SE
+Hammarbol	o	59.9318	17.9874	Rasbo, Uppsala kommun	SE
+Hammarbro	o	59.6882	17.9698	Vidbo, Sigtuna kommun	SE
+Hammarby	o	56.1818	15.8206	Jämjö, Karlskrona kommun	SE
+Hammarby	o	56.2277	15.8724	Jämjö, Karlskrona kommun	SE
+Hammarby	o	56.3895	16.4145	Smedby, Mörbylånga kommun	SE
+Hammarby	o	56.3904	16.3885	Mörbylånga kommun	SE
+Hammarby	o	56.8943	15.3194	Lenhovda, Uppvidinge kommun	SE
+Hammarby	o	57.1437	16.0419	Högsby kommun	SE
+Hammarby	o	58.0602	15.6511	Västra Eneby, Kinda kommun	SE
+Hammarby	o	58.7458	16.5549	Kila, Nyköpings kommun	SE
+Hammarby	o	58.8069	16.7920	Stigtomta, Nyköpings kommun	SE
+Hammarby	o	58.8747	17.1735	Bogsta, Nyköpings kommun	SE
+Hammarby	o	58.9274	17.4636	Västerljung, Trosa kommun	SE
+Hammarby	o	59.0050	17.6644	Mörkö, Södertälje kommun	SE
+Hammarby	o	59.2367	17.8089	Botkyrka kommun	SE
+Hammarby	o	59.2785	17.4544	Överenhörna, Södertälje kommun	SE
+Hammarby	o	59.3761	15.0963	Kil, Örebro kommun	SE
+Hammarby	o	59.4067	16.5851	Hammarby, Eskilstuna kommun	SE
+Hammarby	o	59.5326	15.1189	Nora kommun	SE
+Hammarby	o	59.5980	16.5088	Västerås kommun	SE
+Hammarby	o	59.6621	18.6969	Länna, Norrtälje kommun	SE
+Hammarby	o	59.7066	17.5970	Skokloster, Håbo kommun	SE
+Hammarby	o	59.7208	18.7530	Frötuna, Norrtälje kommun	SE
+Hammarby	o	59.7723	17.5654	Dalby, Uppsala kommun	SE
+Hammarby	o	59.7772	17.1752	Nysätra, Enköpings kommun	SE
+Hammarby	o	59.8083	18.5730	Lohärad, Norrtälje kommun	SE
+Hammarby	o	59.8199	17.7803	Danmark, Uppsala kommun	SE
+Hammarby	o	59.8946	16.5860	Sala kommun	SE
+Hammarby	o	59.9526	17.8108	Rasbo, Uppsala kommun	SE
+Hammarby	o	59.9784	18.8270	Väddö, Norrtälje kommun	SE
+Hammarby	o	60.0133	18.5675	Edebo, Norrtälje kommun	SE
+Hammarby	o	60.0391	17.4463	Skuttunge, Uppsala kommun	SE
+Hammarby	o	60.0421	17.4878	Björklinge, Uppsala kommun	SE
+Hammarby	o	60.0826	18.0663	Alunda, Östhammars kommun	SE
+Hammarby	o	60.0851	16.5377	Möklinta, Sala kommun	SE
+Hammarby	o	60.1286	15.0807	Ludvika kommun	SE
+Hammarby	o	62.1587	14.9550	Ytterhogdal, Härjedalens kommun	SE
+Hammarby Stadshage	o	59.6038	16.5191	Västerås kommun	SE
+Hammarby sjöstad	o	59.3065	18.1030	Stockholm, Stockholms kommun	SE
+Hammarby strand	o	59.2907	17.4671	Överenhörna, Södertälje kommun	SE
+Hammarbyhamnen	o	59.3029	18.0927	Stockholm, Stockholms kommun	SE
+Hammarbyhöjden	o	59.2924	18.1005	Stockholm, Stockholms kommun	SE
+Hammarbystugan	o	58.7507	16.5694	Kila, Nyköpings kommun	SE
+Hammarbytorp	o	59.7010	17.6064	Skokloster, Håbo kommun	SE
+Hammarbyvreten	o	58.8719	17.1758	Bogsta, Nyköpings kommun	SE
+Hammarbäck	o	56.4393	14.0573	Loshult, Osby kommun	SE
+Hammarbäck	o	60.0279	16.9764	Huddunge, Heby kommun	SE
+Hammardal	o	57.3280	15.2018	Korsberga, Vetlanda kommun	SE
+Hammardal	o	57.6007	15.7289	Pelarne, Vimmerby kommun	SE
+Hammardal	o	59.2289	18.0468	Huddinge kommun	SE
+Hammardalen	o	58.0282	11.5763	Klövedal, Tjörns kommun	SE
+Hammaren	o	56.1918	15.7058	Lösen, Karlskrona kommun	SE
+Hammaren	o	56.7223	13.8999	Kånna, Ljungby kommun	SE
+Hammaren	o	56.7275	14.7152	Kalvsvik, Växjö kommun	SE
+Hammaren	o	56.7933	14.9072	Tegnaby, Växjö kommun	SE
+Hammaren	o	56.8557	14.7318	Bergunda, Växjö kommun	SE
+Hammaren	o	56.8803	16.6668	Borgholm, Borgholms kommun	SE
+Hammaren	o	57.4999	18.4516	Björke, Gotland kommun	SE
+Hammaren	o	57.8741	13.1440	Fänneslunda, Ulricehamns kommun	SE
+Hammaren	o	57.9670	13.8057	Sandhem, Mullsjö kommun	SE
+Hammaren	o	58.2297	15.1593	Åsbo, Boxholms kommun	SE
+Hammaren	o	58.3147	16.0520	Björsäter, Åtvidabergs kommun	SE
+Hammaren	o	58.3545	15.1687	Högby, Mjölby kommun	SE
+Hammaren	o	58.4199	14.2131	Tibro kommun	SE
+Hammaren	o	58.4579	14.4626	Brevik, Karlsborgs kommun	SE
+Hammaren	o	58.5233	15.3306	Klockrike, Motala kommun	SE
+Hammaren	o	58.6692	16.2701	Kvillinge, Norrköpings kommun	SE
+Hammaren	o	58.9115	15.1332	Lerbäck, Askersunds kommun	SE
+Hammaren	o	58.9169	14.2103	Hova, Gullspångs kommun	SE
+Hammaren	o	59.0137	17.1680	Björnlunda, Gnesta kommun	SE
+Hammaren	o	59.0522	12.6740	Åmål, Åmåls kommun	SE
+Hammaren	o	59.0986	18.4307	Ornö, Haninge kommun	SE
+Hammaren	o	59.1221	18.1875	Österhaninge, Haninge kommun	SE
+Hammaren	o	59.1328	15.0104	Kräcklinge, Lekebergs kommun	SE
+Hammaren	o	59.2334	17.3968	Turinge, Nykvarns kommun	SE
+Hammaren	o	59.4192	17.8397	Järfälla kommun	SE
+Hammaren	o	59.4522	17.7348	Kungsängen, Upplands-Bro kommun	SE
+Hammaren	o	59.4683	15.4770	Fellingsbro, Lindesbergs kommun	SE
+Hammaren	o	59.6206	14.4041	Kroppa, Filipstads kommun	SE
+Hammaren	o	59.6497	17.6298	Sankt Per, Sigtuna kommun	SE
+Hammaren	o	59.7473	18.5084	Husby-Sjuhundra, Norrtälje kommun	SE
+Hammaren	o	59.7552	17.5197	Dalby, Uppsala kommun	SE
+Hammaren	o	59.7648	17.8637	Östuna, Knivsta kommun	SE
+Hammaren	o	59.9258	16.3089	Västerfärnebo, Sala kommun	SE
+Hammaren	o	59.9913	18.1176	Tuna, Uppsala kommun	SE
+Hammaren	o	60.5579	16.2918	Torsåker, Hofors kommun	SE
+Hammaren	o	61.2251	16.5186	Hanebo, Bollnäs kommun	SE
+Hammaren	o	61.2826	16.5617	Segersta, Bollnäs kommun	SE
+Hammaren	o	61.6839	13.1857	Särna, Älvdalens kommun	SE
+Hammaren	o	61.7056	17.0937	Idenor, Hudiksvalls kommun	SE
+Hammaren	o	61.8102	16.5717	Delsbo, Hudiksvalls kommun	SE
+Hammaren	o	61.8949	17.1363	Harmånger, Nordanstigs kommun	SE
+Hammaren	o	61.9286	17.1219	Harmånger, Nordanstigs kommun	SE
+Hammaren	o	62.0001	17.0863	Bergsjö, Nordanstigs kommun	SE
+Hammaren	o	62.0562	17.2349	Gnarp, Nordanstigs kommun	SE
+Hammaren	o	62.0579	14.6810	Älvros, Härjedalens kommun	SE
+Hammaren	o	62.1057	16.7408	Hassela, Nordanstigs kommun	SE
+Hammaren	o	62.4169	15.2764	Haverö, Ånge kommun	SE
+Hammaren	o	62.8308	14.4649	Berg, Bergs kommun	SE
+Hammaren	o	63.1129	16.3239	Ragunda kommun	SE
+Hammaren	o	63.2721	13.8978	Mattmar, Åre kommun	SE
+Hammaren	o	63.3694	14.3893	Aspås, Krokoms kommun	SE
+Hammaren	o	63.7704	19.9403	Umeå kommun	SE
+Hammaren	o	63.7895	20.4673	Umeå kommun	SE
+Hammaren	o	64.0638	20.8191	Bygdeå, Robertsfors kommun	SE
+Hammaren	o	65.6532	21.9564	Nederluleå, Luleå kommun	SE
+Hammarens	o	57.1401	14.3164	Gällaryd, Värnamo kommun	SE
+Hammaretorpet	o	56.3384	14.2456	Örkened, Osby kommun	SE
+Hammarfallet	o	59.7507	14.4915	Grythyttan, Hällefors kommun	SE
+Hammarfallet	o	59.8380	12.4182	Eda kommun	SE
+Hammarfallet	o	60.1775	15.1708	Ludvika kommun	SE
+Hammarforsen	o	56.6792	15.2072	Linneryd, Tingsryds kommun	SE
+Hammarforsen	o	57.7663	15.5668	Södra Vi, Vimmerby kommun	SE
+Hammarglo	o	57.0651	16.5383	Mönsterås kommun	SE
+Hammargärdet	o	56.3068	15.3038	Ronneby kommun	SE
+Hammargärdet	o	59.2643	17.2182	Mariefred, Strängnäs kommun	SE
+Hammargård	o	57.4650	12.0843	Hanhals, Kungsbacka kommun	SE
+Hammargården	o	57.0786	13.7495	Torskinge, Värnamo kommun	SE
+Hammargården	o	59.3078	17.7854	Skå, Ekerö kommun	SE
+Hammargården	o	60.6391	15.7773	Sundborn, Falu kommun	SE
+Hammargården	o	61.0307	13.3384	Transtrand, Malung-Sälens kommun	SE
+Hammargården	o	62.5514	12.5104	Tännäs, Härjedalens kommun	SE
+Hammarhagen	o	58.9238	17.9367	Nynäshamn, Nynäshamns kommun	SE
+Hammarhagen	o	59.7479	17.8836	Östuna, Knivsta kommun	SE
+Hammarhagen	o	59.9013	16.5934	Sala kommun	SE
+Hammarhult	o	59.6104	14.7670	Järnboås, Nora kommun	SE
+Hammarhästhagen	o	62.5613	17.3519	Timrå kommun	SE
+Hammarhöjden	o	57.0610	13.8689	Dannäs, Värnamo kommun	SE
+Hammarins	o	59.2648	16.5328	Ärla, Eskilstuna kommun	SE
+Hammarkulla	o	57.3824	11.9720	Onsala, Kungsbacka kommun	SE
+Hammarkulla	o	64.5801	18.6139	Lycksele kommun	SE
+Hammarkullen	o	57.7790	12.0315	Angered, Göteborgs kommun	SE
+Hammarkullen	o	58.4942	16.5668	Östra Ny, Norrköpings kommun	SE
+Hammarkärr	o	58.6679	15.4218	Tjällmo, Motala kommun	SE
+Hammarlid	o	59.1995	15.4832	Stora Mellösa, Örebro kommun	SE
+Hammarlotten	o	59.3645	17.7176	Sånga, Ekerö kommun	SE
+Hammarlund	o	56.5860	15.8320	Karlslunda, Kalmar kommun	SE
+Hammarlund	o	57.3307	15.3897	Stenberga, Vetlanda kommun	SE
+Hammarlund	o	58.2658	14.0480	Fridene, Hjo kommun	SE
+Hammarlund	o	58.6684	15.4224	Tjällmo, Motala kommun	SE
+Hammarlund	o	58.9938	17.6172	Hölö, Södertälje kommun	SE
+Hammarlund	o	59.0565	17.1511	Björnlunda, Gnesta kommun	SE
+Hammarlund	o	59.5447	18.2730	Össeby-Garn, Vallentuna kommun	SE
+Hammarlund	o	59.9062	17.8870	Rasbo, Uppsala kommun	SE
+Hammarlund	o	59.9646	18.0997	Faringe, Uppsala kommun	SE
+Hammarlund	o	60.2519	18.3438	Börstil, Östhammars kommun	SE
+Hammarlunda	o	55.4917	14.3077	Östra Nöbbelöv, Simrishamns kommun	SE
+Hammarlunda	o	55.7384	13.4382	Hammarlunda, Eslövs kommun	SE
+Hammarlunds	o	61.2458	16.5082	Hanebo, Bollnäs kommun	SE
+Hammarlundshägnen	o	63.5480	14.7410	Lit, Östersunds kommun	SE
+Hammarlyckan	o	59.4509	13.1494	Grums kommun	SE
+Hammarlöv	o	55.4134	13.1383	Hammarlöv, Trelleborgs kommun	SE
+Hammarn	o	58.1323	11.7863	Långelanda, Orust kommun	SE
+Hammarn	o	59.2823	17.4191	Ytterenhörna, Södertälje kommun	SE
+Hammarn	o	59.6331	15.3221	Lindesberg, Lindesbergs kommun	SE
+Hammarn	o	59.7493	14.4909	Grythyttan, Hällefors kommun	SE
+Hammarn	o	61.7744	15.9874	Ljusdal, Ljusdals kommun	SE
+Hammarn	o	61.7974	15.9319	Färila, Ljusdals kommun	SE
+Hammarnäs	o	57.2577	18.7112	När, Gotland kommun	SE
+Hammarnäs	o	63.1935	14.1445	Hallen, Åre kommun	SE
+Hammarnäset	o	63.2000	14.1500	Åre kommun	SE
+Hammarp	o	61.8000	15.9333	Ljusdals kommun	SE
+Hammarrepet	o	59.7612	14.2537	Färnebo, Filipstads kommun	SE
+Hammars	o	57.5206	18.7516	Norrlanda, Gotland kommun	SE
+Hammars	o	57.8945	19.1558	Fårö, Gotland kommun	SE
+Hammars	o	57.9090	19.1160	Fårö, Gotland kommun	SE
+Hammars	o	57.9317	19.1299	Fårö, Gotland kommun	SE
+Hammars	o	60.1231	15.0128	Grangärde, Ludvika kommun	SE
+Hammars	o	60.4722	15.8937	Stora Skedvi, Säters kommun	SE
+Hammars	o	60.5189	16.7184	Årsunda, Sandvikens kommun	SE
+Hammars	o	61.3210	16.4757	Bollnäs kommun	SE
+Hammars	o	61.4887	16.9439	Enånger, Hudiksvalls kommun	SE
+Hammars	o	61.5060	16.7103	Trönö, Söderhamns kommun	SE
+Hammars	o	61.5772	16.5588	Arbrå, Bollnäs kommun	SE
+Hammars	o	65.7672	21.7482	Överluleå, Bodens kommun	SE
+Hammars gård	o	58.8119	14.9539	Hammar, Askersunds kommun	SE
+Hammars kvarn	o	57.5256	18.7596	Norrlanda, Gotland kommun	SE
+Hammarsbacken	o	60.6370	17.0486	Valbo, Gävle kommun	SE
+Hammarsberg	o	56.6828	15.4777	Algutsboda, Emmaboda kommun	SE
+Hammarsberg	o	57.3167	15.1800	Korsberga, Vetlanda kommun	SE
+Hammarsberg	o	57.7928	14.8918	Flisby, Nässjö kommun	SE
+Hammarsberg	o	57.9648	15.0524	Torpa, Ydre kommun	SE
+Hammarsberg	o	58.2344	15.0280	Ekeby, Boxholms kommun	SE
+Hammarsberg	o	58.3750	16.5980	Skällvik, Söderköpings kommun	SE
+Hammarsberg	o	58.5092	16.7464	Jonsberg, Norrköpings kommun	SE
+Hammarsberg	o	59.4166	13.9733	Ölme, Kristinehamns kommun	SE
+Hammarsbo	o	57.2516	16.2394	Döderhult, Oskarshamns kommun	SE
+Hammarsbo	o	61.4187	13.0771	Transtrand, Malung-Sälens kommun	SE
+Hammarsborg	o	56.7756	16.6900	Gärdslösa, Borgholms kommun	SE
+Hammarsborg	o	61.4679	14.0056	Älvdalen, Älvdalens kommun	SE
+Hammarsby-Gammalsätern	o	60.9723	13.1801	Lima, Malung-Sälens kommun	SE
+Hammarsbyn	o	60.9946	13.2817	Lima, Malung-Sälens kommun	SE
+Hammarsebo	o	57.3710	15.9610	Mörlunda, Hultsfreds kommun	SE
+Hammarsebo	o	57.4938	15.7697	Målilla, Hultsfreds kommun	SE
+Hammarsgrinden	o	59.3813	13.8241	Väse, Karlstads kommun	SE
+Hammarsgård	o	59.6136	17.3469	Husby-Sjutolft, Enköpings kommun	SE
+Hammarsgård	o	63.1087	16.4353	Ragunda kommun	SE
+Hammarshaget	o	59.0685	12.7024	Åmål, Åmåls kommun	SE
+Hammarshult	o	58.2089	14.9863	Ekeby, Boxholms kommun	SE
+Hammarshus	o	56.0261	14.2005	Nosaby, Kristianstads kommun	SE
+Hammarshögen	o	58.7484	12.1074	Järbo, Färgelanda kommun	SE
+Hammarsjö	o	59.2254	12.8439	Kila, Säffle kommun	SE
+Hammarsjö	o	59.3836	13.8123	Väse, Karlstads kommun	SE
+Hammarsjöryd	o	57.4645	15.7968	Målilla, Hultsfreds kommun	SE
+Hammarskog	o	58.2184	14.9159	Rinna, Boxholms kommun	SE
+Hammarskog	o	59.7664	17.5566	Dalby, Uppsala kommun	SE
+Hammarskog	o	59.9717	17.6101	Ärentuna, Uppsala kommun	SE
+Hammarskogen	o	59.1291	18.0222	Västerhaninge, Haninge kommun	SE
+Hammarskogen	o	60.0796	18.7510	Häverö, Norrtälje kommun	SE
+Hammarskälla	o	59.1452	17.4341	Turinge, Nykvarns kommun	SE
+Hammarslund	o	56.0147	14.1652	Kristianstad, Kristianstads kommun	SE
+Hammarslund	o	56.0187	14.1943	Nosaby, Kristianstads kommun	SE
+Hammarslund	o	57.0532	16.2202	Långemåla, Högsby kommun	SE
+Hammarslund	o	58.2334	15.0277	Ekeby, Boxholms kommun	SE
+Hammarslund	o	59.8239	12.3655	Eda kommun	SE
+Hammarslyckan	o	58.6461	15.5550	Hällestad, Finspångs kommun	SE
+Hammarsmåla	o	56.9459	16.2174	Bäckebo, Nybro kommun	SE
+Hammarsnäs	o	56.6695	15.2291	Linneryd, Tingsryds kommun	SE
+Hammarsnäs	o	57.1359	15.1269	Sjösås, Uppvidinge kommun	SE
+Hammarsnäset	o	58.5588	14.5091	Undenäs, Karlsborgs kommun	SE
+Hammarstad	o	59.8006	18.2950	Fasterna, Norrtälje kommun	SE
+Hammarsten	o	57.4436	15.2360	Alseda, Vetlanda kommun	SE
+Hammarsten	o	59.3692	13.1003	Grums kommun	SE
+Hammarstorp	o	56.6761	15.2103	Linneryd, Tingsryds kommun	SE
+Hammarstorp	o	59.6195	17.3369	Husby-Sjutolft, Enköpings kommun	SE
+Hammarstorpet	o	57.7205	14.1644	Barnarp, Jönköpings kommun	SE
+Hammarstrand	o	63.1051	16.2752	Ragunda kommun	SE
+Hammarstugan	o	57.2468	13.0761	Kalv, Svenljunga kommun	SE
+Hammarstugan	o	58.8149	16.8327	Stigtomta, Nyköpings kommun	SE
+Hammarstugan	o	58.8330	17.0197	Runtuna, Nyköpings kommun	SE
+Hammarstugan	o	58.8697	17.4293	Västerljung, Trosa kommun	SE
+Hammarstugan	o	58.9130	16.8382	Husby-Oppunda, Nyköpings kommun	SE
+Hammarstugan	o	58.9746	17.3338	Frustuna, Gnesta kommun	SE
+Hammarstugan	o	59.0051	16.8141	Årdala, Flens kommun	SE
+Hammarstugan	o	59.0060	17.6634	Mörkö, Södertälje kommun	SE
+Hammarstugan	o	59.0061	17.4021	Vårdinge, Södertälje kommun	SE
+Hammarstugan	o	59.0160	17.5238	Hölö, Södertälje kommun	SE
+Hammarstugan	o	59.0980	17.5344	Överjärna, Södertälje kommun	SE
+Hammarstugan	o	59.3372	16.2250	Lista, Eskilstuna kommun	SE
+Hammarstugan	o	59.3381	17.0766	Strängnäs kommun	SE
+Hammarsudd	o	59.6117	17.3757	Husby-Sjutolft, Enköpings kommun	SE
+Hammarsudde	o	59.3450	13.5274	Hammarö kommun	SE
+Hammarsund	o	59.2857	17.6907	Ekerö kommun	SE
+Hammarsvall	o	61.7951	16.5102	Delsbo, Hudiksvalls kommun	SE
+Hammarsvallen	o	62.5312	12.2866	Tännäs, Härjedalens kommun	SE
+Hammarsvik	o	57.0344	16.5269	Mönsterås kommun	SE
+Hammarsätern	o	61.7044	12.3586	Idre, Älvdalens kommun	SE
+Hammarsättern	o	59.9045	13.0096	Sunne kommun	SE
+Hammarsön	o	63.0264	17.7931	Ytterlännäs, Kramfors kommun	SE
+Hammartorp	o	56.0228	14.2104	Nosaby, Kristianstads kommun	SE
+Hammartorp	o	58.3974	13.2520	Synnerby, Skara kommun	SE
+Hammartorp	o	58.9231	16.8933	Råby-Rönö, Nyköpings kommun	SE
+Hammartorp	o	58.9551	17.5260	Trosa-Vagnhärad, Trosa kommun	SE
+Hammartorp	o	59.0434	16.7813	Helgesta, Flens kommun	SE
+Hammartorp	o	59.1323	16.1080	Julita, Katrineholms kommun	SE
+Hammartorp	o	59.1855	17.1334	Gåsinge-Dillnäs, Gnesta kommun	SE
+Hammartorp	o	59.3642	16.8797	Härad, Strängnäs kommun	SE
+Hammartorp	o	59.3905	15.8242	Arboga kommun	SE
+Hammartorp	o	59.4269	16.6342	Sundby, Eskilstuna kommun	SE
+Hammartorp	o	59.5235	17.7594	Västra Ryd, Upplands-Bro kommun	SE
+Hammartorp	o	59.6417	14.8774	Järnboås, Nora kommun	SE
+Hammartorp	o	59.7538	17.8477	Östuna, Knivsta kommun	SE
+Hammartorp	o	59.7715	17.8869	Östuna, Knivsta kommun	SE
+Hammartorp	o	59.9345	16.3071	Västerfärnebo, Sala kommun	SE
+Hammartorp	o	60.1472	17.9115	Morkarla, Östhammars kommun	SE
+Hammartorpet	o	59.4334	14.4615	Karlskoga kommun	SE
+Hammarvik	o	59.0323	16.5149	Sköldinge, Katrineholms kommun	SE
+Hammarviken	o	60.5659	17.9737	Hållnäs, Tierps kommun	SE
+Hammarvreten	o	59.9125	17.2132	Järlåsa, Uppsala kommun	SE
+Hammarvreten	o	60.0740	18.7460	Häverö, Norrtälje kommun	SE
+Hammaräng	o	56.9884	15.5884	Älghult, Uppvidinge kommun	SE
+Hammaräng	o	59.6497	16.1778	Berg, Hallstahammars kommun	SE
+Hammarängen	o	58.8261	14.9776	Hammar, Askersunds kommun	SE
+Hammarängen	o	59.1077	18.0495	Västerhaninge, Haninge kommun	SE
+Hammarängen	o	59.2623	17.2150	Mariefred, Strängnäs kommun	SE
+Hammarängen	o	59.3622	12.8704	Gillberga, Säffle kommun	SE
+Hammarängen	o	64.7336	20.9623	Skellefteå kommun	SE
+Hammarö	o	59.3377	13.5225	Hammarö kommun	SE
+Hammaskoski	o	65.9692	23.4606	Karl Gustav, Haparanda kommun	SE
+Hammelen	o	55.5545	13.2490	Skabersjö, Svedala kommun	SE
+Hammelsbo	o	57.4032	13.7564	Åsenhöga, Gnosjö kommun	SE
+Hammenhus	o	55.6427	14.1227	Sankt Olof, Simrishamns kommun	SE
+Hammenhög	o	55.4998	14.1060	Hammenhög, Simrishamns kommun	SE
+Hammerdal	o	56.7921	14.9091	Tegnaby, Växjö kommun	SE
+Hammerdal	o	56.8138	14.7742	Dänningelanda, Växjö kommun	SE
+Hammerdal	o	57.2672	15.4320	Näshult, Vetlanda kommun	SE
+Hammergård	o	61.8072	15.7383	Färila, Ljusdals kommun	SE
+Hammermans	o	61.7858	15.7687	Färila, Ljusdals kommun	SE
+Hammersberg	o	57.4696	15.0393	Vetlanda kommun	SE
+Hammersta	o	59.0247	17.9868	Ösmo, Nynäshamns kommun	SE
+Hammersta	o	59.1319	17.1926	Gåsinge-Dillnäs, Gnesta kommun	SE
+Hammersta	o	59.2409	17.8103	Botkyrka kommun	SE
+Hammersta gård	o	59.0244	18.0127	Ösmo, Nynäshamns kommun	SE
+Hammerum	o	57.8039	15.1948	Sund, Ydre kommun	SE
+Hammerö	o	57.4814	12.0991	Kungsbacka kommun	SE
+Hammesberg	o	60.3278	12.6478	Östmark, Torsby kommun	SE
+Hammyra	o	61.2670	16.4124	Bollnäs kommun	SE
+Hämmen	o	58.8708	11.3651	Skee, Strömstads kommun	SE
+Hämmingsmåla	o	56.2833	14.5667	Olofströms kommun	SE
+Håmman	o	56.5735	14.8777	Urshult, Tingsryds kommun	SE
+Håmmansberg	o	56.5731	14.8761	Urshult, Tingsryds kommun	SE
+Håmmaren	o	60.5174	16.7865	Årsunda, Sandvikens kommun	SE
+Håmmifolk	o	60.2292	12.8704	Östmark, Torsby kommun	SE
+Lilla Hammar	o	55.4439	12.9275	Skanör med Falsterbo, Vellinge kommun	SE
+Lilla Hammar	o	56.1288	15.8135	Torhamn, Karlskrona kommun	SE
+Lilla Hammar	o	58.0318	11.7293	Valla, Tjörns kommun	SE
+Lilla Hammarbol	o	59.9320	18.0734	Almunge, Uppsala kommun	SE
+Lilla Hammarbosäter	o	59.1852	17.1919	Gåsinge-Dillnäs, Gnesta kommun	SE
+Lilla Hammarby	o	59.6214	17.6377	Håtuna, Upplands-Bro kommun	SE
+Lilla Hammarrepet	o	59.7591	14.2539	Färnebo, Filipstads kommun	SE
+Lilla Hammars	o	57.4634	18.7794	Kräklingbo, Gotland kommun	SE
+Lilla Hammars	o	57.7096	18.5241	Lokrume, Gotland kommun	SE
+Lilla Hammarstugan	o	58.9049	16.9843	Lid, Nyköpings kommun	SE
+Lilla Hammerdal	o	57.6222	16.1519	Hjorted, Västerviks kommun	SE
+Nedre Hammarby	o	59.1494	18.2354	Österhaninge, Haninge kommun	SE
+Nedre Hammartorp	o	59.5093	17.5911	Bro, Upplands-Bro kommun	SE
+Norra Hammar	o	58.3431	11.5169	Lyse, Lysekils kommun	SE
+Norra Hammarby	o	56.2480	15.9017	Jämjö, Karlskrona kommun	SE
+Norra Hammarskogen	o	59.7114	15.0436	Linde, Lindesbergs kommun	SE
+Norra Hammarskogen	o	59.7127	15.0793	Linde, Lindesbergs kommun	SE
+Stora Hammar	o	55.4255	12.9694	Stora Hammar, Vellinge kommun	SE
+Stora Hammar	o	55.4264	12.9951	Stora Hammar, Vellinge kommun	SE
+Stora Hammar	o	56.1361	15.7873	Ramdala, Karlskrona kommun	SE
+Stora Hammar	o	58.0823	16.3384	Ukna, Västerviks kommun	SE
+Stora Hammarbol	o	59.9301	18.0770	Almunge, Uppsala kommun	SE
+Stora Hammarbosäter	o	59.1790	17.2007	Gåsinge-Dillnäs, Gnesta kommun	SE
+Stora Hammaren	o	58.6629	16.2676	Kvillinge, Norrköpings kommun	SE
+Stora Hammars	o	57.4662	18.7472	Kräklingbo, Gotland kommun	SE
+Stora Hammars	o	57.6580	18.3978	Lokrume, Gotland kommun	SE
+Stora Hammars	o	57.7113	18.5373	Lokrume, Gotland kommun	SE
+Stora Hammars	o	57.7406	18.8381	Lärbro, Gotland kommun	SE
+Stora Hammarstugan	o	58.9036	16.9821	Lid, Nyköpings kommun	SE
+Stora Hammerdal	o	57.6226	16.1543	Hjorted, Västerviks kommun	SE
+Södra Hammarskogen	o	59.7091	15.0830	Linde, Lindesbergs kommun	SE
+Södra Hammerö	o	57.4722	12.1007	Hanhals, Kungsbacka kommun	SE
+Västra Hammerö	o	57.4778	12.0877	Kungsbacka kommun	SE
+Västra Hämmen	o	58.8680	11.3622	Skee, Strömstads kommun	SE
+Östra Hammarn	o	59.7475	14.5120	Hällefors kommun	SE
+Östra Hämmen	o	58.8671	11.3648	Skee, Strömstads kommun	SE
+Övre Hammarby	o	59.1531	18.2391	Österhaninge, Haninge kommun	SE
+Övre Hammaren	o	61.3675	15.4502	Voxna, Ovanåkers kommun	SE
+Övre Hammartorp	o	59.5084	17.5998	Bro, Upplands-Bro kommun	SE
+Övre hammaren	o	60.6705	16.8170	Sandviken, Sandvikens kommun	SE
+Övre hammaren	o	61.0474	15.8002	Alfta, Ovanåkers kommun	SE
+Hammarsland	o	60.3128	5.2597	Bergen, Vestland fylke	NO	402
+Hammaren	o	59.9201	11.0912	Rælingen, Akershus fylke	NO
+Hammaren	o	66.3092	14.2046	Rana, Nordland fylke	NO
+Hammars	o	60.3635	25.6409	Porvoo, Nyland	FI		Hamari
+Hammarsboda	o	60.0582	22.4092	Åboland-Turunmaa, Egentliga Finland	FI
+Hammarset	o	61.5333	4.9500	Kinn, Vestland fylke	NO
+Hammarsland	o	60.2572	5.0696	Øygarden, Vestland fylke	NO
+Hammarvik	o	66.2156	12.5723	Dønna, Nordland fylke	NO
+Hammasjärvi	o	62.4552	30.0003	Joensuu, Norra Karelen	FI
+Hammaskallio	o	62.1760	30.0479	Keski-Karjala, Norra Karelen	FI
+Hammaslahti	o	62.4324	29.9798	Joensuu, Norra Karelen	FI
+Hammelev	o	55.2454	9.3832	Haderslev Kommune, Syddanmark	DK
+Hammelev	o	56.4419	10.8960	Norddjurs Kommune, Mittjylland	DK
+Hammelsvang	o	56.1200	8.4059	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Hammer	o	55.1456	11.8704	Næstved Kommune, Själland	DK
+Hammer	o	55.8953	9.4566	Hedensted Kommune, Mittjylland	DK
+Hammer	o	64.4880	11.8105	Overhalla, Trøndelag fylke	NO
+Hammer-Torup	o	55.1450	11.8958	Næstved Kommune, Själland	DK
+Hammeren	o	59.5975	10.0201	Holmestrand, Vestfold fylke	NO
+Hammeren	o	59.9982	10.7475	Oslo	NO
+Hammernes	o	70.1428	28.9259	Nesseby, Finnmark fylke	NO
+Hammersholt	o	55.8941	12.3282	Hillerød Kommune, Huvudstadsregionen	DK
+Hammershøj	o	56.5002	9.7498	Viborg Kommune, Mittjylland	DK
+Hammershøj	o	57.0596	9.5941	Jammerbugt Kommune, Nordjylland	DK
+Hammerstad	o	60.3317	11.2165	Eidsvoll, Akershus fylke	NO
+Hammervik	o	67.2667	14.3500	Bodø, Nordland fylke	NO
+Hammonperä	o	61.8919	23.8823	Ylä-Pirkanmaa, Birkaland	FI
+Hämmäinen	o	60.3773	23.1681	Salo, Egentliga Finland	FI
+Hammar-Petters vik	v	60.6871	15.4495	Stora Kopparberg, Falu kommun	SE
+Hammarbergsviken	v	63.5746	13.6915	Offerdal, Krokoms kommun	SE
+Hammarbyleden	v	59.3046	18.0863	Stockholm, Stockholms kommun	SE
+Hammardammen	v	61.3717	15.4559	Voxna, Ovanåkers kommun	SE
+Hammargårdsviken	v	57.0771	13.7569	Torskinge, Värnamo kommun	SE
+Hammarhålet	v	61.2204	17.1770	Söderala, Söderhamns kommun	SE
+Hammarkesviken	v	61.5547	15.0262	Hamra, Ljusdals kommun	SE
+Hammarlundsviken	v	60.2051	16.1309	Grytnäs, Avesta kommun	SE
+Hammarnäsviken	v	63.1970	14.1621	Hallen, Åre kommun	SE
+Hammarsgloet	v	57.5530	16.7447	Misterhult, Oskarshamns kommun	SE
+Hammarskärsviken	v	59.5727	18.8347	Blidö, Norrtälje kommun	SE
+Hammarsundet	v	59.2084	18.3208	Tyresö kommun	SE
+Hammarsviken	v	58.8149	14.9668	Hammar, Askersunds kommun	SE
+Hammarsviken	v	62.7840	16.1964	Hällesjö, Bräcke kommun	SE
+Hammarviken	v	59.0076	18.1430	Muskö, Haninge kommun	SE
+Hammarviken	v	59.6174	12.5214	Älgå, Arvika kommun	SE
+Hammarviken	v	60.1793	18.1708	Skäfthammar, Östhammars kommun	SE
+Hammarviken	v	61.3544	15.9416	Alfta, Ovanåkers kommun	SE
+Hammarviken	v	61.4503	16.4235	Arbrå, Bollnäs kommun	SE
+Hammarviken	v	61.9067	16.5730	Bjuråker, Hudiksvalls kommun	SE
+Hammarviken	v	62.2310	17.4469	Njurunda, Sundsvalls kommun	SE
+Hammarviken	v	63.9532	14.0584	Hotagen, Krokoms kommun	SE
+Hammerfestviken	v	61.5657	14.9993	Hamra, Ljusdals kommun	SE
+Hammermell	v	62.9184	18.2768	Nordingrå, Kramfors kommun	SE
+Hämmbergsviken	v	61.0194	15.7688	Enviken, Falu kommun	SE
+Håmmasviken	v	56.5161	15.1340	Södra Sandsjö, Tingsryds kommun	SE
+Håmmaviken	v	56.5423	14.7928	Urshult, Tingsryds kommun	SE
+Stora Hammarsundet	v	58.8313	14.9552	Hammar, Askersunds kommun	SE

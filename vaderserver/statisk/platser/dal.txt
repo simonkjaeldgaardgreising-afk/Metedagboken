@@ -1,0 +1,210 @@
++
+Dal	T	60.1922	24.9136	Nyland	FI	2157	Laakso
+Dal	o	56.9375	16.3959	Ålem, Mönsterås kommun	SE
+Dal	o	56.9636	12.6191	Alfshög, Falkenbergs kommun	SE
+Dal	o	57.2262	13.9982	Värnamo kommun	SE
+Dal	o	57.3150	15.7803	Tveta, Hultsfreds kommun	SE
+Dal	o	57.3201	12.7809	Älekulla, Marks kommun	SE
+Dal	o	57.4389	12.2154	Fjärås, Kungsbacka kommun	SE
+Dal	o	57.5380	15.4660	Kråkshult, Eksjö kommun	SE
+Dal	o	57.5523	15.7309	Lönneberga, Hultsfreds kommun	SE
+Dal	o	57.6430	15.4073	Ingatorp, Eksjö kommun	SE
+Dal	o	57.7006	13.4245	Södra Säm, Ulricehamns kommun	SE
+Dal	o	57.7989	15.1342	Västra Ryd, Ydre kommun	SE
+Dal	o	58.0712	11.9502	Ucklum, Stenungsunds kommun	SE
+Dal	o	58.1548	15.7041	Tjärstad, Kinda kommun	SE
+Dal	o	58.1624	16.7575	Gryt, Valdemarsviks kommun	SE
+Dal	o	58.3034	16.7894	Sankt Anna, Söderköpings kommun	SE
+Dal	o	58.3493	15.1626	Högby, Mjölby kommun	SE
+Dal	o	58.3538	16.3077	Ringarum, Valdemarsviks kommun	SE
+Dal	o	58.3974	16.3732	Skönberga, Söderköpings kommun	SE
+Dal	o	58.5833	15.2634	Kristberg, Motala kommun	SE
+Dal	o	58.8247	16.4963	Björkvik, Katrineholms kommun	SE
+Dal	o	58.9771	16.1715	Stora Malm, Katrineholms kommun	SE
+Dal	o	58.9979	16.6119	Vadsbro, Flens kommun	SE
+Dal	o	59.0091	15.7417	Västra Vingåker, Vingåkers kommun	SE
+Dal	o	59.0112	17.4434	Hölö, Södertälje kommun	SE
+Dal	o	59.0445	16.7779	Helgesta, Flens kommun	SE
+Dal	o	59.0451	16.1803	Floda, Katrineholms kommun	SE
+Dal	o	59.3035	12.2102	Sillerud, Årjängs kommun	SE
+Dal	o	59.4263	15.7518	Medåker, Arboga kommun	SE
+Dal	o	59.5763	17.9609	Skånela, Sigtuna kommun	SE
+Dal	o	59.7719	13.8024	Brattfors, Filipstads kommun	SE
+Dal	o	59.8554	15.0485	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Dal	o	61.3783	16.4123	Bollnäs kommun	SE
+Dal	o	62.5730	17.8241	Häggdånger, Härnösands kommun	SE
+Dal	o	62.8000	17.8667	Härnösands kommun	SE
+Dal	o	62.9520	18.2134	Nordingrå, Kramfors kommun	SE
+Dal	o	63.0500	17.6167	Kramfors kommun	SE
+Dal	o	63.0882	18.4353	Vibyggerå, Kramfors kommun	SE
+Dal	o	63.1818	18.3915	Nätra, Örnsköldsviks kommun	SE
+Dal	o	63.2453	18.7233	Själevad, Örnsköldsviks kommun	SE
+Dal	o	63.6918	14.1338	Offerdal, Krokoms kommun	SE
+Lilla Dal	o	58.5753	15.1942	Kristberg, Motala kommun	SE
+Lilla Dal	o	59.1760	16.8060	Dunker, Flens kommun	SE
+Norra Dal	o	59.3051	12.2090	Sillerud, Årjängs kommun	SE
+Stora Dal	o	59.1666	16.8148	Dunker, Flens kommun	SE
+Södra Dal	o	59.3019	12.2092	Sillerud, Årjängs kommun	SE
+Östra dal	o	56.9551	16.8480	Alböke, Borgholms kommun	SE
+Dal	o	58.5200	8.9269	Arendal, Agder fylke	NO
+Dal	o	59.3613	10.4262	Horten, Vestfold fylke	NO
+Dal	o	59.3708	10.2169	Tønsberg, Vestfold fylke	NO
+Dal	o	59.8518	10.8401	Oslo	NO
+Dal	o	59.9788	23.3009	Raaseporin, Nyland	FI
+Dal	o	60.0503	24.0226	Raaseporin, Nyland	FI
+Dal	o	60.2484	11.2027	Eidsvoll, Akershus fylke	NO
+Dal	o	60.2939	22.8079	Turku, Egentliga Finland	FI		Tali
+Dal	o	60.5167	12.0667	Grue, Innlandet fylke	NO
+Dal	o	61.1833	10.4000	Lillehammer, Innlandet fylke	NO
+Nedre Dal	o	66.2667	13.9833	Rana, Nordland fylke	NO
+Øvre Dal	o	66.2500	14.0333	Rana, Nordland fylke	NO
+Dalby	T	55.6701	13.3542	Lunds kommun	SE	6302
+Dalsjöfors	T	57.7239	13.1078	Borås kommun	SE	3606
+Dalarö	T	59.1391	18.4301	Haninge kommun	SE	1849
+Dals Långed	T	58.9262	12.3103	Bengtsfors kommun	SE	1407
+Dals Rostock	T	58.7173	12.3629	Melleruds kommun	SE	882
+Dalstorp	T	57.6013	13.5212	Tranemo kommun	SE	734
+Dalum	T	57.9005	13.4737	Ulricehamns kommun	SE	651
+Dala-Floda	T	60.5095	14.7904	Gagnefs kommun	SE
+Dalian	T	38.9122	121.6022	Liaoning	CN	7450785
+Dallas	T	32.7831	-96.8067	Texas	US	1326087
+Daloa	T	6.8773	-6.4502	Sassandra-Marahoue	CI	421871
+Dali	T	25.5847	100.2123	Yunnan	CN	235305
+Daliang	T	22.8407	113.2503	Guangdong	CN	210411
+Dalūpura	T	28.6057	77.3190	Delhi	IN	154791
+Daly City	T	37.7058	-122.4619	Kalifornien	US	106562
+Dalai	T	45.5000	124.3000	Jilin	CN	93297
+Dali Old Town	T	25.6886	100.1589	Yunnan	CN	82566
+Daltonganj	T	24.0397	84.0658	Jharkhand	IN	78396	Medininagar
+Dale City	T	38.6371	-77.3111	Virginia	US	65969
+Dalianwan	T	39.0286	121.6950	Liaoning	CN	55841
+Dalu	T	29.7298	106.2177	Chongqing	CN	48145
+Dalli Rājhara	T	20.5857	81.0750	Chhattisgarh	IN	44363
+Dalnegorsk	T	44.5575	135.6209	Primorje	RU	38424
+Dalton	T	34.7698	-84.9702	Georgia	US	33853
+Dalung	T	-8.6255	115.1704	Bali	ID	30228
+Dalnerechensk	T	45.9315	133.7391	Primorje	RU	28300
+Dalfsen	T	52.5117	6.2569	Overijssel	NL	26575
+Dāliyat el Karmil	T	32.6938	35.0469	Haifa	IL	25000	Daliyat al Karmel
+Dalandzadgad	T	43.5708	104.4250	Ömnögobi	MN	24863
+Dalsingh Sarai	T	25.6680	85.8364	Bihar	IN	23862
+Dalyoni Bolo	T	39.7490	68.9957	Sughd	TJ	23670
+Dalmine	T	45.6493	9.6062	Lombardiet	IT	22881
+Dalat	T	2.6667	112.0833	Sarawak	MY	21147
+Dalap-Uliga-Dorrit	T	7.0870	171.3770	Majuro Atoll	MH	20301
+Dalaman	T	36.7659	28.8028	Muğla	TR	19292
+Dalserf	T	55.7333	-3.9167	Skottland	GB	17985
+Dalain Hob	T	41.9653	101.0639	Inner Mongolia	CN	16927
+The Dalles	T	45.5946	-121.1787	Oregon	US	15340
+Dalkola	T	25.8758	87.8401	Bengalen	IN	15285
+Dallas	T	44.9193	-123.3170	Oregon	US	15277
+Dalbandin	T	28.8885	64.4062	Baluchistan	PK	14621
+Dalmatovo	T	56.2596	62.9347	Kurgan	RU	14526
+Dalipuga	T	8.3158	124.2547	Norra Mindanao	PH	14242
+Dalican	T	6.9667	124.4000	Muslimska Mindanao	PH	13918
+Dalcahue	T	-42.3785	-73.6501	Región de Los Lagos	CL	13076
+Dallas	T	33.9237	-84.8408	Georgia	US	12870
+Dalby	T	-27.1817	151.2620	Queensland	AU	12758
+Dalkeith	T	55.8932	-3.0681	Skottland	GB	12720
+Dáli	T	35.0229	33.4220	Eparchía Lefkosías	CY	12350
+Dalmau	T	26.0648	81.0298	Uttar Pradesh	IN	11432
+Dalsvik	T	60.2416	24.7585	Nyland	FI	11320	Laaksolahti
+Dalakovo	T	43.2376	44.5896	Ingusjien	RU	9994
+Dalaba	T	10.6925	-12.2497	Mamou Region	GN	9925
+Dalgety Bay	T	56.0350	-3.3505	Skottland	GB	9810
+Dalumangcob	T	7.2167	124.3000	Muslimska Mindanao	PH	9424
+Dalmuir	T	55.9109	-4.4292	Skottland	GB	8933
+Dalyellup	T	-33.4084	115.6151	Western Australia	AU	8707
+Dalhousie	T	51.1116	-114.1588	Alberta	CA	8530
+Dalhart	T	36.0595	-102.5132	Texas	US	8370
+Dalingxia	T	22.5434	114.0043	Guangdong	CN	8320
+Dalaguete	T	9.7612	123.5349	Centrala Visayas	PH	8135
+Lake Dallas	T	33.1193	-97.0256	Texas	US	7892
+Dalton in Furness	T	54.1580	-3.1798	England	GB	7827
+Dalavaipatti	T	11.6614	78.0834	Tamil Nadu	IN	7732
+Dalhousie	T	32.5522	75.9466	Himachal Pradesh	IN	7601
+Dala	T	-11.0333	20.2000	Lunda Sul	AO	7514
+Dala	T	-13.7833	16.7167	Bíe	AO	7514
+Dallgow-Döberitz	T	52.5427	13.0584	Brandenburg	DE	7439
+Dalton	T	42.4737	-73.1662	Massachusetts	US	7012
+Dallas	T	-37.6708	144.9354	Victoria	AU	6762
+Dalkey	T	53.2783	-6.1003	Leinster	IE	6622
+Dālakī	T	29.4294	51.2931	Bushehr	IR	6436
+Dalhem	T	50.7131	5.7277	Vallonien	BE	6391
+Dalry	T	55.7096	-4.7217	Skottland	GB	5560
+Dalavaypuram	T	9.3918	77.4977	Tamil Nadu	IN	5474
+Dallar	T	40.8628	46.0349	Şǝmkir	AZ	5400
+Dalimammadli	T	40.6942	46.5738	Goranboj	AZ	5300
+Dalgopol	T	43.0500	27.3500	Varna	BG	5272
+Daleville	T	31.3102	-85.7130	Alabama	US	5141
+Dalyan	T	36.8343	28.6446	Muğla	TR	5000
+Dalwangan	T	8.2006	125.0406	Norra Mindanao	PH	4906
+Daligépalenyoa	T	5.8339	-5.9364	Goh-Djiboua	CI	4855
+Dalarik	T	40.2265	43.8719	Armavir	AM	4695
+Dallas	T	35.3165	-81.1762	North Carolina	US	4622
+Dal’neye Konstantinovo	T	55.8084	44.0889	Nizjnij Novgorod	RU	4484
+Dallas	T	50.6665	-120.1692	British Columbia	CA	4479
+Dalbeattie	T	54.9328	-3.8227	Skottland	GB	4260
+Dalkeith	T	-31.9952	115.7998	Western Australia	AU	4148
+Dalías	T	36.8218	-2.8714	Andalusien	ES	4031
+Dallastown	T	39.8995	-76.6402	Pennsylvania	US	4017
+Dalupaon	T	13.5517	122.9457	Bikolregionen	PH	3901
+Dalirig	T	8.3772	124.9014	Norra Mindanao	PH	3660
+Daly Grove	T	53.4486	-113.3972	Alberta	CA	3546
+Dalen	T	52.6992	6.7556	Drenthe	NL	3295
+Dalhousie	T	48.0644	-66.3749	New Brunswick	CA	3223
+Daleu	T	7.5108	-8.1060	Montagnes	CI	3146
+Dalangin	T	7.8506	122.5783	Zamboangahalvön	PH	3140
+Dalzell	T	34.0168	-80.4301	South Carolina	US	3059
+Dalia	T	6.2889	-6.5159	Sassandra-Marahoue	CI	3048
+Dalvey	T	17.9118	-76.2486	Parish of Saint Thomas	JM	3037
+Dallıca	T	37.9067	28.2832	Aydın	TR	3032
+Daleszyce	T	50.8023	20.8079	Święty Krzyż	PL	2932
+Dalj	T	45.4844	18.9861	Osijek-Baranja	HR	2877
+Dallas	T	41.3362	-75.9633	Pennsylvania	US	2783
+Dalar	T	39.9754	44.5278	Ararat	AM	2775
+Dalorong	T	7.5858	125.1328	Norra Mindanao	PH	2641
+Dalupirip	T	16.3260	120.7241	Kordiljärernas administrativa region	PH	2580
+Dallington	T	-43.5083	172.6701	Canterbury	NZ	2560
+Daleville	T	37.4099	-79.9125	Virginia	US	2557
+Dalaoig	T	17.9492	121.7148	Cagayandalen	PH	2485
+Dalton Gardens	T	47.7296	-116.7702	Idaho	US	2386
+Dalworthington Gardens	T	32.7029	-97.1553	Texas	US	2373
+Daliao	T	5.8611	124.9533	Soccsksargen	PH	2335
+Daliciasao	T	9.9859	122.7618	Västra Visayas	PH	2302
+Dala	T	33.8833	103.3333	Gansu	CN	2142
+Daliang	T	39.5394	117.0950	Tianjin	CN	2140
+Dalipey	T	16.8000	120.7167	Kordiljärernas administrativa region	PH	2126
+Dalmeny	T	-36.1661	150.1291	New South Wales	AU	1918
+Dalovice	T	50.2478	12.8958	Carlsbad Region	CZ	1880
+Dalangbo	T	9.0661	-5.6133	Savanes	CI	1877
+Dalton	T	40.7989	-81.6954	Ohio	US	1850
+Dalama	T	37.7903	28.0664	Aydın	TR	1828
+Dallas Center	T	41.6844	-93.9611	Iowa	US	1792
+Dalton	T	-29.3409	30.6312	KwaZulu-Natal	ZA	1788
+Dallenwil	T	46.9242	8.3879	Nidwalden	CH	1738
+Dalawaré	T	8.1625	-3.8343	Zanzan	CI	1664
+Daleville	T	40.1212	-85.5580	Indiana	US	1608
+Dällikon / Dällikon (Dorf)	T	47.4398	8.4381	Zürich	CH	1583
+Dale	T	40.0167	-86.4000	Indiana	US	1544
+Dale	T	38.1689	-86.9900	Indiana	US	1542
+Dalrymple	T	55.3976	-4.5917	Skottland	GB	1510
+Dalmeny	T	52.3408	-106.7712	Saskatchewan	CA	1504
+Dâlga-Gară	T	44.4333	27.0500	Călărași	RO	1449
+Dalmellington	T	55.3242	-4.4020	Skottland	GB	1390
+Dalheim	T	49.5408	6.2597	Remich	LU	1364
+Dalvík	T	65.9702	-18.5286	Nordöst	IS	1359
+Lake Dalecarlia	T	41.3309	-87.3948	Indiana	US	1355
+Dalmacio Vélez	T	-32.6086	-63.5834	Córdoba	AR	1344
+Dalou	T	6.7515	-3.7874	Comoé District	CI	1319
+Dalachów	T	51.0773	18.5784	Opole vojvodskap	PL	1295
+Dalston	T	54.8421	-2.9846	England	GB	1285
+Dalnyk	T	46.2257	30.5298	Odessa oblast	UA	1241
+Dallet	T	45.7705	3.2388	Auvergne-Rhône-Alpes	FR	1229
+Dalton	T	41.5342	-75.7360	Pennsylvania	US	1209
+Dallesport	T	45.6173	-121.1795	Washington	US	1202
+Dale	T	60.5864	5.8189	Vestland fylke	NO	1193
+Dale	T	61.3635	5.4004	Vestland fylke	NO	1186
+Dale	T	40.3128	-78.9042	Pennsylvania	US	1174
+Dalheim	T	51.1500	6.1833	Nordrhein-Westfalen	DE	1119
+Dalboșeț	T	44.8640	21.9585	Caraș-Severin	RO	1107

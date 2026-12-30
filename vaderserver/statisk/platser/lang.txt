@@ -1,0 +1,158 @@
++
+Lăng	T	15.8258	107.4563	Da Nang City	VN	1945
+Lang	T	46.8376	15.5047	Steiermark	AT	199
+Lang	T	29.0357	92.9793	Tibet	CN
+Lång	s	60.6996	14.6228	Siljansnäs, Leksands kommun	SE
+Lång	o	59.4377	13.0819	Grums kommun	SE
+Lång	o	59.5304	13.1615	Frykerud, Kils kommun	SE
+Lång	o	62.6800	21.6568	Sydösterbotten, Österbotten	FI
+Långhalsen	S	58.9307	16.6943	flera kommuner	SE
+Långsele	T	63.1770	17.0807	Sollefteå kommun	SE	1642
+Långshyttan	T	60.4503	16.0223	Hedemora kommun	SE	1609
+Långvik	T	59.2408	18.5039	Värmdö kommun	SE	1206
+Länghem	T	57.6041	13.2511	Tranemo kommun	SE	1086
+Långås	T	56.9763	12.4429	Falkenbergs kommun	SE	539
+Långviksmon	T	63.6291	18.7052	Örnsköldsviks kommun	SE
+Langfang	T	39.5208	116.7147	Hebei	CN	868066
+Lạng Sơn	T	21.8526	106.7610	Lang Son	VN	200108
+Langsa	T	4.4683	97.9683	Aceh	ID	184016
+Lang'ata	T	-1.3666	36.7332	Nairobi County	KE	172569
+Langley	T	49.1011	-122.6588	British Columbia	CA	132603
+Langarūd	T	37.1955	50.1526	Gilan	IR	79445
+Langzhong	T	31.5504	105.9938	Sichuan	CN	60542
+Langenfeld	T	51.1082	6.9483	Nordrhein-Westfalen	DE	59112
+Langtoucun	T	40.0407	124.3353	Liaoning	CN	59046
+Langxiang	T	46.9498	128.8685	Heilongjiang	CN	57318
+Langenhagen	T	52.4422	9.7365	Niedersachsen	DE	50439
+Langford	T	48.4496	-123.5026	British Columbia	CA	46584
+Langenhorn	T	53.6667	10.0167	Hamburg	DE	46272
+Langepas	T	61.2544	75.2124	Chantien-Mansien	RU	40000
+Langreo	T	43.2957	-5.6842	Asturien	ES	39984	Sama
+Langen	T	49.9896	8.6685	Hessen	DE	38785
+Langao Chengguanzhen	T	32.3003	108.8931	Shaanxi	CN	35348
+Langendreer	T	51.4602	7.3258	Nordrhein-Westfalen	DE	32047
+Láng Thượng	T	21.0237	105.8036	Hanoi	VN	31279
+Langwarrin	T	-38.1667	145.1667	Victoria	AU	22146
+Langue	T	13.6208	-87.6525	Departamento de Valle	HN	20944
+Langgar	T	36.7000	81.5000	Xinjiang	CN	19524
+Langen	T	53.6055	8.5951	Niedersachsen	DE	18863
+Langley Park	T	38.9887	-76.9814	Maryland	US	18755
+Langru	T	36.8933	79.6214	Xinjiang	CN	16505
+Lang Suan	T	9.9456	99.0785	Chumphon	TH	16142
+Langwedel	T	52.9791	9.1843	Niedersachsen	DE	14755
+Langenthal	T	47.2153	7.7961	Bern	CH	14184
+Langenau	T	48.4962	10.1185	Baden-Württemberg	DE	14175
+Langerwehe	T	50.8167	6.3500	Nordrhein-Westfalen	DE	14027
+Langtang	T	9.1416	9.7910	Plateau	NG	13172
+Langelsheim	T	51.9379	10.3326	Niedersachsen	DE	13169
+Langenselbold	T	50.1766	9.0400	Hessen	DE	12660
+Langgöns	T	50.5000	8.6667	Hessen	DE	12283
+Lăng Cô	T	16.2387	108.0804	Thừa Thiên Huế Province	VN	10810
+Langenzenn	T	49.4946	10.7923	Bayern	DE	10629
+Langebaan	T	-33.0975	18.0315	Västra Kapprovinsen	ZA	9940
+Languyan	T	5.2618	120.0807	Muslimska Mindanao	PH	8900
+Langnau	T	46.9394	7.7874	Bern	CH	8784
+Langcangan	T	8.4794	123.7558	Norra Mindanao	PH	8707
+Langres	T	47.8626	5.3331	Grand Est	FR	8638
+Langenberg	T	51.7721	8.3181	Nordrhein-Westfalen	DE	8207
+Langenzersdorf	T	48.3043	16.3614	Niederösterreich	AT	8197
+Langweid	T	48.4909	10.8531	Bayern	DE	7653
+Langenargen	T	47.5986	9.5416	Baden-Württemberg	DE	7513
+Langdorp	T	50.9956	4.8717	Flandern	BE	7492
+Langping	T	29.0809	108.5455	Chongqing	CN	7304
+Langon	T	44.5528	-0.2499	New Aquitaine	FR	7102
+Langley Green	T	51.1282	-0.1983	England	GB	7000
+Langnau am Albis	T	47.2888	8.5411	Zürich	CH	7000
+Languidic	T	47.8336	-3.1581	Bretagne	FR	7000
+Langueux	T	48.4953	-2.7182	Bretagne	FR	6822
+Langhirano	T	44.6191	10.2665	Emilia-Romagna	IT	5894
+Langgar	T	6.1476	100.4324	Kedah	MY	5872
+Langford	T	-32.0409	115.9416	Western Australia	AU	5573
+Langtad	T	10.1857	123.7344	Centrala Visayas	PH	5531
+Langxi	T	29.0713	108.1380	Chongqing	CN	5372
+Lang's Farm	T	43.3978	-80.3356	Ontario	CA	5347
+Langquaid	T	48.8232	12.0513	Bayern	DE	5159
+Languedoc	T	-33.8973	18.9673	Västra Kapprovinsen	ZA	5138
+Langemark	T	50.9131	2.9196	Flandern	BE	5079
+Langmusi	T	34.0878	102.6281	Gansu	CN	5054
+Längenfeld	T	47.0740	10.9695	Tyrolen	AT	4941
+Langenlois	T	48.4667	15.6667	Niederösterreich	AT	4758
+Langnau / Langnau (Dorf)	T	47.2864	8.5363	Zürich	CH	4745
+Langley Park	T	54.7998	-1.6701	England	GB	4545
+Langeskov	T	55.3565	10.5845	Syddanmark	DK	4458
+Langeais	T	47.3259	0.4014	Centre-Val de Loire	FR	4034
+Langeac	T	45.1003	3.4942	Auvergne-Rhône-Alpes	FR	3997
+Langui	T	-14.4319	-71.2731	Cusco	PE	3969
+Langenbernsdorf	T	50.7558	12.3267	Sachsen	DE	3968
+Langerringen	T	48.1459	10.7589	Bayern	DE	3802
+Langewiesen	T	50.6725	10.9710	Thuringia	DE	3793
+Langenwetzendorf	T	50.6788	12.0941	Thuringia	DE	3774
+Langenbach	T	48.4333	11.8500	Bayern	DE	3755
+Langholzfeld	T	48.2430	14.2477	Oberösterreich	AT	3721
+Langenberg	T	50.9216	12.0571	Thuringia	DE	3719
+Langenbrettach	T	49.2260	9.4184	Baden-Württemberg	DE	3694
+Langenlonsheim	T	49.9000	7.9000	Rheinland-Pfalz	DE	3673
+Langiden	T	17.5771	120.5640	Kordiljärernas administrativa region	PH	3576
+Langatian	T	8.5208	123.2324	Zamboangahalvön	PH	3518
+Langendorf	T	47.2197	7.5147	Solothurn	CH	3518
+Langogne	T	44.7273	3.8554	Occitanie	FR	3490
+Langenenslingen	T	48.1485	9.3776	Baden-Württemberg	DE	3486
+Langenwang	T	47.5667	15.6167	Steiermark	AT	3182
+Langenhorn	T	54.6667	8.9167	Schleswig-Holstein	DE	3126
+Langford	T	52.0546	-0.2717	England	GB	3091
+Langport	T	51.0378	-2.8281	England	GB	3063
+Lañgub	T	10.7975	123.5338	Västra Visayas	PH	3039
+Langå	T	56.3903	9.8949	Mittjylland	DK	2901
+Långbacka	T	60.4591	22.2271	Egentliga Finland	FI	2886	Pitkämäki
+Langob	T	10.5774	123.7309	Centrala Visayas	PH	2861
+Langensendelbach	T	49.6405	11.0710	Bayern	DE	2837
+Langendorf	T	51.1797	11.9614	Sachsen-Anhalt	DE	2568
+Langtad	T	9.8909	123.6043	Centrala Visayas	PH	2502
+Langenpreising	T	48.4257	11.9722	Bayern	DE	2496
+Langenaltheim	T	48.8932	10.9311	Bayern	DE	2450
+Langdale	T	49.4339	-123.4798	British Columbia	CA	2407
+Langpas	T	5.9750	120.9490	Muslimska Mindanao	PH	2378
+Langlingen	T	52.5562	10.2841	Niedersachsen	DE	2303
+Langholm	T	55.1510	-2.9989	Skottland	GB	2250
+Langfurth	T	49.1011	10.4536	Bayern	DE	2211
+Langoiran	T	44.7075	-0.4014	New Aquitaine	FR	2168
+Langonnet	T	48.1050	-3.4936	Bretagne	FR	2064
+Langho	T	53.8022	-2.4508	England	GB	2015
+Langlade	T	43.8047	4.2496	Occitanie	FR	2015
+Langenstein	T	51.8555	10.9882	Sachsen-Anhalt	DE	1996
+Langeoog	T	53.7455	7.4817	Niedersachsen	DE	1990
+Langtoft	T	52.6983	-0.3404	England	GB	1967
+Langenbogen	T	51.4830	11.7779	Sachsen-Anhalt	DE	1918
+Langestraat en omgeving	T	52.3783	4.8898	Nordholland	NL	1885
+Langston	T	35.9451	-97.2553	Oklahoma	US	1830
+Langar	T	30.0754	57.2610	Kerman	IR	1818
+Langenburg	T	49.2540	9.8567	Baden-Württemberg	DE	1817
+Langdon	T	48.7600	-98.3682	North Dakota	US	1787
+Langenneufnach	T	48.2667	10.6000	Bayern	DE	1751
+Langenoord	T	52.1877	5.3803	Utrecht	NL	1695
+Langrune-sur-Mer	T	49.3235	-0.3735	Normandie	FR	1688
+Langenleuba-Niederhain	T	50.9599	12.5886	Thuringia	DE	1675
+Längelmäki	T	61.6500	22.1000	Satakunta	FI	1636
+Langsur	T	49.7244	6.4991	Rheinland-Pfalz	DE	1634
+Langenaubach	T	50.7169	8.1828	Hessen	DE	1631
+Langhorne	T	40.1746	-74.9227	Pennsylvania	US	1599
+Langendernbach	T	50.5404	8.0481	Hessen	DE	1560
+Lang Lang	T	-38.2660	145.5621	Victoria	AU	1543
+Langeneichstädt	T	51.3454	11.7433	Sachsen-Anhalt	DE	1520
+Langballig	T	54.7981	9.6368	Schleswig-Holstein	DE	1502
+Langenmosen	T	48.6066	11.2138	Bayern	DE	1496
+Langham	T	52.3589	-106.9617	Saskatchewan	CA	1496
+Langenorla	T	50.7407	11.5802	Thuringia	DE	1490
+Langenlebarn-Oberaigen	T	48.3302	16.1106	Niederösterreich	AT	1457
+Langenhahn	T	50.5833	7.9167	Rheinland-Pfalz	DE	1454
+Langley	T	33.5179	-81.8440	South Carolina	US	1447
+Langenrohr	T	48.3049	16.0103	Niederösterreich	AT	1431
+Langhorne Manor	T	40.1671	-74.9177	Pennsylvania	US	1431
+Langon	T	47.7200	-1.8490	Bretagne	FR	1411
+Languibonou	T	7.7004	-5.2625	Vallée du Bandama	CI	1411
+Langen	T	47.5167	9.8167	Vorarlberg	AT	1405
+Langenboom	T	51.7042	5.7306	Noord-Brabant	NL	1400
+Langen	T	52.5399	7.4674	Niedersachsen	DE	1383
+Langwedel	T	54.2103	9.9276	Schleswig-Holstein	DE	1372
+Langham	T	52.6915	-0.7539	England	GB	1371
+Langama	T	7.8708	-5.1312	Vallée du Bandama	CI	1317

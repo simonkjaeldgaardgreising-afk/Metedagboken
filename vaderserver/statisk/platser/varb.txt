@@ -1,0 +1,90 @@
+Varberg	T	57.1075	12.2689	Varbergs kommun	SE	34248
+Vărbilău	T	45.1833	25.9500	Prahova	RO	7084
+Varbitsa	T	42.9930	26.6720	Shumen	BG	3803
+Varbo	T	9.4379	-2.8309	Zanzan	CI	1451
+Vărbila	T	45.0465	26.1969	Prahova	RO	1407
+Varbó	T	48.1632	20.6218	Borsod-Abaúj-Zemplén	HU	1013
+Varbergsviken	s	61.3415	17.0616	Norrala, Söderhamns kommun	SE
+Varbogölen	s	58.0209	15.4911	Kisa, Kinda kommun	SE
+Varbotjärnen	s	60.6544	15.5741	Stora Kopparberg, Falu kommun	SE
+Varbroån	a	59.0140	16.5172	Sköldinge, Katrineholms kommun	SE
+Varbäck	a	56.2194	12.8419	Strövelstorp, Ängelholms kommun	SE
+Varbäcken	a	56.2000	12.8167	Skåne	SE
+Vårbjärssjöarna	s	57.3755	12.4781	Horred, Marks kommun	SE
+Vårbyfjärd	s	59.2677	17.8441	Ekerö kommun	SE
+Varbekken	a	62.7619	9.9407	Rennebu, Trøndelag fylke	NO
+Varbelvitzer Bodden	s	54.4530	13.1986	Mecklenburg-Vorpommern	DE
+Varbishka Reka	a	43.6582	24.9446	Pleven	BG
+Varbitsa	a	41.6167	25.4500		BG
+Varbitsa	a	42.4114	24.0407	Sofijska oblast	BG
+Varbitsa	a	43.5257	24.1132		BG
+Varbovska Reka	a	43.5751	22.7079	Vidin	BG
+Varbro Å	a	57.5181	9.8975	Nordjylland	DK
+Vårbekken	a	61.1334	11.3087	Åmot, Innlandet fylke	NO
+Vårbergdammen	s	70.3644	31.1274	Vardø kommune, Finnmark fylke	NO
+Vårbubekken	a	59.2790	8.9690	Nome, Telemark fylke	NO
+Vårbutjørna,nedre	s	59.2761	8.9716	Nome, Telemark fylke	NO
+Vårbutjørna,øvre	s	59.2778	8.9791	Nome, Telemark fylke	NO
+Vårby Å	a	55.3947	11.2594	Själland	DK
+Vărbilău	a	45.0833	26.0000		RO
+Lilla Varberg	o	57.8571	11.9521	Ytterby, Kungälvs kommun	SE
+Lilla Varbos	o	57.4023	18.1739	Sanda, Gotland kommun	SE
+Lilla Varbos	o	57.4120	18.2213	Sanda, Gotland kommun	SE
+Lilla Varby	o	58.5796	16.6060	Östra Husby, Norrköpings kommun	SE
+Stora Varberg	o	57.8560	11.9472	Ytterby, Kungälvs kommun	SE
+Stora Varberget	o	59.9281	18.1769	Knutby, Uppsala kommun	SE
+Stora Varbos	o	57.4005	18.2023	Sanda, Gotland kommun	SE
+Stora Varbos	o	57.4082	18.2279	Klinte, Gotland kommun	SE
+Varberg	o	57.0954	12.2065	Varbergs kommun	SE
+Varberg	o	57.8545	11.9479	Ytterby, Kungälvs kommun	SE
+Varberg	o	61.3437	17.0693	Norrala, Söderhamns kommun	SE
+Varberga	o	59.2867	15.1590	Örebro kommun	SE
+Varbergstorp	o	59.0672	15.4490	Sköllersta, Hallsbergs kommun	SE
+Varbo	o	60.6547	15.5804	Stora Kopparberg, Falu kommun	SE
+Varbogård	o	57.0961	12.3390	Hunnestad, Varbergs kommun	SE
+Varboträdan	o	56.9242	14.5948	Lekaryd, Alvesta kommun	SE
+Varbro	o	59.0313	16.5264	Sköldinge, Katrineholms kommun	SE
+Varby	o	58.4945	16.2549	Drothem, Söderköpings kommun	SE
+Varby	o	58.5079	15.1106	Motala kommun	SE
+Varby	o	58.5747	16.6089	Östra Husby, Norrköpings kommun	SE
+Varbyhagen	o	58.4892	16.2627	Drothem, Söderköpings kommun	SE
+Värbo	o	58.2114	11.4270	Skaftö, Lysekils kommun	SE
+Värbogården	o	57.3072	12.5751	Kungsäter, Varbergs kommun	SE
+Värbogården	o	57.3189	12.5411	Kungsäter, Varbergs kommun	SE
+Värbons	o	57.3569	12.2001	Landa, Kungsbacka kommun	SE
+Värby	o	55.5748	13.1840	Bara, Svedala kommun	SE
+Vårbacka	o	56.8719	14.9611	Hemmesjö, Växjö kommun	SE
+Vårbacka	o	58.0007	16.5022	Västra Ed, Västerviks kommun	SE
+Vårbacka	o	58.0169	15.9119	Oppeby, Kinda kommun	SE
+Vårbacka	o	58.5113	16.4283	Kuddby, Norrköpings kommun	SE
+Vårbacka	o	58.8900	15.6892	Regna, Finspångs kommun	SE
+Vårbacka	o	58.9636	16.8537	Årdala, Flens kommun	SE
+Vårbacka	o	58.9701	16.5847	Vadsbro, Flens kommun	SE
+Vårbacka	o	59.1391	16.7087	Lilla Malma, Flens kommun	SE
+Vårbacka	o	59.1408	17.5690	Tveta, Södertälje kommun	SE
+Vårbacka	o	59.2622	16.6259	Ärla, Eskilstuna kommun	SE
+Vårbacka	o	59.2644	17.8729	Huddinge kommun	SE
+Vårbacka	o	59.2668	17.4815	Ytterenhörna, Södertälje kommun	SE
+Vårbacka	o	59.5854	16.7074	Irsta, Västerås kommun	SE
+Vårbacken	o	62.3833	16.8117	Stöde, Sundsvalls kommun	SE
+Vårberg	o	59.2764	17.8859	Stockholm, Stockholms kommun	SE
+Vårblomman	o	57.0689	14.9996	Drev, Växjö kommun	SE
+Vårbo	o	55.4251	13.4674	Västra Vemmenhög, Skurups kommun	SE
+Vårbo	o	55.4379	13.0069	Håslöv, Vellinge kommun	SE
+Vårbo	o	57.1423	12.6948	Ullared, Falkenbergs kommun	SE
+Vårbo	o	58.3054	15.5359	Skeda, Linköpings kommun	SE
+Vårbo	o	58.9154	16.0635	Skedevi, Finspångs kommun	SE
+Vårbo	o	59.0706	14.3461	Nysund, Degerfors kommun	SE
+Vårboda	o	63.2490	18.7737	Själevad, Örnsköldsviks kommun	SE
+Vårbogrind	o	59.0800	14.3431	Nysund, Degerfors kommun	SE
+Vårby	o	57.8784	14.0315	Habo kommun	SE
+Vårby	o	59.2623	17.8694	Botkyrka, Huddinge kommun	SE
+Vårby	o	59.3276	16.5283	Stenkvista, Eskilstuna kommun	SE
+Vårby	o	59.4311	15.6774	Fellingsbro, Lindesbergs kommun	SE
+Vårby	o	59.4443	15.5931	Fellingsbro, Lindesbergs kommun	SE
+Vårby	o	60.5991	15.0436	Gagnef, Gagnefs kommun	SE
+Vårby	o	63.2558	18.7614	Själevad, Örnsköldsviks kommun	SE
+Vårby gård	o	59.2669	17.8782	Huddinge kommun	SE
+Varberg	o	59.5555	10.3224	Holmestrand, Vestfold fylke	NO
+Värbofjorden	v	58.2089	11.4235	Skaftö, Lysekils kommun	SE
+Vårbyfjärd	v	59.2662	17.8529	Botkyrka kommun	SE

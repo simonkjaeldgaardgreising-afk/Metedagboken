@@ -1,0 +1,151 @@
++
+Östra Kvarken	S	63.6578	20.9511	flera kommuner	SE
+Östra Silen	S	59.2202	12.3596	flera kommuner	SE
+Östersund	T	63.1747	14.6287	Östersunds kommun	SE	49806
+Östhammar	T	60.2595	18.3800	Östhammars kommun	SE	4726
+Österbybruk	T	60.2011	17.9077	Östhammars kommun	SE	2331
+Östra Ljungby	T	56.1902	13.0746	Klippans kommun	SE	1740
+Östervåla	T	60.1787	17.1856	Heby kommun	SE	1696
+Österbymo	T	57.8287	15.2690	Ydre kommun	SE	897
+Östra Husby	T	58.5802	16.5675	Norrköpings kommun	SE	868
+Östra Karup	T	56.4244	12.9406	Båstads kommun	SE	789
+Östra Grevie	T	55.4691	13.1390	Vellinge kommun	SE	758
+Ostvik	T	64.8841	21.0660	Skellefteå kommun	SE	537
+Östanå	T	56.3071	14.0176	Östra Göinge kommun	SE
+Österforse	T	63.1566	17.0256	Sollefteå kommun	SE
+Österfärnebo	T	60.3066	16.7953	Sandvikens kommun	SE
+Österslöv	T	56.0968	14.2483	Kristianstads kommun	SE
+Österstad	T	58.5204	15.1819	Motala kommun	SE
+Östmark	T	60.2815	12.7495	Torsby kommun	SE
+Östra Frölunda	T	57.3393	13.0276	Svenljunga kommun	SE
+Östra Ryd	T	58.4059	16.1713	Söderköpings kommun	SE
+Östra Sönnarslöv	T	55.8866	14.0193	Kristianstads kommun	SE
+Östra Tommarp	T	55.5350	14.2392	Simrishamns kommun	SE
+Östra Vemmerlöv	T	55.5816	14.2368	Simrishamns kommun	SE
+Östra Jerusalem	T	31.7834	35.2339	Västbanken	PS	428304	East Jerusalem
+Ostrava	T	49.8347	18.2820	Moravian-Silesian Region	CZ	280853
+Östra Helsingfors	T	60.2104	25.0829	Nyland	FI	170557	East Helsinki
+Ostrowiec Świętokrzyski	T	50.9294	21.3852	Święty Krzyż	PL	73989
+Ostrow Wielkopolski	T	51.6550	17.8069	Storpolens vojvodskap	PL	72898	Ostrów Wielkopolski
+Oostende	T	51.2155	2.9270	Flandern	BE	69011	Ostend
+Ostankinskiy	T	55.8296	37.6160	Moskva	RU	60000
+Ostiense	T	41.8707	12.4814	Lazio	IT	58302
+Ostrołęka	T	53.0862	21.5757	Masoviens vojvodskap	PL	53740
+Ostuncalco	T	14.8690	-91.6214	Departamento de Quetzaltenango	GT	51828
+Ostrogozhsk	T	50.8659	39.0781	Voronezj	RU	34403
+Ostfildern	T	48.7270	9.2495	Baden-Württemberg	DE	33598
+Ostróda	T	53.6967	19.9649	Warmia-Mazury	PL	33524
+Osterholz-Scharmbeck	T	53.2266	8.7923	Niedersachsen	DE	31405
+Ostrov	T	57.3438	28.3536	Pskov	RU	24500
+Ostuni	T	40.7291	17.5768	Apulien	IT	24157
+Ostrów Mazowiecka	T	52.8025	21.8951	Masoviens vojvodskap	PL	22653
+Ostashkov	T	57.1469	33.1066	Tver	RU	19563
+Ostrov	T	50.3059	12.9391	Carlsbad Region	CZ	15615
+Ostroh	T	50.3290	26.5211	Rivne Oblast	UA	14894
+Ostrzeszów	T	51.4264	17.9336	Storpolens vojvodskap	PL	14446
+Oststadt	T	52.3815	9.7488	Niedersachsen	DE	14011
+Osterley	T	51.4803	-0.3540	England	GB	13031
+Östringen	T	49.2191	8.7119	Baden-Württemberg	DE	12880
+Osterhofen	T	48.7000	13.0222	Bayern	DE	11870
+Ostheim	T	50.9312	7.0441	Nordrhein-Westfalen	DE	11689
+Ostwald	T	48.5437	7.7110	Grand Est	FR	11261
+Ostrhauderfehn	T	53.1386	7.6194	Niedersachsen	DE	10699
+Ostbevern	T	52.0402	7.8423	Nordrhein-Westfalen	DE	10644
+Ostercappeln	T	52.3500	8.2333	Niedersachsen	DE	9605
+Osternienburger Land	T	51.8000	12.0167	Sachsen-Anhalt	DE	9115
+Osthofen	T	49.7038	8.3242	Rheinland-Pfalz	DE	8758
+Oststeinbek	T	53.5432	10.1694	Schleswig-Holstein	DE	7858
+Ostseebad Kühlungsborn	T	54.1476	11.7432	Mecklenburg-Vorpommern	DE	7453
+Osterburg	T	52.7870	11.7543	Sachsen-Anhalt	DE	7231
+Ostrach	T	47.9500	9.3833	Baden-Württemberg	DE	6841
+Osterburken	T	49.4300	9.4225	Baden-Württemberg	DE	6371
+Ostroveni	T	43.8000	23.9000	Dolj	RO	5731
+Ostiglia	T	45.0698	11.1350	Lombardiet	IT	5648
+Oster	T	50.9497	30.8773	Tjernihiv oblast	UA	5564
+Ostseebad Binz	T	54.3999	13.6105	Mecklenburg-Vorpommern	DE	5531
+Ostricourt	T	50.4515	3.0342	Hauts-de-France	FR	5522
+Ostrov	T	44.1167	27.3667	Constanța	RO	5516
+Ostrožac	T	44.9087	15.9405	Federation of B&H	BA	5456
+Osterrönfeld	T	54.2901	9.6990	Schleswig-Holstein	DE	5213
+Ostrovskoye	T	57.8055	42.2433	Kostroma	RU	5138
+Ostrovnoy	T	68.0545	39.5121	Murmansk oblast	RU	4746
+Östra Centrum	T	60.2101	25.0814	Nyland	FI	4730	Itäkeskus
+Östermark	T	62.4819	21.7416	Södra Österbotten	FI	4628	Teuva
+Ostrau	T	51.2064	12.8842	Sachsen	DE	4390
+Ostseebad Zinnowitz	T	54.0757	13.9090	Mecklenburg-Vorpommern	DE	4194
+Osteria Grande	T	44.4284	11.5218	Emilia-Romagna	IT	4103
+Ostružnica	T	44.7277	20.3184	Central Serbia	RS	4060
+Ostrytsya	T	48.2579	26.0519	Chernivtsi	UA	3986
+Oštra Luka	T	44.9972	18.5846	Srpska	BA	3923
+Osterwieck	T	51.9699	10.7104	Sachsen-Anhalt	DE	3837
+Ostheim	T	50.4600	10.2306	Bayern	DE	3729
+Ostrovtsy	T	55.5875	38.0056	Moskva oblast	RU	3683
+Östra Böle	T	60.1988	24.9401	Nyland	FI	3656	Itä-Pasila
+Ostrovu Mare	T	44.3793	22.5158	Mehedinți	RO	3479
+Ostojićevo	T	45.8886	20.1664	Vojvodina	RS	3395
+Ostrožská Nová Ves	T	49.0043	17.4363	Zlín	CZ	3362
+Ostra	T	47.4000	25.7667	Suceava	RO	3145
+Ostritz	T	51.0145	14.9306	Sachsen	DE	2988
+Ostuacán	T	17.4069	-93.3363	Chiapas	MX	2979
+Ostra	T	43.6161	13.1585	The Marches	IT	2947
+Österås	T	60.4521	22.3094	Egentliga Finland	FI	2940	Itäharju
+Ostoros	T	47.8667	20.4333	Heves	HU	2921
+Osterville	T	41.6284	-70.3870	Massachusetts	US	2911
+Ostiano	T	45.2226	10.2545	Lombardiet	IT	2808
+Ostashëvo	T	55.8608	35.8640	Moskva oblast	RU	2743
+Östra Haxböle	T	60.2924	25.1140	Nyland	FI	2721	Itä-Hakkila
+Østbirk	T	55.9648	9.7556	Mittjylland	DK	2644
+Ostseebad Boltenhagen	T	53.9878	11.2019	Mecklenburg-Vorpommern	DE	2574
+Ostelsheim	T	48.7263	8.8482	Baden-Württemberg	DE	2541
+Osteel	T	53.5442	7.2540	Niedersachsen	DE	2383
+Ostrytsya	T	48.2833	26.0500	Chernivtsi	UA	2368
+Ostūh	T	34.3250	49.2431	Markazi	IR	2363
+Osted	T	55.5623	11.9579	Själland	DK	2349
+Osteria Nuova	T	44.5846	11.2374	Emilia-Romagna	IT	2338
+Ostravice	T	49.5351	18.3916	Moravian-Silesian Region	CZ	2324
+Ostrov	T	44.9333	28.1500	Tulcea	RO	2210
+Ostermiething	T	48.0464	12.8294	Oberösterreich	AT	2206
+Ostrów Lubelski	T	51.4942	22.8529	Lublins vojvodskap	PL	2206
+Osternienburg	T	51.7938	12.0262	Sachsen-Anhalt	DE	2179
+Osten	T	53.6971	9.1889	Niedersachsen	DE	2030
+Ostroróg	T	52.6265	16.4499	Storpolens vojvodskap	PL	1984
+Ostend	T	-36.7982	175.0402	Auckland	NZ	1950
+Ostrowy nad Okszą	T	50.9780	19.0536	Śląsk	PL	1935
+Ostra Vetere	T	43.6034	13.0615	The Marches	IT	1898
+Oster	T	54.0170	32.8019	Smolensk	RU	1894
+Ostellato	T	44.7456	11.9428	Emilia-Romagna	IT	1833
+Ostrów	T	49.9681	22.7871	Nedre Karpaternas vojvodskap	PL	1800
+Ostrówek	T	52.3894	21.3674	Masoviens vojvodskap	PL	1800
+Ostopovice	T	49.1610	16.5455	Södra Mähren	CZ	1751
+Ostseebad Prerow	T	54.4447	12.5768	Mecklenburg-Vorpommern	DE	1728
+Ostrówek	T	52.5535	21.7601	Masoviens vojvodskap	PL	1700
+Ostseebad Dierhagen	T	54.2924	12.3580	Mecklenburg-Vorpommern	DE	1691
+Ostryna	T	53.7322	24.5305	Grodnenskaya	BY	1529
+Ostenfeld	T	54.4629	9.2342	Schleswig-Holstein	DE	1512
+Ostrów	T	50.0978	21.5932	Nedre Karpaternas vojvodskap	PL	1500
+Ostrožská Lhota	T	48.9756	17.4675	Zlín	CZ	1489
+Ostheim	T	48.1600	7.3698	Grand Est	FR	1433
+Osteria del Gatto	T	43.2850	12.7450	Umbrien	IT	1415
+Österfeld	T	48.7370	9.1150	Baden-Württemberg	DE	1383
+Ostroměř	T	50.3725	15.5495	Hradec Králové Region	CZ	1368
+Osterfeld	T	51.0801	11.9305	Sachsen-Anhalt	DE	1365
+Osterspai	T	50.2445	7.6123	Rheinland-Pfalz	DE	1351
+Ostanino	T	45.3273	35.9130	Autonoma republiken Krim	UA	1327
+Ostrivne	T	45.7603	29.1535	Odessa oblast	UA	1306
+Ostroszowice	T	50.6458	16.6396	Nedre Schlesiens vojvodskap	PL	1303
+Ostrowite	T	53.0692	19.2934	Kujawy-Pomorze	PL	1300
+Oštarije	T	45.2247	15.2733	Karlovac	HR	1300
+Ostseebad Göhren	T	54.3414	13.7382	Mecklenburg-Vorpommern	DE	1280
+Ostrowsko	T	49.4762	20.1005	Lillpolens vojvodskap	PL	1274
+Ostrov	T	48.6272	17.7686	Trnava	SK	1217
+Osteria Nuova	T	42.0372	12.3092	Lazio	IT	1210
+Ostrowy	T	52.3044	19.1656	Łódź vojvodskap	PL	1200
+Osteria	T	43.5495	13.0219	The Marches	IT	1144
+Ostrovskoye	T	45.7423	34.0661	Autonoma republiken Krim	UA	1123
+Ostrov u Macochy	T	49.3824	16.7627	Södra Mähren	CZ	1091
+Osterhausen	T	51.4542	11.5046	Sachsen-Anhalt	DE	1087
+Ostrovu	T	45.2035	25.9034	Prahova	RO	1065
+Ostrężnica	T	50.1926	19.5708	Lillpolens vojvodskap	PL	1054
+Ostapie	T	49.5461	33.7645	Poltava oblast	UA	1029
+Ostaszewo	T	54.2126	18.9514	Pomorze	PL	1017
+Ostrożnica	T	50.2437	18.0830	Opole vojvodskap	PL	1000

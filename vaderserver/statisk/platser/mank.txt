@@ -1,0 +1,63 @@
+Månkarbo	T	60.2286	17.4561	Tierps kommun	SE	671
+Manketorp	T	57.2683	16.3807	Oskarshamns kommun	SE
+Mankweng	T	-23.8838	29.7056	Limpopo	ZA	49480
+Mankesim	T	5.2717	-1.0152	Central	GH	41541
+Mankhūl	T	25.2461	55.2922	Dubai	AE	41244
+Mankato	T	44.1591	-94.0092	Minnesota	US	41044
+Mankāchar	T	25.5335	89.8637	Meghalaya	IN	31091
+Mankono	T	8.0586	-6.1897	Woroba	CI	19597
+Mankayan	T	16.8632	120.7829	Kordiljärernas administrativa region	PH	15886
+Mankera	T	31.3877	71.4405	Punjab	PK	14184
+Mankoeng	T	-23.9000	29.8167	Limpopo	ZA	12499
+Mānkuwa	T	23.2099	69.5676	Gujarat	IN	11975
+Mankāpur	T	27.0519	82.2296	Uttar Pradesh	IN	9746
+Mankkaa	T	60.1942	24.7700	Nyland	FI	8468
+Mankivka	T	48.9639	30.3363	Tjerkasy oblast	UA	7634
+Gamla Mankans	T	60.1911	24.7759	Nyland	FI	4680	Vanha-Mankkaa
+Mank	T	48.1102	15.3392	Niederösterreich	AT	2178
+Mankato	T	39.7872	-98.2100	Kansas	US	840
+Mankovice	T	49.6375	17.8801	Moravian-Silesian Region	CZ	528
+Mankovce	T	48.4275	18.3269	Nitra	SK	525
+Manketorpsströmmen	a	57.4713	16.4758	Misterhult, Oskarshamns kommun	SE
+Mankost	a	66.3817	22.8236	Överkalix kommun	SE
+Maŋkkejávrrie	s	64.7104	19.3294	Degerfors, Vindelns kommun	SE
+Mank	a	48.1500	15.2667	Niederösterreich	AT
+Mankamaija	s	62.8710	25.1011	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Mankansbäcken	a	60.1829	24.7662	Helsinki sub-region, Nyland	FI		Mankkaanpuro
+Mankaoja	a	68.5241	24.0829	Tunturi-Lappi, Lappland	FI
+Mankara	s	62.9207	28.7542	Koillis-Savo, Landskapet Norra Savolax	FI
+Mankaranpuro	a	63.1258	27.8685	Kuopio, Landskapet Norra Savolax	FI
+Mankarapuro	a	62.9058	28.7494	Koillis-Savo, Landskapet Norra Savolax	FI
+Mankilanjärvi	s	64.6008	25.5734	Norra Österbotten	FI
+Mankilanoja	a	65.0786	26.2738	Oulu, Norra Österbotten	FI
+Mankinanselkä	s	62.0933	26.9385	Mikkeli, Södra Savolax	FI
+Mankinen	s	63.0043	28.4867	Koillis-Savo, Landskapet Norra Savolax	FI
+Mankinmyllynjoki	a	61.1056	27.6298	Lappeenranta, Södra Karelen	FI
+Mankinsaarenselkä	s	61.6799	26.4173	Joutsa, Mellersta Finland	FI
+Mankinvirta	a	60.9275	26.9288	Kouvola, Kymmenedalen	FI
+Mankisenjärvi	s	64.5707	25.4721	Haapavesi-Siikalatva, Norra Österbotten	FI
+Mankisenoja	a	64.4110	26.0045	Haapavesi-Siikalatva, Norra Österbotten	FI
+Mankisenoja	a	64.6248	25.3484	Raahe, Norra Österbotten	FI
+Manklinoja	a	66.3621	25.1278	Rovaniemi, Lappland	FI
+Manksinoja	a	61.8556	21.4794	Pori, Satakunta	FI
+Mankunlampi	s	61.7934	26.8826	Mikkeli, Södra Savolax	FI
+Mankån	a	60.1735	24.5699	Nyland	FI		Mankinjoki
+Mänkiäisenlampi	s	61.7713	22.5127	Pohjois-Satakunta, Satakunta	FI
+Lill-Månkes stuga	o	64.8183	15.4911	Dorotea kommun	SE
+Mankeforsstugan	o	66.1782	15.8086	Sorsele kommun	SE
+Manketorp	o	57.4721	16.4781	Misterhult, Oskarshamns kommun	SE
+Manketorpet	o	63.0019	16.0991	Håsjö, Bräcke kommun	SE
+Mankärr	o	58.3536	12.2677	Vänersborg, Vänersborgs kommun	SE
+Maŋkke	o	64.7121	19.3020	Degerfors, Vindelns kommun	SE
+Månkulla	o	58.9097	16.7545	Husby-Oppunda, Nyköpings kommun	SE
+Mankala	o	60.9166	26.1764	Lahti, Päijänne-Tavastland	FI
+Mankby	o	60.1878	24.5693	Helsinki sub-region, Nyland	FI		Mankki
+Mankila	o	64.5812	25.5077	Haapavesi-Siikalatva, Norra Österbotten	FI
+Mankilanmäki	o	63.8364	27.0793	Ylä-Savo, Landskapet Norra Savolax	FI
+Mankiskylä	o	62.9917	28.4855	Koillis-Savo, Landskapet Norra Savolax	FI
+Mankki	o	60.9166	26.9808	Kouvola, Kymmenedalen	FI
+Mankki	o	61.7094	26.4506	Joutsa, Mellersta Finland	FI
+Mankolanperä	o	64.2812	26.5783	Haapavesi-Siikalatva, Norra Österbotten	FI
+Mankonmäki	o	63.3909	27.0434	Ylä-Savo, Landskapet Norra Savolax	FI
+Mänkärlä	o	60.4871	22.7477	Egentliga Finland	FI
+Mankholmsviken	v	59.0371	16.9764	Hyltinge, Flens kommun	SE

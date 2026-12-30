@@ -1,0 +1,159 @@
++
+Bar	T	42.0937	19.0984		ME	15868
+Bar	T	49.0736	27.6740	Vinnytsia oblast	UA	15337
+Bār	T	23.1628	73.4227	Gujarat	IN	6000
+Bar	a	49.3815	23.6040	Lviv oblast	UA
+Bar	a	49.7000	4.8333	Ardennes, Grand Est	FR
+Bår	o	60.0986	16.4303	Möklinta, Sala kommun	SE
+Västra Bår	o	59.5667	15.2500	Lindesbergs kommun	SE
+Östra Bår	o	59.5500	15.2833	Lindesbergs kommun	SE
+Bara	T	55.5825	13.1911	Svedala kommun	SE	3743
+Bårslöv	T	56.0056	12.8115	Helsingborg kommun	SE	2753
+Barkarö	T	59.5552	16.5126	Västerås kommun	SE	1404
+Barnarp	T	57.7022	14.1803	Jönköpings kommun	SE	724
+Barsebäckshamn	T	55.7538	12.9023	Kävlinge kommun	SE
+Bårjås	T	66.9587	19.8274	Jokkmokks kommun	SE
+Barcelona	T	41.3888	2.1590	Katalonien	ES	1686208
+Barquisimeto	T	10.0647	-69.3570	Lara	VE	1240714
+Barranquilla	T	10.9685	-74.7813	Atlántico	CO	1206319
+Barcelona	T	10.1384	-64.6877	Anzoátegui	VE	815141
+Bareilly	T	28.3668	79.4317	Uttar Pradesh	IN	745435
+Barnaul	T	53.3620	83.7279	Altaj	RU	632372
+Barra da Tijuca	T	-22.9983	-43.3655	Rio de Janeiro	BR	421438
+Barinas	T	8.6206	-70.2310		VE	397279
+Bari	T	41.1207	16.8698	Apulien	IT	316491
+Barueri	T	-23.5106	-46.8761	São Paulo	BR	316473
+Barddhamān	T	23.2557	87.8569	Bengalen	IN	301725
+Bārāsat	T	22.7215	88.4820	Bengalen	IN	298127
+Bariadi	T	-2.8000	33.9833	Simiyu	TZ	260927
+Baranagar	T	22.6413	88.3773	Bengalen	IN	260072
+Baruta	T	10.4342	-66.8756	Miranda	VE	244216
+Barking	T	51.5333	0.0833	England	GB	218534
+Barishal	T	22.7050	90.3701	Barisal	BD	202242
+Barrancabermeja	T	7.0653	-73.8547	Santander	CO	191403
+Barra Mansa	T	-22.5442	-44.1714	Rio de Janeiro	BR	181679
+Barreiras	T	-12.1528	-44.9900	Bahia	BR	171634
+Baranovichi	T	53.1326	26.0078	Brest	BY	170039
+Bārākpur	T	22.7660	88.3634	Bengalen	IN	148174
+Barrie	T	44.4001	-79.6663	Ontario	CA	147829
+Barcarena	T	-1.5058	-48.6258	Pará	BR	139076
+Barrio Belgrano	T	-34.5627	-58.4583	Buenos Aires F.D.	AR	138942	Belgrano
+Barysaw	T	54.2279	28.5050	Minsk voblast	BY	133700
+Barretos	T	-20.5572	-48.5678	São Paulo	BR	126957
+Barbacena	T	-21.2258	-43.7736	Minas Gerais	BR	125317
+Barshi	T	18.2345	75.6928	Maharashtra	IN	118722
+Bārān	T	25.1000	76.5167	Rajasthan	IN	117992
+Baripāda	T	21.9346	86.7285	Odisha	IN	116849
+Barnāla	T	30.3745	75.5487	Punjab	IN	116449
+Baraki	T	36.6666	3.0961	Alger	DZ	105402
+Barra do Piraí	T	-22.4700	-43.8256	Rio de Janeiro	BR	100764
+Barakaldo	T	43.2964	-2.9881	Baskien	ES	100435
+Barika	T	35.3890	5.3658	Batna	DZ	98141
+Bārmer	T	25.7457	71.3921	Rajasthan	IN	96225
+Baraut	T	29.1020	77.2633	Uttar Pradesh	IN	93544
+Barletta	T	41.3143	16.2816	Apulien	IT	93279
+Barra do Corda	T	-5.5056	-45.2433	Maranhão	BR	88492
+Bāruni	T	25.4751	85.9681	Bihar	IN	84888
+Bartın	T	41.6358	32.3375		TR	81692
+Barkā’	T	23.6787	57.8860	Södra Al Barinah	OM	81647
+Bargarh	T	21.3335	83.6191	Odisha	IN	80625
+Barracas	T	-34.6497	-58.3834	Buenos Aires F.D.	AR	77474
+Bāramūla	T	34.2090	74.3428	Jammu and Kashmir	IN	77276
+Bariq	T	18.9297	41.9295	'Asir	SA	75351
+Barra do Dande	T	-8.4718	13.3701	Bengo	AO	75000
+Le Bardo	T	36.8106	10.1348	Tunis	TN	71961
+Barauni	T	25.4709	85.9760	Bihar	IN	71660
+Barnsley	T	53.5500	-1.4833	England	GB	71447
+Bargny	T	14.6971	-17.2301	Dakar	SN	69242
+Baranoa	T	10.7941	-74.9164	Atlántico	CO	68383
+Barberton	T	-25.7884	31.0532	Mpumalanga	ZA	67927
+Bârlad	T	46.2317	27.6691	Vaslui County	RO	67818
+Barbil	T	22.1019	85.3775	Odisha	IN	66540
+Barreirinhas	T	-2.7556	-42.8259	Maranhão	BR	65589
+Bāri	T	26.6466	77.6163	Rajasthan	IN	62721
+Bārh	T	25.4834	85.7093	Bihar	IN	61470
+Barbalha	T	-7.3111	-39.3042	Ceará	BR	61228
+Barra do Garças	T	-15.8900	-52.2567	Mato Grosso	BR	61135
+Bārdoli	T	21.1230	73.1115	Gujarat	IN	60821
+Bartlett	T	35.2045	-89.8740	Tennessee	US	58579
+Barkam	T	31.9006	102.2209	Sichuan	CN	58390
+Barri de Sant Andreu	T	41.4369	2.1902	Katalonien	ES	56818
+Barabai	T	-2.5833	115.3833	Kalimantan Selatan	ID	55956
+Barwāni	T	22.0323	74.8998	Madhya Pradesh	IN	55504
+Barrow in Furness	T	54.1109	-3.2276	England	GB	55489
+Barry	T	51.3998	-3.2838	Wales	GB	54673
+Bārāmati	T	18.1517	74.5777	Maharashtra	IN	54415
+Barbosa	T	6.4381	-75.3314	Antioquia	CO	53943
+Barra	T	-11.0894	-43.1417	Bahia	BR	53910
+Baruipur	T	22.3654	88.4325	Bengalen	IN	53128
+Bartolomé Masó	T	20.1666	-76.9440	Provincia Granma	CU	53024
+Barinitas	T	8.7617	-70.4120	Barinas	VE	51556
+Barreiro	T	38.6631	-9.0724	Setúbal	PT	51280
+Bargny Guèdj	T	14.6870	-17.2281	Dakar	SN	51188
+Bargny Ngoude	T	14.6941	-17.2353	Dakar	SN	51188
+Barranqueras	T	-27.4813	-58.9393	Chaco	AR	50823
+Barriera di Milano	T	45.0923	7.6940	Piedmont	IT	50354
+Barriera di Lanzo	T	45.1098	7.6513	Piedmont	IT	50000
+Barpeta	T	26.3229	91.0063	Assam	IN	48824
+Baracoa	T	20.3480	-74.4971	Provincia de Guantánamo	CU	48362
+Barras	T	-4.2444	-42.2944	Piauí	BR	47938
+Barnstable	T	41.7001	-70.2995	Massachusetts	US	47821
+Barberena	T	14.3074	-90.3616	Departamento de Santa Rosa	GT	47093
+Barri de les Corts	T	41.3870	2.1347	Katalonien	ES	46412
+Barranca	T	-10.7500	-77.7667	Lima	PE	46290
+Barbigha	T	25.2167	85.7333	Bihar	IN	46075
+Barra Velha	T	-26.6322	-48.6847	Santa Catarina	BR	45369
+Barajas de Madrid	T	40.4737	-3.5778	regionen Madrid	ES	43423
+Barwāla	T	29.3675	75.9081	Haryana	IN	43384
+Barhiya	T	25.2881	86.0206	Bihar	IN	43045
+Barra de São Francisco	T	-18.7550	-40.8908	Espírito Santo	BR	42498
+Barreiros	T	-8.8183	-35.1864	Pernambuco	BR	42083
+Barauli	T	26.3811	84.5865	Bihar	IN	41877
+Bar Bigha	T	25.2186	85.7332	Bihar	IN	41758
+Barda	T	40.3758	47.1262	Bərdə Rayonu	AZ	41600
+Bartlett	T	41.9950	-88.1856	Illinois	US	41545
+Barra dos Coqueiros	T	-10.9089	-37.0386	Sergipe	BR	41511
+Barmbek-Nord	T	53.6052	10.0399	Hamburg	DE	40261
+Barendrecht	T	51.8567	4.5347	Sydholland	NL	38672
+Barrancas	T	10.9567	-72.7946	La Guajira	CO	38232
+Barranco	T	-12.1430	-77.0186	Lima	PE	37525
+Barra	T	40.8426	14.3185	Kampanien	IT	36642
+Bartlesville	T	36.7473	-95.9808	Oklahoma	US	36595
+Barnagar	T	23.0489	75.3780	Madhya Pradesh	IN	36438
+Barmbek-Süd	T	53.5801	10.0407	Hamburg	DE	35880
+Barpeta Road	T	26.5028	90.9694	Assam	IN	35571
+Baradero	T	-33.8120	-59.5047	Buenos Aires	AR	35389
+La Barca	T	20.2899	-102.5420	Jalisco	MX	35219
+Barneveld	T	52.1400	5.5847	Gelderland	NL	35095
+Bareli	T	23.0044	78.2301	Madhya Pradesh	IN	34663
+Barcellona	T	38.1477	15.2147	Sicilien	IT	34598	Barcellona Pozzo di Gotto
+Barra Bonita	T	-22.4947	-48.5581	São Paulo	BR	34346
+Barreirinha	T	-2.7933	-57.0700	Amazonas	BR	33722
+Barra Funda	T	-23.5212	-46.6741	São Paulo	BR	33436
+Barrinha	T	-21.1936	-48.1639	São Paulo	BR	32092
+Barbacha	T	36.5667	4.9667	Béjaïa	DZ	31983
+Barros Blancos	T	-34.7524	-56.0026	Canelones	UY	31650
+Barnstaple	T	51.0802	-4.0581	England	GB	31616
+Bariri	T	-22.0744	-48.7403	São Paulo	BR	31595
+Barabinsk	T	55.3507	78.3587	Novosibirsk	RU	31508
+Barra do Choça	T	-14.8811	-40.5794	Bahia	BR	31209
+Barberà del Vallès	T	41.5159	2.1246	Katalonien	ES	31144
+Barão de Cocais	T	-19.9458	-43.4872	Minas Gerais	BR	30778
+Bardejov	T	49.2918	21.2727	Prešov	SK	30267
+London Borough of Barnet	T	51.6500	-0.2000	England	GB	30000	Barnet
+Barra do Bugres	T	-15.0725	-57.1811	Mato Grosso	BR	29576
+Bardaskan	T	35.2622	57.9708	Razavikhorasan	IR	28233
+Barcelos	T	-0.9736	-62.9269	Amazonas	BR	27638
+Baraúna	T	-5.0800	-37.6167	Rio Grande do Norte	BR	26913
+Baro	T	8.6157	6.4185	Niger	NG	26821
+Barogo	T	12.5500	-0.9667	Plateau-Central	BF	26539
+Barwāh	T	22.2539	76.0385	Madhya Pradesh	IN	26459
+Barberton	T	41.0128	-81.6051	Ohio	US	26234
+Bardsīr	T	29.9227	56.5743	Kerman	IR	25152
+Barriera di Orbassano	T	45.0491	7.6345	Piedmont	IT	25003
+Barri Gòtic	T	41.3836	2.1763	Katalonien	ES	24460
+Barrancas	T	8.7696	-70.1109	Barinas	VE	24354
+Barstow Heights	T	34.8697	-117.0562	Kalifornien	US	24202
+Barki Saria	T	24.1759	85.8894	Jharkhand	IN	24134
+Barstow	T	34.8986	-117.0228	Kalifornien	US	23692
+Bartoszyce	T	54.2535	20.8082	Warmia-Mazury	PL	23482

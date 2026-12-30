@@ -1,0 +1,82 @@
+Linjiacun	T	35.9939	119.6503	Shandong	CN	88509
+Linjiang	T	31.0996	108.2196	Chongqing	CN	71149
+Linjiang	T	41.8069	126.9078	Jilin	CN	69149
+Linjiang	T	29.2452	105.9566	Chongqing	CN	25740
+Linjerna	T	60.1833	24.9465	Nyland	FI	9562	Linjat
+Linjiang	T	33.0622	104.9214	Gansu	CN	7583
+Linjiang	T	33.9611	104.5095	Gansu	CN	5798
+Linjiadai	T	30.6547	121.0981	Zhejiang	CN
+Linjiang	T	23.6513	114.6940	Guangdong	CN
+Linjiang	T	27.8241	118.4555	Fujian	CN
+Linjiang	T	28.1333	120.4873	Zhejiang	CN
+Linjiang	T	36.3275	112.8819	Shanxi	CN
+Linjiang	T	46.4413	126.4666	Heilongjiang	CN
+Linjiang	T	49.0944	124.9670	Heilongjiang	CN
+Linjajärvi	s	67.6833	22.5094	Junosuando, Pajala kommun	SE
+Linjebäcken	a	64.1789	15.1197	Ström, Strömsunds kommun	SE
+Linjebäcken	a	64.3616	21.3928	Lövånger, Skellefteå kommun	SE
+Linjeflobäcken	a	63.3832	16.0743	Borgvattnet, Ragunda kommun	SE
+Linjeforsen	a	65.4166	20.4446	Piteå kommun	SE
+Linjeforsen	a	65.9098	20.2028	Jokkmokk, Jokkmokks kommun	SE
+Linjemyrbäcken	a	64.4753	19.2248	Degerfors, Vindelns kommun	SE
+Linjemyrbäcken	a	65.8999	23.3595	Nederkalix, Kalix kommun	SE
+Linjemyridan	a	64.4758	19.2177	Degerfors, Vindelns kommun	SE
+Linjesbäcken	a	62.0020	12.2308	Idre, Älvdalens kommun	SE
+Linjeselet	a	65.2129	20.8261	Piteå kommun	SE
+Linjeselet	a	65.4158	20.4501	Piteå kommun	SE
+Linjeselforsen	a	65.2110	20.8255	Piteå kommun	SE
+Linjestrycken	a	66.1859	22.3431	Överkalix kommun	SE
+Linjetjärnarna	s	62.6432	12.0770	Tännäs, Härjedalens kommun	SE
+Linjetjärnarna	s	66.1244	20.5059	Edefors, Bodens kommun	SE
+Linjetjärnen	s	62.1189	12.9636	Linsell, Härjedalens kommun	SE
+Linjetjärnen	s	62.3752	12.2279	Tännäs, Härjedalens kommun	SE
+Linjetjärnen	s	63.8025	14.9487	Laxsjö, Krokoms kommun	SE
+Linjetjärnen	s	64.9466	18.9776	Norsjö kommun	SE
+Linjetjärnen	s	65.0149	18.8883	Norsjö kommun	SE
+Linjetjärnen	s	65.3373	18.4351	Malå kommun	SE
+Linjetjärnen	s	65.5162	16.5210	Stensele, Storumans kommun	SE
+Linjetjärnen	s	66.2431	19.7883	Jokkmokk, Jokkmokks kommun	SE
+Linjetjärnen	s	66.3465	21.1100	Jokkmokk, Jokkmokks kommun	SE
+Linjetjärnen	s	66.4594	21.0290	Jokkmokk, Jokkmokks kommun	SE
+Linjetjärnet	s	59.7411	12.7727	Mangskog, Arvika kommun	SE
+Linjetjärnet	s	59.7798	12.8080	Mangskog, Arvika kommun	SE
+Linjeuddsbäcken	a	66.3354	20.7375	Jokkmokk, Jokkmokks kommun	SE
+Linjevikbäcken	a	64.1964	15.1280	Ström, Strömsunds kommun	SE
+Linjeviken	s	64.2067	15.1285	Ström, Strömsunds kommun	SE
+Linjevikfjärden	s	64.1985	15.1607	Ström, Strömsunds kommun	SE
+Linjakankaanlammit	s	66.1174	26.5094	Rovaniemi, Lappland	FI
+Linjalammi	s	62.0601	23.8684	Ylä-Pirkanmaa, Birkaland	FI
+Linjalammit	s	62.8367	25.3134	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Linjalampi	s	62.5550	26.9193	Sisä-Savo, Landskapet Norra Savolax	FI
+Linjalampi	s	62.8856	25.5274	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Linjalampi	s	63.0414	31.2295	Joensuu, Norra Karelen	FI
+Linjalampi	s	66.2368	27.8084	Itä-Lappi, Lappland	FI
+Linjalampi	s	69.0412	28.3169	Pohjois-Lappi, Lappland	FI
+Linjalantto	s	67.5177	24.2725	Tunturi-Lappi, Lappland	FI
+Linjamaanlampi	s	68.4508	28.0758	Pohjois-Lappi, Lappland	FI
+Linjamaanoja	a	68.4265	28.0628	Pohjois-Lappi, Lappland	FI
+Linjanmutkanlampi	s	64.7061	28.8154	Kehys-Kainuu, Kajanaland	FI
+Linjaoja	a	64.8395	25.4935	Oulu, Norra Österbotten	FI
+Linjevannet	s	69.9730	22.4260	Alta, Finnmark fylke	NO
+Linjevatnet	s	69.6125	20.2974	Lyngen, Troms fylke	NO
+Linjevatnet	s	69.7383	29.3435	Sør-Varanger, Finnmark fylke	NO
+Linjevatnet	s	70.6121	23.8851	Hammerfest, Finnmark fylke	NO
+Linjevatnet	s	70.7694	23.3334	Hammerfest, Finnmark fylke	NO
+Linjärv	s	60.1026	23.2814	Nyland	FI
+Linjärv	s	60.1298	23.2551	Nyland	FI
+Linja	o	59.8964	16.0538	Ramnäs, Surahammars kommun	SE
+Linja	o	60.1229	13.4431	Ekshärad, Hagfors kommun	SE
+Linjeberg	o	58.5868	13.0150	Rackeby, Lidköpings kommun	SE
+Linjedal	o	58.9451	17.2823	Torsåker, Gnesta kommun	SE
+Linjehagen	o	58.6818	13.1521	Otterstad, Lidköpings kommun	SE
+Linjen	o	56.8871	16.2110	Ryssby, Kalmar kommun	SE
+Linjen	o	58.4311	13.3055	Hasslösa, Lidköpings kommun	SE
+Linjeudden	o	66.3450	20.7432	Jokkmokk, Jokkmokks kommun	SE
+Linjeviken	o	64.2034	15.0982	Ström, Strömsunds kommun	SE
+Linjamäki	o	60.5396	25.0408	Nyland	FI
+Linjamäki	o	61.3647	26.9840	Mikkeli, Södra Savolax	FI
+Linjaperä	o	64.2906	25.5688	Haapavesi-Siikalatva, Norra Österbotten	FI
+Linjeviken	v	64.2055	15.1268	Ström, Strömsunds kommun	SE
+Linjeviken	v	64.7396	19.6521	Burträsk, Skellefteå kommun	SE
+Linjeviken	v	66.1624	21.8152	Råneå, Bodens kommun	SE
+Linjevikfjärden	v	64.1934	15.1780	Ström, Strömsunds kommun	SE

@@ -1,0 +1,78 @@
+Holzminden	T	51.8280	9.4455	Niedersachsen	DE	20998
+Holzwickede	T	51.5000	7.6333	Nordrhein-Westfalen	DE	17821
+Holzkirchen	T	47.8766	11.7018	Bayern	DE	16770
+Holzgerlingen	T	48.6397	9.0115	Baden-Württemberg	DE	11613
+Holzen	T	51.4450	7.5258	Nordrhein-Westfalen	DE	8805
+Holzheim	T	48.5142	10.5306	Bayern	DE	3755
+Holzweißig	T	51.5982	12.3084	Sachsen-Anhalt	DE	3250
+Holz	T	50.8642	6.0742	Limburg	NL	2390
+Holzhausen	T	50.7364	8.1384	Nordrhein-Westfalen	DE	2311
+Holzmaden	T	48.6333	9.5167	Baden-Württemberg	DE	2172
+Holzdorf	T	50.9416	11.2787	Thuringia	DE	1978
+Holzheim	T	48.3833	10.1000	Bayern	DE	1747
+Holzdorf	T	51.7787	13.1276	Sachsen-Anhalt	DE	1324
+Holzhausen an der Haide	T	50.2186	7.9097	Rheinland-Pfalz	DE	1291
+Holzgünz	T	48.0250	10.2590	Bayern	DE	1170
+Holzappel	T	50.3500	7.9000	Rheinland-Pfalz	DE	1106
+Holzheim bei Oder	T	49.2667	12.1667	Bayern	DE	989
+Holzdorf	T	54.5540	9.8973	Schleswig-Holstein	DE	965
+Holzkirchen	T	49.7814	9.6803	Bayern	DE	916
+Holzheim	T	50.3545	8.0483	Rheinland-Pfalz	DE	913
+Holzbronn	T	48.6595	8.7444	Baden-Württemberg	DE	750
+Holzem	T	49.6164	5.9903	Capellen	LU	742
+Holzhausen	T	48.2230	14.0968	Oberösterreich	AT	683
+Holzen	T	51.9333	9.6667	Niedersachsen	DE	671
+Holzbach	T	49.9500	7.5333	Rheinland-Pfalz	DE	533
+Holzgau	T	47.2604	10.3442	Tyrolen	AT	388
+Holzbunge	T	54.3804	9.7058	Schleswig-Holstein	DE	365
+Holzsußra	T	51.2833	10.6833	Thuringia	DE	311
+Holzkirch	T	48.5312	9.9952	Baden-Württemberg	DE	284
+Holzerath	T	49.6795	6.7607	Rheinland-Pfalz	DE
+Holzheim	T	48.6112	10.9484	Bayern	DE
+Holz Teiche	s	49.9188	12.2284	Bayern	DE
+Holzape	a	51.6050	9.4275	Hessen	DE
+Holzbach	a	48.1500	9.4000	Baden-Württemberg	DE
+Holzbach	a	48.1512	11.3485	Bayern	DE
+Holzbach	a	48.5731	13.8072	Oberösterreich	AT
+Holzbach	a	48.8559	9.2497	Baden-Württemberg	DE
+Holzbach	a	49.5723	10.1666	Bayern	DE
+Holzbach	a	49.9167	10.4667	Bayern	DE
+Holzbach	a	50.3573	8.5946	Hessen	DE
+Holzbach	a	50.4532	8.0469	Hessen	DE
+Holzbach	a	50.5443	8.0163	Rheinland-Pfalz	DE
+Holzbach	a	50.5500	9.7667	Hessen	DE
+Holzbach	a	50.9761	8.9672	Hessen	DE
+Holzbach	a	51.0013	12.8815	Sachsen	DE
+Holzbach	a	51.3491	8.7231	Hessen	DE
+Holzbodenbach	a	46.8756	13.8836	Kärnten	AT
+Holzbuckau	a	52.3199	12.4428	Brandenburg	DE
+Holzendorfer See	s	53.3859	13.7609	Brandenburg	DE
+Holzendorfer See	s	53.3860	13.7595	Brandenburg	DE
+Holzendorfer See	s	53.6729	11.8739	Mecklenburg-Vorpommern	DE
+Holzerbach	a	49.7667	5.8167		BE
+Holzgraben	a	47.6757	11.1104	Bayern	DE
+Holzgraben	a	47.7000	14.5000	Oberösterreich	AT
+Holzgraben	a	49.5167	9.4500	Baden-Württemberg	DE
+Holzgraben	a	50.0331	10.8087	Bayern	DE
+Holzjihorn See	s	46.4066	8.2532	Goms District, Valais	CH
+Holzminde	a	51.8333	9.4500	Niedersachsen	DE
+Holzmühlbach	a	48.7466	13.5336	Bayern	DE
+Holzmühleweiher	s	47.8364	9.8570	Baden-Württemberg	DE
+Holzmüllerbach	a	47.8218	10.0988	Bayern	DE
+Holzscher Weiher	s	49.4757	8.3942	Rheinland-Pfalz	DE
+Holzschlagbach	a	47.5100	10.7975	Tyrolen	AT
+Holzsee	s	53.6648	12.0333	Mecklenburg-Vorpommern	DE
+Holzsee	s	54.1583	10.1833	Schleswig-Holstein	DE
+Holzteich	s	48.7667	15.0500	Niederösterreich	AT
+Holzteich	s	48.8500	15.1667	Niederösterreich	AT
+Holzteich	s	48.9500	15.2167	Niederösterreich	AT
+Holzteich	s	51.5000	12.9167	Sachsen	DE
+Holzwarche	a	50.4333	5.2500	Province de Liège, Vallonien	BE
+Holzwarkgraben	a	47.6000	13.7167	Steiermark	AT
+Holzwehr	s	49.0833	15.0333	Södra Böhmen	CZ
+Holzweiher	s	47.6667	9.7000	Baden-Württemberg	DE
+Holzweiher	s	47.7833	11.3667	Bayern	DE
+Holzweiher	s	47.9828	10.7950	Bayern	DE
+Holzweiher	s	47.9945	9.9138	Baden-Württemberg	DE
+Hölzerner See	s	52.1937	13.7091	Brandenburg	DE
+Hölzersee	s	48.7480	9.0203	Baden-Württemberg	DE

@@ -1,0 +1,62 @@
+Bjorvasseln	a	60.9988	13.8005	Venjan, Mora kommun	SE
+Björvalen	a	60.6667	13.5167	Dalarna	SE
+Björvallen	a	60.6004	13.5380	Malung, Malung-Sälens kommun	SE
+Björvalltjärnen	s	60.6034	13.5455	Malung, Malung-Sälens kommun	SE
+Björvasslan	a	61.6548	14.1445	Lillhärdal, Härjedalens kommun	SE
+Björvasslan	a	61.9809	13.5297	Lillhärdal, Härjedalens kommun	SE
+Björvattnet	s	58.2328	11.6925	Röra, Orust kommun	SE
+Björvattnet	s	58.5739	12.0363	Färgelanda kommun	SE
+Björviken	s	63.2563	13.7544	Mörsil, Åre kommun	SE
+Björviksbäcken	a	62.0168	16.5496	Bjuråker, Hudiksvalls kommun	SE
+Bjorvann	s	58.1707	8.1439	Lillesand, Agder fylke	NO
+Bjorvann	s	58.2038	7.2237	Lyngdal, Agder fylke	NO
+Bjorvann	s	58.2328	7.0576	Lyngdal, Agder fylke	NO
+Bjorvann	s	58.2869	8.1371	Birkenes, Agder fylke	NO
+Bjorvann	s	59.0583	9.5535	Bamble, Telemark fylke	NO
+Bjorvann	s	59.1173	8.8788	Drangedal, Telemark fylke	NO
+Bjorvannet	s	58.2303	7.8619	Kristiansand, Agder fylke	NO
+Bjorvannet	s	58.2406	8.1851	Kristiansand, Agder fylke	NO
+Bjorvatn	s	58.4620	6.8735	Flekkefjord, Agder fylke	NO
+Bjorvatn	s	58.5170	8.4579	Froland, Agder fylke	NO
+Bjorvatn	s	58.7033	8.4255	Åmli, Agder fylke	NO
+Bjorvatn	s	58.7304	8.1235	Åmli, Agder fylke	NO
+Bjorvatn	s	58.7814	8.9469	Vegårshei, Agder fylke	NO
+Bjorvatn	s	58.9803	9.4186	Bamble, Telemark fylke	NO
+Bjorvatn	s	59.0845	8.7377	Drangedal, Telemark fylke	NO
+Bjorvatn	s	59.5282	8.2908	Tokke, Telemark fylke	NO
+Bjorvatnet	s	58.1713	8.1434	Kristiansand, Agder fylke	NO
+Bjorvatnet	s	58.2768	7.0514	Kvinesdal, Agder fylke	NO
+Bjorvatnet	s	58.4387	7.4715	Lyngdal, Agder fylke	NO
+Bjorvatnet	s	58.4617	6.8762	Kvinesdal, Agder fylke	NO
+Bjorvatnet	s	58.5166	8.4468	Froland, Agder fylke	NO
+Bjorvatnet	s	58.5772	7.8933	Evje og Hornnes, Agder fylke	NO
+Bjorvatnet	s	65.5733	13.3171	Grane, Nordland fylke	NO
+Bjorvatnet	s	65.6058	12.8225	Vevelstad, Nordland fylke	NO
+Bjorvatnet	s	65.6348	12.5831	Vevelstad, Nordland fylke	NO
+Bjørvann	s	59.0860	9.3460	Skien, Telemark fylke	NO
+Bjørvann	s	59.6767	10.4881	Asker, Akershus fylke	NO
+Bjørvatn	s	58.7866	8.7520	Vegårshei, Agder fylke	NO
+Bjørvatn,nedre	s	59.8633	9.0696	Tinn, Telemark fylke	NO
+Bjørvatna	s	59.8667	9.0667	Tinn, Telemark fylke	NO
+Bjørvatnet	s	59.2640	11.5348	Rakkestad, Østfold fylke	NO
+Bjørvatnet	s	59.7945	9.7188	Øvre Eiker, Buskerud	NO
+Bjørvatnet	s	59.8565	9.2983	Flesberg, Buskerud	NO
+Bjørvatnet	s	62.5982	9.7284	Oppdal, Trøndelag fylke	NO
+Bjørvatnet,lille	s	59.2645	11.5475	Rakkestad, Østfold fylke	NO
+Bjørvatnet,midtre	s	60.5932	10.4268	Søndre Land, Innlandet fylke	NO
+Bjørvatnet,nordre	s	60.6006	10.4256	Søndre Land, Innlandet fylke	NO
+Bjørvatnet,s	s	60.5855	10.4309	Søndre Land, Innlandet fylke	NO
+Bjørvikbekken	a	60.3202	9.8357	Ringerike, Buskerud	NO
+Bjørvikelva	a	61.3603	5.5476	Fjaler, Vestland fylke	NO
+Bjørvikevatnet	s	61.3408	5.5751	Sunnfjord, Vestland fylke	NO
+Björvadet	o	58.2330	12.3484	Gärdhem, Trollhättan kommun	SE
+Björvallen	o	63.5728	15.0670	Hammerdal, Strömsunds kommun	SE
+Björviken	o	58.3964	12.1698	Frändefors, Vänersborgs kommun	SE
+Bjorvatn	o	58.7833	8.9333	Vegårshei, Agder fylke	NO
+Bjorvik	o	69.6833	18.9333	Tromsø, Troms fylke	NO
+Bjørvik	o	61.3667	5.5833	Sunnfjord, Vestland fylke	NO
+Bjørvika	o	59.9076	10.7510	Oslo	NO
+Björvik	v	61.1808	15.4946	Ore, Rättviks kommun	SE
+Björviken	v	62.0114	16.6001	Bjuråker, Hudiksvalls kommun	SE
+Nedre Björviken	v	61.8514	12.2747	Idre, Älvdalens kommun	SE
+Övre Björviken	v	61.8505	12.2706	Idre, Älvdalens kommun	SE

@@ -1,0 +1,66 @@
+Koreatown	T	34.0578	-118.3009	Kalifornien	US	124281
+Korenovsk	T	45.4672	39.4492	Krasnodar	RU	41665
+Korem	T	12.5058	39.5228	Tigray	ET	35600
+Koregaon	T	18.6457	74.0591	Maharashtra	IN	25846
+Koregaon	T	17.6991	74.1625	Maharashtra	IN	24690
+Korets	T	50.6192	27.1579	Rivne Oblast	UA	6914
+Koréguhé	T	6.1886	-6.6589	Bas-Sassandra	CI	6436
+Korenevo	T	51.4106	34.9001	Kursk	RU	6236
+Koréagui	T	5.5430	-6.6017	Bas-Sassandra	CI	5559
+Korenëvo	T	55.6719	38.0078	Moskva oblast	RU	5555
+Karelitjy	T	53.5648	26.1406	Grodnenskaya	BY	5546	Korelichi
+Koreyiz	T	44.4315	34.0840	Autonoma republiken Krim	UA	5455
+Koréa	T	6.8252	-6.6479	Sassandra-Marahoue	CI	3012
+Korébouo	T	6.4755	-6.3084	Sassandra-Marahoue	CI	2431
+Koreyt-e Borūmī	T	31.2813	48.8199	Khuzestan	IR	1622
+Korenica	T	45.2247	18.1656	Brod-Posavina	HR	1578
+Korenica	T	44.7439	15.7097	Lika-Senj	HR	1563
+Koréyo	T	5.9211	-6.5896	Bas-Sassandra	CI	1473
+Korékipréa	T	6.5637	-6.5539	Sassandra-Marahoue	CI	1228
+Kořenov	T	50.7593	15.3653	Liberec Region	CZ	934
+Korédidia	T	6.5154	-6.5993	Sassandra-Marahoue	CI	733
+Kořenice	T	49.9771	15.1409	Mellersta Böhmen	CZ	563
+Korenita	T	44.7553	18.9484	Srpska	BA	557
+Kore	T	-8.3760	118.2988	West Nusa Tenggara	ID
+Kore Barat	T	-8.3746	118.2954	West Nusa Tenggara	ID
+Korem	T	-0.9000	136.0408	Papua	ID
+Korebäck	a	56.7001	13.4011	Vrå, Ljungby kommun	SE
+Korebäcken	a	59.1124	11.7990	Nössemark, Dals-Ed kommun	SE
+Koredyveln	s	59.1542	11.9324	Nössemark, Dals-Ed kommun	SE
+Körebäck	a	56.1176	13.0923	Kvidinge, Åstorps kommun	SE
+Köreflagarna	s	58.9609	11.8222	Dals-Ed kommun	SE
+Korealampi	s	61.3258	25.9339	Lahti, Päijänne-Tavastland	FI
+Korealampi	s	62.2555	24.6005	Keuruu, Mellersta Finland	FI
+Korealampi	s	64.7396	27.9272	Kehys-Kainuu, Kajanaland	FI
+Koreatarot	s	65.6255	27.7292	Oulunkaari, Norra Österbotten	FI
+Koreelbeek	a	50.7667	3.8167	Provincie Oost-Vlaanderen, Flandern	BE
+Koreikkopuro	a	62.7828	30.2141	Joensuu, Norra Karelen	FI
+Koreikonlampi	s	63.2147	28.4391	Kuopio, Landskapet Norra Savolax	FI
+Korelvi	a	61.4116	7.6980	Årdal, Vestland fylke	NO
+Korenatski Potok	a	43.8158	21.0889		RS
+Korenačka Reka	a	43.3158	21.6033		RS
+Korenica Potok	a	44.2383	21.3979		RS
+Korenita	a	44.5517	19.3221		RS
+Korenička Rijeka	a	44.7711	15.6856		HR
+Korenninoja	a	61.3083	23.9869	Etelä-Pirkanmaa, Birkaland	FI
+Korentijärvi	s	61.3055	23.9850	Etelä-Pirkanmaa, Birkaland	FI
+Korentioja	a	61.2733	23.9883	Etelä-Pirkanmaa, Birkaland	FI
+Korento-oja	a	61.9372	25.1550	Jämsä, Mellersta Finland	FI
+Korento-oja	a	65.6401	26.7022	Oulunkaari, Norra Österbotten	FI
+Korentojoki	a	64.0192	28.0099	Kajaani, Kajanaland	FI
+Korentojärvi	s	65.3976	27.3534	Norra Österbotten	FI
+Korentojärvi	s	65.6111	26.6899	Oulunkaari, Norra Österbotten	FI
+Korevatnet	s	60.5394	4.8746	Øygarden, Vestland fylke	NO
+Koré Réma	a	40.5167	21.2000		GR
+Kořenský potok	a	49.8391	12.8369	Okres Tachov, Plzeň Region	CZ
+Kørelen	s	60.2539	5.0610	Øygarden, Vestland fylke	NO
+Korea	o	61.4954	14.7718	Orsa, Ljusdals kommun	SE
+Kored	o	57.9855	13.2398	Alboga, Herrljunga kommun	SE
+Koremyren	o	58.8559	11.6877	Naverstad, Tanums kommun	SE
+Körekas	o	58.4187	11.7458	Skredsvik, Uddevalla kommun	SE
+Körestrand	o	59.0499	11.3960	Näsinge, Strömstads kommun	SE
+Koreikko	o	62.7795	30.2191	Joensuu, Norra Karelen	FI
+Korentokylä	o	65.4129	27.3565	Oulunkaari, Norra Österbotten	FI
+Korentola	o	61.9350	25.1603	Jämsä, Mellersta Finland	FI
+Korentovaara	o	62.8412	31.2312	Joensuu, Norra Karelen	FI
+Körevik	v	58.2626	11.4834	Skaftö, Lysekils kommun	SE

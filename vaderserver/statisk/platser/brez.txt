@@ -1,0 +1,83 @@
+Brezno	T	48.8043	19.6363	Banská Bystrica	SK	19866
+Brezina	T	33.0989	1.2608	El Bayadh	DZ	19084
+Brežice	T	45.9073	15.5932	Municipality of Brežice	SI	6843
+Brezoi	T	45.3380	24.2486	Vâlcea	RO	6668
+Brezová pod Bradlom	T	48.6635	17.5390	Trenčín Region	SK	4632
+Obsjtina Breznik	T	42.7409	22.9072	Pernik	BG	4020	Breznik
+Brezniţa Ocol	T	44.6667	22.6183	Mehedinți	RO	4002
+Březnice	T	49.5576	13.9506	Mellersta Böhmen	CZ	3662
+Brezovica pri Ljubljani	T	46.0233	14.4150	Municipality of Brezovica	SI	3221
+Březová	T	50.1456	12.6500	Carlsbad Region	CZ	2826
+Brezoaia	T	44.5568	25.7853	Dâmbovița	RO	2455
+Obsjtina Brezovo	T	42.3467	25.0762	Plovdiv	BG	1947	Brezovo
+Brezolles	T	48.6903	1.0740	Centre-Val de Loire	FR	1762
+Brezniţa-Motru	T	44.5667	23.2167	Mehedinți	RO	1760
+Breza	T	49.3876	19.3844	Žilina	SK	1617
+Brezoaele	T	44.5833	25.7333	Dâmbovița	RO	1587
+Březolupy	T	49.1214	17.5803	Zlín	CZ	1559
+Březí	T	48.8193	16.5675	Södra Mähren	CZ	1539
+Březová nad Svitavou	T	49.6442	16.5180	Pardubice Region	CZ	1518
+Brezje	T	45.7918	15.7857	Zagreb	HR	1468
+Březová-Oleško	T	49.9129	14.4141	Mellersta Böhmen	CZ	1457
+Brézins	T	45.3521	5.3054	Auvergne-Rhône-Alpes	FR	1441
+Brézé	T	47.1727	-0.0613	Pays de la Loire	FR	1382
+Březová	T	49.7916	17.8656	Moravian-Silesian Region	CZ	1307
+Březno	T	50.4019	13.4212	Ústí nad Labem Region	CZ	1220
+Březina	T	49.2816	16.7495	Södra Mähren	CZ	1144
+Březnice	T	49.1864	17.6628	Zlín	CZ	1136
+Březová	T	48.9254	17.7399	Zlín	CZ	1109
+Brezza	T	41.1107	14.1120	Kampanien	IT	1041
+Brezovica	T	42.9523	22.1787	Central Serbia	RS	1000
+Brezovica	T	43.7467	20.4144	Central Serbia	RS	1000
+Brezovac	T	45.8675	16.8408	Bjelovar-Bilogora	HR	994
+Brezzo di Bedero	T	45.9784	8.7174	Lombardiet	IT	950
+Břežany	T	48.8699	16.3418	Södra Mähren	CZ	931
+Břežany II	T	50.0914	14.8072	Mellersta Böhmen	CZ	923
+Brezje pri Grosupljem	T	45.9503	14.6422	Municipality of Grosuplje	SI	861
+Breznica	T	46.0711	16.2711	Varaždin	HR	749
+Březová	T	50.1979	12.8714	Carlsbad Region	CZ	719
+Březník	T	49.1720	16.1941	Vysocina	CZ	689
+Brezje	T	46.4162	16.3939	Međimurje	HR	678
+Březí	T	50.0147	14.6993	Mellersta Böhmen	CZ	656
+Brezovica	T	45.7274	15.9108	Zagreb stad	HR	642
+Březůvky	T	49.1533	17.6996	Zlín	CZ	642
+Březno	T	50.4062	15.0055	Mellersta Böhmen	CZ	627
+Breznica Našička	T	45.5367	18.2056	Osijek-Baranja	HR	522
+Brezje	T	46.3290	14.2323	Radovljica	SI	513
+Brez	T	46.4322	11.1058	Sydtyrolen	IT	473
+Breznica	T	46.3939	14.1541	Municipality of Žirovnica	SI	470
+Breznički Hum	T	46.1072	16.2767	Varaždin	HR	410
+Breza	T	44.0186	18.2606	Federation of B&H	BA
+Brezanska Reka	a	43.5680	20.6366		RS
+Brezanska Reka	a	43.5878	19.6371		RS
+Brezavac	a	43.7292	19.5061		RS
+Brezeshko Dere	a	41.9655	24.0080	Pazardzhik	BG
+Brezik	a	45.0958	16.2922		HR
+Brezik	a	45.4236	17.7050		HR
+Brezka	a	41.8000	24.6000	Smolyan	BG
+Brezkala	a	41.7022	24.5010	Smolyan	BG
+Brezna	a	45.1658	18.1692	Brod-Posavina	HR
+Brezna	a	45.2072	18.0947	Brod-Posavina	HR
+Brezna	a	46.1808	15.6358		HR
+Brezna	a	46.1842	15.6450		HR
+Brezna Potok	a	45.1442	18.1664		HR
+Brezni Potok	a	46.5983	15.3192		SI
+Breznica	a	45.6031	18.2911		HR
+Breznica	a	45.8300	17.6278		HR
+Breznicka Reka	a	44.2760	21.5712		RS
+Breznishka Reka	a	41.6167	23.7500	Blagoevgrad	BG
+Breznička Reka	a	42.5361	21.7164		RS
+Brezons	a	44.8500	2.8000	Aveyron, Occitanie	FR
+Brezovačka Reka	a	43.5457	20.0867		RS
+Brezovica	a	44.4790	19.4583		RS
+Brezovička Reka	a	43.5825	20.9481		RS
+Brezovsko	a	48.4167	19.7667	Banská Bystrica	SK
+Brezová	a	48.8333	17.8333	Nitra	SK
+Brežnica	a	45.0822	18.9442		HR
+Brežnica	a	45.2083	18.4975		HR
+Brežnica	a	45.2406	18.3472	Brod-Posavina	HR
+Brèze	a	44.1793	3.4336	Lozère, Occitanie	FR
+Brézentine	a	46.3468	1.5955	Creuse, New Aquitaine	FR
+Březnice	a	49.0833	17.5000	Zlín	CZ
+Březnice	a	50.1667	13.4167		CZ
+Březná	a	49.8742	16.7694	Okres Šumperk, Olomouc Region	CZ

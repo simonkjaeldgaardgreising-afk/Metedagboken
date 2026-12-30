@@ -1,0 +1,83 @@
+Vilkhivskyi	T	48.5433	39.2820	Luhansk oblast	UA	126340
+Vilkpėdė	T	54.6697	25.2477	Vilnius	LT	21346
+Vilkaviskis	T	54.6517	23.0322	Marijampolė	LT	9444
+Vilkhivtsi	T	48.1066	23.7484	Transkarpatiens oblast	UA	3374
+Vilkhivtsi-Lazy	T	48.1281	23.6923	Transkarpatiens oblast	UA	3215
+Vilkhovets	T	49.0363	30.8877	Tjerkasy oblast	UA	3048
+Vilkija	T	55.0461	23.5855	Kaunas	LT	2289
+Vilkhivka	T	48.2651	23.0674	Transkarpatiens oblast	UA	1857
+Vilkhivchyk	T	48.1281	23.7362	Transkarpatiens oblast	UA	1448
+Vilkhovatyi	T	48.0125	24.1705	Transkarpatiens oblast	UA	1365
+Vilkhuvatka	T	50.1865	37.5151	Charkiv oblast	UA	1294
+Vilkhivka	T	49.9877	36.5137	Charkiv oblast	UA	1244
+Vilkhy	T	49.6381	31.9821	Tjerkasy oblast	UA	866
+Vilkhovytsia	T	48.4813	22.8497	Transkarpatiens oblast	UA	749
+Vilkhuvatka	T	48.9466	34.1926	Poltava oblast	UA	747
+Vilkhuvatka	T	49.6199	35.3335	Poltava oblast	UA	654
+Vilkhyttebäcken	a	58.7342	15.2790	Tjällmo, Motala kommun	SE
+Vilka	a	55.1806	21.7395		LT
+Vilka	a	55.8512	22.1322		LT
+Vilkajärvi	s	61.7997	28.4240	Savonlinna, Södra Savolax	FI
+Vilkajärvi	s	66.6004	28.5260	Itä-Lappi, Lappland	FI
+Vilkalampi	s	66.6067	28.5146	Itä-Lappi, Lappland	FI
+Vilkalehdenlampi	s	66.5913	28.5013	Itä-Lappi, Lappland	FI
+Vilkaslampi	s	66.4233	28.7602	Koillismaa, Norra Österbotten	FI
+Vilkastenlampi	s	61.8402	27.5364	Pieksämäki, Södra Savolax	FI
+Vilkauja	a	54.6480	23.0398	Vilkaviškis District Municipality, Marijampolė	LT
+Vilkbalė	a	54.7409	22.9081	Vilkaviškis District Municipality, Marijampolė	LT
+Vilkesa	a	55.0838	25.1350	Sirvintos, Vilnius	LT
+Vilkežeris	s	54.5043	24.6015	Trakai, Vilnius	LT
+Vilkhivchyk	a	48.1089	23.7465	Transkarpatiens oblast	UA
+Vilkhivske Vodoskhovyshche	s	48.0709	38.3094	Donetsk oblast	UA
+Vilkhova	a	48.5711	39.2744	Luhansk oblast	UA
+Vilkhuvatka	a	48.0749	38.3064	Donetsk oblast	UA
+Vilkiautinė	a	54.1093	24.0180	Varėna, Alytus	LT
+Vilkiaušio Tvenkinys	s	56.1999	23.5502	Joniškis, Šiauliai	LT
+Vilkiaušis	a	56.2437	23.5632	Joniškis, Šiauliai	LT
+Vilkija	a	56.3485	23.4050	Joniškis, Šiauliai	LT
+Vilkija	a	56.4308	23.5278	Jelgava Municipality	LV
+Vilkijaitė	a	56.2735	23.2975	Joniškis, Šiauliai	LT
+Vilkinlahti	a	61.0251	26.6277	Kouvola, Kymmenedalen	FI
+Vilkinoja	a	61.2133	27.1157	Mikkeli, Södra Savolax	FI
+Vilkinoja	a	65.0092	24.7624	Oulu, Norra Österbotten	FI
+Vilkinyčia	a	54.1419	23.7206	Lazdijai, Alytus	LT
+Vilkinė	a	55.3259	21.2813	Šilutė, Klaipėda	LT
+Vilkiškė	a	54.5216	25.3374	Vilnius District Municipality, Vilnius	LT
+Vilkjärvi	s	60.9742	27.9726	Södra Karelen	FI
+Vilkkalammit	s	66.7125	27.2930	Itä-Lappi, Lappland	FI
+Vilkkolankoski	a	60.5126	22.9627	Egentliga Finland	FI
+Vilkmergėlė	a	55.2481	24.7687	Ukmergė, Vilnius	LT
+Vilkmoträsket	s	63.3133	21.9951	Vaasa, Österbotten	FI
+Vilkonpuro	a	64.0694	26.9947	Kajaani, Kajanaland	FI
+Vilkotakis	a	54.4486	24.0642	Alytaus rajonas, Alytus	LT
+Vilktinis	a	54.8690	23.0163	Sakiai, Marijampolė	LT
+Vilktupis	a	55.7816	24.4017	Panevėžys District Municipality, Panevėžys	LT
+Vilkupe	a	56.3353	25.1844	Aizkraukle Municipality	LV
+Vilkupis	a	54.0577	23.7902	Lazdijai, Alytus	LT
+Vilkupis	a	54.5881	23.9856		LT
+Vilkupis	a	54.7107	22.8495	Vilkaviškis District Municipality, Marijampolė	LT
+Vilkupis	a	54.8828	23.1672	Sakiai, Marijampolė	LT
+Vilkupis	a	55.1107	23.7307	Kauno rajonas, Kaunas	LT
+Vilkupis	a	55.1245	23.5174	Kauno rajonas, Kaunas	LT
+Vilkupis	a	55.1910	23.9785	Kėdainiai, Kaunas	LT
+Vilkupis	a	55.3929	23.0882	Raseiniai, Kaunas	LT
+Vilkupis	a	55.5130	23.8961	Kėdainiai, Kaunas	LT
+Vilkupė	a	55.1584	24.6551	Ukmergė, Vilnius	LT
+Vilkutė	a	54.6193	24.0145	Prienai, Kaunas	LT
+Vilkvedis	a	56.1500	23.3986		LT
+Vilkytis	a	56.3490	23.4024	Joniškis, Šiauliai	LT
+Vilkė	a	54.1004	23.8466	Druskininkai, Alytus	LT
+Vilkėnų Tvenkinys	s	55.5001	21.6218	Šilutė, Klaipėda	LT
+Vilkesbacka	o	60.5523	15.5285	Aspeboda, Falu kommun	SE
+Vilketorpet	o	57.4162	16.1963	Kristdala, Oskarshamns kommun	SE
+Vilkhyttan	o	58.7339	15.2575	Godegård, Motala kommun	SE
+Vilkos	o	66.5195	22.7334	Överkalix kommun	SE
+Vilkulla	o	57.9113	15.5212	Tidersrum, Kinda kommun	SE
+Vilkalahti	o	61.7886	28.4008	Savonlinna, Södra Savolax	FI
+Vilkjärvi	o	60.9636	27.9808	Lappeenranta, Södra Karelen	FI
+Vilkkilä	o	60.5234	27.7098	Kotka-Hamina, Kymmenedalen	FI
+Vilkkilä	o	61.0863	25.0503	Hämeenlinna, Egentliga Tavastland	FI
+Vilkkilä	o	61.7375	24.7500	Jämsä, Mellersta Finland	FI
+Vilkko	o	61.2737	29.2353	Imatra, Södra Karelen	FI
+Vilkonmäki	o	61.2452	28.6536	Imatra, Södra Karelen	FI
+Vilkeshamnen	v	58.8360	14.4493	Finnerödja, Laxå kommun	SE

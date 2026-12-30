@@ -1,0 +1,288 @@
+Stembert	T	50.5911	5.8940	Vallonien	BE	8696
+Stemmen	T	53.2242	9.5531	Niedersachsen	DE	947
+Stemshorn	T	52.4534	8.3605	Niedersachsen	DE	739
+Gamla Stemmetjørna	s	58.3227	6.3219	Sokndal, Rogaland fylke	NO
+Loch Stemster	s	58.3667	-3.3833	Highland, Skottland	GB
+Nedre Stemma	s	60.8004	5.2509	Masfjorden, Vestland fylke	NO
+Nedre Stemman	s	58.5691	7.4146	Åseral, Agder fylke	NO
+Nedre Stemmen	s	59.1917	5.8309	Stavanger, Rogaland fylke	NO
+Nedre Stemmetjørna	s	60.7478	5.6031	Alver, Vestland fylke	NO
+Nedre Stemtjønn	s	58.3937	8.2282	Birkenes, Agder fylke	NO
+Nedre Stemtjørn	s	58.9917	7.5089	Bygland, Agder fylke	NO
+Stemdalstjønn	s	58.4959	7.5377	Evje og Hornnes, Agder fylke	NO
+Stemelva	a	60.1951	5.6826	Bjørnafjorden, Vestland fylke	NO
+Stemelva	a	66.9652	13.9966	Gildeskål, Nordland fylke	NO
+Stemlandselva	a	67.2742	15.1582	Fauske, Nordland fylke	NO
+Stemlitjørna	s	60.7615	5.3114	Masfjorden, Vestland fylke	NO
+Stemlon	s	58.1363	7.2671	Lindesnes, Agder fylke	NO
+Stemlona	s	58.2754	7.0839	Lyngdal, Agder fylke	NO
+Stemma	a	62.8499	9.9048	Rennebu, Trøndelag fylke	NO
+Stemma	s	58.6327	5.6034	Hå, Rogaland fylke	NO
+Stemma	s	60.8122	5.2641	Masfjorden, Vestland fylke	NO
+Stemman	s	58.1730	7.5384	Lindesnes, Agder fylke	NO
+Stemmatjørn	s	58.7483	6.2521	Bjerkreim, Rogaland fylke	NO
+Stemmatjørn	s	58.7569	6.7098	Sirdal, Agder fylke	NO
+Stemmatjørna	s	58.8777	6.0129	Sandnes, Rogaland fylke	NO
+Stemmatjørna	s	59.6138	6.7402	Suldal, Rogaland fylke	NO
+Stemmavatn	s	58.9188	6.1281	Sandnes, Rogaland fylke	NO
+Stemmavatnet	s	58.4922	5.8158	Hå, Rogaland fylke	NO
+Stemmavatnet	s	59.5034	6.6708	Suldal, Rogaland fylke	NO
+Stemmavatnet	s	60.3302	5.1082	Øygarden, Vestland fylke	NO
+Stemmebekken	a	58.2104	7.0946	Lyngdal, Agder fylke	NO
+Stemmebekken	a	59.4885	5.6977	Vindafjord, Rogaland fylke	NO
+Stemmebekken	a	60.2584	5.4025	Bergen, Vestland fylke	NO
+Stemmebekken	a	60.2957	5.2460	Bergen, Vestland fylke	NO
+Stemmedalsbekken	a	58.3657	6.9543	Kvinesdal, Agder fylke	NO
+Stemmedalselva	a	62.2714	5.7610	Herøy, Møre og Romsdal	NO
+Stemmedalstjørna	s	58.5868	6.4236	Lund, Rogaland fylke	NO
+Stemmedalsvatnet	s	62.2694	5.7653	Herøy, Møre og Romsdal	NO
+Stemmegardsvatnet	s	60.3415	5.2066	Bergen, Vestland fylke	NO
+Stemmelandsdammen	s	59.8370	5.8234	Kvinnherad, Vestland fylke	NO
+Stemmelteich	s	52.4021	10.7737	Niedersachsen	DE
+Stemmen	s	58.0559	7.6611	Kristiansand, Agder fylke	NO
+Stemmen	s	58.1058	7.2887	Lindesnes, Agder fylke	NO
+Stemmen	s	58.2200	6.6035	Flekkefjord, Agder fylke	NO
+Stemmen	s	58.2240	7.9146	Kristiansand, Agder fylke	NO
+Stemmen	s	58.2521	7.6517	Kristiansand, Agder fylke	NO
+Stemmen	s	58.3933	7.6107	Lindesnes, Agder fylke	NO
+Stemmen	s	58.4124	6.7654	Flekkefjord, Agder fylke	NO
+Stemmen	s	58.4502	6.0858	Eigersund, Rogaland fylke	NO
+Stemmen	s	58.4798	6.5350	Lund, Rogaland fylke	NO
+Stemmen	s	58.4999	7.3460	Hægebostad, Agder fylke	NO
+Stemmen	s	58.7186	5.7161	Time, Rogaland fylke	NO
+Stemmen	s	58.7497	5.8617	Gjesdal, Rogaland fylke	NO
+Stemmen	s	58.9696	6.0241	Strand, Rogaland fylke	NO
+Stemmen	s	59.2028	5.3060	Karmøy, Rogaland fylke	NO
+Stemmen	s	59.4490	5.7158	Vindafjord, Rogaland fylke	NO
+Stemmen	s	59.4686	8.0420	Tokke, Telemark fylke	NO
+Stemmenålstjern	s	60.0382	10.4278	Hole, Buskerud	NO
+Stemmetjenn	s	58.4674	8.5235	Arendal, Agder fylke	NO
+Stemmetjern	s	58.4942	8.5403	Froland, Agder fylke	NO
+Stemmetjern	s	58.9067	9.1151	Drangedal, Telemark fylke	NO
+Stemmetjødn	s	58.1828	6.8710	Farsund, Agder fylke	NO
+Stemmetjødn	s	58.3052	6.5385	Flekkefjord, Agder fylke	NO
+Stemmetjødnan	s	58.2707	6.5019	Flekkefjord, Agder fylke	NO
+Stemmetjønn	s	58.5053	8.8705	Arendal, Agder fylke	NO
+Stemmetjønn	s	58.6000	8.0447	Birkenes, Agder fylke	NO
+Stemmetjønn	s	58.6416	6.5519	Sirdal, Agder fylke	NO
+Stemmetjønn	s	58.8868	8.2081	Åmli, Agder fylke	NO
+Stemmetjønn	s	59.3522	8.0187	Tokke, Telemark fylke	NO
+Stemmetjønn	s	59.4673	7.8192	Tokke, Telemark fylke	NO
+Stemmetjønn	s	59.4913	8.3727	Kviteseid, Telemark fylke	NO
+Stemmetjønn	s	59.7351	7.7234	Vinje, Telemark fylke	NO
+Stemmetjønna	s	58.1171	7.3758	Lindesnes, Agder fylke	NO
+Stemmetjørn	s	58.2057	7.7444	Kristiansand, Agder fylke	NO
+Stemmetjørn	s	58.3011	7.3868	Lyngdal, Agder fylke	NO
+Stemmetjørn	s	58.3493	7.6829	Vennesla, Agder fylke	NO
+Stemmetjørn	s	58.5013	6.5368	Lund, Rogaland fylke	NO
+Stemmetjørn	s	58.6083	5.9461	Bjerkreim, Rogaland fylke	NO
+Stemmetjørn	s	59.0632	7.9721	Fyresdal, Telemark fylke	NO
+Stemmetjørn	s	59.0844	8.2876	Fyresdal, Telemark fylke	NO
+Stemmetjørn	s	59.7393	7.6487	Vinje, Telemark fylke	NO
+Stemmetjørn	s	60.2503	5.5393	Bjørnafjorden, Vestland fylke	NO
+Stemmetjørn	s	60.6689	5.7154	Vaksdal, Vestland fylke	NO
+Stemmetjørna	s	58.1916	7.6189	Lindesnes, Agder fylke	NO
+Stemmetjørna	s	58.6109	6.4789	Eigersund, Rogaland fylke	NO
+Stemmetjørna	s	58.7353	5.8732	Gjesdal, Rogaland fylke	NO
+Stemmetjørna	s	58.9901	6.1242	Strand, Rogaland fylke	NO
+Stemmetjørna	s	59.4719	5.4997	Vindafjord, Rogaland fylke	NO
+Stemmetjørna	s	59.5268	5.3802	Sveio, Vestland fylke	NO
+Stemmetjørna	s	59.6157	5.3331	Sveio, Vestland fylke	NO
+Stemmetjørna	s	60.0191	5.7464	Kvinnherad, Vestland fylke	NO
+Stemmetjørna	s	60.0999	5.8316	Bjørnafjorden, Vestland fylke	NO
+Stemmetjørna	s	60.8407	5.5686	Masfjorden, Vestland fylke	NO
+Stemmetjørna	s	60.8866	5.4218	Masfjorden, Vestland fylke	NO
+Stemmetjørnane	s	60.5806	5.6210	Vaksdal, Vestland fylke	NO
+Stemmetjørnbekken	a	59.5165	5.5887	Vindafjord, Rogaland fylke	NO
+Stemmetjørni	s	58.4739	5.9379	Eigersund, Rogaland fylke	NO
+Stemmetjørni	s	58.5863	6.2258	Eigersund, Rogaland fylke	NO
+Stemmetjørni	s	59.1945	8.1590	Fyresdal, Telemark fylke	NO
+Stemmetjørni	s	59.3621	8.4179	Kviteseid, Telemark fylke	NO
+Stemmetjørni	s	60.5278	5.6725	Osterøy, Vestland fylke	NO
+Stemmetjørni	s	60.7061	5.5758	Alver, Vestland fylke	NO
+Stemmevann	s	58.1029	7.8063	Kristiansand, Agder fylke	NO
+Stemmevannet	s	58.2769	6.4398	Flekkefjord, Agder fylke	NO
+Stemmevatn	s	58.9285	8.5787	Nissedal, Telemark fylke	NO
+Stemmevatn	s	58.9621	6.0211	Sandnes, Rogaland fylke	NO
+Stemmevatnert	s	59.6814	5.1988	Bømlo, Vestland fylke	NO
+Stemmevatnet	s	58.1860	7.6624	Lindesnes, Agder fylke	NO
+Stemmevatnet	s	58.2460	7.0698	Lyngdal, Agder fylke	NO
+Stemmevatnet	s	58.4538	6.6994	Flekkefjord, Agder fylke	NO
+Stemmevatnet	s	58.4693	6.5592	Lund, Rogaland fylke	NO
+Stemmevatnet	s	58.5889	6.3731	Eigersund, Rogaland fylke	NO
+Stemmevatnet	s	58.6425	6.5094	Sirdal, Agder fylke	NO
+Stemmevatnet	s	59.2036	5.4040	Bokn, Rogaland fylke	NO
+Stemmevatnet	s	59.4173	5.9547	Suldal, Rogaland fylke	NO
+Stemmevatnet	s	59.5713	5.5968	Vindafjord, Rogaland fylke	NO
+Stemmevatnet	s	59.6814	5.2004	Bømlo, Vestland fylke	NO
+Stemmevatnet	s	60.0553	5.4147	Tysnes, Vestland fylke	NO
+Stemmevatnet	s	60.3405	5.7133	Samnanger, Vestland fylke	NO
+Stemmevatnet	s	60.5225	5.0208	Askøy, Vestland fylke	NO
+Stemmevatnet	s	60.5603	4.8348	Øygarden, Vestland fylke	NO
+Stemmevatnet	s	60.5699	5.1786	Alver, Vestland fylke	NO
+Stemmevatnet	s	60.7872	5.3190	Masfjorden, Vestland fylke	NO
+Stemmingsbekken	a	64.5234	13.6630	Lierne, Trøndelag fylke	NO
+Stemmningsbekken	a	64.7254	12.3968	Høylandet, Trøndelag fylke	NO
+Stemmtjørn	s	58.6981	7.7510	Bygland, Agder fylke	NO
+Stemmyrtjønn	s	58.3758	8.1936	Birkenes, Agder fylke	NO
+Stemna	s	67.3420	15.2256	Fauske, Nordland fylke	NO
+Stemningspluttan	s	64.5294	13.6682	Lierne, Trøndelag fylke	NO
+Stemningstjønna	s	64.5154	12.2108	Grong, Trøndelag fylke	NO
+Stemningstjønna	s	64.5509	12.5165	Grong, Trøndelag fylke	NO
+Stemningtjern	s	59.8471	9.5502	Flesberg, Buskerud	NO
+Stempelvatnet	s	70.2938	20.1825	Karlsøy, Troms fylke	NO
+Stempfelbach	a	48.2000	16.9667	Niederösterreich	AT
+Stempflesee	s	48.3393	10.9177	Swabia, Bayern	DE
+Stemsbekken	a	58.5053	7.6829	Evje og Hornnes, Agder fylke	NO
+Stemstjern	s	58.5697	8.8382	Arendal, Agder fylke	NO
+Stemstjønn	s	58.1777	6.8950	Lyngdal, Agder fylke	NO
+Stemsvannet	s	58.3295	6.5839	Flekkefjord, Agder fylke	NO
+Stemtjenn	s	58.3963	8.6170	Grimstad, Agder fylke	NO
+Stemtjenn	s	58.4993	8.2860	Birkenes, Agder fylke	NO
+Stemtjenn	s	58.6553	8.8199	Vegårshei, Agder fylke	NO
+Stemtjenn	s	58.7468	8.6868	Vegårshei, Agder fylke	NO
+Stemtjenn	s	58.9430	8.8237	Gjerstad, Agder fylke	NO
+Stemtjenn	s	59.8757	11.6082	Aurskog-Høland, Akershus fylke	NO
+Stemtjern	s	58.5526	8.5914	Froland, Agder fylke	NO
+Stemtjern	s	58.9570	9.1703	Drangedal, Telemark fylke	NO
+Stemtjødn	s	58.4647	6.9797	Kvinesdal, Agder fylke	NO
+Stemtjødn	s	58.5002	7.1171	Hægebostad, Agder fylke	NO
+Stemtjødn	s	58.5682	7.0300	Kvinesdal, Agder fylke	NO
+Stemtjødn	s	58.5899	6.5938	Sirdal, Agder fylke	NO
+Stemtjødn	s	58.6216	6.7465	Sirdal, Agder fylke	NO
+Stemtjødn	s	58.7600	6.8450	Sirdal, Agder fylke	NO
+Stemtjødnbekken	a	58.9197	6.9184	Sirdal, Agder fylke	NO
+Stemtjødnen	s	58.8528	6.8039	Sirdal, Agder fylke	NO
+Stemtjønn	s	58.1536	6.7233	Farsund, Agder fylke	NO
+Stemtjønn	s	58.2085	7.0538	Lyngdal, Agder fylke	NO
+Stemtjønn	s	58.2336	6.8932	Kvinesdal, Agder fylke	NO
+Stemtjønn	s	58.3088	6.7927	Kvinesdal, Agder fylke	NO
+Stemtjønn	s	58.4443	8.3986	Grimstad, Agder fylke	NO
+Stemtjønn	s	58.5900	8.5419	Froland, Agder fylke	NO
+Stemtjønn	s	58.6336	7.7123	Evje og Hornnes, Agder fylke	NO
+Stemtjønn	s	58.6582	8.7126	Åmli, Agder fylke	NO
+Stemtjønn	s	58.6984	6.7535	Sirdal, Agder fylke	NO
+Stemtjønn	s	58.8278	7.7028	Bygland, Agder fylke	NO
+Stemtjønn	s	58.8904	8.5911	Åmli, Agder fylke	NO
+Stemtjønn	s	58.8943	6.9120	Sirdal, Agder fylke	NO
+Stemtjønn	s	58.9860	8.3798	Nissedal, Telemark fylke	NO
+Stemtjønn	s	59.0589	7.5408	Valle, Agder fylke	NO
+Stemtjønn	s	59.0659	8.0819	Fyresdal, Telemark fylke	NO
+Stemtjønn	s	59.0882	8.4342	Nissedal, Telemark fylke	NO
+Stemtjønn	s	59.2758	7.5097	Valle, Agder fylke	NO
+Stemtjønn	s	59.4290	7.3655	Bykle, Agder fylke	NO
+Stemtjønn ostre	s	58.6368	7.7496	Evje og Hornnes, Agder fylke	NO
+Stemtjønna	s	58.0993	7.3463	Lindesnes, Agder fylke	NO
+Stemtjønna	s	58.1405	7.1037	Lyngdal, Agder fylke	NO
+Stemtjønna	s	58.3358	6.8997	Kvinesdal, Agder fylke	NO
+Stemtjønnane	s	58.2939	8.0589	Birkenes, Agder fylke	NO
+Stemtjønnbekken	a	58.5069	7.9902	Birkenes, Agder fylke	NO
+Stemtjønnbekken	a	58.6349	7.7478	Evje og Hornnes, Agder fylke	NO
+Stemtjønnbekken	a	59.4270	7.3674	Bykle, Agder fylke	NO
+Stemtjønnbekken	a	65.6648	13.8769	Hattfjelldal, Nordland fylke	NO
+Stemtjønni	s	59.5892	7.3080	Bykle, Agder fylke	NO
+Stemtjønnin	s	58.7005	7.4370	Åseral, Agder fylke	NO
+Stemtjørn	s	58.2317	8.3172	Lillesand, Agder fylke	NO
+Stemtjørn	s	58.2766	7.7373	Vennesla, Agder fylke	NO
+Stemtjørn	s	58.4331	7.8750	Iveland, Agder fylke	NO
+Stemtjørn	s	58.4981	6.8525	Flekkefjord, Agder fylke	NO
+Stemtjørn	s	58.5113	7.9790	Birkenes, Agder fylke	NO
+Stemtjørn	s	58.7516	8.6633	Vegårshei, Agder fylke	NO
+Stemtjørn	s	58.8203	5.9717	Sandnes, Rogaland fylke	NO
+Stemtjørn	s	58.8369	7.7261	Bygland, Agder fylke	NO
+Stemtjørn	s	58.8739	7.3491	Bygland, Agder fylke	NO
+Stemtjørn	s	58.8785	8.0802	Åmli, Agder fylke	NO
+Stemtjørn	s	58.8909	6.8348	Sirdal, Agder fylke	NO
+Stemtjørn	s	58.9222	6.9315	Sirdal, Agder fylke	NO
+Stemtjørn	s	58.9446	8.2311	Åmli, Agder fylke	NO
+Stemtjørn	s	58.9475	7.8213	Bygland, Agder fylke	NO
+Stemtjørn	s	58.9562	7.5559	Bygland, Agder fylke	NO
+Stemtjørn	s	59.0588	7.5406	Valle, Agder fylke	NO
+Stemtjørn	s	59.2989	8.3335	Kviteseid, Telemark fylke	NO
+Stemtjørn	s	59.3107	8.0737	Fyresdal, Telemark fylke	NO
+Stemtjørn	s	59.3331	7.9083	Fyresdal, Telemark fylke	NO
+Stemtjørn	s	59.4117	8.5267	Kviteseid, Telemark fylke	NO
+Stemtjørn	s	59.5569	8.2184	Tokke, Telemark fylke	NO
+Stemtjørn	s	59.6465	6.5226	Sauda, Rogaland fylke	NO
+Stemtjørn	s	59.8807	6.4553	Etne, Vestland fylke	NO
+Stemtjørn,litle	s	59.1411	8.5636	Nissedal, Telemark fylke	NO
+Stemtjørn,nedre	s	58.9217	8.3388	Nissedal, Telemark fylke	NO
+Stemtjørn,nedre	s	59.3079	8.4623	Kviteseid, Telemark fylke	NO
+Stemtjørn,store	s	58.9377	8.6678	Nissedal, Telemark fylke	NO
+Stemtjørn,øvre	s	58.9202	8.3330	Nissedal, Telemark fylke	NO
+Stemtjørn,øvre	s	59.3062	8.4538	Kviteseid, Telemark fylke	NO
+Stemtjørna	s	58.1712	6.6629	Farsund, Agder fylke	NO
+Stemtjørna	s	58.2830	8.0154	Vennesla, Agder fylke	NO
+Stemtjørna	s	58.3177	6.7640	Flekkefjord, Agder fylke	NO
+Stemtjørna	s	58.3361	7.1716	Hægebostad, Agder fylke	NO
+Stemtjørna	s	58.5269	6.7706	Sirdal, Agder fylke	NO
+Stemtjørna	s	58.8330	5.8936	Sandnes, Rogaland fylke	NO
+Stemtjørna	s	58.9519	6.1057	Sandnes, Rogaland fylke	NO
+Stemtjørna	s	59.0239	6.3160	Sandnes, Rogaland fylke	NO
+Stemtjørna	s	59.0867	5.9215	Strand, Rogaland fylke	NO
+Stemtjørna	s	59.1132	6.2691	Hjelmeland, Rogaland fylke	NO
+Stemtjørna	s	59.2284	6.3252	Hjelmeland, Rogaland fylke	NO
+Stemtjørna	s	59.2422	5.9729	Stavanger, Rogaland fylke	NO
+Stemtjørna	s	59.4060	5.4564	Tysvær, Rogaland fylke	NO
+Stemtjørna	s	65.6593	13.8665	Hattfjelldal, Nordland fylke	NO
+Stemtjørna	s	65.7956	13.3558	Vefsn, Nordland fylke	NO
+Stemtjørnane	s	59.0889	8.4365	Nissedal, Telemark fylke	NO
+Stemtjørnbekken	a	59.1503	8.5503	Nissedal, Telemark fylke	NO
+Stemtjørnene	s	58.6702	6.3036	Bjerkreim, Rogaland fylke	NO
+Stemtjørni	s	58.4491	7.2992	Hægebostad, Agder fylke	NO
+Stemtjørni	s	58.6380	7.0019	Kvinesdal, Agder fylke	NO
+Stemtjørni	s	58.6798	7.8679	Bygland, Agder fylke	NO
+Stemtjørni	s	58.7435	7.5660	Åseral, Agder fylke	NO
+Stemtjørni	s	58.7469	8.3445	Åmli, Agder fylke	NO
+Stemtjørni	s	58.8791	7.0868	Bygland, Agder fylke	NO
+Stemtjørni	s	59.3454	7.3777	Bykle, Agder fylke	NO
+Stemtjørnin	s	58.7594	7.4885	Åseral, Agder fylke	NO
+Stemtjørnin	s	58.9891	7.4832	Bygland, Agder fylke	NO
+Stemtjørnåni	a	58.7979	7.8436	Bygland, Agder fylke	NO
+Stemtjørnåni	s	59.1021	8.5479	Nissedal, Telemark fylke	NO
+Stemvann	s	58.1359	8.1535	Kristiansand, Agder fylke	NO
+Stemvann	s	58.1918	7.7108	Lindesnes, Agder fylke	NO
+Stemvann	s	58.2588	6.7215	Flekkefjord, Agder fylke	NO
+Stemvann	s	58.3245	8.2634	Birkenes, Agder fylke	NO
+Stemvann	s	58.3281	6.6304	Flekkefjord, Agder fylke	NO
+Stemvannet	s	58.1178	7.8181	Kristiansand, Agder fylke	NO
+Stemvannet	s	58.1488	7.3029	Lindesnes, Agder fylke	NO
+Stemvannet	s	58.4431	7.7368	Vennesla, Agder fylke	NO
+Stemvannsbekken	a	58.5454	6.6473	Flekkefjord, Agder fylke	NO
+Stemvantn	s	58.3248	8.4273	Grimstad, Agder fylke	NO
+Stemvassbekken	a	58.4775	8.0778	Birkenes, Agder fylke	NO
+Stemvassbekken	a	58.6668	8.4160	Åmli, Agder fylke	NO
+Stemvassbekken	a	58.9812	8.3567	Nissedal, Telemark fylke	NO
+Stemvatn	s	58.3112	7.8654	Vennesla, Agder fylke	NO
+Stemvatn	s	58.3156	6.8556	Kvinesdal, Agder fylke	NO
+Stemvatn	s	58.4926	7.6915	Evje og Hornnes, Agder fylke	NO
+Stemvatn	s	58.6737	8.4238	Åmli, Agder fylke	NO
+Stemvatn	s	58.9864	8.3508	Nissedal, Telemark fylke	NO
+Stemvatn	s	70.4078	28.2848	Tana, Finnmark fylke	NO
+Stemvatn,store	s	58.7514	8.3455	Åmli, Agder fylke	NO
+Stemvatnan	s	58.5644	6.7559	Sirdal, Agder fylke	NO
+Stemvatnet	s	58.1568	7.4446	Lindesnes, Agder fylke	NO
+Stemvatnet	s	58.4845	8.0802	Birkenes, Agder fylke	NO
+Stemvatnet	s	58.5431	6.8438	Kvinesdal, Agder fylke	NO
+Stemvatnet	s	58.5531	6.6368	Flekkefjord, Agder fylke	NO
+Stemvatnet	s	58.7067	7.6038	Åseral, Agder fylke	NO
+Stemvatnet	s	59.0134	7.5971	Bygland, Agder fylke	NO
+Stemvatnet	s	59.2816	5.4005	Karmøy, Rogaland fylke	NO
+Stemvatnet	s	59.4095	5.9732	Suldal, Rogaland fylke	NO
+Stemvatnet	s	59.5424	5.7523	Vindafjord, Rogaland fylke	NO
+Stemvatnet	s	59.5892	6.8370	Suldal, Rogaland fylke	NO
+Stemvatnet	s	59.6858	6.4782	Sauda, Rogaland fylke	NO
+Stemvatnet	s	59.8828	6.0614	Kvinnherad, Vestland fylke	NO
+Stemvatnet,heimre	s	58.6115	7.3580	Åseral, Agder fylke	NO
+Stemvatnet,nordre	s	58.6752	7.8462	Bygland, Agder fylke	NO
+Øvre Stemma	s	60.8034	5.2540	Masfjorden, Vestland fylke	NO
+Øvre Stemmen	s	59.1903	5.8323	Stavanger, Rogaland fylke	NO
+Øvre Stemmetjørni	s	60.7459	5.5966	Alver, Vestland fylke	NO
+Øvre Stemtjønn	s	58.7416	7.5727	Åseral, Agder fylke	NO
+Øvre Stemtjønn	s	58.9248	6.9380	Sirdal, Agder fylke	NO
+Øvre Stemtjørn	s	58.9904	7.4983	Bygland, Agder fylke	NO
+Stemland	o	67.2864	15.1354	Fauske, Nordland fylke	NO
+Stemmen	o	58.2484	7.8695	Vennesla, Agder fylke	NO
+Stemmild	o	54.9342	9.0376	Aabenraa Kommune, Syddanmark	DK
+Stemshaug	o	63.3267	8.7054	Aure, Møre og Romsdal	NO
+Stemsrud	o	60.5000	12.0833	Grue, Innlandet fylke	NO

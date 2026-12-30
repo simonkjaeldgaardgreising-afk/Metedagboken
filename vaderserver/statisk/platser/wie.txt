@@ -1,0 +1,277 @@
+Wien	T	48.2085	16.3721		AT	1691468	Vienna
+Wiesbaden	T	50.0860	8.2444	Hessen	DE	288850
+Wiener Neustadt	T	47.8049	16.2320	Niederösterreich	AT	50025
+Wiesloch	T	49.2950	8.6985	Baden-Württemberg	DE	27731
+Wiehl	T	50.9495	7.5506	Nordrhein-Westfalen	DE	26291
+Wierden	T	52.3592	6.5931	Overijssel	NL	25342
+Wieluń	T	51.2210	18.5696	Łódź vojvodskap	PL	21624
+Wieliczka	T	49.9874	20.0647	Lillpolens vojvodskap	PL	18677
+Wiefelstede	T	53.2556	8.1169	Niedersachsen	DE	14775
+Wiesmoor	T	53.4151	7.7364	Niedersachsen	DE	13157
+Wietmarschen	T	52.5181	7.1341	Niedersachsen	DE	10903
+Wieseck	T	50.6053	8.7024	Hessen	DE	10158
+Wielki Kack	T	54.4675	18.4881	Pomorze	PL	10012
+Wiener Neudorf	T	48.0828	16.3138	Niederösterreich	AT	9647
+Wielsbeke	T	50.9000	3.3667	Flandern	BE	8828
+Wieruszów	T	51.2949	18.1555	Łódź vojvodskap	PL	8692
+Wietze	T	52.6512	9.8454	Niedersachsen	DE	8216
+Wiernsheim	T	48.8833	8.8500	Baden-Württemberg	DE	6391
+Wieringerwerf	T	52.8508	5.0264	Nordholland	NL	6305
+Wieleń	T	52.8946	16.1714	Storpolens vojvodskap	PL	6067
+Więcbork	T	53.3538	17.4906	Kujawy-Pomorze	PL	5953
+Wiesenburg	T	52.1146	12.4553	Brandenburg	DE	5380
+Wieprz	T	49.8909	19.3569	Lillpolens vojvodskap	PL	5002
+Wieselburg	T	48.1333	15.1333	Niederösterreich	AT	4950
+Wiesentheid	T	49.7945	10.3451	Bayern	DE	4759
+Wienhausen	T	52.5802	10.1886	Niedersachsen	DE	4278
+Wietzendorf	T	52.9209	9.9772	Niedersachsen	DE	4105
+Wielopole Skrzyńskie	T	49.9456	21.6149	Nedre Karpaternas vojvodskap	PL	3982
+Wierzbica	T	51.2494	21.0826	Masoviens vojvodskap	PL	3956
+Wiesau	T	49.9082	12.1889	Bayern	DE	3916
+Wiesa	T	50.6111	13.0138	Sachsen	DE	3811
+Wiesenfelden	T	49.0407	12.5401	Bayern	DE	3596
+Wiekevorst	T	51.1080	4.7924	Flandern	BE	3589
+Wieprz	T	49.6475	19.1801	Śląsk	PL	3535
+Wierzawice	T	50.2362	22.4509	Nedre Karpaternas vojvodskap	PL	3408
+Wieliszew	T	52.4513	20.9683	Masoviens vojvodskap	PL	3373
+Wiesenbach	T	49.3614	8.8036	Baden-Württemberg	DE	3158
+Wienersdorf	T	48.0082	16.2917	Niederösterreich	AT	3054
+Wierzchosławice	T	50.0248	20.8568	Lillpolens vojvodskap	PL	3000
+Wielbark	T	53.3986	20.9463	Warmia-Mazury	PL	2943
+Wiers	T	50.5086	3.5347	Vallonien	BE	2886
+Wiesen	T	47.7378	16.3380	Burgenland	AT	2751
+Wieren	T	52.8853	10.6587	Niedersachsen	DE	2666
+Wieze	T	50.9769	4.0788	Flandern	BE	2660
+Wiesent	T	49.0167	12.3833	Bayern	DE	2561
+Wieringerwaard	T	52.8358	4.8653	Nordholland	NL	2360
+Wiedemar	T	51.4667	12.2000	Sachsen	DE	2274
+Wiehe	T	51.2659	11.4128	Thuringia	DE	2258
+Wiedlisbach	T	47.2519	7.6461	Bern	CH	2213
+Wietzen	T	52.7113	9.0764	Niedersachsen	DE	2205
+Wiesensteig	T	48.5613	9.6254	Baden-Württemberg	DE	2199
+Wiesiesdraai	T	-33.8950	19.0754	Västra Kapprovinsen	ZA	2069
+Wierzchlas	T	51.2046	18.6654	Łódź vojvodskap	PL	2000
+Wieszowa	T	50.3844	18.7592	Śląsk	PL	1860
+Wielowieś	T	50.5097	18.6161	Śląsk	PL	1811
+Wierde	T	50.4261	4.9510	Vallonien	BE	1790
+Wielichowo	T	52.1157	16.3518	Storpolens vojvodskap	PL	1736
+Wiesenthau	T	49.7133	11.1356	Bayern	DE	1711
+Wiesing	T	47.4049	11.7971	Tyrolen	AT	1683
+Wiesendangen / Wiesendangen (Dorf)	T	47.5217	8.7897	Zürich	CH	1649
+Wiesmath	T	47.6167	16.2833	Niederösterreich	AT	1548
+Wierzchowo	T	53.4601	16.0996	Västpommerns vojvodskap	PL	1541
+Wierzchucino	T	54.7880	18.0031	Pomorze	PL	1536
+Wiemersdorf	T	53.9582	9.9030	Schleswig-Holstein	DE	1520
+Wieda	T	51.6340	10.5870	Niedersachsen	DE	1501
+Wiesthal	T	50.0333	9.4333	Bayern	DE	1445
+Wielka Wieś	T	51.0711	20.9666	Święty Krzyż	PL	1425
+Wierzchosławice	T	52.8692	18.3561	Kujawy-Pomorze	PL	1400
+Wiesenau	T	52.2307	14.5911	Brandenburg	DE	1382
+Wiedergeltingen	T	48.0395	10.6741	Bayern	DE	1377
+Wielka Wieś	T	49.9363	20.8230	Lillpolens vojvodskap	PL	1311
+Wiek	T	54.6217	13.2916	Mecklenburg-Vorpommern	DE	1269
+Wierzbna	T	50.0331	22.6013	Nedre Karpaternas vojvodskap	PL	1201
+Wiednitz	T	51.3861	14.0268	Sachsen	DE	1178
+Wiederstedt	T	51.6653	11.5272	Sachsen-Anhalt	DE	1159
+Wiesen	T	50.1167	9.3667	Bayern	DE	1139
+Wielka Wieś	T	50.1569	19.8436	Lillpolens vojvodskap	PL	1127
+Wielgie	T	52.7408	19.2635	Kujawy-Pomorze	PL	1081
+Wiedensahl	T	52.3839	9.1202	Niedersachsen	DE	1061
+Większyce	T	50.3366	18.1022	Opole vojvodskap	PL	1055
+Wierzbno	T	50.9367	17.1796	Nedre Schlesiens vojvodskap	PL	1047
+Wiesviller	T	49.0810	7.1642	Grand Est	FR	1029
+Wiesenbronn	T	49.7500	10.3000	Bayern	DE	971
+Wienrode	T	51.7651	10.9728	Sachsen-Anhalt	DE	888
+Wielkie Oczy	T	50.0236	23.1641	Nedre Karpaternas vojvodskap	PL	880
+Wierzchosławice	T	50.8913	16.0920	Nedre Schlesiens vojvodskap	PL	870
+Wielgomłyny	T	51.0129	19.7641	Łódź vojvodskap	PL	850
+Wiesfleck	T	47.3846	16.1455	Burgenland	AT	829
+Wiesenthal	T	50.7000	10.1667	Thuringia	DE	796
+Wielgolas	T	52.0318	21.7324	Masoviens vojvodskap	PL	791
+Wiendorf	T	53.9465	12.1505	Mecklenburg-Vorpommern	DE	790
+Wierzchowisko	T	50.3751	19.8152	Lillpolens vojvodskap	PL	777
+Wierre-Effroy	T	50.7783	1.7372	Hauts-de-France	FR	773
+Wienerherberg	T	48.0589	16.5519	Niederösterreich	AT	763
+Wieliczki	T	53.9847	22.5617	Warmia-Mazury	PL	730
+Wieck	T	54.4094	12.5811	Mecklenburg-Vorpommern	DE	719
+Wieniawa	T	51.3617	20.7949	Masoviens vojvodskap	PL	687
+Wies	T	47.7479	7.7675	Baden-Württemberg	DE	687
+Wietrzychowice	T	50.1910	20.7650	Lillpolens vojvodskap	PL	658
+Wielka Wieś	T	51.1888	20.5916	Święty Krzyż	PL	650
+Wierzbica	T	51.0249	22.1089	Lublins vojvodskap	PL	650
+Wiesen	T	47.9479	13.7504	Oberösterreich	AT	637
+Wielgie	T	51.2419	21.4955	Masoviens vojvodskap	PL	628
+Wielki Buczek	T	51.1339	17.9657	Storpolens vojvodskap	PL	616
+Wielen	T	52.5464	6.7349	Niedersachsen	DE	612
+Wiesbaum	T	50.3406	6.6733	Rheinland-Pfalz	DE	600
+Wiesendangen / Steinegg	T	47.5279	8.7821	Zürich	CH	599
+Więckowice	T	50.1373	19.7639	Lillpolens vojvodskap	PL	592
+Wieden	T	47.8415	7.8820	Baden-Württemberg	DE	578
+Wieslet	T	47.6880	7.7980	Baden-Württemberg	DE	566
+Wielkie Walichnowy	T	53.9168	18.8525	Pomorze	PL	554
+Wierzbno	T	51.6379	17.6678	Storpolens vojvodskap	PL	554
+Wielgie	T	53.0024	19.1010	Kujawy-Pomorze	PL	532
+Wiene	T	52.2350	6.6514	Overijssel	NL	520
+Wied	T	50.6392	7.7572	Rheinland-Pfalz	DE	509
+Wiebelsheim	T	50.0833	7.6333	Rheinland-Pfalz	DE	498
+Wiesweiler	T	49.6333	7.5667	Rheinland-Pfalz	DE	484
+Wielka Nieszawka	T	52.9962	18.5097	Kujawy-Pomorze	PL	460
+Wiegendorf	T	50.9833	11.4333	Thuringia	DE	416
+Wierzbinek	T	52.4403	18.5109	Storpolens vojvodskap	PL	380
+Wies	T	46.7203	15.2719	Steiermark	AT	362
+Wierzbno	T	52.3101	21.8590	Masoviens vojvodskap	PL	358
+Wieczfnia Kościelna	T	53.1953	20.4764	Masoviens vojvodskap	PL	337
+Wierschem	T	50.2256	7.3516	Rheinland-Pfalz	DE	323
+Wiesemscheid	T	50.3333	6.8833	Rheinland-Pfalz	DE	282
+Wiersdorf	T	50.0000	6.4500	Rheinland-Pfalz	DE	209
+Wiemerstedt	T	54.2686	9.1115	Schleswig-Holstein	DE	168
+Wiershop	T	53.4423	10.4510	Schleswig-Holstein	DE	151
+Wielenbach	T	47.8740	11.1592	Bayern	DE
+Wiesbach	T	49.3333	7.4500	Rheinland-Pfalz	DE
+Wieseth	T	49.1667	10.4833	Bayern	DE
+De Wiel	a	53.2416	5.9493	Friesland	NL
+Jezioro Wieckie	s	54.0833	17.6833	Pomorze	PL
+Jezioro Wieleckie	s	53.2705	17.5668	Kujawy-Pomorze	PL
+Jezioro Wieleńskie	s	51.9462	16.1954	Storpolens vojvodskap	PL
+Jezioro Wielgie	s	52.9333	15.2833	Västpommerns vojvodskap	PL
+Jezioro Wielgie	s	52.9885	19.0940	Kujawy-Pomorze	PL
+Jezioro Wielgie	s	53.0333	19.3167	Kujawy-Pomorze	PL
+Jezioro Wielicko	s	52.2200	14.9627	Lubusz	PL
+Jezioro Wielki Staw	s	53.4686	19.3751	Warmia-Mazury	PL
+Jezioro Wielkie	s	51.9730	16.3404	Storpolens vojvodskap	PL
+Jezioro Wielkie	s	52.5833	15.8500	Storpolens vojvodskap	PL
+Jezioro Wielkie	s	52.6446	16.2614	Storpolens vojvodskap	PL
+Jezioro Wielkie	s	52.8617	19.3332	Kujawy-Pomorze	PL
+Jezioro Wielkie	s	53.2956	19.1214	Kujawy-Pomorze	PL
+Jezioro Wielkie Borzechowskie	s	53.8909	18.3863	Pomorze	PL
+Jezioro Wielkie Brodno	s	54.2773	18.1088	Pomorze	PL
+Jezioro Wielkie Dąbrowskie	s	53.4389	20.0520	Warmia-Mazury	PL
+Jezioro Wielkie Partęczyny	s	53.3947	19.4071	Warmia-Mazury	PL
+Jezioro Wierzbiczańskie	s	52.5286	17.7352	Storpolens vojvodskap	PL
+Jezioro Wierzchucice	s	53.4667	15.5833	Västpommerns vojvodskap	PL
+Jezioro Wierzchucinieckie Duże	s	53.2581	17.7691	Kujawy-Pomorze	PL
+Jezioro Wierzchucinieckie Małe	s	53.2833	17.8000	Kujawy-Pomorze	PL
+The Wiers	s	52.6731	1.5059	Norfolk, England	GB
+Wiebach	a	50.9374	6.6435	Nordrhein-Westfalen	DE
+Wiebach	a	51.1802	7.3350	Nordrhein-Westfalen	DE
+Wiebeck	a	51.6380	11.3473	Sachsen-Anhalt	DE
+Wiebelsbach	a	49.0235	8.2412	Rheinland-Pfalz	DE
+Wiecanowskie Jezioro	s	52.6871	17.9306	Kujawy-Pomorze	PL
+Wieczno	s	53.2672	18.7952	Kujawy-Pomorze	PL
+Wied	a	50.4411	7.4436	Rheinland-Pfalz	DE
+Wieda	a	51.5509	10.7405		DE
+Wiedabach	a	50.7533	11.5068	Thuringia	DE
+Wiedau	a	53.1072	9.3902	Niedersachsen	DE
+Wiedenbach	a	47.7986	7.9079	Baden-Württemberg	DE
+Wiedenhausener Bach	a	52.7765	9.5543	Niedersachsen	DE
+Wiedensee	s	51.6167	10.3500	Niedersachsen	DE
+Wiedesee	s	52.8029	9.1659	Niedersachsen	DE
+Wiedeybach	a	51.4259	8.3490	Nordrhein-Westfalen	DE
+Wiegboldsburer Riede	a	53.4488	7.2926	Niedersachsen	DE
+Wiehe	a	52.5723	10.3265	Niedersachsen	DE
+Wiehebek	a	54.6905	9.2179	Schleswig-Holstein	DE
+Wiehegraben	a	52.8263	9.3435	Niedersachsen	DE
+Wieheteich	s	52.6506	9.1936	Niedersachsen	DE
+Wiehl	a	50.9855	7.4813	Nordrhein-Westfalen	DE
+Wiehltalsperre	s	50.9409	7.6869	Nordrhein-Westfalen	DE
+Wiehof	a	51.2144	9.2778	Hessen	DE
+Wiejski	a	50.2833	23.0333	Nedre Karpaternas vojvodskap	PL
+Wiejskie Jezioro	s	54.0202	17.2836	Pomorze	PL
+Wieker Bodden	s	54.6183	13.2602	Mecklenburg-Vorpommern	DE
+Wiel	a	52.2424	5.4321	Gelderland	NL
+Wiel aan de Drenkhoos	s	51.5826	4.3515	Noord-Brabant	NL
+Wielatowo	s	53.8002	16.6112	Västpommerns vojvodskap	PL
+Wielenbach	a	47.8484	10.9264	Bayern	DE
+Wielener See	s	54.1950	10.3254	Schleswig-Holstein	DE
+Wielewskie Jezioro	s	53.9236	17.8390	Pomorze	PL
+Wielgie Jezioro	s	52.9804	15.7766	Lubusz	PL
+Wielimie	s	53.7563	16.7466	Västpommerns vojvodskap	PL
+Wielingerbach	a	47.1833	12.7333	Salzburg	AT
+Wielingsbach	a	48.9000	15.0333	Niederösterreich	AT
+Wielki Staw Polski	s	49.2167	20.0500	Lillpolens vojvodskap	PL
+Wielki Zalew	s	53.7667	14.4167	Västpommerns vojvodskap	PL
+Wielki potok	a	50.2333	17.7333		CZ
+Wielkie Jezioro	s	52.3969	15.8583	Lillpolens vojvodskap	PL
+Wielopólka	a	50.1267	21.4754		PL
+Wieltsee	s	53.0100	8.9010	Niedersachsen	DE
+Wielvaart	a	52.8602	5.4380	Friesland	NL
+Wiembecke	a	51.9088	8.8791	Nordrhein-Westfalen	DE
+Wiemeke	a	51.6110	8.2524	Nordrhein-Westfalen	DE
+Wiemerbeek	a	50.9667	5.7167	Provincie Limburg, Flandern	BE
+Wiemersdorfer Au	a	53.9906	9.8254	Schleswig-Holstein	DE
+Wien	a	48.2088	16.3841		AT
+Wienbach	a	51.6782	6.9661	Nordrhein-Westfalen	DE
+Wienbeck	a	53.2167	8.8167	Niedersachsen	DE
+Wiendieksbach	a	54.1576	10.9694	Schleswig-Holstein	DE
+Wiener Neustädter Kanal	a	48.0833	16.3333	Niederösterreich	AT
+Wienerwaldsee	s	48.1811	16.1179	Niederösterreich	AT
+Wienhäuser Mühlenkanal	a	52.5843	10.1652	Niedersachsen	DE
+Wieninger Bach	a	51.8894	7.8269	Nordrhein-Westfalen	DE
+Wieningsbach	a	48.8153	15.4347	Niederösterreich	AT
+Wiepgraben	a	52.2459	11.6043	Sachsen-Anhalt	DE
+Wiepker Bach	a	52.6172	11.3909	Sachsen-Anhalt	DE
+Wieprz	a	51.5460	21.8359		PL
+Wieprza	a	54.4403	16.3777	Powiat sławieński, Västpommerns vojvodskap	PL
+Wieprzówka	a	49.9500	19.4667	Lillpolens vojvodskap	PL
+Wier Brook	a	52.7920	-2.9877	Shropshire, England	GB
+Wiera	a	50.9147	9.1811	Hessen	DE
+Wiera	a	50.9647	12.5906		DE
+Wierau	a	52.2528	8.2133	Niedersachsen	DE
+Wierbek	a	54.2182	9.1685	Schleswig-Holstein	DE
+Wiercica	a	50.9697	19.4526	Łódź vojvodskap	PL
+Wierdensche Aa	a	52.3395	6.5965	Overijssel	NL
+Wieringerwerfvaart	a	52.8275	5.0083	Nordholland	NL
+Wiertocht	a	52.4672	5.6224	Flevoland	NL
+Wierumer Opfeart	a	53.3889	6.0208	Friesland	NL
+Wierzbiak	a	51.2437	16.2429	Nedre Schlesiens vojvodskap	PL
+Wierzbica	a	52.6093	19.5589	Masoviens vojvodskap	PL
+Wierzchowo	s	53.8628	16.6634	Västpommerns vojvodskap	PL
+Wierzyca	a	53.8326	18.8364	Pomorze	PL
+Wierzyca	a	53.9682	18.5300	Pomorze	PL
+Wierzyca	a	54.0605	18.0307	Pomorze	PL
+Wies Bach	a	49.2889	7.4393	Rheinland-Pfalz	DE
+Wies Bach	a	49.9037	7.9135	Rheinland-Pfalz	DE
+Wiesau	a	49.8802	12.2487	Bayern	DE
+Wiesaz	a	48.4709	9.0640	Baden-Württemberg	DE
+Wiesbach	a	47.1500	12.8000	Salzburg	AT
+Wiesbach	a	48.0070	10.8737	Bayern	DE
+Wiesbach	a	48.3800	12.5434	Bayern	DE
+Wiesbach	a	49.7661	10.2895	Bayern	DE
+Wiesbach	a	50.2912	7.1244	Rheinland-Pfalz	DE
+Wiesbach	a	50.3036	6.6356	Rheinland-Pfalz	DE
+Wiesbach	a	50.3563	8.5917	Hessen	DE
+Wiesbach	a	50.4037	8.3931	Hessen	DE
+Wiesbachrinne	a	47.2167	12.3500	Salzburg	AT
+Wieschbach	a	49.2040	7.0614	Saarland	DE
+Wiescher Bach	a	51.6510	7.7757	Nordrhein-Westfalen	DE
+Wiese	a	47.5823	7.5889		DE
+Wieseck	a	50.5834	8.6623	Hessen	DE
+Wiesedertief	a	53.4795	7.8468	Niedersachsen	DE
+Wieselbach	a	48.0489	8.4315	Baden-Württemberg	DE
+Wiesenbach	a	48.0500	15.6500	Niederösterreich	AT
+Wiesenbach	a	48.1142	10.2563	Bayern	DE
+Wiesenbach	a	48.4167	16.3167	Niederösterreich	AT
+Wiesenbach	a	51.8119	12.8481	Sachsen-Anhalt	DE
+Wiesenbach	a	52.5122	9.7878	Niedersachsen	DE
+Wiesengraben	a	48.4500	15.9167	Niederösterreich	AT
+Wiesengraben	a	52.4922	11.0648	Sachsen-Anhalt	DE
+Wiesenlaake	a	52.6926	12.3995	Brandenburg	DE
+Wiesensee	s	47.5000	12.6167	Tyrolen	AT
+Wiesensee	s	49.5977	8.6347	Karlsruhe Region, Baden-Württemberg	DE
+Wiesensee	s	50.5897	7.9941	Rheinland-Pfalz	DE
+Wiesent	a	48.9878	12.4383	Bayern	DE
+Wiesent	a	49.7137	11.0580	Upper Franconia, Bayern	DE
+Wiesenteich	s	51.5000	14.1833	Sachsen	DE
+Wiesenthalbach	a	50.7511	10.1572	Thuringia	DE
+Wieseth	a	49.1698	10.6485	Bayern	DE
+Wieslauf	a	48.8176	9.5472	Baden-Württemberg	DE
+Wiestalstausee	s	47.7500	13.1667	Salzburg	AT
+Wieste	a	53.1005	9.1479	Niedersachsen	DE
+Wietcisa	a	54.0424	18.4117	Pomorze	PL
+Wiete	a	52.6093	8.7556	Niedersachsen	DE
+Wietersheimer Teich	s	52.3197	9.0071	Niedersachsen	DE
+Wietze	a	52.6648	9.8061	Niedersachsen	DE
+Wietze	a	52.8727	10.1137	Niedersachsen	DE
+Wietzegraben	a	52.4093	9.8284	Niedersachsen	DE
+Więcborskie Jezioro	s	53.3456	17.5134	Kujawy-Pomorze	PL
+Wien	o	59.7561	18.8003	Frötuna, Norrtälje kommun	SE

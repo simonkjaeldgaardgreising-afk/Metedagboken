@@ -1,0 +1,223 @@
+San Luis Potosí	T	22.1523	-100.9714		MX	722772
+San Lorenzo	T	-25.3397	-57.5088	Central	PY	227876
+San Luis Río Colorado	T	32.4555	-114.7704	Sonora	MX	176685
+San Luis	T	-33.2914	-66.3247		AR	169947
+San Leandro	T	37.7249	-122.1561	Kalifornien	US	90712
+San Leonardo	T	15.3630	120.9639	Centrala Luzon	PH	69180
+San Luis	T	20.1881	-75.8503	Provincia de Santiago de Cuba	CU	67293
+San Luis de la Paz	T	21.2984	-100.5148	Guanajuato	MX	49914
+San Lorenzo	T	40.8569	14.2648	Kampanien	IT	48078
+San Lorenzo	T	-28.1344	-58.7668	Corrientes	AR	47626
+San Luis Obispo	T	35.2828	-120.6596	Kalifornien	US	47339
+San Luis	T	15.0401	120.7883	Centrala Luzon	PH	33467
+San Lorenzo	T	-24.7362	-65.4873	Salta	AR	31589
+San Luis	T	32.4870	-114.7822	Arizona	US	31520
+San Luis de Sincé	T	9.2439	-75.1467	Sucre	CO	30768
+San Luis Jilotepeque	T	14.6472	-89.7246	Jalapa	GT	24679
+San Luis	T	15.1269	-88.4393	Santa Bárbara Department	HN	24606
+San Lorenzo	T	37.6741	-122.1332	Kalifornien	US	23452
+San Lorenzo Acopilco	T	19.3300	-99.3272	Mexico City	MX	23037
+San Lazzaro	T	44.4705	11.4085	Emilia-Romagna	IT	22350
+San Lorenzo	T	13.4242	-87.4472	Departamento de Valle	HN	22289
+San Lucas Sacatepéquez	T	14.6107	-90.6568	Departamento de Sacatepéquez	GT	20723
+San Lorenzo de Esmeraldas	T	1.2863	-78.8351	Esmeraldas	EC	20209
+San Lorenzo de El Escorial	T	40.5914	-4.1474	regionen Madrid	ES	17889
+San Lorenzo	T	1.5029	-77.2154	Nariño	CO	16653
+San Luis del Palmar	T	-27.5077	-58.5562	Corrientes	AR	15347
+San Lucas Tolimán	T	14.5947	-91.1466	Departamento de Sololá	GT	14545
+San Leone Mosè	T	37.2650	13.5843	Sicilien	IT	13332
+San Lorenzo	T	-4.8167	-76.6000	Loreto	PE	10500
+San Lucas ( Pueblo Nuevo de Colan)	T	-4.9087	-81.0569	Piura	PE	9874
+San Lorenzo	T	18.1894	-65.9610		PR	9373
+San Luis	T	-12.0767	-76.9943	Lima	PE	8862
+San Lorenzo	T	12.3783	-85.6665	Boaco	NI	8694
+San Luis	T	32.4317	-116.9536	Baja California	MX	8571
+San Lucas el Grande	T	19.3058	-98.4783	Puebla	MX	8546
+San Lorenzo	T	10.2230	-63.9245	Sucre	VE	8343
+San Luis Acatlán	T	16.8088	-98.7338	Guerrero	MX	8276
+San Luis	T	28.4333	-113.7500	Baja California	MX	7872
+San Lorenzo Tlacotepec	T	19.8125	-99.9122	Mexiko	MX	7566
+San Lorenzo Chiautzingo	T	19.2043	-98.4675	Puebla	MX	7477
+San Lorenzo Cacaotepec	T	17.1277	-96.8024	Oaxaca	MX	7351
+San Luis	T	8.4781	125.7439	Caraga	PH	7109
+San Luis	T	16.1989	-89.4403	Petén	GT	6776
+San Luis	T	22.2783	-83.7609	Pinar del Río	CU	6690
+San Luis	T	8.4833	125.0000	Norra Mindanao	PH	6357
+San Lucas Ojitlán	T	18.0577	-96.3983	Oaxaca	MX	6289
+San Luis Apizaquito	T	19.4252	-98.1171	Tlaxcala	MX	6099
+San Lorenzo Oyamel	T	19.4307	-99.5758	Mexiko	MX	5753
+San Luis Tecuautitlán	T	19.7654	-98.8869	Mexiko	MX	5694
+San Lorenzo Tlalmimilolpan	T	19.6682	-98.8735	Mexiko	MX	5386
+San Luis de La Loma	T	17.2712	-100.8921	Guerrero	MX	5085	San Luis de la Loma
+San Lorenzo Axocomanitla	T	19.2239	-98.2486	Tlaxcala	MX	5007
+San Leon	T	29.4833	-94.9222	Texas	US	4970
+San Luis Tehuiloyocan	T	19.0392	-98.3375	Puebla	MX	4878
+San Lucas	T	16.6117	-92.7181	Chiapas	MX	4716
+San Luis San Pedro	T	17.2659	-100.8800	Guerrero	MX	4236
+San Lucido	T	39.3101	16.0532	Kalabrien	IT	4194
+San Luis	T	4.1326	-75.0950	Tolima	CO	4184
+San Lorenzo	T	19.5269	-102.1098	Michoacán de Ocampo	MX	3971
+San Lucas Totolmaloya	T	20.1633	-99.8972	Mexiko	MX	3770
+San Luca	T	38.1467	16.0663	Kalabrien	IT	3699
+San Luis Ayucan	T	19.4958	-99.3633	Mexiko	MX	3693
+San Lorenzo Tlacoyucan	T	19.1761	-99.0322	Mexico City	MX	3676
+San Lucas Amalinalco	T	19.2701	-98.8649	Mexiko	MX	3626
+San Luis Soyatlán	T	20.1969	-103.3061	Jalisco	MX	3512
+San Lorenzo Toxico	T	19.5092	-99.7628	Mexiko	MX	3302
+San Lorenzo Malacota	T	19.6498	-99.6135	Mexiko	MX	3255
+San Lorenzo Cuauhtenco	T	19.1954	-99.6315	Mexiko	MX	3220
+San Lucas	T	18.5911	-100.7847	Michoacán de Ocampo	MX	3085
+San Lucas Pío	T	19.7936	-100.9247	Michoacán de Ocampo	MX	3056
+San Lucas Ocotepec	T	19.6783	-99.9719	Mexiko	MX	3043
+San Lucas Camotlán	T	16.9447	-95.7138	Oaxaca	MX	2834
+San Lorenzo Tlalmimilolpan	T	19.2204	-98.8050	Mexiko	MX	2725
+San Lucas Tecopilco	T	19.4863	-98.2561	Tlaxcala	MX	2642
+San Luis de Gaceno	T	4.8205	-73.1685	Boyacá	CO	2579
+San Lorenzo Queréndaro	T	19.6675	-100.4886	Michoacán de Ocampo	MX	2537
+San Lucas Evangelista	T	20.4079	-103.3622	Jalisco	MX	2505
+San Lorenzo	T	15.4862	119.9622	Centrala Luzon	PH	2498
+San Lucas Atzala	T	19.1038	-98.4820	Puebla	MX	2483
+San Lorenzo del Vallo	T	39.6674	16.2987	Kalabrien	IT	2386
+San Luis Ajajalpan	T	18.9362	-97.9339	Puebla	MX	2380
+San Leonardo de Yagüe	T	41.8303	-3.0688	Kastilien-Leon	ES	2354
+San Lorenzo in Campo	T	43.6015	12.9440	The Marches	IT	2311
+San Lucas Huitzilhuacán	T	19.5870	-98.8830	Mexiko	MX	2311
+San Lorenzo Sayula	T	19.9890	-98.2972	Hidalgo	MX	2300
+San Liberale	T	45.5478	12.3414	Veneto	IT	2298
+San Lucas	T	13.7062	123.2032	Bikolregionen	PH	2267
+San Lucas Tlacochcalco	T	19.3426	-98.1464	Tlaxcala	MX	2257
+San Luis	T	7.4414	126.5511	Davaoregionen	PH	2180
+San Lorenzo	T	18.1323	120.6305	Ilocosregionen	PH	2177
+San Luis	T	16.9645	121.8278	Cagayandalen	PH	2176
+San Lorenzo	T	14.4861	-91.5126	Suchitepeque	GT	2165
+San Luis Taxhimay	T	19.8397	-99.3986	Mexiko	MX	2145
+San Lorenzo Huehuetitlán	T	19.1342	-99.4822	Mexiko	MX	2100
+San Lorenzo	T	16.3943	-97.8742	Oaxaca	MX	2079
+San Luis de Palenque	T	5.4214	-71.7317	Casanare	CO	2032
+San Lorenzo Nenamicoyan	T	20.1379	-99.6367	Mexiko	MX	2008
+San Luis	T	14.7493	-87.4085	Departamento de Comayagua	HN	1967
+San Lorenzo Tlaxipehuala	T	20.1303	-97.9736	Puebla	MX	1966
+San Lorenzo Nuovo	T	42.6863	11.9072	Lazio	IT	1921
+San Lorenzo Maggiore	T	41.2488	14.6244	Kampanien	IT	1834
+San Luis Coyotzingo	T	19.1982	-98.4372	Puebla	MX	1822
+San Lorenzo Achiotepec	T	20.5979	-98.0688	Hidalgo	MX	1746
+San Lucas Quiaviní	T	16.8952	-96.4686	Oaxaca	MX	1745
+San Leonardo in Passiria	T	46.8128	11.2458	Sydtyrolen	IT	1671
+San Lorenzo Joya de Rodríguez	T	19.0544	-97.8533	Puebla	MX	1618
+San Leucio del Sannio-Cavuoti	T	41.0744	14.7574	Kampanien	IT	1606
+San Lorenzo	T	19.9892	-101.6458	Michoacán de Ocampo	MX	1598
+San Lorenzo	T	25.7229	-103.1527	Coahuila	MX	1593
+San Luis del Cordero	T	25.4169	-104.2784	Durango	MX	1584
+San Luis Anáhuac (Toriles)	T	19.7968	-99.4003	Mexiko	MX	1554
+San Lucas	T	18.9781	-99.6606	Mexiko	MX	1551
+San Lorenzo Isontino	T	45.9302	13.5252	Friuli Venezia Giulia	IT	1546
+San Lucas del Pulque	T	19.1014	-100.0281	Mexiko	MX	1535
+San Lorenzo Albarradas	T	16.9073	-96.2594	Oaxaca	MX	1512
+San Lucas el Viejo	T	18.6772	-97.7182	Puebla	MX	1494
+San Lucas Texcaltitlán	T	19.2983	-100.1699	Mexiko	MX	1430
+San Luis Boro	T	19.8132	-99.8558	Mexiko	MX	1415
+San Lucas	T	20.2933	-100.5531	Guanajuato	MX	1396
+San Lorenzo di Rovetta	T	45.8797	9.9754	Lombardiet	IT	1381
+San Lorenzo Vista Hermosa	T	17.9589	-98.0685	Oaxaca	MX	1367
+San Lucas Huarirapeo (La Mesa de San Lucas)	T	19.6786	-100.6239	Michoacán de Ocampo	MX	1346
+San Lorenzo al Mare	T	43.8538	7.9641	Ligurien	IT	1321
+San Lorenzo de la Parrilla	T	39.8513	-2.3608	Kastilien-La Mancha	ES	1313
+San Lucas	T	13.7333	-86.9500	El Paraiso	HN	1307
+San Lorenzo di Sebato	T	46.7851	11.9081	Sydtyrolen	IT	1221
+San Lazaro	T	18.0385	-88.6632	Orange Walk	BZ	1210
+San Lorenzo	T	17.5831	-95.7772	Oaxaca	MX	1191
+San Luis de Lozada	T	21.5025	-104.7052	Nayarit	MX	1187
+San Lorenzo	T	20.4674	-100.7202	Guanajuato	MX	1173
+San Lorenzo Itzícuaro	T	19.6767	-101.2810	Michoacán de Ocampo	MX	1143
+San Luis de Planes	T	14.9760	-88.1251	Santa Bárbara Department	HN	1111
+San Lorenzo in Dorsino	T	46.0766	10.9085	Sydtyrolen	IT	1109
+San Luis del Agua Caliente	T	20.3822	-102.8240	Jalisco	MX	1106
+San Lucas	T	19.2589	-99.9980	Mexiko	MX	1098
+San Lorenzo	T	20.3505	-97.9363	Puebla	MX	1095
+San Lorenzo	T	18.2719	-100.6114	Guerrero	MX	1089
+San Lorenzo	T	40.7540	14.5897	Kampanien	IT	1077
+San Lorenzo Tenochtitlán	T	17.7550	-94.7603	Veracruz	MX	1037
+San Lorenzo	T	8.3094	-82.1026	Chiriquí	PA	1025
+San Lorenzo Sóltepec	T	19.6042	-98.3136	Tlaxcala	MX	1019
+San Luis de Letras	T	22.1371	-102.2956	Aguascalientes	MX	1018
+San Luqueño	T	16.0128	-93.8458	Chiapas	MX	1016
+San Lorenzo Xaltelulco	T	19.3407	-98.1059	Tlaxcala	MX	1012
+San Leoncio Jamaya	T	20.3127	-97.5790	Veracruz	MX	1010
+San Lorenzo	T	20.3356	-97.3198	Veracruz	MX	952
+San Luis de Shuaro	T	-10.8881	-75.2874	Junín	PE	948
+San Lorenzo	T	15.0309	-91.7353	Departamento de San Marcos	GT	945
+San Lucas	T	13.4138	-86.6111	Madriz	NI	910
+San Luis de Custique	T	21.9779	-102.8696	Zacatecas	MX	909
+San Lorenzo in Noceto	T	44.1613	12.0063	Emilia-Romagna	IT	893
+San Lázaro Etla	T	17.2158	-96.8253	Oaxaca	MX	883
+San Luis el Alto	T	19.3014	-99.9241	Mexiko	MX	874
+San Lorenzo	T	20.0275	-100.4857	Guanajuato	MX	872
+San Luis del Jánamo (El Morado)	T	20.5892	-101.4539	Guanajuato	MX	812
+San Lucas Tepango	T	19.6467	-98.8607	Mexiko	MX	811
+San Lorenzo	T	29.8142	-107.0761	Chihuahua	MX	806
+San Lorenzo	T	21.9404	-105.0795	Nayarit	MX	802
+San Lucas Teacalco	T	19.9806	-99.3606	Hidalgo	MX	788
+San Luis Gonzaga	T	22.0687	-101.2929	San Luis Potosí	MX	788
+San Luis Morelia	T	17.7034	-98.2142	Oaxaca	MX	787
+San Lorenzo Viejo	T	25.9526	-109.3014	Sinaloa	MX	786
+San Lucas	T	24.1912	-103.1008	Zacatecas	MX	782
+San Luis Rey	T	20.5700	-100.7868	Guanajuato	MX	782
+San Lorenzo Cuaunecuiltitla	T	18.2065	-96.9129	Oaxaca	MX	771
+San Lorenzello	T	41.2760	14.5417	Kampanien	IT	759
+San Leonardo di Cutro	T	38.9521	16.9813	Kalabrien	IT	751
+San Luis Amatlán	T	16.3895	-96.4970	Oaxaca	MX	742
+San Leonardo	T	46.0978	12.6822	Friuli Venezia Giulia	IT	737
+San Lucas	T	18.3560	-97.6215	Puebla	MX	735
+San Lupo	T	41.2615	14.6353	Kampanien	IT	709
+San Lázaro	T	-22.1074	-57.9622	Concepción	PY	708
+San Lorenzo Pápalo	T	17.8847	-96.8798	Oaxaca	MX	706
+San Lorenzo	T	-5.5397	-78.8228	Cajamarca	PE	700
+San Lorenzo	T	22.5591	-100.6475	San Luis Potosí	MX	698
+San Lorenzo Octeyuco	T	19.9610	-99.6008	Mexiko	MX	685
+San Leonel	T	21.3502	-104.7022	Nayarit	MX	666
+San Luis Potosí	T	16.6036	-91.6460	Chiapas	MX	642
+San Lucas	T	19.7122	-99.4550	Mexiko	MX	622
+San Lorenzo Bellizzi	T	39.8887	16.3303	Kalabrien	IT	618
+San Luis	T	37.2009	-105.4239	Colorado	US	618
+San Lucas	T	20.9117	-100.9358	Guanajuato	MX	608
+San Liberato	T	42.4809	12.4414	Umbrien	IT	590
+San Lorenzo	T	45.9992	12.9977	Friuli Venezia Giulia	IT	572
+San Luis (Guadalupe)	T	16.9356	-91.6306	Chiapas	MX	556
+San Leopoldo	T	18.3822	-95.3149	Veracruz	MX	542
+San Leanna	T	30.1458	-97.8181	Texas	US	536
+San Lawrenz	T	36.0554	14.2039		MT	530
+San Lucas Tlanichico	T	16.9717	-96.8079	Oaxaca	MX	530
+San Lorenzo	T	21.9061	-100.8681	San Luis Potosí	MX	521
+San Lorenzo	T	44.3494	7.5921	Piedmont	IT	516
+San Lorenzo Victoria	T	17.6686	-98.1198	Oaxaca	MX	506
+San Lorenzo el Chico	T	20.2567	-99.7705	Hidalgo	MX	505
+San Lorenzo	T	28.1540	-106.4768	Chihuahua	MX	441
+San Lucas Zoquiápam	T	18.1364	-96.9051	Oaxaca	MX	380
+San Lorenzo	T	44.1730	8.2442	Ligurien	IT	366
+San Lorenzo	T	38.0110	15.8344	Kalabrien	IT	281
+San Lorenzo de Calatrava	T	38.4768	-3.8260	Kastilien-La Mancha	ES	277
+San Lorenzo	T	-11.4544	-69.3221	Madre de Dios	PE	263
+San Leo	T	43.8964	12.3446	Emilia-Romagna	IT	204
+San Llorente	T	41.6863	-4.0660	Kastilien-Leon	ES	170
+San Leonardo	T	45.8237	7.1814	Aostadalen	IT	157
+San Leonardo	T	46.1191	13.5308	Friuli Venezia Giulia	IT	113
+San Lorenzo	T	46.1272	8.2006	Piedmont	IT	85
+San Lorenzo de Tormes	T	40.3698	-5.4885	Kastilien-Leon	ES	58
+San Lorenzo	T	-1.6761	-78.9972	Bolívar	EC
+San Lorenzo	T	-11.8468	-75.3815	Junín	PE
+San Lorenzo	T	-32.7434	-60.7361	Santa Fe	AR
+San Lorenzo Texmelúcan	T	16.5851	-97.1989	Oaxaca	MX
+San Lorenzo de Huachupama	T	-11.7179	-76.5854	Lima	PE
+San Lorenzo de Quinti	T	-12.1451	-76.2126	Lima	PE
+San Lucas	T	-3.7372	-79.2631	Loja	EC
+San Luis	T	-1.7094	-78.6453	Chimborazo	EC
+San Luis	T	-9.0833	-77.3500	Ancash	PE
+San Luis	T	11.1203	-69.6840	Falcón	VE
+San Luis	T	13.8547	120.9165	Calabarzon	PH
+San Luis	T	15.7208	121.5205	Centrala Luzon	PH
+San Luis	T	6.0434	-74.9937	Antioquia	CO
+San Luis Grande	T	-7.1573	-78.8679	Cajamarca	PE
+San Luis de Lucma	T	-6.2942	-78.6036	Cajamarca	PE
+San Luis de Pambil	T	-1.2340	-79.2398	Bolívar	EC
+Rio San Leo	a	41.6667	14.2000	Molise	IT
+Rio San Luzio	a	41.6000	13.5167	Lazio	IT

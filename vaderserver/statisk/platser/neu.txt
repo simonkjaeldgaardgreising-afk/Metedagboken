@@ -1,0 +1,615 @@
+Neuquén	T	-38.9508	-68.0592		AR	231198
+Neue Neustadt	T	52.1500	11.6333	Sachsen-Anhalt	DE	226851
+Neukölln	T	52.4772	13.4313	State of Berlin	DE	164636
+Neuss	T	51.1981	6.6850	Nordrhein-Westfalen	DE	152457
+Neumünster	T	54.0740	9.9846	Schleswig-Holstein	DE	80196
+Neubrandenburg	T	53.5573	13.2610	Mecklenburg-Vorpommern	DE	68082
+Neuwied	T	50.4336	7.4706	Rheinland-Pfalz	DE	66805
+Neuilly-sur-Seine	T	48.8846	2.2696	Île-de-France	FR	61300
+Neu-Hohenschönhausen	T	52.5668	13.5125	State of Berlin	DE	56921
+Neustadt an der Weinstraße	T	49.3501	8.1389	Rheinland-Pfalz	DE	53984
+Neu-Ulm	T	48.3928	10.0111	Bayern	DE	51389
+Neubrück	T	51.1343	6.6386	Nordrhein-Westfalen	DE	51109
+Neunkirchen	T	49.3445	7.1805	Saarland	DE	49843
+Neustadt am Rübenberge	T	52.5046	9.4587	Niedersachsen	DE	44668
+Neumarkt in der Oberpfalz	T	49.2803	11.4628	Bayern	DE	39557
+Neustadt/Süd	T	50.9251	6.9476	Nordrhein-Westfalen	DE	37939
+Neufchâtel-Est–Lebourgneuf	T	46.8544	-71.3419	Quebec	CA	37540
+Neu-Isenburg	T	50.0483	8.6941	Hessen	DE	35293
+Neuilly-sur-Marne	T	48.8537	2.5490	Île-de-France	FR	34465
+Neuchâtel	T	46.9918	6.9310		CH	33475
+Neugraben-Fischbek	T	53.4658	9.8434	Hamburg	DE	32054
+Neuruppin	T	52.9282	12.8031	Brandenburg	DE	31901
+Neubau	T	48.2017	16.3471	Wien	AT	31521
+Neuburg an der Donau	T	48.7322	11.1871	Bayern	DE	28370
+Neustadt/Nord	T	50.9490	6.9479	Nordrhein-Westfalen	DE	28146
+Neukirchen-Vluyn	T	51.4466	6.5519	Nordrhein-Westfalen	DE	28110
+Neuehrenfeld	T	50.9575	6.9361	Nordrhein-Westfalen	DE	23621
+Neusäß	T	48.3925	10.8333	Bayern	DE	22904
+Neustrelitz	T	53.3602	13.0726	Mecklenburg-Vorpommern	DE	22291
+Neu Wulmstorf	T	53.4663	9.7921	Niedersachsen	DE	20150
+Neuilly-Plaisance	T	48.8634	2.5060	Île-de-France	FR	18725
+Neufahrn bei Freising	T	48.3159	11.6632	Bayern	DE	18255
+Neuenhagen	T	52.5299	13.6891	Brandenburg	DE	16170
+Neustadt in Holstein	T	54.1071	10.8145	Schleswig-Holstein	DE	15930
+Neu-Anspach	T	50.3167	8.5000	Hessen	DE	15276
+Neustadt bei Coburg	T	50.3297	11.1206	Bayern	DE	14824
+Neustadt an der Donau	T	48.8070	11.7695	Bayern	DE	14778
+Neunkirchen	T	50.8000	8.0000	Nordrhein-Westfalen	DE	14225
+Neuenkirchen	T	52.2447	7.3718	Nordrhein-Westfalen	DE	13953
+Neu Buch	T	52.6257	13.5154	State of Berlin	DE	12918
+Neubiberg	T	48.0771	11.6581	Bayern	DE	12717
+Neustadt	T	53.5520	9.9856	Hamburg	DE	12689
+Neutraubling	T	48.9874	12.2010	Bayern	DE	12620
+Neuenrade	T	51.2828	7.7825	Nordrhein-Westfalen	DE	12602
+Neustadt an der Aisch	T	49.5795	10.6113	Bayern	DE	12448
+Neustadt in Sachsen	T	51.0284	14.2179	Sachsen	DE	11810
+Neuenburg am Rhein	T	47.8143	7.5601	Baden-Württemberg	DE	11682
+Neunkirchen	T	47.7210	16.0811	Niederösterreich	AT	11549
+Neuhausen auf den Fildern	T	48.6833	9.2833	Baden-Württemberg	DE	11462
+Neuhof	T	50.4531	9.6175	Hessen	DE	11422
+Neuenhaus	T	52.4973	6.9666	Niedersachsen	DE	10732
+Neutral Bay	T	-33.8378	151.2175	New South Wales	AU	10250
+Neuhausen	T	47.6858	8.6147	Schaffhausen	CH	10019
+Neuville-en-Ferrain	T	50.7484	3.1568	Hauts-de-France	FR	9428
+Neuenstadt am Kocher	T	49.2350	9.3322	Baden-Württemberg	DE	9312
+Neustadt (Hessen)	T	50.8500	9.1167	Hessen	DE	9115
+Neu-Guntramsdorf	T	48.0642	16.3157	Niederösterreich	AT	9071
+Neusiedl am See	T	47.9490	16.8417	Burgenland	AT	8867
+Neuötting	T	48.2410	12.6900	Bayern	DE	8741
+Neunkirchen am Brand	T	49.6120	11.1297	Bayern	DE	8243
+Neunburg vorm Wald	T	49.3478	12.3862	Bayern	DE	8172
+Neufchâteau	T	48.3556	5.6960	Grand Est	FR	8047
+Neuenhof	T	47.4498	8.3268	Aargau	CH	7957
+Neuendettelsau	T	49.2833	10.7833	Bayern	DE	7836
+Neunkirchen am Main	T	49.9230	11.6479	Bayern	DE	7784
+Neuenbürg	T	48.8452	8.5957	Baden-Württemberg	DE	7780
+Neukirchen	T	50.8691	9.3466	Hessen	DE	7620
+Neukirchen	T	50.7796	12.8675	Sachsen	DE	7517
+Neuried	T	48.0932	11.4656	Bayern	DE	7469
+Neuville-sur-Saône	T	45.8762	4.8410	Auvergne-Rhône-Alpes	FR	7453
+Neuhofen	T	49.4278	8.4247	Rheinland-Pfalz	DE	7326
+Neustadt an der Orla	T	50.7364	11.7462	Thuringia	DE	7282
+Neudorf-Weimershof	T	49.6256	6.1693	Luxembourg	LU	7029
+Neuves-Maisons	T	48.6181	6.1054	Grand Est	FR	6971
+Neustadt-Glewe	T	53.3785	11.5926	Mecklenburg-Vorpommern	DE	6952
+Neuhofen an der Krems	T	48.1387	14.2276	Oberösterreich	AT	6915
+Neue Kolonie Westhausen	T	51.5500	7.3667	Nordrhein-Westfalen	DE	6735
+Neulußheim	T	49.2933	8.5219	Baden-Württemberg	DE	6489
+Neuhaus am Rennweg	T	50.5101	11.1379	Thuringia	DE	6485
+Neufchâteau	T	49.8407	5.4353	Vallonien	BE	6416
+Neuffen	T	48.5546	9.3755	Baden-Württemberg	DE	6365
+Neugersdorf	T	50.9773	14.6088	Sachsen	DE	6260
+Neuenstein	T	49.2049	9.5800	Baden-Württemberg	DE	6240
+Neumarkt-Sankt Veit	T	48.3605	12.5072	Bayern	DE	6231
+Neustadt an der Waldnaab	T	49.7329	12.1777	Bayern	DE	6153
+Neuhaus	T	50.6833	10.9333	Thuringia	DE	6052
+Neuenkirch	T	47.0999	8.2042	Luzern	CH	5963
+Neuenkirchen	T	53.0326	9.7064	Niedersachsen	DE	5693
+Neuzeug	T	48.0500	14.3333	Oberösterreich	AT	5612
+Neukirch/Lausitz	T	51.0973	14.3079	Sachsen	DE	5567
+Neubulach	T	48.6609	8.6961	Baden-Württemberg	DE	5540
+Neuhausen	T	48.7926	8.7765	Baden-Württemberg	DE	5475
+Neufchâtel-en-Bray	T	49.7332	1.4396	Normandie	FR	5416
+Neudenau	T	49.2918	9.2698	Baden-Württemberg	DE	5102
+Neudörfl	T	47.7966	16.2977	Burgenland	AT	5016
+Neustift im Stubaital	T	47.1167	11.3167	Tyrolen	AT	5012
+Neuenfelde	T	53.5183	9.7983	Hamburg	DE	4883
+Neumarkt am Wallersee	T	47.9500	13.2333	Salzburg	AT	4851
+Neunkirchen am Sand	T	49.5246	11.3195	Bayern	DE	4758
+Neuenkirchen	T	52.1378	8.3884	Niedersachsen	DE	4569
+Neuzelle	T	52.0902	14.6480	Brandenburg	DE	4539
+Neukirchen	T	50.8019	12.3842	Sachsen	DE	4492
+Neureichenau	T	48.7486	13.7470	Bayern	DE	4480
+Neuville-de-Poitou	T	46.6850	0.2447	New Aquitaine	FR	4338
+Neuburg	T	48.5065	13.4472	Bayern	DE	4313
+Neuville-en-Condroz	T	50.5529	5.4508	Vallonien	BE	4275
+Neubeuern	T	47.7737	12.1400	Bayern	DE	4234
+Neum	T	42.9233	17.6156	Federation of B&H	BA	4200
+Neukloster	T	53.8666	11.6878	Mecklenburg-Vorpommern	DE	4176
+Neuville-aux-Bois	T	48.0681	2.0537	Centre-Val de Loire	FR	4140
+Neukirchen	T	49.2602	12.9692	Bayern	DE	4071
+Neukirchen beim Heiligen Blut	T	49.2587	12.9687	Bayern	DE	4071
+Neulengbach	T	48.1975	15.9022	Niederösterreich	AT	3989
+Le Neubourg	T	49.1505	0.9102	Normandie	FR	3947
+Neufahrn	T	48.2559	12.4408	Bayern	DE	3899
+Neudrossenfeld	T	50.0167	11.5000	Bayern	DE	3895
+Neutla	T	20.7058	-100.8402	Guanajuato	MX	3797
+Neufchâtel-Hardelot	T	50.6202	1.6422	Hauts-de-France	FR	3693
+Neuville-Saint-Rémy	T	50.1862	3.2240	Hauts-de-France	FR	3667
+Neualm	T	47.6934	13.0876	Salzburg	AT	3641
+Neuville	T	46.6982	-71.5828	Quebec	CA	3638
+Neufeld an der Leitha	T	47.8656	16.3786	Burgenland	AT	3633
+Neukieritzsch	T	51.1499	12.4109	Sachsen	DE	3602
+Neuvic	T	45.1007	0.4688	New Aquitaine	FR	3535
+Neufvilles	T	50.5711	4.0004	Vallonien	BE	3514
+La Neuveville	T	47.0659	7.0972	Bern	CH	3495
+Neuhaus-Schierschnitz	T	50.3124	11.2402	Thuringia	DE	3460
+Neuental	T	51.0000	9.2167	Hessen	DE	3420
+Neuhaus am Inn	T	48.4609	13.4208	Bayern	DE	3398
+Neuhausen	T	50.6765	13.4675	Sachsen	DE	3325
+Neumark	T	50.6601	12.3562	Sachsen	DE	3281
+Neuweiler	T	48.6667	8.6000	Baden-Württemberg	DE	3229
+Neuburg	T	47.7706	10.3556	Bayern	DE	3209
+Neuilly-en-Thelle	T	49.2244	2.2853	Hauts-de-France	FR	3194
+Neuenmarkt	T	50.0919	11.5803	Bayern	DE	3145
+Neudietendorf	T	50.9125	10.9135	Thuringia	DE	3059
+Neuler	T	48.9280	10.0689	Baden-Württemberg	DE	3016
+Neuhaus an der Pegnitz	T	49.6280	11.5507	Bayern	DE	2974
+Neuhardenberg	T	52.5960	14.2377	Brandenburg	DE	2957
+Neu	T	35.2354	133.4466	Tottori prefektur	JP	2907
+Neu-Moresnet	T	50.7157	6.0212	Vallonien	BE	2807
+Neuville-sur-Escaut	T	50.3000	3.3500	Hauts-de-France	FR	2733
+Neuenkirchen	T	52.5104	8.0637	Niedersachsen	DE	2714
+Neukirch	T	47.6574	9.7033	Baden-Württemberg	DE	2612
+Neukirchen	T	47.8750	13.7111	Oberösterreich	AT	2609
+Neufchef	T	49.3168	6.0242	Grand Est	FR	2557
+Neuburg	T	48.9893	8.2471	Rheinland-Pfalz	DE	2549
+Neusalza-Spremberg	T	51.0395	14.5356	Sachsen	DE	2489
+Neumühle	T	53.6317	11.3709	Mecklenburg-Vorpommern	DE	2487
+Neuvecelle	T	46.3950	6.6126	Auvergne-Rhône-Alpes	FR	2456
+Neuschönau	T	48.8842	13.4758	Bayern	DE	2432
+Neuensalz	T	50.5000	12.2167	Sachsen	DE	2400
+Neustadt	T	52.2680	10.5200	Niedersachsen	DE	2386
+Neumagen-Dhron	T	49.8555	6.8978	Rheinland-Pfalz	DE	2355
+Neuvic	T	45.3813	2.2712	New Aquitaine	FR	2325
+Neundorf	T	51.8208	11.5748	Sachsen-Anhalt	DE	2315
+Neubrunn	T	49.7309	9.6716	Bayern	DE	2311
+Neunkirch	T	47.6901	8.4998	Schaffhausen	CH	2289
+Neuville-sur-Sarthe	T	48.0760	0.1934	Pays de la Loire	FR	2286
+Neuf-Brisach	T	48.0178	7.5279	Grand Est	FR	2249
+Neuilly-lès-Dijon	T	47.2794	5.1064	Bourgogne-Franche-Comté	FR	2204
+Neukalen	T	53.8227	12.7902	Mecklenburg-Vorpommern	DE	2199
+Neuburg	T	53.4068	11.9174	Mecklenburg-Vorpommern	DE	2162
+Neu Kaliß	T	53.1747	11.2945	Mecklenburg-Vorpommern	DE	2128
+Neuilly-Saint-Front	T	49.1701	3.2639	Hauts-de-France	FR	2103
+Neuhof an der Zenn	T	49.4569	10.6455	Bayern	DE	2091
+Neuhäusel	T	50.3836	7.7096	Rheinland-Pfalz	DE	2081
+Neusorg	T	49.9333	11.9667	Bayern	DE	2061
+Neuse Forest	T	34.9638	-76.9447	North Carolina	US	2005
+Neusitz	T	49.3719	10.2256	Bayern	DE	1990
+Neufra	T	48.1288	9.4755	Baden-Württemberg	DE	1960
+Neurisshof	T	47.9267	16.3027	Niederösterreich	AT	1934
+Neufurth	T	48.0789	14.8118	Niederösterreich	AT	1896
+Neuvy	T	46.5619	3.2904	Auvergne-Rhône-Alpes	FR	1851
+Neuillé-Pont-Pierre	T	47.5484	0.5496	Centre-Val de Loire	FR	1838
+Neukirchen	T	48.9751	12.7555	Bayern	DE	1802
+Neunkirchen	T	49.3869	9.0106	Baden-Württemberg	DE	1795
+Neuland	T	53.4697	10.0329	Hamburg	DE	1794
+Neukirch	T	51.2833	13.9833	Sachsen	DE	1783
+Neuilly-sous-Clermont	T	49.3444	2.4103	Hauts-de-France	FR	1765
+Neupotz	T	49.1178	8.3194	Rheinland-Pfalz	DE	1713
+Neumarkt in Steiermark	T	47.0740	14.4273	Steiermark	AT	1700
+Neuzina	T	45.3446	20.7142	Vojvodina	RS	1657
+Neuvy-Saint-Sépulchre	T	46.5978	1.8060	Centre-Val de Loire	FR	1625
+Neutrebbin	T	52.6648	14.2280	Brandenburg	DE	1607
+Neues Hochschulviertel	T	52.2812	10.5435	Niedersachsen	DE	1602
+Neukamperfehn	T	53.3364	7.5619	Niedersachsen	DE	1587
+Neulliac	T	48.1281	-2.9824	Bretagne	FR	1575
+Neuenkirchen	T	53.2307	8.5234	Niedersachsen	DE	1572
+Neubörger	T	52.9582	7.4484	Niedersachsen	DE	1568
+Neu Fahrland	T	52.4470	13.0434	Brandenburg	DE	1563
+Neuerburg	T	50.0010	6.9483	Rheinland-Pfalz	DE	1545
+Neu Darchau	T	53.2290	10.8853	Niedersachsen	DE	1535
+Neuville-sur-Oise	T	49.0167	2.0667	Île-de-France	FR	1489
+Neukirchen am Großvenediger	T	47.2505	12.2759	Salzburg	AT	1468
+Neutillmitsch	T	46.8167	15.5333	Steiermark	AT	1451
+Neuville-Saint-Vaast	T	50.3576	2.7626	Hauts-de-France	FR	1444
+Neumarkt im Hausruckkreis	T	48.2728	13.7284	Oberösterreich	AT	1443
+Neumarkt an der Ybbs	T	48.1410	15.0576	Niederösterreich	AT	1438
+Neuvy-sur-Loire	T	47.5232	2.8833	Bourgogne-Franche-Comté	FR	1371
+Neuville	T	50.1733	4.5160	Vallonien	BE	1370
+Neuville-sur-Ain	T	46.0714	5.3749	Auvergne-Rhône-Alpes	FR	1369
+Neubrück	T	52.3709	10.4176	Niedersachsen	DE	1367
+Neuville-les-Dames	T	46.1623	5.0067	Auvergne-Rhône-Alpes	FR	1365
+Neukirchen	T	54.8667	8.7333	Schleswig-Holstein	DE	1363
+Neuilly-le-Réal	T	46.4641	3.4320	Auvergne-Rhône-Alpes	FR	1329
+Neufgrange	T	49.0768	7.0653	Grand Est	FR	1328
+Neustadt am Main	T	49.9302	9.5681	Bayern	DE	1327
+Neudau	T	47.1755	16.1018	Steiermark	AT	1303
+Neuvy-Pailloux	T	46.8849	1.8615	Centre-Val de Loire	FR	1287
+Neuhaus an der Oste	T	53.7992	9.0321	Niedersachsen	DE	1281
+Neustadt Vogtland	T	50.4610	12.3322	Sachsen	DE	1274
+Neumarkt im Mühlkreis	T	48.4282	14.4844	Oberösterreich	AT	1270
+Neuwittenbek	T	54.3680	10.0269	Schleswig-Holstein	DE	1263
+Neu Zauche	T	51.9276	14.0881	Brandenburg	DE	1257
+Neuhütten	T	50.0000	9.4167	Bayern	DE	1252
+Neuenkirchen	T	53.5973	13.3694	Mecklenburg-Vorpommern	DE	1248
+Neuf-Berquin	T	50.6606	2.6721	Hauts-de-France	FR	1237
+Neu-Pattern	T	50.8885	6.2769	Nordrhein-Westfalen	DE	1221
+Neubau	T	48.2190	14.1930	Oberösterreich	AT	1216
+Neuvy-sur-Barangeon	T	47.3150	2.2534	Centre-Val de Loire	FR	1211
+Neufmanil	T	49.8110	4.7967	Grand Est	FR	1202
+Neuhofen an der Ybbs	T	48.0579	14.8549	Niederösterreich	AT	1195
+Neuvy-le-Roi	T	47.6039	0.5947	Centre-Val de Loire	FR	1190
+Neulise	T	45.8981	4.1813	Auvergne-Rhône-Alpes	FR	1177
+Neukirchen-Balbini	T	49.2910	12.4364	Bayern	DE	1162
+Neung-sur-Beuvron	T	47.5349	1.8051	Centre-Val de Loire	FR	1152
+Neunkhausen	T	50.7072	7.9028	Rheinland-Pfalz	DE	1148
+Neustadt am Kulm	T	49.8264	11.8391	Bayern	DE	1145
+Neutal	T	47.5455	16.4462	Burgenland	AT	1145
+Neuberend	T	54.5503	9.5280	Schleswig-Holstein	DE	1142
+Neukirchen	T	54.2166	10.5546	Schleswig-Holstein	DE	1140
+Neu-Feffernitz	T	46.6877	13.6791	Kärnten	AT	1137
+Neuwiller-lès-Saverne	T	48.8251	7.4051	Grand Est	FR	1134
+Neuenkirchen	T	52.7763	8.7504	Niedersachsen	DE	1114
+Neustadt am Rennsteig	T	50.5822	10.9332	Thuringia	DE	1111
+Neusiedl an der Zaya	T	48.5992	16.7799	Niederösterreich	AT	1100
+Neuharlingersiel	T	53.6999	7.7029	Niedersachsen	DE	1096
+Neufraunhofen	T	48.4000	12.2167	Bayern	DE	1089
+Neuland	T	18.0519	-88.2482	Corozal	BZ	1080
+Neulewin	T	52.7243	14.2792	Brandenburg	DE	1079
+Neudorf	T	47.1770	8.2091	Luzern	CH	1068
+Neuvy-Sautour	T	48.0419	3.7947	Bourgogne-Franche-Comté	FR	1064
+Neuvic-Entier	T	45.7227	1.6120	New Aquitaine	FR	1059
+Neusiedl	T	47.8877	15.9631	Niederösterreich	AT	1056
+Neussargues	T	45.1283	2.9763	Auvergne-Rhône-Alpes	FR	1049
+Neudorf im Weinviertel	T	48.7208	16.4914	Niederösterreich	AT	1046
+Neudorf-Bornstein	T	54.4333	9.9500	Schleswig-Holstein	DE	1042
+Neuvéglise	T	44.9281	2.9833	Auvergne-Rhône-Alpes	FR	1037
+Neufmoutiers-en-Brie	T	48.7688	2.8316	Île-de-France	FR	1033
+Neudorf	T	46.0696	21.6190	Arad	RO	1020
+Neue Heimat	T	48.2456	13.0417	Oberösterreich	AT	1002
+Neuvy-en-Sullias	T	47.7947	2.2444	Centre-Val de Loire	FR	997
+Neuve-Chapelle	T	50.5858	2.7820	Hauts-de-France	FR	978
+Neuvilly	T	50.1429	3.5143	Hauts-de-France	FR	973
+Neutz-Lettewitz	T	51.6057	11.8405	Sachsen-Anhalt	DE	964
+La Neuville-en-Hez	T	49.4036	2.3258	Hauts-de-France	FR	944
+Neu-Bamberg	T	49.7986	7.9239	Rheinland-Pfalz	DE	936
+Neuberg im Burgenland	T	47.1689	16.2605	Burgenland	AT	935
+Neugattersleben	T	51.8509	11.7078	Sachsen-Anhalt	DE	933
+Neuillé	T	47.3413	-0.0354	Pays de la Loire	FR	924
+Neuendorf	T	50.0333	9.6500	Bayern	DE	917
+Neuville-Saint-Amand	T	49.8258	3.3340	Hauts-de-France	FR	917
+Neuengörs	T	53.9000	10.3826	Schleswig-Holstein	DE	916
+La Neuville-Roy	T	49.4833	2.5833	Hauts-de-France	FR	908
+Neufelden	T	48.4833	13.9965	Oberösterreich	AT	902
+Neufchâteau	T	50.7196	5.7755	Vallonien	BE	900
+Neuendorf	T	53.7376	9.5627	Schleswig-Holstein	DE	899
+Neuleiningen	T	49.5417	8.1389	Rheinland-Pfalz	DE	883
+Neuvy-Grandchamp	T	46.5894	3.9351	Bourgogne-Franche-Comté	FR	846
+Neuhofen im Innkreis	T	48.1905	13.4725	Oberösterreich	AT	833
+Neuhütten	T	49.6427	7.0150	Rheinland-Pfalz	DE	831
+Neustift an der Lafnitz	T	47.3667	16.0333	Burgenland	AT	829
+Neuhemsbach	T	49.5167	7.9167	Rheinland-Pfalz	DE	828
+Neurazy	T	49.4410	13.5156	Plzeň Region	CZ	816
+Neuenhofe	T	52.3026	11.4626	Sachsen-Anhalt	DE	802
+Neuenkirchen	T	53.5280	9.6090	Niedersachsen	DE	801
+Neukirchen am Walde	T	48.4058	13.7816	Oberösterreich	AT	800
+Neufchâtel-en-Saosnois	T	48.3767	0.2465	Pays de la Loire	FR	795
+Neu-Anif	T	47.7362	13.0527	Salzburg	AT	793
+Neu Gülze	T	53.3801	10.7882	Mecklenburg-Vorpommern	DE	775
+Neuville-sous-Montreuil	T	50.4747	1.7767	Hauts-de-France	FR	774
+Neuvy-en-Mauges	T	47.2674	-0.8250	Pays de la Loire	FR	755
+Neuberg	T	47.4500	13.4833	Salzburg	AT	739
+Neufellach	T	46.6220	13.8150	Kärnten	AT	738
+Neufmaison	T	50.5291	3.7941	Vallonien	BE	738
+Neustadt	T	51.4672	10.4673	Thuringia	DE	722
+Neudorf bei Parndorf	T	48.0167	16.9333	Burgenland	AT	720
+Neulehe	T	53.0045	7.4143	Niedersachsen	DE	717
+Neuengönna	T	50.9833	11.6500	Thuringia	DE	698
+Neu Kosenow	T	53.7934	13.7521	Mecklenburg-Vorpommern	DE	678
+Neuzeltweg	T	47.1913	14.7391	Steiermark	AT	678
+Neuhausen	T	47.8375	8.7745	Baden-Württemberg	DE	677
+Neungou	T	9.2815	-7.2202	Denguélé	CI	677
+Neudorf	T	51.6080	11.1147	Sachsen-Anhalt	DE	673
+Neuenbrook	T	53.8607	9.5320	Schleswig-Holstein	DE	673
+Neufeld	T	53.9093	9.0206	Schleswig-Holstein	DE	668
+Neu Boltenhagen	T	54.0664	13.6102	Mecklenburg-Vorpommern	DE	657
+Neuve-Église	T	48.3285	7.3133	Grand Est	FR	656
+La Neuville	T	50.4930	3.0480	Hauts-de-France	FR	654
+Neuville-sur-Brenne	T	47.6167	0.9167	Centre-Val de Loire	FR	654
+Neu Poserin	T	53.5529	12.1646	Mecklenburg-Vorpommern	DE	648
+Neuda	T	48.2042	15.1823	Niederösterreich	AT	637
+Neuhaus	T	47.9952	16.0459	Niederösterreich	AT	631
+Neuve-Maison	T	49.9309	4.0326	Hauts-de-France	FR	619
+Neubrunn	T	50.5000	10.4667	Thuringia	DE	613
+Neu-Terfens	T	47.3152	11.6352	Tyrolen	AT	612
+Neuflize	T	49.4096	4.3073	Grand Est	FR	611
+Neuillé-le-Lierre	T	47.5119	0.9105	Centre-Val de Loire	FR	606
+La Neuve-Lyre	T	48.9079	0.7462	Normandie	FR	596
+Neubois	T	48.3059	7.3400	Grand Est	FR	594
+Neuville-Ferrières	T	49.7118	1.4577	Normandie	FR	589
+Neuaigen	T	48.3500	16.0167	Niederösterreich	AT	587
+Neustadt/Westerwald	T	50.6296	8.0402	Rheinland-Pfalz	DE	583
+Neudauberg	T	47.1717	16.1195	Burgenland	AT	574
+Neußerling	T	48.4333	14.1667	Oberösterreich	AT	569
+Neusiedl	T	47.0800	16.1800	Burgenland	AT	568
+Neustadtl-Markt	T	48.1931	14.9016	Niederösterreich	AT	568
+Neu-Rheinau	T	47.6344	8.6085	Zürich	CH	562
+Neuillay-les-Bois	T	46.7659	1.4759	Centre-Val de Loire	FR	558
+Neuhofen	T	47.5500	13.9333	Steiermark	AT	556
+Le Neufbourg	T	48.6557	-0.9485	Normandie	FR	552
+Neunkirchen	T	50.5469	8.1039	Rheinland-Pfalz	DE	551
+Neuville-Coppegueule	T	49.8473	1.7540	Hauts-de-France	FR	545
+Neuvy-Bouin	T	46.6761	-0.4601	New Aquitaine	FR	542
+Neundorf	T	50.4378	11.6016	Thuringia	DE	540
+Neuendeich	T	53.6757	9.6034	Schleswig-Holstein	DE	537
+Neustift im Mühlkreis	T	48.5288	13.7564	Oberösterreich	AT	533
+Neuwiller	T	47.5243	7.5138	Grand Est	FR	531
+Neubach	T	47.4932	13.4050	Salzburg	AT	529
+Neunheilingen	T	51.1924	10.6753	Thuringia	DE	527
+Neudorf bei Ilz	T	47.0833	15.9500	Steiermark	AT	524
+Neuville-Vitasse	T	50.2479	2.8205	Hauts-de-France	FR	523
+Neumětely	T	49.8525	14.0366	Mellersta Böhmen	CZ	520
+Neustadt	T	44.0834	-80.9997	Ontario	CA	517
+Neustupov	T	49.6150	14.6986	Mellersta Böhmen	CZ	516
+Neuilly-sur-Eure	T	48.5420	0.9040	Normandie	FR	508
+Neulandskron	T	46.6271	13.8685	Kärnten	AT	507
+Neufchâtel-sur-Aisne	T	49.4313	4.0341	Hauts-de-France	FR	506
+Neunkirchen am Potzberg	T	49.5000	7.4833	Rheinland-Pfalz	DE	489
+Neuhaus am Klausenbach	T	46.8667	16.0333	Burgenland	AT	467
+Neustift bei Güssing	T	47.0247	16.2604	Burgenland	AT	432
+Neukirchen an der Vöckla	T	48.0405	13.5376	Oberösterreich	AT	377
+Neuerkirch	T	50.0167	7.4833	Rheinland-Pfalz	DE	285
+Neukirchen bei Lambach	T	48.1000	13.8167	Oberösterreich	AT	283
+Neuheilenbach	T	50.1167	6.5667	Rheinland-Pfalz	DE	253
+Neusiß	T	50.7449	10.8895	Thuringia	DE	248
+Neugernsdorf	T	50.7167	12.1333	Thuringia	DE	165
+Neu Duvenstedt	T	54.3580	9.7055	Schleswig-Holstein	DE	151
+Neufelderkoog	T	53.9000	8.9667	Schleswig-Holstein	DE	140
+Neunkirchen	T	49.7500	6.9500	Rheinland-Pfalz	DE	140
+Neuhaus	T	46.6333	14.8833	Kärnten	AT	113
+Neuendorf	T	50.2833	6.4667	Rheinland-Pfalz	DE	102
+Neuberg an der Mürz	T	47.6642	15.5723	Steiermark	AT
+Neuburg	T	53.9455	11.5895	Mecklenburg-Vorpommern	DE
+Neuenkirchen	T	52.4171	7.8389	Niedersachsen	DE
+Neuenkirchen	T	53.7770	8.8936	Niedersachsen	DE
+Neuenkirchen	T	54.2366	8.9915	Schleswig-Holstein	DE
+Neufra	T	48.2477	9.1831	Baden-Württemberg	DE
+Neuhausen ob Eck	T	47.9726	8.9276	Baden-Württemberg	DE
+Neuhof	T	51.9833	10.0500	Niedersachsen	DE
+Neuhof	T	54.1164	20.5441	Warmia-Mazury	PL
+Neukirchen	T	54.3239	11.0144	Schleswig-Holstein	DE
+Neukirchen vorm Wald	T	48.6833	13.3833	Bayern	DE
+Neundeut	T	-7.2606	108.1713	Jawa Barat	ID
+Neunkirchen	T	49.7072	9.4025	Bayern	DE
+Neupetershain	T	51.6080	14.1651	Brandenburg	DE
+Neuschoo	T	53.5774	7.5142	Niedersachsen	DE
+Neustadt/Harz	T	51.5667	10.8333	Thuringia	DE
+Neupola	a	65.9765	22.8551	Töre, Kalix kommun	SE
+Etang Neuf	s	47.1916	3.6342	Nièvre, Bourgogne-Franche-Comté	FR
+Lac de Neuchâtel	s	46.9252	6.8757		CH
+Lac des Neuf Couleurs	s	44.5717	6.7571	Hautes-Alpes, Provence-Alpes-Côte d'Azur	FR
+Neu Graben	a	49.3418	8.3335	Rheinland-Pfalz	DE
+Neu Weiher	s	49.6411	11.0506	Bayern	DE
+Neu Weiher	s	49.6833	12.1500	Bayern	DE
+Neu-Sankt-Jürgener Schiffgraben	a	53.2594	8.9191	Niedersachsen	DE
+Neu-Schlagsdorfer See	s	53.7578	11.5321	Mecklenburg-Vorpommern	DE
+Neualpbach	a	47.5333	10.8833		AT
+Neubach	a	47.5000	13.4000	Salzburg	AT
+Neubach	a	48.0197	16.4925	Niederösterreich	AT
+Neubach	a	48.0500	16.4000	Niederösterreich	AT
+Neubach	a	49.1833	8.4333	Baden-Württemberg	DE
+Neubauer Bach	a	48.5336	16.4881	Niederösterreich	AT
+Neubergsee	s	47.5161	13.8416	Politischer Bezirk Liezen, Steiermark	AT
+Neubäuer Weiher	s	49.2395	12.4241	Bayern	DE
+Neubörm Graben	a	54.4078	9.3678	Schleswig-Holstein	DE
+Neudorfbach	a	46.7833	15.5833	Steiermark	AT
+Neudorfer Graben	a	48.7428	16.4228	Niederösterreich	AT
+Neudorfer Teich	s	51.3333	14.5333	Sachsen	DE
+Neudorfinger Bach	a	48.5456	13.4814	Oberösterreich	AT
+Neue Au	a	54.6264	9.0847	Schleswig-Holstein	DE
+Neue Aue	a	52.5856	10.0516	Niedersachsen	DE
+Neue Aue	a	53.6041	8.5407	Bremen	DE
+Neue Auter	a	52.5301	9.5289	Niedersachsen	DE
+Neue Donau	a	48.1550	16.5297	Wien	AT
+Neue Donau	a	48.2644	16.3755	Wien	AT
+Neue Dosse	a	52.7949	12.2132	Sachsen-Anhalt	DE
+Neue Elde	a	53.1333	11.2500		DE
+Neue Exter	a	52.1890	9.0794	Niedersachsen	DE
+Neue Heete	a	53.4320	7.9362	Niedersachsen	DE
+Neue Hessel	a	52.0121	8.1615	Nordrhein-Westfalen	DE
+Neue Höder Wettern	a	53.4931	10.0225	Hamburg	DE
+Neue Ise	a	52.5087	10.5521	Niedersachsen	DE
+Neue Jäglitz	a	52.8130	12.1418		DE
+Neue Lauter	a	48.9833	8.2500	Rheinland-Pfalz	DE
+Neue Löcknitz	a	53.1677	11.1562		DE
+Neue Ollen	a	53.1428	8.5054	Niedersachsen	DE
+Neue Schlote	a	54.3410	9.2700	Schleswig-Holstein	DE
+Neue Sorge	a	54.3462	9.4156	Schleswig-Holstein	DE
+Neue Spree	a	51.8534	14.0542	Brandenburg	DE
+Neue Sude	a	53.3341	10.8995		DE
+Neue Warnow	a	53.6000	11.7167	Mecklenburg-Vorpommern	DE
+Neue Warnow	a	54.1803	12.0935	Mecklenburg-Vorpommern	DE
+Neue Weschnitz	a	49.6435	8.5916		DE
+Neue Wettern	a	53.1348	8.8336	Bremen	DE
+Neue Wettern	a	53.3951	10.1338	Niedersachsen	DE
+Neuendorfer See	s	52.1213	13.9301	Brandenburg	DE
+Neuendorfer See	s	52.1274	13.3741	Brandenburg	DE
+Neuendorfer Teich	s	51.8304	14.4258	Brandenburg	DE
+Neuengammer Durchstich	a	53.4478	10.1725	Hamburg	DE
+Neuengammer Sammelgraben	a	53.4199	10.2353	Hamburg	DE
+Neuenhagener Mühlenfließ	a	52.4503	13.5944		DE
+Neuenhuntorfer Sieltief	a	53.1920	8.4288	Niedersachsen	DE
+Neuenhäuser Kanal	a	52.5662	6.9930	Niedersachsen	DE
+Neuenkirchener See	s	53.5858	10.9793	Mecklenburg-Vorpommern	DE
+Neuenschleusener Wettern	a	53.5113	9.6181	Niedersachsen	DE
+Neuenseer Schleusenfleth	a	53.7802	9.1307	Niedersachsen	DE
+Neuensiener See	s	54.3608	13.6502	Mecklenburg-Vorpommern	DE
+Neuenteich	s	53.7667	10.2333	Schleswig-Holstein	DE
+Neuenwalder Verbindungskanal	a	53.6934	8.6967	Niedersachsen	DE
+Neuenwalder-Ahlener-Randkanal	a	53.6888	8.7556	Niedersachsen	DE
+Neuenwegfleth	a	53.7740	9.1847	Niedersachsen	DE
+Neuer Bruchkanal	a	52.5167	8.4333	Niedersachsen	DE
+Neuer Brunn	s	48.5564	16.2328	Niederösterreich	AT
+Neuer Burggraben	a	53.9738	12.8746	Mecklenburg-Vorpommern	DE
+Neuer Flotgraben	a	52.6275	11.8669	Sachsen-Anhalt	DE
+Neuer Gehlenbach	a	52.1786	9.6988	Niedersachsen	DE
+Neuer Graben	a	49.6728	8.5697	Hessen	DE
+Neuer Graben	a	49.9500	8.9167	Hessen	DE
+Neuer Graben	a	51.0833	11.0833	Thuringia	DE
+Neuer Graben	a	51.0944	10.9593	Thuringia	DE
+Neuer Graben	a	51.9377	11.2104	Sachsen-Anhalt	DE
+Neuer Graben	a	52.0431	10.6148	Niedersachsen	DE
+Neuer Graben	a	52.1247	7.5080	Nordrhein-Westfalen	DE
+Neuer Graben	a	52.2338	13.2291	Brandenburg	DE
+Neuer Graben	a	53.6833	13.7500	Mecklenburg-Vorpommern	DE
+Neuer Graben	s	52.5067	12.3856	Brandenburg	DE
+Neuer Indiekkanal	a	53.3075	8.5466	Niedersachsen	DE
+Neuer Kanal	a	53.1167	8.2833	Niedersachsen	DE
+Neuer Kanal	a	53.3965	11.3282	Mecklenburg-Vorpommern	DE
+Neuer Moorkanal	a	52.6162	8.3257	Niedersachsen	DE
+Neuer Plauer Kanal	a	52.4000	12.0500	Sachsen-Anhalt	DE
+Neuer Rohrwiesengraben	a	52.9705	13.0539	Brandenburg	DE
+Neuer Schiffahrtskanal	a	53.4333	8.6500	Niedersachsen	DE
+Neuer Schmalenbecker Graben	a	53.1537	9.0659	Niedersachsen	DE
+Neuer See	s	48.7572	9.0958	Regierungsbezirk Stuttgart, Baden-Württemberg	DE
+Neuer See	s	52.6377	14.0471	Brandenburg	DE
+Neuer See	s	53.4333	13.9833	Mecklenburg-Vorpommern	DE
+Neuer Sielzug	a	54.7989	8.6974	Schleswig-Holstein	DE
+Neuer Teich	s	47.5791	7.6309	Basel-Stadt	CH
+Neuer Teich	s	50.7167	10.8667	Thuringia	DE
+Neuer Teich	s	51.3875	13.4590	Sachsen	DE
+Neuer Teich	s	51.6500	10.6333	Niedersachsen	DE
+Neuer Teich	s	51.6833	12.8167	Sachsen-Anhalt	DE
+Neuer Teich	s	52.4470	10.8056	Niedersachsen	DE
+Neuer Teich	s	54.2374	10.6497	Schleswig-Holstein	DE
+Neuer Teich	s	54.4735	11.0200	Schleswig-Holstein	DE
+Neuer Weiher	s	47.7833	11.3667	Bayern	DE
+Neuer- oder Mittelgraben	a	53.7519	13.4314	Mecklenburg-Vorpommern	DE
+Neuerteich	s	51.3978	14.8879	Sachsen	DE
+Neues Belmer Fleth	a	53.9012	9.1367	Schleswig-Holstein	DE
+Neues Buschfließ	a	51.8667	14.0667	Brandenburg	DE
+Neues Greetsieler Sieltief	a	53.4988	7.0973	Niedersachsen	DE
+Neues Sieltief	a	53.6084	8.3485	Niedersachsen	DE
+Neues Tief	a	53.3624	7.2629	Niedersachsen	DE
+Neues Tief	a	53.6667	7.4667	Niedersachsen	DE
+Neufchâteau	a	49.8167	5.3667	Province du Luxembourg, Vallonien	BE
+Neufehnkanal	a	53.3526	7.5296	Niedersachsen	DE
+Neufelder Fleet	a	53.9072	9.0223	Schleswig-Holstein	DE
+Neufelder See	s	47.8667	16.3833	Burgenland	AT
+Neufelder Wettern	a	53.8967	9.3763	Schleswig-Holstein	DE
+Neufnach	a	48.2906	10.6512	Bayern	DE
+Neufvivier	a	50.5536	4.2260	Province du Hainaut, Vallonien	BE
+Neugebirggraben	a	48.6181	16.3953	Niederösterreich	AT
+Neugläger Graben	a	47.6167	10.9667	Bayern	DE
+Neugraben	a	48.8997	10.6172	Bayern	DE
+Neugraben	a	51.3539	14.8621	Sachsen	DE
+Neugraben	a	51.5000	13.6333	Brandenburg	DE
+Neugrabenfleet	a	53.1763	8.7505	Niedersachsen	DE
+Neuha	s	61.7632	27.5042	Mikkeli, Södra Savolax	FI
+Neuhamsgraben	a	54.7197	8.5174	Schleswig-Holstein	DE
+Neuharlinger Sieltief	a	53.6954	7.6998	Niedersachsen	DE
+Neuhaus-Bülkauer Kanal	a	53.7044	9.0184	Niedersachsen	DE
+Neuhausbach	a	46.8672	16.0229	Politischer Bezirk Jennersdorf, Burgenland	AT
+Neuhkamajoki	a	68.7577	22.1265	Tunturi-Lappi, Lappland	FI
+Neuhofer See	s	53.7680	11.6571	Mecklenburg-Vorpommern	DE
+Neuhofsee	s	48.0303	16.4331	Niederösterreich	AT
+Neuhöfer Kanal	a	53.5184	9.9438	Hamburg	DE
+Neuhüttengraben	a	47.6745	11.6831	Bayern	DE
+Neujahrsgraben	a	52.3925	12.5715	Brandenburg	DE
+Neukammer Luchgraben	a	52.8314	12.9711	Brandenburg	DE
+Neukirchener See	s	53.9167	11.9500	Mecklenburg-Vorpommern	DE
+Neukirchener See	s	54.2157	10.5584	Schleswig-Holstein	DE
+Neuklostersee	s	53.8505	11.6992	Mecklenburg-Vorpommern	DE
+Neukušić	a	45.1553	17.1992		HR
+Neuköllner Schiffahrtskanal	a	52.4600	13.4555	State of Berlin	DE
+Neulajoki	a	62.2585	25.4703	Jyväskylä, Mellersta Finland	FI
+Neulajärvi	s	62.2600	25.4662	Jyväskylä, Mellersta Finland	FI
+Neulalamminoja	a	62.0981	23.4376	Tampere, Birkaland	FI
+Neulalammit	s	65.0590	29.4909	Kehys-Kainuu, Kajanaland	FI
+Neulalampi	s	61.7415	27.7218	Pieksämäki, Södra Savolax	FI
+Neulalampi	s	62.2649	25.4735	Jyväskylä, Mellersta Finland	FI
+Neulalampi	s	62.7984	28.3242	Kuopio, Landskapet Norra Savolax	FI
+Neulalampi	s	62.8601	27.6085	Kuopio, Landskapet Norra Savolax	FI
+Neulalampi	s	63.3193	27.8790	Ylä-Savo, Landskapet Norra Savolax	FI
+Neulalampi	s	64.2927	30.0193	Kehys-Kainuu, Kajanaland	FI
+Neulalampi	s	66.0421	25.5817	Kemi-Tornio, Lappland	FI
+Neulaluoma	a	62.1017	22.5961	Pohjois-Satakunta, Satakunta	FI
+Neulander Fleth	a	53.7656	9.3078	Niedersachsen	DE
+Neulander Moorkanal	a	53.7539	9.3345	Niedersachsen	DE
+Neulander Wettern	a	53.4817	9.6927	Niedersachsen	DE
+Neulapuro	a	63.0860	30.6176	Joensuu, Norra Karelen	FI
+Neulapuro	a	65.0774	29.4827	Kehys-Kainuu, Kajanaland	FI
+Neulaseljänoja	a	65.9254	25.0708	Kemi-Tornio, Lappland	FI
+Neuleganloch	a	53.9958	8.9191	Schleswig-Holstein	DE
+Neuliainen	s	62.7211	27.3307	Kuopio, Landskapet Norra Savolax	FI
+Neulikkolampi	s	67.0071	27.8070	Itä-Lappi, Lappland	FI
+Neuländer See	s	53.4579	10.0200	Hamburg	DE
+Neuländer Tief	a	53.5763	7.1892	Niedersachsen	DE
+Neuländer Wettern	a	53.4684	9.9996	Hamburg	DE
+Neumagen	a	47.9490	7.6732	Baden-Württemberg	DE
+Neumarker Bach	a	50.7140	12.3859	Sachsen	DE
+Neumattbach	a	47.8028	7.6254	Baden-Württemberg	DE
+Neumühlbach	a	49.8667	11.1667	Bayern	DE
+Neumühlenbach	a	53.5833	8.7000	Niedersachsen	DE
+Neumühlener Aue	a	53.6782	8.7546	Niedersachsen	DE
+Neumühler See	s	53.6445	11.3362	Mecklenburg-Vorpommern	DE
+Neumühler Teich	s	54.1667	12.8667	Mecklenburg-Vorpommern	DE
+Neumühlteich	s	51.4700	12.9468	Sachsen	DE
+Neune	a	48.1908	6.7847	Vosges, Grand Est	FR
+Neupugum	s	54.8518	9.5757	Schleswig-Holstein	DE
+Neuravensburger Weiher	s	47.6333	9.7667	Baden-Württemberg	DE
+Neurohrgraben	a	48.7133	16.3475	Niederösterreich	AT
+Neuschüttwasser	a	48.3500	16.1833	Niederösterreich	AT
+Neusee	s	47.8579	11.2672	Bayern	DE
+Neusee	s	49.9000	10.3833	Bayern	DE
+Neusee	s	49.9333	10.3667	Bayern	DE
+Neushoorntocht	a	52.6314	5.8798	Flevoland	NL
+Neusiedlersjön	s	47.8333	16.7500		AT		Neusiedler See
+Neustifter Bach	a	47.8833	14.5333	Oberösterreich	AT
+Neustädter Binnenwasser	s	54.1122	10.8099	Schleswig-Holstein	DE
+Neustädter Kanal	a	52.9000	11.1500		DE
+Neustädter See	s	53.3944	11.5668	Mecklenburg-Vorpommern	DE
+Neustädter Tief	a	53.4607	8.0165	Niedersachsen	DE
+Neuteich	s	46.9269	15.4300	Steiermark	AT
+Neuteich	s	48.7500	15.0000	Niederösterreich	AT
+Neuteich	s	48.8667	15.1167	Niederösterreich	AT
+Neuteich	s	51.1833	13.6000	Sachsen	DE
+Neuteich	s	51.2500	14.7833	Sachsen	DE
+Neuteich	s	51.2870	13.6306	Sachsen	DE
+Neuteich	s	51.3167	14.4500	Sachsen	DE
+Neuteich	s	51.3500	14.5167	Sachsen	DE
+Neuteich	s	51.4000	14.7500	Sachsen	DE
+Neuteich	s	51.4833	13.7167	Brandenburg	DE
+Neuteiche	s	51.3167	14.4333	Sachsen	DE
+Neuve	a	47.1667	2.0333	Cher, Centre-Val de Loire	FR
+Neuvo-Pietarin Järvi	s	67.7821	24.3379	Tunturi-Lappi, Lappland	FI
+Neuvottomanlampi	s	61.2261	26.4420	Kouvola, Kymmenedalen	FI
+Neuwaldteich	s	50.4000	12.4000	Sachsen	DE
+Neuwarper See	s	53.7214	14.3127		DE
+Neuweier	s	47.6303	9.1780	Thurgau	CH
+Neuweiher	s	47.6000	9.7333	Bayern	DE
+Neuweiher	s	47.7167	9.2833	Baden-Württemberg	DE
+Neuweiher	s	47.7167	9.9333	Baden-Württemberg	DE
+Neuweiher	s	47.7860	9.1781	Baden-Württemberg	DE
+Neuweiher	s	47.9175	10.7965	Bayern	DE
+Neuweiher	s	48.0667	9.9000	Baden-Württemberg	DE
+Neuweiher	s	49.0478	12.5429	Bayern	DE
+Neuweiher	s	49.8832	12.1950	Bayern	DE
+Neuwiesenbach	a	49.6562	10.2255	Bayern	DE
+Neuwiesengraben	a	51.3667	13.4833	Sachsen	DE
+Neuwührener Au	a	54.2343	10.2439	Schleswig-Holstein	DE
+Neuzaucher Fließ	a	51.8833	14.0833	Brandenburg	DE
+Neuzaucher Kahnfahrt	a	51.8998	14.0572	Brandenburg	DE
+Neußenbach	a	50.9930	10.7768	Thuringia	DE
+Étang Neuf	s	45.3701	1.6942	Corrèze, New Aquitaine	FR
+Étang Neuf	s	45.7307	5.3363	Isère, Auvergne-Rhône-Alpes	FR
+Étang Neuf	s	45.9475	2.5590	Creuse, New Aquitaine	FR
+Étang Neuf	s	46.5550	4.4256	Saône-et-Loire, Bourgogne-Franche-Comté	FR
+Étang Neuf	s	46.5927	1.2395	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	46.6474	1.2353	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	46.6500	1.5667	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	46.6512	1.2779	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	46.6865	3.5805	Allier, Auvergne-Rhône-Alpes	FR
+Étang Neuf	s	46.7833	1.2333	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	46.8386	1.3161	Indre, Centre-Val de Loire	FR
+Étang Neuf	s	47.0833	3.5000	Nièvre, Bourgogne-Franche-Comté	FR
+Étang Neuf	s	47.2534	2.5104	Cher, Centre-Val de Loire	FR
+Étang Neuf	s	47.7180	2.8600	Bourgogne-Franche-Comté	FR
+Étang Neuf	s	47.9229	3.1928	Yonne, Bourgogne-Franche-Comté	FR
+Étang Neuf	s	48.2328	-1.0057	Mayenne, Pays de la Loire	FR
+Étang Neuf	s	48.8417	4.7862	Marne, Grand Est	FR
+Étang de Neuilly	s	46.7623	3.2305	Nièvre, Bourgogne-Franche-Comté	FR
+Étang du Neufmoulin	s	49.6333	5.3500		BE
+Neuhof	o	56.2425	12.9445	Munka Ljungby, Ängelholms kommun	SE
+Lillnevitto	o	60.5639	27.0389	Kotka-Hamina, Kymmenedalen	FI		Neuvoton
+Neulalampi	o	63.3158	27.8885	Ylä-Savo, Landskapet Norra Savolax	FI
+Neulaniemi	o	61.5402	24.3222	Tampere, Birkaland	FI
+Neulaniemi	o	61.6228	24.4161	Tampere, Birkaland	FI
+Neulikko	o	64.9985	27.6503	Kehys-Kainuu, Kajanaland	FI
+Neulikko	o	65.3500	28.7833	Kehys-Kainuu, Kajanaland	FI
+Neuvola	o	62.1817	26.9627	Pieksämäki, Södra Savolax	FI
+Neuvola	o	64.1000	28.1667	Kajaani, Kajanaland	FI
+Neuvosenniemi	o	64.3116	27.4454	Kajaani, Kajanaland	FI

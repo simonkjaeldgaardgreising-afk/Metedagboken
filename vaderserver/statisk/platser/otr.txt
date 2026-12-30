@@ -1,0 +1,62 @@
+Otradnyy	T	53.3760	51.3452	Samara	RU	50127
+Otradnaya	T	44.3932	41.5193	Krasnodar	RU	22985
+Otradnoye	T	59.7775	30.8181	Leningrad oblast	RU	21397
+Otradnoye	T	55.8667	37.6000	Moskva	RU	18000
+Otrokovice	T	49.2093	17.5394	Zlín	CZ	17239
+Otra Banda	T	18.6502	-68.6628	La Altagracia	DO	6071
+Otranto	T	40.1479	18.4868	Apulien	IT	4914
+Otrado-Kubanskoye	T	45.2442	40.8408	Krasnodar	RU	3697
+Otrada	T	44.0683	145.8645	Sachalin	RU	3215
+Otrębusy	T	52.1284	20.7607	Masoviens vojvodskap	PL	2000
+Otradnoye	T	54.9411	20.1140	Kaliningrad	RU	1500
+Otrabanda	T	12.1089	-68.9383		CW	1369
+Otradnoe	T	43.2743	40.2810	Abchazien	GE	1055
+Otricoli	T	42.4208	12.4774	Umbrien	IT	962
+Otradnoye	T	54.5331	21.7477	Kaliningrad	RU	900
+Otradnoye	T	44.8610	33.7311	Autonoma republiken Krim	UA	826
+Otradnoye	T	44.5048	34.2112	Autonoma republiken Krim	UA	707
+Otrić-Seoci	T	43.1586	17.4508	Dubrovnik-Neretva	HR	689
+La Otra Banda	T	-6.9424	-79.5803	Lambayeque	PE	586
+Otročín	T	50.0323	12.8923	Carlsbad Region	CZ	546
+Otrovanec	T	45.9228	17.2058	Virovitica-Podravina	HR	530
+Öträsket	s	59.2689	18.6788	Djurö, Värmdö kommun	SE
+Otra	a	58.1490	8.0087	Kristiansand, Agder fylke	NO
+Otrabekken	a	59.4465	5.3210	Haugesund, Rogaland fylke	NO
+Otralammit	s	62.5026	30.8889	Joensuu, Norra Karelen	FI
+Otralampi	s	61.4174	27.2867	Mikkeli, Södra Savolax	FI
+Otralampi	s	61.5354	29.2703	Imatra, Södra Karelen	FI
+Otralampi	s	61.5711	29.2050	Savonlinna, Södra Savolax	FI
+Otralampi	s	61.8964	30.1141	Keski-Karjala, Norra Karelen	FI
+Otralampi	s	61.9635	30.0352	Keski-Karjala, Norra Karelen	FI
+Otralampi	s	62.0612	28.7873	Savonlinna, Södra Savolax	FI
+Otralampi	s	62.1803	30.5169	Keski-Karjala, Norra Karelen	FI
+Otralampi	s	62.4526	30.4105	Joensuu, Norra Karelen	FI
+Otralampi	s	63.2211	29.1671	Joensuu, Norra Karelen	FI
+Otralampi	s	63.2545	26.1648	Ylä-Savo, Landskapet Norra Savolax	FI
+Otralampi	s	63.6496	28.5305	Koillis-Savo, Landskapet Norra Savolax	FI
+Otramoinen	s	61.6019	27.1913	Mikkeli, Södra Savolax	FI
+Otrapuro	a	62.7993	30.6627	Joensuu, Norra Karelen	FI
+Otrasenlampi	s	63.1662	30.7932	Pielisen Karjala, Norra Karelen	FI
+Otrastokkvatnet	s	60.2767	4.9767	Øygarden, Vestland fylke	NO
+Otratjørna	s	59.5895	5.4112	Sveio, Vestland fylke	NO
+Otretjønnen	s	58.7619	6.8908	Sirdal, Agder fylke	NO
+Otretjørna	s	61.0583	4.7000	Solund, Vestland fylke	NO
+Otrevatnet	s	61.9066	5.4210	Bremanger, Vestland fylke	NO
+Otrevatnet	s	62.4303	6.2611	Sula, Møre og Romsdal	NO
+Otrosjoki	a	63.7375	29.9135	Pielisen Karjala, Norra Karelen	FI
+Otrosjärvi	s	63.7565	29.9783		FI
+Otročka Reka	a	43.6415	20.8249		RS
+Otrā Glušonka	s	55.7278	26.7669	Skrudalienas pagasts, Augšdaugava Municipality	LV
+Öträsket	s	60.0475	23.0909	Raaseporin, Nyland	FI
+Otronstorpet	o	63.5616	19.7849	Hörnefors, Umeå kommun	SE
+Otramäki	o	63.0500	24.6667	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Otramäki	o	63.4206	27.7598	Ylä-Savo, Landskapet Norra Savolax	FI
+Otramäki	o	63.4876	27.8476	Ylä-Savo, Landskapet Norra Savolax	FI
+Otramäki	o	63.5429	27.6229	Ylä-Savo, Landskapet Norra Savolax	FI
+Otrapää	o	61.8291	29.9720	Keski-Karjala, Norra Karelen	FI
+Otravaara	o	61.8951	30.1239	Keski-Karjala, Norra Karelen	FI
+Otravaara	o	62.2500	30.5833	Keski-Karjala, Norra Karelen	FI
+Otravaara	o	62.6349	30.5730	Joensuu, Norra Karelen	FI
+Otravaara	o	63.0791	29.1083	Joensuu, Norra Karelen	FI
+Otravaara	o	63.4117	29.8106	Pielisen Karjala, Norra Karelen	FI
+Otronsviken	v	63.5530	19.7844	Hörnefors, Umeå kommun	SE

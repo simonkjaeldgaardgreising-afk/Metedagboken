@@ -1,0 +1,555 @@
+Kronstadt	T	59.9920	29.7762	Sankt Petersburg	RU	43005
+Kronach	T	50.2396	11.3331	Bayern	DE	18248
+Kronberg	T	50.1810	8.5130	Hessen	DE	17730
+Kronberg Tal	T	50.1793	8.5037	Hessen	DE	17550
+Kronshagen	T	54.3373	10.0821	Schleswig-Holstein	DE	11856
+Kronenwetter	T	44.8222	-89.5904	Wisconsin	US	7630
+Kronohagen	T	60.1717	24.9566	Nyland	FI	7222	Kruununhaka
+Kronoby	T	63.7286	23.0339	Österbotten	FI	6318
+Kronau	T	49.2225	8.6311	Baden-Württemberg	DE	5585
+Krông Klang	T	16.6891	106.8874	Quang Tri	VN	4732
+Kronbergsstranden	T	60.1672	25.0189	Nyland	FI	2894	Kruunuvuorenranta
+Kronburg	T	47.9043	10.1572	Bayern	DE	1736
+Kronstorf	T	48.1432	14.4631	Oberösterreich	AT	1627
+Kronprinzenkoog	T	53.9710	8.9656	Schleswig-Holstein	DE	985
+Kronenberg	T	51.4158	6.0000	Limburg	NL	670
+Kronberg	T	48.4167	16.5167	Niederösterreich	AT	511
+Kronweiler	T	49.6500	7.2667	Rheinland-Pfalz	DE	363
+Kronsgaard	T	54.7312	9.9681	Schleswig-Holstein	DE	252
+Kronsmoor	T	53.9076	9.5939	Schleswig-Holstein	DE	198
+Krong Pi Nang	T	6.4112	101.2739	Yala	TH
+Krông Kmar	T	12.5045	108.3329	Dak Lak	VN
+Krông Năng	T	12.9517	108.3443	Dak Lak	VN
+Kronbroströmmen	a	61.6496	15.4757	Färila, Ljusdals kommun	SE
+Kronbäcken	a	62.1909	16.6006	Hassela, Nordanstigs kommun	SE
+Krondiket	a	58.1485	12.7723	Fåglum, Essunga kommun	SE
+Krondiket	a	58.2438	12.6705	Främmestad, Essunga kommun	SE
+Krondiket	a	58.3203	13.0673	Jung, Vara kommun	SE
+Krondiket	a	60.4791	15.6802	Vika, Falu kommun	SE
+Krondiket	a	60.5220	17.4948	Västland, Älvkarleby kommun	SE
+Krondiket	a	62.8326	15.3301	Revsund, Bräcke kommun	SE
+Krondiket	a	63.1544	15.0220	Brunflo, Östersunds kommun	SE
+Krondiket	a	63.2539	14.6330	Ås, Krokoms kommun	SE
+Krondiket	a	63.3530	15.5655	Stugun, Ragunda kommun	SE
+Krondiket	a	63.5232	15.2837	Hammerdal, Strömsunds kommun	SE
+Krondiket	s	60.5961	15.5799	Falun, Falu kommun	SE
+Kronetjärnet	s	59.0134	12.3754	Laxarby, Bengtsfors kommun	SE
+Kronetjärnet	s	59.7789	12.0690	Järnskog, Eda kommun	SE
+Krongraven	a	65.6243	21.1078	Älvsby, Älvsbyns kommun	SE
+Krongöl	s	56.8375	15.2748	Herråkra, Uppvidinge kommun	SE
+Krongölen	s	56.9263	15.1483	Herråkra, Växjö kommun	SE
+Krongölen	s	57.8168	15.4282	Svinhult, Ydre kommun	SE
+Kronhallbäcken	a	60.1583	12.5827	Lekvattnet, Torsby kommun	SE
+Kronlidbäcken	a	56.6097	13.5159	Hinneryd, Markaryds kommun	SE
+Kronlinjetjärnen	s	64.6067	16.9110	Vilhelmina kommun	SE
+Kronloken	s	62.7904	13.8205	Åsarne, Bergs kommun	SE
+Kronloken	s	62.8641	13.5134	Åsarne, Bergs kommun	SE
+Kronmyrsjön	s	63.8675	20.6322	Sävar, Umeå kommun	SE
+Kronobergssjön	s	57.5433	16.1177	Tuna, Vimmerby kommun	SE
+Kronobo göl	s	57.1966	15.8017	Fågelfors, Högsby kommun	SE
+Kronobäckebäcken	a	57.0197	16.4156	Mönsterås kommun	SE
+Kronobäcken	a	59.4769	14.1100	Lungsund, Storfors kommun	SE
+Kronobäckstjärnen	s	65.1759	17.3672	Stensele, Storumans kommun	SE
+Kronodammarna	s	58.1591	14.0782	Daretorp, Tidaholms kommun	SE
+Kronofurgölen	s	57.0952	15.2978	Nottebäck, Uppvidinge kommun	SE
+Kronogårdsbäcken	a	58.5644	14.1427	Bällefors, Töreboda kommun	SE
+Kronoskogstjärnet	s	58.9404	12.1592	Steneby, Bengtsfors kommun	SE
+Kronosågbäcken	a	58.6941	14.2588	Undenäs, Karlsborgs kommun	SE
+Kronparktjärnen	s	63.4510	15.0904	Häggenås, Östersunds kommun	SE
+Kronpluttarna	s	64.0243	14.0585	Hotagen, Krokoms kommun	SE
+Kronskogbäcken	a	60.3013	12.9243	Fryksände, Torsby kommun	SE
+Krontjärn	s	59.0167	12.3667	Västra Götaland	SE
+Krontjärnarna	s	63.4464	15.1063	Häggenås, Östersunds kommun	SE
+Krontjärnen	s	59.4854	11.7685	Töcksmark, Årjängs kommun	SE
+Krontjärnen	s	64.3400	20.0290	Degerfors, Vindelns kommun	SE
+Krontjärnen	s	64.6836	16.5255	Vilhelmina kommun	SE
+Krontjärnen	s	64.8206	17.6545	Stensele, Storumans kommun	SE
+Krontjärnen	s	65.1494	15.9568	Vilhelmina kommun	SE
+Kronvallstjärnarna	s	61.9223	15.1407	Färila, Ljusdals kommun	SE
+Kronängsbäcken	a	57.7254	13.0186	Toarp, Borås kommun	SE
+Kronån	a	57.2224	18.1602	Sproge, Gotland kommun	SE
+Krön	s	57.7133	15.8228	Södra Vi, Vimmerby kommun	SE
+Krön	s	57.7315	15.8191	Södra Vi, Vimmerby kommun	SE
+Krön	s	57.7559	15.8054	Södra Vi, Vimmerby kommun	SE
+Krön	s	57.7926	15.7725	Södra Vi, Vimmerby kommun	SE
+Krönikmyrbäcken	a	65.8063	22.2070	Nederluleå, Luleå kommun	SE
+Kröntjärnsbäcken	a	60.5777	16.3653	Torsåker, Hofors kommun	SE
+Lilla Kröntjärnen	s	60.5776	16.3329	Torsåker, Hofors kommun	SE
+Stora Kröntjärnen	s	60.5831	16.3364	Torsåker, Hofors kommun	SE
+Kronach	a	50.2379	11.3218	Bayern	DE
+Kronbach	a	47.7174	11.6919	Bayern	DE
+Kronbekken	a	62.3293	11.2640	Tolga, Innlandet fylke	NO
+Kronbekken	a	63.5457	9.7081	Orkland, Trøndelag fylke	NO
+Kronberga Dīķis	s	56.7719	21.6869	Kazdangas pagasts, South Kurzeme Municipality	LV
+Krondiket	a	63.1579	22.4252	Vaasa, Österbotten	FI
+Krondiket	a	63.3518	22.5675	Jakobstadsregionen, Österbotten	FI
+Kronevatn	s	58.6199	7.6785	Evje og Hornnes, Agder fylke	NO
+Krongeltjerni	s	61.5675	7.9388	Luster, Vestland fylke	NO
+Krongeltjønna	s	64.5762	13.1431	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Krongelvasselva	a	65.6768	12.7966	Vevelstad, Nordland fylke	NO
+Krongelvatnet	s	65.6727	12.8280	Vevelstad, Nordland fylke	NO
+Krongraben	a	53.9759	12.9537	Mecklenburg-Vorpommern	DE
+Kronhorster Trebel	a	54.1528	13.0588	Mecklenburg-Vorpommern	DE
+Kronlager Mühlbach	a	52.6008	8.0393	Niedersachsen	DE
+Kronmobekken	a	62.2757	11.7528	Os, Innlandet fylke	NO
+Kronoby Å	a	63.7667	22.9500	Österbotten	FI		Kronoby å
+Kronodiket	a	63.1479	22.5454	Vaasa, Österbotten	FI
+Kronodiket	a	63.3470	22.5937	Jakobstadsregionen, Österbotten	FI		Kruununoja
+Kronodiket	a	63.4184	22.8087	Jakobstadsregionen, Österbotten	FI
+Kronodiket	a	63.5067	22.7640	Jakobstadsregionen, Österbotten	FI
+Kronoffkjelda	a	62.9824	9.7214	Orkland, Trøndelag fylke	NO
+Kronriedbach	a	48.0167	9.5000	Baden-Württemberg	DE
+Kronsbek-Aschau	a	54.4584	9.9271	Schleswig-Holstein	DE
+Kronsee	s	54.1829	10.3174	Schleswig-Holstein	DE
+Kronskarbekken	a	63.1691	8.7130	Heim, Trøndelag fylke	NO
+Kronstadtjønna	s	64.1461	12.3811	Snåase - Snåsa, Trøndelag fylke	NO
+Kronstjødn	s	58.5138	7.2878	Hægebostad, Agder fylke	NO
+Krontjønn	s	58.2248	7.8480	Kristiansand, Agder fylke	NO
+Krontjønn	s	59.0713	8.4136	Nissedal, Telemark fylke	NO
+Krontjønn-nedre	s	58.8494	8.0660	Åmli, Agder fylke	NO
+Krontjønn-øvre	s	58.8485	8.0643	Åmli, Agder fylke	NO
+Kronvatnet	s	64.6221	11.0885	Namsos, Trøndelag fylke	NO
+Kronwinkelbach	a	47.6000	10.9167	Bayern	DE
+Kroņauces Dzirnavu Ezers	s	56.5146	23.3279	Dobele Municipality	LV
+Krøngletjønn	s	60.0863	8.4683	Tinn, Telemark fylke	NO
+Kron-Eriks	o	62.1586	16.5820	Hassela, Nordanstigs kommun	SE
+Kron-Lunne	o	64.2610	16.2230	Tåsjö, Strömsunds kommun	SE
+Kron-Olles	o	65.0711	19.2429	Norsjö kommun	SE
+Kron-Vike	o	64.1828	16.3637	Tåsjö, Strömsunds kommun	SE
+Kronan	o	55.4665	12.9860	Vellinge kommun	SE
+Kronan	o	57.4832	13.3104	Tranemo kommun	SE
+Kronan	o	57.5513	13.4599	Nittorp, Tranemo kommun	SE
+Kronan	o	58.0224	13.6661	Vistorp, Falköpings kommun	SE
+Kronan	o	58.2658	12.3486	Gärdhem, Trollhättan kommun	SE
+Kronan	o	58.8153	16.4887	Björkvik, Katrineholms kommun	SE
+Kronan	o	59.0082	12.3778	Laxarby, Bengtsfors kommun	SE
+Kronan	o	59.4535	11.9305	Holmedal, Årjängs kommun	SE
+Kronan	o	59.6868	12.7890	Brunskog, Arvika kommun	SE
+Kronan	o	59.7824	12.0669	Järnskog, Eda kommun	SE
+Kronan	o	64.9202	19.4749	Norsjö kommun	SE
+Kronan	o	65.5598	21.1026	Älvsby, Älvsbyns kommun	SE
+Kronan	o	65.5947	22.1895	Luleå kommun	SE
+Kronanbacken	o	65.5973	22.1944	Luleå kommun	SE
+Kronas	o	56.3886	14.1465	Osby kommun	SE
+Kronbacka	o	59.5175	17.6818	Bro, Upplands-Bro kommun	SE
+Kronbacka	o	61.4996	16.3557	Arbrå, Bollnäs kommun	SE
+Kronbacken	o	58.5204	16.0137	Kimstad, Norrköpings kommun	SE
+Kronbacken	o	59.8104	17.2040	Nysätra, Enköpings kommun	SE
+Kronbaracken	o	64.0030	14.3729	Hotagen, Krokoms kommun	SE
+Kronbaracken	o	64.0987	15.6543	Alanäs, Strömsunds kommun	SE
+Kronbaracken	o	64.0993	15.6188	Ström, Strömsunds kommun	SE
+Kronberg	o	58.9400	17.8328	Ösmo, Nynäshamns kommun	SE
+Kronberg	o	59.7807	18.3244	Fasterna, Norrtälje kommun	SE
+Kronberga	o	58.2205	14.6797	Ödeshög, Ödeshögs kommun	SE
+Kronbergs	o	61.3229	16.0443	Alfta, Ovanåkers kommun	SE
+Kronborg	o	55.5899	12.9813	Malmö kommun	SE
+Kronborg	o	59.2379	17.1435	Åker, Strängnäs kommun	SE
+Kronborg	o	59.6873	17.1917	Härkeberga, Enköpings kommun	SE
+Kronby	o	64.0014	16.5634	Bodum, Strömsunds kommun	SE
+Krondal	o	59.6285	16.4180	Dingtuna, Västerås kommun	SE
+Krondal	o	59.6829	16.8056	Björksta, Västerås kommun	SE
+Krondiket	o	60.5956	15.5996	Falun, Falu kommun	SE
+Kroneberg	o	57.6982	13.1794	Toarp, Borås kommun	SE
+Kroneberg	o	58.9010	14.8067	Askersund, Askersunds kommun	SE
+Kroneborg	o	55.6982	13.3202	Hardeberga, Lunds kommun	SE
+Kronedal	o	55.4226	12.9646	Stora Hammar, Vellinge kommun	SE
+Kronedal	o	55.6554	13.3270	Dalby, Lunds kommun	SE
+Kronedal	o	57.9280	13.3738	Möne, Ulricehamns kommun	SE
+Kronehagen	o	56.8275	14.2371	Ryssby, Ljungby kommun	SE
+Kronehill	o	55.4636	13.2515	Fru Alstad, Trelleborgs kommun	SE
+Kroneholmen	o	56.5446	13.9731	Göteryd, Älmhults kommun	SE
+Kroneken	o	57.7576	14.2463	Rogberga, Jönköpings kommun	SE
+Kronekull	o	55.8942	13.6190	Fulltofta, Hörby kommun	SE
+Kronelund	o	57.0163	14.3146	Rydaholm, Värnamo kommun	SE
+Kronelund	o	58.2412	13.7069	Södra Kyrketorp, Falköpings kommun	SE
+Kronelund	o	59.2251	13.0990	Bro, Säffle kommun	SE
+Kronemåla	o	56.6736	15.0422	Nöbbele, Växjö kommun	SE
+Kronerud	o	58.5137	12.3855	Brålanda, Vänersborgs kommun	SE
+Kroneslätt	o	56.2318	12.8764	Ängelholm, Ängelholms kommun	SE
+Kroneslätt	o	56.9417	13.0638	Torup, Hylte kommun	SE
+Kronetorp	o	55.6371	13.0772	Burlöv, Burlövs kommun	SE
+Kronetorps mölla	o	55.6323	13.0923	Burlöv, Burlövs kommun	SE
+Kronfallet	o	58.5831	15.6847	Vånga, Norrköpings kommun	SE
+Kronfallet	o	58.5952	15.5366	Stjärnorp, Linköpings kommun	SE
+Kronfallet	o	58.6787	15.4388	Tjällmo, Motala kommun	SE
+Kronfors	o	65.8703	20.8405	Älvsby, Älvsbyns kommun	SE
+Krongård	o	65.2495	18.2375	Malå kommun	SE
+Krongårdarna	o	57.0294	16.0725	Långemåla, Högsby kommun	SE
+Krongården	o	55.4681	12.9936	Vellinge kommun	SE
+Krongården	o	57.3882	13.7327	Åsenhöga, Gnosjö kommun	SE
+Krongården	o	58.1446	16.2140	Gärdserum, Åtvidabergs kommun	SE
+Krongården	o	58.1474	16.4174	Tryserum, Valdemarsviks kommun	SE
+Krongården	o	58.2730	14.6999	Heda, Ödeshögs kommun	SE
+Krongården	o	58.2957	15.4050	Gammalkil, Linköpings kommun	SE
+Krongården	o	58.3014	15.4399	Gammalkil, Linköpings kommun	SE
+Krongården	o	58.3067	14.9376	Väderstad, Mjölby kommun	SE
+Krongården	o	58.3075	15.3884	Gammalkil, Linköpings kommun	SE
+Krongården	o	58.3095	14.8294	Svanshals, Ödeshögs kommun	SE
+Krongården	o	58.3347	15.3030	Östra Tollstad, Mjölby kommun	SE
+Krongården	o	58.3383	14.9004	Kumla, Mjölby kommun	SE
+Krongården	o	58.3488	15.0721	Högby, Mjölby kommun	SE
+Krongården	o	58.3611	15.2421	Veta, Mjölby kommun	SE
+Krongården	o	58.3740	15.3273	Viby, Mjölby kommun	SE
+Krongården	o	58.3889	15.0724	Skänninge, Mjölby kommun	SE
+Krongården	o	58.3929	14.7173	Rogslösa, Vadstena kommun	SE
+Krongården	o	58.4068	16.4239	Skönberga, Söderköpings kommun	SE
+Krongården	o	58.4129	15.4098	Rappestad, Linköpings kommun	SE
+Krongården	o	58.4174	15.0328	Allhelgona, Mjölby kommun	SE
+Krongården	o	58.4657	15.3597	Klockrike, Motala kommun	SE
+Krongården	o	58.4826	15.9233	Skärkind, Norrköpings kommun	SE
+Krongården	o	58.5210	15.1807	Ekebyborna, Motala kommun	SE
+Krongården	o	58.5724	15.8122	Vånga, Norrköpings kommun	SE
+Krongården	o	58.5766	16.3966	Konungsund, Norrköpings kommun	SE
+Krongården	o	58.7948	14.9705	Hammar, Askersunds kommun	SE
+Krongården	o	59.0416	16.3981	Floda, Katrineholms kommun	SE
+Krongården	o	59.2688	12.7846	Gillberga, Säffle kommun	SE
+Krongården	o	59.4488	15.4842	Fellingsbro, Lindesbergs kommun	SE
+Krongården	o	59.4525	15.7653	Medåker, Arboga kommun	SE
+Krongården	o	59.7739	18.5336	Husby-Sjuhundra, Norrtälje kommun	SE
+Kronhagen	o	58.4899	16.6694	Östra Ny, Norrköpings kommun	SE
+Kronhagen	o	58.5125	16.8200	Jonsberg, Norrköpings kommun	SE
+Kronhagen	o	58.5303	16.4335	Kuddby, Norrköpings kommun	SE
+Kronhagen	o	59.4119	17.6872	Hilleshög, Ekerö kommun	SE
+Kronhagen	o	59.7917	14.5277	Hällefors kommun	SE
+Kronhaget	o	59.6906	12.7909	Brunskog, Arvika kommun	SE
+Kronhagsberg	o	58.5113	16.8181	Jonsberg, Norrköpings kommun	SE
+Kronhallen	o	60.1636	12.5844	Lekvattnet, Torsby kommun	SE
+Kronheden	o	57.7052	14.1654	Barnarp, Jönköpings kommun	SE
+Kronhem	o	56.7660	14.5557	Skatelöv, Alvesta kommun	SE
+Kronhem	o	58.4554	15.1209	Styra, Motala kommun	SE
+Kronhem	o	59.7317	17.7566	Alsike, Knivsta kommun	SE
+Kronhemmet	o	58.3497	15.0201	Hogstad, Mjölby kommun	SE
+Kronholmen	o	56.5495	14.8311	Urshult, Tingsryds kommun	SE
+Kronholmen	o	56.6745	14.9810	Nöbbele, Växjö kommun	SE
+Kronholmen	o	58.3758	12.9612	Järpås, Lidköpings kommun	SE
+Kronholmen	o	62.6357	17.9315	Härnösand, Härnösands kommun	SE
+Kronholmen	o	65.7075	18.2082	Arjeplog, Arjeplogs kommun	SE
+Kronholmens gård	o	57.4514	18.0970	Västergarn, Gotland kommun	SE
+Kronhult	o	56.1689	12.8868	Ausås, Ängelholms kommun	SE
+Kronhult	o	57.6022	12.3669	Sätila, Marks kommun	SE
+Kronhult	o	57.7191	13.2198	Tvärred, Ulricehamns kommun	SE
+Kronhultsgård	o	56.8751	12.8611	Asige, Falkenbergs kommun	SE
+Kronhumpen	o	58.2205	15.1671	Åsbo, Boxholms kommun	SE
+Kronidan	o	66.4128	20.6510	Jokkmokk, Jokkmokks kommun	SE
+Kronkilen	o	64.0295	15.1974	Ström, Strömsunds kommun	SE
+Kronkojan	o	63.3673	13.3721	Undersåker, Åre kommun	SE
+Kronkullen	o	59.0009	12.3417	Laxarby, Bengtsfors kommun	SE
+Kronkullen	o	59.7823	12.0520	Järnskog, Eda kommun	SE
+Kronkvarn	o	58.4077	14.1380	Tibro kommun	SE
+Kronkvarn	o	58.4353	13.9237	Skövde kommun	SE
+Kronkvarn	o	59.7571	17.2394	Nysätra, Enköpings kommun	SE
+Kronkärr	o	59.0361	14.1601	Södra Råda, Gullspångs kommun	SE
+Kronliden	o	65.3534	20.4733	Piteå kommun	SE
+Kronliden	o	65.6310	20.7436	Älvsby, Älvsbyns kommun	SE
+Kronlund	o	57.7077	13.1296	Toarp, Borås kommun	SE
+Kronlund	o	64.3346	19.5038	Degerfors, Vindelns kommun	SE
+Kronlund	o	65.8370	17.7523	Arjeplog, Arjeplogs kommun	SE
+Kronmoren	o	60.1265	15.6935	Söderbärke, Smedjebackens kommun	SE
+Kronoberg	o	56.7300	14.9323	Östra Torsås, Växjö kommun	SE
+Kronoberg	o	56.9208	13.8505	Berga, Ljungby kommun	SE
+Kronoberg	o	56.9336	14.7943	Växjö kommun	SE
+Kronoberg	o	56.9800	14.5677	Lekaryd, Alvesta kommun	SE
+Kronoberg	o	56.9849	13.8041	Tannåker, Ljungby kommun	SE
+Kronoberg	o	57.0805	14.8155	Tjureda, Växjö kommun	SE
+Kronoberg	o	57.3777	15.3586	Skirö, Vetlanda kommun	SE
+Kronoberg	o	57.5483	16.1189	Tuna, Vimmerby kommun	SE
+Kronoberg	o	57.5798	13.0176	Sexdrega, Svenljunga kommun	SE
+Kronoberg	o	57.8307	12.3172	Stora Lundby, Lerums kommun	SE
+Kronoberg	o	57.8388	13.0547	Fristad, Borås kommun	SE
+Kronoberg	o	58.1159	15.4010	Ulrika, Linköpings kommun	SE
+Kronoberg	o	58.1410	12.2424	Upphärad, Trollhättan kommun	SE
+Kronoberg	o	58.2273	12.2717	Gärdhem, Trollhättan kommun	SE
+Kronoberg	o	58.3192	15.4371	Nykil, Linköpings kommun	SE
+Kronoberg	o	59.6833	14.6667	Hällefors kommun	SE
+Kronoberget	o	56.6759	13.1344	Tönnersjö, Halmstads kommun	SE
+Kronoberget	o	59.1978	14.6859	Kvistbro, Lekebergs kommun	SE
+Kronobergs hed	o	56.9681	14.5383	Kvenneberga, Alvesta kommun	SE
+Kronobergs hed	o	56.9693	14.5675	Lekaryd, Alvesta kommun	SE
+Kronobetet	o	55.6029	13.1030	Malmö kommun	SE
+Kronobo	o	57.1997	15.8014	Fågelfors, Högsby kommun	SE
+Kronobo	o	57.1999	15.7765	Fagerhult, Högsby kommun	SE
+Kronobo	o	57.3675	13.8481	Åsenhöga, Gnosjö kommun	SE
+Kronobo kvarn	o	57.2004	15.8017	Fågelfors, Högsby kommun	SE
+Kronoboda	o	56.9910	14.1291	Berga, Ljungby kommun	SE
+Kronoboda	o	57.1942	15.4601	Åseda, Uppvidinge kommun	SE
+Kronoborg	o	56.0483	12.8907	Hässlunda, Helsingborg kommun	SE
+Kronoborg	o	56.4067	13.0078	Hasslöv, Laholms kommun	SE
+Kronoborg	o	57.0474	14.5831	Moheda, Alvesta kommun	SE
+Kronoborg	o	57.1753	16.4228	Döderhult, Oskarshamns kommun	SE
+Kronoborg	o	57.5467	16.3077	Hjorted, Västerviks kommun	SE
+Kronoborg	o	57.7415	16.4247	Gladhammar, Västerviks kommun	SE
+Kronoborg	o	57.7462	15.7941	Södra Vi, Vimmerby kommun	SE
+Kronoborg	o	58.4166	16.0525	Gårdeby, Söderköpings kommun	SE
+Kronoborg	o	58.4513	16.2986	Drothem, Söderköpings kommun	SE
+Kronoborg	o	59.0310	16.2589	Floda, Katrineholms kommun	SE
+Kronoborg	o	59.2648	14.8454	Hidinge, Lekebergs kommun	SE
+Kronoborg	o	59.6939	15.7768	Hed, Skinnskattebergs kommun	SE
+Kronoborg	o	62.0428	15.3219	Färila, Ljusdals kommun	SE
+Kronoborg	o	63.8686	19.4823	Bjurholm, Bjurholms kommun	SE
+Kronoborg	o	64.6630	18.3787	Lycksele kommun	SE
+Kronoborgskojan	o	65.1640	19.0238	Malå kommun	SE
+Kronobotten	o	58.1723	12.5119	Lagmansered, Trollhättan kommun	SE
+Kronobäck	o	57.0046	13.8413	Dannäs, Värnamo kommun	SE
+Kronobäck	o	57.0152	16.4379	Mönsterås kommun	SE
+Kronobäck	o	57.0368	15.6547	Älghult, Uppvidinge kommun	SE
+Kronobäck	o	57.3186	15.8114	Tveta, Hultsfreds kommun	SE
+Kronobäck	o	57.4553	16.2639	Kristdala, Oskarshamns kommun	SE
+Kronobäck	o	57.5354	16.1138	Tuna, Vimmerby kommun	SE
+Kronobäck	o	65.1810	17.3703	Stensele, Storumans kommun	SE
+Kronodal	o	55.4077	13.4564	Tullstorp, Trelleborgs kommun	SE
+Kronodal	o	55.6675	14.0058	Fågeltofta, Tomelilla kommun	SE
+Kronodal	o	57.1812	16.4167	Döderhult, Oskarshamns kommun	SE
+Kronodal	o	57.7483	13.1438	Rångedala, Borås kommun	SE
+Kronodal	o	57.8256	13.2364	Södra Ving, Ulricehamns kommun	SE
+Kronodal	o	57.9399	13.2206	Od, Herrljunga kommun	SE
+Kronofors	o	58.0357	14.6346	Adelöv, Tranås kommun	SE
+Kronofur	o	57.1009	15.3051	Nottebäck, Uppvidinge kommun	SE
+Kronogärdet	o	57.5579	12.7974	Fritsla, Marks kommun	SE
+Kronogård	o	56.6683	12.9488	Snöstorp, Halmstads kommun	SE
+Kronogård	o	56.7884	12.7438	Rävinge, Halmstads kommun	SE
+Kronogård	o	56.9780	12.5242	Ljungby, Falkenbergs kommun	SE
+Kronogård	o	57.0677	14.8077	Tjureda, Växjö kommun	SE
+Kronogård	o	58.6021	11.3296	Kville, Tanums kommun	SE
+Kronogård	o	65.7089	19.0604	Arvidsjaur, Arvidsjaurs kommun	SE
+Kronogård	o	66.2283	19.8041	Jokkmokk, Jokkmokks kommun	SE
+Kronogårdarna	o	58.2395	14.2028	Norra Fågelås, Hjo kommun	SE
+Kronogården	o	56.4753	13.5659	Markaryd, Markaryds kommun	SE
+Kronogården	o	56.6490	14.0542	Pjätteryd, Älmhults kommun	SE
+Kronogården	o	56.7144	14.7299	Kalvsvik, Växjö kommun	SE
+Kronogården	o	56.8396	15.4704	Ekeberga, Lessebo kommun	SE
+Kronogården	o	56.8713	14.9747	Hemmesjö, Växjö kommun	SE
+Kronogården	o	56.8738	13.8395	Angelstad, Ljungby kommun	SE
+Kronogården	o	56.9219	13.8713	Berga, Ljungby kommun	SE
+Kronogården	o	56.9609	15.7742	Älghult, Uppvidinge kommun	SE
+Kronogården	o	56.9670	15.0896	Dädesjö, Växjö kommun	SE
+Kronogården	o	56.9704	14.2458	Rydaholm, Värnamo kommun	SE
+Kronogården	o	56.9806	14.9859	Gårdsby, Växjö kommun	SE
+Kronogården	o	57.0336	15.3744	Lenhovda, Uppvidinge kommun	SE
+Kronogården	o	57.0989	14.0516	Tånnö, Värnamo kommun	SE
+Kronogården	o	57.0997	15.3354	Nottebäck, Uppvidinge kommun	SE
+Kronogården	o	57.2654	15.4991	Virserum, Hultsfreds kommun	SE
+Kronogården	o	57.3195	15.4355	Stenberga, Vetlanda kommun	SE
+Kronogården	o	57.3322	15.6337	Virserum, Hultsfreds kommun	SE
+Kronogården	o	57.3445	12.4172	Horred, Marks kommun	SE
+Kronogården	o	57.3495	15.8346	Mörlunda, Hultsfreds kommun	SE
+Kronogården	o	57.4178	12.5336	Surteby-Kattunga, Marks kommun	SE
+Kronogården	o	57.4340	12.5173	Surteby-Kattunga, Marks kommun	SE
+Kronogården	o	57.4450	12.5681	Berghem, Marks kommun	SE
+Kronogården	o	57.4477	13.1762	Örsås, Svenljunga kommun	SE
+Kronogården	o	57.4479	15.0446	Vetlanda kommun	SE
+Kronogården	o	57.4635	15.0660	Vetlanda kommun	SE
+Kronogården	o	57.4776	12.4978	Fotskäl, Marks kommun	SE
+Kronogården	o	57.4908	12.6481	Skene, Marks kommun	SE
+Kronogården	o	57.4938	15.4074	Karlstorp, Vetlanda kommun	SE
+Kronogården	o	57.5094	15.5078	Karlstorp, Vetlanda kommun	SE
+Kronogården	o	57.5406	12.4780	Sätila, Marks kommun	SE
+Kronogården	o	57.5717	13.5732	Ljungsarp, Tranemo kommun	SE
+Kronogården	o	57.5882	13.2312	Länghem, Tranemo kommun	SE
+Kronogården	o	57.6151	13.3544	Månstad, Tranemo kommun	SE
+Kronogården	o	57.6310	13.5151	Dalstorp, Tranemo kommun	SE
+Kronogården	o	57.6673	14.6116	Barkeryd, Nässjö kommun	SE
+Kronogården	o	57.6733	13.4337	Gällstad, Ulricehamns kommun	SE
+Kronogården	o	57.6959	13.1310	Toarp, Borås kommun	SE
+Kronogården	o	57.7140	13.1327	Toarp, Borås kommun	SE
+Kronogården	o	57.7344	11.8052	Björlanda, Göteborgs kommun	SE
+Kronogården	o	57.7397	14.3055	Rogberga, Jönköpings kommun	SE
+Kronogården	o	57.7419	13.1656	Äspered, Borås kommun	SE
+Kronogården	o	57.7515	13.1379	Rångedala, Borås kommun	SE
+Kronogården	o	57.7623	14.3965	Lekeryd, Jönköpings kommun	SE
+Kronogården	o	57.7672	15.8143	Södra Vi, Vimmerby kommun	SE
+Kronogården	o	57.7869	11.8572	Säve, Göteborgs kommun	SE
+Kronogården	o	57.7937	14.4215	Lekeryd, Jönköpings kommun	SE
+Kronogården	o	57.8258	14.2891	Skärstad, Jönköpings kommun	SE
+Kronogården	o	57.8399	14.2820	Skärstad, Jönköpings kommun	SE
+Kronogården	o	57.8461	14.3223	Skärstad, Jönköpings kommun	SE
+Kronogården	o	57.8474	13.5397	Knätte, Ulricehamns kommun	SE
+Kronogården	o	57.8608	13.5750	Knätte, Ulricehamns kommun	SE
+Kronogården	o	57.8797	13.5705	Knätte, Ulricehamns kommun	SE
+Kronogården	o	57.8876	14.2950	Skärstad, Jönköpings kommun	SE
+Kronogården	o	57.8902	14.3819	Skärstad, Jönköpings kommun	SE
+Kronogården	o	57.9022	12.9003	Tämta, Borås kommun	SE
+Kronogården	o	57.9068	13.3422	Hällstad, Ulricehamns kommun	SE
+Kronogården	o	57.9609	14.0553	Gustav Adolf, Habo kommun	SE
+Kronogården	o	57.9906	13.4336	Börstig, Falköpings kommun	SE
+Kronogården	o	57.9983	13.5636	Kölaby, Ulricehamns kommun	SE
+Kronogården	o	58.0009	13.0767	Hov, Herrljunga kommun	SE
+Kronogården	o	58.0671	13.0014	Tarsled, Herrljunga kommun	SE
+Kronogården	o	58.1180	13.7582	Hångsdala, Tidaholms kommun	SE
+Kronogården	o	58.1547	12.3080	Upphärad, Trollhättan kommun	SE
+Kronogården	o	58.1783	12.2522	Rommele, Trollhättan kommun	SE
+Kronogården	o	58.2211	12.4024	Väne-Åsaka, Trollhättan kommun	SE
+Kronogården	o	58.2542	13.9859	Fröjered, Tidaholms kommun	SE
+Kronogården	o	58.2647	12.8801	Ryda, Vara kommun	SE
+Kronogården	o	58.2657	13.0162	Önum, Vara kommun	SE
+Kronogården	o	58.2695	12.3040	Trollhättan kommun	SE
+Kronogården	o	58.2944	11.5778	Bokenäs, Uddevalla kommun	SE
+Kronogården	o	58.2950	12.7022	Tengene, Grästorps kommun	SE
+Kronogården	o	58.3108	12.6838	Tengene, Grästorps kommun	SE
+Kronogården	o	58.3174	16.4605	Ringarum, Valdemarsviks kommun	SE
+Kronogården	o	58.3192	12.9256	Levene, Vara kommun	SE
+Kronogården	o	58.3253	15.3173	Östra Tollstad, Mjölby kommun	SE
+Kronogården	o	58.3307	11.6341	Skredsvik, Uddevalla kommun	SE
+Kronogården	o	58.3956	12.7648	Särestad, Grästorps kommun	SE
+Kronogården	o	58.4065	15.0998	Allhelgona, Mjölby kommun	SE
+Kronogården	o	58.4109	15.7911	Vårdsberg, Linköpings kommun	SE
+Kronogården	o	58.4124	12.8351	Täng, Grästorps kommun	SE
+Kronogården	o	58.4314	12.8490	Täng, Grästorps kommun	SE
+Kronogården	o	58.4687	15.9327	Gistad, Linköpings kommun	SE
+Kronogården	o	58.5071	13.7757	Berg, Skövde kommun	SE
+Kronogården	o	58.5122	11.3736	Bottna, Tanums kommun	SE
+Kronogården	o	58.5281	12.9861	Söne, Lidköpings kommun	SE
+Kronogården	o	58.5368	13.0692	Gösslunda, Lidköpings kommun	SE
+Kronogården	o	58.5642	14.1491	Bällefors, Töreboda kommun	SE
+Kronogården	o	58.6446	13.1876	Otterstad, Lidköpings kommun	SE
+Kronogården	o	58.6660	13.2010	Otterstad, Lidköpings kommun	SE
+Kronogården	o	58.8315	11.7069	Naverstad, Tanums kommun	SE
+Kronoholm	o	58.3110	12.5760	Flo, Grästorps kommun	SE
+Kronohöjd	o	56.7598	16.2740	Åby, Kalmar kommun	SE
+Kronolund	o	55.6558	13.1498	Uppåkra, Staffanstorps kommun	SE
+Kronolund	o	56.6719	12.7379	Söndrum, Halmstads kommun	SE
+Kronolund	o	56.9247	13.8688	Berga, Ljungby kommun	SE
+Kronolund	o	58.8517	16.9208	Råby-Rönö, Nyköpings kommun	SE
+Kronolägenheten	o	63.3358	17.3156	Ed, Sollefteå kommun	SE
+Kronomåla	o	56.9484	15.7831	Älghult, Uppvidinge kommun	SE
+Kronoparken	o	58.9153	11.9222	Dals-Ed kommun	SE
+Kronoparken	o	59.4040	13.5737	Karlstad, Karlstads kommun	SE
+Kronoparken	o	61.2813	12.8969	Transtrand, Malung-Sälens kommun	SE
+Kronoslätt	o	55.3675	13.3716	Hemmesdynge, Trelleborgs kommun	SE
+Kronoslätt	o	55.6347	13.1839	Tottarp, Staffanstorps kommun	SE
+Kronoslätt	o	57.0466	14.5818	Moheda, Alvesta kommun	SE
+Kronostugan	o	62.5815	16.1425	Torp, Ånge kommun	SE
+Kronotorp	o	55.6863	13.4290	Hällestad, Lunds kommun	SE
+Kronotorp	o	66.9500	22.7167	Pajala kommun	SE
+Kronovall	o	55.6314	13.1180	Görslöv, Staffanstorps kommun	SE
+Kronovall	o	55.6373	14.0285	Fågeltofta, Tomelilla kommun	SE
+Krons	o	56.9723	14.0222	Dörarp, Ljungby kommun	SE
+Krons	o	61.1392	15.9083	Alfta, Ovanåkers kommun	SE
+Kronsborg	o	56.6491	15.1674	Linneryd, Tingsryds kommun	SE
+Kronsborg	o	57.6835	15.9660	Frödinge, Vimmerby kommun	SE
+Kronsborg	o	58.5898	16.0488	Norrköping, Norrköpings kommun	SE
+Kronskogen	o	60.3112	12.9122	Fryksände, Torsby kommun	SE
+Kronsta	o	65.0509	20.0341	Jörn, Skellefteå kommun	SE
+Kronstad	o	58.1747	15.7284	Tjärstad, Kinda kommun	SE
+Kronstad	o	58.5703	15.8137	Vånga, Norrköpings kommun	SE
+Kronstadt	o	57.7832	15.7438	Södra Vi, Vimmerby kommun	SE
+Kronstorp	o	58.2689	15.5399	Nykil, Linköpings kommun	SE
+Kronstuga	o	63.0497	16.1919	Håsjö, Bräcke kommun	SE
+Kronstugan	o	58.0273	16.6665	Östra Ed, Valdemarsviks kommun	SE
+Kronstugan	o	60.3616	14.8179	Grangärde, Ludvika kommun	SE
+Kronstugan	o	60.5877	16.3047	Torsåker, Hofors kommun	SE
+Kronstugan	o	61.2927	13.5234	Älvdalen, Älvdalens kommun	SE
+Kronstugan	o	61.3106	15.6847	Ovanåker, Ovanåkers kommun	SE
+Kronstugan	o	61.5518	15.2399	Los, Ljusdals kommun	SE
+Kronstugan	o	61.9088	15.5143	Färila, Ljusdals kommun	SE
+Kronstugan	o	62.0119	15.4414	Färila, Ljusdals kommun	SE
+Kronstugan	o	62.1494	14.8115	Ytterhogdal, Härjedalens kommun	SE
+Kronstugan	o	62.1728	16.1277	Bjuråker, Hudiksvalls kommun	SE
+Kronstugan	o	62.3572	14.9527	Haverö, Ånge kommun	SE
+Kronstugan	o	62.6069	17.1630	Indal, Sundsvalls kommun	SE
+Kronstugan	o	62.6876	15.9712	Borgsjö, Ånge kommun	SE
+Kronstugan	o	62.8423	16.4929	Fors, Ragunda kommun	SE
+Kronstugan	o	63.2303	12.6314	Åre kommun	SE
+Kronstugan	o	63.3817	16.4797	Edsele, Sollefteå kommun	SE
+Kronsäter	o	60.4959	17.4303	Älvkarleby kommun	SE
+Kronsätter	o	58.4146	16.0541	Östra Ryd, Söderköpings kommun	SE
+Kronsågen	o	59.9976	16.7201	Norrby, Sala kommun	SE
+Kronsågen	o	66.9862	19.8339	Gällivare kommun	SE
+Krontallen	o	58.2959	15.6143	Skeda, Linköpings kommun	SE
+Krontegbråten	o	59.8663	12.7041	Gunnarskog, Arvika kommun	SE
+Krontjärn	o	64.6481	16.7430	Vilhelmina kommun	SE
+Krontorp	o	55.9743	14.3364	Trolle-Ljungby, Kristianstads kommun	SE
+Krontorp	o	56.5551	13.1859	Veinge, Laholms kommun	SE
+Krontorp	o	56.6152	12.9873	Eldsberga, Halmstads kommun	SE
+Krontorp	o	58.4382	14.0766	Tibro kommun	SE
+Krontorp	o	58.4801	13.9291	Frösve, Skövde kommun	SE
+Krontorp	o	58.4880	14.0872	Götlunda, Skövde kommun	SE
+Krontorp	o	58.4894	14.1489	Ransberg, Tibro kommun	SE
+Krontorp	o	58.5977	13.7034	Lugnås, Mariestads kommun	SE
+Krontorp	o	58.6020	13.5725	Kinne-Vedum, Götene kommun	SE
+Krontorp	o	58.6837	13.7363	Leksberg, Mariestads kommun	SE
+Krontorp	o	58.7153	13.8677	Mariestad, Mariestads kommun	SE
+Krontorp	o	58.7240	15.2110	Godegård, Motala kommun	SE
+Krontorp	o	58.8227	14.2602	Hova, Gullspångs kommun	SE
+Krontorp	o	58.8401	14.4413	Finnerödja, Laxå kommun	SE
+Krontorp	o	59.1648	14.2017	Visnum, Kristinehamns kommun	SE
+Krontorp	o	59.2301	14.5214	Degerfors kommun	SE
+Krontorp	o	59.4471	13.3762	Grava, Karlstads kommun	SE
+Krontorp	o	59.5455	14.6043	Grythyttan, Hällefors kommun	SE
+Krontorpet	o	56.5206	14.4947	Härlunda, Älmhults kommun	SE
+Krontorpet	o	59.4472	13.8192	Väse, Karlstads kommun	SE
+Krontorpet	o	59.6724	14.7819	Järnboås, Nora kommun	SE
+Kronudden	o	58.4922	16.6679	Östra Ny, Norrköpings kommun	SE
+Kronvald	o	57.2813	18.0996	Eksta, Gotland kommun	SE
+Kronvallen	o	61.9227	15.1365	Färila, Ljusdals kommun	SE
+Kronvallstorp	o	56.4608	12.9927	Skummeslöv, Laholms kommun	SE
+Kronäckerud	o	58.6440	12.4181	Erikstad, Melleruds kommun	SE
+Kronäng	o	56.7603	14.7170	Vederslöv, Växjö kommun	SE
+Kronäng	o	57.2512	13.3032	Burseryd, Gislaveds kommun	SE
+Kronäng	o	57.3737	13.4699	Båraryd, Gislaveds kommun	SE
+Kronäng	o	57.4698	12.6257	Skene, Marks kommun	SE
+Kronäng	o	57.4734	13.2803	Tranemo kommun	SE
+Kronäng	o	57.4825	12.4644	Fotskäl, Marks kommun	SE
+Kronäng	o	57.5108	13.0756	Sexdrega, Svenljunga kommun	SE
+Kronäng	o	57.5163	12.7207	Örby, Marks kommun	SE
+Kronäng	o	57.5165	12.3991	Sätila, Marks kommun	SE
+Kronäng	o	57.5551	12.5616	Hyssna, Marks kommun	SE
+Kronäng	o	57.5862	12.4913	Hyssna, Marks kommun	SE
+Kronäng	o	57.6153	12.4512	Björketorp, Härryda kommun	SE
+Kronäng	o	57.6948	13.1276	Toarp, Borås kommun	SE
+Kronäng	o	57.7201	13.1999	Äspered, Borås kommun	SE
+Kronäng	o	57.8421	13.0135	Fristad, Borås kommun	SE
+Kronäng	o	57.9038	13.3374	Hällstad, Ulricehamns kommun	SE
+Kronäng	o	58.0282	12.7761	Kullings-Skövde, Vårgårda kommun	SE
+Kronäng	o	58.3767	13.4570	Skara kommun	SE
+Kronäng	o	59.2709	16.7752	Kjula, Eskilstuna kommun	SE
+Kronäng	o	59.3434	16.7302	Kjula, Eskilstuna kommun	SE
+Kronängen	o	56.5646	14.2833	Virestad, Älmhults kommun	SE
+Kronängen	o	56.8050	14.6998	Vederslöv, Växjö kommun	SE
+Kronängen	o	57.9905	12.6193	Lena, Vårgårda kommun	SE
+Kronängen	o	58.0083	16.2762	Överum, Västerviks kommun	SE
+Kronängen	o	58.4040	16.3022	Drothem, Söderköpings kommun	SE
+Kronängen	o	58.4172	16.0519	Östra Ryd, Söderköpings kommun	SE
+Kronängen	o	58.7225	15.5977	Hällestad, Finspångs kommun	SE
+Kronängen	o	58.9736	17.1558	Ludgo, Nyköpings kommun	SE
+Kronängen	o	59.4977	16.3764	Rytterne, Västerås kommun	SE
+Kronåker	o	64.6420	18.4477	Lycksele kommun	SE
+Kronås	o	64.9259	19.9693	Norsjö kommun	SE
+Kronås	o	65.0367	18.6203	Lycksele kommun	SE
+Kronås	o	65.2923	17.9872	Sorsele kommun	SE
+Kronåsen	o	59.4265	17.9215	Sollentuna kommun	SE
+Kronörgården	o	63.4377	19.4672	Nordmaling, Nordmalings kommun	SE
+Krönbaden	o	57.7196	15.8378	Södra Vi, Vimmerby kommun	SE
+Krönet	o	59.8178	18.9205	Vätö, Norrtälje kommun	SE
+Krönet	o	65.4938	21.1470	Piteå kommun	SE
+Kröngården	o	57.7193	15.8336	Södra Vi, Vimmerby kommun	SE
+Krönsborg	o	57.6974	15.8360	Vimmerby kommun	SE
+Krönsborg	o	57.7928	15.8255	Djursdala, Vimmerby kommun	SE
+Krönsnäs	o	57.6861	15.8269	Vimmerby kommun	SE
+Lilla Kronstugan	o	61.8619	14.7746	Los, Ljusdals kommun	SE
+Nedre Kronoberg	o	59.6750	14.6781	Grythyttan, Hällefors kommun	SE
+Nedre Kronstugan	o	63.2346	17.0297	Långsele, Sollefteå kommun	SE
+Stora Kronogården	o	57.9924	12.6256	Lena, Vårgårda kommun	SE
+Stora Kronogården	o	57.9973	12.6506	Lena, Vårgårda kommun	SE
+Östra Kronan	o	65.5982	22.2040	Luleå kommun	SE
+Kronbacken	o	62.7724	21.1985	Vaasa, Österbotten	FI
+Kronberg	o	59.6737	10.2572	Holmestrand, Vestfold fylke	NO
+Kronborgdige	o	56.4333	8.6000	Struer Kommune, Mittjylland	DK
+Krondal	o	55.9475	9.4454	Ikast-Brande Kommune, Mittjylland	DK
+Krone	o	59.5038	10.1617	Holmestrand, Vestfold fylke	NO
+Kronlia	o	59.5056	10.1740	Holmestrand, Vestfold fylke	NO
+Kronvik	o	63.0535	21.5205	Vaasa, Österbotten	FI
+Krønge	o	54.7267	11.5094	Lolland Kommune, Själland	DK
+Kronfisket	v	64.7610	19.9464	Norsjö kommun	SE
+Kronholmsgatan	v	57.2211	16.4936	Döderhult, Oskarshamns kommun	SE
+Kronobodaviken	v	56.9876	14.1132	Berga, Ljungby kommun	SE
+Kronslåttviken	v	62.2535	16.7328	Attmar, Sundsvalls kommun	SE
+Kronstrands badvik	v	58.8769	13.8747	Torsö, Mariestads kommun	SE
+Kronsundet	v	61.1099	17.1479	Skog, Söderhamns kommun	SE
+Krontorpsviken	v	59.2304	14.5188	Degerfors kommun	SE
+Kronvallsviken	v	61.9169	15.1538	Färila, Ljusdals kommun	SE
+Kronviken	v	57.6985	18.3620	Väskinde, Gotland kommun	SE
+Kronviken	v	62.1643	16.1339	Bjuråker, Hudiksvalls kommun	SE
+Kronviken	v	62.1919	16.0941	Bjuråker, Hudiksvalls kommun	SE
+Kronviken	v	62.3345	13.7567	Hede, Härjedalens kommun	SE
+Kronviken	v	63.9396	20.3905	Sävar, Umeå kommun	SE
+Kronviken	v	65.8694	21.0905	Överluleå, Bodens kommun	SE

@@ -1,0 +1,566 @@
+Syvaske	T	46.3850	34.5468	Kherson	UA	4242
+Syvärinniska	T	61.0106	35.4781	Leningrad oblast	RU	2673	Voznesen’ye
+Syväri kraftverk	T	60.7999	33.7160	Leningrad oblast	RU	985	Svir'stroy
+Sývota	T	39.4073	20.2484	Epirus	GR	973
+Syvik	T	62.5500	6.3000	Møre og Romsdal	NO	586
+Syvalamm	s	61.4425	14.8765	Orsa kommun	SE
+Syvä Saivo	s	67.4954	21.1721	Kiruna kommun	SE
+Syväjoki	a	66.4861	23.5610	Övertorneå kommun	SE
+Syväjoki	a	66.9111	21.2260	Gällivare kommun	SE
+Syväjoki	a	66.9439	22.6583	Korpilombolo, Pajala kommun	SE
+Syväjoki	a	67.0200	22.4829	Tärendö, Pajala kommun	SE
+Syväjoki	a	67.3657	22.1686	Tärendö, Pajala kommun	SE
+Syväjoki	a	67.6726	21.9259	Kiruna kommun	SE
+Syväjärvi	s	66.1538	23.2954	Hietaniemi, Övertorneå kommun	SE
+Syväjärvi	s	66.4819	23.5287	Övertorneå kommun	SE
+Syväjärvi	s	66.8228	23.5310	Övertorneå kommun	SE
+Syväjärvi	s	66.9178	21.4900	Gällivare kommun	SE
+Syväjärvi	s	66.9215	21.2396	Gällivare kommun	SE
+Syväjärvi	s	67.0333	21.2793	Gällivare kommun	SE
+Syväjärvi	s	67.6565	20.9769	Kiruna kommun	SE
+Syväjärvi	s	67.7130	22.2070	Kiruna kommun	SE
+Syväjärvi	s	67.7240	22.2532	Kiruna kommun	SE
+Syväjärvi	s	67.7252	20.1028	Gällivare kommun	SE
+Syväjärvi	s	67.7572	20.0965	Kiruna kommun	SE
+Syväjärvi	s	67.7982	22.3576	Kiruna kommun	SE
+Syväjärvi	s	67.8371	20.8385	Kiruna kommun	SE
+Syväjärvi	s	67.8433	20.5790	Kiruna kommun	SE
+Syväjärvi	s	67.9048	20.2675	Kiruna kommun	SE
+Syväjärvi	s	68.1021	21.9464	Kiruna kommun	SE
+Syväjärvi	s	68.2673	22.3939	Karesuando, Kiruna kommun	SE
+Syväjärvi	s	68.3639	21.2379	Karesuando, Kiruna kommun	SE
+Syvälompolo	s	67.3307	20.6913	Gällivare kommun	SE
+Syvälompolo	s	68.0418	20.3817	Kiruna kommun	SE
+Syväoja	a	66.5326	23.7152	Övertorneå kommun	SE
+Syväoja	a	66.9333	22.6833	Norrbotten	SE
+Syväoja	a	67.5142	22.5444	Junosuando, Pajala kommun	SE
+Syväoja	s	67.5005	22.5624	Junosuando, Pajala kommun	SE
+Syväsuanto	a	66.7881	20.8332	Gällivare kommun	SE
+Syvävuopio	s	67.5341	20.0778	Gällivare kommun	SE
+Djupström	s	60.0992	24.4236	Mellersta Finland	FI		Syväjärvi
+Syvalampi	s	60.6328	12.4881	Åsnes, Innlandet fylke	NO
+Syvelltjärnen	s	60.1678	23.7387	Raaseporin, Nyland	FI
+Syverbekken	a	60.9114	12.3022	Våler, Innlandet fylke	NO
+Syverstad dammen	s	59.8508	10.4867	Asker, Akershus fylke	NO
+Syverstadvann	s	59.1914	11.2576	Sarpsborg, Østfold fylke	NO
+Syverstadvannbekken	a	59.1871	11.2581	Sarpsborg, Østfold fylke	NO
+Syverudbekken	a	59.6887	10.7612	Ås, Akershus fylke	NO
+Syverudtjern	s	59.8018	10.9109	Nordre Follo, Akershus fylke	NO
+Syvfisketjønn	s	64.7947	13.6852	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Syvra	a	60.1548	8.2341	Tinn, Telemark fylke	NO
+Syvretjønn	s	60.1255	8.3339	Tinn, Telemark fylke	NO
+Syvretjønne	s	60.1604	8.2385	Tinn, Telemark fylke	NO
+Syvreåe	a	60.1713	8.2406	Tinn, Telemark fylke	NO
+Syvråne	a	59.0882	7.7504	Valle, Agder fylke	NO
+Syvä Aittalompolo	s	68.2168	25.4487	Tunturi-Lappi, Lappland	FI
+Syvä Elinlampi	s	62.5608	30.8350	Joensuu, Norra Karelen	FI
+Syvä Harrijärvi	s	68.6913	27.2061	Pohjois-Lappi, Lappland	FI
+Syvä Heinilampi	s	64.1338	29.8259	Kehys-Kainuu, Kajanaland	FI
+Syvä Joukaisjärvi	s	69.1012	27.1701	Lappland	FI
+Syvä Karijärvi	s	67.5085	24.4659	Tunturi-Lappi, Lappland	FI
+Syvä Koivajärvi	s	67.9202	24.2039	Tunturi-Lappi, Lappland	FI
+Syvä Kotajärvi	s	62.1961	25.3690	Jyväskylä, Mellersta Finland	FI
+Syvä Kuusijärvi	s	64.1647	30.0091	Kajanaland	FI
+Syvä Lapinlampi	s	65.0698	29.0403	Kehys-Kainuu, Kajanaland	FI
+Syvä Leppilampi	s	66.0992	29.3854	Koillismaa, Norra Österbotten	FI
+Syvä Luikkilampi	s	64.5772	28.6710	Kehys-Kainuu, Kajanaland	FI
+Syvä Löytöjärvi	s	64.8107	28.4542	Kehys-Kainuu, Kajanaland	FI
+Syvä Mutajärvi	s	67.5238	24.4503	Tunturi-Lappi, Lappland	FI
+Syvä Paltojärvi	s	68.6753	27.3397	Lappland	FI
+Syvä Puljujärvi	s	67.9060	25.0845	Tunturi-Lappi, Lappland	FI
+Syvä Rahelampi	s	63.4190	30.7152		FI
+Syvä Sikajärvi	s	67.7179	25.3764	Tunturi-Lappi, Lappland	FI
+Syvä Suottajärvi	s	65.4869	29.4322	Kehys-Kainuu, Kajanaland	FI
+Syvä Susijärvi	s	65.2474	25.3955	Oulu, Norra Österbotten	FI
+Syvä Särkijärvi	s	61.3312	26.6774	Mikkeli, Södra Savolax	FI
+Syvä Tepastojoki	a	68.0336	24.6539	Lappland	FI
+Syvä Tervajärvi	s	64.0252	29.7068	Kehys-Kainuu, Kajanaland	FI
+Syvä Tulilampi	s	64.7492	28.4446	Kehys-Kainuu, Kajanaland	FI
+Syvä Valkjärvi	s	60.7500	27.7500	Kymmenedalen	FI
+Syvä Vehkajärvi	s	61.0177	27.6028	Lappeenranta, Södra Karelen	FI
+Syvä Vuontisjärvi	s	67.1805	25.9126	Lappland	FI
+Syvä-Antias	s	60.3317	24.5378	Helsinki sub-region, Nyland	FI
+Syvä-Hattu	s	63.7445	24.5812	Ylivieska, Norra Österbotten	FI
+Syvä-Hoilua	s	65.4821	29.4489	Kehys-Kainuu, Kajanaland	FI
+Syvä-Kaija	s	63.6932	27.6188	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvä-Kaituri	s	63.4186	30.5829	Pielisen Karjala, Norra Karelen	FI
+Syvä-Kaleton	s	62.4910	30.1841	Joensuu, Norra Karelen	FI
+Syvä-Kankainen	s	63.4077	28.0910	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvä-Karangainen	s	64.1812	30.2765	Kehys-Kainuu, Kajanaland	FI
+Syvä-Kinnunen	s	64.5096	28.8381	Kehys-Kainuu, Kajanaland	FI
+Syvä-Kokko	s	64.7030	28.8998	Kehys-Kainuu, Kajanaland	FI
+Syvä-Koppeloinen	s	63.8496	29.5255	Pielisen Karjala, Norra Karelen	FI
+Syvä-Kumpunen	s	63.0637	27.6532	Kuopio, Landskapet Norra Savolax	FI
+Syvä-Lotto	s	64.0232	30.2758	Kehys-Kainuu, Kajanaland	FI
+Syvä-Niminen	s	63.9514	28.8882	Kajaani, Kajanaland	FI
+Syvä-Paavila	s	63.4626	30.4580	Pielisen Karjala, Norra Karelen	FI
+Syvä-Pölläkkä	s	62.1738	26.6011	Mikkeli, Södra Savolax	FI
+Syvä-Rekule	s	66.6096	27.2297	Itä-Lappi, Lappland	FI
+Syvä-Ruokonen	s	61.2387	26.4830	Kouvola, Kymmenedalen	FI
+Syvä-Rääkky	s	65.0926	28.3768	Kehys-Kainuu, Kajanaland	FI
+Syvä-Salminen	s	63.2819	27.9476	Kuopio, Landskapet Norra Savolax	FI
+Syvä-Sammatti	s	62.4340	23.6687	Kuusiokunnat, Södra Österbotten	FI
+Syvä-Sotkanen	s	63.8610	24.4048	Ylivieska, Norra Österbotten	FI
+Syvä-Särki	s	62.3389	28.2752	Varkaus, Landskapet Norra Savolax	FI
+Syvä-Teerinen	s	64.9073	28.6363	Kehys-Kainuu, Kajanaland	FI
+Syvä-Äylä	s	64.7827	29.6440	Kehys-Kainuu, Kajanaland	FI
+Syväaro	s	66.3920	29.5103	Koillismaa, Norra Österbotten	FI
+Syvähaudanströömi	a	61.7582	22.8232	Luoteis-Pirkanmaa, Birkaland	FI
+Syväjoki	a	62.0667	28.8040	Savonlinna, Södra Savolax	FI
+Syväjoki	a	62.7128	24.2019	Järviseutu, Södra Österbotten	FI
+Syväjoki	a	62.8256	24.3713	Järviseutu, Södra Österbotten	FI
+Syväjoki	a	63.0431	26.1573	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjoki	a	63.5286	29.6109	Pielisen Karjala, Norra Karelen	FI
+Syväjoki	a	63.7227	27.4231	Ylä-Savo, Landskapet Norra Savolax	FI
+Syväjoki	a	64.1120	27.3543	Kajanaland	FI
+Syväjoki	a	64.2289	28.4805	Kajaani, Kajanaland	FI
+Syväjoki	a	64.3469	27.4930	Kajaani, Kajanaland	FI
+Syväjoki	a	64.6059	27.6023	Kehys-Kainuu, Kajanaland	FI
+Syväjoki	a	64.6967	29.2925	Kehys-Kainuu, Kajanaland	FI
+Syväjoki	a	64.7023	28.2580	Kajanaland	FI
+Syväjoki	a	65.0294	27.6614	Kehys-Kainuu, Kajanaland	FI
+Syväjoki	a	65.8297	29.9708	Koillismaa, Norra Österbotten	FI
+Syväjyrhämä	a	67.9836	24.8523	Tunturi-Lappi, Lappland	FI
+Syväjärvenoja	a	66.8032	25.1447	Rovaniemi, Lappland	FI
+Syväjärvenoja	a	66.9129	25.6254	Rovaniemi, Lappland	FI
+Syväjärvenpuro	a	63.1073	24.8369	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvenpuro	a	63.5810	25.3320	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvensuvanto	a	68.6863	27.0009	Pohjois-Lappi, Lappland	FI
+Syväjärvi	s	60.1879	23.7041	Helsinki sub-region, Nyland	FI
+Syväjärvi	s	60.3790	23.3657	Egentliga Finland	FI
+Syväjärvi	s	60.6739	25.9155	Porvoo, Nyland	FI
+Syväjärvi	s	60.6948	27.5461	Kymmenedalen	FI
+Syväjärvi	s	60.7167	27.9000	Södra Karelen	FI
+Syväjärvi	s	60.7396	27.4500	Kymmenedalen	FI
+Syväjärvi	s	60.8126	28.1381	Lappeenranta, Södra Karelen	FI
+Syväjärvi	s	61.2057	25.8644	Lahti, Päijänne-Tavastland	FI
+Syväjärvi	s	61.2378	25.0256	Hämeenlinna, Egentliga Tavastland	FI
+Syväjärvi	s	61.2700	28.6626	Imatra, Södra Karelen	FI
+Syväjärvi	s	61.3089	26.6701	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.3247	28.8596	Imatra, Södra Karelen	FI
+Syväjärvi	s	61.3372	27.3588	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.3781	22.6390	Birkaland	FI
+Syväjärvi	s	61.3840	27.3596	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.3867	24.5481	Tampere, Birkaland	FI
+Syväjärvi	s	61.4076	23.9570	Tampere, Birkaland	FI
+Syväjärvi	s	61.5136	28.2649	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.5352	24.8664	Tampere, Birkaland	FI
+Syväjärvi	s	61.5359	27.4342	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.5595	24.7982	Tampere, Birkaland	FI
+Syväjärvi	s	61.5682	22.8811	Lounais-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	61.5729	28.5467	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.6116	27.4286	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.6267	28.4394	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	61.6381	25.4079	Tampere, Birkaland	FI
+Syväjärvi	s	61.6394	23.9982	Tampere, Birkaland	FI
+Syväjärvi	s	61.7008	24.7577	Egentliga Finland	FI
+Syväjärvi	s	61.7020	24.2229	Tampere, Birkaland	FI
+Syväjärvi	s	61.7281	28.3604	Savonlinna, Södra Savolax	FI
+Syväjärvi	s	61.7397	25.0870	Tampere, Birkaland	FI
+Syväjärvi	s	61.7590	23.9715	Tampere, Birkaland	FI
+Syväjärvi	s	61.7949	27.8423	Pieksämäki, Södra Savolax	FI
+Syväjärvi	s	61.7967	24.6315	Tampere, Birkaland	FI
+Syväjärvi	s	61.8040	23.4993	Tampere, Birkaland	FI
+Syväjärvi	s	61.8592	28.0820	Pieksämäki, Södra Savolax	FI
+Syväjärvi	s	61.8934	21.8769	Södra Savolax	FI
+Syväjärvi	s	61.8998	24.6906	Jämsä, Mellersta Finland	FI
+Syväjärvi	s	61.9134	24.3115	Ylä-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	61.9298	25.2469	Jämsä, Mellersta Finland	FI
+Syväjärvi	s	61.9955	26.7586	Mikkeli, Södra Savolax	FI
+Syväjärvi	s	62.0488	25.3631	Jyväskylä, Mellersta Finland	FI
+Syväjärvi	s	62.1881	23.8805	Ylä-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	62.1944	23.1367	Luoteis-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	62.1966	24.1451	Ylä-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	62.2473	23.8909	Ylä-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	62.2915	23.5341	Ylä-Pirkanmaa, Birkaland	FI
+Syväjärvi	s	62.4000	28.4000	Södra Savolax	FI
+Syväjärvi	s	62.4256	25.6500	Jyväskylä, Mellersta Finland	FI
+Syväjärvi	s	62.4653	26.0818	Jyväskylä, Mellersta Finland	FI
+Syväjärvi	s	62.4686	23.6888	Kuusiokunnat, Södra Österbotten	FI
+Syväjärvi	s	62.5811	31.1513	Joensuu, Norra Karelen	FI
+Syväjärvi	s	62.6162	28.5445	Koillis-Savo, Landskapet Norra Savolax	FI
+Syväjärvi	s	62.6204	26.8050	Sisä-Savo, Landskapet Norra Savolax	FI
+Syväjärvi	s	62.6477	26.7051	Sisä-Savo, Landskapet Norra Savolax	FI
+Syväjärvi	s	62.6608	28.5637	Koillis-Savo, Landskapet Norra Savolax	FI
+Syväjärvi	s	62.6613	23.9395	Kuusiokunnat, Södra Österbotten	FI
+Syväjärvi	s	62.6742	31.3626	Joensuu, Norra Karelen	FI
+Syväjärvi	s	62.7497	25.8759	Äänekoski, Mellersta Finland	FI
+Syväjärvi	s	62.8727	25.3834	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	62.9652	25.2792	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.0463	31.3309	Norra Karelen	FI
+Syväjärvi	s	63.0822	24.8685	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.2030	25.4556	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.2538	28.9625	Joensuu, Norra Karelen	FI
+Syväjärvi	s	63.2917	25.6377	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.3461	25.8784	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.3983	26.4406	Ylä-Savo, Landskapet Norra Savolax	FI
+Syväjärvi	s	63.5736	25.3510	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväjärvi	s	63.5782	30.0784	Pielisen Karjala, Norra Karelen	FI
+Syväjärvi	s	63.6187	25.1757	Nivala-Haapajärvi, Norra Österbotten	FI
+Syväjärvi	s	63.6598	23.8060	Kokkola, Mellersta Österbotten	FI
+Syväjärvi	s	63.9500	25.2667	Norra Österbotten	FI
+Syväjärvi	s	64.0260	28.6790	Kajanaland	FI
+Syväjärvi	s	64.0575	29.5539	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.1912	29.2101	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.2670	26.2451	Norra Österbotten	FI
+Syväjärvi	s	64.3818	27.0627	Norra Österbotten	FI
+Syväjärvi	s	64.5078	26.6497	Norra Österbotten	FI
+Syväjärvi	s	64.5961	26.4746	Norra Österbotten	FI
+Syväjärvi	s	64.6076	27.5935	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.6683	27.5090	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.7419	28.2422	Kajanaland	FI
+Syväjärvi	s	64.7913	29.0619	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.8303	29.1637	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.8951	29.3890	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	64.9410	25.7423	Oulu, Norra Österbotten	FI
+Syväjärvi	s	64.9812	28.9119	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	65.0492	28.7420	Kehys-Kainuu, Kajanaland	FI
+Syväjärvi	s	66.2540	26.8342	Rovaniemi, Lappland	FI
+Syväjärvi	s	66.3734	28.6004	Lappland	FI
+Syväjärvi	s	66.4440	24.0776	Torniolaakso, Lappland	FI
+Syväjärvi	s	66.8195	25.1498	Lappland	FI
+Syväjärvi	s	66.8625	24.1323	Lappland	FI
+Syväjärvi	s	66.9203	25.6479	Lappland	FI
+Syväjärvi	s	67.0410	27.6990	Itä-Lappi, Lappland	FI
+Syväjärvi	s	67.1128	24.0793	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	67.1482	27.5600	Itä-Lappi, Lappland	FI
+Syväjärvi	s	67.2838	25.9206	Lappland	FI
+Syväjärvi	s	67.4234	24.5080	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	67.4455	24.9237	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	67.4767	27.0713	Pohjois-Lappi, Lappland	FI
+Syväjärvi	s	68.0722	24.8303	Lappland	FI
+Syväjärvi	s	68.0969	23.3997	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	68.1044	23.4997	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	68.3424	23.2168	Lappland	FI
+Syväjärvi	s	68.4096	23.4320	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	68.6146	22.5624	Tunturi-Lappi, Lappland	FI
+Syväjärvi	s	68.7133	26.9978	Lappland	FI
+Syväjärvi	s	68.9963	28.2731	Pohjois-Lappi, Lappland	FI
+Syväjärvi	s	69.1462	27.9605	Pohjois-Lappi, Lappland	FI
+Syväjärvi	s	69.1598	27.0484	Pohjois-Lappi, Lappland	FI
+Syväjärvi	s	69.2654	28.1675	Pohjois-Lappi, Lappland	FI
+Syväkoste	a	67.2009	25.2275	Tunturi-Lappi, Lappland	FI
+Syväkulju	s	65.0141	24.6018	Oulu, Norra Österbotten	FI
+Syvälahti	s	60.7295	24.1787	Egentliga Tavastland	FI
+Syvälahti	s	62.8934	29.6871	Joensuu, Norra Karelen	FI
+Syvälahti	s	63.8801	26.8849	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvälahti	s	66.6166	27.6855	Itä-Lappi, Lappland	FI
+Syvälammi	s	61.3894	23.8982	Tampere, Birkaland	FI
+Syvälammi	s	61.9614	23.6701	Tampere, Birkaland	FI
+Syvälammi	s	61.9971	23.6366	Tampere, Birkaland	FI
+Syvälamminoja	a	65.4751	27.6079	Oulunkaari, Norra Österbotten	FI
+Syvälammit	s	62.0894	24.8589	Jämsä, Mellersta Finland	FI
+Syvälammit	s	63.8390	28.7311	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	a	66.0971	29.6294	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	60.2360	24.2391	Nyland	FI
+Syvälampi	s	60.3637	23.8947	Helsinki sub-region, Nyland	FI
+Syvälampi	s	60.3699	23.6483	Egentliga Finland	FI
+Syvälampi	s	60.6899	27.6775	Kotka-Hamina, Kymmenedalen	FI
+Syvälampi	s	60.7497	27.8942	Lappeenranta, Södra Karelen	FI
+Syvälampi	s	60.7793	27.2956	Kotka-Hamina, Kymmenedalen	FI
+Syvälampi	s	60.8004	27.1859	Kouvola, Kymmenedalen	FI
+Syvälampi	s	60.8606	28.0596	Lappeenranta, Södra Karelen	FI
+Syvälampi	s	60.9886	27.0175	Kouvola, Kymmenedalen	FI
+Syvälampi	s	60.9948	27.2581	Lappeenranta, Södra Karelen	FI
+Syvälampi	s	61.1889	27.0061	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.2642	27.0699	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.3407	27.2371	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.3706	27.1608	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.4296	26.1002	Lahti, Päijänne-Tavastland	FI
+Syvälampi	s	61.5106	26.3964	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.5365	27.5735	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.6256	28.9351	Savonlinna, Södra Savolax	FI
+Syvälampi	s	61.6489	27.0236	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.6963	27.4984	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.7159	27.7772	Pieksämäki, Södra Savolax	FI
+Syvälampi	s	61.7542	27.8538	Pieksämäki, Södra Savolax	FI
+Syvälampi	s	61.7603	29.6552	Keski-Karjala, Norra Karelen	FI
+Syvälampi	s	61.7824	27.0553	Mikkeli, Södra Savolax	FI
+Syvälampi	s	61.9418	25.7011	Jyväskylä, Mellersta Finland	FI
+Syvälampi	s	61.9499	30.1354	Keski-Karjala, Norra Karelen	FI
+Syvälampi	s	61.9533	26.9442	Mikkeli, Södra Savolax	FI
+Syvälampi	s	62.0677	28.7991	Savonlinna, Södra Savolax	FI
+Syvälampi	s	62.1079	29.0809	Savonlinna, Södra Savolax	FI
+Syvälampi	s	62.1352	29.1862	Savonlinna, Södra Savolax	FI
+Syvälampi	s	62.2266	24.4339	Keuruu, Mellersta Finland	FI
+Syvälampi	s	62.2678	28.5569	Varkaus, Landskapet Norra Savolax	FI
+Syvälampi	s	62.2728	30.7601	Keski-Karjala, Norra Karelen	FI
+Syvälampi	s	62.3427	27.6550	Pieksämäki, Södra Savolax	FI
+Syvälampi	s	62.3619	29.1101	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.3714	25.4642	Jyväskylä, Mellersta Finland	FI
+Syvälampi	s	62.4177	30.6985	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.4289	30.7369	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.4382	30.3459	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.4952	28.6245	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.5006	25.7659	Jyväskylä, Mellersta Finland	FI
+Syvälampi	s	62.5479	25.1664	Mellersta Finland	FI
+Syvälampi	s	62.5543	27.8448	Varkaus, Landskapet Norra Savolax	FI
+Syvälampi	s	62.5589	30.2296	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.6165	30.2571	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.6293	29.3475	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.6617	30.3370	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.6733	29.9164	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.7612	31.2983	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.8319	30.5035	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.8459	31.4854	Joensuu, Norra Karelen	FI
+Syvälampi	s	62.9144	27.8113	Kuopio, Landskapet Norra Savolax	FI
+Syvälampi	s	62.9606	30.0227	Joensuu, Norra Karelen	FI
+Syvälampi	s	63.0893	27.4630	Kuopio, Landskapet Norra Savolax	FI
+Syvälampi	s	63.1932	29.0385	Joensuu, Norra Karelen	FI
+Syvälampi	s	63.2164	24.7539	Kaustinen, Mellersta Österbotten	FI
+Syvälampi	s	63.2414	30.6643	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.2919	30.9941	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.3261	28.4615	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.3645	27.9149	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.3703	28.4616	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.4348	25.0649	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syvälampi	s	63.4377	28.2403	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.4517	28.8269	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.4682	28.6039	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.5665	27.9821	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.6883	29.5832	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.6981	27.0950	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.7226	27.4149	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvälampi	s	63.7350	29.3757	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.7720	29.9358	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	63.8032	29.4223	Pielisen Karjala, Norra Karelen	FI
+Syvälampi	s	63.8591	29.9689	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	63.9582	29.7192	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	63.9899	28.0631	Kajaani, Kajanaland	FI
+Syvälampi	s	64.0032	29.0322	Kajaani, Kajanaland	FI
+Syvälampi	s	64.0684	30.0567	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.1241	27.6432	Kajaani, Kajanaland	FI
+Syvälampi	s	64.1254	29.8187	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.2999	27.8317	Kajaani, Kajanaland	FI
+Syvälampi	s	64.3669	29.5753	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.4334	29.2521	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.4334	29.4002	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.4581	29.5578	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.4723	29.3784	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.5483	29.5921	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.6138	28.9396	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.6221	25.4074	Raahe, Norra Österbotten	FI
+Syvälampi	s	64.6877	29.4670	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	64.7899	27.9442	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	65.0737	25.8251	Oulu, Norra Österbotten	FI
+Syvälampi	s	65.2601	26.6333	Oulunkaari, Norra Österbotten	FI
+Syvälampi	s	65.3107	25.6104	Oulu, Norra Österbotten	FI
+Syvälampi	s	65.3729	29.6448	Kehys-Kainuu, Kajanaland	FI
+Syvälampi	s	65.5603	28.5932	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	65.7439	29.3922	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	65.7688	29.2429	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	65.8145	30.0947	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	65.9102	26.6403	Rovaniemi, Lappland	FI
+Syvälampi	s	65.9219	28.1853	Itä-Lappi, Lappland	FI
+Syvälampi	s	66.0068	29.3375	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.0169	29.1351	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.0293	28.6971	Itä-Lappi, Lappland	FI
+Syvälampi	s	66.0397	29.0690	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.0464	28.0278	Itä-Lappi, Lappland	FI
+Syvälampi	s	66.1062	24.8449	Kemi-Tornio, Lappland	FI
+Syvälampi	s	66.1680	29.7999	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.1846	25.1593	Kemi-Tornio, Lappland	FI
+Syvälampi	s	66.1966	29.5232	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.3232	26.5825	Rovaniemi, Lappland	FI
+Syvälampi	s	66.3251	26.0084	Rovaniemi, Lappland	FI
+Syvälampi	s	66.3765	28.6160	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.3809	29.1182	Koillismaa, Norra Österbotten	FI
+Syvälampi	s	66.5935	26.8656	Itä-Lappi, Lappland	FI
+Syvälampi	s	66.8180	26.5608	Rovaniemi, Lappland	FI
+Syvälampi	s	67.0456	27.6739	Itä-Lappi, Lappland	FI
+Syvälantto	s	68.4600	22.9504	Tunturi-Lappi, Lappland	FI
+Syvälantto	s	68.4948	23.2279	Tunturi-Lappi, Lappland	FI
+Syvälompola	s	68.9804	28.6274	Pohjois-Lappi, Lappland	FI
+Syvälompolo	s	66.9334	24.4742	Torniolaakso, Lappland	FI
+Syvämaisenjärvi	s	60.9294	28.1910	Lappeenranta, Södra Karelen	FI
+Syvämukka	a	67.9732	23.9320	Tunturi-Lappi, Lappland	FI
+Syvämukka	a	68.0282	25.2207	Tunturi-Lappi, Lappland	FI
+Syvän-Äylän Joki	a	64.7775	29.6340	Kehys-Kainuu, Kajanaland	FI
+Syvänen	s	62.5617	28.1091	Varkaus, Landskapet Norra Savolax	FI
+Syvänen	s	63.3225	25.2610	Mellersta Finland	FI
+Syvänjoki	a	62.4051	28.3306	Joensuu, Norra Karelen	FI
+Syvänjoki	a	65.0253	29.5771	Kehys-Kainuu, Kajanaland	FI
+Syvänjärven Kylkeinen	s	63.0406	31.3562	Joensuu, Norra Karelen	FI
+Syvänjärvenoja	a	66.8462	24.1458	Torniolaakso, Lappland	FI
+Syvänjärvi	s	65.0208	29.5947	Kajanaland	FI
+Syvänkostea	a	67.3028	23.7398		FI
+Syvänkurunjärvi	s	67.2117	24.4038	Tunturi-Lappi, Lappland	FI
+Syvänkurunlampi	s	66.3518	28.4980	Itä-Lappi, Lappland	FI
+Syvänkurunoja	a	66.1654	25.4398	Kemi-Tornio, Lappland	FI
+Syvänkurunoja	a	67.0110	25.8901	Rovaniemi, Lappland	FI
+Syvänkurunoja	a	67.8218	23.9216	Tunturi-Lappi, Lappland	FI
+Syvänlahdenjärvi	s	65.6077	25.1051	Kemi-Tornio, Lappland	FI
+Syvänlahdenpuro	a	62.1320	29.1991	Savonlinna, Södra Savolax	FI
+Syvänlahdensuu	s	61.9820	25.7016	Jyväskylä, Mellersta Finland	FI
+Syvänlamminoja	a	66.3984	29.1224	Koillismaa, Norra Österbotten	FI
+Syvänlamminpuro	a	62.6262	30.2572	Joensuu, Norra Karelen	FI
+Syvänlamminpuro	a	62.7356	27.6126	Kuopio, Landskapet Norra Savolax	FI
+Syvänlamminpuro	a	63.8279	28.7496	Pielisen Karjala, Norra Karelen	FI
+Syvänlamminpuro	a	66.1641	29.7604	Koillismaa, Norra Österbotten	FI
+Syvänlampi	s	62.5671	30.7527	Joensuu, Norra Karelen	FI
+Syvänlampi	s	62.7451	27.5719	Kuopio, Landskapet Norra Savolax	FI
+Syvänlampi	s	63.5992	29.7105	Pielisen Karjala, Norra Karelen	FI
+Syvänlosonlahti	s	62.0235	29.9432	Keski-Karjala, Norra Karelen	FI
+Syvänniemenselkä	s	62.1404	29.2240	Savonlinna, Södra Savolax	FI
+Syvännoronpuro	a	64.4712	28.8037	Kajaani, Kajanaland	FI
+Syvännoronpuro	a	65.8118	29.0803	Koillismaa, Norra Österbotten	FI
+Syvänoja	a	60.4784	25.3559	Helsinki sub-region, Nyland	FI
+Syvänoja	a	61.2463	23.5720	Tampere, Birkaland	FI
+Syvänoja	a	64.9913	29.5870	Kehys-Kainuu, Kajanaland	FI
+Syvänojanjärvi	s	65.7047	24.8364	Kemi-Tornio, Lappland	FI
+Syvänojanpuro	a	64.2026	28.4127	Kajaani, Kajanaland	FI
+Syvänoro	a	64.8261	27.8354	Kehys-Kainuu, Kajanaland	FI
+Syvänoro	a	64.9939	27.9591	Kehys-Kainuu, Kajanaland	FI
+Syvänperä	s	64.2092	29.3136	Kajanaland	FI
+Syvänperänlahti	s	64.8962	29.5467	Kehys-Kainuu, Kajanaland	FI
+Syvänperänpuro	a	64.8970	29.5527	Kehys-Kainuu, Kajanaland	FI
+Syvänpuro	a	63.3999	28.1305	Koillis-Savo, Landskapet Norra Savolax	FI
+Syvänpuro	a	64.0183	29.7396	Kehys-Kainuu, Kajanaland	FI
+Syvänpäänlampi	s	60.9418	27.4608	Lappeenranta, Södra Karelen	FI
+Syvänpäänpuro	a	63.9865	29.9646	Kehys-Kainuu, Kajanaland	FI
+Syvänselkä	s	63.4727	26.2413	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvänsi	s	62.3414	27.5249	Södra Savolax	FI
+Syvänuuronpuro	a	62.5971	30.7225	Joensuu, Norra Karelen	FI
+Syväoja	a	60.4606	23.9260	Helsinki sub-region, Nyland	FI
+Syväoja	a	60.4834	23.4075	Salo, Egentliga Finland	FI
+Syväoja	a	60.5469	25.1708	Nyland	FI
+Syväoja	a	60.7232	26.9225	Kouvola, Kymmenedalen	FI
+Syväoja	a	60.7742	27.3830	Kotka-Hamina, Kymmenedalen	FI
+Syväoja	a	60.8102	28.1347	Lappeenranta, Södra Karelen	FI
+Syväoja	a	60.8550	24.8090	Egentliga Tavastland	FI
+Syväoja	a	61.1429	24.5814	Hämeenlinna, Egentliga Tavastland	FI
+Syväoja	a	61.4119	26.5132	Mikkeli, Södra Savolax	FI
+Syväoja	a	61.4400	24.6901	Tampere, Birkaland	FI
+Syväoja	a	61.5188	23.2739	Tampere, Birkaland	FI
+Syväoja	a	61.5430	23.8149	Tampere, Birkaland	FI
+Syväoja	a	61.5490	25.8108	Lahti, Päijänne-Tavastland	FI
+Syväoja	a	61.5984	22.7593	Lounais-Pirkanmaa, Birkaland	FI
+Syväoja	a	61.6384	24.0754	Tampere, Birkaland	FI
+Syväoja	a	61.7571	24.0399	Tampere, Birkaland	FI
+Syväoja	a	61.7880	23.8709	Tampere, Birkaland	FI
+Syväoja	a	61.8199	27.1307	Mikkeli, Södra Savolax	FI
+Syväoja	a	62.0014	24.7909	Jämsä, Mellersta Finland	FI
+Syväoja	a	62.0694	22.2549	Pohjois-Satakunta, Satakunta	FI
+Syväoja	a	62.2673	24.9601	Keuruu, Mellersta Finland	FI
+Syväoja	a	62.2759	25.7006	Jyväskylä, Mellersta Finland	FI
+Syväoja	a	62.2963	24.5806	Keuruu, Mellersta Finland	FI
+Syväoja	a	62.3817	24.8340	Keuruu, Mellersta Finland	FI
+Syväoja	a	62.4293	24.7233	Keuruu, Mellersta Finland	FI
+Syväoja	a	62.5624	22.4103	Seinäjoki, Södra Österbotten	FI
+Syväoja	a	62.5760	25.0083	Mellersta Finland	FI
+Syväoja	a	62.6198	24.8653	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväoja	a	62.6605	23.8135	Kuusiokunnat, Södra Österbotten	FI
+Syväoja	a	62.8002	30.7727	Joensuu, Norra Karelen	FI
+Syväoja	a	63.8095	24.6657	Ylivieska, Norra Österbotten	FI
+Syväoja	a	64.6787	26.5471	Oulunkaari, Norra Österbotten	FI
+Syväoja	a	64.7090	26.0438	Oulu, Norra Österbotten	FI
+Syväoja	a	64.7378	26.0981	Oulu, Norra Österbotten	FI
+Syväoja	a	64.7519	26.1728	Oulu, Norra Österbotten	FI
+Syväoja	a	64.8300	26.0321	Oulu, Norra Österbotten	FI
+Syväoja	a	64.8548	26.0832	Oulu, Norra Österbotten	FI
+Syväoja	a	64.9980	26.1167	Oulu, Norra Österbotten	FI
+Syväoja	a	65.0315	27.6581	Kehys-Kainuu, Kajanaland	FI
+Syväoja	a	65.0968	26.2577	Oulu, Norra Österbotten	FI
+Syväoja	a	65.2808	26.5838	Oulunkaari, Norra Österbotten	FI
+Syväoja	a	65.3235	27.6403	Oulunkaari, Norra Österbotten	FI
+Syväoja	a	65.4577	28.6103	Koillismaa, Norra Österbotten	FI
+Syväoja	a	65.7822	28.3633	Koillismaa, Norra Österbotten	FI
+Syväoja	a	65.8207	26.8924	Rovaniemi, Lappland	FI
+Syväoja	a	65.9349	24.1271	Kemi-Tornio, Lappland	FI
+Syväoja	a	66.2010	26.7136	Rovaniemi, Lappland	FI
+Syväoja	a	66.2856	26.1609	Rovaniemi, Lappland	FI
+Syväoja	a	66.3349	24.1117	Torniolaakso, Lappland	FI
+Syväoja	a	66.3812	26.5467	Rovaniemi, Lappland	FI
+Syväoja	a	66.6226	24.5030	Torniolaakso, Lappland	FI
+Syväoja	a	66.8059	24.8645	Torniolaakso, Lappland	FI
+Syväoja	a	67.2503	23.5705	Tunturi-Lappi, Lappland	FI
+Syväoja	a	67.2620	25.9397	Lappland	FI
+Syväoja	a	67.4474	24.9160	Tunturi-Lappi, Lappland	FI
+Syväoja	a	67.5864	26.9108	Pohjois-Lappi, Lappland	FI
+Syväoja	a	67.8288	24.9107	Tunturi-Lappi, Lappland	FI
+Syväoja	a	68.0656	26.0846	Pohjois-Lappi, Lappland	FI
+Syväoja	a	68.0668	24.4602	Tunturi-Lappi, Lappland	FI
+Syväpuro	a	62.5672	27.0636	Sisä-Savo, Landskapet Norra Savolax	FI
+Syväpuro	a	62.6703	28.7643	Joensuu, Norra Karelen	FI
+Syväpuro	a	62.7124	27.8751	Kuopio, Landskapet Norra Savolax	FI
+Syväpuro	a	62.8220	28.0339	Kuopio, Landskapet Norra Savolax	FI
+Syväpuro	a	62.9840	28.5147	Koillis-Savo, Landskapet Norra Savolax	FI
+Syväpuro	a	62.9973	26.1839	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Syväpuro	a	63.3784	24.2732	Kaustinen, Mellersta Österbotten	FI
+Syväpuro	a	63.6791	29.1840	Pielisen Karjala, Norra Karelen	FI
+Syväpuro	a	63.9249	29.1701	Kajaani, Kajanaland	FI
+Syväpuro	a	63.9460	27.9589	Kajaani, Kajanaland	FI
+Syväpuro	a	64.1904	29.1377	Kehys-Kainuu, Kajanaland	FI
+Syväpuro	a	64.2124	27.6887	Kajaani, Kajanaland	FI
+Syväpuro	a	64.2575	29.0092	Kehys-Kainuu, Kajanaland	FI
+Syväpuro	a	64.2994	29.4342	Kehys-Kainuu, Kajanaland	FI
+Syväpuro	a	64.6034	29.2244	Kehys-Kainuu, Kajanaland	FI
+Syväpuro	a	64.6721	29.1263	Kehys-Kainuu, Kajanaland	FI
+Syväpuro	a	65.2905	29.1295	Kehys-Kainuu, Kajanaland	FI
+Syväranta	s	61.1058	26.7742	Kouvola, Kymmenedalen	FI
+Syväri	s	61.9452	28.1921	Pieksämäki, Södra Savolax	FI
+Syväri	s	62.3427	28.0951	Varkaus, Landskapet Norra Savolax	FI
+Syväri	s	62.4316	30.0868	Joensuu, Norra Karelen	FI
+Syväri	s	63.2847	28.0994	Landskapet Norra Savolax	FI
+Syvärijärvi	s	63.5407	24.5229	Kaustinen, Mellersta Österbotten	FI
+Syvärimpi	s	65.7784	28.3763	Koillismaa, Norra Österbotten	FI
+Syvärinen	s	62.5857	25.8911	Äänekoski, Mellersta Finland	FI
+Syvärinjoki	a	63.4319	27.8309	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvärinkanava	a	62.8599	29.5358	Joensuu, Norra Karelen	FI
+Syvärinlampi	s	63.6095	24.8699	Nivala-Haapajärvi, Norra Österbotten	FI
+Syvärinlampi	s	65.5534	28.1667	Koillismaa, Norra Österbotten	FI
+Syvärinpuro	a	62.3580	28.1803	Varkaus, Landskapet Norra Savolax	FI
+Syväsalmi	a	65.3546	25.2581	Oulunkaari, Norra Österbotten	FI
+Syväselkä	s	66.7028	27.0314	Lappland	FI
+Syväsilmä	s	61.4260	25.7766	Lahti, Päijänne-Tavastland	FI
+Syväsuvanto	a	65.2141	25.5909	Oulu, Norra Österbotten	FI
+Syväsuvanto	a	65.6191	25.2716	Oulunkaari, Norra Österbotten	FI
+Syvätlammit	s	65.6842	29.5394	Koillismaa, Norra Österbotten	FI
+Syvätpurot	a	64.2675	27.8264	Kajaani, Kajanaland	FI
+Syväveteistenselkä	s	61.0760	28.0832	Lappeenranta, Södra Karelen	FI
+Syvävuopaja	a	67.6930	26.2189	Pohjois-Lappi, Lappland	FI
+Syvävuopaja	s	68.6176	27.4963	Pohjois-Lappi, Lappland	FI
+Syväyksensilmä	s	64.3488	29.4151	Kehys-Kainuu, Kajanaland	FI
+Syväysjoki	a	62.9169	30.8338	Joensuu, Norra Karelen	FI
+Syväjärvi	o	66.8231	23.5405	Övertorneå kommun	SE
+Syvden	o	62.0890	5.7395	Vanylven, Møre og Romsdal	NO
+Syvdsbotn	o	62.0833	5.7333	Vanylven, Møre og Romsdal	NO
+Syvendekøb	o	55.6477	11.4908	Holbæk Kommune, Själland	DK
+Syversvollen	o	59.6864	10.3525	Drammen, Buskerud	NO
+Syvsten	o	57.3068	10.4293	Frederikshavn Kommune, Nordjylland	DK
+Syvveje	o	56.3826	10.2916	Syddjurs Kommune, Mittjylland	DK
+Syvähiekka	o	62.7703	27.9865	Kuopio, Landskapet Norra Savolax	FI
+Syväjoki	o	63.5546	29.5475	Pielisen Karjala, Norra Karelen	FI
+Syväjoki	o	64.1103	27.3495	Kajaani, Kajanaland	FI
+Syväjärvenmutka	o	61.9364	25.2509	Jämsä, Mellersta Finland	FI
+Syväjärvi	o	63.2677	23.1002	Seinäjoki, Södra Österbotten	FI
+Syväjärvi	o	67.2973	25.9155	Pohjois-Lappi, Lappland	FI
+Syvälahti	o	60.4192	22.2250	Turku, Egentliga Finland	FI
+Syvälahti	o	61.6000	29.6000	Imatra, Södra Karelen	FI
+Syvälahti	o	62.1276	25.9571	Jyväskylä, Mellersta Finland	FI
+Syvälahti	o	62.1315	29.1918	Savonlinna, Södra Savolax	FI
+Syvälahti	o	62.6633	25.8828	Äänekoski, Mellersta Finland	FI
+Syvälahti	o	63.3298	29.7091	Pielisen Karjala, Norra Karelen	FI
+Syvälax	o	60.1348	21.6214	Åboland-Turunmaa, Egentliga Finland	FI
+Syvälänkylä	o	61.8488	23.7236	Tampere, Birkaland	FI
+Syvänmäki	o	62.3926	28.4035	Joensuu, Norra Karelen	FI
+Syvänniemi	o	62.8563	27.1566	Kuopio, Landskapet Norra Savolax	FI
+Syvänoja	o	60.6045	23.3366	Salo, Egentliga Finland	FI
+Syvänoja	o	60.6244	25.6001	Porvoo, Nyland	FI
+Syvänoja	o	60.7925	24.9915	Riihimäki, Egentliga Tavastland	FI
+Syvänojankylä	o	62.5684	22.4114	Seinäjoki, Södra Österbotten	FI
+Syvänsi	o	62.3162	27.5414	Pieksämäki, Södra Savolax	FI
+Syväoja	o	60.3736	24.8009	Helsinki sub-region, Nyland	FI
+Syväoja	o	65.2705	26.5878	Oulunkaari, Norra Österbotten	FI
+Syvärauma	o	61.1435	21.4840	Rauma, Satakunta	FI
+Syvärilä	o	63.3510	28.1650	Kuopio, Landskapet Norra Savolax	FI
+Syvärinlahti	o	63.2819	28.1876	Kuopio, Landskapet Norra Savolax	FI
+Syvärinpää	o	63.4306	27.8288	Ylä-Savo, Landskapet Norra Savolax	FI
+Syvärinranta	o	63.3178	28.0023	Kuopio, Landskapet Norra Savolax	FI
+Syväsilmä	o	62.2325	26.7350	Pieksämäki, Södra Savolax	FI
+Syväsmäki	o	61.6521	26.9635	Mikkeli, Södra Savolax	FI
+Syvävaara	o	63.6667	30.0500	Pielisen Karjala, Norra Karelen	FI
+Syvikarna	v	57.5738	16.6916	Misterhult, Oskarshamns kommun	SE
+Syvälahti	v	67.1411	20.5840	Gällivare kommun	SE
+Syväranta	v	65.7238	23.6772	Nedertorneå, Haparanda kommun	SE
+Syvävuopio	v	67.5362	20.1030	Gällivare kommun	SE

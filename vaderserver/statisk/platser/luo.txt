@@ -1,0 +1,671 @@
+Luoyang	T	34.6735	112.4368	Henan	CN	1390581
+Luohe	T	33.5742	114.0326	Henan	CN	1294974
+Luohu District	T	22.5472	114.1315	Guangdong	CN	1143801
+Luojiang	T	31.3050	104.5048	Sichuan	CN	212186
+Luoyang	T	23.1624	114.2734	Guangdong	CN	123144
+Luodian	T	31.4156	121.3344	Shanghai	CN	118323
+Luomen	T	34.7542	105.0247	Gansu	CN	89998
+Luocheng	T	29.3848	104.0286	Sichuan	CN	73581
+Luohuang	T	29.3466	106.4351	Chongqing	CN	71515
+Luorong	T	24.4058	109.6086	Guangxi	CN	67593
+Luoyang	T	24.9594	118.6830	Fujian	CN	66188
+Luojing	T	31.4782	121.3391	Shanghai	CN	54329
+Luobuqiongzi	T	29.1667	89.2500	Tibet	CN	42551
+Luobei	T	47.5760	130.8131	Heilongjiang	CN	42109
+Luolong	T	28.8056	104.8991	Sichuan	CN	40612
+Lương Bằng	T	20.7400	106.0600	Hưng Yên Province	VN	39420
+Luoqi	T	29.7223	106.9321	Chongqing	CN	36862
+Luoyu	T	33.8410	105.2312	Gansu	CN	29955
+Luotian	T	30.5156	108.5595	Chongqing	CN	27669
+Luotang	T	33.0677	105.2648	Gansu	CN	25871
+Luoping	T	31.2066	110.0868	Chongqing	CN	24859
+Luoyun	T	29.7807	107.5979	Chongqing	CN	14940
+Luoli	T	26.3458	108.9389	Guizhou	CN	11521
+Luoba	T	34.3228	105.0647	Gansu	CN	9374
+Luoda	T	33.9862	103.9808	Gansu	CN	6078
+Luolavuori	T	60.4333	22.2810	Egentliga Finland	FI	4477
+Luopioinen	T	61.3629	24.6678	Birkaland	FI	2381
+Luojiu	T	27.5158	109.8089	Hunan	CN	2130
+Lương Bằng	T	21.6484	105.0285	Phu Tho	VN	1937
+Luobupo	T	40.4640	90.8569	Xinjiang	CN	1713
+Luogosanto	T	41.0468	9.2055	Sardinien	IT	1277
+Luogosano	T	40.9864	14.9921	Kampanien	IT	1118
+Luoqiaocun	T	26.4702	119.0032	Fujian	CN	1030
+Luotuofangzi	T	39.0836	117.3769	Tianjin	CN	580
+Luoba	T	24.8666	114.2106	Guangdong	CN
+Luobei	T	27.1507	115.7031	Jiangxi	CN
+Luochang	T	30.3597	112.3347	Hubei	CN
+Luocheng	T	22.7695	111.5688	Guangdong	CN
+Luocheng	T	24.7806	108.8985	Guangxi	CN
+Luocheng	T	25.0323	118.7950	Fujian	CN
+Luocheng	T	28.2870	114.5537	Jiangxi	CN
+Luocheng	T	30.9802	104.2808	Sichuan	CN
+Luocheng	T	39.6827	99.5545	Gansu	CN
+Luochuan	T	36.6122	106.0017	Ningxia	CN
+Luocun	T	23.0564	113.0328	Guangdong	CN
+Luodian	T	29.1616	119.6141	Zhejiang	CN
+Luodian	T	31.1127	113.3921	Hubei	CN
+Luodian	T	31.5473	113.7794	Hubei	CN
+Luodong	T	23.3813	111.6165	Guangdong	CN
+Luodong	T	25.1590	118.4936	Fujian	CN
+Luofang	T	25.7507	116.6837	Fujian	CN
+Luofang	T	25.9125	117.0078	Fujian	CN
+Luofang	T	27.8548	115.1127	Jiangxi	CN
+Luofu	T	24.5271	115.5793	Guangdong	CN
+Luogang	T	23.1779	113.5010	Guangdong	CN
+Luogang	T	23.7299	112.5095	Guangdong	CN
+Luogang	T	24.4266	115.6297	Guangdong	CN
+Luohe	T	24.3303	102.3892	Yunnan	CN
+Luohe	T	28.2102	117.1774	Jiangxi	CN
+Luohong	T	27.5556	111.0753	Hunan	CN
+Luohu	T	24.0463	114.8732	Guangdong	CN
+Luojiang	T	25.8800	115.2525	Jiangxi	CN
+Luojiang	T	29.1057	89.2644	Tibet	CN
+Luojiaping	T	28.6023	111.7832	Hunan	CN
+Luojiaping	T	29.7552	110.6985	Hunan	CN
+Luojing	T	22.5415	111.4438	Guangdong	CN
+Luokeng	T	21.8215	111.2390	Guangdong	CN
+Luokeng	T	22.4627	112.9198	Guangdong	CN
+Luokeng	T	24.5170	113.3363	Guangdong	CN
+Luokou	T	26.8532	116.0702	Jiangxi	CN
+Luolian	T	25.8559	119.4686	Fujian	CN
+Luolong	T	29.0725	107.7003	Guizhou	CN
+Luolong	T	34.6199	112.4670	Henan	CN
+Luolun	T	24.3219	111.0680	Guangxi	CN
+Luoluopu	T	41.5529	121.7142	Liaoning	CN
+Luoning	T	34.3856	111.6524	Henan	CN
+Luoping	T	22.6248	111.5667	Guangdong	CN
+Luoping	T	28.6825	110.5361	Hunan	CN
+Luoping	T	29.2318	115.2574	Jiangxi	CN
+Luopu	T	23.0432	113.2902	Guangdong	CN
+Luoqiao	T	30.1468	114.9543	Hubei	CN
+Luoshan	T	25.1447	115.8165	Jiangxi	CN
+Luoshan	T	29.6670	113.3169	Hubei	CN
+Luoshan	T	32.2018	114.5212	Henan	CN
+Luoshanchuan	T	36.7962	106.9473	Gansu	CN
+Luoshe	T	30.6344	120.0889	Zhejiang	CN
+Luoshe	T	31.6444	120.1823	Jiangsu	CN
+Luoshi	T	27.9922	115.8297	Jiangxi	CN
+Luoshi	T	28.6833	115.0667	Jiangxi	CN
+Luoshui	T	29.2683	110.2537	Hunan	CN
+Luotache	T	29.2087	109.5227	Hunan	CN
+Luotaping	T	29.1871	110.1252	Hunan	CN
+Luotian	T	27.0130	115.5390	Jiangxi	CN
+Luotian	T	27.5403	115.0491	Jiangxi	CN
+Luoting	T	28.8901	115.7871	Jiangxi	CN
+Luotuo	T	29.9845	121.5902	Zhejiang	CN
+Luotuo’ao	T	30.6864	115.3926	Hubei	CN
+Luowa	T	36.2604	106.5816	Ningxia	CN
+Luowan	T	28.9464	115.0684	Jiangxi	CN
+Luoxi	T	23.3761	115.6185	Guangdong	CN
+Luoxi	T	28.4149	116.1507	Jiangxi	CN
+Luoxi	T	29.0898	114.9826	Jiangxi	CN
+Luoxi	T	31.9044	119.8034	Jiangsu	CN
+Luoxiong	T	24.8856	104.2922	Yunnan	CN
+Luoyang	T	24.6783	113.0436	Guangdong	CN
+Luoyang	T	24.9297	102.8052	Yunnan	CN
+Luoyang	T	27.5614	119.7114	Zhejiang	CN
+Luoyang	T	31.4729	113.4253	Hubei	CN
+Luoyang	T	31.6470	120.0765	Jiangsu	CN
+Luoyang	T	34.7108	119.1070	Jiangsu	CN
+Luoyuan	T	23.5789	112.7513	Guangdong	CN
+Luoyuan	T	34.2001	109.8173	Shaanxi	CN
+Luozhen	T	28.1205	116.2627	Jiangxi	CN
+Luozhou	T	21.6059	110.2771	Guangdong	CN
+Luozhou	T	25.9853	119.3442	Fujian	CN
+Luozhuang	T	38.7013	114.7882	Henan	CN
+Luozigou	T	43.7293	130.3404	Jilin	CN
+Luo’ao	T	25.9347	115.2930	Jiangxi	CN
+Lương Sơn	T	20.8715	105.5257	Phu Tho	VN
+Lilla Luossajaure	s	65.7287	17.8331	Arjeplog, Arjeplogs kommun	SE
+Luobasjohka	a	68.2267	19.5763	Kiruna kommun	SE
+Luobasjávrrit	s	68.2057	19.5374	Kiruna kommun	SE
+Luobbale	s	65.4482	19.8428	Piteå kommun	SE
+Luobbale	s	65.4909	19.5915	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobbale	s	65.5134	17.0330	Sorsele kommun	SE
+Luobbale	s	65.5538	19.9665	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobbale	s	65.6450	19.1301	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobbale	s	65.8924	19.4114	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobbaljávrrie	s	65.3915	19.4152	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobbaljávrátje	s	65.3680	19.6232	Arvidsjaur, Arvidsjaurs kommun	SE
+Luobdne	s	66.3040	16.7909	Arjeplog, Arjeplogs kommun	SE
+Luobmetjåhkå	a	66.6258	20.9658	Gällivare kommun	SE
+Luobmitjåhkå	a	66.5904	21.0545	Gällivare kommun	SE
+Luoddaure	s	66.8500	16.8000	Norrbotten	SE
+Luodokjávrre	s	66.4150	18.7544	Arjeplog, Arjeplogs kommun	SE
+Luodokjávrre	s	66.4151	18.7908	Arjeplog, Jokkmokks kommun	SE
+Luodokjåhkå	a	66.3900	18.7247	Arjeplog, Arjeplogs kommun	SE
+Luohkájávrre	s	66.8355	18.3394	Jokkmokk, Jokkmokks kommun	SE
+Luohkájávrre	s	66.8369	18.3841	Jokkmokk, Jokkmokks kommun	SE
+Luohkájåhkå	a	66.8676	18.3402	Jokkmokk, Jokkmokks kommun	SE
+Luohkáluokta	s	66.8853	18.3914	Jokkmokk, Jokkmokks kommun	SE
+Luohppen	s	67.5448	16.9856	Jokkmokk, Jokkmokks kommun	SE
+Luohttijohka	a	68.0028	18.0438	Kiruna kommun	SE
+Luohttijávri	s	67.9875	18.0293	Kiruna kommun	SE
+Luohttojávrre	s	67.2327	17.5231	Jokkmokk, Jokkmokks kommun	SE
+Luohttojávrre	s	67.2333	17.4506	Jokkmokk, Jokkmokks kommun	SE
+Luohttojåhkå	a	67.2053	17.4185	Jokkmokk, Jokkmokks kommun	SE
+Luohttojåhkå	a	67.4632	18.9769	Gällivare kommun	SE
+Luohttoluokta	s	67.4429	18.9177	Gällivare kommun	SE
+Luohttávrre	s	66.3370	19.9242	Jokkmokk, Jokkmokks kommun	SE
+Luoittekjávrrit	s	67.9113	19.5017	Kiruna kommun	SE
+Luojoki	a	66.8379	23.1009	Korpilombolo, Pajala kommun	SE
+Luojärvi	s	66.8115	23.1795	Korpilombolo, Pajala kommun	SE
+Luoktak	s	66.4774	16.7714	Arjeplog, Arjeplogs kommun	SE
+Luoktanjarkajaure	s	67.6667	17.5000	Norrbotten	SE
+Luoktekjávrrit	s	68.0641	18.1418	Kiruna kommun	SE
+Luoktekluoppal	s	68.0631	18.2157	Kiruna kommun	SE
+Luomajoki	a	66.8560	23.4372	Övertorneå kommun	SE
+Luonatti	s	67.8858	20.7334	Kiruna kommun	SE
+Luonattijoki	a	67.9038	20.7562	Kiruna kommun	SE
+Luonattisuanto	a	67.9173	20.9097	Kiruna kommun	SE
+Luongasjoki	a	67.6849	21.1741	Kiruna kommun	SE
+Luongasjoki	a	68.2315	22.7364	Karesuando, Kiruna kommun	SE
+Luongasjärvi	s	67.6537	21.1374	Kiruna kommun	SE
+Luongasjärvi	s	68.2242	22.6638	Karesuando, Kiruna kommun	SE
+Luongasnivat	a	68.3409	22.9069	Karesuando, Kiruna kommun	SE
+Luongasnjavvi	a	68.3406	22.9068	Karesuando, Kiruna kommun	SE
+Luonjasjohka	a	68.2376	22.7513	Karesuando, Kiruna kommun	SE
+Luonjasjávri	s	68.2242	22.6640	Karesuando, Kiruna kommun	SE
+Luonjasluobbalat	s	68.2374	22.6175	Karesuando, Kiruna kommun	SE
+Luoppal	s	66.0096	20.6492	Edefors, Bodens kommun	SE
+Luoppal	s	66.0791	18.4869	Arjeplog, Arjeplogs kommun	SE
+Luoppal	s	66.3191	20.3899	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	s	66.4542	17.4137	Arjeplog, Arjeplogs kommun	SE
+Luoppal	s	66.5401	21.9817	Gällivare kommun	SE
+Luoppal	s	66.6739	19.8059	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	s	66.7174	19.6166	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	s	66.9752	17.3355	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	s	67.1471	19.2338	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	s	67.3134	16.6949	Jokkmokk, Jokkmokks kommun	SE
+Luoppaljávrre	s	66.7836	21.0571	Gällivare kommun	SE
+Luoptejávri	s	67.3992	20.0107	Gällivare kommun	SE
+Luoptejávrre	s	66.9505	20.9220	Gällivare kommun	SE
+Luoptejåhkå	a	66.9387	20.9234	Gällivare kommun	SE
+Luoptek	s	67.4000	20.0000	Norrbotten	SE
+Luoptijoki	a	66.9386	20.9239	Gällivare kommun	SE
+Luoptájávrátja	s	66.3049	19.0472	Jokkmokk, Jokkmokks kommun	SE
+Luosakjávrátja	s	66.7985	18.3376	Jokkmokk, Jokkmokks kommun	SE
+Luossajohka	a	67.8456	20.3362	Kiruna kommun	SE
+Luossajohka	a	68.2770	20.1724	Kiruna kommun	SE
+Luossajoki	a	67.8460	20.4146	Kiruna kommun	SE
+Luossajoki	a	68.2753	20.1772	Kiruna kommun	SE
+Luossajokk	a	67.1500	19.2500	Norrbotten	SE
+Luossajuhka	a	65.7495	17.8435	Arjeplog, Arjeplogs kommun	SE
+Luossajuhkatje	a	65.5094	19.3111	Arvidsjaur, Arvidsjaurs kommun	SE
+Luossajávri	s	68.2758	20.3028	Kiruna kommun	SE
+Luossajávrre	s	66.7281	20.4328	Jokkmokk, Jokkmokks kommun	SE
+Luossajávrrie	s	65.7732	19.4073	Arvidsjaur, Arvidsjaurs kommun	SE
+Luossajávrrie	s	65.7944	17.0810	Västerbotten	SE
+Luossajávrrie	s	65.8479	19.6308	Arvidsjaur, Arvidsjaurs kommun	SE
+Luossajávrátj	s	66.3392	17.1592	Arjeplog, Arjeplogs kommun	SE
+Luossajávrátje	s	65.5133	18.9983	Arvidsjaur, Arvidsjaurs kommun	SE
+Luossajärvi	s	67.8595	20.1629	Kiruna kommun	SE
+Luossajärvi	s	68.2731	20.3158	Kiruna kommun	SE
+Luossajåhkå	a	67.1576	18.8441	Jokkmokk, Jokkmokks kommun	SE
+Luossanpäänjärvet	s	67.7416	20.0637	Kiruna kommun	SE
+Luossejaurbäcken	a	65.1772	14.8036	Vilhelmina kommun	SE
+Luossejaurbäcken	a	65.9820	19.5967	Arvidsjaur, Arvidsjaurs kommun	SE
+Luossejaurebäcken	a	65.8003	17.0834	Sorsele kommun	SE
+Luossejávrre	s	65.9865	19.5553	Arvidsjaur, Arvidsjaurs kommun	SE
+Luostojoki	a	68.3409	22.1943	Karesuando, Kiruna kommun	SE
+Luostávžžijohka	a	68.7253	21.3668	Karesuando, Kiruna kommun	SE
+Luotasaarenjärvi	s	66.7591	20.9211	Gällivare kommun	SE
+Luotekoski	a	66.8475	20.6731	Gällivare kommun	SE
+Luotohjokk	a	67.1667	17.4500	Norrbotten	SE
+Luottajávri	s	67.7155	21.8754	Kiruna kommun	SE
+Luottajärvi	s	67.7161	21.8750	Kiruna kommun	SE
+Luottivuomanoja	a	67.2033	21.4013	Gällivare kommun	SE
+Luovajärvi	s	67.7175	22.4675	Junosuando, Pajala kommun	SE
+Luovakarkonjärvi	s	66.7642	21.1342	Gällivare kommun	SE
+Luovijärvi	s	68.0025	20.7490	Kiruna kommun	SE
+Luovuosjávrrie	s	65.5494	17.0772	Sorsele kommun	SE
+Luovvajávrre	s	66.3965	18.1393	Arjeplog, Arjeplogs kommun	SE
+Luovvajávrre	s	66.7762	18.3001	Jokkmokk, Jokkmokks kommun	SE
+Luovvaluokta	s	66.4118	18.1336	Arjeplog, Arjeplogs kommun	SE
+Luovvaluokta	s	66.7582	18.3744	Jokkmokk, Jokkmokks kommun	SE
+Luöbniejávrrie	s	65.7684	19.6241	Arvidsjaur, Arvidsjaurs kommun	SE
+Luöbniejávrrie	s	65.7902	19.6021	Arvidsjaur, Arvidsjaurs kommun	SE
+Luöbniejávrrie	s	65.8043	19.5762	Arvidsjaur, Arvidsjaurs kommun	SE
+Luöpttiejávrrie	s	65.4233	19.3665	Arvidsjaur, Arvidsjaurs kommun	SE
+Luövviejávrrie	s	66.0239	19.1346	Arvidsjaur, Arvidsjaurs kommun	SE
+Norra Luovaure	s	66.1361	20.1964	Jokkmokk, Jokkmokks kommun	SE
+Stora Luossajaure	s	65.7340	17.8079	Arjeplog, Arjeplogs kommun	SE
+Södra Luovaure	s	66.1292	20.1988	Jokkmokk, Jokkmokks kommun	SE
+Lockbäcken	a	62.6765	21.7262	Södra Österbotten	FI		Luokanluoma
+Luoba	a	56.2786	21.5124	Skuodas, Klaipėda	LT
+Luobbal	s	70.4969	25.7860	Porsanger, Finnmark fylke	NO
+Luobbal,bajit	s	70.2901	26.2274	Lebesby, Finnmark fylke	NO
+Luobbal,vuolit	s	70.2890	26.2574	Lebesby, Finnmark fylke	NO
+Luobbaljåkka	a	70.1921	27.9337	Tana, Finnmark fylke	NO
+Luobbarjávri	s	68.6688	16.3393	Kvæfjord, Troms fylke	NO
+Luoddasáiva	s	68.4638	23.1553	Tunturi-Lappi, Lappland	FI
+Luode-Luokki	s	62.2634	26.8333	Pieksämäki, Södra Savolax	FI
+Luode-Rehu	s	62.2921	26.8233	Pieksämäki, Södra Savolax	FI
+Luodejoki	a	62.3997	28.6528	Joensuu, Norra Karelen	FI
+Luodejoki	a	66.2861	28.7402	Koillismaa, Norra Österbotten	FI
+Luodejärvi	s	61.9799	23.4750	Tampere, Birkaland	FI
+Luodejärvi	s	62.8755	27.1581	Kuopio, Landskapet Norra Savolax	FI
+Luodelahdenlampi	s	66.3503	28.3238	Itä-Lappi, Lappland	FI
+Luodelampi	s	62.5291	26.7585	Sisä-Savo, Landskapet Norra Savolax	FI
+Luodelampi	s	63.1886	26.9250	Ylä-Savo, Landskapet Norra Savolax	FI
+Luodelampi	s	63.2246	28.8652	Joensuu, Norra Karelen	FI
+Luodelampi	s	63.8064	28.8782	Pielisen Karjala, Norra Karelen	FI
+Luodelampi	s	65.2623	27.7714	Oulunkaari, Norra Österbotten	FI
+Luodelampi	s	65.5698	29.3883	Koillismaa, Norra Österbotten	FI
+Luodeniitunpuru	a	62.2846	26.4666	Jyväskylä, Mellersta Finland	FI
+Luodeoja	a	61.9594	23.4746	Tampere, Birkaland	FI
+Luodeperä	s	65.8789	29.8104	Koillismaa, Norra Österbotten	FI
+Luodepuro	a	62.6312	26.2556	Äänekoski, Mellersta Finland	FI
+Luodepuro	a	63.8308	26.3993	Ylä-Savo, Landskapet Norra Savolax	FI
+Luodesjärvi	s	61.9739	23.4997	Tampere, Birkaland	FI
+Luodeslahti	s	61.8646	21.7895	Södra Savolax	FI
+Luodeslampi	s	62.7140	23.9680	Kuusiokunnat, Södra Österbotten	FI
+Luodesuonoja	a	60.7626	23.4511	Forssa, Egentliga Tavastland	FI
+Luodoksenjärvi	s	61.6004	24.8728	Tampere, Birkaland	FI
+Luodonmaanjärvi	s	61.0177	21.3431	Vakka-Suomi, Egentliga Finland	FI
+Luohkkoaijohka	a	69.5080	27.2048	Pohjois-Lappi, Lappland	FI
+Luohkkoaijohka	a	69.6221	27.1239	Pohjois-Lappi, Lappland	FI
+Luohkkoailáttu	s	69.6437	27.1511	Pohjois-Lappi, Lappland	FI
+Luohkkoáiláttu	s	69.4897	27.2659	Pohjois-Lappi, Lappland	FI
+Luohkkájohka	a	68.5758	16.7761	Tjeldsund, Troms fylke	NO
+Luohtojärvi	s	69.1920	21.2227	Tunturi-Lappi, Lappland	FI
+Luohuanjoki	a	64.6119	25.2218	Raahe, Norra Österbotten	FI
+Luohuanoja	a	64.4277	25.3231	Raahe, Norra Österbotten	FI
+Luojoki	a	61.2969	22.7406	Birkaland	FI
+Luojunoja	a	60.5640	22.0342	Egentliga Finland	FI
+Luojunsuonoja	a	61.1671	23.2198	Lounais-Pirkanmaa, Birkaland	FI
+Luojuunoja	a	61.5652	23.3303	Tampere, Birkaland	FI
+Luojuunoja	a	61.5801	23.0019	Lounais-Pirkanmaa, Birkaland	FI
+Luojuunoja	a	61.6364	23.1444	Tampere, Birkaland	FI
+Luokananlampi	s	61.7159	27.7927	Pieksämäki, Södra Savolax	FI
+Luokanjärvi	s	60.3002	23.5833	Egentliga Finland	FI
+Luokanjärvi	s	65.6627	27.8971	Koillismaa, Norra Österbotten	FI
+Luokanjärvi	s	65.7615	29.4288	Norra Österbotten	FI
+Luokanjärvi	s	65.8943	27.6109	Norra Österbotten	FI
+Luokanlampi	s	65.6349	27.6651	Oulunkaari, Norra Österbotten	FI
+Luokanlampi	s	65.8877	27.6188	Oulunkaari, Norra Österbotten	FI
+Luokanmutka	a	65.2018	25.5472	Oulu, Norra Österbotten	FI
+Luokanoja	a	65.6402	27.6758	Oulunkaari, Norra Österbotten	FI
+Luokanoja	a	65.6620	27.9154	Koillismaa, Norra Österbotten	FI
+Luokanoja	a	65.8841	27.6201	Oulunkaari, Norra Österbotten	FI
+Luokansuonoja	a	65.6184	27.6556	Oulunkaari, Norra Österbotten	FI
+Luokkajåkka	a	68.5617	16.7670	Tjeldsund, Troms fylke	NO
+Luokkalammi	s	61.0151	24.0752	Hämeenlinna, Egentliga Tavastland	FI
+Luokkalammi	s	62.2104	23.7369	Ylä-Pirkanmaa, Birkaland	FI
+Luokkalampi	a	64.5567	25.7599	Oulu, Norra Österbotten	FI
+Luokkalanpuro	a	65.0349	28.2461	Kehys-Kainuu, Kajanaland	FI
+Luokkaluoma	a	62.7178	22.4115	Seinäjoki, Södra Österbotten	FI
+Luokkaluoma	a	62.7931	22.2833	Seinäjoki, Södra Österbotten	FI
+Luokkanen	s	63.1960	29.1323	Joensuu, Norra Karelen	FI
+Luokki-Valkea	s	63.0971	30.5309	Pielisen Karjala, Norra Karelen	FI
+Luokki-Vuorinen	s	62.9306	28.8438	Koillis-Savo, Landskapet Norra Savolax	FI
+Luokkijärvi	s	61.6763	25.1910	Tampere, Birkaland	FI
+Luokkijärvi	s	65.7047	30.0147	Norra Österbotten	FI
+Luokkilammi	s	62.1013	25.2668	Jämsä, Mellersta Finland	FI
+Luokkilammit	s	63.5778	29.6742	Pielisen Karjala, Norra Karelen	FI
+Luokkilampi	s	62.7250	30.1839	Joensuu, Norra Karelen	FI
+Luokkilampi	s	62.8430	27.4813	Kuopio, Landskapet Norra Savolax	FI
+Luokkilampi	s	63.1318	30.9230	Joensuu, Norra Karelen	FI
+Luokkilampi	s	63.6185	29.5895	Pielisen Karjala, Norra Karelen	FI
+Luokkilampi	s	63.7855	28.8112	Pielisen Karjala, Norra Karelen	FI
+Luokkilampi	s	63.7981	29.4962	Pielisen Karjala, Norra Karelen	FI
+Luokkilampi	s	63.8373	29.8554	Kehys-Kainuu, Kajanaland	FI
+Luokkilampi	s	63.9883	28.4342	Kajaani, Kajanaland	FI
+Luokkilampi	s	64.2334	28.5903	Kajaani, Kajanaland	FI
+Luokkilampi	s	64.5237	29.0875	Kehys-Kainuu, Kajanaland	FI
+Luokkipudas	a	62.8672	31.5397	Joensuu, Norra Karelen	FI
+Luokkipuro	a	63.1380	27.9369	Kuopio, Landskapet Norra Savolax	FI
+Luokkipuro	a	63.5609	28.8168	Pielisen Karjala, Norra Karelen	FI
+Luokkipuro	a	64.2381	28.6036	Kajaani, Kajanaland	FI
+Luokkipuro	a	64.2915	28.1094	Kajaani, Kajanaland	FI
+Luokkipuro	a	64.5474	29.0504	Kehys-Kainuu, Kajanaland	FI
+Luokkipuro	a	64.5558	28.1922	Kajaani, Kajanaland	FI
+Luoktabahtaláttu	s	69.6396	27.0777	Pohjois-Lappi, Lappland	FI
+Luoktabogijohka	a	70.4193	24.5632	Hammerfest, Finnmark fylke	NO
+Luoktabågejavrit	s	70.4015	24.5534	Hammerfest, Finnmark fylke	NO
+Luoktejávri	s	69.3671	23.4944	Kautokeino, Finnmark fylke	NO
+Luoktejávri	s	69.6509	28.3253	Pohjois-Lappi, Lappland	FI
+Luokupis	a	55.7201	22.7911	Kelmė, Šiauliai	LT
+Luokupis	a	55.9879	21.9400	Plungė, Telšiai	LT
+Luola-Jatko	s	63.4053	24.8136	Kaustinen, Mellersta Österbotten	FI
+Luola-Kaita	s	63.1865	24.6977	Kaustinen, Mellersta Österbotten	FI
+Luolajanjärvi	s	60.4671	22.0471	Egentliga Finland	FI
+Luolajoki	a	66.2316	25.5819	Rovaniemi, Lappland	FI
+Luolajärvi	s	65.7598	25.6099	Lappland	FI
+Luolajärvi	s	66.3175	27.6906	Lappland	FI
+Luolajärvi	s	68.4674	28.0100	Pohjois-Lappi, Lappland	FI
+Luolajärvi	s	68.8181	28.0928	Pohjois-Lappi, Lappland	FI
+Luolajärvi	s	69.3814	27.2259	Pohjois-Lappi, Lappland	FI
+Luolajärvi	s	69.6459	28.8944	Lappland	FI
+Luolakoski	a	63.2576	24.8229	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luolalammi	s	60.8897	23.6939	Egentliga Tavastland	FI
+Luolalamminoja	a	60.8832	23.7255	Egentliga Tavastland	FI
+Luolalammit	s	65.2707	29.1948	Kehys-Kainuu, Kajanaland	FI
+Luolalampi	s	64.0521	27.0555	Kajaani, Kajanaland	FI
+Luolalampi	s	64.9440	28.7698	Kehys-Kainuu, Kajanaland	FI
+Luolalampi	s	65.0733	29.5766	Kehys-Kainuu, Kajanaland	FI
+Luolalampi	s	66.3118	27.6669	Itä-Lappi, Lappland	FI
+Luolaniemenjärvi	s	67.6895	25.4966	Tunturi-Lappi, Lappland	FI
+Luolaoja	a	65.7975	25.5743	Kemi-Tornio, Lappland	FI
+Luolaoja	a	68.4778	28.1008	Pohjois-Lappi, Lappland	FI
+Luolapuro	a	64.9487	28.7886	Kehys-Kainuu, Kajanaland	FI
+Luolapuro	a	65.1941	28.6950	Kehys-Kainuu, Kajanaland	FI
+Luolapuro	a	65.2313	28.5054	Kehys-Kainuu, Kajanaland	FI
+Luolapuro	a	65.3127	29.1044	Kehys-Kainuu, Kajanaland	FI
+Luolavaaranlampi	s	68.4814	28.0003	Pohjois-Lappi, Lappland	FI
+Luolinlampi	s	60.9267	26.5543	Kymmenedalen	FI
+Luolys	a	55.8298	25.5041	Rokiškis, Panevėžys	LT
+Luoma	s	62.0425	23.8861	Birkaland	FI
+Luomaanoja	a	61.0189	23.9079	Hämeenlinna, Egentliga Tavastland	FI
+Luomainjoki	a	65.0416	28.8026	Kehys-Kainuu, Kajanaland	FI
+Luomajoki	a	62.3180	26.8604	Pieksämäki, Södra Savolax	FI
+Luomajoki	a	63.6306	27.8202	Ylä-Savo, Landskapet Norra Savolax	FI
+Luomajoki	a	63.9421	26.1205	Nivala-Haapajärvi, Norra Österbotten	FI
+Luomajoki	a	64.0541	29.8027	Kehys-Kainuu, Kajanaland	FI
+Luomajoki	a	66.2126	23.8853	Lappland	FI
+Luomajärvet	s	67.1714	24.5123	Tunturi-Lappi, Lappland	FI
+Luomajärvi	s	61.7982	22.0869	Pohjois-Satakunta, Satakunta	FI
+Luomajärvi	s	61.8806	25.0204	Jämsä, Mellersta Finland	FI
+Luomajärvi	s	61.9629	23.5368	Tampere, Birkaland	FI
+Luomajärvi	s	63.0247	25.2967	Mellersta Finland	FI
+Luomajärvi	s	63.9333	28.7833	Kajanaland	FI
+Luomajärvi	s	65.5194	29.7516	Norra Österbotten	FI
+Luomajärvi	s	68.3920	23.5823	Tunturi-Lappi, Lappland	FI
+Luomalampi	s	64.3377	28.8802	Kehys-Kainuu, Kajanaland	FI
+Luomalanjoki	a	66.6391	24.3206	Torniolaakso, Lappland	FI
+Luomanen	s	61.8905	28.3975	Savonlinna, Södra Savolax	FI
+Luomanen	s	61.9013	28.0586	Pieksämäki, Södra Savolax	FI
+Luomanen	s	63.5994	27.8754	Landskapet Norra Savolax	FI
+Luomanjoki	a	63.9696	28.8396	Kajaani, Kajanaland	FI
+Luomanjoki	a	65.2731	29.2380	Kehys-Kainuu, Kajanaland	FI
+Luomanjoki	a	65.5004	29.6899	Koillismaa, Norra Österbotten	FI
+Luomanjoki	a	65.6534	29.7392	Koillismaa, Norra Österbotten	FI
+Luomankoski	a	62.5175	23.1212	Seinäjoki, Södra Österbotten	FI
+Luomanlammi	s	61.7725	23.9006	Tampere, Birkaland	FI
+Luomanlammi	s	62.2270	23.8993	Ylä-Pirkanmaa, Birkaland	FI
+Luomanlampi	s	64.7163	29.9412	Kehys-Kainuu, Kajanaland	FI
+Luomanlampi	s	65.6556	29.7495	Koillismaa, Norra Österbotten	FI
+Luomanoja	a	61.6936	22.7780	Luoteis-Pirkanmaa, Birkaland	FI
+Luomanoja	a	62.0368	23.9046	Ylä-Pirkanmaa, Birkaland	FI
+Luomanoja	a	62.1500	23.6001	Ylä-Pirkanmaa, Birkaland	FI
+Luomanoja	a	62.9879	22.1816	Seinäjoki, Södra Österbotten	FI
+Luomanoja	a	63.9781	23.9612	Kokkola, Mellersta Österbotten	FI
+Luomanoja	a	64.0521	24.7928	Ylivieska, Norra Österbotten	FI
+Luomanoja	a	64.0811	24.4880	Ylivieska, Norra Österbotten	FI
+Luomanoja	a	64.0900	23.7729	Ylivieska, Norra Österbotten	FI
+Luomanpuro	a	62.2969	26.8508	Pieksämäki, Södra Savolax	FI
+Luomanpuro	a	62.4352	23.9643	Kuusiokunnat, Södra Österbotten	FI
+Luomanpuro	a	64.7101	29.9578	Kehys-Kainuu, Kajanaland	FI
+Luomaoja	a	61.7941	21.9492	Pohjois-Satakunta, Satakunta	FI
+Luomaoja	a	63.5767	23.6466	Kaustinen, Mellersta Österbotten	FI
+Luomaoja	a	63.6111	23.7659	Kaustinen, Mellersta Österbotten	FI
+Luomaoja	a	64.0409	26.0374	Nivala-Haapajärvi, Norra Österbotten	FI
+Luomaoja	a	64.1039	26.1601	Haapavesi-Siikalatva, Norra Österbotten	FI
+Luomaoja	a	67.1763	24.4973	Tunturi-Lappi, Lappland	FI
+Luomaoja	a	68.3879	23.5239	Tunturi-Lappi, Lappland	FI
+Luomapuro	a	63.0153	25.3502	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luomarovajärvi	s	68.4151	23.5716	Tunturi-Lappi, Lappland	FI
+Luomasenjärvi	s	60.9973	27.2706	Lappeenranta, Södra Karelen	FI
+Luomasenlampi	s	60.9941	27.2783	Lappeenranta, Södra Karelen	FI
+Luomasenlampi	s	61.8200	27.9870	Pieksämäki, Södra Savolax	FI
+Luomasenlampi	s	62.0546	28.1629	Savonlinna, Södra Savolax	FI
+Luomasenlampi	s	62.2724	27.5462	Varkaus, Landskapet Norra Savolax	FI
+Luomasenpuro	a	62.0707	27.4559	Pieksämäki, Södra Savolax	FI
+Luomasoja	a	64.6197	26.4727	Oulunkaari, Norra Österbotten	FI
+Luomastenlampi	s	61.9089	27.7392	Pieksämäki, Södra Savolax	FI
+Luomejavri	s	69.3518	23.4674	Kautokeino, Finnmark fylke	NO
+Luomejeakkeája	a	69.4789	25.8060	Karasjok, Finnmark fylke	NO
+Luomejárláddot	s	69.3567	26.5489	Pohjois-Lappi, Lappland	FI
+Luomejávrrit	s	69.1646	23.5044	Kautokeino, Finnmark fylke	NO
+Luomenvirta	a	62.0393	25.0040	Jämsä, Mellersta Finland	FI
+Luomijärvi	s	60.6962	27.1376	Kymmenedalen	FI
+Luomilampi	s	60.6865	27.1443	Kotka-Hamina, Kymmenedalen	FI
+Luomujavrit	s	70.6327	25.0407	Porsanger, Finnmark fylke	NO
+Luomus	s	62.3013	24.1136	Keuruu, Mellersta Finland	FI
+Luomusjoki	a	69.4001	26.1446	Pohjois-Lappi, Lappland	FI
+Luomuslampi	s	62.3111	24.1025	Keuruu, Mellersta Finland	FI
+Luomusoja	a	67.8029	25.3299	Tunturi-Lappi, Lappland	FI
+Luonajänkänoja	a	66.9831	24.4611	Tunturi-Lappi, Lappland	FI
+Luonetjärvi	s	62.4063	25.6127	Mellersta Finland	FI
+Luonijoki	a	69.7170	21.1328	Nordreisa, Troms fylke	NO
+Luonnonlammit	s	64.0637	30.1772	Kehys-Kainuu, Kajanaland	FI
+Luonnonoja	a	60.9635	23.8510	Birkaland	FI
+Luonnunginoja	a	64.8195	25.5906	Oulu, Norra Österbotten	FI
+Luonselkä	s	66.0690	28.3489	Lappland	FI
+Luonteri	s	61.6338	27.8088	Södra Savolax	FI
+Luonuajoki	a	66.6866	25.4085	Lappland	FI
+Luonuanoja	a	63.9726	25.6451	Nivala-Haapajärvi, Norra Österbotten	FI
+Luopmejohka	a	69.6027	20.5689	Kåfjord, Troms fylke	NO
+Luopmošjávrrit	s	69.4412	26.2469	Lappland	FI
+Luoppal	s	67.5944	16.4726	Hamarøy, Nordland fylke	NO
+Luoppal	s	68.8474	23.0802	Kautokeino, Finnmark fylke	NO
+Luoppaljohka	a	70.2903	26.2719	Lebesby, Finnmark fylke	NO
+Luoppelo-oja	a	67.3617	25.7316	Pohjois-Lappi, Lappland	FI
+Luoppulainen	s	67.1968	28.5220	Itä-Lappi, Lappland	FI
+Luoppulainen	s	67.3418	28.8126	Itä-Lappi, Lappland	FI
+Luoppulainen	s	67.5947	28.5336	Itä-Lappi, Lappland	FI
+Luopsuttilammit	s	67.3806	28.6738	Itä-Lappi, Lappland	FI
+Luopulalampi	s	66.6180	29.3399	Itä-Lappi, Lappland	FI
+Luorueenlampi	s	61.5954	27.6208	Mikkeli, Södra Savolax	FI
+Luosalampi	s	62.9684	24.3219	Järviseutu, Södra Österbotten	FI
+Luosanoja	a	64.5910	26.4215	Oulu, Norra Österbotten	FI
+Luosmejávri	s	69.5074	22.1418	Nordreisa, Troms fylke	NO
+Luosnjársavu	a	69.9410	27.1990	Pohjois-Lappi, Lappland	FI
+Luosojoki	a	62.2040	30.2924	Keski-Karjala, Norra Karelen	FI
+Luossagoatneljávri	s	69.8365	26.3383	Pohjois-Lappi, Lappland	FI
+Luossagoatnil	a	69.4458	25.8204	Pohjois-Lappi, Lappland	FI
+Luossagoatnil	a	69.8376	26.3336	Pohjois-Lappi, Lappland	FI
+Luossajavri	s	69.1910	23.3566	Kautokeino, Finnmark fylke	NO
+Luossajavri	s	69.6737	25.4688	Karasjok, Finnmark fylke	NO
+Luossajohka	a	69.8961	28.0782	Pohjois-Lappi, Lappland	FI
+Luossajávri	s	68.3621	15.5347	Lødingen, Nordland fylke	NO
+Luossajávri	s	69.8974	28.1667	Lappland	FI
+Luossajávrrit	s	68.7526	22.3018	Tunturi-Lappi, Lappland	FI
+Luossajärvet	s	68.7173	22.3122	Tunturi-Lappi, Lappland	FI
+Luossajärämä	a	68.6519	22.2630	Tunturi-Lappi, Lappland	FI
+Luossasuvanto	a	68.6410	22.2642	Tunturi-Lappi, Lappland	FI
+Luossurmusenjärvi	s	67.9977	25.2025	Tunturi-Lappi, Lappland	FI
+Luossurmusenoja	a	67.9871	25.2281	Tunturi-Lappi, Lappland	FI
+Luostanjoki	a	63.2799	28.5072	Landskapet Norra Savolax	FI
+Luostarinlammi	s	60.9817	23.8181	Birkaland	FI
+Luostarlampi	s	61.3655	27.1195	Mikkeli, Södra Savolax	FI
+Luostejohka	a	69.8251	25.2152	Porsanger, Finnmark fylke	NO
+Luostonlampi	s	67.1875	26.8879	Pohjois-Lappi, Lappland	FI
+Luostonoja	a	67.2303	26.8420	Lappland	FI
+Luosujoki	a	67.4516	24.2413	Lappland	FI
+Luosujärvi	s	67.5299	24.1222	Lappland	FI
+Luoteenjärvi	s	64.6532	27.3417	Kajanaland	FI
+Luotejohka	a	69.5278	20.7325	Kåfjord, Troms fylke	NO
+Luotemanoja	a	60.6197	23.0285	Egentliga Finland	FI
+Luoteoja	a	64.1890	24.3927	Ylivieska, Norra Österbotten	FI
+Luotijärvi	s	61.8507	26.9540	Mikkeli, Södra Savolax	FI
+Luotikas	s	61.3721	26.0790	Lahti, Päijänne-Tavastland	FI
+Luotikas	s	61.4729	25.6289	Lahti, Päijänne-Tavastland	FI
+Luotikaslampi	s	61.4877	26.1127	Lahti, Päijänne-Tavastland	FI
+Luotlammi	s	60.6378	24.1830	Egentliga Tavastland	FI
+Luotlansuonoja	a	60.6460	22.1541	Egentliga Finland	FI
+Luoto-oja	a	61.8423	27.2589	Mikkeli, Södra Savolax	FI
+Luotojärvi	s	61.6324	28.1526	Mikkeli, Södra Savolax	FI
+Luotojärvi	s	61.8165	27.2870	Mikkeli, Södra Savolax	FI
+Luotojärvi	s	61.9065	25.8029	Jyväskylä, Mellersta Finland	FI
+Luotojärvi	s	62.3333	30.7382	Joensuu, Norra Karelen	FI
+Luotojärvi	s	62.6486	24.8484	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotojärvi	s	63.1174	24.8637	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotokankaanoja	a	60.6844	27.8523	Kotka-Hamina, Kymmenedalen	FI
+Luotolahti	s	61.8499	27.2441	Mikkeli, Södra Savolax	FI
+Luotolamminpuro	a	63.1518	28.0772	Kuopio, Landskapet Norra Savolax	FI
+Luotolamminpuro	a	63.2047	30.7036	Pielisen Karjala, Norra Karelen	FI
+Luotolammit	s	62.9253	31.0681	Joensuu, Norra Karelen	FI
+Luotolampi	s	61.5010	29.2671	Imatra, Södra Karelen	FI
+Luotolampi	s	62.2841	29.7894	Keski-Karjala, Norra Karelen	FI
+Luotolampi	s	62.6193	24.6468	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotolampi	s	63.1392	28.1001	Kuopio, Landskapet Norra Savolax	FI
+Luotolampi	s	63.1921	24.7251	Kaustinen, Mellersta Österbotten	FI
+Luotolampi	s	63.4571	27.0563	Ylä-Savo, Landskapet Norra Savolax	FI
+Luotolanpuro	a	64.0931	29.7336	Kehys-Kainuu, Kajanaland	FI
+Luotolanselkä	s	64.0681	29.8205	Kehys-Kainuu, Kajanaland	FI
+Luotonen	s	60.7077	27.8182	Kymmenedalen	FI
+Luotonen	s	60.7229	28.0805	Södra Karelen	FI
+Luotonen	s	61.0731	27.5607	Lappeenranta, Södra Karelen	FI
+Luotonen	s	63.0162	28.5069	Landskapet Norra Savolax	FI
+Luotonen	s	63.2039	25.3786	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotonen	s	63.2718	25.3636	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotonen	s	63.5564	25.0843	Nivala-Haapajärvi, Norra Österbotten	FI
+Luotonen	s	64.0263	27.8840	Kajaani, Kajanaland	FI
+Luotoperänlammit	s	61.5309	27.8693	Mikkeli, Södra Savolax	FI
+Luotopuro	a	62.5840	24.6302	Keuruu, Mellersta Finland	FI
+Luotopuro	a	63.0929	24.9802	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luotopuro	a	63.1915	30.7109	Pielisen Karjala, Norra Karelen	FI
+Luotopuro	a	64.0844	28.4474	Kajaani, Kajanaland	FI
+Luotosenjärvi	s	60.5951	27.3927	Kymmenedalen	FI
+Luotosenjärvi	s	60.8466	27.5843	Södra Karelen	FI
+Luotosenkoski	a	63.5562	27.6920	Ylä-Savo, Landskapet Norra Savolax	FI
+Luotosenlampi	s	61.2986	27.2761	Mikkeli, Södra Savolax	FI
+Luotosenoja	a	60.7208	28.0883	Lappeenranta, Södra Karelen	FI
+Luotosenpuro	a	63.5451	27.6876	Ylä-Savo, Landskapet Norra Savolax	FI
+Luotosjoki	a	63.0132	28.5400	Koillis-Savo, Landskapet Norra Savolax	FI
+Luotosuonoja	a	61.7945	26.4268	Joutsa, Mellersta Finland	FI
+Luotsaara	a	60.6712	27.8661	Kotka-Hamina, Kymmenedalen	FI
+Luotsinmäenjuopa	a	61.5230	21.7545	Pori, Satakunta	FI
+Luottemuorjavrit	s	70.2815	27.8827	Tana, Finnmark fylke	NO
+Luottermaoja	a	68.0176	27.7592	Pohjois-Lappi, Lappland	FI
+Luottioja	a	60.8042	21.6686	Egentliga Finland	FI
+Luottojärvi	s	68.7620	28.2075	Lappland	FI
+Luovajärvi	s	68.4621	22.8764	Lappland	FI
+Luovanjoaskejåkka	a	70.2226	25.5680	Porsanger, Finnmark fylke	NO
+Luovanriipi	s	66.6662	25.0147	Rovaniemi, Lappland	FI
+Luovaoja	a	68.2370	26.1373	Pohjois-Lappi, Lappland	FI
+Luovasenoja	a	67.8545	24.5265	Tunturi-Lappi, Lappland	FI
+Luovasjavri	s	69.6540	22.5080	Kvænangen, Troms fylke	NO
+Luovdejohka	a	69.5606	26.0486	Pohjois-Lappi, Lappland	FI
+Luovejoaskejavri	s	70.2184	25.6040	Porsanger, Finnmark fylke	NO
+Luovijoki	a	66.2173	27.7695	Itä-Lappi, Lappland	FI
+Luovijärvi	s	66.2211	27.6817	Lappland	FI
+Luovinoja	a	60.5259	27.0201	Kotka-Hamina, Kymmenedalen	FI
+Luovosvárevuoljávri	s	70.0642	23.5939	Alta, Finnmark fylke	NO
+Luovosvárjohka	a	69.9047	27.8218	Pohjois-Lappi, Lappland	FI
+Luovtnjálmááh	s	69.2292	28.0616	Pohjois-Lappi, Lappland	FI
+Luovttajohka	a	69.3032	19.9099	Storfjord, Troms fylke	NO
+Luovuomanjärvi	s	68.3974	23.5451	Tunturi-Lappi, Lappland	FI
+Luovusjavri	s	68.7791	23.3368	Kautokeino, Finnmark fylke	NO
+Luovusjavri	s	69.8724	22.9220	Alta, Finnmark fylke	NO
+Luovusluobbal	s	68.7587	23.3176	Kautokeino, Finnmark fylke	NO
+Luovvejavri	s	69.2328	23.7417	Kautokeino, Finnmark fylke	NO
+Luovvejávri	s	69.9101	26.9068	Pohjois-Lappi, Lappland	FI
+Luovveladdo	s	70.7086	27.2017	Lebesby, Finnmark fylke	NO
+Luovveluoppal	s	68.8787	25.3720	Kautokeino, Finnmark fylke	NO
+Luovvemarasája	a	69.7697	26.3943	Pohjois-Lappi, Lappland	FI
+Luovveråđnjavri	s	70.0156	28.6684	Nesseby, Finnmark fylke	NO
+Luovvusvarjåkka	a	70.5697	26.0880	Porsanger, Finnmark fylke	NO
+Luovvája	a	68.9296	25.7919	Pohjois-Lappi, Lappland	FI
+Luovvája	a	69.5162	25.9448	Pohjois-Lappi, Lappland	FI
+Luovčajavri	s	69.6290	22.5586	Kvænangen, Troms fylke	NO
+Luovčajåkka	a	69.6454	22.5308	Kvænangen, Troms fylke	NO
+Luovččanjávri	s	69.7526	23.8033	Alta, Finnmark fylke	NO
+Luokttamåhkkie	o	65.6078	18.6845	Arvidsjaur, Arvidsjaurs kommun	SE
+Luongaslompolo	o	68.2359	22.6923	Karesuando, Kiruna kommun	SE
+Luonjasluoppal	o	68.2331	22.6440	Karesuando, Kiruna kommun	SE
+Luoppal	o	66.4560	17.4069	Arjeplog, Arjeplogs kommun	SE
+Luosastugan	o	60.1772	14.7639	Grangärde, Ludvika kommun	SE
+Luossajoki	o	67.8458	20.3863	Kiruna kommun	SE
+Luossamuorkke	o	66.2195	20.8636	Edefors, Bodens kommun	SE
+Luossavaara	o	67.8692	20.2088	Kiruna kommun	SE
+Luovaure	o	66.1167	20.2167	Jokkmokks kommun	SE
+Luovvanjárgga	o	66.3921	18.2195	Arjeplog, Arjeplogs kommun	SE
+Luovvávrre	o	66.1336	20.2095	Jokkmokk, Jokkmokks kommun	SE
+Luöbnie	o	65.7766	19.6016	Arvidsjaur, Arvidsjaurs kommun	SE
+Luöbnienjuönies	o	65.7967	19.5808	Arvidsjaur, Arvidsjaurs kommun	SE
+Luöpttievierra	o	65.4617	18.9287	Arvidsjaur, Arvidsjaurs kommun	SE
+Bobäck	o	60.1793	24.5476	Helsinki sub-region, Nyland	FI		Luoma
+Luode	o	61.9653	23.5181	Tampere, Birkaland	FI
+Luodekylä	o	61.9055	26.6299	Mikkeli, Södra Savolax	FI
+Luodespohja	o	62.2598	23.5951	Ylä-Pirkanmaa, Birkaland	FI
+Luodesuo	o	60.7563	23.4888	Forssa, Egentliga Tavastland	FI
+Luodonmaa	o	60.5409	21.9522	Turku, Egentliga Finland	FI
+Luohua	o	64.5467	25.2809	Raahe, Norra Österbotten	FI
+Luohuan Ylipää	o	64.5378	25.2151	Raahe, Norra Österbotten	FI
+Luokka-aapa	o	66.8759	27.4014	Itä-Lappi, Lappland	FI
+Luokkala	o	63.9202	24.4211	Ylivieska, Norra Österbotten	FI
+Luokkala	o	65.0157	28.2795	Kehys-Kainuu, Kajanaland	FI
+Luola-aapa	o	65.7182	25.6111	Oulunkaari, Norra Österbotten	FI
+Luolaja	o	60.9755	24.4321	Hämeenlinna, Egentliga Tavastland	FI
+Luolala	o	60.4709	22.0628	Turku, Egentliga Finland	FI
+Luolamaa	o	60.8911	21.9545	Vakka-Suomi, Egentliga Finland	FI
+Luolavuori	o	60.5365	22.0501	Turku, Egentliga Finland	FI
+Luoma	o	62.5301	23.1075	Seinäjoki, Södra Österbotten	FI
+Luoma	o	62.7099	22.5143	Seinäjoki, Södra Österbotten	FI
+Luoma	o	62.7167	23.8333	Kuusiokunnat, Södra Österbotten	FI
+Luoma	o	62.7998	22.9491	Seinäjoki, Södra Österbotten	FI
+Luoma	o	63.0606	22.5270	Seinäjoki, Södra Österbotten	FI
+Luoma	o	63.0691	22.7542	Seinäjoki, Södra Österbotten	FI
+Luoma-aho	o	63.0924	23.8634	Järviseutu, Södra Österbotten	FI
+Luomainkylä	o	62.6132	22.3334	Seinäjoki, Södra Österbotten	FI
+Luomajärvi	o	61.7809	22.8910	Luoteis-Pirkanmaa, Birkaland	FI
+Luomajärvi	o	61.8039	22.1006	Pohjois-Satakunta, Satakunta	FI
+Luomakulma	o	61.8680	25.0075	Jämsä, Mellersta Finland	FI
+Luomala	o	61.8170	27.9893	Pieksämäki, Södra Savolax	FI
+Luomala	o	63.0063	25.3264	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luomala	o	63.2641	23.8345	Seinäjoki, Södra Österbotten	FI
+Luomalahdenperä	o	62.3638	22.9278	Seinäjoki, Södra Österbotten	FI
+Luomalanranta	o	63.3517	25.6448	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Luomanen	o	61.9013	27.7306	Pieksämäki, Södra Savolax	FI
+Luomanen	o	62.0604	27.5145	Pieksämäki, Södra Savolax	FI
+Luomanen	o	62.9441	22.2789	Seinäjoki, Södra Österbotten	FI
+Luomanjoki	o	63.9500	28.8500	Kajaani, Kajanaland	FI
+Luomankylä	o	61.8792	22.5951	Pohjois-Satakunta, Satakunta	FI
+Luomankylä	o	62.1383	22.9437	Luoteis-Pirkanmaa, Birkaland	FI
+Luomankylä	o	62.4514	22.1213	Suupohja, Södra Österbotten	FI
+Luomankylä	o	62.7355	23.8171	Kuusiokunnat, Södra Österbotten	FI
+Luomankylä	o	63.1831	22.7934	Seinäjoki, Södra Österbotten	FI
+Luomanloukko	o	62.5811	22.9657	Seinäjoki, Södra Österbotten	FI
+Luomanloukko	o	62.9772	21.8931	Vaasa, Österbotten	FI
+Luomanmäki	o	60.6664	27.2516	Kotka-Hamina, Kymmenedalen	FI
+Luomanperä	o	61.9161	23.0070	Luoteis-Pirkanmaa, Birkaland	FI
+Luomanperä	o	62.5963	21.8537	Suupohja, Södra Österbotten	FI
+Luomanperä	o	63.0667	22.7667	Seinäjoki, Södra Österbotten	FI
+Luomanpää	o	62.6767	21.7331	Sydösterbotten, Österbotten	FI
+Luomanvarsi	o	62.0490	22.5142	Pohjois-Satakunta, Satakunta	FI
+Luomaperä	o	63.9630	26.1497	Nivala-Haapajärvi, Norra Österbotten	FI
+Luonuanperä	o	63.9781	25.6619	Nivala-Haapajärvi, Norra Österbotten	FI
+Luonunki	o	64.8525	25.5846	Oulu, Norra Österbotten	FI
+Luopa	o	62.5928	22.5270	Seinäjoki, Södra Österbotten	FI
+Luopajärvi	o	62.5803	22.7141	Seinäjoki, Södra Österbotten	FI
+Luosa	o	60.7138	26.7575	Kouvola, Kymmenedalen	FI
+Luosa	o	62.7476	23.9525	Kuusiokunnat, Södra Österbotten	FI
+Luosojoki	o	62.2233	30.2991	Keski-Karjala, Norra Karelen	FI
+Luosovaara	o	62.2130	30.2893	Keski-Karjala, Norra Karelen	FI
+Luostanlinna	o	63.3679	28.5818	Koillis-Savo, Landskapet Norra Savolax	FI
+Luostari	o	63.0842	23.2058	Seinäjoki, Södra Österbotten	FI
+Luostarinen	o	61.9167	29.8000	Keski-Karjala, Norra Karelen	FI
+Luostarinkylä	o	61.1491	21.5591	Rauma, Satakunta	FI
+Luostarinmäki	o	61.4265	28.9560	Imatra, Södra Karelen	FI
+Luostarinvaara	o	62.5083	30.5126	Joensuu, Norra Karelen	FI
+Luosto	o	67.1533	26.9196	Pohjois-Lappi, Lappland	FI
+Luosu	o	67.5253	24.1249	Tunturi-Lappi, Lappland	FI
+Luotakko	o	64.0446	26.3010	Haapavesi-Siikalatva, Norra Österbotten	FI
+Luotasuo	o	65.2000	28.7333	Kehys-Kainuu, Kajanaland	FI
+Luoto	o	61.3553	21.6038	Rauma, Satakunta	FI
+Luotojärvi	o	62.0539	29.2113	Savonlinna, Södra Savolax	FI
+Luotokulma	o	61.8344	21.4906	Pori, Satakunta	FI
+Luotola	o	60.8541	27.5744	Lappeenranta, Södra Karelen	FI
+Luotola	o	61.0833	27.5667	Lappeenranta, Södra Karelen	FI
+Luotolahti	o	61.3333	27.6000	Lappeenranta, Södra Karelen	FI
+Luotoperä	o	62.4415	29.5971	Joensuu, Norra Karelen	FI
+Luotosenkoski	o	63.5575	27.6877	Ylä-Savo, Landskapet Norra Savolax	FI
+Luotsi	o	60.4850	21.4361	Vakka-Suomi, Egentliga Finland	FI
+Luovankylä	o	62.3780	21.8534	Suupohja, Södra Österbotten	FI
+Luovatus	o	67.2287	23.8942	Tunturi-Lappi, Lappland	FI
+Luohkáluokta	v	66.8894	18.4085	Jokkmokk, Jokkmokks kommun	SE
+Luohppen	v	67.5454	16.9850	Jokkmokk, Jokkmokks kommun	SE
+Luohttoluokta	v	67.4429	18.9516	Gällivare kommun	SE
+Luokttamåhkkie	v	65.6308	18.6087	Arvidsjaur, Arvidsjaurs kommun	SE
+Luokttamåhkkie	v	65.6472	18.5418	Arvidsjaur, Arvidsjaurs kommun	SE
+Luonatti	v	67.8862	20.7500	Kiruna kommun	SE
+Luoppal	v	66.7175	19.6198	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	v	67.1500	19.2430	Jokkmokk, Jokkmokks kommun	SE
+Luoppal	v	67.3141	16.7015	Jokkmokk, Jokkmokks kommun	SE
+Luossalahti	v	67.8593	20.5079	Kiruna kommun	SE
+Luovvaluokta	v	66.3853	18.1968	Arjeplog, Arjeplogs kommun	SE
+Luovvaluokta	v	66.4102	18.1364	Arjeplog, Arjeplogs kommun	SE
+Luovvaluokta	v	66.7612	18.3759	Jokkmokk, Jokkmokks kommun	SE

@@ -1,0 +1,166 @@
++
+Bor	T	57.1102	14.1774	Värnamo kommun	SE	1263
+Bor	T	56.3594	44.0730	Nizjnij Novgorod	RU	60647
+Bor	T	44.0749	22.0959	Central Serbia	RS	39387
+Bor	T	37.8906	34.5589	Niğde	TR	32435
+Bor	T	6.2089	31.5586	Jonglei	SS	26782
+Bor	T	49.7116	12.7752	Plzeň Region	CZ	4824
+Bor	T	56.0532	90.3265	Krasnojarsk	RU	2496
+Bor	T	61.6011	90.0181	Krasnojarsk	RU	2300
+Bor	T	59.1908	53.0827	Kirov	RU	630
+Lilla Bör	s	59.3488	12.3938	Sillerud, Årjängs kommun	SE
+Stora Bör	s	59.3001	12.4940	Långserud, Säffle kommun	SE
+Stora Bör	s	59.3330	12.4465	Sillerud, Årjängs kommun	SE
+Stora Bör	s	59.3491	12.4570	Sillerud, Årjängs kommun	SE
+Västra Bor	o	59.5608	15.2761	Lindesberg, Lindesbergs kommun	SE
+Östra Bor	o	59.5528	15.2955	Lindesberg, Lindesbergs kommun	SE
+Borås	T	57.7156	12.9660	Borås kommun	SE	71700
+Borlänge	T	60.4690	15.4652	Borlänge kommun	SE	41955
+Borlänge	T	60.4983	15.4072	Borlänge kommun	SE	41955
+Borgholm	T	56.8828	16.6452	Borgholms kommun	SE	4344
+Borensberg	T	58.5675	15.2699	Motala kommun	SE	2942
+Borrby	T	55.4584	14.1709	Simrishamns kommun	SE	975
+Borggård	T	58.7312	15.5564	Finspångs kommun	SE
+Borghamn	T	58.3863	14.6978	Vadstena kommun	SE
+Borgstena	T	57.8835	13.0092	Borås kommun	SE
+Borivli	T	19.2350	72.8598	Maharashtra	IN	609617
+Borama	T	9.9361	43.1828	Awdal	SO	597842
+Bornova	T	38.4792	27.2399	İzmir	TR	452479
+Bordeaux	T	44.8412	-0.5805	New Aquitaine	FR	265328
+Borūjerd	T	33.8973	48.7516	Lorestan	IR	251958
+Borshchahivka	T	50.4316	30.3899	Kyiv City	UA	179900
+Bordj Bou Arreridj	T	36.0739	4.7614	Bordj Bou Arréridj	DZ	158812
+Borough Park	T	40.6340	-73.9968	New York	US	149248
+Bordj el Kiffan	T	36.7487	3.1925	Alger	DZ	123246
+Borāzjān	T	29.2699	51.2188	Bushehr	IR	110567
+Boryeong	T	36.3493	126.5977	Chungcheongnam-do	KR	94191
+Borongan	T	11.6081	125.4319	Östra Visayas	PH	71431
+Borisoglebsk	T	51.3689	42.0980	Voronezj	RU	68597
+Boryspil	T	50.3505	30.9526	Kyiv Oblast	UA	64117
+Borsad	T	22.4079	72.8982	Gujarat	IN	63377
+Borūjen	T	31.9652	51.2873	Chahar Mahal och Bakhtiari	IR	57071
+Borovitji	T	58.3942	33.9186	Novgorod	RU	56571	Borovichi
+Bordj el Bahri	T	36.7907	3.2495	Alger	DZ	52816
+Borgå	T	60.3923	25.6651	Nyland	FI	51853	Porvoo
+Bornheim	T	50.7631	6.9909	Nordrhein-Westfalen	DE	48523
+Borgerhout	T	51.2096	4.4354	Flandern	BE	46087
+Bordj Menaïel	T	36.7433	3.7173	Boumerdes	DZ	44572
+Borba	T	-4.3914	-59.5886	Amazonas	BR	41748
+Borken	T	51.8438	6.8577	Nordrhein-Westfalen	DE	40876
+Borehamwood	T	51.6547	-0.2776	England	GB	36322
+Bordj Ghdir	T	35.9011	4.8981	Bordj Bou Arréridj	DZ	34136
+Borgo San Paolo	T	45.0602	7.6445	Piedmont	IT	33366
+Boryslav	T	49.2900	23.4289	Lviv oblast	UA	32473
+Borj Cedria	T	36.6970	10.3865	Ben Arous	TN	31858
+Borzya	T	50.3914	116.5336	Zabaykalskiy (Transbaikal) Kray	RU	30421
+Borşa	T	47.6553	24.6633	Maramureș	RO	26966
+Borāwar	T	27.0237	74.6758	Rajasthan	IN	24975
+Boriziny	T	-15.5500	47.6667	Sofia	MG	23906
+Borne	T	52.3014	6.7482	Overijssel	NL	23877
+Boronia	T	-37.8667	145.2833	Victoria	AU	23607
+Borssele	T	51.4233	3.7347	Zeeland	NL	22285
+Boraure	T	10.2475	-68.7697	Yaracuy	VE	21588
+Bordon	T	51.1136	-0.8625	England	GB	20978
+Borgomanero	T	45.6987	8.4623	Piedmont	IT	20430
+Boromo	T	11.7454	-2.9301	Boucle du Mouhoun	BF	20193
+Bornem	T	51.0972	4.2436	Flandern	BE	19997
+Boriavi	T	22.6112	72.9328	Gujarat	IN	19865
+Bordj Zemoura	T	36.2746	4.8567	Bordj Bou Arréridj	DZ	19782
+Borgaon	T	20.7227	78.6039	Maharashtra	IN	19759
+Borodino	T	55.9076	94.9118	Krasnojarsk	RU	19602
+Borna	T	51.1242	12.4964	Sachsen	DE	18806
+Bormujos	T	37.3736	-6.0723	Andalusien	ES	18590
+La Bordeta	T	41.3690	2.1370	Katalonien	ES	18505
+Borikhan	T	18.5629	103.7267	Bolikhamsai	LA	18354
+Borda da Mata	T	-22.2742	-46.1653	Minas Gerais	BR	17404
+Bortnychi	T	50.3849	30.6954	Kyiv City	UA	15500
+Boroon	T	8.1828	124.1770	Norra Mindanao	PH	15490
+Borovskiy	T	57.0410	65.7202	Tiumen	RU	15406
+Bortre Tölö	T	60.1843	24.9195	Nyland	FI	15343	Taka-Töölö
+Borotou-Koro	T	8.4911	-7.1786	Woroba	CI	15293
+Borgo Vittoria	T	45.1024	7.6787	Piedmont	IT	14817
+Borborema	T	-21.6197	-49.0736	São Paulo	BR	14226
+Borisovka	T	50.5994	36.0172	Belgorod	RU	14148
+Borodjanka	T	50.6431	29.9233	Kyiv Oblast	UA	13832	Borodianka
+Borkherī	T	20.9479	79.0151	Maharashtra	IN	13294
+Borger	T	35.6678	-101.3974	Texas	US	12964
+Borken	T	51.0450	9.2844	Hessen	DE	12268
+Borī	T	20.9121	79.0045	Maharashtra	IN	12072
+Borgata Paradiso	T	45.0764	7.6021	Piedmont	IT	12000
+Borek	T	51.0843	17.0095	Nedre Schlesiens vojvodskap	PL	11883
+Bori	T	4.6763	7.3652	Rivers	NG	11693
+Borovsk	T	55.2034	36.4909	Kaluga	RU	11578
+Borgaro Torinese	T	45.1512	7.6554	Piedmont	IT	11291
+Bordzjomi	T	41.8469	43.3971	Samtsche-Dzjavachetien	GE	11248	Borjomi
+Borgo San Dalmazzo	T	44.3379	7.4931	Piedmont	IT	11128
+Borgosesia	T	45.7204	8.2747	Piedmont	IT	10967
+Borshchiv	T	48.8032	26.0317	Ternopil oblast	UA	10632
+Bornstedt	T	52.4160	13.0243	Brandenburg	DE	10382
+Borculo	T	52.1158	6.5222	Gelderland	NL	10373
+Borsbeek	T	51.1966	4.4854	Flandern	BE	10334
+Borgata Lesna	T	45.0636	7.6210	Piedmont	IT	10003
+Borgloon	T	50.8051	5.3437	Flandern	BE	9955
+Borçka	T	41.3579	41.6658	Artvin	TR	9942
+Bora	T	23.6585	76.8112	Madhya Pradesh	IN	9886
+Borigumma	T	19.0468	82.5532	Chhattisgarh	IN	9785
+Borgo San Lorenzo	T	43.9555	11.3856	Toscana	IT	9716
+Borgentreich	T	51.5692	9.2411	Nordrhein-Westfalen	DE	9713
+Borovskoy	T	53.7927	64.1827	Kostanay	KZ	9659
+Borcea	T	44.3333	27.7500	Călărași	RO	9546
+Borzna	T	51.2534	32.4269	Tjernihiv oblast	UA	9454
+Borskoye	T	53.0255	51.6991	Samara	RU	9119
+Borgata Monginevro	T	45.0643	7.6278	Piedmont	IT	9115
+Bordighera	T	43.7806	7.6645	Ligurien	IT	9016
+Borleşti	T	46.7667	26.4833	Neamț	RO	8965
+Borolong	T	-21.1036	27.3361	Central	BW	8917
+Bor-Öndör	T	46.2671	109.4382	Hentiy	MN	8897
+Borāj	T	26.4541	74.6103	Rajasthan	IN	8780
+Borgholzhausen	T	52.1034	8.3021	Nordrhein-Westfalen	DE	8754
+Borsdorf	T	51.3500	12.5333	Sachsen	DE	8489
+Borgosatollo	T	45.4769	10.2403	Lombardiet	IT	8455
+Borpukhuri	T	26.0155	92.8452	Assam	IN	8318
+Borim	T	15.3667	74.0000	Goa	IN	8257
+Boron	T	8.6944	-5.9691	Savanes	CI	7952
+Boronia Heights	T	-27.6885	153.0196	Queensland	AU	7781
+Bornos	T	36.8168	-5.7445	Andalusien	ES	7750
+Borrazópolis	T	-23.9411	-51.5875	Paraná	BR	7735
+Bordesholm	T	54.1761	10.0315	Schleswig-Holstein	DE	7709
+Borgaon	T	21.5611	78.8131	Madhya Pradesh	IN	7497
+Borgo a Buggiano	T	43.8752	10.7348	Toscana	IT	7302
+Borova	T	50.1763	30.1043	Kyiv Oblast	UA	7241
+Borsigwalde	T	52.5852	13.3079	State of Berlin	DE	7101
+Borgfelde	T	53.5547	10.0345	Hamburg	DE	7099
+Borio	T	25.0344	87.5925	Jharkhand	IN	6964
+Borlai Panchaitan	T	18.1700	73.0044	Maharashtra	IN	6952
+Bormes-les-Mimosas	T	43.1517	6.3422	Provence-Alpes-Côte d'Azur	FR	6857
+Borovikha	T	53.5072	83.8379	Altaj	RU	6712
+Borgo Valsugana	T	46.0512	11.4576	Sydtyrolen	IT	6587
+Borca	T	47.1833	25.7667	Neamț	RO	6556
+Borj el Amri	T	36.7131	9.8825	Manouba	TN	6519
+Borj Mejen Bel Abbès	T	34.7501	8.5198	Kasserine	TN	6471
+Borodinskiy	T	53.9986	37.8179	Tula	RU	6447
+Borgo Maggiore	T	43.9419	12.4474		SM	6424
+Borgetto	T	38.0466	13.1407	Sicilien	IT	6272
+Borgoricco-San Michele delle Badesse-Sant'Eufemia	T	45.5352	11.9411	Veneto	IT	6036
+Borinskoye	T	52.4569	39.3713	Lipetsk	RU	5998
+Borovoy	T	55.4333	86.0833	Kemerovo	RU	5942
+Borodulikha	T	50.7184	80.9295	Abai Region	KZ	5931
+Boradigah	T	38.9301	48.7092	Masallı Rayonu	AZ	5904
+Borisoglebskiy	T	57.2620	39.1540	Jaroslavl	RU	5832
+Bornu Yassu	T	12.2750	12.5686	Borno	NG	5811
+Borgo Po	T	45.0500	7.7000	Piedmont	IT	5796
+Borivali Tarf Rahur	T	19.3755	73.1792	Maharashtra	IN	5780
+Borgonovo Valtidone	T	45.0144	9.4435	Emilia-Romagna	IT	5777
+Borrowash	T	52.9067	-1.3841	England	GB	5746
+Borivske	T	48.8686	38.5670	Luhansk oblast	UA	5692
+Borla	T	22.1640	81.2185	Chhattisgarh	IN	5689
+Borgo	T	42.5549	9.4264	Korsika	FR	5538
+Borgo Val di Taro	T	44.4890	9.7691	Emilia-Romagna	IT	5466
+Borduşani	T	44.4833	27.9000	Ialomița	RO	5285
+Borogontsy	T	62.6701	131.1731	Sakha	RU	5280
+Borgolai Grant No.11	T	27.2870	95.7155	Assam	IN	5241
+Borkum	T	53.5809	6.6915	Niedersachsen	DE	5186
+Borova	T	49.3805	37.6193	Charkiv oblast	UA	5174
+Boretto	T	44.9016	10.5515	Emilia-Romagna	IT	5106
+Borup	T	55.4947	11.9758	Själland	DK	5063
+Borup	T	55.6937	11.6342	Själland	DK	5063

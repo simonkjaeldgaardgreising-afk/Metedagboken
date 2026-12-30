@@ -1,0 +1,165 @@
+Grönskåra	T	57.0784	15.7373	Högsby kommun	SE
+Gronsveld	T	50.8108	5.7306	Limburg	NL	2380
+Grönsjöarna	s	62.7105	12.1539	Tännäs, Härjedalens kommun	SE
+Grönsjöbäcken	a	59.0531	14.5301	Skagershult, Laxå kommun	SE
+Grönsjögöl	s	58.6548	15.1195	Kristberg, Motala kommun	SE
+Grönsjön	s	58.3918	13.6240	Norra Lundby, Skara kommun	SE
+Grönsjön	s	58.4156	13.6455	Eggby, Skara kommun	SE
+Grönsjön	s	58.6496	15.1073	Kristberg, Motala kommun	SE
+Grönsjön	s	58.7732	15.2305	Godegård, Motala kommun	SE
+Grönsjön	s	59.0500	11.9500	Västra Götaland	SE
+Grönskogssjön	s	57.1638	16.3470	Fliseryd, Mönsterås kommun	SE
+Grönstacksbäcken	a	62.4597	12.6917	Tännäs, Härjedalens kommun	SE
+Grönstorpsjön	s	58.2290	16.5014	Ringarum, Valdemarsviks kommun	SE
+Grönsvedsgölen	s	58.0439	15.5505	Kisa, Kinda kommun	SE
+Grönsviksfjärden	s	62.7985	18.1534	Nora, Kramfors kommun	SE
+Grönsö sund	s	59.4710	17.2240	Kungs-Husby, Enköpings kommun	SE
+Grönsöfjärden	s	59.4520	17.2262	Ytterselö, Strängnäs kommun	SE
+Grönsöfjärden	s	59.4591	17.2838	Kungs-Husby, Enköpings kommun	SE
+Lilla Grönsjön	s	59.0195	14.5294	Skagershult, Laxå kommun	SE
+Stora Grönsjön	s	57.6485	16.4154	Hjorted, Västerviks kommun	SE
+De Grons	a	52.9781	5.4965	Friesland	NL
+Gronstølstjørna	s	59.5921	5.6867	Vindafjord, Rogaland fylke	NO
+Grønsdalsvatnet	s	60.4336	5.8464	Samnanger, Vestland fylke	NO
+Grønsenn	s	61.0114	8.7778	Vestre Slidre, Innlandet fylke	NO
+Grønsetelva	a	63.1941	8.8849	Heim, Trøndelag fylke	NO
+Grønsethbekken	a	59.5216	10.0808	Holmestrand, Vestfold fylke	NO
+Grønsetsetervatnet	s	63.1755	8.9231	Heim, Trøndelag fylke	NO
+Grønsetvatnet	s	61.0620	6.1127	Høyanger, Vestland fylke	NO
+Grønsfjord	s	58.7243	6.9926	Kvinesdal, Agder fylke	NO
+Grønsjø	s	61.3667	12.3500	Trysil, Innlandet fylke	NO
+Grønsjøbekken	a	59.3766	9.5255	Skien, Telemark fylke	NO
+Grønsjøbekken	a	60.4129	10.7320	Gran, Innlandet fylke	NO
+Grønsjøbekken	a	61.3888	11.9886	Trysil, Innlandet fylke	NO
+Grønsjøen	s	60.1517	11.7863	Sør-Odal, Innlandet fylke	NO
+Grønsjøen	s	60.4138	10.7463	Gran, Innlandet fylke	NO
+Grønsjøen	s	60.4186	10.2220	Gran, Innlandet fylke	NO
+Grønsjøen	s	60.4967	10.8503	Østre Toten, Innlandet fylke	NO
+Grønsjøen	s	61.3927	11.9871	Trysil, Innlandet fylke	NO
+Grønsjøen	s	62.7831	12.0407	Tydal, Trøndelag fylke	NO
+Grønsjøen	s	62.9505	11.7017	Tydal, Trøndelag fylke	NO
+Grønsjøen	s	63.6777	10.9640	Levanger, Trøndelag fylke	NO
+Grønsjøen,litle	s	63.7538	10.6707	Indre Fosen, Trøndelag fylke	NO
+Grønsjøen,nordre	s	61.3697	12.3376	Trysil, Innlandet fylke	NO
+Grønsjøtjønnan	s	62.9653	11.7065	Tydal, Trøndelag fylke	NO
+Grønskardtjørni	s	60.8964	5.1617	Gulen, Vestland fylke	NO
+Grønskaretjørna	s	62.9841	7.8031	Gjemnes, Møre og Romsdal	NO
+Grønskhaugvatnet	s	70.3212	30.9980	Vardø kommune, Finnmark fylke	NO
+Grønskjærbekken	a	62.9568	8.5415	Surnadal, Møre og Romsdal	NO
+Grønskredvatnet	s	61.6820	5.3792	Kinn, Vestland fylke	NO
+Grønslegdbekken	a	66.1442	13.6198	Vefsn, Nordland fylke	NO
+Grønslettjernet	s	59.7991	10.8833	Nordre Follo, Akershus fylke	NO
+Grønstadbekken	a	59.6892	6.0013	Etne, Vestland fylke	NO
+Grønstadbekken	a	61.0530	11.9204	Elverum, Innlandet fylke	NO
+Grønstalitjørna	s	61.2831	5.2256	Fjaler, Vestland fylke	NO
+Grønstemobekken	a	59.1107	8.4211	Nissedal, Telemark fylke	NO
+Grønstjønn	s	58.2119	7.2515	Lindesnes, Agder fylke	NO
+Grønstorrgrovi	a	61.8132	7.8719	Skjåk, Innlandet fylke	NO
+Grønstorrgrovtjørni	s	61.8231	7.8585	Skjåk, Innlandet fylke	NO
+Grønstølbekken	a	61.2029	8.6741	Vang, Innlandet fylke	NO
+Grønstøtjørna	s	60.6711	5.0518	Alver, Vestland fylke	NO
+Grønsund	a	59.5167	11.2333	Indre Østfold, Østfold fylke	NO
+Grönsberg	o	56.7405	13.6777	Annerstad, Ljungby kommun	SE
+Grönsberg	o	57.0643	12.4488	Dagsås, Varbergs kommun	SE
+Grönsberg	o	58.3867	15.8445	Bankekind, Linköpings kommun	SE
+Grönsberg	o	58.7868	15.0058	Hammar, Askersunds kommun	SE
+Grönshult	o	56.4168	13.3380	Hishult, Laholms kommun	SE
+Grönshult	o	57.6921	16.2846	Hjorted, Västerviks kommun	SE
+Grönshult	o	57.7156	15.5314	Rumskulla, Vimmerby kommun	SE
+Grönsi	o	58.8357	11.1913	Tjärnö, Strömstads kommun	SE
+Grönsik	o	58.3808	14.2939	Grevbäck, Hjo kommun	SE
+Grönsik	o	58.5495	11.9218	Färgelanda kommun	SE
+Grönsinka	o	59.9710	18.0007	Stavby, Uppsala kommun	SE
+Grönsinka	o	60.3181	16.5709	Österfärnebo, Sandvikens kommun	SE
+Grönsinka	o	60.3479	18.2472	Forsmark, Östhammars kommun	SE
+Grönsjöbäcken	o	59.0304	14.5328	Skagershult, Laxå kommun	SE
+Grönsjön	o	59.0179	14.4965	Skagershult, Laxå kommun	SE
+Grönskan	o	59.2460	18.4553	Ingarö, Värmdö kommun	SE
+Grönskog	o	56.7275	15.7338	Örsjö, Nybro kommun	SE
+Grönskog	o	56.7506	15.9436	Madesjö, Nybro kommun	SE
+Grönskog	o	56.8642	16.7303	Köping, Borgholms kommun	SE
+Grönskog	o	56.9067	16.8441	Löt, Borgholms kommun	SE
+Grönskog	o	56.9789	16.8448	Föra, Borgholms kommun	SE
+Grönskog	o	57.1376	13.9912	Värnamo kommun	SE
+Grönskog	o	57.1636	16.3190	Fliseryd, Mönsterås kommun	SE
+Grönskog	o	57.2097	15.1887	Nottebäck, Uppvidinge kommun	SE
+Grönskog	o	57.2236	15.9023	Fågelfors, Högsby kommun	SE
+Grönskog	o	57.2584	15.0817	Korsberga, Vetlanda kommun	SE
+Grönskog	o	57.2972	15.2664	Lemnhult, Vetlanda kommun	SE
+Grönskog	o	57.3076	16.0304	Mörlunda, Hultsfreds kommun	SE
+Grönskog	o	57.3283	15.4866	Stenberga, Vetlanda kommun	SE
+Grönskog	o	57.3387	15.2596	Nye, Vetlanda kommun	SE
+Grönskog	o	57.3738	16.1931	Kristdala, Oskarshamns kommun	SE
+Grönskog	o	57.4491	12.6259	Berghem, Marks kommun	SE
+Grönskog	o	57.4564	16.2926	Kristdala, Oskarshamns kommun	SE
+Grönskog	o	58.5900	16.4702	Östra Stenby, Norrköpings kommun	SE
+Grönskog	o	60.5489	15.5507	Aspeboda, Falu kommun	SE
+Grönskog	o	60.5538	17.0475	Valbo, Gävle kommun	SE
+Grönskogen	o	57.9510	14.4142	Ölmstad, Jönköpings kommun	SE
+Grönskull	o	57.4009	14.5692	Norra Ljunga, Sävsjö kommun	SE
+Grönslunda	o	57.0016	16.8184	Föra, Borgholms kommun	SE
+Grönslunda	o	57.0047	16.7942	Borgholms kommun	SE
+Grönslätt	o	56.0045	14.6916	Mjällby, Sölvesborgs kommun	SE
+Grönslätt	o	56.7059	15.4016	Ljuder, Lessebo kommun	SE
+Grönslätt	o	57.0468	16.2223	Långemåla, Högsby kommun	SE
+Grönslätt	o	57.8288	16.5485	Lofta, Västerviks kommun	SE
+Grönslätt	o	57.9842	16.6393	Västra Ed, Västerviks kommun	SE
+Grönslätt	o	59.0756	17.6871	Grödinge, Botkyrka kommun	SE
+Grönsta	o	58.9089	17.8411	Ösmo, Nynäshamns kommun	SE
+Grönsta	o	58.9914	17.8296	Sorunda, Nynäshamns kommun	SE
+Grönsta	o	59.1179	16.1769	Floda, Katrineholms kommun	SE
+Grönsta	o	59.3774	18.1571	Lidingö kommun	SE
+Grönsta	o	59.3785	16.5708	Eskilstuna kommun	SE
+Grönsta	o	62.5084	16.3799	Torp, Ånge kommun	SE
+Grönsta soldattorp	o	59.3689	16.5806	Eskilstuna kommun	SE
+Grönstad	o	58.0703	14.3391	Visingsö, Jönköpings kommun	SE
+Grönstorp	o	56.0008	13.9941	Träne, Kristianstads kommun	SE
+Grönstorp	o	57.4696	16.5984	Misterhult, Oskarshamns kommun	SE
+Grönstorp	o	58.0696	16.3079	Ukna, Västerviks kommun	SE
+Grönstorp	o	58.2254	16.5081	Ringarum, Valdemarsviks kommun	SE
+Grönstorp	o	58.5286	16.3378	Furingstad, Norrköpings kommun	SE
+Grönstugan	o	58.7148	15.0654	Godegård, Motala kommun	SE
+Grönsved	o	57.7189	16.1100	Locknevi, Vimmerby kommun	SE
+Grönsved	o	57.7276	15.5218	Rumskulla, Vimmerby kommun	SE
+Grönsved	o	57.7937	15.7333	Södra Vi, Vimmerby kommun	SE
+Grönsved	o	58.0416	15.5440	Kisa, Kinda kommun	SE
+Grönsved	o	58.2179	15.7995	Vårdnäs, Linköpings kommun	SE
+Grönsved	o	58.2225	15.6060	Vårdnäs, Linköpings kommun	SE
+Grönsved	o	58.2945	15.6373	Skeda, Linköpings kommun	SE
+Grönsved	o	58.3267	15.6457	Skeda, Linköpings kommun	SE
+Grönsved	o	58.3382	15.6796	Vist, Linköpings kommun	SE
+Grönsveden	o	58.2198	15.4369	Nykil, Linköpings kommun	SE
+Grönsvedstorp	o	57.7235	15.5289	Rumskulla, Vimmerby kommun	SE
+Grönsvik	o	62.5878	17.9715	Härnösand, Härnösands kommun	SE
+Grönsvik	o	62.8057	18.1914	Nora, Kramfors kommun	SE
+Grönsängen	o	56.8878	14.6002	Alvesta kommun	SE
+Grönsåsen	o	61.6230	12.9056	Särna, Älvdalens kommun	SE
+Grönsö	o	58.8531	17.4599	Västerljung, Trosa kommun	SE
+Grönsö	o	59.4733	17.2499	Kungs-Husby, Enköpings kommun	SE
+Lilla Grönshult	o	56.4250	13.3561	Hishult, Laholms kommun	SE
+Lilla Grönskult	o	58.2265	11.4545	Skaftö, Lysekils kommun	SE
+Lilla Grönstorp	o	58.0426	16.2357	Överum, Västerviks kommun	SE
+Lilla Grönstorp	o	58.0703	16.3028	Ukna, Västerviks kommun	SE
+Lilla Grönsundet	o	57.7139	16.7042	Västrum, Västerviks kommun	SE
+Nya Grönskog	o	56.8597	16.7365	Köping, Borgholms kommun	SE
+Stora Grönskult	o	58.2286	11.4573	Skaftö, Lysekils kommun	SE
+Stora Grönstorp	o	58.0442	16.2343	Överum, Västerviks kommun	SE
+Grønsand	o	59.5421	10.3092	Holmestrand, Vestfold fylke	NO
+Grønsdal	o	60.4333	5.8500	Samnanger, Vestland fylke	NO
+Grønset	o	59.5291	10.0776	Holmestrand, Vestfold fylke	NO
+Grønset	o	59.9500	9.6500	Sigdal, Buskerud	NO
+Grønsfjord	o	58.0500	7.1000	Lindesnes, Agder fylke	NO
+Grønstad	o	59.5254	10.0827	Holmestrand, Vestfold fylke	NO
+Grönsholmsviken	v	59.4601	18.6032	Ljusterö, Österåkers kommun	SE
+Grönskärssundet	v	58.6934	17.4653	Bälinge, Nyköpings kommun	SE
+Grönslättviken	v	62.9069	15.1026	Revsund, Bräcke kommun	SE
+Grönstaviken	v	59.3820	18.1621	Lidingö kommun	SE
+Grönstenaviken	v	56.5909	14.6727	Almundsryd, Tingsryds kommun	SE
+Grönsundet	v	57.7164	16.7062	Västrum, Västerviks kommun	SE
+Grönsundet	v	58.7791	14.9160	Hammar, Askersunds kommun	SE
+Grönsviksfjärden	v	62.8090	18.1747	Nora, Kramfors kommun	SE
+Grönsö sund	v	59.4786	17.2306	Kungs-Husby, Enköpings kommun	SE
+Grönsöfjärden	v	59.4434	17.3268	Torsvi, Enköpings kommun	SE
+Grönsöfjärden	v	59.4566	17.2455	Kungs-Husby, Enköpings kommun	SE
+Grönsöfjärden	v	59.4734	17.2922	Veckholm, Enköpings kommun	SE
+Grönsökroken	v	58.2353	16.9586	Gryt, Valdemarsviks kommun	SE

@@ -1,0 +1,66 @@
+Skarnes	T	60.2539	11.6849	Innlandet fylke	NO	2557
+Lilla Skarnhålan	s	57.9897	12.2765	Skepplanda, Ale kommun	SE
+Lilla Skarntjärnen	s	57.6436	12.3302	Härryda kommun	SE
+Skarnesjön	s	56.9551	14.8647	Gårdsby, Växjö kommun	SE
+Skarngöl	s	56.8885	14.6613	Bergunda, Växjö kommun	SE
+Skarngöl	s	57.9608	15.5724	Kisa, Kinda kommun	SE
+Skarngölen	s	57.8627	15.7150	Horn, Kinda kommun	SE
+Skarngölen	s	58.0356	15.4668	Kisa, Kinda kommun	SE
+Skarnhällesjön	s	58.4409	11.7579	Foss, Munkedals kommun	SE
+Skarnjanjohke	a	62.5950	12.5220	Tännäs, Härjedalens kommun	SE
+Skarnjanjohke	a	62.7193	12.3487	Tännäs, Härjedalens kommun	SE
+Skarnjanjohke	a	62.7461	12.1746	Tännäs, Härjedalens kommun	SE
+Skarnjanjohke	s	62.7183	12.2446	Tännäs, Härjedalens kommun	SE
+Skarnkrokbäcken	a	64.6979	19.8837	Burträsk, Skellefteå kommun	SE
+Skarnkroken	a	64.6874	19.8841	Burträsk, Skellefteå kommun	SE
+Skarnvik	s	57.4818	18.7979	Anga, Gotland kommun	SE
+Skärnäsögergraven	s	63.7437	20.9068	Holmön, Umeå kommun	SE
+Skärnåån	a	60.3509	18.1470	Valö, Östhammars kommun	SE
+Skårnjajohke	a	65.0069	14.3533	Frostviken, Strömsunds kommun	SE
+Skårnjajohke	s	65.0028	14.3441	Frostviken, Strömsunds kommun	SE
+Skårnjoejohke	a	65.2527	14.7107	Vilhelmina kommun	SE
+Skårnjoejohke	s	65.2504	14.6931	Vilhelmina kommun	SE
+Skårntjärnen	s	62.2632	16.1433	Torp, Ånge kommun	SE
+Stora Skarntjärnen	s	57.6427	12.3200	Härryda kommun	SE
+Skarningsbekken	a	60.2920	11.4003	Nes, Akershus fylke	NO
+Skårnsjøen	s	61.5366	11.1173	Stor-Elvdal, Innlandet fylke	NO
+Lilla Skärna	o	59.9462	17.6498	Uppsala kommun	SE
+Skarnaberg	o	56.9823	14.5682	Lekaryd, Alvesta kommun	SE
+Skarnaborg	o	56.9855	14.5678	Lekaryd, Alvesta kommun	SE
+Skarnalund	o	56.9846	14.5683	Lekaryd, Alvesta kommun	SE
+Skarnberga	o	55.7334	13.3223	Södra Sandby, Lunds kommun	SE
+Skarnbro	o	59.8822	18.5046	Edsbro, Norrtälje kommun	SE
+Skarnen	o	56.9792	14.5684	Lekaryd, Alvesta kommun	SE
+Skarnhalla	o	57.6180	12.9702	Kinnarumma, Borås kommun	SE
+Skarnholm	o	56.2708	16.0325	Kristianopel, Karlskrona kommun	SE
+Skarnholmen	o	59.4292	17.6386	Färentuna, Ekerö kommun	SE
+Skarnhälla	o	58.3554	11.6342	Skredsvik, Uddevalla kommun	SE
+Skarnäs	o	60.1371	17.7834	Lena, Uppsala kommun	SE
+Skarnäs	o	60.8885	16.7721	Ockelbo kommun	SE
+Skarnåva	o	59.3626	18.5175	Värmdö kommun	SE
+Skärnan	o	57.7569	12.1963	Lerum, Lerums kommun	SE
+Skärnäs	o	58.3547	16.2464	Östra Ryd, Söderköpings kommun	SE
+Skärnäset	o	59.8785	11.9288	Skillingmark, Eda kommun	SE
+Skårnja	o	62.6977	12.1431	Tännäs, Härjedalens kommun	SE
+Skårnja	o	64.9988	14.3668	Frostviken, Strömsunds kommun	SE
+Skårnjoe	o	64.8403	15.7473	Vilhelmina kommun	SE
+Skårnäs	o	59.0551	12.7505	Åmål, Åmåls kommun	SE
+Skårnö	o	58.8149	17.8214	Torö, Nynäshamns kommun	SE
+Stora Skarnhult	o	59.1547	16.3354	Floda, Katrineholms kommun	SE
+Stora Skärna	o	59.9520	17.6565	Uppsala kommun	SE
+Södra Skärnäs	o	58.3498	16.2087	Östra Ryd, Söderköpings kommun	SE
+Skarndal	o	57.5251	10.1035	Hjørring Kommune, Nordjylland	DK
+Lilla Skarnhålan	v	56.5606	14.9351	Tingsås, Tingsryds kommun	SE
+Skarnevik	v	57.1077	14.2879	Gällaryd, Värnamo kommun	SE
+Skarneviken	v	56.9594	14.3367	Rydaholm, Värnamo kommun	SE
+Skarneviken	v	57.3712	15.5189	Järeda, Hultsfreds kommun	SE
+Skarneviken	v	57.6631	14.8159	Norra Solberga, Nässjö kommun	SE
+Skarnvarp	v	58.3046	16.8290	Sankt Anna, Söderköpings kommun	SE
+Skarnvik	v	56.6643	14.7672	Jät, Växjö kommun	SE
+Skarnvik	v	57.4751	18.7756	Kräklingbo, Gotland kommun	SE
+Skarnviken	v	57.4062	16.0397	Kristdala, Oskarshamns kommun	SE
+Skarnviken	v	57.5392	16.6961	Misterhult, Oskarshamns kommun	SE
+Skarnviken	v	59.0092	15.2193	Hallsberg, Hallsbergs kommun	SE
+Skärnoret	v	63.8813	16.2156	Bodum, Strömsunds kommun	SE
+Skärnäsviken	v	61.1919	15.4423	Ore, Rättviks kommun	SE
+Stora Skarnhålan	v	56.5592	14.9322	Tingsås, Tingsryds kommun	SE

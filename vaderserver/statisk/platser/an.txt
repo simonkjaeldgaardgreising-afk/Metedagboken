@@ -1,0 +1,108 @@
+An-Nasiriya	T	31.0580	46.2573	Dhi Qar	IQ	558400	Nasiriyah
+An Nhơn	T	13.8858	109.1082	Gia Lai	VN	308396
+An Nu‘mānīyah	T	32.5562	45.4129	Wasit	IQ	110000
+En Nahud	T	12.7000	28.4333	West Kordofan	SD	108008	An Nuhūd
+An Hải	T	16.0667	108.2333	Da Nang City	VN	82635
+An Khê	T	13.9500	108.6550	Gia Lai	VN	81600
+An Nabk	T	34.0240	36.7285	Rif Dimashq	SY	49372
+An Najmah	T	25.2670	51.5432	Baladiyat ad Dawhah	QA	43695
+An Nuşayrāt	T	31.4486	34.3925	Gazaremsan	PS	36123
+An Trạch	T	9.0686	105.3958	Ca Mau	VN	28412
+An Nimas	T	19.1455	42.1201	'Asir	SA	24153
+An Nūbārīyah	T	30.6687	30.0739	Guvernementet Beheira	EG	23282
+An Muileann gCearr	T	53.5247	-7.3385	Leinster	IE	22667
+An Nāşirīyah	T	27.2058	31.1964	Asyut	EG	22435
+An Nāşirīyah	T	32.6328	12.8736	Al Jafarah	LY	20687
+An-Najaylah	T	31.4071	26.5832	Guvernementet Matruh	EG	19768
+An Hòa	T	10.2969	105.7443	Dong Thap	VN	10700
+An Ros	T	53.5242	-6.1050	Leinster	IE	9231
+An Hà	T	15.5833	108.4833	Da Nang City	VN	8245
+An Naşr	T	31.2814	34.3025	Gazaremsan	PS	6211
+An Bá	T	14.9833	108.8500	Quang Ngai	VN	3333
+An Nazlah	T	31.5333	34.4833	Gazaremsan	PS	2284
+An Thới	T	10.0191	104.0150	An Giang	VN	1957
+An Najdah	T	20.8500	58.7179	Southeastern Governorate	OM	1749
+An Naşşārīyah	T	32.2365	35.3871	Västbanken	PS	1568
+An Nāqūrah	T	32.2651	35.2013	Västbanken	PS	1528
+An Nazlah ash Sharqīyah	T	32.4107	35.1092	Västbanken	PS	1500
+An Nuway‘imah	T	31.8921	35.4355	Västbanken	PS	1229
+An Nabī Ilyās	T	32.1848	35.0176	Västbanken	PS	1157
+An Nazlah al Gharbīyah	T	32.4027	35.0846	Västbanken	PS	929
+An Fál Carrach	T	55.1333	-8.1000	Ulster	IE	860	Falcarragh
+An Nabī Şāliḩ	T	32.0164	35.1240	Västbanken	PS	527
+An Biên	T	9.8153	105.0637	An Giang	VN
+An Châu	T	10.4456	105.3862	An Giang	VN
+An Châu	T	21.3346	106.8493	Bac Ninh	VN
+An Dương	T	20.8638	106.6133	Hai Phong	VN
+An Lão	T	14.6124	108.8899	Gia Lai	VN
+An Lão	T	20.8229	106.5558	Hai Phong	VN
+An Najd	T	14.4215	45.2960	Al-Bayda	YE
+An Nashābīyah	T	33.5105	36.4857	Rif Dimashq	SY
+An Naz̧īr	T	16.9092	43.2623	Sadah	YE
+An Nādirah	T	14.0963	44.4756	Ibb	YE
+An Nāşirah	T	15.7728	43.8090	Amran	YE
+An Nāşirah	T	34.7877	36.2856	Homs	SY
+An Phú	T	10.8159	105.0904	An Giang	VN
+De’an	T	29.3300	115.7557	Jiangxi	CN
+Du’an	T	23.9342	108.1011	Guangxi	CN
+Le’an	T	28.0914	111.5886	Hunan	CN
+Ân Thi	T	20.8183	106.0912	Hưng Yên Province	VN
+Lilla ån	a	58.2483	12.0614	Forshälla, Uddevalla kommun	SE
+Nedre ån	a	66.2748	23.1991	Överkalix kommun	SE
+Stora ån	a	57.6378	11.9145	Göteborg, Göteborgs kommun	SE
+Stora ån	a	57.6435	11.9679	Mölndal, Mölndals kommun	SE
+Västra ån	a	59.2324	14.7029	Knista, Lekebergs kommun	SE
+Ån	a	57.4073	12.9047	Holsljunga, Svenljunga kommun	SE
+Ån	a	57.8134	14.5216	Järsnäs, Jönköpings kommun	SE
+Ån	a	59.9541	15.8546	Fagersta kommun	SE
+Ån	a	64.4302	19.7447	Degerfors, Vindelns kommun	SE
+Ån	a	65.8953	22.8108	Töre, Kalix kommun	SE
+Övre ån	a	63.0532	14.4947	Sunne, Östersunds kommun	SE
+An Daoirin	a	52.9347	-6.5209	Wicklow, Leinster	IE
+An Gead Loch	s	57.4005	-5.1548	Highland, Skottland	GB
+Loch an Aircill	s	55.9209	-6.0002	Argyll and Bute, Skottland	GB
+Loch an Alltain Fhearna	s	58.2667	-4.1333	Highland, Skottland	GB
+Loch an Anama	s	56.1713	-5.2320	Argyll and Bute, Skottland	GB
+Loch an Aoinidh Dhuibh	s	55.9995	-5.9792	Argyll and Bute, Skottland	GB
+Loch an Daimh	s	56.2426	-5.4548	Argyll and Bute, Skottland	GB
+Loch an Daimh	s	57.9000	-4.9000	Highland, Skottland	GB
+Loch an Dhubhaich	s	55.8748	-6.1666	Argyll and Bute, Skottland	GB
+Loch an Dithreibh	s	58.4000	-4.5000	Highland, Skottland	GB
+Loch an Duin	s	56.8870	-4.1009	Perth and Kinross, Skottland	GB
+Loch an Duin	s	57.8333	-7.0167	Eilean Siar, Skottland	GB
+Loch an Eilein	s	56.4833	-6.8833	Argyll and Bute, Skottland	GB
+Loch an Eilein	s	57.1333	-3.8000	Highland, Skottland	GB
+Loch an Eilein Duibh	s	56.2626	-5.1883	Argyll and Bute, Skottland	GB
+Loch an Eoin	s	57.5026	-5.4669	Highland, Skottland	GB
+Loch an Eòin	s	58.1000	-4.2000	Highland, Skottland	GB
+Loch an Fhir Mhòr	s	55.8395	-6.3719	Argyll and Bute, Skottland	GB
+Loch an Fhìdhleir	s	56.1836	-5.2358	Argyll and Bute, Skottland	GB
+Loch an Lagain	s	57.9294	-4.2653	Highland, Skottland	GB
+Loch an Laoigh	s	57.4202	-5.2986	Highland, Skottland	GB
+Loch an Leathaid Bhuain	s	58.2667	-4.9333	Highland, Skottland	GB
+Loch an Leinibh	s	55.6854	-6.2556	Argyll and Bute, Skottland	GB
+Loch an Leinibh	s	55.8483	-6.2453	Argyll and Bute, Skottland	GB
+Loch an Losgainn Beag	s	56.2575	-5.4558	Argyll and Bute, Skottland	GB
+Loch an Losgainn Mòr	s	56.2524	-5.4465	Argyll and Bute, Skottland	GB
+Loch an Lìn	s	55.6494	-6.2591	Argyll and Bute, Skottland	GB
+Loch an Lòin	s	57.4435	-5.5779	Highland, Skottland	GB
+Loch an Nid	s	57.7333	-5.2333	Highland, Skottland	GB
+Loch an Oigeich	s	56.0094	-5.9688	Argyll and Bute, Skottland	GB
+Loch an Ruathair	s	58.3000	-3.9333	Highland, Skottland	GB
+Loch an Sgoltaire	s	56.0833	-6.1833	Argyll and Bute, Skottland	GB
+Loch an Stacain	s	56.3555	-4.9925	Argyll and Bute, Skottland	GB
+Loch an T-Sìob'	s	55.8914	-5.9731	Argyll and Bute, Skottland	GB
+Loch an Tairbh	s	55.6904	-6.2564	Argyll and Bute, Skottland	GB
+Loch an Tubairnaich	s	58.0500	-3.9000	Highland, Skottland	GB
+Loch an Tuim Uaine	s	56.0077	-5.9588	Argyll and Bute, Skottland	GB
+Loch an t-Seilich	s	56.9509	-4.0434	Highland, Skottland	GB
+Loch an Òir	s	55.9102	-6.0096	Argyll and Bute, Skottland	GB
+An	o	59.4604	13.4282	Grava, Karlstads kommun	SE
+Ån	o	57.7980	12.5404	Ödenäs, Alingsås kommun	SE
+Ån	o	58.4556	12.8523	Tranum, Lidköpings kommun	SE
+Ån	o	58.8629	11.5932	Naverstad, Tanums kommun	SE
+Ån	o	59.7905	15.1546	Ramsberg, Lindesbergs kommun	SE
+Ån	o	60.1495	15.1167	Ludvika kommun	SE
+Ån	o	62.8034	15.3583	Bräcke kommun	SE
+Ån	o	63.1941	13.9336	Hallen, Åre kommun	SE
+Ån	o	66.0108	21.9635	Råneå, Luleå kommun	SE

@@ -1,0 +1,64 @@
+Ommoord	T	51.9595	4.5453	Sydholland	NL	25150
+Ommen	T	52.5208	6.4208	Overijssel	NL	11820
+‘Ommān	T	35.3339	49.1100	Hamadan	IR	2305
+Ommatlar	T	35.4365	48.9669	Hamadan	IR	2126
+Ommelanderwijk	T	53.0892	6.9056	Groningen	NL	1055
+Ommel	T	51.4242	5.7486	Noord-Brabant	NL	570
+Ommakkajärvi	s	67.3865	21.3092	Gällivare kommun	SE
+Ommelamm	s	60.5468	12.6128	Södra Finnskoga, Torsby kommun	SE
+Ommen	s	57.9914	16.4638	Västra Ed, Västerviks kommun	SE
+Ommen	s	58.3256	15.9656	Björsäter, Åtvidabergs kommun	SE
+Ommen	s	58.6508	15.3502	Kristberg, Motala kommun	SE
+Ommens myr	s	58.3197	11.4179	Lyse, Lysekils kommun	SE
+Ommetmyrbäcken	a	64.6989	19.4565	Burträsk, Skellefteå kommun	SE
+Ömmeln	s	59.1269	12.4840	Edsleskog, Åmåls kommun	SE
+Ömmern	s	57.8016	12.4888	Ödenäs, Alingsås kommun	SE
+Ömmern	s	57.8250	12.5278	Hemsjö, Alingsås kommun	SE
+Ömmern	s	57.9233	13.3305	Hällstad, Ulricehamns kommun	SE
+Ömmerstärt	s	57.7625	12.4754	Bollebygd, Bollebygds kommun	SE
+Ömmetjärnen	s	58.7770	11.7587	Krokstad, Munkedals kommun	SE
+Omme Å	a	55.9167	8.4167		DK
+Ommedalsvatnet	s	61.7073	5.9141	Gloppen, Vestland fylke	NO
+Ommelanderwijk	a	53.0667	6.9500	Groningen	NL
+Ommerbach	a	51.0115	7.2950	Nordrhein-Westfalen	DE
+Ommerkanaal	a	52.5179	6.3954		NL
+Ommestadsæterbekken	a	60.5162	11.8550	Åsnes, Innlandet fylke	NO
+Ommunddalsbekken	a	63.9791	10.4603	Åfjord, Trøndelag fylke	NO
+Ommundsbekktjenn	s	58.7227	8.9476	Vegårshei, Agder fylke	NO
+Ommundstjenn	s	58.6678	8.7561	Vegårshei, Agder fylke	NO
+Ommundstjønn	s	58.4655	8.0327	Iveland, Agder fylke	NO
+Ommundstjønn	s	58.4702	8.4823	Grimstad, Agder fylke	NO
+Ommundsvatnet	s	58.0770	7.4257	Lindesnes, Agder fylke	NO
+Ommundsåa	a	61.5776	9.4726	Nord-Fron, Innlandet fylke	NO
+Ommundsåtjønna	s	61.5607	9.4716	Nord-Fron, Innlandet fylke	NO
+Ommundtjernet	s	61.2589	9.7404	Gausdal, Innlandet fylke	NO
+Ommuslammit	s	62.8895	29.0014	Joensuu, Norra Karelen	FI
+Ommuspuro	a	63.0089	29.4591	Joensuu, Norra Karelen	FI
+Ommålstjørna	s	58.9367	5.9109	Sandnes, Rogaland fylke	NO
+Stor Ømmervatnet	s	66.3931	14.6136	Rana, Nordland fylke	NO
+Ømmentjørna	s	63.4913	8.6679	Hitra, Trøndelag fylke	NO
+Ømmertjørna	s	66.2706	14.4690	Rana, Nordland fylke	NO
+Ømmertjørna	s	66.4172	14.0222	Rana, Nordland fylke	NO
+Ømmertjørnbekken	a	66.4236	14.0085	Rana, Nordland fylke	NO
+Ømmervannet	s	70.1406	19.8352	Karlsøy, Troms fylke	NO
+Ømmervatna,l	s	66.3929	14.5974	Rana, Nordland fylke	NO
+Ømmervatnet	s	65.9911	13.4037	Vefsn, Nordland fylke	NO
+Ømmervatnet	s	70.3586	25.5317	Porsanger, Finnmark fylke	NO
+Omma	o	55.6492	13.6537	Björka, Sjöbo kommun	SE
+Ommamölla	o	55.6466	13.6732	Södra Åsum, Sjöbo kommun	SE
+Ommels	o	61.6648	16.2822	Järvsö, Ljusdals kommun	SE
+Ommen	o	58.3869	11.5250	Brastad, Lysekils kommun	SE
+Ommen	o	59.0215	13.0785	Botilsäter, Säffle kommun	SE
+Ommen	o	59.9904	13.5070	Norra Råda, Hagfors kommun	SE
+Ommesvik	o	59.0555	18.0481	Västerhaninge, Haninge kommun	SE
+Ömmastorp	o	57.4865	15.3319	Skede, Vetlanda kommun	SE
+Ömmelsbo	o	58.0667	15.9333	Kinda kommun	SE
+Ömmesala	o	57.6261	13.2918	Länghem, Tranemo kommun	SE
+Ömmestorp	o	57.5034	13.3236	Tranemo kommun	SE
+Ömmestorp	o	60.3016	12.6477	Östmark, Torsby kommun	SE
+Ommel	o	54.8726	10.4865	Ærø Kommune, Syddanmark	DK	266
+Omme	o	55.5327	8.6903	Esbjerg Kommune, Syddanmark	DK
+Ommestad	o	60.5504	12.0097	Åsnes, Innlandet fylke	NO
+Ommestrup	o	56.3268	10.3964	Syddjurs Kommune, Mittjylland	DK
+Ommaviken	v	57.4794	12.3032	Fjärås, Kungsbacka kommun	SE
+Ommethålet	v	63.4349	19.4921	Nordmaling, Nordmalings kommun	SE

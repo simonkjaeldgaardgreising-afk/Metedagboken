@@ -1,0 +1,438 @@
+San Antonio	T	29.4241	-98.4936	Texas	US	1526656
+San Angelo	T	31.4638	-100.4370	Texas	US	99893
+San Antonio	T	-33.5947	-71.6075	Valparaiso	CL	87675
+San Antonio del Táchira	T	7.8112	-72.4444	Táchira	VE	66392
+San Antonio de Los Altos	T	10.3885	-66.9518	Miranda	VE	63873
+San Andrés Tuxtla	T	18.4487	-95.2133	Veracruz	MX	61769
+San Andrés	T	12.5786	-81.6997	San Andres y Providencia	CO	58257
+San Antonio	T	-25.4213	-57.5472	Central	PY	55754
+San Antonio de los Baños	T	22.8890	-82.5059	Artemisa	CU	42724
+San Andrés Cholula	T	19.0514	-98.2953	Puebla	MX	39964
+San Antonio	T	14.9466	120.0867	Centrala Luzon	PH	38617
+San Antonio de Padua	T	-34.6627	-58.6982	Buenos Aires	AR	37745
+San Antero	T	9.3741	-75.7589	Córdoba	CO	34196
+Şān al Ḩajar al Qiblīyah	T	30.9748	31.8723	Sharqia	EG	30969
+San Andrés del Rabanedo	T	42.6117	-5.6167	Kastilien-Leon	ES	30820
+San Agustín	T	20.5477	-103.4671	Jalisco	MX	30424
+San Antonio	T	15.3062	120.8560	Centrala Luzon	PH	26247
+San Andrés Itzapa	T	14.6222	-90.8431	Departamento de Chimaltenango	GT	24992
+San Antonio Tecómitl	T	19.2178	-98.9881	Mexico City	MX	24397
+San Antonio de Areco	T	-34.2508	-59.4694	Buenos Aires	AR	22909
+San Antonio de Cortés	T	15.1161	-88.0407	Departamento de Cortés	HN	22884
+San Antonio	T	38.9807	1.3036	Balearerna	ES	21852	Sant Antoni de Portmany
+San Antonio de la Cal	T	17.0292	-96.7009	Oaxaca	MX	20198
+San Andrés Cuexcontitlán	T	19.3557	-99.6253	Mexiko	MX	18005
+San Antonio Oeste	T	-40.7319	-64.9477	Río Negro	AR	16966
+San Antonio Acahualco	T	19.2769	-99.7737	Mexiko	MX	16442
+San Antonio	T	-17.2172	-70.9259	Moquegua	PE	15633
+San Andrés Xecul	T	14.9048	-91.4831	Totonicapán	GT	15074
+San Andrés de Giles	T	-34.4474	-59.4444	Buenos Aires	AR	13941
+San Antonio Suchitepéquez	T	14.5394	-91.4144	Suchitepeque	GT	13666
+San Andrés	T	14.2167	-88.5500	Departamento de Lempira	HN	13585
+San Antonio Abad	T	37.6177	-0.9967	Murcia	ES	13395
+San Andrés Mixquic	T	19.2251	-98.9641	Mexico City	MX	13310
+San Agustín del Guadalix	T	40.6788	-3.6164	regionen Madrid	ES	13273
+San Anselmo	T	37.9746	-122.5616	Kalifornien	US	12653
+San Antonio la Isla	T	19.1644	-99.5674	Mexiko	MX	12525
+San Antonio	T	10.1191	-63.7253	Monagas	VE	12522
+San Antonio	T	9.9816	-84.1859	Heredia	CR	10938
+San Alberto	T	7.7611	-73.3922	Cesar	CO	10627
+San Agustín Tlaxiaca	T	20.1168	-98.8855	Hidalgo	MX	10496
+San Agustín Acasaguastlán	T	14.9450	-89.9697	Departamento de El Progreso	GT	10335
+San Andrés Ahuashuatepec	T	19.3783	-98.1065	Tlaxcala	MX	10114
+San Agustín	T	1.8788	-76.2672	Huila	CO	9481
+San Antonio del Monte	T	13.7164	-89.7383	Sonsonate Department	SV	9135
+San Antonio del Coyote	T	25.6968	-103.2844	Coahuila	MX	8856
+San Andrés Azumiatla	T	18.9042	-98.2528	Puebla	MX	8509
+San Antonio	T	9.9330	-74.6935	Magdalena	CO	8476
+San Antonio del Estrecho	T	-2.4501	-72.6690	Loreto	PE	8000
+San Antonio Aguas Calientes	T	14.5468	-90.7805	Departamento de Sacatepéquez	GT	7811
+San Andros	T	25.0667	-78.0500	North Andros District	BS	7800
+San Antonio La Paz	T	14.7589	-90.2849	Departamento de El Progreso	GT	7781
+San Andrés	T	16.9686	-89.9118	Petén	GT	7235
+San Andrés Calpan	T	19.1036	-98.4619	Puebla	MX	7161
+San Agustin de las Juntas	T	17.0121	-96.7118	Oaxaca	MX	6923
+San Antonio Mihuacán	T	19.1533	-98.3047	Puebla	MX	6826
+San Antonio	T	18.4488	-66.3027	Dorado	PR	6456
+San Agustín Tlaxco	T	19.0563	-97.9916	Puebla	MX	6163
+San Adrián	T	42.3343	-1.9351	Navarra	ES	6076
+San Agustin	T	-11.9902	-75.2442	Junín	PE	5998
+San Antonio Buenavista	T	19.2608	-99.7119	Mexiko	MX	5937
+San Antonio Huista	T	15.6501	-91.7716	Huehuetenango	GT	5669
+San Andres	T	14.0500	121.2167	Calabarzon	PH	5527
+San Andrés Ocotlán	T	19.1926	-99.5860	Mexiko	MX	5388
+San Antonino Castillo Velasco	T	16.8014	-96.6826	Oaxaca	MX	5354
+San Andrés Ixtlán	T	19.8204	-103.4703	Jalisco	MX	5230
+San Andres	T	13.3227	122.6779	Calabarzon	PH	5192
+San Antonio	T	3.9142	-75.4801	Tolima	CO	5185
+San Alejo	T	13.4314	-87.9631	La Union	SV	5149
+San Andrés Villa Seca	T	14.5780	-91.5854	Retalhuleu	GT	5102
+San Alberto	T	-24.9667	-54.9000	Alto Paraná Department	PY	4989
+San Agustín Mextepec	T	19.6334	-99.9261	Mexiko	MX	4920
+San Anton	T	15.3478	120.9199	Centrala Luzon	PH	4911
+San Antonio Enchisi	T	19.7547	-99.8167	Mexiko	MX	4870
+San Agustin	T	12.4198	120.9893	Mimaropa	PH	4808
+San Agustin	T	13.3263	123.4177	Bikolregionen	PH	4551
+San Andrés Hueyacatitla	T	19.2560	-98.5363	Puebla	MX	4529
+San Acateno	T	19.8753	-97.3669	Puebla	MX	4481
+San Antonio de Palé	T	-1.4068	5.6320	Annobon	GQ	4433
+San Antonio	T	13.3710	123.4202	Bikolregionen	PH	4374
+San Andrés Huayápam	T	17.1026	-96.6651	Oaxaca	MX	4344
+San Antonio	T	-28.0101	-65.7087	Catamarca	AR	4290
+San Agustin	T	12.5689	122.1314	Mimaropa	PH	4258
+San Antonio Cárdenas	T	18.6145	-92.2239	Campeche	MX	4206
+San Antonio Atotonilco	T	19.3747	-98.4658	Puebla	MX	4162
+San Andrés Huaxpaltepec	T	16.3295	-97.9162	Oaxaca	MX	4146
+San Antonio de los Cobres	T	-24.2213	-66.3203	Salta	AR	4000
+San Agustin	T	9.6333	123.7833	Centrala Visayas	PH	3982
+San Agustín Mimbres	T	19.4537	-99.5555	Mexiko	MX	3977
+San Agustin	T	14.9333	120.1500	Centrala Luzon	PH	3912
+San Antonio	T	19.6672	-101.2681	Michoacán de Ocampo	MX	3890
+San Agustín Yatareni	T	17.0818	-96.6656	Oaxaca	MX	3709
+San Agustín Etla	T	17.1865	-96.7666	Oaxaca	MX	3708
+San Antonio	T	-26.0599	-53.7358	Misiones	AR	3700
+San Agustín de las Palmas	T	19.3231	-100.1506	Mexiko	MX	3630
+San Alejandro	T	-8.8294	-75.2133	Ucayali	PE	3594
+San Antonio Palopó	T	14.6923	-91.1164	Departamento de Sololá	GT	3588
+San Agustín del Pulque	T	19.9616	-101.0732	Michoacán de Ocampo	MX	3561
+San Antonio de las Huertas	T	19.5622	-99.9711	Mexiko	MX	3549
+San Antonio Portezuelo	T	18.9989	-97.7136	Puebla	MX	3515
+San Andrés Tlalamac	T	18.9669	-98.8078	Mexiko	MX	3497
+San Antonio Gallardo	T	20.6283	-100.7678	Guanajuato	MX	3438
+San Alfonso	T	7.7803	126.4203	Davaoregionen	PH	3386
+San Andrés Payuca	T	19.5256	-97.6178	Puebla	MX	3372
+San Antonio Heights	T	34.1556	-117.6564	Kalifornien	US	3371
+San Antonio	T	22.2282	-102.2505	Aguascalientes	MX	3345
+San Antonio del Cipres	T	22.9386	-102.4871	Zacatecas	MX	3338
+San Andres	T	15.7193	120.7775	Centrala Luzon	PH	3329
+San Agustin	T	14.9903	120.6060	Centrala Luzon	PH	3289
+San Andrés Cacaloapan	T	18.5836	-97.5871	Puebla	MX	3263
+San Andrés	T	6.9033	-75.6825	Antioquia	CO	3154
+San Aquilino	T	12.5974	121.4867	Mimaropa	PH	3151
+San Antonio Tlatenco	T	19.1734	-98.5000	Puebla	MX	3118
+San Agustín Citlali	T	19.4803	-99.8022	Mexiko	MX	3111
+San Agustin	T	13.2773	121.3048	Mimaropa	PH	3097
+San Alejandro	T	15.5610	120.8490	Centrala Luzon	PH	3064
+San Andrés	T	6.8115	-72.8493	Santander	CO	3032
+San Antonio Zaragoza	T	20.2544	-98.9985	Hidalgo	MX	3023
+San Andrés Duraznal	T	17.1319	-92.8043	Chiapas	MX	2987
+San Antonio	T	14.2000	121.5000	Calabarzon	PH	2929
+San Agustín	T	-31.9768	-64.3740	Córdoba	AR	2870
+San Andres	T	14.0035	121.1514	Calabarzon	PH	2865
+San Antonio Alpanocan	T	18.8772	-98.7108	Puebla	MX	2828
+San Antonio	T	17.2733	121.7912	Cagayandalen	PH	2810
+San Antonio Zoyatzingo	T	19.0910	-98.7838	Mexiko	MX	2795
+San Andreas	T	38.1960	-120.6805	Kalifornien	US	2783
+San Antonio Bonixi	T	19.4915	-99.7253	Mexiko	MX	2768
+San Antonio	T	17.0786	-89.0236	Cayo	BZ	2738
+San Antonio de la Cal	T	20.7669	-99.9377	Querétaro Arteaga	MX	2721
+San Antonio	T	10.8000	122.4500	Västra Visayas	PH	2646
+San Antonio Tepetlapa	T	16.5431	-98.0661	Oaxaca	MX	2621
+San Antonio Villalongín	T	19.5332	-100.7528	Michoacán de Ocampo	MX	2621
+San Antonio	T	14.9667	120.6118	Centrala Luzon	PH	2607
+San Andrés Semetabaj	T	14.7450	-91.1334	Departamento de Sololá	GT	2605
+San Antonio	T	15.2864	120.6716	Centrala Luzon	PH	2568
+San Antonio	T	16.3503	121.1092	Cagayandalen	PH	2488
+San Antonio de las Alazanas	T	25.2714	-100.5787	Coahuila	MX	2425
+San Antonio	T	25.6386	-100.0583	Nuevo León	MX	2391
+San Antonio el Rico	T	20.8231	-101.3734	Guanajuato	MX	2358
+San Antonio	T	7.1200	125.7397	Davaoregionen	PH	2356
+San Antonio	T	15.1526	120.6882	Centrala Luzon	PH	2332
+San Antonio	T	11.2768	125.0114	Östra Visayas	PH	2325
+San Andrés Ziróndaro	T	19.6695	-101.6326	Michoacán de Ocampo	MX	2302
+San Antonio	T	18.4922	-67.0985	Aguadilla	PR	2300
+San Andrés	T	19.7900	-97.3389	Puebla	MX	2299
+San Antonio el Grande	T	20.4570	-98.0352	Hidalgo	MX	2284
+San Antonio de Rivas	T	20.3499	-102.4276	Jalisco	MX	2274
+San Agustín Loxicha	T	16.0169	-96.6162	Oaxaca	MX	2266
+San Antonio	T	13.8965	121.2902	Calabarzon	PH	2259
+San Andres	T	13.2614	123.7795	Bikolregionen	PH	2250
+San Antonio Cañada	T	18.5160	-97.2941	Puebla	MX	2242
+San Agustin	T	13.5740	123.2641	Bikolregionen	PH	2236
+San Andrés Coru	T	19.4667	-101.9442	Michoacán de Ocampo	MX	2223
+San Antonio del Monte	T	16.7603	-92.6531	Chiapas	MX	2196
+San Agustín	T	13.4333	-88.6000	Usulutan	SV	2149
+San Antonio de Peñuelas	T	21.6750	-102.2973	Aguascalientes	MX	2147
+San Andrés del Pedregal	T	19.5812	-99.8684	Mexiko	MX	2073
+San Antonio Ilotenango	T	15.0547	-91.2299	Departamento del Quiché	GT	2021
+San Augustine	T	31.5299	-94.1060	Texas	US	2009
+San Agustín Chayuco	T	16.4025	-97.8080	Oaxaca	MX	2004
+San Agustín	T	20.2858	-102.6330	Jalisco	MX	1995
+San Antonio Soledad	T	18.7841	-97.4074	Puebla	MX	1990
+San Andrés Sajcabajá	T	15.1760	-90.9422	Departamento del Quiché	GT	1988
+San Agustín Atzompa	T	19.2017	-98.5138	Puebla	MX	1986
+San Antonio Tecolco	T	18.8522	-97.7781	Puebla	MX	1984
+San Andrés Hidalgo	T	18.1373	-96.8060	Oaxaca	MX	1970
+San Antolín	T	43.0385	-6.8738	Asturien	ES	1925
+San Antonio Calichar	T	20.4967	-100.5166	Guanajuato	MX	1914
+San Agustín Oapan	T	17.9525	-99.4381	Guerrero	MX	1912
+San Antonio Juárez	T	18.7938	-97.9896	Puebla	MX	1899
+San Antonio Buenavista	T	16.1523	-91.6502	Chiapas	MX	1887
+San Antonio la Portilla	T	18.7961	-97.7628	Puebla	MX	1870
+San Antonio Sahcabchén	T	20.3070	-90.1378	Campeche	MX	1858
+San Andrés Zautla	T	17.1870	-96.8642	Oaxaca	MX	1852
+San Antonio de Chico	T	20.6279	-101.2833	Guanajuato	MX	1850
+San Atenógenes (La Villita)	T	23.9906	-104.0172	Durango	MX	1844
+San Antonio Tlacamilco	T	19.0627	-97.9302	Puebla	MX	1820
+San Antonio de las Huertas	T	18.2822	-100.5179	Guerrero	MX	1816
+San Antonio de Morales	T	20.5809	-100.9100	Guanajuato	MX	1808
+San Agustín	T	14.8196	-88.9356	Departamento de Copán	HN	1777
+San Antonio Tlaltecahuacán	T	19.1579	-98.7693	Mexiko	MX	1771
+San Andrés Tepetitlán	T	18.8983	-99.9197	Mexiko	MX	1760
+San Antonio Texas	T	20.9856	-101.4900	Guanajuato	MX	1735
+San Agustín del Maíz	T	19.8987	-101.1653	Michoacán de Ocampo	MX	1728
+San Antonio	T	15.3333	-87.1500	Departamento de Yoro	HN	1711
+San Andrés Ocotepec	T	18.9036	-100.0467	Mexiko	MX	1708
+San Antonio Coyahuacán	T	17.8619	-98.6800	Guerrero	MX	1666
+San Antonio Sacatepéquez	T	14.9606	-91.7315	Departamento de San Marcos	GT	1658
+San Antonio de los Vázquez	T	20.8165	-103.1459	Jalisco	MX	1658
+San Antonio	T	20.5356	-99.7186	Hidalgo	MX	1634
+San Antonio las Palmas	T	17.6717	-96.0908	Oaxaca	MX	1632
+San Andrés Metla	T	19.2170	-98.8419	Mexiko	MX	1629
+San Antonio Guaracha	T	19.9463	-102.5567	Michoacán de Ocampo	MX	1608
+San Antonio Virreyes	T	19.4099	-97.6370	Puebla	MX	1600
+San Antonio Huitepec	T	16.9289	-97.1467	Oaxaca	MX	1594
+San Andrés	T	20.9244	-104.0891	Jalisco	MX	1564
+San Ángel	T	20.9022	-101.9194	Guanajuato	MX	1563
+San Andrés Nicolás Bravo	T	18.7678	-99.4653	Mexiko	MX	1535
+San Agustín	T	18.9417	-99.9399	Mexiko	MX	1503
+San Antonio	T	19.7561	-97.3569	Puebla	MX	1490
+San Antonio	T	-34.4513	-56.0804	Canelones	UY	1453
+San Antonio	T	16.2436	-89.0242	Toledo	BZ	1447
+San Antonio Solís	T	19.9996	-100.0862	Mexiko	MX	1447
+San Andrés	T	20.0528	-99.3847	Hidalgo	MX	1437
+San Antonio de la Laguna	T	19.2998	-100.0741	Mexiko	MX	1436
+San Antonio	T	9.1729	-79.5474	Panamá	PA	1435
+San Andrés Teotilalpam	T	17.9541	-96.6561	Oaxaca	MX	1429
+San Antonio Rayón	T	22.4203	-98.4165	Tamaulipas	MX	1425
+San Antonio Xoquitla	T	19.3406	-97.1650	Veracruz	MX	1415
+San Antonio de las Palmas	T	19.7175	-98.8564	Mexiko	MX	1411
+San Alejo	T	18.8368	-99.7288	Mexiko	MX	1404
+San Andrés Enguaro	T	20.1947	-101.2364	Guanajuato	MX	1385
+San Andrés de la Cal	T	18.9569	-99.1144	Morelos	MX	1383
+San Agustín Huitzizilapan	T	19.4202	-99.4632	Mexiko	MX	1381
+San Agustín	T	31.5167	-106.2555	Chihuahua	MX	1359
+San Agustín Atenango	T	17.6119	-98.0113	Oaxaca	MX	1358
+San Antonio del Rosario	T	18.4001	-100.3091	Mexiko	MX	1356
+San Amaro	T	42.3738	-8.0735	Galicien	ES	1354
+San Antonio el Paso	T	20.1472	-98.6161	Hidalgo	MX	1348
+San Andrés Playa Encantada (El Podrido)	T	16.6922	-99.6339	Guerrero	MX	1333
+San Antonio de Fernández	T	20.5525	-102.6177	Jalisco	MX	1326
+San Andrés Cohamiata	T	22.1894	-104.2408	Jalisco	MX	1317
+San Antonio	T	28.3361	-82.2745	Florida	US	1308
+San Agustín Amatengo	T	16.5101	-96.7888	Oaxaca	MX	1294
+San Agustín Berros	T	19.4165	-100.0093	Mexiko	MX	1289
+San Asensio	T	42.4968	-2.7506	La Rioja	ES	1281
+San Andrés (San Andrés Chichayotla)	T	20.9267	-98.5633	Hidalgo	MX	1280
+San Antonio Chiverías	T	18.6522	-99.2214	Morelos	MX	1280
+San Agustín Buenavista	T	20.0443	-99.4898	Mexiko	MX	1271
+San Antonio Primero	T	21.0940	-100.5284	Guanajuato	MX	1264
+San Antonio de los Horcones	T	21.9960	-102.3282	Aguascalientes	MX	1254
+San Andres	T	18.3892	-88.4094	Corozal	BZ	1243
+San Antonio de Litín	T	-32.2135	-62.6313	Córdoba	AR	1240
+San Antonio Tedzidz	T	20.8349	-89.9750	Yucatán	MX	1237
+San Antonio Xahuento	T	19.6917	-99.1072	Mexiko	MX	1235
+San Antonio Matlahuacales	T	19.7553	-98.0819	Puebla	MX	1217
+San Andrés de los Gama	T	19.0372	-99.9734	Mexiko	MX	1215
+San Antonio Bulujib	T	16.9967	-92.2967	Chiapas	MX	1206
+San Antonio de Corrales	T	20.7456	-100.9636	Guanajuato	MX	1205
+San Agustín Zapotlán	T	19.8759	-98.7140	Hidalgo	MX	1204
+San Antonio	T	18.4396	-66.9315	Quebradillas	PR	1203
+San Andrés Paxtlán	T	16.2162	-96.5078	Oaxaca	MX	1196
+San Ángel	T	17.4816	-99.1653	Guerrero	MX	1186
+San Antonio Nixini	T	19.6747	-99.6847	Mexiko	MX	1182
+San Agustín del Palmar	T	18.5164	-96.7209	Veracruz	MX	1156
+San Andrés	T	8.6022	-82.7245	Chiriquí	PA	1152
+San Andrés de las Peras	T	19.5561	-98.7914	Mexiko	MX	1151
+San Antonio	T	15.6000	-87.1500	Atlántida	HN	1151
+San Agustín de las Flores	T	21.0073	-101.4371	Guanajuato	MX	1149
+San Andrés	T	20.5026	-98.0961	Hidalgo	MX	1132
+San Antonio Tariácuri	T	19.8800	-101.7486	Michoacán de Ocampo	MX	1129
+San Antonio la Labor	T	19.0286	-102.3020	Michoacán de Ocampo	MX	1128
+San Andrés Chicahuaxtla	T	17.1570	-97.8370	Oaxaca	MX	1120
+San Antonio	T	17.6303	120.6042	Kordiljärernas administrativa region	PH	1119
+San Antonio de los Tepetates	T	21.0447	-101.6761	Guanajuato	MX	1118
+San Antonio Arrazola	T	17.0397	-96.7903	Oaxaca	MX	1113
+San Antonio el Llanito	T	19.2775	-99.4950	Mexiko	MX	1102
+San Antonio Ocotlán	T	16.6493	-98.1659	Oaxaca	MX	1090
+San Antonio Ocopetlatlán	T	20.2470	-97.9462	Puebla	MX	1082
+San Antonio Puerta de la Vega	T	20.5905	-103.8980	Jalisco	MX	1077
+San Antonio	T	19.2705	-97.1869	Puebla	MX	1069
+San Agustín Huixaxtla	T	18.9178	-98.3969	Puebla	MX	1064
+San Antonio Eménguaro	T	20.1397	-100.8787	Guanajuato	MX	1061
+San Antonio de los Ríos	T	22.1608	-102.4708	Aguascalientes	MX	1043
+San Andrés Ixtlahuaca	T	17.0711	-96.8264	Oaxaca	MX	1041
+San Angel	T	21.2354	-87.4316	Quintana Roo	MX	1041
+San Antonio de la Cuesta	T	14.6430	-87.6023	Departamento de Comayagua	HN	1033
+San Antonio Molinos	T	20.0766	-100.2141	Michoacán de Ocampo	MX	1023
+San Antonio del Tequendama	T	4.6162	-74.3520	Cundinamarca	CO	1020
+San Andrés Dinicuiti	T	17.6881	-97.7266	Oaxaca	MX	1019
+San Andrés Yahuitlalpan	T	19.6733	-97.7269	Puebla	MX	1019
+San Antonio del Puente	T	19.4182	-99.6176	Mexiko	MX	1017
+San Antonio de Romerillo	T	20.6072	-100.9482	Guanajuato	MX	1004
+San Antonio del Norte	T	13.8844	-87.7031	Departamento de La Paz	HN	1002
+San Antonio la Galera	T	20.5242	-100.2386	Querétaro Arteaga	MX	993
+San Antonito	T	35.1631	-106.3475	New Mexico	US	985
+San Antonio los Montes	T	16.2100	-91.5036	Chiapas	MX	980
+San Andrés Timilpan	T	19.8759	-99.7339	Mexiko	MX	978
+San Antonio Mextepec	T	19.6553	-99.9486	Mexiko	MX	973
+San Andrés Lovene	T	16.0399	-96.2035	Oaxaca	MX	967
+San Antonio Yondejé (Yondejé)	T	19.8328	-99.7444	Mexiko	MX	966
+San Antonio Albarranes	T	19.1176	-99.9365	Mexiko	MX	965
+San Antonio	T	14.5167	-88.9667	Departamento de Ocotepeque	HN	962
+San Andrés Sabinillo	T	17.7414	-98.0316	Oaxaca	MX	960
+San Ambrosio	T	20.5271	-98.0210	Hidalgo	MX	951
+San Antonio de los Remedios	T	19.6380	-99.8667	Mexiko	MX	949
+San Antonio	T	22.0557	-101.1772	San Luis Potosí	MX	940
+San Antonio Fraternidad	T	18.8447	-96.8406	Veracruz	MX	940
+San Agustín	T	13.2000	-87.1167	Choluteca	HN	938
+San Antonio Hidalgo	T	19.5416	-96.9724	Veracruz	MX	936
+San Antonio Tres Picos	T	17.3239	-92.8611	Chiapas	MX	929
+San Andrés Puerto Rico	T	16.6992	-92.4029	Chiapas	MX	925
+San Antonio Arroyo Zarco	T	20.0884	-99.7344	Mexiko	MX	919
+San Andrés Daboxtha	T	20.5245	-99.0645	Hidalgo	MX	916
+San Antonio	T	16.8011	-99.6572	Guerrero	MX	916
+San Antonio Chum	T	20.8787	-89.8592	Yucatán	MX	904
+San Antonio Corrales (Nuevo Coronillas)	T	19.7744	-101.0447	Michoacán de Ocampo	MX	885
+San Andrés	T	21.9131	-105.5710	Nayarit	MX	884
+San Ángel	T	18.1153	-95.1229	Veracruz	MX	882
+San Antonio Tecoac	T	19.3298	-98.3265	Tlaxcala	MX	875
+San Antonio las Delicias (Pamala)	T	16.8850	-91.8750	Chiapas	MX	875
+San Antonio del Varal	T	20.9231	-100.5732	Guanajuato	MX	873
+San Alberto	T	25.8255	-103.3447	Durango	MX	870
+San Ambrosio Texantla	T	19.3557	-98.2569	Tlaxcala	MX	867
+San Antonio de Padua	T	22.5724	-103.8480	Zacatecas	MX	866
+San Agustín Ahuahuetla	T	18.7982	-98.1684	Puebla	MX	861
+San Antonio Yodonduza Monteverde	T	17.5022	-97.7300	Oaxaca	MX	850
+San Antonio Guadalupe	T	18.9039	-99.6044	Mexiko	MX	849
+San Antonio Farías	T	20.0889	-98.3940	Hidalgo	MX	847
+San Antonio Farías (Colonia Camino Real)	T	20.0886	-98.3939	Hidalgo	MX	847
+San Andrés Copala	T	15.9989	-97.1447	Oaxaca	MX	840
+San Antonio Huichimal	T	21.9390	-99.1064	San Luis Potosí	MX	839
+San Antonio	T	19.9539	-99.2869	Hidalgo	MX	834
+San Andrés de la Cruz	T	17.2564	-100.3590	Guerrero	MX	828
+San Antonio Bawitz	T	16.5139	-92.1134	Chiapas	MX	824
+San Antonio Espinoza	T	20.6525	-100.7961	Guanajuato	MX	795
+San Andrés Calera	T	20.1599	-101.3834	Guanajuato	MX	791
+San Antonio Buenavista	T	19.3511	-99.9037	Mexiko	MX	788
+San Antonio Chiltepec	T	18.0060	-98.1781	Puebla	MX	788
+San Antonio Agua Bendita	T	19.0017	-99.6236	Mexiko	MX	781
+San Antonio Cerro Prieto	T	20.7265	-101.6486	Guanajuato	MX	776
+San Antonio	T	15.7158	-96.5817	Oaxaca	MX	773
+San Antonio de la Gavia	T	18.1132	-100.3778	Guerrero	MX	771
+San Antonio Zaragoza	T	16.9191	-93.0335	Chiapas	MX	768
+San Antonio	T	18.4017	-88.3998	Corozal	BZ	767
+San António	T	-3.8114	-71.5706	Loreto	PE	766
+San Antonio	T	20.1118	-97.4829	Puebla	MX	748
+San Ambrosio	T	19.8197	-97.4467	Puebla	MX	734
+San Agustín Actipac	T	19.7325	-98.8974	Mexiko	MX	730
+San Andrés Zabache	T	16.5996	-96.8577	Oaxaca	MX	726
+San Antonio Oxtoyucan	T	19.9278	-98.6700	Hidalgo	MX	725
+San Antonio Tehuitz	T	20.8996	-89.5205	Yucatán	MX	724
+San Antonio Taltzintán	T	19.9086	-97.7317	Puebla	MX	721
+San Antonio de la Huerta	T	18.3789	-95.4317	Veracruz	MX	721
+San Andrés Mimiahuapan	T	18.6879	-97.8870	Puebla	MX	720
+San Andrés	T	20.3384	-102.7465	Jalisco	MX	717
+San Antonio	T	19.9667	-103.7078	Jalisco	MX	717
+San Andrés Tianguistengo	T	20.2692	-98.8497	Hidalgo	MX	716
+San Antonio de Aguirre (San Vicente)	T	20.3622	-101.7258	Guanajuato	MX	711
+San Antonio	T	20.8901	-98.8378	Hidalgo	MX	701
+San Antonio Primera Fracción	T	19.7464	-100.3567	Michoacán de Ocampo	MX	699
+San Antonio la Pinada	T	15.6163	-92.3220	Chiapas	MX	699
+San Andrés Yutatío	T	17.6077	-97.8942	Oaxaca	MX	695
+San Antonio Cuajimoloyas	T	17.1189	-96.4523	Oaxaca	MX	694
+San Antonio Pueblo	T	20.1168	-99.9184	Mexiko	MX	688
+San Antonio Abad	T	16.8911	-99.0800	Guerrero	MX	687
+San Antonio	T	26.7600	-109.6002	Sonora	MX	684
+San Andrés del Cubo	T	21.4485	-101.1251	Guanajuato	MX	677
+San Antonio Hidalgo (Ranchería de San Antonio)	T	19.3165	-100.1024	Mexiko	MX	673
+San Antonio	T	19.7953	-103.8875	Jalisco	MX	669
+San Antonio la D	T	20.4214	-100.1633	Querétaro Arteaga	MX	665
+San Andrés	T	28.5467	-106.5039	Chihuahua	MX	662
+San Antonio de Cheni	T	-11.2707	-73.6946	Junín	PE	658
+San Andrés Solaga	T	17.2711	-96.2366	Oaxaca	MX	657
+San Andrés Tenejapan	T	18.7892	-97.0940	Veracruz	MX	657
+San Andrés Chamilpa	T	18.0916	-94.8536	Veracruz	MX	651
+San Antonio Tzacalá	T	20.7500	-89.6539	Yucatán	MX	650
+San Andrés	T	21.6060	-104.8928	Nayarit	MX	646
+San Antonio	T	21.6206	-98.9032	San Luis Potosí	MX	643
+San Antonio Huitzquilico (Barrio Centro)	T	21.4772	-98.9986	San Luis Potosí	MX	643
+San Antonio Millet	T	20.9728	-89.3979	Yucatán	MX	641
+San Andrés Milpillas	T	22.8618	-105.1188	Nayarit	MX	640
+San Andrés	T	18.6478	-99.6114	Guerrero	MX	636
+San Agustín las Tablas	T	19.4541	-99.8275	Mexiko	MX	634
+San Antonio	T	25.5444	-108.5530	Sinaloa	MX	628
+San Agustín Canohillas Primera Sección	T	19.3721	-100.0250	Mexiko	MX	616
+San Alejo el Progreso	T	17.8868	-96.7240	Oaxaca	MX	614
+San Andrés de la Baraña	T	20.8791	-101.3467	Guanajuato	MX	612
+San Antonio de Aceves	T	20.9027	-101.9185	Guanajuato	MX	601
+San Antonio de Abajo	T	18.8867	-97.3619	Puebla	MX	596
+San Agustín Ostotipan	T	17.9206	-99.3489	Guerrero	MX	591
+San Agustin de Huayopampa	T	-11.3532	-76.8240	Lima	PE	590
+San Antonio Pachuquilla	T	18.8842	-99.8389	Mexiko	MX	589
+San Andrés Yatuni	T	17.2515	-96.4036	Oaxaca	MX	588
+San Antonio Coayuca	T	19.8533	-98.8046	Mexiko	MX	588
+San Agustín el Alto (La Araña)	T	20.5978	-101.3747	Guanajuato	MX	586
+San Andrés	T	22.4111	-101.5939	Zacatecas	MX	581
+San Andrés Sinaxtla	T	17.4692	-97.2828	Oaxaca	MX	580
+San Agustín Jitotol	T	14.9967	-92.2158	Chiapas	MX	579
+San Antonio de León	T	17.6966	-97.7346	Oaxaca	MX	573
+San Antonio el Viejo	T	20.2101	-99.8211	Mexiko	MX	570
+San Antonio	T	19.4150	-99.5114	Mexiko	MX	565
+San Antonio Nuevo León	T	17.1586	-92.5519	Chiapas	MX	559
+San Antonio de Buenavista	T	21.4959	-101.8764	Jalisco	MX	559
+San Agustín	T	20.6336	-102.7150	Jalisco	MX	557
+San Antonio Parangare	T	19.6463	-101.2928	Michoacán de Ocampo	MX	555
+San Antonio Chiquinivaltic	T	16.2403	-91.9236	Chiapas	MX	550
+San Antonio Tezoquipan	T	20.4728	-99.4690	Hidalgo	MX	549
+San Agustín Altamirano Segunda Sección	T	19.3732	-99.9208	Mexiko	MX	541
+San Andrés Carrizal	T	17.2158	-93.1431	Chiapas	MX	537
+San Antonio Paso del Toro	T	19.5833	-96.8381	Veracruz	MX	535
+San Antonio de la Garza	T	21.1950	-102.0930	Jalisco	MX	532
+San Antonio	T	21.4117	-100.8991	Guanajuato	MX	530
+San Antonio Arenillas	T	18.9496	-98.1770	Puebla	MX	527
+San Antonio Porvenir	T	16.2239	-91.6908	Chiapas	MX	525
+San Andrés Coapa	T	19.4983	-101.3828	Michoacán de Ocampo	MX	524
+San Antonio	T	21.3406	-98.8092	San Luis Potosí	MX	524
+San Antonio	T	-14.2825	-75.6518	Ica	PE	523
+San Antonio Carupo	T	20.0081	-101.9111	Michoacán de Ocampo	MX	523
+San Antonio Poyono	T	17.2156	-93.2014	Chiapas	MX	523
+San Ardo	T	36.0205	-120.9052	Kalifornien	US	517
+San Antonio Chicharras	T	15.0906	-92.2425	Chiapas	MX	512
+San Antonio Atotonilco	T	19.4639	-99.7779	Mexiko	MX	511
+San Antonio Metzonapa	T	20.0521	-97.3797	Puebla	MX	509
+San Agustín	T	16.2365	-91.6020	Chiapas	MX	505
+San Andrés Tepetlapa	T	17.6659	-98.3916	Oaxaca	MX	475
+San Andrés Yaá	T	17.2929	-96.1534	Oaxaca	MX	429
+San Antonio	T	-14.1697	-72.6231	Apurímac	PE	314
+San Agustín del Pozo	T	41.8861	-5.5935	Kastilien-Leon	ES	206
+San Antonio de Ocopa	T	-11.8357	-75.2912	Junín	PE	174
+San Adrián del Valle	T	42.1303	-5.7290	Kastilien-Leon	ES	129
+San Agustín	T	40.0593	-0.6925	Aragonien	ES	119
+San Andrés del Congosto	T	40.9978	-3.0242	Kastilien-La Mancha	ES	79
+San Adrián de Juarros	T	42.2743	-3.4755	Kastilien-Leon	ES	52
+San Andrés del Rey	T	40.6384	-2.8202	Kastilien-La Mancha	ES	46
+San Antonio de Esquilache	T	-16.1015	-70.2859	Puno	PE	17
+San Andres	T	13.6000	124.1000	Bikolregionen	PH
+San Andrés	T	-1.5916	-78.7024	Chimborazo	EC
+San Andrés	T	-13.7290	-76.2209	Ica	PE
+San Andrés de Cutervo	T	-6.2383	-78.7129	Cajamarca	PE
+San Andrés de Sotavento	T	9.1448	-75.5088	Córdoba	CO
+San Antonio	T	-0.2888	-78.5772	Pichincha	EC
+San Antonio	T	-24.3684	-65.3341	Jujuy	AR
+San Antonio	T	-3.9819	-79.6650	Loja	EC
+San Antonio	T	-6.3667	-76.3500	San Martín	PE
+San Antonio	T	0.3327	-78.1705	Imbabura	EC
+San Antonio	T	12.4129	124.2791	Östra Visayas	PH
+San Antonio	T	7.9638	-68.4338	Barinas	VE
+San Antonio	T	8.0722	-80.9297	Veraguas	PA
+San Antonio Nanahuatípam	T	18.1341	-97.1238	Oaxaca	MX
+San Antonio de Bayushig	T	-1.5485	-78.5204	Chimborazo	EC
+San Antonio de Cusicancha	T	-13.5025	-75.2937	Huancavelica	PE
+San Antonio de Manú	T	-3.4864	-79.4108	Loja	EC
+San Antonio de Rancas	T	-10.6872	-76.2490	Pasco	PE
+San Antonio del Golfo	T	10.4420	-63.7887	Sucre	VE
+San Antonio del Sur	T	20.0572	-74.8096	Provincia de Guantánamo	CU
+San Ángel	T	10.0305	-74.2148	Magdalena	CO
+Río de San Andrés	a	40.5578	-3.0136	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río de San Antón	a	42.6625	-3.8481	Provincia de Burgos, Kastilien-Leon	ES

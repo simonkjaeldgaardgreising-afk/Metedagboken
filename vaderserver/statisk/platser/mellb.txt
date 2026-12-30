@@ -1,0 +1,73 @@
+Mellbystrand	T	56.5066	12.9399	Laholms kommun	SE	3412
+Stora Mellby	T	58.1454	12.5836	Alingsås kommun	SE
+Mellbergs-Fäbodtjärnen	s	62.6197	17.2585	Ljustorp, Timrå kommun	SE
+Mellbergsbäcken	a	62.6227	17.2969	Ljustorp, Timrå kommun	SE
+Mellbotärnen	s	58.6562	14.5934	Undenäs, Karlsborgs kommun	SE
+Mellby göl	s	57.5585	15.0870	Mellby, Eksjö kommun	SE
+Mellbytjärnet	s	58.9394	12.4532	Fröskog, Åmåls kommun	SE
+Mellbyån	a	56.0646	13.7313	Norra Mellby, Hässleholms kommun	SE
+Mellbyån	a	58.1211	12.5388	Erska, Alingsås kommun	SE
+Mellberg	o	57.3915	11.9655	Onsala, Kungsbacka kommun	SE
+Mellberg	o	58.4244	11.4684	Bro, Lysekils kommun	SE
+Mellberg	o	62.6191	17.3086	Ljustorp, Timrå kommun	SE
+Mellbergerud	o	59.1664	13.1186	Södra Ny, Säffle kommun	SE
+Mellbergs	o	59.6662	17.1170	Vårfrukyrka, Enköpings kommun	SE
+Mellbergsbodarna	o	62.6150	17.2523	Ljustorp, Timrå kommun	SE
+Mellbergstorp	o	58.6457	13.5431	Forshem, Götene kommun	SE
+Mellbo	o	60.2086	15.2945	Norrbärke, Smedjebackens kommun	SE
+Mellboviken	o	59.4505	13.0433	Grums kommun	SE
+Mellbrännan	o	63.3249	13.8618	Mattmar, Åre kommun	SE
+Mellby	o	55.6768	14.2113	Södra Mellby, Simrishamns kommun	SE
+Mellby	o	56.0483	13.7212	Norra Mellby, Hässleholms kommun	SE
+Mellby	o	56.3920	16.5474	Segerstad, Mörbylånga kommun	SE
+Mellby	o	56.5010	12.9733	Laholm, Laholms kommun	SE
+Mellby	o	57.1969	16.0045	Högsby kommun	SE
+Mellby	o	57.3111	17.0248	Böda, Borgholms kommun	SE
+Mellby	o	57.4833	12.5167	Marks kommun	SE
+Mellby	o	57.5553	15.1059	Mellby, Eksjö kommun	SE
+Mellby	o	57.7443	12.0943	Partille kommun	SE
+Mellby	o	58.0333	14.4667	Jönköpings kommun	SE
+Mellby	o	58.4191	11.4588	Bro, Lysekils kommun	SE
+Mellby	o	58.4533	13.0294	Mellby, Lidköpings kommun	SE
+Mellby	o	58.5835	11.5182	Svarteborg, Munkedals kommun	SE
+Mellby	o	59.0050	11.4212	Skee, Strömstads kommun	SE
+Mellby	o	59.0891	12.0982	Ärtemark, Bengtsfors kommun	SE
+Mellby	o	59.2291	12.0289	Blomskog, Årjängs kommun	SE
+Mellby	o	59.3560	15.5156	Lillkyrka, Örebro kommun	SE
+Mellby	o	59.3911	12.0087	Blomskog, Årjängs kommun	SE
+Mellby	o	59.4508	12.1633	Silbodal, Årjängs kommun	SE
+Mellby	o	59.5224	13.9190	Väse, Karlstads kommun	SE
+Mellby	o	59.5590	12.1138	Karlanda, Årjängs kommun	SE
+Mellby	o	59.8002	13.1915	Sunne kommun	SE
+Mellby	o	63.1667	17.5833	Sollefteå kommun	SE
+Mellby Kvarn	o	56.4859	12.9911	Laholm, Laholms kommun	SE
+Mellbygård	o	56.0528	13.7186	Norra Mellby, Hässleholms kommun	SE
+Mellbyn	o	57.7294	15.5214	Rumskulla, Vimmerby kommun	SE
+Mellbyn	o	58.6903	12.4404	Holm, Melleruds kommun	SE
+Mellbyn	o	58.8776	11.9182	Rölanda, Dals-Ed kommun	SE
+Mellbyn	o	58.9420	12.4554	Fröskog, Åmåls kommun	SE
+Mellbyn	o	59.2110	13.0243	Bro, Säffle kommun	SE
+Mellbyn	o	59.2640	12.2769	Sillerud, Årjängs kommun	SE
+Mellbyn	o	59.4393	11.9455	Holmedal, Årjängs kommun	SE
+Mellbyn	o	59.6884	12.5718	Arvika kommun	SE
+Mellbyn	o	59.8297	12.3200	Eda kommun	SE
+Mellbyn	o	63.4551	14.1222	Offerdal, Krokoms kommun	SE
+Mellbysätern	o	59.8608	12.3224	Eda kommun	SE
+Mellbytorp	o	56.3862	16.5430	Segerstad, Mörbylånga kommun	SE
+Mellbytorp	o	58.4648	13.0404	Mellby, Lidköpings kommun	SE
+Mellböda	o	57.2328	17.0810	Böda, Borgholms kommun	SE
+Norra Mellberg	o	58.4253	11.4687	Bro, Lysekils kommun	SE
+Norra Mellby	o	56.0500	13.7167	Hässleholms kommun	SE
+Norra Mellbystrand	o	56.5166	12.9001	Laholms kommun	SE
+Norra Mellbystrand	o	56.5167	12.9425	Laholm, Laholms kommun	SE
+Södra Mellberg	o	58.4234	11.4647	Bro, Lysekils kommun	SE
+Södra Mellby	o	55.6677	14.2163	Södra Mellby, Simrishamns kommun	SE
+Södra Mellby	o	56.4835	12.9720	Laholm, Laholms kommun	SE
+Södra Mellbystrand	o	56.4913	12.8907	Laholms kommun	SE
+Södra Mellbystrand	o	56.4968	12.9358	Laholm, Laholms kommun	SE
+Västra Mellby	o	56.5070	12.9683	Laholm, Laholms kommun	SE
+Östra Mellbyn	o	59.4668	13.2450	Nor, Karlstads kommun	SE
+Mellby	o	61.0667	9.1667	Øystre Slidre, Innlandet fylke	NO
+Mellby	o	61.5833	9.5833	Nord-Fron, Innlandet fylke	NO
+Mellbø	o	61.3333	9.8667	Gausdal, Innlandet fylke	NO
+Mellboviken	v	59.4529	13.0441	Grums kommun	SE

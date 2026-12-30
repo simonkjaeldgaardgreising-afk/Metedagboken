@@ -1,0 +1,317 @@
+Heimberg	T	46.7948	7.6043	Bern	CH	5501
+Heimsheim	T	48.8066	8.8674	Baden-Württemberg	DE	5234
+Heimbach	T	50.6369	6.4690	Nordrhein-Westfalen	DE	4658
+Heimenkirch	T	47.6296	9.9030	Bayern	DE	3723
+Heimbuchenthal	T	49.8892	9.2956	Bayern	DE	2219
+Heimertingen	T	48.0333	10.1500	Bayern	DE	1758
+Heimiswil	T	47.0675	7.6666	Bern	CH	1570
+Heimsbrunn	T	47.7267	7.2270	Grand Est	FR	1284
+Heimbach	T	50.4500	7.5333	Rheinland-Pfalz	DE	1241
+Heimschuh	T	46.7600	15.4931	Steiermark	AT	1051
+Heimburg	T	51.8233	10.9114	Sachsen-Anhalt	DE	971
+Heimersdorf	T	47.5722	7.2414	Grand Est	FR	657
+Heimahe	T	36.7289	99.7768	Qinghai	CN
+Heimbach	T	49.6167	7.2500	Rheinland-Pfalz	DE
+Heim Bach	a	49.1483	7.7789	Rheinland-Pfalz	DE
+Heimabekken	a	60.3621	6.6130	Ullensvang, Vestland fylke	NO
+Heimare Neslandstjønna	s	59.1525	8.1062	Fyresdal, Telemark fylke	NO
+Heimare Tverråi	a	62.0522	9.3355	Dovre, Innlandet fylke	NO
+Heimari-Lambá	a	65.4011	-17.7703	Nordöst	IS
+Heimarilampi	s	64.0007	29.4424	Kehys-Kainuu, Kajanaland	FI
+Heimarinoja	a	65.8283	24.8009	Kemi-Tornio, Lappland	FI
+Heimarskilelva	a	67.8329	15.7827	Steigen, Nordland fylke	NO
+Heimartjødn	s	58.1739	6.7940	Farsund, Agder fylke	NO
+Heimasætrelva	a	60.1576	6.2260	Kvinnherad, Vestland fylke	NO
+Heimatjørn	s	60.3629	6.5989	Ullensvang, Vestland fylke	NO
+Heimavatnet	s	60.5941	6.9780	Ulvik, Vestland fylke	NO
+Heimbach	a	47.5607	7.9707	Baden-Württemberg	DE
+Heimbach	a	48.3869	8.5182	Baden-Württemberg	DE
+Heimbach	a	49.7791	10.3261	Bayern	DE
+Heimbach	a	50.0346	7.8069	Rheinland-Pfalz	DE
+Heimbekken	a	60.7726	9.1263	Gol, Buskerud	NO
+Heimbekken	a	61.5103	11.0827	Stor-Elvdal, Innlandet fylke	NO
+Heimbekken	a	62.2510	10.0097	Folldal, Innlandet fylke	NO
+Heimbekken	a	62.5490	9.4004	Oppdal, Trøndelag fylke	NO
+Heimbekken	a	62.8105	7.7775	Molde, Møre og Romsdal	NO
+Heimdalsbekken	a	59.4950	9.3886	Midt-Telemark, Telemark fylke	NO
+Heimdalsbekken	a	64.1403	10.4730	Åfjord, Trøndelag fylke	NO
+Heimdalsbekken	a	64.2186	10.6145	Osen, Trøndelag fylke	NO
+Heimdalsbekken	a	64.5280	11.5657	Namsos, Trøndelag fylke	NO
+Heimdalsbekken	a	69.7294	30.8828	Sør-Varanger, Finnmark fylke	NO
+Heimdalstjønn	s	59.3617	8.8532	Seljord, Telemark fylke	NO
+Heimdalstjørna	s	64.5864	12.7956	Grong, Trøndelag fylke	NO
+Heimdalsvann	s	59.2510	9.1163	Nome, Telemark fylke	NO
+Heimdalsvatnet	s	59.2452	9.1200	Nome, Telemark fylke	NO
+Heimdalsvatnet	s	61.9975	7.7041	Skjåk, Innlandet fylke	NO
+Heimdre Brennbekken	a	60.9769	9.7307	Etnedal, Innlandet fylke	NO
+Heimdre Kælvetjednet	s	60.9817	9.4305	Nord-Aurdal, Innlandet fylke	NO
+Heime Brattebakkgrovi	a	61.0943	7.9989	Lærdal, Vestland fylke	NO
+Heime Krekavatn	s	61.2500	7.9333	Årdal, Vestland fylke	NO
+Heimebekken	a	65.6645	13.1573	Vefsn, Nordland fylke	NO
+Heimedalstjødna	s	58.6099	6.8388	Kvinesdal, Agder fylke	NO
+Heimefonna	a	61.7484	6.7815	Stryn, Vestland fylke	NO
+Heimelielva	a	68.3856	17.5979	Narvik, Nordland fylke	NO
+Heimelva	a	61.8484	6.7556	Stryn, Vestland fylke	NO
+Heimelva	a	68.2362	16.5871	Narvik, Nordland fylke	NO
+Heimelva	a	68.6024	16.4865	Harstad, Troms fylke	NO
+Heimelva	a	69.7250	19.8629	Lyngen, Troms fylke	NO
+Heimer Bekken	a	62.5136	8.9682	Sunndal, Møre og Romsdal	NO
+Heimer Bollåfjellbekken	a	62.9776	9.0892	Surnadal, Møre og Romsdal	NO
+Heimer Kvistdalsvatn	s	63.2336	8.7207	Aure, Møre og Romsdal	NO
+Heimer Lokkarbekken	a	62.4968	9.0849	Sunndal, Møre og Romsdal	NO
+Heimer Skavvasselva	a	65.1324	12.6902	Bindal, Nordland fylke	NO
+Heimer Skråvåa	a	65.3160	12.5914	Brønnøy, Nordland fylke	NO
+Heimer Tørrbekken	a	66.4755	14.9885	Rana, Nordland fylke	NO
+Heimerbekken	a	65.6939	13.1518	Vefsn, Nordland fylke	NO
+Heimerbekken	a	66.2945	14.3356	Rana, Nordland fylke	NO
+Heimerdalsvatnet	s	68.2986	13.6553	Vestvågøy, Nordland fylke	NO
+Heimerelva	a	65.0702	12.2335	Bindal, Nordland fylke	NO
+Heimerelva	a	65.9786	12.7476	Leirfjord, Nordland fylke	NO
+Heimerelva	a	69.1251	17.8806	Dyrøy, Troms fylke	NO
+Heimergårdselva	a	68.3552	14.7433	Vågan, Nordland fylke	NO
+Heimerjordelva	a	68.7184	14.9846	Sortland, Nordland fylke	NO
+Heimerosen	s	65.8095	13.5354	Vefsn, Nordland fylke	NO
+Heimerpåltjønna	s	66.3733	14.4869	Rana, Nordland fylke	NO
+Heimertjønna	s	65.0849	12.0123	Bindal, Nordland fylke	NO
+Heimertjørna	s	64.0752	10.5002	Åfjord, Trøndelag fylke	NO
+Heimertjørna	s	66.3265	14.5246	Rana, Nordland fylke	NO
+Heimervatnet	s	66.5042	13.3666	Rødøy, Nordland fylke	NO
+Heimervatnet	s	66.7920	15.4544	Saltdal, Nordland fylke	NO
+Heimeråa	a	68.8145	15.5528	Sortland, Nordland fylke	NO
+Heimetjødn	s	58.2606	6.5303	Flekkefjord, Agder fylke	NO
+Heimetjødna	s	58.5464	6.8886	Kvinesdal, Agder fylke	NO
+Heimetjønna	s	58.1375	6.6852	Farsund, Agder fylke	NO
+Heimetjønna	s	65.6783	14.0247	Hattfjelldal, Nordland fylke	NO
+Heimetjørn	s	59.7878	8.3965	Hjartdal, Telemark fylke	NO
+Heimetverrelva	a	68.6074	16.4684	Harstad, Troms fylke	NO
+Heimevatnet	s	60.7957	5.6355	Alver, Vestland fylke	NO
+Heimevatnet	s	64.8917	11.7912	Nærøysund, Trøndelag fylke	NO
+Heimfjelltjørni	s	59.8847	8.8443	Tinn, Telemark fylke	NO
+Heimfjellvatnet	s	64.4971	11.4052	Namsos, Trøndelag fylke	NO
+Heimfjlltjønna	s	64.3345	11.6067	Namsos, Trøndelag fylke	NO
+Heimgardsbekken	a	66.0642	13.4513	Vefsn, Nordland fylke	NO
+Heimgardsbekken	a	66.1871	13.8211	Hemnes, Nordland fylke	NO
+Heimgardselva	a	68.5385	16.4794	Tjeldsund, Troms fylke	NO
+Heimgårdselva	a	65.3844	12.3525	Sømna, Nordland fylke	NO
+Heimgårdskjosen	a	69.2734	18.5392	Målselv, Troms fylke	NO
+Heimheibekken	a	58.7777	7.7330	Bygland, Agder fylke	NO
+Heimjordtjørna	s	65.9465	13.6363	Vefsn, Nordland fylke	NO
+Heimmyrtjennbekken	a	60.1569	11.8822	Sør-Odal, Innlandet fylke	NO
+Heimmyrtjennet	s	60.1474	11.8816	Sør-Odal, Innlandet fylke	NO
+Heimolanoja	a	62.1150	25.3966	Jyväskylä, Mellersta Finland	FI
+Heimonluhta	s	62.6521	27.5043	Sisä-Savo, Landskapet Norra Savolax	FI
+Heimonoja	a	61.2575	25.5130	Lahti, Päijänne-Tavastland	FI
+Heimputten	s	60.2376	10.6494	Lunner, Akershus fylke	NO
+Heimra Fisketjørn	s	58.7891	6.1194	Gjesdal, Rogaland fylke	NO
+Heimra Jonslitjørna	s	58.4713	6.0869	Eigersund, Rogaland fylke	NO
+Heimra Krokevatnet	s	58.4626	6.6183	Lund, Rogaland fylke	NO
+Heimra Litjørn	s	58.4685	6.6104	Lund, Rogaland fylke	NO
+Heimra Sandtjørna	s	58.4662	6.0549	Eigersund, Rogaland fylke	NO
+Heimra Stortjørn	s	58.4646	6.6074	Lund, Rogaland fylke	NO
+Heimra Tjødnå	s	58.4885	6.3687	Lund, Rogaland fylke	NO
+Heimra Tjødnå	s	58.7982	6.0628	Gjesdal, Rogaland fylke	NO
+Heimra Tjørna	s	58.8476	5.9674	Sandnes, Rogaland fylke	NO
+Heimratjødn	s	58.6707	6.9580	Kvinesdal, Agder fylke	NO
+Heimre Bekken	a	58.4850	7.2375	Hægebostad, Agder fylke	NO
+Heimre Bjordalstjønn	s	58.4521	7.8485	Iveland, Agder fylke	NO
+Heimre Botnevann	s	58.2913	6.5140	Flekkefjord, Agder fylke	NO
+Heimre Breidvatnet	s	59.0057	8.6583	Nissedal, Telemark fylke	NO
+Heimre Breivatn	s	59.0040	8.6668	Nissedal, Telemark fylke	NO
+Heimre Dauslett	s	58.3855	7.0566	Kvinesdal, Agder fylke	NO
+Heimre Doblevann	s	58.3289	6.6084	Flekkefjord, Agder fylke	NO
+Heimre Grunnevann	s	58.1746	7.7232	Kristiansand, Agder fylke	NO
+Heimre Grunnevatn	s	58.9468	7.8544	Bygland, Agder fylke	NO
+Heimre Hakjosvatn	s	59.0623	8.5945	Nissedal, Telemark fylke	NO
+Heimre Hellarbekken	a	58.9282	6.9160	Sirdal, Agder fylke	NO
+Heimre Helletjørna	s	59.9402	9.3765	Rollag, Buskerud	NO
+Heimre Heptetjønn	s	58.8983	7.7885	Bygland, Agder fylke	NO
+Heimre Hestedalstjødn	s	58.9751	6.9366	Sirdal, Agder fylke	NO
+Heimre Hesthausvatnet	s	68.3550	14.5514	Vågan, Nordland fylke	NO
+Heimre Holevatnet	s	61.1493	7.7566	Årdal, Vestland fylke	NO
+Heimre Høgheitjødn	s	58.3154	6.7371	Flekkefjord, Agder fylke	NO
+Heimre Jotjørn	s	58.9414	7.8684	Bygland, Agder fylke	NO
+Heimre Katt-tjønn	s	58.4877	7.3174	Hægebostad, Agder fylke	NO
+Heimre Kiletjønn	s	59.6372	7.4078	Bykle, Agder fylke	NO
+Heimre Krokevatnet	s	58.4630	6.6179	Flekkefjord, Agder fylke	NO
+Heimre Kuskartjønn	s	59.3332	7.7084	Tokke, Telemark fylke	NO
+Heimre Lauvikbekken	a	58.7323	7.5222	Åseral, Agder fylke	NO
+Heimre Lelandsvatn	s	58.4559	7.1805	Hægebostad, Agder fylke	NO
+Heimre Lundebekken	a	59.4569	7.2337	Bykle, Agder fylke	NO
+Heimre Lyngtjern	s	58.8544	8.9776	Gjerstad, Agder fylke	NO
+Heimre Mjåvatn	s	58.6105	7.4713	Åseral, Agder fylke	NO
+Heimre Mjåvatn	s	58.9256	7.8478	Bygland, Agder fylke	NO
+Heimre Nordvatn	s	58.8059	6.6025	Sirdal, Agder fylke	NO
+Heimre Poddetjørn	s	59.0218	7.4081	Valle, Agder fylke	NO
+Heimre Rapvatn	s	59.1208	8.5629	Nissedal, Telemark fylke	NO
+Heimre Ratevatn	s	59.3787	7.0913	Bykle, Agder fylke	NO
+Heimre Reidalstjønni	s	59.3740	7.4727	Bykle, Agder fylke	NO
+Heimre Ribjalsvatn	s	58.7064	6.8624	Sirdal, Agder fylke	NO
+Heimre Rundtjønn	s	59.3483	7.3745	Bykle, Agder fylke	NO
+Heimre Røyrsåne	a	61.1365	9.1864	Øystre Slidre, Innlandet fylke	NO
+Heimre Skalbekken	a	61.0735	9.2670	Øystre Slidre, Innlandet fylke	NO
+Heimre Skavvatnet	s	65.1428	12.7068	Bindal, Nordland fylke	NO
+Heimre Skultjødn	s	58.5380	6.6409	Flekkefjord, Agder fylke	NO
+Heimre Småtjødn	s	58.4590	7.1461	Hægebostad, Agder fylke	NO
+Heimre Stemtjønn	s	58.9381	6.9001	Sirdal, Agder fylke	NO
+Heimre Stongtjødn	s	58.4708	7.2838	Hægebostad, Agder fylke	NO
+Heimre Støtjønn	s	58.6787	8.1459	Froland, Agder fylke	NO
+Heimre Såmestjørn	s	59.2110	7.6565	Valle, Agder fylke	NO
+Heimre Teistetjørn	s	59.0177	7.4005	Valle, Agder fylke	NO
+Heimre Tjødnen	s	58.3953	7.3989	Lyngdal, Agder fylke	NO
+Heimre Torsvatnet	s	59.0718	8.6407	Nissedal, Telemark fylke	NO
+Heimre Tverråa	a	62.4554	8.8915	Sunndal, Møre og Romsdal	NO
+Heimre Urdevatnet	s	59.0518	7.3299	Valle, Agder fylke	NO
+Heimre Vetretjønn	s	58.3650	7.0780	Kvinesdal, Agder fylke	NO
+Heimre tjønn	s	58.1499	7.6758	Lindesnes, Agder fylke	NO
+Heimre Åstjønn	s	58.7238	8.3016	Åmli, Agder fylke	NO
+Heimre Øydetjørn	s	59.1094	7.6683	Valle, Agder fylke	NO
+Heimre Øyetjønn	s	58.7405	6.6613	Sirdal, Agder fylke	NO
+Heimre Øyevatn	s	58.6992	6.8463	Sirdal, Agder fylke	NO
+Heimre Øyvatnet	s	59.0699	8.5828	Nissedal, Telemark fylke	NO
+Heimrebekk	a	59.1298	8.0238	Fyresdal, Telemark fylke	NO
+Heimrebekken	a	58.5842	8.3385	Froland, Agder fylke	NO
+Heimredalsvatnet	s	60.9414	6.6184	Vik, Vestland fylke	NO
+Heimretjerne	s	60.9536	8.1704	Hemsedal, Buskerud	NO
+Heimretjønn	s	58.3629	7.5096	Lindesnes, Agder fylke	NO
+Heimretjørn	s	58.2478	8.2864	Lillesand, Agder fylke	NO
+Heimretjørn	s	58.5024	5.9554	Eigersund, Rogaland fylke	NO
+Heimretjørni	s	58.6975	6.1586	Bjerkreim, Rogaland fylke	NO
+Heimrevatnet	s	68.3713	14.5547	Vågan, Nordland fylke	NO
+Heimrusttjønne	s	62.0504	10.0890	Folldal, Innlandet fylke	NO
+Heimsangen	s	60.9316	10.3127	Gjøvik, Innlandet fylke	NO
+Heimschloot	a	53.2322	7.5960	Niedersachsen	DE
+Heimsdalsbekken	a	63.4113	9.0651	Heim, Trøndelag fylke	NO
+Heimsdalselva	a	67.4668	14.7630	Bodø, Nordland fylke	NO
+Heimseter-bekken	a	63.1704	8.8527	Heim, Trøndelag fylke	NO
+Heimseterbekken	a	60.2191	9.2814	Sigdal, Buskerud	NO
+Heimsetertjern	s	60.1593	10.1051	Ringerike, Buskerud	NO
+Heimsetvatnet	s	61.6750	5.7966	Gloppen, Vestland fylke	NO
+Heimsjøbekken	a	64.2207	12.0974	Snåase - Snåsa, Trøndelag fylke	NO
+Heimsjøen	s	64.2289	12.0954	Snåase - Snåsa, Trøndelag fylke	NO
+Heimsjøen	s	64.2544	12.4133	Snåase - Snåsa, Trøndelag fylke	NO
+Heimskarbekken	a	60.7674	9.3802	Sør-Aurdal, Innlandet fylke	NO
+Heimskardtjernet	s	60.7709	9.3814	Sør-Aurdal, Innlandet fylke	NO
+Heimsta Bukkaspelvatnet	s	60.1581	6.3887	Kvinnherad, Vestland fylke	NO
+Heimsta Hanasteinsvatnet	a	60.2876	6.9528	Ullensvang, Vestland fylke	NO
+Heimsta Reppavatnet	s	60.1791	6.2994	Kvinnherad, Vestland fylke	NO
+Heimsta Sørdalsvatnet	s	60.8311	5.6984	Alver, Vestland fylke	NO
+Heimsta Tjørna	s	60.7525	5.3598	Masfjorden, Vestland fylke	NO
+Heimsta Tjørni	s	60.3520	6.8826	Ullensvang, Vestland fylke	NO
+Heimstadelva	a	66.4139	13.1867	Lurøy, Nordland fylke	NO
+Heimstadløken	a	62.9132	7.3285	Hustadvika, Møre og Romsdal	NO
+Heimstadtjødn	s	58.3548	6.8570	Flekkefjord, Agder fylke	NO
+Heimste Geitaskarvatnet	s	60.8277	5.6679	Alver, Vestland fylke	NO
+Heimste Gloppa	a	61.1913	6.2450	Sogndal, Vestland fylke	NO
+Heimste Glupvatnet	s	62.1949	7.9113	Rauma, Møre og Romsdal	NO
+Heimste Jarevatnet	s	62.1389	5.7616	Vanylven, Møre og Romsdal	NO
+Heimste Kaldhussætervatnet	s	62.1677	7.4280	Fjord, Møre og Romsdal	NO
+Heimste Kjeldhusnosvatnet	s	60.9074	7.5049	Aurland, Vestland fylke	NO
+Heimste Litldalelva	a	68.4618	15.0713	Hadsel, Nordland fylke	NO
+Heimste Litlevatn	s	61.8314	5.5481	Bremanger, Vestland fylke	NO
+Heimste Ljøsavatnet	s	60.8115	5.6945	Alver, Vestland fylke	NO
+Heimste Rødalsvatnet	s	62.1900	7.4933	Fjord, Møre og Romsdal	NO
+Heimste Skarevatnet	s	61.9742	5.5752	Vanylven, Møre og Romsdal	NO
+Heimste Skogagrovi	a	60.9533	6.9219	Aurland, Vestland fylke	NO
+Heimste Småvatnet	s	63.2487	8.6236	Aure, Møre og Romsdal	NO
+Heimste Svora	a	61.9725	6.4116	Stad, Vestland fylke	NO
+Heimste Tjørna	s	62.2722	7.1198	Fjord, Møre og Romsdal	NO
+Heimste Tverråna	a	62.4913	7.4326	Rauma, Møre og Romsdal	NO
+Heimste Vikvatnet	s	62.1106	7.5374	Fjord, Møre og Romsdal	NO
+Heimste tverrelva	a	62.1110	5.7663	Vanylven, Møre og Romsdal	NO
+Heimste-Holbekken	a	69.0533	15.7988	Andøy, Nordland fylke	NO
+Heimste-Steinsvatnet	s	69.2664	15.9298	Andøy, Nordland fylke	NO
+Heimsteblåsterbekken	a	68.7114	15.3356	Sortland, Nordland fylke	NO
+Heimsteelva	a	62.2423	6.0188	Ørsta, Møre og Romsdal	NO
+Heimsteelva	a	62.2632	6.8250	Stranda, Møre og Romsdal	NO
+Heimsteelva	a	62.3191	7.4796	Fjord, Møre og Romsdal	NO
+Heimsteelva	a	62.4661	6.9641	Ålesund, Møre og Romsdal	NO
+Heimstefonna	a	62.1696	7.0426	Stranda, Møre og Romsdal	NO
+Heimstegjølet	a	62.0462	7.0272	Stranda, Møre og Romsdal	NO
+Heimstegjølet	a	62.5655	7.0870	Vestnes, Møre og Romsdal	NO
+Heimstegrovi	a	61.6526	7.2508	Luster, Vestland fylke	NO
+Heimstelva	a	67.7053	14.8841	Steigen, Nordland fylke	NO
+Heimstelvvatnet	s	67.7029	14.9107	Steigen, Nordland fylke	NO
+Heimstestreket	a	62.1824	7.0107	Stranda, Møre og Romsdal	NO
+Heimstesvora	a	61.9670	6.3785	Stad, Vestland fylke	NO
+Heimstetjernet	s	60.5758	8.9341	Nesbyen, Buskerud	NO
+Heimstetjørn	s	58.8684	8.0301	Åmli, Agder fylke	NO
+Heimstetjørni	s	60.2524	6.4130	Ullensvang, Vestland fylke	NO
+Heimstetverrelva	a	61.8466	5.6438	Bremanger, Vestland fylke	NO
+Heimstevatnet	s	59.9818	5.1578	Austevoll, Vestland fylke	NO
+Heimstevatnet	s	62.0641	7.2894	Stranda, Møre og Romsdal	NO
+Heimstevatnet	s	62.2005	6.8672	Stranda, Møre og Romsdal	NO
+Heimstevatnet	s	62.3025	6.2871	Ørsta, Møre og Romsdal	NO
+Heimstevatnet	s	62.3847	7.3502	Fjord, Møre og Romsdal	NO
+Heimstølbekken	a	60.5220	9.2479	Nesbyen, Buskerud	NO
+Heimstølsbekken	a	61.2551	8.8441	Øystre Slidre, Innlandet fylke	NO
+Heimstøltjernet	s	60.9418	9.2373	Nord-Aurdal, Innlandet fylke	NO
+Heimsvatnet	s	59.4485	6.3017	Suldal, Rogaland fylke	NO
+Heimsvatnet	s	63.4183	9.0553	Heim, Trøndelag fylke	NO
+Heimsætergrove	a	61.6736	8.2330	Lom, Innlandet fylke	NO
+Heimsæterputten	s	60.6857	9.7962	Sør-Aurdal, Innlandet fylke	NO
+Heimsætertjernet	s	60.2742	9.6011	Krødsherad, Buskerud	NO
+Heimsætertjernet	s	60.3105	11.9229	Kongsvinger, Innlandet fylke	NO
+Heimsætertjørnan	s	60.1611	9.0416	Nore og Uvdal, Buskerud	NO
+Heimtjednet	s	60.7710	9.5011	Sør-Aurdal, Innlandet fylke	NO
+Heimtjednet	s	60.7895	9.7924	Sør-Aurdal, Innlandet fylke	NO
+Heimtjenn	s	60.5340	10.3432	Søndre Land, Innlandet fylke	NO
+Heimtjern	s	60.5138	10.5848	Gran, Innlandet fylke	NO
+Heimtjern	s	60.5498	10.4821	Gran, Innlandet fylke	NO
+Heimtjern	s	60.6033	8.9879	Nesbyen, Buskerud	NO
+Heimtjernene	s	61.1676	10.0051	Gausdal, Innlandet fylke	NO
+Heimtjernet	s	60.0946	10.5720	Ringerike, Buskerud	NO
+Heimtjernet	s	60.1526	12.4723	Kongsvinger, Innlandet fylke	NO
+Heimtjødne	s	60.6800	8.2532	Hol, Buskerud	NO
+Heimtjønn	s	58.2615	8.2128	Birkenes, Agder fylke	NO
+Heimtjønna	s	63.7976	12.4441	Verdal, Trøndelag fylke	NO
+Heimtjønna	s	63.9592	12.1838	Steinkjer, Trøndelag fylke	NO
+Heimtjønna	s	65.4838	14.2951	Hattfjelldal, Nordland fylke	NO
+Heimtjønnbekken	s	60.0450	8.5082	Tinn, Telemark fylke	NO
+Heimtjørn	s	60.0506	8.5040	Tinn, Telemark fylke	NO
+Heimtjørn	s	60.5639	8.6946	Ål, Buskerud	NO
+Heimtjørn	s	60.7270	8.1609	Ål, Buskerud	NO
+Heimtjørna	s	63.3484	11.0930	Stjørdal, Trøndelag fylke	NO
+Heimtjørna	s	63.9013	12.4939	Verdal, Trøndelag fylke	NO
+Heimtjørnbekken	a	62.3481	9.7946	Oppdal, Trøndelag fylke	NO
+Heimtjørnbekken	a	63.3271	10.7315	Malvik, Trøndelag fylke	NO
+Heimtjørni	s	60.6473	5.0504	Alver, Vestland fylke	NO
+Heimtjørni	s	61.7552	9.6104	Sel, Innlandet fylke	NO
+Heimvasselva	a	68.6684	16.3516	Kvæfjord, Troms fylke	NO
+Heimvasstjørna	s	62.5835	10.5818	Tynset, Innlandet fylke	NO
+Heimvatnet	s	64.5295	11.4111	Namsos, Trøndelag fylke	NO
+Heimvatnet	s	64.7002	13.1045	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Heimvatnet	s	68.5711	17.4407	Narvik, Nordland fylke	NO
+Heimvatnet	s	69.1576	17.6446	Senja, Troms fylke	NO
+Heimveglitjernet	s	60.9454	9.4986	Nord-Aurdal, Innlandet fylke	NO
+Heimvegtjernet	s	61.1880	9.0919	Øystre Slidre, Innlandet fylke	NO
+Heimveitjørna	s	62.2650	12.1470	Engerdal, Innlandet fylke	NO
+Heimvikvatnet	s	60.6960	5.6513	Osterøy, Vestland fylke	NO
+Nedre Heimdalsvatnet	s	61.4325	8.9955	Vågå, Innlandet fylke	NO
+Nedre Heimtjørn	s	60.2323	8.9169	Nore og Uvdal, Buskerud	NO
+heimra Askeskortjørna	s	58.5585	6.3954	Lund, Rogaland fylke	NO
+heimra Tjødnå	s	58.4992	6.2919	Lund, Rogaland fylke	NO
+heimre Bakkanuttjørn	s	58.6208	5.9855	Bjerkreim, Rogaland fylke	NO
+heimre Botnen	s	58.4881	6.5923	Lund, Rogaland fylke	NO
+heimre Fagervatn	s	58.4044	6.5467	Lund, Rogaland fylke	NO
+heimre Hultjørna	s	58.4707	6.5723	Lund, Rogaland fylke	NO
+Øvre Heimdalsvatnet	s	61.4223	8.8668	Øystre Slidre, Innlandet fylke	NO
+Øvre Heimredalsvatna	s	68.2866	13.6746	Vestvågøy, Nordland fylke	NO
+Øvre Heimtjørn	s	60.2287	8.9260	Nore og Uvdal, Buskerud	NO
+Heimdal	o	58.9050	17.9400	Nynäshamn, Nynäshamns kommun	SE
+Heimershus	o	55.9838	14.0590	Vä, Kristianstads kommun	SE
+Heimala	o	60.8974	27.5370	Lappeenranta, Södra Karelen	FI
+Heimdal	o	58.4500	8.2333	Birkenes, Agder fylke	NO
+Heimdal	o	58.4643	8.7528	Arendal, Agder fylke	NO
+Heimdal	o	59.0000	8.5833	Nissedal, Telemark fylke	NO
+Heimdal	o	59.0585	10.1470	Larvik, Vestfold fylke	NO
+Heimdal	o	59.1317	10.2539	Sandefjord, Vestfold fylke	NO
+Heimdal	o	63.3500	10.3583	Trondheim, Trøndelag fylke	NO
+Heimdalsbyen	o	63.3614	10.3906	Trondheim, Trøndelag fylke	NO
+Heimdalsåsen	o	59.3615	10.1424	Vestfold fylke	NO
+Heimola	o	66.3833	27.2833	Itä-Lappi, Lappland	FI
+Heimos	o	60.1233	23.7060	Raaseporin, Nyland	FI
+Heimosilta	o	61.0581	28.3072	Lappeenranta, Södra Karelen	FI
+Heimre Kjølastølen	o	61.2297	9.0941	Øystre Slidre, Innlandet fylke	NO
+Heimsjøen	o	63.4333	9.1000	Heim, Trøndelag fylke	NO
+Heimsnes	o	64.9381	12.3264	Nærøysund, Trøndelag fylke	NO
+Heimstad	o	60.2333	5.8333	Bjørnafjorden, Vestland fylke	NO

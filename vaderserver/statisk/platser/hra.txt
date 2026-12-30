@@ -1,0 +1,77 @@
+Hradec Králové	T	50.2092	15.8328	Hradec Králové Region	CZ	90596
+Hrazdan	T	40.5169	44.7559	Kotajk	AM	49500
+Hranice	T	49.5480	17.7347	Olomouc Region	CZ	17910
+Hrádek nad Nisou	T	50.8528	14.8445	Liberec Region	CZ	8001
+Hrajel	T	34.0172	35.7924	Mount Lebanon	LB	8000
+Hradyzk	T	49.2394	33.1394	Poltava oblast	UA	6248
+Hrastnik	T	46.1465	15.0846		SI	5621
+Hradec nad Moravicí	T	49.8704	17.8784	Moravian-Silesian Region	CZ	5444
+Hradenytsi	T	46.5969	30.0024	Odessa oblast	UA	4668
+Hranovnica	T	48.9895	20.3090	Prešov	SK	3204
+Hrádek	T	49.7132	13.6530	Plzeň Region	CZ	2705
+Hrabušice	T	48.9756	20.4087	Košice	SK	2378
+Hraniv	T	48.8709	29.5631	Vinnytsia oblast	UA	2312
+Hranice	T	50.3046	12.1758	Carlsbad Region	CZ	2070
+Hrádek	T	49.6166	18.7372	Moravian-Silesian Region	CZ	1917
+Hradec nad Svitavou	T	49.7114	16.4806	Pardubice Region	CZ	1584
+Hrádek	T	49.2613	13.4985	Plzeň Region	CZ	1347
+Hradištko	T	49.8683	14.4093	Mellersta Böhmen	CZ	1320
+Hrabove	T	48.0234	29.0359	Odessa oblast	UA	1293
+Hrašćica	T	46.3249	16.2943	Varaždin	HR	1270
+Hrašće Turopoljsko	T	45.7304	16.0052	Zagreb stad	HR	1232
+Hrabyně	T	49.8825	18.0548	Moravian-Silesian Region	CZ	1184
+Hrastje	T	46.2167	14.4000	Municipality of Šenčur	SI	1051
+Hrabove	T	48.1467	38.6489	Donetsk oblast	UA	1000
+Hradčovice	T	49.0498	17.5821	Zlín	CZ	995
+Hrabětice	T	48.7976	16.3934	Södra Mähren	CZ	904
+Hrádek	T	48.7728	16.2682	Södra Mähren	CZ	899
+Hrastina Samoborska	T	45.8073	15.7428	Zagreb	HR	854
+Hrabišín	T	49.9141	17.0363	Olomouc Region	CZ	842
+Hradec	T	48.7627	18.6847	Trenčín Region	SK	749
+Hrastelnica	T	45.5022	16.4175	Sisak-Moslavina	HR	744
+Hradište pod Vrátnom	T	48.6270	17.4876	Trnava	SK	674
+Hrastovsko	T	46.2492	16.5844	Varaždin	HR	674
+Hrabarivka	T	50.3809	32.3465	Poltava oblast	UA	630
+Hradiště	T	50.2548	13.1975	Carlsbad Region	CZ	617
+Hrabskě	T	49.3403	21.0726	Prešov	SK	601
+Hradešín	T	50.0388	14.7567	Mellersta Böhmen	CZ	584
+Hraddia	T	51.1748	25.5648	Volyn oblast	UA	577
+Hrabske	T	47.9020	38.1564	Donetsk oblast	UA	574
+Hrastje	T	46.5317	15.5735	Maribors stadskommun	SI	561
+Hradivka	T	47.3907	31.0785	Mykolajiv oblast	UA	546
+Hrabová	T	49.8454	16.9538	Olomouc Region	CZ	519
+Hrastovec v Slovenskih Goricah	T	46.5647	15.7886	Municipality of Lenart	SI	518
+Hrabovec	T	49.2723	21.3790	Prešov	SK	514
+Hrabovec nad Laborcom	T	49.0968	21.9375	Prešov	SK	507
+Hrašćina	T	46.1106	16.2270	Krapina-Zagorje	HR	76
+Hrabovske Vodoskhovyshche	s	48.1433	38.6750	Donetsk oblast	UA
+Hradecký potok	a	49.5333	14.0333		CZ
+Hradištský Potok	a	48.5667	18.3167	Nitra	SK
+Hradno	a	49.1977	18.5137	Žilina	SK
+Hradný Potok	a	48.5500	19.3167	Banská Bystrica	SK
+Hradčanka	a	49.4263	17.5493	Olomouc Region	CZ
+Hrafnabjargarvatn	s	64.0921	-19.2974	Syd	IS
+Hrafnagil	a	64.3972	-21.5586	Västra	IS
+Hrafnatjarnir	s	64.5661	-21.3522	Västra	IS
+Hrafnkelsá	a	65.1065	-15.5096	Öst	IS
+Hrafná	a	63.9486	-17.7547	Syd	IS
+Hrafná	a	64.0025	-17.6434	Syd	IS
+Hrafná	a	65.8175	-20.3070	Nordväst	IS
+Hrafná	a	65.8198	-19.8490	Nordväst	IS
+Hrafundalsá	a	65.4507	-14.1220	Öst	IS
+Hranivs'ka	a	48.8801	29.4369	Vinnytsia oblast	UA
+Hranični potok	a	49.8667	16.7000		CZ
+Hrappsstaðaselstjörn	s	65.5610	-17.3625	Þingeyjarsveit, Nordöst	IS
+Hrastnica	a	46.1644	14.3147		SI
+Hrauneyjakvísl	a	64.2002	-19.3448	Syd	IS
+Hraunhafnarvatn	s	66.5113	-16.0358	Nordöst	IS
+Hraunkvísl	a	64.8206	-17.6266	Nordöst	IS
+Hraunkvíslar	a	64.9155	-17.7579	Nordöst	IS
+Hraunsfjarðarvatn	s	64.9219	-22.9330	Stykkishólmur-Helgafellssveit, Västra	IS
+Hraunsvatn	s	65.5683	-18.6024	Nordöst	IS
+Hraunsvatn	s	66.0891	-20.1624	Nordväst	IS
+Hraunsá	a	66.1833	-23.4833	Västfjordarna	IS
+Hraunvatn	s	65.9160	-20.0867	Nordväst	IS
+Hraunvötn	s	64.2014	-18.6634	Syd	IS
+Hrauná	a	65.0570	-17.6371	Nordöst	IS
+Hrauná	a	65.3643	-13.8178	Öst	IS

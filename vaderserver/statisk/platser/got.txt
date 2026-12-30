@@ -1,0 +1,384 @@
+Götene	T	58.5290	13.4855	Götene kommun	SE	5027
+Göta	T	58.1084	12.1510	Lilla Edets kommun	SE	1002
+Gottne	T	63.4318	18.4320	Örnsköldsviks kommun	SE
+Göteborg	T	57.6995	11.9770	Göteborgs kommun	SE
+Göteborg	T	57.7351	12.0386	Göteborgs kommun	SE
+Götlunda	T	59.3542	15.6633	Arboga kommun	SE
+Göttingen	T	51.5344	9.9323	Niedersachsen	DE	122149
+Gotemba	T	35.3186	138.9434	Shizuoka prefektur	JP	86614
+Gotha	T	50.9482	10.7019	Thuringia	DE	46615
+Gotō	T	32.6842	128.8068	Nagasaki prefektur	JP	34391
+Gotegaon	T	23.0289	79.4823	Madhya Pradesh	IN	28074
+Gotvand	T	32.2458	48.8132	Khuzestan	IR	24216
+Gōtsuchō	T	35.0086	132.2257	Shimane prefektur	JP	24009
+Gotse Delchev	T	41.5667	23.7333	Blagoevgrad	BG	20522
+Gotan	T	26.6555	73.7371	Rajasthan	IN	17700
+Gothara	T	28.0662	75.8177	Rajasthan	IN	16933
+Goth Radhan	T	27.1985	67.9535	Sindh	PK	16786
+Götzis	T	47.3331	9.6331	Vorarlberg	AT	12426
+Gottmadingen	T	47.7351	8.7769	Baden-Württemberg	DE	10452
+Gothèye	T	13.8559	1.5671	Tillaberi	NE	10166
+Goth Phulji	T	26.8810	67.6824	Sindh	PK	7877
+Gotamara	T	20.8583	85.2027	Odisha	IN	7420
+Goth Garelo	T	27.4352	68.0757	Sindh	PK	6853
+Got	T	28.8511	78.8363	Uttar Pradesh	IN	6599
+Gōtokuji	T	35.6503	139.6473	Tokyo prefektur	JP	6550
+Gotongouiné	T	7.1736	-7.7496	Montagnes	CI	6250
+Goth Shams Pir	T	24.8441	66.9218	Sindh	PK	5001
+Goth Faridabad	T	27.4579	68.2297	Sindh	PK	5000
+Gottolengo	T	45.2928	10.2685	Lombardiet	IT	4456
+Götzens	T	47.2361	11.3115	Tyrolen	AT	4150
+La Gotera	T	20.8654	-100.3757	Querétaro Arteaga	MX	3536
+Gothenburg	T	40.9295	-100.1607	Nebraska	US	3514
+Gottenheim	T	48.0500	7.7333	Baden-Württemberg	DE	2456
+Gottfrieding	T	48.6374	12.5356	Bayern	DE	2160
+Gottignies	T	50.4953	4.0600	Vallonien	BE	2159
+Gotha	T	28.5278	-81.5231	Florida	US	1915
+Goth Lashkar Khan Lashari	T	27.3169	67.7088	Sindh	PK	1790
+Gottlob	T	45.9360	20.7117	Timiș	RO	1769
+Götzendorf an der Leitha	T	48.0167	16.5833	Niederösterreich	AT	1662
+Gotham	T	52.8680	-1.2056	England	GB	1563
+Gotteszell	T	48.9667	12.9667	Bayern	DE	1267
+Göttelsberg	T	47.2167	15.6000	Steiermark	AT	1258
+Gotovlje	T	46.2742	15.1519	Municipality of Žalec	SI	1216
+Gotherington	T	51.9647	-2.0550	England	GB	995
+Göttlesbrunn	T	48.0500	16.7333	Niederösterreich	AT	985
+Gottesgabe	T	53.6311	11.2490	Mecklenburg-Vorpommern	DE	828
+Gottsdorf	T	48.1896	15.1081	Niederösterreich	AT	734
+Gottem	T	50.9642	3.4639	Flandern	BE	612
+Göttsbach	T	48.1667	15.0667	Niederösterreich	AT	529
+Gôtovany	T	49.0603	19.5043	Žilina	SK	513
+Gotein	T	43.1906	-0.9020	New Aquitaine	FR	505
+Gotor	T	41.5458	-1.6491	Aragonien	ES	381
+Gottlieben	T	47.6638	9.1337	Thurgau	CH	290
+Gotarrendura	T	40.8265	-4.7409	Kastilien-Leon	ES	189
+Gottasecca	T	44.4601	8.1675	Piedmont	IT	103
+Göttin	T	53.5312	10.7033	Schleswig-Holstein	DE	52
+Gotak	T	-7.1095	111.7419	Jawa Timur	ID
+Gotputuk	T	-6.9890	111.3057	Jawa Tengah	ID
+Gotajaure	s	65.9000	15.5167	Västerbotten	SE
+Gothemån	a	57.6077	18.7314	Gothem, Gotland kommun	SE
+Gotjärnet	s	59.7806	12.4703	Ny, Arvika kommun	SE
+Gotpungtjärnen	s	60.6865	14.7173	Leksand, Leksands kommun	SE
+Gotpungtjärnen	s	60.7247	14.4773	Siljansnäs, Leksands kommun	SE
+Goträsket	s	65.7220	20.3181	Älvsby, Älvsbyns kommun	SE
+Gottamålaån	a	57.8680	14.9239	Marbäck, Aneby kommun	SE
+Gottarsbyälven	a	59.0730	12.1298	Ärtemark, Bengtsfors kommun	SE
+Gottarsjöflärken	s	63.8605	16.6292	Junsele, Sollefteå kommun	SE
+Gottarsjön	s	63.8595	16.6212	Junsele, Sollefteå kommun	SE
+Gottern	s	65.3331	14.8080	Vilhelmina kommun	SE
+Gottern	s	65.4000	15.1000	Västerbotten	SE
+Gottitjärnen	s	64.3143	17.6388	Åsele kommun	SE
+Gottjakselet	a	64.9390	17.7373	Stensele, Storumans kommun	SE
+Gottjakselet	s	64.9321	17.7299	Stensele, Storumans kommun	SE
+Gottjärnen	s	62.5298	16.0498	Torp, Ånge kommun	SE
+Gottjärnen	s	65.6475	18.3080	Arvidsjaur, Arvidsjaurs kommun	SE
+Gottnatjärnarna	s	64.8717	15.8303	Vilhelmina kommun	SE
+Gottnorstjärnen	s	60.6715	15.0643	Leksand, Leksands kommun	SE
+Gottradiket	a	60.4182	17.5220	Tolfta, Tierps kommun	SE
+Gottrickbäcken	a	59.8502	16.1109	Ramnäs, Surahammars kommun	SE
+Göta göl	s	56.4544	14.9040	Urshult, Tingsryds kommun	SE
+Göta kanal	a	58.4815	16.3889	Skönberga, Norrköpings kommun	SE
+Göta kanal	a	58.4932	16.2939	Drothem, Söderköpings kommun	SE
+Göta kanal	a	58.5041	16.0378	Skärkind, Norrköpings kommun	SE
+Göta kanal	a	58.5072	15.4943	Vreta kloster, Linköpings kommun	SE
+Göta kanal	a	58.5400	15.3294	Brunneby, Motala kommun	SE
+Göta kanal	a	58.5438	15.0598	Motala kommun	SE
+Göta kanal	a	58.5755	14.4361	Undenäs, Karlsborgs kommun	SE
+Göta kanal	a	58.6757	14.1130	Fägre, Töreboda kommun	SE
+Göta kanal	a	58.8191	14.0211	Lyrestad, Mariestads kommun	SE
+Göta älv	a	57.7324	11.9923	Göteborg, Göteborgs kommun	SE
+Göta älv	a	57.8226	12.0108	Nödinge, Ale kommun	SE
+Göta älv	a	57.9176	12.0549	Romelanda, Kungälvs kommun	SE
+Göta älv	a	57.9899	12.1283	Skepplanda, Ale kommun	SE
+Göta älv	a	58.1393	12.1224	Hjärtum, Lilla Edets kommun	SE
+Göta älv	a	58.2330	12.1865	Fors, Trollhättan kommun	SE
+Göta älv	a	58.3326	12.3438	Vänersborg, Vänersborgs kommun	SE
+Götabäcken	a	57.4584	12.8913	Redslared, Svenljunga kommun	SE
+Götalabäcken	a	58.3849	13.5066	Stenum, Skara kommun	SE
+Götamackstjärnen	s	62.2710	16.1354	Torp, Ånge kommun	SE
+Götan	s	57.4793	16.6570	Misterhult, Oskarshamns kommun	SE
+Götarpssjön	s	57.3989	13.7591	Åsenhöga, Gnosjö kommun	SE
+Götarpsån	a	57.3701	13.7448	Gnosjö kommun	SE
+Götars hölj	s	57.2126	13.0082	Kalv, Svenljunga kommun	SE
+Götarshemsdammen	s	58.4144	14.2892	Tibro kommun	SE
+Göteborgstjärnet	s	59.1923	12.1297	Torrskog, Bengtsfors kommun	SE
+Götehultsströmmen	a	57.4890	16.4771	Misterhult, Oskarshamns kommun	SE
+Götemar	s	57.4812	16.6079	Misterhult, Oskarshamns kommun	SE
+Göten	s	57.4848	16.4847	Misterhult, Oskarshamns kommun	SE
+Göteneån	a	58.5319	13.4596	Sil, Götene kommun	SE
+Götesjön	s	58.6732	12.3401	Ör, Melleruds kommun	SE
+Götsjön	s	59.4404	14.3665	Bjurtjärn, Storfors kommun	SE
+Götsjön	s	60.2637	13.5761	Ekshärad, Hagfors kommun	SE
+Götsjötjärnarna	s	60.2599	13.5832	Ekshärad, Hagfors kommun	SE
+Göttorpsån	a	58.3518	12.7453	Bjärby, Grästorps kommun	SE
+Götån	a	60.2076	13.5235	Ekshärad, Hagfors kommun	SE
+Stora Gottricken	s	59.8711	16.1453	Ramnäs, Surahammars kommun	SE
+Gotca Mare	a	45.3657	29.2824	Comuna Chilia Veche, Tulcea	RO
+Gotdalsvatnet  nord	s	61.6013	6.1487	Sunnfjord, Vestland fylke	NO
+Goten	s	52.7667	8.0167	Niedersachsen	DE
+Gotfiskvannet	s	70.5861	27.1601	Lebesby, Finnmark fylke	NO
+Gothenbeek	a	51.5500	10.1667	Niedersachsen	DE
+Gothensee	s	53.9348	14.1151	Mecklenburg-Vorpommern	DE
+Gotholsbekk	a	59.3451	9.3288	Skien, Telemark fylke	NO
+Gotjenn	s	59.0862	9.3147	Skien, Telemark fylke	NO
+Gotjennet	s	60.9183	12.2871	Våler, Innlandet fylke	NO
+Gotjønn	s	59.1071	8.3560	Nissedal, Telemark fylke	NO
+Gotkabeasjávri	s	69.4418	25.5351	Karasjok, Finnmark fylke	NO
+Gotmagalompola	s	69.6453	30.0700	Sør-Varanger, Finnmark fylke	NO
+Gotmagavatnan	s	69.6312	30.0547	Sør-Varanger, Finnmark fylke	NO
+Gotschnaseeli	s	46.8580	9.8456	Region Prättigau / Davos, Graubünden	CH
+Gotstal	a	47.3833	14.7500	Steiermark	AT
+Gottaselva	a	69.9255	21.2335	Nordreisa, Troms fylke	NO
+Gottebekken	a	61.2729	8.9788	Øystre Slidre, Innlandet fylke	NO
+Gotteron	a	46.8044	7.1697		CH
+Gottesgraben	a	49.7667	10.2833	Bayern	DE
+Gotteskoogsee	s	54.8384	8.7874	Schleswig-Holstein	DE
+Gottetjohka	a	70.0029	25.7045	Porsanger, Finnmark fylke	NO
+Gottetjohka	a	70.1982	26.8429	Lebesby, Finnmark fylke	NO
+Gottetjávrrit	s	70.1454	26.8754	Tana, Finnmark fylke	NO
+Gottijávri	s	68.6138	23.8592	Tunturi-Lappi, Lappland	FI
+Gottleuba	a	50.9622	13.9220	Sachsen	DE
+Gottoppvotni	s	61.3647	6.5159	Sogndal, Vestland fylke	NO
+Gottorláddot	s	69.5525	28.6298	Pohjois-Lappi, Lappland	FI
+Gottssee	s	53.0872	13.6790	Brandenburg	DE
+Gotvasslielva	a	64.0004	10.9468	Steinkjer, Trøndelag fylke	NO
+Gotvatnet	s	63.9892	10.9031	Steinkjer, Trøndelag fylke	NO
+Götschlacke	s	47.7477	16.8789	Politischer Bezirk Neusiedl am See, Burgenland	AT
+Göttegraben	a	53.2691	8.8640	Niedersachsen	DE
+Göttfrieger Bach	a	51.6956	8.0418	Nordrhein-Westfalen	DE
+Göttin See	s	52.4552	12.8873	Brandenburg	DE
+Göttlesbrunner Bach	a	48.0333	16.8000	Niederösterreich	AT
+Götuvatn	s	64.9596	-22.1778	Västra	IS
+Götzenbach	a	48.8500	9.8833	Baden-Württemberg	DE
+Götzer See	s	52.4151	12.7141	Brandenburg	DE
+Gøtelielva	a	59.1267	11.6850	Aremark, Østfold fylke	NO
+Gøttenbørgsbekken	a	60.9040	9.6301	Etnedal, Innlandet fylke	NO
+Jezioro Gotuń	s	54.0046	17.9494	Pomorze	PL
+Gota	o	58.3052	16.1958	Yxnerum, Åtvidabergs kommun	SE
+Gothem	o	57.5731	18.7397	Gotland	SE
+Gothem	o	57.6242	13.4627	Gällstad, Ulricehamns kommun	SE
+Gothenburg	o	57.7072	11.9668	Göteborgs stad	SE
+Goti	o	57.1811	12.3498	Lindberg, Varbergs kommun	SE
+Gotland	o	56.6925	15.3407	Ljuder, Lessebo kommun	SE
+Gotland	o	58.3801	15.2290	Veta, Mjölby kommun	SE
+Gotland	o	58.8787	12.0417	Dals-Ed kommun	SE
+Gotland	o	59.0019	12.0080	Håbol, Dals-Ed kommun	SE
+Gotland	o	59.4768	13.8113	Väse, Karlstads kommun	SE
+Gotland	o	59.4993	13.9014	Väse, Karlstads kommun	SE
+Gotland	o	59.7979	13.4340	Ransäter, Munkfors kommun	SE
+Gotland	o	64.6038	19.2925	Degerfors, Vindelns kommun	SE
+Gotorp	o	58.5946	14.0748	Mo, Töreboda kommun	SE
+Gotrisberget	o	61.2778	15.4038	Ore, Rättviks kommun	SE
+Gottamålen	o	57.8705	14.9301	Marbäck, Aneby kommun	SE
+Gottand	o	63.0215	14.7155	Lockne, Östersunds kommun	SE
+Gottarsbyn	o	59.0695	12.1478	Ärtemark, Bengtsfors kommun	SE
+Gottarsbyn	o	59.5500	11.8333	Årjängs kommun	SE
+Gottberg	o	65.6286	18.2701	Arjeplog, Arvidsjaurs kommun	SE
+Gottbo	o	59.4776	14.8765	Viker, Nora kommun	SE
+Gottboda	o	59.7296	18.3091	Rimbo, Norrtälje kommun	SE
+Gottbol	o	59.0675	14.2897	Rudskoga, Kristinehamns kommun	SE
+Gottebol	o	59.3288	14.4502	Karlskoga kommun	SE
+Gottekulla	o	60.4979	17.6128	Västland, Tierps kommun	SE
+Gottenvik	o	58.4747	16.8442	Jonsberg, Norrköpings kommun	SE
+Gotters	o	56.9981	12.3677	Tvååker, Varbergs kommun	SE
+Gottersbacken	o	59.0700	14.6616	Skagershult, Laxå kommun	SE
+Gottersbyn	o	59.5485	11.8481	Töcksmark, Årjängs kommun	SE
+Gottersröd	o	58.6840	11.6141	Mo, Tanums kommun	SE
+Gottersröd	o	58.6867	11.5782	Mo, Tanums kommun	SE
+Gottfrid	o	65.7260	22.1775	Nederluleå, Luleå kommun	SE
+Gottfrids	o	57.7819	12.5465	Ödenäs, Alingsås kommun	SE
+Gottfridsberg	o	57.5822	15.8367	Vimmerby kommun	SE
+Gottfridsberg	o	58.2531	15.8548	Grebo, Åtvidabergs kommun	SE
+Gottfridsberg	o	58.4114	15.6004	Linköping, Linköpings kommun	SE
+Gottfridsborg	o	57.7899	18.9440	Rute, Gotland kommun	SE
+Gotthardsberg	o	58.9246	16.4981	Lerbo, Flens kommun	SE
+Gotthardsberg	o	65.7751	18.0373	Arjeplog, Arjeplogs kommun	SE
+Gotthem	o	55.3954	13.2608	Bösarp, Trelleborgs kommun	SE
+Gotthem	o	56.6989	14.5537	Västra Torsås, Alvesta kommun	SE
+Gotthem	o	57.1543	16.2360	Fliseryd, Mönsterås kommun	SE
+Gotthem	o	58.4274	15.7122	Rystad, Linköpings kommun	SE
+Gotthem	o	58.5193	15.0306	Västra Stenby, Motala kommun	SE
+Gotthem	o	59.0660	14.2967	Rudskoga, Kristinehamns kommun	SE
+Gotthem	o	59.6782	17.2224	Litslena, Enköpings kommun	SE
+Gotthem	o	59.8416	19.1180	Björkö-Arholma, Norrtälje kommun	SE
+Gotthem	o	61.9804	15.2919	Färila, Ljusdals kommun	SE
+Gotthem	o	65.5141	21.3256	Norrfjärden, Piteå kommun	SE
+Gottholmen	o	59.7824	12.3621	Eda kommun	SE
+Gottingsgärdet	o	57.1590	13.6239	Reftele, Gislaveds kommun	SE
+Gottland	o	58.5776	11.8084	Hede, Munkedals kommun	SE
+Gottland	o	58.7591	11.2779	Tanum, Tanums kommun	SE
+Gottland	o	59.7327	15.6978	Hed, Skinnskattebergs kommun	SE
+Gottland	o	60.8033	14.5117	Sollerön, Mora kommun	SE
+Gottland	o	64.0793	20.4006	Sävar, Umeå kommun	SE
+Gottland	o	64.3009	20.5288	Bygdeå, Robertsfors kommun	SE
+Gottland	o	64.3658	19.4539	Degerfors, Vindelns kommun	SE
+Gottland	o	65.4120	19.4149	Arvidsjaur, Arvidsjaurs kommun	SE
+Gottlösa	o	58.3730	15.2506	Veta, Mjölby kommun	SE
+Gottmyren	o	59.4830	13.6794	Alster, Karlstads kommun	SE
+Gottorp	o	55.5310	13.6367	Villie, Skurups kommun	SE
+Gottorp	o	55.5540	12.9363	Bunkeflo, Malmö kommun	SE
+Gottorp	o	55.7743	13.2251	Håstad, Lunds kommun	SE
+Gottorp	o	57.7613	12.1702	Partille kommun	SE
+Gottorp	o	58.3097	14.7410	Svanshals, Ödeshögs kommun	SE
+Gottorp	o	58.3496	15.1673	Mjölby kommun	SE
+Gottorp	o	58.3856	13.9977	Forsby, Skövde kommun	SE
+Gottorp	o	58.4467	15.4795	Ledberg, Linköpings kommun	SE
+Gottorp	o	58.5623	15.4849	Ljung, Linköpings kommun	SE
+Gottorp	o	59.5502	17.9239	Hammarby, Upplands Väsby kommun	SE
+Gottorp	o	59.8493	17.7866	Danmark, Uppsala kommun	SE
+Gottröra	o	59.7393	18.1587	Gottröra, Norrtälje kommun	SE
+Gottskalks	o	57.5591	18.3113	Träkumla, Gotland kommun	SE
+Gottskalks	o	57.5757	18.3040	Träkumla, Gotland kommun	SE
+Gottskalkstorp	o	59.7510	14.7395	Hjulsjö, Hällefors kommun	SE
+Gottskär	o	57.3889	12.0230	Onsala, Kungsbacka kommun	SE
+Gottsta	o	59.5965	16.7863	Kungsåra, Västerås kommun	SE
+Gottsta	o	60.0383	18.6074	Häverö, Norrtälje kommun	SE
+Gottsten	o	58.4406	16.4337	Mogata, Söderköpings kommun	SE
+Gottsunda	o	59.4825	18.2412	Österåker, Österåkers kommun	SE
+Gottsunda	o	59.8079	17.6276	Uppsala kommun	SE
+Gottsätter	o	58.4545	16.7088	Rönö, Norrköpings kommun	SE
+Gottsätter	o	59.3691	15.1965	Axberg, Örebro kommun	SE
+Gottvallen	o	59.7823	17.2253	Nysätra, Enköpings kommun	SE
+Gottvallen	o	59.8356	17.3738	Hagby, Uppsala kommun	SE
+Gottåkra	o	55.4269	12.9892	Stora Hammar, Vellinge kommun	SE
+Gottåsa	o	56.7323	14.4695	Skatelöv, Alvesta kommun	SE
+Gotö	o	59.5595	16.4783	Västerås kommun	SE
+Göta	o	56.1612	15.3368	Listerby, Ronneby kommun	SE
+Göta	o	57.7124	12.9286	Borås kommun	SE
+Göta bruk	o	56.3473	14.0330	Osby kommun	SE
+Götaberg	o	57.9285	13.9892	Habo kommun	SE
+Götaberg	o	58.2649	11.6255	Bokenäs, Uddevalla kommun	SE
+Götabro	o	59.1302	14.9920	Kräcklinge, Lekebergs kommun	SE
+Götafors	o	57.2515	15.3796	Näshult, Vetlanda kommun	SE
+Götafors	o	57.4891	14.1049	Byarum, Vaggeryds kommun	SE
+Götafors	o	57.4953	14.1307	Byarum, Vaggeryds kommun	SE
+Götagården	o	57.2624	14.1462	Fryele, Värnamo kommun	SE
+Götagården	o	59.2460	14.9995	Vintrosa, Örebro kommun	SE
+Götala	o	58.3482	12.7361	Bjärby, Grästorps kommun	SE
+Götala	o	58.3816	13.4841	Skara kommun	SE
+Götala	o	58.4500	15.0667	Motala kommun	SE
+Götamåla	o	56.5277	15.0639	Södra Sandsjö, Tingsryds kommun	SE
+Götaregården	o	58.2184	13.7725	Kungslena, Tidaholms kommun	SE
+Götarna	o	59.8671	17.8806	Funbo, Uppsala kommun	SE
+Götarp	o	57.3650	13.7332	Gnosjö kommun	SE
+Götarp	o	57.3978	13.7491	Åsenhöga, Gnosjö kommun	SE
+Götarps brunn	o	57.4007	13.7665	Åsenhöga, Gnosjö kommun	SE
+Götarshemmet	o	58.4143	14.2588	Tibro kommun	SE
+Götarstorp	o	59.2135	16.8869	Dunker, Flens kommun	SE
+Götarsvik	o	59.3222	15.5728	Lillkyrka, Örebro kommun	SE
+Götaskog	o	56.5586	13.8940	Göteryd, Älmhults kommun	SE
+Götaslätten	o	58.1246	12.1434	Fuxerna, Lilla Edets kommun	SE
+Götatorp	o	56.8510	14.7473	Bergunda, Växjö kommun	SE
+Götavi	o	59.2470	14.9955	Vintrosa, Örebro kommun	SE
+Götavi	o	59.3333	15.2867	Hovsta, Örebro kommun	SE
+Götavik	o	58.2447	11.5168	Dragsmark, Uddevalla kommun	SE
+Götavitorp	o	59.2445	14.9897	Vintrosa, Örebro kommun	SE
+Götbergshagen	o	58.7798	11.6882	Naverstad, Tanums kommun	SE
+Götbo	o	60.4465	15.7930	Stora Skedvi, Säters kommun	SE
+Götbrunna	o	60.1588	17.4540	Tierp, Uppsala kommun	SE
+Götby	o	60.2704	17.7278	Tegelsmora, Tierps kommun	SE
+Götebacka	o	57.7277	12.7640	Sandhult, Borås kommun	SE
+Götebo	o	57.4818	16.5720	Misterhult, Oskarshamns kommun	SE
+Götebo	o	57.7485	12.1903	Lerum, Lerums kommun	SE
+Götebo	o	57.8325	13.9065	Bottnaryd, Jönköpings kommun	SE
+Göteboda	o	58.9558	16.4423	Lerbo, Katrineholms kommun	SE
+Göteboda	o	58.9695	16.1401	Östra Vingåker, Katrineholms kommun	SE
+Göteborg	o	55.6076	13.9088	Vanstad, Sjöbo kommun	SE
+Göteborg	o	57.2722	13.7893	Kulltorp, Gnosjö kommun	SE
+Göteborg	o	57.7020	12.0530	Göteborg, Göteborgs kommun	SE
+Göteborg	o	58.5117	12.2176	Frändefors, Vänersborgs kommun	SE
+Göteborg	o	59.4887	14.1946	Lungsund, Storfors kommun	SE
+Göteborg	o	62.7164	16.7722	Liden, Sundsvalls kommun	SE
+Göteborg	o	64.0613	20.2276	Umeå kommun	SE
+Göteborgskojan	o	62.8465	16.0892	Hällesjö, Bräcke kommun	SE
+Göteborgstorpet	o	56.4397	14.2724	Örkened, Osby kommun	SE
+Götehult	o	57.4815	16.4689	Misterhult, Oskarshamns kommun	SE
+Götekärret	o	58.0217	11.9122	Spekeröd, Stenungsunds kommun	SE
+Götemåla	o	57.5912	15.9751	Vimmerby kommun	SE
+Göten	o	58.5277	15.7767	Vånga, Norrköpings kommun	SE
+Götens	o	60.4122	15.8714	Stora Skedvi, Säters kommun	SE
+Göteryd	o	56.5733	13.8818	Göteryd, Älmhults kommun	SE
+Göteryd	o	58.1602	14.9101	Trehörna, Ödeshögs kommun	SE
+Göteröd	o	58.6693	11.2722	Tanum, Tanums kommun	SE
+Götes	o	56.2065	14.3672	Vånga, Kristianstads kommun	SE
+Götesberg	o	60.5339	16.5393	Torsåker, Hofors kommun	SE
+Götesborg	o	58.5558	13.4619	Kestad, Götene kommun	SE
+Göteslida	o	56.8101	14.4683	Blädinge, Alvesta kommun	SE
+Götestorp	o	57.2543	15.3757	Näshult, Vetlanda kommun	SE
+Götestorp	o	57.4888	14.5924	Bringetofta, Nässjö kommun	SE
+Götestorp	o	57.5484	14.4140	Malmbäck, Nässjö kommun	SE
+Götestorp	o	57.9553	12.9868	Vesene, Herrljunga kommun	SE
+Götestorp	o	58.1508	16.1998	Gärdserum, Åtvidabergs kommun	SE
+Götesvik	o	59.7534	15.3981	Ramsberg, Lindesbergs kommun	SE
+Götetorp	o	59.3270	13.4896	Hammarö kommun	SE
+Götetunet	o	58.9193	11.2749	Skee, Strömstads kommun	SE
+Göteve	o	58.1299	13.4206	Göteve, Falköpings kommun	SE
+Götevi	o	58.2476	15.0374	Ekeby, Boxholms kommun	SE
+Götevi	o	58.4402	15.1691	Vallerstad, Mjölby kommun	SE
+Götevi	o	59.3289	15.5884	Lillkyrka, Örebro kommun	SE
+Götgården	o	60.5915	15.5840	Stora Kopparberg, Falu kommun	SE
+Göthult	o	58.1604	16.0094	Åtvid, Åtvidabergs kommun	SE
+Götlunda	o	58.5523	13.9979	Götlunda, Skövde kommun	SE
+Götlunda	o	59.1265	14.9971	Kräcklinge, Lekebergs kommun	SE
+Götlunda	o	59.2514	15.0130	Tysslinge, Örebro kommun	SE
+Götnäs	o	60.2062	13.5199	Ekshärad, Hagfors kommun	SE
+Götorp	o	56.1966	13.6355	Hörja, Hässleholms kommun	SE
+Götruda	o	57.2878	15.6937	Tveta, Hultsfreds kommun	SE
+Götruda	o	57.3384	15.7628	Gårdveda, Hultsfreds kommun	SE
+Götsbo	o	57.1920	13.5978	Reftele, Gislaveds kommun	SE
+Götsbo	o	57.2085	13.3192	Burseryd, Gislaveds kommun	SE
+Götsbo	o	57.2411	14.1826	Fryele, Värnamo kommun	SE
+Götsboda	o	57.3846	15.4432	Skirö, Vetlanda kommun	SE
+Götsered	o	57.7576	12.8386	Sandhult, Borås kommun	SE
+Götshult	o	57.1883	13.0535	Kalv, Svenljunga kommun	SE
+Götsjökojan	o	60.2669	13.5720	Ekshärad, Hagfors kommun	SE
+Götskögle	o	57.4881	15.1436	Skede, Vetlanda kommun	SE
+Götslinge	o	59.0688	15.8909	Västra Vingåker, Vingåkers kommun	SE
+Göttersta	o	59.0503	16.3726	Floda, Katrineholms kommun	SE
+Göttersta soldattorp	o	59.0463	16.3475	Floda, Katrineholms kommun	SE
+Götterstad	o	58.9938	13.1480	Millesvik, Säffle kommun	SE
+Götterstalund	o	59.0477	16.3490	Floda, Katrineholms kommun	SE
+Göttorp	o	56.7486	15.7874	Madesjö, Nybro kommun	SE
+Göttorp	o	58.2749	15.7703	Vist, Linköpings kommun	SE
+Göttorp	o	58.3496	12.7940	Flakeberg, Grästorps kommun	SE
+Göttorp	o	58.5194	13.4121	Husaby, Götene kommun	SE
+Göttorp	o	59.8714	18.4664	Lohärad, Norrtälje kommun	SE
+Göttorp	o	60.2706	17.7225	Tegelsmora, Tierps kommun	SE
+Göttorp	o	60.9355	17.0085	Hamrånge, Gävle kommun	SE
+Göttorpet	o	59.7953	15.9308	Gunnilbo, Skinnskattebergs kommun	SE
+Götvallarna	o	60.4284	14.2115	Järna, Vansbro kommun	SE
+Götviken	o	59.3520	13.1849	Grums, Karlstads kommun	SE
+Götängen	o	58.9936	18.0885	Muskö, Haninge kommun	SE
+Götåkra	o	57.6809	13.3963	Södra Säm, Ulricehamns kommun	SE
+Götåkra soldattorp	o	57.6908	13.4202	Södra Säm, Ulricehamns kommun	SE
+Götås	o	58.0158	11.6387	Stenkyrka, Tjörns kommun	SE
+Lilla Gottröra	o	59.7410	18.1646	Gottröra, Norrtälje kommun	SE
+Lilla Gottsten	o	58.4374	16.4376	Mogata, Söderköpings kommun	SE
+Lilla Gottsätter	o	59.3602	15.2030	Axberg, Örebro kommun	SE
+Lilla Götestorp	o	57.2618	15.0516	Södra Solberga, Vetlanda kommun	SE
+Lilla Götsbo	o	57.1880	13.5942	Reftele, Gislaveds kommun	SE
+Lilla Götsbo	o	57.2129	13.3106	Burseryd, Gislaveds kommun	SE
+Nedre Götala	o	58.4333	15.0667	Motala kommun	SE
+Stora Gottröra	o	59.7405	18.1784	Gottröra, Norrtälje kommun	SE
+Stora Götestorp	o	57.2651	15.0465	Södra Solberga, Vetlanda kommun	SE
+Stora Götsbo	o	57.2091	13.3029	Burseryd, Gislaveds kommun	SE
+Södra Gottsunda	o	59.8027	17.6112	Uppsala kommun	SE
+Västra Gottbol	o	59.0667	14.2833	Kristinehamns kommun	SE
+Västra Gottne	o	63.4348	18.3897	Mo, Örnsköldsviks kommun	SE
+Östra Gottbol	o	59.0667	14.3000	Kristinehamns kommun	SE
+Övre Götala	o	58.4500	15.0667	Motala kommun	SE
+Gotland	o	60.4833	12.0667	Grue, Innlandet fylke	NO
+Gottböle	o	62.4467	21.3693	Sydösterbotten, Österbotten	FI
+Gottenborg	o	61.0500	11.9167	Elverum, Innlandet fylke	NO
+Gotterik	o	70.5167	24.2198	Hammerfest, Finnmark fylke	NO
+Gottersjorda	o	69.1610	18.1224	Sørreisa, Troms fylke	NO
+Gøttrup	o	55.1536	8.9469	Tønder Kommune, Syddanmark	DK
+Gøttrup	o	57.0585	9.2115	Jammerbugt Kommune, Nordjylland	DK
+Gotlandsviken	v	59.6798	14.2039	Filipstad, Filipstads kommun	SE
+Gottavik	v	56.6376	14.7149	Kalvsvik, Växjö kommun	SE
+Gottlandsviken	v	60.8071	14.5138	Sollerön, Mora kommun	SE
+Gottströmmen	v	59.4892	15.3244	Frövi, Lindesbergs kommun	SE
+Göteborgsviken	v	61.7387	15.7123	Färila, Ljusdals kommun	SE
+Göttesviken	v	63.8234	20.6632	Sävar, Umeå kommun	SE
+Götviken	v	59.3500	13.1952	Segerstad, Karlstads kommun	SE

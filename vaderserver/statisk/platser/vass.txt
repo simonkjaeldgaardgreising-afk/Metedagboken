@@ -1,0 +1,872 @@
+Vassouras	T	-22.4039	-43.6625	Rio de Janeiro	BR	35904
+Vassala	T	15.5571	-5.5160	Hodh Ech Chargui	MR	10982
+Vassalboro	T	44.4592	-69.6775	Maine	US	4208
+Vassar	T	43.3720	-83.5833	Michigan	US	2620
+Vasse	T	-33.6934	115.2678	Western Australia	AU	2325
+Vassy	T	48.8538	-0.6748	Normandie	FR	1734
+Vassilies	T	35.2706	25.1378	Kreta	GR	1662
+Vasselay	T	47.1569	2.3896	Centre-Val de Loire	FR	1124
+Vassi	T	-12.2319	44.3425	Anjouan	KM	944	Vassy
+Vass	T	35.2563	-79.2823	North Carolina	US	749
+Vassar	T	38.6472	-95.6225	Kansas	US	530
+Vassena	T	45.9300	9.2840	Lombardiet	IT	359
+Lilla Vasselsjön	s	61.2000	14.2167	Dalarna	SE
+Lilla Vassgalen	s	60.4852	14.1324	Järna, Vansbro kommun	SE
+Lilla Vassjön	s	61.5880	14.7775	Hamra, Ljusdals kommun	SE
+Nedre Vassbotten	s	59.8793	12.5170	Gunnarskog, Arvika kommun	SE
+Norra Vassåstjärnen	s	58.8390	11.4596	Lur, Tanums kommun	SE
+Stora Vasselsjön	s	59.8369	14.8338	Hjulsjö, Hällefors kommun	SE
+Stora Vasselsjön	s	61.2167	14.2333	Dalarna	SE
+Stora Vassgaln	s	60.5000	14.1167	Dalarna	SE
+Stora Vassjön	s	61.5762	14.7742	Hamra, Ljusdals kommun	SE
+Södra Vassåstjärnen	s	58.8373	11.4604	Lur, Tanums kommun	SE
+Vassabäcken	a	57.1366	12.9754	Gunnarp, Falkenbergs kommun	SE
+Vassafloen	s	57.3540	15.5284	Virserum, Hultsfreds kommun	SE
+Vassalen	s	58.4754	11.9561	Torp, Färgelanda kommun	SE
+Vassaraträsket	s	67.1361	20.5863	Gällivare kommun	SE
+Vassaraälven	a	67.1005	20.8242	Gällivare kommun	SE
+Vassasjön	s	56.2876	15.2802	Ronneby kommun	SE
+Vassasjön	s	57.1459	12.9993	Gunnarp, Falkenbergs kommun	SE
+Vassbolugnet	a	61.4960	14.8034	Hamra, Ljusdals kommun	SE
+Vassbosjön	s	58.2648	11.9944	Forshälla, Uddevalla kommun	SE
+Vassbottebäcken	a	58.9032	12.2432	Steneby, Bengtsfors kommun	SE
+Vassbotten	s	58.1385	11.7260	Stala, Orust kommun	SE
+Vassbotten	s	58.3692	12.2958	Vänersborg, Vänersborgs kommun	SE
+Vassbotten	s	58.4903	11.7294	Foss, Munkedals kommun	SE
+Vassbotten	s	59.8833	12.5167	Värmland	SE
+Vassbytjärnet	s	58.8221	11.3896	Lur, Tanums kommun	SE
+Vassbäcken	a	57.6240	13.3004	Länghem, Tranemo kommun	SE
+Vassbäcken	a	58.9155	15.2417	Lerbäck, Askersunds kommun	SE
+Vassbäcken	a	61.7037	13.7305	Lillhärdal, Härjedalens kommun	SE
+Vassbäcken	a	61.7500	12.1542	Idre, Älvdalens kommun	SE
+Vassbäcken	a	61.8139	13.4748	Lillhärdal, Härjedalens kommun	SE
+Vassbäcken	a	62.0211	17.3880	Gnarp, Nordanstigs kommun	SE
+Vassbäcken	a	62.0439	16.6478	Bjuråker, Hudiksvalls kommun	SE
+Vassbäcken	a	62.1007	13.5659	Linsell, Härjedalens kommun	SE
+Vassbäcken	a	62.2077	17.1947	Njurunda, Sundsvalls kommun	SE
+Vassbäcken	a	62.3381	14.2753	Vemdalen, Härjedalens kommun	SE
+Vassbäcken	a	62.4005	13.9988	Vemdalen, Härjedalens kommun	SE
+Vassbäcken	a	62.5375	14.0754	Klövsjö, Bergs kommun	SE
+Vassbäcken	a	64.4449	21.2549	Lövånger, Skellefteå kommun	SE
+Vassbäcken	a	66.0847	22.2655	Råneå, Luleå kommun	SE
+Vassbäckforsen	a	66.0836	22.2575	Råneå, Luleå kommun	SE
+Vassbäcksdammen	s	57.7480	15.8834	Djursdala, Vimmerby kommun	SE
+Vassbäcksån	a	57.7330	16.6288	Gladhammar, Västerviks kommun	SE
+Vassdals vatten	s	58.1470	11.4800	Morlanda, Orust kommun	SE
+Vassejärvi	s	68.3580	20.7006	Kiruna kommun	SE
+Vasselbäcken	a	61.0001	14.2423	Mora kommun	SE
+Vasselet	a	66.1843	22.3425	Överkalix kommun	SE
+Vasselkrok	a	61.9792	13.4505	Lillhärdal, Härjedalens kommun	SE
+Vasseln	a	60.9274	13.8843	Venjan, Mora kommun	SE
+Vasseln	a	61.2075	14.9926	Orsa kommun	SE
+Vasseln	a	61.2078	14.2866	Våmhus, Mora kommun	SE
+Vasseln	a	62.2559	13.3908	Hede, Härjedalens kommun	SE
+Vasseln	s	60.9202	13.8872	Venjan, Mora kommun	SE
+Vasseln	s	61.2062	14.2999	Våmhus, Mora kommun	SE
+Vasseln	s	62.2507	13.3864	Hede, Härjedalens kommun	SE
+Vasselnäsdammen	s	61.2415	14.2778	Våmhus, Mora kommun	SE
+Vasselsjön	s	59.6480	14.7668	Grythyttan, Hällefors kommun	SE
+Vasselsjön	s	59.8024	14.8431	Hjulsjö, Hällefors kommun	SE
+Vasselsjön	s	60.0452	15.1324	Ludvika kommun	SE
+Vasseltjärn	s	60.1500	14.2000	Dalarna	SE
+Vasseltjärnen	s	60.1485	14.2061	Säfsnäs, Ludvika kommun	SE
+Vasseltjärnen	s	61.0180	16.4345	Ockelbo kommun	SE
+Vasselån	a	61.1500	13.6667	Dalarna	SE
+Vasselån	a	61.2167	14.3000	Dalarna	SE
+Vassen	s	55.6905	13.6663	Öved, Sjöbo kommun	SE
+Vassers kvarnebäck	a	58.9710	11.8271	Dals-Ed kommun	SE
+Vasseröd vatten	s	58.0922	11.5401	Tegneby, Orust kommun	SE
+Vassflotjärnen	s	61.9256	12.5595	Idre, Älvdalens kommun	SE
+Vassgalen	s	60.4934	14.1179	Äppelbo, Vansbro kommun	SE
+Vassgårdasjön	s	59.3435	14.2069	Varnum, Kristinehamns kommun	SE
+Vassgården	s	57.6038	13.2019	Länghem, Tranemo kommun	SE
+Vassgöl	s	57.5875	16.3131	Hjorted, Västerviks kommun	SE
+Vassgöl	s	57.6818	16.2767	Hjorted, Västerviks kommun	SE
+Vassgölen	s	58.0672	15.3452	Malexander, Boxholms kommun	SE
+Vassijoki	a	68.2954	20.6214	Kiruna kommun	SE
+Vassijokk	a	68.4092	18.1748	Norrbotten	SE
+Vassikkaoja	a	66.0015	24.0121	Karl Gustav, Haparanda kommun	SE
+Vassjöbäcken	a	60.0059	15.5871	Söderbärke, Smedjebackens kommun	SE
+Vassjön	s	59.2564	12.2363	Vårvik, Bengtsfors kommun	SE
+Vassjön	s	59.8984	18.0000	Almunge, Uppsala kommun	SE
+Vassjön	s	60.0123	15.5843	Söderbärke, Smedjebackens kommun	SE
+Vassjön	s	60.1833	13.9667	Värmland	SE
+Vassjön	s	60.1870	12.9912	Fryksände, Torsby kommun	SE
+Vassjön	s	60.5330	15.3754	Borlänge kommun	SE
+Vassjöån	a	61.5519	14.7639	Hamra, Ljusdals kommun	SE
+Vassklittbäcken	a	61.1781	14.2335	Älvdalen, Älvdalens kommun	SE
+Vassklittloken	s	61.1676	14.2285	Älvdalen, Älvdalens kommun	SE
+Vasskällbäcken	a	61.5330	14.3102	Mora kommun	SE
+Vasskölbäcken	a	61.7131	12.4147	Idre, Älvdalens kommun	SE
+Vasslabäck	a	60.8968	14.6485	Sollerön, Mora kommun	SE
+Vasslabäcken	a	59.6603	14.9230	Järnboås, Nora kommun	SE
+Vasslan	a	61.0667	13.6667	Dalarna	SE
+Vasslan	a	61.6770	14.3782	Lillhärdal, Härjedalens kommun	SE
+Vasslan	a	62.2067	12.8691	Tännäs, Härjedalens kommun	SE
+Vasslarängsbäcken	a	61.0238	14.6070	Mora kommun	SE
+Vasslasjön	s	59.7091	14.8347	Hjulsjö, Hällefors kommun	SE
+Vasslebäck	a	58.7821	12.0389	Ödskölt, Bengtsfors kommun	SE
+Vasslen	a	61.0533	13.6626	Älvdalen, Älvdalens kommun	SE
+Vasslen	a	61.1253	14.0122	Älvdalen, Älvdalens kommun	SE
+Vasslen	a	61.1489	13.6811	Älvdalen, Älvdalens kommun	SE
+Vasslen	a	61.2596	14.0499	Älvdalen, Älvdalens kommun	SE
+Vasslen	s	61.1183	14.0390	Älvdalen, Älvdalens kommun	SE
+Vasslokbäcken	a	63.7135	13.8653	Offerdal, Krokoms kommun	SE
+Vassloken	s	61.7916	15.5995	Färila, Ljusdals kommun	SE
+Vasslösen	s	59.0242	12.1159	Ärtemark, Bengtsfors kommun	SE
+Vassmyrbäcken	a	61.7158	14.6596	Hamra, Ljusdals kommun	SE
+Vassmyrbäcken	a	62.1963	15.2814	Ytterhogdal, Härjedalens kommun	SE
+Vassmyrtjärnen	s	62.3907	14.8057	Överhogdal, Härjedalens kommun	SE
+Vasstjärn	s	60.0667	15.7833	Västmanland	SE
+Vasstjärnarna	s	60.1710	13.9897	Rämmen, Filipstads kommun	SE
+Vasstjärnarna	s	61.2001	13.6417	Älvdalen, Älvdalens kommun	SE
+Vasstjärnen	s	60.0622	15.7949	Norberg, Norbergs kommun	SE
+Vasstjärnen	s	60.2334	15.4053	Norrbärke, Smedjebackens kommun	SE
+Vasstjärnen	s	60.2796	13.3225	Norra Ny, Torsby kommun	SE
+Vasstjärnen	s	60.4396	15.5637	Torsång, Borlänge kommun	SE
+Vasstjärnen	s	61.1204	15.6264	Rättvik, Rättviks kommun	SE
+Vasstjärnen	s	61.7625	15.0488	Los, Ljusdals kommun	SE
+Vasstjärnen	s	61.8634	17.2088	Rogsta, Hudiksvalls kommun	SE
+Vasstjärnen	s	62.1985	16.1561	Bjuråker, Hudiksvalls kommun	SE
+Vasstjärnen	s	63.4361	19.4836	Nordmaling, Nordmalings kommun	SE
+Vasstjärnet	s	59.6437	12.4178	Älgå, Arvika kommun	SE
+Vassträsket	s	66.0515	21.7306	Råneå, Bodens kommun	SE
+Vassviksbäcken	a	59.5827	12.9573	Brunskog, Arvika kommun	SE
+Vassändaälven	a	58.9130	12.0146	Dals-Ed kommun	SE
+Vássabahtajávri	s	68.0631	18.6422	Kiruna kommun	SE
+Vássajohka	a	68.0291	18.7222	Kiruna kommun	SE
+Vássajávri	s	68.0529	18.6847	Kiruna kommun	SE
+Vássaloamijávri	s	68.0254	18.6477	Kiruna kommun	SE
+Vássačorrojávri	s	68.0504	18.6140	Kiruna kommun	SE
+Vássejohka	a	68.2956	20.6224	Kiruna kommun	SE
+Vássejohka	a	68.4012	18.1785	Kiruna kommun	SE
+Vássejávri	s	68.3585	20.7007	Kiruna kommun	SE
+Vássejávri	s	68.4444	18.2249	Kiruna kommun	SE
+Vássjájávrátja	s	67.2177	17.1651	Jokkmokk, Jokkmokks kommun	SE
+Vássjájåhkå	a	67.2027	17.1255	Jokkmokk, Jokkmokks kommun	SE
+Vásstenjávrre	s	67.4739	16.5590	Jokkmokk, Jokkmokks kommun	SE
+Vässelflon	a	60.7892	12.7471	Dalby, Torsby kommun	SE
+Vässibäcken	a	60.5729	12.5678	Södra Finnskoga, Torsby kommun	SE
+Vässinjärvi	s	61.4932	14.6555	Orsa kommun	SE
+Vässjevattnet	s	58.5752	11.5397	Svarteborg, Munkedals kommun	SE
+Vässjön	s	58.1157	14.7546	Stora Åby, Ödeshögs kommun	SE
+Vässlarpssjön	s	56.3500	14.2500	Skåne	SE
+Vässlebäcken	a	60.7491	12.6334	Södra Finnskoga, Torsby kommun	SE
+Vässledasjön	s	57.7484	14.7974	Flisby, Nässjö kommun	SE
+Vässlefjorden	s	59.5774	12.0452	Karlanda, Årjängs kommun	SE
+Vässletjärnen	s	59.3807	11.7970	Västra Fågelvik, Årjängs kommun	SE
+Vässletjärnen	s	59.5931	11.9272	Östervallskog, Årjängs kommun	SE
+Vässletjärnen	s	59.6771	11.9550	Östervallskog, Årjängs kommun	SE
+Vässmans tjärn	s	60.5247	14.6057	Floda, Gagnefs kommun	SE
+Vässtjärn	s	60.5667	15.0833	Dalarna	SE
+Vässtjärnen	s	59.3845	13.0121	Grums kommun	SE
+Våsseltjärnbäcken	a	60.4772	14.7415	Floda, Gagnefs kommun	SE
+Våsseltjärnen	s	60.4817	14.7288	Floda, Gagnefs kommun	SE
+Våssjön	s	62.1500	15.4833	Gävleborg	SE
+Övre Vassbotten	s	59.8950	12.4884	Gunnarskog, Arvika kommun	SE
+Lac de Vassivière	s	45.8146	1.8522	New Aquitaine	FR
+Nedre Vassdalsvatnet	s	62.2328	7.3219	Fjord, Møre og Romsdal	NO
+Nedre Vasskardvatnet	s	68.7381	18.7459	Bardu, Troms fylke	NO
+Vassaunbekken	a	64.0411	11.4105	Steinkjer, Trøndelag fylke	NO
+Vassaunvatnet	s	64.0562	11.4680	Steinkjer, Trøndelag fylke	NO
+Vassausa	s	59.5671	8.3067	Tokke, Telemark fylke	NO
+Vassbakkelva	a	62.2934	6.2561	Ørsta, Møre og Romsdal	NO
+Vassbakkevatnet	s	61.9963	5.8419	Volda, Møre og Romsdal	NO
+Vassbakkevatnet	s	62.2904	6.2653	Ørsta, Møre og Romsdal	NO
+Vassbakkgrovi	a	61.4802	7.6494	Luster, Vestland fylke	NO
+Vassbakkilen	s	59.5785	8.3700	Seljord, Telemark fylke	NO
+Vassbakktjørnene	s	58.9341	5.8631	Sandnes, Rogaland fylke	NO
+Vassbekken	a	59.5373	8.6332	Seljord, Telemark fylke	NO
+Vassbekken	a	60.9124	10.5112	Gjøvik, Innlandet fylke	NO
+Vassbekken	a	61.0253	11.7195	Elverum, Innlandet fylke	NO
+Vassbekken	a	61.2646	11.1544	Stor-Elvdal, Innlandet fylke	NO
+Vassbekken	a	61.3799	11.9328	Trysil, Innlandet fylke	NO
+Vassbekken	a	61.5133	12.5620	Trysil, Innlandet fylke	NO
+Vassbekken	a	61.6043	11.7534	Rendalen, Innlandet fylke	NO
+Vassbekken	a	61.7592	11.4804	Rendalen, Innlandet fylke	NO
+Vassbekken	a	61.8688	9.6179	Sel, Innlandet fylke	NO
+Vassbekken	a	61.9601	9.6987	Dovre, Innlandet fylke	NO
+Vassbekken	a	62.0811	12.1723	Engerdal, Innlandet fylke	NO
+Vassbekken	a	62.1579	11.3151	Rendalen, Innlandet fylke	NO
+Vassbekken	a	62.5164	11.4921	Røros, Trøndelag fylke	NO
+Vassbekken	a	62.7318	11.7941	Røros, Trøndelag fylke	NO
+Vassbekken	a	62.7396	10.6650	Midtre Gauldal, Trøndelag fylke	NO
+Vassbekken	a	62.8235	10.8752	Midtre Gauldal, Trøndelag fylke	NO
+Vassbekken	a	62.8995	10.4598	Midtre Gauldal, Trøndelag fylke	NO
+Vassbekken	a	63.6254	9.6969	Orkland, Trøndelag fylke	NO
+Vassbekken	a	64.3720	11.2436	Namsos, Trøndelag fylke	NO
+Vassbekken	a	65.0635	11.9687	Nærøysund, Trøndelag fylke	NO
+Vassbekken	a	66.2423	13.9972	Rana, Nordland fylke	NO
+Vassbekken	a	66.3224	14.0592	Rana, Nordland fylke	NO
+Vassbekken	a	68.6979	15.5754	Sortland, Nordland fylke	NO
+Vassbekken	a	68.8618	18.0972	Bardu, Troms fylke	NO
+Vassbekken	a	68.9201	19.5174	Målselv, Troms fylke	NO
+Vassbekken	a	69.0419	18.0090	Sørreisa, Troms fylke	NO
+Vassbekken	a	69.1236	19.0816	Balsfjord, Troms fylke	NO
+Vassbekken	a	69.2284	18.2707	Målselv, Troms fylke	NO
+Vassbekken	a	69.2930	17.7824	Senja, Troms fylke	NO
+Vassbekktjernet	s	61.3840	11.9464	Trysil, Innlandet fylke	NO
+Vassbekktjønna	s	62.8269	10.8827	Midtre Gauldal, Trøndelag fylke	NO
+Vassbekktjørnan	s	62.8160	11.8411	Røros, Trøndelag fylke	NO
+Vassbogelva	a	65.5528	12.5216	Brønnøy, Nordland fylke	NO
+Vassbotn	s	69.7000	19.8667	Lyngen, Troms fylke	NO
+Vassbotnbekken	a	58.7438	8.2042	Åmli, Agder fylke	NO
+Vassbotnbekken	a	63.1746	8.4413	Aure, Møre og Romsdal	NO
+Vassbotnelv	a	67.8281	15.2599	Steigen, Nordland fylke	NO
+Vassbotnelva	a	61.1758	6.1509	Sogndal, Vestland fylke	NO
+Vassbotnelva	a	66.7925	13.6296	Meløy, Nordland fylke	NO
+Vassbotnelva	a	67.8070	15.1938	Steigen, Nordland fylke	NO
+Vassbotnelva	a	68.4808	16.6638	Evenes, Nordland fylke	NO
+Vassbotnelva	a	70.0333	22.9667	Alta, Finnmark fylke	NO
+Vassbotnelva	a	70.5361	29.9949	Båtsfjord, Finnmark fylke	NO
+Vassbotnen	s	59.3479	6.3592	Hjelmeland, Rogaland fylke	NO
+Vassbotnen	s	60.6141	5.6473	Osterøy, Vestland fylke	NO
+Vassbotnevatnet	s	61.5092	5.6241	Sunnfjord, Vestland fylke	NO
+Vassbotnevatnet	s	61.6529	5.1184	Kinn, Vestland fylke	NO
+Vassbotntjønn	s	58.3111	8.2321	Birkenes, Agder fylke	NO
+Vassbotntjønn	s	59.6686	9.2708	Notodden, Telemark fylke	NO
+Vassbotnvannet	s	59.0661	9.9182	Larvik, Vestfold fylke	NO
+Vassbotnvatnet	s	59.2533	6.4423	Hjelmeland, Rogaland fylke	NO
+Vassbotnvatnet	s	59.4388	6.3740	Suldal, Rogaland fylke	NO
+Vassbotnvatnet	s	60.9467	6.8178	Aurland, Vestland fylke	NO
+Vassbotnvatnet	s	63.3150	9.3146	Heim, Trøndelag fylke	NO
+Vassbotnvatnet	s	64.5152	11.0552	Namsos, Trøndelag fylke	NO
+Vassbotnvatnet	s	65.4071	12.2457	Brønnøy, Nordland fylke	NO
+Vassbotnvatnet	s	66.9802	15.4275	Saltdal, Nordland fylke	NO
+Vassbotnvatnet	s	68.4788	16.0612	Lødingen, Nordland fylke	NO
+Vassbottelva	a	69.9718	19.3448	Karlsøy, Troms fylke	NO
+Vassbottjørn	s	58.4064	6.2407	Sokndal, Rogaland fylke	NO
+Vassbottnevatnet	s	61.6092	5.4374	Kinn, Vestland fylke	NO
+Vassbottnvatnet	s	58.9350	6.1788	Sandnes, Rogaland fylke	NO
+Vassbottvatnet	s	59.3030	6.6251	Hjelmeland, Rogaland fylke	NO
+Vassbrekkevatnet	s	59.3940	5.3418	Haugesund, Rogaland fylke	NO
+Vassbrekktjønna	s	58.6204	8.4582	Froland, Agder fylke	NO
+Vassbrokktjønn	s	58.3814	7.7024	Vennesla, Agder fylke	NO
+Vassbrunelva	a	69.2871	18.4731	Målselv, Troms fylke	NO
+Vassbråa	s	60.3784	10.7170	Gran, Innlandet fylke	NO
+Vassbua	s	59.5152	9.1926	Notodden, Telemark fylke	NO
+Vassbugvatnet	s	65.5488	12.5334	Brønnøy, Nordland fylke	NO
+Vassbukta	s	63.7020	8.5312	Frøya, Trøndelag fylke	NO
+Vassbygdevatnet	s	60.8667	7.2756	Aurland, Vestland fylke	NO
+Vassbåvatnet	s	58.5976	6.1725	Bjerkreim, Rogaland fylke	NO
+Vassbøvatnet	s	61.7464	6.2760	Gloppen, Vestland fylke	NO
+Vassdalelva	a	62.2627	6.1754	Ørsta, Møre og Romsdal	NO
+Vassdalsbekken	a	61.3430	12.1428	Trysil, Innlandet fylke	NO
+Vassdalsbekken	a	63.1135	8.8257	Surnadal, Møre og Romsdal	NO
+Vassdalsbekken	a	63.1975	8.0932	Aure, Møre og Romsdal	NO
+Vassdalsbekken	a	63.2107	10.8195	Selbu, Trøndelag fylke	NO
+Vassdalsbekken	a	63.6235	9.8631	Indre Fosen, Trøndelag fylke	NO
+Vassdalsbekken	a	63.7640	12.3398	Verdal, Trøndelag fylke	NO
+Vassdalsbekken	a	65.3740	12.3298	Sømna, Nordland fylke	NO
+Vassdalselva	a	64.5288	11.6114	Namsos, Trøndelag fylke	NO
+Vassdalselva	a	68.0065	15.8086	Hamarøy, Nordland fylke	NO
+Vassdalselva	a	69.8490	20.1491	Lyngen, Troms fylke	NO
+Vassdalselvi	a	59.3741	6.9595	Bykle, Agder fylke	NO
+Vassdalstjenna	s	63.2071	10.8853	Selbu, Trøndelag fylke	NO
+Vassdalstjønn	s	59.7624	7.1669	Vinje, Telemark fylke	NO
+Vassdalstjønna	s	63.1964	8.0738	Aure, Møre og Romsdal	NO
+Vassdalstjønna,s	s	63.7323	12.2939	Verdal, Trøndelag fylke	NO
+Vassdalstjørna	s	59.3606	6.4688	Hjelmeland, Rogaland fylke	NO
+Vassdalstjørna	s	59.6795	5.5047	Sveio, Vestland fylke	NO
+Vassdalstjørna	s	63.2988	10.9540	Selbu, Trøndelag fylke	NO
+Vassdalstjørna	s	63.7662	12.3970	Verdal, Trøndelag fylke	NO
+Vassdalstjørni	s	60.5184	5.6425	Osterøy, Vestland fylke	NO
+Vassdalsvatn	s	61.5497	5.8158	Sunnfjord, Vestland fylke	NO
+Vassdalsvatna	s	63.0537	8.3474	Heim, Trøndelag fylke	NO
+Vassdalsvatnet	s	59.9086	7.3448	Vinje, Telemark fylke	NO
+Vassdalsvatnet	s	59.9876	7.1730	Ullensvang, Vestland fylke	NO
+Vassdalsvatnet	s	60.2667	6.3952	Ullensvang, Vestland fylke	NO
+Vassdalsvatnet	s	60.3895	6.7908	Ullensvang, Vestland fylke	NO
+Vassdalsvatnet	s	60.8059	6.9813	Aurland, Vestland fylke	NO
+Vassdalsvatnet	s	61.0367	5.6504	Høyanger, Vestland fylke	NO
+Vassdalsvatnet	s	61.0923	6.1398	Høyanger, Vestland fylke	NO
+Vassdalsvatnet	s	61.2400	6.0396	Høyanger, Vestland fylke	NO
+Vassdalsvatnet	s	61.3156	6.4790	Sogndal, Vestland fylke	NO
+Vassdalsvatnet	s	61.5501	7.2514	Luster, Vestland fylke	NO
+Vassdalsvatnet	s	61.8041	4.8336	Bremanger, Vestland fylke	NO
+Vassdalsvatnet	s	62.0049	6.3368	Volda, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.0120	6.1696	Volda, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.0239	5.6757	Vanylven, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.0597	5.3913	Stad, Vestland fylke	NO
+Vassdalsvatnet	s	62.0906	5.2750	Stad, Vestland fylke	NO
+Vassdalsvatnet	s	62.2523	6.1700	Ørsta, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.3060	7.1985	Fjord, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.8626	9.0399	Surnadal, Møre og Romsdal	NO
+Vassdalsvatnet	s	62.9840	7.5056	Averøy, Møre og Romsdal	NO
+Vassdalsvatnet	s	63.1002	8.8228	Surnadal, Møre og Romsdal	NO
+Vassdalsvatnet	s	66.7983	13.6184	Meløy, Nordland fylke	NO
+Vassdalsvatnet	s	67.6956	14.8420	Steigen, Nordland fylke	NO
+Vassdalsvatnet	s	67.9359	15.0739	Steigen, Nordland fylke	NO
+Vassdalsvatnet	s	67.9767	15.2130	Steigen, Nordland fylke	NO
+Vassdalsvatnet	s	68.3105	16.4680	Narvik, Nordland fylke	NO
+Vassdalsvatnet	s	68.6831	15.1366	Sortland, Nordland fylke	NO
+Vassdalsvatnet	s	70.0949	18.8831	Karlsøy, Troms fylke	NO
+Vassdalsvatnet	s	70.1057	18.7116	Karlsøy, Troms fylke	NO
+Vassdalsvatnet	s	70.2222	22.3873	Loppa, Finnmark fylke	NO
+Vassdalsvatnet,ne	s	66.6636	13.3125	Rødøy, Nordland fylke	NO
+Vassdalsvatnet,nedre	s	60.3689	6.5720	Ullensvang, Vestland fylke	NO
+Vassdalsvatnet,øvre	s	60.3620	6.5713	Ullensvang, Vestland fylke	NO
+Vassdalsvatni	s	59.9157	7.3263	Vinje, Telemark fylke	NO
+Vassdalsvatni	s	60.0711	7.0805	Ullensvang, Vestland fylke	NO
+Vassdalsvatni	s	60.3436	6.9927	Ullensvang, Vestland fylke	NO
+Vassdalsvotni	s	61.0105	6.6929	Vik, Vestland fylke	NO
+Vassdaltjørna	s	63.2082	11.2407	Selbu, Trøndelag fylke	NO
+Vassdalvatnet	s	60.3721	5.3978	Bergen, Vestland fylke	NO
+Vassdalvatnet	s	68.6645	17.0901	Tjeldsund, Troms fylke	NO
+Vassdiket	a	62.4403	21.3384	Sydösterbotten, Österbotten	FI
+Vassdiket	a	63.1165	22.2402	Vaasa, Österbotten	FI
+Vassdya	s	63.3912	8.1934	Smøla, Møre og Romsdal	NO
+Vassdølin	s	64.2428	10.8801	Osen, Trøndelag fylke	NO
+Vasseidevatnet	s	60.1093	5.2317	Austevoll, Vestland fylke	NO
+Vasseidvatnet	s	62.3705	5.6238	Herøy, Møre og Romsdal	NO
+Vassejavri	s	68.9187	24.1379	Kautokeino, Finnmark fylke	NO
+Vasselavatnet	s	61.1298	7.6429	Årdal, Vestland fylke	NO
+Vasselavatni	s	61.1044	7.6572	Lærdal, Vestland fylke	NO
+Vasselbekken	a	63.4007	10.6250	Malvik, Trøndelag fylke	NO
+Vasseleenlampi	s	65.5664	29.8058	Koillismaa, Norra Österbotten	FI
+Vasselinlampi	s	61.7457	29.9226	Imatra, Södra Karelen	FI
+Vasselva	a	60.9191	10.4939	Gjøvik, Innlandet fylke	NO
+Vasselva	a	65.3893	13.3644	Nordland fylke	NO
+Vasselva	a	67.0727	13.8531	Gildeskål, Nordland fylke	NO
+Vasselva	a	68.5079	16.8709	Evenes, Nordland fylke	NO
+Vasselva	a	68.7974	15.2683	Sortland, Nordland fylke	NO
+Vasselva	a	69.0642	17.1143	Senja, Troms fylke	NO
+Vasselva	a	69.0773	19.6499	Balsfjord, Troms fylke	NO
+Vasselva	a	69.2852	17.7019	Senja, Troms fylke	NO
+Vasselva	a	69.6486	19.0332	Tromsø, Troms fylke	NO
+Vasselva	a	69.6553	18.5026	Tromsø, Troms fylke	NO
+Vasselva	a	69.8975	19.4381	Karlsøy, Troms fylke	NO
+Vasselva	a	69.9869	19.1374	Karlsøy, Troms fylke	NO
+Vasselvotni	s	60.8620	7.4916	Aurland, Vestland fylke	NO
+Vassendbekken	a	59.4066	5.4473	Tysvær, Rogaland fylke	NO
+Vassendelva	a	66.1167	13.2500	Nordland fylke	NO
+Vassenden	s	59.6029	9.3468	Notodden, Telemark fylke	NO
+Vassenden	s	60.3469	5.2120	Bergen, Vestland fylke	NO
+Vassendvatnet	s	58.3167	6.7456	Flekkefjord, Agder fylke	NO
+Vassendvatnet	s	58.6704	7.7004	Evje og Hornnes, Agder fylke	NO
+Vassendvatnet	s	59.6543	8.7573	Hjartdal, Telemark fylke	NO
+Vassendvatnet	s	60.3008	6.3695	Ullensvang, Vestland fylke	NO
+Vassengelva	a	65.5071	12.2567	Brønnøy, Nordland fylke	NO
+Vassengtjønna	s	65.8992	12.9061	Vefsn, Nordland fylke	NO
+Vassentjønni	s	59.4391	7.7393	Tokke, Telemark fylke	NO
+Vasset	s	60.5159	6.1374	Kvam, Vestland fylke	NO
+Vassetelva	a	62.4355	6.2027	Sula, Møre og Romsdal	NO
+Vassetelvi	a	60.9612	6.8516	Aurland, Vestland fylke	NO
+Vassetevatnet	s	61.5553	5.4921	Kinn, Vestland fylke	NO
+Vassetvatnet	s	60.7977	7.0245	Aurland, Vestland fylke	NO
+Vassetvatnet	s	60.9677	6.8660	Aurland, Vestland fylke	NO
+Vassetvatnet	s	61.0427	7.8859	Lærdal, Vestland fylke	NO
+Vassetvatnet	s	62.4341	6.2093	Sula, Møre og Romsdal	NO
+Vassfarsæterputten	s	60.5659	9.4819	Sør-Aurdal, Innlandet fylke	NO
+Vassfedle	s	58.9481	7.1154	Sirdal, Agder fylke	NO
+Vassfellet	s	58.9952	6.8089	Sirdal, Agder fylke	NO
+Vassfelltjørnene	s	58.9869	6.7920	Sirdal, Agder fylke	NO
+Vassfjellvatnet	s	65.0768	11.8541	Leka, Trøndelag fylke	NO
+Vassfjord	s	60.6899	8.3987	Ål, Buskerud	NO
+Vassflobekken	a	59.7367	10.7835	Ås, Akershus fylke	NO
+Vassflobekken	a	62.2768	11.4655	Tolga, Innlandet fylke	NO
+Vassflobekken	a	63.0061	11.0321	Holtålen, Trøndelag fylke	NO
+Vassfloen	s	62.9089	11.1409	Holtålen, Trøndelag fylke	NO
+Vassflågtjørna	s	66.2965	13.8621	Rana, Nordland fylke	NO
+Vassgrovi	a	61.1882	6.2273	Sogndal, Vestland fylke	NO
+Vassgårdvatnet	s	62.8875	7.4364	Hustadvika, Møre og Romsdal	NO
+Vassgåstjønna	s	63.2029	8.7348	Aure, Møre og Romsdal	NO
+Vasshalsen	a	63.1366	8.7147	Heim, Trøndelag fylke	NO
+Vasshaugelva	a	67.7198	15.8799	Sørfold, Nordland fylke	NO
+Vasshaugtjønna	s	63.7445	11.6582	Verdal, Trøndelag fylke	NO
+Vasshaugtjørna	s	61.0929	5.3932	Hyllestad, Vestland fylke	NO
+Vasshaugvatnet	s	68.5315	14.7359	Hadsel, Nordland fylke	NO
+Vasshella	s	59.7784	10.0698	Drammen, Buskerud	NO
+Vasshellertjørnane	s	60.7114	7.5880	Hol, Buskerud	NO
+Vasshola	s	62.1412	5.8643	Volda, Møre og Romsdal	NO
+Vassholane	a	62.5850	6.8553	Vestnes, Møre og Romsdal	NO
+Vassholeelva	a	62.1587	5.7133	Vanylven, Møre og Romsdal	NO
+Vasshovudbekken	a	65.6889	14.3397	Hattfjelldal, Nordland fylke	NO
+Vasshovudelva	a	68.9485	17.7334	Salangen, Troms fylke	NO
+Vasshovudet	s	65.7431	13.8731	Hattfjelldal, Nordland fylke	NO
+Vasshusbekken	a	59.1537	8.8804	Drangedal, Telemark fylke	NO
+Vasshusstebekken	a	59.0258	8.7563	Drangedal, Telemark fylke	NO
+Vasshusvatnet	s	58.8035	5.6153	Klepp, Rogaland fylke	NO
+Vasshytt-tjern	s	59.6986	11.0861	Indre Østfold, Østfold fylke	NO
+Vasshølet	s	66.3234	14.5852	Rana, Nordland fylke	NO
+Vasshøvet	s	65.8001	14.3442	Hattfjelldal, Nordland fylke	NO
+Vassinjoki	a	61.3400	23.4531	Tampere, Birkaland	FI
+Vassjøtjernet	s	60.2936	10.4932	Lunner, Akershus fylke	NO
+Vasskaldelva	a	67.1187	15.4716	Saltdal, Nordland fylke	NO
+Vasskarbekken	a	65.3119	12.2261	Sømna, Nordland fylke	NO
+Vasskardbekken	a	63.1833	9.2242	Rindal, Trøndelag fylke	NO
+Vasskardelva	a	68.8928	17.2169	Ibestad, Troms fylke	NO
+Vasskardvatnet	s	68.2043	13.5106	Vestvågøy, Nordland fylke	NO
+Vasskardvatnet,øvre	s	68.6970	18.8700	Bardu, Troms fylke	NO
+Vasskarvatna	s	61.7575	5.3965	Bremanger, Vestland fylke	NO
+Vasskarvatnet	s	61.6023	6.3895	Sunnfjord, Vestland fylke	NO
+Vasskarvatnet	s	68.8934	17.2766	Ibestad, Troms fylke	NO
+Vasskarvatnet	s	69.1365	18.0233	Sørreisa, Troms fylke	NO
+Vasskjosen	s	69.2702	19.2215	Balsfjord, Troms fylke	NO
+Vassknuttjødnen	s	58.3778	7.1580	Hægebostad, Agder fylke	NO
+Vasskogbekken	a	70.0225	23.5206	Alta, Finnmark fylke	NO
+Vasskogelva	a	69.1284	17.2559	Senja, Troms fylke	NO
+Vasskollvatnet	s	67.5883	15.7867	Sørfold, Nordland fylke	NO
+Vasskoppelva	a	62.2355	6.0869	Ørsta, Møre og Romsdal	NO
+Vasskoppevatnet	s	62.2350	6.1027	Ørsta, Møre og Romsdal	NO
+Vasskredelva	a	69.2226	19.7879	Balsfjord, Troms fylke	NO
+Vasskridu	a	61.8610	8.3096	Skjåk, Innlandet fylke	NO
+Vasskrokvatnet	s	68.1356	13.3164	Flakstad, Nordland fylke	NO
+Vasskrunvatnet	s	68.4191	15.3248	Lødingen, Nordland fylke	NO
+Vasskrunvatnet	s	68.4428	15.4302	Lødingen, Nordland fylke	NO
+Vasskråvatnet	s	69.5088	17.7629	Senja, Troms fylke	NO
+Vasslandstjørn	s	58.4851	7.6031	Evje og Hornnes, Agder fylke	NO
+Vasslandstjørnin	s	58.6353	7.5924	Evje og Hornnes, Agder fylke	NO
+Vasslandsvannet	s	58.1300	7.3890	Lindesnes, Agder fylke	NO
+Vasslandsvatnet	s	58.2046	7.3956	Lindesnes, Agder fylke	NO
+Vasslandsvatnet	s	58.4240	7.3177	Hægebostad, Agder fylke	NO
+Vasslandsvatnet	s	59.1727	7.6049	Valle, Agder fylke	NO
+Vasslausbekken	a	69.2109	18.2805	Sørreisa, Troms fylke	NO
+Vasslaustjønn	s	59.7514	7.6963	Vinje, Telemark fylke	NO
+Vasslaustjørn	s	59.6452	7.8308	Vinje, Telemark fylke	NO
+Vassleia	s	58.9620	6.4527	Sandnes, Rogaland fylke	NO
+Vasslibekken	a	60.2318	5.3050	Bergen, Vestland fylke	NO
+Vasslibekken	a	60.3133	6.4207	Ullensvang, Vestland fylke	NO
+Vasslibekken	a	63.2280	9.6567	Orkland, Trøndelag fylke	NO
+Vasslibekken	a	63.5155	9.7182	Orkland, Trøndelag fylke	NO
+Vasslibekken	a	69.0267	18.4409	Bardu, Troms fylke	NO
+Vasslibekken	s	63.3967	9.2869	Orkland, Trøndelag fylke	NO
+Vasslidvatnet	s	61.9740	6.0317	Volda, Møre og Romsdal	NO
+Vasslielva	a	68.2034	15.9681	Hamarøy, Nordland fylke	NO
+Vassligrova	a	61.5693	5.9054	Sunnfjord, Vestland fylke	NO
+Vasslitjørna	s	61.1183	5.5129	Høyanger, Vestland fylke	NO
+Vasslitjørna	s	61.9693	6.0242	Volda, Møre og Romsdal	NO
+Vasslitjørna	s	64.7636	11.6945	Nærøysund, Trøndelag fylke	NO
+Vasslivatn	s	60.8109	9.8916	Nordre Land, Innlandet fylke	NO
+Vasslivatn	s	61.8098	5.5654	Bremanger, Vestland fylke	NO
+Vasslivatna	s	63.3627	8.8181	Aure, Møre og Romsdal	NO
+Vasslivatna	s	63.4058	9.8889	Orkland, Trøndelag fylke	NO
+Vasslivatnet	s	59.1536	6.2482	Hjelmeland, Rogaland fylke	NO
+Vasslivatnet	s	59.6150	5.5926	Vindafjord, Rogaland fylke	NO
+Vasslivatnet	s	59.6277	6.6647	Suldal, Rogaland fylke	NO
+Vasslivatnet	s	59.6805	5.4521	Sveio, Vestland fylke	NO
+Vasslivatnet	s	60.3198	7.0650	Ullensvang, Vestland fylke	NO
+Vasslivatnet	s	60.4341	6.9899	Eidfjord, Vestland fylke	NO
+Vasslivatnet	s	61.4613	5.2726	Askvoll, Vestland fylke	NO
+Vasslivatnet	s	61.5546	5.9242	Sunnfjord, Vestland fylke	NO
+Vasslivatnet	s	61.6820	5.9974	Gloppen, Vestland fylke	NO
+Vasslivatnet	s	62.7282	7.9752	Molde, Møre og Romsdal	NO
+Vasslivatnet	s	62.8031	7.4229	Molde, Møre og Romsdal	NO
+Vasslivatnet	s	63.2115	9.2796	Heim, Trøndelag fylke	NO
+Vasslivatnet	s	63.2201	9.6453	Orkland, Trøndelag fylke	NO
+Vasslivatnet	s	63.2889	8.5926	Aure, Møre og Romsdal	NO
+Vasslivatnet	s	64.0707	11.1610	Steinkjer, Trøndelag fylke	NO
+Vasslivatnet	s	64.9969	11.7092	Nærøysund, Trøndelag fylke	NO
+Vasslivatnet	s	65.2868	12.8247	Brønnøy, Nordland fylke	NO
+Vasslivatnet	s	65.6999	12.6622	Vevelstad, Nordland fylke	NO
+Vasslivatnet	s	68.2026	15.9692	Hamarøy, Nordland fylke	NO
+Vasslivatnet	s	69.0241	18.4342	Bardu, Troms fylke	NO
+Vasslivatnet	s	69.1716	19.2527	Balsfjord, Troms fylke	NO
+Vasslivatnet	s	70.1676	19.9926	Karlsøy, Troms fylke	NO
+Vassmodalselva	a	69.1026	17.0723	Senja, Troms fylke	NO
+Vassmusbekken	a	63.4657	11.8916	Meråker, Trøndelag fylke	NO
+Vassmuselva	a	67.2004	14.9373	Bodø, Nordland fylke	NO
+Vassmyrbekken	a	59.8904	10.3997	Bærum, Akershus fylke	NO
+Vassmyrbekken	a	62.8384	10.4565	Midtre Gauldal, Trøndelag fylke	NO
+Vassmyrbekken	a	65.5682	14.3679	Hattfjelldal, Nordland fylke	NO
+Vassmyrbekkjen	a	66.0751	12.8043	Leirfjord, Nordland fylke	NO
+Vassmyrputten	s	59.9015	10.4003	Bærum, Akershus fylke	NO
+Vassmyrtjønna	s	66.0351	12.9715	Leirfjord, Nordland fylke	NO
+Vassneselva	a	70.0178	21.8993	Kvænangen, Troms fylke	NO
+Vassnestjørna	s	59.6086	5.4175	Sveio, Vestland fylke	NO
+Vassnesvatnet	s	60.0367	5.2224	Austevoll, Vestland fylke	NO
+Vassnesvatnet	s	68.4162	15.1262	Hadsel, Nordland fylke	NO
+Vassosbekken	a	67.0281	14.6069	Beiarn, Nordland fylke	NO
+Vassoselva	a	61.2585	6.1839	Høyanger, Vestland fylke	NO
+Vassosvatnet	s	61.0130	6.8046	Vik, Vestland fylke	NO
+Vassosvatnet	s	62.7808	8.8362	Surnadal, Møre og Romsdal	NO
+Vassosvatnet	s	68.3838	15.2735	Lødingen, Nordland fylke	NO
+Vasspestvatnet	s	62.0433	5.7540	Vanylven, Møre og Romsdal	NO
+Vasspollane	s	61.3197	8.1087	Årdal, Vestland fylke	NO
+Vasspollane,yt	s	61.3234	8.0571	Årdal, Vestland fylke	NO
+Vasspollen	s	59.7741	5.3996	Stord, Vestland fylke	NO
+Vassrauvtjørna	s	59.1853	6.7359	Hjelmeland, Rogaland fylke	NO
+Vassrauvvatnet	s	59.1889	6.7272	Hjelmeland, Rogaland fylke	NO
+Vassråbekken	a	63.1501	9.1166	Heim, Trøndelag fylke	NO
+Vassstølstjørna	s	58.3447	6.4725	Sokndal, Rogaland fylke	NO
+Vasstaket	a	61.3383	6.5667	Sogndal, Vestland fylke	NO
+Vasstasjonsbekken	a	61.7750	10.8506	Rendalen, Innlandet fylke	NO
+Vassteinbekken	a	60.7810	9.5819	Sør-Aurdal, Innlandet fylke	NO
+Vasstjern	s	59.2101	11.3900	Halden, Østfold fylke	NO
+Vasstjern	s	59.6868	11.6121	Aurskog-Høland, Akershus fylke	NO
+Vasstjødn	s	59.0211	6.8038	Sirdal, Agder fylke	NO
+Vasstjønna	s	62.9047	7.3125	Hustadvika, Møre og Romsdal	NO
+Vasstjørn	s	59.6646	9.1444	Notodden, Telemark fylke	NO
+Vasstjørn	s	62.7811	10.3007	Midtre Gauldal, Trøndelag fylke	NO
+Vasstjørna	s	66.3792	13.1855	Lurøy, Nordland fylke	NO
+Vasstjørnan	s	68.1510	17.3542	Narvik, Nordland fylke	NO
+Vasstjørnbekken	a	62.8152	11.8357	Røros, Trøndelag fylke	NO
+Vasstjørni	s	59.0103	6.7128	Sandnes, Rogaland fylke	NO
+Vasstjørni,midtre	s	59.9486	7.8457	Vinje, Telemark fylke	NO
+Vasstjørni,s	s	59.9448	7.8507	Vinje, Telemark fylke	NO
+Vasstverra	a	61.8249	7.5173	Skjåk, Innlandet fylke	NO
+Vasstverratjørnin	s	61.8352	7.5050	Skjåk, Innlandet fylke	NO
+Vasstølbekken	a	60.3205	8.7264	Nore og Uvdal, Buskerud	NO
+Vasstølstjørna	s	59.5151	6.4249	Suldal, Rogaland fylke	NO
+Vasstølsvatnet	s	59.5297	6.5469	Suldal, Rogaland fylke	NO
+Vasstølsvatnet	s	59.6689	5.8306	Etne, Vestland fylke	NO
+Vasstølsvatnet	s	59.7020	6.8485	Suldal, Rogaland fylke	NO
+Vasstølsvatnet	s	59.8032	5.8872	Kvinnherad, Vestland fylke	NO
+Vasstøltjørna	s	60.0214	5.6668	Tysnes, Vestland fylke	NO
+Vasstølvatnet	s	59.1790	6.3022	Hjelmeland, Rogaland fylke	NO
+Vasstølvatnet	s	59.2809	6.4821	Hjelmeland, Rogaland fylke	NO
+Vasstølvatnet	s	59.3946	5.9729	Suldal, Rogaland fylke	NO
+Vasstølvatnet	s	59.4966	6.0578	Vindafjord, Rogaland fylke	NO
+Vasstølvatnet	s	59.6249	6.7236	Suldal, Rogaland fylke	NO
+Vasstølvatnet	s	60.3049	8.7380	Nore og Uvdal, Buskerud	NO
+Vasstølåna	a	59.4464	6.3484	Suldal, Rogaland fylke	NO
+Vasstøtjønn	s	58.6428	7.4780	Åseral, Agder fylke	NO
+Vasstøvatnet	s	58.7911	9.0997	Risør, Agder fylke	NO
+Vasstøylvatnet	s	62.1512	6.4775	Ørsta, Møre og Romsdal	NO
+Vassvatnet	s	58.1421	8.1471	Kristiansand, Agder fylke	NO
+Vassvatnet	s	58.5336	7.9827	Birkenes, Agder fylke	NO
+Vassvatnet	s	58.6600	8.0674	Froland, Agder fylke	NO
+Vassvatnet	s	66.3921	13.1721	Lurøy, Nordland fylke	NO
+Vassvegelva	a	68.3620	15.2392	Lødingen, Nordland fylke	NO
+Vassvegtjønne	s	61.8204	8.6100	Lom, Innlandet fylke	NO
+Vassvenda	a	61.9734	7.5198	Skjåk, Innlandet fylke	NO
+Vassvendevatnet	s	61.6263	6.2592	Sunnfjord, Vestland fylke	NO
+Vassvendtjørnin	s	61.9832	7.4926	Skjåk, Innlandet fylke	NO
+Vassvikelva	a	66.4554	13.3259	Rødøy, Nordland fylke	NO
+Vassvikevatnet	s	59.9117	6.5295	Ullensvang, Vestland fylke	NO
+Vassviktjønna	s	62.3202	12.0896	Engerdal, Innlandet fylke	NO
+Vassviktjønna	s	64.9304	10.9852	Nærøysund, Trøndelag fylke	NO
+Vassviktjørna	s	60.7614	4.7093	Fedje, Vestland fylke	NO
+Vassvikvatnet	s	67.9207	15.5179	Steigen, Nordland fylke	NO
+Vassvikvatnet	s	68.0657	13.3818	Flakstad, Nordland fylke	NO
+Vassvikvatnet	s	68.6259	15.9121	Kvæfjord, Troms fylke	NO
+Vassvikvatnet	s	69.1249	17.2661	Senja, Troms fylke	NO
+Vassvikvatnet	s	70.8374	23.3357	Hammerfest, Finnmark fylke	NO
+Vassvollagrovi	a	61.4146	7.3399	Luster, Vestland fylke	NO
+Vassvollbekken	a	63.2828	9.0819	Heim, Trøndelag fylke	NO
+Vassvollbekken	a	63.5577	11.5863	Stjørdal, Trøndelag fylke	NO
+Vassvollvatn	s	58.8111	6.6234	Sirdal, Agder fylke	NO
+Vassvølla	a	60.7620	9.3170	Sør-Aurdal, Innlandet fylke	NO
+Vassåa	a	69.0113	17.0973	Senja, Troms fylke	NO
+Vassåga	a	66.4535	13.3023	Rødøy, Nordland fylke	NO
+Vassåkervatnet	s	58.0726	7.3933	Lindesnes, Agder fylke	NO
+Vassålivatnet	s	66.9025	14.8345	Beiarn, Nordland fylke	NO
+Vassåsbekken	a	58.2971	7.8322	Vennesla, Agder fylke	NO
+Vassåsløkkjbekken	a	62.9719	10.3168	Midtre Gauldal, Trøndelag fylke	NO
+Vassåstjønn	s	58.3414	7.6283	Kristiansand, Agder fylke	NO
+Vassåstjørna	s	63.0621	7.8305	Kristiansund, Møre og Romsdal	NO
+Vassåsvannet	s	59.6681	10.3456	Drammen, Buskerud	NO
+Vassåsvannet	s	69.8417	19.4181	Karlsøy, Troms fylke	NO
+Vassåsvatnet	s	68.1293	15.4644	Hamarøy, Nordland fylke	NO
+Vassåsvatnet	s	69.6174	18.7867	Tromsø, Troms fylke	NO
+Vassøyane	s	60.9149	6.2542	Vik, Vestland fylke	NO
+Vassøyvatnet	s	61.1958	4.8710	Solund, Vestland fylke	NO
+Váššajohka	a	67.8419	16.3721	Hamarøy, Nordland fylke	NO
+Våssetgrova	a	62.1756	7.0079	Stranda, Møre og Romsdal	NO
+Øvre Vassdalsvatnet	s	66.6594	13.3103	Rødøy, Nordland fylke	NO
+Øvre Vassivarvatnet	s	60.7786	4.7284	Fedje, Vestland fylke	NO
+Lill-Vasselnäs	o	61.2178	14.2043	Mora kommun	SE
+Lilla Vasskärr	o	59.1850	17.1157	Gåsinge-Dillnäs, Gnesta kommun	SE
+Lilla Vasstorp	o	59.3232	15.6321	Lillkyrka, Örebro kommun	SE
+Lilla Vasstäde	o	57.2011	18.2873	Hablingbo, Gotland kommun	SE
+Lilla Vassö	o	58.2026	11.7259	Myckleby, Orust kommun	SE
+Lilla Vässinge	o	59.1642	16.2287	Näshulta, Eskilstuna kommun	SE
+Nya Vasselvallen	o	61.8388	13.2917	Särna, Älvdalens kommun	SE
+Stor-Vasselnäs	o	61.2356	14.2674	Våmhus, Mora kommun	SE
+Stora Vasskärr	o	59.1925	17.0830	Gåsinge-Dillnäs, Gnesta kommun	SE
+Stora Vasstorp	o	59.3198	15.6283	Lillkyrka, Örebro kommun	SE
+Stora Vasstäde	o	57.1944	18.2862	Hablingbo, Gotland kommun	SE
+Stora Vassö	o	58.2058	11.7299	Myckleby, Orust kommun	SE
+Stora Vässby	o	58.9800	11.2241	Skee, Strömstads kommun	SE
+Stora Vässinge	o	59.1661	16.2111	Näshulta, Eskilstuna kommun	SE
+Vassa	o	59.4515	15.2247	Ervalla, Örebro kommun	SE
+Vassadal	o	55.4430	13.3717	Grönby, Trelleborgs kommun	SE
+Vassagården	o	58.1123	13.5449	Luttra, Falköpings kommun	SE
+Vassagården	o	58.2252	13.7973	Kungslena, Tidaholms kommun	SE
+Vassagården	o	58.2963	13.5881	Hornborga, Falköpings kommun	SE
+Vassagården	o	58.4815	13.7129	Lerdala, Skövde kommun	SE
+Vassagården	o	58.7241	13.9311	Hassle, Mariestads kommun	SE
+Vassamålen	o	56.6253	15.8812	Oskar, Nybro kommun	SE
+Vassamålen	o	56.8307	15.9340	Kristvalla, Nybro kommun	SE
+Vassarp	o	57.8256	14.2814	Hakarp, Jönköpings kommun	SE
+Vassarängen	o	58.1242	15.0118	Ekeby, Boxholms kommun	SE
+Vassas	o	61.6755	16.2338	Järvsö, Ljusdals kommun	SE
+Vassatorpet	o	56.2902	15.2839	Ronneby kommun	SE
+Vassbacka	o	57.4780	12.1165	Fjärås, Kungsbacka kommun	SE
+Vassbacka	o	58.0560	11.6878	Valla, Tjörns kommun	SE
+Vassbacken	o	57.6701	13.2072	Dannike, Borås kommun	SE
+Vassbacken	o	57.8580	12.8448	Bredared, Borås kommun	SE
+Vassbacken	o	58.4326	11.3625	Tossene, Sotenäs kommun	SE
+Vassbacken	o	58.4794	11.4457	Tossene, Sotenäs kommun	SE
+Vassbacken	o	58.4974	11.4010	Bottna, Tanums kommun	SE
+Vassbacken	o	58.6287	14.1354	Fägre, Töreboda kommun	SE
+Vassberg	o	59.9228	12.8376	Gräsmark, Sunne kommun	SE
+Vassbo	o	58.0894	12.3483	Hålanda, Ale kommun	SE
+Vassbo	o	58.2655	11.9898	Forshälla, Uddevalla kommun	SE
+Vassbo	o	58.3518	12.1849	Väne-Ryr, Vänersborgs kommun	SE
+Vassbo	o	58.7187	15.7277	Risinge, Finspångs kommun	SE
+Vassbo	o	60.1278	16.1079	Norberg, Norbergs kommun	SE
+Vassbo	o	60.5274	15.5249	Aspeboda, Falu kommun	SE
+Vassbo	o	61.9458	12.5530	Idre, Älvdalens kommun	SE
+Vassbokasen	o	58.3509	11.7161	Herrestad, Uddevalla kommun	SE
+Vassbotten	o	58.5008	11.7347	Foss, Munkedals kommun	SE
+Vassbotten	o	58.6703	11.8404	Krokstad, Munkedals kommun	SE
+Vassbotten	o	58.8745	11.5284	Naverstad, Tanums kommun	SE
+Vassbotten	o	58.9879	12.1550	Ärtemark, Bengtsfors kommun	SE
+Vassbotten	o	59.1530	12.6624	Mo, Åmåls kommun	SE
+Vassbovik	o	58.2699	12.0074	Forshälla, Uddevalla kommun	SE
+Vassbro	o	59.6619	15.8754	Gunnilbo, Skinnskattebergs kommun	SE
+Vassby	o	58.8254	11.4190	Lur, Tanums kommun	SE
+Vassbäck	o	57.3324	12.1128	Ölmevalla, Kungsbacka kommun	SE
+Vassbäck	o	57.7327	16.6247	Gladhammar, Västerviks kommun	SE
+Vassbäcken	o	58.1521	12.7909	Barne-Åsaka, Essunga kommun	SE
+Vassbäcken	o	58.1559	12.8164	Barne-Åsaka, Essunga kommun	SE
+Vassbäcken	o	58.2497	14.0236	Fröjered, Tidaholms kommun	SE
+Vassbäcken	o	60.4437	15.9907	Husby, Hedemora kommun	SE
+Vassbäcken	o	61.6067	16.2822	Undersvik, Bollnäs kommun	SE
+Vassdal	o	57.3613	12.2138	Landa, Kungsbacka kommun	SE
+Vassdal	o	58.1464	11.4901	Morlanda, Orust kommun	SE
+Vassdalen	o	58.2082	12.5110	Väne-Åsaka, Trollhättan kommun	SE
+Vassdalen	o	58.3770	13.0408	Järpås, Lidköpings kommun	SE
+Vassdrågen	o	59.3046	13.9447	Ölme, Kristinehamns kommun	SE
+Vassdrågen	o	59.4951	13.1426	Frykerud, Kils kommun	SE
+Vasse	o	57.3660	12.4782	Horred, Marks kommun	SE
+Vassed	o	59.4894	13.8590	Väse, Karlstads kommun	SE
+Vassehorva	o	57.6177	16.1679	Tuna, Vimmerby kommun	SE
+Vasselbodarna	o	61.1615	13.7042	Älvdalen, Älvdalens kommun	SE
+Vasselhyttan	o	59.7547	15.1199	Linde, Lindesbergs kommun	SE
+Vasselsjön	o	59.8057	14.8479	Hjulsjö, Hällefors kommun	SE
+Vasselsjötorp	o	59.8022	14.8532	Hjulsjö, Hällefors kommun	SE
+Vasseltorp	o	59.7523	15.1239	Linde, Lindesbergs kommun	SE
+Vassemåla	o	57.6166	15.9911	Vimmerby kommun	SE
+Vassemåla	o	57.7100	15.1968	Västra Ryd, Ydre kommun	SE
+Vassen	o	57.5183	12.7577	Örby, Marks kommun	SE
+Vassen	o	59.0442	13.0130	Botilsäter, Säffle kommun	SE
+Vassen	o	59.2717	13.1369	Ed, Grums kommun	SE
+Vassen	o	60.9063	17.0484	Hamrånge, Gävle kommun	SE
+Vassen	o	65.8453	23.1765	Nederkalix, Kalix kommun	SE
+Vassens	o	60.3098	15.8450	Hedemora kommun	SE
+Vasserud	o	60.1618	12.9986	Fryksände, Torsby kommun	SE
+Vasseröd	o	58.0934	11.5336	Tegneby, Orust kommun	SE
+Vasseröd	o	58.1639	11.7551	Långelanda, Orust kommun	SE
+Vassgårda	o	59.3516	14.1944	Kristinehamn, Kristinehamns kommun	SE
+Vassgårdanäs	o	59.3537	14.2403	Varnum, Kristinehamns kommun	SE
+Vassgården	o	58.5762	14.1204	Bällefors, Töreboda kommun	SE
+Vasshagen	o	58.1900	11.5730	Morlanda, Orust kommun	SE
+Vasshagen	o	58.2019	11.7301	Myckleby, Orust kommun	SE
+Vasshagen	o	58.2565	11.7638	Torp, Orust kommun	SE
+Vasshagen	o	58.2587	11.7078	Torp, Orust kommun	SE
+Vasshagen	o	58.3221	11.6573	Högås, Uddevalla kommun	SE
+Vasshagen	o	59.3468	15.3418	Glanshammar, Örebro kommun	SE
+Vasshalla	o	57.6977	13.0473	Toarp, Borås kommun	SE
+Vasshammar	o	58.9103	17.8596	Ösmo, Nynäshamns kommun	SE
+Vasshammaren	o	58.8017	14.9333	Hammar, Askersunds kommun	SE
+Vassholma	o	58.6699	15.1957	Kristberg, Motala kommun	SE
+Vasshult	o	57.1410	12.9779	Gunnarp, Falkenbergs kommun	SE
+Vasshult	o	59.0177	14.6199	Laxå kommun	SE
+Vasshuset	o	58.9492	11.1954	Strömstad, Strömstads kommun	SE
+Vasshällan	o	58.9729	11.3278	Skee, Strömstads kommun	SE
+Vasshällan	o	65.6805	21.0190	Älvsby, Älvsbyns kommun	SE
+Vassijaure	o	68.4250	18.2281	Kiruna kommun	SE
+Vassikaniemi	o	66.7937	22.8642	Korpilombolo, Pajala kommun	SE
+Vassjakåtan	o	67.2500	17.9500	Jokkmokks kommun	SE
+Vassjön	o	61.5646	14.7684	Hamra, Ljusdals kommun	SE
+Vasskäret	o	65.5478	21.7670	Nederluleå, Luleå kommun	SE
+Vasskärret	o	59.5317	14.2120	Lungsund, Storfors kommun	SE
+Vasslan	o	58.5993	12.0369	Färgelanda kommun	SE
+Vassland	o	59.6421	14.9312	Järnboås, Nora kommun	SE
+Vasslarna	o	61.0801	14.3997	Mora kommun	SE
+Vasslasjöudden	o	59.7049	14.8369	Hjulsjö, Hällefors kommun	SE
+Vasslegården	o	57.8208	11.7929	Torsby, Kungälvs kommun	SE
+Vassliden	o	57.3023	12.4466	Istorp, Marks kommun	SE
+Vasslättekärr	o	58.1238	12.4576	Lagmansered, Trollhättan kommun	SE
+Vassmolösa	o	56.5950	16.1173	Mortorp, Kalmar kommun	SE
+Vassmolösa	o	56.6032	16.1664	Ljungby, Kalmar kommun	SE
+Vassmolösa	o	56.6044	16.2076	Ljungby, Kalmar kommun	SE
+Vassmossen	o	58.1138	13.8724	Suntak, Tidaholms kommun	SE
+Vassmossen	o	58.9983	14.0769	Amnehärad, Gullspångs kommun	SE
+Vassmunds	o	57.4336	18.8690	Östergarn, Gotland kommun	SE
+Vassmyr	o	58.6818	11.4412	Tanum, Tanums kommun	SE
+Vassmyra	o	59.1165	13.9818	Visnums-Kil, Kristinehamns kommun	SE
+Vassnäs	o	61.3589	13.2124	Transtrand, Malung-Sälens kommun	SE
+Vassnäs	o	62.4205	15.2558	Haverö, Ånge kommun	SE
+Vassnäs	o	63.5686	13.0268	Kall, Åre kommun	SE
+Vassnäset	o	63.5203	13.6450	Alsen, Krokoms kommun	SE
+Vassnäsvallen	o	63.5604	12.9161	Kall, Åre kommun	SE
+Vassnöden	o	58.8333	11.9959	Rölanda, Dals-Ed kommun	SE
+Vassnöden	o	58.8693	12.5929	Ånimskog, Åmåls kommun	SE
+Vasstorp	o	56.6964	16.0993	Ljungby, Kalmar kommun	SE
+Vasstorp	o	56.8206	15.7672	Madesjö, Nybro kommun	SE
+Vasstorp	o	57.3692	12.4562	Horred, Marks kommun	SE
+Vasstorp	o	58.2223	15.7427	Vårdnäs, Linköpings kommun	SE
+Vasstorp	o	58.2914	16.3558	Ringarum, Valdemarsviks kommun	SE
+Vasstorp	o	59.7426	15.1480	Linde, Lindesbergs kommun	SE
+Vasstorp	o	60.5487	15.5682	Aspeboda, Falu kommun	SE
+Vasstorpet	o	58.1664	16.5827	Tryserum, Valdemarsviks kommun	SE
+Vasstorpet	o	62.0606	16.8070	Bergsjö, Nordanstigs kommun	SE
+Vasstorpsängen	o	58.9845	14.0225	Amnehärad, Gullspångs kommun	SE
+Vasstången	o	58.2808	11.5309	Bokenäs, Uddevalla kommun	SE
+Vassvik	o	57.8843	15.3613	Norra Vi, Ydre kommun	SE
+Vassvik	o	58.5709	13.5052	Fullösa, Götene kommun	SE
+Vassvik	o	59.2987	18.3457	Ingarö, Värmdö kommun	SE
+Vassviken	o	58.5253	11.2661	Svenneby, Tanums kommun	SE
+Vassviken	o	58.8341	12.5417	Ånimskog, Åmåls kommun	SE
+Vassviken	o	59.7039	12.6112	Arvika kommun	SE
+Vassviken	o	64.6783	21.1473	Bureå, Skellefteå kommun	SE
+Vassända	o	58.3478	12.3104	Vänersborg, Vänersborgs kommun	SE
+Vassända	o	58.9135	12.0293	Dals-Ed kommun	SE
+Vassändan	o	58.6149	11.5596	Svarteborg, Munkedals kommun	SE
+Vassänden	o	58.1650	16.5807	Tryserum, Valdemarsviks kommun	SE
+Vassängen	o	58.4924	11.8483	Valbo-Ryr, Munkedals kommun	SE
+Vassängen	o	59.0140	13.0937	Ölserud, Säffle kommun	SE
+Vassängen	o	59.2746	13.1390	Ed, Grums kommun	SE
+Vassängen	o	59.4588	15.2190	Ervalla, Örebro kommun	SE
+Vassängen	o	59.8357	12.6373	Gunnarskog, Arvika kommun	SE
+Vassänget	o	59.9231	16.0555	Västervåla, Fagersta kommun	SE
+Vassåker	o	58.9603	12.5257	Fröskog, Åmåls kommun	SE
+Vássejávri	o	68.4243	18.2338	Kiruna kommun	SE
+Vássevággi	o	68.3853	18.2041	Kiruna kommun	SE
+Vásstenjávrre	o	67.4937	16.8389	Jokkmokk, Jokkmokks kommun	SE
+Vásstenjávrre	o	67.4938	16.7993	Jokkmokk, Jokkmokks kommun	SE
+Vásstenjávrre	o	67.4951	16.8816	Jokkmokk, Jokkmokks kommun	SE
+Vässarn	o	60.0207	18.0330	Tuna, Uppsala kommun	SE
+Vässby	o	58.2154	13.0715	Längjum, Vara kommun	SE
+Vässby	o	58.5565	12.4266	Brålanda, Vänersborgs kommun	SE
+Vässby	o	58.9777	11.2102	Skee, Strömstads kommun	SE
+Vässby	o	59.0207	11.3318	Näsinge, Strömstads kommun	SE
+Vässby	o	59.2312	12.7015	Kila, Säffle kommun	SE
+Vässbylund	o	57.0235	16.8598	Föra, Borgholms kommun	SE
+Vässenbo	o	57.8582	12.4517	Hemsjö, Alingsås kommun	SE
+Vässentorp	o	58.2824	15.8602	Grebo, Åtvidabergs kommun	SE
+Vässentorp	o	58.3019	15.7145	Vist, Linköpings kommun	SE
+Vässenäng	o	61.5354	17.0585	Enånger, Hudiksvalls kommun	SE
+Vässingarp	o	58.0309	14.5376	Gränna, Jönköpings kommun	SE
+Vässingsholmen	o	58.0704	13.8333	Kymbo, Tidaholms kommun	SE
+Vässingsstugan	o	57.8931	15.0753	Västra Ryd, Ydre kommun	SE
+Vässingstorp	o	58.9225	16.4545	Lerbo, Katrineholms kommun	SE
+Vässingsö	o	57.3667	12.0009	Onsala, Kungsbacka kommun	SE
+Vässingsö	o	57.6651	11.8473	Göteborg, Göteborgs kommun	SE
+Vässje	o	58.5723	11.5345	Svarteborg, Munkedals kommun	SE
+Vässjö	o	59.9990	17.5941	Björklinge, Uppsala kommun	SE
+Vässjötorp	o	58.1123	14.7565	Stora Åby, Ödeshögs kommun	SE
+Vässle	o	58.9112	14.8688	Askersund, Askersunds kommun	SE
+Vässlebacken	o	58.8617	14.6223	Laxå kommun	SE
+Vässleda	o	57.7364	14.7914	Norra Solberga, Nässjö kommun	SE
+Vässleängen	o	59.6882	11.9347	Östervallskog, Årjängs kommun	SE
+Vässlingby	o	59.4716	15.5380	Fellingsbro, Lindesbergs kommun	SE
+Vässlingbyholm	o	59.4759	15.5335	Fellingsbro, Lindesbergs kommun	SE
+Vässtorp	o	58.3127	13.5926	Bolum, Falköpings kommun	SE
+Vässäter	o	58.5945	13.4425	Fullösa, Götene kommun	SE
+Västra Vässby	o	57.0260	16.8804	Föra, Borgholms kommun	SE
+Västra Vässby	o	58.7200	12.4244	Gunnarsnäs, Melleruds kommun	SE
+Östra Vässby	o	57.0226	16.8840	Föra, Borgholms kommun	SE
+Östra Vässby	o	58.7161	12.4554	Holm, Melleruds kommun	SE
+Övre Vässby	o	57.0236	16.8815	Borgholms kommun	SE
+Vassenden	o	61.4929	6.1127	Sunnfjord, Vestland fylke	NO	265
+Södra Vassor	o	63.1448	22.0207	Vaasa, Österbotten	FI
+Vass	o	60.6894	8.3612	Ål, Buskerud	NO
+Vassbotn	o	66.9830	15.4415	Saltdal, Nordland fylke	NO
+Vassbotn	o	68.1225	15.6714	Hamarøy, Nordland fylke	NO
+Vassbotn Vestre	o	59.0695	9.9241	Larvik, Vestfold fylke	NO
+Vassbotnfjell	o	66.9898	15.4995	Saltdal, Nordland fylke	NO
+Vassbygda	o	63.4982	10.9520	Stjørdal, Trøndelag fylke	NO
+Vassbygdi	o	60.6190	5.3496	Alver, Vestland fylke	NO
+Vassbygdi	o	60.8744	7.3369	Aurland, Vestland fylke	NO
+Vassböle	o	60.1306	24.0512	Raaseporin, Nyland	FI
+Vassdal	o	60.5167	5.6500	Osterøy, Vestland fylke	NO
+Vassdal	o	66.1833	13.3167	Leirfjord, Nordland fylke	NO
+Vassdal	o	66.8000	13.6000	Meløy, Nordland fylke	NO
+Vassel	o	60.6167	5.4333	Alver, Vestland fylke	NO
+Vassenden	o	58.6528	8.8468	Tvedestrand, Agder fylke	NO
+Vassenden	o	58.6640	7.8217	Bygland, Agder fylke	NO
+Vassenden	o	60.6500	6.0000	Voss, Vestland fylke	NO
+Vassenden	o	61.2500	5.2167	Hyllestad, Vestland fylke	NO
+Vassenden	o	61.3674	9.6600	Gausdal, Innlandet fylke	NO
+Vassenden	o	69.2679	18.1934	Senja, Troms fylke	NO
+Vassengene	o	59.0163	9.8655	Larvik, Vestfold fylke	NO
+Vasshaug	o	69.2335	17.8459	Senja, Troms fylke	NO
+Vasshaug	o	69.2667	18.2167	Senja, Troms fylke	NO
+Vasshauglia	o	69.2333	17.8500	Senja, Troms fylke	NO
+Vassingerød	o	55.8325	12.3093	Allerød Kommune, Huvudstadsregionen	DK
+Vassjord	o	69.2096	17.9178	Senja, Troms fylke	NO
+Vassjorda	o	69.1139	17.2755	Senja, Troms fylke	NO
+Vasskogen	o	70.0333	23.5167	Alta, Finnmark fylke	NO
+Vassli	o	63.2167	9.6333	Orkland, Trøndelag fylke	NO
+Vassli	o	63.2333	9.2500	Heim, Trøndelag fylke	NO
+Vassneset	o	63.9650	10.2116	Åfjord, Trøndelag fylke	NO
+Vassor	o	63.1820	22.0054	Vaasa, Österbotten	FI
+Vasstrand	o	69.6500	19.2333	Tromsø, Troms fylke	NO
+Vasstrand	o	69.6568	18.2321	Tromsø, Troms fylke	NO
+Vasstun	o	60.0500	6.5667	Ullensvang, Vestland fylke	NO
+Vasstveit	o	59.8333	9.0167	Tinn, Telemark fylke	NO
+Vassvik	o	59.0682	9.9859	Larvik, Vestfold fylke	NO
+Vassvika	o	66.4574	13.3170	Rødøy, Nordland fylke	NO
+Vassvika	o	67.4745	15.2229	Sørfold, Nordland fylke	NO
+Vassvika	o	68.5000	14.8833	Hadsel, Nordland fylke	NO
+Vassvika	o	68.6326	15.9089	Kvæfjord, Troms fylke	NO
+Vassås	o	59.4850	10.0908	Holmestrand, Vestfold fylke	NO
+Vassås	o	65.0961	12.4072	Bindal, Nordland fylke	NO
+Vässilä	o	60.4142	23.0218	Egentliga Finland	FI
+Lill-Vassviken	v	62.5988	15.1582	Bodsjö, Bräcke kommun	SE
+Stora Vassa	v	58.4043	16.8899	Sankt Anna, Söderköpings kommun	SE
+Stora Vassviken	v	58.9386	15.2874	Lerbäck, Askersunds kommun	SE
+Stora Vassviken	v	58.9851	16.8694	Årdala, Flens kommun	SE
+Stora vass	v	57.4660	16.6610	Misterhult, Oskarshamns kommun	SE
+Vassbotten	v	58.1956	11.5816	Röra, Orust kommun	SE
+Vassbotten	v	58.3678	12.3080	Vänersborg, Vänersborgs kommun	SE
+Vassbottnen	v	59.2807	14.0381	Varnum, Kristinehamns kommun	SE
+Vassbottnen	v	61.2519	16.6323	Segersta, Bollnäs kommun	SE
+Vassdalsviken	v	62.0898	16.7565	Hassela, Nordanstigs kommun	SE
+Vasselbodsviken	v	61.1626	13.7582	Älvdalen, Älvdalens kommun	SE
+Vasselkröken	v	60.9998	13.7951	Venjan, Mora kommun	SE
+Vasselmun	v	61.2596	14.0573	Älvdalen, Älvdalens kommun	SE
+Vasselnäsdammen	v	61.2415	14.2764	Våmhus, Mora kommun	SE
+Vasselugnsströmmarna	v	60.4580	17.2929	Älvkarleby kommun	SE
+Vasselviken	v	60.9907	13.9500	Venjan, Mora kommun	SE
+Vassen	v	57.3438	11.9897	Onsala, Kungsbacka kommun	SE
+Vassen	v	58.6538	12.6223	Grinstad, Melleruds kommun	SE
+Vassen	v	59.2082	18.7805	Nämdö, Värmdö kommun	SE
+Vassen	v	61.6001	17.2034	Njutånger, Hudiksvalls kommun	SE
+Vasshagaviken	v	58.8392	13.7876	Torsö, Mariestads kommun	SE
+Vasshagsviken	v	58.8520	14.5357	Tived, Laxå kommun	SE
+Vasshammarsviken	v	59.2425	16.1831	Näshulta, Eskilstuna kommun	SE
+Vasshöljan	v	62.1851	16.3661	Hassela, Nordanstigs kommun	SE
+Vasskrok	v	58.7360	17.3895	Bälinge, Nyköpings kommun	SE
+Vasskölviken	v	61.8991	12.3182	Idre, Älvdalens kommun	SE
+Vasslen	v	60.9979	13.5593	Lima, Malung-Sälens kommun	SE
+Vassnässundet	v	62.4409	15.2892	Haverö, Ånge kommun	SE
+Vassnäsviken	v	62.3459	15.6123	Borgsjö, Ånge kommun	SE
+Vassnäsviken	v	63.7145	12.8909	Kall, Åre kommun	SE
+Vasstajnsviken	v	57.9973	19.2300	Fårö, Gotland kommun	SE
+Vassvarpet	v	58.6639	17.1665	Oxelösund, Oxelösunds kommun	SE
+Vassvik	v	56.8123	12.6113	Eftra, Falkenbergs kommun	SE
+Vassvik	v	58.2511	16.8538	Gryt, Valdemarsviks kommun	SE
+Vassvik	v	58.8864	17.9556	Nynäshamn, Nynäshamns kommun	SE
+Vassvik lera	v	58.5268	11.2633	Svenneby, Tanums kommun	SE
+Vassviken	v	57.8314	16.6726	Loftahammar, Västerviks kommun	SE
+Vassviken	v	57.8362	16.4801	Törnsfall, Västerviks kommun	SE
+Vassviken	v	57.8560	16.7330	Loftahammar, Västerviks kommun	SE
+Vassviken	v	57.8699	16.5635	Lofta, Västerviks kommun	SE
+Vassviken	v	57.8859	15.3579	Norra Vi, Ydre kommun	SE
+Vassviken	v	58.8262	12.5509	Ånimskog, Åmåls kommun	SE
+Vassviken	v	59.2670	13.1391	Ed, Grums kommun	SE
+Vassviken	v	59.2819	17.6857	Ekerö kommun	SE
+Vassviken	v	59.5030	18.4888	Österåker, Österåkers kommun	SE
+Vassviken	v	59.5760	12.5690	Glava, Arvika kommun	SE
+Vassviken	v	59.5828	12.9561	Brunskog, Arvika kommun	SE
+Vassviken	v	59.6238	12.8482	Brunskog, Arvika kommun	SE
+Vassviken	v	59.9251	18.9189	Väddö, Norrtälje kommun	SE
+Vassviken	v	60.0175	18.6894	Häverö, Norrtälje kommun	SE
+Vassviken	v	60.1813	18.4890	Harg, Östhammars kommun	SE
+Vassviken	v	60.3164	16.4589	By, Avesta kommun	SE
+Vassviken	v	60.6173	16.8555	Sandviken, Sandvikens kommun	SE
+Vassviken	v	60.8182	16.2621	Svärdsjö, Falu kommun	SE
+Vassviken	v	62.2119	17.5692	Njurunda, Sundsvalls kommun	SE
+Vassviken	v	63.5177	13.6432	Alsen, Krokoms kommun	SE
+Vassviken	v	64.6449	19.2799	Degerfors, Vindelns kommun	SE
+Vassviken	v	65.7581	23.0051	Nederkalix, Kalix kommun	SE
+Vassängen	v	59.3305	13.1087	Ed, Grums kommun	SE
+Vässarösundet	v	60.2560	18.6802	Gräsö, Östhammars kommun	SE
+Vässby fjärd	v	57.0238	16.9206	Föra, Borgholms kommun	SE
+Vässingsviken	v	56.0901	15.7833	Torhamn, Karlskrona kommun	SE
+Vässviken	v	58.5619	15.8478	Vånga, Norrköpings kommun	SE

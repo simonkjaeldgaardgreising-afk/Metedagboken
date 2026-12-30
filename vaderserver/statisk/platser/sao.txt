@@ -1,0 +1,455 @@
+São Paulo	T	-23.5475	-46.6361		BR	12400232
+São Luis	T	-2.5297	-44.3028	Maranhão	BR	917237	São Luís
+São Bernardo do Campo	T	-23.6939	-46.5650	São Paulo	BR	840499
+São José dos Campos	T	-23.1794	-45.8869	São Paulo	BR	727078
+São José do Rio Preto	T	-20.8197	-49.3794	São Paulo	BR	480393
+São João de Meriti	T	-22.8039	-43.3722	Rio de Janeiro	BR	466536
+São José dos Pinhais	T	-25.5302	-49.2084	Paraná	BR	349880
+São Vicente	T	-23.9631	-46.3919	São Paulo	BR	338326
+São José	T	-27.6153	-48.6275	Santa Catarina	BR	295658
+São Gonçalo	T	-22.8269	-43.0539	Rio de Janeiro	BR	285439
+São Carlos	T	-22.0175	-47.8908	São Paulo	BR	266427
+São José de Ribamar	T	-2.5557	-44.0599	Maranhão	BR	259164
+São Leopoldo	T	-29.7603	-51.1472	Rio Grande do Sul	BR	209229
+São José	T	-28.2134	-49.1638	Santa Catarina	BR	200000
+São Caetano do Sul	T	-23.6231	-46.5511	São Paulo	BR	172693
+São Mateus	T	-23.6058	-46.4789	São Paulo	BR	155682
+Sao Rafael	T	-23.6282	-46.4539	São Paulo	BR	148145
+Sao Lucas	T	-23.5947	-46.5436	São Paulo	BR	138038
+São Mateus	T	-18.7201	-39.8589	Espírito Santo	BR	134423
+São Félix do Xingu	T	-6.6447	-51.9950	Pará	BR	132138
+São Lourenço da Mata	T	-8.0022	-35.0183	Pernambuco	BR	118258
+São Gonçalo do Amarante	T	-5.7933	-35.3294	Rio Grande do Norte	BR	115838
+São Pedro da Aldeia	T	-22.8392	-42.1028	Rio de Janeiro	BR	110677
+São Cristóvão	T	-11.0147	-37.2064	Sergipe	BR	101213
+São Sebastião	T	-15.9029	-47.7761	Federala distrikt	BR	98612
+São João del Rei	T	-21.1356	-44.2617	Minas Gerais	BR	94468
+São João da Boa Vista	T	-21.9692	-46.7981	São Paulo	BR	91771
+Sao Domingos	T	-23.4934	-46.7476	São Paulo	BR	88884
+São Bento do Sul	T	-26.2503	-49.3786	Santa Catarina	BR	83277
+São Sebastião	T	-23.7600	-45.4097	São Paulo	BR	81595
+São Miguel	T	-23.4942	-46.4322	São Paulo	BR	81011
+São Roque	T	-23.5292	-47.1353	São Paulo	BR	79484
+São Sebastião do Paraíso	T	-20.9169	-46.9914	Minas Gerais	BR	71796
+São Miguel dos Campos	T	-9.7811	-36.0936	Alagoas	BR	61797
+São Borja	T	-28.6606	-56.0044	Rio Grande do Sul	BR	60019
+São Miguel do Guamá	T	-1.6267	-47.4833	Pará	BR	59632
+São Gabriel	T	-30.3364	-54.3200	Rio Grande do Sul	BR	58487
+São Francisco	T	-15.9486	-44.8644	Minas Gerais	BR	56477
+São José do Rio Pardo	T	-21.5956	-46.8886	São Paulo	BR	55124
+São Tomé	T	0.3376	6.7299	São Tomé Island	ST	53300
+São Francisco do Sul	T	-26.2433	-48.6381	Santa Catarina	BR	52674
+São Gabriel da Cachoeira	T	-0.1181	-67.0853	Amazonas	BR	51795
+São Lourenço	T	22.1885	113.5349	Guangdong	CN	51700
+São Bento do Una	T	-8.5228	-36.4444	Pernambuco	BR	49449
+São Gonçalo do Amarante	T	-3.6072	-38.9683	Ceará	BR	48869
+São Joaquim da Barra	T	-20.5814	-47.8547	São Paulo	BR	48558
+Saonré	T	12.2751	-1.5769	Centre	BF	47728
+São Benedito	T	-4.0486	-40.8650	Ceará	BR	47640
+São Francisco de Itabapoana	T	-21.3019	-40.9614	Rio de Janeiro	BR	47368
+São José de Mipibu	T	-6.0747	-35.2378	Rio Grande do Norte	BR	47286
+São Domingos de Rana	T	38.7019	-9.3408	Lissabon distrikt	PT	46718
+São Mateus do Sul	T	-25.8742	-50.3828	Paraná	BR	46705
+São Lourenço	T	-22.1164	-45.0544	Minas Gerais	BR	46202
+São Bento	T	-2.6958	-44.8214	Maranhão	BR	45604
+São Sebastião do Passé	T	-12.5125	-38.4953	Bahia	BR	44430
+São Miguel d'Oeste	T	-26.7253	-53.5181	Santa Catarina	BR	44330
+São Lourenço do Sul	T	-31.3653	-51.9783	Rio Grande do Sul	BR	43540
+São Fidélis	T	-21.6461	-41.7469	Rio de Janeiro	BR	41197
+São Gotardo	T	-19.3111	-46.0489	Minas Gerais	BR	40910
+São Paulo de Olivença	T	-3.3783	-68.8725	Amazonas	BR	40073
+São Gonçalo dos Campos	T	-12.4339	-38.9506	Bahia	BR	39513
+São Raimundo Nonato	T	-9.0153	-42.6994	Piauí	BR	38934
+São Mateus do Maranhão	T	-4.0417	-44.4750	Maranhão	BR	38829
+São Francisco do Conde	T	-12.6275	-38.6800	Bahia	BR	38733
+São João da Barra	T	-21.6403	-41.0511	Rio de Janeiro	BR	38708
+São João Batista	T	-27.2761	-48.8494	Santa Catarina	BR	38583
+São Pedro	T	-22.5486	-47.9139	São Paulo	BR	38256
+São Manuel	T	-22.7311	-48.5706	São Paulo	BR	37289
+São Caitano	T	-8.3258	-36.1428	Pernambuco	BR	37126
+São José do Belmonte	T	-7.8614	-38.7597	Pernambuco	BR	34843
+São Domingos do Maranhão	T	-5.5758	-44.3853	Maranhão	BR	34384
+São Joaquim de Bicas	T	-20.0492	-44.2739	Minas Gerais	BR	34348
+São Desidério	T	-12.3633	-44.9733	Bahia	BR	34266
+São Luís de Montes Belos	T	-16.5250	-50.3722	Goiás	BR	34157
+São Luiz Gonzaga	T	-28.4083	-54.9608	Rio Grande do Sul	BR	33293
+São Lázaro	T	22.1999	113.5490	Guangdong	CN	33100
+São Sebastião	T	-9.9336	-36.5542	Alagoas	BR	32701
+Saoner	T	21.3851	78.9215	Maharashtra	IN	32498
+São Gabriel da Palha	T	-19.0181	-40.5373	Espírito Santo	BR	32252
+São Bento	T	-6.2833	-37.7500	Paraíba	BR	32235
+São Domingos do Capim	T	-1.6742	-47.7711	Pará	BR	32139
+São Miguel Arcanjo	T	-23.8783	-47.9972	São Paulo	BR	32039
+São Luís do Quitunde	T	-9.3183	-35.5611	Alagoas	BR	31792
+São José do Egito	T	-7.4789	-37.2744	Pernambuco	BR	31004
+São José da Tapera	T	-9.5583	-37.3811	Alagoas	BR	30604
+São Gabriel do Oeste	T	-19.3953	-54.5664	Mato Grosso do Sul	BR	29579
+São João dos Inhamuns	T	-6.0000	-40.2833	Ceará	BR	29188
+São José do Norte	T	-32.0147	-52.0417	Rio Grande do Sul	BR	27721
+São Miguel do Iguaçu	T	-25.3481	-54.2378	Paraná	BR	27576
+São Joaquim	T	-28.2939	-49.9317	Santa Catarina	BR	27139
+São Sebastião da Boa Vista	T	-1.7146	-49.5315	Pará	BR	26974
+São Bernardo	T	-3.3614	-42.4178	Maranhão	BR	26943
+São Martinho	T	32.6448	-16.9384	Madeira	PT	26482
+São José da Lapa	T	-19.7003	-43.9602	Minas Gerais	BR	26090
+São João dos Patos	T	-6.4950	-43.7022	Maranhão	BR	25996
+São Mamede de Infesta	T	41.1918	-8.6111	Porto	PT	25940
+São João Nepomuceno	T	-21.5400	-43.0106	Minas Gerais	BR	25565
+São Lourenço do Oeste	T	-26.3592	-52.8511	Santa Catarina	BR	24791
+São Geraldo do Araguaia	T	-6.4006	-48.5550	Pará	BR	24705
+São Sebastião do Caí	T	-29.5867	-51.3756	Rio Grande do Sul	BR	24428
+São Jerônimo	T	-29.9592	-51.7222	Rio Grande do Sul	BR	24412
+São Gonçalo do Sapucaí	T	-21.8922	-45.5953	Minas Gerais	BR	23959
+São João da Ponte	T	-15.9292	-44.0078	Minas Gerais	BR	23930
+São João do Paraíso	T	-15.3136	-42.0144	Minas Gerais	BR	23910
+São João	T	-8.8756	-36.3667	Pernambuco	BR	23837
+São Miguel	T	-6.2119	-38.4969	Rio Grande do Norte	BR	23537
+São João de Pirabas	T	-0.7747	-47.1772	Pará	BR	23244
+São Jorge de Arroios	T	38.7289	-9.1381	Lissabon distrikt	PT	22990
+São José do Vale do Rio Preto	T	-22.1521	-42.9233	Rio de Janeiro	BR	22799
+São Vicente Ferrer	T	-2.8942	-44.8803	Maranhão	BR	22350
+São João da Madeira	T	40.9007	-8.4902	Aveiro	PT	22079
+São Miguel do Araguaia	T	-13.2750	-50.1628	Goiás	BR	21900
+São Francisco de Paula	T	-29.4481	-50.5836	Rio Grande do Sul	BR	21893
+São Miguel do Guaporé	T	-11.6936	-62.7114	Rondônia	BR	21635
+São João do Piauí	T	-8.3581	-42.2467	Piauí	BR	21421
+São José da Laje	T	-9.0097	-36.0583	Alagoas	BR	21193
+São Domingos do Araguaia	T	-5.5378	-48.7333	Pará	BR	21092
+São Marcos	T	-28.9711	-51.0681	Rio Grande do Sul	BR	21084
+São Simão	T	-18.9911	-50.5436	Goiás	BR	20985
+São João Batista	T	-2.9553	-44.8069	Maranhão	BR	20701
+São Joaquim do Monte	T	-8.4325	-35.8044	Pernambuco	BR	20438
+São Pedro	T	-22.4231	-42.9661	Rio de Janeiro	BR	20424
+São José de Piranhas	T	-7.1206	-38.5019	Paraíba	BR	20329
+São Felipe	T	-12.8472	-39.0894	Bahia	BR	20283
+São José da Coroa Grande	T	-8.8978	-35.1478	Pernambuco	BR	19511
+São Tiago de Custoias	T	41.2000	-8.6333	Porto	PT	19000
+São Raimundo das Mangabeiras	T	-7.0219	-45.4811	Maranhão	BR	18980
+São João da Talha	T	38.8238	-9.0972	Lissabon distrikt	PT	18925
+São Gabriel	T	-11.2287	-41.8765	Bahia	BR	18789
+São Benedito do Rio Preto	T	-3.3336	-43.5283	Maranhão	BR	18717
+São Francisco de Assis	T	-29.5503	-55.1311	Rio Grande do Sul	BR	18205
+São Luís Gonzaga do Maranhão	T	-4.3788	-44.6711	Maranhão	BR	18153
+São Caetano de Odivelas	T	-0.7500	-48.0200	Pará	BR	18129
+São João do Rio do Peixe	T	-6.7292	-38.4489	Paraíba	BR	18026
+São José dos Quatro Marcos	T	-15.6214	-58.1764	Mato Grosso	BR	17830
+São Miguel do Tapuio	T	-5.5036	-41.3233	Piauí	BR	17639
+São Domingos do Prata	T	-19.8650	-42.9683	Minas Gerais	BR	17392
+São Paulo de Frades	T	40.2468	-8.3940	Coimbra	PT	17154
+São Sepé	T	-30.1606	-53.5653	Rio Grande do Sul	BR	17019
+São Pedro da Cova	T	41.1433	-8.5003	Porto	PT	17011
+São João do Soter	T	-5.1139	-43.8100	Maranhão	BR	16889
+Saoula	T	36.7046	3.0246	Alger	DZ	16812
+São Paulo do Potengi	T	-5.8950	-35.7628	Rio Grande do Norte	BR	16786
+São Vicente Férrer	T	-7.5911	-35.4914	Pernambuco	BR	16677
+São Francisco do Guaporé	T	-12.0522	-63.5675	Rondônia	BR	16286
+São Lourenço da Serra	T	-23.8525	-46.9425	São Paulo	BR	16067
+São Pedro do Sul	T	-29.6206	-54.1789	Rio Grande do Sul	BR	15577
+São João Evangelista	T	-18.5478	-42.7633	Minas Gerais	BR	15315
+São Martinho do Bispo	T	40.2102	-8.4569	Coimbra	PT	15315
+São Félix do Coribe	T	-13.4006	-44.1947	Bahia	BR	15194
+São João do Triunfo	T	-25.6833	-50.2972	Paraná	BR	14996
+São Francisco do Pará	T	-1.1694	-47.7953	Pará	BR	14894
+São José do Rio Claro	T	-13.4467	-56.7214	Mato Grosso	BR	14662
+São Pedro da Água Branca	T	-5.0850	-48.4292	Maranhão	BR	14338
+São Félix do Araguaia	T	-11.6172	-50.6694	Mato Grosso	BR	14332
+São Pedro do Piauí	T	-5.9294	-42.7186	Piauí	BR	14324
+São José do Cedro	T	-26.4550	-53.4942	Santa Catarina	BR	14167
+São João d'Aliança	T	-14.7056	-47.5247	Goiás	BR	14085
+São João do Araguaia	T	-5.3583	-48.7914	Pará	BR	14051
+São Ludgero	T	-28.3258	-49.1767	Santa Catarina	BR	13509
+São Simão	T	-21.4792	-47.5508	São Paulo	BR	13442
+São Benedito do Sul	T	-8.8073	-35.9335	Pernambuco	BR	13113
+São Luís do Curu	T	-3.6700	-39.2433	Ceará	BR	13044
+São Miguel	T	-5.4667	-35.3667	Rio Grande do Norte	BR	12838
+São Miguel do Tocantins	T	-5.5520	-47.5781	Tocantins	BR	12294
+São João do Carú	T	-3.5544	-46.2558	Maranhão	BR	12251
+São Francisco do Maranhão	T	-6.2512	-42.8698	Maranhão	BR	12218
+São Gonçalo do Rio Abaixo	T	-19.8261	-43.3622	Minas Gerais	BR	11850
+São Gonçalo do Pará	T	-19.9828	-44.8589	Minas Gerais	BR	11770
+São Miguel das Matas	T	-13.0478	-39.4556	Bahia	BR	11704
+São Félix da Marinha	T	41.0356	-8.6226	Porto	PT	11685
+São Bento do Sapucaí	T	-22.6889	-45.7308	São Paulo	BR	11674
+São Sebastião do Uatumã	T	-2.5650	-57.8726	Amazonas	BR	11670
+São João do Manhuaçu	T	-20.3936	-42.1514	Minas Gerais	BR	11246
+São Tiago	T	-20.9131	-44.5092	Minas Gerais	BR	11192
+São Brás de Alportel	T	37.1531	-7.8875	Faro	PT	11153
+São José do Campestre	T	-6.3156	-35.7139	Rio Grande do Norte	BR	11121
+São Sebastião de Lagoa de Roça	T	-7.1055	-35.8685	Paraíba	BR	11040
+São Félix	T	-12.6047	-38.9722	Bahia	BR	11026
+São José do Calçado	T	-21.0253	-41.6544	Espírito Santo	BR	10878
+São Jerônimo da Serra	T	-23.7159	-50.7415	Paraná	BR	10830
+São João do Ivaí	T	-23.9938	-51.8188	Paraná	BR	10667
+São João das Lampas	T	38.8738	-9.3984	Lissabon distrikt	PT	10484
+São Sebastião da Grama	T	-21.7106	-46.8208	São Paulo	BR	10441
+São Luís do Paraitinga	T	-23.2217	-45.3100	São Paulo	BR	10337
+São Domingos	T	-10.7914	-37.5678	Sergipe	BR	10327
+São Romão	T	-16.3686	-45.0694	Minas Gerais	BR	10315
+São Vicente do Seridó	T	-6.9343	-36.4022	Paraíba	BR	10291
+São Carlos	T	-27.0775	-53.0039	Santa Catarina	BR	10282
+São Geraldo	T	-20.9242	-42.8346	Minas Gerais	BR	10282
+São José de Areal	T	15.2546	74.0146	Goa	IN	10229
+São Miguel do Gostoso	T	-5.1228	-35.6368	Rio Grande do Norte	BR	10221
+São José do Jacuípe	T	-11.5039	-40.0222	Bahia	BR	10187
+São João	T	-25.8278	-52.7253	Paraná	BR	10181
+Saint Philip	T	14.8961	-24.4956	São Filipe	CV	10097	São Filipe
+São Sebastião do Maranhão	T	-18.0844	-42.5714	Minas Gerais	BR	10079
+São Tomé	T	-5.9725	-36.0753	Rio Grande do Norte	BR	9972
+São João do Paraíso	T	-6.4611	-47.0575	Maranhão	BR	9904
+São Conrado	T	-22.9971	-43.2699	Rio de Janeiro	BR	9739
+São Domingos	T	-13.3983	-46.3183	Goiás	BR	9711
+São Felipe	T	-14.8401	-41.3948	Bahia	BR	9574
+São João de Ver	T	40.9553	-8.5512	Aveiro	PT	9568
+São Roque	T	32.6667	-16.9167	Madeira	PT	9385
+São Jorge d'Oeste	T	-25.7056	-52.9183	Paraná	BR	9378
+São Domingos	T	-26.5581	-52.5317	Santa Catarina	BR	9226
+São Francisco do Brejão	T	-5.1228	-47.3858	Maranhão	BR	9051
+São João da Baliza	T	0.9500	-59.9118	Roraima	BR	8858
+São Sebastião do Oeste	T	-20.2756	-45.0050	Minas Gerais	BR	8815
+Sāori	T	21.1120	79.5456	Maharashtra	IN	8770
+São José do Cerrito	T	-27.6631	-50.5800	Santa Catarina	BR	8708
+São Pedro do Ivaí	T	-23.8653	-51.8564	Paraná	BR	8690
+São Miguel dos Milagres	T	-9.2656	-35.3731	Alagoas	BR	8687
+São João do Sul	T	-29.2233	-49.8100	Santa Catarina	BR	8668
+São Domingos do Norte	T	-19.1445	-40.6221	Espírito Santo	BR	8589
+São Domingos	T	-11.4656	-39.5261	Bahia	BR	8426
+São Bartolomeu de Messines	T	37.2565	-8.2867	Faro	PT	8381
+São João do Arraial	T	-3.8148	-42.4524	Piauí	BR	8186
+São Vicente do Sul	T	-29.6917	-54.6794	Rio Grande do Sul	BR	8097
+São Sebastião da Amoreira	T	-23.4653	-50.7611	Paraná	BR	8063
+São Sebastião do Alto	T	-21.9572	-42.1347	Rio de Janeiro	BR	7999
+São Domingos do Azeitão	T	-6.8128	-44.6442	Maranhão	BR	7992
+São João da Pesqueira	T	41.1480	-7.4049	Viseu	PT	7874
+São José da Barra	T	-20.7181	-46.3114	Minas Gerais	BR	7793
+São Rafael	T	-5.8019	-36.8867	Rio Grande do Norte	BR	7711
+São Filipe Praia	T	14.9561	-23.5159	Praia	CV	7698
+São João Batista do Glória	T	-20.6414	-46.5056	Minas Gerais	BR	7652
+São José da Bela Vista	T	-20.5931	-47.6400	São Paulo	BR	7626
+São Mamede	T	-6.9267	-37.0956	Paraíba	BR	7470
+São Gonçalo do Abaeté	T	-18.3383	-45.8333	Minas Gerais	BR	7375
+São José de Ubá	T	-21.3575	-41.9425	Rio de Janeiro	BR	7315
+São Luiz	T	1.0104	-60.0429	Roraima	BR	7315
+São Pedro do Turvo	T	-22.7469	-49.7397	São Paulo	BR	7217
+São Pedro dos Ferros	T	-20.1703	-42.5239	Minas Gerais	BR	7166
+São Roque de Minas	T	-20.2453	-46.3658	Minas Gerais	BR	7129
+São José da Lagoa Tapada	T	-6.9406	-38.1622	Paraíba	BR	7126
+São João do Oriente	T	-19.3386	-42.1578	Minas Gerais	BR	7070
+São Miguel de Taipu	T	-7.2497	-35.2097	Paraíba	BR	7066
+São Miguel das Missões	T	-28.5628	-54.5542	Rio Grande do Sul	BR	7056
+São José dos Basílios	T	-5.0511	-44.5839	Maranhão	BR	6957
+São Thomé das Letras	T	-21.7222	-44.9853	Minas Gerais	BR	6904
+São José do Ouro	T	-27.7694	-51.5944	Rio Grande do Sul	BR	6834
+São Vicente de Minas	T	-21.7125	-44.4442	Minas Gerais	BR	6804
+São João	T	40.8680	-8.6067	Aveiro	PT	6762
+São Tomás de Aquino	T	-20.7844	-47.0981	Minas Gerais	BR	6740
+São José do Piauí	T	-6.8717	-41.4753	Piauí	BR	6597
+São Carlos do Ivaí	T	-23.3153	-52.4758	Paraná	BR	6587
+São Brás	T	-10.1278	-36.9006	Alagoas	BR	6557
+São Jorge do Patrocínio	T	-23.7619	-53.8789	Paraná	BR	6504
+São Romão	T	40.4012	-7.7146	Guarda	PT	6500
+São Sebastião da Bela Vista	T	-22.1592	-45.7542	Minas Gerais	BR	6387
+São Francisco de Goiás	T	-15.9306	-49.2611	Goiás	BR	6378
+São Sebastião da Pedreira	T	38.7344	-9.1539	Lissabon distrikt	PT	6362
+São Miguel do Anta	T	-20.7072	-42.7189	Minas Gerais	BR	6334
+Lagoa de São Francisco	T	-4.3931	-41.6005	Piauí	BR	6331
+São Vicente	T	-6.2172	-36.6844	Rio Grande do Norte	BR	6310
+São João do Oeste	T	-27.0990	-53.5920	Santa Catarina	BR	6295
+São José do Jacuri	T	-18.2753	-42.6703	Minas Gerais	BR	6197
+São Francisco de Paula	T	-20.7100	-44.9853	Minas Gerais	BR	6187
+São José do Xingu	T	-10.8044	-52.7442	Mato Grosso	BR	6168
+São João da Serra	T	-5.5142	-41.8992	Piauí	BR	6114
+São Cristovão do Sul	T	-27.2667	-50.4406	Santa Catarina	BR	6084
+São Vicente	T	32.7967	-17.0432	Madeira	PT	6063
+São José da Boa Vista	T	-23.9158	-49.6522	Paraná	BR	6040
+São Julião	T	-7.0847	-40.8256	Piauí	BR	6025
+São Domingos	T	12.4019	-16.2006	Cacheu	GW	6004
+São João do Sabugi	T	-6.7183	-37.2006	Rio Grande do Norte	BR	5956
+São Bento do Tocantins	T	-6.0203	-47.9022	Tocantins	BR	5936
+São José dos Ramos	T	-7.2486	-35.3786	Paraíba	BR	5891
+São João do Jaguaribe	T	-5.2711	-38.2736	Ceará	BR	5855
+São Paulo das Missões	T	-28.0214	-54.9361	Rio Grande do Sul	BR	5846
+São Gonçalo	T	32.6577	-16.8709	Madeira	PT	5806
+São Pedro do Iguaçu	T	-24.9356	-53.8553	Paraná	BR	5784
+São Pedro dos Crentes	T	-6.8264	-46.5319	Maranhão	BR	5783
+São Pedro	T	-5.8981	-35.6344	Rio Grande do Norte	BR	5776
+São Pedro de Alcântara	T	-27.5661	-48.8053	Santa Catarina	BR	5776
+São Francisco de Sales	T	-19.8628	-49.7742	Minas Gerais	BR	5732
+São Raimundo do Doca Bezerra	T	-5.1047	-45.0772	Maranhão	BR	5650
+São Domingos das Dores	T	-19.5269	-42.0114	Minas Gerais	BR	5626
+São João do Caiuá	T	-22.8519	-52.3369	Paraná	BR	5586
+São Roque	T	40.8722	-8.4715	Aveiro	PT	5575
+São Francisco de Assis do Piauí	T	-8.2378	-41.6861	Piauí	BR	5572
+São João da Fronteira	T	-3.9556	-41.2575	Piauí	BR	5522
+São Pedro do Sul	T	40.7554	-8.0726	Viseu	PT	5497
+São Martinho	T	-27.7072	-53.9686	Rio Grande do Sul	BR	5481
+São Mamede	T	38.7125	-9.1431	Lissabon distrikt	PT	5420
+São Miguel do Couto	T	41.3317	-8.4619	Porto	PT	5416
+São José do Goiabal	T	-19.9286	-42.7050	Minas Gerais	BR	5396
+São Francisco do Piauí	T	-7.2514	-42.5433	Piauí	BR	5392
+São João do Manteninha	T	-18.7214	-41.1603	Minas Gerais	BR	5331
+São José da Vitória	T	-15.0810	-39.3383	Bahia	BR	5315
+São Felipe d'Oeste	T	-11.9025	-61.5022	Rondônia	BR	5258
+São Tomé	T	-23.5378	-52.5908	Paraná	BR	5232
+São Jorge do Ivaí	T	-23.4328	-52.2931	Paraná	BR	5168
+São Nicolau	T	-28.1825	-55.2672	Rio Grande do Sul	BR	5118
+São Pedro do Suaçuí	T	-18.3658	-42.6025	Minas Gerais	BR	5103
+São José de Caiana	T	-7.2486	-38.3008	Paraíba	BR	5034
+São Teotónio	T	37.5128	-8.7071	Beja	PT	4936
+São Roque	T	37.7542	-25.6413	Azorerna	PT	4932
+São Pedro da União	T	-21.1267	-46.6153	Minas Gerais	BR	4885
+São Miguel de Rio Torto	T	39.4333	-8.2167	Santarém	PT	4881
+São Gonçalo do Piauí	T	-5.9933	-42.7028	Piauí	BR	4837
+São Luiz do Norte	T	-14.8625	-49.3294	Goiás	BR	4837
+São João da Lagoa	T	-16.8531	-44.3519	Minas Gerais	BR	4822
+São Francisco do Glória	T	-20.7894	-42.2675	Minas Gerais	BR	4800
+São João dos Montes	T	38.9394	-9.0189	Lissabon distrikt	PT	4772
+São Bento Abade	T	-21.5839	-45.0723	Minas Gerais	BR	4713
+São Pedro Latada	T	14.9384	-23.5241	Praia	CV	4627
+São José do Seridó	T	-6.4492	-36.8778	Rio Grande do Norte	BR	4558
+São Roberto	T	-5.0211	-44.9908	Maranhão	BR	4544
+São José da Varginha	T	-19.7097	-44.5569	Minas Gerais	BR	4536
+São João do Itaperiú	T	-26.6178	-48.7681	Santa Catarina	BR	4463
+São João da Urtiga	T	-27.8203	-51.8275	Rio Grande do Sul	BR	4461
+São Pedro da Cadeira	T	39.0698	-9.3717	Lissabon distrikt	PT	4452
+São José do Hortêncio	T	-29.5306	-51.2481	Rio Grande do Sul	BR	4447
+São João da Ponta	T	-0.8497	-47.9200	Pará	BR	4430
+São Lourenço do Piauí	T	-9.1724	-42.5421	Piauí	BR	4410
+São Félix de Balsas	T	-7.0828	-44.8131	Maranhão	BR	4402
+São João da Varjota	T	-6.9151	-41.8642	Piauí	BR	4383
+São Braz do Piauí	T	-9.0642	-42.9989	Piauí	BR	4358
+São Bentinho	T	-6.8906	-37.7259	Paraíba	BR	4327
+São João do Tigre	T	-8.0792	-36.8478	Paraíba	BR	4263
+São Pedro da Cipa	T	-16.0006	-54.9214	Mato Grosso	BR	4247
+São João do Cariri	T	-7.3908	-36.5328	Paraíba	BR	4226
+São Sebastião do Tocantins	T	-5.2572	-48.2000	Tocantins	BR	4189
+São José dos Ausentes	T	-28.7481	-50.0636	Rio Grande do Sul	BR	4172
+São Francisco do Oeste	T	-5.9750	-38.1517	Rio Grande do Norte	BR	4161
+São José do Sabugi	T	-6.7756	-36.7989	Paraíba	BR	4138
+São José do Alegre	T	-22.3286	-45.5264	Minas Gerais	BR	4133
+São José de Espinharas	T	-6.8472	-37.3258	Paraíba	BR	4083
+São Brás do Suaçuí	T	-20.6250	-43.9492	Minas Gerais	BR	3989
+São João do Pacuí	T	-16.5419	-44.5161	Minas Gerais	BR	3972
+São José das Palmeiras	T	-24.8375	-54.0636	Paraná	BR	3957
+São José do Barreiro	T	-22.6450	-44.5778	São Paulo	BR	3853
+São Julião do Tojal	T	38.8603	-9.1277	Lissabon distrikt	PT	3837
+São José da Safira	T	-18.3244	-42.1433	Minas Gerais	BR	3806
+São Bento do Trairi	T	-6.3417	-36.0872	Rio Grande do Norte	BR	3792
+São Mateus	T	38.6563	-27.2693	Azorerna	PT	3757
+São Roque do Pico	T	38.5163	-28.3075	Azorerna	PT	3705
+São Pedro da Serra	T	-29.4211	-51.5133	Rio Grande do Sul	BR	3548
+São Fernando	T	-6.3764	-37.1844	Rio Grande do Norte	BR	3492
+São José do Divino	T	-18.4786	-41.3894	Minas Gerais	BR	3464
+São Miguel do Aleixo	T	-10.3881	-37.3811	Sergipe	BR	3434
+São José de Princesa	T	-7.7422	-38.0989	Paraíba	BR	3416
+São José dos Cordeiros	T	-7.3908	-36.8078	Paraíba	BR	3411
+São Martinho	T	-28.1647	-48.9794	Santa Catarina	BR	3405
+São Geraldo da Piedade	T	-18.8361	-42.2881	Minas Gerais	BR	3305
+São Bento do Norte	T	-5.0664	-36.0381	Rio Grande do Norte	BR	3304
+São José do Peixe	T	-7.4936	-42.5636	Piauí	BR	3297
+São Sebastião do Umbuzeiro	T	-8.1522	-37.0103	Paraíba	BR	3279
+São Valentim	T	-27.5583	-52.5236	Rio Grande do Sul	BR	3264
+São Francisco	T	-10.3333	-36.8878	Sergipe	BR	3243
+São José do Bonfim	T	-7.1625	-37.3089	Paraíba	BR	3242
+São Félix de Minas	T	-18.5908	-41.4880	Minas Gerais	BR	3200
+São Paulo	T	16.6025	-22.9031	Sal	CV	3198
+São Geraldo do Baixio	T	-18.9000	-41.3600	Minas Gerais	BR	3143
+São Francisco	T	-6.6189	-38.0944	Paraíba	BR	3137
+São Pedro do Butiá	T	-28.1244	-54.8872	Rio Grande do Sul	BR	3070
+São Gonçalo do Rio Preto	T	-18.0033	-43.3797	Minas Gerais	BR	3032
+São Domingos	T	15.0244	-23.5625		CV	2960
+São Gonçalo do Gurguéia	T	-10.0303	-45.3028	Piauí	BR	2947
+São Bonifácio	T	-27.9014	-48.9292	Santa Catarina	BR	2946
+São Vicente do Paul	T	39.3495	-8.6222	Santarém	PT	2917
+São João da Mata	T	-21.9300	-45.9289	Minas Gerais	BR	2914
+São Jorge	T	-28.5006	-51.7036	Rio Grande do Sul	BR	2912
+São Martinho do Porto	T	39.5144	-9.1311	Leiria	PT	2868
+São Marçal	T	0.3192	6.7261	São Tomé Island	ST	2866
+São Martinho da Serra	T	-29.5336	-53.8543	Rio Grande do Sul	BR	2860
+São Félix do Piauí	T	-5.9325	-42.1139	Piauí	BR	2842
+Saône	T	47.2231	6.1168	Bourgogne-Franche-Comté	FR	2838
+São Miguel do Fidalgo	T	-7.5837	-42.3706	Piauí	BR	2829
+São José do Povo	T	-16.4650	-54.2547	Mato Grosso	BR	2780
+São Domingos do Sul	T	-28.5308	-51.8878	Rio Grande do Sul	BR	2754
+São José do Mantimento	T	-20.0053	-41.7447	Minas Gerais	BR	2753
+São Paulo	T	38.7125	-9.1431	Lissabon distrikt	PT	2728
+São Bernardino	T	-26.4700	-52.9644	Santa Catarina	BR	2684
+São Pedro do Paraná	T	-22.8239	-53.2200	Paraná	BR	2661
+São João do Polêsine	T	-29.6139	-53.4456	Rio Grande do Sul	BR	2649
+São Francisco	T	-20.3592	-50.6967	São Paulo	BR	2602
+São Domingos	T	-6.8157	-37.9423	Paraíba	BR	2595
+São Domingos do Cariri	T	-7.6361	-36.4328	Paraíba	BR	2585
+São João das Duas Pontes	T	-20.3894	-50.3781	São Paulo	BR	2580
+São Valério do Sul	T	-27.7872	-53.9369	Rio Grande do Sul	BR	2543
+São José do Inhacorá	T	-27.7247	-54.1292	Rio Grande do Sul	BR	2406
+São Salvador do Tocantins	T	-12.7436	-48.2356	Tocantins	BR	2385
+São José do Sul	T	-29.5386	-51.4847	Rio Grande do Sul	BR	2380
+São José das Missões	T	-27.7773	-53.1171	Rio Grande do Sul	BR	2362
+São Vicente	T	37.8183	-25.6658	Azorerna	PT	2361
+São Sebastião do Rio Verde	T	-22.2183	-44.9761	Minas Gerais	BR	2300
+São Miguel da Baixa Grande	T	-5.8650	-42.1869	Piauí	BR	2269
+São Vendelino	T	-29.3689	-51.3769	Rio Grande do Sul	BR	2251
+São João do Pau d'Alho	T	-21.2681	-51.6658	São Paulo	BR	2242
+São Valentim do Sul	T	-29.0510	-51.7679	Rio Grande do Sul	BR	2207
+São Martinho Pequeno	T	14.9453	-23.5628	Praia	CV	2178
+São Patrício	T	-15.3503	-49.8178	Goiás	BR	2143
+São Manoel do Paraná	T	-23.3957	-52.6466	Paraná	BR	2138
+São Sebastião	T	38.6658	-27.0898	Azorerna	PT	2096
+São Bartolomeu	T	38.6749	-27.2935	Azorerna	PT	1983
+Saonara	T	45.3653	11.9848	Veneto	IT	1963
+São João de Areias	T	40.3872	-8.0678	Viseu	PT	1939
+São José do Herval	T	-29.0442	-52.2953	Rio Grande do Sul	BR	1902
+São Félix do Tocantins	T	-10.1683	-46.6594	Tocantins	BR	1875
+São João de Iracema	T	-20.5133	-50.3522	São Paulo	BR	1846
+São Pedro de Alva	T	40.3004	-8.1662	Coimbra	PT	1818
+Saoundi	T	7.7753	-5.2684	Vallée du Bandama	CI	1805
+São Miguel da Boa Vista	T	-26.6903	-53.2514	Santa Catarina	BR	1781
+São João da Paraúna	T	-16.8147	-50.4100	Goiás	BR	1774
+São Pedro das Missões	T	-27.7717	-53.2550	Rio Grande do Sul	BR	1757
+São José do Brejo do Cruz	T	-6.2128	-37.3522	Paraíba	BR	1699
+São Jorge	T	32.8167	-16.9000	Madeira	PT	1473
+São Marcos da Serra	T	37.3610	-8.3776	Faro	PT	1352
+São Sebastião do Rio Preto	T	-19.2919	-43.1739	Minas Gerais	BR	1259
+Sao-Atan	T	17.5738	120.6202	Kordiljärernas administrativa region	PH	1181
+São Francisco	T	14.9789	-23.4926	Praia	CV	1166
+São Pedro	T	16.8289	-25.0658	São Vicente	CV	1060
+São Bartolomeu	T	39.2751	-9.2789	Lissabon distrikt	PT	1041
+São Luis	T	37.7156	-8.6647	Beja	PT	1006
+São Jacinto	T	40.6627	-8.7295	Aveiro	PT	993
+Saobli	T	6.4348	-8.3895	Montagnes	CI	956
+Saom Klueng	T	13.7053	107.3762	Ratanakiri	KH	852
+Saom Trak	T	13.7092	107.4061	Ratanakiri	KH	696
+São Jorge da Beira	T	40.1697	-7.7630	Castelo Branco	PT	694
+São João	T	16.7598	-22.9476	Sal	CV	668
+São Martinho Grande	T	14.9245	-23.5681	Ribeira Grande de Santiago	CV	618
+São Jorge	T	15.0132	-24.4290	São Filipe	CV	602
+São Brissos	T	38.0720	-7.9465	Beja	PT	572
+Saota-Sokoro	T	9.6770	-4.1432	Zanzan	CI	570
+São Matias	T	38.1093	-7.8564	Beja	PT	569
+São Jorge	T	39.6352	-8.8466	Leiria	PT	566
+Saou	T	44.6459	5.0629	Auvergne-Rhône-Alpes	FR	513
+Sao Hai	T	14.5498	100.8444	Saraburi	TH
+Saonek	T	-0.4379	130.7559	Southwest Papua	ID
+São Domingos do Guaporé	T	-12.0752	-64.0269	Rondônia	BR
+São Francisco de Itabapoana	T	-21.4775	-41.1078	Rio de Janeiro	BR
+São Francisco do Oeste	T	-5.9993	-38.1708	Rio Grande do Norte	BR
+São José do Divino	T	-3.8104	-41.8331	Piauí	BR
+São José do Jacuípe	T	-11.4232	-39.8850	Bahia	BR
+São João da Canabrava	T	-6.8167	-41.3459	Piauí	BR
+São João das Missões	T	-14.8830	-44.0828	Minas Gerais	BR
+São João dos Angolares	T	0.1342	6.6494	São Tomé Island	ST
+São Julião	T	39.3227	-7.3111	Portalegre	PT
+São Luis do Piauí	T	-6.8264	-41.3233	Piauí	BR
+São Miguel do Passa Quatro	T	-17.0575	-48.6639	Goiás	BR
+São Pedro da Quilemba	T	-9.6835	14.7912	Cuanza Norte	AO
+São Roque do Canaã	T	-19.7393	-40.6578	Espírito Santo	BR
+São Sebastião da Vargem Alegre	T	-21.0718	-42.6379	Minas Gerais	BR
+São Sebastião do Anta	T	-19.4978	-41.9815	Minas Gerais	BR
+Lagoa de São Brás	s	37.7833	-25.4167	Azorerna	PT
+Lagoa de São Tiago	s	37.8500	-25.7667	Azorerna	PT
+Lagoa de São Tiago	s	37.9720	-8.2269	Beja	PT
+Loch Saorach	s	58.5333	-3.6667	Highland, Skottland	GB
+Rio São Vicente	a	41.2954	-7.5514	Vila Real	PT
+Rio de São Vicente	a	39.5833	-9.0333	Leiria	PT
+Río Saona	a	39.3594	-2.8267	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Saonica	a	45.1181	18.5242	Vukovar-Srijem	HR
+Saône	a	45.7283	4.8174	Rhône, Auvergne-Rhône-Alpes	FR

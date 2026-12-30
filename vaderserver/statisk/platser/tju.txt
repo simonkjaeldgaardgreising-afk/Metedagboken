@@ -1,0 +1,416 @@
+Tjusovoj	T	58.2891	57.8126	Perm	RU	50205	Chusovoy
+Tjudovo	T	59.1223	31.6812	Novgorod	RU	17377	Chudovo
+Tjulakivka	T	46.3586	32.3509	Kherson	UA	2938	Chulakivka
+Tjudö	T	60.3333	19.9500	Ålands landsbygd	AX	2630
+Lill-Tjulträsket	s	65.9679	15.8972	Sorsele kommun	SE
+Lill-Tjuvtjärnen	s	62.7694	17.4595	Viksjö, Härnösands kommun	SE
+Lilla Tjulträsk	s	65.9667	15.8667	Västerbotten	SE
+Nedre Tjuagylet	s	56.3020	14.9641	Åryd, Karlshamns kommun	SE
+Nedre Tjuven	s	66.2326	21.7652	Råneå, Bodens kommun	SE
+Norra Tjuretjärnet	s	58.9450	11.9895	Dals-Ed kommun	SE
+Stor-Tjulträsket	s	65.9598	16.0037	Sorsele kommun	SE
+Stor-Tjuvtjärnen	s	62.7650	17.4712	Viksjö, Härnösands kommun	SE
+Stora Tjulträsk	s	65.9667	16.0000	Västerbotten	SE
+Stora Tjurgölen	s	58.1703	14.9468	Rinna, Boxholms kommun	SE
+Södra Tjuretjärnet	s	58.9413	11.9897	Håbol, Dals-Ed kommun	SE
+Tjudekjávrre	s	66.9318	20.3304	Gällivare kommun	SE
+Tjugensjöbäcken	a	57.5313	12.5107	Hyssna, Marks kommun	SE
+Tjugensjön	s	57.5284	12.5006	Hyssna, Marks kommun	SE
+Tjugestasjön	s	59.3715	15.3882	Glanshammar, Örebro kommun	SE
+Tjuhkaljuhka	a	65.3712	17.2953	Sorsele kommun	SE
+Tjuktjejávrásj	s	66.6810	18.6588	Jokkmokk, Jokkmokks kommun	SE
+Tjuktjeluokta	s	66.6807	18.7160	Jokkmokk, Jokkmokks kommun	SE
+Tjukttjiejávrrie	s	65.7217	19.0994	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjukttjure	s	65.4175	18.4154	Malå kommun	SE
+Tjultjärnbäcken	a	63.5372	12.6154	Åre kommun	SE
+Tjultjärnen	s	63.5241	12.5957	Åre kommun	SE
+Tjulviken	s	65.1409	21.6813	Piteå kommun	SE
+Tjulån	a	65.9513	16.1925	Sorsele kommun	SE
+Tjumsure	s	65.1822	17.0873	Stensele, Storumans kommun	SE
+Tjunken	s	59.5785	13.5540	Nedre Ullerud, Forshaga kommun	SE
+Tjuolakjågåsj	a	67.0126	18.7718	Jokkmokk, Jokkmokks kommun	SE
+Tjuolakjågåsj	s	67.0046	18.7686	Jokkmokk, Jokkmokks kommun	SE
+Tjuoldajávrásj	s	67.0314	19.8977	Gällivare kommun	SE
+Tjuoldajåhkå	a	67.0400	17.5504	Jokkmokk, Jokkmokks kommun	SE
+Tjuoldajåhkå	a	67.1211	17.3359	Jokkmokk, Jokkmokks kommun	SE
+Tjuolgojjávrásj	s	66.7208	20.4597	Jokkmokk, Jokkmokks kommun	SE
+Tjuolok	s	66.1075	17.2800	Arjeplog, Arjeplogs kommun	SE
+Tjuoltabäcken	a	66.7658	20.3993	Jokkmokk, Jokkmokks kommun	SE
+Tjuoltajaure	s	67.6833	18.8333	Norrbotten	SE
+Tjuonajokk	a	68.2447	19.0407	Norrbotten	SE
+Tjuonjajaure	s	68.2799	18.9579	Norrbotten	SE
+Tjuorgukluokta	s	66.4352	17.4368	Arjeplog, Arjeplogs kommun	SE
+Tjuorrebäcken	a	65.6993	18.5283	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuorrejávrátj	s	66.1229	18.1718	Arjeplog, Arjeplogs kommun	SE
+Tjuorrejávrátj	s	66.1573	18.0549	Arjeplog, Arjeplogs kommun	SE
+Tjuorretjärnen	s	66.1234	18.1719	Arjeplog, Arjeplogs kommun	SE
+Tjuorretjärnen	s	66.1578	18.0548	Arjeplog, Arjeplogs kommun	SE
+Tjuoutjajaure	s	66.7363	18.9105	Norrbotten	SE
+Tjuoutjajaure	s	67.2667	19.4000	Norrbotten	SE
+Tjuovgasjávrrie	s	65.8268	19.9075	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovgudimjåhkå	a	66.8647	20.5948	Gällivare kommun	SE
+Tjuovtjajávrre	s	66.5739	20.6193	Jokkmokk, Jokkmokks kommun	SE
+Tjuovttjajávrre	s	66.7405	18.8557	Jokkmokk, Jokkmokks kommun	SE
+Tjuovttjajávrre	s	67.2656	19.3975	Gällivare kommun	SE
+Tjuovttjajávrre	s	67.2664	19.3628	Gällivare kommun	SE
+Tjuovttjajávrrie	s	65.4031	19.7223	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovttjajåhkå	a	66.7491	18.9533	Jokkmokk, Jokkmokks kommun	SE
+Tjuovttjaluobbale	s	65.5443	19.6158	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovttjasuvvane	a	65.3130	17.3380	Sorsele kommun	SE
+Tjuovttjure	s	65.5535	16.9964	Sorsele kommun	SE
+Tjuovttjure	s	65.6352	19.2434	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovttjure	s	65.6733	19.8612	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovttjurejuhka	a	65.6452	19.9580	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuovávrre	s	66.7496	20.5735	Jokkmokk, Jokkmokks kommun	SE
+Tjuppesmyrbäcken	a	65.4312	16.7813	Sorsele kommun	SE
+Tjupstjärnen	s	65.0839	15.2356	Vilhelmina kommun	SE
+Tjurabäck	a	56.2883	15.8537	Ramdala, Karlskrona kommun	SE
+Tjurabäcken	a	59.4130	14.8577	Viker, Nora kommun	SE
+Tjuradöden	a	58.7275	14.5996	Tived, Laxå kommun	SE
+Tjurasjö	s	55.9362	13.5370	Höör, Höörs kommun	SE
+Tjuredasjön	s	57.0446	14.8197	Tjureda, Växjö kommun	SE
+Tjurevattnen	s	58.8947	11.6271	Naverstad, Tanums kommun	SE
+Tjurflyet	s	59.8656	14.5621	Hällefors kommun	SE
+Tjurgölen	s	56.6021	15.7504	Vissefjärda, Emmaboda kommun	SE
+Tjurgölen	s	58.1076	15.3288	Ulrika, Linköpings kommun	SE
+Tjurken	s	56.4486	15.0965	Backaryd, Ronneby kommun	SE
+Tjurken	s	56.8428	14.2842	Vislanda, Alvesta kommun	SE
+Tjurken	s	57.4528	14.9290	Myresjö, Vetlanda kommun	SE
+Tjurkgölen	s	56.4427	15.1059	Backaryd, Ronneby kommun	SE
+Tjurkällan	s	59.6570	14.6572	Grythyttan, Hällefors kommun	SE
+Tjurkällan	s	60.2972	14.3031	Nås, Vansbro kommun	SE
+Tjurköviken	s	56.7066	14.1852	Agunnaryd, Ljungby kommun	SE
+Tjurlången	s	59.3657	15.7891	Götlunda, Arboga kommun	SE
+Tjurlångsbäcken	a	59.3362	15.8170	Götlunda, Arboga kommun	SE
+Tjurmyrtjärnen	s	61.4939	15.1241	Ore, Rättviks kommun	SE
+Tjurnatjärnen	s	66.3890	20.3341	Jokkmokk, Jokkmokks kommun	SE
+Tjurruoke	s	65.5993	19.3476	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjursbergssjön	s	58.3936	13.6226	Norra Lundby, Skara kommun	SE
+Tjursbosjön	s	57.7132	16.4043	Gladhammar, Västerviks kommun	SE
+Tjurshultagölen	s	57.6517	14.0158	Månsarp, Jönköpings kommun	SE
+Tjursjön	s	59.1325	18.3204	Österhaninge, Haninge kommun	SE
+Tjurtjärnen	s	59.3985	12.5682	Glava, Arvika kommun	SE
+Tjurviktjärnen	s	58.7272	11.1772	Tanum, Tanums kommun	SE
+Tjusjöbäcken	a	64.0201	16.9465	Åsele kommun	SE
+Tjusjön	s	64.0160	16.9169	Dorotea kommun	SE
+Tjusjön	s	64.1336	16.6740	Dorotea kommun	SE
+Tjusjöån	a	64.1408	16.6332	Dorotea kommun	SE
+Tjuskávrre	s	66.8518	17.9255	Jokkmokk, Jokkmokks kommun	SE
+Tjustgölen	s	57.5082	16.5875	Misterhult, Oskarshamns kommun	SE
+Tjuståsasjön	s	57.2174	16.3480	Döderhult, Oskarshamns kommun	SE
+Tjutarebäcken	a	58.5609	11.6459	Svarteborg, Munkedals kommun	SE
+Tjutarydsbäcken	a	57.1371	14.0026	Värnamo kommun	SE
+Tjutebäcken	a	55.9681	12.9183	Ottarp, Helsingborg kommun	SE
+Tjutejaure	s	67.4333	20.1833	Norrbotten	SE
+Tjutejokk	a	67.4833	20.0833	Norrbotten	SE
+Tjutejokko	a	67.2833	20.4500	Norrbotten	SE
+Tjuthultebäcken	a	58.7681	15.7313	Hällestad, Finspångs kommun	SE
+Tjuthultegölen	s	58.7627	15.7356	Hällestad, Finspångs kommun	SE
+Tjuthulten	s	58.7645	15.7373	Hällestad, Finspångs kommun	SE
+Tjutingen	s	57.7151	16.5541	Gladhammar, Västerviks kommun	SE
+Tjuvakärrsbäcken	a	57.5482	13.5700	Ljungsarp, Tranemo kommun	SE
+Tjuvaputten	s	57.5504	12.3391	Sätila, Marks kommun	SE
+Tjuvasjön	s	57.2262	12.3873	Sällstorp, Varbergs kommun	SE
+Tjuvatjärnen	s	57.8564	12.7096	Töllsjö, Bollebygds kommun	SE
+Tjuvatjärnen	s	62.2257	15.9602	Ramsjö, Ljusdals kommun	SE
+Tjuvatjärnsbäcken	a	62.2111	15.9888	Ramsjö, Ljusdals kommun	SE
+Tjuvbäcken	a	64.0288	16.6678	Bodum, Strömsunds kommun	SE
+Tjuvbäcken	a	66.0143	22.3815	Råneå, Luleå kommun	SE
+Tjuvbäcken	a	66.1855	22.5173	Töre, Kalix kommun	SE
+Tjuvdalsbäcken	a	58.3079	13.6567	Häggum, Skövde kommun	SE
+Tjuvesjöarna	s	58.4750	11.9867	Torp, Färgelanda kommun	SE
+Tjuvetjärnen	s	59.0263	11.7393	Töftedal, Dals-Ed kommun	SE
+Tjuvfallet	a	58.2818	12.2782	Trollhättan kommun	SE
+Tjuvfiskartjärnen	s	62.8775	13.3254	Storsjö, Bergs kommun	SE
+Tjuvfiskartjärnen	s	64.4023	14.8090	Frostviken, Strömsunds kommun	SE
+Tjuvflyen	s	60.0316	12.9913	Lysvik, Sunne kommun	SE
+Tjuvhålsbäcken	a	62.7634	17.5409	Stigsjö, Härnösands kommun	SE
+Tjuvkistan	s	61.7218	17.2656	Hälsingtuna, Hudiksvalls kommun	SE
+Tjuvkälbäcken	a	63.8136	19.0753	Nordmaling, Nordmalings kommun	SE
+Tjuvkällbäck	a	61.3259	14.1340	Älvdalen, Älvdalens kommun	SE
+Tjuvloktjärnen	s	62.0958	14.0014	Sveg, Härjedalens kommun	SE
+Tjuvmobäcken	a	58.4713	14.0128	Locketorp, Skövde kommun	SE
+Tjuvmossabäcken	a	66.2495	21.3114	Råneå, Bodens kommun	SE
+Tjuvmossatjärnen	s	66.2409	21.2986	Råneå, Bodens kommun	SE
+Tjuvmyrbäcken	a	63.3547	12.5887	Åre kommun	SE
+Tjuvmyrbäcken	a	63.7561	19.1801	Nordmaling, Nordmalings kommun	SE
+Tjuvmyrbäcken	a	65.7282	21.2183	Älvsby, Älvsbyns kommun	SE
+Tjuvmårdseltjärnen	s	66.2320	21.2765	Edefors, Bodens kommun	SE
+Tjuvsjöbäcken	a	57.5718	12.2719	Älvsåker, Kungsbacka kommun	SE
+Tjuvsjön	s	57.5732	12.2993	Älvsåker, Kungsbacka kommun	SE
+Tjuvsjön	s	58.9558	14.4561	Finnerödja, Laxå kommun	SE
+Tjuvsjön	s	63.1051	17.0954	Långsele, Sollefteå kommun	SE
+Tjuvtjärn	s	62.2333	15.9500	Gävleborg	SE
+Tjuvtjärnarna	s	64.1960	15.0877	Ström, Strömsunds kommun	SE
+Tjuvtjärnen	s	59.7237	13.6422	Älvsbacka, Karlstads kommun	SE
+Tjuvtjärnen	s	59.8727	15.9652	Västervåla, Fagersta kommun	SE
+Tjuvtjärnen	s	59.9246	14.7228	Hällefors kommun	SE
+Tjuvtjärnen	s	63.6458	19.9525	Hörnefors, Umeå kommun	SE
+Tjuvtjärnen	s	64.0357	16.6960	Bodum, Strömsunds kommun	SE
+Tjuvtjärnen	s	65.1121	19.1665	Malå kommun	SE
+Tjuvtjärnen	s	65.8702	15.8331	Sorsele kommun	SE
+Tjuvtjärnet	s	57.8187	12.0581	Angered, Göteborgs kommun	SE
+Tjuvtjärnsbäcken	a	62.7627	17.4753	Stigsjö, Härnösands kommun	SE
+Tjuvvarpet	s	63.6793	20.2220	Umeå kommun	SE
+Tjuvvielgejávrrie	s	65.7820	19.7870	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuörriejuhka	a	65.6829	18.5533	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuötsietiemjávrátje	s	65.7305	18.5343	Arvidsjaur, Arvidsjaurs kommun	SE
+Övre Tjuagylet	s	56.3038	14.9586	Hällaryd, Karlshamns kommun	SE
+Övre Tjuven	s	66.2345	21.7630	Råneå, Bodens kommun	SE
+Tjuahkeretjonne	s	64.5800	13.1042	Namsskogan, Trøndelag fylke	NO
+Tjuahpa-johke	a	64.8855	13.6442	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Tjuahpa-joke	a	64.8461	13.7481	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Tjudalstjørna	s	63.1095	10.1998	Melhus, Trøndelag fylke	NO
+Tjuggbäcken	a	63.3338	21.2785	Vaasa, Österbotten	FI
+Tjuhedlerstjørna	s	58.3954	6.1821	Sokndal, Rogaland fylke	NO
+Tjukkedalsbekken	a	59.9042	6.7001	Ullensvang, Vestland fylke	NO
+Tjukkhetlvatnet	s	60.7519	5.1285	Alver, Vestland fylke	NO
+Tjukkrøstgrova	a	62.4973	7.1022	Vestnes, Møre og Romsdal	NO
+Tjukkskogelva	a	68.3166	14.5886	Vågan, Nordland fylke	NO
+Tjukkslættbekken	a	63.0995	8.9134	Surnadal, Møre og Romsdal	NO
+Tjurdalsbekken	a	64.5079	12.0481	Overhalla, Trøndelag fylke	NO
+Tjurrmovatn	s	59.0734	7.4396	Valle, Agder fylke	NO
+Tjurrubudalsbekken	a	63.3405	12.0072	Meråker, Trøndelag fylke	NO
+Tjurrufjellbekken	a	63.9686	11.9291	Steinkjer, Trøndelag fylke	NO
+Tjurrumilbekken	a	63.3920	10.7745	Malvik, Trøndelag fylke	NO
+Tjurubekken	a	63.2622	11.8064	Meråker, Trøndelag fylke	NO
+Tjurubekken	a	63.4608	11.4922	Stjørdal, Trøndelag fylke	NO
+Tjurububekken	a	63.4498	11.3448	Stjørdal, Trøndelag fylke	NO
+Tjurudalsbekken	a	64.1045	11.8004	Steinkjer, Trøndelag fylke	NO
+Tjurudalsbekken	a	64.1316	11.5599	Steinkjer, Trøndelag fylke	NO
+Tjurutjern	s	59.8298	9.7156	Øvre Eiker, Buskerud	NO
+Tjusterby Träsk	s	60.3874	25.5313	Porvoo, Nyland	FI
+Tjusträsk	s	60.1590	24.2210	Helsinki sub-region, Nyland	FI
+Tjuvavatnet	s	61.9887	5.9036	Stad, Vestland fylke	NO
+Tjuvdalsbekken	a	62.7828	8.3997	Sunndal, Møre og Romsdal	NO
+Tjuvdalsbekken	a	63.2618	10.4069	Trondheim, Trøndelag fylke	NO
+Tjuvdalsbekken	a	63.8813	12.0290	Verdal, Trøndelag fylke	NO
+Tjuvdalselva	a	67.3463	15.3341	Fauske, Nordland fylke	NO
+Tjuvdalsvatnet	s	62.6943	8.6081	Sunndal, Møre og Romsdal	NO
+Tjuvekjeldaradn	a	61.1381	9.1814	Øystre Slidre, Innlandet fylke	NO
+Tjuvelva	a	68.2418	16.9508	Narvik, Nordland fylke	NO
+Tjuventjernbekken	a	60.1457	9.9443	Modum, Buskerud	NO
+Tjuverihallvatnet	s	60.5054	8.7140	Nesbyen, Buskerud	NO
+Tjuvesteintjednet	s	61.1023	9.6077	Etnedal, Innlandet fylke	NO
+Tjuvetjørn	s	60.2583	8.8173	Nore og Uvdal, Buskerud	NO
+Tjuvgodstjern	s	59.5230	11.5338	Marker, Østfold fylke	NO
+Tjuvholbekken	a	64.1786	10.3480	Åfjord, Trøndelag fylke	NO
+Tjuvholtjernet	s	61.3565	9.6520	Gausdal, Innlandet fylke	NO
+Tjuvholtjørn	s	62.6274	10.6375	Tynset, Innlandet fylke	NO
+Tjuvhusdalsløken	a	68.2091	13.8335	Vestvågøy, Nordland fylke	NO
+Tjuvhusdalsvatnet	s	68.2084	13.8317	Vestvågøy, Nordland fylke	NO
+Tjuvhyttjønne	s	60.2234	7.9036	Nore og Uvdal, Buskerud	NO
+Tjuvhåmmårtjørna	s	63.1267	10.9766	Selbu, Trøndelag fylke	NO
+Tjuviktjønna	s	58.0882	7.9194	Kristiansand, Agder fylke	NO
+Tjuvkjellartjørnan	s	60.4307	8.3718	Hol, Buskerud	NO
+Tjuvlibekken	a	66.3473	14.0392	Rana, Nordland fylke	NO
+Tjuvlivatnet	s	70.1349	20.7372	Skjervøy, Troms fylke	NO
+Tjuvmoelva	a	69.1972	19.0393	Balsfjord, Troms fylke	NO
+Tjuvskjerelva	a	68.7171	17.4015	Gratangen, Troms fylke	NO
+Tjuvskjervatnet	s	68.7105	17.3767	Gratangen, Troms fylke	NO
+Tjuvtjenn	s	59.0212	9.1350	Drangedal, Telemark fylke	NO
+Tjuvtjern	s	60.8591	9.9009	Nordre Land, Innlandet fylke	NO
+Tjuvtjernbekken	a	59.7865	10.1274	Drammen, Buskerud	NO
+Tjuvtjønna	s	61.2131	12.6457	Trysil, Innlandet fylke	NO
+Tjuvtjønna	s	62.7648	12.0223	Røros, Trøndelag fylke	NO
+Tjuvtjønna	s	65.8823	13.3344	Vefsn, Nordland fylke	NO
+Tjuvtjørna	s	63.6458	11.2299	Levanger, Trøndelag fylke	NO
+Tjuvtjørna	s	66.1616	14.5192	Rana, Nordland fylke	NO
+Tjuvtjørni	s	62.0626	8.9459	Lesja, Innlandet fylke	NO
+Tjuvvatnet	s	59.7596	11.7699	Aurskog-Høland, Akershus fylke	NO
+Tjuvvatnet	s	70.5644	23.5143	Hammerfest, Finnmark fylke	NO
+Tjuvåstjern	s	60.5723	10.9032	Østre Toten, Innlandet fylke	NO
+Tjücher Leide	a	53.5620	7.7907	Niedersachsen	DE
+Tjüls-Wial	a	54.8775	8.3648	Schleswig-Holstein	DE
+Lilla Tjugesta	o	59.0169	16.5351	Sköldinge, Katrineholms kommun	SE
+Lilla Tjugesta	o	59.1160	14.9146	Hackvad, Lekebergs kommun	SE
+Lilla Tjuråsen	o	58.7089	14.6992	Hammar, Askersunds kommun	SE
+Lilla Tjustersby	o	59.8552	13.2201	Sunne kommun	SE
+Lilla Tjustvik	o	59.3055	18.3505	Gustavsberg, Värmdö kommun	SE
+Lilla Tjuttorp	o	58.2478	13.2856	Norra Vånga, Vara kommun	SE
+Norra Tjurkhult	o	56.4414	15.1113	Backaryd, Ronneby kommun	SE
+Norra Tjuståsa	o	57.2321	16.3569	Döderhult, Oskarshamns kommun	SE
+Stora Tjugesta	o	59.0211	16.5312	Sköldinge, Katrineholms kommun	SE
+Stora Tjugesta	o	59.1080	14.8909	Edsberg, Lekebergs kommun	SE
+Stora Tjuråsen	o	58.7078	14.7011	Hammar, Askersunds kommun	SE
+Stora Tjuttorp	o	58.2445	13.2676	Norra Vånga, Vara kommun	SE
+Södra Tjurkhult	o	56.4399	15.1291	Backaryd, Ronneby kommun	SE
+Södra Tjust	o	57.6778	16.6251	Västrum, Västerviks kommun	SE
+Södra Tjuståsa	o	57.2287	16.3648	Döderhult, Oskarshamns kommun	SE
+Tjuavttjajávrrie	o	65.4048	19.7552	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjugaboda	o	56.7740	14.2808	Agunnaryd, Ljungby kommun	SE
+Tjugby	o	58.2894	14.7334	Heda, Ödeshögs kommun	SE
+Tjugeboda	o	56.7038	14.7636	Kalvsvik, Växjö kommun	SE
+Tjugentorp	o	58.5141	16.5821	Östra Ny, Norrköpings kommun	SE
+Tjugesta	o	59.0566	16.3576	Floda, Katrineholms kommun	SE
+Tjugesta	o	59.3610	15.4098	Glanshammar, Örebro kommun	SE
+Tjugmyr	o	61.2897	13.8284	Älvdalen, Älvdalens kommun	SE
+Tjugomålen	o	58.2706	15.8107	Vist, Linköpings kommun	SE
+Tjugosjö	o	56.7044	15.3160	Ljuder, Lessebo kommun	SE
+Tjuk	o	57.9962	15.7158	Västra Eneby, Kinda kommun	SE
+Tjukahall	o	56.7775	15.7831	Madesjö, Nybro kommun	SE
+Tjuke	o	59.0603	12.6687	Åmål, Åmåls kommun	SE
+Tjuls	o	57.4571	18.2394	Eskelhem, Gotland kommun	SE
+Tjulsta	o	59.5060	17.2817	Kungs-Husby, Enköpings kommun	SE
+Tjulsta rusthåll	o	59.4991	17.2883	Veckholm, Enköpings kommun	SE
+Tjulstaholm	o	59.4846	17.2876	Veckholm, Enköpings kommun	SE
+Tjulträsk	o	65.9653	16.1224	Sorsele kommun	SE
+Tjulträsk	o	65.9683	16.0729	Sorsele kommun	SE
+Tjunnaryd	o	57.5100	14.9426	Björkö, Vetlanda kommun	SE
+Tjuonajåkk	o	67.6195	19.0247	Gällivare kommun	SE
+Tjurbacken	o	58.0614	11.9616	Ucklum, Stenungsunds kommun	SE
+Tjurberg	o	59.8745	13.6874	Sunnemo, Hagfors kommun	SE
+Tjurbergstäppan	o	59.8775	13.6889	Sunnemo, Hagfors kommun	SE
+Tjureda	o	57.0397	14.8144	Tjureda, Växjö kommun	SE
+Tjurefall	o	57.5543	15.6941	Lönneberga, Hultsfreds kommun	SE
+Tjurekullen	o	58.2572	11.6931	Torp, Orust kommun	SE
+Tjurholmen	o	57.9659	12.1123	Romelanda, Kungälvs kommun	SE
+Tjurkhultskvarn	o	56.4333	15.1167	Ronneby kommun	SE
+Tjurkö	o	56.1167	15.6167	Karlskrona kommun	SE
+Tjurkö	o	56.7162	14.2044	Agunnaryd, Ljungby kommun	SE
+Tjurlångsgården	o	59.3635	15.8073	Arboga kommun	SE
+Tjursbo	o	57.7240	16.3980	Gladhammar, Västerviks kommun	SE
+Tjurshult	o	57.4952	16.4846	Misterhult, Oskarshamns kommun	SE
+Tjurshult	o	57.6594	14.0097	Månsarp, Jönköpings kommun	SE
+Tjurskullen	o	57.4267	14.3549	Svenarum, Vaggeryds kommun	SE
+Tjursta	o	59.1345	18.2116	Österhaninge, Haninge kommun	SE
+Tjurstorp	o	57.6434	15.6727	Rumskulla, Vimmerby kommun	SE
+Tjursåker	o	59.6897	17.0712	Vårfrukyrka, Enköpings kommun	SE
+Tjurtorp	o	58.2582	14.7995	Rök, Ödeshögs kommun	SE
+Tjurvallshult	o	58.5203	13.7163	Lerdala, Skövde kommun	SE
+Tjurås	o	57.8136	12.4207	Skallsjö, Lerums kommun	SE
+Tjusarstigen	o	59.3224	18.4544	Värmdö kommun	SE
+Tjusbol	o	59.6006	13.4944	Nedre Ullerud, Forshaga kommun	SE
+Tjusby	o	56.8134	16.7638	Gärdslösa, Borgholms kommun	SE
+Tjuse	o	59.3258	15.1966	Hovsta, Örebro kommun	SE
+Tjusebotorp	o	59.3195	15.1622	Örebro kommun	SE
+Tjusebotorp	o	59.3222	15.1890	Hovsta, Örebro kommun	SE
+Tjusentorp	o	58.2854	15.8741	Grebo, Åtvidabergs kommun	SE
+Tjuserum	o	57.8968	15.9672	Hycklinge, Kinda kommun	SE
+Tjushult	o	56.5227	13.7541	Traryd, Markaryds kommun	SE
+Tjushult	o	56.5585	13.7419	Traryd, Markaryds kommun	SE
+Tjusjökojan	o	64.0135	16.9291	Åsele kommun	SE
+Tjust	o	56.9044	13.7176	Bolmsö, Ljungby kommun	SE
+Tjust	o	58.2884	12.9358	Long, Vara kommun	SE
+Tjusta	o	59.5988	17.6323	Håtuna, Upplands-Bro kommun	SE
+Tjusta	o	59.6032	17.9861	Skånela, Sigtuna kommun	SE
+Tjusta	o	59.6715	18.2681	Kårsta, Vallentuna kommun	SE
+Tjustad	o	58.0579	15.6743	Västra Eneby, Kinda kommun	SE
+Tjustad	o	58.0893	16.3580	Ukna, Västerviks kommun	SE
+Tjustersby	o	59.8591	13.2198	Sunne kommun	SE
+Tjustgöl	o	57.5109	16.5811	Misterhult, Oskarshamns kommun	SE
+Tjusthult	o	57.4766	15.3554	Ökna, Vetlanda kommun	SE
+Tjustlycke	o	57.6021	16.2057	Tuna, Vimmerby kommun	SE
+Tjustorp	o	55.5420	14.1134	Smedstorp, Tomelilla kommun	SE
+Tjustorp	o	55.5714	13.1542	Skabersjö, Svedala kommun	SE
+Tjustorp	o	58.2941	14.0604	Fridene, Hjo kommun	SE
+Tjustorp	o	58.3598	13.0791	Saleby, Lidköpings kommun	SE
+Tjustorp	o	58.4840	13.4568	Skälvum, Götene kommun	SE
+Tjustorpet	o	57.2950	14.8210	Fröderyd, Vetlanda kommun	SE
+Tjustvik	o	59.3109	18.3536	Gustavsberg, Värmdö kommun	SE
+Tjuståsa	o	57.2306	16.3601	Döderhult, Oskarshamns kommun	SE
+Tjusvik	o	59.2034	18.6774	Nämdö, Värmdö kommun	SE
+Tjutaryd	o	57.1303	14.0117	Värnamo kommun	SE
+Tjutboda	o	62.7373	14.8537	Bodsjö, Bräcke kommun	SE
+Tjutebro	o	55.9770	12.9612	Ottarp, Helsingborg kommun	SE
+Tjutebro	o	55.9796	12.9361	Ekeby, Bjuvs kommun	SE
+Tjuttorp	o	58.8000	15.8400	Risinge, Finspångs kommun	SE
+Tjuvakroken	o	55.8991	13.3536	Bosarp, Eslövs kommun	SE
+Tjuvaröd	o	55.9279	13.5170	Bosjökloster, Höörs kommun	SE
+Tjuvbacken	o	65.6493	18.4628	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuveröd	o	58.9036	11.2513	Skee, Strömstads kommun	SE
+Tjuvesta	o	58.8370	17.2554	Tystberga, Nyköpings kommun	SE
+Tjuvholmen	o	58.7453	17.0859	Nyköping, Nyköpings kommun	SE
+Tjuvhult	o	56.3980	12.9801	Hasslöv, Laholms kommun	SE
+Tjuvhult	o	56.8977	14.1907	Ryssby, Ljungby kommun	SE
+Tjuvhuset	o	58.7864	12.0316	Ödskölt, Bengtsfors kommun	SE
+Tjuvkil	o	57.8875	11.7269	Lycke, Kungälvs kommun	SE
+Tjuvklinten	o	58.5046	16.2582	Drothem, Söderköpings kommun	SE
+Tjuvkojan	o	61.4973	14.9941	Hamra, Ljusdals kommun	SE
+Tjuvmon	o	58.4759	14.0088	Locketorp, Skövde kommun	SE
+Tjuvskär	o	61.7091	17.1329	Idenor, Hudiksvalls kommun	SE
+Tjuvsled	o	58.4823	13.2325	Lidköping, Lidköpings kommun	SE
+Tjuvstenen	o	61.3749	16.6182	Rengsjö, Bollnäs kommun	SE
+Tjuvugnen	o	58.4833	11.3442	Tossene, Sotenäs kommun	SE
+Tjuvvattnet	o	63.8667	14.7000	Krokoms kommun	SE
+Tjuvön	o	56.4496	14.4802	Örkened, Osby kommun	SE
+Tjuvön	o	56.4559	14.4345	Örkened, Osby kommun	SE
+Tjuölbmie	o	65.3214	19.4338	Arvidsjaur, Arvidsjaurs kommun	SE
+Tjuda	o	60.1927	22.6975	Åboland-Turunmaa, Egentliga Finland	FI
+Tjugum	o	61.2167	6.5500	Sogndal, Vestland fylke	NO
+Tjura	o	60.4371	12.0985	Grue, Innlandet fylke	NO
+Tjusterby	o	60.3799	25.5465	Porvoo, Nyland	FI		Tyysteri
+Tjusterby	o	60.4296	25.9818	Loviisa, Nyland	FI
+Tjuvholmen	o	59.9063	10.7210	Oslo	NO
+Tjuvskjær	o	68.7211	17.4157	Gratangen, Troms fylke	NO
+Lilla Tjuvviken	v	57.2996	16.5161	Döderhult, Oskarshamns kommun	SE
+Norra Tjuvkullshålet	v	58.4959	16.9973	Jonsberg, Norrköpings kommun	SE
+Stora Tjuvviken	v	57.3021	16.5142	Döderhult, Oskarshamns kommun	SE
+Södra Tjuvkullshålet	v	58.4919	16.9974	Jonsberg, Norrköpings kommun	SE
+Tjugofyrahållen	v	58.6596	17.1816	Oxelösund, Oxelösunds kommun	SE
+Tjuktjeluokta	v	66.6816	18.7198	Jokkmokk, Jokkmokks kommun	SE
+Tjulviken	v	65.1402	21.6834	Piteå kommun	SE
+Tjuonáluoktta	v	65.6037	15.9841	Stensele, Storumans kommun	SE
+Tjuorgukluokta	v	66.4366	17.4525	Arjeplog, Arjeplogs kommun	SE
+Tjurabåset	v	58.6706	14.7053	Undenäs, Karlsborgs kommun	SE
+Tjuraviken	v	56.0805	15.7254	Sturkö, Karlskrona kommun	SE
+Tjuraviken	v	56.1521	15.4527	Förkärla, Ronneby kommun	SE
+Tjuraviken	v	56.8295	14.2911	Vislanda, Alvesta kommun	SE
+Tjurhagsviken	v	56.7328	16.3452	Åby, Kalmar kommun	SE
+Tjurhagsviken	v	58.1224	15.7169	Tjärstad, Kinda kommun	SE
+Tjurstorpeviken	v	57.6360	15.6826	Pelarne, Vimmerby kommun	SE
+Tjursviken	v	59.6446	15.5882	Västra Skedvi, Köpings kommun	SE
+Tjurtorpviken	v	59.6570	14.7860	Järnboås, Nora kommun	SE
+Tjurvikbukten	v	58.7273	11.1735	Tanum, Tanums kommun	SE
+Tjurviken	v	59.3488	13.7451	Väse, Karlstads kommun	SE
+Tjurviken	v	59.5758	14.7495	Nora kommun	SE
+Tjurviken	v	63.6316	19.0624	Gideå, Örnsköldsviks kommun	SE
+Tjusby fjärd	v	56.8061	16.7977	Gärdslösa, Borgholms kommun	SE
+Tjusthultaviken	v	57.4828	15.3475	Ökna, Vetlanda kommun	SE
+Tjustviken	v	58.3510	16.2148	Östra Ryd, Söderköpings kommun	SE
+Tjustviksviken	v	59.3123	18.3509	Gustavsberg, Värmdö kommun	SE
+Tjutsjön	v	59.0672	14.6329	Skagershult, Laxå kommun	SE
+Tjuttorpviken	v	58.7972	15.8274	Risinge, Finspångs kommun	SE
+Tjutviken	v	59.0672	14.6209	Skagershult, Laxå kommun	SE
+Tjuvahålan	v	56.6412	12.7330	Söndrum, Halmstads kommun	SE
+Tjuvahålet	v	56.0706	15.7368	Torhamn, Karlskrona kommun	SE
+Tjuvakrok	v	56.1241	14.9784	Hällaryd, Karlshamns kommun	SE
+Tjuvaviken	v	57.0653	13.4234	Långaryd, Hylte kommun	SE
+Tjuvaviken	v	58.6333	14.5904	Undenäs, Karlsborgs kommun	SE
+Tjuvaviken	v	60.7905	14.7677	Leksand, Leksands kommun	SE
+Tjuvdalshålan	v	59.0644	12.7049	Åmål, Åmåls kommun	SE
+Tjuve kile	v	58.1103	11.6837	Stala, Orust kommun	SE
+Tjuvelthamn	v	56.4512	12.5450	Torekov, Båstads kommun	SE
+Tjuvemossebukten	v	58.4823	11.9756	Torp, Färgelanda kommun	SE
+Tjuvgropen	v	59.1351	18.7990	Nämdö, Värmdö kommun	SE
+Tjuvhamnen	v	60.2948	18.5001	Börstil, Östhammars kommun	SE
+Tjuvholmssundet	v	58.6839	13.2241	Otterstad, Lidköpings kommun	SE
+Tjuvholmsundet	v	65.5395	22.1765	Nederluleå, Luleå kommun	SE
+Tjuvholmsviken	v	63.1951	15.4440	Stugun, Ragunda kommun	SE
+Tjuvhålet	v	58.3540	11.3125	Askum, Sotenäs kommun	SE
+Tjuvhålsviken	v	61.2498	16.9086	Söderala, Söderhamns kommun	SE
+Tjuvkile	v	57.8860	11.7163	Lycke, Kungälvs kommun	SE
+Tjuvkleven	v	59.1382	18.6718	Nämdö, Värmdö kommun	SE
+Tjuvkroksviken	v	58.9363	18.0019	Ösmo, Nynäshamns kommun	SE
+Tjuvkullsflagen	v	58.4934	16.9952	Jonsberg, Norrköpings kommun	SE
+Tjuvkällaviken	v	59.4481	16.4863	Torshälla, Eskilstuna kommun	SE
+Tjuvsund	v	58.2637	11.4909	Dragsmark, Uddevalla kommun	SE
+Tjuvsundet	v	63.8324	16.2554	Fjällsjö, Strömsunds kommun	SE
+Tjuvuddsviken	v	59.5084	17.0773	Aspö, Strängnäs kommun	SE
+Tjuvuddviken	v	64.0636	20.2395	Umeå kommun	SE
+Tjuvvarpet	v	59.1267	18.6711	Nämdö, Värmdö kommun	SE
+Tjuvvik	v	58.2434	11.5702	Dragsmark, Uddevalla kommun	SE
+Tjuvviken	v	57.4799	16.6915	Misterhult, Oskarshamns kommun	SE
+Tjuvviken	v	58.0752	15.0331	Blåvik, Boxholms kommun	SE
+Tjuvviken	v	58.1626	15.9166	Kättilstad, Kinda kommun	SE
+Tjuvviken	v	58.2245	16.4589	Ringarum, Valdemarsviks kommun	SE
+Tjuvviken	v	58.6258	13.2019	Otterstad, Lidköpings kommun	SE
+Tjuvviken	v	58.9280	16.9649	Lid, Nyköpings kommun	SE
+Tjuvviken	v	58.9457	14.0083	Amnehärad, Gullspångs kommun	SE
+Tjuvviken	v	59.0465	12.7756	Tveta, Säffle kommun	SE
+Tjuvviken	v	59.3237	13.7433	Väse, Karlstads kommun	SE
+Tjuvviken	v	62.8980	14.8413	Bodsjö, Bräcke kommun	SE
+Tjuvviken	v	63.8147	20.5972	Sävar, Umeå kommun	SE
+Tjuvviken	v	64.5080	19.9087	Burträsk, Skellefteå kommun	SE
+Tjuölbmie	v	65.3222	19.4387	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Tjuvnäsasundet	v	59.1859	15.5968	Stora Mellösa, Örebro kommun	SE

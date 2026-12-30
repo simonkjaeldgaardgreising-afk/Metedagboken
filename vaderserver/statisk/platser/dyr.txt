@@ -1,0 +1,213 @@
+Stora Dyrön	T	57.9288	11.6150	Tjörns kommun	SE
+Dyras	s	65.6778	19.1847	Arvidsjaur, Arvidsjaurs kommun	SE
+Dyrasbäcken	a	65.6706	19.2080	Arvidsjaur, Arvidsjaurs kommun	SE
+Dyrbäcken	a	64.7409	20.8443	Skellefteå kommun	SE
+Dyresfljottjärnen	s	60.8891	13.9235	Venjan, Mora kommun	SE
+Dyrhuvudet	s	57.8398	12.5557	Hemsjö, Alingsås kommun	SE
+Dyrkullstjärnen	s	62.3213	16.7714	Tuna, Sundsvalls kommun	SE
+Dyrkulltjärnen	s	62.6472	15.2914	Bräcke kommun	SE
+Dyrmyrtjärnen	s	62.9204	14.6973	Näs, Östersunds kommun	SE
+Dyrsjön	s	60.6504	13.4914	Malung, Malung-Sälens kommun	SE
+Dyrstjärnen	s	59.1946	11.8557	Torrskog, Bengtsfors kommun	SE
+Dyrtorpsbäcken	a	58.0276	11.8521	Spekeröd, Stenungsunds kommun	SE
+Dyrvallsbäcken	a	61.9188	16.8893	Bergsjö, Nordanstigs kommun	SE
+Dyrvallstjärnen	s	61.9093	16.8791	Norrbo, Hudiksvalls kommun	SE
+Dyrån	a	62.1286	17.2675	Gnarp, Nordanstigs kommun	SE
+Dyrabekken	a	60.1933	5.8970	Bjørnafjorden, Vestland fylke	NO
+Dyrabotntjørna	s	59.7712	6.4474	Sauda, Rogaland fylke	NO
+Dyrabottsvatnet	s	60.7452	5.7704	Vaksdal, Vestland fylke	NO
+Dyradalsvatnet	s	60.4791	6.0543	Kvam, Vestland fylke	NO
+Dyragravvatnet	s	59.1896	6.5767	Hjelmeland, Rogaland fylke	NO
+Dyragravvatnet,store	s	59.1273	6.1359	Strand, Rogaland fylke	NO
+Dyranesbekken	a	58.8013	5.8672	Sandnes, Rogaland fylke	NO
+Dyranosvotni	s	60.7562	7.5213	Aurland, Vestland fylke	NO
+Dyranuttjørna	s	58.8042	5.8594	Sandnes, Rogaland fylke	NO
+Dyraskarbekken	a	60.3596	6.0418	Kvam, Vestland fylke	NO
+Dyraskarvatnet	s	59.6166	5.6168	Vindafjord, Rogaland fylke	NO
+Dyratjønnet	s	62.1939	8.9087	Lesja, Innlandet fylke	NO
+Dyratjørna	s	58.8069	6.1893	Gjesdal, Rogaland fylke	NO
+Dyratjørna	s	60.1264	5.8720	Kvam, Vestland fylke	NO
+Dyratjørnane	s	60.4051	7.6009	Eidfjord, Vestland fylke	NO
+Dyravatnet	s	64.5123	11.3897	Namsos, Trøndelag fylke	NO
+Dyrbakkbekken	a	60.0009	10.1672	Modum, Buskerud	NO
+Dyrbakkvatnet	s	62.0788	7.3945	Stranda, Møre og Romsdal	NO
+Dyrbeinlivatn,øvre	s	63.3038	9.2649	Heim, Trøndelag fylke	NO
+Dyrbendlibekken	a	63.3018	9.2330	Heim, Trøndelag fylke	NO
+Dyrbenktjørna	s	65.2310	12.7036	Bindal, Nordland fylke	NO
+Dyrbergtjørna	s	65.4580	12.8899	Brønnøy, Nordland fylke	NO
+Dyrdalselva	a	60.3382	5.5084	Bergen, Vestland fylke	NO
+Dyrdalselva	a	62.8213	7.3270	Hustadvika, Møre og Romsdal	NO
+Dyrdalselvi	a	60.9675	6.9287	Aurland, Vestland fylke	NO
+Dyrdalsgrovi	a	61.1348	6.3313	Sogndal, Vestland fylke	NO
+Dyrdalstjønn	s	59.5110	8.9645	Notodden, Telemark fylke	NO
+Dyrdalstjønnane	s	59.8342	7.4398	Vinje, Telemark fylke	NO
+Dyrdalstjørna	s	58.6326	6.4200	Eigersund, Rogaland fylke	NO
+Dyrdalstjørni	s	59.7095	7.4253	Vinje, Telemark fylke	NO
+Dyrdalsvatna	s	61.5411	5.5645	Kinn, Vestland fylke	NO
+Dyrdalsvatnet	s	59.6205	8.1939	Vinje, Telemark fylke	NO
+Dyrdalsvatnet	s	60.3511	5.5220	Bergen, Vestland fylke	NO
+Dyrdalsvatnet	s	61.3946	7.5845	Luster, Vestland fylke	NO
+Dyrdalsvatnet	s	62.4571	7.2702	Fjord, Møre og Romsdal	NO
+Dyrdalsvatnet	s	62.8209	7.3477	Hustadvika, Møre og Romsdal	NO
+Dyrdaltjernet	s	61.3318	8.5351	Vang, Innlandet fylke	NO
+Dyrdammen	s	67.6802	14.9414	Steigen, Nordland fylke	NO
+Dyrebotntjørne,nordre	s	60.7304	8.2811	Ål, Buskerud	NO
+Dyrebotntjørne,s	s	60.7265	8.2744	Ål, Buskerud	NO
+Dyrebotntjørni	s	60.7416	8.1679	Ål, Buskerud	NO
+Dyrebotnåne	a	60.7499	8.1624	Ål, Buskerud	NO
+Dyrebottjørnan	s	60.8678	8.2030	Ål, Buskerud	NO
+Dyrebottvatnet	s	61.1460	7.6899	Årdal, Vestland fylke	NO
+Dyredalsvatnet	s	61.2751	5.8065	Sunnfjord, Vestland fylke	NO
+Dyregravvatnet,fremste	s	62.0744	7.3614	Stranda, Møre og Romsdal	NO
+Dyregravvatnet,heimste	s	62.0713	7.3459	Stranda, Møre og Romsdal	NO
+Dyregrova	a	61.4816	5.8459	Sunnfjord, Vestland fylke	NO
+Dyrekuptjørni	s	60.5964	5.6495	Osterøy, Vestland fylke	NO
+Dyrelva	a	62.5776	6.7059	Ålesund, Møre og Romsdal	NO
+Dyrenestjønn	s	58.6580	8.6058	Froland, Agder fylke	NO
+Dyrenestjørna	s	61.0880	4.7780	Solund, Vestland fylke	NO
+Dyreråstjørna	s	61.1068	4.9934	Solund, Vestland fylke	NO
+Dyresbekken	a	59.2438	7.4293	Valle, Agder fylke	NO
+Dyreskorvatnet	s	61.0486	5.1645	Gulen, Vestland fylke	NO
+Dyreskreda	a	61.3111	6.5324	Sogndal, Vestland fylke	NO
+Dyrestitjørna	s	61.2558	5.2914	Fjaler, Vestland fylke	NO
+Dyrestjønna	s	61.6829	12.1675	Engerdal, Innlandet fylke	NO
+Dyrestjørn	s	59.2465	7.4113	Valle, Agder fylke	NO
+Dyrestjørnbekken	a	59.2432	7.4330	Valle, Agder fylke	NO
+Dyretjønn	s	58.6546	7.2502	Åseral, Agder fylke	NO
+Dyretjønn	s	58.7276	6.6357	Sirdal, Agder fylke	NO
+Dyretjørn	s	60.7452	8.6547	Ål, Buskerud	NO
+Dyrevatnet	s	58.5773	7.2864	Åseral, Agder fylke	NO
+Dyrgrova	a	65.1574	12.1628	Bindal, Nordland fylke	NO
+Dyrgrovbekken	a	63.2166	9.1210	Heim, Trøndelag fylke	NO
+Dyrgrovtjørnene,heimre	s	59.1101	6.6913	Sandnes, Rogaland fylke	NO
+Dyrgrovtjørnene,nordre	s	59.1173	6.6867	Sandnes, Rogaland fylke	NO
+Dyrgrovvatnet	s	58.9285	7.1358	Sirdal, Agder fylke	NO
+Dyrgrovvatnet	s	59.0896	7.0939	Sirdal, Agder fylke	NO
+Dyrgåstjernet	s	60.7450	11.5972	Løten, Innlandet fylke	NO
+Dyrhammarbekken	a	66.7334	13.8424	Meløy, Nordland fylke	NO
+Dyrhaugbekken	a	62.9241	7.3720	Hustadvika, Møre og Romsdal	NO
+Dyrhaugelva	a	66.0698	13.4426	Vefsn, Nordland fylke	NO
+Dyrhaugsvatnet	s	61.5705	7.9150	Luster, Vestland fylke	NO
+Dyrhaugtjørna	s	60.1279	5.8399	Bjørnafjorden, Vestland fylke	NO
+Dyrholgrova	a	61.8306	5.5114	Bremanger, Vestland fylke	NO
+Dyrkjeløken	a	62.9165	6.9910	Hustadvika, Møre og Romsdal	NO
+Dyrkollelva	a	60.8828	5.3720	Masfjorden, Vestland fylke	NO
+Dyrkolltjørn	s	59.2874	9.5435	Skien, Telemark fylke	NO
+Dyrkolltjørna	s	63.1805	8.0022	Aure, Møre og Romsdal	NO
+Dyrkollvatnet	s	60.9287	7.6838	Lærdal, Vestland fylke	NO
+Dyrkornvatnet	s	62.4144	6.9849	Fjord, Møre og Romsdal	NO
+Dyrlibekken	a	58.2677	6.8978	Kvinesdal, Agder fylke	NO
+Dyrlibekken	a	63.2786	9.1578	Heim, Trøndelag fylke	NO
+Dyrlibekkjen	a	58.6661	6.9157	Kvinesdal, Agder fylke	NO
+Dyrlielva	a	62.8302	7.8117	Molde, Møre og Romsdal	NO
+Dyrlimyrbekken	s	62.9271	8.0740	Gjemnes, Møre og Romsdal	NO
+Dyrlitjødn	s	58.3170	6.5627	Flekkefjord, Agder fylke	NO
+Dyrlitjødn	s	58.6664	6.9017	Kvinesdal, Agder fylke	NO
+Dyrlitjørna	s	61.3941	5.8435	Sunnfjord, Vestland fylke	NO
+Dyrlitjørnin	s	63.2708	8.8942	Heim, Trøndelag fylke	NO
+Dyrlivatnet	s	67.4252	14.7948	Bodø, Nordland fylke	NO
+Dyrmyrtjørni	s	61.8785	8.6801	Lom, Innlandet fylke	NO
+Dyrnesvatnet	s	63.4116	7.8799	Smøla, Møre og Romsdal	NO
+Dyrnesvatnet	s	65.4425	12.5490	Brønnøy, Nordland fylke	NO
+Dyrrabekken	a	66.7612	13.8219	Meløy, Nordland fylke	NO
+Dyrskarbekken	a	59.1766	8.3785	Nissedal, Telemark fylke	NO
+Dyrskarbekken	a	63.1534	8.7224	Heim, Trøndelag fylke	NO
+Dyrskardbekken	a	64.0461	10.4751	Åfjord, Trøndelag fylke	NO
+Dyrskardbekken	a	64.1664	10.5555	Åfjord, Trøndelag fylke	NO
+Dyrskardtjørni	s	59.3354	8.5445	Kviteseid, Telemark fylke	NO
+Dyrskardvatnet	s	59.8263	6.5991	Sauda, Rogaland fylke	NO
+Dyrskartjønna	s	63.1557	8.7311	Heim, Trøndelag fylke	NO
+Dyrskartjørn	s	59.6259	6.5453	Sauda, Rogaland fylke	NO
+Dyrskaråga	a	66.3862	13.1556	Lurøy, Nordland fylke	NO
+Dyrskridubekken	a	61.6222	8.3737	Lom, Innlandet fylke	NO
+Dyrsnuttjørna	s	59.3968	5.7222	Tysvær, Rogaland fylke	NO
+Dyrstadtjønna	s	63.8968	11.5164	Steinkjer, Trøndelag fylke	NO
+Dyrstigtjørna	s	61.0192	5.8579	Høyanger, Vestland fylke	NO
+Dyrstigtjørna	s	61.6308	5.4117	Kinn, Vestland fylke	NO
+Dyrstigvatnet	s	61.0478	4.6841	Solund, Vestland fylke	NO
+Dyrstuptjørn	s	59.5447	7.6178	Tokke, Telemark fylke	NO
+Dyrsø	s	56.4652	10.5577	Norddjurs Kommune, Mittjylland	DK
+Dyrtjønna	s	63.2009	8.3508	Aure, Møre og Romsdal	NO
+Dyrtjønna	s	63.8258	10.7212	Inderøy, Trøndelag fylke	NO
+Dyrtjørn	s	59.4716	5.3147	Haugesund, Rogaland fylke	NO
+Dyrtjørna	s	60.4842	5.1660	Askøy, Vestland fylke	NO
+Dyrtjørna	s	61.4847	9.4359	Sør-Fron, Innlandet fylke	NO
+Dyrtjørna	s	64.3250	11.8934	Overhalla, Trøndelag fylke	NO
+Dyrtjørna	s	66.1136	13.1362	Leirfjord, Nordland fylke	NO
+Dyrtjørnbekken	a	61.5582	9.0580	Vågå, Innlandet fylke	NO
+Dyrtjørni	s	61.5703	9.0530	Vågå, Innlandet fylke	NO
+Dyrtjørni	s	61.7553	9.1029	Vågå, Innlandet fylke	NO
+Dyrud Damtjønn	s	59.4346	9.1857	Midt-Telemark, Telemark fylke	NO
+Dyrudtjennet	s	59.9278	11.5612	Aurskog-Høland, Akershus fylke	NO
+Dyrudtjønnputten	s	59.4184	9.1935	Midt-Telemark, Telemark fylke	NO
+Dyrurrabbgrova	a	62.5902	8.9868	Sunndal, Møre og Romsdal	NO
+Dyrvatn	s	59.2082	8.2773	Fyresdal, Telemark fylke	NO
+Dyrvatnet	s	59.8133	5.1877	Bømlo, Vestland fylke	NO
+Dyrvatnet	s	69.9172	23.1682	Alta, Finnmark fylke	NO
+Dyrvikvatnet	s	59.8674	5.1760	Bømlo, Vestland fylke	NO
+Dyrvikvatnet	s	63.7549	8.7931	Frøya, Trøndelag fylke	NO
+Dyrvollvatnan	s	65.6439	12.5412	Vevelstad, Nordland fylke	NO
+Dyråa	a	62.8239	11.2875	Holtålen, Trøndelag fylke	NO
+Dyråa	a	63.8554	12.1049	Verdal, Trøndelag fylke	NO
+Dyråga	a	67.5278	14.9529	Bodø, Nordland fylke	NO
+Dyråstjenn	s	58.6933	8.8389	Vegårshei, Agder fylke	NO
+Dyråstjønn	s	58.6580	8.7187	Åmli, Agder fylke	NO
+Dyråstjørn	s	59.6389	5.8486	Etne, Vestland fylke	NO
+Dyråstjørna	s	58.4473	6.0873	Eigersund, Rogaland fylke	NO
+Dyråstjørna	s	59.3970	5.5507	Tysvær, Rogaland fylke	NO
+Dýralækir	a	63.4112	-18.5901	Skaftárhreppur, Syd	IS
+Nedre Dyrbeinlivatn	s	63.2992	9.2487	Heim, Trøndelag fylke	NO
+Øvre Dyrtjønna	s	61.4840	9.4371	Sør-Fron, Innlandet fylke	NO
+Dyrbol	o	58.9232	15.5013	Bo, Hallsbergs kommun	SE
+Dyrdomen	o	58.6667	11.4985	Mo, Tanums kommun	SE
+Dyreberg	o	58.5819	12.5170	Bolstad, Melleruds kommun	SE
+Dyreborg	o	56.5152	13.3471	Knäred, Laholms kommun	SE
+Dyreby	o	58.0092	11.6121	Stenkyrka, Tjörns kommun	SE
+Dyrehög	o	58.5732	12.3384	Brålanda, Vänersborgs kommun	SE
+Dyrenäs	o	57.4945	12.4063	Tostared, Marks kommun	SE
+Dyrenäs	o	58.5856	13.7420	Lugnås, Mariestads kommun	SE
+Dyrhem	o	57.3317	12.5149	Istorp, Marks kommun	SE
+Dyringstorp	o	59.2101	15.0889	Mosjö, Örebro kommun	SE
+Dyrkatorp	o	59.6409	15.0659	Linde, Lindesbergs kommun	SE
+Dyrrå	o	57.2626	12.1524	Värö, Varbergs kommun	SE
+Dyrshagen	o	58.2079	15.0354	Ekeby, Boxholms kommun	SE
+Dyrsten	o	58.2970	11.7252	Torp, Orust kommun	SE
+Dyrstolen	o	58.3878	11.2785	Askum, Sotenäs kommun	SE
+Dyrtorp	o	58.0277	11.8424	Spekeröd, Stenungsunds kommun	SE
+Dyrvallen	o	61.9026	16.8265	Norrbo, Hudiksvalls kommun	SE
+Dyrvåll	o	58.5071	11.3880	Bottna, Tanums kommun	SE
+Dyrån	o	62.0797	17.4394	Gnarp, Nordanstigs kommun	SE
+Dyråsand	o	62.0774	17.4561	Gnarp, Nordanstigs kommun	SE
+Dyröd	o	57.9381	11.9812	Kareby, Kungälvs kommun	SE
+Dyrön	o	59.0530	13.9770	Visnums-Kil, Kristinehamns kommun	SE
+Norra Dyringe	o	59.2276	15.0857	Mosjö, Örebro kommun	SE
+Södra Dyringe	o	59.2048	15.0840	Mosjö, Örebro kommun	SE
+Dyrby	o	56.5871	10.0268	Randers Kommune, Mittjylland	DK
+Dyrbæk	o	55.0167	9.5667	Aabenraa Kommune, Syddanmark	DK
+Dyrdal	o	59.5427	10.3733	Drammen, Buskerud	NO
+Dyrdal	o	60.6833	5.4500	Alver, Vestland fylke	NO
+Dyrdal	o	60.9667	6.9500	Aurland, Vestland fylke	NO
+Dyreborg	o	55.0693	10.2093	Faaborg-Midtfyn Kommune, Syddanmark	DK
+Dyreby	o	55.6992	8.2944	Varde Kommune, Syddanmark	DK
+Dyrehave	o	54.8567	9.4861	Aabenraa Kommune, Syddanmark	DK
+Dyreparken	o	58.1853	8.1444	Kristiansand, Agder fylke	NO
+Dyrhaug	o	66.0667	13.4333	Vefsn, Nordland fylke	NO
+Dyrhave	o	55.0493	9.4799	Aabenraa Kommune, Syddanmark	DK
+Dyrheden	o	57.2943	10.4977	Frederikshavn Kommune, Nordjylland	DK
+Dyrkorn	o	62.4218	6.9460	Fjord, Møre og Romsdal	NO
+Dyrland	o	59.6167	8.4333	Seljord, Telemark fylke	NO
+Dyrlev	o	55.0940	11.9766	Vordingborg Kommune, Själland	DK
+Dyrnes	o	63.4256	7.8534	Smøla, Møre og Romsdal	NO
+Dyrrud	o	60.5333	10.6333	Vestre Toten, Innlandet fylke	NO
+Dyrsa	o	59.3369	10.3015	Vestfold fylke	NO
+Dyrset	o	63.0000	7.5833	Averøy, Møre og Romsdal	NO
+Dyrstad	o	57.9939	7.5028	Lindesnes, Agder fylke	NO
+Dyrstad	o	61.7667	5.1833	Bremanger, Vestland fylke	NO
+Dyrstad	o	68.8154	17.0881	Ibestad, Troms fylke	NO
+Dyrvig	o	55.8726	8.7460	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Dyrvika	o	63.7570	8.8219	Frøya, Trøndelag fylke	NO
+Dyrøy	o	68.8167	14.8167	Øksnes, Nordland fylke	NO
+Dyrøyhamn	o	69.0114	17.4364	Dyrøy, Troms fylke	NO
+Dyrøyklauva	o	69.0858	17.5517	Dyrøy, Troms fylke	NO
+Dyrösund	v	58.9563	12.6789	Tydje, Åmåls kommun	SE
+Östra Dyröbottnen	v	59.0546	13.9889	Visnums-Kil, Kristinehamns kommun	SE

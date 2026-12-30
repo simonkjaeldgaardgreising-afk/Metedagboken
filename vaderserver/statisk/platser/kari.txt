@@ -1,0 +1,573 @@
+Kariega	T	-33.7556	25.4007	Östra Kapprovinsen	ZA	291052
+Karīmnagar	T	18.4392	79.1286	Telangana	IN	289821
+Kariya	T	34.9833	136.9833	Aichi prefektur	JP	153834
+Karīmganj	T	24.8692	92.3554	Assam	IN	56854
+Kariya	T	34.7514	134.3873	Hyogo prefektur	JP	52015
+Kariba	T	-16.5167	28.8000	Mashonaland West	ZW	27600
+Karia Ba Mohamed	T	34.3709	-5.2138	Fes-Meknes	MA	20487
+Kari	T	11.2471	10.5610	Bauchi	NG	18812
+Kariapatti	T	9.6751	78.0999	Tamil Nadu	IN	18191
+Karingal	T	8.2363	77.2426	Tamil Nadu	IN	16691
+Karimabad	T	36.3269	74.6614	Gilgit-Baltistan	PK	16000
+Karikād	T	10.7012	76.0679	Kerala	IN	13656
+Kārimangalam	T	12.3087	78.2033	Tamil Nadu	IN	13511
+Karivali	T	19.2917	73.0382	Maharashtra	IN	12907
+Karīho	T	26.1212	86.6494	Bihar	IN	12306
+Kāri	T	24.8368	78.8665	Madhya Pradesh	IN	10409
+Karīmpur	T	23.9759	88.6192	Bengalen	IN	9565
+Karis	T	60.0718	23.6616	Nyland	FI	8853
+Karié	T	5.4370	-7.3394	Bas-Sassandra	CI	7412
+Karibib	T	-21.9355	15.8565	Erongo	NA	6898
+Kariong	T	-33.4397	151.2945	New South Wales	AU	6510
+Kariyannūr	T	10.6808	76.1628	Kerala	IN	6363
+Kariat Arkmane	T	35.1071	-2.7469	Oriental	MA	5882
+Kario Ghanwar	T	24.8082	68.6048	Sindh	PK	5685
+Karīān	T	26.9580	57.2174	Hormozgan	IR	5000
+Kariyangala	T	12.9357	74.9618	Karnataka	IN	4698
+Kariwa	T	37.4297	138.6188	Niigata prefektur	JP	4578
+Kārīzak-e Nāgahānī	T	35.3070	59.3931	Razavikhorasan	IR	2920
+Karibetsu	T	45.2478	142.1264	Hokkaido	JP	2611
+Karinais	T	60.6709	22.7735	Egentliga Finland	FI	2497	Karinaisten Kirkonkylä
+Karise	T	55.3073	12.1972	Själland	DK	2431
+Karıncalı	T	39.9712	28.8589	Bursa	TR	2087
+Karítsa	T	40.1874	22.4817	Mellersta Makedonien	GR	1843
+Karislojo	T	60.2401	23.7179	Nyland	FI	1657	Karjalohja
+Karinskoye	T	55.7097	36.6890	Moskva oblast	RU	1643
+Karīmābād	T	34.9628	48.3569	Hamadan	IR	1452
+Karia	T	35.4665	-5.7972	Tanger-Tetouan-Al Hoceima	MA	1191
+Bötom	T	62.3085	21.7086	Södra Österbotten	FI	1136	Karijoki
+Karintorf	T	58.5540	50.1874	Kirov	RU	1000
+Karin	T	40.2510	44.3560	Aragatsotn	AM	953
+Karīm Kolā	T	36.6795	52.7496	Mazandaran	IR	936
+Kārīzak	T	35.2768	58.2288	Razavikhorasan	IR	665
+Karianí	T	40.7514	23.9826	Östra Makedonien och Thrakien	GR	591
+Kariótika Karyás	T	38.0640	22.6474	Peloponnese	GR	575
+Karīmābād	T	35.8452	50.6116	Alborz	IR	550
+Kariótai	T	38.7985	20.7150	Ionian Islands	GR	532
+Karinj	T	40.9724	44.6898	Lori	AM	525
+Karim Lamido	T	9.3143	11.1873	Taraba	NG
+Karinë	T	41.0631	19.7161	Elbasan County	AL
+Karipidita	T	-9.7138	120.0297	East Nusa Tenggara	ID
+Karita	T	-9.9305	120.1006	East Nusa Tenggara	ID
+Kari-Ruohojärvi	s	67.6049	22.5720	Junosuando, Pajala kommun	SE
+Karibodtjärnen	s	64.0464	14.4343	Hotagen, Krokoms kommun	SE
+Karibäcken	a	60.7650	13.1130	Dalby, Torsby kommun	SE
+Karibäcken	a	61.7404	12.4464	Särna, Älvdalens kommun	SE
+Karibäcken	a	62.7588	16.0585	Hällesjö, Bräcke kommun	SE
+Karibäcken	a	63.3624	13.4079	Undersåker, Åre kommun	SE
+Karijoki	a	66.8434	22.6240	Korpilombolo, Pajala kommun	SE
+Karijoki	a	67.1748	22.9388	Tärendö, Pajala kommun	SE
+Karijärvenjoki	a	67.6451	22.6156	Junosuando, Pajala kommun	SE
+Karijärvi	s	66.5721	23.1417	Övertorneå kommun	SE
+Karijärvi	s	66.6000	23.1182	Övertorneå kommun	SE
+Karijärvi	s	66.7377	20.9712	Gällivare kommun	SE
+Karijärvi	s	67.1532	22.9896	Pajala kommun	SE
+Karijärvi	s	67.3823	22.4500	Junosuando, Pajala kommun	SE
+Karijärvi	s	67.6494	22.5939	Junosuando, Pajala kommun	SE
+Karijärvi	s	67.7806	23.1064	Muonionalusta, Pajala kommun	SE
+Karijärvi	s	67.8691	23.2774	Muonionalusta, Pajala kommun	SE
+Karilahti	s	68.0349	20.2161	Kiruna kommun	SE
+Karilajärvi	s	66.7263	22.0273	Gällivare kommun	SE
+Karimellanniva	a	67.6778	23.4956	Muonionalusta, Pajala kommun	SE
+Karimellanniva	s	67.6790	23.4547	Muonionalusta, Pajala kommun	SE
+Karinsjön	s	60.3376	16.8374	Österfärnebo, Sandvikens kommun	SE
+Karintjärnarna	s	61.1040	13.6982	Älvdalen, Älvdalens kommun	SE
+Karintjärnen	s	61.1817	13.8045	Älvdalen, Älvdalens kommun	SE
+Karisbäcken	a	62.4401	17.1427	Selånger, Sundsvalls kommun	SE
+Karisjön	s	60.3333	16.8333	Gävleborg	SE
+Karistjärnet	s	59.9911	12.6318	Gunnarskog, Arvika kommun	SE
+Karistjärnet	s	60.0092	12.5502	Gunnarskog, Arvika kommun	SE
+Karitjärnen	s	60.7661	13.1009	Dalby, Torsby kommun	SE
+Karitjärnen	s	60.9296	13.6024	Venjan, Mora kommun	SE
+Karitjärnen	s	61.1129	16.9845	Skog, Söderhamns kommun	SE
+Karittemenjoki	a	67.8738	21.2585	Kiruna kommun	SE
+Karittemenjärvi	s	67.8940	21.3822	Kiruna kommun	SE
+Karivuopio	a	67.6817	21.7147	Kiruna kommun	SE
+Käringabäcken	a	56.3997	15.4173	Tving, Karlskrona kommun	SE
+Käringabäcken	a	56.7010	15.2325	Ljuder, Lessebo kommun	SE
+Käringabäcken	a	56.7438	14.6759	Vederslöv, Växjö kommun	SE
+Käringabäcken	a	56.9639	15.1905	Dädesjö, Växjö kommun	SE
+Käringabäcken	a	57.1659	14.9308	Ramkvilla, Vetlanda kommun	SE
+Käringabäcken	a	57.4818	14.9785	Näsby, Vetlanda kommun	SE
+Käringagöl	s	56.9608	15.3746	Lenhovda, Uppvidinge kommun	SE
+Käringagölen	s	56.4437	15.4970	Eringsboda, Ronneby kommun	SE
+Käringagölen	s	56.8126	13.2368	Breared, Halmstads kommun	SE
+Käringagölen	s	57.1654	12.9892	Gunnarp, Falkenbergs kommun	SE
+Käringahålan	a	58.4895	14.1790	Ransberg, Tibro kommun	SE
+Käringahöljen	s	57.2716	12.8819	Mjöbäck, Svenljunga kommun	SE
+Käringahöljen	s	57.3726	12.7929	Öxabäck, Marks kommun	SE
+Käringasjö	s	57.8875	12.9197	Tämta, Borås kommun	SE
+Käringasjön	s	56.4117	15.4069	Eringsboda, Ronneby kommun	SE
+Käringasjön	s	56.8525	12.8196	Getinge, Halmstads kommun	SE
+Käringasjön	s	56.8942	12.7502	Asige, Falkenbergs kommun	SE
+Käringasjön	s	57.3887	14.4347	Vrigstad, Sävsjö kommun	SE
+Käringasjön	s	57.5239	14.1994	Byarum, Vaggeryds kommun	SE
+Käringasjön	s	57.5514	12.6980	Kinna, Marks kommun	SE
+Käringasjön	s	57.8303	13.1870	Varnum, Ulricehamns kommun	SE
+Käringasjön	s	58.9812	14.9400	Snavlunda, Askersunds kommun	SE
+Käringatjärnen	s	57.7557	12.7652	Sandhult, Borås kommun	SE
+Käringavan	a	65.2493	17.5651	Sorsele kommun	SE
+Käringavan	s	65.2476	17.5569	Sorsele kommun	SE
+Käringbackflån	s	60.3704	14.2580	Järna, Vansbro kommun	SE
+Käringbergsbäck	a	61.1632	13.8749	Älvdalen, Älvdalens kommun	SE
+Käringbråtetjärnen	s	59.3058	12.8143	Gillberga, Säffle kommun	SE
+Käringbäcken	a	57.7657	12.5385	Töllsjö, Bollebygds kommun	SE
+Käringbäcken	a	59.5302	14.6258	Grythyttan, Hällefors kommun	SE
+Käringbäcken	a	59.5602	12.2811	Karlanda, Årjängs kommun	SE
+Käringbäcken	a	60.0408	17.8316	Rasbokil, Uppsala kommun	SE
+Käringbäcken	a	60.1974	13.5323	Ekshärad, Hagfors kommun	SE
+Käringbäcken	a	60.2727	13.3949	Norra Ny, Torsby kommun	SE
+Käringbäcken	a	60.4225	16.3416	Torsåker, Hofors kommun	SE
+Käringbäcken	a	60.4576	14.6362	Floda, Gagnefs kommun	SE
+Käringbäcken	a	61.0711	16.2853	Bollnäs kommun	SE
+Käringbäcken	a	61.1043	13.2576	Transtrand, Malung-Sälens kommun	SE
+Käringbäcken	a	61.3496	14.0174	Älvdalen, Älvdalens kommun	SE
+Käringbäcken	a	62.5451	17.7123	Häggdånger, Härnösands kommun	SE
+Käringbäcken	a	62.8273	14.2781	Berg, Bergs kommun	SE
+Käringbäcken	a	62.8614	17.4127	Viksjö, Härnösands kommun	SE
+Käringbäcken	a	63.0244	14.2297	Oviken, Bergs kommun	SE
+Käringbäcken	a	63.3428	18.7537	Arnäs, Örnsköldsviks kommun	SE
+Käringbäcken	a	63.6452	14.7153	Föllinge, Krokoms kommun	SE
+Käringbäcken	a	63.7829	16.7637	Junsele, Sollefteå kommun	SE
+Käringbäcken	a	64.0984	16.8720	Åsele kommun	SE
+Käringbäcken	a	64.1497	18.0767	Fredrika, Åsele kommun	SE
+Käringbäcken	a	64.4900	20.8231	Burträsk, Skellefteå kommun	SE
+Käringbäcken	a	64.9620	19.2709	Norsjö kommun	SE
+Käringbäcken	a	66.5401	22.0834	Gällivare kommun	SE
+Käringbäcktjärnen	s	63.7777	16.7911	Junsele, Sollefteå kommun	SE
+Käringbåten	s	61.1308	17.1773	Söderala, Söderhamns kommun	SE
+Käringdansen	a	60.3871	17.8442	Österlövsta, Tierps kommun	SE
+Käringdrolsbäcken	a	62.7227	14.4548	Berg, Bergs kommun	SE
+Käringebäcken	a	58.7150	14.6662	Undenäs, Karlsborgs kommun	SE
+Käringegölen	s	58.0458	14.0456	Daretorp, Tidaholms kommun	SE
+Käringegölen	s	58.6080	15.4696	Ljung, Linköpings kommun	SE
+Käringesjön	s	57.0358	14.2088	Rydaholm, Värnamo kommun	SE
+Käringesjön	s	57.9593	12.7217	Horla, Vårgårda kommun	SE
+Käringesjön	s	58.0998	12.8785	Södra Härene, Vårgårda kommun	SE
+Käringetjärnet	s	58.9132	12.2831	Steneby, Bengtsfors kommun	SE
+Käringetjärnet	s	58.9777	12.0484	Håbol, Dals-Ed kommun	SE
+Käringetjärnet	s	59.0453	12.1190	Ärtemark, Bengtsfors kommun	SE
+Käringetjärnet	s	59.0551	12.5555	Åmål, Åmåls kommun	SE
+Käringetjärnet	s	59.2638	12.4870	Svanskog, Säffle kommun	SE
+Käringevattnet	s	58.2341	11.9995	Grinneröd, Uddevalla kommun	SE
+Käringfisket	s	58.7407	15.8265	Risinge, Finspångs kommun	SE
+Käringflyet	s	62.0031	14.1874	Sveg, Härjedalens kommun	SE
+Käringflytet	s	60.1038	16.0301	Norberg, Norbergs kommun	SE
+Käringforsen	a	60.4664	14.6324	Floda, Gagnefs kommun	SE
+Käringforsen	a	60.7344	13.8379	Malung, Malung-Sälens kommun	SE
+Käringforsen	s	60.4626	14.6320	Floda, Gagnefs kommun	SE
+Käringgölen	s	57.8231	15.3061	Sund, Ydre kommun	SE
+Käringhålan	s	59.1435	12.4224	Laxarby, Bengtsfors kommun	SE
+Käringhålet	s	63.9082	18.9735	Bjurholm, Bjurholms kommun	SE
+Käringlandstjärnen	s	61.8096	15.3211	Färila, Ljusdals kommun	SE
+Käringsjöbäcken	a	62.7319	13.2010	Storsjö, Bergs kommun	SE
+Käringsjön	s	58.7841	15.0396	Hammar, Askersunds kommun	SE
+Käringsjön	s	59.4616	18.0021	Täby kommun	SE
+Käringsjön	s	59.5809	18.6516	Roslags-Kulla, Österåkers kommun	SE
+Käringsjön	s	59.6511	16.0485	Munktorp, Köpings kommun	SE
+Käringsjön	s	59.7782	15.9217	Gunnilbo, Skinnskattebergs kommun	SE
+Käringsjön	s	59.8333	17.9667	Stockholm	SE
+Käringsjön	s	60.4371	18.0897	Hållnäs, Tierps kommun	SE
+Käringsjön	s	60.4427	14.6374	Floda, Gagnefs kommun	SE
+Käringsjön	s	60.4797	14.1557	Järna, Vansbro kommun	SE
+Käringsjön	s	60.5211	17.9594	Hållnäs, Tierps kommun	SE
+Käringsjön	s	62.3489	12.4540	Tännäs, Härjedalens kommun	SE
+Käringsjön	s	62.7210	13.2273	Storsjö, Bergs kommun	SE
+Käringsätertjärnet	s	59.7958	12.0675	Järnskog, Eda kommun	SE
+Käringtjärnarna	s	60.0380	14.3631	Gåsborn, Filipstads kommun	SE
+Käringtjärnarna	s	60.0735	14.4436	Säfsnäs, Ludvika kommun	SE
+Käringtjärnarna	s	60.3816	14.8188	Floda, Gagnefs kommun	SE
+Käringtjärnen	s	59.6840	14.3064	Kroppa, Filipstads kommun	SE
+Käringtjärnen	s	59.9595	15.1418	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Käringtjärnen	s	59.9897	15.2183	Norrbärke, Smedjebackens kommun	SE
+Käringtjärnen	s	59.9954	15.3074	Norrbärke, Smedjebackens kommun	SE
+Käringtjärnen	s	60.0325	16.2181	Västerfärnebo, Sala kommun	SE
+Käringtjärnen	s	60.1157	15.8465	Norberg, Norbergs kommun	SE
+Käringtjärnen	s	60.2254	14.4031	Säfsnäs, Ludvika kommun	SE
+Käringtjärnen	s	60.3159	15.9208	Hedemora kommun	SE
+Käringtjärnen	s	60.3253	14.2748	Nås, Vansbro kommun	SE
+Käringtjärnen	s	60.3490	12.6314	Östmark, Torsby kommun	SE
+Käringtjärnen	s	60.5722	16.7580	Sandviken, Sandvikens kommun	SE
+Käringtjärnen	s	60.7175	15.4337	Bjursås, Falu kommun	SE
+Käringtjärnen	s	60.9420	16.2330	Ockelbo kommun	SE
+Käringtjärnen	s	61.8224	15.0673	Ängersjö, Härjedalens kommun	SE
+Käringtjärnen	s	62.2544	17.0923	Attmar, Sundsvalls kommun	SE
+Käringtjärnen	s	63.8321	17.6434	Anundsjö, Örnsköldsviks kommun	SE
+Käringtjärnen	s	65.4377	19.2835	Arvidsjaur, Arvidsjaurs kommun	SE
+Käringtjärnet	s	57.7679	12.5365	Töllsjö, Bollebygds kommun	SE
+Käringtjärnet	s	59.3971	12.7436	Gillberga, Säffle kommun	SE
+Käringtjärnet	s	59.9811	12.6826	Gunnarskog, Arvika kommun	SE
+Käringtjärnet	s	60.0422	12.6235	Gräsmark, Sunne kommun	SE
+Käringtjärnsbäcken	a	61.8192	15.0717	Los, Ljusdals kommun	SE
+Käringträskbäcken	a	64.4912	17.5018	Vilhelmina kommun	SE
+Käringträskbäcken	a	65.2717	17.5393	Sorsele kommun	SE
+Käringträsket	s	64.1492	18.0286	Fredrika, Åsele kommun	SE
+Käringträsket	s	64.4968	17.5776	Vilhelmina kommun	SE
+Käringträsket	s	65.1892	18.9124	Malå kommun	SE
+Käringträsket	s	65.2850	18.4180	Malå kommun	SE
+Käringträsket	s	65.2947	17.5553	Sorsele kommun	SE
+Käringträsket	s	65.3316	18.8237	Malå kommun	SE
+Käringträsket	s	66.4345	22.0030	Överkalix kommun	SE
+Käringvattnet	s	58.8485	11.4506	Lur, Tanums kommun	SE
+Käringvattnet	s	58.8533	11.4786	Naverstad, Tanums kommun	SE
+Käringvikstjärnen	s	60.2732	15.3336	Norrbärke, Smedjebackens kommun	SE
+Käringöfjorden	s	58.0941	11.3766	Käringön, Orust kommun	SE
+Lill-Karitjärnen	s	60.3477	13.7255	Ekshärad, Hagfors kommun	SE
+Lill-Karitjärnen	s	62.1353	14.0844	Sveg, Härjedalens kommun	SE
+Lill-Käringtjärnen	s	61.1789	13.8241	Älvdalen, Älvdalens kommun	SE
+Lilla Käringasjön	s	58.7587	15.0501	Hammar, Askersunds kommun	SE
+Lilla Käringevattnet	s	59.0217	11.9366	Dals-Ed kommun	SE
+Lilla Käringsjön	s	58.0807	12.4444	Erska, Alingsås kommun	SE
+Lilla Käringtjärnen	s	60.0483	14.5673	Säfsnäs, Ludvika kommun	SE
+Nedre Karitjärnen	s	64.9783	14.2321	Frostviken, Strömsunds kommun	SE
+Stor-Karitjärnen	s	62.1326	14.0964	Sveg, Härjedalens kommun	SE
+Stor-Karitjärnen	s	63.0211	16.3543	Håsjö, Bräcke kommun	SE
+Stor-Käringtjärnen	s	61.1769	13.8166	Älvdalen, Älvdalens kommun	SE
+Stora Käringasjön	s	58.7625	15.0534	Hammar, Askersunds kommun	SE
+Stora Käringemossen	s	57.2806	12.2347	Värö, Varbergs kommun	SE
+Stora Käringevattnet	s	59.0132	11.9305	Dals-Ed kommun	SE
+Stora Käringsjön	s	58.0789	12.4434	Erska, Alingsås kommun	SE
+Stora Käringsjön	s	59.0065	17.2840	Frustuna, Gnesta kommun	SE
+Stora Käringtjärnen	s	60.0536	14.5688	Säfsnäs, Ludvika kommun	SE
+Västra Käringbergstjärnen	s	62.7539	16.3416	Hällesjö, Bräcke kommun	SE
+Östra Käringbergstjärnen	s	62.7539	16.3570	Hällesjö, Bräcke kommun	SE
+Övre Karitjärnen	s	64.9812	14.2468	Frostviken, Strömsunds kommun	SE
+Kari-Jounin Kaarreoja	a	69.2009	26.1527	Pohjois-Lappi, Lappland	FI
+Kari-Teerijärvi	s	66.2871	28.3463	Itä-Lappi, Lappland	FI
+Karibekken	a	59.8741	10.3389	Asker, Akershus fylke	NO
+Karibekken	a	60.9012	10.3925	Gjøvik, Innlandet fylke	NO
+Karibekken	a	61.3789	12.3498	Trysil, Innlandet fylke	NO
+Karibekken	a	62.8560	7.6699	Gjemnes, Møre og Romsdal	NO
+Karibekken	a	63.3822	10.1723	Trondheim, Trøndelag fylke	NO
+Karibekken	a	64.2318	11.2399	Namsos, Trøndelag fylke	NO
+Karibekken	a	65.0269	13.5409	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Karibrennbekken	a	61.4584	11.1017	Stor-Elvdal, Innlandet fylke	NO
+Karibujärvi	s	69.4407	28.9058	Pohjois-Lappi, Lappland	FI
+Karidalsbekken	a	63.7860	10.0270	Ørland, Trøndelag fylke	NO
+Karidalsbekken	a	65.4805	13.3831	Grane, Nordland fylke	NO
+Karidalstjørna	s	59.3730	6.2569	Suldal, Rogaland fylke	NO
+Karidalsvatnet	s	61.2446	5.7750	Sunnfjord, Vestland fylke	NO
+Karidulpen	s	59.5834	9.8893	Kongsberg, Buskerud	NO
+Karielva	a	68.7955	17.5628	Lavangen, Troms fylke	NO
+Karielva	a	69.2412	18.0663	Senja, Troms fylke	NO
+Karielva	a	69.9163	19.5524	Karlsøy, Troms fylke	NO
+Karielva	a	70.5057	30.1594	Båtsfjord, Finnmark fylke	NO
+Karietes Ezers	s	56.9572	25.7353	Jumurdas pagasts, Madonas novads	LV
+Kariez Dere	a	42.7167	27.8167	Burgas	BG
+Kariflyin	s	65.0214	13.5345	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Karigamelva	a	69.7593	18.5075	Tromsø, Troms fylke	NO
+Karigasjoki	a	69.3805	25.8375	Pohjois-Lappi, Lappland	FI
+Karigasjärvi	s	69.3715	25.9083	Pohjois-Lappi, Lappland	FI
+Karigaslammet	s	69.3675	26.0029	Pohjois-Lappi, Lappland	FI
+Karihavet	s	63.0297	7.9600	Møre og Romsdal	NO
+Karihavet	s	63.2405	8.3361	Aure, Møre og Romsdal	NO
+Kariholet	s	63.2716	10.8817	Selbu, Trøndelag fylke	NO
+Karihvilingtjenn	s	60.1993	9.5155	Krødsherad, Buskerud	NO
+Karijoki	a	61.0165	28.2452	Lappeenranta, Södra Karelen	FI
+Karijoki	a	61.8040	25.8942	Joutsa, Mellersta Finland	FI
+Karijoki	a	61.8348	28.1131	Savonlinna, Södra Savolax	FI
+Karijoki	a	62.2667	21.7000	Södra Österbotten	FI
+Karijoki	a	66.1265	28.4097	Itä-Lappi, Lappland	FI
+Karijänkänoja	a	67.6886	24.0735	Tunturi-Lappi, Lappland	FI
+Karijärv	s	58.3006	26.4153	Tartu län	EE
+Karijärv	s	59.3000	26.4167	Lääne-Viru län	EE
+Karijärvenoja	a	60.6396	27.3169	Kotka-Hamina, Kymmenedalen	FI
+Karijärvenoja	a	67.5187	24.4632	Tunturi-Lappi, Lappland	FI
+Karijärvet	s	67.5000	24.4500	Lappland	FI
+Karijärvet	s	70.3515	25.5674	Porsanger, Finnmark fylke	NO
+Karijärvi	s	60.3171	23.6202	Egentliga Finland	FI
+Karijärvi	s	60.4294	25.7051	Nyland	FI
+Karijärvi	s	60.6298	27.3588	Kotka-Hamina, Kymmenedalen	FI
+Karijärvi	s	61.1500	26.4167		FI
+Karijärvi	s	61.4567	24.8096	Tampere, Birkaland	FI
+Karijärvi	s	61.4806	24.8025	Tampere, Birkaland	FI
+Karijärvi	s	61.5789	25.2393	Tampere, Birkaland	FI
+Karijärvi	s	65.6232	25.1291	Kemi-Tornio, Lappland	FI
+Karijärvi	s	66.1418	28.3488	Itä-Lappi, Lappland	FI
+Karijärvi	s	66.2419	24.4879	Kemi-Tornio, Lappland	FI
+Karijärvi	s	66.6891	28.6089	Itä-Lappi, Lappland	FI
+Karijärvi	s	67.7633	25.6163	Lappland	FI
+Karijärvi	s	68.0480	25.0442	Tunturi-Lappi, Lappland	FI
+Karijärvi	s	68.2041	25.0536	Lappland	FI
+Karikbäcken	a	63.5194	22.9532	Jakobstadsregionen, Österbotten	FI
+Karikkoselkä	s	62.2216	25.2442	Österbotten	FI
+Karilahdenoja	a	65.6084	25.0641	Kemi-Tornio, Lappland	FI
+Karilammi	s	62.0832	25.2950	Jämsä, Mellersta Finland	FI
+Karilampi	s	62.4364	30.6292	Joensuu, Norra Karelen	FI
+Karilampi	s	62.5614	25.0842	Mellersta Finland	FI
+Karilampi	s	62.5881	27.4750	Sisä-Savo, Landskapet Norra Savolax	FI
+Karilampi	s	64.0900	30.5316	Kehys-Kainuu, Kajanaland	FI
+Karilampi	s	64.5947	27.6334	Kehys-Kainuu, Kajanaland	FI
+Karilampi	s	66.0059	28.1305	Itä-Lappi, Lappland	FI
+Karilampi	s	66.1498	28.3561	Itä-Lappi, Lappland	FI
+Karilampi	s	66.2011	28.9959	Koillismaa, Norra Österbotten	FI
+Karilampi	s	66.2965	24.3561	Torniolaakso, Lappland	FI
+Karilampi	s	66.6835	28.6143	Itä-Lappi, Lappland	FI
+Karilampi	s	67.5325	27.8125	Itä-Lappi, Lappland	FI
+Kariluoma	a	62.2837	21.7724	Suupohja, Södra Österbotten	FI
+Kariluoma	a	62.4466	21.5109	Sydösterbotten, Österbotten	FI
+Karimatinjärvi	s	68.5758	23.8931	Tunturi-Lappi, Lappland	FI
+Karimellanniva	a	67.6750	23.4966	Södra Österbotten	FI
+Karimonlampi	s	62.3090	24.2293	Keuruu, Mellersta Finland	FI
+Karimonpuro	a	62.3222	24.1788	Keuruu, Mellersta Finland	FI
+Karina	s	61.1818	25.8041	Lahti, Päijänne-Tavastland	FI
+Karinafielbma	a	70.6355	26.5789	Lebesby, Finnmark fylke	NO
+Karineselva	a	69.5921	18.2806	Tromsø, Troms fylke	NO
+Kariniva	a	67.7907	27.7751	Pohjois-Lappi, Lappland	FI
+Karinjoki	a	60.9639	25.0711	Lahti, Päijänne-Tavastland	FI
+Karinjoki	a	61.5159	22.9841	Lounais-Pirkanmaa, Birkaland	FI
+Karinjoki	a	63.2751	28.4576	Koillis-Savo, Landskapet Norra Savolax	FI
+Karinkiseljänoja	a	67.8991	27.2297	Pohjois-Lappi, Lappland	FI
+Karinlampi	s	61.8330	29.9867	Keski-Karjala, Norra Karelen	FI
+Karinlampi	s	62.4605	31.0803	Joensuu, Norra Karelen	FI
+Karinlampi	s	62.4789	30.2786	Joensuu, Norra Karelen	FI
+Karinoja	a	61.4366	23.1414	Lounais-Pirkanmaa, Birkaland	FI
+Karinoja	a	61.5082	22.8170	Lounais-Pirkanmaa, Birkaland	FI
+Karinoja	a	61.6261	22.9225	Tampere, Birkaland	FI
+Karinpuro	a	62.6719	25.8068	Äänekoski, Mellersta Finland	FI
+Karinpuro	a	62.9392	30.0751	Joensuu, Norra Karelen	FI
+Karinpäänoja	a	64.9107	25.0371	Oulu, Norra Österbotten	FI
+Karinsko More	s	44.1478	15.6136	Zadar-regionen	HR
+Karintjørni	s	59.2177	7.0949	Valle, Agder fylke	NO
+Karioelva	a	69.4469	17.9190	Senja, Troms fylke	NO
+Karioja	a	61.5229	25.7939	Lahti, Päijänne-Tavastland	FI
+Karioja	a	64.3376	26.2438	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karioja	a	65.5583	25.2091	Oulunkaari, Norra Österbotten	FI
+Karioja	a	66.1182	27.2444	Rovaniemi, Lappland	FI
+Karioja	a	66.2299	24.5318	Kemi-Tornio, Lappland	FI
+Karioja	a	66.3094	24.2946	Torniolaakso, Lappland	FI
+Karioja	a	67.5361	27.8263	Itä-Lappi, Lappland	FI
+Karipaikanlampi	s	64.0353	28.9553	Kajaani, Kajanaland	FI
+Karipaljakanoja	a	66.1143	27.3029	Rovaniemi, Lappland	FI
+Kariplutten	s	64.0563	13.9458	Lierne, Trøndelag fylke	NO
+Karipuro	a	63.5007	28.2490	Koillis-Savo, Landskapet Norra Savolax	FI
+Karipuro	a	64.5842	27.6255	Kehys-Kainuu, Kajanaland	FI
+Karipuro	a	66.1261	28.3849	Itä-Lappi, Lappland	FI
+Kariputten	s	59.9801	11.7345	Aurskog-Høland, Akershus fylke	NO
+Kariputten	s	61.0072	9.3429	Nord-Aurdal, Innlandet fylke	NO
+Karipäänjärvi	s	68.8315	26.8742	Lappland	FI
+Karirooppi	s	64.8605	25.4605	Oulu, Norra Österbotten	FI
+Karis tjødn	s	58.5115	6.7791	Sirdal, Agder fylke	NO
+Karisaarenoja	a	67.1321	23.6108	Tunturi-Lappi, Lappland	FI
+Karisbekk	a	58.5378	7.6748	Evje og Hornnes, Agder fylke	NO
+Karisbubekken	a	59.0304	8.6158	Nissedal, Telemark fylke	NO
+Karisenpuro	a	64.5117	28.3833	Kajaani, Kajanaland	FI
+Karisjärvi	s	60.5127	24.0327	Helsinki sub-region, Nyland	FI
+Karisjärvi	s	61.9648	25.5307	Jyväskylä, Mellersta Finland	FI
+Karisjärvi	s	62.0662	25.6320	Jyväskylä, Mellersta Finland	FI
+Karislåttjørna	s	58.8062	8.7358	Vegårshei, Agder fylke	NO
+Karistajanjoki	a	62.1356	29.6693	Keski-Karjala, Norra Karelen	FI
+Kariste Järv	s	58.1417	25.3456	Viljandi län	EE
+Karistenhaara	a	64.0378	24.8548	Ylivieska, Norra Österbotten	FI
+Karistjødna	s	58.3030	7.1275	Hægebostad, Agder fylke	NO
+Karistjønn	s	58.3320	8.0637	Birkenes, Agder fylke	NO
+Karistjønn	s	58.6501	7.9948	Evje og Hornnes, Agder fylke	NO
+Karistjønn	s	58.7339	7.5739	Åseral, Agder fylke	NO
+Karistjørn	s	58.1582	8.1546	Kristiansand, Agder fylke	NO
+Karistjørn	s	58.5277	8.1836	Birkenes, Agder fylke	NO
+Karistjørn	s	59.3767	8.3304	Kviteseid, Telemark fylke	NO
+Karistjørna	s	58.9602	8.8151	Gjerstad, Agder fylke	NO
+Karistoja	a	60.4037	23.3222	Salo, Egentliga Finland	FI
+Karistonlampi	s	62.4238	25.0279	Keuruu, Mellersta Finland	FI
+Karistonoja	a	60.2434	23.3853	Egentliga Finland	FI
+Karistulbekken	a	59.4315	8.9165	Midt-Telemark, Telemark fylke	NO
+Karistultjørna	s	59.4309	8.9238	Midt-Telemark, Telemark fylke	NO
+Karistølbekken	a	60.5099	7.9074	Hol, Buskerud	NO
+Karistøltjødne	s	60.5202	7.9001	Hol, Buskerud	NO
+Karistøltjørni	s	60.5213	7.9229	Hol, Buskerud	NO
+Karit	a	62.7552	28.8485	Joensuu, Norra Karelen	FI
+Karitjenna	s	60.5041	11.7344	Nord-Odal, Innlandet fylke	NO
+Karitjennet	s	60.3555	11.4251	Nord-Odal, Innlandet fylke	NO
+Karitjern	s	58.9086	11.6103	Halden, Østfold fylke	NO
+Karitjønn	s	58.2147	7.9864	Kristiansand, Agder fylke	NO
+Karitjønn	s	59.1438	8.5517	Nissedal, Telemark fylke	NO
+Karitjønna	s	61.7279	11.3767	Rendalen, Innlandet fylke	NO
+Karitjønnan	s	61.6317	12.1336	Engerdal, Innlandet fylke	NO
+Karitjørna	s	58.3445	7.1774	Hægebostad, Agder fylke	NO
+Karitjørna	s	61.3795	12.3499	Trysil, Innlandet fylke	NO
+Karitjørna	s	63.2393	9.2318	Heim, Trøndelag fylke	NO
+Karitjørna	s	63.8045	12.2519	Verdal, Trøndelag fylke	NO
+Karitjørna	s	66.3484	14.6873	Rana, Nordland fylke	NO
+Karitjørnane	s	59.4064	6.4104	Suldal, Rogaland fylke	NO
+Karitsaoja	a	67.5870	24.0936	Tunturi-Lappi, Lappland	FI
+Karitsenjärvi	s	69.9318	23.3334	Alta, Finnmark fylke	NO
+Karitsiótis Réma	a	39.2515	21.7272	Nomós Kardhítsas, Thessaly	GR
+Karivangtjørna	s	62.3334	10.6333	Tynset, Innlandet fylke	NO
+Karivann	s	59.4170	10.0781	Tønsberg, Vestfold fylke	NO
+Karivatna	s	70.8602	29.0686	Berlevåg kommune, Finnmark fylke	NO
+Kariväärä	a	66.7253	26.0741	Rovaniemi, Lappland	FI
+Kärikänoja	a	64.3503	26.8359	Norra Österbotten	FI
+Käringsund	s	63.4300	21.0693	Vaasa, Österbotten	FI
+Käringviken	s	60.1451	21.7311	Egentliga Finland	FI
+Kärinki	s	61.2885	28.8970	Imatra, Södra Karelen	FI
+Kärinlamminoja	a	62.0585	29.3854	Savonlinna, Södra Savolax	FI
+Kärinlampi	s	62.0602	29.3647	Savonlinna, Södra Savolax	FI
+Kårikstadtjønna	s	58.0966	6.9704	Farsund, Agder fylke	NO
+Kåringsvatna	s	68.4450	15.9472	Nordland fylke	NO
+Nedre Kåringsvatnet	s	68.4429	15.9786	Lødingen, Nordland fylke	NO
+Kariarydet	o	57.9994	13.7959	Sandhem, Mullsjö kommun	SE
+Karin Månsdotterstugan	o	59.2478	17.2302	Mariefred, Strängnäs kommun	SE
+Karinbo	o	59.9822	17.2250	Järlåsa, Uppsala kommun	SE
+Karinboda	o	58.9583	16.1837	Stora Malm, Katrineholms kommun	SE
+Karindal	o	55.4926	13.2361	Svedala kommun	SE
+Karindal	o	56.1940	12.9256	Ausås, Ängelholms kommun	SE
+Karinge	o	57.9548	15.4298	Tidersrum, Kinda kommun	SE
+Karinhill	o	56.1342	12.7417	Kattarp, Helsingborg kommun	SE
+Karinhorvan	o	57.0483	16.8886	Persnäs, Borgholms kommun	SE
+Karinsberg	o	58.4142	15.8967	Örtomta, Linköpings kommun	SE
+Karinsbo	o	59.3668	15.8486	Arboga kommun	SE
+Karinsborg	o	58.1742	16.6735	Gryt, Valdemarsviks kommun	SE
+Karinsgården	o	57.3581	14.9671	Myresjö, Vetlanda kommun	SE
+Karinslund	o	55.5576	14.2506	Östra Tommarp, Simrishamns kommun	SE
+Karinslund	o	59.3862	17.0455	Aspö, Strängnäs kommun	SE
+Karinstugan	o	59.1758	16.0814	Julita, Katrineholms kommun	SE
+Karinsäng	o	57.7142	15.8646	Vimmerby kommun	SE
+Karintorp	o	57.3815	15.4064	Skirö, Vetlanda kommun	SE
+Karintorp	o	58.9970	14.9987	Lerbäck, Askersunds kommun	SE
+Karis	o	57.2828	12.1712	Värö, Varbergs kommun	SE
+Karis äng	o	59.2343	14.2466	Visnum, Kristinehamns kommun	SE
+Karisfrid	o	58.4388	15.0743	Styra, Motala kommun	SE
+Karisgård	o	57.2290	12.2411	Ås, Varbergs kommun	SE
+Karisgården	o	57.2285	12.2572	Ås, Varbergs kommun	SE
+Karistorpet	o	62.4975	16.9245	Sättna, Sundsvalls kommun	SE
+Karitjärn	o	64.9802	14.2120	Frostviken, Strömsunds kommun	SE
+Karitorp	o	58.8213	11.8888	Rölanda, Dals-Ed kommun	SE
+Karivaara	o	67.1167	23.3167	Pajala kommun	SE
+Kärildalen	o	59.0702	11.3024	Lommeland, Strömstads kommun	SE
+Kärill	o	58.6054	11.3232	Kville, Tanums kommun	SE
+Käringagärde	o	57.3320	13.8035	Gnosjö kommun	SE
+Käringahult	o	57.1285	13.3303	Södra Hestra, Gislaveds kommun	SE
+Käringahus	o	55.7318	13.4634	Harlösa, Eslövs kommun	SE
+Käringaliden	o	57.7911	13.8346	Bottnaryd, Jönköpings kommun	SE
+Käringanäs	o	57.0967	13.4681	Långaryd, Hylte kommun	SE
+Käringbackarna	o	60.2453	13.0873	Fryksände, Torsby kommun	SE
+Käringbacken	o	61.3331	15.8300	Alfta, Ovanåkers kommun	SE
+Käringberg	o	61.3544	13.9906	Älvdalen, Älvdalens kommun	SE
+Käringberg	o	65.2494	17.5234	Sorsele kommun	SE
+Käringberget	o	57.6744	11.8726	Göteborg, Göteborgs kommun	SE
+Käringberget	o	60.3231	14.2654	Nås, Vansbro kommun	SE
+Käringebacka	o	57.2164	13.3516	Villstad, Gislaveds kommun	SE
+Käringebacka	o	57.4167	13.7333	Gnosjö kommun	SE
+Käringeberg	o	56.6511	14.9797	Väckelsång, Tingsryds kommun	SE
+Käringeberg	o	58.0465	14.9402	Tranås kommun	SE
+Käringebo	o	58.2826	13.6744	Brunnhem, Falköpings kommun	SE
+Käringebrunn	o	58.1545	12.5217	Stora Mellby, Alingsås kommun	SE
+Käringebygden	o	56.3445	14.6403	Kyrkhult, Olofströms kommun	SE
+Käringegel	o	58.4009	11.4619	Bro, Lysekils kommun	SE
+Käringehyltan	o	56.5515	15.9407	Karlslunda, Kalmar kommun	SE
+Käringeliden	o	57.5106	12.4321	Sätila, Marks kommun	SE
+Käringemad	o	58.2190	12.5749	Främmestad, Essunga kommun	SE
+Käringerud	o	59.7811	12.4301	Ny, Arvika kommun	SE
+Käringeryd	o	56.2580	16.0027	Kristianopel, Karlskrona kommun	SE
+Käringetorp	o	57.8058	11.9530	Säve, Göteborgs kommun	SE
+Käringetorp	o	57.8457	16.0586	Locknevi, Vimmerby kommun	SE
+Käringfall	o	60.1765	13.5352	Ekshärad, Hagfors kommun	SE
+Käringhol	o	60.9434	13.8888	Venjan, Mora kommun	SE
+Käringnäs	o	59.8573	13.7355	Sunnemo, Hagfors kommun	SE
+Käringnäset	o	58.9497	18.3065	Utö, Haninge kommun	SE
+Käringnäset	o	63.5088	15.4096	Hammerdal, Strömsunds kommun	SE
+Käringsjön	o	62.3544	12.4692	Tännäs, Härjedalens kommun	SE
+Käringsjövallen	o	62.3513	12.5322	Tännäs, Härjedalens kommun	SE
+Käringskede	o	57.5511	12.4408	Sätila, Marks kommun	SE
+Käringstorp	o	57.6078	14.8475	Höreda, Eksjö kommun	SE
+Käringtorpet	o	59.4478	13.1301	Grums kommun	SE
+Käringträtan	o	58.8348	17.2930	Bälinge, Nyköpings kommun	SE
+Käringön	o	58.1103	11.3659	Käringön, Orust kommun	SE
+Lilla Karinbol	o	59.8107	18.0280	Husby-Långhundra, Knivsta kommun	SE
+Norra Käringboda	o	58.8953	17.9009	Ösmo, Nynäshamns kommun	SE
+Stor-Karitorp	o	60.8985	12.6109	Norra Finnskoga, Torsby kommun	SE
+Stora Karinbol	o	59.8065	18.0273	Husby-Långhundra, Knivsta kommun	SE
+Stora Karinsgård	o	57.1133	12.4163	Grimeton, Varbergs kommun	SE
+Södra Käringboda	o	58.8940	17.8989	Ösmo, Nynäshamns kommun	SE
+Kari	o	63.2713	28.4714	Koillis-Savo, Landskapet Norra Savolax	FI
+Kariaho	o	63.6604	27.0765	Ylä-Savo, Landskapet Norra Savolax	FI
+Kariel	o	70.1007	29.3802	Vadsø, Finnmark fylke	NO
+Karigasniemi	o	69.3989	25.8510	Pohjois-Lappi, Lappland	FI
+Karihaara	o	65.7572	24.5393	Kemi-Tornio, Lappland	FI
+Karijorden	o	68.1500	13.7667	Vestvågøy, Nordland fylke	NO
+Karijärvi	o	61.1167	26.4833	Kouvola, Kymmenedalen	FI
+Karikannas	o	62.2667	21.7833	Suupohja, Södra Österbotten	FI
+Karikko	o	61.6808	27.2141	Mikkeli, Södra Savolax	FI
+Karikonkylä	o	62.2289	25.2391	Jyväskylä, Mellersta Finland	FI
+Karikoskenkulma	o	61.0330	23.6728	Etelä-Pirkanmaa, Birkaland	FI
+Karila	o	61.6746	27.2225	Mikkeli, Södra Savolax	FI
+Karilanmaa	o	61.3481	25.6175	Lahti, Päijänne-Tavastland	FI
+Karilasanden	o	60.2657	25.8081	Porvoo, Nyland	FI
+Kariluoma	o	62.3026	21.8672	Suupohja, Södra Österbotten	FI
+Karimo	o	62.2904	24.2430	Keuruu, Mellersta Finland	FI
+Karimäki	o	60.2998	22.8004	Egentliga Finland	FI
+Karimäki	o	61.4082	22.9719	Lounais-Pirkanmaa, Birkaland	FI
+Karinkanta	o	64.8650	24.9433	Raahe, Norra Österbotten	FI
+Karinkorva	o	60.2835	22.6145	Turku, Egentliga Finland	FI
+Karinkulma	o	60.9629	21.9710	Rauma, Satakunta	FI
+Karinkylä	o	60.5298	22.0480	Turku, Egentliga Finland	FI
+Karinkylä	o	61.5096	22.8229	Lounais-Pirkanmaa, Birkaland	FI
+Karinmäki	o	61.6630	29.7960	Imatra, Södra Karelen	FI
+Karinniemi	o	62.7529	27.6617	Kuopio, Landskapet Norra Savolax	FI
+Karinperä	o	62.6209	23.5700	Kuusiokunnat, Södra Österbotten	FI
+Karintaka	o	60.6191	21.6281	Vakka-Suomi, Egentliga Finland	FI
+Karise-Olstrup	o	55.3125	12.1584	Faxe Kommune, Själland	DK
+Karisjärvi	o	60.5200	24.0273	Helsinki sub-region, Nyland	FI
+Karisto	o	60.9738	25.7647	Lahti, Päijänne-Tavastland	FI
+Karistoja	o	60.4197	23.2829	Egentliga Finland	FI
+Karisuonkulma	o	60.8408	26.5725	Kouvola, Kymmenedalen	FI
+Karisuvanto	o	65.7318	25.2204	Kemi-Tornio, Lappland	FI
+Kärilä	o	60.6500	23.3667	Salo, Egentliga Finland	FI
+Käringinniemi	o	61.2994	28.9131	Imatra, Södra Karelen	FI
+Kärinki	o	61.3000	28.8667	Imatra, Södra Karelen	FI
+Kåristad	o	58.0978	6.9761	Farsund, Agder fylke	NO
+Karihålet	v	62.3992	17.6971	Tynderö, Timrå kommun	SE
+Karinsvik	v	60.4091	17.1850	Hedesunda, Gävle kommun	SE
+Karintorpaviken	v	57.3789	15.4065	Skirö, Vetlanda kommun	SE
+Käringakroken	v	58.5416	14.4751	Karlsborg, Karlsborgs kommun	SE
+Käringasundet	v	56.7462	15.1606	Hovmantorp, Lessebo kommun	SE
+Käringaviken	v	56.4463	15.0927	Backaryd, Ronneby kommun	SE
+Käringaviken	v	56.7520	15.0545	Nöbbele, Växjö kommun	SE
+Käringaviken	v	57.5841	12.9306	Kinnarumma, Borås kommun	SE
+Käringdammen	v	60.3513	15.8689	Hedemora kommun	SE
+Käringedalsviken	v	58.9400	11.9282	Dals-Ed kommun	SE
+Käringehålan	v	59.2059	12.8204	Kila, Säffle kommun	SE
+Käringesaundet	v	58.4643	11.2757	Tossene, Sotenäs kommun	SE
+Käringeviken	v	57.1890	14.6609	Asa, Växjö kommun	SE
+Käringeviken	v	57.8245	15.5740	Tidersrum, Kinda kommun	SE
+Käringeviken	v	58.6878	14.7090	Undenäs, Karlsborgs kommun	SE
+Käringgropen	v	61.5362	16.3817	Arbrå, Bollnäs kommun	SE
+Käringhamn	v	59.0274	18.0780	Muskö, Haninge kommun	SE
+Käringhamnen	v	59.2144	18.5135	Ingarö, Värmdö kommun	SE
+Käringholmssundet	v	59.3711	18.9301	Möja, Värmdö kommun	SE
+Käringholmsviken	v	59.6490	18.7114	Länna, Norrtälje kommun	SE
+Käringhålet	v	59.0826	17.8857	Sorunda, Nynäshamns kommun	SE
+Käringhålet	v	60.1714	18.7892	Singö, Norrtälje kommun	SE
+Käringhålet	v	62.2442	15.1572	Ytterhogdal, Härjedalens kommun	SE
+Käringhålet	v	63.3618	14.3360	Rödön, Krokoms kommun	SE
+Käringhålet	v	64.2958	21.3257	Lövånger, Skellefteå kommun	SE
+Käringnäsvikarna	v	58.9509	18.3100	Utö, Haninge kommun	SE
+Käringpinan	v	59.3428	18.9004	Djurö, Värmdö kommun	SE
+Käringstensfladen	v	59.4179	18.6022	Ljusterö, Österåkers kommun	SE
+Käringsträttan	v	60.5265	17.3857	Älvkarleby kommun	SE
+Käringsundet	v	59.5123	12.4735	Glava, Arvika kommun	SE
+Käringsundet	v	64.4828	19.7050	Degerfors, Vindelns kommun	SE
+Käringvarpet	v	59.1077	18.5060	Ornö, Haninge kommun	SE
+Käringviken	v	58.6318	16.6795	Kvarsebo, Norrköpings kommun	SE
+Käringviken	v	58.6732	13.2317	Otterstad, Lidköpings kommun	SE
+Käringviken	v	58.6795	16.5913	Kvarsebo, Norrköpings kommun	SE
+Käringviken	v	59.3808	18.7817	Möja, Värmdö kommun	SE
+Käringviken	v	59.6441	13.6457	Nyed, Karlstads kommun	SE
+Käringviken	v	60.0911	18.5878	Häverö, Norrtälje kommun	SE
+Käringviken	v	60.1657	15.2373	Ludvika kommun	SE
+Käringviken	v	60.2753	15.3378	Norrbärke, Smedjebackens kommun	SE
+Käringviken	v	62.7425	16.3226	Hällesjö, Bräcke kommun	SE
+Käringviken	v	62.9579	14.4504	Oviken, Bergs kommun	SE
+Käringviken	v	62.9610	18.5193	Nordingrå, Kramfors kommun	SE
+Käringviken	v	63.0287	16.1099	Håsjö, Bräcke kommun	SE
+Käringviken	v	63.3164	12.5696	Åre kommun	SE
+Käringviken	v	63.6233	19.4154	Nordmaling, Nordmalings kommun	SE
+Käringviken	v	63.9179	16.2966	Bodum, Strömsunds kommun	SE
+Käringviken	v	64.4087	21.5127	Lövånger, Skellefteå kommun	SE
+Käringviken	v	66.6188	19.5664	Jokkmokk, Jokkmokks kommun	SE
+Käringändan	v	59.4677	18.5614	Ljusterö, Österåkers kommun	SE
+Käringöfjorden	v	58.0852	11.3702	Orust kommun	SE
+Käringöfjorden	v	58.0947	11.4126	Mollösund, Orust kommun	SE
+Käringöfjorden	v	58.1095	11.3906	Morlanda, Orust kommun	SE
+Käringösundet	v	59.7860	19.0180	Vätö, Norrtälje kommun	SE
+Käringösundet	v	60.1119	18.7890	Väddö, Norrtälje kommun	SE

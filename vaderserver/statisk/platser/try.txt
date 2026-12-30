@@ -1,0 +1,278 @@
+Tryavna	T	42.8667	25.5000	Gabrovo	BG	13818
+Trypillia	T	50.1180	30.7814	Kyiv Oblast	UA	3000
+Tryduby	T	48.0756	30.4127	Mykolajiv oblast	UA	2157
+Tryokhizbenka	T	48.7574	38.9651	Luhansk oblast	UA	2054
+Trykraty	T	47.7168	31.4064	Mykolajiv oblast	UA	2009
+Tryon	T	35.3399	-81.3220	North Carolina	US	1721
+Tryon	T	35.2082	-82.2385	North Carolina	US	1632
+Trybukhivtsi	T	49.0460	25.4469	Ternopil oblast	UA	1586
+Tryńcza	T	50.1609	22.5501	Nedre Karpaternas vojvodskap	PL	1325
+Trykhaty	T	47.1399	31.8208	Mykolajiv oblast	UA	1110
+Tryfonivka	T	47.2552	33.5130	Kherson	UA	812
+Trykratne	T	47.6999	31.3075	Mykolajiv oblast	UA	786
+Trypití	T	36.7372	24.4276	South Aegean	GR	766
+Trýfos	T	38.8224	21.0749	West Greece	GR	708
+Tryon	T	35.8698	-96.9639	Oklahoma	US	502
+Tryon	T	41.5528	-100.9577	Nebraska	US	157
+Lill-Trygstjärnen	s	62.8926	14.5913	Hackås, Bergs kommun	SE
+Lill-Tryssjön	s	63.9041	20.7112	Bygdeå, Robertsfors kommun	SE
+Lill-Trysslingen	s	59.0837	14.4977	Skagershult, Laxå kommun	SE
+Lilla Trytjärnen	s	57.6630	12.3207	Härryda kommun	SE
+Lilla Trytjärnen	s	58.8455	11.8547	Rölanda, Dals-Ed kommun	SE
+Lilla Tryttjärnet	s	58.6651	12.2429	Ör, Melleruds kommun	SE
+Norra Tryttjärnet	s	58.6721	12.2434	Ör, Melleruds kommun	SE
+Stor-Trygstjärnen	s	62.8885	14.5951	Hackås, Bergs kommun	SE
+Stor-Tryssjön	s	63.9019	20.7008	Bygdeå, Robertsfors kommun	SE
+Stor-Trysslingen	s	59.0705	14.4803	Skagershult, Laxå kommun	SE
+Stor-Trytjärnen	s	64.2380	20.8167	Bygdeå, Robertsfors kommun	SE
+Stora Trytjärnen	s	57.6648	12.3239	Härryda kommun	SE
+Stora Trytjärnen	s	58.8457	11.8509	Rölanda, Dals-Ed kommun	SE
+Södra Tryttjärnet	s	58.6668	12.2432	Ör, Melleruds kommun	SE
+Trybäcken	a	64.2427	20.8145	Bygdeå, Robertsfors kommun	SE
+Tryckaren	s	59.6510	15.6613	Västra Skedvi, Köpings kommun	SE
+Tryckarsbäcken	a	59.6483	15.6641	Västra Skedvi, Köpings kommun	SE
+Tryckmyrbäcken	a	62.9643	16.5609	Fors, Ragunda kommun	SE
+Trydeå	a	55.5667	13.8500	Skåne	SE
+Trydeån	a	55.5719	13.9708	Tryde, Tomelilla kommun	SE
+Trygartjärnen	s	63.7224	13.9249	Offerdal, Krokoms kommun	SE
+Trygg-Tyckeln	s	61.8406	14.6142	Hamra, Ljusdals kommun	SE
+Tryggflotjärnen	s	62.3179	14.8976	Överhogdal, Härjedalens kommun	SE
+Tryggtjärnet	s	59.2031	12.6654	Kila, Säffle kommun	SE
+Trygloken	s	64.5685	15.6879	Dorotea kommun	SE
+Trygsbäcken	a	62.8912	14.5999	Hackås, Bergs kommun	SE
+Trygtjärnarna	s	63.8795	14.0826	Hotagen, Krokoms kommun	SE
+Trygåsbäcken	a	61.7606	13.3171	Särna, Älvdalens kommun	SE
+Trygåstjärnen	s	61.7835	13.2953	Särna, Älvdalens kommun	SE
+Trykärren	s	58.0166	12.3335	Hålanda, Ale kommun	SE
+Trylen	s	59.1666	18.1064	Huddinge kommun	SE
+Tryllsgöl	s	56.8922	15.1220	Furuby, Växjö kommun	SE
+Trylämnet	s	60.5114	15.9440	Stora Skedvi, Säters kommun	SE
+Tryn	s	58.0745	16.4582	Ukna, Västerviks kommun	SE
+Trynen	s	59.1081	17.1362	Gåsinge-Dillnäs, Gnesta kommun	SE
+Trynen	s	59.1431	17.0670	Gåsinge-Dillnäs, Gnesta kommun	SE
+Tryngöl	s	58.0329	16.1547	Dalhem, Västerviks kommun	SE
+Tryningen	s	59.1528	16.2967	Floda, Katrineholms kommun	SE
+Trysjön	s	58.8142	15.0914	Hammar, Askersunds kommun	SE
+Trysjön	s	60.4333	15.0833	Dalarna	SE
+Trysjön	s	64.3000	20.7167	Västerbotten	SE
+Tryssjöbäcken	a	64.2685	20.7299	Bygdeå, Robertsfors kommun	SE
+Tryssjön	s	60.4354	15.0840	Gagnef, Gagnefs kommun	SE
+Tryssjön	s	64.2962	20.7214	Bygdeå, Robertsfors kommun	SE
+Trysslingen	a	61.8392	12.7255	Idre, Älvdalens kommun	SE
+Trysstjärnen	s	61.2901	14.3697	Våmhus, Mora kommun	SE
+Tryssån	a	60.4447	15.1071	Stora Tuna, Borlänge kommun	SE
+Trytjärnen	s	57.6738	12.3722	Härryda kommun	SE
+Trytjärnen	s	57.8684	12.2587	Stora Lundby, Lerums kommun	SE
+Trytjärnen	s	58.9386	11.7966	Dals-Ed kommun	SE
+Trytjärnen	s	59.1297	11.9527	Nössemark, Dals-Ed kommun	SE
+Trytjärnen	s	59.4745	12.2020	Silbodal, Årjängs kommun	SE
+Trytjärnsdyveln	s	58.8462	11.8448	Rölanda, Dals-Ed kommun	SE
+Tryträskbäcken	a	65.3298	21.1444	Piteå kommun	SE
+Tryträskbäcken	a	65.9024	22.7004	Töre, Kalix kommun	SE
+Tryträsket	s	65.3094	21.0965	Piteå kommun	SE
+Tryträsket	s	65.9115	22.7170	Töre, Kalix kommun	SE
+Tryttmyrbäcken	a	63.4673	17.8258	Anundsjö, Örnsköldsviks kommun	SE
+Tryttmyrtjärnen	s	63.4704	17.8011	Anundsjö, Örnsköldsviks kommun	SE
+Västra Trytjärnen	s	57.5692	12.2328	Älvsåker, Kungsbacka kommun	SE
+Övre Trytjärnen	s	57.5681	12.2362	Älvsåker, Kungsbacka kommun	SE
+Nedre Trytetjern	s	59.9876	9.4786	Flesberg, Buskerud	NO
+Nedre Trytetjern	s	60.2094	9.7719	Krødsherad, Buskerud	NO
+Nedre Trytetjønn	s	59.2821	9.0492	Nome, Telemark fylke	NO
+Nedre Trytetjønn	s	59.9868	9.2259	Rollag, Buskerud	NO
+River Trym	a	51.4833	-2.6333	England	GB
+Trya	a	61.5667	11.0167	Stor-Elvdal, Innlandet fylke	NO
+Trybekken	a	58.1095	7.6431	Kristiansand, Agder fylke	NO
+Trybekken	a	61.5501	10.9558	Stor-Elvdal, Innlandet fylke	NO
+Trybówka	a	53.3046	21.1520	Masoviens vojvodskap	PL
+Trydalsbekken	a	59.3091	7.3686	Bykle, Agder fylke	NO
+Trydalstjønni	s	59.3217	7.3472	Bykle, Agder fylke	NO
+Trydupis	a	54.8086	23.0703	Sakiai, Marijampolė	LT
+Trydupys	a	55.1005	23.4852	Kauno rajonas, Kaunas	LT
+Tryftavatnet	s	61.9917	5.7776	Volda, Møre og Romsdal	NO
+Trygbekken	a	63.4790	9.7400	Orkland, Trøndelag fylke	NO
+Tryggbekken	a	60.0193	11.9872	Eidskog, Innlandet fylke	NO
+Tryggesteinsvatnet	s	62.1037	5.8272	Vanylven, Møre og Romsdal	NO
+Tryggevælde Å	a	55.4256	12.2204	Själland	DK
+Tryggtjern	s	59.8475	9.7620	Øvre Eiker, Buskerud	NO
+Tryggtjernet	s	60.0930	12.2850	Kongsvinger, Innlandet fylke	NO
+Tryglabekk	a	59.9951	6.0479	Kvinnherad, Vestland fylke	NO
+Tryglaskardtjørn	s	60.5799	6.7143	Voss, Vestland fylke	NO
+Tryliškių Tvenkinys	s	54.8161	24.4451	Kaišiadorys, Kaunas	LT
+Trylletjørna	s	60.0033	5.6407	Tysnes, Vestland fylke	NO
+Trylvatnet	s	58.5892	7.1403	Hægebostad, Agder fylke	NO
+Tryntjern	s	59.8543	11.6029	Aurskog-Høland, Akershus fylke	NO
+Tryntjerna	s	59.8138	11.3231	Aurskog-Høland, Akershus fylke	NO
+Trynåstjønna	s	59.7055	9.2775	Notodden, Telemark fylke	NO
+Trysilbekken	a	60.8874	10.1315	Nordre Land, Innlandet fylke	NO
+Trysilkoibekken	a	60.9439	12.0496	Våler, Innlandet fylke	NO
+Trysilvatnet	s	60.8861	10.1037	Nordre Land, Innlandet fylke	NO
+Trysjøen	s	59.6964	11.6478	Aurskog-Høland, Akershus fylke	NO
+Trysjøen	s	59.9202	11.9404	Eidskog, Innlandet fylke	NO
+Trystjønn	s	58.0899	7.6341	Lindesnes, Agder fylke	NO
+Trytenestjønn	s	58.8417	8.5559	Åmli, Agder fylke	NO
+Trytepyttan	s	59.3930	8.8168	Seljord, Telemark fylke	NO
+Tryterudelva	a	59.6425	9.9848	Holmestrand, Vestfold fylke	NO
+Trytetjenn	s	58.4601	8.5507	Froland, Agder fylke	NO
+Trytetjenn	s	58.7632	8.6796	Vegårshei, Agder fylke	NO
+Trytetjenna	s	58.9886	9.4768	Bamble, Telemark fylke	NO
+Trytetjennbekken	a	59.0999	9.0269	Drangedal, Telemark fylke	NO
+Trytetjennbekken	a	59.1141	9.4678	Skien, Telemark fylke	NO
+Trytetjern	s	58.9211	9.1093	Drangedal, Telemark fylke	NO
+Trytetjern	s	59.0322	9.1462	Drangedal, Telemark fylke	NO
+Trytetjern	s	59.1119	9.4650	Skien, Telemark fylke	NO
+Trytetjern	s	59.2345	8.8556	Drangedal, Telemark fylke	NO
+Trytetjern	s	59.4572	9.7718	Kongsberg, Buskerud	NO
+Trytetjern	s	59.5857	9.5867	Kongsberg, Buskerud	NO
+Trytetjern	s	59.6205	9.8420	Kongsberg, Buskerud	NO
+Trytetjern	s	59.6601	10.0565	Drammen, Buskerud	NO
+Trytetjern	s	60.0449	9.7543	Sigdal, Buskerud	NO
+Trytetjern	s	60.0473	9.4530	Sigdal, Buskerud	NO
+Trytetjern	s	60.1752	10.1540	Ringerike, Buskerud	NO
+Trytetjern	s	60.1907	9.6675	Krødsherad, Buskerud	NO
+Trytetjern	s	60.2132	9.7654	Krødsherad, Buskerud	NO
+Trytetjern	s	60.4429	9.1175	Nesbyen, Buskerud	NO
+Trytetjern	s	60.5049	9.2294	Nesbyen, Buskerud	NO
+Trytetjern	s	60.5753	9.1551	Nesbyen, Buskerud	NO
+Trytetjern	s	60.6866	9.1780	Gol, Buskerud	NO
+Trytetjern,nedre	s	60.1911	9.2348	Sigdal, Buskerud	NO
+Trytetjern,øvre	s	59.1716	9.3102	Skien, Telemark fylke	NO
+Trytetjern,øvre	s	60.1965	9.2405	Sigdal, Buskerud	NO
+Trytetjerna	s	59.5818	9.5843	Kongsberg, Buskerud	NO
+Trytetjernan	s	60.3911	9.6967	Flå, Buskerud	NO
+Trytetjernan	s	60.5977	9.0039	Nesbyen, Buskerud	NO
+Trytetjernan	s	60.8102	9.0411	Gol, Buskerud	NO
+Trytetjernbekken	a	59.6737	10.0657	Drammen, Buskerud	NO
+Trytetjernbekken	a	60.3911	9.4119	Flå, Buskerud	NO
+Trytetjernbekken	a	60.5926	9.3987	Nesbyen, Buskerud	NO
+Trytetjernet	s	59.2210	9.8021	Siljan, Telemark fylke	NO
+Trytetjernet	s	60.2423	10.8293	Nannestad, Akershus fylke	NO
+Trytetjerni	s	60.6963	9.2062	Gol, Buskerud	NO
+Trytetjønn	s	58.3775	8.1821	Birkenes, Agder fylke	NO
+Trytetjønn	s	58.4876	8.1783	Birkenes, Agder fylke	NO
+Trytetjønn	s	58.9688	8.5172	Nissedal, Telemark fylke	NO
+Trytetjønn	s	59.3517	8.8031	Kviteseid, Telemark fylke	NO
+Trytetjønn	s	59.4109	8.5529	Kviteseid, Telemark fylke	NO
+Trytetjønn	s	59.4520	9.0877	Midt-Telemark, Telemark fylke	NO
+Trytetjønn	s	59.4820	8.4605	Kviteseid, Telemark fylke	NO
+Trytetjønn	s	59.5670	9.1266	Notodden, Telemark fylke	NO
+Trytetjønn	s	59.7387	8.8806	Hjartdal, Telemark fylke	NO
+Trytetjønna	s	58.9533	8.5821	Nissedal, Telemark fylke	NO
+Trytetjønnane	s	59.2310	8.6066	Nissedal, Telemark fylke	NO
+Trytetjønnbekken	a	59.1881	9.1817	Nome, Telemark fylke	NO
+Trytetjønnbekken	a	59.3435	9.0225	Nome, Telemark fylke	NO
+Trytetjørn	s	58.6211	8.2396	Froland, Agder fylke	NO
+Trytetjørn	s	59.2723	8.7611	Kviteseid, Telemark fylke	NO
+Trytetjørn	s	59.5895	8.5208	Seljord, Telemark fylke	NO
+Trytetjørn	s	59.6382	8.8595	Hjartdal, Telemark fylke	NO
+Trytetjørn	s	59.8122	9.0866	Tinn, Telemark fylke	NO
+Trytetjørn	s	59.9167	9.2833	Rollag, Buskerud	NO
+Trytetjørn	s	59.9845	9.3728	Rollag, Buskerud	NO
+Trytetjørn	s	59.9864	9.2205	Rollag, Buskerud	NO
+Trytetjørna	s	59.1005	9.0169	Drangedal, Telemark fylke	NO
+Trytetjørna	s	59.5357	9.2065	Notodden, Telemark fylke	NO
+Trytetjørnan	s	59.3670	8.4094	Kviteseid, Telemark fylke	NO
+Trytetjørnane	s	58.8809	8.3306	Åmli, Agder fylke	NO
+Trytetjørnane	s	59.3412	9.0140	Nome, Telemark fylke	NO
+Trytetjørnane	s	59.4523	9.0932	Midt-Telemark, Telemark fylke	NO
+Trytetjørnbekken	a	60.0227	9.0414	Rollag, Buskerud	NO
+Trytetjørni	s	60.0187	9.0356	Rollag, Buskerud	NO
+Trytetjørni	s	60.0697	9.1832	Rollag, Buskerud	NO
+Trytitjørn	s	60.7086	8.6660	Ål, Buskerud	NO
+Trytjennbekken	a	59.6515	11.7709	Aurskog-Høland, Akershus fylke	NO
+Trytjerna	s	59.4283	11.6261	Marker, Østfold fylke	NO
+Trytjerna	s	59.6454	11.6163	Marker, Østfold fylke	NO
+Trytjernene	s	59.2974	11.4908	Rakkestad, Østfold fylke	NO
+Trytjørna	s	61.6146	10.7579	Stor-Elvdal, Innlandet fylke	NO
+Tryttesvoda	a	62.2819	6.4154	Ørsta, Møre og Romsdal	NO
+Tryttjenn	s	58.9594	9.3510	Kragerø, Telemark fylke	NO
+Tryttjenn	s	59.0218	9.2628	Drangedal, Telemark fylke	NO
+Tryttjenn	s	59.1759	8.8807	Drangedal, Telemark fylke	NO
+Tryttjenna	s	58.9670	9.1350	Drangedal, Telemark fylke	NO
+Tryttjennbekken	a	58.9574	9.3447	Kragerø, Telemark fylke	NO
+Tryttjennheia	s	58.9663	9.1329	Drangedal, Telemark fylke	NO
+Tryttjern	s	58.9063	9.0730	Gjerstad, Agder fylke	NO
+Tryttjern	s	59.1863	9.1828	Nome, Telemark fylke	NO
+Tryttjern	s	59.9368	9.7801	Modum, Buskerud	NO
+Tryttjernet	s	59.5472	9.8788	Kongsberg, Buskerud	NO
+Tryttjønn	s	58.7138	8.6066	Åmli, Agder fylke	NO
+Tryttjørn	s	58.7259	8.7517	Vegårshei, Agder fylke	NO
+Tryttjørn	s	59.1161	8.5626	Nissedal, Telemark fylke	NO
+Tryttjørn	s	59.2685	8.7224	Drangedal, Telemark fylke	NO
+Tryttjørnene	s	59.5082	9.4035	Midt-Telemark, Telemark fylke	NO
+Trytuzna	a	48.2145	34.7699		UA
+Tryulsbekk	a	60.3417	6.8556	Ullensvang, Vestland fylke	NO
+Tryvann	s	59.9973	10.6705	Oslo	NO
+Tryvatna	s	62.2456	6.0855	Ørsta, Møre og Romsdal	NO
+Tryvatnet,lille	s	59.9994	10.6659	Oslo	NO
+Tryzna	a	51.4447	27.3649	Zhytomyr Oblast	UA
+Tryškys	a	56.0563	22.5717	Telšiai	LT
+Øvre Trytetjern	s	59.9838	9.4788	Flesberg, Buskerud	NO
+Øvre Trytetjønn	s	59.2799	9.0430	Nome, Telemark fylke	NO
+Lilla Tryserum	o	58.1607	16.5036	Tryserum, Valdemarsviks kommun	SE
+Tryckarebacken	o	57.6036	12.8818	Kinnarumma, Borås kommun	SE
+Tryckhålan	o	58.2821	11.7336	Torp, Orust kommun	SE
+Trycksmål	o	61.2868	16.8711	Söderala, Söderhamns kommun	SE
+Trydal	o	58.8056	17.4310	Västerljung, Trosa kommun	SE
+Tryde	o	55.5702	13.9302	Tryde, Tomelilla kommun	SE
+Tryde Nygård	o	55.5846	13.9323	Tryde, Tomelilla kommun	SE
+Tryde eke	o	55.5538	13.9202	Ramsåsa, Tomelilla kommun	SE
+Trydegård	o	55.5724	13.9209	Tryde, Tomelilla kommun	SE
+Trydeholm	o	55.5658	13.9376	Tryde, Tomelilla kommun	SE
+Trydemölla	o	55.5683	13.9132	Tryde, Tomelilla kommun	SE
+Tryfall	o	58.5866	15.1024	Motala kommun	SE
+Tryfall	o	58.6699	15.0451	Västra Ny, Motala kommun	SE
+Tryfallet	o	58.6364	15.4760	Tjällmo, Motala kommun	SE
+Tryggagården	o	56.0800	14.0829	Färlöv, Kristianstads kommun	SE
+Tryggarp	o	56.9155	13.9469	Berga, Ljungby kommun	SE
+Tryggarp	o	56.9439	14.3165	Rydaholm, Värnamo kommun	SE
+Tryggarp	o	57.6884	14.4428	Forserum, Nässjö kommun	SE
+Tryggaröd	o	56.2283	13.9826	Norra Sandby, Östra Göinge kommun	SE
+Tryggbo	o	59.3345	14.3792	Karlskoga kommun	SE
+Tryggbo	o	63.7920	17.3423	Anundsjö, Örnsköldsviks kommun	SE
+Tryggeboda	o	59.1919	14.6046	Kvistbro, Lekebergs kommun	SE
+Tryggens	o	62.1582	16.5528	Hassela, Nordanstigs kommun	SE
+Tryggenstorp	o	58.1472	14.0520	Daretorp, Tidaholms kommun	SE
+Tryggerslund	o	58.7013	16.1324	Kvillinge, Norrköpings kommun	SE
+Tryggestad	o	56.8517	16.6903	Räpplinge, Borgholms kommun	SE
+Tryggs	o	61.9933	15.8943	Ljusdal, Ljusdals kommun	SE
+Tryggsborg	o	56.9739	13.5345	Södra Unnaryd, Hylte kommun	SE
+Trygåsvallen	o	61.7781	13.3268	Särna, Älvdalens kommun	SE
+Tryhorvan	o	57.7312	15.6806	Södra Vi, Vimmerby kommun	SE
+Trykullen	o	57.3958	13.0635	Örsås, Svenljunga kommun	SE
+Trynebacka	o	58.5732	11.7669	Hede, Munkedals kommun	SE
+Tryneboda	o	56.1020	14.2209	Fjälkestad, Kristianstads kommun	SE
+Trynet	o	59.9248	13.5505	Norra Råda, Hagfors kommun	SE
+Trynjebacken	o	61.3109	15.8699	Alfta, Ovanåkers kommun	SE
+Tryntorp	o	59.1451	17.0635	Gåsinge-Dillnäs, Gnesta kommun	SE
+Tryntorpet	o	59.1097	17.1422	Gåsinge-Dillnäs, Gnesta kommun	SE
+Tryserum	o	58.1463	16.6052	Tryserum, Valdemarsviks kommun	SE
+Trysjöudd	o	58.8154	15.0960	Hammar, Askersunds kommun	SE
+Tryssjöbodarna	o	60.4422	15.0842	Gagnef, Gagnefs kommun	SE
+Trysslinge	o	59.0661	14.4880	Skagershult, Laxå kommun	SE
+Trysta	o	59.9289	17.5177	Åkerby, Uppsala kommun	SE
+Trystorp	o	59.0895	14.8092	Tångeråsa, Lekebergs kommun	SE
+Trysunda	o	63.1337	18.8147	Nätra, Örnsköldsviks kommun	SE
+Trysundagården	o	63.1406	18.7864	Nätra, Örnsköldsviks kommun	SE
+Trytan	o	58.9369	12.3484	Tisselskog, Bengtsfors kommun	SE
+Tryteke	o	56.5526	14.7518	Urshult, Tingsryds kommun	SE
+Trytorp	o	59.1017	15.6844	Lännäs, Örebro kommun	SE
+Trydal	o	59.3243	7.3478	Bykle, Agder fylke	NO	52
+Try	o	57.1422	10.2270	Brønderslev Kommune, Nordjylland	DK
+Try	o	57.3097	10.2837	Frederikshavn Kommune, Nordjylland	DK
+Try	o	58.1048	7.6590	Kristiansand, Agder fylke	NO
+Tryggelev	o	54.8026	10.7017	Langeland Kommune, Syddanmark	DK
+Tryggestad	o	62.0833	6.8000	Stranda, Møre og Romsdal	NO
+Tryghuse	o	54.7883	11.1353	Lolland Kommune, Själland	DK
+Tryland	o	58.2167	7.3333	Lindesnes, Agder fylke	NO
+Trysil	o	61.3112	12.2715	Innlandet fylke	NO
+Trysnes	o	58.0566	7.7108	Kristiansand, Agder fylke	NO
+Tryykärinmaa	o	61.2280	22.7322	Satakunta	FI
+Trybäckssundet	v	60.4773	17.3873	Älvkarleby kommun	SE
+Tryckarsviken	v	59.6419	15.6729	Västra Skedvi, Köpings kommun	SE
+Tryggbergsviken	v	56.7636	13.7441	Annerstad, Ljungby kommun	SE
+Tryggeboviken	v	59.1801	14.5985	Kvistbro, Lekebergs kommun	SE
+Tryggviken	v	61.9937	15.8909	Ljusdal, Ljusdals kommun	SE
+Trylkobbshålet	v	59.3260	18.8519	Djurö, Värmdö kommun	SE
+Tryneviken	v	59.1391	17.0725	Gåsinge-Dillnäs, Gnesta kommun	SE
+Trysund	v	61.0785	16.9771	Skog, Söderhamns kommun	SE
+Tryviken	v	59.6123	12.4366	Älgå, Arvika kommun	SE

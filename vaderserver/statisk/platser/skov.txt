@@ -1,0 +1,88 @@
+Skövde	T	58.3919	13.8799	Skövde kommun	SE	36842
+Skovlunde	T	55.7156	12.3980	Huvudstadsregionen	DK	14757
+Skovorodino	T	53.9837	123.9401	Amur	RU	10007
+Skovby	T	56.1567	9.9452	Mittjylland	DK	2489
+Skovellidtjärnen	s	64.6173	18.3846	Lycksele kommun	SE
+Skovelsjöbäcken	a	64.3650	17.6803	Åsele kommun	SE
+Skovelsjön	s	64.3646	17.7148	Åsele kommun	SE
+Skovelsjön	s	64.3808	17.1594	Åsele kommun	SE
+Skoveltjärnbäcken	a	62.5435	16.4675	Torp, Ånge kommun	SE
+Skoveltjärnen	s	62.5385	16.5081	Torp, Ånge kommun	SE
+Skoveltjärnen	s	65.1946	18.9582	Malå kommun	SE
+Skovelträsk	s	64.6167	18.4500	Västerbotten	SE
+Skovelträsket	s	64.6238	18.4875	Lycksele kommun	SE
+Skovelträsket	s	65.3680	18.4091	Malå kommun	SE
+Skovgenjohka	a	67.7394	19.6347	Gällivare kommun	SE
+Skovann	s	59.5853	10.3210	Holmestrand, Vestfold fylke	NO
+Skovikelva	a	70.6327	29.8042	Båtsfjord, Finnmark fylke	NO
+Skovikvatnet	s	70.6199	29.7988	Båtsfjord, Finnmark fylke	NO
+Skovlevikbekken	a	60.4757	10.2966	Gran, Innlandet fylke	NO
+Skovlielva	a	68.8931	17.8191	Salangen, Troms fylke	NO
+Skovsø Å	a	55.4158	11.4155	Själland	DK
+Skovvedbekkjen	a	58.6595	6.9840	Kvinesdal, Agder fylke	NO
+Skøvatnet	s	69.0298	17.8904	Dyrøy, Troms fylke	NO
+Skoved	o	63.0319	18.3091	Vibyggerå, Kramfors kommun	SE
+Skovelsjöberget	o	64.3688	17.2157	Åsele kommun	SE
+Skövde	o	58.0601	12.2072	Ale-Skövde, Lilla Edets kommun	SE
+Skövde	o	59.3453	16.0209	Västermo, Eskilstuna kommun	SE
+Skövdesgården	o	58.1325	13.5671	Luttra, Falköpings kommun	SE
+Skövelåkra	o	57.0284	14.4842	Slätthög, Alvesta kommun	SE
+Skövlehyltan	o	56.6106	13.9805	Pjätteryd, Älmhults kommun	SE
+Skövlemon	o	56.7997	14.4375	Vislanda, Alvesta kommun	SE
+Skov Hastrup	o	55.5823	11.9014	Lejre Kommune, Själland	DK
+Skov-Torup	o	55.2670	12.0416	Faxe Kommune, Själland	DK
+Skov-Vallenderød	o	55.5909	11.7158	Holbæk Kommune, Själland	DK
+Skovballe	o	54.9711	10.5491	Svendborg Kommune, Syddanmark	DK
+Skovballe	o	55.3260	10.6491	Nyborg Kommune, Syddanmark	DK
+Skovby	o	54.6607	11.4884	Lolland Kommune, Själland	DK
+Skovby	o	54.7457	11.5759	Guldborgsund Kommune, Själland	DK
+Skovby	o	54.8761	11.6850	Guldborgsund Kommune, Själland	DK
+Skovby	o	54.8842	9.9946	Sønderborg Kommune, Syddanmark	DK
+Skovby	o	54.9119	10.2999	Ærø Kommune, Syddanmark	DK
+Skovby	o	54.9205	11.9457	Guldborgsund Kommune, Själland	DK
+Skovby	o	55.1698	9.3834	Haderslev Kommune, Syddanmark	DK
+Skovby	o	55.5265	10.0781	Nordfyns Kommune, Syddanmark	DK
+Skovby	o	56.1360	9.1152	Ikast-Brande Kommune, Mittjylland	DK
+Skovbyballe	o	54.8806	10.0057	Sønderborg Kommune, Syddanmark	DK
+Skovbølle	o	54.9051	11.0911	Lolland Kommune, Själland	DK
+Skovbølling	o	55.3078	9.5049	Haderslev Kommune, Syddanmark	DK
+Skovbølling	o	55.7928	9.4225	Vejle Kommune, Syddanmark	DK
+Skovdallund	o	55.7401	9.4175	Vejle Kommune, Syddanmark	DK
+Skove	o	56.7379	9.1291	Skive Kommune, Mittjylland	DK
+Skoven	o	55.9060	11.9329	Frederikssund Kommune, Huvudstadsregionen	DK
+Skoven	o	57.2667	11.0500	Læso Kommune, Nordjylland	DK
+Skovengene	o	57.1867	9.7512	Jammerbugt Kommune, Nordjylland	DK
+Skoverup	o	55.2741	12.0300	Faxe Kommune, Själland	DK
+Skovgade	o	54.9072	9.6216	Sønderborg Kommune, Syddanmark	DK
+Skovgårde	o	56.1799	10.6550	Syddjurs Kommune, Mittjylland	DK
+Skovhuse	o	55.0061	12.0630	Vordingborg Kommune, Själland	DK
+Skovhuse	o	55.2306	10.0912	Assens Kommune, Syddanmark	DK
+Skovhuse	o	55.2332	10.3144	Faaborg-Midtfyn Kommune, Syddanmark	DK
+Skovhuse	o	55.3690	9.5501	Kolding Kommune, Syddanmark	DK
+Skovhuse	o	56.0398	12.3435	Gribskov Kommune, Huvudstadsregionen	DK
+Skovkrogen	o	55.1791	10.0550	Assens Kommune, Syddanmark	DK
+Skovlund	o	55.7385	8.7102	Varde Kommune, Syddanmark	DK
+Skovly	o	59.0269	10.0944	Larvik, Vestfold fylke	NO
+Skovly	o	59.2144	10.3091	Sandefjord, Vestfold fylke	NO
+Skovly	o	59.3406	10.3110	Vestfold fylke	NO
+Skovlænge	o	54.8253	11.2478	Lolland Kommune, Själland	DK
+Skovmark	o	55.0829	10.5156	Svendborg Kommune, Syddanmark	DK
+Skovmose	o	54.8762	10.0203	Sønderborg Kommune, Syddanmark	DK
+Skovrup	o	55.3833	9.4833	Kolding Kommune, Syddanmark	DK
+Skovs-Hjrup	o	55.4496	10.2738	Odense Kommune, Syddanmark	DK
+Skovs-Højrup	o	55.4938	9.9601	Middelfart Kommune, Syddanmark	DK
+Skovsbo	o	55.0482	10.5479	Svendborg Kommune, Syddanmark	DK
+Skovsborg	o	56.3055	9.5423	Silkeborg Kommune, Mittjylland	DK
+Skovsby	o	55.4057	10.1738	Assens Kommune, Syddanmark	DK
+Skovse	o	55.4163	11.4071	Slagelse Kommune, Själland	DK
+Skovsende	o	55.8391	8.8566	Billund Kommune, Syddanmark	DK
+Skovsgård	o	57.0092	10.3222	Ålborg Kommune, Nordjylland	DK
+Skovsgård	o	57.0874	9.4853	Jammerbugt Kommune, Nordjylland	DK
+Skovsgårde	o	55.4722	10.0645	Nordfyns Kommune, Syddanmark	DK
+Skovsgårde	o	57.5387	10.0135	Hjørring Kommune, Nordjylland	DK
+Skovshoved	o	55.7615	12.5978	Gentofte Kommune, Huvudstadsregionen	DK
+Skovsted	o	57.0030	8.7771	Thisted Kommune, Nordjylland	DK
+Skovstrup	o	55.3320	10.1475	Assens Kommune, Syddanmark	DK
+Skovstrup	o	56.9705	10.0292	Ålborg Kommune, Nordjylland	DK
+Skovedsviken	v	63.0297	18.3245	Vibyggerå, Kramfors kommun	SE
+Skovelsjösundet	v	64.3784	17.1812	Åsele kommun	SE

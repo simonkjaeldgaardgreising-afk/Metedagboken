@@ -1,0 +1,407 @@
+Pér	T	47.6115	17.8063	Győr-Moson-Sopron	HU	2372
+Lill-Per-Anderstjärnen	s	61.1828	16.2253	Bollnäs kommun	SE
+Lilla Per-Håksen	s	59.8236	14.5147	Hällefors kommun	SE
+Per Skräddares sjö	s	60.3327	15.2308	Stora Tuna, Borlänge kommun	SE
+Per-Abrahamstjärnen	s	63.7573	18.6879	Trehörningsjö, Örnsköldsviks kommun	SE
+Per-Andersatjärnen	s	66.1185	22.8373	Töre, Kalix kommun	SE
+Per-Andersbäcken	a	61.1824	16.2150	Bollnäs kommun	SE
+Per-Andersbäcken	a	62.4397	14.5196	Rätan, Bergs kommun	SE
+Per-Andersströcken	a	63.7757	19.3750	Nordmaling, Nordmalings kommun	SE
+Per-Aronstjärnen	s	64.6805	14.1852	Frostviken, Strömsunds kommun	SE
+Per-Daniels tjärnar	s	60.0514	15.3397	Norrbärke, Smedjebackens kommun	SE
+Per-Edvallsviken	s	64.2688	16.8601	Åsele kommun	SE
+Per-Erikstjärnen	s	63.7649	17.6204	Anundsjö, Örnsköldsviks kommun	SE
+Per-Ersabäcken	a	64.9630	18.1809	Lycksele kommun	SE
+Per-Ersamyrbäcken	a	64.1166	20.0638	Umeå kommun	SE
+Per-Ershägnbäcken	a	63.6246	19.3468	Nordmaling, Nordmalings kommun	SE
+Per-Ersloken	s	63.0842	13.9291	Marby, Åre kommun	SE
+Per-Erstjärnen	s	62.0145	14.9576	Ängersjö, Härjedalens kommun	SE
+Per-Erstjärnen	s	62.7472	17.2831	Ljustorp, Timrå kommun	SE
+Per-Göransdammet	a	63.2342	16.1939	Ragunda kommun	SE
+Per-Halvarstjärnen	s	62.2454	13.8081	Linsell, Härjedalens kommun	SE
+Per-Hansbäck	a	61.4557	13.5255	Älvdalen, Älvdalens kommun	SE
+Per-Hansbäcken	a	63.4119	16.9439	Ådals-Liden, Sollefteå kommun	SE
+Per-Hanstjärnen	s	61.9666	16.8784	Bergsjö, Nordanstigs kommun	SE
+Per-Hanstjärnen	s	63.0358	16.8229	Fors, Ragunda kommun	SE
+Per-Hinders-Jansbäcken	a	60.9455	16.0900	Svartnäs, Falu kommun	SE
+Per-Håksbäcken	a	59.8264	14.5058	Hällefors kommun	SE
+Per-Isaksaträsket	s	64.6214	20.3659	Burträsk, Skellefteå kommun	SE
+Per-Jacksatjärnen	s	64.7237	19.8869	Norsjö kommun	SE
+Per-Jackstjärnen	s	64.6007	16.7380	Vilhelmina kommun	SE
+Per-Jansabäcken	a	64.9891	19.2256	Norsjö kommun	SE
+Per-Jansatjärnen	s	64.3957	19.5666	Degerfors, Vindelns kommun	SE
+Per-Jansatjärnen	s	65.2082	20.1806	Jörn, Skellefteå kommun	SE
+Per-Jansbäcken	a	62.6593	17.5351	Stigsjö, Härnösands kommun	SE
+Per-Jansflarken	s	62.6564	17.5291	Stigsjö, Härnösands kommun	SE
+Per-Jansforsen	a	63.3707	19.0775	Grundsunda, Örnsköldsviks kommun	SE
+Per-Janstjärnen	s	63.1140	17.1286	Sollefteå kommun	SE
+Per-Jassatjärnbäcken	a	65.8472	21.2776	Överluleå, Bodens kommun	SE
+Per-Jassatjärnen	s	65.8585	21.2623	Överluleå, Bodens kommun	SE
+Per-Johanstjärnen	s	62.0158	15.9820	Ljusdal, Ljusdals kommun	SE
+Per-Jonasatjärnen	s	61.7960	12.3868	Idre, Älvdalens kommun	SE
+Per-Jonsabäcken	a	64.1581	15.5203	Alanäs, Strömsunds kommun	SE
+Per-Jonsaforsen	a	65.8598	20.8604	Älvsby, Älvsbyns kommun	SE
+Per-Jonsatjärnarna	s	65.1921	20.0333	Jörn, Skellefteå kommun	SE
+Per-Jonsatjärnen	s	61.8131	16.2597	Ljusdal, Ljusdals kommun	SE
+Per-Jonsbäcken	a	64.6381	16.1343	Vilhelmina kommun	SE
+Per-Jonsforsen	a	65.6737	17.6622	Arjeplog, Arjeplogs kommun	SE
+Per-Jonskroken	a	63.4406	18.4194	Mo, Örnsköldsviks kommun	SE
+Per-Jonstjärnen	s	62.4042	14.9943	Haverö, Ånge kommun	SE
+Per-Jonstärnan	s	60.7351	16.9325	Valbo, Gävle kommun	SE
+Per-Jostjärnen	s	60.7274	13.5462	Malung, Malung-Sälens kommun	SE
+Per-Jönsapluttarna	s	64.5362	13.9317	Frostviken, Strömsunds kommun	SE
+Per-Jönsatjärnen	s	63.9498	15.8021	Ström, Strömsunds kommun	SE
+Per-Jönsbäcken	a	60.0767	13.1486	Lysvik, Sunne kommun	SE
+Per-Jönstjärnen	s	61.5722	13.1415	Särna, Älvdalens kommun	SE
+Per-Karlsatjärnarna	s	65.6429	20.4165	Älvsby, Älvsbyns kommun	SE
+Per-Karlsbäcken	a	63.6970	18.5071	Björna, Örnsköldsviks kommun	SE
+Per-Karlstjärnen	s	62.7983	13.5922	Åsarne, Bergs kommun	SE
+Per-Konradstjärnen	s	64.0273	17.5907	Åsele kommun	SE
+Per-Larsaselet	a	65.6577	18.1434	Arjeplog, Arjeplogs kommun	SE
+Per-Larsatjärnarna	s	60.8199	12.7868	Norra Finnskoga, Torsby kommun	SE
+Per-Larsatjärnen	s	60.8899	12.8148	Norra Finnskoga, Torsby kommun	SE
+Per-Larsatjärnen	s	63.8603	15.3705	Ström, Strömsunds kommun	SE
+Per-Larsatjärnen	s	65.0670	19.6107	Norsjö kommun	SE
+Per-Larsaträsket	s	66.0536	22.2396	Råneå, Luleå kommun	SE
+Per-Larsbäcken	a	60.8854	13.3944	Lima, Malung-Sälens kommun	SE
+Per-Larsbäcken	a	62.5479	16.9077	Indal, Sundsvalls kommun	SE
+Per-Larsbäcken	a	62.9266	16.3302	Hällesjö, Bräcke kommun	SE
+Per-Larsbäcken	a	63.1326	16.4198	Ragunda kommun	SE
+Per-Larsbäcken	a	63.7534	18.2860	Björna, Örnsköldsviks kommun	SE
+Per-Larsbäcken	a	64.6963	16.9374	Vilhelmina kommun	SE
+Per-Larsforsen	a	63.5666	19.6903	Nordmaling, Nordmalings kommun	SE
+Per-Larstjärnen	s	61.0129	13.0641	Lima, Malung-Sälens kommun	SE
+Per-Larstjärnen	s	62.8229	16.9768	Liden, Sundsvalls kommun	SE
+Per-Larstjärnen	s	62.8979	14.9455	Bodsjö, Bräcke kommun	SE
+Per-Larstjärnen	s	64.7010	16.9397	Vilhelmina kommun	SE
+Per-Magnustjärnen	s	63.5742	15.3190	Hammerdal, Strömsunds kommun	SE
+Per-Masbäcken	a	64.3800	15.9918	Dorotea kommun	SE
+Per-Massabäcken	a	60.3836	13.1763	Norra Ny, Torsby kommun	SE
+Per-Massatjärnen	s	60.3860	13.1709	Norra Ny, Torsby kommun	SE
+Per-Massatjärnen	s	65.6177	20.4039	Älvsby, Älvsbyns kommun	SE
+Per-Matsbäcken	a	62.8147	14.9273	Bodsjö, Bräcke kommun	SE
+Per-Mattsbäcken	a	63.4863	18.8910	Gideå, Örnsköldsviks kommun	SE
+Per-Mattstjärnen	s	65.4368	16.7997	Sorsele kommun	SE
+Per-Mickelsatjärnarna	s	61.8835	12.1977	Idre, Älvdalens kommun	SE
+Per-Mickelstjärnen	s	61.4705	17.1109	Enånger, Hudiksvalls kommun	SE
+Per-Mikaelbäcken	a	63.6249	14.2186	Offerdal, Krokoms kommun	SE
+Per-Månsatjärnen	s	60.2780	13.3257	Norra Ny, Torsby kommun	SE
+Per-Månsbäcken	a	62.3312	16.4750	Stöde, Sundsvalls kommun	SE
+Per-Månsviken	s	60.6782	17.2678	Gävle kommun	SE
+Per-Nilsatjärnen	s	62.8821	15.5574	Nyhem, Bräcke kommun	SE
+Per-Nilses sjö	s	60.3543	15.3652	Stora Tuna, Borlänge kommun	SE
+Per-Nilstjärnbäcken	a	60.7688	13.9239	Malung, Malung-Sälens kommun	SE
+Per-Nilstjärnen	s	60.7673	13.9149	Malung, Malung-Sälens kommun	SE
+Per-Nilstjärnen	s	62.9305	16.3283	Hällesjö, Bräcke kommun	SE
+Per-Oljonstjärnen	s	64.4936	18.5609	Lycksele kommun	SE
+Per-Olsabäcken	a	56.1379	13.6576	Matteröd, Hässleholms kommun	SE
+Per-Olsabäcken	a	65.9236	23.2267	Nederkalix, Kalix kommun	SE
+Per-Olsbäcken	a	61.6503	15.6070	Färila, Ljusdals kommun	SE
+Per-Olsbäcken	a	62.8388	17.3975	Viksjö, Härnösands kommun	SE
+Per-Olsselet	a	65.0992	17.7520	Stensele, Storumans kommun	SE
+Per-Olstjärnen	s	61.5660	13.3302	Särna, Älvdalens kommun	SE
+Per-Olstjärnen	s	61.6585	15.5899	Färila, Ljusdals kommun	SE
+Per-Olstjärnen	s	63.3357	15.3221	Lit, Östersunds kommun	SE
+Per-Olstjärnen	s	63.5718	17.5758	Anundsjö, Örnsköldsviks kommun	SE
+Per-Olstjärnen	s	64.1964	19.2181	Degerfors, Vindelns kommun	SE
+Per-Olstjärnen	s	64.4956	17.6222	Vilhelmina kommun	SE
+Per-Olstjärnen	s	66.5754	22.9639	Överkalix kommun	SE
+Per-Olsträsket	s	65.5614	17.9361	Sorsele kommun	SE
+Per-Otterbäcken	a	64.7054	17.7392	Lycksele kommun	SE
+Per-Persbäcken	a	63.9618	18.8067	Bjurholm, Bjurholms kommun	SE
+Per-Perstjärnen	s	65.5381	17.9609	Sorsele kommun	SE
+Per-Pålstjärnarna	s	61.8788	13.9920	Lillhärdal, Härjedalens kommun	SE
+Per-Pålstjärnen	s	63.1714	14.0406	Hallen, Åre kommun	SE
+Per-Salomonstjärnen	s	64.1338	16.6166	Dorotea kommun	SE
+Per-Samuelstjärnarna	s	63.5246	17.5035	Anundsjö, Örnsköldsviks kommun	SE
+Per-Simstjärnen	s	61.6296	15.7902	Järvsö, Ljusdals kommun	SE
+Per-Sjulsatjärnen	s	62.9216	15.9369	Hällesjö, Bräcke kommun	SE
+Per-Sjulsatjärnen	s	65.3264	19.4550	Arvidsjaur, Arvidsjaurs kommun	SE
+Per-Sjulsbäcken	a	62.0636	14.2544	Sveg, Härjedalens kommun	SE
+Per-Svenstjärnen	s	63.9810	16.5293	Bodum, Strömsunds kommun	SE
+Per-Tomastjärnarna	s	63.9732	14.3838	Hotagen, Krokoms kommun	SE
+Per-Tomastjärnen	s	63.9716	14.3631	Hotagen, Krokoms kommun	SE
+Per-Ängsatjärnen	s	64.7738	19.5934	Norsjö kommun	SE
+Stor-Per-Anderstjärnen	s	61.1834	16.2210	Bollnäs kommun	SE
+Stora Per-Håksen	s	59.8273	14.5206	Hällefors kommun	SE
+Per Halvorsabekken	a	61.7697	12.1457	Engerdal, Innlandet fylke	NO
+Per Jensafjelltjønna	s	67.6032	15.4802	Sørfold, Nordland fylke	NO
+Per Johanvatnet	s	66.9465	14.9247	Beiarn, Nordland fylke	NO
+Per Jonsavatnet	s	69.3787	18.6595	Balsfjord, Troms fylke	NO
+Per Mostjønn	s	58.9631	8.3882	Nissedal, Telemark fylke	NO
+Per Olsavatnet	s	68.1163	15.5357	Hamarøy, Nordland fylke	NO
+Per-Andersabekken	a	68.9718	19.1867	Målselv, Troms fylke	NO
+Per-Andersavatnet	s	69.1477	18.4108	Målselv, Troms fylke	NO
+Per-Femtibekken	a	68.7986	18.4340	Bardu, Troms fylke	NO
+Per-Gunnersavatnet	s	69.2214	19.2035	Balsfjord, Troms fylke	NO
+Per-Heimvatnet	s	69.9312	19.3259	Karlsøy, Troms fylke	NO
+Per-čezá Láddot	s	69.3854	26.0871	Pohjois-Lappi, Lappland	FI
+Gamla Per-Anders	o	61.5457	13.3359	Särna, Älvdalens kommun	SE
+Lill-Per gården	o	60.1814	13.5116	Ekshärad, Hagfors kommun	SE
+Per	o	57.8481	14.2906	Skärstad, Jönköpings kommun	SE
+Per	o	65.3468	21.2036	Piteå kommun	SE
+Per	o	65.5090	21.3475	Norrfjärden, Piteå kommun	SE
+Per	o	65.8848	22.9935	Nederkalix, Kalix kommun	SE
+Per Andersgården	o	58.2179	13.7206	Högstena, Falköpings kommun	SE
+Per Bengtsgården	o	57.8414	13.3780	Timmele, Ulricehamns kommun	SE
+Per Bondasgård	o	56.7504	12.6768	Harplinge, Halmstads kommun	SE
+Per Hinders	o	65.6281	22.1874	Nederluleå, Luleå kommun	SE
+Per Mikaelsgården	o	56.4568	13.0803	Ränneslöv, Laholms kommun	SE
+Per Olsfall	o	59.7964	14.7848	Hjulsjö, Hällefors kommun	SE
+Per Olstorp	o	59.7953	14.7901	Hjulsjö, Hällefors kommun	SE
+Per-Anders	o	59.8662	16.7296	Norrby, Sala kommun	SE
+Per-Anders	o	59.9286	16.2845	Västerfärnebo, Sala kommun	SE
+Per-Anders	o	61.2577	16.5285	Hanebo, Bollnäs kommun	SE
+Per-Anders	o	61.2633	16.5544	Hanebo, Bollnäs kommun	SE
+Per-Anders	o	61.3485	16.7016	Rengsjö, Bollnäs kommun	SE
+Per-Anders	o	61.3960	16.0410	Alfta, Ovanåkers kommun	SE
+Per-Anders	o	61.4444	16.1323	Alfta, Ovanåkers kommun	SE
+Per-Anders	o	61.5385	13.3154	Särna, Älvdalens kommun	SE
+Per-Andersagården	o	65.0351	21.1725	Byske, Skellefteå kommun	SE
+Per-Andersgården	o	57.4213	12.5205	Surteby-Kattunga, Marks kommun	SE
+Per-Augusts	o	63.7196	18.3639	Björna, Örnsköldsviks kommun	SE
+Per-Bengtsgården	o	56.9251	14.0431	Berga, Ljungby kommun	SE
+Per-Bengtsgården	o	58.4940	13.5070	Vättlösa, Götene kommun	SE
+Per-Bengtsgården	o	58.5104	13.4967	Vättlösa, Götene kommun	SE
+Per-Bengtsgården	o	58.5946	13.6035	Lugnås, Mariestads kommun	SE
+Per-Bengtsgården	o	58.6063	13.7220	Lugnås, Mariestads kommun	SE
+Per-Bomans	o	65.7408	22.1683	Nederluleå, Luleå kommun	SE
+Per-Bäcksåsen	o	62.4104	13.5139	Hede, Härjedalens kommun	SE
+Per-Daniels	o	60.0579	15.3432	Norrbärke, Smedjebackens kommun	SE
+Per-Daniels	o	65.3921	21.4724	Norrfjärden, Piteå kommun	SE
+Per-Danielsbodarna	o	63.6808	14.4834	Föllinge, Krokoms kommun	SE
+Per-Eliasbodarna	o	63.3166	15.5183	Lit, Östersunds kommun	SE
+Per-Ens	o	61.2845	16.5850	Segersta, Bollnäs kommun	SE
+Per-Eriks	o	63.5632	18.4109	Björna, Örnsköldsviks kommun	SE
+Per-Eriksgården	o	57.4895	12.6221	Skene, Marks kommun	SE
+Per-Eriksgården	o	58.4813	13.4841	Ledsjö, Götene kommun	SE
+Per-Eriksgården	o	58.6257	13.8874	Ekby, Mariestads kommun	SE
+Per-Ers	o	59.9008	16.3871	Fläckebo, Sala kommun	SE
+Per-Ers	o	60.1098	15.1855	Ludvika kommun	SE
+Per-Ers	o	60.1733	15.4300	Norrbärke, Smedjebackens kommun	SE
+Per-Ers	o	60.1904	16.5049	By, Avesta kommun	SE
+Per-Ers	o	60.2961	16.7708	Österfärnebo, Sandvikens kommun	SE
+Per-Ers	o	60.3316	17.3628	Tierp, Tierps kommun	SE
+Per-Ers	o	60.3937	15.9336	Stora Skedvi, Säters kommun	SE
+Per-Ers	o	60.5121	16.7077	Årsunda, Sandvikens kommun	SE
+Per-Ers	o	60.5746	16.5545	Ovansjö, Sandvikens kommun	SE
+Per-Ers	o	60.5771	16.6466	Ovansjö, Sandvikens kommun	SE
+Per-Ers	o	60.7050	16.2715	Svärdsjö, Falu kommun	SE
+Per-Ers	o	61.2538	16.4232	Bollnäs kommun	SE
+Per-Ers	o	61.2599	16.5194	Hanebo, Bollnäs kommun	SE
+Per-Ers	o	61.3172	16.2409	Bollnäs kommun	SE
+Per-Ers	o	61.3175	16.0800	Alfta, Ovanåkers kommun	SE
+Per-Ers	o	61.3302	15.9172	Alfta, Ovanåkers kommun	SE
+Per-Ers	o	61.3411	16.1911	Bollnäs kommun	SE
+Per-Ers	o	61.3489	15.9783	Alfta, Ovanåkers kommun	SE
+Per-Ers	o	61.3623	15.9213	Ovanåker, Ovanåkers kommun	SE
+Per-Ers	o	61.3940	15.7932	Ovanåker, Ovanåkers kommun	SE
+Per-Ers	o	61.4165	16.5553	Bollnäs kommun	SE
+Per-Ers	o	61.4584	16.3795	Arbrå, Bollnäs kommun	SE
+Per-Ers	o	61.5084	16.3604	Arbrå, Bollnäs kommun	SE
+Per-Ers	o	61.8508	16.0020	Ljusdal, Ljusdals kommun	SE
+Per-Ersbodarna	o	63.3038	15.4875	Lit, Östersunds kommun	SE
+Per-Ersbodarna	o	63.8224	13.9343	Offerdal, Krokoms kommun	SE
+Per-Ersbodarna	o	63.8245	13.9697	Hotagen, Krokoms kommun	SE
+Per-Erstorp	o	60.0728	13.3163	Ekshärad, Hagfors kommun	SE
+Per-Fredriks	o	63.3686	13.2185	Åre kommun	SE
+Per-Grensstället	o	63.6865	15.1208	Gåxsjö, Strömsunds kommun	SE
+Per-Göras	o	60.6686	16.6940	Ovansjö, Sandvikens kommun	SE
+Per-Hans	o	59.9100	16.4315	Kila, Sala kommun	SE
+Per-Hans	o	60.2223	15.3781	Norrbärke, Smedjebackens kommun	SE
+Per-Hans	o	61.3405	16.0012	Alfta, Ovanåkers kommun	SE
+Per-Hans	o	61.4154	16.5689	Bollnäs kommun	SE
+Per-Hans	o	61.9152	16.5024	Bjuråker, Hudiksvalls kommun	SE
+Per-Hans	o	66.0069	21.1500	Edefors, Bodens kommun	SE
+Per-Hans fäbodar	o	60.2580	15.6482	Säter, Säters kommun	SE
+Per-Hans-Nilses	o	61.3349	16.0409	Alfta, Ovanåkers kommun	SE
+Per-Hansbodarna	o	60.7289	15.2615	Leksand, Leksands kommun	SE
+Per-Hass	o	61.6705	16.2459	Järvsö, Ljusdals kommun	SE
+Per-Håkansgården	o	58.2405	13.0573	Tråvad, Vara kommun	SE
+Per-Håkansgården	o	58.3069	13.6167	Broddetorp, Falköpings kommun	SE
+Per-Jacks	o	60.7275	16.5835	Järbo, Sandvikens kommun	SE
+Per-Jans	o	59.6197	18.4374	Riala, Norrtälje kommun	SE
+Per-Jans	o	60.0271	16.3024	Västerfärnebo, Sala kommun	SE
+Per-Jans	o	60.2453	18.2704	Hökhuvud, Östhammars kommun	SE
+Per-Jans	o	60.2837	15.2186	Grangärde, Ludvika kommun	SE
+Per-Jans	o	61.2119	16.6587	Hanebo, Bollnäs kommun	SE
+Per-Jans	o	61.3217	15.9145	Alfta, Ovanåkers kommun	SE
+Per-Jans	o	61.3536	16.0583	Alfta, Ovanåkers kommun	SE
+Per-Jansatorpet	o	60.7407	12.8136	Dalby, Torsby kommun	SE
+Per-Janstorpet	o	63.4356	12.7861	Åre kommun	SE
+Per-Jens	o	61.8229	15.7116	Färila, Ljusdals kommun	SE
+Per-Johans	o	61.7613	15.8162	Färila, Ljusdals kommun	SE
+Per-Johans	o	61.8825	16.5335	Bjuråker, Hudiksvalls kommun	SE
+Per-Johansabodarna	o	63.8455	15.4134	Ström, Strömsunds kommun	SE
+Per-Jons	o	60.1546	16.8805	Nora, Heby kommun	SE
+Per-Jons	o	60.1937	16.5543	By, Avesta kommun	SE
+Per-Jons	o	60.2464	16.6810	Österfärnebo, Sandvikens kommun	SE
+Per-Jons	o	61.2365	16.4132	Bollnäs kommun	SE
+Per-Jons	o	61.3342	16.0262	Alfta, Ovanåkers kommun	SE
+Per-Jons	o	61.3646	15.8747	Ovanåker, Ovanåkers kommun	SE
+Per-Jons	o	61.3719	16.1107	Alfta, Ovanåkers kommun	SE
+Per-Jons	o	61.3835	16.6407	Rengsjö, Bollnäs kommun	SE
+Per-Jons	o	61.3862	16.3841	Bollnäs kommun	SE
+Per-Jons	o	61.4026	16.3533	Bollnäs kommun	SE
+Per-Jons	o	61.4616	16.3772	Arbrå, Bollnäs kommun	SE
+Per-Jons	o	61.4861	16.3771	Arbrå, Bollnäs kommun	SE
+Per-Jons	o	61.6096	16.3210	Undersvik, Bollnäs kommun	SE
+Per-Jons	o	61.9494	16.3109	Bjuråker, Hudiksvalls kommun	SE
+Per-Jons	o	62.1338	16.8751	Hassela, Nordanstigs kommun	SE
+Per-Jons	o	62.3055	14.0628	Vemdalen, Härjedalens kommun	SE
+Per-Jonsgården	o	57.4252	15.1341	Vetlanda kommun	SE
+Per-Jonsgården	o	57.8459	12.3363	Stora Lundby, Lerums kommun	SE
+Per-Jonsgården	o	58.1507	13.0056	Österbitterna, Vara kommun	SE
+Per-Jöns	o	56.3703	13.6888	Vittsjö, Hässleholms kommun	SE
+Per-Jöns	o	59.9300	16.2826	Västerfärnebo, Sala kommun	SE
+Per-Jöns	o	60.1497	15.5255	Norrbärke, Smedjebackens kommun	SE
+Per-Jöns	o	60.6596	17.0214	Valbo, Gävle kommun	SE
+Per-Jönsbodarna	o	63.4419	15.8972	Borgvattnet, Ragunda kommun	SE
+Per-Jönsgården	o	58.3314	12.8660	Levene, Vara kommun	SE
+Per-Jönsgården	o	61.3485	16.6266	Rengsjö, Bollnäs kommun	SE
+Per-Karls	o	60.1515	16.4262	Folkärna, Avesta kommun	SE
+Per-Karlsgården	o	58.3113	13.1685	Kvänum, Vara kommun	SE
+Per-Lagersgården	o	58.2246	13.1156	Längjum, Vara kommun	SE
+Per-Lars	o	55.7531	13.0783	Stävie, Kävlinge kommun	SE
+Per-Lars	o	59.8389	18.9551	Vätö, Norrtälje kommun	SE
+Per-Lars	o	59.9037	16.3744	Fläckebo, Sala kommun	SE
+Per-Lars	o	60.2477	18.1080	Valö, Östhammars kommun	SE
+Per-Lars	o	60.3380	16.9754	Hedesunda, Gävle kommun	SE
+Per-Lars	o	60.4095	16.4553	Torsåker, Hofors kommun	SE
+Per-Lars	o	60.6845	16.8134	Sandviken, Sandvikens kommun	SE
+Per-Lars	o	60.7022	16.6196	Järbo, Sandvikens kommun	SE
+Per-Lars	o	61.1460	16.3499	Bollnäs kommun	SE
+Per-Lars	o	61.2611	16.4189	Bollnäs kommun	SE
+Per-Lars	o	61.7730	16.9778	Hög, Hudiksvalls kommun	SE
+Per-Lars	o	61.7743	16.2043	Järvsö, Ljusdals kommun	SE
+Per-Lars	o	61.7980	15.9150	Färila, Ljusdals kommun	SE
+Per-Lars	o	61.8307	16.7549	Norrbo, Hudiksvalls kommun	SE
+Per-Larsabodarna	o	63.3962	14.5395	Aspås, Krokoms kommun	SE
+Per-Larsas	o	61.8388	15.9924	Ljusdal, Ljusdals kommun	SE
+Per-Larsbo	o	59.2710	17.6509	Salem, Salems kommun	SE
+Per-Larsgård	o	56.9879	12.3995	Morup, Falkenbergs kommun	SE
+Per-Larsgården	o	58.3968	13.6072	Skärv, Skara kommun	SE
+Per-Larsgården	o	58.4638	13.4831	Ledsjö, Götene kommun	SE
+Per-Larsgården	o	58.5734	13.8829	Odensåker, Mariestads kommun	SE
+Per-Larsgården	o	58.6572	13.8855	Ullervad, Mariestads kommun	SE
+Per-Larsgården	o	63.3015	15.6006	Stugun, Ragunda kommun	SE
+Per-Larstorp	o	60.2982	18.0503	Valö, Östhammars kommun	SE
+Per-Larstorpet	o	62.6466	17.7129	Stigsjö, Härnösands kommun	SE
+Per-Markus	o	61.6686	16.0952	Järvsö, Ljusdals kommun	SE
+Per-Markus	o	61.6946	16.3047	Järvsö, Ljusdals kommun	SE
+Per-Martins	o	63.0459	15.7279	Håsjö, Bräcke kommun	SE
+Per-Mats	o	61.7246	16.6471	Delsbo, Hudiksvalls kommun	SE
+Per-Mickels	o	61.4563	16.4288	Arbrå, Bollnäs kommun	SE
+Per-Mikaelstorpet	o	63.1575	17.5920	Överlännäs, Sollefteå kommun	SE
+Per-Mångs	o	61.7043	16.3175	Järvsö, Ljusdals kommun	SE
+Per-Måns	o	61.7869	15.7920	Färila, Ljusdals kommun	SE
+Per-Måns	o	61.8026	15.7292	Färila, Ljusdals kommun	SE
+Per-Måns	o	62.4040	16.5729	Stöde, Sundsvalls kommun	SE
+Per-Månsfallet	o	60.6753	17.2656	Gävle kommun	SE
+Per-Månsgården	o	58.5482	13.4020	Kinne-Kleva, Götene kommun	SE
+Per-Månssonsgården	o	56.7926	14.9343	Tegnaby, Växjö kommun	SE
+Per-Nils	o	60.4989	16.5378	Torsåker, Hofors kommun	SE
+Per-Nils	o	61.3102	16.7215	Mo, Söderhamns kommun	SE
+Per-Nils	o	61.3483	16.1572	Alfta, Ovanåkers kommun	SE
+Per-Nils	o	61.3974	15.8370	Ovanåker, Ovanåkers kommun	SE
+Per-Nils	o	61.4069	16.5429	Bollnäs kommun	SE
+Per-Nils	o	65.3470	21.1813	Piteå kommun	SE
+Per-Nils	o	65.4070	21.4754	Norrfjärden, Piteå kommun	SE
+Per-Nils	o	65.6717	22.0879	Nederluleå, Luleå kommun	SE
+Per-Nils	o	65.7228	22.1574	Nederluleå, Luleå kommun	SE
+Per-Nils	o	65.8834	21.7069	Överluleå, Bodens kommun	SE
+Per-Nilsabodarna	o	63.3274	15.0857	Lit, Östersunds kommun	SE
+Per-Nilsabyn	o	64.4401	20.9484	Lövånger, Skellefteå kommun	SE
+Per-Nilsasätern	o	60.6564	13.2108	Dalby, Torsby kommun	SE
+Per-Nilsgården	o	56.9717	13.9730	Vittaryd, Ljungby kommun	SE
+Per-Nilsgården	o	57.0554	15.1241	Sjösås, Växjö kommun	SE
+Per-Nilsgården	o	58.2873	13.7316	Stenstorp, Falköpings kommun	SE
+Per-Nilskojan	o	62.3646	14.2941	Rätan, Bergs kommun	SE
+Per-Nilstorpet	o	59.6667	16.4503	Västerås kommun	SE
+Per-Olles	o	61.9559	13.0134	Idre, Älvdalens kommun	SE
+Per-Olofsgården	o	57.4424	12.5544	Berghem, Marks kommun	SE
+Per-Olofsgården	o	57.8348	13.5327	Hössna, Ulricehamns kommun	SE
+Per-Olofsgården	o	58.3150	13.2535	Vinköl, Skara kommun	SE
+Per-Olofsgården	o	58.5428	13.5837	Holmestad, Götene kommun	SE
+Per-Olofsgården	o	58.6427	13.8965	Utby, Mariestads kommun	SE
+Per-Olovsbodarna	o	64.1670	15.4484	Alanäs, Strömsunds kommun	SE
+Per-Ols	o	59.8398	16.3681	Fläckebo, Sala kommun	SE
+Per-Ols	o	59.8720	16.7015	Norrby, Sala kommun	SE
+Per-Ols	o	60.0061	15.8064	Fagersta kommun	SE
+Per-Ols	o	60.0348	16.7942	Enåker, Heby kommun	SE
+Per-Ols	o	60.1128	15.5671	Söderbärke, Smedjebackens kommun	SE
+Per-Ols	o	60.1988	16.4964	By, Avesta kommun	SE
+Per-Ols	o	60.4249	16.4187	Torsåker, Hofors kommun	SE
+Per-Ols	o	60.4941	16.5556	Torsåker, Hofors kommun	SE
+Per-Ols	o	60.6194	16.5957	Ovansjö, Sandvikens kommun	SE
+Per-Ols	o	60.6473	16.9866	Valbo, Gävle kommun	SE
+Per-Ols	o	60.9218	13.3588	Lima, Malung-Sälens kommun	SE
+Per-Ols	o	61.1209	16.6671	Skog, Söderhamns kommun	SE
+Per-Ols	o	61.1482	16.7125	Skog, Söderhamns kommun	SE
+Per-Ols	o	61.2632	16.6524	Segersta, Bollnäs kommun	SE
+Per-Ols	o	61.3157	15.9466	Alfta, Ovanåkers kommun	SE
+Per-Ols	o	61.3252	16.1980	Bollnäs kommun	SE
+Per-Ols	o	61.3290	15.9685	Alfta, Ovanåkers kommun	SE
+Per-Ols	o	61.3341	15.5540	Voxna, Ovanåkers kommun	SE
+Per-Ols	o	61.3454	15.9849	Alfta, Ovanåkers kommun	SE
+Per-Ols	o	61.3618	15.8828	Ovanåker, Ovanåkers kommun	SE
+Per-Ols	o	61.3639	16.4057	Bollnäs kommun	SE
+Per-Ols	o	61.4120	16.6058	Rengsjö, Bollnäs kommun	SE
+Per-Ols	o	61.4283	15.7199	Ovanåker, Ovanåkers kommun	SE
+Per-Ols	o	61.6603	16.3110	Järvsö, Ljusdals kommun	SE
+Per-Ols	o	61.8065	15.8358	Färila, Ljusdals kommun	SE
+Per-Ols	o	61.9812	17.2396	Jättendal, Nordanstigs kommun	SE
+Per-Ols	o	63.1711	15.5477	Stugun, Ragunda kommun	SE
+Per-Ols	o	65.3394	21.2222	Piteå kommun	SE
+Per-Ols	o	65.7038	21.8184	Nederluleå, Luleå kommun	SE
+Per-Ols Lisas vall	o	60.4544	14.2923	Järna, Vansbro kommun	SE
+Per-Ols fäbod	o	61.2628	15.8566	Alfta, Ovanåkers kommun	SE
+Per-Ols fäbodar	o	61.1937	15.8694	Alfta, Ovanåkers kommun	SE
+Per-Olsas	o	61.8377	15.8081	Färila, Ljusdals kommun	SE
+Per-Olsbodarna	o	60.9861	15.6276	Rättvik, Rättviks kommun	SE
+Per-Olsbodarna	o	63.3670	14.6439	Aspås, Östersunds kommun	SE
+Per-Olsbodarna	o	63.3673	14.6053	Aspås, Krokoms kommun	SE
+Per-Olses	o	61.3470	16.4791	Bollnäs kommun	SE
+Per-Olsgården	o	57.5354	13.0711	Sexdrega, Svenljunga kommun	SE
+Per-Olsgården	o	58.2965	12.9644	Long, Vara kommun	SE
+Per-Olsvallen	o	61.4248	15.8827	Ovanåker, Ovanåkers kommun	SE
+Per-Pers	o	60.4506	16.4509	Torsåker, Hofors kommun	SE
+Per-Pers	o	61.2121	16.5202	Hanebo, Bollnäs kommun	SE
+Per-Pers	o	61.2361	16.4135	Bollnäs kommun	SE
+Per-Pers	o	61.3032	16.0974	Alfta, Ovanåkers kommun	SE
+Per-Persbodarna	o	63.3696	14.5969	Aspås, Krokoms kommun	SE
+Per-Persgården	o	58.5583	13.3525	Västerplana, Götene kommun	SE
+Per-Persgården	o	58.5941	13.8634	Ekby, Mariestads kommun	SE
+Per-Pålsängena	o	63.1430	13.9990	Hallen, Åre kommun	SE
+Per-Ravelsgården	o	58.4603	13.5069	Ledsjö, Götene kommun	SE
+Per-Smeds	o	61.3544	15.9474	Alfta, Ovanåkers kommun	SE
+Per-Stålskallen	o	65.1723	21.9797	Piteå kommun	SE
+Per-Svens	o	61.7697	15.9407	Färila, Ljusdals kommun	SE
+Per-Svens	o	62.2281	16.2326	Hassela, Nordanstigs kommun	SE
+Per-Svensgården	o	58.2389	13.5063	Ugglum, Falköpings kommun	SE
+Per-Svensgården	o	58.3410	13.1289	Saleby, Lidköpings kommun	SE
+Per-Svensgården	o	58.5149	13.9109	Horn, Skövde kommun	SE
+Per-Svensgården	o	58.5307	13.8949	Horn, Skövde kommun	SE
+Per-Svensgården	o	59.2018	15.0717	Täby, Örebro kommun	SE
+Per-Svenskojan	o	63.0170	15.3005	Sundsjö, Bräcke kommun	SE
+Per-Torbjörnsgården	o	58.5860	13.0267	Rackeby, Lidköpings kommun	SE
+Per-Torbjörnstomt	o	58.3437	12.8576	Sparlösa, Vara kommun	SE
+Per-Turs	o	56.2507	13.3999	Oderljunga, Perstorps kommun	SE
+Per-Töresgården	o	58.5935	13.6060	Lugnås, Mariestads kommun	SE
+Per-Töresgården	o	58.6114	13.7230	Lugnås, Mariestads kommun	SE
+Per-Törnesgården	o	58.5575	13.3508	Västerplana, Götene kommun	SE
+Per-Viks	o	60.1554	15.0802	Ludvika kommun	SE
+Per-Åkasonsgården	o	56.8160	14.8304	Tävelsås, Växjö kommun	SE
+Per-Andersviken	v	62.7177	17.7154	Säbrå, Härnösands kommun	SE
+Per-Eriksviken	v	61.5298	17.1892	Enånger, Hudiksvalls kommun	SE
+Per-Ersviken	v	61.3528	15.9452	Alfta, Ovanåkers kommun	SE
+Per-Hansaviken	v	65.4092	22.5238	Nederluleå, Luleå kommun	SE
+Per-Hindersviken	v	60.8096	15.2068	Leksand, Leksands kommun	SE
+Per-Isaksforsen	v	64.0344	19.1426	Bjurholm, Bjurholms kommun	SE
+Per-Johansviken	v	64.4136	17.0397	Vilhelmina kommun	SE
+Per-Jönsaviken	v	59.2936	15.4434	Glanshammar, Örebro kommun	SE
+Per-Larsviken	v	60.1767	16.8028	Nora, Heby kommun	SE
+Per-Larsviken	v	63.6481	18.7085	Björna, Örnsköldsviks kommun	SE
+Per-Matsviken	v	61.6550	16.2396	Järvsö, Ljusdals kommun	SE
+Per-Nils vik	v	59.6200	14.7022	Grythyttan, Hällefors kommun	SE
+Per-Stålviken	v	65.2558	21.8331	Piteå kommun	SE

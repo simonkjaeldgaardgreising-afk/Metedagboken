@@ -1,0 +1,77 @@
+Tavastehus	T	60.9960	24.4643	Egentliga Tavastland	FI	68473	Hämeenlinna
+Hameln	T	52.1040	9.3562	Niedersachsen	DE	58666
+Tavastkyrö	T	61.6391	23.1953	Birkaland	FI	10351	Hämeenkyrö
+Tavastby	T	60.2712	24.8001	Nyland	FI	8437	Hämeenkylä
+Hamersley	T	-31.8490	115.8076	Western Australia	AU	4866
+Hämeenkoski	T	61.0222	25.1542	Päijänne-Tavastland	FI	2149
+Tavastberga	T	60.2484	24.8076	Nyland	FI	1713	Hämevaara
+Hameldon Hill	T	53.7557	-2.2919	England	GB	1500
+Hames-Boucres	T	50.8818	1.8434	Hauts-de-France	FR	1221
+Hamersleben	T	52.0630	11.0854	Sachsen-Anhalt	DE	941
+Hamel	T	38.8889	-89.8454	Illinois	US	806
+Hamel	T	50.2794	3.0742	Hauts-de-France	FR	769
+Hämelhausen	T	52.7809	9.2829	Niedersachsen	DE	608
+Hamersville	T	38.9179	-83.9833	Ohio	US	533
+Hamersen	T	53.2559	9.4803	Niedersachsen	DE	483
+Hamel	a	52.0899	9.3619	Niedersachsen	DE
+Hamel Bach	a	48.6833	16.9167	Niederösterreich	AT
+Hamelampi	s	62.9886	29.8880	Joensuu, Norra Karelen	FI
+Hamelbach	a	51.8302	8.3124	Nordrhein-Westfalen	DE
+Hameoja	a	63.9546	24.8307	Nivala-Haapajärvi, Norra Österbotten	FI
+Hamerský potok	a	49.1402	14.9995		CZ
+Hamerský rybník	s	50.0523	14.4860	Prague	CZ
+Hamersveldsche Wetering	a	52.1132	5.4318	Utrecht	NL
+Hämeen Hartonen	s	61.5351	26.6066	Mikkeli, Södra Savolax	FI
+Hämeenharjunlampi	s	65.7622	30.0724	Koillismaa, Norra Österbotten	FI
+Hämeenharjunlampi	s	66.3095	28.5646	Koillismaa, Norra Österbotten	FI
+Hämeenhauta	s	61.7687	29.0442	Savonlinna, Södra Savolax	FI
+Hämeenjoki	a	62.9756	24.0498	Järviseutu, Södra Österbotten	FI
+Hämeenjärvi	s	61.3187	27.2687	Mikkeli, Södra Savolax	FI
+Hämeenjärvi	s	61.4440	24.5187	Tampere, Birkaland	FI
+Hämeenjärvi	s	62.8839	26.4258	Sisä-Savo, Landskapet Norra Savolax	FI
+Hämeenjärvi	s	63.4761	30.0929	Norra Karelen	FI
+Hämeenjärvi	s	64.3487	30.1568	Kajanaland	FI
+Hämeenjärvi	s	65.1393	25.5713	Norra Österbotten	FI
+Hämeenjärvi	s	66.3077	28.5088	Itä-Lappi, Lappland	FI
+Hämeenlahti	s	63.1595	27.3720	Kuopio, Landskapet Norra Savolax	FI
+Hämeenlahti	s	63.5379	28.9641	Pielisen Karjala, Norra Karelen	FI
+Hämeenlammit	s	65.5384	29.8208	Koillismaa, Norra Österbotten	FI
+Hämeenlampi	s	60.8406	28.0537	Lappeenranta, Södra Karelen	FI
+Hämeenlampi	s	61.2889	26.7361	Mikkeli, Södra Savolax	FI
+Hämeenlampi	s	61.8991	26.0084	Joutsa, Mellersta Finland	FI
+Hämeenlampi	s	62.4593	28.0223	Varkaus, Landskapet Norra Savolax	FI
+Hämeenlampi	s	62.6239	24.2239	Kuusiokunnat, Södra Österbotten	FI
+Hämeenlampi	s	63.1764	27.4308	Kuopio, Landskapet Norra Savolax	FI
+Hämeenlampi	s	63.4824	30.0663	Pielisen Karjala, Norra Karelen	FI
+Hämeenlampi	s	63.8261	26.9148	Ylä-Savo, Landskapet Norra Savolax	FI
+Hämeenlampi	s	64.8418	29.4369	Kehys-Kainuu, Kajanaland	FI
+Hämeenlampi	s	64.9144	29.3803	Kehys-Kainuu, Kajanaland	FI
+Hämeenniva	a	64.3345	26.2309	Haapavesi-Siikalatva, Norra Österbotten	FI
+Hämeenoja	a	60.6479	23.2159	Egentliga Finland	FI
+Hämeenoja	a	61.4689	24.4819	Tampere, Birkaland	FI
+Hämeenoja	a	63.3415	23.8175	Kaustinen, Mellersta Österbotten	FI
+Hämeenoja	a	65.4436	28.0125	Koillismaa, Norra Österbotten	FI
+Hämeenpuro	a	63.6384	26.6928	Ylä-Savo, Landskapet Norra Savolax	FI
+Hämeenpuro	a	63.7275	27.5671	Ylä-Savo, Landskapet Norra Savolax	FI
+Hämeenpuro	a	64.3449	30.1362	Kehys-Kainuu, Kajanaland	FI
+Hämeenpuro	a	64.9026	29.3957	Kehys-Kainuu, Kajanaland	FI
+Hämeenselkä	s	66.2890	28.1226	Itä-Lappi, Lappland	FI
+Hämejärvi	s	61.7614	24.8989	Jämsä, Mellersta Finland	FI
+Hämelsee	s	52.7595	9.3105	Niedersachsen	DE
+Häme	o	66.2805	28.1532	Itä-Lappi, Lappland	FI
+Hämeenkylä	o	60.3366	23.0680	Egentliga Finland	FI
+Hämeenkylä	o	61.9744	27.2403	Mikkeli, Södra Savolax	FI
+Hämeenkylä	o	63.9935	28.7092	Kajaani, Kajanaland	FI
+Hämeenlampi	o	63.8317	26.9125	Ylä-Savo, Landskapet Norra Savolax	FI
+Hämeenmäki	o	61.6832	26.5920	Mikkeli, Södra Savolax	FI
+Hämeenniemi	o	63.0110	23.9025	Järviseutu, Södra Österbotten	FI
+Hämeenniemi	o	64.5542	29.1469	Kehys-Kainuu, Kajanaland	FI
+Hämeenniemi	o	66.2820	28.1508	Itä-Lappi, Lappland	FI
+Hämeenoja	o	60.6447	23.2370	Egentliga Finland	FI
+Hämeensaari	o	60.7576	22.9649	Egentliga Finland	FI
+Hämeensuo	o	63.1544	27.3380	Kuopio, Landskapet Norra Savolax	FI
+Hämeentaival	o	61.7242	23.3212	Tampere, Birkaland	FI
+Hämeperä	o	64.2066	24.5067	Ylivieska, Norra Österbotten	FI
+Hämepohja	o	61.7539	24.9066	Jämsä, Mellersta Finland	FI
+Tavastby	o	60.5712	27.7729	Kotka-Hamina, Kymmenedalen	FI		Hämeenkylä
+Tavastby	o	60.6094	26.5170	Kouvola, Kymmenedalen	FI		Hämeenkylä

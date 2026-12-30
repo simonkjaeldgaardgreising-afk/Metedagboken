@@ -1,0 +1,261 @@
+Källby	T	58.5066	13.3024	Götene kommun	SE	1737
+Kållby	T	63.6254	22.8959	Österbotten	FI	1083
+Kallbergssjön	s	61.4413	15.2752	Ore, Rättviks kommun	SE
+Kallbergstjärnen	s	61.0213	12.9127	Lima, Malung-Sälens kommun	SE
+Kallbergstjärnen	s	61.4062	15.3412	Voxna, Ovanåkers kommun	SE
+Kallbergsån	a	61.4068	15.3511	Voxna, Ovanåkers kommun	SE
+Kallbergsån	a	61.4375	15.2486	Ore, Rättviks kommun	SE
+Kallblästbäck	a	61.6167	13.7667		SE
+Kallblästbäcken	a	61.6259	13.7813	Älvdalen, Älvdalens kommun	SE
+Kallbrunnsbäck	a	61.1000	13.8167	Dalarna	SE
+Kallbrännbäcken	a	64.4547	21.1939	Lövånger, Skellefteå kommun	SE
+Kallbäck	a	60.4333	12.7667	Värmland	SE
+Kallbäck	a	60.7850	14.0907	Venjan, Mora kommun	SE
+Kallbäck	a	61.1833	15.2833	Dalarna	SE
+Kallbäcken	a	56.9908	15.2340	Lenhovda, Uppvidinge kommun	SE
+Kallbäcken	a	59.3467	12.6105	Långserud, Säffle kommun	SE
+Kallbäcken	a	59.5609	13.4223	Stora Kil, Kils kommun	SE
+Kallbäcken	a	59.5840	12.3851	Älgå, Arvika kommun	SE
+Kallbäcken	a	59.7875	15.5493	Skinnskatteberg, Skinnskattebergs kommun	SE
+Kallbäcken	a	59.9236	12.7436	Gräsmark, Sunne kommun	SE
+Kallbäcken	a	59.9749	13.4966	Norra Råda, Hagfors kommun	SE
+Kallbäcken	a	60.4504	12.7715	Nyskoga, Torsby kommun	SE
+Kallbäcken	a	60.5256	13.2804	Norra Ny, Torsby kommun	SE
+Kallbäcken	a	60.7385	14.8715	Siljansnäs, Leksands kommun	SE
+Kallbäcken	a	60.9634	14.9155	Rättvik, Rättviks kommun	SE
+Kallbäcken	a	61.1866	15.2983	Ore, Rättviks kommun	SE
+Kallbäcken	a	61.7742	15.0906	Los, Ljusdals kommun	SE
+Kallbäcken	a	61.9759	16.4601	Bjuråker, Hudiksvalls kommun	SE
+Kallbäcken	a	62.0900	14.3141	Sveg, Härjedalens kommun	SE
+Kallbäcken	a	62.1161	16.6977	Hassela, Nordanstigs kommun	SE
+Kallbäcken	a	62.3091	16.4847	Stöde, Sundsvalls kommun	SE
+Kallbäcken	a	62.4349	16.2329	Torp, Ånge kommun	SE
+Kallbäcken	a	62.4980	16.6172	Stöde, Sundsvalls kommun	SE
+Kallbäcken	a	62.5724	17.6812	Häggdånger, Härnösands kommun	SE
+Kallbäcken	a	62.8634	14.7685	Hackås, Bergs kommun	SE
+Kallbäcken	a	63.0529	16.4401	Ragunda kommun	SE
+Kallbäcken	a	63.2515	17.2668	Ed, Sollefteå kommun	SE
+Kallbäcken	a	63.4759	12.8005	Åre kommun	SE
+Kallbäcken	a	63.5190	14.2559	Offerdal, Krokoms kommun	SE
+Kallbäcken	a	63.5291	18.0300	Anundsjö, Örnsköldsviks kommun	SE
+Kallbäcken	a	63.7239	18.5613	Björna, Örnsköldsviks kommun	SE
+Kallbäcken	a	63.8115	16.3661	Fjällsjö, Strömsunds kommun	SE
+Kallbäcken	a	63.8608	19.9940	Umeå kommun	SE
+Kallbäcken	a	63.8952	19.8229	Vännäs kommun	SE
+Kallbäcken	a	64.0071	19.1450	Bjurholm, Bjurholms kommun	SE
+Kallbäcken	a	64.0772	20.4859	Sävar, Umeå kommun	SE
+Kallbäcken	a	64.3245	20.5154	Burträsk, Skellefteå kommun	SE
+Kallbäcken	a	64.7501	20.6836	Skellefteå kommun	SE
+Kallbäcken	a	65.2484	21.2670	Hortlax, Piteå kommun	SE
+Kallbäcken	a	66.0688	23.3884	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.2685	20.8861	Edefors, Bodens kommun	SE
+Kallbäcken	a	66.2755	23.2085	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.3921	23.1794	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.6976	22.1197	Överkalix kommun	SE
+Kallbäckstjärnen	s	62.5762	17.6764	Häggdånger, Härnösands kommun	SE
+Kallbäcktjärnen	s	65.5838	17.7346	Sorsele kommun	SE
+Källbergsbobäcken	a	61.8013	16.3948	Delsbo, Hudiksvalls kommun	SE
+Källbergsbäcken	a	63.4646	16.3681	Ramsele, Sollefteå kommun	SE
+Källbobäcken	a	60.5040	17.5105	Västland, Tierps kommun	SE
+Källbrobäcken	a	61.9913	15.1925	Färila, Ljusdals kommun	SE
+Källbysjön	s	59.1803	12.6033	Svanskog, Säffle kommun	SE
+Källbäck	a	61.1650	13.7514	Älvdalen, Älvdalens kommun	SE
+Källbäck	a	61.1866	13.9860	Älvdalen, Älvdalens kommun	SE
+Källbäck	a	61.1991	13.5226	Älvdalen, Älvdalens kommun	SE
+Källbäck	a	61.4247	13.9446	Älvdalen, Älvdalens kommun	SE
+Källbäcken	a	57.7768	16.1593	Blackstad, Västerviks kommun	SE
+Källbäcken	a	59.4342	14.9490	Viker, Nora kommun	SE
+Källbäcken	a	59.7048	12.8435	Brunskog, Arvika kommun	SE
+Källbäcken	a	59.7744	15.4522	Ramsberg, Lindesbergs kommun	SE
+Källbäcken	a	59.9450	16.3351	Västerfärnebo, Sala kommun	SE
+Källbäcken	a	60.0304	16.9005	Huddunge, Heby kommun	SE
+Källbäcken	a	60.1681	16.9647	Nora, Heby kommun	SE
+Källbäcken	a	60.2604	14.4059	Nås, Vansbro kommun	SE
+Källbäcken	a	60.3624	16.7950	Österfärnebo, Sandvikens kommun	SE
+Källbäcken	a	60.5281	13.0164	Dalby, Torsby kommun	SE
+Källbäcken	a	60.7186	14.0781	Venjan, Mora kommun	SE
+Källbäcken	a	60.7639	15.9615	Svärdsjö, Falu kommun	SE
+Källbäcken	a	61.0396	16.1357	Bollnäs kommun	SE
+Källbäcken	a	61.1240	14.7230	Orsa kommun	SE
+Källbäcken	a	61.2388	14.5594	Orsa kommun	SE
+Källbäcken	a	61.3500	15.4312	Voxna, Ovanåkers kommun	SE
+Källbäcken	a	61.3562	13.7294	Älvdalen, Älvdalens kommun	SE
+Källbäcken	a	61.5033	15.0854	Hamra, Ljusdals kommun	SE
+Källbäcken	a	61.6130	15.7446	Järvsö, Ljusdals kommun	SE
+Källbäcken	a	61.6171	15.2861	Los, Ljusdals kommun	SE
+Källbäcken	a	61.7348	15.6853	Färila, Ljusdals kommun	SE
+Källbäcken	a	61.7970	15.9498	Färila, Ljusdals kommun	SE
+Källbäcken	a	61.9054	15.4658	Färila, Ljusdals kommun	SE
+Källbäcken	a	62.3044	13.7483	Hede, Härjedalens kommun	SE
+Källbäcken	a	62.3682	14.2370	Rätan, Bergs kommun	SE
+Källbäcken	a	62.3759	14.1679	Vemdalen, Härjedalens kommun	SE
+Källbäcken	a	62.4201	14.4281	Rätan, Bergs kommun	SE
+Källbäcken	a	62.5347	15.3738	Haverö, Ånge kommun	SE
+Källbäcken	a	63.1217	13.1057	Undersåker, Åre kommun	SE
+Källbäcken	a	63.1984	17.3544	Multrå, Sollefteå kommun	SE
+Källbäcken	a	63.3707	15.0140	Häggenås, Östersunds kommun	SE
+Källbäcken	a	63.4261	13.8240	Alsen, Krokoms kommun	SE
+Källbäcken	a	63.4326	15.2934	Hammerdal, Strömsunds kommun	SE
+Källbäcken	a	63.4462	15.1668	Häggenås, Östersunds kommun	SE
+Källbäcken	a	63.7708	19.7144	Nordmaling, Nordmalings kommun	SE
+Källbäcken	a	64.0999	19.1608	Bjurholm, Bjurholms kommun	SE
+Källbäcken	a	64.1939	20.6251	Bygdeå, Robertsfors kommun	SE
+Källbäcken	a	64.6378	19.8879	Burträsk, Skellefteå kommun	SE
+Källbäcken	a	64.7761	15.4957	Dorotea kommun	SE
+Källbäcken	a	65.4777	20.0511	Piteå kommun	SE
+Källbäcken	a	65.5806	17.9569	Sorsele kommun	SE
+Källbäcken	a	65.8946	22.9032	Nederkalix, Kalix kommun	SE
+Källbäcken	a	66.0203	23.0487	Nederkalix, Kalix kommun	SE
+Källbäckstjärnen	s	62.5354	15.3686	Haverö, Ånge kommun	SE
+Lill-Kallbäcken	a	65.2494	21.2284	Hortlax, Piteå kommun	SE
+Stor-Kallbäcken	a	65.2525	21.2281	Hortlax, Piteå kommun	SE
+Kallbach	a	50.5386	6.5545	Nordrhein-Westfalen	DE
+Kallbekk	a	59.4077	8.4687	Kviteseid, Telemark fylke	NO
+Kallbergsvatnet	s	58.7867	8.9230	Vegårshei, Agder fylke	NO
+Kallbäcken	a	60.2878	25.0111	Helsinki sub-region, Nyland	FI		Kylmäoja
+Kallbäcken	a	60.3037	25.7827	Porvoo, Nyland	FI
+Kallberg	o	60.4616	14.4629	Nås, Vansbro kommun	SE
+Kallberget	o	59.8413	16.9399	Altuna, Enköpings kommun	SE
+Kallbo	o	60.7510	15.3975	Bjursås, Falu kommun	SE
+Kallbo	o	61.0608	16.1226	Bollnäs kommun	SE
+Kallbo	o	65.7619	17.8627	Arjeplog, Arjeplogs kommun	SE
+Kallboda	o	60.0980	18.6621	Häverö, Norrtälje kommun	SE
+Kallboda	o	60.3996	18.4867	Gräsö, Östhammars kommun	SE
+Kallbodarna	o	65.4463	21.1004	Piteå kommun	SE
+Kallbrunn	o	60.0677	17.5287	Björklinge, Uppsala kommun	SE
+Kallbrännan	o	64.2345	19.8649	Degerfors, Vindelns kommun	SE
+Kallbrännan	o	64.4400	21.2055	Lövånger, Skellefteå kommun	SE
+Kallbäck	o	60.4559	16.1720	Husby, Hedemora kommun	SE
+Kallbäck	o	60.6592	16.9755	Valbo, Gävle kommun	SE
+Kallbäck	o	60.9907	16.4302	Ockelbo kommun	SE
+Kallbäck	o	61.1594	16.8149	Skog, Söderhamns kommun	SE
+Kallbäck	o	62.1154	16.6881	Hassela, Nordanstigs kommun	SE
+Kallbäcken	o	59.5248	15.0977	Nora kommun	SE
+Kallbäcken	o	59.9809	13.5230	Norra Råda, Hagfors kommun	SE
+Kallbäcken	o	62.4375	16.2242	Torp, Ånge kommun	SE
+Kallbäcken	o	62.4726	17.6155	Tynderö, Timrå kommun	SE
+Kallbäcken	o	62.6841	16.6865	Liden, Sundsvalls kommun	SE
+Kallbäcken	o	63.0587	16.4329	Ragunda kommun	SE
+Källbacka	o	58.4812	13.7421	Lerdala, Skövde kommun	SE
+Källbacka	o	59.0603	17.1944	Björnlunda, Gnesta kommun	SE
+Källbacka	o	59.5112	18.3242	Österåker, Österåkers kommun	SE
+Källbacka	o	59.5703	12.9952	Boda, Kils kommun	SE
+Källbacka	o	59.7420	18.2098	Gottröra, Norrtälje kommun	SE
+Källbacka	o	60.6036	16.4104	Ovansjö, Sandvikens kommun	SE
+Källbacka	o	61.1514	15.8890	Alfta, Ovanåkers kommun	SE
+Källbacka	o	64.9297	19.4777	Norsjö kommun	SE
+Källbacka	o	66.1853	20.1779	Jokkmokk, Jokkmokks kommun	SE
+Källbacken	o	55.5857	13.3542	Lyngby, Lunds kommun	SE
+Källbacken	o	57.9364	13.4666	Blidsberg, Ulricehamns kommun	SE
+Källbacken	o	58.7478	11.2918	Tanum, Tanums kommun	SE
+Källbacken	o	59.0652	11.2186	Hogdal, Strömstads kommun	SE
+Källbacken	o	59.0902	18.0376	Västerhaninge, Haninge kommun	SE
+Källbacken	o	59.6305	16.0458	Odensvi, Köpings kommun	SE
+Källbacken	o	59.6323	12.6209	Arvika kommun	SE
+Källbacken	o	59.7409	17.7902	Knivsta kommun	SE
+Källbacken	o	59.9849	13.4004	Norra Råda, Hagfors kommun	SE
+Källbacken	o	60.1435	16.6352	Möklinta, Sala kommun	SE
+Källbacken	o	60.1983	13.4976	Ekshärad, Hagfors kommun	SE
+Källbacken	o	60.3263	14.8698	Grangärde, Ludvika kommun	SE
+Källbacken	o	60.4473	16.4716	Torsåker, Hofors kommun	SE
+Källbacken	o	61.8682	17.3105	Harmånger, Nordanstigs kommun	SE
+Källbacken	o	63.0066	14.5929	Näs, Östersunds kommun	SE
+Källbacken	o	63.3550	18.6515	Själevad, Örnsköldsviks kommun	SE
+Källberg	o	60.0506	16.8225	Enåker, Heby kommun	SE
+Källberg	o	60.2278	16.8976	Nora, Heby kommun	SE
+Källberg	o	60.4991	12.9594	Nyskoga, Torsby kommun	SE
+Källberg	o	61.7533	16.6718	Delsbo, Hudiksvalls kommun	SE
+Källberga	o	58.3616	16.1981	Östra Ryd, Söderköpings kommun	SE
+Källberga	o	58.9353	17.5052	Trosa-Vagnhärad, Trosa kommun	SE
+Källberga	o	58.9680	17.9191	Ösmo, Nynäshamns kommun	SE
+Källberga	o	59.6585	18.3997	Rö, Norrtälje kommun	SE
+Källberga	o	59.7242	16.6541	Tillberga, Västerås kommun	SE
+Källberga	o	59.7752	18.2345	Fasterna, Norrtälje kommun	SE
+Källberga	o	59.8196	17.3885	Hagby, Uppsala kommun	SE
+Källberga	o	59.8410	17.3900	Vänge, Uppsala kommun	SE
+Källberga	o	59.8563	18.0098	Almunge, Uppsala kommun	SE
+Källberga	o	59.8959	18.3194	Knutby, Uppsala kommun	SE
+Källberga	o	60.0898	18.0682	Alunda, Östhammars kommun	SE
+Källberga	o	60.2311	15.8786	Hedemora kommun	SE
+Källbergatorp	o	60.0872	18.0695	Alunda, Östhammars kommun	SE
+Källberget	o	58.5609	15.6490	Stjärnorp, Linköpings kommun	SE
+Källberget	o	58.7208	15.7012	Risinge, Finspångs kommun	SE
+Källberget	o	59.1732	15.9400	Julita, Katrineholms kommun	SE
+Källberget	o	59.4334	15.7992	Medåker, Arboga kommun	SE
+Källberget	o	59.9532	18.1397	Faringe, Uppsala kommun	SE
+Källberget	o	60.3676	16.7198	Österfärnebo, Sandvikens kommun	SE
+Källberget	o	60.4491	15.7932	Stora Skedvi, Säters kommun	SE
+Källberget	o	60.5628	15.6411	Stora Kopparberg, Falu kommun	SE
+Källberget	o	60.7133	15.0125	Leksand, Leksands kommun	SE
+Källberget	o	62.6993	13.6457	Åsarne, Bergs kommun	SE
+Källbergs	o	60.6338	16.9652	Valbo, Gävle kommun	SE
+Källbergsbacken	o	60.2102	17.8413	Dannemora, Östhammars kommun	SE
+Källbergsbo	o	61.8015	16.3806	Delsbo, Hudiksvalls kommun	SE
+Källbergstorp	o	60.8300	17.0082	Hamrånge, Gävle kommun	SE
+Källbergstorpet	o	59.2565	12.7252	Gillberga, Säffle kommun	SE
+Källbergstorpet	o	62.4047	16.7038	Stöde, Sundsvalls kommun	SE
+Källbo	o	58.1750	12.5608	Stora Mellby, Alingsås kommun	SE
+Källbo	o	58.3915	14.7774	Källstad, Vadstena kommun	SE
+Källbo	o	58.7078	16.9811	Nikolai, Nyköpings kommun	SE
+Källbo	o	58.8220	17.3314	Bälinge, Nyköpings kommun	SE
+Källbo	o	59.0688	16.8962	Hyltinge, Flens kommun	SE
+Källbo	o	59.2974	17.3791	Överenhörna, Södertälje kommun	SE
+Källbo	o	59.6485	17.7948	Odensala, Sigtuna kommun	SE
+Källbo	o	59.6804	16.5886	Hubbo, Västerås kommun	SE
+Källbo	o	59.6829	16.6389	Hubbo, Västerås kommun	SE
+Källbo	o	59.7093	17.6494	Vassunda, Knivsta kommun	SE
+Källbo	o	59.7226	17.5756	Skokloster, Håbo kommun	SE
+Källbo	o	59.7367	17.4264	Balingsta, Uppsala kommun	SE
+Källbo	o	60.0104	16.0650	Karbenning, Norbergs kommun	SE
+Källbo	o	60.0428	16.7758	Enåker, Heby kommun	SE
+Källbo	o	60.0630	17.4724	Björklinge, Uppsala kommun	SE
+Källbo	o	60.2152	17.2081	Östervåla, Heby kommun	SE
+Källbo	o	60.2819	17.5893	Tierp, Tierps kommun	SE
+Källbo	o	60.5057	17.5078	Västland, Tierps kommun	SE
+Källbo	o	61.2381	13.2079	Transtrand, Malung-Sälens kommun	SE
+Källbo	o	65.7608	20.9741	Älvsby, Älvsbyns kommun	SE
+Källboda	o	59.5651	18.0824	Vallentuna kommun	SE
+Källboda	o	59.6083	18.2184	Vada, Vallentuna kommun	SE
+Källbodarna	o	60.6317	16.2958	Ovansjö, Sandvikens kommun	SE
+Källbodarna	o	63.8374	14.6042	Laxsjö, Krokoms kommun	SE
+Källbomark	o	65.0699	21.2638	Byske, Skellefteå kommun	SE
+Källbotten	o	60.2059	15.1861	Ludvika kommun	SE
+Källbrink	o	59.2485	17.9572	Huddinge kommun	SE
+Källbro	o	59.8380	17.6888	Danmark, Uppsala kommun	SE
+Källbro	o	60.6412	17.2699	Gävle kommun	SE
+Källbrobacken	o	59.7080	14.8200	Hjulsjö, Hällefors kommun	SE
+Källbron	o	59.7007	14.8069	Hjulsjö, Hällefors kommun	SE
+Källbrunnsänge	o	62.1314	15.6665	Ramsjö, Ljusdals kommun	SE
+Källbråten	o	59.5841	12.6783	Högerud, Arvika kommun	SE
+Källby	o	59.4773	13.9349	Väse, Karlstads kommun	SE
+Källby säter	o	59.1884	12.6371	Svanskog, Säffle kommun	SE
+Källbyn	o	59.1868	12.5980	Svanskog, Säffle kommun	SE
+Källbytorp	o	58.5152	13.3218	Källby, Götene kommun	SE
+Källbäck	o	60.1872	17.7131	Vendel, Tierps kommun	SE
+Källbäck	o	63.0908	15.2778	Sundsjö, Bräcke kommun	SE
+Källbäck	o	65.2588	17.9639	Sorsele kommun	SE
+Källbäcken	o	59.6626	15.1934	Lindesberg, Lindesbergs kommun	SE
+Källbäcken	o	59.8359	15.0934	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Källbäcken	o	60.2680	15.9019	Hedemora kommun	SE
+Källbäcken	o	60.4461	14.7412	Floda, Gagnefs kommun	SE
+Källbäckkojan	o	61.4270	13.9564	Älvdalen, Älvdalens kommun	SE
+Kållberg	o	57.9867	14.7787	Linderås, Tranås kommun	SE
+Lilla Kallbrunn	o	59.6748	17.9855	Vidbo, Sigtuna kommun	SE
+Lilla Källberget	o	59.8265	18.4410	Edsbro, Norrtälje kommun	SE
+Lilla Källbo	o	60.0426	17.6164	Tensta, Uppsala kommun	SE
+Norra Kallberget	o	61.0410	12.9557	Lima, Malung-Sälens kommun	SE
+Norra Källboryd	o	57.8841	15.0503	Västra Ryd, Ydre kommun	SE
+Stora Kallbrunn	o	59.6737	17.9852	Lunda, Sigtuna kommun	SE
+Stora Källberget	o	59.8299	18.4411	Edsbro, Norrtälje kommun	SE
+Stora Källbo	o	60.0409	17.5906	Björklinge, Uppsala kommun	SE
+Södra Kallberget	o	61.0133	12.9224	Lima, Malung-Sälens kommun	SE
+Kallbäck	o	60.2963	25.3226	Helsinki sub-region, Nyland	FI
+Kallbäcken	o	60.3357	25.0137	Helsinki sub-region, Nyland	FI		Kylmäoja
+Källbacka	o	63.4558	23.0637	Jakobstadsregionen, Österbotten	FI
+Kallbista	v	59.2296	12.1797	Vårvik, Bengtsfors kommun	SE
+Kallbodfjärden	v	60.3935	18.4755	Gräsö, Östhammars kommun	SE
+Kallbäcksundet	v	62.8585	14.7871	Hackås, Bergs kommun	SE
+Källbodaviken	v	60.6353	16.2989	Ovansjö, Sandvikens kommun	SE
+Källbrunnsviken	v	62.1330	15.6715	Ramsjö, Ljusdals kommun	SE
+Källbukten	v	58.3448	16.8095	Sankt Anna, Söderköpings kommun	SE
+Källbukten	v	58.4053	16.8577	Sankt Anna, Söderköpings kommun	SE

@@ -1,0 +1,154 @@
++
+Mal	T	50.7687	5.5197	Flandern	BE	1154
+Mal	T	47.0698	22.8144	Sălaj	RO	1150
+Mal	a	47.0939	22.8054	Comuna Bănişor, Sălaj	RO
+Malgomaj	S	64.7888	16.1574	flera kommuner	SE
+Mälaren	S	59.4566	17.2275	flera kommuner	SE
+Malmö	T	55.5671	12.9742	Malmö kommun	SE	362133
+Malmberget	T	67.1725	20.6651	Gällivare kommun	SE	6017
+Malmslätt	T	58.4115	15.5104	Linköpings kommun	SE	5074
+Malung	T	60.6889	13.7410	Malung-Sälens kommun	SE	4927
+Malmköping	T	59.1337	16.7385	Flens kommun	SE	2106
+Målilla	T	57.3894	15.8161	Hultsfreds kommun	SE	1348
+Malmbäck	T	57.5799	14.4530	Nässjö kommun	SE	1087
+Målsryd	T	57.6839	13.0612	Borås kommun	SE	910
+Malungsfors	T	60.7377	13.5518	Malung-Sälens kommun	SE	574
+Malmivaara	T	67.1719	20.6650	Gällivare kommun	SE
+Malmön	T	58.3512	11.3327	Sotenäs kommun	SE
+Málmmavárre	T	67.1712	20.6649	Gällivare kommun	SE
+Máláge	T	65.1895	18.7315	Malå kommun	SE
+Målerås	T	56.9177	15.5705	Nybro kommun	SE
+Malingao	T	7.1608	124.4750	Soccsksargen	PH	1121974
+Malang	T	-7.9797	112.6304	Jawa Timur	ID	889359
+Malatya	T	38.3502	38.3167		TR	750491
+Málaga	T	36.7202	-4.4203	Andalusien	ES	592346
+Malacca	T	2.1960	102.2405	Melaka	MY	579000
+Malegaon	T	20.5497	74.5346	Maharashtra	IN	481228
+Malanje	T	-9.5402	16.3410		AO	455000
+Maltepe	T	40.9357	29.1551	İstanbul	TR	427040
+Malabon	T	14.6733	120.9397	National Capital Region	PH	365525
+Malir Cantonment	T	24.9434	67.2059	Sindh	PK	300000
+Malolos	T	14.8443	120.8104	Centrala Luzon	PH	269809
+Mallawī	T	27.7326	30.8413	Al-Minya	EG	212628
+Malāyer	T	34.3016	48.8217	Hamadan	IR	170237
+Malda	T	25.0045	88.1457	Bengalen	IN	170039
+Malakal	T	9.5334	31.6605	Övre Nilen	SS	160765
+Malabo	T	3.7558	8.7817	Bioko Norte	GQ	155963
+Malatia-Sebastia	T	40.1740	44.4457	Jerevan	AM	150500
+Malkajgiri	T	17.4478	78.5263	Telangana	IN	150000
+Māler Kotla	T	30.5309	75.8795	Punjab	IN	135424
+Malambo	T	10.8595	-74.7739	Atlántico	CO	129148
+Malindi	T	-3.2180	40.1169	Kilifi	KE	119859
+Malita	T	6.4150	125.6117	Davaoregionen	PH	118438
+Malé	T	4.1752	73.5092	Kaafu Atoll	MV	103693	Male
+Maldonado	T	-34.8979	-54.9502		UY	102000
+Malappuram	T	11.0420	76.0815	Kerala	IN	101386
+Malacatán	T	14.9113	-92.0579	Departamento de San Marcos	GT	92816
+Maladziečna	T	54.3167	26.8540	Minsk voblast	BY	87339
+Malapatan	T	5.9692	125.2894	Soccsksargen	PH	82577
+Malout	T	30.2112	74.4818	Punjab	IN	81406
+Malumfashi	T	11.7894	7.6206	Katsina	NG	70709
+Malkāpur	T	20.8855	76.1993	Maharashtra	IN	67740
+Malanville	T	11.8682	3.3833	Alibori	BJ	64639
+Malaybalay	T	8.1575	125.1278	Norra Mindanao	PH	61524
+Malden	T	42.4251	-71.0662	Massachusetts	US	61068
+Malārd	T	35.6659	50.9767	Teheran	IR	56745
+Malingshan	T	34.2035	118.3565	Jiangsu	CN	52711
+Maluñgun	T	6.2792	125.2817	Soccsksargen	PH	52248
+Malemba	T	-10.3781	24.5452	Lualaba	CD	44027
+Malvern	T	43.8094	-79.2234	Ontario	CA	43794
+Malgobek	T	43.5112	44.5905	Ingusjien	RU	43400
+Malmesbury	T	-33.4608	18.7271	Västra Kapprovinsen	ZA	43009
+Mali	T	34.6646	104.6978	Gansu	CN	42260
+Malianzhuang	T	37.0748	120.4625	Shandong	CN	42197
+Malilipot	T	13.3188	123.7385	Bikolregionen	PH	41066
+Mālūr	T	13.0032	77.9380	Karnataka	IN	40050
+Malavalli	T	12.3856	77.0605	Karnataka	IN	38129
+Malayinkeezhu	T	8.4902	77.0374	Kerala	IN	37350
+Malbork	T	54.0359	19.0266	Pomorze	PL	36709
+Mālpura	T	26.2838	75.3646	Rajasthan	IN	36028
+Malakwal City	T	32.5549	73.2122	Punjab	PK	35000
+Malakwal	T	32.5545	73.2127	Punjab	PK	34589
+Malajkhand	T	22.0516	80.7157	Madhya Pradesh	IN	34176
+Maloyaroslavets	T	55.0146	36.4719	Kaluga	RU	32669
+Malkapur	T	17.2621	74.1757	Maharashtra	IN	32000
+Maluso	T	6.5430	121.8753	Muslimska Mindanao	PH	31374
+Malakanagiri	T	18.3643	81.8880	Odisha	IN	31007
+Malvar	T	14.0447	121.1586	Calabarzon	PH	29880
+Malakoff	T	48.8200	2.3000	Île-de-France	FR	29420
+Malekān	T	37.1426	46.1035	Östazarbaijan	IR	27431
+Malkara	T	40.8910	26.9020	Tekirdağ	TR	27427
+Malargüe	T	-35.4779	-69.5852	Mendoza	AR	27355
+Malinyi	T	-8.9333	36.1333	Morogoro	TZ	27041
+Malazgirt	T	39.1465	42.5354	Muş	TR	26108
+Malinau	T	3.5886	116.6239	North Kalimantan	ID	25596
+Malemba-Nkulu	T	-8.0448	26.7963	Haut-Lomami	CD	25430
+Malyn	T	50.7676	29.2422	Zhytomyr Oblast	UA	25172
+Malakpur Kohi Rangpur	T	28.5403	77.1208	Delhi	IN	23726
+Malema	T	-14.9475	37.4159	Nampula	MZ	23553
+Malpe	T	13.3496	74.7039	Karnataka	IN	23496
+Maldon	T	51.7311	0.6746	England	GB	23380
+Malvern East	T	-37.8740	145.0425	Victoria	AU	22296
+Maldegem	T	51.2074	3.4451	Flandern	BE	22092
+Maliana	T	-8.9917	125.2197	Bobonaro	TL	22000
+Malanday	T	14.7069	121.1306	Calabarzon	PH	21901
+Malaba	T	0.6444	34.2606	Eastern Region	UG	20800
+Malaṅgawā	T	26.8562	85.5603	Madhesh	NP	20284
+Málaga	T	6.6990	-72.7323	Santander	CO	19884
+Malabanban Norte	T	13.9452	121.4306	Calabarzon	PH	19471
+Malanday	T	14.7169	120.9581	Centrala Luzon	PH	19060
+Mālvan	T	16.0598	73.4629	Maharashtra	IN	18858
+Maliuzui	T	29.6929	106.9440	Chongqing	CN	18847
+Mallasamudram	T	11.4933	78.0312	Tamil Nadu	IN	18820
+Malacky	T	48.4360	17.0219	Bratislava	SK	18804
+Malgrat de Mar	T	41.6466	2.7414	Katalonien	ES	18472
+Malakhovka	T	55.6478	38.0249	Moskva oblast	RU	18399
+Malacacheta	T	-17.8422	-42.0767	Minas Gerais	BR	17516
+Maltby	T	53.4167	-1.2000	England	GB	17513
+Maliu	T	31.4342	108.2446	Chongqing	CN	17451
+Mala	T	-12.6581	-76.6308	Lima	PE	17260
+Malampaka	T	-3.1333	33.5333	Simiyu	TZ	16916
+Malhada	T	-14.3361	-43.7736	Bahia	BR	16861
+Malafede	T	41.7745	12.3774	Lazio	IT	16844
+Malīhābād	T	26.9222	80.7108	Uttar Pradesh	IN	16649
+Malahide	T	53.4508	-6.1544	Leinster	IE	16550
+Māliya	T	23.0930	70.7588	Gujarat	IN	15964
+Malamulele	T	-22.9711	30.6736	Limpopo	ZA	15659
+Malaba	T	0.6351	34.2816	Busia	KE	15581
+Malango	T	-9.4250	160.0533	Guadalcanal provinsen	SB	15560
+Malnate	T	45.7938	8.8810	Lombardiet	IT	15466
+Malekābād	T	35.8164	50.8228	Alborz	IR	15296
+Malsch	T	48.8833	8.3333	Baden-Württemberg	DE	14243
+Malaya Vishera	T	58.8451	32.2223	Novgorod	RU	13834
+Malsīsar	T	28.3536	75.2975	Rajasthan	IN	13719
+Mallet	T	-25.8778	-50.8211	Paraná	BR	13663
+Mallow	T	52.1333	-8.6333	Munster	IE	13456
+Malkāpur	T	16.9200	73.9347	Maharashtra	IN	13343
+Malo	T	45.6591	11.4160	Veneto	IT	13218
+Malu	T	21.6500	107.9500	Guangxi	CN	13117
+Mallānkinar	T	9.5982	78.0558	Tamil Nadu	IN	12986
+Malibu	T	34.0258	-118.7804	Kalifornien	US	12965
+Malaimāchchampatti	T	10.9058	77.0050	Tamil Nadu	IN	12936
+Malandag	T	6.3103	125.2476	Soccsksargen	PH	12867
+Malsiān	T	31.1300	75.3502	Punjab	IN	12780
+Malbaza	T	13.9271	5.5203	Tahoua	NE	12711
+Mallāpuram	T	11.9823	78.2480	Tamil Nadu	IN	12705
+Malmédy	T	50.4269	6.0279	Vallonien	BE	12654
+Malhador	T	-10.6578	-37.3047	Sergipe	BR	12653
+Malya	T	-2.9833	33.5167	Mwanza	TZ	12627
+Malorita	T	51.7947	24.0746	Brest	BY	12593
+Malkera	T	23.7821	86.2877	Jharkhand	IN	12591
+Mālhīpur	T	25.4069	86.0234	Bihar	IN	12439
+Malu	T	34.9106	106.4548	Gansu	CN	11922
+Māldhe	T	20.5216	74.5534	Maharashtra	IN	11881
+Maltrata	T	18.8109	-97.2754	Veracruz	MX	11842
+Mala	T	29.2826	108.8504	Chongqing	CN	11813
+Malaya	T	14.3971	121.3385	Calabarzon	PH	11442
+Malešice	T	50.0847	14.5094	Prague	CZ	11237
+Mallammaduri	T	12.5643	9.9573	Jigawa	NG	11156
+Malpassé	T	43.3217	5.4155	Provence-Alpes-Côte d'Azur	FR	11148
+Malvern	T	34.3623	-92.8130	Arkansas	US	10928
+Maltby	T	47.8051	-122.1132	Washington	US	10830
+Malente	T	54.1723	10.5597	Schleswig-Holstein	DE	10817
+Malango	T	-9.6952	159.7173	Guadalcanal provinsen	SB	10532
+Māllūr	T	11.5442	78.1408	Tamil Nadu	IN	10524

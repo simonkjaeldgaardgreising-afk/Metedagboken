@@ -1,0 +1,155 @@
++
+San	T	13.2970	-4.8963	Ségou	ML	103227
+San	T	10.3905	-6.4358	Savanes	CI	6896
+San	T	16.6984	96.0116	Yangonregionen	MM	2492
+San	a	50.7346	21.8433		PL
+Södra Sandby	T	55.7082	13.3438	Lunds kommun	SE	6306
+Sandared	T	57.7141	12.8001	Borås kommun	SE	2993
+Sandarne	T	61.2604	17.1743	Söderhamns kommun	SE	1681
+Sandskogen	T	55.7590	12.9828	Kävlinge kommun	SE	689
+Sandhem	T	57.9851	13.7657	Mullsjö kommun	SE	673
+Sankt Olof	T	55.6375	14.1163	Simrishamns kommun	SE	666
+Sandhult	T	57.7705	12.8143	Borås kommun	SE	563
+Sangis	T	65.8588	23.5002	Kalix kommun	SE	543
+Sandslån	T	63.0144	17.8044	Kramfors kommun	SE
+Sannahed	T	59.0933	15.1529	Kumla kommun	SE
+Sänna	T	58.7936	14.9798	Askersunds kommun	SE
+Sankt Petersburg	T	59.9386	30.3141		RU	5351935	Saint Petersburg
+Santiago de Chile	T	-33.4569	-70.6483	Región Metropolitana de Santiago	CL	4837295	Santiago
+Santo Domingo	T	18.4719	-69.8923	Nacional	DO	2201941
+Sanaa	T	15.3545	44.2065	Amanat Alasimah	YE	1937451
+Santa Cruz de la Sierra	T	-17.7863	-63.1812	Santa Cruz	BO	1831434
+Santiago de Querétaro	T	20.5881	-100.3881	Querétaro Arteaga	MX	1594212
+San Antonio	T	29.4241	-98.4936	Texas	US	1526656
+San Diego	T	32.7157	-117.1647	Kalifornien	US	1404452
+Santiago de los Caballeros	T	19.4504	-70.6908	Santiago	DO	1200000
+Sanya	T	18.2543	109.5095	Hainan	CN	1031396
+San Jose	T	37.3394	-121.8950	Kalifornien	US	997368
+Sanhe	T	39.9805	117.0689	Hebei	CN	965075
+San Francisco	T	37.7749	-122.4194	Kalifornien	US	827526
+San Pedro Sula	T	15.5059	-88.0259	Departamento de Cortés	HN	801259
+San Luis Potosí	T	22.1523	-100.9714		MX	722772
+Santo Domingo Oeste	T	18.5000	-70.0000	Santo Domingo	DO	701269
+Santo Domingo Este	T	18.4851	-69.8476	Santo Domingo	DO	700000
+Sanmenxia	T	34.7808	111.1929	Henan	CN	669307
+Santo André	T	-23.6639	-46.5383	São Paulo	BR	662373
+Sanming	T	26.2486	117.6186	Fujian	CN	602166
+Sāngli	T	16.8544	74.5642	Maharashtra	IN	601214
+Santiago de Cuba	T	20.0229	-75.8217	Provincia de Santiago de Cuba	CU	555865
+San Miguel de Tucumán	T	-26.8160	-65.2105	Tucumán	AR	548866
+San Salvador	T	13.6893	-89.1872		SV	525990
+Santa Marta	T	11.2386	-74.1943	Magdalena	CO	499192
+Sancaktepe	T	41.0024	29.2319	İstanbul	TR	489848
+Santo Domingo de los Colorados	T	-0.2537	-79.1763	Santo Domingo de los Tsáchilas	EC	458580
+Şanlıurfa	T	37.1671	38.7939		TR	449549
+Sandakan	T	5.8402	118.1179	Sabah	MY	439050
+Santos	T	-23.9608	-46.3336	São Paulo	BR	418608
+San Juan	T	18.4663	-66.1057		PR	418140
+San Nicolás de los Garza	T	25.7417	-100.3022	Nuevo León	MX	412199
+Santa Fe	T	-31.6488	-60.7087		AR	391164
+San-Pédro	T	4.7485	-6.6363	Bas-Sassandra	CI	390654
+Santarém	T	-2.4431	-54.7083	Pará	BR	360871
+San Jose del Monte	T	14.8139	121.0453	Centrala Luzon	PH	357828
+Sanandaj	T	35.3150	46.9988	Kurdistan	IR	349176
+San Pedro	T	14.3595	121.0473	Calabarzon	PH	348968
+San José	T	9.9339	-84.0849		CR	335007
+San Miguelito	T	9.0503	-79.4707	Panamá	PA	321501
+Santa Ana	T	33.7456	-117.8678	Kalifornien	US	310227
+Santa Catarina	T	25.6732	-100.4581	Nuevo León	MX	304052
+San Pablo City	T	14.0683	121.3256	Calabarzon	PH	300166	San Pablo
+Santol	T	15.1622	120.5675	Centrala Luzon	PH	298976
+San Cristóbal	T	7.7659	-72.2358	Táchira	VE	289852
+Santa Teresa del Tuy	T	10.2329	-66.6647	Miranda	VE	278890
+San Francisco Coacalco	T	19.6296	-99.1045	Mexiko	MX	277959
+Santa Maria	T	-29.6842	-53.8069	Rio Grande do Sul	BR	271735
+San Salvador de Jujuy	T	-24.1928	-65.2934	Jujuy	AR	257970
+Santiago del Estero	T	-27.8005	-64.2629		AR	252192
+Santiago de Surco	T	-12.1359	-77.0074	Lima	PE	251648
+San Fernando	T	15.0343	120.6844	Centrala Luzon	PH	251248
+Santa Clara	T	22.4071	-79.9658	Provincia de Villa Clara	CU	250512
+San Bernardo	T	-33.5922	-70.6996	Región Metropolitana de Santiago	CL	249858
+San Miguel	T	13.4826	-88.1821	San Miguel Department	SV	247126
+Sant Martí	T	41.4181	2.1993	Katalonien	ES	235719
+San Fernando de Apure	T	7.8896	-67.4718	Apure	VE	229197
+San Lorenzo	T	-25.3397	-57.5088	Central	PY	227876
+Sandton	T	-26.1040	28.0540	Gauteng	ZA	222415
+Santa Luzia	T	-19.7697	-43.8514	Minas Gerais	BR	219132
+San Pedro de Macorís	T	18.4539	-69.3086		DO	217899
+Santa Rosa	T	14.3122	121.1114	Calabarzon	PH	216650
+San Bernardino	T	34.1083	-117.2898	Kalifornien	US	216108
+San Cristóbal de las Casas	T	16.7301	-92.6382	Chiapas	MX	215874
+Santa Cruz de Tenerife	T	28.4682	-16.2546	Kanarieöarna	ES	211359
+San Felipe	T	10.3401	-68.7430	Yaracuy	VE	206270
+Santa Bárbara d'Oeste	T	-22.7536	-47.4136	São Paulo	BR	189456
+San Sebastián	T	43.3128	-1.9750	Baskien	ES	185357	Donostia / San Sebastián
+Santa Anita - Los Ficus	T	-12.0505	-76.9733	Lima	PE	184614
+Sants-Montjuїc	T	41.3726	2.1546	Katalonien	ES	183120	Sants-Montjuïc
+Santa Clarita	T	34.3917	-118.5426	Kalifornien	US	182371
+Santa Rosa	T	38.4405	-122.7144	Kalifornien	US	178127
+San Luis Río Colorado	T	32.4555	-114.7704	Sonora	MX	176685
+Santa Ana	T	13.9883	-89.5568	Santa Ana department	SV	176661
+San Miguel de Allende	T	20.9153	-100.7439	Guanajuato	MX	174615
+Santander	T	43.4659	-3.8049	Kantabrien	ES	173635
+San Luis	T	-33.2914	-66.3247		AR	169947
+San Miguel	T	-34.5433	-58.7123	Buenos Aires	AR	168762
+Santana de Parnaíba	T	-23.4442	-46.9178	São Paulo	BR	163787
+San Juan de los Morros	T	9.9125	-67.3540	Guárico	VE	160868
+San Juan Bautista Tuxtepec	T	18.0883	-96.1253	Oaxaca	MX	159452	Tuxtepec
+San Miguel del Padrón	T	23.0954	-82.3267	Havana	CU	159273
+San Blas-Canillejas	T	40.4389	-3.6154	regionen Madrid	ES	157367
+San Pablo de las Salinas	T	19.6660	-99.0898	Mexiko	MX	156191
+San Martin Texmelucan de Labastida	T	19.2843	-98.4389	Puebla	MX	155738
+San Cristóbal	T	18.4171	-70.1068		DO	154040
+Sanshui	T	23.1549	112.8916	Guangdong	CN	153714
+Santa Rita	T	-7.1139	-34.9781	Paraíba	BR	149910
+San Jose	T	12.3528	121.0676	Mimaropa	PH	143495
+Sant Andreu	T	41.4354	2.1898	Katalonien	ES	142598
+Sanhe	T	29.8686	107.7303	Chongqing	CN	140954
+San Juan del Río	T	20.3890	-99.9964	Querétaro Arteaga	MX	138878
+Santa Cruz do Sul	T	-29.7175	-52.4258	Rio Grande do Sul	BR	138270
+San Juan Sacatepéquez	T	14.7189	-90.6442	Guatemala	GT	136886
+San José del Cabo	T	23.0541	-109.7037	Baja California Sur	MX	136285
+San Juan	T	14.5641	121.1343	Calabarzon	PH	135535
+San Mateo	T	14.6982	121.1236	Calabarzon	PH	134327
+San Juan	T	14.6000	121.0333	National Capital Region	PH	134312
+San Nicolás de los Arroyos	T	-33.3342	-60.2108	Buenos Aires	AR	134217
+Sandachō	T	34.8844	135.2269	Hyogo prefektur	JP	132858
+San Pedro Garza García	T	25.6616	-100.4034	Nuevo León	MX	132128
+San Martin	T	-5.1859	-80.6693	Piura	PE	130000
+Santo António	T	22.2021	113.5439	Guangdong	CN	129800
+Sancti Spíritus	T	21.9343	-79.4398	Provincia de Sancti Spíritus	CU	127069
+Santa Cruz	T	14.6000	120.9833	National Capital Region	PH	126735
+San Carlos del Zulia	T	9.0010	-71.9268	Zulia	VE	126353
+Santa Clara	T	37.3541	-121.9552	Kalifornien	US	126215
+San Francisco de Macorís	T	19.2938	-70.2528	Duarte	DO	124763
+Santa Tecla	T	13.6774	-89.2833	La Libertad Department	SV	124694
+San Pedro de la Paz	T	-36.8390	-73.1003	Biobio	CL	121631
+San Carlos	T	9.6641	-68.5866	Cojedes	VE	120375
+Santa Coloma de Gramenet	T	41.4515	2.2081	Katalonien	ES	118821
+Santana	T	-0.0382	-51.1748	Amapá	BR	118803
+San Rafael	T	-34.6153	-68.3324	Mendoza	AR	118009
+Sano	T	36.3167	139.5833	Tochigi prefektur	JP	117669
+Santa Maria	T	-16.0310	-48.0293	Federala distrikt	BR	116622
+San Tung Chung Hang	T	22.2787	113.9431	Islands	HK	116000
+Santana	T	-23.4903	-46.6387	São Paulo	BR	115689
+Sanxia	T	24.9345	121.3714	Taipei	TW	115185
+Santa Lucía Cotzumalguapa	T	14.3351	-91.0234	Escuintla	GT	112780
+Santo Antônio de Jesus	T	-12.9689	-39.2614	Bahia	BR	109791
+San Juan	T	-31.5373	-68.5257		AR	109123
+Santiago	T	16.6881	121.5487	Cagayandalen	PH	108414
+Santa Cruz	T	14.2814	121.4161	Calabarzon	PH	108145
+Sandy Springs	T	33.9243	-84.3785	Georgia	US	105330
+San Justo	T	-34.6811	-58.5638	Buenos Aires	AR	105274
+Santa Maria	T	34.9530	-120.4357	Kalifornien	US	105093
+San Francisco De Borja	T	-12.0891	-76.9988	Lima	PE	105076
+Santa Cruz do Capibaribe	T	-7.9575	-36.2047	Pernambuco	BR	104854
+Sangla Hill	T	31.7167	73.3833	Punjab	PK	103709
+San Mateo	T	37.5630	-122.3255	Kalifornien	US	103536
+Santa Rosa	T	-36.6162	-64.2899	La Pampa	AR	102860
+Sangju	T	36.4153	128.1606	Gyeongsangbuk-do	KR	101267
+San Angelo	T	31.4638	-100.4370	Texas	US	99893
+San Chaung	T	17.0953	96.0992	Yangonregionen	MM	99619
+Santiago de Compostela	T	42.8805	-8.5457	Galicien	ES	99536
+Santander de Quilichao	T	3.0097	-76.4850	Cauca	CO	99354
+Santa Cruz de Yojoa	T	14.9809	-87.8909	Departamento de Cortés	HN	97848
+Sānand	T	22.9923	72.3818	Gujarat	IN	95890

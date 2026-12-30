@@ -1,0 +1,77 @@
+Roeselare	T	50.9465	3.1227	Flandern	BE	56016
+Roermond	T	51.1942	5.9875	Limburg	NL	44975
+Roehampton	T	51.4517	-0.2439	England	GB	16132
+Roessleville	T	42.6951	-73.8071	New York	US	10753
+Roetgen	T	50.6500	6.2000	Nordrhein-Westfalen	DE	8177
+Le Roeulx	T	50.5037	4.1116	Vallonien	BE	7968
+Roeland Park	T	39.0375	-94.6322	Kansas	US	6827
+Roè Volciano	T	45.6120	10.4886	Lombardiet	IT	4177
+Roè	T	45.6258	10.4996	Lombardiet	IT	4058
+Roebling	T	40.1159	-74.7863	New Jersey	US	3715
+Roeulx	T	50.3000	3.3333	Hauts-de-France	FR	3502	Rœulx
+Roelofarendsveen	T	52.2033	4.6333	Sydholland	NL	2710
+Roézé-sur-Sarthe	T	47.8958	0.0666	Pays de la Loire	FR	2626
+Roeşti	T	44.9167	24.0833	Vâlcea	RO	2280
+Roebuck	T	34.8796	-81.9662	South Carolina	US	2200
+Roeschwoog	T	48.8268	8.0368	Grand Est	FR	2156
+Roeux	T	50.2953	2.9007	Hauts-de-France	FR	1403	Rœux
+Roebuck	T	-18.1713	122.5012	Western Australia	AU	1363
+Roesbrugge-Haringe	T	50.9181	2.6254	Flandern	BE	1001
+Roe Alte	T	46.1342	12.1183	Veneto	IT	990
+Roebourne	T	-20.7723	117.1465	Western Australia	AU	989
+Roelands	T	-33.2833	115.8167	Western Australia	AU	792
+Roeser	T	49.5372	6.1463	Esch-sur-Alzette	LU	708
+Roëllecourt	T	50.3681	2.3868	Hauts-de-France	FR	618
+Roeville	T	30.6769	-86.9936	Florida	US	608
+Roela	T	59.1703	26.6003	Lääne-Viru län	EE	596
+Roes	T	50.2428	7.2584	Rheinland-Pfalz	DE	574
+Lake Roesiger	T	47.9834	-121.9293	Washington	US	503
+Roestorpagölen	s	57.8121	14.4237	Svarttorp, Jönköpings kommun	SE
+Röe sjö	s	56.2407	13.7406	Vankiva, Hässleholms kommun	SE
+Röebäcken	a	56.7847	14.7218	Vederslöv, Växjö kommun	SE
+Röesjö	s	56.2333	13.7333	Skåne	SE
+Lough Roe	s	53.7122	-7.1333	Meath, Leinster	IE
+Lough Roe	s	53.8537	-8.7782	Mayo County, Connacht	IE
+River Roe	a	55.1032	-6.9665	Nordirland	GB
+River Roeburn	a	54.1000	-2.6000	England	GB
+Roebeek	a	50.8345	3.7073	Provincie Oost-Vlaanderen, Flandern	BE
+Roebekken	a	59.3899	9.0503	Midt-Telemark, Telemark fylke	NO
+Roebekken	a	59.4673	9.2946	Midt-Telemark, Telemark fylke	NO
+Roelbeek	a	50.8770	5.1117	Flandern	BE
+Roelinksbeek	a	52.3833	6.9167	Overijssel	NL
+Roelva	a	64.1080	12.7510	Snåase - Snåsa, Trøndelag fylke	NO
+Roesbaechlein	a	47.6535	7.1599	Haut-Rhin, Grand Est	FR
+Roeselare Kreek	s	51.2667	3.5500	Provincie Oost-Vlaanderen, Flandern	BE
+Roesgrovi	a	60.5880	6.4287	Voss, Vestland fylke	NO
+Roesvatnet	s	61.2356	6.2085	Høyanger, Vestland fylke	NO
+Roetjønna	s	59.5810	9.1531	Notodden, Telemark fylke	NO
+Roetjørn	s	59.3985	8.7753	Seljord, Telemark fylke	NO
+Røelva	a	62.8979	8.5568	Surnadal, Møre og Romsdal	NO
+Røelva	a	68.3873	14.4827	Vågan, Nordland fylke	NO
+Røertjern	s	59.8106	10.6783	Nesodden, Akershus fylke	NO
+Roekull	o	55.7878	13.4804	Gudmuntorp, Höörs kommun	SE
+Roekull	o	56.0136	13.9335	Träne, Kristianstads kommun	SE
+Roelyckan	o	56.2910	14.9947	Åryd, Karlshamns kommun	SE
+Roen	o	56.8393	13.0769	Enslöv, Halmstads kommun	SE
+Roen	o	56.9602	13.8272	Tannåker, Ljungby kommun	SE
+Roes	o	57.0223	18.3088	Öja, Gotland kommun	SE
+Roes	o	57.0384	18.3006	Öja, Gotland kommun	SE
+Roes	o	57.1165	18.3292	Grötlingbo, Gotland kommun	SE
+Roes	o	57.1171	18.3898	Grötlingbo, Gotland kommun	SE
+Roes	o	57.2145	18.4560	Rone, Gotland kommun	SE
+Roes	o	57.2163	18.4291	Rone, Gotland kommun	SE
+Roestorp	o	57.8108	14.4142	Lekeryd, Jönköpings kommun	SE
+Röe	o	56.0743	13.8453	Nävlinge, Hässleholms kommun	SE
+Röe	o	56.2229	13.7977	Vankiva, Hässleholms kommun	SE
+Röe	o	58.4162	11.4358	Bro, Lysekils kommun	SE
+Röen	o	61.1709	13.2592	Transtrand, Malung-Sälens kommun	SE
+Röena	o	56.2878	14.1533	Glimåkra, Östra Göinge kommun	SE
+Röena	o	56.4247	14.0042	Osby kommun	SE
+Röetorp	o	56.2537	15.1785	Bräkne-Hoby, Ronneby kommun	SE
+Röetved	o	56.1562	14.2186	Fjälkestad, Kristianstads kommun	SE
+Roe	o	56.2828	9.6491	Silkeborg Kommune, Mittjylland	DK
+Roeid	o	59.4000	8.4500	Kviteseid, Telemark fylke	NO
+Roem	o	59.4833	9.1500	Midt-Telemark, Telemark fylke	NO
+Røed	o	58.5075	8.6505	Froland, Agder fylke	NO
+Röe Sandvik	v	58.4171	11.4267	Bro, Lysekils kommun	SE
+Röeviken	v	56.8480	13.6034	Odensjö, Ljungby kommun	SE

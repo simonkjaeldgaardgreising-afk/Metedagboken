@@ -1,0 +1,578 @@
+Stockholm	T	59.3099	17.9811	Stockholms kommun	SE	1515017
+Stockvik	T	62.3392	17.3631	Sundsvalls kommun	SE	2532
+Stockaryd	T	57.3216	14.6013	Sävsjö kommun	SE	1019
+Stocka	T	61.8946	17.3274	Nordanstigs kommun	SE
+Stockamöllan	T	55.9462	13.3698	Eslövs kommun	SE
+Stöcke	T	63.7418	20.2356	Umeå kommun	SE
+Stöcksjö	T	63.7791	20.1980	Umeå kommun	SE
+Stockton	T	37.9577	-121.2908	Kalifornien	US	305658
+Stockport	T	53.4098	-2.1576	England	GB	139052
+Stockton-on-Tees	T	54.5685	-1.3187	England	GB	79957
+Stockbridge	T	33.5443	-84.2338	Georgia	US	28202
+Stockach	T	47.8511	9.0091	Baden-Württemberg	DE	16844
+Stockelsdorf	T	53.8922	10.6471	Schleswig-Holstein	DE	16562
+Stockerau	T	48.3833	16.2167	Niederösterreich	AT	16539
+Stocksbridge	T	53.4825	-1.5937	England	GB	13069
+Stöcken	T	52.4110	9.6590	Niedersachsen	DE	12861
+Stöckheim	T	52.2105	10.5222	Niedersachsen	DE	8460
+Stockstadt am Main	T	49.9701	9.0715	Bayern	DE	7663
+Stockton Heath	T	53.3708	-2.5741	England	GB	6396
+Stockstadt am Rhein	T	49.8094	8.4728	Hessen	DE	5741
+Stochov	T	50.1463	13.9634	Mellersta Böhmen	CZ	5538
+Stockum	T	51.4700	7.3683	Nordrhein-Westfalen	DE	5430
+Stockheim	T	50.3064	11.2817	Bayern	DE	5286
+Stockton	T	-32.9091	151.7836	New South Wales	AU	4191
+Stock Island	T	24.5671	-81.7384	Florida	US	3919
+Stoczek Łukowski	T	51.9614	21.9714	Lublins vojvodskap	PL	2718
+Stocksfield	T	54.9403	-1.9040	England	GB	2616
+Stockbridge	T	42.2876	-73.3204	Massachusetts	US	2316
+Stockton	T	37.6989	-93.7960	Missouri	US	1859
+Stockton	T	42.3497	-90.0068	Illinois	US	1792
+Stock	T	51.6635	0.4426	England	GB	1579
+Stockdale	T	29.2369	-97.9600	Texas	US	1564
+Stockton Springs	T	44.4895	-68.8570	Maine	US	1540
+Stöckse	T	52.6407	9.3403	Niedersachsen	DE	1400
+Stockton	T	52.2718	-1.3605	England	GB	1347
+Stockton	T	39.4381	-99.2651	Kansas	US	1322
+Stockbridge	T	42.4511	-84.1805	Michigan	US	1232
+Stockheim	T	50.4596	10.2730	Bayern	DE	1142
+Stockertown	T	40.7540	-75.2621	Pennsylvania	US	916
+Stoczek	T	52.5433	21.9001	Masoviens vojvodskap	PL	890
+Stockton on the Forest	T	53.9964	-1.0018	England	GB	875
+Stock Yards	T	49.8783	-97.0846	Manitoba	CA	810
+Stockleigh	T	-27.7667	153.0667	Queensland	AU	775
+Stockbridge	T	51.1140	-1.4884	England	GB	757
+Stockum-Püschen	T	50.6047	7.9036	Rheinland-Pfalz	DE	722
+Stockton	T	44.0275	-91.7699	Minnesota	US	721
+Stockton	T	40.4527	-112.3608	Utah	US	642
+Stockbridge	T	44.0717	-88.2990	Wisconsin	US	632
+Stöckelsberg	T	49.3844	11.4376	Bayern	DE	560
+Stockwell	T	40.2861	-86.7708	Indiana	US	545
+Stockton	T	40.4079	-74.9782	New Jersey	US	524
+Stockdale	T	40.0834	-79.8481	Pennsylvania	US	505
+Stockhausen-Illfurth	T	50.6467	7.9875	Rheinland-Pfalz	DE	486
+Stocksee	T	54.0899	10.3417	Schleswig-Holstein	DE	462
+Stockenboi	T	46.7238	13.4921	Kärnten	AT	222
+Stockem	T	49.9333	6.3833	Rheinland-Pfalz	DE	76
+Stockville	T	40.5328	-100.3835	Nebraska	US	24
+Stockton	T	51.1453	-2.0319	England	GB
+Inre Stockviken	s	56.9915	18.3209	Öja, Gotland kommun	SE
+Lill-Stockmyrtjärnen	s	63.6429	15.8305	Ramsele, Sollefteå kommun	SE
+Lilla Stockabäcksgölen	s	57.7226	14.9602	Eksjö kommun	SE
+Lilla Stockatjärnen	s	57.3949	12.8236	Öxabäck, Marks kommun	SE
+Lilla Stockelidvattnet	s	58.2189	12.0605	Hjärtum, Lilla Edets kommun	SE
+Lilla Stocksjön	s	58.0676	15.0897	Blåvik, Boxholms kommun	SE
+Mellersta Stocketjärnen	s	58.6493	12.1192	Högsäter, Färgelanda kommun	SE
+Nedre Stocketjärnen	s	58.6467	12.1195	Högsäter, Färgelanda kommun	SE
+Norra Stockbergstjärnen	s	63.8974	18.1047	Anundsjö, Örnsköldsviks kommun	SE
+Stockabäcken	a	56.7496	12.6877	Harplinge, Halmstads kommun	SE
+Stockabäcken	a	57.2489	12.9029	Älvsered, Falkenbergs kommun	SE
+Stockabäcken	a	57.6283	12.5158	Björketorp, Härryda kommun	SE
+Stockabäcken	a	57.7272	14.9511	Eksjö kommun	SE
+Stockadammen	s	55.6150	14.1556	Sankt Olof, Simrishamns kommun	SE
+Stockagylet	s	56.3379	14.4007	Örkened, Osby kommun	SE
+Stockagölen	s	56.4432	15.4749	Tving, Karlskrona kommun	SE
+Stockagölen	s	57.2875	13.3358	Bosebo, Gislaveds kommun	SE
+Stockakärr	s	57.5343	12.1924	Tölö, Kungsbacka kommun	SE
+Stockamadgölen	s	56.8832	13.3021	Femsjö, Hylte kommun	SE
+Stockanebäcken	a	58.6891	12.2487	Ör, Melleruds kommun	SE
+Stockarydsgölen	s	57.3082	14.5968	Stockaryd, Sävsjö kommun	SE
+Stockasjön	s	57.3427	13.3522	Sjötofta, Tranemo kommun	SE
+Stockasjön	s	57.6353	12.5313	Björketorp, Härryda kommun	SE
+Stockasjön	s	57.6707	12.9475	Borås kommun	SE
+Stockasjön	s	57.7295	12.6774	Bollebygd, Bollebygds kommun	SE
+Stockaströmmen	a	57.6458	12.8764	Kinnarumma, Borås kommun	SE
+Stockatjärnen	s	57.5876	12.3147	Sätila, Marks kommun	SE
+Stockaälven	a	59.1148	12.4910	Edsleskog, Åmåls kommun	SE
+Stockaån	a	57.4991	11.9937	Släp, Kungsbacka kommun	SE
+Stockbergbäcken	a	65.3281	19.9012	Jörn, Skellefteå kommun	SE
+Stockbergflotjärnen	s	63.8067	15.9521	Fjällsjö, Strömsunds kommun	SE
+Stockbergstjärnen	s	63.6120	16.1302	Ramsele, Sollefteå kommun	SE
+Stockbergtjärnen	s	63.7882	15.9641	Ström, Strömsunds kommun	SE
+Stockbro källa	a	61.0169	13.2446	Lima, Malung-Sälens kommun	SE
+Stockbrofallet	a	56.9419	12.8652	Asige, Falkenbergs kommun	SE
+Stockbysjön	s	59.3540	18.1762	Lidingö kommun	SE
+Stockbysjön	s	60.2000	18.3167	Uppsala	SE
+Stockbäcken	a	57.9100	15.6665	Horn, Kinda kommun	SE
+Stockbäcken	a	60.2858	14.2911	Nås, Vansbro kommun	SE
+Stockbäcken	a	60.9833	13.3558	Lima, Malung-Sälens kommun	SE
+Stockbäcken	a	61.0533	13.4216	Transtrand, Malung-Sälens kommun	SE
+Stockbäcken	a	61.9130	12.4224	Idre, Älvdalens kommun	SE
+Stockbäcken	a	62.4691	16.2356	Torp, Ånge kommun	SE
+Stockbäcken	a	62.8771	14.0893	Myssjö, Bergs kommun	SE
+Stockbäcken	a	63.0698	15.9359	Håsjö, Bräcke kommun	SE
+Stockbäcken	a	63.3493	13.1931	Åre kommun	SE
+Stockbäcken	a	63.5147	13.0216	Kall, Åre kommun	SE
+Stockbäcken	a	63.6539	19.5842	Nordmaling, Nordmalings kommun	SE
+Stockbäcken	a	63.7332	19.2590	Nordmaling, Nordmalings kommun	SE
+Stockbäcken	a	63.9352	14.3870	Hotagen, Krokoms kommun	SE
+Stockbäcken	a	65.3460	21.1121	Piteå kommun	SE
+Stockbäcken	a	65.4314	18.0994	Sorsele kommun	SE
+Stockbäcken	a	65.5337	21.5834	Norrfjärden, Piteå kommun	SE
+Stockbäcken	a	65.8534	21.5734	Överluleå, Bodens kommun	SE
+Stockbäcken	a	65.9860	22.2008	Råneå, Luleå kommun	SE
+Stockbäcken	a	66.0318	16.6544	Sorsele kommun	SE
+Stockbäcktjärnen	s	63.0700	15.9628	Ragunda kommun	SE
+Stockbäcktjärnen	s	63.7071	19.2283	Nordmaling, Nordmalings kommun	SE
+Stockdrågtjärnen	s	59.5789	13.1211	Frykerud, Kils kommun	SE
+Stockebosjön	s	58.2460	12.0644	Forshälla, Uddevalla kommun	SE
+Stockebrogöl	s	57.4442	15.7697	Målilla, Hultsfreds kommun	SE
+Stockebrosjöarna	s	57.0938	12.6998	Okome, Falkenbergs kommun	SE
+Stockebrotjärnen	s	58.6786	11.7153	Krokstad, Munkedals kommun	SE
+Stockebäcken	a	57.1734	16.3188	Fliseryd, Mönsterås kommun	SE
+Stockedalstjärnet	s	58.9868	12.1581	Ärtemark, Bengtsfors kommun	SE
+Stockegöl	s	57.0408	15.9742	Kråksmåla, Nybro kommun	SE
+Stockegöl	s	57.1017	15.9803	Högsby kommun	SE
+Stockegöl	s	57.1515	15.2537	Nottebäck, Uppvidinge kommun	SE
+Stockelidtjärnet	s	58.8462	12.3011	Dalskog, Melleruds kommun	SE
+Stocken	s	57.7211	12.3852	Härryda kommun	SE
+Stocken	s	61.2560	15.3601	Ore, Rättviks kommun	SE
+Stockerydsjön	s	57.6983	15.0331	Eksjö kommun	SE
+Stocketjärnen	s	58.7301	12.2216	Dalskog, Melleruds kommun	SE
+Stocketjärnen	s	59.0595	11.7562	Nössemark, Dals-Ed kommun	SE
+Stocketjärnen	s	59.1510	11.9143	Nössemark, Dals-Ed kommun	SE
+Stocketjärnen	s	59.3971	11.9124	Västra Fågelvik, Årjängs kommun	SE
+Stocketjärnen	s	59.4889	11.7525	Töcksmark, Årjängs kommun	SE
+Stocketjärnet	s	59.0129	11.9532	Håbol, Dals-Ed kommun	SE
+Stocketjärnet	s	59.0882	12.5601	Edsleskog, Åmåls kommun	SE
+Stockfjärden	s	59.0874	16.5555	Mellösa, Flens kommun	SE
+Stockflobäcken	a	63.0889	15.3992	Sundsjö, Bräcke kommun	SE
+Stockforsälven	a	65.8147	20.9108	Älvsby, Älvsbyns kommun	SE
+Stockforsälven	a	65.8631	20.9079	Överluleå, Bodens kommun	SE
+Stockforsälven	s	65.9197	20.6785	Älvsby, Älvsbyns kommun	SE
+Stockgravbäcken	a	61.8265	14.3668	Lillhärdal, Härjedalens kommun	SE
+Stockgropsån	a	60.3713	15.0398	Grangärde, Ludvika kommun	SE
+Stockgölen	s	58.1224	16.5027	Tryserum, Valdemarsviks kommun	SE
+Stockgölen	s	58.7019	16.0395	Simonstorp, Norrköpings kommun	SE
+Stockgölen	s	58.7609	16.1061	Simonstorp, Norrköpings kommun	SE
+Stockholmslok	s	61.2773	13.8735	Älvdalen, Älvdalens kommun	SE
+Stockholmstjärnen	s	61.1431	14.8954	Orsa kommun	SE
+Stockholmstjärnen	s	62.6441	15.8550	Borgsjö, Ånge kommun	SE
+Stockholmstjärnen	s	62.9328	17.4861	Ytterlännäs, Kramfors kommun	SE
+Stockholmstorpesjön	s	58.5138	16.8213	Jonsberg, Norrköpings kommun	SE
+Stockhultsdyveln	s	58.8815	12.0935	Ödskölt, Bengtsfors kommun	SE
+Stockhällbäcken	a	63.7057	16.4851	Fjällsjö, Strömsunds kommun	SE
+Stockkälltjärnen	s	62.1356	14.7215	Älvros, Härjedalens kommun	SE
+Stockmorbäcken	a	59.6428	15.9049	Odensvi, Köpings kommun	SE
+Stockmyrbäcken	a	64.0008	15.2157	Ström, Strömsunds kommun	SE
+Stockmyrbäcken	a	64.5782	16.2963	Vilhelmina kommun	SE
+Stockmyrbäcken	a	64.6808	15.8626	Dorotea kommun	SE
+Stockmyrströmmen	a	63.7253	15.1387	Gåxsjö, Strömsunds kommun	SE
+Stockmyrtjärnen	s	63.0084	14.7715	Lockne, Östersunds kommun	SE
+Stockodockotjärnen	s	64.8816	18.9213	Lycksele kommun	SE
+Stockoln	s	61.2500	15.3500	Dalarna	SE
+Stockrudån	a	59.9314	18.7613	Söderby-Karl, Norrtälje kommun	SE
+Stockråbäcken	a	63.4471	16.3326	Ramsele, Sollefteå kommun	SE
+Stockrösten	a	61.8630	13.0110	Särna, Älvdalens kommun	SE
+Stocksboån	a	61.7742	15.8269	Färila, Ljusdals kommun	SE
+Stocksgöl	s	57.3290	15.0342	Myresjö, Vetlanda kommun	SE
+Stocksjöbäcken	a	63.7209	19.2266	Nordmaling, Nordmalings kommun	SE
+Stocksjögölen	s	58.7163	16.0532	Simonstorp, Norrköpings kommun	SE
+Stocksjön	s	58.7060	16.0253	Norrköping, Norrköpings kommun	SE
+Stocksjön	s	60.3745	18.2029	Forsmark, Östhammars kommun	SE
+Stocksjön	s	63.1144	18.4844	Nätra, Örnsköldsviks kommun	SE
+Stocksjön	s	63.7177	19.2196	Nordmaling, Nordmalings kommun	SE
+Stockströmmen	a	61.2385	15.3764	Ore, Rättviks kommun	SE
+Stocktjärn	s	60.1833	15.7000	Dalarna	SE
+Stocktjärnarna	s	64.3378	20.0479	Sävar, Umeå kommun	SE
+Stocktjärnbäcken	a	63.1073	17.9769	Styrnäs, Kramfors kommun	SE
+Stocktjärnbäcken	a	65.4285	18.0571	Sorsele kommun	SE
+Stocktjärnen	s	60.0978	15.6722	Söderbärke, Smedjebackens kommun	SE
+Stocktjärnen	s	60.2243	13.1663	Ekshärad, Hagfors kommun	SE
+Stocktjärnen	s	60.6466	14.4513	Leksand, Leksands kommun	SE
+Stocktjärnen	s	62.9252	14.7292	Näs, Östersunds kommun	SE
+Stocktjärnen	s	63.0979	17.9871	Styrnäs, Kramfors kommun	SE
+Stocktjärnen	s	64.6701	17.4407	Vilhelmina kommun	SE
+Stocktjärnen	s	65.4066	19.4590	Arvidsjaur, Arvidsjaurs kommun	SE
+Stocktjärnen	s	65.4202	18.0723	Sorsele kommun	SE
+Stocktjärnen	s	65.7728	16.9088	Sorsele kommun	SE
+Stocktjärnen	s	66.2160	21.7133	Råneå, Bodens kommun	SE
+Stockträsket	s	64.3791	19.7425	Degerfors, Vindelns kommun	SE
+Stockträsket	s	65.4389	18.0354	Sorsele kommun	SE
+Stocktärnen	s	58.7606	14.6870	Askersund, Askersunds kommun	SE
+Stockvattnet	s	63.6872	15.7771	Ström, Strömsunds kommun	SE
+Stockviken	s	59.5169	12.4339	Glava, Arvika kommun	SE
+Stockvikstjärnen	s	61.2054	16.9643	Söderala, Söderhamns kommun	SE
+Stockängestjärnen	s	61.8338	15.7949	Färila, Ljusdals kommun	SE
+Stockåkersbäcken	a	61.7458	17.0551	Hälsingtuna, Hudiksvalls kommun	SE
+Stockån	a	57.0675	12.7191	Okome, Falkenbergs kommun	SE
+Stockån	a	57.4732	12.0253	Vallda, Kungsbacka kommun	SE
+Stockån	a	62.4646	14.0054	Vemdalen, Härjedalens kommun	SE
+Stockån	a	62.6040	13.3978	Hede, Härjedalens kommun	SE
+Stockån	a	63.7034	14.4467	Föllinge, Krokoms kommun	SE
+Stockåsbäcken	a	62.5679	16.4989	Torp, Ånge kommun	SE
+Stockåstjärnen	s	61.2733	15.3492	Ore, Rättviks kommun	SE
+Stockåtjärnarna	s	62.6430	13.3865	Storsjö, Bergs kommun	SE
+Stockörsfjärden	s	63.7353	20.8909	Holmön, Umeå kommun	SE
+Stora Stockabäcksgölen	s	57.7262	14.9562	Eksjö kommun	SE
+Stora Stockatjärnen	s	57.3916	12.8169	Öxabäck, Marks kommun	SE
+Stora Stockelidvattnet	s	58.2179	12.0632	Hjärtum, Lilla Edets kommun	SE
+Stora Stocksjön	s	58.0714	15.0898	Blåvik, Boxholms kommun	SE
+Stöcksjön	s	63.7647	20.1953	Umeå kommun	SE
+Södra Stockbergstjärnen	s	63.8917	18.1218	Anundsjö, Örnsköldsviks kommun	SE
+Västra Stocktjärnet	s	60.0716	12.5666	Bogen, Arvika kommun	SE
+Yttre Stockviken	s	56.9895	18.3889	Hamra, Gotland kommun	SE
+Östra Stocktjärnet	s	60.0726	12.5760	Bogen, Arvika kommun	SE
+Övre Stocketjärnen	s	58.6510	12.1210	Högsäter, Färgelanda kommun	SE
+Jezioro Stoczek	s	53.4091	17.8910	Kujawy-Pomorze	PL
+Stockacher Aach	a	47.8187	9.0092	Baden-Württemberg	DE
+Stockbach	a	51.6256	11.4854	Sachsen-Anhalt	DE
+Stockenweiler Weiher	s	47.6167	9.7833	Bayern	DE
+Stockerauer Arm	a	48.3500	16.2833	Niederösterreich	AT
+Stockerbach	a	48.4686	8.4770	Baden-Württemberg	DE
+Stockerbächel	a	47.9987	12.2489	Bayern	DE
+Stockgrundsfladan	s	62.8057	21.1498	Österbotten	FI
+Stockigsbach	a	50.0000	10.5667	Bayern	DE
+Stocksee	s	54.0869	10.3501	Schleswig-Holstein	DE
+Stockseewli	s	46.6002	8.3247	Interlaken-Oberhasli District, Bern	CH
+Stocksundsbäcken	a	63.1121	21.6173	Vaasa, Österbotten	FI
+Stockteich	s	51.7333	13.5833	Brandenburg	DE
+Stockumer Bach	a	51.3834	8.0678	Nordrhein-Westfalen	DE
+Stockumer Bach	a	51.6815	8.0641	Nordrhein-Westfalen	DE
+Stockweiher	s	47.8236	9.8331	Baden-Württemberg	DE
+Stockweiher	s	49.3067	11.2671	Bayern	DE
+Stöckenteich	s	50.3205	10.7729	Bayern	DE
+Stöcker	a	52.3471	13.1241	Brandenburg	DE
+Stöcketeich	s	51.3093	9.1315	Hessen	DE
+Stöckiggraben	a	50.0167	10.1333	Bayern	DE
+Stöckigtbach	a	49.9301	10.8947	Bayern	DE
+Stöcklbach	a	48.5122	13.7725	Oberösterreich	AT
+Stöckweiher	s	47.3275	8.8697	Bezirk Hinwil, Zürich	CH
+Étang du Stock	s	48.7527	6.9299	Moselle, Grand Est	FR
+Lilla Stockabäcken	o	58.0593	13.8216	Kymbo, Tidaholms kommun	SE
+Lilla Stockared	o	57.8923	13.0677	Borgstena, Borås kommun	SE
+Lilla Stockaryd	o	56.8080	14.2291	Ryssby, Ljungby kommun	SE
+Lilla Stockby	o	59.3362	17.7004	Sånga, Ekerö kommun	SE
+Lilla Stockbäcken	o	58.8214	17.0084	Helgona, Nyköpings kommun	SE
+Lilla Stockevik	o	58.4529	12.5899	Vänersnäs, Vänersborgs kommun	SE
+Lilla Stockholmsgården	o	55.4622	13.1506	Stora Slågarp, Trelleborgs kommun	SE
+Lilla Stockholmstorp	o	59.3024	16.1033	Västermo, Eskilstuna kommun	SE
+Lilla Stockhult	o	56.4661	14.0850	Loshult, Osby kommun	SE
+Lilla Stockhult	o	56.6477	13.9902	Pjätteryd, Älmhults kommun	SE
+Lilla Stockängen	o	58.6815	15.0736	Västra Ny, Motala kommun	SE
+Norra Stockviken	o	59.4721	14.2567	Bjurtjärn, Storfors kommun	SE
+Nya Stockholm	o	58.6783	14.3771	Undenäs, Karlsborgs kommun	SE
+Nya Stocksgården	o	58.2765	14.0400	Fridene, Hjo kommun	SE
+Stocka	o	61.4088	15.7698	Ovanåker, Ovanåkers kommun	SE
+Stockabacka	o	56.7924	12.6616	Steninge, Halmstads kommun	SE
+Stockabo	o	57.8069	13.0507	Gingri, Borås kommun	SE
+Stockabo	o	57.9950	12.8683	Kvinnestad, Vårgårda kommun	SE
+Stockaboden	o	55.8313	14.2199	Åhus, Kristianstads kommun	SE
+Stockaby	o	61.9357	17.2416	Harmånger, Nordanstigs kommun	SE
+Stockabäck	o	56.5571	15.4065	Långasjö, Emmaboda kommun	SE
+Stockabäck	o	57.0486	15.8542	Kråksmåla, Nybro kommun	SE
+Stockabäck	o	57.5480	12.7565	Fritsla, Marks kommun	SE
+Stockabäck	o	57.6275	12.5027	Björketorp, Härryda kommun	SE
+Stockabäck	o	57.9453	14.8350	Linderås, Tranås kommun	SE
+Stockagärde	o	57.7125	12.4782	Björketorp, Härryda kommun	SE
+Stockagården	o	57.2698	14.9303	Bäckaby, Vetlanda kommun	SE
+Stockagården	o	58.5064	13.3323	Källby, Götene kommun	SE
+Stockaholm	o	57.2612	13.4317	Villstad, Gislaveds kommun	SE
+Stockahult	o	57.8032	13.3209	Södra Ving, Ulricehamns kommun	SE
+Stockahus	o	56.0678	12.7939	Kropp, Helsingborg kommun	SE
+Stockakulle	o	56.5632	14.0176	Göteryd, Älmhults kommun	SE
+Stockalid	o	57.3647	12.1412	Ölmevalla, Kungsbacka kommun	SE
+Stockamad	o	57.4680	11.9663	Vallda, Kungsbacka kommun	SE
+Stockamöllan	o	55.9415	13.3181	Billinge, Eslövs kommun	SE
+Stockanäs	o	56.6034	14.1629	Stenbrohult, Älmhults kommun	SE
+Stockanäs	o	57.1288	13.4853	Reftele, Gislaveds kommun	SE
+Stockared	o	57.3950	12.2919	Gällinge, Kungsbacka kommun	SE
+Stockared	o	57.8749	13.8026	Bjurbäck, Mullsjö kommun	SE
+Stockared	o	57.8903	13.0700	Borgstena, Borås kommun	SE
+Stockared	o	57.9046	13.6463	Kölingared, Ulricehamns kommun	SE
+Stockaremåla	o	57.2118	15.3532	Åseda, Uppvidinge kommun	SE
+Stockarshult	o	57.0584	14.2100	Voxtorp, Värnamo kommun	SE
+Stockaryd	o	56.0647	13.2891	Riseberga, Klippans kommun	SE
+Stockaryd	o	57.3187	14.5510	Hjälmseryd, Sävsjö kommun	SE
+Stockatorget	o	58.5099	13.6741	Berg, Skövde kommun	SE
+Stockatorp	o	56.1302	14.1197	Kviinge, Östra Göinge kommun	SE
+Stockatorp	o	57.2613	15.1294	Korsberga, Vetlanda kommun	SE
+Stockatorp	o	57.9484	12.7273	Horla, Vårgårda kommun	SE
+Stockavallen	o	61.4986	15.7009	Ovanåker, Ovanåkers kommun	SE
+Stockaås	o	57.7322	12.6769	Bollebygd, Bollebygds kommun	SE
+Stockbacken	o	59.3941	18.4815	Värmdö kommun	SE
+Stockbacken	o	59.8661	15.0870	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stockberg	o	65.7610	20.9693	Älvsby, Älvsbyns kommun	SE
+Stockberga	o	59.3942	14.4823	Karlskoga kommun	SE
+Stockberget	o	63.0749	15.9487	Ragunda kommun	SE
+Stockbergsbodarna	o	63.0713	15.9272	Håsjö, Bräcke kommun	SE
+Stockbergsbodarna	o	63.6610	17.1215	Junsele, Sollefteå kommun	SE
+Stockboden	o	58.3083	12.8319	Sparlösa, Vara kommun	SE
+Stockby	o	59.3297	17.6873	Sånga, Ekerö kommun	SE
+Stockby	o	59.3513	18.1838	Lidingö kommun	SE
+Stockby	o	59.3855	18.0532	Stocksund, Danderyds kommun	SE
+Stockby	o	59.6117	18.4446	Riala, Norrtälje kommun	SE
+Stockby	o	60.2037	18.3338	Harg, Östhammars kommun	SE
+Stockby strand	o	59.3231	17.6900	Sånga, Ekerö kommun	SE
+Stockbyn	o	59.6335	16.7840	Kungsåra, Västerås kommun	SE
+Stockbäck	o	59.8804	17.2536	Åland, Uppsala kommun	SE
+Stockbäcken	o	58.9433	16.5264	Lerbo, Katrineholms kommun	SE
+Stockbäcken	o	58.9625	16.7611	Årdala, Flens kommun	SE
+Stockbäcken	o	59.0955	15.7728	Västra Vingåker, Vingåkers kommun	SE
+Stockbäcken	o	59.1182	15.5632	Asker, Örebro kommun	SE
+Stockbäcken	o	59.1402	15.9562	Österåker, Vingåkers kommun	SE
+Stockbäcken	o	59.8776	16.8396	Västerlövsta, Heby kommun	SE
+Stockbäcken	o	65.3446	21.1238	Piteå kommun	SE
+Stockbäckshult	o	57.4185	16.4272	Misterhult, Oskarshamns kommun	SE
+Stockbäcksäng	o	59.1190	15.5677	Asker, Örebro kommun	SE
+Stockdrågen	o	59.5754	13.1262	Frykerud, Kils kommun	SE
+Stocke	o	56.9927	14.8779	Gårdsby, Växjö kommun	SE
+Stocke	o	63.1851	14.5118	Frösö, Östersunds kommun	SE
+Stocke	o	63.5369	13.8670	Offerdal, Krokoms kommun	SE
+Stockebacken	o	58.0273	13.3532	Jäla, Falköpings kommun	SE
+Stockebo	o	58.4592	11.4296	Tossene, Sotenäs kommun	SE
+Stockebo	o	59.5990	18.6180	Länna, Norrtälje kommun	SE
+Stockeboda	o	55.6200	14.2136	Rörum, Simrishamns kommun	SE
+Stockebro	o	55.5385	13.2288	Skabersjö, Svedala kommun	SE
+Stockebro	o	58.5311	11.5482	Svarteborg, Munkedals kommun	SE
+Stockebro	o	58.8760	12.3135	Tisselskog, Bengtsfors kommun	SE
+Stockebromåla	o	56.2229	15.7916	Ramdala, Karlskrona kommun	SE
+Stockebroås	o	57.9783	11.6048	Stenkyrka, Tjörns kommun	SE
+Stockeby	o	58.3391	15.2963	Östra Tollstad, Mjölby kommun	SE
+Stockeby	o	58.4600	16.4066	Skönberga, Söderköpings kommun	SE
+Stockebäck	o	58.1194	16.5668	Tryserum, Valdemarsviks kommun	SE
+Stockebäck	o	58.1517	16.5024	Tryserum, Valdemarsviks kommun	SE
+Stockebäck	o	58.4830	13.4673	Skälvum, Götene kommun	SE
+Stockebäcken	o	58.2685	12.5375	Norra Björke, Trollhättan kommun	SE
+Stocked	o	63.1599	17.5995	Överlännäs, Sollefteå kommun	SE
+Stockedalen	o	58.0064	11.8902	Jörlanda, Stenungsunds kommun	SE
+Stockedalen	o	58.0514	12.4136	Hålanda, Ale kommun	SE
+Stockedalen	o	59.0883	12.2647	Laxarby, Bengtsfors kommun	SE
+Stockehult	o	57.3300	16.4231	Döderhult, Oskarshamns kommun	SE
+Stockehuset	o	58.5151	11.5969	Svarteborg, Munkedals kommun	SE
+Stockekulla	o	57.3119	12.1882	Stråvalla, Varbergs kommun	SE
+Stockekvarn	o	56.9946	14.8600	Söraby, Växjö kommun	SE
+Stockelanda	o	58.6502	11.9940	Högsäter, Färgelanda kommun	SE
+Stockeledet	o	58.3626	11.3969	Bro, Lysekils kommun	SE
+Stockeledet	o	58.6792	11.2759	Tanum, Tanums kommun	SE
+Stockelycke	o	58.9718	11.3255	Skee, Strömstads kommun	SE
+Stocken	o	57.0515	12.7020	Okome, Falkenbergs kommun	SE
+Stocken	o	57.3161	12.2060	Stråvalla, Varbergs kommun	SE
+Stocken	o	57.3511	14.5914	Norra Ljunga, Sävsjö kommun	SE
+Stocken	o	57.5008	11.9845	Släp, Kungsbacka kommun	SE
+Stocken	o	57.5078	13.1421	Ullasjö, Svenljunga kommun	SE
+Stocken	o	57.6268	13.5506	Dalstorp, Tranemo kommun	SE
+Stocken	o	58.0077	12.7354	Siene, Vårgårda kommun	SE
+Stocken	o	58.1522	11.4164	Morlanda, Orust kommun	SE
+Stocken	o	58.5008	13.5618	Vättlösa, Götene kommun	SE
+Stocken	o	58.8652	11.9266	Dals-Ed kommun	SE
+Stocken	o	59.2380	16.9794	Länna, Strängnäs kommun	SE
+Stockens kvarn	o	58.3557	13.1971	Saleby, Lidköpings kommun	SE
+Stockenäs	o	58.6320	12.6629	Grinstad, Melleruds kommun	SE
+Stockerhult	o	58.4242	14.0449	Sventorp, Skövde kommun	SE
+Stockerhult	o	58.5124	14.0790	Götlunda, Skövde kommun	SE
+Stockerud	o	59.3715	13.1274	Grums kommun	SE
+Stockerum	o	58.4573	16.6856	Rönö, Norrköpings kommun	SE
+Stockeryd	o	57.7031	15.0329	Eksjö kommun	SE
+Stockeryd	o	57.8185	14.5343	Järsnäs, Jönköpings kommun	SE
+Stockeryd	o	57.8269	13.9000	Bottnaryd, Jönköpings kommun	SE
+Stocketitt	o	63.1863	14.5043	Frösö, Östersunds kommun	SE
+Stockevik	o	57.9606	11.5272	Klädesholmen, Tjörns kommun	SE
+Stockevik	o	57.9641	11.5531	Stenkyrka, Tjörns kommun	SE
+Stockevik	o	58.2369	11.4150	Skaftö, Lysekils kommun	SE
+Stockeviken	o	59.1484	12.6659	Mo, Åmåls kommun	SE
+Stockfallet	o	59.4132	13.5370	Karlstad, Karlstads kommun	SE
+Stockfors	o	65.7618	20.9432	Älvsby, Älvsbyns kommun	SE
+Stockforsen	o	57.2758	14.9420	Bäckaby, Vetlanda kommun	SE
+Stockforsen	o	59.4434	14.5200	Karlskoga kommun	SE
+Stockforsen	o	59.7950	14.1071	Färnebo, Filipstads kommun	SE
+Stockforsen	o	59.8993	15.4765	Malingsbo, Smedjebackens kommun	SE
+Stockforstorp	o	59.4429	14.5232	Karlskoga kommun	SE
+Stockgropen	o	60.3824	15.0716	Gagnef, Gagnefs kommun	SE
+Stockhagen	o	57.4062	16.2491	Kristdala, Oskarshamns kommun	SE
+Stockhagen	o	58.4454	16.2351	Drothem, Söderköpings kommun	SE
+Stockhaget	o	59.0413	14.1614	Södra Råda, Gullspångs kommun	SE
+Stockhed	o	61.5517	16.2690	Arbrå, Bollnäs kommun	SE
+Stockhem	o	58.1792	12.7024	Essunga kommun	SE
+Stockhemmet	o	58.2919	15.1951	Mjölby kommun	SE
+Stockholm	o	56.1420	13.4157	Perstorp, Perstorps kommun	SE
+Stockholm	o	56.3543	15.1712	Backaryd, Ronneby kommun	SE
+Stockholm	o	56.3938	14.9559	Öljehult, Ronneby kommun	SE
+Stockholm	o	56.4259	14.2926	Örkened, Osby kommun	SE
+Stockholm	o	56.7713	14.0150	Södra Ljunga, Ljungby kommun	SE
+Stockholm	o	57.0670	13.8417	Dannäs, Värnamo kommun	SE
+Stockholm	o	57.3314	13.5608	Båraryd, Gislaveds kommun	SE
+Stockholm	o	57.9312	16.1936	Odensvi, Västerviks kommun	SE
+Stockholm	o	58.0786	15.3009	Malexander, Boxholms kommun	SE
+Stockholm	o	58.4266	11.5352	Brastad, Lysekils kommun	SE
+Stockholm	o	58.5129	12.2149	Frändefors, Vänersborgs kommun	SE
+Stockholm	o	58.6010	12.3190	Brålanda, Vänersborgs kommun	SE
+Stockholm	o	58.6788	13.8855	Ullervad, Mariestads kommun	SE
+Stockholm	o	58.8648	15.3794	Bo, Hallsbergs kommun	SE
+Stockholm	o	59.3353	14.0276	Ölme, Kristinehamns kommun	SE
+Stockholm	o	59.4688	14.9113	Viker, Nora kommun	SE
+Stockholm	o	59.6842	11.9860	Järnskog, Eda kommun	SE
+Stockholm	o	59.8813	15.6015	Skinnskatteberg, Skinnskattebergs kommun	SE
+Stockholm	o	60.5627	14.6375	Floda, Leksands kommun	SE
+Stockholm	o	60.9235	16.5964	Ockelbo kommun	SE
+Stockholm	o	61.2783	13.8882	Älvdalen, Älvdalens kommun	SE
+Stockholm	o	61.8870	13.7547	Lillhärdal, Härjedalens kommun	SE
+Stockholm	o	62.0627	15.7841	Ramsjö, Ljusdals kommun	SE
+Stockholm	o	62.7098	16.7758	Liden, Sundsvalls kommun	SE
+Stockholm	o	63.8013	14.7639	Laxsjö, Krokoms kommun	SE
+Stockholmen	o	56.4872	15.9473	Torsås kommun	SE
+Stockholmsbacken	o	57.9192	12.7942	Nårunga, Vårgårda kommun	SE
+Stockholmsboden	o	55.7896	14.2029	Maglehem, Kristianstads kommun	SE
+Stockholmsbråten	o	58.5548	13.6332	Holmestad, Götene kommun	SE
+Stockholmsdammen	o	60.9673	15.7937	Enviken, Falu kommun	SE
+Stockholmsgården	o	55.3979	14.0918	Valleberga, Ystads kommun	SE
+Stockholmsgården	o	55.4669	13.1563	Stora Slågarp, Trelleborgs kommun	SE
+Stockholmsgården	o	56.1375	13.4157	Perstorp, Perstorps kommun	SE
+Stockholmshemmet	o	57.8983	14.9162	Marbäck, Aneby kommun	SE
+Stockholmskojan	o	60.5883	14.1338	Järna, Vansbro kommun	SE
+Stockholmskojan	o	62.3985	14.9079	Haverö, Ånge kommun	SE
+Stockholmsnäs	o	56.3432	15.1864	Backaryd, Ronneby kommun	SE
+Stockholmsstugan	o	57.9080	15.2619	Asby, Ydre kommun	SE
+Stockholmsstugan	o	59.4028	15.4566	Ödeby, Örebro kommun	SE
+Stockholmstorp	o	56.6960	12.9925	Snöstorp, Halmstads kommun	SE
+Stockholmstorp	o	58.5165	16.8203	Jonsberg, Norrköpings kommun	SE
+Stockholmstorp	o	58.7834	16.8442	Stigtomta, Nyköpings kommun	SE
+Stockholmstorp	o	58.8658	16.8973	Råby-Rönö, Nyköpings kommun	SE
+Stockholmstorp	o	59.1653	15.9944	Julita, Katrineholms kommun	SE
+Stockholmstorp	o	59.2711	16.3334	Gillberga, Eskilstuna kommun	SE
+Stockholmstorp	o	59.3010	16.0994	Västermo, Eskilstuna kommun	SE
+Stockholmsåsen	o	59.9919	14.1393	Rämmen, Filipstads kommun	SE
+Stockhorvan	o	57.1429	15.9741	Högsby kommun	SE
+Stockhorvan	o	57.4509	15.7778	Målilla, Hultsfreds kommun	SE
+Stockhult	o	56.5486	13.5436	Hinneryd, Markaryds kommun	SE
+Stockhult	o	56.7222	14.0867	Agunnaryd, Ljungby kommun	SE
+Stockhult	o	57.1010	15.4695	Åseda, Uppvidinge kommun	SE
+Stockhult	o	57.1125	15.4561	Åseda, Uppvidinge kommun	SE
+Stockhult	o	57.3031	13.0880	Östra Frölunda, Svenljunga kommun	SE
+Stockhult	o	57.7667	12.9143	Bredared, Borås kommun	SE
+Stockhult	o	57.8503	13.0277	Fristad, Borås kommun	SE
+Stockhult	o	57.9822	13.7231	Sandhem, Mullsjö kommun	SE
+Stockhult	o	58.1007	12.2875	Ale-Skövde, Lilla Edets kommun	SE
+Stockhult	o	58.5817	15.5123	Stjärnorp, Linköpings kommun	SE
+Stockhult	o	58.8454	15.5249	Hällestad, Finspångs kommun	SE
+Stockhult	o	59.0248	14.7925	Viby, Hallsbergs kommun	SE
+Stockhult	o	59.5657	15.5190	Fellingsbro, Lindesbergs kommun	SE
+Stockhyltan	o	56.6044	14.5593	Västra Torsås, Alvesta kommun	SE
+Stockklåvan	o	58.4524	11.4064	Tossene, Sotenäs kommun	SE
+Stockkulla	o	57.5635	15.6616	Lönneberga, Hultsfreds kommun	SE
+Stockkumla	o	59.6015	16.3626	Dingtuna, Västerås kommun	SE
+Stockkärr	o	58.0488	16.6179	Östra Ed, Valdemarsviks kommun	SE
+Stockkärr	o	58.8823	17.4118	Västerljung, Trosa kommun	SE
+Stockkärr	o	58.9398	16.9862	Lid, Nyköpings kommun	SE
+Stocklunda	o	63.3734	15.1199	Häggenås, Östersunds kommun	SE
+Stocklycke	o	58.3113	14.6356	Västra Tollstad, Ödeshögs kommun	SE
+Stockmossen	o	59.8207	17.1992	Nysätra, Enköpings kommun	SE
+Stockmossen	o	59.8560	17.2549	Skogs-Tibble, Uppsala kommun	SE
+Stockmyr	o	58.6526	12.0976	Högsäter, Färgelanda kommun	SE
+Stockmyra	o	58.3615	15.7752	Linköping, Linköpings kommun	SE
+Stockmyran	o	62.9665	18.0587	Skog, Kramfors kommun	SE
+Stockremma	o	57.5061	13.5132	Nittorp, Tranemo kommun	SE
+Stockröjan	o	57.8105	15.5065	Svinhult, Ydre kommun	SE
+Stocks	o	61.8979	17.2747	Harmånger, Nordanstigs kommun	SE
+Stocks	o	61.9785	17.1276	Bergsjö, Nordanstigs kommun	SE
+Stocksberg	o	57.2949	15.0999	Korsberga, Vetlanda kommun	SE
+Stocksbo	o	60.6895	16.3544	Ovansjö, Sandvikens kommun	SE
+Stocksbo	o	61.7694	15.8244	Färila, Ljusdals kommun	SE
+Stocksbro	o	60.4141	15.7375	Stora Skedvi, Säters kommun	SE
+Stockseryd	o	57.2395	15.0811	Södra Solberga, Vetlanda kommun	SE
+Stockseryd	o	58.2053	14.6181	Ödeshög, Ödeshögs kommun	SE
+Stocksgården	o	58.2788	14.0531	Fridene, Hjo kommun	SE
+Stockshammar	o	58.8615	14.8681	Askersund, Askersunds kommun	SE
+Stockshult	o	57.4329	15.8189	Målilla, Hultsfreds kommun	SE
+Stockshult	o	57.4889	16.4232	Misterhult, Oskarshamns kommun	SE
+Stocksjö	o	59.2317	16.4046	Näshulta, Eskilstuna kommun	SE
+Stocksjötorp	o	58.7163	16.0275	Simonstorp, Norrköpings kommun	SE
+Stockslycke	o	57.9216	12.5551	Alingsås kommun	SE
+Stockslycke	o	57.9355	12.4644	Alingsås kommun	SE
+Stocksnäs	o	57.2298	15.0838	Södra Solberga, Vetlanda kommun	SE
+Stocksnäs	o	57.6687	14.9618	Eksjö kommun	SE
+Stocksryd	o	57.0415	14.6192	Moheda, Alvesta kommun	SE
+Stockstorp	o	58.2415	14.8723	Rök, Ödeshögs kommun	SE
+Stockstorpet	o	62.9034	17.8252	Gudmundrå, Kramfors kommun	SE
+Stockstrand	o	62.3260	17.4008	Njurunda, Sundsvalls kommun	SE
+Stockstugan	o	56.0966	13.1049	Kvidinge, Åstorps kommun	SE
+Stockstugan	o	57.7076	12.5299	Bollebygd, Bollebygds kommun	SE
+Stocksund	o	58.2155	11.4844	Morlanda, Orust kommun	SE
+Stocksund	o	58.9488	17.2423	Lästringe, Nyköpings kommun	SE
+Stocksund	o	59.3880	18.0636	Stocksund, Danderyds kommun	SE
+Stocksund	o	59.7902	18.7002	Estuna, Norrtälje kommun	SE
+Stocksund	o	59.7968	18.6414	Malsta, Norrtälje kommun	SE
+Stocksund	o	60.1145	17.7721	Tensta, Uppsala kommun	SE
+Stocksundstorp	o	59.3800	18.0457	Solna kommun	SE
+Stocksveden	o	61.8738	15.7993	Färila, Ljusdals kommun	SE
+Stocksällstorpet	o	61.2192	16.4309	Bollnäs kommun	SE
+Stocksäter	o	58.4167	16.0333	Söderköpings kommun	SE
+Stocksäter	o	61.3256	16.4698	Bollnäs kommun	SE
+Stocksätter	o	58.4231	16.0333	Skärkind, Norrköpings kommun	SE
+Stocksätter	o	59.0692	15.0520	Hardemo, Kumla kommun	SE
+Stocksätter	o	59.0693	15.0946	Hallsberg, Hallsbergs kommun	SE
+Stocksätter	o	61.3354	16.4494	Bollnäs kommun	SE
+Stocksättra	o	59.7040	18.3367	Rimbo, Norrtälje kommun	SE
+Stocksättra	o	59.8048	17.9563	Östuna, Knivsta kommun	SE
+Stocktorp	o	58.1175	16.4986	Tryserum, Valdemarsviks kommun	SE
+Stocktorp	o	59.0913	16.5513	Mellösa, Flens kommun	SE
+Stocktorpet	o	59.9338	17.0732	Vittinge, Heby kommun	SE
+Stockträskbrännan	o	64.3677	19.7645	Degerfors, Vindelns kommun	SE
+Stockudden	o	58.8450	15.2518	Godegård, Motala kommun	SE
+Stockudden	o	59.3825	18.5376	Värmdö kommun	SE
+Stockvik	o	58.8947	16.8801	Råby-Rönö, Nyköpings kommun	SE
+Stockvik	o	58.9001	17.5706	Trosa-Vagnhärad, Trosa kommun	SE
+Stockvik	o	59.0888	16.5478	Mellösa, Flens kommun	SE
+Stockvik	o	61.2098	16.9488	Söderala, Söderhamns kommun	SE
+Stockvike	o	56.9984	18.3391	Öja, Gotland kommun	SE
+Stockviken	o	58.6835	14.6312	Undenäs, Karlsborgs kommun	SE
+Stockydet	o	58.2059	14.0373	Agnetorp, Tidaholms kommun	SE
+Stockäng	o	59.0913	16.5142	Mellösa, Flens kommun	SE
+Stockängen	o	58.6813	15.0760	Västra Ny, Motala kommun	SE
+Stockängen	o	58.8597	16.7682	Nykyrka, Nyköpings kommun	SE
+Stockängen	o	59.1687	16.5780	Lilla Malma, Flens kommun	SE
+Stockängskvarn	o	59.1696	16.5720	Lilla Malma, Flens kommun	SE
+Stockåker	o	59.3742	13.1038	Grums kommun	SE
+Stockås	o	59.1337	14.7101	Kvistbro, Lekebergs kommun	SE
+Stockåsa	o	57.6355	12.5414	Björketorp, Härryda kommun	SE
+Stockåsbodarna	o	62.5573	16.5105	Torp, Ånge kommun	SE
+Stockåsbodarna	o	62.5598	16.5455	Torp, Sundsvalls kommun	SE
+Stockåsen	o	58.9371	14.4950	Finnerödja, Laxå kommun	SE
+Stockåskojan	o	62.0504	13.9698	Sveg, Härjedalens kommun	SE
+Stockåstugan	o	62.4583	13.9955	Vemdalen, Härjedalens kommun	SE
+Stockåvallen	o	62.4749	14.0214	Vemdalen, Härjedalens kommun	SE
+Stockåvallen	o	62.5833	13.4000	Härjedalens kommun	SE
+Stora Stockabäcken	o	58.0628	13.8280	Kymbo, Tidaholms kommun	SE
+Stora Stockaryd	o	56.8143	14.2316	Ryssby, Ljungby kommun	SE
+Stora Stockbäcken	o	58.8199	16.9860	Helgona, Nyköpings kommun	SE
+Stora Stockbäcken	o	58.8250	17.0132	Helgona, Nyköpings kommun	SE
+Stora Stockevik	o	58.4543	12.5864	Vänersnäs, Vänersborgs kommun	SE
+Stora Stockhult	o	56.4706	14.0632	Loshult, Osby kommun	SE
+Stora Stockhult	o	56.6503	13.9974	Pjätteryd, Älmhults kommun	SE
+Stöckeby	o	63.7777	20.1977	Umeå kommun	SE
+Stöckgården	o	58.2947	12.7966	Hyringa, Grästorps kommun	SE
+Stöcksjö	o	63.7508	20.1549	Umeå kommun	SE
+Södra Stockviken	o	59.4632	14.2412	Bjurtjärn, Storfors kommun	SE
+Övre-Stockåvallen	o	62.5844	13.4024	Hede, Härjedalens kommun	SE
+Stockfors	o	60.4667	26.5667	Kotka-Hamina, Kymmenedalen	FI
+Stocksudden	o	60.0660	23.2368	Raaseporin, Nyland	FI
+Inre Stockviken	v	56.9916	18.3422	Hamra, Gotland kommun	SE
+Stock	v	57.8966	16.5465	Lofta, Västerviks kommun	SE
+Stockagärdes vik	v	57.7160	12.4746	Björketorp, Härryda kommun	SE
+Stockaskruv	v	56.7730	15.1473	Hovmantorp, Lessebo kommun	SE
+Stockaviken	v	61.8964	17.3513	Harmånger, Nordanstigs kommun	SE
+Stockedalsviken	v	59.1203	12.0837	Torrskog, Bengtsfors kommun	SE
+Stockekil	v	58.1481	11.4134	Morlanda, Orust kommun	SE
+Stockeström	v	58.1480	11.4065	Morlanda, Orust kommun	SE
+Stockesund	v	58.1583	11.4085	Morlanda, Orust kommun	SE
+Stockeviken	v	56.9930	14.8515	Gårdsby, Växjö kommun	SE
+Stockeviken	v	57.5999	13.9140	Bondstorp, Vaggeryds kommun	SE
+Stockgrundhamnen	v	63.6022	20.7750	Holmön, Umeå kommun	SE
+Stockholmsaven	v	61.2766	13.8978	Älvdalen, Älvdalens kommun	SE
+Stockholmsbukten	v	57.5694	16.6875	Misterhult, Oskarshamns kommun	SE
+Stockholmsviken	v	57.6500	16.5582	Västrum, Västerviks kommun	SE
+Stockhulteviken	v	58.8492	15.5305	Hällestad, Finspångs kommun	SE
+Stockselet	v	63.2847	16.0776	Ragunda kommun	SE
+Stocksundet	v	59.3879	18.0306	Danderyd, Danderyds kommun	SE
+Stockvik	v	58.2701	16.8550	Gryt, Valdemarsviks kommun	SE
+Stockviken	v	57.3500	15.3650	Skirö, Vetlanda kommun	SE
+Stockviken	v	58.2110	16.0579	Åtvid, Åtvidabergs kommun	SE
+Stockviken	v	58.6828	14.6242	Undenäs, Karlsborgs kommun	SE
+Stockviken	v	59.2988	18.2787	Nacka kommun	SE
+Stockviken	v	59.3831	18.5333	Värmdö kommun	SE
+Stockviken	v	59.3927	18.4791	Värmdö kommun	SE
+Stockviken	v	59.4600	14.2619	Bjurtjärn, Storfors kommun	SE
+Stockviken	v	61.2147	15.8336	Alfta, Ovanåkers kommun	SE
+Stockviken	v	62.6568	16.7276	Holm, Sundsvalls kommun	SE
+Stockviksviken	v	61.2111	16.9695	Söderala, Söderhamns kommun	SE
+Yttre Stockviken	v	56.9915	18.3637	Hamra, Gotland kommun	SE

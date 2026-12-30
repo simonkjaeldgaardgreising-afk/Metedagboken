@@ -1,0 +1,151 @@
++
+Mellan-Fryken	S	59.6996	13.2047	flera kommuner	SE
+Mellerud	T	58.6997	12.4455	Melleruds kommun	SE	3797
+Mellbystrand	T	56.5066	12.9399	Laholms kommun	SE	3412
+Mellansel	T	63.4287	18.3162	Örnsköldsviks kommun	SE	825
+Stora Mellösa	T	59.2114	15.5048	Örebro kommun	SE	801
+Mellösa	T	59.0984	16.5594	Flens kommun	SE	505
+Stora Mellby	T	58.1454	12.5836	Alingsås kommun	SE
+Mellit	T	14.1333	25.5500	Shamal Darfur	SD	50165
+Melle	T	52.2020	8.3383	Niedersachsen	DE	46436
+Mellungsby	T	60.2336	25.0995	Nyland	FI	36360	Mellunkylä
+Mellieħa	T	35.9566	14.3626		MT	11389
+Melle	T	51.0023	3.8053	Flandern	BE	10687
+Mellungsbacka	T	60.2375	25.1155	Nyland	FI	9297	Mellunmäki
+Melloulèche	T	35.1662	11.0350	Mahdia	TN	6948
+Mellrichstadt	T	50.4285	10.3033	Bayern	DE	6254
+Melle	T	46.2240	-0.1435	New Aquitaine	FR	4342
+Melle	T	51.6624	5.6337	Noord-Brabant	NL	4225
+Mellingen	T	47.4190	8.2733	Aargau	CH	4224
+Mellons Bay	T	-36.8830	174.9299	Auckland	NZ	4080
+Mellwood	T	38.8104	-76.8241	Maryland	US	3051
+Mellet	T	50.5057	4.4786	Vallonien	BE	2631
+Mellac	T	47.9039	-3.5776	Bretagne	FR	2432
+Mella	T	18.3587	-71.4172	Independencia	DO	2024
+Mellau	T	47.3503	9.8815	Vorarlberg	AT	1301
+Mellingen	T	50.9412	11.3964	Thuringia	DE	1234
+Mellecey	T	46.8108	4.7282	Bourgogne-Franche-Comté	FR	1197
+Mellenbach-Glasbach	T	50.6167	11.1000	Thuringia	DE	1159
+Mellilä	T	60.7667	22.9500	Egentliga Finland	FI	1141
+Mellinghausen	T	52.7070	8.8970	Niedersachsen	DE	1090
+Mellier	T	49.7660	5.5175	Vallonien	BE	960
+Mellenbach-Glasbach	T	50.5907	11.1008	Thuringia	DE	928
+Mello	T	46.1549	9.5473	Lombardiet	IT	834
+Mellach	T	46.9333	15.5167	Steiermark	AT	706
+Mellen	T	46.3255	-90.6610	Wisconsin	US	700
+Mellery	T	50.5819	4.5690	Vallonien	BE	695
+Mellé	T	48.4878	-1.1893	Bretagne	FR	676
+Mells	T	51.2400	-2.3914	England	GB	638
+Melles	T	50.6467	3.4816	Vallonien	BE	569
+Melleroy	T	47.8950	2.9533	Centre-Val de Loire	FR	542
+Mellis	T	52.3295	1.0798	England	GB	519
+Melleray	T	48.0990	0.8003	Pays de la Loire	FR	515
+Melleran	T	46.1316	0.0020	New Aquitaine	FR	506
+Melle	T	44.5620	7.3195	Piedmont	IT	203
+Mellila	T	33.3800	-7.1400	Casablanca-Settat	MA
+Melling	T	53.4833	-2.9167	England	GB
+Lill-Melltjärnen	s	63.3706	13.5238	Mörsil, Åre kommun	SE
+Lilla Mellsjön	s	56.3569	14.9013	Ringamåla, Karlshamns kommun	SE
+Lilla Mellsjön	s	57.1424	12.6293	Svartrå, Falkenbergs kommun	SE
+Mell-Ämten	s	59.2551	14.6474	Knista, Lekebergs kommun	SE
+Mellajoensuu	a	67.4414	23.3549	Pajala kommun	SE
+Mellajoki	a	67.4372	23.2646	Pajala kommun	SE
+Mellan Abborrsjön	s	57.3809	12.3749	Idala, Kungsbacka kommun	SE
+Mellan Acktjärnen	s	59.7991	16.1064	Ramnäs, Surahammars kommun	SE
+Mellan Dammsjön	s	59.5918	14.8854	Nora kommun	SE
+Mellan Djupskålen	s	59.5116	15.7683	Himmeta, Köpings kommun	SE
+Mellan Finnartjärnen	s	60.0103	15.9488	Norberg, Norbergs kommun	SE
+Mellan Fiskoträsk	s	65.7833	16.7667	Västerbotten	SE
+Mellan Fosksjön	s	62.1167	12.4000	Dalarna	SE
+Mellan Fulusjön	s	61.7667	12.5667	Dalarna	SE
+Mellan Grössjön	s	61.7833	14.5167	Jämtland	SE
+Mellan Hesslingen	s	60.3333	12.8667	Värmland	SE
+Mellan Jävreträsk	s	65.2167	21.4333	Norrbotten	SE
+Mellan Kroksjön	s	59.6167	11.7500	Värmland	SE
+Mellan Köttsjön	s	63.3333	15.9833	Jämtland	SE
+Mellan Lersjön	s	59.8833	13.0167	Värmland	SE
+Mellan Långsjön	s	61.7333	12.5000	Dalarna	SE
+Mellan Pimptjärnen	s	62.9425	17.1898	Graninge, Sollefteå kommun	SE
+Mellan Ristjärnet	s	59.8307	12.7082	Gunnarskog, Arvika kommun	SE
+Mellan Sandsjön	s	58.6651	11.6824	Mo, Tanums kommun	SE
+Mellan Ulvattnet	s	59.1000	11.8000	Västra Götaland	SE
+Mellan Vakern	s	60.3833	14.1000	Dalarna	SE
+Mellan Vallsan	s	60.6000	15.3500	Dalarna	SE
+Mellan Ånnabosjön	s	59.3456	14.9412	Tysslinge, Örebro kommun	SE
+Mellan Örevatten	s	57.9720	12.0506	Romelanda, Kungälvs kommun	SE
+Mellan-Badasjön	s	60.1746	13.1166	Fryksände, Torsby kommun	SE
+Mellan-Betsarn	s	64.2308	18.1603	Fredrika, Åsele kommun	SE
+Mellan-Billingen	s	61.1806	16.9306	Skog, Söderhamns kommun	SE
+Mellan-Bäckasjön	s	56.3297	14.4353	Kyrkhult, Olofströms kommun	SE
+Mellan-Dovrasjön	s	59.0116	14.9586	Viby, Hallsbergs kommun	SE
+Mellan-Flaten	s	60.6823	14.4403	Leksand, Leksands kommun	SE
+Mellan-Flattjärnen	s	62.9060	14.6505	Hackås, Bergs kommun	SE
+Mellan-Färgen	s	56.9287	13.3304	Femsjö, Hylte kommun	SE
+Mellan-Gravkärr	s	57.4106	12.4320	Surteby-Kattunga, Marks kommun	SE
+Mellan-Grundsjön	s	64.5367	15.6510	Dorotea kommun	SE
+Mellan-Gryssjön	s	61.7849	14.5210	Lillhärdal, Härjedalens kommun	SE
+Mellan-Grängen	s	61.3895	16.7171	Rengsjö, Bollnäs kommun	SE
+Mellan-Gråssjön	s	63.3747	12.3469	Åre kommun	SE
+Mellan-Gåstjärnen	s	60.2443	14.8931	Grangärde, Ludvika kommun	SE
+Mellan-Gåstjärnen	s	63.0355	15.1226	Sundsjö, Bräcke kommun	SE
+Mellan-Hansjön	s	62.8779	17.6581	Gudmundrå, Kramfors kommun	SE
+Mellan-Hansjöån	a	62.8702	17.6784	Gudmundrå, Kramfors kommun	SE
+Mellan-Hasslingen	s	64.0295	14.3009	Hotagen, Krokoms kommun	SE
+Mellan-Hiren	s	59.1486	16.3937	Floda, Katrineholms kommun	SE
+Mellan-Hjällsjön	s	61.6737	14.7382	Hamra, Ljusdals kommun	SE
+Mellan-Holmtjärnen	s	59.6470	14.4282	Kroppa, Filipstads kommun	SE
+Mellan-Holmtjärnen	s	61.3310	15.2986	Ore, Rättviks kommun	SE
+Mellan-Hurr	s	59.5503	11.7391	Töcksmark, Årjängs kommun	SE
+Mellan-Hässlingen	s	60.3269	12.8737	Östmark, Torsby kommun	SE
+Mellan-Hästtjärnen	s	61.5685	15.2070	Los, Ljusdals kommun	SE
+Mellan-Håtjärnen	s	62.4632	15.7111	Borgsjö, Ånge kommun	SE
+Mellan-Ivarstjärnen	s	61.3625	14.9592	Orsa kommun	SE
+Mellan-Jädern	s	60.9244	16.2909	Ockelbo kommun	SE
+Mellan-Karpsjön	s	63.9031	17.6703	Åsele kommun	SE
+Mellan-Kolpen	s	59.8835	15.7093	Skinnskatteberg, Skinnskattebergs kommun	SE
+Mellan-Kornsjön	s	58.8698	11.7073	Töftedal, Dals-Ed kommun	SE
+Mellan-Kornsjön	s	58.8781	11.6673	Naverstad, Tanums kommun	SE
+Mellan-Korplamm	s	60.2897	14.2168	Nås, Vansbro kommun	SE
+Mellan-Kroksjön	s	62.9595	17.3108	Ytterlännäs, Kramfors kommun	SE
+Mellan-Källopptjärnen	s	63.2711	17.3418	Ed, Sollefteå kommun	SE
+Mellan-Kölsjön	s	61.7258	14.6421	Hamra, Ljusdals kommun	SE
+Mellan-Lersjön	s	59.8489	12.1802	Köla, Eda kommun	SE
+Mellan-Lersjön	s	59.8754	12.1827	Eda kommun	SE
+Mellan-Lommen	s	63.4009	17.0415	Resele, Sollefteå kommun	SE
+Mellan-Malmen	s	59.0403	16.2503	Floda, Katrineholms kommun	SE
+Mellan-Marviken	s	59.1961	17.1627	Åker, Strängnäs kommun	SE
+Mellan-Movattnet	s	63.6718	18.5552	Björna, Örnsköldsviks kommun	SE
+Mellan-Mångtjärnen	s	61.9825	15.6475	Ljusdal, Ljusdals kommun	SE
+Mellan-Mörttjärnen	s	61.4800	15.5073	Voxna, Ovanåkers kommun	SE
+Mellan-Orrtjärnen	s	65.2610	20.4938	Jörn, Skellefteå kommun	SE
+Mellan-Orrtjärnen	s	65.2611	20.4512	Jörn, Skellefteå kommun	SE
+Mellan-Oxtjärnen	s	65.5656	21.1365	Älvsby, Älvsbyns kommun	SE
+Mellan-Rissjön	s	64.7496	15.4769	Dorotea kommun	SE
+Mellan-Slåttjärnen	s	62.7454	14.0414	Berg, Bergs kommun	SE
+Mellan-Småvattnet	s	65.0072	20.7654	Byske, Skellefteå kommun	SE
+Mellan-Snägden	s	62.6223	17.1702	Ljustorp, Timrå kommun	SE
+Mellan-Stortjärnen	s	63.8842	14.2192	Hotagen, Krokoms kommun	SE
+Mellan-Studsvikforsen	a	63.7966	18.5102	Björna, Örnsköldsviks kommun	SE
+Mellan-Sugnstjärnen	s	61.3411	13.8145	Älvdalen, Älvdalens kommun	SE
+Mellan-Sundstjärnen	s	60.6166	13.2186	Dalby, Torsby kommun	SE
+Mellan-Svan	s	59.1887	12.5447	Svanskog, Säffle kommun	SE
+Mellan-Svanatjärnen	s	63.6299	18.7185	Björna, Örnsköldsviks kommun	SE
+Mellan-Svartbäcken	a	63.8221	19.9748	Umeå kommun	SE
+Mellan-Svartsjön	s	63.0830	14.6163	Frösö, Östersunds kommun	SE
+Mellan-Tjäresjön	s	62.8359	17.0652	Liden, Sundsvalls kommun	SE
+Mellan-Tretjärnen	s	63.1507	18.2109	Vibyggerå, Kramfors kommun	SE
+Mellan-Tvåbudtjärnen	s	60.5704	14.1108	Järna, Vansbro kommun	SE
+Mellan-Tyltjärnen	s	61.2728	13.6724	Älvdalen, Älvdalens kommun	SE
+Mellan-Unnan	s	58.8880	17.3835	Lästringe, Nyköpings kommun	SE
+Mellan-Vallsjön	s	60.7966	14.0020	Malung, Malung-Sälens kommun	SE
+Mellan-Valsan	s	60.5961	15.3539	Aspeboda, Falu kommun	SE
+Mellan-Valsan	s	60.6074	15.3734	Stora Tuna, Falu kommun	SE
+Mellan-Vantjärnen	s	60.5293	14.1683	Järna, Vansbro kommun	SE
+Mellan-Vattensjön	s	62.5391	15.4547	Borgsjö, Ånge kommun	SE
+Mellan-Västgöttjärnen	s	59.6101	14.4451	Kroppa, Filipstads kommun	SE
+Mellan-Vålen	s	59.6814	15.6674	Kolsva, Köpings kommun	SE
+Mellan-Älggårdstjärnen	s	63.4142	17.2741	Resele, Sollefteå kommun	SE
+Mellan-Ängtjärnen	s	59.7431	15.5935	Hed, Skinnskattebergs kommun	SE
+Mellan-Ärsjön	s	57.3075	12.3726	Veddige, Varbergs kommun	SE
+Mellan-Åskaken	s	60.6534	14.5793	Leksand, Leksands kommun	SE
+Mellan-Ömlingen	s	60.1708	13.1392	Fryksände, Torsby kommun	SE

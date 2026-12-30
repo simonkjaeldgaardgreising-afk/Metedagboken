@@ -1,0 +1,80 @@
+Granö	T	64.2553	19.3003	Vindelns kommun	SE
+Granollers	T	41.6080	2.2877	Katalonien	ES	60981
+Granowo	T	52.2224	16.5286	Storpolens vojvodskap	PL	2031
+Granozzo con Monticello	T	45.3602	8.5733	Piedmont	IT	1216
+Granö	T	60.1855	24.8616	Nyland	FI	613	Kuusisaari
+Grañón	T	42.4499	-3.0277	La Rioja	ES	360
+Granö-Insjön	s	61.0911	17.1537	Skog, Söderhamns kommun	SE
+Granöbäcken	a	63.9078	16.2690	Bodum, Strömsunds kommun	SE
+Granöfjärden	s	65.6639	22.2406	Nederluleå, Luleå kommun	SE
+Granömyrtjärnen	s	64.4580	19.9473	Degerfors, Vindelns kommun	SE
+Granöselet	s	64.4616	19.9713	Burträsk, Skellefteå kommun	SE
+Granösundet	a	60.4001	17.1936	Hedesunda, Gävle kommun	SE
+Granösundet	s	62.4414	17.5302	Tynderö, Timrå kommun	SE
+Granösundet	s	65.6369	22.2490	Nederluleå, Luleå kommun	SE
+Granötjärnen	s	64.4694	19.9646	Burträsk, Skellefteå kommun	SE
+Granötjärnen	s	65.6466	22.2844	Nederluleå, Luleå kommun	SE
+Granöträsket	s	64.4729	19.9865	Burträsk, Skellefteå kommun	SE
+Granöviken	s	64.5093	20.0332	Burträsk, Skellefteå kommun	SE
+Gränöbäcken	a	56.7918	15.7338	Hälleberga, Nybro kommun	SE
+Gränögöl	s	57.2501	14.7197	Hultsjö, Sävsjö kommun	SE
+Lill-Granöträsket	s	64.4813	19.9296	Degerfors, Vindelns kommun	SE
+Granoddbekken	a	63.9278	10.3363	Åfjord, Trøndelag fylke	NO
+Granoltjørna	s	62.6490	11.7163	Røros, Trøndelag fylke	NO
+Granö Träsk	s	63.0704	21.4352	Vaasa, Österbotten	FI
+Granöfjärden	s	60.2382	25.2256	Nyland	FI
+Grånoltatjørni	s	60.5484	6.2219	Voss, Vestland fylke	NO
+Grånoltavatnet	s	60.4929	6.4169	Voss, Vestland fylke	NO
+Grånostjørni	s	60.9118	7.6613	Lærdal, Vestland fylke	NO
+Grånosvatnet	s	60.9108	7.5612	Aurland, Vestland fylke	NO
+Laguna Grano de Oro	s	38.3833	-5.9667	Provincia de Badajoz, Extremadura	ES
+Gamla Gränome	o	59.9901	17.9745	Stavby, Uppsala kommun	SE
+Granö	o	56.4387	14.6840	Almundsryd, Tingsryds kommun	SE
+Granö	o	57.2691	13.3602	Bosebo, Gislaveds kommun	SE
+Granö	o	57.6924	14.2608	Rogberga, Jönköpings kommun	SE
+Granö	o	57.7433	12.5966	Bollebygd, Bollebygds kommun	SE
+Granö	o	58.0517	13.4982	Kinneved, Falköpings kommun	SE
+Granö	o	59.0058	17.2465	Frustuna, Gnesta kommun	SE
+Granö	o	59.4357	16.4801	Torshälla, Eskilstuna kommun	SE
+Granö	o	59.4663	16.0117	Björskog, Kungsörs kommun	SE
+Granö	o	59.6194	18.9671	Blidö, Norrtälje kommun	SE
+Granö	o	59.9309	18.9031	Väddö, Norrtälje kommun	SE
+Granö gård	o	59.9311	18.8844	Väddö, Norrtälje kommun	SE
+Granöhamn	o	63.2798	19.1502	Grundsunda, Örnsköldsviks kommun	SE
+Granölund	o	64.3506	19.1500	Degerfors, Vindelns kommun	SE
+Granön	o	57.4873	14.1888	Byarum, Vaggeryds kommun	SE
+Granön	o	58.3459	13.4917	Stenum, Skara kommun	SE
+Granön	o	59.1564	15.3285	Ekeby, Hallsbergs kommun	SE
+Granön	o	59.3093	15.6420	Götlunda, Arboga kommun	SE
+Granön	o	60.1277	17.1552	Östervåla, Heby kommun	SE
+Granön	o	61.0929	17.1750	Skog, Söderhamns kommun	SE
+Granön	o	64.1785	20.1943	Umeå kommun	SE
+Granön	o	64.4212	15.5565	Tåsjö, Strömsunds kommun	SE
+Granön	o	65.3813	21.5136	Norrfjärden, Piteå kommun	SE
+Granöträsk	o	64.4803	19.9694	Burträsk, Skellefteå kommun	SE
+Gränome	o	59.8434	18.1717	Almunge, Uppsala kommun	SE
+Gränome	o	59.9797	17.9449	Rasbo, Uppsala kommun	SE
+Gränome	o	59.9807	17.9885	Stavby, Uppsala kommun	SE
+Gränö	o	56.8000	15.7500	Nybro kommun	SE
+Gränö	o	57.2528	14.7189	Hultsjö, Sävsjö kommun	SE
+Lilla Granö	o	57.6977	14.2541	Rogberga, Jönköpings kommun	SE
+Västra Gränö	o	57.3938	15.5370	Järeda, Hultsfreds kommun	SE
+Granön	o	62.4424	21.2382	Sydösterbotten, Österbotten	FI
+Granø	o	59.2674	10.4732	Vestfold fylke	NO
+Granöbukten	v	59.8295	19.0950	Björkö-Arholma, Norrtälje kommun	SE
+Granöfjärden	v	60.1688	18.5219	Harg, Östhammars kommun	SE
+Granöfjärden	v	61.0762	17.1895	Skog, Söderhamns kommun	SE
+Granöfjärden	v	61.0836	17.1645	Skog, Söderhamns kommun	SE
+Granöfjärden	v	65.6698	22.2460	Nederluleå, Luleå kommun	SE
+Granösundet	v	59.5616	18.7759	Blidö, Norrtälje kommun	SE
+Granösundet	v	59.6239	18.9640	Blidö, Norrtälje kommun	SE
+Granösundet	v	59.8324	19.1011	Björkö-Arholma, Norrtälje kommun	SE
+Granösundet	v	60.1635	18.5175	Harg, Östhammars kommun	SE
+Granösundet	v	62.4425	17.5453	Tynderö, Timrå kommun	SE
+Granösundet	v	65.6425	22.2609	Nederluleå, Luleå kommun	SE
+Granöviken	v	64.5098	20.0380	Burträsk, Skellefteå kommun	SE
+Granöviken	v	64.8795	21.2449	Byske, Skellefteå kommun	SE
+Granöviken	v	65.5143	21.9484	Nederluleå, Luleå kommun	SE
+Granöviken	v	65.6586	22.2665	Nederluleå, Luleå kommun	SE
+Gränöfjärd	v	59.1817	18.4289	Dalarö, Haninge kommun	SE
+Gränökroken	v	58.2894	16.8244	Sankt Anna, Söderköpings kommun	SE

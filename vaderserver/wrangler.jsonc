@@ -6,6 +6,8 @@
   "preview_urls": false,
   // Väderdatan ligger i AWS us-west-2 och varje prognos kräver cirka hundra små hämtningar
   "placement": { "region": "aws:us-west-2" },
+  // Namnregistret för platssökningen (platser/*.txt, byggs med verktyg/platser.py). Filerna räknas inte som anrop.
+  "assets": { "directory": "./statisk" },
   // Paketets egen inläsning av wasm fungerar inte i en Worker, så den byts mot src/wasm.js
   "alias": { "@openmeteo/file-format-wasm": "./src/wasm.js" },
   "rules": [{ "type": "CompiledWasm", "globs": ["**/*.wasm"], "fallthrough": true }],

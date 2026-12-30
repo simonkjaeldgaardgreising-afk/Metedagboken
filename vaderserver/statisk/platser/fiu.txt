@@ -1,0 +1,461 @@
+Fiumicino	T	41.7709	12.2366	Lazio	IT	80738
+Fiumefreddo Sicilia	T	37.7915	15.2092	Sicilien	IT	9483
+Fiuggi	T	41.7978	13.2239	Lazio	IT	9325
+Fiume Veneto	T	45.9286	12.7381	Friuli Venezia Giulia	IT	9313
+Fiumicello	T	45.7920	13.4096	Friuli Venezia Giulia	IT	4297
+Fiumana	T	44.1433	11.9872	Emilia-Romagna	IT	1647
+Fiumara	T	38.2127	15.6937	Kalabrien	IT	1201
+Fiumedinisi	T	38.0260	15.3810	Sicilien	IT	1198
+Fiumaretta di Ameglia	T	44.0528	9.9894	Ligurien	IT	806
+Fiumalbo-Dogana	T	44.1793	10.6472	Emilia-Romagna	IT	732
+Fiumara	T	38.1527	14.8533	Sicilien	IT	560
+Fiumefreddo Bruzio	T	39.2357	16.0706	Kalabrien	IT	521
+Fium'Alto	a	42.4402	9.5407	Upper Corsica, Korsika	FR
+Fium'Orbo	a	41.9882	9.4397	Korsika	FR
+Fiumara Acrifa	a	37.9333	15.8500	Kalabrien	IT
+Fiumara Allaro	a	38.3500	16.4667	Kalabrien	IT
+Fiumara Amusa	a	38.3333	16.4833		IT
+Fiumara Arcidiaconata	a	40.9833	15.7000	Basilicate	IT
+Fiumara Assi	a	38.4500	16.5833		IT
+Fiumara Buonamico	a	38.1333	16.1667		IT
+Fiumara Carapello	a	41.5667	14.8333	Molise	IT
+Fiumara Catona	a	38.1833	15.6333	Kalabrien	IT
+Fiumara Favazzina	a	38.2667	15.7667	Kalabrien	IT
+Fiumara Galliporo	a	38.5926	16.5687	Kalabrien	IT
+Fiumara Gallo	a	38.2500	15.4500	Sicilien	IT
+Fiumara Gerasia	a	38.3167	16.0500	Kalabrien	IT
+Fiumara Marmo	a	40.7000	15.5333	Basilicate	IT
+Fiumara Marmora	a	38.2667	15.4667	Sicilien	IT
+Fiumara Mazaro	a	37.6500	12.5833	Sicilien	IT
+Fiumara Mezzano	a	38.1000	15.5167	Sicilien	IT
+Fiumara Portigliola	a	38.2000	16.2333		IT
+Fiumara Precariti	a	38.3500	16.4833		IT
+Fiumara Rosmarino	a	38.0833	14.6667	Sicilien	IT
+Fiumara San Giovanni	a	38.0500	15.6667	Kalabrien	IT
+Fiumara San Giuseppe	a	38.1833	15.6333	Kalabrien	IT
+Fiumara Saponara	a	38.2333	15.4167	Sicilien	IT
+Fiumara Stilaro	a	38.4567	16.5835		IT
+Fiumara Straface	a	39.9333	16.6000	Kalabrien	IT
+Fiumara Turbido	a	38.2833	16.3500		IT
+Fiumara Varale	a	38.4833	16.0333	Kalabrien	IT
+Fiumara Zaera	a	38.1667	15.5500	Sicilien	IT
+Fiumara d'Agrò	a	37.9333	15.3667	Sicilien	IT
+Fiumara d'Anzi	a	40.5000	15.9333	Basilicate	IT
+Fiumara d'Armo	a	38.0667	15.6667	Kalabrien	IT
+Fiumara d'Atella	a	40.9167	15.5333	Kampanien	IT
+Fiumara dei Corsari	a	38.3000	15.5500	Sicilien	IT
+Fiumara dell'Annunziata	a	38.1167	15.6500	Kalabrien	IT
+Fiumara della Motta Montecorvino	a	41.5167	15.3167	Apulien	IT
+Fiumara di Amendolea	a	37.9167	15.8833		IT
+Fiumara di Avigliano	a	40.7167	15.6500	Basilicate	IT
+Fiumara di Careri	a	38.1333	16.1667		IT
+Fiumara di Condoianni	a	38.1833	16.2167		IT
+Fiumara di Foiano	a	41.3667	15.0000	Kampanien	IT
+Fiumara di Gallico	a	38.1667	15.6333		IT
+Fiumara di Gerace	a	38.2167	16.2500		IT
+Fiumara di Lazzaro	a	37.9667	15.6667		IT
+Fiumara di Marsala	a	37.7667	12.4667	Sicilien	IT
+Fiumara di Melito	a	37.9167	15.7833		IT
+Fiumara di Molaro	a	37.9500	15.7000		IT
+Fiumara di Muro	a	40.7000	15.5333	Basilicate	IT
+Fiumara di Naso	a	38.1500	14.8000	Sicilien	IT
+Fiumara di Niceto	a	38.2167	15.3167	Sicilien	IT
+Fiumara di Pagliara	a	37.9667	15.4000	Sicilien	IT
+Fiumara di Picerno	a	40.6667	15.5833	Basilicate	IT
+Fiumara di Sant'Agata	a	38.0833	15.6333		IT
+Fiumara di Sant'Angelo	a	38.1667	14.8500	Sicilien	IT
+Fiumara di Sant'Elia	a	37.9333	15.7500	Kalabrien	IT
+Fiumara di Santa Lucia	a	38.1000	15.3000	Sicilien	IT
+Fiumara di Santo Stefano	a	38.1000	15.5000	Sicilien	IT
+Fiumara di Savoca	a	37.9667	15.3833	Sicilien	IT
+Fiumara di Sinagra	a	38.1000	14.8000	Sicilien	IT
+Fiumara di Taggia	a	43.8323	7.8595	Ligurien	IT
+Fiumara di Tolve	a	40.7167	16.1667	Basilicate	IT
+Fiumara di Tortorici	a	38.0833	14.7833	Sicilien	IT
+Fiumara di Valanidi	a	38.0667	15.6167		IT
+Fiumara di Venosa	a	41.0000	15.7333	Basilicate	IT
+Fiumara di Volturino	a	41.5000	15.2667	Apulien	IT
+Fiumara l'Isca	a	40.6833	15.5833	Basilicate	IT
+Fiumara la Verde	a	38.0500	16.1333	Kalabrien	IT
+Fiume Abatemarco	a	39.7667	15.8000		IT
+Fiume Acate	a	37.0000	14.3333	Sicilien	IT
+Fiume Adda	a	45.1333	9.8833	Lombardiet	IT
+Fiume Adige	a	45.1628	12.3281	Veneto	IT
+Fiume Agri	a	40.2167	16.7333	Basilicate	IT
+Fiume Albegna	a	42.5000	11.1833		IT
+Fiume Alcantara	a	37.8071	15.2572	Messina, Sicilien	IT
+Fiume Alento	a	40.1500	15.1333		IT
+Fiume Alento	a	42.4265	14.2820	Abruzzo	IT
+Fiume Alli	a	38.8500	16.6667	Kalabrien	IT
+Fiume Amaseno	a	41.3167	13.1833	Lazio	IT
+Fiume Amato	a	38.8833	16.2167		IT
+Fiume Anapo	a	37.0500	15.2667	Sicilien	IT
+Fiume Ancinale	a	38.6667	16.5500	Kalabrien	IT
+Fiume Angitola	a	38.7833	16.2000	Kalabrien	IT
+Fiume Aniene	a	41.9421	12.5010	Città metropolitana di Roma Capitale, Lazio	IT
+Fiume Arena	a	37.6333	12.6167	Sicilien	IT
+Fiume Arielli	a	42.3833	14.3667	Abruzzo	IT
+Fiume Arno	a	43.6833	10.2833	Toscana	IT
+Fiume Arrone	a	41.8724	12.1784	Lazio	IT
+Fiume Arso	a	39.5167	16.9000	Kalabrien	IT
+Fiume Asinaro	a	36.8667	15.2000	Sicilien	IT
+Fiume Aso	a	43.1033	13.8416		IT
+Fiume Aspio	a	43.4667	13.6167	The Marches	IT
+Fiume Astura	a	41.4185	12.7718	Città metropolitana di Roma Capitale, Lazio	IT
+Fiume Aterno	a	42.1833	13.8500	Abruzzo	IT
+Fiume Avello	a	42.1167	14.2667	Abruzzo	IT
+Fiume Aventino	a	42.1167	14.3667	Abruzzo	IT
+Fiume Bacchiglione	a	45.1892	12.2211	Veneto	IT
+Fiume Baricelle	a	42.4667	13.9500	Abruzzo	IT
+Fiume Basento	a	40.3333	16.8167		IT
+Fiume Belice	a	37.5833	12.8667	Sicilien	IT
+Fiume Belice Destro	a	37.7667	13.0500	Sicilien	IT
+Fiume Belice Sinistro	a	37.7667	13.0500	Sicilien	IT
+Fiume Bianco	a	40.3500	15.4000	Kampanien	IT
+Fiume Bidente	a	44.1044	12.0742	Emilia-Romagna	IT
+Fiume Biferno	a	41.9833	15.0333		IT
+Fiume Birgi	a	37.9333	12.4833	Sicilien	IT
+Fiume Bisenzio	a	43.7667	11.1000	Toscana	IT
+Fiume Bormida	a	44.3833	8.2167	Ligurien	IT
+Fiume Bormida	a	44.9333	8.6667	Piedmont	IT
+Fiume Bormida di Millesimo	a	44.6667	8.3333	Piedmont	IT
+Fiume Bormida di Spigno	a	44.6667	8.3333	Piedmont	IT
+Fiume Bosso	a	43.5500	12.6500	The Marches	IT
+Fiume Brembo	a	45.5833	9.5333	Lombardiet	IT
+Fiume Brenta	a	45.1847	12.3100	Veneto	IT
+Fiume Bruna	a	42.7614	10.8820		IT
+Fiume Bussento	a	40.0667	15.5000	Kampanien	IT
+Fiume Caldo	a	37.9833	12.9167	Sicilien	IT
+Fiume Calesina	a	42.6333	11.6167	Toscana	IT
+Fiume Calore	a	40.3000	15.6167	Kampanien	IT
+Fiume Calore	a	40.5167	15.0167	Kampanien	IT
+Fiume Calore	a	41.1833	14.4667	Kampanien	IT
+Fiume Caltagirone	a	37.3333	14.7000	Sicilien	IT
+Fiume Camerina	a	36.8667	14.4167	Sicilien	IT
+Fiume Cantera	a	37.2000	15.1667	Sicilien	IT
+Fiume Carpina	a	43.3167	12.3000	Umbrien	IT
+Fiume Carpino	a	41.5833	14.2167	Molise	IT
+Fiume Cascina	a	43.6333	10.6333	Toscana	IT
+Fiume Cassibile	a	36.9500	15.1833	Sicilien	IT
+Fiume Cavariccio	a	41.6667	13.3500	Lazio	IT
+Fiume Cavone	a	40.2833	16.7833		IT
+Fiume Cecina	a	43.3000	10.4833	Toscana	IT
+Fiume Cedrino	a	40.1833	9.4000	Sardinien	IT
+Fiume Cedrino	a	40.3833	9.7333	Sardinien	IT
+Fiume Centa	a	44.0426	8.2221	Provincia di Savona, Ligurien	IT
+Fiume Cesano	a	43.7500	13.1667	The Marches	IT
+Fiume Chetio	a	45.7667	9.9167	Lombardiet	IT
+Fiume Chiascio	a	43.0167	12.4333	Umbrien	IT
+Fiume Chienti	a	43.3000	13.7500		IT
+Fiume Chiese	a	45.1333	10.4167	Lombardiet	IT
+Fiume Cirigliano	a	40.3333	16.2167	Basilicate	IT
+Fiume Clitunno	a	42.9333	12.6167	Umbrien	IT
+Fiume Coghinas	a	40.9333	8.8000	Sardinien	IT
+Fiume Coina	a	43.1468	10.9970	Provincia di Grosseto, Toscana	IT
+Fiume Corace	a	38.8167	16.6167		IT
+Fiume Cornia	a	42.9500	10.5500		IT
+Fiume Corno	a	42.8167	12.9167	Umbrien	IT
+Fiume Corno	a	45.7718	13.2649	Udine, Friuli Venezia Giulia	IT
+Fiume Cosa	a	41.5833	13.3167	Lazio	IT
+Fiume Coscile	a	39.7000	16.4667	Kalabrien	IT
+Fiume Cottola	a	38.8833	16.3000	Kalabrien	IT
+Fiume Crati	a	39.7167	16.5167	Kalabrien	IT
+Fiume Dentolo	a	42.3667	14.3000	Abruzzo	IT
+Fiume Dese	a	45.5233	12.3842	Veneto	IT
+Fiume Deura	a	39.3333	16.0500	Kalabrien	IT
+Fiume Dezzo	a	45.8833	10.1667	Lombardiet	IT
+Fiume Dittaino	a	37.4167	15.0000	Sicilien	IT
+Fiume Dora Báltea	a	45.1833	8.0500	Piedmont	IT
+Fiume Dora Riparia	a	45.0833	7.7333	Piedmont	IT
+Fiume Eleutero	a	38.1167	13.4833	Sicilien	IT
+Fiume Elsa	a	43.7167	10.8667	Toscana	IT
+Fiume Ente	a	42.9833	11.5167	Toscana	IT
+Fiume Era	a	43.6667	10.6333	Toscana	IT
+Fiume Esino	a	43.6421	13.3725		IT
+Fiume Ete Vivo	a	43.1667	13.7833	The Marches	IT
+Fiume Fella	a	46.3581	13.1258	Friuli Venezia Giulia	IT
+Fiume Ferro	a	39.9667	16.6333		IT
+Fiume Fiastrone	a	43.1667	13.2500	The Marches	IT
+Fiume Fibreno	a	41.6833	13.5667	Lazio	IT
+Fiume Fino	a	42.4833	14.0833	Abruzzo	IT
+Fiume Fiora	a	42.3293	11.5749		IT
+Fiume Fiuzzi	a	39.8833	15.8000	Kalabrien	IT
+Fiume Flumendosa	a	39.4291	9.6267	Sardinien	IT
+Fiume Flumendosa	a	39.9104	9.3203	Sardinien	IT
+Fiume Foglia	a	43.9167	12.9000	The Marches	IT
+Fiume Foro	a	42.4015	14.3276		IT
+Fiume Fortore	a	41.9167	15.2833		IT
+Fiume Fratta	a	45.1500	11.5833	Veneto	IT
+Fiume Freddo	a	38.0167	12.9000	Sicilien	IT
+Fiume Frigido	a	44.0051	10.1053	Toscana	IT
+Fiume Gaggera	a	37.9667	12.8833	Sicilien	IT
+Fiume Gallo d'Oro	a	37.5000	13.6833	Sicilien	IT
+Fiume Galluzzi	a	42.9833	11.6833	Toscana	IT
+Fiume Gari	a	41.4000	13.8667	Lazio	IT
+Fiume Garigliano	a	41.2167	13.7500		IT
+Fiume Gela	a	37.0500	14.2500	Sicilien	IT
+Fiume Ghebo	a	45.9319	13.0078	Udine, Friuli Venezia Giulia	IT
+Fiume Ghetterello	a	38.7833	16.5667	Kalabrien	IT
+Fiume Giancaldara	a	38.0500	13.0167	Sicilien	IT
+Fiume Gibbesi	a	37.2833	14.0167	Sicilien	IT
+Fiume Giovenco	a	42.0167	13.7000	Abruzzo	IT
+Fiume Gizio	a	42.0667	13.8833	Abruzzo	IT
+Fiume Gorgoglione	a	40.3833	16.1667	Basilicate	IT
+Fiume Gornalunga	a	37.4000	15.0500	Sicilien	IT
+Fiume Grande	a	37.9809	13.8227	Palermo, Sicilien	IT
+Fiume Grande	a	40.6333	17.9667	Apulien	IT
+Fiume Grande	a	42.5000	13.2333	Abruzzo	IT
+Fiume Grande la Noce	a	39.9833	15.8000	Kalabrien	IT
+Fiume Greve	a	43.7833	11.1833	Toscana	IT
+Fiume Guà	a	45.2500	11.4667	Veneto	IT
+Fiume Iato	a	37.9667	13.1167	Sicilien	IT
+Fiume Il Rio	a	41.5167	14.4667	Molise	IT
+Fiume Imele	a	42.0167	13.3000	Abruzzo	IT
+Fiume Inferno	a	42.5000	13.6500	Abruzzo	IT
+Fiume Irminio	a	36.7667	14.6000	Sicilien	IT
+Fiume Irno	a	40.6726	14.7735	Kampanien	IT
+Fiume Isarco	a	46.4500	11.3000	Sydtyrolen	IT
+Fiume Isonzo	a	45.7261	13.5514	Friuli Venezia Giulia	IT
+Fiume Lambro	a	40.0333	15.3000		IT
+Fiume Lambro	a	45.1333	9.5333	Emilia-Romagna	IT
+Fiume Lambro Meridionale	a	45.2333	9.4167	Lombardiet	IT
+Fiume Lamone	a	44.4833	12.1333	Emilia-Romagna	IT
+Fiume Lao	a	39.7766	15.7958		IT
+Fiume Lato	a	40.5000	16.9833	Apulien	IT
+Fiume Ledra	a	46.2167	13.0333	Friuli Venezia Giulia	IT
+Fiume Lemene	a	45.6194	12.9117	Veneto	IT
+Fiume Lenne	a	40.5050	17.0142	Apulien	IT
+Fiume Lente	a	42.6167	11.5833	Toscana	IT
+Fiume Lete	a	41.3667	14.1833	Kampanien	IT
+Fiume Liri	a	41.4098	13.8626	Kampanien	IT
+Fiume Liscia	a	41.1833	9.3167	Sardinien	IT
+Fiume Livenza	a	45.5908	12.8631	Veneto	IT
+Fiume Magazzolo	a	37.4167	13.2500	Sicilien	IT
+Fiume Maglia	a	40.2833	15.9500	Basilicate	IT
+Fiume Magra	a	44.0490	9.9867	Provincia di La Spezia, Ligurien	IT
+Fiume Marcellino	a	37.2167	15.1667	Sicilien	IT
+Fiume Marecchia	a	44.0762	12.5633	Provincia di Rimini, Emilia-Romagna	IT
+Fiume Maroglio	a	37.0500	14.2500	Sicilien	IT
+Fiume Marta	a	42.2333	11.7000	Lazio	IT
+Fiume Marzenego	a	45.4817	12.3006	Provincia di Venezia, Veneto	IT
+Fiume Mavone	a	42.6000	13.7000	Abruzzo	IT
+Fiume Meduna	a	45.8303	12.5697	Friuli Venezia Giulia	IT
+Fiume Meduna	a	45.9526	12.7066	Pordenone, Friuli Venezia Giulia	IT
+Fiume Melfa	a	41.5000	13.5833	Lazio	IT
+Fiume Melito	a	38.9667	16.5333	Kalabrien	IT
+Fiume Mella	a	45.2167	10.2167	Lombardiet	IT
+Fiume Menodre	a	42.9833	12.7333	Umbrien	IT
+Fiume Mercure	a	39.9833	16.0167	Kalabrien	IT
+Fiume Meschio	a	45.9333	12.5000	Veneto	IT
+Fiume Mesima	a	38.5000	15.9167	Kalabrien	IT
+Fiume Metauro	a	43.8249	13.0496	Provincia di Pesaro e Urbino, The Marches	IT
+Fiume Metramo	a	38.5167	16.0167	Kalabrien	IT
+Fiume Milicia	a	38.0667	13.5500	Sicilien	IT
+Fiume Mincio	a	45.0667	10.9833	Lombardiet	IT
+Fiume Mingardo	a	40.0333	15.3000		IT
+Fiume Misa	a	43.7167	13.2333		IT
+Fiume Miscano	a	41.1500	14.9500	Kampanien	IT
+Fiume Modione	a	37.5667	12.8167	Sicilien	IT
+Fiume Molinello	a	37.2333	15.1667	Sicilien	IT
+Fiume Mollarino	a	41.6333	13.7833	Lazio	IT
+Fiume Montone	a	44.3978	12.2050	Emilia-Romagna	IT
+Fiume Morello	a	37.4833	14.1333	Sicilien	IT
+Fiume Mucone	a	39.4833	16.2167	Kalabrien	IT
+Fiume Musone	a	43.4667	13.6333	The Marches	IT
+Fiume Naro	a	37.2333	13.6167	Sicilien	IT
+Fiume Natisone	a	45.9467	13.3686	Friuli Venezia Giulia	IT
+Fiume Natissa	a	45.7486	13.3532	Gorizia, Friuli Venezia Giulia	IT
+Fiume Nera	a	42.4329	12.4183	Umbrien	IT
+Fiume Nestore	a	42.9000	12.3833	Umbrien	IT
+Fiume Neto	a	39.2045	17.1460		IT
+Fiume Nevola	a	43.6500	13.1333	The Marches	IT
+Fiume Nicà	a	39.4833	17.0333	Kalabrien	IT
+Fiume Nievole	a	43.8167	10.8167	Toscana	IT
+Fiume Noce	a	39.9167	15.7500		IT
+Fiume Nordole	a	40.3000	9.1667	Sardinien	IT
+Fiume Novito	a	38.2667	16.3000		IT
+Fiume Ofanto	a	41.3602	16.1991	Provincia di Barletta - Andria - Trani, Apulien	IT
+Fiume Oglio	a	45.0333	10.6500	Lombardiet	IT
+Fiume Oliva	a	39.0833	16.0667		IT
+Fiume Olona	a	45.1000	9.3500	Lombardiet	IT
+Fiume Olpeta	a	42.5167	11.6000	Lazio	IT
+Fiume Ombrone	a	42.6600	11.0142		IT
+Fiume Orcia	a	42.9667	11.3500	Toscana	IT
+Fiume Oreto	a	38.1000	13.4000	Sicilien	IT
+Fiume Orfento	a	42.1500	13.9833	Abruzzo	IT
+Fiume Orte	a	42.2500	13.9500	Abruzzo	IT
+Fiume Osa	a	42.5500	11.1667	Toscana	IT
+Fiume Osento	a	42.2000	14.6000	Abruzzo	IT
+Fiume Padrogiano	a	40.9051	9.5401	Metropolitan City of Sassari, Sardinien	IT
+Fiume Paglia	a	42.7000	12.1833	Umbrien	IT
+Fiume Palistro	a	40.1833	15.1500	Kampanien	IT
+Fiume Palma	a	37.1500	13.7167	Sicilien	IT
+Fiume Panaro	a	44.9167	11.4167	Emilia-Romagna	IT
+Fiume Passirio	a	46.6660	11.1468	Bolzano, Sydtyrolen	IT
+Fiume Patemisco	a	40.5222	17.1019	Apulien	IT
+Fiume Pelau	a	39.7877	9.6699	Sardinien	IT
+Fiume Pescara	a	42.4648	14.2203	Abruzzo	IT
+Fiume Pesipo	a	38.9000	16.3333	Kalabrien	IT
+Fiume Petrace	a	38.4167	15.8667	Kalabrien	IT
+Fiume Piave	a	45.5306	12.7275	Provincia di Venezia, Veneto	IT
+Fiume Piave	a	46.4833	12.4500	Veneto	IT
+Fiume Piave Vecchia	a	45.6167	12.5833	Veneto	IT
+Fiume Picentino	a	40.6333	14.8333	Kampanien	IT
+Fiume Platani	a	37.3953	13.2706	Sicilien	IT
+Fiume Portatore	a	41.2833	13.2000	Lazio	IT
+Fiume Potenza	a	43.4167	13.6667	The Marches	IT
+Fiume Rabbi	a	44.2017	12.0219	Emilia-Romagna	IT
+Fiume Rapido	a	41.4333	13.8333	Lazio	IT
+Fiume Ratto	a	42.5167	13.0833	Lazio	IT
+Fiume Rava	a	41.6000	14.2500	Molise	IT
+Fiume Reale	a	40.8500	14.3000	Kampanien	IT
+Fiume Reno	a	44.5788	12.2444	Provincia di Ravenna, Emilia-Romagna	IT
+Fiume Rienza	a	46.7167	11.6500	Sydtyrolen	IT
+Fiume Ripiti	a	40.4167	15.2500	Kampanien	IT
+Fiume Ronco	a	44.3964	12.2067	Emilia-Romagna	IT
+Fiume Rubicone	a	44.0956	12.2607	Provincia di Forlì-Cesena, Emilia-Romagna	IT
+Fiume Ruzzo	a	42.5000	13.6500	Abruzzo	IT
+Fiume Sabato	a	41.1333	14.7500	Kampanien	IT
+Fiume Sacco	a	41.5167	13.5333	Lazio	IT
+Fiume Sagittario	a	42.1500	13.8167	Abruzzo	IT
+Fiume Saline	a	42.5236	14.1500	Abruzzo	IT
+Fiume Salinello	a	42.7833	13.9500	Abruzzo	IT
+Fiume Salito	a	37.4833	13.7667	Sicilien	IT
+Fiume Salso	a	37.1019	13.9461	Agrigento, Sicilien	IT
+Fiume Salso	a	37.6500	14.8167	Sicilien	IT
+Fiume Salto	a	42.3833	12.9000	Lazio	IT
+Fiume San Biagio	a	37.2500	13.5667	Sicilien	IT
+Fiume San Leonardo	a	37.9833	13.6833	Sicilien	IT
+Fiume Sangro	a	42.2351	14.5416	Provincia di Chieti, Abruzzo	IT
+Fiume Sant'Anna	a	37.2833	13.5833	Sicilien	IT
+Fiume Santerno	a	44.5667	11.9667	Emilia-Romagna	IT
+Fiume Santo	a	40.8333	8.3167	Sardinien	IT
+Fiume Santo	a	42.7050	9.2530	Upper Corsica, Korsika	FR
+Fiume Saraceno	a	39.8333	16.5167		IT
+Fiume Sarca	a	45.8777	10.8777	Provincia autonoma di Trento, Sydtyrolen	IT
+Fiume Sarmento	a	40.1667	16.4167	Basilicate	IT
+Fiume Sarno	a	40.7333	14.4667	Kampanien	IT
+Fiume Sava	a	41.4667	14.1000	Kampanien	IT
+Fiume Savio	a	44.3180	12.3396	Provincia di Ravenna, Emilia-Romagna	IT
+Fiume Savone	a	41.0833	13.9500	Kampanien	IT
+Fiume Savuto	a	39.0323	16.0993	Kalabrien	IT
+Fiume Sciaura	a	40.2667	15.8833	Basilicate	IT
+Fiume Secchia	a	45.0667	11.0000	Lombardiet	IT
+Fiume Sele	a	40.4817	14.9449		IT
+Fiume Sente	a	41.7667	14.5000	Molise	IT
+Fiume Serchio	a	43.7802	10.2702	Province of Pisa, Toscana	IT
+Fiume Serio	a	45.2667	9.7500	Lombardiet	IT
+Fiume Sesia	a	45.2450	8.5280	Provincia di Vercelli, Piedmont	IT
+Fiume Sieve	a	43.7667	11.4333	Toscana	IT
+Fiume Sile	a	45.4786	12.5828	Veneto	IT
+Fiume Silis	a	40.8378	8.5800	Sardinien	IT
+Fiume Silizza	a	46.5667	13.6833		AT
+Fiume Simbrivio	a	41.8667	13.1833	Lazio	IT
+Fiume Simeri	a	38.8667	16.7167		IT
+Fiume Simeto	a	37.4003	15.0896	Catania, Sicilien	IT
+Fiume Sinni	a	40.1532	16.6911		IT
+Fiume Sisto	a	41.2667	13.1500	Lazio	IT
+Fiume Sitzerri	a	39.6833	8.5667	Sardinien	IT
+Fiume Solofrone	a	40.3807	15.0012	Kampanien	IT
+Fiume Sordo	a	41.5833	14.2167	Molise	IT
+Fiume Sordo	a	42.7833	13.0167	Umbrien	IT
+Fiume Sosio	a	37.6000	13.2500	Sicilien	IT
+Fiume Soverato	a	38.7167	16.5500		IT
+Fiume Spöl	a	46.7000	10.1000		CH
+Fiume Stella	a	45.7358	13.0978	Friuli Venezia Giulia	IT
+Fiume Stella	a	45.8781	13.0694	Friuli Venezia Giulia	IT
+Fiume Stella Grande	a	45.8324	13.0865	Udine, Friuli Venezia Giulia	IT
+Fiume Strone	a	45.2667	10.0833	Lombardiet	IT
+Fiume Stura di Vallegrande	a	45.3000	7.4000	Piedmont	IT
+Fiume Tacina	a	38.9333	16.8833	Kalabrien	IT
+Fiume Tagliamento	a	45.6438	13.0997		IT
+Fiume Tagliamento	a	45.9273	12.9096	Udine, Friuli Venezia Giulia	IT
+Fiume Taglio	a	45.8836	13.0503	Udine, Friuli Venezia Giulia	IT
+Fiume Taloro	a	40.1333	8.9667	Sardinien	IT
+Fiume Tammaricchio	a	41.2667	14.8833	Kampanien	IT
+Fiume Tammaro	a	41.1500	14.8333	Kampanien	IT
+Fiume Tanagro	a	40.6333	15.2333	Kampanien	IT
+Fiume Tanaro	a	45.0167	8.7833	Piedmont	IT
+Fiume Tappone	a	41.4167	14.6667	Molise	IT
+Fiume Tara	a	40.5081	17.1575	Apulien	IT
+Fiume Taro	a	45.0000	10.2500	Emilia-Romagna	IT
+Fiume Tartaro	a	45.1167	11.2000	Veneto	IT
+Fiume Tavo	a	42.4833	14.0833	Abruzzo	IT
+Fiume Tavollo	a	43.9667	12.7500	The Marches	IT
+Fiume Tellaro	a	36.8333	15.1000	Sicilien	IT
+Fiume Temo	a	40.2833	8.4667	Sardinien	IT
+Fiume Tenna	a	43.2333	13.7833		IT
+Fiume Tesina	a	45.4833	11.6000	Veneto	IT
+Fiume Tevere	a	41.8914	12.4721	Città metropolitana di Roma Capitale, Lazio	IT
+Fiume Teverone	a	42.9333	12.6000	Umbrien	IT
+Fiume Ticino	a	45.1500	9.2333		CH
+Fiume Timavo	a	45.7872	13.5808	Friuli Venezia Giulia	IT
+Fiume Timeto	a	38.1500	14.9833	Sicilien	IT
+Fiume Tirino	a	42.1833	13.8333	Abruzzo	IT
+Fiume Tirso	a	39.8853	8.5403	Sardinien	IT
+Fiume Toce	a	45.9333	8.4833	Piedmont	IT
+Fiume Topino	a	43.0333	12.5000	Umbrien	IT
+Fiume Torcicoda	a	37.4833	14.1500	Sicilien	IT
+Fiume Tordino	a	42.7333	13.9833	Abruzzo	IT
+Fiume Torsa	a	45.8563	13.1003	Udine, Friuli Venezia Giulia	IT
+Fiume Torto	a	37.9667	13.7667	Sicilien	IT
+Fiume Trebbia	a	45.0667	9.6833	Emilia-Romagna	IT
+Fiume Trenico	a	40.3333	15.2833	Kampanien	IT
+Fiume Treste	a	42.0000	14.7167	Abruzzo	IT
+Fiume Trigno	a	42.0631	14.7970		IT
+Fiume Trionto	a	39.6167	16.7500	Kalabrien	IT
+Fiume Troina	a	37.8167	14.7667	Sicilien	IT
+Fiume Tronto	a	42.8946	13.9163	The Marches	IT
+Fiume Turano	a	42.4333	12.7833	Lazio	IT
+Fiume Tusciano	a	40.5798	14.8840	Kampanien	IT
+Fiume Ufente	a	41.3333	13.1667	Lazio	IT
+Fiume Ufita	a	41.1500	14.9333	Kampanien	IT
+Fiume Uso	a	44.1333	12.4667	Emilia-Romagna	IT
+Fiume Vallio	a	46.5667	12.5000	Veneto	IT
+Fiume Vara	a	44.1500	9.8833	Ligurien	IT
+Fiume Varmo	a	45.8861	12.9710	Udine, Friuli Venezia Giulia	IT
+Fiume Varmo (parte alta)	a	45.9268	12.9432	Udine, Friuli Venezia Giulia	IT
+Fiume Velino	a	42.5500	12.7167	Umbrien	IT
+Fiume Vella	a	42.0167	13.9333	Abruzzo	IT
+Fiume Venna	a	42.3667	14.3000	Abruzzo	IT
+Fiume Verde	a	42.1000	14.2333	Abruzzo	IT
+Fiume Verdura	a	37.4642	13.2027	Agrigento, Sicilien	IT
+Fiume Vetra	a	42.9333	11.5500	Toscana	IT
+Fiume Vezzola	a	42.6500	13.7167	Abruzzo	IT
+Fiume Vigi	a	42.8167	12.9167	Umbrien	IT
+Fiume Vitravo	a	39.1833	17.0833	Kalabrien	IT
+Fiume Vivo	a	42.9333	11.5167	Toscana	IT
+Fiume Volturno	a	41.0232	13.9258		IT
+Fiume Vomano	a	42.6527	14.0326	Abruzzo	IT
+Fiume Zagarellaro	a	39.4667	16.2333	Kalabrien	IT
+Fiume Zanca	a	43.0000	10.9333	Toscana	IT
+Fiume Zancona	a	42.9333	11.5167	Toscana	IT
+Fiume Zero	a	45.5222	12.4144	Veneto	IT
+Fiume Zittola	a	41.7833	14.1000	Abruzzo	IT
+Fiume a i Peri	a	42.5996	9.1541	Upper Corsica, Korsika	FR
+Fiume d'Olmo	a	42.4282	9.5431	Upper Corsica, Korsika	FR
+Fiume dei Monaci	a	37.3833	14.7833	Sicilien	IT
+Fiume della Monache	a	42.6000	13.7667	Abruzzo	IT
+Fiume di Camastra	a	37.2000	13.8000	Sicilien	IT
+Fiume di Caronia	a	38.0500	14.4333	Sicilien	IT
+Fiume di Fossa	a	42.2833	13.5167	Abruzzo	IT
+Fiume di Gargalangna	a	42.6048	9.1379	Upper Corsica, Korsika	FR
+Fiume di Pollina	a	38.0167	14.1667	Sicilien	IT
+Fiume di Posada	a	40.6500	9.7500	Sardinien	IT
+Fiume di Regino	a	42.6405	9.0074	Upper Corsica, Korsika	FR
+Fiume di Santa Susanna	a	42.4833	12.8167	Lazio	IT
+Fiume di Santo Stefano	a	38.0167	14.3500	Sicilien	IT
+Fiume di Tusa	a	38.0167	14.2667	Sicilien	IT
+Fiume di Vicari	a	37.8500	13.5667	Sicilien	IT
+Fiume di Zappulla	a	38.1333	14.7000	Sicilien	IT
+Fiume il Piesco	a	40.4667	15.8833	Basilicate	IT
+Fiume su Rizzolu	a	40.6167	8.9667	Sardinien	IT
+Fiume Áusa	a	45.7715	13.2448	Udine, Friuli Venezia Giulia	IT
+Fiumi Uniti	a	44.3932	12.2759	Provincia di Ravenna, Emilia-Romagna	IT
+Fiuminale	a	42.7041	9.4468	Upper Corsica, Korsika	FR
+La Fiumarella	a	40.7667	16.1167	Basilicate	IT
+La Fiumarella	a	40.9833	15.9167	Basilicate	IT
+Rio Fiumarello	a	41.5667	14.8167	Molise	IT
+Rio Fiume	a	42.0333	11.9167	Lazio	IT
+Rio Fiumenta	a	44.0470	11.1533	Provincia di Prato, Toscana	IT
+fiume Chiese	a	45.8574	10.5689	Provincia autonoma di Trento, Sydtyrolen	IT

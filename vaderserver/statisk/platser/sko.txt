@@ -1,0 +1,151 @@
++
+Skövde	T	58.3919	13.8799	Skövde kommun	SE	36842
+Skoghall	T	59.3317	13.4818	Hammarö kommun	SE	13605
+Skogstorp	T	59.3267	16.4935	Eskilstuna kommun	SE	2180
+Sköllersta	T	59.1409	15.3343	Hallsbergs kommun	SE	1079
+Skottsund	T	62.2919	17.3901	Sundsvalls kommun	SE	1052
+Skottorp	T	56.4469	12.9582	Laholms kommun	SE	512
+Skog	T	61.1649	16.8166	Söderhamns kommun	SE
+Skogshöjden	T	58.3229	12.2848	Trollhättan kommun	SE
+Skogstorp	T	56.9177	12.4318	Falkenbergs kommun	SE
+Skopje	T	41.9965	21.4314	Grad Skopje	MK	474889
+Skokie	T	42.0334	-87.7334	Illinois	US	64821
+Skonert	T	34.4358	-119.8276	Kalifornien	US	30944	Goleta
+Skopin	T	53.8250	39.5531	Rjazan	RU	24357
+Skoczów	T	49.8009	18.7877	Śląsk	PL	14810
+Skovlunde	T	55.7156	12.3980	Huvudstadsregionen	DK	14757
+Škofja Loka	T	46.1655	14.3063	Skofja Loka kommun	SI	11619
+Skovorodino	T	53.9837	123.9401	Amur	RU	10007
+Skødstrup	T	56.2635	10.3041	Mittjylland	DK	10000
+Skole	T	49.0377	23.5136	Lviv oblast	UA	6491
+Skowhegan	T	44.7651	-69.7192	Maine	US	6297
+Skogsbrinken	T	60.3485	25.0900	Nyland	FI	6144	Metsola
+Skoropuskovskiy	T	56.3667	38.1667	Moskva oblast	RU	5434
+Skoura	T	31.0626	-6.5525	Drâa-Tafilalet	MA	4730
+Skoútari	T	41.0187	23.5197	Mellersta Makedonien	GR	4666
+Skoki	T	52.6722	17.1611	Storpolens vojvodskap	PL	3972
+Skorodnoye	T	51.0710	37.2276	Belgorod	RU	3677
+Skórcz	T	53.7944	18.5256	Pomorze	PL	3564
+Skokovi	T	45.0314	15.9144	Federation of B&H	BA	3553
+Skotoússa	T	41.1284	23.3817	Mellersta Makedonien	GR	3248
+Skorokhodove	T	49.7744	35.0741	Poltava oblast	UA	3238
+Skörping	T	56.8363	9.8925	Nordjylland	DK	2971	Skørping
+Skópelos	T	39.1214	23.7269	Thessaly	GR	2886
+Skoonplaas	T	-25.7569	31.6361	Mpumalanga	ZA	2757
+Skodje	T	62.5047	6.6932	Møre og Romsdal	NO	2544
+Skovby	T	56.1567	9.9452	Mittjylland	DK	2489
+Skoura	T	33.5194	-4.5435	Fes-Meknes	MA	2479
+Škofljica	T	45.9841	14.5748	Municipality of Škofljica	SI	2209
+Skogn	T	63.7037	11.1926	Trøndelag fylke	NO	1935
+Skoppum	T	59.3861	10.4108	Vestfold fylke	NO	1713
+Skomlin	T	51.1709	18.3870	Łódź vojvodskap	PL	1656
+Skópelos	T	39.0292	26.4484	North Aegean	GR	1530
+Skolkovo	T	55.6878	37.3684	Moskva oblast	RU	1500
+Skołyszyn	T	49.7495	21.3366	Nedre Karpaternas vojvodskap	PL	1455
+Skotarske	T	48.7329	23.2652	Transkarpatiens oblast	UA	1413
+Skomielna Czarna	T	49.7271	19.8363	Lillpolens vojvodskap	PL	1400
+Skoroszyce	T	50.5965	17.3824	Opole vojvodskap	PL	1400
+Skotterud	T	59.9828	12.1282	Innlandet fylke	NO	1360
+Skorodystyk	T	49.5352	32.3127	Tjerkasy oblast	UA	1269
+Skodsborg	T	55.8225	12.5732	Huvudstadsregionen	DK	1229
+Skoger	T	59.7133	10.2536	Buskerud	NO	1206
+Skorogoszcz	T	50.7592	17.6820	Opole vojvodskap	PL	1200
+Skosarivka	T	47.4441	30.5263	Odessa oblast	UA	1007
+Skoki	T	52.1552	23.6329	Brest	BY	1000
+Skoúrta	T	38.2141	23.5514	Central Greece	GR	982
+Skórzec	T	52.1073	22.1305	Masoviens vojvodskap	PL	969
+Skoke	T	46.4858	15.6943	Municipality of Hoče–Slivnica	SI	967
+Skotína	T	40.0149	22.5524	Mellersta Makedonien	GR	953
+Skoutáros	T	39.2924	26.1340	North Aegean	GR	881
+Skotnice	T	49.6570	18.1342	Moravian-Silesian Region	CZ	878
+Skorošice	T	50.3085	17.0806	Olomouc Region	CZ	659
+Skoulikádo	T	37.8012	20.7849	Ionian Islands	GR	653
+Skourochóri	T	37.6856	21.3579	West Greece	GR	639
+Skowkale 10	T	49.1363	-121.9424	British Columbia	CA	623
+Skokomish	T	47.3334	-123.1574	Washington	US	617
+Skobelevo	T	42.6797	25.1975	Stara Zagora	BG	614
+Skorykivka	T	49.8150	32.0851	Tjerkasy oblast	UA	580
+Skopiá	T	40.7635	21.4104	Västra Makedonien	GR	563
+Škocjan	T	45.5336	13.7636	Urban Municipality of Koper	SI	546
+Skoronice	T	48.9813	17.1534	Södra Mähren	CZ	527
+Skopun	T	61.9029	-6.8823	Sandoy	FO	457
+Škocjan	T	45.9069	15.2913	Municipality of Škocjan	SI	246
+Skore	T	40.1072	20.3664	Gjirokastër County	AL
+Skoryky	T	49.5976	26.1407	Ternopil oblast	UA
+Lill-Skogbergssjön	s	64.0314	20.5763	Sävar, Umeå kommun	SE
+Lill-Skorvan	a	62.4128	14.0168	Vemdalen, Härjedalens kommun	SE
+Lill-Skorvtjärnen	s	62.6883	16.8486	Liden, Sundsvalls kommun	SE
+Lilla Skogsbotjärnen	s	60.6950	16.1796	Sundborn, Falu kommun	SE
+Lilla Skogssjön	s	57.3454	12.6330	Torestorp, Marks kommun	SE
+Lilla Skogssjön	s	57.3923	13.2984	Ambjörnarp, Tranemo kommun	SE
+Lilla Skogssjön	s	58.5639	14.3028	Beateberg, Töreboda kommun	SE
+Lilla Skogssjön	s	59.1333	17.9027	Grödinge, Botkyrka kommun	SE
+Lilla Skottjärnet	s	59.5336	12.4641	Glava, Arvika kommun	SE
+Lilla Skottsjö	s	57.2170	12.4442	Stamnared, Varbergs kommun	SE
+Lilla Skörjesjön	s	56.3508	15.0932	Bräkne-Hoby, Ronneby kommun	SE
+Nedre Skommartjärnen	s	60.3776	15.3483	Stora Tuna, Borlänge kommun	SE
+Nedre Skörmingsjön	s	62.0264	13.7487	Sveg, Härjedalens kommun	SE
+Nedre Skötvikstjärnen	s	61.7293	17.5434	Hudiksvall, Hudiksvalls kommun	SE
+Norra Skogstjärnen	s	59.5523	13.2283	Frykerud, Kils kommun	SE
+Norra Skomakarsjön	s	59.6588	14.4698	Grythyttan, Hällefors kommun	SE
+Skoaddejávri	s	68.0536	17.5889	Gällivare kommun	SE
+Skoaddejávri	s	68.0537	17.5522	Gällivare kommun	SE
+Skoarkkijávrátja	s	67.2568	17.8889	Jokkmokk, Jokkmokks kommun	SE
+Skobbegattsjön	s	65.0244	16.4480	Vilhelmina kommun	SE
+Skoboviken	s	58.0661	14.9876	Tranås kommun	SE
+Skofjärden	s	59.6713	17.6300	Sankt Per, Sigtuna kommun	SE
+Skofoderbäcken	a	63.9825	17.8575	Åsele kommun	SE
+Skofoderdalsbäcken	a	64.1850	18.3213	Fredrika, Åsele kommun	SE
+Skofoderloken	s	63.9610	17.6903	Åsele kommun	SE
+Skofodertjärnen	s	63.9387	18.1580	Björna, Örnsköldsviks kommun	SE
+Skofodertjärnen	s	63.9811	17.8524	Åsele kommun	SE
+Skofodertjärnen	s	64.1318	17.3402	Åsele kommun	SE
+Skofodertjärnen	s	64.2751	18.1833	Fredrika, Åsele kommun	SE
+Skogabysjö	s	56.5341	13.1381	Laholm, Laholms kommun	SE
+Skogabäcken	a	56.2987	13.2811	Örkelljunga kommun	SE
+Skogabäcken	a	57.3967	13.3679	Ambjörnarp, Tranemo kommun	SE
+Skogagölen	s	57.1608	13.0556	Kalv, Svenljunga kommun	SE
+Skogagölen	s	59.0051	15.2763	Svennevad, Hallsbergs kommun	SE
+Skogagölsbäcken	a	59.0116	15.2703	Svennevad, Hallsbergs kommun	SE
+Skogaretjärnet	s	59.4724	11.9290	Holmedal, Årjängs kommun	SE
+Skogasjön	s	57.2008	12.7640	Fagered, Falkenbergs kommun	SE
+Skogasjön	s	57.2996	12.9055	Mjöbäck, Svenljunga kommun	SE
+Skogasjön	s	58.9890	16.2836	Stora Malm, Katrineholms kommun	SE
+Skogasjön	s	59.0253	15.2773	Svennevad, Hallsbergs kommun	SE
+Skogatjärnen	s	57.7516	12.3504	Lerum, Lerums kommun	SE
+Skogaån	a	59.0107	15.2172	Hallsberg, Hallsbergs kommun	SE
+Skogbergstjärnen	s	64.0318	14.0522	Hotagen, Krokoms kommun	SE
+Skogbyggbäcken	a	64.0180	15.1517	Ström, Strömsunds kommun	SE
+Skogbysjön	s	60.1347	16.4855	By, Avesta kommun	SE
+Skogbäcken	a	64.4164	19.5977	Degerfors, Vindelns kommun	SE
+Skogbäcken	a	64.6910	16.0802	Vilhelmina kommun	SE
+Skogdamm	s	56.0985	13.7007	Brönnestad, Hässleholms kommun	SE
+Skogebäcken	a	62.8534	16.6199	Liden, Sundsvalls kommun	SE
+Skogedammen	s	57.9608	11.7776	Solberga, Kungälvs kommun	SE
+Skogeldstjärnen	s	61.0335	17.2404	Hamrånge, Gävle kommun	SE
+Skogens öga	s	58.8963	11.9449	Dals-Ed kommun	SE
+Skogforsen	a	65.0194	20.9943	Byske, Skellefteå kommun	SE
+Skoggylet	s	56.4355	14.4167	Örkened, Osby kommun	SE
+Skoggölen	s	57.2248	14.7973	Fröderyd, Vetlanda kommun	SE
+Skoghallsådran	a	59.3320	13.4628	Hammarö kommun	SE
+Skogkäringtjärnen	s	63.5213	13.1751	Kall, Åre kommun	SE
+Skogmyrbäcken	a	62.1538	15.2572	Ytterhogdal, Härjedalens kommun	SE
+Skogmöllebäcken	a	55.6191	13.5144	Veberöd, Lunds kommun	SE
+Skogsbergstjärnet	s	59.6254	13.0168	Brunskog, Arvika kommun	SE
+Skogsbosjön	s	58.2210	12.3009	Gärdhem, Trollhättan kommun	SE
+Skogsbrobäcken	a	63.0449	17.8398	Styrnäs, Kramfors kommun	SE
+Skogsbubäcken	a	60.7509	13.2199	Malung, Malung-Sälens kommun	SE
+Skogsbäck	a	58.5815	11.7962	Hede, Munkedals kommun	SE
+Skogsbäcken	a	57.9819	11.9748	Jörlanda, Stenungsunds kommun	SE
+Skogsbäcken	a	59.6868	13.0218	Brunskog, Arvika kommun	SE
+Skogsbäcken	a	61.7492	16.5772	Delsbo, Hudiksvalls kommun	SE
+Skogsbäcken	a	62.9054	16.6711	Liden, Sundsvalls kommun	SE
+Skogsbäcken	a	63.5312	15.8301	Hammerdal, Strömsunds kommun	SE
+Skogsbäcken	a	64.6247	13.6977	Frostviken, Strömsunds kommun	SE
+Skogsdalsbäcken	a	59.3012	12.7350	Gillberga, Säffle kommun	SE
+Skogsdammen	s	58.3657	16.5126	Mogata, Söderköpings kommun	SE
+Skogsgöl	s	57.1951	14.8858	Ramkvilla, Vetlanda kommun	SE
+Skogsgölen	s	56.8649	13.1119	Enslöv, Halmstads kommun	SE
+Skogsgölen	s	57.4703	16.4443	Misterhult, Oskarshamns kommun	SE
+Skogsgölen	s	57.5691	13.9529	Bondstorp, Vaggeryds kommun	SE
+Skogsgölen	s	57.9022	15.2456	Asby, Ydre kommun	SE

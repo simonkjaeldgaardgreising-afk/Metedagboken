@@ -1,0 +1,84 @@
+Haselhorst	T	52.5441	13.2374	State of Berlin	DE	16471
+Haselünne	T	52.6731	7.4867	Niedersachsen	DE	12562
+Hasenkamp	T	-31.5121	-59.8354	Entre Ríos	AR	4413
+Haselbach	T	48.2531	13.0561	Oberösterreich	AT	3041
+Haseldorf	T	53.6378	9.5915	Schleswig-Holstein	DE	1743
+Haselbach	T	48.6456	13.3896	Bayern	DE	1683
+Haselau	T	53.6618	9.6201	Schleswig-Holstein	DE	1125
+Hasel	T	47.6534	7.8972	Baden-Württemberg	DE	1115
+Haselund	T	54.5928	9.1826	Schleswig-Holstein	DE	875
+Haselbach	T	51.0667	12.4333	Thuringia	DE	799
+Haselbury Plucknett	T	50.8946	-2.7520	England	GB	744
+Hasenmoor	T	53.9007	9.9817	Schleswig-Holstein	DE	731
+Häselgehr	T	47.3167	10.5000	Tyrolen	AT	565
+Haselsdorfberg	T	46.9833	15.3333	Steiermark	AT	516
+Hasenufer	T	48.1975	14.2225	Oberösterreich	AT	505
+Hasenkrug	T	53.9849	9.8505	Schleswig-Holstein	DE	360
+Haserich	T	50.0333	7.3333	Rheinland-Pfalz	DE	224
+Haselbach	T	49.0035	12.6918	Bayern	DE
+Haselbachtal	T	51.2357	14.0258	Sachsen	DE
+Haseong	T	37.7195	126.6311	Gyeonggi-do	KR
+Håsemosstjärnet	s	59.6323	12.2934	Älgå, Arvika kommun	SE
+Hase	a	52.6949	7.2918	Niedersachsen	DE
+Hase-See	s	52.4106	7.9891	Niedersachsen	DE
+Hasel	a	47.6128	7.9065	Baden-Württemberg	DE
+Hasel	a	50.2333	9.3500	Hessen	DE
+Hasel	a	50.5258	10.4549	Thuringia	DE
+Hasel	a	51.0471	9.9208	Hessen	DE
+Hasel Bach	a	46.9333	16.0167	Steiermark	AT
+Haselbach	a	46.9500	15.7667	Steiermark	AT
+Haselbach	a	47.6333	14.5667	Steiermark	AT
+Haselbach	a	47.6512	8.2481	Baden-Württemberg	DE
+Haselbach	a	47.6895	7.5622	Baden-Württemberg	DE
+Haselbach	a	47.8000	11.4333	Bayern	DE
+Haselbach	a	48.2191	10.3151	Bayern	DE
+Haselbach	a	48.2733	10.4722	Bayern	DE
+Haselbach	a	48.3167	16.2667	Niederösterreich	AT
+Haselbach	a	48.3267	14.3125	Oberösterreich	AT
+Haselbach	a	48.3270	10.3714	Bayern	DE
+Haselbach	a	48.5531	15.8519	Niederösterreich	AT
+Haselbach	a	48.6315	13.3750	Bayern	DE
+Haselbach	a	48.7631	12.2223	Bayern	DE
+Haselbach	a	48.8000	9.6667	Baden-Württemberg	DE
+Haselbach	a	49.3221	12.0764	Bayern	DE
+Haselbach	a	49.7271	10.5325	Bayern	DE
+Haselbach	a	49.7726	10.4640	Bayern	DE
+Haselbach	a	49.8930	12.5367	Bayern	DE
+Haselbach	a	50.5296	9.3495	Hessen	DE
+Haselbach	a	50.5804	13.1440	Sachsen	DE
+Haselbach	a	50.7167	13.2667	Sachsen	DE
+Haselbach	a	50.7193	11.3991	Thuringia	DE
+Haselbach	a	50.9857	9.6912	Hessen	DE
+Haselbach	a	51.2533	13.9745	Sachsen	DE
+Haselbach	a	51.4916	10.9727		DE
+Haseldorfer Binnenelbe	a	53.6714	9.5414	Schleswig-Holstein	DE
+Haselgraben	a	49.6625	11.0916	Upper Franconia, Bayern	DE
+Haselleitgraben	a	47.1667	15.3667	Steiermark	AT
+Haselrieslaine	a	47.6477	11.3167	Bayern	DE
+Haselsee	s	47.6977	11.3243	Bayern	DE
+Haselunder Au	a	54.5885	9.1446	Schleswig-Holstein	DE
+Hasenbach	a	47.7500	13.6667	Oberösterreich	AT
+Hasenbach	a	50.1593	7.7232	Rheinland-Pfalz	DE
+Hasenbach	a	50.2800	7.8734	Rheinland-Pfalz	DE
+Hasenbeeke	a	52.0669	10.5709	Niedersachsen	DE
+Hasenburger Bach	a	53.2117	10.4137	Niedersachsen	DE
+Hasengraben	a	49.5874	11.0680	Bayern	DE
+Hasenlooweiher	s	47.4827	9.0833	Wahlkreis Wil, Saint Gallen	CH
+Hasensee	s	47.6075	8.8302	Bezirk Frauenfeld, Thurgau	CH
+Hasensee	s	47.6082	8.8275	Bezirk Frauenfeld, Thurgau	CH
+Hasensee	s	54.2629	9.8590	Schleswig-Holstein	DE
+Hasenteich	s	51.4500	13.9833	Brandenburg	DE
+Hasesee	s	47.6078	8.8291	Thurgau	CH
+Hasetjørna	s	69.3292	29.4523	Sør-Varanger, Finnmark fylke	NO
+Häsebach	a	52.9681	10.4024	Niedersachsen	DE
+Häsel-Bach	a	50.6577	10.5688	Thuringia	DE
+Håsetgroi	a	60.5797	6.5372	Voss, Vestland fylke	NO
+Håsettjørni	s	60.5777	6.5440	Voss, Vestland fylke	NO
+Hasen	o	59.1309	11.8163	Nössemark, Dals-Ed kommun	SE
+Hasenberg	o	58.0495	15.4848	Kisa, Kinda kommun	SE
+Hasenbjär	o	55.5896	13.1357	Malmö kommun	SE
+Haserås	o	59.0993	12.6673	Mo, Åmåls kommun	SE
+Hases	o	60.2907	15.9081	Hedemora kommun	SE
+Håsekärr	o	57.9697	11.9488	Jörlanda, Stenungsunds kommun	SE
+Håsentorp	o	58.7554	14.0509	Fredsberg, Töreboda kommun	SE
+Håsentorp	o	58.7559	14.0244	Färed, Mariestads kommun	SE

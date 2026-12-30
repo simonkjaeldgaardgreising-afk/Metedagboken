@@ -1,0 +1,58 @@
+Sanddrif	T	-33.9830	23.9958	Östra Kapprovinsen	ZA	4065
+Sanddalsbäck	a	57.0821	14.8909	Söraby, Växjö kommun	SE
+Sanddalsbäcken	a	58.0831	13.8701	Vättak, Tidaholms kommun	SE
+Sanddalsbäcken	a	62.4497	17.0182	Selånger, Sundsvalls kommun	SE
+Sanddalsbäcken	a	62.5297	17.3319	Timrå kommun	SE
+Nedre Sanddalsbekken	a	61.3227	8.8962	Øystre Slidre, Innlandet fylke	NO
+Sanddalsbekken	a	58.9125	5.8726	Sandnes, Rogaland fylke	NO
+Sanddalsbekken	a	63.1428	10.4580	Melhus, Trøndelag fylke	NO
+Sanddalselva	a	60.0402	5.6380	Tysnes, Vestland fylke	NO
+Sanddalselva	a	60.9560	5.2053	Gulen, Vestland fylke	NO
+Sanddalselva	a	62.1017	5.8673	Volda, Møre og Romsdal	NO
+Sanddalstjednet	s	61.3252	8.9098	Øystre Slidre, Innlandet fylke	NO
+Sanddalstjørna	s	59.9787	5.4032	Tysnes, Vestland fylke	NO
+Sanddalstjørna	s	61.2301	5.0834	Hyllestad, Vestland fylke	NO
+Sanddalsvatnet	s	60.6280	7.5508	Ulvik, Vestland fylke	NO
+Sanddalsvatnet	s	61.7352	6.5856	Gloppen, Vestland fylke	NO
+Sanddalsvatnet	s	62.0993	5.8673	Volda, Møre og Romsdal	NO
+Sanddalsvatnet	s	63.1352	10.4741	Melhus, Trøndelag fylke	NO
+Sanddalsvatnet,nedre	s	59.3070	6.7469	Hjelmeland, Rogaland fylke	NO
+Sanddiket	a	68.7277	17.7897	Lavangen, Troms fylke	NO
+Sanddikjbekken	a	62.9113	10.1999	Midtre Gauldal, Trøndelag fylke	NO
+Sanddikkbekken	a	65.1075	11.7138	Leka, Trøndelag fylke	NO
+Øvre Sanddalsbekken	a	61.3378	8.8881	Øystre Slidre, Innlandet fylke	NO
+Øvre Sanddalsvatnet	s	59.3198	6.7401	Hjelmeland, Rogaland fylke	NO
+Sanddal	o	57.0082	16.8724	Föra, Borgholms kommun	SE
+Sanddal	o	58.2765	14.2717	Norra Fågelås, Hjo kommun	SE
+Sanddal	o	59.7009	18.4052	Rö, Norrtälje kommun	SE
+Sanddal	o	59.8554	18.1242	Almunge, Uppsala kommun	SE
+Sanddala	o	55.9083	14.0560	Everöd, Kristianstads kommun	SE
+Sanddalen	o	55.5793	13.3102	Hyby, Svedala kommun	SE
+Sanddalen	o	56.4549	14.7328	Almundsryd, Tingsryds kommun	SE
+Sanddalen	o	56.4979	15.0788	Södra Sandsjö, Tingsryds kommun	SE
+Sanddalen	o	56.6185	15.2731	Älmeboda, Tingsryds kommun	SE
+Sanddalen	o	57.4818	12.5921	Berghem, Marks kommun	SE
+Sanddalen	o	58.3689	13.3304	Synnerby, Skara kommun	SE
+Sanddalen	o	58.4822	15.4285	Flistad, Linköpings kommun	SE
+Sanddalen	o	58.4866	15.3084	Klockrike, Motala kommun	SE
+Sanddalen	o	58.5713	15.5190	Stjärnorp, Linköpings kommun	SE
+Sanddalen	o	59.0067	12.6328	Tösse, Åmåls kommun	SE
+Sanddalen	o	59.5368	15.1208	Nora kommun	SE
+Sanddalen	o	59.8375	18.8035	Roslags-Bro, Norrtälje kommun	SE
+Sanddalen	o	59.8843	18.4994	Edsbro, Norrtälje kommun	SE
+Sanddalen	o	59.9290	12.2633	Eda kommun	SE
+Sanddalen	o	60.3428	15.4855	Silvberg, Säters kommun	SE
+Sanddalen	o	60.9557	16.4219	Ockelbo kommun	SE
+Sanddalen	o	63.1946	18.4226	Nätra, Örnsköldsviks kommun	SE
+Sanddalslund	o	58.0153	14.5601	Gränna, Jönköpings kommun	SE
+Sanddalsmossen	o	60.5673	17.8225	Hållnäs, Tierps kommun	SE
+Sanddalstorpet	o	57.3278	12.5416	Öxnevalla, Marks kommun	SE
+Sanddamm	o	57.2132	12.1226	Ås, Varbergs kommun	SE
+Sanddamm	o	57.2146	12.1488	Värö, Varbergs kommun	SE
+Sanddal	o	55.5476	9.7258	Fredericia Kommune, Syddanmark	DK
+Sanddal	o	58.9571	5.6857	Stavanger, Rogaland fylke	NO
+Sanddal	o	60.1833	5.7667	Bjørnafjorden, Vestland fylke	NO
+Sanddal	o	61.7451	6.5733	Gloppen, Vestland fylke	NO
+Sanddrevsviken	v	58.4555	16.5648	Å, Norrköpings kommun	SE
+Västra Sanddamm	v	57.2182	12.1320	Värö, Varbergs kommun	SE
+Östra Sanddamm	v	57.2139	12.1548	Värö, Varbergs kommun	SE

@@ -1,0 +1,92 @@
+Lantana	T	26.5867	-80.0520	Florida	US	11136
+Lantana	T	33.0907	-97.1242	Texas	US	6874
+Lanton	T	44.7071	-1.0397	New Aquitaine	FR	5765
+Lantapan	T	7.9978	125.0278	Norra Mindanao	PH	5021
+La Lantejuela	T	37.3535	-5.2248	Andalusien	ES	3834
+Lantzville	T	49.2454	-124.0755	British Columbia	CA	3817
+Lantangan	T	11.5882	123.3256	Västra Visayas	PH	3103
+Lantian	T	31.9240	108.8879	Chongqing	CN	2644
+Lantebung	T	-5.0797	119.4665	Sulawesi Selatan	ID	2400
+Lantangan	T	12.1982	123.2710	Bikolregionen	PH	2385
+Lantangan	T	11.3860	122.8887	Västra Visayas	PH	2252
+Lantz	T	44.9834	-63.4820	Nova Scotia	CA	2229
+Lantriac	T	45.0005	4.0044	Auvergne-Rhône-Alpes	FR	1680
+Lanta	T	43.5608	1.6545	Occitanie	FR	1373
+Lantian	T	27.0250	109.2947	Guizhou	CN	1292
+Lantrativka	T	49.9395	38.2616	Luhansk oblast	UA	1268
+Lantic	T	48.6059	-2.8825	Bretagne	FR	1167
+Lantosque	T	43.9745	7.3117	Provence-Alpes-Côte d'Azur	FR	1063
+Lantin	T	50.6887	5.5246	Vallonien	BE	737
+Lantéfontaine	T	49.2493	5.9052	Grand Est	FR	715
+Lantignié	T	46.1473	4.6232	Auvergne-Rhône-Alpes	FR	667
+Lantziego / Lanciego	T	42.5625	-2.5134	Baskien	ES	640
+Lantheuil	T	49.2673	-0.5188	Normandie	FR	621
+Lantremange	T	50.7117	5.2958	Vallonien	BE	578
+Lanteira	T	37.1687	-3.1382	Andalusien	ES	489
+Lantadilla	T	42.3408	-4.2787	Kastilien-Leon	ES	442
+Lanta Timur	T	-8.6180	118.9994	West Nusa Tenggara	ID
+Lantang	T	23.4138	114.9329	Guangdong	CN
+Lantebaru	T	-8.6321	118.7736	West Nusa Tenggara	ID
+Lantera	T	-6.3780	105.8233	Banten	ID
+Lantian	T	23.8629	114.2268	Guangdong	CN
+Lantian	T	25.1344	117.8736	Fujian	CN
+Lantian	T	29.9068	118.0871	Anhui	CN
+Lantz	T	43.0000	-1.6167	Navarra	ES
+Lantalampstjärnarna	s	62.2514	16.1487	Torp, Ånge kommun	SE
+Lantartjärnen	s	61.6264	14.1266	Lillhärdal, Härjedalens kommun	SE
+Lantjärnen	s	59.7515	12.9103	Brunskog, Arvika kommun	SE
+Lantjärv	s	65.8729	23.3388	Nederkalix, Kalix kommun	SE
+Lantmätarbäcken	a	61.9832	13.5000	Lillhärdal, Härjedalens kommun	SE
+Lantmätarhålet	a	63.2349	16.3826	Ragunda kommun	SE
+Lantmätartjärnarna	s	63.7291	14.3463	Föllinge, Krokoms kommun	SE
+Lantmätartjärnen	s	62.5801	16.9368	Indal, Sundsvalls kommun	SE
+Lantmätartjärnen	s	62.8667	12.6854	Storsjö, Bergs kommun	SE
+Lantmäteritjärnen	s	64.9505	19.0416	Norsjö kommun	SE
+Lanttijärvi	s	65.8748	23.3384	Nederkalix, Kalix kommun	SE
+Lanttojärvi	s	67.4602	22.6414	Junosuando, Pajala kommun	SE
+Lanttojärvi	s	67.4718	21.2160	Gällivare kommun	SE
+Lilla Lantjärnen	s	59.7431	12.9137	Brunskog, Arvika kommun	SE
+Läntinen Matkajärvi	s	66.3000	23.2833	Norrbotten	SE
+Lantastenviemäri	a	64.2715	24.7455	Ylivieska, Norra Österbotten	FI
+Lantefjellsvatnet	s	60.3274	5.1049	Øygarden, Vestland fylke	NO
+Lanterinoja	a	64.3539	23.9846	Ylivieska, Norra Österbotten	FI
+Lanterne	a	47.7332	6.0447	Haute-Saône, Bourgogne-Franche-Comté	FR
+Lantikkalampi	s	67.3233	24.9459	Tunturi-Lappi, Lappland	FI
+Lantinen	s	65.6766	29.6453	Koillismaa, Norra Österbotten	FI
+Lantonlampi	s	66.8071	27.4390	Itä-Lappi, Lappland	FI
+Lantonmukka	a	67.8597	25.4266	Tunturi-Lappi, Lappland	FI
+Lantonoja	a	64.6694	25.8655	Oulu, Norra Österbotten	FI
+Lanttioja	a	65.7694	27.9872	Koillismaa, Norra Österbotten	FI
+Lanttolampi	s	64.7401	27.9246	Kehys-Kainuu, Kajanaland	FI
+Läntinen	s	62.8592	28.0543	Kuopio, Landskapet Norra Savolax	FI
+Läntinen	s	64.5606	24.8083	Raahe, Norra Österbotten	FI
+Läntinen Palokotajärvi	s	68.8658	28.7472	Pohjois-Lappi, Lappland	FI
+Läntisjärvi	s	65.0478	24.7332	Oulu, Norra Österbotten	FI
+Läntisoja	a	64.1793	23.9614	Ylivieska, Norra Österbotten	FI
+Lanta	o	60.3298	12.8647	Östmark, Torsby kommun	SE
+Lantbogården	o	57.9863	13.3202	Broddarp, Herrljunga kommun	SE
+Lantbogården	o	58.1860	13.3451	Ullene, Falköpings kommun	SE
+Lanteryd	o	55.5459	13.6160	Blentarp, Sjöbo kommun	SE
+Lantgården	o	60.2062	17.8906	Film, Östhammars kommun	SE
+Lanthöjden	o	58.6297	14.1742	Fägre, Töreboda kommun	SE
+Lanthöjen	o	58.3478	14.2429	Hjo kommun	SE
+Lantjärv	o	65.8581	23.3379	Nederkalix, Kalix kommun	SE
+Lantmätargården	o	56.7729	16.3157	Åby, Kalmar kommun	SE
+Lantmätartorp	o	59.6535	17.4168	Övergran, Håbo kommun	SE
+Lantnäs	o	64.0728	20.7121	Bygdeå, Robertsfors kommun	SE
+Lantto	o	66.3744	23.6550	Övertorneå kommun	SE
+Lantvallen	o	63.9504	20.7959	Bygdeå, Robertsfors kommun	SE
+Lantee	o	64.1724	28.6715	Kajaani, Kajanaland	FI
+Lanteennummi	o	60.9033	24.6038	Hämeenlinna, Egentliga Tavastland	FI
+Lantela	o	63.1854	23.5590	Järviseutu, Södra Österbotten	FI
+Lantonen	o	61.2262	23.9488	Etelä-Pirkanmaa, Birkaland	FI
+Lantonmäki	o	64.2616	28.4151	Kajaani, Kajanaland	FI
+Lantonperä	o	65.7915	25.3053	Kemi-Tornio, Lappland	FI
+Lantonpuoli	o	66.6943	24.4991	Torniolaakso, Lappland	FI
+Lantta	o	61.1067	27.5289	Lappeenranta, Södra Karelen	FI
+Lantula	o	61.3308	23.1209	Lounais-Pirkanmaa, Birkaland	FI
+Läntinen	o	62.7011	23.0917	Seinäjoki, Södra Österbotten	FI
+Läntisranta	o	62.6957	23.7682	Kuusiokunnat, Södra Österbotten	FI
+Läntisranta	o	64.5069	24.9271	Raahe, Norra Österbotten	FI
+Länttä	o	63.6273	24.1074	Kokkola, Mellersta Österbotten	FI
+Länttä-Tenhola	o	63.1878	25.0099	Saarijärvi-Viitasaari, Mellersta Finland	FI

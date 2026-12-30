@@ -1,0 +1,610 @@
+Holmeja	T	55.5560	13.2755	Svedala kommun	SE
+Holmesburg	T	40.0415	-75.0280	Pennsylvania	US	28046
+Holmen	T	43.9633	-91.2562	Wisconsin	US	9651
+Holmestrand kommun	T	59.4876	10.3176	Vestfold fylke	NO	6135	Holmestrand
+Holmes Chapel	T	53.2014	-2.3574	England	GB	5605
+Holmes Beach	T	27.4953	-82.7109	Florida	US	4199
+Holmesville	T	-32.9167	151.5833	New South Wales	AU	1326
+Holmesfield	T	53.2954	-1.5176	England	GB	753
+Holme	T	52.4759	-0.2454	England	GB	636
+Holme	T	59.6514	5.1614	Vestland fylke	NO	623
+Holmedalssjön	s	59.4662	11.9502	Holmedal, Årjängs kommun	SE
+Holmegilstjärnet	s	59.2014	12.1310	Torrskog, Bengtsfors kommun	SE
+Holmelöken	s	58.7392	11.7067	Naverstad, Tanums kommun	SE
+Holmensbäcken	a	62.4617	17.5423	Tynderö, Timrå kommun	SE
+Holmenstorpagölen	s	57.3581	14.7773	Skepperstad, Sävsjö kommun	SE
+Holmerödbäcken	a	58.3783	11.5503	Brastad, Lysekils kommun	SE
+Holmeshultasjön	s	57.2216	14.8274	Fröderyd, Vetlanda kommun	SE
+Holmesjöbäcken	a	57.8445	12.1653	Bergum, Göteborgs kommun	SE
+Holmesjöbäcken	a	57.8897	12.3139	Östad, Lerums kommun	SE
+Holmesjön	s	57.8547	12.1730	Stora Lundby, Lerums kommun	SE
+Holmesjön	s	57.8920	12.2936	Stora Lundby, Lerums kommun	SE
+Holmesjön	s	58.4710	11.8781	Valbo-Ryr, Munkedals kommun	SE
+Holmesjön	s	59.6170	11.7795	Östervallskog, Årjängs kommun	SE
+Holmetjärnen	s	57.8571	12.1775	Stora Lundby, Lerums kommun	SE
+Holmetjärnen	s	59.0470	11.7667	Dals-Ed kommun	SE
+Holmetjärnen	s	59.1602	11.9180	Torrskog, Bengtsfors kommun	SE
+Holmetjärnen	s	59.5079	12.2409	Silbodal, Årjängs kommun	SE
+Holmetjärnen	s	59.5972	11.9843	Östervallskog, Årjängs kommun	SE
+Holmetjärnet	s	58.9091	12.2592	Steneby, Bengtsfors kommun	SE
+Holmetjärnet	s	59.0715	12.3667	Laxarby, Bengtsfors kommun	SE
+Holmetjärnet	s	59.0967	12.2402	Ärtemark, Bengtsfors kommun	SE
+Holmetjärnet	s	59.0970	12.3022	Laxarby, Bengtsfors kommun	SE
+Holmetjärnsdyveln	s	59.5990	11.9883	Östervallskog, Årjängs kommun	SE
+Holmevatten	s	57.9972	11.9789	Spekeröd, Stenungsunds kommun	SE
+Holmevatten	s	58.0841	11.9000	Ödsmål, Stenungsunds kommun	SE
+Holmevatten	s	58.6863	11.7133	Krokstad, Munkedals kommun	SE
+Holmevattensbäcken	a	58.2144	12.0749	Hjärtum, Lilla Edets kommun	SE
+Holmevattnet	s	58.0434	12.3449	Hålanda, Ale kommun	SE
+Holmevattnet	s	58.2143	12.0721	Hjärtum, Lilla Edets kommun	SE
+Holmevattnet	s	58.4514	11.8661	Valbo-Ryr, Munkedals kommun	SE
+Holmevattnet	s	58.5375	11.7427	Hede, Munkedals kommun	SE
+Holmevattnet	s	58.6477	11.8958	Sanne, Munkedals kommun	SE
+Holmevattnet	s	58.6694	11.6538	Mo, Tanums kommun	SE
+Holmevattnet	s	58.7531	11.8424	Lerdal, Färgelanda kommun	SE
+Holmevattnet	s	58.9442	11.9340	Dals-Ed kommun	SE
+Holmevattnet	s	58.9480	12.0099	Håbol, Dals-Ed kommun	SE
+Lilla Holmevatten	s	57.9929	11.9453	Jörlanda, Stenungsunds kommun	SE
+Lilla Holmevatten	s	58.0464	12.0088	Ucklum, Stenungsunds kommun	SE
+Lilla Holmevatten	s	58.0990	12.0684	Västerlanda, Lilla Edets kommun	SE
+Lilla Holmevatten	s	58.7225	11.7316	Krokstad, Munkedals kommun	SE
+Lilla Holmevattnet	s	58.2177	11.9972	Hjärtum, Uddevalla kommun	SE
+Stora Holmesjön	s	57.8500	12.1667	Västra Götaland	SE
+Stora Holmevatten	s	57.9867	11.9336	Jörlanda, Stenungsunds kommun	SE
+Stora Holmevatten	s	58.0240	12.0615	Västerlanda, Lilla Edets kommun	SE
+Stora Holmevatten	s	58.0476	12.0336	Ucklum, Stenungsunds kommun	SE
+Stora Holmevatten	s	58.1028	12.0688	Västerlanda, Lilla Edets kommun	SE
+Stora Holmevatten	s	58.7399	11.6888	Naverstad, Tanums kommun	SE
+Stora Holmevatten	s	58.7424	11.7183	Krokstad, Munkedals kommun	SE
+Stora Holmevattnet	s	58.2259	12.0084	Grinneröd, Uddevalla kommun	SE
+Holme Rokketjenn	s	58.4307	8.5753	Arendal, Agder fylke	NO
+Holme Å	a	55.6557	8.5806	Syddanmark	DK
+Holmebekken	a	59.5385	11.3498	Indre Østfold, Østfold fylke	NO
+Holmebekken	a	60.5410	9.7422	Sør-Aurdal, Innlandet fylke	NO
+Holmebekkjen	a	58.7257	6.9212	Kvinesdal, Agder fylke	NO
+Holmedalsbotnavatnet	s	59.8233	5.9444	Kvinnherad, Vestland fylke	NO
+Holmedalsvatnet	s	59.7695	5.2931	Bømlo, Vestland fylke	NO
+Holmedalsvatnet	s	59.8168	5.4024	Stord, Vestland fylke	NO
+Holmeelva	a	69.1847	17.3861	Senja, Troms fylke	NO
+Holmeelva	a	69.9468	19.2039	Karlsøy, Troms fylke	NO
+Holmeidelva	a	62.9462	8.2958	Tingvoll, Møre og Romsdal	NO
+Holmeidvatnet	s	62.9509	8.2784	Tingvoll, Møre og Romsdal	NO
+Holmejávri	s	68.5913	23.2902	Tunturi-Lappi, Lappland	FI
+Holmelaelva	a	69.3265	18.3717	Senja, Troms fylke	NO
+Holmelia	s	58.2902	6.9848	Kvinesdal, Agder fylke	NO
+Holmelibekken	a	58.6069	6.6968	Sirdal, Agder fylke	NO
+Holmelivatnet	s	58.4603	6.4285	Lund, Rogaland fylke	NO
+Holmelv	a	66.2833	13.6333	Nordland fylke	NO
+Holmelva	a	68.3626	17.4757	Narvik, Nordland fylke	NO
+Holmelva	a	68.4715	17.2764	Evenes, Nordland fylke	NO
+Holmelva	a	68.7640	15.8115	Sortland, Nordland fylke	NO
+Holmelva	a	68.7985	17.7690	Lavangen, Troms fylke	NO
+Holmelva	a	68.8846	17.6682	Salangen, Troms fylke	NO
+Holmelva	a	69.1202	19.0906	Balsfjord, Troms fylke	NO
+Holmelva	a	69.2707	19.2288	Balsfjord, Troms fylke	NO
+Holmelva	a	69.4530	18.8954	Balsfjord, Troms fylke	NO
+Holmelva	a	69.5658	18.9573	Tromsø, Troms fylke	NO
+Holmemelva	a	62.6125	7.5646	Rauma, Møre og Romsdal	NO
+Holmen	s	59.1487	10.1294	Sandefjord, Vestfold fylke	NO
+Holmen	s	59.4948	8.9174	Midt-Telemark, Telemark fylke	NO
+Holmenbekken	a	59.2371	9.9129	Larvik, Vestfold fylke	NO
+Holmengrena	a	68.8660	19.0712	Målselv, Troms fylke	NO
+Holmengråvatnet	s	69.8280	30.2010	Sør-Varanger, Finnmark fylke	NO
+Holmentjenna	s	60.0260	9.4793	Sigdal, Buskerud	NO
+Holmenvatnet	s	59.9995	10.4323	Bærum, Akershus fylke	NO
+Holmenvatnet	s	70.7356	23.2347	Hammerfest, Finnmark fylke	NO
+Holmer See	s	54.4918	9.7142	Schleswig-Holstein	DE
+Holmer See	s	54.5340	8.9432	Schleswig-Holstein	DE
+Holmer Teiche	s	53.2541	9.8738	Niedersachsen	DE
+Holmesetelva	a	62.5366	6.4001	Ålesund, Møre og Romsdal	NO
+Holmeslettbekken	a	69.1174	19.7372	Balsfjord, Troms fylke	NO
+Holmestadtjørni	s	61.5373	7.7278	Luster, Vestland fylke	NO
+Holmesvatnet	s	58.2971	7.0244	Kvinesdal, Agder fylke	NO
+Holmetjednputten	s	60.9365	9.6681	Etnedal, Innlandet fylke	NO
+Holmetjenn	s	58.4798	8.3616	Birkenes, Agder fylke	NO
+Holmetjenn	s	58.5295	8.7597	Arendal, Agder fylke	NO
+Holmetjern	s	59.1221	11.7157	Aremark, Østfold fylke	NO
+Holmetjern	s	59.6576	11.6655	Marker, Østfold fylke	NO
+Holmetjern	s	59.7487	11.3401	Indre Østfold, Østfold fylke	NO
+Holmetjern	s	59.9211	9.7789	Modum, Buskerud	NO
+Holmetjern	s	60.0853	10.7733	Nittedal, Akershus fylke	NO
+Holmetjern	s	60.1788	10.1262	Ringerike, Buskerud	NO
+Holmetjern	s	60.3432	9.4800	Flå, Buskerud	NO
+Holmetjern	s	60.5643	9.2690	Nesbyen, Buskerud	NO
+Holmetjern	s	60.6442	9.4852	Sør-Aurdal, Innlandet fylke	NO
+Holmetjerna	s	60.5448	10.4515	Gran, Innlandet fylke	NO
+Holmetjernbekken	a	60.3136	10.0074	Ringerike, Buskerud	NO
+Holmetjernet	s	59.2036	11.3929	Halden, Østfold fylke	NO
+Holmetjernet	s	59.7602	11.0813	Enebakk, Akershus fylke	NO
+Holmetjernet	s	60.3522	9.7704	Ringerike, Buskerud	NO
+Holmetjernet	s	60.4545	10.1366	Ringerike, Buskerud	NO
+Holmetjernet	s	60.5533	10.3850	Søndre Land, Innlandet fylke	NO
+Holmetjernet	s	60.7005	9.2291	Gol, Buskerud	NO
+Holmetjernet	s	60.9380	9.6725	Etnedal, Innlandet fylke	NO
+Holmetjernet	s	61.1577	9.2756	Øystre Slidre, Innlandet fylke	NO
+Holmetjødn	s	58.5433	6.7988	Sirdal, Agder fylke	NO
+Holmetjødnbekken	a	58.5714	6.8242	Kvinesdal, Agder fylke	NO
+Holmetjønn	s	58.5561	7.8958	Evje og Hornnes, Agder fylke	NO
+Holmetjønn	s	58.6803	8.6632	Åmli, Agder fylke	NO
+Holmetjønn	s	59.6323	9.3891	Notodden, Telemark fylke	NO
+Holmetjønnan	s	60.0100	8.7857	Tinn, Telemark fylke	NO
+Holmetjønnbekken	a	60.0415	8.5258	Tinn, Telemark fylke	NO
+Holmetjørn	s	58.4380	8.2883	Birkenes, Agder fylke	NO
+Holmetjørn	s	58.5935	6.9262	Kvinesdal, Agder fylke	NO
+Holmetjørn	s	58.7251	8.6394	Vegårshei, Agder fylke	NO
+Holmetjørn	s	59.0096	7.5941	Bygland, Agder fylke	NO
+Holmetjørn	s	59.6368	9.1570	Notodden, Telemark fylke	NO
+Holmetjørn	s	59.9088	8.6214	Tinn, Telemark fylke	NO
+Holmetjørn	s	60.3222	8.6791	Nore og Uvdal, Buskerud	NO
+Holmetjørn,store	s	59.4922	8.7758	Seljord, Telemark fylke	NO
+Holmetjørna	s	58.0991	7.5041	Lindesnes, Agder fylke	NO
+Holmetjørna	s	58.5415	6.6851	Flekkefjord, Agder fylke	NO
+Holmetjørna	s	58.5928	8.0463	Birkenes, Agder fylke	NO
+Holmetjørna,l	s	64.5195	13.4421	Lierne, Trøndelag fylke	NO
+Holmetjørnan	s	60.2991	8.6448	Nore og Uvdal, Buskerud	NO
+Holmetjørnan,store	s	60.0464	8.5366	Tinn, Telemark fylke	NO
+Holmetjørnan,vesle	s	60.0462	8.5464	Tinn, Telemark fylke	NO
+Holmetjørnane	s	60.2832	7.6937	Nore og Uvdal, Buskerud	NO
+Holmetjørnane	s	61.1690	5.6529	Høyanger, Vestland fylke	NO
+Holmetjørnane	s	61.2849	5.2792	Fjaler, Vestland fylke	NO
+Holmetjørnbekken	a	59.9206	8.6208	Tinn, Telemark fylke	NO
+Holmetjørnet	s	61.4186	10.2719	Ringebu, Innlandet fylke	NO
+Holmetjørni	s	58.5756	6.8244	Kvinesdal, Agder fylke	NO
+Holmetjørni	s	59.6711	8.3757	Seljord, Telemark fylke	NO
+Holmetjørni	s	60.0095	9.3745	Rollag, Buskerud	NO
+Holmetjørni	s	60.0103	8.7946	Tinn, Telemark fylke	NO
+Holmevann	s	58.1311	6.7611	Farsund, Agder fylke	NO
+Holmevannet	s	58.3501	7.7361	Vennesla, Agder fylke	NO
+Holmevannet	s	58.3883	8.3607	Grimstad, Agder fylke	NO
+Holmevannet	s	70.0437	20.9886	Skjervøy, Troms fylke	NO
+Holmevassbekken	a	59.1986	8.5689	Nissedal, Telemark fylke	NO
+Holmevassbekken	a	59.7631	9.3108	Notodden, Telemark fylke	NO
+Holmevasselva	a	60.1214	9.2896	Sigdal, Buskerud	NO
+Holmevasselva	a	60.7347	9.9121	Sør-Aurdal, Innlandet fylke	NO
+Holmevasselva	a	69.7233	19.2478	Tromsø, Troms fylke	NO
+Holmevatn	s	58.6947	6.6194	Sirdal, Agder fylke	NO
+Holmevatn	s	58.7130	6.4053	Bjerkreim, Rogaland fylke	NO
+Holmevatn	s	58.8156	7.1433	Kvinesdal, Agder fylke	NO
+Holmevatn	s	58.8270	8.0136	Åmli, Agder fylke	NO
+Holmevatn	s	59.0328	8.1514	Fyresdal, Telemark fylke	NO
+Holmevatn	s	59.1941	8.5755	Nissedal, Telemark fylke	NO
+Holmevatn	s	59.3958	9.4412	Skien, Telemark fylke	NO
+Holmevatn	s	59.4477	9.5906	Skien, Telemark fylke	NO
+Holmevatn	s	59.4685	7.0049	Bykle, Agder fylke	NO
+Holmevatn	s	59.7627	9.2971	Notodden, Telemark fylke	NO
+Holmevatn	s	59.7845	8.9568	Notodden, Telemark fylke	NO
+Holmevatn	s	59.7885	9.0866	Tinn, Telemark fylke	NO
+Holmevatn	s	60.2591	9.1181	Nore og Uvdal, Buskerud	NO
+Holmevatn	s	60.3057	9.3511	Sigdal, Buskerud	NO
+Holmevatn	s	60.4238	8.9556	Nore og Uvdal, Buskerud	NO
+Holmevatn	s	69.5537	18.2497	Tromsø, Troms fylke	NO
+Holmevatnan	s	58.7240	6.8833	Sirdal, Agder fylke	NO
+Holmevatnan	s	69.0144	17.5884	Dyrøy, Troms fylke	NO
+Holmevatnet	s	58.2463	6.7448	Flekkefjord, Agder fylke	NO
+Holmevatnet	s	58.3387	6.4683	Sokndal, Rogaland fylke	NO
+Holmevatnet	s	58.5870	6.2749	Eigersund, Rogaland fylke	NO
+Holmevatnet	s	58.6651	6.4402	Bjerkreim, Rogaland fylke	NO
+Holmevatnet	s	58.7366	6.6055	Sirdal, Agder fylke	NO
+Holmevatnet	s	59.0160	8.8168	Drangedal, Telemark fylke	NO
+Holmevatnet	s	59.0660	8.3539	Fyresdal, Telemark fylke	NO
+Holmevatnet	s	59.3512	8.6861	Kviteseid, Telemark fylke	NO
+Holmevatnet	s	59.4620	7.0135	Suldal, Rogaland fylke	NO
+Holmevatnet	s	59.5276	9.4744	Midt-Telemark, Telemark fylke	NO
+Holmevatnet	s	60.1994	8.8571	Nore og Uvdal, Buskerud	NO
+Holmevatnet	s	60.4556	5.9842	Kvam, Vestland fylke	NO
+Holmevatnet	s	60.4597	8.3348	Hol, Buskerud	NO
+Holmevatnet	s	60.5314	5.1527	Alver, Vestland fylke	NO
+Holmevatnet	s	60.5419	8.7468	Nesbyen, Buskerud	NO
+Holmevatnet	s	60.5789	6.1701	Voss, Vestland fylke	NO
+Holmevatnet	s	60.7416	9.8913	Sør-Aurdal, Innlandet fylke	NO
+Holmevatnet	s	60.9102	5.0159	Gulen, Vestland fylke	NO
+Holmevatnet	s	60.9579	5.5946	Masfjorden, Vestland fylke	NO
+Holmevatnet	s	60.9690	5.3994	Gulen, Vestland fylke	NO
+Holmevatnet	s	61.1917	5.1711	Hyllestad, Vestland fylke	NO
+Holmevatnet	s	61.2923	5.5755	Fjaler, Vestland fylke	NO
+Holmevatnet	s	61.3336	6.3982	Sunnfjord, Vestland fylke	NO
+Holmevatnet	s	61.6596	7.4216	Luster, Vestland fylke	NO
+Holmevatnet	s	61.6997	5.2105	Bremanger, Vestland fylke	NO
+Holmevatnet	s	61.9588	6.3340	Stad, Vestland fylke	NO
+Holmevatnet	s	62.2561	5.6987	Herøy, Møre og Romsdal	NO
+Holmevatnet	s	62.3948	5.6171	Herøy, Møre og Romsdal	NO
+Holmevatnet	s	62.4391	6.3616	Ålesund, Møre og Romsdal	NO
+Holmevatnet	s	63.0711	9.0097	Surnadal, Møre og Romsdal	NO
+Holmevatnet	s	63.5015	8.8632	Hitra, Trøndelag fylke	NO
+Holmevatnet	s	67.1158	14.3807	Beiarn, Nordland fylke	NO
+Holmevatnet	s	68.4842	16.5636	Evenes, Nordland fylke	NO
+Holmevatnet	s	68.8258	18.0153	Salangen, Troms fylke	NO
+Holmevatnet	s	69.1275	17.0916	Senja, Troms fylke	NO
+Holmevatnet	s	69.2347	19.1007	Balsfjord, Troms fylke	NO
+Holmevatnet	s	69.2471	18.2513	Senja, Troms fylke	NO
+Holmevatnet	s	69.2685	15.9374	Andøy, Nordland fylke	NO
+Holmevatnet	s	69.2783	18.8084	Balsfjord, Troms fylke	NO
+Holmevatnet	s	69.4209	18.2155	Senja, Troms fylke	NO
+Holmevatnet	s	69.5558	20.8881	Kåfjord, Troms fylke	NO
+Holmevatnet	s	69.6416	20.0551	Lyngen, Troms fylke	NO
+Holmevatnet	s	69.8820	20.5951	Skjervøy, Troms fylke	NO
+Holmevatnet	s	69.9318	19.4034	Karlsøy, Troms fylke	NO
+Holmevatnet	s	70.4493	25.1634	Porsanger, Finnmark fylke	NO
+Holmevatnet	s	70.7822	25.5819	Nordkapp, Finnmark fylke	NO
+Holmevatnet	s	70.8266	27.9704	Gamvik, Finnmark fylke	NO
+Holmevatnet	s	70.9684	27.8194	Gamvik, Finnmark fylke	NO
+Holmevatnet	s	71.0558	28.2154	Gamvik, Finnmark fylke	NO
+Holmevatnet	s	71.0850	25.3551	Nordkapp, Finnmark fylke	NO
+Holmevatnet,austre	s	70.9531	27.8252	Gamvik, Finnmark fylke	NO
+Holmevatnet,l	s	58.8165	7.1419	Kvinesdal, Agder fylke	NO
+Holmevatnet,nordre	s	69.7215	19.2911	Tromsø, Troms fylke	NO
+Holmevatnet,s	s	69.7099	19.2661	Tromsø, Troms fylke	NO
+Holmevatnet,store	s	58.8176	7.1612	Åseral, Agder fylke	NO
+Holmevatnet,store	s	70.7792	27.5403	Lebesby, Finnmark fylke	NO
+Hølmetjønn	s	58.1884	7.5753	Lindesnes, Agder fylke	NO
+Holme	o	63.3985	16.9184	Resele, Sollefteå kommun	SE
+Holme	o	63.5543	16.4392	Ramsele, Sollefteå kommun	SE
+Holmebo	o	56.9437	14.2152	Rydaholm, Värnamo kommun	SE
+Holmebodar	o	57.3613	17.0663	Böda, Borgholms kommun	SE
+Holmebodarna	o	63.5493	16.3956	Ramsele, Sollefteå kommun	SE
+Holmedal	o	56.4772	16.0837	Halltorp, Kalmar kommun	SE
+Holmedal	o	57.0299	13.0900	Kinnared, Hylte kommun	SE
+Holmedal	o	57.2469	12.4364	Grimmared, Varbergs kommun	SE
+Holmedal	o	57.7223	12.5290	Bollebygd, Bollebygds kommun	SE
+Holmedal	o	58.4456	15.8147	Törnevalla, Linköpings kommun	SE
+Holmedal	o	59.3209	16.5515	Stenkvista, Eskilstuna kommun	SE
+Holmedal	o	59.4739	11.9621	Holmedal, Årjängs kommun	SE
+Holmedalen	o	58.0426	12.3545	Hålanda, Ale kommun	SE
+Holmegärdet	o	58.5695	11.3000	Kville, Tanums kommun	SE
+Holmelia	o	57.0084	12.8932	Drängsered, Hylte kommun	SE
+Holmelid	o	58.8444	11.2724	Skee, Strömstads kommun	SE
+Holmelund	o	56.1811	15.9339	Torhamn, Karlskrona kommun	SE
+Holmelund	o	57.6960	12.5580	Bollebygd, Bollebygds kommun	SE
+Holmelund	o	57.7170	12.3982	Björketorp, Härryda kommun	SE
+Holmelund	o	58.5464	13.5693	Holmestad, Götene kommun	SE
+Holmelund	o	59.2279	12.9097	Kila, Säffle kommun	SE
+Holmelund	o	59.2739	14.9055	Vintrosa, Örebro kommun	SE
+Holmen	o	55.7063	13.0753	Fjelie, Lomma kommun	SE
+Holmen	o	55.7731	14.1854	Maglehem, Kristianstads kommun	SE
+Holmen	o	56.1214	15.8196	Torhamn, Karlskrona kommun	SE
+Holmen	o	56.2974	13.1560	Tåssjö, Ängelholms kommun	SE
+Holmen	o	56.3798	14.0405	Osby kommun	SE
+Holmen	o	56.4157	12.7398	Västra Karup, Båstads kommun	SE
+Holmen	o	56.4861	13.6982	Markaryd, Markaryds kommun	SE
+Holmen	o	56.5425	15.0066	Tingsås, Tingsryds kommun	SE
+Holmen	o	56.5824	13.5302	Hinneryd, Markaryds kommun	SE
+Holmen	o	56.5928	15.8432	Oskar, Nybro kommun	SE
+Holmen	o	56.6091	15.9569	Mortorp, Kalmar kommun	SE
+Holmen	o	56.6139	16.5625	Torslunda, Mörbylånga kommun	SE
+Holmen	o	56.6235	16.1118	Ljungby, Kalmar kommun	SE
+Holmen	o	56.6432	14.9946	Väckelsång, Tingsryds kommun	SE
+Holmen	o	56.6483	15.8525	Oskar, Nybro kommun	SE
+Holmen	o	56.6776	14.0792	Pjätteryd, Älmhults kommun	SE
+Holmen	o	56.7505	15.8045	Madesjö, Nybro kommun	SE
+Holmen	o	56.7507	14.1581	Agunnaryd, Ljungby kommun	SE
+Holmen	o	56.8050	14.4239	Vislanda, Alvesta kommun	SE
+Holmen	o	56.8574	12.7422	Asige, Falkenbergs kommun	SE
+Holmen	o	56.8862	14.7382	Öjaby, Växjö kommun	SE
+Holmen	o	56.8992	15.3538	Lenhovda, Uppvidinge kommun	SE
+Holmen	o	56.9353	13.0668	Torup, Hylte kommun	SE
+Holmen	o	56.9911	13.4108	Långaryd, Hylte kommun	SE
+Holmen	o	56.9944	14.3504	Rydaholm, Värnamo kommun	SE
+Holmen	o	57.0050	15.1707	Dädesjö, Växjö kommun	SE
+Holmen	o	57.0054	13.6819	Ås, Gislaveds kommun	SE
+Holmen	o	57.0116	14.5937	Moheda, Alvesta kommun	SE
+Holmen	o	57.0266	12.3210	Tvååker, Varbergs kommun	SE
+Holmen	o	57.0878	15.0172	Drev, Växjö kommun	SE
+Holmen	o	57.1145	14.5129	Moheda, Alvesta kommun	SE
+Holmen	o	57.1222	16.1324	Fliseryd, Mönsterås kommun	SE
+Holmen	o	57.1259	12.3541	Träslöv, Varbergs kommun	SE
+Holmen	o	57.1534	14.8444	Asa, Växjö kommun	SE
+Holmen	o	57.2228	13.1498	Kalv, Svenljunga kommun	SE
+Holmen	o	57.2367	16.4958	Oskarshamn, Oskarshamns kommun	SE
+Holmen	o	57.2435	14.6125	Stockaryd, Sävsjö kommun	SE
+Holmen	o	57.2449	15.4314	Näshult, Vetlanda kommun	SE
+Holmen	o	57.2594	12.8065	Fagered, Falkenbergs kommun	SE
+Holmen	o	57.2987	14.5572	Hjälmseryd, Sävsjö kommun	SE
+Holmen	o	57.3111	13.5551	Båraryd, Gislaveds kommun	SE
+Holmen	o	57.3280	13.1382	Håcksvik, Svenljunga kommun	SE
+Holmen	o	57.3337	12.7548	Älekulla, Marks kommun	SE
+Holmen	o	57.3686	12.5960	Öxnevalla, Marks kommun	SE
+Holmen	o	57.3711	16.3117	Kristdala, Oskarshamns kommun	SE
+Holmen	o	57.3771	13.0155	Östra Frölunda, Svenljunga kommun	SE
+Holmen	o	57.3973	12.6608	Torestorp, Marks kommun	SE
+Holmen	o	57.3982	14.7390	Vallsjö, Sävsjö kommun	SE
+Holmen	o	57.4352	12.8473	Öxabäck, Marks kommun	SE
+Holmen	o	57.4521	16.1782	Kristdala, Hultsfreds kommun	SE
+Holmen	o	57.4536	14.7244	Vallsjö, Sävsjö kommun	SE
+Holmen	o	57.4809	12.4484	Fotskäl, Marks kommun	SE
+Holmen	o	57.4833	12.0061	Vallda, Kungsbacka kommun	SE
+Holmen	o	57.4839	12.8090	Örby, Marks kommun	SE
+Holmen	o	57.5195	12.9295	Roasjö, Svenljunga kommun	SE
+Holmen	o	57.5223	13.2312	Ullasjö, Svenljunga kommun	SE
+Holmen	o	57.5263	14.6232	Bringetofta, Nässjö kommun	SE
+Holmen	o	57.5482	14.1272	Byarum, Vaggeryds kommun	SE
+Holmen	o	57.5650	14.8336	Nässjö kommun	SE
+Holmen	o	57.5726	16.1389	Tuna, Vimmerby kommun	SE
+Holmen	o	57.5968	13.4216	Hulared, Tranemo kommun	SE
+Holmen	o	57.6049	14.4520	Malmbäck, Nässjö kommun	SE
+Holmen	o	57.6172	15.2929	Edshult, Eksjö kommun	SE
+Holmen	o	57.6211	12.1569	Lindome, Mölndals kommun	SE
+Holmen	o	57.6329	14.5785	Barkeryd, Nässjö kommun	SE
+Holmen	o	57.6605	12.7810	Seglora, Borås kommun	SE
+Holmen	o	57.6829	16.5224	Gladhammar, Västerviks kommun	SE
+Holmen	o	57.6926	12.5634	Bollebygd, Bollebygds kommun	SE
+Holmen	o	57.7096	15.0912	Eksjö kommun	SE
+Holmen	o	57.7106	13.0166	Toarp, Borås kommun	SE
+Holmen	o	57.7840	13.1547	Rångedala, Borås kommun	SE
+Holmen	o	57.7856	12.6272	Töllsjö, Bollebygds kommun	SE
+Holmen	o	57.8284	14.4833	Svarttorp, Jönköpings kommun	SE
+Holmen	o	57.8365	15.1656	Sund, Ydre kommun	SE
+Holmen	o	57.8496	15.6662	Södra Vi, Vimmerby kommun	SE
+Holmen	o	57.8637	13.2561	Härna, Ulricehamns kommun	SE
+Holmen	o	57.8854	14.9391	Marbäck, Aneby kommun	SE
+Holmen	o	57.8978	16.5535	Lofta, Västerviks kommun	SE
+Holmen	o	57.9046	13.9659	Habo kommun	SE
+Holmen	o	57.9158	12.8545	Nårunga, Vårgårda kommun	SE
+Holmen	o	57.9180	13.0341	Molla, Herrljunga kommun	SE
+Holmen	o	57.9304	13.5102	Blidsberg, Ulricehamns kommun	SE
+Holmen	o	57.9353	15.7465	Horn, Kinda kommun	SE
+Holmen	o	57.9443	13.1954	Od, Herrljunga kommun	SE
+Holmen	o	57.9503	12.6253	Bälinge, Alingsås kommun	SE
+Holmen	o	57.9891	14.7645	Linderås, Tranås kommun	SE
+Holmen	o	57.9922	13.3432	Öra, Herrljunga kommun	SE
+Holmen	o	58.0121	13.3396	Jäla, Falköpings kommun	SE
+Holmen	o	58.0176	16.7122	Östra Ed, Valdemarsviks kommun	SE
+Holmen	o	58.0726	12.9942	Tarsled, Herrljunga kommun	SE
+Holmen	o	58.0757	13.4303	Grolanda, Falköpings kommun	SE
+Holmen	o	58.1110	12.1225	Västerlanda, Lilla Edets kommun	SE
+Holmen	o	58.1110	16.2823	Ukna, Västerviks kommun	SE
+Holmen	o	58.1126	15.3345	Ulrika, Linköpings kommun	SE
+Holmen	o	58.1268	12.7465	Fåglum, Essunga kommun	SE
+Holmen	o	58.1350	12.3124	Upphärad, Trollhättan kommun	SE
+Holmen	o	58.1361	13.4469	Göteve, Falköpings kommun	SE
+Holmen	o	58.1687	11.9269	Grinneröd, Uddevalla kommun	SE
+Holmen	o	58.2202	11.9972	Grinneröd, Uddevalla kommun	SE
+Holmen	o	58.2972	14.0747	Fridene, Hjo kommun	SE
+Holmen	o	58.3046	11.8610	Forshälla, Uddevalla kommun	SE
+Holmen	o	58.3268	14.7266	Svanshals, Ödeshögs kommun	SE
+Holmen	o	58.3326	12.6263	Flo, Grästorps kommun	SE
+Holmen	o	58.3434	12.6821	Grästorp, Grästorps kommun	SE
+Holmen	o	58.3544	13.0179	Uvered, Lidköpings kommun	SE
+Holmen	o	58.4016	12.0449	Lane-Ryr, Uddevalla kommun	SE
+Holmen	o	58.4029	13.6197	Skärv, Skara kommun	SE
+Holmen	o	58.4035	15.8333	Askeby, Linköpings kommun	SE
+Holmen	o	58.4334	13.4114	Skånings-Åsaka, Skara kommun	SE
+Holmen	o	58.4579	11.8704	Valbo-Ryr, Munkedals kommun	SE
+Holmen	o	58.4685	12.1848	Frändefors, Vänersborgs kommun	SE
+Holmen	o	58.4765	13.1649	Hovby, Lidköpings kommun	SE
+Holmen	o	58.4880	15.7293	Östra Harg, Linköpings kommun	SE
+Holmen	o	58.4992	11.5875	Håby, Munkedals kommun	SE
+Holmen	o	58.5525	15.7925	Vånga, Norrköpings kommun	SE
+Holmen	o	58.5927	12.5330	Bolstad, Melleruds kommun	SE
+Holmen	o	58.5959	12.4942	Bolstad, Melleruds kommun	SE
+Holmen	o	58.6154	13.7054	Lugnås, Mariestads kommun	SE
+Holmen	o	58.6327	14.1126	Fägre, Töreboda kommun	SE
+Holmen	o	58.6824	12.0594	Högsäter, Färgelanda kommun	SE
+Holmen	o	58.7075	16.7436	Lunda, Nyköpings kommun	SE
+Holmen	o	58.7129	11.3249	Tanum, Tanums kommun	SE
+Holmen	o	58.7345	15.6397	Hällestad, Finspångs kommun	SE
+Holmen	o	58.7580	16.4939	Kila, Nyköpings kommun	SE
+Holmen	o	58.7677	15.0560	Hammar, Askersunds kommun	SE
+Holmen	o	58.7785	11.9927	Råggärd, Färgelanda kommun	SE
+Holmen	o	58.7836	15.5815	Hällestad, Finspångs kommun	SE
+Holmen	o	58.7915	14.6296	Tived, Laxå kommun	SE
+Holmen	o	58.7942	11.8739	Gesäter, Dals-Ed kommun	SE
+Holmen	o	58.8121	11.6902	Naverstad, Tanums kommun	SE
+Holmen	o	58.8188	11.6127	Naverstad, Tanums kommun	SE
+Holmen	o	58.8268	17.1743	Tystberga, Nyköpings kommun	SE
+Holmen	o	58.8785	11.2437	Skee, Strömstads kommun	SE
+Holmen	o	58.8823	14.6225	Laxå kommun	SE
+Holmen	o	58.9149	17.1595	Ludgo, Nyköpings kommun	SE
+Holmen	o	58.9240	16.4988	Bettna, Flens kommun	SE
+Holmen	o	58.9437	16.1213	Östra Vingåker, Katrineholms kommun	SE
+Holmen	o	58.9615	13.0793	Millesvik, Säffle kommun	SE
+Holmen	o	58.9774	13.1859	Millesvik, Säffle kommun	SE
+Holmen	o	59.0607	15.3322	Sköllersta, Hallsbergs kommun	SE
+Holmen	o	59.0620	14.9913	Viby, Kumla kommun	SE
+Holmen	o	59.0940	15.5735	Asker, Örebro kommun	SE
+Holmen	o	59.0976	13.9835	Visnums-Kil, Kristinehamns kommun	SE
+Holmen	o	59.0994	12.1224	Ärtemark, Bengtsfors kommun	SE
+Holmen	o	59.1154	16.1518	Julita, Katrineholms kommun	SE
+Holmen	o	59.1679	16.6171	Lilla Malma, Flens kommun	SE
+Holmen	o	59.2087	15.4050	Stora Mellösa, Örebro kommun	SE
+Holmen	o	59.2150	16.3044	Näshulta, Eskilstuna kommun	SE
+Holmen	o	59.2509	14.1929	Varnum, Kristinehamns kommun	SE
+Holmen	o	59.2715	13.1009	Ed, Grums kommun	SE
+Holmen	o	59.2862	15.2070	Örebro kommun	SE
+Holmen	o	59.3068	16.2396	Lista, Eskilstuna kommun	SE
+Holmen	o	59.3195	16.7598	Barva, Eskilstuna kommun	SE
+Holmen	o	59.3278	12.0048	Blomskog, Årjängs kommun	SE
+Holmen	o	59.3304	14.9795	Tysslinge, Örebro kommun	SE
+Holmen	o	59.3330	15.6654	Götlunda, Arboga kommun	SE
+Holmen	o	59.3560	16.0786	Kung Karl, Kungsörs kommun	SE
+Holmen	o	59.3712	15.3937	Glanshammar, Örebro kommun	SE
+Holmen	o	59.3800	12.0756	Silbodal, Årjängs kommun	SE
+Holmen	o	59.4268	18.9144	Möja, Värmdö kommun	SE
+Holmen	o	59.4282	15.4694	Ödeby, Örebro kommun	SE
+Holmen	o	59.4817	15.3271	Frövi, Lindesbergs kommun	SE
+Holmen	o	59.4858	12.5864	Glava, Arvika kommun	SE
+Holmen	o	59.5071	15.1439	Nora kommun	SE
+Holmen	o	59.5415	17.9222	Hammarby, Upplands Väsby kommun	SE
+Holmen	o	59.5440	18.3814	Österåker, Österåkers kommun	SE
+Holmen	o	59.5686	12.1331	Karlanda, Årjängs kommun	SE
+Holmen	o	59.6591	17.5832	Sankt Per, Sigtuna kommun	SE
+Holmen	o	59.6720	12.7781	Brunskog, Arvika kommun	SE
+Holmen	o	59.6820	15.8014	Hed, Skinnskattebergs kommun	SE
+Holmen	o	59.6894	15.7530	Hed, Skinnskattebergs kommun	SE
+Holmen	o	59.6915	13.6699	Älvsbacka, Karlstads kommun	SE
+Holmen	o	59.7378	18.8191	Frötuna, Norrtälje kommun	SE
+Holmen	o	59.7734	18.3466	Rimbo, Norrtälje kommun	SE
+Holmen	o	59.8276	16.1386	Ramnäs, Surahammars kommun	SE
+Holmen	o	59.8402	18.1393	Almunge, Uppsala kommun	SE
+Holmen	o	59.8631	12.4064	Eda kommun	SE
+Holmen	o	59.8971	18.5132	Edsbro, Norrtälje kommun	SE
+Holmen	o	59.8977	17.7132	Vaksala, Uppsala kommun	SE
+Holmen	o	59.9000	18.9167	Norrtälje kommun	SE
+Holmen	o	59.9219	16.4742	Kila, Sala kommun	SE
+Holmen	o	59.9339	12.3594	Eda kommun	SE
+Holmen	o	59.9472	16.1606	Västerfärnebo, Sala kommun	SE
+Holmen	o	59.9805	13.2012	Lysvik, Sunne kommun	SE
+Holmen	o	60.0280	17.8452	Rasbokil, Uppsala kommun	SE
+Holmen	o	60.0708	18.2075	Ekeby, Östhammars kommun	SE
+Holmen	o	60.1652	17.2130	Östervåla, Heby kommun	SE
+Holmen	o	60.1737	13.5246	Ekshärad, Hagfors kommun	SE
+Holmen	o	60.3050	18.2383	Börstil, Östhammars kommun	SE
+Holmen	o	60.3832	17.0059	Hedesunda, Gävle kommun	SE
+Holmen	o	60.5448	13.1034	Dalby, Torsby kommun	SE
+Holmen	o	60.5564	15.5075	Aspeboda, Falu kommun	SE
+Holmen	o	60.6898	12.6219	Södra Finnskoga, Torsby kommun	SE
+Holmen	o	61.2729	15.8848	Alfta, Ovanåkers kommun	SE
+Holmen	o	61.2818	17.0210	Söderala, Söderhamns kommun	SE
+Holmen	o	61.4926	15.0608	Hamra, Ljusdals kommun	SE
+Holmen	o	61.5485	17.0378	Enånger, Hudiksvalls kommun	SE
+Holmen	o	61.7390	17.2318	Hälsingtuna, Hudiksvalls kommun	SE
+Holmen	o	61.8064	17.2208	Rogsta, Hudiksvalls kommun	SE
+Holmen	o	61.8128	15.7482	Färila, Ljusdals kommun	SE
+Holmen	o	61.8592	16.0054	Ljusdal, Ljusdals kommun	SE
+Holmen	o	61.8629	15.8006	Färila, Ljusdals kommun	SE
+Holmen	o	62.1530	16.0808	Ljusdal, Ljusdals kommun	SE
+Holmen	o	62.1817	14.9416	Ytterhogdal, Härjedalens kommun	SE
+Holmen	o	62.2306	17.5525	Njurunda, Sundsvalls kommun	SE
+Holmen	o	62.4946	16.0024	Torp, Ånge kommun	SE
+Holmen	o	62.5281	12.6354	Tännäs, Härjedalens kommun	SE
+Holmen	o	62.8156	18.0457	Nora, Kramfors kommun	SE
+Holmen	o	62.9077	18.2934	Nordingrå, Kramfors kommun	SE
+Holmen	o	62.9453	16.7467	Fors, Ragunda kommun	SE
+Holmen	o	63.0042	17.6913	Ytterlännäs, Kramfors kommun	SE
+Holmen	o	63.1687	17.5519	Överlännäs, Sollefteå kommun	SE
+Holmen	o	63.5700	19.6543	Nordmaling, Nordmalings kommun	SE
+Holmen	o	63.6795	14.3477	Föllinge, Krokoms kommun	SE
+Holmen	o	63.7153	19.5189	Nordmaling, Nordmalings kommun	SE
+Holmen	o	63.8633	15.1925	Gåxsjö, Strömsunds kommun	SE
+Holmen	o	64.3889	21.3221	Lövånger, Skellefteå kommun	SE
+Holmen	o	64.5228	16.5274	Vilhelmina kommun	SE
+Holmen	o	64.5655	19.6946	Degerfors, Vindelns kommun	SE
+Holmen	o	64.7139	21.0675	Skellefteå kommun	SE
+Holmen	o	64.8602	21.0589	Byske, Skellefteå kommun	SE
+Holmen	o	65.1618	17.7466	Sorsele kommun	SE
+Holmen	o	65.2059	19.5358	Arvidsjaur, Arvidsjaurs kommun	SE
+Holmen	o	65.2226	17.6103	Sorsele kommun	SE
+Holmen	o	65.2441	19.6624	Arvidsjaur, Arvidsjaurs kommun	SE
+Holmen	o	65.2447	19.7069	Jörn, Skellefteå kommun	SE
+Holmen	o	65.2710	21.2837	Hortlax, Piteå kommun	SE
+Holmen	o	65.3240	21.2866	Piteå kommun	SE
+Holmen	o	65.3456	21.4256	Piteå kommun	SE
+Holmen	o	65.3523	21.1892	Piteå kommun	SE
+Holmen	o	65.3759	19.3903	Arvidsjaur, Arvidsjaurs kommun	SE
+Holmen	o	65.4069	21.5029	Norrfjärden, Piteå kommun	SE
+Holmen	o	65.5306	21.4995	Norrfjärden, Piteå kommun	SE
+Holmen	o	65.5561	18.8762	Arvidsjaur, Arvidsjaurs kommun	SE
+Holmen	o	65.6306	22.1427	Nederluleå, Luleå kommun	SE
+Holmen	o	65.6512	19.6814	Arvidsjaur, Arvidsjaurs kommun	SE
+Holmen	o	65.6714	21.9531	Nederluleå, Luleå kommun	SE
+Holmen	o	65.7565	22.1665	Nederluleå, Luleå kommun	SE
+Holmen	o	65.7698	22.1538	Nederluleå, Luleå kommun	SE
+Holmen	o	65.7977	23.1347	Nederkalix, Kalix kommun	SE
+Holmen	o	65.8150	22.0030	Nederluleå, Luleå kommun	SE
+Holmen	o	65.8323	23.2013	Nederkalix, Kalix kommun	SE
+Holmen	o	65.8418	22.6711	Töre, Kalix kommun	SE
+Holmen	o	65.8428	21.6928	Överluleå, Bodens kommun	SE
+Holmen	o	65.8440	21.5216	Överluleå, Bodens kommun	SE
+Holmen	o	65.8539	22.4844	Råneå, Luleå kommun	SE
+Holmen	o	65.8679	22.7518	Töre, Kalix kommun	SE
+Holmen	o	65.8953	21.8553	Överluleå, Bodens kommun	SE
+Holmen	o	65.9217	22.9013	Töre, Kalix kommun	SE
+Holmen	o	65.9974	23.1363	Nederkalix, Kalix kommun	SE
+Holmen	o	65.9979	22.1758	Råneå, Luleå kommun	SE
+Holmen	o	66.0062	21.9824	Råneå, Luleå kommun	SE
+Holmen	o	66.0790	21.8095	Råneå, Bodens kommun	SE
+Holmen	o	66.0791	22.7258	Töre, Kalix kommun	SE
+Holmen	o	66.1574	21.5527	Råneå, Bodens kommun	SE
+Holmen	o	66.6437	20.9877	Gällivare kommun	SE
+Holmens	o	58.5497	12.3767	Brålanda, Vänersborgs kommun	SE
+Holmens	o	59.7744	14.7208	Hjulsjö, Hällefors kommun	SE
+Holmens	o	59.9020	15.4795	Malingsbo, Smedjebackens kommun	SE
+Holmens	o	60.1790	16.2459	Grytnäs, Avesta kommun	SE
+Holmens	o	61.2916	16.5354	Segersta, Bollnäs kommun	SE
+Holmens hage	o	60.3286	18.4642	Öregrund, Östhammars kommun	SE
+Holmens kvarn	o	57.2147	12.6479	Källsjö, Falkenbergs kommun	SE
+Holmenstorp	o	57.3590	14.7722	Skepperstad, Sävsjö kommun	SE
+Holmenstorp	o	58.9515	17.5237	Trosa-Vagnhärad, Trosa kommun	SE
+Holmenstorp	o	59.2166	18.0598	Huddinge kommun	SE
+Holmentorp	o	58.3791	13.0432	Järpås, Lidköpings kommun	SE
+Holmer	o	56.9626	12.6853	Vessige, Falkenbergs kommun	SE
+Holmerskulle	o	57.2575	12.3216	Veddige, Varbergs kommun	SE
+Holmerud	o	58.5974	12.3008	Brålanda, Vänersborgs kommun	SE
+Holmerud	o	58.6133	12.4347	Erikstad, Melleruds kommun	SE
+Holmerud	o	58.8785	12.1672	Ödskölt, Bengtsfors kommun	SE
+Holmerud	o	59.2248	12.9091	Kila, Säffle kommun	SE
+Holmerud	o	59.4216	11.9968	Holmedal, Årjängs kommun	SE
+Holmerudsfors	o	59.4168	11.9940	Holmedal, Årjängs kommun	SE
+Holmeröd	o	58.3791	11.5452	Brastad, Lysekils kommun	SE
+Holmesberg	o	57.3675	15.0820	Bäckseda, Vetlanda kommun	SE
+Holmesberg	o	57.3844	15.1902	Vetlanda kommun	SE
+Holmesgården	o	58.5673	14.0170	Götlunda, Skövde kommun	SE
+Holmeshult	o	57.2274	14.8249	Fröderyd, Vetlanda kommun	SE
+Holmeshultakvarn	o	57.2235	14.8146	Fröderyd, Vetlanda kommun	SE
+Holmeskog	o	57.4812	14.8337	Norra Sandsjö, Nässjö kommun	SE
+Holmeslätt	o	57.9836	11.6814	Stenkyrka, Tjörns kommun	SE
+Holmestad	o	58.1611	11.8964	Ljung, Uddevalla kommun	SE
+Holmestad	o	58.1637	11.9220	Grinneröd, Uddevalla kommun	SE
+Holmestad	o	58.5418	13.5681	Holmestad, Götene kommun	SE
+Holmestads kvarn	o	58.5397	13.6114	Holmestad, Götene kommun	SE
+Holmestorp	o	58.7969	15.5127	Hällestad, Finspångs kommun	SE
+Holmestrand	o	58.4620	12.2087	Frändefors, Vänersborgs kommun	SE
+Holmestrand	o	58.9942	11.1419	Hogdal, Strömstads kommun	SE
+Holmesås	o	57.0251	15.0757	Dädesjö, Växjö kommun	SE
+Holmesås	o	57.1229	14.9109	Tolg, Växjö kommun	SE
+Holmetorp	o	56.6851	16.5466	Algutsrum, Mörbylånga kommun	SE
+Holmetorp	o	58.3242	13.4594	Bjärka, Skara kommun	SE
+Holmetorp	o	58.3799	13.3196	Synnerby, Skara kommun	SE
+Holmetorp	o	58.4313	15.8401	Askeby, Linköpings kommun	SE
+Holmetorpet	o	58.2079	12.2170	Fors, Trollhättan kommun	SE
+Holmetången	o	57.8854	12.2100	Starrkärr, Ale kommun	SE
+Holmevatten	o	58.0210	12.0574	Romelanda, Kungälvs kommun	SE
+Lilla Holmen	o	58.2740	13.2685	Norra Vånga, Vara kommun	SE
+Lilla Holmen	o	58.8821	14.6199	Laxå kommun	SE
+Lilla Holmetorp	o	58.3908	15.9917	Örtomta, Linköpings kommun	SE
+Stora Holmen	o	58.2896	13.2663	Norra Vånga, Vara kommun	SE
+Stora Holmetorp	o	58.3914	15.9868	Örtomta, Linköpings kommun	SE
+Södra Holmen	o	61.2567	13.1676	Transtrand, Malung-Sälens kommun	SE
+Södra Holmerud	o	59.4125	11.9648	Holmedal, Årjängs kommun	SE
+Holme	o	54.9821	9.0649	Tønder Kommune, Syddanmark	DK
+Holme	o	55.3899	9.9649	Middelfart Kommune, Syddanmark	DK
+Holme	o	56.1140	10.1736	Aarhus Kommune, Mittjylland	DK
+Holme	o	56.2401	10.7489	Syddjurs Kommune, Mittjylland	DK
+Holme	o	56.7873	9.4018	Vesthimmerland Kommune, Nordjylland	DK
+Holme	o	59.1057	10.4295	Færder, Vestfold fylke	NO
+Holme	o	59.1423	10.3876	Færder, Vestfold fylke	NO
+Holme	o	60.5292	5.1547	Alver, Vestland fylke	NO
+Holme-Olstrup	o	55.2569	11.8437	Næstved Kommune, Själland	DK
+Holmeberget	o	59.0325	10.1183	Larvik, Vestfold fylke	NO
+Holmedal	o	61.3571	5.1857	Askvoll, Vestland fylke	NO
+Holmefjord	o	60.2898	5.6675	Bjørnafjorden, Vestland fylke	NO
+Holmejordet	o	59.0204	10.0193	Larvik, Vestfold fylke	NO
+Holmeknappen	o	60.5257	5.1546	Alver, Vestland fylke	NO
+Holmeli	o	61.3667	5.5167	Fjaler, Vestland fylke	NO
+Holmemstranda	o	62.6259	7.5361	Rauma, Møre og Romsdal	NO
+Holmen	o	57.3917	9.9337	Hjørring Kommune, Nordjylland	DK
+Holmen	o	58.0971	7.6788	Kristiansand, Agder fylke	NO
+Holmen	o	58.6167	6.0833	Bjerkreim, Rogaland fylke	NO
+Holmen	o	58.7723	5.8357	Gjesdal, Rogaland fylke	NO
+Holmen	o	58.9833	11.5167	Halden, Østfold fylke	NO
+Holmen	o	59.0236	10.0948	Larvik, Vestfold fylke	NO
+Holmen	o	59.4472	10.4306	Horten, Vestfold fylke	NO
+Holmen	o	59.6972	10.6329	Frogn, Akershus fylke	NO
+Holmen	o	59.8557	10.4915	Asker, Akershus fylke	NO
+Holmen	o	60.6667	10.3667	Søndre Land, Innlandet fylke	NO
+Holmen	o	60.9667	10.9667	Ringsaker, Innlandet fylke	NO
+Holmen	o	63.0436	21.6255	Vaasa, Österbotten	FI
+Holmen	o	63.1028	21.8824	Vaasa, Österbotten	FI
+Holmen	o	63.1572	21.6955	Vaasa, Österbotten	FI
+Holmen	o	63.4667	8.1167	Smøla, Møre og Romsdal	NO
+Holmen	o	69.9397	23.2870	Alta, Finnmark fylke	NO
+Holmene	o	55.4742	10.2703	Nordfyns Kommune, Syddanmark	DK
+Holmene Nedre	o	59.2201	10.0609	Vestfold fylke	NO
+Holmenkollen	o	59.9611	10.6682	Oslo	NO
+Holmesletta	o	69.5507	18.9611	Tromsø, Troms fylke	NO
+Holmestranda	o	59.0000	9.8000	Larvik, Vestfold fylke	NO
+Holmesund	o	58.5577	8.9952	Arendal, Agder fylke	NO
+Holmebukten	v	58.3822	11.5589	Brastad, Lysekils kommun	SE
+Holmebåsen	v	58.4668	11.3069	Tossene, Sotenäs kommun	SE
+Holmeselet	v	63.5528	16.4444	Ramsele, Sollefteå kommun	SE
+Holmesundet	v	58.3015	11.8027	Forshälla, Uddevalla kommun	SE
+Holmesundet	v	58.3548	11.3502	Askum, Sotenäs kommun	SE

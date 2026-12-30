@@ -1,0 +1,103 @@
+Langley	T	49.1011	-122.6588	British Columbia	CA	132603
+Langley Park	T	38.9887	-76.9814	Maryland	US	18755
+Langley Green	T	51.1282	-0.1983	England	GB	7000
+Langley Park	T	54.7998	-1.6701	England	GB	4545
+Langlingen	T	52.5562	10.2841	Niedersachsen	DE	2303
+Langlade	T	43.8047	4.2496	Occitanie	FR	2015
+Langley	T	33.5179	-81.8440	South Carolina	US	1447
+Langley	T	48.0401	-122.4063	Washington	US	1077
+Langley	T	36.4640	-95.0477	Oklahoma	US	821
+Länglingen	s	63.3880	16.0026	Ragunda kommun	SE
+Länglingen	s	63.3989	15.9696	Ragunda kommun	SE
+Länglingssjön	s	63.6486	15.6438	Hammerdal, Strömsunds kommun	SE
+Länglingsån	a	63.3570	15.9970	Ragunda kommun	SE
+Länglingsån	a	63.6056	15.6748	Hammerdal, Strömsunds kommun	SE
+Långlandssjön	s	60.8781	17.3279	Hille, Gävle kommun	SE
+Långlandstjärnen	s	66.4953	22.9970	Överkalix kommun	SE
+Långlidbäcken	a	62.7798	17.1800	Ljustorp, Timrå kommun	SE
+Långlidbäcken	a	64.6412	17.8368	Lycksele kommun	SE
+Långlidsgöl	s	57.2220	15.6421	Fagerhult, Högsby kommun	SE
+Långlikan	a	60.7426	12.9878	Dalby, Torsby kommun	SE
+Långlobblet	s	65.4218	19.3437	Arvidsjaur, Arvidsjaurs kommun	SE
+Långlobblet	s	66.0151	19.5517	Arvidsjaur, Arvidsjaurs kommun	SE
+Långlokarna	s	63.6478	14.9745	Gåxsjö, Strömsunds kommun	SE
+Långloken	s	60.6992	15.0392	Leksand, Leksands kommun	SE
+Långloken	s	61.2061	13.1754	Transtrand, Malung-Sälens kommun	SE
+Långloken	s	62.7255	14.1859	Berg, Bergs kommun	SE
+Långloken	s	62.7365	15.2393	Bodsjö, Bräcke kommun	SE
+Långloken	s	63.5107	14.3641	Offerdal, Krokoms kommun	SE
+Långloken	s	63.6445	14.9895	Gåxsjö, Strömsunds kommun	SE
+Långloktjärnen	s	63.6741	16.3900	Ramsele, Sollefteå kommun	SE
+Långlugnet	a	62.0821	12.7432	Idre, Älvdalens kommun	SE
+Långlök	s	61.1914	14.7035	Orsa kommun	SE
+Langlandsloken	s	62.7410	11.4282	Røros, Trøndelag fylke	NO
+Langlatelva	a	69.7666	19.3619	Tromsø, Troms fylke	NO
+Langleiskardbekken	a	61.2624	8.1090	Årdal, Vestland fylke	NO
+Langleitvatnet	s	63.6994	10.3409	Indre Fosen, Trøndelag fylke	NO
+Langletbekken	a	61.4407	12.5622	Trysil, Innlandet fylke	NO
+Langletbekken	a	62.9651	10.9886	Holtålen, Trøndelag fylke	NO
+Langley's Brook	a	53.5943	-2.8686	Lancashire, England	GB
+Langlibakken	a	63.3550	8.5937	Aure, Møre og Romsdal	NO
+Langlibekken	a	60.1887	9.2237	Sigdal, Buskerud	NO
+Langlibekken	a	63.6525	10.3466	Trøndelag fylke	NO
+Langlibekken	a	63.9353	10.3799	Åfjord, Trøndelag fylke	NO
+Langlibekken	a	64.3424	12.7992	Snåase - Snåsa, Trøndelag fylke	NO
+Langlibekken	a	64.6129	11.6885	Namsos, Trøndelag fylke	NO
+Langlibekken	a	66.3245	13.5342	Rana, Nordland fylke	NO
+Langlibekken	a	68.7779	16.1961	Kvæfjord, Troms fylke	NO
+Langlielva	a	68.2544	13.6659	Vestvågøy, Nordland fylke	NO
+Langlielva	a	68.3621	14.7289	Vågan, Nordland fylke	NO
+Langlimosen	s	59.9127	11.7795	Aurskog-Høland, Akershus fylke	NO
+Langlitjennbekken	a	60.1722	9.2177	Sigdal, Buskerud	NO
+Langlitjern	s	60.3814	9.3472	Flå, Buskerud	NO
+Langlitjønna	s	63.3558	8.5996	Aure, Møre og Romsdal	NO
+Langlitjønnan	s	59.2902	8.3756	Kviteseid, Telemark fylke	NO
+Langlitjønnane	s	59.2424	8.3647	Nissedal, Telemark fylke	NO
+Langlitjørna	s	66.2166	13.9535	Rana, Nordland fylke	NO
+Langlitjørni	s	59.2476	8.3868	Nissedal, Telemark fylke	NO
+Langlitjørni	s	60.2957	9.0849	Nore og Uvdal, Buskerud	NO
+Langlitjørni,s	s	59.2266	8.3688	Nissedal, Telemark fylke	NO
+Langlitjørnin	s	63.1764	8.4853	Aure, Møre og Romsdal	NO
+Langlivatnet	s	60.0864	10.5765	Ringerike, Buskerud	NO
+Langlivatnet	s	64.3031	10.6892	Osen, Trøndelag fylke	NO
+Langlivatnet	s	67.3395	14.6287	Bodø, Nordland fylke	NO
+Langloelva	a	62.3143	6.8997	Stranda, Møre og Romsdal	NO
+Langloken	a	68.9633	18.4879	Bardu, Troms fylke	NO
+Langloken	s	62.6510	11.8013	Røros, Trøndelag fylke	NO
+Langloken	s	68.7622	18.5539	Bardu, Troms fylke	NO
+Langløftvatna	s	64.5241	13.0826	Namsskogan, Trøndelag fylke	NO
+Langløyftbekken	a	64.5021	13.0498	Grong, Trøndelag fylke	NO
+Langløyftelva	a	64.4924	13.0073	Grong, Trøndelag fylke	NO
+Langløyfttjønna	s	64.4986	13.0368	Grong, Trøndelag fylke	NO
+Långlidfladan	s	63.3408	21.2751	Vaasa, Österbotten	FI
+Nedre Langlemsvannet	s	59.0078	9.1400	Drangedal, Telemark fylke	NO
+Øvre Langlemsvannet	s	59.0150	9.1442	Drangedal, Telemark fylke	NO
+Länglingen	o	63.6521	15.6563	Hammerdal, Strömsunds kommun	SE
+Långlanda	o	59.8536	12.2524	Eda kommun	SE
+Långlandssätern	o	59.8572	12.1982	Eda kommun	SE
+Långlet	o	61.0267	14.4486	Mora kommun	SE
+Långlid	o	58.4100	16.5842	Skällvik, Söderköpings kommun	SE
+Långlid	o	59.0624	17.2595	Frustuna, Gnesta kommun	SE
+Långlidberg	o	60.0333	13.7833	Hagfors kommun	SE
+Långliden	o	58.0931	14.5666	Gränna, Jönköpings kommun	SE
+Långliden	o	58.1698	15.0012	Ekeby, Boxholms kommun	SE
+Långliden	o	62.9110	16.6823	Liden, Sundsvalls kommun	SE
+Långliden	o	63.4334	19.2244	Grundsunda, Örnsköldsviks kommun	SE
+Långliden	o	64.4804	18.0348	Lycksele kommun	SE
+Långlyckan	o	57.3194	13.8283	Kulltorp, Gnosjö kommun	SE
+Långlöt	o	56.7499	16.7336	Långlöt, Borgholms kommun	SE
+Långlöt	o	59.3726	17.9662	Sundbyberg, Sundbybergs kommun	SE
+Långlöt	o	59.6821	18.2662	Närtuna, Norrtälje kommun	SE
+Långlöt	o	59.6990	17.5735	Skokloster, Håbo kommun	SE
+Långlöt	o	59.8742	17.8905	Funbo, Uppsala kommun	SE
+Långlöt	o	60.1871	18.4311	Harg, Östhammars kommun	SE
+Långlöts Norrgård	o	56.7579	16.7127	Långlöt, Borgholms kommun	SE
+Langleitsgrendi	o	61.9146	8.1431	Skjåk, Innlandet fylke	NO
+Langli	o	59.5333	11.1333	Skiptvet, Østfold fylke	NO
+Langlim	o	59.5875	8.3775	Seljord, Telemark fylke	NO
+Langlo	o	59.2391	10.2898	Vestfold fylke	NO
+Langlo	o	63.3667	10.1333	Trondheim, Trøndelag fylke	NO
+Långliden	o	63.4830	22.4527	Jakobstadsregionen, Österbotten	FI
+Länglingstjärnen	v	63.3739	15.9713	Ragunda kommun	SE
+Långloppviken	v	63.5887	19.0948	Gideå, Örnsköldsviks kommun	SE
+Långlådingen	v	60.2549	16.8854	Österfärnebo, Sandvikens kommun	SE

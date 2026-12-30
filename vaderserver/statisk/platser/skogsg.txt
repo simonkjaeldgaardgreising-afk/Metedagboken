@@ -1,0 +1,63 @@
+Skogsgöl	s	57.1951	14.8858	Ramkvilla, Vetlanda kommun	SE
+Skogsgölen	s	56.8649	13.1119	Enslöv, Halmstads kommun	SE
+Skogsgölen	s	57.4703	16.4443	Misterhult, Oskarshamns kommun	SE
+Skogsgölen	s	57.5691	13.9529	Bondstorp, Vaggeryds kommun	SE
+Skogsgölen	s	57.9022	15.2456	Asby, Ydre kommun	SE
+Skogsgölen	s	58.1142	15.5336	Västra Eneby, Kinda kommun	SE
+Lilla Skogsgård	o	56.4076	13.3711	Hishult, Laholms kommun	SE
+Skogsgläntan	o	57.4052	14.3208	Svenarum, Vaggeryds kommun	SE
+Skogsgläntan	o	57.8360	15.2162	Sund, Ydre kommun	SE
+Skogsgläntan	o	57.8634	13.9807	Habo kommun	SE
+Skogsgläntan	o	57.9493	14.4154	Ölmstad, Jönköpings kommun	SE
+Skogsgläntan	o	57.9556	14.4768	Gränna, Jönköpings kommun	SE
+Skogsgläntan	o	58.2839	11.8557	Forshälla, Uddevalla kommun	SE
+Skogsgläntan	o	58.7906	16.4557	Björkvik, Katrineholms kommun	SE
+Skogsgläntan	o	59.0514	16.0675	Västra Vingåker, Vingåkers kommun	SE
+Skogsgläntan	o	59.6883	15.0991	Linde, Lindesbergs kommun	SE
+Skogsgläntan	o	59.7480	15.4313	Ramsberg, Lindesbergs kommun	SE
+Skogsgläntan	o	60.0757	13.3124	Ekshärad, Hagfors kommun	SE
+Skogsgrind	o	58.4357	15.4575	Ledberg, Linköpings kommun	SE
+Skogsgärde	o	56.8640	12.8482	Asige, Halmstads kommun	SE
+Skogsgärde	o	57.0875	13.0702	Drängsered, Hylte kommun	SE
+Skogsgärde	o	57.2678	12.6772	Karl Gustav, Varbergs kommun	SE
+Skogsgärde	o	57.6226	12.4971	Björketorp, Härryda kommun	SE
+Skogsgärde	o	57.7708	12.2287	Lerum, Lerums kommun	SE
+Skogsgård	o	55.7587	13.1582	Stångby, Lunds kommun	SE
+Skogsgård	o	55.9530	13.1189	Svalöv, Svalövs kommun	SE
+Skogsgård	o	55.9850	13.9655	Träne, Kristianstads kommun	SE
+Skogsgård	o	56.0440	13.9760	Önnestad, Kristianstads kommun	SE
+Skogsgård	o	56.1154	13.8959	Vinslöv, Hässleholms kommun	SE
+Skogsgård	o	56.1454	13.7906	Stoby, Hässleholms kommun	SE
+Skogsgård	o	56.1806	14.7762	Mörrum, Karlshamns kommun	SE
+Skogsgård	o	56.4020	13.3590	Hishult, Laholms kommun	SE
+Skogsgård	o	56.4178	13.3734	Hishult, Laholms kommun	SE
+Skogsgård	o	56.5906	13.1157	Veinge, Laholms kommun	SE
+Skogsgård	o	56.6588	16.1320	Ljungby, Kalmar kommun	SE
+Skogsgård	o	56.7812	12.7498	Rävinge, Halmstads kommun	SE
+Skogsgård	o	56.8097	14.0718	Tutaryd, Ljungby kommun	SE
+Skogsgård	o	56.8518	12.7784	Getinge, Halmstads kommun	SE
+Skogsgård	o	57.0182	12.9711	Drängsered, Hylte kommun	SE
+Skogsgårdarna	o	60.3870	15.8838	Stora Skedvi, Säters kommun	SE
+Skogsgårdarna	o	60.6464	17.0743	Valbo, Gävle kommun	SE
+Skogsgården	o	55.6930	13.8872	Lövestad, Sjöbo kommun	SE
+Skogsgården	o	55.7050	13.9590	Andrarum, Tomelilla kommun	SE
+Skogsgården	o	56.0955	14.6128	Gammalstorp, Sölvesborgs kommun	SE
+Skogsgården	o	56.2124	15.4477	Förkärla, Ronneby kommun	SE
+Skogsgården	o	56.2540	15.1146	Bräkne-Hoby, Ronneby kommun	SE
+Skogsgården	o	56.3192	15.3299	Ronneby kommun	SE
+Skogsgården	o	57.3657	15.3584	Skirö, Vetlanda kommun	SE
+Skogsgården	o	57.4725	13.1207	Svenljunga kommun	SE
+Skogsgården	o	57.5853	13.0693	Sexdrega, Svenljunga kommun	SE
+Skogsgården	o	57.8126	12.9491	Fristad, Borås kommun	SE
+Skogsgården	o	57.8530	13.4393	Timmele, Ulricehamns kommun	SE
+Skogsgården	o	57.8825	12.4740	Hemsjö, Alingsås kommun	SE
+Skogsgården	o	58.2160	13.5105	Östra Tunhem, Falköpings kommun	SE
+Skogsgården	o	58.3463	13.0812	Saleby, Lidköpings kommun	SE
+Skogsgården	o	58.9345	12.5208	Ånimskog, Åmåls kommun	SE
+Skogsgården	o	59.8617	16.4581	Kila, Sala kommun	SE
+Skogsgården	o	59.8891	18.2118	Knutby, Uppsala kommun	SE
+Skogsgården	o	60.1295	12.7258	Lekvattnet, Torsby kommun	SE
+Skogsgården	o	63.7857	17.8336	Anundsjö, Örnsköldsviks kommun	SE
+Stora Skogsgården	o	58.7823	16.1507	Simonstorp, Norrköpings kommun	SE
+Övre Skogsgården	o	57.5819	13.0666	Sexdrega, Svenljunga kommun	SE
+Skogsgårdsviken	v	58.9250	12.5132	Ånimskog, Åmåls kommun	SE

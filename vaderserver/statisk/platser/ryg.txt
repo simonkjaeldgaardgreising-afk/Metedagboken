@@ -1,0 +1,95 @@
+Ryglice	T	49.8789	21.1375	Lillpolens vojvodskap	PL	2802
+Rygge	T	59.3776	10.7503	Østfold fylke	NO	2567
+Ryggebyen	T	59.3750	10.7500	Østfold fylke	NO	2416
+Lilla Ryggsjön	s	59.4146	14.9837	Kil, Örebro kommun	SE
+Ryggagölen	s	56.8803	13.1782	Torup, Hylte kommun	SE
+Ryggatjärnen	s	57.6414	12.4204	Björketorp, Härryda kommun	SE
+Ryggatjärnen	s	57.7367	12.6941	Bollebygd, Bollebygds kommun	SE
+Ryggbäcken	a	64.0439	15.4419	Ström, Strömsunds kommun	SE
+Ryggdyveln	s	58.9607	11.8506	Dals-Ed kommun	SE
+Ryggegöl	s	56.9243	15.6114	Älghult, Uppvidinge kommun	SE
+Ryggen	s	60.5857	15.9643	Vika, Falu kommun	SE
+Ryggen	s	60.5865	16.0049	Stora Skedvi, Säters kommun	SE
+Ryggesflugen	s	61.5148	15.8010	Ovanåker, Ovanåkers kommun	SE
+Ryggesjön	s	61.5333	15.8000	Gävleborg	SE
+Ryggessjön	s	61.5260	15.7702	Alfta, Ovanåkers kommun	SE
+Ryggestjärnen	s	61.5285	15.7994	Alfta, Ovanåkers kommun	SE
+Ryggsjön	s	60.3506	12.5963	Östmark, Torsby kommun	SE
+Ryggsröven	s	60.5898	15.9802	Vika, Falu kommun	SE
+Ryggtjärnen	s	65.7822	20.9380	Älvsby, Älvsbyns kommun	SE
+Ryggträsket	s	65.3902	20.2672	Piteå kommun	SE
+Rygrensgölen	s	58.2291	16.2024	Yxnerum, Åtvidabergs kommun	SE
+Stora Ryggsjön	s	59.4096	14.9794	Kil, Örebro kommun	SE
+Ryggabekken	a	63.6692	9.9567	Indre Fosen, Trøndelag fylke	NO
+Ryggebekken	a	60.0311	10.9580	Nittedal, Akershus fylke	NO
+Ryggedalsvatnet	s	68.7561	14.7842	Bø, Nordland fylke	NO
+Ryggelva	a	62.6122	6.5637	Ålesund, Møre og Romsdal	NO
+Ryggetrøtjednbekken	a	61.0671	9.6928	Etnedal, Innlandet fylke	NO
+Ryggetrøvatnet	s	61.0701	9.6910	Etnedal, Innlandet fylke	NO
+Ryggevatna,nordre	s	60.0454	10.9507	Nittedal, Akershus fylke	NO
+Ryggevatna,s	s	60.0376	10.9571	Nittedal, Akershus fylke	NO
+Rygghøtjørni	s	62.0349	8.5726	Lesja, Innlandet fylke	NO
+Ryggjagrova	a	62.0007	6.5981	Volda, Møre og Romsdal	NO
+Ryggjatjørn	s	58.6684	5.9003	Bjerkreim, Rogaland fylke	NO
+Ryggjavatnet	s	58.8066	5.9423	Sandnes, Rogaland fylke	NO
+Rygglibekken	a	62.8373	11.1641	Holtålen, Trøndelag fylke	NO
+Ryggtjørni	s	60.3524	8.9635	Nore og Uvdal, Buskerud	NO
+Ryggvassbekken	a	64.5895	13.5757	Lierne, Trøndelag fylke	NO
+Ryggvatnet	s	60.2503	6.3587	Ullensvang, Vestland fylke	NO
+Ryggvatnet	s	62.4290	7.9024	Rauma, Møre og Romsdal	NO
+Ryggvatnet	s	64.5794	13.5816	Lierne, Trøndelag fylke	NO
+Ryggvellevatnet	s	60.7491	7.2072	Aurland, Vestland fylke	NO
+Rygnestadåni	a	59.2629	7.5006	Valle, Agder fylke	NO
+Lilla Rygården	o	55.6731	13.9208	Lövestad, Sjöbo kommun	SE
+Rygelstorp	o	58.2136	15.4227	Gammalkil, Linköpings kommun	SE
+Rygg	o	57.1778	12.3670	Valinge, Varbergs kommun	SE
+Rygg	o	57.5484	12.1368	Älvsåker, Kungsbacka kommun	SE
+Rygga	o	57.4417	12.4318	Fotskäl, Marks kommun	SE
+Rygga	o	57.4694	12.2284	Fjärås, Kungsbacka kommun	SE
+Ryggahemmet	o	58.0569	13.9062	Härja, Tidaholms kommun	SE
+Ryggakvarn	o	57.4445	12.4311	Fotskäl, Marks kommun	SE
+Ryggamo	o	56.6559	15.6143	Algutsboda, Emmaboda kommun	SE
+Ryggatorpet	o	57.4488	12.4343	Fotskäl, Marks kommun	SE
+Ryggberg	o	65.7827	20.9182	Älvsby, Älvsbyns kommun	SE
+Rygge	o	61.5272	15.8020	Alfta, Ovanåkers kommun	SE
+Ryggebo	o	56.9240	12.6209	Vinberg, Falkenbergs kommun	SE
+Ryggebo	o	57.4491	12.9538	Holsljunga, Svenljunga kommun	SE
+Ryggebo soldattorp	o	57.4544	12.9651	Redslared, Svenljunga kommun	SE
+Ryggebol	o	57.7833	12.3605	Lerum, Lerums kommun	SE
+Ryggen	o	60.5923	15.9495	Vika, Falu kommun	SE
+Ryggesbo	o	61.4962	15.7713	Ovanåker, Ovanåkers kommun	SE
+Ryggestad	o	59.8333	12.5667	Arvika kommun	SE
+Ryggestalund	o	59.8874	18.1386	Almunge, Uppsala kommun	SE
+Ryggestan	o	59.8289	12.5672	Gunnarskog, Arvika kommun	SE
+Ryggestorp	o	57.9536	14.9677	Säby, Tranås kommun	SE
+Ryggetången	o	59.0373	11.4061	Näsinge, Strömstads kommun	SE
+Ryggorna	o	57.2107	12.2310	Ås, Varbergs kommun	SE
+Ryggsgården	o	60.5788	15.9480	Vika, Falu kommun	SE
+Ryggsgården	o	60.5801	15.9756	Stora Skedvi, Säters kommun	SE
+Ryggskatan	o	65.3418	21.2521	Piteå kommun	SE
+Ryggskog	o	61.7492	15.1198	Los, Ljusdals kommun	SE
+Ryggsten	o	58.6055	14.9934	Västra Ny, Motala kommun	SE
+Ryggstödet	o	59.1432	11.7843	Nössemark, Dals-Ed kommun	SE
+Ryggåsen	o	57.6532	16.0860	Frödinge, Vimmerby kommun	SE
+Rygård	o	55.6069	14.1930	Östra Vemmerlöv, Simrishamns kommun	SE
+Rygårdarna	o	55.5698	13.9063	Ramsåsa, Tomelilla kommun	SE
+Rygården	o	55.6637	13.9273	Lövestad, Sjöbo kommun	SE
+Rygårdsdalen	o	59.6743	13.5348	Övre Ullerud, Forshaga kommun	SE
+Rygg	o	58.4500	6.7833	Flekkefjord, Agder fylke	NO
+Rygg	o	59.0000	5.6500	Randaberg, Rogaland fylke	NO
+Rygg	o	61.7667	6.1333	Gloppen, Vestland fylke	NO
+Rygg	o	63.9689	11.5376	Steinkjer, Trøndelag fylke	NO
+Rygg	o	64.4850	11.8719	Overhalla, Trøndelag fylke	NO
+Rygge	o	68.7500	14.7167	Bø, Nordland fylke	NO
+Ryggen	o	59.0228	10.1826	Larvik, Vestfold fylke	NO
+Ryggeraet	o	59.3833	10.7667	Moss, Østfold fylke	NO
+Ryggtangen Nordre	o	59.6240	10.2053	Holmestrand, Vestfold fylke	NO
+Ryggøyra	o	61.7781	6.1272	Gloppen, Vestland fylke	NO
+Rygi	o	59.5833	9.2000	Notodden, Telemark fylke	NO
+Rygnestad	o	59.2667	7.4833	Valle, Agder fylke	NO
+Rygård Strand	o	56.5055	10.5165	Norddjurs Kommune, Mittjylland	DK
+Rygårde	o	56.5052	10.4908	Norddjurs Kommune, Mittjylland	DK
+Øvre Rygg	o	64.1837	11.8981	Steinkjer, Trøndelag fylke	NO
+Ryggaviken	v	57.4602	12.2253	Fjärås, Kungsbacka kommun	SE
+Ryggbergsviken	v	59.4042	14.2340	Bjurtjärn, Storfors kommun	SE
+Ryggmossviken	v	59.9223	15.2788	Ramsberg, Lindesbergs kommun	SE

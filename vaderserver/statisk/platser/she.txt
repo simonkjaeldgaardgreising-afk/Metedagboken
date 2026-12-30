@@ -1,0 +1,422 @@
+Shenzhen	T	22.5455	114.0683	Guangdong	CN	17494398
+Shenyang	T	41.7922	123.4328	Liaoning	CN	9070093
+Shekhupura	T	31.7129	73.9856	Punjab	PK	591424
+Sheffield	T	53.3830	-1.4659	England	GB	556500
+Shevchenkivskyi	T	50.4641	30.4658	Kyiv City	UA	220077
+Shevchenko	T	49.5645	34.5387	Poltava oblast	UA	147600
+Shengavit	T	40.1557	44.4779	Jerevan	AM	140600
+Shenglilu	T	29.3505	105.8775	Chongqing	CN	134218
+Sherbrooke	T	45.4001	-71.8991	Quebec	CA	129447
+Sheepshead Bay	T	40.5912	-73.9446	New York	US	122534
+Sherpur	T	25.0188	90.0175	Mymensingh Division	BD	107419
+Shenjiamen	T	29.9576	122.2980	Zhejiang	CN	95433
+Shevchenkivskyi	T	48.5635	39.3322	Luhansk oblast	UA	87516
+Shelby	T	42.6709	-83.0330	Michigan	US	74099
+Sheopur	T	25.6647	76.6962	Madhya Pradesh	IN	71951
+Shenzhen City Centre	T	22.5359	114.0771	Guangdong	CN	70826
+Sherwood Park	T	53.5168	-113.3187	Alberta	CA	70618
+Sheki	T	41.1919	47.1706	Shaki City	AZ	68400
+Sheptytskyi	T	50.3940	24.2394	Lviv oblast	UA	64297
+Shendi	T	16.6915	33.4341	Nahr an-Nil	SD	63746
+Sheikhpura	T	25.1399	85.8410	Bihar	IN	62927
+Shegaon	T	20.7932	76.6992	Maharashtra	IN	59672
+Shenliu	T	29.4137	112.1643	Hunan	CN	57769
+Sherkot	T	29.3270	78.5743	Uttar Pradesh	IN	57361
+Shella	T	25.1786	91.6395	Meghalaya	IN	54039
+Sherman Oaks	T	34.1511	-118.4493	Kalifornien	US	52677
+Shelādiz	T	37.0326	43.7762	Dahuk	IQ	50000
+Sheboygan	T	43.7508	-87.7145	Wisconsin	US	48797
+Sjelechov	T	52.2159	104.0993	Irkutsk	RU	47459	Shelekhov
+Shertallai	T	9.6858	76.3400	Kerala	IN	45474
+Shebekino	T	50.4134	36.9254	Belgorod	RU	45194
+Shefar‘am	T	32.8058	35.1690	Norra distriktet	IL	43858
+Shelton	T	41.3165	-73.0932	Connecticut	US	41296
+Shepetivka	T	50.1812	27.0652	Chmelnytskyj oblast	UA	40802
+Sherman	T	33.6357	-96.6089	Texas	US	40667
+Sherghāti	T	24.5595	84.7916	Bihar	IN	40666
+Shepherds Bush	T	51.5050	-0.2211	England	GB	39724
+Shetou	T	23.8980	120.5883	Taiwan	TW	36565
+Sheybān	T	31.4079	48.7946	Khuzestan	IR	36374
+Sheraro	T	14.4008	37.9340	Tigray	ET	36100
+Shetan	T	29.9892	107.6152	Chongqing	CN	33452
+Shepparton	T	-36.3805	145.3987	Victoria	AU	32067
+Shek Lei	T	22.3661	114.1398	Kwai Tsing District	HK	31788
+Sherwood	T	34.8151	-92.2243	Arkansas	US	30517
+Shelek	T	43.5962	78.2575	Almaty Region	KZ	29032
+Sheohar	T	26.5139	85.2934	Bihar	IN	28116
+Sheoganj	T	25.1392	73.0678	Rajasthan	IN	28053
+Shenkottai	T	8.9774	77.2463	Tamil Nadu	IN	26823
+Shek Kip Mei Estate	T	22.3341	114.1653	Sham Shui Po District	HK	25561
+Shelui	T	-4.3667	34.2000	Singida	TZ	24817
+Shendi	T	10.6406	36.9468		ET	23900
+Sheno	T	9.3294	39.2934	Oromia	ET	22900
+Shendurjana	T	21.5249	78.2835	Maharashtra	IN	21748
+Shelbyville	T	35.4834	-86.4603	Tennessee	US	21317
+Sheksna	T	59.2100	38.5107	Vologda	RU	21197
+Shek O	T	22.2334	114.2512	Southern District	HK	20683
+Sheung Shui	T	22.5167	114.1167	North District	HK	20514
+Shelby	T	35.2923	-81.5357	North Carolina	US	20189
+Shemonaikha	T	50.6290	81.9109	Östkazakstan	KZ	20087
+Sherwood	T	45.3565	-122.8401	Oregon	US	19283
+Shehera	T	22.9508	73.6312	Gujarat	IN	19175
+Shelbyville	T	39.5214	-85.7769	Indiana	US	19133
+Shekou	T	22.4936	113.9156	Guangdong	CN	18730
+Shenandoah	T	30.4013	-91.0009	Louisiana	US	18399
+Sherrelwood	T	39.8378	-105.0014	Colorado	US	18287
+Shek Kip Mei	T	22.3315	114.1680	Sham Shui Po District	HK	18078
+Sheridan	T	44.7972	-106.9562	Wyoming	US	17873
+Shenzhenwan	T	22.4871	113.9396		CN	16921
+Shelbyville	T	38.2120	-85.2236	Kentucky	US	15253
+Shek Pai Wan Estate	T	22.2493	114.1581	Southern District	HK	14927
+Shelar	T	19.3222	73.0677	Maharashtra	IN	14899
+Shergarh	T	28.6513	79.3681	Uttar Pradesh	IN	14076
+Shepshed	T	52.7657	-1.2902	England	GB	13505
+Sheerness	T	51.4404	0.7625	England	GB	13249
+Shelbourne	T	48.4530	-123.3290	British Columbia	CA	12525
+Shek Wai Kok	T	22.3755	114.1241	Tsuen Wan	HK	12198
+Shepherdsville	T	37.9884	-85.7158	Kentucky	US	11967
+Shetpe	T	44.1392	52.1531	Mangystau	KZ	11836
+Shellmont	T	49.1348	-123.0963	British Columbia	CA	11420
+Simon Browne	T	51.1897	-2.5472	England	GB	10369	Shepton Mallet
+Shekhpura	T	26.1439	85.3907	Bihar	IN	10204
+Sheregesh	T	52.9209	87.9869	Kemerovo	RU	10114
+Shepperton	T	51.3955	-0.4489	England	GB	10106
+Sherlovaya Gora	T	50.5338	116.3183	Zabaykalskiy (Transbaikal) Kray	RU	10081
+Shelton	T	47.2151	-123.1007	Washington	US	9834
+Sjelkovskaja	T	43.5077	46.3362	Tjetjenien	RU	9602	Shelkovskaya
+Sherborne	T	50.9460	-2.5178	England	GB	9523
+Sheffield	T	34.7651	-87.6986	Alabama	US	9108
+Shelby	T	40.8815	-82.6618	Ohio	US	9058
+Sheffield Lake	T	41.4875	-82.1015	Ohio	US	9026
+Shendābād	T	38.1437	45.6297	Östazarbaijan	IR	8489
+Shelburne	T	44.0787	-80.2041	Ontario	CA	8126
+Sheringham	T	52.9408	1.2093	England	GB	8090
+Sheboygan Falls	T	43.7320	-87.8221	Wisconsin	US	7840
+Shencang	T	34.7347	103.3804	Gansu	CN	7770
+Shediac	T	46.2198	-64.5411	New Brunswick	CA	7535
+Sherwood	T	46.2682	-63.1284	Prins Edwards ö	CA	7404
+Shengli	T	31.4342	109.4473	Chongqing	CN	7328
+Shefford	T	52.0387	-0.3340	England	GB	7311
+Shefford	T	45.3453	-72.5708	Quebec	CA	7253
+Sherbakul’	T	54.6308	72.3967	Omsk	RU	7251
+Sjevtjenkove	T	49.6951	37.1763	Charkiv oblast	UA	7090	Shevchenkove
+Komuna e Shëngjinit	T	41.8136	19.5939	Lezhë County	AL	6963	Shëngjin
+Shevchenka	T	50.5189	30.4352	Kyiv City	UA	6800
+Shentong	T	29.1786	106.9308	Chongqing	CN	6781
+Shenzhen	T	24.9569	121.0122	Taiwan	TW	6700
+Sherburn in Elmet	T	53.7952	-1.2466	England	GB	6657
+Sheragada	T	19.5130	84.6041	Odisha	IN	6653
+Shemysheyka	T	52.8920	45.3928	Penza	RU	6619
+Shentala	T	54.4335	51.4663	Samara	RU	6595
+Sherwood	T	51.1595	-114.1532	Alberta	CA	6520
+Sheidow Park	T	-35.0793	138.5274	South Australia	AU	6507
+Sheremet’yevskiy	T	55.9758	37.4942	Moskva oblast	RU	6500
+Shekou Residential	T	22.4883	113.9272		CN	6218
+Sheridan	T	45.0993	-123.3948	Oregon	US	6094
+Sheridan	T	39.6469	-105.0253	Colorado	US	6039
+Shenkursk	T	62.1090	42.9006	Archangelsk	RU	5893
+Shemordan	T	56.1856	50.3972	Tatarstan	RU	5887
+Sherpura	T	21.7143	72.9717	Gujarat	IN	5748
+Sherwood-McCarthy	T	50.4917	-104.6805	Saskatchewan	CA	5660
+Sjevtjenkove	T	45.5549	29.3335	Odessa oblast	UA	5625	Shevchenkove
+Shell Cove	T	-34.5899	150.8620	New South Wales	AU	5497
+Shenfield	T	51.6317	0.3320	England	GB	5460
+Shepley	T	53.5833	-1.7167	England	GB	5444
+Sherwood Manor	T	42.0134	-72.5643	Connecticut	US	5410
+Shelley	T	53.6000	-1.6833	England	GB	5359
+Shevington	T	53.5724	-2.6932	England	GB	5195
+Sheldon	T	43.1811	-95.8561	Iowa	US	5088
+Shenzhen	T	22.1823	111.1179	Guangdong	CN	5029
+Shenandoah	T	40.7655	-95.3722	Iowa	US	5021
+Shebalino	T	51.2951	85.6775	Altajrepubliken	RU	4939
+Shenandoah	T	40.8204	-76.2008	Pennsylvania	US	4873
+Sheridan	T	34.3070	-92.4013	Arkansas	US	4812
+Sherman	T	39.8937	-89.6048	Illinois	US	4605
+Shelbyville	T	39.4064	-88.7901	Illinois	US	4599
+Shenton Park	T	-31.9557	115.7981	Western Australia	AU	4507
+Shelley	T	-32.0296	115.8866	Western Australia	AU	4425
+Shelley	T	43.3813	-112.1233	Idaho	US	4339
+Shelabolikha	T	53.4150	82.6126	Altaj	RU	4298
+Sherborn	T	42.2390	-71.3698	Massachusetts	US	4273
+Sheshu	T	33.2005	104.9362	Gansu	CN	4238
+Shemëtovo	T	56.5276	38.0752	Moskva oblast	RU	4200
+Shenley	T	51.6905	-0.2807	England	GB	4143
+Sheffield	T	41.4211	-82.0963	Ohio	US	3982
+Sherman	T	41.5793	-73.4957	Connecticut	US	3827
+Sherwood	T	39.0848	-84.3608	Ohio	US	3719
+Shemursha	T	54.8866	47.5189	Tjuvasjien	RU	3690
+Sheerwater	T	51.3358	-0.5344	England	GB	3603
+Shellharbour Village	T	-34.5833	150.8667	New South Wales	AU	3552	Shellharbour
+Shelopugino	T	51.6521	117.5623	Zabaykalskiy (Transbaikal) Kray	RU	3416
+Sheffield	T	42.1104	-73.3551	Massachusetts	US	3393
+Shelby	T	48.5053	-111.8570	Montana	US	3268
+Sheepmoor	T	-26.7174	30.2992	Mpumalanga	ZA	3267
+Shepsi	T	44.0355	39.1474	Krasnodar	RU	3151
+Sjevtjenkove	T	46.8629	32.2027	Mykolajiv oblast	UA	3150	Shevchenkove
+Shedok	T	44.2179	40.8487	Krasnodar	RU	3142
+Sherburn	T	54.7761	-1.5047	England	GB	3140
+Sheshtamad	T	35.9597	57.7667	Razavikhorasan	IR	3108
+Sherrill	T	43.0737	-75.5982	New York	US	3066
+Shenandoah Farms	T	38.9818	-78.0756	Virginia	US	3033
+Sheridan	T	40.1350	-86.2206	Indiana	US	2934
+Sherwood	T	44.1736	-88.2598	Wisconsin	US	2865
+Shelly Park	T	-36.9075	174.9459	Auckland	NZ	2850
+Shell Point	T	32.7891	-80.1068	South Carolina	US	2817
+Shevchenkove	T	49.1918	31.0899	Tjerkasy oblast	UA	2802
+Shenandoah	T	30.1802	-95.4558	Texas	US	2770
+Sheridan	T	41.5300	-88.6798	Illinois	US	2743
+Sheykh Shabān	T	32.5899	50.6039	Chahar Mahal och Bakhtiari	IR	2683
+Sherbrooke	T	53.5763	-113.5475	Alberta	CA	2438
+Shepherd	T	30.4980	-94.9966	Texas	US	2418
+Sheragul	T	54.4624	100.9099	Irkutsk	RU	2350
+Shenandoah	T	38.4851	-78.6250	Virginia	US	2340
+Shell Point	T	32.3730	-80.7500	South Carolina	US	2336
+Shenstone	T	52.6380	-1.8415	England	GB	2220
+Shelby	T	33.9509	-90.7679	Mississippi	US	2123
+Shelburne	T	42.5898	-72.6884	Massachusetts	US	2094
+Shepherdstown	T	39.4301	-77.8042	West Virginia	US	2079
+Shelby	T	43.6086	-86.3640	Michigan	US	2018
+Sheldon	T	29.8680	-95.1283	Texas	US	1990
+Sheshory	T	48.3243	24.9702	Ivano-Frankivsk oblast	UA	1984
+Shenavan	T	40.4833	44.3835	Aragatsotn	AM	1929
+Shenorock	T	41.3318	-73.7382	New York	US	1898
+Shevīr	T	36.2393	49.0883	Zanjan	IR	1850
+Shenqar	T	36.2891	50.1364	Qazvin	IR	1823
+Shenavan	T	40.0555	43.9305	Armavir	AM	1776
+Shelburne Falls	T	42.6043	-72.7393	Massachusetts	US	1731
+Shearwater	T	-41.1567	146.5318	Tasmanien	AU	1718
+Sheldon	T	-27.5844	153.2004	Queensland	AU	1667
+Shevlyakovo	T	56.3973	36.8597	Moskva oblast	RU	1664
+Shevchenko	T	48.2219	37.1447	Donetsk oblast	UA	1654
+Shea Heights	T	47.5463	-52.7110	Newfoundland och Labrador	CA	1643
+Shelbina	T	39.6939	-92.0430	Missouri	US	1639
+Shepherdswell	T	51.1871	1.2305	England	GB	1630
+Shelestove	T	48.4823	22.7511	Transkarpatiens oblast	UA	1555
+Shershentsi	T	47.9882	29.0088	Odessa oblast	UA	1555
+Shearwater	T	44.6268	-63.5137	Nova Scotia	CA	1550
+Shefayim	T	32.2174	34.8250	Centrala distriktet	IL	1514
+Shepherd	T	43.5245	-84.6947	Michigan	US	1507
+Sheberta	T	54.6418	99.8921	Irkutsk	RU	1500
+Sherwood Content	T	18.3912	-77.6283	Trelawny	JM	1499
+Sheffield	T	-41.3995	146.3390	Tasmanien	AU	1488
+Shebutyntsi	T	48.5194	27.1714	Chernivtsi	UA	1463
+Sheynovo	T	42.6833	25.3167	Stara Zagora	BG	1461
+Sherston	T	51.5720	-2.2128	England	GB	1449
+Shesh Bahreh-ye Bālā	T	31.5005	50.8064	Chahar Mahal och Bakhtiari	IR	1435
+Shell Knob	T	36.6350	-93.6340	Missouri	US	1379
+Sheliuhy	T	46.5581	35.2358	Zaporizjzja oblast	UA	1362
+Sherkaly	T	62.7581	65.4753	Chantien-Mansien	RU	1361
+Shelkovichnoye	T	45.1875	33.6881	Autonoma republiken Krim	UA	1357
+Shelū Gerd	T	36.5731	59.2355	Razavikhorasan	IR	1337
+Shelter Island	T	41.0682	-72.3387	New York	US	1333
+Sherburne	T	42.6781	-75.4985	New York	US	1332
+Shelburne	T	43.7632	-65.3235	Nova Scotia	CA	1330
+Shell Rock	T	42.7103	-92.5830	Iowa	US	1323
+Shemokmedi	T	41.9096	42.0669	Gurien	GE	1322
+Shell Lake	T	45.7394	-91.9254	Wisconsin	US	1315
+Shelly Beach	T	-33.3700	151.4852	New South Wales	AU	1280
+Sherwood	T	53.5292	-113.5833	Alberta	CA	1254
+Sheridan	T	38.9796	-121.3755	Kalifornien	US	1238
+Shenandoah Heights	T	40.8276	-76.2069	Pennsylvania	US	1233
+Shevchenkove	T	47.5437	32.5280	Mykolajiv oblast	UA	1228
+Sheshatshiu	T	53.5187	-60.1459	Newfoundland och Labrador	CA	1225
+Shelburn	T	39.1784	-87.3936	Indiana	US	1223
+Sherburn Hill	T	54.7727	-1.4799	England	GB	1202
+Shell Valley	T	48.7981	-99.8649	North Dakota	US	1197
+Shellbrook	T	53.2168	-106.4011	Saskatchewan	CA	1192
+Sherwood Shores	T	33.8523	-96.8178	Texas	US	1190
+Sherborne St John	T	51.2970	-1.1139	England	GB	1186
+Shebunino	T	46.4284	141.8578	Sachalin	RU	1177
+Shediac Bridge-Shediac River	T	46.2689	-64.6005	New Brunswick	CA	1177
+Sherpur	T	31.0432	75.5941	Punjab	IN	1152
+Sheffield	T	42.8933	-93.2152	Iowa	US	1140
+Sheffield	T	41.7039	-79.0356	Pennsylvania	US	1132
+Shenik	T	40.2130	43.7703	Armavir	AM	1132
+Shehyni	T	49.8013	22.9748	Lviv oblast	UA	1100
+Shepparton East	T	-36.4016	145.4777	Victoria	AU	1100
+Sherburn	T	43.6522	-94.7269	Minnesota	US	1089
+Shestakovo	T	56.4915	103.9600	Irkutsk	RU	1084
+Shelton	T	40.7792	-98.7309	Nebraska	US	1064
+Shelter Island Heights	T	41.0840	-72.3559	New York	US	1048
+Sheffield Estates	T	47.5336	-52.7430	Newfoundland och Labrador	CA	1045
+Shelby	T	33.1104	-86.5841	Alabama	US	1044
+Shenzhen Bay Park	T	22.4994	113.9517		CN	1032
+Sheldon	T	40.7692	-87.5639	Illinois	US	1024
+Sheriff Hutton	T	54.0890	-1.0064	England	GB	1019
+Sheltozero	T	61.3667	35.3667	Karelska republiken	RU	1012
+Sherrills Ford	T	35.6204	-80.9865	North Carolina	US	1007
+Shekou Wharf	T	22.4626	113.8920		CN	1000
+Shellman	T	31.7563	-84.6152	Georgia	US	989
+Sherman	T	45.8712	-68.4178	Maine	US	974
+Sherington	T	52.1117	-0.6997	England	GB	954
+Shellsburg	T	42.0944	-91.8693	Iowa	US	951
+Shevchenkovo	T	44.8629	33.7590	Autonoma republiken Krim	UA	942
+Shenandoah Shores	T	38.9604	-78.1431	Virginia	US	934
+Shevchenka	T	46.2011	32.8549	Kherson	UA	933
+Sheffield	T	41.3584	-89.7373	Illinois	US	892
+Sheering	T	51.8037	0.1845	England	GB	891
+Shenley	T	46.0001	-70.8323	Quebec	CA	882
+Sheykh Maḩalleh	T	37.8770	48.9056	Gilan	IR	879
+Shemgang	T	27.2169	90.6579	Zhemgang District	BT	852
+Shelby	T	-10.8107	-76.2239	Pasco	PE	850
+Shelomy	T	52.5730	31.8489	Brjasnk	RU	846
+Shediac Cape	T	46.2334	-64.5654	New Brunswick	CA	838
+Shelly Beach	T	-26.7965	153.1458	Queensland	AU	835
+Sheykhān	T	36.9722	45.0600	Västazarbaijan	IR	821
+Sherwood	T	41.2873	-84.5536	Ohio	US	818
+Shekhanya	T	32.8489	35.2469	Norra distriktet	IL	814
+Sheet Harbour	T	44.9160	-62.5240	Nova Scotia	CA	800
+Sherry	T	44.5841	-89.9157	Wisconsin	US	800
+Sheykh Valī	T	38.2295	45.4113	Östazarbaijan	IR	786
+Shenhury	T	49.0577	34.0662	Poltava oblast	UA	753
+Shebbear	T	50.8625	-4.2145	England	GB	707
+Shenandoah Junction	T	39.3587	-77.8431	West Virginia	US	703
+Sherman	T	42.1592	-79.5953	New York	US	701
+Shelekhove	T	47.6756	30.1366	Odessa oblast	UA	693
+Shelter Cove	T	40.0304	-124.0731	Kalifornien	US	693
+Sherando	T	37.9813	-78.9539	Virginia	US	688
+Shelby	T	41.1922	-97.4253	Nebraska	US	685
+Shepit	T	47.8022	25.1445	Chernivtsi	UA	683
+Sheridan	T	45.4555	-112.1969	Montana	US	677
+Sherman	T	34.3593	-88.8412	Mississippi	US	677
+Sheatown	T	41.1934	-76.0147	Pennsylvania	US	671
+Shere	T	51.2209	-0.4660	England	GB	670
+She’ar Yashuv	T	33.2296	35.6484	Norra distriktet	IL	668
+Sheridan	T	43.2122	-85.0736	Michigan	US	652
+Sherwood Heights	T	44.6752	-63.6678	Nova Scotia	CA	651
+Shelby	T	41.5161	-95.4503	Iowa	US	618
+Sherrard	T	41.3189	-90.5060	Illinois	US	609
+Shershnivka	T	49.9295	33.0167	Poltava oblast	UA	602
+Shestikhino	T	57.9359	38.2394	Jaroslavl	RU	596
+Shevchenkove	T	46.9066	32.2126	Mykolajiv oblast	UA	595
+Shepreth	T	52.1124	0.0325	England	GB	594
+Shelburne	T	44.3806	-73.2276	Vermont	US	592
+Shercock	T	54.0000	-6.9000	Ulster	IE	588
+Shevchenkove	T	47.1501	30.7551	Odessa oblast	UA	580
+Shepylove	T	48.3716	30.5202	Kirovohrad oblast	UA	574
+Shepelivka	T	49.3301	33.2760	Poltava oblast	UA	562
+Shevchenko	T	48.3819	37.1082	Donetsk oblast	UA	552
+Shelby	T	41.1953	-87.3478	Indiana	US	539
+Sheldon	T	37.6581	-94.2927	Missouri	US	532
+Shelbyville	T	39.8059	-92.0416	Missouri	US	526
+Shelokhovskaya	T	61.9105	39.1033	Archangelsk	RU	521
+Shenandoah Retreat	T	39.1343	-77.8650	Virginia	US	518
+Shepherd	T	45.9436	-108.3423	Montana	US	516
+Shevchenka	T	46.7487	34.8355	Zaporizjzja oblast	UA	515
+Shekār Sarā	T	37.3164	49.7131	Gilan	IR	509
+Sheqef	T	31.5166	34.9378	Södra distriktet	IL	501
+Sheldon	T	46.5858	-97.4912	North Dakota	US	124
+She Xian	T	36.5678	113.6623	Hebei	CN
+Shedian	T	33.0538	112.9299	Henan	CN
+Shefu	T	26.1673	115.3648	Jiangxi	CN
+Shegeng	T	28.4357	116.6635	Jiangxi	CN
+Shehou	T	28.4801	118.3673	Jiangxi	CN
+Shejiang	T	24.0404	115.9794	Guangdong	CN
+Shejiaping	T	28.9771	111.2521	Hunan	CN
+Shekou	T	27.2119	119.5714	Fujian	CN
+Shekou	T	30.7139	114.3494	Hubei	CN
+Sheli	T	45.5642	126.9278	Heilongjiang	CN
+Shell	T	-1.5054	-78.0633	Pastaza	EC
+Shelleng	T	9.8965	12.0057	Adamawa	NG
+Shelsley Walsh	T	52.2644	-2.4089	England	GB
+Shenbai	T	35.3667	111.1481	Shanxi	CN
+Shencun	T	31.0517	118.8512	Anhui	CN
+Shendam	T	8.8787	9.5346	Plateau	NG
+Shendang	T	30.5774	120.8213	Zhejiang	CN
+Shendu	T	29.8676	118.6110	Anhui	CN
+Shendushui	T	24.8198	114.0884	Guangdong	CN
+Shengang	T	23.4858	113.5230	Guangdong	CN
+Shengang	T	31.8866	120.1384	Jiangsu	CN
+Shengao	T	32.5861	120.1333	Jiangsu	CN
+Shengci	T	32.0361	120.1639	Jiangsu	CN
+Shenghuang	T	25.9873	118.7238	Fujian	CN
+Shengjiaba	T	29.9848	109.2193	Hubei	CN
+Shengjiang	T	22.7075	111.5094	Guangdong	CN
+Shengli	T	31.1315	115.4618	Hubei	CN
+Shengli	T	37.9843	106.1966	Ningxia	CN
+Shengli	T	40.1182	116.6429	Beijing	CN
+Shengli	T	40.6741	122.2183	Liaoning	CN
+Shengli	T	41.1567	112.8614	Inner Mongolia	CN
+Shengli	T	45.8000	128.0500	Heilongjiang	CN
+Shengli	T	46.4557	123.6092	Heilongjiang	CN
+Shengli	T	46.8225	129.9991	Heilongjiang	CN
+Shengmi	T	28.5729	115.7925	Jiangxi	CN
+Shengping	T	28.4856	98.9114	Yunnan	CN
+Shengping	T	46.2144	125.2670	Heilongjiang	CN
+Shengpu	T	31.3055	120.8167	Jiangsu	CN
+Shengrenjian	T	34.8442	111.1913	Shanxi	CN
+Shengshan	T	30.2329	121.3225	Zhejiang	CN
+Shengshan	T	30.7196	122.8076	Zhejiang	CN
+Shengtang	T	22.2905	112.3785	Guangdong	CN
+Shengxin	T	25.0367	118.3826	Fujian	CN
+Shengze	T	30.9088	120.6693	Jiangsu	CN
+Shenji	T	30.8574	112.3686	Hubei	CN
+Shenjia	T	46.0927	126.7670	Heilongjiang	CN
+Shenjian	T	34.0167	113.6867	Henan	CN
+Shenjiaying	T	40.4860	116.0435	Beijing	CN
+Shenjing	T	21.9824	112.4886	Guangdong	CN
+Shenkou	T	26.1642	117.5364	Fujian	CN
+Shenley Church End	T	52.0252	-0.7899	England	GB
+Shenlin	T	35.5803	105.9248	Ningxia	CN
+Shenlun	T	32.7902	119.9656	Jiangsu	CN
+Shennan	T	38.9931	114.8807	Hebei	CN
+Shennong	T	34.3391	107.1169	Shaanxi	CN
+Shenqiao	T	23.7300	117.1405	Fujian	CN
+Shenqiu	T	33.4022	115.0776	Henan	CN
+Shenquan	T	22.9714	116.3156	Guangdong	CN
+Shenshan	T	29.8973	114.0257	Hubei	CN
+Shenshu	T	46.9414	128.4198	Heilongjiang	CN
+Shenshuigang	T	28.9159	111.3979	Hunan	CN
+Shensuo	T	24.9211	113.9765	Guangdong	CN
+Shentang	T	20.9999	110.1207	Guangdong	CN
+Shentangbao	T	39.1178	113.9233	Shanxi	CN
+Shenwan	T	22.2915	113.3695	Guangdong	CN
+Shenze	T	38.1831	115.1977	Hebei	CN
+Shenzhai	T	33.2354	113.8674	Henan	CN
+Shenzhangtang	T	25.3553	111.5997	Hunan	CN
+Shenzhen	T	29.4159	121.3397	Zhejiang	CN
+Shenzhengqiao	T	27.7102	115.4630	Jiangxi	CN
+Shenzhong	T	36.7244	101.1867	Qinghai	CN
+Shenzhou	T	38.0051	115.5563	Hebei	CN
+Shen’ao	T	23.4530	117.1071	Guangdong	CN
+Shen’ao	T	29.8537	119.8350	Zhejiang	CN
+Sheshan	T	30.4476	114.0060	Hubei	CN
+Sheshan	T	31.1011	121.1794	Shanghai	CN
+Sheshiqiao	T	29.4430	111.5182	Hunan	CN
+Shetangpo	T	28.2289	109.5987	Hunan	CN
+Shewan	T	32.7341	113.2406	Henan	CN
+Shewopo	T	37.1341	120.8629	Shandong	CN
+Shexing	T	25.4926	118.6269	Fujian	CN
+Shezhu	T	31.3154	119.3105	Jiangsu	CN
+Shezhu	T	31.3181	119.2720	Jiangsu	CN
+Shezë	T	41.0242	19.8161	Elbasan County	AL
+Shëngjergj	T	41.1833	19.5333	Tirana	AL
+Shëngjin	T	41.9261	20.1883	Lezhë County	AL
+Shënkoll	T	41.6908	19.6533	Lezhë County	AL
+Shënmëri	T	42.1042	20.2383	Kukës County	AL
+Shērwānī-ye Bālā	T	35.0147	69.5993	Kapisa	AF
+S̲h̲ēwah	T	34.5717	70.5886	Nangarhar	AF
+Lough Sheedagh	s	53.3236	-9.7928	County Galway, Connacht	IE
+Lough Sheelin	s	53.8000	-7.3167	Meath, Leinster	IE
+Lough Shesk	s	53.6593	-7.0658	Meath, Leinster	IE
+River Sheaf	a	53.3833	-1.4667	England	GB
+Shebelinka	a	49.5094	36.5870	Charkiv oblast	UA
+Shechernich Loch	s	56.7833	-3.3833	Perth and Kinross, Skottland	GB
+Shediler Deresi	a	41.4282	25.4488	Kardzhali	BG
+Shee Lough	s	54.3053	-7.0447	County Monaghan, Ulster	IE
+Shee Water	a	56.8112	-3.4468	Perth and Kinross, Skottland	GB
+Sheen River	a	51.8667	-9.5667	Kerry, Munster	IE
+Sheep River	a	52.2564	-8.3842	County Cork, Munster	IE
+Sheetrim Lake	s	54.2267	-6.9567	County Monaghan, Ulster	IE
+Sheffield Canal	a	53.3833	-1.4667	England	GB
+Shelen	a	44.8202	34.8100	Autonoma republiken Krim	UA
+Shepherds	s	52.8701	0.4516	Norfolk, England	GB
+Shernagh Stream	a	52.4417	-9.0364	Munster	IE
+Shervinta	a	54.7774	22.8594		LT
+Sheskinmore Lough	s	54.8097	-8.4675	County Donegal, Ulster	IE
+Shetanitsa	a	42.6352	22.7495	Pernik	BG
+Sheytan Dere	a	41.6816	24.2291	Smolyan	BG
+Sheytan Dere	a	41.8573	26.4773	Haskovo	BG
+Sheïtán Réma	a	41.1500	26.2167		GR
+Sheïtán Réma	a	41.3000	26.1000		GR
+The Shevock	a	57.3500	-2.5500	Aberdeenshire, Skottland	GB

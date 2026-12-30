@@ -1,0 +1,84 @@
+Przemyśl	T	49.7850	22.7673	Nedre Karpaternas vojvodskap	PL	67013
+Przymorze Wielkie	T	54.4117	18.5984	Pomorze	PL	24368
+Przedmieście Oławskie	T	51.1021	17.0483	Nedre Schlesiens vojvodskap	PL	20316
+Przasnysz	T	53.0191	20.8803	Masoviens vojvodskap	PL	16718
+Przeworsk	T	50.0591	22.4941	Nedre Karpaternas vojvodskap	PL	15805
+Przymorze Małe	T	54.4098	18.5784	Pomorze	PL	14912
+Przedmieście Świdnickie	T	51.1008	17.0346	Nedre Schlesiens vojvodskap	PL	13870
+Przemków	T	51.5253	15.7944	Nedre Schlesiens vojvodskap	PL	6487
+Przysucha	T	51.3586	20.6289	Masoviens vojvodskap	PL	6188
+Przeciszów	T	50.0065	19.3758	Lillpolens vojvodskap	PL	3996
+Przysietnica	T	49.7302	22.0526	Nedre Karpaternas vojvodskap	PL	3953
+Przedbórz	T	51.0879	19.8738	Łódź vojvodskap	PL	3765
+Przeróbka	T	54.3667	18.6833	Pomorze	PL	3585
+Przecław	T	53.3745	14.4725	Västpommerns vojvodskap	PL	3362
+Przyszowice	T	50.2484	18.7459	Śląsk	PL	3203
+Przygodzice	T	51.5919	17.8241	Storpolens vojvodskap	PL	3000
+Przechlewo	T	53.7985	17.2521	Pomorze	PL	2826
+Przytkowice	T	49.9179	19.6857	Lillpolens vojvodskap	PL	2560
+Przytoczna	T	52.5776	15.6788	Lubusz	PL	2400
+Przystajń	T	50.8850	18.6917	Śląsk	PL	2283
+Przeginia	T	50.2383	19.6885	Lillpolens vojvodskap	PL	2093
+Przybyszówka	T	50.0479	21.9258	Nedre Karpaternas vojvodskap	PL	2000
+Przędzel	T	50.4947	22.2192	Nedre Karpaternas vojvodskap	PL	1823
+Przyborów	T	49.6215	19.3870	Śląsk	PL	1793
+Przedecz	T	52.3344	18.8991	Storpolens vojvodskap	PL	1780
+Przyborów	T	50.0303	20.6628	Lillpolens vojvodskap	PL	1757
+Przybiernów	T	53.7578	14.7853	Västpommerns vojvodskap	PL	1700
+Przywidz	T	54.1952	18.3212	Pomorze	PL	1673
+Przemęt	T	52.0081	16.3011	Storpolens vojvodskap	PL	1600
+Przecław	T	50.1934	21.4801	Nedre Karpaternas vojvodskap	PL	1599
+Przodkowo	T	54.3799	18.2876	Pomorze	PL	1286
+Przeworno	T	50.6863	17.1659	Nedre Schlesiens vojvodskap	PL	1259
+Przyrów	T	50.8005	19.5279	Śląsk	PL	1222
+Przyborów	T	51.7999	15.7689	Lubusz	PL	1200
+Przecieszyn	T	49.9784	19.1705	Lillpolens vojvodskap	PL	1157
+Przedmieście Dubieckie	T	49.8371	22.3718	Nedre Karpaternas vojvodskap	PL	1100
+Przytoczno	T	51.6195	22.2714	Lublins vojvodskap	PL	1100
+Pržno	T	49.6136	18.3618	Moravian-Silesian Region	CZ	1081
+Przheval’skoye	T	55.5087	31.8482	Smolensk	RU	1000
+Przybędza	T	49.6311	19.1255	Śląsk	PL	1000
+Przychojec	T	50.2982	22.4015	Nedre Karpaternas vojvodskap	PL	1000
+Przytyk	T	51.4657	20.9059	Masoviens vojvodskap	PL	990
+Przeginia Duchowna	T	50.0209	19.6535	Lillpolens vojvodskap	PL	969
+Przybysławice	T	51.7058	17.7128	Storpolens vojvodskap	PL	950
+Przybysławice	T	51.3693	22.2811	Lublins vojvodskap	PL	904
+Przewóz	T	51.4805	14.9519	Lubusz	PL	850
+Przerośl	T	54.2518	22.6578	Podlasie	PL	829
+Przybyszew	T	51.6633	20.8518	Masoviens vojvodskap	PL	780
+Przyłęk	T	50.5192	16.7782	Nedre Schlesiens vojvodskap	PL	776
+Przelewice	T	53.1041	15.0762	Västpommerns vojvodskap	PL	770
+Przyborów	T	50.0283	21.3405	Nedre Karpaternas vojvodskap	PL	746
+Przybynów	T	50.6532	19.3173	Śląsk	PL	724
+Przesmyki	T	52.2682	22.5839	Masoviens vojvodskap	PL	670
+Pržno	T	49.3875	17.9428	Zlín	CZ	656
+Przedmość	T	51.0934	18.4361	Opole vojvodskap	PL	650
+Przejazdowo	T	54.3270	18.7442	Pomorze	PL	630
+Przyłęk	T	50.2761	21.6063	Nedre Karpaternas vojvodskap	PL	602
+Przyłęk	T	51.3086	21.7474	Masoviens vojvodskap	PL	559
+Przybysławice	T	50.1605	20.8026	Lillpolens vojvodskap	PL	557
+Przeginia Narodowa	T	50.0101	19.6591	Lillpolens vojvodskap	PL	545
+Przecza	T	50.7285	17.6602	Opole vojvodskap	PL	543
+Przykona	T	51.9817	18.6125	Storpolens vojvodskap	PL	520
+Jezioro Przeczyckie	s	50.4500	19.2000	Śląsk	PL
+Jezioro Przedecz	s	52.3374	18.8878	Storpolens vojvodskap	PL
+Jezioro Przepiórka	s	53.7712	22.6934	Warmia-Mazury	PL
+Jezioro Przerośl	s	54.2804	22.6030	Warmia-Mazury	PL
+Jezioro Przybiernowskie	s	53.7530	14.7628	Västpommerns vojvodskap	PL
+Jezioro Przytoczno	s	53.0833	15.7500	Västpommerns vojvodskap	PL
+Jezioro Przytonko	s	53.6387	15.8654	Västpommerns vojvodskap	PL
+Przekop Brdowski	a	53.4500	14.6000	Västpommerns vojvodskap	PL
+Przekop Wisły	a	54.3507	18.9460	Gdańsk, Pomorze	PL
+Przemsza	a	50.0668	19.2328	Śląsk	PL
+Przemysłowy Kanał	a	53.4167	14.5833	Västpommerns vojvodskap	PL
+Przemęckie Jezioro	s	51.9858	16.2529	Storpolens vojvodskap	PL
+Przerwa	a	50.1257	23.1156	Nedre Karpaternas vojvodskap	PL
+Przewodówka	a	52.7438	21.0875	Masoviens vojvodskap	PL
+Przykopa	a	50.2333	22.6833	Nedre Karpaternas vojvodskap	PL
+Przylepnica	a	53.0303	20.1263	Masoviens vojvodskap	PL
+Przyrwa	a	50.3611	21.8997	Nedre Karpaternas vojvodskap	PL
+Przytulskie Jezioro	s	53.9352	22.3957	Warmia-Mazury	PL
+Przywidzkie Jezioro	s	54.2030	18.3598	Pomorze	PL
+Przyłubien	a	50.2018	22.5538	Nedre Karpaternas vojvodskap	PL
+Przyłęg	a	52.7833	15.5000	Lubusz	PL
+Pržal	a	42.3133	21.6322		RS

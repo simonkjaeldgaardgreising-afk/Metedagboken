@@ -1,0 +1,869 @@
+Rörö	T	57.7755	11.6205	Öckerö kommun	SE
+Rorainópolis	T	0.9461	-60.4181	Roraima	BR	32647
+Rorschach	T	47.4780	9.4903	Saint Gallen	CH	9000
+Røros kommun	T	62.5747	11.3842	Trøndelag fylke	NO	5572	Røros
+Rørvik	T	64.8620	11.2373	Trøndelag fylke	NO	2615
+Roreto	T	44.6693	7.8342	Piedmont	IT	2031
+Rorbas	T	47.5309	8.5755	Zürich	CH	1797
+Rørvig	T	55.9440	11.7527	Själland	DK	996
+Roreti Village	T	-2.6551	176.8330	Gilbert Islands	KI	764
+Rorà	T	44.7921	7.1990	Piedmont	IT	105
+Rorodt	T	49.7667	7.0500	Rheinland-Pfalz	DE	59
+Rora	T	-8.4772	118.5115	West Nusa Tenggara	ID
+Rora Timur	T	-8.4867	118.4816	West Nusa Tenggara	ID
+Lill-Rörmyrtjärnen	s	63.5439	16.2586	Ramsele, Sollefteå kommun	SE
+Lill-Rörmyrtjärnen	s	64.9789	19.5612	Norsjö kommun	SE
+Lill-Rörmyrtjärnen	s	65.0709	19.6398	Norsjö kommun	SE
+Lill-Rörtjärnen	s	62.2447	14.9800	Ytterhogdal, Härjedalens kommun	SE
+Lill-Rörtjärnen	s	62.8055	15.9121	Hällesjö, Bräcke kommun	SE
+Lill-Rörtjärnen	s	62.9014	13.3215	Storsjö, Bergs kommun	SE
+Lill-Rörtjärnen	s	63.1627	13.6041	Mörsil, Åre kommun	SE
+Lill-Rörtjärnen	s	63.4109	12.7329	Åre kommun	SE
+Lill-Rörtjärnen	s	63.7056	16.5960	Ramsele, Sollefteå kommun	SE
+Lill-Rörtjärnen	s	63.8711	14.2093	Hotagen, Krokoms kommun	SE
+Lill-Rörtjärnen	s	64.1327	14.9234	Ström, Strömsunds kommun	SE
+Lill-Rörtjärnen	s	64.9265	19.0169	Norsjö kommun	SE
+Lilla Röragssjön	s	62.0500	13.4667	Jämtland	SE
+Lilla Rörkärr	s	57.5238	11.9922	Släp, Kungsbacka kommun	SE
+Lilla Rörtjärnen	s	61.6896	12.6224	Särna, Älvdalens kommun	SE
+Nedre Rörevatten	s	57.9899	12.0265	Romelanda, Kungälvs kommun	SE
+Rorån	a	61.5157	16.4342	Arbrå, Bollnäs kommun	SE
+Röragssjön	s	62.0426	13.4577	Linsell, Härjedalens kommun	SE
+Rörbosjön	s	59.8384	16.3073	Fläckebo, Sala kommun	SE
+Rörbrosjön	s	59.8500	16.3000	Västmanland	SE
+Rörbäck	a	60.3333	14.6333	Dalarna	SE
+Rörbäcken	a	58.0493	12.6177	Bergstena, Vårgårda kommun	SE
+Rörbäcken	a	59.1983	12.7258	Kila, Säffle kommun	SE
+Rörbäcken	a	60.3384	14.6415	Floda, Gagnefs kommun	SE
+Rörbäcken	a	61.1274	12.8317	Lima, Malung-Sälens kommun	SE
+Rörbäcken	a	65.2917	20.0128	Jörn, Skellefteå kommun	SE
+Rörbäckstjärnen	s	60.3353	14.6294	Floda, Gagnefs kommun	SE
+Rörbäckstjärnen	s	61.1173	12.8382	Lima, Malung-Sälens kommun	SE
+Rördalsån	a	58.0168	11.9228	Spekeröd, Stenungsunds kommun	SE
+Rördammen	s	57.9472	11.8813	Solberga, Kungälvs kommun	SE
+Röremyrdyveln	s	59.2091	11.7914	Nössemark, Dals-Ed kommun	SE
+Rören	s	58.4277	11.5494	Brastad, Lysekils kommun	SE
+Röreå	a	56.7138	13.7899	Nöttja, Ljungby kommun	SE
+Rörfjärden	s	61.8180	17.3367	Rogsta, Hudiksvalls kommun	SE
+Rörflobäcken	a	62.0873	13.4375	Linsell, Härjedalens kommun	SE
+Rörfloloken	s	63.8460	16.3060	Fjällsjö, Strömsunds kommun	SE
+Rörflotjärnarna	s	62.9373	15.7730	Nyhem, Bräcke kommun	SE
+Rörflotjärnen	s	62.1885	15.2598	Ytterhogdal, Härjedalens kommun	SE
+Rörhålet	s	64.2411	19.5694	Degerfors, Vindelns kommun	SE
+Rörhån	s	61.5516	13.1929	Särna, Älvdalens kommun	SE
+Rörhån	s	62.4027	12.9412	Tännäs, Härjedalens kommun	SE
+Röringen	s	62.9514	15.4460	Sundsjö, Bräcke kommun	SE
+Röringsbäcken	a	62.9294	15.4250	Sundsjö, Bräcke kommun	SE
+Röringstjärnen	s	62.9313	15.4183	Sundsjö, Bräcke kommun	SE
+Röringsån	a	62.9328	15.4666	Sundsjö, Bräcke kommun	SE
+Rörkullstjärnen	s	60.1017	12.8217	Lekvattnet, Torsby kommun	SE
+Rörlandsbäcken	a	64.4457	19.3267	Degerfors, Vindelns kommun	SE
+Rörlandstjärnen	s	64.4486	19.3170	Degerfors, Vindelns kommun	SE
+Rörlundtjärnen	s	65.3793	17.5049	Sorsele kommun	SE
+Rörmar	s	60.2667	18.2333	Uppsala	SE
+Rörmaren	s	61.1040	17.1398	Skog, Söderhamns kommun	SE
+Rörmortjärnen	s	65.3816	17.8750	Sorsele kommun	SE
+Rörmossebäcken	a	59.4129	12.3819	Sillerud, Årjängs kommun	SE
+Rörmyrbäcken	a	60.5865	13.8913	Malung, Malung-Sälens kommun	SE
+Rörmyrbäcken	a	61.1441	17.1511	Söderala, Söderhamns kommun	SE
+Rörmyrbäcken	a	61.7105	12.9176	Särna, Älvdalens kommun	SE
+Rörmyrbäcken	a	62.7928	16.1389	Hällesjö, Bräcke kommun	SE
+Rörmyrbäcken	a	63.6631	16.5437	Ramsele, Sollefteå kommun	SE
+Rörmyrbäcken	a	63.7192	16.5878	Fjällsjö, Strömsunds kommun	SE
+Rörmyrbäcken	a	64.0025	19.5340	Vännäs kommun	SE
+Rörmyrbäcken	a	64.1975	19.3894	Degerfors, Vindelns kommun	SE
+Rörmyrbäcken	a	64.2580	20.4279	Bygdeå, Robertsfors kommun	SE
+Rörmyrbäcken	a	64.3058	20.0023	Degerfors, Vindelns kommun	SE
+Rörmyrbäcken	a	64.3741	19.6780	Degerfors, Vindelns kommun	SE
+Rörmyrbäcken	a	64.4774	19.3035	Degerfors, Vindelns kommun	SE
+Rörmyrbäcken	a	64.5937	16.9138	Vilhelmina kommun	SE
+Rörmyrbäcken	a	64.6354	19.5592	Burträsk, Skellefteå kommun	SE
+Rörmyrbäcken	a	64.6901	19.3132	Degerfors, Vindelns kommun	SE
+Rörmyrbäcken	a	64.8721	19.1235	Norsjö kommun	SE
+Rörmyrbäcken	a	64.9817	19.5479	Norsjö kommun	SE
+Rörmyrbäcken	a	65.0442	19.9386	Jörn, Skellefteå kommun	SE
+Rörmyrbäcken	a	65.2373	21.4847	Hortlax, Piteå kommun	SE
+Rörmyrbäcken	a	65.5768	21.2788	Norrfjärden, Piteå kommun	SE
+Rörmyrbäcken	a	65.7182	21.2829	Överluleå, Bodens kommun	SE
+Rörmyrbäcken	a	65.7510	22.0118	Nederluleå, Luleå kommun	SE
+Rörmyrbäcken	a	65.7993	20.7887	Älvsby, Älvsbyns kommun	SE
+Rörmyrbäcken	a	65.8310	20.6076	Älvsby, Älvsbyns kommun	SE
+Rörmyrbäcken	a	65.8314	21.2748	Överluleå, Bodens kommun	SE
+Rörmyrbäcken	a	65.9306	21.8313	Överluleå, Bodens kommun	SE
+Rörmyrbäcken	a	66.0355	21.3606	Edefors, Bodens kommun	SE
+Rörmyrbäcken	a	66.0851	22.4298	Töre, Kalix kommun	SE
+Rörmyrdalen	a	65.0895	16.3464	Vilhelmina kommun	SE
+Rörmyrtjärnarna	s	62.7458	15.0059	Bodsjö, Bräcke kommun	SE
+Rörmyrtjärnarna	s	64.3066	19.9985	Degerfors, Vindelns kommun	SE
+Rörmyrtjärnarna	s	64.9790	20.1560	Jörn, Skellefteå kommun	SE
+Rörmyrtjärnbäcken	a	64.9674	18.0594	Lycksele kommun	SE
+Rörmyrtjärnen	s	61.1454	17.1346	Söderala, Söderhamns kommun	SE
+Rörmyrtjärnen	s	62.4667	15.2082	Haverö, Ånge kommun	SE
+Rörmyrtjärnen	s	62.7724	14.8833	Bodsjö, Bräcke kommun	SE
+Rörmyrtjärnen	s	62.8702	15.1908	Revsund, Bräcke kommun	SE
+Rörmyrtjärnen	s	62.8876	14.8128	Bodsjö, Bräcke kommun	SE
+Rörmyrtjärnen	s	63.6722	17.0969	Junsele, Sollefteå kommun	SE
+Rörmyrtjärnen	s	64.0088	18.6236	Bjurholm, Bjurholms kommun	SE
+Rörmyrtjärnen	s	64.4147	19.2155	Degerfors, Vindelns kommun	SE
+Rörmyrtjärnen	s	64.4200	19.3205	Degerfors, Vindelns kommun	SE
+Rörmyrtjärnen	s	64.5519	19.1993	Degerfors, Vindelns kommun	SE
+Rörmyrtjärnen	s	64.6648	18.3608	Lycksele kommun	SE
+Rörmyrtjärnen	s	64.6934	19.3049	Degerfors, Vindelns kommun	SE
+Rörmyrtjärnen	s	64.7878	17.9458	Lycksele kommun	SE
+Rörmyrtjärnen	s	64.7964	18.7265	Lycksele kommun	SE
+Rörmyrtjärnen	s	64.8753	19.1387	Norsjö kommun	SE
+Rörmyrtjärnen	s	64.9282	17.7925	Stensele, Storumans kommun	SE
+Rörmyrtjärnen	s	64.9784	18.0406	Lycksele kommun	SE
+Rörmyrtjärnen	s	65.0124	18.4955	Lycksele kommun	SE
+Rörmyrtjärnen	s	65.0380	19.5706	Norsjö kommun	SE
+Rörmyrtjärnen	s	65.3655	20.2008	Piteå kommun	SE
+Rörmyrtjärnen	s	65.4189	20.2064	Piteå kommun	SE
+Rörmyrtjärnen	s	65.4309	17.8649	Sorsele kommun	SE
+Rörmyrtjärnen	s	65.4338	18.1803	Sorsele kommun	SE
+Rörmyrtjärnen	s	65.5934	20.7968	Älvsby, Älvsbyns kommun	SE
+Rörmyrtjärnen	s	65.6967	20.7069	Älvsby, Älvsbyns kommun	SE
+Rörmyrtjärnen	s	65.8086	21.3243	Överluleå, Bodens kommun	SE
+Rörmyrtjärnen	s	65.8340	20.6407	Älvsby, Älvsbyns kommun	SE
+Rörmyrtjärnen	s	66.0979	21.9750	Råneå, Bodens kommun	SE
+Rörmyrtjärnen	s	66.1637	22.2938	Råneå, Luleå kommun	SE
+Rörmyrtjärnen	s	66.2501	20.6672	Edefors, Bodens kommun	SE
+Rörmyrtjärnen	s	66.2727	21.5756	Råneå, Bodens kommun	SE
+Rörmyrtjärnen	s	66.3023	20.3862	Jokkmokk, Jokkmokks kommun	SE
+Rörmyrtjärnen	s	66.3110	20.9835	Edefors, Bodens kommun	SE
+Rörmyrtjärnen	s	66.3173	20.1454	Jokkmokk, Jokkmokks kommun	SE
+Rörmyst	s	57.5137	12.1432	Tölö, Kungsbacka kommun	SE
+Rörnäsbäcken	a	64.1696	15.8615	Tåsjö, Strömsunds kommun	SE
+Rörnäsån	a	63.6477	18.7336	Björna, Örnsköldsviks kommun	SE
+Rörosbäcken	a	62.2427	14.0133	Sveg, Härjedalens kommun	SE
+Rörpiparna	s	60.1971	15.8424	Hedemora kommun	SE
+Rörpiptjärnen	s	60.6205	14.3260	Järna, Vansbro kommun	SE
+Rörpottegyl	s	56.3997	15.0570	Backaryd, Ronneby kommun	SE
+Rörsbäcken	a	55.9742	14.3039	Rinkaby, Kristianstads kommun	SE
+Rörselet	s	64.9075	19.0620	Norsjö kommun	SE
+Rörselet	s	64.9144	19.8742	Norsjö kommun	SE
+Rörselet	s	65.0455	19.4684	Norsjö kommun	SE
+Rörselmyrtjärnarna	s	64.9013	19.0611	Norsjö kommun	SE
+Rörsjöbäcken	a	63.1403	16.4883	Ragunda kommun	SE
+Rörsjöbäcken	a	64.9386	14.1627	Frostviken, Strömsunds kommun	SE
+Rörsjökanalen	a	55.6040	13.0111	Malmö kommun	SE
+Rörsjöloken	s	63.1543	16.4766	Ragunda kommun	SE
+Rörsjön	s	56.7161	14.1582	Agunnaryd, Ljungby kommun	SE
+Rörsjön	s	57.0822	12.9454	Krogsered, Falkenbergs kommun	SE
+Rörsjön	s	57.1016	12.5030	Grimeton, Varbergs kommun	SE
+Rörsjön	s	57.7267	13.8357	Mulseryd, Jönköpings kommun	SE
+Rörsjön	s	57.9923	11.9395	Jörlanda, Stenungsunds kommun	SE
+Rörsjön	s	58.4541	13.6013	Istrum, Skara kommun	SE
+Rörsjön	s	59.9748	18.3814	Bladåker, Uppsala kommun	SE
+Rörsjön	s	60.3503	16.0567	Husby, Hedemora kommun	SE
+Rörsjön	s	61.7627	12.2606	Idre, Älvdalens kommun	SE
+Rörsjön	s	61.8003	14.7934	Hamra, Ljusdals kommun	SE
+Rörsjön	s	62.3264	13.1585	Hede, Härjedalens kommun	SE
+Rörsjön	s	62.3871	13.6255	Hede, Härjedalens kommun	SE
+Rörsjön	s	63.1607	16.4855	Ragunda kommun	SE
+Rörsjön	s	63.1951	15.1794	Lit, Östersunds kommun	SE
+Rörsjön	s	64.0390	17.6285	Åsele kommun	SE
+Rörsjön	s	64.1302	14.1048	Hotagen, Krokoms kommun	SE
+Rörsjön	s	64.9496	14.1376	Frostviken, Strömsunds kommun	SE
+Rörsjön	s	65.0175	15.8043	Vilhelmina kommun	SE
+Rörsjötjärnen	s	62.3712	13.5874	Hede, Härjedalens kommun	SE
+Rörsjötjärnen	s	63.7528	18.1294	Anundsjö, Örnsköldsviks kommun	SE
+Rörsjötjärnen	s	64.6935	15.3703	Dorotea kommun	SE
+Rörsjöån	a	59.9698	18.3793	Bladåker, Uppsala kommun	SE
+Rörsjöån	a	64.0447	17.6145	Åsele kommun	SE
+Rörstorpegölen	s	58.5671	15.5262	Stjärnorp, Linköpings kommun	SE
+Rörströmssjön	s	64.2039	16.2495	Strömsunds kommun	SE
+Rörströmsälven	a	63.9500	16.3500	Jämtland	SE
+Rörsundet	s	66.1162	14.6780	Tärna, Storumans kommun	SE
+Rörtjärnarna	s	60.4473	13.0772	Norra Ny, Torsby kommun	SE
+Rörtjärnarna	s	62.1300	14.9097	Ytterhogdal, Härjedalens kommun	SE
+Rörtjärnarna	s	63.5377	16.9690	Ådals-Liden, Sollefteå kommun	SE
+Rörtjärnarna	s	63.8883	16.7760	Junsele, Sollefteå kommun	SE
+Rörtjärnarna	s	64.9256	15.7485	Vilhelmina kommun	SE
+Rörtjärnarna	s	65.1415	17.7684	Sorsele kommun	SE
+Rörtjärnbäcken	a	61.7994	12.8010	Idre, Älvdalens kommun	SE
+Rörtjärnbäcken	a	62.9120	15.9495	Hällesjö, Bräcke kommun	SE
+Rörtjärnbäcken	a	63.0035	15.3456	Sundsjö, Bräcke kommun	SE
+Rörtjärnbäcken	a	63.1677	13.5864	Mörsil, Åre kommun	SE
+Rörtjärnbäcken	a	63.6483	13.5710	Offerdal, Krokoms kommun	SE
+Rörtjärnbäcken	a	63.9914	14.3349	Hotagen, Krokoms kommun	SE
+Rörtjärnbäcken	a	64.4351	14.7409	Frostviken, Strömsunds kommun	SE
+Rörtjärnbäcken	a	64.5773	14.1914	Frostviken, Strömsunds kommun	SE
+Rörtjärnbäcken	a	64.8888	19.8348	Norsjö kommun	SE
+Rörtjärnbäcken	a	65.8819	21.0780	Överluleå, Bodens kommun	SE
+Rörtjärnen	s	57.6759	12.3563	Härryda kommun	SE
+Rörtjärnen	s	57.9105	12.7635	Nårunga, Vårgårda kommun	SE
+Rörtjärnen	s	58.4452	11.8893	Valbo-Ryr, Munkedals kommun	SE
+Rörtjärnen	s	60.3956	14.7140	Floda, Gagnefs kommun	SE
+Rörtjärnen	s	60.4890	14.6573	Floda, Gagnefs kommun	SE
+Rörtjärnen	s	60.5712	14.4369	Järna, Vansbro kommun	SE
+Rörtjärnen	s	60.5849	14.2375	Järna, Vansbro kommun	SE
+Rörtjärnen	s	60.8518	13.5460	Lima, Malung-Sälens kommun	SE
+Rörtjärnen	s	60.8594	12.8522	Dalby, Torsby kommun	SE
+Rörtjärnen	s	61.5929	12.7294	Särna, Älvdalens kommun	SE
+Rörtjärnen	s	61.6173	12.8413	Särna, Älvdalens kommun	SE
+Rörtjärnen	s	61.7444	13.2152	Särna, Älvdalens kommun	SE
+Rörtjärnen	s	61.7970	12.7973	Idre, Älvdalens kommun	SE
+Rörtjärnen	s	61.7972	12.5225	Idre, Älvdalens kommun	SE
+Rörtjärnen	s	61.7983	12.2691	Idre, Älvdalens kommun	SE
+Rörtjärnen	s	61.8200	14.0291	Lillhärdal, Härjedalens kommun	SE
+Rörtjärnen	s	61.9389	14.6146	Älvros, Härjedalens kommun	SE
+Rörtjärnen	s	61.9642	14.1554	Sveg, Härjedalens kommun	SE
+Rörtjärnen	s	61.9767	14.8414	Ängersjö, Härjedalens kommun	SE
+Rörtjärnen	s	62.0405	14.1126	Sveg, Härjedalens kommun	SE
+Rörtjärnen	s	62.1970	14.0442	Sveg, Härjedalens kommun	SE
+Rörtjärnen	s	62.2869	15.0577	Haverö, Ånge kommun	SE
+Rörtjärnen	s	62.3988	12.9619	Tännäs, Härjedalens kommun	SE
+Rörtjärnen	s	62.4982	14.8945	Haverö, Ånge kommun	SE
+Rörtjärnen	s	62.5122	15.2331	Haverö, Ånge kommun	SE
+Rörtjärnen	s	62.5156	12.6097	Tännäs, Härjedalens kommun	SE
+Rörtjärnen	s	62.5679	13.2554	Hede, Härjedalens kommun	SE
+Rörtjärnen	s	62.6762	14.9389	Bodsjö, Bräcke kommun	SE
+Rörtjärnen	s	62.6866	17.6776	Stigsjö, Härnösands kommun	SE
+Rörtjärnen	s	62.7620	15.2460	Revsund, Bräcke kommun	SE
+Rörtjärnen	s	62.7684	13.4162	Storsjö, Bergs kommun	SE
+Rörtjärnen	s	62.7965	13.8505	Åsarne, Bergs kommun	SE
+Rörtjärnen	s	62.8031	15.9808	Hällesjö, Bräcke kommun	SE
+Rörtjärnen	s	62.8156	13.0554	Storsjö, Bergs kommun	SE
+Rörtjärnen	s	62.8838	14.7197	Hackås, Bergs kommun	SE
+Rörtjärnen	s	62.8876	17.2427	Viksjö, Härnösands kommun	SE
+Rörtjärnen	s	62.9215	13.2896	Storsjö, Bergs kommun	SE
+Rörtjärnen	s	62.9593	17.1243	Graninge, Sollefteå kommun	SE
+Rörtjärnen	s	62.9966	15.3374	Sundsjö, Bräcke kommun	SE
+Rörtjärnen	s	63.0609	13.5078	Oviken, Bergs kommun	SE
+Rörtjärnen	s	63.1195	13.5859	Hallen, Åre kommun	SE
+Rörtjärnen	s	63.2157	13.7805	Mattmar, Åre kommun	SE
+Rörtjärnen	s	63.2580	16.2595	Ragunda kommun	SE
+Rörtjärnen	s	63.3098	15.3696	Lit, Östersunds kommun	SE
+Rörtjärnen	s	63.3599	12.3821	Åre kommun	SE
+Rörtjärnen	s	63.4166	16.6897	Edsele, Sollefteå kommun	SE
+Rörtjärnen	s	63.4585	13.0157	Åre kommun	SE
+Rörtjärnen	s	63.4641	12.9342	Åre kommun	SE
+Rörtjärnen	s	63.4712	13.5976	Näskott, Krokoms kommun	SE
+Rörtjärnen	s	63.4855	17.0010	Ådals-Liden, Sollefteå kommun	SE
+Rörtjärnen	s	63.5665	16.9865	Junsele, Sollefteå kommun	SE
+Rörtjärnen	s	63.6455	13.5167	Offerdal, Krokoms kommun	SE
+Rörtjärnen	s	63.8189	12.9178	Kall, Åre kommun	SE
+Rörtjärnen	s	63.8354	17.0948	Junsele, Sollefteå kommun	SE
+Rörtjärnen	s	63.8786	16.4151	Fjällsjö, Strömsunds kommun	SE
+Rörtjärnen	s	63.9219	13.0428	Kall, Åre kommun	SE
+Rörtjärnen	s	63.9768	16.2690	Bodum, Strömsunds kommun	SE
+Rörtjärnen	s	63.9978	14.3394	Hotagen, Krokoms kommun	SE
+Rörtjärnen	s	64.0113	17.7846	Åsele kommun	SE
+Rörtjärnen	s	64.0275	16.2798	Bodum, Strömsunds kommun	SE
+Rörtjärnen	s	64.0781	14.1199	Hotagen, Krokoms kommun	SE
+Rörtjärnen	s	64.0991	18.9641	Örträsk, Lycksele kommun	SE
+Rörtjärnen	s	64.1266	20.2355	Umeå kommun	SE
+Rörtjärnen	s	64.1307	17.5167	Åsele kommun	SE
+Rörtjärnen	s	64.1901	18.9795	Örträsk, Lycksele kommun	SE
+Rörtjärnen	s	64.2637	20.1056	Sävar, Umeå kommun	SE
+Rörtjärnen	s	64.2656	20.3161	Sävar, Umeå kommun	SE
+Rörtjärnen	s	64.2906	18.6666	Lycksele kommun	SE
+Rörtjärnen	s	64.2962	20.2702	Sävar, Umeå kommun	SE
+Rörtjärnen	s	64.2994	18.8004	Örträsk, Lycksele kommun	SE
+Rörtjärnen	s	64.3120	18.7337	Lycksele kommun	SE
+Rörtjärnen	s	64.3233	19.2980	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.3434	19.6191	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.3445	17.5327	Åsele kommun	SE
+Rörtjärnen	s	64.4390	19.7894	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.4414	14.7308	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.4752	16.6839	Vilhelmina kommun	SE
+Rörtjärnen	s	64.4930	19.9061	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.4931	19.6835	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.5263	15.0040	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.5347	15.2383	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.5434	16.9641	Vilhelmina kommun	SE
+Rörtjärnen	s	64.5448	13.8459	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.5509	19.7711	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.5689	19.1660	Degerfors, Vindelns kommun	SE
+Rörtjärnen	s	64.5790	14.2047	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.6079	18.9938	Lycksele kommun	SE
+Rörtjärnen	s	64.6505	16.8924	Vilhelmina kommun	SE
+Rörtjärnen	s	64.6557	13.9083	Frostviken, Strömsunds kommun	SE
+Rörtjärnen	s	64.6629	18.8806	Lycksele kommun	SE
+Rörtjärnen	s	64.7384	15.2832	Dorotea kommun	SE
+Rörtjärnen	s	64.7595	18.9427	Lycksele kommun	SE
+Rörtjärnen	s	64.7608	15.2194	Dorotea kommun	SE
+Rörtjärnen	s	64.8699	19.8876	Norsjö kommun	SE
+Rörtjärnen	s	64.8737	19.3461	Norsjö kommun	SE
+Rörtjärnen	s	64.8910	19.8297	Norsjö kommun	SE
+Rörtjärnen	s	64.9059	17.6503	Stensele, Storumans kommun	SE
+Rörtjärnen	s	64.9299	19.0074	Norsjö kommun	SE
+Rörtjärnen	s	64.9902	15.4344	Vilhelmina kommun	SE
+Rörtjärnen	s	65.0641	17.7082	Stensele, Storumans kommun	SE
+Rörtjärnen	s	65.2126	19.9529	Jörn, Skellefteå kommun	SE
+Rörtjärnen	s	65.2137	16.6063	Stensele, Storumans kommun	SE
+Rörtjärnen	s	65.2801	18.4514	Malå kommun	SE
+Rörtjärnen	s	65.3156	16.3766	Stensele, Storumans kommun	SE
+Rörtjärnen	s	65.3529	19.4038	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörtjärnen	s	65.3753	16.3179	Stensele, Storumans kommun	SE
+Rörtjärnen	s	65.3769	20.1745	Piteå kommun	SE
+Rörtjärnen	s	65.4701	20.9141	Piteå kommun	SE
+Rörtjärnen	s	65.4744	19.0080	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörtjärnen	s	65.4771	18.8240	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörtjärnen	s	65.5017	17.0122	Sorsele kommun	SE
+Rörtjärnen	s	65.5051	20.0997	Piteå kommun	SE
+Rörtjärnen	s	65.5280	20.9164	Älvsby, Älvsbyns kommun	SE
+Rörtjärnen	s	65.5654	17.0208	Sorsele kommun	SE
+Rörtjärnen	s	65.5761	20.5003	Piteå kommun	SE
+Rörtjärnen	s	65.6039	17.9106	Sorsele kommun	SE
+Rörtjärnen	s	65.6785	17.1393	Sorsele kommun	SE
+Rörtjärnen	s	65.7153	18.2924	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	65.7327	21.3865	Överluleå, Bodens kommun	SE
+Rörtjärnen	s	65.7358	18.5062	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörtjärnen	s	65.8222	19.8144	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörtjärnen	s	65.8409	17.1425	Sorsele kommun	SE
+Rörtjärnen	s	65.8848	21.0684	Överluleå, Bodens kommun	SE
+Rörtjärnen	s	65.9758	18.1541	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	65.9911	18.2602	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	66.0024	18.4291	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	66.1296	20.5686	Edefors, Bodens kommun	SE
+Rörtjärnen	s	66.1654	22.0369	Råneå, Luleå kommun	SE
+Rörtjärnen	s	66.2144	20.1522	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnen	s	66.2235	17.7690	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	66.3502	20.4054	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnen	s	66.3512	17.2107	Arjeplog, Arjeplogs kommun	SE
+Rörtjärnen	s	66.4596	19.6837	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnen	s	66.5038	20.7051	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnen	s	66.6502	19.5849	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnen	s	66.7041	19.5841	Jokkmokk, Jokkmokks kommun	SE
+Rörtjärnet	s	58.1827	11.6544	Tegneby, Orust kommun	SE
+Rörtjärnet	s	59.1936	12.4154	Sillerud, Årjängs kommun	SE
+Rörtjärnsbäcken	a	62.6856	17.6627	Stigsjö, Härnösands kommun	SE
+Rörtjärnsbäcken	a	62.8804	17.2269	Viksjö, Härnösands kommun	SE
+Rörtjärnsbäcken	a	64.2935	20.2653	Sävar, Umeå kommun	SE
+Rörtjärnsbäcken	a	64.3281	19.2902	Degerfors, Vindelns kommun	SE
+Rörtjärnsbäcken	a	64.9940	15.4279	Vilhelmina kommun	SE
+Rörtjärnsillret	s	61.7975	12.2799	Idre, Älvdalens kommun	SE
+Rörträskbäcken	a	65.0561	20.5842	Jörn, Skellefteå kommun	SE
+Rörträskbäcken	a	65.1531	19.6349	Norsjö kommun	SE
+Rörträskbäcken	a	65.2544	20.0916	Jörn, Skellefteå kommun	SE
+Rörträsket	s	64.8563	19.7325	Norsjö kommun	SE
+Rörträsket	s	65.0527	20.5979	Jörn, Skellefteå kommun	SE
+Rörträsket	s	65.1560	19.6221	Norsjö kommun	SE
+Rörträsket	s	65.2413	20.0900	Jörn, Skellefteå kommun	SE
+Rörträsket	s	65.2714	20.0420	Jörn, Skellefteå kommun	SE
+Rörträsket	s	65.3190	19.7366	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörträsket	s	65.4532	16.6345	Stensele, Storumans kommun	SE
+Rörträsket	s	65.5527	20.0979	Arvidsjaur, Arvidsjaurs kommun	SE
+Rörträsket	s	65.5711	16.9614	Sorsele kommun	SE
+Rörträsket	s	65.7096	21.4924	Nederluleå, Luleå kommun	SE
+Rörträsket	s	65.8011	21.8828	Överluleå, Bodens kommun	SE
+Rörträsket	s	66.1000	21.8167	Norrbotten	SE
+Rörtuvbäcken	a	65.2329	19.8044	Jörn, Skellefteå kommun	SE
+Rörums norra å	a	55.6469	14.2387	Södra Mellby, Simrishamns kommun	SE
+Rörums södra å	a	55.6260	14.1888	Rörum, Simrishamns kommun	SE
+Rörvasstjärnarna	s	62.8650	16.8423	Liden, Sundsvalls kommun	SE
+Rörvattenbäcken	a	64.2723	14.9047	Ström, Strömsunds kommun	SE
+Rörvattenån	a	64.5445	14.9502	Frostviken, Strömsunds kommun	SE
+Rörvattnet	s	63.9536	14.0096	Hotagen, Krokoms kommun	SE
+Rörvattnet	s	63.9733	14.6270	Hotagen, Krokoms kommun	SE
+Rörvattnet	s	64.1844	14.6338	Hotagen, Krokoms kommun	SE
+Rörvattnet	s	64.2693	14.8832	Ström, Strömsunds kommun	SE
+Rörvattnet	s	64.4118	14.1569	Frostviken, Strömsunds kommun	SE
+Rörvattnet	s	64.5366	14.8891	Frostviken, Strömsunds kommun	SE
+Rörvattnet	s	66.1352	14.6933	Tärna, Storumans kommun	SE
+Rörvattsbäcken	a	63.9765	14.6647	Hotagen, Krokoms kommun	SE
+Rörvattsbäcken	a	64.2141	14.5937	Hotagen, Krokoms kommun	SE
+Rörvattsån	a	63.9601	14.0964	Hotagen, Krokoms kommun	SE
+Rörvikbäcken	a	66.1601	22.2953	Råneå, Luleå kommun	SE
+Rörviken	s	59.1101	11.8190	Nössemark, Dals-Ed kommun	SE
+Rörviken	s	64.5559	15.0718	Ström, Strömsunds kommun	SE
+Rörviken	s	64.6964	16.2705	Vilhelmina kommun	SE
+Rörviken	s	65.8628	22.4521	Råneå, Luleå kommun	SE
+Rörviken	s	66.1516	22.2935	Råneå, Luleå kommun	SE
+Rörvikstjärnen	s	65.0777	19.3947	Norsjö kommun	SE
+Rörviktjärnen	s	65.9360	21.4181	Överluleå, Bodens kommun	SE
+Rörvikträsket	s	65.8359	23.5470	Nederkalix, Kalix kommun	SE
+Rörängestjärnen	s	62.1596	14.0279	Sveg, Härjedalens kommun	SE
+Röråforsen	a	66.1249	21.8159	Råneå, Bodens kommun	SE
+Rörån	a	66.1510	21.8247	Råneå, Bodens kommun	SE
+Röråselet	a	66.1278	21.8202	Råneå, Bodens kommun	SE
+Röråtjärnen	s	66.1187	21.8679	Råneå, Bodens kommun	SE
+Rörösjön	s	62.7311	14.4310	Berg, Bergs kommun	SE
+Rörösjön	s	63.0496	14.2905	Oviken, Bergs kommun	SE
+Stor-Rörmyrtjärnen	s	62.8881	15.9788	Hällesjö, Bräcke kommun	SE
+Stor-Rörtjärnen	s	62.2411	14.9868	Ytterhogdal, Härjedalens kommun	SE
+Stor-Rörtjärnen	s	63.1588	13.6084	Mörsil, Åre kommun	SE
+Stor-Rörtjärnen	s	63.4028	12.7038	Åre kommun	SE
+Stor-Rörtjärnen	s	63.7045	16.5902	Ramsele, Sollefteå kommun	SE
+Stor-Rörtjärnen	s	64.1264	14.9284	Ström, Strömsunds kommun	SE
+Stora Röragssjön	s	62.0667	13.4333	Jämtland	SE
+Stora Rörtjärnen	s	61.6897	12.6298	Särna, Älvdalens kommun	SE
+Västra Rörsjön	s	57.7296	12.5417	Bollebygd, Bollebygds kommun	SE
+Östra Rörsjön	s	57.7269	12.5539	Bollebygd, Bollebygds kommun	SE
+Övre Rörevatten	s	57.9911	12.0234	Romelanda, Kungälvs kommun	SE
+Rora	a	46.2142	24.2561	Comuna Bazna, Sibiu	RO
+Rore	s	58.3660	8.5514	Grimstad, Agder fylke	NO
+Rorgemofjorden	s	59.6022	8.3352	Seljord, Telemark fylke	NO
+Rorgevatnet	s	59.6430	8.1892	Vinje, Telemark fylke	NO
+Rorgevatnet	s	59.8000	8.2000	Vinje, Telemark fylke	NO
+Rorichumer Tief	a	53.3259	7.3428	Niedersachsen	DE
+Rorkejaevrie	s	64.9384	13.9244	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rornesvatnet	s	69.5550	19.7375	Tromsø, Troms fylke	NO
+Rorovac	a	44.6700	15.1456	Lika-Senj	HR
+Rorrehke-johke	a	64.9278	13.9092	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rorschacher Schweb	s	47.5445	9.4714	Thurgau	CH
+Rorvatnet	s	71.0397	24.9710	Måsøy, Finnmark fylke	NO
+Rörfjärden	s	63.6716	22.6116	Jakobstadsregionen, Österbotten	FI
+Rörfladan	s	63.7245	22.8207	Jakobstadsregionen, Österbotten	FI
+Röringsbäcken	a	62.7046	21.1484	Vaasa, Österbotten	FI
+Rörmarsbäcken	a	61.8117	21.5696	Pori, Satakunta	FI		Röörmaarinoja
+Rörträsket	s	63.7779	22.7397	Jakobstadsregionen, Österbotten	FI
+Røra	a	62.8614	9.8989	Rennebu, Trøndelag fylke	NO
+Rørabekken	a	59.0849	9.7288	Porsgrunn, Telemark fylke	NO
+Rørabekken	a	59.1288	9.5468	Skien, Telemark fylke	NO
+Røraelva	a	59.0833	9.7167	Porsgrunn, Telemark fylke	NO
+Røragen	s	62.5833	11.8041	Røros, Trøndelag fylke	NO
+Røragsbekken	a	62.5913	11.7791	Røros, Trøndelag fylke	NO
+Røraneselva	a	62.0234	5.5627	Vanylven, Møre og Romsdal	NO
+Røravatnet	s	62.8768	9.9091	Rennebu, Trøndelag fylke	NO
+Rørbakkelva	a	61.0804	5.7785	Høyanger, Vestland fylke	NO
+Rørbekken	a	63.0182	8.2804	Surnadal, Møre og Romsdal	NO
+Rørbæk	a	57.3000	9.7667	Nordjylland	DK
+Rørbæk Sø	s	55.9331	9.3644		DK
+Rørdalsbekken	a	64.1901	11.5877	Steinkjer, Trøndelag fylke	NO
+Rørdalsgrova	a	62.5802	7.0906	Vestnes, Møre og Romsdal	NO
+Rørdalsvatn	s	61.1885	5.1464	Hyllestad, Vestland fylke	NO
+Rørdalsvatnet	s	64.8986	11.5060	Nærøysund, Trøndelag fylke	NO
+Rørebekken	a	60.4286	5.2086	Askøy, Vestland fylke	NO
+Rørelva	a	68.6446	17.2652	Tjeldsund, Troms fylke	NO
+Rørelva	a	69.2674	18.6836	Målselv, Troms fylke	NO
+Rørholtdammen	s	59.0424	9.5152	Bamble, Telemark fylke	NO
+Rørholtfjorden	s	59.0143	9.3267	Drangedal, Telemark fylke	NO
+Rørhopvatnet	s	68.3275	14.8649	Vågan, Nordland fylke	NO
+Rørlitjørna	s	63.4954	9.4963	Orkland, Trøndelag fylke	NO
+Rørmyrbekken	a	58.7659	8.9371	Vegårshei, Agder fylke	NO
+Rørmyrbekken	a	59.4690	9.3490	Midt-Telemark, Telemark fylke	NO
+Rørobekken	a	63.2042	9.1173	Heim, Trøndelag fylke	NO
+Rørosbekken	a	61.8244	10.2430	Stor-Elvdal, Innlandet fylke	NO
+Rørpiptjernet	s	60.6928	11.4212	Stange, Innlandet fylke	NO
+Rørpiptjønna	s	61.5363	9.6182	Nord-Fron, Innlandet fylke	NO
+Rørplutten	s	64.8741	13.4024	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rørsjøen	s	61.9990	11.9517	Engerdal, Innlandet fylke	NO
+Rørsjøen	s	64.1298	14.0901	Lierne, Trøndelag fylke	NO
+Rørsjøtjørna	s	62.0070	11.9598	Engerdal, Innlandet fylke	NO
+Rørskarbekken	a	62.8309	8.3319	Tingvoll, Møre og Romsdal	NO
+Rørskardvatnet,nedre	s	65.2034	13.5837	Grane, Nordland fylke	NO
+Rørskardvatnet,øvre	s	65.2212	13.6028	Grane, Nordland fylke	NO
+Rørskogbekken	a	64.1116	10.5321	Åfjord, Trøndelag fylke	NO
+Rørslibekken	a	62.9013	7.2093	Hustadvika, Møre og Romsdal	NO
+Rørslættbekken	a	63.1041	8.9475	Surnadal, Møre og Romsdal	NO
+Rørsmobekken	a	64.4083	12.4599	Grong, Trøndelag fylke	NO
+Rørstaddyttingen	s	61.3049	6.0137	Sunnfjord, Vestland fylke	NO
+Rørstadelva	a	61.3105	6.0082	Sunnfjord, Vestland fylke	NO
+Rørstjerna	s	60.2762	10.0843	Ringerike, Buskerud	NO
+Rørtjenn	s	58.4090	8.3271	Grimstad, Agder fylke	NO
+Rørtjennbekken	a	63.2044	10.8591	Selbu, Trøndelag fylke	NO
+Rørtjern	s	59.4793	9.7190	Kongsberg, Buskerud	NO
+Rørtjern	s	59.7526	9.7414	Øvre Eiker, Buskerud	NO
+Rørtjern	s	60.5036	10.0178	Ringerike, Buskerud	NO
+Rørtjernet	s	61.1889	11.9398	Trysil, Innlandet fylke	NO
+Rørtjønn	s	59.4087	8.7591	Seljord, Telemark fylke	NO
+Rørtjønn	s	64.7641	13.3214	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rørtjønna	s	61.4469	12.5675	Trysil, Innlandet fylke	NO
+Rørtjønna	s	61.8687	12.0313	Engerdal, Innlandet fylke	NO
+Rørtjønna	s	62.0243	11.7387	Engerdal, Innlandet fylke	NO
+Rørtjønna	s	62.1568	10.9919	Tynset, Innlandet fylke	NO
+Rørtjønna	s	62.4165	10.9095	Tolga, Innlandet fylke	NO
+Rørtjønna	s	63.2017	11.8797	Meråker, Trøndelag fylke	NO
+Rørtjønna	s	63.3334	12.0304	Meråker, Trøndelag fylke	NO
+Rørtjønna	s	63.6592	10.5342	Indre Fosen, Trøndelag fylke	NO
+Rørtjønna	s	63.7186	10.4307	Indre Fosen, Trøndelag fylke	NO
+Rørtjønna	s	64.0080	10.8193	Steinkjer, Trøndelag fylke	NO
+Rørtjønna	s	64.0940	11.8825	Steinkjer, Trøndelag fylke	NO
+Rørtjønna	s	64.9219	13.5932	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rørtjønna	s	65.0241	13.6504	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Rørtjønnbekken	a	62.4002	10.8969	Tolga, Innlandet fylke	NO
+Rørtjønnbekken	a	63.8772	10.6343	Steinkjer, Trøndelag fylke	NO
+Rørtjønnbekken	a	64.2422	12.0828	Snåase - Snåsa, Trøndelag fylke	NO
+Rørtjønnin	s	63.9000	10.4866	Åfjord, Trøndelag fylke	NO
+Rørtjønnin	s	64.2545	12.0603	Snåase - Snåsa, Trøndelag fylke	NO
+Rørtjørn	s	61.9977	11.9757	Engerdal, Innlandet fylke	NO
+Rørtjørna	s	61.5097	11.1554	Stor-Elvdal, Innlandet fylke	NO
+Rørtjørna	s	63.2144	9.4395	Orkland, Trøndelag fylke	NO
+Rørtjørna	s	63.3838	7.9041	Smøla, Møre og Romsdal	NO
+Rørtjørna	s	63.4410	8.4439	Hitra, Trøndelag fylke	NO
+Rørtjørna	s	63.5311	8.5405	Hitra, Trøndelag fylke	NO
+Rørtjørna	s	64.0889	12.9345	Snåase - Snåsa, Trøndelag fylke	NO
+Rørtjørna	s	64.3936	13.6038	Lierne, Trøndelag fylke	NO
+Rørtjørna	s	64.8424	12.0278	Nærøysund, Trøndelag fylke	NO
+Rørtjørna	s	66.1153	13.1278	Leirfjord, Nordland fylke	NO
+Rørtjørnan	s	63.8649	10.6226	Steinkjer, Trøndelag fylke	NO
+Rørtveittjørna	s	59.4030	6.3003	Suldal, Rogaland fylke	NO
+Rørvassbekken	a	64.5739	10.9812	Flatanger, Trøndelag fylke	NO
+Rørvasselva	a	65.3637	12.5790	Brønnøy, Nordland fylke	NO
+Rørvasskollen	s	60.7528	9.8470	Nordre Land, Innlandet fylke	NO
+Rørvatn	s	60.7617	9.8432	Nordre Land, Innlandet fylke	NO
+Rørvatna	s	64.5030	11.0067	Flatanger, Trøndelag fylke	NO
+Rørvatnet	s	59.3450	11.5543	Rakkestad, Østfold fylke	NO
+Rørvatnet	s	63.5254	8.4561	Hitra, Trøndelag fylke	NO
+Rørvatnet	s	63.7197	10.4453	Indre Fosen, Trøndelag fylke	NO
+Rørvatnet	s	64.2352	11.4485	Namsos, Trøndelag fylke	NO
+Rørvatnet	s	64.2930	10.7867	Osen, Trøndelag fylke	NO
+Rørvatnet	s	64.5632	10.9904	Flatanger, Trøndelag fylke	NO
+Rørvatnet	s	71.0073	28.0662	Gamvik, Finnmark fylke	NO
+Rørvatnet,l	s	64.5053	11.0105	Flatanger, Trøndelag fylke	NO
+Rørvikbekken	a	59.7316	10.0625	Drammen, Buskerud	NO
+Rørvikbekken	a	68.7164	15.9885	Kvæfjord, Troms fylke	NO
+Rørvikelva	a	69.9565	18.8909	Tromsø, Troms fylke	NO
+Rørviktjønn	s	58.2492	6.8391	Kvinesdal, Agder fylke	NO
+Rørvikvannet	s	59.6695	10.4491	Asker, Akershus fylke	NO
+Rørvikvatn	s	70.6482	23.6622	Hammerfest, Finnmark fylke	NO
+Rørvikvatnet	s	61.2124	5.7535	Høyanger, Vestland fylke	NO
+Rørvikvatnet	s	62.5521	6.1173	Giske, Møre og Romsdal	NO
+Rørvikvatnet	s	68.2073	14.2645	Vågan, Nordland fylke	NO
+Rørvikvatnet	s	69.9543	18.9064	Tromsø, Troms fylke	NO
+Røråsbekken	a	59.3284	10.4647	Tønsberg, Vestfold fylke	NO
+Røråvatnet	s	63.2025	9.1230	Heim, Trøndelag fylke	NO
+Rørøybekken	a	63.0472	9.0569	Surnadal, Møre og Romsdal	NO
+Lill-Rörsvallen	o	63.5216	12.9959	Kall, Åre kommun	SE
+Lilla Rör	o	57.3927	15.5231	Järeda, Hultsfreds kommun	SE
+Lilla Rör	o	58.5376	13.8681	Odensåker, Mariestads kommun	SE
+Lilla Röra	o	58.1945	11.6173	Röra, Orust kommun	SE
+Lilla Rörmyr	o	58.7639	11.3344	Tanum, Tanums kommun	SE
+Lilla Rörnäs	o	58.7216	12.2914	Ör, Melleruds kommun	SE
+Lilla Rörvik	o	59.2681	16.9880	Länna, Strängnäs kommun	SE
+Nedre Röra	o	58.0138	11.9298	Spekeröd, Stenungsunds kommun	SE
+Nedre Rörby	o	59.5336	18.1698	Angarn, Vallentuna kommun	SE
+Norra Rörbäck	o	58.2706	11.5768	Bokenäs, Uddevalla kommun	SE
+Norra Rörkullen	o	60.1025	12.8279	Lekvattnet, Torsby kommun	SE
+Norra Rörsbo	o	56.6000	15.5000	Emmaboda kommun	SE
+Norra Rörum	o	56.0203	13.5137	Norra Rörum, Höörs kommun	SE
+Norra Rörum	o	56.0229	13.4810	Norra Rörum, Höörs kommun	SE
+Norra Rörvik	o	59.9062	18.8928	Söderby-Karl, Norrtälje kommun	SE
+Roren	o	61.5202	16.4649	Arbrå, Bollnäs kommun	SE
+Roren	o	61.6079	16.3002	Undersvik, Bollnäs kommun	SE
+Rorstad	o	58.1027	16.3111	Ukna, Västerviks kommun	SE
+Rör	o	55.4798	14.1199	Hörup, Ystads kommun	SE
+Rör	o	56.1667	15.1333	Ronneby kommun	SE
+Rör	o	57.0602	12.4543	Dagsås, Varbergs kommun	SE
+Rör	o	58.7025	11.4476	Tanum, Tanums kommun	SE
+Rör	o	58.7333	13.9333	Mariestads kommun	SE
+Rör	o	58.8326	11.5345	Naverstad, Tanums kommun	SE
+Rör	o	59.4169	13.8068	Väse, Karlstads kommun	SE
+Rör	o	59.9167	18.9000	Norrtälje kommun	SE
+Röra	o	58.0489	11.6429	Klövedal, Tjörns kommun	SE
+Röra	o	58.1013	11.8730	Ödsmål, Stenungsunds kommun	SE
+Röra	o	58.1388	11.6451	Stala, Orust kommun	SE
+Röra	o	58.1649	11.8175	Långelanda, Orust kommun	SE
+Röra Strand	o	58.0588	11.6493	Stenkyrka, Tjörns kommun	SE
+Rörane	o	58.5175	11.3906	Bottna, Tanums kommun	SE
+Rörane	o	58.7409	11.2756	Tanum, Tanums kommun	SE
+Rörane	o	58.7626	11.5845	Naverstad, Tanums kommun	SE
+Rörasgården	o	56.0413	14.2176	Nosaby, Kristianstads kommun	SE
+Rörbacka	o	60.4944	17.4162	Älvkarleby kommun	SE
+Rörbacken	o	58.4941	11.6266	Håby, Munkedals kommun	SE
+Rörberg	o	60.5934	16.9664	Valbo, Gävle kommun	SE
+Rörberget	o	60.2669	18.0111	Valö, Östhammars kommun	SE
+Rörbo	o	59.8165	17.3914	Hagby, Uppsala kommun	SE
+Rörbo	o	59.8265	17.2008	Nysätra, Enköpings kommun	SE
+Rörbo	o	59.8405	16.2973	Fläckebo, Sala kommun	SE
+Rörbo	o	59.9650	17.2125	Järlåsa, Uppsala kommun	SE
+Rörboda	o	60.2405	17.5606	Vendel, Tierps kommun	SE
+Rörbotten	o	58.2287	12.4968	Väne-Åsaka, Trollhättan kommun	SE
+Rörbraket	o	59.4133	15.1558	Axberg, Örebro kommun	SE
+Rörby	o	58.4536	11.3515	Tossene, Sotenäs kommun	SE
+Rörby	o	58.4876	11.5254	Bro, Lysekils kommun	SE
+Rörby	o	59.3312	17.8583	Lovö, Ekerö kommun	SE
+Rörby	o	59.5349	18.1704	Angarn, Vallentuna kommun	SE
+Rörby	o	59.5766	16.9971	Svinnegarn, Enköpings kommun	SE
+Rörby	o	59.8615	17.7184	Uppsala kommun	SE
+Rörby	o	59.9375	17.5457	Bälinge, Uppsala kommun	SE
+Rörby	o	60.0697	18.2024	Ekeby, Östhammars kommun	SE
+Rörbäck	o	55.7512	12.9200	Barsebäck, Kävlinge kommun	SE
+Rörbäck	o	55.8213	13.0575	Dagstorp, Kävlinge kommun	SE
+Rörbäck	o	57.0976	12.5034	Grimeton, Varbergs kommun	SE
+Rörbäck	o	65.8039	22.5854	Råneå, Luleå kommun	SE
+Rörbäcken	o	59.4926	13.1242	Frykerud, Kils kommun	SE
+Rörbäcken	o	65.8049	22.5868	Luleå kommun	SE
+Rörbäcksnäs	o	61.1328	12.8207	Lima, Malung-Sälens kommun	SE
+Rördala	o	55.9583	13.3166	Billinge, Eslövs kommun	SE
+Rördalen	o	57.8437	12.0828	Bergum, Göteborgs kommun	SE
+Rördalen	o	58.3369	13.0910	Hällum, Vara kommun	SE
+Rördalen	o	59.1448	13.1731	Södra Ny, Säffle kommun	SE
+Rördrågen	o	59.4718	13.5102	Alster, Karlstads kommun	SE
+Rörebacke	o	56.7041	13.7781	Nöttja, Ljungby kommun	SE
+Rörebo	o	57.9199	14.7921	Lommaryd, Aneby kommun	SE
+Röreholm	o	59.0789	14.2014	Rudskoga, Kristinehamns kommun	SE
+Rörek	o	60.1158	18.2284	Ekeby, Östhammars kommun	SE
+Rörekullen	o	57.9607	11.5844	Stenkyrka, Tjörns kommun	SE
+Röremossen	o	57.9003	12.0276	Romelanda, Kungälvs kommun	SE
+Röremyr	o	58.5007	11.6821	Foss, Munkedals kommun	SE
+Röremyr	o	58.6185	12.0676	Högsäter, Färgelanda kommun	SE
+Rörens	o	60.2002	17.2757	Östervåla, Heby kommun	SE
+Röret	o	56.8903	14.4947	Hjortsberga, Alvesta kommun	SE
+Röret	o	56.9988	14.8800	Söraby, Växjö kommun	SE
+Röret	o	57.9134	12.7618	Nårunga, Vårgårda kommun	SE
+Röret	o	58.4434	13.6203	Istrum, Skara kommun	SE
+Röret	o	58.6472	13.1153	Otterstad, Lidköpings kommun	SE
+Röreviken	o	58.0452	11.7609	Valla, Tjörns kommun	SE
+Rörhagen	o	58.2584	11.7560	Torp, Orust kommun	SE
+Röringen	o	56.6979	13.7709	Nöttja, Ljungby kommun	SE
+Rörken	o	59.9250	17.7530	Vaksala, Uppsala kommun	SE
+Rörkullsberg	o	60.1045	12.8410	Fryksände, Torsby kommun	SE
+Rörkärr	o	58.0199	12.0118	Spekeröd, Stenungsunds kommun	SE
+Rörkärr	o	58.0216	12.5699	Lena, Vårgårda kommun	SE
+Rörkärr	o	58.0880	12.4772	Erska, Alingsås kommun	SE
+Rörkärr	o	58.0953	12.2325	Ale-Skövde, Lilla Edets kommun	SE
+Rörkärr	o	58.3686	11.7799	Herrestad, Uddevalla kommun	SE
+Rörkärr	o	58.5085	13.5888	Vättlösa, Götene kommun	SE
+Rörkärr	o	58.6137	11.4958	Kville, Tanums kommun	SE
+Rörkärr	o	58.6488	12.4818	Grinstad, Melleruds kommun	SE
+Rörkärr	o	58.7249	14.1745	Töreboda kommun	SE
+Rörkärr	o	59.1781	12.7418	Kila, Säffle kommun	SE
+Rörkärret	o	59.8204	16.8193	Simtuna, Enköpings kommun	SE
+Rörkärrhagen	o	58.7738	11.4884	Naverstad, Tanums kommun	SE
+Rörliden	o	65.0416	20.6519	Jörn, Skellefteå kommun	SE
+Rörlund	o	59.9601	16.8341	Västerlövsta, Heby kommun	SE
+Rörlunda	o	59.8998	16.6571	Norrby, Sala kommun	SE
+Rörmaden	o	58.1246	12.7197	Kyrkås, Essunga kommun	SE
+Rörmaden	o	58.1846	12.3168	Upphärad, Trollhättan kommun	SE
+Rörmaden	o	58.2079	12.3427	Väne-Åsaka, Trollhättan kommun	SE
+Rörmaden	o	58.2413	12.1603	Hjärtum, Lilla Edets kommun	SE
+Rörmadhagen	o	58.3199	12.0241	Bäve, Uddevalla kommun	SE
+Rörmossen	o	56.2055	14.4233	Vånga, Kristianstads kommun	SE
+Rörmossen	o	57.2933	12.2633	Värö, Varbergs kommun	SE
+Rörmossen	o	57.2952	12.4314	Istorp, Marks kommun	SE
+Rörmossen	o	58.1051	12.7962	Fåglum, Essunga kommun	SE
+Rörmossen	o	58.2387	12.4379	Väne-Åsaka, Trollhättan kommun	SE
+Rörmossen	o	58.4792	13.6679	Lerdala, Skövde kommun	SE
+Rörmossen	o	58.5456	14.0539	Götlunda, Skövde kommun	SE
+Rörmossen	o	59.6479	18.5813	Länna, Norrtälje kommun	SE
+Rörmuren	o	61.0126	17.0964	Hamrånge, Gävle kommun	SE
+Rörmyr	o	58.7672	11.4852	Naverstad, Tanums kommun	SE
+Rörmyr	o	58.8761	11.2212	Tjärnö, Strömstads kommun	SE
+Rörmyra	o	60.0393	17.2903	Bälinge, Uppsala kommun	SE
+Rörmyran	o	60.8524	13.4870	Lima, Malung-Sälens kommun	SE
+Rörmyran	o	61.2781	17.1159	Söderhamn, Söderhamns kommun	SE
+Rörmyran	o	64.9296	18.9989	Norsjö kommun	SE
+Rörmyran	o	66.2091	22.7076	Överkalix kommun	SE
+Rörmyrarna	o	58.4851	11.5213	Bro, Lysekils kommun	SE
+Rörmyren	o	58.0063	11.9101	Spekeröd, Stenungsunds kommun	SE
+Rörmyren	o	59.3241	13.2095	Segerstad, Karlstads kommun	SE
+Rörmyren	o	59.3364	12.5820	Långserud, Säffle kommun	SE
+Rörmyren	o	59.5032	13.1227	Frykerud, Kils kommun	SE
+Rörmyren	o	60.2559	18.0924	Valö, Östhammars kommun	SE
+Rörmyrsveden	o	61.0564	16.6963	Skog, Ockelbo kommun	SE
+Rörmyrvallen	o	61.7453	12.9432	Särna, Älvdalens kommun	SE
+Rörmyst	o	57.4687	11.9558	Vallda, Kungsbacka kommun	SE
+Rörnäs	o	58.7258	12.2885	Ör, Melleruds kommun	SE
+Rörnäset	o	62.6931	15.0541	Bodsjö, Bräcke kommun	SE
+Rörnäset	o	62.9881	15.1256	Sundsjö, Bräcke kommun	SE
+Rörsaberg	o	57.9628	15.0348	Torpa, Ydre kommun	SE
+Rörsbacken	o	57.5815	13.3381	Månstad, Tranemo kommun	SE
+Rörsberg	o	56.7563	16.5422	Högsrum, Borgholms kommun	SE
+Rörsberg	o	57.7981	16.1990	Blackstad, Västerviks kommun	SE
+Rörsberg	o	59.7433	18.1710	Gottröra, Norrtälje kommun	SE
+Rörsberga	o	57.9690	15.0296	Torpa, Ydre kommun	SE
+Rörsberga	o	58.2263	13.6261	Torbjörntorp, Falköpings kommun	SE
+Rörsbo	o	56.6028	15.5092	Vissefjärda, Emmaboda kommun	SE
+Rörsbro	o	56.5128	15.0993	Södra Sandsjö, Tingsryds kommun	SE
+Rörsbro	o	57.9898	12.9809	Grude, Herrljunga kommun	SE
+Rörsby	o	59.8333	18.2316	Almunge, Uppsala kommun	SE
+Rörsgården	o	55.4817	14.1315	Hammenhög, Simrishamns kommun	SE
+Rörshult	o	56.5504	15.2351	Älmeboda, Tingsryds kommun	SE
+Rörshult	o	56.6744	15.6101	Algutsboda, Emmaboda kommun	SE
+Rörshult	o	57.1371	13.0134	Gunnarp, Falkenbergs kommun	SE
+Rörshult	o	57.8772	13.1042	Fristad, Borås kommun	SE
+Rörshyttan	o	60.4412	16.1586	Husby, Hedemora kommun	SE
+Rörsjö	o	57.4989	12.2166	Fjärås, Kungsbacka kommun	SE
+Rörsjö	o	57.7324	12.5320	Bollebygd, Bollebygds kommun	SE
+Rörsjö	o	63.7480	18.1706	Anundsjö, Örnsköldsviks kommun	SE
+Rörsjöstaden	o	55.6020	13.0145	Malmö kommun	SE
+Rörsjöstugorna	o	61.6239	12.6800	Särna, Älvdalens kommun	SE
+Rörslätt	o	60.0569	17.7019	Tensta, Uppsala kommun	SE
+Rörsmåla	o	56.4029	15.7260	Augerum, Karlskrona kommun	SE
+Rörsnäs	o	58.4162	14.3997	Brevik, Karlsborgs kommun	SE
+Rörspjäll	o	56.1333	13.0226	Kvidinge, Åstorps kommun	SE
+Rörsten	o	57.7649	13.3493	Ulricehamn, Ulricehamns kommun	SE
+Rörstorp	o	56.2866	15.8928	Kristianopel, Karlskrona kommun	SE
+Rörstorp	o	57.1746	14.0631	Värnamo kommun	SE
+Rörstorp	o	58.2345	12.2837	Gärdhem, Trollhättan kommun	SE
+Rörstorp	o	59.4790	15.1949	Ervalla, Örebro kommun	SE
+Rörstorpet	o	59.5872	15.7549	Kolsva, Köpings kommun	SE
+Rörstrand	o	57.0186	16.8658	Föra, Borgholms kommun	SE
+Rörstrand	o	60.2957	18.3304	Börstil, Östhammars kommun	SE
+Rörström	o	64.1667	16.2667	Strömsunds kommun	SE
+Rörsvik	o	59.3989	13.7365	Östra Fågelvik, Karlstads kommun	SE
+Rörsäng	o	56.2501	16.0284	Kristianopel, Karlskrona kommun	SE
+Rörsås	o	58.6370	13.8348	Ullervad, Mariestads kommun	SE
+Rörtegen	o	58.5798	11.4357	Kville, Tanums kommun	SE
+Rörtegen	o	58.7385	11.4348	Tanum, Tanums kommun	SE
+Rörtjärn	o	63.6525	13.5480	Offerdal, Krokoms kommun	SE
+Rörtjärn	o	66.1264	20.5758	Edefors, Bodens kommun	SE
+Rörtjärnsmon	o	62.8835	17.2412	Viksjö, Härnösands kommun	SE
+Rörtjärnsmon	o	62.8842	17.2071	Graninge, Härnösands kommun	SE
+Rörtorp	o	58.7296	13.9709	Hassle, Mariestads kommun	SE
+Rörträsk	o	65.0544	20.5692	Jörn, Skellefteå kommun	SE
+Rörträsk	o	65.1565	19.6363	Norsjö kommun	SE
+Rörtången	o	57.9163	11.7579	Solberga, Kungälvs kommun	SE
+Rörudden	o	65.9261	21.4311	Överluleå, Bodens kommun	SE
+Rörum	o	55.6295	14.2480	Rörum, Simrishamns kommun	SE
+Rörums strand	o	55.6445	14.2622	Rörum, Simrishamns kommun	SE
+Rörumsbro	o	55.6259	14.2513	Rörum, Simrishamns kommun	SE
+Rörvall	o	58.3900	11.5394	Brastad, Lysekils kommun	SE
+Rörvass	o	59.0518	12.9146	Säffle kommun	SE
+Rörvattnet	o	63.9657	14.0575	Hotagen, Krokoms kommun	SE
+Rörvattsbodarna	o	63.9159	13.9997	Hotagen, Krokoms kommun	SE
+Rörvik	o	55.9083	13.4849	Bosjökloster, Höörs kommun	SE
+Rörvik	o	56.1913	14.9890	Åryd, Karlshamns kommun	SE
+Rörvik	o	56.5993	14.7615	Urshult, Tingsryds kommun	SE
+Rörvik	o	57.1921	12.2024	Ås, Varbergs kommun	SE
+Rörvik	o	57.2383	14.5861	Hjälmseryd, Sävsjö kommun	SE
+Rörvik	o	57.4173	11.9386	Onsala, Kungsbacka kommun	SE
+Rörvik	o	57.4348	12.6514	Skene, Marks kommun	SE
+Rörvik	o	57.4508	12.7434	Örby, Marks kommun	SE
+Rörvik	o	57.6283	11.8795	Göteborg, Göteborgs kommun	SE
+Rörvik	o	57.7920	11.7494	Torsby, Kungälvs kommun	SE
+Rörvik	o	58.0067	11.7351	Valla, Tjörns kommun	SE
+Rörvik	o	58.1227	11.6770	Stala, Orust kommun	SE
+Rörvik	o	58.1743	11.8156	Långelanda, Orust kommun	SE
+Rörvik	o	58.2005	11.5074	Morlanda, Orust kommun	SE
+Rörvik	o	58.3125	11.5158	Lyse, Lysekils kommun	SE
+Rörvik	o	58.3346	11.8532	Herrestad, Uddevalla kommun	SE
+Rörvik	o	58.3949	11.4635	Brastad, Lysekils kommun	SE
+Rörvik	o	58.4032	11.2603	Askum, Sotenäs kommun	SE
+Rörvik	o	58.5146	12.4975	Gestad, Vänersborgs kommun	SE
+Rörvik	o	58.5458	11.2993	Kville, Tanums kommun	SE
+Rörvik	o	58.6800	11.2633	Tanum, Tanums kommun	SE
+Rörvik	o	58.7334	17.2538	Tystberga, Nyköpings kommun	SE
+Rörvik	o	58.8973	11.0393	Tjärnö, Strömstads kommun	SE
+Rörvik	o	58.9044	14.2515	Hova, Gullspångs kommun	SE
+Rörvik	o	58.9540	11.2222	Skee, Strömstads kommun	SE
+Rörvik	o	59.1461	15.8899	Österåker, Vingåkers kommun	SE
+Rörvik	o	59.8287	18.4878	Lohärad, Norrtälje kommun	SE
+Rörvik	o	59.8608	18.5818	Estuna, Norrtälje kommun	SE
+Rörvik	o	59.9000	18.9000	Norrtälje kommun	SE
+Rörvik	o	60.2477	18.5113	Börstil, Östhammars kommun	SE
+Rörvik	o	64.8493	19.7521	Norsjö kommun	SE
+Rörvik	o	65.3518	16.6487	Stensele, Storumans kommun	SE
+Rörvik Västergård	o	58.4000	11.2667	Sotenäs kommun	SE
+Rörvik Östergård	o	58.3754	11.3496	Askum, Sotenäs kommun	SE
+Rörviken	o	59.1191	11.8224	Nössemark, Dals-Ed kommun	SE
+Rörviken	o	66.0052	21.6566	Råneå, Bodens kommun	SE
+Rörviks fritidsområde	o	59.1498	15.8689	Västra Vingåker, Vingåkers kommun	SE
+Rörvikskärret	o	58.9007	14.2552	Hova, Gullspångs kommun	SE
+Rörviksängen	o	58.5429	11.2835	Kville, Tanums kommun	SE
+Röräng	o	57.2453	12.3800	Sällstorp, Varbergs kommun	SE
+Rörängen	o	58.7325	11.3099	Tanum, Tanums kommun	SE
+Rörängen	o	59.4029	18.3951	Vaxholm, Vaxholms kommun	SE
+Rörängen	o	59.4129	13.0005	Värmskog, Grums kommun	SE
+Rörån	o	66.1140	21.8356	Råneå, Bodens kommun	SE
+Rörås	o	65.1036	19.5320	Norsjö kommun	SE
+Rörön	o	62.7378	14.4490	Berg, Bergs kommun	SE
+Rörön	o	63.0582	14.2948	Marby, Åre kommun	SE
+Stora Rör	o	58.5368	13.8552	Odensåker, Mariestads kommun	SE
+Stora Röra	o	58.1903	11.6128	Röra, Orust kommun	SE
+Stora Rörvik	o	59.2658	16.9953	Länna, Strängnäs kommun	SE
+Stora rör	o	56.7577	16.5070	Mörbylånga kommun	SE
+Stora rör	o	57.2849	14.1819	Fryele, Värnamo kommun	SE
+Södra Rörbäck	o	58.2636	11.5734	Bokenäs, Uddevalla kommun	SE
+Södra Rörkullen	o	60.0994	12.8311	Lekvattnet, Torsby kommun	SE
+Södra Rörmyra	o	60.0386	17.3020	Bälinge, Uppsala kommun	SE
+Södra Rörsbo	o	56.6000	15.5167	Emmaboda kommun	SE
+Södra Rörum	o	55.9240	13.6739	Södra Rörum, Hörby kommun	SE
+Södra Rörvik	o	59.9030	18.9010	Roslags-Bro, Norrtälje kommun	SE
+Västra Rörbäck	o	58.2641	11.5666	Bokenäs, Uddevalla kommun	SE
+Övre Roren	o	61.6062	16.2934	Undersvik, Bollnäs kommun	SE
+Övre Röra	o	58.0169	11.9505	Spekeröd, Stenungsunds kommun	SE
+Övre Rörby	o	59.5347	18.1726	Angarn, Vallentuna kommun	SE
+Røra	o	63.8586	11.4006	Inderøy, Trøndelag fylke	NO	481
+Roresand	o	58.3515	8.5372	Grimstad, Agder fylke	NO
+Rorslev	o	55.4885	9.8686	Middelfart Kommune, Syddanmark	DK
+Rorslev	o	55.5677	10.3199	Nordfyns Kommune, Syddanmark	DK
+Rorup	o	55.5778	11.9878	Lejre Kommune, Själland	DK
+Røra	o	59.0833	9.7167	Porsgrunn, Telemark fylke	NO
+Rørby	o	55.6459	11.1642	Kalundborg Kommune, Själland	DK
+Rørbæk	o	54.8016	11.6475	Guldborgsund Kommune, Själland	DK
+Rørbæk Langet	o	54.8285	11.6878	Guldborgsund Kommune, Själland	DK
+Rørdal	o	57.0618	9.9789	Ålborg Kommune, Nordjylland	DK
+Rørdal	o	61.0167	4.7000	Solund, Vestland fylke	NO
+Røre	o	59.3935	10.4630	Vestfold fylke	NO
+Røren	o	59.7667	9.8500	Øvre Eiker, Buskerud	NO
+Rørholt	o	57.1277	10.2765	Brønderslev Kommune, Nordjylland	DK
+Rørholt	o	59.0019	9.3932	Bamble, Telemark fylke	NO
+Rørkær	o	54.9356	8.9210	Tønder Kommune, Syddanmark	DK
+Rørkær	o	55.3060	9.5008	Haderslev Kommune, Syddanmark	DK
+Rørkær Huse	o	55.4148	9.2358	Kolding Kommune, Syddanmark	DK
+Rørosgard	o	62.6000	11.3333	Røros, Trøndelag fylke	NO
+Rørstad	o	67.5894	15.2244	Sørfold, Nordland fylke	NO
+Rørt	o	55.9769	10.1910	Odder Kommune, Mittjylland	DK
+Rørtang	o	56.0128	12.5743	Helsingør Kommune, Huvudstadsregionen	DK
+Rørup	o	55.4133	10.0261	Assens Kommune, Syddanmark	DK
+Rørvik	o	58.2500	6.8333	Kvinesdal, Agder fylke	NO
+Rørvik	o	59.3167	10.6833	Moss, Østfold fylke	NO
+Rørvik	o	59.6294	10.4062	Drammen, Buskerud	NO
+Rørvik	o	61.4500	5.4667	Askvoll, Vestland fylke	NO
+Rørvik	o	67.3441	15.5290	Fauske, Nordland fylke	NO
+Rørøya	o	65.6667	12.0333	Vega, Nordland fylke	NO
+Lill-Rörselet	v	64.9182	19.0492	Norsjö kommun	SE
+Lill-Rörviken	v	64.4460	19.9913	Degerfors, Vindelns kommun	SE
+Lilla Rörskärssundet	v	60.1504	18.6397	Häverö, Norrtälje kommun	SE
+Norra Rörsundet	v	59.1401	18.6762	Nämdö, Värmdö kommun	SE
+Rorsviken	v	61.5444	16.4517	Arbrå, Bollnäs kommun	SE
+Röragssjön	v	62.0454	13.4727	Linsell, Härjedalens kommun	SE
+Rörbäcke kile	v	58.2583	11.5700	Bokenäs, Uddevalla kommun	SE
+Rörbäcke lera	v	58.2616	11.5687	Bokenäs, Uddevalla kommun	SE
+Rörfjällsbäcken	v	66.1324	14.6477	Tärna, Storumans kommun	SE
+Rörmaren	v	59.2812	17.8391	Ekerö kommun	SE
+Rörmyrviken	v	62.3168	15.0499	Haverö, Ånge kommun	SE
+Rörnäsviken	v	64.0584	15.8201	Alanäs, Strömsunds kommun	SE
+Rörselet	v	66.2169	21.0611	Edefors, Bodens kommun	SE
+Rörsfjärd	v	56.1080	15.7329	Ramdala, Karlskrona kommun	SE
+Rörsfjärd	v	56.1388	15.7980	Torhamn, Karlskrona kommun	SE
+Rörsjöviken	v	57.4932	12.2099	Fjärås, Kungsbacka kommun	SE
+Rörsundet	v	66.1174	14.6984	Tärna, Storumans kommun	SE
+Rörsundsvik	v	59.3589	18.2917	Boo, Nacka kommun	SE
+Rörsviken	v	56.2464	16.0245	Kristianopel, Karlskrona kommun	SE
+Rörsättersviken	v	59.0973	16.0567	Julita, Katrineholms kommun	SE
+Rörtången	v	58.8886	12.1095	Ödskölt, Bengtsfors kommun	SE
+Rörvarpet	v	59.1381	18.7886	Nämdö, Värmdö kommun	SE
+Rörvarpet	v	60.5455	17.7285	Hållnäs, Tierps kommun	SE
+Rörvik	v	56.3236	14.3551	Örkened, Osby kommun	SE
+Rörvik	v	58.2968	11.8197	Forshälla, Uddevalla kommun	SE
+Rörvik	v	58.3132	11.5214	Lyse, Lysekils kommun	SE
+Rörvik	v	59.0441	11.4053	Näsinge, Strömstads kommun	SE
+Rörvikarna	v	59.8503	18.4858	Lohärad, Norrtälje kommun	SE
+Rörvikaviken	v	56.6016	14.7614	Urshult, Tingsryds kommun	SE
+Rörviken	v	57.1888	12.2021	Torpa, Varbergs kommun	SE
+Rörviken	v	58.0110	11.4853	Klövedal, Tjörns kommun	SE
+Rörviken	v	59.0504	12.9018	Säffle kommun	SE
+Rörviken	v	59.1115	11.8269	Nössemark, Dals-Ed kommun	SE
+Rörviken	v	59.1485	15.8876	Österåker, Vingåkers kommun	SE
+Rörviken	v	59.3374	17.5298	Adelsö, Ekerö kommun	SE
+Rörviken	v	59.5388	18.6227	Ljusterö, Österåkers kommun	SE
+Rörviken	v	59.5760	12.6586	Högerud, Arvika kommun	SE
+Rörviken	v	59.7682	17.6320	Alsike, Knivsta kommun	SE
+Rörviken	v	60.1825	16.7507	Nora, Heby kommun	SE
+Rörviken	v	60.9175	17.1121	Hamrånge, Gävle kommun	SE
+Rörviken	v	61.4337	17.1970	Enånger, Hudiksvalls kommun	SE
+Rörviken	v	62.3555	15.0983	Haverö, Ånge kommun	SE
+Rörviken	v	62.3833	14.6070	Rätan, Bergs kommun	SE
+Rörviken	v	62.4505	15.2912	Haverö, Ånge kommun	SE
+Rörviken	v	62.7959	15.9007	Hällesjö, Bräcke kommun	SE
+Rörviken	v	63.6369	16.8636	Junsele, Sollefteå kommun	SE
+Rörviken	v	64.4445	19.9922	Degerfors, Vindelns kommun	SE
+Rörviken	v	64.5354	17.5289	Vilhelmina kommun	SE
+Rörviken	v	64.5563	15.0908	Ström, Strömsunds kommun	SE
+Rörviken	v	64.6970	16.2707	Vilhelmina kommun	SE
+Rörviken	v	64.8470	19.7458	Norsjö kommun	SE
+Rörviken	v	65.3286	16.5270	Stensele, Storumans kommun	SE
+Rörviken	v	65.4513	19.8799	Piteå kommun	SE
+Rörviken	v	65.5798	20.8345	Älvsby, Älvsbyns kommun	SE
+Rörviken	v	65.7715	18.2542	Arjeplog, Arjeplogs kommun	SE
+Rörviken	v	65.8045	22.5954	Råneå, Luleå kommun	SE
+Rörviken	v	65.8350	22.8166	Nederkalix, Kalix kommun	SE
+Rörviken	v	65.9277	21.4403	Överluleå, Bodens kommun	SE
+Rörviken	v	66.0715	21.8367	Råneå, Bodens kommun	SE
+Rörviken	v	66.1538	22.2977	Råneå, Luleå kommun	SE
+Rörviken	v	66.7030	19.5735	Jokkmokk, Jokkmokks kommun	SE
+Rörvikevassen	v	58.4479	11.8044	Valbo-Ryr, Munkedals kommun	SE
+Rörvikkilen	v	58.5418	11.2785	Kville, Tanums kommun	SE
+Rörviks bukt	v	58.3749	11.3590	Askum, Sotenäs kommun	SE
+Rörviks kile	v	58.0060	11.7284	Valla, Tjörns kommun	SE
+Rörviksfjärden	v	59.8912	18.9021	Roslags-Bro, Norrtälje kommun	SE
+Rörängsviken	v	59.4044	18.3917	Vaxholm, Vaxholms kommun	SE
+Stora Rörvik	v	57.7145	11.6824	Öckerö kommun	SE
+Södra Rörsundet	v	59.1370	18.6740	Nämdö, Värmdö kommun	SE
+Västra Rörvikssundet	v	58.7242	17.2422	Svärta, Nyköpings kommun	SE
+Östra Rörvikssundet	v	58.7249	17.2771	Tystberga, Nyköpings kommun	SE

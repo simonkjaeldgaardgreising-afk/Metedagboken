@@ -1,0 +1,160 @@
+Skagerrak	S	58.4330	11.2071	flera kommuner	SE
+Skagersvik	T	58.9688	14.0992	Gullspångs kommun	SE
+Skagen	T	57.7209	10.5839	Nordjylland	DK	7250
+Skagway	T	59.4583	-135.3139	Alaska	US	1240
+Skage	T	64.4675	11.7564	Trøndelag fylke	NO	603
+Lilla Skagern	s	58.9898	14.1710	Södra Råda, Gullspångs kommun	SE
+Skagern	s	58.9779	14.3203	Finnerödja, Laxå kommun	SE
+Skagern	s	58.9931	14.2922	Södra Råda, Gullspångs kommun	SE
+Skagern	s	59.0294	14.2651	Rudskoga, Kristinehamns kommun	SE
+Skagern	s	59.0388	14.3279	Nysund, Degerfors kommun	SE
+Skagersholmsån	a	58.9539	14.3891	Finnerödja, Laxå kommun	SE
+Skaggebobäcken	a	58.2509	15.7417	Vist, Linköpings kommun	SE
+Skagstjärnen	s	63.2021	19.0164	Grundsunda, Örnsköldsviks kommun	SE
+Skäggabäck	a	55.4264	14.1735	Borrby, Simrishamns kommun	SE
+Skäggabäckaån	a	57.1912	14.5476	Hjälmseryd, Sävsjö kommun	SE
+Skäggagöl	s	57.6896	14.4120	Öggestorp, Jönköpings kommun	SE
+Skäggarbäcken	a	60.8959	16.9336	Hamrånge, Gävle kommun	SE
+Skäggaredsjön	s	57.6500	12.8167	Västra Götaland	SE
+Skäggaren	s	59.7233	18.7931	Frötuna, Norrtälje kommun	SE
+Skäggaren	s	60.8905	16.9233	Hamrånge, Gävle kommun	SE
+Skäggasjön	s	57.5086	12.5940	Berghem, Marks kommun	SE
+Skäggebäcken	a	57.8563	13.2866	Södra Ving, Ulricehamns kommun	SE
+Skägghedbäcken	a	60.6262	15.8230	Sundborn, Falu kommun	SE
+Skägghedtjärnen	s	60.6155	16.0833	Sundborn, Falu kommun	SE
+Skägghedtjärnen	s	60.6285	15.8385	Sundborn, Falu kommun	SE
+Skägglokarna	s	62.2842	15.8344	Ramsjö, Ljusdals kommun	SE
+Skäggmyrtjärnen	s	62.3986	17.0403	Selånger, Sundsvalls kommun	SE
+Skäggsflobäcken	a	62.0090	13.8532	Sveg, Härjedalens kommun	SE
+Skäggstabäcken	a	62.4738	17.5418	Tynderö, Timrå kommun	SE
+Skäggträsket	s	64.9946	19.4732	Norsjö kommun	SE
+Skäggträsket	s	65.1667	16.4333	Västerbotten	SE
+Skäggvattnet	s	65.1711	16.4322	Stensele, Storumans kommun	SE
+Skäggvattsbäcken	a	65.1641	16.4988	Stensele, Storumans kommun	SE
+Skäggöl	s	57.5564	16.2720	Hjorted, Västerviks kommun	SE
+Skäggölen	s	58.6159	15.5785	Stjärnorp, Linköpings kommun	SE
+Skägultjåhkå	a	66.6719	16.3052	Arjeplog, Arjeplogs kommun	SE
+Skågeltjärnen	s	61.6403	13.4133	Särna, Älvdalens kommun	SE
+Skagamoelva	a	64.8305	11.5841	Nærøysund, Trøndelag fylke	NO
+Skagatjørna	s	60.0629	5.8728	Kvinnherad, Vestland fylke	NO
+Skagatjørna	s	60.2641	5.1065	Øygarden, Vestland fylke	NO
+Skagatjørna	s	64.8397	11.5513	Nærøysund, Trøndelag fylke	NO
+Skagavatnet	s	66.2804	13.1602	Nesna, Nordland fylke	NO
+Skagdøla	a	61.2672	9.1469	Øystre Slidre, Innlandet fylke	NO
+Skagedalsvatnet	s	62.0831	7.1654	Stranda, Møre og Romsdal	NO
+Skagelivatnet	s	58.1950	6.7103	Farsund, Agder fylke	NO
+Skagestadvatnet	s	58.0700	7.5931	Lindesnes, Agder fylke	NO
+Skagetjørna	s	60.2840	5.2771	Bergen, Vestland fylke	NO
+Skagetjørni	s	62.3422	8.5150	Lesja, Innlandet fylke	NO
+Skagevatnet	s	63.6816	8.4126	Frøya, Trøndelag fylke	NO
+Skaghamnfladan	s	63.3363	21.2953	Vaasa, Österbotten	FI
+Skagkrikla	a	68.0179	15.5421	Hamarøy, Nordland fylke	NO
+Skagnestjernet	s	60.4911	10.1132	Ringerike, Buskerud	NO
+Skagrova	a	61.7187	5.2244	Bremanger, Vestland fylke	NO
+Skagsbekken	a	61.3224	9.2108	Øystre Slidre, Innlandet fylke	NO
+Skagsnebbtjørni	s	61.9864	9.7485	Dovre, Innlandet fylke	NO
+Skagstadvatnet	s	67.9477	15.1038	Steigen, Nordland fylke	NO
+Skagstjerne	s	61.3010	9.2447	Øystre Slidre, Innlandet fylke	NO
+Skagstjerni	s	61.3167	9.2333	Øystre Slidre, Innlandet fylke	NO
+Skagtjønna	s	68.6392	14.7928	Hadsel, Nordland fylke	NO
+Skagvatnet	s	69.6754	18.1019	Tromsø, Troms fylke	NO
+Skagåtjørna	s	64.5332	11.7142	Overhalla, Trøndelag fylke	NO
+Skåggåberghølen	s	63.2651	9.8041	Orkland, Trøndelag fylke	NO
+Skågje	s	58.6096	6.8142	Sirdal, Agder fylke	NO
+Lilla Skagene	o	59.2993	13.5284	Hammarö kommun	SE
+Norra Skäggebol	o	59.1612	14.4690	Nysund, Degerfors kommun	SE
+Skagabygget	o	58.7495	14.4043	Undenäs, Karlsborgs kommun	SE
+Skagelbäcks gård	o	55.6064	13.3020	Esarp, Staffanstorps kommun	SE
+Skagelund	o	58.6049	13.4329	Österplana, Götene kommun	SE
+Skagen	o	58.7540	14.4412	Undenäs, Karlsborgs kommun	SE
+Skagen	o	58.9352	11.2432	Skee, Strömstads kommun	SE
+Skagen	o	63.5929	13.0297	Kall, Åre kommun	SE
+Skagern	o	58.9262	14.3367	Finnerödja, Laxå kommun	SE
+Skagersbrunn	o	59.0756	14.3297	Rudskoga, Kristinehamns kommun	SE
+Skagersholm	o	58.9589	14.3544	Finnerödja, Laxå kommun	SE
+Skaggata	o	58.0603	12.3267	Hålanda, Ale kommun	SE
+Skaggebo	o	58.2508	15.7367	Vårdnäs, Linköpings kommun	SE
+Skaggerud	o	59.0398	12.3761	Laxarby, Bengtsfors kommun	SE
+Skags	o	57.4021	18.8632	Östergarn, Gotland kommun	SE
+Skagsborg	o	58.1201	16.8197	Gryt, Valdemarsviks kommun	SE
+Skagshamn	o	58.1350	16.7278	Gryt, Valdemarsviks kommun	SE
+Skagshamn	o	63.2091	19.0236	Grundsunda, Örnsköldsviks kommun	SE
+Skägg	o	57.6862	14.4149	Öggestorp, Jönköpings kommun	SE
+Skägga	o	58.0186	13.5416	Norra Åsarp, Falköpings kommun	SE
+Skägga	o	59.4167	18.4333	Värmdö kommun	SE
+Skäggagården	o	58.2532	13.7323	Dala, Falköpings kommun	SE
+Skäggalösa	o	56.7463	14.6271	Skatelöv, Alvesta kommun	SE
+Skägganäs	o	56.6549	14.7222	Kalvsvik, Växjö kommun	SE
+Skägganäs	o	57.3612	15.2892	Nye, Vetlanda kommun	SE
+Skäggaskögle	o	57.5825	15.4735	Kråkshult, Eksjö kommun	SE
+Skäggatorp	o	58.4251	13.3631	Händene, Skara kommun	SE
+Skäggeberg	o	59.8391	13.1232	Sunne kommun	SE
+Skäggebo	o	59.9180	16.7463	Norrby, Sala kommun	SE
+Skäggebol	o	58.9242	12.5899	Tydje, Åmåls kommun	SE
+Skäggebol	o	59.3633	12.8417	Gillberga, Säffle kommun	SE
+Skäggebolet	o	58.5660	14.0635	Bällefors, Töreboda kommun	SE
+Skäggebyn	o	59.2086	12.6164	Svanskog, Säffle kommun	SE
+Skäggegård	o	60.0060	13.1563	Lysvik, Sunne kommun	SE
+Skäggegårdssätter	o	59.9962	13.2052	Lysvik, Sunne kommun	SE
+Skäggenäs	o	58.1943	15.0005	Ekeby, Boxholms kommun	SE
+Skäggered	o	57.5604	12.0763	Lindome, Mölndals kommun	SE
+Skäggeris	o	56.3058	13.1080	Tåssjö, Ängelholms kommun	SE
+Skäggeryd	o	56.2739	15.9518	Kristianopel, Karlskrona kommun	SE
+Skäggeröd	o	58.7237	11.2164	Tanum, Tanums kommun	SE
+Skäggesta	o	59.3395	17.0561	Strängnäs kommun	SE
+Skäggesta	o	59.3702	16.7805	Barva, Eskilstuna kommun	SE
+Skäggesta	o	59.3978	17.1587	Överselö, Strängnäs kommun	SE
+Skäggesta	o	59.4034	17.2955	Ytterselö, Strängnäs kommun	SE
+Skäggesta	o	59.6349	17.2674	Litslena, Enköpings kommun	SE
+Skäggesta	o	59.7420	17.7418	Alsike, Knivsta kommun	SE
+Skäggesta	o	59.8726	17.5520	Börje, Uppsala kommun	SE
+Skäggestad	o	58.4596	15.8101	Törnevalla, Linköpings kommun	SE
+Skäggestad	o	58.4668	16.2395	Drothem, Söderköpings kommun	SE
+Skäggestorp	o	56.1880	13.4427	Oderljunga, Perstorps kommun	SE
+Skäggetorp	o	58.4295	15.5585	Kärna, Linköpings kommun	SE
+Skäggetorp	o	58.4346	16.4700	Mogata, Söderköpings kommun	SE
+Skäggetorp	o	58.5060	12.1829	Frändefors, Vänersborgs kommun	SE
+Skäggetorp	o	59.2236	17.3100	Taxinge, Nykvarns kommun	SE
+Skäggetorpet	o	57.3262	12.5037	Istorp, Marks kommun	SE
+Skäggheden	o	60.1401	13.5235	Ekshärad, Hagfors kommun	SE
+Skäggheden	o	60.6259	15.8403	Sundborn, Falu kommun	SE
+Skäggheden	o	60.9532	13.3371	Lima, Malung-Sälens kommun	SE
+Skägghemmet	o	57.2189	14.5574	Hjälmseryd, Sävsjö kommun	SE
+Skäggs	o	57.6914	18.4162	Väskinde, Gotland kommun	SE
+Skäggs	o	57.6943	18.4442	Väskinde, Gotland kommun	SE
+Skäggsbolet	o	57.9383	14.4274	Ölmstad, Jönköpings kommun	SE
+Skäggsta	o	62.4734	17.5366	Tynderö, Timrå kommun	SE
+Skäggstorp	o	57.9524	11.8359	Solberga, Kungälvs kommun	SE
+Skäggstugan	o	57.9797	13.9113	Sandhem, Mullsjö kommun	SE
+Skäggstäde	o	57.6232	18.5694	Källunge, Gotland kommun	SE
+Skäggsätter	o	59.9778	13.2219	Lysvik, Sunne kommun	SE
+Skäggtorp	o	60.0270	13.3119	Lysvik, Sunne kommun	SE
+Skäggvattnet	o	65.1822	16.3691	Stensele, Storumans kommun	SE
+Skäggården	o	58.3167	12.3896	Västra Tunhem, Vänersborgs kommun	SE
+Skågedalen	o	58.8322	11.3326	Lur, Tanums kommun	SE
+Skågelid	o	58.9846	11.3134	Skee, Strömstads kommun	SE
+Stora Skagene	o	59.2984	13.5218	Hammarö kommun	SE
+Södra Skäggebol	o	59.1578	14.4690	Nysund, Degerfors kommun	SE
+Västra Skagene	o	59.2947	13.4835	Hammarö kommun	SE
+Västra Skägga	o	59.4152	18.4419	Värmdö kommun	SE
+Östra Skägga	o	59.4143	18.4531	Värmdö kommun	SE
+Skaga	o	66.0839	12.3660	Dønna, Nordland fylke	NO
+Skagan	o	68.6099	14.4479	Bø, Nordland fylke	NO
+Skagen	o	60.4035	21.3649	Egentliga Finland	FI
+Skagen	o	68.5830	15.0376	Hadsel, Nordland fylke	NO
+Skagen port	o	57.7181	10.5945	Frederikshavn Kommune, Nordjylland	DK
+Skagestad	o	58.0667	7.5667	Lindesnes, Agder fylke	NO
+Skagnes	o	60.4833	10.0667	Ringerike, Buskerud	NO
+Lilla Skagern	v	58.9769	14.1340	Amnehärad, Gullspångs kommun	SE
+Skagaviken	v	62.9544	14.3745	Oviken, Bergs kommun	SE
+Skageneviken	v	59.3039	13.5118	Hammarö kommun	SE
+Skagsfjärden	v	59.3956	18.7209	Värmdö kommun	SE
+Skagshamnen	v	62.9764	18.6324	Nätra, Örnsköldsviks kommun	SE
+Skagskroken	v	58.2549	17.0150	Gryt, Valdemarsviks kommun	SE
+Skagsuddekroken	v	58.2169	16.7986	Gryt, Valdemarsviks kommun	SE
+Skagsvik	v	59.1340	11.9966	Torrskog, Bengtsfors kommun	SE
+Skagsviken	v	65.0133	21.4837	Byske, Skellefteå kommun	SE
+Skaguddsviken	v	59.2909	18.8119	Djurö, Värmdö kommun	SE
+Skäggekasbukten	v	58.8690	11.1626	Tjärnö, Strömstads kommun	SE
+Skäggekasflaket	v	58.8678	11.1671	Tjärnö, Strömstads kommun	SE
+Skäggstrand	v	58.5942	11.2500	Kville, Tanums kommun	SE

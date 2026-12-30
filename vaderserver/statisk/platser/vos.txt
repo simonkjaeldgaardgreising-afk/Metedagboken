@@ -1,0 +1,74 @@
+Vostochnoe Degunino	T	55.8801	37.5576	Moskva	RU	95000
+Voskresenka	T	50.4848	30.6032	Kyiv City	UA	84200
+Voskresensk	T	55.3130	38.6910	Moskva oblast	RU	77086
+Vostryakovo	T	55.6667	37.4500	Moskva oblast	RU	30000
+Vostryakovo	T	55.3993	37.8083	Moskva oblast	RU	16509
+Vostochnyy	T	55.8167	37.8667	Moskva	RU	13011
+Vosselaar	T	51.3086	4.8896	Flandern	BE	10317
+Voskresenskyi-2	T	50.4795	30.5998	Kyiv City	UA	10100
+Voskresenskyi-1	T	50.4693	30.6004	Kyiv City	UA	9600
+Vösendorf	T	48.1211	16.3404	Niederösterreich	AT	7663
+Vostochnyy	T	58.7881	52.2451	Kirov	RU	7622
+Voskresenskoye	T	56.8382	45.4322	Nizjnij Novgorod	RU	6028
+Vostochnyy	T	58.7999	61.8139	Sverdlovsk	RU	5635
+Voss kommun	T	60.6287	6.4147	Vestland fylke	NO	5571	Voss
+Vosketap	T	39.8811	44.6492	Ararat	AM	5065
+Voskhod	T	45.5100	34.3935	Autonoma republiken Krim	UA	4808
+Voskevaz	T	40.2751	44.3001	Aragatsotn	AM	4701
+Voskresenske	T	47.0133	32.1454	Mykolajiv oblast	UA	4696
+Vossem	T	50.8363	4.5604	Flandern	BE	3782
+Voskresenka	T	47.4650	36.3587	Zaporizjzja oblast	UA	3502
+Vostok	T	46.4519	135.8277	Primorje	RU	3452
+Vostan	T	39.9652	44.5594	Ararat	AM	3272
+Voskehat	T	40.1417	44.3307	Armavir	AM	3223
+Voskresenskoye	T	51.8219	46.9361	Saratov	RU	3211
+Vostok	T	48.9772	142.9156	Sachalin	RU	2779
+Vostochny	T	44.3149	44.1964	Stavropol	RU	2500
+Voskresenskoye	T	53.1234	56.1466	Basjkirien	RU	1992
+Voskehask	T	40.7643	43.7747	Sjirak	AM	1832
+Vosselare	T	51.0289	3.5566	Flandern	BE	1426
+Voskevan	T	41.1208	45.0638	Tavusj	AM	1336
+Voșlăbeni	T	46.6500	25.6333	Harghita County	RO	1176
+Voskehat	T	40.2779	44.2751	Aragatsotn	AM	1159
+Vostochnyy	T	48.2723	142.6249	Sachalin	RU	936
+Voskresenka	T	46.8150	35.8756	Zaporizjzja oblast	UA	763
+Voskepar	T	41.0645	45.0563	Tavusj	AM	705
+Voskobiynyky	T	50.0292	34.1573	Poltava oblast	UA	682
+Voskresenskoye	T	53.5465	38.8430	Lipetsk	RU	672
+Voskresenka	T	46.3233	34.1571	Kherson	UA	610
+Vostochnoye	T	45.2191	35.0271	Autonoma republiken Krim	UA	592
+Voskresenka	T	47.9545	36.6439	Donetsk oblast	UA	532
+Voskhod	T	55.9750	36.4556	Moskva oblast	RU
+Voskop	T	40.6119	20.6903	Korçë County	AL
+Voskopojë	T	40.6331	20.5889	Korçë County	AL
+Vossmyrbäcken	a	64.5414	20.2489	Burträsk, Skellefteå kommun	SE
+Loch Voshimid	s	58.0167	-6.8833	Eilean Siar, Skottland	GB
+Vosasuvanto	a	67.7193	27.5473	Pohjois-Lappi, Lappland	FI
+Vosbeek	a	50.7667	4.1500	Province du Hainaut, Vallonien	BE
+Vosbeek	a	52.3725	6.8088	Overijssel	NL
+Vosgautas	a	55.9471	23.6834	Pakruojis, Šiauliai	LT
+Voshyva	a	49.2144	35.2658		UA
+Vossatjørni	s	60.3947	5.6788	Samnanger, Vestland fylke	NO
+Vossavatnet	s	60.9724	6.5710	Vik, Vestland fylke	NO
+Vossbach	a	51.8811	7.8388	Regierungsbezirk Münster, Nordrhein-Westfalen	DE
+Vossbekken	a	58.3393	8.5816	Grimstad, Agder fylke	NO
+Vosseelven	a	60.6500	6.1167	Voss, Vestland fylke	NO
+Vossenkot	a	50.9333	5.1000	Provincie Limburg, Flandern	BE
+Vossenveen	s	52.8935	6.3344	Drenthe	NL
+Vostervatnet	s	59.0959	5.9784	Strand, Rogaland fylke	NO
+Vosushka	a	49.4997	25.3586	Ternopil oblast	UA
+Vosyliukų Malūno Tvenkinys	s	54.7119	25.0340	Trakai, Vilnius	LT
+Vosylytė	a	54.6680	25.0465	Trakai, Vilnius	LT
+Voßbach	a	53.9500	13.1000	Mecklenburg-Vorpommern	DE
+Voßbäk	a	53.9877	13.0336	Mecklenburg-Vorpommern	DE
+Voßfleete	a	52.7167	11.5167	Sachsen-Anhalt	DE
+Voßgraben	a	53.7386	13.2140	Mecklenburg-Vorpommern	DE
+Voßkanal	a	52.8649	13.3940	Brandenburg	DE
+Voßschloot	a	53.0497	7.3276	Niedersachsen	DE
+Voša	a	43.6294	16.7381		HR
+Voẞgraben	a	53.9094	10.8491	Schleswig-Holstein	DE
+Võsu Jõgi	a	59.5811	25.9742	Lääne-Viru län	EE
+Vösendorfer Graben	a	48.1694	16.2357	Wien	AT
+Vossestrand	o	60.8000	6.6000	Voss, Vestland fylke	NO
+Voster	o	59.1000	6.0167	Strand, Rogaland fylke	NO
+Vostrup	o	55.8919	8.4152	Ringkøbing-Skjern Kommune, Mittjylland	DK

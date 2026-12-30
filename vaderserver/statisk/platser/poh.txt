@@ -1,0 +1,387 @@
+Pohang	T	36.0292	129.3648	Gyeongsangbuk-do	KR	492041
+Põhja-Tallinn	T	59.4490	24.6981	Harju län	EE	63240
+Pohjois-Hervanta	T	61.4535	23.8474	Birkaland	FI	16053
+Pohjois-Haaga	T	60.2269	24.8960	Nyland	FI	9691
+Pohrebyshche	T	49.4851	29.2599	Vinnytsia oblast	UA	9620
+Norra Hagalund	T	60.1869	24.7970	Nyland	FI	7029	Pohjois-Tapiola
+Pohořelice	T	48.9812	16.5245	Södra Mähren	CZ	6126
+Pohlitz	T	50.6649	12.2228	Thuringia	DE	3097
+Poho	T	8.2980	-8.0862	Woroba	CI	2807
+Pohénégamook	T	47.4631	-69.2267	Quebec	CA	2770
+Pohreby	T	50.5545	30.6445	Kyiv Oblast	UA	2087
+Pohreby	T	49.2520	33.3187	Poltava oblast	UA	1969
+Pohizra	T	7.6448	-5.9163	Sassandra-Marahoue	CI	1883
+Pohjois-Kyttälä	T	61.5001	23.7686	Birkaland	FI	1670
+Pohorilivka	T	48.5474	25.9642	Chernivtsi	UA	1605
+Norrstan	T	60.4581	22.2528	Egentliga Finland	FI	1569	Pohjola
+Pohtola	T	61.5373	23.6758	Birkaland	FI	1407
+Pohrebeni	T	47.5563	28.9094	Orhei rajon	MD	1385
+Pöhla	T	50.5114	12.8189	Sachsen	DE	1281
+Pohronský Ruskov	T	47.9736	18.6563	Nitra	SK	1185
+Pohan	T	6.5880	-8.0932	Montagnes	CI	1121
+Pohranice	T	48.3310	18.1791	Nitra	SK	1099
+Pohreby	T	50.0918	32.1898	Tjerkasy oblast	UA	1079
+Pohle	T	52.2663	9.3440	Niedersachsen	DE	956
+Pōhākupu	T	21.3815	-157.7521	Hawaii	US	895
+Pohorniceni	T	47.3729	28.8829	Orhei rajon	MD	847
+Pohořelice	T	49.1766	17.5378	Zlín	CZ	826
+Poharshchyna	T	50.4513	33.5823	Poltava oblast	UA	800
+Pohan	T	6.5525	-7.9364	Montagnes	CI	780
+Pohled	T	49.6037	15.6481	Vysocina	CZ	775
+Pohrebniaky	T	49.5846	32.7959	Poltava oblast	UA	729
+Pohlitz	T	50.9391	12.0252	Thuringia	DE	700
+Pohoří	T	50.2922	16.0989	Hradec Králové Region	CZ	610
+Pohulianka	T	51.8210	25.1171	Volyn oblast	UA	579
+Pohuantitla	T	20.8688	-98.3118	Hidalgo	MX	523
+Pohnsdorf	T	54.2396	10.2490	Schleswig-Holstein	DE	518
+Pohl	T	50.2500	7.8667	Rheinland-Pfalz	DE	377
+Pohbango	T	-6.6425	111.0625	Jawa Tengah	ID
+Pohgajih	T	-8.1546	112.4201	Jawa Timur	ID
+Pohgending Kangin	T	-8.4316	115.1455	Bali	ID
+Pohgending Kawan	T	-8.4359	115.1426	Bali	ID
+Pohijo	T	-6.6266	111.0717	Jawa Tengah	ID
+Pohlandak	T	-6.7139	111.4523	Jawa Tengah	ID
+Pohonsirih	T	-8.3438	122.9823	East Nusa Tenggara	ID
+Pöhl	T	50.5500	12.1833	Sachsen	DE
+Pohjalahenjärvet	s	67.5175	22.6308	Junosuando, Pajala kommun	SE
+Norrån	a	61.7126	21.6100	Pori, Satakunta	FI		Pohjajoki
+Pohanka	a	50.0211	27.3560	Chmelnytskyj oblast	UA
+Pohijärvi	s	61.5717	26.2487	Lahti, Päijänne-Tavastland	FI
+Pohirannansalmi	s	61.2882	21.5756	Satakunta	FI
+Pohis-Hiisilampi	s	61.9976	26.7440	Mikkeli, Södra Savolax	FI
+Pohis-Kalaton	s	61.9585	26.4961	Mikkeli, Södra Savolax	FI
+Pohis-Lahnalampi	s	62.0919	26.6070	Mikkeli, Södra Savolax	FI
+Pohiskankaanjoki	a	62.2823	26.5710	Jyväskylä, Mellersta Finland	FI
+Pohislampi	s	62.1087	26.6828	Mikkeli, Södra Savolax	FI
+Pohja-Valkeinen	s	62.0917	29.0850	Savonlinna, Södra Savolax	FI
+Pohjainlampi	s	64.7791	27.6740	Kajanaland	FI
+Pohjainvesi	s	62.8897	26.3455	Landskapet Norra Savolax	FI
+Pohjaisjärvi	s	62.9080	22.1702	Vaasa, Österbotten	FI
+Pohjaispuro	a	62.7524	23.7695	Kuusiokunnat, Södra Österbotten	FI
+Pohjajoki	a	61.3671	28.4701	Imatra, Södra Karelen	FI
+Pohjajoki	a	63.6071	28.8566	Pielisen Karjala, Norra Karelen	FI
+Pohjajoki	a	64.2188	23.7197	Ylivieska, Norra Österbotten	FI
+Pohjajoki	a	64.2988	28.9949	Kehys-Kainuu, Kajanaland	FI
+Pohjajoki	a	64.4381	28.9898	Kehys-Kainuu, Kajanaland	FI
+Pohjajärvi	s	61.5346	23.5897	Tampere, Birkaland	FI
+Pohjajärvi	s	62.8159	28.0326	Kuopio, Landskapet Norra Savolax	FI
+Pohjajärvi	s	63.6033	28.8650	Pielisen Karjala, Norra Karelen	FI
+Pohjajärvi	s	64.4541	28.9661	Kajanaland	FI
+Pohjakummunlampi	s	65.6449	29.3003	Koillismaa, Norra Österbotten	FI
+Pohjakumpulampi	s	63.3665	24.4926	Kaustinen, Mellersta Österbotten	FI
+Pohjalammi	s	62.0652	23.4994	Tampere, Birkaland	FI
+Pohjalamminpuro	a	62.7944	28.8343	Joensuu, Norra Karelen	FI
+Pohjalammit	s	61.6083	29.1318	Savonlinna, Södra Savolax	FI
+Pohjalammit	s	62.1492	23.6611	Ylä-Pirkanmaa, Birkaland	FI
+Pohjalammit	s	63.1371	27.7925	Kuopio, Landskapet Norra Savolax	FI
+Pohjalampi	s	60.6219	24.6847	Nyland	FI
+Pohjalampi	s	61.2038	27.5171	Lappeenranta, Södra Karelen	FI
+Pohjalampi	s	61.4495	28.3218	Mikkeli, Södra Savolax	FI
+Pohjalampi	s	61.4767	27.3504	Mikkeli, Södra Savolax	FI
+Pohjalampi	s	61.6381	26.3802	Mikkeli, Södra Savolax	FI
+Pohjalampi	s	61.7002	26.1559	Joutsa, Mellersta Finland	FI
+Pohjalampi	s	61.8706	28.5807	Savonlinna, Södra Savolax	FI
+Pohjalampi	s	61.9338	26.9627	Mikkeli, Södra Savolax	FI
+Pohjalampi	s	62.1405	29.1011	Savonlinna, Södra Savolax	FI
+Pohjalampi	s	62.1493	27.0475	Mikkeli, Södra Savolax	FI
+Pohjalampi	s	62.2792	26.8337	Pieksämäki, Södra Savolax	FI
+Pohjalampi	s	62.4922	28.1432	Varkaus, Landskapet Norra Savolax	FI
+Pohjalampi	s	62.5129	27.4347	Varkaus, Landskapet Norra Savolax	FI
+Pohjalampi	s	62.5454	27.1255	Sisä-Savo, Landskapet Norra Savolax	FI
+Pohjalampi	s	62.5688	29.3784	Joensuu, Norra Karelen	FI
+Pohjalampi	s	62.6117	28.1156	Varkaus, Landskapet Norra Savolax	FI
+Pohjalampi	s	62.6296	31.1025	Joensuu, Norra Karelen	FI
+Pohjalampi	s	62.6494	29.5508	Joensuu, Norra Karelen	FI
+Pohjalampi	s	62.6743	29.5549	Joensuu, Norra Karelen	FI
+Pohjalampi	s	62.7817	28.8632	Joensuu, Norra Karelen	FI
+Pohjalampi	s	62.9497	26.7468	Sisä-Savo, Landskapet Norra Savolax	FI
+Pohjalampi	s	62.9698	27.8710	Kuopio, Landskapet Norra Savolax	FI
+Pohjalampi	s	63.2353	28.9547	Joensuu, Norra Karelen	FI
+Pohjalampi	s	63.2438	28.6144	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjalampi	s	63.2515	29.2657	Joensuu, Norra Karelen	FI
+Pohjalampi	s	63.8227	28.2812	Kajaani, Kajanaland	FI
+Pohjalampi	s	63.9029	28.6060	Kajaani, Kajanaland	FI
+Pohjalampi	s	63.9989	28.4108	Kajaani, Kajanaland	FI
+Pohjalampi	s	64.2648	28.0251	Kajaani, Kajanaland	FI
+Pohjan Korpilammi	s	62.2799	22.9311	Seinäjoki, Södra Österbotten	FI
+Pohjan Tärrä	s	62.2638	22.9175	Luoteis-Pirkanmaa, Birkaland	FI
+Pohjanhaara	a	64.3142	24.5070	Ylivieska, Norra Österbotten	FI
+Pohjanhakkojärvi	s	68.5105	27.9608	Pohjois-Lappi, Lappland	FI
+Pohjanheimonlahti	s	61.6864	24.6708	Tampere, Birkaland	FI
+Pohjaniitunoja	a	61.7142	21.6056	Pori, Satakunta	FI
+Pohjanjoki	a	62.7447	30.1943	Joensuu, Norra Karelen	FI
+Pohjanjärvi	s	62.0971	23.7282	Ylä-Pirkanmaa, Birkaland	FI
+Pohjankulmanoja	a	60.7470	22.8113	Egentliga Finland	FI
+Pohjanlahti	s	61.4974	24.4191	Tampere, Birkaland	FI
+Pohjanlahti	s	62.1645	23.2140	Luoteis-Pirkanmaa, Birkaland	FI
+Pohjanlahti	s	62.6457	25.6537	Äänekoski, Mellersta Finland	FI
+Pohjanlammi	s	61.9648	24.6400	Jämsä, Mellersta Finland	FI
+Pohjanlampi	s	61.7118	24.6249	Tampere, Birkaland	FI
+Pohjanlampi	s	62.2217	25.7787	Jyväskylä, Mellersta Finland	FI
+Pohjanlampi	s	63.9023	29.1594	Kajaani, Kajanaland	FI
+Pohjanlampi	s	63.9407	24.1915	Ylivieska, Norra Österbotten	FI
+Pohjanlampi	s	64.1895	24.9464	Ylivieska, Norra Österbotten	FI
+Pohjanlampi	s	65.1570	28.7740	Kehys-Kainuu, Kajanaland	FI
+Pohjanlampi	s	65.3557	29.4507	Kehys-Kainuu, Kajanaland	FI
+Pohjanoja	a	64.3629	23.9903	Ylivieska, Norra Österbotten	FI
+Pohjanoja	a	65.1419	28.8421	Kehys-Kainuu, Kajanaland	FI
+Pohjanpuro	a	65.3574	29.4235	Kehys-Kainuu, Kajanaland	FI
+Pohjanselkä	s	61.6063	25.8519	Lahti, Päijänne-Tavastland	FI
+Pohjaoja	a	61.4530	28.3332	Mikkeli, Södra Savolax	FI
+Pohjaoja	a	62.0283	25.3391	Jämsä, Mellersta Finland	FI
+Pohjapuro	a	62.1319	27.0559	Mikkeli, Södra Savolax	FI
+Pohjapuro	a	62.7567	25.3687	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjapuro	a	63.1776	29.4689	Joensuu, Norra Karelen	FI
+Pohjapuro	a	63.2428	28.9240	Joensuu, Norra Karelen	FI
+Pohjapuro	a	64.2168	28.1644	Kajaani, Kajanaland	FI
+Pohjapäänlahti	s	61.1951	27.4906	Lappeenranta, Södra Karelen	FI
+Pohjasenlampi	s	66.4237	24.8674	Torniolaakso, Lappland	FI
+Pohjasenoja	a	66.3732	24.9053	Rovaniemi, Lappland	FI
+Pohjasenoja	a	67.2498	23.7870	Tunturi-Lappi, Lappland	FI
+Pohjasjoki	a	65.0411	28.8301	Kehys-Kainuu, Kajanaland	FI
+Pohjasjoki	a	66.1511	29.0325	Koillismaa, Norra Österbotten	FI
+Pohjasjärvi	s	61.5677	22.9734	Lounais-Pirkanmaa, Birkaland	FI
+Pohjasjärvi	s	61.9704	21.8416	Pohjois-Satakunta, Satakunta	FI
+Pohjasjärvi	s	62.2153	21.8195	Suupohja, Södra Österbotten	FI
+Pohjasjärvi	s	62.3529	21.7117	Suupohja, Södra Österbotten	FI
+Pohjaslahti	s	61.8815	21.8777	Pohjois-Satakunta, Satakunta	FI
+Pohjaslampi	s	61.1684	26.4685	Kouvola, Kymmenedalen	FI
+Pohjaslampi	s	64.2376	28.5648	Kajaani, Kajanaland	FI
+Pohjaslampi	s	66.1472	29.0779	Koillismaa, Norra Österbotten	FI
+Pohjaslampi	s	66.1905	27.5880	Itä-Lappi, Lappland	FI
+Pohjaslampi	s	66.2316	26.8599	Rovaniemi, Lappland	FI
+Pohjaslampi	s	66.2728	29.1994	Koillismaa, Norra Österbotten	FI
+Pohjasoja	a	62.2160	21.7844	Suupohja, Södra Österbotten	FI
+Pohjasoja	a	63.8246	25.1453	Nivala-Haapajärvi, Norra Österbotten	FI
+Pohjasoja	a	65.4858	28.8038	Koillismaa, Norra Österbotten	FI
+Pohjasoja	a	65.6126	29.2964	Koillismaa, Norra Österbotten	FI
+Pohjaspuro	a	65.6073	29.2662	Koillismaa, Norra Österbotten	FI
+Pohjaspuro	a	66.0486	29.3668	Koillismaa, Norra Österbotten	FI
+Pohjaspää	s	65.4526	29.0366	Koillismaa, Norra Österbotten	FI
+Pohjaspäänlampi	s	66.7740	27.6343	Itä-Lappi, Lappland	FI
+Pohjaspäänoja	a	66.7517	27.6218	Itä-Lappi, Lappland	FI
+Pohjastenjärvi	s	61.1564	23.3883	Etelä-Pirkanmaa, Birkaland	FI
+Pohjaton	s	60.6776	23.5840	Egentliga Finland	FI
+Pohjaton	s	60.7580	24.0732	Riihimäki, Egentliga Tavastland	FI
+Pohjaton	s	61.3404	26.1374	Lahti, Päijänne-Tavastland	FI
+Pohjaton	s	61.3845	25.8309	Lahti, Päijänne-Tavastland	FI
+Pohjaton	s	61.5457	25.0579	Tampere, Birkaland	FI
+Pohjaton	s	62.0161	29.1619	Savonlinna, Södra Savolax	FI
+Pohjaton	s	62.0860	29.1951	Savonlinna, Södra Savolax	FI
+Pohjaton	s	62.4350	29.2804	Joensuu, Norra Karelen	FI
+Pohjatonlammi	s	60.6027	24.4677	Riihimäki, Egentliga Tavastland	FI
+Pohjatonlampi	s	60.8343	27.4471	Lappeenranta, Södra Karelen	FI
+Pohjatonlampi	s	61.6840	29.0907	Savonlinna, Södra Savolax	FI
+Pohjatonlampi	s	61.7138	25.5657	Joutsa, Mellersta Finland	FI
+Pohjatonlampi	s	61.9402	26.6497	Mikkeli, Södra Savolax	FI
+Pohjatonlampi	s	62.5805	31.2538	Joensuu, Norra Karelen	FI
+Pohjattomanjoki	a	62.0881	29.1965	Savonlinna, Södra Savolax	FI
+Pohjattomanlammit	s	61.2903	26.1210	Lahti, Päijänne-Tavastland	FI
+Pohjavaaranlampi	s	65.4626	28.3983	Koillismaa, Norra Österbotten	FI
+Pohjinkanava	a	63.4485	27.2018	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjoinen Edesjärvi	s	62.5178	23.5622	Kuusiokunnat, Södra Österbotten	FI
+Pohjoinen Hietapuro	a	64.4788	29.9586	Kehys-Kainuu, Kajanaland	FI
+Pohjoinen Kontulampi	s	63.2360	24.9886	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoinen Lattialampi	s	66.8157	26.8264	Itä-Lappi, Lappland	FI
+Pohjoinen Pitkäjärvi	s	62.7296	31.3072	Joensuu, Norra Karelen	FI
+Pohjoinen Reppänäjärvi	s	69.3234	27.5958	Pohjois-Lappi, Lappland	FI
+Pohjoinen Ruskialampi	s	61.4917	27.3306	Mikkeli, Södra Savolax	FI
+Pohjois-Huhtijärvi	s	62.4233	27.4988	Pieksämäki, Södra Savolax	FI
+Pohjois-Kattilalampi	s	61.5748	26.4934	Mikkeli, Södra Savolax	FI
+Pohjois-Koutuanjoki	a	65.3598	26.0705	Oulu, Norra Österbotten	FI
+Pohjois-Naapuri	s	62.2894	30.8185	Joensuu, Norra Karelen	FI
+Pohjois-Niinivesi	s	62.9366	26.5645	Sisä-Savo, Landskapet Norra Savolax	FI
+Pohjois-Outinen	s	62.3616	26.7268	Jyväskylä, Mellersta Finland	FI
+Pohjois-Pyrstiö	s	61.2105	26.8767	Kouvola, Kymmenedalen	FI
+Pohjois-Surnui	s	62.4354	27.0471	Pieksämäki, Södra Savolax	FI
+Pohjois-Syväjärvi	s	62.4471	25.6212	Jyväskylä, Mellersta Finland	FI
+Pohjois-Valkeinen	s	63.2361	24.6182	Kaustinen, Mellersta Österbotten	FI
+Pohjois-Virmas	s	62.0901	27.5648	Södra Savolax	FI
+Pohjoishaara	a	64.4718	24.2436	Raahe, Norra Österbotten	FI
+Pohjoishaara	a	64.7161	24.5297	Raahe, Norra Österbotten	FI
+Pohjoishaara	a	66.9113	28.0145	Itä-Lappi, Lappland	FI
+Pohjoisjoki	a	62.3431	25.3996	Jyväskylä, Mellersta Finland	FI
+Pohjoisjoki	a	62.9235	24.2271	Järviseutu, Södra Österbotten	FI
+Pohjoisjoki	a	63.0123	28.5842	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoisjänkänjärvi	s	68.4705	24.5104	Tunturi-Lappi, Lappland	FI
+Pohjoisjänkänoja	a	68.4689	24.5043	Tunturi-Lappi, Lappland	FI
+Pohjoisjärvi	s	62.2178	24.8121	Keuruu, Mellersta Finland	FI
+Pohjoisjärvi	s	62.3757	25.3740	Jyväskylä, Mellersta Finland	FI
+Pohjoislahti	s	62.5901	25.6784	Äänekoski, Mellersta Finland	FI
+Pohjoislahti	s	62.9848	25.8177	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoislammit	s	61.4512	26.8887	Mikkeli, Södra Savolax	FI
+Pohjoislammit	s	63.6298	28.0903	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoislampi	s	61.4682	26.3306	Mikkeli, Södra Savolax	FI
+Pohjoislampi	s	61.7069	27.0158	Mikkeli, Södra Savolax	FI
+Pohjoislampi	s	61.8191	28.1048	Savonlinna, Södra Savolax	FI
+Pohjoislampi	s	62.0374	26.2240	Joutsa, Mellersta Finland	FI
+Pohjoislampi	s	62.5380	24.8466	Keuruu, Mellersta Finland	FI
+Pohjoislampi	s	62.7910	25.5811	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoislampi	s	62.8012	25.7830	Äänekoski, Mellersta Finland	FI
+Pohjoislampi	s	62.8469	25.3915	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoislampi	s	62.8794	27.1734	Kuopio, Landskapet Norra Savolax	FI
+Pohjoislampi	s	63.5957	27.2672	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjoislampi	s	63.6371	26.8857	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjoislampi	s	64.5657	28.1419	Kajaani, Kajanaland	FI
+Pohjoislampi	s	66.1346	28.2041	Itä-Lappi, Lappland	FI
+Pohjoislampi	s	66.5597	26.6882	Rovaniemi, Lappland	FI
+Pohjoisoja	a	65.9199	27.8986	Itä-Lappi, Lappland	FI
+Pohjoisperä	s	65.0400	24.9170	Norra Österbotten	FI
+Pohjoispuro	a	62.6014	24.3393	Kuusiokunnat, Södra Österbotten	FI
+Pohjoispuro	a	62.6598	24.3594	Kuusiokunnat, Södra Österbotten	FI
+Pohjoispuro	a	62.8069	25.5449	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoispuro	a	63.3952	28.1710	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoispuro	a	63.5007	28.2648	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoispuro	a	63.5279	28.3473	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoispuro	a	63.7103	28.6256	Pielisen Karjala, Norra Karelen	FI
+Pohjoispuro	a	63.7773	28.3182	Kajaani, Kajanaland	FI
+Pohjoispuro	a	63.8340	27.3553	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjoispuro	a	63.9697	27.7782	Kajaani, Kajanaland	FI
+Pohjoispää	s	62.9326	29.4119	Joensuu, Norra Karelen	FI
+Pohjoispäätimmäinen	s	63.4840	28.5447	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoisselkä	s	61.6243	27.3584	Mikkeli, Södra Savolax	FI
+Pohjoisselkä	s	62.5592	27.2040	Sisä-Savo, Landskapet Norra Savolax	FI
+Pohjoisselkä	s	63.1793	29.0101	Joensuu, Norra Karelen	FI
+Pohjoistenjoki	a	61.1155	24.8504	Hämeenlinna, Egentliga Tavastland	FI
+Pohjojoki	a	63.7850	28.9722	Pielisen Karjala, Norra Karelen	FI
+Pohjojärvi	s	63.8927	25.2014	Nivala-Haapajärvi, Norra Österbotten	FI
+Pohjolanjoki	a	64.6958	27.3681	Kehys-Kainuu, Kajanaland	FI
+Pohjolanlampi	s	64.1239	28.4605	Kajaani, Kajanaland	FI
+Pohjolanpuro	a	64.2170	29.5036	Kehys-Kainuu, Kajanaland	FI
+Pohjolanpuro	a	64.8873	28.1357	Kehys-Kainuu, Kajanaland	FI
+Pohjukanoja	a	64.7827	26.1364	Oulu, Norra Österbotten	FI
+Pohjukkajoki	a	63.2622	27.6528	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjukkajoki	a	63.3505	27.9099	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjukkalampi	s	65.3886	25.7685	Oulu, Norra Österbotten	FI
+Pohjukkalampi	s	65.8993	27.1567	Rovaniemi, Lappland	FI
+Pohjukkaoja	a	65.3634	25.7981	Oulu, Norra Österbotten	FI
+Pohjukkaoja	a	65.8886	27.1366	Rovaniemi, Lappland	FI
+Pohjusjärvi	s	61.5371	22.8479	Lounais-Pirkanmaa, Birkaland	FI
+Pohkealampi	s	66.2745	28.5138	Itä-Lappi, Lappland	FI
+Pohkeavaaranlampi	s	66.2850	28.5901	Koillismaa, Norra Österbotten	FI
+Pohkia	s	60.1789	23.6620	Helsinki sub-region, Nyland	FI
+Pohkio-oja	a	66.8536	26.9613	Itä-Lappi, Lappland	FI
+Pohkiojärvi	s	66.8314	26.9323	Itä-Lappi, Lappland	FI
+Pohlampi	s	61.5049	25.9579	Lahti, Päijänne-Tavastland	FI
+Pohlesee	s	52.4114	13.1499	State of Berlin	DE
+Pohlitzer Mühlenfließ	a	52.1755	14.5984	Brandenburg	DE
+Pohlmannteiche	s	53.5911	10.1017	Hamburg	DE
+Pohlsee	s	54.2314	9.9311	Schleswig-Holstein	DE
+Pohns-Sielzug	a	54.4942	8.9350	Schleswig-Holstein	DE
+Pohorile Ozero	s	46.5580	32.4818	Kherson	UA
+Pohorilets	a	48.0000	24.6730	Ivano-Frankivsk oblast	UA
+Pohos-Hälvänen	s	61.8629	26.8897	Mikkeli, Södra Savolax	FI
+Pohosjoki	a	62.3233	27.1096	Pieksämäki, Södra Savolax	FI
+Pohoslampi	s	62.0738	27.0300	Mikkeli, Södra Savolax	FI
+Pohoslampi	s	62.1379	27.1912	Mikkeli, Södra Savolax	FI
+Pohossimenlampi	s	61.6481	27.5801	Mikkeli, Södra Savolax	FI
+Pohtimolampi	s	66.6618	25.3286	Rovaniemi, Lappland	FI
+Pohtiolammi	s	61.4489	24.1255	Tampere, Birkaland	FI
+Pohtionjärvi	s	62.0457	23.9335	Ylä-Pirkanmaa, Birkaland	FI
+Pöhlwasser	a	50.5125	12.8164	Sachsen	DE
+Pöhlänkoivunlampi	a	64.1799	25.7334	Haapavesi-Siikalatva, Norra Österbotten	FI
+Pöhmäkkä	s	63.1016	29.7416	Pielisen Karjala, Norra Karelen	FI
+Pöhmäkänjoki	a	63.0926	29.6923	Joensuu, Norra Karelen	FI
+Pöhmäkänpuro	a	63.1026	29.7409	Pielisen Karjala, Norra Karelen	FI
+Pohjanen	o	65.9207	24.1089	Nedertorneå, Haparanda kommun	SE
+Pohjanen	o	65.9304	24.0802	Nedertorneå, Haparanda kommun	SE
+Norra sidan	o	62.2083	21.8038	Suupohja, Södra Österbotten	FI		Pohjanpuoli
+Norrland	o	61.7077	21.6305	Pori, Satakunta	FI		Pohjajoki
+Norrland	o	61.9002	21.4482	Pori, Satakunta	FI		Pohjaranta
+Norrland	o	62.7109	21.6277	Pori, Satakunta	FI		Pohjajoki
+Norrsågen	o	61.7485	21.5675	Pori, Satakunta	FI		Pohjansaha
+Pohirannankulma	o	61.2886	21.5819	Satakunta	FI
+Pohja	o	61.4817	24.7024	Tampere, Birkaland	FI
+Pohja	o	62.7242	30.2060	Joensuu, Norra Karelen	FI
+Pohja	o	63.3940	26.0241	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohja-Lankila	o	61.4531	29.0004	Imatra, Södra Karelen	FI
+Pohjaismäki	o	62.9132	23.4243	Seinäjoki, Södra Österbotten	FI
+Pohjaismäki	o	62.9500	24.1833	Järviseutu, Södra Österbotten	FI
+Pohjajoki	o	64.2935	28.0600	Kajaani, Kajanaland	FI
+Pohjajärvi	o	63.5978	28.8657	Pielisen Karjala, Norra Karelen	FI
+Pohjakka	o	60.4558	25.5264	Porvoo, Nyland	FI
+Pohjakkala	o	60.9596	28.4497	Lappeenranta, Södra Karelen	FI
+Pohjakylä	o	60.4472	21.6356	Turku, Egentliga Finland	FI
+Pohjala	o	61.3833	22.9167	Lounais-Pirkanmaa, Birkaland	FI
+Pohjala	o	63.0874	23.0931	Seinäjoki, Södra Österbotten	FI
+Pohjalahti	o	61.4187	24.3163	Tampere, Birkaland	FI
+Pohjalahti	o	62.1447	27.0479	Mikkeli, Södra Savolax	FI
+Pohjalainen	o	60.4843	21.8400	Turku, Egentliga Finland	FI
+Pohjalanjärvi	o	61.3849	22.9380	Lounais-Pirkanmaa, Birkaland	FI
+Pohjaniitty	o	60.3828	22.2114	Turku, Egentliga Finland	FI
+Pohjankartano	o	60.2985	23.1332	Salo, Egentliga Finland	FI
+Pohjankulma	o	60.7543	22.8290	Egentliga Finland	FI
+Pohjankulma	o	61.5162	23.2692	Tampere, Birkaland	FI
+Pohjankylä	o	60.3042	23.1085	Egentliga Finland	FI
+Pohjankylä	o	61.6665	23.5909	Tampere, Birkaland	FI
+Pohjankylä	o	64.2548	23.9775	Ylivieska, Norra Österbotten	FI
+Pohjanloukko	o	61.4184	23.3113	Tampere, Birkaland	FI
+Pohjanmaankulma	o	60.8006	23.4151	Forssa, Egentliga Tavastland	FI
+Pohjanojanperä	o	64.4708	24.4693	Raahe, Norra Österbotten	FI
+Pohjanperä	o	62.4496	25.3219	Jyväskylä, Mellersta Finland	FI
+Pohjanperä	o	62.7472	29.4322	Joensuu, Norra Karelen	FI
+Pohjantähti	o	60.1333	22.9833	Salo, Egentliga Finland	FI
+Pohjaperä	o	64.2148	24.7007	Ylivieska, Norra Österbotten	FI
+Pohjapää	o	60.6387	21.8618	Turku, Egentliga Finland	FI
+Pohjapää	o	62.4041	21.5538	Suupohja, Södra Österbotten	FI
+Pohjasenvaara	o	67.2590	23.8704	Tunturi-Lappi, Lappland	FI
+Pohjaslahti	o	62.1563	24.1319	Ylä-Pirkanmaa, Birkaland	FI
+Pohjaslahti	o	66.2215	26.8581	Rovaniemi, Lappland	FI
+Pohjaspää	o	63.2586	23.8064	Järviseutu, Södra Österbotten	FI
+Pohjastenkulma	o	61.1526	23.3775	Etelä-Pirkanmaa, Birkaland	FI
+Pohjasuo	o	61.7401	29.6914	Imatra, Södra Karelen	FI
+Pohjavaara	o	64.2394	28.0602	Kajaani, Kajanaland	FI
+Pohjoinen	o	61.1034	24.8722	Hämeenlinna, Egentliga Tavastland	FI
+Pohjois-Haatala	o	63.2116	27.1454	Kuopio, Landskapet Norra Savolax	FI
+Pohjois-Höljäkkä	o	63.4858	29.4843	Pielisen Karjala, Norra Karelen	FI
+Pohjois-Ii	o	65.3473	25.3659	Oulunkaari, Norra Österbotten	FI
+Pohjois-Niskamäki	o	62.2689	26.9537	Pieksämäki, Södra Savolax	FI
+Pohjois-Näärinki	o	61.9271	27.6140	Pieksämäki, Södra Savolax	FI
+Pohjois-Salmenkylä	o	63.4976	28.9648	Pielisen Karjala, Norra Karelen	FI
+Pohjois-Sänkimäki	o	63.1833	27.8667	Kuopio, Landskapet Norra Savolax	FI
+Pohjois-Vartsala	o	60.5225	21.3109	Vakka-Suomi, Egentliga Finland	FI
+Pohjois-Vuokko	o	63.4157	29.0887	Joensuu, Norra Karelen	FI
+Pohjoisenkulma	o	61.5168	22.0614	Pori, Satakunta	FI
+Pohjoisjärvi	o	62.2000	24.7903	Keuruu, Mellersta Finland	FI
+Pohjoiskulma	o	60.8723	21.4441	Vakka-Suomi, Egentliga Finland	FI
+Pohjoiskylä	o	61.7619	26.9096	Mikkeli, Södra Savolax	FI
+Pohjoiskylä	o	61.8001	26.8313	Mikkeli, Södra Savolax	FI
+Pohjoiskylä	o	61.8250	27.7802	Pieksämäki, Södra Savolax	FI
+Pohjoiskylä	o	61.9448	28.8939	Savonlinna, Södra Savolax	FI
+Pohjoiskylä	o	62.0626	28.0592	Savonlinna, Södra Savolax	FI
+Pohjoiskylä	o	62.1944	28.0887	Savonlinna, Södra Savolax	FI
+Pohjoiskylä	o	62.3912	27.8572	Varkaus, Landskapet Norra Savolax	FI
+Pohjoiskylä	o	62.5989	22.1684	Seinäjoki, Södra Österbotten	FI
+Pohjoiskylä	o	62.6384	28.9208	Joensuu, Norra Karelen	FI
+Pohjoiskylä	o	63.0165	27.3357	Kuopio, Landskapet Norra Savolax	FI
+Pohjoiskylä	o	63.0359	26.6799	Sisä-Savo, Landskapet Norra Savolax	FI
+Pohjoiskylä	o	63.0807	26.0970	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pohjoislahden Mäkikylä	o	62.1814	24.8642	Keuruu, Mellersta Finland	FI
+Pohjoismäki	o	62.1657	27.4936	Pieksämäki, Södra Savolax	FI
+Pohjoismäki	o	63.5716	27.7548	Ylä-Savo, Landskapet Norra Savolax	FI
+Pohjoismäki	o	64.1000	28.2000	Kajaani, Kajanaland	FI
+Pohjoispää	o	62.5739	30.1573	Joensuu, Norra Karelen	FI
+Pohjoispää	o	62.6267	28.4685	Koillis-Savo, Landskapet Norra Savolax	FI
+Pohjoispää	o	62.7306	23.2321	Seinäjoki, Södra Österbotten	FI
+Pohjoispää	o	62.8911	29.0395	Joensuu, Norra Karelen	FI
+Pohjoisranta	o	65.5864	25.1754	Oulunkaari, Norra Österbotten	FI
+Pohjola	o	60.9638	28.5927	Lappeenranta, Södra Karelen	FI
+Pohjola	o	61.5116	25.9939	Lahti, Päijänne-Tavastland	FI
+Pohjola	o	62.1231	25.8771	Jyväskylä, Mellersta Finland	FI
+Pohjola	o	63.2721	22.6669	Seinäjoki, Södra Österbotten	FI
+Pohjola	o	64.6372	25.1496	Raahe, Norra Österbotten	FI
+Pohjola	o	64.6833	27.8000	Kehys-Kainuu, Kajanaland	FI
+Pohjolanmäki	o	63.1579	27.6036	Kuopio, Landskapet Norra Savolax	FI
+Pohjolanvaara	o	65.7523	29.1844	Koillismaa, Norra Österbotten	FI
+Pohjonen	o	60.9867	27.9697	Lappeenranta, Södra Karelen	FI
+Pohjoslahti	o	64.1667	28.7500	Kajaani, Kajanaland	FI
+Pohjukansalo	o	62.4883	27.6979	Varkaus, Landskapet Norra Savolax	FI
+Pohjukka	o	61.8756	29.2444	Savonlinna, Södra Savolax	FI
+Pohjukka	o	61.9718	30.0382	Keski-Karjala, Norra Karelen	FI
+Pohjukka	o	62.3601	29.7620	Keski-Karjala, Norra Karelen	FI
+Pohoskangas	o	62.1246	27.2047	Mikkeli, Södra Savolax	FI
+Pohoskylä	o	62.0503	27.0621	Mikkeli, Södra Savolax	FI
+Pohoskylä	o	62.0876	27.5155	Pieksämäki, Södra Savolax	FI
+Pohoskylä	o	62.2023	27.3589	Pieksämäki, Södra Savolax	FI
+Pohtio	o	62.0494	23.9320	Ylä-Pirkanmaa, Birkaland	FI
+Pohjaslahti	v	65.6944	23.9706	Nedertorneå, Haparanda kommun	SE

@@ -1,0 +1,151 @@
++
+Nedre Gärdsjö	T	60.9356	15.2259	Rättviks kommun	SE
+Nedroma	T	35.0136	-1.7480	Tlemcen	DZ	27742
+Nedre Malm	T	60.2482	25.0133	Nyland	FI	5678	Ala-Malmi
+Nedryhailiv	T	50.8359	33.8785	Sumy oblast	UA	5323
+Nedrow	T	42.9751	-76.1413	New York	US	2244
+Nedra	T	50.3611	31.5125	Kyiv Oblast	UA	1317
+Nédrou	T	6.5408	-7.5969	Montagnes	CI	1057
+Nedra Abborrtjärnen	s	61.1289	16.6086	Hanebo, Bollnäs kommun	SE
+Nedra Altsjön	s	61.2376	15.4110	Ore, Rättviks kommun	SE
+Nedra Bjurgölen	s	57.9400	16.0363	Odensvi, Västerviks kommun	SE
+Nedra Björnåflarken	s	61.8232	14.7079	Hamra, Ljusdals kommun	SE
+Nedra Enskogssjön	s	61.9667	15.4833	Gävleborg	SE
+Nedra Flärksjön	s	61.7262	14.5702	Hamra, Ljusdals kommun	SE
+Nedra Gertsbäcken	a	65.7628	17.2326	Sorsele kommun	SE
+Nedra Gryssjön	s	61.7806	14.5353	Hamra, Ljusdals kommun	SE
+Nedra Gryten	s	58.8826	15.3569	Bo, Hallsbergs kommun	SE
+Nedra Grössjön	s	61.7833	14.5333	Gävleborg	SE
+Nedra Gäddtjärnen	s	61.0774	16.5688	Skog, Ockelbo kommun	SE
+Nedra Gäddtjärnen	s	61.3514	15.3253	Ore, Rättviks kommun	SE
+Nedra Gässmyrtjärnen	s	61.7906	14.9977	Los, Ljusdals kommun	SE
+Nedra Herten	s	61.2750	16.4185	Bollnäs kommun	SE
+Nedra Hillen	s	60.1382	15.2706	Norrbärke, Smedjebackens kommun	SE
+Nedra Holmtjärnen	s	61.3214	15.3057	Ore, Rättviks kommun	SE
+Nedra Häggviken	s	61.7855	17.3460	Rogsta, Hudiksvalls kommun	SE
+Nedra Kimfjärden	s	61.8114	17.3462	Rogsta, Hudiksvalls kommun	SE
+Nedra Kivnemstjärnen	s	61.5808	14.9872	Hamra, Ljusdals kommun	SE
+Nedra Kotjärnen	s	61.5499	16.6360	Enånger, Hudiksvalls kommun	SE
+Nedra Kyrktjärnen	s	61.1322	16.8079	Skog, Söderhamns kommun	SE
+Nedra Kölsjön	s	61.7228	14.6615	Hamra, Ljusdals kommun	SE
+Nedra Lampen	s	61.8328	15.1588	Los, Ljusdals kommun	SE
+Nedra Lången	s	61.5949	15.4122	Ovanåker, Ovanåkers kommun	SE
+Nedra Långtjärnen	s	60.0259	15.3426	Norrbärke, Smedjebackens kommun	SE
+Nedra Malingsbosjön	s	59.9493	15.4598	Malingsbo, Smedjebackens kommun	SE
+Nedra Mansjötjärnen	s	61.5834	15.3305	Los, Ljusdals kommun	SE
+Nedra Maren	s	59.4536	18.9027	Möja, Värmdö kommun	SE
+Nedra Mångsjön	s	61.8167	15.3000	Gävleborg	SE
+Nedra Mörttjärnen	s	61.0855	16.5871	Skog, Ockelbo kommun	SE
+Nedra Norr-Entjärnen	s	62.2671	15.5523	Ramsjö, Ljusdals kommun	SE
+Nedra Näckungen	s	57.8485	15.1094	Västra Ryd, Ydre kommun	SE
+Nedra Näckungen	s	57.8493	15.1382	Sund, Ydre kommun	SE
+Nedra Nävertjärnen	s	61.5774	15.3912	Los, Ljusdals kommun	SE
+Nedra Risbergstjärnen	s	61.2577	15.4243	Ore, Rättviks kommun	SE
+Nedra Rottensjön	s	61.7333	13.6500	Jämtland	SE
+Nedra Sandtjärnen	s	59.8485	15.3615	Ramsberg, Lindesbergs kommun	SE
+Nedra Sandåstjärnarna	s	61.3579	15.1962	Ore, Rättviks kommun	SE
+Nedra Skavnästjärnen	s	61.4169	17.1089	Enånger, Hudiksvalls kommun	SE
+Nedra Smitturn	s	60.2599	15.2897	Norrbärke, Smedjebackens kommun	SE
+Nedra Stugusjön	s	61.9000	15.5333	Gävleborg	SE
+Nedra Trollbergstjärnen	s	61.6690	15.5409	Färila, Ljusdals kommun	SE
+Nedra Tvåtjärnen	s	61.3922	15.6296	Ovanåker, Ovanåkers kommun	SE
+Nedra Unnan	s	58.8834	17.3755	Lästringe, Nyköpings kommun	SE
+Nedra gylet	s	56.2834	14.4749	Jämshög, Olofströms kommun	SE
+Nedra sjön	s	59.8447	14.9556	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nedra tjärnen	s	61.3230	16.5326	Bollnäs kommun	SE
+Nedra tjärnen	s	61.7490	15.0223	Los, Ljusdals kommun	SE
+Nedra Ärtasen	s	61.4324	15.5579	Ovanåker, Ovanåkers kommun	SE
+Nedre Abborretjärnet	s	59.0784	11.9815	Nössemark, Dals-Ed kommun	SE
+Nedre Abborrtjärnen	s	59.4740	11.9128	Holmedal, Årjängs kommun	SE
+Nedre Abborrtjärnen	s	60.3448	15.2149	Stora Tuna, Borlänge kommun	SE
+Nedre Abborrtjärnen	s	62.0416	15.1272	Ytterhogdal, Härjedalens kommun	SE
+Nedre Abborrtjärnen	s	62.6359	15.8567	Borgsjö, Ånge kommun	SE
+Nedre Abborrtjärnen	s	65.4612	19.3929	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Abmoselet	a	65.9405	19.3933	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Abmoselet	s	65.9420	19.3886	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Acktjärnen	s	60.6594	16.4682	Ovansjö, Sandvikens kommun	SE
+Nedre Agnsjön	s	56.3060	14.9700	Åryd, Karlshamns kommun	SE
+Nedre Arvtjärnen	s	61.0077	15.3580	Rättvik, Rättviks kommun	SE
+Nedre Arvträsket	s	64.5645	19.0223	Lycksele kommun	SE
+Nedre Asplundstjärnen	s	65.9954	20.2824	Jokkmokk, Jokkmokks kommun	SE
+Nedre Avan	s	60.7728	15.5998	Stora Kopparberg, Falu kommun	SE
+Nedre Avan	s	65.8423	21.7028	Överluleå, Bodens kommun	SE
+Nedre Backmyrtjärnen	s	65.2692	20.7910	Piteå kommun	SE
+Nedre Badasjön	s	60.1566	13.1113	Fryksände, Torsby kommun	SE
+Nedre Bandskårbäcken	a	61.4357	12.8174	Särna, Älvdalens kommun	SE
+Nedre Basturetjärnen	s	58.8864	11.8074	Töftedal, Dals-Ed kommun	SE
+Nedre Bastuselet	s	65.4380	18.5908	Malå kommun	SE
+Nedre Bastutjärnen	s	63.6775	17.4830	Anundsjö, Örnsköldsviks kommun	SE
+Nedre Bastutjärnen	s	66.0939	22.0188	Råneå, Bodens kommun	SE
+Nedre Beivur	s	65.8004	18.7711	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Belstjärnen	s	64.9810	20.2083	Jörn, Skellefteå kommun	SE
+Nedre Bitartjärnen	s	63.4192	16.1511	Ramsele, Sollefteå kommun	SE
+Nedre Bjurtjärnen	s	62.5286	17.0597	Indal, Sundsvalls kommun	SE
+Nedre Bjärlången	s	56.2888	13.7268	Norra Åkarp, Hässleholms kommun	SE
+Nedre Björkselsforsen	a	65.6984	19.9909	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Björnbergstjärnen	s	64.7215	13.8389	Frostviken, Strömsunds kommun	SE
+Nedre Blaikbäcken	a	65.2847	17.3635	Sorsele kommun	SE
+Nedre Bleriken	s	65.0780	16.1502	Vilhelmina kommun	SE
+Nedre Bleriken	s	65.1688	15.4346	Vilhelmina kommun	SE
+Nedre Bletiken	s	65.1423	15.9643	Vilhelmina kommun	SE
+Nedre Bletiken	s	65.3069	16.0693	Vilhelmina kommun	SE
+Nedre Blomsjön	s	59.3007	11.9753	Blomskog, Årjängs kommun	SE
+Nedre Blåtjärnen	s	57.3276	12.6419	Kungsäter, Varbergs kommun	SE
+Nedre Bodsjön	s	62.7208	15.8704	Bräcke kommun	SE
+Nedre Bodtjärnen	s	64.3704	14.2074	Hotagen, Krokoms kommun	SE
+Nedre Bodträsket	s	65.5271	21.1540	Norrfjärden, Piteå kommun	SE
+Nedre Boksjön	s	65.5943	16.0171	Tärna, Storumans kommun	SE
+Nedre Bolsjön	s	58.8078	11.4169	Lur, Tanums kommun	SE
+Nedre Bosjön	s	59.4992	15.3128	Frövi, Lindesbergs kommun	SE
+Nedre Boten	s	60.2124	14.9450	Grangärde, Ludvika kommun	SE
+Nedre Brattmyrtjärnen	s	62.2839	15.6465	Ramsjö, Ljusdals kommun	SE
+Nedre Brattmyrtjärnen	s	65.3115	18.0040	Sorsele kommun	SE
+Nedre Brocken	s	60.2771	13.0490	Vitsand, Torsby kommun	SE
+Nedre Bruddtjärnarna	s	63.0952	13.0388	Undersåker, Åre kommun	SE
+Nedre Bränntjärnen	s	62.6905	17.5289	Stigsjö, Härnösands kommun	SE
+Nedre Bursjön	s	61.5560	15.7104	Alfta, Ovanåkers kommun	SE
+Nedre Butjärnen	s	62.3213	14.9843	Haverö, Ånge kommun	SE
+Nedre Byskeselet	a	65.3234	20.0289	Jörn, Skellefteå kommun	SE
+Nedre Bytingsjön	s	65.0557	16.2081	Vilhelmina kommun	SE
+Nedre Bäcknästjärnen	s	61.8691	14.5733	Sveg, Härjedalens kommun	SE
+Nedre Båtviksmyrtjärnen	s	65.1505	21.2684	Byske, Skellefteå kommun	SE
+Nedre Daddsjön	s	62.7361	12.5756	Tännäs, Härjedalens kommun	SE
+Nedre Daimasjön	s	64.7620	14.8129	Frostviken, Strömsunds kommun	SE
+Nedre Dajmasjön	s	64.7667	14.8500	Jämtland	SE
+Nedre Daletjärnen	s	58.6854	11.6844	Krokstad, Munkedals kommun	SE
+Nedre Dalstjärnen	s	62.9499	18.2255	Nordingrå, Kramfors kommun	SE
+Nedre Daltjärnen	s	65.6105	20.2699	Älvsby, Älvsbyns kommun	SE
+Nedre Dammen	s	59.1705	18.3273	Tyresö kommun	SE
+Nedre Dammen	s	60.4334	16.6444	Torsåker, Hofors kommun	SE
+Nedre Dammsjön	s	59.5856	14.8073	Nora kommun	SE
+Nedre Dammsjön	s	59.5954	14.8963	Nora kommun	SE
+Nedre Dammsjön	s	60.1212	15.7809	Norberg, Norbergs kommun	SE
+Nedre Dammtjärnen	s	59.7246	12.7786	Mangskog, Arvika kommun	SE
+Nedre Dammtjärnet	s	59.9556	12.6203	Gunnarskog, Arvika kommun	SE
+Nedre Daningsjöarna	s	65.3833	14.5500	Västerbotten	SE
+Nedre Dartselet	s	65.5476	20.0488	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Djupskålen	s	59.5081	15.7753	Medåker, Arboga kommun	SE
+Nedre Djuptjärnen	s	65.6774	21.4995	Nederluleå, Luleå kommun	SE
+Nedre Dovasjön	s	56.8477	13.3026	Femsjö, Hylte kommun	SE
+Nedre Draketjärnen	s	58.6002	12.1798	Sundals-Ryr, Vänersborgs kommun	SE
+Nedre Döveltjärnen	s	65.4683	21.0859	Piteå kommun	SE
+Nedre Ekelidtjärnen	s	58.6477	12.1237	Högsäter, Färgelanda kommun	SE
+Nedre Eksjön	s	58.0228	15.5931	Kisa, Kinda kommun	SE
+Nedre Emmaren	s	57.9941	15.9254	Oppeby, Kinda kommun	SE
+Nedre Ensjön	s	59.6556	15.6810	Västra Skedvi, Köpings kommun	SE
+Nedre Enskogssjön	s	61.9708	15.4961	Färila, Ljusdals kommun	SE
+Nedre Esnarutjärnen	s	65.5792	21.4077	Norrfjärden, Piteå kommun	SE
+Nedre Fagerbäcken	a	61.9849	15.1169	Färila, Ljusdals kommun	SE
+Nedre Fallet	a	65.0055	21.0190	Byske, Skellefteå kommun	SE
+Nedre Fisklössjön	s	63.8337	13.6864	Offerdal, Krokoms kommun	SE
+Nedre Fiskonsjön	s	64.9794	15.0990	Vilhelmina kommun	SE
+Nedre Fiskoträsk	s	65.7833	16.8167	Västerbotten	SE
+Nedre Fiskoträsket	s	65.7858	16.8225	Sorsele kommun	SE
+Nedre Fisktjärnen	s	62.6847	14.8413	Hackås, Bergs kommun	SE
+Nedre Fjätfallet	a	61.6674	13.2499	Särna, Älvdalens kommun	SE
+Nedre Flattsjön	s	56.8152	14.2812	Ryssby, Ljungby kommun	SE
+Nedre Flinkflotjärnen	s	63.0826	15.0018	Brunflo, Östersunds kommun	SE
+Nedre Flogen	s	60.0594	15.2223	Norrbärke, Smedjebackens kommun	SE
+Nedre Flyn	s	64.3633	14.7635	Frostviken, Strömsunds kommun	SE
+Nedre Flyten	s	59.4332	12.7209	Stavnäs, Arvika kommun	SE
+Nedre Flytjärnen	s	59.8109	12.8353	Mangskog, Arvika kommun	SE

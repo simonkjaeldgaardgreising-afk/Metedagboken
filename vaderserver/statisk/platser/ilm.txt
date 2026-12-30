@@ -1,0 +1,62 @@
+Ilmenau	T	50.6832	10.9186	Thuringia	DE	38834
+Ilmola	T	62.7333	22.5667	Södra Österbotten	FI	12473	Ilmajoki
+Ilminster	T	50.9268	-2.9101	England	GB	5808
+Ilmmünster	T	48.4833	11.5000	Bayern	DE	2204
+Ilmington	T	52.0892	-1.6914	England	GB	712
+Ilmatsalu	T	58.3864	26.5467	Tartu län	EE	512
+Ilmyrån	a	62.7428	17.5677	Stigsjö, Härnösands kommun	SE
+Ilm	a	48.8283	11.7603	Bayern	DE
+Ilm	a	51.1046	11.6681		DE
+Ilmajoki	a	61.1539	25.4374	Lahti, Päijänne-Tavastland	FI
+Ilmajärvi	s	61.3926	26.2362	Päijänne-Tavastland	FI
+Ilmajärvi	s	61.4352	28.8821	Södra Karelen	FI
+Ilmakkalampi	s	62.4072	26.7972	Pieksämäki, Södra Savolax	FI
+Ilmakkihaara	a	67.7440	26.6308	Lappland	FI
+Ilmakkijärvi	s	67.7026	26.7355	Lappland	FI
+Ilmakkioja	a	67.6979	26.7375	Pohjois-Lappi, Lappland	FI
+Ilmalammit	s	62.1110	27.2785	Pieksämäki, Södra Savolax	FI
+Ilmalampi	s	61.4500	27.1716	Mikkeli, Södra Savolax	FI
+Ilmalampi	s	63.0560	24.9541	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilmandu Jõgi	a	59.0228	26.1914	Lääne-Viru län	EE
+Ilmanlammit	s	67.7427	25.4415	Tunturi-Lappi, Lappland	FI
+Ilmanlampi	s	65.4566	29.6434	Kehys-Kainuu, Kajanaland	FI
+Ilmanpuro	a	63.7945	26.1746	Nivala-Haapajärvi, Norra Österbotten	FI
+Ilmapuro	a	63.4742	27.6672	Ylä-Savo, Landskapet Norra Savolax	FI
+Ilmapyyry	s	61.7885	24.9630	Jämsä, Mellersta Finland	FI
+Ilmaraisenoja	a	67.1171	24.1487	Tunturi-Lappi, Lappland	FI
+Ilmarinjärvi	s	61.5429	23.6541	Egentliga Finland	FI
+Ilmatonlampi	s	62.0904	26.9060	Mikkeli, Södra Savolax	FI
+Ilmatsalu Jõgi	a	58.4111	26.5083	Tartu län	EE
+Ilme	a	51.8150	9.9246	Niedersachsen	DE
+Ilmenau	a	53.3954	10.1736	Niedersachsen	DE
+Ilmenaukanal	a	53.3665	10.2738	Niedersachsen	DE
+Ilmetynjoki	a	60.7576	23.9474	Egentliga Tavastland	FI
+Ilmiinoja	a	61.1985	22.1880	Satakunta	FI
+Ilmijärvi	s	61.1920	22.2724	Satakunta	FI
+Ilmoilanselkä	s	61.2167	24.4167	Egentliga Tavastland	FI
+Ilmoisoja	a	60.4798	25.7200	Porvoo, Nyland	FI
+Ilmoituksenoja	a	61.2244	21.9933	Rauma, Satakunta	FI
+Ilmojärvi	s	63.0047	25.8590	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilmojärvi	s	63.1357	25.9456	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilmolampi	s	62.7186	30.5980	Joensuu, Norra Karelen	FI
+Ilmolanoja	a	64.5014	26.0967	Haapavesi-Siikalatva, Norra Österbotten	FI
+Ilmonhauta	a	60.8698	21.4785	Vakka-Suomi, Egentliga Finland	FI
+Ilmotunoja	a	60.9474	25.3386	Lahti, Päijänne-Tavastland	FI
+Ilmusjärvi	s	60.8555	24.6718	Hämeenlinna, Egentliga Tavastland	FI
+Ilmuslampi	s	61.3225	27.4649	Mikkeli, Södra Savolax	FI
+Ilmårsberg	o	60.2248	17.4474	Tierp, Tierps kommun	SE
+Ilmajärvi	o	61.4278	28.9052	Imatra, Södra Karelen	FI
+Ilmakka	o	60.8707	25.7626	Lahti, Päijänne-Tavastland	FI
+Ilmarinen	o	60.4153	25.0790	Helsinki sub-region, Nyland	FI
+Ilmarinen	o	60.4833	22.3333	Turku, Egentliga Finland	FI
+Ilmarinen	o	60.5027	22.3788	Turku, Egentliga Finland	FI
+Ilmarinen	o	60.8530	22.9461	Loimaa, Egentliga Finland	FI
+Ilmiö	o	61.0769	22.9621	Lounais-Pirkanmaa, Birkaland	FI
+Ilmoila	o	61.2214	24.3791	Hämeenlinna, Egentliga Tavastland	FI
+Ilmoissilta	o	60.4813	25.6923	Porvoo, Nyland	FI
+Ilmojärvi	o	63.1482	25.9615	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilmola	o	63.0575	28.5156	Koillis-Savo, Landskapet Norra Savolax	FI
+Ilmola	o	65.8669	24.6238	Kemi-Tornio, Lappland	FI
+Ilmolahti	o	62.9848	25.8575	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilmoniemi	o	62.1367	25.8422	Jyväskylä, Mellersta Finland	FI
+Ilmopohja	o	62.1362	25.8680	Jyväskylä, Mellersta Finland	FI

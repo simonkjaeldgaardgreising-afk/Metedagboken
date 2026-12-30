@@ -1,0 +1,80 @@
+Bareilly	T	28.3668	79.4317	Uttar Pradesh	IN	745435
+Barendrecht	T	51.8567	4.5347	Sydholland	NL	38672
+Bareli	T	23.0044	78.2301	Madhya Pradesh	IN	34663
+Bareja	T	22.8486	72.5914	Gujarat	IN	19690
+Bareta	T	29.8635	75.6964	Punjab	IN	17432
+Bareggio	T	45.4793	8.9979	Lombardiet	IT	16546
+Barentu	T	15.1058	37.5907	Gash-Barkaregionen	ER	15891
+Barentin	T	49.5453	0.9552	Normandie	FR	13441
+Bāre	T	12.4460	75.0420	Kerala	IN	12804
+Barela	T	23.0968	80.0508	Madhya Pradesh	IN	12620
+Bärenstein	T	50.4999	13.0268	Sachsen	DE	2804
+Bareqet	T	32.0169	34.9438	Centrala distriktet	IL	2232
+Barendorf	T	53.2290	10.5216	Niedersachsen	DE	2173
+Bareyo	T	43.4669	-3.6008	Kantabrien	ES	1893
+Barehsar	T	36.7733	49.7555	Gilan	IR	1612
+Barenton	T	48.6003	-0.8326	Normandie	FR	1426
+Bäretswil	T	47.3371	8.8565	Zürich	CH	1313
+Barenburg	T	52.6198	8.7991	Niedersachsen	DE	1277
+Barellan Point	T	-27.5720	152.8438	Queensland	AU	1118
+Bärenstein	T	50.8013	13.7977	Sachsen	DE	1064
+Barembach	T	48.4784	7.2294	Grand Est	FR	896
+Barengo	T	45.5760	8.5140	Piedmont	IT	760
+Baressa	T	39.7131	8.8746	Sardinien	IT	723
+Bärenbach	T	49.9500	7.3000	Rheinland-Pfalz	DE	546
+Barenton-Bugny	T	49.6333	3.6514	Hauts-de-France	FR	539
+Barellan	T	-34.2850	146.5722	New South Wales	AU	535
+Bärenbach	T	49.7500	7.4500	Rheinland-Pfalz	DE	476
+Bärenthal	T	48.0667	8.9333	Baden-Württemberg	DE	422
+Barete	T	42.4501	13.2806	Abruzzo	IT	386
+Baregbeg	T	-7.4011	108.6828	Jawa Barat	ID
+Barejulat	T	-8.6590	116.2519	West Nusa Tenggara	ID
+Baren	T	39.4938	76.7414	Xinjiang	CN
+Bareng	T	-8.1731	123.7744	East Nusa Tenggara	ID
+Barengkok	T	-7.7152	108.1762	Jawa Barat	ID
+Barengkok Hilir	T	-6.7663	105.9234	Banten	ID
+Bårekjávrre	s	66.4852	17.3215	Arjeplog, Arjeplogs kommun	SE
+Bårevattensbäcken	a	58.1857	12.0484	Hjärtum, Lilla Edets kommun	SE
+Lilla Bårevattnet	s	58.1830	12.0469	Hjärtum, Lilla Edets kommun	SE
+Stora Bårevattnet	s	58.1823	12.0433	Hjärtum, Lilla Edets kommun	SE
+Bare	a	44.7319	20.5837		RS
+Bärenbach	a	46.8833	15.9000	Steiermark	AT
+Bärenbach	a	47.4167	14.5500	Steiermark	AT
+Bärenbach	a	48.8000	9.5833	Baden-Württemberg	DE
+Bärenbach	a	49.8167	10.2833	Bayern	DE
+Bärenbach	a	50.6667	13.3500	Sachsen	DE
+Bärenbach	a	51.1723	8.9552	Hessen	DE
+Bärenbach	a	51.6494	10.6428	Niedersachsen	DE
+Bärenbrucher Teich	s	51.7833	10.3667	Niedersachsen	DE
+Bärenfallgraben	a	52.6331	9.2319	Niedersachsen	DE
+Bärengraben	a	47.5667	14.3500	Steiermark	AT
+Bärenloch	a	48.1099	16.1484	Niederösterreich	AT
+Bärensee	s	48.7611	9.0895	Baden-Württemberg	DE
+Bärentaler Bach	a	46.4708	14.1581	Kärnten	AT
+Bärentaler Seen	s	46.8649	11.8740	Sydtyrolen	IT
+Bärenteiche	s	50.7167	11.0167	Thuringia	DE
+Båretjønn	s	59.4689	7.8152	Tokke, Telemark fylke	NO
+Bare	o	55.5671	13.6861	Sövde, Sjöbo kommun	SE
+Bare	o	57.3546	18.5328	Etelhem, Gotland kommun	SE
+Baremossö	o	58.0240	13.9375	Utvängstorp, Mullsjö kommun	SE
+Barevadet	o	58.9785	11.4025	Skee, Strömstads kommun	SE
+Barevadsmölla	o	55.4460	13.9371	Stora Köpinge, Ystads kommun	SE
+Bäreberg	o	58.2073	12.6774	Bäreberg, Essunga kommun	SE
+Bäreberg	o	58.2073	12.7219	Bäreberg, Essunga kommun	SE
+Bäred	o	59.6677	14.0132	Brattfors, Filipstads kommun	SE
+Bäredsåsen	o	59.6697	14.0095	Brattfors, Filipstads kommun	SE
+Bäretofta	o	55.6495	13.9561	Lövestad, Sjöbo kommun	SE
+Bäretofta Nygård	o	55.6424	13.9751	Lövestad, Sjöbo kommun	SE
+Bäretoftalund	o	55.6435	13.9593	Lövestad, Sjöbo kommun	SE
+Bårebo	o	57.3084	13.7632	Gnosjö kommun	SE
+Båregården	o	57.8458	11.7111	Torsby, Kungälvs kommun	SE
+Bårekulla	o	57.6876	12.1888	Landvetter, Härryda kommun	SE
+Båren	o	59.7630	14.3330	Färnebo, Filipstads kommun	SE
+Båren	o	59.8923	15.6399	Skinnskatteberg, Skinnskattebergs kommun	SE
+Båren	o	60.1544	15.2615	Norrbärke, Smedjebackens kommun	SE
+Båreskalla	o	57.2095	14.6205	Hultsjö, Sävsjö kommun	SE
+Båresta	o	58.9859	16.5741	Vadsbro, Flens kommun	SE
+Båresta	o	59.0842	16.3372	Floda, Katrineholms kommun	SE
+Bårestanäs	o	58.9916	16.5760	Vadsbro, Flens kommun	SE
+Bårestorp	o	57.4883	14.1962	Byarum, Vaggeryds kommun	SE
+Barekstadlandet	o	61.6667	4.8833	Kinn, Vestland fylke	NO

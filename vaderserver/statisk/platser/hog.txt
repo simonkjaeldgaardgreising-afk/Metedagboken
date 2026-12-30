@@ -1,0 +1,173 @@
++
+Hog	o	58.0669	11.9600	Ucklum, Stenungsunds kommun	SE
+Hog	o	58.2509	11.8724	Resteröd, Uddevalla kommun	SE
+Hög	o	55.7680	13.0557	Hög, Kävlinge kommun	SE
+Hög	o	56.8439	12.6369	Eftra, Falkenbergs kommun	SE
+Hög	o	57.4146	12.3005	Förlanda, Kungsbacka kommun	SE
+Hög	o	57.5428	15.3673	Kråkshult, Eksjö kommun	SE
+Hög	o	57.8401	11.9648	Rödbo, Göteborgs kommun	SE
+Hög	o	57.9333	12.0690	Romelanda, Ale kommun	SE
+Hög	o	58.0427	13.5536	Norra Åsarp, Falköpings kommun	SE
+Hög	o	58.5744	13.0897	Strö, Lidköpings kommun	SE
+Hög	o	59.1333	12.9833	Säffle kommun	SE
+Hög	o	59.5547	12.0333	Karlanda, Årjängs kommun	SE
+Hög	o	59.9495	13.6684	Norra Råda, Hagfors kommun	SE
+Hög	o	61.7669	17.0418	Hög, Hudiksvalls kommun	SE
+Lilla Hög	o	57.3693	12.7111	Torestorp, Marks kommun	SE
+Lilla Hög	o	59.8497	12.3539	Eda kommun	SE
+Norra Hog	o	58.1308	11.9035	Ödsmål, Stenungsunds kommun	SE
+Norra Hög	o	59.1355	12.9832	Huggenäs, Säffle kommun	SE
+Stora Hög	o	59.8411	12.3580	Eda kommun	SE
+Södra Hög	o	59.1361	13.0007	Huggenäs, Säffle kommun	SE
+Södra Hög	o	59.5543	12.7441	Högerud, Arvika kommun	SE
+Östra Hög	o	55.7879	13.0637	Hög, Kävlinge kommun	SE
+Höganäs	T	56.1963	12.5894	Höganäs kommun	SE	14778
+Stora Höga	T	58.0197	11.8360	Stenungsunds kommun	SE	2846
+Högsby	T	57.1707	16.0280	Högsby kommun	SE	1923
+Högsjö	T	59.0307	15.6674	Vingåkers kommun	SE	691
+Hogstad	T	58.3327	15.0252	Mjölby kommun	SE
+Hogstorp	T	58.3990	11.7600	Uddevalla kommun	SE
+Högsbo	T	57.6539	11.9423	Göteborgs kommun	SE
+Högsäter	T	58.6463	12.0493	Färgelanda kommun	SE
+Hoge Vucht	T	51.6079	4.7915	Noord-Brabant	NL	16000
+Högfors	T	60.5342	24.2098	Nyland	FI	8391	Karkkila
+Hoge Mors	T	52.1562	4.4603	Sydholland	NL	5050
+Hoghiz	T	45.9833	25.3000	Brașov	RO	4876
+Hogansville	T	33.1732	-84.9149	Georgia	US	3110
+Hőgyész	T	46.4970	18.4184	Tolna	HU	3029
+Hoghilag	T	46.2333	24.6167	Sibiu	RO	2110
+Hognoul	T	50.6818	5.4539	Vallonien	BE	1298
+Hogsback	T	-32.5953	26.9402	Östra Kapprovinsen	ZA	1232
+Hog Harbour	T	-15.1333	167.1000	Sanma	VU	1000
+Hogsthorpe	T	53.2259	0.2987	England	GB	908
+Hoge Enk	T	52.4300	5.8417	Gelderland	NL	895
+H̱ogla	T	32.3878	34.9277	Centrala distriktet	IL	865
+Hogne	T	50.2492	5.2804	Vallonien	BE	756
+La Hoguette	T	48.8762	-0.1625	Normandie	FR	605
+Les Hogues	T	49.4257	1.3969	Normandie	FR	592
+Hoghton	T	53.7349	-2.5880	England	GB	524
+Högel	T	54.6500	9.0667	Schleswig-Holstein	DE	462
+Högsdorf	T	54.2518	10.6159	Schleswig-Holstein	DE	458
+Högersdorf	T	53.9210	10.2822	Schleswig-Holstein	DE	403
+Hogabäcken	a	56.1424	13.6440	Finja, Hässleholms kommun	SE
+Hogaretjärnet	s	58.8752	11.2804	Skee, Strömstads kommun	SE
+Hogarälven	a	58.8036	11.2508	Lur, Tanums kommun	SE
+Hogdalsbäcken	a	61.5866	16.6830	Nianfors, Hudiksvalls kommun	SE
+Hoghemsälven	a	58.6960	11.3431	Tanum, Tanums kommun	SE
+Hognerudsälven	a	59.1575	12.4525	Svanskog, Säffle kommun	SE
+Hogsjön	s	58.3935	11.9820	Lane-Ryr, Uddevalla kommun	SE
+Hogårdstjärnen	s	60.9914	17.1980	Hamrånge, Gävle kommun	SE
+Höga forsen	a	59.4126	14.9378	Viker, Nora kommun	SE
+Högafjällsbäcken	a	58.5968	13.6848	Lugnås, Mariestads kommun	SE
+Högaforsån	a	57.5129	14.0669	Byarum, Vaggeryds kommun	SE
+Högakullabäcken	a	57.5998	14.8592	Höreda, Eksjö kommun	SE
+Högakullasjön	s	57.6037	14.8591	Höreda, Eksjö kommun	SE
+Högakullesjön	s	57.1954	13.4030	Villstad, Gislaveds kommun	SE
+Högakullesjön	s	57.6036	14.8586	Eksjö kommun	SE
+Högalidbäcken	a	58.9736	11.8092	Dals-Ed kommun	SE
+Höganäsbäcken	a	62.3537	15.6547	Borgsjö, Ånge kommun	SE
+Höganästjärnen	s	61.6857	15.0185	Hamra, Ljusdals kommun	SE
+Högaråsasjön	s	57.6339	13.1333	Hillared, Svenljunga kommun	SE
+Högasjön	s	56.8448	12.6337	Eftra, Falkenbergs kommun	SE
+Högbackasjön	s	61.0083	16.9464	Hamrånge, Gävle kommun	SE
+Högbackbäcken	a	63.2847	15.6630	Stugun, Ragunda kommun	SE
+Högbacksjön	s	61.0000	16.9667	Gävleborg	SE
+Högbackstjärnen	s	63.6347	18.0857	Anundsjö, Örnsköldsviks kommun	SE
+Högbackstjärnen	s	66.0157	21.9472	Råneå, Luleå kommun	SE
+Högbacktjärnen	s	64.7432	19.0685	Lycksele kommun	SE
+Högbacktjärnen	s	65.8961	18.0872	Arjeplog, Arjeplogs kommun	SE
+Högbergsbäcken	a	61.6234	16.1373	Järvsö, Ljusdals kommun	SE
+Högbergsmyrbäcken	a	63.2830	18.0229	Sidensjö, Örnsköldsviks kommun	SE
+Högbergstjärnarna	s	66.1897	22.0580	Råneå, Luleå kommun	SE
+Högbergstjärnen	s	60.6561	14.3812	Järna, Vansbro kommun	SE
+Högbergstjärnen	s	61.6278	16.1373	Järvsö, Ljusdals kommun	SE
+Högbergstjärnen	s	63.7280	17.7758	Anundsjö, Örnsköldsviks kommun	SE
+Högbergstjärnen	s	64.7430	17.6936	Lycksele kommun	SE
+Högbergstjärnen	s	65.9126	20.1226	Arvidsjaur, Arvidsjaurs kommun	SE
+Högbergsån	a	60.3921	15.2226	Stora Tuna, Borlänge kommun	SE
+Högbobäcken	a	62.8216	14.0369	Myssjö, Bergs kommun	SE
+Högborstjärnen	s	59.6488	14.5699	Grythyttan, Hällefors kommun	SE
+Högbotjärnen	s	62.8197	14.0526	Myssjö, Bergs kommun	SE
+Högboån	a	60.6716	16.8314	Sandviken, Sandvikens kommun	SE
+Högbrattjärnen	s	63.6294	18.8847	Gideå, Örnsköldsviks kommun	SE
+Högbrobäcken	a	58.7082	16.6371	Kila, Nyköpings kommun	SE
+Högbrobäcken	a	58.7409	15.2600	Godegård, Motala kommun	SE
+Högbrobäcken	a	59.8945	13.3154	Sunne kommun	SE
+Högbrobäcken	a	60.1740	16.0797	Grytnäs, Avesta kommun	SE
+Högbrobäcken	a	61.0302	12.5452	Norra Finnskoga, Torsby kommun	SE
+Högbrotjärnen	s	60.3071	15.3559	Silvberg, Säters kommun	SE
+Högbrotjärnen	s	62.1420	14.9462	Ytterhogdal, Härjedalens kommun	SE
+Högbräddtjärnen	s	64.6054	15.7823	Dorotea kommun	SE
+Högbrändtjärnarna	s	60.6811	13.4267	Malung, Malung-Sälens kommun	SE
+Högbrännristjärnen	s	63.6847	18.0494	Anundsjö, Örnsköldsviks kommun	SE
+Högbränntjärnen	s	62.3162	15.4849	Ramsjö, Ljusdals kommun	SE
+Högbränntjärnen	s	65.2439	19.8659	Jörn, Skellefteå kommun	SE
+Högbysjön	s	63.3287	18.8751	Arnäs, Örnsköldsviks kommun	SE
+Högbäcken	a	59.9644	13.3097	Sunne kommun	SE
+Högbäcken	a	62.1202	13.2875	Linsell, Härjedalens kommun	SE
+Högbäcken	a	63.1995	17.3057	Multrå, Sollefteå kommun	SE
+Högbäcken	a	63.3454	13.7877	Mattmar, Åre kommun	SE
+Högbäcken	a	63.3703	13.5825	Mörsil, Åre kommun	SE
+Högdalstjärnen	s	63.3088	12.9182	Undersåker, Åre kommun	SE
+Högdetjärnet	s	59.3343	12.5173	Långserud, Säffle kommun	SE
+Högebotjärnet	s	58.7577	12.2865	Dalskog, Melleruds kommun	SE
+Högebrogölen	s	57.7145	15.9855	Frödinge, Vimmerby kommun	SE
+Högebrosjön	s	57.3410	14.4606	Vrigstad, Sävsjö kommun	SE
+Högelid-Örletjärnen	s	59.0902	11.9885	Torrskog, Bengtsfors kommun	SE
+Högeliddyveln	s	59.0921	11.9839	Torrskog, Bengtsfors kommun	SE
+Högelundsdyveln	s	59.3699	12.0183	Blomskog, Årjängs kommun	SE
+Högemogöl	s	57.1989	15.2126	Åseda, Uppvidinge kommun	SE
+Högerudbäcken	a	59.5720	11.8407	Östervallskog, Årjängs kommun	SE
+Högerumsgölen	s	57.8778	15.7574	Horn, Kinda kommun	SE
+Högerumån	a	57.6867	15.7827	Södra Vi, Vimmerby kommun	SE
+Högesbäcken	a	58.0224	12.5420	Långared, Alingsås kommun	SE
+Högesjö	s	58.7099	12.2700	Ör, Melleruds kommun	SE
+Högeströmsbäcken	a	57.3488	13.8430	Åsenhöga, Gnosjö kommun	SE
+Högetjärnet	s	58.6700	11.9411	Rännelanda, Färgelanda kommun	SE
+Högetjärnet	s	58.8964	12.4234	Tisselskog, Bengtsfors kommun	SE
+Högetjärnet	s	58.9731	11.8728	Dals-Ed kommun	SE
+Högevatten	s	58.0420	11.9857	Ucklum, Stenungsunds kommun	SE
+Högeån	a	63.1201	14.2259	Marby, Åre kommun	SE
+Högfallsbäcken	a	60.3787	13.6736	Ekshärad, Hagfors kommun	SE
+Högfjällstjärnet	s	59.3556	12.5625	Långserud, Säffle kommun	SE
+Högfjärden	s	59.4756	19.4463	Blidö, Norrtälje kommun	SE
+Högfjärden	s	64.4153	21.3868	Lövånger, Skellefteå kommun	SE
+Högforsbäcken	a	59.8636	15.5998	Skinnskatteberg, Skinnskattebergs kommun	SE
+Högforsdammen	s	59.3956	14.5797	Karlskoga kommun	SE
+Högforsen	a	60.5331	12.7572	Södra Finnskoga, Torsby kommun	SE
+Högforsen	a	61.7490	14.9108	Hamra, Ljusdals kommun	SE
+Högforsen	a	61.8141	14.7029	Hamra, Ljusdals kommun	SE
+Högforsen	a	62.5982	16.5377	Torp, Ånge kommun	SE
+Högforsen	a	63.3698	14.8884	Häggenås, Östersunds kommun	SE
+Högforstjärn	s	59.9833	15.0000	Örebro	SE
+Högforstjärnen	s	59.9850	15.0069	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Högforstjärnen	s	62.9450	18.2692	Nordingrå, Kramfors kommun	SE
+Högforsälven	a	59.9967	15.0279	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Högforsån	a	63.1438	17.7641	Boteå, Sollefteå kommun	SE
+Högforsån	a	64.0831	20.7337	Bygdeå, Robertsfors kommun	SE
+Höggarnsfjärden	s	59.3666	18.3348	Boo, Nacka kommun	SE
+Höggarnsfjärden	s	59.3670	18.2962	Lidingö kommun	SE
+Höggeröd vatten	s	58.2798	11.7398	Torp, Orust kommun	SE
+Höghedbäcken	a	60.5292	13.8329	Malung, Malung-Sälens kommun	SE
+Höghedbäcken	a	65.2013	20.9825	Hortlax, Piteå kommun	SE
+Höghedforsen	a	65.1517	21.1499	Byske, Skellefteå kommun	SE
+Höghedtjärnen	s	60.7980	13.4266	Lima, Malung-Sälens kommun	SE
+Högholmasjön	s	56.3361	13.6060	Hässleholms kommun	SE
+Högholmstjärnen	s	61.8057	14.6433	Hamra, Ljusdals kommun	SE
+Högholmsundet	a	64.3852	21.0332	Lövånger, Skellefteå kommun	SE
+Högholstjärnen	s	60.7883	14.1182	Venjan, Mora kommun	SE
+Höghulta sjö	s	57.0373	12.9332	Drängsered, Hylte kommun	SE
+Höghultbäcken	a	59.9293	13.0816	Sunne kommun	SE
+Höghultmyrbäcken	a	64.7098	19.5375	Burträsk, Skellefteå kommun	SE
+Höghults-Långtjärnet	s	59.4203	12.3709	Sillerud, Årjängs kommun	SE
+Höghultsbäcken	a	58.4478	12.0464	Torp, Färgelanda kommun	SE
+Höghultssjön	s	57.9033	12.7601	Skogsbygden, Vårgårda kommun	SE
+Höghultssjön	s	58.5277	14.2997	Ransberg, Tibro kommun	SE
+Höghusetjärnet	s	58.6793	12.0733	Högsäter, Färgelanda kommun	SE
+Höghällan	a	63.3459	15.7005	Borgvattnet, Ragunda kommun	SE
+Högkamtjärnarna	s	65.1999	19.6631	Jörn, Skellefteå kommun	SE
+Högkilsbäcken	a	58.9382	12.0437	Håbol, Dals-Ed kommun	SE
+Högklintsgölen	s	58.5768	15.7005	Vånga, Norrköpings kommun	SE
+Högklyksfjärden	s	60.3663	18.5136	Gräsö, Östhammars kommun	SE
+Högkulletjärnet	s	59.6154	12.1013	Järnskog, Eda kommun	SE
+Högkvarnsgöl	s	57.5876	16.3551	Hjorted, Västerviks kommun	SE

@@ -1,0 +1,83 @@
+Heilbronn	T	49.1399	9.2205	Baden-Württemberg	DE	120733
+Heilbron	T	-27.2812	27.9709	Fristaten	ZA	32836
+Heiligenhaus	T	51.3266	6.9711	Nordrhein-Westfalen	DE	27700
+Heiloo	T	52.6025	4.6882	Nordholland	NL	24144
+Heiligensee	T	52.6145	13.2450	State of Berlin	DE	18099
+Heilbad Heiligenstadt	T	51.3782	10.1374	Thuringia	DE	17230
+Heilsbronn	T	49.3357	10.7874	Bayern	DE	9374
+Heiligenhafen	T	54.3704	10.9763	Schleswig-Holstein	DE	9308
+Heillecourt	T	48.6505	6.1951	Grand Est	FR	6327
+Heiligengrabe	T	53.1446	12.3625	Brandenburg	DE	4581
+Heiligenrode	T	51.3079	9.5756	Hessen	DE	4250
+Heiligenstadt	T	49.8630	11.1718	Bayern	DE	3690
+Heiligkreuzsteinach	T	49.4833	8.7950	Baden-Württemberg	DE	3164
+Heiligenberg	T	47.8209	9.3128	Baden-Württemberg	DE	2911
+Heiligenstedten	T	53.9326	9.4746	Schleswig-Holstein	DE	1724
+Heiligenkreuz am Waasen	T	46.9558	15.5881	Steiermark	AT	1537
+Heiligeneich	T	48.2996	15.8941	Niederösterreich	AT	1474
+Heiligenroth	T	50.4500	7.8667	Rheinland-Pfalz	DE	1435
+Heiligerlee	T	53.1567	7.0097	Groningen	NL	1365
+Heilangkou	T	39.6128	117.4017	Tianjin	CN	1357
+Heiligenblut	T	47.0398	12.8435	Kärnten	AT	1069
+Heiligenstein	T	48.4225	7.4498	Grand Est	FR	910
+Heiligenkreuz im Lafnitztal	T	46.9892	16.2608	Burgenland	AT	849
+Heiligenthal	T	51.6086	11.6333	Sachsen-Anhalt	DE	825
+Heiligenhagen	T	54.0094	11.9350	Mecklenburg-Vorpommern	DE	824
+Heiligenstedtenerkamp	T	53.8996	9.4681	Schleswig-Holstein	DE	752
+Heilwood	T	40.6209	-78.9150	Pennsylvania	US	711
+Heilig Landstichting	T	51.8192	5.8833	Gelderland	NL	695
+Heilberscheid	T	50.4167	7.8833	Rheinland-Pfalz	DE	687
+Heiligenschwendi	T	46.7511	7.6839	Bern	CH	674
+Heiligenmoschel	T	49.5500	7.7667	Rheinland-Pfalz	DE	666
+Heiligkreuz	T	47.2859	11.4934	Tyrolen	AT	640
+Heiligenberg	T	48.5383	7.3920	Grand Est	FR	607
+Heilles	T	49.3350	2.2659	Hauts-de-France	FR	604
+Heilshoop	T	53.8871	10.5367	Schleswig-Holstein	DE	598
+Heiligenkreuz	T	48.0556	16.1249	Niederösterreich	AT	567
+Heiligenbrunn	T	47.0271	16.4169	Burgenland	AT	221
+Heilenbach	T	50.0667	6.4667	Rheinland-Pfalz	DE	131
+Heilbach	T	50.0500	6.2833	Rheinland-Pfalz	DE	129
+Heilonggong	T	45.4311	127.8973	Heilongjiang	CN
+Heilongkou	T	34.0096	109.7306	Shaanxi	CN
+Heiluvavuomanjoki	a	68.1151	22.8202	Karesuando, Kiruna kommun	SE
+Heiluvavuomanjärvet	s	68.1020	22.7351	Karesuando, Kiruna kommun	SE
+Heilajoki	a	61.6835	27.1935	Mikkeli, Södra Savolax	FI
+Heilampi	s	61.6344	26.9534	Mikkeli, Södra Savolax	FI
+Heilandstjenn	s	58.9365	8.8266	Gjerstad, Agder fylke	NO
+Heilandsvannet	s	58.9331	8.8320	Gjerstad, Agder fylke	NO
+Heilanjärvi	s	61.7748	25.3181	Jämsä, Mellersta Finland	FI
+Heilbach	a	48.1903	10.1712	Bayern	DE
+Heilbach	a	49.0450	8.2619	Rheinland-Pfalz	DE
+Heildøla	a	58.6441	8.5512	Froland, Agder fylke	NO
+Heilenbecke	a	51.3000	7.3500	Nordrhein-Westfalen	DE
+Heilevangselva	a	61.4389	5.5685	Sunnfjord, Vestland fylke	NO
+Heilfjellktjørnan	s	63.5242	8.9756	Hitra, Trøndelag fylke	NO
+Heilige See	s	52.3815	12.4280	Brandenburg	DE
+Heiligenbach	a	48.3500	9.0333	Baden-Württemberg	DE
+Heiligenbach	a	49.8107	12.4143	Bayern	DE
+Heiligenbergerbeek	a	52.1525	5.3964	Utrecht	NL
+Heiligenheckengraben	a	49.8667	9.0667	Bayern	DE
+Heiligenloher Beeke	a	52.7716	8.4639	Niedersachsen	DE
+Heiligensee	s	52.6041	13.2150	State of Berlin	DE
+Heiligensee	s	54.2238	12.1741	Mecklenburg-Vorpommern	DE
+Heiliger See	s	52.4127	13.0724	Brandenburg	DE
+Heiliger See	s	53.0149	13.8714	Brandenburg	DE
+Heilikanlampi	s	62.7886	27.2124	Kuopio, Landskapet Norra Savolax	FI
+Heillbekken	a	61.6883	9.9945	Ringebu, Innlandet fylke	NO
+Heillbekken	a	61.8045	9.1507	Vågå, Innlandet fylke	NO
+Heillstuguvatnet	s	61.9822	7.5874	Skjåk, Innlandet fylke	NO
+Heillstuguåi	a	61.5902	8.4181	Lom, Innlandet fylke	NO
+Heilobekken	a	69.8760	28.3710	Nesseby, Finnmark fylke	NO
+Heiloop	a	51.1500	5.1333	Provincie Antwerpen, Flandern	BE
+Heilsau	a	53.8197	10.4725	Schleswig-Holstein	DE
+Heiluanjärvi	s	64.5348	27.7517	Kajanaland	FI
+Heilunjavri	s	70.4341	25.6023	Porsanger, Finnmark fylke	NO
+Heilunjåkka	a	70.4306	25.6104	Porsanger, Finnmark fylke	NO
+Heiluva	s	62.2929	24.5141	Keuruu, Mellersta Finland	FI
+Heiluva	s	62.4974	24.6716	Keuruu, Mellersta Finland	FI
+Heilågelva	a	67.9887	15.6151	Hamarøy, Nordland fylke	NO
+Loch Heilen	s	58.6000	-3.2833	Highland, Skottland	GB
+Heila	o	61.7803	25.3097	Jämsä, Mellersta Finland	FI
+Heilalansaari	o	64.6233	25.1208	Raahe, Norra Österbotten	FI
+Heilanmäki	o	61.7948	26.9707	Mikkeli, Södra Savolax	FI
+Heilevong	o	61.4333	5.5500	Askvoll, Vestland fylke	NO

@@ -1,0 +1,143 @@
+Buvrinnes	T	50.3887	4.2054	Vallonien	BE	1955
+Buvalla	a	60.8833	13.3833	Dalarna	SE
+Buvallen	a	60.9065	13.4519	Lima, Malung-Sälens kommun	SE
+Buvallssjön	s	61.9132	15.1335	Färila, Ljusdals kommun	SE
+Buvallstjärnen	s	66.2413	22.8287	Överkalix kommun	SE
+Buvattnet	s	58.2197	12.0660	Hjärtum, Lilla Edets kommun	SE
+Buvattnet	s	58.2508	12.0203	Forshälla, Uddevalla kommun	SE
+Buvattnet	s	58.3887	11.8399	Herrestad, Uddevalla kommun	SE
+Buvattnet	s	58.4038	11.8039	Skredsvik, Uddevalla kommun	SE
+Buvattnet	s	59.1751	12.6520	Mo, Åmåls kommun	SE
+Buvattnet	s	59.5230	12.3495	Glava, Arvika kommun	SE
+Buvattsälven	a	59.6862	12.2739	Köla, Eda kommun	SE
+Buvdiemåhkkie	s	65.7407	18.3994	Arjeplog, Arjeplogs kommun	SE
+Buviksbäcken	a	64.7275	18.0136	Lycksele kommun	SE
+Buvluojuhka	a	65.9377	15.5873	Sorsele kommun	SE
+Buvluojuhka	a	66.1567	15.6515	Sorsele kommun	SE
+Buvluojuhka	s	65.9348	15.5588	Sorsele kommun	SE
+Buvluojuhka	s	66.1535	15.6470	Sorsele kommun	SE
+Buvriebesjávrrie	s	65.5862	17.8296	Sorsele kommun	SE
+Buvriegaejsienjaevrie	s	64.0035	13.2021	Kall, Åre kommun	SE
+Buvriegaejsienjaevrie	s	64.0049	13.2639	Kall, Åre kommun	SE
+Buvriejaevrie	s	63.9618	13.7091	Offerdal, Krokoms kommun	SE
+Buvriejaevrie	s	63.9970	13.3352	Offerdal, Krokoms kommun	SE
+Buvriejaevrie	s	64.0221	13.3080	Kall, Åre kommun	SE
+Buvriejaevrie	s	64.2160	14.5069	Hotagen, Krokoms kommun	SE
+Buvriejaevrie	s	65.5819	15.7048	Tärna, Storumans kommun	SE
+Buvrieluemie	s	64.9002	14.8816	Dorotea kommun	SE
+Buvrienjaevrie	s	64.5703	14.5151	Frostviken, Strömsunds kommun	SE
+Buvrienjohke	a	65.2538	15.7729	Vilhelmina kommun	SE
+Buvrienjávrrie	s	65.6970	15.9619	Tärna, Storumans kommun	SE
+Buvrievaartatjeente	s	64.1597	14.5469	Hotagen, Krokoms kommun	SE
+Buvrriejávrrie	s	65.4997	16.7153	Sorsele kommun	SE
+Buvrriejávrrie	s	65.5055	16.7885	Sorsele kommun	SE
+Buvrriejávrrie	s	65.5639	17.8469	Sorsele kommun	SE
+Västra Buvattnet	s	59.4409	12.4480	Glava, Arvika kommun	SE
+Västra Buvattnet	s	59.6730	12.2523	Köla, Eda kommun	SE
+Östra Buvattnet	s	59.4418	12.4511	Glava, Arvika kommun	SE
+Östra Buvattnet	s	59.6687	12.2902	Köla, Eda kommun	SE
+Buvann	s	59.4794	9.6021	Kongsberg, Buskerud	NO
+Buvann	s	59.6387	9.8672	Øvre Eiker, Buskerud	NO
+Buvann	s	60.4077	9.7643	Flå, Buskerud	NO
+Buvannet	s	58.4266	8.5364	Arendal, Agder fylke	NO
+Buvannet	s	59.7268	9.3616	Kongsberg, Buskerud	NO
+Buvannet	s	60.0948	10.9476	Gjerdrum, Akershus fylke	NO
+Buvassbekken	a	60.1644	10.8133	Nittedal, Akershus fylke	NO
+Buvassbekken	a	60.4023	10.2444	Gran, Innlandet fylke	NO
+Buvassbekken	a	61.2915	8.1410	Årdal, Vestland fylke	NO
+Buvassbekken	a	61.5757	9.1892	Sel, Innlandet fylke	NO
+Buvassputten	s	60.4009	10.2362	Gran, Innlandet fylke	NO
+Buvassåi	a	59.5642	8.1659	Vinje, Telemark fylke	NO
+Buvatn	s	59.5776	8.1364	Vinje, Telemark fylke	NO
+Buvatn	s	60.1694	10.8138	Nittedal, Akershus fylke	NO
+Buvatn	s	60.1875	10.5174	Jevnaker, Akershus fylke	NO
+Buvatn	s	60.2585	8.4779	Nore og Uvdal, Buskerud	NO
+Buvatn	s	60.9245	9.8827	Nordre Land, Innlandet fylke	NO
+Buvatn	s	61.3000	8.1333	Årdal, Vestland fylke	NO
+Buvatna	s	59.2991	11.5214	Rakkestad, Østfold fylke	NO
+Buvatnet	s	58.0939	7.9486	Kristiansand, Agder fylke	NO
+Buvatnet	s	58.4466	7.3907	Lyngdal, Agder fylke	NO
+Buvatnet	s	59.0109	8.9048	Drangedal, Telemark fylke	NO
+Buvatnet	s	59.1577	8.6723	Nissedal, Telemark fylke	NO
+Buvatnet	s	59.5870	9.8729	Kongsberg, Buskerud	NO
+Buvatnet	s	59.7534	10.9391	Nordre Follo, Akershus fylke	NO
+Buvatnet	s	60.1453	10.9478	Nannestad, Akershus fylke	NO
+Buvatnet	s	60.1523	9.2172	Sigdal, Buskerud	NO
+Buvatnet	s	60.3953	10.2402	Gran, Innlandet fylke	NO
+Buvatnet	s	60.4390	9.1128	Nesbyen, Buskerud	NO
+Buvatnet	s	60.4828	8.8195	Nesbyen, Buskerud	NO
+Buvatnet	s	60.5643	9.3493	Nesbyen, Buskerud	NO
+Buvatnet	s	60.6566	9.3046	Nesbyen, Buskerud	NO
+Buvatnet	s	60.7196	10.0058	Søndre Land, Innlandet fylke	NO
+Buvatnet	s	60.7419	8.0858	Hol, Buskerud	NO
+Buvatnet	s	61.3449	9.1681	Nord-Fron, Innlandet fylke	NO
+Buvatnet	s	61.5925	9.1356	Sel, Innlandet fylke	NO
+Buvatnet	s	61.6614	10.0851	Ringebu, Innlandet fylke	NO
+Buvatnet	s	62.0407	6.6712	Volda, Møre og Romsdal	NO
+Buvatnet	s	62.0533	6.4402	Ørsta, Møre og Romsdal	NO
+Buvatnet	s	62.2873	6.7819	Stranda, Møre og Romsdal	NO
+Buvatnet	s	62.8448	10.0198	Rennebu, Trøndelag fylke	NO
+Buvatnet	s	63.0946	9.8404	Orkland, Trøndelag fylke	NO
+Buvatnet	s	63.0955	10.0988	Melhus, Trøndelag fylke	NO
+Buvatnet	s	63.1623	10.5498	Melhus, Trøndelag fylke	NO
+Buvatnet	s	63.4957	9.6319	Orkland, Trøndelag fylke	NO
+Buvatnet	s	63.7347	10.5017	Indre Fosen, Trøndelag fylke	NO
+Buvatnet	s	68.5529	17.1099	Evenes, Nordland fylke	NO
+Buvatnet,l	s	61.3061	8.1257	Årdal, Vestland fylke	NO
+Buvatnet,nordre	s	60.6913	9.8600	Sør-Aurdal, Innlandet fylke	NO
+Buvatnet,store	s	61.2943	8.1234	Årdal, Vestland fylke	NO
+Buveinių Ežeras	s	55.1822	22.4486	Tauragė	LT
+Buveitstjørn	s	58.3801	7.9733	Iveland, Agder fylke	NO
+Buvikbekken	a	59.0405	8.0330	Fyresdal, Telemark fylke	NO
+Buvikbekken	a	63.5553	9.8035	Orkland, Trøndelag fylke	NO
+Buvikbekken	a	66.3481	13.4446	Rana, Nordland fylke	NO
+Buvikelva	a	59.9199	11.8658	Eidskog, Innlandet fylke	NO
+Buvikelva	a	66.5959	13.2569	Rødøy, Nordland fylke	NO
+Buvikelva	a	66.7540	13.3102	Meløy, Nordland fylke	NO
+Buvikelva	a	69.0651	16.9118	Senja, Troms fylke	NO
+Buvrejavri	s	69.7684	25.0218	Porsanger, Finnmark fylke	NO
+Buvrejavri	s	70.7581	24.9433	Måsøy, Finnmark fylke	NO
+Buvrejavrit	s	70.0859	22.8757	Alta, Finnmark fylke	NO
+Buvrejavrit	s	70.3388	25.7377	Porsanger, Finnmark fylke	NO
+Buvrejåkka	a	70.0974	22.8561	Alta, Finnmark fylke	NO
+Buvrejåkka	a	70.3371	25.7504	Porsanger, Finnmark fylke	NO
+Buvrie	s	63.9960	12.5332	Snåase - Snåsa, Trøndelag fylke	NO
+Buvrie-johke	a	64.8330	13.4451	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Buvriejohke	a	65.0466	13.8367	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Buvrietjonne	s	63.9480	10.7143	Åfjord, Trøndelag fylke	NO
+Buvrrášjohka	a	68.8671	21.3232	Lappland	FI
+Buvrrášjávri	s	69.6733	26.9344	Pohjois-Lappi, Lappland	FI
+Buvsašjåkka	a	68.7449	22.3848	Kautokeino, Finnmark fylke	NO
+Buvssasjohka	a	69.2321	20.6131	Storfjord, Troms fylke	NO
+Buvssasjávri	s	68.7291	22.3494	Tunturi-Lappi, Lappland	FI
+Buvssasláddu	s	69.2298	20.6078	Storfjord, Troms fylke	NO
+Øvre Buvann	s	59.3011	11.5265	Rakkestad, Østfold fylke	NO
+Buvall	o	58.8890	11.2372	Skee, Strömstads kommun	SE
+Buvallheden	o	61.4281	13.0899	Transtrand, Malung-Sälens kommun	SE
+Buvattsrönningen	o	59.1882	12.6662	Kila, Säffle kommun	SE
+Buvenäs	o	58.2358	11.8338	Myckleby, Orust kommun	SE
+Buvik	o	58.1072	11.7677	Norum, Stenungsunds kommun	SE
+Buvikberg	o	60.2069	13.0392	Fryksände, Torsby kommun	SE
+Buviken	o	60.2026	13.0416	Fryksände, Torsby kommun	SE
+Buvrriejávrrie	o	65.5586	17.8466	Sorsele kommun	SE
+Buvarp	o	64.2500	11.2167	Namsos, Trøndelag fylke	NO
+Buvasstølen	o	60.6655	9.3003	Nesbyen, Buskerud	NO
+Buvik	o	69.5516	18.1199	Tromsø, Troms fylke	NO
+Buvika	o	62.1273	11.7026	Engerdal, Innlandet fylke	NO
+Buvika	o	63.3125	10.1841	Skaun, Trøndelag fylke	NO
+Buvika	o	64.8759	11.6722	Nærøysund, Trøndelag fylke	NO
+Buvika	o	69.0647	16.9292	Senja, Troms fylke	NO
+Buvåg	o	68.1450	15.4703	Hamarøy, Nordland fylke	NO
+Buvenäse kile	v	58.2397	11.8326	Myckleby, Orust kommun	SE
+Buvik	v	58.2400	11.3786	Skaftö, Lysekils kommun	SE
+Buviken	v	58.7011	11.5715	Mo, Tanums kommun	SE
+Buviken	v	59.2636	13.0865	Ed, Grums kommun	SE
+Buviken	v	60.3008	14.4987	Nås, Vansbro kommun	SE
+Buviken	v	63.0268	16.0629	Håsjö, Bräcke kommun	SE
+Buviken	v	63.0860	15.0764	Brunflo, Östersunds kommun	SE
+Buviken	v	63.2210	18.7576	Själevad, Örnsköldsviks kommun	SE
+Buviken	v	63.7748	17.3986	Anundsjö, Örnsköldsviks kommun	SE
+Buviken	v	63.7997	20.6419	Sävar, Umeå kommun	SE
+Buviken	v	64.3048	21.2458	Lövånger, Skellefteå kommun	SE
+Buviken	v	64.7353	18.0875	Lycksele kommun	SE
+Buvriejaevrie	v	63.9619	13.7325	Offerdal, Krokoms kommun	SE

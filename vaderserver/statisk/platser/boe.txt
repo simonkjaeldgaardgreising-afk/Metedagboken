@@ -1,0 +1,95 @@
+Boende	T	-0.2816	20.8805	Tshuapa	CD	50794
+Boedo	T	-34.6333	-58.4167	Buenos Aires F.D.	AR	48231
+Boeng Kak Pir	T	11.5727	104.8902	Phnom Penh	KH	24937
+Boeng Kak Muoy	T	11.5793	104.8982	Phnom Penh	KH	13861
+Boerne	T	29.7947	-98.7320	Texas	US	13674
+Boechout	T	51.1596	4.4920	Flandern	BE	12145
+Boeung Trakoun	T	13.9868	102.8568	Banteay Meanchey	KH	7873
+Boekel	T	51.6033	5.6750	Noord-Brabant	NL	5480
+Boé	T	44.1602	0.6281	New Aquitaine	FR	4746
+Boën-sur-Lignon	T	45.7511	4.0072	Auvergne-Rhône-Alpes	FR	3163
+Boé Sowada	T	6.3548	-5.6734	Goh-Djiboua	CI	2995
+Boe Yin Ka Lay	T	17.0363	96.2593	Yangonregionen	MM	2977
+Boeng Mealea	T	13.4705	104.2290	Siem Reap	KH	2661
+Boecillo	T	41.5409	-4.6994	Kastilien-Leon	ES	2575
+Boersch	T	48.4766	7.4400	Grand Est	FR	2256	Bœrsch
+Boekhoute	T	51.2586	3.7178	Flandern	BE	2129
+Boeschepe	T	50.8000	2.7000	Hauts-de-France	FR	2067
+Boezinge	T	50.8967	2.8542	Flandern	BE	2061
+Boe Ba	T	16.5759	96.5160	Yangonregionen	MM	1818
+Boëge	T	46.2071	6.4043	Auvergne-Rhône-Alpes	FR	1574
+Boelenslaan	T	53.1617	6.1448	Friesland	NL	1210
+Boet Din	T	16.4699	96.1500	Yangonregionen	MM	1182
+Boe Hpyu Chaung	T	16.6268	96.1731	Yangonregionen	MM	1152
+Boeil-Bezing	T	43.2215	-0.2667	New Aquitaine	FR	1013
+Boe	T	-0.5410	166.9130		NR	987
+Boekend	T	51.3783	6.1167	Limburg	NL	900
+Böel	T	54.6497	9.7181	Schleswig-Holstein	DE	772
+Boeslunde	T	55.3008	11.2712	Själland	DK	765
+Boëssé-le-Sec	T	48.1347	0.5636	Pays de la Loire	FR	617
+Boevange-sur-Attert	T	49.7726	6.0153	Mersch	LU	576
+Boësse	T	46.9763	-0.4728	New Aquitaine	FR	549
+Boerdonk	T	51.5592	5.6250	Noord-Brabant	NL	535
+Boeltenjaevrie	s	64.5876	14.4504	Frostviken, Strömsunds kommun	SE
+Boen	s	57.7293	15.3081	Svinhult, Ydre kommun	SE
+Boenssjö	s	57.9400	12.7701	Nårunga, Vårgårda kommun	SE
+Boerydssjön	s	57.6932	14.0531	Norrahammar, Jönköpings kommun	SE
+Boestadsgölen	s	57.1888	15.1755	Nottebäck, Uppvidinge kommun	SE
+Boekzeteler Meer	s	53.3524	7.5127	Niedersachsen	DE
+Boerdijksloot	a	52.7185	5.0262	Nordholland	NL
+Boerdonksche Aa	a	51.5535	5.6171	Noord-Brabant	NL
+Boerekreek	s	51.2644	3.5673	Provincie Oost-Vlaanderen, Flandern	BE
+Boerrigterkolk	s	52.5199	5.9529	Overijssel	NL
+Boerveen	s	53.0498	6.5873	Drenthe	NL
+Boerveldsebeek	a	51.2333	4.3333	Provincie Antwerpen, Flandern	BE
+Boerwetering	a	52.4489	6.1110	Overijssel	NL
+Boev Dol	a	41.9418	24.1772	Pazardzhik	BG
+Boeversbeek	a	50.9127	3.6815	Provincie Oost-Vlaanderen, Flandern	BE
+Boezem van de Overwaard	a	51.8779	4.6647	Sydholland	NL
+Boezemkanaal	a	53.2289	7.1538	Groningen	NL
+Boezemvaart	a	51.7872	4.5540	Sydholland	NL
+Boezinge Gracht	a	50.9600	2.7889	Provincie West-Vlaanderen, Flandern	BE
+Boëme	a	45.6167	0.0500	Charente, New Aquitaine	FR
+Böeler Au	a	54.6557	9.7388	Schleswig-Holstein	DE
+Bøelva	a	59.3032	9.8822	Larvik, Vestfold fylke	NO
+Bøelva	a	59.3667	9.2000	Midt-Telemark, Telemark fylke	NO
+Bøelva	a	62.1650	5.7406	Vanylven, Møre og Romsdal	NO
+Bøelva	a	62.5625	7.1009	Vestnes, Møre og Romsdal	NO
+Bøelva	a	68.3199	13.9210	Vestvågøy, Nordland fylke	NO
+Bøenselva	a	59.4620	11.6656	Marker, Østfold fylke	NO
+Bøensfjorden	s	59.3395	11.6588	Marker, Østfold fylke	NO
+Bøentjernet	s	59.1684	11.6569	Aremark, Østfold fylke	NO
+Bøentjernet	s	59.3229	11.6616	Aremark, Østfold fylke	NO
+Bøevju	a	59.4117	9.0711	Midt-Telemark, Telemark fylke	NO
+Río Boedo	a	42.4226	-4.3513	Provincia de Palencia, Kastilien-Leon	ES
+Río Boedo	a	43.1635	-7.8764	Provincia de Lugo, Galicien	ES
+Río Boente	a	42.8763	-8.1384	Provincia da Coruña, Galicien	ES
+Río Boeza	a	42.5411	-6.5982	Provincia de León, Kastilien-Leon	ES
+Étang Boeuf'mort	s	46.5805	1.2749	Indre, Centre-Val de Loire	FR
+Boeryd	o	57.2333	14.7500	Sävsjö kommun	SE
+Boeryd	o	57.6889	14.0471	Månsarp, Jönköpings kommun	SE
+Boeryd	o	57.9830	14.7179	Adelöv, Tranås kommun	SE
+Boeryd	o	58.0868	14.5058	Gränna, Jönköpings kommun	SE
+Boeryd	o	58.2362	14.7679	Stora Åby, Ödeshögs kommun	SE
+Boestad	o	57.1894	15.1754	Nottebäck, Uppvidinge kommun	SE
+Boestad	o	57.3336	16.1594	Kristdala, Oskarshamns kommun	SE
+Boestad	o	57.3372	14.3649	Nydala, Värnamo kommun	SE
+Boestorp	o	58.2090	13.0507	Södra Lundby, Vara kommun	SE
+Boet	o	57.3117	12.5738	Kungsäter, Varbergs kommun	SE
+Boet	o	58.0384	12.2662	Hålanda, Ale kommun	SE
+Boet	o	58.1531	14.7142	Stora Åby, Ödeshögs kommun	SE
+Boet	o	59.3093	13.9689	Ölme, Kristinehamns kommun	SE
+Lilla Boestorp	o	58.2118	13.0215	Södra Lundby, Vara kommun	SE
+Stora Boefall	o	58.0465	14.5402	Gränna, Jönköpings kommun	SE
+Stora Boestorp	o	58.2129	13.0322	Södra Lundby, Vara kommun	SE
+Boe	o	60.3945	25.4898	Porvoo, Nyland	FI
+Boes	o	56.0520	9.7988	Skanderborg Kommune, Mittjylland	DK
+Boeslum	o	56.2017	10.7153	Syddjurs Kommune, Mittjylland	DK
+Boest	o	55.9820	9.4365	Ikast-Brande Kommune, Mittjylland	DK
+Boestofte	o	55.2696	12.3327	Stevns Kommune, Själland	DK
+Bøen	o	59.6000	9.2833	Notodden, Telemark fylke	NO
+Bøen	o	59.6833	9.0667	Notodden, Telemark fylke	NO
+Bøeng	o	59.3194	10.4956	Tønsberg, Vestfold fylke	NO
+Bøengrenda	o	59.6867	9.0507	Notodden, Telemark fylke	NO
+Boen	v	57.9787	11.7646	Jörlanda, Stenungsunds kommun	SE
+Boerydsviken	v	57.9797	14.7221	Adelöv, Tranås kommun	SE

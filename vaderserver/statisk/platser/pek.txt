@@ -1,0 +1,173 @@
+Peking	T	39.9075	116.3972	Beijing	CN	18960744	Beijing
+Pekanbaru	T	0.5167	101.4417	Riau	ID	1167599
+Pekalongan	T	-6.8886	109.6753	Jawa Tengah	ID	324564
+Pekan Bahapal	T	3.1131	99.1735	Sumatera Utara	ID	40000
+Pekin	T	40.5675	-89.6407	Illinois	US	33223
+Pekan	T	3.4836	103.3996	Pahang	MY	31826
+Pekan Nenas	T	1.5100	103.5141	Johor	MY	23292
+Pèkon	T	19.8677	97.0067	Shanstaten	MM	15323
+Pekan Serkat	T	1.3033	103.4894	Johor	MY	8668
+Peka	T	-28.9688	27.7626	Leribe District	LS	5937
+Pekmezli	T	36.7536	39.4500	Şanlıurfa	TR	4300
+Peksimet	T	37.0413	27.2750	Muğla	TR	2575
+Pekre	T	46.5472	15.5956	Maribors stadskommun	SI	1517
+Peklenica	T	46.4971	16.4734	Međimurje	HR	1072
+Pékaha	T	8.5827	-5.3028	Vallée du Bandama	CI	972
+Pekmezli	T	38.1465	36.0537	Adana	TR	890
+Pekalongan	T	-5.0828	105.3589	Lampung	ID
+Pekauman Krajan Satu	T	-8.0013	113.7934	Jawa Timur	ID
+Pekijing	T	-6.1234	106.1033	Banten	ID
+Pekuncen	T	-7.5597	109.1186	Jawa Tengah	ID
+Pekutatan	T	-8.4207	114.8228	Bali	ID
+Pekuwon	T	-6.7238	111.1608	Jawa Tengah	ID
+Pekanjärvet	s	66.9626	21.6000	Gällivare kommun	SE
+Pekanjärvi	s	66.7671	23.1742	Korpilombolo, Pajala kommun	SE
+Pekansuanto	a	66.5829	23.5885	Övertorneå kommun	SE
+Pekingbäcken	a	62.0270	13.8133	Sveg, Härjedalens kommun	SE
+Pekingloken	s	62.0250	13.7979	Sveg, Härjedalens kommun	SE
+Pekojärvi	s	67.4053	22.4589	Junosuando, Pajala kommun	SE
+Pekstannsfly	s	60.6420	16.3886	Ovansjö, Sandvikens kommun	SE
+Pek	a	44.7666	21.5358		RS
+Pekalamminoja	a	61.4397	27.0265	Mikkeli, Södra Savolax	FI
+Pekalampi	s	61.4614	27.0538	Mikkeli, Södra Savolax	FI
+Pekan Ahvenjärvi	s	69.1943	27.4352	Pohjois-Lappi, Lappland	FI
+Pekan Niittyjärvi	s	69.2360	27.7442	Pohjois-Lappi, Lappland	FI
+Pekan Tupajärvi	s	69.2408	27.9488	Pohjois-Lappi, Lappland	FI
+Pekanjoki	a	61.5054	26.8330	Mikkeli, Södra Savolax	FI
+Pekanjängänoja	a	66.0796	25.0681	Kemi-Tornio, Lappland	FI
+Pekanjärvet	s	68.1076	26.1302	Lappland	FI
+Pekanjärvi	s	67.7572	24.1974	Tunturi-Lappi, Lappland	FI
+Pekanlammit	s	66.0790	28.9850	Koillismaa, Norra Österbotten	FI
+Pekanlampi	s	60.2674	24.2465	Helsinki sub-region, Nyland	FI
+Pekanlampi	s	61.5046	26.8310	Mikkeli, Södra Savolax	FI
+Pekanlampi	s	62.0737	30.2140	Keski-Karjala, Norra Karelen	FI
+Pekanlampi	s	62.3709	29.0041	Joensuu, Norra Karelen	FI
+Pekanlampi	s	62.4567	25.0487	Keuruu, Mellersta Finland	FI
+Pekanlampi	s	62.5500	27.0749	Sisä-Savo, Landskapet Norra Savolax	FI
+Pekanlampi	s	64.1119	30.3285	Kehys-Kainuu, Kajanaland	FI
+Pekanlampi	s	65.1064	29.5576	Kehys-Kainuu, Kajanaland	FI
+Pekanlampi	s	65.1427	29.5523	Kehys-Kainuu, Kajanaland	FI
+Pekanlampi	s	65.2313	29.2789	Kehys-Kainuu, Kajanaland	FI
+Pekanlampi	s	65.2448	29.5966	Kehys-Kainuu, Kajanaland	FI
+Pekanlampi	s	66.1073	26.0148	Rovaniemi, Lappland	FI
+Pekanlampi	s	66.4215	29.4531	Koillismaa, Norra Österbotten	FI
+Pekanlampi	s	66.6344	29.0480	Itä-Lappi, Lappland	FI
+Pekanlampi	s	69.1852	25.7455	Pohjois-Lappi, Lappland	FI
+Pekanmäen Hatikainen	s	61.4175	29.1135	Imatra, Södra Karelen	FI
+Pekanoja	a	60.5716	26.8235	Kotka-Hamina, Kymmenedalen	FI
+Pekanoja	a	65.4943	27.4239	Oulunkaari, Norra Österbotten	FI
+Pekanoja	a	67.6273	24.1059	Tunturi-Lappi, Lappland	FI
+Pekanpuro	a	63.3933	26.5075	Ylä-Savo, Landskapet Norra Savolax	FI
+Pekanpuro	a	65.1497	29.5738	Kehys-Kainuu, Kajanaland	FI
+Pekanpuro	a	65.3228	28.9189	Kehys-Kainuu, Kajanaland	FI
+Pekanpuro	a	66.2888	29.4685	Koillismaa, Norra Österbotten	FI
+Pekansuonoja	a	61.6009	26.4780	Mikkeli, Södra Savolax	FI
+Pekaribekken	a	62.9396	7.7412	Gjemnes, Møre og Romsdal	NO
+Pekarinjoki	a	60.5756	27.3846	Kotka-Hamina, Kymmenedalen	FI
+Pekasti	s	63.5048	26.1670	Nivala-Haapajärvi, Norra Österbotten	FI
+Pekastinlampi	s	61.2036	27.6393	Lappeenranta, Södra Karelen	FI
+Pekastinlampi	s	64.2671	27.9719	Kajaani, Kajanaland	FI
+Pekastinpuro	a	63.4936	26.1695	Nivala-Haapajärvi, Norra Österbotten	FI
+Pekefingeren	s	59.6486	9.6813	Kongsberg, Buskerud	NO
+Pekel-Aa	a	53.1409	7.0757	Groningen	NL
+Pekelerhoofddiep	a	53.0177	6.9052	Groningen	NL
+Pekeloja	a	66.9446	28.9211		FI
+Pekinlampi	s	63.5338	29.4929	Pielisen Karjala, Norra Karelen	FI
+Pekinlampi	s	63.7591	28.8668	Pielisen Karjala, Norra Karelen	FI
+Pekinlampi	s	64.2953	28.6662	Kajaani, Kajanaland	FI
+Pekinoja	a	60.6875	26.0191	Loviisa, Nyland	FI
+Pekinoja	a	60.6944	26.8128	Kouvola, Kymmenedalen	FI
+Pekinpuro	a	63.5157	29.5347	Pielisen Karjala, Norra Karelen	FI
+Pekinselkä	s	62.2514	27.9392	Varkaus, Landskapet Norra Savolax	FI
+Pekka	s	60.6914	24.3026	Riihimäki, Egentliga Tavastland	FI
+Pekkaboro	a	60.3321	12.4542	Grue, Innlandet fylke	NO
+Pekkajávri	s	69.7515	22.1385	Kvænangen, Troms fylke	NO
+Pekkalammi	s	61.1585	25.7469	Lahti, Päijänne-Tavastland	FI
+Pekkalampi	s	60.8677	27.9196	Lappeenranta, Södra Karelen	FI
+Pekkalanjärvi	s	65.4594	28.1485	Norra Österbotten	FI
+Pekkalankoski	a	63.5573	25.2316	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pekkalanlampi	s	61.7931	26.6804	Mikkeli, Södra Savolax	FI
+Pekkalanlampi	s	62.4732	30.1739	Joensuu, Norra Karelen	FI
+Pekkalanlampi	s	64.3208	29.9055	Kehys-Kainuu, Kajanaland	FI
+Pekkalanoja	a	60.7376	26.0932	Lahti, Päijänne-Tavastland	FI
+Pekkalanoja	a	61.1618	28.5760	Lappeenranta, Södra Karelen	FI
+Pekkalansuvanto	a	66.3331	26.8944	Rovaniemi, Lappland	FI
+Pekkaljävri	s	69.1319	28.4711	Pohjois-Lappi, Lappland	FI
+Pekkaoja	a	66.2686	25.8214	Rovaniemi, Lappland	FI
+Pekkaporro	a	60.1617	12.4494	Kongsvinger, Innlandet fylke	NO
+Pekkapuro	a	62.9623	25.3433	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pekkasbäcken	a	63.8128	23.0625	Kokkola, Mellersta Österbotten	FI
+Pekkasenjoki	a	63.0509	24.6517	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pekkasenlampi	s	66.0306	29.9477	Koillismaa, Norra Österbotten	FI
+Pekkilampi	s	61.3141	26.7056	Mikkeli, Södra Savolax	FI
+Pekkojärvenoja	a	61.2880	26.7896	Mikkeli, Södra Savolax	FI
+Pekkojärvi	s	61.2989	26.7757	Mikkeli, Södra Savolax	FI
+Pekkolamminoja	a	61.8709	28.5794	Savonlinna, Södra Savolax	FI
+Pekkolampi	s	61.8751	28.5640	Savonlinna, Södra Savolax	FI
+Pekkolanlampi	s	61.4135	26.8651	Mikkeli, Södra Savolax	FI
+Pekkopuro	a	63.9117	29.3302	Kehys-Kainuu, Kajanaland	FI
+Pekkujärvi	s	68.6546	27.7244	Pohjois-Lappi, Lappland	FI
+Pekkuoja	a	68.6650	27.7191	Pohjois-Lappi, Lappland	FI
+Pekkusenlammit	s	63.5504	30.2682	Pielisen Karjala, Norra Karelen	FI
+Pekla	a	56.3423	24.9198	Biržai, Panevėžys	LT
+Peklalė	a	55.4003	21.6106	Šilutė, Klaipėda	LT
+Peklampi	s	61.3756	27.3990	Mikkeli, Södra Savolax	FI
+Peklo	a	48.7833	19.3833	Banská Bystrica	SK
+Peklyak	a	42.8067	23.0051	Sofijska oblast	BG
+Pekolampi	s	61.4472	28.2554	Mikkeli, Södra Savolax	FI
+Pekolanjoki	a	63.0409	27.5782	Kuopio, Landskapet Norra Savolax	FI
+Pekolanlampi	s	63.0080	27.6383	Kuopio, Landskapet Norra Savolax	FI
+Pekonlampi	s	61.1719	26.5282	Kouvola, Kymmenedalen	FI
+Pekonlampi	s	63.5594	27.4857	Ylä-Savo, Landskapet Norra Savolax	FI
+Pekonlampi	s	64.0255	27.5619	Kajaani, Kajanaland	FI
+Pekonpuro	a	63.5600	27.4843	Ylä-Savo, Landskapet Norra Savolax	FI
+Pekonpuro	a	64.1039	28.2184	Kajaani, Kajanaland	FI
+Pekosenlampi	s	63.8644	28.9980	Kajaani, Kajanaland	FI
+Pekosenpuro	a	63.8494	29.0142	Kajaani, Kajanaland	FI
+Pekšu Ezers	s	57.3111	24.9710	Cēsis kommun	LV
+Pekšņu Ūdenskrātuve	s	56.5361	22.3739	Kursīšu pagasts, Saldus Rajons	LV
+Pekanlehto	o	66.1176	23.9192	Karl Gustav, Haparanda kommun	SE
+Pekantalo	o	66.5353	23.4701	Övertorneå kommun	SE
+Pekhult	o	57.9803	15.9904	Oppeby, Kinda kommun	SE
+Pekkala	o	66.4254	23.6212	Övertorneå kommun	SE
+Pekkari	o	66.7676	22.6942	Korpilombolo, Pajala kommun	SE
+Pekåsen	o	58.3017	12.6636	Tengene, Grästorps kommun	SE
+Pekankylä	o	64.5545	29.2075	Kehys-Kainuu, Kajanaland	FI
+Pekanlehto	o	65.9842	24.1564	Kemi-Tornio, Lappland	FI
+Pekanmäki	o	61.4207	29.1368	Imatra, Södra Karelen	FI
+Pekanpää	o	66.1867	23.8089	Torniolaakso, Lappland	FI
+Pekari	o	61.0502	27.7247	Lappeenranta, Södra Karelen	FI
+Pekinkulma	o	60.7369	26.9140	Kouvola, Kymmenedalen	FI
+Pekkala	o	60.9526	25.9374	Lahti, Päijänne-Tavastland	FI
+Pekkala	o	61.9000	24.0667	Ylä-Pirkanmaa, Birkaland	FI
+Pekkala	o	62.2167	30.3333	Keski-Karjala, Norra Karelen	FI
+Pekkala	o	62.2296	27.4662	Pieksämäki, Södra Savolax	FI
+Pekkala	o	62.4167	29.9000	Joensuu, Norra Karelen	FI
+Pekkala	o	62.4833	30.7833	Joensuu, Norra Karelen	FI
+Pekkala	o	62.6056	29.7882	Joensuu, Norra Karelen	FI
+Pekkala	o	64.5500	29.2167	Kehys-Kainuu, Kajanaland	FI
+Pekkala	o	65.1500	28.0833	Kehys-Kainuu, Kajanaland	FI
+Pekkala	o	65.8167	24.6500	Kemi-Tornio, Lappland	FI
+Pekkala	o	65.8441	24.3555	Kemi-Tornio, Lappland	FI
+Pekkala	o	66.3470	26.8796	Rovaniemi, Lappland	FI
+Pekkala	o	67.4500	26.8333	Pohjois-Lappi, Lappland	FI
+Pekkalankylä	o	62.5481	27.1013	Sisä-Savo, Landskapet Norra Savolax	FI
+Pekkalanmäki	o	62.2731	25.3524	Jyväskylä, Mellersta Finland	FI
+Pekkalanmäki	o	63.2728	27.8090	Ylä-Savo, Landskapet Norra Savolax	FI
+Pekkalanniemi	o	65.1430	28.0752	Kehys-Kainuu, Kajanaland	FI
+Pekkalanperä	o	64.6562	26.4662	Oulunkaari, Norra Österbotten	FI
+Pekkanen	o	61.7357	26.0777	Joutsa, Mellersta Finland	FI
+Pekkaperä	o	63.6762	25.1406	Nivala-Haapajärvi, Norra Österbotten	FI
+Pekkasenperä	o	62.4490	24.7386	Keuruu, Mellersta Finland	FI
+Pekki	o	61.1021	27.7352	Lappeenranta, Södra Karelen	FI
+Pekkilä	o	64.1752	28.3102	Kajaani, Kajanaland	FI
+Pekkilänmäki	o	61.9570	29.9346	Keski-Karjala, Norra Karelen	FI
+Pekkojärvi	o	61.3042	26.7910	Mikkeli, Södra Savolax	FI
+Pekkola	o	60.7486	27.6584	Kotka-Hamina, Kymmenedalen	FI
+Pekkola	o	61.5829	29.3011	Imatra, Södra Karelen	FI
+Pekkola	o	63.0144	23.8299	Järviseutu, Södra Österbotten	FI
+Pekola	o	61.0463	24.4464	Hämeenlinna, Egentliga Tavastland	FI
+Pekomäki	o	61.0270	21.5603	Rauma, Satakunta	FI
+Pekonsuo	o	60.6695	26.6205	Kouvola, Kymmenedalen	FI
+Peksala	o	60.2917	22.9586	Salo, Egentliga Finland	FI
+Pekurila	o	61.8164	27.6139	Pieksämäki, Södra Savolax	FI

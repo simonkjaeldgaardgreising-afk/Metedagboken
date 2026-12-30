@@ -1,0 +1,225 @@
+Mjällby	T	56.0517	14.6783	Sölvesborgs kommun	SE	1319
+Mjällom	T	62.9878	18.4347	Kramfors kommun	SE
+Mjaundzja	T	63.0442	147.1821	Magadan	RU	1977	Myaundzha
+Mjamaoué	T	-12.1936	44.3100	Anjouan	KM	1490
+Mjauviken	s	57.1419	18.1780	Hablingbo, Gotland kommun	SE
+Mjälabäcken	a	63.1817	18.2021	Nätra, Örnsköldsviks kommun	SE
+Mjälasjön	s	56.8968	13.2027	Torup, Hylte kommun	SE
+Mjälkasbäcken	a	66.2943	20.4084	Jokkmokk, Jokkmokks kommun	SE
+Mjälkastjärnen	s	66.2907	20.3705	Jokkmokk, Jokkmokks kommun	SE
+Mjällbobäcken	a	57.6963	14.0345	Norrahammar, Jönköpings kommun	SE
+Mjällbäcken	a	60.3241	12.7363	Östmark, Torsby kommun	SE
+Mjällebäcken	a	63.1696	14.5877	Frösö, Östersunds kommun	SE
+Mjällomsbäcken	a	63.0707	18.2662	Vibyggerå, Kramfors kommun	SE
+Mjällsjön	s	57.0970	12.5740	Sibbarp, Varbergs kommun	SE
+Mjällsjön	s	57.1628	12.9046	Gunnarp, Falkenbergs kommun	SE
+Mjällån	a	62.6668	17.4020	Ljustorp, Timrå kommun	SE
+Mjällån	a	62.8099	17.3732	Viksjö, Härnösands kommun	SE
+Mjälnäsfjärden	s	58.8531	16.7299	Nykyrka, Nyköpings kommun	SE
+Mjältern	s	57.5493	15.8475	Vimmerby kommun	SE
+Mjärdbäcken	a	61.4109	13.2871	Älvdalen, Älvdalens kommun	SE
+Mjärdsjön	s	58.5652	15.7005	Vånga, Norrköpings kommun	SE
+Mjäxedan	a	61.6588	13.2423	Särna, Älvdalens kommun	SE
+Mjågmyrbäcken	a	61.0519	13.6440	Älvdalen, Älvdalens kommun	SE
+Mjågtjärnen	s	61.2069	14.0609	Älvdalen, Älvdalens kommun	SE
+Mjåmyrtjärnen	s	61.1890	13.8929	Älvdalen, Älvdalens kommun	SE
+Mjånästjärnarna	s	61.3538	13.3019	Älvdalen, Älvdalens kommun	SE
+Mjaavand	s	60.6623	8.3385	Ål, Buskerud	NO
+Mjaltebeitetjønn	s	58.8734	8.3960	Åmli, Agder fylke	NO
+Mjalthomtjørni	s	59.0087	7.6134	Bygland, Agder fylke	NO
+Mjang Dam	s	54.9501	9.9163	Sønderborg Kommune, Syddanmark	DK
+Mjaugedalbekken	a	59.6283	7.7723	Vinje, Telemark fylke	NO
+Mjaugedalstjørn	s	59.6277	7.7367	Vinje, Telemark fylke	NO
+Mjaugetjønn	s	59.7894	9.0723	Tinn, Telemark fylke	NO
+Mjaugetjønn	s	59.7963	8.9579	Notodden, Telemark fylke	NO
+Mjaugetjønnbekken	a	59.7908	8.9578	Notodden, Telemark fylke	NO
+Mjaugetjønni	s	59.5067	8.0825	Tokke, Telemark fylke	NO
+Mjaugetjønnåa	a	59.7342	9.3282	Notodden, Telemark fylke	NO
+Mjaugetjørn	s	59.7295	9.3002	Notodden, Telemark fylke	NO
+Mjauksjøbekken	a	60.7764	12.2560	Åsnes, Innlandet fylke	NO
+Mjauntjønn	s	58.3319	7.0628	Kvinesdal, Agder fylke	NO
+Mjavatnet,l	s	58.4584	7.6882	Evje og Hornnes, Agder fylke	NO
+Mjaðmá	a	65.5485	-18.1049	Eyjafjarðarsveit, Nordöst	IS
+Mjaļina	s	55.8878	27.3053	Kalniešu pagasts, Krāslava Municipality	LV
+Mjärdträsk	s	63.2261	21.6921	Vaasa, Österbotten	FI
+Mjåbergsgrovi	a	60.9721	7.0269	Aurland, Vestland fylke	NO
+Mjåbäcken	a	60.6647	26.1903	Loviisa, Nyland	FI
+Mjådalsvatnet	s	68.3999	14.9209	Hadsel, Nordland fylke	NO
+Mjåen	s	61.0452	5.1066	Gulen, Vestland fylke	NO
+Mjågesjøen	s	60.2678	8.4305	Nore og Uvdal, Buskerud	NO
+Mjågesundsbekken	a	59.6517	9.3956	Notodden, Telemark fylke	NO
+Mjågetjennbekken	a	59.3517	9.3475	Skien, Telemark fylke	NO
+Mjågetjern	s	59.4858	9.1975	Midt-Telemark, Telemark fylke	NO
+Mjågetjønn	s	59.6417	9.1511	Notodden, Telemark fylke	NO
+Mjågetjørn	s	59.3586	9.3457	Midt-Telemark, Telemark fylke	NO
+Mjågetjørn	s	59.4315	9.4194	Skien, Telemark fylke	NO
+Mjågevatn	s	60.0581	7.7226	Vinje, Telemark fylke	NO
+Mjågsjotjønne	s	60.2814	8.4056	Nore og Uvdal, Buskerud	NO
+Mjåktjønn	s	58.7704	7.8962	Bygland, Agder fylke	NO
+Mjålandstjønn	s	58.4234	7.9715	Iveland, Agder fylke	NO
+Mjålandstjørnane	s	58.4232	7.9822	Iveland, Agder fylke	NO
+Mjålandsvatnet	s	58.2527	7.5364	Lindesnes, Agder fylke	NO
+Mjålandsvatnet	s	58.6219	8.2276	Froland, Agder fylke	NO
+Mjålivatnet	s	58.7053	5.9541	Gjesdal, Rogaland fylke	NO
+Mjånestjørna	s	59.6362	5.3921	Sveio, Vestland fylke	NO
+Mjåstemma	s	60.5035	5.2778	Bergen, Vestland fylke	NO
+Mjåtjødn	s	58.4718	6.6436	Flekkefjord, Agder fylke	NO
+Mjåtjønn	s	58.4173	8.1887	Birkenes, Agder fylke	NO
+Mjåtveittjørni	s	60.5131	5.2246	Alver, Vestland fylke	NO
+Mjåvann	s	58.0877	7.8851	Kristiansand, Agder fylke	NO
+Mjåvann	s	58.1647	7.4667	Lindesnes, Agder fylke	NO
+Mjåvann	s	58.3043	6.7703	Flekkefjord, Agder fylke	NO
+Mjåvann	s	58.4927	8.8099	Arendal, Agder fylke	NO
+Mjåvann	s	58.6141	8.9199	Tvedestrand, Agder fylke	NO
+Mjåvann	s	58.6582	9.0663	Tvedestrand, Agder fylke	NO
+Mjåvann	s	58.7799	9.0596	Risør, Agder fylke	NO
+Mjåvann	s	59.1046	9.2769	Skien, Telemark fylke	NO
+Mjåvannet	s	58.2302	6.9084	Kvinesdal, Agder fylke	NO
+Mjåvannselva	a	59.1130	9.2697	Skien, Telemark fylke	NO
+Mjåvannsløken	a	59.1073	9.2687	Skien, Telemark fylke	NO
+Mjåvassbekken	a	58.8216	9.1462	Gjerstad, Agder fylke	NO
+Mjåvassbekken	a	58.9174	8.9164	Gjerstad, Agder fylke	NO
+Mjåvassbekken	a	59.5054	8.3561	Kviteseid, Telemark fylke	NO
+Mjåvasstjødn	s	58.8728	7.0290	Sirdal, Agder fylke	NO
+Mjåvasstjønna	s	58.6079	7.5146	Åseral, Agder fylke	NO
+Mjåvasstjørna	s	58.7607	8.5885	Åmli, Agder fylke	NO
+Mjåvassåi	a	59.5817	8.1151	Vinje, Telemark fylke	NO
+Mjåvassåi	a	59.6138	7.3789	Bykle, Agder fylke	NO
+Mjåvassåna	a	59.0319	8.6894	Nissedal, Telemark fylke	NO
+Mjåvatn	s	58.1911	7.6849	Lindesnes, Agder fylke	NO
+Mjåvatn	s	58.3036	7.0349	Kvinesdal, Agder fylke	NO
+Mjåvatn	s	58.4959	6.7246	Flekkefjord, Agder fylke	NO
+Mjåvatn	s	58.5181	7.3882	Åseral, Agder fylke	NO
+Mjåvatn	s	58.5463	7.2572	Hægebostad, Agder fylke	NO
+Mjåvatn	s	58.6802	7.7211	Evje og Hornnes, Agder fylke	NO
+Mjåvatn	s	58.7673	8.4138	Åmli, Agder fylke	NO
+Mjåvatn	s	58.7738	6.0940	Gjesdal, Rogaland fylke	NO
+Mjåvatn	s	58.8215	8.0370	Åmli, Agder fylke	NO
+Mjåvatn	s	58.8611	8.1316	Åmli, Agder fylke	NO
+Mjåvatn	s	58.8780	8.7317	Nissedal, Telemark fylke	NO
+Mjåvatn	s	58.8783	7.0334	Sirdal, Agder fylke	NO
+Mjåvatn	s	58.9055	8.9189	Gjerstad, Agder fylke	NO
+Mjåvatn	s	58.9273	7.8594	Bygland, Agder fylke	NO
+Mjåvatn	s	59.0230	7.9504	Fyresdal, Telemark fylke	NO
+Mjåvatn	s	59.0282	8.3566	Fyresdal, Telemark fylke	NO
+Mjåvatn	s	59.0753	7.6858	Valle, Agder fylke	NO
+Mjåvatn	s	59.0777	7.8456	Bygland, Agder fylke	NO
+Mjåvatn	s	59.0913	8.1070	Fyresdal, Telemark fylke	NO
+Mjåvatn	s	59.3104	8.2622	Kviteseid, Telemark fylke	NO
+Mjåvatn	s	59.3214	7.9762	Fyresdal, Telemark fylke	NO
+Mjåvatn	s	59.4113	7.8753	Tokke, Telemark fylke	NO
+Mjåvatn Heimre	s	59.1114	7.6478	Valle, Agder fylke	NO
+Mjåvatn,l	s	58.9783	8.6523	Nissedal, Telemark fylke	NO
+Mjåvatn,store	s	58.9830	8.6501	Nissedal, Telemark fylke	NO
+Mjåvatna	s	58.5354	8.5026	Froland, Agder fylke	NO
+Mjåvatnet	s	58.1108	7.4857	Lindesnes, Agder fylke	NO
+Mjåvatnet	s	58.1395	7.8836	Kristiansand, Agder fylke	NO
+Mjåvatnet	s	58.1828	7.2588	Lindesnes, Agder fylke	NO
+Mjåvatnet	s	58.2150	7.0245	Lyngdal, Agder fylke	NO
+Mjåvatnet	s	58.2807	7.1272	Kvinesdal, Agder fylke	NO
+Mjåvatnet	s	58.4798	6.5440	Lund, Rogaland fylke	NO
+Mjåvatnet	s	58.5202	6.2580	Eigersund, Rogaland fylke	NO
+Mjåvatnet	s	58.5368	8.1758	Birkenes, Agder fylke	NO
+Mjåvatnet	s	58.5411	7.0493	Kvinesdal, Agder fylke	NO
+Mjåvatnet	s	58.5510	6.8035	Sirdal, Agder fylke	NO
+Mjåvatnet	s	58.6673	6.4319	Bjerkreim, Rogaland fylke	NO
+Mjåvatnet	s	58.7172	6.6741	Sirdal, Agder fylke	NO
+Mjåvatnet	s	58.8199	9.1380	Gjerstad, Agder fylke	NO
+Mjåvatnet	s	58.9659	6.0891	Sandnes, Rogaland fylke	NO
+Mjåvatnet	s	59.1934	5.2426	Karmøy, Rogaland fylke	NO
+Mjåvatnet	s	59.2787	6.3816	Hjelmeland, Rogaland fylke	NO
+Mjåvatnet	s	59.3474	5.5740	Tysvær, Rogaland fylke	NO
+Mjåvatnet	s	59.5035	6.3864	Suldal, Rogaland fylke	NO
+Mjåvatnet	s	59.6822	6.1657	Etne, Vestland fylke	NO
+Mjåvatnet	s	59.7864	6.0223	Kvinnherad, Vestland fylke	NO
+Mjåvatnet	s	60.2790	4.9786	Øygarden, Vestland fylke	NO
+Mjåvatnet	s	60.3538	5.0683	Øygarden, Vestland fylke	NO
+Mjåvatnet	s	60.6957	4.9649	Alver, Vestland fylke	NO
+Mjåvatnet	s	60.7148	8.1573	Hol, Buskerud	NO
+Mjåvatnet	s	60.9756	7.9584	Lærdal, Vestland fylke	NO
+Mjåvatnet	s	65.9507	13.4279	Vefsn, Nordland fylke	NO
+Mjåvatnet	s	69.1860	17.8798	Senja, Troms fylke	NO
+Mjåvatnet,austre	s	59.1139	7.6674	Valle, Agder fylke	NO
+Mjåvatnet,heimra	s	59.2269	5.2888	Karmøy, Rogaland fylke	NO
+Mjåvatnet,litla	s	59.2235	5.2917	Karmøy, Rogaland fylke	NO
+Mjåvatnet,vestra	s	59.2295	5.2831	Karmøy, Rogaland fylke	NO
+Mjåvatnet,yt	s	58.6078	7.4922	Åseral, Agder fylke	NO
+Mjåvatni	s	59.1123	7.6559	Valle, Agder fylke	NO
+Mjåvatsfjorden	s	58.6463	8.1714	Froland, Agder fylke	NO
+Mjåvetjenn	s	58.4272	8.3145	Birkenes, Agder fylke	NO
+Mjåängsträsket	s	60.3250	25.8136	Porvoo, Nyland	FI
+Mjær	s	59.7013	11.0549	Enebakk, Akershus fylke	NO
+Mjærdammen	s	59.5899	10.9911	Indre Østfold, Østfold fylke	NO
+Mjærskautjernet	s	59.7071	11.0010	Enebakk, Akershus fylke	NO
+Lilla Mjällby	o	56.6800	12.7816	Söndrum, Halmstads kommun	SE
+Mjäla	o	56.7246	13.5929	Torpa, Ljungby kommun	SE
+Mjäla	o	62.8941	14.4007	Myssjö, Bergs kommun	SE
+Mjäla	o	63.2499	18.4343	Nätra, Örnsköldsviks kommun	SE
+Mjäla	o	63.2739	14.3204	Rödön, Krokoms kommun	SE
+Mjälabacken	o	65.5915	22.0540	Luleå kommun	SE
+Mjälabodarna	o	63.1685	18.1949	Nätra, Örnsköldsviks kommun	SE
+Mjälahult	o	56.8856	13.2142	Torup, Hylte kommun	SE
+Mjälamogården	o	63.2562	18.4374	Nätra, Örnsköldsviks kommun	SE
+Mjälaryd	o	57.6974	14.3095	Rogberga, Jönköpings kommun	SE
+Mjälaströ	o	55.8867	13.6675	Fulltofta, Hörby kommun	SE
+Mjäldrunga	o	58.0763	13.2468	Mjäldrunga, Herrljunga kommun	SE
+Mjälen	o	56.9015	13.7799	Angelstad, Ljungby kommun	SE
+Mjälen	o	57.9423	13.3635	Södra Vånga, Ulricehamns kommun	SE
+Mjälet	o	57.9184	15.8646	Horn, Kinda kommun	SE
+Mjälga	o	60.4788	15.4568	Borlänge kommun	SE
+Mjälgen	o	60.5519	15.1112	Gagnef, Gagnefs kommun	SE
+Mjälgen	o	60.7026	15.0330	Leksand, Leksands kommun	SE
+Mjälkärr	o	58.7532	16.7465	Lunda, Nyköpings kommun	SE
+Mjällbo	o	57.4660	13.2580	Tranemo kommun	SE
+Mjällbo	o	57.5517	15.8453	Vimmerby kommun	SE
+Mjällbo	o	57.6993	14.0123	Månsarp, Jönköpings kommun	SE
+Mjällby	o	56.6765	12.7759	Söndrum, Halmstads kommun	SE
+Mjällby Ljunga	o	56.0550	14.7180	Mjällby, Sölvesborgs kommun	SE
+Mjälle	o	63.1711	14.5846	Frösö, Östersunds kommun	SE
+Mjällerum	o	57.9763	15.6209	Kisa, Kinda kommun	SE
+Mjälleryd	o	57.0285	13.3000	Långaryd, Hylte kommun	SE
+Mjällom	o	63.0736	18.2734	Vibyggerå, Kramfors kommun	SE
+Mjällomslandet	o	63.0029	18.3934	Nordingrå, Kramfors kommun	SE
+Mjällå	o	62.6471	17.4060	Timrå kommun	SE
+Mjällåsen	o	62.6781	17.4173	Ljustorp, Timrå kommun	SE
+Mjälnäs	o	58.8060	16.2373	Simonstorp, Norrköpings kommun	SE
+Mjälnäs	o	58.8432	16.7320	Nykyrka, Nyköpings kommun	SE
+Mjälnäs	o	58.9980	16.0263	Västra Vingåker, Vingåkers kommun	SE
+Mjältorp	o	58.8193	17.0365	Svärta, Nyköpings kommun	SE
+Mjältorp	o	63.3082	14.2027	Näskott, Krokoms kommun	SE
+Mjärden	o	59.3075	14.6873	Karlskoga kommun	SE
+Mjärdevi	o	58.3399	15.0434	Hogstad, Mjölby kommun	SE
+Mjärdevi	o	58.3949	15.5490	Slaka, Linköpings kommun	SE
+Mjärdsjön	o	58.5667	15.6975	Vånga, Norrköpings kommun	SE
+Mjärhult	o	57.3334	13.6569	Anderstorp, Gislaveds kommun	SE
+Mjärhultstorp	o	57.3396	13.6533	Anderstorp, Gislaveds kommun	SE
+Mjäryd	o	56.5265	13.7810	Traryd, Markaryds kommun	SE
+Mjäryd	o	56.5357	13.7571	Traryd, Markaryds kommun	SE
+Mjäryd	o	56.5557	13.7590	Traryd, Markaryds kommun	SE
+Mjäryd	o	56.7593	13.9863	Södra Ljunga, Ljungby kommun	SE
+Mjågen	o	61.2099	14.0629	Älvdalen, Älvdalens kommun	SE
+Yttre Mjäla	o	56.9000	13.2000	Hylte kommun	SE
+Övre Mjäla	o	56.9167	13.2000	Hylte kommun	SE
+Mjallerup	o	56.9449	9.2821	Vesthimmerland Kommune, Nordjylland	DK
+Mjang	o	54.9375	9.9113	Sønderborg Kommune, Syddanmark	DK
+Mjåland	o	58.8167	6.4000	Gjesdal, Rogaland fylke	NO
+Mjånes	o	59.6500	5.4000	Sveio, Vestland fylke	NO
+Mjåset	o	61.4167	5.0667	Askvoll, Vestland fylke	NO
+Mjåvatn	o	58.5387	8.4897	Froland, Agder fylke	NO
+Mjåvatn	o	58.6667	8.1667	Froland, Agder fylke	NO
+Mjauviken	v	57.1429	18.1880	Hablingbo, Gotland kommun	SE
+Mjäkenviken	v	58.2108	16.4500	Tryserum, Valdemarsviks kommun	SE
+Mjälaviken	v	63.8811	15.4587	Ström, Strömsunds kommun	SE
+Mjällomsviken	v	62.9738	18.4159	Nordingrå, Kramfors kommun	SE
+Mjälnäsaviken	v	58.9968	16.0323	Västra Vingåker, Vingåkers kommun	SE
+Mjälnäsfjärden	v	58.8531	16.7450	Nykyrka, Nyköpings kommun	SE
+Mjältnaten	v	57.4407	16.6813	Misterhult, Oskarshamns kommun	SE
+Mjältösundet	v	63.0556	18.4960	Vibyggerå, Kramfors kommun	SE
+Mjärdsundet	v	58.8907	15.7635	Regna, Finspångs kommun	SE
+Mjärdsundsviken	v	58.8891	15.7630	Regna, Finspångs kommun	SE
+Mjärdtjärnen	v	61.4180	13.2938	Älvdalen, Älvdalens kommun	SE
+Mjärdviken	v	57.8199	15.1219	Västra Ryd, Ydre kommun	SE
+Mjärdviken	v	58.2875	16.3099	Yxnerum, Åtvidabergs kommun	SE
+Mjärdviken	v	58.9952	15.1011	Lerbäck, Askersunds kommun	SE
+Mjärtan	v	63.2866	15.0648	Lit, Östersunds kommun	SE
+Mjärtsundet	v	63.2830	15.0655	Lit, Östersunds kommun	SE

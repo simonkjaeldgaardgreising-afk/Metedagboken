@@ -1,0 +1,73 @@
+Kolea	T	36.6389	2.7685	Tipaza	DZ	61643
+Kolenté	T	10.2858	-12.4370	Kindia Region	GN	31312
+Koleczkowo	T	54.4863	18.3437	Pomorze	PL	2000
+Kolet	T	36.6749	53.3833	Mazandaran	IR	904
+Kolešovice	T	50.1396	13.6103	Mellersta Böhmen	CZ	825
+Kolenovo	T	56.9540	39.1919	Jaroslavl	RU	638
+Koleč	T	50.1988	14.2234	Mellersta Böhmen	CZ	560
+Kole	T	2.4002	32.8003	Northern Region	UG
+Kolebäck	a	55.9640	13.3715	Billinge, Eslövs kommun	SE
+Kolebäck	a	55.9791	13.4169	Hallaröd, Höörs kommun	SE
+Kolebäck	a	57.5593	12.8213	Fritsla, Marks kommun	SE
+Kolebäcken	a	55.9500	13.3500	Skåne	SE
+Kolebäcken	a	62.6531	16.8104	Liden, Sundsvalls kommun	SE
+Kolegöl	s	57.2715	15.4286	Näshult, Vetlanda kommun	SE
+Kolerträsket	s	65.5018	20.4757	Piteå kommun	SE
+Koletjärnen	s	62.6534	16.8156	Liden, Sundsvalls kommun	SE
+Kölebäck	a	55.8196	14.1765	Vittskövle, Kristianstads kommun	SE
+Kölebäcken	a	56.1243	12.8732	Västra Broby, Åstorps kommun	SE
+Kölebäcken	a	56.1358	12.8550	Strövelstorp, Ängelholms kommun	SE
+Lilla Koletjärnet	s	59.8426	12.1591	Köla, Eda kommun	SE
+Stora Kolesjö	s	57.5454	12.8213	Fritsla, Marks kommun	SE
+Stora Koletjärnet	s	59.8469	12.1544	Köla, Eda kommun	SE
+Kolebekken	a	58.4521	7.4674	Lyngdal, Agder fylke	NO
+Kolebergtjørna	s	58.3113	6.4696	Sokndal, Rogaland fylke	NO
+Koleblåtjønnæ	s	58.7831	7.4396	Åseral, Agder fylke	NO
+Koleelva	a	61.7783	4.8562	Bremanger, Vestland fylke	NO
+Kolefonna	a	61.9083	6.2830	Stad, Vestland fylke	NO
+Koleipas	a	65.2059	29.0409	Kehys-Kainuu, Kajanaland	FI
+Kolelva	a	68.4971	16.6153	Evenes, Nordland fylke	NO
+Kolesjärvi	s	68.9501	28.2111	Pohjois-Lappi, Lappland	FI
+Koleskajärvi	s	67.8770	25.0159	Tunturi-Lappi, Lappland	FI
+Koleskanoja	a	68.1630	26.1959	Pohjois-Lappi, Lappland	FI
+Koletjønn	s	58.2535	7.1211	Lyngdal, Agder fylke	NO
+Koletjørna	s	61.4001	5.7482	Sunnfjord, Vestland fylke	NO
+Kole	o	57.3450	12.2313	Frillesås, Kungsbacka kommun	SE
+Kole	o	62.6546	16.8350	Liden, Sundsvalls kommun	SE
+Kolebacka	o	57.8781	12.0093	Kungälv, Kungälvs kommun	SE
+Kolebacken	o	58.1028	11.4866	Morlanda, Orust kommun	SE
+Kolebacken	o	58.1311	12.3934	Lagmansered, Trollhättan kommun	SE
+Kolebotten	o	58.5056	12.9414	Örslösa, Lidköpings kommun	SE
+Kolebotten	o	59.8694	12.0336	Skillingmark, Eda kommun	SE
+Kolebottnen	o	58.5040	11.6815	Foss, Munkedals kommun	SE
+Kolebäck	o	58.6104	13.4200	Österplana, Götene kommun	SE
+Koled	o	59.4674	13.0376	Grums kommun	SE
+Koledet	o	58.2371	11.6532	Röra, Orust kommun	SE
+Kolehus	o	55.9637	13.3739	Billinge, Eslövs kommun	SE
+Kolehålorna	o	58.6997	11.7886	Krokstad, Munkedals kommun	SE
+Kolema	o	56.0071	13.2998	Röstånga, Svalövs kommun	SE
+Kolenskvarn	o	57.6752	18.3393	Visby, Gotland kommun	SE
+Koler	o	65.5008	20.4953	Piteå kommun	SE
+Kolerträsk	o	65.5102	20.4664	Piteå kommun	SE
+Kolerud	o	59.0879	14.2330	Rudskoga, Kristinehamns kommun	SE
+Köle	o	55.8117	14.1727	Maglehem, Kristianstads kommun	SE
+Kölebo	o	57.9210	15.8464	Horn, Kinda kommun	SE
+Kölebo	o	57.9765	16.6121	Västra Ed, Västerviks kommun	SE
+Kölebäck	o	56.8001	15.9104	Madesjö, Nybro kommun	SE
+Kölefors	o	58.0266	15.6572	Kisa, Kinda kommun	SE
+Kölegården	o	56.1263	12.8769	Västra Broby, Åstorps kommun	SE
+Kölemålen	o	57.8376	15.4073	Norra Vi, Ydre kommun	SE
+Kölen	o	59.1589	12.0005	Torrskog, Bengtsfors kommun	SE
+Kölen	o	59.1787	12.4364	Laxarby, Bengtsfors kommun	SE
+Kölen	o	61.7758	15.7606	Färila, Ljusdals kommun	SE
+Kölen	o	61.9186	15.6357	Färila, Ljusdals kommun	SE
+Kölen	o	61.9875	13.0891	Idre, Älvdalens kommun	SE
+Kölen	o	64.9069	19.5045	Norsjö kommun	SE
+Kölen	o	65.3458	21.1596	Piteå kommun	SE
+Köleröd	o	58.0458	11.6241	Klövedal, Tjörns kommun	SE
+Kolehmainen	o	65.1475	25.7299	Oulu, Norra Österbotten	FI
+Kolehmala	o	62.4515	29.2938	Joensuu, Norra Karelen	FI
+Koleraviken	v	63.7199	20.3477	Umeå kommun	SE
+Kolevik	v	56.1140	15.7662	Ramdala, Karlskrona kommun	SE
+Koleviken	v	61.4829	17.0654	Enånger, Hudiksvalls kommun	SE
+Kölebogloet	v	57.9838	16.6255	Västra Ed, Västerviks kommun	SE

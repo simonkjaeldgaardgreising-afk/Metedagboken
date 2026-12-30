@@ -1,0 +1,153 @@
++
+Sār	T	26.1942	50.4819	Northern Governorate	BH	6000
+Río Sar	a	42.7201	-8.6701	Provincia de Pontevedra, Galicien	ES
+Särö	T	57.5069	11.9397	Kungsbacka kommun	SE	2982
+Särna	T	61.6851	13.1343	Älvdalens kommun	SE	675
+Sargodha	T	32.0859	72.6742	Punjab	PK	975886
+Saratov	T	51.5405	45.9901		RU	844858
+Sarajevo	T	43.8486	18.3564	Federation of B&H	BA	696731
+Saransk	T	54.1848	45.1717	Mordvinien	RU	318841
+Sariwŏn-si	T	38.5072	125.7558	North Hwanghae	KP	310100
+Sari	T	36.5633	53.0601	Mazandaran	IR	255396
+Sarrià-Sant Gervasi	T	41.4010	2.1394	Katalonien	ES	147912
+Sarh	T	9.1456	18.3833	Moyen-Chari	TD	138928
+Sarandi	T	-23.4436	-51.8739	Paraná	BR	118455
+Sarapul	T	56.4763	53.7978	Udmurtien	RU	98830
+Sardārshahr	T	28.4406	74.4910	Rajasthan	IN	95911
+Sarov	T	54.9480	43.3152	Nizjnij Novgorod	RU	88000
+Sārni	T	22.1032	78.1716	Madhya Pradesh	IN	86141
+Sarishābāri	T	24.7513	89.8313	Mymensingh Division	BD	81325
+Sarqant	T	45.4132	79.9171	Zhetysu Region	KZ	76919
+Sarai Alamgir	T	32.9049	73.7552	Punjab	PK	73967
+Sarnia	T	42.9787	-82.4041	Ontario	CA	72125
+Saraburi	T	14.5333	100.9167		TH	67763
+Sarandí	T	-34.6816	-58.3464	Buenos Aires	AR	60752
+Sarāvān	T	27.3709	62.3310	Sistan och Baluchistan	IR	60014
+Sarpsborg	T	59.2839	11.1096	Østfold fylke	NO	59038
+Sarcelles	T	48.9974	2.3782	Île-de-France	FR	57979
+Sarasota	T	27.3364	-82.5306	Florida	US	55118
+Sartrouville	T	48.9482	2.1917	Île-de-France	FR	53980
+Sar-e Pul	T	36.2154	65.9325	Sar-e Pol	AF	52121
+Sardhana	T	29.1455	77.6143	Uttar Pradesh	IN	49857
+Sarakhs	T	36.5449	61.1577	Razavikhorasan	IR	46499
+Sardasht	T	36.1552	45.4788	Västazarbaijan	IR	46412
+Sarpol-e Z̄ahāb	T	34.4611	45.8626	Kermanshah	IR	45481
+Sarāb	T	37.9408	47.5367	Östazarbaijan	IR	45031
+Sariaya	T	13.9624	121.5265	Calabarzon	PH	44977
+Sarikei	T	2.1167	111.5167	Sarawak	MY	44039
+Saran	T	49.8025	72.8319	Qaraghandy oblysy	KZ	42552
+Saronno	T	45.6251	9.0352	Lombardiet	IT	38099
+Saray	T	40.5330	49.7168	Abşeron	AZ	37800
+Sārangpur	T	23.5665	76.4731	Madhya Pradesh	IN	37435
+Sarzedo	T	-20.0353	-44.1447	Minas Gerais	BR	36844
+Sarankhola	T	22.3101	89.7911	Khulna	BD	36470
+Saraqib	T	35.8645	36.8059	Idlib	SY	34231
+Şarkîkaraağaç	T	38.0794	31.3664	Isparta	TR	32771
+Sarahs	T	36.5238	61.2148	Achal	TM	31269
+Sarpi	T	45.4827	9.1729	Lombardiet	IT	30985
+Saratoga	T	37.2638	-122.0230	Kalifornien	US	30968
+Sarkhej	T	22.9830	72.5020	Gujarat	IN	30341
+Sardrūd	T	38.0261	46.1476	Östazarbaijan	IR	29739
+Sarny	T	51.3390	26.6069	Rivne Oblast	UA	28865
+Sarno	T	40.8075	14.6215	Kampanien	IT	28837
+Saratoga Springs	T	43.0831	-73.7846	New York	US	27765
+Sarubetsu	T	42.8724	143.3376	Hokkaido	JP	25766
+Saratoga Springs	T	40.3491	-111.9047	Utah	US	25407
+Saraj	T	42.0000	21.3278	Grad Skopje	MK	25379
+Saryaghash	T	41.4604	69.1679	Turkistan	KZ	25139
+Sarrià	T	41.4027	2.1162	Katalonien	ES	24819
+Sarandi	T	-27.9439	-52.9231	Rio Grande do Sul	BR	24763
+Sarreguemines	T	49.1099	7.0675	Grand Est	FR	24446
+Şarkışla	T	39.3519	36.4098	Sivas	TR	23800
+Sarjamda	T	22.7476	86.2257	Jharkhand	IN	23788
+Saranda	T	39.8753	20.0048	Vlorë County	AL	22613	Sarandë
+Sarapāka	T	17.6913	80.8700	Telangana	IN	22149
+Sarauli	T	28.4940	79.0918	Uttar Pradesh	IN	20923
+Sarzana	T	44.1118	9.9622	Ligurien	IT	20435
+Sarwar	T	26.2425	75.1287	Rajasthan	IN	20372
+Saraipali	T	21.3153	83.0063	Chhattisgarh	IN	20043
+Sarigam INA	T	20.2885	72.8503	Gujarat	IN	19903
+Sarāt ‘Abīdah	T	18.0890	43.1320	'Asir	SA	19855
+Sarai Naurang	T	32.8258	70.7811	Nordvästra gränsprovinsen	PK	19694
+Sardulgarh	T	29.6922	75.2361	Punjab	IN	19219
+Saratok	T	1.7333	111.3333	Sarawak	MY	19009
+Sarayköy	T	37.9245	28.9252	Denizli	TR	18937
+Sarstedt	T	52.2349	9.8541	Niedersachsen	DE	18718
+Sarvestān	T	29.2735	53.2203	Fars	IR	18187
+Sarāi Mīr	T	26.0270	82.9184	Uttar Pradesh	IN	17849
+Sarāi Ākil	T	25.3789	81.5104	Uttar Pradesh	IN	17443
+Saraktash	T	51.7874	56.3599	Orenburg	RU	17413
+Sartell	T	45.6216	-94.2069	Minnesota	US	16788
+Sarangpore	T	21.6359	73.0475	Gujarat	IN	16671
+Saran	T	47.9501	1.8760	Centre-Val de Loire	FR	16243
+Sarigerme	T	36.7155	28.7044	Muğla	TR	16000
+Sarai Sidhu	T	30.5948	71.9699	Punjab	PK	15632
+Sarıkamış	T	40.3277	42.5870	Kars	TR	15433
+Sárvár	T	47.2540	16.9352	Vas	HU	15343
+Sāram	T	23.7625	85.8300	Jharkhand	IN	15212
+Sarykemer	T	43.0093	71.5101	Zhambyl	KZ	15132
+Sārangarh	T	21.5861	83.0785	Chhattisgarh	IN	14954
+Sarriguren	T	42.8129	-1.5981	Navarra	ES	14779
+Sarrebourg	T	48.7356	7.0572	Grand Est	FR	14677
+Sarasota Springs	T	27.3089	-82.4795	Florida	US	14395
+Saraikela	T	22.6996	85.9313	Jharkhand	IN	14252
+Sarmi	T	-1.8530	138.7509	Papua	ID	14093
+Saryozek	T	44.3618	77.9728	Zhetysu Region	KZ	13930
+Saraland	T	30.8207	-88.0706	Alabama	US	13906
+Sarāyān	T	33.8602	58.5217	Sydkhorasan	IR	13795
+Sar Bu Taung	T	17.2130	96.2297	Yangonregionen	MM	13649
+Sarria	T	42.7815	-7.4143	Galicien	ES	13508
+Sárbogárd	T	46.8869	18.6204	Fejér	HU	13424
+Sarezzo	T	45.6607	10.1969	Lombardiet	IT	13295
+Saruhanlı	T	38.7345	27.5681	Manisa	TR	12947
+Sarıgöl	T	38.2395	28.6966	Manisa	TR	12794
+Sarābleh	T	33.7677	46.5658	Ilam	IR	12393
+Sarıhamzalı	T	36.9775	35.2253	Adana	TR	11977
+Sárospatak	T	48.3245	21.5738	Borsod-Abaúj-Zemplén	HU	11886
+Sarjāpur	T	12.8598	77.7866	Karnataka	IN	11807
+Sargūr	T	11.9997	76.3961	Karnataka	IN	11425
+Sarakagui	T	5.8190	-6.8044	Bas-Sassandra	CI	11385
+Sarāb-e Tāveh	T	30.5981	51.5768	Kohgiluyeh och Buyer Ahmad	IR	11195
+Saraykent	T	39.6936	35.5111	Yozgat	TR	11175
+Sarlat	T	44.8890	1.2166	New Aquitaine	FR	11126	Sarlat-la-Canéda
+Sarafand	T	33.4495	35.2995	Mohafazat Liban-Sud	LB	10965
+Sarkad	T	46.7500	21.3833	Bekes County	HU	10698
+Sarai Ekdil	T	26.7444	79.0935	Uttar Pradesh	IN	10594
+Sarpang	T	26.8639	90.2674	Sarpang District	BT	10416
+Saravli	T	19.7770	72.7528	Maharashtra	IN	10397
+Sarapuí	T	-23.6406	-47.8247	São Paulo	BR	10369
+Sarnen	T	46.8961	8.2453	Obwalden	CH	10368
+Sarayönü	T	38.2620	32.4046	Konya	TR	10198
+Sardão	T	41.1184	-8.5877	Porto	PT	10092
+Sartana	T	47.1752	37.6918	Donetsk oblast	UA	10070
+Sardis	T	49.1333	-121.9500	British Columbia	CA	10010
+Sarājīq	T	34.0236	44.7420	Diyala	IQ	10000
+Sarupathar	T	26.1926	93.8641	Assam	IN	9931
+Sarupathar	T	26.2060	96.8100	Assam	IN	9827
+Sarmakovo	T	43.7456	43.2003	Kabardinien-Balkarien	RU	9588
+Sarushi	T	33.2167	130.1667	Saga prefektur	JP	9566
+Saron	T	-33.1808	19.0089	Västra Kapprovinsen	ZA	9396
+Sarupathar Bengali	T	27.3406	95.3135	Assam	IN	8752
+Sarbīsheh	T	32.5757	59.7982	Sydkhorasan	IR	8715
+Sarıyahşi	T	38.9835	33.8414	Aksaray	TR	8704
+Sarıçam	T	37.1517	35.5077	Adana	TR	8362
+Sarmiento	T	-45.5869	-69.0689	Chubut	AR	8292
+Sargatskoye	T	55.6101	73.4987	Omsk	RU	8285
+Saraiya	T	24.8012	84.0816	Bihar	IN	8260
+Sarbhog	T	26.4893	90.8843	Assam	IN	8112
+Sarimpur	T	25.5877	83.9933	Bihar	IN	8020
+Sarīla	T	25.7758	79.6753	Uttar Pradesh	IN	8012
+Sardinata	T	8.0829	-72.8007	Norte de Santander	CO	7872
+Sarmeola	T	45.4240	11.8167	Veneto	IT	7797
+La Sarre	T	48.8002	-79.1996	Quebec	CA	7719
+Sarkhonkalāteh	T	36.8915	54.5688	Golestan	IR	7589
+Sarıveliler	T	36.6976	32.6167	Karaman	TR	7507
+Sarangani	T	5.4033	125.4636	Davaoregionen	PH	7506
+Sargaon	T	21.9009	81.9772	Chhattisgarh	IN	7484
+Sarichioi	T	44.9500	28.8500	Tulcea	RO	7483
+Sarukhan	T	40.2917	45.1307	Gegharkunik	AM	7475
+Sărmaşu	T	46.7500	24.1667	Mureș	RO	7371
+Sardārpur	T	22.6655	74.9774	Madhya Pradesh	IN	7293
+Sāragaon	T	21.9865	82.7558	Chhattisgarh	IN	7216
+Sarandí del Yi	T	-33.3500	-55.6333	Durazno	UY	7176
+Sarzeau	T	47.5275	-2.7700	Bretagne	FR	7116

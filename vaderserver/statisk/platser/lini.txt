@@ -1,0 +1,17 @@
+Linia	T	54.4514	17.9345	Pomorze	PL	1405
+Linière	T	46.0001	-70.4157	Quebec	CA	1385
+Liniewo	T	54.0766	18.2267	Pomorze	PL	1052
+Linia	T	44.9039	23.8015	Vâlcea	RO	657
+Linia	T	45.0722	24.4044	Vâlcea	RO	584
+Linia din Vale	T	44.4692	24.3408	Olt	RO	554
+Liniers	T	46.6107	0.5368	New Aquitaine	FR	525
+Jezioro Linie	s	52.3169	14.7840	Lubusz	PL
+Jezioro Liniewskie	s	54.0744	18.2036	Pomorze	PL
+Linie	a	51.2704	4.0013	Zeeland	NL
+Linie	a	51.3026	3.6707	Zeeland	NL
+Linikkalanlammi	s	60.8250	23.6356	Egentliga Tavastland	FI
+Linisch Bach	a	50.0148	7.1853	Rheinland-Pfalz	DE
+Liniņu Ezers	s	55.8172	26.3603	Medumu pagasts, Augšdaugava Municipality	LV
+Liniņš	s	56.7742	26.2642	Praulienas pagasts, Madonas novads	LV
+Līnikas Ezers	s	57.1089	22.2131	Rendas pagasts, Kuldīga Municipality	LV
+Līnītis	s	56.6639	26.1956	Ļaudonas pagasts, Madonas novads	LV

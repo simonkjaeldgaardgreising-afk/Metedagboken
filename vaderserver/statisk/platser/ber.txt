@@ -1,0 +1,151 @@
++
+Bergnäset	T	65.5788	22.0929	Luleå kommun	SE	3604
+Bergsviken	T	65.3123	21.3770	Piteå kommun	SE	2251
+Bergeforsen	T	62.5288	17.3733	Timrå kommun	SE	1787
+Bergby	T	60.9316	17.0377	Gävle kommun	SE	1549
+Bergsjö	T	61.9778	17.0644	Nordanstigs kommun	SE	1292
+Berg	T	58.4908	15.5362	Linköpings kommun	SE	1229
+Bergkvara	T	56.3858	16.0897	Torsås kommun	SE	1021
+Bergshammar	T	58.7405	16.9050	Nyköpings kommun	SE	801
+Bergvik	T	61.2581	16.8258	Söderhamns kommun	SE	719
+Berga	T	57.2187	16.0414	Högsby kommun	SE	713
+Berg	T	58.2199	16.0188	Åtvidabergs kommun	SE
+Berghem	T	57.4655	12.5877	Marks kommun	SE
+Bergsbyn	T	64.7246	21.0925	Skellefteå kommun	SE
+Berlin	T	52.5244	13.4105	State of Berlin	DE	3426354
+Bergen	T	60.3930	5.3242	Vestland fylke	NO	294029
+Berbera	T	10.4396	45.0143	Woqooyi Galbeed	SO	242344
+Berazategui	T	-34.7653	-58.2128	Buenos Aires	AR	180523
+Berezniki	T	59.4091	56.8204	Perm	RU	167748
+Bercham	T	4.6411	101.1393	Perak	MY	150000
+Berrechid	T	33.2655	-7.5875	Casablanca-Settat	MA	149201
+Bertoua	T	4.5773	13.6846	Östra regionen	CM	137993
+Bern	T	46.9481	7.4474		CH	121631
+Bergamo	T	45.6960	9.6672	Lombardiet	IT	121200
+Berkeley	T	37.8716	-122.2728	Kalifornien	US	120972
+Bergedorf	T	53.4846	10.2290	Hamburg	DE	119665
+Berkane	T	34.9200	-2.3200	Oriental	MA	119284
+Berdyansk	T	46.7558	36.7882	Zaporizjzja oblast	UA	106311
+Bergisch Gladbach	T	50.9856	7.1330	Nordrhein-Westfalen	DE	106184
+Berbérati	T	4.2612	15.7922	Mambéré-Kadéï	CF	103713
+Berdsk	T	54.7535	83.0962	Novosibirsk	RU	90250
+Berisso	T	-34.8715	-57.8833	Buenos Aires	AR	88470
+Berestovskyi	T	48.0443	37.8765	Donetsk oblast	UA	80671
+Berdytjiv	T	49.8942	28.5824	Zhytomyr Oblast	UA	73046	Berdychiv
+Berekum	T	7.4534	-2.5840	Bono	GH	70536
+Bergen op Zoom	T	51.4950	4.2917	Noord-Brabant	NL	66256
+Beruniy	T	41.6911	60.7525	Karakalpakstan	UZ	66090
+Bertioga	T	-23.8544	-46.1386	São Paulo	BR	64723
+Bergheim	T	50.9557	6.6399	Nordrhein-Westfalen	DE	63558
+Berat	T	40.7058	19.9522	Berat County	AL	62232
+Berlin Köpenick	T	52.4425	13.5823	State of Berlin	DE	59561
+Pergamon	T	39.1207	27.1805	İzmir	TR	57200	Bergama
+Berwyn	T	41.8506	-87.7937	Illinois	US	56368
+Berrouaghia	T	36.1352	2.9108	Medea	DZ	55775
+Berëzovskiy	T	55.6695	86.2749	Kemerovo	RU	55000
+Bergkamen	T	51.6163	7.6445	Nordrhein-Westfalen	DE	52329
+Berwick	T	-38.0333	145.3500	Victoria	AU	50298
+Berastagi	T	3.1947	98.5089	Sumatera Utara	ID	48244
+Beryozovsky	T	56.9083	60.8019	Sverdlovsk	RU	47000
+Berchem	T	51.1902	4.4326	Flandern	BE	43511
+Beringen	T	51.0495	5.2261	Flandern	BE	40930
+Bera	T	24.0782	89.6326	Rajshahi	BD	39604
+Bermejo	T	-22.7321	-64.3372	Tarija	BO	35411
+Bernau bei Berlin	T	52.6798	13.5871	Brandenburg	DE	34866
+Beruwala	T	6.4788	79.9828	Västprovinsen	LK	34250
+Bernburg	T	51.7946	11.7401	Sachsen-Anhalt	DE	32113
+Berasia	T	23.6313	77.4335	Madhya Pradesh	IN	30951
+Berriane	T	32.8265	3.7669	Ghardaia	DZ	30170
+Bergen	T	52.6692	4.7042	Nordholland	NL	29715
+Bergerac	T	44.8516	0.4817	New Aquitaine	FR	28317
+Berriozábal	T	16.7994	-93.2722	Chiapas	MX	28128
+Berlin-Friedenau	T	52.4713	13.3281	State of Berlin	DE	27998	Friedenau
+Bergenfield	T	40.9276	-73.9974	New Jersey	US	27621
+Berghäll	T	60.1843	24.9503	Nyland	FI	27051	Kallio
+Berber	T	18.0216	33.9830	Nahr an-Nil	SD	26203
+Berruguete	T	40.4596	-3.7050	regionen Madrid	ES	25694
+Berchem-Sainte-Agathe	T	50.8657	4.2956	Brysselregionen	BE	25162
+Bereket	T	39.2446	55.5154	Balkan	TM	24500
+Bereznyaky	T	50.4263	30.6022	Kyiv City	UA	24497
+Berehove	T	48.2051	22.6445	Transkarpatiens oblast	UA	23325
+Berkhamsted	T	51.7604	-0.5653	England	GB	21997
+Beroun	T	49.9638	14.0720	Mellersta Böhmen	CZ	21744
+Berestyn	T	49.3776	35.4449	Charkiv oblast	UA	21426
+Berëzovka	T	56.0371	93.1268	Krasnojarsk	RU	20913
+Bergneustadt	T	51.0250	7.6560	Nordrhein-Westfalen	DE	20567
+Berkel en Rodenrijs	T	51.9931	4.4787	Sydholland	NL	20189
+Beruri	T	-3.8983	-61.3731	Amazonas	BR	20093
+Berrahal	T	36.8353	7.4533	Annaba	DZ	19294
+Berea	T	41.3662	-81.8543	Ohio	US	18874
+Beroroha	T	-21.6667	45.1667	Atsimo-Andrefana	MG	18632
+Bergeijk	T	51.3192	5.3583	Noord-Brabant	NL	18181
+Berezhany	T	49.4458	24.9369	Ternopil oblast	UA	17697
+Bermo	T	23.7878	85.9353	Jharkhand	IN	17401
+Berga	T	42.1043	1.8463	Katalonien	ES	17160
+Bermeo	T	43.4209	-2.7215	Baskien	ES	16937
+Beri Khās	T	28.7015	76.5771	Haryana	IN	16727
+Bergschenhoek	T	51.9900	4.4986	Sydholland	NL	16579
+Berezan	T	50.3107	31.4677	Kyiv Oblast	UA	16202
+Berck-Plage	T	50.4070	1.5645	Hauts-de-France	FR	15675
+Berck	T	50.4000	1.6000	Hauts-de-France	FR	15609
+Béré	T	9.3202	16.1552	Tandjilé	TD	15431
+Berkley	T	42.5031	-83.1835	Michigan	US	15268
+Berja	T	36.8469	-2.9497	Andalusien	ES	15035
+Berkovitsa	T	43.2374	23.1251	Montana	BG	15027
+Berea	T	-29.8518	30.9934	KwaZulu-Natal	ZA	15000
+Berea	T	37.5687	-84.2963	Kentucky	US	14882
+Bergara	T	43.1151	-2.4175	Baskien	ES	14707
+Berettyóújfalu	T	47.2236	21.5366	Hajdú-Bihar	HU	14614
+Bercy	T	48.8383	2.3817	Île-de-France	FR	14427
+Berea	T	34.8854	-82.4560	South Carolina	US	14295
+Berkeley Heights	T	40.6834	-74.4427	New Jersey	US	14179
+Berre-l'Étang	T	43.4781	5.1704	Provence-Alpes-Côte d'Azur	FR	14062
+Berlare	T	51.0333	4.0000	Flandern	BE	13853
+Berovo	T	41.7018	22.8572		MK	13847
+Bergen	T	52.8084	9.9637	Niedersachsen	DE	13609
+Bergen Beach	T	40.6204	-73.9068	New York	US	13596
+Bergen auf Rügen	T	54.4182	13.4335	Mecklenburg-Vorpommern	DE	13457
+Bermejo	T	-32.8673	-68.7795	Mendoza	AR	13428
+Berezne	T	51.0034	26.7462	Rivne Oblast	UA	13280
+Beryslav	T	46.8385	33.4266	Kherson	UA	12417
+Bernay	T	49.0889	0.5986	Normandie	FR	12399
+Bershad	T	48.3635	29.5146	Vinnytsia oblast	UA	12205
+Berghofen	T	51.4669	7.5286	Nordrhein-Westfalen	DE	12075
+Berwick-upon-Tweed	T	55.7687	-2.0054	England	GB	12043	Berwick-Upon-Tweed
+Berīwāla	T	28.7046	72.6419	Rajasthan	IN	11831
+Bernardino de Campos	T	-23.0131	-49.4742	São Paulo	BR	11607
+Bernissart	T	50.4746	3.6496	Vallonien	BE	11588
+Berlín	T	13.5000	-88.5333	Usulutan	SV	11313
+Bereeda	T	11.8704	51.0579	Bari	SO	11262
+Berkley	T	39.8044	-105.0261	Colorado	US	11207
+Berane	T	42.8433	19.8728		ME	11073
+Bernardo de Irigoyen	T	-26.2554	-53.6468	Misiones	AR	10889
+Bernalda	T	40.4126	16.6892	Basilicate	IT	10763
+Bereket	T	37.8364	58.9077	Achal	TM	10597
+Berlaar	T	51.1176	4.6584	Flandern	BE	10370
+Bernolákovo	T	48.2007	17.3019	Bratislava	SK	10296
+Berwick	T	41.0545	-76.2333	Pennsylvania	US	10223
+Berani	T	25.7850	68.8075	Sindh	PK	9975
+Bergstedt	T	53.6711	10.1269	Hamburg	DE	9845
+Berilo	T	-16.9517	-42.4656	Minas Gerais	BR	9826
+Bernex	T	46.1765	6.0754	Genève	CH	9759
+Berhait	T	24.8900	87.6073	Jharkhand	IN	9753
+Berezivka	T	47.2004	30.9094	Odessa oblast	UA	9644
+Berca	T	45.2833	26.6833	Buzău	RO	9479
+Berlin	T	44.4687	-71.1851	New Hampshire	US	9367
+Beruas	T	4.5000	100.7833	Perak	MY	9268
+Bertem	T	50.8640	4.6292	Flandern	BE	9215
+Bermejillo	T	25.8885	-103.6214	Durango	MX	9149
+Berkeley	T	38.7545	-90.3312	Missouri	US	9073
+Bernareggio	T	45.6478	9.4050	Lombardiet	IT	9061
+Berala	T	-33.8720	151.0339	New South Wales	AU	8974
+Bernalillo	T	35.3000	-106.5511	New Mexico	US	8843
+Berndorf	T	47.9457	16.1097	Niederösterreich	AT	8815
+Berching	T	49.1069	11.4414	Bayern	DE	8696
+Bernards Heath	T	51.7609	-0.3337	England	GB	8200
+Berriozar	T	42.8307	-1.6665	Navarra	ES	8199
+Berkeley Vale	T	-33.3500	151.4333	New South Wales	AU	8198
+Bertrix	T	49.8560	5.2554	Vallonien	BE	8063
+Beregovoy	T	55.1730	73.2198	Omsk	RU	7961
+Bersenbrück	T	52.5502	7.9483	Niedersachsen	DE	7958
+Bernardsville	T	40.7187	-74.5693	New Jersey	US	7801

@@ -1,0 +1,654 @@
+Vättern	S	58.3121	14.4388	flera kommuner	SE
+Vattholma	T	60.0213	17.7354	Uppsala kommun	SE	1410
+Vattjom	T	62.3678	17.0339	Sundsvalls kommun	SE	563
+Vatutino	T	55.8844	37.6906	Moskva	RU	50000
+Vattiyūrkāvu	T	8.5247	76.9889	Kerala	IN	47187
+Vattalkundu	T	10.1607	77.7588	Tamil Nadu	IN	22928
+Vaterstetten	T	48.1054	11.7683	Bayern	DE	21007
+Vathirairuppu	T	9.6353	77.6389	Tamil Nadu	IN	16784
+Vatomandry	T	-19.3302	48.9779	Atsinanana	MG	16771
+Vatra Dornei	T	47.3500	25.3667	Suceava	RO	16054
+Vatakemuri	T	10.4176	76.1542	Kerala	IN	9585
+Vatutinki	T	55.4965	37.3299	Moskva	RU	9502
+Vätra Hertonäs	T	60.2074	25.0398	Nyland	FI	8626	Länsi-Herttoniemi
+Hallonnäs	T	60.1503	24.8825	Nyland	FI	8509	Vattuniemi
+Vatukoula	T	-17.5014	177.8498	Västra divisionen	FJ	5580
+Vathí	T	38.4049	23.6033	Central Greece	GR	5029
+Vatra Moldoviţei	T	47.6500	25.5667	Suceava	RO	4653
+Vativellupalli	T	16.2479	78.7976	Telangana	IN	4544
+Vaţa de Jos	T	46.1833	22.6000	Hunedoara	RO	4239
+Vatra	T	47.0746	28.7369	Chișinău Municipality	MD	3391
+Vatan	T	39.5475	44.0668	Ağrı	TR	3124
+Vätti	T	60.4694	22.2536	Egentliga Finland	FI	2990
+Vataša	T	41.4169	22.0189	Kavadarci	MK	2802
+Vatne	T	62.5583	6.6171	Møre og Romsdal	NO	2439
+Vătava	T	46.9667	24.7667	Mureș	RO	2099
+Vathýlakkos	T	40.7694	22.7088	Mellersta Makedonien	GR	2002
+Vatan	T	47.0745	1.8101	Centre-Val de Loire	FR	1970
+Vathy	T	37.7469	26.9832	North Aegean	GR	1888	Vathý
+Vathý	T	37.7642	23.4801	Attica	GR	1495
+Vatutine	T	49.7790	35.9690	Charkiv oblast	UA	1273
+Vatouo	T	7.0806	-8.1134	Montagnes	CI	1164
+Vatheianós Kámpos	T	35.3210	25.2442	Kreta	GR	946
+Vatteville-la-Rue	T	49.5000	0.6833	Normandie	FR	921
+Vattaro	T	45.9939	11.2179	Sydtyrolen	IT	868
+Vatikanstaden	T	41.9027	12.4541		VA	829	Vatican City
+Vatterode	T	51.5994	11.4322	Sachsen-Anhalt	DE	709
+Vatsouniá	T	39.4098	21.5857	Thessaly	GR	615
+Vatici	T	47.3397	28.6238	Orhei rajon	MD	587
+Vatoússa	T	39.2256	26.0513	North Aegean	GR	574
+Vattetot-sous-Beaumont	T	49.6250	0.4466	Normandie	FR	505
+Lilla vatten	s	58.2479	12.0737	Forshälla, Uddevalla kommun	SE
+Nedre Vättern	s	59.7807	15.6430	Skinnskatteberg, Skinnskattebergs kommun	SE
+Nedre Vättern	s	59.8170	15.6858	Skinnskatteberg, Skinnskattebergs kommun	SE
+Södra Vattenkonsten	s	59.4347	13.0928	Grums kommun	SE
+Vatared sjö	s	57.4545	12.3372	Tostared, Marks kommun	SE
+Vatavaaranjärvet	s	67.3071	20.8795	Gällivare kommun	SE
+Vatbosjön	s	60.2667	16.5000	Dalarna	SE
+Vatebobäcken	a	60.2543	16.4962	By, Avesta kommun	SE
+Vatebosjön	s	60.2715	16.5061	By, Avesta kommun	SE
+Vathaanjoki	a	67.7438	21.2646	Kiruna kommun	SE
+Vathaanjärvet	s	67.7917	21.2192	Kiruna kommun	SE
+Vathaanjärvi	s	67.7555	21.2397	Kiruna kommun	SE
+Vathaanjärvi	s	67.7822	21.3354	Kiruna kommun	SE
+Vatjoforsen	a	65.3684	17.5372	Sorsele kommun	SE
+Vatjoforsen	s	65.3698	17.5098	Sorsele kommun	SE
+Vatjom	s	65.2220	15.7411	Vilhelmina kommun	SE
+Vatjosjön	s	65.7730	15.8501	Sorsele kommun	SE
+Vatjotjärnen	s	65.3771	17.5299	Sorsele kommun	SE
+Vatjoträskbäcken	a	65.4714	17.1002	Sorsele kommun	SE
+Vatjoträsket	s	65.4631	17.1602	Sorsele kommun	SE
+Vatjärnen	s	62.0034	16.7501	Bjuråker, Hudiksvalls kommun	SE
+Vattabäcken	a	60.8240	15.5196	Leksand, Leksands kommun	SE
+Vattbäcken	a	60.0283	14.2216	Rämmen, Filipstads kommun	SE
+Vattenbergstjärnen	s	63.2245	16.1668	Ragunda kommun	SE
+Vattenbrogölen	s	56.8900	13.1878	Torup, Hylte kommun	SE
+Vattenbäcken	a	64.4833	15.3958	Tåsjö, Strömsunds kommun	SE
+Vattendelarglaciären	s	67.3557	17.4373	Jokkmokk, Jokkmokks kommun	SE
+Vattenhålet	s	59.3060	12.4341	Sillerud, Årjängs kommun	SE
+Vattenledningskärret	s	59.0669	17.3843	Vårdinge, Södertälje kommun	SE
+Vattenledningssjön	s	59.7651	18.1603	Gottröra, Norrtälje kommun	SE
+Vattenledningstjärnen	s	64.4773	16.5115	Vilhelmina kommun	SE
+Vattenledningstjärnen	s	64.6702	17.4537	Vilhelmina kommun	SE
+Vattenledningstjärnen	s	65.3098	16.7339	Stensele, Storumans kommun	SE
+Vattenlustig	s	59.9739	14.1223	Nordmark, Filipstads kommun	SE
+Vattenlösen	s	59.8598	14.7793	Hjulsjö, Hällefors kommun	SE
+Vattenmellumtjärnet	s	58.8388	11.4609	Lur, Tanums kommun	SE
+Vattenmyrbäcken	a	59.5665	12.2946	Karlanda, Årjängs kommun	SE
+Vattensjön	s	62.5759	15.3996	Borgsjö, Ånge kommun	SE
+Vattenstasjön	s	60.1496	18.2385	Hökhuvud, Östhammars kommun	SE
+Vattentagstjärnen	s	61.3686	14.7358	Orsa kommun	SE
+Vattentjärnen	s	62.3713	12.6716	Tännäs, Härjedalens kommun	SE
+Vattentjärnen	s	62.9683	17.3856	Ytterlännäs, Kramfors kommun	SE
+Vattentjärnen	s	65.6000	19.2797	Arvidsjaur, Arvidsjaurs kommun	SE
+Vattentjärnen	s	65.6390	19.3852	Arvidsjaur, Arvidsjaurs kommun	SE
+Vattenån	a	62.5536	15.5270	Borgsjö, Ånge kommun	SE
+Vattenån	a	62.7926	17.5028	Viksjö, Härnösands kommun	SE
+Vattenån	a	62.9745	17.3958	Ytterlännäs, Kramfors kommun	SE
+Vatteråsbäcken	a	62.1872	14.5839	Älvros, Härjedalens kommun	SE
+Vattholmaån	a	60.0364	17.7394	Lena, Uppsala kommun	SE
+Vatthulta sjö	s	57.7348	12.7559	Sandhult, Borås kommun	SE
+Vatthultsbäcken	a	57.7443	12.7499	Sandhult, Borås kommun	SE
+Vatthyttsbäcken	a	60.0395	16.6207	Möklinta, Sala kommun	SE
+Vattjärnen	s	59.4932	12.5599	Glava, Arvika kommun	SE
+Vattjärnen	s	60.2397	16.4714	By, Avesta kommun	SE
+Vattlasjö	s	57.5596	13.7007	Norra Unnaryd, Jönköpings kommun	SE
+Vattlaven	s	61.2194	15.3455	Ore, Rättviks kommun	SE
+Vattlegöl	s	57.3241	16.0606	Kristdala, Oskarshamns kommun	SE
+Vattlångsjön	s	61.9000	17.1167	Gävleborg	SE
+Vattlångssjön	s	61.8987	17.1168	Harmånger, Nordanstigs kommun	SE
+Vattlångsån	a	61.8994	17.0769	Harmånger, Nordanstigs kommun	SE
+Vattnaretjärnen	s	58.8081	11.6380	Naverstad, Tanums kommun	SE
+Vattnaretjärnen	s	58.8239	11.6472	Naverstad, Tanums kommun	SE
+Vattnaretjärnet	s	59.4528	12.2556	Silbodal, Årjängs kommun	SE
+Vattnaån	a	63.2559	17.3667	Sollefteå kommun	SE
+Vattnemyrbäcken	a	59.9868	12.4290	Eda kommun	SE
+Vattnerödsjön	s	58.5341	11.7581	Hede, Munkedals kommun	SE
+Vattneslobblet	s	65.6500	19.3074	Arvidsjaur, Arvidsjaurs kommun	SE
+Vattnet	a	61.0667	15.6167	Dalarna	SE
+Vattnetjärnen	s	58.8747	11.7434	Töftedal, Dals-Ed kommun	SE
+Vattnetjärnen	s	59.0098	12.0401	Håbol, Dals-Ed kommun	SE
+Vattnetjärnet	s	58.8267	12.1864	Bäcke, Bengtsfors kommun	SE
+Vattra	s	59.9813	14.5312	Hällefors kommun	SE
+Vattrå	s	61.7288	17.3821	Rogsta, Hudiksvalls kommun	SE
+Vattrångstjärnen	s	61.9016	17.2077	Harmånger, Nordanstigs kommun	SE
+Vattrångsån	a	61.9052	17.1609	Harmånger, Nordanstigs kommun	SE
+Vattråspussarna	s	61.5954	17.0851	Njutånger, Hudiksvalls kommun	SE
+Vattsjön	s	60.6702	16.3840	Ovansjö, Sandvikens kommun	SE
+Vattstickbäcken	a	61.2306	13.1123	Transtrand, Malung-Sälens kommun	SE
+Vattubäck	a	61.1000	13.8167	Dalarna	SE
+Vattubäcken	a	60.5400	13.5746	Malung, Malung-Sälens kommun	SE
+Vattubäcken	a	61.1026	13.8230	Älvdalen, Älvdalens kommun	SE
+Vattubäcken	a	63.4739	18.0154	Anundsjö, Örnsköldsviks kommun	SE
+Vattubäcken	a	64.1801	16.6942	Dorotea kommun	SE
+Vattubäcktjärnen	s	64.1767	16.7010	Dorotea kommun	SE
+Vattudalsbäcken	a	60.8020	14.4628	Sollerön, Mora kommun	SE
+Vattudalstjärnen	s	63.7221	16.5104	Fjällsjö, Strömsunds kommun	SE
+Vattufallsgraven	a	65.8275	22.0611	Nederluleå, Luleå kommun	SE
+Vattugroven	a	65.1582	20.7144	Byske, Skellefteå kommun	SE
+Vattuhalstjärnen	s	63.6619	18.3567	Björna, Örnsköldsviks kommun	SE
+Vattuhon	a	61.3555	13.6190	Älvdalen, Älvdalens kommun	SE
+Vattukärret	s	64.9455	17.8473	Stensele, Storumans kommun	SE
+Vattukärret	s	65.2650	20.2911	Jörn, Skellefteå kommun	SE
+Vattuledningsbäcken	a	64.9592	17.3101	Stensele, Storumans kommun	SE
+Vattuledningstjärnen	s	65.5862	17.5687	Sorsele kommun	SE
+Vattumyrbäck	a	61.2018	13.8861	Älvdalen, Älvdalens kommun	SE
+Vattumyrbäcken	a	63.9866	16.6716	Bodum, Strömsunds kommun	SE
+Vattumyrtjärnen	s	64.4472	19.5314	Degerfors, Vindelns kommun	SE
+Vattuporbäcken	a	62.1929	16.5021	Hassela, Nordanstigs kommun	SE
+Vattusjön	s	65.3262	20.6016	Piteå kommun	SE
+Vattutjärnarna	s	62.3079	16.2510	Torp, Ånge kommun	SE
+Vattutjärnbäcken	a	61.4936	13.7539	Älvdalen, Älvdalens kommun	SE
+Vattutjärnbäcken	a	64.2344	19.2574	Degerfors, Vindelns kommun	SE
+Vattutjärnen	s	61.0469	14.9413	Mora kommun	SE
+Vattutjärnen	s	61.4871	13.7562	Älvdalen, Älvdalens kommun	SE
+Vattutjärnen	s	64.2294	19.2572	Degerfors, Vindelns kommun	SE
+Vattutjärnsbäcken	a	62.3092	16.2356	Torp, Ånge kommun	SE
+Vattuträsket	s	65.9654	22.3198	Råneå, Luleå kommun	SE
+Vattvasselbäcken	a	61.5554	14.2474	Mora kommun	SE
+Vátjuoblierieke	s	65.4673	17.1318	Sorsele kommun	SE
+Vátjuoguojkka	a	65.3680	17.5372	Sorsele kommun	SE
+Vátjuojuhka	a	65.7864	15.7426	Sorsele kommun	SE
+Vátjuojuhkka	s	65.7800	15.7359	Sorsele kommun	SE
+Vátjuojávrejuhka	a	65.4711	17.1004	Sorsele kommun	SE
+Vátjuojávrrie	s	65.4624	17.1602	Sorsele kommun	SE
+Vátjuojávrrie	s	65.7732	15.8461	Sorsele kommun	SE
+Vátjuojávrátje	s	65.3771	17.5302	Sorsele kommun	SE
+Västra Vattensjön	s	62.5399	15.4334	Borgsjö, Ånge kommun	SE
+Västra Vattensjön	s	63.1417	13.1973	Undersåker, Åre kommun	SE
+Västra Vattnan	s	62.3500	12.6167	Jämtland	SE
+Vätskavattnet	s	59.2336	14.2764	Visnum, Kristinehamns kommun	SE
+Vättaflogen	s	57.4337	13.3129	Ambjörnarp, Tranemo kommun	SE
+Vättbäcken	a	60.0509	14.2026	Rämmen, Filipstads kommun	SE
+Vättensjön	s	57.6208	12.7208	Seglora, Borås kommun	SE
+Vättern	s	59.3033	18.8383	Djurö, Värmdö kommun	SE
+Vättern	s	59.5165	14.0641	Lungsund, Storfors kommun	SE
+Vättersjöarna	s	58.1030	14.1355	Brandstorp, Habo kommun	SE
+Vättersjöbäcken	a	58.1110	14.1447	Brandstorp, Habo kommun	SE
+Vättjärnbäcken	a	63.5374	18.4624	Björna, Örnsköldsviks kommun	SE
+Vättjärnen	s	63.5381	18.4535	Björna, Örnsköldsviks kommun	SE
+Vättkättorna	s	59.4470	12.2103	Silbodal, Årjängs kommun	SE
+Vättlandsån	a	58.8927	11.2991	Skee, Strömstads kommun	SE
+Vättnesbäcken	a	57.2690	12.6501	Karl Gustav, Varbergs kommun	SE
+Vättneskärr	s	57.2536	12.6422	Karl Gustav, Varbergs kommun	SE
+Vättnet	a	57.8411	14.0225	Bankeryd, Jönköpings kommun	SE
+Vättnet	a	57.8997	13.3091	Hällstad, Ulricehamns kommun	SE
+Vätösundet	s	59.7993	18.8873	Vätö, Norrtälje kommun	SE
+Våta graven	s	58.5305	14.5180	Karlsborg, Karlsborgs kommun	SE
+Våtahallsbäcken	a	57.3156	12.7826	Älekulla, Marks kommun	SE
+Våtasjö	s	57.9114	13.0660	Molla, Herrljunga kommun	SE
+Våtbäcken	a	64.1471	20.5311	Bygdeå, Robertsfors kommun	SE
+Våtflobäcken	a	62.7722	15.9258	Hällesjö, Bräcke kommun	SE
+Våthultsån	a	57.3212	13.4313	Våthult, Gislaveds kommun	SE
+Våtmyrbäcken	a	61.0081	13.1681	Lima, Malung-Sälens kommun	SE
+Våtmyrbäcken	a	63.1073	16.1556	Ragunda kommun	SE
+Våtmyrbäcken	a	63.4712	12.8572	Åre kommun	SE
+Våtmyrbäcken	a	63.6535	14.2021	Offerdal, Krokoms kommun	SE
+Våtmyrbäcken	a	63.8352	14.9672	Laxsjö, Krokoms kommun	SE
+Våtmyrbäcken	a	64.7335	20.0063	Norsjö kommun	SE
+Våtmyrbäcken	a	64.9612	21.0059	Byske, Skellefteå kommun	SE
+Våtmyrbäcken	a	64.9985	19.6087	Norsjö kommun	SE
+Våtråbäcken	a	63.0065	16.7187	Fors, Ragunda kommun	SE
+Våtråsbäcken	a	61.9564	15.9675	Ljusdal, Ljusdals kommun	SE
+Våtsjön	s	59.2866	14.6587	Karlskoga kommun	SE
+Våtsjön	s	59.2941	14.6325	Karlskoga kommun	SE
+Våtsjön	s	60.5598	12.7868	Södra Finnskoga, Torsby kommun	SE
+Våtsjöälven	a	59.2998	14.6190	Karlskoga kommun	SE
+Våtsjöån	a	60.5354	12.7814	Södra Finnskoga, Torsby kommun	SE
+Våtslåttjärnen	s	62.0651	14.9935	Ytterhogdal, Härjedalens kommun	SE
+Våtstock	s	61.7363	17.2551	Hälsingtuna, Hudiksvalls kommun	SE
+Våtsundbäcken	a	60.9066	13.4477	Lima, Malung-Sälens kommun	SE
+Våtängsträsket	s	59.3015	18.3671	Ingarö, Värmdö kommun	SE
+Våtån	a	60.6742	14.9130	Leksand, Leksands kommun	SE
+Östra Vattensjön	s	62.5432	15.4836	Borgsjö, Ånge kommun	SE
+Östra Vattensjön	s	63.1340	13.2060	Undersåker, Åre kommun	SE
+Östra Vattnan	s	62.3167	12.7000	Jämtland	SE
+Övre Vättern	s	59.8596	15.6762	Skinnskatteberg, Skinnskattebergs kommun	SE
+Vat Burn	a	57.0667	-2.9333	Aberdeenshire, Skottland	GB
+Vataanjoki	a	62.0053	25.0007	Jämsä, Mellersta Finland	FI
+Vataanjoki	a	62.0686	25.0183	Jämsä, Mellersta Finland	FI
+Vatajanjoki	a	62.1395	22.9860	Luoteis-Pirkanmaa, Birkaland	FI
+Vatajanjärvi	s	62.1454	22.9338	Luoteis-Pirkanmaa, Birkaland	FI
+Vatajanlammi	s	61.5241	23.1666	Lounais-Pirkanmaa, Birkaland	FI
+Vatalammi	s	60.6873	23.7552	Egentliga Tavastland	FI
+Vatalanlampi	s	61.9830	28.0801	Savonlinna, Södra Savolax	FI
+Vataniáda Réma	a	39.2100	21.3478	Nomós Ártas, Epirus	GR
+Vatasenlammit	s	64.5456	28.4119	Kajaani, Kajanaland	FI
+Vatavesi	s	61.9461	23.0686	Luoteis-Pirkanmaa, Birkaland	FI
+Vateikkopuro	a	65.3693	29.2109	Kehys-Kainuu, Kajanaland	FI
+Vaterinlammit	s	64.7390	28.1889	Kehys-Kainuu, Kajanaland	FI
+Vaterinlampi	s	64.7412	28.1571	Kehys-Kainuu, Kajanaland	FI
+Vatheiá Choúni Réma	a	36.8660	22.7130	Peloponnese	GR
+Vatheiá Lagkáda	a	38.2071	25.9268	Chios, North Aegean	GR
+Vathuhdanoja	a	60.6513	25.6765	Porvoo, Nyland	FI
+Vathyrrévmatos Réma	a	39.4803	21.3272	Trikala, Thessaly	GR
+Vathyrýako Réma	a	35.4770	24.0265	Kreta	GR
+Vathírema	a	41.3500	24.5667		GR
+Vathírrema	a	35.5026	24.1219	Nomós Chaniás, Kreta	GR
+Vathý Chantáki	a	36.9220	22.7065	Peloponnese	GR
+Vathý Lagkáda	a	38.2259	25.9240	Chios, North Aegean	GR
+Vathý Potámi	a	35.2167	26.0843	Kreta	GR
+Vathý Ryáki	a	35.3462	23.5375	Kreta	GR
+Vathý Ryáki Réma	a	35.0311	25.5847	Kreta	GR
+Vathý Réma	a	34.9517	24.7549	Kreta	GR
+Vathý Réma	a	36.6557	23.0251	Peloponnese	GR
+Vathý Réma	a	39.1818	23.8783	Thessaly	GR
+Vathýlakka Réma	a	36.8896	27.1951	Dodecanese, South Aegean	GR
+Vathýrema	a	38.0663	23.1540	Attica	GR
+Vathýs Potamós	a	36.8408	27.0648	Dodecanese, South Aegean	GR
+Vathýs Potamós	a	38.2346	26.0179	Chios, North Aegean	GR
+Vathýs Potamós	a	38.2930	25.9532	Chios, North Aegean	GR
+Vatiajärvi	s	62.4823	25.8929	Österbotten	FI
+Vatijärvi	s	61.2319	25.0912	Hämeenlinna, Egentliga Tavastland	FI
+Vatijärvi	s	61.6759	25.0597	Tampere, Birkaland	FI
+Vatilampi	s	60.2590	24.3132	Nyland	FI
+Vatilampi	s	62.2256	30.6657	Keski-Karjala, Norra Karelen	FI
+Vatilampi	s	62.3806	26.9002	Pieksämäki, Södra Savolax	FI
+Vatilampi	s	64.6908	29.8048	Kehys-Kainuu, Kajanaland	FI
+Vatilampi	s	64.6971	28.8116	Kehys-Kainuu, Kajanaland	FI
+Vatilampi	s	64.9704	28.4300	Kehys-Kainuu, Kajanaland	FI
+Vatilampi	s	65.7071	29.8003	Koillismaa, Norra Österbotten	FI
+Vatilampi	s	65.7310	29.4092	Koillismaa, Norra Österbotten	FI
+Vatilampi	s	65.9022	29.0124	Koillismaa, Norra Österbotten	FI
+Vatilampi	s	66.3772	29.4164	Koillismaa, Norra Österbotten	FI
+Vatina	a	55.5235	21.5228		LT
+Vatioja	a	65.7327	27.5607	Oulunkaari, Norra Österbotten	FI
+Vatioja	a	68.0564	24.0572	Tunturi-Lappi, Lappland	FI
+Vatipuro	a	65.0444	28.7975	Kehys-Kainuu, Kajanaland	FI
+Vatja-apaja	a	67.5203	26.3912	Pohjois-Lappi, Lappland	FI
+Vatja-apajanlampi	s	67.5227	26.3687	Pohjois-Lappi, Lappland	FI
+Vatjärvi	s	61.3697	25.1664	Lahti, Päijänne-Tavastland	FI
+Vatjødn	s	58.5905	6.7641	Sirdal, Agder fylke	NO
+Vatjønn	s	59.9834	8.4098	Tinn, Telemark fylke	NO
+Vatjørna	s	60.5328	5.0130	Askøy, Vestland fylke	NO
+Vatlandstjødn	s	58.2832	6.8114	Kvinesdal, Agder fylke	NO
+Vatlandstjørna	s	58.3438	6.1886	Sokndal, Rogaland fylke	NO
+Vatlandsvann	s	58.1919	7.0449	Lyngdal, Agder fylke	NO
+Vatlandsvatnet	s	58.1921	7.0449	Lyngdal, Agder fylke	NO
+Vatlandsvatnet	s	58.2266	6.8996	Kvinesdal, Agder fylke	NO
+Vatlandsvatnet	s	59.2668	5.9992	Stavanger, Rogaland fylke	NO
+Vatn-700	s	66.8313	14.0443	Meløy, Nordland fylke	NO
+Vatn-tjønna	s	61.3513	10.5482	Øyer, Innlandet fylke	NO
+Vatnadalsbekken	a	59.5526	5.6747	Vindafjord, Rogaland fylke	NO
+Vatnadalsvatnet	s	59.7320	6.0511	Etne, Vestland fylke	NO
+Vatnadalsvatnet	s	59.7463	6.1646	Etne, Vestland fylke	NO
+Vatnadalsvatnet	s	60.1823	5.9169	Kvam, Vestland fylke	NO
+Vatnakvamsvatnet	s	59.4648	5.7799	Vindafjord, Rogaland fylke	NO
+Vatnakvísl	a	64.0854	-18.9297	Syd	IS
+Vatnakvísl	a	66.0379	-15.9142	Nordöst	IS
+Vatnalandsvatnet	s	59.1950	5.4378	Bokn, Rogaland fylke	NO
+Vatnalautavatn	s	66.0328	-21.8895	Västfjordarna	IS
+Vatnalivatnet	s	60.2860	7.0683	Ullensvang, Vestland fylke	NO
+Vatnamót	s	63.7724	-17.6076	Syd	IS
+Vatnan	s	58.5921	7.2424	Hægebostad, Agder fylke	NO
+Vatnan	s	70.5292	30.5810	Båtsfjord, Finnmark fylke	NO
+Vatnarbekken	a	60.4427	12.3854	Grue, Innlandet fylke	NO
+Vatnartjern	s	59.6371	11.6647	Marker, Østfold fylke	NO
+Vatnartjønnan	s	59.6483	8.6788	Hjartdal, Telemark fylke	NO
+Vatnarvatnet	s	59.5169	9.1258	Midt-Telemark, Telemark fylke	NO
+Vatnasetvatnet	s	60.2532	6.6716	Ullensvang, Vestland fylke	NO
+Vatnasetvatnet	s	60.4298	6.8604	Ullensvang, Vestland fylke	NO
+Vatnasetvatnet	s	60.5496	6.7959	Voss, Vestland fylke	NO
+Vatnasetvatnet	s	60.7003	6.6944	Voss, Vestland fylke	NO
+Vatnaskreda	a	61.3192	6.5631	Sogndal, Vestland fylke	NO
+Vatnaskredgrovi	a	61.3245	6.5444	Sogndal, Vestland fylke	NO
+Vatnastykki	s	66.1568	-15.8631	Nordöst	IS
+Vatnastykki	s	66.2760	-16.0010	Nordöst	IS
+Vatnastølsvatnet	s	59.9126	5.9630	Kvinnherad, Vestland fylke	NO
+Vatnastølsvatnet	s	60.0227	6.1685	Kvinnherad, Vestland fylke	NO
+Vatnastølvatn	s	59.5391	6.1621	Suldal, Rogaland fylke	NO
+Vatnastølvatnet	s	60.5501	5.7905	Vaksdal, Vestland fylke	NO
+Vatnavatn	s	64.8833	-20.3167	Västra	IS
+Vatnavatnet	s	60.4119	5.2297	Askøy, Vestland fylke	NO
+Vatnavatni	s	61.0250	6.2997	Vik, Vestland fylke	NO
+Vatndalsbekken	a	59.9725	7.9193	Vinje, Telemark fylke	NO
+Vatndalselva	a	68.8020	15.1536	Øksnes, Nordland fylke	NO
+Vatndalstjørnane	s	59.9569	7.8963	Vinje, Telemark fylke	NO
+Vatndalsvatnet	s	59.5213	6.4937	Suldal, Rogaland fylke	NO
+Vatndalsvatnet	s	68.7025	14.8792	Sortland, Nordland fylke	NO
+Vatndalsvatnet	s	68.8083	15.1391	Øksnes, Nordland fylke	NO
+Vatnebrynvatnet	s	59.8806	9.5212	Flesberg, Buskerud	NO
+Vatnebråtabekken	a	60.5161	10.0038	Ringerike, Buskerud	NO
+Vatnebuvannet	s	58.5556	8.9376	Arendal, Agder fylke	NO
+Vatnebuvatnet	s	58.6086	8.8029	Tvedestrand, Agder fylke	NO
+Vatnedalstjønna	s	58.0617	7.5306	Lindesnes, Agder fylke	NO
+Vatnedalstjørni	s	58.9954	6.8632	Sirdal, Agder fylke	NO
+Vatnedalstjørni	s	59.8728	8.7592	Tinn, Telemark fylke	NO
+Vatnedalsvann	s	58.2545	7.8752	Vennesla, Agder fylke	NO
+Vatnedalsvatn	s	59.4636	7.3500	Bykle, Agder fylke	NO
+Vatnedalsvatnet	s	59.4678	7.2264	Bykle, Agder fylke	NO
+Vatnedalsvatnet	s	59.5451	5.6694	Vindafjord, Rogaland fylke	NO
+Vatnedalsvatnet	s	62.0043	6.8969	Stranda, Møre og Romsdal	NO
+Vatnedalvatnet	s	70.5434	22.8985	Hammerfest, Finnmark fylke	NO
+Vatneimsløkjen	s	59.3295	5.4171	Tysvær, Rogaland fylke	NO
+Vatnella	s	66.9968	15.1119	Bodø, Nordland fylke	NO
+Vatnelva	a	63.3667	11.7167	Trøndelag fylke	NO
+Vatnelva	a	69.1990	16.9560	Senja, Troms fylke	NO
+Vatnemellemtjern	s	59.3279	11.6362	Aremark, Østfold fylke	NO
+Vatnet	s	58.9138	5.5057	Sola, Rogaland fylke	NO
+Vatnet	s	60.3968	5.0719	Øygarden, Vestland fylke	NO
+Vatnet	s	61.5676	4.8288	Kinn, Vestland fylke	NO
+Vatnet	s	61.8388	5.2846	Bremanger, Vestland fylke	NO
+Vatnet	s	62.5075	6.2878	Ålesund, Møre og Romsdal	NO
+Vatnet	s	67.0747	13.8355	Gildeskål, Nordland fylke	NO
+Vatnet	s	67.7958	15.1012	Steigen, Nordland fylke	NO
+Vatnet	s	68.0445	15.7378	Hamarøy, Nordland fylke	NO
+Vatnet	s	68.3333	15.5776	Lødingen, Nordland fylke	NO
+Vatnet	s	68.9243	17.8406	Salangen, Troms fylke	NO
+Vatnet,nordra	s	59.6945	5.1157	Bømlo, Vestland fylke	NO
+Vatnetjenn	s	60.6685	10.2374	Søndre Land, Innlandet fylke	NO
+Vatnetjønn	s	58.5683	8.4973	Froland, Agder fylke	NO
+Vatnevatnet	s	61.4602	5.5048	Sunnfjord, Vestland fylke	NO
+Vatnevatnet	s	62.1450	6.2326	Ørsta, Møre og Romsdal	NO
+Vatnevatnet	s	62.5522	6.6263	Ålesund, Møre og Romsdal	NO
+Vatngårdsvatnet	s	63.5468	10.0399	Indre Fosen, Trøndelag fylke	NO
+Vatnimellom	a	58.8730	8.7259	Nissedal, Telemark fylke	NO
+Vatninga	a	61.5173	12.0962	Trysil, Innlandet fylke	NO
+Vatninge	a	61.0027	9.0082	Vestre Slidre, Innlandet fylke	NO
+Vatningsbekken	a	62.5478	11.4551	Røros, Trøndelag fylke	NO
+Vatningstjønna	s	59.0061	8.6134	Nissedal, Telemark fylke	NO
+Vatningstjørn	s	60.5392	8.6534	Ål, Buskerud	NO
+Vatningstjørni	s	60.8843	7.3780	Aurland, Vestland fylke	NO
+Vatningstoken	s	62.3971	11.7318	Røros, Trøndelag fylke	NO
+Vatnsdalsvatn	s	65.6033	-23.1061	Västfjordarna	IS
+Vatnsdalsá	a	65.4801	-20.3327	Húnabyggð, Nordväst	IS
+Vatnsdalsá	a	65.6207	-23.1132	Västfjordarna	IS
+Vatnshlíðarvatn	s	65.5169	-19.6278	Nordväst	IS
+Vatnstasjonsbekken	a	63.3704	12.0198	Meråker, Trøndelag fylke	NO
+Vatnsá	a	63.4745	-18.9701	Syd	IS
+Vatntjern	s	60.8065	9.9997	Nordre Land, Innlandet fylke	NO
+Vatnvatnet	s	67.3349	14.7847	Bodø, Nordland fylke	NO
+Vatsalampi	s	61.4356	27.8202	Mikkeli, Södra Savolax	FI
+Vatsianjärvi	s	60.6617	24.6765	Egentliga Tavastland	FI
+Vatsvatnet	s	59.4976	5.7243	Vindafjord, Rogaland fylke	NO
+Vattagjelsløkane	s	60.1756	6.7857	Ullensvang, Vestland fylke	NO
+Vattaluobbal	s	68.8731	23.3287	Kautokeino, Finnmark fylke	NO
+Vattardalsá	a	65.6320	-22.7691	Västfjordarna	IS
+Vattatjørna	s	64.8417	11.5836	Nærøysund, Trøndelag fylke	NO
+Vattatjørna	s	64.9133	11.4285	Nærøysund, Trøndelag fylke	NO
+Vattavikbekken	a	64.9180	11.4098	Nærøysund, Trøndelag fylke	NO
+Vattaviktjønna	s	65.0197	11.6690	Nærøysund, Trøndelag fylke	NO
+Vattendalselva	a	68.6997	14.8682	Sortland, Nordland fylke	NO
+Vattenkikoski	a	61.5829	21.9135	Pori, Satakunta	FI
+Vattentjønna	s	61.7871	12.0984	Engerdal, Innlandet fylke	NO
+Vattkast viken	s	60.1910	21.6315	Egentliga Finland	FI
+Vattukanava	a	64.6177	25.0190	Raahe, Norra Österbotten	FI
+Vattulammit	s	62.5278	24.9896	Keuruu, Mellersta Finland	FI
+Vattulampi	s	61.6675	26.3889	Joutsa, Mellersta Finland	FI
+Vattulampi	s	62.7532	27.1823	Kuopio, Landskapet Norra Savolax	FI
+Vattulampi	s	63.4814	27.1737	Ylä-Savo, Landskapet Norra Savolax	FI
+Vattulampi	s	64.0459	27.7787	Kajaani, Kajanaland	FI
+Vattulampi	s	64.1702	27.5918	Kajaani, Kajanaland	FI
+Vattulampi	s	64.6081	29.9551	Kehys-Kainuu, Kajanaland	FI
+Vattulampi	s	64.9488	27.9197	Kehys-Kainuu, Kajanaland	FI
+Vattulampi	s	66.2220	29.3115	Koillismaa, Norra Österbotten	FI
+Vattulansuvanto	a	65.8406	28.6477	Koillismaa, Norra Österbotten	FI
+Vattupuro	a	62.5525	24.9509	Keuruu, Mellersta Finland	FI
+Vattupuro	a	62.6189	26.1234	Äänekoski, Mellersta Finland	FI
+Vattupuro	a	63.0605	31.1505	Joensuu, Norra Karelen	FI
+Vattupuro	a	63.5293	25.5935	Nivala-Haapajärvi, Norra Österbotten	FI
+Vattupuro	a	64.4502	28.3030	Kajaani, Kajanaland	FI
+Vattuselkä	s	62.0879	28.4165	Savonlinna, Södra Savolax	FI
+Vattuselkä	s	64.5047	28.1835	Kajaani, Kajanaland	FI
+Vatukkolampi	s	65.1770	28.8975	Kehys-Kainuu, Kajanaland	FI
+Vatunginjärvi	s	64.0671	23.4407	Kokkola, Mellersta Österbotten	FI
+Vatusjärvi	s	67.5787	25.5447	Tunturi-Lappi, Lappland	FI
+Vatusjärvi	s	67.6688	25.4830	Tunturi-Lappi, Lappland	FI
+Vatónia Réma	a	40.2549	23.3662		GR
+Vátneljohka	a	70.3184	27.7422	Tana, Finnmark fylke	NO
+Vátneljávri	s	70.3320	27.7266	Tana, Finnmark fylke	NO
+Vättelöisenoja	a	64.1733	25.6566	Haapavesi-Siikalatva, Norra Österbotten	FI
+Vätälänkoski	a	62.5977	25.6062	Äänekoski, Mellersta Finland	FI
+Våtbekken	a	63.1641	9.6360	Orkland, Trøndelag fylke	NO
+Våtefodi	a	61.2047	7.4469	Årdal, Vestland fylke	NO
+Våterauvi	a	61.2269	7.4032	Luster, Vestland fylke	NO
+Våterudsbekken	a	60.3826	10.9433	Hurdal, Akershus fylke	NO
+Våterudsdalsputten	s	60.3875	10.9427	Hurdal, Akershus fylke	NO
+Våtjørn	s	59.7721	8.5620	Hjartdal, Telemark fylke	NO
+Våtkleivvatn	s	59.3930	9.3848	Skien, Telemark fylke	NO
+Våtlandsbekken	a	63.4209	11.2959	Stjørdal, Trøndelag fylke	NO
+Våtmyrbekken	a	64.1944	13.8000	Lierne, Trøndelag fylke	NO
+Våtmyrbekken	a	64.3270	12.5261	Snåase - Snåsa, Trøndelag fylke	NO
+Våtmyrbekken	a	65.5366	14.2455	Hattfjelldal, Nordland fylke	NO
+Våtmyrtjørna	s	59.0161	9.0539	Drangedal, Telemark fylke	NO
+Våttåtjørna	s	63.4218	11.0490	Stjørdal, Trøndelag fylke	NO
+Våtvasselva	a	59.8332	9.3883	Flesberg, Buskerud	NO
+Våtvatnet	s	59.8276	9.3457	Flesberg, Buskerud	NO
+Våtvikelva	a	66.5682	13.3168	Rødøy, Nordland fylke	NO
+Våtvolldalsvatnet	s	68.5776	15.7138	Kvæfjord, Troms fylke	NO
+Våtvollelva	a	68.5725	15.7385	Kvæfjord, Troms fylke	NO
+Våtåstjønnene	s	58.5986	8.4850	Froland, Agder fylke	NO
+Våtåtjørna	s	62.7883	9.9115	Rennebu, Trøndelag fylke	NO
+Vătaf	a	45.4105	23.9955	Comuna Voineasa, Vâlcea	RO
+Lilla Väthult	o	58.1821	14.0604	Agnetorp, Tidaholms kommun	SE
+Nedre Vattaho	o	60.9937	12.4409	Norra Finnskoga, Torsby kommun	SE
+Norra Vattjom	o	62.3693	17.0047	Tuna, Sundsvalls kommun	SE
+Norra Våthult	o	57.3252	13.4463	Våthult, Gislaveds kommun	SE
+Stora Väthult	o	58.1765	14.0519	Agnetorp, Tidaholms kommun	SE
+Vatared	o	57.4578	12.3356	Tostared, Marks kommun	SE
+Vatbo	o	60.2667	16.4833	Avesta kommun	SE
+Vatebo	o	60.2607	16.4951	By, Avesta kommun	SE
+Vaterlo	o	58.3303	16.2814	Ringarum, Valdemarsviks kommun	SE
+Vaterlo	o	59.7190	17.3133	Giresta, Enköpings kommun	SE
+Vaters	o	57.5461	18.7569	Gothem, Gotland kommun	SE
+Vatjosjöstugan	o	65.7793	15.8388	Sorsele kommun	SE
+Vatlings	o	57.6455	18.5033	Fole, Gotland kommun	SE
+Vattan	o	60.6731	16.3817	Ovansjö, Sandvikens kommun	SE
+Vattaå	o	60.2480	13.8907	Malung, Malung-Sälens kommun	SE
+Vattbäcken	o	60.0251	14.2466	Rämmen, Filipstads kommun	SE
+Vattenberg	o	58.9976	14.1681	Södra Råda, Gullspångs kommun	SE
+Vattenberga	o	55.6644	13.2961	Dalby, Lunds kommun	SE
+Vattenbergen	o	58.2820	12.0505	Forshälla, Uddevalla kommun	SE
+Vattendalen	o	59.0889	15.7827	Västra Vingåker, Vingåkers kommun	SE
+Vattenhuset	o	55.5361	13.5578	Slimminge, Skurups kommun	SE
+Vattenledningsområdet	o	57.7699	14.1341	Jönköping, Jönköpings kommun	SE
+Vattenmöllan	o	56.2694	12.5059	Brunnby, Höganäs kommun	SE
+Vattensta	o	60.1584	18.2058	Hökhuvud, Östhammars kommun	SE
+Vattentornsområdet	o	55.9352	14.2742	Åhus, Kristianstads kommun	SE
+Vattentornsområdet	o	60.5545	16.2806	Torsåker, Hofors kommun	SE
+Vattersröd	o	58.3951	11.3634	Askum, Sotenäs kommun	SE
+Vatterud	o	60.0065	12.6603	Gunnarskog, Arvika kommun	SE
+Vatteråsvallen	o	62.1949	14.5756	Älvros, Härjedalens kommun	SE
+Vattgårdsledet	o	59.7639	18.8902	Rådmansö, Norrtälje kommun	SE
+Vatthammar	o	60.4496	15.4632	Stora Tuna, Borlänge kommun	SE
+Vattharen	o	60.9076	17.0759	Hamrånge, Gävle kommun	SE
+Vattharn	o	60.9000	17.0667	Gävle kommun	SE
+Vatthult	o	57.7406	12.7713	Sandhult, Borås kommun	SE
+Vatthällen	o	59.1733	16.8731	Dunker, Flens kommun	SE
+Vattingen	o	62.0526	17.4529	Gnarp, Nordanstigs kommun	SE
+Vattjom	o	63.0321	14.3975	Oviken, Bergs kommun	SE
+Vattlång	o	61.9003	17.0624	Harmånger, Nordanstigs kommun	SE
+Vattlösa	o	59.3404	17.7594	Skå, Ekerö kommun	SE
+Vattlösa	o	59.6615	16.2033	Sura, Surahammars kommun	SE
+Vattmyra	o	59.4330	17.8372	Järfälla kommun	SE
+Vattmyren	o	60.1770	18.0925	Skäfthammar, Östhammars kommun	SE
+Vattnadal	o	56.3546	15.7971	Torsås kommun	SE
+Vattneberg	o	59.0000	14.1833	Värmland	SE
+Vattneböle	o	58.6784	11.9598	Rännelanda, Färgelanda kommun	SE
+Vattnehagen	o	58.6957	11.5589	Mo, Tanums kommun	SE
+Vattneröd	o	58.5035	11.4658	Bärfendal, Munkedals kommun	SE
+Vattneröd	o	58.5367	11.7646	Hede, Munkedals kommun	SE
+Vattneröd	o	58.6442	11.8364	Sanne, Munkedals kommun	SE
+Vattningen	o	58.1907	13.9659	Tidaholm, Tidaholms kommun	SE
+Vattnäs	o	61.0458	14.5963	Mora kommun	SE
+Vattnöden	o	59.6337	17.3557	Husby-Sjutolft, Enköpings kommun	SE
+Vattrangi	o	60.0836	14.3117	Säfsnäs, Ludvika kommun	SE
+Vattrån	o	59.7636	17.0206	Torstuna, Enköpings kommun	SE
+Vattrång	o	61.9072	17.1892	Harmånger, Nordanstigs kommun	SE
+Vattsgård	o	56.9758	12.6377	Alfshög, Falkenbergs kommun	SE
+Vattskogs	o	57.2569	18.1574	Sproge, Gotland kommun	SE
+Vattskär	o	59.6163	18.7071	Länna, Norrtälje kommun	SE
+Vattstan	o	59.7462	17.0805	Torstuna, Enköpings kommun	SE
+Vattubrinken	o	59.2448	17.5770	Ytterenhörna, Södertälje kommun	SE
+Vattugluggen	o	59.0476	16.1596	Floda, Katrineholms kommun	SE
+Vattugården	o	63.4942	18.0957	Anundsjö, Örnsköldsviks kommun	SE
+Vattumosse	o	57.2095	12.9408	Mårdaklev, Svenljunga kommun	SE
+Vattunöden	o	59.4098	17.5762	Munsö, Ekerö kommun	SE
+Vattunöden	o	59.5589	17.4406	Kalmar, Håbo kommun	SE
+Vattuvalla	o	61.9829	15.9200	Ljusdal, Ljusdals kommun	SE
+Vattviken	o	62.8318	14.4574	Berg, Bergs kommun	SE
+Vattviken	o	65.6729	21.4486	Nederluleå, Luleå kommun	SE
+Vatuland	o	58.9343	11.1735	Strömstad, Strömstads kommun	SE
+Vatunga	o	57.7401	13.2192	Äspered, Borås kommun	SE
+Vatunga	o	57.7697	13.2105	Äspered, Borås kommun	SE
+Vätan	o	58.0535	11.7057	Valla, Tjörns kommun	SE
+Väteledet	o	57.9958	11.6252	Stenkyrka, Tjörns kommun	SE
+Vätesön	o	58.1055	13.1999	Källunga, Herrljunga kommun	SE
+Väthövda	o	59.7835	18.8898	Vätö, Norrtälje kommun	SE
+Vätinge	o	57.9874	14.8546	Säby, Tranås kommun	SE
+Vätskavattnet	o	59.2256	14.2677	Visnum, Kristinehamns kommun	SE
+Vättak	o	58.0921	13.8624	Vättak, Tidaholms kommun	SE
+Vättehult	o	57.3280	15.4816	Stenberga, Vetlanda kommun	SE
+Vättekilla	o	55.5857	13.4510	Genarp, Lunds kommun	SE
+Vätterblick	o	58.0705	14.1935	Brandstorp, Habo kommun	SE
+Vättergården	o	59.8084	15.7057	Skinnskatteberg, Skinnskattebergs kommun	SE
+Vättersborg	o	57.9717	14.3718	Ölmstad, Jönköpings kommun	SE
+Vättersborg	o	58.1927	14.8242	Trehörna, Ödeshögs kommun	SE
+Vättersborg	o	58.6237	14.9307	Västra Ny, Motala kommun	SE
+Vättershus	o	57.9677	14.3635	Ölmstad, Jönköpings kommun	SE
+Vätterskoga	o	59.7948	15.7161	Skinnskatteberg, Skinnskattebergs kommun	SE
+Vätterskoga	o	59.8282	15.7018	Skinnskatteberg, Skinnskattebergs kommun	SE
+Vätterslund	o	57.7992	14.1437	Jönköping, Jönköpings kommun	SE
+Vätterslund	o	57.9169	14.3072	Skärstad, Jönköpings kommun	SE
+Vättersmålen	o	57.9253	14.3267	Skärstad, Jönköpings kommun	SE
+Vättersnäs	o	57.7891	14.2559	Huskvarna, Jönköpings kommun	SE
+Vättersnäs	o	58.4647	15.1430	Varv, Motala kommun	SE
+Vätterstugan	o	57.2056	15.5944	Fagerhult, Högsby kommun	SE
+Vätterstugan	o	58.4373	14.4268	Brevik, Karlsborgs kommun	SE
+Vättersvik	o	58.8903	14.8694	Askersund, Askersunds kommun	SE
+Vättersö	o	59.5667	18.7000	Österåkers kommun	SE
+Vättertorp	o	58.4408	14.7749	Örberga, Vadstena kommun	SE
+Vätteryd	o	56.0180	13.6673	Norra Mellby, Hässleholms kommun	SE
+Vättinge	o	56.1731	13.0500	Källna, Klippans kommun	SE
+Vättland	o	58.9158	11.2734	Skee, Strömstads kommun	SE
+Vättlösa	o	58.5147	13.4910	Vättlösa, Götene kommun	SE
+Vättnet	o	57.3178	12.3502	Veddige, Varbergs kommun	SE
+Vättnet	o	57.9125	13.9687	Habo kommun	SE
+Vättnet	o	58.9021	11.0153	Tjärnö, Strömstads kommun	SE
+Vättningsviken	o	58.2423	11.5348	Dragsmark, Uddevalla kommun	SE
+Vättra	o	58.7874	14.9286	Hammar, Askersunds kommun	SE
+Vättungen	o	58.7987	12.1563	Bäcke, Bengtsfors kommun	SE
+Vätö	o	59.8167	18.9167	Norrtälje kommun	SE
+Vätöhuvud	o	59.8481	18.9586	Vätö, Norrtälje kommun	SE
+Våtadal	o	57.3672	12.6759	Torestorp, Marks kommun	SE
+Våtala	o	59.2173	17.4202	Turinge, Nykvarns kommun	SE
+Våtamossa	o	56.1861	12.6411	Väsby, Höganäs kommun	SE
+Våtarå	o	61.4252	15.9080	Ovanåker, Ovanåkers kommun	SE
+Våtbacken	o	62.1329	17.3406	Gnarp, Nordanstigs kommun	SE
+Våtbo	o	57.2984	13.4241	Våthult, Gislaveds kommun	SE
+Våtdyft	o	61.2717	16.6746	Segersta, Bollnäs kommun	SE
+Våtebo	o	58.3165	15.5185	Skeda, Linköpings kommun	SE
+Våtekärr	o	58.4938	12.3899	Gestad, Vänersborgs kommun	SE
+Våtekärr	o	58.6432	12.4492	Erikstad, Melleruds kommun	SE
+Våtevalla	o	58.2336	12.3329	Gärdhem, Trollhättan kommun	SE
+Våthult	o	57.3078	13.4584	Våthult, Gislaveds kommun	SE
+Våthult	o	57.8063	12.2868	Stora Lundby, Lerums kommun	SE
+Våthult	o	58.0454	13.1947	Skölvene, Herrljunga kommun	SE
+Våthult Jeppagård	o	57.3185	13.4430	Våthult, Gislaveds kommun	SE
+Våthultshed	o	57.7957	12.3070	Lerum, Lerums kommun	SE
+Våthultsström	o	57.3166	13.4268	Våthult, Gislaveds kommun	SE
+Våtkärr	o	58.2207	12.1928	Fors, Trollhättan kommun	SE
+Våtkölssätern	o	61.4066	12.9679	Transtrand, Malung-Sälens kommun	SE
+Våtlåg	o	61.3149	16.3883	Bollnäs kommun	SE
+Våtmor	o	61.9485	16.4626	Bjuråker, Hudiksvalls kommun	SE
+Våtmossen	o	60.0084	16.3382	Västerfärnebo, Sala kommun	SE
+Våtmyrbacken	o	63.8596	14.7464	Laxsjö, Krokoms kommun	SE
+Våtmyrbodarna	o	63.8225	15.1483	Gåxsjö, Strömsunds kommun	SE
+Våtnäs	o	61.5517	17.2171	Enånger, Hudiksvalls kommun	SE
+Våtseröd	o	55.9581	13.4190	Hallaröd, Höörs kommun	SE
+Våtsjö	o	57.2946	13.4248	Våthult, Gislaveds kommun	SE
+Våtsjötorp	o	59.3017	14.6329	Karlskoga kommun	SE
+Våtsta	o	59.2370	15.4415	Stora Mellösa, Örebro kommun	SE
+Våtvik	o	59.7134	17.4666	Holm, Enköpings kommun	SE
+Våtvik	o	59.7599	17.4704	Balingsta, Uppsala kommun	SE
+Våtvik	o	60.1264	17.9040	Morkarla, Östhammars kommun	SE
+Våtängen	o	58.6369	13.9833	Trästena, Töreboda kommun	SE
+Våtängen	o	58.7091	13.9094	Berga, Mariestads kommun	SE
+Övre Vattaho	o	60.9974	12.4385	Norra Finnskoga, Torsby kommun	SE
+Vataa	o	61.1047	23.5548	Etelä-Pirkanmaa, Birkaland	FI
+Vataja	o	61.3511	23.0924	Lounais-Pirkanmaa, Birkaland	FI
+Vataja	o	62.9575	22.6804	Seinäjoki, Södra Österbotten	FI
+Vatajankylä	o	61.9260	22.2367	Pohjois-Satakunta, Satakunta	FI
+Vatajankylä	o	62.1476	22.9490	Luoteis-Pirkanmaa, Birkaland	FI
+Vatala	o	62.3304	30.3690	Keski-Karjala, Norra Karelen	FI
+Vatalanvaara	o	63.3500	29.9984	Pielisen Karjala, Norra Karelen	FI
+Vaterland	o	59.4201	11.3463	Rakkestad, Østfold fylke	NO
+Vatia	o	62.5189	25.8683	Jyväskylä, Mellersta Finland	FI
+Vatiala	o	61.4795	23.9431	Tampere, Birkaland	FI
+Vatila	o	61.6065	27.1784	Mikkeli, Södra Savolax	FI
+Vatjusjärvi	o	64.0793	25.3120	Haapavesi-Siikalatva, Norra Österbotten	FI
+Vatjuspuhto	o	64.0903	25.3155	Haapavesi-Siikalatva, Norra Österbotten	FI
+Vatland	o	58.4167	7.0000	Kvinesdal, Agder fylke	NO
+Vatland	o	59.1039	5.9532	Strand, Rogaland fylke	NO
+Vatland	o	59.4167	6.0333	Suldal, Rogaland fylke	NO
+Vatlandsvåg	o	59.4117	6.0246	Suldal, Rogaland fylke	NO
+Vatnahalsen	o	60.7333	7.1500	Aurland, Vestland fylke	NO
+Vatnamoholmane	o	58.4833	5.8167	Hå, Rogaland fylke	NO
+Vatnan	o	67.2478	15.4795	Fauske, Nordland fylke	NO
+Vatnar	o	59.5000	9.1333	Midt-Telemark, Telemark fylke	NO
+Vatndal	o	68.5667	14.7500	Hadsel, Nordland fylke	NO
+Vatne	o	58.0985	6.5877	Farsund, Agder fylke	NO
+Vatne	o	58.4833	7.2000	Hægebostad, Agder fylke	NO
+Vatne	o	58.8562	5.7870	Sandnes, Rogaland fylke	NO
+Vatne	o	61.0500	5.0833	Gulen, Vestland fylke	NO
+Vatne østre	o	58.0891	6.6949	Farsund, Agder fylke	NO
+Vatnebu	o	58.5497	8.9542	Arendal, Agder fylke	NO
+Vatnet	o	69.5167	20.5000	Kåfjord, Troms fylke	NO
+Vatnfjord	o	68.3500	14.4667	Vågan, Nordland fylke	NO
+Vatngården	o	63.5509	10.0227	Indre Fosen, Trøndelag fylke	NO
+Vatnstraum	o	58.4167	8.0833	Iveland, Agder fylke	NO
+Vatsela	o	60.5000	22.1167	Turku, Egentliga Finland	FI
+Vatsiainen	o	61.7309	22.9801	Luoteis-Pirkanmaa, Birkaland	FI
+Vattkast	o	60.1946	21.6413	Åboland-Turunmaa, Egentliga Finland	FI
+Vattmossen	o	60.5052	26.5508	Kotka-Hamina, Kymmenedalen	FI		Vatmusa
+Vattrup	o	56.2891	9.3678	Silkeborg Kommune, Mittjylland	DK
+Vattuaho	o	62.8507	27.9153	Kuopio, Landskapet Norra Savolax	FI
+Vattuaho	o	62.8843	31.3858	Joensuu, Norra Karelen	FI
+Vattukylä	o	64.1093	25.4160	Haapavesi-Siikalatva, Norra Österbotten	FI
+Vattula	o	61.6331	23.9115	Tampere, Birkaland	FI
+Vattuperä	o	65.0588	27.6108	Kehys-Kainuu, Kajanaland	FI
+Vatula	o	61.7310	22.9391	Luoteis-Pirkanmaa, Birkaland	FI
+Vatulankylä	o	62.0040	22.9106	Luoteis-Pirkanmaa, Birkaland	FI
+Vatunki	o	64.1332	23.6474	Ylivieska, Norra Österbotten	FI
+Vatvet	o	59.3000	11.4167	Rakkestad, Østfold fylke	NO
+Vättilä	o	60.5696	22.8617	Loimaa, Egentliga Finland	FI
+Vättlax	o	59.9378	22.9108	Raaseporin, Nyland	FI
+Våtskär	o	60.2833	26.1333	Loviisa, Nyland	FI
+Våtvoll	o	68.5708	15.7961	Kvæfjord, Troms fylke	NO
+Inre Vattengatan	v	57.3688	16.6105	Misterhult, Oskarshamns kommun	SE
+Lilla Våtsjön	v	59.2798	14.6344	Karlskoga kommun	SE
+Norra vattnet	v	58.0735	14.7524	Linderås, Tranås kommun	SE
+Stora vattnet	v	58.5654	11.2605	Kville, Tanums kommun	SE
+Vatjinnjavve	v	66.0551	17.8005	Arjeplog, Arjeplogs kommun	SE
+Vattenbergsviken	v	58.9994	14.1738	Södra Råda, Gullspångs kommun	SE
+Vattenfallen	v	55.9794	14.4117	Trolle-Ljungby, Kristianstads kommun	SE
+Vattengårdsviken	v	56.1008	15.5574	Aspö, Karlskrona kommun	SE
+Vattenviken	v	56.9083	14.6207	Lekaryd, Alvesta kommun	SE
+Vattenviken	v	62.7752	17.4971	Viksjö, Härnösands kommun	SE
+Vattgårdsviken	v	59.7631	18.8890	Rådmansö, Norrtälje kommun	SE
+Vattingshamnen	v	62.0542	17.4534	Gnarp, Nordanstigs kommun	SE
+Vattkärrsviken	v	58.1310	15.9810	Åtvid, Åtvidabergs kommun	SE
+Vattlaviken	v	57.9615	13.1784	Od, Herrljunga kommun	SE
+Vattmyrviken	v	59.5417	18.4865	Österåker, Österåkers kommun	SE
+Vattnet	v	63.6197	20.7697	Holmön, Umeå kommun	SE
+Vattsar	v	61.6014	14.9909	Hamra, Ljusdals kommun	SE
+Vattunödsviken	v	59.5597	17.4378	Kalmar, Håbo kommun	SE
+Vattuvallasundet	v	61.9796	15.9016	Ljusdal, Ljusdals kommun	SE
+Vattviken	v	58.9863	16.8892	Ripsa, Nyköpings kommun	SE
+Vattviken	v	60.3073	14.2931	Nås, Vansbro kommun	SE
+Vatungaviken	v	57.7706	13.2265	Äspered, Borås kommun	SE
+Västra Vattengården	v	56.0271	15.7871	Torhamn, Karlskrona kommun	SE
+Vätholmssundet	v	59.8592	18.9637	Vätö, Norrtälje kommun	SE
+Vätterskogsviken	v	59.7998	15.6804	Skinnskatteberg, Skinnskattebergs kommun	SE
+Vättersöfjärden	v	59.5601	18.7110	Ljusterö, Österåkers kommun	SE
+Vättingsviken	v	65.0375	21.5171	Byske, Skellefteå kommun	SE
+Vättnehöljen	v	58.4654	13.9159	Horn, Skövde kommun	SE
+Vättnena	v	57.5822	11.7916	Styrsö, Göteborgs kommun	SE
+Vättnesviken	v	57.9365	11.6030	Rönnäng, Tjörns kommun	SE
+Vättnet	v	58.7276	12.2763	Dalskog, Melleruds kommun	SE
+Vätösundet	v	59.8089	18.9004	Vätö, Norrtälje kommun	SE
+Vätösundet	v	59.8401	18.9383	Vätö, Norrtälje kommun	SE
+Våtarselsviken	v	59.5060	18.6583	Ljusterö, Österåkers kommun	SE
+Våtängsviken	v	58.0195	15.2386	Malexander, Boxholms kommun	SE
+Yttre Vattengatan	v	57.3663	16.6133	Misterhult, Oskarshamns kommun	SE
+Östra Vattengården	v	56.0219	15.8006	Torhamn, Karlskrona kommun	SE

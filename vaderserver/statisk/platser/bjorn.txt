@@ -1,0 +1,154 @@
++
+Björn	o	62.1987	17.5104	Njurunda, Sundsvalls kommun	SE
+Björn	o	63.5591	22.8738	Jakobstadsregionen, Österbotten	FI
+Bjørn	o	66.0817	12.5854	Dønna, Nordland fylke	NO
+Björneborg	T	59.2385	14.2537	Kristinehamns kommun	SE	1237
+Björnlunda	T	59.0603	17.1561	Gnesta kommun	SE	838
+Björna	T	63.5513	18.6050	Örnsköldsviks kommun	SE
+Björneborg	T	61.4807	21.7852	Satakunta	FI	83157	Pori
+Björnkärr	T	60.2277	24.6234	Nyland	FI	2717	Karhusuo
+Bjørnevatn	T	69.6675	29.9872	Finnmark fylke	NO	2536
+Björna Lillå	a	63.5333	18.6167	Västernorrland	SE
+Björna-Lillån	a	63.5994	18.3973	Björna, Örnsköldsviks kommun	SE
+Björnabäcken	a	57.1726	15.1147	Nottebäck, Uppvidinge kommun	SE
+Björnabäcken	a	57.6978	13.7508	Mulseryd, Jönköpings kommun	SE
+Björnabäcken	a	57.8148	14.8918	Bredestad, Aneby kommun	SE
+Björnabäcken	a	57.8354	14.0638	Bankeryd, Jönköpings kommun	SE
+Björnabäcken	a	64.3181	21.1725	Nysätra, Robertsfors kommun	SE
+Björnabäcken	a	64.8294	17.6850	Stensele, Storumans kommun	SE
+Björnabäcksjön	s	64.8375	17.6707	Stensele, Storumans kommun	SE
+Björnafallet	a	63.5631	18.5980	Björna, Örnsköldsviks kommun	SE
+Björnagyl	s	56.3822	14.9985	Öljehult, Ronneby kommun	SE
+Björnagylet	s	56.2910	14.9239	Asarum, Karlshamns kommun	SE
+Björnagylet	s	56.3019	14.4225	Jämshög, Olofströms kommun	SE
+Björnagöl	s	57.0314	15.8353	Kråksmåla, Nybro kommun	SE
+Björnagöl	s	57.2835	15.4170	Stenberga, Vetlanda kommun	SE
+Björnagöl	s	57.3827	15.9212	Mörlunda, Hultsfreds kommun	SE
+Björnagölarna	s	57.2291	15.2761	Lemnhult, Vetlanda kommun	SE
+Björnamysten	s	57.4633	11.9540	Vallda, Kungsbacka kommun	SE
+Björnarus	a	61.4609	13.2532	Älvdalen, Älvdalens kommun	SE
+Björnasjö	s	57.0252	15.7655	Älghult, Uppvidinge kommun	SE
+Björnasjön	s	56.4544	15.4481	Eringsboda, Ronneby kommun	SE
+Björnasjön	s	57.2921	15.4892	Virserum, Hultsfreds kommun	SE
+Björnasjön	s	57.3422	15.1664	Bäckseda, Vetlanda kommun	SE
+Björnatjärnabäcken	a	61.4522	15.5581	Ovanåker, Ovanåkers kommun	SE
+Björnatjärnen	s	63.4604	18.3119	Anundsjö, Örnsköldsviks kommun	SE
+Björnatjärnen	s	64.4667	19.5640	Degerfors, Vindelns kommun	SE
+Björnavattnet	s	63.4946	17.3123	Anundsjö, Örnsköldsviks kommun	SE
+Björnbackstjärnen	s	62.8208	14.1544	Myssjö, Bergs kommun	SE
+Björnbacktjärnen	s	59.8872	15.2912	Ramsberg, Lindesbergs kommun	SE
+Björnbackån	a	60.7718	16.4170	Ovansjö, Sandvikens kommun	SE
+Björnbackån	a	60.8077	16.3511	Ockelbo kommun	SE
+Björnbaljen	s	62.8169	16.9231	Liden, Sundsvalls kommun	SE
+Björnbergs-Uttertjärnen	s	62.0867	15.2849	Ytterhogdal, Härjedalens kommun	SE
+Björnbergsbäcken	a	59.4548	14.7674	Viker, Nora kommun	SE
+Björnbergsbäcken	a	61.2474	15.2896	Ore, Rättviks kommun	SE
+Björnbergsbäcken	a	62.9696	16.7800	Fors, Ragunda kommun	SE
+Björnbergsbäcken	a	63.3290	15.9810	Ragunda kommun	SE
+Björnbergsbäcken	a	63.7765	15.9935	Fjällsjö, Strömsunds kommun	SE
+Björnbergsbäcken	a	65.0656	21.3469	Byske, Skellefteå kommun	SE
+Björnbergsbäcken	a	65.5967	21.0013	Älvsby, Älvsbyns kommun	SE
+Björnbergsbäcken	a	65.8646	21.5419	Överluleå, Bodens kommun	SE
+Björnbergsbäcken	a	66.1574	21.1787	Edefors, Bodens kommun	SE
+Björnbergsdammet	s	63.3651	16.4268	Edsele, Sollefteå kommun	SE
+Björnbergsgraven	a	65.5947	21.1043	Älvsby, Älvsbyns kommun	SE
+Björnbergsmyrtjärnen	s	66.1265	20.5493	Edefors, Bodens kommun	SE
+Björnbergstjärnen	s	63.3452	16.3913	Edsele, Sollefteå kommun	SE
+Björnbergstjärnen	s	63.7352	13.3000	Kall, Åre kommun	SE
+Björnbergstjärnen	s	63.7711	16.0183	Fjällsjö, Strömsunds kommun	SE
+Björnbergstjärnen	s	63.9257	16.1283	Bodum, Strömsunds kommun	SE
+Björnbergstjärnen	s	64.1153	18.7749	Örträsk, Lycksele kommun	SE
+Björnbergstjärnen	s	65.7354	20.7125	Älvsby, Älvsbyns kommun	SE
+Björnbergstjärnen	s	66.1199	21.6357	Råneå, Bodens kommun	SE
+Björnbergstjärnen	s	66.1274	20.4701	Jokkmokk, Jokkmokks kommun	SE
+Björnbergstjärnen	s	66.1444	21.5864	Råneå, Bodens kommun	SE
+Björnbergstjärnen	s	66.1595	21.1249	Edefors, Bodens kommun	SE
+Björnbergstjärnen	s	66.1604	21.1721	Edefors, Bodens kommun	SE
+Björnbergstjärnen	s	66.4312	23.0504	Överkalix kommun	SE
+Björnbergsträsk	s	66.2000	21.1500	Norrbotten	SE
+Björnbergsträskbäcken	a	66.0683	20.6581	Edefors, Bodens kommun	SE
+Björnbergsträsket	s	66.0756	20.5925	Edefors, Bodens kommun	SE
+Björnbergtjärnen	s	64.0330	16.9847	Åsele kommun	SE
+Björnbodbäcken	a	62.5002	13.3905	Hede, Härjedalens kommun	SE
+Björnbodströmmen	a	62.4887	13.3807	Hede, Härjedalens kommun	SE
+Björnbombäcken	a	63.4556	16.1299	Ramsele, Sollefteå kommun	SE
+Björnbrännbäcken	a	63.7864	17.6814	Anundsjö, Örnsköldsviks kommun	SE
+Björnbråtbäcken	a	60.3167	12.8129	Östmark, Torsby kommun	SE
+Björnbråtsgölen	s	57.4203	15.9997	Kristdala, Oskarshamns kommun	SE
+Björnbråtstjärnen	s	59.1151	14.4498	Nysund, Degerfors kommun	SE
+Björnbytjärnet	s	58.8129	11.8182	Töftedal, Dals-Ed kommun	SE
+Björnbäck	a	60.4000	13.0833	Värmland	SE
+Björnbäck	a	60.8500	13.3333	Dalarna	SE
+Björnbäckarna	a	63.3474	16.9719	Resele, Sollefteå kommun	SE
+Björnbäcken	a	55.6118	14.1286	Sankt Olof, Simrishamns kommun	SE
+Björnbäcken	a	57.0530	14.7298	Berg, Växjö kommun	SE
+Björnbäcken	a	57.1737	13.9523	Kärda, Värnamo kommun	SE
+Björnbäcken	a	57.2306	12.4875	Grimmared, Varbergs kommun	SE
+Björnbäcken	a	57.7397	15.4208	Svinhult, Ydre kommun	SE
+Björnbäcken	a	58.7626	15.1035	Godegård, Motala kommun	SE
+Björnbäcken	a	58.7638	16.6965	Lunda, Nyköpings kommun	SE
+Björnbäcken	a	58.9555	14.5837	Laxå kommun	SE
+Björnbäcken	a	59.3276	14.2367	Varnum, Kristinehamns kommun	SE
+Björnbäcken	a	59.4207	15.1292	Kil, Örebro kommun	SE
+Björnbäcken	a	59.4848	14.5496	Karlskoga kommun	SE
+Björnbäcken	a	59.6130	14.3593	Kroppa, Filipstads kommun	SE
+Björnbäcken	a	59.7983	13.0328	Sunne kommun	SE
+Björnbäcken	a	59.8109	14.1613	Färnebo, Filipstads kommun	SE
+Björnbäcken	a	59.9252	12.9967	Sunne kommun	SE
+Björnbäcken	a	60.3855	13.1057	Norra Ny, Torsby kommun	SE
+Björnbäcken	a	60.4503	14.6947	Floda, Gagnefs kommun	SE
+Björnbäcken	a	60.5020	14.0508	Äppelbo, Vansbro kommun	SE
+Björnbäcken	a	60.5525	13.7559	Malung, Malung-Sälens kommun	SE
+Björnbäcken	a	60.6784	13.4711	Malung, Malung-Sälens kommun	SE
+Björnbäcken	a	60.7789	14.1295	Venjan, Mora kommun	SE
+Björnbäcken	a	60.8520	13.3155	Lima, Malung-Sälens kommun	SE
+Björnbäcken	a	61.0649	14.1652	Mora kommun	SE
+Björnbäcken	a	61.0971	16.3435	Hanebo, Bollnäs kommun	SE
+Björnbäcken	a	61.1438	14.5773	Orsa kommun	SE
+Björnbäcken	a	61.2403	12.8955	Transtrand, Malung-Sälens kommun	SE
+Björnbäcken	a	61.3216	13.1358	Transtrand, Malung-Sälens kommun	SE
+Björnbäcken	a	61.6343	14.6720	Hamra, Ljusdals kommun	SE
+Björnbäcken	a	61.7097	15.5330	Färila, Ljusdals kommun	SE
+Björnbäcken	a	61.7161	17.4550	Rogsta, Hudiksvalls kommun	SE
+Björnbäcken	a	61.7949	16.0661	Ljusdal, Ljusdals kommun	SE
+Björnbäcken	a	62.2263	14.1840	Sveg, Härjedalens kommun	SE
+Björnbäcken	a	62.2334	14.4821	Sveg, Härjedalens kommun	SE
+Björnbäcken	a	62.3193	15.3287	Haverö, Ånge kommun	SE
+Björnbäcken	a	62.3707	14.8060	Överhogdal, Härjedalens kommun	SE
+Björnbäcken	a	62.4238	13.8905	Vemdalen, Härjedalens kommun	SE
+Björnbäcken	a	62.5192	14.2377	Klövsjö, Bergs kommun	SE
+Björnbäcken	a	62.5558	12.9623	Hede, Härjedalens kommun	SE
+Björnbäcken	a	62.5654	16.2811	Torp, Ånge kommun	SE
+Björnbäcken	a	62.6062	16.5704	Holm, Sundsvalls kommun	SE
+Björnbäcken	a	62.6351	15.7949	Borgsjö, Ånge kommun	SE
+Björnbäcken	a	62.8368	16.6315	Liden, Sundsvalls kommun	SE
+Björnbäcken	a	62.9293	17.4796	Ytterlännäs, Kramfors kommun	SE
+Björnbäcken	a	62.9939	17.0192	Graninge, Sollefteå kommun	SE
+Björnbäcken	a	63.0291	16.6974	Fors, Ragunda kommun	SE
+Björnbäcken	a	63.0567	15.6527	Sundsjö, Bräcke kommun	SE
+Björnbäcken	a	63.0722	17.3828	Ytterlännäs, Kramfors kommun	SE
+Björnbäcken	a	63.0915	16.8403	Graninge, Sollefteå kommun	SE
+Björnbäcken	a	63.1525	17.5159	Överlännäs, Sollefteå kommun	SE
+Björnbäcken	a	63.1563	13.8493	Hallen, Åre kommun	SE
+Björnbäcken	a	63.2820	16.7223	Helgum, Sollefteå kommun	SE
+Björnbäcken	a	63.2832	17.5124	Sånga, Sollefteå kommun	SE
+Björnbäcken	a	63.3470	16.4749	Edsele, Sollefteå kommun	SE
+Björnbäcken	a	63.3854	15.6304	Borgvattnet, Ragunda kommun	SE
+Björnbäcken	a	63.4330	17.1200	Resele, Sollefteå kommun	SE
+Björnbäcken	a	63.4557	14.8813	Häggenås, Östersunds kommun	SE
+Björnbäcken	a	63.5215	17.3868	Anundsjö, Örnsköldsviks kommun	SE
+Björnbäcken	a	63.5217	13.0044	Kall, Åre kommun	SE
+Björnbäcken	a	63.7222	13.8469	Offerdal, Krokoms kommun	SE
+Björnbäcken	a	63.7890	19.4210	Nordmaling, Nordmalings kommun	SE
+Björnbäcken	a	63.7972	17.3307	Anundsjö, Örnsköldsviks kommun	SE
+Björnbäcken	a	63.9235	18.4784	Bjurholm, Bjurholms kommun	SE
+Björnbäcken	a	64.2349	16.1365	Tåsjö, Strömsunds kommun	SE
+Björnbäcken	a	64.2419	15.1702	Ström, Strömsunds kommun	SE
+Björnbäcken	a	64.2728	15.8057	Tåsjö, Strömsunds kommun	SE
+Björnbäcken	a	64.6052	16.8103	Vilhelmina kommun	SE
+Björnbäcken	a	64.6874	20.6628	Skellefteå kommun	SE
+Björnbäcken	a	64.7180	20.3906	Skellefteå kommun	SE
+Björnbäcken	a	64.7551	16.6064	Vilhelmina kommun	SE
+Björnbäcken	a	64.7690	16.9984	Vilhelmina kommun	SE
+Björnbäcken	a	64.7821	15.9768	Vilhelmina kommun	SE
+Björnbäcken	a	64.7837	20.6823	Skellefteå kommun	SE

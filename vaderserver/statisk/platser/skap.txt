@@ -1,0 +1,70 @@
+Skåpafors	T	59.0242	12.2946	Bengtsfors kommun	SE
+Skąpe	T	53.2170	18.6154	Kujawy-Pomorze	PL	557
+Skąpe	T	52.1529	15.4584	Lubusz	PL	421
+Lilla Skäppträsket	s	65.2051	18.6962	Malå kommun	SE
+Skáptsjuhka	a	66.0546	15.0555	Tärna, Storumans kommun	SE
+Skáptsjuhka	a	66.0805	15.1770	Sorsele kommun	SE
+Skáptsjuhka	s	66.0527	15.0579	Tärna, Storumans kommun	SE
+Skäppbäcken	a	57.3961	16.2463	Kristdala, Oskarshamns kommun	SE
+Skäppebosjön	s	56.8187	14.1953	Ryssby, Ljungby kommun	SE
+Skäppegölen	s	57.7545	15.3355	Svinhult, Ydre kommun	SE
+Skäpplok	s	61.2467	15.0719	Ore, Rättviks kommun	SE
+Skäppsjön	s	60.7031	14.5561	Siljansnäs, Leksands kommun	SE
+Skäppträskån	a	65.0849	19.2126	Norsjö kommun	SE
+Skäppträskån	a	65.1564	19.0397	Malå kommun	SE
+Skäppträskån	a	65.2998	18.7082	Malå kommun	SE
+Skåpaslättsbäcken	a	57.8144	12.8502	Bredared, Borås kommun	SE
+Skåpbäcken	a	60.9788	13.5906	Venjan, Mora kommun	SE
+Skåpgölen	s	58.7116	15.5697	Hällestad, Finspångs kommun	SE
+Skåptjärnbäcken	a	62.1606	13.4506	Linsell, Härjedalens kommun	SE
+Skåptjärnen	s	59.9213	15.4503	Malingsbo, Smedjebackens kommun	SE
+Skåptjärnen	s	62.0128	16.5443	Bjuråker, Hudiksvalls kommun	SE
+Skåptjärnen	s	62.1618	13.4438	Linsell, Härjedalens kommun	SE
+Skåpviken	s	63.4695	19.4491	Nordmaling, Nordmalings kommun	SE
+Stora Skäppträsket	s	65.2113	18.8227	Malå kommun	SE
+Jezioro Skąpe	s	53.4598	18.9089	Kujawy-Pomorze	PL
+Jezioro Skąpe	s	53.9078	17.8093	Pomorze	PL
+Jezioro Skąpe	s	54.0533	17.0653	Pomorze	PL
+Skapertjern	s	59.7686	10.3102	Lier, Buskerud	NO
+Skapiškio Ežeras	s	55.8942	25.1942	Kupiškis, Panevėžys	LT
+Skapkjelda	a	61.4171	12.3972	Trysil, Innlandet fylke	NO
+Skappeladdo	s	69.3777	25.0394	Karasjok, Finnmark fylke	NO
+Skaptutis	a	54.5547	24.1728		LT
+Skåpargjelet	a	61.2356	6.5423	Sogndal, Vestland fylke	NO
+Skåptjern	s	58.8915	8.8711	Gjerstad, Agder fylke	NO
+Skåptjørn	s	59.3807	8.6729	Seljord, Telemark fylke	NO
+Skåptjørna	s	61.0217	4.6921	Solund, Vestland fylke	NO
+Skåptjørni	s	60.7722	5.0665	Alver, Vestland fylke	NO
+Skåpårtjønn	s	62.1836	8.5756	Lesja, Innlandet fylke	NO
+Skäpparp	o	56.7664	12.6711	Harplinge, Halmstads kommun	SE
+Skäppebo	o	56.5738	15.5264	Långasjö, Emmaboda kommun	SE
+Skäppebo	o	56.8169	14.2054	Ryssby, Ljungby kommun	SE
+Skäppegården	o	55.9252	13.8155	Linderöd, Kristianstads kommun	SE
+Skäppentorp	o	56.9659	16.3082	Ålem, Mönsterås kommun	SE
+Skäpperöd	o	55.6137	13.7286	Sövde, Sjöbo kommun	SE
+Skäpperöd	o	55.7788	13.8830	Långaröd, Hörby kommun	SE
+Skäppetorp	o	57.4077	16.2360	Kristdala, Oskarshamns kommun	SE
+Skäppevik	o	56.3658	16.0732	Söderåkra, Torsås kommun	SE
+Skäppsjöbodarna	o	60.7078	14.5487	Siljansnäs, Leksands kommun	SE
+Skäppsjöstaden	o	60.7025	14.6201	Siljansnäs, Leksands kommun	SE
+Skåpanäs	o	57.1867	12.9413	Mårdaklev, Svenljunga kommun	SE
+Skåparyd	o	56.4657	13.8965	Hallaryd, Älmhults kommun	SE
+Skåparyd	o	56.5262	14.0415	Hallaryd, Älmhults kommun	SE
+Skåpenäs	o	58.9946	12.2771	Steneby, Bengtsfors kommun	SE
+Skåperud	o	59.1445	13.0168	Huggenäs, Säffle kommun	SE
+Skåperud	o	59.5161	12.6271	Glava, Arvika kommun	SE
+Skåperyd	o	57.1492	13.9906	Värnamo kommun	SE
+Skåpeslätt	o	57.8116	12.8285	Bredared, Borås kommun	SE
+Skåpesund	o	58.0912	11.6973	Valla, Tjörns kommun	SE
+Skåpet	o	58.1034	11.8377	Ödsmål, Stenungsunds kommun	SE
+Skåpet	o	60.6696	15.5019	Stora Kopparberg, Falu kommun	SE
+Skåpet	o	63.4813	19.4519	Nordmaling, Nordmalings kommun	SE
+Skåpås	o	57.7987	12.5866	Ödenäs, Alingsås kommun	SE
+Yttre Skåpanäs	o	57.1752	12.9339	Mårdaklev, Svenljunga kommun	SE
+Övre Skåpanäs	o	57.1846	12.9574	Mårdaklev, Svenljunga kommun	SE
+Skåphus Mark	o	56.2542	9.0535	Herning Kommune, Mittjylland	DK
+Lill-Skåpviken	v	63.4708	19.4645	Nordmaling, Nordmalings kommun	SE
+Skäppeviken	v	56.3639	16.0762	Söderåkra, Torsås kommun	SE
+Skåpaviken	v	59.0148	12.2772	Laxarby, Bengtsfors kommun	SE
+Skåpesund	v	58.0910	11.7037	Valla, Tjörns kommun	SE
+Skåpviken	v	63.4709	19.4540	Nordmaling, Nordmalings kommun	SE

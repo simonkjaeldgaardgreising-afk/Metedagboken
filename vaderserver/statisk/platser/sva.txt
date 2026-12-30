@@ -1,0 +1,153 @@
++
+Sva	o	61.2344	16.4735	Hanebo, Bollnäs kommun	SE
+Sva	o	61.4294	16.5443	Bollnäs kommun	SE
+Svartatjärnen	S	57.2964	12.8278	flera kommuner	SE
+Svartetjärnet	S	58.7573	12.2105	flera kommuner	SE
+Svartevattnet	S	58.1575	12.1650	flera kommuner	SE
+Svalöv	T	55.9157	13.1123	Svalövs kommun	SE	3852
+Svärtinge	T	58.6539	16.0092	Norrköpings kommun	SE	3326
+Svanesund	T	58.1483	11.8175	Orust kommun	SE	1946
+Svängsta	T	56.2645	14.7784	Karlshamns kommun	SE	1904
+Svärdsjö	T	60.7442	15.9143	Falu kommun	SE	1335
+Svalsta	T	58.7456	16.8719	Nyköpings kommun	SE	1095
+Svarte	T	55.4314	13.7193	Ystads kommun	SE	921
+Svanberga	T	59.8385	18.6629	Norrtälje kommun	SE	524
+Svaneholm	T	59.1752	12.5555	Säffle kommun	SE
+Svanstein	T	66.6566	23.8494	Övertorneå kommun	SE
+Svanvik	T	58.1176	11.6860	Orust kommun	SE
+Svappavaara	T	67.6454	21.0695	Kiruna kommun	SE
+Svartbyn	T	66.2632	22.8396	Överkalix kommun	SE
+Svartvik	T	62.3144	17.3642	Sundsvalls kommun	SE
+Svartå	T	59.1292	14.5145	Degerfors kommun	SE
+Svay Rieng	T	11.0878	105.7994		KH	23956
+Svalyava	T	48.5474	22.9867	Transkarpatiens oblast	UA	17068
+Svatove	T	49.4093	38.1553	Luhansk oblast	UA	16145
+Svay Rumpea	T	11.2128	104.5761	Kampong Spoe	KH	9496
+Svätý Jur	T	48.2522	17.2154	Bratislava	SK	5983
+Svarychiv	T	48.9591	24.1894	Ivano-Frankivsk oblast	UA	4845
+Svalberga	T	60.4457	22.3349	Egentliga Finland	FI	4482	Pääskyvuori
+Svatobořice-Mistřín	T	48.9757	17.0884	Södra Mähren	CZ	3549
+Svätý Peter	T	47.8415	18.2541	Nitra	SK	2712
+Svatkovo	T	56.3833	38.2167	Moskva oblast	RU	1850
+Svatava	T	50.1922	12.6252	Carlsbad Region	CZ	1577
+Svätoplukovo	T	48.2282	18.0558	Nitra	SK	1363
+Svätý Anton	T	48.4192	18.9401	Banská Bystrica	SK	1278
+Svaneke	T	55.1357	15.1414	Huvudstadsregionen	DK	1079
+Svalas	T	60.4342	22.3603	Egentliga Finland	FI	972	Vaala
+Švábenice	T	49.2784	17.1234	Södra Mähren	CZ	936
+Svätý Kríž	T	49.0500	19.5333	Žilina	SK	914
+Svatý Mikuláš	T	49.9909	15.3505	Mellersta Böhmen	CZ	731
+Svatý Jan	T	49.6368	14.3110	Mellersta Böhmen	CZ	636
+Svárov	T	50.0619	14.1505	Mellersta Böhmen	CZ	616
+Svarstad	T	61.7000	11.2167	Innlandet fylke	NO	585
+Svatá Maří	T	49.0645	13.8314	Södra Böhmen	CZ	540
+Svätá Mária	T	48.4333	21.8390	Košice	SK	510
+Svay Chek	T	13.8054	102.9618	Banteay Meanchey	KH
+Svay Teab	T	11.0546	105.8853	Svay Rieng	KH
+Inre Svartträsket	s	65.4649	21.6847	Norrfjärden, Piteå kommun	SE
+Lill-Svanatjärnen	s	64.4951	17.1225	Vilhelmina kommun	SE
+Lill-Svanaträsket	s	66.5022	21.0089	Jokkmokk, Jokkmokks kommun	SE
+Lill-Svanavattnet	s	64.1429	15.1296	Ström, Strömsunds kommun	SE
+Lill-Svanutjärnen	s	64.4935	20.0609	Burträsk, Skellefteå kommun	SE
+Lill-Svartsjön	s	63.8153	18.1550	Anundsjö, Örnsköldsviks kommun	SE
+Lill-Svarttjärnbäcken	a	63.6321	16.5820	Ramsele, Sollefteå kommun	SE
+Lill-Svarttjärnen	s	61.2527	17.0663	Söderala, Söderhamns kommun	SE
+Lill-Svarttjärnen	s	61.3205	16.6873	Mo, Söderhamns kommun	SE
+Lill-Svarttjärnen	s	61.5849	13.7232	Älvdalen, Älvdalens kommun	SE
+Lill-Svarttjärnen	s	61.8590	14.3559	Lillhärdal, Härjedalens kommun	SE
+Lill-Svarttjärnen	s	62.1008	15.5425	Ramsjö, Ljusdals kommun	SE
+Lill-Svarttjärnen	s	62.6505	17.5946	Stigsjö, Härnösands kommun	SE
+Lill-Svarttjärnen	s	62.7080	14.7481	Hackås, Bergs kommun	SE
+Lill-Svarttjärnen	s	62.7080	17.6807	Stigsjö, Härnösands kommun	SE
+Lill-Svarttjärnen	s	62.8672	14.5943	Hackås, Bergs kommun	SE
+Lill-Svarttjärnen	s	63.0446	17.9476	Bjärtrå, Kramfors kommun	SE
+Lill-Svarttjärnen	s	63.1026	15.1495	Sundsjö, Bräcke kommun	SE
+Lill-Svarttjärnen	s	63.2384	13.4274	Undersåker, Åre kommun	SE
+Lill-Svarttjärnen	s	63.2398	13.3680	Undersåker, Åre kommun	SE
+Lill-Svarttjärnen	s	63.2524	13.5517	Alsen, Krokoms kommun	SE
+Lill-Svarttjärnen	s	63.2533	13.5177	Undersåker, Åre kommun	SE
+Lill-Svarttjärnen	s	63.2715	17.9035	Sidensjö, Örnsköldsviks kommun	SE
+Lill-Svarttjärnen	s	63.4043	13.4893	Undersåker, Åre kommun	SE
+Lill-Svarttjärnen	s	63.4397	17.8623	Anundsjö, Örnsköldsviks kommun	SE
+Lill-Svarttjärnen	s	63.5666	18.2601	Anundsjö, Örnsköldsviks kommun	SE
+Lill-Svarttjärnen	s	63.6299	16.5747	Ramsele, Sollefteå kommun	SE
+Lill-Svarttjärnen	s	63.7558	14.5497	Föllinge, Krokoms kommun	SE
+Lill-Svarttjärnen	s	64.3661	19.7485	Degerfors, Vindelns kommun	SE
+Lill-Svarttjärnen	s	64.4570	19.2906	Degerfors, Vindelns kommun	SE
+Lill-Svarttjärnen	s	64.5851	19.4397	Degerfors, Vindelns kommun	SE
+Lill-Svartvattnet	s	65.4957	15.7034	Tärna, Storumans kommun	SE
+Lill-Svarven	s	61.9682	16.8827	Bergsjö, Nordanstigs kommun	SE
+Lill-Svälttjärnen	s	64.2952	19.7911	Degerfors, Vindelns kommun	SE
+Lill-Svärtträsket	s	65.1727	17.2164	Stensele, Storumans kommun	SE
+Lilla Svalevatten	s	58.1107	12.0907	Västerlanda, Lilla Edets kommun	SE
+Lilla Svaltjärnen	s	59.3347	14.3011	Bjurtjärn, Storfors kommun	SE
+Lilla Svalång	s	58.9572	11.9670	Håbol, Dals-Ed kommun	SE
+Lilla Svansjö	s	57.5231	12.3541	Sätila, Marks kommun	SE
+Lilla Svansjön	s	56.8509	13.3663	Lidhult, Ljungby kommun	SE
+Lilla Svansjön	s	57.4405	13.3215	Ambjörnarp, Tranemo kommun	SE
+Lilla Svantjärnen	s	60.4061	15.1068	Stora Tuna, Borlänge kommun	SE
+Lilla Svantjärnen	s	61.0014	17.0344	Hamrånge, Gävle kommun	SE
+Lilla Svantjärnen	s	61.5373	15.7932	Alfta, Ovanåkers kommun	SE
+Lilla Svantjärnen	s	61.7467	15.0738	Los, Ljusdals kommun	SE
+Lilla Svartegöl	s	57.5054	13.7887	Valdshult, Gislaveds kommun	SE
+Lilla Svartevattnet	s	58.1022	12.2002	Tunge, Lilla Edets kommun	SE
+Lilla Svartevattnet	s	58.1784	12.0207	Hjärtum, Lilla Edets kommun	SE
+Lilla Svartevattnet	s	58.2351	11.9792	Ljung, Uddevalla kommun	SE
+Lilla Svartevattnet	s	58.3068	12.4766	Västra Tunhem, Vänersborgs kommun	SE
+Lilla Svartgöl	s	57.3958	16.4051	Misterhult, Oskarshamns kommun	SE
+Lilla Svartgölen	s	58.7800	15.3401	Godegård, Motala kommun	SE
+Lilla Svartgölen	s	58.8667	16.0807	Skedevi, Finspångs kommun	SE
+Lilla Svartjärn	s	59.8333	12.9000	Värmland	SE
+Lilla Svartsjön	s	56.2696	14.6338	Jämshög, Olofströms kommun	SE
+Lilla Svartsjön	s	57.7835	16.3362	Hallingeberg, Västerviks kommun	SE
+Lilla Svartsjön	s	58.8160	14.8140	Hammar, Askersunds kommun	SE
+Lilla Svartsjön	s	59.0127	17.1512	Björnlunda, Gnesta kommun	SE
+Lilla Svartsjön	s	61.9467	16.1981	Ljusdal, Ljusdals kommun	SE
+Lilla Svarttjärnen	s	59.4346	14.6321	Karlskoga kommun	SE
+Lilla Svarttjärnen	s	59.7165	15.0195	Linde, Lindesbergs kommun	SE
+Lilla Svarttjärnen	s	60.0368	14.5039	Säfsnäs, Ludvika kommun	SE
+Lilla Svarttjärnen	s	60.1593	14.0696	Rämmen, Filipstads kommun	SE
+Lilla Svarttjärnen	s	60.5548	13.9411	Äppelbo, Vansbro kommun	SE
+Lilla Svarttjärnen	s	61.2133	16.8581	Söderala, Söderhamns kommun	SE
+Lilla Svarttjärnen	s	61.5052	15.7200	Ovanåker, Ovanåkers kommun	SE
+Lilla Svarttjärnen	s	64.9471	18.6923	Lycksele kommun	SE
+Lilla Svartåstjärnen	s	60.6607	13.9036	Malung, Malung-Sälens kommun	SE
+Lilla Svartåstjärnen	s	61.0174	12.7332	Lima, Malung-Sälens kommun	SE
+Lilla Svarvaresjön	s	58.0340	12.0575	Västerlanda, Lilla Edets kommun	SE
+Lilla Svarvtjärnen	s	60.0108	15.9676	Karbenning, Norbergs kommun	SE
+Lilla Svärtträsk	s	65.1667	17.2167	Västerbotten	SE
+Mellersta Svartgölen	s	58.6993	16.1262	Kvillinge, Norrköpings kommun	SE
+Nedre Svanavakan	s	64.8320	18.2887	Lycksele kommun	SE
+Nedre Svartlidtjärnen	s	65.3507	20.7194	Piteå kommun	SE
+Nedre Svartsjön	s	57.4445	15.5390	Järeda, Hultsfreds kommun	SE
+Nedre Svarttjärnen	s	60.3531	15.1453	Stora Tuna, Borlänge kommun	SE
+Nedre Svarttjärnen	s	60.3924	15.1997	Stora Tuna, Borlänge kommun	SE
+Nedre Svarttjärnen	s	62.4402	16.9056	Selånger, Sundsvalls kommun	SE
+Nedre Svarttjärnen	s	63.8720	16.4112	Fjällsjö, Strömsunds kommun	SE
+Nedre Svärdet	s	65.6118	19.0953	Arvidsjaur, Arvidsjaurs kommun	SE
+Norra Svansjön	s	56.3734	14.8107	Almundsryd, Tingsryds kommun	SE
+Norra Svantjärnen	s	62.7313	15.2440	Bodsjö, Bräcke kommun	SE
+Norra Svartbergssjön	s	64.0472	17.0548	Åsele kommun	SE
+Norra Svartgölen	s	58.7010	16.1270	Kvillinge, Norrköpings kommun	SE
+Norra Svartmyrtjärnen	s	64.9336	19.8249	Norsjö kommun	SE
+Norra Svartningstjärnet	s	59.6380	12.2060	Järnskog, Eda kommun	SE
+Norra Svartsjön	s	63.0962	14.6132	Frösö, Östersunds kommun	SE
+Norra Svarttjärnen	s	60.2587	15.3333	Norrbärke, Smedjebackens kommun	SE
+Norra Svarttjärnen	s	61.0231	13.7361	Venjan, Mora kommun	SE
+Norra Svarttjärnen	s	62.3148	14.8380	Överhogdal, Härjedalens kommun	SE
+Norra Svarttjärnen	s	64.9888	18.6645	Lycksele kommun	SE
+Norra Svarvarbäck	a	61.1833	15.7333	Gävleborg	SE
+Norra Svarvarbäcken	a	61.1985	15.7034	Alfta, Ovanåkers kommun	SE
+Stor-Svanatjärnen	s	64.4962	17.1164	Vilhelmina kommun	SE
+Stor-Svanaträsket	s	66.4925	21.0084	Jokkmokk, Jokkmokks kommun	SE
+Stor-Svanutjärnen	s	64.4888	20.0419	Burträsk, Skellefteå kommun	SE
+Stor-Svarttjärnbäcken	a	63.6410	16.5354	Ramsele, Sollefteå kommun	SE
+Stor-Svarttjärnen	s	61.2449	17.0621	Söderala, Söderhamns kommun	SE
+Stor-Svarttjärnen	s	61.3231	16.6961	Mo, Söderhamns kommun	SE
+Stor-Svarttjärnen	s	61.8592	14.3498	Lillhärdal, Härjedalens kommun	SE
+Stor-Svarttjärnen	s	62.0726	14.9933	Ytterhogdal, Härjedalens kommun	SE
+Stor-Svarttjärnen	s	62.0994	15.5516	Ramsjö, Ljusdals kommun	SE
+Stor-Svarttjärnen	s	62.1086	14.1744	Sveg, Härjedalens kommun	SE
+Stor-Svarttjärnen	s	62.6514	17.6039	Stigsjö, Härnösands kommun	SE
+Stor-Svarttjärnen	s	62.7181	17.6722	Säbrå, Härnösands kommun	SE
+Stor-Svarttjärnen	s	62.7220	14.7554	Hackås, Bergs kommun	SE

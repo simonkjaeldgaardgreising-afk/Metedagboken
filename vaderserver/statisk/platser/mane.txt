@@ -1,0 +1,63 @@
+Manéah	T	9.7333	-13.4167	Kindia Region	GN	194297
+Maner	T	25.6460	84.8729	Bihar	IN	40068
+Manendragarh	T	23.2134	82.2023	Chhattisgarh	IN	33071
+Mānesar	T	28.3531	76.9404	Haryana	IN	23448
+Mānegaon	T	23.2062	80.0123	Madhya Pradesh	IN	12599
+Manerbio	T	45.3539	10.1380	Lombardiet	IT	12228
+Manevychi	T	51.2938	25.5306	Volyn oblast	UA	11775
+Maneromango	T	-7.1988	38.7848	Pwani	TZ	9402
+Măneşti	T	44.8667	25.8500	Prahova	RO	7186
+Manethi	T	28.1582	76.3890	Haryana	IN	5070
+Măneşti	T	44.9667	25.2833	Dâmbovița	RO	4612
+Manerba del Garda	T	45.5499	10.5523	Lombardiet	IT	3761
+Mané	T	4.6774	-7.3929	Bas-Sassandra	CI	3506
+Măneciu-Ungureni	T	45.3167	25.9833	Prahova	RO	2401
+Manesseno	T	44.4782	8.9278	Ligurien	IT	2383
+Manea	T	52.4849	0.1793	England	GB	2088
+Manera	T	45.6735	9.0406	Lombardiet	IT	1338
+Mane	T	43.9380	5.7672	Provence-Alpes-Côte d'Azur	FR	1243
+Manéglise	T	49.5658	0.2557	Normandie	FR	1172
+Manětín	T	49.9918	13.2332	Plzeň Region	CZ	1143
+Mane	T	43.0825	0.9514	Occitanie	FR	994
+Maney	T	20.3938	-99.6868	Hidalgo	MX	972
+Mánesis	T	37.6606	22.8256	Peloponnese	GR	534
+Manerbe	T	49.1848	0.1741	Normandie	FR	527
+Mañeru	T	42.6700	-1.8630	Navarra	ES	378
+Mane	T	4.9379	96.0063	Aceh	ID
+Mané	T	12.9884	-1.3443	Centre-Nord	BF
+Lilla Månen	s	62.1749	17.0076	Attmar, Sundsvalls kommun	SE
+Manegöl	s	57.8034	16.1177	Locknevi, Vimmerby kommun	SE
+Manetjärnen	s	57.7343	12.6845	Bollebygd, Bollebygds kommun	SE
+Stora Månen	s	62.1723	17.0156	Attmar, Sundsvalls kommun	SE
+Manebacher Büüge	s	47.6744	9.0437	Thurgau	CH
+Maneičių I Tvenkinys	s	55.6167	25.7404	Utena	LT
+Maneičių II Tvenkinys	s	55.6128	25.7381	Utena	LT
+Maneičių III Tvenkinys	s	55.6114	25.7293	Utena	LT
+Maneičių IV Tvenkinys	s	55.6078	25.7299	Utena	LT
+Maneičių V Tvenkinys	s	55.6057	25.7266	Utena	LT
+Maneliškė	a	54.2239	23.5802	Lazdijai, Alytus	LT
+Manesaíikos Potamós	a	38.1044	22.0052	West Greece	GR
+Manezee	a	51.7409	4.0818	Sydholland	NL
+Manéa Réma	a	36.7591	23.0838	Peloponnese	GR
+Manětínský potok	a	50.0000	13.3000		CZ
+Måne	a	59.9333	8.8000	Tinn, Telemark fylke	NO
+Månelibekken	a	59.8520	8.4632	Tinn, Telemark fylke	NO
+Månelva	a	70.2713	30.5184	Vardø kommune, Finnmark fylke	NO
+Måneskinstjørna	s	65.5721	13.9679	Hattfjelldal, Nordland fylke	NO
+Månetjønnene	s	59.4475	9.1922	Midt-Telemark, Telemark fylke	NO
+Månevatnet	s	68.8871	18.1310	Salangen, Troms fylke	NO
+Manen	o	59.7141	13.4897	Övre Ullerud, Forshaga kommun	SE
+Manen	o	59.7667	12.2309	Köla, Eda kommun	SE
+Manen	o	59.8695	13.7019	Sunnemo, Hagfors kommun	SE
+Manen	o	59.9856	13.7226	Norra Råda, Hagfors kommun	SE
+Manen	o	60.1255	13.5287	Ekshärad, Hagfors kommun	SE
+Manen	o	62.8718	17.5371	Gudmundrå, Kramfors kommun	SE
+Måne Ede	o	58.9419	16.7300	Årdala, Flens kommun	SE
+Månebo	o	58.1947	15.8499	Kättilstad, Kinda kommun	SE
+Månen	o	59.9288	13.5532	Norra Råda, Hagfors kommun	SE
+Månen	o	63.5755	13.7881	Offerdal, Krokoms kommun	SE
+Månestad	o	58.3821	15.7409	Linköping, Linköpings kommun	SE
+Månestad	o	58.4904	15.8903	Lillkyrka, Linköpings kommun	SE
+Måneset	o	64.9387	11.4797	Nærøysund, Trøndelag fylke	NO
+Manen	v	59.2969	16.3978	Husby-Rekarne, Eskilstuna kommun	SE
+Manesund	v	59.0209	18.4104	Ornö, Haninge kommun	SE

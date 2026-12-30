@@ -1,0 +1,783 @@
+Hagalund	T	60.1764	24.8085	Nyland	FI	13617	Tapiola
+Norra Hagalund	T	60.1869	24.7970	Nyland	FI	7029	Pohjois-Tapiola
+Hagalundssjön	s	57.5656	13.1214	Sexdrega, Svenljunga kommun	SE
+Hagalundstärnen	s	58.9066	15.3354	Svennevad, Hallsbergs kommun	SE
+Hagälven	a	60.0000	13.7003	Norra Råda, Hagfors kommun	SE
+Hagalamp	s	60.4969	12.4708	Grue, Innlandet fylke	NO
+Hagalampsbekken	a	60.4862	12.4709	Grue, Innlandet fylke	NO
+Hagalivatnet	s	59.2544	6.2107	Hjelmeland, Rogaland fylke	NO
+Hagalækur	a	65.3877	-17.1486	Þingeyjarsveit, Nordöst	IS
+Hågålangtjønne	s	61.8034	8.5609	Lom, Innlandet fylke	NO
+Hågålibekken	a	61.5521	9.6000	Nord-Fron, Innlandet fylke	NO
+Hagaled	o	58.0818	13.3837	Grolanda, Falköpings kommun	SE
+Hagaled	o	58.1870	13.3620	Ullene, Falköpings kommun	SE
+Hagaledet	o	58.3416	13.0441	Härjevad, Lidköpings kommun	SE
+Hagaledet	o	58.3999	13.3323	Synnerby, Skara kommun	SE
+Hagalid	o	55.4159	14.0344	Ingelstorp, Ystads kommun	SE
+Hagalid	o	55.4476	13.1306	Lilla Slågarp, Trelleborgs kommun	SE
+Hagalid	o	55.5467	14.0015	Ullstorp, Tomelilla kommun	SE
+Hagalid	o	55.8710	13.0059	Billeberga, Svalövs kommun	SE
+Hagalid	o	56.0818	14.2548	Österslöv, Kristianstads kommun	SE
+Hagalid	o	56.1494	12.9461	Ausås, Ängelholms kommun	SE
+Hagalid	o	56.5784	14.7888	Urshult, Tingsryds kommun	SE
+Hagalid	o	56.6964	15.0144	Nöbbele, Växjö kommun	SE
+Hagalid	o	57.0592	16.3866	Mönsterås kommun	SE
+Hagalid	o	57.5905	13.4569	Hulared, Tranemo kommun	SE
+Hagalid	o	57.6821	15.8740	Vimmerby kommun	SE
+Hagalid	o	57.9153	15.1952	Asby, Ydre kommun	SE
+Hagalid	o	59.0610	16.6882	Helgesta, Flens kommun	SE
+Hagalid	o	59.3150	15.3880	Glanshammar, Örebro kommun	SE
+Hagalid	o	62.4845	17.3129	Timrå kommun	SE
+Hagaliden	o	57.6056	12.1634	Lindome, Mölndals kommun	SE
+Hagaliden	o	57.6473	12.3748	Härryda kommun	SE
+Hagaliden	o	58.2494	12.3922	Väne-Åsaka, Trollhättan kommun	SE
+Hagalind	o	55.4277	14.1190	Löderup, Ystads kommun	SE
+Hagalo	o	58.8567	14.2046	Hova, Gullspångs kommun	SE
+Hagalund	o	55.4260	13.3070	Anderslöv, Trelleborgs kommun	SE
+Hagalund	o	55.5388	13.7563	Sövestad, Ystads kommun	SE
+Hagalund	o	55.5560	13.5109	Slimminge, Skurups kommun	SE
+Hagalund	o	55.5659	14.0373	Spjutstorp, Tomelilla kommun	SE
+Hagalund	o	55.6680	13.3411	Dalby, Lunds kommun	SE
+Hagalund	o	55.7966	13.2093	Lilla Harrie, Kävlinge kommun	SE
+Hagalund	o	55.9185	13.3619	Stehag, Eslövs kommun	SE
+Hagalund	o	55.9464	14.0113	Östra Vram, Kristianstads kommun	SE
+Hagalund	o	56.1139	12.8899	Västra Broby, Åstorps kommun	SE
+Hagalund	o	56.1910	14.8710	Asarum, Karlshamns kommun	SE
+Hagalund	o	56.1983	15.8311	Jämjö, Karlskrona kommun	SE
+Hagalund	o	56.3875	15.5265	Sillhövda, Karlskrona kommun	SE
+Hagalund	o	56.4480	15.7072	Gullabo, Torsås kommun	SE
+Hagalund	o	56.4601	12.9826	Skummeslöv, Laholms kommun	SE
+Hagalund	o	56.4625	15.2611	Eringsboda, Ronneby kommun	SE
+Hagalund	o	56.4808	15.8816	Gullabo, Torsås kommun	SE
+Hagalund	o	56.4891	13.6292	Markaryd, Markaryds kommun	SE
+Hagalund	o	56.4939	16.0503	Halltorp, Kalmar kommun	SE
+Hagalund	o	56.5066	14.7720	Urshult, Tingsryds kommun	SE
+Hagalund	o	56.5352	14.1656	Virestad, Älmhults kommun	SE
+Hagalund	o	56.5642	15.7621	Karlslunda, Kalmar kommun	SE
+Hagalund	o	56.5668	15.4272	Långasjö, Emmaboda kommun	SE
+Hagalund	o	56.5740	15.0972	Linneryd, Tingsryds kommun	SE
+Hagalund	o	56.5767	15.8689	Karlslunda, Kalmar kommun	SE
+Hagalund	o	56.5777	14.8711	Urshult, Tingsryds kommun	SE
+Hagalund	o	56.5803	14.7806	Urshult, Tingsryds kommun	SE
+Hagalund	o	56.5809	15.0021	Väckelsång, Tingsryds kommun	SE
+Hagalund	o	56.6109	15.8571	Oskar, Nybro kommun	SE
+Hagalund	o	56.6192	16.0934	Ljungby, Kalmar kommun	SE
+Hagalund	o	56.6306	14.1975	Stenbrohult, Älmhults kommun	SE
+Hagalund	o	56.6419	16.5791	Torslunda, Mörbylånga kommun	SE
+Hagalund	o	56.6704	15.8483	Madesjö, Nybro kommun	SE
+Hagalund	o	56.6822	14.1267	Agunnaryd, Ljungby kommun	SE
+Hagalund	o	56.6853	15.3342	Ljuder, Lessebo kommun	SE
+Hagalund	o	56.6885	15.6770	Örsjö, Nybro kommun	SE
+Hagalund	o	56.6932	13.5938	Torpa, Ljungby kommun	SE
+Hagalund	o	56.6967	15.7793	Örsjö, Nybro kommun	SE
+Hagalund	o	56.7018	12.9299	Övraby, Halmstads kommun	SE
+Hagalund	o	56.7025	16.2223	Dörby, Kalmar kommun	SE
+Hagalund	o	56.7131	15.8805	Madesjö, Nybro kommun	SE
+Hagalund	o	56.7182	14.6937	Kalvsvik, Växjö kommun	SE
+Hagalund	o	56.7200	15.5895	Algutsboda, Emmaboda kommun	SE
+Hagalund	o	56.7214	14.1899	Agunnaryd, Ljungby kommun	SE
+Hagalund	o	56.7277	15.7390	Örsjö, Nybro kommun	SE
+Hagalund	o	56.7306	14.7559	Tävelsås, Växjö kommun	SE
+Hagalund	o	56.7328	16.1269	Förlösa, Kalmar kommun	SE
+Hagalund	o	56.7341	14.6784	Kalvsvik, Växjö kommun	SE
+Hagalund	o	56.7389	14.3141	Virestad, Älmhults kommun	SE
+Hagalund	o	56.7415	14.0148	Södra Ljunga, Ljungby kommun	SE
+Hagalund	o	56.7473	15.0020	Östra Torsås, Växjö kommun	SE
+Hagalund	o	56.7509	14.8214	Tävelsås, Växjö kommun	SE
+Hagalund	o	56.7513	14.6389	Skatelöv, Alvesta kommun	SE
+Hagalund	o	56.7562	14.6152	Skatelöv, Alvesta kommun	SE
+Hagalund	o	56.7630	15.1751	Hovmantorp, Lessebo kommun	SE
+Hagalund	o	56.7673	14.9969	Östra Torsås, Växjö kommun	SE
+Hagalund	o	56.7859	15.2477	Hovmantorp, Lessebo kommun	SE
+Hagalund	o	56.7949	16.2645	Åby, Kalmar kommun	SE
+Hagalund	o	56.7980	14.9032	Tegnaby, Växjö kommun	SE
+Hagalund	o	56.8013	14.2290	Ryssby, Ljungby kommun	SE
+Hagalund	o	56.8128	14.1148	Ryssby, Ljungby kommun	SE
+Hagalund	o	56.8251	13.9791	Ljungby kommun	SE
+Hagalund	o	56.8268	14.0230	Tutaryd, Ljungby kommun	SE
+Hagalund	o	56.8280	14.1370	Ryssby, Ljungby kommun	SE
+Hagalund	o	56.8408	14.5035	Blädinge, Alvesta kommun	SE
+Hagalund	o	56.8419	14.3172	Vislanda, Alvesta kommun	SE
+Hagalund	o	56.8459	14.4547	Blädinge, Alvesta kommun	SE
+Hagalund	o	56.8514	14.7231	Bergunda, Växjö kommun	SE
+Hagalund	o	56.8580	14.8743	Växjö kommun	SE
+Hagalund	o	56.8646	14.6603	Bergunda, Växjö kommun	SE
+Hagalund	o	56.8823	14.1740	Ryssby, Ljungby kommun	SE
+Hagalund	o	56.8904	13.5023	Södra Unnaryd, Hylte kommun	SE
+Hagalund	o	56.8904	14.4964	Hjortsberga, Alvesta kommun	SE
+Hagalund	o	56.9056	15.7730	Hälleberga, Nybro kommun	SE
+Hagalund	o	56.9259	13.9934	Berga, Ljungby kommun	SE
+Hagalund	o	56.9322	14.4335	Hjortsberga, Alvesta kommun	SE
+Hagalund	o	56.9383	14.3607	Rydaholm, Värnamo kommun	SE
+Hagalund	o	56.9399	14.5680	Lekaryd, Alvesta kommun	SE
+Hagalund	o	56.9638	15.3837	Lenhovda, Uppvidinge kommun	SE
+Hagalund	o	56.9669	16.8471	Alböke, Borgholms kommun	SE
+Hagalund	o	56.9699	14.2144	Rydaholm, Värnamo kommun	SE
+Hagalund	o	56.9712	14.2457	Rydaholm, Värnamo kommun	SE
+Hagalund	o	56.9841	14.6335	Moheda, Alvesta kommun	SE
+Hagalund	o	56.9936	15.9186	Kråksmåla, Nybro kommun	SE
+Hagalund	o	57.0032	14.6790	Ör, Växjö kommun	SE
+Hagalund	o	57.0054	13.4616	Södra Unnaryd, Hylte kommun	SE
+Hagalund	o	57.0064	15.5874	Älghult, Uppvidinge kommun	SE
+Hagalund	o	57.0219	14.5299	Moheda, Alvesta kommun	SE
+Hagalund	o	57.0222	13.2333	Färgaryd, Hylte kommun	SE
+Hagalund	o	57.0322	15.6317	Älghult, Uppvidinge kommun	SE
+Hagalund	o	57.0360	14.9333	Söraby, Växjö kommun	SE
+Hagalund	o	57.0382	16.1773	Långemåla, Högsby kommun	SE
+Hagalund	o	57.0386	14.8058	Tjureda, Växjö kommun	SE
+Hagalund	o	57.0403	14.8636	Söraby, Växjö kommun	SE
+Hagalund	o	57.0410	15.6576	Älghult, Uppvidinge kommun	SE
+Hagalund	o	57.0423	15.3681	Lenhovda, Uppvidinge kommun	SE
+Hagalund	o	57.0536	14.2244	Rydaholm, Värnamo kommun	SE
+Hagalund	o	57.0569	16.4017	Mönsterås kommun	SE
+Hagalund	o	57.0573	14.6426	Ör, Växjö kommun	SE
+Hagalund	o	57.0599	14.7229	Berg, Växjö kommun	SE
+Hagalund	o	57.0605	13.1202	Gryteryd, Gislaveds kommun	SE
+Hagalund	o	57.0712	15.0729	Sjösås, Växjö kommun	SE
+Hagalund	o	57.0867	15.4322	Åseda, Uppvidinge kommun	SE
+Hagalund	o	57.0868	15.9808	Högsby kommun	SE
+Hagalund	o	57.0914	14.8300	Tolg, Växjö kommun	SE
+Hagalund	o	57.0927	14.7369	Tolg, Växjö kommun	SE
+Hagalund	o	57.0950	14.7869	Tolg, Växjö kommun	SE
+Hagalund	o	57.1646	15.2775	Åseda, Uppvidinge kommun	SE
+Hagalund	o	57.1693	15.4793	Åseda, Uppvidinge kommun	SE
+Hagalund	o	57.1731	14.9322	Ramkvilla, Vetlanda kommun	SE
+Hagalund	o	57.1879	13.9566	Kärda, Värnamo kommun	SE
+Hagalund	o	57.1916	15.4005	Åseda, Uppvidinge kommun	SE
+Hagalund	o	57.2192	15.5780	Virserum, Hultsfreds kommun	SE
+Hagalund	o	57.2251	16.1655	Fliseryd, Mönsterås kommun	SE
+Hagalund	o	57.2411	14.5118	Hjälmseryd, Sävsjö kommun	SE
+Hagalund	o	57.2587	14.2295	Fryele, Värnamo kommun	SE
+Hagalund	o	57.2657	16.2582	Döderhult, Oskarshamns kommun	SE
+Hagalund	o	57.2726	18.2482	Levide, Gotland kommun	SE
+Hagalund	o	57.2788	16.3451	Döderhult, Oskarshamns kommun	SE
+Hagalund	o	57.2865	13.6743	Anderstorp, Gislaveds kommun	SE
+Hagalund	o	57.2935	15.1050	Korsberga, Vetlanda kommun	SE
+Hagalund	o	57.2985	16.3982	Döderhult, Oskarshamns kommun	SE
+Hagalund	o	57.3069	12.8724	Mjöbäck, Svenljunga kommun	SE
+Hagalund	o	57.3199	15.5380	Virserum, Hultsfreds kommun	SE
+Hagalund	o	57.3625	16.5137	Misterhult, Oskarshamns kommun	SE
+Hagalund	o	57.3718	15.4495	Skirö, Vetlanda kommun	SE
+Hagalund	o	57.3759	15.0900	Bäckseda, Vetlanda kommun	SE
+Hagalund	o	57.3786	14.8705	Lannaskede, Vetlanda kommun	SE
+Hagalund	o	57.4035	12.6960	Torestorp, Marks kommun	SE
+Hagalund	o	57.4216	13.3079	Ambjörnarp, Tranemo kommun	SE
+Hagalund	o	57.4246	12.5905	Berghem, Marks kommun	SE
+Hagalund	o	57.4265	14.3361	Svenarum, Vaggeryds kommun	SE
+Hagalund	o	57.4398	16.4008	Misterhult, Oskarshamns kommun	SE
+Hagalund	o	57.4468	12.7507	Örby, Marks kommun	SE
+Hagalund	o	57.4483	15.0031	Näsby, Vetlanda kommun	SE
+Hagalund	o	57.4526	12.4595	Fotskäl, Marks kommun	SE
+Hagalund	o	57.4628	13.1584	Svenljunga kommun	SE
+Hagalund	o	57.4685	12.6034	Berghem, Marks kommun	SE
+Hagalund	o	57.4769	16.3487	Kristdala, Oskarshamns kommun	SE
+Hagalund	o	57.4843	13.5220	Mossebo, Tranemo kommun	SE
+Hagalund	o	57.4890	13.0521	Svenljunga kommun	SE
+Hagalund	o	57.4931	12.4118	Tostared, Marks kommun	SE
+Hagalund	o	57.4960	12.7366	Örby, Marks kommun	SE
+Hagalund	o	57.5009	15.0069	Vetlanda kommun	SE
+Hagalund	o	57.5263	13.2785	Tranemo kommun	SE
+Hagalund	o	57.5315	12.4535	Sätila, Marks kommun	SE
+Hagalund	o	57.5395	14.4503	Malmbäck, Nässjö kommun	SE
+Hagalund	o	57.5487	14.5000	Malmbäck, Nässjö kommun	SE
+Hagalund	o	57.5539	15.3390	Bellö, Eksjö kommun	SE
+Hagalund	o	57.5578	14.4788	Malmbäck, Nässjö kommun	SE
+Hagalund	o	57.5579	12.4559	Sätila, Marks kommun	SE
+Hagalund	o	57.5617	12.7896	Fritsla, Marks kommun	SE
+Hagalund	o	57.5635	13.3157	Månstad, Tranemo kommun	SE
+Hagalund	o	57.5645	13.1228	Sexdrega, Svenljunga kommun	SE
+Hagalund	o	57.5659	14.1582	Byarum, Vaggeryds kommun	SE
+Hagalund	o	57.5678	15.8251	Vimmerby kommun	SE
+Hagalund	o	57.5703	12.5150	Hyssna, Marks kommun	SE
+Hagalund	o	57.5814	15.8987	Vimmerby kommun	SE
+Hagalund	o	57.5847	13.6897	Norra Unnaryd, Jönköpings kommun	SE
+Hagalund	o	57.5921	18.2433	Västerhejde, Gotland kommun	SE
+Hagalund	o	57.5941	13.2205	Länghem, Tranemo kommun	SE
+Hagalund	o	57.5942	16.5108	Hjorted, Västerviks kommun	SE
+Hagalund	o	57.6023	13.5282	Dalstorp, Tranemo kommun	SE
+Hagalund	o	57.6049	14.7805	Norra Sandsjö, Nässjö kommun	SE
+Hagalund	o	57.6316	13.1771	Hillared, Svenljunga kommun	SE
+Hagalund	o	57.6342	13.3959	Södra Säm, Ulricehamns kommun	SE
+Hagalund	o	57.6363	15.0243	Höreda, Eksjö kommun	SE
+Hagalund	o	57.6407	13.0754	Ljushult, Borås kommun	SE
+Hagalund	o	57.6429	15.8753	Vimmerby kommun	SE
+Hagalund	o	57.6539	14.6686	Nässjö kommun	SE
+Hagalund	o	57.6661	16.5480	Västrum, Västerviks kommun	SE
+Hagalund	o	57.6712	12.2420	Landvetter, Härryda kommun	SE
+Hagalund	o	57.6838	13.4931	Gällstad, Ulricehamns kommun	SE
+Hagalund	o	57.6844	13.4208	Södra Säm, Ulricehamns kommun	SE
+Hagalund	o	57.6908	14.6218	Barkeryd, Nässjö kommun	SE
+Hagalund	o	57.6933	12.2906	Härryda kommun	SE
+Hagalund	o	57.6954	14.9896	Eksjö kommun	SE
+Hagalund	o	57.7031	13.1430	Toarp, Borås kommun	SE
+Hagalund	o	57.7065	12.5593	Bollebygd, Bollebygds kommun	SE
+Hagalund	o	57.7168	12.6796	Bollebygd, Bollebygds kommun	SE
+Hagalund	o	57.7171	13.4343	Marbäck, Ulricehamns kommun	SE
+Hagalund	o	57.7406	13.1751	Äspered, Borås kommun	SE
+Hagalund	o	57.7454	13.9174	Mulseryd, Jönköpings kommun	SE
+Hagalund	o	57.7520	14.5891	Järsnäs, Jönköpings kommun	SE
+Hagalund	o	57.7615	15.0440	Askeryd, Aneby kommun	SE
+Hagalund	o	57.7647	12.9949	Gingri, Borås kommun	SE
+Hagalund	o	57.7682	12.8522	Sandhult, Borås kommun	SE
+Hagalund	o	57.7709	15.1516	Västra Ryd, Ydre kommun	SE
+Hagalund	o	57.7746	14.4247	Lekeryd, Jönköpings kommun	SE
+Hagalund	o	57.7828	13.0649	Rångedala, Borås kommun	SE
+Hagalund	o	57.7840	16.4238	Törnsfall, Västerviks kommun	SE
+Hagalund	o	57.7968	14.5379	Järsnäs, Jönköpings kommun	SE
+Hagalund	o	57.7977	14.3316	Hakarp, Jönköpings kommun	SE
+Hagalund	o	57.7985	12.8732	Bredared, Borås kommun	SE
+Hagalund	o	57.8000	13.3458	Ulricehamn, Ulricehamns kommun	SE
+Hagalund	o	57.8010	13.6171	Gullered, Ulricehamns kommun	SE
+Hagalund	o	57.8062	16.2314	Hallingeberg, Västerviks kommun	SE
+Hagalund	o	57.8262	13.0850	Tärby, Borås kommun	SE
+Hagalund	o	57.8310	13.2891	Södra Ving, Ulricehamns kommun	SE
+Hagalund	o	57.8429	12.1279	Bergum, Göteborgs kommun	SE
+Hagalund	o	57.8481	15.6608	Södra Vi, Vimmerby kommun	SE
+Hagalund	o	57.8600	14.6785	Lommaryd, Aneby kommun	SE
+Hagalund	o	57.8679	16.4127	Gamleby, Västerviks kommun	SE
+Hagalund	o	57.8736	16.3015	Gamleby, Västerviks kommun	SE
+Hagalund	o	57.8947	16.6202	Loftahammar, Västerviks kommun	SE
+Hagalund	o	57.8955	15.8373	Horn, Kinda kommun	SE
+Hagalund	o	57.8975	13.9289	Habo kommun	SE
+Hagalund	o	57.9176	14.0515	Habo kommun	SE
+Hagalund	o	57.9197	13.7255	Kölingared, Ulricehamns kommun	SE
+Hagalund	o	57.9250	16.4914	Lofta, Västerviks kommun	SE
+Hagalund	o	57.9256	11.9224	Kareby, Kungälvs kommun	SE
+Hagalund	o	57.9265	12.8507	Nårunga, Vårgårda kommun	SE
+Hagalund	o	57.9314	14.8000	Lommaryd, Aneby kommun	SE
+Hagalund	o	57.9332	15.6361	Kisa, Kinda kommun	SE
+Hagalund	o	57.9426	14.4336	Ölmstad, Jönköpings kommun	SE
+Hagalund	o	57.9464	15.4175	Norra Vi, Ydre kommun	SE
+Hagalund	o	57.9490	14.0508	Gustav Adolf, Habo kommun	SE
+Hagalund	o	57.9510	16.2502	Odensvi, Västerviks kommun	SE
+Hagalund	o	57.9567	15.1059	Torpa, Ydre kommun	SE
+Hagalund	o	57.9634	14.8701	Linderås, Tranås kommun	SE
+Hagalund	o	58.0037	14.5997	Gränna, Jönköpings kommun	SE
+Hagalund	o	58.0068	15.6964	Västra Eneby, Kinda kommun	SE
+Hagalund	o	58.0100	14.5492	Gränna, Jönköpings kommun	SE
+Hagalund	o	58.0126	15.8931	Oppeby, Kinda kommun	SE
+Hagalund	o	58.0191	16.2359	Överum, Västerviks kommun	SE
+Hagalund	o	58.0309	13.8160	Sandhem, Mullsjö kommun	SE
+Hagalund	o	58.0317	15.6097	Kisa, Kinda kommun	SE
+Hagalund	o	58.0381	12.6418	Bergstena, Vårgårda kommun	SE
+Hagalund	o	58.0643	14.8145	Linderås, Tranås kommun	SE
+Hagalund	o	58.0643	16.3436	Ukna, Västerviks kommun	SE
+Hagalund	o	58.0675	13.3887	Grolanda, Falköpings kommun	SE
+Hagalund	o	58.0717	13.2532	Mjäldrunga, Herrljunga kommun	SE
+Hagalund	o	58.0736	14.9087	Säby, Tranås kommun	SE
+Hagalund	o	58.0766	14.9936	Tranås kommun	SE
+Hagalund	o	58.0861	16.4862	Ukna, Västerviks kommun	SE
+Hagalund	o	58.1058	13.9784	Velinga, Tidaholms kommun	SE
+Hagalund	o	58.1238	16.7508	Gryt, Valdemarsviks kommun	SE
+Hagalund	o	58.1279	14.0527	Daretorp, Tidaholms kommun	SE
+Hagalund	o	58.1327	14.9860	Ekeby, Boxholms kommun	SE
+Hagalund	o	58.1340	14.7527	Stora Åby, Ödeshögs kommun	SE
+Hagalund	o	58.1367	15.4540	Ulrika, Linköpings kommun	SE
+Hagalund	o	58.1394	14.8398	Trehörna, Ödeshögs kommun	SE
+Hagalund	o	58.1413	15.8334	Kättilstad, Kinda kommun	SE
+Hagalund	o	58.1425	14.5816	Ödeshög, Ödeshögs kommun	SE
+Hagalund	o	58.1546	12.5654	Stora Mellby, Alingsås kommun	SE
+Hagalund	o	58.1550	14.8495	Trehörna, Ödeshögs kommun	SE
+Hagalund	o	58.1604	15.6127	Tjärstad, Kinda kommun	SE
+Hagalund	o	58.1608	16.6308	Tryserum, Valdemarsviks kommun	SE
+Hagalund	o	58.1616	13.9633	Baltak, Tidaholms kommun	SE
+Hagalund	o	58.1648	11.6037	Tegneby, Orust kommun	SE
+Hagalund	o	58.1684	15.0077	Ekeby, Boxholms kommun	SE
+Hagalund	o	58.1885	14.0121	Agnetorp, Tidaholms kommun	SE
+Hagalund	o	58.1892	15.7126	Tjärstad, Kinda kommun	SE
+Hagalund	o	58.2002	16.7424	Gryt, Valdemarsviks kommun	SE
+Hagalund	o	58.2030	15.8558	Åtvid, Åtvidabergs kommun	SE
+Hagalund	o	58.2122	15.4750	Nykil, Linköpings kommun	SE
+Hagalund	o	58.2148	16.0350	Åtvid, Åtvidabergs kommun	SE
+Hagalund	o	58.2160	15.1545	Åsbo, Boxholms kommun	SE
+Hagalund	o	58.2192	13.8228	Kungslena, Tidaholms kommun	SE
+Hagalund	o	58.2200	15.5470	Nykil, Linköpings kommun	SE
+Hagalund	o	58.2203	13.1806	Edsvära, Vara kommun	SE
+Hagalund	o	58.2261	14.1772	Norra Fågelås, Hjo kommun	SE
+Hagalund	o	58.2328	15.2518	Västra Harg, Mjölby kommun	SE
+Hagalund	o	58.2368	12.5599	Trökörna, Grästorps kommun	SE
+Hagalund	o	58.2416	12.2742	Gärdhem, Trollhättan kommun	SE
+Hagalund	o	58.2438	16.5467	Ringarum, Valdemarsviks kommun	SE
+Hagalund	o	58.2500	16.4555	Ringarum, Valdemarsviks kommun	SE
+Hagalund	o	58.2573	13.7858	Dala, Falköpings kommun	SE
+Hagalund	o	58.2602	15.0804	Ekeby, Boxholms kommun	SE
+Hagalund	o	58.2602	15.4905	Nykil, Linköpings kommun	SE
+Hagalund	o	58.2639	15.6813	Vårdnäs, Linköpings kommun	SE
+Hagalund	o	58.2640	13.8936	Ljunghem, Skövde kommun	SE
+Hagalund	o	58.2676	13.6373	Segerstad, Falköpings kommun	SE
+Hagalund	o	58.2756	14.0214	Fröjered, Tidaholms kommun	SE
+Hagalund	o	58.2811	14.0646	Fridene, Hjo kommun	SE
+Hagalund	o	58.2833	16.8561	Sankt Anna, Söderköpings kommun	SE
+Hagalund	o	58.2845	14.2518	Norra Fågelås, Hjo kommun	SE
+Hagalund	o	58.2867	15.2585	Östra Tollstad, Mjölby kommun	SE
+Hagalund	o	58.2871	16.3645	Ringarum, Valdemarsviks kommun	SE
+Hagalund	o	58.2887	13.8212	Borgunda, Falköpings kommun	SE
+Hagalund	o	58.2889	14.7175	Heda, Ödeshögs kommun	SE
+Hagalund	o	58.2892	16.6776	Börrum, Söderköpings kommun	SE
+Hagalund	o	58.2966	16.6038	Ringarum, Valdemarsviks kommun	SE
+Hagalund	o	58.2976	14.9452	Väderstad, Mjölby kommun	SE
+Hagalund	o	58.3036	15.5921	Skeda, Linköpings kommun	SE
+Hagalund	o	58.3069	15.0805	Högby, Mjölby kommun	SE
+Hagalund	o	58.3073	14.7921	Rök, Ödeshögs kommun	SE
+Hagalund	o	58.3076	15.2466	Sya, Mjölby kommun	SE
+Hagalund	o	58.3091	14.6992	Svanshals, Ödeshögs kommun	SE
+Hagalund	o	58.3096	14.1407	Korsberga, Hjo kommun	SE
+Hagalund	o	58.3097	15.9610	Björsäter, Åtvidabergs kommun	SE
+Hagalund	o	58.3115	15.7355	Vist, Linköpings kommun	SE
+Hagalund	o	58.3159	15.4879	Nykil, Linköpings kommun	SE
+Hagalund	o	58.3220	12.8698	Levene, Vara kommun	SE
+Hagalund	o	58.3234	16.4201	Ringarum, Valdemarsviks kommun	SE
+Hagalund	o	58.3271	15.3198	Östra Tollstad, Mjölby kommun	SE
+Hagalund	o	58.3274	15.4143	Gammalkil, Linköpings kommun	SE
+Hagalund	o	58.3376	13.9609	Varola, Skövde kommun	SE
+Hagalund	o	58.3399	14.2684	Hjo kommun	SE
+Hagalund	o	58.3405	15.1026	Mjölby kommun	SE
+Hagalund	o	58.3433	13.0599	Härjevad, Lidköpings kommun	SE
+Hagalund	o	58.3438	15.3178	Östra Tollstad, Mjölby kommun	SE
+Hagalund	o	58.3491	16.5952	Börrum, Söderköpings kommun	SE
+Hagalund	o	58.3525	15.8327	Bankekind, Linköpings kommun	SE
+Hagalund	o	58.3545	12.8672	Sparlösa, Vara kommun	SE
+Hagalund	o	58.3554	15.6364	Linköping, Linköpings kommun	SE
+Hagalund	o	58.3613	13.4575	Skara kommun	SE
+Hagalund	o	58.3645	15.1429	Högby, Mjölby kommun	SE
+Hagalund	o	58.3677	15.6770	Linköping, Linköpings kommun	SE
+Hagalund	o	58.3688	15.0790	Skänninge, Mjölby kommun	SE
+Hagalund	o	58.3791	16.5497	Mogata, Söderköpings kommun	SE
+Hagalund	o	58.3797	14.6836	Rogslösa, Vadstena kommun	SE
+Hagalund	o	58.3930	13.7906	Skövde kommun	SE
+Hagalund	o	58.3944	14.1082	Tibro kommun	SE
+Hagalund	o	58.4030	15.3680	Västerlösa, Linköpings kommun	SE
+Hagalund	o	58.4046	16.1173	Östra Ryd, Söderköpings kommun	SE
+Hagalund	o	58.4143	15.0318	Allhelgona, Mjölby kommun	SE
+Hagalund	o	58.4224	14.9041	Vadstena kommun	SE
+Hagalund	o	58.4275	15.3820	Västerlösa, Linköpings kommun	SE
+Hagalund	o	58.4299	15.7097	Rystad, Linköpings kommun	SE
+Hagalund	o	58.4324	15.4856	Kaga, Linköpings kommun	SE
+Hagalund	o	58.4331	15.0691	Styra, Motala kommun	SE
+Hagalund	o	58.4337	15.8688	Askeby, Linköpings kommun	SE
+Hagalund	o	58.4398	15.1131	Styra, Motala kommun	SE
+Hagalund	o	58.4398	16.2737	Drothem, Söderköpings kommun	SE
+Hagalund	o	58.4411	13.4143	Hangelösa, Götene kommun	SE
+Hagalund	o	58.4448	13.1372	Norra Härene, Lidköpings kommun	SE
+Hagalund	o	58.4451	15.9347	Gistad, Linköpings kommun	SE
+Hagalund	o	58.4481	13.2346	Lindärva, Lidköpings kommun	SE
+Hagalund	o	58.4497	15.4074	Björkeberg, Linköpings kommun	SE
+Hagalund	o	58.4535	15.4578	Ledberg, Linköpings kommun	SE
+Hagalund	o	58.4542	16.7003	Rönö, Norrköpings kommun	SE
+Hagalund	o	58.4584	15.1910	Skeppsås, Mjölby kommun	SE
+Hagalund	o	58.4591	15.7488	Östra Harg, Linköpings kommun	SE
+Hagalund	o	58.4619	13.3007	Sävare, Lidköpings kommun	SE
+Hagalund	o	58.4620	15.2194	Skeppsås, Mjölby kommun	SE
+Hagalund	o	58.4670	15.6706	Rystad, Linköpings kommun	SE
+Hagalund	o	58.4680	13.1774	Hovby, Lidköpings kommun	SE
+Hagalund	o	58.4823	15.4619	Vreta kloster, Linköpings kommun	SE
+Hagalund	o	58.4858	15.2993	Klockrike, Motala kommun	SE
+Hagalund	o	58.4884	14.2956	Ransberg, Tibro kommun	SE
+Hagalund	o	58.4910	15.0757	Västra Stenby, Motala kommun	SE
+Hagalund	o	58.4938	14.9803	Hagebyhöga, Vadstena kommun	SE
+Hagalund	o	58.4942	16.5473	Å, Norrköpings kommun	SE
+Hagalund	o	58.4954	15.1638	Ekebyborna, Motala kommun	SE
+Hagalund	o	58.5028	16.3386	Drothem, Söderköpings kommun	SE
+Hagalund	o	58.5030	13.0002	Örslösa, Lidköpings kommun	SE
+Hagalund	o	58.5114	15.2855	Klockrike, Motala kommun	SE
+Hagalund	o	58.5216	15.0541	Västra Stenby, Motala kommun	SE
+Hagalund	o	58.5295	13.0521	Skalunda, Lidköpings kommun	SE
+Hagalund	o	58.5300	13.5362	Götene kommun	SE
+Hagalund	o	58.5468	15.1269	Ekebyborna, Motala kommun	SE
+Hagalund	o	58.5544	14.4165	Mölltorp, Karlsborgs kommun	SE
+Hagalund	o	58.5578	15.3828	Ljung, Linköpings kommun	SE
+Hagalund	o	58.5643	15.7486	Vånga, Norrköpings kommun	SE
+Hagalund	o	58.5736	15.8409	Vånga, Norrköpings kommun	SE
+Hagalund	o	58.5771	15.0933	Motala kommun	SE
+Hagalund	o	58.5808	13.1558	Sunnersberg, Lidköpings kommun	SE
+Hagalund	o	58.5844	15.7212	Vånga, Norrköpings kommun	SE
+Hagalund	o	58.5875	15.1386	Kristberg, Motala kommun	SE
+Hagalund	o	58.5963	16.2823	Norrköping, Norrköpings kommun	SE
+Hagalund	o	58.6115	16.5809	Östra Husby, Norrköpings kommun	SE
+Hagalund	o	58.6139	13.9639	Sveneby, Töreboda kommun	SE
+Hagalund	o	58.6197	16.0636	Norrköping, Norrköpings kommun	SE
+Hagalund	o	58.6291	14.9717	Västra Ny, Motala kommun	SE
+Hagalund	o	58.6326	14.3145	Undenäs, Karlsborgs kommun	SE
+Hagalund	o	58.6431	13.1385	Otterstad, Lidköpings kommun	SE
+Hagalund	o	58.6461	16.0509	Norrköping, Norrköpings kommun	SE
+Hagalund	o	58.6522	14.2153	Halna, Töreboda kommun	SE
+Hagalund	o	58.6556	15.6088	Hällestad, Finspångs kommun	SE
+Hagalund	o	58.6579	14.3613	Undenäs, Karlsborgs kommun	SE
+Hagalund	o	58.6580	15.0641	Västra Ny, Motala kommun	SE
+Hagalund	o	58.6701	14.1343	Fägre, Töreboda kommun	SE
+Hagalund	o	58.6702	16.6072	Kvarsebo, Norrköpings kommun	SE
+Hagalund	o	58.6857	15.3985	Tjällmo, Motala kommun	SE
+Hagalund	o	58.7003	15.9668	Risinge, Finspångs kommun	SE
+Hagalund	o	58.7030	16.9732	Nikolai, Nyköpings kommun	SE
+Hagalund	o	58.7033	16.8269	Tuna, Nyköpings kommun	SE
+Hagalund	o	58.7086	13.8989	Hassle, Mariestads kommun	SE
+Hagalund	o	58.7139	15.1803	Godegård, Motala kommun	SE
+Hagalund	o	58.7206	14.0683	Fredsberg, Töreboda kommun	SE
+Hagalund	o	58.7272	16.1112	Simonstorp, Norrköpings kommun	SE
+Hagalund	o	58.7395	15.3338	Tjällmo, Motala kommun	SE
+Hagalund	o	58.7489	14.5105	Tived, Laxå kommun	SE
+Hagalund	o	58.7598	15.6025	Hällestad, Finspångs kommun	SE
+Hagalund	o	58.7802	16.9791	Helgona, Nyköpings kommun	SE
+Hagalund	o	58.7983	14.8361	Askersund, Askersunds kommun	SE
+Hagalund	o	58.8098	14.9753	Hammar, Askersunds kommun	SE
+Hagalund	o	58.8135	15.0316	Hammar, Askersunds kommun	SE
+Hagalund	o	58.8321	15.5526	Hällestad, Finspångs kommun	SE
+Hagalund	o	58.8403	14.7870	Askersund, Askersunds kommun	SE
+Hagalund	o	58.8536	16.0605	Skedevi, Finspångs kommun	SE
+Hagalund	o	58.8603	15.1635	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.8660	14.8386	Askersund, Askersunds kommun	SE
+Hagalund	o	58.8802	14.7804	Askersund, Askersunds kommun	SE
+Hagalund	o	58.8823	15.1316	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.8897	15.6994	Regna, Finspångs kommun	SE
+Hagalund	o	58.8921	12.5696	Ånimskog, Åmåls kommun	SE
+Hagalund	o	58.8943	14.8389	Askersund, Askersunds kommun	SE
+Hagalund	o	58.9003	17.1729	Bogsta, Nyköpings kommun	SE
+Hagalund	o	58.9098	16.8258	Husby-Oppunda, Nyköpings kommun	SE
+Hagalund	o	58.9104	15.6655	Regna, Finspångs kommun	SE
+Hagalund	o	58.9139	14.9056	Askersund, Askersunds kommun	SE
+Hagalund	o	58.9200	16.9880	Lid, Nyköpings kommun	SE
+Hagalund	o	58.9223	17.5114	Trosa-Vagnhärad, Trosa kommun	SE
+Hagalund	o	58.9240	17.2854	Lästringe, Nyköpings kommun	SE
+Hagalund	o	58.9281	14.0716	Amnehärad, Gullspångs kommun	SE
+Hagalund	o	58.9311	14.9900	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.9328	15.1187	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.9370	15.0384	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.9384	17.8835	Ösmo, Nynäshamns kommun	SE
+Hagalund	o	58.9392	14.8611	Snavlunda, Askersunds kommun	SE
+Hagalund	o	58.9422	17.3377	Torsåker, Gnesta kommun	SE
+Hagalund	o	58.9491	15.8748	Skedevi, Finspångs kommun	SE
+Hagalund	o	58.9636	17.0788	Ludgo, Nyköpings kommun	SE
+Hagalund	o	58.9725	15.8016	Skedevi, Finspångs kommun	SE
+Hagalund	o	58.9752	18.1348	Muskö, Haninge kommun	SE
+Hagalund	o	58.9753	15.0742	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.9813	14.9844	Lerbäck, Askersunds kommun	SE
+Hagalund	o	58.9851	15.3955	Svennevad, Hallsbergs kommun	SE
+Hagalund	o	59.0086	16.3223	Lerbo, Katrineholms kommun	SE
+Hagalund	o	59.0148	14.3813	Nysund, Degerfors kommun	SE
+Hagalund	o	59.0148	14.8231	Viby, Hallsbergs kommun	SE
+Hagalund	o	59.0280	16.0258	Västra Vingåker, Vingåkers kommun	SE
+Hagalund	o	59.0280	16.3439	Sköldinge, Katrineholms kommun	SE
+Hagalund	o	59.0299	15.0607	Hallsberg, Hallsbergs kommun	SE
+Hagalund	o	59.0303	17.3649	Vårdinge, Södertälje kommun	SE
+Hagalund	o	59.0331	17.2124	Björnlunda, Gnesta kommun	SE
+Hagalund	o	59.0387	17.5987	Hölö, Södertälje kommun	SE
+Hagalund	o	59.0499	14.9598	Viby, Hallsbergs kommun	SE
+Hagalund	o	59.0529	14.8148	Viby, Hallsbergs kommun	SE
+Hagalund	o	59.0552	15.3610	Sköllersta, Hallsbergs kommun	SE
+Hagalund	o	59.0603	13.2075	Ölserud, Säffle kommun	SE
+Hagalund	o	59.0616	15.2281	Hallsberg, Hallsbergs kommun	SE
+Hagalund	o	59.0618	14.6893	Skagershult, Laxå kommun	SE
+Hagalund	o	59.0643	15.4187	Svennevad, Hallsbergs kommun	SE
+Hagalund	o	59.0654	15.7528	Västra Vingåker, Vingåkers kommun	SE
+Hagalund	o	59.0661	12.7023	Åmål, Åmåls kommun	SE
+Hagalund	o	59.0663	15.1998	Hallsberg, Hallsbergs kommun	SE
+Hagalund	o	59.0664	15.3025	Sköllersta, Hallsbergs kommun	SE
+Hagalund	o	59.0664	15.9219	Västra Vingåker, Vingåkers kommun	SE
+Hagalund	o	59.0678	17.1337	Björnlunda, Gnesta kommun	SE
+Hagalund	o	59.0695	14.8906	Viby, Hallsbergs kommun	SE
+Hagalund	o	59.0758	15.7803	Västra Vingåker, Vingåkers kommun	SE
+Hagalund	o	59.0802	14.9488	Hardemo, Kumla kommun	SE
+Hagalund	o	59.0816	18.0221	Västerhaninge, Haninge kommun	SE
+Hagalund	o	59.0844	15.7551	Västra Vingåker, Vingåkers kommun	SE
+Hagalund	o	59.0859	16.9930	Gryt, Gnesta kommun	SE
+Hagalund	o	59.0861	16.7960	Hyltinge, Flens kommun	SE
+Hagalund	o	59.0888	13.1677	Botilsäter, Säffle kommun	SE
+Hagalund	o	59.0891	15.2714	Ekeby, Kumla kommun	SE
+Hagalund	o	59.0965	15.1985	Kumla kommun	SE
+Hagalund	o	59.1033	15.3441	Sköllersta, Hallsbergs kommun	SE
+Hagalund	o	59.1046	17.2255	Gåsinge-Dillnäs, Gnesta kommun	SE
+Hagalund	o	59.1071	17.8832	Grödinge, Botkyrka kommun	SE
+Hagalund	o	59.1110	17.7277	Grödinge, Botkyrka kommun	SE
+Hagalund	o	59.1128	15.1987	Kumla kommun	SE
+Hagalund	o	59.1192	15.4249	Asker, Örebro kommun	SE
+Hagalund	o	59.1345	15.4684	Asker, Örebro kommun	SE
+Hagalund	o	59.1412	15.2199	Kumla kommun	SE
+Hagalund	o	59.1428	14.9470	Hackvad, Lekebergs kommun	SE
+Hagalund	o	59.1449	14.8757	Edsberg, Lekebergs kommun	SE
+Hagalund	o	59.1464	15.2908	Ekeby, Kumla kommun	SE
+Hagalund	o	59.1472	13.0452	Huggenäs, Säffle kommun	SE
+Hagalund	o	59.1476	16.7563	Lilla Malma, Flens kommun	SE
+Hagalund	o	59.1496	15.1163	Kumla kommun	SE
+Hagalund	o	59.1522	14.6078	Kvistbro, Lekebergs kommun	SE
+Hagalund	o	59.1578	14.8444	Edsberg, Lekebergs kommun	SE
+Hagalund	o	59.1595	14.7922	Kvistbro, Lekebergs kommun	SE
+Hagalund	o	59.1599	14.0489	Visnums-Kil, Kristinehamns kommun	SE
+Hagalund	o	59.1642	14.9410	Edsberg, Lekebergs kommun	SE
+Hagalund	o	59.1785	14.9258	Knista, Lekebergs kommun	SE
+Hagalund	o	59.1815	16.2589	Näshulta, Eskilstuna kommun	SE
+Hagalund	o	59.1955	17.4767	Turinge, Nykvarns kommun	SE
+Hagalund	o	59.2024	17.2753	Taxinge, Nykvarns kommun	SE
+Hagalund	o	59.2065	15.0098	Kräcklinge, Lekebergs kommun	SE
+Hagalund	o	59.2065	15.3308	Norrbyås, Örebro kommun	SE
+Hagalund	o	59.2080	15.1200	Mosjö, Örebro kommun	SE
+Hagalund	o	59.2158	15.2955	Gällersta, Örebro kommun	SE
+Hagalund	o	59.2189	14.7872	Knista, Lekebergs kommun	SE
+Hagalund	o	59.2200	14.8204	Knista, Lekebergs kommun	SE
+Hagalund	o	59.2216	15.2488	Gällersta, Örebro kommun	SE
+Hagalund	o	59.2319	15.3170	Norrbyås, Örebro kommun	SE
+Hagalund	o	59.2337	14.4047	Degerfors kommun	SE
+Hagalund	o	59.2382	15.4026	Stora Mellösa, Örebro kommun	SE
+Hagalund	o	59.2472	14.9273	Hidinge, Lekebergs kommun	SE
+Hagalund	o	59.2486	15.1805	Örebro kommun	SE
+Hagalund	o	59.2641	14.9505	Vintrosa, Örebro kommun	SE
+Hagalund	o	59.2704	16.9063	Länna, Strängnäs kommun	SE
+Hagalund	o	59.2747	16.7185	Ärla, Eskilstuna kommun	SE
+Hagalund	o	59.2799	15.0920	Gräve, Örebro kommun	SE
+Hagalund	o	59.2813	17.3912	Överenhörna, Södertälje kommun	SE
+Hagalund	o	59.2842	14.5548	Karlskoga kommun	SE
+Hagalund	o	59.2948	14.9279	Vintrosa, Örebro kommun	SE
+Hagalund	o	59.3118	16.8502	Härad, Strängnäs kommun	SE
+Hagalund	o	59.3146	15.5142	Lillkyrka, Örebro kommun	SE
+Hagalund	o	59.3235	14.0178	Ölme, Kristinehamns kommun	SE
+Hagalund	o	59.3258	14.1226	Kristinehamn, Kristinehamns kommun	SE
+Hagalund	o	59.3271	15.7644	Götlunda, Arboga kommun	SE
+Hagalund	o	59.3282	15.8878	Arboga kommun	SE
+Hagalund	o	59.3311	15.4407	Glanshammar, Örebro kommun	SE
+Hagalund	o	59.3321	12.3192	Sillerud, Årjängs kommun	SE
+Hagalund	o	59.3333	15.4825	Lillkyrka, Örebro kommun	SE
+Hagalund	o	59.3389	15.3289	Rinkaby, Örebro kommun	SE
+Hagalund	o	59.3438	15.2459	Axberg, Örebro kommun	SE
+Hagalund	o	59.3462	13.7881	Väse, Karlstads kommun	SE
+Hagalund	o	59.3465	17.2240	Toresund, Strängnäs kommun	SE
+Hagalund	o	59.3529	16.4192	Eskilstuna kommun	SE
+Hagalund	o	59.3548	17.0884	Strängnäs kommun	SE
+Hagalund	o	59.3626	18.0131	Solna kommun	SE
+Hagalund	o	59.3641	15.3504	Glanshammar, Örebro kommun	SE
+Hagalund	o	59.3662	16.8752	Härad, Strängnäs kommun	SE
+Hagalund	o	59.3684	17.5901	Munsö, Ekerö kommun	SE
+Hagalund	o	59.3693	16.9542	Strängnäs kommun	SE
+Hagalund	o	59.3778	14.6612	Karlskoga kommun	SE
+Hagalund	o	59.3785	12.9406	Borgvik, Grums kommun	SE
+Hagalund	o	59.3793	17.4872	Adelsö, Ekerö kommun	SE
+Hagalund	o	59.3824	13.4515	Karlstad, Karlstads kommun	SE
+Hagalund	o	59.3862	16.4113	Torshälla, Eskilstuna kommun	SE
+Hagalund	o	59.3871	16.2989	Råby-Rekarne, Eskilstuna kommun	SE
+Hagalund	o	59.3902	13.1258	Grums kommun	SE
+Hagalund	o	59.3909	12.7940	Gillberga, Säffle kommun	SE
+Hagalund	o	59.3926	13.9477	Ölme, Kristinehamns kommun	SE
+Hagalund	o	59.4011	12.8388	Gillberga, Säffle kommun	SE
+Hagalund	o	59.4069	16.0510	Kung Karl, Kungsörs kommun	SE
+Hagalund	o	59.4114	15.7507	Medåker, Arboga kommun	SE
+Hagalund	o	59.4181	15.1637	Axberg, Örebro kommun	SE
+Hagalund	o	59.4224	13.8336	Väse, Karlstads kommun	SE
+Hagalund	o	59.4227	12.9184	Värmskog, Grums kommun	SE
+Hagalund	o	59.4229	16.2073	Torpa, Kungsörs kommun	SE
+Hagalund	o	59.4232	13.7441	Östra Fågelvik, Karlstads kommun	SE
+Hagalund	o	59.4269	14.0337	Ölme, Kristinehamns kommun	SE
+Hagalund	o	59.4312	16.6073	Sundby, Eskilstuna kommun	SE
+Hagalund	o	59.4334	14.8415	Viker, Nora kommun	SE
+Hagalund	o	59.4414	16.5627	Vallby, Eskilstuna kommun	SE
+Hagalund	o	59.4416	15.9334	Björskog, Kungsörs kommun	SE
+Hagalund	o	59.4427	16.7768	Helgarö, Strängnäs kommun	SE
+Hagalund	o	59.4462	15.5884	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.4472	15.3128	Frövi, Lindesbergs kommun	SE
+Hagalund	o	59.4510	14.8602	Viker, Nora kommun	SE
+Hagalund	o	59.4563	18.2123	Östra Ryd, Österåkers kommun	SE
+Hagalund	o	59.4579	15.5272	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.4629	15.1893	Ervalla, Örebro kommun	SE
+Hagalund	o	59.4636	15.5520	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.4641	12.0126	Holmedal, Årjängs kommun	SE
+Hagalund	o	59.4694	15.4092	Frövi, Lindesbergs kommun	SE
+Hagalund	o	59.4730	13.7624	Östra Fågelvik, Karlstads kommun	SE
+Hagalund	o	59.4731	15.5873	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.4848	13.6296	Alster, Karlstads kommun	SE
+Hagalund	o	59.4854	12.8896	Värmskog, Grums kommun	SE
+Hagalund	o	59.4894	13.8508	Väse, Karlstads kommun	SE
+Hagalund	o	59.4912	15.5775	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.5000	14.0145	Lungsund, Storfors kommun	SE
+Hagalund	o	59.5002	17.3231	Torsvi, Enköpings kommun	SE
+Hagalund	o	59.5049	15.0285	Nora kommun	SE
+Hagalund	o	59.5059	18.4607	Österåker, Österåkers kommun	SE
+Hagalund	o	59.5082	12.6682	Glava, Arvika kommun	SE
+Hagalund	o	59.5103	13.4997	Forshaga kommun	SE
+Hagalund	o	59.5107	18.3336	Österåker, Österåkers kommun	SE
+Hagalund	o	59.5145	17.5846	Låssa, Upplands-Bro kommun	SE
+Hagalund	o	59.5169	15.3620	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.5208	15.3020	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.5244	13.9657	Väse, Karlstads kommun	SE
+Hagalund	o	59.5276	13.7964	Väse, Karlstads kommun	SE
+Hagalund	o	59.5284	12.8507	Stavnäs, Arvika kommun	SE
+Hagalund	o	59.5309	14.9225	Nora kommun	SE
+Hagalund	o	59.5310	15.3397	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.5349	15.7793	Himmeta, Köpings kommun	SE
+Hagalund	o	59.5354	18.3969	Österåker, Österåkers kommun	SE
+Hagalund	o	59.5357	17.2822	Kungs-Husby, Enköpings kommun	SE
+Hagalund	o	59.5403	15.2437	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.5404	18.2519	Össeby-Garn, Vallentuna kommun	SE
+Hagalund	o	59.5405	11.8291	Töcksmark, Årjängs kommun	SE
+Hagalund	o	59.5419	11.9926	Karlanda, Årjängs kommun	SE
+Hagalund	o	59.5419	16.8921	Ängsö, Västerås kommun	SE
+Hagalund	o	59.5455	11.7488	Töcksmark, Årjängs kommun	SE
+Hagalund	o	59.5552	13.0330	Boda, Kils kommun	SE
+Hagalund	o	59.5563	17.4629	Kalmar, Håbo kommun	SE
+Hagalund	o	59.5576	13.2533	Frykerud, Kils kommun	SE
+Hagalund	o	59.5589	18.1016	Vallentuna kommun	SE
+Hagalund	o	59.5635	15.5976	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.5720	18.1923	Vada, Vallentuna kommun	SE
+Hagalund	o	59.5723	13.1794	Frykerud, Kils kommun	SE
+Hagalund	o	59.5747	15.4859	Fellingsbro, Lindesbergs kommun	SE
+Hagalund	o	59.5760	18.4844	Riala, Norrtälje kommun	SE
+Hagalund	o	59.5781	12.7320	Högerud, Arvika kommun	SE
+Hagalund	o	59.5877	14.9002	Nora kommun	SE
+Hagalund	o	59.5946	16.7224	Irsta, Västerås kommun	SE
+Hagalund	o	59.5949	13.6921	Nyed, Karlstads kommun	SE
+Hagalund	o	59.5963	13.3090	Stora Kil, Kils kommun	SE
+Hagalund	o	59.5979	13.4880	Nedre Ullerud, Forshaga kommun	SE
+Hagalund	o	59.5990	18.0835	Orkesta, Vallentuna kommun	SE
+Hagalund	o	59.6020	16.4080	Dingtuna, Västerås kommun	SE
+Hagalund	o	59.6034	14.9845	Nora kommun	SE
+Hagalund	o	59.6041	16.1776	Berg, Hallstahammars kommun	SE
+Hagalund	o	59.6056	16.9134	Tillinge, Enköpings kommun	SE
+Hagalund	o	59.6073	17.3150	Villberga, Enköpings kommun	SE
+Hagalund	o	59.6180	13.6542	Nyed, Karlstads kommun	SE
+Hagalund	o	59.6212	13.2322	Stora Kil, Kils kommun	SE
+Hagalund	o	59.6245	12.8889	Brunskog, Arvika kommun	SE
+Hagalund	o	59.6270	12.8027	Brunskog, Arvika kommun	SE
+Hagalund	o	59.6289	18.6270	Länna, Norrtälje kommun	SE
+Hagalund	o	59.6312	18.4680	Riala, Norrtälje kommun	SE
+Hagalund	o	59.6362	15.1754	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.6363	18.1600	Frösunda, Vallentuna kommun	SE
+Hagalund	o	59.6388	15.2261	Lindesberg, Lindesbergs kommun	SE
+Hagalund	o	59.6420	15.0665	Linde, Lindesbergs kommun	SE
+Hagalund	o	59.6437	16.1360	Berg, Hallstahammars kommun	SE
+Hagalund	o	59.6496	17.1430	Litslena, Enköpings kommun	SE
+Hagalund	o	59.6566	15.1290	Linde, Lindesbergs kommun	SE
+Hagalund	o	59.6568	12.1007	Järnskog, Eda kommun	SE
+Hagalund	o	59.6584	17.7756	Odensala, Sigtuna kommun	SE
+Hagalund	o	59.6606	13.1713	Västra Ämtervik, Sunne kommun	SE
+Hagalund	o	59.6652	18.2437	Kårsta, Vallentuna kommun	SE
+Hagalund	o	59.6696	14.8500	Järnboås, Nora kommun	SE
+Hagalund	o	59.6763	17.8630	Odensala, Sigtuna kommun	SE
+Hagalund	o	59.6786	12.5061	Arvika kommun	SE
+Hagalund	o	59.6876	17.6945	Haga, Sigtuna kommun	SE
+Hagalund	o	59.6892	12.6610	Arvika kommun	SE
+Hagalund	o	59.6903	17.5331	Häggeby, Håbo kommun	SE
+Hagalund	o	59.6916	12.1123	Järnskog, Eda kommun	SE
+Hagalund	o	59.6921	16.4409	Skultuna, Västerås kommun	SE
+Hagalund	o	59.6940	16.4952	Romfartuna, Västerås kommun	SE
+Hagalund	o	59.7089	17.7870	Knivsta kommun	SE
+Hagalund	o	59.7181	15.1571	Linde, Lindesbergs kommun	SE
+Hagalund	o	59.7205	12.1843	Järnskog, Eda kommun	SE
+Hagalund	o	59.7255	12.2727	Köla, Eda kommun	SE
+Hagalund	o	59.7268	18.4842	Skederid, Norrtälje kommun	SE
+Hagalund	o	59.7300	16.7109	Sevalla, Västerås kommun	SE
+Hagalund	o	59.7310	12.2259	Järnskog, Eda kommun	SE
+Hagalund	o	59.7330	14.4706	Grythyttan, Hällefors kommun	SE
+Hagalund	o	59.7373	16.1056	Ramnäs, Surahammars kommun	SE
+Hagalund	o	59.7433	14.7310	Hjulsjö, Hällefors kommun	SE
+Hagalund	o	59.7447	15.1274	Linde, Lindesbergs kommun	SE
+Hagalund	o	59.7454	15.4352	Ramsberg, Lindesbergs kommun	SE
+Hagalund	o	59.7467	18.1984	Gottröra, Norrtälje kommun	SE
+Hagalund	o	59.7488	13.4732	Övre Ullerud, Forshaga kommun	SE
+Hagalund	o	59.7535	12.4907	Ny, Arvika kommun	SE
+Hagalund	o	59.7571	13.1254	Sunne kommun	SE
+Hagalund	o	59.7580	18.9988	Rådmansö, Norrtälje kommun	SE
+Hagalund	o	59.7581	12.6264	Gunnarskog, Arvika kommun	SE
+Hagalund	o	59.7585	13.2922	Östra Ämtervik, Sunne kommun	SE
+Hagalund	o	59.7632	12.3367	Köla, Eda kommun	SE
+Hagalund	o	59.7760	17.7773	Lagga, Knivsta kommun	SE
+Hagalund	o	59.7776	17.0230	Torstuna, Enköpings kommun	SE
+Hagalund	o	59.7780	12.7833	Mangskog, Arvika kommun	SE
+Hagalund	o	59.7828	13.4572	Ransäter, Munkfors kommun	SE
+Hagalund	o	59.7881	16.6808	Sevalla, Västerås kommun	SE
+Hagalund	o	59.7903	17.4912	Ramsta, Uppsala kommun	SE
+Hagalund	o	59.7973	13.1918	Sunne kommun	SE
+Hagalund	o	59.8020	16.4069	Haraker, Västerås kommun	SE
+Hagalund	o	59.8143	18.8122	Roslags-Bro, Norrtälje kommun	SE
+Hagalund	o	59.8168	16.5695	Kila, Sala kommun	SE
+Hagalund	o	59.8185	15.1012	Ramsberg, Lindesbergs kommun	SE
+Hagalund	o	59.8206	13.1731	Sunne kommun	SE
+Hagalund	o	59.8454	16.7448	Tärna, Sala kommun	SE
+Hagalund	o	59.8461	13.5645	Ransäter, Munkfors kommun	SE
+Hagalund	o	59.8509	14.2631	Färnebo, Filipstads kommun	SE
+Hagalund	o	59.8518	16.9293	Altuna, Enköpings kommun	SE
+Hagalund	o	59.8611	17.5062	Börje, Uppsala kommun	SE
+Hagalund	o	59.8615	18.1156	Almunge, Uppsala kommun	SE
+Hagalund	o	59.8640	17.9262	Funbo, Uppsala kommun	SE
+Hagalund	o	59.8745	16.3908	Fläckebo, Sala kommun	SE
+Hagalund	o	59.8781	13.1134	Sunne kommun	SE
+Hagalund	o	59.8895	12.6011	Gunnarskog, Arvika kommun	SE
+Hagalund	o	59.8927	16.8865	Västerlövsta, Heby kommun	SE
+Hagalund	o	59.8932	18.4569	Edsbro, Norrtälje kommun	SE
+Hagalund	o	59.8990	17.0431	Vittinge, Heby kommun	SE
+Hagalund	o	59.9081	17.2047	Järlåsa, Uppsala kommun	SE
+Hagalund	o	59.9087	14.9576	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Hagalund	o	59.9216	16.9171	Västerlövsta, Heby kommun	SE
+Hagalund	o	59.9311	18.6438	Ununge, Norrtälje kommun	SE
+Hagalund	o	59.9332	17.9633	Rasbo, Uppsala kommun	SE
+Hagalund	o	59.9336	12.9297	Gräsmark, Sunne kommun	SE
+Hagalund	o	59.9903	17.2348	Jumkil, Uppsala kommun	SE
+Hagalund	o	59.9978	18.0103	Stavby, Uppsala kommun	SE
+Hagalund	o	60.0075	16.6766	Sala kommun	SE
+Hagalund	o	60.0134	16.0543	Karbenning, Norbergs kommun	SE
+Hagalund	o	60.0198	17.5736	Björklinge, Uppsala kommun	SE
+Hagalund	o	60.0295	16.9891	Huddunge, Heby kommun	SE
+Hagalund	o	60.0321	16.5133	Möklinta, Sala kommun	SE
+Hagalund	o	60.0338	16.9073	Huddunge, Heby kommun	SE
+Hagalund	o	60.0343	17.8796	Rasbokil, Uppsala kommun	SE
+Hagalund	o	60.0546	16.7639	Enåker, Heby kommun	SE
+Hagalund	o	60.0630	13.6367	Hagfors kommun	SE
+Hagalund	o	60.0661	16.4959	Möklinta, Sala kommun	SE
+Hagalund	o	60.0680	17.2241	Harbo, Heby kommun	SE
+Hagalund	o	60.0734	16.2637	Västerfärnebo, Sala kommun	SE
+Hagalund	o	60.0820	17.7440	Tensta, Uppsala kommun	SE
+Hagalund	o	60.0840	16.8969	Nora, Heby kommun	SE
+Hagalund	o	60.0919	18.4713	Harg, Östhammars kommun	SE
+Hagalund	o	60.1350	16.5444	Möklinta, Sala kommun	SE
+Hagalund	o	60.1356	13.4256	Ekshärad, Hagfors kommun	SE
+Hagalund	o	60.1408	15.0943	Ludvika kommun	SE
+Hagalund	o	60.1446	17.1993	Östervåla, Heby kommun	SE
+Hagalund	o	60.1453	15.2139	Ludvika kommun	SE
+Hagalund	o	60.1496	16.5885	Möklinta, Sala kommun	SE
+Hagalund	o	60.1971	17.4688	Tierp, Tierps kommun	SE
+Hagalund	o	60.2310	12.8627	Östmark, Torsby kommun	SE
+Hagalund	o	60.2628	13.4624	Ekshärad, Hagfors kommun	SE
+Hagalund	o	60.2894	12.7020	Östmark, Torsby kommun	SE
+Hagalund	o	60.2945	18.2835	Börstil, Östhammars kommun	SE
+Hagalund	o	60.2981	18.3279	Börstil, Östhammars kommun	SE
+Hagalund	o	60.3404	16.7421	Österfärnebo, Sandvikens kommun	SE
+Hagalund	o	60.3683	17.9458	Österlövsta, Tierps kommun	SE
+Hagalund	o	60.4367	14.2494	Järna, Vansbro kommun	SE
+Hagalund	o	60.4884	15.4179	Borlänge kommun	SE
+Hagalund	o	60.5122	16.5216	Torsåker, Hofors kommun	SE
+Hagalund	o	60.5253	17.9062	Hållnäs, Tierps kommun	SE
+Hagalund	o	60.6064	16.4898	Ovansjö, Sandvikens kommun	SE
+Hagalund	o	60.6560	16.6639	Ovansjö, Sandvikens kommun	SE
+Hagalund	o	60.9031	17.0704	Hamrånge, Gävle kommun	SE
+Hagalund	o	60.9236	16.3552	Ockelbo kommun	SE
+Hagalund	o	61.3272	17.1435	Norrala, Söderhamns kommun	SE
+Hagalund	o	61.3680	15.5032	Voxna, Ovanåkers kommun	SE
+Hagalund	o	61.4121	16.5397	Bollnäs kommun	SE
+Hagalund	o	61.4940	16.3643	Arbrå, Bollnäs kommun	SE
+Hagalund	o	61.9349	16.5099	Bjuråker, Hudiksvalls kommun	SE
+Hagalund	o	62.9077	16.1045	Hällesjö, Bräcke kommun	SE
+Hagalund	o	63.2282	19.0051	Grundsunda, Örnsköldsviks kommun	SE
+Hagalund	o	66.0699	22.6410	Töre, Kalix kommun	SE
+Hagalyckan	o	56.7538	14.6131	Skatelöv, Alvesta kommun	SE
+Hagalyckan	o	56.9596	12.6986	Abild, Falkenbergs kommun	SE
+Hagalyckan	o	57.2487	12.7293	Fagered, Falkenbergs kommun	SE
+Hagalyckan	o	57.4252	12.7943	Öxabäck, Marks kommun	SE
+Hagalyckan	o	57.4874	12.7399	Örby, Marks kommun	SE
+Hagalyckan	o	57.5358	12.8681	Skephult, Marks kommun	SE
+Hagalyckan	o	57.5489	12.3582	Sätila, Marks kommun	SE
+Hagalyckan	o	57.6609	12.8249	Borås kommun	SE
+Hagalyckan	o	57.8854	13.3589	Hällstad, Ulricehamns kommun	SE
+Hagalyckan	o	57.9019	13.4360	Dalum, Ulricehamns kommun	SE
+Hagalyckan	o	58.5232	13.8538	Binneberg, Skövde kommun	SE
+Hagalyckan	o	58.6399	13.4700	Forshem, Götene kommun	SE
+Hagälven	o	60.0161	13.6765	Hagfors kommun	SE
+Hagälvsfall	o	60.0102	13.6792	Hagfors kommun	SE
+Lilla Hagalund	o	57.8010	16.3561	Hallingeberg, Västerviks kommun	SE
+Lilla Hagalund	o	58.9234	17.5055	Trosa-Vagnhärad, Trosa kommun	SE
+Lilla Hagalyckan	o	57.5185	14.3366	Svenarum, Vaggeryds kommun	SE
+Nedre Hagalund	o	59.3792	15.0848	Kil, Örebro kommun	SE
+Stora Hagalund	o	57.3608	15.4106	Skirö, Vetlanda kommun	SE
+Stora Hagalund	o	57.8023	16.3512	Hallingeberg, Västerviks kommun	SE
+Södra Hagalund	o	59.5747	15.2320	Lindesberg, Lindesbergs kommun	SE
+Östra Hagalund	o	59.2150	17.6610	Södertälje kommun	SE
+Övre Hagalund	o	59.3814	15.0838	Kil, Örebro kommun	SE
+Hagalia	o	59.0769	10.0528	Larvik, Vestfold fylke	NO
+Hagalund	o	60.3740	25.3475	Helsinki sub-region, Nyland	FI
+Hagalykkja	o	60.3401	11.2613	Eidsvoll, Akershus fylke	NO
+Hagaløkka	o	59.1229	10.2902	Sandefjord, Vestfold fylke	NO
+Hagaløkka	o	60.0160	10.7956	Oslo	NO

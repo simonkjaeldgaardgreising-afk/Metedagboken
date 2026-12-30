@@ -1,0 +1,153 @@
++
+Kro	o	59.2825	13.0673	Ed, Grums kommun	SE
+Kro	o	59.2500	5.4667	Bokn, Rogaland fylke	NO
+Krokek	T	58.6677	16.3695	Norrköpings kommun	SE	5053
+Krokom	T	63.3301	14.4619	Krokoms kommun	SE	1953
+Kropyvnytskyi	T	48.5083	32.2662	Kirovohrad oblast	UA	219676
+Kroonstad	T	-27.6504	27.2349	Fristaten	ZA	117152
+Kropotkin	T	45.4372	40.5704	Krasnodar	RU	79599
+Krosno	T	49.6887	21.7706	Nedre Karpaternas vojvodskap	PL	47784
+Kronstadt	T	59.9920	29.7762	Sankt Petersburg	RU	43005
+Krotoszyn	T	51.6987	17.4374	Storpolens vojvodskap	PL	29231
+Kroměříž	T	49.2978	17.3931	Zlín	CZ	27917
+Krolevets	T	51.5518	33.3804	Sumy oblast	UA	24115
+Kroya	T	-7.6331	109.2461	Jawa Tengah	ID	23255
+Kröpeliner-Tor-Vorstadt	T	54.0885	12.1154	Mecklenburg-Vorpommern	DE	19542
+Kronach	T	50.2396	11.3331	Bayern	DE	18248
+Kronberg	T	50.1810	8.5130	Hessen	DE	17730
+Kronberg Tal	T	50.1793	8.5037	Hessen	DE	17550
+Krommenie	T	52.4992	4.7625	Nordholland	NL	17240
+Krosno Odrzańskie	T	52.0549	15.0988	Lubusz	PL	12178
+Kronshagen	T	54.3373	10.0821	Schleswig-Holstein	DE	11856
+Krompachy	T	48.9145	20.8751	Košice	SK	8615
+Kronenwetter	T	44.8222	-89.5904	Wisconsin	US	7630
+Kronohagen	T	60.1717	24.9566	Nyland	FI	7222	Kruununhaka
+Kromy	T	52.6876	35.7666	Orjol	RU	7098
+Kropp	T	54.4121	9.5085	Schleswig-Holstein	DE	6320
+Kronoby	T	63.7286	23.0339	Österbotten	FI	6318
+Kronau	T	49.2225	8.6311	Baden-Württemberg	DE	5585
+Krokroum	T	5.2111	-5.4094	Lagunes	CI	5410
+Krotovka	T	53.2858	51.1686	Samara	RU	5398
+Kropachëvo	T	55.0112	57.9896	Tjeljabinsk	RU	5252
+Krông Klang	T	16.6891	106.8874	Quang Tri	VN	4732
+Krośniewice	T	52.2559	19.1704	Łódź vojvodskap	PL	4610
+Krooswijk	T	51.6467	4.5920	Noord-Brabant	NL	4130
+Krobia	T	51.7741	16.9824	Storpolens vojvodskap	PL	4060
+Kröpelin	T	54.0712	11.7950	Mecklenburg-Vorpommern	DE	4044
+Krostitz	T	51.4621	12.4536	Sachsen	DE	4033
+Kroukroubo	T	6.6152	-5.2903	Lacs	CI	3892
+Krościenko Wyżne	T	49.6795	21.8290	Nedre Karpaternas vojvodskap	PL	3700
+Krościenko nad Dunajcem	T	49.4408	20.4262	Lillpolens vojvodskap	PL	3500
+Krohon	T	5.3914	-6.4634	Bas-Sassandra	CI	3427
+Krölpa	T	50.6774	11.5385	Thuringia	DE	3174
+Kronbergsstranden	T	60.1672	25.0189	Nyland	FI	2894	Kruunuvuorenranta
+Krozalié	T	6.8534	-8.1451	Montagnes	CI	2754
+Krókos	T	40.2635	21.8176	Västra Makedonien	GR	2687
+Krofensou	T	7.9427	-5.2431	Vallée du Bandama	CI	2632
+Krousón	T	35.2306	24.9829	Kreta	GR	2564
+Kröv	T	49.9833	7.0833	Rheinland-Pfalz	DE	2318
+Krombach	T	50.0832	9.2061	Bayern	DE	2172
+Krokeés	T	36.8830	22.5468	Peloponnese	GR	2138
+Kromberk	T	45.9608	13.6656	Urban Municipality of Nova Gorica	SI	2081
+Krobopa	T	6.3331	-5.9615	Goh-Djiboua	CI	2027
+Kröslin	T	54.1166	13.7507	Mecklenburg-Vorpommern	DE	1873
+Krośnice	T	51.4764	17.3592	Nedre Schlesiens vojvodskap	PL	1800
+Kropotkin	T	58.5094	115.3217	Irkutsk	RU	1765
+Kronburg	T	47.9043	10.1572	Bayern	DE	1736
+Krosno	T	52.2236	16.8325	Storpolens vojvodskap	PL	1724
+Kroczyce	T	50.5618	19.5700	Śląsk	PL	1699
+Kroppenstedt	T	51.9421	11.3084	Sachsen-Anhalt	DE	1681
+Kronstorf	T	48.1432	14.4631	Oberösterreich	AT	1627
+Kromsdorf	T	51.0000	11.3667	Thuringia	DE	1577
+Kroufian	T	5.5181	-4.5282	Lagunes	CI	1529
+Krośnica	T	49.4479	20.3396	Lillpolens vojvodskap	PL	1400
+Krouna	T	49.7724	16.0267	Pardubice Region	CZ	1395
+Kropstädt	T	51.9631	12.7455	Sachsen-Anhalt	DE	1364
+Kropyvna	T	49.6364	32.1648	Tjerkasy oblast	UA	1261
+Krotoshyn	T	49.7500	24.0833	Lviv oblast	UA	1220
+Krotz Springs	T	30.5369	-91.7529	Louisiana	US	1203
+Krottendorf bei Ligist	T	47.0100	15.2140	Steiermark	AT	1155
+Krog	T	46.6381	16.1414	Urban Municipality of Murska Sobota	SI	1132
+Kröppelshagen-Fahrendorf	T	53.4898	10.3170	Schleswig-Holstein	DE	1128
+Krou Okoukro	T	7.3578	-5.0252	Lacs	CI	1078
+Krokudden	T	60.1526	24.7647	Nyland	FI	1038	Koukkuniemi
+Kropfing	T	48.0915	13.9035	Oberösterreich	AT	999
+Kroumokroum	T	7.6509	-3.0987	Zanzan	CI	999
+Kronprinzenkoog	T	53.9710	8.9656	Schleswig-Holstein	DE	985
+Kropáčova Vrutice	T	50.3305	14.7174	Mellersta Böhmen	CZ	944
+Kropyvnytske	T	48.1521	31.7362	Kirovohrad oblast	UA	937
+Krosigk	T	51.6095	11.9343	Sachsen-Anhalt	DE	907
+Krodio	T	4.7304	-7.4940	Bas-Sassandra	CI	886
+Kropotkino	T	45.8040	33.4814	Autonoma republiken Krim	UA	882
+Krottendorf	T	47.2000	15.6333	Steiermark	AT	870
+Kroupikro	T	7.4411	-3.0324	Zanzan	CI	812
+Krotivshchyna	T	49.7727	33.6087	Poltava oblast	UA	808
+Kropa	T	46.3000	14.2000	Radovljica	SI	807
+Krottelbach	T	49.4667	7.3333	Rheinland-Pfalz	DE	783
+Krokowa	T	54.7792	18.1616	Pomorze	PL	782
+Kroppen	T	51.3833	13.8000	Brandenburg	DE	781
+Krosinko	T	52.2342	16.8139	Storpolens vojvodskap	PL	781
+Kröppen	T	49.1500	7.5333	Rheinland-Pfalz	DE	771
+Krössenbach	T	47.2833	12.8167	Salzburg	AT	762
+Krokokro	T	6.6368	-4.7707	Lacs	CI	725
+Królewo	T	54.5167	16.6565	Västpommerns vojvodskap	PL	706
+Królewiec	T	52.2049	21.5566	Masoviens vojvodskap	PL	680
+Kronenberg	T	51.4158	6.0000	Limburg	NL	670
+Kroppach	T	50.6956	7.7403	Rheinland-Pfalz	DE	668
+Krombeke	T	50.9149	2.6883	Flandern	BE	667
+Kroué Golikro	T	7.1636	-4.6707	Lacs	CI	607
+Krościenko	T	49.4733	22.6614	Nedre Karpaternas vojvodskap	PL	590
+Krotoszyce	T	51.1469	16.0456	Nedre Schlesiens vojvodskap	PL	569
+Królikowo	T	52.9599	17.6241	Kujawy-Pomorze	PL	569
+Krotoszyn	T	52.8482	17.9563	Kujawy-Pomorze	PL	527
+Křoví	T	49.3060	16.2643	Vysocina	CZ	526
+Kronberg	T	48.4167	16.5167	Niederösterreich	AT	511
+Krokau	T	54.4022	10.3430	Schleswig-Holstein	DE	485
+Krogaspe	T	54.1320	9.9292	Schleswig-Holstein	DE	475
+Kronweiler	T	49.6500	7.2667	Rheinland-Pfalz	DE	363
+Kronsgaard	T	54.7312	9.9681	Schleswig-Holstein	DE	252
+Krombach	T	51.3000	10.1333	Thuringia	DE	239
+Kronsmoor	T	53.9076	9.5939	Schleswig-Holstein	DE	198
+Krocok	T	-6.9735	111.2754	Jawa Tengah	ID
+Krojo	T	-6.8602	111.6866	Jawa Timur	ID
+Krok Phra	T	15.5559	100.0715	Nakhon Sawan	TH
+Krokstadøra	T	63.4010	9.5006	Trøndelag fylke	NO
+Kromasan	T	-8.0970	111.9790	Jawa Timur	ID
+Kromengan	T	-8.1296	112.4911	Jawa Timur	ID
+Kromot	T	-8.0430	113.3029	Jawa Timur	ID
+Krong Pi Nang	T	6.4112	101.2739	Yala	TH
+Kropoh	T	-7.1322	114.5521	Jawa Timur	ID
+Kroyo	T	-8.1784	111.7824	Jawa Timur	ID
+Krông Kmar	T	12.5045	108.3329	Dak Lak	VN
+Krông Năng	T	12.9517	108.3443	Dak Lak	VN
+Inre-Kroksjön	s	64.4569	19.0429	Degerfors, Vindelns kommun	SE
+Inre-Kroktjärnen	s	64.4658	19.3328	Degerfors, Vindelns kommun	SE
+Kroarjohke	a	65.5779	14.5486	Tärna, Storumans kommun	SE
+Kroarjohke	s	65.5765	14.5221	Tärna, Storumans kommun	SE
+Kroarjokk	a	65.5333	14.7000	Västerbotten	SE
+Krobpejaevrie	s	63.9238	13.5525	Offerdal, Krokoms kommun	SE
+Krobpejaevrie	s	65.5509	14.7853	Tärna, Storumans kommun	SE
+Kroegöl	s	57.0238	15.8890	Kråksmåla, Nybro kommun	SE
+Kroenenjohke	a	65.2596	15.7075	Vilhelmina kommun	SE
+Kroessejaevrie	s	63.8755	13.5258	Offerdal, Krokoms kommun	SE
+Kroessejaevrie	s	65.0923	15.6584	Vilhelmina kommun	SE
+Kroessejaevrienjohke	a	65.0445	15.6815	Vilhelmina kommun	SE
+Kroesshbielienjohke	a	64.2077	14.3022	Hotagen, Krokoms kommun	SE
+Kroesshbielienjohke	a	64.2423	14.4713	Frostviken, Strömsunds kommun	SE
+Kroesshbielienjohke	s	64.2101	14.3241	Hotagen, Krokoms kommun	SE
+Krogabäcken	a	57.5465	14.6232	Bringetofta, Nässjö kommun	SE
+Krogabäcken	a	57.5990	11.9525	Askim, Göteborgs kommun	SE
+Krogbäcken	a	56.3089	15.4567	Tving, Karlskrona kommun	SE
+Krogbäcken	a	59.4438	14.3223	Bjurtjärn, Storfors kommun	SE
+Krogbäcken	a	64.8025	16.2508	Vilhelmina kommun	SE
+Krogelsjön	s	60.4165	15.1284	Stora Tuna, Borlänge kommun	SE
+Krogsfallsgölen	s	58.0456	15.6080	Västra Eneby, Kinda kommun	SE
+Krogsjön	s	57.0667	12.9000	Halland	SE
+Krogstormyrtjärnen	s	62.6585	15.6895	Bräcke kommun	SE
+Krogtjärnen	s	62.6605	14.3867	Åsarne, Bergs kommun	SE
+Krogugforsen	a	65.2683	20.1034	Jörn, Skellefteå kommun	SE
+Krogöl	s	56.9213	15.7009	Älghult, Uppvidinge kommun	SE
+Krogöl	s	56.9501	16.1332	Bäckebo, Nybro kommun	SE
+Krogöl	s	57.3977	16.0972	Kristdala, Oskarshamns kommun	SE
+Krogölen	s	56.9648	15.9830	Kråksmåla, Nybro kommun	SE
+Krokabborrtjärnen	s	59.4693	12.5348	Glava, Arvika kommun	SE

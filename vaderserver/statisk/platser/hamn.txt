@@ -1,0 +1,279 @@
+Hamnvik	T	68.7793	17.1718	Troms fylke	NO	474
+Gamla hamnkanalen	a	58.3815	12.3196	Vänersborg, Vänersborgs kommun	SE
+Hamnabäcken	a	57.7246	12.4450	Björketorp, Härryda kommun	SE
+Hamnarydssjön	s	57.6879	14.8196	Norra Solberga, Nässjö kommun	SE
+Hamnbäcken	a	61.8792	13.2426	Särna, Älvdalens kommun	SE
+Hamnen	s	56.6928	16.7368	Runsten, Borgholms kommun	SE
+Hamnen	s	56.7410	16.7621	Långlöt, Borgholms kommun	SE
+Hamnen	s	60.7555	17.3441	Gävle kommun	SE
+Hamnen	s	61.0414	17.2410	Hamrånge, Gävle kommun	SE
+Hamnevattnet	s	58.8336	12.1912	Bäcke, Bengtsfors kommun	SE
+Hamnskärsfjärden	s	65.6882	24.0187	Nedertorneå, Haparanda kommun	SE
+Hamnskärsfjärden	s	65.6888	24.0703	Nedertorneå, Haparanda kommun	SE
+Hamnskärssjön	s	60.9057	17.2067	Hamrånge, Gävle kommun	SE
+Hamntjärnen	s	62.3247	17.4225	Njurunda, Sundsvalls kommun	SE
+Hamntjärnen	s	62.7941	18.1204	Nora, Kramfors kommun	SE
+Hamntjärnen	s	65.4369	21.9689	Nederluleå, Luleå kommun	SE
+Hamntutterdiket	s	63.7543	20.8651	Holmön, Umeå kommun	SE
+Hamnviken	s	64.8895	21.2814	Byske, Skellefteå kommun	SE
+Hamnviken	s	65.3559	21.3517	Piteå kommun	SE
+Hamnviken	s	65.6636	22.3465	Nederluleå, Luleå kommun	SE
+Hamnödjupet	s	57.5625	16.6801	Misterhult, Oskarshamns kommun	SE
+Hamnöfjärden	s	65.6180	22.4812	Nederluleå, Luleå kommun	SE
+Hamnöfjärden	s	65.6225	22.4376	Nederluleå, Luleå kommun	SE
+Hämnäsälven	a	59.5393	12.0304	Karlanda, Årjängs kommun	SE
+Inre hamnen	s	65.4301	21.9725	Nederluleå, Luleå kommun	SE
+Lill-Hamntjärnen	s	65.1666	21.5571	Hortlax, Piteå kommun	SE
+Lilla hamnen	s	57.1681	17.0342	Högby, Borgholms kommun	SE
+Norra hamnen	s	56.3998	16.5677	Hulterstad, Mörbylånga kommun	SE
+Stor-Hamntjärnen	s	65.1675	21.5672	Hortlax, Piteå kommun	SE
+Stora Hamnkanalen	a	57.7057	11.9632	Göteborg, Göteborgs kommun	SE
+Stora Hamnträsket	s	64.8825	21.1750	Byske, Skellefteå kommun	SE
+Södra hamnen	s	56.3798	16.5655	Segerstad, Mörbylånga kommun	SE
+Västra Hamnkanalen	a	55.6063	12.9928	Malmö kommun	SE
+Östra hamnkanalen	a	55.6089	13.0074	Malmö kommun	SE
+Hamnabekken	a	61.8244	10.2520	Stor-Elvdal, Innlandet fylke	NO
+Hamnabekken	a	63.0986	8.3359	Heim, Trøndelag fylke	NO
+Hamnabekken	a	63.3291	8.7451	Aure, Møre og Romsdal	NO
+Hamnadalsbekken	a	63.5030	8.9354	Hitra, Trøndelag fylke	NO
+Hamnadalsvatnet	s	63.4979	8.9105	Hitra, Trøndelag fylke	NO
+Hamnaelva	a	61.5949	5.4446	Kinn, Vestland fylke	NO
+Hamnaelva	a	64.5692	11.0548	Flatanger, Trøndelag fylke	NO
+Hamnagrova	a	61.6582	6.4013	Gloppen, Vestland fylke	NO
+Hamnavatnet	s	61.1413	4.9958	Solund, Vestland fylke	NO
+Hamnbekken	a	61.8055	10.2794	Stor-Elvdal, Innlandet fylke	NO
+Hamnbekken	a	66.4871	13.2203	Rødøy, Nordland fylke	NO
+Hamnbergsbekken	a	60.1354	11.8461	Sør-Odal, Innlandet fylke	NO
+Hamnbäcken	a	62.7079	21.0718	Vaasa, Österbotten	FI
+Hamndalselva	a	68.4186	15.9492	Lødingen, Nordland fylke	NO
+Hamndalsvatnet	s	68.4172	15.9748	Lødingen, Nordland fylke	NO
+Hamneelva	a	61.1740	6.0383	Høyanger, Vestland fylke	NO
+Hamneelva	a	68.0855	15.7044	Hamarøy, Nordland fylke	NO
+Hamneelva	a	69.2590	18.4843	Målselv, Troms fylke	NO
+Hamneelva	a	69.9306	20.8699	Skjervøy, Troms fylke	NO
+Hamneelva	a	70.0076	19.0341	Karlsøy, Troms fylke	NO
+Hamneelva	a	70.0567	20.7947	Skjervøy, Troms fylke	NO
+Hamnefjordelva	a	70.5808	22.9330	Hammerfest, Finnmark fylke	NO
+Hamnefjordvatnet,øvre	s	70.5919	22.8610	Hammerfest, Finnmark fylke	NO
+Hamnelva	a	68.3498	14.7009	Vågan, Nordland fylke	NO
+Hamnelva	a	68.6792	14.8092	Sortland, Nordland fylke	NO
+Hamnelva	a	68.8336	17.3811	Ibestad, Troms fylke	NO
+Hamnelva	a	69.1640	18.3123	Målselv, Troms fylke	NO
+Hamnelva	a	69.9985	19.5130	Karlsøy, Troms fylke	NO
+Hamnelva	a	70.0627	20.4797	Skjervøy, Troms fylke	NO
+Hamnelvvatnet	s	70.7686	29.2613	Berlevåg kommune, Finnmark fylke	NO
+Hamnesbekken	a	63.0048	8.5514	Surnadal, Møre og Romsdal	NO
+Hamneselva	a	65.9038	12.5242	Alstahaug, Nordland fylke	NO
+Hamnestjønna	s	68.1320	15.4644	Hamarøy, Nordland fylke	NO
+Hamnesvatnet	s	68.1321	15.4536	Hamarøy, Nordland fylke	NO
+Hamnesvatnet	s	68.3592	15.2232	Lødingen, Nordland fylke	NO
+Hamnetjern	s	59.4067	11.5009	Rakkestad, Østfold fylke	NO
+Hamnevannet	s	70.1092	21.5746	Kvænangen, Troms fylke	NO
+Hamnevannet	s	70.6454	29.7023	Båtsfjord, Finnmark fylke	NO
+Hamnevatnet	s	70.4985	23.1297	Hammerfest, Finnmark fylke	NO
+Hamnevatnet	s	70.5321	23.3778	Hammerfest, Finnmark fylke	NO
+Hamnevatnet	s	70.8003	23.4020	Hammerfest, Finnmark fylke	NO
+Hamnevatnet	s	70.8576	24.9327	Måsøy, Finnmark fylke	NO
+Hamnfjärden	s	62.1312	21.3359	Österbotten	FI
+Hamnskärsbäcken	a	63.2630	21.1292	Vaasa, Österbotten	FI
+Hamnskärsflagan	s	63.9183	22.8114	Kokkola, Mellersta Österbotten	FI
+Hamnskärspottarna	s	63.2645	21.1401	Vaasa, Österbotten	FI
+Hamntjønna	s	61.8287	10.2273	Stor-Elvdal, Innlandet fylke	NO
+Hamnträsket	s	62.7169	21.0692	Österbotten	FI
+Hamnvatnet	s	68.0365	16.0730	Hamarøy, Nordland fylke	NO
+Hamnvatnet	s	70.1792	18.9721	Karlsøy, Troms fylke	NO
+Hamnvågelva	a	69.3199	18.7769	Balsfjord, Troms fylke	NO
+Hamnängsträsket	s	59.9811	22.8168	Nyland	FI
+Hamnøyvatnet	s	67.9645	13.1487	Moskenes, Nordland fylke	NO
+Nedre Hamnelvvatnet	s	69.1537	18.2877	Målselv, Troms fylke	NO
+Stora Hamnpotten	s	63.4812	22.3000	Jakobstadsregionen, Österbotten	FI
+Hamn	o	58.5399	11.2855	Kville, Tanums kommun	SE
+Hamn	o	59.4297	18.8572	Möja, Värmdö kommun	SE
+Hamn	o	62.3232	17.4354	Njurunda, Sundsvalls kommun	SE
+Hamn	o	65.3531	21.3572	Piteå kommun	SE
+Hamnabro	o	55.5496	14.3260	Simris, Simrishamns kommun	SE
+Hamnaryd	o	57.6848	14.8528	Norra Solberga, Nässjö kommun	SE
+Hamndalen	o	59.3442	18.2334	Boo, Nacka kommun	SE
+Hamnebacka	o	58.5442	12.0015	Ödeborg, Färgelanda kommun	SE
+Hamnebacken	o	58.0788	12.1396	Västerlanda, Lilla Edets kommun	SE
+Hamnebacken	o	58.1917	11.7704	Myckleby, Orust kommun	SE
+Hamneberget	o	58.1997	11.6918	Myckleby, Orust kommun	SE
+Hamneda	o	56.6950	13.8624	Hamneda, Ljungby kommun	SE
+Hamneda torp	o	56.7032	13.8465	Hamneda, Ljungby kommun	SE
+Hamnefjäll	o	57.7465	11.7749	Björlanda, Göteborgs kommun	SE
+Hamnekärret	o	58.5430	11.2499	Kville, Tanums kommun	SE
+Hamnemyr	o	58.8280	11.3344	Lur, Tanums kommun	SE
+Hamnen	o	55.4232	13.8292	Ystad, Ystads kommun	SE
+Hamnen	o	57.2793	13.1187	Kalv, Svenljunga kommun	SE
+Hamnen	o	57.8011	11.8488	Harestad, Kungälvs kommun	SE
+Hamnen	o	57.9628	12.1001	Romelanda, Kungälvs kommun	SE
+Hamnen	o	57.9681	11.5670	Stenkyrka, Tjörns kommun	SE
+Hamnen	o	57.9720	12.1450	Skepplanda, Ale kommun	SE
+Hamnen	o	57.9919	11.6690	Stenkyrka, Tjörns kommun	SE
+Hamnen	o	58.0155	12.1331	Västerlanda, Lilla Edets kommun	SE
+Hamnen	o	58.0395	11.9108	Spekeröd, Stenungsunds kommun	SE
+Hamnen	o	58.5062	14.4427	Mölltorp, Karlsborgs kommun	SE
+Hamnen	o	58.5295	11.4295	Bottna, Tanums kommun	SE
+Hamnen	o	58.5372	11.5318	Svarteborg, Munkedals kommun	SE
+Hamnen	o	58.9908	11.1655	Skee, Strömstads kommun	SE
+Hamnen	o	59.5118	16.7147	Kärrbo, Västerås kommun	SE
+Hamnen	o	60.2334	18.6129	Börstil, Östhammars kommun	SE
+Hamnerit	o	58.2314	11.5015	Morlanda, Orust kommun	SE
+Hamnetorpet	o	58.5495	11.3010	Kville, Tanums kommun	SE
+Hamngården	o	57.2333	18.6595	När, Gotland kommun	SE
+Hamnhamn	o	58.8371	17.5707	Trosa-Vagnhärad, Trosa kommun	SE
+Hamnmyrtorpet	o	62.7160	18.1245	Hemsö, Härnösands kommun	SE
+Hamnsand	o	62.7115	18.1227	Hemsö, Härnösands kommun	SE
+Hamnsbådarna	o	62.3138	17.4466	Njurunda, Sundsvalls kommun	SE
+Hamnskär	o	60.5569	17.7598	Hållnäs, Tierps kommun	SE
+Hamnskär	o	60.7890	17.3235	Hille, Gävle kommun	SE
+Hamnskär	o	64.6742	21.2595	Skellefteå kommun	SE
+Hamnslåtten	o	62.9809	18.5096	Nordingrå, Kramfors kommun	SE
+Hamnsundet	o	58.8035	11.1673	Lur, Tanums kommun	SE
+Hamnträsk	o	64.8923	21.1415	Byske, Skellefteå kommun	SE
+Hamnvik	o	58.8861	17.9229	Nynäshamn, Nynäshamns kommun	SE
+Hamnviken	o	59.6110	18.8353	Blidö, Norrtälje kommun	SE
+Hamnviken	o	62.9050	17.8513	Gudmundrå, Kramfors kommun	SE
+Hamnviksstugan	o	58.6475	17.0189	Tunaberg, Nyköpings kommun	SE
+Hamnängen	o	59.6162	18.8359	Blidö, Norrtälje kommun	SE
+Hamnäs	o	61.1984	16.7391	Hanebo, Söderhamns kommun	SE
+Hamnäsfäbodarna	o	61.1000	16.9175	Skog, Söderhamns kommun	SE
+Hamnö	o	57.5688	16.6781	Misterhult, Oskarshamns kommun	SE
+Hämningagården	o	56.7456	12.9704	Enslöv, Halmstads kommun	SE
+Hämnäs	o	59.5183	12.0381	Karlanda, Årjängs kommun	SE
+Västra hamnområdet	o	55.6146	12.9766	Malmö kommun	SE
+Västra hamnområdet	o	58.5117	13.1641	Lidköping, Lidköpings kommun	SE
+Östra hamnområdet	o	55.6264	13.0276	Malmö kommun	SE
+Östra hamnområdet	o	58.5039	13.1757	Lidköping, Lidköpings kommun	SE
+Hamnås	o	59.6152	11.4091	Indre Østfold, Østfold fylke	NO	213
+Gamla hamnen	o	63.0690	21.6915	Vaasa, Österbotten	FI
+Hamn	o	69.4172	17.1640	Senja, Troms fylke	NO
+Hamn	o	69.5622	18.7035	Tromsø, Troms fylke	NO
+Hamna	o	61.3167	4.7333	Askvoll, Vestland fylke	NO
+Hamna	o	63.5000	9.1333	Hitra, Trøndelag fylke	NO
+Hamna	o	70.5360	30.0915	Båtsfjord, Finnmark fylke	NO
+Hamna i Ryggefjord	o	70.8725	24.9366	Måsøy, Finnmark fylke	NO
+Hamna i Ryggefjord	o	70.8728	24.9365	Måsøy, Finnmark fylke	NO
+Hamnbukt	o	70.0913	25.0721	Porsanger, Finnmark fylke	NO
+Hamneidet	o	69.9289	20.9592	Nordreisa, Troms fylke	NO
+Hamnen	o	60.4357	22.2208	Egentliga Finland	FI
+Hamnes	o	64.5167	11.2167	Namsos, Trøndelag fylke	NO
+Hamnes	o	65.9167	12.5333	Alstahaug, Nordland fylke	NO
+Hamnes	o	68.1375	15.4631	Hamarøy, Nordland fylke	NO
+Hamnnes	o	69.2522	19.4260	Senja, Troms fylke	NO
+Hamnnes	o	70.1120	20.7718	Skjervøy, Troms fylke	NO
+Hamnvika	o	68.7800	17.1736	Ibestad, Troms fylke	NO
+Hamnvågnes	o	69.3333	18.8000	Balsfjord, Troms fylke	NO
+Hamnøya	o	67.9458	13.1330	Moskenes, Nordland fylke	NO
+Gamla hamn	v	56.9934	18.3967	Öja, Gotland kommun	SE
+Gamla hamn	v	57.9253	18.9228	Fleringe, Gotland kommun	SE
+Gamla hamnbassängen	v	56.6607	16.3666	Kalmar kommun	SE
+Hamnarna	v	57.7391	13.3744	Tvärred, Ulricehamns kommun	SE
+Hamnarna	v	58.2374	16.7982	Gryt, Valdemarsviks kommun	SE
+Hamnarna	v	58.2604	16.9024	Gryt, Valdemarsviks kommun	SE
+Hamnarna	v	58.2623	17.0330	Gryt, Valdemarsviks kommun	SE
+Hamnaviken	v	57.9452	14.6452	Vireda, Aneby kommun	SE
+Hamnaviken	v	58.5081	14.4466	Mölltorp, Karlsborgs kommun	SE
+Hamnaviken	v	58.6786	14.6917	Undenäs, Karlsborgs kommun	SE
+Hamnefjorden	v	57.9907	11.5354	Stenkyrka, Tjörns kommun	SE
+Hamnefjärden	v	57.1019	16.6175	Mönsterås kommun	SE
+Hamnefjärden	v	57.4190	16.6727	Misterhult, Oskarshamns kommun	SE
+Hamnegloet	v	57.5487	16.7399	Misterhult, Oskarshamns kommun	SE
+Hamnehålet	v	57.4184	16.6857	Misterhult, Oskarshamns kommun	SE
+Hamnen	v	56.0941	15.5027	Hasslö, Karlskrona kommun	SE
+Hamnen	v	56.6933	16.7366	Runsten, Borgholms kommun	SE
+Hamnen	v	56.7420	16.7622	Långlöt, Borgholms kommun	SE
+Hamnen	v	57.7363	11.6988	Öckerö kommun	SE
+Hamnen	v	58.1139	11.3496	Käringön, Orust kommun	SE
+Hamnen	v	59.4222	19.3404	Blidö, Norrtälje kommun	SE
+Hamnen	v	59.4446	19.5072	Blidö, Norrtälje kommun	SE
+Hamnen	v	59.5180	19.3596	Blidö, Norrtälje kommun	SE
+Hamnen	v	59.5875	19.4316	Blidö, Norrtälje kommun	SE
+Hamnen	v	59.6584	18.8773	Länna, Norrtälje kommun	SE
+Hamnen	v	60.1883	18.8443	Singö, Norrtälje kommun	SE
+Hamnen	v	60.2737	18.9174	Singö, Norrtälje kommun	SE
+Hamnen	v	61.0055	17.2428	Hamrånge, Gävle kommun	SE
+Hamnen	v	61.5287	17.1986	Enånger, Hudiksvalls kommun	SE
+Hamnen	v	62.7654	18.1284	Nora, Kramfors kommun	SE
+Hamnen	v	63.8013	20.9992	Holmön, Umeå kommun	SE
+Hamnen	v	64.4637	21.5934	Lövånger, Skellefteå kommun	SE
+Hamnen	v	65.6766	22.9707	Töre, Kalix kommun	SE
+Hamnen	v	65.7745	20.8051	Älvsby, Älvsbyns kommun	SE
+Hamnen	v	65.8431	22.6906	Töre, Kalix kommun	SE
+Hamnerösundet	v	58.5500	11.0896	Kville, Tanums kommun	SE
+Hamnevik	v	57.2426	16.5013	Oskarshamn, Oskarshamns kommun	SE
+Hamnevik	v	58.4943	11.2844	Svenneby, Tanums kommun	SE
+Hamnfjärden	v	62.5667	17.9435	Härnösand, Härnösands kommun	SE
+Hamngrundviken	v	65.2061	21.8459	Piteå kommun	SE
+Hamnhamn	v	58.7470	17.5716	Västerljung, Trosa kommun	SE
+Hamnholmsströmmen	v	60.2573	18.6070	Börstil, Östhammars kommun	SE
+Hamnholmssundet	v	65.4034	21.6626	Norrfjärden, Piteå kommun	SE
+Hamnholmsviken	v	59.6091	18.8284	Blidö, Norrtälje kommun	SE
+Hamnhålet	v	59.0877	18.7080	Nämdö, Värmdö kommun	SE
+Hamnkrok	v	58.7651	17.4750	Bälinge, Nyköpings kommun	SE
+Hamnkrok	v	58.8286	17.6364	Trosa-Vagnhärad, Trosa kommun	SE
+Hamnplatsen	v	57.4752	16.7609	Misterhult, Oskarshamns kommun	SE
+Hamnskärsfjärden	v	65.6888	24.0546	Nedertorneå, Haparanda kommun	SE
+Hamnskärssund	v	59.1637	18.7277	Nämdö, Värmdö kommun	SE
+Hamnsund	v	58.8057	11.1619	Lur, Tanums kommun	SE
+Hamnsundet	v	59.2659	13.2318	Segerstad, Karlstads kommun	SE
+Hamnvik	v	58.6463	17.0237	Tunaberg, Nyköpings kommun	SE
+Hamnviken	v	56.6308	16.3160	Kalmar kommun	SE
+Hamnviken	v	57.1197	12.2337	Varberg, Varbergs kommun	SE
+Hamnviken	v	58.0956	16.8144	Gryt, Valdemarsviks kommun	SE
+Hamnviken	v	58.2429	11.3978	Skaftö, Lysekils kommun	SE
+Hamnviken	v	58.8884	17.9250	Nynäshamn, Nynäshamns kommun	SE
+Hamnviken	v	59.1085	13.9563	Visnums-Kil, Kristinehamns kommun	SE
+Hamnviken	v	59.2901	13.2994	Segerstad, Karlstads kommun	SE
+Hamnviken	v	59.3258	18.8859	Djurö, Värmdö kommun	SE
+Hamnviken	v	59.3564	18.6364	Värmdö kommun	SE
+Hamnviken	v	59.4268	18.8560	Möja, Värmdö kommun	SE
+Hamnviken	v	62.2224	17.7300	Njurunda, Sundsvalls kommun	SE
+Hamnviken	v	62.9533	14.6362	Näs, Östersunds kommun	SE
+Hamnviken	v	64.8169	21.1367	Byske, Skellefteå kommun	SE
+Hamnviken	v	65.1751	21.5672	Hortlax, Piteå kommun	SE
+Hamnviken	v	65.3805	21.6845	Norrfjärden, Piteå kommun	SE
+Hamnviken	v	65.6668	22.3434	Nederluleå, Luleå kommun	SE
+Hamnviken	v	65.6941	23.9621	Nedertorneå, Haparanda kommun	SE
+Hamnviksström	v	58.8863	17.9156	Nynäshamn, Nynäshamns kommun	SE
+Hamnödjupet	v	57.5656	16.6956	Misterhult, Oskarshamns kommun	SE
+Inre Hamnholmsviken	v	60.2766	18.5608	Börstil, Östhammars kommun	SE
+Inre hamnen	v	59.3751	13.5086	Karlstad, Karlstads kommun	SE
+Inre hamnen	v	61.3084	17.0749	Söderhamn, Söderhamns kommun	SE
+Lilla Hamnsundet	v	58.2652	17.0411	Gryt, Valdemarsviks kommun	SE
+Norra Hamnen	v	58.7255	11.1460	Tanum, Tanums kommun	SE
+Norra hamn	v	56.0765	15.7786	Torhamn, Karlskrona kommun	SE
+Norra hamn	v	57.6767	16.6805	Västrum, Västerviks kommun	SE
+Norra hamn	v	57.9427	16.8238	Loftahammar, Västerviks kommun	SE
+Norra hamn	v	58.7690	17.8569	Torö, Nynäshamns kommun	SE
+Norra hamnen	v	56.4005	16.5677	Hulterstad, Mörbylånga kommun	SE
+Norra hamnen	v	57.8176	16.7664	Loftahammar, Västerviks kommun	SE
+Norra hamnen	v	59.1977	18.3799	Tyresö kommun	SE
+Norra hamnen	v	59.2151	18.4215	Tyresö kommun	SE
+Norra hamnen	v	59.2779	19.0287	Djurö, Värmdö kommun	SE
+Norra hamnen	v	65.5856	22.1454	Luleå kommun	SE
+Nya hamnbassängen	v	56.6572	16.3638	Kalmar kommun	SE
+Stora Hamnsundet	v	58.2629	17.0411	Gryt, Valdemarsviks kommun	SE
+Södra Hamnen	v	58.7232	11.1449	Tanum, Tanums kommun	SE
+Södra hamn	v	57.9381	16.8214	Loftahammar, Västerviks kommun	SE
+Södra hamnen	v	56.3832	16.5613	Segerstad, Mörbylånga kommun	SE
+Södra hamnen	v	57.2348	16.5049	Döderhult, Oskarshamns kommun	SE
+Södra hamnen	v	59.2763	19.0278	Djurö, Värmdö kommun	SE
+Södra hamnen	v	65.5791	22.1565	Luleå kommun	SE
+Västra Hamnen	v	62.0142	17.6249	Gnarp, Nordanstigs kommun	SE
+Västra hamnen	v	56.9989	16.9164	Föra, Borgholms kommun	SE
+Västra hamnen	v	57.2799	16.6191	Döderhult, Oskarshamns kommun	SE
+Västra hamnen	v	58.7449	17.8636	Torö, Nynäshamns kommun	SE
+Västra hamnen	v	59.2819	13.7349	Väse, Karlstads kommun	SE
+Yttre Hamnholmsviken	v	60.2736	18.5664	Börstil, Östhammars kommun	SE
+Yttre hamnen	v	56.0620	15.8229	Torhamn, Karlskrona kommun	SE
+Yttre hamnen	v	60.0983	18.8142	Väddö, Norrtälje kommun	SE
+Yttre hamnen	v	65.4187	21.9833	Nederluleå, Luleå kommun	SE
+Östra hamn	v	56.0726	15.7886	Torhamn, Karlskrona kommun	SE
+Östra hamn	v	58.7095	14.7982	Hammar, Askersunds kommun	SE
+Östra hamnen	v	57.0029	16.9226	Föra, Borgholms kommun	SE
+Östra hamnen	v	57.2805	16.6250	Döderhult, Oskarshamns kommun	SE
+Östra hamnen	v	57.8105	16.7819	Loftahammar, Västerviks kommun	SE
+Östra hamnen	v	58.7435	17.8703	Torö, Nynäshamns kommun	SE
+Östra hamnen	v	58.9275	18.3248	Utö, Haninge kommun	SE
+Östra hamnen	v	59.2826	13.7483	Väse, Karlstads kommun	SE

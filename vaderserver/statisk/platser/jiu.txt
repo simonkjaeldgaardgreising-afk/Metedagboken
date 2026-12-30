@@ -1,0 +1,101 @@
+Jiujiang	T	29.7048	116.0021	Jiangxi	CN	1164268
+Jiuquan	T	39.7432	98.5174	Gansu	CN	428346
+Jiutepec	T	18.8814	-99.1778	Morelos	MX	215357
+Jiutai	T	44.1513	125.8298	Jilin	CN	175115
+Jiupu	T	41.0667	122.9500	Liaoning	CN	123843
+Jiudian	T	36.9918	120.2041	Shandong	CN	97604
+Jiushan	T	36.1961	118.4650	Shandong	CN	44420
+Jiulongshan	T	31.1944	108.2509	Chongqing	CN	32696
+Jiuxian	T	29.8620	106.2029	Chongqing	CN	31499
+Jiuhe	T	26.7627	99.9918	Yunnan	CN	23680
+Jiuchao	T	26.0908	108.7653	Guizhou	CN	18314
+Jiuchi	T	30.7983	108.3709	Chongqing	CN	17705
+Jiujing	T	22.4468	99.9752	Yunnan	CN	13716
+Jiushixia	T	22.5179	114.0548	Guangdong	CN	5712
+Jiuxiangling	T	22.5879	113.9510	Guangdong	CN	5001
+Jiufen	T	25.1096	121.8442	Taipei	TW	3100
+Jiu-Paroșeni	T	45.3618	23.2604	Hunedoara	RO	2153
+Jiuwei	T	22.6504	113.8568	Guangdong	CN	2040
+Jiu’ao	T	22.1331	113.5814	Saint Francis Xavier	MO	850
+Jiuxijiang	T	27.6556	110.6136	Hunan	CN	770
+Jiubao	T	25.9457	115.9005	Jiangxi	CN
+Jiubao	T	30.3192	120.2656	Zhejiang	CN
+Jiubei	T	24.6694	112.3661	Guangdong	CN
+Jiubing	T	41.6422	124.1099	Liaoning	CN
+Jiucaigou	T	40.5906	123.3736	Liaoning	CN
+Jiucaizhuang	T	39.8419	111.9022	Inner Mongolia	CN
+Jiucheng	T	28.7414	107.6804	Guizhou	CN
+Jiuchenggong	T	34.6787	107.7876	Shaanxi	CN
+Jiudian	T	29.6438	107.3399	Chongqing	CN
+Jiudian	T	33.2596	113.6610	Henan	CN
+Jiudu	T	25.2048	118.4543	Fujian	CN
+Jiuduhe	T	40.3613	116.4616	Beijing	CN
+Jiufang	T	34.8145	107.3927	Shaanxi	CN
+Jiufeng	T	25.3500	113.3667	Guangdong	CN
+Jiufeng	T	34.1015	108.4270	Shaanxi	CN
+Jiugong	T	39.8027	116.4510	Beijing	CN
+Jiugongshan	T	29.5188	114.6814	Hubei	CN
+Jiuguan	T	30.8381	120.2768	Zhejiang	CN
+Jiuhe	T	23.4956	115.0608	Guangdong	CN
+Jiuhe	T	29.0558	115.8183	Jiangxi	CN
+Jiuheyuan	T	29.6057	112.3791	Hubei	CN
+Jiuhu	T	31.4635	110.0985	Hubei	CN
+Jiuhua	T	29.0476	118.8435	Zhejiang	CN
+Jiuhua	T	32.1372	120.6528	Jiangsu	CN
+Jiujia	T	35.1901	102.5346	Gansu	CN
+Jiujianfang	T	34.1858	109.5151	Shaanxi	CN
+Jiujianfang	T	42.9645	126.8551	Jilin	CN
+Jiujiang	T	22.8359	113.0067	Guangdong	CN
+Jiujiang	T	28.1675	109.1277	Guizhou	CN
+Jiujianlou	T	44.5411	84.8326	Xinjiang	CN
+Jiujie	T	24.1137	102.6868	Yunnan	CN
+Jiujie	T	30.8350	114.9211	Hubei	CN
+Jiujie	T	33.5511	113.7645	Henan	CN
+Jiujie	T	44.3885	129.0862	Heilongjiang	CN
+Jiukeng	T	29.6802	118.7434	Zhejiang	CN
+Jiukou	T	30.8644	112.6661	Hubei	CN
+Jiukouzi	T	38.6448	114.3559	Hebei	CN
+Jiuli	T	29.6947	111.5857	Hunan	CN
+Jiuli	T	34.2934	117.1371	Jiangsu	CN
+Jiulian	T	24.3679	114.7052	Guangdong	CN
+Jiulian	T	30.9556	118.3823	Anhui	CN
+Jiulong	T	23.3622	113.5113	Guangdong	CN
+Jiulong	T	24.1394	112.9060	Guangdong	CN
+Jiulong	T	24.6935	102.9798	Yunnan	CN
+Jiulong	T	28.5212	116.6330	Jiangxi	CN
+Jiulong	T	30.5353	106.4490	Sichuan	CN
+Jiulong	T	31.9081	121.5714	Jiangsu	CN
+Jiulong	T	32.4868	119.8434	Jiangsu	CN
+Jiulong	T	43.1068	129.5172	Jilin	CN
+Jiulongdi	T	40.1532	122.1063	Liaoning	CN
+Jiulonggang	T	32.6200	117.0800	Anhui	CN
+Jiulonghu	T	30.0428	121.5604	Zhejiang	CN
+Jiulongshan	T	27.6452	114.8394	Jiangxi	CN
+Jiumen	T	38.1073	114.7307	Henan	CN
+Jiupu	T	32.8145	118.6779	Jiangsu	CN
+Jiushe	T	23.7789	114.9590	Guangdong	CN
+Jiusheng	T	46.8785	127.3840	Heilongjiang	CN
+Jiushi	T	23.1372	111.9700	Guangdong	CN
+Jiushu	T	23.4562	115.1817	Guangdong	CN
+Jiusi	T	29.4336	109.2551	Hubei	CN
+Jiusuo	T	18.4443	108.9102	Hainan	CN
+Jiuting	T	31.1305	121.3163	Shanghai	CN
+Jiuxi	T	29.1810	111.2717	Hunan	CN
+Jiuxian	T	25.2240	116.4976	Fujian	CN
+Jiuxian	T	27.6053	118.8558	Fujian	CN
+Jiuxian	T	29.8022	119.6240	Zhejiang	CN
+Jiuxian	T	31.1206	111.6074	Hubei	CN
+Jiuxian	T	33.4954	113.2996	Henan	CN
+Jiuxian	T	40.5507	116.0893	Beijing	CN
+Jiuyi	T	25.3647	111.9892	Hunan	CN
+Jiuyuan	T	29.5661	111.9205	Hunan	CN
+Jiuzhai	T	40.0911	122.1041	Liaoning	CN
+Jiuzhen	T	30.7474	113.2148	Hubei	CN
+Jiuzhongjin	T	33.5247	106.2159	Shaanxi	CN
+Jiuzhou	T	19.7712	110.4053	Hainan	CN
+Jiuzhou	T	38.2074	117.0254	Hebei	CN
+Jiuzihe	T	31.1408	115.6712	Hubei	CN
+Jiu	a	43.7833	23.8000		RO
+Jiu Transilvan	a	45.3667	23.3667		RO
+Jiul Românesc	a	45.3667	23.3667		RO
+Jiusers	s	56.6179	27.2843	Rēzekne Municipality	LV

@@ -1,0 +1,64 @@
+Valmiera	T	57.5411	25.4275		LV	22812
+Valmontone	T	41.7732	12.9186	Lazio	IT	13001
+Valmadrera-Caserta	T	45.8463	9.3582	Lombardiet	IT	11609
+Valmont	T	49.0843	6.6978	Grand Est	FR	3312
+Valmojado	T	40.2044	-4.0915	Kastilien-La Mancha	ES	2887
+Valmorea	T	45.8152	8.9306	Lombardiet	IT	2467
+Valmadonna	T	44.9744	8.6115	Piedmont	IT	1394
+Valmondois	T	49.0973	2.1900	Île-de-France	FR	1289
+Valmeyer	T	38.3056	-90.2765	Illinois	US	1263
+Valmont	T	49.7436	0.5129	Normandie	FR	991
+Valmareno	T	45.9665	12.1295	Veneto	IT	922
+Valmacca	T	45.1010	8.5838	Piedmont	IT	717
+Valmeinier	T	45.1857	6.4810	Auvergne-Rhône-Alpes	FR	535
+Valmadrid	T	41.4435	-0.8848	Aragonien	ES	102
+Valmala	T	42.3059	-3.2546	Kastilien-Leon	ES	32
+Valmala	T	44.5442	7.3460	Piedmont	IT	12
+Valmbäcken	a	60.2997	16.8448	Österfärnebo, Sandvikens kommun	SE
+Valmen	a	62.2488	13.7145	Linsell, Härjedalens kommun	SE
+Valmen	a	62.3513	13.5330	Hede, Härjedalens kommun	SE
+Valmen	s	62.2538	13.7000	Linsell, Härjedalens kommun	SE
+Valmen	s	62.3489	13.5222	Hede, Härjedalens kommun	SE
+Valmen	s	62.3583	12.6565	Tännäs, Härjedalens kommun	SE
+Valmere	s	65.5985	14.9471	Tärna, Storumans kommun	SE
+Valmossbäcken	a	59.5092	15.5978	Fellingsbro, Lindesbergs kommun	SE
+Valmosströmmen	a	62.2259	13.7357	Linsell, Härjedalens kommun	SE
+Valmsbäcken	a	63.5413	17.7256	Anundsjö, Örnsköldsviks kommun	SE
+Valmsjön	s	63.3976	18.2113	Anundsjö, Örnsköldsviks kommun	SE
+Valmstatjärnen	s	62.9422	18.2983	Nordingrå, Kramfors kommun	SE
+Valmtjärnen	s	63.5472	18.0449	Anundsjö, Örnsköldsviks kommun	SE
+Valmtjärnsbäcken	a	63.5316	18.0906	Anundsjö, Örnsköldsviks kommun	SE
+Valmvattnet	s	64.0028	16.9533	Åsele kommun	SE
+Valmyrbäcken	a	63.4193	19.0417	Arnäs, Örnsköldsviks kommun	SE
+Valmyrbäcken	a	64.1726	16.0758	Tåsjö, Strömsunds kommun	SE
+Välmmá	s	66.6951	20.5955	Jokkmokk, Jokkmokks kommun	SE
+Vålmsjön	s	63.0963	17.5843	Dal, Kramfors kommun	SE
+Vålmyrbäck	a	61.0000	14.2500	Dalarna	SE
+Vålmyrbäcken	a	60.9453	13.8497	Venjan, Mora kommun	SE
+Vålmyrbäcken	a	62.4426	12.6166	Tännäs, Härjedalens kommun	SE
+Vålmyrbäcken	a	62.6693	17.2110	Ljustorp, Timrå kommun	SE
+Vålmyrsbäcken	a	61.0041	14.2547	Mora kommun	SE
+Embalse de Valmayor	s	40.5428	-4.0552	Provincia de Madrid, regionen Madrid	ES
+Río Valmayor	a	38.3369	-4.2203		ES
+Valme	a	51.3634	8.3988	Nordrhein-Westfalen	DE
+Valmont	a	49.7646	0.3652	Normandie	FR
+Valmovatnet	s	63.6831	8.3303	Frøya, Trøndelag fylke	NO
+Valmyravatnet	s	60.8980	6.3084	Vik, Vestland fylke	NO
+Valmyrbekken	a	59.6696	9.0768	Notodden, Telemark fylke	NO
+Valmyrdammen	s	63.0659	7.5796	Averøy, Møre og Romsdal	NO
+Vålmangen	s	60.5922	11.7734	Våler, Innlandet fylke	NO
+Valmanstorpet	o	59.6166	12.4840	Älgå, Arvika kommun	SE
+Valme	o	62.9667	14.9000	Östersunds kommun	SE
+Valmkojan	o	62.3374	13.5632	Hede, Härjedalens kommun	SE
+Valmoren	o	64.5660	21.3932	Bureå, Skellefteå kommun	SE
+Valmossen	o	59.5146	15.6119	Fellingsbro, Lindesbergs kommun	SE
+Valmsta	o	62.9394	18.2923	Nordingrå, Kramfors kommun	SE
+Valmvattenbodarna	o	63.9989	16.9401	Åsele kommun	SE
+Valmyr	o	58.5908	11.4619	Kville, Tanums kommun	SE
+Valmåsen	o	62.4459	12.7634	Tännäs, Härjedalens kommun	SE
+Välmågan	o	59.9329	15.0227	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Valmarinniemi	o	65.7871	24.5185	Kemi-Tornio, Lappland	FI
+Norra Valmsundet	v	63.0307	18.4973	Vibyggerå, Kramfors kommun	SE
+Södra Valmsundet	v	63.0280	18.4963	Vibyggerå, Kramfors kommun	SE
+Valmdalsviken	v	62.3045	13.7711	Hede, Härjedalens kommun	SE
+Valmvik	v	58.7444	17.3080	Tystberga, Nyköpings kommun	SE

@@ -1,0 +1,102 @@
+Sandnes	T	58.8524	5.7352	Rogaland fylke	NO	85386
+Sandnessjøen	T	66.0217	12.6316	Nordland fylke	NO	5778
+Lill-Sandnästjärnen	s	63.7311	16.8031	Junsele, Sollefteå kommun	SE
+Sandnäsbäcken	a	61.7274	14.7369	Hamra, Ljusdals kommun	SE
+Sandnäsbäcken	a	62.8347	15.1042	Revsund, Bräcke kommun	SE
+Sandnäsbäcken	a	63.9807	16.4810	Bodum, Strömsunds kommun	SE
+Sandnäsbäcken	a	64.2258	15.7874	Tåsjö, Strömsunds kommun	SE
+Sandnäsbäcken	a	64.6277	13.9000	Frostviken, Strömsunds kommun	SE
+Sandnäsbäcken	a	65.6461	15.1950	Tärna, Storumans kommun	SE
+Sandnäsfjärden	s	62.8499	15.1104	Revsund, Bräcke kommun	SE
+Sandnässjön	s	61.7906	14.5916	Hamra, Ljusdals kommun	SE
+Sandnästjärnen	s	61.3587	13.1708	Transtrand, Malung-Sälens kommun	SE
+Sandnästjärnen	s	61.7292	14.7151	Hamra, Ljusdals kommun	SE
+Sandnästjärnen	s	63.7242	16.8169	Junsele, Sollefteå kommun	SE
+Sandnästjärnen	s	63.9818	16.4758	Bodum, Strömsunds kommun	SE
+Sandnästjärnen	s	65.9850	14.9665	Tärna, Storumans kommun	SE
+Sandnes-Langen	s	59.0550	9.3130	Drangedal, Telemark fylke	NO
+Sandnesbekken	a	60.0580	12.1323	Eidskog, Innlandet fylke	NO
+Sandnesbekken	a	65.9523	12.4650	Alstahaug, Nordland fylke	NO
+Sandnesbekken	a	66.0143	12.6333	Alstahaug, Nordland fylke	NO
+Sandnesbekken	a	67.1393	16.0838	Fauske, Nordland fylke	NO
+Sandnesbekken	a	69.6754	29.9670	Sør-Varanger, Finnmark fylke	NO
+Sandneselva	a	62.6335	7.5237	Rauma, Møre og Romsdal	NO
+Sandneselva	a	62.7261	7.8754	Molde, Møre og Romsdal	NO
+Sandneselva	a	67.2306	15.0901	Bodø, Nordland fylke	NO
+Sandneselva	a	68.8997	17.2220	Ibestad, Troms fylke	NO
+Sandneselva	a	69.3262	18.4852	Senja, Troms fylke	NO
+Sandneselva	a	69.6340	29.8218	Egentliga Tavastland	FI
+Sandnesfjorden	s	58.8874	7.7140	Bygland, Agder fylke	NO
+Sandneslangvatnet	s	69.5452	29.5992	Sør-Varanger, Finnmark fylke	NO
+Sandneslangvatnet	s	69.5669	29.6574	Sør-Varanger, Finnmark fylke	NO
+Sandnesrobekken	a	62.1690	11.5164	Tolga, Innlandet fylke	NO
+Sandnestjerna	s	61.4193	11.3489	Åmot, Innlandet fylke	NO
+Sandnestjørna	s	64.7089	13.5765	Lierne, Trøndelag fylke	NO
+Sandnesvannet	s	69.8386	20.8054	Nordreisa, Troms fylke	NO
+Sandnesvatnet	s	58.2597	8.1165	Kristiansand, Agder fylke	NO
+Sandnesvatnet	s	62.7127	7.8837	Molde, Møre og Romsdal	NO
+Sandnesvatnet	s	67.2271	15.0790	Bodø, Nordland fylke	NO
+Sandnesvatnet	s	67.8513	15.9920	Hamarøy, Nordland fylke	NO
+Sandnesvatnet	s	69.6818	29.9866	Sør-Varanger, Finnmark fylke	NO
+Sandnesvatnet	s	69.8709	21.6829	Kvænangen, Troms fylke	NO
+Sandnesåni	a	59.2267	8.5251	Nissedal, Telemark fylke	NO
+Lilla Sandnäs	o	59.6676	15.1504	Linde, Lindesbergs kommun	SE
+Sandnäbben	o	61.1136	16.6738	Skog, Söderhamns kommun	SE
+Sandnäs	o	57.9125	15.9638	Hycklinge, Kinda kommun	SE
+Sandnäs	o	58.9513	14.9491	Snavlunda, Askersunds kommun	SE
+Sandnäs	o	59.2213	12.2915	Sillerud, Årjängs kommun	SE
+Sandnäs	o	59.3378	13.8173	Väse, Karlstads kommun	SE
+Sandnäs	o	59.6713	15.1510	Linde, Lindesbergs kommun	SE
+Sandnäs	o	59.9089	12.9322	Gräsmark, Sunne kommun	SE
+Sandnäs	o	61.3584	13.1904	Transtrand, Malung-Sälens kommun	SE
+Sandnäs	o	61.6251	15.7298	Järvsö, Ljusdals kommun	SE
+Sandnäs	o	62.4805	14.4789	Rätan, Bergs kommun	SE
+Sandnäs	o	62.8446	15.0936	Revsund, Bräcke kommun	SE
+Sandnäsbodarna	o	62.7255	14.6875	Hackås, Bergs kommun	SE
+Sandnäset	o	59.8987	12.5197	Gunnarskog, Arvika kommun	SE
+Sandnäset	o	61.8143	14.1146	Lillhärdal, Härjedalens kommun	SE
+Sandnäset	o	62.6996	16.3795	Holm, Sundsvalls kommun	SE
+Sandnäset	o	62.7133	14.6566	Berg, Bergs kommun	SE
+Sandnäset	o	62.7193	14.7082	Hackås, Bergs kommun	SE
+Sandnäset	o	62.8500	15.1000	Bräcke kommun	SE
+Sandnäset	o	63.2858	14.5081	Rödön, Krokoms kommun	SE
+Sandnäset	o	63.8182	19.5442	Nordmaling, Nordmalings kommun	SE
+Sandnäset	o	63.9242	14.2297	Hotagen, Krokoms kommun	SE
+Sandnäset	o	63.9398	16.2672	Bodum, Strömsunds kommun	SE
+Sandnäset	o	64.1103	16.1049	Tåsjö, Strömsunds kommun	SE
+Sandnäset	o	64.6260	13.9323	Frostviken, Strömsunds kommun	SE
+Sandnäset	o	65.5138	21.8585	Nederluleå, Luleå kommun	SE
+Sandnäset	o	65.6514	21.8616	Nederluleå, Luleå kommun	SE
+Sandnäset	o	65.9722	15.0221	Tärna, Storumans kommun	SE
+Sandnäsmon	o	60.6370	12.9993	Dalby, Torsby kommun	SE
+Sandnässtugan	o	61.7301	13.9932	Lillhärdal, Härjedalens kommun	SE
+Sandnäsudden	o	65.4856	21.9070	Nederluleå, Luleå kommun	SE
+Sandnäsvilan	o	60.9488	15.7396	Enviken, Falu kommun	SE
+Södra Sandnäs	o	61.7667	16.7167	Hudiksvalls kommun	SE
+Sandnes	o	68.5883	14.8996	Hadsel, Nordland fylke	NO	373
+Sandnabba	o	63.4237	23.0186	Jakobstadsregionen, Österbotten	FI
+Sandnes	o	58.8889	7.7260	Bygland, Agder fylke	NO
+Sandnes	o	59.0660	10.2044	Larvik, Vestfold fylke	NO
+Sandnes	o	59.3184	9.2400	Nome, Telemark fylke	NO
+Sandnes	o	60.2167	11.6500	Sør-Odal, Innlandet fylke	NO
+Sandnes	o	61.2500	5.1000	Hyllestad, Vestland fylke	NO
+Sandnes	o	62.1500	5.6667	Vanylven, Møre og Romsdal	NO
+Sandnes	o	62.6500	7.5167	Rauma, Møre og Romsdal	NO
+Sandnes	o	62.6833	11.5833	Røros, Trøndelag fylke	NO
+Sandnes	o	63.1000	8.5833	Heim, Trøndelag fylke	NO
+Sandnes	o	64.8500	11.3667	Nærøysund, Trøndelag fylke	NO
+Sandnes	o	66.1833	13.0500	Nesna, Nordland fylke	NO
+Sandnes	o	67.1316	16.0811	Fauske, Nordland fylke	NO
+Sandnes	o	69.8328	18.5947	Tromsø, Troms fylke	NO
+Sandneshamn	o	69.6302	18.1695	Tromsø, Troms fylke	NO
+Sandness	o	69.3167	18.5000	Senja, Troms fylke	NO
+Sandnäs	o	60.4453	26.5977	Kotka-Hamina, Kymmenedalen	FI
+Sandnäs udd	o	59.9424	23.7247	Raaseporin, Nyland	FI
+Sandnäsudd	o	59.9414	23.7255	Raaseporin, Nyland	FI
+Sandnäsfjärden	v	62.8506	15.1034	Revsund, Bräcke kommun	SE
+Sandnässjön	v	61.7925	14.6093	Hamra, Ljusdals kommun	SE
+Sandnässundet	v	62.6939	16.3916	Holm, Sundsvalls kommun	SE
+Sandnäsviken	v	59.1851	12.3119	Vårvik, Bengtsfors kommun	SE
+Sandnäsviken	v	61.7251	14.7226	Hamra, Ljusdals kommun	SE
+Sandnäsviken	v	65.6562	21.8606	Nederluleå, Luleå kommun	SE
+Sandnäsviken	v	65.7397	17.6216	Arjeplog, Arjeplogs kommun	SE

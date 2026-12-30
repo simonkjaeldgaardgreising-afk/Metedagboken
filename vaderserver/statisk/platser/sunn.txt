@@ -1,0 +1,314 @@
+Sunne	T	59.8428	13.1232	Sunne kommun	SE	5026
+Sunnansjö	T	60.2163	14.9726	Ludvika kommun	SE	614
+Sunningen	T	58.3334	11.8406	Uddevalla kommun	SE	589
+Sunnansjö	T	63.2309	18.3599	Örnsköldsviks kommun	SE
+Sunnemo	T	59.8845	13.7147	Hagfors kommun	SE
+Sunnyvale	T	37.3688	-122.0363	Kalifornien	US	155805
+Sunnyside	T	40.7398	-73.9354	New York	US	49833
+Sunny Isles Beach	T	25.9506	-80.1228	Florida	US	22123
+Sunnybank Hills	T	-27.6103	153.0539	Queensland	AU	17842
+Sunnyside	T	46.3237	-120.0087	Washington	US	16325
+Sunninghill	T	51.4014	-0.6556	England	GB	11603
+Sunnybank	T	-27.5800	153.0606	Queensland	AU	8622
+Sunnyvale	T	-36.8882	174.6302	Auckland	NZ	6690
+Sunnyvale	T	32.7965	-96.5608	Texas	US	6044
+Sunnyhills	T	-36.8982	174.8802	Auckland	NZ	5880
+Sunnyside	T	44.2326	-76.5081	Ontario	CA	5665
+Sunnyslope	T	34.0120	-117.4334	Kalifornien	US	5153
+Sunnyside	T	36.7310	-119.6950	Kalifornien	US	4235
+Sunndalsøra	T	62.6752	8.5633	Møre og Romsdal	NO	4054
+Sunnyside	T	51.0580	-114.0770	Alberta	CA	4000
+Sunnyslope	T	47.4729	-120.3367	Washington	US	3252
+Sunny Brae	T	46.1035	-64.7768	New Brunswick	CA	2135
+Sunnyside-Tahoe City	T	39.1502	-120.1612	Kalifornien	US	1557
+Sunnyside	T	31.2394	-82.3421	Georgia	US	1303
+Sunny Corner	T	46.9460	-65.8150	New Brunswick	CA	789
+Sunnybrae	T	50.7665	-119.2691	British Columbia	CA	610
+Sunningdale	T	51.3988	-0.6294	England	GB
+Sunnagölen	s	56.3578	15.7109	Rödeby, Karlskrona kommun	SE
+Sunnanbodtjärnen	s	61.1068	16.5406	Hanebo, Bollnäs kommun	SE
+Sunnanbäcken	a	59.7739	17.0971	Torstuna, Enköpings kommun	SE
+Sunnanbäcken	a	63.6907	17.3776	Anundsjö, Örnsköldsviks kommun	SE
+Sunnansjöarna	s	57.3169	12.3886	Veddige, Varbergs kommun	SE
+Sunnansjöbäcken	a	60.6073	14.8412	Leksand, Leksands kommun	SE
+Sunnansjön	s	62.5489	17.5269	Hässjö, Timrå kommun	SE
+Sunnansjön	s	63.6362	19.4017	Nordmaling, Nordmalings kommun	SE
+Sunnansjön	s	64.0818	19.3345	Degerfors, Vindelns kommun	SE
+Sunnansjön	s	65.1879	15.9764	Vilhelmina kommun	SE
+Sunnansjöån	a	62.5486	17.5368	Hässjö, Timrå kommun	SE
+Sunnanågroven	a	64.8896	20.1327	Norsjö kommun	SE
+Sunnanåkerstjärnen	s	63.0042	17.6970	Ytterlännäs, Kramfors kommun	SE
+Sunnanån	a	61.8118	17.1155	Hälsingtuna, Hudiksvalls kommun	SE
+Sunnanåsjön	s	61.8042	17.1421	Hälsingtuna, Hudiksvalls kommun	SE
+Sunnanåstjärnen	s	61.8114	16.0479	Ljusdal, Ljusdals kommun	SE
+Sunnanöfjärden	s	60.3207	18.4462	Öregrund, Östhammars kommun	SE
+Sunnasjön	s	59.5335	15.7700	Himmeta, Köpings kommun	SE
+Sunnerbosjön	s	57.3072	13.7379	Gnosjö kommun	SE
+Sunnerbysjön	s	57.3327	14.4649	Vrigstad, Sävsjö kommun	SE
+Sunnersotjärnet	s	60.0579	12.6312	Gräsmark, Sunne kommun	SE
+Sunnerstasjön	s	63.7223	17.4013	Anundsjö, Örnsköldsviks kommun	SE
+Sunnerstatjärnarna	s	63.7269	17.4335	Anundsjö, Örnsköldsviks kommun	SE
+Sunnerstatjärnen	s	63.7289	17.4054	Anundsjö, Örnsköldsviks kommun	SE
+Sunnerstaån	a	63.7195	17.4573	Anundsjö, Örnsköldsviks kommun	SE
+Sunnerstetjärnen	s	59.5380	12.2142	Karlanda, Årjängs kommun	SE
+Sunnerstjärnen	s	65.6218	20.7645	Älvsby, Älvsbyns kommun	SE
+Sunnertjärnen	s	60.2713	13.9323	Malung, Malung-Sälens kommun	SE
+Sunneråsbäcken	a	57.0875	13.7033	Ås, Gislaveds kommun	SE
+Sunnestbynoret	s	62.8733	15.1077	Revsund, Bräcke kommun	SE
+Sunngraven	a	59.3064	15.7666	Götlunda, Arboga kommun	SE
+Sunnorpegölen	s	58.5769	15.6290	Stjärnorp, Linköpings kommun	SE
+Sunnäsfjärden	s	61.1084	17.1740	Skog, Söderhamns kommun	SE
+Sunnäsfjärden	s	61.1114	17.2168	Söderala, Söderhamns kommun	SE
+Sunnåfjärden	s	61.7976	17.2710	Rogsta, Hudiksvalls kommun	SE
+Sunnån	a	61.8076	17.2515	Rogsta, Hudiksvalls kommun	SE
+Sunna	a	63.0949	9.2752	Rindal, Trøndelag fylke	NO
+Sunna	a	64.6371	-14.9033	Öst	IS
+Sunnabierjohka	a	69.7803	23.7200	Alta, Finnmark fylke	NO
+Sunnajohka	a	70.2674	23.4181	Alta, Finnmark fylke	NO
+Sunnajávri	s	70.5410	25.8244	Porsanger, Finnmark fylke	NO
+Sunnalandsvatnet	s	59.1881	5.4123	Bokn, Rogaland fylke	NO
+Sunnaláttu	s	69.0443	23.1381	Kautokeino, Finnmark fylke	NO
+Sunnanhauta	s	65.5876	29.0636	Koillismaa, Norra Österbotten	FI
+Sunnanlantto	s	68.6207	23.3668	Tunturi-Lappi, Lappland	FI
+Sunnanvikbäcken	a	60.0490	23.4621	Nyland	FI
+Sunnanå	a	60.1073	22.4934	Åboland-Turunmaa, Egentliga Finland	FI
+Sunnbybekken	a	63.6010	11.7986	Meråker, Trøndelag fylke	NO
+Sunnbytjønna	s	63.7397	11.6155	Verdal, Trøndelag fylke	NO
+Sunndalsbekken	a	61.5715	11.1582	Rendalen, Innlandet fylke	NO
+Sunndalselva	a	62.0410	6.3300	Volda, Møre og Romsdal	NO
+Sunndalsgrova	a	62.3298	6.7279	Sykkylven, Møre og Romsdal	NO
+Sunndalssætrevatnet	s	62.0246	6.3057	Volda, Møre og Romsdal	NO
+Sunndalstjønna	s	63.3923	11.3490	Stjørdal, Trøndelag fylke	NO
+Sunndalsvatnet	s	61.6689	5.5753	Kinn, Vestland fylke	NO
+Sunnimyrbekken	a	64.5516	12.6146	Grong, Trøndelag fylke	NO
+Sunninoja	a	60.9579	27.4708	Lappeenranta, Södra Karelen	FI
+Sunninoja	a	61.6953	29.4636	Savonlinna, Södra Savolax	FI
+Sunninropakko	s	60.9090	28.0080	Lappeenranta, Södra Karelen	FI
+Sunnskjørvatnet	s	64.0590	10.1366	Åfjord, Trøndelag fylke	NO
+Sunnstulvatnet	s	59.5197	8.8517	Notodden, Telemark fylke	NO
+Sunnstøylbekken	a	59.2485	8.1784	Fyresdal, Telemark fylke	NO
+Sunnudalsá	a	65.6736	-14.9593	Öst	IS
+Sunnunkorpi	s	60.7609	27.6468	Kotka-Hamina, Kymmenedalen	FI
+Sunnvordalsvatnet	s	60.3980	6.0494	Kvam, Vestland fylke	NO
+Sunnylvsvatnet	s	62.1559	6.8243	Stranda, Møre og Romsdal	NO
+Sünna	a	50.8184	10.0136	Thuringia	DE
+Gamla Sunneborg	o	58.1802	15.9885	Åtvid, Åtvidabergs kommun	SE
+Inre Sunnanå	o	64.0200	19.0869	Bjurholm, Bjurholms kommun	SE
+Lilla Sunnarby	o	59.6619	18.2035	Kårsta, Vallentuna kommun	SE
+Lilla Sunnehall	o	56.7659	15.6376	Algutsboda, Emmaboda kommun	SE
+Lilla Sunnersta	o	59.8057	17.6491	Uppsala kommun	SE
+Lilla Sunnorp	o	58.5753	15.6251	Stjärnorp, Linköpings kommun	SE
+Lilla Sunnvära	o	57.2323	12.2049	Värö, Varbergs kommun	SE
+Nedre Sunna	o	58.0170	11.5291	Klövedal, Tjörns kommun	SE
+Nya Sunneborg	o	58.1811	15.9868	Åtvid, Åtvidabergs kommun	SE
+Stora Sunnagården	o	58.2509	13.7827	Dala, Falköpings kommun	SE
+Stora Sunnehall	o	56.7671	15.6423	Algutsboda, Emmaboda kommun	SE
+Sunna	o	56.1917	15.6167	Karlskrona kommun	SE
+Sunna strand	o	58.0142	11.5249	Klövedal, Tjörns kommun	SE
+Sunnalund	o	56.6783	13.5149	Torpa, Ljungby kommun	SE
+Sunnanberget	o	62.4695	16.1995	Torp, Ånge kommun	SE
+Sunnanbo	o	60.2748	18.5432	Börstil, Östhammars kommun	SE
+Sunnanbyn	o	60.5076	14.8076	Floda, Gagnefs kommun	SE
+Sunnanbäck	o	61.6767	16.9219	Forsa, Hudiksvalls kommun	SE
+Sunnanbäcken	o	57.4718	12.5270	Fotskäl, Marks kommun	SE
+Sunnanbäcken	o	60.3011	17.4367	Tierp, Tierps kommun	SE
+Sunnanbäcken	o	61.8923	15.9013	Ljusdal, Ljusdals kommun	SE
+Sunnanfors	o	59.8817	15.5752	Skinnskatteberg, Skinnskattebergs kommun	SE
+Sunnanhaga	o	60.4778	15.6879	Vika, Falu kommun	SE
+Sunnanhed	o	61.1372	15.2381	Ore, Rättviks kommun	SE
+Sunnanhed	o	61.2835	16.9310	Söderala, Söderhamns kommun	SE
+Sunnanhedsvallen	o	61.4560	16.6757	Rengsjö, Bollnäs kommun	SE
+Sunnankil	o	60.0782	16.5906	Möklinta, Sala kommun	SE
+Sunnankärr	o	59.5412	15.3328	Lindesberg, Lindesbergs kommun	SE
+Sunnankärrstorp	o	59.5449	15.3450	Lindesberg, Lindesbergs kommun	SE
+Sunnanlid	o	59.5108	15.0265	Nora kommun	SE
+Sunnansjö	o	56.7265	14.9072	Uråsa, Växjö kommun	SE
+Sunnansjö	o	58.8268	16.3472	Björkvik, Katrineholms kommun	SE
+Sunnansjö	o	59.0537	16.3296	Floda, Katrineholms kommun	SE
+Sunnansjö	o	59.4903	15.0675	Nora kommun	SE
+Sunnansjö	o	59.6988	15.8105	Hed, Skinnskattebergs kommun	SE
+Sunnansjö	o	59.7647	15.8489	Gunnilbo, Skinnskattebergs kommun	SE
+Sunnansjö	o	59.8625	17.1592	Österunda, Enköpings kommun	SE
+Sunnansjö	o	60.3347	18.2700	Börstil, Östhammars kommun	SE
+Sunnansjö	o	61.3062	16.3228	Bollnäs kommun	SE
+Sunnansjö	o	61.8013	16.5714	Delsbo, Hudiksvalls kommun	SE
+Sunnansjö	o	62.5424	17.5053	Hässjö, Timrå kommun	SE
+Sunnansjö	o	62.6517	16.6001	Holm, Sundsvalls kommun	SE
+Sunnansjö	o	62.7798	16.2053	Hällesjö, Bräcke kommun	SE
+Sunnansjö	o	63.5036	18.7681	Gideå, Örnsköldsviks kommun	SE
+Sunnansjö	o	63.6097	17.0896	Junsele, Sollefteå kommun	SE
+Sunnansjö	o	63.6352	19.3464	Nordmaling, Nordmalings kommun	SE
+Sunnansjö	o	63.7999	16.3932	Fjällsjö, Strömsunds kommun	SE
+Sunnansjö	o	63.9849	20.0548	Umeå kommun	SE
+Sunnansjö	o	64.0449	16.0747	Bodum, Strömsunds kommun	SE
+Sunnansjö	o	64.0862	19.3506	Degerfors, Vindelns kommun	SE
+Sunnansjö	o	65.1956	16.0061	Vilhelmina kommun	SE
+Sunnansjö	o	66.4778	20.2678	Jokkmokk, Jokkmokks kommun	SE
+Sunnansjöbodarna	o	63.1844	18.2289	Nätra, Örnsköldsviks kommun	SE
+Sunnansjögärdan	o	65.2307	19.8477	Jörn, Skellefteå kommun	SE
+Sunnansjön	o	62.1931	16.7481	Hassela, Nordanstigs kommun	SE
+Sunnansjön	o	62.8962	16.1969	Hällesjö, Bräcke kommun	SE
+Sunnansjönäs	o	64.1375	19.7626	Degerfors, Vindelns kommun	SE
+Sunnansjötorp	o	59.6977	15.7970	Hed, Skinnskattebergs kommun	SE
+Sunnanskog	o	56.7279	14.9317	Östra Torsås, Växjö kommun	SE
+Sunnansund	o	56.1167	14.6833	Sölvesborgs kommun	SE
+Sunnansund	o	59.0813	18.2437	Österhaninge, Haninge kommun	SE
+Sunnansund	o	59.1705	18.6366	Nämdö, Värmdö kommun	SE
+Sunnantill	o	65.8818	21.9382	Överluleå, Bodens kommun	SE
+Sunnantillgärdan	o	65.9944	21.6328	Överluleå, Bodens kommun	SE
+Sunnantorp	o	55.8240	13.2227	Remmarlöv, Eslövs kommun	SE
+Sunnantorp	o	55.8850	13.3755	Stehag, Eslövs kommun	SE
+Sunnantorp	o	56.4396	13.1402	Ränneslöv, Laholms kommun	SE
+Sunnantorp	o	63.9721	20.0229	Umeå kommun	SE
+Sunnanvik	o	56.3652	14.7667	Ringamåla, Karlshamns kommun	SE
+Sunnanvik	o	56.7278	14.6260	Skatelöv, Alvesta kommun	SE
+Sunnanvik	o	59.7680	15.8503	Gunnilbo, Skinnskattebergs kommun	SE
+Sunnanvik	o	65.1994	18.7883	Malå kommun	SE
+Sunnanvägen	o	59.9560	12.7647	Gräsmark, Sunne kommun	SE
+Sunnanäng	o	60.3026	18.1243	Valö, Östhammars kommun	SE
+Sunnanäng	o	60.6469	16.7530	Sandviken, Sandvikens kommun	SE
+Sunnanäng	o	60.7780	14.9682	Leksand, Leksands kommun	SE
+Sunnanå	o	55.6120	13.1304	Särslöv, Staffanstorps kommun	SE
+Sunnanå	o	55.6130	13.0974	Burlöv, Burlövs kommun	SE
+Sunnanå	o	57.9582	15.1504	Torpa, Ydre kommun	SE
+Sunnanå	o	58.7033	12.4843	Holm, Melleruds kommun	SE
+Sunnanå	o	59.8135	17.3593	Hagby, Uppsala kommun	SE
+Sunnanå	o	60.6704	16.6634	Ovansjö, Sandvikens kommun	SE
+Sunnanå	o	61.2534	16.8570	Söderala, Söderhamns kommun	SE
+Sunnanå	o	61.4050	16.8130	Trönö, Söderhamns kommun	SE
+Sunnanå	o	61.6692	17.1739	Idenor, Hudiksvalls kommun	SE
+Sunnanå	o	61.8365	14.0477	Lillhärdal, Härjedalens kommun	SE
+Sunnanå	o	63.4517	13.9905	Offerdal, Krokoms kommun	SE
+Sunnanå	o	63.9090	19.8016	Vännäs kommun	SE
+Sunnanå	o	64.0048	19.0990	Bjurholm, Bjurholms kommun	SE
+Sunnanå	o	64.0240	19.0716	Bjurholm, Bjurholms kommun	SE
+Sunnanå	o	64.7444	20.9151	Skellefteå kommun	SE
+Sunnanå	o	64.7773	18.9645	Lycksele kommun	SE
+Sunnanå	o	64.8760	20.1151	Norsjö kommun	SE
+Sunnanå	o	65.5094	18.2787	Malå kommun	SE
+Sunnanå fäbodar	o	61.2198	16.8911	Söderala, Söderhamns kommun	SE
+Sunnanå hamn	o	58.7081	12.5092	Holm, Melleruds kommun	SE
+Sunnanåker	o	61.3361	16.0550	Alfta, Ovanåkers kommun	SE
+Sunnanåker	o	61.3469	16.6942	Rengsjö, Bollnäs kommun	SE
+Sunnanåker	o	61.4034	16.8132	Trönö, Söderhamns kommun	SE
+Sunnanåker	o	63.0065	17.7011	Ytterlännäs, Kramfors kommun	SE
+Sunnanåker	o	63.6375	19.6375	Nordmaling, Nordmalings kommun	SE
+Sunnanåkern	o	61.0615	15.1789	Boda, Rättviks kommun	SE
+Sunnanåkra	o	56.9906	14.6608	Ör, Växjö kommun	SE
+Sunnanån	o	61.7864	15.9081	Färila, Ljusdals kommun	SE
+Sunnanås	o	59.3641	11.9930	Blomskog, Årjängs kommun	SE
+Sunnanås	o	60.5451	17.0676	Valbo, Gävle kommun	SE
+Sunnanås	o	61.8081	16.0574	Ljusdal, Ljusdals kommun	SE
+Sunnanåsbo	o	60.9135	16.6357	Ockelbo kommun	SE
+Sunnanö	o	59.2750	17.5371	Ytterenhörna, Södertälje kommun	SE
+Sunnanö	o	60.4752	15.5931	Torsång, Borlänge kommun	SE
+Sunnanö	o	61.2911	17.0197	Söderala, Söderhamns kommun	SE
+Sunnarby	o	59.6591	18.1782	Frösunda, Vallentuna kommun	SE
+Sunnarehage	o	58.4099	12.1359	Frändefors, Vänersborgs kommun	SE
+Sunnarp	o	55.9816	13.5730	Tjörnarp, Höörs kommun	SE
+Sunnaryd	o	56.6797	13.5166	Torpa, Ljungby kommun	SE
+Sunnaryd	o	57.0190	13.6717	Ås, Gislaveds kommun	SE
+Sunnaryd	o	57.0358	13.7169	Ås, Gislaveds kommun	SE
+Sunnasjön	o	59.8637	12.7941	Gräsmark, Sunne kommun	SE
+Sunnbo	o	59.5429	15.3271	Lindesberg, Lindesbergs kommun	SE
+Sunne	o	62.5443	17.6334	Hässjö, Timrå kommun	SE
+Sunne	o	62.6422	17.7262	Stigsjö, Härnösands kommun	SE
+Sunne	o	63.0554	17.0291	Graninge, Sollefteå kommun	SE
+Sunne	o	63.1244	14.4315	Sunne, Östersunds kommun	SE
+Sunne stugby	o	59.8192	12.9934	Sunne kommun	SE
+Sunneberg	o	59.3202	14.0162	Ölme, Kristinehamns kommun	SE
+Sunneberg	o	59.3204	14.1298	Kristinehamn, Kristinehamns kommun	SE
+Sunnebo	o	56.2139	15.0995	Bräkne-Hoby, Ronneby kommun	SE
+Sunnebo	o	58.2376	16.0815	Björsäter, Åtvidabergs kommun	SE
+Sunnebo	o	58.4133	15.1350	Vallerstad, Mjölby kommun	SE
+Sunnebo	o	62.8747	18.0871	Nora, Kramfors kommun	SE
+Sunnebol	o	59.0723	14.2767	Rudskoga, Kristinehamns kommun	SE
+Sunneborg	o	58.2429	16.0801	Björsäter, Åtvidabergs kommun	SE
+Sunnebråten	o	57.8143	12.8043	Bredared, Borås kommun	SE
+Sunneby	o	58.1800	14.6618	Ödeshög, Ödeshögs kommun	SE
+Sunnedal	o	56.3948	15.9755	Torsås kommun	SE
+Sunnegata	o	58.6597	13.1393	Otterstad, Lidköpings kommun	SE
+Sunnegården	o	58.4070	15.2966	Västerlösa, Linköpings kommun	SE
+Sunnerbo	o	57.3130	13.7494	Gnosjö kommun	SE
+Sunnerbo	o	58.7476	16.7973	Lunda, Nyköpings kommun	SE
+Sunnerborg	o	56.6879	13.8610	Hamneda, Ljungby kommun	SE
+Sunnerby	o	57.3349	14.4696	Vrigstad, Sävsjö kommun	SE
+Sunnerby	o	58.6333	13.1667	Lidköpings kommun	SE
+Sunnerby	o	59.0203	17.8333	Sorunda, Nynäshamns kommun	SE
+Sunnerfors	o	56.8299	14.1796	Ryssby, Ljungby kommun	SE
+Sunnergård	o	56.6050	13.2576	Veinge, Laholms kommun	SE
+Sunnerkullen	o	58.5511	13.9713	Flistad, Skövde kommun	SE
+Sunnerkällan	o	58.6103	13.9662	Sveneby, Töreboda kommun	SE
+Sunnersberg	o	58.5667	13.1167	Lidköpings kommun	SE
+Sunnersbol	o	59.9810	17.9089	Rasbo, Uppsala kommun	SE
+Sunnerskog	o	57.4008	15.2278	Alseda, Vetlanda kommun	SE
+Sunnersrud	o	59.1248	12.5767	Svanskog, Säffle kommun	SE
+Sunnersta	o	59.5575	18.2087	Össeby-Garn, Vallentuna kommun	SE
+Sunnersta	o	59.7963	17.6474	Uppsala kommun	SE
+Sunnersta	o	60.0692	17.0090	Huddunge, Heby kommun	SE
+Sunnersta	o	63.1582	17.7390	Boteå, Sollefteå kommun	SE
+Sunnersta	o	63.7260	17.4675	Anundsjö, Örnsköldsviks kommun	SE
+Sunnerstabodarna	o	63.2066	17.7520	Boteå, Sollefteå kommun	SE
+Sunnerstagården	o	58.6551	13.1335	Otterstad, Lidköpings kommun	SE
+Sunnerstaholm	o	61.3222	16.4181	Bollnäs kommun	SE
+Sunnertorpa	o	56.6971	13.6035	Torpa, Ljungby kommun	SE
+Sunnerud	o	59.2993	12.0008	Blomskog, Årjängs kommun	SE
+Sunnervalla	o	58.5777	13.1358	Sunnersberg, Lidköpings kommun	SE
+Sunnervrå	o	56.7324	13.4242	Vrå, Ljungby kommun	SE
+Sunneryd	o	58.1710	14.5833	Ödeshög, Ödeshögs kommun	SE
+Sunneräng	o	59.3442	18.4357	Gustavsberg, Värmdö kommun	SE
+Sunneränga	o	57.7947	14.8842	Flisby, Nässjö kommun	SE
+Sunnerängen	o	57.3591	12.2402	Gällinge, Kungsbacka kommun	SE
+Sunnerå	o	56.7190	13.9255	Södra Ljunga, Ljungby kommun	SE
+Sunnerå	o	56.8245	14.1827	Ryssby, Ljungby kommun	SE
+Sunnerå	o	62.9245	15.4987	Nyhem, Bräcke kommun	SE
+Sunneråbodarna	o	62.9141	15.5426	Nyhem, Bräcke kommun	SE
+Sunnerås	o	57.0823	13.6894	Ås, Gislaveds kommun	SE
+Sunnerö	o	56.7418	14.7184	Kalvsvik, Växjö kommun	SE
+Sunnerö	o	56.9837	13.7914	Tannåker, Ljungby kommun	SE
+Sunnesjö	o	58.1785	14.6664	Ödeshög, Ödeshögs kommun	SE
+Sunnestbybodarna	o	62.8785	15.0638	Revsund, Bräcke kommun	SE
+Sunnestbyn	o	62.8817	15.1123	Revsund, Bräcke kommun	SE
+Sunnet	o	61.5302	13.9689	Älvdalen, Älvdalens kommun	SE
+Sunnevik	o	57.3238	16.2333	Döderhult, Oskarshamns kommun	SE
+Sunngården	o	58.0362	13.3811	Jäla, Falköpings kommun	SE
+Sunnkyrke	o	57.2798	18.6183	Lau, Gotland kommun	SE
+Sunnorp	o	58.5736	15.6282	Stjärnorp, Linköpings kommun	SE
+Sunnvära	o	57.2499	12.2194	Värö, Varbergs kommun	SE
+Sunnäs	o	59.3444	14.0306	Ölme, Kristinehamns kommun	SE
+Sunnäs	o	61.1145	17.1284	Skog, Söderhamns kommun	SE
+Sunnäsbruk	o	61.1070	17.0782	Skog, Söderhamns kommun	SE
+Sunnån	o	57.4465	12.4764	Fotskäl, Marks kommun	SE
+Sunnån	o	61.8076	17.2543	Rogsta, Hudiksvalls kommun	SE
+Sunnås	o	62.6438	16.9485	Indal, Sundsvalls kommun	SE
+Sunnåsfäbodarna	o	62.6206	16.9115	Indal, Sundsvalls kommun	SE
+Sunnåsfäbodarna	o	62.6229	16.8456	Liden, Sundsvalls kommun	SE
+Västra Sunna	o	58.0228	11.5305	Klövedal, Tjörns kommun	SE
+Västra Sunnäs	o	59.3352	14.0143	Ölme, Kristinehamns kommun	SE
+Östra Sunna	o	58.0201	11.5356	Klövedal, Tjörns kommun	SE
+Östra Sunnäs	o	59.3319	14.0232	Ölme, Kristinehamns kommun	SE
+Sonnäs	o	61.4838	21.9015	Pori, Satakunta	FI		Sunniemi
+Sunnan	o	64.0787	11.6286	Steinkjer, Trøndelag fylke	NO		Sundan
+Sunnanberg	o	60.2878	22.8106	Turku, Egentliga Finland	FI		Etelämäki
+Sunnanberg	o	60.3016	22.1615	Åboland-Turunmaa, Egentliga Finland	FI
+Sunnantill	o	62.2246	21.6341	Sydösterbotten, Österbotten	FI
+Sunnanvik	o	60.1122	24.2415	Helsinki sub-region, Nyland	FI
+Sunnanå	o	60.1019	22.5339	Åboland-Turunmaa, Egentliga Finland	FI
+Sunnarvik	o	61.5667	5.4667	Kinn, Vestland fylke	NO
+Sunnbotn	o	61.2333	5.2500	Hyllestad, Vestland fylke	NO
+Sunndal	o	61.9333	5.6500	Stad, Vestland fylke	NO
+Sunniemenkorpi	o	61.4799	21.9284	Satakunta	FI
+Sunna kanal	v	56.1884	15.6263	Karlskrona kommun	SE
+Sunnaholme tång	v	58.0059	11.5301	Klövedal, Tjörns kommun	SE
+Sunnansjösviken	v	62.1471	15.4876	Ramsjö, Ljusdals kommun	SE
+Sunnansjöviken	v	60.6224	14.8426	Leksand, Leksands kommun	SE
+Sunnansundsviken	v	59.1705	18.6378	Nämdö, Värmdö kommun	SE
+Sunnantill	v	58.3918	16.8540	Sankt Anna, Söderköpings kommun	SE
+Sunnanträskviken	v	64.0343	20.5702	Sävar, Umeå kommun	SE
+Sunnantäppsflagen	v	58.2676	16.8349	Gryt, Valdemarsviks kommun	SE
+Sunnanvassen	v	59.1531	18.7089	Nämdö, Värmdö kommun	SE
+Sunnanviken	v	65.5291	21.6410	Nederluleå, Luleå kommun	SE
+Sunnerstträsket	v	66.2409	21.8982	Råneå, Bodens kommun	SE
+Sunni	v	67.6559	21.1324	Kiruna kommun	SE
+Sunninge sund	v	58.3256	11.8450	Herrestad, Uddevalla kommun	SE
+Sunnäsfjärden	v	61.1078	17.1765	Skog, Söderhamns kommun	SE

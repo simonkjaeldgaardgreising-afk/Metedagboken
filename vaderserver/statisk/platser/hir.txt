@@ -1,0 +1,670 @@
+Hiroshima	T	34.4000	132.4500	Hiroshima prefektur	JP	1200754
+Hirakata	T	34.8135	135.6491	Osaka prefektur	JP	406331
+Hiratsuka	T	35.3278	139.3373	Kanagawa prefektur	JP	258422
+Hirosaki	T	40.5931	140.4725	Aomori prefektur	JP	168739
+Hirnytskyi	T	48.0211	37.9691	Donetsk oblast	UA	107216
+Hiriyūr	T	13.9445	76.6172	Karnataka	IN	56416
+Hiré	T	6.1888	-5.2946	Goh-Djiboua	CI	41430
+Hirai	T	35.7077	139.8425	Tokyo prefektur	JP	40373
+Hirara	T	24.8038	125.3022	Okinawa prefektur	JP	34354
+Hirado	T	33.3685	129.5525	Nagasaki prefektur	JP	31192
+Hirakawa	T	40.5873	140.5711	Aomori prefektur	JP	30938
+Hīrākud	T	21.5250	83.8727	Odisha	IN	30207
+Hiratachō	T	35.4333	132.8167	Shimane prefektur	JP	28154
+Hiragi	T	34.2706	134.1307	Kagawa prefektur	JP	26878
+Hīrna	T	9.2167	41.1000	Oromia	ET	24200
+Hirokawa	T	33.2429	130.5521	Fukuoka prefektur	JP	19969
+Hirekerūr	T	14.4551	75.3952	Karnataka	IN	19191
+Hirobaba	T	36.4231	138.9697	Gunma prefektur	JP	14216
+Hirao	T	33.9383	132.0717	Yamaguchi prefektur	JP	11914
+Hirschaid	T	49.8179	10.9892	Bayern	DE	11508
+Hirao	T	36.7465	138.4186	Nagano prefektur	JP	11352
+Hirson	T	49.9226	4.0826	Hauts-de-France	FR	11133
+Hiranai	T	40.9203	140.9556	Aomori prefektur	JP	10800
+Hirnyk	T	48.0573	37.3716	Donetsk oblast	UA	10357
+Hirānagar	T	32.4549	75.2719	Jammu and Kashmir	IN	9446
+Hirschberg an der Bergstraße	T	49.5071	8.6569	Baden-Württemberg	DE	9294
+Hirske	T	48.7405	38.4960	Luhansk oblast	UA	9274
+Hirdepur	T	23.8272	79.4235	Madhya Pradesh	IN	8100
+Hirwaun	T	51.7392	-3.5103	Wales	GB	7247
+Hiroo	T	42.2823	143.2977	Hokkaido	JP	7182
+Hiramandalam	T	18.6709	83.9505	Andhra Pradesh	IN	6603
+Hirāpur	T	21.8419	80.2400	Madhya Pradesh	IN	6315
+Hirschau	T	49.5440	11.9462	Bayern	DE	6258
+Hīrāpur Hamesha	T	21.5555	79.7858	Maharashtra	IN	6069
+Hirtshals	T	57.5881	9.9592	Nordjylland	DK	5265
+Hirmi	T	21.5386	81.9403	Chhattisgarh	IN	5139
+Hiromi	T	32.8333	132.7167	Kochi prefektur	JP	4434
+Hirschfelde	T	50.9444	14.8851	Sachsen	DE	3994
+Hiram	T	33.8757	-84.7622	Georgia	US	3792
+Hirschhorn	T	49.4457	8.8959	Hessen	DE	3691
+Hirka Polonka	T	50.6833	25.2667	Volyn oblast	UA	3044
+Hirzenhain	T	50.3910	9.1340	Hessen	DE	3026
+Hirrlingen	T	48.4124	8.8874	Baden-Württemberg	DE	2963
+Hirnyk	T	50.3315	24.1954	Lviv oblast	UA	2820
+Hirtenberg	T	47.9310	16.1791	Niederösterreich	AT	2571
+Hirsingue	T	47.5877	7.2530	Grand Est	FR	2156
+Hirschberg	T	50.4054	11.8183	Thuringia	DE	2105
+Hirvensalmi	T	61.6333	26.8000	Södra Savolax	FI	2046
+Hiram	T	43.8787	-70.8034	Maine	US	1479
+Hirschfeld	T	51.3833	13.6167	Brandenburg	DE	1436
+Hirne	T	48.0601	38.1987	Donetsk oblast	UA	1409
+Hirschegg	T	47.3481	10.1714	Vorarlberg	AT	1389
+Hirsivka	T	46.6404	35.3946	Zaporizjzja oblast	UA	1313
+Hirschbach	T	49.5500	11.5333	Bayern	DE	1299
+Hirnytske	T	48.0060	38.8314	Donetsk oblast	UA	1290
+Hirel	T	48.6058	-1.8018	Bretagne	FR	1288
+Hirschfeld	T	50.6245	12.4572	Sachsen	DE	1287
+Hiram	T	41.3126	-81.1437	Ohio	US	1263
+Hirtzbach	T	47.5984	7.2222	Grand Est	FR	1239
+Hırkatolu	T	38.4062	33.9308	Aksaray	TR	1231
+Hirm	T	47.7865	16.4546	Burgenland	AT	1127
+Hirtzfelden	T	47.9113	7.4461	Grand Est	FR	1030
+Hirnyk	T	48.0702	39.1937	Luhansk oblast	UA	907
+Hirschhorn	T	49.5197	7.6788	Rheinland-Pfalz	DE	799
+Hirky	T	51.8939	25.2825	Volyn oblast	UA	778
+Hirnsdorf	T	47.1917	15.8287	Steiermark	AT	649
+Hirișești	T	45.1759	23.6443	Gorj	RO	607
+Hirschegg	T	47.0211	14.9557	Steiermark	AT	596
+Hirnreit	T	47.4333	12.7833	Salzburg	AT	573
+Hirsk	T	52.0241	31.8542	Tjernihiv oblast	UA	554
+Hirschbach	T	48.7433	15.1252	Niederösterreich	AT	520
+Hirschberg	T	50.3788	7.9249	Rheinland-Pfalz	DE	402
+Hirten	T	50.3333	7.1000	Rheinland-Pfalz	DE	312
+Hirz-Maulsbach	T	50.6833	7.4833	Rheinland-Pfalz	DE	302
+Hirschfeld	T	50.9416	12.1879	Thuringia	DE	135
+Hirschthal	T	49.0333	7.7500	Rheinland-Pfalz	DE	114
+Hīrān	T	36.2763	44.4943	Erbil	IQ
+Hiranstjärnen	s	60.2336	12.6797	Lekvattnet, Torsby kommun	SE
+Hirlamp	s	60.0931	12.6029	Lekvattnet, Torsby kommun	SE
+Hirsijärvi	s	67.3179	20.7357	Gällivare kommun	SE
+Hirsijärvi	s	67.3452	20.9673	Gällivare kommun	SE
+Hirsimaanoja	a	66.4864	23.6889	Övertorneå kommun	SE
+Hirsivuopio	a	67.6109	22.0228	Kiruna kommun	SE
+Hirttajärvi	s	66.4924	23.2213	Övertorneå kommun	SE
+Hirttatjärnen	s	66.4928	23.2210	Övertorneå kommun	SE
+Hirvasjoki	a	67.2895	20.7334	Gällivare kommun	SE
+Hirvasjoki	a	68.4006	22.5353	Karesuando, Kiruna kommun	SE
+Hirvasjärvi	s	66.8817	20.9138	Gällivare kommun	SE
+Hirvasjärvi	s	67.2730	20.7708	Gällivare kommun	SE
+Hirvasjärvi	s	67.4833	21.2374	Kiruna kommun	SE
+Hirvasjärvi	s	67.7236	22.4226	Kiruna kommun	SE
+Hirvasjärvi	s	68.3890	22.5050	Karesuando, Kiruna kommun	SE
+Hirvaskoski	a	66.7656	23.8812	Hietaniemi, Övertorneå kommun	SE
+Hirvaskoski	s	66.7661	23.8527	Hietaniemi, Övertorneå kommun	SE
+Hirvassaivojärvi	s	67.7159	22.4212	Kiruna kommun	SE
+Hirvijoki	a	66.4240	23.1664	Övertorneå kommun	SE
+Hirvijärvi	s	65.9508	23.7237	Nedertorneå, Haparanda kommun	SE
+Hirvijärvi	s	66.4546	23.2047	Övertorneå kommun	SE
+Hirvijärvi	s	67.4470	20.9911	Gällivare kommun	SE
+Hirvilamm	s	61.4332	15.0421	Orsa kommun	SE
+Hirvioja	a	65.9498	23.7578	Nedertorneå, Haparanda kommun	SE
+Hiråstjärnen	s	58.8130	11.6373	Naverstad, Tanums kommun	SE
+Nedre Hiren	s	59.1315	16.4008	Floda, Katrineholms kommun	SE
+Övre Hiren	s	59.1552	16.3931	Floda, Katrineholms kommun	SE
+(( Hirsch-Bach ))	a	50.7333	13.6333		CZ
+Hirisjøen	s	61.6764	10.3284	Ringebu, Innlandet fylke	NO
+Hirka	a	47.3956	38.1905	Donetsk oblast	UA
+Hirlampi	s	61.1458	27.1049	Kouvola, Kymmenedalen	FI
+Hirlampi	s	61.5739	28.7873	Savonlinna, Södra Savolax	FI
+Hirmujoki	a	61.8801	28.2014	Savonlinna, Södra Savolax	FI
+Hirmunoja	a	60.5023	24.7964	Helsinki sub-region, Nyland	FI
+Hirmuse Jõgi	a	59.3286	27.0044	Ida-Viru län	EE
+Hirnakkalammit	s	66.5829	28.3868	Itä-Lappi, Lappland	FI
+Hirsaarenlampi	s	61.2652	29.1041	Imatra, Södra Karelen	FI
+Hirsajávri	s	69.7386	29.0490	Sør-Varanger, Finnmark fylke	NO
+Hirsch Bach	a	49.8833	7.2667	Rheinland-Pfalz	DE
+Hirsch Bach	a	49.8910	7.2881	Rheinland-Pfalz	DE
+Hirschauerbach	a	47.8500	12.5333	Bayern	DE
+Hirschbach	a	47.6667	11.5667	Bayern	DE
+Hirschbach	a	49.0130	13.3615	Bayern	DE
+Hirschbach	a	49.5971	7.2757	Rheinland-Pfalz	DE
+Hirschbach	a	50.2333	9.2833	Hessen	DE
+Hirschbach	a	51.1975	11.2575	Thuringia	DE
+Hirschbergtobel	a	47.5175	9.8086	Vorarlberg	AT
+Hirschbrunnengraben	a	49.5000	11.2167	Bayern	DE
+Hirscheckgraben	a	47.6167	14.1167	Steiermark	AT
+Hirschgraben	a	47.9500	11.1500	Bayern	DE
+Hirschhagener Teiche	s	51.2255	9.7196	Hessen	DE
+Hirschkanal	a	49.1333	8.4500	Baden-Württemberg	DE
+Hirschkasten	s	52.4500	11.5833	Sachsen-Anhalt	DE
+Hirschlandbach	a	48.6000	9.0833	Baden-Württemberg	DE
+Hirschler Teich	s	51.8000	10.3833	Niedersachsen	DE
+Hirschländerrinne	a	48.0475	17.0103		AT
+Hirschsee	s	47.0775	9.6678	Vorarlberg	AT
+Hirsdalsmyrtjenn	s	58.7855	9.1188	Risør, Agder fylke	NO
+Hirse-Teich	s	51.5932	10.5982	Niedersachsen	DE
+Hirsijoki	a	62.3199	24.9802	Keuruu, Mellersta Finland	FI
+Hirsijärvi	s	60.3359	23.4137	Egentliga Finland	FI
+Hirsijärvi	s	60.7179	24.2437	Egentliga Tavastland	FI
+Hirsijärvi	s	64.4131	29.5689	Kehys-Kainuu, Kajanaland	FI
+Hirsijärvi	s	69.1909	26.9713	Pohjois-Lappi, Lappland	FI
+Hirsikankaan Rasku	s	63.1629	30.6368	Pielisen Karjala, Norra Karelen	FI
+Hirsikankaanlampi	s	61.2736	26.0764	Lahti, Päijänne-Tavastland	FI
+Hirsikankaanlampi	s	61.7092	25.8176	Lahti, Päijänne-Tavastland	FI
+Hirsikankaanpuro	a	64.4771	28.4742	Kajaani, Kajanaland	FI
+Hirsilahdenoja	a	61.2240	22.6307	Satakunta	FI
+Hirsilammi	s	62.0768	23.4521	Tampere, Birkaland	FI
+Hirsilammit	s	61.7323	27.1741	Mikkeli, Södra Savolax	FI
+Hirsilammit	s	65.8787	29.3624	Koillismaa, Norra Österbotten	FI
+Hirsilampi	s	60.7736	28.0143	Lappeenranta, Södra Karelen	FI
+Hirsilampi	s	61.5045	29.1598	Imatra, Södra Karelen	FI
+Hirsilampi	s	61.8286	27.0162	Mikkeli, Södra Savolax	FI
+Hirsilampi	s	62.3141	25.2230	Jyväskylä, Mellersta Finland	FI
+Hirsilampi	s	62.4888	30.8306	Joensuu, Norra Karelen	FI
+Hirsilampi	s	62.8092	24.1241	Järviseutu, Södra Österbotten	FI
+Hirsilampi	s	63.2046	30.7434	Pielisen Karjala, Norra Karelen	FI
+Hirsilampi	s	63.5566	29.6398	Pielisen Karjala, Norra Karelen	FI
+Hirsilampi	s	65.5178	29.4827	Koillismaa, Norra Österbotten	FI
+Hirsilampi	s	65.5733	28.2009	Koillismaa, Norra Österbotten	FI
+Hirsilampi	s	66.0563	28.7432	Koillismaa, Norra Österbotten	FI
+Hirsilampi	s	66.1460	29.1573	Koillismaa, Norra Österbotten	FI
+Hirsilampi	s	66.5259	28.4982	Itä-Lappi, Lappland	FI
+Hirsilampi	s	66.9836	25.1008	Rovaniemi, Lappland	FI
+Hirsilantto	s	68.1017	23.4483	Tunturi-Lappi, Lappland	FI
+Hirsimetsänjärvi	s	61.3390	25.2009	Lahti, Päijänne-Tavastland	FI
+Hirsioja	a	61.6812	27.0534	Mikkeli, Södra Savolax	FI
+Hirsioja	a	62.3642	22.2577	Suupohja, Södra Österbotten	FI
+Hirsioja	a	64.6441	26.2146	Oulu, Norra Österbotten	FI
+Hirsioja	a	66.9676	25.0428	Lappland	FI
+Hirsipuro	a	62.6569	23.8321	Kuusiokunnat, Södra Österbotten	FI
+Hirsipuro	a	63.0016	25.3702	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirsipuro	a	63.5513	29.6600	Pielisen Karjala, Norra Karelen	FI
+Hirsipuro	a	63.6835	26.8035	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirsipuro	a	63.8717	26.9039	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirsipuro	a	63.9832	27.3433	Kajaani, Kajanaland	FI
+Hirsipuunluoma	a	62.0681	21.7583	Suupohja, Södra Österbotten	FI
+Hirsiselkä	s	64.5088	28.0276	Kajaani, Kajanaland	FI
+Hirsivalkamanjoki	a	61.8033	29.6248	Savonlinna, Södra Savolax	FI
+Hirsjärvi	s	60.6030	23.6021	Egentliga Finland	FI
+Hirsjärvi	s	60.9497	23.8615	Forssa, Egentliga Tavastland	FI
+Hirsjøen,l	s	61.7060	10.6366	Ringebu, Innlandet fylke	NO
+Hirskyi Tikych	a	48.7810	30.8823	Tjerkasy oblast	UA
+Hirslampi	s	61.4781	27.3630	Mikkeli, Södra Savolax	FI
+Hirslampi	s	61.4800	27.5292	Mikkeli, Södra Savolax	FI
+Hirsoja	a	61.2527	24.6466	Hämeenlinna, Egentliga Tavastland	FI
+Hirssilänoja	a	61.3762	25.7981	Lahti, Päijänne-Tavastland	FI
+Hirssjääu´r	s	69.6124	29.0467	Pohjois-Lappi, Lappland	FI
+Hirten-Graben	a	52.3651	13.1364	Brandenburg	DE
+Hirtenbach	a	49.7043	11.1004	Upper Franconia, Bayern	DE
+Hirtzenbach	a	46.8500	15.5833	Steiermark	AT
+Hirvashaudanoja	a	67.8979	29.2579	Itä-Lappi, Lappland	FI
+Hirvasjoki	a	62.5296	25.7130	Äänekoski, Mellersta Finland	FI
+Hirvasjoki	a	65.3443	27.2066	Oulunkaari, Norra Österbotten	FI
+Hirvasjoki	a	66.7573	26.3590	Rovaniemi, Lappland	FI
+Hirvasjoki	a	67.0454	25.9592	Rovaniemi, Lappland	FI
+Hirvasjoki	a	68.3748	23.1400	Tunturi-Lappi, Lappland	FI
+Hirvasjoki	a	68.5356	27.9315	Lappland	FI
+Hirvasjärvet	s	66.7500	26.5833	Lappland	FI
+Hirvasjärvet	s	67.6748	25.5175	Lappland	FI
+Hirvasjärvi	s	61.4286	28.3828	Imatra, Södra Karelen	FI
+Hirvasjärvi	s	61.8355	29.0069	Savonlinna, Södra Savolax	FI
+Hirvasjärvi	s	64.9716	29.4064	Kehys-Kainuu, Kajanaland	FI
+Hirvasjärvi	s	65.3634	27.3317	Oulunkaari, Norra Österbotten	FI
+Hirvasjärvi	s	65.5255	25.8454	Oulu, Norra Österbotten	FI
+Hirvasjärvi	s	65.9671	29.7815	Norra Österbotten	FI
+Hirvasjärvi	s	66.5483	28.5569	Lappland	FI
+Hirvasjärvi	s	66.5969	27.7128	Lappland	FI
+Hirvasjärvi	s	67.0430	26.0628	Lappland	FI
+Hirvasjärvi	s	67.0852	24.5800	Lappland	FI
+Hirvasjärvi	s	67.2023	28.6016	Lappland	FI
+Hirvasjärvi	s	67.7814	24.4640	Lappland	FI
+Hirvasjärvi	s	68.3868	23.0664	Lappland	FI
+Hirvasjärvi	s	68.5139	27.5185	Pohjois-Lappi, Lappland	FI
+Hirvasjärvi	s	68.5272	27.9448	Lappland	FI
+Hirvasjärvi	s	68.5839	24.1329	Tunturi-Lappi, Lappland	FI
+Hirvasjärvi	s	69.4806	29.1640	Pohjois-Lappi, Lappland	FI
+Hirvaskallionoja	a	65.6549	28.1607	Koillismaa, Norra Österbotten	FI
+Hirvaslammit	s	65.4489	29.6600	Kehys-Kainuu, Kajanaland	FI
+Hirvaslammit	s	67.0450	28.8528	Itä-Lappi, Lappland	FI
+Hirvaslammit	s	67.3969	26.8495	Pohjois-Lappi, Lappland	FI
+Hirvaslampi	s	60.7697	27.8474	Lappeenranta, Södra Karelen	FI
+Hirvaslampi	s	62.0607	29.1193	Savonlinna, Södra Savolax	FI
+Hirvaslampi	s	62.7539	25.5803	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvaslampi	s	65.3570	27.3242	Oulunkaari, Norra Österbotten	FI
+Hirvaslampi	s	65.7613	27.2760	Oulunkaari, Norra Österbotten	FI
+Hirvaslampi	s	65.8630	29.2178	Koillismaa, Norra Österbotten	FI
+Hirvaslampi	s	65.9520	29.4294	Koillismaa, Norra Österbotten	FI
+Hirvaslampi	s	65.9567	29.9142	Koillismaa, Norra Österbotten	FI
+Hirvaslampi	s	66.2393	28.7350	Itä-Lappi, Lappland	FI
+Hirvaslampi	s	66.3332	25.6548	Lappland	FI
+Hirvaslampi	s	66.4365	28.2527	Itä-Lappi, Lappland	FI
+Hirvaslampi	s	66.7408	26.4098	Rovaniemi, Lappland	FI
+Hirvaslampi	s	66.8045	25.3502	Rovaniemi, Lappland	FI
+Hirvaslampi	s	67.0337	27.9088	Itä-Lappi, Lappland	FI
+Hirvaslompolo	s	68.0672	23.7598	Lappland	FI
+Hirvaslompolonoja	a	67.0584	24.6033	Tunturi-Lappi, Lappland	FI
+Hirvasmukka	a	67.3218	26.0688	Pohjois-Lappi, Lappland	FI
+Hirvasmukka	a	67.4275	27.8180	Itä-Lappi, Lappland	FI
+Hirvasmukka	a	67.8247	24.9124	Tunturi-Lappi, Lappland	FI
+Hirvasniva	a	67.0508	28.7291	Itä-Lappi, Lappland	FI
+Hirvasniva	a	67.5098	23.8044	Tunturi-Lappi, Lappland	FI
+Hirvasoja	a	60.6289	22.9857	Egentliga Finland	FI
+Hirvasoja	a	61.4183	28.3936	Imatra, Södra Karelen	FI
+Hirvasoja	a	64.8377	25.2412	Oulu, Norra Österbotten	FI
+Hirvasoja	a	65.4945	25.9382	Oulu, Norra Österbotten	FI
+Hirvasoja	a	65.7697	27.2134	Oulunkaari, Norra Österbotten	FI
+Hirvasoja	a	66.3461	25.6639	Rovaniemi, Lappland	FI
+Hirvasoja	a	66.4258	25.4393	Rovaniemi, Lappland	FI
+Hirvasoja	a	66.5858	27.7304	Itä-Lappi, Lappland	FI
+Hirvasoja	a	66.6833	28.9667	Lappland	FI
+Hirvasoja	a	66.7012	26.6797	Rovaniemi, Lappland	FI
+Hirvasoja	a	66.8507	24.8612	Torniolaakso, Lappland	FI
+Hirvasoja	a	67.0359	26.0584	Rovaniemi, Lappland	FI
+Hirvasoja	a	67.0864	24.5243	Tunturi-Lappi, Lappland	FI
+Hirvasoja	a	67.1835	28.5624	Itä-Lappi, Lappland	FI
+Hirvasoja	a	67.2361	27.6327	Itä-Lappi, Lappland	FI
+Hirvasoja	a	67.4087	26.8653	Pohjois-Lappi, Lappland	FI
+Hirvasoja	a	67.4818	26.8846	Pohjois-Lappi, Lappland	FI
+Hirvasoja	a	68.1080	25.3892	Tunturi-Lappi, Lappland	FI
+Hirvasoja	a	68.1669	23.1959	Tunturi-Lappi, Lappland	FI
+Hirvasoja	a	68.2701	28.5194	Pohjois-Lappi, Lappland	FI
+Hirvasoja	a	68.4496	28.3752	Pohjois-Lappi, Lappland	FI
+Hirvaspuro	a	65.1180	28.7011	Kehys-Kainuu, Kajanaland	FI
+Hirvaspuro	a	65.4594	29.6743	Kehys-Kainuu, Kajanaland	FI
+Hirvaspuro	a	65.8552	29.2472	Koillismaa, Norra Österbotten	FI
+Hirvaspuro	a	65.9563	29.9454	Koillismaa, Norra Österbotten	FI
+Hirvaspuro	a	65.9643	29.8042	Koillismaa, Norra Österbotten	FI
+Hirvaspuro	a	66.2468	28.7385	Itä-Lappi, Lappland	FI
+Hirvassavvon	a	68.8617	22.1815	Tunturi-Lappi, Lappland	FI
+Hirvassuvanto	a	65.4703	25.9770	Oulu, Norra Österbotten	FI
+Hirvassuvanto	a	66.4277	25.4522	Rovaniemi, Lappland	FI
+Hirvassuvanto	a	68.8323	22.1975	Tunturi-Lappi, Lappland	FI
+Hirvasvuopio	s	68.5905	24.1101	Tunturi-Lappi, Lappland	FI
+Hirvasvuopio	s	68.8723	22.1919	Tunturi-Lappi, Lappland	FI
+Hirvenjoki	a	60.6587	26.7666	Kotka-Hamina, Kymmenedalen	FI
+Hirvenkaatolampi	s	66.6756	26.8888	Itä-Lappi, Lappland	FI
+Hirvenlampi	s	65.1842	28.0814	Kehys-Kainuu, Kajanaland	FI
+Hirvenoja	a	60.6481	23.3824	Egentliga Finland	FI
+Hirvenoja	a	60.7300	27.0108	Kouvola, Kymmenedalen	FI
+Hirvenoja	a	60.8000	23.4600	Forssa, Egentliga Tavastland	FI
+Hirvenoja	a	61.4290	23.9730	Tampere, Birkaland	FI
+Hirvenpäänjoki	a	61.1317	26.9003	Kouvola, Kymmenedalen	FI
+Hirvensilmä	s	61.8503	25.4392	Jämsä, Mellersta Finland	FI
+Hirvensorkka	s	60.2987	23.6325	Egentliga Finland	FI
+Hirveälampi	s	64.7760	27.3883	Kehys-Kainuu, Kajanaland	FI
+Hirveänauttonoja	a	68.0036	24.6236	Tunturi-Lappi, Lappland	FI
+Hirviaro	s	63.8672	29.1422	Kajaani, Kajanaland	FI
+Hirviensotkemalampi	s	61.1518	27.0771	Kouvola, Kymmenedalen	FI
+Hirvihaara	a	68.6996	25.4630	Pohjois-Lappi, Lappland	FI
+Hirvihaaranjoki	a	60.6233	25.2422	Nyland	FI
+Hirvijoki	a	60.4511	23.9896	Helsinki sub-region, Nyland	FI
+Hirvijoki	a	60.5352	21.9590	Egentliga Finland	FI
+Hirvijoki	a	60.6456	22.1992	Egentliga Finland	FI
+Hirvijoki	a	61.9791	30.2039	Keski-Karjala, Norra Karelen	FI
+Hirvijoki	a	62.1271	23.1918	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvijoki	a	62.2189	30.2167	Keski-Karjala, Norra Karelen	FI
+Hirvijoki	a	62.3454	26.9916	Pieksämäki, Södra Savolax	FI
+Hirvijoki	a	62.3823	25.9997	Jyväskylä, Mellersta Finland	FI
+Hirvijoki	a	62.4720	22.8219	Seinäjoki, Södra Österbotten	FI
+Hirvijoki	a	62.6626	24.3886	Kuusiokunnat, Södra Österbotten	FI
+Hirvijoki	a	63.0563	28.4207	Koillis-Savo, Landskapet Norra Savolax	FI
+Hirvijoki	a	63.0615	24.5248	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvijoki	a	63.1070	23.1575	Södra Österbotten	FI
+Hirvijoki	a	63.3457	26.7058	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvijoki	a	63.9335	29.6468	Kehys-Kainuu, Kajanaland	FI
+Hirvijärvenoja	a	61.7114	22.4442	Pohjois-Satakunta, Satakunta	FI
+Hirvijärvenoja	a	63.9783	23.4376	Kokkola, Mellersta Österbotten	FI
+Hirvijärvi	s	60.5796	26.7444	Kymmenedalen	FI
+Hirvijärvi	s	60.6661	24.6290		FI
+Hirvijärvi	s	60.7394	22.2122	Egentliga Finland	FI
+Hirvijärvi	s	60.8635	25.3868	Lahti, Päijänne-Tavastland	FI
+Hirvijärvi	s	61.0836	26.7116	Kouvola, Kymmenedalen	FI
+Hirvijärvi	s	61.2442	23.5732	Tampere, Birkaland	FI
+Hirvijärvi	s	61.3798	24.8058	Tampere, Birkaland	FI
+Hirvijärvi	s	61.4239	25.2100	Lahti, Päijänne-Tavastland	FI
+Hirvijärvi	s	61.4798	28.4593	Imatra, Södra Karelen	FI
+Hirvijärvi	s	61.6025	23.5542	Tampere, Birkaland	FI
+Hirvijärvi	s	61.6084	29.1792	Savonlinna, Södra Savolax	FI
+Hirvijärvi	s	61.6332	24.9954	Tampere, Birkaland	FI
+Hirvijärvi	s	61.6338	26.9419	Mikkeli, Södra Savolax	FI
+Hirvijärvi	s	61.6457	25.8248	Päijänne-Tavastland	FI
+Hirvijärvi	s	61.6561	23.9119	Tampere, Birkaland	FI
+Hirvijärvi	s	61.6598	24.1459	Tampere, Birkaland	FI
+Hirvijärvi	s	61.6868	22.4968	Pori, Satakunta	FI
+Hirvijärvi	s	61.6872	23.3384	Tampere, Birkaland	FI
+Hirvijärvi	s	61.7532	24.8796	Jämsä, Mellersta Finland	FI
+Hirvijärvi	s	61.7617	27.0080	Södra Savolax	FI
+Hirvijärvi	s	61.8000	26.4000		FI
+Hirvijärvi	s	61.8027	28.5080	Savonlinna, Södra Savolax	FI
+Hirvijärvi	s	61.8365	24.5506	Ylä-Pirkanmaa, Birkaland	FI
+Hirvijärvi	s	61.8477	23.3530	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvijärvi	s	61.8644	25.4065	Jämsä, Mellersta Finland	FI
+Hirvijärvi	s	61.8868	28.5205	Savonlinna, Södra Savolax	FI
+Hirvijärvi	s	61.9190	28.4820	Savonlinna, Södra Savolax	FI
+Hirvijärvi	s	61.9914	24.1899	Ylä-Pirkanmaa, Birkaland	FI
+Hirvijärvi	s	62.0523	26.0852	Jyväskylä, Mellersta Finland	FI
+Hirvijärvi	s	62.0680	25.3190	Jyväskylä, Mellersta Finland	FI
+Hirvijärvi	s	62.0870	23.2391	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvijärvi	s	62.0955	25.2412	Jämsä, Mellersta Finland	FI
+Hirvijärvi	s	62.1304	26.3209	Södra Savolax	FI
+Hirvijärvi	s	62.2471	24.1310	Ylä-Pirkanmaa, Birkaland	FI
+Hirvijärvi	s	62.3305	23.3942	Birkaland	FI
+Hirvijärvi	s	62.3567	26.9585	Södra Savolax	FI
+Hirvijärvi	s	62.4693	22.8120	Seinäjoki, Södra Österbotten	FI
+Hirvijärvi	s	62.5000	24.5167		FI
+Hirvijärvi	s	62.7136	27.8701	Kuopio, Landskapet Norra Savolax	FI
+Hirvijärvi	s	62.8025	28.3331	Kuopio, Landskapet Norra Savolax	FI
+Hirvijärvi	s	62.8152	23.1023	Seinäjoki, Södra Österbotten	FI
+Hirvijärvi	s	62.8864	26.5900	Sisä-Savo, Landskapet Norra Savolax	FI
+Hirvijärvi	s	62.9026	25.0898	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvijärvi	s	62.9503	26.9188	Landskapet Norra Savolax	FI
+Hirvijärvi	s	62.9716	23.5005	Södra Österbotten	FI
+Hirvijärvi	s	62.9826	27.2974	Landskapet Norra Savolax	FI
+Hirvijärvi	s	63.0207	24.3354	Mellersta Finland	FI
+Hirvijärvi	s	63.2575	27.6544	Landskapet Norra Savolax	FI
+Hirvijärvi	s	63.3800	26.6753	Landskapet Norra Savolax	FI
+Hirvijärvi	s	63.6453	26.5505	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvijärvi	s	63.7849	27.4259	Landskapet Norra Savolax	FI
+Hirvijärvi	s	64.1291	23.7134	Ylivieska, Norra Österbotten	FI
+Hirvijärvi	s	65.8000	29.8667	Norra Österbotten	FI
+Hirvijärämä	a	68.3770	25.9935	Pohjois-Lappi, Lappland	FI
+Hirvikaltio	a	67.6754	29.2481	Itä-Lappi, Lappland	FI
+Hirvikoskenoja	a	61.9859	22.5098	Pohjois-Satakunta, Satakunta	FI
+Hirvikoski	a	63.1458	26.0458	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvikoski	a	63.6312	29.0564	Pielisen Karjala, Norra Karelen	FI
+Hirvikummunoja	a	65.7573	28.3259	Koillismaa, Norra Österbotten	FI
+Hirvilammenoja	a	64.7536	25.3017	Oulu, Norra Österbotten	FI
+Hirvilammet	s	68.5355	22.8774	Tunturi-Lappi, Lappland	FI
+Hirvilammi	s	60.1878	23.5162	Raaseporin, Nyland	FI
+Hirvilammi	s	60.2080	23.4883	Egentliga Finland	FI
+Hirvilammi	s	60.4088	23.4038	Egentliga Finland	FI
+Hirvilammi	s	60.6238	24.2512	Riihimäki, Egentliga Tavastland	FI
+Hirvilammi	s	60.7595	23.9495	Egentliga Tavastland	FI
+Hirvilammi	s	60.8458	24.0997	Hämeenlinna, Egentliga Tavastland	FI
+Hirvilammi	s	60.8474	24.3076	Egentliga Tavastland	FI
+Hirvilammi	s	60.8854	22.0114	Egentliga Finland	FI
+Hirvilammi	s	60.9424	24.1651	Hämeenlinna, Egentliga Tavastland	FI
+Hirvilammi	s	60.9662	24.0577	Hämeenlinna, Egentliga Tavastland	FI
+Hirvilammi	s	60.9985	25.9214	Lahti, Päijänne-Tavastland	FI
+Hirvilammi	s	61.2251	25.0360	Hämeenlinna, Egentliga Tavastland	FI
+Hirvilammi	s	61.5062	23.4828	Tampere, Birkaland	FI
+Hirvilammi	s	61.6391	25.0103	Tampere, Birkaland	FI
+Hirvilammi	s	61.6911	24.1390	Tampere, Birkaland	FI
+Hirvilammi	s	61.7922	23.5782	Tampere, Birkaland	FI
+Hirvilammi	s	61.8872	23.5170	Tampere, Birkaland	FI
+Hirvilamminoja	a	61.2005	27.0065	Mikkeli, Södra Savolax	FI
+Hirvilamminoja	a	65.7320	28.1984	Koillismaa, Norra Österbotten	FI
+Hirvilamminpuro	a	62.4964	24.3005	Kuusiokunnat, Södra Österbotten	FI
+Hirvilamminpuro	a	63.6950	29.9172	Pielisen Karjala, Norra Karelen	FI
+Hirvilammit	s	60.6087	27.4087	Kotka-Hamina, Kymmenedalen	FI
+Hirvilammit	s	63.2833	24.8167		FI
+Hirvilampi	s	60.7054	27.9183	Lappeenranta, Södra Karelen	FI
+Hirvilampi	s	60.7917	27.6534	Kotka-Hamina, Kymmenedalen	FI
+Hirvilampi	s	60.8347	27.3491	Kouvola, Kymmenedalen	FI
+Hirvilampi	s	61.0121	24.3803	Hämeenlinna, Egentliga Tavastland	FI
+Hirvilampi	s	61.1915	27.0184	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.2116	27.4095	Lappeenranta, Södra Karelen	FI
+Hirvilampi	s	61.2744	26.2732	Lahti, Päijänne-Tavastland	FI
+Hirvilampi	s	61.3176	26.7186	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.3570	26.8150	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.3864	26.9845	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.4536	26.0469	Lahti, Päijänne-Tavastland	FI
+Hirvilampi	s	61.6981	28.1172	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	61.7039	26.3545	Joutsa, Mellersta Finland	FI
+Hirvilampi	s	61.7099	28.0996	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	61.7289	27.5682	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.7364	27.0143	Mikkeli, Södra Savolax	FI
+Hirvilampi	s	61.7422	29.5717	Savonlinna, Södra Savolax	FI
+Hirvilampi	s	61.7763	28.1410	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	61.8305	27.8040	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	61.8527	27.6774	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	61.9679	28.1870	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	62.1470	29.1560	Savonlinna, Södra Savolax	FI
+Hirvilampi	s	62.2183	25.1336	Jyväskylä, Mellersta Finland	FI
+Hirvilampi	s	62.3092	27.7219	Varkaus, Landskapet Norra Savolax	FI
+Hirvilampi	s	62.3761	25.9849	Jyväskylä, Mellersta Finland	FI
+Hirvilampi	s	62.3948	28.9281	Joensuu, Norra Karelen	FI
+Hirvilampi	s	62.4315	27.5236	Pieksämäki, Södra Savolax	FI
+Hirvilampi	s	62.4316	25.2068	Jyväskylä, Mellersta Finland	FI
+Hirvilampi	s	62.4359	25.4405	Jyväskylä, Mellersta Finland	FI
+Hirvilampi	s	62.4849	24.2805	Kuusiokunnat, Södra Österbotten	FI
+Hirvilampi	s	62.6926	24.3951	Kuusiokunnat, Södra Österbotten	FI
+Hirvilampi	s	62.7226	23.8774	Kuusiokunnat, Södra Österbotten	FI
+Hirvilampi	s	62.7350	27.3087	Kuopio, Landskapet Norra Savolax	FI
+Hirvilampi	s	62.7762	28.8249	Joensuu, Norra Karelen	FI
+Hirvilampi	s	62.9669	24.5102	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvilampi	s	62.9849	30.0172	Joensuu, Norra Karelen	FI
+Hirvilampi	s	63.0618	24.8986	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvilampi	s	63.0806	26.0895	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvilampi	s	63.1025	28.8950	Joensuu, Norra Karelen	FI
+Hirvilampi	s	63.1041	29.3742	Joensuu, Norra Karelen	FI
+Hirvilampi	s	63.2549	27.7821	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvilampi	s	63.2612	30.4035	Pielisen Karjala, Norra Karelen	FI
+Hirvilampi	s	63.3001	25.3820	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvilampi	s	63.3194	28.7168	Koillis-Savo, Landskapet Norra Savolax	FI
+Hirvilampi	s	63.3620	27.1490	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvilampi	s	63.3837	24.4805	Kaustinen, Mellersta Österbotten	FI
+Hirvilampi	s	63.4911	25.0044	Nivala-Haapajärvi, Norra Österbotten	FI
+Hirvilampi	s	63.6043	25.2560	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvilampi	s	63.6988	29.9871	Pielisen Karjala, Norra Karelen	FI
+Hirvilampi	s	63.8393	29.1891	Pielisen Karjala, Norra Karelen	FI
+Hirvilampi	s	63.9273	29.6622	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	63.9656	26.9610	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvilampi	s	64.0852	27.5100	Kajaani, Kajanaland	FI
+Hirvilampi	s	64.1736	24.6391	Ylivieska, Norra Österbotten	FI
+Hirvilampi	s	64.1752	29.9340	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	64.4246	28.6746	Kajaani, Kajanaland	FI
+Hirvilampi	s	64.5275	29.4215	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	64.5547	28.5888	Kajaani, Kajanaland	FI
+Hirvilampi	s	64.7470	27.6142	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	64.9592	27.9499	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	65.1640	26.2917	Oulu, Norra Österbotten	FI
+Hirvilampi	s	65.2575	26.3089	Oulunkaari, Norra Österbotten	FI
+Hirvilampi	s	65.2708	29.0641	Kehys-Kainuu, Kajanaland	FI
+Hirvilampi	s	65.7377	28.2076	Koillismaa, Norra Österbotten	FI
+Hirvilampi	s	65.9512	28.9870	Koillismaa, Norra Österbotten	FI
+Hirvilampi	s	66.3863	29.1803	Koillismaa, Norra Österbotten	FI
+Hirvilampi	s	66.4155	29.0231	Koillismaa, Norra Österbotten	FI
+Hirvilampi	s	66.4161	29.3947	Koillismaa, Norra Österbotten	FI
+Hirvilampi	s	66.5786	28.9585	Itä-Lappi, Lappland	FI
+Hirvilampi	s	68.2976	24.8453	Tunturi-Lappi, Lappland	FI
+Hirvilantot	s	68.6387	27.4868	Pohjois-Lappi, Lappland	FI
+Hirvilantot	s	68.6508	22.8274	Tunturi-Lappi, Lappland	FI
+Hirvilauttasenoja	a	67.7849	26.4465	Pohjois-Lappi, Lappland	FI
+Hirviluoma	a	62.3547	23.3870	Ylä-Pirkanmaa, Birkaland	FI
+Hirviluoma	a	62.3723	22.2485	Suupohja, Södra Österbotten	FI
+Hirviluoma	a	62.4746	22.8300	Seinäjoki, Södra Österbotten	FI
+Hirviluoma	a	62.5153	22.0264	Suupohja, Södra Österbotten	FI
+Hirviluoma	a	62.7952	22.9927	Seinäjoki, Södra Österbotten	FI
+Hirvimaanoja	a	66.1899	25.9494	Rovaniemi, Lappland	FI
+Hirvinevanoja	a	64.0367	24.8543	Ylivieska, Norra Österbotten	FI
+Hirviniva	a	64.0560	30.3542	Kehys-Kainuu, Kajanaland	FI
+Hirvioja	a	60.6994	23.3959	Egentliga Finland	FI
+Hirvioja	a	61.3599	22.7359	Birkaland	FI
+Hirvioja	a	61.4694	22.7048	Birkaland	FI
+Hirvioja	a	61.5489	25.8801	Lahti, Päijänne-Tavastland	FI
+Hirvioja	a	61.6522	22.5624	Pori, Satakunta	FI
+Hirvioja	a	61.9057	23.7227	Tampere, Birkaland	FI
+Hirvioja	a	62.0391	25.3326	Jämsä, Mellersta Finland	FI
+Hirvioja	a	62.0943	25.1894	Jämsä, Mellersta Finland	FI
+Hirvioja	a	62.2581	24.0931	Ylä-Pirkanmaa, Birkaland	FI
+Hirvioja	a	62.2717	22.2046	Suupohja, Södra Österbotten	FI
+Hirvioja	a	64.2960	25.5063	Haapavesi-Siikalatva, Norra Österbotten	FI
+Hirvioja	a	64.4167	25.7073	Haapavesi-Siikalatva, Norra Österbotten	FI
+Hirvioja	a	64.8129	24.8764	Raahe, Norra Österbotten	FI
+Hirvioja	a	65.1524	26.1153	Oulu, Norra Österbotten	FI
+Hirvioja	a	65.2162	26.3413	Oulunkaari, Norra Österbotten	FI
+Hirvioja	a	65.3529	25.5287	Oulunkaari, Norra Österbotten	FI
+Hirvioja	a	65.5770	25.6770	Oulunkaari, Norra Österbotten	FI
+Hirvioja	a	65.6453	25.5080	Oulunkaari, Norra Österbotten	FI
+Hirvioja	a	65.7297	28.2742	Koillismaa, Norra Österbotten	FI
+Hirvioja	a	65.9474	25.9203	Rovaniemi, Lappland	FI
+Hirvioja	a	65.9538	25.9356	Rovaniemi, Lappland	FI
+Hirvioja	a	66.2349	25.2586	Rovaniemi, Lappland	FI
+Hirvioja	a	67.7028	25.8739	Pohjois-Lappi, Lappland	FI
+Hirvioja	a	67.7167	24.5240	Tunturi-Lappi, Lappland	FI
+Hirvipalonlampi	s	65.7535	28.2594	Koillismaa, Norra Österbotten	FI
+Hirvipuro	a	62.4319	25.2247	Jyväskylä, Mellersta Finland	FI
+Hirvipuro	a	62.4351	25.4249	Jyväskylä, Mellersta Finland	FI
+Hirvipuro	a	62.7157	23.8518	Kuusiokunnat, Södra Österbotten	FI
+Hirvipuro	a	62.8660	26.6313	Sisä-Savo, Landskapet Norra Savolax	FI
+Hirvipuro	a	62.9179	25.0740	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvipuro	a	63.2090	29.1785	Joensuu, Norra Karelen	FI
+Hirvipuro	a	63.2459	26.2616	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvipuro	a	63.2595	25.4193	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvipuro	a	63.2622	27.7212	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvipuro	a	63.4753	27.3904	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvipuro	a	63.6325	26.6262	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvipuro	a	63.7950	25.9477	Nivala-Haapajärvi, Norra Österbotten	FI
+Hirvipuro	a	63.9656	26.1956	Nivala-Haapajärvi, Norra Österbotten	FI
+Hirvipuro	a	64.1875	30.4017	Kehys-Kainuu, Kajanaland	FI
+Hirvipuro	a	64.8892	27.9747	Kehys-Kainuu, Kajanaland	FI
+Hirvipuro	a	64.9350	28.0953	Kehys-Kainuu, Kajanaland	FI
+Hirvipuro	a	65.2465	29.1398	Kehys-Kainuu, Kajanaland	FI
+Hirvipuro	a	66.3827	29.4245	Koillismaa, Norra Österbotten	FI
+Hirvisaarenselkä	s	61.1077	28.2706	Lappeenranta, Södra Karelen	FI
+Hirvisalmi	a	61.8525	21.7864	Pohjois-Satakunta, Satakunta	FI
+Hirviselkä	s	62.7970	28.4656	Koillis-Savo, Landskapet Norra Savolax	FI
+Hirvisuvanto	a	68.4098	26.3081	Pohjois-Lappi, Lappland	FI
+Hirvisyvä	s	61.6371	25.8306	Lahti, Päijänne-Tavastland	FI
+Hirvitöksenlampi	s	60.8465	27.0918	Kouvola, Kymmenedalen	FI
+Hirvivuolle	a	60.5856	26.7060	Kotka-Hamina, Kymmenedalen	FI
+Hirviänkurunlampi	s	67.3795	26.8519	Pohjois-Lappi, Lappland	FI
+Hirviölampi	s	67.1975	25.7246	Pohjois-Lappi, Lappland	FI
+Hirviönoja	a	60.4944	22.7522	Egentliga Finland	FI
+Hirvlaxbäcken	a	63.4538	22.3533	Jakobstadsregionen, Österbotten	FI
+Hirvlaxviksbäcken	a	63.4051	22.3652	Jakobstadsregionen, Österbotten	FI
+Hirvolan Suvanto	a	63.1668	28.8668	Joensuu, Norra Karelen	FI
+Hirvolanjoki	a	63.1568	28.8393	Joensuu, Norra Karelen	FI
+Hirvolanlampi	s	63.0210	29.8482	Joensuu, Norra Karelen	FI
+Hirvolanselkä	s	61.6481	29.2031	Södra Savolax	FI
+Hirvonen	s	61.9185	28.3476	Savonlinna, Södra Savolax	FI
+Hirvonjoki	a	61.6243	22.8445	Lounais-Pirkanmaa, Birkaland	FI
+Hirvonjoki	a	62.2317	24.8265	Keuruu, Mellersta Finland	FI
+Hirvonjoki	a	62.7405	27.4125	Kuopio, Landskapet Norra Savolax	FI
+Hirvonjärvi	s	61.6397	22.8653	Tampere, Birkaland	FI
+Hirvonjärvi	s	62.7337	27.4277	Kuopio, Landskapet Norra Savolax	FI
+Hirvonjärvi	s	62.7636	27.5929	Kuopio, Landskapet Norra Savolax	FI
+Hirvonpuro	a	62.4039	24.8305	Keuruu, Mellersta Finland	FI
+Hirvosenjoensuunlampi	s	61.8338	28.6905	Savonlinna, Södra Savolax	FI
+Hirvosenjoki	a	61.9367	28.3061	Savonlinna, Södra Savolax	FI
+Hirvosenpuro	a	64.8825	27.8012	Kehys-Kainuu, Kajanaland	FI
+Hirzbach	a	47.2333	12.8333	Salzburg	AT
+Hirzkarseelein	s	47.5167	13.7000	Oberösterreich	AT
+Hiråstjørna	s	63.2215	9.6845	Orkland, Trøndelag fylke	NO
+Stor-Hira	a	61.7333	10.7667	Stor-Elvdal, Innlandet fylke	NO
+Älgträsk	s	61.8670	21.9143	Södra Savolax	FI		Hirvijärvi
+Hirkaho	o	60.7704	16.4482	Järbo, Sandvikens kommun	SE
+Hirsikangas	o	66.1430	23.9004	Karl Gustav, Haparanda kommun	SE
+Hirtorp	o	59.1404	16.3984	Floda, Katrineholms kommun	SE
+Hirvijärvi	o	66.4405	23.1999	Övertorneå kommun	SE
+Norra Hirvijärvi	o	66.4554	23.1941	Övertorneå kommun	SE
+Södra Hirvijärvi	o	66.4336	23.2058	Övertorneå kommun	SE
+Hirdal	o	60.0012	23.8057	Nyland	FI
+Hirmula	o	65.8483	24.6121	Kemi-Tornio, Lappland	FI
+Hirsala	o	60.0605	24.5939	Helsinki sub-region, Nyland	FI
+Hirsijärvi	o	64.6849	26.2330	Oulu, Norra Österbotten	FI
+Hirsikangas	o	63.2167	26.7500	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirsikangas	o	63.3333	26.4000	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirsikangas	o	63.6232	28.8753	Pielisen Karjala, Norra Karelen	FI
+Hirsilahti	o	60.9702	21.4257	Vakka-Suomi, Egentliga Finland	FI
+Hirsilä	o	61.7429	24.3270	Tampere, Birkaland	FI
+Hirsimaa	o	63.1760	22.7658	Seinäjoki, Södra Österbotten	FI
+Hirsimäki	o	60.6927	24.5160	Egentliga Tavastland	FI
+Hirsimäki	o	60.7310	24.7565	Riihimäki, Egentliga Tavastland	FI
+Hirsimäki	o	60.9843	24.3750	Hämeenlinna, Egentliga Tavastland	FI
+Hirsimäki	o	63.1304	23.1769	Seinäjoki, Södra Österbotten	FI
+Hirsiperä	o	64.2639	24.6840	Ylivieska, Norra Österbotten	FI
+Hirsisuo	o	61.5673	21.8864	Pori, Satakunta	FI
+Hirsitienmäki	o	60.4151	25.0680	Helsinki sub-region, Nyland	FI
+Hirsjärvenkulma	o	60.9528	23.8454	Birkaland	FI
+Hirsjärvi	o	60.6029	23.6390	Salo, Egentliga Finland	FI
+Hirsniemi	o	62.5833	29.2500	Joensuu, Norra Karelen	FI
+Hirstiö	o	66.2384	23.7469	Torniolaakso, Lappland	FI
+Hirtolahti	o	61.6051	24.5383	Tampere, Birkaland	FI
+Hirvaanmäki	o	62.7542	25.6015	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvas	o	60.6334	22.9966	Loimaa, Egentliga Finland	FI
+Hirvas	o	66.4217	25.4189	Rovaniemi, Lappland	FI
+Hirvaskoski	o	65.3762	27.3448	Oulunkaari, Norra Österbotten	FI
+Hirvaskylä	o	62.4915	25.6791	Jyväskylä, Mellersta Finland	FI
+Hirvasranta	o	61.8396	28.9969	Savonlinna, Södra Savolax	FI
+Hirvasvaara	o	66.5505	28.5944	Itä-Lappi, Lappland	FI
+Hirvelä	o	60.5183	23.4976	Salo, Egentliga Finland	FI
+Hirvelä	o	60.7558	27.0316	Kouvola, Kymmenedalen	FI
+Hirvelä	o	60.9538	26.6097	Kouvola, Kymmenedalen	FI
+Hirvelä	o	61.1649	22.7961	Pori, Satakunta	FI
+Hirvelä	o	63.1309	22.7316	Seinäjoki, Södra Österbotten	FI
+Hirvelä	o	64.1692	29.8869	Kehys-Kainuu, Kajanaland	FI
+Hirvelä	o	65.3500	26.1636	Oulu, Norra Österbotten	FI
+Hirvelänkylä	o	62.0430	24.9704	Jämsä, Mellersta Finland	FI
+Hirvelänkylä	o	62.6597	22.3993	Seinäjoki, Södra Österbotten	FI
+Hirvelänpää	o	62.5585	21.9590	Suupohja, Södra Österbotten	FI
+Hirvenlahti	o	61.8102	26.4065	Mikkeli, Södra Savolax	FI
+Hirvenmäki	o	60.6532	26.7606	Kotka-Hamina, Kymmenedalen	FI
+Hirvi-Kumu	o	61.4448	26.0258	Lahti, Päijänne-Tavastland	FI
+Hirviaho	o	63.5667	26.8167	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvihaara	o	60.6133	25.2357	Helsinki sub-region, Nyland	FI
+Hirvijoki	o	60.4555	24.0661	Helsinki sub-region, Nyland	FI
+Hirvijoki	o	60.5000	24.1000	Helsinki sub-region, Nyland	FI
+Hirvijoki	o	62.9918	23.3161	Seinäjoki, Södra Österbotten	FI
+Hirvijoki	o	63.0922	23.1835	Seinäjoki, Södra Österbotten	FI
+Hirvijärvi	o	60.6746	24.6114	Egentliga Tavastland	FI
+Hirvijärvi	o	61.8385	24.5500	Ylä-Pirkanmaa, Birkaland	FI
+Hirvijärvi	o	62.3696	26.9877	Pieksämäki, Södra Savolax	FI
+Hirvijärvi	o	62.4667	22.8000	Seinäjoki, Södra Österbotten	FI
+Hirvijärvi	o	62.7161	27.8607	Kuopio, Landskapet Norra Savolax	FI
+Hirvijärvi	o	62.9553	26.9517	Kuopio, Landskapet Norra Savolax	FI
+Hirvijärvi	o	63.0922	28.4998	Koillis-Savo, Landskapet Norra Savolax	FI
+Hirvijärvi	o	63.7892	27.4293	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvikallio	o	60.8927	27.6276	Lappeenranta, Södra Karelen	FI
+Hirvikangas	o	62.5621	25.2208	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hirvikankaankulma	o	61.8402	22.3057	Pohjois-Satakunta, Satakunta	FI
+Hirvikivi	o	62.4701	28.0886	Varkaus, Landskapet Norra Savolax	FI
+Hirvikoski	o	60.8732	22.9876	Loimaa, Egentliga Finland	FI
+Hirvikoski	o	61.6167	29.1833	Savonlinna, Södra Savolax	FI
+Hirvikoski	o	62.1143	23.2074	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvikoski	o	63.6167	29.1167	Pielisen Karjala, Norra Karelen	FI
+Hirvikylä	o	62.4825	22.8767	Seinäjoki, Södra Österbotten	FI
+Hirvikylä	o	62.5003	24.5301	Keuruu, Mellersta Finland	FI
+Hirvikylä	o	62.7201	23.8890	Kuusiokunnat, Södra Österbotten	FI
+Hirvikylä	o	63.3795	26.6464	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvilahti	o	60.1558	23.0182	Egentliga Finland	FI
+Hirvilahti	o	61.6903	23.3196	Tampere, Birkaland	FI
+Hirvilahti	o	62.9802	30.0023	Joensuu, Norra Karelen	FI
+Hirvilahti	o	63.0067	27.3427	Kuopio, Landskapet Norra Savolax	FI
+Hirvilahti	o	63.1065	28.4758	Kuopio, Landskapet Norra Savolax	FI
+Hirvilä	o	61.1167	22.8667	Pori, Satakunta	FI
+Hirvimäki	o	62.0610	25.3151	Jyväskylä, Mellersta Finland	FI
+Hirvimäki	o	62.0833	23.2667	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvimäki	o	62.1833	25.3167	Jyväskylä, Mellersta Finland	FI
+Hirvimäki	o	62.3834	28.9380	Joensuu, Norra Karelen	FI
+Hirvimäki	o	62.7500	27.6167	Kuopio, Landskapet Norra Savolax	FI
+Hirvimäki	o	63.2667	26.2333	Ylä-Savo, Landskapet Norra Savolax	FI
+Hirvimäki	o	63.6038	26.2420	Nivala-Haapajärvi, Norra Österbotten	FI
+Hirvimäki	o	64.0833	27.4833	Kajaani, Kajanaland	FI
+Hirvineva	o	64.7300	25.2402	Oulu, Norra Österbotten	FI
+Hirviniemi	o	61.5397	23.8589	Tampere, Birkaland	FI
+Hirviniemi	o	62.0809	27.1425	Mikkeli, Södra Savolax	FI
+Hirviniemi	o	62.3579	23.3920	Ylä-Pirkanmaa, Birkaland	FI
+Hirviniemi	o	62.9830	30.0149	Joensuu, Norra Karelen	FI
+Hirviniemi	o	63.0500	23.0000	Seinäjoki, Södra Österbotten	FI
+Hirviperä	o	62.0823	23.2753	Luoteis-Pirkanmaa, Birkaland	FI
+Hirvipohja	o	61.6642	25.8094	Lahti, Päijänne-Tavastland	FI
+Hirvipohja	o	62.2710	27.1412	Pieksämäki, Södra Savolax	FI
+Hirvipuhto	o	63.7409	25.5064	Nivala-Haapajärvi, Norra Österbotten	FI
+Hirviranta	o	62.7123	29.7878	Joensuu, Norra Karelen	FI
+Hirvisaarenkulma	o	60.6335	27.5597	Kotka-Hamina, Kymmenedalen	FI
+Hirvisaari	o	63.1163	28.4402	Kuopio, Landskapet Norra Savolax	FI
+Hirvisalmi	o	62.9550	26.8757	Sisä-Savo, Landskapet Norra Savolax	FI
+Hirvisalo	o	61.2555	26.2802	Lahti, Päijänne-Tavastland	FI
+Hirvisuonmaa	o	61.3925	22.7459	Birkaland	FI
+Hirvivaara	o	63.2660	30.4010	Pielisen Karjala, Norra Karelen	FI
+Hirvivaara	o	64.5182	29.4483	Kehys-Kainuu, Kajanaland	FI
+Hirvivaara	o	64.5587	28.6027	Kehys-Kainuu, Kajanaland	FI
+Hirviäkuru	o	67.3749	26.8623	Pohjois-Lappi, Lappland	FI
+Hirvlax	o	63.4201	22.3499	Jakobstadsregionen, Österbotten	FI
+Hirvo	o	61.3142	24.1225	Tampere, Birkaland	FI
+Hirvo	o	62.2308	24.8326	Keuruu, Mellersta Finland	FI
+Hirvola	o	62.1500	30.1667	Keski-Karjala, Norra Karelen	FI
+Hirvola	o	62.5237	29.8470	Joensuu, Norra Karelen	FI
+Hirvolanmäki	o	62.9173	28.7834	Koillis-Savo, Landskapet Norra Savolax	FI
+Hirvolanniemi	o	62.5569	28.1458	Varkaus, Landskapet Norra Savolax	FI
+Hirvolanniemi	o	62.9383	27.7962	Kuopio, Landskapet Norra Savolax	FI
+Hirvolanpohja	o	62.2115	29.6454	Keski-Karjala, Norra Karelen	FI
+Hirvolanvaara	o	62.0609	29.5703	Keski-Karjala, Norra Karelen	FI
+Hirvolanvaara	o	62.4982	30.2731	Joensuu, Norra Karelen	FI
+Hirvonmäki	o	62.3950	22.8087	Seinäjoki, Södra Österbotten	FI
+Älgträsk	o	61.8633	21.9300	Pohjois-Satakunta, Satakunta	FI		Hirvijärvi
+Öster Hirvikoski	o	60.6034	26.6459	Kotka-Hamina, Kymmenedalen	FI		Hirvikoski
+Hirsilahenperä	v	65.7972	23.8333	Nedertorneå, Haparanda kommun	SE

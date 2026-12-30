@@ -1,0 +1,421 @@
+Opportunity	T	47.6499	-117.2399	Washington	US	25877
+Oppum	T	51.3224	6.6152	Nordrhein-Westfalen	DE	12906
+Oppenheim	T	49.8547	8.3597	Rheinland-Pfalz	DE	6789
+Opp	T	31.2827	-86.2555	Alabama	US	6658
+Oppenau	T	48.4733	8.1597	Baden-Württemberg	DE	4973
+Oppdals kommun	T	62.5943	9.6912	Trøndelag fylke	NO	4310	Oppdal
+Oppenweiler	T	48.9827	9.4585	Baden-Württemberg	DE	4295
+Oppido Lucano	T	40.7617	15.9882	Basilicate	IT	3624
+Oppido Mamertina	T	38.2934	15.9839	Kalabrien	IT	3525
+Oppach	T	51.0667	14.5000	Sachsen	DE	3060
+Oppeano	T	45.3033	11.1800	Veneto	IT	2653
+Oppuurs	T	51.0663	4.2422	Flandern	BE	2052
+Opperdoes	T	52.7591	5.0753	Nordholland	NL	2035
+Opprebais	T	50.6800	4.7979	Vallonien	BE	1596
+Oppin	T	51.5514	12.0327	Sachsen-Anhalt	DE	1563
+Oppurg	T	50.7107	11.6529	Thuringia	DE	1325
+Oppède le Vieux	T	43.8284	5.1613	Provence-Alpes-Côte d'Azur	FR	1314
+Oppenhuizen	T	53.0119	5.6950	Friesland	NL	1065
+Oppelo	T	35.1012	-92.7677	Arkansas	US	766
+Opperduit	T	51.8992	4.7125	Sydholland	NL	625
+Oppeid	T	68.0852	15.6094	Nordland fylke	NO	551
+Oppershausen	T	51.1333	10.4500	Thuringia	DE	369
+Oppenberg	T	47.4833	14.2667	Steiermark	AT	212
+Oppertshausen	T	49.9500	7.4667	Rheinland-Pfalz	DE	125
+Opponitz	T	47.8778	14.8228	Niederösterreich	AT
+Lill-Oppsjön	s	62.7685	16.4108	Hällesjö, Bräcke kommun	SE
+Lilla Öppentjärnen	s	57.7031	12.2690	Härryda kommun	SE
+Opp-Grycken	s	60.2912	14.4647	Nås, Vansbro kommun	SE
+Oppacknen	s	57.9667	15.8833	Östergötland	SE
+Oppalaån	a	60.7614	17.1666	Hille, Gävle kommun	SE
+Opparydsbäcken	a	56.7167	14.5123	Västra Torsås, Alvesta kommun	SE
+Oppbjärken	s	57.4748	15.9476	Vena, Hultsfreds kommun	SE
+Oppbräntskolbäcken	a	63.7428	19.3991	Nordmaling, Nordmalings kommun	SE
+Oppdalsbäcken	a	63.2573	12.3725	Åre kommun	SE
+Oppdalstjärnen	s	63.2719	12.3780	Åre kommun	SE
+Oppdammen	s	60.1949	17.9114	Film, Östhammars kommun	SE
+Oppdämpern	s	60.0349	14.0903	Rämmen, Filipstads kommun	SE
+Oppeboda göl	s	56.8438	16.3381	Ryssby, Kalmar kommun	SE
+Oppejen	s	60.6026	14.6806	Leksand, Leksands kommun	SE
+Opperbäcken	a	65.3515	18.0530	Sorsele kommun	SE
+Opperhalen	s	57.4364	13.2340	Ambjörnarp, Tranemo kommun	SE
+Opperträsket	s	65.3675	18.0460	Sorsele kommun	SE
+Oppetjärnen	s	59.6322	11.9367	Östervallskog, Årjängs kommun	SE
+Opplagsbäcken	a	61.7178	12.2144	Idre, Älvdalens kommun	SE
+Opplagstjärnen	s	61.7273	12.2269	Idre, Älvdalens kommun	SE
+Opplandsmyrbäcken	a	63.1089	17.9849	Styrnäs, Kramfors kommun	SE
+Opplimen	s	60.7967	15.0585	Leksand, Leksands kommun	SE
+Opplisjön	s	61.9703	15.7885	Ljusdal, Ljusdals kommun	SE
+Oppliån	a	61.9316	15.8727	Ljusdal, Ljusdals kommun	SE
+Opplänningssjön	s	63.5765	17.4164	Anundsjö, Örnsköldsviks kommun	SE
+Opplången	s	58.6398	15.4011	Ljung, Linköpings kommun	SE
+Oppmannasjön	s	56.0978	14.3260	Kiaby, Kristianstads kommun	SE
+Oppmannasjön	s	56.1392	14.2682	Österslöv, Kristianstads kommun	SE
+Oppmannasjön	s	56.1594	14.2851	Oppmanna, Kristianstads kommun	SE
+Oppmyrbäcken	a	65.9657	22.3435	Råneå, Luleå kommun	SE
+Oppmyrträskbäcken	a	65.2193	21.3334	Hortlax, Piteå kommun	SE
+Oppmyrträsket	s	65.9681	22.3035	Råneå, Luleå kommun	SE
+Opporsbäcken	a	61.7666	14.2248	Lillhärdal, Härjedalens kommun	SE
+Opporstjärnen	s	61.7733	14.2494	Lillhärdal, Härjedalens kommun	SE
+Oppratjärnen	s	61.8026	12.1716	Idre, Älvdalens kommun	SE
+Oppsjöbäcken	a	62.7654	16.4169	Holm, Sundsvalls kommun	SE
+Oppsjöflotjärnen	s	62.7850	16.3908	Hällesjö, Bräcke kommun	SE
+Oppsjön	s	56.5932	15.7606	Oskar, Nybro kommun	SE
+Oppsjön	s	57.4008	15.5870	Järeda, Hultsfreds kommun	SE
+Oppsjön	s	57.9120	16.1070	Odensvi, Västerviks kommun	SE
+Oppsjön	s	59.5438	18.3784	Österåker, Österåkers kommun	SE
+Oppsjön	s	59.6601	12.9875	Brunskog, Arvika kommun	SE
+Oppsjön	s	59.7340	18.6127	Frötuna, Norrtälje kommun	SE
+Oppsjön	s	60.3556	16.5793	Österfärnebo, Sandvikens kommun	SE
+Oppsjön	s	62.7703	16.3985	Holm, Bräcke kommun	SE
+Oppsjön	s	63.3135	17.7629	Skorped, Örnsköldsviks kommun	SE
+Oppsjön	s	65.7762	18.2195	Arjeplog, Arjeplogs kommun	SE
+Oppsjösjön	s	61.7234	16.6797	Delsbo, Hudiksvalls kommun	SE
+Oppsjötjärnen	s	60.3452	16.5808	Österfärnebo, Sandvikens kommun	SE
+Oppsjöån	a	60.3413	16.6674	Österfärnebo, Sandvikens kommun	SE
+Oppskottbäcken	a	63.1876	16.2660	Ragunda kommun	SE
+Oppsvetbäcken	a	60.0351	15.4950	Söderbärke, Smedjebackens kommun	SE
+Oppsveten	s	60.0171	15.4624	Söderbärke, Smedjebackens kommun	SE
+Opptjärnen	s	61.9556	16.0550	Ljusdal, Ljusdals kommun	SE
+Opptjärnen	s	61.9954	17.2087	Jättendal, Nordanstigs kommun	SE
+Opptjärnen	s	62.1414	16.1469	Bjuråker, Hudiksvalls kommun	SE
+Opptjärnet	s	60.0285	12.4723	Bogen, Arvika kommun	SE
+Opptjärnsbäcken	a	60.0361	12.4753	Bogen, Arvika kommun	SE
+Oppucknen	s	57.9724	15.8849	Horn, Kinda kommun	SE
+Oppvallbäcken	a	62.5217	14.2712	Klövsjö, Bergs kommun	SE
+Oppäsen	s	59.5913	15.6171	Fellingsbro, Lindesbergs kommun	SE
+Stora Öppentjärnen	s	57.7024	12.2653	Landvetter, Härryda kommun	SE
+Öpplevatten	s	57.9623	12.3623	Östad, Lerums kommun	SE
+Öppoms-Fäbodtjärnen	s	62.6102	17.2537	Ljustorp, Timrå kommun	SE
+Oppardatjohka	a	69.8495	24.5420	Porsanger, Finnmark fylke	NO
+Oppardatjohka	a	69.9883	24.8098	Porsanger, Finnmark fylke	NO
+Oppdalsbekken	a	64.1493	11.4871	Steinkjer, Trøndelag fylke	NO
+Oppedalselva	a	61.3012	6.1848	Sunnfjord, Vestland fylke	NO
+Oppegårdstjernet	s	59.6938	10.6715	Frogn, Akershus fylke	NO
+Oppeidvatnet	s	68.0870	15.6160	Hamarøy, Nordland fylke	NO
+Oppentjernet	s	60.2762	10.5920	Lunner, Akershus fylke	NO
+Opperschelde	a	51.0316	3.7351	Provincie Oost-Vlaanderen, Flandern	BE
+Opperudtjern	s	60.4525	11.0899	Hurdal, Akershus fylke	NO
+Oppgardstjørna	s	62.8176	10.2743	Midtre Gauldal, Trøndelag fylke	NO
+Oppheimsvatnet	s	60.7954	6.6000	Voss, Vestland fylke	NO
+Oppholdstjern	s	59.7775	11.0947	Enebakk, Akershus fylke	NO
+Opphusbekken	a	59.2252	11.0633	Fredrikstad, Østfold fylke	NO
+Oppigardbekken	a	63.5515	9.7570	Orkland, Trøndelag fylke	NO
+Oppigardselva	a	61.8243	6.6169	Stryn, Vestland fylke	NO
+Oppigardselva	a	61.9551	7.0384	Stryn, Vestland fylke	NO
+Oppivatnet	s	68.9458	19.0705	Målselv, Troms fylke	NO
+Oppkjølbekken	a	60.2055	12.3276	Kongsvinger, Innlandet fylke	NO
+Oppkjøltjernet	s	60.2067	12.3341	Kongsvinger, Innlandet fylke	NO
+Oppkomelva	a	69.3401	19.2786	Balsfjord, Troms fylke	NO
+Oppkomtjørna	s	58.5163	5.9119	Eigersund, Rogaland fylke	NO
+Opplielva	a	67.5386	14.9115	Bodø, Nordland fylke	NO
+Oppljosvatnet	s	61.9967	7.3376	Stryn, Vestland fylke	NO
+Oppløybekken	a	64.8085	11.8583	Nærøysund, Trøndelag fylke	NO
+Oppreitjørn	s	58.8926	8.3769	Åmli, Agder fylke	NO
+Oppsahlbekken	a	60.8912	12.1642	Våler, Innlandet fylke	NO
+Oppsalandsvatnet	s	58.6148	5.9466	Bjerkreim, Rogaland fylke	NO
+Oppsalelva	a	59.3953	9.9496	Larvik, Vestfold fylke	NO
+Oppsalelva	a	60.9262	10.9199	Ringsaker, Innlandet fylke	NO
+Oppsalelva	a	66.9548	13.9817	Gildeskål, Nordland fylke	NO
+Oppsaltjernet	s	59.6254	11.6179	Marker, Østfold fylke	NO
+Oppsalvann	s	59.3853	9.8924	Larvik, Vestfold fylke	NO
+Oppsalvatnet	s	66.9632	13.9804	Gildeskål, Nordland fylke	NO
+Oppsangbekken	a	60.6198	11.6316	Våler, Innlandet fylke	NO
+Oppsangtjernet	s	60.6173	11.6291	Stange, Innlandet fylke	NO
+Oppsjø	s	59.2645	11.2836	Sarpsborg, Østfold fylke	NO
+Oppsjø	s	60.6331	8.5780	Ål, Buskerud	NO
+Oppsjøbekken	a	63.3776	10.7025	Malvik, Trøndelag fylke	NO
+Oppsjøen	s	59.8156	10.3875	Asker, Akershus fylke	NO
+Oppsjøen	s	59.9559	11.6644	Aurskog-Høland, Akershus fylke	NO
+Oppsjøen	s	61.1624	9.8195	Nordre Land, Innlandet fylke	NO
+Oppsjøen	s	63.3862	10.6914	Malvik, Trøndelag fylke	NO
+Oppskardtjønna	s	63.5389	10.0581	Indre Fosen, Trøndelag fylke	NO
+Oppskottbekken	a	61.3971	12.0906	Trysil, Innlandet fylke	NO
+Oppskredvatnet	s	62.1507	7.1812	Stranda, Møre og Romsdal	NO
+Oppstad-Midtfjellvatnet	s	59.1369	7.2988	Valle, Agder fylke	NO
+Oppstadvatnet	s	62.6975	6.8197	Molde, Møre og Romsdal	NO
+Oppstadvidelvatnet	s	59.1542	7.4513	Valle, Agder fylke	NO
+Oppstegtjødnene	s	58.8687	7.0012	Sirdal, Agder fylke	NO
+Oppstrynsvatnet	s	61.9391	7.0007	Stryn, Vestland fylke	NO
+Oppstølsvatnet	s	59.2119	6.3040	Hjelmeland, Rogaland fylke	NO
+Oppstøltjødn	s	58.8699	6.9926	Sirdal, Agder fylke	NO
+Oppsåtevatnet	s	68.7145	14.6707	Bø, Nordland fylke	NO
+Opptjennet	s	59.9871	12.2670	Eidskog, Innlandet fylke	NO
+Opptjennsbekken	a	60.1151	11.9153	Kongsvinger, Innlandet fylke	NO
+Opptjennsbrennene	a	60.1318	11.9328	Kongsvinger, Innlandet fylke	NO
+Opptjern	s	59.8220	11.2575	Lillestrøm, Akershus fylke	NO
+Opptjern	s	60.1642	10.0804	Ringerike, Buskerud	NO
+Opptjern,lille	s	59.8451	11.5845	Aurskog-Høland, Akershus fylke	NO
+Opptjernet	s	59.8762	11.0272	Rælingen, Akershus fylke	NO
+Opptjernet	s	60.1266	11.9316	Kongsvinger, Innlandet fylke	NO
+Opptjernet	s	60.5962	11.4416	Stange, Innlandet fylke	NO
+Oppåkerbekken	a	60.1933	11.5621	Nes, Akershus fylke	NO
+Oppåptavannet	s	58.2279	6.8493	Kvinesdal, Agder fylke	NO
+Lilla Oppen	o	58.7301	11.3720	Tanum, Tanums kommun	SE
+Opp-Genne	o	58.9889	16.1429	Östra Vingåker, Katrineholms kommun	SE
+Opp-Norrby	o	59.2000	18.1500	Haninge kommun	SE
+Oppala	o	60.7598	17.1831	Hille, Gävle kommun	SE
+Opparyd	o	56.6988	14.5081	Västra Torsås, Alvesta kommun	SE
+Oppbodarna	o	62.4701	14.6079	Rätan, Bergs kommun	SE
+Oppbodarna	o	62.5582	14.3080	Klövsjö, Bergs kommun	SE
+Oppboga	o	59.4322	15.5460	Fellingsbro, Lindesbergs kommun	SE
+Oppby	o	61.7359	17.3137	Rogsta, Hudiksvalls kommun	SE
+Oppbyn	o	60.1452	18.2119	Hökhuvud, Östhammars kommun	SE
+Oppdalsvallen	o	63.2689	12.3785	Åre kommun	SE
+Oppeberga	o	59.0175	15.7473	Västra Vingåker, Vingåkers kommun	SE
+Oppeboda	o	56.8466	16.3412	Ryssby, Kalmar kommun	SE
+Oppeby	o	57.8387	15.2457	Sund, Ydre kommun	SE
+Oppeby	o	57.9226	16.1122	Odensvi, Västerviks kommun	SE
+Oppeby	o	58.0333	15.8000	Kinda kommun	SE
+Oppeby	o	58.7706	16.9822	Nyköping, Nyköpings kommun	SE
+Oppeby	o	58.8529	17.2920	Bälinge, Nyköpings kommun	SE
+Oppeby	o	58.9199	16.9026	Råby-Rönö, Nyköpings kommun	SE
+Oppeby	o	59.0236	16.8237	Helgesta, Flens kommun	SE
+Oppeby	o	59.3870	15.9441	Arboga kommun	SE
+Oppeby	o	59.4644	15.8544	Himmeta, Köpings kommun	SE
+Oppeby	o	59.4857	15.8422	Himmeta, Köpings kommun	SE
+Oppeby	o	59.4964	17.0071	Aspö, Strängnäs kommun	SE
+Oppeby	o	59.4972	15.6353	Fellingsbro, Lindesbergs kommun	SE
+Oppeby gård	o	58.7710	16.9874	Nyköping, Nyköpings kommun	SE
+Oppeby kvarn	o	57.8372	15.2278	Sund, Ydre kommun	SE
+Oppebyberg	o	59.4496	15.6753	Fellingsbro, Lindesbergs kommun	SE
+Oppebyboda	o	59.5113	15.6381	Fellingsbro, Lindesbergs kommun	SE
+Oppebyn	o	57.1901	15.1676	Nottebäck, Uppvidinge kommun	SE
+Oppebyn	o	57.3280	15.8439	Mörlunda, Hultsfreds kommun	SE
+Oppebyn	o	57.3959	15.1032	Bäckseda, Vetlanda kommun	SE
+Oppebyn	o	57.4658	15.1135	Vetlanda kommun	SE
+Oppebynäs	o	59.0281	16.8351	Helgesta, Flens kommun	SE
+Oppegård	o	56.1753	12.9179	Ausås, Ängelholms kommun	SE
+Oppegård	o	59.1411	15.1364	Kumla kommun	SE
+Oppegården	o	57.2994	15.5220	Virserum, Hultsfreds kommun	SE
+Oppegården	o	57.7019	15.9429	Frödinge, Vimmerby kommun	SE
+Oppegården	o	57.8189	11.7547	Torsby, Kungälvs kommun	SE
+Oppegården	o	57.9932	16.1875	Dalhem, Västerviks kommun	SE
+Oppegården	o	59.1127	15.0441	Hardemo, Kumla kommun	SE
+Oppegården	o	59.4179	15.6337	Fellingsbro, Lindesbergs kommun	SE
+Oppegården	o	59.4447	15.6997	Fellingsbro, Lindesbergs kommun	SE
+Oppegården	o	59.4497	15.4881	Fellingsbro, Lindesbergs kommun	SE
+Oppegården	o	61.2864	16.5537	Segersta, Bollnäs kommun	SE
+Oppegården	o	61.3922	16.6129	Rengsjö, Bollnäs kommun	SE
+Oppegården	o	61.4702	16.4201	Arbrå, Bollnäs kommun	SE
+Oppegården	o	61.7507	17.1741	Hälsingtuna, Hudiksvalls kommun	SE
+Oppegården	o	61.7629	17.0374	Hög, Hudiksvalls kommun	SE
+Oppen	o	58.7272	11.3616	Tanum, Tanums kommun	SE
+Opperstegården	o	57.2198	15.5727	Virserum, Hultsfreds kommun	SE
+Oppgård	o	58.8443	17.3833	Västerljung, Trosa kommun	SE
+Oppgård	o	58.9540	16.8647	Årdala, Flens kommun	SE
+Oppgårda	o	59.5743	16.4044	Dingtuna, Västerås kommun	SE
+Oppgårdarna	o	60.0284	18.1811	Faringe, Uppsala kommun	SE
+Oppgården	o	57.9184	16.1687	Odensvi, Västerviks kommun	SE
+Oppgården	o	57.9391	15.8310	Horn, Kinda kommun	SE
+Oppgården	o	57.9624	15.5488	Kisa, Kinda kommun	SE
+Oppgården	o	57.9837	15.5633	Kisa, Kinda kommun	SE
+Oppgården	o	58.0090	16.5766	Västra Ed, Västerviks kommun	SE
+Oppgården	o	58.0236	15.6228	Kisa, Kinda kommun	SE
+Oppgården	o	58.0724	15.8260	Hägerstad, Kinda kommun	SE
+Oppgården	o	58.0977	15.5374	Västra Eneby, Kinda kommun	SE
+Oppgården	o	58.1542	15.5147	Nykil, Linköpings kommun	SE
+Oppgården	o	58.1832	16.6594	Gryt, Valdemarsviks kommun	SE
+Oppgården	o	58.1840	16.9275	Gryt, Valdemarsviks kommun	SE
+Oppgården	o	58.1872	16.7358	Gryt, Valdemarsviks kommun	SE
+Oppgården	o	58.2214	15.9545	Åtvid, Åtvidabergs kommun	SE
+Oppgården	o	58.3175	16.5026	Ringarum, Valdemarsviks kommun	SE
+Oppgården	o	58.3475	16.0677	Björsäter, Åtvidabergs kommun	SE
+Oppgården	o	58.3764	16.2355	Östra Ryd, Söderköpings kommun	SE
+Oppgården	o	58.4093	16.1215	Östra Ryd, Söderköpings kommun	SE
+Oppgården	o	58.4591	15.9317	Gistad, Linköpings kommun	SE
+Oppgården	o	58.4827	16.9098	Jonsberg, Norrköpings kommun	SE
+Oppgården	o	58.4953	16.8208	Jonsberg, Norrköpings kommun	SE
+Oppgården	o	58.5702	16.4738	Konungsund, Norrköpings kommun	SE
+Oppgården	o	58.6739	16.4210	Krokek, Norrköpings kommun	SE
+Oppgården	o	58.9270	17.7595	Sorunda, Nynäshamns kommun	SE
+Oppgården	o	59.0670	17.1643	Björnlunda, Gnesta kommun	SE
+Oppgården	o	59.0840	16.9725	Gryt, Gnesta kommun	SE
+Oppgården	o	59.1044	17.2586	Kattnäs, Gnesta kommun	SE
+Oppgården	o	59.1521	16.8046	Dunker, Flens kommun	SE
+Oppgården	o	59.1660	16.6987	Dunker, Flens kommun	SE
+Oppgården	o	59.2544	17.1743	Kärnbo, Strängnäs kommun	SE
+Oppgården	o	59.2660	17.0780	Åker, Strängnäs kommun	SE
+Oppgården	o	59.2715	16.6544	Ärla, Eskilstuna kommun	SE
+Oppgården	o	59.3095	16.9858	Länna, Strängnäs kommun	SE
+Oppgården	o	59.3336	17.0894	Strängnäs kommun	SE
+Oppgården	o	59.3682	17.0948	Strängnäs kommun	SE
+Oppgården	o	59.3901	18.8122	Möja, Värmdö kommun	SE
+Oppgården	o	59.3935	16.4353	Torshälla, Eskilstuna kommun	SE
+Oppgården	o	59.4347	16.4723	Torshälla, Eskilstuna kommun	SE
+Oppgården	o	59.5117	16.6283	Västerås-Barkarö, Västerås kommun	SE
+Oppgården	o	59.5228	18.0466	Vallentuna kommun	SE
+Oppgården	o	59.5282	18.4404	Österåker, Österåkers kommun	SE
+Oppgården	o	59.5932	12.8011	Högerud, Arvika kommun	SE
+Oppgården	o	59.6064	16.9374	Tillinge, Enköpings kommun	SE
+Oppgården	o	59.6451	18.5703	Riala, Norrtälje kommun	SE
+Oppgården	o	59.6725	18.6847	Länna, Norrtälje kommun	SE
+Oppgården	o	59.6849	14.3177	Kroppa, Filipstads kommun	SE
+Oppgården	o	59.6967	18.0666	Skepptuna, Sigtuna kommun	SE
+Oppgården	o	59.7034	18.1164	Skepptuna, Sigtuna kommun	SE
+Oppgården	o	59.7062	15.8331	Gunnilbo, Skinnskattebergs kommun	SE
+Oppgården	o	59.8567	18.1206	Almunge, Uppsala kommun	SE
+Oppgården	o	59.8625	18.9955	Björkö-Arholma, Norrtälje kommun	SE
+Oppgården	o	59.8794	18.4056	Edsbro, Norrtälje kommun	SE
+Oppgården	o	59.9413	18.5534	Ununge, Norrtälje kommun	SE
+Oppgården	o	59.9444	15.7870	Fagersta kommun	SE
+Oppgården	o	59.9521	16.6441	Sala kommun	SE
+Oppgården	o	59.9562	15.8414	Fagersta kommun	SE
+Oppgården	o	59.9769	17.6188	Ärentuna, Uppsala kommun	SE
+Oppgården	o	60.0904	16.2253	Folkärna, Avesta kommun	SE
+Oppgården	o	60.1601	12.7054	Lekvattnet, Torsby kommun	SE
+Oppgården	o	60.3066	16.6524	Österfärnebo, Sandvikens kommun	SE
+Oppgården	o	61.4500	16.4167	Bollnäs kommun	SE
+Oppgården	o	63.2854	13.7444	Mörsil, Åre kommun	SE
+Opphammar	o	59.3920	15.4157	Ödeby, Örebro kommun	SE
+Opphem	o	57.1182	13.2679	Södra Hestra, Gislaveds kommun	SE
+Opphem	o	57.7621	14.8753	Flisby, Nässjö kommun	SE
+Opphem	o	57.7651	15.8607	Djursdala, Vimmerby kommun	SE
+Opphem	o	57.9539	16.0643	Odensvi, Västerviks kommun	SE
+Opphem	o	57.9872	16.1928	Dalhem, Västerviks kommun	SE
+Opphem	o	58.0139	15.9531	Oppeby, Kinda kommun	SE
+Opphem	o	58.0922	16.3168	Ukna, Västerviks kommun	SE
+Opphem	o	58.1442	15.7302	Tjärstad, Kinda kommun	SE
+Opphem	o	58.2009	15.4611	Nykil, Linköpings kommun	SE
+Opphem	o	58.4418	15.3526	Västerlösa, Linköpings kommun	SE
+Opphyttan	o	59.1710	17.0948	Gåsinge-Dillnäs, Gnesta kommun	SE
+Oppibacken	o	66.1266	22.1219	Råneå, Luleå kommun	SE
+Oppiberget	o	61.8446	16.1550	Ljusdal, Ljusdals kommun	SE
+Oppiberget	o	64.3831	14.6114	Frostviken, Strömsunds kommun	SE
+Oppibyn	o	60.5295	15.3528	Stora Tuna, Borlänge kommun	SE
+Oppibyn	o	65.6338	22.1584	Nederluleå, Luleå kommun	SE
+Oppibäcken	o	64.1145	19.7188	Degerfors, Vindelns kommun	SE
+Oppigård	o	61.7766	17.0726	Hälsingtuna, Hudiksvalls kommun	SE
+Oppigården	o	60.1230	15.6181	Söderbärke, Smedjebackens kommun	SE
+Oppigården	o	60.3145	14.4138	Nås, Vansbro kommun	SE
+Oppigården	o	60.3951	12.8600	Vitsand, Torsby kommun	SE
+Oppigården	o	60.4874	12.7100	Nyskoga, Torsby kommun	SE
+Oppigården	o	60.6993	12.4656	Södra Finnskoga, Torsby kommun	SE
+Oppigården	o	60.7842	12.4603	Södra Finnskoga, Torsby kommun	SE
+Oppigården	o	61.2640	16.4773	Hanebo, Bollnäs kommun	SE
+Oppigården	o	61.2696	16.5460	Hanebo, Bollnäs kommun	SE
+Oppigården	o	61.2853	16.7549	Mo, Söderhamns kommun	SE
+Oppigården	o	61.2905	16.5359	Segersta, Bollnäs kommun	SE
+Oppigården	o	61.2905	16.9960	Söderala, Söderhamns kommun	SE
+Oppigården	o	61.3512	16.6160	Rengsjö, Bollnäs kommun	SE
+Oppigården	o	61.4587	16.4279	Arbrå, Bollnäs kommun	SE
+Oppigården	o	61.5912	17.0256	Njutånger, Hudiksvalls kommun	SE
+Oppigården	o	61.6146	17.1841	Njutånger, Hudiksvalls kommun	SE
+Oppigården	o	61.6256	15.4959	Färila, Ljusdals kommun	SE
+Oppigården	o	61.8067	16.0485	Ljusdal, Ljusdals kommun	SE
+Oppigården	o	61.8248	16.7921	Norrbo, Hudiksvalls kommun	SE
+Oppigården	o	61.8897	15.6089	Färila, Ljusdals kommun	SE
+Oppigården	o	61.9972	15.8486	Ljusdal, Ljusdals kommun	SE
+Oppigården	o	62.0409	15.4571	Ramsjö, Ljusdals kommun	SE
+Oppigården	o	62.0447	14.6273	Älvros, Härjedalens kommun	SE
+Oppigården	o	62.0678	15.7847	Ramsjö, Ljusdals kommun	SE
+Oppigården	o	62.1498	15.6653	Ramsjö, Ljusdals kommun	SE
+Oppigården	o	62.1620	16.3078	Bjuråker, Hudiksvalls kommun	SE
+Oppigården	o	62.1803	15.6561	Ramsjö, Ljusdals kommun	SE
+Oppigården	o	62.3026	14.7634	Överhogdal, Härjedalens kommun	SE
+Oppigården	o	62.3253	15.1242	Haverö, Ånge kommun	SE
+Oppigården	o	63.1586	16.2930	Ragunda kommun	SE
+Oppigården	o	66.0466	21.7676	Råneå, Bodens kommun	SE
+Oppigården	o	66.1733	22.3759	Överkalix kommun	SE
+Oppigårds	o	60.6676	16.6975	Ovansjö, Sandvikens kommun	SE
+Oppigårds	o	61.0626	16.1258	Bollnäs kommun	SE
+Oppigårds	o	61.2339	16.4213	Bollnäs kommun	SE
+Oppigårds	o	61.2965	16.3940	Bollnäs kommun	SE
+Oppigårds	o	61.3160	16.4854	Bollnäs kommun	SE
+Oppigårds	o	61.4075	16.5451	Bollnäs kommun	SE
+Oppistugan	o	59.4288	12.8059	Stavnäs, Arvika kommun	SE
+Oppistugan	o	61.7608	17.0241	Hög, Hudiksvalls kommun	SE
+Oppistugas	o	60.5921	16.5613	Ovansjö, Sandvikens kommun	SE
+Oppistugus	o	61.2598	16.5274	Hanebo, Bollnäs kommun	SE
+Oppisveden	o	61.9116	17.0523	Bergsjö, Nordanstigs kommun	SE
+Oppitorpen	o	63.4932	13.1085	Kall, Åre kommun	SE
+Oppivisan	o	63.0884	16.3205	Ragunda kommun	SE
+Oppiåkern	o	66.1007	22.4889	Töre, Kalix kommun	SE
+Oppklacken	o	57.9301	15.5474	Kisa, Kinda kommun	SE
+Oppkulla	o	57.3158	15.6514	Virserum, Hultsfreds kommun	SE
+Oppli	o	61.9593	15.7910	Ljusdal, Ljusdals kommun	SE
+Opplund	o	58.2268	15.1904	Åsbo, Boxholms kommun	SE
+Opplund	o	59.9344	18.2388	Knutby, Uppsala kommun	SE
+Opplunda	o	57.8425	15.2457	Sund, Ydre kommun	SE
+Opplunda	o	58.1156	15.4326	Ulrika, Linköpings kommun	SE
+Opplunda	o	58.2468	15.5120	Nykil, Linköpings kommun	SE
+Opplunda	o	58.3609	15.4809	Vikingstad, Linköpings kommun	SE
+Opplunda	o	59.9389	18.2552	Knutby, Uppsala kommun	SE
+Oppmahus	o	55.7376	13.4814	Harlösa, Eslövs kommun	SE
+Oppmanna	o	56.1333	14.3000	Kristianstads kommun	SE
+Oppmedån	o	62.1363	15.6600	Ramsjö, Ljusdals kommun	SE
+Oppmyrheden	o	65.9771	22.6971	Töre, Kalix kommun	SE
+Oppreda	o	57.8177	15.2377	Sund, Ydre kommun	SE
+Oppredatorpet	o	57.8037	15.2587	Sund, Ydre kommun	SE
+Oppreva	o	58.4446	15.8476	Törnevalla, Linköpings kommun	SE
+Oppråby	o	59.7540	16.5243	Romfartuna, Västerås kommun	SE
+Oppsjö	o	60.3497	16.5927	Österfärnebo, Sandvikens kommun	SE
+Oppsjö	o	61.7258	16.6711	Delsbo, Hudiksvalls kommun	SE
+Oppsjö	o	63.3235	17.7838	Skorped, Örnsköldsviks kommun	SE
+Oppsjön	o	59.6640	12.9840	Brunskog, Arvika kommun	SE
+Oppström	o	59.7740	18.0515	Husby-Långhundra, Knivsta kommun	SE
+Oppstu	o	59.1113	15.9712	Österåker, Vingåkers kommun	SE
+Oppstugan	o	57.3908	16.5311	Misterhult, Oskarshamns kommun	SE
+Oppstugan	o	57.9195	15.6849	Västra Eneby, Kinda kommun	SE
+Oppstugan	o	57.9581	15.3912	Norra Vi, Ydre kommun	SE
+Oppstugan	o	59.0648	15.9621	Västra Vingåker, Vingåkers kommun	SE
+Oppstugan	o	59.1335	16.1095	Julita, Katrineholms kommun	SE
+Oppstugan	o	59.2627	12.6643	Långserud, Säffle kommun	SE
+Oppstugan	o	59.3015	16.1586	Öja, Eskilstuna kommun	SE
+Oppstugan	o	59.5992	12.7591	Högerud, Arvika kommun	SE
+Oppstugan	o	59.6083	18.6771	Länna, Norrtälje kommun	SE
+Oppstugan	o	59.6369	18.5201	Riala, Norrtälje kommun	SE
+Oppstugan	o	59.7116	18.7034	Frötuna, Norrtälje kommun	SE
+Oppstugan	o	59.7430	18.7159	Frötuna, Norrtälje kommun	SE
+Oppstus	o	60.1759	16.4088	By, Avesta kommun	SE
+Oppsylta	o	59.4736	17.7138	Kungsängen, Upplands-Bro kommun	SE
+Oppsätter	o	59.9790	13.2216	Lysvik, Sunne kommun	SE
+Oppsättra	o	59.5043	18.4068	Österåker, Österåkers kommun	SE
+Opptorpet	o	59.8792	18.1353	Almunge, Uppsala kommun	SE
+Opptorpet	o	59.8989	18.2874	Knutby, Uppsala kommun	SE
+Opptuna	o	59.3818	17.2466	Ytterselö, Strängnäs kommun	SE
+Oppusa	o	58.8728	17.1093	Runtuna, Nyköpings kommun	SE
+Oppvreta	o	59.5852	16.3601	Dingtuna, Västerås kommun	SE
+Oppäng	o	59.0334	16.4734	Sköldinge, Katrineholms kommun	SE
+Oppänge	o	61.5514	16.9989	Enånger, Hudiksvalls kommun	SE
+Oppängen	o	58.4791	15.7585	Östra Harg, Linköpings kommun	SE
+Oppåker	o	60.3739	17.0023	Hedesunda, Gävle kommun	SE
+Oppåsen	o	63.0329	16.6112	Fors, Ragunda kommun	SE
+Öppestorp	o	56.8500	14.6000	Växjö kommun	SE
+Öppinge	o	56.6749	13.0306	Snöstorp, Halmstads kommun	SE
+Öppom	o	62.6170	17.3351	Ljustorp, Timrå kommun	SE
+Opphaug	o	63.7273	9.6888	Ørland, Trøndelag fylke	NO	358
+Oppaanmäki	o	62.5731	22.5866	Seinäjoki, Södra Österbotten	FI
+Oppdal	o	60.9667	5.2333	Gulen, Vestland fylke	NO
+Oppdalsøyra	o	60.9667	5.2333	Gulen, Vestland fylke	NO
+Oppdøl	o	62.7385	8.5154	Sunndal, Møre og Romsdal	NO
+Oppdøl	o	62.7833	7.5167	Molde, Møre og Romsdal	NO
+Oppdøl	o	68.1794	13.6369	Vestvågøy, Nordland fylke	NO
+Oppe Sundby	o	55.8282	12.0777	Frederikssund Kommune, Huvudstadsregionen	DK
+Oppegård	o	59.0724	10.4382	Færder, Vestfold fylke	NO
+Oppegård	o	59.7670	10.8129	Nordre Follo, Akershus fylke	NO
+Oppelstrup	o	56.9491	9.9914	Ålborg Kommune, Nordjylland	DK
+Oppen	o	60.1667	10.2000	Ringerike, Buskerud	NO
+Oppheim	o	60.2333	6.2000	Ullensvang, Vestland fylke	NO
+Oppheim	o	60.6721	8.6814	Ål, Buskerud	NO
+Opphus	o	61.3301	11.2567	Stor-Elvdal, Innlandet fylke	NO
+Oppland	o	64.3377	10.8649	Flatanger, Trøndelag fylke	NO
+Oppløya	o	64.7992	11.8468	Nærøysund, Trøndelag fylke	NO
+Oppmyre	o	68.9000	15.0833	Øksnes, Nordland fylke	NO
+Oppsal	o	58.1651	7.1915	Lyngdal, Agder fylke	NO
+Oppsal	o	59.9013	11.0924	Rælingen, Akershus fylke	NO
+Oppsal	o	60.3000	10.6500	Lunner, Akershus fylke	NO
+Oppsal	o	61.4333	10.2333	Ringebu, Innlandet fylke	NO
+Oppsal	o	62.1167	5.7333	Vanylven, Møre og Romsdal	NO
+Oppsal	o	63.1833	8.8833	Heim, Trøndelag fylke	NO
+Oppsetgrenda	o	60.9435	11.5239	Elverum, Innlandet fylke	NO
+Oppvestby	o	59.8705	11.0836	Rælingen, Akershus fylke	NO
+Oppåkermoen	o	60.1793	11.5160	Nes, Akershus fylke	NO
+Oppåpta	o	58.2334	6.8624	Kvinesdal, Agder fylke	NO
+Opp-Grycken	v	60.2939	14.4675	Nås, Vansbro kommun	SE
+Oppboga strömmar	v	59.4264	15.5469	Fellingsbro, Lindesbergs kommun	SE
+Oppebyviken	v	58.9091	16.7374	Husby-Oppunda, Nyköpings kommun	SE
+Oppersta viken	v	57.1911	16.4552	Döderhult, Oskarshamns kommun	SE
+Oppfjärden	v	56.9740	16.0815	Bäckebo, Nybro kommun	SE
+Oppre sand	v	57.0365	16.5098	Mönsterås kommun	SE
+Oppsäll	v	58.4126	16.8131	Sankt Anna, Söderköpings kommun	SE

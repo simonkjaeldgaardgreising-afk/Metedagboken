@@ -1,0 +1,302 @@
++
+Sand	T	49.9858	10.5862	Bayern	DE	3181
+Sand	T	59.4847	6.2511	Rogaland fylke	NO	1245
+Sand	T	48.3832	7.6123	Grand Est	FR	1134
+Sand	T	60.3922	11.5403	Innlandet fylke	NO	946
+Sand	T	47.4408	8.4785	Zürich	CH	879
+Lilla Sand	o	59.1363	15.6514	Lännäs, Örebro kommun	SE
+Lilla Sand	o	59.2966	15.7726	Götlunda, Arboga kommun	SE
+Lilla Sand	o	60.0888	14.8743	Grangärde, Ludvika kommun	SE
+Norra Sand	o	59.2751	12.7777	Gillberga, Säffle kommun	SE
+Norra Sand	o	59.4663	12.0299	Holmedal, Årjängs kommun	SE
+Norra Sand	o	60.2486	13.0255	Fryksände, Torsby kommun	SE
+Sand	o	57.4760	14.9250	Näsby, Vetlanda kommun	SE
+Sand	o	57.7913	13.6865	Gullered, Ulricehamns kommun	SE
+Sand	o	57.8339	15.5829	Tidersrum, Kinda kommun	SE
+Sand	o	57.8683	11.7038	Lycke, Kungälvs kommun	SE
+Sand	o	57.8756	16.7473	Loftahammar, Västerviks kommun	SE
+Sand	o	58.0157	15.4195	Kisa, Kinda kommun	SE
+Sand	o	58.1448	15.5184	Nykil, Linköpings kommun	SE
+Sand	o	58.1783	12.0808	Hjärtum, Lilla Edets kommun	SE
+Sand	o	58.1836	14.7239	Stora Åby, Ödeshögs kommun	SE
+Sand	o	58.2537	14.8010	Rök, Ödeshögs kommun	SE
+Sand	o	58.2655	15.7050	Vårdnäs, Linköpings kommun	SE
+Sand	o	58.2883	12.7953	Hyringa, Grästorps kommun	SE
+Sand	o	58.3150	15.6645	Vist, Linköpings kommun	SE
+Sand	o	58.3985	15.9631	Örtomta, Linköpings kommun	SE
+Sand	o	58.4022	15.2954	Västerlösa, Linköpings kommun	SE
+Sand	o	58.4219	15.8816	Askeby, Linköpings kommun	SE
+Sand	o	58.4611	15.6418	Rystad, Linköpings kommun	SE
+Sand	o	58.5058	12.2104	Frändefors, Vänersborgs kommun	SE
+Sand	o	58.5186	12.0385	Ödeborg, Färgelanda kommun	SE
+Sand	o	58.5667	11.7057	Hede, Munkedals kommun	SE
+Sand	o	58.5797	16.0339	Norrköping, Norrköpings kommun	SE
+Sand	o	58.6965	12.0443	Högsäter, Färgelanda kommun	SE
+Sand	o	58.6989	12.3409	Ör, Melleruds kommun	SE
+Sand	o	58.7182	12.0623	Järbo, Färgelanda kommun	SE
+Sand	o	58.7264	11.8898	Lerdal, Färgelanda kommun	SE
+Sand	o	58.7310	12.2501	Dalskog, Melleruds kommun	SE
+Sand	o	58.7498	17.1164	Svärta, Nyköpings kommun	SE
+Sand	o	58.7678	15.5944	Hällestad, Finspångs kommun	SE
+Sand	o	58.7720	14.0881	Fredsberg, Töreboda kommun	SE
+Sand	o	58.7729	12.1292	Järbo, Färgelanda kommun	SE
+Sand	o	58.7746	12.3398	Dalskog, Melleruds kommun	SE
+Sand	o	58.7844	14.9671	Hammar, Askersunds kommun	SE
+Sand	o	58.8081	15.8970	Risinge, Finspångs kommun	SE
+Sand	o	58.8394	11.8913	Rölanda, Dals-Ed kommun	SE
+Sand	o	58.8407	12.5346	Ånimskog, Åmåls kommun	SE
+Sand	o	58.8701	12.1781	Ödskölt, Bengtsfors kommun	SE
+Sand	o	58.8748	11.7843	Töftedal, Dals-Ed kommun	SE
+Sand	o	58.9101	12.1254	Steneby, Bengtsfors kommun	SE
+Sand	o	58.9160	12.0358	Dals-Ed kommun	SE
+Sand	o	58.9265	12.4345	Tisselskog, Bengtsfors kommun	SE
+Sand	o	58.9584	12.5258	Fröskog, Åmåls kommun	SE
+Sand	o	58.9858	11.7027	Töftedal, Dals-Ed kommun	SE
+Sand	o	59.0036	12.2004	Ärtemark, Bengtsfors kommun	SE
+Sand	o	59.0138	14.8924	Viby, Hallsbergs kommun	SE
+Sand	o	59.0231	12.6325	Tösse, Åmåls kommun	SE
+Sand	o	59.0397	13.1547	Ölserud, Säffle kommun	SE
+Sand	o	59.0486	11.9877	Håbol, Dals-Ed kommun	SE
+Sand	o	59.0494	12.2183	Ärtemark, Bengtsfors kommun	SE
+Sand	o	59.0623	11.8484	Nössemark, Dals-Ed kommun	SE
+Sand	o	59.0846	12.7911	Tveta, Säffle kommun	SE
+Sand	o	59.0893	12.0824	Ärtemark, Bengtsfors kommun	SE
+Sand	o	59.0901	12.7294	Åmål, Åmåls kommun	SE
+Sand	o	59.0952	12.6492	Mo, Åmåls kommun	SE
+Sand	o	59.1024	15.4635	Asker, Örebro kommun	SE
+Sand	o	59.1151	12.1761	Ärtemark, Bengtsfors kommun	SE
+Sand	o	59.1544	12.2180	Vårvik, Bengtsfors kommun	SE
+Sand	o	59.1814	18.6855	Nämdö, Värmdö kommun	SE
+Sand	o	59.1834	12.5009	Svanskog, Säffle kommun	SE
+Sand	o	59.1835	12.1998	Vårvik, Bengtsfors kommun	SE
+Sand	o	59.1881	12.9017	Kila, Säffle kommun	SE
+Sand	o	59.1997	12.5377	Svanskog, Säffle kommun	SE
+Sand	o	59.2180	12.4813	Svanskog, Säffle kommun	SE
+Sand	o	59.2362	11.9898	Blomskog, Årjängs kommun	SE
+Sand	o	59.2429	16.1505	Öja, Eskilstuna kommun	SE
+Sand	o	59.2502	12.7890	Kila, Säffle kommun	SE
+Sand	o	59.2659	18.6521	Värmdö kommun	SE
+Sand	o	59.2746	12.6652	Långserud, Säffle kommun	SE
+Sand	o	59.2794	11.9870	Blomskog, Årjängs kommun	SE
+Sand	o	59.3137	13.0515	Ed, Grums kommun	SE
+Sand	o	59.3349	11.9683	Blomskog, Årjängs kommun	SE
+Sand	o	59.3580	12.1528	Silbodal, Årjängs kommun	SE
+Sand	o	59.3608	12.1997	Sillerud, Årjängs kommun	SE
+Sand	o	59.3818	12.1375	Silbodal, Årjängs kommun	SE
+Sand	o	59.3923	11.9385	Holmedal, Årjängs kommun	SE
+Sand	o	59.4030	12.1489	Silbodal, Årjängs kommun	SE
+Sand	o	59.4228	11.8334	Västra Fågelvik, Årjängs kommun	SE
+Sand	o	59.4383	12.8150	Stavnäs, Arvika kommun	SE
+Sand	o	59.4503	11.8399	Västra Fågelvik, Årjängs kommun	SE
+Sand	o	59.4548	11.8091	Västra Fågelvik, Årjängs kommun	SE
+Sand	o	59.4663	11.9617	Holmedal, Årjängs kommun	SE
+Sand	o	59.4663	14.0120	Ölme, Kristinehamns kommun	SE
+Sand	o	59.5074	11.9438	Holmedal, Årjängs kommun	SE
+Sand	o	59.5562	17.3051	Löt, Enköpings kommun	SE
+Sand	o	59.5994	12.8953	Brunskog, Arvika kommun	SE
+Sand	o	59.6112	12.3521	Älgå, Arvika kommun	SE
+Sand	o	59.6618	12.6376	Arvika kommun	SE
+Sand	o	59.7708	17.6512	Alsike, Knivsta kommun	SE
+Sand	o	59.7861	12.7761	Mangskog, Arvika kommun	SE
+Sand	o	59.8892	14.9661	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sand	o	59.9056	16.3504	Västerfärnebo, Sala kommun	SE
+Sand	o	59.9375	13.6744	Norra Råda, Hagfors kommun	SE
+Sand	o	59.9656	18.8648	Väddö, Norrtälje kommun	SE
+Sand	o	60.0084	13.1524	Lysvik, Sunne kommun	SE
+Sand	o	60.0115	13.0854	Lysvik, Sunne kommun	SE
+Sand	o	60.0331	13.2392	Lysvik, Sunne kommun	SE
+Sand	o	60.0556	13.1880	Lysvik, Sunne kommun	SE
+Sand	o	60.2986	12.7187	Östmark, Torsby kommun	SE
+Sand	o	60.3472	12.6817	Östmark, Torsby kommun	SE
+Sand	o	60.3516	13.3323	Norra Ny, Torsby kommun	SE
+Sand	o	60.9172	17.0900	Hamrånge, Gävle kommun	SE
+Sand	o	60.9428	16.3455	Ockelbo kommun	SE
+Sand	o	61.9335	17.1435	Harmånger, Nordanstigs kommun	SE
+Sand	o	62.5358	16.6459	Stöde, Sundsvalls kommun	SE
+Sand	o	62.9088	18.0289	Skog, Kramfors kommun	SE
+Sand	o	63.1694	18.3548	Nätra, Örnsköldsviks kommun	SE
+Sand	o	63.2507	17.1702	Ed, Sollefteå kommun	SE
+Sand	o	63.6674	20.0120	Hörnefors, Umeå kommun	SE
+Sand	o	63.7558	20.2979	Umeå kommun	SE
+Sand	o	63.7967	14.3474	Föllinge, Krokoms kommun	SE
+Sand	o	64.0003	14.2336	Hotagen, Krokoms kommun	SE
+Sand	o	64.0247	20.0229	Umeå kommun	SE
+Stora Sand	o	59.1395	15.6422	Lännäs, Örebro kommun	SE
+Stora Sand	o	59.2995	15.7747	Götlunda, Arboga kommun	SE
+Södra Sand	o	59.0294	18.4282	Ornö, Haninge kommun	SE
+Södra Sand	o	59.2713	12.7821	Gillberga, Säffle kommun	SE
+Södra Sand	o	59.4649	12.0299	Holmedal, Årjängs kommun	SE
+Södra Sand	o	60.2157	13.0226	Fryksände, Torsby kommun	SE
+Södra sand	o	58.0312	15.2785	Malexander, Boxholms kommun	SE
+Östra Sand	o	55.9500	14.3167	Kristianstads kommun	SE
+Östra sand	o	58.4753	15.2653	Älvestad, Motala kommun	SE
+Sand	o	59.0507	9.7289	Porsgrunn, Telemark fylke	NO
+Sand	o	59.0848	10.9284	Hvaler, Østfold fylke	NO
+Sand	o	59.0885	10.4317	Færder, Vestfold fylke	NO
+Sand	o	59.4548	10.3612	Holmestrand, Vestfold fylke	NO
+Sand	o	59.6667	11.2500	Indre Østfold, Østfold fylke	NO
+Sand	o	60.1543	11.1284	Ullensaker, Akershus fylke	NO
+Sand	o	63.9000	10.9167	Steinkjer, Trøndelag fylke	NO
+Sand	o	67.2077	14.9450	Bodø, Nordland fylke	NO
+Sand	o	68.1000	13.1500	Flakstad, Nordland fylke	NO
+Sand	o	68.3167	13.8833	Vestvågøy, Nordland fylke	NO
+Sand	o	68.4333	14.6167	Hadsel, Nordland fylke	NO
+Sand	o	68.5500	16.3167	Tjeldsund, Troms fylke	NO
+Sand	o	68.9506	16.6606	Harstad, Troms fylke	NO
+Sand	o	69.3914	18.6085	Balsfjord, Troms fylke	NO
+Sand	o	69.5375	17.9102	Senja, Troms fylke	NO
+Sand	o	69.9986	23.0972	Alta, Finnmark fylke	NO
+Sand	v	57.1742	16.5561	Döderhult, Oskarshamns kommun	SE
+Sand	v	58.2621	16.8686	Gryt, Valdemarsviks kommun	SE
+Sand	v	58.3213	16.8032	Sankt Anna, Söderköpings kommun	SE
+Sand	v	62.2857	15.7068	Ramsjö, Ljusdals kommun	SE
+Södra Sandby	T	55.7082	13.3438	Lunds kommun	SE	6306
+Sandared	T	57.7141	12.8001	Borås kommun	SE	2993
+Sandarne	T	61.2604	17.1743	Söderhamns kommun	SE	1681
+Sandskogen	T	55.7590	12.9828	Kävlinge kommun	SE	689
+Sandhem	T	57.9851	13.7657	Mullsjö kommun	SE	673
+Sandhult	T	57.7705	12.8143	Borås kommun	SE	563
+Sandslån	T	63.0144	17.8044	Kramfors kommun	SE
+Sandakan	T	5.8402	118.1179	Sabah	MY	439050
+Sandton	T	-26.1040	28.0540	Gauteng	ZA	222415
+Sandachō	T	34.8844	135.2269	Hyogo prefektur	JP	132858
+Sandy Springs	T	33.9243	-84.3785	Georgia	US	105330
+Sandy Hills	T	40.5811	-111.8508	Utah	US	89575
+Sandy	T	40.5916	-111.8841	Utah	US	87461
+Sandnes	T	58.8524	5.7352	Rogaland fylke	NO	85386
+Sandu	T	19.7894	109.2150	Hainan	CN	76757
+Sandefjord	T	59.1312	10.2166	Vestfold fylke	NO	64345
+Sandaohezi	T	44.3260	85.6201	Xinjiang	CN	60129
+Sandīla	T	27.0699	80.5150	Uttar Pradesh	IN	53182
+Sandwīp	T	22.5141	91.4549	Chittagong	BD	52152
+Sandıklı	T	38.4647	30.2695	Afyonkarahisar	TR	42981
+Sandūr	T	15.0861	76.5469	Karnataka	IN	37431
+Sandaoling Lutiankuang Wuqi Nongchang	T	43.0148	92.8828	Xinjiang	CN	30513
+Sandanski	T	41.5667	23.2833	Blagoevgrad	BG	28510
+Sandusky	T	41.4489	-82.7080	Ohio	US	25212
+Sandomir	T	50.6827	21.7490	Święty Krzyż	PL	25087	Sandomierz
+Sāndi	T	27.2887	79.9519	Uttar Pradesh	IN	25008
+Sandyford	T	53.2747	-6.2253	Leinster	IE	22288
+Sandhurst	T	51.3468	-0.7865	England	GB	20803
+Sandown	T	50.6516	-1.1610	England	GB	20155
+Sand Springs	T	36.1398	-96.1089	Oklahoma	US	19783
+Sandbach	T	53.1452	-2.3625	England	GB	17976
+Sandalfoot Cove	T	26.3386	-80.1869	Florida	US	16582
+Sandhausen	T	49.3428	8.6592	Baden-Württemberg	DE	14336
+Sandringham	T	-36.8882	174.7302	Auckland	NZ	12930
+Sanderstead	T	51.3359	-0.0778	England	GB	12777
+Sandy Hill	T	45.4252	-75.6786	Ontario	CA	12490
+Sandy Bay	T	-42.8945	147.3244	Tasmanien	AU	11727
+Sandy	T	52.1293	-0.2893	England	GB	11657
+Sandringham	T	-37.9522	145.0113	Victoria	AU	10926
+Sandy	T	45.3973	-122.2615	Oregon	US	10644
+Sandoná	T	1.2863	-77.4692	Nariño	CO	10401
+Sande	T	53.5049	8.0142	Niedersachsen	DE	9359
+Sandymount	T	53.3282	-6.2222	Leinster	IE	8967
+Sandpoint	T	48.2766	-116.5533	Idaho	US	7835
+Sande	T	41.7019	-8.3925	Braga	PT	7789
+Sándorfalva	T	46.3609	20.0989	Csongrád	HU	7738
+Sandys Parish	T	32.2964	-64.8693	Sandys	BM	7653
+Sandston	T	37.5235	-77.3158	Virginia	US	7571
+Sandwich	T	41.6459	-88.6217	Illinois	US	7366
+Sandersdorf	T	51.6284	12.2649	Sachsen-Anhalt	DE	6580
+Sandim	T	41.0351	-8.5070	Porto	PT	6449
+Sandown	T	-26.1058	28.0618	Gauteng	ZA	6354
+Sandrigo	T	45.6608	11.5892	Veneto	IT	6333
+Sândominic	T	46.5840	25.7803	Harghita County	RO	6306
+Sandtown-Winchester	T	39.3038	-76.6426	Maryland	US	6162
+Sandown	T	42.9287	-71.1870	New Hampshire	US	5827
+Sandstone Valley	T	51.1381	-114.0937	Alberta	CA	5795
+Sandnessjøen	T	66.0217	12.6316	Nordland fylke	NO	5778
+Sandersville	T	32.9815	-82.8101	Georgia	US	5752
+Sandkulla	T	60.3036	25.0441	Nyland	FI	5333	Hiekkaharju
+Sandiat Centro	T	17.0729	121.6375	Cagayandalen	PH	4910
+Sandwich	T	51.2722	1.3378	England	GB	4851
+Sandhurst	T	-38.0810	145.2077	Victoria	AU	4838
+Sandgate	T	-27.3220	153.0695	Queensland	AU	4837
+Sandviken	T	63.0848	21.6172	Österbotten	FI	4700	Hietalahti
+Sandy Bay	T	18.4485	-78.0732	Hanover	JM	4520
+Sand Bluff	T	19.3179	-81.0880		KY	4446
+Sănduleni	T	46.4500	26.7333	Bacău	RO	4287
+Sanddrif	T	-33.9830	23.9958	Östra Kapprovinsen	ZA	4065
+Sandata	T	46.2708	41.7583	Rostov oblast	RU	4047
+Sandolândia	T	-12.5372	-49.9250	Tocantins	BR	3873
+Sandégué	T	7.9538	-3.5801	Zanzan	CI	3852
+Sandstone Point	T	-27.0837	153.1324	Queensland	AU	3831
+Sandovo	T	58.4642	36.4153	Tver	RU	3807
+Sandıklı	T	37.8451	27.7327	Aydın	TR	3798
+Sandia	T	-14.3214	-69.4654	Puno	PE	3675
+Sandovalina	T	-22.4561	-51.7631	São Paulo	BR	3645
+Sandolot	T	9.1047	123.0194	Centrala Visayas	PH	3641
+Sandillon	T	47.8451	2.0316	Centre-Val de Loire	FR	3611
+Sandy Ground	T	18.0585	-63.0994		MF	3493
+Sandayong Sur	T	10.4958	123.9989	Centrala Visayas	PH	3389
+Sandia Heights	T	35.1770	-106.4914	New Mexico	US	3193
+Sandy Point Town	T	17.3591	-62.8486	Saint Anne Sandy Point	KN	3140
+Sandwich	T	41.7590	-70.4939	Massachusetts	US	2962
+Sandberg	T	50.3482	10.0081	Bayern	DE	2890
+Sandstone	T	46.1311	-92.8674	Minnesota	US	2768
+Sands Point	T	40.8518	-73.7187	New York	US	2752
+Sandusky	T	43.4203	-82.8297	Michigan	US	2596
+Sandweiler	T	49.6147	6.2222	Luxembourg	LU	2522
+Sand Hill	T	40.3595	-76.4316	Pennsylvania	US	2496
+Sandougou Soba	T	7.6010	-7.4792	Montagnes	CI	2483
+Sandane	T	61.7728	6.2150	Vestland fylke	NO	2447
+Sandy Beach	T	-30.1468	153.1924	New South Wales	AU	2232
+Sandrà	T	45.4607	10.7869	Veneto	IT	2219
+Sand Hill	T	17.6404	-88.3683	Belize	BZ	2168
+Sandford	T	51.3323	-2.8312	England	GB	2135
+Sandersleben	T	51.6775	11.5679	Sachsen-Anhalt	DE	2085
+Sandy Valley	T	35.8169	-115.6322	Nevada	US	2051
+Sandpits	T	36.1397	-5.3562		GI	2020
+Sandsund	T	63.6476	22.7298	Österbotten	FI	1998
+Sandrégué	T	10.0504	-5.8187	Savanes	CI	1987
+Sănduleşti	T	46.5833	23.7167	Cluj	RO	1856
+Sandford	T	-42.9333	147.5000	Tasmanien	AU	1834
+Ṣandala	T	32.5224	35.3239	Norra distriktet	IL	1817
+Sandstedt	T	53.3598	8.5214	Niedersachsen	DE	1808
+Sandigliano	T	45.5220	8.0766	Piedmont	IT	1645
+Sandesneben	T	53.6888	10.4866	Schleswig-Holstein	DE	1620
+Sandgerði	T	64.0376	-22.7080	Södra halvön	IS	1609
+Sandridge	T	51.7809	-0.3052	England	GB	1500
+Sandy	T	41.1078	-78.7711	Pennsylvania	US	1429
+Sand Lake	T	44.3192	-83.6847	Michigan	US	1412
+Sande kommun	T	59.5868	10.2081	Vestfold fylke	NO	1389	Sande
+Sandbank	T	55.9820	-4.9497	Skottland	GB	1380
+Sandékou	T	8.0845	-4.4174	Vallée du Bandama	CI	1371
+Sandwich	T	43.7903	-71.4112	New Hampshire	US	1370
+Sandonokaha	T	8.9422	-5.6957	Savanes	CI	1298
+Sandougou	T	7.6864	-4.2181	Lacs	CI	1280
+Sand Pits	T	47.5666	-52.7313	Newfoundland och Labrador	CA	1273
+Sandringham	T	-33.9945	151.1391	New South Wales	AU	1237
+Sandoval	T	38.6156	-89.1142	Illinois	US	1230
+Sandwick	T	60.0000	-1.2500	Skottland	GB	1217
+Sandia Knolls	T	35.1639	-106.3114	New Mexico	US	1208
+Sandau	T	52.7897	12.0458	Sachsen-Anhalt	DE	1093
+Sandy Bay	T	16.3292	-86.5645	Bay Islands	HN	1072
+Sandsli	T	60.3032	5.2855	Vestland fylke	NO	1070
+Sand Point	T	55.3360	-160.5007	Alaska	US	1064
+Sandoukouma	T	7.6839	-4.3100	Lacs	CI	976
+Sandala	T	8.1121	-6.4683	Woroba	CI	951
+Sandon	T	45.3638	12.0426	Veneto	IT	902
+Sand Ridge	T	43.2559	-76.2302	New York	US	849
+Sandbostel	T	53.4093	9.1293	Niedersachsen	DE	842
+Sandisfield	T	42.1126	-73.1432	Massachusetts	US	838
+Sanderson	T	30.1424	-102.3940	Texas	US	837
+Sand Springs	T	32.2826	-101.3510	Texas	US	835
+Sando	T	7.4072	-5.2492	Vallée du Bandama	CI	832
+Sandiébounga	T	6.4955	-4.6267	Comoé District	CI	821
+Sandhaven	T	57.6972	-2.0634	Skottland	GB	820
+Sandallar	T	41.4010	32.2198	Zonguldak	TR	787
+Sandavágur	T	62.0537	-7.1498	Vágar	FO	779
+Sandouville	T	49.4978	0.3175	Normandie	FR	769
+Sandetole	T	43.8656	11.5323	Toscana	IT	760
+Sandy Creek	T	43.6442	-76.0860	New York	US	745
+Sandersville	T	31.7867	-89.0345	Mississippi	US	721
+Sandved	T	55.2630	11.5217	Själland	DK	686
+Sandleheath	T	50.8833	-1.8167	England	GB	680
+Sandwick	T	58.2038	-6.3567	Skottland	GB	660
+Sandover	T	-21.9596	135.5128	Northern Territory	AU	653
+Sandy Lake	T	41.3487	-80.0823	Pennsylvania	US	652
+Sandford	T	50.8098	-3.6637	England	GB	641
+Sandy Hill	T	18.2210	-63.0133		AI	636

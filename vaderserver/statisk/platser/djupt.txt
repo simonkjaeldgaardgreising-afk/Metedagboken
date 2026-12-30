@@ -1,0 +1,367 @@
+Djuptjärn	s	59.7833	15.2333	Örebro	SE
+Djuptjärn	s	59.8333	12.4000	Värmland	SE
+Djuptjärn	s	60.0167	12.4667	Värmland	SE
+Djuptjärn	s	60.1833	15.9167	Dalarna	SE
+Djuptjärn	s	60.2167	15.3667	Dalarna	SE
+Djuptjärn	s	60.6333	15.5000	Dalarna	SE
+Djuptjärn	s	60.6500	15.2167	Dalarna	SE
+Djuptjärn	s	60.8000	16.2333	Dalarna	SE
+Djuptjärn	s	60.9667	14.2000	Dalarna	SE
+Djuptjärn	s	62.6000	15.2500		SE
+Djuptjärn	s	63.8833	18.4500	Västernorrland	SE
+Djuptjärn	s	66.0667	21.5167	Norrbotten	SE
+Djuptjärnarna	s	60.0713	14.8064	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Djuptjärnarna	s	61.2469	15.1377	Ore, Rättviks kommun	SE
+Djuptjärnarna	s	63.5334	17.0634	Ådals-Liden, Sollefteå kommun	SE
+Djuptjärnarna	s	64.5168	17.8948	Lycksele kommun	SE
+Djuptjärnarna	s	64.7082	17.3725	Vilhelmina kommun	SE
+Djuptjärnarna	s	65.3126	18.9091	Malå kommun	SE
+Djuptjärnbäck	a	61.2728	14.0344	Älvdalen, Älvdalens kommun	SE
+Djuptjärnbäcken	a	61.0885	15.8301	Alfta, Ovanåkers kommun	SE
+Djuptjärnbäcken	a	63.2210	17.9393	Boteå, Sollefteå kommun	SE
+Djuptjärnbäcken	a	63.2559	17.9013	Sidensjö, Örnsköldsviks kommun	SE
+Djuptjärnbäcken	a	63.8306	15.0022	Laxsjö, Krokoms kommun	SE
+Djuptjärnbäcken	a	63.8791	14.6293	Laxsjö, Krokoms kommun	SE
+Djuptjärnbäcken	a	63.9003	16.6629	Junsele, Sollefteå kommun	SE
+Djuptjärnbäcken	a	64.0127	17.7070	Åsele kommun	SE
+Djuptjärnbäcken	a	64.2496	19.5508	Degerfors, Vindelns kommun	SE
+Djuptjärnbäcken	a	64.4295	19.1671	Degerfors, Vindelns kommun	SE
+Djuptjärnbäcken	a	64.5637	20.0109	Burträsk, Skellefteå kommun	SE
+Djuptjärnbäcken	a	64.6768	19.6312	Burträsk, Skellefteå kommun	SE
+Djuptjärnbäcken	a	65.2946	21.1887	Piteå kommun	SE
+Djuptjärnbäcken	a	65.6817	22.1566	Nederluleå, Luleå kommun	SE
+Djuptjärnbäcken	a	66.0771	21.5398	Råneå, Bodens kommun	SE
+Djuptjärnen	s	59.4182	12.6859	Stavnäs, Arvika kommun	SE
+Djuptjärnen	s	59.4349	12.7123	Stavnäs, Arvika kommun	SE
+Djuptjärnen	s	59.4868	12.1048	Karlanda, Årjängs kommun	SE
+Djuptjärnen	s	59.4935	11.9838	Holmedal, Årjängs kommun	SE
+Djuptjärnen	s	59.5926	11.7421	Töcksmark, Årjängs kommun	SE
+Djuptjärnen	s	59.5949	12.0709	Karlanda, Årjängs kommun	SE
+Djuptjärnen	s	59.7783	15.2321	Ramsberg, Lindesbergs kommun	SE
+Djuptjärnen	s	59.8240	13.9543	Färnebo, Filipstads kommun	SE
+Djuptjärnen	s	59.9317	14.8468	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Djuptjärnen	s	60.0001	14.9565	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Djuptjärnen	s	60.1830	15.9205	Hedemora kommun	SE
+Djuptjärnen	s	60.2121	15.3653	Norrbärke, Smedjebackens kommun	SE
+Djuptjärnen	s	60.2214	15.2031	Ludvika kommun	SE
+Djuptjärnen	s	60.2248	13.9863	Rämmen, Filipstads kommun	SE
+Djuptjärnen	s	60.2420	13.2879	Norra Ny, Torsby kommun	SE
+Djuptjärnen	s	60.2845	13.2941	Norra Ny, Torsby kommun	SE
+Djuptjärnen	s	60.3433	13.9375	Malung, Malung-Sälens kommun	SE
+Djuptjärnen	s	60.4580	13.2549	Norra Ny, Torsby kommun	SE
+Djuptjärnen	s	60.4938	13.0943	Norra Ny, Torsby kommun	SE
+Djuptjärnen	s	60.5032	16.2789	Torsåker, Hofors kommun	SE
+Djuptjärnen	s	60.5397	12.8433	Södra Finnskoga, Torsby kommun	SE
+Djuptjärnen	s	60.5511	15.3228	Stora Tuna, Borlänge kommun	SE
+Djuptjärnen	s	60.5626	13.6951	Malung, Malung-Sälens kommun	SE
+Djuptjärnen	s	60.5850	15.0856	Gagnef, Gagnefs kommun	SE
+Djuptjärnen	s	60.5952	15.9945	Vika, Falu kommun	SE
+Djuptjärnen	s	60.6236	15.5108	Stora Kopparberg, Falu kommun	SE
+Djuptjärnen	s	60.6531	15.2278	Ål, Leksands kommun	SE
+Djuptjärnen	s	60.7010	16.0920	Sundborn, Falu kommun	SE
+Djuptjärnen	s	60.7548	16.6258	Järbo, Sandvikens kommun	SE
+Djuptjärnen	s	60.7663	14.6516	Siljansnäs, Leksands kommun	SE
+Djuptjärnen	s	60.7670	15.8068	Svärdsjö, Falu kommun	SE
+Djuptjärnen	s	60.7978	16.2466	Svärdsjö, Falu kommun	SE
+Djuptjärnen	s	60.7995	15.2370	Leksand, Leksands kommun	SE
+Djuptjärnen	s	60.8082	15.3030	Leksand, Leksands kommun	SE
+Djuptjärnen	s	60.9106	14.3052	Mora kommun	SE
+Djuptjärnen	s	60.9237	12.7845	Norra Finnskoga, Torsby kommun	SE
+Djuptjärnen	s	60.9558	13.1960	Lima, Malung-Sälens kommun	SE
+Djuptjärnen	s	60.9647	13.9071	Venjan, Mora kommun	SE
+Djuptjärnen	s	60.9666	14.2082	Mora kommun	SE
+Djuptjärnen	s	60.9966	13.3939	Lima, Malung-Sälens kommun	SE
+Djuptjärnen	s	61.0127	13.8132	Venjan, Mora kommun	SE
+Djuptjärnen	s	61.0538	14.1201	Mora kommun	SE
+Djuptjärnen	s	61.0595	14.3052	Mora kommun	SE
+Djuptjärnen	s	61.0613	14.9203	Orsa kommun	SE
+Djuptjärnen	s	61.0639	16.7157	Skog, Ockelbo kommun	SE
+Djuptjärnen	s	61.0942	15.8333	Alfta, Ovanåkers kommun	SE
+Djuptjärnen	s	61.1192	15.0486	Orsa kommun	SE
+Djuptjärnen	s	61.1307	14.4992	Våmhus, Mora kommun	SE
+Djuptjärnen	s	61.1481	13.3314	Transtrand, Malung-Sälens kommun	SE
+Djuptjärnen	s	61.1987	15.9856	Alfta, Ovanåkers kommun	SE
+Djuptjärnen	s	61.2320	13.1632	Transtrand, Malung-Sälens kommun	SE
+Djuptjärnen	s	61.2754	14.0399	Älvdalen, Älvdalens kommun	SE
+Djuptjärnen	s	61.2880	14.0077	Älvdalen, Älvdalens kommun	SE
+Djuptjärnen	s	61.3034	14.4735	Orsa kommun	SE
+Djuptjärnen	s	61.3680	15.4668	Voxna, Ovanåkers kommun	SE
+Djuptjärnen	s	61.3790	13.3044	Älvdalen, Älvdalens kommun	SE
+Djuptjärnen	s	61.3824	15.6039	Ovanåker, Ovanåkers kommun	SE
+Djuptjärnen	s	61.4049	15.0149	Orsa kommun	SE
+Djuptjärnen	s	61.4119	13.3315	Älvdalen, Älvdalens kommun	SE
+Djuptjärnen	s	61.4339	13.0839	Transtrand, Malung-Sälens kommun	SE
+Djuptjärnen	s	61.4776	15.0694	Orsa kommun	SE
+Djuptjärnen	s	61.5639	12.9032	Särna, Älvdalens kommun	SE
+Djuptjärnen	s	61.6028	15.5622	Ovanåker, Ovanåkers kommun	SE
+Djuptjärnen	s	61.6040	15.1290	Hamra, Ljusdals kommun	SE
+Djuptjärnen	s	61.6293	13.1053	Särna, Älvdalens kommun	SE
+Djuptjärnen	s	61.6473	16.8848	Forsa, Hudiksvalls kommun	SE
+Djuptjärnen	s	61.6503	15.2842	Los, Ljusdals kommun	SE
+Djuptjärnen	s	61.6726	15.6873	Färila, Ljusdals kommun	SE
+Djuptjärnen	s	61.7018	15.3103	Los, Ljusdals kommun	SE
+Djuptjärnen	s	61.7121	15.9136	Järvsö, Ljusdals kommun	SE
+Djuptjärnen	s	61.7226	15.3081	Los, Ljusdals kommun	SE
+Djuptjärnen	s	61.7472	12.7986	Särna, Älvdalens kommun	SE
+Djuptjärnen	s	61.8340	12.8603	Idre, Älvdalens kommun	SE
+Djuptjärnen	s	61.8552	17.0920	Ilsbo, Nordanstigs kommun	SE
+Djuptjärnen	s	61.9472	12.3821	Idre, Älvdalens kommun	SE
+Djuptjärnen	s	62.0136	16.0006	Ljusdal, Ljusdals kommun	SE
+Djuptjärnen	s	62.0345	14.8084	Ängersjö, Härjedalens kommun	SE
+Djuptjärnen	s	62.0702	12.9418	Idre, Älvdalens kommun	SE
+Djuptjärnen	s	62.0742	15.6411	Ramsjö, Ljusdals kommun	SE
+Djuptjärnen	s	62.0915	15.9718	Ljusdal, Ljusdals kommun	SE
+Djuptjärnen	s	62.2273	14.0191	Sveg, Härjedalens kommun	SE
+Djuptjärnen	s	62.3087	14.7755	Överhogdal, Härjedalens kommun	SE
+Djuptjärnen	s	62.3407	12.9118	Tännäs, Härjedalens kommun	SE
+Djuptjärnen	s	62.3625	12.8816	Tännäs, Härjedalens kommun	SE
+Djuptjärnen	s	62.4258	15.7107	Borgsjö, Ånge kommun	SE
+Djuptjärnen	s	62.5568	17.7068	Häggdånger, Härnösands kommun	SE
+Djuptjärnen	s	62.6019	15.2372	Bodsjö, Bräcke kommun	SE
+Djuptjärnen	s	62.6480	12.6380	Tännäs, Härjedalens kommun	SE
+Djuptjärnen	s	62.7140	14.2530	Åsarne, Bergs kommun	SE
+Djuptjärnen	s	62.7323	12.9444	Storsjö, Härjedalens kommun	SE
+Djuptjärnen	s	62.7336	14.8148	Bodsjö, Bräcke kommun	SE
+Djuptjärnen	s	62.8062	14.9991	Revsund, Bräcke kommun	SE
+Djuptjärnen	s	62.8524	17.9717	Nora, Kramfors kommun	SE
+Djuptjärnen	s	62.8589	17.3343	Viksjö, Härnösands kommun	SE
+Djuptjärnen	s	62.8632	15.3792	Revsund, Bräcke kommun	SE
+Djuptjärnen	s	62.9819	14.7894	Lockne, Östersunds kommun	SE
+Djuptjärnen	s	62.9925	15.0210	Brunflo, Östersunds kommun	SE
+Djuptjärnen	s	63.0077	15.0196	Brunflo, Östersunds kommun	SE
+Djuptjärnen	s	63.0383	16.0397	Håsjö, Bräcke kommun	SE
+Djuptjärnen	s	63.0505	17.3341	Torsåker, Kramfors kommun	SE
+Djuptjärnen	s	63.0756	15.0526	Brunflo, Östersunds kommun	SE
+Djuptjärnen	s	63.0882	17.5764	Dal, Kramfors kommun	SE
+Djuptjärnen	s	63.1315	17.5498	Överlännäs, Sollefteå kommun	SE
+Djuptjärnen	s	63.1363	18.1223	Vibyggerå, Kramfors kommun	SE
+Djuptjärnen	s	63.2186	17.2668	Sollefteå kommun	SE
+Djuptjärnen	s	63.2196	17.9470	Boteå, Sollefteå kommun	SE
+Djuptjärnen	s	63.2583	17.9133	Sidensjö, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.2649	18.9600	Arnäs, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.2847	18.9708	Arnäs, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.2875	15.0843	Lit, Östersunds kommun	SE
+Djuptjärnen	s	63.4241	16.4843	Edsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.4529	16.3770	Ramsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.4591	17.8959	Anundsjö, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.5244	13.3214	Kall, Åre kommun	SE
+Djuptjärnen	s	63.5540	13.2219	Kall, Åre kommun	SE
+Djuptjärnen	s	63.5632	16.1976	Ramsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.5821	16.0618	Ramsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.6007	17.8306	Anundsjö, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.6052	15.6670	Hammerdal, Strömsunds kommun	SE
+Djuptjärnen	s	63.6336	17.0897	Junsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.6340	18.8666	Gideå, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.6751	12.8780	Kall, Åre kommun	SE
+Djuptjärnen	s	63.6790	19.4573	Nordmaling, Nordmalings kommun	SE
+Djuptjärnen	s	63.6867	12.5075	Kall, Åre kommun	SE
+Djuptjärnen	s	63.6962	12.7119	Kall, Åre kommun	SE
+Djuptjärnen	s	63.6995	17.2185	Junsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.7128	18.6833	Trehörningsjö, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.7160	14.0349	Näskott, Krokoms kommun	SE
+Djuptjärnen	s	63.7439	16.6072	Junsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.7742	18.2613	Björna, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.7810	14.9864	Gåxsjö, Strömsunds kommun	SE
+Djuptjärnen	s	63.7899	17.5951	Anundsjö, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.8097	15.1624	Gåxsjö, Strömsunds kommun	SE
+Djuptjärnen	s	63.8288	19.1594	Bjurholm, Bjurholms kommun	SE
+Djuptjärnen	s	63.8329	15.0133	Laxsjö, Krokoms kommun	SE
+Djuptjärnen	s	63.8403	16.4521	Fjällsjö, Strömsunds kommun	SE
+Djuptjärnen	s	63.8456	15.5063	Ström, Strömsunds kommun	SE
+Djuptjärnen	s	63.8566	15.4229	Ström, Strömsunds kommun	SE
+Djuptjärnen	s	63.8719	18.4434	Björna, Örnsköldsviks kommun	SE
+Djuptjärnen	s	63.8858	14.5946	Laxsjö, Krokoms kommun	SE
+Djuptjärnen	s	63.8920	16.6658	Junsele, Sollefteå kommun	SE
+Djuptjärnen	s	63.9037	15.0804	Ström, Strömsunds kommun	SE
+Djuptjärnen	s	63.9214	17.7890	Åsele kommun	SE
+Djuptjärnen	s	64.0036	18.0800	Fredrika, Åsele kommun	SE
+Djuptjärnen	s	64.0157	17.7326	Åsele kommun	SE
+Djuptjärnen	s	64.0956	18.8140	Örträsk, Lycksele kommun	SE
+Djuptjärnen	s	64.2490	19.5432	Degerfors, Vindelns kommun	SE
+Djuptjärnen	s	64.3752	21.2475	Lövånger, Skellefteå kommun	SE
+Djuptjärnen	s	64.4310	19.3288	Degerfors, Vindelns kommun	SE
+Djuptjärnen	s	64.4317	17.1932	Vilhelmina kommun	SE
+Djuptjärnen	s	64.4352	19.1680	Degerfors, Vindelns kommun	SE
+Djuptjärnen	s	64.4832	15.0697	Frostviken, Strömsunds kommun	SE
+Djuptjärnen	s	64.5477	17.0066	Vilhelmina kommun	SE
+Djuptjärnen	s	64.5683	20.0099	Burträsk, Skellefteå kommun	SE
+Djuptjärnen	s	64.5766	20.4375	Burträsk, Skellefteå kommun	SE
+Djuptjärnen	s	64.6368	15.5474	Dorotea kommun	SE
+Djuptjärnen	s	64.6410	20.5752	Skellefteå kommun	SE
+Djuptjärnen	s	64.6735	18.3974	Lycksele kommun	SE
+Djuptjärnen	s	64.6793	16.6818	Vilhelmina kommun	SE
+Djuptjärnen	s	64.6796	19.6150	Burträsk, Skellefteå kommun	SE
+Djuptjärnen	s	64.6965	16.9746	Vilhelmina kommun	SE
+Djuptjärnen	s	64.7051	18.7529	Lycksele kommun	SE
+Djuptjärnen	s	64.7054	20.8580	Skellefteå kommun	SE
+Djuptjärnen	s	64.7170	20.9542	Skellefteå kommun	SE
+Djuptjärnen	s	64.9078	19.1320	Norsjö kommun	SE
+Djuptjärnen	s	65.2586	16.5578	Stensele, Storumans kommun	SE
+Djuptjärnen	s	65.2957	19.0352	Malå kommun	SE
+Djuptjärnen	s	65.2972	21.1692	Piteå kommun	SE
+Djuptjärnen	s	65.3347	16.1340	Stensele, Storumans kommun	SE
+Djuptjärnen	s	65.3914	19.4246	Arvidsjaur, Arvidsjaurs kommun	SE
+Djuptjärnen	s	65.4361	21.7200	Norrfjärden, Piteå kommun	SE
+Djuptjärnen	s	65.4675	20.5245	Piteå kommun	SE
+Djuptjärnen	s	65.5802	19.7310	Arvidsjaur, Arvidsjaurs kommun	SE
+Djuptjärnen	s	65.6303	21.4393	Nederluleå, Luleå kommun	SE
+Djuptjärnen	s	65.6843	22.1545	Nederluleå, Luleå kommun	SE
+Djuptjärnen	s	65.6905	18.0398	Arjeplog, Arjeplogs kommun	SE
+Djuptjärnen	s	65.7197	19.2685	Arvidsjaur, Arvidsjaurs kommun	SE
+Djuptjärnen	s	65.7253	16.3102	Sorsele kommun	SE
+Djuptjärnen	s	65.7274	20.7666	Älvsby, Älvsbyns kommun	SE
+Djuptjärnen	s	65.7486	19.3980	Arvidsjaur, Arvidsjaurs kommun	SE
+Djuptjärnen	s	65.7991	19.6838	Arvidsjaur, Arvidsjaurs kommun	SE
+Djuptjärnen	s	65.8803	23.1321	Nederkalix, Kalix kommun	SE
+Djuptjärnen	s	65.8877	15.0090	Tärna, Storumans kommun	SE
+Djuptjärnen	s	65.8940	21.9626	Överluleå, Bodens kommun	SE
+Djuptjärnen	s	65.9548	16.3490	Sorsele kommun	SE
+Djuptjärnen	s	66.0276	22.0896	Råneå, Luleå kommun	SE
+Djuptjärnen	s	66.0488	17.9068	Arjeplog, Arjeplogs kommun	SE
+Djuptjärnen	s	66.0546	20.4311	Edefors, Bodens kommun	SE
+Djuptjärnen	s	66.0784	21.5188	Råneå, Bodens kommun	SE
+Djuptjärnen	s	66.1556	20.1367	Jokkmokk, Jokkmokks kommun	SE
+Djuptjärnen	s	66.3208	18.5450	Arjeplog, Arjeplogs kommun	SE
+Djuptjärnen	s	66.3239	20.9480	Edefors, Bodens kommun	SE
+Djuptjärnet	s	59.7745	11.9837	Skillingmark, Eda kommun	SE
+Djuptjärnet	s	59.7899	12.4677	Ny, Arvika kommun	SE
+Djuptjärnet	s	59.8266	12.4161	Eda kommun	SE
+Djuptjärnet	s	60.0102	12.4674	Bogen, Arvika kommun	SE
+Djuptjärnsbäcken	a	60.2077	15.3792	Norrbärke, Smedjebackens kommun	SE
+Djuptjärnsbäcken	a	60.2140	15.2103	Ludvika kommun	SE
+Djuptjärnsbäcken	a	60.7541	16.6397	Järbo, Sandvikens kommun	SE
+Djuptjärnsbäcken	a	61.0613	14.3036	Mora kommun	SE
+Djuptjärnsbäcken	a	61.1222	15.0551	Orsa kommun	SE
+Djuptjärnsbäcken	a	61.6369	16.8993	Forsa, Hudiksvalls kommun	SE
+Djuptjärnsbäcken	a	62.0719	15.6604	Ljusdal, Ljusdals kommun	SE
+Djuptjärnsbäcken	a	63.0865	17.5792	Dal, Kramfors kommun	SE
+Djuptjärnsbäcken	a	63.2179	17.2340	Sollefteå kommun	SE
+Djuptjärnsbäcken	a	63.4397	16.4801	Edsele, Sollefteå kommun	SE
+Djuptjärnsbäcken	a	63.6368	18.8656	Gideå, Örnsköldsviks kommun	SE
+Djuptjärnsbäcken	a	64.0916	18.8445	Örträsk, Lycksele kommun	SE
+Djuptjärnsbäcken	a	64.7020	20.8686	Skellefteå kommun	SE
+Djuptjärnån	a	61.7040	15.6937	Färila, Ljusdals kommun	SE
+Djuptjärnån	a	62.7378	14.8288	Bodsjö, Bräcke kommun	SE
+Djuptotjärnen	s	63.2414	18.3350	Nätra, Örnsköldsviks kommun	SE
+Djupträsk	s	57.2352	18.4621	Gotland	SE
+Djupträsk	s	59.1418	18.3409	Österhaninge, Haninge kommun	SE
+Djupträsk	s	66.5075	16.6869	Arjeplog, Arjeplogs kommun	SE
+Djupträskbäcken	a	64.7099	20.1359	Burträsk, Skellefteå kommun	SE
+Djupträskbäcken	a	65.9666	22.9440	Nederkalix, Kalix kommun	SE
+Djupträskbäcken	a	66.0749	20.8689	Edefors, Bodens kommun	SE
+Djupträsket	s	64.7240	20.0795	Skellefteå kommun	SE
+Djupträsket	s	65.2350	19.9200	Jörn, Skellefteå kommun	SE
+Djupträsket	s	65.4535	19.3735	Arvidsjaur, Arvidsjaurs kommun	SE
+Djupträsket	s	65.6364	20.6624	Älvsby, Älvsbyns kommun	SE
+Djupträsket	s	65.9643	22.9326	Töre, Kalix kommun	SE
+Djupträsket	s	65.9719	22.3005	Råneå, Luleå kommun	SE
+Djupträsket	s	65.9972	20.4554	Edefors, Bodens kommun	SE
+Djupträsket	s	66.0500	22.0167	Norrbotten	SE
+Djupträsket	s	66.0605	20.8757	Edefors, Bodens kommun	SE
+Djupträsket	s	66.0774	22.4441	Töre, Kalix kommun	SE
+Djupträsket	s	66.1370	19.9725	Jokkmokk, Jokkmokks kommun	SE
+Djupträsket	s	66.2016	20.1031	Jokkmokk, Jokkmokks kommun	SE
+Djupträsket	s	66.2412	22.9435	Överkalix kommun	SE
+Djupträsket	s	66.2446	19.7356	Jokkmokk, Jokkmokks kommun	SE
+Djupträsket	s	66.2706	22.9004	Överkalix kommun	SE
+Djupträsket	s	66.2917	22.9108	Överkalix kommun	SE
+Djupträsket	s	66.3617	20.6111	Jokkmokk, Jokkmokks kommun	SE
+Djupträsket	s	66.5058	22.4313	Överkalix kommun	SE
+Djupträskgraven	a	64.7200	20.0912	Skellefteå kommun	SE
+Djupträsktjärnen	s	65.9605	22.9820	Töre, Kalix kommun	SE
+Djupträsktjärnen	s	66.0045	20.4416	Edefors, Bodens kommun	SE
+Lill-Djuptjärnbäcken	a	62.6384	15.2312	Bräcke kommun	SE
+Lill-Djuptjärnen	s	62.6373	15.2256	Bräcke kommun	SE
+Lill-Djuptjärnen	s	62.6696	17.5846	Stigsjö, Härnösands kommun	SE
+Lill-Djuptjärnen	s	63.6098	15.6503	Hammerdal, Strömsunds kommun	SE
+Lill-Djuptjärnen	s	65.3961	19.4198	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Djupträsket	s	65.2341	19.9020	Jörn, Skellefteå kommun	SE
+Lilla Djuptjärnet	s	59.8597	12.2060	Eda kommun	SE
+Lilla Djupträsket	s	66.0897	21.9668	Råneå, Bodens kommun	SE
+Nedre Djuptjärnen	s	65.6774	21.4995	Nederluleå, Luleå kommun	SE
+Stor-Djuptjärnen	s	62.6645	17.5885	Stigsjö, Härnösands kommun	SE
+Stora Djuptjärnet	s	59.8632	12.2016	Eda kommun	SE
+Västra Djuptjärnen	s	60.9247	15.1817	Rättvik, Rättviks kommun	SE
+Östra Djuptjärnen	s	60.9256	15.1858	Rättvik, Rättviks kommun	SE
+Övre Djuptjärnen	s	60.8004	16.2372	Svärdsjö, Falu kommun	SE
+Övre Djuptjärnen	s	65.6734	21.5119	Nederluleå, Luleå kommun	SE
+Djuptjenn	s	58.4964	8.3717	Birkenes, Agder fylke	NO
+Djuptjenn	s	58.6531	8.8814	Tvedestrand, Agder fylke	NO
+Djuptjenn	s	59.6752	11.7383	Aurskog-Høland, Akershus fylke	NO
+Djuptjennbekken	a	60.1068	11.8887	Sør-Odal, Innlandet fylke	NO
+Djuptjennbekken	a	60.1677	11.7009	Sør-Odal, Innlandet fylke	NO
+Djuptjennet	s	60.0213	11.5424	Aurskog-Høland, Akershus fylke	NO
+Djuptjennet	s	60.4470	11.5241	Nord-Odal, Innlandet fylke	NO
+Djuptjennsbekken	a	60.3928	11.7398	Nord-Odal, Innlandet fylke	NO
+Djuptjern	s	59.2896	11.5012	Rakkestad, Østfold fylke	NO
+Djuptjern	s	59.6495	9.7956	Kongsberg, Buskerud	NO
+Djuptjern	s	60.3669	11.1178	Eidsvoll, Akershus fylke	NO
+Djuptjern,nordre	s	60.1222	11.8645	Sør-Odal, Innlandet fylke	NO
+Djuptjern,s	s	60.1138	11.8760	Sør-Odal, Innlandet fylke	NO
+Djuptjerna	s	58.7875	9.0385	Gjerstad, Agder fylke	NO
+Djuptjernbekken	a	61.1454	9.6576	Nord-Aurdal, Innlandet fylke	NO
+Djuptjernet	s	60.1650	11.7169	Sør-Odal, Innlandet fylke	NO
+Djuptjernet	s	60.5090	8.7179	Nesbyen, Buskerud	NO
+Djuptjernet,nedre	s	61.1518	9.6373	Nord-Aurdal, Innlandet fylke	NO
+Djuptjødn	s	58.4984	6.6150	Flekkefjord, Agder fylke	NO
+Djuptjødn	s	58.5060	6.7223	Sirdal, Agder fylke	NO
+Djuptjødne	s	60.6743	8.0409	Hol, Buskerud	NO
+Djuptjønn	s	58.7295	8.3707	Åmli, Agder fylke	NO
+Djuptjønn	s	59.0825	8.4374	Nissedal, Telemark fylke	NO
+Djuptjønna	s	62.4220	10.8283	Tolga, Innlandet fylke	NO
+Djuptjønna	s	62.9834	9.9460	Orkland, Trøndelag fylke	NO
+Djuptjønna	s	65.4863	14.2994	Hattfjelldal, Nordland fylke	NO
+Djuptjønna	s	65.6783	14.0167	Hattfjelldal, Nordland fylke	NO
+Djuptjønnan	s	62.4135	11.7126	Røros, Trøndelag fylke	NO
+Djuptjønnbekken	a	61.5513	12.5027	Trysil, Innlandet fylke	NO
+Djuptjønnbekken	a	62.5520	11.7560	Røros, Trøndelag fylke	NO
+Djuptjønnbekken	a	63.6238	10.2896	Trøndelag fylke	NO
+Djuptjønne	s	61.9426	10.0214	Folldal, Innlandet fylke	NO
+Djuptjønnsbekken	a	62.6712	11.4790	Røros, Trøndelag fylke	NO
+Djuptjørn	s	58.3406	6.4186	Sokndal, Rogaland fylke	NO
+Djuptjørn	s	58.8011	8.1045	Åmli, Agder fylke	NO
+Djuptjørn	s	59.0344	8.4175	Nissedal, Telemark fylke	NO
+Djuptjørn	s	59.3951	7.1814	Bykle, Agder fylke	NO
+Djuptjørn	s	59.7356	9.1708	Notodden, Telemark fylke	NO
+Djuptjørna	s	62.2705	12.2353	Engerdal, Innlandet fylke	NO
+Djuptjørna	s	62.3279	10.3546	Tynset, Innlandet fylke	NO
+Djuptjørna	s	62.6462	11.5039	Røros, Trøndelag fylke	NO
+Djuptjørna	s	62.6894	11.3923	Røros, Trøndelag fylke	NO
+Djuptjørna	s	62.7459	11.2341	Holtålen, Trøndelag fylke	NO
+Djuptjørna	s	62.9633	11.9019	Tydal, Trøndelag fylke	NO
+Djuptjørna	s	63.1237	10.6799	Midtre Gauldal, Trøndelag fylke	NO
+Djuptjørna	s	63.3737	8.8836	Heim, Trøndelag fylke	NO
+Djuptjørna	s	63.7760	10.9489	Inderøy, Trøndelag fylke	NO
+Djuptjørna	s	64.0308	12.4078	Snåase - Snåsa, Trøndelag fylke	NO
+Djuptjørna	s	64.0815	13.8531	Lierne, Trøndelag fylke	NO
+Djuptjørna	s	64.0841	10.2355	Åfjord, Trøndelag fylke	NO
+Djuptjørna	s	64.1704	13.0575	Snåase - Snåsa, Trøndelag fylke	NO
+Djuptjørna	s	64.2084	13.9341	Lierne, Trøndelag fylke	NO
+Djuptjørna	s	64.4492	12.9673	Grong, Trøndelag fylke	NO
+Djuptjørna	s	64.6257	11.8949	Overhalla, Trøndelag fylke	NO
+Djuptjørna	s	64.7883	13.4802	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Djuptjørna	s	64.7961	12.9836	Namsskogan, Trøndelag fylke	NO
+Djuptjørna	s	65.1308	13.2552	Grane, Nordland fylke	NO
+Djuptjørna	s	65.6089	14.2107	Hattfjelldal, Nordland fylke	NO
+Djuptjørna	s	66.4390	14.1114	Rana, Nordland fylke	NO
+Djuptjørna,l	s	62.5959	10.1821	Tynset, Innlandet fylke	NO
+Djuptjørnelva	a	64.1421	13.0622	Snåase - Snåsa, Trøndelag fylke	NO
+Djupträsk	s	60.1192	24.0702	Nyland	FI
+Nedre Djuptjern	s	60.2805	10.0672	Ringerike, Buskerud	NO
+Stor-Djuptjørna	s	62.5929	10.1863	Tynset, Innlandet fylke	NO
+Øvre Djuptjern	s	60.2807	10.0755	Ringerike, Buskerud	NO
+Øvre Djuptjernet	s	60.5058	8.6817	Nore og Uvdal, Buskerud	NO
+Øvre Djuptjernet	s	61.1549	9.6217	Nord-Aurdal, Innlandet fylke	NO
+Djuptjärn	o	61.4355	13.0840	Transtrand, Malung-Sälens kommun	SE
+Djuptjärn	o	63.7186	18.7082	Trehörningsjö, Örnsköldsviks kommun	SE
+Djuptjärn	o	65.8751	23.1394	Nederkalix, Kalix kommun	SE
+Djuptjärnbo	o	60.6611	15.2253	Ål, Leksands kommun	SE
+Djuptjärntorpet	o	63.6036	15.6641	Hammerdal, Strömsunds kommun	SE
+Djuptorp	o	59.4308	16.6392	Sundby, Eskilstuna kommun	SE
+Djuptorp	o	59.8335	12.4231	Eda kommun	SE
+Djupträsk	o	65.6361	20.7065	Älvsby, Älvsbyns kommun	SE
+Djupträsk	o	66.0708	20.8692	Edefors, Bodens kommun	SE
+Djupträsk	o	66.2367	22.9525	Överkalix kommun	SE
+Norra Djupträsk	o	65.2396	19.9243	Jörn, Skellefteå kommun	SE
+Södra Djupträsk	o	65.2284	19.9205	Jörn, Skellefteå kommun	SE
+Djuptjärnsviken	v	61.4331	16.6625	Rengsjö, Bollnäs kommun	SE

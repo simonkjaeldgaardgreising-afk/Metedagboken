@@ -1,0 +1,167 @@
++
+Hall	o	57.9603	12.9842	Vesene, Herrljunga kommun	SE
+Hall	o	58.4430	15.9827	Skärkind, Norrköpings kommun	SE
+Hall	o	58.6230	13.3895	Medelplana, Götene kommun	SE
+Hall	o	58.7345	16.3682	Krokek, Norrköpings kommun	SE
+Hall	o	58.8102	16.3703	Björkvik, Katrineholms kommun	SE
+Hall	o	59.0362	17.2324	Frustuna, Gnesta kommun	SE
+Hall	o	59.1627	17.6966	Östertälje, Södertälje kommun	SE
+Hall	o	59.7387	18.2891	Rimbo, Norrtälje kommun	SE
+Häll	o	57.4831	16.0576	Vena, Hultsfreds kommun	SE
+Häll	o	59.2547	17.4113	Ytterenhörna, Södertälje kommun	SE
+Häll	o	63.0214	17.3996	Ytterlännäs, Kramfors kommun	SE
+Håll	o	62.9406	18.2176	Nordingrå, Kramfors kommun	SE
+Håll	o	62.9727	18.1447	Ullånger, Kramfors kommun	SE
+Nedre Hall	o	59.0402	16.7713	Helgesta, Flens kommun	SE
+Övre Hall	o	59.0496	16.7669	Helgesta, Flens kommun	SE
+Hall	o	65.2000	12.1833	Bindal, Nordland fylke	NO
+Hallstahammar	T	59.6074	16.2085	Hallstahammars kommun	SE	10787
+Hallsberg	T	59.0635	15.1168	Hallsbergs kommun	SE	8146
+Hallstavik	T	60.0534	18.6097	Norrtälje kommun	SE	4536
+Hällbybrunn	T	59.3952	16.4080	Eskilstuna kommun	SE	3323
+Hällabrottet	T	59.1139	15.2014	Kumla kommun	SE	1806
+Hälleforsnäs	T	59.1526	16.5069	Flens kommun	SE	1624
+Hällevik	T	56.0118	14.7048	Sölvesborgs kommun	SE	1545
+Hållsta	T	59.2962	16.4593	Eskilstuna kommun	SE	917
+Hällevadsholm	T	58.5819	11.5396	Munkedals kommun	SE	816
+Hällaryd	T	56.2012	14.9530	Karlshamns kommun	SE	673
+Hällberga	T	59.3206	16.6031	Eskilstuna kommun	SE	618
+Hallabro	T	56.3898	15.0987	Ronneby kommun	SE
+Hallen	T	63.1793	14.0915	Åre kommun	SE
+Halltorp	T	56.4974	16.0997	Kalmar kommun	SE
+Hällestad	T	55.6798	13.4240	Lunds kommun	SE
+Hällestad	T	58.7424	15.5783	Finspångs kommun	SE
+Hälleviksstrand	T	58.1199	11.4437	Orust kommun	SE
+Hällnäs	T	64.3112	19.6196	Vindelns kommun	SE
+Halle an der Saale	T	51.4816	11.9795	Sachsen-Anhalt	DE	237865	Halle (Saale)
+Halle-Neustadt	T	51.4792	11.9161	Sachsen-Anhalt	DE	44515
+Hallandale Beach	T	25.9812	-80.1484	Florida	US	39488
+Halle	T	50.7338	4.2345	Flandern	BE	34479
+Halle	T	52.0601	8.3608	Nordrhein-Westfalen	DE	21393
+Halluin	T	50.7863	3.1261	Hauts-de-France	FR	20171
+Halls Head	T	-32.5431	115.6967	Western Australia	AU	14474
+Hall in Tirol	T	47.2833	11.5167	Tyrolen	AT	13985
+Hallett Cove	T	-35.0792	138.5146	South Australia	AU	12512
+Hallam	T	-38.0167	145.2667	Victoria	AU	11355
+Hallonnäs	T	60.1503	24.8825	Nyland	FI	8509	Vattuniemi
+Hallstadt	T	49.9290	10.8754	Bayern	DE	8485
+Hallbergmoos	T	48.3275	11.7514	Bayern	DE	8074
+Halle	T	51.2407	4.6433	Flandern	BE	7200
+Hallein	T	47.6833	13.1000	Salzburg	AT	7168
+Lake Hallie	T	44.8758	-91.4407	Wisconsin	US	6535
+Hallanikro	T	6.8532	-5.6396	Sassandra-Marahoue	CI	5440
+Hallenberg	T	51.1112	8.6201	Nordrhein-Westfalen	DE	4694
+Hallsville	T	32.5043	-94.5741	Texas	US	4065
+Hallerndorf	T	49.7591	10.9795	Bayern	DE	3928
+Hallennes-lez-Haubourdin	T	50.6133	2.9656	Hauts-de-France	FR	3872
+Hallaar	T	51.0842	4.7292	Flandern	BE	3506
+Hallis	T	60.4691	22.3126	Egentliga Finland	FI	3501	Halinen
+Hallglen	T	55.9857	-3.7854	Skottland	GB	3200
+Hallam	T	40.0048	-76.6041	Pennsylvania	US	2665
+Hallum	T	53.3066	5.7838	Friesland	NL	2605
+Hallettsville	T	29.4439	-96.9411	Texas	US	2592
+Hallila	T	61.4631	23.8294	Birkaland	FI	2537
+Hallowell	T	44.2859	-69.7909	Maine	US	2315
+Halls	T	35.8756	-89.3962	Tennessee	US	2178
+Hallau	T	47.6965	8.4583	Schaffhausen	CH	2000
+Halle-Booienhoven	T	50.8053	5.1117	Flandern	BE	1978
+Halling	T	51.3514	0.4452	England	GB	1848
+Halle	T	51.9912	9.5653	Niedersachsen	DE	1779
+Hall bei Admont	T	47.5870	14.4637	Steiermark	AT	1736
+Halls Creek	T	-18.2248	127.6665	Western Australia	AU	1734
+Hallwang	T	47.8500	13.0833	Salzburg	AT	1572
+Hallsville	T	39.1170	-92.2207	Missouri	US	1551
+H̱allamish	T	32.0040	35.1237	Västbanken	PS	1478
+Hallines	T	50.7109	2.2263	Hauts-de-France	FR	1436
+Hallencourt	T	49.9920	1.8765	Hauts-de-France	FR	1372
+Hallstead	T	41.9612	-75.7432	Pennsylvania	US	1246
+Hallow	T	52.2234	-2.2547	England	GB	1219
+Hall Park	T	35.2370	-97.4064	Oklahoma	US	1095
+Hallock	T	48.7744	-96.9464	Minnesota	US	953
+Hallingby	T	60.2714	10.1845	Buskerud	NO	772
+Hallgarten	T	49.7593	7.7888	Rheinland-Pfalz	DE	727
+Halle	T	51.9892	6.4292	Gelderland	NL	725
+Halle	T	52.4220	8.9196	Niedersachsen	DE	620
+Hallschlag	T	50.3544	6.4382	Rheinland-Pfalz	DE	597
+Hallaton	T	52.5611	-0.8369	England	GB	594
+Hallidays Point	T	-32.0665	152.5015	New South Wales	AU	537
+Hallsburg	T	31.5388	-96.9561	Texas	US	522
+Hallsville	T	-31.0112	150.8740	New South Wales	AU	514
+Halle	T	52.4531	6.9180	Niedersachsen	DE
+Hallabogöl	s	57.5204	13.7879	Stengårdshult, Gislaveds kommun	SE
+Hallabrobäcken	a	57.6159	13.5701	Dalstorp, Tranemo kommun	SE
+Hallabrobäcken	a	57.7420	13.0597	Brämhult, Borås kommun	SE
+Hallabrobäcken	a	57.8245	13.2013	Södra Ving, Ulricehamns kommun	SE
+Hallabroån	a	57.5084	12.4718	Hajom, Marks kommun	SE
+Hallabroån	a	57.7724	12.4462	Skallsjö, Lerums kommun	SE
+Hallabäcken	a	56.0357	13.0875	Stenestad, Svalövs kommun	SE
+Hallabäcken	a	56.0609	13.0466	Norra Vram, Bjuvs kommun	SE
+Hallabäcken	a	57.5087	12.0585	Tölö, Kungsbacka kommun	SE
+Hallabäcken	a	57.5598	13.5909	Ljungsarp, Tranemo kommun	SE
+Hallabäcken	a	57.8087	15.4829	Svinhult, Ydre kommun	SE
+Hallabäcken	a	57.8212	12.9372	Bredared, Borås kommun	SE
+Hallabäcken	a	61.9718	16.1579	Ljusdal, Ljusdals kommun	SE
+Hallaforsen	a	56.8223	13.0697	Enslöv, Halmstads kommun	SE
+Hallagylet	s	56.2804	14.9551	Hällaryd, Karlshamns kommun	SE
+Hallagylet	s	56.2978	14.4373	Jämshög, Olofströms kommun	SE
+Hallagårdsgöl	s	57.4110	13.2499	Ambjörnarp, Tranemo kommun	SE
+Hallagöl	s	57.4903	13.9634	Byarum, Vaggeryds kommun	SE
+Hallagölen	s	56.3806	15.4050	Tving, Karlskrona kommun	SE
+Hallagölen	s	56.3971	15.1126	Backaryd, Ronneby kommun	SE
+Hallagölen	s	57.2692	14.9577	Bäckaby, Vetlanda kommun	SE
+Hallagölen	s	58.8082	15.3445	Tjällmo, Motala kommun	SE
+Hallamyrbäcken	a	61.5845	16.2104	Undersvik, Bollnäs kommun	SE
+Hallanesjöarna	s	57.0867	12.7133	Okome, Falkenbergs kommun	SE
+Hallaoja	a	65.9329	23.6377	Nedertorneå, Haparanda kommun	SE
+Hallaoja	s	65.9355	23.6135	Nedertorneå, Haparanda kommun	SE
+Hallarebäcken	a	57.6400	12.7209	Seglora, Borås kommun	SE
+Hallaren	s	60.0432	16.7343	Enåker, Heby kommun	SE
+Hallaren	s	60.0622	16.7188	Enåker, Heby kommun	SE
+Hallaren	s	60.0747	16.7019	Möklinta, Heby kommun	SE
+Hallaren	s	60.0867	16.6897	Möklinta, Sala kommun	SE
+Hallaren	s	60.1048	16.6842	Möklinta, Sala kommun	SE
+Hallargölen	s	58.0751	15.6771	Västra Eneby, Kinda kommun	SE
+Hallarumsviken	s	56.1598	15.7918	Ramdala, Karlskrona kommun	SE
+Hallasjö	s	57.9030	13.0587	Molla, Herrljunga kommun	SE
+Hallasjö ögon	s	56.5193	15.5358	Vissefjärda, Emmaboda kommun	SE
+Hallasjöbäck	a	56.3755	15.8295	Torsås kommun	SE
+Hallasjöbäcken	a	57.3248	12.9591	Östra Frölunda, Svenljunga kommun	SE
+Hallasjön	s	56.3762	15.8224	Torsås kommun	SE
+Hallasjön	s	56.5197	15.5403	Vissefjärda, Emmaboda kommun	SE
+Hallasjön	s	56.8551	13.3893	Lidhult, Ljungby kommun	SE
+Hallasjön	s	56.9101	13.2900	Femsjö, Hylte kommun	SE
+Hallasjön	s	56.9981	13.5517	Södra Unnaryd, Hylte kommun	SE
+Hallasjön	s	57.0563	13.6486	Ås, Gislaveds kommun	SE
+Hallasjön	s	57.1255	13.4884	Reftele, Gislaveds kommun	SE
+Hallasjön	s	57.2719	13.3073	Burseryd, Gislaveds kommun	SE
+Hallasjön	s	57.2894	13.6991	Gnosjö kommun	SE
+Hallasjön	s	57.2934	12.7189	Gunnarsjö, Varbergs kommun	SE
+Hallasjön	s	57.3149	13.2386	Sjötofta, Tranemo kommun	SE
+Hallasjön	s	57.3322	12.9562	Mjöbäck, Svenljunga kommun	SE
+Hallasjön	s	58.2203	13.2263	Edsvära, Vara kommun	SE
+Hallastjärnen	s	60.5356	14.5695	Floda, Gagnefs kommun	SE
+Hallatjärnen	s	57.6267	12.2924	Landvetter, Härryda kommun	SE
+Hallatjärnen	s	61.9744	16.1584	Ljusdal, Ljusdals kommun	SE
+Hallavadsbäcken	a	56.7384	13.0332	Enslöv, Halmstads kommun	SE
+Hallavadsbäcken	a	58.3434	13.6915	Häggum, Skövde kommun	SE
+Hallavadsbäcken	a	58.4396	13.6807	Öglunda, Skara kommun	SE
+Hallaviken	s	57.8173	12.5100	Hemsjö, Alingsås kommun	SE
+Hallbosjön	s	58.8342	16.6928	Nykyrka, Nyköpings kommun	SE
+Hallbosjön	s	58.8389	16.6657	Halla, Nyköpings kommun	SE
+Hallbosjön	s	58.8574	16.6569	Halla, Nyköpings kommun	SE
+Hallbäcken	a	59.6168	12.9938	Brunskog, Arvika kommun	SE
+Hallbäcken	a	60.2906	12.9398	Fryksände, Torsby kommun	SE
+Hallbäcken	a	62.0884	16.7887	Hassela, Nordanstigs kommun	SE
+Hallbäcken	a	63.0498	15.3250	Sundsjö, Bräcke kommun	SE
+Hallbäcken	a	63.3411	18.2931	Sidensjö, Örnsköldsviks kommun	SE
+Hallbäcken	a	63.3832	13.4719	Undersåker, Åre kommun	SE
+Hallbäcken	a	63.7644	14.7317	Föllinge, Krokoms kommun	SE
+Halldammsbäcken	a	60.2700	15.7141	Säter, Säters kommun	SE
+Halldammsån	a	60.2281	15.4087	Norrbärke, Smedjebackens kommun	SE
+Hallebergsbäcken	a	57.9768	13.8800	Sandhem, Mullsjö kommun	SE
+Hallebolsbäck	a	58.8429	12.5801	Ånimskog, Åmåls kommun	SE
+Hallebysjön	s	58.4264	15.9876	Skärkind, Norrköpings kommun	SE
+Hallebäcken	a	58.9537	14.5232	Finnerödja, Laxå kommun	SE
+Hallebäcken	a	59.8745	11.9560	Skillingmark, Eda kommun	SE
+Hallernabäcken	a	58.0498	11.8176	Norum, Stenungsunds kommun	SE
+Hallerudälven	a	58.9929	11.6918	Töftedal, Dals-Ed kommun	SE

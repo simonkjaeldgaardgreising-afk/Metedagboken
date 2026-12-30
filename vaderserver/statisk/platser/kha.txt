@@ -1,0 +1,311 @@
+Khartoum	T	15.5518	32.5324		SD	1974647
+Charkiv	T	49.9818	36.2548	Charkiv oblast	UA	1421125	Kharkiv
+Khartoum North	T	15.6493	32.5346	Khartoum	SD	1012211
+Chabarovsk	T	48.4620	135.0971		RU	618150	Khabarovsk
+Khamis Mushait	T	18.3000	42.7333	'Asir	SA	387553
+Kharagpur	T	22.3397	87.3250	Bengalen	IN	219665
+Khandwa	T	21.8243	76.3509	Madhya Pradesh	IN	200738
+Khammam	T	17.2477	80.1437	Telangana	IN	196283
+Khairpur Mir’s	T	27.5295	68.7592	Sindh	PK	191044
+Khānaqīn	T	34.3482	45.3907	Diyala	IQ	175000
+Khān Yūnis	T	31.3402	34.3063	Gazaremsan	PS	173183
+Khasnahzān	T	36.2009	44.1424	Erbil	IQ	146639
+Khanpur	T	28.6474	70.6569	Punjab	PK	142426
+Kharkiv Tractor Plant Microdistrict	T	49.9435	36.3696	Charkiv oblast	UA	131000
+Khardah	T	22.7186	88.3781	Bengalen	IN	128346
+Khanna	T	30.7055	76.2220	Punjab	IN	128137
+Khasavyurt	T	43.2487	46.5857	Dagestan	RU	126829
+Khargone	T	21.8229	75.6139	Madhya Pradesh	IN	116150
+Kharian	T	32.8161	73.8870	Punjab	PK	103036
+Chanty-Mansijsk	T	61.0019	69.0273	Chantien-Mansien	RU	101466	Khanty-Mansiysk
+Khambhāt	T	22.3174	72.6192	Gujarat	IN	99164
+Khāmgaon	T	20.7074	76.5683	Maharashtra	IN	94604
+Kharkivskyi Masyv	T	50.4085	30.6601	Kyiv City	UA	93700
+Khan Na Yao	T	13.8256	100.6774	Bangkok	TH	88678
+Khalifah A City	T	24.4259	54.6050	Emiratet Abu Dhabi	AE	85374
+Kharghar	T	19.0498	73.0702	Maharashtra	IN	80612
+Kharakvasla	T	18.4400	73.7755	Maharashtra	IN	78684
+Khajoori Khas	T	28.7096	77.2587	Delhi	IN	76640
+Khadki	T	18.5635	73.8521	Maharashtra	IN	75654
+Kharar	T	30.7463	76.6469	Punjab	IN	74460
+Khalándrion	T	38.0237	23.8007	Attica	GR	74192
+Khanabad	T	36.6830	69.1128	Kunduz	AF	71531
+Khāliş	T	33.8081	44.5334	Diyala	IQ	70046
+Khāsh	T	28.2211	61.2158	Sistan och Baluchistan	IR	69603
+Khatauli	T	29.2784	77.7330	Uttar Pradesh	IN	64731
+Khartsyzk	T	48.0428	38.1403	Donetsk oblast	UA	56182
+Khanapuram Haveli	T	17.2624	80.1681	Telangana	IN	53442
+Khanzhonkivskyi	T	48.0951	38.0420	Donetsk oblast	UA	53040
+Khagaul	T	25.5790	85.0456	Bihar	IN	51577
+Khalkhāl	T	37.6184	48.5293	Ardabil	IR	51024
+Khagrachhari	T	23.1079	91.9701	Chittagong	BD	50364
+Khagaria	T	25.5022	86.4671	Bihar	IN	49982
+Khān Shaykhūn	T	35.4421	36.6510	Idlib	SY	48975
+Khalīlābād	T	26.7727	83.0718	Uttar Pradesh	IN	45321
+Khashm al Qirbah	T	14.9667	35.9167	Al-Qadarif	SD	42900
+Khairābād	T	27.5270	80.7546	Uttar Pradesh	IN	42125
+Khambhāliya	T	22.2068	69.6503	Gujarat	IN	41734
+Khawr Fakkān	T	25.3313	56.3420	Sharjah	AE	40677
+Khairpur	T	28.0644	69.7036	Sindh	PK	40083
+Khanzhonkove	T	48.0945	38.0755	Donetsk oblast	UA	40007
+Khalabat	T	34.0600	72.8896	Nordvästra gränsprovinsen	PK	39148
+Khao Saming	T	12.3537	102.4343	Trat	TH	38941
+Khairtal	T	27.8043	76.6386	Rajasthan	IN	38298
+Khangah Dogran	T	31.8329	73.6221	Punjab	PK	34949
+Khāchrod	T	23.4232	75.2819	Madhya Pradesh	IN	34191
+Khaira	T	19.7867	72.7616	Maharashtra	IN	31699
+Kharagpur	T	25.1245	86.5558	Bihar	IN	31385
+Khairpur Tamewah	T	29.5814	72.2380	Punjab	PK	30967
+Kharan	T	28.5846	65.4150	Baluchistan	PK	30841
+Khairpur Nathan Shah	T	27.0906	67.7349	Sindh	PK	30286
+Khair	T	27.9419	77.8424	Uttar Pradesh	IN	30173
+Khandela	T	27.6050	75.5020	Rajasthan	IN	29044
+Khajuraho	T	24.8481	79.9335	Madhya Pradesh	IN	25662	Khajuraho Group of Monuments
+Khān Neshīn	T	30.5488	63.7888	Helmand	AF	25600
+Khātegaon	T	22.5957	76.9133	Madhya Pradesh	IN	25413
+Khánh Hòa	T	10.6833	105.1667	An Giang	VN	25320
+Kharkhauda	T	28.8787	76.9107	Haryana	IN	25051
+Chasjuri	T	41.9973	43.5990	Inre Kartlien	GE	23949	Khashuri
+Khā̃dbāri̇̄	T	27.3765	87.2077	Koshi	NP	22903
+Khairāgarh	T	21.4186	80.9794	Chhattisgarh	IN	22564
+Khanpur Mahar	T	27.8409	69.4130	Sindh	PK	22273
+Khanu Woralaksaburi	T	16.0617	99.8606	Kamphaeng Phet	TH	21889
+Khānsār	T	33.2205	50.3150	Esfahan	IR	21883
+Khadyzhensk	T	44.4258	39.5362	Krasnodar	RU	21685
+Khairāgarh	T	26.9435	77.8182	Uttar Pradesh	IN	20095
+Khalāri	T	23.6506	85.0074	Jharkhand	IN	20010
+Khalīfān	T	36.6087	44.4048	Erbil	IQ	19891
+Khangarh	T	29.9145	71.1607	Punjab	PK	19698
+Khānāpur	T	15.6397	74.5085	Karnataka	IN	19309
+Khai Gala	T	33.8459	73.8272	Azad Kashmir	PK	19119
+Khariar Road	T	20.8987	82.5089	Odisha	IN	18967
+Kharsia	T	21.9895	83.1048	Chhattisgarh	IN	18939
+Khārupatia	T	26.5184	92.1472	Assam	IN	18599
+Khao Yoi	T	13.2402	99.8243	Phetchaburi	TH	18506
+Khali Kachigam	T	20.3833	72.8667	Dadra and Nagar Haveli and Daman and Diu	IN	18434
+Kharabali	T	47.4077	47.2539	Astrakan	RU	18223
+Khasab	T	26.1799	56.2477	Musandam	OM	17904
+Khabarābād	T	35.5426	51.1481	Teheran	IR	17267
+Khapat	T	21.6541	69.6126	Gujarat	IN	16744
+Khātra	T	22.9762	86.8546	Bengalen	IN	16484
+Khada	T	27.1833	83.8833	Uttar Pradesh	IN	16350
+Khaniādhāna	T	25.0298	78.1271	Madhya Pradesh	IN	15877
+Khatīma	T	28.9213	79.9707	Uttarakhand	IN	15714
+Khánh Hải	T	11.5910	109.0405	Khanh Hoa	VN	15585
+Khao Wong	T	16.7001	104.0902	Kalasin	TH	15184
+Khāpa	T	21.4224	78.9817	Maharashtra	IN	15175
+Khāsh	T	31.5292	62.7906	Nimroz	AF	15133
+Kharhiāl	T	20.2885	82.7606	Odisha	IN	15087
+Khamaria	T	23.2256	79.8801	Madhya Pradesh	IN	15019
+Khānpur	T	24.7324	76.3960	Rajasthan	IN	14854
+Khargāpur	T	24.8230	79.1440	Madhya Pradesh	IN	14813
+Kharkhorin	T	47.1925	102.8135	Övörhangay	MN	14765
+Khānpur	T	28.5345	78.0655	Uttar Pradesh	IN	14688
+Khaznah Tabah	T	36.3631	43.3582	Nineveh	IQ	14075
+Kharelā	T	25.5428	79.8123	Uttar Pradesh	IN	13798	Kharela
+Khadkale	T	18.7614	73.5576	Maharashtra	IN	13435
+Khāga	T	25.7721	81.1039	Uttar Pradesh	IN	13338
+Khailār	T	25.3413	78.5313	Uttar Pradesh	IN	13334
+Khāvar Shahr	T	35.5560	51.5589	Teheran	IR	13203
+Kharkhauda	T	28.8364	77.7416	Uttar Pradesh	IN	13189
+Khallikot	T	19.6091	85.0861	Odisha	IN	13022
+Khalīlābād	T	35.2540	58.2857	Razavikhorasan	IR	12751
+Khadki Buzurg	T	20.6676	77.0223	Maharashtra	IN	12133
+Kharar	T	22.7221	87.6782	Bengalen	IN	12049
+Khairābād	T	24.6596	75.9307	Rajasthan	IN	11993
+Kharaghoda	T	23.1871	71.7266	Gujarat	IN	11944
+Khanskaya	T	44.6770	39.9616	Adygeiska republiken	RU	11297
+Charovsk	T	59.9642	40.1912	Vologda	RU	11115	Kharovsk
+Khalīl Shahr	T	36.7022	53.6420	Mazandaran	IR	11032
+Khawzawl	T	23.5177	93.1889	Mizoram	IN	11022
+Kham Sakae Saeng	T	15.3322	102.1728	Nakhon Ratchasima	TH	11018
+Khān Bebīn	T	37.0123	54.9877	Golestan	IR	10878
+Khanr	T	24.1808	81.2857	Madhya Pradesh	IN	10653
+Khalīlābād	T	36.8090	49.4149	Gilan	IR	10504
+Khánh Vĩnh Yên	T	18.4631	105.7131	Ha Tinh	VN	10244
+Khaira Bari	T	26.5108	90.9689	Assam	IN	10210
+Kharod	T	21.7442	82.5788	Chhattisgarh	IN	10193
+Khamānon Kalān	T	30.8173	76.3548	Punjab	IN	10135
+Khar	T	34.7361	71.5274	Nordvästra gränsprovinsen	PK	10000
+Khadro	T	26.1471	68.7178	Sindh	PK	9997
+Khamaria	T	23.2129	80.0313	Madhya Pradesh	IN	9839
+Khasht	T	27.2346	53.4352	Fars	IR	9599
+Khargupur	T	27.3761	81.9882	Uttar Pradesh	IN	9576
+Kharora	T	21.4010	81.9276	Chhattisgarh	IN	9236
+Khandpara	T	20.2644	85.1767	Odisha	IN	9038
+Khandallah	T	-41.2450	174.7942	Wellington	NZ	8640
+Khārk	T	29.2614	50.3306	Bushehr	IR	8193
+Khankala	T	43.3021	45.7556	Tjetjenien	RU	7925
+Charp	T	66.8014	65.8081	Jamalo-Nentsien	RU	7298	Kharp
+Khapar	T	21.5330	73.9312	Maharashtra	IN	7235
+Khaira	T	28.5942	76.9701	Delhi	IN	7220
+Kharsāwān	T	22.7909	85.8310	Jharkhand	IN	7216
+Khamharia	T	20.9760	82.2512	Chhattisgarh	IN	6998
+Khan Pur Dhani	T	28.7100	77.2830	Delhi	IN	6994
+Khārās	T	31.6148	35.0417	Västbanken	PS	6885
+Khaliapāli	T	21.3640	83.6164	Odisha	IN	6865
+Khandyga	T	62.6530	135.5665	Sakha	RU	6796
+Khamārī	T	21.4268	80.2345	Maharashtra	IN	6794
+Khaur	T	32.6027	74.8092	Jammu and Kashmir	IN	6690
+Khadan Khak	T	30.7524	67.7113	Baluchistan	PK	6622
+Khān Laq	T	37.4270	57.9391	Nordkhorasan	IR	6518
+Khāndbāra	T	21.3061	74.0441	Maharashtra	IN	6511
+Khairī	T	22.5983	80.3924	Madhya Pradesh	IN	6438
+Khatiguda	T	19.2375	82.7881	Odisha	IN	6361
+Khalmion	T	40.2122	71.6327	Batken	KG	6274
+Khadzhalmakhi	T	42.4200	47.1821	Dagestan	RU	6088
+Khabary	T	53.6266	79.5366	Altaj	RU	5895
+Khabez	T	44.0442	41.7705	Karatjajen-Tjerkessien	RU	5806
+Kharkhari	T	23.7776	86.2392	Jharkhand	IN	5656
+Khardi	T	19.5876	73.3820	Maharashtra	IN	5579
+Kharijapikon	T	26.0328	90.6671	Assam	IN	5550
+Khandūd	T	36.9513	72.3180	Badakhshan	AF	5521
+Khaya Mnandi	T	-33.8263	25.4538	Östra Kapprovinsen	ZA	5500
+Kharjā	T	32.6599	35.8878	Irbid	JO	5498
+Khambra on Nakodar Road	T	31.2737	75.5575	Punjab	IN	5483
+Khātūnābād	T	30.0080	55.4210	Kerman	IR	5471
+Kharach	T	21.4544	72.9158	Gujarat	IN	5436
+Kharbav	T	19.2970	72.9963	Maharashtra	IN	5250
+Kharbathā al Mişbāḩ	T	31.8855	35.0718	Västbanken	PS	5141
+Khājeh Nafas	T	36.9944	54.0952	Golestan	IR	5129
+Khanbaniara	T	23.7823	90.1838	Dhaka	BD	5000
+Khamamatyurt	T	43.6081	46.5006	Dagestan	RU	4935
+Kharājī	T	27.4027	57.2371	Hormozgan	IR	4712
+Khat Hti Ya Ywar Thit	T	16.8850	95.8456	Yangonregionen	MM	4650
+Khatukay	T	45.1907	39.6632	Adygeiska republiken	RU	4538
+Khāneh Zenyān	T	29.6715	52.1484	Fars	IR	4027
+Khánh Lộc	T	18.4431	105.7406	Ha Tinh	VN	3929
+Khayega	T	0.2089	34.7708	Kakamega	KE	3892
+Khazar	T	41.9974	48.3332	Dagestan	RU	3736
+Khatassy	T	61.9064	129.6330	Sakha	RU	3676
+Khawāsa	T	21.7047	79.4377	Madhya Pradesh	IN	3238
+Khatanga	T	71.9800	102.4711	Krasnojarsk	RU	3205
+Kharlu	T	61.8087	30.9378	Karelska republiken	RU	3200
+Khandagayty	T	50.7330	92.0756	Tuva	RU	3146
+Khambi-Irze	T	43.2350	45.4530	Tjetjenien	RU	3130
+Kha Naung Ywar Ma	T	16.7034	96.1831	Yangonregionen	MM	3042
+Khāledābād	T	33.7009	51.9883	Esfahan	IR	3023
+Khānīman	T	30.3490	52.2433	Fars	IR	3020
+Kha Lauk Chaik	T	16.8412	96.0628	Yangonregionen	MM	2972
+Kharājī	T	32.0935	50.8310	Chahar Mahal och Bakhtiari	IR	2880
+Kharbathā Banī Ḩārith	T	31.9451	35.0719	Västbanken	PS	2808
+Kha Laung Ywa Ma	T	16.6019	95.9049	Yangonregionen	MM	2641
+Khān Sāhib	T	33.9328	74.6567	Jammu and Kashmir	IN	2630
+Khabarovsk Vtoroy	T	48.4379	135.1299	Chabarovsk	RU	2552
+Khawhai	T	23.3781	93.1280	Mizoram	IN	2537
+Khāneh-ye Barq-e Mojarlū	T	37.3050	46.0208	Östazarbaijan	IR	2426
+Khān Amīr	T	37.7785	45.9919	Östazarbaijan	IR	2381
+Khalāzīr	T	35.6081	51.3625	Teheran	IR	2356
+Khachpar	T	40.1251	44.4057	Ararat	AM	2262
+Khallat ad Dār	T	31.4974	35.1136	Västbanken	PS	2153
+Khakhea	T	-24.6895	23.4940	Southern	BW	2133
+Khankendi	T	39.8177	46.7528	Xankǝndi	AZ	2100
+Khalkoútsion	T	38.3326	23.7319	Attica	GR	2094
+Khātūnābād	T	32.6609	51.7889	Esfahan	IR	2039
+Khalaf-e Mosallam	T	32.1171	48.2423	Khuzestan	IR	1999
+Khanjyan	T	40.1874	43.9772	Armavir	AM	1864
+Khashtarak	T	40.9367	45.1821	Tavusj	AM	1806
+Kha Yan Wa	T	16.8397	96.0021	Yangonregionen	MM	1797
+Kharagauli	T	42.0214	43.1977	Imeretien	GE	1738
+Kharpāda	T	18.8361	73.0941	Maharashtra	IN	1701
+Khao Lak	T	8.6150	98.2399	Phang Nga	TH	1700	Ban Khao Lak
+Kharmanān	T	32.7832	50.9929	Esfahan	IR	1674
+Kharābeh Amīn	T	36.5045	59.3520	Razavikhorasan	IR	1447
+Kham Pīch	T	33.3021	50.4450	Esfahan	IR	1414
+Khāmesān	T	34.9827	47.0979	Kurdistan	IR	1405
+Khantau	T	44.2263	73.7941	Zhambyl	KZ	1403
+Kharitonovo	T	61.4009	47.4978	Archangelsk	RU	1402
+Khallat an Nu‘mān	T	31.7175	35.2423	Västbanken	PS	1397
+Khallat Ḩamāmah	T	31.7216	35.1924	Västbanken	PS	1397
+Khallat al Mayyah	T	31.4422	35.1429	Västbanken	PS	1391
+Khāşābād	T	37.9066	45.9369	Östazarbaijan	IR	1370
+Kha Yaik Kha Ni	T	16.5372	96.2009	Yangonregionen	MM	1345
+Khalaf Ţāḩūneh	T	30.0050	52.9511	Fars	IR	1303
+Khanino	T	54.2110	36.6229	Tula	RU	1256
+Khākrīz	T	34.7818	48.0840	Hamadan	IR	1253
+Khal’ch	T	52.5643	31.1364	Homyel’ Voblasc’	BY	1249
+Khachaghbyur	T	40.1681	45.6926	Gegharkunik	AM	1242
+Kha Yan Gyi	T	16.8245	96.0041	Yangonregionen	MM	1212
+Khandowa	T	32.7426	72.7348	Punjab	PK	1200
+Khatsyezhyna	T	53.9094	27.3069	Minsk voblast	BY	1145
+Khaliavyn	T	51.5973	31.2972	Tjernihiv oblast	UA	1109
+Khānkūk	T	34.0314	58.1103	Sydkhorasan	IR	1099
+Khalīlābād	T	34.7908	59.8505	Razavikhorasan	IR	1080
+Khallat Şāliḩ	T	31.4201	35.1152	Västbanken	PS	1077
+Khāneqāh	T	37.6249	45.8221	Östazarbaijan	IR	1060
+Khafr	T	30.9988	51.4831	Esfahan	IR	1034
+Khāneqāh-e ‘Olyā	T	34.2542	49.3496	Markazi	IR	1031
+Khānīān	T	37.4807	45.9268	Östazarbaijan	IR	1014
+Khāveh	T	35.2069	51.7285	Teheran	IR	1012
+Khachik	T	39.6220	45.2084	Vayots Dzor	AM	996
+Khavīrak	T	31.8001	54.5082	Yazd	IR	985
+Kharsiky	T	50.2675	32.9063	Poltava oblast	UA	974
+Khazīneh Anbār-e Jadīd	T	37.1196	46.0357	Västazarbaijan	IR	930
+Khātūnak	T	29.5317	52.5185	Fars	IR	926
+Khani	T	57.0382	121.0038	Sakha	RU	903
+Khāndān Qolī	T	35.6948	47.4210	Kurdistan	IR	895
+Khashchevoye	T	48.7014	35.3401	Dnipropetrovsk	UA	852
+Khata Khedi	T	23.8720	77.2900	Madhya Pradesh	IN	839
+Kharmandeh	T	29.5688	56.6967	Kerman	IR	799
+Kha Naung Upper	T	16.6972	96.1734	Yangonregionen	MM	759
+Khartūt	T	37.9234	56.6599	Nordkhorasan	IR	703
+Khāneqāh	T	37.3233	46.1980	Östazarbaijan	IR	695
+Khārpū	T	30.0465	82.1571	Karnali Pradesh	NP	682
+Kha Maung	T	25.9908	95.5078	Sagaingregionen	MM	668
+Kharkivtsi	T	50.2678	32.5833	Poltava oblast	UA	664
+Khalvat	T	36.8460	46.3750	Västazarbaijan	IR	625
+Kha Naung	T	16.7074	96.1889	Yangonregionen	MM	623
+Khāk Mardān	T	38.3942	45.0780	Västazarbaijan	IR	622
+Khalitākhāli	T	23.8310	90.2555	Dhaka	BD	605
+Khashm ad Daraj	T	31.4163	35.2395	Västbanken	PS	597
+Kharaula	T	41.6321	42.1101	Adzjarien	GE	587
+Khāndīzaj	T	38.4370	44.8493	Västazarbaijan	IR	587
+Khallat al Lūzah	T	31.6737	35.2027	Västbanken	PS	571
+Kharkivtsi	T	50.2815	33.8580	Poltava oblast	UA	560
+Kharkivtsi	T	50.3529	33.1820	Poltava oblast	UA	560
+Khāneh Sarā	T	37.0047	50.4655	Gilan	IR	530
+Kharkivka	T	49.0168	30.3088	Tjerkasy oblast	UA	513
+Khaddamari	T	11.9259	13.2306	Borno	NG
+Khadīr	T	33.9223	65.9340	Daykondi	AF
+Khaen Dong	T	15.3248	103.1334	Buri Ram	TH
+Khairiahmandah	T	0.0211	103.4976	Riau	ID
+Kham Khuean Kaeo	T	15.6523	104.3086	Yasothon	TH
+Kham Muang	T	16.9290	103.6352	Kalasin	TH
+Kham Ta Kla	T	17.8523	103.7566	Sakon Nakhon	TH
+Kham Thale So	T	14.9608	101.9479	Nakhon Ratchasima	TH
+Khamcha-i	T	16.5776	104.4196	Mukdahan	TH
+Khamir	T	15.9879	43.9536	Amran	YE
+Khamyāb	T	37.5275	65.7583	Jowzjan	AF
+Khanewal	T	30.3017	71.9321	Punjab	PK
+Khanpur	T	23.2835	73.6815	Gujarat	IN
+Khanāşir	T	35.7816	37.4992	Aleppo	SY
+Khao Chaison	T	7.4612	100.1337	Phatthalung	TH
+Khao Chakan	T	13.6528	102.0876	Sa Kaeo	TH
+Khao Chamao	T	12.9759	101.6851	Rayong	TH
+Khao Khitchakut	T	12.8048	102.1151	Chanthaburi	TH
+Khao Kho	T	16.6579	101.0221	Phetchabun	TH
+Khao Phanom	T	8.2655	99.0512	Krabi	TH
+Khaplu	T	35.1622	76.3338	Gilgit-Baltistan	PK
+Kharytonivka	T	50.2845	29.0186	Zhytomyr Oblast	UA
+Khawr Maksar	T	12.8123	45.0334	Aden	YE
+Khawrah	T	14.4320	46.1544	Shabwah	YE
+Khaybar	T	25.7134	39.2803	Medina Region	SA
+Khayr Kōṯ	T	32.8535	68.4497	Paktika	AF
+Khayrān	T	16.0219	43.3786	Hajjah	YE
+Khánh Vĩnh	T	12.2835	108.9047	Khanh Hoa	VN
+Khâm Đức	T	15.4451	107.7934	Da Nang City	VN
+Khākirān	T	32.8385	67.0738	Zabol	AF
+Khān Arnabah	T	33.1838	35.8916	al-Qunaytirah	SY
+Khānaqāh	T	36.6259	69.5370	Takhar	AF
+Khānaqāh	T	36.8628	66.1666	Jowzjan	AF
+Charkiv	a	49.9854	36.2233	Charkiv oblast	UA		Kharkiv
+Khadzhybeiskyi Lyman	s	46.6613	30.5371	Odessa oblast	UA
+Khalich	a	49.0801	22.8757		PL
+Khanzhenkivske Vodoskhovyshche	s	48.0901	38.1888	Horlivskyi Raion, Donetsk oblast	UA
+Khartsyskaya	a	48.0757	38.3899	Donetsk oblast	UA
+Kharyna	a	49.4351	38.1328	Luhansk oblast	UA
+Khasáni Réma	a	41.3833	24.1000		GR
+Kháradhros Réma	a	38.2902	21.7637	Nomós Achaḯas, West Greece	GR
+Khávos	a	39.6000	20.4167		GR
+Khávos Réma	a	39.1333	22.6333		GR
+Khávos Réma	a	40.0333	21.7167		GR

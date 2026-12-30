@@ -1,0 +1,325 @@
+Kiiminki	T	65.1314	25.7974	Norra Österbotten	FI	12069
+Kiihtelysvaara	T	62.4952	30.2508	Norra Karelen	FI	2723
+Kiirua	T	0.1208	37.5595	Meru	KE	2158
+Kiikala	T	60.4667	23.5667	Egentliga Finland	FI	1771
+Kiili	T	59.3077	24.8378	Harju län	EE	1584
+Kikois	T	61.4539	22.5770	Birkaland	FI	1248	Kiikoinen
+Kiiu	T	59.4478	25.3794	Harju län	EE	833
+Kiisa	T	59.2369	24.6889	Harju län	EE	551
+Kiilajärvi	s	67.0490	22.8201	Tärendö, Pajala kommun	SE
+Kiilesoja	a	67.0343	23.3147	Pajala kommun	SE
+Kiilisforsen	a	66.2230	23.2358	Överkalix kommun	SE
+Kiilisjärvi	s	66.2593	23.2137	Hietaniemi, Övertorneå kommun	SE
+Kiilisjärvi	s	66.2694	23.1806	Överkalix kommun	SE
+Kiilislompolo	s	66.2365	23.2360	Överkalix kommun	SE
+Kiilisoja	a	67.0167	23.3500	Norrbotten	SE
+Kiilisälven	a	66.2125	23.2285	Överkalix kommun	SE
+Kiimabäcken	a	66.0947	23.2610	Hietaniemi, Övertorneå kommun	SE
+Kiimahaaranoja	a	66.0825	23.8549	Karl Gustav, Haparanda kommun	SE
+Kiimajoki	a	67.0669	23.2800	Pajala kommun	SE
+Kiimajoki	a	67.2526	22.0242	Tärendö, Pajala kommun	SE
+Kiimajoki	a	67.3054	22.4706	Junosuando, Pajala kommun	SE
+Kiimajoki	a	67.6544	22.6575	Junosuando, Pajala kommun	SE
+Kiimajoki	a	67.6964	22.4468	Junosuando, Pajala kommun	SE
+Kiimajoki	a	67.9870	23.3001	Muonionalusta, Pajala kommun	SE
+Kiimajärvi	s	67.2061	20.9602	Gällivare kommun	SE
+Kiimajärvi	s	67.6340	21.8851	Kiruna kommun	SE
+Kiimajärvi	s	67.6592	22.6121	Junosuando, Pajala kommun	SE
+Kiimajärvi	s	67.6982	22.4646	Junosuando, Pajala kommun	SE
+Kiimaoja	a	66.1919	23.6934	Hietaniemi, Övertorneå kommun	SE
+Kiimatievanjärvi	s	67.7423	22.1833	Kiruna kommun	SE
+Kiiskilammi	s	66.4459	23.4785	Övertorneå kommun	SE
+Norra Kiilisjärvi	s	66.2500	23.2000	Norrbotten	SE
+Södra Kiilisjärvi	s	66.2333	23.2333	Norrbotten	SE
+Kiialan Rajalammi	s	60.9408	24.8309	Egentliga Tavastland	FI
+Kiialanoja	a	62.1225	22.2564	Suupohja, Södra Österbotten	FI
+Kiiasjärvi	s	61.2975	25.1700	Lahti, Päijänne-Tavastland	FI
+Kiiasjärvi	s	61.3027	25.2239	Lahti, Päijänne-Tavastland	FI
+Kiies-Kurkko	s	62.8496	29.9092	Joensuu, Norra Karelen	FI
+Kiieslammit	s	63.4429	30.5964		FI
+Kiieslampi	s	62.4487	30.6404	Joensuu, Norra Karelen	FI
+Kiieslampi	s	62.9378	29.9960	Joensuu, Norra Karelen	FI
+Kiieslampi	s	63.0202	30.1613	Joensuu, Norra Karelen	FI
+Kiieslampi	s	63.1381	30.8925	Pielisen Karjala, Norra Karelen	FI
+Kiieslampi	s	63.3710	29.0658	Joensuu, Norra Karelen	FI
+Kiieslampi	s	63.6680	29.4678	Pielisen Karjala, Norra Karelen	FI
+Kiiespuro	a	62.6666	30.4128	Joensuu, Norra Karelen	FI
+Kiiespuro	a	63.4202	30.6163	Pielisen Karjala, Norra Karelen	FI
+Kiiespuro	a	63.4731	29.4790	Pielisen Karjala, Norra Karelen	FI
+Kiihkelyksenselkä	s	60.3750	24.1955	Helsinki sub-region, Nyland	FI
+Kiihkeälampi	s	65.9554	28.1362	Itä-Lappi, Lappland	FI
+Kiijanen	a	62.4413	25.4076	Jyväskylä, Mellersta Finland	FI
+Kiijattajanhauta	s	67.1603	25.7783	Pohjois-Lappi, Lappland	FI
+Kiikanjärvi	s	61.5825	24.8172	Tampere, Birkaland	FI
+Kiikanoja	a	61.3169	22.7774	Lounais-Pirkanmaa, Birkaland	FI
+Kiikarilampi	s	64.0944	28.8297	Kajaani, Kajanaland	FI
+Kiikarinoja	a	61.0494	24.6764	Hämeenlinna, Egentliga Tavastland	FI
+Kiikelinniva	a	65.6013	27.1867	Oulunkaari, Norra Österbotten	FI
+Kiikinlampi	s	61.5798	26.9984	Mikkeli, Södra Savolax	FI
+Kiikkajärvi	s	62.2859	23.9886	Ylä-Pirkanmaa, Birkaland	FI
+Kiikkanen	s	62.9920	28.9216	Koillis-Savo, Landskapet Norra Savolax	FI
+Kiikkaoja	a	62.2689	24.0041	Ylä-Pirkanmaa, Birkaland	FI
+Kiikkara	s	60.8793	24.3348	Egentliga Tavastland	FI
+Kiikkaspuro	a	62.9968	28.8982	Koillis-Savo, Landskapet Norra Savolax	FI
+Kiikkisjärvi	s	61.5924	24.0250	Tampere, Birkaland	FI
+Kiikkulampi	s	63.7827	29.9732	Kehys-Kainuu, Kajanaland	FI
+Kiikkulampi	s	64.3343	29.0187	Kehys-Kainuu, Kajanaland	FI
+Kiikkulampi	s	64.4292	28.9711	Kehys-Kainuu, Kajanaland	FI
+Kiikkulampi	s	65.0246	29.0145	Kehys-Kainuu, Kajanaland	FI
+Kiikkulampi	s	65.4055	29.6568	Kehys-Kainuu, Kajanaland	FI
+Kiikkulampi	s	65.8381	29.0546	Koillismaa, Norra Österbotten	FI
+Kiikkupuro	a	64.4316	28.9825	Kehys-Kainuu, Kajanaland	FI
+Kiikoisjärvi	s	61.4365	22.6066	Satakunta	FI
+Kiikoisoja	a	61.5488	22.5295	Pori, Satakunta	FI
+Kiikonoja	a	61.3297	23.6824	Tampere, Birkaland	FI
+Kiikunjoki	a	60.8264	26.9763	Kouvola, Kymmenedalen	FI
+Kiikunlähde	s	61.0307	25.4167	Lahti, Päijänne-Tavastland	FI
+Kiikunoja	a	61.0223	25.3404	Lahti, Päijänne-Tavastland	FI
+Kiikunoja	a	61.0512	25.4419	Lahti, Päijänne-Tavastland	FI
+Kiikunpuro	a	63.3772	29.7806	Pielisen Karjala, Norra Karelen	FI
+Kiilinlampi	s	64.6473	24.4763	Raahe, Norra Österbotten	FI
+Kiilinoja	a	60.3561	24.9545	Nyland	FI
+Kiilinoja	a	60.8565	21.4511	Vakka-Suomi, Egentliga Finland	FI
+Kiilinviepä	a	60.6359	26.4838	Kouvola, Kymmenedalen	FI
+Kiiliäislammit	s	61.2352	26.3561	Lahti, Päijänne-Tavastland	FI
+Kiiliäislampi	s	61.7071	25.9647	Lahti, Päijänne-Tavastland	FI
+Kiiliönjärvi	s	60.8085	25.5696	Lahti, Päijänne-Tavastland	FI
+Kiilmanninoja	a	60.6965	24.1699	Egentliga Tavastland	FI
+Kiilo-oja	a	68.3273	27.3798	Pohjois-Lappi, Lappland	FI
+Kiilojärvi	s	61.2701	23.3949	Tampere, Birkaland	FI
+Kiilonoja	a	61.2264	23.5258	Tampere, Birkaland	FI
+Kiilunjoki	a	62.5442	27.4484	Sisä-Savo, Landskapet Norra Savolax	FI
+Kiilunselkä	s	62.5329	27.5359	Varkaus, Landskapet Norra Savolax	FI
+Kiiluvainen	s	64.2659	29.2783	Kehys-Kainuu, Kajanaland	FI
+Kiiluvanlampi	s	62.3179	28.9897	Joensuu, Norra Karelen	FI
+Kiima-Lautalampi	s	63.9491	30.3863		FI
+Kiimaa	s	60.5205	23.8716	Nyland	FI
+Kiimajoki	a	61.7099	23.8919	Tampere, Birkaland	FI
+Kiimajoki	a	66.4810	24.8227	Torniolaakso, Lappland	FI
+Kiimajängänoja	a	67.5353	26.2418	Pohjois-Lappi, Lappland	FI
+Kiimajärvenoja	a	61.2907	23.1444	Lounais-Pirkanmaa, Birkaland	FI
+Kiimajärvi	s	61.2824	23.1590	Lounais-Pirkanmaa, Birkaland	FI
+Kiimajärvi	s	61.2927	24.6461	Tampere, Birkaland	FI
+Kiimajärvi	s	61.3780	22.6914	Lounais-Pirkanmaa, Birkaland	FI
+Kiimajärvi	s	66.4488	24.9043	Torniolaakso, Lappland	FI
+Kiimajärvi	s	67.4687	23.8557	Tunturi-Lappi, Lappland	FI
+Kiimakankaanoja	a	61.7865	22.4578	Pohjois-Satakunta, Satakunta	FI
+Kiimakuusikonoja	a	67.9711	25.0729	Tunturi-Lappi, Lappland	FI
+Kiimalammi	s	60.2853	23.6023	Egentliga Finland	FI
+Kiimalammi	s	60.8945	23.7426	Egentliga Tavastland	FI
+Kiimalammi	s	60.9126	23.7164	Egentliga Tavastland	FI
+Kiimalammi	s	61.5259	23.5172	Tampere, Birkaland	FI
+Kiimalammi	s	61.7888	23.4959	Tampere, Birkaland	FI
+Kiimalamminpuro	a	62.7397	28.7737	Joensuu, Norra Karelen	FI
+Kiimalamminpuro	a	62.9776	28.6946	Koillis-Savo, Landskapet Norra Savolax	FI
+Kiimalammit	s	63.1952	30.8074	Pielisen Karjala, Norra Karelen	FI
+Kiimalammit	s	63.2220	30.8557	Pielisen Karjala, Norra Karelen	FI
+Kiimalammit	s	63.4323	28.9417	Pielisen Karjala, Norra Karelen	FI
+Kiimalammit	s	66.4483	24.8748	Torniolaakso, Lappland	FI
+Kiimalampi	s	61.9744	23.1124	Luoteis-Pirkanmaa, Birkaland	FI
+Kiimalampi	s	62.0137	30.3181	Keski-Karjala, Norra Karelen	FI
+Kiimalampi	s	62.2662	23.4675	Ylä-Pirkanmaa, Birkaland	FI
+Kiimalampi	s	62.2973	29.6561	Keski-Karjala, Norra Karelen	FI
+Kiimalampi	s	62.4431	23.5956	Kuusiokunnat, Södra Österbotten	FI
+Kiimalampi	s	62.4445	30.7694	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.5819	31.1136	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.6352	30.3908	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.7190	30.4498	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.7318	29.5101	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.7585	30.3509	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.7644	30.5560	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.8703	30.5888	Joensuu, Norra Karelen	FI
+Kiimalampi	s	62.9379	28.5591	Koillis-Savo, Landskapet Norra Savolax	FI
+Kiimalampi	s	63.0228	30.2702	Joensuu, Norra Karelen	FI
+Kiimalampi	s	63.1382	29.0515	Joensuu, Norra Karelen	FI
+Kiimalampi	s	63.1537	29.3544	Joensuu, Norra Karelen	FI
+Kiimalampi	s	63.1962	28.7185	Joensuu, Norra Karelen	FI
+Kiimalampi	s	63.2597	30.4445	Pielisen Karjala, Norra Karelen	FI
+Kiimalampi	s	63.3552	29.8254	Pielisen Karjala, Norra Karelen	FI
+Kiimalampi	s	63.4242	30.3071	Pielisen Karjala, Norra Karelen	FI
+Kiimalampi	s	63.4350	30.1674	Pielisen Karjala, Norra Karelen	FI
+Kiimalampi	s	63.8183	29.8589	Kehys-Kainuu, Kajanaland	FI
+Kiimalampi	s	64.2993	28.5078	Kajaani, Kajanaland	FI
+Kiimalampi	s	66.2424	29.4158	Koillismaa, Norra Österbotten	FI
+Kiimalampi	s	66.3904	26.0901	Rovaniemi, Lappland	FI
+Kiimalampi	s	66.4338	27.2703	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.5483	25.4274	Rovaniemi, Lappland	FI
+Kiimalampi	s	66.5692	27.6365	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.5890	27.8572	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.5990	27.3038	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.6165	28.7444	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.6267	26.8663	Itä-Lappi, Lappland	FI
+Kiimalampi	s	66.7405	26.1495	Lappland	FI
+Kiimalampi	s	66.7496	25.8279	Rovaniemi, Lappland	FI
+Kiimalampi	s	66.8357	26.6594	Itä-Lappi, Lappland	FI
+Kiimalampi	s	67.4976	28.3564	Itä-Lappi, Lappland	FI
+Kiimamaanoja	a	66.7332	25.2252	Rovaniemi, Lappland	FI
+Kiimanen	s	63.8868	29.9430	Kehys-Kainuu, Kajanaland	FI
+Kiimaniva	a	67.0046	29.0637	Itä-Lappi, Lappland	FI
+Kiimanjoki	a	61.9126	30.1846	Keski-Karjala, Norra Karelen	FI
+Kiimaoja	a	64.2711	25.6607	Haapavesi-Siikalatva, Norra Österbotten	FI
+Kiimaoja	a	65.6671	25.0045	Kemi-Tornio, Lappland	FI
+Kiimaoja	a	65.8395	27.1132	Rovaniemi, Lappland	FI
+Kiimaoja	a	66.2436	23.8025	Torniolaakso, Lappland	FI
+Kiimaoja	a	66.4935	24.7973	Torniolaakso, Lappland	FI
+Kiimaoja	a	66.6527	26.6729	Rovaniemi, Lappland	FI
+Kiimaoja	a	66.7518	25.2325	Rovaniemi, Lappland	FI
+Kiimaoja	a	66.7541	25.8364	Rovaniemi, Lappland	FI
+Kiimaoja	a	67.0196	27.3903	Itä-Lappi, Lappland	FI
+Kiimaoja	a	67.2380	27.3677	Itä-Lappi, Lappland	FI
+Kiimaoja	a	67.4423	23.8696	Tunturi-Lappi, Lappland	FI
+Kiimaoja	a	67.9064	24.2925	Tunturi-Lappi, Lappland	FI
+Kiimapuro	a	62.6070	30.5720	Joensuu, Norra Karelen	FI
+Kiimapuro	a	63.1791	28.7572	Joensuu, Norra Karelen	FI
+Kiimapuro	a	63.2114	30.8675	Pielisen Karjala, Norra Karelen	FI
+Kiimapuro	a	63.3117	30.8829	Pielisen Karjala, Norra Karelen	FI
+Kiimapuro	a	66.2369	29.4475	Koillismaa, Norra Österbotten	FI
+Kiimaseljänlampi	s	67.5060	27.2723	Pohjois-Lappi, Lappland	FI
+Kiimaselkä	s	62.1739	29.7538	Keski-Karjala, Norra Karelen	FI
+Kiimasijanoja	a	67.0593	26.3056	Pohjois-Lappi, Lappland	FI
+Kiimasjärvi	s	61.6341	25.7954	Lahti, Päijänne-Tavastland	FI
+Kiimasjärvi	s	62.6230	25.5057	Mellersta Finland	FI
+Kiimasjärvi	s	69.1620	27.7421	Pohjois-Lappi, Lappland	FI
+Kiimaskoski	a	62.6040	25.5671	Äänekoski, Mellersta Finland	FI
+Kiimasoja	a	68.9862	28.0911	Pohjois-Lappi, Lappland	FI
+Kiimassuonoja	a	60.8763	22.5281	Egentliga Finland	FI
+Kiimasuonoja	a	60.9677	21.6747	Egentliga Finland	FI
+Kiimavaaranjyrhämä	a	67.3404	24.8012	Tunturi-Lappi, Lappland	FI
+Kiimavaaranjängänoja	a	67.3440	24.7511	Tunturi-Lappi, Lappland	FI
+Kiiminginjoki	a	64.9000	27.5833	Kajanaland	FI
+Kiiminkijoki	a	65.2015	25.2861	Norra Österbotten	FI
+Kiionlampi	s	60.9960	27.7162	Lappeenranta, Södra Karelen	FI
+Kiipeenlampi	s	61.8653	27.9280	Pieksämäki, Södra Savolax	FI
+Kiiperinoja	a	61.0944	28.6354	Lappeenranta, Södra Karelen	FI
+Kiippárjohka	a	70.1536	28.6125	Nesseby, Finnmark fylke	NO
+Kiipunjärvi	s	60.8720	23.3610	Egentliga Tavastland	FI
+Kiironginoja	a	62.0473	23.5604	Tampere, Birkaland	FI
+Kiisalamminoja	a	66.6091	26.9678	Itä-Lappi, Lappland	FI
+Kiisalampi	s	66.6111	27.0076	Itä-Lappi, Lappland	FI
+Kiiskeroinen	s	64.5066	26.6628	Norra Österbotten	FI
+Kiiskihauta	s	61.0978	25.4528	Lahti, Päijänne-Tavastland	FI
+Kiiskihauta	s	66.1856	28.6246	Itä-Lappi, Lappland	FI
+Kiiskijyrhämä	a	67.3636	29.3486	Itä-Lappi, Lappland	FI
+Kiiskijärvi	s	60.5680	27.8270		FI
+Kiiskijärvi	s	61.3755	25.0913	Lahti, Päijänne-Tavastland	FI
+Kiiskijärvi	s	68.3833	23.3086	Tunturi-Lappi, Lappland	FI
+Kiiskilammit	s	67.2069	25.6955	Pohjois-Lappi, Lappland	FI
+Kiiskilampi	s	60.6439	24.7198	Nyland	FI
+Kiiskilampi	s	61.5547	28.6890	Mikkeli, Södra Savolax	FI
+Kiiskilampi	s	61.8165	27.5869	Pieksämäki, Södra Savolax	FI
+Kiiskilampi	s	62.3555	29.0191	Joensuu, Norra Karelen	FI
+Kiiskilampi	s	62.5350	25.5842	Jyväskylä, Mellersta Finland	FI
+Kiiskilampi	s	63.2087	28.3392	Kuopio, Landskapet Norra Savolax	FI
+Kiiskilampi	s	63.2878	24.4100	Kaustinen, Mellersta Österbotten	FI
+Kiiskilampi	s	63.4372	26.9905	Ylä-Savo, Landskapet Norra Savolax	FI
+Kiiskilampi	s	64.7532	29.7081	Kehys-Kainuu, Kajanaland	FI
+Kiiskilampi	s	65.3995	26.8011	Oulunkaari, Norra Österbotten	FI
+Kiiskilampi	s	66.3281	24.5993	Torniolaakso, Lappland	FI
+Kiiskilampi	s	66.4668	28.9425	Itä-Lappi, Lappland	FI
+Kiiskilampi	s	67.1752	26.7682	Lappland	FI
+Kiiskilänkoski	a	63.7982	24.6680	Ylivieska, Norra Österbotten	FI
+Kiiskin Haukilampi	s	61.2247	26.4285	Kouvola, Kymmenedalen	FI
+Kiiskinen	s	62.3940	24.2362	Keuruu, Mellersta Finland	FI
+Kiiskinen	s	63.9435	24.1582	Kokkola, Mellersta Österbotten	FI
+Kiiskinlammi	s	61.1388	25.8129	Lahti, Päijänne-Tavastland	FI
+Kiiskinlampi	s	61.2190	26.4290	Kouvola, Kymmenedalen	FI
+Kiiskinlampi	s	62.3391	26.9395	Pieksämäki, Södra Savolax	FI
+Kiiskinoja	a	60.6628	25.8378	Porvoo, Nyland	FI
+Kiiskinponni	a	60.6665	27.8954	Kotka-Hamina, Kymmenedalen	FI
+Kiiskinsyvä	s	61.0222	26.5234	Kymmenedalen	FI
+Kiiskioja	a	60.9712	28.1654	Lappeenranta, Södra Karelen	FI
+Kiiskioja	a	61.7760	25.6711	Joutsa, Mellersta Finland	FI
+Kiiskioja	a	64.9225	26.5492	Oulu, Norra Österbotten	FI
+Kiiskioja	a	65.0697	26.9539	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	65.0895	27.0587	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	65.2825	27.9384	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	65.5267	27.2558	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	65.5912	27.2127	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	65.8119	27.3253	Oulunkaari, Norra Österbotten	FI
+Kiiskioja	a	66.4399	26.5675	Rovaniemi, Lappland	FI
+Kiiskioja	a	67.1713	26.7222	Pohjois-Lappi, Lappland	FI
+Kiiskioja	a	67.3091	25.3020	Tunturi-Lappi, Lappland	FI
+Kiiskioja	a	67.7834	25.2470	Tunturi-Lappi, Lappland	FI
+Kiiskioja	a	68.3641	23.3128	Tunturi-Lappi, Lappland	FI
+Kiiskipuro	a	63.4392	26.9920	Ylä-Savo, Landskapet Norra Savolax	FI
+Kiiskirasinjoki	a	62.1518	29.7907	Keski-Karjala, Norra Karelen	FI
+Kiiskisenjärvi	s	60.9310	28.2190	Lappeenranta, Södra Karelen	FI
+Kiiskisjärvi	s	64.6841	27.4407	Kajanaland	FI
+Kiiskislampi	s	63.6980	23.7146	Kokkola, Mellersta Österbotten	FI
+Kiiskislampi	s	63.7338	28.5177	Pielisen Karjala, Norra Karelen	FI
+Kiiskislampi	s	64.6762	27.4540	Kehys-Kainuu, Kajanaland	FI
+Kiiskislampi	s	66.9022	27.3307	Itä-Lappi, Lappland	FI
+Kiiskispuro	a	63.7262	28.5458	Pielisen Karjala, Norra Karelen	FI
+Kiiskoja	a	61.0297	25.5011	Lahti, Päijänne-Tavastland	FI
+Kiislampi	s	62.0021	28.0919	Savonlinna, Södra Savolax	FI
+Kiislampi	s	62.0122	28.9658	Savonlinna, Södra Savolax	FI
+Kiislampi	s	66.7403	29.0054	Itä-Lappi, Lappland	FI
+Kiisoja	a	66.7409	29.0235	Itä-Lappi, Lappland	FI
+Kiisonlampi	s	62.1048	23.3464	Tampere, Birkaland	FI
+Kiissa Oja	a	59.0586	26.9947	Ida-Viru län	EE
+Kiisselilampi	s	62.0998	29.0899	Savonlinna, Södra Savolax	FI
+Kiisselinlampi	s	62.1147	29.0736	Savonlinna, Södra Savolax	FI
+Kiisselinlampi	s	62.2014	29.1153	Savonlinna, Södra Savolax	FI
+Kiisselipuro	a	64.0719	26.8695	Kajaani, Kajanaland	FI
+Kiissellammit	s	62.2872	29.1069	Savonlinna, Södra Savolax	FI
+Kiistalampi	s	61.1321	26.5466	Kouvola, Kymmenedalen	FI
+Kiitajärvi	s	62.2014	23.5314	Ylä-Pirkanmaa, Birkaland	FI
+Kiitsonoja	a	62.0414	30.1000	Keski-Karjala, Norra Karelen	FI
+Kiitulanselkä	s	61.1935	28.0449	Lappeenranta, Södra Karelen	FI
+Kiitämä	s	65.9932	29.7268	Norra Österbotten	FI
+Kiivana	s	61.5471	22.6794	Lounais-Pirkanmaa, Birkaland	FI
+Kiivanoja	a	60.6842	23.3178	Egentliga Finland	FI
+Kiivaralampi	s	61.3285	25.9446	Lahti, Päijänne-Tavastland	FI
+Kiivite Järv	s	57.7208	26.3306	Valga län	EE
+Kiilaroa	o	67.0410	22.8430	Tärendö, Pajala kommun	SE
+Kiilisjärvi	o	66.2522	23.1801	Överkalix kommun	SE
+Kiilisjärvi	o	66.2562	23.2258	Hietaniemi, Övertorneå kommun	SE
+Västra Kiilisjärvi	o	66.2500	23.1833	Överkalix kommun	SE
+Östra Kiilisjärvi	o	66.2500	23.2167	Övertorneå kommun	SE
+Kiiainen	o	60.5384	21.7566	Turku, Egentliga Finland	FI
+Kiiala	o	60.9671	28.2824	Lappeenranta, Södra Karelen	FI
+Kiiala	o	61.8375	23.0086	Luoteis-Pirkanmaa, Birkaland	FI
+Kiies	o	63.5477	29.2034	Pielisen Karjala, Norra Karelen	FI
+Kiiessalo	o	62.6157	29.3543	Joensuu, Norra Karelen	FI
+Kiikala	o	60.3111	23.7806	Helsinki sub-region, Nyland	FI
+Kiikan-illo	o	61.2000	22.9667	Lounais-Pirkanmaa, Birkaland	FI
+Kiikanmäki	o	61.6611	24.3623	Tampere, Birkaland	FI
+Kiikanrinne	o	61.6640	24.3540	Tampere, Birkaland	FI
+Kiikerinkylä	o	62.8044	22.5397	Seinäjoki, Södra Österbotten	FI
+Kiikka	o	61.3208	22.7754	Lounais-Pirkanmaa, Birkaland	FI
+Kiikka	o	61.5333	22.5500	Lounais-Pirkanmaa, Birkaland	FI
+Kiikkanen	o	62.9939	28.9272	Koillis-Savo, Landskapet Norra Savolax	FI
+Kiikkinen	o	61.5335	23.8640	Tampere, Birkaland	FI
+Kiikku	o	62.8440	22.7950	Seinäjoki, Södra Österbotten	FI
+Kiikoinen	o	60.6642	21.7049	Egentliga Finland	FI
+Kiikonkylä	o	60.7044	22.3200	Turku, Egentliga Finland	FI
+Kiikonmäki	o	60.9108	21.6862	Vakka-Suomi, Egentliga Finland	FI
+Kiilanmäki	o	61.7753	29.0402	Savonlinna, Södra Savolax	FI
+Kiili	o	60.8350	21.8313	Vakka-Suomi, Egentliga Finland	FI
+Kiilinmaa	o	61.2890	22.5735	Satakunta	FI
+Kiilinmäki	o	60.3542	24.9455	Helsinki sub-region, Nyland	FI
+Kiiliänpaltta	o	60.3327	23.2895	Egentliga Finland	FI
+Kiilopää	o	68.3464	27.4598	Pohjois-Lappi, Lappland	FI
+Kiilunen	o	62.9018	22.6307	Seinäjoki, Södra Österbotten	FI
+Kiimajärvi	o	61.3712	22.7263	Lounais-Pirkanmaa, Birkaland	FI
+Kiimamaa	o	64.1322	24.3494	Ylivieska, Norra Österbotten	FI
+Kiimamäki	o	62.7226	28.7961	Joensuu, Norra Karelen	FI
+Kiimankulma	o	61.1033	23.4082	Etelä-Pirkanmaa, Birkaland	FI
+Kiimassuonkulma	o	60.6412	22.3916	Turku, Egentliga Finland	FI
+Kiimavaara	o	64.5260	29.9751	Kehys-Kainuu, Kajanaland	FI
+Kiimkallio	o	60.7215	21.6452	Vakka-Suomi, Egentliga Finland	FI
+Kiipu	o	60.8432	23.4124	Forssa, Egentliga Tavastland	FI
+Kiipula	o	60.8922	24.7129	Hämeenlinna, Egentliga Tavastland	FI
+Kiirula	o	60.4743	22.6944	Egentliga Finland	FI
+Kiiskilä	o	61.8676	28.0555	Pieksämäki, Södra Savolax	FI
+Kiiskilä	o	62.0167	29.4000	Savonlinna, Södra Savolax	FI
+Kiiskilä	o	63.8043	24.6587	Ylivieska, Norra Österbotten	FI
+Kiiskilänharju	o	61.8532	28.0977	Pieksämäki, Södra Savolax	FI
+Kiiskilänkylä	o	64.7032	25.4525	Oulu, Norra Österbotten	FI
+Kiiskilänniemi	o	61.7947	28.0085	Pieksämäki, Södra Savolax	FI
+Kiiskinmäki	o	61.1080	22.1877	Satakunta	FI
+Kiistala	o	67.8705	25.3362	Tunturi-Lappi, Lappland	FI
+Kiitso	o	62.0386	30.0901	Keski-Karjala, Norra Karelen	FI
+Kiitämajärvi	o	66.0167	29.7167	Koillismaa, Norra Österbotten	FI
+Kiiverinmäki	o	61.4267	29.0228	Imatra, Södra Karelen	FI
+Kilholm	o	61.7175	21.8889	Pori, Satakunta	FI		Kiilholma

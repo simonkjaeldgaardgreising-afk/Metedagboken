@@ -1,0 +1,87 @@
+Hyndman	T	39.8231	-78.7181	Pennsylvania	US	910
+Hyn	s	60.5993	16.2179	Torsåker, Hofors kommun	SE
+Hyn	s	60.6173	16.1629	Sundborn, Falu kommun	SE
+Hyn	s	60.8822	15.9902	Svärdsjö, Falu kommun	SE
+Hyn	s	60.8955	15.9967	Svartnäs, Falu kommun	SE
+Hyn	s	60.8994	15.9680	Svärdsjö, Falu kommun	SE
+Hyndalsbäcken	a	64.6275	16.1011	Vilhelmina kommun	SE
+Hyndan	s	59.8463	11.8579	Skillingmark, Eda kommun	SE
+Hyndarpsån	a	57.2797	12.9723	Mårdaklev, Svenljunga kommun	SE
+Hyndegölen	s	57.4686	13.6447	Öreryd, Gislaveds kommun	SE
+Hyndegölen	s	57.5146	13.8625	Stengårdshult, Gislaveds kommun	SE
+Hyndetjärnen	s	57.5463	12.3719	Sätila, Marks kommun	SE
+Hyndevadsström	s	59.2759	16.3063	Näshulta, Eskilstuna kommun	SE
+Hyndevadån	a	59.3206	16.4412	Husby-Rekarne, Eskilstuna kommun	SE
+Hyndtjärnen	s	59.8657	15.2474	Ramsberg, Lindesbergs kommun	SE
+Hyndtjärnen	s	59.9961	15.3631	Söderbärke, Smedjebackens kommun	SE
+Hyndvikstjärnen	s	61.2349	15.7614	Alfta, Ovanåkers kommun	SE
+Hyngen	s	57.9173	15.0068	Torpa, Ydre kommun	SE
+Hynnan	a	60.9015	12.4728	Norra Finnskoga, Torsby kommun	SE
+Hynnan	s	60.9130	12.4737	Norra Finnskoga, Torsby kommun	SE
+Hynndammen	s	60.8961	12.4207	Norra Finnskoga, Torsby kommun	SE
+Hynnetjärnen	s	57.2514	12.8179	Fagered, Falkenbergs kommun	SE
+Hynngölen	s	58.0826	15.0911	Blåvik, Boxholms kommun	SE
+Hynningssjön	s	59.3875	12.3496	Sillerud, Årjängs kommun	SE
+Hynningstjärnen	s	59.3534	12.3709	Sillerud, Årjängs kommun	SE
+Hynningsälven	a	59.3921	12.3823	Sillerud, Årjängs kommun	SE
+Hynsån	a	60.8925	16.0406	Svartnäs, Falu kommun	SE
+Lilla Hyndsjön	s	57.3805	13.2042	Örsås, Svenljunga kommun	SE
+Norra Hyn	s	59.5159	13.3858	Stora Kil, Kils kommun	SE
+Stora Hyndsjön	s	57.3796	13.2031	Örsås, Svenljunga kommun	SE
+Södra Hyn	s	59.4952	13.3776	Grava, Kils kommun	SE
+Hyndörfladan	s	63.3503	21.1948	Vaasa, Österbotten	FI
+Hyndörsfladan	s	63.3900	21.2375	Vaasa, Österbotten	FI
+Hynkänlampi	s	60.2707	24.6140	Helsinki sub-region, Nyland	FI
+Hynlandstjørna	s	58.4230	6.1006	Eigersund, Rogaland fylke	NO
+Hynna	a	60.0596	11.1994	Ullensaker, Akershus fylke	NO
+Hynna	a	63.0667	11.4500	Trøndelag fylke	NO
+Hynnebekken	a	60.0802	11.1764	Ullensaker, Akershus fylke	NO
+Hynneelva	a	59.3149	10.0503	Vestfold fylke	NO
+Hynnekleivbekken	a	58.6037	8.4167	Froland, Agder fylke	NO
+Hynnesbekken	a	63.6838	11.2447	Levanger, Trøndelag fylke	NO
+Hynngrove	a	61.7207	8.3119	Lom, Innlandet fylke	NO
+Hynninselkä	s	61.7145	29.0764	Savonlinna, Södra Savolax	FI
+Hynntjern	s	60.1120	11.6944	Nes, Akershus fylke	NO
+Hynntjernbekken	a	60.1067	11.7030	Sør-Odal, Innlandet fylke	NO
+Hynntjønna	s	62.9859	11.3591	Holtålen, Trøndelag fylke	NO
+Hynnänoja	a	60.3651	24.2083	Helsinki sub-region, Nyland	FI
+Hynynen	s	62.7378	30.4261	Joensuu, Norra Karelen	FI
+Lough Hyne	s	51.5011	-9.3042	County Cork, Munster	IE
+Nedre Hyntjernet	s	61.2416	10.8066	Ringsaker, Innlandet fylke	NO
+Hyn	o	60.8919	15.9489	Svärdsjö, Falu kommun	SE
+Hynboholm	o	59.4626	13.3496	Grava, Karlstads kommun	SE
+Hyndarp	o	57.2667	12.9833	Svenljunga kommun	SE
+Hyndarp	o	57.5195	15.0575	Vetlanda kommun	SE
+Hyndebo	o	57.5121	13.7567	Valdshult, Gislaveds kommun	SE
+Hyndekulla	o	56.2263	15.3055	Ronneby kommun	SE
+Hyndered	o	58.0530	12.4587	Långared, Alingsås kommun	SE
+Hynderedshage	o	58.0548	12.4514	Långared, Alingsås kommun	SE
+Hyndevad	o	59.3276	16.4268	Gillberga, Eskilstuna kommun	SE
+Hyndevadstrand	o	59.3217	16.4303	Gillberga, Eskilstuna kommun	SE
+Hyndtjärn	o	62.9833	17.2833	Kramfors kommun	SE
+Hyndtjärn	o	62.9869	18.2951	Nordingrå, Kramfors kommun	SE
+Hyngarp	o	56.3871	13.7093	Vittsjö, Hässleholms kommun	SE
+Hyngelsböle	o	63.5933	19.2941	Nordmaling, Nordmalings kommun	SE
+Hynnenäs	o	56.6839	14.4930	Västra Torsås, Alvesta kommun	SE
+Hynningen	o	59.3832	12.3817	Sillerud, Årjängs kommun	SE
+Lilla Hyndarp	o	57.2763	12.9887	Mårdaklev, Svenljunga kommun	SE
+Stora Hyndarp	o	57.2753	12.9776	Mårdaklev, Svenljunga kommun	SE
+Hynding	o	55.0098	9.0938	Aabenraa Kommune, Syddanmark	DK
+Hynna	o	61.2576	10.7856	Øyer, Innlandet fylke	NO
+Hynnekleiv	o	58.6020	8.4181	Froland, Agder fylke	NO
+Hynni	o	60.3333	11.9833	Kongsvinger, Innlandet fylke	NO
+Hynnilä	o	62.7435	23.4952	Kuusiokunnat, Södra Österbotten	FI
+Hynnänkorpi	o	60.4746	24.9167	Helsinki sub-region, Nyland	FI
+Hynnås	o	59.5087	10.2220	Holmestrand, Vestfold fylke	NO
+Hyntilä	o	60.7183	21.8438	Turku, Egentliga Finland	FI
+Hynynkylä	o	63.6302	25.9271	Nivala-Haapajärvi, Norra Österbotten	FI
+Hyndevadsström	v	59.2765	16.3082	Gillberga, Eskilstuna kommun	SE
+Hyndevadsström	v	59.2895	16.3888	Gillberga, Eskilstuna kommun	SE
+Hyndeviken	v	57.4628	12.6599	Skene, Marks kommun	SE
+Hyndfittan	v	61.1992	15.4510	Ore, Rättviks kommun	SE
+Hyndtjärnsviken	v	62.9917	18.3006	Nordingrå, Kramfors kommun	SE
+Hyndviken	v	61.2334	15.7605	Alfta, Ovanåkers kommun	SE
+Hynndammen	v	60.8971	12.4538	Norra Finnskoga, Torsby kommun	SE
+Hynnkroken	v	60.8990	12.4379	Norra Finnskoga, Torsby kommun	SE
+Hynnos	v	60.9269	12.4900	Norra Finnskoga, Torsby kommun	SE
+Hynnöbukterna	v	58.5467	11.2373	Kville, Tanums kommun	SE

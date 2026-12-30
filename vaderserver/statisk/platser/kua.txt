@@ -1,0 +1,96 @@
+Kuala Lumpur	T	3.1412	101.6865		MY	1453975
+Kuantan	T	3.8077	103.3260	Pahang	MY	548014
+Kuala Terengganu	T	5.3302	103.1408	Terengganu	MY	426500
+Kuala Kubu Bharu	T	3.5638	101.6581	Selangor	MY	194387	Kuala Kubu Baharu
+Kuala Krai	T	5.5313	102.1993	Kelantan	MY	105007
+Kuala Nerus	T	5.3729	103.0205	Terengganu	MY	93485
+Kuacjok	T	8.3028	27.9800	Warrap	SS	78000
+Kuandian	T	40.7286	124.7847	Liaoning	CN	70867
+Kuala Selangor	T	3.3500	101.2500	Selangor	MY	55887
+Kuala Kangsar	T	4.7667	100.9333	Perak	MY	39331
+Kualakapuas	T	-3.0091	114.3876	Central Kalimantan	ID	35632
+Kuala Tungkal	T	-0.8162	103.4611	Jambi	ID	33683
+Kuala Belait	T	4.5836	114.2312	Belait	BN	31178
+Kuala Kurau	T	5.0182	100.4282	Perak	MY	31065
+Kuah	T	6.3265	99.8432	Kedah	MY	30212
+Kuangshi	T	38.0725	114.0461	Hebei	CN	27836
+Kuanchuan	T	34.1664	105.5411	Gansu	CN	27438
+Kuala Penyu	T	5.5714	115.5984	Sabah	MY	24200
+Kuang	T	3.2594	101.5541	Selangor	MY	21185
+Kuala Pilah	T	2.7389	102.2487	Negeri Sembilan	MY	19510
+Kuala Kedah	T	6.1000	100.3000	Kedah	MY	19231
+Kuala Ketil	T	5.6000	100.6500	Kedah	MY	19209
+Kuala Lipis	T	4.1842	102.0468	Pahang	MY	15448
+Kuala Perlis	T	6.4000	100.1333	Perlis	MY	13917
+Kuala Pahang	T	3.5321	103.4619	Pahang	MY	12540
+Kuala Sungai Baru	T	2.3594	102.0353	Melaka	MY	12269
+Kuala Rompin	T	2.8167	103.4833	Pahang	MY	10417
+Kuanda	T	56.3269	116.0931	Zabaykalskiy (Transbaikal) Kray	RU	9601
+Kuala Nerang	T	6.2584	100.6126	Kedah	MY	7802
+Kuala Cenaku	T	-0.4708	102.6827	Riau	ID	7000
+Kuakini	T	21.3213	-157.8557	Hawaii	US	4106
+Kuala Klawang	T	2.9395	102.0704	Negeri Sembilan	MY	3300
+Kuai’an	T	26.0342	119.4164	Fujian	CN	3000
+Kuala Teriang	T	6.3638	99.7153	Kedah	MY	3000
+Kuala Baram	T	4.5855	113.9897	Sarawak	MY	2600
+Kuala Pegang	T	5.6362	100.8091	Kedah	MY	2466
+Kuala Besut	T	5.8330	102.5551	Terengganu	MY	2400
+Kuanos	T	10.2830	123.7800	Centrala Visayas	PH	2205
+Kualapu‘u	T	21.1531	-157.0368	Hawaii	US	2027
+Kuala Geris	T	5.3833	102.0667	Kelantan	MY	2000
+Kuala Sanglang	T	6.2612	100.1964	Kedah	MY	1862
+Kuaeno	T	-9.7084	124.5803	East Nusa Tenggara	ID
+Kuafeu	T	-10.0017	124.4251	East Nusa Tenggara	ID
+Kuafeu	T	-9.9544	124.1255	East Nusa Tenggara	ID
+Kuala Baru	T	2.2473	97.7870	Aceh	ID
+Kuala Baru Sungai	T	2.4078	97.7405	Aceh	ID
+Kuala Bhee	T	4.3855	96.0471	Aceh	ID
+Kuala Bintang	T	4.5750	96.9628	Aceh	ID
+Kuala Pembuang	T	-3.3923	112.5505	Central Kalimantan	ID
+Kuala Tuha	T	4.0593	96.2445	Aceh	ID
+Kualeu	T	-9.8617	124.6525	East Nusa Tenggara	ID
+Kuanbang	T	40.5073	120.1214	Liaoning	CN
+Kuancheng	T	40.6071	118.4849	Hebei	CN
+Kuancheng	T	43.9426	125.3200	Jilin	CN
+Kuanchuan	T	32.9944	106.2594	Shaanxi	CN
+Kuanfatu	T	-10.0236	124.4480	East Nusa Tenggara	ID
+Kuanfeu	T	-10.2272	123.5266	East Nusa Tenggara	ID
+Kuangdonggou	T	40.1736	122.7042	Liaoning	CN
+Kuanghe	T	30.7047	115.5554	Hubei	CN
+Kuangsan	T	-6.7459	111.2993	Jawa Tengah	ID
+Kuangshan	T	33.3787	113.4957	Henan	CN
+Kuangyan	T	30.1513	121.2959	Zhejiang	CN
+Kuangyuan	T	24.9138	103.1479	Yunnan	CN
+Kuanheum	T	-10.1733	123.8735	East Nusa Tenggara	ID
+Kuanheum	T	-10.2403	123.5109	East Nusa Tenggara	ID
+Kuanino	T	-10.1709	123.5898	East Nusa Tenggara	ID
+Kuanping	T	28.0245	108.0170	Guizhou	CN
+Kuantian	T	25.9986	115.6636	Jiangxi	CN
+Kuaro	T	-1.8198	116.0797	Kalimantan Timur	ID
+Kuasha	T	32.6148	101.5232	Sichuan	CN
+Kuatnana	T	-9.8937	124.2243	East Nusa Tenggara	ID
+Kuaua	s	58.5001	6.7239	Flekkefjord, Agder fylke	NO
+Kuauga	s	58.4753	6.6263	Flekkefjord, Agder fylke	NO
+Kuáccámjávrááh	s	69.0448	27.4122	Pohjois-Lappi, Lappland	FI
+Kuáccámluobbâlááh	s	69.0347	27.3923	Pohjois-Lappi, Lappland	FI
+Kuálmádjävri	s	68.7193	26.6456	Pohjois-Lappi, Lappland	FI
+Kuálsijuuvâš	a	69.2858	28.0358	Pohjois-Lappi, Lappland	FI
+Kuálsiveijävri	s	69.1362	26.8654	Pohjois-Lappi, Lappland	FI
+Kuálsiveikešjävri	s	69.1270	26.8500	Pohjois-Lappi, Lappland	FI
+Kuánnilâš	a	69.5096	28.0427	Pohjois-Lappi, Lappland	FI
+Kuáruláddu	s	69.2522	27.3255	Pohjois-Lappi, Lappland	FI
+Kuárvikoozâjävri	s	69.0855	26.4468	Pohjois-Lappi, Lappland	FI
+Kuárvisjävri	s	69.0288	28.3730	Pohjois-Lappi, Lappland	FI
+Kuáskimjävri	s	69.1569	28.5038	Pohjois-Lappi, Lappland	FI
+Kuátijävri	s	68.7078	27.7998	Pohjois-Lappi, Lappland	FI
+Kuátijävri	s	69.2662	28.1326	Pohjois-Lappi, Lappland	FI
+Kuátijävri	s	69.5827	28.8650	Pohjois-Lappi, Lappland	FI
+Kuátijäävrih	s	68.6651	26.5156	Pohjois-Lappi, Lappland	FI
+Kuátsaijávrááh	s	69.0392	26.5318	Pohjois-Lappi, Lappland	FI
+Kuátsaijáávráš	s	69.2409	27.3259	Pohjois-Lappi, Lappland	FI
+Kuáttumjáávráš	s	69.0850	27.2091	Pohjois-Lappi, Lappland	FI
+Kuávžurjáávráš	s	69.1462	28.7699	Pohjois-Lappi, Lappland	FI
+Kuávžurjävri	s	68.9607	26.3655	Pohjois-Lappi, Lappland	FI
+Kuáđááčielgjäävrih	s	69.2904	27.3103	Lappland	FI
+Kuårdalstjønni	s	59.2537	7.3994	Valle, Agder fylke	NO
+Kuarp	o	57.5923	15.7017	Pelarne, Vimmerby kommun	SE

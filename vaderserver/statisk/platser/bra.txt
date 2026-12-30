@@ -1,0 +1,155 @@
++
+Bra	T	44.6978	7.8513	Piedmont	IT	24072
+Bra	T	50.3241	5.7320	Vallonien	BE	588
+Stor-Brå	s	57.3275	16.2232	Döderhult, Oskarshamns kommun	SE
+Brå	o	55.7688	9.8197	Hedensted Kommune, Mittjylland	DK
+Brastad	T	58.3819	11.4906	Lysekils kommun	SE	2289
+Bräkne-Hoby	T	56.2310	15.1112	Ronneby kommun	SE	1708
+Braås	T	57.0642	15.0665	Växjö kommun	SE	1692
+Bräcke	T	62.7465	15.4335	Bräcke kommun	SE	1559
+Brålanda	T	58.5614	12.3434	Vänersborgs kommun	SE	1521
+Brännö	T	57.6396	11.7747	Göteborgs kommun	SE	918
+Brantevik	T	55.5143	14.3489	Simrishamns kommun	SE
+Brändebo	T	56.6815	16.0464	Nybro kommun	SE
+Brändön	T	65.6884	22.3497	Luleå kommun	SE
+Bränna	T	58.7922	12.4240	Melleruds kommun	SE
+Brännland	T	63.8770	20.0604	Umeå kommun	SE
+Brasília	T	-15.7797	-47.9297	Federala distrikt	BR	2207718
+Brazzaville	T	-4.2661	15.2832		CG	1982000
+Brampton	T	43.6834	-79.7663	Ontario	CA	656480
+Bratislava	T	48.1482	17.1067		SK	423737
+Rio Branco	T	-9.9747	-67.8100	Acre	BR	419452
+Bradford	T	53.7939	-1.7521	England	GB	366187
+Brahmapur	T	19.3115	84.7929	Odisha	IN	356598
+Brakpan	T	-26.2366	28.3694	Gauteng	ZA	305692
+Brāhmanbāria	T	23.9746	91.1123	Chittagong	BD	279485
+Bratsk	T	56.1325	101.6142	Irkutsk	RU	256600
+Braşov	T	45.6486	25.6061	Brașov	RO	253200
+Braunschweig	T	52.2659	10.5267	Niedersachsen	DE	244715
+Brasilandia	T	-23.4486	-46.6884	São Paulo	BR	243273
+Braga	T	41.5514	-8.4231		PT	193324
+Bragança Paulista	T	-22.9527	-46.5442	São Paulo	BR	176811
+Brăila	T	45.2715	27.9743		RO	154686
+Bragança	T	-1.0536	-46.7656	Pará	BR	132489
+Brantford	T	43.1334	-80.2664	Ontario	CA	104688
+Brandon	T	27.9378	-82.2859	Florida	US	103483
+Brateyevo	T	55.6375	37.7644	Moskva	RU	102000
+Brajarajnagar	T	21.8167	83.9167	Odisha	IN	80403
+Bracknell	T	51.4136	-0.7505	England	GB	76103
+Brandenburg an der Havel	T	52.4167	12.5500	Brandenburg	DE	59826
+Brazlândia	T	-15.6794	-48.1967	Federala distrikt	BR	55561
+Bradenton	T	27.4989	-82.5748	Florida	US	54437
+Braintree	T	51.8782	0.5529	England	GB	53477
+Brandon	T	49.8469	-99.9531	Manitoba	CA	48859
+Bragado	T	-35.1156	-60.4896	Buenos Aires	AR	38794
+Brás	T	-23.5500	-46.6167	São Paulo	BR	38750
+Bradford	T	44.1168	-79.5663	Ontario	CA	38128
+Braine-l'Alleud	T	50.6836	4.3678	Vallonien	BE	37512
+Braintree	T	42.2038	-71.0022	Massachusetts	US	37297
+Brasschaat	T	51.2912	4.4918	Flandern	BE	37040
+Bramhapuri	T	20.6111	79.8610	Maharashtra	IN	36025
+Bragança	T	41.8072	-6.7590		PT	35341
+Brant	T	43.1334	-80.3497	Ontario	CA	34415
+Braço do Norte	T	-28.2750	-49.1656	Santa Catarina	BR	33773
+Bray	T	53.2028	-6.0983	Leinster	IE	33512
+Rio Branco do Sul	T	-25.1900	-49.3142	Paraná	BR	32517
+Brasília de Minas	T	-16.2064	-44.4333	Minas Gerais	BR	32025
+Branford	T	41.2795	-72.8151	Connecticut	US	29438
+Bramsche	T	52.4088	7.9729	Niedersachsen	DE	28220
+Brasiléia	T	-11.0161	-68.7481	Acre	BR	26702
+Brawley	T	32.9787	-115.5303	Kalifornien	US	25897
+Brackel	T	51.5257	7.5444	Nordrhein-Westfalen	DE	24930
+Brāhmana Periya Agrahāram	T	11.3690	77.7063	Tamil Nadu	IN	24798
+Brasil Novo	T	-3.3071	-52.5386	Pará	BR	24718
+Brahestad	T	64.6833	24.4833	Norra Österbotten	FI	23566	Raahe
+Brandon	T	32.2732	-89.9859	Mississippi	US	23529
+Brandýs nad Labem-Stará Boleslav	T	50.1871	14.6633	Mellersta Böhmen	CZ	20926
+Braine-le-Comte	T	50.6098	4.1466	Vallonien	BE	20133
+Braniewo	T	54.3797	19.8196	Warmia-Mazury	PL	18356
+Brakel	T	51.7175	9.1860	Nordrhein-Westfalen	DE	17808
+Braník	T	50.0350	14.4152	Prague	CZ	17777
+Brasnorte	T	-12.1201	-58.0027	Mato Grosso	BR	17496
+Bramhall	T	53.3580	-2.1654	England	GB	17195
+Braunstone	T	52.6183	-1.1790	England	GB	16850
+Bracken Ridge	T	-27.3171	153.0310	Queensland	AU	16701
+Brak	T	27.5496	14.2714	Wadi ash Shati'	LY	16200
+Braemar Hill	T	22.2828	114.2003	Eastern District	HK	16171
+Brake (Unterweser)	T	53.3333	8.4833	Niedersachsen	DE	16150
+Bracebridge	T	45.0334	-79.3163	Ontario	CA	16010
+Brad	T	46.1333	22.7833	Hunedoara	RO	15988
+Bradley	T	41.1420	-87.8611	Illinois	US	15617
+Brāhmanān di Bāri	T	32.6440	74.9110	Jammu and Kashmir	IN	15453
+Brackenheim	T	49.0779	9.0660	Baden-Württemberg	DE	15083
+Brasilândia de Minas	T	-17.0104	-46.0085	Minas Gerais	BR	15020
+Río Branco	T	-32.5980	-53.3858	Cerro Largo	UY	14604
+Brahmakulam	T	10.5815	76.0693	Kerala	IN	14390
+Brazópolis	T	-22.4736	-45.6075	Minas Gerais	BR	14246
+Bradley Gardens	T	40.5629	-74.6546	New Jersey	US	14206
+Brainerd	T	46.3580	-94.2008	Minnesota	US	13371
+Bras-Panon	T	-20.9967	55.6782	Reunion	RE	13344
+Brandermill	T	37.4321	-77.6497	Virginia	US	13173
+Brackley	T	52.0333	-1.1500	England	GB	13018
+Bracciano	T	42.1027	12.1656	Lazio	IT	12459
+Brasilândia	T	-21.2558	-52.0369	Mato Grosso do Sul	BR	11579
+Brandenburger Vorstadt	T	52.3955	13.0390	Brandenburg	DE	11544
+Braunfels	T	50.5155	8.3892	Hessen	DE	11510
+Branson	T	36.6437	-93.2185	Missouri	US	11431
+Brand-Erbisdorf	T	50.8664	13.3229	Sachsen	DE	11284
+Brassall	T	-27.5975	152.7475	Queensland	AU	10741
+Bramhabarada	T	20.7426	86.2445	Odisha	IN	10721
+Brachenfeld-Ruthenberg	T	54.0715	10.0092	Schleswig-Holstein	DE	10573
+Brāhmani	T	21.2477	78.9065	Maharashtra	IN	10341
+Bray Park	T	-27.2925	152.9678	Queensland	AU	10099
+Bradwell	T	52.5735	1.6998	England	GB	10000
+Brandon	T	43.5947	-96.5720	South Dakota	US	9856
+Brambleton	T	38.9821	-77.5386	Virginia	US	9845
+Braddell Heights Estate	T	1.3453	103.8653		SG	9810
+Branquinha	T	-9.2456	-36.0153	Alagoas	BR	9786
+Brandis	T	51.3360	12.6102	Sachsen	DE	9728
+Braine-le-Château	T	50.6799	4.2739	Vallonien	BE	9627
+Brandon	T	54.7500	-1.6167	England	GB	9566
+Braunton	T	51.1085	-4.1613	England	GB	9525
+Braselton	T	34.1093	-83.7627	Georgia	US	9476
+Braslaŭ	T	55.6439	27.0572	Vitsebsks voblast	BY	9338	Braslav
+Braybrook	T	-37.7867	144.8548	Victoria	AU	9338
+Bradford on Avon	T	51.3477	-2.2506	England	GB	9274
+Bramcote	T	52.9333	-1.2500	England	GB	9200
+Brăneşti	T	45.0333	25.4167	Dâmbovița	RO	9094
+Bracquegnies	T	50.4709	4.1197	Vallonien	BE	8880
+Bradbury	T	-34.0854	150.8154	New South Wales	AU	8730
+Brăneşti	T	44.4500	26.3333	Ilfov	RO	8645
+Bradford	T	41.9559	-78.6439	Pennsylvania	US	8507
+Brandon	T	52.3843	-1.3996	England	GB	8440
+Brazii de Sus	T	44.8667	26.0167	Prahova	RO	8406
+Brandizzo	T	45.1771	7.8358	Piedmont	IT	8373
+Bragadiru	T	44.3711	25.9775	Ilfov	RO	8274
+Brazil	T	39.5237	-87.1250	Indiana	US	8109
+Brăhăşeştii de Sus	T	46.0500	27.3500	Galați	RO	7692
+Río Bravo	T	14.4004	-91.3171	Suchitepeque	GT	7568
+Brattleboro	T	42.8509	-72.5579	Vermont	US	7414
+Brande	T	55.9432	9.1280	Mittjylland	DK	7289
+Bramming	T	55.4695	8.7001	Syddanmark	DK	7111
+Brandywine	T	38.6968	-76.8478	Maryland	US	6719
+Braunsbedra	T	51.2860	11.8899	Sachsen-Anhalt	DE	6599
+Brakel	T	50.8010	3.7626	Flandern	BE	6513
+Braddon	T	-35.2708	149.1357	Australian Capital Territory	AU	6238
+Braidwood	T	41.2650	-88.2123	Illinois	US	6172
+Bräunlingen	T	47.9296	8.4481	Baden-Württemberg	DE	6141
+Branford Center	T	41.2774	-72.8151	Connecticut	US	5819
+Braeside	T	50.9542	-114.1054	Alberta	CA	5700
+Braives	T	50.6285	5.1480	Vallonien	BE	5672
+Bracebridge Heath	T	53.1965	-0.5342	England	GB	5656
+Brannenburg	T	47.7400	12.0917	Bayern	DE	5646
+Braunshardt	T	49.9142	8.5672	Hessen	DE	5640
+Branca	T	40.7665	-8.4826	Aveiro	PT	5632
+Brady	T	31.1352	-99.3351	Texas	US	5549
+Bratislava - Vajnory	T	48.2056	17.2076	Bratislava	SK	5484
+Bratca	T	46.9333	22.6167	Bihor	RO	5462
+Bracigliano	T	40.8188	14.7077	Kampanien	IT	5375
+Braúna	T	-21.4992	-50.3156	São Paulo	BR	5356
+Slottet Bran	T	45.5160	25.3710	Brașov	RO	5177	Bran
+Bratske	T	47.8666	31.5753	Mykolajiv oblast	UA	5164
+Braunlage	T	51.7265	10.6109	Niedersachsen	DE	5159
+Bradu	T	44.7833	24.9000	Argeș	RO	5091
+Bratske	T	46.3564	32.1673	Mykolajiv oblast	UA	4953
+Bratslav	T	48.8232	28.9383	Vinnytsia oblast	UA	4872

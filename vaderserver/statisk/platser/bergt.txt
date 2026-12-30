@@ -1,0 +1,444 @@
+Bergtheim	T	49.9000	10.0667	Bayern	DE	3460
+Bergtallstjärnarna	s	61.5785	14.9463	Hamra, Ljusdals kommun	SE
+Bergtjärn	s	58.9000	12.4667	Västra Götaland	SE
+Bergtjärn	s	59.3500	14.2500	Örebro	SE
+Bergtjärn	s	60.0000	15.5833	Dalarna	SE
+Bergtjärn	s	60.0833	14.0333	Värmland	SE
+Bergtjärn	s	60.2667	15.6833	Dalarna	SE
+Bergtjärnarna	s	60.7834	15.3501	Leksand, Leksands kommun	SE
+Bergtjärnarna	s	63.4088	15.6142	Borgvattnet, Ragunda kommun	SE
+Bergtjärnarna	s	63.4108	12.5161	Åre kommun	SE
+Bergtjärnarna	s	64.4568	14.6493	Frostviken, Strömsunds kommun	SE
+Bergtjärnarna	s	64.6129	18.2237	Lycksele kommun	SE
+Bergtjärnbäcken	a	61.5421	13.3727	Särna, Älvdalens kommun	SE
+Bergtjärnbäcken	a	63.0255	15.2001	Sundsjö, Bräcke kommun	SE
+Bergtjärnbäcken	a	63.2170	13.2630	Undersåker, Åre kommun	SE
+Bergtjärnbäcken	a	63.2773	13.5900	Mörsil, Åre kommun	SE
+Bergtjärnbäcken	a	63.4183	15.7226	Borgvattnet, Ragunda kommun	SE
+Bergtjärnbäcken	a	63.6235	18.9036	Gideå, Örnsköldsviks kommun	SE
+Bergtjärnbäcken	a	63.7893	13.7894	Offerdal, Krokoms kommun	SE
+Bergtjärnbäcken	a	63.7993	17.0450	Junsele, Sollefteå kommun	SE
+Bergtjärnbäcken	a	63.9337	18.3903	Björna, Örnsköldsviks kommun	SE
+Bergtjärnbäcken	a	64.2757	19.8208	Degerfors, Vindelns kommun	SE
+Bergtjärnbäcken	a	64.3120	19.9775	Degerfors, Vindelns kommun	SE
+Bergtjärnbäcken	a	64.3182	14.9136	Ström, Strömsunds kommun	SE
+Bergtjärnbäcken	a	64.3379	20.3817	Burträsk, Skellefteå kommun	SE
+Bergtjärnbäcken	a	64.3572	19.0424	Degerfors, Vindelns kommun	SE
+Bergtjärnbäcken	a	64.6189	19.2040	Degerfors, Vindelns kommun	SE
+Bergtjärnbäcken	a	64.7362	19.6012	Burträsk, Skellefteå kommun	SE
+Bergtjärnbäcken	a	64.8134	20.3819	Skellefteå kommun	SE
+Bergtjärnbäcken	a	65.0502	20.5286	Jörn, Skellefteå kommun	SE
+Bergtjärnbäcken	a	65.1772	20.3444	Jörn, Skellefteå kommun	SE
+Bergtjärnen	s	57.5946	12.5005	Sätila, Marks kommun	SE
+Bergtjärnen	s	59.1414	11.9725	Torrskog, Bengtsfors kommun	SE
+Bergtjärnen	s	59.1453	12.0326	Torrskog, Bengtsfors kommun	SE
+Bergtjärnen	s	59.2112	14.4307	Nysund, Degerfors kommun	SE
+Bergtjärnen	s	59.2558	14.5844	Karlskoga kommun	SE
+Bergtjärnen	s	59.3466	14.7471	Karlskoga kommun	SE
+Bergtjärnen	s	59.3477	12.0471	Blomskog, Årjängs kommun	SE
+Bergtjärnen	s	59.3511	14.2503	Bjurtjärn, Storfors kommun	SE
+Bergtjärnen	s	59.3868	11.7806	Västra Fågelvik, Årjängs kommun	SE
+Bergtjärnen	s	59.4167	12.7011	Stavnäs, Arvika kommun	SE
+Bergtjärnen	s	59.4447	14.6151	Karlskoga kommun	SE
+Bergtjärnen	s	59.4751	14.7792	Viker, Nora kommun	SE
+Bergtjärnen	s	59.4784	14.6831	Grythyttan, Hällefors kommun	SE
+Bergtjärnen	s	59.4806	14.1553	Lungsund, Storfors kommun	SE
+Bergtjärnen	s	59.5049	12.3245	Glava, Arvika kommun	SE
+Bergtjärnen	s	59.5195	12.2310	Silbodal, Årjängs kommun	SE
+Bergtjärnen	s	59.5267	12.2701	Silbodal, Årjängs kommun	SE
+Bergtjärnen	s	59.5786	14.3970	Kroppa, Filipstads kommun	SE
+Bergtjärnen	s	59.6475	14.4780	Grythyttan, Hällefors kommun	SE
+Bergtjärnen	s	59.6749	14.8666	Järnboås, Nora kommun	SE
+Bergtjärnen	s	59.6862	13.0040	Brunskog, Arvika kommun	SE
+Bergtjärnen	s	59.6896	14.3777	Kroppa, Filipstads kommun	SE
+Bergtjärnen	s	59.6918	12.9542	Brunskog, Arvika kommun	SE
+Bergtjärnen	s	59.7122	14.7325	Hjulsjö, Hällefors kommun	SE
+Bergtjärnen	s	59.7562	14.6388	Grythyttan, Hällefors kommun	SE
+Bergtjärnen	s	59.7776	13.6217	Övre Ullerud, Forshaga kommun	SE
+Bergtjärnen	s	59.8417	13.9895	Färnebo, Filipstads kommun	SE
+Bergtjärnen	s	59.8613	13.8953	Färnebo, Filipstads kommun	SE
+Bergtjärnen	s	59.8904	14.6581	Hällefors kommun	SE
+Bergtjärnen	s	59.9198	15.5777	Skinnskatteberg, Skinnskattebergs kommun	SE
+Bergtjärnen	s	59.9239	14.0400	Nordmark, Filipstads kommun	SE
+Bergtjärnen	s	59.9254	14.4981	Hällefors kommun	SE
+Bergtjärnen	s	59.9269	14.7874	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Bergtjärnen	s	59.9296	15.1653	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Bergtjärnen	s	59.9475	14.6321	Hällefors kommun	SE
+Bergtjärnen	s	59.9514	15.5171	Malingsbo, Smedjebackens kommun	SE
+Bergtjärnen	s	59.9611	15.0978	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Bergtjärnen	s	59.9664	15.5449	Söderbärke, Smedjebackens kommun	SE
+Bergtjärnen	s	59.9950	15.5876	Söderbärke, Smedjebackens kommun	SE
+Bergtjärnen	s	59.9970	14.6025	Hällefors kommun	SE
+Bergtjärnen	s	60.0131	15.8817	Fagersta kommun	SE
+Bergtjärnen	s	60.0520	12.9201	Fryksände, Torsby kommun	SE
+Bergtjärnen	s	60.0621	14.9483	Grangärde, Ludvika kommun	SE
+Bergtjärnen	s	60.0842	12.8069	Gräsmark, Sunne kommun	SE
+Bergtjärnen	s	60.0874	14.0349	Rämmen, Filipstads kommun	SE
+Bergtjärnen	s	60.1426	13.7673	Gustav Adolf, Hagfors kommun	SE
+Bergtjärnen	s	60.1437	14.0041	Rämmen, Filipstads kommun	SE
+Bergtjärnen	s	60.1978	15.6430	Söderbärke, Smedjebackens kommun	SE
+Bergtjärnen	s	60.2148	14.0072	Rämmen, Filipstads kommun	SE
+Bergtjärnen	s	60.2659	15.6953	Säter, Säters kommun	SE
+Bergtjärnen	s	60.2931	15.2501	Silvberg, Säters kommun	SE
+Bergtjärnen	s	60.3030	13.7191	Gustav Adolf, Hagfors kommun	SE
+Bergtjärnen	s	60.3510	14.1802	Järna, Vansbro kommun	SE
+Bergtjärnen	s	60.4928	14.1828	Järna, Vansbro kommun	SE
+Bergtjärnen	s	60.5105	14.4021	Järna, Vansbro kommun	SE
+Bergtjärnen	s	60.5195	13.5922	Malung, Malung-Sälens kommun	SE
+Bergtjärnen	s	60.5747	13.6373	Malung, Malung-Sälens kommun	SE
+Bergtjärnen	s	60.5773	14.6322	Leksand, Leksands kommun	SE
+Bergtjärnen	s	60.6388	14.4039	Järna, Vansbro kommun	SE
+Bergtjärnen	s	60.6392	16.0347	Sundborn, Falu kommun	SE
+Bergtjärnen	s	60.8104	15.2115	Leksand, Leksands kommun	SE
+Bergtjärnen	s	60.8884	16.1171	Svartnäs, Falu kommun	SE
+Bergtjärnen	s	60.9282	14.2416	Mora kommun	SE
+Bergtjärnen	s	61.0386	14.1507	Mora kommun	SE
+Bergtjärnen	s	61.0687	13.2858	Transtrand, Malung-Sälens kommun	SE
+Bergtjärnen	s	61.3630	15.5608	Voxna, Ovanåkers kommun	SE
+Bergtjärnen	s	61.3777	15.3147	Ore, Rättviks kommun	SE
+Bergtjärnen	s	61.4103	15.5304	Voxna, Ovanåkers kommun	SE
+Bergtjärnen	s	61.4194	16.6596	Rengsjö, Bollnäs kommun	SE
+Bergtjärnen	s	61.4352	15.2987	Voxna, Ovanåkers kommun	SE
+Bergtjärnen	s	61.4838	15.3616	Voxna, Ovanåkers kommun	SE
+Bergtjärnen	s	61.5766	16.8365	Enånger, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.5870	17.0629	Njutånger, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.6034	16.8795	Enånger, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.6078	17.2112	Njutånger, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.6125	16.9875	Njutånger, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.6163	16.2603	Undersvik, Bollnäs kommun	SE
+Bergtjärnen	s	61.7492	15.2107	Los, Ljusdals kommun	SE
+Bergtjärnen	s	61.8687	17.0870	Ilsbo, Nordanstigs kommun	SE
+Bergtjärnen	s	61.9314	16.7097	Norrbo, Hudiksvalls kommun	SE
+Bergtjärnen	s	61.9853	15.4479	Färila, Ljusdals kommun	SE
+Bergtjärnen	s	62.0224	13.8955	Sveg, Härjedalens kommun	SE
+Bergtjärnen	s	62.0863	16.6847	Hassela, Nordanstigs kommun	SE
+Bergtjärnen	s	62.1686	16.0301	Ljusdal, Ljusdals kommun	SE
+Bergtjärnen	s	62.2012	15.7634	Ramsjö, Ljusdals kommun	SE
+Bergtjärnen	s	62.2197	15.7619	Ramsjö, Ljusdals kommun	SE
+Bergtjärnen	s	62.2294	16.0032	Ramsjö, Ljusdals kommun	SE
+Bergtjärnen	s	62.3098	13.9758	Vemdalen, Härjedalens kommun	SE
+Bergtjärnen	s	62.3535	13.8347	Vemdalen, Härjedalens kommun	SE
+Bergtjärnen	s	62.3885	14.6313	Rätan, Bergs kommun	SE
+Bergtjärnen	s	62.5784	17.6591	Hässjö, Timrå kommun	SE
+Bergtjärnen	s	62.5975	16.6551	Holm, Sundsvalls kommun	SE
+Bergtjärnen	s	62.6230	17.6338	Stigsjö, Härnösands kommun	SE
+Bergtjärnen	s	62.6256	17.3654	Ljustorp, Timrå kommun	SE
+Bergtjärnen	s	62.7106	13.3264	Storsjö, Bergs kommun	SE
+Bergtjärnen	s	62.7224	17.3876	Ljustorp, Timrå kommun	SE
+Bergtjärnen	s	62.7706	17.1783	Ljustorp, Timrå kommun	SE
+Bergtjärnen	s	62.8024	15.5179	Bräcke kommun	SE
+Bergtjärnen	s	62.8079	17.3598	Viksjö, Härnösands kommun	SE
+Bergtjärnen	s	62.8848	16.7711	Liden, Sundsvalls kommun	SE
+Bergtjärnen	s	62.8936	17.7357	Gudmundrå, Kramfors kommun	SE
+Bergtjärnen	s	62.9784	14.9672	Lockne, Östersunds kommun	SE
+Bergtjärnen	s	63.0229	15.2072	Sundsjö, Bräcke kommun	SE
+Bergtjärnen	s	63.0329	17.8248	Bjärtrå, Kramfors kommun	SE
+Bergtjärnen	s	63.0406	15.0696	Sundsjö, Bräcke kommun	SE
+Bergtjärnen	s	63.0649	17.4729	Dal, Kramfors kommun	SE
+Bergtjärnen	s	63.0729	15.0993	Brunflo, Östersunds kommun	SE
+Bergtjärnen	s	63.0870	18.3960	Vibyggerå, Kramfors kommun	SE
+Bergtjärnen	s	63.1017	17.1960	Sollefteå kommun	SE
+Bergtjärnen	s	63.1281	18.4855	Nätra, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.2140	18.7895	Själevad, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.2266	13.2485	Undersåker, Åre kommun	SE
+Bergtjärnen	s	63.2541	17.6594	Överlännäs, Sollefteå kommun	SE
+Bergtjärnen	s	63.2808	13.5738	Mörsil, Åre kommun	SE
+Bergtjärnen	s	63.2899	17.6340	Skorped, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.3030	16.3693	Edsele, Sollefteå kommun	SE
+Bergtjärnen	s	63.3090	12.1260	Åre kommun	SE
+Bergtjärnen	s	63.3319	17.5612	Skorped, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.3342	12.9018	Åre kommun	SE
+Bergtjärnen	s	63.3781	17.4073	Resele, Sollefteå kommun	SE
+Bergtjärnen	s	63.3863	13.5337	Mörsil, Åre kommun	SE
+Bergtjärnen	s	63.4259	15.7414	Borgvattnet, Ragunda kommun	SE
+Bergtjärnen	s	63.4564	13.9441	Offerdal, Krokoms kommun	SE
+Bergtjärnen	s	63.4607	18.1733	Anundsjö, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.4800	13.3778	Kall, Åre kommun	SE
+Bergtjärnen	s	63.4805	15.8937	Borgvattnet, Ragunda kommun	SE
+Bergtjärnen	s	63.5133	16.2425	Ramsele, Sollefteå kommun	SE
+Bergtjärnen	s	63.5372	18.6967	Gideå, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.5536	16.6105	Ramsele, Sollefteå kommun	SE
+Bergtjärnen	s	63.5669	15.3204	Hammerdal, Strömsunds kommun	SE
+Bergtjärnen	s	63.5830	19.2013	Nordmaling, Nordmalings kommun	SE
+Bergtjärnen	s	63.6060	19.0088	Gideå, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.6245	12.2603	Åre kommun	SE
+Bergtjärnen	s	63.6265	18.8988	Gideå, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.6270	15.6394	Hammerdal, Strömsunds kommun	SE
+Bergtjärnen	s	63.6281	19.1528	Nordmaling, Nordmalings kommun	SE
+Bergtjärnen	s	63.6331	13.1937	Kall, Åre kommun	SE
+Bergtjärnen	s	63.6620	16.8297	Junsele, Sollefteå kommun	SE
+Bergtjärnen	s	63.6681	15.6133	Hammerdal, Strömsunds kommun	SE
+Bergtjärnen	s	63.6999	20.0652	Umeå kommun	SE
+Bergtjärnen	s	63.7702	12.9779	Kall, Åre kommun	SE
+Bergtjärnen	s	63.7787	14.5099	Föllinge, Krokoms kommun	SE
+Bergtjärnen	s	63.8011	13.8036	Offerdal, Krokoms kommun	SE
+Bergtjärnen	s	63.8027	17.0484	Junsele, Sollefteå kommun	SE
+Bergtjärnen	s	63.8032	20.4457	Umeå kommun	SE
+Bergtjärnen	s	63.8388	19.1314	Bjurholm, Bjurholms kommun	SE
+Bergtjärnen	s	63.8408	19.0049	Bjurholm, Bjurholms kommun	SE
+Bergtjärnen	s	63.8654	19.0622	Bjurholm, Bjurholms kommun	SE
+Bergtjärnen	s	63.8913	19.3728	Bjurholm, Bjurholms kommun	SE
+Bergtjärnen	s	63.9442	18.3788	Björna, Örnsköldsviks kommun	SE
+Bergtjärnen	s	63.9518	20.8468	Bygdeå, Robertsfors kommun	SE
+Bergtjärnen	s	64.0116	18.1452	Fredrika, Åsele kommun	SE
+Bergtjärnen	s	64.0166	18.7119	Bjurholm, Bjurholms kommun	SE
+Bergtjärnen	s	64.0167	17.9818	Fredrika, Åsele kommun	SE
+Bergtjärnen	s	64.0226	20.8986	Bygdeå, Robertsfors kommun	SE
+Bergtjärnen	s	64.0589	16.1746	Tåsjö, Strömsunds kommun	SE
+Bergtjärnen	s	64.0776	18.5270	Fredrika, Åsele kommun	SE
+Bergtjärnen	s	64.0982	16.4642	Bodum, Strömsunds kommun	SE
+Bergtjärnen	s	64.1034	14.7134	Hotagen, Krokoms kommun	SE
+Bergtjärnen	s	64.1820	17.3053	Åsele kommun	SE
+Bergtjärnen	s	64.2036	20.5322	Bygdeå, Robertsfors kommun	SE
+Bergtjärnen	s	64.2234	20.5522	Bygdeå, Robertsfors kommun	SE
+Bergtjärnen	s	64.2706	20.6755	Bygdeå, Robertsfors kommun	SE
+Bergtjärnen	s	64.2723	20.8753	Nysätra, Robertsfors kommun	SE
+Bergtjärnen	s	64.2791	19.8113	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.3083	19.9859	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.3117	14.8776	Ström, Strömsunds kommun	SE
+Bergtjärnen	s	64.3320	20.3801	Burträsk, Skellefteå kommun	SE
+Bergtjärnen	s	64.3456	20.7174	Nysätra, Robertsfors kommun	SE
+Bergtjärnen	s	64.3587	19.0537	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.4307	17.5931	Åsele kommun	SE
+Bergtjärnen	s	64.4539	15.3460	Tåsjö, Strömsunds kommun	SE
+Bergtjärnen	s	64.4814	19.3874	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.5817	18.5345	Lycksele kommun	SE
+Bergtjärnen	s	64.6124	19.5758	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.6234	15.7598	Dorotea kommun	SE
+Bergtjärnen	s	64.6243	19.2173	Degerfors, Vindelns kommun	SE
+Bergtjärnen	s	64.6948	19.4762	Burträsk, Skellefteå kommun	SE
+Bergtjärnen	s	64.7408	19.5937	Burträsk, Skellefteå kommun	SE
+Bergtjärnen	s	64.7584	18.6465	Lycksele kommun	SE
+Bergtjärnen	s	64.7618	18.5442	Lycksele kommun	SE
+Bergtjärnen	s	64.8197	20.3650	Skellefteå kommun	SE
+Bergtjärnen	s	64.8218	17.4289	Stensele, Storumans kommun	SE
+Bergtjärnen	s	64.8594	20.2734	Skellefteå kommun	SE
+Bergtjärnen	s	64.8598	20.0982	Norsjö kommun	SE
+Bergtjärnen	s	64.8744	18.6761	Lycksele kommun	SE
+Bergtjärnen	s	64.8855	18.8228	Lycksele kommun	SE
+Bergtjärnen	s	64.8984	18.0049	Lycksele kommun	SE
+Bergtjärnen	s	64.9036	20.1575	Jörn, Skellefteå kommun	SE
+Bergtjärnen	s	64.9607	20.1676	Jörn, Skellefteå kommun	SE
+Bergtjärnen	s	64.9815	20.8466	Byske, Skellefteå kommun	SE
+Bergtjärnen	s	65.0523	20.5050	Jörn, Skellefteå kommun	SE
+Bergtjärnen	s	65.0573	19.4997	Norsjö kommun	SE
+Bergtjärnen	s	65.1525	17.1296	Stensele, Storumans kommun	SE
+Bergtjärnen	s	65.2531	16.5054	Stensele, Storumans kommun	SE
+Bergtjärnen	s	65.2717	17.7025	Sorsele kommun	SE
+Bergtjärnen	s	65.3458	20.8811	Piteå kommun	SE
+Bergtjärnen	s	65.3468	19.9097	Jörn, Skellefteå kommun	SE
+Bergtjärnen	s	65.3735	16.4839	Stensele, Storumans kommun	SE
+Bergtjärnen	s	65.3750	20.5498	Piteå kommun	SE
+Bergtjärnen	s	65.4509	21.0569	Piteå kommun	SE
+Bergtjärnen	s	65.4751	20.0281	Piteå kommun	SE
+Bergtjärnen	s	65.5042	15.8831	Tärna, Storumans kommun	SE
+Bergtjärnen	s	65.5238	16.5965	Sorsele kommun	SE
+Bergtjärnen	s	65.5350	20.8462	Piteå kommun	SE
+Bergtjärnen	s	65.5410	16.9085	Sorsele kommun	SE
+Bergtjärnen	s	65.5476	20.9717	Älvsby, Älvsbyns kommun	SE
+Bergtjärnen	s	65.5584	21.3120	Norrfjärden, Piteå kommun	SE
+Bergtjärnen	s	65.5660	15.2610	Tärna, Storumans kommun	SE
+Bergtjärnen	s	65.5676	21.4348	Norrfjärden, Piteå kommun	SE
+Bergtjärnen	s	65.5986	15.1171	Tärna, Storumans kommun	SE
+Bergtjärnen	s	65.6090	21.2684	Norrfjärden, Piteå kommun	SE
+Bergtjärnen	s	65.7134	20.0734	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergtjärnen	s	65.7521	16.9295	Sorsele kommun	SE
+Bergtjärnen	s	65.8480	19.1001	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergtjärnen	s	65.8850	23.1103	Nederkalix, Kalix kommun	SE
+Bergtjärnen	s	65.9058	19.5172	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergtjärnen	s	65.9551	21.7640	Överluleå, Bodens kommun	SE
+Bergtjärnen	s	65.9847	21.4953	Överluleå, Bodens kommun	SE
+Bergtjärnen	s	66.0474	23.0629	Nederkalix, Kalix kommun	SE
+Bergtjärnen	s	66.0973	22.6074	Töre, Kalix kommun	SE
+Bergtjärnen	s	66.1287	21.9454	Råneå, Bodens kommun	SE
+Bergtjärnen	s	66.1643	20.0352	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.2198	20.5654	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.2281	20.8405	Edefors, Bodens kommun	SE
+Bergtjärnen	s	66.2638	20.6094	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.2821	21.0117	Edefors, Bodens kommun	SE
+Bergtjärnen	s	66.2909	20.6054	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.3550	20.5776	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.3836	20.6442	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnen	s	66.4823	20.3132	Jokkmokk, Jokkmokks kommun	SE
+Bergtjärnet	s	58.8812	12.0429	Dals-Ed kommun	SE
+Bergtjärnet	s	58.9009	12.4808	Ånimskog, Åmåls kommun	SE
+Bergtjärnet	s	59.5810	12.3267	Älgå, Arvika kommun	SE
+Bergtjärnet	s	59.8585	12.0681	Skillingmark, Eda kommun	SE
+Bergtjärnet	s	59.9011	12.7878	Gräsmark, Sunne kommun	SE
+Bergtjärnsbäcken	a	59.4746	14.6827	Grythyttan, Hällefors kommun	SE
+Bergtjärnsbäcken	a	59.4806	14.7885	Viker, Nora kommun	SE
+Bergtjärnsbäcken	a	59.6816	12.9663	Brunskog, Arvika kommun	SE
+Bergtjärnsbäcken	a	59.9271	14.5000	Hällefors kommun	SE
+Bergtjärnsbäcken	a	59.9654	15.0897	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Bergtjärnsbäcken	a	61.6099	16.9913	Njutånger, Hudiksvalls kommun	SE
+Bergtjärnsbäcken	a	61.6140	16.2713	Undersvik, Bollnäs kommun	SE
+Bergtjärnsbäcken	a	61.9259	16.7122	Norrbo, Hudiksvalls kommun	SE
+Bergtjärnsbäcken	a	62.1701	16.0351	Ljusdal, Ljusdals kommun	SE
+Bergträskbäcken	a	65.7390	21.1307	Älvsby, Älvsbyns kommun	SE
+Bergträskbäcken	a	65.8892	23.0441	Nederkalix, Kalix kommun	SE
+Bergträsket	s	65.6614	21.3208	Älvsby, Älvsbyns kommun	SE
+Bergträsket	s	65.7275	20.0021	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergträsket	s	65.7349	21.1112	Älvsby, Älvsbyns kommun	SE
+Bergträsket	s	65.8164	19.5099	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergträsket	s	65.9117	23.0400	Nederkalix, Kalix kommun	SE
+Bergträsket	s	66.1518	21.9517	Råneå, Bodens kommun	SE
+Bergträsktjärnbäcken	a	66.1617	21.9554	Råneå, Bodens kommun	SE
+Bergträsktjärnen	s	65.9107	23.0651	Nederkalix, Kalix kommun	SE
+Bergträsktjärnen	s	66.1671	21.9584	Råneå, Bodens kommun	SE
+Bergtärnen	s	58.6409	14.5670	Undenäs, Karlsborgs kommun	SE
+Lill-Bergtjärnbäcken	a	64.3253	20.3697	Burträsk, Skellefteå kommun	SE
+Lill-Bergtjärnen	s	61.5342	13.3773	Särna, Älvdalens kommun	SE
+Lill-Bergtjärnen	s	62.5855	16.8681	Indal, Sundsvalls kommun	SE
+Lill-Bergtjärnen	s	63.0725	17.8612	Styrnäs, Kramfors kommun	SE
+Lill-Bergtjärnen	s	63.1682	15.1158	Brunflo, Östersunds kommun	SE
+Lill-Bergtjärnen	s	64.3562	19.0621	Degerfors, Vindelns kommun	SE
+Lill-Bergtjärnen	s	64.4976	14.4247	Frostviken, Strömsunds kommun	SE
+Lilla Bergtjärnen	s	58.8953	11.8165	Töftedal, Dals-Ed kommun	SE
+Lilla Bergtjärnen	s	59.5052	14.6505	Grythyttan, Hällefors kommun	SE
+Lilla Bergtjärnen	s	59.7029	13.7421	Nyed, Karlstads kommun	SE
+Lilla Bergtjärnen	s	62.1629	16.0323	Ljusdal, Ljusdals kommun	SE
+Lilla Bergtjärnen	s	63.5804	18.9727	Gideå, Örnsköldsviks kommun	SE
+Norra Bergtjärn	s	63.6500	12.6167	Jämtland	SE
+Norra Bergtjärnen	s	59.3090	14.2717	Varnum, Kristinehamns kommun	SE
+Norra Bergtjärnen	s	59.9616	14.2959	Gåsborn, Filipstads kommun	SE
+Norra Bergtjärnen	s	60.2890	13.7458	Gustav Adolf, Hagfors kommun	SE
+Stor-Bergtjärnen	s	61.5267	13.3818	Särna, Älvdalens kommun	SE
+Stor-Bergtjärnen	s	62.5851	16.8611	Indal, Sundsvalls kommun	SE
+Stor-Bergtjärnen	s	63.0745	17.8687	Styrnäs, Kramfors kommun	SE
+Stor-Bergtjärnen	s	64.4899	14.4119	Frostviken, Strömsunds kommun	SE
+Stora Bergtjärnen	s	58.8947	11.8087	Töftedal, Dals-Ed kommun	SE
+Stora Bergtjärnen	s	59.5039	14.6533	Grythyttan, Hällefors kommun	SE
+Stora Bergtjärnen	s	59.7066	13.7367	Älvsbacka, Karlstads kommun	SE
+Stora Bergtjärnen	s	63.5823	18.9948	Gideå, Örnsköldsviks kommun	SE
+Södra Bergtjärn	s	63.6500	12.6333	Jämtland	SE
+Södra Bergtjärnen	s	59.3065	14.2724	Varnum, Kristinehamns kommun	SE
+Södra Bergtjärnen	s	59.9590	14.3028	Gåsborn, Filipstads kommun	SE
+Södra Bergtjärnen	s	60.2790	13.7464	Gustav Adolf, Hagfors kommun	SE
+Västra Bergtjärnen	s	63.1721	15.1151	Kyrkås, Östersunds kommun	SE
+Östra Bergtjärnen	s	63.1703	15.1204	Kyrkås, Östersunds kommun	SE
+Bergteich	s	48.7694	15.3944	Niederösterreich	AT
+Bergtheimer Bach	a	49.8958	10.0879	Bayern	DE
+Bergtjenn	s	58.4664	8.7042	Arendal, Agder fylke	NO
+Bergtjenn	s	59.0914	9.1520	Drangedal, Telemark fylke	NO
+Bergtjenn	s	59.1136	8.9394	Drangedal, Telemark fylke	NO
+Bergtjern	s	59.0997	8.9310	Drangedal, Telemark fylke	NO
+Bergtjern	s	59.8078	9.6912	Flesberg, Buskerud	NO
+Bergtjern	s	59.9003	9.5755	Flesberg, Buskerud	NO
+Bergtjern	s	60.0683	9.5778	Sigdal, Buskerud	NO
+Bergtjerna	s	59.2947	11.5655	Rakkestad, Østfold fylke	NO
+Bergtjerna	s	60.4007	11.7812	Nord-Odal, Innlandet fylke	NO
+Bergtjernbekken	a	60.2797	10.8387	Nannestad, Akershus fylke	NO
+Bergtjernet	s	60.2449	10.8860	Nannestad, Akershus fylke	NO
+Bergtjernet	s	60.5660	10.2228	Søndre Land, Innlandet fylke	NO
+Bergtjernkulpen	s	59.5627	11.6914	Marker, Østfold fylke	NO
+Bergtjernputten	s	60.2466	10.8884	Nannestad, Akershus fylke	NO
+Bergtjønn	s	58.1788	6.8903	Farsund, Agder fylke	NO
+Bergtjønn	s	58.2756	8.4642	Grimstad, Agder fylke	NO
+Bergtjønn	s	59.4125	8.7824	Seljord, Telemark fylke	NO
+Bergtjønna	s	63.0172	9.1765	Rindal, Trøndelag fylke	NO
+Bergtjønna	s	63.0590	9.2789	Rindal, Trøndelag fylke	NO
+Bergtjønna	s	63.9032	11.6845	Steinkjer, Trøndelag fylke	NO
+Bergtjønna	s	64.0385	13.9591	Lierne, Trøndelag fylke	NO
+Bergtjønna	s	65.0190	13.5645	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Bergtjønna	s	66.2585	14.4950	Rana, Nordland fylke	NO
+Bergtjønnbekken	a	64.2234	13.5710	Lierne, Trøndelag fylke	NO
+Bergtjønnbekken	a	64.3003	11.8217	Steinkjer, Trøndelag fylke	NO
+Bergtjønnbekken	a	65.5345	14.0959	Hattfjelldal, Nordland fylke	NO
+Bergtjønnbekken	s	64.8125	13.0900	Namsskogan, Trøndelag fylke	NO
+Bergtjønnin	s	63.7573	12.0619	Verdal, Trøndelag fylke	NO
+Bergtjønnin	s	64.1551	11.4661	Steinkjer, Trøndelag fylke	NO
+Bergtjønnin	s	64.2277	11.5644	Steinkjer, Trøndelag fylke	NO
+Bergtjønnin,Austre	s	64.5245	13.1331	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Bergtjønnin,Vestre	s	64.5183	13.1220	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Bergtjørn	s	58.6975	6.3448	Bjerkreim, Rogaland fylke	NO
+Bergtjørn	s	58.8702	8.7764	Nissedal, Telemark fylke	NO
+Bergtjørn	s	59.1621	7.7704	Fyresdal, Telemark fylke	NO
+Bergtjørn	s	59.1662	8.8053	Drangedal, Telemark fylke	NO
+Bergtjørna	s	58.9593	8.7232	Nissedal, Telemark fylke	NO
+Bergtjørna	s	62.7104	11.1006	Holtålen, Trøndelag fylke	NO
+Bergtjørna	s	62.7250	10.9587	Holtålen, Trøndelag fylke	NO
+Bergtjørna	s	62.8315	9.9502	Rennebu, Trøndelag fylke	NO
+Bergtjørna	s	63.3386	11.1733	Selbu, Trøndelag fylke	NO
+Bergtjørna	s	64.0982	13.8234	Lierne, Trøndelag fylke	NO
+Bergtjørna	s	64.2093	12.9079	Snåase - Snåsa, Trøndelag fylke	NO
+Bergtjørna	s	64.2379	13.5802	Lierne, Trøndelag fylke	NO
+Bergtjørna	s	64.3171	12.8948	Snåase - Snåsa, Trøndelag fylke	NO
+Bergtjørna	s	64.3419	13.7969	Lierne, Trøndelag fylke	NO
+Bergtjørna	s	64.3456	13.5925	Lierne, Trøndelag fylke	NO
+Bergtjørna	s	64.4506	13.2927	Lierne, Trøndelag fylke	NO
+Bergtjørna	s	64.9364	11.7560	Nærøysund, Trøndelag fylke	NO
+Bergtjørna	s	64.9369	12.1327	Nærøysund, Trøndelag fylke	NO
+Bergtjørna	s	65.5384	14.0781	Hattfjelldal, Nordland fylke	NO
+Bergtjørna	s	65.5865	14.3761	Hattfjelldal, Nordland fylke	NO
+Bergtjørna,austre	s	63.4009	11.1257	Stjørdal, Trøndelag fylke	NO
+Bergtjørna,nedre	s	64.4583	13.2948	Lierne, Trøndelag fylke	NO
+Bergtjørna,nordre	s	64.2155	13.8820	Lierne, Trøndelag fylke	NO
+Bergtjørna,s	s	64.2125	13.8837	Lierne, Trøndelag fylke	NO
+Bergtjørna,vestre	s	63.3973	11.1086	Stjørdal, Trøndelag fylke	NO
+Bergtjørnin	s	64.3113	13.7203	Lierne, Trøndelag fylke	NO
+Bergtrengtjern	s	58.9374	11.4668	Halden, Østfold fylke	NO
+Bergträsk	s	60.1221	24.3675	Mellersta Finland	FI
+Bergträskbäcken	a	63.3524	22.3756	Jakobstadsregionen, Österbotten	FI
+Bergträsket	s	63.0949	21.8092	Vaasa, Österbotten	FI
+Bergträsket	s	63.3669	22.4089	Jakobstadsregionen, Österbotten	FI
+Bergtjärn	o	59.6490	14.4804	Grythyttan, Hällefors kommun	SE
+Bergtjärn	o	61.0729	13.2787	Transtrand, Malung-Sälens kommun	SE
+Bergtomta	o	59.0519	17.8020	Sorunda, Nynäshamns kommun	SE
+Bergtorp	o	55.9899	13.1665	Konga, Svalövs kommun	SE
+Bergtorp	o	56.3078	15.6403	Rödeby, Karlskrona kommun	SE
+Bergtorp	o	57.7126	14.3466	Öggestorp, Jönköpings kommun	SE
+Bergtorp	o	58.5893	16.5572	Östra Husby, Norrköpings kommun	SE
+Bergtorp	o	58.6406	16.5924	Kvarsebo, Norrköpings kommun	SE
+Bergtorp	o	58.6456	16.8547	Tunaberg, Nyköpings kommun	SE
+Bergtorp	o	58.7131	16.6254	Kila, Nyköpings kommun	SE
+Bergtorp	o	58.7969	14.0901	Lyrestad, Mariestads kommun	SE
+Bergtorp	o	58.8057	17.0495	Helgona, Nyköpings kommun	SE
+Bergtorp	o	58.8380	16.9650	Råby-Rönö, Nyköpings kommun	SE
+Bergtorp	o	58.8573	11.8941	Rölanda, Dals-Ed kommun	SE
+Bergtorp	o	58.8710	16.9848	Runtuna, Nyköpings kommun	SE
+Bergtorp	o	58.9438	16.8299	Husby-Oppunda, Nyköpings kommun	SE
+Bergtorp	o	59.0588	17.9059	Sorunda, Nynäshamns kommun	SE
+Bergtorp	o	59.1352	16.8161	Hyltinge, Flens kommun	SE
+Bergtorp	o	59.1420	17.5722	Tveta, Södertälje kommun	SE
+Bergtorp	o	59.1955	17.9790	Huddinge kommun	SE
+Bergtorp	o	59.2302	17.6295	Salem, Södertälje kommun	SE
+Bergtorp	o	59.5219	15.0889	Nora kommun	SE
+Bergtorp	o	59.5405	15.6864	Västra Skedvi, Köpings kommun	SE
+Bergtorp	o	59.5779	15.9494	Odensvi, Köpings kommun	SE
+Bergtorp	o	59.5932	18.0327	Markim, Vallentuna kommun	SE
+Bergtorp	o	59.6692	15.7390	Kolsva, Köpings kommun	SE
+Bergtorp	o	59.7035	17.8053	Knivsta kommun	SE
+Bergtorp	o	59.7798	17.8955	Östuna, Knivsta kommun	SE
+Bergtorp	o	59.8019	18.2622	Fasterna, Norrtälje kommun	SE
+Bergtorp	o	59.9332	12.6301	Gunnarskog, Arvika kommun	SE
+Bergtorp	o	59.9704	18.1913	Faringe, Uppsala kommun	SE
+Bergtorp	o	59.9986	18.1151	Tuna, Uppsala kommun	SE
+Bergtorp	o	60.0060	18.0593	Tuna, Uppsala kommun	SE
+Bergtorp	o	60.2329	12.6447	Lekvattnet, Torsby kommun	SE
+Bergtorpet	o	57.7203	16.0548	Locknevi, Vimmerby kommun	SE
+Bergtorpet	o	57.8986	16.7565	Loftahammar, Västerviks kommun	SE
+Bergtorpet	o	58.4422	16.4395	Mogata, Söderköpings kommun	SE
+Bergtorpet	o	59.4861	15.6035	Fellingsbro, Lindesbergs kommun	SE
+Bergtorpet	o	59.5690	16.5045	Västerås kommun	SE
+Bergtorpet	o	59.6043	15.8482	Kolsva, Köpings kommun	SE
+Bergtorpet	o	59.6242	16.0631	Munktorp, Köpings kommun	SE
+Bergtorpet	o	59.7041	16.0496	Sura, Surahammars kommun	SE
+Bergtorpet	o	59.8278	16.1543	Ramnäs, Surahammars kommun	SE
+Bergtorpet	o	61.9891	16.8852	Bergsjö, Nordanstigs kommun	SE
+Bergtorpet	o	62.3925	16.7514	Stöde, Sundsvalls kommun	SE
+Bergtorpet	o	62.6939	17.5493	Stigsjö, Härnösands kommun	SE
+Bergtorpsgården	o	58.7149	16.6193	Kila, Nyköpings kommun	SE
+Bergtorpshammaren	o	59.1821	17.7923	Grödinge, Botkyrka kommun	SE
+Bergtorpsstugan	o	58.7162	16.6231	Kila, Nyköpings kommun	SE
+Bergträsk	o	65.7321	21.0770	Älvsby, Älvsbyns kommun	SE
+Bergträsk	o	65.8074	19.5608	Arvidsjaur, Arvidsjaurs kommun	SE
+Bergträsk	o	66.1507	21.9539	Råneå, Bodens kommun	SE
+Bergtuna	o	58.9036	15.6946	Regna, Finspångs kommun	SE
+Lilla Bergtorp	o	59.6263	15.9202	Odensvi, Köpings kommun	SE
+Norra Bergtorp	o	59.7758	14.9262	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stora Bergtorp	o	59.6307	15.9226	Odensvi, Köpings kommun	SE
+Stora Bergtorpet	o	58.8278	16.0163	Skedevi, Finspångs kommun	SE
+Södra Bergtorp	o	59.7722	14.9237	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Bergtjärnen	v	60.0881	14.5407	Säfsnäs, Ludvika kommun	SE
+Bergtjärnen	v	63.5808	16.2524	Ramsele, Sollefteå kommun	SE
+Bergtjärnsviken	v	60.8150	15.2100	Rättvik, Rättviks kommun	SE

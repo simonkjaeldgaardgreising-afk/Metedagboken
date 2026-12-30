@@ -1,0 +1,68 @@
+Ovsyanka	T	55.9583	92.5720	Krasnojarsk	RU	3722
+Ovsyanka	T	53.5802	126.9005	Amur	RU	3588
+Ovsiuky	T	50.0184	32.4919	Poltava oblast	UA	809
+Ovstug	T	53.3676	33.8746	Brjasnk	RU	716
+Lill-Övsjön	s	63.0576	15.9202	Håsjö, Bräcke kommun	SE
+Lill-Övsjöån	a	63.0493	15.9221	Håsjö, Bräcke kommun	SE
+Lilla Övsjön	s	63.0500	15.9167	Jämtland	SE
+Stora Övsjön	s	63.0333	15.9500	Jämtland	SE
+Övsjöbäcken	a	60.2355	15.4383	Norrbärke, Smedjebackens kommun	SE
+Övsjön	s	60.2391	15.4358	Norrbärke, Smedjebackens kommun	SE
+Övsjön	s	62.9607	15.9953	Hällesjö, Bräcke kommun	SE
+Övsjön	s	63.0315	15.9520	Håsjö, Bräcke kommun	SE
+Övsjön	s	63.4428	13.5915	Alsen, Krokoms kommun	SE
+Övsjönoret	a	62.9608	16.0078	Hällesjö, Bräcke kommun	SE
+Övstjärn	s	60.1167	16.0000	Västmanland	SE
+Övstsjön	s	61.0000	13.8500	Dalarna	SE
+Ovsttarjohka	a	70.3301	30.0609	Båtsfjord, Finnmark fylke	NO
+Øvsettjørni	s	60.0833	8.4847	Tinn, Telemark fylke	NO
+Øvsta Bjørnavatnet	s	60.0300	7.3000	Ullensvang, Vestland fylke	NO
+Øvsta Krokavatnet	s	60.0815	7.3045	Ullensvang, Vestland fylke	NO
+Øvsta Storebotnvatnet	s	61.0591	7.1613	Aurland, Vestland fylke	NO
+Øvstabøtjørna	s	58.8336	6.4002	Gjesdal, Rogaland fylke	NO
+Øvstadbekken	a	68.8054	15.8559	Sortland, Nordland fylke	NO
+Øvstaloftsvatnet	s	59.9624	6.8202	Ullensvang, Vestland fylke	NO
+Øvstavatnet	s	60.1697	6.1524	Ullensvang, Vestland fylke	NO
+Øvstavatnet	s	60.4631	6.3471	Kvam, Vestland fylke	NO
+Øvstavatnet	s	60.5637	6.6367	Voss, Vestland fylke	NO
+Øvstavatnet	s	60.8285	5.6488	Alver, Vestland fylke	NO
+Øvstavatnet	s	60.8344	5.8001	Modalen, Vestland fylke	NO
+Øvste Bekkjen	a	59.7192	5.9689	Etne, Vestland fylke	NO
+Øvste Botnetjørna	s	60.9063	5.3310	Masfjorden, Vestland fylke	NO
+Øvste Kalvevatnet	s	69.1437	18.2695	Sørreisa, Troms fylke	NO
+Øvste Langdalsvatnet	s	62.6105	6.7468	Ålesund, Møre og Romsdal	NO
+Øvste Nysetervatnet	s	60.8287	5.6480	Alver, Vestland fylke	NO
+Øvste Raskardalsvatnet	s	68.5272	16.0563	Lødingen, Nordland fylke	NO
+Øvste Stormyrbekk	a	69.1806	20.0220	Storfjord, Troms fylke	NO
+Øvste-Tindvatnet	s	69.2203	15.9763	Andøy, Nordland fylke	NO
+Øvstebekken	a	60.0614	6.0719	Kvinnherad, Vestland fylke	NO
+Øvstebøbekken	a	59.6940	6.0126	Etne, Vestland fylke	NO
+Øvstedalsvatnet	s	60.9724	6.7306	Vik, Vestland fylke	NO
+Øvstedammen	s	60.0050	5.8273	Kvinnherad, Vestland fylke	NO
+Øvstegardgrova	a	62.0597	5.9479	Volda, Møre og Romsdal	NO
+Øvstegjelsvatnet	s	60.3734	5.4158	Bergen, Vestland fylke	NO
+Øvsteløken	a	62.5093	7.1115	Vestnes, Møre og Romsdal	NO
+Øvstetjernet	s	61.3759	9.7996	Gausdal, Innlandet fylke	NO
+Øvstetjødn	s	58.5930	6.6245	Sirdal, Agder fylke	NO
+Øvstevann	s	60.4051	9.7047	Flå, Buskerud	NO
+Øvstevassbekken	a	60.4203	9.6923	Flå, Buskerud	NO
+Øvstevasselva	a	68.8929	18.0481	Salangen, Troms fylke	NO
+Øvstevatnet	s	58.1574	6.9506	Lyngdal, Agder fylke	NO
+Øvstevatnet	s	60.9405	9.3274	Nord-Aurdal, Innlandet fylke	NO
+Øvstevatnet	s	62.4279	7.6500	Fjord, Møre og Romsdal	NO
+Øvstevatnet	s	68.9045	18.0888	Salangen, Troms fylke	NO
+Øvsthustjørni	s	60.5746	5.6288	Vaksdal, Vestland fylke	NO
+Øvsttjønna	s	61.5761	10.7721	Stor-Elvdal, Innlandet fylke	NO
+Øvstubekken	a	62.6602	11.0897	Os, Innlandet fylke	NO
+Øvstvatnet	s	63.6670	8.3286	Frøya, Trøndelag fylke	NO
+Øvstvatnet	s	68.0687	15.4256	Hamarøy, Nordland fylke	NO
+øvsta Gauknetjørna	s	58.3180	6.4146	Sokndal, Rogaland fylke	NO
+øvsta Tjødno	s	58.4315	6.4369	Sokndal, Rogaland fylke	NO
+Övsjöbodarna	o	63.0136	15.9254	Håsjö, Bräcke kommun	SE
+Övsjöbyn	o	63.0167	15.9667	Bräcke kommun	SE
+Ovstrup	o	54.8561	11.9107	Guldborgsund Kommune, Själland	DK
+Ovstrup	o	56.2424	8.8884	Herning Kommune, Mittjylland	DK
+Øvstabøstølen	o	58.8667	6.5667	Gjesdal, Rogaland fylke	NO
+Øvstebø	o	59.8000	6.0667	Kvinnherad, Vestland fylke	NO
+Øvstebø	o	60.3333	5.5000	Bergen, Vestland fylke	NO
+Øvsttun	o	60.3145	5.3687	Bergen, Vestland fylke	NO

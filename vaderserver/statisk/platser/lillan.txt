@@ -1,0 +1,401 @@
+Lillandhålet	s	64.0035	15.6663	Ström, Strömsunds kommun	SE
+Lillängesbäcken	a	60.9305	17.0781	Hamrånge, Gävle kommun	SE
+Lillängesbäcken	a	62.8467	15.3285	Revsund, Bräcke kommun	SE
+Lillängesbäcken	a	62.8851	14.2558	Myssjö, Bergs kommun	SE
+Lillängesbäcken	a	63.0283	15.8528	Håsjö, Bräcke kommun	SE
+Lillängesbäcken	a	63.5168	18.2251	Anundsjö, Örnsköldsviks kommun	SE
+Lillängesbäcken	a	63.5443	19.5922	Nordmaling, Nordmalings kommun	SE
+Lillängesbäcken	a	64.7474	20.0128	Norsjö kommun	SE
+Lillängesbäcken	a	65.1810	21.2439	Hortlax, Piteå kommun	SE
+Lillängesbäcken	a	66.0246	22.1721	Råneå, Luleå kommun	SE
+Lillängesbäcken	a	66.0932	22.8207	Töre, Kalix kommun	SE
+Lillängestjärnarna	s	63.5448	13.1606	Kall, Åre kommun	SE
+Lillängestjärnen	s	65.1866	21.2277	Hortlax, Piteå kommun	SE
+Lillängestjärnen	s	65.7941	21.6004	Överluleå, Bodens kommun	SE
+Lillängsbäcken	a	57.6483	14.4137	Forserum, Nässjö kommun	SE
+Lillängsbäcken	a	59.3682	15.5011	Glanshammar, Örebro kommun	SE
+Lillängsbäcken	a	61.1191	15.1341	Ore, Rättviks kommun	SE
+Lillängsgölen	s	57.7586	15.1378	Västra Ryd, Ydre kommun	SE
+Lillängstjärnen	s	59.8498	14.1657	Nordmark, Filipstads kommun	SE
+Lillån	a	56.1077	12.8422	Fleninge, Helsingborg kommun	SE
+Lillån	a	56.1871	14.4931	Näsum, Bromölla kommun	SE
+Lillån	a	56.2901	15.6980	Augerum, Karlskrona kommun	SE
+Lillån	a	56.3542	15.4454	Tving, Karlskrona kommun	SE
+Lillån	a	56.4229	15.0561	Backaryd, Ronneby kommun	SE
+Lillån	a	56.4243	13.8215	Visseltofta, Osby kommun	SE
+Lillån	a	56.4380	15.2112	Södra Sandsjö, Tingsryds kommun	SE
+Lillån	a	56.4813	13.8691	Hallaryd, Älmhults kommun	SE
+Lillån	a	56.5162	16.0365	Halltorp, Kalmar kommun	SE
+Lillån	a	56.5202	13.5777	Markaryd, Markaryds kommun	SE
+Lillån	a	56.5387	13.0881	Laholm, Laholms kommun	SE
+Lillån	a	56.5707	15.5968	Vissefjärda, Emmaboda kommun	SE
+Lillån	a	56.5729	13.9323	Göteryd, Älmhults kommun	SE
+Lillån	a	56.5739	13.3464	Knäred, Laholms kommun	SE
+Lillån	a	56.6491	13.9040	Hamneda, Ljungby kommun	SE
+Lillån	a	56.6573	14.0306	Pjätteryd, Älmhults kommun	SE
+Lillån	a	56.7513	13.1150	Enslöv, Halmstads kommun	SE
+Lillån	a	56.8347	12.9677	Slättåkra, Halmstads kommun	SE
+Lillån	a	56.9281	13.0666	Torup, Hylte kommun	SE
+Lillån	a	56.9949	15.6065	Älghult, Uppvidinge kommun	SE
+Lillån	a	57.0087	12.7777	Vessige, Falkenbergs kommun	SE
+Lillån	a	57.0716	16.4272	Mönsterås kommun	SE
+Lillån	a	57.0924	14.3338	Rydaholm, Värnamo kommun	SE
+Lillån	a	57.1117	13.6950	Ås, Gislaveds kommun	SE
+Lillån	a	57.1600	13.7564	Bredaryd, Värnamo kommun	SE
+Lillån	a	57.2047	16.3708	Döderhult, Oskarshamns kommun	SE
+Lillån	a	57.2212	18.1689	Silte, Gotland kommun	SE
+Lillån	a	57.2390	14.1268	Fryele, Värnamo kommun	SE
+Lillån	a	57.2679	13.4989	Villstad, Gislaveds kommun	SE
+Lillån	a	57.2691	12.5311	Karl Gustav, Varbergs kommun	SE
+Lillån	a	57.2789	13.0575	Kalv, Svenljunga kommun	SE
+Lillån	a	57.2806	14.0275	Kävsjö, Gnosjö kommun	SE
+Lillån	a	57.2826	13.8298	Kulltorp, Gnosjö kommun	SE
+Lillån	a	57.2897	15.6463	Virserum, Hultsfreds kommun	SE
+Lillån	a	57.2985	14.4904	Hjälmseryd, Sävsjö kommun	SE
+Lillån	a	57.3371	14.8387	Fröderyd, Vetlanda kommun	SE
+Lillån	a	57.3397	12.5290	Öxnevalla, Marks kommun	SE
+Lillån	a	57.3673	14.1208	Hagshult, Vaggeryds kommun	SE
+Lillån	a	57.3853	13.1536	Håcksvik, Svenljunga kommun	SE
+Lillån	a	57.4160	13.2967	Ambjörnarp, Tranemo kommun	SE
+Lillån	a	57.4259	15.4233	Ökna, Vetlanda kommun	SE
+Lillån	a	57.4424	14.7832	Norra Sandsjö, Nässjö kommun	SE
+Lillån	a	57.4483	12.4367	Fotskäl, Marks kommun	SE
+Lillån	a	57.4774	15.1629	Skede, Vetlanda kommun	SE
+Lillån	a	57.4782	14.6015	Bringetofta, Nässjö kommun	SE
+Lillån	a	57.5231	15.7248	Lönneberga, Hultsfreds kommun	SE
+Lillån	a	57.5249	13.1605	Ullasjö, Svenljunga kommun	SE
+Lillån	a	57.5424	12.1578	Älvsåker, Kungsbacka kommun	SE
+Lillån	a	57.5614	14.6664	Norra Sandsjö, Nässjö kommun	SE
+Lillån	a	57.6188	13.5313	Dalstorp, Tranemo kommun	SE
+Lillån	a	57.6263	12.9452	Kinnarumma, Borås kommun	SE
+Lillån	a	57.6264	13.1532	Hillared, Svenljunga kommun	SE
+Lillån	a	57.6605	15.8442	Vimmerby kommun	SE
+Lillån	a	57.6775	13.8430	Mulseryd, Jönköpings kommun	SE
+Lillån	a	57.7175	15.4690	Rumskulla, Vimmerby kommun	SE
+Lillån	a	57.7423	14.1466	Jönköping, Jönköpings kommun	SE
+Lillån	a	57.7609	15.4127	Svinhult, Ydre kommun	SE
+Lillån	a	57.7806	14.2804	Huskvarna, Jönköpings kommun	SE
+Lillån	a	57.7814	14.4658	Lekeryd, Jönköpings kommun	SE
+Lillån	a	57.8084	13.0714	Gingri, Borås kommun	SE
+Lillån	a	57.8520	14.1144	Bankeryd, Jönköpings kommun	SE
+Lillån	a	57.8928	15.8539	Horn, Kinda kommun	SE
+Lillån	a	57.9054	14.6931	Lommaryd, Aneby kommun	SE
+Lillån	a	57.9339	12.6953	Horla, Vårgårda kommun	SE
+Lillån	a	57.9654	15.6354	Kisa, Kinda kommun	SE
+Lillån	a	58.0223	12.8841	Kvinnestad, Vårgårda kommun	SE
+Lillån	a	58.0456	14.9929	Tranås kommun	SE
+Lillån	a	58.0589	15.6571	Västra Eneby, Kinda kommun	SE
+Lillån	a	58.0958	12.5056	Erska, Alingsås kommun	SE
+Lillån	a	58.0979	13.9295	Velinga, Tidaholms kommun	SE
+Lillån	a	58.1272	12.8513	Lekåsa, Essunga kommun	SE
+Lillån	a	58.1906	12.2344	Fors, Trollhättan kommun	SE
+Lillån	a	58.2065	12.5831	Främmestad, Essunga kommun	SE
+Lillån	a	58.2231	14.1019	Fröjered, Tidaholms kommun	SE
+Lillån	a	58.2534	12.5967	Trökörna, Grästorps kommun	SE
+Lillån	a	58.2539	14.9815	Ekeby, Boxholms kommun	SE
+Lillån	a	58.2840	14.1147	Korsberga, Hjo kommun	SE
+Lillån	a	58.3264	15.3254	Östra Tollstad, Mjölby kommun	SE
+Lillån	a	58.3616	12.3644	Vänersborg, Vänersborgs kommun	SE
+Lillån	a	58.3911	13.9193	Forsby, Skövde kommun	SE
+Lillån	a	58.4057	15.4011	Rappestad, Linköpings kommun	SE
+Lillån	a	58.4973	16.2653	Drothem, Söderköpings kommun	SE
+Lillån	a	58.5363	13.8923	Horn, Skövde kommun	SE
+Lillån	a	58.5469	12.4284	Gestad, Vänersborgs kommun	SE
+Lillån	a	58.5656	12.0147	Färgelanda kommun	SE
+Lillån	a	58.5967	12.5395	Bolstad, Melleruds kommun	SE
+Lillån	a	58.6334	15.3334	Kristberg, Motala kommun	SE
+Lillån	a	58.9221	17.0560	Ludgo, Nyköpings kommun	SE
+Lillån	a	58.9471	16.0710	Östra Vingåker, Katrineholms kommun	SE
+Lillån	a	59.0227	17.8962	Sorunda, Nynäshamns kommun	SE
+Lillån	a	59.0490	16.5993	Flen, Flens kommun	SE
+Lillån	a	59.1541	14.7883	Kvistbro, Lekebergs kommun	SE
+Lillån	a	59.3111	15.2132	Hovsta, Örebro kommun	SE
+Lillån	a	59.4392	15.8784	Björskog, Kungsörs kommun	SE
+Lillån	a	59.4474	15.8667	Arboga kommun	SE
+Lillån	a	59.4863	15.5259	Fellingsbro, Lindesbergs kommun	SE
+Lillån	a	59.5696	18.2013	Vada, Vallentuna kommun	SE
+Lillån	a	59.6504	18.2464	Kårsta, Vallentuna kommun	SE
+Lillån	a	59.7113	16.6496	Tillberga, Västerås kommun	SE
+Lillån	a	59.7652	16.9490	Simtuna, Enköpings kommun	SE
+Lillån	a	59.7734	16.3277	Haraker, Västerås kommun	SE
+Lillån	a	59.7866	17.2003	Nysätra, Enköpings kommun	SE
+Lillån	a	59.8008	15.1611	Ramsberg, Lindesbergs kommun	SE
+Lillån	a	59.8190	16.5535	Romfartuna, Sala kommun	SE
+Lillån	a	59.8732	17.7974	Funbo, Uppsala kommun	SE
+Lillån	a	59.9216	16.6152	Sala kommun	SE
+Lillån	a	60.0685	15.4133	Norrbärke, Smedjebackens kommun	SE
+Lillån	a	60.1061	16.7379	Enåker, Heby kommun	SE
+Lillån	a	60.1228	12.9349	Fryksände, Torsby kommun	SE
+Lillån	a	60.3004	12.6675	Östmark, Torsby kommun	SE
+Lillån	a	60.5199	17.6311	Västland, Tierps kommun	SE
+Lillån	a	60.6372	16.9603	Valbo, Gävle kommun	SE
+Lillån	a	60.7583	16.5089	Järbo, Sandvikens kommun	SE
+Lillån	a	60.8506	16.2067	Svärdsjö, Falu kommun	SE
+Lillån	a	60.8711	16.3766	Ockelbo kommun	SE
+Lillån	a	60.8757	16.7466	Ockelbo kommun	SE
+Lillån	a	60.9209	17.0111	Hamrånge, Gävle kommun	SE
+Lillån	a	61.0909	16.2770	Bollnäs kommun	SE
+Lillån	a	61.1225	14.6129	Orsa kommun	SE
+Lillån	a	61.1618	14.0260	Älvdalen, Älvdalens kommun	SE
+Lillån	a	61.3000	15.8661	Alfta, Ovanåkers kommun	SE
+Lillån	a	61.3831	15.8291	Ovanåker, Ovanåkers kommun	SE
+Lillån	a	61.5667	12.9500	Dalarna	SE
+Lillån	a	61.6377	12.4755	Särna, Älvdalens kommun	SE
+Lillån	a	61.6816	13.7615	Lillhärdal, Härjedalens kommun	SE
+Lillån	a	61.7455	14.1253	Lillhärdal, Härjedalens kommun	SE
+Lillån	a	61.8289	14.6946	Hamra, Ljusdals kommun	SE
+Lillån	a	61.8844	13.4172	Lillhärdal, Härjedalens kommun	SE
+Lillån	a	61.9779	14.3459	Sveg, Härjedalens kommun	SE
+Lillån	a	62.0046	13.7462	Sveg, Härjedalens kommun	SE
+Lillån	a	62.0535	14.9863	Ytterhogdal, Härjedalens kommun	SE
+Lillån	a	62.1305	16.7342	Hassela, Nordanstigs kommun	SE
+Lillån	a	62.2955	15.6993	Ramsjö, Ljusdals kommun	SE
+Lillån	a	62.2968	15.0739	Haverö, Ånge kommun	SE
+Lillån	a	62.2979	13.7782	Hede, Härjedalens kommun	SE
+Lillån	a	62.3289	17.0540	Tuna, Sundsvalls kommun	SE
+Lillån	a	62.3406	16.2771	Torp, Ånge kommun	SE
+Lillån	a	62.4123	16.5834	Stöde, Sundsvalls kommun	SE
+Lillån	a	62.4524	16.7939	Stöde, Sundsvalls kommun	SE
+Lillån	a	62.5409	17.4194	Timrå kommun	SE
+Lillån	a	62.5567	14.0782	Klövsjö, Bergs kommun	SE
+Lillån	a	62.5674	12.4612	Tännäs, Härjedalens kommun	SE
+Lillån	a	62.5894	13.8514	Vemdalen, Härjedalens kommun	SE
+Lillån	a	62.8107	14.3060	Berg, Bergs kommun	SE
+Lillån	a	62.8415	15.9006	Hällesjö, Bräcke kommun	SE
+Lillån	a	62.8683	13.0100	Storsjö, Bergs kommun	SE
+Lillån	a	62.9131	14.5651	Hackås, Bergs kommun	SE
+Lillån	a	62.9791	13.2674	Oviken, Bergs kommun	SE
+Lillån	a	62.9951	14.2415	Oviken, Bergs kommun	SE
+Lillån	a	63.0057	12.9704	Undersåker, Åre kommun	SE
+Lillån	a	63.0303	16.1201	Håsjö, Bräcke kommun	SE
+Lillån	a	63.0416	13.6691	Oviken, Bergs kommun	SE
+Lillån	a	63.1326	13.2953	Undersåker, Åre kommun	SE
+Lillån	a	63.1527	17.7596	Boteå, Sollefteå kommun	SE
+Lillån	a	63.2551	18.3487	Nätra, Örnsköldsviks kommun	SE
+Lillån	a	63.3168	16.2257	Ragunda kommun	SE
+Lillån	a	63.3564	12.7176	Åre kommun	SE
+Lillån	a	63.3669	16.1579	Ramsele, Sollefteå kommun	SE
+Lillån	a	63.3913	13.5745	Mörsil, Åre kommun	SE
+Lillån	a	63.4123	15.3613	Hammerdal, Strömsunds kommun	SE
+Lillån	a	63.4172	12.9921	Åre kommun	SE
+Lillån	a	63.4309	13.2000	Åre kommun	SE
+Lillån	a	63.4603	14.3733	Offerdal, Krokoms kommun	SE
+Lillån	a	63.5099	12.8148	Åre kommun	SE
+Lillån	a	63.5386	12.5950	Åre kommun	SE
+Lillån	a	63.5410	19.7426	Hörnefors, Umeå kommun	SE
+Lillån	a	63.5562	19.7341	Nordmaling, Nordmalings kommun	SE
+Lillån	a	63.5631	15.2937	Hammerdal, Strömsunds kommun	SE
+Lillån	a	63.6150	14.1173	Offerdal, Krokoms kommun	SE
+Lillån	a	63.6971	18.2484	Anundsjö, Örnsköldsviks kommun	SE
+Lillån	a	63.7131	15.1604	Gåxsjö, Strömsunds kommun	SE
+Lillån	a	63.7760	13.9563	Föllinge, Krokoms kommun	SE
+Lillån	a	63.8085	20.2799	Umeå kommun	SE
+Lillån	a	63.8803	20.5616	Sävar, Umeå kommun	SE
+Lillån	a	63.9005	14.7320	Laxsjö, Krokoms kommun	SE
+Lillån	a	63.9267	19.6816	Vännäs kommun	SE
+Lillån	a	63.9627	16.2786	Bodum, Strömsunds kommun	SE
+Lillån	a	64.0032	20.7659	Bygdeå, Robertsfors kommun	SE
+Lillån	a	64.0074	19.9028	Vännäs kommun	SE
+Lillån	a	64.0229	15.6186	Ström, Strömsunds kommun	SE
+Lillån	a	64.1447	18.0793	Fredrika, Åsele kommun	SE
+Lillån	a	64.1680	14.8454	Ström, Strömsunds kommun	SE
+Lillån	a	64.2550	19.2950	Degerfors, Vindelns kommun	SE
+Lillån	a	64.2664	21.0730	Nysätra, Robertsfors kommun	SE
+Lillån	a	64.3310	17.9300	Åsele kommun	SE
+Lillån	a	64.5202	20.6235	Burträsk, Skellefteå kommun	SE
+Lillån	a	64.5539	15.4476	Frostviken, Strömsunds kommun	SE
+Lillån	a	64.5544	19.4389	Degerfors, Vindelns kommun	SE
+Lillån	a	64.5841	15.3724	Dorotea kommun	SE
+Lillån	a	64.6037	15.1228	Frostviken, Strömsunds kommun	SE
+Lillån	a	64.6457	16.5398	Vilhelmina kommun	SE
+Lillån	a	64.6975	16.7678	Vilhelmina kommun	SE
+Lillån	a	64.7649	19.0263	Lycksele kommun	SE
+Lillån	a	64.8872	20.8598	Skellefteå kommun	SE
+Lillån	a	64.9800	18.5517	Lycksele kommun	SE
+Lillån	a	65.1033	20.2928	Jörn, Skellefteå kommun	SE
+Lillån	a	65.1811	21.4417	Hortlax, Piteå kommun	SE
+Lillån	a	65.2271	18.1543	Lycksele kommun	SE
+Lillån	a	65.3687	21.3024	Piteå kommun	SE
+Lillån	a	65.4913	21.6690	Norrfjärden, Piteå kommun	SE
+Lillån	a	65.5303	21.5065	Norrfjärden, Piteå kommun	SE
+Lillån	a	65.5393	17.5263	Sorsele kommun	SE
+Lillån	a	65.7160	21.7615	Överluleå, Bodens kommun	SE
+Lillån	a	65.7742	20.8112	Älvsby, Älvsbyns kommun	SE
+Lillån	a	65.9240	22.9027	Töre, Kalix kommun	SE
+Lillån	a	65.9418	22.1450	Råneå, Luleå kommun	SE
+Lillån	a	66.0129	22.4118	Råneå, Luleå kommun	SE
+Lillån	a	66.0790	20.9256	Edefors, Bodens kommun	SE
+Lillån	a	66.1055	22.8590	Töre, Kalix kommun	SE
+Lillån	a	66.3689	22.8185	Överkalix kommun	SE
+Lillån	a	66.4077	23.1088	Överkalix kommun	SE
+Lillån	a	67.7182	20.2066	Gällivare kommun	SE
+Lillången	s	56.6410	14.5156	Västra Torsås, Alvesta kommun	SE
+Lillången	s	57.8303	15.4411	Norra Vi, Ydre kommun	SE
+Norra Lillån	a	66.2167	21.5833	Norrbotten	SE
+Västra Lillån	a	63.7051	13.7109	Offerdal, Krokoms kommun	SE
+Östra Lillån	a	63.7562	13.7502	Offerdal, Krokoms kommun	SE
+Lillan	a	63.4345	22.4300	Jakobstadsregionen, Österbotten	FI
+Lillängs Bäcken	a	60.0861	22.4087	Åboland-Turunmaa, Egentliga Finland	FI
+Lillängs Strömmen	a	60.1598	21.9205	Åboland-Turunmaa, Egentliga Finland	FI
+Lillängsbäcken	a	59.9877	23.5770	Raaseporin, Nyland	FI
+Lillängsbäcken	a	60.5943	26.2577	Loviisa, Nyland	FI
+Lillån	a	60.0887	24.4618	Helsinki sub-region, Nyland	FI
+Lillån	a	60.4394	25.5918	Nyland	FI		Pikkujoki
+Lillån	a	62.1414	21.4733	Österbotten	FI
+Lillån	a	62.2314	21.6507	Österbotten	FI
+Lillån	a	62.2557	21.5270	Sydösterbotten, Österbotten	FI
+Lillån	a	62.4401	21.3339	Sydösterbotten, Österbotten	FI
+Lillån	a	62.6134	21.5160	Österbotten	FI
+Lillån	a	62.7076	21.6189	Sydösterbotten, Österbotten	FI
+Lillån	a	63.4972	23.2946	Jakobstadsregionen, Österbotten	FI
+Lillanäs	o	56.1866	15.6668	Augerum, Karlskrona kommun	SE
+Lillanäs	o	56.5780	14.5384	Västra Torsås, Alvesta kommun	SE
+Lillanäs	o	56.5836	14.6048	Västra Torsås, Alvesta kommun	SE
+Lillanäs	o	56.6836	14.9721	Nöbbele, Växjö kommun	SE
+Lillanäs	o	57.1289	14.6179	Berg, Växjö kommun	SE
+Lillanäs	o	57.2216	13.7084	Bredaryd, Värnamo kommun	SE
+Lillanäs	o	58.0421	14.7512	Adelöv, Tranås kommun	SE
+Lilläng	o	56.5648	15.2645	Älmeboda, Tingsryds kommun	SE
+Lilläng	o	56.5808	14.9307	Väckelsång, Tingsryds kommun	SE
+Lilläng	o	56.6252	16.2310	Hossmo, Kalmar kommun	SE
+Lilläng	o	56.6589	15.3276	Ljuder, Lessebo kommun	SE
+Lilläng	o	56.6643	13.9583	Hamneda, Ljungby kommun	SE
+Lilläng	o	56.8103	14.9020	Tegnaby, Växjö kommun	SE
+Lilläng	o	56.9082	14.1894	Ryssby, Ljungby kommun	SE
+Lilläng	o	57.0884	13.8617	Torskinge, Värnamo kommun	SE
+Lilläng	o	57.2368	14.5476	Hjälmseryd, Sävsjö kommun	SE
+Lilläng	o	57.3692	13.8122	Åsenhöga, Gnosjö kommun	SE
+Lilläng	o	57.3810	13.9876	Åker, Vaggeryds kommun	SE
+Lilläng	o	57.6611	14.9217	Eksjö kommun	SE
+Lilläng	o	58.2414	15.0832	Ekeby, Boxholms kommun	SE
+Lilläng	o	58.4538	13.5210	Skånings-Åsaka, Skara kommun	SE
+Lilläng	o	58.4636	13.6719	Lerdala, Skövde kommun	SE
+Lilläng	o	59.8361	15.0857	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lilläng	o	60.4259	18.4131	Gräsö, Östhammars kommun	SE
+Lilläng	o	61.8081	15.7493	Färila, Ljusdals kommun	SE
+Lillänge	o	57.4621	18.5204	Vänge, Gotland kommun	SE
+Lillänge	o	61.3154	16.3972	Bollnäs kommun	SE
+Lillängen	o	56.3918	14.8292	Urshult, Tingsryds kommun	SE
+Lillängen	o	56.4538	15.0166	Tingsås, Tingsryds kommun	SE
+Lillängen	o	56.7172	15.5887	Algutsboda, Emmaboda kommun	SE
+Lillängen	o	56.7175	14.9421	Östra Torsås, Växjö kommun	SE
+Lillängen	o	56.9753	18.2026	Vamlingbo, Gotland kommun	SE
+Lillängen	o	57.1732	16.4264	Döderhult, Oskarshamns kommun	SE
+Lillängen	o	57.4266	14.4419	Vrigstad, Sävsjö kommun	SE
+Lillängen	o	57.4738	14.2733	Svenarum, Vaggeryds kommun	SE
+Lillängen	o	57.4813	16.4096	Misterhult, Oskarshamns kommun	SE
+Lillängen	o	57.5850	16.1475	Tuna, Vimmerby kommun	SE
+Lillängen	o	57.6728	16.1881	Hjorted, Västerviks kommun	SE
+Lillängen	o	57.6748	13.8559	Mulseryd, Jönköpings kommun	SE
+Lillängen	o	57.6936	14.1827	Barnarp, Jönköpings kommun	SE
+Lillängen	o	57.7340	14.1422	Jönköping, Jönköpings kommun	SE
+Lillängen	o	57.8802	15.8578	Horn, Kinda kommun	SE
+Lillängen	o	57.9572	16.7746	Loftahammar, Västerviks kommun	SE
+Lillängen	o	57.9841	14.9103	Säby, Tranås kommun	SE
+Lillängen	o	58.1439	15.6760	Tjärstad, Kinda kommun	SE
+Lillängen	o	58.2557	15.6524	Vårdnäs, Linköpings kommun	SE
+Lillängen	o	58.2891	16.3298	Ringarum, Valdemarsviks kommun	SE
+Lillängen	o	58.3151	13.6882	Häggum, Skövde kommun	SE
+Lillängen	o	58.3727	13.0873	Saleby, Lidköpings kommun	SE
+Lillängen	o	58.4493	13.3132	Sävare, Lidköpings kommun	SE
+Lillängen	o	58.4915	15.7961	Östra Skrukeby, Linköpings kommun	SE
+Lillängen	o	58.4925	13.1123	Råda, Lidköpings kommun	SE
+Lillängen	o	58.5450	13.6367	Holmestad, Götene kommun	SE
+Lillängen	o	58.5570	14.0718	Bällefors, Töreboda kommun	SE
+Lillängen	o	58.5981	13.5523	Fullösa, Götene kommun	SE
+Lillängen	o	58.6089	11.9481	Färgelanda kommun	SE
+Lillängen	o	58.6342	11.9341	Högsäter, Färgelanda kommun	SE
+Lillängen	o	58.6899	11.7679	Krokstad, Munkedals kommun	SE
+Lillängen	o	58.7139	14.5313	Undenäs, Karlsborgs kommun	SE
+Lillängen	o	58.8356	15.7404	Regna, Finspångs kommun	SE
+Lillängen	o	58.9607	14.2066	Amnehärad, Gullspångs kommun	SE
+Lillängen	o	59.0020	12.3113	Laxarby, Bengtsfors kommun	SE
+Lillängen	o	59.1060	17.9833	Västerhaninge, Haninge kommun	SE
+Lillängen	o	59.1182	13.1341	Södra Ny, Säffle kommun	SE
+Lillängen	o	59.1558	12.8774	Säffle kommun	SE
+Lillängen	o	59.2202	12.5290	Svanskog, Säffle kommun	SE
+Lillängen	o	59.2615	14.1471	Varnum, Kristinehamns kommun	SE
+Lillängen	o	59.2916	13.5317	Hammarö kommun	SE
+Lillängen	o	59.3043	18.3459	Ingarö, Värmdö kommun	SE
+Lillängen	o	59.3059	18.1603	Nacka kommun	SE
+Lillängen	o	59.3065	17.9289	Lovö, Ekerö kommun	SE
+Lillängen	o	59.3182	17.7394	Skå, Ekerö kommun	SE
+Lillängen	o	59.3382	18.6841	Djurö, Värmdö kommun	SE
+Lillängen	o	59.3776	15.6925	Götlunda, Arboga kommun	SE
+Lillängen	o	59.3881	14.0870	Ölme, Kristinehamns kommun	SE
+Lillängen	o	59.4369	15.6363	Fellingsbro, Lindesbergs kommun	SE
+Lillängen	o	59.4434	15.1841	Ervalla, Örebro kommun	SE
+Lillängen	o	59.4783	13.7240	Östra Fågelvik, Karlstads kommun	SE
+Lillängen	o	59.5396	15.4149	Fellingsbro, Lindesbergs kommun	SE
+Lillängen	o	59.6051	13.6295	Nyed, Karlstads kommun	SE
+Lillängen	o	59.6114	18.8622	Blidö, Norrtälje kommun	SE
+Lillängen	o	59.6593	14.8933	Järnboås, Nora kommun	SE
+Lillängen	o	59.6750	13.2729	Östra Ämtervik, Sunne kommun	SE
+Lillängen	o	59.6886	13.1723	Västra Ämtervik, Sunne kommun	SE
+Lillängen	o	59.7031	12.9002	Brunskog, Arvika kommun	SE
+Lillängen	o	59.7141	13.3420	Östra Ämtervik, Sunne kommun	SE
+Lillängen	o	59.7175	15.7109	Hed, Skinnskattebergs kommun	SE
+Lillängen	o	59.7951	17.4483	Ramsta, Uppsala kommun	SE
+Lillängen	o	59.8117	12.5894	Gunnarskog, Arvika kommun	SE
+Lillängen	o	59.8206	16.7536	Tärna, Sala kommun	SE
+Lillängen	o	59.8265	13.5213	Ransäter, Munkfors kommun	SE
+Lillängen	o	59.8584	13.0120	Sunne kommun	SE
+Lillängen	o	59.8815	13.1220	Sunne kommun	SE
+Lillängen	o	59.9433	12.8941	Gräsmark, Sunne kommun	SE
+Lillängen	o	59.9730	13.0774	Sunne kommun	SE
+Lillängen	o	59.9839	13.6463	Norra Råda, Hagfors kommun	SE
+Lillängen	o	59.9960	13.4928	Norra Råda, Hagfors kommun	SE
+Lillängen	o	60.0065	16.9781	Västerlövsta, Heby kommun	SE
+Lillängen	o	60.0972	12.9993	Fryksände, Torsby kommun	SE
+Lillängen	o	60.1849	17.1764	Östervåla, Heby kommun	SE
+Lillängen	o	60.3221	12.9617	Vitsand, Torsby kommun	SE
+Lillängen	o	60.3326	18.2657	Börstil, Östhammars kommun	SE
+Lillängen	o	60.3470	12.9830	Vitsand, Torsby kommun	SE
+Lillängen	o	60.6158	13.0221	Dalby, Torsby kommun	SE
+Lillänget	o	60.3538	16.4051	By, Avesta kommun	SE
+Lillänget	o	60.7919	17.3450	Hille, Gävle kommun	SE
+Lillänget	o	61.8651	17.0595	Ilsbo, Nordanstigs kommun	SE
+Lillänget	o	63.0226	18.4086	Vibyggerå, Kramfors kommun	SE
+Lillänget	o	63.2403	18.3977	Nätra, Örnsköldsviks kommun	SE
+Lillänget	o	63.3565	13.1380	Åre kommun	SE
+Lillänget	o	64.3091	21.2604	Lövånger, Skellefteå kommun	SE
+Lillänget	o	66.0457	21.7950	Råneå, Bodens kommun	SE
+Lillängsdal	o	59.2820	18.3417	Ingarö, Värmdö kommun	SE
+Lillängstorpet	o	59.7439	13.3634	Östra Ämtervik, Sunne kommun	SE
+Lillängsudden	o	58.6398	15.2878	Kristberg, Motala kommun	SE
+Lillån	o	59.3126	15.2164	Hovsta, Örebro kommun	SE
+Lillån	o	60.5362	16.2965	Torsåker, Hofors kommun	SE
+Lillån	o	62.2972	15.7023	Ramsjö, Ljusdals kommun	SE
+Lillån	o	66.0096	22.4037	Råneå, Luleå kommun	SE
+Lillån	o	66.0763	20.9244	Edefors, Bodens kommun	SE
+Lillångsnäs	o	57.8322	15.4422	Norra Vi, Ydre kommun	SE
+Lillånäs	o	64.6170	15.4424	Dorotea kommun	SE
+Lillånäs	o	66.2269	21.5475	Råneå, Bodens kommun	SE
+Lillandet	o	60.1667	22.0500	Åboland-Turunmaa, Egentliga Finland	FI
+Lilla Lillängsviken	v	59.3852	18.4174	Värmdö, Vaxholms kommun	SE
+Lillängen	v	57.3742	16.6070	Misterhult, Oskarshamns kommun	SE
+Lillängesviken	v	64.4333	20.6349	Burträsk, Skellefteå kommun	SE
+Lillängesvågen	v	62.9103	14.5053	Hackås, Bergs kommun	SE
+Lillängsvik	v	59.0105	17.0655	Ludgo, Nyköpings kommun	SE
+Lillängsviken	v	57.4794	16.4089	Misterhult, Oskarshamns kommun	SE
+Lillängsviken	v	57.5846	16.3770	Hjorted, Västerviks kommun	SE
+Lillängsviken	v	57.7560	16.3623	Hallingeberg, Västerviks kommun	SE
+Lillängsviken	v	57.7955	14.9679	Askeryd, Aneby kommun	SE
+Lillängsviken	v	57.9951	16.3807	Lofta, Västerviks kommun	SE
+Lillängsviken	v	58.1463	15.7969	Tjärstad, Kinda kommun	SE
+Lillängsviken	v	58.1520	15.6628	Tjärstad, Kinda kommun	SE
+Lillängsviken	v	58.2382	16.4413	Ringarum, Valdemarsviks kommun	SE
+Lillängsviken	v	58.8224	15.7684	Regna, Finspångs kommun	SE
+Lillängsviken	v	59.0653	18.4841	Ornö, Haninge kommun	SE
+Lillängsviken	v	59.3818	18.7134	Djurö, Värmdö kommun	SE
+Lillängsviken	v	59.4658	18.4674	Österåker, Österåkers kommun	SE
+Lillängsviken	v	59.5414	13.6399	Nyed, Karlstads kommun	SE
+Lillängsviken	v	59.5469	18.7330	Ljusterö, Österåkers kommun	SE
+Lillängsviken	v	59.5510	17.8679	Ed, Upplands Väsby kommun	SE
+Lillängsviken	v	60.1435	15.6248	Söderbärke, Smedjebackens kommun	SE
+Lillängviken	v	65.6713	17.3701	Sorsele kommun	SE
+Lillån	v	59.7548	16.2006	Ramnäs, Surahammars kommun	SE
+Lillån	v	63.9541	19.6569	Vännäs kommun	SE
+Lillån	v	64.4291	15.5450	Tåsjö, Strömsunds kommun	SE
+Lillån	v	64.9643	15.4340	Vilhelmina kommun	SE
+Stora Lillängsviken	v	59.3870	18.4136	Värmdö, Vaxholms kommun	SE

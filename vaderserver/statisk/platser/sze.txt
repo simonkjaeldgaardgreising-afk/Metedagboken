@@ -1,0 +1,66 @@
+Szeged	T	46.2530	20.1482	Csongrád	HU	160766
+Székesfehérvár	T	47.1900	18.4103	Fejér	HU	101600
+Szekszárd	T	46.3472	18.7119	Tolna	HU	34174
+Szentes	T	46.6583	20.2608	Csongrád	HU	27898
+Szentendre	T	47.6694	19.0756	Pest	HU	23606
+Szerszenie	T	52.3978	22.9563	Podlasie	PL	14000
+Szerencs	T	48.1599	21.2097	Borsod-Abaúj-Zemplén	HU	10046
+Szeghalom	T	47.0333	21.1667	Bekes County	HU	9985
+Szentgotthárd	T	46.9526	16.2736	Vas	HU	8862
+Szemeretelep	T	47.4388	19.2131	Budapest	HU	7455
+Szentlőrinc	T	46.0402	17.9872	Baranya	HU	7123
+Szent Imre-kertváros	T	47.4297	19.2065	Budapest	HU	7031
+Szécsény	T	48.0806	19.5202	Nógrád	HU	5072
+Szentmártonkáta	T	47.4542	19.7014	Pest	HU	4914
+Széchenyitelep	T	47.5860	19.0079	Pest	HU	4753
+Szegvár	T	46.5874	20.2241	Csongrád	HU	4385
+Szendrő	T	48.4000	20.7333	Borsod-Abaúj-Zemplén	HU	4284
+Szent Lőrinc-lakótelep	T	47.4345	19.1718	Budapest	HU	3504
+Szentgálpuszta	T	46.3748	18.6260	Tolna	HU	2815
+Szentistván	T	47.7667	20.6667	Borsod-Abaúj-Zemplén	HU	2629
+Székkutas	T	46.5000	20.5333	Csongrád	HU	2586
+Szedres	T	46.4755	18.6831	Tolna	HU	2478
+Szepietowo	T	52.8703	22.5439	Podlasie	PL	2335
+Szerzyny	T	49.8092	21.2467	Lillpolens vojvodskap	PL	2235
+Szentkirályszabadja	T	47.0576	17.9705	Veszprém	HU	2042
+Szentkirály	T	46.9189	19.9185	Bács-Kiskun	HU	1965
+Szentlőrinckáta	T	47.5195	19.7529	Pest	HU	1882
+Szemud	T	54.4871	18.2228	Pomorze	PL	1639
+Szendehely	T	47.8555	19.1044	Nógrád	HU	1628
+Szeremle	T	46.1437	18.8812	Bács-Kiskun	HU	1414
+Szelevény	T	46.8026	20.2028	Jász-Nagykun-Szolnok	HU	1137
+Szelków	T	52.8349	21.2177	Masoviens vojvodskap	PL	284
+Jezioro Szejpiszki	s	54.1694	23.2748	Podlasie	PL
+Jezioro Szelment	s	54.2282	22.9809	Podlasie	PL
+Jezioro Szeląg Wielki	s	53.7343	20.0286	Warmia-Mazury	PL
+Jezioro Szerzyna	s	53.2193	15.9116	Västpommerns vojvodskap	PL
+Szekercés-szék	s	46.7131	19.5696	Bács-Kiskun	HU
+Szekszárd-Bátai-főcsatorna	a	46.3667	18.7000	Tolna	HU
+Szelidi-tó	s	46.6282	19.0438	Bács-Kiskun	HU
+Szelmentka	a	54.3552	23.0770		LT
+Szendi-ér	a	47.5848	18.1339	Komárom-Esztergom	HU
+Szenke-patak	a	47.9868	22.5618	Szabolcs-Szatmár-Bereg	HU
+Szent György-patak	a	46.2667	18.0333	Baranya	HU
+Szent László-patak	a	47.1869	18.8426		HU
+Szentendrei-Duna	a	47.5912	19.0711	Pest	HU
+Szentgyörgyi-ér	a	47.5787	18.3775	Komárom-Esztergom	HU
+Szentjakabi-patak	a	46.8333	16.5500	Vas	HU
+Szentlászlói-tó	s	46.5500	19.8000		HU
+Szentlélek-patak	a	48.0857	19.4698	Nógrád	HU
+Szentmihályfai-patak	a	46.8548	16.8204	Zala	HU
+Szentmártoni-patak	a	46.6329	18.3035	Tolna	HU
+Szerdahelyi-patak	a	47.3399	16.5740	Vas	HU
+Szerencs-patak	a	48.1167	21.2167	Borsod-Abaúj-Zemplén	HU
+Szék-tó	s	46.4581	19.7624	Bács-Kiskun	HU
+Székes	s	46.6427	19.7448	Bács-Kiskun	HU
+Székes Tó	s	46.7385	19.7945	Bács-Kiskun	HU
+Székes Tó	s	47.1333	19.4167	Pest	HU
+Széksóstói-főcsatorna	a	46.3333	19.6500		HU
+Széktó	s	46.9500	19.4833	Bács-Kiskun	HU
+Széles Tó	s	46.1907	17.2536	Somogy	HU
+Széles Víz	a	47.1333	17.5167	Veszprém	HU
+Szén-patak	a	47.8589	19.9362	Heves	HU
+Szénégető-patak	a	48.0167	20.1000	Heves	HU
+Szép-patak	a	47.8937	18.7681	Pest	HU
+Széplak-patak	a	47.0315	16.9700	Vas	HU
+Szévíz	a	46.8833	16.9333	Zala	HU

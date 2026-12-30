@@ -1,0 +1,256 @@
+Borshchahivka	T	50.4316	30.3899	Kyiv City	UA	179900
+Borsad	T	22.4079	72.8982	Gujarat	IN	63377
+Borşa	T	47.6553	24.6633	Maramureș	RO	26966
+Borssele	T	51.4233	3.7347	Zeeland	NL	22285
+Borshchiv	T	48.8032	26.0317	Ternopil oblast	UA	10632
+Borsbeek	T	51.1966	4.4854	Flandern	BE	10334
+Borskoye	T	53.0255	51.6991	Samara	RU	9119
+Borsdorf	T	51.3500	12.5333	Sachsen	DE	8489
+Borsigwalde	T	52.5852	13.3079	State of Berlin	DE	7101
+Borso del Grappa	T	45.8103	11.7737	Veneto	IT	4410
+Borský Mikuláš	T	48.6309	17.2145	Trnava	SK	3942
+Borş	T	47.1167	21.8167	Bihor	RO	3346
+Borshchivka	T	49.5029	36.9705	Charkiv oblast	UA	3139
+Borsec	T	46.9500	25.5667	Harghita County	RO	2815
+Borsodnádasd	T	48.1167	20.2500	Borsod-Abaúj-Zemplén	HU	2767
+Borsbeke	T	50.9063	3.8900	Flandern	BE	2363
+Börßum	T	52.0692	10.5843	Niedersachsen	DE	2291
+Boršice	T	49.0625	17.3508	Zlín	CZ	2239
+Boršov nad Vltavou	T	48.9237	14.4346	Södra Böhmen	CZ	2105
+Borstel-Hohenraden	T	53.6833	9.8167	Schleswig-Holstein	DE	2064
+Borşa	T	46.9333	23.6667	Cluj	RO	1841
+Borshchi	T	47.8682	29.4866	Odessa oblast	UA	1724
+Borský Svätý Jur	T	48.6137	17.0466	Trnava	SK	1598
+Borstel	T	52.6703	8.9690	Niedersachsen	DE	1427
+Borstendorf	T	50.7732	13.1792	Sachsen	DE	1363
+Borsodszentgyörgy	T	48.1833	20.2000	Borsod-Abaúj-Zemplén	HU	999
+Borșa	T	47.4161	27.3646	Iași	RO	891
+Borsfleth	T	53.8263	9.4311	Schleswig-Holstein	DE	842
+Borsosberény	T	47.9743	19.1168	Nógrád	HU	818
+Boršice u Blatnice	T	48.9327	17.5737	Zlín	CZ	805
+Borsodbóta	T	48.2167	20.4000	Borsod-Abaúj-Zemplén	HU	765
+Borșani	T	46.1503	26.9786	Bacău	RO	741
+Borsuky	T	48.0404	29.4207	Odessa oblast	UA	581
+Borshchi	T	47.8336	29.4880	Odessa oblast	UA	527
+Börsborn	T	49.4333	7.4000	Rheinland-Pfalz	DE	388
+Borstorf	T	53.6130	10.5643	Schleswig-Holstein	DE	292
+Börslingen	T	48.5389	10.0631	Baden-Württemberg	DE	180
+Borstel	T	53.9675	9.7996	Schleswig-Holstein	DE
+Borsuky	T	49.8863	25.9836	Ternopil oblast	UA
+Børsa	T	63.3267	10.0692	Trøndelag fylke	NO
+Borsbäcken	a	60.1963	16.3767	Folkärna, Avesta kommun	SE
+Borsjöbäcken	a	59.3071	15.6613	Götlunda, Arboga kommun	SE
+Borssjön	s	59.5939	13.7592	Nyed, Karlstads kommun	SE
+Borstbäcken	a	55.7067	13.5857	Harlösa, Eslövs kommun	SE
+Borsten	s	59.2500	16.5667	Södermanland	SE
+Borstentjärnen	s	63.1872	15.8300	Stugun, Ragunda kommun	SE
+Borstgrästjärnen	s	64.9193	17.7137	Stensele, Storumans kommun	SE
+Borstgölen	s	58.8206	15.3495	Tjällmo, Motala kommun	SE
+Borsthultagölen	s	57.6690	15.2982	Ingatorp, Eksjö kommun	SE
+Borstingen	s	57.6748	15.9244	Vimmerby kommun	SE
+Borstjärnarna	s	60.7284	13.3598	Malung, Malung-Sälens kommun	SE
+Borstjärnbäcken	a	66.1831	20.9073	Edefors, Bodens kommun	SE
+Borstjärnen	s	66.1612	20.9253	Edefors, Bodens kommun	SE
+Borstmyrbäcken	a	64.6994	17.3157	Vilhelmina kommun	SE
+Borstmyrbäcken	a	65.4573	16.7504	Sorsele kommun	SE
+Borstmyrtjärnen	s	63.8635	18.9702	Bjurholm, Bjurholms kommun	SE
+Borsttjärnen	s	64.2667	18.5511	Lycksele kommun	SE
+Borsttjärnen	s	65.0548	20.2095	Jörn, Skellefteå kommun	SE
+Borstån	a	65.4500	19.5500	Norrbotten	SE
+Borsån	a	59.5548	15.2660	Lindesberg, Lindesbergs kommun	SE
+Borsöknabäcken	a	59.3672	16.4605	Eskilstuna kommun	SE
+Borsöknasjön	s	59.3402	16.4287	Gillberga, Eskilstuna kommun	SE
+Börseredsjön	s	56.9678	12.8290	Abild, Falkenbergs kommun	SE
+Börsetjärnen	s	57.7845	12.8388	Sandhult, Borås kommun	SE
+Börsjön	s	58.6720	15.5769	Hällestad, Finspångs kommun	SE
+Börsmyrloken	s	62.4781	15.7927	Borgsjö, Ånge kommun	SE
+Börsmålasjön	s	57.8289	15.9220	Horn, Kinda kommun	SE
+Börsnäsbäcken	a	65.8815	21.3515	Överluleå, Bodens kommun	SE
+Börstadpölen	s	59.3449	13.4534	Hammarö kommun	SE
+Börstingstjärnen	s	65.6513	22.0776	Nederluleå, Luleå kommun	SE
+Börstingtjärnen	s	66.5816	20.1460	Jokkmokk, Jokkmokks kommun	SE
+Börstjärnen	s	60.1435	12.6165	Lekvattnet, Torsby kommun	SE
+Börstskärsfjärden	s	65.4267	22.0317	Nederluleå, Luleå kommun	SE
+Börstskärsfjärden	s	65.4675	22.0703	Nederluleå, Luleå kommun	SE
+Börsttjärnen	s	65.7657	21.7807	Överluleå, Bodens kommun	SE
+Börstträsket	s	65.5177	19.2731	Arvidsjaur, Arvidsjaurs kommun	SE
+Börstån	a	66.0173	22.0272	Råneå, Luleå kommun	SE
+Börsundbäcken	a	64.2597	21.1927	Nysätra, Robertsfors kommun	SE
+Lill-Börstatjärnen	s	63.7716	15.3662	Hammerdal, Strömsunds kommun	SE
+Lilla Borsttjärnen	s	62.2456	16.1714	Torp, Ånge kommun	SE
+Stor-Börstatjärnen	s	63.7663	15.3643	Hammerdal, Strömsunds kommun	SE
+Stora Borsttjärnen	s	62.2416	16.1765	Torp, Ånge kommun	SE
+Bors-patak	a	48.3833	21.2500	Borsod-Abaúj-Zemplén	HU
+Borsefávli	a	69.9634	26.6824		FI
+Borsejohka	a	69.9671	26.6903	Tana, Finnmark fylke	NO
+Borsejávrrit	s	70.0186	24.9897	Porsanger, Finnmark fylke	NO
+Borsettbekken	a	63.2916	11.2672	Selbu, Trøndelag fylke	NO
+Borsfai-patak	a	46.3869	16.7953	Zala	HU
+Borsi Patak	a	46.6692	17.8085	Somogy	HU
+Borsko Jezero	s	44.0922	22.0139		RS
+Borskotjørn	s	58.4367	6.4437	Sokndal, Rogaland fylke	NO
+Borsosi-tó	s	47.5667	21.1500	Hajdú-Bihar	HU
+Borstadbekken	a	59.9518	11.4404	Aurskog-Høland, Akershus fylke	NO
+Borstadbekken	a	63.2007	9.1696	Heim, Trøndelag fylke	NO
+Borstadtjennet	s	60.2621	11.2773	Eidsvoll, Akershus fylke	NO
+Borstadtjernet	s	59.9757	11.4481	Aurskog-Høland, Akershus fylke	NO
+Borstadvatn	s	59.1887	8.4351	Nissedal, Telemark fylke	NO
+Borsteler Binnenelbe	s	53.5439	9.7163	Niedersachsen	DE
+Borstuvatnet	s	60.3162	10.2799	Jevnaker, Akershus fylke	NO
+Borsuchinka	a	48.8333	23.0667		UA
+Borsuk Dere	a	41.8770	26.4967	Haskovo	BG
+Borsæ	s	59.3909	7.7578	Tokke, Telemark fylke	NO
+Borşa	a	47.6500	24.6500		RO
+Boršický potok	a	48.9833	17.5167		CZ
+Boršojohka	a	69.4497	20.9191	Kåfjord, Troms fylke	NO
+Boršojávri	s	69.4411	20.8774	Kåfjord, Troms fylke	NO
+Boršojávri	s	69.4420	20.8777	Kåfjord, Troms fylke	NO
+Boršojávri,siskkit	s	69.4317	20.9076	Kåfjord, Troms fylke	NO
+Börsskärsfladan	s	62.5433	21.1226	Sydösterbotten, Österbotten	FI
+Børs-bekken	a	59.4598	9.2949	Midt-Telemark, Telemark fylke	NO
+Børsebekkvatnet	s	69.1514	28.8790	Sør-Varanger, Finnmark fylke	NO
+Børseelva	a	70.7367	27.7377	Gamvik, Finnmark fylke	NO
+Børselva	a	63.3167	10.0833	Trøndelag fylke	NO
+Børselva	a	70.3170	25.5697	Porsanger, Finnmark fylke	NO
+Børsesjø	s	59.2287	9.6161	Skien, Telemark fylke	NO
+Børsetbokksvatnet	s	63.0157	9.1682	Rindal, Trøndelag fylke	NO
+Børsetjødna	s	58.5471	6.9600	Kvinesdal, Agder fylke	NO
+Børsevatnet	s	69.5553	30.5794	Sør-Varanger, Finnmark fylke	NO
+Børshaktjønna	s	59.0971	8.3696	Nissedal, Telemark fylke	NO
+Børsheimselva	a	60.2413	5.9920	Kvam, Vestland fylke	NO
+Børsjøen	s	63.3039	11.1885	Selbu, Trøndelag fylke	NO
+Børstadvollbekken	a	61.1126	11.0996	Hamar, Innlandet fylke	NO
+Børsteinsvatnet	s	59.0367	6.7941	Sirdal, Agder fylke	NO
+Børstingen	s	70.9795	27.9621	Gamvik, Finnmark fylke	NO
+Børstubekken	a	62.3965	10.4723	Tynset, Innlandet fylke	NO
+Børstusjøen	s	62.4070	10.4781	Tynset, Innlandet fylke	NO
+Børsungbekken	a	62.2073	9.6507	Dovre, Innlandet fylke	NO
+Børsungtjørni	s	62.2115	9.6424	Dovre, Innlandet fylke	NO
+Børsvann	s	58.1514	7.6093	Lindesnes, Agder fylke	NO
+Stor-Børsjøen	s	62.4375	10.2660	Tynset, Innlandet fylke	NO
+Borsaskögle	o	57.2660	15.2456	Lemnhult, Vetlanda kommun	SE
+Borsaskögle	o	57.2682	15.2158	Korsberga, Vetlanda kommun	SE
+Borsberg	o	57.2839	15.3451	Lemnhult, Vetlanda kommun	SE
+Borsbo	o	60.3230	16.0984	Hedemora kommun	SE
+Borserud	o	59.6088	13.7755	Nyed, Karlstads kommun	SE
+Borshorva	o	56.7323	16.2645	Förlösa, Kalmar kommun	SE
+Borshult	o	56.6065	14.2195	Stenbrohult, Älmhults kommun	SE
+Borshult	o	56.9476	14.6634	Härlöv, Alvesta kommun	SE
+Borshult	o	57.2949	15.3212	Lemnhult, Vetlanda kommun	SE
+Borsingby	o	59.4652	15.9262	Björskog, Kungsörs kommun	SE
+Borsingsby	o	59.4539	15.9914	Björskog, Kungsörs kommun	SE
+Borsjömad	o	57.0205	14.8724	Söraby, Växjö kommun	SE
+Borskärret	o	59.5939	15.3343	Lindesberg, Lindesbergs kommun	SE
+Borsna	o	56.9168	14.1480	Ryssby, Ljungby kommun	SE
+Borsna	o	56.9244	14.1761	Ryssby, Ljungby kommun	SE
+Borsnäs	o	57.4250	14.4561	Hylletofta, Sävsjö kommun	SE
+Borsnäs	o	57.9913	16.3921	Lofta, Västerviks kommun	SE
+Borsnäsudden	o	66.1494	20.9120	Edefors, Bodens kommun	SE
+Borsnäsudden	o	66.1538	20.8703	Edefors, Bodens kommun	SE
+Borstabygget	o	57.4284	14.4136	Vrigstad, Sävsjö kommun	SE
+Borstagärde	o	57.7245	12.5794	Bollebygd, Bollebygds kommun	SE
+Borstahusen	o	55.8910	12.7701	Landskrona kommun	SE
+Borstahusen	o	55.8947	12.8064	Landskrona kommun	SE
+Borstamålen	o	56.7041	15.7835	Örsjö, Nybro kommun	SE
+Borstbol	o	59.9944	17.9010	Rasbokil, Uppsala kommun	SE
+Borsten	o	59.9656	18.7990	Väddö, Norrtälje kommun	SE
+Borstena	o	57.5858	15.9998	Tuna, Hultsfreds kommun	SE
+Borstena	o	57.9417	13.3639	Södra Vånga, Ulricehamns kommun	SE
+Borstetorp	o	56.8212	15.7134	Hälleberga, Nybro kommun	SE
+Borstfallet	o	59.7811	14.1439	Färnebo, Filipstads kommun	SE
+Borsthult	o	57.1520	12.6267	Svartrå, Falkenbergs kommun	SE
+Borsthällstorpet	o	59.4869	15.1056	Nora kommun	SE
+Borstingshult	o	57.6733	15.9376	Frödinge, Vimmerby kommun	SE
+Borstorp	o	59.5729	15.2723	Lindesberg, Lindesbergs kommun	SE
+Borstrulla	o	57.5921	15.3956	Bellö, Eksjö kommun	SE
+Borsänget	o	60.5014	15.7537	Vika, Falu kommun	SE
+Borsökna	o	59.3350	16.4307	Gillberga, Eskilstuna kommun	SE
+Börs	o	56.9838	12.3656	Morup, Falkenbergs kommun	SE
+Börs	o	57.1722	12.3767	Valinge, Varbergs kommun	SE
+Börs	o	57.2234	12.1873	Värö, Varbergs kommun	SE
+Börs	o	57.2539	12.2976	Veddige, Varbergs kommun	SE
+Börs	o	61.2592	16.1189	Alfta, Ovanåkers kommun	SE
+Börs-Olas	o	57.1324	12.3086	Lindberg, Varbergs kommun	SE
+Börsbo	o	57.7240	13.4937	Gällstad, Ulricehamns kommun	SE
+Börsbo	o	58.2968	13.8049	Borgunda, Falköpings kommun	SE
+Börsebo	o	57.6185	15.3305	Ingatorp, Eksjö kommun	SE
+Börsebo	o	58.2103	16.1680	Gärdserum, Åtvidabergs kommun	SE
+Börsebo	o	58.3243	15.6797	Vist, Linköpings kommun	SE
+Börsebo	o	58.4557	16.8301	Rönö, Norrköpings kommun	SE
+Börsekärr	o	57.8658	16.4778	Västerviks kommun	SE
+Börselid	o	57.3953	13.0072	Holsljunga, Svenljunga kommun	SE
+Börselidstorpet	o	57.3968	13.0311	Holsljunga, Svenljunga kommun	SE
+Börsen	o	58.2772	12.9977	Skarstad, Vara kommun	SE
+Börsen	o	59.8385	17.8700	Funbo, Uppsala kommun	SE
+Börsens	o	62.0155	15.9179	Ljusdal, Ljusdals kommun	SE
+Börsered	o	56.9702	12.8249	Abild, Falkenbergs kommun	SE
+Börseryd	o	56.7333	15.9667	Nybro kommun	SE
+Börsgärde	o	58.1049	11.9285	Ödsmål, Stenungsunds kommun	SE
+Börsgård	o	57.1635	12.3144	Lindberg, Varbergs kommun	SE
+Börsgård	o	58.1405	11.7908	Långelanda, Orust kommun	SE
+Börsholm	o	59.2482	15.4854	Stora Mellösa, Örebro kommun	SE
+Börsholmen	o	58.0138	13.4231	Brismene, Falköpings kommun	SE
+Börshult	o	57.3949	12.7921	Öxabäck, Marks kommun	SE
+Börshult	o	57.7749	12.8088	Sandhult, Borås kommun	SE
+Börshult	o	58.0044	15.1536	Torpa, Ydre kommun	SE
+Börshult	o	58.1584	15.0275	Ekeby, Boxholms kommun	SE
+Börshult	o	58.5420	14.3779	Mölltorp, Karlsborgs kommun	SE
+Börsle	o	58.2789	12.4431	Väne-Åsaka, Trollhättan kommun	SE
+Börslekärr	o	57.8662	16.4769	Gamleby, Västerviks kommun	SE
+Börslund	o	57.2475	12.0881	Värö, Varbergs kommun	SE
+Börslycke	o	58.7308	15.1944	Godegård, Motala kommun	SE
+Börsmåla	o	57.8247	15.9180	Horn, Kinda kommun	SE
+Börsnäs	o	57.8573	16.4878	Gamleby, Västerviks kommun	SE
+Börsnäs	o	59.1410	17.0061	Gryt, Gnesta kommun	SE
+Börsnäset	o	58.8776	15.7708	Regna, Finspångs kommun	SE
+Börsryd	o	56.7255	15.9877	Madesjö, Nybro kommun	SE
+Börsta	o	59.5005	17.2751	Kungs-Husby, Enköpings kommun	SE
+Börsta	o	60.0286	18.0584	Tuna, Uppsala kommun	SE
+Börstabol	o	58.1349	14.6075	Ödeshög, Ödeshögs kommun	SE
+Börstad	o	58.4294	14.9610	Orlunda, Vadstena kommun	SE
+Börstad	o	58.4352	14.9370	Sankt Per, Vadstena kommun	SE
+Börstaholm	o	59.4871	17.2684	Kungs-Husby, Enköpings kommun	SE
+Börstberget	o	65.5272	19.2502	Arvidsjaur, Arvidsjaurs kommun	SE
+Börstig	o	57.9942	13.4681	Börstig, Falköpings kommun	SE
+Börstil	o	60.2500	18.3500	Östhammars kommun	SE
+Börstorp	o	57.9415	16.1052	Odensvi, Västerviks kommun	SE
+Börstorp	o	58.3570	15.6527	Linköping, Linköpings kommun	SE
+Börstorp	o	58.5290	15.4632	Ljung, Linköpings kommun	SE
+Börstorp	o	58.7000	14.1333	Töreboda kommun	SE
+Börstorp	o	58.7839	15.1882	Godegård, Motala kommun	SE
+Börstorp	o	58.8012	13.9468	Enåsa, Mariestads kommun	SE
+Börstorp	o	58.8931	15.6493	Regna, Finspångs kommun	SE
+Börstängen	o	58.7315	14.1555	Fredsberg, Töreboda kommun	SE
+Börstön	o	65.9293	22.4303	Råneå, Luleå kommun	SE
+Börsval	o	61.8510	16.1346	Ljusdal, Ljusdals kommun	SE
+Börsås	o	57.1960	15.5175	Åseda, Uppvidinge kommun	SE
+Börsås	o	57.7859	12.8366	Sandhult, Borås kommun	SE
+Börsås	o	58.3617	11.6154	Skredsvik, Uddevalla kommun	SE
+Börsåsen	o	63.6247	15.4199	Hammerdal, Strömsunds kommun	SE
+Lilla Börsbo	o	57.9414	13.5240	Humla, Ulricehamns kommun	SE
+Stora Börsbo	o	57.9371	13.5211	Blidsberg, Ulricehamns kommun	SE
+Stora Börsingagård	o	56.8361	12.7544	Getinge, Halmstads kommun	SE
+Västra Borstatorp	o	56.7069	15.5047	Algutsboda, Emmaboda kommun	SE
+Östra Borstatorp	o	56.7129	15.5610	Algutsboda, Emmaboda kommun	SE
+Östra Börstorp	o	58.7034	14.1357	Töreboda kommun	SE
+Borsholm	o	56.0661	12.4703	Helsingør Kommune, Huvudstadsregionen	DK
+Borsholmen	o	61.2167	5.0833	Hyllestad, Vestland fylke	NO
+Borstuvollen	o	62.8167	11.5000	Holtålen, Trøndelag fylke	NO
+Børselvnes	o	70.3167	24.4167	Hammerfest, Finnmark fylke	NO
+Børselvnes	o	70.3261	25.4152	Porsanger, Finnmark fylke	NO
+Børset	o	62.6833	8.4000	Sunndal, Møre og Romsdal	NO
+Børsjøhøgruve	o	62.4000	10.2833	Tynset, Innlandet fylke	NO
+Børsmose	o	55.6636	8.1809	Varde Kommune, Syddanmark	DK
+Børsted	o	55.3500	12.1333	Stevns Kommune, Själland	DK
+Børstingerød	o	55.8826	12.3190	Allerød Kommune, Huvudstadsregionen	DK
+Børsungsætrin	o	62.2067	9.6662	Folldal, Innlandet fylke	NO
+Borsforsen	v	59.5753	15.3006	Lindesberg, Lindesbergs kommun	SE
+Borsösund	v	57.6392	16.6276	Västrum, Västerviks kommun	SE
+Börstorpsviken	v	58.8121	13.9456	Hassle, Mariestads kommun	SE
+Börstskärsfjärden	v	65.4602	22.1050	Nederluleå, Luleå kommun	SE
+Börstskärshamnen	v	65.6715	22.7021	Nederluleå, Luleå kommun	SE
+Börsundet	v	64.2547	21.2021	Nysätra, Robertsfors kommun	SE
+Börsvik	v	57.7461	11.7486	Björlanda, Göteborgs kommun	SE
+Börsviken	v	57.9423	11.6179	Rönnäng, Tjörns kommun	SE
+Börsviken	v	58.1007	11.9291	Ödsmål, Stenungsunds kommun	SE
+Lilla Börsviken	v	59.3442	12.3810	Sillerud, Årjängs kommun	SE

@@ -1,0 +1,74 @@
+Kyyjärvi	T	63.0333	24.5667	Mellersta Finland	FI	1138
+Kyyanytsya	T	51.0681	34.9176	Sumy oblast	UA	698
+Kyyhkäränlampi	s	61.6742	27.0712	Mikkeli, Södra Savolax	FI
+Kyyjärvi	s	63.0690	24.5670	Mellersta Finland	FI
+Kyykkilampi	s	65.6946	28.7581	Koillismaa, Norra Österbotten	FI
+Kyykkipuro	a	64.2538	28.3003	Kajaani, Kajanaland	FI
+Kyykkälampi	s	62.8413	29.9570	Joensuu, Norra Karelen	FI
+Kyykönoja	a	60.9276	23.0754	Egentliga Finland	FI
+Kyylampi	s	60.9656	27.1711	Kouvola, Kymmenedalen	FI
+Kyylampi	s	61.4078	27.2192	Mikkeli, Södra Savolax	FI
+Kyylampi	s	62.1816	28.8012	Savonlinna, Södra Savolax	FI
+Kyylampi	s	63.7388	29.6694	Pielisen Karjala, Norra Karelen	FI
+Kyyneljoki	s	69.3602	28.6576	Pohjois-Lappi, Lappland	FI
+Kyynelmys	s	61.1622	27.3539	Lappeenranta, Södra Karelen	FI
+Kyynijärvi	s	61.5031	23.5151	Tampere, Birkaland	FI
+Kyynioja	a	61.4761	23.5004	Tampere, Birkaland	FI
+Kyynämöinen	s	62.4696	25.3194	Mellersta Finland	FI
+Kyynärjärvi	s	61.4158	22.8129	Lounais-Pirkanmaa, Birkaland	FI
+Kyynärjärvi	s	61.8450	22.3248	Pohjois-Satakunta, Satakunta	FI
+Kyynärlampi	s	61.7797	23.2811	Luoteis-Pirkanmaa, Birkaland	FI
+Kyynärpäänjoki	a	61.6247	29.4155	Imatra, Södra Karelen	FI
+Kyynäräjärvenoja	a	60.2061	23.1991	Egentliga Finland	FI
+Kyynäräjärvet	s	60.6799	23.8358	Egentliga Tavastland	FI
+Kyynäräjärvi	s	60.3790	24.0795	Helsinki sub-region, Nyland	FI
+Kyynäräjärvi	s	60.3965	23.4447	Egentliga Finland	FI
+Kyynäräjärvi	s	60.9165	23.7573	Egentliga Tavastland	FI
+Kyynäräjärvi	s	61.3270	23.2725	Tampere, Birkaland	FI
+Kyynärälammi	s	61.2241	23.4087	Tampere, Birkaland	FI
+Kyynärälampi	s	65.8661	29.9998	Koillismaa, Norra Österbotten	FI
+Kyynäröinen	s	60.7942	24.2737	Egentliga Tavastland	FI
+Kyynäröinen	s	60.8765	24.1703	Hämeenlinna, Egentliga Tavastland	FI
+Kyynäröjärvi	s	61.1234	24.9913	Hämeenlinna, Egentliga Tavastland	FI
+Kyynäröjärvi	s	61.3521	23.9010	Tampere, Birkaland	FI
+Kyynäröjärvi	s	61.3937	24.8184	Birkaland	FI
+Kyynäröjärvi	s	61.4557	24.8949	Lahti, Päijänne-Tavastland	FI
+Kyynärönoja	a	61.2099	24.8502	Hämeenlinna, Egentliga Tavastland	FI
+Kyynäspää	a	64.8814	28.8818	Kehys-Kainuu, Kajanaland	FI
+Kyynäspäärauma	a	63.3729	23.9382	Kaustinen, Mellersta Österbotten	FI
+Kyynätjärvi	s	61.1746	25.7326	Lahti, Päijänne-Tavastland	FI
+Kyyrinpuro	a	63.1175	28.9689	Joensuu, Norra Karelen	FI
+Kyyrälampi	s	63.2905	24.4203	Kaustinen, Mellersta Österbotten	FI
+Kyyränlampi	s	62.3985	25.2302	Jyväskylä, Mellersta Finland	FI
+Kyyränlampi	s	63.3366	24.6896	Kaustinen, Mellersta Österbotten	FI
+Kyyränpuro	a	63.3089	24.3071	Kaustinen, Mellersta Österbotten	FI
+Kyyrönlampi	s	62.9674	29.0645	Joensuu, Norra Karelen	FI
+Kyyrönlampi	s	63.0250	30.1265	Joensuu, Norra Karelen	FI
+Kyyrönpuro	a	62.9673	29.0549	Joensuu, Norra Karelen	FI
+Kyyrönpuro	a	63.0470	30.1121	Pielisen Karjala, Norra Karelen	FI
+Kyyttöpuro	a	63.5694	29.6312	Pielisen Karjala, Norra Karelen	FI
+Kyyvesi	s	61.9667	27.1167	Södra Savolax	FI
+Kyydämäki	o	61.2257	21.9186	Rauma, Satakunta	FI
+Kyyhkylä	o	61.6361	27.2856	Södra Savolax	FI
+Kyyhkylänvaara	o	62.6317	30.5604	Joensuu, Norra Karelen	FI
+Kyyhkyskylä	o	63.3960	26.6815	Ylä-Savo, Landskapet Norra Savolax	FI
+Kyyhkysmäki	o	60.7955	23.4676	Forssa, Egentliga Tavastland	FI
+Kyykoski	o	60.9463	27.1696	Lappeenranta, Södra Karelen	FI
+Kyykönmaa	o	60.9647	23.0820	Egentliga Finland	FI
+Kyyny	o	62.3723	22.0837	Suupohja, Södra Österbotten	FI
+Kyynämäki	o	60.1631	23.1284	Salo, Egentliga Finland	FI
+Kyynämöinen	o	62.4854	25.3007	Jyväskylä, Mellersta Finland	FI
+Kyynärjärvi	o	61.8513	22.3396	Pohjois-Satakunta, Satakunta	FI
+Kyynärä	o	60.1752	23.2267	Egentliga Finland	FI
+Kyynärä	o	60.6694	23.8520	Egentliga Tavastland	FI
+Kyynärä	o	60.9654	25.8480	Lahti, Päijänne-Tavastland	FI
+Kyynäränkannas	o	60.9700	25.8396	Lahti, Päijänne-Tavastland	FI
+Kyynärö	o	61.4027	24.8051	Tampere, Birkaland	FI
+Kyynärömetsä	o	61.4023	24.8211	Tampere, Birkaland	FI
+Kyyränkylä	o	62.6211	25.4200	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kyyränmäki	o	63.2331	22.6867	Seinäjoki, Södra Österbotten	FI
+Kyyrö	o	61.4237	27.3191	Mikkeli, Södra Savolax	FI
+Kyyrö	o	63.0083	30.1599	Joensuu, Norra Karelen	FI
+Kyyrönkylä	o	62.9686	29.0708	Joensuu, Norra Karelen	FI
+Kyyrönvaara	o	63.0216	30.1515	Joensuu, Norra Karelen	FI
+Kyysilä	o	60.4805	22.7398	Turku, Egentliga Finland	FI

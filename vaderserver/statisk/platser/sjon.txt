@@ -1,0 +1,116 @@
+Lilla Sjön	s	58.5933	12.0599	Färgelanda kommun	SE
+Lilla sjön	s	56.4978	15.3107	Älmeboda, Tingsryds kommun	SE
+Lilla sjön	s	57.5543	12.7086	Kinna, Marks kommun	SE
+Lilla sjön	s	58.7178	16.4647	Kila, Nyköpings kommun	SE
+Lilla sjön	s	59.7032	15.7371	Hed, Skinnskattebergs kommun	SE
+Lilla sjön	s	60.2554	15.4973	Silvberg, Säters kommun	SE
+Lilla sjön	s	60.2975	15.6392	Säter, Säters kommun	SE
+Nedre sjön	s	60.0249	16.6381	Sala kommun	SE
+Norra sjön	s	59.0542	14.8616	Viby, Hallsbergs kommun	SE
+Nya sjön	s	59.6938	15.0603	Linde, Lindesbergs kommun	SE
+Sjön	s	59.1667	12.8167	Värmland	SE
+Sjön	s	64.5741	21.0100	Bureå, Skellefteå kommun	SE
+Sjön	s	64.7039	21.2203	Skellefteå kommun	SE
+Sjönevadssjön	s	56.9794	12.7443	Vessige, Falkenbergs kommun	SE
+Sjönsjö	s	59.1533	12.8298	Tveta, Säffle kommun	SE
+Sjönsjö	s	59.1705	12.8339	Kila, Säffle kommun	SE
+Sjönäsbäcken	a	63.8766	20.6838	Sävar, Umeå kommun	SE
+Sjönäsbäcken	a	63.8902	20.6742	Bygdeå, Robertsfors kommun	SE
+Stora sjön	s	56.6520	13.6155	Torpa, Ljungby kommun	SE
+Södra sjön	s	62.7701	15.3305	Revsund, Bräcke kommun	SE
+Södra sjön	s	62.7904	15.2505	Revsund, Bräcke kommun	SE
+Södra sjön	s	62.8007	15.1907	Revsund, Bräcke kommun	SE
+Västra sjön	s	56.6460	16.3005	Dörby, Kalmar kommun	SE
+Västra sjön	s	59.6099	15.4067	Ramsberg, Lindesbergs kommun	SE
+Yttre sjön	s	57.2407	12.7345	Fagered, Falkenbergs kommun	SE
+Östra sjön	s	66.4612	20.3159	Jokkmokk, Jokkmokks kommun	SE
+Övre sjön	s	56.3649	14.5429	Kyrkhult, Olofströms kommun	SE
+Övre sjön	s	57.2452	12.7363	Fagered, Falkenbergs kommun	SE
+Övre sjön	s	58.9074	15.5185	Bo, Hallsbergs kommun	SE
+Övre sjön	s	60.0295	16.6400	Sala kommun	SE
+Övre sjön	s	62.6383	12.7529	Tännäs, Härjedalens kommun	SE
+Sjonarhauggrovi	a	60.9662	6.9195	Aurland, Vestland fylke	NO
+Sjoneskartjødna	s	58.5893	7.0566	Kvinesdal, Agder fylke	NO
+Sjonfjellvatnet	s	66.2895	13.3017	Rana, Nordland fylke	NO
+Sjongsjøen	s	62.2167	8.8833	Lesja, Innlandet fylke	NO
+Sjongsåi	a	62.2207	8.8787	Lesja, Innlandet fylke	NO
+Sjønståelva	a	67.2058	15.7150	Nordland fylke	NO
+Sjons	o	60.1161	16.3471	Folkärna, Avesta kommun	SE
+Sjön	o	56.7659	13.9927	Södra Ljunga, Ljungby kommun	SE
+Sjön	o	57.5791	16.3153	Hjorted, Västerviks kommun	SE
+Sjön	o	58.2820	16.3766	Ringarum, Valdemarsviks kommun	SE
+Sjön	o	58.3512	14.7218	Väversunda, Vadstena kommun	SE
+Sjön	o	58.4713	12.3925	Gestad, Vänersborgs kommun	SE
+Sjön	o	59.5848	13.0405	Boda, Kils kommun	SE
+Sjön	o	59.6220	13.6766	Nyed, Karlstads kommun	SE
+Sjön	o	59.9539	13.2970	Sunne kommun	SE
+Sjön	o	60.0517	13.1680	Lysvik, Sunne kommun	SE
+Sjön	o	60.1848	12.8977	Fryksände, Torsby kommun	SE
+Sjön	o	60.1956	13.1032	Fryksände, Torsby kommun	SE
+Sjön	o	60.2691	12.7851	Östmark, Torsby kommun	SE
+Sjön	o	60.6418	12.7388	Södra Finnskoga, Torsby kommun	SE
+Sjön	o	64.5799	21.0074	Bureå, Skellefteå kommun	SE
+Sjönevad	o	56.9859	12.7386	Vessige, Falkenbergs kommun	SE
+Sjönnebol	o	59.1302	13.1420	Södra Ny, Säffle kommun	SE
+Sjönnered	o	57.6119	12.4723	Björketorp, Härryda kommun	SE
+Sjöns	o	60.6608	16.7134	Ovansjö, Sandvikens kommun	SE
+Sjöns	o	61.7872	16.0742	Ljusdal, Ljusdals kommun	SE
+Sjönsbo	o	60.2814	15.9083	Hedemora kommun	SE
+Sjönäs	o	57.0356	15.3606	Lenhovda, Uppvidinge kommun	SE
+Sjönäs	o	57.0419	15.4661	Älghult, Uppvidinge kommun	SE
+Sjönäs	o	57.0515	15.9926	Högsby kommun	SE
+Sjönäs	o	57.0555	15.8893	Kråksmåla, Nybro kommun	SE
+Sjönäs	o	57.0917	15.8206	Fagerhult, Högsby kommun	SE
+Sjönäs	o	57.1389	15.8105	Fågelfors, Högsby kommun	SE
+Sjönäs	o	57.2577	16.0083	Mörlunda, Hultsfreds kommun	SE
+Sjönäs	o	57.3341	16.3588	Döderhult, Oskarshamns kommun	SE
+Sjönäs	o	57.3610	15.5316	Virserum, Hultsfreds kommun	SE
+Sjönäs	o	57.3907	16.3122	Kristdala, Oskarshamns kommun	SE
+Sjönäs	o	57.4272	13.3222	Ambjörnarp, Tranemo kommun	SE
+Sjönäs	o	57.4969	15.6291	Karlstorp, Vetlanda kommun	SE
+Sjönäs	o	57.5140	15.4202	Kråkshult, Eksjö kommun	SE
+Sjönäs	o	57.7392	16.3614	Gladhammar, Västerviks kommun	SE
+Sjönäs	o	57.7682	16.5324	Törnsfall, Västerviks kommun	SE
+Sjönäs	o	57.7743	16.2736	Blackstad, Västerviks kommun	SE
+Sjönäs	o	57.8034	16.0177	Locknevi, Vimmerby kommun	SE
+Sjönäs	o	57.8128	16.3778	Hallingeberg, Västerviks kommun	SE
+Sjönäs	o	57.8274	15.8830	Djursdala, Vimmerby kommun	SE
+Sjönäs	o	57.8500	15.4328	Norra Vi, Ydre kommun	SE
+Sjönäs	o	57.8854	15.6167	Kisa, Kinda kommun	SE
+Sjönäs	o	57.8977	16.0138	Hycklinge, Kinda kommun	SE
+Sjönäs	o	58.0177	15.2553	Malexander, Boxholms kommun	SE
+Sjönäs	o	58.0976	15.0343	Blåvik, Boxholms kommun	SE
+Sjönäs	o	58.1866	14.7613	Stora Åby, Ödeshögs kommun	SE
+Sjönäs	o	58.5271	14.4548	Mölltorp, Karlsborgs kommun	SE
+Sjönäs	o	58.7084	16.2345	Kvillinge, Norrköpings kommun	SE
+Sjönäs	o	59.0920	15.5725	Asker, Örebro kommun	SE
+Sjönäs	o	59.1750	15.1609	Mosjö, Örebro kommun	SE
+Sjönäs	o	59.2459	16.5659	Ärla, Eskilstuna kommun	SE
+Sjönäs	o	59.5483	17.8731	Ed, Upplands Väsby kommun	SE
+Sjönäs	o	59.6305	17.5078	Häggeby, Håbo kommun	SE
+Sjönäs	o	59.7376	17.8766	Östuna, Knivsta kommun	SE
+Sjönäs	o	59.9629	16.0008	Västervåla, Fagersta kommun	SE
+Sjönäs	o	61.6502	16.2844	Järvsö, Ljusdals kommun	SE
+Sjönäs	o	63.4494	18.0720	Anundsjö, Örnsköldsviks kommun	SE
+Sjönäs	o	63.8333	18.8198	Bjurholm, Bjurholms kommun	SE
+Sjönäs	o	65.6231	19.9032	Arvidsjaur, Arvidsjaurs kommun	SE
+Sjönäset	o	56.5157	15.1483	Södra Sandsjö, Tingsryds kommun	SE
+Sjönäset	o	56.5413	15.1959	Södra Sandsjö, Tingsryds kommun	SE
+Sjönäset	o	63.6406	19.0865	Gideå, Örnsköldsviks kommun	SE
+Sjönäset	o	64.3110	20.7032	Bygdeå, Robertsfors kommun	SE
+Sjoneidet	o	66.3000	13.5833	Rana, Nordland fylke	NO
+Sjong	o	62.2180	8.8700	Lesja, Innlandet fylke	NO
+Sjønhalsen	o	63.7881	8.7147	Frøya, Trøndelag fylke	NO
+Sjønstå	o	67.2064	15.7129	Fauske, Nordland fylke	NO
+Nedre sjön	v	60.9250	16.6014	Ockelbo kommun	SE
+Norra sjön	v	58.9395	18.1968	Utö, Haninge kommun	SE
+Norra sjön	v	59.0067	18.1807	Muskö, Haninge kommun	SE
+Sjönäsfjärden	v	57.0491	16.0009	Högsby kommun	SE
+Sjönäsviken	v	57.0354	15.3535	Lenhovda, Uppvidinge kommun	SE
+Sjönäsviken	v	58.9089	15.7679	Regna, Finspångs kommun	SE
+Sjönäsviken	v	59.5473	17.8742	Ed, Upplands Väsby kommun	SE
+Södra sjön	v	59.0027	18.1828	Muskö, Haninge kommun	SE
+Södra sjön	v	62.7863	15.2827	Revsund, Bräcke kommun	SE
+Västra sjön	v	56.6437	16.3095	Kalmar kommun	SE
+Östra sjön	v	66.4622	20.3206	Jokkmokk, Jokkmokks kommun	SE
+Övre sjön	v	60.9202	16.5904	Ockelbo kommun	SE

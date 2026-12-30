@@ -1,0 +1,188 @@
+Stade	T	53.5941	9.4730	Niedersachsen	DE	45634	Hansestadt Stade
+Stadera	T	45.4293	9.1788	Lombardiet	IT	29683
+Stadthagen	T	52.3233	9.2031	Niedersachsen	DE	23076
+Stadtallendorf	T	50.8226	9.0129	Hessen	DE	21425
+Stadtlohn	T	51.9940	6.9192	Nordrhein-Westfalen	DE	20602
+Stadskanaal	T	52.9895	6.9504	Groningen	NL	20000
+Stadt Winterthur (Kreis 1)	T	47.4949	8.7195	Zürich	CH	16182
+Stadtbergen	T	48.3664	10.8464	Bayern	DE	14705
+Staden	T	50.9746	3.0147	Flandern	BE	10786
+Stadtroda	T	50.8568	11.7268	Thuringia	DE	6695
+Stadtoldendorf	T	51.8824	9.6265	Niedersachsen	DE	6082
+Stadtilm	T	50.7760	11.0826	Thuringia	DE	5265
+Stadtkern	T	52.2625	10.5206	Niedersachsen	DE	4881
+Stadt Winterthur (Kreis 1) / Lind	T	47.5057	8.7337	Zürich	CH	4617
+Stadtlauringen	T	50.1871	10.3616	Bayern	DE	4496
+Stadecken-Elsheim	T	49.9122	8.1253	Rheinland-Pfalz	DE	4438
+Stadl-Traun	T	48.0796	13.8614	Oberösterreich	AT	4001
+Stadtsteinach	T	50.1643	11.5035	Bayern	DE	3563
+Stadt Winterthur (Kreis 1) / Neuwiesen	T	47.5021	8.7163	Zürich	CH	3149
+Stadsfenne	T	53.0399	5.6784	Friesland	NL	3060
+Stadt Winterthur (Kreis 1) / Heiligberg	T	47.4941	8.7233	Zürich	CH	3034
+Stadtlengsfeld	T	50.7833	10.1292	Thuringia	DE	2698
+Stadbroek	T	51.0019	5.8766	Limburg	NL	2525
+Stadt Winterthur (Kreis 1) / Tössfeld	T	47.4934	8.7151	Zürich	CH	2207
+Stadt Wehlen	T	50.9582	14.0309	Sachsen	DE	1733
+Stadtprozelten	T	49.7847	9.4118	Bayern	DE	1702
+Stadt Winterthur (Kreis 1) / Altstadt	T	47.4995	8.7287	Zürich	CH	1665
+Stadsberget	T	60.1985	24.6472	Nyland	FI	1651	Kaupunginkallio
+Stadtkyll	T	50.3500	6.5333	Rheinland-Pfalz	DE	1600
+Stadt Winterthur (Kreis 1) / Brühlberg	T	47.4976	8.7127	Zürich	CH	1476
+Stadensen	T	52.8757	10.5562	Niedersachsen	DE	1374
+Stadelhofen	T	50.0032	11.1976	Bayern	DE	1264
+Stadl-Hausruck	T	48.0825	13.8521	Oberösterreich	AT	1244
+Stadtrandsiedlung Malchow	T	52.5829	13.4781	State of Berlin	DE	1120
+Stadum	T	54.7333	9.0500	Schleswig-Holstein	DE	1058
+Stadel	T	47.5294	8.4635	Zürich	CH	875
+Stadtbredimus	T	49.5628	6.3644	Remich	LU	749
+Stadtschlaining	T	47.3220	16.2740	Burgenland	AT	709
+Stadhampton	T	51.6813	-1.1314	England	GB	702
+Stadlern	T	49.5066	12.6124	Bayern	DE	634
+Stádlec	T	49.3796	14.4951	Södra Böhmen	CZ	618
+Stadl an der Mur	T	47.0833	13.9667	Steiermark	AT	410
+Stadl-Paura	T	48.0833	13.8667	Oberösterreich	AT
+Lill-Stadsmyrbäcken	a	62.9385	15.3608	Sundsjö, Bräcke kommun	SE
+Lill-Stadstjärnen	s	63.0813	15.2033	Sundsjö, Bräcke kommun	SE
+Stadan	s	59.5457	18.6613	Ljusterö, Österåkers kommun	SE
+Staddajaure	s	67.1667	16.5000	Norrbotten	SE
+Staddajokk	a	67.2167	16.5833	Norrbotten	SE
+Stadigkroken	a	63.3103	13.1478	Undersåker, Åre kommun	SE
+Stadigtjärnen	s	63.2616	13.2453	Undersåker, Åre kommun	SE
+Stadmålabäcken	a	57.1689	15.1716	Nottebäck, Uppvidinge kommun	SE
+Stadsfjärden	s	58.7385	17.0237	Nyköping, Nyköpings kommun	SE
+Stadsfäbodtjärnen	s	61.2328	17.1879	Söderhamn, Söderhamns kommun	SE
+Stadsmyrbäcken	a	63.1525	15.3469	Stugun, Ragunda kommun	SE
+Stadsmyrbäcken	a	65.1542	20.7401	Byske, Skellefteå kommun	SE
+Stadsmyrtjärnen	s	63.1497	15.3484	Stugun, Ragunda kommun	SE
+Stadstjärnbäcken	a	63.0735	15.1970	Sundsjö, Bräcke kommun	SE
+Stadsvikbäcken	a	63.5607	19.7939	Hörnefors, Umeå kommun	SE
+Stadsängensjön	s	58.5461	12.0603	Färgelanda kommun	SE
+Stadsån	a	62.6945	12.8246	Tännäs, Härjedalens kommun	SE
+Stor-Stadstjärnen	s	63.0764	15.1861	Sundsjö, Bräcke kommun	SE
+Stáddájávrre	s	67.2016	16.5146	Jokkmokk, Jokkmokks kommun	SE
+Stáddájåhkå	a	67.2310	16.5774	Jokkmokk, Jokkmokks kommun	SE
+Stádák	s	67.1846	16.4567	Jokkmokk, Jokkmokks kommun	SE
+Städdjejaurbäcken	a	65.7087	20.1060	Arvidsjaur, Arvidsjaurs kommun	SE
+Städjebäcken	a	62.5190	12.9538	Hede, Härjedalens kommun	SE
+Städtjärnen	s	61.3895	13.2782	Älvdalen, Älvdalens kommun	SE
+Stadeimselvi	a	61.0748	6.6087	Vik, Vestland fylke	NO
+Stadelgraben	a	47.5833	12.7833	Bayern	DE
+Stadelsbach	a	48.9833	10.0000	Baden-Württemberg	DE
+Stadheimsgrovi	a	61.0739	6.6025	Vik, Vestland fylke	NO
+Stadil Fjord	s	56.1667	8.2167	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Stadiono Tvenkinys	s	56.2952	22.3434	Mažeikiai, Telšiai	LT
+Stadler Weiher	s	47.7845	11.2438	Bayern	DE
+Stadlersee	s	47.5231	8.4829	Bezirk Dielsdorf, Zürich	CH
+Stadlweiher	s	49.2337	12.2739	Bayern	DE
+Stads-Compascuumkanaal	a	52.8167	7.0560	Drenthe	NL
+Stadskanaal	a	53.0177	6.9048		NL
+Stadskolk	s	52.5387	6.0721	Overijssel	NL
+Stadstadtjernet	s	60.3834	10.5294	Gran, Innlandet fylke	NO
+Stadtbach	a	48.0167	9.5000	Baden-Württemberg	DE
+Stadtbach	a	49.6333	8.6000	Hessen	DE
+Stadtgraben	a	52.7000	14.2667	Brandenburg	DE
+Stadtgraben	a	53.5407	12.6977	Mecklenburg-Vorpommern	DE
+Stadtparksee	s	53.5932	10.0255	Hamburg	DE
+Stadtparksee	s	53.7137	10.0249	Schleswig-Holstein	DE
+Stadtsee	s	47.9224	9.7567	Baden-Württemberg	DE
+Stadtsee	s	53.2076	13.3093		DE
+Stadtsee	s	53.4584	13.5990	Mecklenburg-Vorpommern	DE
+Stadtsee	s	53.5012	13.7530	Mecklenburg-Vorpommern	DE
+Stadtsee	s	53.6311	10.6880	Schleswig-Holstein	DE
+Stadtsee	s	54.1608	10.4096	Schleswig-Holstein	DE
+Stadtsee	s	54.3038	9.6594	Schleswig-Holstein	DE
+Stadtteich	s	48.8167	15.2500	Niederösterreich	AT
+Stadttrave	a	53.8700	10.6794	Schleswig-Holstein	DE
+Stadtwaldsee	s	53.1116	8.8295	Bremen	DE
+Stadtweger Teich	s	51.8333	10.3500	Niedersachsen	DE
+Stadtweiher	s	47.7167	10.2833	Bayern	DE
+Staðarvatn	s	66.3281	-23.0554	Ísafjarðarbær, Västfjordarna	IS
+Staðará	a	64.8165	-22.9831	Västra	IS
+Staðará	a	65.3740	-15.8858	Múlaþing, Öst	IS
+Staðará	a	65.4833	-22.4000	Reykhólahreppur, Västfjordarna	IS
+Staðará	a	65.7667	-21.8000	Strandabyggð, Västfjordarna	IS
+Staðará	a	65.7750	-18.2263	Hörgársveit, Nordöst	IS
+Staðará	a	66.0095	-14.8726	Langanesbyggð, Nordöst	IS
+Stađđejavri	s	68.7660	23.4374	Kautokeino, Finnmark fylke	NO
+Stađđejavri	s	69.1142	22.5039	Kautokeino, Finnmark fylke	NO
+Stađđejåkka	a	69.1185	22.5631	Kautokeino, Finnmark fylke	NO
+Stađđeláddu	s	70.3061	23.5403	Alta, Finnmark fylke	NO
+Stádjojohka	a	69.9054	23.9144	Alta, Finnmark fylke	NO
+Gamla Staden	o	57.6569	14.6962	Nässjö kommun	SE
+Gamla staden	o	55.4286	13.8206	Ystad, Ystads kommun	SE
+Gamla staden	o	55.6040	13.0019	Malmö kommun	SE
+Gamla staden	o	56.6594	16.3494	Kalmar kommun	SE
+Gamla staden	o	57.8682	11.9913	Kungälv, Kungälvs kommun	SE
+Gamla staden	o	58.5018	13.1642	Lidköping, Lidköpings kommun	SE
+Gamla staden	o	58.5883	16.1883	Norrköping, Norrköpings kommun	SE
+Gamla staden	o	58.7114	13.8210	Mariestad, Mariestads kommun	SE
+Gamla staden	o	59.3680	16.5193	Eskilstuna kommun	SE
+Gamla staden	o	60.3456	15.7472	Säter, Säters kommun	SE
+Lilla Stadsvall	o	59.3510	18.4798	Värmdö kommun	SE
+Nya staden	o	58.5032	13.1413	Lidköping, Lidköpings kommun	SE
+Nya staden	o	58.7085	13.8307	Mariestad, Mariestads kommun	SE
+Nya staden	o	60.3436	15.7532	Säter, Säters kommun	SE
+Stada	o	59.1424	17.4357	Turinge, Nykvarns kommun	SE
+Stadan	o	59.1641	17.5841	Tveta, Södertälje kommun	SE
+Stadarna	o	60.1976	16.6985	By, Avesta kommun	SE
+Stadavik	o	59.1464	17.4514	Turinge, Nykvarns kommun	SE
+Stadaäng	o	59.1423	17.4419	Turinge, Nykvarns kommun	SE
+Stadegården	o	55.9192	12.6794	Sankt Ibb, Landskrona kommun	SE
+Staden	o	59.0560	14.8541	Viby, Hallsbergs kommun	SE
+Staden	o	60.9545	13.9026	Venjan, Mora kommun	SE
+Staden	o	63.5123	15.3604	Hammerdal, Strömsunds kommun	SE
+Stadigs	o	57.2336	14.5081	Hjälmseryd, Sävsjö kommun	SE
+Stadigs	o	60.3967	15.9243	Stora Skedvi, Säters kommun	SE
+Stadigs	o	61.2688	16.6210	Segersta, Bollnäs kommun	SE
+Stadigs	o	61.4032	15.7825	Ovanåker, Ovanåkers kommun	SE
+Stadigsrönningen	o	61.4442	15.7626	Ovanåker, Ovanåkers kommun	SE
+Stadigudden	o	59.1863	12.6612	Kila, Säffle kommun	SE
+Stadinstorpet	o	62.5901	14.4697	Åsarne, Bergs kommun	SE
+Stadmåla	o	57.1747	15.1579	Nottebäck, Uppvidinge kommun	SE
+Stadra	o	59.5588	14.7593	Nora kommun	SE
+Stads-Gånsta	o	59.6168	17.1098	Vårfrukyrka, Enköpings kommun	SE
+Stadsberga	o	59.1082	18.1707	Österhaninge, Haninge kommun	SE
+Stadsberget	o	58.0204	14.4707	Gränna, Jönköpings kommun	SE
+Stadsforsen	o	62.9775	16.6608	Fors, Ragunda kommun	SE
+Stadsgånsta	o	59.6167	17.1000	Enköpings kommun	SE
+Stadsgårdarna	o	60.2745	17.9585	Film, Östhammars kommun	SE
+Stadshagen	o	59.3358	18.0147	Stockholm, Stockholms kommun	SE
+Stadshammar	o	58.1561	16.7905	Gryt, Valdemarsviks kommun	SE
+Stadshultet	o	65.7102	20.6259	Älvsby, Älvsbyns kommun	SE
+Stadsskogen	o	59.6086	15.2134	Lindesberg, Lindesbergs kommun	SE
+Stadsvik	o	57.0583	14.0700	Tånnö, Värnamo kommun	SE
+Stadsvik	o	62.0270	16.8432	Bergsjö, Nordanstigs kommun	SE
+Stadsängen	o	58.5472	12.0673	Färgelanda kommun	SE
+Stadsås	o	64.5167	16.5000	Vilhelmina kommun	SE
+Stadsön	o	65.6467	21.9893	Nederluleå, Luleå kommun	SE
+Stadtorpet	o	62.2890	14.0319	Vemdalen, Härjedalens kommun	SE
+Stora Stadsvall	o	59.3512	18.4676	Värmdö kommun	SE
+Stáddájåhkå	o	67.2375	16.5961	Jokkmokk, Jokkmokks kommun	SE
+Städdjejaur	o	65.7140	20.1229	Arvidsjaur, Arvidsjaurs kommun	SE
+Städsbäcken	o	57.8515	15.8538	Horn, Kinda kommun	SE
+Städsholmen	o	57.8684	16.8205	Loftahammar, Västerviks kommun	SE
+Städtorp	o	59.6354	14.8730	Järnboås, Nora kommun	SE
+Västra Stadsskogen	o	59.3733	17.0068	Strängnäs kommun	SE
+Östra Stadsskogen	o	59.3693	17.0229	Strängnäs kommun	SE
+Stade	o	54.9044	9.1244	Aabenraa Kommune, Syddanmark	DK
+Stadheim	o	61.0667	6.6000	Vik, Vestland fylke	NO
+Stadil	o	56.1973	8.2125	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Stadsbygd	o	63.5097	10.0191	Indre Fosen, Trøndelag fylke	NO
+Stadaviken	v	59.1430	17.4501	Turinge, Nykvarns kommun	SE
+Stadaviken	v	59.1634	17.5856	Tveta, Södertälje kommun	SE
+Stadsfjärden	v	58.7404	17.0324	Nikolai, Nyköpings kommun	SE
+Stadsundet	v	60.8676	13.9934	Venjan, Mora kommun	SE
+Stadsvikaviken	v	57.0568	14.0774	Tånnö, Värnamo kommun	SE
+Stadsviken	v	60.8637	13.9873	Venjan, Mora kommun	SE
+Stadsviken	v	63.0115	16.0775	Håsjö, Bräcke kommun	SE
+Stadsviken	v	63.5229	18.4631	Björna, Örnsköldsviks kommun	SE
+Stadsviken	v	65.5868	22.1455	Luleå kommun	SE
+Stadsviken	v	65.8472	24.1305	Nedertorneå, Haparanda kommun	SE
+Stadvik	v	57.6193	12.2014	Lindome, Mölndals kommun	SE
+Stadviken	v	58.6656	15.8335	Risinge, Finspångs kommun	SE
+Stora Stadsvallsviken	v	59.3497	18.4666	Värmdö kommun	SE
+Städjeviken	v	65.8194	23.4285	Nederkalix, Kalix kommun	SE
+Västra Stadsfjärden	v	58.8870	17.5476	Trosa-Vagnhärad, Trosa kommun	SE
+Västra Stadsviken	v	63.5528	19.7936	Hörnefors, Umeå kommun	SE
+Östra Stadsfjärden	v	58.8900	17.5636	Trosa kommun	SE
+Östra Stadsviken	v	63.5562	19.7990	Hörnefors, Umeå kommun	SE

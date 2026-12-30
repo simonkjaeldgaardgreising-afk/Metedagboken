@@ -1,0 +1,867 @@
+Nygård	T	58.0541	12.2170	Lilla Edets kommun	SE
+Lilla Nygårdstjärnen	s	59.9078	14.5382	Hällefors kommun	SE
+Nygravbäcken	a	65.4156	21.2530	Piteå kommun	SE
+Nygraven	a	65.1069	21.1787	Byske, Skellefteå kommun	SE
+Nygruvbäcken	a	59.6519	14.5775	Grythyttan, Hällefors kommun	SE
+Nygärdforsen	a	64.1209	20.7066	Bygdeå, Robertsfors kommun	SE
+Nygärdtjärnen	s	65.8490	21.5955	Överluleå, Bodens kommun	SE
+Nygårdsbäcken	a	57.7795	14.8525	Flisby, Nässjö kommun	SE
+Nygårdsbäcken	a	59.0473	12.6756	Åmål, Åmåls kommun	SE
+Nygårdsbäcken	a	59.5448	13.9579	Väse, Karlstads kommun	SE
+Nygårdsbäcken	a	60.0701	16.6651	Möklinta, Sala kommun	SE
+Nygårdsforsen	a	63.7143	19.0720	Nordmaling, Nordmalings kommun	SE
+Nygårdsgölen	s	57.3128	14.7690	Skepperstad, Sävsjö kommun	SE
+Nygårdsgölen	s	57.3263	15.3492	Skirö, Vetlanda kommun	SE
+Nygårdsmyrbäcken	a	66.0270	21.1571	Edefors, Bodens kommun	SE
+Nygårdssjön	s	57.5537	13.4954	Nittorp, Tranemo kommun	SE
+Nygårdstjärnen	s	60.2988	16.1714	Garpenberg, Hedemora kommun	SE
+Nygårdstjärnen	s	60.9913	12.4096	Norra Finnskoga, Torsby kommun	SE
+Nygårdstjärnen	s	63.8670	17.9096	Anundsjö, Örnsköldsviks kommun	SE
+Nygårdstjärnen	s	65.4317	20.5563	Piteå kommun	SE
+Nygårdstjärnen	s	65.9726	21.0725	Edefors, Bodens kommun	SE
+Nygårdsån	a	58.7043	15.5915	Hällestad, Finspångs kommun	SE
+Stora Nygårdstjärnen	s	59.9114	14.5340	Hällefors kommun	SE
+Nygardsbekken	a	58.5879	8.0557	Birkenes, Agder fylke	NO
+Nygardsbekken	a	63.0016	10.3055	Midtre Gauldal, Trøndelag fylke	NO
+Nygardsgrovi	a	61.0753	7.8570	Lærdal, Vestland fylke	NO
+Nygardstjernet	s	60.1844	12.2809	Kongsvinger, Innlandet fylke	NO
+Nygardstjernet	s	60.6456	9.9462	Sør-Aurdal, Innlandet fylke	NO
+Nygardstjørna	s	58.5949	8.0635	Birkenes, Agder fylke	NO
+Nygardstjørnane	s	61.1709	12.6224	Trysil, Innlandet fylke	NO
+Nygardsvatnet	s	60.5104	7.8162	Hol, Buskerud	NO
+Nygardsvatnet	s	61.9258	5.1752	Kinn, Vestland fylke	NO
+Nyggjelebeitevatnet	s	59.6948	6.6600	Sauda, Rogaland fylke	NO
+Nygjerdsgrova	a	62.5775	7.8837	Rauma, Møre og Romsdal	NO
+Nygjerdsgrovi	a	61.1574	6.5371	Sogndal, Vestland fylke	NO
+Nygruvtjønne	s	62.1104	9.9159	Folldal, Innlandet fylke	NO
+Nygårdsbekken	a	60.5015	11.1680	Eidsvoll, Akershus fylke	NO
+Nygårdsbekken	a	61.0659	11.3344	Åmot, Innlandet fylke	NO
+Nygårdsbekken	a	63.9638	11.0190	Steinkjer, Trøndelag fylke	NO
+Nygårdstjenna	s	58.7820	9.3475	Kragerø, Telemark fylke	NO
+Nygårdstjern	s	59.7946	11.3834	Aurskog-Høland, Akershus fylke	NO
+Nygårdstjernet	s	58.1673	8.1426	Kristiansand, Agder fylke	NO
+Nygårdstjernet	s	60.0733	11.8934	Sør-Odal, Innlandet fylke	NO
+Nygårdstjønni	s	59.4394	7.2432	Bykle, Agder fylke	NO
+Nygårdsvatnet	s	64.0413	10.2233	Åfjord, Trøndelag fylke	NO
+Nygårdsvatnet	s	68.4739	17.7565	Narvik, Nordland fylke	NO
+Lilla Nygård	o	59.4817	17.3617	Torsvi, Enköpings kommun	SE
+Lilla Nygården	o	60.5513	15.5078	Aspeboda, Falu kommun	SE
+Nedre Nygård	o	57.9365	12.5818	Bälinge, Alingsås kommun	SE
+Norra Nygården	o	59.4675	15.3047	Frövi, Lindesbergs kommun	SE
+Nygran	o	58.6327	16.7665	Tunaberg, Nyköpings kommun	SE
+Nygrannagården	o	59.2369	14.8856	Hidinge, Lekebergs kommun	SE
+Nygrannas	o	57.0980	12.2974	Träslöv, Varbergs kommun	SE
+Nygranne	o	57.0872	18.2970	Fide, Gotland kommun	SE
+Nygranne	o	57.5136	18.5029	Halla, Gotland kommun	SE
+Nygranne	o	57.7715	18.4232	Lummelunda, Gotland kommun	SE
+Nygrannegården	o	58.1343	13.3692	Floby, Falköpings kommun	SE
+Nygrantorp	o	56.6772	16.1353	Ljungby, Kalmar kommun	SE
+Nygrens	o	64.4973	19.2262	Degerfors, Vindelns kommun	SE
+Nygrind	o	57.5249	15.4016	Kråkshult, Eksjö kommun	SE
+Nygärd	o	60.2555	18.1904	Valö, Östhammars kommun	SE
+Nygärdan	o	65.3252	21.2168	Piteå kommun	SE
+Nygärdan	o	65.7777	22.9973	Nederkalix, Kalix kommun	SE
+Nygärdan	o	65.9867	23.1440	Nederkalix, Kalix kommun	SE
+Nygärdan	o	66.0683	22.7458	Töre, Kalix kommun	SE
+Nygärde	o	56.2571	16.4257	Ventlinge, Mörbylånga kommun	SE
+Nygärde	o	56.5809	16.0865	Arby, Kalmar kommun	SE
+Nygärde	o	56.6994	16.2275	Dörby, Kalmar kommun	SE
+Nygärde	o	57.5732	12.4225	Sätila, Marks kommun	SE
+Nygärde	o	57.6004	13.4800	Dalstorp, Tranemo kommun	SE
+Nygärde	o	57.9477	12.9410	Ornunga, Vårgårda kommun	SE
+Nygärde	o	59.6117	18.4496	Riala, Norrtälje kommun	SE
+Nygärde	o	59.9494	18.0595	Tuna, Uppsala kommun	SE
+Nygärdes	o	60.0894	18.6554	Häverö, Norrtälje kommun	SE
+Nygärdet	o	56.6440	15.3221	Linneryd, Tingsryds kommun	SE
+Nygärdet	o	56.9227	15.8068	Älghult, Uppvidinge kommun	SE
+Nygärdet	o	57.0103	13.3165	Långaryd, Hylte kommun	SE
+Nygärdet	o	57.4869	15.9342	Vena, Hultsfreds kommun	SE
+Nygärdet	o	57.6851	14.2926	Rogberga, Jönköpings kommun	SE
+Nygärdet	o	57.7759	12.9311	Bredared, Borås kommun	SE
+Nygärdet	o	58.0091	15.6419	Kisa, Kinda kommun	SE
+Nygärdet	o	58.1343	15.4533	Ulrika, Linköpings kommun	SE
+Nygärdet	o	58.2206	15.3576	Västra Harg, Mjölby kommun	SE
+Nygärdet	o	58.2443	16.5423	Ringarum, Valdemarsviks kommun	SE
+Nygärdet	o	58.2515	14.0175	Fröjered, Tidaholms kommun	SE
+Nygärdet	o	58.5325	14.0204	Götlunda, Skövde kommun	SE
+Nygärdet	o	59.0840	17.5171	Överjärna, Södertälje kommun	SE
+Nygärdet	o	59.1757	17.1852	Gåsinge-Dillnäs, Gnesta kommun	SE
+Nygärdet	o	59.2143	15.4669	Stora Mellösa, Örebro kommun	SE
+Nygärdet	o	59.2149	15.3123	Gällersta, Örebro kommun	SE
+Nygärdet	o	59.2258	17.2168	Kärnbo, Strängnäs kommun	SE
+Nygärdet	o	59.2677	17.0573	Åker, Strängnäs kommun	SE
+Nygärdet	o	59.3585	17.1322	Toresund, Strängnäs kommun	SE
+Nygärdet	o	59.4153	14.3280	Bjurtjärn, Storfors kommun	SE
+Nygärdet	o	59.5032	12.6955	Stavnäs, Arvika kommun	SE
+Nygärdet	o	59.5034	12.0923	Karlanda, Årjängs kommun	SE
+Nygärdet	o	59.5699	12.1246	Karlanda, Årjängs kommun	SE
+Nygärdet	o	59.6511	15.7976	Hed, Skinnskattebergs kommun	SE
+Nygärdet	o	59.6660	15.7962	Hed, Skinnskattebergs kommun	SE
+Nygärdet	o	59.6918	11.9415	Östervallskog, Årjängs kommun	SE
+Nygärdet	o	59.7273	18.4035	Rimbo, Norrtälje kommun	SE
+Nygärdet	o	59.7639	12.4277	Ny, Arvika kommun	SE
+Nygärdet	o	59.7750	18.7595	Estuna, Norrtälje kommun	SE
+Nygärdet	o	59.9474	12.3428	Eda kommun	SE
+Nygärdet	o	59.9495	12.5152	Gunnarskog, Arvika kommun	SE
+Nygärdstorp	o	57.7318	13.5088	Gällstad, Ulricehamns kommun	SE
+Nygård	o	55.3615	13.2394	Gislöv, Trelleborgs kommun	SE
+Nygård	o	55.3694	13.2762	Simlinge, Trelleborgs kommun	SE
+Nygård	o	55.4095	13.4497	Tullstorp, Trelleborgs kommun	SE
+Nygård	o	55.4553	13.5880	Solberga, Skurups kommun	SE
+Nygård	o	55.4566	14.2358	Östra Hoby, Simrishamns kommun	SE
+Nygård	o	55.4855	13.7141	Skårby, Ystads kommun	SE
+Nygård	o	55.5040	13.2581	Svedala kommun	SE
+Nygård	o	55.5115	13.0610	Arrie, Vellinge kommun	SE
+Nygård	o	55.5156	14.1579	Östra Herrestad, Simrishamns kommun	SE
+Nygård	o	55.5202	14.3412	Simris, Simrishamns kommun	SE
+Nygård	o	55.5246	13.1881	Svedala kommun	SE
+Nygård	o	55.5250	13.2767	Svedala kommun	SE
+Nygård	o	55.5394	13.7505	Sövde, Sjöbo kommun	SE
+Nygård	o	55.5472	14.2510	Östra Tommarp, Simrishamns kommun	SE
+Nygård	o	55.5488	13.6489	Blentarp, Sjöbo kommun	SE
+Nygård	o	55.5516	13.2285	Bara, Svedala kommun	SE
+Nygård	o	55.5623	13.8785	Ramsåsa, Tomelilla kommun	SE
+Nygård	o	55.5697	13.1578	Skabersjö, Svedala kommun	SE
+Nygård	o	55.5773	13.3486	Lyngby, Lunds kommun	SE
+Nygård	o	55.5815	13.5360	Everlöv, Sjöbo kommun	SE
+Nygård	o	55.5850	13.6115	Blentarp, Sjöbo kommun	SE
+Nygård	o	55.6083	14.2381	Östra Vemmerlöv, Simrishamns kommun	SE
+Nygård	o	55.6361	13.2965	Esarp, Staffanstorps kommun	SE
+Nygård	o	55.6431	14.2459	Rörum, Simrishamns kommun	SE
+Nygård	o	55.6514	13.1850	Brågarp, Staffanstorps kommun	SE
+Nygård	o	55.6564	13.4182	Hällestad, Lunds kommun	SE
+Nygård	o	55.6797	13.5237	Vomb, Lunds kommun	SE
+Nygård	o	55.6835	13.3050	Dalby, Lunds kommun	SE
+Nygård	o	55.7091	13.2515	Lund, Lunds kommun	SE
+Nygård	o	55.7265	13.4240	Revinge, Lunds kommun	SE
+Nygård	o	55.7432	13.7784	Fränninge, Sjöbo kommun	SE
+Nygård	o	55.7686	13.6033	Västerstad, Hörby kommun	SE
+Nygård	o	55.7724	13.0422	Hög, Kävlinge kommun	SE
+Nygård	o	55.8008	13.7783	Östra Sallerup, Hörby kommun	SE
+Nygård	o	55.8200	13.1996	Lilla Harrie, Kävlinge kommun	SE
+Nygård	o	55.8708	14.1518	Vittskövle, Kristianstads kommun	SE
+Nygård	o	55.8800	13.0875	Källs Nöbbelöv, Svalövs kommun	SE
+Nygård	o	55.8917	13.3050	Bosarp, Eslövs kommun	SE
+Nygård	o	55.8933	12.9104	Asmundtorp, Landskrona kommun	SE
+Nygård	o	55.9249	12.8423	Härslöv, Landskrona kommun	SE
+Nygård	o	55.9494	13.4421	Munkarp, Höörs kommun	SE
+Nygård	o	55.9537	12.7720	Glumslöv, Landskrona kommun	SE
+Nygård	o	55.9537	14.0462	Vä, Kristianstads kommun	SE
+Nygård	o	55.9573	13.3386	Billinge, Eslövs kommun	SE
+Nygård	o	55.9581	13.1615	Kågeröd, Svalövs kommun	SE
+Nygård	o	55.9602	13.2704	Ask, Svalövs kommun	SE
+Nygård	o	55.9870	13.9834	Träne, Kristianstads kommun	SE
+Nygård	o	55.9870	14.3741	Trolle-Ljungby, Kristianstads kommun	SE
+Nygård	o	55.9990	13.7027	Häglinge, Hässleholms kommun	SE
+Nygård	o	56.0131	13.6513	Tjörnarp, Höörs kommun	SE
+Nygård	o	56.0265	12.8501	Frillestad, Helsingborg kommun	SE
+Nygård	o	56.0331	14.4366	Gualöv, Bromölla kommun	SE
+Nygård	o	56.0342	14.0600	Skepparslöv, Kristianstads kommun	SE
+Nygård	o	56.0368	12.8789	Hässlunda, Helsingborg kommun	SE
+Nygård	o	56.0583	13.1468	Stenestad, Svalövs kommun	SE
+Nygård	o	56.0585	14.3406	Kiaby, Kristianstads kommun	SE
+Nygård	o	56.0651	14.0557	Färlöv, Kristianstads kommun	SE
+Nygård	o	56.0705	13.8439	Nävlinge, Hässleholms kommun	SE
+Nygård	o	56.0734	13.6784	Brönnestad, Hässleholms kommun	SE
+Nygård	o	56.0753	14.2597	Österslöv, Kristianstads kommun	SE
+Nygård	o	56.0945	14.0271	Norra Strö, Kristianstads kommun	SE
+Nygård	o	56.0992	12.7015	Allerum, Helsingborg kommun	SE
+Nygård	o	56.1383	13.8034	Ignaberga, Hässleholms kommun	SE
+Nygård	o	56.1393	12.7428	Kattarp, Helsingborg kommun	SE
+Nygård	o	56.1397	12.8899	Björnekulla, Åstorps kommun	SE
+Nygård	o	56.1401	12.6130	Allerum, Helsingborg kommun	SE
+Nygård	o	56.1450	14.2946	Oppmanna, Kristianstads kommun	SE
+Nygård	o	56.1509	14.1664	Knislinge, Östra Göinge kommun	SE
+Nygård	o	56.1566	14.1946	Knislinge, Östra Göinge kommun	SE
+Nygård	o	56.1638	15.8987	Torhamn, Karlskrona kommun	SE
+Nygård	o	56.1691	12.9086	Ausås, Ängelholms kommun	SE
+Nygård	o	56.1790	14.1168	Knislinge, Östra Göinge kommun	SE
+Nygård	o	56.1831	14.0716	Knislinge, Östra Göinge kommun	SE
+Nygård	o	56.1859	13.9229	Norra Sandby, Hässleholms kommun	SE
+Nygård	o	56.1960	12.6118	Väsby, Höganäs kommun	SE
+Nygård	o	56.1964	14.8809	Asarum, Karlshamns kommun	SE
+Nygård	o	56.2032	14.7374	Mörrum, Karlshamns kommun	SE
+Nygård	o	56.2094	14.6055	Jämshög, Olofströms kommun	SE
+Nygård	o	56.2125	13.8374	Stoby, Hässleholms kommun	SE
+Nygård	o	56.2385	15.0148	Åryd, Karlshamns kommun	SE
+Nygård	o	56.2386	13.6291	Hörja, Hässleholms kommun	SE
+Nygård	o	56.2515	12.9677	Munka Ljungby, Ängelholms kommun	SE
+Nygård	o	56.2756	13.5213	Röke, Hässleholms kommun	SE
+Nygård	o	56.2881	12.8828	Tåstarp, Ängelholms kommun	SE
+Nygård	o	56.2989	13.6903	Norra Åkarp, Hässleholms kommun	SE
+Nygård	o	56.3114	13.9221	Hästveda, Hässleholms kommun	SE
+Nygård	o	56.3457	12.8090	Förslöv, Båstads kommun	SE
+Nygård	o	56.3492	16.5328	Segerstad, Mörbylånga kommun	SE
+Nygård	o	56.3654	13.7937	Verum, Hässleholms kommun	SE
+Nygård	o	56.3884	14.0461	Osby kommun	SE
+Nygård	o	56.3977	13.8323	Visseltofta, Osby kommun	SE
+Nygård	o	56.4218	13.8359	Visseltofta, Osby kommun	SE
+Nygård	o	56.4330	14.5698	Kyrkhult, Olofströms kommun	SE
+Nygård	o	56.4723	13.0653	Ränneslöv, Laholms kommun	SE
+Nygård	o	56.4949	13.1306	Ysby, Laholms kommun	SE
+Nygård	o	56.5153	15.0677	Södra Sandsjö, Tingsryds kommun	SE
+Nygård	o	56.5209	12.9979	Laholm, Laholms kommun	SE
+Nygård	o	56.5294	14.0445	Hallaryd, Älmhults kommun	SE
+Nygård	o	56.5600	14.2089	Stenbrohult, Älmhults kommun	SE
+Nygård	o	56.5774	13.0321	Veinge, Laholms kommun	SE
+Nygård	o	56.5839	12.9970	Eldsberga, Halmstads kommun	SE
+Nygård	o	56.5862	14.4171	Virestad, Älmhults kommun	SE
+Nygård	o	56.6175	12.9643	Trönninge, Halmstads kommun	SE
+Nygård	o	56.6215	16.1175	Ljungby, Kalmar kommun	SE
+Nygård	o	56.6221	15.8523	Oskar, Nybro kommun	SE
+Nygård	o	56.6717	12.7734	Söndrum, Halmstads kommun	SE
+Nygård	o	56.6838	12.9947	Snöstorp, Halmstads kommun	SE
+Nygård	o	56.7044	14.8215	Jät, Växjö kommun	SE
+Nygård	o	56.7066	16.3294	Kläckeberga, Kalmar kommun	SE
+Nygård	o	56.7368	13.4508	Vrå, Ljungby kommun	SE
+Nygård	o	56.7500	12.8967	Holm, Halmstads kommun	SE
+Nygård	o	56.7516	14.5787	Skatelöv, Alvesta kommun	SE
+Nygård	o	56.7521	12.9935	Enslöv, Halmstads kommun	SE
+Nygård	o	56.7570	13.6841	Annerstad, Ljungby kommun	SE
+Nygård	o	56.7576	12.7767	Harplinge, Halmstads kommun	SE
+Nygård	o	56.7702	14.3674	Vislanda, Alvesta kommun	SE
+Nygård	o	56.7786	12.7548	Rävinge, Halmstads kommun	SE
+Nygård	o	56.7790	14.0115	Södra Ljunga, Ljungby kommun	SE
+Nygård	o	56.7996	14.9841	Tegnaby, Växjö kommun	SE
+Nygård	o	56.8009	12.6728	Steninge, Halmstads kommun	SE
+Nygård	o	56.8014	13.5028	Odensjö, Ljungby kommun	SE
+Nygård	o	56.8040	12.8353	Kvibille, Halmstads kommun	SE
+Nygård	o	56.8052	13.4122	Lidhult, Ljungby kommun	SE
+Nygård	o	56.8140	13.7086	Angelstad, Ljungby kommun	SE
+Nygård	o	56.8260	14.0258	Tutaryd, Ljungby kommun	SE
+Nygård	o	56.8275	13.7476	Angelstad, Ljungby kommun	SE
+Nygård	o	56.8292	14.7702	Dänningelanda, Växjö kommun	SE
+Nygård	o	56.8321	14.9456	Hemmesjö, Växjö kommun	SE
+Nygård	o	56.8518	12.7558	Getinge, Halmstads kommun	SE
+Nygård	o	56.8571	16.4061	Ryssby, Kalmar kommun	SE
+Nygård	o	56.8613	14.1731	Ryssby, Ljungby kommun	SE
+Nygård	o	56.8637	12.6514	Eftra, Falkenbergs kommun	SE
+Nygård	o	56.8652	13.6032	Odensjö, Ljungby kommun	SE
+Nygård	o	56.8679	16.3518	Ryssby, Kalmar kommun	SE
+Nygård	o	56.9019	15.6090	Hälleberga, Nybro kommun	SE
+Nygård	o	56.9027	12.6444	Årstad, Falkenbergs kommun	SE
+Nygård	o	56.9061	13.6961	Bolmsö, Ljungby kommun	SE
+Nygård	o	56.9130	16.8465	Löt, Borgholms kommun	SE
+Nygård	o	56.9320	12.4713	Stafsinge, Falkenbergs kommun	SE
+Nygård	o	56.9322	13.5943	Södra Unnaryd, Hylte kommun	SE
+Nygård	o	56.9411	13.9455	Berga, Ljungby kommun	SE
+Nygård	o	56.9597	12.4165	Morup, Falkenbergs kommun	SE
+Nygård	o	56.9607	13.9692	Vittaryd, Ljungby kommun	SE
+Nygård	o	56.9620	12.6453	Vessige, Falkenbergs kommun	SE
+Nygård	o	56.9641	12.4583	Morup, Falkenbergs kommun	SE
+Nygård	o	56.9645	14.8350	Gårdsby, Växjö kommun	SE
+Nygård	o	56.9678	13.8220	Tannåker, Ljungby kommun	SE
+Nygård	o	56.9753	14.2859	Rydaholm, Värnamo kommun	SE
+Nygård	o	56.9886	13.9329	Vittaryd, Ljungby kommun	SE
+Nygård	o	57.0212	13.8580	Dannäs, Värnamo kommun	SE
+Nygård	o	57.0607	13.5407	Jälluntofta, Hylte kommun	SE
+Nygård	o	57.0755	12.2811	Träslöv, Varbergs kommun	SE
+Nygård	o	57.0844	12.4008	Spannarp, Varbergs kommun	SE
+Nygård	o	57.0865	16.5151	Mönsterås kommun	SE
+Nygård	o	57.0897	13.9589	Hånger, Värnamo kommun	SE
+Nygård	o	57.0926	13.0104	Krogsered, Falkenbergs kommun	SE
+Nygård	o	57.0937	13.6880	Ås, Gislaveds kommun	SE
+Nygård	o	57.1001	13.1554	Gryteryd, Gislaveds kommun	SE
+Nygård	o	57.1011	12.4100	Grimeton, Varbergs kommun	SE
+Nygård	o	57.1022	12.7875	Gällared, Falkenbergs kommun	SE
+Nygård	o	57.1056	13.3699	Långaryd, Hylte kommun	SE
+Nygård	o	57.1130	13.7466	Torskinge, Värnamo kommun	SE
+Nygård	o	57.1140	14.3749	Slätthög, Alvesta kommun	SE
+Nygård	o	57.1225	15.2434	Nottebäck, Uppvidinge kommun	SE
+Nygård	o	57.1370	12.5197	Rolfstorp, Varbergs kommun	SE
+Nygård	o	57.1493	13.6275	Reftele, Gislaveds kommun	SE
+Nygård	o	57.1503	15.6781	Fagerhult, Högsby kommun	SE
+Nygård	o	57.1528	12.2521	Lindberg, Varbergs kommun	SE
+Nygård	o	57.1633	12.7143	Ullared, Falkenbergs kommun	SE
+Nygård	o	57.1633	13.4437	Villstad, Gislaveds kommun	SE
+Nygård	o	57.1683	12.3037	Lindberg, Varbergs kommun	SE
+Nygård	o	57.1685	14.1293	Värnamo kommun	SE
+Nygård	o	57.1866	12.2555	Torpa, Varbergs kommun	SE
+Nygård	o	57.2037	12.3889	Stamnared, Varbergs kommun	SE
+Nygård	o	57.2106	14.9543	Ramkvilla, Vetlanda kommun	SE
+Nygård	o	57.2140	16.0738	Högsby kommun	SE
+Nygård	o	57.2259	12.9682	Mårdaklev, Svenljunga kommun	SE
+Nygård	o	57.2314	13.5065	Reftele, Gislaveds kommun	SE
+Nygård	o	57.2348	12.1834	Värö, Varbergs kommun	SE
+Nygård	o	57.2352	13.9554	Värnamo kommun	SE
+Nygård	o	57.2800	12.3966	Veddige, Varbergs kommun	SE
+Nygård	o	57.2840	12.6431	Gunnarsjö, Varbergs kommun	SE
+Nygård	o	57.2909	14.7252	Hultsjö, Sävsjö kommun	SE
+Nygård	o	57.2950	14.5621	Hjälmseryd, Sävsjö kommun	SE
+Nygård	o	57.2967	12.8825	Mjöbäck, Svenljunga kommun	SE
+Nygård	o	57.2977	13.8620	Kulltorp, Gnosjö kommun	SE
+Nygård	o	57.3053	13.9189	Kävsjö, Gnosjö kommun	SE
+Nygård	o	57.3161	14.7761	Skepperstad, Sävsjö kommun	SE
+Nygård	o	57.3198	16.3391	Döderhult, Oskarshamns kommun	SE
+Nygård	o	57.3241	15.3261	Nye, Vetlanda kommun	SE
+Nygård	o	57.3373	14.1790	Hagshult, Vaggeryds kommun	SE
+Nygård	o	57.3415	15.0776	Korsberga, Vetlanda kommun	SE
+Nygård	o	57.3602	15.4046	Skirö, Vetlanda kommun	SE
+Nygård	o	57.3760	12.1371	Ölmevalla, Kungsbacka kommun	SE
+Nygård	o	57.4088	13.8019	Åsenhöga, Gnosjö kommun	SE
+Nygård	o	57.4154	11.9700	Onsala, Kungsbacka kommun	SE
+Nygård	o	57.4223	16.4838	Misterhult, Oskarshamns kommun	SE
+Nygård	o	57.4271	15.3672	Ökna, Vetlanda kommun	SE
+Nygård	o	57.4363	12.1143	Hanhals, Kungsbacka kommun	SE
+Nygård	o	57.4710	12.1560	Fjärås, Kungsbacka kommun	SE
+Nygård	o	57.4966	15.9224	Vena, Hultsfreds kommun	SE
+Nygård	o	57.5132	12.0664	Tölö, Kungsbacka kommun	SE
+Nygård	o	57.5200	16.0397	Vena, Hultsfreds kommun	SE
+Nygård	o	57.5500	13.4667	Tranemo kommun	SE
+Nygård	o	57.5545	15.7631	Lönneberga, Hultsfreds kommun	SE
+Nygård	o	57.6192	15.3614	Ingatorp, Eksjö kommun	SE
+Nygård	o	57.6358	16.0492	Frödinge, Vimmerby kommun	SE
+Nygård	o	57.6784	16.2792	Hjorted, Västerviks kommun	SE
+Nygård	o	57.7331	13.3533	Tvärred, Ulricehamns kommun	SE
+Nygård	o	57.7436	12.2546	Lerum, Lerums kommun	SE
+Nygård	o	57.7622	14.3834	Lekeryd, Jönköpings kommun	SE
+Nygård	o	57.7843	14.8581	Flisby, Nässjö kommun	SE
+Nygård	o	57.7982	14.1043	Järstorp, Jönköpings kommun	SE
+Nygård	o	57.8238	15.0943	Västra Ryd, Ydre kommun	SE
+Nygård	o	57.8911	14.0325	Habo kommun	SE
+Nygård	o	57.9226	16.4161	Lofta, Västerviks kommun	SE
+Nygård	o	57.9321	12.5801	Bälinge, Alingsås kommun	SE
+Nygård	o	57.9664	15.7364	Västra Eneby, Kinda kommun	SE
+Nygård	o	57.9688	16.2799	Dalhem, Västerviks kommun	SE
+Nygård	o	58.0135	12.6907	Fullestad, Vårgårda kommun	SE
+Nygård	o	58.0138	12.1186	Västerlanda, Lilla Edets kommun	SE
+Nygård	o	58.0201	11.7399	Valla, Tjörns kommun	SE
+Nygård	o	58.0506	13.7803	Sandhem, Mullsjö kommun	SE
+Nygård	o	58.0762	12.5864	Långared, Alingsås kommun	SE
+Nygård	o	58.1206	15.6500	Tjärstad, Kinda kommun	SE
+Nygård	o	58.1266	15.6822	Tjärstad, Kinda kommun	SE
+Nygård	o	58.1295	13.7911	Hångsdala, Tidaholms kommun	SE
+Nygård	o	58.1849	16.7117	Gryt, Valdemarsviks kommun	SE
+Nygård	o	58.1938	15.1451	Åsbo, Boxholms kommun	SE
+Nygård	o	58.1965	12.6805	Bäreberg, Essunga kommun	SE
+Nygård	o	58.2102	15.9755	Åtvid, Åtvidabergs kommun	SE
+Nygård	o	58.2134	15.3320	Västra Harg, Mjölby kommun	SE
+Nygård	o	58.2287	12.4131	Väne-Åsaka, Trollhättan kommun	SE
+Nygård	o	58.2904	14.7040	Heda, Ödeshögs kommun	SE
+Nygård	o	58.2999	16.7625	Sankt Anna, Söderköpings kommun	SE
+Nygård	o	58.3029	15.3093	Östra Tollstad, Mjölby kommun	SE
+Nygård	o	58.3123	12.6089	Tengene, Grästorps kommun	SE
+Nygård	o	58.3356	12.3955	Västra Tunhem, Vänersborgs kommun	SE
+Nygård	o	58.3658	13.2349	Synnerby, Skara kommun	SE
+Nygård	o	58.3808	15.3838	Sjögestad, Linköpings kommun	SE
+Nygård	o	58.3887	16.2807	Ringarum, Valdemarsviks kommun	SE
+Nygård	o	58.4032	15.8988	Askeby, Linköpings kommun	SE
+Nygård	o	58.4217	11.3414	Askum, Sotenäs kommun	SE
+Nygård	o	58.4575	12.1834	Frändefors, Vänersborgs kommun	SE
+Nygård	o	58.4609	11.4043	Tossene, Sotenäs kommun	SE
+Nygård	o	58.4678	15.9872	Skärkind, Norrköpings kommun	SE
+Nygård	o	58.4817	15.8928	Gistad, Linköpings kommun	SE
+Nygård	o	58.4962	15.4648	Vreta kloster, Linköpings kommun	SE
+Nygård	o	58.5495	15.9526	Kimstad, Norrköpings kommun	SE
+Nygård	o	58.5634	11.5522	Svarteborg, Munkedals kommun	SE
+Nygård	o	58.5847	14.4735	Undenäs, Karlsborgs kommun	SE
+Nygård	o	58.5984	11.4522	Kville, Tanums kommun	SE
+Nygård	o	58.6021	14.0216	Hjälstad, Töreboda kommun	SE
+Nygård	o	58.6303	11.9193	Högsäter, Färgelanda kommun	SE
+Nygård	o	58.6380	11.7815	Krokstad, Munkedals kommun	SE
+Nygård	o	58.6380	12.4106	Erikstad, Melleruds kommun	SE
+Nygård	o	58.6532	14.1749	Fägre, Töreboda kommun	SE
+Nygård	o	58.6866	12.0027	Rännelanda, Färgelanda kommun	SE
+Nygård	o	58.7056	15.5923	Hällestad, Finspångs kommun	SE
+Nygård	o	58.7112	12.0894	Järbo, Färgelanda kommun	SE
+Nygård	o	58.7286	12.3964	Gunnarsnäs, Melleruds kommun	SE
+Nygård	o	58.7379	12.4555	Holm, Melleruds kommun	SE
+Nygård	o	58.7485	12.0350	Råggärd, Färgelanda kommun	SE
+Nygård	o	58.7659	12.4188	Holm, Melleruds kommun	SE
+Nygård	o	58.7674	14.1002	Fredsberg, Töreboda kommun	SE
+Nygård	o	58.7714	12.3609	Dalskog, Melleruds kommun	SE
+Nygård	o	58.8116	11.4153	Lur, Tanums kommun	SE
+Nygård	o	58.8127	12.5088	Skållerud, Melleruds kommun	SE
+Nygård	o	58.8247	11.9794	Rölanda, Dals-Ed kommun	SE
+Nygård	o	58.8518	12.4382	Ånimskog, Åmåls kommun	SE
+Nygård	o	58.8545	17.1845	Bogsta, Nyköpings kommun	SE
+Nygård	o	58.8637	12.1846	Ödskölt, Bengtsfors kommun	SE
+Nygård	o	58.8729	11.7089	Töftedal, Dals-Ed kommun	SE
+Nygård	o	58.8762	11.5033	Naverstad, Tanums kommun	SE
+Nygård	o	58.9535	12.6400	Tydje, Åmåls kommun	SE
+Nygård	o	58.9683	17.1531	Ludgo, Nyköpings kommun	SE
+Nygård	o	58.9700	16.6807	Blacksta, Flens kommun	SE
+Nygård	o	58.9755	17.6406	Mörkö, Södertälje kommun	SE
+Nygård	o	58.9937	11.4423	Skee, Strömstads kommun	SE
+Nygård	o	58.9954	17.6123	Hölö, Södertälje kommun	SE
+Nygård	o	59.0295	11.9907	Håbol, Dals-Ed kommun	SE
+Nygård	o	59.0455	12.6878	Åmål, Åmåls kommun	SE
+Nygård	o	59.0590	12.0458	Ärtemark, Bengtsfors kommun	SE
+Nygård	o	59.0719	11.3375	Lommeland, Strömstads kommun	SE
+Nygård	o	59.0751	16.1403	Floda, Katrineholms kommun	SE
+Nygård	o	59.0886	12.0994	Ärtemark, Bengtsfors kommun	SE
+Nygård	o	59.0990	16.4945	Mellösa, Flens kommun	SE
+Nygård	o	59.1738	14.3567	Nysund, Degerfors kommun	SE
+Nygård	o	59.1829	12.0407	Torrskog, Bengtsfors kommun	SE
+Nygård	o	59.1852	12.1994	Vårvik, Bengtsfors kommun	SE
+Nygård	o	59.1895	11.9060	Torrskog, Bengtsfors kommun	SE
+Nygård	o	59.1905	12.5851	Svanskog, Säffle kommun	SE
+Nygård	o	59.1946	16.2539	Näshulta, Eskilstuna kommun	SE
+Nygård	o	59.2008	15.0036	Täby, Örebro kommun	SE
+Nygård	o	59.2145	12.6918	Kila, Säffle kommun	SE
+Nygård	o	59.2151	17.2630	Taxinge, Nykvarns kommun	SE
+Nygård	o	59.2289	12.1249	Vårvik, Bengtsfors kommun	SE
+Nygård	o	59.2564	12.6536	Långserud, Säffle kommun	SE
+Nygård	o	59.2710	11.9622	Blomskog, Årjängs kommun	SE
+Nygård	o	59.2805	16.8319	Barva, Eskilstuna kommun	SE
+Nygård	o	59.2841	12.0394	Blomskog, Årjängs kommun	SE
+Nygård	o	59.2992	11.9005	Trankil, Årjängs kommun	SE
+Nygård	o	59.3043	12.2034	Sillerud, Årjängs kommun	SE
+Nygård	o	59.3190	12.9854	Borgvik, Grums kommun	SE
+Nygård	o	59.3415	11.9810	Blomskog, Årjängs kommun	SE
+Nygård	o	59.3718	12.7815	Gillberga, Säffle kommun	SE
+Nygård	o	59.4134	13.9287	Ölme, Kristinehamns kommun	SE
+Nygård	o	59.4696	14.9076	Viker, Nora kommun	SE
+Nygård	o	59.4706	13.6520	Alster, Karlstads kommun	SE
+Nygård	o	59.4857	17.3566	Torsvi, Enköpings kommun	SE
+Nygård	o	59.4924	15.6496	Fellingsbro, Lindesbergs kommun	SE
+Nygård	o	59.4968	17.6683	Bro, Upplands-Bro kommun	SE
+Nygård	o	59.4968	18.0448	Täby kommun	SE
+Nygård	o	59.5255	18.1583	Angarn, Vallentuna kommun	SE
+Nygård	o	59.5326	12.0668	Karlanda, Årjängs kommun	SE
+Nygård	o	59.5375	12.8583	Stavnäs, Arvika kommun	SE
+Nygård	o	59.5477	13.9711	Väse, Karlstads kommun	SE
+Nygård	o	59.5521	15.5792	Fellingsbro, Lindesbergs kommun	SE
+Nygård	o	59.5540	18.1008	Vallentuna kommun	SE
+Nygård	o	59.5600	15.1782	Lindesberg, Lindesbergs kommun	SE
+Nygård	o	59.5714	17.3221	Löt, Enköpings kommun	SE
+Nygård	o	59.5801	16.3912	Dingtuna, Västerås kommun	SE
+Nygård	o	59.5895	17.8559	Norrsunda, Sigtuna kommun	SE
+Nygård	o	59.6069	17.3207	Villberga, Enköpings kommun	SE
+Nygård	o	59.6127	12.8872	Brunskog, Arvika kommun	SE
+Nygård	o	59.6151	13.1222	Frykerud, Kils kommun	SE
+Nygård	o	59.6158	13.8290	Nyed, Karlstads kommun	SE
+Nygård	o	59.6225	15.7954	Kolsva, Köpings kommun	SE
+Nygård	o	59.6392	12.7052	Arvika kommun	SE
+Nygård	o	59.6546	12.1364	Järnskog, Eda kommun	SE
+Nygård	o	59.6648	12.8852	Brunskog, Arvika kommun	SE
+Nygård	o	59.6652	18.1746	Frösunda, Vallentuna kommun	SE
+Nygård	o	59.6684	13.1353	Västra Ämtervik, Sunne kommun	SE
+Nygård	o	59.6768	18.0682	Lunda, Sigtuna kommun	SE
+Nygård	o	59.6789	17.0822	Vårfrukyrka, Enköpings kommun	SE
+Nygård	o	59.6796	12.5423	Arvika kommun	SE
+Nygård	o	59.6927	17.5425	Skokloster, Håbo kommun	SE
+Nygård	o	59.7229	12.2782	Köla, Eda kommun	SE
+Nygård	o	59.7247	16.3691	Skultuna, Västerås kommun	SE
+Nygård	o	59.7252	13.9082	Brattfors, Filipstads kommun	SE
+Nygård	o	59.7255	12.1428	Köla, Eda kommun	SE
+Nygård	o	59.7274	13.1246	Västra Ämtervik, Sunne kommun	SE
+Nygård	o	59.7445	12.0599	Järnskog, Eda kommun	SE
+Nygård	o	59.7484	12.1969	Köla, Eda kommun	SE
+Nygård	o	59.7537	12.1617	Köla, Eda kommun	SE
+Nygård	o	59.7548	14.4720	Grythyttan, Hällefors kommun	SE
+Nygård	o	59.7623	12.4231	Ny, Arvika kommun	SE
+Nygård	o	59.7629	12.3274	Köla, Eda kommun	SE
+Nygård	o	59.7804	17.0841	Torstuna, Enköpings kommun	SE
+Nygård	o	59.7856	12.3337	Eda kommun	SE
+Nygård	o	59.7902	16.6644	Kumla, Sala kommun	SE
+Nygård	o	59.7929	16.9898	Simtuna, Enköpings kommun	SE
+Nygård	o	59.7944	12.2101	Köla, Eda kommun	SE
+Nygård	o	59.8053	17.1615	Österunda, Enköpings kommun	SE
+Nygård	o	59.8158	16.4740	Haraker, Västerås kommun	SE
+Nygård	o	59.8223	13.0279	Sunne kommun	SE
+Nygård	o	59.8360	12.3261	Eda kommun	SE
+Nygård	o	59.8388	13.0871	Sunne kommun	SE
+Nygård	o	59.8388	17.4208	Vänge, Uppsala kommun	SE
+Nygård	o	59.8393	15.0955	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nygård	o	59.8420	12.4246	Eda kommun	SE
+Nygård	o	59.8489	11.9813	Skillingmark, Eda kommun	SE
+Nygård	o	59.8575	16.3718	Fläckebo, Sala kommun	SE
+Nygård	o	59.8625	13.0526	Sunne kommun	SE
+Nygård	o	59.8630	17.5192	Börje, Uppsala kommun	SE
+Nygård	o	59.8633	17.2812	Åland, Uppsala kommun	SE
+Nygård	o	59.8635	11.9649	Skillingmark, Eda kommun	SE
+Nygård	o	59.8815	12.6189	Gunnarskog, Arvika kommun	SE
+Nygård	o	59.9117	17.7483	Vaksala, Uppsala kommun	SE
+Nygård	o	59.9169	16.4784	Kila, Sala kommun	SE
+Nygård	o	59.9237	12.5186	Gunnarskog, Arvika kommun	SE
+Nygård	o	59.9428	12.9196	Gräsmark, Sunne kommun	SE
+Nygård	o	59.9509	12.4270	Eda kommun	SE
+Nygård	o	59.9621	13.2520	Sunne kommun	SE
+Nygård	o	59.9798	13.6502	Norra Råda, Hagfors kommun	SE
+Nygård	o	60.0064	16.8045	Västerlövsta, Heby kommun	SE
+Nygård	o	60.1562	13.4935	Ekshärad, Hagfors kommun	SE
+Nygård	o	60.1786	12.9637	Fryksände, Torsby kommun	SE
+Nygård	o	60.2185	13.0229	Fryksände, Torsby kommun	SE
+Nygård	o	60.2305	13.8586	Gustav Adolf, Hagfors kommun	SE
+Nygård	o	60.2418	17.6829	Tegelsmora, Tierps kommun	SE
+Nygård	o	60.2801	12.8503	Östmark, Torsby kommun	SE
+Nygård	o	60.3141	13.0148	Vitsand, Torsby kommun	SE
+Nygård	o	60.3395	17.4179	Tierp, Tierps kommun	SE
+Nygård	o	60.5390	17.4260	Älvkarleby kommun	SE
+Nygård	o	60.8879	12.6367	Norra Finnskoga, Torsby kommun	SE
+Nygård	o	61.8366	15.9987	Ljusdal, Ljusdals kommun	SE
+Nygård	o	62.6367	17.6183	Stigsjö, Härnösands kommun	SE
+Nygård	o	62.8856	15.2702	Revsund, Bräcke kommun	SE
+Nygård	o	63.3027	13.8554	Mattmar, Åre kommun	SE
+Nygård	o	63.3156	13.6105	Mörsil, Åre kommun	SE
+Nygård	o	63.4299	14.8329	Häggenås, Östersunds kommun	SE
+Nygård	o	63.5038	19.6581	Nordmaling, Nordmalings kommun	SE
+Nygård	o	63.6477	18.5565	Björna, Örnsköldsviks kommun	SE
+Nygård	o	63.7117	19.0450	Nordmaling, Nordmalings kommun	SE
+Nygård	o	63.7757	17.8507	Anundsjö, Örnsköldsviks kommun	SE
+Nygård	o	63.9846	19.5600	Vännäs kommun	SE
+Nygård	o	64.2274	19.7057	Degerfors, Vindelns kommun	SE
+Nygård	o	64.5249	20.4462	Burträsk, Skellefteå kommun	SE
+Nygård	o	64.6350	16.4432	Vilhelmina kommun	SE
+Nygård	o	64.7260	20.1105	Skellefteå kommun	SE
+Nygård	o	64.9292	18.2708	Lycksele kommun	SE
+Nygård	o	64.9659	19.3320	Norsjö kommun	SE
+Nygård	o	65.0687	20.4073	Jörn, Skellefteå kommun	SE
+Nygård	o	65.2866	15.2968	Vilhelmina kommun	SE
+Nygård	o	65.2973	19.2539	Arvidsjaur, Arvidsjaurs kommun	SE
+Nygård	o	65.4850	20.5115	Piteå kommun	SE
+Nygård	o	65.6586	21.0434	Älvsby, Älvsbyns kommun	SE
+Nygård	o	65.6957	20.5515	Älvsby, Älvsbyns kommun	SE
+Nygård	o	65.7806	20.5921	Älvsby, Älvsbyns kommun	SE
+Nygård	o	65.9542	17.9679	Arjeplog, Arjeplogs kommun	SE
+Nygård	o	65.9650	15.9162	Sorsele kommun	SE
+Nygårda	o	55.8222	13.4129	Östra Strö, Eslövs kommun	SE
+Nygårdarna	o	60.4768	15.3793	Stora Tuna, Borlänge kommun	SE
+Nygårdarna	o	60.6782	17.2201	Gävle kommun	SE
+Nygårdarna	o	62.9299	15.1834	Revsund, Bräcke kommun	SE
+Nygårdarne	o	60.4337	15.8602	Stora Skedvi, Säters kommun	SE
+Nygården	o	56.2336	15.7053	Augerum, Karlskrona kommun	SE
+Nygården	o	56.6988	13.4642	Vrå, Ljungby kommun	SE
+Nygården	o	56.7145	14.1072	Agunnaryd, Ljungby kommun	SE
+Nygården	o	56.7351	13.9865	Södra Ljunga, Ljungby kommun	SE
+Nygården	o	56.8770	14.5487	Alvesta kommun	SE
+Nygården	o	56.9248	13.8604	Berga, Ljungby kommun	SE
+Nygården	o	57.0160	14.6152	Moheda, Alvesta kommun	SE
+Nygården	o	57.0999	13.6000	Kållerstad, Gislaveds kommun	SE
+Nygården	o	57.1440	15.0880	Sjösås, Växjö kommun	SE
+Nygården	o	57.1470	13.7255	Bredaryd, Värnamo kommun	SE
+Nygården	o	57.1627	13.5535	Reftele, Gislaveds kommun	SE
+Nygården	o	57.1791	13.2751	Burseryd, Gislaveds kommun	SE
+Nygården	o	57.2538	12.5353	Karl Gustav, Varbergs kommun	SE
+Nygården	o	57.2589	15.5481	Virserum, Hultsfreds kommun	SE
+Nygården	o	57.2914	13.0060	Östra Frölunda, Svenljunga kommun	SE
+Nygården	o	57.3177	15.0016	Myresjö, Vetlanda kommun	SE
+Nygården	o	57.3451	13.3819	Sjötofta, Tranemo kommun	SE
+Nygården	o	57.3650	15.1099	Bäckseda, Vetlanda kommun	SE
+Nygården	o	57.4080	14.9440	Myresjö, Vetlanda kommun	SE
+Nygården	o	57.4266	12.9781	Holsljunga, Svenljunga kommun	SE
+Nygården	o	57.4599	13.0980	Revesjö, Svenljunga kommun	SE
+Nygården	o	57.4717	15.1242	Vetlanda kommun	SE
+Nygården	o	57.4959	14.8258	Norra Sandsjö, Nässjö kommun	SE
+Nygården	o	57.5195	12.7236	Kinna, Marks kommun	SE
+Nygården	o	57.5249	12.8577	Skephult, Marks kommun	SE
+Nygården	o	57.5524	13.4990	Nittorp, Tranemo kommun	SE
+Nygården	o	57.5901	12.4276	Sätila, Marks kommun	SE
+Nygården	o	57.6110	13.2426	Länghem, Tranemo kommun	SE
+Nygården	o	57.6512	13.1945	Hillared, Svenljunga kommun	SE
+Nygården	o	57.6895	13.0361	Toarp, Borås kommun	SE
+Nygården	o	57.7109	13.5072	Gällstad, Ulricehamns kommun	SE
+Nygården	o	57.7221	12.7880	Sandhult, Borås kommun	SE
+Nygården	o	57.7467	13.1985	Äspered, Borås kommun	SE
+Nygården	o	57.8078	13.0398	Gingri, Borås kommun	SE
+Nygården	o	57.8413	13.4340	Timmele, Ulricehamns kommun	SE
+Nygården	o	57.8550	12.9167	Vänga, Borås kommun	SE
+Nygården	o	57.8657	13.5563	Knätte, Ulricehamns kommun	SE
+Nygården	o	57.8902	13.4168	Dalum, Ulricehamns kommun	SE
+Nygården	o	57.8995	13.0959	Borgstena, Borås kommun	SE
+Nygården	o	57.9213	13.3051	Murum, Ulricehamns kommun	SE
+Nygården	o	57.9450	12.5948	Bälinge, Alingsås kommun	SE
+Nygården	o	57.9537	13.5663	Kölaby, Ulricehamns kommun	SE
+Nygården	o	57.9654	14.9263	Säby, Tranås kommun	SE
+Nygården	o	58.0146	13.0469	Södra Björke, Herrljunga kommun	SE
+Nygården	o	58.0153	13.4461	Brismene, Falköpings kommun	SE
+Nygården	o	58.1083	13.6571	Slöta, Falköpings kommun	SE
+Nygården	o	58.1406	14.0542	Daretorp, Tidaholms kommun	SE
+Nygården	o	58.1731	12.9169	Eling, Vara kommun	SE
+Nygården	o	58.1858	14.1873	Södra Fågelås, Hjo kommun	SE
+Nygården	o	58.1929	13.0405	Södra Lundby, Vara kommun	SE
+Nygården	o	58.2010	13.0154	Södra Lundby, Vara kommun	SE
+Nygården	o	58.2236	12.6670	Främmestad, Essunga kommun	SE
+Nygården	o	58.2750	14.9459	Rinna, Boxholms kommun	SE
+Nygården	o	58.2789	13.6672	Brunnhem, Falköpings kommun	SE
+Nygården	o	58.2998	15.0096	Rinna, Boxholms kommun	SE
+Nygården	o	58.3042	15.4032	Gammalkil, Linköpings kommun	SE
+Nygården	o	58.3087	14.9261	Väderstad, Mjölby kommun	SE
+Nygården	o	58.3172	15.4830	Nykil, Linköpings kommun	SE
+Nygården	o	58.3227	13.0948	Jung, Vara kommun	SE
+Nygården	o	58.3242	15.2426	Sya, Mjölby kommun	SE
+Nygården	o	58.3318	14.2508	Hjo kommun	SE
+Nygården	o	58.3592	13.1366	Saleby, Lidköpings kommun	SE
+Nygården	o	58.3686	15.3228	Viby, Mjölby kommun	SE
+Nygården	o	58.3897	13.6684	Varnhem, Skara kommun	SE
+Nygården	o	58.3903	15.0760	Skänninge, Mjölby kommun	SE
+Nygården	o	58.4143	15.4046	Rappestad, Linköpings kommun	SE
+Nygården	o	58.4334	13.6067	Eggby, Skara kommun	SE
+Nygården	o	58.4473	13.0526	Kållands-Åsaka, Lidköpings kommun	SE
+Nygården	o	58.4481	13.6887	Öglunda, Skara kommun	SE
+Nygården	o	58.4671	13.0752	Kållands-Åsaka, Lidköpings kommun	SE
+Nygården	o	58.4930	15.3558	Klockrike, Motala kommun	SE
+Nygården	o	58.4935	14.0480	Locketorp, Skövde kommun	SE
+Nygården	o	58.4963	13.9573	Väring, Skövde kommun	SE
+Nygården	o	58.5029	13.7789	Berg, Skövde kommun	SE
+Nygården	o	58.5067	12.3530	Brålanda, Vänersborgs kommun	SE
+Nygården	o	58.5822	13.3664	Medelplana, Götene kommun	SE
+Nygården	o	58.5892	12.4841	Bolstad, Melleruds kommun	SE
+Nygården	o	58.5987	14.1214	Ekeskog, Töreboda kommun	SE
+Nygården	o	58.6039	13.5774	Bredsäter, Mariestads kommun	SE
+Nygården	o	58.6613	13.8087	Leksberg, Mariestads kommun	SE
+Nygården	o	58.6776	13.8046	Leksberg, Mariestads kommun	SE
+Nygården	o	58.6955	11.3693	Tanum, Tanums kommun	SE
+Nygården	o	58.7863	16.3204	Kila, Nyköpings kommun	SE
+Nygården	o	58.8787	14.7895	Askersund, Askersunds kommun	SE
+Nygården	o	58.9499	18.0148	Ösmo, Nynäshamns kommun	SE
+Nygården	o	59.0073	14.8830	Snavlunda, Askersunds kommun	SE
+Nygården	o	59.0861	15.1582	Kumla kommun	SE
+Nygården	o	59.4380	16.8115	Helgarö, Strängnäs kommun	SE
+Nygården	o	59.5147	14.8171	Nora kommun	SE
+Nygården	o	59.7010	13.6821	Älvsbacka, Karlstads kommun	SE
+Nygården	o	59.7464	12.5549	Gunnarskog, Arvika kommun	SE
+Nygården	o	59.8119	13.0649	Sunne kommun	SE
+Nygården	o	59.8830	18.9319	Roslags-Bro, Norrtälje kommun	SE
+Nygården	o	59.8856	16.5659	Kila, Sala kommun	SE
+Nygården	o	59.8964	13.1331	Sunne kommun	SE
+Nygården	o	59.9036	16.9610	Vittinge, Heby kommun	SE
+Nygården	o	59.9259	13.2557	Sunne kommun	SE
+Nygården	o	59.9595	17.9524	Rasbo, Uppsala kommun	SE
+Nygården	o	59.9699	12.8881	Gräsmark, Sunne kommun	SE
+Nygården	o	59.9703	16.9633	Västerlövsta, Heby kommun	SE
+Nygården	o	59.9871	12.3780	Eda kommun	SE
+Nygården	o	59.9985	18.0623	Tuna, Uppsala kommun	SE
+Nygården	o	60.0102	16.2955	Västerfärnebo, Sala kommun	SE
+Nygården	o	60.1788	18.0972	Skäfthammar, Östhammars kommun	SE
+Nygården	o	60.1892	16.0776	Grytnäs, Avesta kommun	SE
+Nygården	o	60.2012	18.3058	Harg, Östhammars kommun	SE
+Nygården	o	60.2468	16.6874	Österfärnebo, Sandvikens kommun	SE
+Nygården	o	60.3006	16.1746	Garpenberg, Hedemora kommun	SE
+Nygården	o	60.5336	17.6366	Västland, Tierps kommun	SE
+Nygården	o	60.5501	15.5085	Aspeboda, Falu kommun	SE
+Nygården	o	60.5530	15.7782	Vika, Falu kommun	SE
+Nygården	o	60.5799	16.4619	Ovansjö, Sandvikens kommun	SE
+Nygården	o	60.6648	15.5514	Stora Kopparberg, Falu kommun	SE
+Nygården	o	60.9090	12.5749	Norra Finnskoga, Torsby kommun	SE
+Nygården	o	61.0053	12.3893	Norra Finnskoga, Torsby kommun	SE
+Nygården	o	61.1671	16.8959	Skog, Söderhamns kommun	SE
+Nygården	o	61.2370	16.7928	Söderala, Söderhamns kommun	SE
+Nygården	o	61.2548	17.0251	Söderala, Söderhamns kommun	SE
+Nygården	o	61.2840	16.9615	Söderala, Söderhamns kommun	SE
+Nygården	o	61.2871	16.7628	Mo, Söderhamns kommun	SE
+Nygården	o	61.3076	16.8632	Mo, Söderhamns kommun	SE
+Nygården	o	61.3364	16.7523	Mo, Söderhamns kommun	SE
+Nygården	o	61.3449	16.6248	Rengsjö, Bollnäs kommun	SE
+Nygården	o	61.3577	16.5832	Rengsjö, Bollnäs kommun	SE
+Nygården	o	61.3602	16.6568	Rengsjö, Bollnäs kommun	SE
+Nygården	o	61.3650	16.9332	Norrala, Söderhamns kommun	SE
+Nygården	o	61.4697	16.4110	Arbrå, Bollnäs kommun	SE
+Nygården	o	61.4869	16.4087	Arbrå, Bollnäs kommun	SE
+Nygården	o	61.5577	16.4950	Arbrå, Bollnäs kommun	SE
+Nygården	o	61.6355	14.8677	Hamra, Ljusdals kommun	SE
+Nygården	o	61.7845	15.9083	Färila, Ljusdals kommun	SE
+Nygården	o	61.7851	15.7944	Färila, Ljusdals kommun	SE
+Nygården	o	61.7897	17.0456	Hälsingtuna, Hudiksvalls kommun	SE
+Nygården	o	61.7904	15.8286	Färila, Ljusdals kommun	SE
+Nygården	o	61.8019	15.8018	Färila, Ljusdals kommun	SE
+Nygården	o	61.8079	15.7348	Färila, Ljusdals kommun	SE
+Nygården	o	61.8089	15.8968	Färila, Ljusdals kommun	SE
+Nygården	o	61.8108	15.8589	Färila, Ljusdals kommun	SE
+Nygården	o	61.8315	16.7586	Norrbo, Hudiksvalls kommun	SE
+Nygården	o	61.8360	15.7278	Färila, Ljusdals kommun	SE
+Nygården	o	61.8360	16.5418	Delsbo, Hudiksvalls kommun	SE
+Nygården	o	61.8533	16.6594	Norrbo, Hudiksvalls kommun	SE
+Nygården	o	61.8752	15.7168	Färila, Ljusdals kommun	SE
+Nygården	o	61.9062	17.0010	Bergsjö, Nordanstigs kommun	SE
+Nygården	o	61.9378	17.2062	Harmånger, Nordanstigs kommun	SE
+Nygården	o	61.9469	17.0647	Bergsjö, Nordanstigs kommun	SE
+Nygården	o	61.9688	16.3556	Bjuråker, Hudiksvalls kommun	SE
+Nygården	o	61.9762	17.2360	Jättendal, Nordanstigs kommun	SE
+Nygården	o	61.9791	15.3106	Färila, Ljusdals kommun	SE
+Nygården	o	61.9851	17.2867	Jättendal, Nordanstigs kommun	SE
+Nygården	o	62.0172	17.0725	Bergsjö, Nordanstigs kommun	SE
+Nygården	o	62.0360	16.8126	Bergsjö, Nordanstigs kommun	SE
+Nygården	o	62.0413	15.2075	Ytterhogdal, Härjedalens kommun	SE
+Nygården	o	62.0675	16.7718	Hassela, Nordanstigs kommun	SE
+Nygården	o	62.1672	16.5439	Hassela, Nordanstigs kommun	SE
+Nygården	o	62.4048	16.5719	Stöde, Sundsvalls kommun	SE
+Nygården	o	62.6579	14.7496	Hackås, Bergs kommun	SE
+Nygården	o	62.7243	16.7897	Liden, Sundsvalls kommun	SE
+Nygården	o	62.7337	14.4573	Berg, Bergs kommun	SE
+Nygården	o	62.7646	14.5603	Berg, Bergs kommun	SE
+Nygården	o	62.8460	14.3850	Berg, Bergs kommun	SE
+Nygården	o	62.8977	14.3496	Myssjö, Bergs kommun	SE
+Nygården	o	62.9217	16.7000	Fors, Ragunda kommun	SE
+Nygården	o	62.9699	14.4854	Hackås, Bergs kommun	SE
+Nygården	o	63.0349	16.5696	Fors, Ragunda kommun	SE
+Nygården	o	63.0455	14.4531	Sunne, Östersunds kommun	SE
+Nygården	o	63.0517	17.6339	Dal, Kramfors kommun	SE
+Nygården	o	63.1398	14.5651	Frösö, Östersunds kommun	SE
+Nygården	o	63.1924	15.5238	Stugun, Ragunda kommun	SE
+Nygården	o	63.2340	14.4308	Rödön, Krokoms kommun	SE
+Nygården	o	63.2505	14.5441	Ås, Krokoms kommun	SE
+Nygården	o	63.3617	14.4771	Aspås, Krokoms kommun	SE
+Nygården	o	63.4905	13.9925	Offerdal, Krokoms kommun	SE
+Nygården	o	63.4923	13.8751	Offerdal, Krokoms kommun	SE
+Nygården	o	63.5239	14.2182	Offerdal, Krokoms kommun	SE
+Nygården	o	63.7243	15.5063	Hammerdal, Strömsunds kommun	SE
+Nygården	o	63.7991	17.6106	Anundsjö, Örnsköldsviks kommun	SE
+Nygården	o	63.8642	19.9224	Vännäs kommun	SE
+Nygården	o	63.9876	14.2114	Hotagen, Krokoms kommun	SE
+Nygården	o	64.1903	17.1551	Åsele kommun	SE
+Nygården	o	64.4037	17.2199	Åsele kommun	SE
+Nygården	o	64.5766	16.8946	Vilhelmina kommun	SE
+Nygården	o	65.5763	22.2763	Nederluleå, Luleå kommun	SE
+Nygården	o	65.5817	22.5975	Nederluleå, Luleå kommun	SE
+Nygården	o	65.5925	21.5261	Nederluleå, Luleå kommun	SE
+Nygården	o	65.6442	22.1416	Nederluleå, Luleå kommun	SE
+Nygården	o	65.6542	21.5019	Nederluleå, Luleå kommun	SE
+Nygården	o	65.6715	21.5876	Nederluleå, Luleå kommun	SE
+Nygården	o	65.7409	22.9103	Töre, Kalix kommun	SE
+Nygården	o	65.8458	22.6759	Töre, Kalix kommun	SE
+Nygården	o	65.8512	23.4979	Nederkalix, Kalix kommun	SE
+Nygården	o	65.8532	21.5882	Överluleå, Bodens kommun	SE
+Nygården	o	65.8546	21.4757	Överluleå, Bodens kommun	SE
+Nygården	o	65.8841	22.9984	Nederkalix, Kalix kommun	SE
+Nygården	o	65.9025	22.8018	Töre, Kalix kommun	SE
+Nygården	o	65.9176	22.1891	Råneå, Luleå kommun	SE
+Nygården	o	65.9219	23.4071	Nederkalix, Kalix kommun	SE
+Nygården	o	65.9785	22.7837	Töre, Kalix kommun	SE
+Nygården	o	65.9954	22.1338	Råneå, Luleå kommun	SE
+Nygården	o	65.9975	23.1219	Nederkalix, Kalix kommun	SE
+Nygården	o	66.0062	22.0030	Råneå, Luleå kommun	SE
+Nygården	o	66.0234	22.6070	Töre, Kalix kommun	SE
+Nygården	o	66.0548	22.1557	Råneå, Luleå kommun	SE
+Nygården	o	66.1049	21.7897	Råneå, Bodens kommun	SE
+Nygården	o	66.1072	21.9839	Råneå, Bodens kommun	SE
+Nygården	o	66.1155	22.8092	Töre, Kalix kommun	SE
+Nygården	o	66.1167	22.7161	Töre, Kalix kommun	SE
+Nygården	o	66.1412	22.1079	Råneå, Luleå kommun	SE
+Nygården	o	66.1490	21.6954	Råneå, Bodens kommun	SE
+Nygården	o	66.1532	22.4761	Töre, Kalix kommun	SE
+Nygården	o	66.2107	22.1388	Råneå, Luleå kommun	SE
+Nygården	o	66.3061	21.3697	Gällivare kommun	SE
+Nygårds	o	57.1701	18.3905	Eke, Gotland kommun	SE
+Nygårds	o	57.3198	18.5840	Garde, Gotland kommun	SE
+Nygårds	o	57.3595	18.5201	Etelhem, Gotland kommun	SE
+Nygårds	o	57.3982	18.5173	Buttle, Gotland kommun	SE
+Nygårds	o	57.4416	18.4684	Vänge, Gotland kommun	SE
+Nygårds	o	57.4430	18.7000	Kräklingbo, Gotland kommun	SE
+Nygårds	o	57.4786	18.3526	Atlingbo, Gotland kommun	SE
+Nygårds	o	57.5338	18.5080	Dalhem, Gotland kommun	SE
+Nygårds	o	57.5861	18.3659	Follingbo, Gotland kommun	SE
+Nygårds	o	57.5917	18.6613	Vallstena, Gotland kommun	SE
+Nygårds	o	57.5992	18.2301	Västerhejde, Gotland kommun	SE
+Nygårds	o	57.6538	18.5408	Fole, Gotland kommun	SE
+Nygårds	o	57.6922	18.6046	Hejnum, Gotland kommun	SE
+Nygårds	o	60.0798	16.6576	Möklinta, Sala kommun	SE
+Nygårds	o	60.2660	16.3993	By, Avesta kommun	SE
+Nygårds	o	60.2946	16.2861	Garpenberg, Hedemora kommun	SE
+Nygårds	o	60.3935	16.8593	Hedesunda, Gävle kommun	SE
+Nygårds	o	60.4015	15.8634	Stora Skedvi, Säters kommun	SE
+Nygårds	o	60.4407	17.1543	Hedesunda, Gävle kommun	SE
+Nygårds	o	60.4435	17.2245	Hedesunda, Gävle kommun	SE
+Nygårds	o	60.4497	16.7355	Årsunda, Sandvikens kommun	SE
+Nygårds	o	60.4535	16.1396	Husby, Hedemora kommun	SE
+Nygårds	o	60.4701	16.6889	Årsunda, Sandvikens kommun	SE
+Nygårds	o	60.4800	17.2120	Hedesunda, Gävle kommun	SE
+Nygårds	o	60.4921	16.7902	Årsunda, Sandvikens kommun	SE
+Nygårds	o	60.5176	17.2175	Valbo, Gävle kommun	SE
+Nygårds	o	60.5177	16.7626	Årsunda, Sandvikens kommun	SE
+Nygårds	o	60.5571	16.5969	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.5713	16.5001	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.5922	16.6138	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.5996	16.5200	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.6198	16.4277	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.6282	16.5802	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.6348	16.9703	Valbo, Gävle kommun	SE
+Nygårds	o	60.6732	16.3814	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.6749	16.6670	Ovansjö, Sandvikens kommun	SE
+Nygårds	o	60.6884	16.6466	Järbo, Sandvikens kommun	SE
+Nygårds	o	60.6949	16.2961	Svärdsjö, Falu kommun	SE
+Nygårds	o	60.7017	16.6240	Järbo, Sandvikens kommun	SE
+Nygårds	o	60.7303	16.5890	Järbo, Sandvikens kommun	SE
+Nygårds	o	60.7326	16.5352	Järbo, Sandvikens kommun	SE
+Nygårds	o	60.7586	16.7027	Järbo, Sandvikens kommun	SE
+Nygårds	o	61.1049	15.7586	Alfta, Ovanåkers kommun	SE
+Nygårds	o	61.1318	16.7329	Skog, Söderhamns kommun	SE
+Nygårds	o	61.2442	16.4191	Bollnäs kommun	SE
+Nygårds	o	61.3486	16.4709	Bollnäs kommun	SE
+Nygårds	o	61.3545	16.0516	Alfta, Ovanåkers kommun	SE
+Nygårds	o	61.3592	15.9362	Alfta, Ovanåkers kommun	SE
+Nygårds	o	61.3763	16.0499	Alfta, Ovanåkers kommun	SE
+Nygårds	o	61.3833	16.4038	Bollnäs kommun	SE
+Nygårds	o	61.3834	15.9255	Ovanåker, Ovanåkers kommun	SE
+Nygårds	o	61.3892	16.0726	Alfta, Ovanåkers kommun	SE
+Nygårds	o	61.3952	16.3794	Bollnäs kommun	SE
+Nygårds	o	61.4044	15.7774	Ovanåker, Ovanåkers kommun	SE
+Nygårds	o	61.4049	16.5593	Bollnäs kommun	SE
+Nygårds	o	61.4061	16.4220	Bollnäs kommun	SE
+Nygårds	o	61.6751	16.1062	Järvsö, Ljusdals kommun	SE
+Nygårds	o	61.7380	16.0613	Järvsö, Ljusdals kommun	SE
+Nygårds	o	61.7984	15.8682	Färila, Ljusdals kommun	SE
+Nygårds	o	65.3654	21.1605	Piteå kommun	SE
+Nygårds	o	65.6778	22.0867	Nederluleå, Luleå kommun	SE
+Nygårds brännmuren	o	60.6178	17.0282	Valbo, Gävle kommun	SE
+Nygårds hagar	o	59.2047	17.2699	Taxinge, Nykvarns kommun	SE
+Nygårds kvarn	o	57.7829	14.8553	Flisby, Nässjö kommun	SE
+Nygårdsbacke	o	59.0018	18.1134	Muskö, Haninge kommun	SE
+Nygårdsbacken	o	61.1333	15.2328	Ore, Rättviks kommun	SE
+Nygårdsbodarna	o	63.1659	15.4592	Stugun, Ragunda kommun	SE
+Nygårdsbodarna	o	63.5337	14.9274	Häggenås, Östersunds kommun	SE
+Nygårdsbodarna	o	63.5848	15.1396	Hammerdal, Strömsunds kommun	SE
+Nygårdsbodarna	o	63.7745	14.8939	Föllinge, Krokoms kommun	SE
+Nygårdsdalen	o	60.4756	15.3979	Stora Tuna, Borlänge kommun	SE
+Nygårdshagen	o	59.7591	14.4726	Hällefors kommun	SE
+Nygårdsheden	o	65.9458	22.1072	Råneå, Luleå kommun	SE
+Nygårdshus	o	55.5501	13.2214	Bara, Svedala kommun	SE
+Nygårdshus	o	55.8366	13.4206	Skarhult, Eslövs kommun	SE
+Nygårdshus	o	55.9541	13.1566	Kågeröd, Svalövs kommun	SE
+Nygårdskullen	o	59.1381	12.6673	Mo, Åmåls kommun	SE
+Nygårdslund	o	57.7825	14.8535	Flisby, Nässjö kommun	SE
+Nygårdsnäs	o	57.1878	14.9971	Ramkvilla, Vetlanda kommun	SE
+Nygårdsnäs	o	57.3106	14.7676	Skepperstad, Sävsjö kommun	SE
+Nygårdsplatån	o	58.9482	17.4673	Trosa-Vagnhärad, Trosa kommun	SE
+Nygårdssättern	o	60.0567	12.7384	Gräsmark, Sunne kommun	SE
+Nygårdstorp	o	56.5222	15.0645	Södra Sandsjö, Tingsryds kommun	SE
+Nygårdstorpet	o	56.3572	14.3029	Glimåkra, Östra Göinge kommun	SE
+Nygårdsvallen	o	62.5290	14.2468	Klövsjö, Bergs kommun	SE
+Nygårdsåker	o	58.5880	12.4878	Bolstad, Melleruds kommun	SE
+Nygölet	o	59.1741	16.6631	Dunker, Flens kommun	SE
+Stora Nygård	o	58.7438	12.0391	Råggärd, Färgelanda kommun	SE
+Stora Nygård	o	58.8264	11.9812	Rölanda, Dals-Ed kommun	SE
+Södra Nygården	o	59.4666	15.3042	Frövi, Lindesbergs kommun	SE
+Östra Nygården	o	63.3613	14.5160	Aspås, Krokoms kommun	SE
+Övre Nygård	o	57.9351	12.5885	Bälinge, Alingsås kommun	SE
+Nygard	o	60.2833	11.1500	Eidsvoll, Akershus fylke	NO
+Nygard	o	60.5333	7.8333	Hol, Buskerud	NO
+Nygard	o	60.7833	10.6833	Gjøvik, Innlandet fylke	NO
+Nygard	o	68.9167	15.5667	Andøy, Nordland fylke	NO
+Nygardene	o	70.6001	22.1155	Hasvik, Finnmark fylke	NO
+Nygrenda	o	58.3449	8.3946	Grimstad, Agder fylke	NO
+Nygruva	o	62.1167	9.9167	Folldal, Innlandet fylke	NO
+Nygård	o	55.9252	11.6397	Odsherred Kommune, Själland	DK
+Nygård	o	56.0462	12.5306	Helsingør Kommune, Huvudstadsregionen	DK
+Nygård	o	58.1820	7.4021	Lindesnes, Agder fylke	NO
+Nygård	o	59.3511	10.4649	Horten, Vestfold fylke	NO
+Nygård	o	59.9051	10.7987	Oslo	NO
+Nygård	o	59.9062	10.8004	Oslo	NO
+Nygård	o	60.3135	25.7159	Porvoo, Nyland	FI
+Nygård	o	60.3851	5.2718	Bergen, Vestland fylke	NO
+Nygård	o	60.3871	5.3294	Bergen, Vestland fylke	NO
+Nygård	o	63.0333	24.1333	Järviseutu, Södra Österbotten	FI
+Nygård	o	66.8464	13.7416	Meløy, Nordland fylke	NO
+Nygård	o	67.9194	15.0342	Steigen, Nordland fylke	NO
+Nygård	o	68.4568	17.7050	Narvik, Nordland fylke	NO
+Nygård	o	69.6908	18.7122	Tromsø, Troms fylke	NO
+Nygård	o	70.2654	23.3765	Alta, Finnmark fylke	NO
+Nygårdas	o	62.9529	21.5291	Vaasa, Österbotten	FI
+Nygårde	o	56.0857	9.8375	Skanderborg Kommune, Mittjylland	DK
+Nygårdsbacken	o	62.9333	21.6210	Vaasa, Österbotten	FI
+Nygårdsbacken	o	63.0217	21.8244	Vaasa, Österbotten	FI
+Nygårdsbacken	o	63.1534	22.2776	Vaasa, Österbotten	FI
+Nygatsviken	v	59.0923	16.5631	Mellösa, Flens kommun	SE
+Nygrensviken	v	66.0452	21.8204	Råneå, Bodens kommun	SE
+Nygrundsbukten	v	64.5462	21.4742	Bureå, Skellefteå kommun	SE
+Nygrundsviken	v	64.6752	21.3439	Skellefteå kommun	SE
+Nygärdsviken	v	59.5789	15.5967	Fellingsbro, Lindesbergs kommun	SE
+Nygårdsviken	v	56.9274	14.4273	Hjortsberga, Alvesta kommun	SE
+Nygårdsviken	v	57.3095	14.7778	Skepperstad, Sävsjö kommun	SE
+Nygårdsviken	v	57.3246	15.0039	Myresjö, Vetlanda kommun	SE
+Nygårdsviken	v	58.7746	12.4166	Skållerud, Melleruds kommun	SE
+Nygårdsviken	v	59.5003	18.0369	Täby kommun	SE
+Nygårdsviken	v	66.0314	21.8122	Råneå, Bodens kommun	SE
+Nygårdsviken	v	66.0593	21.8164	Råneå, Bodens kommun	SE
+Nygårdsviken	v	66.1115	22.8050	Töre, Kalix kommun	SE

@@ -1,0 +1,72 @@
+Rybinsk	T	58.0456	38.8381	Jaroslavl	RU	216724
+Rybnik	T	50.0971	18.5418	Śląsk	PL	142510
+Rybatskoye	T	59.8393	30.4987	Leningrad oblast	RU	55076
+Rybnoye	T	54.7253	39.5130	Rjazan	RU	19159
+Rybnaja Sloboda	T	55.4625	50.1444	Tatarstan	RU	7190	Rybnaya Sloboda
+Rybalskyi Ostriv	T	50.4789	30.5329	Kyiv City	UA	4800
+Rybie	T	52.1523	20.9366	Masoviens vojvodskap	PL	4100
+Rybarzowice	T	49.7296	19.1016	Śląsk	PL	3448
+Rybno	T	53.3835	19.9323	Warmia-Mazury	PL	2558
+Rybnoye	T	56.4135	37.6218	Moskva oblast	RU	1765
+Rybakivka	T	46.6233	31.3647	Mykolajiv oblast	UA	1640
+Rybitví	T	50.0602	15.7047	Pardubice Region	CZ	1529
+Rybach'e	T	44.7733	34.5961	Autonoma republiken Krim	UA	1414
+Rybí	T	49.6007	18.0759	Moravian-Silesian Region	CZ	1263
+Rybne	T	48.3528	25.2815	Ivano-Frankivsk oblast	UA	1219
+Rybachiy	T	55.1546	20.8515	Kaliningrad	RU	973
+Rybachyi	T	46.1363	33.3136	Kherson	UA	967
+Rybalche	T	46.4751	32.2366	Kherson	UA	967
+Rybotyn	T	51.5618	32.9074	Tjernihiv oblast	UA	950
+Rybno	T	52.6103	17.2879	Storpolens vojvodskap	PL	860
+Rybkhoz	T	55.7886	38.1342	Moskva oblast	RU	853
+Rybník	T	49.8886	16.4744	Pardubice Region	CZ	851
+Rybczewice	T	51.0288	22.8505	Lublins vojvodskap	PL	840
+Rybniště	T	50.8800	14.5150	Ústí nad Labem Region	CZ	716
+Rybnica	T	50.9176	15.6221	Nedre Schlesiens vojvodskap	PL	700
+Rybno	T	52.2428	20.1030	Masoviens vojvodskap	PL	607
+Rybalske	T	45.7766	29.8300	Odessa oblast	UA	604
+Rybno	T	52.5688	21.4078	Masoviens vojvodskap	PL	526
+Rybno	T	54.6838	18.0858	Pomorze	PL	510
+Rybergsforsen	a	60.1934	14.5744	Säfsnäs, Ludvika kommun	SE
+Rybonästjärnen	s	60.3041	15.6533	Säter, Säters kommun	SE
+Rybäcken	a	61.9431	12.9329	Idre, Älvdalens kommun	SE
+Rybäcken	a	62.0740	12.7762	Idre, Älvdalens kommun	SE
+Rybäcken	a	62.2797	13.9913	Vemdalen, Härjedalens kommun	SE
+Rybäcken	a	62.5335	12.7013	Tännäs, Härjedalens kommun	SE
+Rybäcken	a	62.6784	14.4340	Berg, Bergs kommun	SE
+Jezioro Rybnickie	s	50.1400	18.4966	Śląsk	PL
+Jezioro Rybojadło	s	52.4083	15.8360	Lillpolens vojvodskap	PL
+Rybalchanske Ozero	s	46.4333	32.2292	Kherson	UA
+Rybekken	a	61.1326	11.2947	Åmot, Innlandet fylke	NO
+Rybekken	a	62.5199	11.1149	Os, Innlandet fylke	NO
+Rybekken	a	62.6384	11.9007	Røros, Trøndelag fylke	NO
+Rybekken	a	62.8887	11.8670	Tydal, Trøndelag fylke	NO
+Rybekken	a	62.9488	11.2730	Holtålen, Trøndelag fylke	NO
+Rybi	a	49.2333	20.1167	Lillpolens vojvodskap	PL
+Rybnický potok	a	49.9167	13.4167		CZ
+Rybnik	a	49.1800	23.3003	Lviv oblast	UA
+Rybnytsia	a	48.4530	25.3670		UA
+Rybná	a	49.0833	18.6333	Žilina	SK
+Rybník Broumar	s	50.2702	16.1344	Hradec Králové Region	CZ
+Rybník Hamr	s	50.6997	14.8458	Liberec Region	CZ
+Rybník Hvězda	s	49.8478	16.5021	Pardubice Region	CZ
+Rybník Labská	s	50.0746	15.8681	Pardubice Region	CZ
+Rybník řeka	s	49.6833	15.8500		CZ
+Rybník Špinka	s	50.4570	16.1049	Okres Náchod, Hradec Králové Region	CZ
+Rybacken	o	58.4736	16.8297	Jonsberg, Norrköpings kommun	SE
+Rybacken	o	59.6257	18.1409	Frösunda, Vallentuna kommun	SE
+Rybacken	o	59.6357	18.0689	Markim, Vallentuna kommun	SE
+Ryberg	o	57.9004	13.6735	Kölingared, Ulricehamns kommun	SE
+Ryberg	o	57.9846	13.7001	Vistorp, Falköpings kommun	SE
+Ryberga	o	57.0213	13.7286	Bolmsö, Ljungby kommun	SE
+Rybergs	o	57.2545	12.1538	Värö, Varbergs kommun	SE
+Rybo	o	57.6419	13.4456	Gällstad, Ulricehamns kommun	SE
+Rybo	o	57.9410	14.3898	Ölmstad, Jönköpings kommun	SE
+Rybo	o	62.5781	13.9556	Vemdalen, Härjedalens kommun	SE
+Rybogård	o	55.9012	14.1513	Everöd, Kristianstads kommun	SE
+Rybonäs	o	60.3678	15.7474	Säter, Säters kommun	SE
+Ryborg	o	59.0734	17.1382	Björnlunda, Gnesta kommun	SE
+Ryby	o	59.5257	17.5913	Bro, Upplands-Bro kommun	SE
+Rybäckskojan	o	61.9264	12.9530	Idre, Älvdalens kommun	SE
+Ryberg	o	59.7697	10.8256	Nordre Follo, Akershus fylke	NO
+Rybjerg	o	56.7157	9.0443	Skive Kommune, Mittjylland	DK

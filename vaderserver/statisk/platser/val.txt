@@ -1,0 +1,159 @@
++
+Le Val	T	43.4393	6.0733	Provence-Alpes-Côte d'Azur	FR	3850
+Vál	T	47.3626	18.6793	Fejér	HU	2348
+Val	T	52.3384	143.0643	Sachalin	RU	826
+Río Val	a	41.8833	-1.7833	Provincia de Zaragoza, Aragonien	ES
+Stora Vål	o	61.3149	16.1348	Alfta, Ovanåkers kommun	SE
+Stora Vål	o	61.4245	16.0835	Alfta, Ovanåkers kommun	SE
+Val	o	58.7372	11.3180	Tanum, Tanums kommun	SE
+Vål	o	61.0500	11.3833	Åmot, Innlandet fylke	NO
+Vallentuna	T	59.5292	18.0714	Vallentuna kommun	SE	31937
+Valbo	T	60.6460	17.0053	Gävle kommun	SE	7147
+Vålberg	T	59.3907	13.1874	Karlstads kommun	SE	2848
+Valdemarsvik	T	58.2048	16.6094	Valdemarsviks kommun	SE	2685
+Valla	T	59.0202	16.3886	Katrineholms kommun	SE	1485
+Valje	T	56.0645	14.5390	Bromölla kommun	SE	1067
+Vallåkra	T	55.9621	12.8615	Helsingborg kommun	SE	800
+Valskog	T	59.4429	15.9429	Kungsörs kommun	SE	693
+Vallberga	T	56.4630	13.0277	Laholms kommun	SE	655
+Vallen	T	62.9298	18.2934	Kramfors kommun	SE
+Vallsta	T	61.5168	16.3615	Bollnäs kommun	SE
+Vallvik	T	61.1830	17.1867	Söderhamns kommun	SE
+Väländan	T	59.1124	17.9979	Haninge kommun	SE
+Valencia	T	10.1615	-68.0004	Carabobo	VE	1619470
+Valencia	T	39.4739	-0.3797		ES	824340
+Valenzuela	T	14.7000	120.9667	National Capital Region	PH	725173
+Valledupar	T	10.4654	-73.2531	Cesar	CO	490075
+Valladolid	T	41.6554	-4.7235	Kastilien-Leon	ES	300618
+Valparaíso	T	-33.0360	-71.6296	Valparaiso	CL	282448
+Valera	T	9.3178	-70.6036	Trujillo	VE	244708
+Valencia	T	7.9064	125.0942	Norra Mindanao	PH	223620
+Valparaíso de Goiás	T	-16.0658	-47.9786	Goiás	BR	218416
+Valle de La Pascua	T	9.2155	-66.0073	Guárico	VE	153136
+Valencia	T	34.4436	-118.6095	Kalifornien	US	148456
+Valsād	T	20.6101	72.9343	Gujarat	IN	139764
+Valdivia	T	-39.8142	-73.2459	Región de Los Ríos	CL	133419
+Valinhos	T	-22.9706	-46.9958	São Paulo	BR	132258
+Vallejo	T	38.1041	-122.2566	Kalifornien	US	121692
+Valença	T	-13.3703	-39.0731	Bahia	BR	97873
+Valparai	T	10.3269	76.9512	Tamil Nadu	IN	90353
+Val Dor	T	5.2520	100.4905	Pinang	MY	88600
+Valvettithurai	T	9.8167	80.1667	Nordprovinsen	LK	78205	Valvedditturai
+Valença	T	-22.2456	-43.7003	Rio de Janeiro	BR	76869
+Valdemoro	T	40.1908	-3.6789	regionen Madrid	ES	74745
+Valdefuentes	T	40.4937	-3.6359	regionen Madrid	ES	69176
+Valle de Santiago	T	20.3915	-101.1910	Guanajuato	MX	68058
+Valverde	T	40.5002	-3.6788	regionen Madrid	ES	64757
+Valence	T	44.9256	4.9096	Auvergne-Rhône-Alpes	FR	63864
+Valjevo	T	44.2751	19.8982	Central Serbia	RS	61035
+Valley Glen	T	34.1857	-118.4203	Kalifornien	US	60000
+Valdosta	T	30.8333	-83.2803	Georgia	US	55724
+Vallecas	T	40.3833	-3.6167	regionen Madrid	ES	53208
+Valladolid	T	20.6881	-88.1994	Yucatán	MX	48973
+Valle Hermoso	T	25.6732	-97.8127	Tamaulipas	MX	48918
+Valasaravakkam	T	13.0439	80.1725	Tamil Nadu	IN	47378
+Valby	T	55.6661	12.5139	Huvudstadsregionen	DK	46161
+Vallenar	T	-28.5762	-70.7594	Atacama	CL	44895
+Valenciennes	T	50.3591	3.5251	Hauts-de-France	FR	44821
+Villa Alsina	T	-34.6714	-58.4090	Buenos Aires	AR	41155	Valentín Alsina
+Val-des-Arbres	T	45.5984	-73.6754	Quebec	CA	40974
+Vallette	T	45.1053	7.6411	Piedmont	IT	39618
+Valley Stream	T	40.6643	-73.7085	New York	US	37962
+Valuyki	T	50.1966	38.1167	Belgorod	RU	35887
+Valrico	T	27.9379	-82.2364	Florida	US	35545
+Valparaiso	T	41.4731	-87.0611	Indiana	US	32626
+Vallabh Vidyanagar	T	22.5333	72.9000	Gujarat	IN	32581
+Valdepeñas	T	38.7621	-3.3848	Kastilien-La Mancha	ES	31147
+Valkenswaard	T	51.3508	5.4597	Noord-Brabant	NL	31071
+Valdezarza	T	40.4652	-3.7173	regionen Madrid	ES	30484
+Valente	T	-11.4122	-39.4619	Bahia	BR	28800
+Vallauris	T	43.5780	7.0545	Provence-Alpes-Côte d'Azur	FR	27286
+Valdeacederas	T	40.4670	-3.7042	regionen Madrid	ES	26573
+Valente Diaz	T	19.1635	-96.2165	Veracruz	MX	25700
+Valle de Bravo	T	19.1949	-100.1317	Mexiko	MX	25554
+Val-d'Or	T	48.0974	-77.7974	Quebec	CA	25541
+Valls	T	41.2861	1.2499	Katalonien	ES	25092
+Vale of Leven	T	55.9713	-4.5793	Skottland	GB	24640
+Valparaíso	T	-21.2278	-50.8683	São Paulo	BR	24241
+La Valette-du-Var	T	43.1376	5.9832	Provence-Alpes-Côte d'Azur	FR	23134
+Valinda	T	34.0453	-117.9437	Kalifornien	US	22822
+Valmiera	T	57.5411	25.4275		LV	22812
+Valley Station	T	38.1112	-85.8702	Kentucky	US	22756
+Valašské Meziříčí	T	49.4718	17.9711	Zlín	CZ	22568
+Valdagno	T	45.6450	11.2989	Veneto	IT	22555
+Valadares	T	41.0929	-8.6322	Porto	PT	22322
+Valongo	T	41.1888	-8.4986	Porto	PT	21328
+Valença do Piauí	T	-6.4075	-41.7456	Piauí	BR	20929
+Valkeakoski	T	61.2642	24.0312	Birkaland	FI	20859
+Vallehermoso	T	40.4429	-3.7112	regionen Madrid	ES	19853
+Valencia	T	-0.9531	-79.3551	Los Ríos	EC	18841
+Valabhīpur	T	21.8887	71.8794	Gujarat	IN	18663
+Valday	T	57.9773	33.2515	Novgorod	RU	18549
+Valdebernardo	T	40.4007	-3.6213	regionen Madrid	ES	17471
+Valley East	T	46.6450	-80.9973	Ontario	CA	17451
+Valenza	T	45.0124	8.6438	Piedmont	IT	17305
+Valvachatottam	T	8.2803	77.2561	Tamil Nadu	IN	16965
+Vallam	T	10.7199	79.0598	Tamil Nadu	IN	16758
+Valavanur	T	11.9209	79.5824	Tamil Nadu	IN	16745
+Vallensbæk	T	55.6220	12.3851	Huvudstadsregionen	DK	16515
+Valenzano	T	41.0438	16.8849	Apulien	IT	16101
+Vallcarca	T	41.4121	2.1439	Katalonien	ES	15571
+Valence	T	51.5606	0.1342	England	GB	15481
+Valle de Guanape	T	9.9100	-65.6740	Anzoátegui	VE	14983
+Valle Vista	T	33.7478	-116.8934	Kalifornien	US	14578
+Valbom	T	41.1292	-8.5620	Porto	PT	14443
+Valayam	T	11.7256	75.6492	Kerala	IN	14328
+Valenza	T	42.0242	-8.6347	Viana do Castelo	PT	14172
+Valentim Gentil	T	-20.4222	-50.0875	São Paulo	BR	14098
+Vallirana	T	41.3868	1.9321	Katalonien	ES	14066
+Val-de-Reuil	T	49.2739	1.2102	Normandie	FR	13824
+Valdés	T	36.7584	-4.2424	Andalusien	ES	13529
+Valmontone	T	41.7732	12.9186	Lazio	IT	13001
+Vallachira	T	10.4384	76.2271	Kerala	IN	12970
+Valfin-lès-Saint-Claude	T	46.4376	5.8551	Bourgogne-Franche-Comté	FR	12966
+Valparaíso	T	22.7709	-103.5704	Zacatecas	MX	12919
+Valverde del Camino	T	37.5751	-6.7543	Andalusien	ES	12780
+Valtierrilla	T	20.5323	-101.1286	Guanajuato	MX	12713
+Valbonne	T	43.6329	6.9991	Provence-Alpes-Côte d'Azur	FR	12633
+Valentigney	T	47.4639	6.8317	Bourgogne-Franche-Comté	FR	12608
+Vălenii de Munte	T	45.1833	26.0333	Prahova	RO	12044
+Valenton	T	48.7453	2.4647	Île-de-France	FR	11969
+Valga	T	57.7778	26.0473	Valga län	EE	11792
+Valangaiman	T	10.8901	79.3932	Tamil Nadu	IN	11754
+Valmadrera-Caserta	T	45.8463	9.3582	Lombardiet	IT	11609
+Valley Falls	T	41.9068	-71.3906	Rhode Island	US	11547
+Valdivia	T	7.2938	-75.3919	Antioquia	CO	11511
+Valdez	T	1.2492	-78.9831	Esmeraldas	EC	11441
+Vale do Anari	T	-9.8574	-62.1758	Rondônia	BR	11377
+Valdemorillo	T	40.5006	-4.0671	regionen Madrid	ES	11045
+Valavilcheleri	T	11.9525	75.4043	Kerala	IN	10848
+Vale da Amoreira	T	39.0697	-7.6985	Portalegre	PT	10828
+Valencia	T	8.2580	-76.1493	Córdoba	CO	10652
+Valky	T	49.8370	35.6139	Charkiv oblast	UA	10381
+Valea Călugărească	T	44.9667	26.1500	Prahova	RO	10378
+Vallgård	T	60.1945	24.9571	Nyland	FI	10375	Vallila
+Valea lui Mihai	T	47.5167	22.1500	Bihor	RO	10240
+Valréas	T	44.3849	4.9912	Provence-Alpes-Côte d'Azur	FR	10211
+Vallehermoso	T	10.3349	123.3259	Centrala Visayas	PH	10179
+Valaiyāmpattu	T	12.6927	78.6347	Tamil Nadu	IN	10076
+River Valley	T	1.2961	103.8361		SG	10070
+Valle del Guamuez	T	0.4525	-76.9192	Putumayo	CO	9969
+Valle Dorado Inn	T	20.5244	-103.3619	Jalisco	MX	9966
+Vale do Sol	T	-29.6082	-52.6818	Rio Grande do Sul	BR	9897
+La Valbarelle	T	43.2849	5.4539	Provence-Alpes-Côte d'Azur	FR	9758
+Vale Parish	T	49.4944	-2.5179		GG	9646
+Val-des-Monts	T	45.6501	-75.6660	Quebec	CA	9539
+River Vale	T	40.9954	-74.0121	New Jersey	US	9497
+Valley	T	32.8187	-85.1794	Alabama	US	9464
+Valencia West	T	32.1324	-111.1141	Arizona	US	9355
+Valley Center	T	33.2184	-117.0342	Kalifornien	US	9277
+Valadares	T	41.1474	-7.9812	Porto	PT	9255
+Vālavandānkottai	T	10.7607	78.8371	Tamil Nadu	IN	9202
+Valley Cottage	T	41.1181	-73.9554	New York	US	9107
+Vallendar	T	50.3959	7.6243	Rheinland-Pfalz	DE	8959
+Vallée des Colons	T	-22.2773	166.4580	South Province	NC	8866
+Valu lui Traian	T	44.1667	28.4667	Constanța	RO	8733
+Valeggio sul Mincio	T	45.3533	10.7363	Veneto	IT	8641
+Valsequillo de Gran Canaria	T	27.9856	-15.4972	Kanarieöarna	ES	8635
+Valpoy	T	15.5324	74.1367	Goa	IN	8532	Valpoi
+Vallegrande	T	-18.4889	-64.1083	Santa Cruz	BO	8422

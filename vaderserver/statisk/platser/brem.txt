@@ -1,0 +1,70 @@
+Bremen	T	53.0758	8.8072		DE	546501
+Bremerhaven	T	53.5536	8.5755	Bremen	DE	118610
+Bremerton	T	47.5673	-122.6326	Washington	US	39520
+Bremervörde	T	53.4851	9.1464	Niedersachsen	DE	19268
+Brembate di Sopra	T	45.7167	9.5794	Lombardiet	IT	7627
+Bremgarten	T	47.3511	8.3421	Aargau	CH	6543
+Brembate	T	45.6047	9.5548	Lombardiet	IT	6499
+Bremen	T	33.7212	-85.1455	Georgia	US	6355
+Bremen	T	41.4464	-86.1481	Indiana	US	4565
+Brembio	T	45.2123	9.5724	Lombardiet	IT	2367
+Brembilla	T	45.8215	9.5968	Lombardiet	IT	2228
+Bremen	T	39.7017	-82.4268	Ohio	US	1437
+Brêmes	T	50.8548	1.9769	Hauts-de-France	FR	1356
+Bremond	T	31.1652	-96.6769	Texas	US	920
+Bremm	T	50.1000	7.1167	Rheinland-Pfalz	DE	853
+Bremen	T	44.0015	-69.4287	Maine	US	813
+Breme	T	45.1276	8.6256	Lombardiet	IT	811
+Bremen	T	15.2200	-92.3494	Chiapas	MX	575
+Bremberg	T	50.3064	7.9201	Rheinland-Pfalz	DE	290
+Bremsnitz	T	50.7992	11.7715	Thuringia	DE	153
+Bremhill	T	51.4567	-2.0303	England	GB
+Bremsen	s	57.8048	15.2149	Sund, Ydre kommun	SE
+Bremstjärnen	s	64.6744	17.1863	Vilhelmina kommun	SE
+Bremsträsket	s	65.9713	22.2959	Råneå, Luleå kommun	SE
+Brembach	a	50.0676	6.7928	Rheinland-Pfalz	DE
+Bremena	a	55.4567	22.2967		LT
+Bremenbach	a	49.8995	11.8892	Bayern	DE
+Bremenweiher	s	47.6940	10.0384	Tübingen Region, Baden-Württemberg	DE
+Bremer	a	51.4477	4.9042	Noord-Brabant	NL
+Bremer Bach	a	52.0030	9.7720	Niedersachsen	DE
+Bremerbergtocht	a	52.4333	5.7312	Flevoland	NL
+Bremgebach	a	51.0833	7.8500	Nordrhein-Westfalen	DE
+Bremker Bach	a	51.1533	8.0558	Nordrhein-Westfalen	DE
+Bremmenholmsbekken	a	63.6453	9.9583	Indre Fosen, Trøndelag fylke	NO
+Bremmerelva	a	68.0698	15.4690	Hamarøy, Nordland fylke	NO
+Bremmes Ezers	s	57.7686	25.6675	Kārķu pagasts, Valka Municipality	LV
+Bremneselva	a	68.8493	16.1761	Kvæfjord, Troms fylke	NO
+Bremnesvatnet	s	68.8388	16.2220	Kvæfjord, Troms fylke	NO
+Bremsa	a	59.6667	10.2167	Drammen, Buskerud	NO
+Bremsenbach	a	52.1015	10.9079	Niedersachsen	DE
+Bremsetjern	s	59.7166	10.0493	Drammen, Buskerud	NO
+Bremstølvatnet	s	59.8688	5.8193	Kvinnherad, Vestland fylke	NO
+Bremvikvatnan	s	68.2900	16.1876	Narvik, Nordland fylke	NO
+Bremad	o	55.3738	13.2974	Södra Åby, Trelleborgs kommun	SE
+Bremad	o	55.5195	13.4217	Börringe, Svedala kommun	SE
+Bremad	o	58.1801	13.3851	Gökhem, Falköpings kommun	SE
+Bremenholm	o	59.7409	12.1814	Köla, Eda kommun	SE
+Bremnäs	o	57.8689	11.7301	Lycke, Kungälvs kommun	SE
+Bremon	o	58.7596	14.2827	Älgarås, Töreboda kommun	SE
+Bremora	o	59.1668	17.7920	Grödinge, Botkyrka kommun	SE
+Bremsagården	o	58.2749	13.0915	Fyrunga, Vara kommun	SE
+Bremsatorpet	o	56.1773	14.2130	Knislinge, Östra Göinge kommun	SE
+Bremsegården	o	57.7449	11.8042	Björlanda, Göteborgs kommun	SE
+Bremsegården	o	57.8715	11.5532	Lycke, Kungälvs kommun	SE
+Bremseviken	o	58.2009	12.0306	Hjärtum, Lilla Edets kommun	SE
+Bremshemmet	o	57.9040	15.3126	Norra Vi, Ydre kommun	SE
+Bremudden	o	66.0965	17.8055	Arjeplog, Arjeplogs kommun	SE
+Bremyra	o	58.8206	16.0163	Skedevi, Finspångs kommun	SE
+Bremås	o	58.1362	16.5107	Tryserum, Valdemarsviks kommun	SE
+Stora Bremsahemmet	o	58.2091	14.1220	Agnetorp, Tidaholms kommun	SE
+Bremsnes	o	63.0885	7.6643	Averøy, Møre og Romsdal	NO	415
+Brem	o	55.3436	9.0689	Vejen Kommune, Syddanmark	DK
+Brembu	o	64.6220	12.3269	Høylandet, Trøndelag fylke	NO
+Bremdal	o	56.5066	8.5846	Struer Kommune, Mittjylland	DK
+Bremnes	o	68.8384	15.3837	Sortland, Nordland fylke	NO
+Bremnes	o	68.8644	16.1953	Kvæfjord, Troms fylke	NO
+Bremneset	o	63.7403	8.6422	Frøya, Trøndelag fylke	NO
+Bremnäs kile	v	57.8743	11.7112	Lycke, Kungälvs kommun	SE
+Bremsaviken	v	57.1759	15.1465	Södra Solberga, Vetlanda kommun	SE
+Bremsedammen	v	57.9960	11.5352	Stenkyrka, Tjörns kommun	SE

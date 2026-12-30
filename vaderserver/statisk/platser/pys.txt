@@ -1,0 +1,58 @@
+Pyskowice	T	50.4000	18.6333	Śląsk	PL	19018
+Pyshma	T	56.9533	63.2523	Sverdlovsk	RU	10094
+Pyshchug	T	58.8875	45.7166	Kostroma	RU	3226
+Pysznica	T	50.5700	22.1291	Nedre Karpaternas vojvodskap	PL	2800
+Pyšely	T	49.8768	14.6771	Mellersta Böhmen	CZ	2301
+Pysarivka	T	48.0499	29.0455	Odessa oblast	UA	1677
+Pysarivka	T	49.4213	34.6060	Poltava oblast	UA	713
+Pyshnenky	T	50.0694	34.4783	Poltava oblast	UA	548
+Pysslabäcken	a	61.1805	16.6475	Hanebo, Bollnäs kommun	SE
+Pysslandstjärnen	s	59.8772	13.8841	Sunnemo, Hagfors kommun	SE
+Pyssykorva	a	67.6936	23.4914	Muonionalusta, Pajala kommun	SE
+Pyssykorva	s	67.6919	23.4593	Muonionalusta, Pajala kommun	SE
+Pysäjoki	a	67.6727	21.5114	Kiruna kommun	SE
+Pysäjänkänjärvi	s	67.6668	21.4894	Kiruna kommun	SE
+Pysäjänkänjärvi	s	67.6683	21.4484	Kiruna kommun	SE
+Pysäjärvi	s	67.6663	21.5196	Kiruna kommun	SE
+Pysäkurkkio	a	67.6873	21.5703	Kiruna kommun	SE
+Pysäkurkkio	s	67.6871	21.5725	Kiruna kommun	SE
+Pysäniva	a	67.6904	21.5533	Kiruna kommun	SE
+Pysäpuas	a	67.6943	21.5718	Kiruna kommun	SE
+Pysarske Ozero Oz.	s	46.4845	30.0952	Odessa oblast	UA
+Pyssyjoki	a	65.0794	28.8272	Kehys-Kainuu, Kajanaland	FI
+Pyssyjärvi	s	61.2673	25.1697	Lahti, Päijänne-Tavastland	FI
+Pyssyjärvi	s	62.1904	25.3909	Jyväskylä, Mellersta Finland	FI
+Pyssyjärvi	s	63.8675	23.7115	Kokkola, Mellersta Österbotten	FI
+Pyssyjärvi	s	65.0839	28.8040	Kehys-Kainuu, Kajanaland	FI
+Pyssylammit	s	63.2056	27.6343	Ylä-Savo, Landskapet Norra Savolax	FI
+Pyssylampi	s	61.4969	28.5956	Mikkeli, Södra Savolax	FI
+Pyssylampi	s	63.5096	29.3071	Pielisen Karjala, Norra Karelen	FI
+Pyssylampi	s	63.8729	29.4893	Kehys-Kainuu, Kajanaland	FI
+Pyssylampi	s	64.1308	29.4203	Kehys-Kainuu, Kajanaland	FI
+Pyssylampi	s	64.8564	27.8382	Kehys-Kainuu, Kajanaland	FI
+Pyssyletot	s	62.4309	23.3516	Seinäjoki, Södra Österbotten	FI
+Pyssyoja	a	67.6933	23.4941	Tunturi-Lappi, Lappland	FI
+Pyssypuro	a	63.1827	27.6338	Kuopio, Landskapet Norra Savolax	FI
+Pyssypuro	a	65.0145	29.4990	Kehys-Kainuu, Kajanaland	FI
+Pysty	a	64.8773	28.8789	Kehys-Kainuu, Kajanaland	FI
+Pystykoski	a	67.6511	29.7812	Itä-Lappi, Lappland	FI
+Pystykoski	a	67.6522	25.1616	Tunturi-Lappi, Lappland	FI
+Pystynlampi	s	65.4009	29.5463	Kehys-Kainuu, Kajanaland	FI
+Pystynlampi	s	65.4041	29.5153	Kehys-Kainuu, Kajanaland	FI
+Pystynpuro	a	65.4000	29.5454	Kehys-Kainuu, Kajanaland	FI
+Pystyn’ka	a	48.4995	25.0317		UA
+Pystysenpuro	a	62.8847	26.4970	Sisä-Savo, Landskapet Norra Savolax	FI
+Pystyvaarajärvi	s	68.8385	27.9377	Pohjois-Lappi, Lappland	FI
+Pystönoja	a	67.3863	27.0641	Pohjois-Lappi, Lappland	FI
+Pystöpudas	a	64.9662	25.6437	Oulu, Norra Österbotten	FI
+Pyszna	a	51.3608	18.6790		PL
+Pysznica	a	54.1500	15.7833	Västpommerns vojvodskap	PL
+Pysäjoki	a	66.5138	24.6402	Torniolaakso, Lappland	FI
+Pysäjärvi	s	66.5050	24.6643	Torniolaakso, Lappland	FI
+Pyske	o	59.6343	16.7736	Björksta, Västerås kommun	SE
+Pysbacka	o	63.5876	22.6295	Jakobstadsregionen, Österbotten	FI
+Pyssykangas	o	61.3357	21.9189	Pori, Satakunta	FI
+Pyssyperä	o	65.0345	27.8414	Kehys-Kainuu, Kajanaland	FI
+Pyssysalo	o	62.3010	29.5231	Keski-Karjala, Norra Karelen	FI
+Pystykoski	o	62.2737	23.1037	Luoteis-Pirkanmaa, Birkaland	FI
+Pysäkki	o	62.9692	22.3028	Seinäjoki, Södra Österbotten	FI

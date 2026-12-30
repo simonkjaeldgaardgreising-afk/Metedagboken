@@ -1,0 +1,151 @@
++
+Heihe	T	50.2441	127.4902	Heilongjiang	CN	223832
+Heidelberg	T	49.4077	8.6908	Baden-Württemberg	DE	143345
+Heilbronn	T	49.1399	9.2205	Baden-Württemberg	DE	120733
+Heidelberg	T	-26.5048	28.3592	Gauteng	ZA	85858
+Heishan	T	41.6892	122.1128	Liaoning	CN	68603
+River Heights	T	49.8674	-97.1595	Manitoba	CA	57565
+Heidenheim an der Brenz	T	48.6780	10.1516	Baden-Württemberg	DE	50067
+Heinsberg	T	51.0636	6.0998	Nordrhein-Westfalen	DE	41505
+Heist-op-den-Berg	T	51.0754	4.7283	Flandern	BE	37873
+Heilbron	T	-27.2812	27.9709	Fristaten	ZA	32836
+Heiligenhaus	T	51.3266	6.9711	Nordrhein-Westfalen	DE	27700
+Heiloo	T	52.6025	4.6882	Nordholland	NL	24144
+Heide	T	54.1956	9.0974	Schleswig-Holstein	DE	20599
+Heiligensee	T	52.6145	13.2450	State of Berlin	DE	18099
+Heinola	T	61.2056	26.0381	Päijänne-Tavastland	FI	17746
+Heilbad Heiligenstadt	T	51.3782	10.1374	Thuringia	DE	17230
+Heishui	T	29.0555	108.7964	Chongqing	CN	17180
+Heidenau	T	50.9722	13.8674	Sachsen	DE	16686
+Heixi	T	29.6206	108.5408	Chongqing	CN	14810
+Heiwadai	T	35.7576	139.6598	Tokyo prefektur	JP	13768
+Heist	T	51.3387	3.2388	Flandern	BE	12951
+Heitai	T	45.4142	131.6342	Heilongjiang	CN	12400
+Heidelberg	T	-34.0913	20.9566	Västra Kapprovinsen	ZA	9895
+Heilsbronn	T	49.3357	10.7874	Bayern	DE	9374
+Heiligenhafen	T	54.3704	10.9763	Schleswig-Holstein	DE	9308
+Heishan	T	28.9165	107.0009	Chongqing	CN	8612
+Heiden	T	51.8283	6.9333	Nordrhein-Westfalen	DE	8147
+Heikendorf	T	54.3667	10.2000	Schleswig-Holstein	DE	8056
+Heinersdorf	T	52.5717	13.4376	State of Berlin	DE	7779
+Heidberg	T	52.2274	10.5310	Niedersachsen	DE	7661
+Heidelberg	T	-37.7500	145.0667	Victoria	AU	7360
+Heidesheim	T	49.5825	8.1954	Rheinland-Pfalz	DE	6976
+Heino	T	52.4366	6.2328	Overijssel	NL	6459
+Heighington	T	53.2124	-0.4590	England	GB	6414
+Heillecourt	T	48.6505	6.1951	Grand Est	FR	6327
+Heingang	T	24.8568	93.9468	Manipur	IN	6115
+Heidelberg Heights	T	-37.7431	145.0570	Victoria	AU	6010
+Heitersheim	T	47.8747	7.6572	Baden-Württemberg	DE	5739
+Heiningen	T	48.6618	9.6498	Baden-Württemberg	DE	5532
+Heimberg	T	46.7948	7.6043	Bern	CH	5501
+Heidelberg West	T	-37.7392	145.0403	Victoria	AU	5495
+Heinsch	T	49.6999	5.7467	Vallonien	BE	5470
+Heimsheim	T	48.8066	8.8674	Baden-Württemberg	DE	5234
+Heideck	T	49.1337	11.1273	Bayern	DE	5011
+Heideviertel	T	52.3790	9.8157	Niedersachsen	DE	4944
+Heimbach	T	50.6369	6.4690	Nordrhein-Westfalen	DE	4658
+River Heights	T	52.1625	-106.6342	Saskatchewan	CA	4614
+Heiligengrabe	T	53.1446	12.3625	Brandenburg	DE	4581
+Heidstock	T	49.2557	6.8816	Saarland	DE	4550
+Heiligenrode	T	51.3079	9.5756	Hessen	DE	4250
+Heiden	T	47.4425	9.5329	Appenzell Ausserrhoden	CH	3999
+Lake Heights	T	-34.4843	150.8665	New South Wales	AU	3766
+Heimenkirch	T	47.6296	9.9030	Bayern	DE	3723
+Heiligenstadt	T	49.8630	11.1718	Bayern	DE	3690
+Laguna Heights	T	26.0800	-97.2590	Texas	US	3488
+Hei Hei	T	-43.5283	172.5201	Canterbury	NZ	3471
+Heitoraí	T	-15.7189	-49.8292	Goiás	BR	3354
+Heiligkreuzsteinach	T	49.4833	8.7950	Baden-Württemberg	DE	3164
+Heian	T	35.1947	136.9307	Aichi prefektur	JP	3088
+Henriksdal	T	60.2687	25.0738	Nyland	FI	2990	Heikinlaakso
+Heirok	T	24.5856	94.0667	Manipur	IN	2974
+Heiligenberg	T	47.8209	9.3128	Baden-Württemberg	DE	2911
+Heinävesi	T	62.4333	28.6000	Norra Karelen	FI	2909
+Heist	T	53.6542	9.6604	Schleswig-Holstein	DE	2675
+Heidenheim	T	49.0172	10.7435	Bayern	DE	2589
+Heigenbrücken	T	50.0282	9.3712	Bayern	DE	2417
+Heidenreichstein	T	48.8667	15.1167	Niederösterreich	AT	2386
+Heidelberg	T	-46.4284	168.3701	Southland	NZ	2350
+Heidgraben	T	53.7079	9.6810	Schleswig-Holstein	DE	2241
+Heimbuchenthal	T	49.8892	9.2956	Bayern	DE	2219
+Heidenau	T	53.3144	9.6521	Niedersachsen	DE	2081
+River Heights	T	41.7216	-111.8213	Utah	US	1941
+Heisterbacherrott	T	50.6958	7.2341	Nordrhein-Westfalen	DE	1925
+Heimertingen	T	48.0333	10.1500	Bayern	DE	1758
+Heidelberg	T	26.1970	-97.8803	Texas	US	1725
+Heiligenstedten	T	53.9326	9.4746	Schleswig-Holstein	DE	1724
+Heijen	T	51.6750	5.9806	Limburg	NL	1610
+Heisdorf	T	49.6721	6.1420	Luxembourg	LU	1586
+Heimiswil	T	47.0675	7.6666	Bern	CH	1570
+Heinbockel	T	53.5744	9.3272	Niedersachsen	DE	1568
+Heiligenkreuz am Waasen	T	46.9558	15.5881	Steiermark	AT	1537
+Heiligeneich	T	48.2996	15.8941	Niederösterreich	AT	1474
+Heiligenroth	T	50.4500	7.8667	Rheinland-Pfalz	DE	1435
+Heikkilänkangas	T	64.9686	25.6142	Norra Österbotten	FI	1395
+Heighington	T	54.5959	-1.6179	England	GB	1383
+Heijplaat	T	51.8933	4.4208	Sydholland	NL	1365
+Heiligerlee	T	53.1567	7.0097	Groningen	NL	1365
+Heilangkou	T	39.6128	117.4017	Tianjin	CN	1357
+Heinrichs	T	50.6001	10.6555	Thuringia	DE	1306
+Heimsbrunn	T	47.7267	7.2270	Grand Est	FR	1284
+Heimbach	T	50.4500	7.5333	Rheinland-Pfalz	DE	1241
+Heidelberg	T	40.3923	-80.0909	Pennsylvania	US	1231
+Lill Heikkilä	T	60.4339	22.2569	Egentliga Finland	FI	1153	Vähäheikkilä
+Heistenbach	T	50.3793	7.9863	Rheinland-Pfalz	DE	1145
+Heitenried	T	46.8276	7.2994	Fribourg	CH	1106
+Heiligenblut	T	47.0398	12.8435	Kärnten	AT	1069
+Heimschuh	T	46.7600	15.4931	Steiermark	AT	1051
+Heide	T	51.0683	5.8722	Limburg	NL	1040
+Heidelberg	T	43.5168	-80.6164	Ontario	CA	1032
+Heinade	T	51.8333	9.6333	Niedersachsen	DE	1024
+Heinsen	T	52.0626	9.6632	Niedersachsen	DE	1002
+Hei- en Boeicop	T	51.9446	5.0820	Utrecht	NL	1000
+Heimburg	T	51.8233	10.9114	Sachsen-Anhalt	DE	971
+Heihoek	T	51.7592	5.4985	Noord-Brabant	NL	970
+Heidersdorf	T	50.6757	13.4058	Sachsen	DE	954
+Heinrichsthal	T	50.0711	9.3430	Bayern	DE	918
+Heiligenstein	T	48.4225	7.4498	Grand Est	FR	910
+Heiligenkreuz im Lafnitztal	T	46.9892	16.2608	Burgenland	AT	849
+Heiligenthal	T	51.6086	11.6333	Sachsen-Anhalt	DE	825
+Heiligenhagen	T	54.0094	11.9350	Mecklenburg-Vorpommern	DE	824
+Heiteren	T	47.9702	7.5400	Grand Est	FR	822
+Heikruis	T	50.7351	4.1116	Flandern	BE	763
+Heiligenstedtenerkamp	T	53.8996	9.4681	Schleswig-Holstein	DE	752
+Heiningen	T	52.0694	10.5553	Niedersachsen	DE	749
+Heindonk	T	51.0670	4.4081	Flandern	BE	727
+Heidenburg	T	49.8000	6.9167	Rheinland-Pfalz	DE	724
+Heilwood	T	40.6209	-78.9150	Pennsylvania	US	711
+Heinrichsbrunn	T	48.2430	14.5350	Oberösterreich	AT	711
+Heidlersburg	T	39.9493	-77.1461	Pennsylvania	US	707
+Heilig Landstichting	T	51.8192	5.8833	Gelderland	NL	695
+Heinersbrück	T	51.8199	14.5074	Brandenburg	DE	692
+Heiderscheid	T	49.8873	5.9789	Wiltz	LU	687
+Heilberscheid	T	50.4167	7.8833	Rheinland-Pfalz	DE	687
+Heidelberg	T	31.8868	-88.9839	Mississippi	US	684
+Heinerscheid	T	50.0961	6.0881	Clervaux	LU	678
+Heissingfelding	T	47.1645	13.1120	Salzburg	AT	675
+Heiligenschwendi	T	46.7511	7.6839	Bern	CH	674
+Heidmühlen	T	53.9704	10.0842	Schleswig-Holstein	DE	672
+Heiligenmoschel	T	49.5500	7.7667	Rheinland-Pfalz	DE	666
+Heimersdorf	T	47.5722	7.2414	Grand Est	FR	657
+Heiås	T	59.6997	11.2981	Østfold fylke	NO	654
+Heiligkreuz	T	47.2859	11.4934	Tyrolen	AT	640
+Heidwiller	T	47.6594	7.2392	Grand Est	FR	635
+Heinenoord	T	51.8260	4.4766	Sydholland	NL	610
+Heiligenberg	T	48.5383	7.3920	Grand Est	FR	607
+Heilles	T	49.3350	2.2659	Hauts-de-France	FR	604
+Heilshoop	T	53.8871	10.5367	Schleswig-Holstein	DE	598
+Heide	T	51.2408	6.0431	Limburg	NL	570
+Heiligenkreuz	T	48.0556	16.1249	Niederösterreich	AT	567
+Heinrichswalde	T	53.6131	13.7789	Mecklenburg-Vorpommern	DE	564
+Heiterwang	T	47.4500	10.7500	Tyrolen	AT	556
+Heining-lès-Bouzonville	T	49.3101	6.5903	Grand Est	FR	511
+Heijningen	T	51.6558	4.4083	Noord-Brabant	NL	510
+Heidekamp	T	53.8539	10.5022	Schleswig-Holstein	DE	489
+Heinzenbach	T	49.9667	7.4167	Rheinland-Pfalz	DE	432
+Heidmoor	T	53.8664	9.8176	Schleswig-Holstein	DE	330
+Heinzenhausen	T	49.6333	7.6000	Rheinland-Pfalz	DE	298
+Heiligenbrunn	T	47.0271	16.4169	Burgenland	AT	221
+Heidweiler	T	49.9167	6.7500	Rheinland-Pfalz	DE	190
+Heinkenborstel	T	54.1305	9.7506	Schleswig-Holstein	DE	153

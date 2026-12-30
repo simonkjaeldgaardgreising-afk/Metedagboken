@@ -1,0 +1,373 @@
+Orsa	T	61.1241	14.6304	Orsa kommun	SE	5349
+Örsundsbro	T	59.7351	17.3015	Enköpings kommun	SE	1302
+Örserum	T	58.0086	14.5790	Jönköpings kommun	SE
+Örsjö	T	56.6999	15.7456	Nybro kommun	SE
+Orsk	T	51.2321	58.4880	Orenburg	RU	246836
+Vorsja	T	54.5136	30.4036	Vitsebsks voblast	BY	101662	Orsha
+Orsay	T	48.6957	2.1873	Île-de-France	FR	17817
+Orşova	T	44.7230	22.3962	Mehedinți	RO	12350
+Országút	T	47.5113	19.0269	Budapest	HU	11740
+Orstad	T	58.7853	5.7041	Rogaland fylke	NO	7358
+Orshanka	T	56.9173	47.8964	Marij El	RU	6750
+Ørsta	T	62.1998	6.1290	Møre og Romsdal	NO	6337
+Orscholz	T	49.5059	6.5250	Saarland	DE	3609
+Orsago	T	45.9297	12.4271	Veneto	IT	3533
+Orsogna	T	42.2234	14.2808	Abruzzo	IT	3499
+Orsingen-Nenzingen	T	47.8427	8.9591	Baden-Württemberg	DE	3093
+Orsières	T	46.0290	7.1444	Valais	CH	2725
+Orsara di Puglia	T	41.2816	15.2676	Apulien	IT	2522
+Orshivtsi	T	48.4196	25.6307	Chernivtsi	UA	2382
+Orsha	T	56.9120	36.2286	Tver	RU	2272
+Orsenigo	T	45.7784	9.1796	Lombardiet	IT	2134
+Ørslev	T	55.0436	11.9679	Själland	DK	1801
+Orsett	T	51.5123	0.3675	England	GB	1267
+Orsant’ia	T	42.4678	41.6738	Megrelien-Övre Svanetien	GE	1200
+Orsan	T	44.1318	4.6659	Occitanie	FR	1143
+Orschwihr	T	47.9349	7.2330	Grand Est	FR	1046
+Orsaria	T	46.0386	13.3825	Friuli Venezia Giulia	IT	1034
+Orsomarso	T	39.7991	15.9075	Kalabrien	IT	931
+Orsmaal-Gussenhoven	T	50.8053	5.0618	Flandern	BE	925
+Orșova	T	46.7500	24.9137	Mureș	RO	811
+Orsennes	T	46.4765	1.6830	Centre-Val de Loire	FR	793
+Ors	T	50.1006	3.6340	Hauts-de-France	FR	770
+Orschwiller	T	48.2416	7.3845	Grand Est	FR	569
+Orsara Bormida	T	44.6902	8.5627	Piedmont	IT	228
+Orsfeld	T	50.0333	6.6167	Rheinland-Pfalz	DE	161
+Lilla Orsen	s	60.4990	15.2018	Stora Tuna, Borlänge kommun	SE
+Lilla Orsjön	s	56.2530	14.5401	Jämshög, Olofströms kommun	SE
+Lilla Örsen	s	60.3167	14.1667	Dalarna	SE
+Lilla Örsjöbäcken	a	59.9580	13.8799	Gustav Adolf, Hagfors kommun	SE
+Lilla Örsjön	s	56.3303	15.0565	Bräkne-Hoby, Ronneby kommun	SE
+Lilla Örsjön	s	59.9120	13.4364	Norra Råda, Hagfors kommun	SE
+Lilla Örsjön	s	59.9427	13.8707	Gustav Adolf, Hagfors kommun	SE
+Lilla Örsjön	s	60.0567	12.7251	Gräsmark, Sunne kommun	SE
+Norra Örsjön	s	59.6463	12.3691	Älgå, Arvika kommun	SE
+Norra Örsjön	s	60.2625	13.7053	Ekshärad, Hagfors kommun	SE
+Norra Örsjön	s	60.9283	12.7990	Norra Finnskoga, Torsby kommun	SE
+Orsalen	s	60.3970	14.4431	Nås, Vansbro kommun	SE
+Orsasjön	s	61.0495	14.5568	Mora kommun	SE
+Orsasjön	s	61.0739	14.5506	Mora kommun	SE
+Orsasjön	s	61.1123	14.5621	Orsa kommun	SE
+Orsatjärnarna	s	61.5249	15.0123	Hamra, Ljusdals kommun	SE
+Orsatjärnsbäcken	a	61.5241	15.0261	Hamra, Ljusdals kommun	SE
+Orsbytjärn	s	59.0833	12.1500	Västra Götaland	SE
+Orsbytjärnen	s	59.0748	12.1499	Ärtemark, Bengtsfors kommun	SE
+Orsbäck	a	59.2586	14.3668	Degerfors kommun	SE
+Orsbäcken	a	60.2201	15.5537	Norrbärke, Smedjebackens kommun	SE
+Orsbäcken	a	60.4228	13.2829	Norra Ny, Torsby kommun	SE
+Orsbäcken	a	60.5207	15.2453	Stora Tuna, Borlänge kommun	SE
+Orselbäcken	a	60.5400	14.9094	Gagnef, Gagnefs kommun	SE
+Orselforsen	a	60.4989	14.9488	Gagnef, Gagnefs kommun	SE
+Orsen	s	60.2195	15.5731	Norrbärke, Smedjebackens kommun	SE
+Orsen	s	60.2422	16.3562	Folkärna, Avesta kommun	SE
+Orsen	s	60.3646	14.6753	Floda, Gagnefs kommun	SE
+Orsgöl	s	57.2405	15.5844	Virserum, Hultsfreds kommun	SE
+Orsjö	s	58.3750	13.7252	Segerstad, Falköpings kommun	SE
+Orsjön	s	56.0526	13.4767	Norra Rörum, Höörs kommun	SE
+Orsjön	s	56.3657	14.4452	Kyrkhult, Olofströms kommun	SE
+Orsjön	s	56.4393	13.9271	Visseltofta, Osby kommun	SE
+Orsjön	s	61.5748	16.3539	Arbrå, Bollnäs kommun	SE
+Orsjön	s	61.6035	16.3356	Undersvik, Bollnäs kommun	SE
+Orskaven	s	61.1118	15.2093	Ore, Rättviks kommun	SE
+Orskivebäck	a	58.3114	13.4571	Bjärka, Skara kommun	SE
+Orslabäck	a	60.5167	14.7667	Dalarna	SE
+Orslan	a	60.5270	14.7644	Floda, Gagnefs kommun	SE
+Orsmilbäcken	a	61.6121	16.0961	Järvsö, Ljusdals kommun	SE
+Orsmilen	s	61.6376	16.0732	Järvsö, Ljusdals kommun	SE
+Orsmilån	a	61.6440	16.0649	Järvsö, Ljusdals kommun	SE
+Orssjö	s	57.2432	15.5839	Virserum, Hultsfreds kommun	SE
+Orstasjön	s	62.9288	18.3325	Nordingrå, Kramfors kommun	SE
+Orstatjärnen	s	61.2606	16.9757	Söderala, Söderhamns kommun	SE
+Orstjärnen	s	63.5464	13.2627	Kall, Åre kommun	SE
+Orstjärnet	s	59.0261	11.7696	Dals-Ed kommun	SE
+Orsviken	s	64.9888	19.1514	Norsjö kommun	SE
+Orsälven	a	61.0202	14.5785	Mora kommun	SE
+Stora Orsen	s	60.5083	15.1934	Gagnef, Gagnefs kommun	SE
+Stora Orsjön	s	56.2611	14.5399	Jämshög, Olofströms kommun	SE
+Stora Örsjön	s	56.3368	15.0563	Bräkne-Hoby, Ronneby kommun	SE
+Stora Örsjön	s	59.9145	13.4400	Norra Råda, Hagfors kommun	SE
+Stora Örsjön	s	59.9632	13.8864	Gustav Adolf, Hagfors kommun	SE
+Stora Örsjön	s	60.0628	12.7214	Gräsmark, Sunne kommun	SE
+Stora Örsjön	s	60.2426	13.7001	Ekshärad, Hagfors kommun	SE
+Södra Örsjön	s	59.6364	12.4247	Älgå, Arvika kommun	SE
+Västra Örsjökälltjärnen	s	61.0672	12.9460	Lima, Malung-Sälens kommun	SE
+Västra Örsjön	s	60.2510	13.6793	Ekshärad, Hagfors kommun	SE
+Örsbäcken	a	56.5881	13.5043	Hinneryd, Markaryds kommun	SE
+Örsbäcken	a	59.9943	17.5123	Skuttunge, Uppsala kommun	SE
+Örsbäcken	a	63.4523	18.7019	Arnäs, Örnsköldsviks kommun	SE
+Örsbäcken	a	63.9053	19.6330	Vännäs kommun	SE
+Örsbäckstjärnen	s	63.9041	19.6116	Vännäs kommun	SE
+Örsen	s	60.3370	14.1866	Järna, Vansbro kommun	SE
+Örserumsån	a	57.7251	16.6619	Västervik, Västerviks kommun	SE
+Örsholmstjärnet	s	59.3815	13.5513	Karlstad, Karlstads kommun	SE
+Örsholmsälven	a	59.3753	13.5485	Karlstad, Karlstads kommun	SE
+Örsjö	s	57.8303	13.2082	Härna, Ulricehamns kommun	SE
+Örsjö göl	s	56.6809	15.7395	Örsjö, Nybro kommun	SE
+Örsjöarna	s	57.7676	13.2995	Tvärred, Ulricehamns kommun	SE
+Örsjöbergsbäck	a	60.7333	13.1000	Värmland	SE
+Örsjöbäcken	a	57.7243	12.6572	Bollebygd, Bollebygds kommun	SE
+Örsjöbäcken	a	59.9606	13.8507	Gustav Adolf, Hagfors kommun	SE
+Örsjöbäcken	a	60.0550	12.7639	Gräsmark, Sunne kommun	SE
+Örsjöbäcken	a	60.2341	13.6816	Ekshärad, Hagfors kommun	SE
+Örsjöbäcken	a	62.5749	15.9691	Borgsjö, Ånge kommun	SE
+Örsjöbäcken	a	62.5921	18.0032	Härnösand, Härnösands kommun	SE
+Örsjögyl	s	56.3414	15.0582	Bräkne-Hoby, Ronneby kommun	SE
+Örsjön	s	56.2819	14.6832	Jämshög, Olofströms kommun	SE
+Örsjön	s	56.2903	14.9557	Hällaryd, Karlshamns kommun	SE
+Örsjön	s	56.4810	13.9389	Hallaryd, Älmhults kommun	SE
+Örsjön	s	56.7896	13.4111	Lidhult, Ljungby kommun	SE
+Örsjön	s	56.9517	12.8999	Abild, Falkenbergs kommun	SE
+Örsjön	s	57.1202	13.1742	Södra Hestra, Gislaveds kommun	SE
+Örsjön	s	57.1810	12.9120	Mårdaklev, Falkenbergs kommun	SE
+Örsjön	s	57.4817	15.7078	Lönneberga, Hultsfreds kommun	SE
+Örsjön	s	57.7267	12.6616	Bollebygd, Bollebygds kommun	SE
+Örsjön	s	58.6626	12.3013	Ör, Melleruds kommun	SE
+Örsjön	s	59.8101	18.1201	Husby-Långhundra, Knivsta kommun	SE
+Örsjön	s	60.0675	13.3604	Ekshärad, Hagfors kommun	SE
+Örsjön	s	60.5839	12.8896	Dalby, Torsby kommun	SE
+Örsjön	s	60.7252	13.1187	Dalby, Torsby kommun	SE
+Örsjön	s	60.9014	13.2129	Lima, Malung-Sälens kommun	SE
+Örsjön	s	60.9079	12.8117	Norra Finnskoga, Torsby kommun	SE
+Örsjön	s	61.0596	12.8590	Lima, Malung-Sälens kommun	SE
+Örsjön	s	62.5664	15.9943	Borgsjö, Ånge kommun	SE
+Örsjön	s	62.5976	18.0044	Härnösand, Härnösands kommun	SE
+Örsjön	s	62.8706	18.0074	Nora, Kramfors kommun	SE
+Örsjön	s	63.1729	16.5500	Ragunda kommun	SE
+Örsjösjön	s	56.6873	15.7417	Örsjö, Nybro kommun	SE
+Örsjötjärnen	s	60.9052	13.2334	Lima, Malung-Sälens kommun	SE
+Örsjövallen	a	60.9130	13.1954	Lima, Malung-Sälens kommun	SE
+Örsjövallen	a	61.0646	12.8851	Lima, Malung-Sälens kommun	SE
+Örsjöälven	a	59.9520	13.9378	Gustav Adolf, Hagfors kommun	SE
+Örsjöån	a	56.7150	15.7385	Örsjö, Nybro kommun	SE
+Örskallabäcken	a	57.8688	14.7152	Lommaryd, Aneby kommun	SE
+Örskärssundet	s	60.5096	18.3984	Gräsö, Östhammars kommun	SE
+Örssjön	s	58.0789	16.0082	Dalhem, Västerviks kommun	SE
+Örstjärnen	s	62.3060	16.0232	Torp, Ånge kommun	SE
+Örstjärnen	s	62.3436	15.9682	Torp, Ånge kommun	SE
+Örstjärnsbäcken	a	58.9060	11.8481	Dals-Ed kommun	SE
+Örstorpsbäcken	a	55.9079	12.9657	Asmundtorp, Landskrona kommun	SE
+Örsundaån	a	59.7455	17.1829	Biskopskulla, Enköpings kommun	SE
+Örsundaån	a	59.7957	16.9558	Simtuna, Enköpings kommun	SE
+Örsundaån	a	59.9265	16.8707	Västerlövsta, Heby kommun	SE
+Örsundet	s	59.3802	16.7980	Barva, Eskilstuna kommun	SE
+Örsviken	s	57.6280	16.3595	Hjorted, Västerviks kommun	SE
+Örsviktjärnen	s	62.7095	16.3669	Hällesjö, Bräcke kommun	SE
+Örsån	a	62.3231	15.8787	Borgsjö, Ånge kommun	SE
+Örsåsbäcken	a	60.3149	12.7893	Östmark, Torsby kommun	SE
+Örsåsbäcken	a	60.5418	13.4391	Malung, Malung-Sälens kommun	SE
+Örsåssjön	s	57.4429	13.1264	Örsås, Svenljunga kommun	SE
+Östra Örsjökälltjärnen	s	61.0670	12.9545	Lima, Malung-Sälens kommun	SE
+Östra Örsjön	s	60.2500	13.7000	Värmland	SE
+Orsandbekken	a	63.6201	10.7396	Frosta, Trøndelag fylke	NO
+Orschbach	a	49.8858	6.8388	Rheinland-Pfalz	DE
+Orsdalselva	a	65.9441	13.0686	Vefsn, Nordland fylke	NO
+Orselva	a	61.7260	6.4343	Gloppen, Vestland fylke	NO
+Orsgrønningen	s	64.6382	12.2103	Høylandet, Trøndelag fylke	NO
+Orsipuro	a	63.6448	25.7868	Nivala-Haapajärvi, Norra Österbotten	FI
+Orsjø	s	59.2100	9.3611	Skien, Telemark fylke	NO
+Orsjøtjennane	s	59.2075	9.3585	Skien, Telemark fylke	NO
+Orskogelva	a	68.9980	15.1604	Øksnes, Nordland fylke	NO
+Orsolina	a	46.4458	12.2042	Veneto	IT
+Orstjenn	s	58.6658	9.0427	Tvedestrand, Agder fylke	NO
+Ørsdalsvatnet	s	58.6179	6.1954	Bjerkreim, Rogaland fylke	NO
+Ørsengbekken	a	59.1607	11.1472	Sarpsborg, Østfold fylke	NO
+Ørsjøbekken	a	61.4186	12.4281	Trysil, Innlandet fylke	NO
+Ørsjøbekken	a	61.8167	11.5928	Rendalen, Innlandet fylke	NO
+Ørsjøen	s	59.0000	11.5414	Halden, Østfold fylke	NO
+Ørsjøen	s	61.3159	12.3481	Trysil, Innlandet fylke	NO
+Ørsjøen	s	61.4113	12.4099	Trysil, Innlandet fylke	NO
+Ørsjøen,nordre	s	61.8712	11.6091	Rendalen, Innlandet fylke	NO
+Ørsjøtjørna,nedre	s	61.7800	11.6078	Rendalen, Innlandet fylke	NO
+Ørsjøtjørna,øvre	s	61.8073	11.5916	Rendalen, Innlandet fylke	NO
+Ørslottbekken	a	61.1596	12.0948	Trysil, Innlandet fylke	NO
+Ørsneselva	a	68.2171	14.3621	Vågan, Nordland fylke	NO
+Ørstadbekken	a	63.1992	9.0023	Heim, Trøndelag fylke	NO
+Ørstagrova	a	62.3984	5.8618	Ulstein, Møre og Romsdal	NO
+Ørsteintjern	s	59.8663	9.5025	Flesberg, Buskerud	NO
+Ørsundbekken	a	62.5361	8.9922	Sunndal, Møre og Romsdal	NO
+Lilla Örsered	o	57.9489	13.5861	Kölaby, Ulricehamns kommun	SE
+Lilla Örserum	o	57.7259	16.6649	Västrum, Västerviks kommun	SE
+Lilla Örstorp	o	58.6391	15.7448	Vånga, Norrköpings kommun	SE
+Lilla Örsätter	o	58.2343	15.9518	Åtvid, Åtvidabergs kommun	SE
+Norra Örsjö	o	56.6988	15.7501	Örsjö, Nybro kommun	SE
+Orsa-Nisses	o	61.7031	14.7425	Hamra, Ljusdals kommun	SE
+Orsala	o	60.4076	14.4624	Nås, Vansbro kommun	SE
+Orsandbaden	o	60.7502	14.9702	Leksand, Leksands kommun	SE
+Orsbacken	o	60.2127	15.5561	Norrbärke, Smedjebackens kommun	SE
+Orsbleck	o	61.1394	14.7120	Orsa kommun	SE
+Orsbo	o	60.3955	17.7297	Österlövsta, Tierps kommun	SE
+Orsbyn	o	58.8873	12.1454	Ödskölt, Bengtsfors kommun	SE
+Orsbyn	o	59.0784	12.1529	Ärtemark, Bengtsfors kommun	SE
+Orset	o	59.1006	12.7499	Åmål, Åmåls kommun	SE
+Orsgärdet	o	59.8475	13.7556	Sunnemo, Hagfors kommun	SE
+Orsill	o	62.4772	17.2747	Timrå kommun	SE
+Orsillsbodarna	o	62.5019	17.2603	Timrå kommun	SE
+Orsjö	o	58.3772	13.7236	Varnhem, Skara kommun	SE
+Orsta	o	59.5623	15.7862	Kolsva, Köpings kommun	SE
+Orsta	o	59.7933	17.0981	Torstuna, Enköpings kommun	SE
+Orsta	o	61.2742	16.9648	Söderala, Söderhamns kommun	SE
+Orsta	o	62.9255	18.3490	Nordingrå, Kramfors kommun	SE
+Orsten	o	61.3877	16.8540	Trönö, Söderhamns kommun	SE
+Stora Örsered	o	57.9528	13.5917	Kölaby, Ulricehamns kommun	SE
+Stora Örsjön	o	59.9684	13.8958	Gustav Adolf, Hagfors kommun	SE
+Stora Örsätter	o	58.2287	15.9460	Åtvid, Åtvidabergs kommun	SE
+Södra Örsjö	o	56.6827	15.7325	Örsjö, Nybro kommun	SE
+Örsand	o	59.6985	17.6386	Vassunda, Knivsta kommun	SE
+Örsandsberg	o	59.6988	17.6483	Vassunda, Knivsta kommun	SE
+Örsandsvik	o	59.6938	17.6377	Vassunda, Knivsta kommun	SE
+Örsaskögle	o	57.2796	15.6887	Tveta, Hultsfreds kommun	SE
+Örsberg	o	56.9851	14.5073	Kvenneberga, Alvesta kommun	SE
+Örsberg	o	58.6547	12.3424	Ör, Melleruds kommun	SE
+Örsberg	o	60.2516	18.4537	Börstil, Östhammars kommun	SE
+Örsbo	o	57.8525	15.6871	Södra Vi, Vimmerby kommun	SE
+Örsbo	o	60.0044	17.4163	Bälinge, Uppsala kommun	SE
+Örsbol	o	59.8108	18.1277	Gottröra, Norrtälje kommun	SE
+Örsbråten	o	57.7992	12.5591	Ödenäs, Alingsås kommun	SE
+Örsby	o	57.3577	14.5908	Norra Ljunga, Sävsjö kommun	SE
+Örsbyholm	o	57.3605	14.6080	Norra Ljunga, Sävsjö kommun	SE
+Örsbäck	o	63.6709	19.6291	Nordmaling, Nordmalings kommun	SE
+Örsbäck	o	63.9053	19.6161	Vännäs kommun	SE
+Örsbäcken	o	58.0150	14.9906	Säby, Tranås kommun	SE
+Örsebo	o	58.0215	15.4073	Kisa, Kinda kommun	SE
+Örsebohagen	o	57.5965	16.5329	Hjorted, Västerviks kommun	SE
+Örsedala	o	56.9816	12.8182	Abild, Falkenbergs kommun	SE
+Örsered	o	57.9500	13.5833	Ulricehamns kommun	SE
+Örserum	o	57.7327	16.6466	Västervik, Västerviks kommun	SE
+Örseryd	o	56.3245	15.0695	Bräkne-Hoby, Ronneby kommun	SE
+Örsgänge	o	58.0007	15.4360	Tidersrum, Kinda kommun	SE
+Örsgärde	o	56.9980	14.6504	Ör, Växjö kommun	SE
+Örshestra	o	57.5575	13.6456	Ljungsarp, Tranemo kommun	SE
+Örsholm	o	56.9964	14.6815	Ör, Växjö kommun	SE
+Örsholmen	o	56.5971	14.0311	Pjätteryd, Älmhults kommun	SE
+Örsholmen	o	59.3650	13.5537	Karlstad, Karlstads kommun	SE
+Örsholmen	o	59.3789	13.5550	Karlstad, Karlstads kommun	SE
+Örsholmens gård	o	59.3839	13.5391	Karlstad, Karlstads kommun	SE
+Örshult	o	58.0727	16.0056	Kättilstad, Västerviks kommun	SE
+Örshultet	o	59.6182	12.6631	Arvika kommun	SE
+Örsingaslätt	o	57.0575	12.7139	Okome, Falkenbergs kommun	SE
+Örsingsbo	o	59.9216	16.3940	Västerfärnebo, Sala kommun	SE
+Örsjö	o	55.4667	13.5500	Skurups kommun	SE
+Örsjö boställe	o	55.4662	13.5426	Örsjö, Skurups kommun	SE
+Örsjöbergssätern	o	60.9208	13.2493	Lima, Malung-Sälens kommun	SE
+Örsjödal	o	55.4632	13.5792	Örsjö, Skurups kommun	SE
+Örsjödammen	o	60.8903	12.8242	Norra Finnskoga, Torsby kommun	SE
+Örsjögård	o	55.4662	13.5632	Örsjö, Skurups kommun	SE
+Örsjöholm	o	55.4822	13.5607	Örsjö, Skurups kommun	SE
+Örsjöhult	o	57.2797	12.5437	Karl Gustav, Varbergs kommun	SE
+Örsjömåla	o	56.6880	15.7638	Örsjö, Nybro kommun	SE
+Örsjön	o	61.0644	12.8653	Lima, Malung-Sälens kommun	SE
+Örsjön	o	62.6003	18.0086	Härnösand, Härnösands kommun	SE
+Örsjötorp	o	59.6491	12.3678	Älgå, Arvika kommun	SE
+Örskalla	o	57.8745	14.7283	Lommaryd, Aneby kommun	SE
+Örskogen	o	60.3475	14.2059	Järna, Vansbro kommun	SE
+Örskärsvik	o	60.4223	18.3907	Gräsö, Östhammars kommun	SE
+Örslehult	o	58.7746	15.6436	Hällestad, Finspångs kommun	SE
+Örslund	o	57.5063	15.5035	Karlstorp, Vetlanda kommun	SE
+Örslund	o	59.0500	17.5078	Hölö, Södertälje kommun	SE
+Örslösa	o	58.5082	13.0043	Örslösa, Lidköpings kommun	SE
+Örsnäs	o	56.1557	15.4200	Ronneby kommun	SE
+Örsnäs	o	56.2536	14.3362	Vånga, Kristianstads kommun	SE
+Örsnäs	o	56.4869	13.9444	Hallaryd, Älmhults kommun	SE
+Örsnäs	o	58.2635	15.9548	Grebo, Åtvidabergs kommun	SE
+Örsta	o	55.7937	13.2273	Örtofta, Eslövs kommun	SE
+Örsta	o	58.7186	16.9767	Nyköping, Nyköpings kommun	SE
+Örsta	o	58.8930	16.7550	Husby-Oppunda, Nyköpings kommun	SE
+Örsta	o	58.9090	17.0029	Lid, Nyköpings kommun	SE
+Örsta	o	58.9916	17.6885	Mörkö, Södertälje kommun	SE
+Örsta	o	59.1079	17.4944	Överjärna, Södertälje kommun	SE
+Örsta	o	59.1213	15.1787	Kumla kommun	SE
+Örsta	o	59.2908	16.5272	Stenkvista, Eskilstuna kommun	SE
+Örsta	o	59.3070	15.0020	Tysslinge, Örebro kommun	SE
+Örsta	o	59.5389	18.1720	Angarn, Vallentuna kommun	SE
+Örsta	o	59.6162	18.0408	Markim, Vallentuna kommun	SE
+Örsta	o	59.6633	18.1342	Frösunda, Vallentuna kommun	SE
+Örsta	o	59.7375	18.3942	Rimbo, Norrtälje kommun	SE
+Örsta	o	60.1878	18.2131	Hökhuvud, Östhammars kommun	SE
+Örstad	o	58.7050	16.3605	Krokek, Norrköpings kommun	SE
+Örstaholm	o	59.1276	15.1993	Kumla kommun	SE
+Örstanäs	o	58.8969	16.7403	Husby-Oppunda, Nyköpings kommun	SE
+Örsten	o	56.9432	13.1185	Torup, Hylte kommun	SE
+Örstig	o	58.7247	17.0789	Nyköping, Nyköpings kommun	SE
+Örstigsnäs	o	58.7284	17.0914	Nikolai, Nyköpings kommun	SE
+Örstorp	o	55.9054	12.9696	Asmundtorp, Landskrona kommun	SE
+Örstorp	o	55.9893	12.7621	Helsingborg kommun	SE
+Örstorp	o	58.2850	15.3411	Östra Tollstad, Mjölby kommun	SE
+Örstorp	o	58.4338	15.4830	Ledberg, Linköpings kommun	SE
+Örstorp	o	58.5279	15.2687	Lönsås, Motala kommun	SE
+Örstorp	o	58.6355	15.7520	Vånga, Norrköpings kommun	SE
+Örstorp	o	58.8928	15.2444	Lerbäck, Askersunds kommun	SE
+Örstorpet	o	58.0544	16.2211	Överum, Västerviks kommun	SE
+Örsunda	o	59.7387	17.2806	Fröslunda, Enköpings kommun	SE
+Örsundstorpet	o	59.2511	18.6220	Värmdö kommun	SE
+Örsvik	o	57.9783	15.4224	Tidersrum, Kinda kommun	SE
+Örsvik	o	57.9994	15.1145	Torpa, Ydre kommun	SE
+Örsvik	o	58.0112	15.4507	Kisa, Kinda kommun	SE
+Örsviken	o	62.7058	16.3555	Hällesjö, Bräcke kommun	SE
+Örsvreten	o	59.7301	17.9839	Husby-Långhundra, Knivsta kommun	SE
+Örsängen	o	58.3996	11.5136	Brastad, Lysekils kommun	SE
+Örsängsåsen	o	60.8118	12.7035	Norra Finnskoga, Torsby kommun	SE
+Örsätter	o	58.2363	15.4915	Nykil, Linköpings kommun	SE
+Örsätter	o	58.2821	15.3510	Gammalkil, Linköpings kommun	SE
+Örsätter	o	58.3534	15.5918	Skeda, Linköpings kommun	SE
+Örsätter	o	58.4599	16.2404	Drothem, Söderköpings kommun	SE
+Örsätter	o	58.5765	16.3019	Norrköping, Norrköpings kommun	SE
+Örsås	o	56.9454	12.9019	Abild, Falkenbergs kommun	SE
+Örsås	o	57.4437	13.1219	Örsås, Svenljunga kommun	SE
+Örsås	o	57.9331	14.8688	Frinnaryd, Aneby kommun	SE
+Örsåsa	o	57.8203	15.6967	Södra Vi, Vimmerby kommun	SE
+Örsåsen	o	60.6495	13.8659	Malung, Malung-Sälens kommun	SE
+Örsåsgården	o	57.4393	13.1440	Örsås, Svenljunga kommun	SE
+Örsö	o	59.4350	18.5933	Österåkers kommun	SE
+Ors	o	59.9833	23.8833	Raaseporin, Nyland	FI
+Orssaari	o	60.2861	22.4817	Turku, Egentliga Finland	FI
+Ørsbjerg	o	55.3589	10.0091	Assens Kommune, Syddanmark	DK
+Ørsjødalen	o	63.7732	10.4842	Steinkjer, Trøndelag fylke	NO
+Ørskov	o	55.9337	9.9034	Horsens Kommune, Mittjylland	DK
+Ørslev	o	55.0827	9.1846	Aabenraa Kommune, Syddanmark	DK
+Ørslev	o	55.2242	11.4062	Slagelse Kommune, Själland	DK
+Ørslev	o	55.3874	11.9369	Ringsted Kommune, Själland	DK
+Ørslev	o	55.4062	9.9111	Middelfart Kommune, Syddanmark	DK
+Ørslev	o	55.4759	11.3804	Kalundborg Kommune, Själland	DK
+Ørslev Kohave	o	55.0251	11.9747	Vordingborg Kommune, Själland	DK
+Ørslev Lillevang	o	55.0472	11.9412	Vordingborg Kommune, Själland	DK
+Ørslev under Skoven	o	55.4583	11.7304	Ringsted Kommune, Själland	DK
+Ørslevvester	o	55.4682	11.7012	Ringsted Kommune, Själland	DK
+Ørsløkke	o	54.8997	11.2454	Lolland Kommune, Själland	DK
+Ørsnes	o	59.2572	10.4222	Vestfold fylke	NO
+Ørstad	o	62.5578	9.6146	Oppdal, Trøndelag fylke	NO
+Ørstavik	o	62.2000	6.1833	Ørsta, Møre og Romsdal	NO
+Ørsted	o	55.3278	10.0618	Assens Kommune, Syddanmark	DK
+Ørsted	o	55.3404	9.2532	Haderslev Kommune, Syddanmark	DK
+Ørsted	o	55.5429	12.0771	Roskilde Kommune, Själland	DK
+Ørsted	o	56.5020	10.3372	Norddjurs Kommune, Mittjylland	DK
+Ørstveit	o	59.1000	9.6833	Porsgrunn, Telemark fylke	NO
+Ørsvåg	o	68.2091	14.3928	Vågan, Nordland fylke	NO
+Ørsø	o	57.1763	10.3345	Brønderslev Kommune, Nordjylland	DK
+Lilla Örsundet	v	59.2491	18.6007	Ingarö, Värmdö kommun	SE
+Orssundet	v	59.0225	11.7752	Dals-Ed kommun	SE
+Orsundet	v	61.2405	17.2605	Söderhamn, Söderhamns kommun	SE
+Orsviken	v	59.6571	13.6394	Nyed, Karlstads kommun	SE
+Stora-Örsfladen	v	59.2131	18.7931	Nämdö, Värmdö kommun	SE
+Örsbaken	v	58.6986	17.1637	Oxelösund, Oxelösunds kommun	SE
+Örsbaken	v	58.7171	17.1354	Svärta, Nyköpings kommun	SE
+Örsboviken	v	57.8543	15.6866	Södra Vi, Vimmerby kommun	SE
+Örsboviken	v	57.9949	15.1164	Torpa, Ydre kommun	SE
+Örserumsviken	v	57.7263	16.6721	Västervik, Västerviks kommun	SE
+Örskärshamn	v	60.5182	18.3701	Gräsö, Östhammars kommun	SE
+Örskärssundet	v	60.5088	18.3942	Gräsö, Östhammars kommun	SE
+Örsnäsviken	v	56.4846	13.9406	Hallaryd, Älmhults kommun	SE
+Örsnäsviken	v	58.2690	15.9578	Grebo, Åtvidabergs kommun	SE
+Örstadbukten	v	58.2393	12.1014	Hjärtum, Lilla Edets kommun	SE
+Örstaviken	v	58.8898	16.7481	Husby-Oppunda, Nyköpings kommun	SE
+Örstigsviken	v	58.7338	17.0801	Nikolai, Nyköpings kommun	SE
+Örströmmen	v	59.4031	18.6264	Värmdö kommun	SE
+Örsundet	v	59.2485	18.6195	Ingarö, Värmdö kommun	SE
+Örsundet	v	59.3814	16.7951	Barva, Eskilstuna kommun	SE
+Örsundet	v	59.6583	19.1475	Blidö, Norrtälje kommun	SE
+Örsundet	v	61.9856	17.5033	Jättendal, Nordanstigs kommun	SE
+Örsvik	v	57.5603	11.9271	Släp, Kungsbacka kommun	SE
+Örsviken	v	58.4706	12.6028	Vänersnäs, Vänersborgs kommun	SE
+Örsviken	v	59.9659	16.1493	Karbenning, Norbergs kommun	SE
+Örsviken	v	60.1199	18.5859	Häverö, Norrtälje kommun	SE
+Örsättersviken	v	58.5162	15.9123	Kimstad, Norrköpings kommun	SE
+Örsöfjärd	v	59.4221	18.5717	Ljusterö, Österåkers kommun	SE

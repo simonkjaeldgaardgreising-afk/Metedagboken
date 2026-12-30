@@ -1,0 +1,425 @@
+Blantyre	T	-15.7850	35.0085	Southern Region	MW	902588
+Le Blanc-Mesnil	T	48.9387	2.4614	Île-de-France	FR	48077
+Río Blanco	T	18.8304	-97.1560	Veracruz	MX	40611
+Blanes	T	41.6742	2.7904	Katalonien	ES	40047
+Blankenfelde-Mahlow	T	52.3364	13.4132	Brandenburg	DE	29129
+Blangwa	T	12.7752	14.5533	Nordligaste regionen	CM	27208
+Blangpidie	T	3.7396	96.8361	Aceh	ID	24085
+Blansko	T	49.3630	16.6445	Södra Mähren	CZ	19900
+Blankenberge	T	51.3131	3.1323	Flandern	BE	18000
+Blantyre	T	55.7963	-4.0949	Skottland	GB	17090
+Río Blanco	T	12.9344	-85.2235	Matagalpa	NI	17018
+Blanquefort	T	44.9106	-0.6376	New Aquitaine	FR	16636
+Blanchardstown	T	53.3881	-6.3756	Leinster	IE	16511
+Blankenburg	T	51.7903	10.9551	Sachsen-Anhalt	DE	15963
+La Blancarde	T	43.3005	5.4056	Provence-Alpes-Côte d'Azur	FR	15292
+Hamburg-Blankenese	T	53.5570	9.8059	Hamburg	DE	13637	Blankenese
+Blankenfelde	T	52.3372	13.4121	Brandenburg	DE	11929
+Blandford Forum	T	50.8607	-2.1617	England	GB	11694
+Blankenheim	T	50.4333	6.6500	Nordrhein-Westfalen	DE	8770
+Blanchard	T	35.1378	-97.6581	Oklahoma	US	8280
+Blanzy	T	46.7001	4.3883	Bourgogne-Franche-Comté	FR	7312
+Blandon	T	40.4412	-75.8869	Pennsylvania	US	7152
+Le Blanc	T	46.6337	1.0627	Centre-Val de Loire	FR	7026
+Blankenhain	T	50.8599	11.3439	Thuringia	DE	6920
+Blankenburg	T	52.5929	13.4552	State of Berlin	DE	6913
+Blanca	T	38.1791	-1.3747	Murcia	ES	6054
+Blanchester	T	39.2931	-83.9888	Ohio	US	4246
+Blanzat	T	45.8297	3.0779	Auvergne-Rhône-Alpes	FR	4096
+Blanoufla	T	6.7958	-6.0367	Sassandra-Marahoue	CI	3920
+Blanding	T	37.6243	-109.4797	Utah	US	3785
+Blangy-sur-Bresle	T	49.9321	1.6251	Normandie	FR	3527
+Blanchard	T	32.5810	-93.8927	Louisiana	US	2935
+Blanden	T	50.8262	4.7102	Flandern	BE	2500
+La Blanca	T	26.2929	-98.0378	Texas	US	2488
+Río Blanquito	T	15.7276	-87.9015	Departamento de Cortés	HN	2458
+Blanco	T	30.0980	-98.4214	Texas	US	1889
+Blankenfelde	T	52.6186	13.3906	State of Berlin	DE	1885
+Blankenrath	T	50.0390	7.3021	Rheinland-Pfalz	DE	1812
+Blankensee	T	53.4039	13.2684	Mecklenburg-Vorpommern	DE	1720
+Blankenbach	T	50.0667	9.2333	Bayern	DE	1683
+Blanca Espuma	T	19.5808	-96.6884	Veracruz	MX	1668
+Blankenheim	T	51.5072	11.4288	Sachsen-Anhalt	DE	1436
+Río Blanco	T	16.2050	-91.6343	Chiapas	MX	1433
+Río Blanco	T	18.2183	-65.7885	Naguabo	PR	1406
+Blânzi	T	45.9357	27.6506	Galați	RO	1228
+La Blanca	T	16.5948	-94.6926	Oaxaca	MX	1223
+Blândiana	T	45.9794	23.3854	Alba	RO	1157
+Blancos	T	41.9965	-7.7518	Galicien	ES	1125
+Blanquillo	T	-32.7667	-55.6333	Durazno	UY	1084
+Blancafort	T	47.5322	2.5298	Centre-Val de Loire	FR	1024
+Blankenhagen	T	54.1680	12.3439	Mecklenburg-Vorpommern	DE	898
+Blangy-le-Château	T	49.2430	0.2734	Normandie	FR	851
+Blanzay	T	46.2017	0.2554	New Aquitaine	FR	841
+Blanzac-Porcheresse	T	45.4833	0.0333	New Aquitaine	FR	836
+Río Blanco	T	15.0382	-91.6846	Departamento de San Marcos	GT	829
+Blankenberg	T	50.4030	11.7162	Thuringia	DE	820
+Blanchardville	T	42.8103	-89.8621	Wisconsin	US	818
+Blan	T	43.5278	2.0079	Occitanie	FR	787
+Blandy	T	48.5672	2.7818	Île-de-France	FR	785
+Blangy-sur-Ternoise	T	50.4215	2.1687	Hauts-de-France	FR	761
+Blankenhof	T	53.5777	13.1311	Mecklenburg-Vorpommern	DE	748
+Blanchard	T	41.0642	-77.5978	Pennsylvania	US	740
+Blandain	T	50.6210	3.3052	Vallonien	BE	668
+La Blanca	T	20.3660	-99.0293	Hidalgo	MX	665
+Blankenstein	T	50.4021	11.6990	Thuringia	DE	630
+Blandinsville	T	40.5562	-90.8660	Illinois	US	620
+La Blanca (Chihuahua)	T	22.0808	-101.5644	Zacatecas	MX	618
+La Blanquita	T	22.7886	-102.3773	Zacatecas	MX	576
+Blangy-Tronville	T	49.8790	2.4226	Hauts-de-France	FR	564
+Bland	T	38.3017	-91.6329	Missouri	US	522
+Blanquefort-sur-Briolance	T	44.6001	0.9696	New Aquitaine	FR	520
+Bland	T	37.1021	-81.1162	Virginia	US	409
+Río Blanco	T	-13.4349	-73.8224	Apurímac	PE	307
+Blankenburg	T	51.2000	10.7500	Thuringia	DE	172
+Blancas	T	40.8139	-1.4821	Aragonien	ES	165
+Blancafort	T	41.4374	1.1598	Katalonien	ES
+Blandongan	T	-7.0886	108.8378	Jawa Tengah	ID
+Blang Ara	T	4.2817	96.3709	Aceh	ID
+Blang Ara	T	5.1109	97.0296	Aceh	ID
+Blang Dalam	T	4.8961	95.6197	Aceh	ID
+Blang Mane	T	5.0174	96.7721	Aceh	ID
+Blangkejeren	T	3.9971	97.3384	Aceh	ID
+Blangpulo	T	5.2068	97.0774	Aceh	ID
+Blândeşti	T	47.7000	26.8667	Botoșani	RO
+La Blanca	T	14.5789	-92.1414	Departamento de San Marcos	GT
+Blandbäck	a	61.4539	14.0871	Älvdalen, Älvdalens kommun	SE
+Blandbäcken	a	63.3524	18.1715	Sidensjö, Örnsköldsviks kommun	SE
+Blandbäcken	a	63.5700	18.3432	Björna, Örnsköldsviks kommun	SE
+Blandetjärnet	s	59.0346	12.5356	Edsleskog, Åmåls kommun	SE
+Blandkärnan	s	58.6799	11.7359	Krokstad, Munkedals kommun	SE
+Blandtjärnbäcken	a	61.6250	14.2523	Lillhärdal, Härjedalens kommun	SE
+Blandtjärnen	s	61.6211	14.2062	Lillhärdal, Härjedalens kommun	SE
+Blank-Jonkmyrtjärnen	s	65.3252	20.0708	Jörn, Skellefteå kommun	SE
+Blanka Skärgölen	s	58.7073	16.0904	Simonstorp, Norrköpings kommun	SE
+Blanka tjärnen	s	60.3614	14.4670	Nås, Vansbro kommun	SE
+Blankabborrtjärnen	s	64.4116	16.3336	Dorotea kommun	SE
+Blankaforsen	a	59.5295	14.6981	Nora kommun	SE
+Blankagölen	s	58.0452	15.5731	Kisa, Kinda kommun	SE
+Blankan	a	56.5836	13.2945	Knäred, Laholms kommun	SE
+Blankan	a	63.0307	13.2781	Undersåker, Åre kommun	SE
+Blankan	s	56.4693	15.0019	Tingsås, Tingsryds kommun	SE
+Blankan	s	63.0273	13.2763	Oviken, Bergs kommun	SE
+Blankan	s	63.0384	13.3850	Undersåker, Åre kommun	SE
+Blankbäcken	a	62.5946	13.5114	Hede, Härjedalens kommun	SE
+Blankbäcken	a	62.6175	13.8535	Vemdalen, Härjedalens kommun	SE
+Blankbäcken	a	62.6676	13.7164	Vemdalen, Härjedalens kommun	SE
+Blankefallsgöl	s	57.6861	14.7967	Norra Solberga, Nässjö kommun	SE
+Blankegöl	s	57.3800	15.4803	Ökna, Vetlanda kommun	SE
+Blankegölen	s	56.4432	14.9604	Tingsås, Tingsryds kommun	SE
+Blankemossen	s	55.6873	13.9392	Andrarum, Tomelilla kommun	SE
+Blankerudsbäcken	a	59.7969	12.1412	Köla, Eda kommun	SE
+Blankesån	a	56.6680	13.2827	Veinge, Laholms kommun	SE
+Blankevatten	s	57.6834	16.3586	Hallingeberg, Västerviks kommun	SE
+Blankforsen	a	65.2656	20.3310	Jörn, Skellefteå kommun	SE
+Blankgöl	s	56.5286	15.5689	Vissefjärda, Emmaboda kommun	SE
+Blankgölen	s	57.7346	15.3424	Svinhult, Ydre kommun	SE
+Blankkällan	s	61.8730	14.4402	Lillhärdal, Härjedalens kommun	SE
+Blankmyrstrycken	a	66.1867	21.6346	Råneå, Bodens kommun	SE
+Blankselet	a	65.2640	20.3188	Jörn, Skellefteå kommun	SE
+Blanksjöbäcken	a	58.7171	14.6630	Undenäs, Karlsborgs kommun	SE
+Blanksjögölen	s	56.2197	15.1697	Bräkne-Hoby, Ronneby kommun	SE
+Blanksjön	s	56.2119	15.1823	Bräkne-Hoby, Ronneby kommun	SE
+Blanksjön	s	58.6336	14.5324	Undenäs, Karlsborgs kommun	SE
+Blanksjön	s	58.7051	14.5744	Tived, Laxå kommun	SE
+Blanksjön	s	58.7106	14.3791	Undenäs, Karlsborgs kommun	SE
+Blanksjön	s	58.7284	14.6590	Undenäs, Karlsborgs kommun	SE
+Blanksjön	s	63.8264	13.2033	Kall, Åre kommun	SE
+Blanktjärn	s	59.5833	14.3833	Värmland	SE
+Blanktjärnarna	s	62.1884	15.5832	Ramsjö, Ljusdals kommun	SE
+Blanktjärnarna	s	64.2934	19.7620	Degerfors, Vindelns kommun	SE
+Blanktjärnbäcken	a	64.2987	19.7496	Degerfors, Vindelns kommun	SE
+Blanktjärnen	s	59.4369	12.2755	Sillerud, Årjängs kommun	SE
+Blanktjärnen	s	59.5921	14.3960	Kroppa, Filipstads kommun	SE
+Blanktjärnen	s	60.1360	15.6626	Söderbärke, Smedjebackens kommun	SE
+Blanktjärnen	s	60.1857	14.0333	Rämmen, Filipstads kommun	SE
+Blanktjärnen	s	60.5207	14.1148	Järna, Vansbro kommun	SE
+Blanktjärnen	s	60.5218	13.3903	Norra Ny, Torsby kommun	SE
+Blanktjärnen	s	60.8470	12.8994	Dalby, Torsby kommun	SE
+Blanktjärnen	s	60.9255	12.7807	Norra Finnskoga, Torsby kommun	SE
+Blanktjärnen	s	60.9683	13.5009	Lima, Malung-Sälens kommun	SE
+Blanktjärnen	s	61.1444	15.9684	Alfta, Ovanåkers kommun	SE
+Blanktjärnen	s	61.3718	14.4314	Orsa kommun	SE
+Blanktjärnen	s	61.4271	14.4755	Orsa kommun	SE
+Blanktjärnen	s	61.5501	15.8007	Alfta, Ovanåkers kommun	SE
+Blanktjärnen	s	61.5903	14.2904	Mora kommun	SE
+Blanktjärnen	s	61.6959	12.6310	Särna, Älvdalens kommun	SE
+Blanktjärnen	s	61.7835	16.2451	Järvsö, Ljusdals kommun	SE
+Blanktjärnen	s	61.7908	14.8713	Los, Ljusdals kommun	SE
+Blanktjärnen	s	61.7980	12.4165	Idre, Älvdalens kommun	SE
+Blanktjärnen	s	61.8582	15.0857	Ängersjö, Härjedalens kommun	SE
+Blanktjärnen	s	61.9667	14.8590	Ängersjö, Härjedalens kommun	SE
+Blanktjärnen	s	61.9789	14.4344	Sveg, Härjedalens kommun	SE
+Blanktjärnen	s	61.9988	15.2263	Färila, Ljusdals kommun	SE
+Blanktjärnen	s	62.0098	15.0177	Ängersjö, Härjedalens kommun	SE
+Blanktjärnen	s	62.0607	15.3474	Färila, Ljusdals kommun	SE
+Blanktjärnen	s	62.1638	15.3232	Ytterhogdal, Härjedalens kommun	SE
+Blanktjärnen	s	62.6059	15.2678	Bräcke kommun	SE
+Blanktjärnen	s	62.6629	13.7161	Vemdalen, Härjedalens kommun	SE
+Blanktjärnen	s	62.7253	13.4533	Vemdalen, Härjedalens kommun	SE
+Blanktjärnen	s	63.0287	13.3568	Oviken, Bergs kommun	SE
+Blanktjärnen	s	63.3867	14.7003	Lit, Östersunds kommun	SE
+Blanktjärnen	s	63.5990	13.2207	Kall, Åre kommun	SE
+Blanktjärnen	s	63.6458	17.9738	Anundsjö, Örnsköldsviks kommun	SE
+Blanktjärnen	s	63.6524	17.9099	Anundsjö, Örnsköldsviks kommun	SE
+Blanktjärnen	s	63.6823	13.4042	Kall, Åre kommun	SE
+Blanktjärnen	s	63.7736	13.1539	Kall, Åre kommun	SE
+Blanktjärnen	s	63.7810	13.7912	Offerdal, Krokoms kommun	SE
+Blanktjärnen	s	63.7957	14.9477	Laxsjö, Krokoms kommun	SE
+Blanktjärnen	s	63.8327	12.8846	Kall, Åre kommun	SE
+Blanktjärnen	s	63.8760	16.2511	Bodum, Strömsunds kommun	SE
+Blanktjärnen	s	64.0097	14.7768	Hotagen, Krokoms kommun	SE
+Blanktjärnen	s	64.0368	14.6088	Hotagen, Krokoms kommun	SE
+Blanktjärnen	s	64.2859	16.6785	Åsele kommun	SE
+Blanktjärnen	s	64.5081	19.9207	Burträsk, Skellefteå kommun	SE
+Blanktjärnen	s	65.0886	15.6502	Vilhelmina kommun	SE
+Blanktjärnen	s	65.2616	20.3392	Jörn, Skellefteå kommun	SE
+Blanktjärnsbäcken	a	62.1896	15.5940	Ramsjö, Ljusdals kommun	SE
+Blanktjärnspotten	s	59.5962	14.3903	Kroppa, Filipstads kommun	SE
+Blankträskbäcken	a	65.2767	20.2873	Jörn, Skellefteå kommun	SE
+Blankträsket	s	65.2794	20.3077	Jörn, Skellefteå kommun	SE
+Blankvattensjön	s	64.0260	17.4978	Åsele kommun	SE
+Blankvattenstjärnet	s	60.6668	12.7705	Södra Finnskoga, Torsby kommun	SE
+Blankvattentjärnen	s	61.0673	12.9272	Lima, Malung-Sälens kommun	SE
+Blankvattentjärnen	s	61.7836	12.9042	Idre, Älvdalens kommun	SE
+Blankvattentjärnen	s	63.9919	14.9965	Ström, Strömsunds kommun	SE
+Blankvattentjärnen	s	64.3596	16.5612	Dorotea kommun	SE
+Blankvattnet	s	63.9976	14.3763	Hotagen, Krokoms kommun	SE
+Blankvattsbäcken	a	64.0145	14.3463	Hotagen, Krokoms kommun	SE
+Blanköratjärnen	s	62.3496	12.8719	Tännäs, Härjedalens kommun	SE
+Blaŋkajávrásj	s	66.3783	19.3722	Jokkmokk, Jokkmokks kommun	SE
+Blängsbo Lillesjö	s	57.0354	13.5016	Jälluntofta, Hylte kommun	SE
+Blängsbäcken	a	56.8233	13.3191	Lidhult, Ljungby kommun	SE
+Blänkåsviken	s	58.5693	13.1767	Sunnersberg, Lidköpings kommun	SE
+Blån	s	58.0595	15.8095	Hägerstad, Kinda kommun	SE
+Blånbotjärnen	s	59.7389	14.6457	Grythyttan, Hällefors kommun	SE
+Blånslokan	s	60.5830	15.0116	Gagnef, Gagnefs kommun	SE
+Lill-Blanktjärnen	s	64.4931	19.8390	Degerfors, Vindelns kommun	SE
+Lilla Blandevatten	s	58.0519	12.0597	Västerlanda, Lilla Edets kommun	SE
+Lilla Blanken	s	56.4126	15.3742	Tving, Karlskrona kommun	SE
+Lilla Blankgölen	s	58.6790	16.0367	Kvillinge, Norrköpings kommun	SE
+Lilla Blanksjön	s	58.7292	14.7066	Hammar, Askersunds kommun	SE
+Lilla Blanksjön	s	58.7499	14.6748	Tived, Laxå kommun	SE
+Lilla Blanktjärnen	s	59.7197	15.6165	Hed, Skinnskattebergs kommun	SE
+Mellersta Blandtjärnen	s	61.0363	13.4136	Transtrand, Malung-Sälens kommun	SE
+Norra Blandtjärnen	s	61.0376	13.4115	Transtrand, Malung-Sälens kommun	SE
+Stor-Blanktjärnen	s	64.4878	19.8425	Degerfors, Vindelns kommun	SE
+Stora Blandevatten	s	58.0505	12.0648	Västerlanda, Lilla Edets kommun	SE
+Stora Blanken	s	56.4242	15.3570	Eringsboda, Ronneby kommun	SE
+Stora Blankgölen	s	58.6804	16.0398	Kvillinge, Norrköpings kommun	SE
+Stora Blanktjärnen	s	59.7211	15.6177	Hed, Skinnskattebergs kommun	SE
+Södra Blandtjärnen	s	61.0347	13.4177	Transtrand, Malung-Sälens kommun	SE
+Västra Blanktjärnarna	s	63.1192	12.9119	Undersåker, Åre kommun	SE
+Östra Blanktjärnarna	s	63.1117	12.9647	Undersåker, Åre kommun	SE
+Blanche Rhosnes	a	50.6833	3.5500	Province du Hainaut, Vallonien	BE
+Blanda	a	64.7861	-15.3481	Öst	IS
+Blanda	a	65.4563	-14.5743	Öst	IS
+Blanda	a	65.6605	-20.3012	Nordväst	IS
+Blandbyttan	s	62.6121	21.2311	Sydösterbotten, Österbotten	FI
+Blandevatn	s	60.9194	7.7034	Lærdal, Vestland fylke	NO
+Blandevatnet	s	61.8795	5.0463	Bremanger, Vestland fylke	NO
+Blandingstjern	s	58.9070	8.8764	Gjerstad, Agder fylke	NO
+Blandingsvatnet	s	60.2903	5.0188	Øygarden, Vestland fylke	NO
+Blandorfer Ehe	a	53.6285	7.3335	Niedersachsen	DE
+Blandtjern	s	60.7240	12.2857	Åsnes, Innlandet fylke	NO
+Blandtjernbekken	a	60.7071	12.3036	Åsnes, Innlandet fylke	NO
+Blandtjernet	s	60.0827	11.9923	Eidskog, Innlandet fylke	NO
+Blandtjønn	s	58.1003	7.9538	Kristiansand, Agder fylke	NO
+Blandtjønna	s	61.5138	9.8026	Sør-Fron, Innlandet fylke	NO
+Blandušė	a	54.7041	24.0469	Prienai, Kaunas	LT
+Blandá	a	65.6827	-15.0556	Öst	IS
+Blane Water	a	56.0333	-4.4000	Stirling, Skottland	GB
+Blanice	a	49.2766	14.1166	Okres Písek, Södra Böhmen	CZ
+Blanice	a	49.8000	14.9833	Mellersta Böhmen	CZ
+Blank-kjelda	a	61.2117	12.6630	Trysil, Innlandet fylke	NO
+Blanka	a	54.2799	24.8142	Varėna, Alytus	LT
+Blanka	s	63.5711	11.0472	Levanger, Trøndelag fylke	NO
+Blanka tjødno	s	58.3544	6.4767	Sokndal, Rogaland fylke	NO
+Blankaart	s	50.9843	2.8587	Provincie West-Vlaanderen, Flandern	BE
+Blankauretjønna	s	63.7604	12.3029	Verdal, Trøndelag fylke	NO
+Blankavatnet	s	61.2253	6.2416	Sogndal, Vestland fylke	NO
+Blankavatnet	s	61.2463	6.8216	Sogndal, Vestland fylke	NO
+Blankbergbekken,østre	a	64.0447	10.6320	Åfjord, Trøndelag fylke	NO
+Blankbergtjørni	s	61.8430	7.4336	Skjåk, Innlandet fylke	NO
+Blanke Hölle	s	52.3000	14.4167	Brandenburg	DE
+Blanke Nybølingen	s	59.2889	11.5425	Rakkestad, Østfold fylke	NO
+Blankebergtjønn	s	59.6781	8.7282	Hjartdal, Telemark fylke	NO
+Blankedalsvatnet,nedre	s	61.2812	6.0688	Høyanger, Vestland fylke	NO
+Blankedalsvatnet,øvre	s	61.2914	6.0773	Sunnfjord, Vestland fylke	NO
+Blanken	s	60.7629	12.2427	Åsnes, Innlandet fylke	NO
+Blankenburger See	s	53.1452	8.2797	Niedersachsen	DE
+Blankenburger See	s	53.2272	13.9339	Brandenburg	DE
+Blankenburger Sieltief	a	53.1647	8.3691	Niedersachsen	DE
+Blankensee	s	52.2265	13.1204	Brandenburg	DE
+Blankensee	s	53.7981	10.7243	Schleswig-Holstein	DE
+Blanker See	s	53.3867	12.0120	Mecklenburg-Vorpommern	DE
+Blanker Teich	s	52.9826	10.6261	Niedersachsen	DE
+Blanketjern	s	59.0636	11.5265	Halden, Østfold fylke	NO
+Blanketjern	s	59.1526	9.2785	Nome, Telemark fylke	NO
+Blanketjern	s	59.4197	11.5967	Marker, Østfold fylke	NO
+Blanketjernet	s	60.3169	9.7964	Ringerike, Buskerud	NO
+Blanketjønnan	s	59.7534	8.4283	Seljord, Telemark fylke	NO
+Blanketjørn	s	58.5016	6.1897	Eigersund, Rogaland fylke	NO
+Blanketjørn	s	61.2514	5.4530	Fjaler, Vestland fylke	NO
+Blanketjørna	s	58.5006	5.8170	Hå, Rogaland fylke	NO
+Blanketjørna	s	58.5730	6.1262	Bjerkreim, Rogaland fylke	NO
+Blanketjørna	s	58.5885	6.2584	Eigersund, Rogaland fylke	NO
+Blankevann	s	58.4817	8.2991	Birkenes, Agder fylke	NO
+Blankevann	s	59.4752	11.5383	Indre Østfold, Østfold fylke	NO
+Blankevatn	s	59.5944	7.5949	Vinje, Telemark fylke	NO
+Blankevatnet	s	61.3126	7.5394	Årdal, Vestland fylke	NO
+Blankevatnet	s	61.9265	5.3252	Kinn, Vestland fylke	NO
+Blankevatnet	s	61.9554	5.4260	Kinn, Vestland fylke	NO
+Blankgryta	a	61.9252	10.5083	Rendalen, Innlandet fylke	NO
+Blankhåen	s	62.7973	11.8966	Røros, Trøndelag fylke	NO
+Blankkjelda	a	66.9239	14.7211	Beiarn, Nordland fylke	NO
+Blanklitjørna	s	63.6453	9.9742	Indre Fosen, Trøndelag fylke	NO
+Blankloken	s	61.4069	12.1473	Trysil, Innlandet fylke	NO
+Blankmobekken	a	66.4344	14.4661	Rana, Nordland fylke	NO
+Blankputten	s	60.4702	10.9220	Hurdal, Akershus fylke	NO
+Blanksjøbekken	a	59.9835	10.7338	Oslo	NO
+Blanksjøen	s	61.2243	12.7661	Trysil, Innlandet fylke	NO
+Blankstuvatnet	s	64.1068	10.3721	Åfjord, Trøndelag fylke	NO
+Blanktjenna	s	59.0289	9.4070	Bamble, Telemark fylke	NO
+Blanktjern	s	59.2154	11.4240	Halden, Østfold fylke	NO
+Blanktjern	s	60.4016	9.8620	Ringerike, Buskerud	NO
+Blanktjerna	s	59.2538	11.5598	Aremark, Østfold fylke	NO
+Blanktjernet	s	60.9438	11.0799	Ringsaker, Innlandet fylke	NO
+Blanktjønn	s	59.5876	9.0125	Notodden, Telemark fylke	NO
+Blanktjønna	s	62.0720	10.7899	Alvdal, Innlandet fylke	NO
+Blanktjønna	s	62.6814	10.1923	Tynset, Innlandet fylke	NO
+Blanktjønna	s	64.4418	10.8699	Flatanger, Trøndelag fylke	NO
+Blanktjønna	s	65.5949	13.1571	Vefsn, Nordland fylke	NO
+Blanktjønnin	s	63.9270	11.7572	Steinkjer, Trøndelag fylke	NO
+Blanktjørn	s	58.8788	8.7463	Nissedal, Telemark fylke	NO
+Blanktjørna	s	60.1990	5.4606	Bjørnafjorden, Vestland fylke	NO
+Blanktjørna	s	61.7865	12.1135	Engerdal, Innlandet fylke	NO
+Blanktjørna	s	62.2611	7.6476	Rauma, Møre og Romsdal	NO
+Blanktjørna	s	62.4340	10.4122	Tynset, Innlandet fylke	NO
+Blanktjørna	s	62.6611	11.2908	Røros, Trøndelag fylke	NO
+Blanktjørna	s	63.8223	10.2096	Ørland, Trøndelag fylke	NO
+Blanktjørna	s	65.6527	13.5905	Grane, Nordland fylke	NO
+Blanktjørna	s	65.8286	13.4218	Vefsn, Nordland fylke	NO
+Blanktjørna	s	65.8691	13.8333	Hemnes, Nordland fylke	NO
+Blankvann	s	59.1032	9.2532	Drangedal, Telemark fylke	NO
+Blankvann	s	60.0255	10.6665	Oslo	NO
+Blankvannet	s	60.3913	9.9731	Ringerike, Buskerud	NO
+Blankvassbekken	a	60.3889	9.9540	Ringerike, Buskerud	NO
+Blankvassbekken	a	69.2010	18.6272	Målselv, Troms fylke	NO
+Blankvatnet	s	63.0262	10.0532	Midtre Gauldal, Trøndelag fylke	NO
+Blankvatnet	s	63.2789	8.8741	Heim, Trøndelag fylke	NO
+Blankvatnet	s	64.0402	10.6810	Åfjord, Trøndelag fylke	NO
+Blankvatnet	s	65.6009	12.9055	Vevelstad, Nordland fylke	NO
+Blankvatnet	s	69.1289	29.1585	Sør-Varanger, Finnmark fylke	NO
+Blankvatnet	s	69.2015	18.6334	Målselv, Troms fylke	NO
+Blankåi	a	61.9824	7.6996	Skjåk, Innlandet fylke	NO
+Blankåsbekken	a	62.0903	12.0603	Engerdal, Innlandet fylke	NO
+Blankåtjønnin	s	61.9665	7.7285	Skjåk, Innlandet fylke	NO
+Blankåtjørni	s	61.6614	7.8962	Luster, Vestland fylke	NO
+Blândeţ	a	47.6372	25.9247	Comuna Cacica, Suceava	RO
+Blånakkelva	a	67.1917	15.1897	Bodø, Nordland fylke	NO
+Blånakktjørna	s	67.1883	15.2075	Bodø, Nordland fylke	NO
+Blånattjørn	s	60.7357	8.3101	Ål, Buskerud	NO
+Blåndetjønn	s	58.2486	7.2572	Lyngdal, Agder fylke	NO
+Blånebbvatnet	s	62.8869	8.8704	Surnadal, Møre og Romsdal	NO
+Blånibbetjønna	s	61.7854	6.3376	Gloppen, Vestland fylke	NO
+Blånutetjørn	s	60.0580	5.8496	Kvinnherad, Vestland fylke	NO
+Blånuttjønnane	s	60.0952	7.5150	Vinje, Telemark fylke	NO
+Blånuttjørnbekken	a	60.0801	7.4652	Ullensvang, Vestland fylke	NO
+Jezioro Blanki	s	54.0065	20.6152	Warmia-Mazury	PL
+La Blanche	a	50.6502	3.7788	Province du Hainaut, Vallonien	BE
+Lac Blanc	s	45.1150	6.1063	Isère, Auvergne-Rhône-Alpes	FR
+Lac Blanc	s	45.1788	5.9726	Isère, Auvergne-Rhône-Alpes	FR
+Lac Blanc	s	45.1833	6.1667	Savoie, Auvergne-Rhône-Alpes	FR
+Lac Blanc	s	45.2943	6.6528	Savoie, Auvergne-Rhône-Alpes	FR
+Lac Blanc	s	48.1265	7.0911	Haut-Rhin, Grand Est	FR
+Lac de Blantsin	s	46.1040	6.9499	Saint-Maurice District, Valais	CH
+Laguna Blanca	s	38.8762	-2.7961	Provincia de Albacete, Kastilien-La Mancha	ES
+Nedre Blanksjø	s	59.9815	10.7382	Oslo	NO
+Río Blanco	a	37.2927	-3.6566	Provincia de Granada, Andalusien	ES
+Río Blanco	a	40.6500	-0.8333	Provincia de Teruel, Aragonien	ES
+Río Blanco	a	41.1933	-2.3327	Provincia de Soria, Kastilien-Leon	ES
+lac de Blanchemer	s	48.0175	6.9768	Vosges, Grand Est	FR
+Étang Blanc	s	43.7000	-1.3667	Landes, New Aquitaine	FR
+Étang Blanc	s	43.7111	-1.3625	Landes, New Aquitaine	FR
+Étang du Blanc	s	46.5934	1.0988	Indre, Centre-Val de Loire	FR
+Øvre Blanksjø	s	59.9897	10.7331	Oslo	NO
+Blandbäckskojan	o	61.4527	14.0857	Älvdalen, Älvdalens kommun	SE
+Blanka	o	57.5893	16.5084	Hjorted, Västerviks kommun	SE
+Blankabo	o	57.3197	13.9230	Kävsjö, Gnosjö kommun	SE
+Blankadal	o	56.9639	15.3152	Lenhovda, Uppvidinge kommun	SE
+Blankafors	o	59.5315	14.7059	Nora kommun	SE
+Blankaholm	o	57.5927	16.5250	Hjorted, Västerviks kommun	SE
+Blankan	o	57.2198	15.9256	Högsby kommun	SE
+Blankared	o	57.8565	13.2937	Södra Ving, Ulricehamns kommun	SE
+Blankared	o	57.8616	13.4559	Timmele, Ulricehamns kommun	SE
+Blankas fäbod	o	60.7575	16.5985	Järbo, Sandvikens kommun	SE
+Blankatorp	o	56.2817	13.0207	Munka Ljungby, Ängelholms kommun	SE
+Blankatorp	o	57.0948	14.9523	Hornaryd, Växjö kommun	SE
+Blankatorpet	o	56.2796	14.4464	Jämshög, Olofströms kommun	SE
+Blankbacken	o	59.0407	16.3308	Floda, Katrineholms kommun	SE
+Blankbod	o	60.8550	13.5865	Lima, Malung-Sälens kommun	SE
+Blankebacka	o	57.9093	13.8150	Nykyrka, Mullsjö kommun	SE
+Blankeberg	o	58.5537	14.0292	Götlunda, Skövde kommun	SE
+Blankeberg	o	59.5195	13.1842	Frykerud, Kils kommun	SE
+Blankeberget	o	58.2049	12.1927	Fors, Trollhättan kommun	SE
+Blankebo	o	57.1057	14.1509	Voxtorp, Värnamo kommun	SE
+Blankebo	o	57.1984	13.8527	Forsheda, Värnamo kommun	SE
+Blankebo	o	58.0493	16.5511	Västra Ed, Västerviks kommun	SE
+Blankebygget	o	56.1739	13.6292	Finja, Hässleholms kommun	SE
+Blankefall	o	57.6824	14.7940	Norra Solberga, Nässjö kommun	SE
+Blankemad	o	57.3689	12.7953	Öxabäck, Marks kommun	SE
+Blanken	o	59.0916	16.0696	Julita, Katrineholms kommun	SE
+Blanken	o	59.9512	13.4955	Norra Råda, Hagfors kommun	SE
+Blankenberg	o	59.6224	14.8516	Nora kommun	SE
+Blankenborg	o	58.9249	17.0976	Ludgo, Nyköpings kommun	SE
+Blankered	o	56.5584	13.3028	Knäred, Laholms kommun	SE
+Blankeredstorp	o	56.5651	13.3072	Knäred, Laholms kommun	SE
+Blanketorpet	o	58.5718	12.0190	Färgelanda kommun	SE
+Blankgården	o	58.2391	12.9535	Naum, Vara kommun	SE
+Blankhagen	o	59.7006	15.0734	Linde, Lindesbergs kommun	SE
+Blankheden	o	60.3675	12.9297	Vitsand, Torsby kommun	SE
+Blankhester	o	58.0705	14.8591	Säby, Tranås kommun	SE
+Blankhester	o	58.0732	14.8340	Linderås, Tranås kommun	SE
+Blankhult	o	56.3501	14.2053	Glimåkra, Östra Göinge kommun	SE
+Blankhult	o	59.3926	14.9761	Kil, Örebro kommun	SE
+Blanks	o	61.2911	16.5078	Hanebo, Bollnäs kommun	SE
+Blanks	o	61.4667	16.4274	Arbrå, Bollnäs kommun	SE
+Blankselet	o	65.2679	20.3484	Jörn, Skellefteå kommun	SE
+Blanksjötorpet	o	56.2152	15.1744	Bräkne-Hoby, Ronneby kommun	SE
+Blanksvedjan	o	62.5828	17.7563	Häggdånger, Härnösands kommun	SE
+Blanktorp	o	60.3998	13.0023	Vitsand, Torsby kommun	SE
+Blanktorpet	o	65.8923	23.0897	Nederkalix, Kalix kommun	SE
+Blankås	o	58.4646	14.1735	Ransberg, Tibro kommun	SE
+Blankås	o	64.9292	19.9349	Norsjö kommun	SE
+Blankåsen	o	59.3072	12.9232	Borgvik, Grums kommun	SE
+Blankåsen	o	59.4349	13.0321	Grums kommun	SE
+Blankåsen	o	60.2597	13.4722	Ekshärad, Hagfors kommun	SE
+Blans	o	61.6724	16.2353	Järvsö, Ljusdals kommun	SE
+Blängeliden	o	58.3520	11.7227	Herrestad, Uddevalla kommun	SE
+Blängsbo	o	57.0313	13.5124	Jälluntofta, Hylte kommun	SE
+Blängsås	o	58.3914	13.4797	Skånings-Åsaka, Skara kommun	SE
+Blänkebo	o	59.5497	17.1454	Vallby, Enköpings kommun	SE
+Blänkebo	o	59.6571	17.2906	Litslena, Enköpings kommun	SE
+Blänkebo	o	59.6822	16.9980	Sparrsätra, Enköpings kommun	SE
+Blänket	o	59.0722	14.9669	Viby, Hallsbergs kommun	SE
+Blänkhyttan	o	58.9081	16.8071	Husby-Oppunda, Nyköpings kommun	SE
+Blänkås	o	58.3854	13.1943	Skallmeja, Skara kommun	SE
+Blänkås	o	58.5694	13.1675	Sunnersberg, Lidköpings kommun	SE
+Blåningsmåla	o	56.3957	15.4277	Tving, Karlskrona kommun	SE
+Blåns	o	60.0764	15.0073	Grangärde, Ludvika kommun	SE
+Blånstorp	o	58.5280	16.6609	Häradshammar, Norrköpings kommun	SE
+Blangslev	o	55.1674	11.8809	Næstved Kommune, Själland	DK
+Blangstrup	o	55.3135	9.9953	Assens Kommune, Syddanmark	DK
+Blanke	o	55.4943	9.8758	Middelfart Kommune, Syddanmark	DK
+Blankvassbråtan	o	60.0258	10.6711	Oslo	NO
+Blans	o	54.8612	11.4245	Lolland Kommune, Själland	DK
+Blans	o	54.9905	9.6608	Sønderborg Kommune, Syddanmark	DK
+Blankaviken	v	56.2735	14.4425	Jämshög, Olofströms kommun	SE
+Blankaviken	v	57.5885	16.5152	Hjorted, Västerviks kommun	SE
+Blankesund	v	58.7175	13.2161	Otterstad, Lidköpings kommun	SE
+Blankmyrviken	v	64.1787	15.0354	Ström, Strömsunds kommun	SE
+Blankviken	v	58.7724	17.2949	Tystberga, Nyköpings kommun	SE
+Blankviken	v	60.8502	14.2093	Mora kommun	SE
+Bländardalsviken	v	58.8611	15.8702	Skedevi, Finspångs kommun	SE
+Blänkåsviken	v	58.5710	13.1754	Sunnersberg, Lidköpings kommun	SE

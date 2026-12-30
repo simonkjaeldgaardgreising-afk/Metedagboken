@@ -1,0 +1,497 @@
+Lianyungang	T	34.5984	119.2156	Jiangsu	CN	2001009
+Lianjiang	T	21.6467	110.2817	Guangdong	CN	1363470
+Liaocheng	T	36.4506	116.0025	Shandong	CN	1229768
+Liaoyang	T	41.2719	123.1731	Liaoning	CN	687890
+Liaozhong	T	41.5061	122.7242	Liaoning	CN	395017
+Lianshan	T	40.7643	120.8533	Liaoning	CN	313247
+Lianghu	T	29.9915	120.8984	Zhejiang	CN	155000
+Liangping	T	30.6611	107.7661	Chongqing	CN	137620
+Lianhe	T	47.1333	129.2743	Heilongjiang	CN	121367
+Lianzhou	T	24.7819	112.3712	Guangdong	CN	92827
+Lianozovo	T	55.8978	37.5868	Moskva	RU	86000
+Liaolan	T	36.6744	119.8753	Shandong	CN	84306
+Liangxiang	T	39.7360	116.1329	Beijing	CN	76744
+Lianyuan	T	27.6883	111.6642	Hunan	CN	66501
+Liancheng	T	25.7183	116.7489	Fujian	CN	60504
+Liangzhai	T	34.5000	116.7500	Jiangsu	CN	54742
+Liangji	T	33.9639	117.9694	Jiangsu	CN	52048
+Lianhua	T	35.0616	105.7911	Gansu	CN	34447
+Liangshui	T	33.4318	104.8091	Gansu	CN	27281
+Liang	T	4.6775	114.4959	Belait	BN	16813
+Liangping	T	31.1214	109.9691	Chongqing	CN	16794
+Lianhu	T	29.6981	108.4353	Chongqing	CN	15797
+Lianga	T	8.6336	126.0947	Caraga	PH	13623
+Liangshan	T	35.0732	105.9740	Gansu	CN	12894
+Lianwu	T	35.0968	106.1111	Gansu	CN	12261
+Lianghekou	T	33.6904	104.4880	Gansu	CN	11653
+Liangdang Chengguanzhen	T	33.9097	106.3022	Gansu	CN	11477
+Lianhe	T	29.5932	108.4266	Chongqing	CN	11254
+Liaozi	T	31.8137	108.6423	Chongqing	CN	8744
+Liangzeng	T	28.8836	108.3916	Chongqing	CN	8673
+Lian	T	14.0336	120.6493	Calabarzon	PH	7496
+Liancourt	T	49.3303	2.4659	Hauts-de-France	FR	6758
+Liadjénoufla	T	6.8111	-5.7775	Sassandra-Marahoue	CI	4569
+Lianghe	T	33.1217	105.9195	Gansu	CN	4240
+Liagui	T	5.7454	-6.8576	Bas-Sassandra	CI	3891
+Lianhecun	T	24.5893	118.3390	Fujian	CN	2130
+Liangcunchang	T	28.4067	106.4244	Guizhou	CN	1671
+Lianovérgi	T	40.6353	22.5082	Mellersta Makedonien	GR	1345
+Liangyaping	T	27.7183	110.6708	Hunan	CN	1240
+Lianokládhion	T	38.9166	22.3034	Central Greece	GR	1085
+Lianshan	T	26.8036	109.7019	Hunan	CN	1000
+Liapádes	T	39.6692	19.7402	Ionian Islands	GR	879
+Liangsan	T	27.0917	108.9614	Hunan	CN	820
+Lian’aocun	T	26.4464	119.7870	Fujian	CN	760
+Lianzhuang	T	39.4100	117.7564	Tianjin	CN	728
+Liancourt-Saint-Pierre	T	49.2356	1.9094	Hauts-de-France	FR	612
+Liangjiang	T	27.9542	110.8667	Hunan	CN	610
+Liart	T	49.7682	4.3421	Grand Est	FR	522
+Liabeke	T	-8.7764	121.9269	East Nusa Tenggara	ID
+Liambo	T	-5.5571	12.2825	Cabinda	AO
+Lian	T	29.3046	89.5531	Tibet	CN
+Liancai	T	35.5598	105.8597	Ningxia	CN
+Liancheng	T	24.0519	105.0750	Yunnan	CN
+Liancheng	T	27.8926	116.3071	Jiangxi	CN
+Liancheng	T	28.4743	119.8533	Zhejiang	CN
+Lianchi	T	38.8815	115.4914	Hebei	CN
+Liancun	T	33.6110	113.4743	Henan	CN
+Liandonggang	T	29.0075	109.8823	Hunan	CN
+Liandu	T	23.5899	111.8207	Guangdong	CN
+Lianfa	T	47.3176	126.4894	Heilongjiang	CN
+Lianfeng	T	46.8962	125.8787	Heilongjiang	CN
+Liang	T	-8.8601	116.8293	West Nusa Tenggara	ID
+Liangbing	T	43.1833	128.7833	Jilin	CN
+Liangchahe	T	29.1757	109.7184	Hunan	CN
+Liangcun	T	23.9504	112.0140	Guangdong	CN
+Liangcun	T	26.5590	115.5761	Jiangxi	CN
+Liangdong	T	21.4995	110.3967	Guangdong	CN
+Liangduo	T	32.7764	120.3637	Jiangsu	CN
+Liangfang	T	27.2132	114.0389	Jiangxi	CN
+Liangguang	T	21.5667	110.5476	Guangdong	CN
+Lianghe	T	30.7044	111.9214	Hubei	CN
+Lianghe	T	38.3346	114.1580	Hebei	CN
+Lianghe	T	45.1609	128.7617	Heilongjiang	CN
+Lianghekou	T	29.4522	110.0258	Hunan	CN
+Lianghekou	T	30.8725	110.5749	Hubei	CN
+Lianghekou	T	33.3500	106.3500	Shaanxi	CN
+Lianghua	T	23.1173	114.6783	Guangdong	CN
+Lianghui	T	29.6353	107.1005	Chongqing	CN
+Liangjiang	T	25.3722	113.3000	Guangdong	CN
+Liangjiazi	T	42.7784	123.4854	Liaoning	CN
+Liangjing	T	23.0033	114.5671	Guangdong	CN
+Liangkou	T	23.7228	113.7311	Guangdong	CN
+Liangli	T	46.8642	127.7633	Heilongjiang	CN
+Lianglin	T	28.1578	109.3838	Hunan	CN
+Liangnong	T	29.9128	121.0747	Zhejiang	CN
+Liangongo	T	-11.6593	20.6930	Moxico	AO
+Liangpeng	T	31.5715	119.7469	Jiangsu	CN
+Liangqing	T	22.7391	108.3437	Guangxi	CN
+Liangshan	T	27.6724	114.9061	Jiangxi	CN
+Liangshan	T	33.0863	106.9426	Shaanxi	CN
+Liangshan	T	34.6208	108.1927	Shaanxi	CN
+Liangshan	T	35.8026	116.0974	Shandong	CN
+Liangshi	T	27.2064	111.7371	Hunan	CN
+Liangshui	T	32.3833	105.2183	Sichuan	CN
+Liangshui	T	40.9285	125.8531	Jilin	CN
+Liangshuihe	T	32.6463	111.4661	Hubei	CN
+Liangshuijing	T	29.2884	109.2764	Hubei	CN
+Liangshuikou	T	29.5414	110.0964	Hunan	CN
+Liangtian	T	23.5533	115.8501	Guangdong	CN
+Liangting	T	34.7887	107.4897	Shaanxi	CN
+Liangtouyang	T	28.1274	109.4860	Hunan	CN
+Liangtun	T	40.2114	122.5190	Liaoning	CN
+Liangwa	T	33.8459	112.9252	Henan	CN
+Liangwangzhuang	T	39.0268	116.9600	Tianjin	CN
+Liangwu	T	30.2680	108.8200	Hubei	CN
+Liangxi	T	22.3212	112.3366	Guangdong	CN
+Liangxu	T	32.4702	120.1141	Jiangsu	CN
+Liangying	T	23.2187	116.3563	Guangdong	CN
+Liangzhu	T	30.3793	120.0470	Zhejiang	CN
+Lianhe	T	23.2161	113.4077	Guangdong	CN
+Lianhe	T	23.7305	112.6538	Guangdong	CN
+Lianhe	T	28.3833	117.5833	Jiangxi	CN
+Lianhe	T	28.3892	117.6311	Jiangxi	CN
+Lianhe	T	31.6362	118.3152	Anhui	CN
+Lianhu	T	28.9955	116.5420	Jiangxi	CN
+Lianhu	T	34.2585	108.9242	Shaanxi	CN
+Lianhua	T	23.2626	112.6869	Guangdong	CN
+Lianhua	T	23.5759	116.8006	Guangdong	CN
+Lianhua	T	25.9436	112.2775	Hunan	CN
+Lianhua	T	28.1169	112.7664	Hunan	CN
+Lianhua	T	29.0729	119.0081	Zhejiang	CN
+Lianhua	T	29.6410	115.9793	Jiangxi	CN
+Lianhua	T	33.5977	113.8197	Henan	CN
+Lianhua	T	39.6333	99.1000	Gansu	CN
+Lianhua	T	45.5304	129.7897	Heilongjiang	CN
+Lianhua	T	46.3368	126.7802	Heilongjiang	CN
+Lianhua	T	46.9905	126.8096	Heilongjiang	CN
+Lianhuashan	T	29.6185	116.9925	Jiangxi	CN
+Lianhuasi	T	34.5246	109.8409	Shaanxi	CN
+Lianjiang	T	22.5902	113.0764	Guangdong	CN
+Lianjiang	T	25.1314	115.3929	Jiangxi	CN
+Lianjiang	T	26.2011	119.5349	Fujian	CN
+Lianjiangkou	T	24.0380	113.3107	Guangdong	CN
+Lianjiangkou	T	46.8618	130.3076	Heilongjiang	CN
+Lianlu	T	35.0144	103.7456	Gansu	CN
+Lianmai	T	24.0488	112.1545	Guangdong	CN
+Lianpeng	T	30.6552	111.2688	Hubei	CN
+Lianrao	T	23.7352	116.9806	Guangdong	CN
+Lianshang	T	23.5214	116.7934	Guangdong	CN
+Lianshi	T	30.7085	120.4167	Zhejiang	CN
+Liantan	T	22.9352	111.7237	Guangdong	CN
+Liantang	T	22.5667	114.1686	Guangdong	CN
+Liantang	T	22.9550	112.4531	Guangdong	CN
+Liantang	T	27.9239	118.5161	Fujian	CN
+Liantang	T	31.0117	121.0461	Shanghai	CN
+Lianxia	T	23.5005	116.7725	Guangdong	CN
+Lianyi	T	32.8995	120.2391	Jiangsu	CN
+Lianyun	T	27.6233	119.9842	Zhejiang	CN
+Lianyun	T	34.7319	119.4425	Jiangsu	CN
+Lianzhou	T	22.3187	113.2073	Guangdong	CN
+Lianzhou	T	22.6359	111.4340	Guangdong	CN
+Lianzhou	T	27.0457	114.2575	Jiangxi	CN
+Lianzhu	T	23.4084	101.7103	Yunnan	CN
+Lian’an	T	22.9126	115.2953	Guangdong	CN
+Liaobu	T	22.9999	113.8816	Guangdong	CN
+Liaodian	T	45.6326	127.0539	Heilongjiang	CN
+Liaogao	T	28.1700	109.1950	Guizhou	CN
+Liaohua	T	29.3931	115.9961	Jiangxi	CN
+Liaonan	T	29.3013	115.9688	Jiangxi	CN
+Liaoquan	T	39.3500	100.0333	Gansu	CN
+Liaotang	T	27.2752	114.5932	Jiangxi	CN
+Liaotun	T	41.4851	121.7679	Liaoning	CN
+Liaoyan	T	26.3692	119.4235	Fujian	CN
+Liaoyang	T	37.0798	113.3399	Shanxi	CN
+Liaoyuan	T	23.3329	116.1583	Guangdong	CN
+Liaoyuan	T	46.5446	125.8280	Heilongjiang	CN
+Liashkivka	T	49.0047	34.3930	Dnipropetrovsk	UA
+Liabäcken	a	61.9179	16.5023	Bjuråker, Hudiksvalls kommun	SE
+Liadammen	s	57.2006	12.8125	Fagered, Falkenbergs kommun	SE
+Lianetjärnen	s	59.1428	12.0966	Torrskog, Bengtsfors kommun	SE
+Lianetjärnet	s	58.8178	12.3943	Skållerud, Melleruds kommun	SE
+Lianetjärnet	s	59.0717	12.2406	Ärtemark, Bengtsfors kommun	SE
+Lianetjärnet	s	59.4647	11.9405	Holmedal, Årjängs kommun	SE
+Lianeälven	a	59.4443	11.9212	Holmedal, Årjängs kommun	SE
+Lianeälven	a	59.4891	12.0334	Karlanda, Årjängs kommun	SE
+Liaresjön	s	58.4127	11.8832	Herrestad, Uddevalla kommun	SE
+Liasjöbäcken	a	56.4394	13.9943	Osby kommun	SE
+Liasjön	s	56.4474	13.9883	Osby kommun	SE
+Liastjärnen	s	61.4826	13.0143	Särna, Älvdalens kommun	SE
+Liastubäcken	a	56.3510	14.2286	Örkened, Osby kommun	SE
+Liälven	a	60.1486	14.3385	Säfsnäs, Ludvika kommun	SE
+Liån	a	63.5675	13.9599	Offerdal, Krokoms kommun	SE
+Stor-Liasbäcken	a	61.7597	13.3027	Särna, Älvdalens kommun	SE
+Lia	a	45.7911	12.4778	Veneto	IT
+Lia-tjønna	s	63.0439	7.9876	Tingvoll, Møre og Romsdal	NO
+Liabekken	a	58.2177	7.8269	Kristiansand, Agder fylke	NO
+Liabekken	a	58.5646	6.1794	Eigersund, Rogaland fylke	NO
+Liabekken	a	58.5885	6.0537	Bjerkreim, Rogaland fylke	NO
+Liabekken	a	58.8584	5.9645	Sandnes, Rogaland fylke	NO
+Liabekken	a	59.5318	7.9215	Vinje, Telemark fylke	NO
+Liabekken	a	59.6583	6.5011	Sauda, Rogaland fylke	NO
+Liabekken	a	59.6923	6.0984	Etne, Vestland fylke	NO
+Liabekken	a	59.8091	6.0855	Kvinnherad, Vestland fylke	NO
+Liabekken	a	59.9409	10.4263	Bærum, Akershus fylke	NO
+Liabekken	a	60.1017	6.2088	Kvinnherad, Vestland fylke	NO
+Liabekken	a	60.2578	9.2660	Sigdal, Buskerud	NO
+Liabekken	a	60.2664	12.4598	Kongsvinger, Innlandet fylke	NO
+Liabekken	a	60.4684	8.3674	Hol, Buskerud	NO
+Liabekken	a	60.6758	8.7632	Ål, Buskerud	NO
+Liabekken	a	60.7586	9.6943	Sør-Aurdal, Innlandet fylke	NO
+Liabekken	a	60.7931	6.0353	Vaksdal, Vestland fylke	NO
+Liabekken	a	60.8188	8.8112	Gol, Buskerud	NO
+Liabekken	a	61.5445	9.8297	Sør-Fron, Innlandet fylke	NO
+Liabekken	a	61.6035	9.3267	Nord-Fron, Innlandet fylke	NO
+Liabekken	a	62.1788	9.6954	Folldal, Innlandet fylke	NO
+Liabekken	a	62.5056	8.9880	Sunndal, Møre og Romsdal	NO
+Liabekken	a	62.5747	10.2687	Tynset, Innlandet fylke	NO
+Liabekken	a	62.6005	10.1325	Tynset, Innlandet fylke	NO
+Liabekken	a	62.6284	8.5149	Sunndal, Møre og Romsdal	NO
+Liabekken	a	62.6882	10.2001	Rennebu, Trøndelag fylke	NO
+Liabekken	a	62.7464	8.6275	Sunndal, Møre og Romsdal	NO
+Liabekken	a	62.8613	8.2666	Tingvoll, Møre og Romsdal	NO
+Liabekken	a	62.8702	9.8208	Rennebu, Trøndelag fylke	NO
+Liabekken	a	62.9361	10.0567	Midtre Gauldal, Trøndelag fylke	NO
+Liabekken	a	63.0371	8.4378	Surnadal, Møre og Romsdal	NO
+Liabekken	a	63.0910	9.5031	Orkland, Trøndelag fylke	NO
+Liabekken	a	63.1019	9.2352	Rindal, Trøndelag fylke	NO
+Liabekken	a	63.2921	10.1359	Skaun, Trøndelag fylke	NO
+Liabekken	a	63.3658	10.4458	Trondheim, Trøndelag fylke	NO
+Liabekken	a	63.3816	9.1393	Heim, Trøndelag fylke	NO
+Liabekken	a	63.4358	11.1978	Stjørdal, Trøndelag fylke	NO
+Liabekken	a	63.5529	9.1004	Hitra, Trøndelag fylke	NO
+Liabekken	a	63.6726	11.0177	Levanger, Trøndelag fylke	NO
+Liabekken	a	63.7383	10.8720	Inderøy, Trøndelag fylke	NO
+Liabekken	a	63.7726	9.8993	Ørland, Trøndelag fylke	NO
+Liabekken	a	63.8631	10.2193	Åfjord, Trøndelag fylke	NO
+Liabekken	a	63.9683	11.0203	Steinkjer, Trøndelag fylke	NO
+Liabekken	a	63.9873	10.4079	Åfjord, Trøndelag fylke	NO
+Liabekken	a	64.3421	12.1518	Grong, Trøndelag fylke	NO
+Liabekken	a	64.7046	12.2991	Høylandet, Trøndelag fylke	NO
+Liabekken	a	64.8098	12.3395	Høylandet, Trøndelag fylke	NO
+Liabekken	a	64.8168	12.9499	Namsskogan, Trøndelag fylke	NO
+Liabekken	a	65.0616	12.4492	Bindal, Nordland fylke	NO
+Liabekken	a	69.0922	18.6339	Målselv, Troms fylke	NO
+Liabekken	a	69.1263	19.0985	Balsfjord, Troms fylke	NO
+Liabekken	a	69.4998	30.0883	Sør-Varanger, Finnmark fylke	NO
+Liabekkputten	s	60.8117	9.6537	Sør-Aurdal, Innlandet fylke	NO
+Liabekktjednet	s	60.8244	9.6483	Sør-Aurdal, Innlandet fylke	NO
+Liabergvatnet	s	60.5332	9.2289	Nesbyen, Buskerud	NO
+Liabrevatnet	s	61.6388	7.9089	Lom, Innlandet fylke	NO
+Liadalselva	a	62.2469	6.0295	Ørsta, Møre og Romsdal	NO
+Liadammen	s	59.2826	10.2408	Sandefjord, Vestfold fylke	NO
+Liadova	a	48.4903	27.6037	Vinnytsia oblast	UA
+Liadøla	a	61.5687	7.2507	Luster, Vestland fylke	NO
+Liaelva	a	59.9990	5.6720	Tysnes, Vestland fylke	NO
+Liaelva	a	61.5728	5.5770	Kinn, Vestland fylke	NO
+Liaelva	a	62.0434	6.9966	Stranda, Møre og Romsdal	NO
+Liaelva	a	64.0692	10.1497	Åfjord, Trøndelag fylke	NO
+Liaelva	a	69.3730	18.8451	Balsfjord, Troms fylke	NO
+Liaelva	s	62.9454	8.0456	Gjemnes, Møre og Romsdal	NO
+Liafallet	a	63.7964	9.8319	Ørland, Trøndelag fylke	NO
+Liagaun River	a	52.3333	-7.3667	Munster	IE
+Liagroi	a	60.7389	6.6110	Voss, Vestland fylke	NO
+Liagrova	a	61.2906	5.8137	Sunnfjord, Vestland fylke	NO
+Liagrova	a	61.5775	5.7790	Sunnfjord, Vestland fylke	NO
+Liagrova	a	62.0413	7.0043	Stranda, Møre og Romsdal	NO
+Liagrova	a	62.3613	6.7792	Sykkylven, Møre og Romsdal	NO
+Liagrova	a	62.4291	6.9400	Fjord, Møre og Romsdal	NO
+Liagrove	a	61.6793	8.2461	Lom, Innlandet fylke	NO
+Liagrovi	a	60.8246	7.5251	Aurland, Vestland fylke	NO
+Liagrovi	a	60.9022	7.3525	Aurland, Vestland fylke	NO
+Liagrovi	a	61.1181	6.7880	Vik, Vestland fylke	NO
+Liagrovi	a	61.2583	7.0850	Sogndal, Vestland fylke	NO
+Liagrovi	a	61.4424	7.4054	Luster, Vestland fylke	NO
+Liagrøvene	a	61.9411	5.5692	Stad, Vestland fylke	NO
+Liahovdtjørni	s	60.9063	7.6579	Lærdal, Vestland fylke	NO
+Liahovdvatnet	s	60.9054	7.6340	Lærdal, Vestland fylke	NO
+Liakamvatna	s	64.5471	11.7455	Namsos, Trøndelag fylke	NO
+Liakanjoki	a	65.8111	24.2592	Kemi-Tornio, Lappland	FI
+Liakanjoki	a	66.8333	24.2167	Lappland	FI
+Liakjosen	a	69.2615	18.5371	Målselv, Troms fylke	NO
+Lialompolo	s	66.4784	24.3435	Lappland	FI
+Lialona	s	61.5761	5.7808	Sunnfjord, Vestland fylke	NO
+Liamyrbekken	a	63.0342	9.6752	Orkland, Trøndelag fylke	NO
+Liane	a	50.7290	1.5945	Pas-de-Calais, Hauts-de-France	FR
+Lianelva,vestre	a	59.5260	10.0156	Holmestrand, Vestfold fylke	NO
+Lianetjenn	s	59.0301	9.3654	Bamble, Telemark fylke	NO
+Lianjärvi	s	64.6024	26.4709	Oulu, Norra Österbotten	FI
+Lianlampi	s	65.3519	27.8699	Oulunkaari, Norra Österbotten	FI
+Lianloken	s	68.8303	18.2386	Bardu, Troms fylke	NO
+Lianoja	a	61.0564	24.6847	Hämeenlinna, Egentliga Tavastland	FI
+Lianoja	a	64.6009	26.4689	Oulu, Norra Österbotten	FI
+Lianoja	a	65.3353	27.8663	Oulunkaari, Norra Österbotten	FI
+Lianopótamos Réma	a	39.9167	22.0833		GR
+Liansbekken	a	58.1782	7.4941	Lindesnes, Agder fylke	NO
+Liansbekken	a	59.2078	8.7395	Drangedal, Telemark fylke	NO
+Lianselva	a	63.0041	7.5474	Averøy, Møre og Romsdal	NO
+Lianstjødna	s	58.2269	6.5159	Flekkefjord, Agder fylke	NO
+Lianstjønn	s	58.5812	7.8175	Evje og Hornnes, Agder fylke	NO
+Lianstjønn	s	59.0617	8.2933	Fyresdal, Telemark fylke	NO
+Lianstjørnane	s	58.5904	8.2293	Froland, Agder fylke	NO
+Liansvannet	s	58.0703	7.3121	Lindesnes, Agder fylke	NO
+Liansvatnet	s	58.5263	7.2737	Hægebostad, Agder fylke	NO
+Liantjønna	s	58.0765	7.7153	Kristiansand, Agder fylke	NO
+Liantjønna	s	58.0850	6.9515	Farsund, Agder fylke	NO
+Liantjønna	s	58.1498	8.0755	Kristiansand, Agder fylke	NO
+Liantjønna	s	64.9123	11.1409	Nærøysund, Trøndelag fylke	NO
+Lianvannsbekken	a	63.3961	10.3184	Trondheim, Trøndelag fylke	NO
+Lianvatnet	s	63.4007	10.3168	Trondheim, Trøndelag fylke	NO
+Liapatórrema	a	38.7966	22.6850	Central Greece	GR
+Liarbekk	a	59.6172	9.1008	Notodden, Telemark fylke	NO
+Liarbekken	a	58.6018	6.3560	Eigersund, Rogaland fylke	NO
+Liarbekken	a	59.9327	9.3602	Rollag, Buskerud	NO
+Liarejuvbekken	a	59.8017	6.0800	Kvinnherad, Vestland fylke	NO
+Liarelva	a	59.8046	5.9873	Kvinnherad, Vestland fylke	NO
+Liarevatnet	s	59.8016	6.0013	Kvinnherad, Vestland fylke	NO
+Liarosputten	s	60.7206	9.6027	Sør-Aurdal, Innlandet fylke	NO
+Liarosputten	s	60.7288	9.7432	Sør-Aurdal, Innlandet fylke	NO
+Liarstaulbekken	a	60.0643	8.9178	Tinn, Telemark fylke	NO
+Liarstrandvatnet	s	59.2587	6.4732	Hjelmeland, Rogaland fylke	NO
+Liarstølvatnet	s	59.2812	6.4535	Hjelmeland, Rogaland fylke	NO
+Liartjørni	s	59.9145	9.3233	Rollag, Buskerud	NO
+Liarvatnet	s	59.0588	6.1361	Strand, Rogaland fylke	NO
+Liaråna	a	59.0487	6.1187	Strand, Rogaland fylke	NO
+Liasetbekken	a	60.5853	6.7816	Voss, Vestland fylke	NO
+Liasetertjønna	s	63.6914	10.4255	Indre Fosen, Trøndelag fylke	NO
+Liasetevatnet	s	60.0271	6.5025	Ullensvang, Vestland fylke	NO
+Liasetgrovi	a	61.0302	6.5051	Vik, Vestland fylke	NO
+Liastemmen	s	59.1717	5.2214	Karmøy, Rogaland fylke	NO
+Liastølsvatnet	s	61.4393	5.7504	Sunnfjord, Vestland fylke	NO
+Liastølsåne	a	61.0923	8.8600	Vestre Slidre, Innlandet fylke	NO
+Liastøltjørna	s	59.3542	6.2744	Suldal, Rogaland fylke	NO
+Liasæterbekken	a	61.9068	8.9786	Vågå, Innlandet fylke	NO
+Liatjenna	s	58.9223	9.4205	Kragerø, Telemark fylke	NO
+Liatjernet	s	61.3733	8.9770	Øystre Slidre, Innlandet fylke	NO
+Liatjønn	s	64.7442	11.6551	Nærøysund, Trøndelag fylke	NO
+Liatjønna	s	62.6352	10.2151	Tynset, Innlandet fylke	NO
+Liatjønna	s	62.7761	7.0364	Hustadvika, Møre og Romsdal	NO
+Liatjønna	s	62.9314	8.1900	Tingvoll, Møre og Romsdal	NO
+Liatjønna	s	62.9899	10.0015	Orkland, Trøndelag fylke	NO
+Liatjønnbekken	a	64.0147	12.1386	Steinkjer, Trøndelag fylke	NO
+Liatjørn	s	58.6643	5.9102	Bjerkreim, Rogaland fylke	NO
+Liatjørn	s	59.5778	5.3662	Sveio, Vestland fylke	NO
+Liatjørna	s	58.4902	5.9406	Eigersund, Rogaland fylke	NO
+Liatjørna	s	59.9798	5.4315	Tysnes, Vestland fylke	NO
+Liatjørna	s	60.4629	5.4196	Bergen, Vestland fylke	NO
+Liatjørna	s	62.6371	9.7332	Oppdal, Trøndelag fylke	NO
+Liatjørna	s	63.2155	8.0923	Aure, Møre og Romsdal	NO
+Liatjørna	s	63.4026	9.5614	Orkland, Trøndelag fylke	NO
+Liatjørna	s	63.6103	8.9378	Hitra, Trøndelag fylke	NO
+Liatjørna	s	64.0193	12.1380	Steinkjer, Trøndelag fylke	NO
+Liatjørna	s	65.1466	12.6795	Bindal, Nordland fylke	NO
+Liatjørna	s	67.4944	14.8470	Bodø, Nordland fylke	NO
+Liatjørnet,nedre	s	61.3533	9.8271	Gausdal, Innlandet fylke	NO
+Liatjørnet,øvre	s	61.3580	9.8255	Gausdal, Innlandet fylke	NO
+Liatjørni	s	61.7827	9.2805	Vågå, Innlandet fylke	NO
+Liaudelė	a	55.5893	23.8207	Radviliškis, Šiauliai	LT
+Liaudė	a	55.4646	24.0542		LT
+Liaudė	a	55.5941	23.8363	Radviliškis, Šiauliai	LT
+Liaukava	a	55.5928	23.7589	Radviliškis, Šiauliai	LT
+Liaušupis	a	55.0175	22.7473	Sakiai, Marijampolė	LT
+Liaušė	a	55.5799	24.1735	Panevėžys District Municipality, Panevėžys	LT
+Liavadbekken	a	62.9741	8.8014	Surnadal, Møre og Romsdal	NO
+Liavassbekken	a	63.1645	9.8345	Orkland, Trøndelag fylke	NO
+Liavatna	s	64.5367	11.7295	Overhalla, Trøndelag fylke	NO
+Liavatna	s	65.0552	12.0043	Nærøysund, Trøndelag fylke	NO
+Liavatnet	s	58.4345	6.1336	Eigersund, Rogaland fylke	NO
+Liavatnet	s	59.5546	5.4147	Sveio, Vestland fylke	NO
+Liavatnet	s	60.3375	5.0652	Øygarden, Vestland fylke	NO
+Liavatnet	s	60.3697	5.2535	Bergen, Vestland fylke	NO
+Liavatnet	s	60.4724	5.3398	Bergen, Vestland fylke	NO
+Liavatnet	s	60.5365	9.2357	Nesbyen, Buskerud	NO
+Liavatnet	s	60.6142	5.3786	Alver, Vestland fylke	NO
+Liavatnet	s	61.4889	5.5179	Sunnfjord, Vestland fylke	NO
+Liavatnet	s	61.6207	5.3121	Kinn, Vestland fylke	NO
+Liavatnet	s	61.8427	7.7434	Skjåk, Innlandet fylke	NO
+Liavatnet	s	62.7737	7.0505	Hustadvika, Møre og Romsdal	NO
+Liavatnet	s	63.0317	8.4486	Surnadal, Møre og Romsdal	NO
+Liavatnet	s	63.0358	9.3765	Rindal, Trøndelag fylke	NO
+Liavatnet	s	63.1713	9.8480	Orkland, Trøndelag fylke	NO
+Liavatnet	s	63.4993	10.9737	Stjørdal, Trøndelag fylke	NO
+Liavatnet	s	63.5951	8.6779	Hitra, Trøndelag fylke	NO
+Liavatnet	s	63.5981	10.7841	Frosta, Trøndelag fylke	NO
+Liavatnet	s	63.7832	9.8206	Ørland, Trøndelag fylke	NO
+Liavatnet	s	64.0575	11.3145	Steinkjer, Trøndelag fylke	NO
+Liavatnet	s	64.1854	11.8059	Steinkjer, Trøndelag fylke	NO
+Liavatnet	s	64.8537	12.0077	Nærøysund, Trøndelag fylke	NO
+Liavikelva	a	61.4344	5.0339	Askvoll, Vestland fylke	NO
+Liaåe	a	62.2393	8.7571	Lesja, Innlandet fylke	NO
+Liaåi	a	59.9887	9.3099	Rollag, Buskerud	NO
+Liaåna	a	58.9228	5.8193	Sandnes, Rogaland fylke	NO
+Liaåni	a	60.6833	9.0167	Gol, Buskerud	NO
+Liävdoojävri	s	68.9680	26.9997	Pohjois-Lappi, Lappland	FI
+Liåa	a	65.6161	12.3819	Vevelstad, Nordland fylke	NO
+Liåi	a	59.2965	8.0987	Fyresdal, Telemark fylke	NO
+Liåvatnet	s	65.6181	12.4166	Vevelstad, Nordland fylke	NO
+Loch Liath	s	57.2333	-4.7500	Highland, Skottland	GB
+Nedre Lians Hatjønn	s	58.1133	7.8481	Kristiansand, Agder fylke	NO
+Øvre Lians-hatjønn	s	58.1152	7.8477	Kristiansand, Agder fylke	NO
+Lia	o	56.9938	12.7606	Vessige, Falkenbergs kommun	SE
+Lia	o	57.1983	12.8152	Fagered, Falkenbergs kommun	SE
+Lia	o	57.3588	12.3221	Idala, Kungsbacka kommun	SE
+Lia	o	58.7739	12.0909	Järbo, Färgelanda kommun	SE
+Lia	o	59.4590	15.3293	Frövi, Lindesbergs kommun	SE
+Lia	o	59.5229	16.1556	Munktorp, Köpings kommun	SE
+Lia	o	61.7602	17.0176	Hög, Hudiksvalls kommun	SE
+Liaboda	o	56.1710	14.1338	Knislinge, Östra Göinge kommun	SE
+Liabäck	o	57.9275	13.9093	Nykyrka, Mullsjö kommun	SE
+Liagärde	o	56.3479	12.8892	Hjärnarp, Ängelholms kommun	SE
+Liagärde	o	57.2072	12.4548	Skällinge, Varbergs kommun	SE
+Liagärde	o	57.5755	12.6378	Hyssna, Marks kommun	SE
+Liagärdet	o	58.3864	13.3491	Synnerby, Skara kommun	SE
+Liagård	o	56.6135	13.0399	Eldsberga, Halmstads kommun	SE
+Liagård	o	56.8612	14.6661	Bergunda, Växjö kommun	SE
+Liagården	o	56.7346	13.9950	Södra Ljunga, Ljungby kommun	SE
+Liagården	o	56.8096	14.6942	Vederslöv, Växjö kommun	SE
+Liagården	o	57.0701	12.3982	Spannarp, Varbergs kommun	SE
+Liagården	o	57.1107	12.4245	Grimeton, Varbergs kommun	SE
+Liagården	o	61.9067	17.1171	Harmånger, Nordanstigs kommun	SE
+Liahult	o	58.3217	14.0853	Värsås, Skövde kommun	SE
+Lian	o	59.4297	12.1416	Silbodal, Årjängs kommun	SE
+Liane	o	58.4276	11.7312	Foss, Munkedals kommun	SE
+Liane	o	58.5498	11.6962	Hede, Munkedals kommun	SE
+Liane	o	58.5677	11.7796	Hede, Munkedals kommun	SE
+Liane	o	58.6028	11.6115	Svarteborg, Munkedals kommun	SE
+Liane	o	58.6601	11.9809	Rännelanda, Färgelanda kommun	SE
+Liane	o	58.6893	11.5151	Mo, Tanums kommun	SE
+Liane	o	58.7589	12.2443	Dalskog, Melleruds kommun	SE
+Liane	o	59.0469	11.9571	Håbol, Dals-Ed kommun	SE
+Liane	o	59.0662	12.2382	Ärtemark, Bengtsfors kommun	SE
+Liane	o	59.1448	12.0919	Torrskog, Bengtsfors kommun	SE
+Liane	o	59.2849	12.2872	Sillerud, Årjängs kommun	SE
+Liane	o	59.4577	11.9337	Holmedal, Årjängs kommun	SE
+Liane	o	59.4939	12.0433	Karlanda, Årjängs kommun	SE
+Liane	o	59.6943	13.1373	Västra Ämtervik, Sunne kommun	SE
+Liane	o	59.8256	11.9977	Skillingmark, Eda kommun	SE
+Lianekas	o	58.5651	11.7742	Hede, Munkedals kommun	SE
+Lianekasen	o	58.4279	11.7367	Foss, Munkedals kommun	SE
+Lians	o	61.7556	16.2236	Järvsö, Ljusdals kommun	SE
+Liared	o	57.2081	12.4055	Stamnared, Varbergs kommun	SE
+Liared	o	57.8396	13.6530	Liared, Ulricehamns kommun	SE
+Liarsbofall	o	59.7640	16.0913	Ramnäs, Surahammars kommun	SE
+Liarum	o	55.9494	13.8327	Linderöd, Kristianstads kommun	SE
+Lias	o	59.9100	16.2796	Västerfärnebo, Sala kommun	SE
+Lias	o	66.0120	22.0003	Råneå, Luleå kommun	SE
+Liases	o	60.6625	16.7966	Sandviken, Sandvikens kommun	SE
+Liases	o	60.6761	16.6668	Ovansjö, Sandvikens kommun	SE
+Liastugan	o	58.1737	13.5209	Marka, Falköpings kommun	SE
+Liatorp	o	55.6471	14.2358	Södra Mellby, Simrishamns kommun	SE
+Liatorp	o	56.2684	15.4658	Hjortsberga, Ronneby kommun	SE
+Liatorp	o	56.5779	14.3233	Virestad, Älmhults kommun	SE
+Liatorp	o	56.6682	14.2464	Stenbrohult, Älmhults kommun	SE
+Liatorp	o	57.0160	14.5992	Moheda, Alvesta kommun	SE
+Liavangen	o	56.6054	13.9286	Göteryd, Älmhults kommun	SE
+Liängsbacken	o	56.9248	13.9140	Berga, Ljungby kommun	SE
+Liåker	o	59.0875	18.2302	Österhaninge, Haninge kommun	SE
+Nedre Lia	o	57.1764	12.5566	Skällinge, Varbergs kommun	SE
+Norra Lian	o	59.6500	12.1000	Eda kommun	SE
+Norra Liarp	o	58.0265	14.7283	Adelöv, Tranås kommun	SE
+Stora Liane	o	58.8130	12.3789	Skållerud, Melleruds kommun	SE
+Stora Liarsbo	o	59.7612	16.0905	Ramnäs, Surahammars kommun	SE
+Södra Lian	o	59.6333	12.1000	Eda kommun	SE
+Södra Liarp	o	57.9598	14.7189	Adelöv, Tranås kommun	SE
+Övre Lia	o	57.1707	12.5712	Skällinge, Varbergs kommun	SE
+Lia	o	61.6500	9.6500	Nord-Fron, Innlandet fylke	NO	248
+Lia	o	58.1321	7.7140	Kristiansand, Agder fylke	NO
+Lia	o	58.3833	8.6667	Grimstad, Agder fylke	NO
+Lia	o	59.0291	9.8451	Larvik, Vestfold fylke	NO
+Lia	o	59.0292	10.1457	Larvik, Vestfold fylke	NO
+Lia	o	59.6490	10.2586	Holmestrand, Vestfold fylke	NO
+Lia	o	61.0833	4.8333	Solund, Vestland fylke	NO
+Lia	o	61.9167	5.9000	Stad, Vestland fylke	NO
+Lia	o	62.6333	9.7833	Oppdal, Trøndelag fylke	NO
+Lia	o	66.4333	13.1500	Lurøy, Nordland fylke	NO
+Liabakken	o	59.2621	10.4472	Vestfold fylke	NO
+Liabygda	o	61.0175	9.9259	Nordre Land, Innlandet fylke	NO
+Liabygda	o	62.5623	7.8264	Rauma, Møre og Romsdal	NO
+Liabø	o	59.4833	6.0333	Vindafjord, Rogaland fylke	NO
+Liabøen	o	63.1192	8.3075	Heim, Trøndelag fylke	NO
+Liabøen	o	63.1225	8.3159	Heim, Trøndelag fylke	NO
+Liadalen	o	62.2409	5.9992	Ørsta, Møre og Romsdal	NO
+Liagardan	o	60.6945	9.0305	Gol, Buskerud	NO
+Liagardane	o	60.6591	8.6377	Ål, Buskerud	NO
+Liagrend	o	59.3667	9.2621	Midt-Telemark, Telemark fylke	NO
+Liagrenda	o	61.4386	10.1363	Ringebu, Innlandet fylke	NO
+Liagrenda	o	63.1038	9.2970	Rindal, Trøndelag fylke	NO
+Liagrendi	o	60.8660	9.4539	Sør-Aurdal, Innlandet fylke	NO
+Liahåggån	o	63.6697	10.5928	Indre Fosen, Trøndelag fylke	NO
+Liakka	o	65.8946	24.2396	Kemi-Tornio, Lappland	FI
+Lialøkka	o	59.6478	10.2583	Holmestrand, Vestfold fylke	NO
+Lian	o	58.0765	7.3308	Lindesnes, Agder fylke	NO
+Lian	o	62.1235	10.5347	Alvdal, Innlandet fylke	NO
+Lian	o	63.3500	9.0000	Heim, Trøndelag fylke	NO
+Lian	o	63.4008	10.3010	Trondheim, Trøndelag fylke	NO
+Lian	o	65.8333	13.3500	Vefsn, Nordland fylke	NO
+Lian	o	70.4880	24.2960	Hammerfest, Finnmark fylke	NO
+Liane	o	58.7500	8.5500	Åmli, Agder fylke	NO
+Liangrenda	o	59.6863	9.1001	Notodden, Telemark fylke	NO
+Liaplassatn	o	60.7864	9.6719	Sør-Aurdal, Innlandet fylke	NO
+Liaset	o	60.4904	8.8858	Nesbyen, Buskerud	NO
+Liastølane	o	60.8667	9.4000	Sør-Aurdal, Innlandet fylke	NO
+Liabäckaviken	v	57.9331	13.9036	Nykyrka, Mullsjö kommun	SE
+Lian	v	59.6788	17.5078	Övergran, Håbo kommun	SE
+Lianeviken	v	58.7567	12.2364	Dalskog, Melleruds kommun	SE
+Liarpaviken	v	58.0249	14.7337	Adelöv, Tranås kommun	SE
+Liaviken	v	59.4422	15.3514	Frövi, Lindesbergs kommun	SE
+Liåkersviken	v	59.0863	18.2373	Österhaninge, Haninge kommun	SE

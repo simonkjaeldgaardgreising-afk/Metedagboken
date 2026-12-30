@@ -1,0 +1,69 @@
+Härnösand	T	62.6469	17.9051	Härnösands kommun	SE	25012
+Harnoli	T	32.2787	71.5543	Punjab	PK	15669
+Harnai	T	30.1008	67.9382	Baluchistan	PK	14277
+Harnes	T	50.4464	2.9048	Hauts-de-France	FR	13569
+Harnai	T	17.8134	73.0967	Maharashtra	IN	7144
+Hărnicești	T	47.7821	23.8866	Maramureș	RO	709
+Harndrup	T	55.4666	10.0216	Syddanmark	DK	652
+Harnträsket	s	65.4333	21.7333	Norrbotten	SE
+Harnäsfjorden	s	59.2426	12.2629	Vårvik, Årjängs kommun	SE
+Härnalamp	s	62.1264	15.3475	Ytterhogdal, Härjedalens kommun	SE
+Härnbosjön	s	61.1333	16.7167	Gävleborg	SE
+Härnebosjön	s	61.1221	16.7485	Skog, Söderhamns kommun	SE
+Härnen	s	60.7418	16.4664	Ovansjö, Sandvikens kommun	SE
+Härngöl	s	57.9602	15.9290	Horn, Kinda kommun	SE
+Härnsjön	s	57.9555	15.9361	Hycklinge, Kinda kommun	SE
+Härnumsgölen	s	57.9987	16.4161	Västra Ed, Västerviks kommun	SE
+Härnäsbäcken	a	63.5590	19.0052	Gideå, Örnsköldsviks kommun	SE
+Härnån	a	62.0106	16.4480	Bjuråker, Hudiksvalls kommun	SE
+Härnösandstjärnarna	s	61.7423	15.3190	Färila, Ljusdals kommun	SE
+Stora Härnösandstjärnen	s	61.7347	15.3208	Los, Ljusdals kommun	SE
+Harnesbekken	a	58.7365	8.5394	Åmli, Agder fylke	NO
+Harnzer Trekfeart	a	53.1939	5.6255	Friesland	NL
+Hårnfjellvatnet	s	65.1051	11.8763	Leka, Trøndelag fylke	NO
+Harnesta	o	59.5302	16.1166	Munktorp, Köpings kommun	SE
+Harnäs	o	57.5626	16.5270	Misterhult, Oskarshamns kommun	SE
+Harnäs	o	57.6214	16.3326	Hjorted, Västerviks kommun	SE
+Harnäs	o	59.1896	12.8702	Kila, Säffle kommun	SE
+Harnäs	o	59.2561	12.2666	Sillerud, Årjängs kommun	SE
+Harnäs	o	59.8165	17.2064	Nysätra, Enköpings kommun	SE
+Harnäs	o	59.8987	15.6514	Skinnskatteberg, Skinnskattebergs kommun	SE
+Harnäs	o	60.1524	15.2377	Norrbärke, Smedjebackens kommun	SE
+Harnäs	o	60.2877	12.7422	Östmark, Torsby kommun	SE
+Harnäs	o	60.6481	17.3775	Älvkarleby kommun	SE
+Harnäs	o	66.3062	18.1023	Arjeplog, Arjeplogs kommun	SE
+Harnäset	o	59.5282	12.4828	Glava, Arvika kommun	SE
+Harnäset	o	59.8398	19.0353	Björkö-Arholma, Norrtälje kommun	SE
+Harnäsudden	o	59.8374	19.0343	Björkö-Arholma, Norrtälje kommun	SE
+Härna	o	57.8454	13.2389	Härna, Ulricehamns kommun	SE
+Härna	o	57.9525	15.9306	Hycklinge, Kinda kommun	SE
+Härna	o	58.4655	15.5242	Vreta kloster, Linköpings kommun	SE
+Härnebo	o	61.1352	16.7575	Skog, Söderhamns kommun	SE
+Härnebo kvarn	o	61.1102	16.7652	Skog, Söderhamns kommun	SE
+Härnemad	o	57.7535	13.5001	Hössna, Ulricehamns kommun	SE
+Härnestad	o	55.8957	14.2197	Åhus, Kristianstads kommun	SE
+Härnestadgård	o	55.8985	14.1680	Everöd, Kristianstads kommun	SE
+Härnestadgård	o	55.9001	14.1953	Åhus, Kristianstads kommun	SE
+Härnevi	o	59.7333	17.0833	Enköpings kommun	SE
+Härnevi kvarn	o	59.7332	17.0607	Härnevi, Enköpings kommun	SE
+Härnhult	o	56.9568	13.3838	Långaryd, Hylte kommun	SE
+Härninge	o	56.1767	12.9177	Ausås, Ängelholms kommun	SE
+Härninge gård	o	56.1775	12.9400	Ausås, Ängelholms kommun	SE
+Härningsfält	o	56.1733	12.9358	Ausås, Ängelholms kommun	SE
+Härnshult	o	57.9569	15.9407	Hycklinge, Kinda kommun	SE
+Härnum	o	57.9948	16.4321	Västra Ed, Västerviks kommun	SE
+Härnäs	o	56.2568	15.5635	Fridlevstad, Karlskrona kommun	SE
+Härnäs	o	56.3330	14.7087	Ringamåla, Karlshamns kommun	SE
+Härnö	o	59.2490	17.2666	Kärnbo, Strängnäs kommun	SE
+Hårnacka	o	59.7834	18.7466	Estuna, Norrtälje kommun	SE
+Hårnackalund	o	59.7776	18.7641	Estuna, Norrtälje kommun	SE
+Lilla Härna	o	57.9412	15.9285	Hycklinge, Kinda kommun	SE
+Lilla Härnbergsstugan	o	58.9034	17.4550	Västerljung, Trosa kommun	SE
+Lilla Härnevi	o	59.7209	17.0928	Härnevi, Enköpings kommun	SE
+Stora Härnbergsstugan	o	58.9044	17.4545	Västerljung, Trosa kommun	SE
+Stora Härnevi	o	59.7278	17.0729	Härnevi, Enköpings kommun	SE
+Harnäsviken	v	59.2517	12.2691	Sillerud, Årjängs kommun	SE
+Harnäsviken	v	59.8985	15.6483	Skinnskatteberg, Skinnskattebergs kommun	SE
+Härnas-viken	v	62.7972	18.0260	Nora, Kramfors kommun	SE
+Härnösandsviken	v	61.7349	15.3069	Los, Ljusdals kommun	SE
+Härnöviken	v	59.2458	17.2746	Kärnbo, Strängnäs kommun	SE

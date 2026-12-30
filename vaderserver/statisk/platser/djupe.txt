@@ -1,0 +1,320 @@
+Djupe floe	s	57.2804	16.3180	Döderhult, Oskarshamns kommun	SE
+Djupe floe	s	57.6816	13.8022	Mulseryd, Jönköpings kommun	SE
+Djupebäck	a	56.4783	15.6539	Vissefjärda, Emmaboda kommun	SE
+Djupebäck	a	58.7934	11.7918	Krokstad, Munkedals kommun	SE
+Djupedalsbäcken	a	58.4457	13.3326	Hangelösa, Götene kommun	SE
+Djupedalsbäcken	a	58.9383	14.1246	Amnehärad, Gullspångs kommun	SE
+Djupedalsbäcken	a	59.4816	11.9691	Holmedal, Årjängs kommun	SE
+Djupedalsbäcken	a	59.4901	14.5320	Karlskoga kommun	SE
+Djupedalsbäcken	a	59.6710	13.8047	Nyed, Karlstads kommun	SE
+Djupedalsbäcken	a	59.7581	13.5657	Övre Ullerud, Forshaga kommun	SE
+Djupedalsdammen	s	57.6439	11.7439	Styrsö, Göteborgs kommun	SE
+Djupedalssjön	s	58.0410	11.9956	Ucklum, Stenungsunds kommun	SE
+Djupedalstjärnet	s	59.7440	12.7360	Arvika kommun	SE
+Djupedalsån	a	58.2332	11.9763	Grinneröd, Uddevalla kommun	SE
+Djupedan	a	63.6499	15.2215	Hammerdal, Strömsunds kommun	SE
+Djupedrågen	a	59.3059	12.3874	Sillerud, Årjängs kommun	SE
+Djupegyl	s	56.3287	14.9547	Hällaryd, Karlshamns kommun	SE
+Djupegyl	s	56.3383	14.9999	Åryd, Karlshamns kommun	SE
+Djupegöl	s	56.8797	15.2644	Herråkra, Uppvidinge kommun	SE
+Djupegöl	s	57.1875	14.6916	Asa, Växjö kommun	SE
+Djupegöl	s	57.2057	14.6740	Asa, Växjö kommun	SE
+Djupegöl	s	57.2565	15.9557	Mörlunda, Hultsfreds kommun	SE
+Djupegöl	s	57.4742	13.9756	Åker, Vaggeryds kommun	SE
+Djupegölen	s	57.2520	15.2903	Näshult, Vetlanda kommun	SE
+Djupemar	s	57.1102	16.6055	Mönsterås kommun	SE
+Djupen	s	57.0447	15.7062	Älghult, Uppvidinge kommun	SE
+Djupen	s	58.6963	15.5165	Hällestad, Finspångs kommun	SE
+Djupen	s	59.7241	16.1105	Ramnäs, Surahammars kommun	SE
+Djupen	s	60.0020	16.0036	Karbenning, Norbergs kommun	SE
+Djupen	s	60.0558	15.7791	Norberg, Norbergs kommun	SE
+Djupen	s	60.1116	15.8056	Norberg, Norbergs kommun	SE
+Djupen	s	60.3036	12.5854	Östmark, Torsby kommun	SE
+Djupenatjärnen	s	57.7948	12.8021	Sandhult, Borås kommun	SE
+Djupepöl	s	59.1548	12.6949	Mo, Åmåls kommun	SE
+Djupesjö	s	58.8037	11.7827	Gesäter, Dals-Ed kommun	SE
+Djupesjön	s	57.9780	12.0008	Romelanda, Kungälvs kommun	SE
+Djupet	s	55.7162	13.9731	Andrarum, Tomelilla kommun	SE
+Djupet	s	59.4285	16.6412	Jäder, Eskilstuna kommun	SE
+Djupetjärnen	s	57.6594	12.3259	Härryda kommun	SE
+Djupetjärnen	s	58.6118	11.8542	Krokstad, Munkedals kommun	SE
+Djupetjärnen	s	58.7136	11.6993	Krokstad, Munkedals kommun	SE
+Djupetjärnet	s	58.8329	12.0926	Ödskölt, Bengtsfors kommun	SE
+Djupetjärnet	s	58.9611	12.0328	Håbol, Dals-Ed kommun	SE
+Djupetjärnsbäcken	a	58.8264	12.1025	Ödskölt, Bengtsfors kommun	SE
+Djupeträskesjön	s	57.2695	16.3648	Döderhult, Oskarshamns kommun	SE
+Djupevassefjärden	s	57.1040	16.5931	Mönsterås kommun	SE
+Djupevatten	s	58.0306	12.0226	Spekeröd, Stenungsunds kommun	SE
+Djupevatten	s	58.1227	12.0094	Ucklum, Stenungsunds kommun	SE
+Djupevatten	s	58.1244	12.0351	Hjärtum, Lilla Edets kommun	SE
+Djupevatten	s	58.6774	11.4413	Tanum, Tanums kommun	SE
+Lilla Djupen	s	59.9731	15.5539	Söderbärke, Smedjebackens kommun	SE
+Lilla Djupesjö	s	58.8098	11.7766	Töftedal, Dals-Ed kommun	SE
+Norra Djupetjärnen	s	59.2045	14.6355	Kvistbro, Lekebergs kommun	SE
+Stora Djupen	s	59.9822	15.5460	Söderbärke, Smedjebackens kommun	SE
+Södra Djupetjärnen	s	59.2017	14.6297	Kvistbro, Lekebergs kommun	SE
+Västra Djupedalstjärnen	s	59.5091	14.5324	Karlskoga kommun	SE
+Östra Djupedalstjärnen	s	59.5099	14.5404	Karlskoga kommun	SE
+Djupebekk	a	59.4574	9.2607	Midt-Telemark, Telemark fylke	NO
+Djupebekken	a	58.5561	6.3294	Lund, Rogaland fylke	NO
+Djupebekken	a	68.7021	16.2834	Kvæfjord, Troms fylke	NO
+Djupebottjernet	s	61.2857	8.5225	Vang, Innlandet fylke	NO
+Djupebottvatnet	s	60.4946	6.3563	Kvam, Vestland fylke	NO
+Djupedalsbekken	a	58.7031	8.2511	Åmli, Agder fylke	NO
+Djupedalsbekken	a	58.7081	8.4538	Åmli, Agder fylke	NO
+Djupedalsbekken	a	58.8021	5.8018	Sandnes, Rogaland fylke	NO
+Djupedalsbekken	a	59.2270	9.6770	Skien, Telemark fylke	NO
+Djupedalsbekken	a	59.7046	8.9553	Notodden, Telemark fylke	NO
+Djupedalsbekken	a	59.8496	9.3815	Flesberg, Buskerud	NO
+Djupedalsbekken	a	59.8810	5.9689	Kvinnherad, Vestland fylke	NO
+Djupedalsbekken	a	59.8938	9.7217	Øvre Eiker, Buskerud	NO
+Djupedalsbekken	a	60.0856	9.1652	Rollag, Buskerud	NO
+Djupedalsbekken	a	60.2231	9.5871	Krødsherad, Buskerud	NO
+Djupedalsbekken	a	60.3957	10.9909	Hurdal, Akershus fylke	NO
+Djupedalsbekken	a	60.6417	9.5174	Sør-Aurdal, Innlandet fylke	NO
+Djupedalsbekken	a	60.8079	8.7221	Hemsedal, Buskerud	NO
+Djupedalsbekken	a	60.8149	9.4118	Sør-Aurdal, Innlandet fylke	NO
+Djupedalsbekken	a	60.9497	9.0045	Nord-Aurdal, Innlandet fylke	NO
+Djupedalsbekken	a	61.1207	9.2116	Øystre Slidre, Innlandet fylke	NO
+Djupedalsbekken	a	61.1564	8.5586	Vang, Innlandet fylke	NO
+Djupedalsbekken	a	61.2562	7.6354	Årdal, Vestland fylke	NO
+Djupedalsbekken	a	65.4849	13.9795	Hattfjelldal, Nordland fylke	NO
+Djupedalselva	a	60.8233	5.5679	Masfjorden, Vestland fylke	NO
+Djupedalselva	a	62.1435	5.9307	Volda, Møre og Romsdal	NO
+Djupedalselva	a	62.3043	5.9677	Hareid, Møre og Romsdal	NO
+Djupedalselva	a	62.6043	6.6819	Ålesund, Møre og Romsdal	NO
+Djupedalselva	a	68.7485	16.9264	Ibestad, Troms fylke	NO
+Djupedalselvi	a	60.4499	5.7203	Vaksdal, Vestland fylke	NO
+Djupedalselvi	a	61.0855	7.2603	Lærdal, Vestland fylke	NO
+Djupedalsgrova	a	60.9772	5.4818	Gulen, Vestland fylke	NO
+Djupedalsgrovi	a	61.0407	7.5095	Lærdal, Vestland fylke	NO
+Djupedalsmyrane	s	59.1197	8.0297	Fyresdal, Telemark fylke	NO
+Djupedalstjenn	s	58.6271	8.8193	Tvedestrand, Agder fylke	NO
+Djupedalstjernet	s	59.8397	9.3702	Flesberg, Buskerud	NO
+Djupedalstjørn	s	59.0700	7.7529	Valle, Agder fylke	NO
+Djupedalstjørn	s	60.6408	8.3766	Ål, Buskerud	NO
+Djupedalstjørn	s	60.7376	8.2192	Ål, Buskerud	NO
+Djupedalstjørna	s	58.4146	6.1937	Sokndal, Rogaland fylke	NO
+Djupedalstjørna	s	60.3501	5.0179	Øygarden, Vestland fylke	NO
+Djupedalstjørnet	s	59.9827	5.1702	Austevoll, Vestland fylke	NO
+Djupedalstjørni	s	59.4163	8.6277	Seljord, Telemark fylke	NO
+Djupedalstjørni	s	60.7977	5.5752	Masfjorden, Vestland fylke	NO
+Djupedalsvannet	s	58.2151	6.6675	Flekkefjord, Agder fylke	NO
+Djupedalsvatn	s	62.0514	5.3762	Stad, Vestland fylke	NO
+Djupedalsvatnet	s	58.3804	8.1434	Birkenes, Agder fylke	NO
+Djupedalsvatnet	s	59.4107	9.8013	Larvik, Vestfold fylke	NO
+Djupedalsvatnet	s	61.2686	6.0060	Høyanger, Vestland fylke	NO
+Djupedalsvatnet	s	61.3951	5.7444	Sunnfjord, Vestland fylke	NO
+Djupedalsvatnet	s	61.7911	4.9737	Bremanger, Vestland fylke	NO
+Djupedalsvatnet	s	68.7497	16.9140	Ibestad, Troms fylke	NO
+Djupedalsåi	a	59.2752	8.0071	Fyresdal, Telemark fylke	NO
+Djupedaltjern	s	59.7038	11.3669	Indre Østfold, Østfold fylke	NO
+Djupedaltjern	s	60.0166	9.7747	Sigdal, Buskerud	NO
+Djupedaltjørna	s	58.3773	6.4197	Sokndal, Rogaland fylke	NO
+Djupedalvatnet	s	59.9555	5.5842	Tysnes, Vestland fylke	NO
+Djupedammen	s	61.6550	6.4468	Gloppen, Vestland fylke	NO
+Djupefora	a	62.6674	6.2787	Ålesund, Møre og Romsdal	NO
+Djupegilstjørna	s	61.2998	6.1064	Sunnfjord, Vestland fylke	NO
+Djupegjela	a	61.0430	6.5223	Vik, Vestland fylke	NO
+Djupegjelsgrovi	a	61.3569	6.5007	Sogndal, Vestland fylke	NO
+Djupegrov	a	61.0276	7.7609	Lærdal, Vestland fylke	NO
+Djupegrova	a	61.6554	5.9393	Gloppen, Vestland fylke	NO
+Djupegrova	a	61.7552	6.4212	Gloppen, Vestland fylke	NO
+Djupegrova	a	61.8835	6.3463	Stryn, Vestland fylke	NO
+Djupegrova	a	62.1471	6.0815	Volda, Møre og Romsdal	NO
+Djupegrovi	a	60.8539	6.5292	Voss, Vestland fylke	NO
+Djupehavngrovi	a	61.0276	7.0549	Aurland, Vestland fylke	NO
+Djupekollen	s	59.7815	9.7569	Øvre Eiker, Buskerud	NO
+Djupelon	s	60.1292	8.3230	Tinn, Telemark fylke	NO
+Djupelva	a	63.7654	9.8878	Ørland, Trøndelag fylke	NO
+Djupelva	a	66.9885	14.8429	Beiarn, Nordland fylke	NO
+Djupelva	a	67.8373	16.0071	Hamarøy, Nordland fylke	NO
+Djupelva	a	67.8559	15.8128	Hamarøy, Nordland fylke	NO
+Djupelva	a	68.5460	17.4282	Narvik, Nordland fylke	NO
+Djupelva	a	68.7684	16.9260	Ibestad, Troms fylke	NO
+Djupelva	a	68.9442	17.7698	Salangen, Troms fylke	NO
+Djupelva	a	69.1969	17.0630	Senja, Troms fylke	NO
+Djupelva	a	69.2248	17.6720	Senja, Troms fylke	NO
+Djupelva	a	69.2990	18.0412	Senja, Troms fylke	NO
+Djupelva	a	69.6941	18.8231	Tromsø, Troms fylke	NO
+Djupelva	a	69.7172	18.7097	Tromsø, Troms fylke	NO
+Djupelva	a	69.7736	19.3530	Tromsø, Troms fylke	NO
+Djupelva	a	69.8050	20.5405	Nordreisa, Troms fylke	NO
+Djupelva	a	70.6173	27.7448	Gamvik, Finnmark fylke	NO
+Djupelvan	a	62.9476	7.3565	Hustadvika, Møre og Romsdal	NO
+Djupen	s	61.3691	10.5907	Øyer, Innlandet fylke	NO
+Djupendalsbekken	a	60.1184	9.4958	Sigdal, Buskerud	NO
+Djupeskardtjørni	s	60.7243	4.9645	Alver, Vestland fylke	NO
+Djupeskardtjørni,indre	s	60.9040	7.8435	Ål, Buskerud	NO
+Djupeskardtjørni,store	s	60.8907	7.8566	Ål, Buskerud	NO
+Djupeskardtjørni,vesle	s	60.8898	7.8395	Ål, Buskerud	NO
+Djupeskarvatnet	s	61.8433	5.2392	Bremanger, Vestland fylke	NO
+Djupeskreda	a	60.9140	7.0767	Aurland, Vestland fylke	NO
+Djupeslandsvannet	s	58.3008	7.6404	Kristiansand, Agder fylke	NO
+Djupesvora	a	61.8936	7.0660	Stryn, Vestland fylke	NO
+Djupetjern	s	58.5318	8.6128	Froland, Agder fylke	NO
+Djupetjern	s	59.4692	11.5914	Marker, Østfold fylke	NO
+Djupetjern	s	60.4911	9.3324	Flå, Buskerud	NO
+Djupetjernet	s	59.3065	11.7207	Aremark, Østfold fylke	NO
+Djupetjønn	s	58.2871	7.6534	Kristiansand, Agder fylke	NO
+Djupetjønn	s	58.3183	6.9098	Kvinesdal, Agder fylke	NO
+Djupetjønn	s	58.3451	7.8407	Vennesla, Agder fylke	NO
+Djupetjønn	s	58.3705	8.0803	Birkenes, Agder fylke	NO
+Djupetjønn	s	58.4154	7.6372	Lindesnes, Agder fylke	NO
+Djupetjønn	s	58.4383	8.3645	Grimstad, Agder fylke	NO
+Djupetjønn	s	58.4835	8.2132	Birkenes, Agder fylke	NO
+Djupetjønn	s	58.6336	7.9062	Evje og Hornnes, Agder fylke	NO
+Djupetjønn	s	58.9984	8.3785	Nissedal, Telemark fylke	NO
+Djupetjønn	s	59.0387	7.3895	Valle, Agder fylke	NO
+Djupetjønn	s	59.1395	7.4368	Valle, Agder fylke	NO
+Djupetjønn	s	59.2846	6.9329	Bykle, Agder fylke	NO
+Djupetjønn	s	59.3449	7.1325	Bykle, Agder fylke	NO
+Djupetjønn	s	59.6744	7.9241	Vinje, Telemark fylke	NO
+Djupetjønn	s	59.7545	7.6040	Vinje, Telemark fylke	NO
+Djupetjønn	s	59.8349	8.4429	Tinn, Telemark fylke	NO
+Djupetjønn	s	59.8502	8.7631	Hjartdal, Telemark fylke	NO
+Djupetjønn	s	60.0407	8.9187	Tinn, Telemark fylke	NO
+Djupetjønna	s	58.8598	8.0348	Åmli, Agder fylke	NO
+Djupetjønnbekken	a	58.2408	7.6503	Kristiansand, Agder fylke	NO
+Djupetjønnmyrane	s	58.4125	7.7184	Vennesla, Agder fylke	NO
+Djupetjørn	s	58.3282	6.4427	Sokndal, Rogaland fylke	NO
+Djupetjørn	s	58.3715	6.1992	Sokndal, Rogaland fylke	NO
+Djupetjørn	s	58.4580	6.6323	Flekkefjord, Agder fylke	NO
+Djupetjørn	s	58.8152	8.6141	Åmli, Agder fylke	NO
+Djupetjørn	s	58.8327	7.5902	Åseral, Agder fylke	NO
+Djupetjørn	s	59.4179	7.7889	Tokke, Telemark fylke	NO
+Djupetjørn	s	59.7178	9.1204	Notodden, Telemark fylke	NO
+Djupetjørn	s	59.7659	7.0093	Suldal, Rogaland fylke	NO
+Djupetjørn	s	60.0983	8.6410	Tinn, Telemark fylke	NO
+Djupetjørn	s	60.1994	5.1237	Øygarden, Vestland fylke	NO
+Djupetjørna	s	58.2425	7.6483	Kristiansand, Agder fylke	NO
+Djupetjørna	s	58.4131	6.0878	Eigersund, Rogaland fylke	NO
+Djupetjørna	s	58.5650	5.9238	Bjerkreim, Rogaland fylke	NO
+Djupetjørna	s	60.8001	5.3453	Masfjorden, Vestland fylke	NO
+Djupetjørna	s	60.9164	5.1042	Gulen, Vestland fylke	NO
+Djupetjørna	s	61.1851	4.9486	Solund, Vestland fylke	NO
+Djupetjørnane	s	59.7212	7.0910	Suldal, Rogaland fylke	NO
+Djupetjørni	s	60.5705	6.0300	Vaksdal, Vestland fylke	NO
+Djupetjørni	s	60.8462	5.5813	Masfjorden, Vestland fylke	NO
+Djupetjørni	s	61.5639	7.6403	Luster, Vestland fylke	NO
+Djupevassbekken	a	58.8319	6.6386	Sirdal, Agder fylke	NO
+Djupevatn	s	58.2809	6.9885	Kvinesdal, Agder fylke	NO
+Djupevatn	s	58.3757	6.9231	Kvinesdal, Agder fylke	NO
+Djupevatn	s	58.7047	7.0911	Kvinesdal, Agder fylke	NO
+Djupevatn	s	58.8294	6.6452	Sirdal, Agder fylke	NO
+Djupevatn	s	59.1042	7.0663	Sirdal, Agder fylke	NO
+Djupevatnet	s	58.3343	7.0808	Kvinesdal, Agder fylke	NO
+Djupevatnet	s	59.1009	6.9616	Sirdal, Agder fylke	NO
+Djupevatnet	s	60.6704	5.8046	Vaksdal, Vestland fylke	NO
+Djupevatnet	s	60.8165	5.7088	Alver, Vestland fylke	NO
+Djupevatnet	s	61.0365	5.9565	Høyanger, Vestland fylke	NO
+Djupevatnet	s	61.9361	5.5443	Stad, Vestland fylke	NO
+Djupevatnet,Stora	s	58.9158	7.1090	Sirdal, Agder fylke	NO
+Djupevatnet,l	s	58.9178	7.1179	Sirdal, Agder fylke	NO
+Djupevikelva	a	61.7189	5.2138	Bremanger, Vestland fylke	NO
+Djupevikelvi	a	61.0833	6.8785	Vik, Vestland fylke	NO
+Nedre Djupetjørn	s	60.4977	8.6789	Nore og Uvdal, Buskerud	NO
+Djupebo	o	59.7298	16.1048	Ramnäs, Surahammars kommun	SE
+Djuped	o	61.7270	17.1385	Hudiksvall, Hudiksvalls kommun	SE
+Djuped	o	61.9495	17.0637	Bergsjö, Nordanstigs kommun	SE
+Djuped	o	63.1036	17.7684	Styrnäs, Kramfors kommun	SE
+Djupedal	o	56.8375	14.8270	Växjö kommun	SE
+Djupedal	o	56.9338	16.1593	Bäckebo, Nybro kommun	SE
+Djupedal	o	57.1083	16.1374	Långemåla, Högsby kommun	SE
+Djupedal	o	57.2574	12.8387	Älvsered, Falkenbergs kommun	SE
+Djupedal	o	57.4540	16.3341	Kristdala, Oskarshamns kommun	SE
+Djupedal	o	57.7013	12.1508	Partille kommun	SE
+Djupedal	o	57.7667	13.7407	Strängsered, Ulricehamns kommun	SE
+Djupedal	o	57.8163	11.9524	Säve, Göteborgs kommun	SE
+Djupedal	o	57.8600	12.0221	Nödinge, Ale kommun	SE
+Djupedal	o	57.8834	12.5026	Hemsjö, Alingsås kommun	SE
+Djupedal	o	57.8968	13.2870	Hällstad, Ulricehamns kommun	SE
+Djupedal	o	57.9625	16.2984	Gamleby, Västerviks kommun	SE
+Djupedal	o	58.0172	14.6616	Adelöv, Tranås kommun	SE
+Djupedal	o	58.1763	14.1946	Södra Fågelås, Hjo kommun	SE
+Djupedal	o	58.2499	12.6584	Trökörna, Grästorps kommun	SE
+Djupedal	o	58.2810	13.2479	Norra Vånga, Vara kommun	SE
+Djupedal	o	58.3254	12.9616	Uvered, Lidköpings kommun	SE
+Djupedal	o	58.3308	11.4691	Lyse, Lysekils kommun	SE
+Djupedal	o	58.3752	11.2797	Askum, Sotenäs kommun	SE
+Djupedal	o	58.4218	13.0857	Trässberg, Lidköpings kommun	SE
+Djupedal	o	58.4404	13.3443	Hangelösa, Götene kommun	SE
+Djupedal	o	58.4802	12.4061	Gestad, Vänersborgs kommun	SE
+Djupedal	o	58.5344	11.3240	Svenneby, Tanums kommun	SE
+Djupedal	o	58.5575	13.1497	Sunnersberg, Lidköpings kommun	SE
+Djupedal	o	58.7704	11.4741	Naverstad, Tanums kommun	SE
+Djupedal	o	59.0490	11.3971	Näsinge, Strömstads kommun	SE
+Djupedala	o	57.6210	12.1775	Lindome, Mölndals kommun	SE
+Djupedalen	o	58.3238	14.2746	Hjo kommun	SE
+Djupedalen	o	58.3848	12.3038	Frändefors, Vänersborgs kommun	SE
+Djupedalen	o	58.6880	13.9142	Ullervad, Mariestads kommun	SE
+Djupedalen	o	58.7230	11.9707	Rännelanda, Färgelanda kommun	SE
+Djupedalen	o	58.7311	12.0735	Järbo, Färgelanda kommun	SE
+Djupedalen	o	58.7723	11.7983	Gesäter, Dals-Ed kommun	SE
+Djupedalen	o	59.0943	12.6106	Mo, Åmåls kommun	SE
+Djupedalen	o	59.4070	11.8103	Västra Fågelvik, Årjängs kommun	SE
+Djupedalen	o	59.5251	15.1408	Nora kommun	SE
+Djupedalsklåvan	o	58.7706	11.4755	Naverstad, Tanums kommun	SE
+Djupedalsslätt	o	57.8529	13.1396	Fänneslunda, Ulricehamns kommun	SE
+Djupedalsäng	o	57.6500	12.1281	Råda, Härryda kommun	SE
+Djupede	o	63.5418	14.3113	Offerdal, Krokoms kommun	SE
+Djupedsbodarna	o	63.1224	17.8561	Styrnäs, Kramfors kommun	SE
+Djupegrav	o	58.4575	16.3950	Skönberga, Söderköpings kommun	SE
+Djupekärr	o	57.6139	12.1474	Lindome, Mölndals kommun	SE
+Djupekås	o	56.0700	14.7225	Mjällby, Sölvesborgs kommun	SE
+Djupelsbo	o	57.4000	13.7333	Gnosjö kommun	SE
+Djupemyr	o	58.7230	11.3401	Tanum, Tanums kommun	SE
+Djupendal	o	59.7895	12.2281	Köla, Eda kommun	SE
+Djupepall	o	58.2962	11.6657	Bokenäs, Uddevalla kommun	SE
+Djuperåsen	o	58.3299	12.7689	Flakeberg, Grästorps kommun	SE
+Djupesik	o	57.4927	12.4563	Fotskäl, Marks kommun	SE
+Djupesund	o	57.4490	16.6812	Misterhult, Oskarshamns kommun	SE
+Djupeträsk	o	57.2709	16.3528	Döderhult, Oskarshamns kommun	SE
+Djupevad	o	58.7841	12.1127	Järbo, Färgelanda kommun	SE
+Djupevik	o	56.6759	14.7701	Jät, Växjö kommun	SE
+Djupevik	o	57.0044	14.7010	Ormesberga, Växjö kommun	SE
+Djupevik	o	57.8734	12.1422	Starrkärr, Ale kommun	SE
+Djupevik	o	57.9432	12.4680	Alingsås kommun	SE
+Djupeås	o	57.8504	12.6749	Töllsjö, Bollebygds kommun	SE
+Djupeås	o	57.8582	12.7006	Töllsjö, Bollebygds kommun	SE
+Lilla Djupedal	o	57.9081	14.6203	Vireda, Aneby kommun	SE
+Lilla Djupedal	o	58.4117	11.3620	Askum, Sotenäs kommun	SE
+Lilla Djupedal	o	58.4433	13.3390	Hangelösa, Götene kommun	SE
+Nedre Djuped	o	61.7189	17.1463	Hudiksvall, Hudiksvalls kommun	SE
+Stora Djupedal	o	57.9089	14.6033	Vireda, Aneby kommun	SE
+Stora Djupedal	o	58.4164	11.3656	Tossene, Sotenäs kommun	SE
+Stora Djupedal	o	58.4445	13.3491	Hangelösa, Götene kommun	SE
+Stora Djupet	o	59.8250	17.8544	Funbo, Uppsala kommun	SE
+Djupedal	o	62.0420	5.3662	Stad, Vestland fylke	NO
+Djupedalen	o	60.6441	9.5000	Sør-Aurdal, Innlandet fylke	NO
+Djupedalsåsen	o	59.0726	10.1966	Larvik, Vestfold fylke	NO
+Djupedalsviken	v	57.5177	15.6778	Lönneberga, Hultsfreds kommun	SE
+Djupedalsviken	v	57.8810	12.5021	Hemsjö, Alingsås kommun	SE
+Djupedan	v	61.9865	12.6746	Idre, Älvdalens kommun	SE
+Djupegrav	v	58.2666	17.0404	Gryt, Valdemarsviks kommun	SE
+Djupekrok	v	57.8359	16.6681	Loftahammar, Västerviks kommun	SE
+Djupekrok	v	57.8834	16.4968	Gamleby, Västerviks kommun	SE
+Djupekrok	v	58.1999	16.8282	Gryt, Valdemarsviks kommun	SE
+Djupekrok	v	58.2173	16.7973	Gryt, Valdemarsviks kommun	SE
+Djupekrok	v	58.2812	16.8135	Sankt Anna, Söderköpings kommun	SE
+Djupekrok	v	58.3254	16.8342	Sankt Anna, Söderköpings kommun	SE
+Djupekrok	v	58.3909	16.8032	Sankt Anna, Söderköpings kommun	SE
+Djupelag	v	58.6763	11.2157	Tanum, Tanums kommun	SE
+Djupeskaft	v	57.3875	16.6333	Misterhult, Oskarshamns kommun	SE
+Djupesund	v	56.9715	16.0836	Bäckebo, Nybro kommun	SE
+Djupesund	v	57.1506	16.4714	Döderhult, Oskarshamns kommun	SE
+Djupesund	v	57.1919	16.4732	Döderhult, Oskarshamns kommun	SE
+Djupesund	v	57.3791	16.6434	Misterhult, Oskarshamns kommun	SE
+Djupesund	v	57.4477	16.6818	Misterhult, Oskarshamns kommun	SE
+Djupesund	v	57.5653	16.6643	Misterhult, Oskarshamns kommun	SE
+Djupevik	v	56.5489	14.7870	Urshult, Tingsryds kommun	SE
+Djupevik	v	56.5612	14.9371	Tingsås, Tingsryds kommun	SE
+Djupevik	v	56.5739	14.9055	Väckelsång, Tingsryds kommun	SE
+Djupevik	v	57.0001	14.8267	Tjureda, Växjö kommun	SE
+Djupevik	v	57.0037	14.7025	Ormesberga, Växjö kommun	SE
+Djupevik	v	57.0186	16.1407	Långemåla, Högsby kommun	SE
+Djupevik	v	57.1108	15.1321	Sjösås, Växjö kommun	SE
+Djupevik	v	57.2794	15.6306	Virserum, Hultsfreds kommun	SE
+Lilla Djupesund	v	57.5492	16.6823	Misterhult, Oskarshamns kommun	SE
+Lilla Djupet	v	60.2312	15.6591	Säter, Säters kommun	SE
+Stora Djupet	v	60.2316	15.6625	Säter, Säters kommun	SE

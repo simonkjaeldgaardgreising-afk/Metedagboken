@@ -1,0 +1,219 @@
+Skomlin	T	51.1709	18.3870	Łódź vojvodskap	PL	1656
+Skomielna Czarna	T	49.7271	19.8363	Lillpolens vojvodskap	PL	1400
+Nedre Skommartjärnen	s	60.3776	15.3483	Stora Tuna, Borlänge kommun	SE
+Norra Skomakarsjön	s	59.6588	14.4698	Grythyttan, Hällefors kommun	SE
+Skomakarbäcken	a	56.2181	15.3353	Edestad, Ronneby kommun	SE
+Skomakarbäcken	a	59.5955	14.5229	Grythyttan, Hällefors kommun	SE
+Skomakarbäcken	a	61.3424	14.4099	Orsa kommun	SE
+Skomakarbäcken	a	62.0837	16.7521	Hassela, Nordanstigs kommun	SE
+Skomakarbäcken	a	62.1972	14.6283	Älvros, Härjedalens kommun	SE
+Skomakaregölen	s	56.4617	13.5716	Markaryd, Markaryds kommun	SE
+Skomakaren	s	58.7174	16.1179	Kvillinge, Norrköpings kommun	SE
+Skomakaretjärnen	s	59.2528	14.6774	Karlskoga kommun	SE
+Skomakarfjärden	s	65.7305	23.9566	Nedertorneå, Haparanda kommun	SE
+Skomakarsjön	s	59.8995	14.5646	Hällefors kommun	SE
+Skomakartjärnen	s	59.2338	14.7271	Kvistbro, Lekebergs kommun	SE
+Skomakartjärnen	s	59.7945	14.4708	Hällefors kommun	SE
+Skomakartjärnen	s	59.8463	14.6290	Hällefors kommun	SE
+Skomakartjärnen	s	61.3617	14.9633	Orsa kommun	SE
+Skomakartjärnen	s	61.5366	15.1904	Los, Ljusdals kommun	SE
+Skomakartjärnet	s	60.7119	12.5192	Södra Finnskoga, Torsby kommun	SE
+Skomakartorpssjön	s	59.7286	15.6468	Hed, Skinnskattebergs kommun	SE
+Skommar-Larsbäcken	a	61.0048	12.8732	Lima, Malung-Sälens kommun	SE
+Skommarbäcken	a	60.4281	14.6023	Nås, Vansbro kommun	SE
+Skommarbäcken	a	66.2000	17.8654	Arjeplog, Arjeplogs kommun	SE
+Skommarhålet	s	60.9804	13.1585	Lima, Malung-Sälens kommun	SE
+Skommartjärn	s	60.3833	15.3333	Dalarna	SE
+Skommartjärnen	s	59.8666	15.1243	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skommartjärnen	s	59.9706	15.2699	Malingsbo, Smedjebackens kommun	SE
+Skommartjärnen	s	60.7088	15.8523	Svärdsjö, Falu kommun	SE
+Skommartjärnen	s	61.2713	15.5125	Ore, Rättviks kommun	SE
+Skommartjärnen	s	61.2797	15.3142	Ore, Rättviks kommun	SE
+Skommartjärnsbäcken	a	60.3731	15.3674	Stora Tuna, Borlänge kommun	SE
+Skommarängsbäcken	a	60.7299	14.8525	Siljansnäs, Leksands kommun	SE
+Skommarån	a	60.0518	15.3529	Norrbärke, Smedjebackens kommun	SE
+Skomshån	s	62.3946	12.4226	Tännäs, Härjedalens kommun	SE
+Skomstjärnen	s	62.3367	12.6637	Tännäs, Härjedalens kommun	SE
+Skomyrtjärnen	s	66.4780	21.0161	Jokkmokk, Jokkmokks kommun	SE
+Södra Skomakarsjön	s	59.6559	14.4823	Grythyttan, Hällefors kommun	SE
+Övre Skommartjärnen	s	60.3797	15.3386	Stora Tuna, Borlänge kommun	SE
+Jezioro Skomielno	s	51.4920	23.0131	Lublins vojvodskap	PL
+Jezioro Skomętno	s	53.8457	22.6206	Warmia-Mazury	PL
+Skomaičių Tvenkinys	s	55.5420	23.7572	Radviliškis, Šiauliai	LT
+Skomakarbekken	a	59.9892	9.0530	Rollag, Buskerud	NO
+Skomakarelva	a	62.0417	7.5553	Skjåk, Innlandet fylke	NO
+Skomakaren	s	62.9197	21.0955	Vaasa, Österbotten	FI
+Skomakaren	s	68.4745	17.9488	Narvik, Nordland fylke	NO
+Skomakargrovi	a	60.9888	7.0205	Aurland, Vestland fylke	NO
+Skomakarputten	s	60.1934	10.7896	Nannestad, Akershus fylke	NO
+Skomakartjernet	s	60.5616	9.7743	Sør-Aurdal, Innlandet fylke	NO
+Skomakartjernet	s	60.5637	11.1315	Eidsvoll, Akershus fylke	NO
+Skomakartjernet	s	61.2674	9.5856	Gausdal, Innlandet fylke	NO
+Skomakarträsk	s	60.0617	23.3664	Nyland	FI
+Skomakarvatnet	s	60.3769	5.3986	Bergen, Vestland fylke	NO
+Skomakerdiket	s	60.3950	5.3519	Bergen, Vestland fylke	NO
+Skomakerhylen	s	58.6267	7.1472	Hægebostad, Agder fylke	NO
+Skomakertjern	s	59.9973	10.6634	Oslo	NO
+Skomakertjernet	s	61.3113	9.6132	Gausdal, Innlandet fylke	NO
+Skomakertjønna	s	61.8838	11.1009	Rendalen, Innlandet fylke	NO
+Skomakertjønna	s	62.6922	9.0269	Oppdal, Trøndelag fylke	NO
+Skomakertjørna	s	62.8078	10.0676	Rennebu, Trøndelag fylke	NO
+Skomakertjørna	s	63.0618	10.3716	Midtre Gauldal, Trøndelag fylke	NO
+Skomakertjørna	s	63.3880	9.8108	Orkland, Trøndelag fylke	NO
+Skomakertjørna	s	63.9611	10.5838	Åfjord, Trøndelag fylke	NO
+Skomakervatnet	s	69.9230	23.3807	Alta, Finnmark fylke	NO
+Skomavatnet	s	60.6838	7.3074	Ulvik, Vestland fylke	NO
+Skomibekken	a	65.5313	13.5026	Grane, Nordland fylke	NO
+Skomlya	a	43.7971	22.9928	Vidin	BG
+Skomma	s	58.8745	8.8051	Gjerstad, Agder fylke	NO
+Skommen	s	66.2269	14.1823	Rana, Nordland fylke	NO
+Skomovikelva	a	65.4795	12.4216	Brønnøy, Nordland fylke	NO
+Skomovikvatnan	s	65.4793	12.4165	Brønnøy, Nordland fylke	NO
+Lill-Skommars	o	60.5978	16.7219	Ovansjö, Sandvikens kommun	SE
+Skomakarbo	o	60.5030	16.5125	Torsåker, Hofors kommun	SE
+Skomakarbron	o	59.6587	14.4835	Grythyttan, Hällefors kommun	SE
+Skomakarbäcken	o	59.8092	15.0476	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skomakarebo	o	59.9685	15.0499	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skomakarebygget	o	57.5095	14.2181	Byarum, Vaggeryds kommun	SE
+Skomakarefallet	o	60.9979	12.4532	Norra Finnskoga, Torsby kommun	SE
+Skomakaregård	o	56.6946	12.7463	Söndrum, Halmstads kommun	SE
+Skomakaregård	o	56.7325	15.2173	Hovmantorp, Lessebo kommun	SE
+Skomakaregården	o	56.9737	14.0424	Dörarp, Ljungby kommun	SE
+Skomakaregården	o	57.4187	15.2482	Alseda, Vetlanda kommun	SE
+Skomakaregården	o	57.7526	11.8286	Björlanda, Göteborgs kommun	SE
+Skomakaregården	o	57.8382	13.3751	Timmele, Ulricehamns kommun	SE
+Skomakaregården	o	57.9297	13.2817	Murum, Ulricehamns kommun	SE
+Skomakaregården	o	57.9984	13.6434	Norra Åsarp, Falköpings kommun	SE
+Skomakaregården	o	58.1165	13.4450	Göteve, Falköpings kommun	SE
+Skomakaregården	o	58.1825	12.9628	Laske-Vedum, Vara kommun	SE
+Skomakaregården	o	58.3179	13.8296	Sjogerstad, Skövde kommun	SE
+Skomakaregården	o	58.5102	13.9103	Horn, Skövde kommun	SE
+Skomakaregården	o	58.5134	13.5342	Vättlösa, Götene kommun	SE
+Skomakaregården	o	58.5204	13.4984	Vättlösa, Götene kommun	SE
+Skomakaregården	o	58.5292	13.9011	Horn, Skövde kommun	SE
+Skomakarehagen	o	58.5279	12.1086	Ödeborg, Färgelanda kommun	SE
+Skomakarehagen	o	58.6165	11.8304	Krokstad, Munkedals kommun	SE
+Skomakarehemmet	o	57.8366	15.3207	Sund, Ydre kommun	SE
+Skomakarehemmet	o	58.3330	13.6755	Häggum, Skövde kommun	SE
+Skomakarehus	o	55.9641	13.6853	Häglinge, Hässleholms kommun	SE
+Skomakarehus	o	56.1640	13.1031	Klippan, Klippans kommun	SE
+Skomakarelyckan	o	57.3113	12.4559	Istorp, Marks kommun	SE
+Skomakarelyckan	o	58.4804	13.7827	Berg, Skövde kommun	SE
+Skomakarerud	o	58.6197	12.4462	Erikstad, Melleruds kommun	SE
+Skomakaretorp	o	58.4151	13.5437	Skärv, Skara kommun	SE
+Skomakaretorp	o	58.5125	14.3734	Mölltorp, Karlsborgs kommun	SE
+Skomakaretorp	o	58.8489	14.5819	Tived, Laxå kommun	SE
+Skomakaretorpet	o	57.5773	14.7147	Norra Sandsjö, Nässjö kommun	SE
+Skomakaretorpet	o	57.9397	12.0423	Romelanda, Kungälvs kommun	SE
+Skomakaretäppet	o	56.3251	14.0445	Östra Broby, Östra Göinge kommun	SE
+Skomakargärdet	o	57.2873	13.5208	Båraryd, Gislaveds kommun	SE
+Skomakargården	o	59.1558	15.1247	Kumla kommun	SE
+Skomakarhagen	o	59.5264	17.8913	Ed, Upplands Väsby kommun	SE
+Skomakarheden	o	60.5631	13.0783	Dalby, Torsby kommun	SE
+Skomakarheden	o	60.7010	12.9114	Dalby, Torsby kommun	SE
+Skomakarmyren	o	60.2230	18.2315	Hökhuvud, Östhammars kommun	SE
+Skomakarns	o	58.7787	14.6465	Tived, Laxå kommun	SE
+Skomakars	o	61.2624	16.4141	Bollnäs kommun	SE
+Skomakars	o	61.2882	16.2987	Bollnäs kommun	SE
+Skomakars	o	61.8985	17.0805	Harmånger, Nordanstigs kommun	SE
+Skomakars	o	62.4633	13.8529	Vemdalen, Härjedalens kommun	SE
+Skomakars	o	66.0438	21.7994	Råneå, Bodens kommun	SE
+Skomakarstugan	o	58.9148	16.9786	Lid, Nyköpings kommun	SE
+Skomakarstugan	o	58.9964	15.9776	Västra Vingåker, Vingåkers kommun	SE
+Skomakarstugan	o	59.1529	17.5371	Tveta, Södertälje kommun	SE
+Skomakarstugan	o	60.1140	12.9883	Fryksände, Torsby kommun	SE
+Skomakarsundet	o	59.8979	14.5708	Hällefors kommun	SE
+Skomakartorp	o	58.3476	14.3111	Grevbäck, Hjo kommun	SE
+Skomakartorp	o	58.3628	13.4680	Skara kommun	SE
+Skomakartorp	o	58.5198	16.8455	Jonsberg, Norrköpings kommun	SE
+Skomakartorp	o	59.2567	18.2392	Nacka kommun	SE
+Skomakartorp	o	59.2709	17.8178	Ekerö kommun	SE
+Skomakartorp	o	59.3198	15.4233	Glanshammar, Örebro kommun	SE
+Skomakartorp	o	59.5794	15.6149	Fellingsbro, Lindesbergs kommun	SE
+Skomakartorp	o	59.6105	14.8951	Nora kommun	SE
+Skomakartorp	o	59.6595	15.0136	Lindesberg, Lindesbergs kommun	SE
+Skomakartorp	o	59.6872	15.0797	Linde, Lindesbergs kommun	SE
+Skomakartorp	o	59.6921	16.1620	Sura, Surahammars kommun	SE
+Skomakartorp	o	59.6946	16.2263	Sura, Surahammars kommun	SE
+Skomakartorp	o	59.7294	15.6433	Hed, Skinnskattebergs kommun	SE
+Skomakartorp	o	59.7470	15.0307	Linde, Lindesbergs kommun	SE
+Skomakartorp	o	59.8372	17.4465	Vänge, Uppsala kommun	SE
+Skomakartorp	o	59.9646	18.5736	Edebo, Norrtälje kommun	SE
+Skomakartorp	o	59.9682	15.3998	Malingsbo, Smedjebackens kommun	SE
+Skomakartorp	o	60.7439	12.8099	Dalby, Torsby kommun	SE
+Skomakartorpet	o	59.2198	15.5649	Stora Mellösa, Örebro kommun	SE
+Skomakartorpet	o	59.6739	13.6974	Nyed, Karlstads kommun	SE
+Skomakartorpet	o	59.7910	18.6384	Malsta, Norrtälje kommun	SE
+Skomakartorpet	o	59.9105	18.0512	Almunge, Uppsala kommun	SE
+Skomakartorpet	o	62.0839	16.7564	Hassela, Nordanstigs kommun	SE
+Skomakartorpet	o	63.0227	16.0143	Håsjö, Bräcke kommun	SE
+Skomakerrud	o	59.4749	12.0408	Karlanda, Årjängs kommun	SE
+Skomakerud	o	59.0503	12.4533	Edsleskog, Åmåls kommun	SE
+Skomakra	o	61.4007	15.8155	Ovanåker, Ovanåkers kommun	SE
+Skomakra	o	61.4277	15.9450	Ovanåker, Ovanåkers kommun	SE
+Skomakre	o	57.7726	18.4547	Lummelunda, Gotland kommun	SE
+Skomanskälen	o	65.5137	21.0575	Piteå kommun	SE
+Skomanstjälen	o	65.5000	21.0833	Piteå kommun	SE
+Skommar-Pellas	o	61.3835	15.8465	Ovanåker, Ovanåkers kommun	SE
+Skommar-Pelles	o	59.7372	16.2012	Ramnäs, Surahammars kommun	SE
+Skommarbacken	o	59.8232	14.7117	Hjulsjö, Hällefors kommun	SE
+Skommarbacken	o	60.2050	15.2439	Ludvika kommun	SE
+Skommarbacken	o	60.2883	16.3838	By, Avesta kommun	SE
+Skommarbo	o	59.9091	16.0397	Västervåla, Fagersta kommun	SE
+Skommarbo	o	60.0293	15.9322	Norberg, Norbergs kommun	SE
+Skommarbo	o	60.0478	17.5511	Björklinge, Uppsala kommun	SE
+Skommarbo	o	60.1461	15.3610	Norrbärke, Smedjebackens kommun	SE
+Skommarbo	o	60.2832	16.1793	Garpenberg, Hedemora kommun	SE
+Skommarbo	o	61.9197	16.5140	Bjuråker, Hudiksvalls kommun	SE
+Skommarbodarna	o	60.6432	15.1851	Ål, Leksands kommun	SE
+Skommarbyn	o	59.9045	15.5378	Skinnskatteberg, Skinnskattebergs kommun	SE
+Skommarens	o	60.1723	16.3293	Folkärna, Avesta kommun	SE
+Skommarens	o	60.2837	15.0665	Grangärde, Ludvika kommun	SE
+Skommarfallet	o	59.8506	15.1387	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skommarhamn	o	63.2116	18.9085	Arnäs, Örnsköldsviks kommun	SE
+Skommarhyttan	o	60.4202	16.5150	Torsåker, Hofors kommun	SE
+Skommarhyttans fäbodar	o	60.3941	16.5686	Torsåker, Hofors kommun	SE
+Skommarns	o	59.9784	15.0396	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skommarriset	o	60.9524	15.3970	Rättvik, Rättviks kommun	SE
+Skommars	o	60.0614	16.2214	Västerfärnebo, Sala kommun	SE
+Skommars	o	60.1641	16.4255	By, Avesta kommun	SE
+Skommars	o	60.1847	16.3627	Folkärna, Avesta kommun	SE
+Skommars	o	60.2016	16.4887	By, Avesta kommun	SE
+Skommars	o	60.4943	16.7946	Årsunda, Sandvikens kommun	SE
+Skommars	o	60.5716	16.4899	Ovansjö, Sandvikens kommun	SE
+Skommars	o	60.6683	16.8004	Sandviken, Sandvikens kommun	SE
+Skommars	o	60.6905	16.3121	Svärdsjö, Falu kommun	SE
+Skommars	o	61.3298	15.9095	Alfta, Ovanåkers kommun	SE
+Skommars	o	61.4556	15.6779	Ovanåker, Ovanåkers kommun	SE
+Skommars	o	61.6910	16.2639	Järvsö, Ljusdals kommun	SE
+Skommarsveden	o	60.4871	15.8996	Stora Skedvi, Säters kommun	SE
+Skommarsveden	o	60.4892	15.9363	Stora Skedvi, Säters kommun	SE
+Skommartorpet	o	59.8149	16.7039	Tärna, Sala kommun	SE
+Skommartorpet	o	59.9965	15.3131	Norrbärke, Smedjebackens kommun	SE
+Skommartorpet	o	60.0561	15.1055	Ludvika kommun	SE
+Skommaråsen	o	59.9518	16.9369	Västerlövsta, Heby kommun	SE
+Skommita	o	59.5194	13.3191	Stora Kil, Kils kommun	SE
+Skompmon	o	62.0406	17.1564	Gnarp, Nordanstigs kommun	SE
+Skomsarby	o	60.4647	15.5368	Stora Tuna, Borlänge kommun	SE
+Skomsnäs	o	59.3616	11.9209	Trankil, Årjängs kommun	SE
+Stor-Skommars	o	60.5968	16.7172	Ovansjö, Sandvikens kommun	SE
+Skomakareidet	o	69.9289	20.9508	Nordreisa, Troms fylke	NO
+Skomarböle	o	60.6258	25.8563	Porvoo, Nyland	FI		Hallila
+Skomsvoll	o	64.5148	11.2836	Namsos, Trøndelag fylke	NO
+Skomakarehamnen	v	57.1673	16.5672	Döderhult, Oskarshamns kommun	SE
+Skomakarfjärden	v	65.7081	24.0083	Nedertorneå, Haparanda kommun	SE
+Skomakarfjärden	v	65.7372	23.8562	Nedertorneå, Haparanda kommun	SE
+Skomakarfjärden	v	65.7548	23.9364	Nedertorneå, Haparanda kommun	SE
+Skomakarpinan	v	58.9307	17.2523	Sättersta, Nyköpings kommun	SE
+Skomakarviken	v	58.7380	17.3198	Tystberga, Nyköpings kommun	SE
+Skomakarviken	v	59.3576	13.3681	Karlstad, Karlstads kommun	SE
+Skomakarviken	v	59.4170	18.7285	Värmdö kommun	SE
+Skomakarviken	v	59.5555	18.4187	Österåker, Österåkers kommun	SE
+Skomakarviken	v	59.5935	14.5164	Grythyttan, Hällefors kommun	SE
+Skomakarviken	v	60.3853	14.1160	Järna, Vansbro kommun	SE
+Skomakarviken	v	60.8401	17.2895	Hille, Gävle kommun	SE
+Skommarhamn	v	63.2093	18.8821	Arnäs, Örnsköldsviks kommun	SE
+Skommarsviken	v	62.0721	17.4609	Gnarp, Nordanstigs kommun	SE
+Skommarviken	v	59.9726	15.2770	Malingsbo, Smedjebackens kommun	SE
+Skomsnässundet	v	59.3690	11.9145	Trankil, Årjängs kommun	SE
+Skomsnäsviken	v	59.3640	11.9273	Trankil, Årjängs kommun	SE

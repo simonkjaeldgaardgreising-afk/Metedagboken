@@ -1,0 +1,187 @@
+Heikendorf	T	54.3667	10.2000	Schleswig-Holstein	DE	8056
+Henriksdal	T	60.2687	25.0738	Nyland	FI	2990	Heikinlaakso
+Heikkilänkangas	T	64.9686	25.6142	Norra Österbotten	FI	1395
+Lill Heikkilä	T	60.4339	22.2569	Egentliga Finland	FI	1153	Vähäheikkilä
+Heikruis	T	50.7351	4.1116	Flandern	BE	763
+Heikinjärvi	s	66.7013	23.1298	Korpilombolo, Pajala kommun	SE
+Heikinjärvi	s	67.7609	20.7361	Kiruna kommun	SE
+Heikinjärvi	s	67.7712	22.2161	Kiruna kommun	SE
+Heikinoja	a	66.5229	23.4234	Övertorneå kommun	SE
+Heikkamajoki	a	67.3280	21.2421	Gällivare kommun	SE
+Heikkijärvi	s	67.7186	20.0757	Gällivare kommun	SE
+Heikkisenjoki	a	67.4092	21.9469	Kiruna kommun	SE
+Heikaelva	a	70.2660	20.2588	Karlsøy, Troms fylke	NO
+Heikanlampi	s	61.6104	27.1354	Mikkeli, Södra Savolax	FI
+Heikanlampi	s	62.2859	26.7038	Mikkeli, Södra Savolax	FI
+Heikanlampi	s	64.3760	27.1274	Norra Österbotten	FI
+Heikanmukka	a	67.8362	25.1801	Tunturi-Lappi, Lappland	FI
+Heikanoja	a	65.9338	24.1174	Kemi-Tornio, Lappland	FI
+Heikeschloot	a	53.4152	7.2823	Niedersachsen	DE
+Heikfolkdiket	a	63.4341	22.6014	Jakobstadsregionen, Österbotten	FI
+Heikijärvenluoma	a	62.0725	21.6817	Suupohja, Södra Österbotten	FI
+Heikijärvi	s	62.0732	21.6824	Suupohja, Södra Österbotten	FI
+Heikin Juomusjärvet	s	69.1014	27.5750	Pohjois-Lappi, Lappland	FI
+Heikin Karhujärvi	s	68.5990	28.1137	Pohjois-Lappi, Lappland	FI
+Heikin Kusilantto	s	68.5209	23.2691	Tunturi-Lappi, Lappland	FI
+Heikinjoki	a	65.2410	28.8058	Kehys-Kainuu, Kajanaland	FI
+Heikinjärvenpuro	a	62.6099	26.8853	Sisä-Savo, Landskapet Norra Savolax	FI
+Heikinjärvet	s	66.1000	29.8167	Norra Österbotten	FI
+Heikinjärvet	s	68.7964	26.4752	Pohjois-Lappi, Lappland	FI
+Heikinjärvi	s	61.4674	25.0250	Tampere, Birkaland	FI
+Heikinjärvi	s	61.7199	22.5735	Pohjois-Satakunta, Satakunta	FI
+Heikinjärvi	s	62.5974	26.9032	Sisä-Savo, Landskapet Norra Savolax	FI
+Heikinjärvi	s	62.8249	24.1745	Järviseutu, Södra Österbotten	FI
+Heikinjärvi	s	63.2500	24.7833	Mellersta Finland	FI
+Heikinkuusenlampi	s	61.4278	25.5804	Lahti, Päijänne-Tavastland	FI
+Heikinlamminpuro	a	62.9102	29.7746	Joensuu, Norra Karelen	FI
+Heikinlammit	s	63.8350	29.9651	Kehys-Kainuu, Kajanaland	FI
+Heikinlammit	s	66.1307	29.7627	Koillismaa, Norra Österbotten	FI
+Heikinlampi	s	61.4154	27.5813	Mikkeli, Södra Savolax	FI
+Heikinlampi	s	61.5562	28.3739	Mikkeli, Södra Savolax	FI
+Heikinlampi	s	62.1417	28.2749	Savonlinna, Södra Savolax	FI
+Heikinlampi	s	62.3757	27.4239	Pieksämäki, Södra Savolax	FI
+Heikinlampi	s	62.4833	23.8448	Kuusiokunnat, Södra Österbotten	FI
+Heikinlampi	s	62.7268	28.2680	Kuopio, Landskapet Norra Savolax	FI
+Heikinlampi	s	62.8831	27.2568	Kuopio, Landskapet Norra Savolax	FI
+Heikinlampi	s	62.9263	29.8361	Joensuu, Norra Karelen	FI
+Heikinlampi	s	63.0392	28.3084	Kuopio, Landskapet Norra Savolax	FI
+Heikinlampi	s	63.1143	27.7983	Kuopio, Landskapet Norra Savolax	FI
+Heikinlampi	s	63.2332	24.8384	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Heikinlampi	s	63.3181	30.8552	Pielisen Karjala, Norra Karelen	FI
+Heikinlampi	s	63.6297	28.1633	Koillis-Savo, Landskapet Norra Savolax	FI
+Heikinlampi	s	63.7965	28.8430	Pielisen Karjala, Norra Karelen	FI
+Heikinlampi	s	64.1605	30.1284	Kehys-Kainuu, Kajanaland	FI
+Heikinlampi	s	65.3841	28.9823	Kehys-Kainuu, Kajanaland	FI
+Heikinlampi	s	66.1055	24.8358	Kemi-Tornio, Lappland	FI
+Heikinlampi	s	66.2915	26.0444	Rovaniemi, Lappland	FI
+Heikinlampi	s	66.3164	29.0649	Koillismaa, Norra Österbotten	FI
+Heikinlampi	s	67.3346	24.8430	Tunturi-Lappi, Lappland	FI
+Heikinlampi	s	67.5968	26.8114	Pohjois-Lappi, Lappland	FI
+Heikinluodonselkä	s	61.4746	28.5038	Imatra, Södra Karelen	FI
+Heikinoja	a	60.5611	24.1788	Helsinki sub-region, Nyland	FI
+Heikinoja	a	60.5802	24.9634	Helsinki sub-region, Nyland	FI
+Heikinoja	a	60.8824	28.0183	Lappeenranta, Södra Karelen	FI
+Heikinoja	a	61.6086	22.4364	Pori, Satakunta	FI
+Heikinoja	a	62.5462	21.8068	Suupohja, Södra Österbotten	FI
+Heikinoja	a	63.0944	22.8756	Seinäjoki, Södra Österbotten	FI
+Heikinoja	a	66.3854	27.2449	Itä-Lappi, Lappland	FI
+Heikinoja	a	69.6411	29.4296	Sør-Varanger, Finnmark fylke	NO
+Heikinpaise	a	66.2641	28.6537	Koillismaa, Norra Österbotten	FI
+Heikinpuro	a	63.2610	24.8025	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Heikinpuro	a	63.4367	25.6996	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Heikistö	s	65.2438	25.5181	Oulu, Norra Österbotten	FI
+Heikistönkanava	a	65.2489	25.5084	Oulu, Norra Österbotten	FI
+Heikjärvi	s	61.1200	28.3856	Lappeenranta, Södra Karelen	FI
+Heikjärvi	s	61.8586	25.0092	Jämsä, Mellersta Finland	FI
+Heikkalampi	s	66.1903	26.2900	Rovaniemi, Lappland	FI
+Heikkarinkanava	a	64.2699	25.6880	Haapavesi-Siikalatva, Norra Österbotten	FI
+Heikkerinoja	a	61.1342	27.8818	Lappeenranta, Södra Karelen	FI
+Heikki Raution Mukka	a	67.3713	26.7755	Pohjois-Lappi, Lappland	FI
+Heikki-vainaan Lampi	s	65.8326	28.3167	Itä-Lappi, Lappland	FI
+Heikki-vainaan Oja	a	65.8376	28.2696	Itä-Lappi, Lappland	FI
+Heikki-äijä	a	68.1994	24.8458	Tunturi-Lappi, Lappland	FI
+Heikkilammit	s	62.3187	24.2358	Keuruu, Mellersta Finland	FI
+Heikkilän Hoikka	s	62.6902	23.9477	Kuusiokunnat, Södra Österbotten	FI
+Heikkilänjoki	a	62.1696	21.8590	Suupohja, Södra Österbotten	FI
+Heikkilänjärvi	s	65.0192	26.3088	Oulu, Norra Österbotten	FI
+Heikkilänjärvi	s	65.6228	25.0538	Kemi-Tornio, Lappland	FI
+Heikkilänjärvi	s	66.7024	24.4557	Torniolaakso, Lappland	FI
+Heikkilänkoski	a	63.6399	25.3485	Nivala-Haapajärvi, Norra Österbotten	FI
+Heikkilänlampi	s	62.2158	24.7957	Keuruu, Mellersta Finland	FI
+Heikkilänoja	a	68.1521	27.5547	Pohjois-Lappi, Lappland	FI
+Heikkilänoja	a	68.6695	25.7644	Pohjois-Lappi, Lappland	FI
+Heikkilänsuvanto	a	64.9750	25.6128	Oulu, Norra Österbotten	FI
+Heikkinen	s	62.5123	28.0189	Varkaus, Landskapet Norra Savolax	FI
+Heikkis-Latvalampi	s	65.1038	28.9529	Kehys-Kainuu, Kajanaland	FI
+Heikkisenjoki	a	64.4787	28.1433	Kajaani, Kajanaland	FI
+Heikkisenlampi	s	63.9099	29.0333	Kajaani, Kajanaland	FI
+Heikkisenlampi	s	64.9858	27.8651	Kehys-Kainuu, Kajanaland	FI
+Heikkisenlampi	s	65.7043	29.7884	Koillismaa, Norra Österbotten	FI
+Heikkisenlampi	s	65.8060	30.0956	Koillismaa, Norra Österbotten	FI
+Heikkisenlampi	s	65.9458	29.8899	Koillismaa, Norra Österbotten	FI
+Heikkisenlampi	s	66.6522	27.0344	Itä-Lappi, Lappland	FI
+Heikkisenniva	a	65.6435	29.1486	Koillismaa, Norra Österbotten	FI
+Heikkisenpuro	a	63.9093	28.9856	Kajaani, Kajanaland	FI
+Heikkisjoki	a	65.0439	29.0303	Kehys-Kainuu, Kajanaland	FI
+Heikkisjärvi	s	65.0819	28.9973	Kehys-Kainuu, Kajanaland	FI
+Heikkivedenoja	a	61.6700	22.0808	Pori, Satakunta	FI
+Heikkiönlampi	s	61.9173	23.3434	Luoteis-Pirkanmaa, Birkaland	FI
+Heikkolampi	s	66.3709	23.7198	Torniolaakso, Lappland	FI
+Heikkolanjoki	a	60.9460	26.2890	Päijänne-Tavastland	FI
+Heikkovárjávri	s	70.0479	27.8906	Lappland	FI
+Heikkočazajohka	a	68.8736	21.3120	Tunturi-Lappi, Lappland	FI
+Heikkočazajávri	s	68.8796	21.2871	Tunturi-Lappi, Lappland	FI
+Heikkurinpuro	a	63.1070	28.9618	Joensuu, Norra Karelen	FI
+Heiknuttjerna	s	58.8902	9.1162	Gjerstad, Agder fylke	NO
+Heiknäsinmutka	a	62.9840	23.7270	Järviseutu, Södra Österbotten	FI
+Heikonlampi	s	66.6494	26.4960	Rovaniemi, Lappland	FI
+Heikuralampi	s	62.6059	31.0877	Joensuu, Norra Karelen	FI
+Heikuranlampi	s	64.2340	29.2160	Kehys-Kainuu, Kajanaland	FI
+Heikurapuro	a	62.6121	31.0884	Joensuu, Norra Karelen	FI
+Heikájávri	s	69.3742	19.9877	Storfjord, Troms fylke	NO
+Heiken	o	60.4109	12.6647	Östmark, Torsby kommun	SE
+Heikila	o	60.6677	12.5883	Södra Finnskoga, Torsby kommun	SE
+Heikinvaara	o	66.7166	23.1919	Korpilombolo, Pajala kommun	SE
+Heikkila	o	60.2209	12.5468	Lekvattnet, Torsby kommun	SE
+Heikunpalo	o	67.3750	22.3883	Tärendö, Pajala kommun	SE
+Nedre Heikila	o	60.3596	12.6341	Östmark, Torsby kommun	SE
+Heikantbacken	o	60.5820	26.0460	Loviisa, Nyland	FI
+Heikberg	o	60.1580	22.9917	Egentliga Finland	FI
+Heikfolk	o	63.4326	22.6156	Jakobstadsregionen, Österbotten	FI
+Heikinkangas	o	62.9919	23.7112	Järviseutu, Södra Österbotten	FI
+Heikinmatti	o	65.5705	25.1931	Oulunkaari, Norra Österbotten	FI
+Heikinmäki	o	63.6403	28.1612	Koillis-Savo, Landskapet Norra Savolax	FI
+Heikinpalo	o	66.6833	28.0000	Itä-Lappi, Lappland	FI
+Heikinsuo	o	60.6546	22.6954	Egentliga Finland	FI
+Heikka	o	64.1167	27.4667	Kajaani, Kajanaland	FI
+Heikkeri	o	61.1419	27.8035	Lappeenranta, Södra Karelen	FI
+Heikkilä	o	60.1540	23.0635	Egentliga Finland	FI
+Heikkilä	o	60.4586	22.7397	Egentliga Finland	FI
+Heikkilä	o	60.4589	24.8275	Helsinki sub-region, Nyland	FI
+Heikkilä	o	60.4725	24.3374	Nyland	FI
+Heikkilä	o	60.6306	27.7471	Kotka-Hamina, Kymmenedalen	FI
+Heikkilä	o	60.8767	27.6927	Lappeenranta, Södra Karelen	FI
+Heikkilä	o	61.0381	27.8818	Lappeenranta, Södra Karelen	FI
+Heikkilä	o	61.0833	27.0833	Kouvola, Kymmenedalen	FI
+Heikkilä	o	61.3167	27.5333	Mikkeli, Södra Savolax	FI
+Heikkilä	o	61.4509	23.6075	Tampere, Birkaland	FI
+Heikkilä	o	62.1922	21.9642	Suupohja, Södra Österbotten	FI
+Heikkilä	o	62.4500	30.8167	Joensuu, Norra Karelen	FI
+Heikkilä	o	62.6400	26.2669	Äänekoski, Mellersta Finland	FI
+Heikkilä	o	62.7365	23.5155	Kuusiokunnat, Södra Österbotten	FI
+Heikkilä	o	62.8195	22.8118	Seinäjoki, Södra Österbotten	FI
+Heikkilä	o	62.9167	28.6833	Koillis-Savo, Landskapet Norra Savolax	FI
+Heikkilä	o	63.0337	27.0325	Sisä-Savo, Landskapet Norra Savolax	FI
+Heikkilä	o	63.2964	22.7930	Seinäjoki, Södra Österbotten	FI
+Heikkilä	o	63.3000	27.9167	Kuopio, Landskapet Norra Savolax	FI
+Heikkilä	o	63.4575	23.7831	Kaustinen, Mellersta Österbotten	FI
+Heikkilä	o	64.0667	28.6667	Kajaani, Kajanaland	FI
+Heikkilä	o	64.1347	24.3157	Ylivieska, Norra Österbotten	FI
+Heikkilä	o	64.5833	29.1333	Kehys-Kainuu, Kajanaland	FI
+Heikkilä	o	64.7333	27.3500	Kehys-Kainuu, Kajanaland	FI
+Heikkilä	o	64.7500	29.4500	Kehys-Kainuu, Kajanaland	FI
+Heikkilä	o	64.9000	27.5500	Kehys-Kainuu, Kajanaland	FI
+Heikkilä	o	65.4167	27.8667	Koillismaa, Norra Österbotten	FI
+Heikkilä	o	65.9965	29.5902	Koillismaa, Norra Österbotten	FI
+Heikkilänkylä	o	61.4284	27.1947	Mikkeli, Södra Savolax	FI
+Heikkilänkylä	o	62.3920	22.1850	Suupohja, Södra Österbotten	FI
+Heikkilänkylä	o	64.0654	28.6767	Kajaani, Kajanaland	FI
+Heikkilänmutka	o	62.7164	25.3057	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Heikkilänmäki	o	60.5944	25.5705	Porvoo, Nyland	FI
+Heikkilänmäki	o	60.6654	26.7742	Kotka-Hamina, Kymmenedalen	FI
+Heikkilänmäki	o	64.2295	24.0051	Ylivieska, Norra Österbotten	FI
+Heikkilänperä	o	62.3694	25.2139	Jyväskylä, Mellersta Finland	FI
+Heikkisenjoki	o	64.4789	28.1346	Kajaani, Kajanaland	FI
+Heikkisenniva	o	65.6457	29.1570	Koillismaa, Norra Österbotten	FI
+Heikkisenvaara	o	64.6211	29.3943	Kehys-Kainuu, Kajanaland	FI
+Heikkola	o	61.1647	28.0278	Lappeenranta, Södra Karelen	FI
+Heikkola	o	62.2147	26.7504	Pieksämäki, Södra Savolax	FI
+Heikkola	o	62.9546	22.4521	Seinäjoki, Södra Österbotten	FI
+Heikkola	o	63.0811	22.6973	Seinäjoki, Södra Österbotten	FI
+Heikkuri	o	62.4989	21.7784	Suupohja, Södra Österbotten	FI
+Heikkurila	o	61.7622	28.2249	Savonlinna, Södra Savolax	FI
+Heikkurinkylä	o	62.2628	22.2662	Suupohja, Södra Österbotten	FI
+Heikola	o	60.5702	22.9090	Loimaa, Egentliga Finland	FI
+Heikola	o	60.7124	21.7722	Vakka-Suomi, Egentliga Finland	FI
+Heikolankulma	o	61.0356	21.6844	Rauma, Satakunta	FI
+Hindersby	o	60.1215	24.4625	Helsinki sub-region, Nyland	FI		Heikkilä

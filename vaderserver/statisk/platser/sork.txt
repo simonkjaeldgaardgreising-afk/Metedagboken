@@ -1,0 +1,95 @@
+Sorkheh	T	35.4633	53.2140	Semnan	IR	9951
+Sorkhrūd-e Gharbī	T	36.6788	52.4518	Mazandaran	IR	6699
+Sorkhāb	T	35.8806	50.7137	Alborz	IR	2615
+Sorkun	T	38.4447	30.0542	Afyonkarahisar	TR	831
+Sorkwity	T	53.8457	21.1401	Warmia-Mazury	PL	770
+Sorkheh Tūt	T	35.1194	46.5572	Kurdistan	IR	646
+Sorkan	a	59.3670	13.9892	Ölme, Kristinehamns kommun	SE
+Sorkan	a	60.2063	12.7761	Östmark, Torsby kommun	SE
+Sorkan	a	60.2193	12.9796	Fryksände, Torsby kommun	SE
+Sorkan	s	60.2020	12.7714	Östmark, Torsby kommun	SE
+Sorkan	s	60.2132	12.9793	Fryksände, Torsby kommun	SE
+Sorkbäcken	a	59.4480	14.4142	Bjurtjärn, Storfors kommun	SE
+Sorktjärnen	s	60.2264	12.9777	Fryksände, Torsby kommun	SE
+Sörkalven	s	65.9333	22.7667	Norrbotten	SE
+Sörkullbäcken	a	64.6038	16.2798	Vilhelmina kommun	SE
+Sörkullstjärnen	s	64.5401	16.8250	Vilhelmina kommun	SE
+Sörkällbäcken	a	61.6725	14.1119	Lillhärdal, Härjedalens kommun	SE
+Västra Sorkan	a	60.2654	12.9388	Fryksände, Torsby kommun	SE
+Östra Sorkan	a	60.2618	12.9437	Fryksände, Torsby kommun	SE
+Sorka	a	60.5446	12.0945	Grue, Innlandet fylke	NO
+Sorka	a	61.9679	11.9662	Engerdal, Innlandet fylke	NO
+Sorkanlampi	s	62.9780	28.3370	Kuopio, Landskapet Norra Savolax	FI
+Sorkje(vandet)	s	59.9350	9.1945	Rollag, Buskerud	NO
+Sorkka-Morkka	s	66.8563	27.0099	Lappland	FI
+Sorkkalampi	s	64.2919	30.3288	Kehys-Kainuu, Kajanaland	FI
+Sorkkaoja	a	61.9772	25.2897	Jämsä, Mellersta Finland	FI
+Sorkkaoja	a	64.8459	25.4975	Oulu, Norra Österbotten	FI
+Sorkoja	a	61.0770	28.5853	Lappeenranta, Södra Karelen	FI
+Sorkonoja	a	64.4276	25.3229	Raahe, Norra Österbotten	FI
+Sorkossenoja	a	70.0558	25.0644	Porsanger, Finnmark fylke	NO
+Sorksjøan	s	61.9805	11.9949	Engerdal, Innlandet fylke	NO
+Sorksjøen,l	s	61.9689	11.9975	Engerdal, Innlandet fylke	NO
+Sørkedalselva	a	59.9834	10.6191	Oslo	NO
+Sørkilbekken	a	63.4331	11.2129	Stjørdal, Trøndelag fylke	NO
+Sørkjeåi	a	59.9345	9.2225	Rollag, Buskerud	NO
+Sørkjoselva	a	70.7810	24.6028	Måsøy, Finnmark fylke	NO
+Sørkjosvatnet	s	69.9441	21.9641	Kvænangen, Troms fylke	NO
+Sørkjosvatnet	s	70.7758	24.6118	Måsøy, Finnmark fylke	NO
+Sørkjølbekken	a	60.9204	12.0142	Våler, Innlandet fylke	NO
+Sørklakkebekken	a	59.7150	6.1958	Etne, Vestland fylke	NO
+Sørklauvvatnet	s	64.8544	11.7090	Nærøysund, Trøndelag fylke	NO
+Sørkløven	a	66.0397	13.2903	Vefsn, Nordland fylke	NO
+Sørkråelva	a	69.4694	17.7246	Senja, Troms fylke	NO
+Sørkrågelva	a	67.4685	16.0104	Sørfold, Nordland fylke	NO
+Sørkråvatnet	s	67.4853	15.0780	Sørfold, Nordland fylke	NO
+Sørkråvatnet	s	69.4719	17.7190	Senja, Troms fylke	NO
+Lilla Sörkärr	o	58.7829	16.7786	Stigtomta, Nyköpings kommun	SE
+Sorkan	o	60.2067	12.8132	Östmark, Torsby kommun	SE
+Sorkbacken	o	60.2391	12.8265	Östmark, Torsby kommun	SE
+Sorkdalen	o	59.4953	14.0068	Lungsund, Storfors kommun	SE
+Sorkmyren	o	61.8393	12.2518	Idre, Älvdalens kommun	SE
+Sorktjärn	o	60.2288	12.9799	Fryksände, Torsby kommun	SE
+Sorktäppan	o	60.2147	12.9994	Fryksände, Torsby kommun	SE
+Sorkängen	o	60.2157	12.8314	Östmark, Torsby kommun	SE
+Sörkaserna	o	59.1339	12.2189	Vårvik, Bengtsfors kommun	SE
+Sörkastet	o	59.2958	14.0571	Kristinehamn, Kristinehamns kommun	SE
+Sörkila	o	58.3421	11.4723	Lyse, Lysekils kommun	SE
+Sörkilen	o	58.9967	11.2335	Skee, Strömstads kommun	SE
+Sörkind	o	58.2188	15.4803	Nykil, Linköpings kommun	SE
+Sörkivsta	o	59.8833	16.6167	Sala kommun	SE
+Sörknappen	o	60.9885	12.2564	Norra Finnskoga, Torsby kommun	SE
+Sörknävland	o	62.3793	17.1607	Selånger, Sundsvalls kommun	SE
+Sörkrog	o	58.9040	13.2326	Eskilsäter, Säffle kommun	SE
+Sörkroken	o	58.3258	11.9942	Bäve, Uddevalla kommun	SE
+Sörkråken	o	63.4831	19.7431	Nordmaling, Nordmalings kommun	SE
+Sörkrånge	o	62.5621	17.6336	Hässjö, Timrå kommun	SE
+Sörkullen	o	57.9555	15.2395	Asby, Ydre kommun	SE
+Sörkvarn	o	58.6831	14.3463	Undenäs, Karlsborgs kommun	SE
+Sörkvarn	o	59.6104	16.2202	Hallstahammar, Hallstahammars kommun	SE
+Sörkvarnen	o	57.5942	13.5151	Dalstorp, Tranemo kommun	SE
+Sörkvarnen	o	57.9603	13.6597	Fivlered, Falköpings kommun	SE
+Sörkvarnen	o	58.2346	14.0404	Fröjered, Tidaholms kommun	SE
+Sörkville	o	58.5651	11.3601	Kville, Tanums kommun	SE
+Sörkämsta	o	61.8337	16.0730	Ljusdal, Ljusdals kommun	SE
+Sörkärr	o	58.5856	13.6244	Lugnås, Mariestads kommun	SE
+Sörkärr	o	58.7826	16.7619	Stigtomta, Nyköpings kommun	SE
+Sörkärr	o	58.8094	16.4138	Björkvik, Katrineholms kommun	SE
+Sörkärr	o	58.8265	16.6531	Halla, Nyköpings kommun	SE
+Sörkärrbäck	o	59.9333	16.7500	Sala kommun	SE
+Sorkka	o	61.1790	21.5574	Rauma, Satakunta	FI
+Sorkkala	o	61.4269	23.6244	Tampere, Birkaland	FI
+Sorkkinen	o	61.1445	22.1159	Rauma, Satakunta	FI
+Sorknes	o	60.5340	12.0509	Grue, Innlandet fylke	NO
+Sorknesfeltet	o	60.5356	12.0899	Grue, Innlandet fylke	NO
+Sörkkä	o	61.1514	23.2088	Lounais-Pirkanmaa, Birkaland	FI
+Sörkkä	o	62.2505	30.3517	Keski-Karjala, Norra Karelen	FI
+Sørkil	o	68.1364	15.8994	Hamarøy, Nordland fylke	NO
+Sørkjosen	o	69.7859	20.9505	Nordreisa, Troms fylke	NO
+Sørkjosen	o	69.9500	21.9667	Kvænangen, Troms fylke	NO
+Sørkvingo	o	60.7333	5.4000	Masfjorden, Vestland fylke	NO
+Sorkaviken	v	57.0130	13.5957	Södra Unnaryd, Hylte kommun	SE
+Sorkviken	v	58.1177	16.4161	Ukna, Västerviks kommun	SE
+Sörkil	v	58.2221	11.8622	Resteröd, Uddevalla kommun	SE
+Sörkilen	v	59.0048	11.2265	Skee, Strömstads kommun	SE
+Sörkärrsviken	v	58.8284	16.6544	Halla, Nyköpings kommun	SE

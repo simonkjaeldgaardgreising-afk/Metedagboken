@@ -1,0 +1,659 @@
+Lokoja	T	7.7969	6.7405	Kogi	NG	60579
+Lokossa	T	6.6387	1.7167	Mono	BJ	47246
+Lokeren	T	51.1036	3.9934	Flandern	BE	41438
+Lökbatan	T	40.3256	49.7338	Baki	AZ	30694	Lokbatan
+Lok Fu	T	22.3373	114.1873	Wong Tai Sin District	HK	14170
+Lokichar	T	2.3812	35.6512	Turkana	KE	12676
+Lokot’	T	52.5747	34.5767	Brjasnk	RU	11853
+Lokichokio	T	4.2077	34.3538	Turkana	KE	11626
+Lokhvytsya	T	50.3644	33.2715	Poltava oblast	UA	11014
+Lokomotivnyy	T	53.0448	60.6156	Tjeljabinsk	RU	10663
+Lok Fu Estate	T	22.3372	114.1867	Wong Tai Sin District	HK	9944
+Lokbonoun	T	8.0667	-5.2667	Vallée du Bandama	CI	9780
+Løkken	T	57.3705	9.7147	Nordjylland	DK	8828
+Lok Man Sun Chuen	T	22.3163	114.1862	Kowloon City	HK	8696
+Lokossou	T	6.6012	-7.3786	Montagnes	CI	5645
+Loknya	T	56.8262	30.1406	Pskov	RU	4762
+Lok Hin Terrace	T	22.2642	114.2412	Eastern District	HK	4425
+Lokvine	T	44.2047	17.8566	Federation of B&H	BA	3928
+Lokosovo	T	61.1333	74.8167	Chantien-Mansien	RU	3915
+Lokatji	T	50.7390	24.6487	Volyn oblast	UA	3746	Lokachi
+Lokve	T	45.1520	21.0307	Vojvodina	RS	3511
+Loksa	T	59.5764	25.7214	Harju län	EE	3463
+Loket	T	50.1860	12.7540	Carlsbad Region	CZ	3050
+Lokolo	T	8.9192	-6.4754	Woroba	CI	2783
+Lőkösháza	T	46.4333	21.2333	Bekes County	HU	2017
+Lok	T	45.2158	20.2122	Vojvodina	RS	1509
+Lokwabe	T	-24.1667	21.8333		BW	1473
+Lokhovo	T	48.5052	22.6756	Transkarpatiens oblast	UA	1186
+Lokavec	T	45.9017	13.8797	Ajdovscina	SI	1119
+Loksbergen	T	50.9341	5.0698	Flandern	BE	994
+Løkken Verk	T	63.1258	9.7052	Trøndelag fylke	NO	943
+Lokassou	T	7.5508	-5.0513	Vallée du Bandama	CI	924
+Lokovica	T	46.3594	15.0519	Municipality of Šoštanj	SI	906
+Løken	T	59.7955	11.4660	Akershus fylke	NO	906
+Loka pri Mengšu	T	46.1500	14.5653	Municipality of Mengeš	SI	844
+Lokev	T	45.6611	13.9281	Municipality of Sežana	SI	780
+Lokpasso	T	8.3438	-5.7908	Woroba	CI	767
+Lokorsko	T	42.7941	23.4477	Sofia-Capital	BG	753
+Loker	T	50.7817	2.7723	Flandern	BE	564
+Loket	T	49.6555	15.1169	Mellersta Böhmen	CZ	524
+Lokve	T	45.6017	15.1739	Cronmelj kommun	SI	514
+Lokve	T	45.3589	14.7486	Primorje-Gorski kotar	HR	464
+Lokvičič	T	43.4635	17.0916	Split-Dalmatien	HR	358
+Lokatadho	T	-8.8143	121.2744	East Nusa Tenggara	ID
+Lokawolo	T	-8.8406	121.2102	East Nusa Tenggara	ID
+Lokea	T	-8.3410	122.9864	East Nusa Tenggara	ID
+Loklaga	T	-2.7124	115.3728	Kalimantan Selatan	ID
+Loknytsia	T	51.8097	25.8404	Rivne Oblast	UA
+Lokoboko	T	-8.8195	121.6804	East Nusa Tenggara	ID
+Lokokrangan	T	-8.2550	116.2591	West Nusa Tenggara	ID
+Lokolande	T	-8.5261	121.9715	East Nusa Tenggara	ID
+Lokorae	T	-10.5297	121.9058	East Nusa Tenggara	ID
+Lokori	T	-9.4194	119.3980	East Nusa Tenggara	ID
+Lokorota	T	-9.5873	119.0655	East Nusa Tenggara	ID
+Lokuuy	T	-9.5663	119.8145	East Nusa Tenggara	ID
+Lokansbäcken	a	62.5832	16.2614	Torp, Ånge kommun	SE
+Lokarna	s	60.6647	13.8134	Malung, Malung-Sälens kommun	SE
+Lokarna	s	60.6822	13.8582	Malung, Malung-Sälens kommun	SE
+Lokarna	s	60.7875	13.9985	Malung, Malung-Sälens kommun	SE
+Lokarna	s	60.8207	13.4431	Lima, Malung-Sälens kommun	SE
+Lokarna	s	62.0611	12.5644	Idre, Älvdalens kommun	SE
+Lokarna	s	62.1010	14.3101	Sveg, Härjedalens kommun	SE
+Lokarna	s	62.1273	14.0950	Sveg, Härjedalens kommun	SE
+Lokarna	s	62.1693	12.5933	Idre, Älvdalens kommun	SE
+Lokarna	s	62.2294	12.6552	Tännäs, Härjedalens kommun	SE
+Lokarna	s	62.3202	16.0276	Torp, Ånge kommun	SE
+Lokarna	s	62.4050	13.9322	Vemdalen, Härjedalens kommun	SE
+Lokarna	s	62.4255	14.1684	Klövsjö, Bergs kommun	SE
+Lokarna	s	62.4754	14.7122	Rätan, Bergs kommun	SE
+Lokarna	s	62.4927	14.2090	Klövsjö, Bergs kommun	SE
+Lokarna	s	62.5097	15.2494	Haverö, Ånge kommun	SE
+Lokarna	s	62.5470	17.0433	Indal, Sundsvalls kommun	SE
+Lokarna	s	62.5566	16.5558	Stöde, Sundsvalls kommun	SE
+Lokarna	s	62.5831	16.0752	Torp, Ånge kommun	SE
+Lokarna	s	62.6380	15.7890	Borgsjö, Ånge kommun	SE
+Lokarna	s	62.7828	15.3288	Revsund, Bräcke kommun	SE
+Lokarna	s	63.0260	15.4909	Sundsjö, Bräcke kommun	SE
+Lokarna	s	63.0367	14.9902	Brunflo, Östersunds kommun	SE
+Lokarna	s	63.0827	13.9076	Hallen, Åre kommun	SE
+Lokarna	s	63.1666	15.7034	Stugun, Ragunda kommun	SE
+Lokarna	s	63.3635	16.0821	Ragunda kommun	SE
+Lokarna	s	63.5518	15.1591	Hammerdal, Strömsunds kommun	SE
+Lokasjön	s	56.4523	13.5629	Markaryd, Markaryds kommun	SE
+Lokatjärnen	s	61.9928	16.1240	Ljusdal, Ljusdals kommun	SE
+Lokattgraven	a	65.5774	21.1108	Älvsby, Älvsbyns kommun	SE
+Lokbergsloken	s	62.6163	15.7618	Borgsjö, Ånge kommun	SE
+Lokbodstjärnen	s	61.1783	14.1489	Älvdalen, Älvdalens kommun	SE
+Lokbäck	a	61.1979	14.0464	Älvdalen, Älvdalens kommun	SE
+Lokbäcken	a	60.6366	15.0541	Ål, Leksands kommun	SE
+Lokbäcken	a	60.9734	14.7231	Mora kommun	SE
+Lokbäcken	a	62.1715	15.1556	Ytterhogdal, Härjedalens kommun	SE
+Lokbäcken	a	62.2348	15.3014	Ytterhogdal, Härjedalens kommun	SE
+Lokbäcken	a	62.4105	15.7974	Borgsjö, Ånge kommun	SE
+Lokbäcken	a	62.4833	14.2000	Klövsjö, Bergs kommun	SE
+Lokbäcken	a	62.5744	17.0463	Indal, Sundsvalls kommun	SE
+Lokbäcken	a	62.6772	14.3590	Åsarne, Bergs kommun	SE
+Lokbäcken	a	62.8192	14.6826	Hackås, Bergs kommun	SE
+Lokbäcken	a	62.9788	14.8000	Lockne, Östersunds kommun	SE
+Lokbäcken	a	63.4344	16.3626	Ramsele, Sollefteå kommun	SE
+Lokbäcken	a	63.5526	12.9297	Kall, Åre kommun	SE
+Lokbäcken	a	64.5175	17.0077	Vilhelmina kommun	SE
+Lokebergsbäcken	a	61.7806	14.0953	Lillhärdal, Härjedalens kommun	SE
+Loken	s	60.2923	13.4236	Ekshärad, Hagfors kommun	SE
+Loken	s	60.5152	13.4140	Norra Ny, Torsby kommun	SE
+Loken	s	61.8350	15.3094	Färila, Ljusdals kommun	SE
+Loken	s	62.4986	16.4211	Torp, Ånge kommun	SE
+Loken	s	62.5030	17.6667	Hässjö, Timrå kommun	SE
+Loken	s	62.5387	15.5388	Borgsjö, Ånge kommun	SE
+Loken	s	62.5957	16.8723	Indal, Sundsvalls kommun	SE
+Loken	s	62.6053	16.0600	Torp, Ånge kommun	SE
+Loken	s	62.6345	15.2709	Bräcke kommun	SE
+Loken	s	62.6535	16.2966	Torp, Ånge kommun	SE
+Loken	s	62.6551	15.6507	Bräcke kommun	SE
+Loken	s	62.7126	16.0045	Hällesjö, Bräcke kommun	SE
+Loken	s	62.7503	15.9914	Hällesjö, Bräcke kommun	SE
+Loken	s	62.8219	15.5797	Bräcke kommun	SE
+Loken	s	62.8255	14.5081	Berg, Bergs kommun	SE
+Loken	s	62.9061	13.9228	Oviken, Bergs kommun	SE
+Loken	s	62.9764	14.9691	Lockne, Östersunds kommun	SE
+Loken	s	62.9906	17.3704	Ytterlännäs, Kramfors kommun	SE
+Loken	s	63.0553	15.2458	Sundsjö, Bräcke kommun	SE
+Loken	s	63.1376	13.1130	Undersåker, Åre kommun	SE
+Loken	s	63.3002	14.1471	Alsen, Krokoms kommun	SE
+Loken	s	63.4391	13.5740	Alsen, Krokoms kommun	SE
+Lokflobäcken	a	63.1692	16.6290	Helgum, Sollefteå kommun	SE
+Lokflobäcken	a	63.7148	15.7193	Ström, Strömsunds kommun	SE
+Lokflon	a	60.8196	12.7926	Norra Finnskoga, Torsby kommun	SE
+Lokflotjärnen	s	63.7241	15.6848	Ström, Strömsunds kommun	SE
+Lokforsbäcken	a	64.0626	18.8958	Bjurholm, Bjurholms kommun	SE
+Lokkytjärnen	s	60.7960	13.4113	Lima, Malung-Sälens kommun	SE
+Lokmyrbäcken	a	62.7035	16.0700	Hällesjö, Bräcke kommun	SE
+Lokmyrbäcken	a	62.8740	16.0185	Hällesjö, Bräcke kommun	SE
+Lokmyrbäcken	a	64.4985	17.0856	Vilhelmina kommun	SE
+Lokmyredet	a	63.1522	16.2437	Ragunda kommun	SE
+Lokmyrtjärnarna	s	64.5124	17.0675	Vilhelmina kommun	SE
+Lokmyrtjärnen	s	64.6169	17.2804	Vilhelmina kommun	SE
+Lokraningsviken	a	64.1336	17.2898	Åsele kommun	SE
+Loksundtjärnarna	s	63.8962	14.8954	Laxsjö, Krokoms kommun	SE
+Loksvedloken	s	62.6121	15.1070	Bodsjö, Bräcke kommun	SE
+Loktajohka	a	68.4168	18.3730	Kiruna kommun	SE
+Loktajávri	s	68.4319	18.3536	Kiruna kommun	SE
+Loktjärnarna	s	62.3019	15.0309	Haverö, Ånge kommun	SE
+Loktjärnarna	s	62.9865	15.0853	Sundsjö, Bräcke kommun	SE
+Loktjärnbäcken	a	62.9825	15.0795	Sundsjö, Bräcke kommun	SE
+Loktjärnen	s	62.0168	14.4651	Sveg, Härjedalens kommun	SE
+Loktjärnen	s	62.0489	14.9871	Ängersjö, Härjedalens kommun	SE
+Loktjärnen	s	62.2433	13.8054	Linsell, Härjedalens kommun	SE
+Loktjärnen	s	62.6877	16.2104	Torp, Ånge kommun	SE
+Loktjärnen	s	62.7959	14.5535	Berg, Bergs kommun	SE
+Loktjärnen	s	62.8120	15.5302	Bräcke kommun	SE
+Loktjärnen	s	62.8145	14.6925	Hackås, Bergs kommun	SE
+Loktjärnen	s	62.9016	16.1953	Hällesjö, Bräcke kommun	SE
+Loktjärnen	s	63.3984	16.8818	Resele, Sollefteå kommun	SE
+Loktjärnen	s	63.4514	15.4320	Hammerdal, Strömsunds kommun	SE
+Loktjärnen	s	63.4756	14.9249	Häggenås, Östersunds kommun	SE
+Loktjärnen	s	63.7190	14.0308	Näskott, Krokoms kommun	SE
+Loktjärnen	s	63.7694	17.1068	Junsele, Sollefteå kommun	SE
+Lokullemossen	s	57.9165	11.7721	Solberga, Kungälvs kommun	SE
+Lokälsbäcken	a	63.9370	19.1660	Bjurholm, Bjurholms kommun	SE
+Lokån	a	63.0004	17.5677	Ytterlännäs, Kramfors kommun	SE
+Lokåstjärnen	s	63.7154	16.1250	Fjällsjö, Strömsunds kommun	SE
+Lökabäcken	a	61.3636	16.0378	Alfta, Ovanåkers kommun	SE
+Lökarna	s	61.2066	14.8108	Orsa kommun	SE
+Lökarydsjön	s	57.2303	15.0755	Södra Solberga, Vetlanda kommun	SE
+Lökebergstjärn	s	59.0526	11.9225	Håbol, Dals-Ed kommun	SE
+Lökebäcken	a	58.5342	12.0858	Ödeborg, Färgelanda kommun	SE
+Lökebäcken	a	58.7792	11.6973	Naverstad, Tanums kommun	SE
+Lökerydsgölen	s	57.4807	14.3739	Svenarum, Vaggeryds kommun	SE
+Lökesbäcken	a	63.3295	14.5813	Aspås, Krokoms kommun	SE
+Löketjärnen	s	58.8394	11.6780	Naverstad, Tanums kommun	SE
+Lökevattnet	s	58.8064	11.7431	Krokstad, Munkedals kommun	SE
+Lökharfjärden	s	59.5439	19.3632	Blidö, Norrtälje kommun	SE
+Lökhultstjärnet	s	58.9085	11.6965	Töftedal, Dals-Ed kommun	SE
+Lökomsvattnen	s	63.1170	17.5633	Överlännäs, Sollefteå kommun	SE
+Nedre Lokflotjärnen	s	63.7192	15.6963	Ström, Strömsunds kommun	SE
+Nedre Loktjärnen	s	60.9827	13.8407	Venjan, Mora kommun	SE
+Norra Loken	s	59.6144	14.4799	Grythyttan, Hällefors kommun	SE
+Norra Löketjärnet	s	58.8826	12.4203	Tisselskog, Bengtsfors kommun	SE
+Stor-Loken	s	62.7349	14.6155	Berg, Bergs kommun	SE
+Södra Loken	s	59.5987	14.4822	Grythyttan, Hällefors kommun	SE
+Södra Löketjärnet	s	58.8785	12.4176	Tisselskog, Bengtsfors kommun	SE
+Övre Loktjärnen	s	60.9916	13.8336	Venjan, Mora kommun	SE
+Loka	s	60.1114	10.4882	Ringerike, Buskerud	NO
+Loka	s	61.1698	11.8354	Trysil, Innlandet fylke	NO
+Lokajoki	a	61.2415	24.5465	Hämeenlinna, Egentliga Tavastland	FI
+Lokalampi	s	62.0917	23.0040	Luoteis-Pirkanmaa, Birkaland	FI
+Lokalampi	s	62.4852	25.2729	Jyväskylä, Mellersta Finland	FI
+Lokalampi	s	63.6553	23.4415	Jakobstadsregionen, Österbotten	FI
+Lokalampi	s	67.4278	27.0624	Pohjois-Lappi, Lappland	FI
+Lokalanperä	s	60.6722	21.4901	Egentliga Finland	FI
+Lokaluoma	a	62.1006	23.0454	Luoteis-Pirkanmaa, Birkaland	FI
+Lokan	s	62.3421	11.5324	Os, Innlandet fylke	NO
+Lokan	s	62.4381	11.4595	Os, Innlandet fylke	NO
+Lokan	s	62.5411	11.6689	Røros, Trøndelag fylke	NO
+Lokan	s	62.6144	11.7693	Røros, Trøndelag fylke	NO
+Lokan	s	63.1615	10.5136	Melhus, Trøndelag fylke	NO
+Lokan Tekojärvi	s	67.9355	27.6012	Lappland	FI
+Lokanaal	a	50.9500	2.7333	Provincie West-Vlaanderen, Flandern	BE
+Lokaoja	a	65.2387	26.7357	Oulunkaari, Norra Österbotten	FI
+Lokatjønnin	s	64.3444	12.0044	Overhalla, Trøndelag fylke	NO
+Lokauša	a	55.5140	24.0758	Panevėžys District Municipality, Panevėžys	LT
+Lokauša	a	55.5436	24.0987	Panevėžys District Municipality, Panevėžys	LT
+Lokaušupis	a	55.6097	22.1987	Šilalė, Tauragė	LT
+Lokavatnet	s	58.3674	7.2857	Hægebostad, Agder fylke	NO
+Lokavatnet	s	64.3412	12.0269	Overhalla, Trøndelag fylke	NO
+Lokavec Potok	a	45.3667	15.3833		SI
+Lokavec Potok	a	45.8750	15.3808		SI
+Lokbekken	a	61.5160	12.0905	Trysil, Innlandet fylke	NO
+Lokbekken	a	62.1528	11.9610	Engerdal, Innlandet fylke	NO
+Lokbekken	a	62.4913	11.6370	Røros, Trøndelag fylke	NO
+Lokbekken	a	62.9549	11.0058	Holtålen, Trøndelag fylke	NO
+Lokefjeddbekken	a	58.4313	7.4081	Lyngdal, Agder fylke	NO
+Loken	a	61.8517	10.1502	Stor-Elvdal, Innlandet fylke	NO
+Loken	a	69.1251	18.2874	Sørreisa, Troms fylke	NO
+Loken	s	61.2242	12.1567	Trysil, Innlandet fylke	NO
+Loken	s	61.9670	11.9825	Engerdal, Innlandet fylke	NO
+Loken	s	62.3257	11.5517	Os, Innlandet fylke	NO
+Loken	s	62.3571	10.3571	Tynset, Innlandet fylke	NO
+Loken	s	62.3842	11.0447	Tolga, Innlandet fylke	NO
+Loken	s	62.7870	11.2887	Holtålen, Trøndelag fylke	NO
+Loken	s	62.8435	10.5287	Midtre Gauldal, Trøndelag fylke	NO
+Loken	s	63.3151	10.6365	Trondheim, Trøndelag fylke	NO
+Lokerikko	s	64.1977	30.4160	Kehys-Kainuu, Kajanaland	FI
+Lokinkoski	a	62.9380	25.5148	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Lokinlammit	s	63.5568	29.0519	Pielisen Karjala, Norra Karelen	FI
+Lokinpuro	a	63.6923	28.0976	Ylä-Savo, Landskapet Norra Savolax	FI
+Lokio Tvenkinys	s	55.0973	24.3312	Jonava, Kaunas	LT
+Lokittamajärvi	s	67.9677	25.0094	Lappland	FI
+Lokittamalommol	s	67.9636	25.0193	Tunturi-Lappi, Lappland	FI
+Lokittamaoja	a	67.9509	25.0334	Tunturi-Lappi, Lappland	FI
+Lokkartjednet	s	61.3210	8.9263	Øystre Slidre, Innlandet fylke	NO
+Lokkedalselva	a	62.2919	6.0609	Ørsta, Møre og Romsdal	NO
+Lokkertåsbekken	a	69.0751	19.2586	Balsfjord, Troms fylke	NO
+Lokketjern	s	60.3178	10.2440	Ringerike, Buskerud	NO
+Lokketødna	s	58.5348	7.0403	Kvinesdal, Agder fylke	NO
+Lokkijoki	a	64.2221	28.6222	Kajaani, Kajanaland	FI
+Lokkilammet	s	65.7396	29.3445	Koillismaa, Norra Österbotten	FI
+Lokkilammit	s	64.1981	30.3912	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	63.5467	29.7415	Pielisen Karjala, Norra Karelen	FI
+Lokkilampi	s	63.9398	29.7304	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.0976	30.0270	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.3247	29.9870	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.3389	29.8650	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.4110	28.4611	Kajaani, Kajanaland	FI
+Lokkilampi	s	64.4862	28.7793	Kajaani, Kajanaland	FI
+Lokkilampi	s	64.5871	29.8639	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.6366	29.2101	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.6715	27.8669	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.7633	28.4736	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.7881	29.9940	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.8380	28.0354	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.8615	29.2156	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.8995	28.4646	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	64.8995	29.6057	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	65.1034	28.0024	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	65.2486	28.7843	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	65.3236	29.0328	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	65.3592	29.2936	Kehys-Kainuu, Kajanaland	FI
+Lokkilampi	s	65.9487	28.9390	Koillismaa, Norra Österbotten	FI
+Lokkilampi	s	66.0622	28.7449	Koillismaa, Norra Österbotten	FI
+Lokkilampi	s	66.9039	27.3979	Itä-Lappi, Lappland	FI
+Lokkilanjoki	a	60.4128	22.9615	Egentliga Finland	FI
+Lokkioja	a	62.2028	24.7624	Keuruu, Mellersta Finland	FI
+Lokkipuro	a	64.4814	28.7469	Kajaani, Kajanaland	FI
+Lokkipuro	a	64.5530	29.9460	Kehys-Kainuu, Kajanaland	FI
+Lokkipuro	a	64.8542	28.0129	Kehys-Kainuu, Kajanaland	FI
+Lokkipuro	a	64.9978	29.5932	Kehys-Kainuu, Kajanaland	FI
+Lokkipuro	a	65.3242	29.0572	Kehys-Kainuu, Kajanaland	FI
+Lokkiselkä	s	62.7067	30.3541	Joensuu, Norra Karelen	FI
+Lokklibekken	a	59.7744	6.7927	Ullensvang, Vestland fylke	NO
+Lokkmyrbekken	a	64.3559	12.3836	Snåase - Snåsa, Trøndelag fylke	NO
+Lokkolampi	s	61.8209	25.8827	Joutsa, Mellersta Finland	FI
+Loklampi	s	61.8758	28.3083	Savonlinna, Södra Savolax	FI
+Loklitjønn	s	59.5778	8.0992	Vinje, Telemark fylke	NO
+Lokmene	a	56.7343	25.2447	Ogre kommun	LV
+Loknatjørna	s	59.6067	5.3305	Sveio, Vestland fylke	NO
+Loknia	a	51.4048	33.6238	Sumy oblast	UA
+Loknia	a	51.7041	34.2680	Sumy oblast	UA
+Lokningsvatnet	s	63.5517	11.2117	Stjørdal, Trøndelag fylke	NO
+Loknya	a	50.9677	34.2970	Sumy oblast	UA
+Loknytsia	a	51.4945	25.2598	Volyn oblast	UA
+Lokonoja	a	60.9507	22.4307	Rauma, Satakunta	FI
+Lokråna	s	59.0663	6.3968	Sandnes, Rogaland fylke	NO
+Loktajávri	s	69.8469	26.7433	Pohjois-Lappi, Lappland	FI
+Loktjønna	s	63.9862	11.9284	Steinkjer, Trøndelag fylke	NO
+Lokupis	a	54.5512	23.9180	Birštonas, Kaunas	LT
+Lokupis	a	55.5217	21.9966	Šilalė, Tauragė	LT
+Lokupė	a	55.7516	24.2436	Panevėžys District Municipality, Panevėžys	LT
+Lokuta Jõgi	a	58.7769	25.2753	Järva län	EE
+Lokvaart	a	52.7512	6.2204	Drenthe	NL
+Lokvanska Reka	a	43.5597	22.3233		RS
+Lokys	a	55.0916	24.3241		LT
+Lokysta	a	55.4809	22.0515	Šilalė, Tauragė	LT
+Lokysta	a	55.6155	23.0765	Kelmė, Šiauliai	LT
+Lokė	a	55.5535	23.0064	Kelmė, Šiauliai	LT
+Lóki-patak	a	46.9167	18.5333	Fejér	HU
+Lókos-patak	a	48.0610	19.1804	Nógrád	HU
+Lökeri	s	62.6362	27.9510	Varkaus, Landskapet Norra Savolax	FI
+Lökgrundsgropen	s	61.9940	21.2927	Sydösterbotten, Österbotten	FI
+Löksä	s	61.9501	29.0097	Savonlinna, Södra Savolax	FI
+Löksänjoki	a	61.7758	29.2774	Savonlinna, Södra Savolax	FI
+Lökträsket	s	60.1373	23.3340	Nyland	FI
+Lökälampi	s	61.3729	28.9471	Imatra, Södra Karelen	FI
+Lökälampi	s	61.5621	29.2131	Savonlinna, Södra Savolax	FI
+Lökälampi	s	61.6257	28.7953	Savonlinna, Södra Savolax	FI
+Lökälampi	s	62.2499	30.7726	Keski-Karjala, Norra Karelen	FI
+Lökälampi	s	62.2897	28.9607	Norra Karelen	FI
+Lökälampi	s	62.3212	30.7743	Joensuu, Norra Karelen	FI
+Lökälampi	s	63.9406	29.5359	Kehys-Kainuu, Kajanaland	FI
+Lökänen	s	62.6492	28.4485	Koillis-Savo, Landskapet Norra Savolax	FI
+Lökänen	s	62.6716	28.4280	Koillis-Savo, Landskapet Norra Savolax	FI
+Lökänlampi	s	65.8173	28.5936	Koillismaa, Norra Österbotten	FI
+Lökäsoja	a	61.0007	27.5350	Lappeenranta, Södra Karelen	FI
+Lökönjoki	a	63.1804	25.6241	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Løka	s	59.0735	9.1677	Drangedal, Telemark fylke	NO
+Løkabakkgrovi	a	60.8728	6.8438	Aurland, Vestland fylke	NO
+Løkabekken	a	59.5014	5.5115	Vindafjord, Rogaland fylke	NO
+Løkabekken	a	60.9523	8.9738	Nord-Aurdal, Innlandet fylke	NO
+Løkagrovi	a	61.3614	6.9158	Sogndal, Vestland fylke	NO
+Løkan	a	62.4734	7.5341	Rauma, Møre og Romsdal	NO
+Løkan	a	62.6992	6.7504	Molde, Møre og Romsdal	NO
+Løkan	a	62.7653	7.5947	Molde, Møre og Romsdal	NO
+Løkan	a	62.8998	8.0757	Gjemnes, Møre og Romsdal	NO
+Løkan	s	62.4367	10.0491	Oppdal, Trøndelag fylke	NO
+Løkanbekken	a	59.1669	8.7200	Drangedal, Telemark fylke	NO
+Løkanbekken	a	59.2680	8.7897	Drangedal, Telemark fylke	NO
+Løkandammen	s	59.2698	8.8041	Drangedal, Telemark fylke	NO
+Løkane	a	59.1281	9.2892	Skien, Telemark fylke	NO
+Løkane	a	62.1315	6.1912	Volda, Møre og Romsdal	NO
+Løkane	a	62.3621	6.7671	Sykkylven, Møre og Romsdal	NO
+Løkane	a	62.5074	6.7886	Ålesund, Møre og Romsdal	NO
+Løkane	a	62.9793	7.2372	Hustadvika, Møre og Romsdal	NO
+Løkane	s	61.9624	6.2143	Stad, Vestland fylke	NO
+Løkantjenna	s	59.1686	8.7092	Drangedal, Telemark fylke	NO
+Løkatjørn	s	61.3822	6.9985	Luster, Vestland fylke	NO
+Løkavatnet	s	59.4055	5.3307	Haugesund, Rogaland fylke	NO
+Løkavatnet	s	61.6496	5.0536	Kinn, Vestland fylke	NO
+Løkavatnet	s	61.7914	5.4494	Bremanger, Vestland fylke	NO
+Løkbekken	a	58.9179	9.2497	Kragerø, Telemark fylke	NO
+Løkbekken	a	60.6997	8.5211	Ål, Buskerud	NO
+Løkbekken	a	60.7208	10.4037	Søndre Land, Innlandet fylke	NO
+Løkberglangtjønna	s	66.3309	14.0407	Rana, Nordland fylke	NO
+Løkebekken	a	60.1709	10.6507	Lunner, Akershus fylke	NO
+Løkebergtjern	s	59.5456	10.1547	Holmestrand, Vestfold fylke	NO
+Løkedalsbekken	a	59.7569	9.3838	Kongsberg, Buskerud	NO
+Løkedalstjørnane	s	60.5182	6.1814	Kvam, Vestland fylke	NO
+Løkelva	a	60.1104	9.9591	Ringerike, Buskerud	NO
+Løkelva	a	62.0458	6.4273	Volda, Møre og Romsdal	NO
+Løkelva	a	62.0762	5.7844	Vanylven, Møre og Romsdal	NO
+Løkelva	a	62.4300	6.7428	Sykkylven, Møre og Romsdal	NO
+Løkelva	a	62.5317	6.8840	Ålesund, Møre og Romsdal	NO
+Løkelva	a	62.6013	6.6763	Ålesund, Møre og Romsdal	NO
+Løkelva	a	62.7867	7.3122	Molde, Møre og Romsdal	NO
+Løkelva	a	69.7925	21.0942	Nordreisa, Troms fylke	NO
+Løkelva	a	70.1902	23.2559	Alta, Finnmark fylke	NO
+Løkelva	a	70.5828	22.2518	Hasvik, Finnmark fylke	NO
+Løkemyrbekken	a	59.5900	9.4662	Kongsberg, Buskerud	NO
+Løken	a	58.9166	9.4566	Kragerø, Telemark fylke	NO
+Løken	a	59.2728	9.3075	Nome, Telemark fylke	NO
+Løken	a	59.3220	8.5764	Kviteseid, Telemark fylke	NO
+Løken	a	59.4600	8.9463	Midt-Telemark, Telemark fylke	NO
+Løken	a	59.5660	9.9868	Holmestrand, Vestfold fylke	NO
+Løken	a	59.9842	9.0735	Rollag, Buskerud	NO
+Løken	a	60.0016	9.5898	Sigdal, Buskerud	NO
+Løken	a	60.0118	9.4060	Rollag, Buskerud	NO
+Løken	a	60.0360	9.8971	Modum, Buskerud	NO
+Løken	a	60.2305	9.3976	Sigdal, Buskerud	NO
+Løken	a	60.3078	9.2980	Sigdal, Buskerud	NO
+Løken	a	60.4127	8.4085	Hol, Buskerud	NO
+Løken	a	60.5088	8.3239	Hol, Buskerud	NO
+Løken	a	60.5646	6.6034	Voss, Vestland fylke	NO
+Løken	a	60.6040	6.9356	Ulvik, Vestland fylke	NO
+Løken	a	60.6410	6.4993	Voss, Vestland fylke	NO
+Løken	a	60.7346	8.4054	Ål, Buskerud	NO
+Løken	a	60.7801	10.4130	Gjøvik, Innlandet fylke	NO
+Løken	a	60.9835	9.7483	Etnedal, Innlandet fylke	NO
+Løken	a	61.3715	7.0089	Luster, Vestland fylke	NO
+Løken	a	61.9521	5.7328	Stad, Vestland fylke	NO
+Løken	a	62.0746	9.9662	Folldal, Innlandet fylke	NO
+Løken	a	62.1600	7.4298	Fjord, Møre og Romsdal	NO
+Løken	a	62.1718	6.1997	Ørsta, Møre og Romsdal	NO
+Løken	a	62.2587	6.8205	Stranda, Møre og Romsdal	NO
+Løken	a	62.3159	6.9371	Stranda, Møre og Romsdal	NO
+Løken	a	62.4229	6.7079	Sykkylven, Møre og Romsdal	NO
+Løken	a	62.4638	6.9940	Ålesund, Møre og Romsdal	NO
+Løken	a	62.4705	7.5249	Rauma, Møre og Romsdal	NO
+Løken	a	62.4754	6.8590	Ålesund, Møre og Romsdal	NO
+Løken	a	62.5171	7.7643	Rauma, Møre og Romsdal	NO
+Løken	a	62.6235	7.0125	Vestnes, Møre og Romsdal	NO
+Løken	a	62.6852	8.1128	Molde, Møre og Romsdal	NO
+Løken	a	62.8167	7.5285	Molde, Møre og Romsdal	NO
+Løken	a	62.8422	7.0374	Hustadvika, Møre og Romsdal	NO
+Løken	a	62.8445	6.8962	Aukra, Møre og Romsdal	NO
+Løken	a	62.9195	7.6383	Gjemnes, Møre og Romsdal	NO
+Løken	a	62.9315	6.9857	Hustadvika, Møre og Romsdal	NO
+Løken	a	68.4340	16.1439	Tjeldsund, Troms fylke	NO
+Løken	s	59.0690	7.7135	Valle, Agder fylke	NO
+Løken	s	59.2632	5.9581	Stavanger, Rogaland fylke	NO
+Løken	s	59.3562	9.7983	Larvik, Vestfold fylke	NO
+Løken	s	59.4781	8.3558	Kviteseid, Telemark fylke	NO
+Løken	s	59.6864	10.1147	Drammen, Buskerud	NO
+Løken	s	59.8147	10.0984	Lier, Buskerud	NO
+Løken	s	60.1108	5.8169	Bjørnafjorden, Vestland fylke	NO
+Løken	s	60.1262	9.9462	Modum, Buskerud	NO
+Løken	s	60.1304	10.0868	Ringerike, Buskerud	NO
+Løken	s	60.5270	9.3108	Nesbyen, Buskerud	NO
+Løken	s	60.5939	10.1471	Søndre Land, Innlandet fylke	NO
+Løken	s	60.8043	9.8030	Sør-Aurdal, Innlandet fylke	NO
+Løken	s	61.1509	7.8841	Lærdal, Vestland fylke	NO
+Løken	s	61.9167	6.1257	Stad, Vestland fylke	NO
+Løken	s	62.6921	11.4716	Røros, Trøndelag fylke	NO
+Løken	s	62.7914	7.3421	Molde, Møre og Romsdal	NO
+Løkenbekken	a	59.3927	10.6929	Moss, Østfold fylke	NO
+Løkenbekken	a	59.5623	11.1667	Indre Østfold, Østfold fylke	NO
+Løkenbekken	a	61.1818	9.0775	Øystre Slidre, Innlandet fylke	NO
+Løkene	a	59.9745	5.5339	Tysnes, Vestland fylke	NO
+Løkene	s	60.0326	6.8962	Ullensvang, Vestland fylke	NO
+Løkene	s	62.0703	7.1278	Stranda, Møre og Romsdal	NO
+Løkenelvi	a	61.1652	8.0388	Lærdal, Vestland fylke	NO
+Løkenstjørn	s	60.7078	8.5342	Ål, Buskerud	NO
+Løkentjenna	s	58.9360	9.0838	Drangedal, Telemark fylke	NO
+Løkentjern	s	59.6736	9.4725	Kongsberg, Buskerud	NO
+Løkenuttjørnan	s	60.1016	8.4838	Tinn, Telemark fylke	NO
+Løketjørna	s	61.0210	5.6739	Høyanger, Vestland fylke	NO
+Løketjørna	s	61.1867	4.9179	Solund, Vestland fylke	NO
+Løkevadtjern	s	60.8571	8.6847	Hemsedal, Buskerud	NO
+Løkfitbekken	a	59.2456	7.8242	Fyresdal, Telemark fylke	NO
+Løkholtbekken	a	59.1801	11.6505	Aremark, Østfold fylke	NO
+Løkin	a	59.7972	8.9129	Notodden, Telemark fylke	NO
+Løkin	a	59.9807	8.3772	Tinn, Telemark fylke	NO
+Løkin	s	59.3511	8.7276	Kviteseid, Telemark fylke	NO
+Løkja	a	61.8473	6.4821	Stryn, Vestland fylke	NO
+Løkjagrova	a	61.5678	6.4913	Sunnfjord, Vestland fylke	NO
+Løkjastultjørn	s	59.7022	9.3122	Notodden, Telemark fylke	NO
+Løkjebekken	a	58.5739	6.2289	Eigersund, Rogaland fylke	NO
+Løkjebekken	a	58.7921	6.7112	Sirdal, Agder fylke	NO
+Løkjebekken	a	59.6876	7.9564	Vinje, Telemark fylke	NO
+Løkjedne	s	59.4807	5.8315	Vindafjord, Rogaland fylke	NO
+Løkjefjelltjenn	s	58.8892	8.9148	Gjerstad, Agder fylke	NO
+Løkjeliåa	a	59.5588	9.0366	Notodden, Telemark fylke	NO
+Løkjen	s	59.4281	6.1310	Suldal, Rogaland fylke	NO
+Løkjen	s	59.4448	5.4425	Tysvær, Rogaland fylke	NO
+Løkjen	s	59.5453	6.2342	Suldal, Rogaland fylke	NO
+Løkjen	s	59.9394	5.3615	Fitjar, Vestland fylke	NO
+Løkjen	s	61.9939	5.4865	Vanylven, Møre og Romsdal	NO
+Løkjen fagre	s	58.9959	7.1861	Valle, Agder fylke	NO
+Løkjene	a	59.9381	6.0384	Kvinnherad, Vestland fylke	NO
+Løkjene	a	60.0341	5.7365	Kvinnherad, Vestland fylke	NO
+Løkjene	a	60.0738	6.1186	Kvinnherad, Vestland fylke	NO
+Løkjene	s	58.9506	8.2914	Fyresdal, Telemark fylke	NO
+Løkjeputten	s	59.7129	9.2194	Notodden, Telemark fylke	NO
+Løkjeskardbekken	a	59.3551	6.4714	Hjelmeland, Rogaland fylke	NO
+Løkjestulbekken	a	59.6439	8.6983	Hjartdal, Telemark fylke	NO
+Løkjevatn	s	58.7969	6.7066	Sirdal, Agder fylke	NO
+Løkjin	a	59.6271	9.1623	Notodden, Telemark fylke	NO
+Løkjin	s	59.7754	9.2599	Notodden, Telemark fylke	NO
+Løkjine	s	59.5526	7.9267	Vinje, Telemark fylke	NO
+Løkjintjønna	s	59.5272	9.0112	Midt-Telemark, Telemark fylke	NO
+Løkjo	a	63.2557	8.6045	Aure, Møre og Romsdal	NO
+Løkkbekken	a	62.7610	9.5513	Oppdal, Trøndelag fylke	NO
+Løkkdalsbekken	a	63.3070	10.4207	Trondheim, Trøndelag fylke	NO
+Løkkebekken	a	59.7466	9.5236	Flesberg, Buskerud	NO
+Løkkebekken	a	62.4407	10.3851	Tynset, Innlandet fylke	NO
+Løkkebekken	a	69.0557	15.8940	Andøy, Nordland fylke	NO
+Løkketjern	s	60.0213	10.3241	Hole, Buskerud	NO
+Løkketjønna	s	69.0564	15.8934	Andøy, Nordland fylke	NO
+Løkkjbekken	a	62.5787	9.5272	Oppdal, Trøndelag fylke	NO
+Løkkjbekken	a	62.6627	9.8590	Oppdal, Trøndelag fylke	NO
+Løkkjbekken	a	62.9079	10.4322	Midtre Gauldal, Trøndelag fylke	NO
+Løkkjbekken	a	62.9137	10.1127	Midtre Gauldal, Trøndelag fylke	NO
+Løkkjbekken	a	62.9210	9.8027	Rennebu, Trøndelag fylke	NO
+Løkkjebekken	a	62.5267	11.4519	Røros, Trøndelag fylke	NO
+Løkkjebekken	a	62.6463	10.2304	Tynset, Innlandet fylke	NO
+Løklibekken	a	60.0545	8.6710	Tinn, Telemark fylke	NO
+Løkmyrbekken	a	60.1010	10.5707	Ringerike, Buskerud	NO
+Løkmyrdam	s	59.3304	9.9354	Larvik, Vestfold fylke	NO
+Løknuttjødna	s	58.3521	6.8973	Flekkefjord, Agder fylke	NO
+Løkputtane	s	60.1040	10.5735	Ringerike, Buskerud	NO
+Løkrabekken	a	62.3576	8.0672	Rauma, Møre og Romsdal	NO
+Løkreistjenn	s	58.6215	8.9741	Tvedestrand, Agder fylke	NO
+Løkristjønn	s	58.1755	7.6438	Lindesnes, Agder fylke	NO
+Løkråa	a	64.8681	12.3935	Høylandet, Trøndelag fylke	NO
+Løksjøen	s	60.6285	12.1728	Åsnes, Innlandet fylke	NO
+Løksjøåa	a	60.6024	12.1475	Åsnes, Innlandet fylke	NO
+Løkslitjørni	s	59.4389	8.4400	Kviteseid, Telemark fylke	NO
+Løkstjern	s	59.0062	9.0420	Drangedal, Telemark fylke	NO
+Løkstjørn	s	59.1024	7.7240	Valle, Agder fylke	NO
+Løksvatn	s	58.9442	11.6615	Halden, Østfold fylke	NO
+Løksvatn,l	s	58.9471	11.6531	Halden, Østfold fylke	NO
+Løksåsneset	a	59.1443	7.5614	Valle, Agder fylke	NO
+Løktingdammen	s	60.8896	11.5859	Elverum, Innlandet fylke	NO
+Løktjenna	s	58.9163	9.2404	Kragerø, Telemark fylke	NO
+Løktjønn	s	58.9868	8.7101	Nissedal, Telemark fylke	NO
+Løktjønn	s	60.0119	8.4789	Tinn, Telemark fylke	NO
+Løktjørna	s	63.1112	9.7858	Orkland, Trøndelag fylke	NO
+Løkvatnet	s	66.0615	13.0194	Leirfjord, Nordland fylke	NO
+Løkvatnet	s	70.3410	25.4801	Porsanger, Finnmark fylke	NO
+Løkvikdalselva	a	70.8496	29.1048	Berlevåg kommune, Finnmark fylke	NO
+Løkåa	a	63.2596	8.5877	Aure, Møre og Romsdal	NO
+Łokacz	s	52.9000	16.0167	Storpolens vojvodskap	PL
+Łoknica	a	52.9069	23.2789	Podlasie	PL
+Lill-Loka	o	58.9557	16.6627	Blacksta, Flens kommun	SE
+Loka	o	58.9566	16.6627	Blacksta, Flens kommun	SE
+Loka	o	59.6055	14.4821	Grythyttan, Hällefors kommun	SE
+Loka	o	61.2740	14.0076	Älvdalen, Älvdalens kommun	SE
+Loka	o	61.8433	16.5405	Delsbo, Hudiksvalls kommun	SE
+Loka brunn	o	59.6065	14.4819	Grythyttan, Hällefors kommun	SE
+Loka station	o	59.6366	14.4714	Grythyttan, Hällefors kommun	SE
+Loka station	o	59.6379	14.5016	Grythyttan, Hällefors kommun	SE
+Lokabrunn	o	59.6000	14.4667	Hällefors kommun	SE
+Lokarna	o	62.5229	17.2152	Sättna, Sundsvalls kommun	SE
+Lokarna	o	62.9737	16.6700	Fors, Ragunda kommun	SE
+Lokarna	o	63.1894	13.9797	Hallen, Åre kommun	SE
+Lokatorp	o	59.6022	14.4789	Grythyttan, Hällefors kommun	SE
+Lokbodarna	o	61.1856	14.1571	Älvdalen, Älvdalens kommun	SE
+Lokbodarna	o	62.9610	14.7810	Lockne, Östersunds kommun	SE
+Loke	o	62.9853	14.7947	Lockne, Östersunds kommun	SE
+Loken	o	61.8088	15.9025	Färila, Ljusdals kommun	SE
+Lokens	o	61.8357	16.5804	Delsbo, Hudiksvalls kommun	SE
+Lokilen	o	61.5170	15.3372	Voxna, Ovanåkers kommun	SE
+Lokrume	o	57.6867	18.5466	Gotland	SE
+Lokrume annex	o	57.6859	18.5398	Lokrume, Gotland kommun	SE
+Lokrume utgård	o	57.7191	18.5547	Lokrume, Gotland kommun	SE
+Lokstallsområdet	o	67.8742	20.1965	Kiruna kommun	SE
+Loksvedjan	o	62.5855	17.8076	Häggdånger, Härnösands kommun	SE
+Loktačohkka	o	68.4125	18.3519	Kiruna kommun	SE
+Loktačohkka	o	68.4242	18.3238	Kiruna kommun	SE
+Lokullen	o	56.7413	16.2133	Förlösa, Kalmar kommun	SE
+Lokvallen	o	62.3619	12.7580	Tännäs, Härjedalens kommun	SE
+Lokvik	o	59.6155	14.4823	Grythyttan, Hällefors kommun	SE
+Lokåsbodarna	o	62.5458	16.5106	Torp, Ånge kommun	SE
+Lokåsbodarna	o	62.5468	16.5470	Stöde, Sundsvalls kommun	SE
+Lokåsen	o	62.4119	15.7362	Borgsjö, Ånge kommun	SE
+Lokåsen	o	62.4399	16.2944	Torp, Ånge kommun	SE
+Löka	o	59.4176	18.8802	Möja, Värmdö kommun	SE
+Löka	o	61.3598	16.0490	Alfta, Ovanåkers kommun	SE
+Lökagården	o	56.0584	13.0638	Stenestad, Svalövs kommun	SE
+Lökared	o	57.6677	13.0178	Toarp, Borås kommun	SE
+Lökareds soldattorp	o	57.6708	13.0133	Toarp, Borås kommun	SE
+Lökaryd	o	56.1389	15.8435	Torhamn, Karlskrona kommun	SE
+Lökaryd	o	56.3174	16.0073	Söderåkra, Torsås kommun	SE
+Lökaryd	o	57.0104	14.2880	Rydaholm, Värnamo kommun	SE
+Lökaryd	o	57.2242	15.1185	Södra Solberga, Vetlanda kommun	SE
+Lökasten	o	57.4461	12.5297	Surteby-Kattunga, Marks kommun	SE
+Lökbäcken	o	57.9659	15.3311	Malexander, Boxholms kommun	SE
+Lökdalen	o	59.7619	18.8887	Rådmansö, Norrtälje kommun	SE
+Löke	o	62.5503	15.8618	Borgsjö, Ånge kommun	SE
+Lökebacken	o	58.2322	11.5254	Morlanda, Orust kommun	SE
+Lökeberg	o	57.8978	11.7765	Hålta, Kungälvs kommun	SE
+Lökeberg	o	58.4259	11.6271	Foss, Munkedals kommun	SE
+Lökebergs mosse	o	57.8998	11.7677	Hålta, Kungälvs kommun	SE
+Lökebergs mosse	o	57.9032	11.7307	Lycke, Kungälvs kommun	SE
+Lökebo	o	58.2554	15.5998	Vårdnäs, Linköpings kommun	SE
+Lökeboboda	o	58.2597	15.5972	Vårdnäs, Linköpings kommun	SE
+Löken	o	58.3984	11.3578	Askum, Sotenäs kommun	SE
+Löken	o	58.7705	11.3077	Tanum, Tanums kommun	SE
+Löken	o	58.8049	11.7445	Krokstad, Munkedals kommun	SE
+Löken	o	59.8178	13.2974	Sunne kommun	SE
+Lökene	o	59.3703	13.1105	Grums kommun	SE
+Lökene	o	59.5321	13.3756	Stora Kil, Kils kommun	SE
+Lökenemon	o	59.5321	13.3574	Stora Kil, Kils kommun	SE
+Lökenäs	o	56.7221	16.4893	Mörbylånga kommun	SE
+Lökenäs	o	56.7221	16.5158	Glömminge, Mörbylånga kommun	SE
+Lökeryd	o	57.4802	14.3698	Svenarum, Vaggeryds kommun	SE
+Löketorp	o	59.0760	16.3068	Floda, Katrineholms kommun	SE
+Lökholmen	o	57.6963	11.6449	Öckerö kommun	SE
+Lökholmen	o	58.8188	11.2453	Lur, Tanums kommun	SE
+Lökholmen	o	58.9168	17.5791	Trosa-Vagnhärad, Trosa kommun	SE
+Lökholmen	o	58.9993	11.1413	Hogdal, Strömstads kommun	SE
+Lökhult	o	58.9016	11.6992	Töftedal, Dals-Ed kommun	SE
+Löknäs	o	59.3713	18.6416	Djurö, Värmdö kommun	SE
+Löknäs	o	59.3912	18.5136	Värmdö kommun	SE
+Löknäsudd	o	59.3724	18.6799	Djurö, Värmdö kommun	SE
+Lökom	o	63.1543	17.6009	Överlännäs, Sollefteå kommun	SE
+Lökshus	o	56.0362	13.0688	Kågeröd, Svalövs kommun	SE
+Lökshögs gård	o	55.4710	13.5727	Örsjö, Skurups kommun	SE
+Lökstad	o	58.9944	14.1040	Södra Råda, Gullspångs kommun	SE
+Lökstadtorp	o	59.0055	14.1045	Södra Råda, Gullspångs kommun	SE
+Löksundet	o	57.7892	16.7106	Loftahammar, Västerviks kommun	SE
+Löksätter	o	59.1368	15.4608	Asker, Örebro kommun	SE
+Lökvik	o	58.3268	16.9102	Sankt Anna, Söderköpings kommun	SE
+Lökvik	o	58.8360	17.9285	Ösmo, Nynäshamns kommun	SE
+Lökviken	o	57.7284	16.5354	Gladhammar, Västerviks kommun	SE
+Lökäng	o	60.4722	18.4043	Gräsö, Östhammars kommun	SE
+Lökängen	o	59.1654	17.3274	Turinge, Nykvarns kommun	SE
+Lökås	o	58.3807	11.4798	Brastad, Lysekils kommun	SE
+Lökås	o	58.4117	11.6111	Foss, Munkedals kommun	SE
+Norra Lökaröd	o	55.7977	14.0834	Hörröd, Kristianstads kommun	SE
+Södra Lökaröd	o	55.7704	14.1032	Brösarp, Kristianstads kommun	SE
+Södra Lökaröd	o	55.7744	14.0767	Brösarp, Tomelilla kommun	SE
+Lokakylä	o	63.0956	25.2525	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Lokalahti	o	60.6851	21.4685	Vakka-Suomi, Egentliga Finland	FI
+Lokka	o	67.8150	27.7341	Pohjois-Lappi, Lappland	FI
+Lokkaa	o	61.0200	28.3868	Lappeenranta, Södra Karelen	FI
+Lokkila	o	60.4022	22.9148	Egentliga Finland	FI
+Lokkiperä	o	63.6932	24.7559	Nivala-Haapajärvi, Norra Österbotten	FI
+Lokkøy	o	68.6167	14.5833	Bø, Nordland fylke	NO
+Lokøy	o	60.3167	4.9667	Øygarden, Vestland fylke	NO
+Lökholm	o	59.9167	21.8833	Åboland-Turunmaa, Egentliga Finland	FI
+Lökkö	o	63.1931	25.5997	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Lökänen	o	61.0100	27.5320	Lappeenranta, Södra Karelen	FI
+Lökö	o	60.8611	21.1938	Vakka-Suomi, Egentliga Finland	FI		Lyökki
+Lököperä	o	64.6269	25.1122	Raahe, Norra Österbotten	FI
+Løkeberg	o	59.2746	10.3300	Vestfold fylke	NO
+Løken	o	59.0199	9.8609	Larvik, Vestfold fylke	NO
+Løken	o	61.1333	8.9333	Vestre Slidre, Innlandet fylke	NO
+Løkenhagen	o	59.9165	10.9496	Lørenskog, Akershus fylke	NO
+Løkenmoen	o	60.0777	10.2684	Hole, Buskerud	NO
+Løkja	o	61.9167	5.8500	Stad, Vestland fylke	NO
+Løkje	o	59.2333	10.2000	Sandefjord, Vestfold fylke	NO
+Løkka	o	59.0274	9.9580	Larvik, Vestfold fylke	NO
+Løkka	o	59.1475	10.4328	Færder, Vestfold fylke	NO
+Løkka	o	59.1522	10.4337	Færder, Vestfold fylke	NO
+Løkka	o	59.1609	10.3434	Færder, Vestfold fylke	NO
+Løkka	o	59.5761	10.2619	Holmestrand, Vestfold fylke	NO
+Løkka	o	59.8591	11.0931	Rælingen, Akershus fylke	NO
+Løkka	o	59.9684	10.7235	Oslo	NO
+Løkkeby	o	54.9530	10.7997	Langeland Kommune, Syddanmark	DK
+Løkkemyr	o	63.0667	7.9833	Tingvoll, Møre og Romsdal	NO
+Løkken	o	63.0333	10.4333	Midtre Gauldal, Trøndelag fylke	NO
+Løkken	o	63.0833	9.6000	Orkland, Trøndelag fylke	NO
+Løkker	o	60.4000	11.4833	Nord-Odal, Innlandet fylke	NO
+Løkkeåsen	o	59.7910	10.6068	Nesodden, Akershus fylke	NO
+Løklia	o	62.9167	10.1333	Midtre Gauldal, Trøndelag fylke	NO
+Løksebotn	o	68.9340	17.7115	Salangen, Troms fylke	NO
+Løksfjord	o	70.0305	18.7183	Tromsø, Troms fylke	NO
+Løkvollen	o	69.5418	20.5461	Kåfjord, Troms fylke	NO
+Løkås	o	66.0733	12.8853	Leirfjord, Nordland fylke	NO
+Loken	v	60.6172	13.0248	Dalby, Torsby kommun	SE
+Lokflobotten	v	63.7278	15.7207	Ström, Strömsunds kommun	SE
+Lokhammarviken	v	62.8411	14.4945	Berg, Bergs kommun	SE
+Lokstadviken	v	62.6810	15.0869	Bodsjö, Bräcke kommun	SE
+Lokviken	v	62.7856	14.6405	Hackås, Bergs kommun	SE
+Lokviken	v	62.9943	14.8241	Lockne, Östersunds kommun	SE
+Lökardalsviken	v	57.5601	12.6462	Kinna, Marks kommun	SE
+Lökarna	v	58.9727	11.9856	Håbol, Dals-Ed kommun	SE
+Lökasundet	v	59.4172	18.9011	Möja, Värmdö kommun	SE
+Lökebergs kile	v	57.9068	11.7690	Solberga, Kungälvs kommun	SE
+Löken	v	59.6171	12.8147	Brunskog, Arvika kommun	SE
+Lökevik	v	58.3025	11.3653	Lyse, Lysekils kommun	SE
+Lökeviken	v	58.8751	12.4214	Tisselskog, Bengtsfors kommun	SE
+Lökeviken	v	62.5520	15.8696	Borgsjö, Ånge kommun	SE
+Lökharfjärden	v	59.5372	19.3852	Blidö, Norrtälje kommun	SE
+Lökholmsbukten	v	58.9956	11.1453	Hogdal, Strömstads kommun	SE
+Lökholmsdjupet	v	57.6642	16.7047	Västrum, Västerviks kommun	SE
+Lökholmsfladen	v	59.1227	18.5368	Ornö, Haninge kommun	SE
+Lökholmshålet	v	59.2898	18.9207	Djurö, Värmdö kommun	SE
+Lökhålet	v	59.3456	18.9212	Djurö, Värmdö kommun	SE
+Lökkobbsflacket	v	59.1279	18.8023	Nämdö, Värmdö kommun	SE
+Löknäsviken	v	59.3917	18.5175	Värmdö kommun	SE
+Löknäsviken	v	60.1330	15.4240	Norrbärke, Smedjebackens kommun	SE
+Löknäsändan	v	59.3671	18.6732	Djurö, Värmdö kommun	SE
+Löksundet	v	57.7870	16.7119	Loftahammar, Västerviks kommun	SE
+Lökviken	v	59.2163	18.7784	Nämdö, Värmdö kommun	SE
+Lököfjärd	v	57.3513	16.5691	Misterhult, Oskarshamns kommun	SE
+Lököfjärden	v	58.3204	16.9500	Sankt Anna, Söderköpings kommun	SE
+Lököglo	v	57.3493	16.5719	Misterhult, Oskarshamns kommun	SE
+Nedre Loksillret	v	62.6533	16.3167	Torp, Ånge kommun	SE
+Övre Loksillret	v	62.6545	16.3143	Torp, Ånge kommun	SE

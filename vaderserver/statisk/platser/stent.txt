@@ -1,0 +1,429 @@
+Inre Stenträsket	s	65.4174	20.3172	Piteå kommun	SE
+Lill-Stentjärnbäcken	a	64.2277	16.7447	Åsele kommun	SE
+Lill-Stentjärnen	s	63.3079	16.9634	Resele, Sollefteå kommun	SE
+Lill-Stentjärnen	s	64.2196	16.7578	Åsele kommun	SE
+Lill-Stentjärnen	s	64.3679	17.9519	Åsele kommun	SE
+Lill-Stentjärnen	s	64.7759	20.1940	Skellefteå kommun	SE
+Lill-Stentjärnen	s	65.0697	19.6686	Norsjö kommun	SE
+Lill-Stenträsket	s	65.1218	17.2798	Stensele, Storumans kommun	SE
+Lill-Stenträsket	s	65.5752	16.4134	Stensele, Storumans kommun	SE
+Lill-Stenträsket	s	65.7021	16.7921	Sorsele kommun	SE
+Lill-Stenträsket	s	66.0421	22.4102	Råneå, Luleå kommun	SE
+Lill-Stenträsket	s	66.1365	22.0281	Råneå, Luleå kommun	SE
+Lilla Stentjärnen	s	57.8153	12.0763	Angered, Göteborgs kommun	SE
+Lilla Stentjärnen	s	59.9380	15.2995	Malingsbo, Smedjebackens kommun	SE
+Lilla Stentjärnen	s	61.8309	14.7685	Ängersjö, Härjedalens kommun	SE
+Lilla Stentjärnet	s	58.7799	12.2675	Dalskog, Melleruds kommun	SE
+Lilla Stentjärnet	s	58.9048	12.2722	Steneby, Bengtsfors kommun	SE
+Lilla Stenträsket	s	66.3392	23.0950	Överkalix kommun	SE
+Nedre Stentjärnen	s	65.6150	20.1766	Arvidsjaur, Arvidsjaurs kommun	SE
+Nedre Stentjärnen	s	65.6156	20.2226	Älvsby, Älvsbyns kommun	SE
+Nedre Stenträsket	s	65.9949	16.2370	Sorsele kommun	SE
+Norra Stentjärnen	s	61.7520	12.2664	Idre, Älvdalens kommun	SE
+Norra Stenträsket	s	65.5917	17.7920	Sorsele kommun	SE
+Stentjärn	s	60.2667	16.1833	Dalarna	SE
+Stentjärn	s	60.8000	16.2833	Dalarna	SE
+Stentjärn	s	65.5167	15.0167	Västerbotten	SE
+Stentjärnarna	s	57.7188	12.2027	Landvetter, Härryda kommun	SE
+Stentjärnarna	s	60.0439	14.6041	Säfsnäs, Ludvika kommun	SE
+Stentjärnarna	s	60.0762	12.8194	Gräsmark, Sunne kommun	SE
+Stentjärnarna	s	60.1657	14.5464	Säfsnäs, Ludvika kommun	SE
+Stentjärnarna	s	60.6809	14.5669	Siljansnäs, Leksands kommun	SE
+Stentjärnarna	s	61.3056	15.7499	Ovanåker, Ovanåkers kommun	SE
+Stentjärnarna	s	61.4302	14.3727	Orsa kommun	SE
+Stentjärnarna	s	61.5306	16.6714	Enånger, Hudiksvalls kommun	SE
+Stentjärnarna	s	61.9168	14.6052	Älvros, Härjedalens kommun	SE
+Stentjärnarna	s	62.0833	15.0000	Jämtland	SE
+Stentjärnarna	s	62.7698	12.6345	Storsjö, Bergs kommun	SE
+Stentjärnarna	s	62.8123	17.1259	Ljustorp, Timrå kommun	SE
+Stentjärnarna	s	64.9546	15.6537	Vilhelmina kommun	SE
+Stentjärnarna	s	65.0905	19.2377	Norsjö kommun	SE
+Stentjärnarna	s	65.6516	16.2638	Sorsele kommun	SE
+Stentjärnbäcken	a	61.4400	13.2248	Älvdalen, Älvdalens kommun	SE
+Stentjärnbäcken	a	62.2557	14.6112	Älvros, Härjedalens kommun	SE
+Stentjärnbäcken	a	62.6817	15.1725	Bodsjö, Bräcke kommun	SE
+Stentjärnbäcken	a	63.3163	16.9568	Resele, Sollefteå kommun	SE
+Stentjärnbäcken	a	63.6521	18.7939	Trehörningsjö, Örnsköldsviks kommun	SE
+Stentjärnbäcken	a	63.9110	16.4165	Bodum, Strömsunds kommun	SE
+Stentjärnbäcken	a	64.1768	15.5322	Alanäs, Strömsunds kommun	SE
+Stentjärnbäcken	a	64.2922	20.0237	Degerfors, Vindelns kommun	SE
+Stentjärnbäcken	a	64.7763	20.2054	Skellefteå kommun	SE
+Stentjärnbäcken	a	65.0681	19.6892	Norsjö kommun	SE
+Stentjärnbäcken	a	65.6091	20.2424	Älvsby, Älvsbyns kommun	SE
+Stentjärnbäcken	a	65.6109	20.2908	Älvsby, Piteå kommun	SE
+Stentjärnen	s	57.5398	12.3171	Fjärås, Kungsbacka kommun	SE
+Stentjärnen	s	57.7277	12.2355	Landvetter, Härryda kommun	SE
+Stentjärnen	s	58.8463	14.3072	Hova, Gullspångs kommun	SE
+Stentjärnen	s	59.3505	14.7651	Karlskoga kommun	SE
+Stentjärnen	s	59.4037	12.3317	Sillerud, Årjängs kommun	SE
+Stentjärnen	s	59.4686	11.7648	Töcksmark, Årjängs kommun	SE
+Stentjärnen	s	59.4756	12.2659	Silbodal, Årjängs kommun	SE
+Stentjärnen	s	59.7206	13.8096	Nyed, Karlstads kommun	SE
+Stentjärnen	s	59.7490	14.0538	Färnebo, Filipstads kommun	SE
+Stentjärnen	s	59.7808	16.0203	Ramnäs, Surahammars kommun	SE
+Stentjärnen	s	59.8515	15.2488	Ramsberg, Lindesbergs kommun	SE
+Stentjärnen	s	59.8845	14.1595	Nordmark, Filipstads kommun	SE
+Stentjärnen	s	59.9630	14.0099	Nordmark, Filipstads kommun	SE
+Stentjärnen	s	59.9988	14.0184	Nordmark, Filipstads kommun	SE
+Stentjärnen	s	60.0598	14.7583	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stentjärnen	s	60.0649	14.4419	Säfsnäs, Ludvika kommun	SE
+Stentjärnen	s	60.0768	12.6871	Gräsmark, Sunne kommun	SE
+Stentjärnen	s	60.1575	14.7046	Grangärde, Ludvika kommun	SE
+Stentjärnen	s	60.1747	14.7155	Grangärde, Ludvika kommun	SE
+Stentjärnen	s	60.2441	14.3868	Säfsnäs, Ludvika kommun	SE
+Stentjärnen	s	60.2446	15.4311	Norrbärke, Smedjebackens kommun	SE
+Stentjärnen	s	60.2611	16.1786	Garpenberg, Hedemora kommun	SE
+Stentjärnen	s	60.3369	14.2798	Nås, Vansbro kommun	SE
+Stentjärnen	s	60.3939	13.0161	Vitsand, Torsby kommun	SE
+Stentjärnen	s	60.4296	16.3208	Husby, Hedemora kommun	SE
+Stentjärnen	s	60.4525	14.0180	Äppelbo, Vansbro kommun	SE
+Stentjärnen	s	60.5329	15.8433	Vika, Falu kommun	SE
+Stentjärnen	s	60.5360	13.9193	Äppelbo, Vansbro kommun	SE
+Stentjärnen	s	60.5482	12.8141	Södra Finnskoga, Torsby kommun	SE
+Stentjärnen	s	60.5911	13.1359	Dalby, Torsby kommun	SE
+Stentjärnen	s	60.7144	16.1014	Sundborn, Falu kommun	SE
+Stentjärnen	s	60.7148	16.1291	Sundborn, Falu kommun	SE
+Stentjärnen	s	60.8076	16.2872	Svärdsjö, Falu kommun	SE
+Stentjärnen	s	60.9318	12.7748	Norra Finnskoga, Torsby kommun	SE
+Stentjärnen	s	60.9344	15.9462	Svärdsjö, Falu kommun	SE
+Stentjärnen	s	61.1544	16.2665	Bollnäs kommun	SE
+Stentjärnen	s	61.3384	14.4685	Orsa kommun	SE
+Stentjärnen	s	61.3742	15.1996	Ore, Rättviks kommun	SE
+Stentjärnen	s	61.3942	14.3557	Mora kommun	SE
+Stentjärnen	s	61.4473	13.2159	Älvdalen, Älvdalens kommun	SE
+Stentjärnen	s	61.5009	14.3859	Orsa kommun	SE
+Stentjärnen	s	61.5171	15.0960	Hamra, Ljusdals kommun	SE
+Stentjärnen	s	61.6009	14.0370	Mora kommun	SE
+Stentjärnen	s	61.6902	15.9194	Järvsö, Ljusdals kommun	SE
+Stentjärnen	s	61.7003	13.4941	Lillhärdal, Härjedalens kommun	SE
+Stentjärnen	s	61.7235	13.0501	Särna, Älvdalens kommun	SE
+Stentjärnen	s	61.7495	14.6851	Hamra, Ljusdals kommun	SE
+Stentjärnen	s	61.7513	13.4068	Särna, Älvdalens kommun	SE
+Stentjärnen	s	61.8059	12.2668	Idre, Älvdalens kommun	SE
+Stentjärnen	s	61.8267	12.5167	Idre, Älvdalens kommun	SE
+Stentjärnen	s	61.8869	12.4197	Idre, Älvdalens kommun	SE
+Stentjärnen	s	61.8962	13.6124	Lillhärdal, Härjedalens kommun	SE
+Stentjärnen	s	61.9126	15.3377	Färila, Ljusdals kommun	SE
+Stentjärnen	s	61.9204	14.9946	Ängersjö, Härjedalens kommun	SE
+Stentjärnen	s	61.9611	16.1413	Ljusdal, Ljusdals kommun	SE
+Stentjärnen	s	62.0085	14.9614	Ängersjö, Härjedalens kommun	SE
+Stentjärnen	s	62.0530	15.9304	Ljusdal, Ljusdals kommun	SE
+Stentjärnen	s	62.0845	14.3510	Sveg, Härjedalens kommun	SE
+Stentjärnen	s	62.1768	14.0846	Sveg, Härjedalens kommun	SE
+Stentjärnen	s	62.2468	15.8201	Ramsjö, Ljusdals kommun	SE
+Stentjärnen	s	62.2485	14.6037	Älvros, Härjedalens kommun	SE
+Stentjärnen	s	62.3145	16.3145	Torp, Ånge kommun	SE
+Stentjärnen	s	62.3718	13.7047	Hede, Härjedalens kommun	SE
+Stentjärnen	s	62.3785	14.3624	Rätan, Bergs kommun	SE
+Stentjärnen	s	62.4900	15.2201	Haverö, Ånge kommun	SE
+Stentjärnen	s	62.5867	15.3124	Borgsjö, Ånge kommun	SE
+Stentjärnen	s	62.6416	15.9147	Borgsjö, Ånge kommun	SE
+Stentjärnen	s	62.6420	16.0906	Torp, Ånge kommun	SE
+Stentjärnen	s	62.6807	15.1617	Bodsjö, Bräcke kommun	SE
+Stentjärnen	s	62.6877	12.1391	Tännäs, Härjedalens kommun	SE
+Stentjärnen	s	62.7523	15.2068	Bodsjö, Bräcke kommun	SE
+Stentjärnen	s	62.7985	13.7689	Åsarne, Bergs kommun	SE
+Stentjärnen	s	62.9316	13.2779	Storsjö, Bergs kommun	SE
+Stentjärnen	s	63.1037	13.0068	Undersåker, Åre kommun	SE
+Stentjärnen	s	63.1282	13.4220	Undersåker, Åre kommun	SE
+Stentjärnen	s	63.1970	15.2828	Stugun, Ragunda kommun	SE
+Stentjärnen	s	63.2626	15.1923	Lit, Östersunds kommun	SE
+Stentjärnen	s	63.2661	17.3137	Ed, Sollefteå kommun	SE
+Stentjärnen	s	63.2794	17.7943	Sidensjö, Örnsköldsviks kommun	SE
+Stentjärnen	s	63.2921	12.8441	Undersåker, Åre kommun	SE
+Stentjärnen	s	63.2992	15.0495	Lit, Östersunds kommun	SE
+Stentjärnen	s	63.3470	12.3598	Åre kommun	SE
+Stentjärnen	s	63.5004	19.0597	Gideå, Örnsköldsviks kommun	SE
+Stentjärnen	s	63.6484	18.7755	Trehörningsjö, Örnsköldsviks kommun	SE
+Stentjärnen	s	63.7786	16.6300	Junsele, Sollefteå kommun	SE
+Stentjärnen	s	63.8229	15.9239	Fjällsjö, Strömsunds kommun	SE
+Stentjärnen	s	63.9072	16.4439	Fjällsjö, Strömsunds kommun	SE
+Stentjärnen	s	63.9303	14.5961	Laxsjö, Krokoms kommun	SE
+Stentjärnen	s	63.9368	20.7524	Bygdeå, Robertsfors kommun	SE
+Stentjärnen	s	63.9839	16.5211	Bodum, Strömsunds kommun	SE
+Stentjärnen	s	64.0574	14.4259	Hotagen, Krokoms kommun	SE
+Stentjärnen	s	64.1276	14.2168	Hotagen, Krokoms kommun	SE
+Stentjärnen	s	64.1842	15.5030	Alanäs, Strömsunds kommun	SE
+Stentjärnen	s	64.2084	16.7569	Åsele kommun	SE
+Stentjärnen	s	64.2969	19.7262	Degerfors, Vindelns kommun	SE
+Stentjärnen	s	64.3112	15.4611	Alanäs, Strömsunds kommun	SE
+Stentjärnen	s	64.3490	19.9130	Degerfors, Vindelns kommun	SE
+Stentjärnen	s	64.4172	15.3907	Alanäs, Strömsunds kommun	SE
+Stentjärnen	s	64.4542	15.3727	Tåsjö, Strömsunds kommun	SE
+Stentjärnen	s	64.4844	14.3704	Frostviken, Strömsunds kommun	SE
+Stentjärnen	s	64.6093	19.3539	Degerfors, Vindelns kommun	SE
+Stentjärnen	s	64.6311	19.8146	Burträsk, Skellefteå kommun	SE
+Stentjärnen	s	64.6341	19.7689	Burträsk, Skellefteå kommun	SE
+Stentjärnen	s	64.6535	18.8847	Lycksele kommun	SE
+Stentjärnen	s	64.7292	18.4651	Lycksele kommun	SE
+Stentjärnen	s	64.8899	16.9386	Vilhelmina kommun	SE
+Stentjärnen	s	64.9716	17.2261	Stensele, Storumans kommun	SE
+Stentjärnen	s	64.9742	18.3404	Lycksele kommun	SE
+Stentjärnen	s	64.9945	18.8520	Norsjö kommun	SE
+Stentjärnen	s	65.0213	17.8425	Stensele, Storumans kommun	SE
+Stentjärnen	s	65.0247	19.6212	Norsjö kommun	SE
+Stentjärnen	s	65.0345	17.8171	Stensele, Storumans kommun	SE
+Stentjärnen	s	65.0578	17.4618	Stensele, Storumans kommun	SE
+Stentjärnen	s	65.0780	18.1048	Lycksele kommun	SE
+Stentjärnen	s	65.1341	20.0491	Jörn, Skellefteå kommun	SE
+Stentjärnen	s	65.1668	17.9017	Sorsele kommun	SE
+Stentjärnen	s	65.1851	17.0564	Stensele, Storumans kommun	SE
+Stentjärnen	s	65.1896	19.0468	Malå kommun	SE
+Stentjärnen	s	65.2377	18.6069	Malå kommun	SE
+Stentjärnen	s	65.2730	16.9810	Stensele, Storumans kommun	SE
+Stentjärnen	s	65.3297	17.4577	Sorsele kommun	SE
+Stentjärnen	s	65.4143	20.9246	Piteå kommun	SE
+Stentjärnen	s	65.4258	21.4166	Norrfjärden, Piteå kommun	SE
+Stentjärnen	s	65.4265	19.2838	Arvidsjaur, Arvidsjaurs kommun	SE
+Stentjärnen	s	65.4532	17.7492	Sorsele kommun	SE
+Stentjärnen	s	65.4795	20.9033	Piteå kommun	SE
+Stentjärnen	s	65.5023	19.1126	Arvidsjaur, Arvidsjaurs kommun	SE
+Stentjärnen	s	65.5053	20.0914	Piteå kommun	SE
+Stentjärnen	s	65.5313	20.8512	Piteå kommun	SE
+Stentjärnen	s	65.5436	20.7035	Piteå kommun	SE
+Stentjärnen	s	65.5576	17.4353	Sorsele kommun	SE
+Stentjärnen	s	65.5870	19.3290	Arvidsjaur, Arvidsjaurs kommun	SE
+Stentjärnen	s	65.5958	17.0265	Sorsele kommun	SE
+Stentjärnen	s	65.6117	17.6715	Sorsele kommun	SE
+Stentjärnen	s	65.6137	17.0127	Sorsele kommun	SE
+Stentjärnen	s	65.7622	19.6479	Arvidsjaur, Arvidsjaurs kommun	SE
+Stentjärnen	s	65.8182	16.6128	Sorsele kommun	SE
+Stentjärnen	s	65.8806	19.5922	Arvidsjaur, Arvidsjaurs kommun	SE
+Stentjärnen	s	65.9250	20.4741	Älvsby, Älvsbyns kommun	SE
+Stentjärnen	s	66.1533	20.1859	Jokkmokk, Jokkmokks kommun	SE
+Stentjärnen	s	66.4615	20.4827	Jokkmokk, Jokkmokks kommun	SE
+Stentjärnet	s	58.8400	12.3618	Tisselskog, Bengtsfors kommun	SE
+Stentjärnet	s	58.8991	12.2304	Steneby, Bengtsfors kommun	SE
+Stentjärnet	s	59.4211	12.4427	Sillerud, Årjängs kommun	SE
+Stentjärnet	s	59.9654	12.6197	Gunnarskog, Arvika kommun	SE
+Stentjärnet	s	59.9828	12.6663	Gunnarskog, Arvika kommun	SE
+Stentjärnet	s	60.6225	12.6821	Södra Finnskoga, Torsby kommun	SE
+Stentjärnet	s	60.6934	12.6967	Södra Finnskoga, Torsby kommun	SE
+Stentjärnet	s	60.7195	12.5740	Södra Finnskoga, Torsby kommun	SE
+Stentjärnet	s	60.7271	12.6269	Södra Finnskoga, Torsby kommun	SE
+Stentjärnet	s	60.9647	12.2871	Norra Finnskoga, Torsby kommun	SE
+Stentjärnsbäcken	a	57.7114	12.1982	Landvetter, Härryda kommun	SE
+Stentjärnsbäcken	a	59.6882	12.8771	Brunskog, Arvika kommun	SE
+Stentjärnsbäcken	a	60.0630	14.7488	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stentjärnsbäcken	a	60.1735	14.5650	Säfsnäs, Ludvika kommun	SE
+Stentjärnsbäcken	a	60.1832	14.7087	Grangärde, Ludvika kommun	SE
+Stentjärnsbäcken	a	60.2413	15.4318	Norrbärke, Smedjebackens kommun	SE
+Stentjärnsbäcken	a	60.3357	14.2958	Nås, Vansbro kommun	SE
+Stentjärnsbäcken	a	60.3940	12.9767	Vitsand, Torsby kommun	SE
+Stentjärnsbäcken	a	60.5282	15.8419	Vika, Falu kommun	SE
+Stentjärnsbäcken	a	61.1539	16.2612	Bollnäs kommun	SE
+Stentjärnsbäcken	a	61.5322	16.6933	Enånger, Hudiksvalls kommun	SE
+Stentjärnsbäcken	a	62.3782	14.3578	Rätan, Bergs kommun	SE
+Stentjärnsbäcken	a	62.7794	17.1200	Ljustorp, Timrå kommun	SE
+Stentjärnsdyveln	s	59.3940	12.3315	Sillerud, Årjängs kommun	SE
+Stentjärnsjön	s	62.3610	12.8592	Tännäs, Härjedalens kommun	SE
+Stentrappebäcken	a	56.6409	13.0893	Tönnersjö, Halmstads kommun	SE
+Stentrytjärnen	s	59.6555	14.6050	Grythyttan, Hällefors kommun	SE
+Stenträsk	s	64.8500	19.1667	Västerbotten	SE
+Stenträskbäcken	a	64.4182	19.2529	Degerfors, Vindelns kommun	SE
+Stenträskbäcken	a	64.7118	18.5834	Lycksele kommun	SE
+Stenträskbäcken	a	64.8404	19.2060	Norsjö kommun	SE
+Stenträskbäcken	a	64.9609	18.1555	Lycksele kommun	SE
+Stenträskbäcken	a	65.3607	17.0411	Sorsele kommun	SE
+Stenträskbäcken	a	65.3833	19.2667	Norrbotten	SE
+Stenträskbäcken	a	65.5105	19.0618	Arvidsjaur, Arvidsjaurs kommun	SE
+Stenträskbäcken	a	65.5844	17.8023	Sorsele kommun	SE
+Stenträskbäcken	a	65.8068	20.2904	Älvsby, Älvsbyns kommun	SE
+Stenträskbäcken	a	65.9594	23.2140	Nederkalix, Kalix kommun	SE
+Stenträskbäcken	a	66.1433	22.0690	Råneå, Luleå kommun	SE
+Stenträskbäcken	a	66.2675	21.9094	Råneå, Bodens kommun	SE
+Stenträskbäcken	a	66.3433	23.0298	Överkalix kommun	SE
+Stenträsken	s	65.2710	18.1470	Sorsele kommun	SE
+Stenträsken	s	66.2347	20.2890	Jokkmokk, Jokkmokks kommun	SE
+Stenträsket	s	63.7167	19.2452	Nordmaling, Nordmalings kommun	SE
+Stenträsket	s	64.1319	20.5113	Bygdeå, Robertsfors kommun	SE
+Stenträsket	s	64.3690	18.9595	Lycksele kommun	SE
+Stenträsket	s	64.4107	19.2383	Degerfors, Vindelns kommun	SE
+Stenträsket	s	64.6426	19.7603	Burträsk, Skellefteå kommun	SE
+Stenträsket	s	64.6876	18.0574	Lycksele kommun	SE
+Stenträsket	s	64.7229	18.5490	Lycksele kommun	SE
+Stenträsket	s	64.8501	19.1585	Lycksele kommun	SE
+Stenträsket	s	64.8543	19.1966	Norsjö kommun	SE
+Stenträsket	s	64.9825	18.1205	Lycksele kommun	SE
+Stenträsket	s	65.1271	20.1736	Jörn, Skellefteå kommun	SE
+Stenträsket	s	65.1361	17.2248	Stensele, Storumans kommun	SE
+Stenträsket	s	65.2122	17.9333	Sorsele kommun	SE
+Stenträsket	s	65.2723	18.4287	Malå kommun	SE
+Stenträsket	s	65.3189	17.4856	Sorsele kommun	SE
+Stenträsket	s	65.3614	20.1814	Piteå kommun	SE
+Stenträsket	s	65.4034	16.0969	Stensele, Storumans kommun	SE
+Stenträsket	s	65.4323	19.7735	Piteå kommun	SE
+Stenträsket	s	65.4962	16.3379	Stensele, Storumans kommun	SE
+Stenträsket	s	65.5214	15.3298	Tärna, Storumans kommun	SE
+Stenträsket	s	65.5243	15.0167	Tärna, Storumans kommun	SE
+Stenträsket	s	65.5336	19.0353	Arvidsjaur, Arvidsjaurs kommun	SE
+Stenträsket	s	65.5974	17.0532	Sorsele kommun	SE
+Stenträsket	s	65.6358	19.0767	Arvidsjaur, Arvidsjaurs kommun	SE
+Stenträsket	s	65.7123	16.7514	Sorsele kommun	SE
+Stenträsket	s	65.7717	16.8463	Sorsele kommun	SE
+Stenträsket	s	65.8207	20.2538	Älvsby, Älvsbyns kommun	SE
+Stenträsket	s	65.8847	18.6137	Arvidsjaur, Arvidsjaurs kommun	SE
+Stenträsket	s	65.9363	23.1860	Nederkalix, Kalix kommun	SE
+Stenträsket	s	65.9505	23.1994	Nederkalix, Kalix kommun	SE
+Stenträsket	s	65.9829	23.4383	Nederkalix, Kalix kommun	SE
+Stenträsket	s	66.1286	20.4172	Jokkmokk, Jokkmokks kommun	SE
+Stenträsket	s	66.2634	21.9053	Råneå, Bodens kommun	SE
+Stenträsket	s	66.3186	19.8354	Jokkmokk, Jokkmokks kommun	SE
+Stenträsket	s	66.3343	19.8614	Jokkmokk, Jokkmokks kommun	SE
+Stenträsket	s	66.7095	20.5169	Jokkmokk, Jokkmokks kommun	SE
+Stenträsket	s	66.7517	20.6124	Gällivare kommun	SE
+Stenträskkalven	s	65.4779	16.3605	Stensele, Storumans kommun	SE
+Stenträsklobblet	s	65.5416	19.0547	Arvidsjaur, Arvidsjaurs kommun	SE
+Stenträsktjärnen	s	63.7112	19.2494	Nordmaling, Nordmalings kommun	SE
+Stenträsktjärnen	s	64.4159	19.2300	Degerfors, Vindelns kommun	SE
+Stor-Stentjärnen	s	63.3016	16.9743	Resele, Sollefteå kommun	SE
+Stor-Stentjärnen	s	64.3705	17.9516	Åsele kommun	SE
+Stor-Stentjärnen	s	64.7787	20.1733	Skellefteå kommun	SE
+Stor-Stentjärnen	s	65.0731	19.6695	Norsjö kommun	SE
+Stor-Stenträsket	s	66.0459	22.3982	Råneå, Luleå kommun	SE
+Stor-Stenträsket	s	66.1425	22.0225	Råneå, Luleå kommun	SE
+Stora Stentjärnen	s	57.8163	12.0731	Angered, Göteborgs kommun	SE
+Stora Stentjärnen	s	59.9401	15.3010	Malingsbo, Smedjebackens kommun	SE
+Stora Stentjärnen	s	61.8320	14.7794	Ängersjö, Härjedalens kommun	SE
+Stora Stentjärnet	s	58.7776	12.2603	Bäcke, Bengtsfors kommun	SE
+Stora Stentjärnet	s	58.9007	12.2738	Tisselskog, Bengtsfors kommun	SE
+Stora Stenträsket	s	66.1500	22.0000	Norrbotten	SE
+Stora Stenträsket	s	66.3273	23.0789	Överkalix kommun	SE
+Södra Stentjärnen	s	61.7453	12.2670	Idre, Älvdalens kommun	SE
+Södra Stenträsket	s	65.5869	17.7822	Sorsele kommun	SE
+Västra Stentjärnen	s	59.2222	11.8572	Torrskog, Bengtsfors kommun	SE
+Västra Stentjärnen	s	62.0784	15.0067	Ytterhogdal, Härjedalens kommun	SE
+Västra Stentjärnen	s	66.2362	19.7947	Jokkmokk, Jokkmokks kommun	SE
+Västra Stentjärnet	s	60.0336	12.4594	Bogen, Arvika kommun	SE
+Västra Stenträsket	s	65.3595	17.0071	Sorsele kommun	SE
+Yttre Stenträsket	s	65.4131	20.3303	Piteå kommun	SE
+Östra Stentjärnen	s	59.2124	11.9134	Torrskog, Bengtsfors kommun	SE
+Östra Stentjärnen	s	62.0736	15.0171	Ytterhogdal, Härjedalens kommun	SE
+Östra Stentjärnen	s	66.2408	19.7740	Jokkmokk, Jokkmokks kommun	SE
+Östra Stentjärnet	s	60.0349	12.4651	Bogen, Arvika kommun	SE
+Östra Stenträsket	s	65.3538	16.9891	Sorsele kommun	SE
+Övre Stentjärnen	s	65.6192	20.2095	Älvsby, Älvsbyns kommun	SE
+Övre Stenträsket	s	65.9909	16.2990	Sorsele kommun	SE
+Stente	a	54.3725	9.6279	Schleswig-Holstein	DE
+Stentjennbekken	a	63.1304	10.8762	Selbu, Trøndelag fylke	NO
+Stentjernet	s	60.6559	11.5587	Stange, Innlandet fylke	NO
+Stentjernsbekken	a	60.6614	11.5461	Stange, Innlandet fylke	NO
+Stentjønna	s	61.2323	12.5544	Trysil, Innlandet fylke	NO
+Stentjønna	s	61.4600	11.8775	Trysil, Innlandet fylke	NO
+Stentjønna	s	61.8055	10.3066	Stor-Elvdal, Innlandet fylke	NO
+Stentjønna	s	61.9191	10.9484	Rendalen, Innlandet fylke	NO
+Stentjønna	s	62.1154	10.8872	Tynset, Innlandet fylke	NO
+Stentjønna	s	62.6599	11.9700	Røros, Trøndelag fylke	NO
+Stentjønnin	s	62.9898	9.9706	Orkland, Trøndelag fylke	NO
+Stentjørn	s	59.0737	7.4625	Valle, Agder fylke	NO
+Stentjørna	s	61.3497	12.4680	Trysil, Innlandet fylke	NO
+Stentjørna	s	61.5727	12.3963	Trysil, Innlandet fylke	NO
+Stentjørna	s	63.1371	10.8702	Selbu, Trøndelag fylke	NO
+Stentjørna	s	63.1842	9.9635	Skaun, Trøndelag fylke	NO
+Stentjørna	s	63.4608	8.5990	Hitra, Trøndelag fylke	NO
+Stentjørnbekken	a	62.7267	11.8154	Røros, Trøndelag fylke	NO
+Stenträskdiket	a	62.8348	21.3011	Vaasa, Österbotten	FI
+Stenträsket	s	62.8171	21.2965	Österbotten	FI
+Stenträsket	s	62.8393	21.4812	Österbotten	FI
+Stenträsket	s	63.7450	22.9273	Jakobstadsregionen, Österbotten	FI
+Lilla Stentorp	o	58.8716	16.7282	Vrena, Nyköpings kommun	SE
+Lilla Stentorp	o	59.3461	15.9000	Arboga kommun	SE
+Stenta	o	58.9697	16.3487	Stora Malm, Katrineholms kommun	SE
+Stentjärn	o	61.8538	17.2207	Rogsta, Hudiksvalls kommun	SE
+Stentjärnvallen	o	62.3575	12.8623	Tännäs, Härjedalens kommun	SE
+Stentollby	o	57.6337	18.5328	Fole, Gotland kommun	SE
+Stentomta	o	58.2956	15.8670	Grebo, Åtvidabergs kommun	SE
+Stentomta	o	59.8651	18.1332	Almunge, Uppsala kommun	SE
+Stentomta	o	60.4489	16.7157	Årsunda, Sandvikens kommun	SE
+Stentomten	o	59.9052	16.5840	Sala kommun	SE
+Stentomten	o	60.0600	15.7947	Norberg, Norbergs kommun	SE
+Stentorp	o	57.3553	12.4634	Horred, Marks kommun	SE
+Stentorp	o	57.7378	14.7503	Norra Solberga, Nässjö kommun	SE
+Stentorp	o	57.9833	12.8000	Vårgårda kommun	SE
+Stentorp	o	58.5533	16.2985	Norrköping, Norrköpings kommun	SE
+Stentorp	o	58.5624	12.0944	Färgelanda kommun	SE
+Stentorp	o	58.6862	11.9923	Rännelanda, Färgelanda kommun	SE
+Stentorp	o	58.7138	12.0639	Järbo, Färgelanda kommun	SE
+Stentorp	o	58.7720	16.9255	Nikolai, Nyköpings kommun	SE
+Stentorp	o	58.9361	17.0696	Ludgo, Nyköpings kommun	SE
+Stentorp	o	59.0014	16.8434	Årdala, Flens kommun	SE
+Stentorp	o	59.0876	15.3171	Sköllersta, Hallsbergs kommun	SE
+Stentorp	o	59.1892	16.6733	Dunker, Flens kommun	SE
+Stentorp	o	59.2341	16.7092	Ärla, Eskilstuna kommun	SE
+Stentorp	o	59.3172	15.3911	Glanshammar, Örebro kommun	SE
+Stentorp	o	59.3238	16.3974	Gillberga, Eskilstuna kommun	SE
+Stentorp	o	59.3242	16.6018	Stenkvista, Eskilstuna kommun	SE
+Stentorp	o	59.3265	16.2366	Lista, Eskilstuna kommun	SE
+Stentorp	o	59.3431	16.6165	Eskilstuna kommun	SE
+Stentorp	o	59.3676	16.1246	Kung Karl, Kungsörs kommun	SE
+Stentorp	o	59.3827	15.9470	Arboga kommun	SE
+Stentorp	o	59.3874	16.3144	Råby-Rekarne, Eskilstuna kommun	SE
+Stentorp	o	59.4345	16.6161	Sundby, Eskilstuna kommun	SE
+Stentorp	o	59.4473	15.2218	Ervalla, Örebro kommun	SE
+Stentorp	o	59.5033	16.4359	Rytterne, Västerås kommun	SE
+Stentorp	o	59.5242	15.5520	Fellingsbro, Lindesbergs kommun	SE
+Stentorp	o	59.5427	16.7304	Kärrbo, Västerås kommun	SE
+Stentorp	o	59.5588	17.7090	Håbo-Tibble, Upplands-Bro kommun	SE
+Stentorp	o	59.5771	16.3265	Dingtuna, Västerås kommun	SE
+Stentorp	o	59.6005	15.6202	Fellingsbro, Lindesbergs kommun	SE
+Stentorp	o	59.6374	15.7792	Kolsva, Köpings kommun	SE
+Stentorp	o	59.6387	16.2107	Hallstahammar, Hallstahammars kommun	SE
+Stentorp	o	59.6769	18.0036	Lunda, Sigtuna kommun	SE
+Stentorp	o	59.7141	15.0878	Linde, Lindesbergs kommun	SE
+Stentorp	o	59.7173	16.2850	Sura, Surahammars kommun	SE
+Stentorp	o	59.7189	17.8368	Knivsta kommun	SE
+Stentorp	o	59.7879	15.0661	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stentorp	o	59.7994	16.4584	Haraker, Västerås kommun	SE
+Stentorp	o	59.8044	17.1791	Nysätra, Enköpings kommun	SE
+Stentorp	o	59.8153	17.3908	Hagby, Uppsala kommun	SE
+Stentorp	o	59.8294	18.7253	Roslags-Bro, Norrtälje kommun	SE
+Stentorp	o	59.8382	17.8077	Funbo, Uppsala kommun	SE
+Stentorp	o	59.8980	18.1273	Almunge, Uppsala kommun	SE
+Stentorp	o	59.9254	17.9771	Rasbo, Uppsala kommun	SE
+Stentorp	o	60.0370	18.6452	Häverö, Norrtälje kommun	SE
+Stentorp	o	60.1273	16.9222	Nora, Heby kommun	SE
+Stentorp	o	61.7776	15.9334	Färila, Ljusdals kommun	SE
+Stentorp	o	61.7842	15.8896	Färila, Ljusdals kommun	SE
+Stentorp	o	61.7987	15.7245	Färila, Ljusdals kommun	SE
+Stentorp	o	63.0036	17.6241	Ytterlännäs, Kramfors kommun	SE
+Stentorp	o	63.2875	19.0348	Grundsunda, Örnsköldsviks kommun	SE
+Stentorp	o	63.3174	19.0930	Grundsunda, Örnsköldsviks kommun	SE
+Stentorp	o	63.4810	19.2139	Grundsunda, Örnsköldsviks kommun	SE
+Stentorp	o	65.0264	17.0113	Stensele, Storumans kommun	SE
+Stentorp	o	65.5120	17.5341	Sorsele kommun	SE
+Stentorp	o	66.1571	17.8443	Arjeplog, Arjeplogs kommun	SE
+Stentorpet	o	56.1147	13.8100	Ignaberga, Hässleholms kommun	SE
+Stentorpet	o	57.4431	12.7529	Örby, Marks kommun	SE
+Stentorpet	o	57.8792	11.5965	Lycke, Kungälvs kommun	SE
+Stentorpet	o	58.3689	14.0087	Värsås, Skövde kommun	SE
+Stentorpet	o	58.4219	14.0832	Tibro kommun	SE
+Stentorpet	o	58.7955	15.7497	Risinge, Finspångs kommun	SE
+Stentorpet	o	59.4264	15.5269	Fellingsbro, Lindesbergs kommun	SE
+Stentorpet	o	59.4851	14.3532	Bjurtjärn, Storfors kommun	SE
+Stentorpet	o	59.5355	16.1925	Munktorp, Köpings kommun	SE
+Stentorpet	o	59.5939	16.9256	Teda, Enköpings kommun	SE
+Stentorpet	o	59.7033	17.6421	Vassunda, Knivsta kommun	SE
+Stentorpet	o	59.7844	17.0062	Simtuna, Enköpings kommun	SE
+Stentorpet	o	59.9510	16.5212	Sala kommun	SE
+Stentorpet	o	59.9521	16.4933	Kila, Sala kommun	SE
+Stentorpet	o	59.9730	18.2859	Bladåker, Uppsala kommun	SE
+Stentorpet	o	59.9955	17.8381	Rasbokil, Uppsala kommun	SE
+Stentorpet	o	60.0533	17.7125	Tensta, Uppsala kommun	SE
+Stentorpet	o	60.1215	16.6068	Möklinta, Sala kommun	SE
+Stentorpet	o	60.2014	17.1771	Östervåla, Heby kommun	SE
+Stentorpet	o	62.4640	17.2229	Timrå kommun	SE
+Stentry	o	59.8024	14.5876	Hällefors kommun	SE
+Stenträsk	o	64.4145	19.2523	Degerfors, Vindelns kommun	SE
+Stenträsk	o	64.9766	18.0955	Lycksele kommun	SE
+Stenträsk	o	65.5151	15.3167	Tärna, Storumans kommun	SE
+Stenträsk	o	66.3275	19.8462	Jokkmokk, Jokkmokks kommun	SE
+Stenträsktorpen	o	65.4253	20.3055	Piteå kommun	SE
+Stenträsktorpet	o	65.8091	20.2317	Älvsby, Älvsbyns kommun	SE
+Stentäppan	o	59.7421	14.5165	Grythyttan, Hällefors kommun	SE
+Stentå	o	57.7450	11.9264	Tuve, Göteborgs kommun	SE
+Stentången	o	57.3998	12.5660	Surteby-Kattunga, Marks kommun	SE
+Stora Stentorp	o	58.8706	16.7385	Vrena, Nyköpings kommun	SE
+Stentagsströmmen	v	61.5626	15.1879	Los, Ljusdals kommun	SE
+Stentjärnet	v	60.6239	12.6999	Södra Finnskoga, Torsby kommun	SE
+Stentjärnsviken	v	60.8156	16.2794	Svärdsjö, Falu kommun	SE
+Stentorpsviken	v	59.5533	17.7047	Västra Ryd, Upplands-Bro kommun	SE

@@ -1,0 +1,158 @@
+Björkvik	T	58.8335	16.5213	Katrineholms kommun	SE
+Björkvallstjärnen	s	61.9934	15.3949	Färila, Ljusdals kommun	SE
+Björkvasseln	a	61.1588	14.4539	Våmhus, Mora kommun	SE
+Björkvasslan	a	61.4000	13.7333	Dalarna	SE
+Björkvattenbäcken	a	66.0932	23.1518	Nederkalix, Kalix kommun	SE
+Björkvattensjön	s	63.4019	16.0564	Borgvattnet, Ragunda kommun	SE
+Björkvattnet	s	63.8077	14.9194	Laxsjö, Krokoms kommun	SE
+Björkvattnet	s	63.8362	13.3023	Kall, Åre kommun	SE
+Björkvattnet	s	64.0831	13.2709	Kall, Åre kommun	SE
+Björkvattnet	s	64.6031	13.7384	Frostviken, Strömsunds kommun	SE
+Björkvattnet	s	65.6000	15.2000	Västerbotten	SE
+Björkvattsbäcken	a	63.8027	14.8957	Laxsjö, Krokoms kommun	SE
+Björkvattsån	a	64.0828	13.1906	Kall, Åre kommun	SE
+Björkvattsån	a	64.5886	13.8069	Frostviken, Strömsunds kommun	SE
+Björkviken	s	65.6167	15.2167	Västerbotten	SE
+Björkvålsbäcken	a	60.2606	13.4217	Ekshärad, Hagfors kommun	SE
+Lill-Björkvattnet	s	65.4844	15.5138	Tärna, Storumans kommun	SE
+Lill-Björkvattnet	s	66.0717	23.1608	Nederkalix, Kalix kommun	SE
+Stor-Björkvattnet	s	65.6007	15.2296	Tärna, Storumans kommun	SE
+Stor-Björkvattnet	s	65.6346	15.1907	Tärna, Storumans kommun	SE
+Stor-Björkvattnet	s	65.6495	15.1589	Tärna, Storumans kommun	SE
+Stor-Björkvattnet	s	66.0573	23.1749	Nederkalix, Kalix kommun	SE
+Stora Björkvattnet	s	66.0500	23.1667	Norrbotten	SE
+Björkvikbäck	a	63.5985	22.6737	Jakobstadsregionen, Österbotten	FI
+Bjørkvatnet	s	63.0673	10.2355	Melhus, Trøndelag fylke	NO
+Bjørkvatnet	s	63.7422	11.6082	Verdal, Trøndelag fylke	NO
+Bjørkvatnet	s	63.9229	12.5682	Verdal, Trøndelag fylke	NO
+Bjørkvatnet	s	64.2261	10.9069	Osen, Trøndelag fylke	NO
+Bjørkvatnet	s	64.4056	11.2599	Namsos, Trøndelag fylke	NO
+Bjørkvatnet	s	64.8533	13.3168	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Bjørkvikbekken	a	65.6512	14.0554	Hattfjelldal, Nordland fylke	NO
+Bjørkvikvatnet	s	71.0409	27.9217	Gamvik, Finnmark fylke	NO
+Stor - Bjørkvatnet	s	64.2227	10.9098	Namsos, Trøndelag fylke	NO
+Björkvalla	o	56.9955	15.5895	Älghult, Uppvidinge kommun	SE
+Björkvalla	o	58.4820	13.4425	Skälvum, Götene kommun	SE
+Björkvalla	o	58.8948	16.7911	Husby-Oppunda, Nyköpings kommun	SE
+Björkvalla	o	65.6651	21.0368	Älvsby, Älvsbyns kommun	SE
+Björkvallakorset	o	58.9620	16.6112	Blacksta, Flens kommun	SE
+Björkvallen	o	58.0526	14.1701	Brandstorp, Habo kommun	SE
+Björkvallen	o	59.0116	15.8086	Skedevi, Finspångs kommun	SE
+Björkvallen	o	60.7574	16.5187	Järbo, Sandvikens kommun	SE
+Björkvallen	o	61.9297	16.0532	Ljusdal, Ljusdals kommun	SE
+Björkvarpet	o	59.3242	18.6494	Värmdö kommun	SE
+Björkvassla	o	61.1310	14.4808	Våmhus, Mora kommun	SE
+Björkvasslan	o	61.1333	14.4833	Mora kommun	SE
+Björkvattnet	o	63.4067	16.0558	Borgvattnet, Ragunda kommun	SE
+Björkvattnet	o	64.6080	13.7742	Frostviken, Strömsunds kommun	SE
+Björkvattnet	o	66.0500	23.1892	Nederkalix, Kalix kommun	SE
+Björkvattnet	o	66.0648	23.1607	Nederkalix, Kalix kommun	SE
+Björkvik	o	55.9059	13.5582	Bosjökloster, Höörs kommun	SE
+Björkvik	o	56.1665	13.4620	Perstorp, Perstorps kommun	SE
+Björkvik	o	56.7053	13.0569	Snöstorp, Halmstads kommun	SE
+Björkvik	o	57.0358	12.6996	Okome, Falkenbergs kommun	SE
+Björkvik	o	57.3061	16.4354	Döderhult, Oskarshamns kommun	SE
+Björkvik	o	57.3103	16.5426	Döderhult, Oskarshamns kommun	SE
+Björkvik	o	57.3859	12.5780	Öxnevalla, Marks kommun	SE
+Björkvik	o	57.4767	16.2776	Kristdala, Oskarshamns kommun	SE
+Björkvik	o	57.6030	16.2975	Hjorted, Västerviks kommun	SE
+Björkvik	o	57.6084	16.1306	Tuna, Vimmerby kommun	SE
+Björkvik	o	57.8058	13.5441	Hössna, Ulricehamns kommun	SE
+Björkvik	o	57.8789	15.6312	Kisa, Kinda kommun	SE
+Björkvik	o	57.8918	13.5787	Knätte, Ulricehamns kommun	SE
+Björkvik	o	58.1056	15.6857	Tjärstad, Kinda kommun	SE
+Björkvik	o	58.1721	16.8429	Gryt, Valdemarsviks kommun	SE
+Björkvik	o	58.2396	15.6538	Vårdnäs, Linköpings kommun	SE
+Björkvik	o	58.2431	15.4635	Nykil, Linköpings kommun	SE
+Björkvik	o	58.2629	15.2708	Västra Harg, Mjölby kommun	SE
+Björkvik	o	58.3564	16.8016	Sankt Anna, Söderköpings kommun	SE
+Björkvik	o	58.3644	16.0933	Östra Ryd, Söderköpings kommun	SE
+Björkvik	o	58.4470	15.3903	Björkeberg, Linköpings kommun	SE
+Björkvik	o	58.4591	15.1406	Vallerstad, Mjölby kommun	SE
+Björkvik	o	58.4825	15.2431	Fornåsa, Motala kommun	SE
+Björkvik	o	58.5302	16.1889	Norrköping, Norrköpings kommun	SE
+Björkvik	o	58.5757	14.9857	Motala kommun	SE
+Björkvik	o	58.6913	15.0696	Västra Ny, Motala kommun	SE
+Björkvik	o	58.7575	15.4039	Tjällmo, Motala kommun	SE
+Björkvik	o	58.7680	16.2490	Simonstorp, Norrköpings kommun	SE
+Björkvik	o	58.9861	17.7672	Sorunda, Nynäshamns kommun	SE
+Björkvik	o	59.0215	15.6751	Västra Vingåker, Vingåkers kommun	SE
+Björkvik	o	59.1051	15.3286	Sköllersta, Hallsbergs kommun	SE
+Björkvik	o	59.1428	17.4148	Turinge, Nykvarns kommun	SE
+Björkvik	o	59.1442	15.9403	Österåker, Vingåkers kommun	SE
+Björkvik	o	59.1636	14.6573	Kvistbro, Lekebergs kommun	SE
+Björkvik	o	59.1738	15.9205	Julita, Katrineholms kommun	SE
+Björkvik	o	59.1883	16.6796	Dunker, Flens kommun	SE
+Björkvik	o	59.2153	15.2914	Gällersta, Örebro kommun	SE
+Björkvik	o	59.2211	18.5405	Ingarö, Värmdö kommun	SE
+Björkvik	o	59.2251	15.3413	Norrbyås, Örebro kommun	SE
+Björkvik	o	59.2423	14.5281	Degerfors kommun	SE
+Björkvik	o	59.3160	18.6461	Värmdö kommun	SE
+Björkvik	o	59.3216	15.5414	Lillkyrka, Örebro kommun	SE
+Björkvik	o	59.3467	18.2454	Boo, Nacka kommun	SE
+Björkvik	o	59.3678	13.8522	Väse, Karlstads kommun	SE
+Björkvik	o	59.3971	13.6890	Östra Fågelvik, Karlstads kommun	SE
+Björkvik	o	59.4060	17.7337	Hilleshög, Ekerö kommun	SE
+Björkvik	o	59.4329	13.6908	Östra Fågelvik, Karlstads kommun	SE
+Björkvik	o	59.4592	15.3392	Frövi, Lindesbergs kommun	SE
+Björkvik	o	59.5189	17.6814	Bro, Upplands-Bro kommun	SE
+Björkvik	o	59.5371	12.7920	Stavnäs, Arvika kommun	SE
+Björkvik	o	59.5560	17.0731	Enköpings-Näs, Enköpings kommun	SE
+Björkvik	o	59.5598	18.6784	Ljusterö, Österåkers kommun	SE
+Björkvik	o	59.5729	15.3133	Lindesberg, Lindesbergs kommun	SE
+Björkvik	o	59.6787	14.8140	Järnboås, Nora kommun	SE
+Björkvik	o	59.6844	17.3766	Hjälsta, Enköpings kommun	SE
+Björkvik	o	59.7385	17.4949	Västeråker, Uppsala kommun	SE
+Björkvik	o	59.7887	12.3416	Eda kommun	SE
+Björkvik	o	60.0219	13.1347	Lysvik, Sunne kommun	SE
+Björkvik	o	60.0631	13.1547	Lysvik, Sunne kommun	SE
+Björkvik	o	60.0776	16.6021	Möklinta, Sala kommun	SE
+Björkvik	o	60.1423	18.5414	Edebo, Norrtälje kommun	SE
+Björkvik	o	60.1664	16.3493	Folkärna, Avesta kommun	SE
+Björkvik	o	62.2408	17.5273	Njurunda, Sundsvalls kommun	SE
+Björkvik	o	63.5988	17.7477	Anundsjö, Örnsköldsviks kommun	SE
+Björkvik	o	63.9673	17.9380	Åsele kommun	SE
+Björkvik	o	65.4980	15.5540	Tärna, Storumans kommun	SE
+Björkvik	o	65.5713	22.2783	Nederluleå, Luleå kommun	SE
+Björkvik	o	65.6541	19.7586	Arvidsjaur, Arvidsjaurs kommun	SE
+Björkvik	o	66.1469	20.8635	Edefors, Bodens kommun	SE
+Björkviken	o	56.1200	13.7324	Brönnestad, Hässleholms kommun	SE
+Björkviken	o	56.8800	16.6900	Borgholms kommun	SE
+Björkviken	o	58.1249	15.5028	Ulrika, Linköpings kommun	SE
+Björkviken	o	58.6737	16.0572	Kvillinge, Norrköpings kommun	SE
+Björkviken	o	59.4167	11.9667	Årjängs kommun	SE
+Björkviken	o	59.4190	18.6861	Värmdö kommun	SE
+Björkviken	o	59.8348	17.8899	Funbo, Uppsala kommun	SE
+Björkviken	o	59.9032	15.7126	Skinnskatteberg, Skinnskattebergs kommun	SE
+Björkviken	o	59.9420	17.9311	Rasbo, Uppsala kommun	SE
+Björkviken	o	62.3791	15.1424	Haverö, Ånge kommun	SE
+Björkviksgården	o	58.8508	16.5119	Björkvik, Katrineholms kommun	SE
+Björkvikstorp	o	59.7488	14.9989	Linde, Lindesbergs kommun	SE
+Björkvillan	o	57.0833	13.2755	Långaryd, Hylte kommun	SE
+Björkvreten	o	58.9396	18.0204	Ösmo, Nynäshamns kommun	SE
+Björkvreten	o	59.7658	15.3295	Ramsberg, Lindesbergs kommun	SE
+Björkvreten	o	60.2827	18.1787	Valö, Östhammars kommun	SE
+Björkvången	o	66.5429	22.3580	Överkalix kommun	SE
+Björkvik	v	57.7702	12.4857	Bollebygd, Bollebygds kommun	SE
+Björkviken	v	56.4922	15.0495	Södra Sandsjö, Tingsryds kommun	SE
+Björkviken	v	56.7081	15.0993	Nöbbele, Växjö kommun	SE
+Björkviken	v	56.9486	14.7312	Öjaby, Växjö kommun	SE
+Björkviken	v	57.2082	15.6939	Fagerhult, Högsby kommun	SE
+Björkviken	v	57.9710	16.6798	Loftahammar, Västerviks kommun	SE
+Björkviken	v	58.2455	15.7298	Vårdnäs, Linköpings kommun	SE
+Björkviken	v	58.4193	16.7755	Rönö, Norrköpings kommun	SE
+Björkviken	v	59.1745	17.3393	Turinge, Nykvarns kommun	SE
+Björkviken	v	59.3399	18.7297	Djurö, Värmdö kommun	SE
+Björkviken	v	59.4385	18.3338	Österåker, Vaxholms kommun	SE
+Björkviken	v	59.6979	15.9866	Odensvi, Köpings kommun	SE
+Björkviken	v	59.7477	14.9970	Linde, Lindesbergs kommun	SE
+Björkviken	v	59.8193	15.8710	Gunnilbo, Skinnskattebergs kommun	SE
+Björkviken	v	59.8323	17.8917	Funbo, Uppsala kommun	SE
+Björkviken	v	60.2659	17.1931	Östervåla, Heby kommun	SE
+Björkviken	v	62.3819	15.1384	Haverö, Ånge kommun	SE
+Björkviken	v	65.7100	23.0802	Nederkalix, Kalix kommun	SE
+Björkviken	v	65.9499	21.8238	Överluleå, Bodens kommun	SE
+Björkviken	v	66.0344	21.8714	Råneå, Bodens kommun	SE
+Björkviken	v	66.2095	21.0458	Edefors, Bodens kommun	SE
+Björkviksviken	v	59.4242	11.9605	Holmedal, Årjängs kommun	SE
+Södra Björkviken	v	62.3122	16.4972	Stöde, Sundsvalls kommun	SE

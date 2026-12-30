@@ -1,0 +1,69 @@
+Borås	T	57.7156	12.9660	Borås kommun	SE	71700
+Borama	T	9.9361	43.1828	Awdal	SO	597842
+Borāzjān	T	29.2699	51.2188	Bushehr	IR	110567
+Borāwar	T	27.0237	74.6758	Rajasthan	IN	24975
+Boraure	T	10.2475	-68.7697	Yaracuy	VE	21588
+Bora	T	23.6585	76.8112	Madhya Pradesh	IN	9886
+Borāj	T	26.4541	74.6103	Rajasthan	IN	8780
+Boradigah	T	38.9301	48.7092	Masallı Rayonu	AZ	5904
+Boracéia	T	-22.1931	-48.7789	São Paulo	BR	4715
+Borăscu	T	44.7000	23.2833	Gorj	RO	3641
+Boran-sur-Oise	T	49.1671	2.3580	Hauts-de-France	FR	2203
+Borănești	T	44.6607	26.6050	Ialomița	RO	2010
+Bora Bassa	T	44.0464	12.1807	Emilia-Romagna	IT	1115
+Bořanovice	T	50.1782	14.4787	Mellersta Böhmen	CZ	986
+Borá	T	-22.2697	-50.5344	São Paulo	BR	907
+Boraboy	T	40.8118	36.1835	Amasya	TR	732
+Borau	T	42.6586	-0.5885	Aragonien	ES	74
+Borabue	T	16.0418	103.1151	Maha Sarakham	TH
+Boratyn	T	50.7041	25.3552	Volyn oblast	UA
+Bora-Jonasestjärnen	s	61.3944	15.5959	Ovanåker, Ovanåkers kommun	SE
+Borasjön	s	58.9555	14.5582	Laxå kommun	SE
+Borängessjön	s	60.7342	15.8791	Svärdsjö, Falu kommun	SE
+Borån	a	60.3907	16.3591	Husby, Hedemora kommun	SE
+Borån	a	60.5206	16.1616	Husby, Hedemora kommun	SE
+Boråsbäcken	a	57.0232	13.0368	Kinnared, Hylte kommun	SE
+Boråssjön	s	57.5684	16.2416	Tuna, Vimmerby kommun	SE
+Boråstjärnen	s	58.8989	11.7843	Töftedal, Dals-Ed kommun	SE
+Böratjärnen	s	63.5730	16.9664	Junsele, Sollefteå kommun	SE
+Bora	a	59.7500	7.5833	Vinje, Telemark fylke	NO
+Boraghy Lough	s	54.0714	-6.8278	County Monaghan, Ulster	IE
+Boranjska Reka	a	44.3304	19.1661		RS
+Borauga	s	56.1917	27.4878	Andzeļu pagasts, Krāslava Municipality	LV
+Boraviktjørna	s	61.2355	5.5686	Fjaler, Vestland fylke	NO
+Børavatn	s	70.6291	22.7638	Hasvik, Finnmark fylke	NO
+Børavatnet	s	61.6610	5.2883	Kinn, Vestland fylke	NO
+Børåa	a	60.0842	11.6282	Nes, Akershus fylke	NO
+Børåsvatna	s	58.0847	7.7385	Kristiansand, Agder fylke	NO
+Jezioro Borak	s	52.0504	14.7749	Lubusz	PL
+Rio Boranico	a	43.5167	13.5167	The Marches	IT
+Borabo	o	56.9799	13.2508	Färgaryd, Hylte kommun	SE
+Boran	o	62.0622	17.1464	Gnarp, Nordanstigs kommun	SE
+Borarna	o	60.8041	15.7363	Enviken, Falu kommun	SE
+Boräng	o	58.8239	13.8636	Torsö, Mariestads kommun	SE
+Boränget	o	60.7385	15.8877	Svärdsjö, Falu kommun	SE
+Boråker	o	60.8954	16.6491	Ockelbo kommun	SE
+Boråkra	o	56.2236	15.5827	Nättraby, Karlskrona kommun	SE
+Borås	o	56.7652	13.9994	Södra Ljunga, Ljungby kommun	SE
+Borås	o	57.1164	12.8451	Gällared, Falkenbergs kommun	SE
+Borås	o	57.2679	16.1864	Döderhult, Oskarshamns kommun	SE
+Borås	o	57.5670	16.2462	Tuna, Vimmerby kommun	SE
+Borås	o	57.9484	13.4121	Möne, Ulricehamns kommun	SE
+Borås	o	64.5640	17.9691	Lycksele kommun	SE
+Boråsen	o	58.0488	12.4611	Långared, Alingsås kommun	SE
+Boråsen	o	58.3468	14.0093	Varola, Skövde kommun	SE
+Boråseröd	o	58.6372	11.4823	Kville, Tanums kommun	SE
+Boråsgården	o	59.0329	11.3869	Näsinge, Strömstads kommun	SE
+Boråshemmet	o	57.7454	14.9297	Flisby, Nässjö kommun	SE
+Böra	o	57.9349	14.7853	Linderås, Tranås kommun	SE
+Böras	o	60.5582	16.6079	Ovansjö, Sandvikens kommun	SE
+Börasvedjan	o	61.7135	15.8770	Järvsö, Ljusdals kommun	SE
+Norra Boråsen	o	59.8591	13.3911	Ransäter, Munkfors kommun	SE
+Stora Boråkra	o	56.2155	15.5878	Nättraby, Karlskrona kommun	SE
+Södra Boråsen	o	59.8569	13.3909	Ransäter, Munkfors kommun	SE
+Södra Boråshöjden	o	59.8367	13.3874	Ransäter, Munkfors kommun	SE
+Boratbokcá	o	70.0613	27.7331	Pohjois-Lappi, Lappland	FI
+Börängen	o	62.9167	21.5728	Vaasa, Österbotten	FI
+Borängsviken	v	58.8266	13.8726	Torsö, Mariestads kommun	SE
+Borån	v	61.9748	16.6871	Bjuråker, Hudiksvalls kommun	SE
+Boråsviken	v	59.8533	13.3787	Ransäter, Munkfors kommun	SE

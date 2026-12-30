@@ -1,0 +1,90 @@
+Eisen	T	35.9675	128.9308	Gyeongsangbuk-do	KR	56006
+Eisenach	T	50.9807	10.3152	Thuringia	DE	40747
+Eisenhüttenstadt	T	52.1500	14.6500	Brandenburg	DE	32052
+Eißendorf	T	53.4522	9.9514	Hamburg	DE	24863
+Eisleben Lutherstadt	T	51.5275	11.5483	Sachsen-Anhalt	DE	22505
+Eislingen	T	48.6951	9.7068	Baden-Württemberg	DE	22325
+Eisenberg	T	50.9686	11.9021	Thuringia	DE	11438
+Eisenstadt	T	47.8456	16.5233	Burgenland	AT	10492
+Eisden	T	50.9846	5.7143	Flandern	BE	10152
+Eisenberg	T	49.5586	8.0720	Rheinland-Pfalz	DE	10006
+Eisfeld	T	50.4265	10.9070	Thuringia	DE	5855
+Eisingen	T	48.9500	8.6667	Baden-Württemberg	DE	4393
+Eisingen	T	49.7597	9.8311	Bayern	DE	3539
+Eišiškės	T	54.1741	24.9992	Vilnius	LT	3416
+Eisenerz	T	47.5430	14.8870	Steiermark	AT	3280
+Eiselfing	T	48.0411	12.2427	Bayern	DE	2956
+Eisenbach	T	47.9612	8.2680	Baden-Württemberg	DE	2254
+Eischen	T	49.6856	5.8786	Capellen	LU	2206
+Eisdorf am Harz	T	51.7615	10.1759	Niedersachsen	DE	1824
+Eisenharz	T	47.6887	9.9577	Baden-Württemberg	DE	1700
+Eisenburg	T	48.0140	10.2087	Bayern	DE	1502
+Eisbach	T	47.1167	15.2667	Steiermark	AT	946
+Eischoll	T	46.2935	7.7800	Valais	CH	513
+Eisgarn	T	48.9168	15.1032	Niederösterreich	AT	369
+Eisenschmitt	T	50.0442	6.7230	Rheinland-Pfalz	DE	333
+Eisendorf	T	54.1940	9.8694	Schleswig-Holstein	DE	294
+Eisenach	T	49.8500	6.5167	Rheinland-Pfalz	DE	283
+Eisighofen	T	50.2333	8.0167	Rheinland-Pfalz	DE	245
+Eisenberg	T	47.6136	10.6072	Bayern	DE
+Eisa	a	63.2463	10.0924	Skaun, Trøndelag fylke	NO
+Eisanda	a	61.0882	7.8131	Lærdal, Vestland fylke	NO
+Eisbach	a	47.8483	16.6258	Eisenstadt-Umgebung, Burgenland	AT
+Eisbach	a	47.9508	10.6218	Bayern	DE
+Eisbach	a	49.2190	8.0081	Rheinland-Pfalz	DE
+Eisbach	a	49.6080	8.3380	Rheinland-Pfalz	DE
+Eisbach	a	49.9500	10.5333	Bayern	DE
+Eisbach	a	50.2164	6.2784	Rheinland-Pfalz	DE
+Eisbach	a	53.1604	12.0494	Brandenburg	DE
+Eisbachgraben	a	47.3833	13.6000	Steiermark	AT
+Eisboden	a	47.1333	12.6333	Salzburg	AT
+Eisbodenlacke	s	47.1333	12.6333	Salzburg	AT
+Eisbruggsee	s	46.9410	11.7293	Sydtyrolen	IT
+Eisch	a	49.7492	6.1092		BE
+Eischbaach	a	49.7725	6.0119	Mersch	LU
+Eisebekk	a	59.8956	9.1248	Tinn, Telemark fylke	NO
+Eisee	s	46.7910	8.0653	Obwalden	CH
+Eiselesbach	a	47.5667	10.3667	Bayern	DE
+Eisenbach	a	48.3500	11.0333	Bayern	DE
+Eisenbach	a	48.8498	9.6775	Baden-Württemberg	DE
+Eisenbach	a	50.3316	8.2409	Hessen	DE
+Eisenbach	a	50.4202	7.8738	Rheinland-Pfalz	DE
+Eisenbach	a	50.6145	9.3864	Hessen	DE
+Eisenbach	a	50.6833	9.0833	Hessen	DE
+Eisenbach	a	52.9217	10.5639	Niedersachsen	DE
+Eisenbachsee	s	48.8524	9.6744	Regierungsbezirk Stuttgart, Baden-Württemberg	DE
+Eisenbek	a	53.7403	10.1730	Schleswig-Holstein	DE
+Eisengraben	a	49.8333	9.1167	Bayern	DE
+Eisengraben	a	52.4654	12.4437	Brandenburg	DE
+Eisenpfundgraben	a	47.6000	13.7833	Steiermark	AT
+Eisenzicken Bach	a	47.1936	16.3357	Politischer Bezirk Oberwart, Burgenland	AT
+Eiserbach	a	50.6045	6.3817	Nordrhein-Westfalen	DE
+Eiserbach	a	52.0970	13.2149	Brandenburg	DE
+Eiserbudersee	s	52.8181	13.5939	Brandenburg	DE
+Eisergraben	a	52.9424	13.4083	Brandenburg	DE
+Eiserlaake	a	52.8145	13.5882	Brandenburg	DE
+Eiserlake	a	52.9174	13.3378	Brandenburg	DE
+Eiserlake	a	52.9829	13.3937	Brandenburg	DE
+Eisgarner Bach	a	48.9000	15.1000	Niederösterreich	AT
+Eisgraben	a	47.5367	12.9646	Bayern	DE
+Eisgraben	a	48.1116	16.1996	Niederösterreich	AT
+Eisgraben	a	50.5041	10.1503	Bayern	DE
+Eiskarsee	s	47.2833	13.7333	Steiermark	AT
+Eiskremelva	a	62.7607	7.0100	Aukra, Møre og Romsdal	NO
+Eislandsbekken	a	59.0152	7.5384	Bygland, Agder fylke	NO
+Eislandvatnet	s	59.0967	7.7663	Valle, Agder fylke	NO
+Eisolzrieder See	s	48.2418	11.3352	Upper Bavaria, Bayern	DE
+Eisra	a	55.1824	21.8012	Pagėgiai, Tauragė	LT
+Eissee	s	47.0667	12.3833	Tyrolen	AT
+Eissee	s	47.0935	12.1346	Politischer Bezirk Zell am See, Salzburg	AT
+Eissee	s	47.1333	12.5833	Salzburg	AT
+Eissee	s	47.5000	13.6333	Oberösterreich	AT
+Eisseler Abzugsgraben	a	52.9682	9.1733	Niedersachsen	DE
+Eisteich	a	48.3667	15.8667	Niederösterreich	AT
+Eistilänlahti	a	60.2694	22.5608	Egentliga Finland	FI
+Eistrebotnvatnet	s	61.1614	6.4569	Sogndal, Vestland fylke	NO
+Eisweiher	s	47.5742	9.3428	Thurgau	CH
+Eiswoog	s	49.5126	7.9818	Rheinland-Pfalz	DE
+Eišiškių Hidroelektrinė Tvenkinys	s	54.2256	24.9053	Šalčininkai, Vilnius	LT
+Eiškūnas	a	56.1404	21.5846	Skuodas, Klaipėda	LT
+Eiskola	o	61.0995	28.5227	Lappeenranta, Södra Karelen	FI

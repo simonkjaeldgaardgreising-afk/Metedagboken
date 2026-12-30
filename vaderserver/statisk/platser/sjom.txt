@@ -1,0 +1,89 @@
+Sjömarken	T	57.7200	12.8254	Borås kommun	SE	2596
+Lilla Sjömillegöl	s	57.2884	15.4655	Stenberga, Vetlanda kommun	SE
+Sjömansbäcken	a	57.8196	12.8013	Bredared, Borås kommun	SE
+Sjömansbäcken	a	58.4768	13.7632	Berg, Skövde kommun	SE
+Sjömansgölen	s	60.7171	16.3713	Ovansjö, Sandvikens kommun	SE
+Sjömanstjärnen	s	65.0725	19.2693	Norsjö kommun	SE
+Sjömilleån	a	57.2803	15.4826	Virserum, Hultsfreds kommun	SE
+Sjömorsjön	s	63.8379	20.0902	Umeå kommun	SE
+Sjömosjön	s	59.4036	15.6260	Fellingsbro, Lindesbergs kommun	SE
+Sjömossbäcken	a	59.9550	16.7295	Norrby, Sala kommun	SE
+Sjömossbäcken	a	60.0238	15.3786	Söderbärke, Smedjebackens kommun	SE
+Sjömyrbäcken	a	62.7319	15.1751	Bodsjö, Bräcke kommun	SE
+Sjömyrbäcken	a	63.2912	14.4648	Rödön, Krokoms kommun	SE
+Sjömyrbäcken	a	63.3893	12.5680	Åre kommun	SE
+Sjömyrbäcken	a	63.6982	18.2204	Anundsjö, Örnsköldsviks kommun	SE
+Sjömyrdolpen	s	63.5218	13.1988	Kall, Åre kommun	SE
+Sjömyretjärnet	s	58.8073	12.0870	Ödskölt, Bengtsfors kommun	SE
+Sjömyrtjärnen	s	63.2788	14.3478	Rödön, Krokoms kommun	SE
+Sjömyrtjärnen	s	64.0492	17.3756	Åsele kommun	SE
+Sjömyrtjärnen	s	64.6060	17.4896	Vilhelmina kommun	SE
+Sjömyrviken	s	64.5504	19.3788	Degerfors, Vindelns kommun	SE
+Sjømyrbekken	a	61.1322	12.1518	Trysil, Innlandet fylke	NO
+Sjömaden	o	57.6105	12.2779	Landvetter, Härryda kommun	SE
+Sjömaden	o	57.6869	12.9717	Borås kommun	SE
+Sjömaden	o	58.0027	12.8493	Algutstorp, Vårgårda kommun	SE
+Sjömaden	o	58.0835	12.3492	Hålanda, Ale kommun	SE
+Sjömannamålen	o	56.6535	15.9939	Mortorp, Kalmar kommun	SE
+Sjömans	o	57.0828	16.3857	Mönsterås kommun	SE
+Sjömans	o	58.5361	12.3656	Brålanda, Vänersborgs kommun	SE
+Sjömansgården	o	55.6074	12.9952	Malmö kommun	SE
+Sjömansro	o	57.5860	18.7918	Gothem, Gotland kommun	SE
+Sjömanstorp	o	59.8278	16.4544	Haraker, Västerås kommun	SE
+Sjömanstäppan	o	56.4036	16.0414	Torsås kommun	SE
+Sjömansäng	o	58.6994	15.8014	Risinge, Finspångs kommun	SE
+Sjömarken	o	56.1297	14.6758	Ysane, Sölvesborgs kommun	SE
+Sjömarken	o	57.6347	15.1345	Hult, Eksjö kommun	SE
+Sjömarken	o	58.6379	14.5889	Undenäs, Karlsborgs kommun	SE
+Sjömarken	o	58.7389	14.2832	Älgarås, Töreboda kommun	SE
+Sjömarken	o	59.2890	15.0301	Tysslinge, Örebro kommun	SE
+Sjömarken	o	62.4527	17.5427	Tynderö, Timrå kommun	SE
+Sjömellan	o	57.4486	14.8646	Nävelsjö, Vetlanda kommun	SE
+Sjömellan	o	57.5011	14.8549	Björkö, Vetlanda kommun	SE
+Sjömellankälen	o	64.0922	20.0438	Umeå kommun	SE
+Sjömellantjäln	o	64.0833	20.0333	Umeå kommun	SE
+Sjömellet	o	56.2331	13.8827	Stoby, Hässleholms kommun	SE
+Sjömilla kvarn	o	57.2772	15.4720	Stenberga, Vetlanda kommun	SE
+Sjömillan	o	57.1657	15.4274	Åseda, Uppvidinge kommun	SE
+Sjömillan	o	57.1692	15.5862	Fagerhult, Högsby kommun	SE
+Sjömillan	o	57.2836	15.4715	Stenberga, Vetlanda kommun	SE
+Sjömilsås	o	57.5584	14.6857	Norra Sandsjö, Nässjö kommun	SE
+Sjömo	o	57.9397	14.1183	Gustav Adolf, Habo kommun	SE
+Sjömo	o	59.3684	15.3834	Glanshammar, Örebro kommun	SE
+Sjömo	o	59.4033	15.6114	Fellingsbro, Lindesbergs kommun	SE
+Sjömon	o	58.8464	14.6332	Tived, Laxå kommun	SE
+Sjömon	o	62.7366	14.4436	Berg, Bergs kommun	SE
+Sjömossahuset	o	55.9026	13.6586	Fulltofta, Hörby kommun	SE
+Sjömossen	o	59.9815	14.8543	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sjömossen	o	60.0319	16.2476	Västerfärnebo, Sala kommun	SE
+Sjömyra	o	61.8239	16.5997	Delsbo, Hudiksvalls kommun	SE
+Sjömyran	o	61.4372	15.9795	Alfta, Ovanåkers kommun	SE
+Sjömyran	o	61.9953	17.2461	Jättendal, Nordanstigs kommun	SE
+Sjömyran	o	63.2969	17.2125	Resele, Sollefteå kommun	SE
+Sjömyran	o	63.7556	20.1787	Umeå kommun	SE
+Sjömyren	o	58.8114	12.0892	Ödskölt, Bengtsfors kommun	SE
+Sjömyren	o	58.9298	13.2359	Eskilsäter, Säffle kommun	SE
+Sjömyrshag	o	59.7303	13.2816	Östra Ämtervik, Sunne kommun	SE
+Sjömåla	o	56.9024	15.9996	Bäckebo, Nybro kommun	SE
+Sjömåla	o	57.0298	15.7290	Älghult, Uppvidinge kommun	SE
+Sjömåla	o	57.1445	15.6075	Fagerhult, Högsby kommun	SE
+Sjömåla	o	57.2954	15.4611	Stenberga, Vetlanda kommun	SE
+Sjömålen	o	56.6452	15.5601	Vissefjärda, Emmaboda kommun	SE
+Sjömålen	o	57.0106	16.4264	Mönsterås kommun	SE
+Sjömålen	o	57.0740	16.5314	Mönsterås kommun	SE
+Sjömålestugan	o	57.0124	16.4440	Mönsterås kommun	SE
+Sjömadviken	v	57.9778	14.5080	Gränna, Jönköpings kommun	SE
+Sjömansviken	v	58.0026	16.3889	Västra Ed, Västerviks kommun	SE
+Sjömarkeviken	v	58.6373	14.5939	Undenäs, Karlsborgs kommun	SE
+Sjömilsåsviken	v	57.5543	14.6792	Norra Sandsjö, Nässjö kommun	SE
+Sjömosseviken	v	58.9868	15.5820	Asker, Örebro kommun	SE
+Sjömossviken	v	56.5423	15.3874	Långasjö, Emmaboda kommun	SE
+Sjömunnen	v	56.9805	16.0398	Långemåla, Högsby kommun	SE
+Sjömyren	v	59.8388	12.1794	Köla, Eda kommun	SE
+Sjömyrviken	v	62.1531	15.4998	Ramsjö, Ljusdals kommun	SE
+Sjömyrviken	v	62.1563	15.1631	Ytterhogdal, Härjedalens kommun	SE
+Sjömyrviken	v	62.6887	14.4115	Berg, Bergs kommun	SE
+Sjömyrviken	v	63.5712	15.4552	Hammerdal, Strömsunds kommun	SE
+Sjömyrviken	v	63.7922	13.1040	Kall, Åre kommun	SE
+Sjömyrviken	v	63.9713	15.8358	Ström, Strömsunds kommun	SE
+Sjömyrviken	v	64.5516	19.3821	Degerfors, Vindelns kommun	SE

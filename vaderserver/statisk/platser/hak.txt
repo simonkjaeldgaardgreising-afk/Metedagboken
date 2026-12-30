@@ -1,0 +1,699 @@
+Hakanen	T	66.9200	21.5675	Gällivare kommun	SE
+Hakkas	T	66.9207	21.5676	Gällivare kommun	SE
+Hákkes	T	66.9201	21.5676	Gällivare kommun	SE
+Håksberg	T	60.1857	15.2095	Ludvika kommun	SE
+Hakodate	T	41.7758	140.7367	Hokkaido	JP	275730
+Hakkâri	T	37.5744	43.7408	Hakkari	TR	77699
+Hakonegasaki	T	35.7694	139.3511	Tokyo prefektur	JP	31765
+Hakenfelde	T	52.5588	13.2083	State of Berlin	DE	31327
+Hakha	T	22.6445	93.6108	Chinstaten	MM	24926
+Hakui	T	36.8833	136.7833	Ishikawa prefektur	JP	24529
+Hakurōmachi	T	40.5235	141.3061	Aomori prefektur	JP	16042
+Håkansböle	T	60.2782	25.1034	Nyland	FI	12435	Hakunila
+Hakone	T	35.1895	139.0265	Kanagawa prefektur	JP	11293
+Hakuba	T	36.6982	137.8619	Nagano prefektur	JP	9246
+Ḩakamā	T	32.5935	35.8832	Irbid	JO	7075
+Håkansåker	T	60.2536	24.8923	Nyland	FI	2708	Hakuninmaa
+Hakali	T	61.0718	28.2758	Södra Karelen	FI	2162
+Hakuraku	T	35.4893	139.6280	Kanagawa prefektur	JP	2115
+Hakendover	T	50.7959	4.9823	Flandern	BE	1377
+Hakkila	T	60.2924	25.0735	Nyland	FI	1306
+Hakveyis Mahallesi	T	39.9421	44.0198	Iğdır	TR	956
+Ḩakān	T	35.4452	49.1330	Hamadan	IR	930
+Hakataramea	T	-44.7333	170.4833	Canterbury	NZ	910
+Haksever	T	39.1068	41.3324	Muş	TR	876
+Hakeborn	T	51.9185	11.3651	Sachsen-Anhalt	DE	837
+Hakametsä	T	61.4911	23.8384	Birkaland	FI	806
+Haktanır	T	36.8547	38.8658	Şanlıurfa	TR	743
+Hakenstedt	T	52.1812	11.2634	Sachsen-Anhalt	DE	578
+Hake	T	49.1868	120.0698	Inner Mongolia	CN
+Haksan	T	36.0976	127.6844	North Chungcheong	KR
+Hakusan	T	36.4820	136.5868	Ishikawa prefektur	JP
+Hakabäcken	a	62.9702	15.0270	Brunflo, Östersunds kommun	SE
+Hakalam	s	60.1667	14.7833	Dalarna	SE
+Hakalamm	s	60.1613	14.7836	Grangärde, Ludvika kommun	SE
+Hakaoja	a	65.8738	24.0878	Nedertorneå, Haparanda kommun	SE
+Hakarsmyrbäcken	a	64.5525	20.2742	Burträsk, Skellefteå kommun	SE
+Hakasjön	s	57.2247	12.6410	Nösslinge, Varbergs kommun	SE
+Hakasobäcken	a	60.9952	12.3045	Norra Finnskoga, Torsby kommun	SE
+Hakatjärnen	s	60.9131	13.9370	Venjan, Mora kommun	SE
+Hakatjärnen	s	64.3053	20.9844	Nysätra, Robertsfors kommun	SE
+Hake fjord	s	57.6730	11.7403	Torslanda, Göteborgs kommun	SE
+Hake fjord	s	57.9815	11.7392	Valla, Tjörns kommun	SE
+Hake fjord	s	58.0394	11.7914	Norum, Stenungsunds kommun	SE
+Hakebäck	a	56.9633	14.8761	Gårdsby, Växjö kommun	SE
+Hakelambi	s	60.8000	16.3333	Dalarna	SE
+Hakelamp	s	60.8575	16.3779	Ockelbo kommun	SE
+Hakelandsbäcken	a	60.1677	13.9096	Gustav Adolf, Hagfors kommun	SE
+Hakerudstjärn	s	59.0667	12.3333	Västra Götaland	SE
+Hakerudstjärnet	s	59.0720	12.3464	Laxarby, Bengtsfors kommun	SE
+Hakerudsälven	a	58.5406	12.2109	Sundals-Ryr, Vänersborgs kommun	SE
+Hakerudsälven	a	59.0822	12.3482	Laxarby, Bengtsfors kommun	SE
+Haketjärnen	s	57.7052	12.1652	Landvetter, Härryda kommun	SE
+Haketjärnen	s	59.0454	11.9326	Håbol, Dals-Ed kommun	SE
+Hakgöl	s	56.6201	15.7227	Vissefjärda, Emmaboda kommun	SE
+Hakilamp	s	60.8000	16.3347	Svärdsjö, Falu kommun	SE
+Hakilampbäcken	a	60.8061	16.3417	Svärdsjö, Falu kommun	SE
+Haklamp	s	60.0027	12.7537	Gräsmark, Sunne kommun	SE
+Hakoträsken	s	65.6194	19.6939	Arvidsjaur, Arvidsjaurs kommun	SE
+Haksjön	s	57.1464	12.5777	Rolfstorp, Varbergs kommun	SE
+Hakån	a	58.8839	11.8627	Dals-Ed kommun	SE
+Håka-Kassbäcken	a	63.5715	18.3153	Björna, Örnsköldsviks kommun	SE
+Håkabäcken	a	60.1793	13.7601	Gustav Adolf, Hagfors kommun	SE
+Håkabäcken	a	63.6586	18.3875	Björna, Örnsköldsviks kommun	SE
+Håkaflotjärnen	s	62.6440	15.2939	Bräcke kommun	SE
+Håkaforsen	a	63.9115	20.5649	Sävar, Umeå kommun	SE
+Håkamyrtjärnen	s	63.9358	14.4452	Hotagen, Krokoms kommun	SE
+Håkanbäcken	a	60.4220	12.9971	Nyskoga, Torsby kommun	SE
+Håkanbäcken	a	60.8126	12.6869	Norra Finnskoga, Torsby kommun	SE
+Håkansbodasjön	s	59.6898	14.9192	Järnboås, Nora kommun	SE
+Håkansforsen	a	64.8481	20.8859	Skellefteå kommun	SE
+Håkansjön	s	57.8677	12.2662	Stora Lundby, Lerums kommun	SE
+Håkansjööga	s	57.8684	12.2692	Stora Lundby, Lerums kommun	SE
+Håkansmyrforsen	a	64.9872	21.0870	Byske, Skellefteå kommun	SE
+Håkansmyrforsen	s	64.9881	21.0469	Byske, Skellefteå kommun	SE
+Håkanstjärnen	s	66.2150	21.8010	Råneå, Bodens kommun	SE
+Håkansöfjärden	s	65.3841	21.5176	Norrfjärden, Piteå kommun	SE
+Håkantjärnen	s	63.5452	17.5599	Anundsjö, Örnsköldsviks kommun	SE
+Håkantorps mölledamm	s	56.1035	13.4535	Västra Torup, Hässleholms kommun	SE
+Håkantorps övre damm	s	56.1058	13.4686	Västra Torup, Hässleholms kommun	SE
+Håkantorpsbäcken	a	58.3226	12.9033	Levene, Vara kommun	SE
+Håkantorpsgölen	s	57.8186	15.3641	Sund, Ydre kommun	SE
+Håkantorpsmölledamm	s	56.1000	13.4500	Skåne	SE
+Håkas-Karltjärnen	s	61.6245	13.3294	Särna, Älvdalens kommun	SE
+Håkasbäcken	a	61.8352	16.2014	Ljusdal, Ljusdals kommun	SE
+Håkaselet	a	63.7132	17.4933	Anundsjö, Örnsköldsviks kommun	SE
+Håkastjärnen	s	61.7495	15.2054	Los, Ljusdals kommun	SE
+Håkastjärnen	s	61.8326	16.2153	Ljusdal, Ljusdals kommun	SE
+Håkastjärnen	s	62.2644	15.8446	Ramsjö, Ljusdals kommun	SE
+Håkatjärnarna	s	61.8051	14.9402	Los, Ljusdals kommun	SE
+Håkatjärnbäcken	a	63.7272	14.4820	Föllinge, Krokoms kommun	SE
+Håkatjärnen	s	59.9227	15.1792	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Håkatjärnen	s	62.7945	17.7975	Högsjö, Härnösands kommun	SE
+Håkatjärnen	s	62.8690	14.5717	Hackås, Bergs kommun	SE
+Håkatjärnen	s	63.7302	14.4720	Föllinge, Krokoms kommun	SE
+Håkatjärnsbäcken	a	59.9196	15.1787	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Håkatjärnsbäcken	a	61.8046	14.9347	Los, Ljusdals kommun	SE
+Håkavalmsbäcken	a	63.4075	18.4193	Mo, Örnsköldsviks kommun	SE
+Håkavalmsedan	a	63.4110	18.4255	Mo, Örnsköldsviks kommun	SE
+Håkentorpagöl	s	57.4019	13.8556	Åsenhöga, Gnosjö kommun	SE
+Håkentorpasjön	s	57.9584	13.1158	Hov, Herrljunga kommun	SE
+Håketärnarna	s	58.6481	14.5872	Undenäs, Karlsborgs kommun	SE
+Håknagyl	s	56.6071	14.5831	Västra Torsås, Alvesta kommun	SE
+Håknasjön	s	56.8581	13.3054	Femsjö, Hylte kommun	SE
+Håknorrbosjön	s	61.7537	16.5720	Delsbo, Hudiksvalls kommun	SE
+Håknäsforsen	a	63.5750	19.6797	Nordmaling, Nordmalings kommun	SE
+Håktjärnen	s	61.8653	16.4615	Delsbo, Hudiksvalls kommun	SE
+Håkusjön	s	62.9558	14.5150	Hackås, Bergs kommun	SE
+Håkålokan	s	60.7547	13.4957	Malung, Malung-Sälens kommun	SE
+Nedre Haklamp	s	60.0897	12.6522	Gräsmark, Sunne kommun	SE
+Norra Hakelandstjärnen	s	60.1812	13.9117	Gustav Adolf, Hagfors kommun	SE
+Södra Hakelandstjärnen	s	60.1726	13.9112	Gustav Adolf, Hagfors kommun	SE
+Västra Haksjön	s	58.8982	11.8223	Töftedal, Dals-Ed kommun	SE
+Östra Haksjön	s	58.8963	11.8105	Töftedal, Dals-Ed kommun	SE
+Östra Haksjön	s	58.9029	11.8335	Dals-Ed kommun	SE
+Övre Haklamp	s	60.0917	12.6469	Gräsmark, Sunne kommun	SE
+Hackjärv	s	60.2461	24.6069	Helsinki sub-region, Nyland	FI		Hakjärvi
+Hak-bekken	a	66.8011	15.3704	Saltdal, Nordland fylke	NO
+Hakabekken	a	60.6879	12.4408	Åsnes, Innlandet fylke	NO
+Hakabrutjern	s	59.7457	11.6909	Aurskog-Høland, Akershus fylke	NO
+Hakadalselva	a	60.1167	10.8500	Nittedal, Akershus fylke	NO
+Hakahuhdankoski	a	60.6445	23.7200	Egentliga Finland	FI
+Hakajoki	a	61.3055	28.9994	Imatra, Södra Karelen	FI
+Hakajärvi	s	60.8969	21.4764	Vakka-Suomi, Egentliga Finland	FI
+Hakajärvi	s	61.9359	23.8844	Ylä-Pirkanmaa, Birkaland	FI
+Hakakarinoja	a	61.0441	21.4531	Rauma, Satakunta	FI
+Hakakrokbekken	a	60.6931	9.9083	Sør-Aurdal, Innlandet fylke	NO
+Hakalammi	s	61.1760	24.5498	Hämeenlinna, Egentliga Tavastland	FI
+Hakalampi	s	60.4389	24.0775	Helsinki sub-region, Nyland	FI
+Hakalampi	s	61.5592	26.4655	Mikkeli, Södra Savolax	FI
+Hakalampi	s	62.0570	25.2928	Jyväskylä, Mellersta Finland	FI
+Hakalampi	s	62.6641	25.7489	Äänekoski, Mellersta Finland	FI
+Hakalampi	s	63.5032	26.0323	Nivala-Haapajärvi, Norra Österbotten	FI
+Hakalampi	s	65.3378	25.6500	Oulu, Norra Österbotten	FI
+Hakalampi	s	67.3752	24.8484	Tunturi-Lappi, Lappland	FI
+Hakalanlammikko	a	62.0960	25.0026	Jämsä, Mellersta Finland	FI
+Hakalanlammit	s	61.4422	25.9433	Lahti, Päijänne-Tavastland	FI
+Hakalanlampi	s	64.1476	28.2916	Kajaani, Kajanaland	FI
+Hakasaarenlampi	s	63.6552	25.0384	Nivala-Haapajärvi, Norra Österbotten	FI
+Hakasjøbekken	a	60.4725	11.8783	Grue, Innlandet fylke	NO
+Hakasjøen	s	60.4734	11.8721	Grue, Innlandet fylke	NO
+Hakaskallbekken	a	60.8444	11.9466	Elverum, Innlandet fylke	NO
+Hakaslampi	s	64.3215	30.0255	Kehys-Kainuu, Kajanaland	FI
+Hakastebekken	a	60.5758	6.9335	Ulvik, Vestland fylke	NO
+Hakasuonlampi	s	65.6948	28.9111	Koillismaa, Norra Österbotten	FI
+Hakatjern	s	60.4781	10.2436	Gran, Innlandet fylke	NO
+Hakatjernet	s	60.6985	12.4416	Åsnes, Innlandet fylke	NO
+Hakatjørni	s	60.4908	8.6973	Nore og Uvdal, Buskerud	NO
+Hakatrotjern	s	60.4993	10.1662	Gran, Innlandet fylke	NO
+Hakavatnet	s	64.6880	12.0684	Høylandet, Trøndelag fylke	NO
+Hakefjelltjønnæ	s	58.7670	7.6449	Åseral, Agder fylke	NO
+Haken	a	53.5195	9.8286	Hamburg	DE
+Hakenbach	a	52.9690	9.4180	Niedersachsen	DE
+Hakesbach	a	51.7000	9.2000	Nordrhein-Westfalen	DE
+Haket	s	66.8006	15.3618	Saltdal, Nordland fylke	NO
+Haketjern	s	59.2056	11.3677	Halden, Østfold fylke	NO
+Haketjern	s	60.4725	10.7217	Hurdal, Akershus fylke	NO
+Hakevassbekken	a	58.5099	7.2096	Hægebostad, Agder fylke	NO
+Haki Oja	a	57.8047	26.7647	Võru län	EE
+Hakinsuonoja	a	61.0403	24.2762	Hämeenlinna, Egentliga Tavastland	FI
+Hakjorsvatnet,austre	s	59.0826	8.6193	Nissedal, Telemark fylke	NO
+Hakkaraisenkari	a	62.8967	29.0806	Joensuu, Norra Karelen	FI
+Hakkaraisenlampi	s	62.6615	29.9355	Joensuu, Norra Karelen	FI
+Hakkaraisenmukka	a	67.8042	25.1204	Tunturi-Lappi, Lappland	FI
+Hakkaranlampi	s	64.3545	29.0194	Kehys-Kainuu, Kajanaland	FI
+Hakkarinoja	a	60.5342	25.1833	Nyland	FI
+Hakkarinoja	a	61.1105	23.1932	Lounais-Pirkanmaa, Birkaland	FI
+Hakkarinpuro	a	62.9608	24.0928	Järviseutu, Södra Österbotten	FI
+Hakkarinriipi	s	66.6351	24.8001	Torniolaakso, Lappland	FI
+Hakkauslampi	s	66.8794	27.5267	Itä-Lappi, Lappland	FI
+Hakkedalsbekkjen	a	58.6635	7.0152	Kvinesdal, Agder fylke	NO
+Hakkelendtjørna	s	61.2881	12.7920	Trysil, Innlandet fylke	NO
+Hakkerudgrovi	a	60.5926	8.4880	Ål, Buskerud	NO
+Hakkeskafttjørna	s	65.1056	13.4280	Grane, Nordland fylke	NO
+Hakkestøbekken	a	62.3791	10.5106	Tynset, Innlandet fylke	NO
+Hakkimbekken	a	60.1675	10.8579	Nittedal, Akershus fylke	NO
+Hakkimtjernet	s	60.1692	10.8518	Nittedal, Akershus fylke	NO
+Hakkionpuro	a	63.2071	25.4216	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakkionpuro	a	63.6333	26.3418	Ylä-Savo, Landskapet Norra Savolax	FI
+Hakkiopuro	a	63.4555	25.4278	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakkloa	s	60.0973	10.6777	Oslo	NO
+Hakklokalven	s	60.1201	10.6773	Oslo	NO
+Hakklokroktjernet	s	60.0971	10.6590	Oslo	NO
+Hakksteinbekken	a	59.5664	8.1621	Vinje, Telemark fylke	NO
+Hakksteintjørn	s	59.5739	8.1523	Vinje, Telemark fylke	NO
+Hakktutjørna	s	63.5536	8.9497	Hitra, Trøndelag fylke	NO
+Hakkuupuro	a	63.2854	28.8312	Joensuu, Norra Karelen	FI
+Hako-Palokki	s	62.2704	27.0318	Pieksämäki, Södra Savolax	FI
+Hako-oja	a	60.8725	23.5451	Egentliga Tavastland	FI
+Hako-oja	a	61.9968	23.7666	Tampere, Birkaland	FI
+Hakojoki	a	61.8538	27.2396	Mikkeli, Södra Savolax	FI
+Hakojoki	a	62.5926	23.7603	Kuusiokunnat, Södra Österbotten	FI
+Hakojoki	a	62.8567	25.8587	Äänekoski, Mellersta Finland	FI
+Hakojoki	a	62.8944	25.1082	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakojoki	a	64.6768	28.8837	Kehys-Kainuu, Kajanaland	FI
+Hakojoki	a	64.8835	28.5540	Kehys-Kainuu, Kajanaland	FI
+Hakojärvi	s	61.2488	25.1873	Lahti, Päijänne-Tavastland	FI
+Hakojärvi	s	61.8764	28.6422	Savonlinna, Södra Savolax	FI
+Hakojärvi	s	61.8810	23.8818	Ylä-Pirkanmaa, Birkaland	FI
+Hakojärvi	s	61.9717	23.8373	Ylä-Pirkanmaa, Birkaland	FI
+Hakojärvi	s	61.9899	23.7170	Tampere, Birkaland	FI
+Hakojärvi	s	62.0145	28.0524	Södra Savolax	FI
+Hakojärvi	s	62.0204	23.6716	Tampere, Birkaland	FI
+Hakojärvi	s	62.0823	23.1875	Luoteis-Pirkanmaa, Birkaland	FI
+Hakojärvi	s	62.2231	22.8987	Luoteis-Pirkanmaa, Birkaland	FI
+Hakojärvi	s	62.6005	23.8727	Kuusiokunnat, Södra Österbotten	FI
+Hakojärvi	s	62.8757	25.8491	Äänekoski, Mellersta Finland	FI
+Hakojärvi	s	62.8972	25.1143	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakojärvi	s	63.0432	25.7333	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakojärvi	s	63.4721	26.6361	Ylä-Savo, Landskapet Norra Savolax	FI
+Hakojärvi	s	64.8995	28.5244	Kehys-Kainuu, Kajanaland	FI
+Hakojärvi	s	64.9666	27.0743	Norra Österbotten	FI
+Hakojärvi	s	65.1805	28.9188	Kehys-Kainuu, Kajanaland	FI
+Hakojärvi	s	66.2114	29.1521	Koillismaa, Norra Österbotten	FI
+Hakokorvankoski	a	65.3533	27.6216	Oulunkaari, Norra Österbotten	FI
+Hakokurubäcken	a	63.8153	23.2562	Kokkola, Mellersta Österbotten	FI
+Hakolahdenselkä	s	61.3842	27.7463	Mikkeli, Södra Savolax	FI
+Hakolammi	s	60.7095	23.6929	Egentliga Tavastland	FI
+Hakolammi	s	61.1361	25.8941	Lahti, Päijänne-Tavastland	FI
+Hakolammi	s	61.6440	23.5689	Tampere, Birkaland	FI
+Hakolammi	s	61.7015	22.4309	Pori, Satakunta	FI
+Hakolammit	s	63.8397	29.9921	Kehys-Kainuu, Kajanaland	FI
+Hakolammit	s	65.4734	29.4562	Kehys-Kainuu, Kajanaland	FI
+Hakolampi	s	61.5279	27.8962	Mikkeli, Södra Savolax	FI
+Hakolampi	s	61.8204	28.1517	Savonlinna, Södra Savolax	FI
+Hakolampi	s	62.1899	29.0404	Savonlinna, Södra Savolax	FI
+Hakolampi	s	62.1905	28.9808	Savonlinna, Södra Savolax	FI
+Hakolampi	s	62.2745	26.8162	Pieksämäki, Södra Savolax	FI
+Hakolampi	s	62.7226	30.5101	Joensuu, Norra Karelen	FI
+Hakolampi	s	62.7762	30.7959	Joensuu, Norra Karelen	FI
+Hakolampi	s	62.9671	27.3758	Kuopio, Landskapet Norra Savolax	FI
+Hakolampi	s	63.1503	27.0228	Kuopio, Landskapet Norra Savolax	FI
+Hakolampi	s	63.2736	29.1254	Joensuu, Norra Karelen	FI
+Hakolampi	s	63.3526	26.5933	Ylä-Savo, Landskapet Norra Savolax	FI
+Hakolampi	s	63.6617	24.9277	Nivala-Haapajärvi, Norra Österbotten	FI
+Hakolampi	s	63.8144	29.2126	Pielisen Karjala, Norra Karelen	FI
+Hakolampi	s	63.8390	30.0006	Kehys-Kainuu, Kajanaland	FI
+Hakolampi	s	64.1196	30.3601	Kehys-Kainuu, Kajanaland	FI
+Hakolampi	s	64.6066	29.5329	Kehys-Kainuu, Kajanaland	FI
+Hakolampi	s	65.1780	28.9137	Kehys-Kainuu, Kajanaland	FI
+Hakolampi	s	65.6809	28.7779	Koillismaa, Norra Österbotten	FI
+Hakolampi	s	65.9822	29.2740	Koillismaa, Norra Österbotten	FI
+Hakolampi	s	66.0403	28.8080	Koillismaa, Norra Österbotten	FI
+Hakolampi	s	66.0690	29.0006	Koillismaa, Norra Österbotten	FI
+Hakolampi	s	66.2327	28.2961	Itä-Lappi, Lappland	FI
+Hakolampi	s	66.4139	28.0936	Itä-Lappi, Lappland	FI
+Hakolatvanselkä	s	62.0770	27.0853	Mikkeli, Södra Savolax	FI
+Hakoluoma	a	62.2135	22.9334	Luoteis-Pirkanmaa, Birkaland	FI
+Hakonen	s	63.9997	28.0984	Kajaani, Kajanaland	FI
+Hakopattaus	a	63.0413	28.7228	Koillis-Savo, Landskapet Norra Savolax	FI
+Hakopuro	a	62.6445	31.3203	Joensuu, Norra Karelen	FI
+Hakopuro	a	62.6560	23.8292	Kuusiokunnat, Södra Österbotten	FI
+Hakopuro	a	63.0492	25.7135	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakopuro	a	63.8432	30.0080	Kehys-Kainuu, Kajanaland	FI
+Hakopuro	a	64.0129	28.0602	Kajaani, Kajanaland	FI
+Hakopuro	a	64.1013	28.5293	Kajaani, Kajanaland	FI
+Hakopuro	a	65.6827	28.8156	Koillismaa, Norra Österbotten	FI
+Hakosalmenjoki	a	63.2619	31.1456		FI
+Hakosalmi	a	61.6872	24.6810	Tampere, Birkaland	FI
+Hakoselkä	s	62.5188	27.5131	Varkaus, Landskapet Norra Savolax	FI
+Hakosjoki	a	62.0082	26.1978	Joutsa, Mellersta Finland	FI
+Hakosjärvi	s	61.8715	25.3825	Jämsä, Mellersta Finland	FI
+Hakosjärvi	s	62.0329	26.1792	Joutsa, Mellersta Finland	FI
+Hakoslampi	s	61.9909	26.7916	Mikkeli, Södra Savolax	FI
+Hakoslampi	s	62.0159	26.1707	Joutsa, Mellersta Finland	FI
+Hakostenjärvi	s	61.2993	25.2730	Lahti, Päijänne-Tavastland	FI
+Hakosuvanto	a	65.1336	25.7292	Oulu, Norra Österbotten	FI
+Haksingbekken	a	62.6975	11.9578	Røros, Trøndelag fylke	NO
+Haksingtjørna	s	62.6987	11.9510	Røros, Trøndelag fylke	NO
+Haksluodonoja	a	64.6418	24.4286	Raahe, Norra Österbotten	FI
+Hakstadbekken	a	63.0226	8.5464	Surnadal, Møre og Romsdal	NO
+Haksteintjønna	s	68.4348	14.6502	Hadsel, Nordland fylke	NO
+Hakswetering	a	52.0667	5.2167	Utrecht	NL
+Haktorttjønna	s	63.6029	10.3176	Indre Fosen, Trøndelag fylke	NO
+Hakulampi	s	62.1103	27.5231	Pieksämäki, Södra Savolax	FI
+Hakulanjärvi	s	60.6964	21.4021	Egentliga Finland	FI
+Hakulilampi	s	60.9925	27.9552	Lappeenranta, Södra Karelen	FI
+Hakulinjoki	a	61.0348	27.9111	Lappeenranta, Södra Karelen	FI
+Hakuninsuonoja	a	63.8682	23.3476	Kokkola, Mellersta Österbotten	FI
+Hakuträsk	s	60.1724	24.2711	Nyland	FI
+Häckelträsk	s	60.2939	24.6585	Helsinki sub-region, Nyland	FI		Häkläjärvi
+Häkinjoki	a	62.5558	25.6347	Äänekoski, Mellersta Finland	FI
+Häkinjärvi	s	62.5225	25.6031	Jyväskylä, Mellersta Finland	FI
+Häkinlampi	s	62.4792	25.7904	Jyväskylä, Mellersta Finland	FI
+Häkkilampi	s	66.6176	27.1446	Itä-Lappi, Lappland	FI
+Häkkioja	a	64.2652	24.6956	Ylivieska, Norra Österbotten	FI
+Häkkisenlampi	s	62.3092	27.3313	Pieksämäki, Södra Savolax	FI
+Häkkisenlampi	s	63.8792	29.5187	Kehys-Kainuu, Kajanaland	FI
+Häkkisenpuro	a	63.8925	29.4896	Kehys-Kainuu, Kajanaland	FI
+Häkkisenpuro	a	64.0354	29.5234	Kehys-Kainuu, Kajanaland	FI
+Häkkäränlampi	s	62.6952	30.5217	Joensuu, Norra Karelen	FI
+Häkkäräpuro	a	62.6747	30.5275	Joensuu, Norra Karelen	FI
+Häkälänjärvi	s	60.6299	27.8240	Kymmenedalen	FI
+Häkäoja	a	64.2643	24.7734	Ylivieska, Norra Österbotten	FI
+Håkabyvatnet	s	70.0295	19.4437	Karlsøy, Troms fylke	NO
+Håkadalselva	a	68.5387	15.2209	Hadsel, Nordland fylke	NO
+Håkalitjørna	s	66.0572	13.7416	Hemnes, Nordland fylke	NO
+Håkamptjørna	s	61.5644	11.9938	Trysil, Innlandet fylke	NO
+Håkamyrelva	a	69.0116	17.4057	Dyrøy, Troms fylke	NO
+Håkarengvatnet	s	66.5770	13.0393	Rødøy, Nordland fylke	NO
+Håkastulelva	a	59.4116	9.4595	Skien, Telemark fylke	NO
+Håkastultjørn	s	59.4160	9.4532	Skien, Telemark fylke	NO
+Håkavikvatnet	s	68.8813	17.6514	Salangen, Troms fylke	NO
+Håkejordelva	a	70.0242	18.9747	Karlsøy, Troms fylke	NO
+Håkekleivbekken	a	58.7846	8.3973	Åmli, Agder fylke	NO
+Håken	s	59.5720	9.9152	Kongsberg, Buskerud	NO
+Håkenstadbekken	a	61.1203	10.6870	Ringsaker, Innlandet fylke	NO
+Håkenstadtjerna	s	60.2970	9.9900	Ringerike, Buskerud	NO
+Håkenstjernet	s	60.2452	10.9020	Nannestad, Akershus fylke	NO
+Håkilsætervatnet	s	64.5391	11.3651	Namsos, Trøndelag fylke	NO
+Håkje	s	59.9972	8.3969	Tinn, Telemark fylke	NO
+Håkjerringbekken	a	68.9135	15.5491	Andøy, Nordland fylke	NO
+Håkjerringelva	a	69.6306	19.7171	Tromsø, Troms fylke	NO
+Håkkåsteinelva	a	63.0382	8.3178	Surnadal, Møre og Romsdal	NO
+Håkkåsvatnet	s	62.8607	8.2117	Tingvoll, Møre og Romsdal	NO
+Håkkåtjønna	s	62.5853	10.4299	Tynset, Innlandet fylke	NO
+Håkodalselva	a	62.4637	8.6374	Sunndal, Møre og Romsdal	NO
+Håkodalsvatnet,nordre	s	58.7821	8.2942	Åmli, Agder fylke	NO
+Håkodalsåna	a	58.7299	8.2964	Åmli, Agder fylke	NO
+Håkonbekken	a	61.7610	9.6702	Sel, Innlandet fylke	NO
+Håkonhalsvatnet	s	67.9993	15.6676	Hamarøy, Nordland fylke	NO
+Håkonsbekken	a	61.7292	9.7116	Nord-Fron, Innlandet fylke	NO
+Håkontjern	s	60.9871	9.3498	Nord-Aurdal, Innlandet fylke	NO
+Håkontjørna	s	65.2431	12.5216	Bindal, Nordland fylke	NO
+Håkontjørnan	s	60.4356	7.9268	Hol, Buskerud	NO
+Håkontjørnbekken	a	60.4378	7.8898	Hol, Buskerud	NO
+Håkontjørne,l	s	60.4599	7.9154	Hol, Buskerud	NO
+Håkontjørne,store	s	60.4636	7.9166	Hol, Buskerud	NO
+Håkosfladan	s	63.3614	21.3973	Vaasa, Österbotten	FI
+Håkosjön	s	62.1810	21.3798	Österbotten	FI
+Håkovatnet	s	59.9968	5.5588	Tysnes, Vestland fylke	NO
+Håkrevatnet	s	58.7665	7.1173	Kvinesdal, Agder fylke	NO
+Håkåbekken	a	61.7332	9.6881	Nord-Fron, Innlandet fylke	NO
+Håkåplassbekken	a	62.9420	7.7412	Gjemnes, Møre og Romsdal	NO
+Håkårsbekken	a	62.7400	9.5774	Oppdal, Trøndelag fylke	NO
+Håkårstjønna	s	62.7329	9.6254	Oppdal, Trøndelag fylke	NO
+Håkåstadbekken	a	61.8840	9.0723	Vågå, Innlandet fylke	NO
+Håkåstjønna	s	64.4677	12.2064	Grong, Trøndelag fylke	NO
+Håkåsæterelva	a	61.4517	9.7240	Sør-Fron, Innlandet fylke	NO
+Håkåsætervatnet	s	61.4300	9.7230	Sør-Fron, Innlandet fylke	NO
+Håkåtjønna	s	62.2942	11.4633	Tolga, Innlandet fylke	NO
+Nedre Håkodalsvatnet	s	62.4677	8.6668	Sunndal, Møre og Romsdal	NO
+Øvre Håkodalsvatnet	s	62.4846	8.6892	Sunndal, Møre og Romsdal	NO
+Hakabygget	o	57.4124	14.2117	Tofteryd, Vaggeryds kommun	SE
+Hakafors	o	56.3645	14.8821	Tingsås, Tingsryds kommun	SE
+Hakafors	o	56.9406	14.4554	Hjortsberga, Alvesta kommun	SE
+Hakagården	o	56.9408	14.4477	Hjortsberga, Alvesta kommun	SE
+Hakared	o	57.2369	12.6745	Karl Gustav, Varbergs kommun	SE
+Hakarp	o	56.2017	15.1309	Bräkne-Hoby, Ronneby kommun	SE
+Hakarp	o	57.1968	13.5103	Reftele, Gislaveds kommun	SE
+Hakarp	o	57.7948	14.3091	Hakarp, Jönköpings kommun	SE
+Hakaslätt	o	57.0573	12.5863	Köinge, Falkenbergs kommun	SE
+Hakatorp	o	57.0078	14.4569	Slätthög, Alvesta kommun	SE
+Hakatorp	o	57.2287	12.6397	Karl Gustav, Varbergs kommun	SE
+Hakebo	o	58.0814	14.7735	Linderås, Tranås kommun	SE
+Hakebol	o	57.9693	11.8205	Jörlanda, Stenungsunds kommun	SE
+Haken	o	55.9094	12.7232	Sankt Ibb, Landskrona kommun	SE
+Haken	o	56.6505	16.6367	Norra Möckleby, Mörbylånga kommun	SE
+Haken	o	58.9508	11.1305	Skee, Strömstads kommun	SE
+Hakenäs	o	58.0575	11.8036	Norum, Stenungsunds kommun	SE
+Hakered	o	57.8533	11.9645	Rödbo, Göteborgs kommun	SE
+Hakerud	o	58.5185	12.2100	Frändefors, Vänersborgs kommun	SE
+Hakeröd	o	58.5393	11.2989	Kville, Tanums kommun	SE
+Hakesta	o	63.1736	17.3587	Multrå, Sollefteå kommun	SE
+Hakestad	o	57.0502	12.5975	Köinge, Falkenbergs kommun	SE
+Haketorp	o	56.9729	14.8961	Gårdsby, Växjö kommun	SE
+Haketorp	o	58.0239	11.6276	Stenkyrka, Tjörns kommun	SE
+Haketorp	o	58.2340	13.5229	Ugglum, Falköpings kommun	SE
+Haketorp	o	59.3689	15.7588	Götlunda, Arboga kommun	SE
+Hakkanen	o	66.0084	23.4567	Karl Gustav, Haparanda kommun	SE
+Hakkas	o	66.0084	23.4567	Karl Gustav, Haparanda kommun	SE
+Haknäs	o	59.7213	17.7075	Vassunda, Knivsta kommun	SE
+Hakriset	o	59.9157	17.6927	Vaksala, Uppsala kommun	SE
+Haksered	o	57.1510	12.5763	Rolfstorp, Varbergs kommun	SE
+Haksliden	o	58.3825	11.4617	Brastad, Lysekils kommun	SE
+Hakstad	o	56.6775	14.0105	Pjätteryd, Älmhults kommun	SE
+Haktorpet	o	59.6090	14.0569	Brattfors, Filipstads kommun	SE
+Hakunge	o	59.5423	18.2692	Össeby-Garn, Vallentuna kommun	SE
+Hakuse	o	57.4553	18.2103	Sanda, Gotland kommun	SE
+Hakuse	o	57.5051	18.4238	Björke, Gotland kommun	SE
+Hakvik	o	61.0846	17.1418	Skog, Söderhamns kommun	SE
+Hakvinsbodarna	o	63.2093	16.2786	Ragunda kommun	SE
+Häktebo	o	60.1977	17.4055	Tierp, Tierps kommun	SE
+Håka	o	60.2015	12.7271	Östmark, Torsby kommun	SE
+Håkabacken	o	62.5185	15.6584	Borgsjö, Ånge kommun	SE
+Håkabo	o	57.8237	13.3138	Södra Ving, Ulricehamns kommun	SE
+Håkabodarna	o	63.7576	15.0442	Gåxsjö, Strömsunds kommun	SE
+Håkabodarna	o	63.9272	14.8729	Laxsjö, Krokoms kommun	SE
+Håkabrännan	o	63.2352	15.9978	Ragunda kommun	SE
+Håkadal	o	58.8947	14.7929	Askersund, Askersunds kommun	SE
+Håkafot	o	64.3914	14.3783	Frostviken, Strömsunds kommun	SE
+Håkagrubban	o	63.3538	19.1698	Grundsunda, Örnsköldsviks kommun	SE
+Håkagården	o	57.7221	13.5012	Gällstad, Ulricehamns kommun	SE
+Håkahemmet	o	57.9633	13.7981	Sandhem, Mullsjö kommun	SE
+Håkahemmet	o	58.2563	14.1540	Norra Fågelås, Hjo kommun	SE
+Håkaloken	o	63.3057	13.9452	Mattmar, Åre kommun	SE
+Håkan-Bengtsgården	o	58.4331	12.7696	Tun, Lidköpings kommun	SE
+Håkan-Janssättern	o	59.8736	12.8818	Gräsmark, Sunne kommun	SE
+Håkan-Larsgården	o	58.2840	13.0987	Fyrunga, Vara kommun	SE
+Håkan-Larsgården	o	58.3662	12.7675	Håle, Grästorps kommun	SE
+Håkan-Månsgården	o	58.2526	12.9392	Vara kommun	SE
+Håkan-Månsgården	o	58.2722	13.2450	Norra Vånga, Vara kommun	SE
+Håkan-Svensgården	o	58.4567	13.4818	Ledsjö, Götene kommun	SE
+Håkan-Uddsgården	o	58.3050	13.7082	Häggum, Skövde kommun	SE
+Håkanbo	o	61.1217	16.6412	Hanebo, Söderhamns kommun	SE
+Håkanbo	o	61.1291	16.5830	Hanebo, Bollnäs kommun	SE
+Håkanbo	o	61.1316	16.6651	Skog, Söderhamns kommun	SE
+Håkanbodarna	o	63.1612	14.9605	Kyrkås, Östersunds kommun	SE
+Håkanbol	o	58.8109	17.1149	Svärta, Nyköpings kommun	SE
+Håkanbol	o	59.1833	14.3500	Degerfors kommun	SE
+Håkanbol	o	59.8418	13.7615	Sunnemo, Hagfors kommun	SE
+Håkanbol	o	59.9332	13.6554	Norra Råda, Hagfors kommun	SE
+Håkanbäck	o	58.5574	16.7744	Jonsberg, Norrköpings kommun	SE
+Håkangården	o	60.8164	12.6991	Norra Finnskoga, Torsby kommun	SE
+Håkanhult	o	57.4336	12.9770	Holsljunga, Svenljunga kommun	SE
+Håkankila	o	57.5482	12.3940	Sätila, Marks kommun	SE
+Håkankila	o	58.8546	14.1684	Hova, Gullspångs kommun	SE
+Håkanköp	o	56.0172	13.8752	Djurröd, Kristianstads kommun	SE
+Håkanköp	o	56.0193	13.8513	Äsphult, Hässleholms kommun	SE
+Håkannäs	o	59.0483	14.1811	Rudskoga, Kristinehamns kommun	SE
+Håkanryd	o	56.0926	14.5329	Ivetofta, Bromölla kommun	SE
+Håkanryds gård	o	56.0917	14.5511	Ivetofta, Bromölla kommun	SE
+Håkans	o	56.2113	14.1676	Hjärsås, Östra Göinge kommun	SE
+Håkansberg	o	58.9764	16.4849	Lerbo, Katrineholms kommun	SE
+Håkansberg	o	59.4184	18.6902	Värmdö kommun	SE
+Håkansberg	o	59.7427	18.2020	Gottröra, Norrtälje kommun	SE
+Håkansberg	o	61.9495	15.5890	Färila, Ljusdals kommun	SE
+Håkansbo	o	59.9278	17.0085	Vittinge, Heby kommun	SE
+Håkansbo	o	60.3528	17.9441	Österlövsta, Tierps kommun	SE
+Håkansboda	o	59.7000	14.9167	Nora kommun	SE
+Håkansboda	o	59.7223	15.1985	Linde, Lindesbergs kommun	SE
+Håkansborg	o	55.6346	14.2316	Rörum, Simrishamns kommun	SE
+Håkansborg	o	56.6611	14.1172	Pjätteryd, Älmhults kommun	SE
+Håkansbygget	o	57.5251	14.1809	Byarum, Vaggeryds kommun	SE
+Håkansbäck	o	56.6303	15.3399	Ljuder, Lessebo kommun	SE
+Håkansdal	o	56.4031	14.9492	Tingsås, Tingsryds kommun	SE
+Håkansdal	o	56.6112	15.3802	Ljuder, Lessebo kommun	SE
+Håkansdal	o	57.7448	11.9335	Tuve, Göteborgs kommun	SE
+Håkansgård	o	56.8734	14.5408	Alvesta kommun	SE
+Håkansgård	o	56.8840	12.6253	Årstad, Falkenbergs kommun	SE
+Håkansgård	o	56.9697	12.4416	Morup, Falkenbergs kommun	SE
+Håkansgård	o	57.1680	13.6679	Bredaryd, Värnamo kommun	SE
+Håkansgård	o	62.8136	15.0605	Revsund, Bräcke kommun	SE
+Håkansgård	o	63.0147	14.6134	Näs, Östersunds kommun	SE
+Håkansgården	o	56.7168	14.9552	Östra Torsås, Växjö kommun	SE
+Håkansgården	o	56.7584	14.8299	Tävelsås, Växjö kommun	SE
+Håkansgården	o	56.7685	14.8696	Östra Torsås, Växjö kommun	SE
+Håkansgården	o	56.8503	15.0407	Furuby, Växjö kommun	SE
+Håkansgården	o	56.9872	14.8840	Söraby, Växjö kommun	SE
+Håkansgården	o	57.2516	13.4804	Villstad, Gislaveds kommun	SE
+Håkansgården	o	57.3595	15.0412	Myresjö, Vetlanda kommun	SE
+Håkansgården	o	57.3846	15.3141	Alseda, Vetlanda kommun	SE
+Håkansgården	o	57.4258	15.1354	Vetlanda kommun	SE
+Håkansgården	o	57.4635	13.0593	Revesjö, Svenljunga kommun	SE
+Håkansgården	o	57.4645	15.0691	Vetlanda kommun	SE
+Håkansgården	o	57.4656	15.1064	Vetlanda kommun	SE
+Håkansgården	o	57.5114	14.9085	Björkö, Vetlanda kommun	SE
+Håkansgården	o	57.7906	14.9962	Askeryd, Aneby kommun	SE
+Håkansgården	o	57.8062	13.1122	Rångedala, Borås kommun	SE
+Håkansgården	o	58.0258	13.1626	Skölvene, Herrljunga kommun	SE
+Håkansgården	o	58.0858	12.8879	Eggvena, Herrljunga kommun	SE
+Håkansgården	o	58.1097	12.6081	Magra, Alingsås kommun	SE
+Håkansgården	o	58.2961	13.7341	Stenstorp, Falköpings kommun	SE
+Håkansgården	o	58.3631	12.6544	Ås, Grästorps kommun	SE
+Håkansgården	o	58.4321	13.6573	Eggby, Skara kommun	SE
+Håkansgården	o	58.5123	13.7589	Berg, Skövde kommun	SE
+Håkansgården	o	58.5436	13.0293	Skalunda, Lidköpings kommun	SE
+Håkansgården	o	59.2111	15.2955	Gällersta, Örebro kommun	SE
+Håkansheden	o	60.5358	13.0989	Dalby, Torsby kommun	SE
+Håkanshult	o	56.7500	13.5000	Ljungby kommun	SE
+Håkanslund	o	58.6176	14.0434	Hjälstad, Töreboda kommun	SE
+Håkanslund	o	59.3082	16.4483	Husby-Rekarne, Eskilstuna kommun	SE
+Håkansmåla	o	56.8301	16.2737	Åby, Kalmar kommun	SE
+Håkansnäs	o	57.2393	13.8340	Kulltorp, Gnosjö kommun	SE
+Håkansro	o	56.2651	15.9255	Kristianopel, Karlskrona kommun	SE
+Håkansro	o	58.4515	13.7077	Öglunda, Skara kommun	SE
+Håkansta	o	63.0897	14.7949	Brunflo, Östersunds kommun	SE
+Håkansta	o	63.1280	14.2982	Marby, Åre kommun	SE
+Håkanstorp	o	55.5214	13.3348	Börringe, Svedala kommun	SE
+Håkanstorp	o	55.5975	13.0445	Malmö kommun	SE
+Håkanstorp	o	55.9533	12.9318	Ottarp, Helsingborg kommun	SE
+Håkanstorp	o	56.5379	15.0038	Tingsås, Tingsryds kommun	SE
+Håkanstorp	o	56.5870	13.1431	Veinge, Laholms kommun	SE
+Håkanstorp	o	56.6336	15.2689	Älmeboda, Tingsryds kommun	SE
+Håkanstorp	o	56.7003	14.9764	Nöbbele, Växjö kommun	SE
+Håkanstorp	o	57.1416	12.4605	Rolfstorp, Varbergs kommun	SE
+Håkanstorp	o	57.2995	13.8700	Kulltorp, Gnosjö kommun	SE
+Håkanstorp	o	57.4044	14.6458	Sävsjö kommun	SE
+Håkanstorp	o	57.4075	15.5323	Järeda, Hultsfreds kommun	SE
+Håkanstorp	o	57.9064	14.9227	Marbäck, Aneby kommun	SE
+Håkanstorp	o	58.0558	14.9386	Säby, Tranås kommun	SE
+Håkanstorp	o	58.1367	14.8610	Trehörna, Ödeshögs kommun	SE
+Håkanstorp	o	58.4543	14.2477	Ransberg, Tibro kommun	SE
+Håkanstorp	o	58.6021	13.6766	Lugnås, Mariestads kommun	SE
+Håkanstorp	o	59.0328	16.0223	Västra Vingåker, Vingåkers kommun	SE
+Håkanstorp	o	59.6849	16.2177	Sura, Surahammars kommun	SE
+Håkanstå	o	62.4030	17.2781	Sundsvall, Sundsvalls kommun	SE
+Håkansvallen	o	62.3146	14.1790	Vemdalen, Härjedalens kommun	SE
+Håkansön	o	65.4147	21.5085	Norrfjärden, Piteå kommun	SE
+Håkantorp	o	55.7833	13.0065	Västra Karaby, Kävlinge kommun	SE
+Håkantorp	o	55.7998	13.4566	Hurva, Eslövs kommun	SE
+Håkantorp	o	55.8493	13.4998	Bosjökloster, Höörs kommun	SE
+Håkantorp	o	55.9839	13.1734	Konga, Svalövs kommun	SE
+Håkantorp	o	56.1079	13.4687	Västra Torup, Hässleholms kommun	SE
+Håkantorp	o	56.1571	12.8041	Kattarp, Helsingborg kommun	SE
+Håkantorp	o	56.2072	12.6098	Väsby, Höganäs kommun	SE
+Håkantorp	o	56.2337	14.6355	Jämshög, Olofströms kommun	SE
+Håkantorp	o	56.2854	15.5034	Fridlevstad, Karlskrona kommun	SE
+Håkantorp	o	56.9105	13.8329	Angelstad, Ljungby kommun	SE
+Håkantorp	o	57.1027	13.2626	Södra Hestra, Gislaveds kommun	SE
+Håkantorp	o	57.2331	13.8383	Bredaryd, Värnamo kommun	SE
+Håkantorp	o	57.7387	13.2951	Tvärred, Ulricehamns kommun	SE
+Håkantorp	o	57.8148	13.3976	Ulricehamn, Ulricehamns kommun	SE
+Håkantorp	o	57.8818	13.1715	Fänneslunda, Ulricehamns kommun	SE
+Håkantorp	o	58.1204	15.6842	Tjärstad, Kinda kommun	SE
+Håkantorp	o	58.2559	13.5985	Håkantorp, Falköpings kommun	SE
+Håkantorp	o	58.2801	15.6656	Vist, Linköpings kommun	SE
+Håkantorp	o	58.3057	12.9129	Levene, Vara kommun	SE
+Håkantorp	o	58.4616	16.7971	Rönö, Norrköpings kommun	SE
+Håkantorp	o	58.4745	13.7802	Berg, Skövde kommun	SE
+Håkantorp	o	58.8502	14.7902	Askersund, Askersunds kommun	SE
+Håkantorp	o	58.8556	15.1431	Lerbäck, Askersunds kommun	SE
+Håkantorp	o	60.1928	12.6785	Lekvattnet, Torsby kommun	SE
+Håkantorpet	o	56.2590	15.6316	Rödeby, Karlskrona kommun	SE
+Håkantorpet	o	56.4285	14.4656	Örkened, Osby kommun	SE
+Håkantorpet	o	56.4329	14.3473	Örkened, Osby kommun	SE
+Håkantorpet	o	56.4464	14.4502	Örkened, Osby kommun	SE
+Håkantorpsmölla	o	56.0970	13.4369	Västra Torup, Hässleholms kommun	SE
+Håkantorpsskogen	o	58.8382	14.7724	Askersund, Askersunds kommun	SE
+Håkarp	o	57.5185	15.2650	Edshult, Eksjö kommun	SE
+Håkas	o	59.2956	14.7350	Karlskoga kommun	SE
+Håkas	o	61.9916	15.9965	Ljusdal, Ljusdals kommun	SE
+Håkasätern	o	61.0110	12.6576	Norra Finnskoga, Torsby kommun	SE
+Håkatorpet	o	63.1239	16.4387	Ragunda kommun	SE
+Håkatorpet	o	63.1588	16.1526	Ragunda kommun	SE
+Håkatorpet	o	63.3312	15.1597	Lit, Östersunds kommun	SE
+Håkaviken	o	63.3085	14.7834	Lit, Östersunds kommun	SE
+Håkbo	o	61.6422	16.1412	Järvsö, Ljusdals kommun	SE
+Håkeby	o	58.7507	11.2655	Tanum, Tanums kommun	SE
+Håkebytorp	o	58.7498	11.2874	Tanum, Tanums kommun	SE
+Håkegården	o	58.6573	11.8685	Sanne, Munkedals kommun	SE
+Håkegården	o	58.7736	11.5500	Naverstad, Tanums kommun	SE
+Håkentorp	o	57.0846	13.5911	Kållerstad, Gislaveds kommun	SE
+Håkentorp	o	57.1520	13.6737	Bredaryd, Värnamo kommun	SE
+Håkentorp	o	57.4105	13.8585	Åsenhöga, Gnosjö kommun	SE
+Håkentorp	o	57.9597	13.1064	Hov, Herrljunga kommun	SE
+Håkentorp	o	58.0447	13.2348	Eriksberg, Herrljunga kommun	SE
+Håkerud	o	58.8890	12.5950	Ånimskog, Åmåls kommun	SE
+Håkerud	o	58.9180	12.4890	Ånimskog, Åmåls kommun	SE
+Håkerud	o	59.9759	12.7094	Gunnarskog, Arvika kommun	SE
+Håkes	o	61.3260	16.7489	Mo, Söderhamns kommun	SE
+Håkesbacken	o	61.3304	16.7332	Mo, Söderhamns kommun	SE
+Håkesgård	o	57.2225	12.4281	Stamnared, Varbergs kommun	SE
+Håkesgården	o	58.2810	13.0516	Skarstad, Vara kommun	SE
+Håkesgården	o	58.3237	13.2887	Vinköl, Skara kommun	SE
+Håkheden	o	60.1331	12.9844	Fryksände, Torsby kommun	SE
+Håkmark	o	63.9203	20.2026	Umeå kommun	SE
+Håknabo	o	56.4833	16.0500	Kalmar kommun	SE
+Håknabo	o	56.6554	16.1139	Ljungby, Kalmar kommun	SE
+Håknabygget	o	57.1278	13.5581	Reftele, Gislaveds kommun	SE
+Håknaböke	o	56.8653	13.3077	Femsjö, Hylte kommun	SE
+Håknahult	o	57.1422	14.6303	Berg, Växjö kommun	SE
+Håknamåla	o	56.7870	15.5979	Algutsboda, Emmaboda kommun	SE
+Håknamålen	o	56.8339	15.7201	Hälleberga, Nybro kommun	SE
+Håknarp	o	57.5965	14.0628	Byarum, Vaggeryds kommun	SE
+Håknarp	o	57.7245	14.7099	Norra Solberga, Nässjö kommun	SE
+Håknarp	o	57.7833	14.7167	Flisby, Nässjö kommun	SE
+Håknarp	o	57.8285	14.5166	Järsnäs, Jönköpings kommun	SE
+Håknarp	o	57.8706	13.9338	Habo kommun	SE
+Håknarp	o	57.9010	14.4450	Skärstad, Jönköpings kommun	SE
+Håknarp	o	57.9322	14.3455	Ölmstad, Jönköpings kommun	SE
+Håknaryd	o	57.0113	13.3619	Långaryd, Hylte kommun	SE
+Håknatorp	o	57.2428	14.5594	Hjälmseryd, Sävsjö kommun	SE
+Håknebo	o	56.4889	16.0594	Halltorp, Kalmar kommun	SE
+Håknehult	o	56.7426	13.4898	Vrå, Ljungby kommun	SE
+Håknorrbo	o	61.7646	16.5773	Delsbo, Hudiksvalls kommun	SE
+Håknäs	o	59.0891	17.6099	Ytterjärna, Södertälje kommun	SE
+Håknäs	o	59.7927	18.9614	Vätö, Norrtälje kommun	SE
+Håknäs	o	63.5759	19.6378	Nordmaling, Nordmalings kommun	SE
+Håknäs	o	63.8229	19.7895	Vännäs kommun	SE
+Håknäs Backen	o	63.5833	19.6667	Nordmalings kommun	SE
+Håknäsbacken	o	63.5744	19.6831	Nordmaling, Nordmalings kommun	SE
+Håknäsbacken	o	63.5752	19.7199	Nordmaling, Umeå kommun	SE
+Håknäsberg	o	59.7868	18.9333	Vätö, Norrtälje kommun	SE
+Håkonebyn	o	58.5785	12.5187	Bolstad, Melleruds kommun	SE
+Håkstorp	o	59.1195	18.0203	Västerhaninge, Haninge kommun	SE
+Håksätter	o	58.7502	17.2380	Tystberga, Nyköpings kommun	SE
+Håktorp	o	60.0452	12.7480	Gräsmark, Sunne kommun	SE
+Håkulla	o	57.4255	11.9816	Onsala, Kungsbacka kommun	SE
+Håkulla	o	57.5512	12.0826	Tölö, Kungsbacka kommun	SE
+Håkullen	o	57.4670	12.6571	Skene, Marks kommun	SE
+Håkviken	o	58.5543	15.4683	Ljung, Linköpings kommun	SE
+Håkälla	o	57.4490	12.3757	Förlanda, Kungsbacka kommun	SE
+Håkängen	o	58.0962	14.0730	Daretorp, Tidaholms kommun	SE
+Lilla Håkantorp	o	58.8497	14.7811	Askersund, Askersunds kommun	SE
+Nedre Håkansboda	o	59.6905	14.9263	Järnboås, Nora kommun	SE
+Nedre Håktorp	o	60.0446	12.7687	Gräsmark, Sunne kommun	SE
+Norra Håkanbol	o	59.1847	14.3837	Nysund, Degerfors kommun	SE
+Norra Håkerud	o	59.4445	11.8238	Västra Fågelvik, Årjängs kommun	SE
+Stora Håknäs	o	59.0880	17.6151	Ytterjärna, Södertälje kommun	SE
+Södra Håkanbol	o	59.1787	14.3831	Nysund, Degerfors kommun	SE
+Södra Håkerud	o	59.4421	11.8260	Västra Fågelvik, Årjängs kommun	SE
+Östra Håknäs	o	59.0885	17.6176	Ytterjärna, Södertälje kommun	SE
+Övre Håkansboda	o	59.6926	14.9357	Järnboås, Nora kommun	SE
+Hakadal	o	60.1215	10.8240	Nittedal, Akershus fylke	NO
+Hakahuhdanmaa	o	61.2981	23.0720	Lounais-Pirkanmaa, Birkaland	FI
+Hakala	o	60.6130	24.8695	Helsinki sub-region, Nyland	FI
+Hakalanniemi	o	61.0189	24.4379	Hämeenlinna, Egentliga Tavastland	FI
+Hakalanperä	o	62.0962	24.9988	Jämsä, Mellersta Finland	FI
+Hakali	o	62.0539	29.3660	Savonlinna, Södra Savolax	FI
+Hakamäki	o	60.3533	23.0992	Egentliga Finland	FI
+Hakannurkka	o	60.5809	25.7599	Porvoo, Nyland	FI
+Hakasaari	o	63.6582	25.0283	Nivala-Haapajärvi, Norra Österbotten	FI
+Hakasuo	o	64.4052	27.5115	Kajaani, Kajanaland	FI
+Hakavik	o	59.6333	9.9333	Øvre Eiker, Buskerud	NO
+Hakimäki	o	61.0437	24.2428	Hämeenlinna, Egentliga Tavastland	FI
+Hakkala	o	60.1333	23.0117	Egentliga Finland	FI
+Hakkarala	o	63.0500	25.1167	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakkaraniemi	o	63.3567	24.9339	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Hakkari	o	60.5747	25.2321	Nyland	FI
+Hakkari	o	61.3378	23.7648	Tampere, Birkaland	FI
+Hakkari	o	63.0833	27.9333	Kuopio, Landskapet Norra Savolax	FI
+Hakkenpää	o	60.5061	21.6009	Vakka-Suomi, Egentliga Finland	FI
+Hakkila	o	61.1063	23.5902	Etelä-Pirkanmaa, Birkaland	FI
+Hakkila	o	61.2713	23.6811	Tampere, Birkaland	FI
+Hakkinen	o	60.4881	22.3948	Turku, Egentliga Finland	FI
+Hakkloa	o	60.1000	10.6667	Oslo	NO
+Hakkola	o	62.5497	22.7247	Seinäjoki, Södra Österbotten	FI
+Hakkstabben	o	70.2785	23.1225	Alta, Finnmark fylke	NO
+Hakmanninkylä	o	61.4737	29.1686	Imatra, Södra Karelen	FI
+Hakoinen	o	60.8547	24.6128	Hämeenlinna, Egentliga Tavastland	FI
+Hakoinen	o	60.8569	21.4569	Vakka-Suomi, Egentliga Finland	FI
+Hakojärvi	o	62.6054	23.9104	Kuusiokunnat, Södra Österbotten	FI
+Hakokylä	o	64.6683	25.7477	Oulu, Norra Österbotten	FI
+Hakokylä	o	64.6843	28.9109	Kehys-Kainuu, Kajanaland	FI
+Hakola	o	62.8778	25.8293	Äänekoski, Mellersta Finland	FI
+Hakola	o	63.1638	22.8329	Seinäjoki, Södra Österbotten	FI
+Hakola	o	65.6000	27.1167	Oulunkaari, Norra Österbotten	FI
+Hakolahti	o	60.9909	23.8087	Birkaland	FI
+Hakolanloukko	o	62.8209	22.5653	Seinäjoki, Södra Österbotten	FI
+Hakolanmäki	o	62.9052	23.2595	Seinäjoki, Södra Österbotten	FI
+Hakomäki	o	62.6615	23.8217	Kuusiokunnat, Södra Österbotten	FI
+Hakomäki	o	62.8888	28.0607	Kuopio, Landskapet Norra Savolax	FI
+Hakoniemi	o	63.4500	26.2500	Ylä-Savo, Landskapet Norra Savolax	FI
+Hakoniemi	o	63.7266	26.7602	Ylä-Savo, Landskapet Norra Savolax	FI
+Hakopatteus	o	62.9975	28.8425	Koillis-Savo, Landskapet Norra Savolax	FI
+Hakoperä	o	64.6449	25.4628	Oulu, Norra Österbotten	FI
+Hakoperä	o	64.6586	25.0719	Raahe, Norra Österbotten	FI
+Hakosilta	o	60.9306	25.5167	Lahti, Päijänne-Tavastland	FI
+Hakosuo	o	62.1311	30.3680	Keski-Karjala, Norra Karelen	FI
+Hakovaara	o	62.7724	30.8036	Joensuu, Norra Karelen	FI
+Hakula	o	60.5308	22.4289	Turku, Egentliga Finland	FI
+Hakula	o	60.7016	21.4153	Vakka-Suomi, Egentliga Finland	FI
+Hakulila	o	61.0427	27.9038	Lappeenranta, Södra Karelen	FI
+Hakulinranta	o	65.3302	26.6579	Oulunkaari, Norra Österbotten	FI
+Hakumäki	o	60.9813	24.5934	Hämeenlinna, Egentliga Tavastland	FI
+Hakuni	o	61.1432	22.9004	Pori, Satakunta	FI
+Hakuni	o	62.5660	22.2951	Seinäjoki, Södra Österbotten	FI
+Hakuninmäki	o	61.3368	22.1466	Satakunta	FI
+Hakuperä	o	63.9796	24.8910	Nivala-Haapajärvi, Norra Österbotten	FI
+Hakvåg	o	67.9436	15.2247	Steigen, Nordland fylke	NO
+Haxböle	o	60.4121	25.5422	Porvoo, Nyland	FI		Haksi
+Häkkilä	o	62.0456	27.0415	Mikkeli, Södra Savolax	FI
+Häkkilä	o	62.5059	26.6555	Sisä-Savo, Landskapet Norra Savolax	FI
+Häkkilä	o	62.7867	25.4592	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Häkkilä	o	63.7871	24.1795	Kaustinen, Mellersta Österbotten	FI
+Häkkilä	o	63.8167	29.0167	Pielisen Karjala, Norra Karelen	FI
+Häkkilänniemi	o	64.0916	29.6533	Kehys-Kainuu, Kajanaland	FI
+Häkkiskylä	o	62.0975	24.7135	Keuruu, Mellersta Finland	FI
+Häkälä	o	60.6074	27.7977	Kotka-Hamina, Kymmenedalen	FI
+Häkälä	o	61.1333	26.6000	Kouvola, Kymmenedalen	FI
+Häkämäki	o	60.8846	26.8434	Kouvola, Kymmenedalen	FI
+Häkänen	o	60.8942	27.8121	Lappeenranta, Södra Karelen	FI
+Häkänkulma	o	60.9431	26.5418	Kymmenedalen	FI
+Håkansarv	o	59.9667	22.9500	Raaseporin, Nyland	FI
+Håkaringen	o	66.5833	13.0500	Rødøy, Nordland fylke	NO
+Håkavik	o	59.8029	10.4946	Asker, Akershus fylke	NO
+Håkavik	o	68.8753	17.5869	Salangen, Troms fylke	NO
+Håkavikberget	o	59.0577	10.2275	Larvik, Vestfold fylke	NO
+Håkonhals	o	68.0024	15.6954	Hamarøy, Nordland fylke	NO
+Håkonshella	o	60.3452	5.1787	Bergen, Vestland fylke	NO
+Håkånes	o	59.9333	8.8333	Tinn, Telemark fylke	NO
+Håkøy	o	69.6500	18.8333	Tromsø, Troms fylke	NO
+Håkøybotn	o	69.6308	18.7267	Tromsø, Troms fylke	NO
+Hakalahti	v	65.7366	23.7114	Nedertorneå, Haparanda kommun	SE
+Hakaviken	v	60.9103	13.9690	Venjan, Mora kommun	SE
+Hake fjord	v	57.6563	11.7460	Styrsö, Göteborgs kommun	SE
+Hake fjord	v	57.9547	11.6989	Solberga, Kungälvs kommun	SE
+Hake fjord	v	57.9831	11.7152	Valla, Tjörns kommun	SE
+Hakviken	v	60.8205	14.2515	Venjan, Mora kommun	SE
+Häktmakarekroken	v	58.2651	17.0191	Gryt, Valdemarsviks kommun	SE
+Häktviken	v	64.8990	15.9100	Vilhelmina kommun	SE
+Håkansbergstjärnen	v	61.9502	15.5991	Färila, Ljusdals kommun	SE
+Håkansöfjärden	v	65.3863	21.5328	Norrfjärden, Piteå kommun	SE
+Håkaviken	v	63.3095	14.7801	Lit, Östersunds kommun	SE
+Håkaviken	v	63.9551	20.4063	Sävar, Umeå kommun	SE
+Håkevik	v	58.7404	13.6743	Torsö, Mariestads kommun	SE
+Håkullspungen	v	56.8441	13.6140	Odensjö, Ljungby kommun	SE
+Lilla Håkeviken	v	58.8679	13.8622	Torsö, Mariestads kommun	SE
+Stora Håkeviken	v	58.8725	13.8694	Torsö, Mariestads kommun	SE

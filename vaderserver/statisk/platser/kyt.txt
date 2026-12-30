@@ -1,0 +1,102 @@
+Kytayiv	T	50.3698	30.5423	Kyiv City	UA	5000
+Kytmanovo	T	53.4607	85.4475	Altaj	RU	4183
+Kyttälä	T	61.4984	23.7694	Birkaland	FI	3399
+Kytayhorod	T	48.9005	34.4473	Dnipropetrovsk	UA	2445
+Kytlym	T	59.4996	59.2020	Sverdlovsk	RU	872
+Kýthira	T	36.1495	22.9898	Attica	GR	281
+Kýthnos	T	37.4124	24.4307	South Aegean	GR
+Kytjärnarna	s	60.3384	14.8815	Grangärde, Ludvika kommun	SE
+Kytjärnbäcken	a	60.3467	14.8863	Grangärde, Ludvika kommun	SE
+Kytjärnen	s	60.0135	15.8899	Norberg, Norbergs kommun	SE
+Kytt-tjärnen	s	60.0072	14.9454	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Kyttelaxbäcken	a	64.1835	16.2292	Tåsjö, Strömsunds kommun	SE
+Kyttelbäcken	a	60.1550	13.1845	Fryksände, Torsby kommun	SE
+Kytterudstjärnet	s	59.5373	12.1192	Karlanda, Årjängs kommun	SE
+Kyta	s	60.1153	11.7019	Sør-Odal, Innlandet fylke	NO
+Kyteinen	s	62.7567	27.4492	Kuopio, Landskapet Norra Savolax	FI
+Kytestjørni	s	60.6945	6.5397	Voss, Vestland fylke	NO
+Kytetjernet	s	60.5798	8.9217	Nesbyen, Buskerud	NO
+Kytetjernet,søndre	s	59.8274	11.0289	Enebakk, Akershus fylke	NO
+Kytruá	a	65.8186	-18.3957	Nordöst	IS
+Kyttäluoma	a	62.5707	22.3090	Seinäjoki, Södra Österbotten	FI
+Kyttälänhaara	a	61.2747	22.4573	Pori, Satakunta	FI
+Kyttärlampi	s	60.8459	27.4508	Lappeenranta, Södra Karelen	FI
+Kytyänoja	a	61.0937	25.6473	Lahti, Päijänne-Tavastland	FI
+Kytäjoki	a	60.6153	24.7948	Helsinki sub-region, Nyland	FI
+Kytäjärvi	s	60.6099	24.6478	Helsinki sub-region, Nyland	FI
+Kytöjoki	a	60.9364	27.8271	Lappeenranta, Södra Karelen	FI
+Kytöjoki	a	62.5146	29.0017	Joensuu, Norra Karelen	FI
+Kytöjoki	a	63.2147	28.8125	Joensuu, Norra Karelen	FI
+Kytöjärvi	s	61.3075	24.3592	Tampere, Birkaland	FI
+Kytöjärvi	s	61.9878	25.2697	Jämsä, Mellersta Finland	FI
+Kytöjärvi	s	64.6863	27.8426	Kehys-Kainuu, Kajanaland	FI
+Kytökorvenjoki	a	61.5697	29.3476	Imatra, Södra Karelen	FI
+Kytölampi	s	61.1833	26.3742	Kouvola, Kymmenedalen	FI
+Kytölampi	s	61.3545	26.1748	Lahti, Päijänne-Tavastland	FI
+Kytölampi	s	61.5052	28.9873	Imatra, Södra Karelen	FI
+Kytölampi	s	62.3329	25.2585	Jyväskylä, Mellersta Finland	FI
+Kytölampi	s	62.3437	25.3456	Jyväskylä, Mellersta Finland	FI
+Kytölampi	s	62.7267	28.3755	Koillis-Savo, Landskapet Norra Savolax	FI
+Kytölampi	s	63.0117	27.1569	Kuopio, Landskapet Norra Savolax	FI
+Kytölampi	s	63.5428	28.1504	Koillis-Savo, Landskapet Norra Savolax	FI
+Kytölampi	s	64.1014	30.1293	Kehys-Kainuu, Kajanaland	FI
+Kytöläislampi	s	64.7232	29.1174	Kehys-Kainuu, Kajanaland	FI
+Kytölänlampi	s	60.9507	26.7894	Kouvola, Kymmenedalen	FI
+Kytömaanoja	a	61.3368	23.1776	Lounais-Pirkanmaa, Birkaland	FI
+Kytömaanoja	a	64.0211	23.6937	Ylivieska, Norra Österbotten	FI
+Kytömäenjärvi	s	60.2141	23.3201	Egentliga Finland	FI
+Kytönen	s	64.7502	27.4991	Kehys-Kainuu, Kajanaland	FI
+Kytöniitunoja	a	60.6879	23.6985	Egentliga Tavastland	FI
+Kytönoja	a	63.6910	23.7534	Kokkola, Mellersta Österbotten	FI
+Kytöoja	a	60.8807	26.5691	Kymmenedalen	FI
+Kytöoja	a	60.9765	26.4451	Päijänne-Tavastland	FI
+Kytöoja	a	62.1488	23.5393	Ylä-Pirkanmaa, Birkaland	FI
+Kytöoja	a	62.2969	30.2664	Keski-Karjala, Norra Karelen	FI
+Kytöoja	a	63.7969	25.1261	Nivala-Haapajärvi, Norra Österbotten	FI
+Kytöoja	a	63.8001	24.1394	Kaustinen, Mellersta Österbotten	FI
+Kytöoja	a	64.4984	24.3874	Raahe, Norra Österbotten	FI
+Kytöpuro	a	63.2403	25.6630	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kytöpuro	a	63.3889	29.0689	Joensuu, Norra Karelen	FI
+Kytöpuro	a	64.1093	30.0752	Kehys-Kainuu, Kajanaland	FI
+Kytöpuro	a	64.7013	27.8486	Kehys-Kainuu, Kajanaland	FI
+Kytöpuro	a	64.7912	28.3028	Kehys-Kainuu, Kajanaland	FI
+Kytösaarenselkä	s	61.6940	28.6035	Savonlinna, Södra Savolax	FI
+Kytöselkä	s	62.1367	28.4134	Savonlinna, Södra Savolax	FI
+Kytöstenoja	a	60.7694	25.6337	Lahti, Päijänne-Tavastland	FI
+Kyttarsberg	o	60.3094	12.7671	Östmark, Torsby kommun	SE
+Kytterud	o	59.5442	12.1246	Karlanda, Årjängs kommun	SE
+Kytthagen	o	59.8680	14.2694	Färnebo, Filipstads kommun	SE
+Kyttinge	o	59.3904	18.1214	Lidingö kommun	SE
+Kyttinge	o	60.0329	18.0898	Tuna, Uppsala kommun	SE
+Kyttorp	o	60.3044	13.0148	Vitsand, Torsby kommun	SE
+Kyte	o	60.6667	6.5167	Voss, Vestland fylke	NO
+Kytkinlehto	o	64.4508	28.6187	Kajaani, Kajanaland	FI
+Kytterup	o	56.3026	8.3142	Holstebro Kommune, Mittjylland	DK
+Kyttoholmen	o	63.4111	22.8632	Jakobstadsregionen, Österbotten	FI
+Kyttälä	o	61.2666	22.5109	Pori, Satakunta	FI
+Kyttälä	o	61.9399	24.8849	Jämsä, Mellersta Finland	FI
+Kyttälänkylä	o	61.1446	23.1628	Lounais-Pirkanmaa, Birkaland	FI
+Kyttälänmaa	o	62.5761	22.2878	Seinäjoki, Södra Österbotten	FI
+Kytämäki	o	60.7391	21.4725	Vakka-Suomi, Egentliga Finland	FI
+Kytänniemi	o	62.1109	30.1547	Keski-Karjala, Norra Karelen	FI
+Kytö	o	60.4418	22.9324	Salo, Egentliga Finland	FI
+Kytö	o	60.8046	23.7110	Egentliga Tavastland	FI
+Kytöinen	o	60.6688	22.2397	Turku, Egentliga Finland	FI
+Kytökorpi	o	64.1889	24.6662	Ylivieska, Norra Österbotten	FI
+Kytökoski	o	64.1107	27.0151	Kajaani, Kajanaland	FI
+Kytökylä	o	64.1118	25.4829	Haapavesi-Siikalatva, Norra Österbotten	FI
+Kytölä	o	62.9644	22.2019	Seinäjoki, Södra Österbotten	FI
+Kytölä	o	63.0500	24.1333	Järviseutu, Södra Österbotten	FI
+Kytölä	o	63.4623	22.5502	Jakobstadsregionen, Österbotten	FI
+Kytölä	o	64.2394	24.2327	Ylivieska, Norra Österbotten	FI
+Kytölänloukko	o	62.3501	21.7015	Österbotten	FI
+Kytölänloukko	o	62.4471	21.6087	Suupohja, Södra Österbotten	FI
+Kytölänperä	o	63.7982	26.4424	Ylä-Savo, Landskapet Norra Savolax	FI
+Kytömaa	o	60.4259	25.1135	Helsinki sub-region, Nyland	FI
+Kytömäki	o	64.8053	28.2477	Kehys-Kainuu, Kajanaland	FI
+Kytöperä	o	62.4695	22.2850	Suupohja, Södra Österbotten	FI
+Kytöperä	o	63.7882	25.1435	Nivala-Haapajärvi, Norra Österbotten	FI
+Kytöpuhto	o	63.8716	25.0707	Nivala-Haapajärvi, Norra Österbotten	FI
+Kytöranta	o	63.7124	26.4537	Ylä-Savo, Landskapet Norra Savolax	FI
+Näs	o	60.6046	24.6845	Helsinki sub-region, Nyland	FI		Kytäjä
+Kyttingeviken	v	59.3902	18.1163	Lidingö kommun	SE

@@ -1,0 +1,156 @@
++
+Mår	a	59.9833	8.7667	Tinn, Telemark fylke	NO
+Mår	s	60.1230	8.2288	Tinn, Telemark fylke	NO
+Lilla Mar	o	58.2250	16.7514	Gryt, Valdemarsviks kommun	SE
+Mar	o	61.1651	17.1387	Söderala, Söderhamns kommun	SE
+Mar	o	61.1810	17.1191	Söderala, Söderhamns kommun	SE
+Märsta	T	59.6250	17.8563	Sigtuna kommun	SE	27034
+Mariestad	T	58.7163	13.8295	Mariestads kommun	SE	16122
+Markaryd	T	56.4575	13.6064	Markaryds kommun	SE	4664
+Marielund	T	65.8524	24.0982	Haparanda kommun	SE	1726
+Marieholm	T	55.8690	13.1525	Eslövs kommun	SE	1604
+Mariannelund	T	57.6183	15.5626	Eksjö kommun	SE	1503
+Marbäck	T	57.7416	13.4243	Ulricehamns kommun	SE
+Marma	T	60.4890	17.4293	Älvkarleby kommun	SE
+Marmaskogen	T	61.2807	16.8963	Söderhamns kommun	SE
+Marmaverken	T	61.2679	16.8803	Söderhamns kommun	SE
+Marmorbyn	T	59.0475	16.0605	Vingåkers kommun	SE
+Marstrand	T	57.8864	11.5753	Kungälvs kommun	SE
+Maracaibo	T	10.6423	-71.6109	Zulia	VE	1752602
+Marrakech	T	31.6342	-7.9999	Marrakesh-Safi	MA	995871	Marrakesh
+Marseille	T	43.2970	5.3811	Provence-Alpes-Côte d'Azur	FR	877215
+Mar del Plata	T	-38.0004	-57.5562	Buenos Aires	AR	593337
+Marikina City	T	14.6481	121.1133	National Capital Region	PH	471323
+Maracay	T	10.2497	-67.5948	Aragua	VE	464700
+Maringá	T	-23.4253	-51.9386	Paraná	BR	409657
+Maradi	T	13.5000	7.1017		NE	361702
+Markham	T	43.8668	-79.2663	Ontario	CA	338503
+Marne La Vallée	T	48.8358	2.6424	Île-de-France	FR	318325
+Maroua	T	10.5909	14.3159	Nordligaste regionen	CM	314122
+Mardan	T	34.1979	72.0496	Nordvästra gränsprovinsen	PK	300424
+Marienthal	T	53.5667	10.0833	Hamburg	DE	287101
+Marabá	T	-5.3815	-49.1323	Pará	BR	283542
+Marāgheh	T	35.8292	59.6332	Razavikhorasan	IR	262604
+Marāgheh	T	37.3921	46.2391	Östazarbaijan	IR	262604
+Marawi City	T	8.0034	124.2840	Muslimska Mindanao	PH	259993
+Margilan	T	40.4724	71.7246	Fergana	UZ	253500	Marg‘ilon
+Maracanaú	T	-3.8767	-38.6256	Ceará	BR	251613
+Mar’ino	T	55.6500	37.7167	Moskva	RU	243000
+Marília	T	-22.2139	-49.9458	São Paulo	BR	237627
+Marka	T	1.7159	44.7717	Lower Shabeelle	SO	230100
+Mariupol	T	47.0951	37.5413	Donetsk oblast	UA	230000
+Marcory	T	5.3120	-3.9936	Abidjan Autonomous District	CI	214061
+Maricá	T	-22.9194	-42.8186	Rio de Janeiro	BR	211986
+Maryvale	T	33.5020	-112.1776	Arizona	US	208189
+Marsá Maţrūḩ	T	31.3529	27.2372	Guvernementet Matruh	EG	176498
+Mary	T	37.5938	61.8303		TM	167027
+Marbella	T	36.5154	-4.8858	Andalusien	ES	156295
+Mariveles	T	14.4338	120.4857	Centrala Luzon	PH	156200
+Marvdasht	T	29.8741	52.8026	Fars	IR	148858
+Marīvān	T	35.5183	46.1830	Kurdistan	IR	136654
+Marianao	T	23.0739	-82.4297	Havana	CU	134057
+Martapura	T	-3.4109	114.8642	Kalimantan Selatan	ID	131449
+Mardin	T	37.3131	40.7436		TR	129864
+Marand	T	38.4329	45.7749	Östazarbaijan	IR	124191
+Marituba	T	-1.3553	-48.3419	Pará	BR	119437
+Mariara	T	10.2953	-67.7177	Carabobo	VE	116142
+Marzahn	T	52.5453	13.5698	State of Berlin	DE	111508
+Maran	T	3.5860	102.7730	Pahang	MY	111056
+Maramag	T	7.7633	125.0053	Norra Mindanao	PH	109864
+Marugame	T	34.2833	133.7833	Kagawa prefektur	JP	109513
+Maranguape	T	-3.8908	-38.6856	Ceará	BR	108622
+Markaz Dikirnis	T	31.0890	31.5948	Ad-Daqahliyya	EG	101082	Dikirnis
+Maribor	T	46.5558	15.6459	Maribors stadskommun	SI	96209
+La Marsa	T	36.8782	10.3247	Tunis	TN	92987
+Marl	T	51.6567	7.0904	Nordrhein-Westfalen	DE	91398
+Marudi	T	4.1833	114.3167	Sarawak	MY	90100
+Marseille 13	T	43.3186	5.4084	Provence-Alpes-Côte d'Azur	FR	89316
+Marilao	T	14.7578	120.9483	Centrala Luzon	PH	83276
+Margahayukencana	T	-6.9708	107.5675	Jawa Barat	ID	83119
+Mar del Tuyú	T	-36.5743	-56.6939	Buenos Aires	AR	83016
+Marj Al Hamam	T	31.9027	35.8464	Amman	JO	82788
+Maraimalainagar	T	12.7978	80.0250	Tamil Nadu	IN	81872
+Marburg	T	50.8090	8.7707	Hessen	DE	78895	Marburg an der Lahn
+Marseille 08	T	43.2708	5.3821	Provence-Alpes-Côte d'Azur	FR	78837
+Marsala	T	37.7992	12.4367	Sicilien	IT	77915
+Marseille 15	T	43.3722	5.3539	Provence-Alpes-Côte d'Azur	FR	77770
+Marseille 09	T	43.2543	5.4057	Provence-Alpes-Côte d'Azur	FR	76868
+Maroúsi	T	38.0500	23.8000	Attica	GR	72333
+Mariano Roque Alonso	T	-25.2079	-57.5320	Central	PY	72008
+Mārkāpur	T	15.7353	79.2685	Andhra Pradesh	IN	71092
+Mariano	T	8.8333	125.1167	Norra Mindanao	PH	70516
+Martil	T	35.6166	-5.2752	Tanger-Tetouan-Al Hoceima	MA	70274
+Marysville	T	48.0518	-122.1771	Washington	US	66773
+Marondera	T	-18.1853	31.5519	Mashonaland East	ZW	66204
+Margate	T	51.3813	1.3862	England	GB	63322
+Marechal Deodoro	T	-9.7103	-35.8950	Alagoas	BR	62341
+Marseille 14	T	43.3445	5.3800	Provence-Alpes-Côte d'Azur	FR	61920
+Mariana	T	-20.3778	-43.4161	Minas Gerais	BR	61387
+Martínez de la Torre	T	20.0708	-97.0608	Veracruz	MX	60074
+Marietta	T	33.9526	-84.5499	Georgia	US	59067
+Marseille 12	T	43.2961	5.4362	Provence-Alpes-Côte d'Azur	FR	58734
+Marinilla	T	6.1736	-75.3362	Antioquia	CO	57403
+Margate	T	26.2445	-80.2064	Florida	US	57234
+Marseille 11	T	43.2907	5.4384	Provence-Alpes-Côte d'Azur	FR	56792
+Margareten	T	48.1855	16.3537	Wien	AT	54412
+Markala	T	13.6843	-6.0735	Ségou	ML	53738
+Marechal Cândido Rondon	T	-24.5561	-54.0567	Paraná	BR	53495
+Mariendorf	T	52.4378	13.3811	State of Berlin	DE	52734
+Marseille 10	T	43.2789	5.4152	Provence-Alpes-Côte d'Azur	FR	51299
+Martin	T	49.0665	18.9240	Žilina	SK	51139
+Marano di Napoli	T	40.8971	14.1882	Kampanien	IT	49920
+Martaban	T	16.5283	97.6157	Monstaten	MM	48629
+Maricopa	T	33.0581	-112.0476	Arizona	US	48602
+Maracaju	T	-21.6144	-55.1683	Mato Grosso do Sul	BR	48022
+Marseille 04	T	43.3021	5.4014	Provence-Alpes-Côte d'Azur	FR	47193
+Marine Parade	T	1.3031	103.9078		SG	47180
+Marromeu	T	-18.2908	35.9453	Sofala	MZ	45777
+Martigues	T	43.4074	5.0553	Provence-Alpes-Côte d'Azur	FR	45749
+Marseille 03	T	43.3026	5.3758	Provence-Alpes-Côte d'Azur	FR	45414
+Maroantsetra	T	-15.4353	49.7379	Analanjirofo	MG	45041
+Marhanets	T	47.6309	34.6245	Dnipropetrovsk	UA	44980
+Marau	T	-28.4492	-52.2000	Rio Grande do Sul	BR	44858
+Maragogipe	T	-12.7778	-38.9194	Bahia	BR	44793
+Maradu	T	9.9365	76.3238	Kerala	IN	44704
+Marseille 05	T	43.2955	5.4005	Provence-Alpes-Côte d'Azur	FR	44583
+Marino	T	41.7698	12.6592	Lazio	IT	44142
+Maruobara	T	34.7392	138.1430	Shizuoka prefektur	JP	43502
+Marseille 06	T	43.2876	5.3792	Provence-Alpes-Côte d'Azur	FR	43360
+Mariinsk	T	56.2098	87.7317	Kemerovo	RU	43122
+Maragondon	T	14.2733	120.7377	Calabarzon	PH	41977
+Marovoay	T	-16.1106	46.6438	Boeny	MG	41611
+Marana	T	32.4367	-111.2254	Arizona	US	41315
+Marseille 01	T	43.2981	5.3841	Provence-Alpes-Côte d'Azur	FR	40919
+Marcianise	T	41.0306	14.2987	Kampanien	IT	40239
+Marlboro	T	40.3154	-74.2463	New Jersey	US	40191
+Märkisches Viertel	T	52.5984	13.3577	State of Berlin	DE	40119
+Marlborough	T	42.3459	-71.5523	Massachusetts	US	39818
+Marataizes	T	-21.0433	-40.8244	Espírito Santo	BR	38883
+Marcq-en-Baroeul	T	50.6667	3.0833	Hauts-de-France	FR	38629	Marcq-en-Barœul
+Martinez	T	38.0194	-122.1341	Kalifornien	US	38137
+Martina Franca	T	40.7035	17.3381	Apulien	IT	37685
+Marion	T	42.0342	-91.5977	Iowa	US	37330
+Marratxí	T	39.6214	2.7253	Balearerna	ES	36725
+Marion	T	40.5887	-83.1285	Ohio	US	36363
+Marsabit	T	2.3347	37.9909		KE	36289
+Marseille 07	T	43.2829	5.3602	Provence-Alpes-Côte d'Azur	FR	35981
+Marignane	T	43.4173	5.2146	Provence-Alpes-Côte d'Azur	FR	35873
+Marialva	T	-23.4850	-51.7917	Paraná	BR	35804
+Martinez	T	33.5174	-82.0757	Georgia	US	35795
+Marvila	T	38.7398	-9.1016	Lissabon distrikt	PT	35463
+Māranchēri	T	10.7405	75.9710	Kerala	IN	35011
+Marijampolė	T	54.5579	23.3500		LT	34975
+Margate	T	-30.8636	30.3705	KwaZulu-Natal	ZA	34407
+Maravatío de Ocampo	T	19.8919	-100.4419	Michoacán de Ocampo	MX	34381
+Marmaris	T	36.8550	28.2742	Muğla	TR	33731
+Maromandia	T	-14.2167	48.0833	Sofia	MG	33596
+Maruoka	T	36.1534	136.2703	Fukui prefektur	JP	33563
+Maragogi	T	-9.0122	-35.2225	Alagoas	BR	33232
+Marrero	T	29.8994	-90.1004	Louisiana	US	33141
+Marks	T	51.7102	46.7455	Saratov	RU	32929
+Marienfelde	T	52.4187	13.3672	State of Berlin	DE	32270
+Mariakani	T	-3.8626	39.4746	Kilifi	KE	31715
+Marapong	T	-23.6551	27.6249	Limpopo	ZA	31424
+Mariahilf	T	48.1957	16.3522	Wien	AT	31381
+Maralal	T	1.0967	36.6981	Samburu	KE	31350
+la Marina de Port	T	41.3600	2.1399	Katalonien	ES	30397

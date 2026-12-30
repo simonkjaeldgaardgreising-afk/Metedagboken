@@ -1,0 +1,348 @@
+Skärplinge	T	60.4726	17.7645	Tierps kommun	SE	720
+Skarpnäck	T	59.2669	18.1292	Stockholms kommun	SE
+Lill-Skarpsjöbäcken	a	64.3591	17.4393	Åsele kommun	SE
+Lill-Skarpsjön	s	64.3455	17.4108	Åsele kommun	SE
+Lill-Skarptjärnen	s	63.5806	12.6443	Åre kommun	SE
+Lilla Skarpabborrtjärnen	s	62.6250	15.3065	Bräcke kommun	SE
+Lilla Skarpsjön	s	64.3500	17.3833	Västerbotten	SE
+Nedre Skarptjärnen	s	61.6311	15.2304	Los, Ljusdals kommun	SE
+Nedre Skarptjärnen	s	61.7686	15.4826	Färila, Ljusdals kommun	SE
+Norra Skarpåsbäcken	a	62.4298	17.0362	Selånger, Sundsvalls kommun	SE
+Skarpabborrbäcken	a	61.8063	14.7244	Hamra, Ljusdals kommun	SE
+Skarpabborrtjärnarna	s	60.9253	13.5999	Venjan, Mora kommun	SE
+Skarpabborrtjärnarna	s	61.5849	14.6111	Orsa kommun	SE
+Skarpabborrtjärnarna	s	62.3524	15.4970	Haverö, Ånge kommun	SE
+Skarpabborrtjärnarna	s	62.9724	17.2513	Ytterlännäs, Kramfors kommun	SE
+Skarpabborrtjärnen	s	60.9262	13.1586	Lima, Malung-Sälens kommun	SE
+Skarpabborrtjärnen	s	61.1331	12.7460	Lima, Malung-Sälens kommun	SE
+Skarpabborrtjärnen	s	61.2019	13.6368	Älvdalen, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.3957	13.1182	Transtrand, Malung-Sälens kommun	SE
+Skarpabborrtjärnen	s	61.5992	13.0685	Särna, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.6537	13.4108	Särna, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.6839	14.5503	Hamra, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.6884	12.6331	Särna, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.6888	15.3616	Los, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.7392	14.6570	Hamra, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.7532	15.5032	Färila, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.8004	14.9112	Los, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.8115	12.4630	Idre, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.8138	14.7113	Hamra, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	61.8213	12.8166	Idre, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.8346	12.2055	Idre, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.8735	12.9665	Idre, Älvdalens kommun	SE
+Skarpabborrtjärnen	s	61.9066	14.6290	Älvros, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	61.9334	14.7069	Älvros, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	61.9845	14.0034	Sveg, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	62.0784	13.0779	Linsell, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	62.0923	14.4063	Sveg, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	62.0935	12.9880	Linsell, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	62.1557	15.1927	Ytterhogdal, Härjedalens kommun	SE
+Skarpabborrtjärnen	s	62.2626	15.4880	Ramsjö, Ljusdals kommun	SE
+Skarpabborrtjärnen	s	62.5493	14.9953	Haverö, Ånge kommun	SE
+Skarpabborrtjärnen	s	62.6727	16.0615	Borgsjö, Ånge kommun	SE
+Skarpabborrtjärnen	s	62.7174	15.9854	Hällesjö, Bräcke kommun	SE
+Skarpabborrtjärnen	s	62.8227	16.0423	Hällesjö, Bräcke kommun	SE
+Skarpabborrtjärnen	s	63.0060	15.6249	Nyhem, Bräcke kommun	SE
+Skarpabborrtjärnen	s	63.5898	14.5047	Aspås, Krokoms kommun	SE
+Skarpabborrtjärnen	s	63.6457	15.6182	Hammerdal, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.7487	15.0750	Gåxsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.7638	16.0906	Fjällsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.7894	15.1362	Gåxsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.8079	14.9965	Gåxsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.8290	17.0845	Junsele, Sollefteå kommun	SE
+Skarpabborrtjärnen	s	63.8754	18.4423	Björna, Örnsköldsviks kommun	SE
+Skarpabborrtjärnen	s	63.9068	16.5392	Fjällsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	63.9148	17.5655	Åsele kommun	SE
+Skarpabborrtjärnen	s	64.0519	16.5558	Bodum, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	64.0561	16.7112	Dorotea kommun	SE
+Skarpabborrtjärnen	s	64.3102	15.2512	Alanäs, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	64.3316	18.0168	Fredrika, Åsele kommun	SE
+Skarpabborrtjärnen	s	64.3529	16.5630	Dorotea kommun	SE
+Skarpabborrtjärnen	s	64.3667	15.3352	Alanäs, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	64.4802	15.9624	Dorotea kommun	SE
+Skarpabborrtjärnen	s	64.5157	15.6520	Tåsjö, Strömsunds kommun	SE
+Skarpabborrtjärnen	s	64.6321	15.7948	Dorotea kommun	SE
+Skarpabborrtjärnen	s	64.7208	18.3093	Lycksele kommun	SE
+Skarpabborrtjärnen	s	65.3732	19.4699	Arvidsjaur, Arvidsjaurs kommun	SE
+Skarparpegöl	s	57.7668	15.3224	Svinhult, Ydre kommun	SE
+Skarpbergstjärnarna	s	63.7455	15.9108	Ström, Strömsunds kommun	SE
+Skarpbergtjärnen	s	64.0588	15.0166	Ström, Strömsunds kommun	SE
+Skarpbäcken	a	62.5608	15.7500	Borgsjö, Ånge kommun	SE
+Skarpegölen	s	57.9190	16.3867	Gamleby, Västerviks kommun	SE
+Skarpemosjön	s	58.0486	13.8617	Kymbo, Tidaholms kommun	SE
+Skarpen	s	59.5877	14.4364	Kroppa, Filipstads kommun	SE
+Skarpen	s	59.9426	14.4753	Hällefors kommun	SE
+Skarpen	s	60.8594	16.1603	Svärdsjö, Falu kommun	SE
+Skarpetjärnet	s	58.8670	12.2529	Ödskölt, Bengtsfors kommun	SE
+Skarpetjärnet	s	59.5474	12.4543	Glava, Arvika kommun	SE
+Skarpfiskarbergstjärnen	s	61.5555	15.6664	Ovanåker, Ovanåkers kommun	SE
+Skarpfjärd	s	61.1712	15.0741	Ore, Rättviks kommun	SE
+Skarpholsbäcken	a	61.0493	14.0423	Mora kommun	SE
+Skarphåbrunnan	a	61.6296	12.5955	Särna, Älvdalens kommun	SE
+Skarphån	s	61.6238	12.6001	Särna, Älvdalens kommun	SE
+Skarphöjdsundbäcken	a	63.9779	15.5816	Ström, Strömsunds kommun	SE
+Skarplokarna	s	62.1716	13.3273	Linsell, Härjedalens kommun	SE
+Skarplyckesjön	s	61.5949	17.0442	Njutånger, Hudiksvalls kommun	SE
+Skarpmobäcken	a	63.3768	13.7607	Alsen, Krokoms kommun	SE
+Skarpmotjärnen	s	63.9087	18.0236	Anundsjö, Örnsköldsviks kommun	SE
+Skarpmyrbäcken	a	60.9997	13.8815	Venjan, Mora kommun	SE
+Skarpmyrtjärnen	s	61.7322	14.5632	Hamra, Ljusdals kommun	SE
+Skarpmyrtjärnen	s	62.8024	16.7265	Liden, Sundsvalls kommun	SE
+Skarpmyrtjärnen	s	63.8940	18.0612	Anundsjö, Örnsköldsviks kommun	SE
+Skarpnäsbäcken	a	64.4804	20.3932	Burträsk, Skellefteå kommun	SE
+Skarprörtjärnen	s	65.5671	21.3307	Norrfjärden, Piteå kommun	SE
+Skarpsjöbäcken	a	63.2533	17.3221	Sollefteå kommun	SE
+Skarpsjöbäcken	a	64.3416	17.4990	Åsele kommun	SE
+Skarpsjöbäcken	a	64.3725	17.3216	Åsele kommun	SE
+Skarpstrandforsen	a	63.9838	20.5246	Sävar, Umeå kommun	SE
+Skarptjärnarna	s	60.9618	13.7838	Venjan, Mora kommun	SE
+Skarptjärnarna	s	61.6172	15.4493	Los, Ljusdals kommun	SE
+Skarptjärnarna	s	62.7668	17.3405	Viksjö, Härnösands kommun	SE
+Skarptjärnen	s	59.9381	14.5289	Hällefors kommun	SE
+Skarptjärnen	s	60.0138	14.2331	Rämmen, Filipstads kommun	SE
+Skarptjärnen	s	60.4881	13.2741	Norra Ny, Torsby kommun	SE
+Skarptjärnen	s	60.7733	15.2671	Bjursås, Falu kommun	SE
+Skarptjärnen	s	60.8594	16.1680	Svartnäs, Falu kommun	SE
+Skarptjärnen	s	61.0862	13.0544	Lima, Malung-Sälens kommun	SE
+Skarptjärnen	s	61.1182	15.6948	Alfta, Ovanåkers kommun	SE
+Skarptjärnen	s	61.2412	14.8323	Orsa kommun	SE
+Skarptjärnen	s	61.4822	15.0260	Orsa kommun	SE
+Skarptjärnen	s	61.7361	15.0787	Los, Ljusdals kommun	SE
+Skarptjärnen	s	61.8181	14.9562	Los, Ljusdals kommun	SE
+Skarptjärnen	s	62.2076	16.2864	Hassela, Nordanstigs kommun	SE
+Skarptjärnen	s	62.6941	15.8944	Borgsjö, Ånge kommun	SE
+Skarptjärnen	s	62.7397	16.3943	Hällesjö, Bräcke kommun	SE
+Skarptjärnen	s	63.2437	15.4099	Stugun, Ragunda kommun	SE
+Skarptjärnen	s	64.6318	16.5166	Vilhelmina kommun	SE
+Skarptjärnen	s	64.6520	16.7066	Vilhelmina kommun	SE
+Skarptjärnen	s	64.6559	21.1692	Bureå, Skellefteå kommun	SE
+Skarptjärnsbäcken	a	61.6125	15.4561	Los, Ljusdals kommun	SE
+Skarptjärnsbäcken	a	61.7739	15.4964	Färila, Ljusdals kommun	SE
+Skarptjärnsbäcken	a	61.8203	14.9409	Los, Ljusdals kommun	SE
+Skarpängstjärnen	s	60.8776	13.3981	Lima, Malung-Sälens kommun	SE
+Skarpån	a	61.8045	15.9195	Färila, Ljusdals kommun	SE
+Skarpåsbäcken	a	61.6171	13.7390	Älvdalen, Älvdalens kommun	SE
+Skarpåsbäcken	a	62.6547	17.1215	Ljustorp, Timrå kommun	SE
+Skarpåstjärnen	s	61.6642	14.0149	Lillhärdal, Härjedalens kommun	SE
+Skarpåstjärnen	s	62.7065	16.4846	Holm, Sundsvalls kommun	SE
+Skarpöfjärden	s	59.3900	18.9564	Möja, Värmdö kommun	SE
+Skärpegölen	s	57.3267	15.2284	Nye, Vetlanda kommun	SE
+Skärpingsgölen	s	57.1511	14.7236	Asa, Växjö kommun	SE
+Stor-Skarpsjön	s	64.3580	17.3801	Åsele kommun	SE
+Stor-Skarptjärnen	s	63.5731	12.6503	Åre kommun	SE
+Stora Skarpabborrtjärnen	s	62.6281	15.3101	Bräcke kommun	SE
+Stora Skarpsjön	s	64.3667	17.3667	Västerbotten	SE
+Södra Skarpåsbäcken	a	62.4376	16.9810	Selånger, Sundsvalls kommun	SE
+Övre Skarptjärnen	s	61.6379	15.2025	Los, Ljusdals kommun	SE
+Övre Skarptjärnen	s	61.7713	15.4829	Färila, Ljusdals kommun	SE
+Skarpabbortjørna	s	61.2275	12.7510	Trysil, Innlandet fylke	NO
+Skarpabbortjørna	s	61.9647	12.1241	Engerdal, Innlandet fylke	NO
+Skarpdalsbekken	a	62.9826	9.0128	Surnadal, Møre og Romsdal	NO
+Skarpelvi	a	60.4200	6.5555	Ullensvang, Vestland fylke	NO
+Skarpenglandsvann	s	58.2947	7.8467	Vennesla, Agder fylke	NO
+Skarpenæring	s	58.9459	9.2317	Kragerø, Telemark fylke	NO
+Skarpestølbekken	a	60.6741	5.7829	Vaksdal, Vestland fylke	NO
+Skarpetjønn	s	58.6522	8.1886	Froland, Agder fylke	NO
+Skarpetjønn	s	59.7080	9.2880	Notodden, Telemark fylke	NO
+Skarpetjørn	s	58.7563	8.2043	Åmli, Agder fylke	NO
+Skarpevatn	s	61.3778	5.8351	Sunnfjord, Vestland fylke	NO
+Skarpheivatnet	s	68.0548	15.8566	Hamarøy, Nordland fylke	NO
+Skarpholttjernet	s	59.3310	11.4158	Rakkestad, Østfold fylke	NO
+Skarpmotjønnbekken	a	59.6391	9.2312	Notodden, Telemark fylke	NO
+Skarpmotjørnene	s	59.6433	9.2307	Notodden, Telemark fylke	NO
+Skarpnesvatnet	s	63.6816	8.6469	Frøya, Trøndelag fylke	NO
+Skarpovás Réma	a	37.2816	22.2914	Peloponnese	GR
+Skarpråna	a	69.3627	17.1042	Senja, Troms fylke	NO
+Skarpsno	s	60.7207	10.1983	Søndre Land, Innlandet fylke	NO
+Skarptjerna	s	59.8856	11.6913	Aurskog-Høland, Akershus fylke	NO
+Skarptjønn	s	58.8934	8.7645	Nissedal, Telemark fylke	NO
+Skarptrolltjørna	s	61.9327	11.9886	Engerdal, Innlandet fylke	NO
+Skarpåsbekken	a	63.3898	10.7287	Malvik, Trøndelag fylke	NO
+Lilla Skarpås	o	58.1390	13.6893	Karleby, Falköpings kommun	SE
+Skarp-Ekeby	o	60.1863	17.6677	Vendel, Tierps kommun	SE
+Skarp-Nyland	o	62.9491	18.2799	Nordingrå, Kramfors kommun	SE
+Skarp-Trästad	o	57.8169	16.1584	Blackstad, Västerviks kommun	SE
+Skarpa	o	59.0062	18.1245	Muskö, Haninge kommun	SE
+Skarpa	o	59.6509	16.4709	Västerås kommun	SE
+Skarpa Alby	o	56.5925	16.6129	Sandby, Mörbylånga kommun	SE
+Skarpabacken	o	56.5354	14.6258	Västra Torsås, Alvesta kommun	SE
+Skarpaliden	o	58.4021	13.5992	Skärv, Skara kommun	SE
+Skarpalyckan	o	58.0020	14.4425	Gränna, Jönköpings kommun	SE
+Skarpan	o	58.0407	15.9772	Oppeby, Kinda kommun	SE
+Skarpan	o	58.3355	15.9963	Björsäter, Åtvidabergs kommun	SE
+Skarpan	o	58.3739	16.6814	Skällvik, Söderköpings kommun	SE
+Skarpan	o	58.6538	13.7237	Björsäter, Mariestads kommun	SE
+Skarpan	o	58.7735	14.0025	Hassle, Mariestads kommun	SE
+Skarpan	o	59.4809	17.0262	Aspö, Strängnäs kommun	SE
+Skarpan	o	59.9523	17.6776	Uppsala kommun	SE
+Skarpan	o	60.9465	14.6498	Mora kommun	SE
+Skarparp	o	57.7620	15.3188	Svinhult, Ydre kommun	SE
+Skarpasstugan	o	62.7116	13.5824	Åsarne, Bergs kommun	SE
+Skarpatorpet	o	56.6285	16.2379	Hossmo, Kalmar kommun	SE
+Skarpbo	o	58.1070	13.8536	Valstad, Tidaholms kommun	SE
+Skarpbo	o	59.8096	16.7902	Simtuna, Enköpings kommun	SE
+Skarpbolsäng	o	59.9387	17.9009	Rasbo, Uppsala kommun	SE
+Skarpe Nord	o	58.3694	11.3667	Sotenäs kommun	SE
+Skarpeberga	o	59.3951	17.1526	Överselö, Strängnäs kommun	SE
+Skarped	o	59.6439	14.4827	Grythyttan, Hällefors kommun	SE
+Skarped	o	59.7970	13.0989	Sunne kommun	SE
+Skarped	o	62.9865	18.1561	Ullånger, Kramfors kommun	SE
+Skarped	o	63.2280	17.2174	Ed, Sollefteå kommun	SE
+Skarpegården	o	58.2202	13.7097	Högstena, Falköpings kommun	SE
+Skarpek	o	57.7726	18.4456	Lummelunda, Gotland kommun	SE
+Skarpemon	o	58.0463	13.8430	Kymbo, Tidaholms kommun	SE
+Skarpen	o	58.9192	12.1248	Steneby, Bengtsfors kommun	SE
+Skarpen	o	59.8452	14.2544	Färnebo, Filipstads kommun	SE
+Skarpen	o	59.9406	18.8211	Väddö, Norrtälje kommun	SE
+Skarpen	o	61.8794	14.2409	Lillhärdal, Härjedalens kommun	SE
+Skarpenberga	o	58.4985	16.4523	Å, Norrköpings kommun	SE
+Skarpenord	o	58.8208	11.4046	Lur, Tanums kommun	SE
+Skarpens	o	60.2022	14.9402	Grangärde, Ludvika kommun	SE
+Skarperud	o	58.7235	12.3582	Gunnarsnäs, Melleruds kommun	SE
+Skarpes	o	58.6730	14.3979	Undenäs, Karlsborgs kommun	SE
+Skarpetorp	o	57.9156	16.3822	Gamleby, Västerviks kommun	SE
+Skarpetorp	o	58.3084	11.5762	Bokenäs, Uddevalla kommun	SE
+Skarpeträda	o	57.5616	15.7207	Lönneberga, Hultsfreds kommun	SE
+Skarpfall	o	60.4818	17.7801	Österlövsta, Tierps kommun	SE
+Skarpfjällen	o	59.9449	17.7979	Rasbo, Uppsala kommun	SE
+Skarpfors	o	60.3094	17.3942	Tierp, Tierps kommun	SE
+Skarpgärden	o	60.1698	18.2122	Hökhuvud, Östhammars kommun	SE
+Skarpgärdet	o	60.1357	16.6573	Möklinta, Sala kommun	SE
+Skarpgärdet	o	60.4286	15.6236	Gustafs, Säters kommun	SE
+Skarphagen	o	57.9183	16.5375	Lofta, Västerviks kommun	SE
+Skarphagen	o	58.5273	16.4667	Kuddby, Norrköpings kommun	SE
+Skarphagen	o	58.5725	16.1507	Norrköping, Norrköpings kommun	SE
+Skarphagen	o	59.4170	17.6324	Färentuna, Ekerö kommun	SE
+Skarphagen	o	59.4227	15.1928	Axberg, Örebro kommun	SE
+Skarphagen	o	59.5364	17.2273	Kungs-Husby, Enköpings kommun	SE
+Skarphagen	o	59.5432	17.4127	Hacksta, Enköpings kommun	SE
+Skarphagen	o	59.6278	18.1538	Frösunda, Vallentuna kommun	SE
+Skarphagen	o	59.6958	18.2581	Närtuna, Norrtälje kommun	SE
+Skarphagen	o	59.7291	15.4844	Ramsberg, Lindesbergs kommun	SE
+Skarphemmet	o	57.7789	15.1108	Västra Ryd, Ydre kommun	SE
+Skarpholmen	o	59.4880	16.1718	Munktorp, Köpings kommun	SE
+Skarphult	o	55.6150	13.9473	Tranås, Tomelilla kommun	SE
+Skarphyttan	o	59.6161	14.4186	Kroppa, Filipstads kommun	SE
+Skarphägnaden	o	60.2315	18.5432	Börstil, Östhammars kommun	SE
+Skarphäll	o	57.6329	18.3309	Visby, Gotland kommun	SE
+Skarphärad	o	60.1595	18.0408	Morkarla, Östhammars kommun	SE
+Skarphäradstorp	o	60.1560	18.0434	Morkarla, Östhammars kommun	SE
+Skarpinge	o	57.7610	16.5928	Västervik, Västerviks kommun	SE
+Skarpinge	o	58.0176	16.5050	Västra Ed, Västerviks kommun	SE
+Skarplycka	o	61.6000	17.0333	Hudiksvalls kommun	SE
+Skarplyckan	o	58.3013	14.9185	Väderstad, Mjölby kommun	SE
+Skarplyckan	o	61.8230	16.7690	Norrbo, Hudiksvalls kommun	SE
+Skarplycke	o	61.5948	17.0295	Njutånger, Hudiksvalls kommun	SE
+Skarplöt	o	59.1051	18.0883	Västerhaninge, Haninge kommun	SE
+Skarpmyrberget	o	64.6461	16.2818	Vilhelmina kommun	SE
+Skarpnäcks gård	o	59.2646	18.1313	Stockholm, Stockholms kommun	SE
+Skarpnäs	o	59.3386	18.2611	Boo, Nacka kommun	SE
+Skarpnäs	o	62.4345	15.4131	Haverö, Ånge kommun	SE
+Skarpnäset	o	63.1066	15.2828	Brunflo, Bräcke kommun	SE
+Skarpnäsudden	o	60.6141	17.1059	Valbo, Gävle kommun	SE
+Skarprebro	o	59.6967	16.6235	Hubbo, Västerås kommun	SE
+Skarprättaremålen	o	56.6408	15.8818	Oskar, Nybro kommun	SE
+Skarprödet	o	60.5550	13.8421	Malung, Malung-Sälens kommun	SE
+Skarps	o	61.3678	16.3631	Bollnäs kommun	SE
+Skarpsjöbodarna	o	64.3638	17.4070	Åsele kommun	SE
+Skarpskär	o	59.4846	17.5308	Låssa, Upplands-Bro kommun	SE
+Skarpslätt	o	59.3290	18.8727	Djurö, Värmdö kommun	SE
+Skarpslätt	o	60.2713	18.4568	Börstil, Östhammars kommun	SE
+Skarpstugan	o	58.8776	17.0572	Runtuna, Nyköpings kommun	SE
+Skarpsundby	o	59.6557	18.1908	Kårsta, Vallentuna kommun	SE
+Skarpsveden	o	60.7342	15.4363	Bjursås, Falu kommun	SE
+Skarpsätter	o	58.2954	15.4733	Nykil, Linköpings kommun	SE
+Skarpsätter	o	59.2696	16.8633	Länna, Strängnäs kommun	SE
+Skarptorp	o	59.1513	16.9832	Gryt, Gnesta kommun	SE
+Skarptorp	o	59.5878	14.4116	Kroppa, Filipstads kommun	SE
+Skarptorpet	o	56.4769	16.0476	Söderåkra, Torsås kommun	SE
+Skarptäkt	o	59.9123	15.0030	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Skarptäkt	o	61.5616	13.8518	Älvdalen, Älvdalens kommun	SE
+Skarpudden	o	58.8296	16.3877	Björkvik, Katrineholms kommun	SE
+Skarpudden	o	62.6880	16.3649	Torp, Ånge kommun	SE
+Skarpvret	o	60.6132	17.5912	Älvkarleby kommun	SE
+Skarpvreten	o	60.0090	17.8428	Rasbokil, Uppsala kommun	SE
+Skarpvreten	o	60.2200	17.8240	Dannemora, Östhammars kommun	SE
+Skarpvärn	o	59.8261	18.2211	Fasterna, Norrtälje kommun	SE
+Skarpäng	o	59.4419	18.0129	Täby kommun	SE
+Skarpängen	o	59.4433	15.9323	Björskog, Kungsörs kommun	SE
+Skarpängen	o	59.6136	17.3510	Husby-Sjutolft, Enköpings kommun	SE
+Skarpängen	o	59.7740	18.0774	Husby-Långhundra, Knivsta kommun	SE
+Skarpängen	o	59.8145	18.9375	Vätö, Norrtälje kommun	SE
+Skarpänget	o	62.6116	14.2498	Klövsjö, Bergs kommun	SE
+Skarpå	o	61.8044	15.9684	Ljusdal, Ljusdals kommun	SE
+Skarpå	o	61.8056	15.9361	Färila, Ljusdals kommun	SE
+Skarpåker	o	58.6481	16.9340	Tunaberg, Nyköpings kommun	SE
+Skarpåker	o	58.8695	17.0521	Runtuna, Nyköpings kommun	SE
+Skarpåkern	o	62.9249	17.8027	Kramfors kommun	SE
+Skarpåkerstugan	o	58.8185	16.4796	Björkvik, Katrineholms kommun	SE
+Skarpåkerstugan	o	58.8746	17.0454	Runtuna, Nyköpings kommun	SE
+Skarpås	o	57.7871	13.4238	Ulricehamn, Ulricehamns kommun	SE
+Skarpås	o	57.9393	13.4812	Blidsberg, Ulricehamns kommun	SE
+Skarpås	o	58.0316	13.6594	Vartofta-Åsaka, Falköpings kommun	SE
+Skarpås	o	58.2237	13.2038	Edsvära, Vara kommun	SE
+Skarpås	o	63.5681	15.3680	Hammerdal, Strömsunds kommun	SE
+Skarpåsbodarna	o	62.4217	17.0423	Selånger, Sundsvalls kommun	SE
+Skarpåsen	o	57.1788	13.2176	Sandvik, Gislaveds kommun	SE
+Skarpåsen	o	58.5396	15.3924	Ljung, Linköpings kommun	SE
+Skarpåsen	o	58.6413	15.2944	Kristberg, Motala kommun	SE
+Skarpåsen	o	58.9075	15.4100	Bo, Hallsbergs kommun	SE
+Skarpåsen	o	59.0888	15.4884	Asker, Örebro kommun	SE
+Skarpåsen	o	59.1316	16.1759	Julita, Katrineholms kommun	SE
+Skarpåsen	o	59.1505	14.6246	Kvistbro, Lekebergs kommun	SE
+Skarpåsen	o	59.1529	15.3241	Sköllersta, Hallsbergs kommun	SE
+Skarpåsen	o	62.8098	13.0443	Storsjö, Bergs kommun	SE
+Skarpåskälabodarna	o	63.5409	15.2498	Hammerdal, Strömsunds kommun	SE
+Skarpö	o	59.3434	18.7314	Djurö, Värmdö kommun	SE
+Skarpöborg	o	59.4112	18.3795	Värmdö, Vaxholms kommun	SE
+Skarpöby	o	59.4102	18.3896	Värmdö, Vaxholms kommun	SE
+Skarpösby	o	60.0602	18.1984	Alunda, Östhammars kommun	SE
+Skärpa	o	58.4031	15.7209	Vårdsberg, Linköpings kommun	SE
+Skärpan	o	58.1294	14.9121	Säby, Tranås kommun	SE
+Skärpan	o	60.3128	17.5855	Tierp, Tierps kommun	SE
+Skärpan	o	60.9757	16.8098	Ockelbo kommun	SE
+Skärpan	o	62.9796	14.3214	Oviken, Bergs kommun	SE
+Skärpan	o	63.0136	14.3941	Oviken, Bergs kommun	SE
+Skärpatorpet	o	57.9797	12.7581	Siene, Vårgårda kommun	SE
+Skärpe	o	63.3283	18.6511	Själevad, Örnsköldsviks kommun	SE
+Skärped	o	63.3333	18.6667	Örnsköldsviks kommun	SE
+Skärperöd	o	58.5063	11.4268	Bottna, Tanums kommun	SE
+Skärpet	o	57.4490	15.0630	Vetlanda kommun	SE
+Skärpet	o	57.9639	15.0357	Torpa, Ydre kommun	SE
+Skärpinge	o	56.1728	14.6760	Mörrum, Karlshamns kommun	SE
+Skärpinge	o	58.4542	16.3221	Drothem, Söderköpings kommun	SE
+Skärpinge	o	59.3257	16.3199	Gillberga, Eskilstuna kommun	SE
+Skärpingen	o	56.8448	16.4052	Ryssby, Kalmar kommun	SE
+Skärpingen	o	57.9432	15.9011	Hycklinge, Kinda kommun	SE
+Skärpingerud	o	58.6732	12.3955	Ör, Melleruds kommun	SE
+Skärpängen	o	58.3186	15.5795	Skeda, Linköpings kommun	SE
+Skårpedal	o	57.8812	11.7303	Lycke, Kungälvs kommun	SE
+Skårperöd	o	58.2929	11.6142	Bokenäs, Uddevalla kommun	SE
+Stora Skarpås	o	58.1375	13.6884	Slöta, Falköpings kommun	SE
+Västra Skarpåsen	o	58.5176	15.4716	Ljung, Linköpings kommun	SE
+Skarp-Salling	o	56.9505	9.3591	Vesthimmerland Kommune, Nordjylland	DK
+Skarpeid	o	58.0712	7.7005	Kristiansand, Agder fylke	NO
+Skarpeskade	o	55.1441	14.8186	Bornholm Kommune, Huvudstadsregionen	DK
+Skarpkulla	o	60.0582	23.4091	Raaseporin, Nyland	FI
+Skarpnes	o	63.9585	11.6121	Steinkjer, Trøndelag fylke	NO
+Skarprud	o	59.3833	8.4667	Kviteseid, Telemark fylke	NO
+Skarpsno	o	59.9147	10.7051	Oslo	NO
+Skarpfjärd	v	61.1715	15.0912	Ore, Rättviks kommun	SE
+Skarphamn	v	59.4708	18.6311	Ljusterö, Österåkers kommun	SE
+Skarpholmssundet	v	59.5901	18.8316	Blidö, Norrtälje kommun	SE
+Skarprättareviken	v	58.8916	15.3091	Lerbäck, Askersunds kommun	SE
+Skarpstråviken	v	58.3018	16.7423	Sankt Anna, Söderköpings kommun	SE
+Skarpsundet	v	60.1459	18.5713	Häverö, Norrtälje kommun	SE
+Skarpsundet	v	60.5932	16.8731	Valbo, Gävle kommun	SE
+Skarptjärnsviken	v	61.6045	15.4598	Ovanåker, Ovanåkers kommun	SE
+Skarpuddsviken	v	61.9576	17.5238	Jättendal, Nordanstigs kommun	SE
+Skarpuddviken	v	64.3789	21.4693	Lövånger, Skellefteå kommun	SE
+Skarpviken	v	61.6603	14.9962	Hamra, Ljusdals kommun	SE
+Skarpviken	v	65.7184	22.2720	Nederluleå, Luleå kommun	SE
+Skarpängessundet	v	66.0902	22.8537	Töre, Kalix kommun	SE
+Skarpåsviken	v	58.8587	13.8613	Torsö, Mariestads kommun	SE
+Skarpöfjärden	v	59.3908	18.9602	Möja, Värmdö kommun	SE
+Skarpösundet	v	59.3425	18.7282	Djurö, Värmdö kommun	SE
+Skarpösundet	v	62.8523	14.6272	Hackås, Bergs kommun	SE
+Skärpan	v	59.7838	16.1817	Ramnäs, Surahammars kommun	SE
+Skärpviken	v	61.5743	16.4085	Arbrå, Bollnäs kommun	SE

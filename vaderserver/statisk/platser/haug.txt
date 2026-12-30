@@ -1,0 +1,364 @@
+Haugesund	T	59.4138	5.2680	Rogaland fylke	NO	40321
+Haughton Green	T	53.4412	-2.0983	England	GB	9000
+Haughton	T	32.5326	-93.5041	Louisiana	US	3334
+Hauge i Dalane	T	58.3436	6.2812	Rogaland fylke	NO	2148
+Haughley	T	52.2191	0.9680	England	GB	1285
+Haughton	T	52.7833	-2.2000	England	GB	920
+Haugsdorf	T	48.7076	16.0766	Niederösterreich	AT	878
+Haugschlag	T	48.9967	15.0583	Niederösterreich	AT	253
+Haugabolitjärnen	s	66.0431	17.4397	Arjeplog, Arjeplogs kommun	SE
+Haugaas-bekken	a	58.5044	8.5444	Froland, Agder fylke	NO
+Haugabekk	a	60.3907	9.2890	Flå, Buskerud	NO
+Haugabekken	a	59.3332	6.4690	Hjelmeland, Rogaland fylke	NO
+Haugabekken	a	60.7587	8.9794	Gol, Buskerud	NO
+Haugabekken	a	60.7710	9.4335	Sør-Aurdal, Innlandet fylke	NO
+Haugabekken	a	60.8521	9.7497	Etnedal, Innlandet fylke	NO
+Haugabekken	a	61.0445	9.4638	Etnedal, Innlandet fylke	NO
+Haugabekken	a	61.1235	9.1120	Øystre Slidre, Innlandet fylke	NO
+Haugabekken	a	61.2152	8.9416	Øystre Slidre, Innlandet fylke	NO
+Haugabekken	a	61.6974	9.4174	Sel, Innlandet fylke	NO
+Haugabekken	a	62.2947	8.2045	Lesja, Innlandet fylke	NO
+Haugabekken	a	62.6914	11.7493	Røros, Trøndelag fylke	NO
+Haugabekken	a	62.9374	7.7310	Gjemnes, Møre og Romsdal	NO
+Haugabekken	a	62.9470	11.0732	Holtålen, Trøndelag fylke	NO
+Haugabekken	a	62.9635	9.7584	Rennebu, Trøndelag fylke	NO
+Haugabekken	a	63.1558	9.8293	Orkland, Trøndelag fylke	NO
+Haugabekken	a	63.8670	11.6452	Verdal, Trøndelag fylke	NO
+Haugabekken	a	64.6347	11.2873	Namsos, Trøndelag fylke	NO
+Haugabotsvatnet	s	62.4808	7.6126	Rauma, Møre og Romsdal	NO
+Haugabottselva	a	62.4961	7.6041	Rauma, Møre og Romsdal	NO
+Haugaelva	a	61.5715	6.4570	Sunnfjord, Vestland fylke	NO
+Haugaelva	a	63.3164	8.7175	Aure, Møre og Romsdal	NO
+Haugaelva	a	64.9234	11.8658	Nærøysund, Trøndelag fylke	NO
+Haugagrovi	a	61.3542	7.2955	Luster, Vestland fylke	NO
+Haugakrokvatnet	s	60.0841	5.8763	Kvinnherad, Vestland fylke	NO
+Haugakupegrovi	a	61.5290	7.1616	Luster, Vestland fylke	NO
+Haugakvísl	a	65.1394	-19.5420	Nordväst	IS
+Haugakvísl	a	65.1801	-20.4530	Nordväst	IS
+Haugaløken	a	62.8340	7.8347	Gjemnes, Møre og Romsdal	NO
+Haugamyrbekken	a	63.7655	10.1797	Indre Fosen, Trøndelag fylke	NO
+Hauganbekken	a	68.5759	14.7477	Hadsel, Nordland fylke	NO
+Hauganetjernet	s	58.9659	11.6605	Halden, Østfold fylke	NO
+Haugarstjenn	s	59.1031	9.3326	Skien, Telemark fylke	NO
+Haugaråi	a	59.2781	8.7548	Kviteseid, Telemark fylke	NO
+Haugaslettjørnet	s	61.6771	10.0226	Ringebu, Innlandet fylke	NO
+Haugastibekken	a	63.2413	8.4709	Aure, Møre og Romsdal	NO
+Haugatjern	s	60.4624	9.0998	Nesbyen, Buskerud	NO
+Haugatjern	s	60.6616	9.3532	Nesbyen, Buskerud	NO
+Haugatjern	s	60.9193	9.0852	Nord-Aurdal, Innlandet fylke	NO
+Haugatjern	s	61.7113	9.5814	Sel, Innlandet fylke	NO
+Haugatjerne	s	60.8429	8.4463	Hemsedal, Buskerud	NO
+Haugatjønna	s	63.5930	11.1037	Levanger, Trøndelag fylke	NO
+Haugatjørn	s	59.4951	5.2518	Haugesund, Rogaland fylke	NO
+Haugatjørn	s	60.5132	6.0696	Kvam, Vestland fylke	NO
+Haugatjørn	s	61.1872	5.3906	Hyllestad, Vestland fylke	NO
+Haugatjørna	s	59.4985	5.2839	Sveio, Vestland fylke	NO
+Haugatjørna	s	59.9825	5.6067	Tysnes, Vestland fylke	NO
+Haugatjørna	s	61.2286	5.5885	Fjaler, Vestland fylke	NO
+Haugatjørna	s	62.6496	11.8706	Røros, Trøndelag fylke	NO
+Haugatjørni	s	60.7074	5.5110	Alver, Vestland fylke	NO
+Haugavatnet	s	59.4736	5.6833	Vindafjord, Rogaland fylke	NO
+Haugavatnet	s	63.0549	8.4270	Heim, Trøndelag fylke	NO
+Haugavatnet	s	64.2870	10.7319	Osen, Trøndelag fylke	NO
+Haugbakkbekken	a	66.0778	13.9750	Hemnes, Nordland fylke	NO
+Haugbekk	a	58.9952	8.5684	Nissedal, Telemark fylke	NO
+Haugbekken	a	59.7755	9.8493	Øvre Eiker, Buskerud	NO
+Haugbekken	a	60.9905	10.3887	Gjøvik, Innlandet fylke	NO
+Haugbekken	a	62.7119	9.5597	Oppdal, Trøndelag fylke	NO
+Haugbekken	a	63.4335	10.6666	Malvik, Trøndelag fylke	NO
+Haugbekken	a	63.4620	11.6002	Meråker, Trøndelag fylke	NO
+Haugbekken	a	63.8302	11.9765	Verdal, Trøndelag fylke	NO
+Haugbekken	a	64.3189	11.2044	Namsos, Trøndelag fylke	NO
+Haugbekken	a	69.1889	19.9570	Storfjord, Troms fylke	NO
+Haugdalsvannet	s	58.1365	7.2447	Lindesnes, Agder fylke	NO
+Haugebekken	a	58.5678	7.8295	Evje og Hornnes, Agder fylke	NO
+Haugebekken	a	59.2331	7.4321	Valle, Agder fylke	NO
+Haugebekken	a	59.2388	11.1580	Sarpsborg, Østfold fylke	NO
+Haugebekken	a	59.5636	8.0134	Vinje, Telemark fylke	NO
+Haugebuetjønnin	s	59.1515	7.6438	Valle, Agder fylke	NO
+Haugedalsvatnet	s	62.0346	6.9025	Stranda, Møre og Romsdal	NO
+Haugeelva	a	61.8424	4.9679	Bremanger, Vestland fylke	NO
+Haugeelva	a	62.1658	5.7338	Vanylven, Møre og Romsdal	NO
+Haugeelva	a	62.2072	5.5879	Sande, Møre og Romsdal	NO
+Haugefjellbekken	a	59.9783	8.9261	Tinn, Telemark fylke	NO
+Haugefjelltjørnan,austre	s	59.9770	8.9443	Tinn, Telemark fylke	NO
+Haugefjelltjørnan,nordre	s	59.9803	8.9385	Tinn, Telemark fylke	NO
+Haugefjelltjørnan,s	s	59.9749	8.9363	Tinn, Telemark fylke	NO
+Haugeholmbekken	a	59.4122	8.1483	Tokke, Telemark fylke	NO
+Haugelandsbekken	a	59.1162	7.4869	Valle, Agder fylke	NO
+Haugelandsbekken	a	59.3987	8.0170	Tokke, Telemark fylke	NO
+Haugelandstjørna	s	58.2590	6.6092	Flekkefjord, Agder fylke	NO
+Haugelandsvann	s	58.2571	6.7785	Kvinesdal, Agder fylke	NO
+Haugelibekken	a	60.0814	8.6451	Tinn, Telemark fylke	NO
+Haugelva	a	58.8001	9.0633	Gjerstad, Agder fylke	NO
+Haugelva	a	60.3074	9.7473	Ringerike, Buskerud	NO
+Haugelva	a	62.4816	6.6317	Ålesund, Møre og Romsdal	NO
+Haugelva	a	62.9015	7.1774	Hustadvika, Møre og Romsdal	NO
+Haugelva	a	67.2918	15.1833	Fauske, Nordland fylke	NO
+Haugelva	a	68.2781	14.1080	Vestvågøy, Nordland fylke	NO
+Haugelva	a	68.7289	14.6460	Bø, Nordland fylke	NO
+Haugelva	a	70.0464	20.7282	Skjervøy, Troms fylke	NO
+Haugemssæterbekken	a	63.2980	9.7450	Orkland, Trøndelag fylke	NO
+Haugenattjørni	s	59.9712	8.5670	Tinn, Telemark fylke	NO
+Haugenelva	a	69.2261	18.2193	Senja, Troms fylke	NO
+Haugenestjønn	s	58.0933	7.2585	Lindesnes, Agder fylke	NO
+Haugenestjønn	s	58.8396	8.5520	Åmli, Agder fylke	NO
+Haugensbekken	a	59.5006	11.2058	Skiptvet, Østfold fylke	NO
+Haugerbekken	a	59.9066	10.9553	Lørenskog, Akershus fylke	NO
+Haugerfløyten	a	61.0360	10.2728	Lillehammer, Innlandet fylke	NO
+Haugerobekken	a	59.5829	8.7614	Hjartdal, Telemark fylke	NO
+Haugertjernet	s	59.5741	10.6749	Vestby, Akershus fylke	NO
+Haugertjernet	s	60.4825	11.3231	Stange, Innlandet fylke	NO
+Haugerudbekken	a	60.8092	9.7310	Sør-Aurdal, Innlandet fylke	NO
+Haugerudtjernet	s	61.0819	9.3498	Nord-Aurdal, Innlandet fylke	NO
+Haugesettjønni	s	59.6234	8.3016	Seljord, Telemark fylke	NO
+Haugesetåne	a	61.0898	8.4547	Vang, Innlandet fylke	NO
+Haugesjø	s	59.9458	9.4594	Flesberg, Buskerud	NO
+Haugesmåtjønnin	s	59.1488	7.6773	Valle, Agder fylke	NO
+Haugestadvannet	s	59.5281	10.1179	Holmestrand, Vestfold fylke	NO
+Haugestemmen	s	58.2996	7.0970	Kvinesdal, Agder fylke	NO
+Haugestøltjørn	s	59.5581	8.0363	Vinje, Telemark fylke	NO
+Haugesætjørnane	s	59.6215	7.9066	Vinje, Telemark fylke	NO
+Haugetjern	s	59.1786	11.7645	Aremark, Østfold fylke	NO
+Haugetjernet	s	59.0978	10.8703	Hvaler, Østfold fylke	NO
+Haugetjønn	s	58.1309	7.8993	Kristiansand, Agder fylke	NO
+Haugetjønn	s	58.4256	7.0356	Kvinesdal, Agder fylke	NO
+Haugetjønni	s	59.2349	7.4298	Valle, Agder fylke	NO
+Haugetjørn	s	59.9853	9.0125	Rollag, Buskerud	NO
+Haugetjørna	s	60.8958	5.1762	Masfjorden, Vestland fylke	NO
+Haugetjørni	s	59.3730	8.1577	Tokke, Telemark fylke	NO
+Haugetufttjønn	s	59.6005	9.1069	Notodden, Telemark fylke	NO
+Haugevannet	s	58.3336	8.2448	Birkenes, Agder fylke	NO
+Haugevassbekken	a	58.3281	8.2478	Birkenes, Agder fylke	NO
+Haugevassbekken	a	58.8851	6.9761	Sirdal, Agder fylke	NO
+Haugevatn	s	58.7094	6.7029	Sirdal, Agder fylke	NO
+Haugevatnet	s	58.2561	8.0674	Kristiansand, Agder fylke	NO
+Haugevatnet	s	59.3581	5.3953	Tysvær, Rogaland fylke	NO
+Haugevatnet	s	62.1273	5.5299	Vanylven, Møre og Romsdal	NO
+Haugevatnet	s	68.2380	14.2947	Vågan, Nordland fylke	NO
+Haugevatnet,l	s	58.8765	6.9982	Sirdal, Agder fylke	NO
+Haugevatnet,store	s	58.8733	7.0000	Sirdal, Agder fylke	NO
+Haugevollelva	a	60.6518	9.5963	Sør-Aurdal, Innlandet fylke	NO
+Haugeåi	a	59.3346	8.2876	Kviteseid, Telemark fylke	NO
+Haugfjellvatnet,nedre	s	68.4698	17.8591	Narvik, Nordland fylke	NO
+Haugfjellvatnet,øvre	s	68.4613	17.8821	Narvik, Nordland fylke	NO
+Hauggjardsbekken	a	63.4463	11.6079	Meråker, Trøndelag fylke	NO
+Haugijærvi	s	70.0565	24.9436	Porsanger, Finnmark fylke	NO
+Haugimillomtjørnan	s	59.3090	7.1596	Bykle, Agder fylke	NO
+Haugkjelda	a	61.4056	12.3533	Trysil, Innlandet fylke	NO
+Haugkvamselva	a	59.8535	6.2844	Etne, Vestland fylke	NO
+Haugkvernhusbekken	a	60.6007	10.2662	Søndre Land, Innlandet fylke	NO
+Hauglandbekken	a	59.1245	9.4518	Skien, Telemark fylke	NO
+Hauglandsbekken	a	58.3896	7.0362	Kvinesdal, Agder fylke	NO
+Hauglandselva	a	58.6925	8.8306	Vegårshei, Agder fylke	NO
+Hauglandselva	a	66.3743	13.1198	Lurøy, Nordland fylke	NO
+Hauglandstjønn	s	58.4512	8.0813	Birkenes, Agder fylke	NO
+Hauglandstjønna	s	58.2143	7.7996	Kristiansand, Agder fylke	NO
+Hauglandstjørna	s	59.3930	6.2945	Suldal, Rogaland fylke	NO
+Hauglandsvann	s	58.7124	8.8444	Vegårshei, Agder fylke	NO
+Hauglandsvatnet	s	58.3290	7.6508	Vennesla, Agder fylke	NO
+Hauglandsvatnet	s	59.6824	5.4505	Sveio, Vestland fylke	NO
+Hauglandsvatnet	s	60.2741	5.4555	Bergen, Vestland fylke	NO
+Hauglandtjenn	s	59.1283	9.4482	Skien, Telemark fylke	NO
+Hauglandtjønna	s	59.2714	9.1045	Nome, Telemark fylke	NO
+Hauglandtjørnan	s	59.5735	8.6074	Seljord, Telemark fylke	NO
+Hauglibekken	a	69.5695	21.2737	Nordreisa, Troms fylke	NO
+Hauglijärvi	s	69.5692	21.2796	Nordreisa, Troms fylke	NO
+Hauglitjønn	s	58.6296	8.4621	Froland, Agder fylke	NO
+Hauglivatnet	s	68.9347	18.1599	Salangen, Troms fylke	NO
+Hauglundfjoden	s	59.0591	11.6667	Halden, Østfold fylke	NO
+Haugmobekken	a	59.3169	9.5472	Skien, Telemark fylke	NO
+Haugnesbekken	a	63.3772	9.9327	Orkland, Trøndelag fylke	NO
+Haugomtjennet	s	60.8281	10.8653	Ringsaker, Innlandet fylke	NO
+Haugrimsbekken	a	59.9108	11.5854	Aurskog-Høland, Akershus fylke	NO
+Haugrolitjønn	s	59.5629	8.0997	Tokke, Telemark fylke	NO
+Haugsbekken	a	59.4540	11.1334	Skiptvet, Østfold fylke	NO
+Haugsbekken	a	59.5106	9.3289	Midt-Telemark, Telemark fylke	NO
+Haugsbekken	a	60.7399	11.9171	Våler, Innlandet fylke	NO
+Haugsbekken	a	60.8773	8.5395	Hemsedal, Buskerud	NO
+Haugsbekken	a	62.6425	10.9356	Os, Innlandet fylke	NO
+Haugsbustemmen	s	59.6731	5.5173	Sveio, Vestland fylke	NO
+Haugsdalselva	a	60.8500	5.5167	Masfjorden, Vestland fylke	NO
+Haugselva	a	59.3026	9.9420	Larvik, Vestfold fylke	NO
+Haugselva	a	62.2362	5.5834	Sande, Møre og Romsdal	NO
+Haugselvi	a	60.3267	6.3848	Ullensvang, Vestland fylke	NO
+Haugselvi	a	60.3585	5.8052	Samnanger, Vestland fylke	NO
+Haugsetbekken	a	59.9142	9.2804	Rollag, Buskerud	NO
+Haugseterbekken	a	62.8617	9.9263	Rennebu, Trøndelag fylke	NO
+Haugsetertjernet	s	59.7019	10.0868	Drammen, Buskerud	NO
+Haugsgjelgrovi	a	60.6743	6.5837	Voss, Vestland fylke	NO
+Haugsgrovvatnet	s	60.7978	6.0284	Vaksdal, Vestland fylke	NO
+Haugsjåvatnet	s	58.6097	8.7291	Froland, Agder fylke	NO
+Haugsjøen	s	60.5268	12.0275	Åsnes, Innlandet fylke	NO
+Haugsjøen	s	60.8069	9.3015	Nord-Aurdal, Innlandet fylke	NO
+Haugsjøen	s	60.9783	9.8206	Nordre Land, Innlandet fylke	NO
+Haugskogvatnet	s	70.5060	25.7749	Porsanger, Finnmark fylke	NO
+Haugslettbekken	a	64.3761	12.4120	Snåase - Snåsa, Trøndelag fylke	NO
+Haugslibekken	a	63.8017	11.5111	Verdal, Trøndelag fylke	NO
+Haugsnesdalsvatnet	s	68.6971	14.7510	Bø, Nordland fylke	NO
+Haugsputten	s	60.0601	10.9334	Nittedal, Akershus fylke	NO
+Haugstjenn	s	59.0942	8.9583	Drangedal, Telemark fylke	NO
+Haugstjernet	s	61.0966	10.1230	Lillehammer, Innlandet fylke	NO
+Haugstjønna	s	61.2673	10.6344	Øyer, Innlandet fylke	NO
+Haugstjønna	s	62.3049	11.7340	Os, Innlandet fylke	NO
+Haugstjørn	s	59.0084	7.3163	Valle, Agder fylke	NO
+Haugstjørnane	s	63.7066	10.2393	Indre Fosen, Trøndelag fylke	NO
+Haugstjørni	s	60.7052	5.2045	Alver, Vestland fylke	NO
+Haugstveitjønna	s	60.5446	5.5319	Osterøy, Vestland fylke	NO
+Haugstølbekken	a	59.1979	8.8584	Drangedal, Telemark fylke	NO
+Haugstølputten	s	60.8384	9.6349	Etnedal, Innlandet fylke	NO
+Haugstølvannet	s	59.2002	8.8523	Drangedal, Telemark fylke	NO
+Haugstøyltjørna	s	58.8916	8.6972	Nissedal, Telemark fylke	NO
+Haugsvatn	s	65.7412	-15.7539	Nordöst	IS
+Haugsvatn	s	65.7484	-21.5746	Västfjordarna	IS
+Haugsvatnet	s	60.6661	5.3555	Alver, Vestland fylke	NO
+Haugsvatnet	s	60.9981	5.2937	Gulen, Vestland fylke	NO
+Haugsvatnet	s	61.1779	5.4328	Hyllestad, Vestland fylke	NO
+Haugsvebekken	a	61.0230	10.7331	Ringsaker, Innlandet fylke	NO
+Haugsvollbekken	a	59.8906	10.4195	Bærum, Akershus fylke	NO
+Haugsværvatnet	s	60.8941	5.5228	Masfjorden, Vestland fylke	NO
+Haugsá	a	65.6870	-14.8651	Öst	IS
+Haugsæterbekken	a	60.9615	11.1247	Hamar, Innlandet fylke	NO
+Haugsætertjenn	s	60.5773	10.2418	Søndre Land, Innlandet fylke	NO
+Haugsøyvatnet,ins	s	60.8278	5.1706	Masfjorden, Vestland fylke	NO
+Haugtjenn	s	58.4412	8.5285	Arendal, Agder fylke	NO
+Haugtjenn	s	58.6770	8.8222	Vegårshei, Agder fylke	NO
+Haugtjennet	s	60.8352	10.8744	Ringsaker, Innlandet fylke	NO
+Haugtjern	s	59.0895	11.5198	Halden, Østfold fylke	NO
+Haugtjern	s	59.6987	11.5782	Aurskog-Høland, Akershus fylke	NO
+Haugtjern	s	60.5169	10.2622	Gran, Innlandet fylke	NO
+Haugtjerna,øvre	s	59.1418	9.3052	Skien, Telemark fylke	NO
+Haugtjernet	s	60.7985	10.0486	Nordre Land, Innlandet fylke	NO
+Haugtjødne	s	60.6738	8.1282	Hol, Buskerud	NO
+Haugtjønna	s	61.6207	11.6016	Rendalen, Innlandet fylke	NO
+Haugtjønna	s	62.2706	11.4660	Tolga, Innlandet fylke	NO
+Haugtjønna	s	62.4413	8.5946	Sunndal, Møre og Romsdal	NO
+Haugtjønna	s	62.4802	6.6225	Ålesund, Møre og Romsdal	NO
+Haugtjørna	s	64.1641	10.5346	Åfjord, Trøndelag fylke	NO
+Haugtjørna	s	64.5458	11.8579	Overhalla, Trøndelag fylke	NO
+Haugtjørnbekken	a	62.3462	9.7583	Oppdal, Trøndelag fylke	NO
+Haugtjørnin	s	62.3526	9.7410	Oppdal, Trøndelag fylke	NO
+Haugvassbekken	a	64.2884	10.7228	Osen, Trøndelag fylke	NO
+Haugvatnet	s	61.9631	5.5011	Kinn, Vestland fylke	NO
+Haugvatnet	s	62.3501	6.6887	Sykkylven, Møre og Romsdal	NO
+Haugvatnet	s	68.2685	14.1156	Vestvågøy, Nordland fylke	NO
+Haugvatnet	s	68.2977	16.4313	Narvik, Nordland fylke	NO
+Haugvatnet	s	68.7280	14.6535	Bø, Nordland fylke	NO
+Haugvatnet	s	68.8173	15.2219	Øksnes, Nordland fylke	NO
+Haugvatnet	s	69.1255	17.9747	Sørreisa, Troms fylke	NO
+Haugvatnet	s	70.1814	19.9049	Karlsøy, Troms fylke	NO
+Haugvikelva	a	66.4897	13.2870	Rødøy, Nordland fylke	NO
+Haugvikvatnet	s	66.4924	13.3426	Rødøy, Nordland fylke	NO
+Haugvikåga	a	66.8143	13.9429	Meløy, Nordland fylke	NO
+Haugå	a	58.7158	6.7213	Sirdal, Agder fylke	NO
+Haugåga	a	67.2343	14.9179	Bodø, Nordland fylke	NO
+Haugåsbekken	a	60.2446	8.8231	Nore og Uvdal, Buskerud	NO
+Haugåsdalstjenn	s	58.4734	8.7092	Arendal, Agder fylke	NO
+Haugåsdaltjenn	s	58.5061	8.4793	Froland, Agder fylke	NO
+Haugåstjørna	s	64.6529	12.1973	Høylandet, Trøndelag fylke	NO
+Nedre Haugmyrbakken	a	63.4460	11.7743	Meråker, Trøndelag fylke	NO
+Nedre Haugrudtjednet	s	61.0772	9.3401	Nord-Aurdal, Innlandet fylke	NO
+Nedre Haugtjenn	s	59.1440	9.2882	Skien, Telemark fylke	NO
+Haugbroängstorpet	o	57.4937	18.4905	Roma, Gotland kommun	SE
+Haugstajns	o	57.4287	18.8272	Gammelgarn, Gotland kommun	SE
+Haugland	o	60.4833	5.7333	Vaksdal, Vestland fylke	NO	439
+Hauge	o	59.1027	10.8719	Hvaler, Østfold fylke	NO	320
+Haug	o	59.9149	11.0819	Rælingen, Akershus fylke	NO
+Haug	o	60.3833	10.4333	Gran, Innlandet fylke	NO
+Haug	o	60.4333	11.5000	Nord-Odal, Innlandet fylke	NO
+Haug	o	60.9167	11.0000	Ringsaker, Innlandet fylke	NO
+Haug	o	65.0500	11.6000	Leka, Trøndelag fylke	NO
+Haug	o	67.2920	15.1724	Fauske, Nordland fylke	NO
+Haug	o	67.9181	15.1875	Steigen, Nordland fylke	NO
+Haug	o	68.1372	13.5273	Vestvågøy, Nordland fylke	NO
+Haug	o	68.5000	14.7500	Hadsel, Nordland fylke	NO
+Haug	o	69.1167	17.8000	Dyrøy, Troms fylke	NO
+Hauga	o	59.3265	6.4524	Hjelmeland, Rogaland fylke	NO
+Haugabakka	o	58.7699	5.6229	Klepp, Rogaland fylke	NO
+Haugaland	o	59.5000	6.0000	Vindafjord, Rogaland fylke	NO
+Haugan	o	60.9333	9.3000	Nord-Aurdal, Innlandet fylke	NO
+Haugan	o	62.1121	10.5543	Alvdal, Innlandet fylke	NO
+Haugan	o	62.4159	10.9795	Tolga, Innlandet fylke	NO
+Haugan	o	62.5800	11.3897	Røros, Trøndelag fylke	NO
+Haugan	o	63.3833	10.0833	Trondheim, Trøndelag fylke	NO
+Haugan	o	63.5500	10.6667	Frosta, Trøndelag fylke	NO
+Haugane	o	60.4647	5.2256	Askøy, Vestland fylke	NO
+Haugantoppen	o	59.5379	10.0902	Holmestrand, Vestfold fylke	NO
+Hauge	o	56.2550	9.3656	Silkeborg Kommune, Mittjylland	DK
+Hauge	o	58.1333	7.5333	Lindesnes, Agder fylke	NO
+Hauge	o	58.3400	6.2819	Sokndal, Rogaland fylke	NO
+Hauge	o	59.2465	10.9985	Fredrikstad, Østfold fylke	NO
+Hauge	o	59.3667	5.4000	Tysvær, Rogaland fylke	NO
+Hauge	o	59.7167	5.5167	Sveio, Vestland fylke	NO
+Hauge	o	60.0641	5.9098	Kvinnherad, Vestland fylke	NO
+Hauge	o	61.3000	5.7833	Sunnfjord, Vestland fylke	NO
+Hauge	o	61.8413	4.9653	Bremanger, Vestland fylke	NO
+Hauge østre	o	58.0693	6.7606	Farsund, Agder fylke	NO
+Hauge,vestre	o	58.1189	6.6270	Farsund, Agder fylke	NO
+Haugebakke	o	58.5044	8.8672	Arendal, Agder fylke	NO
+Haugeland	o	58.2667	6.8000	Kvinesdal, Agder fylke	NO
+Haugen	o	58.8000	9.0667	Gjerstad, Agder fylke	NO
+Haugen	o	58.9333	6.9167	Sirdal, Agder fylke	NO
+Haugen	o	59.2335	10.2174	Vestfold fylke	NO
+Haugen	o	59.6167	9.4667	Kongsberg, Buskerud	NO
+Haugen	o	59.6656	10.3785	Drammen, Buskerud	NO
+Haugen	o	59.7167	9.0167	Notodden, Telemark fylke	NO
+Haugen	o	60.0333	9.8500	Modum, Buskerud	NO
+Haugen	o	61.0667	10.6333	Ringsaker, Innlandet fylke	NO
+Haugen	o	61.2500	5.0333	Fjaler, Vestland fylke	NO
+Haugen	o	61.3500	5.4167	Fjaler, Vestland fylke	NO
+Haugen	o	61.9167	5.8833	Stad, Vestland fylke	NO
+Haugen	o	62.4333	10.8667	Tolga, Innlandet fylke	NO
+Haugen	o	62.9500	10.4667	Midtre Gauldal, Trøndelag fylke	NO
+Haugen	o	63.1167	9.7000	Orkland, Trøndelag fylke	NO
+Haugen	o	63.2167	8.5833	Aure, Møre og Romsdal	NO
+Haugen	o	63.2959	9.0750	Heim, Trøndelag fylke	NO
+Haugen	o	63.8000	8.7833	Frøya, Trøndelag fylke	NO
+Haugen	o	64.8494	13.0256	Namsskogan, Trøndelag fylke	NO
+Haugen	o	68.4203	17.3836	Narvik, Nordland fylke	NO
+Haugen	o	68.7333	14.6500	Bø, Nordland fylke	NO
+Haugen	o	69.0667	16.5333	Harstad, Troms fylke	NO
+Haugen	o	69.1611	18.1369	Sørreisa, Troms fylke	NO
+Haugen	o	69.8428	21.0608	Nordreisa, Troms fylke	NO
+Haugenstua	o	59.4355	10.2013	Tønsberg, Vestfold fylke	NO
+Hauger	o	60.0110	10.7802	Oslo	NO
+Haugermåsan	o	60.0087	10.7733	Oslo	NO
+Haugerud	o	59.9608	10.7288	Oslo	NO
+Haugerud	o	59.9657	10.8728	Oslo	NO
+Hauggrend	o	59.3206	8.1393	Fyresdal, Telemark fylke	NO
+Haughom	o	58.5867	6.7243	Sirdal, Agder fylke	NO
+Haugland	o	58.3874	7.0350	Kvinesdal, Agder fylke	NO
+Haugland	o	58.4000	7.6000	Lindesnes, Agder fylke	NO
+Haugland	o	58.7000	5.6500	Time, Rogaland fylke	NO
+Haugland	o	58.9545	9.1191	Drangedal, Telemark fylke	NO
+Haugland	o	59.9167	5.9000	Kvinnherad, Vestland fylke	NO
+Haugland	o	60.2833	5.4667	Bergen, Vestland fylke	NO
+Haugland	o	60.4500	5.4000	Bergen, Vestland fylke	NO
+Haugland	o	60.5132	5.0855	Askøy, Vestland fylke	NO
+Haugland	o	60.6945	4.9331	Alver, Vestland fylke	NO
+Haugland	o	61.3333	5.3333	Fjaler, Vestland fylke	NO
+Haugland	o	66.3833	13.1167	Lurøy, Nordland fylke	NO
+Haugland	o	69.2333	17.9997	Senja, Troms fylke	NO
+Hauglandshella	o	60.4513	5.1578	Askøy, Vestland fylke	NO
+Haugli	o	68.9333	18.0500	Salangen, Troms fylke	NO
+Hauglund	o	59.1862	10.3178	Sandefjord, Vestfold fylke	NO
+Haugnes	o	70.0339	20.5733	Skjervøy, Troms fylke	NO
+Haugo	o	60.3786	5.4483	Bergen, Vestland fylke	NO
+Haugo	o	60.6167	6.4333	Voss, Vestland fylke	NO
+Haugsbygd	o	60.1616	10.3215	Ringerike, Buskerud	NO
+Haugsbø	o	61.3833	5.6833	Sunnfjord, Vestland fylke	NO
+Haugsdal	o	60.8500	5.5167	Masfjorden, Vestland fylke	NO
+Haugset	o	62.6333	9.5833	Oppdal, Trøndelag fylke	NO
+Haugsgjerdet	o	59.6577	5.7091	Vindafjord, Rogaland fylke	NO
+Haugsjå	o	58.9601	8.4753	Nissedal, Telemark fylke	NO
+Haugsjåsund	o	58.9442	8.5054	Nissedal, Telemark fylke	NO
+Haugsland	o	59.3833	6.3000	Suldal, Rogaland fylke	NO
+Haugsnes	o	68.6833	14.7167	Bø, Nordland fylke	NO
+Haugstad	o	60.6572	5.0889	Alver, Vestland fylke	NO
+Haugstranda	o	58.8833	9.3500	Kragerø, Telemark fylke	NO
+Haugsvik	o	60.8000	6.6500	Voss, Vestland fylke	NO
+Haugtuft	o	59.1878	10.2221	Sandefjord, Vestfold fylke	NO
+Haugtuft	o	59.5087	10.1430	Holmestrand, Vestfold fylke	NO
+Haugvik	o	66.8161	13.9460	Meløy, Nordland fylke	NO
+Haugåker	o	59.3130	9.8839	Vestfold fylke	NO
+Haugrönan	v	57.8936	19.0196	Fleringe, Gotland kommun	SE

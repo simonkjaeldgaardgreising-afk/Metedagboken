@@ -1,0 +1,535 @@
+Vaggeryd	T	57.4993	14.1333	Vaggeryds kommun	SE	5122
+Vagnhärad	T	58.9469	17.5072	Trosa kommun	SE	3397
+Vagonoremont	T	55.9000	37.5500	Moskva	RU	50000
+Etjmiadzin	T	40.1656	44.2946	Armavir	AM	47989	Vagharshapat
+Vagholi	T	18.5823	73.9830	Maharashtra	IN	33479
+Vāghodia	T	22.3051	73.4002	Gujarat	IN	16604
+Vagator	T	15.5977	73.7450	Goa	IN	14986
+Vāghāpur	T	20.3954	78.1106	Maharashtra	IN	12684
+Vagay	T	57.9341	69.0137	Tiumen	RU	4951
+Vágia	T	38.3175	23.1775	Central Greece	GR	4535
+Vagos	T	40.5560	-8.6817	Aveiro	PT	4529
+Vago	T	45.4199	11.1302	Veneto	IT	4000
+Vaghashen	T	40.1361	45.3307	Gegharkunik	AM	3964
+Vagney	T	48.0063	6.7174	Grand Est	FR	3860
+Văgiuleşti	T	44.7167	23.0833	Gorj	RO	3114
+Vagen	T	47.8741	11.8845	Bayern	DE	1792
+Vaglio Basilicata	T	40.6664	15.9143	Basilicate	IT	1534
+Vågåmo	T	61.8751	9.0967	Innlandet fylke	NO	1487
+Vágur	T	61.4732	-6.8118	Suðuroy	FO	1333
+Vaglia	T	43.9107	11.2800	Toscana	IT	885
+Vagouiné	T	7.1365	-7.7371	Montagnes	CI	632
+Vagli	T	43.2602	13.6350	The Marches	IT	578
+Vágfüzes	T	47.8514	18.0520	Nitra	SK	563
+Vagui	T	21.1622	-100.3414	Guanajuato	MX	552
+Vaghatin	T	39.5046	46.1205	Siunik	AM	520
+Våge	T	60.0435	5.5227	Vestland fylke	NO	513
+Vaglio Serra	T	44.7963	8.3389	Piedmont	IT	151
+Vågaholmen	T	66.7137	13.2871	Nordland fylke	NO
+Lill-Vägsjön	s	62.5184	17.7836	Häggdånger, Härnösands kommun	SE
+Lilla Vaggetjärnen	s	57.8232	12.6007	Töllsjö, Bollebygds kommun	SE
+Nedre Vågstjärnen	s	64.0073	15.4458	Ström, Strömsunds kommun	SE
+Norra Vaglarna	s	59.0236	11.2928	Hogdal, Strömstads kommun	SE
+Stor-Vägsjön	s	62.5278	17.7686	Häggdånger, Härnösands kommun	SE
+Stora Vaggetjärnen	s	57.8243	12.6071	Töllsjö, Bollebygds kommun	SE
+Södra Vaglarna	s	59.0153	11.2672	Hogdal, Strömstads kommun	SE
+Vagersjön	s	56.8327	12.8222	Getinge, Halmstads kommun	SE
+Vaggejaure	s	66.1167	16.6667	Norrbotten	SE
+Vaggejåkkå	a	66.2167	16.0500	Västerbotten	SE
+Vaggeälven	a	59.7284	12.5265	Ny, Arvika kommun	SE
+Vaggmeden	s	60.3891	14.9714	Gagnef, Gagnefs kommun	SE
+Vaggotjärnen	s	63.6631	18.3409	Björna, Örnsköldsviks kommun	SE
+Vaglarna	s	59.0210	11.2878	Västra Götaland	SE
+Vagnaren	s	58.9006	15.8366	Skedevi, Finspångs kommun	SE
+Vagnbroströmmen	a	59.8996	18.5520	Edsbro, Norrtälje kommun	SE
+Vagndalabäcken	a	57.1028	12.9487	Krogsered, Falkenbergs kommun	SE
+Vagndammen	s	58.0077	11.6438	Stenkyrka, Tjörns kommun	SE
+Vagnsbrobäcken	a	57.5235	15.8650	Vena, Hultsfreds kommun	SE
+Vagnsjö	s	59.0320	11.1484	Hogdal, Strömstads kommun	SE
+Vagnsjön	s	57.6694	15.3627	Ingatorp, Eksjö kommun	SE
+Vagnsjön	s	58.1114	14.7907	Trehörna, Ödeshögs kommun	SE
+Vagnsjön	s	58.4052	13.6271	Eggby, Skara kommun	SE
+Vagnstadbäcken	a	57.6569	14.0513	Månsarp, Jönköpings kommun	SE
+Vággiejuhka	a	66.2178	15.9654	Sorsele kommun	SE
+Vággiejuhka	s	66.2123	15.9295	Sorsele kommun	SE
+Vággiejávrrie	s	66.2020	15.8017	Sorsele kommun	SE
+Vägabäcken	a	62.3217	13.6556	Hede, Härjedalens kommun	SE
+Vägaflobäcken	a	63.7577	14.3667	Föllinge, Krokoms kommun	SE
+Vägagöljen	s	57.9530	13.9955	Gustav Adolf, Habo kommun	SE
+Vägamyrbäcken	a	63.7852	18.5754	Björna, Örnsköldsviks kommun	SE
+Vägamyrbäcken	a	65.4537	20.1743	Piteå kommun	SE
+Vägamyrtjärnen	s	64.6532	19.0224	Lycksele kommun	SE
+Vägaskälstjärnen	s	61.9234	14.7065	Älvros, Härjedalens kommun	SE
+Vägaskälstjärnen	s	63.5132	16.1763	Ramsele, Sollefteå kommun	SE
+Vägaskälstjärnen	s	64.8515	19.0921	Lycksele kommun	SE
+Vägaskälstjärnen	s	65.3324	17.4556	Sorsele kommun	SE
+Vägaskältjärnen	s	65.4675	16.6869	Sorsele kommun	SE
+Vägatjärnen	s	63.5024	13.2092	Kall, Åre kommun	SE
+Vägatjärnen	s	64.6181	19.2601	Degerfors, Vindelns kommun	SE
+Vägatjärnen	s	65.3164	19.1372	Arvidsjaur, Arvidsjaurs kommun	SE
+Vägatjärnen	s	65.4048	20.4039	Piteå kommun	SE
+Vägatjärnen	s	65.4851	18.9194	Arvidsjaur, Arvidsjaurs kommun	SE
+Vägatjärnen	s	65.6301	19.6377	Arvidsjaur, Arvidsjaurs kommun	SE
+Vägatjärnen	s	65.6523	17.7516	Arjeplog, Arjeplogs kommun	SE
+Vägatjärnen	s	65.7260	18.0011	Arjeplog, Arjeplogs kommun	SE
+Vägatjärnen	s	66.0769	22.3344	Råneå, Luleå kommun	SE
+Vägatjärnen	s	66.1000	22.2587	Råneå, Luleå kommun	SE
+Vägaviken	s	66.1979	17.5814	Arjeplog, Arjeplogs kommun	SE
+Vägbäcken	a	63.4306	13.7338	Alsen, Krokoms kommun	SE
+Vägetjärnen	s	57.6015	11.9992	Mölndal, Mölndals kommun	SE
+Vägetjärnet	s	58.7252	12.2286	Dalskog, Melleruds kommun	SE
+Väggagölen	s	57.9090	14.6710	Vireda, Aneby kommun	SE
+Vägglustjärnen	s	64.0751	16.3439	Tåsjö, Strömsunds kommun	SE
+Väggöl	s	57.2498	15.4964	Virserum, Hultsfreds kommun	SE
+Väggölen	s	58.6586	15.4536	Tjällmo, Motala kommun	SE
+Väglasjön	s	56.4758	13.8075	Hallaryd, Älmhults kommun	SE
+Väglången	s	57.0666	13.5636	Jälluntofta, Hylte kommun	SE
+Vägnabergsgölen	s	57.2068	14.8129	Asa, Växjö kommun	SE
+Vägnan	s	61.3747	15.9381	Ovanåker, Ovanåkers kommun	SE
+Vägsjön	s	58.6468	15.4675	Tjällmo, Finspångs kommun	SE
+Vägsjön	s	60.2620	13.0936	Vitsand, Torsby kommun	SE
+Vägsjön	s	60.2771	13.0825	Vitsand, Torsby kommun	SE
+Vägsjön	s	62.5231	17.8204	Häggdånger, Härnösands kommun	SE
+Vägsjön	s	64.4256	19.9236	Degerfors, Vindelns kommun	SE
+Vägstjärn	s	60.8167	15.8167	Dalarna	SE
+Vägtjärnen	s	59.4139	12.0202	Holmedal, Årjängs kommun	SE
+Vägtjärnen	s	60.1498	13.9316	Gustav Adolf, Hagfors kommun	SE
+Vägtjärnet	s	58.6978	12.2519	Ör, Melleruds kommun	SE
+Vägumeviken	s	57.7276	18.8068	Othem, Gotland kommun	SE
+Vägån	a	60.2874	13.0578	Vitsand, Torsby kommun	SE
+Västra Vägtjärnen	s	58.7736	12.2517	Bäcke, Bengtsfors kommun	SE
+Vågaren	s	59.5125	15.2967	Frövi, Lindesbergs kommun	SE
+Vågarna	a	62.4094	13.6549	Hede, Härjedalens kommun	SE
+Vågarna	s	63.5539	15.3571	Hammerdal, Strömsunds kommun	SE
+Vågbäcken	a	62.9508	14.9497	Lockne, Östersunds kommun	SE
+Vågbäcken	a	63.2776	15.1287	Lit, Östersunds kommun	SE
+Vågbäcken	a	63.7336	14.7565	Föllinge, Krokoms kommun	SE
+Vågbäcktjärnen	s	62.4591	13.6322	Hede, Härjedalens kommun	SE
+Vågefjärden	s	63.2227	18.7535	Själevad, Örnsköldsviks kommun	SE
+Vågen	a	61.7994	16.1296	Ljusdal, Ljusdals kommun	SE
+Vågen	a	61.8436	15.7594	Färila, Ljusdals kommun	SE
+Vågen	a	63.5449	15.4371	Hammerdal, Strömsunds kommun	SE
+Vågen	a	63.7311	15.1219	Gåxsjö, Strömsunds kommun	SE
+Vågen	s	61.2742	16.8559	Söderala, Söderhamns kommun	SE
+Vågen	s	61.3440	16.3989	Bollnäs kommun	SE
+Vågen	s	61.4803	17.1488	Enånger, Hudiksvalls kommun	SE
+Vågen	s	61.6327	17.4351	Rogsta, Hudiksvalls kommun	SE
+Vågen	s	61.7969	16.1585	Ljusdal, Ljusdals kommun	SE
+Vågen	s	63.1806	15.5431	Stugun, Ragunda kommun	SE
+Vågen	s	63.6112	15.4349	Hammerdal, Strömsunds kommun	SE
+Vågen	s	63.6738	15.5466	Hammerdal, Strömsunds kommun	SE
+Vågen	s	63.9115	15.3188	Ström, Strömsunds kommun	SE
+Vågen	s	63.9594	16.3391	Bodum, Strömsunds kommun	SE
+Vågen	s	63.9706	13.9559	Hotagen, Krokoms kommun	SE
+Vågen	s	64.3021	15.2774	Ström, Strömsunds kommun	SE
+Vågen	s	64.3796	14.3741	Frostviken, Strömsunds kommun	SE
+Vågen	s	64.4351	14.3465	Frostviken, Strömsunds kommun	SE
+Vågetjärnen	s	62.7839	16.2499	Hällesjö, Bräcke kommun	SE
+Vågfisket	s	58.5607	12.1165	Färgelanda kommun	SE
+Vågmalarna	s	61.7306	17.4563	Rogsta, Hudiksvalls kommun	SE
+Vågsbäcken	a	64.0034	15.4374	Ström, Strömsunds kommun	SE
+Vågselet	s	65.3329	19.0096	Arvidsjaur, Arvidsjaurs kommun	SE
+Vågselforsen	a	65.3229	19.0173	Malå kommun	SE
+Vågsfjärden	s	62.9230	18.2942	Nordingrå, Kramfors kommun	SE
+Vågsfjärden	s	62.9241	18.2558	Nordingrå, Kramfors kommun	SE
+Vågsjöarna	s	59.8027	13.5486	Ransäter, Munkfors kommun	SE
+Vågsjöarne	s	59.8000	13.5500	Värmland	SE
+Vågsjöbäcken	a	59.6947	15.9577	Gunnilbo, Skinnskattebergs kommun	SE
+Vågsjön	s	58.1410	12.3149	Upphärad, Trollhättan kommun	SE
+Vågsjön	s	59.7048	15.9828	Gunnilbo, Skinnskattebergs kommun	SE
+Vågsjön	s	59.7048	16.0106	Odensvi, Surahammars kommun	SE
+Vågsjön	s	59.8730	18.6535	Söderby-Karl, Norrtälje kommun	SE
+Vågsjön	s	60.8173	15.7821	Enviken, Falu kommun	SE
+Vågsjön	s	62.5728	17.2645	Indal, Sundsvalls kommun	SE
+Vågsjöån	a	59.7830	13.5414	Övre Ullerud, Forshaga kommun	SE
+Vågstjärnen	s	60.8128	15.8176	Enviken, Falu kommun	SE
+Vågstjärnen	s	62.8747	14.6743	Hackås, Bergs kommun	SE
+Vågsundstjärnen	s	61.2935	17.1919	Norrala, Söderhamns kommun	SE
+Vågsätersbäcken	a	58.4592	11.7861	Valbo-Ryr, Munkedals kommun	SE
+Vågsån	a	64.0223	15.4311	Ström, Strömsunds kommun	SE
+Vågtjärnen	s	61.4266	17.1874	Enånger, Hudiksvalls kommun	SE
+Vågtjärnen	s	61.6442	17.1462	Njutånger, Hudiksvalls kommun	SE
+Vågtjärnen	s	64.2858	14.9127	Ström, Strömsunds kommun	SE
+Vågträskbäcken	a	65.3260	18.9646	Malå kommun	SE
+Vågträsket	s	65.3204	18.9320	Malå kommun	SE
+Vågträsket	s	65.4692	19.0958	Arvidsjaur, Arvidsjaurs kommun	SE
+Östra Vägtjärnen	s	58.7726	12.2570	Dalskog, Melleruds kommun	SE
+Nedre Vågsvatnet	s	65.2642	12.1854	Sømna, Nordland fylke	NO
+Vagančica	a	44.5486	15.3200		HR
+Vagebeek	a	50.8000	3.8000	Provincie Oost-Vlaanderen, Flandern	BE
+Vagem Grande	a	40.2130	-8.5510	Coimbra	PT
+Vaggaselva	a	69.7887	20.2861	Lyngen, Troms fylke	NO
+Vaggatem	s	69.2716	29.2676	Sør-Varanger, Finnmark fylke	NO
+Vaggenusbekken	a	68.5782	17.2722	Tjeldsund, Troms fylke	NO
+Vaggevatnet	s	69.8476	29.4586	Sør-Varanger, Finnmark fylke	NO
+Vaghio	a	42.7002	9.2598	Upper Corsica, Korsika	FR
+Vagletjørn	s	58.8097	5.7374	Sandnes, Rogaland fylke	NO
+Vagnedalsvatnet	s	70.3317	22.4330	Hasvik, Finnmark fylke	NO
+Vagnfjordvatnet	s	69.8788	29.5762	Sør-Varanger, Finnmark fylke	NO
+Vagnillvatnet	s	62.8949	10.1741	Midtre Gauldal, Trøndelag fylke	NO
+Vagovina	a	45.8333	16.6833		HR
+Vaguette	a	49.9500	4.2000	Aisne, Hauts-de-France	FR
+Vagula Järv	s	57.8481	26.9075	Võru län	EE
+Vággejohka	a	68.4823	19.2514	Bardu, Troms fylke	NO
+Vággejohka	a	68.5000	19.3167	Bardu, Troms fylke	NO
+Vággejohka	a	70.5231	28.4617	Tana, Finnmark fylke	NO
+Vággijohka	a	69.8517	29.4391	Sør-Varanger, Finnmark fylke	NO
+Vággijohka	a	70.4989	24.2758	Hammerfest, Finnmark fylke	NO
+Vägara Laht	s	58.2366	22.3175	Saaremaa vald, Saare län	EE
+Vägaträsk	s	60.2809	25.2606	Helsinki sub-region, Nyland	FI
+Våg	s	59.7320	11.0199	Enebakk, Akershus fylke	NO
+Vågabekken	a	62.8320	8.5049	Sunndal, Møre og Romsdal	NO
+Vågabekken	a	64.0009	9.9002	Åfjord, Trøndelag fylke	NO
+Vågaelva	a	65.0747	11.5493	Leka, Trøndelag fylke	NO
+Vågakanalen	a	58.6890	5.5709	Hå, Rogaland fylke	NO
+Vågasætrevatnet	s	59.9707	5.1404	Austevoll, Vestland fylke	NO
+Vågatjønna	s	63.0931	7.8034	Kristiansund, Møre og Romsdal	NO
+Vågatjørni	s	60.6449	5.4819	Alver, Vestland fylke	NO
+Vågavatnet	s	59.3730	5.4107	Tysvær, Rogaland fylke	NO
+Vågavatnet	s	63.0352	7.4575	Averøy, Møre og Romsdal	NO
+Vågavatnet	s	63.5198	8.3690	Hitra, Trøndelag fylke	NO
+Vågavatnet	s	63.5553	9.1125	Hitra, Trøndelag fylke	NO
+Vågavatnet	s	63.7590	8.7913	Frøya, Trøndelag fylke	NO
+Vågavatnet,nedre	s	59.4840	6.1309	Vindafjord, Rogaland fylke	NO
+Vågavatnet,øvre	s	59.4879	6.1250	Vindafjord, Rogaland fylke	NO
+Vågaåna	a	59.4805	6.1302	Vindafjord, Rogaland fylke	NO
+Vågedammen	s	60.0458	10.8546	Nittedal, Akershus fylke	NO
+Vågeelva	a	68.4376	16.1481	Tjeldsund, Troms fylke	NO
+Vågelva	a	61.4464	5.2214	Askvoll, Vestland fylke	NO
+Vågelva	a	62.9621	8.2340	Tingvoll, Møre og Romsdal	NO
+Vågelva	a	69.7382	18.4877	Tromsø, Troms fylke	NO
+Vågen	s	63.0440	8.0743	Tingvoll, Møre og Romsdal	NO
+Vågen	s	63.1221	7.8410	Kristiansund, Møre og Romsdal	NO
+Vågevannet	s	57.9954	7.0777	Lindesnes, Agder fylke	NO
+Vågevatnet	s	60.3829	5.1192	Øygarden, Vestland fylke	NO
+Vågevatnet	s	61.7842	4.9750	Bremanger, Vestland fylke	NO
+Vågevatnet	s	62.4462	6.2209	Sula, Møre og Romsdal	NO
+Vågevatnet	s	68.4391	16.1542	Tjeldsund, Troms fylke	NO
+Våghalsloken	s	62.5980	11.8106	Røros, Trøndelag fylke	NO
+Vågneselva	a	69.7655	19.2648	Tromsø, Troms fylke	NO
+Vågsbekk	a	59.6378	8.0611	Vinje, Telemark fylke	NO
+Vågsbekken	a	59.6492	8.0303	Vinje, Telemark fylke	NO
+Vågsbøelva	a	62.9009	7.4181	Hustadvika, Møre og Romsdal	NO
+Vågsdalsvatnet	s	58.7309	8.2242	Åmli, Agder fylke	NO
+Vågsdalsvatnet	s	61.3558	6.0113	Sunnfjord, Vestland fylke	NO
+Vågselva	a	60.2479	5.2636	Bergen, Vestland fylke	NO
+Vågselva	a	60.9541	5.0234	Gulen, Vestland fylke	NO
+Vågselva	a	61.2606	5.4588	Fjaler, Vestland fylke	NO
+Vågselva	a	61.8911	5.3708	Bremanger, Vestland fylke	NO
+Vågselva	a	62.5814	6.5796	Ålesund, Møre og Romsdal	NO
+Vågselva	a	62.5889	7.3497	Rauma, Møre og Romsdal	NO
+Vågselva	a	63.2851	8.5475	Aure, Møre og Romsdal	NO
+Vågselva	a	65.2642	12.1680	Sømna, Nordland fylke	NO
+Vågsholttjenna	s	58.2861	8.5015	Grimstad, Agder fylke	NO
+Vågskardvatnet	s	61.2143	9.6369	Gausdal, Innlandet fylke	NO
+Vågslivatnet	s	59.7656	7.3760	Vinje, Telemark fylke	NO
+Vågsløken	a	62.7746	6.4508	Ålesund, Møre og Romsdal	NO
+Vågsmyrbekken	s	58.9174	5.7109	Stavanger, Rogaland fylke	NO
+Vågstjenna	s	58.9398	9.5804	Bamble, Telemark fylke	NO
+Vågstjørna	s	59.5799	5.7548	Vindafjord, Rogaland fylke	NO
+Vågstjørna	s	59.7811	5.1747	Bømlo, Vestland fylke	NO
+Vågstjørna	s	60.0340	5.5288	Tysnes, Vestland fylke	NO
+Vågsvatnet	s	61.3262	5.9800	Sunnfjord, Vestland fylke	NO
+Vågsvatnet	s	62.5692	6.5592	Ålesund, Møre og Romsdal	NO
+Vågsvågtjørnen	s	63.6817	8.3485	Frøya, Trøndelag fylke	NO
+Vågvassdalstjønna	s	65.6326	14.1812	Hattfjelldal, Nordland fylke	NO
+Vågvasstjørnan	s	65.6453	14.2078	Hattfjelldal, Nordland fylke	NO
+Vågvatnet	s	70.0201	20.9717	Skjervøy, Troms fylke	NO
+Vågåa	a	63.0745	8.2795	Heim, Trøndelag fylke	NO
+Vågåbekken	a	62.2245	8.2771	Lesja, Innlandet fylke	NO
+Vågåtjønna	s	63.6755	11.0024	Levanger, Trøndelag fylke	NO
+Vågåvatnet	s	61.8512	8.8528	Lom, Innlandet fylke	NO
+Vågøyvatnet	s	67.3033	14.5012	Bodø, Nordland fylke	NO
+Gamla vägändan	o	61.5192	13.2222	Särna, Älvdalens kommun	SE
+Lilla Vagnhester	o	57.4443	15.2679	Alseda, Vetlanda kommun	SE
+Lilla Vagnsvik	o	57.9278	14.6967	Lommaryd, Aneby kommun	SE
+Lilla Vägume	o	57.7599	18.8138	Lärbro, Gotland kommun	SE
+Lilla Vågen	o	63.5000	13.8333	Krokoms kommun	SE
+Nedre Vägstugan	o	59.2190	13.1006	Bro, Säffle kommun	SE
+Nya vägen	o	59.8810	15.0102	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nya vägen	o	59.9064	14.5632	Hällefors kommun	SE
+Stora Vagnsvik	o	57.9304	14.6891	Lommaryd, Aneby kommun	SE
+Stora Vägume	o	57.7572	18.8123	Lärbro, Gotland kommun	SE
+Vagelhem	o	57.8031	15.7526	Södra Vi, Vimmerby kommun	SE
+Vageln	o	58.7438	12.4704	Holm, Melleruds kommun	SE
+Vageln	o	59.2285	12.2337	Vårvik, Bengtsfors kommun	SE
+Vagelö	o	58.7286	15.6421	Hällestad, Finspångs kommun	SE
+Vagershåla	o	57.3622	12.2251	Landa, Kungsbacka kommun	SE
+Vagersta	o	58.8670	14.8616	Askersund, Askersunds kommun	SE
+Vagersta	o	59.7996	16.5246	Romfartuna, Västerås kommun	SE
+Vagge	o	59.7206	12.5068	Ny, Arvika kommun	SE
+Vagle	o	63.1795	14.5473	Frösö, Östersunds kommun	SE
+Vaglen	o	58.6252	11.6944	Krokstad, Munkedals kommun	SE
+Vagn	o	59.9026	18.5313	Edsbro, Norrtälje kommun	SE
+Vagnabäck	o	57.2836	12.3154	Veddige, Varbergs kommun	SE
+Vagnaröd	o	56.0503	13.8385	Nävlinge, Hässleholms kommun	SE
+Vagnbrotorp	o	59.8680	13.7363	Sunnemo, Hagfors kommun	SE
+Vagnbroängen	o	59.5540	14.2094	Lungsund, Storfors kommun	SE
+Vagnbroängen	o	59.5549	14.2387	Storfors kommun	SE
+Vagndala	o	57.1059	12.9479	Krogsered, Falkenbergs kommun	SE
+Vagnhalla	o	57.0340	12.5571	Sibbarp, Varbergs kommun	SE
+Vagnhester	o	57.4404	15.2958	Alseda, Vetlanda kommun	SE
+Vagnhult	o	57.8853	13.9443	Habo kommun	SE
+Vagnlid	o	59.0374	11.1557	Hogdal, Strömstads kommun	SE
+Vagnsbacka	o	58.5165	13.3572	Husaby, Götene kommun	SE
+Vagnsbacken	o	59.9493	16.2754	Västerfärnebo, Sala kommun	SE
+Vagnsbacken	o	60.1241	15.6143	Söderbärke, Smedjebackens kommun	SE
+Vagnsberg	o	59.9024	18.5311	Edsbro, Norrtälje kommun	SE
+Vagnsbro	o	58.0508	13.8082	Sandhem, Mullsjö kommun	SE
+Vagnsbrohagen	o	59.5287	15.2604	Lindesberg, Lindesbergs kommun	SE
+Vagnshed	o	58.0150	12.5277	Långared, Alingsås kommun	SE
+Vagnslätt	o	57.4115	12.2197	Fjärås, Kungsbacka kommun	SE
+Vagnslätt	o	57.9521	13.8104	Sandhem, Mullsjö kommun	SE
+Vagnslätt	o	58.1581	13.1403	Larv, Vara kommun	SE
+Vagnstad	o	56.8740	12.8257	Asige, Falkenbergs kommun	SE
+Vagnstad	o	58.5452	16.6201	Häradshammar, Norrköpings kommun	SE
+Vagnsunda	o	59.5759	18.7894	Blidö, Norrtälje kommun	SE
+Vagnsunda	o	59.5795	18.7537	Ljusterö, Norrtälje kommun	SE
+Vagntorpshultet	o	56.2683	15.3412	Edestad, Ronneby kommun	SE
+Vagnåla	o	59.8766	18.5428	Edsbro, Norrtälje kommun	SE
+Vággevárásj	o	67.2317	18.4495	Jokkmokk, Jokkmokks kommun	SE
+Väg	o	57.9571	12.9724	Vesene, Herrljunga kommun	SE
+Väg	o	59.4942	15.8659	Himmeta, Köpings kommun	SE
+Väga	o	56.3903	15.5538	Sillhövda, Karlskrona kommun	SE
+Vägabo	o	57.2678	13.8025	Kulltorp, Gnosjö kommun	SE
+Vägabo	o	57.3993	13.3535	Ambjörnarp, Tranemo kommun	SE
+Vägabo	o	57.4165	13.7789	Åsenhöga, Gnosjö kommun	SE
+Vägabo	o	57.4364	14.0510	Åker, Vaggeryds kommun	SE
+Vägabo	o	57.5453	13.3265	Tranemo kommun	SE
+Vägabo	o	57.6702	13.7113	Ölsremma, Tranemo kommun	SE
+Vägabäckkojan	o	62.3271	13.6570	Hede, Härjedalens kommun	SE
+Vägagården	o	57.9778	13.5324	Kölaby, Ulricehamns kommun	SE
+Vägaholm	o	56.9941	14.3444	Rydaholm, Värnamo kommun	SE
+Vägaholm	o	57.0309	13.6850	Ås, Gislaveds kommun	SE
+Vägaholm	o	57.0476	13.2949	Långaryd, Hylte kommun	SE
+Vägaholm	o	57.0889	14.3343	Rydaholm, Värnamo kommun	SE
+Vägaretorp	o	58.9982	14.7718	Viby, Hallsbergs kommun	SE
+Vägarna	o	58.5077	11.3911	Bottna, Tanums kommun	SE
+Vägarås	o	56.5075	13.8227	Traryd, Älmhults kommun	SE
+Vägarås	o	56.5091	13.7873	Traryd, Markaryds kommun	SE
+Vägasked	o	56.0198	13.4542	Norra Rörum, Höörs kommun	SE
+Vägaskälbacken	o	63.5911	15.3395	Hammerdal, Strömsunds kommun	SE
+Vägatorp	o	58.1534	12.9409	Eling, Vara kommun	SE
+Vägatorp	o	58.1561	12.7429	Essunga kommun	SE
+Vägatorp	o	58.1757	12.7697	Essunga kommun	SE
+Vägatorp	o	58.1826	12.7390	Essunga kommun	SE
+Vägatorpet	o	58.0097	12.8176	Algutstorp, Vårgårda kommun	SE
+Vägby	o	59.5107	15.8973	Kolsva, Köpings kommun	SE
+Vägdala	o	55.6710	13.7457	Brandstad, Sjöbo kommun	SE
+Vägen	o	57.1610	12.2448	Lindberg, Varbergs kommun	SE
+Vägen	o	58.0070	12.0237	Spekeröd, Stenungsunds kommun	SE
+Vägen	o	58.1994	12.6076	Främmestad, Essunga kommun	SE
+Vägen	o	58.2026	12.3276	Gärdhem, Trollhättan kommun	SE
+Vägen	o	58.2356	12.4512	Väne-Åsaka, Trollhättan kommun	SE
+Vägen	o	58.2408	12.8990	Södra Kedum, Vara kommun	SE
+Vägen	o	58.3052	12.5323	Norra Björke, Trollhättan kommun	SE
+Vägen	o	58.4165	14.0914	Tibro kommun	SE
+Vägen	o	58.5061	13.5515	Vättlösa, Götene kommun	SE
+Vägen	o	58.5411	12.3318	Brålanda, Vänersborgs kommun	SE
+Vägen	o	58.5732	11.3753	Kville, Tanums kommun	SE
+Vägen	o	58.6716	14.3665	Undenäs, Karlsborgs kommun	SE
+Vägen	o	58.7336	14.5215	Tived, Laxå kommun	SE
+Vägen	o	58.8378	11.9640	Rölanda, Dals-Ed kommun	SE
+Vägen	o	58.8674	14.7827	Askersund, Askersunds kommun	SE
+Vägen	o	59.0508	11.8261	Dals-Ed kommun	SE
+Vägen	o	59.1451	14.9213	Edsberg, Lekebergs kommun	SE
+Vägen	o	59.5182	14.3102	Storfors kommun	SE
+Vägen	o	59.6514	13.7574	Nyed, Karlstads kommun	SE
+Vägen	o	59.7767	12.3425	Eda kommun	SE
+Vägen	o	59.9102	13.7923	Sunnemo, Hagfors kommun	SE
+Vägen	o	59.9589	13.2730	Sunne kommun	SE
+Vägen	o	59.9960	13.2742	Lysvik, Sunne kommun	SE
+Vägen	o	60.0491	13.1031	Lysvik, Sunne kommun	SE
+Vägershult	o	56.9318	15.3682	Lenhovda, Uppvidinge kommun	SE
+Vägersjön	o	63.3194	16.4344	Edsele, Sollefteå kommun	SE
+Vägersta	o	63.2827	18.5333	Själevad, Örnsköldsviks kommun	SE
+Vägeryr	o	58.2647	11.8975	Resteröd, Uddevalla kommun	SE
+Vägeröd	o	58.2444	11.4869	Skaftö, Lysekils kommun	SE
+Vägestorp	o	58.0443	12.4294	Långared, Alingsås kommun	SE
+Vägestorp	o	58.3010	13.2201	Kvänum, Vara kommun	SE
+Vägestorp	o	58.3172	13.1444	Jung, Vara kommun	SE
+Vägga	o	56.1667	14.8833	Karlshamns kommun	SE
+Vägga	o	58.3649	11.2840	Askum, Sotenäs kommun	SE
+Väggaberget	o	58.6889	14.2324	Halna, Töreboda kommun	SE
+Väggarp	o	55.7870	13.2377	Örtofta, Eslövs kommun	SE
+Väggarp	o	55.8171	13.2373	Örtofta, Eslövs kommun	SE
+Väggarp	o	56.7930	12.7746	Getinge, Halmstads kommun	SE
+Väggarö	o	59.0036	17.8487	Sorunda, Nynäshamns kommun	SE
+Väggen	o	57.9063	14.6722	Lommaryd, Aneby kommun	SE
+Väggen	o	58.9500	16.3425	Stora Malm, Katrineholms kommun	SE
+Väggetorp	o	58.9525	14.1037	Amnehärad, Gullspångs kommun	SE
+Vägghall	o	57.1251	12.6539	Svartrå, Falkenbergs kommun	SE
+Väggruvan	o	59.5274	14.9617	Nora kommun	SE
+Väggve	o	60.6453	16.5577	Ovansjö, Sandvikens kommun	SE
+Väggves fäbod	o	60.7015	16.4512	Ovansjö, Sandvikens kommun	SE
+Väggården	o	58.0177	13.4335	Brismene, Falköpings kommun	SE
+Vägholm	o	58.9184	17.1453	Ludgo, Nyköpings kommun	SE
+Vägholmen	o	56.9715	14.3244	Rydaholm, Värnamo kommun	SE
+Väghult	o	56.3827	14.5936	Kyrkhult, Olofströms kommun	SE
+Väghult	o	56.3957	14.6045	Kyrkhult, Olofströms kommun	SE
+Väghult	o	56.7410	14.6638	Skatelöv, Alvesta kommun	SE
+Väghult	o	56.8180	14.6869	Vederslöv, Växjö kommun	SE
+Väghult	o	57.3748	12.6978	Torestorp, Marks kommun	SE
+Väghult	o	57.7058	13.2753	Tvärred, Ulricehamns kommun	SE
+Väghyltan	o	56.3482	15.9806	Torsås kommun	SE
+Vägla	o	56.4833	13.8000	Älmhults kommun	SE
+Väglösa	o	59.1133	14.2763	Rudskoga, Kristinehamns kommun	SE
+Väglösa	o	59.4380	16.3124	Tumbo, Eskilstuna kommun	SE
+Väglöstorp	o	59.7667	13.8000	Filipstads kommun	SE
+Vägmon	o	60.0052	12.7308	Gräsmark, Sunne kommun	SE
+Vägne	o	58.9338	12.0671	Håbol, Dals-Ed kommun	SE
+Vägnön	o	62.6636	17.9670	Säbrå, Härnösands kommun	SE
+Vägryd	o	57.2500	12.4500	Västra Götaland	SE
+Vägsele	o	64.5011	18.2670	Lycksele kommun	SE
+Vägsjöfors	o	60.2820	13.0434	Vitsand, Torsby kommun	SE
+Vägskälet	o	60.4862	17.1635	Hedesunda, Gävle kommun	SE
+Vägskälet	o	63.7599	14.4287	Föllinge, Krokoms kommun	SE
+Vägstorp	o	58.1294	15.4535	Ulrika, Linköpings kommun	SE
+Vägstorp	o	58.1918	15.3287	Västra Harg, Mjölby kommun	SE
+Vägstorp	o	58.2495	15.3550	Östra Tollstad, Mjölby kommun	SE
+Vägstorp	o	58.2719	15.5862	Vårdnäs, Linköpings kommun	SE
+Vägstorp	o	58.2933	15.4579	Gammalkil, Linköpings kommun	SE
+Vägstorp	o	58.3693	15.3502	Sjögestad, Linköpings kommun	SE
+Vägstorp	o	58.3885	15.3083	Viby, Mjölby kommun	SE
+Vägstorp	o	58.3899	15.2508	Viby, Mjölby kommun	SE
+Vägstorp	o	58.4195	15.3342	Västerlösa, Linköpings kommun	SE
+Vägstorpet	o	59.4957	15.8780	Himmeta, Köpings kommun	SE
+Vägtorpet	o	58.4918	16.4065	Tåby, Norrköpings kommun	SE
+Vägvisaregården	o	56.2165	15.1020	Bräkne-Hoby, Ronneby kommun	SE
+Vägänden	o	61.8975	13.1091	Särna, Älvdalens kommun	SE
+Vägängen	o	59.5828	17.6571	Håbo-Tibble, Upplands-Bro kommun	SE
+Västra Vägla	o	56.4825	13.8086	Hallaryd, Älmhults kommun	SE
+Västra Vågartorp	o	59.5106	15.2801	Lindesberg, Lindesbergs kommun	SE
+Vågagården	o	58.3477	15.0512	Högby, Mjölby kommun	SE
+Vågaretorp	o	59.5118	15.3014	Frövi, Lindesbergs kommun	SE
+Vågarna	o	62.8424	14.5142	Berg, Bergs kommun	SE
+Vågaräng	o	59.5070	15.3050	Frövi, Lindesbergs kommun	SE
+Vågaskär	o	59.6663	18.7072	Länna, Norrtälje kommun	SE
+Vågbacken	o	60.0091	13.6550	Norra Råda, Hagfors kommun	SE
+Vågbodarna	o	63.2801	15.1191	Lit, Östersunds kommun	SE
+Vågbro	o	61.3281	17.0657	Norrala, Söderhamns kommun	SE
+Vågdala	o	57.8828	15.3588	Norra Vi, Ydre kommun	SE
+Vågdalen	o	63.5992	16.2299	Ramsele, Sollefteå kommun	SE
+Vågdalen	o	63.8053	15.6854	Ström, Strömsunds kommun	SE
+Vågdrolet	o	62.8979	14.5403	Hackås, Bergs kommun	SE
+Våge	o	62.7925	16.2402	Hällesjö, Bräcke kommun	SE
+Våge	o	62.9423	14.9657	Lockne, Östersunds kommun	SE
+Våge	o	63.2118	14.0320	Hallen, Åre kommun	SE
+Våge	o	63.2449	16.8408	Helgum, Sollefteå kommun	SE
+Vågen	o	63.1025	16.4380	Ragunda kommun	SE
+Vågen	o	63.5333	13.8000	Krokoms kommun	SE
+Vågen	o	64.6469	13.7410	Frostviken, Strömsunds kommun	SE
+Vågerse	o	57.4286	12.4105	Surteby-Kattunga, Marks kommun	SE
+Vågerstad	o	58.5098	15.4186	Ljung, Linköpings kommun	SE
+Vågeänget	o	63.2333	18.8333	Örnsköldsviks kommun	SE
+Vågforsen	o	58.4377	15.2492	Skeppsås, Mjölby kommun	SE
+Våghalsen	o	60.1426	15.1445	Ludvika kommun	SE
+Våghäll	o	58.4888	15.5410	Vreta kloster, Linköpings kommun	SE
+Våglyckan	o	59.0478	14.9615	Viby, Hallsbergs kommun	SE
+Vågnäs	o	64.5925	18.5682	Lycksele kommun	SE
+Vågsjö	o	59.4862	18.1273	Täby kommun	SE
+Vågsjölund	o	59.4880	18.1234	Täby kommun	SE
+Vågslägden	o	63.2578	14.0201	Hallen, Åre kommun	SE
+Vågslätten	o	63.1723	15.5663	Stugun, Ragunda kommun	SE
+Vågslättkläppen	o	63.2175	15.6386	Stugun, Ragunda kommun	SE
+Vågsnäs	o	63.2402	18.7249	Själevad, Örnsköldsviks kommun	SE
+Vågsäng	o	61.7959	16.1321	Ljusdal, Ljusdals kommun	SE
+Vågsäter	o	58.4543	12.5947	Vänersnäs, Vänersborgs kommun	SE
+Vågsäter	o	58.4674	11.7902	Valbo-Ryr, Munkedals kommun	SE
+Vågsäter	o	63.1264	15.9722	Stugun, Ragunda kommun	SE
+Vågtorpet	o	63.1549	16.3241	Ragunda kommun	SE
+Vågträsk	o	65.3261	18.9521	Malå kommun	SE
+Vågön	o	63.2108	18.7167	Själevad, Örnsköldsviks kommun	SE
+Östra Vägla	o	56.4755	13.8240	Hallaryd, Älmhults kommun	SE
+Övre Vägstugan	o	59.2195	13.0979	Bro, Säffle kommun	SE
+Vågsvåg	o	61.9374	5.0478	Kinn, Vestland fylke	NO	228
+Vaggatem	o	69.2142	29.1545	Sør-Varanger, Finnmark fylke	NO
+Vagge	o	69.8564	29.4284	Sør-Varanger, Finnmark fylke	NO
+Vagnill	o	62.9167	10.2000	Midtre Gauldal, Trøndelag fylke	NO
+Vagstad	o	61.3667	5.2833	Askvoll, Vestland fylke	NO
+Vägaminnet	o	63.3336	22.4127	Vaasa, Österbotten	FI
+Vägby	o	61.3516	21.6527	Rauma, Satakunta	FI		Väipäre
+Vägby	o	61.3525	21.6554	Rauma, Satakunta	FI		Väipäremäki
+Våg	o	59.4633	5.4679	Tysvær, Rogaland fylke	NO
+Våg	o	63.2859	8.5406	Aure, Møre og Romsdal	NO
+Våg	o	64.8167	11.3167	Nærøysund, Trøndelag fylke	NO
+Våg	o	65.2667	12.1500	Sømna, Nordland fylke	NO
+Våg	o	65.7034	12.4114	Vevelstad, Nordland fylke	NO
+Våg	o	66.1366	12.5554	Dønna, Nordland fylke	NO
+Våg	o	67.1267	14.0591	Gildeskål, Nordland fylke	NO
+Våga	o	59.2833	5.3642	Karmøy, Rogaland fylke	NO
+Våga,nedre	o	57.9898	7.0622	Lindesnes, Agder fylke	NO
+Vågan	o	63.4000	8.9500	Heim, Trøndelag fylke	NO
+Vågan	o	63.4500	9.2667	Hitra, Trøndelag fylke	NO
+Vågan	o	67.2967	14.8494	Bodø, Nordland fylke	NO
+Vågan	o	69.1965	17.9446	Senja, Troms fylke	NO
+Vågane	o	61.4500	5.2333	Askvoll, Vestland fylke	NO
+Vågbø	o	62.9239	8.2800	Tingvoll, Møre og Romsdal	NO
+Våge	o	57.9833	7.0500	Lindesnes, Agder fylke	NO
+Våge	o	58.2167	6.5500	Flekkefjord, Agder fylke	NO
+Våge	o	58.5667	8.8333	Arendal, Agder fylke	NO
+Våge	o	59.3423	5.2754	Karmøy, Rogaland fylke	NO
+Våge	o	59.5000	5.3167	Sveio, Vestland fylke	NO
+Våge	o	59.5433	5.4419	Sveio, Vestland fylke	NO
+Våge	o	59.8500	5.7000	Kvinnherad, Vestland fylke	NO
+Våge	o	59.9856	5.0789	Austevoll, Vestland fylke	NO
+Våge	o	60.1000	5.9833	Kvinnherad, Vestland fylke	NO
+Våge	o	61.2667	5.0333	Fjaler, Vestland fylke	NO
+Våge	o	61.9374	5.0524	Kinn, Vestland fylke	NO
+Våge	o	66.7167	13.3000	Rødøy, Nordland fylke	NO
+Vågen	o	62.2167	5.6667	Sande, Møre og Romsdal	NO
+Vågen	o	63.0500	8.0667	Tingvoll, Møre og Romsdal	NO
+Vågen	o	69.9317	21.7214	Kvænangen, Troms fylke	NO
+Vågen	o	70.2106	21.2128	Kvænangen, Troms fylke	NO
+Vågenes	o	60.6769	4.9497	Alver, Vestland fylke	NO
+Vågland	o	63.1194	8.2825	Heim, Trøndelag fylke	NO
+Vågo	o	60.3889	5.1264	Øygarden, Vestland fylke	NO
+Vågos	o	63.1662	8.4399	Aure, Møre og Romsdal	NO
+Vågseidet	o	60.7221	5.2170	Alver, Vestland fylke	NO
+Vågsli	o	59.7676	7.3672	Vinje, Telemark fylke	NO
+Vagnstaviken	v	59.2355	16.1071	Öja, Eskilstuna kommun	SE
+Vägaskataviken	v	65.4307	22.1696	Nederluleå, Luleå kommun	SE
+Vägaviken	v	66.1991	17.5848	Arjeplog, Arjeplogs kommun	SE
+Vägbäckviken	v	63.4131	13.7617	Alsen, Krokoms kommun	SE
+Vägeröd ränna	v	58.2388	11.4896	Skaftö, Lysekils kommun	SE
+Vägga kile	v	58.3609	11.2795	Askum, Sotenäs kommun	SE
+Vägnöviken	v	62.6701	17.9446	Säbrå, Härnösands kommun	SE
+Vägumeviken	v	57.7391	18.8166	Lärbro, Gotland kommun	SE
+Vågarna	v	62.7598	14.6069	Berg, Bergs kommun	SE
+Vågefjärden	v	63.2213	18.7894	Själevad, Örnsköldsviks kommun	SE
+Vågen	v	61.3164	16.3065	Bollnäs kommun	SE
+Vågen	v	61.5517	17.4434	Hudiksvall, Hudiksvalls kommun	SE
+Vågen	v	61.6256	15.2459	Los, Ljusdals kommun	SE
+Vågen	v	61.7590	16.8855	Forsa, Hudiksvalls kommun	SE
+Vågen	v	61.7594	15.2716	Färila, Ljusdals kommun	SE
+Vågen	v	62.4109	15.0102	Haverö, Ånge kommun	SE
+Vågen	v	62.8698	15.4277	Revsund, Bräcke kommun	SE
+Vågen	v	62.8764	14.6260	Hackås, Bergs kommun	SE
+Vågen	v	63.1839	17.0339	Långsele, Sollefteå kommun	SE
+Vågen	v	63.1996	14.1210	Hallen, Åre kommun	SE
+Vågen	v	63.2597	13.9996	Hallen, Åre kommun	SE
+Vågen	v	63.2628	13.8216	Mattmar, Åre kommun	SE
+Vågen	v	63.2911	15.0938	Lit, Östersunds kommun	SE
+Vågen	v	63.3103	14.6771	Lit, Östersunds kommun	SE
+Vågen	v	63.3194	14.7342	Lit, Östersunds kommun	SE
+Vågen	v	63.7288	15.9555	Ström, Strömsunds kommun	SE
+Vågen	v	63.8096	15.6832	Ström, Strömsunds kommun	SE
+Vågen	v	63.8119	16.3847	Fjällsjö, Strömsunds kommun	SE
+Vågen	v	63.9121	15.3348	Ström, Strömsunds kommun	SE
+Vågen	v	64.0144	15.2081	Ström, Strömsunds kommun	SE
+Vågen	v	64.0161	14.0845	Hotagen, Krokoms kommun	SE
+Vågen	v	64.0619	15.3700	Ström, Strömsunds kommun	SE
+Vågen	v	64.0622	14.1211	Hotagen, Krokoms kommun	SE
+Vågen	v	64.2779	14.9199	Ström, Strömsunds kommun	SE
+Vågen	v	64.3122	15.0936	Ström, Strömsunds kommun	SE
+Vågen	v	64.3793	14.8128	Frostviken, Strömsunds kommun	SE
+Vågen	v	64.3806	14.3879	Frostviken, Strömsunds kommun	SE
+Vågen	v	64.4363	14.3553	Frostviken, Strömsunds kommun	SE
+Vågen	v	64.6457	13.7286	Frostviken, Strömsunds kommun	SE
+Våghalsviken	v	60.1447	15.1477	Ludvika kommun	SE
+Vågsavan	v	63.7269	12.9956	Kall, Åre kommun	SE
+Vågsundet	v	61.2950	17.1968	Norrala, Söderhamns kommun	SE
+Vågsviken	v	57.6621	16.1252	Hjorted, Västerviks kommun	SE
+Vågviken	v	61.0309	16.7388	Skog, Ockelbo kommun	SE
+Vågviken	v	62.8466	14.4993	Hackås, Bergs kommun	SE
+Vågviken	v	63.1333	15.9642	Stugun, Ragunda kommun	SE

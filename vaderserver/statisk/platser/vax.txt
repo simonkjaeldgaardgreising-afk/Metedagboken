@@ -1,0 +1,57 @@
+Växjö	T	56.8831	14.8426	Växjö kommun	SE	71282
+Vaxholm	T	59.4000	18.3488	Vaxholms kommun	SE	4849
+Våxtorp	T	56.4202	13.1108	Laholms kommun	SE	987
+Vaxgyl	s	56.2906	15.0311	Bräkne-Hoby, Ronneby kommun	SE
+Vaxsjön	s	55.9706	13.5205	Höör, Höörs kommun	SE
+Vaxsjön	s	62.7651	14.9766	Bodsjö, Bräcke kommun	SE
+Vaxsjöån	a	62.7787	14.9856	Bodsjö, Bräcke kommun	SE
+Vaxtunasjön	s	59.6115	18.6185	Länna, Norrtälje kommun	SE
+Växan	a	59.9287	12.2601	Eda kommun	SE
+Växaren	s	59.6928	12.2193	Järnskog, Eda kommun	SE
+Växboån	a	61.4142	16.5620	Bollnäs kommun	SE
+Växjösjön	s	56.8681	14.8096	Växjö kommun	SE
+Växnan	s	61.8510	16.0139	Ljusdal, Ljusdals kommun	SE
+Växsjön	s	61.4049	16.4635	Bollnäs kommun	SE
+Våxbergssjön	s	57.5618	12.8711	Kinnarumma, Borås kommun	SE
+Våxlandatjärnen	s	59.4768	12.1375	Silbodal, Årjängs kommun	SE
+Lilla Vaxtuna	o	59.6084	18.6227	Länna, Norrtälje kommun	SE
+Vaxborg	o	65.9386	17.5110	Arjeplog, Arjeplogs kommun	SE
+Vaxholm	o	65.7101	18.9185	Arvidsjaur, Arvidsjaurs kommun	SE
+Vaxhult	o	57.9361	15.5802	Kisa, Kinda kommun	SE
+Vaxkojan	o	61.2769	14.8825	Orsa kommun	SE
+Vaxmora	o	59.4616	17.9430	Sollentuna kommun	SE
+Vaxmyra	o	59.5313	17.8807	Ed, Upplands Väsby kommun	SE
+Vaxmyra	o	59.9705	17.6329	Ärentuna, Uppsala kommun	SE
+Vaxnäs	o	59.1123	18.2800	Österhaninge, Haninge kommun	SE
+Vaxnäs	o	65.6406	19.7253	Arvidsjaur, Arvidsjaurs kommun	SE
+Vaxnäs	o	66.3545	17.3701	Arjeplog, Arjeplogs kommun	SE
+Vaxtanäs	o	59.1433	16.6958	Lilla Malma, Flens kommun	SE
+Vaxtuna	o	59.6097	18.6097	Länna, Norrtälje kommun	SE
+Vaxtuna	o	59.6169	18.0862	Orkesta, Vallentuna kommun	SE
+Vaxäng	o	59.3652	17.1360	Toresund, Strängnäs kommun	SE
+Vaxåker	o	58.7335	16.5985	Kila, Nyköpings kommun	SE
+Västra Växbo	o	61.4007	16.5028	Bollnäs kommun	SE
+Västra Växsjö	o	61.4116	16.3831	Bollnäs kommun	SE
+Växbo	o	61.4088	16.5398	Bollnäs kommun	SE
+Växbo kvarn	o	61.4052	16.5558	Bollnäs kommun	SE
+Växjö	o	59.1345	18.1906	Österhaninge, Haninge kommun	SE
+Växsjö	o	61.4085	16.4184	Bollnäs kommun	SE
+Växtholm	o	64.0168	20.3593	Umeå kommun	SE
+Växtorp	o	57.6200	13.5561	Dalstorp, Tranemo kommun	SE
+Växtorp	o	57.8213	13.7113	Liared, Ulricehamns kommun	SE
+Växtorpet	o	57.5434	13.0046	Roasjö, Svenljunga kommun	SE
+Växvik	o	59.7078	12.2732	Köla, Eda kommun	SE
+Våxboryd	o	56.7565	16.1425	Förlösa, Kalmar kommun	SE
+Våxlanda	o	59.4705	12.1180	Silbodal, Årjängs kommun	SE
+Våxnäs	o	59.3863	13.4691	Karlstad, Karlstads kommun	SE
+Våxvik	o	58.5466	15.4570	Ljung, Linköpings kommun	SE
+Östra Växbo	o	61.4000	16.5333	Bollnäs kommun	SE
+Östra Våxome	o	60.0471	18.1847	Alunda, Östhammars kommun	SE
+Växar	o	59.9333	23.7167	Raaseporin, Nyland	FI
+Norra Vaxholmsfjärden	v	59.4097	18.3282	Vaxholm, Vaxholms kommun	SE
+Södra Vaxholmsfjärden	v	59.3969	18.3396	Vaxholm, Vaxholms kommun	SE
+Södra Vaxholmsfjärden	v	59.3977	18.3656	Vaxholm, Vaxholms kommun	SE
+Vaxvik	v	58.7064	17.4741	Bälinge, Nyköpings kommun	SE
+Vaxängsfjärden	v	59.3682	17.1507	Toresund, Strängnäs kommun	SE
+Vaxängsfjärden	v	59.3766	17.1188	Överselö, Strängnäs kommun	SE
+Växbostupet	v	61.4866	14.9853	Orsa kommun	SE

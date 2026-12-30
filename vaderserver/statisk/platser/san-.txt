@@ -1,0 +1,155 @@
++
+San	T	13.2970	-4.8963	Ségou	ML	103227
+San	T	10.3905	-6.4358	Savanes	CI	6896
+San	T	16.6984	96.0116	Yangonregionen	MM	2492
+San	a	50.7346	21.8433		PL
+San Antonio	T	29.4241	-98.4936	Texas	US	1526656
+San Diego	T	32.7157	-117.1647	Kalifornien	US	1404452
+San Jose	T	37.3394	-121.8950	Kalifornien	US	997368
+San Francisco	T	37.7749	-122.4194	Kalifornien	US	827526
+San Pedro Sula	T	15.5059	-88.0259	Departamento de Cortés	HN	801259
+San Luis Potosí	T	22.1523	-100.9714		MX	722772
+San Miguel de Tucumán	T	-26.8160	-65.2105	Tucumán	AR	548866
+San Salvador	T	13.6893	-89.1872		SV	525990
+San Juan	T	18.4663	-66.1057		PR	418140
+San Nicolás de los Garza	T	25.7417	-100.3022	Nuevo León	MX	412199
+San-Pédro	T	4.7485	-6.6363	Bas-Sassandra	CI	390654
+San Jose del Monte	T	14.8139	121.0453	Centrala Luzon	PH	357828
+San Pedro	T	14.3595	121.0473	Calabarzon	PH	348968
+San José	T	9.9339	-84.0849		CR	335007
+San Miguelito	T	9.0503	-79.4707	Panamá	PA	321501
+San Pablo City	T	14.0683	121.3256	Calabarzon	PH	300166	San Pablo
+San Cristóbal	T	7.7659	-72.2358	Táchira	VE	289852
+San Francisco Coacalco	T	19.6296	-99.1045	Mexiko	MX	277959
+San Salvador de Jujuy	T	-24.1928	-65.2934	Jujuy	AR	257970
+San Fernando	T	15.0343	120.6844	Centrala Luzon	PH	251248
+San Bernardo	T	-33.5922	-70.6996	Región Metropolitana de Santiago	CL	249858
+San Miguel	T	13.4826	-88.1821	San Miguel Department	SV	247126
+San Fernando de Apure	T	7.8896	-67.4718	Apure	VE	229197
+San Lorenzo	T	-25.3397	-57.5088	Central	PY	227876
+San Pedro de Macorís	T	18.4539	-69.3086		DO	217899
+San Bernardino	T	34.1083	-117.2898	Kalifornien	US	216108
+San Cristóbal de las Casas	T	16.7301	-92.6382	Chiapas	MX	215874
+San Felipe	T	10.3401	-68.7430	Yaracuy	VE	206270
+San Sebastián	T	43.3128	-1.9750	Baskien	ES	185357	Donostia / San Sebastián
+San Luis Río Colorado	T	32.4555	-114.7704	Sonora	MX	176685
+San Miguel de Allende	T	20.9153	-100.7439	Guanajuato	MX	174615
+San Luis	T	-33.2914	-66.3247		AR	169947
+San Miguel	T	-34.5433	-58.7123	Buenos Aires	AR	168762
+San Juan de los Morros	T	9.9125	-67.3540	Guárico	VE	160868
+San Juan Bautista Tuxtepec	T	18.0883	-96.1253	Oaxaca	MX	159452	Tuxtepec
+San Miguel del Padrón	T	23.0954	-82.3267	Havana	CU	159273
+San Blas-Canillejas	T	40.4389	-3.6154	regionen Madrid	ES	157367
+San Pablo de las Salinas	T	19.6660	-99.0898	Mexiko	MX	156191
+San Martin Texmelucan de Labastida	T	19.2843	-98.4389	Puebla	MX	155738
+San Cristóbal	T	18.4171	-70.1068		DO	154040
+San Jose	T	12.3528	121.0676	Mimaropa	PH	143495
+San Juan del Río	T	20.3890	-99.9964	Querétaro Arteaga	MX	138878
+San Juan Sacatepéquez	T	14.7189	-90.6442	Guatemala	GT	136886
+San José del Cabo	T	23.0541	-109.7037	Baja California Sur	MX	136285
+San Juan	T	14.5641	121.1343	Calabarzon	PH	135535
+San Mateo	T	14.6982	121.1236	Calabarzon	PH	134327
+San Juan	T	14.6000	121.0333	National Capital Region	PH	134312
+San Nicolás de los Arroyos	T	-33.3342	-60.2108	Buenos Aires	AR	134217
+San Pedro Garza García	T	25.6616	-100.4034	Nuevo León	MX	132128
+San Martin	T	-5.1859	-80.6693	Piura	PE	130000
+San Carlos del Zulia	T	9.0010	-71.9268	Zulia	VE	126353
+San Francisco de Macorís	T	19.2938	-70.2528	Duarte	DO	124763
+San Pedro de la Paz	T	-36.8390	-73.1003	Biobio	CL	121631
+San Carlos	T	9.6641	-68.5866	Cojedes	VE	120375
+San Rafael	T	-34.6153	-68.3324	Mendoza	AR	118009
+San Tung Chung Hang	T	22.2787	113.9431	Islands	HK	116000
+San Juan	T	-31.5373	-68.5257		AR	109123
+San Justo	T	-34.6811	-58.5638	Buenos Aires	AR	105274
+San Francisco De Borja	T	-12.0891	-76.9988	Lima	PE	105076
+San Mateo	T	37.5630	-122.3255	Kalifornien	US	103536
+San Angelo	T	31.4638	-100.4370	Texas	US	99893
+San Chaung	T	17.0953	96.0992	Yangonregionen	MM	99619
+San Carlos de Bariloche	T	-41.1456	-71.3082	Río Negro	AR	95394
+San Fernando	T	36.4759	-6.1982	Andalusien	ES	95174
+San Marcos	T	33.1434	-117.1661	Kalifornien	US	92931
+San Leandro	T	37.7249	-122.1561	Kalifornien	US	90712
+San Juan Bautista	T	11.0124	-63.9441	Nueva Esparta	VE	90387
+San Vicente	T	-35.0249	-58.4241	Buenos Aires	AR	90021
+San Antonio	T	-33.5947	-71.6075	Valparaiso	CL	87675
+San Ramón de la Nueva Orán	T	-23.1370	-64.3243	Salta	AR	86867
+San Pedro	T	33.7358	-118.2923	Kalifornien	US	83556
+San José de Guanipa	T	8.8872	-64.1651	Anzoátegui	VE	83092
+San Fernando	T	16.6159	120.3166	Ilocosregionen	PH	83003
+San Martín	T	-33.0834	-68.4731	Mendoza	AR	82549
+San Tan Valley	T	33.1911	-111.5280	Arizona	US	81321
+San Timoteo	T	9.7901	-71.0708	Zulia	VE	81017
+San José Pinula	T	14.5460	-90.4129	Guatemala	GT	79844
+San Francisco	T	8.5356	125.9500	Caraga	PH	79718
+San Juan	T	-3.7761	-73.2814	Loreto	PE	78153
+San Ramon	T	37.7799	-121.9780	Kalifornien	US	76134
+San Sebastián de los Reyes	T	40.5555	-3.6273	regionen Madrid	ES	75912
+San Juan de la Maguana	T	18.8064	-71.2263	San Juan	DO	72950
+San Francisco del Rincón	T	21.0189	-101.8584	Guanajuato	MX	71139
+San Joaquín	T	10.2606	-67.7935	Carabobo	VE	69894
+San Leonardo	T	15.3630	120.9639	Centrala Luzon	PH	69180
+San Carlo All'Arena	T	40.8651	14.2629	Kampanien	IT	69094
+San Isidro	T	-12.0966	-77.0426	Lima	PE	68309
+San Mateo Atenco	T	19.2638	-99.5291	Mexiko	MX	67890
+San Fernando	T	-8.3982	-74.5377	Ucayali	PE	67844
+San Luis	T	20.1881	-75.8503	Provincia de Santiago de Cuba	CU	67293
+San Antonio del Táchira	T	7.8112	-72.4444	Táchira	VE	66392
+San Ildefonso	T	15.0809	120.9410	Centrala Luzon	PH	65669
+San Miguel	T	15.1423	120.9757	Centrala Luzon	PH	65661
+San Clemente	T	33.4270	-117.6120	Kalifornien	US	65526
+San Antonio de Los Altos	T	10.3885	-66.9518	Miranda	VE	63873
+San Pedro de Copán	T	14.6167	-88.8667	Departamento de Copán	HN	63829
+San Francisco Tesistán	T	20.7973	-103.4771	Jalisco	MX	62397
+San Andrés Tuxtla	T	18.4487	-95.2133	Veracruz	MX	61769
+San Salvador Tizatlalli	T	19.2603	-99.5908	Mexiko	MX	61367
+San Miguel	T	-15.4780	-70.1250	Puno	PE	60850
+San Marcos	T	8.6597	-75.1281	Sucre	CO	60735
+San Marcos	T	29.8833	-97.9414	Texas	US	60684
+San Cristobal	T	22.7166	-83.0565	Artemisa	CU	59579
+San Felipe	T	-32.7498	-70.7258	Valparaiso	CL	59294
+San Rafael	T	37.9735	-122.5311	Kalifornien	US	59162
+San Francisco	T	-31.4250	-62.0840	Córdoba	AR	59062
+San Pedro Ayampuc	T	14.7794	-90.4532	Guatemala	GT	58609
+San Pedro de Jujuy	T	-24.2313	-64.8661	Jujuy	AR	58430
+San Andrés	T	12.5786	-81.6997	San Andres y Providencia	CO	58257
+San Francisco El Alto	T	14.9449	-91.4431	Totonicapán	GT	57894
+San Vicent del Raspeig	T	38.3964	-0.5255	Valencia	ES	56715
+San Francisco	T	9.9938	-84.1274	Heredia	CR	55923
+San Rafael	T	10.9620	-71.7303	Zulia	VE	55810
+San Antonio	T	-25.4213	-57.5472	Central	PY	55754
+San Fernando	T	10.2797	-61.4684		TT	55419
+San José de las Lajas	T	22.9612	-82.1515	Provincia Mayabeque	CU	54847
+San Josecito	T	7.6611	-72.2201	Táchira	VE	54669
+San Marcos	T	13.6611	-89.1825	San Salvador	SV	54615
+San Bernardino Tlaxcalancingo	T	19.0287	-98.2770	Puebla	MX	54517
+San Miguel Zinacantepec	T	19.2845	-99.7351	Mexiko	MX	54220
+San Bartolomé de Tirajana	T	27.9248	-15.5733	Kanarieöarna	ES	53588
+San José del Guaviare	T	2.5680	-72.6397	Guaviare	CO	52815
+San Severo	T	41.6856	15.3815	Apulien	IT	51919
+San Mateo	T	10.2130	-67.4236	Aragua	VE	50401
+San Luis de la Paz	T	21.2984	-100.5148	Guanajuato	MX	49914
+San Pedro	T	25.7560	-102.9839	Coahuila	MX	48746
+San Juan de los Lagos	T	21.2489	-102.3304	Jalisco	MX	48684
+San Lorenzo	T	40.8569	14.2648	Kampanien	IT	48078
+San Lorenzo	T	-28.1344	-58.7668	Corrientes	AR	47626
+San Pedro	T	-33.6792	-59.6663	Buenos Aires	AR	47452
+San Luis Obispo	T	35.2828	-120.6596	Kalifornien	US	47339
+San Marcos	T	14.9644	-91.7949	Departamento de San Marcos	GT	47063
+San Jacinto	T	33.7839	-116.9586	Kalifornien	US	46951
+San Gil	T	6.5595	-73.1364	Santander	CO	46152
+San Benedetto del Tronto	T	42.9568	13.8768	The Marches	IT	45873
+San Giorgio a Cremano	T	40.8326	14.3416	Kampanien	IT	45463
+San Isidro	T	-34.4697	-58.5211	Buenos Aires	AR	45190
+San Diego	T	40.3900	-3.6679	regionen Madrid	ES	45104
+San Buenaventura	T	19.3025	-98.8631	Mexiko	MX	44761
+San Vicente de Tagua Tagua	T	-34.4386	-71.0775	Región de O'Higgins	CL	44046
+San Germán	T	20.5997	-76.1347	Provincia de Holguín	CU	43892
+San Bruno	T	37.6305	-122.4111	Kalifornien	US	43185
+San Antonio de los Baños	T	22.8890	-82.5059	Artemisa	CU	42724
+San Donà di Piave	T	45.6302	12.5681	Veneto	IT	41856
+San Vicente	T	13.6411	-88.7846	San Vincente department	SV	41504
+San Pedro	T	25.4333	-103.2167	Coahuila	MX	41165
+San Gabriel	T	34.0961	-118.1058	Kalifornien	US	40424
+San Isidro	T	40.3966	-3.7283	regionen Madrid	ES	40368
+San Javier	T	-35.5952	-71.7292	Maule Region	CL	40189
+San Juan del Cesar	T	10.7711	-73.0031	La Guajira	CO	40069

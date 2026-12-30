@@ -1,0 +1,153 @@
++
+Stör	a	53.6000	11.5000	Mecklenburg-Vorpommern	DE
+Stör	a	53.8210	9.3857	Schleswig-Holstein	DE
+Stora Le	S	59.1208	11.8913	flera kommuner	SE
+Storjuktan	S	65.3905	17.1280	flera kommuner	SE
+Storuman	S	65.2957	16.5433	flera kommuner	SE
+Storvreta	T	59.9560	17.7018	Uppsala kommun	SE	6340
+Stora Höga	T	58.0197	11.8360	Stenungsunds kommun	SE	2846
+Storfors	T	59.5416	14.2675	Storfors kommun	SE	2218
+Storvik	T	60.5854	16.5183	Sandvikens kommun	SE	2202
+Storuman	T	65.0944	17.1189	Storumans kommun	SE	2188
+Storå	T	59.7200	15.1443	Lindesbergs kommun	SE	1967
+Storebro	T	57.5841	15.8403	Vimmerby kommun	SE	1011
+Stora Levene	T	58.3292	12.9259	Vara kommun	SE	809
+Stora Mellösa	T	59.2114	15.5048	Örebro kommun	SE	801
+Stora Vika	T	58.9512	17.7889	Nynäshamns kommun	SE	695
+Stora Dyrön	T	57.9288	11.6150	Tjörns kommun	SE
+Stora Mellby	T	58.1454	12.5836	Alingsås kommun	SE
+Storskog	T	60.2696	25.0540	Nyland	FI	16452	Suurmetsä
+Storrs	T	41.8084	-72.2495	Connecticut	US	15344
+Storozhynets	T	48.1594	25.7214	Chernivtsi	UA	14198
+Storeşti	T	47.5500	26.8667	Botoșani	RO	11806
+Storm Lake	T	42.6411	-95.2097	Iowa	US	10910
+Storkow	T	52.2566	13.9334	Brandenburg	DE	9550
+Storrington	T	50.9177	-0.4547	England	GB	8618
+Storozhevaya	T	43.8789	41.4514	Karatjajen-Tjerkessien	RU	7986
+Stornoway	T	58.2092	-6.3865	Skottland	GB	7500
+Stornara	T	41.2867	15.7700	Apulien	IT	5144
+Stornarella	T	41.2559	15.7302	Apulien	IT	4992
+Storkyro	T	63.0117	22.3333	Södra Österbotten	FI	4296	Isokyrö
+Store Heddinge	T	55.3096	12.3888	Själland	DK	3668
+Storobăneasa	T	43.8833	25.4500	Teleorman	RO	3645
+Storvorde	T	57.0039	10.1013	Nordjylland	DK	3491
+Story City	T	42.1872	-93.5958	Iowa	US	3438
+Storozhnytsia	T	48.6040	22.2327	Transkarpatiens oblast	UA	2623
+Storo	T	45.8492	10.5802	Sydtyrolen	IT	2390
+Stormstown	T	40.7934	-78.0167	Pennsylvania	US	2366
+Štore	T	46.2208	15.3139	Municipality of Štore	SI	2257
+Stormsrivier	T	-33.9704	23.8825	Östra Kapprovinsen	ZA	2000
+Storå	T	62.1132	21.9588	Södra Österbotten	FI	1771	Isojoki
+Storebø	T	60.0949	5.2271	Vestland fylke	NO	1588
+Storslett	T	69.7678	21.0247	Troms fylke	NO	1455
+Störnstein	T	49.7323	12.2055	Bayern	DE	1445
+Store Merløse	T	55.5438	11.7130	Själland	DK	1188
+Storsteinnes	T	69.2408	19.2344	Troms fylke	NO	1076
+Stornești	T	47.1167	27.1833	Iași	RO	1049
+Store Darum	T	55.4264	8.6547	Syddanmark	DK	929
+Story	T	44.5747	-106.8867	Wyoming	US	828
+Store Andst	T	55.4834	9.2320	Syddanmark	DK	810
+Storforshei	T	66.4048	14.5286	Nordland fylke	NO	690
+Storkau	T	51.2276	11.9242	Sachsen-Anhalt	DE	606
+Store Damme	T	54.9151	12.1631	Själland	DK	587
+Storozhove	T	49.6635	34.9530	Poltava oblast	UA	517
+Stördorf	T	53.9153	9.4259	Schleswig-Holstein	DE	132
+Störkathen	T	53.9833	9.7500	Schleswig-Holstein	DE	108
+Stordal	T	62.3820	6.9863	Møre og Romsdal	NO
+Støren	T	63.0391	10.2850	Trøndelag fylke	NO
+Inre Stortjärnen	s	65.0013	18.3484	Lycksele kommun	SE
+Inre Stortjärnen	s	65.3072	17.6300	Sorsele kommun	SE
+Inre-Stormyrtjärnen	s	64.5953	19.2256	Degerfors, Vindelns kommun	SE
+Inre-Storslytjärnen	s	65.0987	21.0984	Byske, Skellefteå kommun	SE
+Inre-Stortjärnen	s	64.4207	19.1656	Degerfors, Vindelns kommun	SE
+Lill-Storbäcken	a	62.6575	12.4557	Tännäs, Härjedalens kommun	SE
+Lill-Storfallbergstjärnen	s	64.4862	19.1485	Degerfors, Vindelns kommun	SE
+Lill-Storforstjärnen	s	66.1595	21.8171	Råneå, Bodens kommun	SE
+Lill-Stormyrbäcken	a	63.3047	17.7279	Skorped, Örnsköldsviks kommun	SE
+Lill-Stormyrtjärnen	s	63.3023	17.7254	Skorped, Örnsköldsviks kommun	SE
+Lill-Stormyrtjärnen	s	64.5075	19.9819	Burträsk, Skellefteå kommun	SE
+Lill-Storsjöavan	s	62.8844	13.4899	Oviken, Bergs kommun	SE
+Lilla Storbergstjärnen	s	60.3191	14.8081	Grangärde, Ludvika kommun	SE
+Nedre Stor-Byvattenflyn	s	64.1877	14.9241	Ström, Strömsunds kommun	SE
+Nedre Store sjö	s	56.1101	13.4028	Perstorp, Perstorps kommun	SE
+Nedre Storesjö	s	56.1167	13.4000	Skåne	SE
+Nedre Storidan	a	65.8846	20.3350	Älvsby, Älvsbyns kommun	SE
+Nedre Storträdforsen	a	66.0039	23.3221	Nederkalix, Kalix kommun	SE
+Norra Stormyrtjärnen	s	61.8599	15.1425	Los, Ljusdals kommun	SE
+Norra Storsjön	s	62.0510	15.3174	Färila, Ljusdals kommun	SE
+Norra Storviktjärnen	s	64.5852	19.3918	Degerfors, Vindelns kommun	SE
+Stor Finntjärn	s	65.6243	20.4882	Älvsbyns kommun	SE
+Stor Finnträsket	s	65.6055	20.4761	Älvsbyns kommun	SE
+Stor Hullsjöån	a	62.5538	16.6361	Stöde, Sundsvalls kommun	SE
+Stor Igelvatten	s	58.1006	12.0760	Västerlanda, Lilla Edets kommun	SE
+Stor Illingen	s	60.6000	15.3833	Dalarna	SE
+Stor Korsträsk	s	65.6679	20.8359	Älvsbyns kommun	SE
+Stor Laisan	s	66.1000	17.1667	Norrbotten	SE
+Stor Silevatten	s	58.1150	12.0845	Västerlanda, Lilla Edets kommun	SE
+Stor myr	s	58.3971	11.3190	Askum, Sotenäs kommun	SE
+Stor-Abborravan	a	64.5086	19.3349	Degerfors, Vindelns kommun	SE
+Stor-Abborrflarken	s	65.4722	19.4301	Arvidsjaur, Arvidsjaurs kommun	SE
+Stor-Abborrsjön	s	63.0851	17.1583	Sollefteå kommun	SE
+Stor-Abborrtjärnen	s	60.5025	12.9074	Nyskoga, Torsby kommun	SE
+Stor-Abborrtjärnen	s	60.8458	16.7683	Ockelbo kommun	SE
+Stor-Abborrtjärnen	s	60.8724	16.4201	Ockelbo kommun	SE
+Stor-Abborrtjärnen	s	61.2281	13.6857	Älvdalen, Älvdalens kommun	SE
+Stor-Abborrtjärnen	s	61.4774	13.1143	Transtrand, Malung-Sälens kommun	SE
+Stor-Abborrtjärnen	s	61.5752	13.3142	Särna, Älvdalens kommun	SE
+Stor-Abborrtjärnen	s	61.6956	13.3089	Särna, Älvdalens kommun	SE
+Stor-Abborrtjärnen	s	62.1633	15.0451	Ytterhogdal, Härjedalens kommun	SE
+Stor-Abborrtjärnen	s	62.1798	13.9337	Linsell, Härjedalens kommun	SE
+Stor-Abborrtjärnen	s	62.4182	15.7263	Borgsjö, Ånge kommun	SE
+Stor-Abborrtjärnen	s	62.4780	16.8215	Sättna, Sundsvalls kommun	SE
+Stor-Abborrtjärnen	s	62.6043	15.0274	Bodsjö, Bräcke kommun	SE
+Stor-Abborrtjärnen	s	62.6467	14.6376	Berg, Bergs kommun	SE
+Stor-Abborrtjärnen	s	62.8037	16.9307	Liden, Sundsvalls kommun	SE
+Stor-Abborrtjärnen	s	63.0047	17.9065	Bjärtrå, Kramfors kommun	SE
+Stor-Abborrtjärnen	s	63.5672	14.5245	Aspås, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	63.6100	14.3828	Offerdal, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	63.6511	18.4833	Björna, Örnsköldsviks kommun	SE
+Stor-Abborrtjärnen	s	63.7527	16.5916	Fjällsjö, Strömsunds kommun	SE
+Stor-Abborrtjärnen	s	63.7959	18.3311	Björna, Örnsköldsviks kommun	SE
+Stor-Abborrtjärnen	s	63.8073	14.4323	Föllinge, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	63.8740	14.8763	Laxsjö, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	63.9305	14.2913	Hotagen, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	63.9344	14.1894	Hotagen, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	64.0215	14.9101	Laxsjö, Krokoms kommun	SE
+Stor-Abborrtjärnen	s	64.2403	20.0494	Degerfors, Vindelns kommun	SE
+Stor-Abborrtjärnen	s	64.2661	14.9639	Ström, Strömsunds kommun	SE
+Stor-Abborrtjärnen	s	64.2869	20.6916	Bygdeå, Robertsfors kommun	SE
+Stor-Abborrtjärnen	s	64.5215	18.0309	Lycksele kommun	SE
+Stor-Abborrtjärnen	s	64.5493	19.4197	Degerfors, Vindelns kommun	SE
+Stor-Abborrtjärnen	s	64.5955	19.8057	Burträsk, Skellefteå kommun	SE
+Stor-Abborrtjärnen	s	64.7031	18.1803	Lycksele kommun	SE
+Stor-Abborrtjärnen	s	65.0715	19.3135	Norsjö kommun	SE
+Stor-Abborrtjärnen	s	65.4249	19.4330	Arvidsjaur, Arvidsjaurs kommun	SE
+Stor-Abborrtjärnen	s	65.4603	20.8919	Piteå kommun	SE
+Stor-Abborrtjärnen	s	65.4659	19.5928	Arvidsjaur, Arvidsjaurs kommun	SE
+Stor-Abborrtjärnen	s	65.4950	20.9265	Piteå kommun	SE
+Stor-Abborrtjärnen	s	65.5492	21.1171	Älvsby, Älvsbyns kommun	SE
+Stor-Abborrtjärnen	s	65.5493	21.1497	Piteå kommun	SE
+Stor-Abborrtjärnen	s	66.0610	22.0522	Råneå, Luleå kommun	SE
+Stor-Abborrtjärnen	s	66.2866	21.3834	Råneå, Bodens kommun	SE
+Stor-Abborrträsket	s	65.2817	20.6949	Piteå kommun	SE
+Stor-Abborrträsket	s	66.3674	20.6685	Jokkmokk, Jokkmokks kommun	SE
+Stor-Abborrvattnet	s	63.7320	16.5868	Fjällsjö, Strömsunds kommun	SE
+Stor-Abborrvattnet	s	63.7331	16.6236	Junsele, Sollefteå kommun	SE
+Stor-Abmor	s	65.6388	19.2846	Arvidsjaur, Arvidsjaurs kommun	SE
+Stor-Acksjön	s	63.1191	13.5049	Hallen, Åre kommun	SE
+Stor-Acksjötjärnen	s	61.5734	15.3178	Los, Ljusdals kommun	SE
+Stor-Acktjärnen	s	60.8743	16.5059	Ockelbo kommun	SE
+Stor-Acktjärnen	s	61.1431	13.4266	Transtrand, Malung-Sälens kommun	SE
+Stor-Adakträsket	s	65.3545	18.5698	Malå kommun	SE
+Stor-Agertjärnen	s	60.4989	13.9509	Äppelbo, Vansbro kommun	SE
+Stor-Ahabergtjärnen	s	65.3977	17.8606	Sorsele kommun	SE
+Stor-Alderån	a	63.4343	16.6188	Edsele, Sollefteå kommun	SE
+Stor-Allmänningstjärnen	s	62.8153	16.0303	Hällesjö, Bräcke kommun	SE
+Stor-Allvattnet	s	64.0936	15.5828	Ström, Strömsunds kommun	SE
+Stor-Alskasjön	s	64.3047	18.2504	Fredrika, Åsele kommun	SE
+Stor-Anden	s	59.8088	18.0849	Husby-Långhundra, Knivsta kommun	SE
+Stor-Andtjärnen	s	63.9625	19.5118	Vännäs kommun	SE
+Stor-Andtjärnen	s	63.9630	19.4753	Bjurholm, Bjurholms kommun	SE
+Stor-Angsjömyrtjärnarna	s	63.9336	18.9297	Bjurholm, Bjurholms kommun	SE
+Stor-Antnästräsket	s	65.5845	21.9403	Nederluleå, Luleå kommun	SE
+Stor-Anttjärnbäcken	a	66.1349	22.2045	Råneå, Luleå kommun	SE

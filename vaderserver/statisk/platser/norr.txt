@@ -1,0 +1,163 @@
++
+Norr	o	55.8496	13.3066	Eslöv, Eslövs kommun	SE
+Norr	o	56.0606	12.6831	Helsingborg kommun	SE
+Norr	o	56.8922	14.8264	Växjö kommun	SE
+Norr	o	57.7946	14.2754	Huskvarna, Jönköpings kommun	SE
+Norr	o	57.8788	16.2222	Odensvi, Västerviks kommun	SE
+Norr	o	58.3067	14.2898	Hjo kommun	SE
+Norr	o	58.9994	16.2123	Katrineholm, Katrineholms kommun	SE
+Norr	o	59.2936	17.4031	Överenhörna, Södertälje kommun	SE
+Norr	o	59.3791	16.5157	Eskilstuna kommun	SE
+Norr	o	60.6755	17.1377	Gävle kommun	SE
+Norr	o	61.3808	15.8165	Ovanåker, Ovanåkers kommun	SE
+Norr	o	65.4461	21.6753	Norrfjärden, Piteå kommun	SE
+Norrdellen	S	61.8793	16.7108	flera kommuner	SE
+Norrköping	T	58.5911	16.1738	Norrköpings kommun	SE	93765
+Norrtälje	T	59.7612	18.7281	Norrtälje kommun	SE	19365
+Norrfjärden	T	65.4174	21.4819	Piteå kommun	SE	1562
+Norra Åsum	T	55.9932	14.1538	Kristianstads kommun	SE	1248
+Norrsundet	T	60.9332	17.1260	Gävle kommun	SE	966
+Norra Bro	T	59.2284	15.2454	Örebro kommun	SE	880
+Norra Lagnö	T	59.3557	18.4108	Värmdö kommun	SE
+Norrskedika	T	60.2885	18.2897	Östhammars kommun	SE
+Norristown	T	40.1215	-75.3399	Pennsylvania	US	34412
+Nørresundby	T	57.0588	9.9228	Nordjylland	DK	24831
+Norris Green	T	53.4451	-2.9207	England	GB	19610
+Norridge	T	41.9634	-87.8273	Illinois	US	14621
+Norra Hagalund	T	60.1869	24.7970	Nyland	FI	7029	Pohjois-Tapiola
+Norrmark	T	61.5927	21.8685	Satakunta	FI	6076	Noormarkku
+Nørre Åby	T	55.4611	9.8794	Syddanmark	DK	3129
+Nørre Alslev	T	54.8978	11.8841	Själland	DK	2324
+Norris	T	36.1956	-84.0680	Tennessee	US	1651
+Norrstan	T	60.4581	22.2528	Egentliga Finland	FI	1569	Pohjola
+Norrent-Fontes	T	50.5833	2.4000	Hauts-de-France	FR	1479
+Nørre Broby	T	55.2516	10.2295	Syddanmark	DK	1442
+Norridgewock	T	44.7131	-69.7906	Maine	US	1438
+Nørre Nebel	T	55.7798	8.2952	Syddanmark	DK	1348
+Norris City	T	37.9812	-88.3292	Illinois	US	1247
+Norroy-lès-Pont-à-Mousson	T	48.9350	6.0308	Grand Est	FR	1068
+Nørre Bindslev	T	57.5416	10.1987	Nordjylland	DK	963
+Norroy-le-Veneur	T	49.1819	6.1039	Grand Est	FR	928
+Norris	T	34.7601	-82.7537	South Carolina	US	819
+Nørre Vejrup	T	55.5215	8.7835	Syddanmark	DK	788
+Norris Arm	T	49.0832	-55.2482	Newfoundland och Labrador	CA	708
+Nørre Vorupør	T	56.9510	8.3753	Nordjylland	DK	635
+Norris Point	T	49.5272	-57.8846	Newfoundland och Labrador	CA	602
+Inre Norrfjärden	s	60.4906	18.4150	Gräsö, Östhammars kommun	SE
+Lill-Norrsjön	s	63.0818	17.2542	Sollefteå kommun	SE
+Lilla Norrsjön	s	59.9333	18.4167	Uppsala	SE
+Norr i bäcken	a	66.4605	22.2216	Överkalix kommun	SE
+Norr-Abborrtjärnen	s	62.9184	16.4544	Fors, Ragunda kommun	SE
+Norr-Abborrtjärnen	s	63.1405	16.6174	Ragunda kommun	SE
+Norr-Abborrtjärnen	s	66.0587	21.9024	Råneå, Bodens kommun	SE
+Norr-Almsjön	s	63.0787	18.0372	Ullånger, Kramfors kommun	SE
+Norr-Altervattnet	s	66.0099	21.6353	Råneå, Bodens kommun	SE
+Norr-Avan	s	65.5827	20.8660	Älvsby, Älvsbyns kommun	SE
+Norr-Billtjärnen	s	63.1018	16.5994	Fors, Ragunda kommun	SE
+Norr-Björken	s	62.2076	17.2675	Njurunda, Sundsvalls kommun	SE
+Norr-Blåkölsbäcken	a	66.2914	21.6940	Råneå, Bodens kommun	SE
+Norr-Bodtjärnen	s	63.4957	18.1850	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Dalkarlssjön	s	60.3645	16.4558	By, Avesta kommun	SE
+Norr-Edstaforsen	a	63.7339	16.4211	Fjällsjö, Strömsunds kommun	SE
+Norr-Enan	a	62.2299	15.6334	Ramsjö, Ljusdals kommun	SE
+Norr-Ensjön	s	62.3058	15.5355	Ramsjö, Ljusdals kommun	SE
+Norr-Favanjuonviken	s	66.0955	17.3977	Arjeplog, Arjeplogs kommun	SE
+Norr-Flugen	s	61.1255	15.9872	Alfta, Ovanåkers kommun	SE
+Norr-Fålasjön	s	63.1218	17.9102	Styrnäs, Kramfors kommun	SE
+Norr-Gagnetsjön	s	63.3052	16.7636	Helgum, Sollefteå kommun	SE
+Norr-Giningen	s	59.9977	18.2121	Faringe, Uppsala kommun	SE
+Norr-Grötsjön	s	62.2607	15.7357	Ramsjö, Ljusdals kommun	SE
+Norr-Gäddmaratjärnen	s	65.9069	20.9782	Överluleå, Bodens kommun	SE
+Norr-Gällarbäcken	a	63.8678	17.8265	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Gällarsjön	s	63.8690	17.7611	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Gällartjärnen	s	63.8709	17.8078	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Gässlingen	s	59.2197	14.5628	Kvistbro, Lekebergs kommun	SE
+Norr-Gålsjön	s	63.2009	17.8649	Boteå, Sollefteå kommun	SE
+Norr-Gårdsjön	s	60.3356	16.5106	By, Avesta kommun	SE
+Norr-Gåssjöbäcken	a	63.2269	17.4142	Multrå, Sollefteå kommun	SE
+Norr-Gåssjön	s	63.2403	17.4295	Multrå, Sollefteå kommun	SE
+Norr-Hemsjön	s	62.5215	16.9326	Sättna, Sundsvalls kommun	SE
+Norr-Husjön	s	63.4975	17.5024	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Jämnen	a	62.2257	14.6645	Älvros, Härjedalens kommun	SE
+Norr-Järnässjön	s	61.4561	16.7465	Trönö, Söderhamns kommun	SE
+Norr-Kackelammstjärnen	s	62.5475	16.7311	Stöde, Sundsvalls kommun	SE
+Norr-Krukessjön	s	63.3010	17.2923	Ed, Sollefteå kommun	SE
+Norr-Lidtjärnen	s	64.3187	19.9733	Degerfors, Vindelns kommun	SE
+Norr-Lilltjärnen	s	63.4065	16.0721	Borgvattnet, Ragunda kommun	SE
+Norr-Lillån	a	63.3278	16.2278	Edsele, Sollefteå kommun	SE
+Norr-Lillån	a	66.2344	21.5282	Råneå, Bodens kommun	SE
+Norr-Lillån	a	66.3983	21.3815	Gällivare kommun	SE
+Norr-Lingan	s	60.7893	15.8171	Enviken, Falu kommun	SE
+Norr-Läxen	s	60.9053	16.9349	Hamrånge, Gävle kommun	SE
+Norr-Lången	s	61.8098	16.4259	Delsbo, Hudiksvalls kommun	SE
+Norr-Marktjärnen	s	62.6564	16.1456	Torp, Ånge kommun	SE
+Norr-Marktjärnsbäcken	a	62.6604	16.1470	Torp, Ånge kommun	SE
+Norr-Mesjön	s	63.6256	18.0885	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Mesjön	s	63.6290	18.0365	Anundsjö, Örnsköldsviks kommun	SE
+Norr-Mörtsjön	s	61.5389	16.5770	Arbrå, Bollnäs kommun	SE
+Norr-Nordtjärnen	s	62.6655	14.6724	Berg, Bergs kommun	SE
+Norr-Nysjön	s	62.8824	16.7688	Liden, Sundsvalls kommun	SE
+Norr-Rändan	a	62.5094	12.9467	Hede, Härjedalens kommun	SE
+Norr-Rändan	s	62.5041	12.9464	Hede, Härjedalens kommun	SE
+Norr-Rödåstjärnen	s	63.2087	17.7740	Boteå, Sollefteå kommun	SE
+Norr-Sporrsjön	s	63.7557	15.7627	Ström, Strömsunds kommun	SE
+Norr-Svergoträsket	s	65.5535	17.6363	Sorsele kommun	SE
+Norr-Svinåstjärnen	s	63.1187	17.4509	Sånga, Sollefteå kommun	SE
+Norr-Tallsjön	s	64.4754	17.5026	Vilhelmina kommun	SE
+Norr-Tjalmejaure	s	66.5513	19.8604	Jokkmokk, Jokkmokks kommun	SE
+Norr-Tjalmejaure	s	66.5631	19.8252	Jokkmokk, Jokkmokks kommun	SE
+Norr-Tomastjärnen	s	65.7924	21.4220	Överluleå, Bodens kommun	SE
+Norr-Vedatjärnen	s	65.9920	21.8234	Råneå, Bodens kommun	SE
+Norr-Veman	a	62.4831	13.8985	Vemdalen, Härjedalens kommun	SE
+Norr-Veman	s	62.4990	13.8999	Vemdalen, Härjedalens kommun	SE
+Norr-Vimmarvattnet	s	63.6429	15.9305	Ramsele, Sollefteå kommun	SE
+Norr-Vitgåstjärnarna	s	63.5538	18.8114	Gideå, Örnsköldsviks kommun	SE
+Norr-rönningsbäcken	a	60.9362	16.5948	Ockelbo kommun	SE
+Norr-Älgen	s	59.8263	14.5435	Hällefors kommun	SE
+Norr-Älgen	s	59.8444	14.5654	Hällefors kommun	SE
+Norr-Ämten	s	59.2612	14.6480	Karlskoga kommun	SE
+Norr-Åkroken	a	65.8830	22.9539	Nederkalix, Kalix kommun	SE
+Norra Abborrtjärnen	s	59.4129	12.2580	Sillerud, Årjängs kommun	SE
+Norra Abborrtjärnen	s	59.4545	11.7876	Västra Fågelvik, Årjängs kommun	SE
+Norra Abborrtjärnen	s	59.4674	12.3479	Glava, Arvika kommun	SE
+Norra Abborrtjärnen	s	59.6299	12.2357	Järnskog, Eda kommun	SE
+Norra Abborrtjärnen	s	59.6911	12.1741	Järnskog, Eda kommun	SE
+Norra Abborrtjärnen	s	60.2194	13.3159	Ekshärad, Hagfors kommun	SE
+Norra Abborrtjärnen	s	60.2389	12.9088	Fryksände, Torsby kommun	SE
+Norra Abborrtjärnen	s	60.2615	13.3484	Norra Ny, Torsby kommun	SE
+Norra Abborrtjärnen	s	60.6908	13.1813	Dalby, Torsby kommun	SE
+Norra Abborrtjärnen	s	60.9223	13.0233	Lima, Malung-Sälens kommun	SE
+Norra Abborrtjärnen	s	61.6415	12.7655	Särna, Älvdalens kommun	SE
+Norra Abborrtjärnen	s	62.1523	16.2110	Bjuråker, Hudiksvalls kommun	SE
+Norra Acksjön	s	57.8840	12.8373	Nårunga, Vårgårda kommun	SE
+Norra Acksjön	s	57.9175	12.7867	Nårunga, Vårgårda kommun	SE
+Norra Agnetjärnen	s	58.9381	11.6988	Töftedal, Dals-Ed kommun	SE
+Norra Agntjärnen	s	61.1832	16.9765	Söderala, Söderhamns kommun	SE
+Norra Akkajaure	s	65.6129	18.5458	Arvidsjaur, Arvidsjaurs kommun	SE
+Norra Almsjön	s	60.9069	13.1315	Lima, Malung-Sälens kommun	SE
+Norra Anundsjöån	a	63.5205	18.0329	Anundsjö, Örnsköldsviks kommun	SE
+Norra Anundsjöån	a	63.6567	17.8801	Anundsjö, Örnsköldsviks kommun	SE
+Norra Aplungen	s	59.7825	12.9792	Sunne kommun	SE
+Norra Appokjaure	s	66.4340	19.8444	Jokkmokk, Jokkmokks kommun	SE
+Norra Asplången	s	58.7933	14.7410	Askersund, Askersunds kommun	SE
+Norra Avskaken	s	60.9809	14.2066	Mora kommun	SE
+Norra Avskaken	s	60.9832	14.1758	Mora kommun	SE
+Norra Axsjön	s	59.1532	14.5873	Kvistbro, Lekebergs kommun	SE
+Norra Baggtjärnen	s	62.3584	12.6397	Tännäs, Härjedalens kommun	SE
+Norra Baksjöbäcken	a	59.7593	12.8738	Mangskog, Arvika kommun	SE
+Norra Baksjön	s	59.7790	12.8992	Brunskog, Arvika kommun	SE
+Norra Baksjön	s	59.7877	12.9284	Sunne kommun	SE
+Norra Bakälven	a	59.7425	12.8794	Brunskog, Arvika kommun	SE
+Norra Barken	s	60.0896	15.5520	Söderbärke, Smedjebackens kommun	SE
+Norra Barken	s	60.1135	15.5185	Söderbärke, Smedjebackens kommun	SE
+Norra Barken	s	60.1196	15.4898	Norrbärke, Smedjebackens kommun	SE
+Norra Barnsjön	s	57.5760	12.1233	Lindome, Mölndals kommun	SE
+Norra Barsjön	s	59.5368	13.8157	Nyed, Karlstads kommun	SE
+Norra Basterudstjärnen	s	59.3690	12.6214	Långserud, Säffle kommun	SE
+Norra Bastuträsket	s	64.9316	20.7159	Skellefteå kommun	SE
+Norra Bergsjön	s	63.6498	17.3724	Anundsjö, Örnsköldsviks kommun	SE
+Norra Bergtjärn	s	63.6500	12.6167	Jämtland	SE
+Norra Bergtjärnen	s	59.3090	14.2717	Varnum, Kristinehamns kommun	SE
+Norra Bergtjärnen	s	59.9616	14.2959	Gåsborn, Filipstads kommun	SE
+Norra Bergtjärnen	s	60.2890	13.7458	Gustav Adolf, Hagfors kommun	SE
+Norra Bergundasjön	s	56.8691	14.7510	Bergunda, Växjö kommun	SE

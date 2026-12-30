@@ -1,0 +1,93 @@
+Meerut	T	28.9800	77.7064	Uttar Pradesh	IN	1223184
+Meerbusch	T	51.2527	6.6881	Nordrhein-Westfalen	DE	54826
+Meerpet	T	17.3210	78.5305	Telangana	IN	32013
+Meenambakkam	T	12.9846	80.1747	Tamil Nadu	IN	24334
+De Meern	T	52.0817	5.0361	Utrecht	NL	22116
+Le Mée-sur-Seine	T	48.5316	2.6283	Île-de-France	FR	22058
+Meerane	T	50.8469	12.4647	Sachsen	DE	17325
+Meethari Marwar	T	27.5761	74.6866	Rajasthan	IN	14760
+Meerzorg	T	5.8079	-55.1408	Commewijne	SR	12405
+Meerhout	T	51.1321	5.0784	Flandern	BE	9346
+Meerhoven	T	51.4427	5.4110	Noord-Brabant	NL	7175
+Meerbeke	T	50.8244	4.0367	Flandern	BE	5866
+Mee Pya	T	16.5449	96.3213	Yangonregionen	MM	5740
+Meeuwen	T	51.0991	5.5211	Flandern	BE	5668
+Meerssen	T	50.8875	5.7500	Limburg	NL	5650
+Meersburg	T	47.6942	9.2711	Baden-Württemberg	DE	5528
+Meeder	T	50.3212	10.9070	Bayern	DE	4107
+Meerle	T	51.4723	4.8032	Flandern	BE	3627
+Meer	T	51.4464	4.7391	Flandern	BE	3512
+Les Mées	T	44.0296	5.9764	Provence-Alpes-Côte d'Azur	FR	3126
+Meezenbroek	T	50.8968	5.9905	Limburg	NL	2910
+Meerbeek	T	50.8821	4.5897	Flandern	BE	2463
+Meeker	T	40.0375	-107.9131	Colorado	US	2362
+Meerveldhoven	T	51.4171	5.4162	Noord-Brabant	NL	2360
+Meerdonk	T	51.2667	4.1500	Flandern	BE	2159
+Meerbeck	T	52.3417	9.1507	Niedersachsen	DE	2130
+Meetse	T	-24.8535	31.3416	Limpopo	ZA	1809
+Meedhoo	T	-0.5833	73.2333	Seenu	MV	1726
+Meerlo	T	51.5133	6.0847	Limburg	NL	1605
+Meeme	T	43.9205	-87.8315	Wisconsin	US	1538
+Mées	T	43.7039	-1.1099	New Aquitaine	FR	1496
+Meeden	T	53.1400	6.9264	Groningen	NL	1440
+Meensel-Kiezegem	T	50.8962	4.9250	Flandern	BE	1186
+Meeker	T	35.5034	-96.9028	Oklahoma	US	1172
+Meerdorf	T	52.3458	10.3174	Niedersachsen	DE	1140
+Meerwijck	T	53.1467	6.7125	Groningen	NL	1000
+Meeswijk	T	51.0000	5.7481	Flandern	BE	947
+Meers	T	50.9617	5.7417	Limburg	NL	870
+Meeffe	T	50.6068	5.0176	Vallonien	BE	855
+Meeniyan	T	-38.5769	146.0193	Victoria	AU	748
+Meeuwen	T	51.7292	5.0111	Noord-Brabant	NL	711
+Meekatharra	T	-26.5952	118.4939	Western Australia	AU	675
+Meezen	T	54.0523	9.7089	Schleswig-Holstein	DE	389
+Meerfeld	T	50.0942	6.7565	Rheinland-Pfalz	DE	355
+Meehlegenjaevrie	s	62.6599	12.8400	Tännäs, Härjedalens kommun	SE
+Meerkenjaevrie	s	65.0581	15.2910	Vilhelmina kommun	SE
+Lough Meela	s	54.9697	-8.4039	County Donegal, Ulster	IE
+Lough Meelagh	s	54.0583	-8.1692	Roscommon, Connacht	IE
+Lough Meenachrinna	s	54.7283	-8.6800	County Donegal, Ulster	IE
+Lough Meenish	s	54.3206	-7.1253	County Monaghan, Ulster	IE
+Meedekanal	a	53.4535	7.2913	Niedersachsen	DE
+Meedenerdiep	a	53.1348	6.8800	Groningen	NL
+Meedstermaar	a	53.3968	6.6760	Groningen	NL
+Meeksi Oja	a	58.2142	27.4694	Põlva län	EE
+Meelagh River	a	52.0189	-9.8828	Kerry, Munster	IE
+Meelick Lough	s	54.2025	-9.2158	Mayo County, Connacht	IE
+Meelva	a	61.8473	6.6445	Stryn, Vestland fylke	NO
+Meelva Järv	s	58.1269	27.3744	Põlva län	EE
+Meenagraun Lough	s	54.3850	-8.2167	County Leitrim, Connacht	IE
+Meenaguse Lough	s	54.7411	-8.1514	County Donegal, Ulster	IE
+Meenbannad Lough	s	54.9922	-8.3625	County Donegal, Ulster	IE
+Meenlecknalore Lough	s	54.9236	-8.3100	County Donegal, Ulster	IE
+Meenselbeek	a	50.8717	4.9441	Flandern	BE
+Meentenstrom	a	54.0281	8.9743	Schleswig-Holstein	DE
+Meentenstrom	a	54.0281	8.9744	Schleswig-Holstein	DE
+Meerauge	s	46.4719	14.2181	Kärnten	AT
+Meerbach	a	48.7167	9.6333	Baden-Württemberg	DE
+Meerbach	a	49.6500	8.5833	Hessen	DE
+Meerbach	a	50.7021	8.4629	Hessen	DE
+Meerbach	a	52.6362	9.2046	Niedersachsen	DE
+Meerbeek	a	50.7500	4.2500	Flandern	BE
+Meerbergsmoor	s	52.4738	10.4203	Niedersachsen	DE
+Meerburgerwetering	a	52.1000	4.4667	Sydholland	NL
+Meerfelder Maar	s	50.1011	6.7577	Rheinland-Pfalz	DE
+Meergraaf	a	51.8345	5.6602	Gelderland	NL
+Meerkanal	a	52.9695	8.1337	Niedersachsen	DE
+Meerkoetentocht	a	52.4412	5.4790	Flevoland	NL
+Meerlandswatering	a	53.2000	6.8667	Groningen	NL
+Meerwasser	a	49.7644	8.4191	Rheinland-Pfalz	DE
+Meerwijk	a	53.1328	6.1469	Friesland	NL
+Meesterswijk	a	53.0000	6.4333	Drenthe	NL
+Meetschower Hauptgraben	a	53.0547	11.3365	Niedersachsen	DE
+Meeuwenmeer	s	52.9583	6.5071	Drenthe	NL
+Meeuwenplas	s	52.8006	6.3903	Drenthe	NL
+Meeuwenplas	s	52.8243	6.7934	Drenthe	NL
+Meeuwenplas	s	52.8856	6.2791	Drenthe	NL
+Meeuwenplassen	s	52.8628	6.6958	Drenthe	NL
+Meeuwentocht	a	52.4025	5.5239	Flevoland	NL
+Meeven	s	51.4596	4.3157	Noord-Brabant	NL
+Märlam	s	60.2910	24.5808	Helsinki sub-region, Nyland	FI		Meerlampi
+Méettjørnet	s	59.1362	7.6056	Valle, Agder fylke	NO
+Meehlege	o	62.6686	12.8705	Tännäs, Härjedalens kommun	SE
+Meelse	o	54.8065	12.0500	Guldborgsund Kommune, Själland	DK

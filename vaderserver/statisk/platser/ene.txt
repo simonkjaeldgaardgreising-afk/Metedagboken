@@ -1,0 +1,417 @@
+Enebyberg	T	59.4285	18.0461	Danderyds kommun	SE
+Enerhodar	T	47.4905	34.6620	Zaporizjzja oblast	UA	52887
+Enem	T	44.9264	38.9058	Adygeiska republiken	RU	17665
+Energetik	T	51.7445	58.7934	Orenburg	RU	9136
+Enéas Marques	T	-25.9422	-53.1644	Paraná	BR	5999
+Enez	T	40.7247	26.0825	Edirne	TR	4119
+Enetai	T	47.5848	-122.5987	Washington	US	2286
+Enerhetykiv	T	48.7427	39.2279	Luhansk oblast	UA	2268
+Enego	T	45.9416	11.7055	Veneto	IT	1207
+Energy	T	37.7739	-89.0265	Illinois	US	1145
+La Enea	T	7.8323	-80.2731	Los Santos	PA	1105
+Enemonzo-Quinis	T	46.4083	12.8794	Friuli Venezia Giulia	IT	1000
+Enériz	T	42.6709	-1.7279	Navarra	ES	219
+Enemawira	T	3.6565	125.5612	Sulawesi Utara	ID
+Enewetak	T	11.3474	162.3373	Enewetak Atoll	MH
+Enebackagölen	s	57.2056	14.2971	Gällaryd, Värnamo kommun	SE
+Enebobäcken	a	59.7303	15.5855	Hed, Skinnskattebergs kommun	SE
+Enebygöl	s	57.8861	16.1644	Odensvi, Västerviks kommun	SE
+Enebågasjön	s	59.0958	16.7361	Lilla Malma, Flens kommun	SE
+Enegrenen	s	57.5223	15.3730	Kråkshult, Eksjö kommun	SE
+Enegylet	s	56.1679	14.5582	Näsum, Bromölla kommun	SE
+Enegylsbäcken	a	56.1563	14.5455	Näsum, Bromölla kommun	SE
+Enegöl	s	57.1762	15.7453	Fagerhult, Högsby kommun	SE
+Enehagen	s	57.4000	13.2000	Västra Götaland	SE
+Enekanalen	a	56.6267	13.8283	Hamneda, Ljungby kommun	SE
+Enemossen	s	58.7789	15.0932	Hammar, Askersunds kommun	SE
+Enerhöljen	a	58.7745	11.6478	Naverstad, Tanums kommun	SE
+Enesjöbäcken	a	58.7006	14.6750	Undenäs, Karlsborgs kommun	SE
+Enesjön	s	58.0465	14.0759	Daretorp, Tidaholms kommun	SE
+Lilla Enesjön	s	58.7084	14.6682	Undenäs, Karlsborgs kommun	SE
+Stora Enesjön	s	58.7064	14.6667	Undenäs, Karlsborgs kommun	SE
+Enebakkbekken	a	61.3280	9.7831	Gausdal, Innlandet fylke	NO
+Enebærhølet	s	59.4878	11.4946	Indre Østfold, Østfold fylke	NO
+Enerbekken	a	60.0123	10.5399	Oslo	NO
+Enerbekken	a	61.7973	11.0941	Rendalen, Innlandet fylke	NO
+Enerģijas Dzirnavezers	s	56.0933	26.9172	Aglonas pagasts, Preiļu novads	LV
+Enesvannet	s	69.9966	20.9748	Skjervøy, Troms fylke	NO
+Ene	o	58.7996	16.4726	Björkvik, Katrineholms kommun	SE
+Ene	o	58.8055	16.7075	Stigtomta, Nyköpings kommun	SE
+Ene	o	58.8665	16.9117	Råby-Rönö, Nyköpings kommun	SE
+Ene	o	59.0168	16.4125	Sköldinge, Katrineholms kommun	SE
+Ene	o	59.0222	17.5790	Hölö, Södertälje kommun	SE
+Ene	o	59.0834	17.5631	Överjärna, Södertälje kommun	SE
+Enebacka	o	57.0650	12.4181	Spannarp, Varbergs kommun	SE
+Enebacka	o	57.3437	15.5591	Virserum, Hultsfreds kommun	SE
+Enebacken	o	56.3954	16.0876	Söderåkra, Torsås kommun	SE
+Enebacken	o	56.5171	15.0029	Tingsås, Tingsryds kommun	SE
+Enebacken	o	56.6910	14.6988	Kalvsvik, Växjö kommun	SE
+Enebacken	o	56.7456	14.2090	Agunnaryd, Ljungby kommun	SE
+Enebacken	o	56.7554	14.3982	Vislanda, Alvesta kommun	SE
+Enebacken	o	56.7639	16.2399	Förlösa, Kalmar kommun	SE
+Enebacken	o	56.7955	13.6333	Annerstad, Ljungby kommun	SE
+Enebacken	o	57.0035	13.2239	Färgaryd, Hylte kommun	SE
+Enebacken	o	57.0131	14.2834	Rydaholm, Värnamo kommun	SE
+Enebacken	o	57.0627	13.9327	Hånger, Värnamo kommun	SE
+Enebacken	o	57.0788	16.4377	Mönsterås kommun	SE
+Enebacken	o	57.2077	14.3094	Gällaryd, Värnamo kommun	SE
+Enebacken	o	57.3826	16.6061	Misterhult, Oskarshamns kommun	SE
+Enebacken	o	57.4927	15.4939	Karlstorp, Vetlanda kommun	SE
+Enebacken	o	57.4963	13.2258	Ullasjö, Svenljunga kommun	SE
+Enebacken	o	57.5275	13.1628	Ullasjö, Svenljunga kommun	SE
+Enebacken	o	57.5520	12.6786	Kinna, Marks kommun	SE
+Enebacken	o	57.6767	13.4836	Gällstad, Ulricehamns kommun	SE
+Enebacken	o	57.7213	12.3806	Härryda kommun	SE
+Enebacken	o	57.7320	12.8253	Sandhult, Borås kommun	SE
+Enebacken	o	57.7376	12.6403	Bollebygd, Bollebygds kommun	SE
+Enebacken	o	57.7465	13.2519	Tvärred, Ulricehamns kommun	SE
+Enebacken	o	57.7530	13.4172	Marbäck, Ulricehamns kommun	SE
+Enebacken	o	57.7613	13.1895	Äspered, Borås kommun	SE
+Enebacken	o	57.7679	14.6021	Järsnäs, Jönköpings kommun	SE
+Enebacken	o	57.7766	13.3591	Ulricehamn, Ulricehamns kommun	SE
+Enebacken	o	57.7839	12.8883	Bredared, Borås kommun	SE
+Enebacken	o	57.8010	11.9402	Säve, Göteborgs kommun	SE
+Enebacken	o	57.8175	13.0382	Fristad, Borås kommun	SE
+Enebacken	o	57.8280	13.2325	Södra Ving, Ulricehamns kommun	SE
+Enebacken	o	57.8388	13.1774	Varnum, Ulricehamns kommun	SE
+Enebacken	o	57.8422	13.0841	Fristad, Borås kommun	SE
+Enebacken	o	57.8641	12.9479	Vänga, Borås kommun	SE
+Enebacken	o	57.8807	13.8005	Bjurbäck, Mullsjö kommun	SE
+Enebacken	o	57.9283	13.1418	Od, Herrljunga kommun	SE
+Enebacken	o	57.9740	13.2301	Alboga, Herrljunga kommun	SE
+Enebacken	o	57.9913	12.5991	Lena, Vårgårda kommun	SE
+Enebacken	o	58.0123	12.4367	Långared, Alingsås kommun	SE
+Enebacken	o	58.0290	13.6798	Vistorp, Falköpings kommun	SE
+Enebacken	o	58.0460	14.3482	Visingsö, Jönköpings kommun	SE
+Enebacken	o	58.1600	13.2446	Trävattna, Falköpings kommun	SE
+Enebacken	o	58.1809	11.8282	Myckleby, Orust kommun	SE
+Enebacken	o	58.2288	13.8987	Hömb, Tidaholms kommun	SE
+Enebacken	o	58.2596	13.6440	Segerstad, Falköpings kommun	SE
+Enebacken	o	58.2613	13.5455	Gudhem, Falköpings kommun	SE
+Enebacken	o	58.2937	14.2016	Hjo kommun	SE
+Enebacken	o	58.3164	13.3644	Vinköl, Skara kommun	SE
+Enebacken	o	58.3213	13.6447	Bolum, Falköpings kommun	SE
+Enebacken	o	58.3262	12.7929	Flakeberg, Grästorps kommun	SE
+Enebacken	o	58.3364	14.1811	Mofalla, Hjo kommun	SE
+Enebacken	o	58.3379	13.4193	Härlunda, Skara kommun	SE
+Enebacken	o	58.3409	12.7610	Flakeberg, Grästorps kommun	SE
+Enebacken	o	58.3804	13.5587	Norra Ving, Skara kommun	SE
+Enebacken	o	58.4987	14.0103	Väring, Skövde kommun	SE
+Enebacken	o	58.5622	14.0750	Bällefors, Töreboda kommun	SE
+Enebacken	o	58.5631	13.5882	Holmestad, Götene kommun	SE
+Enebacken	o	58.6913	12.1040	Högsäter, Färgelanda kommun	SE
+Enebacken	o	58.7794	13.8067	Torsö, Mariestads kommun	SE
+Enebacken	o	58.7909	13.9825	Enåsa, Mariestads kommun	SE
+Enebacken	o	58.9056	14.3374	Finnerödja, Laxå kommun	SE
+Enebacken	o	58.9872	14.0681	Amnehärad, Gullspångs kommun	SE
+Enebacken	o	59.0734	15.2468	Hallsberg, Hallsbergs kommun	SE
+Enebacken	o	59.1283	14.9460	Hackvad, Lekebergs kommun	SE
+Enebacken	o	59.1392	14.8742	Edsberg, Lekebergs kommun	SE
+Enebacken	o	59.1531	18.0763	Huddinge kommun	SE
+Enebacken	o	59.1994	14.9411	Vintrosa, Örebro kommun	SE
+Enebacken	o	59.2627	15.0046	Tysslinge, Örebro kommun	SE
+Enebacken	o	59.4829	17.6594	Bro, Upplands-Bro kommun	SE
+Enebacken	o	59.6050	18.6816	Länna, Norrtälje kommun	SE
+Enebacken	o	59.8764	17.5836	Uppsala kommun	SE
+Eneberg	o	56.1168	13.7951	Ignaberga, Hässleholms kommun	SE
+Eneberg	o	56.6954	15.0785	Nöbbele, Växjö kommun	SE
+Eneberg	o	57.0044	14.5152	Slätthög, Alvesta kommun	SE
+Eneberg	o	57.1045	13.4439	Långaryd, Hylte kommun	SE
+Eneberg	o	57.2123	13.2399	Burseryd, Gislaveds kommun	SE
+Eneberg	o	57.3238	13.1573	Håcksvik, Svenljunga kommun	SE
+Eneberg	o	57.3280	12.4897	Istorp, Marks kommun	SE
+Eneberg	o	57.3689	13.0652	Östra Frölunda, Svenljunga kommun	SE
+Eneberg	o	57.3933	12.8009	Öxabäck, Marks kommun	SE
+Eneberg	o	57.4999	12.7263	Örby, Marks kommun	SE
+Eneberg	o	57.5039	12.8287	Skephult, Marks kommun	SE
+Eneberg	o	57.5114	12.5786	Hajom, Marks kommun	SE
+Eneberg	o	57.5131	12.6727	Kinna, Marks kommun	SE
+Eneberg	o	57.5192	12.7464	Örby, Marks kommun	SE
+Eneberg	o	57.5401	12.8485	Fritsla, Marks kommun	SE
+Eneberg	o	57.6777	13.2660	Dannike, Borås kommun	SE
+Eneberg	o	59.1451	17.6460	Tveta, Södertälje kommun	SE
+Eneberg	o	59.3932	17.6503	Färentuna, Ekerö kommun	SE
+Eneberg	o	59.6287	17.4830	Övergran, Håbo kommun	SE
+Eneberg	o	59.6945	18.6645	Länna, Norrtälje kommun	SE
+Eneberg	o	59.7114	18.8634	Frötuna, Norrtälje kommun	SE
+Eneberg	o	59.9959	17.9349	Stavby, Uppsala kommun	SE
+Eneberga	o	55.5999	13.5222	Veberöd, Lunds kommun	SE
+Eneberga	o	55.7099	13.8345	Fränninge, Sjöbo kommun	SE
+Eneberga	o	58.5319	16.5027	Kuddby, Norrköpings kommun	SE
+Eneberga	o	59.2028	16.7824	Dunker, Flens kommun	SE
+Eneberget	o	58.7503	13.7567	Torsö, Mariestads kommun	SE
+Enebergstorp	o	57.3732	15.1157	Bäckseda, Vetlanda kommun	SE
+Enebo	o	55.9518	13.1100	Svalöv, Svalövs kommun	SE
+Enebo	o	56.6238	14.2036	Stenbrohult, Älmhults kommun	SE
+Enebo	o	56.7968	13.4938	Odensjö, Ljungby kommun	SE
+Enebo	o	56.8294	13.3682	Lidhult, Ljungby kommun	SE
+Enebo	o	57.0262	18.2962	Öja, Gotland kommun	SE
+Enebo	o	57.3045	13.2029	Håcksvik, Svenljunga kommun	SE
+Enebo	o	57.3698	14.5143	Vrigstad, Sävsjö kommun	SE
+Enebo	o	57.5005	12.7292	Örby, Marks kommun	SE
+Enebo	o	58.8257	15.9272	Skedevi, Finspångs kommun	SE
+Enebo	o	58.9656	16.8545	Årdala, Flens kommun	SE
+Enebo	o	59.3447	15.2191	Hovsta, Örebro kommun	SE
+Enebo	o	59.7308	15.6086	Hed, Skinnskattebergs kommun	SE
+Enebo	o	59.8326	15.0299	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Enebo	o	60.9086	12.5781	Norra Finnskoga, Torsby kommun	SE
+Eneboda	o	59.0010	17.6627	Mörkö, Södertälje kommun	SE
+Eneborg	o	55.4889	13.0703	Södra Åkarp, Vellinge kommun	SE
+Eneborg	o	55.5295	13.7774	Sövestad, Ystads kommun	SE
+Eneborg	o	55.6875	13.9860	Fågeltofta, Tomelilla kommun	SE
+Eneborg	o	55.8755	13.3737	Stehag, Eslövs kommun	SE
+Eneborg	o	56.0420	12.7097	Helsingborg kommun	SE
+Eneborg	o	56.5514	13.7887	Traryd, Markaryds kommun	SE
+Eneborg	o	56.6926	13.6141	Torpa, Ljungby kommun	SE
+Eneborg	o	58.3521	14.0396	Värsås, Skövde kommun	SE
+Eneborg	o	59.0188	16.3153	Sköldinge, Katrineholms kommun	SE
+Eneborg	o	59.0274	15.8078	Västra Vingåker, Vingåkers kommun	SE
+Eneborg	o	59.5635	16.1840	Kolbäck, Hallstahammars kommun	SE
+Enebotorp	o	59.7325	15.5891	Hed, Skinnskattebergs kommun	SE
+Eneby	o	57.8853	16.1752	Odensvi, Västerviks kommun	SE
+Eneby	o	57.9173	15.9005	Horn, Kinda kommun	SE
+Eneby	o	58.4665	14.8173	Nässja, Vadstena kommun	SE
+Eneby	o	58.4882	15.3894	Flistad, Linköpings kommun	SE
+Eneby	o	58.5655	16.3068	Norrköping, Norrköpings kommun	SE
+Eneby	o	58.8061	16.7444	Stigtomta, Nyköpings kommun	SE
+Eneby	o	58.8426	17.2452	Tystberga, Nyköpings kommun	SE
+Eneby	o	58.8810	16.5855	Halla, Nyköpings kommun	SE
+Eneby	o	58.9350	17.9104	Nynäshamn, Nynäshamns kommun	SE
+Eneby	o	58.9777	16.4215	Lerbo, Katrineholms kommun	SE
+Eneby	o	59.0369	16.4297	Sköldinge, Katrineholms kommun	SE
+Eneby	o	59.0539	16.3809	Floda, Katrineholms kommun	SE
+Eneby	o	59.0995	16.0293	Österåker, Vingåkers kommun	SE
+Eneby	o	59.1099	14.9997	Hardemo, Kumla kommun	SE
+Eneby	o	59.3148	17.7486	Skå, Ekerö kommun	SE
+Eneby	o	59.3586	17.9161	Stockholm, Stockholms kommun	SE
+Eneby	o	59.4007	17.1711	Överselö, Strängnäs kommun	SE
+Eneby	o	59.4153	16.9340	Vansö, Strängnäs kommun	SE
+Eneby	o	59.4267	16.5473	Vallby, Eskilstuna kommun	SE
+Eneby	o	59.5298	16.0745	Munktorp, Köpings kommun	SE
+Eneby	o	59.5567	17.3775	Hacksta, Enköpings kommun	SE
+Eneby	o	59.5635	17.5035	Kalmar, Håbo kommun	SE
+Eneby	o	59.5811	17.3159	Löt, Enköpings kommun	SE
+Eneby	o	59.6310	18.5251	Riala, Norrtälje kommun	SE
+Eneby	o	59.6364	17.7833	Odensala, Sigtuna kommun	SE
+Eneby	o	59.6811	17.4234	Hjälsta, Enköpings kommun	SE
+Eneby	o	59.7421	17.4921	Västeråker, Uppsala kommun	SE
+Eneby	o	59.7431	16.8476	Simtuna, Enköpings kommun	SE
+Eneby	o	59.8122	16.9610	Altuna, Enköpings kommun	SE
+Eneby	o	59.8241	18.6849	Estuna, Norrtälje kommun	SE
+Eneby	o	59.8886	18.1225	Almunge, Uppsala kommun	SE
+Eneby	o	60.0322	18.0760	Tuna, Uppsala kommun	SE
+Eneby krog	o	59.0535	17.6120	Ytterjärna, Södertälje kommun	SE
+Enebyberg	o	60.0204	18.0834	Tuna, Uppsala kommun	SE
+Enebybergs gård	o	59.4332	18.0283	Danderyd, Danderyds kommun	SE
+Enebyborg	o	59.7432	17.4948	Västeråker, Uppsala kommun	SE
+Enebydal	o	58.7812	16.7960	Stigtomta, Nyköpings kommun	SE
+Enebyhall	o	59.0362	16.3451	Floda, Katrineholms kommun	SE
+Enebyholme	o	59.4202	17.6030	Färentuna, Ekerö kommun	SE
+Enebylund	o	58.6458	16.0679	Norrköping, Norrköpings kommun	SE
+Enebylund	o	58.7802	16.7842	Stigtomta, Nyköpings kommun	SE
+Enebymo	o	58.6050	16.1439	Norrköping, Norrköpings kommun	SE
+Enebystugan	o	58.8932	17.0895	Runtuna, Nyköpings kommun	SE
+Enebytorp	o	59.6382	17.7875	Odensala, Sigtuna kommun	SE
+Enebytorpet	o	58.6075	16.4963	Östra Stenby, Norrköpings kommun	SE
+Enebäck	o	59.3018	14.4521	Karlskoga kommun	SE
+Enebäckstorp	o	57.2263	14.9955	Ramkvilla, Vetlanda kommun	SE
+Enebåga	o	59.0963	16.7618	Lilla Malma, Flens kommun	SE
+Enedal	o	55.6807	13.9437	Lövestad, Sjöbo kommun	SE
+Enedal	o	55.7182	13.8450	Fränninge, Sjöbo kommun	SE
+Enedal	o	55.9698	13.7813	Äsphult, Kristianstads kommun	SE
+Enedal	o	56.0216	13.7488	Norra Mellby, Hässleholms kommun	SE
+Enedal	o	56.0345	13.0147	Ekeby, Bjuvs kommun	SE
+Enedal	o	56.4064	14.0453	Osby kommun	SE
+Enedal	o	56.4882	13.5482	Markaryd, Markaryds kommun	SE
+Enedal	o	57.2090	13.2833	Burseryd, Gislaveds kommun	SE
+Enedal	o	57.5625	13.1247	Sexdrega, Svenljunga kommun	SE
+Enedal	o	57.5815	12.6556	Seglora, Borås kommun	SE
+Enedalen	o	56.7679	14.5342	Skatelöv, Alvesta kommun	SE
+Enefall	o	57.8416	14.9381	Bredestad, Aneby kommun	SE
+Enefällan	o	57.1231	14.1450	Voxtorp, Värnamo kommun	SE
+Enegärde	o	57.4477	13.2336	Tranemo kommun	SE
+Enegården	o	56.0711	12.9220	Bjuv, Bjuvs kommun	SE
+Enegården	o	56.2053	15.4328	Förkärla, Ronneby kommun	SE
+Enegården	o	57.4143	13.1137	Örsås, Svenljunga kommun	SE
+Enegården	o	57.5661	13.3320	Månstad, Tranemo kommun	SE
+Enegården	o	59.1426	14.8665	Edsberg, Lekebergs kommun	SE
+Enehagen	o	57.3775	12.6855	Torestorp, Marks kommun	SE
+Enehagen	o	57.8489	13.1461	Fänneslunda, Ulricehamns kommun	SE
+Enehagen	o	57.9472	12.5208	Alingsås kommun	SE
+Enehagen	o	59.2593	15.0921	Örebro kommun	SE
+Enehagen	o	59.4831	12.6971	Stavnäs, Arvika kommun	SE
+Eneholm	o	56.6109	15.4188	Långasjö, Emmaboda kommun	SE
+Enehus	o	55.5288	13.7807	Sövestad, Ystads kommun	SE
+Enehuset	o	56.3048	13.8551	Farstorp, Hässleholms kommun	SE
+Enehuset	o	56.4102	12.9489	Östra Karup, Båstads kommun	SE
+Enehälla	o	57.9834	13.1464	Hov, Herrljunga kommun	SE
+Enehögen	o	58.0709	13.3678	Grolanda, Falköpings kommun	SE
+Enekorset	o	59.0792	14.8534	Viby, Hallsbergs kommun	SE
+Enekrogen	o	55.5562	13.2926	Hyby, Svedala kommun	SE
+Enekulla	o	55.5225	13.4861	Skurup, Skurups kommun	SE
+Enekulla	o	55.7200	13.8390	Fränninge, Sjöbo kommun	SE
+Enekulla	o	57.5933	12.9998	Ljushult, Borås kommun	SE
+Enekulla	o	58.2180	12.8585	Södra Kedum, Vara kommun	SE
+Enekullen	o	56.8414	16.3939	Ryssby, Kalmar kommun	SE
+Enekullen	o	57.2317	14.5677	Hjälmseryd, Sävsjö kommun	SE
+Enekullen	o	57.2641	14.9142	Bäckaby, Vetlanda kommun	SE
+Enekullen	o	57.4579	14.4976	Hylletofta, Sävsjö kommun	SE
+Enekullen	o	57.8618	12.4078	Stora Lundby, Lerums kommun	SE
+Enekullen	o	57.9081	12.1748	Starrkärr, Ale kommun	SE
+Enekullen	o	57.9443	12.4407	Alingsås kommun	SE
+Enekullen	o	57.9687	13.0964	Hov, Herrljunga kommun	SE
+Enekullen	o	58.0162	14.6626	Adelöv, Tranås kommun	SE
+Enekullen	o	58.0299	12.1936	Sankt Peder, Lilla Edets kommun	SE
+Enekullen	o	58.3189	12.8501	Sparlösa, Vara kommun	SE
+Enekullen	o	58.9158	12.2247	Steneby, Bengtsfors kommun	SE
+Enekullen	o	59.3611	12.7932	Gillberga, Säffle kommun	SE
+Enelid	o	57.2125	13.3001	Burseryd, Gislaveds kommun	SE
+Enelid	o	57.4621	12.7291	Örby, Marks kommun	SE
+Enelid	o	58.3847	12.2718	Frändefors, Vänersborgs kommun	SE
+Eneliden	o	57.4350	12.2109	Fjärås, Kungsbacka kommun	SE
+Eneliden	o	57.4452	12.5184	Surteby-Kattunga, Marks kommun	SE
+Eneliden	o	58.2699	11.5155	Dragsmark, Uddevalla kommun	SE
+Enelund	o	55.6824	13.9198	Lövestad, Sjöbo kommun	SE
+Enelund	o	56.1176	14.0407	Norra Strö, Kristianstads kommun	SE
+Enelund	o	56.4295	13.6216	Markaryd, Markaryds kommun	SE
+Enelund	o	56.6232	15.6845	Vissefjärda, Emmaboda kommun	SE
+Enelund	o	56.8955	15.9424	Bäckebo, Nybro kommun	SE
+Enelund	o	57.4956	12.6154	Skene, Marks kommun	SE
+Enelund	o	57.5614	13.1483	Sexdrega, Svenljunga kommun	SE
+Enelund	o	57.5773	12.7892	Fritsla, Marks kommun	SE
+Enelund	o	57.5850	12.4786	Sätila, Marks kommun	SE
+Enelund	o	57.6058	13.2416	Länghem, Tranemo kommun	SE
+Enelund	o	57.6936	13.1527	Toarp, Borås kommun	SE
+Enelund	o	57.7702	13.0233	Gingri, Borås kommun	SE
+Enelund	o	57.8478	13.0075	Fristad, Borås kommun	SE
+Enelund	o	57.8535	13.2569	Härna, Ulricehamns kommun	SE
+Enelund	o	57.8566	13.0307	Borgstena, Borås kommun	SE
+Enelund	o	57.8886	13.2303	Grovare, Ulricehamns kommun	SE
+Enelund	o	57.9389	13.2181	Od, Herrljunga kommun	SE
+Enelund	o	58.1643	13.0332	Laske-Vedum, Vara kommun	SE
+Enelund	o	58.3424	15.8266	Bankekind, Linköpings kommun	SE
+Enelund	o	58.5938	14.9933	Västra Ny, Motala kommun	SE
+Enelund	o	59.1412	14.8687	Edsberg, Lekebergs kommun	SE
+Enelund	o	59.8049	17.3603	Hagby, Uppsala kommun	SE
+Enelunden	o	57.4930	12.7392	Örby, Marks kommun	SE
+Enelyckan	o	55.6087	13.5149	Veberöd, Lunds kommun	SE
+Enelyckan	o	57.6084	13.0809	Sexdrega, Svenljunga kommun	SE
+Enelyckan	o	58.0719	11.9590	Ucklum, Stenungsunds kommun	SE
+Enemarken	o	57.8754	13.5265	Böne, Ulricehamns kommun	SE
+Enemon	o	59.2789	12.6622	Långserud, Säffle kommun	SE
+Enemossen	o	58.1971	14.8685	Rök, Ödeshögs kommun	SE
+Enemåla	o	56.4128	15.4233	Tving, Karlskrona kommun	SE
+Enemåla	o	56.4205	15.4466	Tving, Karlskrona kommun	SE
+Enen	o	57.0172	13.6841	Ås, Gislaveds kommun	SE
+Enen	o	57.4059	12.0292	Onsala, Kungsbacka kommun	SE
+Enenabben	o	56.5294	15.6231	Vissefjärda, Emmaboda kommun	SE
+Enerbacken	o	57.6621	12.0245	Mölndal, Mölndals kommun	SE
+Enerbacken	o	58.2433	11.7249	Torp, Orust kommun	SE
+Enerbacken	o	58.3934	11.6766	Skredsvik, Uddevalla kommun	SE
+Enerbacken	o	58.4276	11.5287	Bro, Lysekils kommun	SE
+Enerbacken	o	58.4291	11.4082	Tossene, Sotenäs kommun	SE
+Enerbacken	o	58.4520	11.3353	Tossene, Sotenäs kommun	SE
+Enerbacken	o	58.4898	11.4885	Bärfendal, Munkedals kommun	SE
+Enered	o	58.2245	12.3578	Väne-Åsaka, Trollhättan kommun	SE
+Enerhed	o	58.5869	11.4257	Kville, Tanums kommun	SE
+Enerhogen	o	58.3958	11.5416	Brastad, Lysekils kommun	SE
+Enerhogen	o	58.8596	11.3215	Skee, Strömstads kommun	SE
+Enerhogen	o	58.9127	11.3611	Skee, Strömstads kommun	SE
+Enerhogen	o	58.9156	11.2054	Skee, Strömstads kommun	SE
+Enerhogen	o	59.0053	11.4292	Skee, Strömstads kommun	SE
+Enerhögen	o	58.7586	11.6447	Naverstad, Tanums kommun	SE
+Enerhögen	o	58.8576	11.3544	Lur, Tanums kommun	SE
+Enerhögen	o	58.8902	11.9662	Dals-Ed kommun	SE
+Enerhögen	o	58.9730	12.0870	Håbol, Dals-Ed kommun	SE
+Enerhögen	o	59.0557	12.3741	Laxarby, Bengtsfors kommun	SE
+Enerhögen	o	59.1737	12.1137	Torrskog, Bengtsfors kommun	SE
+Enerhögen	o	59.5420	11.7441	Töcksmark, Årjängs kommun	SE
+Enerklev	o	58.3830	11.4155	Bro, Lysekils kommun	SE
+Enerkullen	o	57.8595	11.9353	Ytterby, Kungälvs kommun	SE
+Enerkullen	o	58.2561	12.2128	Hjärtum, Lilla Edets kommun	SE
+Enerkullsdalen	o	57.8035	12.1041	Angered, Göteborgs kommun	SE
+Enerlid	o	58.4057	11.5137	Brastad, Lysekils kommun	SE
+Enerliden	o	57.6120	12.0806	Kållered, Mölndals kommun	SE
+Enerliden	o	58.3432	11.4861	Brastad, Lysekils kommun	SE
+Enerliden	o	58.4123	11.4558	Bro, Lysekils kommun	SE
+Enerliden	o	58.4610	11.4658	Bro, Lysekils kommun	SE
+Enern	o	57.9466	12.3824	Långared, Alingsås kommun	SE
+Enern	o	58.0305	12.1310	Västerlanda, Lilla Edets kommun	SE
+Enero	o	59.0342	16.3462	Floda, Katrineholms kommun	SE
+Enerum	o	57.3074	16.9938	Böda, Borgholms kommun	SE
+Enerum	o	57.3117	16.9694	Borgholms kommun	SE
+Eneryd	o	58.3029	12.7378	Hyringa, Grästorps kommun	SE
+Eneryda	o	56.7030	14.3439	Virestad, Älmhults kommun	SE
+Enerydet	o	57.8316	13.0331	Fristad, Borås kommun	SE
+Enerödjan	o	58.6182	14.0268	Trästena, Töreboda kommun	SE
+Enesberg	o	57.6577	12.6333	Bollebygd, Bollebygds kommun	SE
+Enesbo	o	57.4061	13.2138	Örsås, Svenljunga kommun	SE
+Enesgärdet	o	58.0493	13.4692	Brismene, Falköpings kommun	SE
+Eneskogen	o	58.2730	14.1282	Korsberga, Hjo kommun	SE
+Eneskogstorp	o	56.9000	12.4333	Falkenbergs kommun	SE
+Eneskullen	o	58.9248	12.3116	Steneby, Bengtsfors kommun	SE
+Eneslund	o	57.6568	12.6336	Bollebygd, Bollebygds kommun	SE
+Eneslätt	o	57.4629	12.5814	Berghem, Marks kommun	SE
+Eneslätt	o	57.4748	12.5373	Hajom, Marks kommun	SE
+Eneslätt	o	57.4941	12.5615	Hajom, Marks kommun	SE
+Enesta	o	59.0191	16.3501	Sköldinge, Katrineholms kommun	SE
+Enestorp	o	57.8698	16.4099	Gamleby, Västerviks kommun	SE
+Enestugan	o	56.9724	13.7805	Tannåker, Ljungby kommun	SE
+Enesund	o	58.9139	12.3186	Steneby, Bengtsfors kommun	SE
+Enet	o	55.5574	14.3068	Järrestad, Simrishamns kommun	SE
+Enet	o	56.6782	13.9124	Hamneda, Ljungby kommun	SE
+Enet	o	56.7523	12.6425	Harplinge, Halmstads kommun	SE
+Enet	o	56.8092	13.2130	Breared, Halmstads kommun	SE
+Enet	o	56.8960	13.8182	Angelstad, Ljungby kommun	SE
+Enet	o	56.9304	14.0546	Berga, Ljungby kommun	SE
+Enet	o	56.9900	12.9942	Torup, Hylte kommun	SE
+Enet	o	57.0758	13.9363	Hånger, Värnamo kommun	SE
+Enet	o	57.0904	13.7277	Ås, Gislaveds kommun	SE
+Enet	o	57.1114	13.9248	Hånger, Värnamo kommun	SE
+Enet	o	57.1194	12.9081	Gunnarp, Falkenbergs kommun	SE
+Enet	o	57.1341	13.4958	Reftele, Gislaveds kommun	SE
+Enet	o	57.1388	13.7603	Bredaryd, Värnamo kommun	SE
+Enet	o	57.1531	12.9790	Gunnarp, Falkenbergs kommun	SE
+Enet	o	57.1623	12.4635	Rolfstorp, Varbergs kommun	SE
+Enet	o	57.2588	12.9322	Mårdaklev, Svenljunga kommun	SE
+Enet	o	57.3603	12.5829	Öxnevalla, Marks kommun	SE
+Enet	o	57.5008	13.2075	Ullasjö, Svenljunga kommun	SE
+Enet	o	57.5154	12.5059	Hajom, Marks kommun	SE
+Enet	o	57.5294	12.7128	Kinna, Marks kommun	SE
+Enet	o	57.5408	13.1232	Ullasjö, Svenljunga kommun	SE
+Enet	o	57.6166	13.2661	Länghem, Tranemo kommun	SE
+Enet	o	58.0242	12.8663	Algutstorp, Vårgårda kommun	SE
+Enetorp	o	55.5329	13.7795	Sövestad, Ystads kommun	SE
+Enetorp	o	55.9956	13.3938	Hallaröd, Höörs kommun	SE
+Enetorp	o	55.9970	13.4928	Norra Rörum, Höörs kommun	SE
+Enetorp	o	57.0424	16.8900	Persnäs, Borgholms kommun	SE
+Enetorpet	o	55.8992	13.6085	Fulltofta, Hörby kommun	SE
+Enetorpet	o	56.2223	14.3240	Vånga, Kristianstads kommun	SE
+Enetorpet	o	56.5277	14.8371	Urshult, Tingsryds kommun	SE
+Enetri	o	56.2614	16.4775	Ås, Mörbylånga kommun	SE
+Enetången	o	58.0371	13.4420	Brismene, Falköpings kommun	SE
+Eneveken	o	57.1831	13.2858	Burseryd, Gislaveds kommun	SE
+Enevången	o	55.9212	13.6073	Fulltofta, Hörby kommun	SE
+Lilla Enebo	o	59.8321	15.0336	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lilla Eneby	o	58.5664	16.3061	Norrköping, Norrköpings kommun	SE
+Lilla Eneby	o	59.3529	17.2148	Toresund, Strängnäs kommun	SE
+Lilla Enebågen	o	58.4419	14.4501	Brevik, Karlsborgs kommun	SE
+Norra Enebackstugan	o	57.0152	16.4414	Mönsterås kommun	SE
+Stora Eneby	o	59.3474	17.1960	Toresund, Strängnäs kommun	SE
+Stora Enestugan	o	57.0323	12.8844	Krogsered, Falkenbergs kommun	SE
+Södra Enebackstugan	o	57.0134	16.4422	Mönsterås kommun	SE
+Västra Eneby	o	58.0104	15.7055	Västra Eneby, Kinda kommun	SE
+Östra Eneby	o	58.7919	16.7660	Stigtomta, Nyköpings kommun	SE
+Övre Eneby	o	59.7455	16.8378	Simtuna, Enköpings kommun	SE
+Enebakkneset	o	59.7833	11.2500	Lillestrøm, Akershus fylke	NO
+Enebjerg	o	55.5046	10.7030	Kerteminde Kommune, Syddanmark	DK
+Enemærket	o	55.4807	10.3859	Nordfyns Kommune, Syddanmark	DK
+Energjerdet	o	69.9613	23.3360	Alta, Finnmark fylke	NO
+Enerhytta	o	60.0054	10.5485	Oslo	NO
+Eneholmsfjärden	v	57.0417	16.5592	Mönsterås kommun	SE
+Eneholmsgatan	v	57.2113	16.4825	Döderhult, Oskarshamns kommun	SE
+Eneholmssundet	v	57.2144	16.4870	Döderhult, Oskarshamns kommun	SE
+Eneskärsviken	v	56.3983	16.0922	Söderåkra, Torsås kommun	SE
+Eneskärsviken	v	57.1223	12.2016	Varberg, Varbergs kommun	SE
+Enesundet	v	58.7704	14.8824	Hammar, Askersunds kommun	SE
+Eneviken	v	57.8228	12.5334	Ödenäs, Alingsås kommun	SE

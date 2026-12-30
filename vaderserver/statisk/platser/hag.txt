@@ -1,0 +1,185 @@
++
+Hag	o	57.2798	14.5733	Hjälmseryd, Sävsjö kommun	SE
+Hag	o	58.0659	15.6309	Västra Eneby, Kinda kommun	SE
+Hag	o	58.2991	14.9825	Rinna, Boxholms kommun	SE
+Hag	o	58.3459	15.3130	Östra Tollstad, Mjölby kommun	SE
+Hag	o	58.3525	15.5391	Slaka, Linköpings kommun	SE
+Hag	o	58.3873	15.4062	Rappestad, Linköpings kommun	SE
+Hag	o	59.7036	13.2502	Östra Ämtervik, Sunne kommun	SE
+Hag	o	59.7246	13.2168	Östra Ämtervik, Sunne kommun	SE
+Hag	o	59.7942	13.1908	Sunne kommun	SE
+Hag	o	59.8092	13.1878	Sunne kommun	SE
+Hag	o	59.8196	13.0670	Sunne kommun	SE
+Hag	o	59.8369	12.9523	Gräsmark, Sunne kommun	SE
+Hag	o	59.8609	13.1234	Sunne kommun	SE
+Hag	o	59.9077	13.5680	Norra Råda, Hagfors kommun	SE
+Hag	o	59.9711	13.0937	Sunne kommun	SE
+Hag	o	60.0033	13.4793	Norra Råda, Hagfors kommun	SE
+Hag	o	60.0103	12.8638	Gräsmark, Sunne kommun	SE
+Hag	o	60.0436	13.6549	Hagfors kommun	SE
+Hag	o	60.0930	13.1838	Lysvik, Sunne kommun	SE
+Hag	o	60.1068	12.9990	Fryksände, Torsby kommun	SE
+Hag	o	60.1173	13.1239	Fryksände, Torsby kommun	SE
+Hag	o	60.1346	13.4416	Ekshärad, Hagfors kommun	SE
+Hag	o	60.1507	13.0692	Fryksände, Torsby kommun	SE
+Hag	o	60.1722	13.1009	Fryksände, Torsby kommun	SE
+Hag	o	60.1738	13.0290	Fryksände, Torsby kommun	SE
+Hag	o	60.1887	12.6228	Lekvattnet, Torsby kommun	SE
+Hag	o	60.2568	13.0169	Fryksände, Torsby kommun	SE
+Hag	o	60.2645	12.8633	Östmark, Torsby kommun	SE
+Hag	o	60.2667	13.0423	Vitsand, Torsby kommun	SE
+Hag	o	60.3921	12.9832	Vitsand, Torsby kommun	SE
+Hag	o	63.3087	14.3249	Näskott, Krokoms kommun	SE
+Norra Hag	o	59.9133	13.6612	Sunnemo, Hagfors kommun	SE
+Östra Hag	o	59.7013	13.1835	Västra Ämtervik, Sunne kommun	SE
+Hag	o	62.7233	21.6134	Sydösterbotten, Österbotten	FI
+Hagfors	T	60.0278	13.7048	Hagfors kommun	SE	4869
+Hagge	T	60.1214	15.2784	Smedjebackens kommun	SE
+Häggenås	T	63.3899	14.8884	Östersunds kommun	SE
+Haag	T	52.0767	4.2986	Sydholland	NL	474292	The Hague
+Hagen	T	51.3608	7.4717	Nordrhein-Westfalen	DE	198972
+Hagonoy	T	14.8341	120.7327	Centrala Luzon	PH	123531
+Hāgere Hiywet	T	8.9833	37.8500	Oromia	ET	99900
+Hagere Maryam	T	5.6342	38.2360	Oromia	ET	57700
+Hagi	T	34.4000	131.4167	Yamaguchi prefektur	JP	44626
+Hagerstown	T	39.6418	-77.7200	Maryland	US	40432
+Haguenau	T	48.8156	7.7905	Grand Est	FR	38721
+Haga	T	60.2213	24.8976	Nyland	FI	27761	Haaga
+Hagalund	T	60.1764	24.8085	Nyland	FI	13617	Tapiola
+Hagen	T	52.1962	7.9797	Niedersachsen	DE	13412
+Södra Haga	T	60.2135	24.8954	Nyland	FI	12555	Etelä-Haaga
+Hagenow	T	53.4320	11.1916	Mecklenburg-Vorpommern	DE	12128
+Hagondange	T	49.2488	6.1637	Grand Est	FR	9039
+Hagonoy	T	6.6833	125.3256	Davaoregionen	PH	7409
+Norra Hagalund	T	60.1869	24.7970	Nyland	FI	7029	Pohjois-Tapiola
+Hagley	T	52.4262	-2.1282	England	GB	5850
+Hage	T	53.6028	7.2844	Niedersachsen	DE	5848
+Hagenbach	T	49.0173	8.2502	Rheinland-Pfalz	DE	5495
+Hāgere Selam	T	6.4833	38.5167	Sidama Region	ET	5169
+Hagetmau	T	43.6589	-0.5917	New Aquitaine	FR	4798
+Hagenburg	T	52.4337	9.3247	Niedersachsen	DE	4569
+Hägendorf	T	47.3350	7.8413	Solothurn	CH	4338
+Haguimit	T	10.3999	123.0178	Västra Visayas	PH	4008
+Hagen im Bremischen	T	53.3571	8.6434	Niedersachsen	DE	3928
+Haghartsin	T	40.7761	44.9685	Tavusj	AM	3586
+Hagnaya	T	11.0924	123.9435	Centrala Visayas	PH	3391
+Hagen	T	52.2679	10.5253	Niedersachsen	DE	3275
+Hagdan	T	11.3333	123.9000	Centrala Visayas	PH	3120
+De Hagen	T	51.9938	5.1026	Utrecht	NL	2435
+Hägglingen	T	47.3885	8.2529	Aargau	CH	2183
+Hăghig	T	45.8333	25.5833	Covasna	RO	2175
+Hagenbrunn	T	48.3333	16.4000	Niederösterreich	AT	2031
+Hagenberg im Mühlkreis	T	48.3679	14.5169	Oberösterreich	AT	1884
+Hagelstadt	T	48.9000	12.2167	Bayern	DE	1852
+Hagerstown	T	39.9112	-85.1616	Indiana	US	1728
+Hagen	T	49.6494	5.9317	Capellen	LU	1591
+Hăghiac	T	46.3120	26.5184	Bacău	RO	1485
+Hagestein	T	51.9808	5.1222	Utrecht	NL	1450
+Hagenbach	T	49.2390	9.2275	Baden-Württemberg	DE	1438
+Hagnau	T	47.6767	9.3179	Baden-Württemberg	DE	1342
+Hagavik	T	60.1808	5.4015	Vestland fylke	NO	1305
+Hagaman	T	42.9745	-74.1510	New York	US	1299
+Hagerman	T	33.1151	-104.3269	New Mexico	US	1254
+Hagenbüchach	T	49.5333	10.7667	Bayern	DE	1251
+Häggenschwil	T	47.4946	9.3449	Saint Gallen	CH	1216
+H̱agor	T	32.1390	34.9489	Centrala distriktet	IL	1162
+Haghtanak	T	41.2172	44.9138	Tavusj	AM	1149
+Hagåtña	T	13.4757	144.7489	Hagatna	GU	1051
+Hagåtña Village	T	13.4728	144.7580	Hagatna	GU	1051
+Hagenthal-le-Bas	T	47.5250	7.4778	Grand Est	FR	1050
+Hagan	T	32.1560	-81.9337	Georgia	US	967
+Hagerman	T	42.8121	-114.8987	Idaho	US	867
+HaGoshrim	T	33.2205	35.6234	Norra distriktet	IL	820
+Hagenbuch	T	47.5204	8.8892	Zürich	CH	757
+Haghpat	T	41.0956	44.7113	Lori	AM	731
+Haggs	T	55.9896	-3.9376	Skottland	GB	660
+Hagenbach	T	47.6492	7.1579	Grand Est	FR	622
+Haga	T	60.0539	11.3741	Akershus fylke	NO	579
+Hagioaica	T	44.6684	25.5411	Dâmbovița	RO	559
+Hagermarsch	T	53.6426	7.2943	Niedersachsen	DE	450
+Hagen	T	53.9465	9.8266	Schleswig-Holstein	DE	381
+Haga Lillesjö	s	57.6552	13.1217	Hillared, Svenljunga kommun	SE
+Haga damm	s	57.4922	12.9508	Redslared, Svenljunga kommun	SE
+Haga kile	s	57.5738	11.9309	Askim, Göteborgs kommun	SE
+Haga å	a	57.5753	11.9453	Askim, Göteborgs kommun	SE
+Hagabäck	a	57.6884	12.8624	Borås kommun	SE
+Hagabäcken	a	56.7915	13.1446	Enslöv, Halmstads kommun	SE
+Hagabäcken	a	57.4281	13.4169	Mossebo, Tranemo kommun	SE
+Hagabäcken	a	57.6076	12.0698	Kållered, Mölndals kommun	SE
+Hagabäcken	a	57.7091	12.5271	Bollebygd, Bollebygds kommun	SE
+Hagabäcken	a	58.2120	12.6711	Bäreberg, Essunga kommun	SE
+Hagabäcken	a	59.4031	14.8709	Viker, Nora kommun	SE
+Hagadalsbäcken	a	57.4853	15.8237	Vena, Hultsfreds kommun	SE
+Hagafjärden	s	61.7136	17.3025	Rogsta, Hudiksvalls kommun	SE
+Hagagölen	s	57.4901	13.9945	Byarum, Vaggeryds kommun	SE
+Hagagölen	s	57.4911	13.6064	Öreryd, Gislaveds kommun	SE
+Hagagölen	s	57.6555	13.8036	Mulseryd, Jönköpings kommun	SE
+Hagagölen	s	58.8906	15.1182	Lerbäck, Askersunds kommun	SE
+Hagakärrsgöl	s	57.4312	13.9728	Åker, Vaggeryds kommun	SE
+Hagalundssjön	s	57.5656	13.1214	Sexdrega, Svenljunga kommun	SE
+Hagalundstärnen	s	58.9066	15.3354	Svennevad, Hallsbergs kommun	SE
+Hagamyrtjärnen	s	66.1924	17.5885	Arjeplog, Arjeplogs kommun	SE
+Hagapölen	s	57.8841	13.3803	Timmele, Ulricehamns kommun	SE
+Hagarnetjärnen	s	59.0937	12.0769	Ärtemark, Bengtsfors kommun	SE
+Hagarnetjärnet	s	59.0135	12.0356	Håbol, Dals-Ed kommun	SE
+Hagasjö	s	57.4441	12.8476	Öxabäck, Marks kommun	SE
+Hagasjögölen	s	56.4760	14.8850	Urshult, Tingsryds kommun	SE
+Hagasjön	s	56.4968	14.4469	Härlunda, Älmhults kommun	SE
+Hagasjön	s	56.7607	13.4310	Vrå, Ljungby kommun	SE
+Hagasjön	s	56.7848	13.4449	Lidhult, Ljungby kommun	SE
+Hagasjön	s	56.8451	13.2104	Torup, Hylte kommun	SE
+Hagasjön	s	56.8695	13.2548	Torup, Hylte kommun	SE
+Hagasjön	s	56.8818	13.2056	Torup, Hylte kommun	SE
+Hagasjön	s	57.0112	12.9621	Drängsered, Hylte kommun	SE
+Hagasjön	s	57.0431	12.8982	Krogsered, Falkenbergs kommun	SE
+Hagasjön	s	57.0865	13.4904	Långaryd, Hylte kommun	SE
+Hagasjön	s	57.2012	12.8941	Älvsered, Falkenbergs kommun	SE
+Hagasjön	s	57.2518	15.2396	Lemnhult, Vetlanda kommun	SE
+Hagasjön	s	57.2645	12.6309	Karl Gustav, Varbergs kommun	SE
+Hagasjön	s	57.3359	13.7128	Gnosjö kommun	SE
+Hagasjön	s	57.3944	12.4377	Surteby-Kattunga, Marks kommun	SE
+Hagasjön	s	57.4183	13.3116	Ambjörnarp, Tranemo kommun	SE
+Hagasjön	s	57.4792	14.7477	Norra Sandsjö, Nässjö kommun	SE
+Hagasjön	s	57.5408	13.4142	Tranemo kommun	SE
+Hagasjön	s	57.6667	13.0343	Ljushult, Borås kommun	SE
+Hagasjön	s	57.7037	12.5379	Bollebygd, Bollebygds kommun	SE
+Hagasjön	s	57.8757	12.2428	Stora Lundby, Lerums kommun	SE
+Hagasjön	s	59.3933	14.8849	Viker, Nora kommun	SE
+Hagasjötjärnen	s	57.0478	12.9098	Krogsered, Falkenbergs kommun	SE
+Hagasjöån	a	59.6855	18.6194	Länna, Norrtälje kommun	SE
+Hagastättebäcken	a	57.2323	13.3551	Villstad, Gislaveds kommun	SE
+Hagatjärnen	s	57.7998	12.7034	Töllsjö, Bollebygds kommun	SE
+Hagatjärnen	s	62.5861	16.0648	Torp, Ånge kommun	SE
+Hagatjärnen	s	66.3325	20.1424	Jokkmokk, Jokkmokks kommun	SE
+Hagaviken	s	65.5989	22.3048	Nederluleå, Luleå kommun	SE
+Hagaviken	s	65.7823	22.6714	Töre, Kalix kommun	SE
+Hagaviken	s	66.3471	17.2715	Arjeplog, Arjeplogs kommun	SE
+Hagbydammen	s	59.5225	15.0232	Nora kommun	SE
+Hagbysjön	s	59.2596	16.5407	Ärla, Eskilstuna kommun	SE
+Hagbyån	a	56.5578	16.1355	Arby, Kalmar kommun	SE
+Hagbyån	a	56.6179	15.9722	Mortorp, Kalmar kommun	SE
+Hagbyån	a	56.6493	15.9220	Oskar, Nybro kommun	SE
+Hagbyån	a	56.6896	15.7966	Örsjö, Nybro kommun	SE
+Hagbyån	a	59.2717	16.5122	Ärla, Eskilstuna kommun	SE
+Hagbyån	a	59.3555	16.8901	Härad, Strängnäs kommun	SE
+Hagbyån	a	59.4816	17.9997	Täby kommun	SE
+Hagbyån	a	59.5136	14.9818	Nora kommun	SE
+Hagbäcken	a	60.1947	14.0746	Rämmen, Filipstads kommun	SE
+Hagbäcken	a	60.3138	14.7751	Floda, Gagnefs kommun	SE
+Hagbäcken	a	60.4168	13.5769	Norra Ny, Torsby kommun	SE
+Hagdalsbäcken	a	59.7315	12.1498	Köla, Eda kommun	SE
+Hagebyträsk	s	57.3255	18.4589	Etelhem, Gotland kommun	SE
+Hagebäck	a	58.4213	16.5815	Skällvik, Söderköpings kommun	SE
+Hagebäcken	a	58.9877	12.0482	Håbol, Dals-Ed kommun	SE
+Hagebäcken	a	59.1167	11.8022	Nössemark, Dals-Ed kommun	SE
+Hagedals bäck	a	57.6721	12.4108	Härryda kommun	SE
+Hagedyveln	s	59.1177	11.7932	Nössemark, Dals-Ed kommun	SE
+Hagegöl	s	57.1652	15.1684	Nottebäck, Uppvidinge kommun	SE
+Hagegöl	s	57.7263	16.1407	Locknevi, Vimmerby kommun	SE
+Hagegölen	s	56.2777	15.7915	Lösen, Karlskrona kommun	SE
+Hagegölen	s	57.1427	15.2305	Nottebäck, Uppvidinge kommun	SE
+Hagelbäcken	a	63.4721	13.0036	Åre kommun	SE
+Hagelgölarna	s	57.5631	13.9415	Bondstorp, Vaggeryds kommun	SE
+Hagelsgöl	s	57.4676	15.9385	Vena, Hultsfreds kommun	SE
+Hagelsjön	s	60.4733	15.8050	Vika, Falu kommun	SE
+Hagelstorpsgöl	s	57.3661	13.6494	Källeryd, Gnosjö kommun	SE

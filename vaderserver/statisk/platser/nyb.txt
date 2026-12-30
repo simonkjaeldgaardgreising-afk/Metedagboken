@@ -1,0 +1,151 @@
++
+Nyborg	T	65.7900	23.1941	Kalix kommun	SE	823
+Nybrostrand	T	55.4380	13.9475	Ystads kommun	SE
+Nyborg	T	55.3127	10.7896	Syddanmark	DK	17525
+Nyborg	T	60.4684	5.3358	Vestland fylke	NO	2264
+Norra Nybergsbäcken	a	60.9146	15.5376	Rättvik, Rättviks kommun	SE
+Nybergsforsen	a	65.9130	20.3185	Älvsby, Älvsbyns kommun	SE
+Nybergsjön	s	64.3917	16.2656	Dorotea kommun	SE
+Nybergssjön	s	59.2433	14.7548	Knista, Lekebergs kommun	SE
+Nybergstjärnen	s	60.3098	14.5219	Nås, Vansbro kommun	SE
+Nybergstjärnen	s	61.7613	16.5638	Delsbo, Hudiksvalls kommun	SE
+Nybobäck	a	61.4500	16.2500	Gävleborg	SE
+Nybobäcken	a	60.4754	16.0565	Husby, Hedemora kommun	SE
+Nybobäcken	a	60.8557	17.0413	Hamrånge, Gävle kommun	SE
+Nybobäcken	a	61.1225	15.8843	Alfta, Ovanåkers kommun	SE
+Nybobäcken	a	61.4461	16.2628	Arbrå, Bollnäs kommun	SE
+Nybobäcken	a	61.4825	16.1519	Alfta, Ovanåkers kommun	SE
+Nybod-Aspan	a	62.0804	14.8813	Ytterhogdal, Härjedalens kommun	SE
+Nybodammen	s	61.0880	16.1400	Bollnäs kommun	SE
+Nybodaträsket	s	59.4261	18.2179	Östra Ryd, Österåkers kommun	SE
+Nybodbäcken	a	60.4309	13.6089	Malung, Malung-Sälens kommun	SE
+Nybodbäcken	a	60.6607	14.2067	Järna, Vansbro kommun	SE
+Nybodbäcken	a	60.7180	14.1284	Venjan, Mora kommun	SE
+Nybodbäcken	a	61.4286	14.5410	Orsa kommun	SE
+Nybodbäcken	a	61.7935	13.5925	Lillhärdal, Härjedalens kommun	SE
+Nybodbäcken	a	62.4546	15.9392	Torp, Ånge kommun	SE
+Nybodbäcken	a	62.5985	15.8241	Borgsjö, Ånge kommun	SE
+Nybodbäcken	a	62.6047	15.4946	Borgsjö, Ånge kommun	SE
+Nybodbäcken	a	62.6234	15.4405	Bräcke kommun	SE
+Nybodbäcken	a	62.9037	16.0922	Hällesjö, Bräcke kommun	SE
+Nybodbäcken	a	63.0581	16.3101	Håsjö, Bräcke kommun	SE
+Nybodbäcken	a	63.1675	13.7922	Hallen, Åre kommun	SE
+Nybodbäcken	a	63.3304	14.7310	Lit, Östersunds kommun	SE
+Nybodbäcken	a	63.3510	14.3479	Rödön, Krokoms kommun	SE
+Nybodbäcken	a	63.5417	13.3633	Kall, Åre kommun	SE
+Nybodbäcken	a	63.9588	16.9523	Åsele kommun	SE
+Nybodbäcken	a	64.7990	20.9877	Skellefteå kommun	SE
+Nybodbäcken	a	65.3609	21.0182	Piteå kommun	SE
+Nybodforsen	a	65.0857	21.2265	Byske, Skellefteå kommun	SE
+Nybodköltjärnen	s	60.8434	13.0189	Lima, Malung-Sälens kommun	SE
+Nybodmyrbäcken	a	64.8048	20.8408	Skellefteå kommun	SE
+Nybodsbäcken	a	61.3087	13.7418	Älvdalen, Älvdalens kommun	SE
+Nybodselet	a	65.0861	21.2225	Byske, Skellefteå kommun	SE
+Nybodsjöbäcken	a	61.6459	14.4688	Lillhärdal, Härjedalens kommun	SE
+Nybodsjön	s	61.6473	14.4482	Lillhärdal, Härjedalens kommun	SE
+Nybodtjärnbäcken	a	62.7172	16.0459	Hällesjö, Bräcke kommun	SE
+Nybodtjärnen	s	60.3052	13.9422	Malung, Malung-Sälens kommun	SE
+Nybodtjärnen	s	61.0224	13.5724	Venjan, Mora kommun	SE
+Nybodtjärnen	s	61.9569	16.9439	Bergsjö, Nordanstigs kommun	SE
+Nybodtjärnen	s	62.0762	14.8491	Ytterhogdal, Härjedalens kommun	SE
+Nybodtjärnen	s	62.3618	12.3822	Tännäs, Härjedalens kommun	SE
+Nybodtjärnen	s	62.3724	15.3143	Haverö, Ånge kommun	SE
+Nybodtjärnen	s	62.4412	14.7090	Rätan, Bergs kommun	SE
+Nybodtjärnen	s	62.5611	16.3855	Torp, Ånge kommun	SE
+Nybodtjärnen	s	62.6613	14.2897	Åsarne, Bergs kommun	SE
+Nybodtjärnen	s	62.7168	16.0347	Hällesjö, Bräcke kommun	SE
+Nybodtjärnen	s	63.4571	17.5948	Skorped, Örnsköldsviks kommun	SE
+Nybodtjärnen	s	64.0569	14.3594	Hotagen, Krokoms kommun	SE
+Nybodtjärnen	s	65.4224	21.3543	Piteå kommun	SE
+Nybodtjärnsbäcken	a	60.3056	13.9353	Malung, Malung-Sälens kommun	SE
+Nybodån	a	62.0224	16.8699	Bergsjö, Nordanstigs kommun	SE
+Nybodån	a	62.6025	14.2402	Klövsjö, Bergs kommun	SE
+Nybodån	a	62.9486	16.5277	Fors, Ragunda kommun	SE
+Nybodåstjärnen	s	61.3769	13.6983	Älvdalen, Älvdalens kommun	SE
+Nybofjällstjärn	s	60.2667	13.9667	Dalarna	SE
+Nybofjällstjärnen	s	60.2741	13.9648	Äppelbo, Vansbro kommun	SE
+Nybogölen	s	57.3034	16.3861	Döderhult, Oskarshamns kommun	SE
+Nybolsbäcken	a	61.2138	14.1642	Älvdalen, Älvdalens kommun	SE
+Nyborgstjärnen	s	65.5883	19.1846	Arvidsjaur, Arvidsjaurs kommun	SE
+Nyborgtjärnen	s	63.9984	14.0273	Hotagen, Krokoms kommun	SE
+Nybosjön	s	61.0926	16.1245	Bollnäs kommun	SE
+Nybosjön	s	61.6865	17.4927	Rogsta, Hudiksvalls kommun	SE
+Nybosjön	s	62.0179	15.1691	Färila, Ljusdals kommun	SE
+Nybotjärn	s	60.7500	16.1667	Dalarna	SE
+Nybotjärnen	s	60.7453	16.1716	Svärdsjö, Falu kommun	SE
+Nybotjärnen	s	60.8557	16.9498	Hamrånge, Gävle kommun	SE
+Nybotjärnen	s	61.1181	15.8515	Alfta, Ovanåkers kommun	SE
+Nybotjärnen	s	61.4824	16.1246	Alfta, Ovanåkers kommun	SE
+Nybotjärnen	s	61.9500	15.0742	Ängersjö, Härjedalens kommun	SE
+Nybotjärnen	s	65.1521	20.6092	Jörn, Skellefteå kommun	SE
+Nyboån	a	61.5462	16.7233	Enånger, Hudiksvalls kommun	SE
+Nybrandtjärnen	s	63.9366	14.4527	Hotagen, Krokoms kommun	SE
+Nybrobäcken	a	59.7389	16.1536	Ramnäs, Surahammars kommun	SE
+Nybrobäcken	a	61.0306	14.1125	Mora kommun	SE
+Nybrobäcken	a	62.6914	17.6453	Stigsjö, Härnösands kommun	SE
+Nybrobäcken	a	63.0165	18.2696	Vibyggerå, Kramfors kommun	SE
+Nybrobäcken	a	63.5054	18.5289	Björna, Örnsköldsviks kommun	SE
+Nybrobäcken	a	63.5254	18.9748	Gideå, Örnsköldsviks kommun	SE
+Nybrodammen	s	57.9336	14.0038	Habo kommun	SE
+Nybrosjön	s	60.5441	15.1506	Gagnef, Gagnefs kommun	SE
+Nybroviken	s	57.6327	12.9109	Kinnarumma, Borås kommun	SE
+Nybroån	a	55.4864	13.9366	Stora Köpinge, Ystads kommun	SE
+Nybroån	a	55.5566	13.8837	Ramsåsa, Tomelilla kommun	SE
+Nybroån	a	57.7116	14.9175	Eksjö kommun	SE
+Nybroån	a	57.7252	14.9191	Flisby, Nässjö kommun	SE
+Nybroån	a	60.3676	17.8774	Österlövsta, Tierps kommun	SE
+Nybrukbäcken	a	66.0496	20.9350	Edefors, Bodens kommun	SE
+Nybruksbäcken	a	60.8753	15.7734	Enviken, Falu kommun	SE
+Nybruksbäcken	a	63.9058	19.3714	Bjurholm, Bjurholms kommun	SE
+Nybruksbäcken	a	64.8120	19.6902	Norsjö kommun	SE
+Nybruksforsen	a	65.1031	21.1822	Byske, Skellefteå kommun	SE
+Nybrukstjärnen	s	62.1748	15.1529	Ytterhogdal, Härjedalens kommun	SE
+Nybrukstjärnen	s	64.4035	18.8076	Lycksele kommun	SE
+Nybrukstjärnen	s	65.0521	21.0803	Byske, Skellefteå kommun	SE
+Nybruktjärnen	s	65.1729	20.6397	Jörn, Skellefteå kommun	SE
+Nybrändklittjärnarna	s	61.0777	12.8574	Lima, Malung-Sälens kommun	SE
+Nybrännbergstjärnen	s	60.2538	14.7984	Grangärde, Ludvika kommun	SE
+Nybrännbäcken	a	62.9569	15.5063	Nyhem, Bräcke kommun	SE
+Nybrännbäcken	a	63.8846	15.9222	Ström, Strömsunds kommun	SE
+Nybrännbäcken	a	64.0883	19.5218	Degerfors, Vindelns kommun	SE
+Nybrännbäcken	a	64.2209	20.7295	Bygdeå, Robertsfors kommun	SE
+Nybrännbäcken	a	64.4499	17.6135	Åsele kommun	SE
+Nybränningen	s	58.8097	14.3267	Älgarås, Töreboda kommun	SE
+Nybrännsbäcken	a	61.8384	15.2096	Los, Ljusdals kommun	SE
+Nybränntjärnarna	s	64.2682	15.2703	Ström, Strömsunds kommun	SE
+Nybränntjärnen	s	62.9585	15.5030	Nyhem, Bräcke kommun	SE
+Nybränntjärnen	s	64.5672	17.4507	Vilhelmina kommun	SE
+Nybränttjärnen	s	63.2183	15.8749	Stugun, Ragunda kommun	SE
+Nybrånabäcken	a	63.3590	17.8317	Skorped, Örnsköldsviks kommun	SE
+Nyby göl	s	57.4704	15.5438	Karlstorp, Vetlanda kommun	SE
+Nybybäcken	a	63.3436	18.2372	Sidensjö, Örnsköldsviks kommun	SE
+Nybydammen	a	57.4589	15.5287	Järeda, Hultsfreds kommun	SE
+Nybygdasjön	s	56.3939	13.9236	Osby kommun	SE
+Nybyggarstjärnen	s	62.8301	17.1046	Liden, Sundsvalls kommun	SE
+Nybyggegöl	s	57.3509	15.3815	Skirö, Vetlanda kommun	SE
+Nybyggerudsdolpan	s	59.3708	12.5960	Långserud, Säffle kommun	SE
+Nybyggesjön	s	58.2394	12.0933	Hjärtum, Lilla Edets kommun	SE
+Nybyggesjön	s	62.6905	15.9333	Borgsjö, Ånge kommun	SE
+Nybyggestjärnen	s	66.3925	20.7675	Jokkmokk, Jokkmokks kommun	SE
+Nybyggetjärnen	s	62.7186	17.6229	Stigsjö, Härnösands kommun	SE
+Nybyggsgölen	s	57.8372	15.4947	Norra Vi, Ydre kommun	SE
+Nybys-Pojmis	s	66.3778	23.0079	Överkalix kommun	SE
+Nybysjön	s	59.0949	18.4474	Ornö, Haninge kommun	SE
+Nybysmyrbäcken	a	63.9984	19.4051	Bjurholm, Bjurholms kommun	SE
+Nybystjärnen	s	64.3322	18.4628	Lycksele kommun	SE
+Nybytjärnen	s	63.6362	15.7887	Hammerdal, Strömsunds kommun	SE
+Nybyån	a	59.4235	16.4605	Torshälla, Eskilstuna kommun	SE
+Nybäcken	a	61.2665	14.0387	Älvdalen, Älvdalens kommun	SE
+Nybäcken	a	63.0102	16.5509	Fors, Ragunda kommun	SE
+Nybäcken	a	63.1423	16.8646	Helgum, Sollefteå kommun	SE
+Nybäcken	a	63.2380	16.9940	Långsele, Sollefteå kommun	SE
+Nybäcken	a	63.3003	15.0223	Lit, Östersunds kommun	SE
+Nybäcken	a	63.3376	15.7814	Borgvattnet, Ragunda kommun	SE
+Nybäcken	a	64.1171	19.1680	Bjurholm, Bjurholms kommun	SE
+Nybäcken	a	64.8706	19.2544	Norsjö kommun	SE
+Nybäcken	a	66.2720	21.7208	Råneå, Bodens kommun	SE
+Nybäcksbäcken	a	61.4822	16.0787	Alfta, Ovanåkers kommun	SE
+Nybäckstjärnen	s	63.5539	17.7264	Anundsjö, Örnsköldsviks kommun	SE
+Nybäcksviken	s	64.2525	16.1229	Tåsjö, Strömsunds kommun	SE
+Nyböles-Abborrtjärnen	s	63.0295	17.8922	Bjärtrå, Kramfors kommun	SE
+Nybölesbäcken	a	63.0222	17.8383	Bjärtrå, Kramfors kommun	SE

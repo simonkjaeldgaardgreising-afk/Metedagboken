@@ -1,0 +1,764 @@
+Lycksele	T	64.5836	18.6809	Lycksele kommun	SE	8545
+Lychen	T	53.2109	13.3156	Brandenburg	DE	3917
+Lychyny	T	51.4511	24.7835	Volyn oblast	UA	681
+Lychkove	T	49.0916	35.2054	Dnipropetrovsk	UA
+Lyckbäck	a	61.6210	16.9851	Njutånger, Hudiksvalls kommun	SE
+Lyckebyån	a	56.2390	15.6932	Augerum, Karlskrona kommun	SE
+Lyckebyån	a	56.3692	15.6794	Rödeby, Karlskrona kommun	SE
+Lyckebyån	a	56.4393	15.6769	Rödeby, Torsås kommun	SE
+Lyckebyån	a	56.6158	15.5579	Vissefjärda, Emmaboda kommun	SE
+Lyckebyån	a	56.7156	15.5213	Algutsboda, Emmaboda kommun	SE
+Lyckebyån	a	56.8049	15.4259	Ekeberga, Lessebo kommun	SE
+Lyckebyån	s	56.4979	15.5848	Vissefjärda, Emmaboda kommun	SE
+Lyckebäcken	a	56.2298	14.9609	Hällaryd, Karlshamns kommun	SE
+Lyckebäcken	a	56.9952	13.3608	Långaryd, Hylte kommun	SE
+Lyckebäcken	a	59.0593	15.1322	Hallsberg, Hallsbergs kommun	SE
+Lyckebäcken	a	59.6458	12.6446	Arvika kommun	SE
+Lyckebäcken	a	63.7126	13.8760	Offerdal, Krokoms kommun	SE
+Lyckefjärd	s	57.0393	16.5063	Mönsterås kommun	SE
+Lyckegölen	s	57.5653	15.7319	Lönneberga, Hultsfreds kommun	SE
+Lyckekärr	s	57.2714	12.6541	Karl Gustav, Varbergs kommun	SE
+Lyckeln	s	61.8728	14.3937	Lillhärdal, Härjedalens kommun	SE
+Lyckelstjärnen	s	61.8816	14.4029	Lillhärdal, Härjedalens kommun	SE
+Lyckelsån	a	61.8808	14.4166	Lillhärdal, Härjedalens kommun	SE
+Lyckerydssjö	s	57.6231	12.6334	Hyssna, Marks kommun	SE
+Lyckesjö	s	57.1824	12.7712	Fagered, Falkenbergs kommun	SE
+Lyckesjön	s	57.1795	12.8460	Gunnarp, Falkenbergs kommun	SE
+Lyckesjön	s	58.8383	14.4222	Finnerödja, Laxå kommun	SE
+Lycketärnen	s	58.8849	14.7607	Askersund, Askersunds kommun	SE
+Lyckoforsen	a	65.4864	20.6637	Piteå kommun	SE
+Lyckoidan	s	65.4787	20.6360	Piteå kommun	SE
+Lyckotjärnen	s	65.4859	20.6409	Piteå kommun	SE
+Lyckoträsket	s	65.5011	20.5975	Piteå kommun	SE
+Lyckoträsket	s	65.5092	20.5711	Piteå kommun	SE
+Lycksabäcken	a	64.8652	18.2338	Lycksele kommun	SE
+Lycksabäcken	a	65.0242	17.9733	Lycksele kommun	SE
+Lycksabäcken	a	65.0584	17.9071	Stensele, Storumans kommun	SE
+Lycksabäcken	s	64.7511	18.5260	Lycksele kommun	SE
+Lycksabäcken	s	64.7935	18.3180	Lycksele kommun	SE
+Lycksabäcken	s	64.9467	18.1011	Lycksele kommun	SE
+Lycksamyrselet	a	64.7570	18.5102	Lycksele kommun	SE
+Lycksbäcken	a	64.7667	18.4333	Västerbotten	SE
+Lycksjön	s	59.1834	18.2110	Österhaninge, Haninge kommun	SE
+Lycksjön	s	62.4946	16.6349	Stöde, Sundsvalls kommun	SE
+Lycksjöån	a	62.4870	16.6634	Stöde, Sundsvalls kommun	SE
+Lyckstjärnen	s	64.6386	18.6695	Lycksele kommun	SE
+Lycksträsk	s	64.6667	18.6333	Västerbotten	SE
+Lycksträsket	s	64.6310	18.6681	Lycksele kommun	SE
+Lycksträsket	s	64.6663	18.6440	Lycksele kommun	SE
+Lycktfallsbäcken	a	59.7577	14.2293	Färnebo, Filipstads kommun	SE
+Lycktjärnen	s	65.3691	16.5941	Stensele, Storumans kommun	SE
+Lycktorpbäcken	a	63.4381	15.5923	Hammerdal, Strömsunds kommun	SE
+Lychensee	s	54.4333	12.6333	Mecklenburg-Vorpommern	DE
+Lycklamavaart	a	52.9814	6.3996	Friesland	NL
+Lycklamavaart	a	53.0397	6.0460	Friesland	NL
+Lilla Lyckan	o	58.0753	14.3704	Visingsö, Jönköpings kommun	SE
+Lilla Lycke	o	58.3552	13.6249	Norra Lundby, Skara kommun	SE
+Lilla Lycktorp	o	58.0493	16.3373	Ukna, Västerviks kommun	SE
+Lilla Lyckås	o	57.8731	14.3490	Skärstad, Jönköpings kommun	SE
+Lycka	o	60.2210	16.3051	Folkärna, Avesta kommun	SE
+Lycka	o	60.7353	15.0279	Leksands kommun	SE
+Lycka	o	61.8397	15.8533	Färila, Ljusdals kommun	SE
+Lyckan	o	55.7994	13.0241	Västra Karaby, Kävlinge kommun	SE
+Lyckan	o	56.4675	13.4276	Hishult, Laholms kommun	SE
+Lyckan	o	56.4938	15.8108	Gullabo, Torsås kommun	SE
+Lyckan	o	56.6071	15.9475	Mortorp, Kalmar kommun	SE
+Lyckan	o	56.7432	14.5637	Skatelöv, Alvesta kommun	SE
+Lyckan	o	56.7477	12.6454	Harplinge, Halmstads kommun	SE
+Lyckan	o	56.7678	14.7939	Tävelsås, Växjö kommun	SE
+Lyckan	o	56.8001	12.7459	Rävinge, Halmstads kommun	SE
+Lyckan	o	56.8049	13.1194	Enslöv, Halmstads kommun	SE
+Lyckan	o	56.8202	14.9058	Tegnaby, Växjö kommun	SE
+Lyckan	o	56.8751	12.5400	Skrea, Falkenbergs kommun	SE
+Lyckan	o	56.8768	13.9919	Berga, Ljungby kommun	SE
+Lyckan	o	56.9709	12.4481	Morup, Falkenbergs kommun	SE
+Lyckan	o	57.0615	14.7259	Berg, Växjö kommun	SE
+Lyckan	o	57.1619	16.4636	Döderhult, Oskarshamns kommun	SE
+Lyckan	o	57.1950	15.8099	Fågelfors, Högsby kommun	SE
+Lyckan	o	57.2177	12.4360	Stamnared, Varbergs kommun	SE
+Lyckan	o	57.2197	15.9227	Högsby kommun	SE
+Lyckan	o	57.2553	14.0439	Värnamo kommun	SE
+Lyckan	o	57.2750	14.6836	Hultsjö, Sävsjö kommun	SE
+Lyckan	o	57.3107	14.5381	Hjälmseryd, Sävsjö kommun	SE
+Lyckan	o	57.3668	12.4090	Horred, Marks kommun	SE
+Lyckan	o	57.3726	12.6284	Torestorp, Marks kommun	SE
+Lyckan	o	57.4418	12.3653	Förlanda, Kungsbacka kommun	SE
+Lyckan	o	57.4578	12.5770	Berghem, Marks kommun	SE
+Lyckan	o	57.4622	12.3767	Tostared, Marks kommun	SE
+Lyckan	o	57.4831	12.7252	Örby, Marks kommun	SE
+Lyckan	o	57.4956	12.8047	Örby, Marks kommun	SE
+Lyckan	o	57.5134	13.1039	Ullasjö, Svenljunga kommun	SE
+Lyckan	o	57.5284	11.9660	Släp, Kungsbacka kommun	SE
+Lyckan	o	57.5442	14.2974	Svenarum, Vaggeryds kommun	SE
+Lyckan	o	57.5551	12.0868	Lindome, Mölndals kommun	SE
+Lyckan	o	57.5638	15.2255	Edshult, Eksjö kommun	SE
+Lyckan	o	57.5897	14.5518	Malmbäck, Nässjö kommun	SE
+Lyckan	o	57.6107	12.1481	Lindome, Mölndals kommun	SE
+Lyckan	o	57.6257	12.3238	Landvetter, Härryda kommun	SE
+Lyckan	o	57.6575	12.9823	Kinnarumma, Borås kommun	SE
+Lyckan	o	57.6907	12.0319	Göteborg, Göteborgs kommun	SE
+Lyckan	o	57.7769	13.8228	Bottnaryd, Jönköpings kommun	SE
+Lyckan	o	57.7793	11.9305	Tuve, Göteborgs kommun	SE
+Lyckan	o	57.8210	13.5696	Hössna, Ulricehamns kommun	SE
+Lyckan	o	57.8908	14.4477	Skärstad, Jönköpings kommun	SE
+Lyckan	o	57.9014	12.7409	Skogsbygden, Vårgårda kommun	SE
+Lyckan	o	57.9368	13.3180	Murum, Ulricehamns kommun	SE
+Lyckan	o	57.9446	11.9622	Solberga, Kungälvs kommun	SE
+Lyckan	o	57.9455	12.0052	Romelanda, Kungälvs kommun	SE
+Lyckan	o	58.0167	11.6801	Stenkyrka, Tjörns kommun	SE
+Lyckan	o	58.0261	11.9061	Spekeröd, Stenungsunds kommun	SE
+Lyckan	o	58.0820	11.8889	Ödsmål, Stenungsunds kommun	SE
+Lyckan	o	58.1171	11.6616	Stala, Orust kommun	SE
+Lyckan	o	58.1497	14.6014	Ödeshög, Ödeshögs kommun	SE
+Lyckan	o	58.1540	14.1688	Södra Fågelås, Hjo kommun	SE
+Lyckan	o	58.1694	11.8787	Ljung, Uddevalla kommun	SE
+Lyckan	o	58.1704	11.6940	Stala, Orust kommun	SE
+Lyckan	o	58.1730	14.7243	Stora Åby, Ödeshögs kommun	SE
+Lyckan	o	58.1837	14.1914	Södra Fågelås, Hjo kommun	SE
+Lyckan	o	58.2338	13.5998	Gudhem, Falköpings kommun	SE
+Lyckan	o	58.2347	11.5166	Morlanda, Orust kommun	SE
+Lyckan	o	58.2414	14.6673	Ödeshög, Ödeshögs kommun	SE
+Lyckan	o	58.2437	11.4576	Skaftö, Lysekils kommun	SE
+Lyckan	o	58.2725	11.8856	Forshälla, Uddevalla kommun	SE
+Lyckan	o	58.2906	14.1950	Hjo kommun	SE
+Lyckan	o	58.3095	11.8915	Forshälla, Uddevalla kommun	SE
+Lyckan	o	58.3388	14.0952	Korsberga, Hjo kommun	SE
+Lyckan	o	58.3389	11.7442	Herrestad, Uddevalla kommun	SE
+Lyckan	o	58.3402	12.2974	Trollhättan kommun	SE
+Lyckan	o	58.3562	15.0740	Högby, Mjölby kommun	SE
+Lyckan	o	58.3981	15.4239	Rappestad, Linköpings kommun	SE
+Lyckan	o	58.4000	12.1995	Frändefors, Vänersborgs kommun	SE
+Lyckan	o	58.4003	15.7435	Vårdsberg, Linköpings kommun	SE
+Lyckan	o	58.4052	11.3539	Askum, Sotenäs kommun	SE
+Lyckan	o	58.4173	13.1268	Norra Härene, Lidköpings kommun	SE
+Lyckan	o	58.4178	11.3813	Tossene, Sotenäs kommun	SE
+Lyckan	o	58.4390	15.8952	Örtomta, Linköpings kommun	SE
+Lyckan	o	58.4804	13.4637	Ledsjö, Götene kommun	SE
+Lyckan	o	58.4809	15.1422	Varv, Motala kommun	SE
+Lyckan	o	58.4813	15.5365	Vreta kloster, Linköpings kommun	SE
+Lyckan	o	58.5463	15.6209	Stjärnorp, Linköpings kommun	SE
+Lyckan	o	58.5507	14.3316	Ransberg, Tibro kommun	SE
+Lyckan	o	58.5843	13.4788	Fullösa, Götene kommun	SE
+Lyckan	o	58.6138	13.7692	Ek, Mariestads kommun	SE
+Lyckan	o	58.7160	13.8737	Berga, Mariestads kommun	SE
+Lyckan	o	58.7185	11.7864	Krokstad, Munkedals kommun	SE
+Lyckan	o	58.7215	11.2177	Tanum, Tanums kommun	SE
+Lyckan	o	58.7441	11.8963	Lerdal, Färgelanda kommun	SE
+Lyckan	o	58.7529	12.4830	Holm, Melleruds kommun	SE
+Lyckan	o	58.8325	17.5082	Västerljung, Trosa kommun	SE
+Lyckan	o	58.8602	11.2529	Skee, Strömstads kommun	SE
+Lyckan	o	58.9520	12.5184	Fröskog, Åmåls kommun	SE
+Lyckan	o	58.9640	14.5330	Finnerödja, Laxå kommun	SE
+Lyckan	o	59.0188	11.3294	Näsinge, Strömstads kommun	SE
+Lyckan	o	59.0363	12.3047	Laxarby, Bengtsfors kommun	SE
+Lyckan	o	59.0581	15.1303	Hallsberg, Hallsbergs kommun	SE
+Lyckan	o	59.0612	12.6658	Åmål, Åmåls kommun	SE
+Lyckan	o	59.0660	14.8904	Viby, Hallsbergs kommun	SE
+Lyckan	o	59.0827	15.0955	Hallsberg, Hallsbergs kommun	SE
+Lyckan	o	59.1032	12.0252	Torrskog, Bengtsfors kommun	SE
+Lyckan	o	59.1239	11.7719	Nössemark, Dals-Ed kommun	SE
+Lyckan	o	59.1524	12.6009	Svanskog, Säffle kommun	SE
+Lyckan	o	59.1884	12.3585	Sillerud, Årjängs kommun	SE
+Lyckan	o	59.1959	12.7696	Kila, Säffle kommun	SE
+Lyckan	o	59.2010	12.5090	Svanskog, Säffle kommun	SE
+Lyckan	o	59.2214	12.5358	Svanskog, Säffle kommun	SE
+Lyckan	o	59.2424	12.3196	Sillerud, Årjängs kommun	SE
+Lyckan	o	59.2469	12.7104	Kila, Säffle kommun	SE
+Lyckan	o	59.2486	14.7733	Knista, Lekebergs kommun	SE
+Lyckan	o	59.2683	13.1055	Ed, Grums kommun	SE
+Lyckan	o	59.2686	12.3044	Sillerud, Årjängs kommun	SE
+Lyckan	o	59.3060	13.0435	Ed, Grums kommun	SE
+Lyckan	o	59.3066	13.1234	Ed, Grums kommun	SE
+Lyckan	o	59.3492	13.7861	Väse, Karlstads kommun	SE
+Lyckan	o	59.3950	14.3385	Bjurtjärn, Storfors kommun	SE
+Lyckan	o	59.3978	12.4992	Långserud, Säffle kommun	SE
+Lyckan	o	59.4123	14.5640	Karlskoga kommun	SE
+Lyckan	o	59.4214	13.0578	Grums kommun	SE
+Lyckan	o	59.4447	15.5551	Fellingsbro, Lindesbergs kommun	SE
+Lyckan	o	59.4505	13.3739	Grava, Karlstads kommun	SE
+Lyckan	o	59.4766	14.4787	Karlskoga kommun	SE
+Lyckan	o	59.4769	13.3048	Grava, Karlstads kommun	SE
+Lyckan	o	59.4807	13.6914	Alster, Karlstads kommun	SE
+Lyckan	o	59.4821	13.5997	Alster, Karlstads kommun	SE
+Lyckan	o	59.4836	13.4711	Grava, Karlstads kommun	SE
+Lyckan	o	59.4929	13.4190	Forshaga kommun	SE
+Lyckan	o	59.5332	14.3349	Storfors kommun	SE
+Lyckan	o	59.5464	12.5789	Glava, Arvika kommun	SE
+Lyckan	o	59.5533	12.5321	Glava, Arvika kommun	SE
+Lyckan	o	59.5625	13.2883	Stora Kil, Kils kommun	SE
+Lyckan	o	59.5799	13.2771	Stora Kil, Kils kommun	SE
+Lyckan	o	59.5896	12.7295	Högerud, Arvika kommun	SE
+Lyckan	o	59.6051	12.7421	Högerud, Arvika kommun	SE
+Lyckan	o	59.6108	12.9932	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6184	13.1969	Frykerud, Kils kommun	SE
+Lyckan	o	59.6238	16.8479	Björksta, Västerås kommun	SE
+Lyckan	o	59.6367	13.7218	Nyed, Karlstads kommun	SE
+Lyckan	o	59.6434	12.7729	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6524	12.8556	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6617	12.9991	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6635	12.7038	Arvika kommun	SE
+Lyckan	o	59.6671	12.7595	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6705	13.2954	Östra Ämtervik, Sunne kommun	SE
+Lyckan	o	59.6758	13.5655	Övre Ullerud, Forshaga kommun	SE
+Lyckan	o	59.6803	12.9748	Brunskog, Arvika kommun	SE
+Lyckan	o	59.6840	13.6870	Älvsbacka, Karlstads kommun	SE
+Lyckan	o	59.6997	13.8778	Brattfors, Filipstads kommun	SE
+Lyckan	o	59.7043	12.5431	Arvika kommun	SE
+Lyckan	o	59.7293	12.4838	Ny, Arvika kommun	SE
+Lyckan	o	59.7295	13.0627	Västra Ämtervik, Sunne kommun	SE
+Lyckan	o	59.7409	13.1937	Östra Ämtervik, Sunne kommun	SE
+Lyckan	o	59.7527	13.3802	Östra Ämtervik, Sunne kommun	SE
+Lyckan	o	59.7678	12.5771	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.7719	13.1986	Östra Ämtervik, Sunne kommun	SE
+Lyckan	o	59.7745	12.8284	Mangskog, Arvika kommun	SE
+Lyckan	o	59.7805	13.5055	Ransäter, Munkfors kommun	SE
+Lyckan	o	59.7844	12.6233	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.8125	12.3668	Eda kommun	SE
+Lyckan	o	59.8247	14.2520	Färnebo, Filipstads kommun	SE
+Lyckan	o	59.8721	12.5042	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.8872	12.6435	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.8901	12.5168	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.9516	12.5261	Gunnarskog, Arvika kommun	SE
+Lyckan	o	59.9695	13.5367	Norra Råda, Hagfors kommun	SE
+Lyckan	o	59.9870	13.2040	Lysvik, Sunne kommun	SE
+Lyckan	o	59.9950	14.8745	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lyckan	o	60.0003	12.3873	Eda kommun	SE
+Lyckan	o	60.0118	17.5174	Skuttunge, Uppsala kommun	SE
+Lyckan	o	60.0416	14.7070	Grangärde, Ludvika kommun	SE
+Lyckan	o	60.0714	13.7247	Gustav Adolf, Hagfors kommun	SE
+Lyckan	o	60.6611	16.6106	Ovansjö, Sandvikens kommun	SE
+Lyckan	o	60.7029	17.2352	Gävle kommun	SE
+Lyckan	o	60.7407	15.0321	Leksand, Leksands kommun	SE
+Lyckan	o	61.2855	16.9868	Söderala, Söderhamns kommun	SE
+Lyckan	o	61.7428	17.2818	Rogsta, Hudiksvalls kommun	SE
+Lyckan	o	61.8245	15.7067	Färila, Ljusdals kommun	SE
+Lyckan	o	61.8822	16.2761	Ljusdal, Ljusdals kommun	SE
+Lyckan	o	62.0696	15.7780	Ramsjö, Ljusdals kommun	SE
+Lyckan	o	64.5979	20.4605	Burträsk, Skellefteå kommun	SE
+Lyckan	o	64.6356	18.6805	Lycksele kommun	SE
+Lyckan	o	65.8453	22.6854	Töre, Kalix kommun	SE
+Lyckan	o	66.6244	19.8066	Jokkmokk, Jokkmokks kommun	SE
+Lyckane	o	59.1535	12.0828	Torrskog, Bengtsfors kommun	SE
+Lyckans höjd	o	56.8099	15.3198	Ekeberga, Lessebo kommun	SE
+Lyckansdal	o	56.6275	15.1329	Linneryd, Tingsryds kommun	SE
+Lyckanshöjd	o	56.6527	14.8689	Väckelsång, Tingsryds kommun	SE
+Lyckanshöjd	o	56.6635	15.4517	Algutsboda, Emmaboda kommun	SE
+Lyckanshöjd	o	56.6981	15.0461	Nöbbele, Växjö kommun	SE
+Lyckanshöjd	o	56.9009	15.0896	Furuby, Växjö kommun	SE
+Lyckanshöjd	o	56.9876	15.6987	Älghult, Uppvidinge kommun	SE
+Lyckanshöjd	o	57.0133	14.9251	Söraby, Växjö kommun	SE
+Lyckanshöjd	o	57.0831	15.6021	Älghult, Uppvidinge kommun	SE
+Lyckanshöjd	o	57.0932	14.7908	Tolg, Växjö kommun	SE
+Lyckanshöjd	o	57.0958	13.9508	Hånger, Värnamo kommun	SE
+Lyckanshöjd	o	57.1290	15.1967	Nottebäck, Uppvidinge kommun	SE
+Lyckanshöjd	o	57.1553	15.3153	Åseda, Uppvidinge kommun	SE
+Lyckanshöjd	o	58.4167	11.3825	Tossene, Sotenäs kommun	SE
+Lyckanäs	o	57.4787	14.2797	Svenarum, Vaggeryds kommun	SE
+Lyckarp	o	57.5019	15.1988	Skede, Vetlanda kommun	SE
+Lyckarp	o	57.5266	15.1421	Mellby, Eksjö kommun	SE
+Lyckarp	o	57.5902	15.0537	Höreda, Eksjö kommun	SE
+Lyckarp	o	57.6364	15.1003	Hult, Eksjö kommun	SE
+Lyckbacken	o	59.8446	13.7564	Sunnemo, Hagfors kommun	SE
+Lycke	o	55.4587	14.0889	Hörup, Ystads kommun	SE
+Lycke	o	56.1513	13.2928	Vedby, Klippans kommun	SE
+Lycke	o	56.2111	15.7859	Ramdala, Karlskrona kommun	SE
+Lycke	o	56.2241	14.9499	Hällaryd, Karlshamns kommun	SE
+Lycke	o	56.6522	14.3652	Virestad, Älmhults kommun	SE
+Lycke	o	57.0377	14.5622	Moheda, Alvesta kommun	SE
+Lycke	o	57.5069	14.9206	Björkö, Vetlanda kommun	SE
+Lycke	o	57.7051	13.3033	Tvärred, Ulricehamns kommun	SE
+Lycke	o	57.7489	14.9646	Eksjö kommun	SE
+Lycke	o	57.8605	12.4823	Hemsjö, Alingsås kommun	SE
+Lycke	o	57.8751	11.7297	Lycke, Kungälvs kommun	SE
+Lycke	o	57.8900	12.9847	Borgstena, Borås kommun	SE
+Lycke	o	57.8974	15.2784	Asby, Ydre kommun	SE
+Lycke	o	57.9233	15.2768	Asby, Ydre kommun	SE
+Lycke	o	58.1646	11.6217	Tegneby, Orust kommun	SE
+Lycke	o	58.2263	12.6277	Främmestad, Essunga kommun	SE
+Lycke	o	58.2801	11.5872	Bokenäs, Uddevalla kommun	SE
+Lycke	o	58.3390	11.5124	Lyse, Lysekils kommun	SE
+Lycke	o	58.3537	13.6371	Norra Lundby, Skara kommun	SE
+Lycke	o	58.3766	11.4727	Brastad, Lysekils kommun	SE
+Lycke	o	58.4136	11.3437	Askum, Sotenäs kommun	SE
+Lycke	o	58.4196	15.3231	Västerlösa, Linköpings kommun	SE
+Lycke	o	58.4403	11.5440	Bro, Lysekils kommun	SE
+Lycke	o	58.4762	13.7428	Lerdala, Skövde kommun	SE
+Lycke	o	58.4872	11.6214	Håby, Munkedals kommun	SE
+Lycke	o	58.5460	15.9498	Kimstad, Norrköpings kommun	SE
+Lycke	o	58.5924	13.1508	Sunnersberg, Lidköpings kommun	SE
+Lycke	o	58.6158	11.3682	Kville, Tanums kommun	SE
+Lycke	o	58.6485	12.4342	Järn, Melleruds kommun	SE
+Lycke	o	58.6849	11.9701	Rännelanda, Färgelanda kommun	SE
+Lycke	o	58.7171	11.3884	Tanum, Tanums kommun	SE
+Lycke	o	58.9827	14.8740	Snavlunda, Askersunds kommun	SE
+Lycke	o	59.0705	11.3177	Lommeland, Strömstads kommun	SE
+Lycke	o	59.3293	12.0035	Blomskog, Årjängs kommun	SE
+Lycke	o	59.5535	12.8580	Stavnäs, Arvika kommun	SE
+Lycke	o	59.6445	12.6429	Arvika kommun	SE
+Lycke	o	62.7029	17.1039	Ljustorp, Timrå kommun	SE
+Lycke Vremsgård	o	58.5291	11.3664	Kville, Tanums kommun	SE
+Lycke-Lastan	o	56.2300	14.9659	Hällaryd, Karlshamns kommun	SE
+Lyckebacke	o	57.9379	12.6883	Hol, Vårgårda kommun	SE
+Lyckebacken	o	57.5878	13.8666	Bondstorp, Vaggeryds kommun	SE
+Lyckebacken	o	58.1488	13.0690	Österbitterna, Vara kommun	SE
+Lyckebacken	o	58.1728	14.0796	Daretorp, Tidaholms kommun	SE
+Lyckebacken	o	58.3748	13.4433	Skara kommun	SE
+Lyckebacken	o	58.4392	15.0945	Styra, Motala kommun	SE
+Lyckebacken	o	58.4649	14.8254	Nässja, Vadstena kommun	SE
+Lyckebacken	o	58.5475	15.1068	Motala kommun	SE
+Lyckeberg	o	56.7213	12.7915	Vapnö, Halmstads kommun	SE
+Lyckeberg	o	56.7775	15.2506	Lessebo kommun	SE
+Lyckeberg	o	56.7952	14.9770	Tegnaby, Växjö kommun	SE
+Lyckeberg	o	57.4242	12.9435	Holsljunga, Svenljunga kommun	SE
+Lyckeberg	o	57.6516	14.9408	Eksjö kommun	SE
+Lyckeberg	o	57.8094	14.7381	Bälaryd, Aneby kommun	SE
+Lyckeberg	o	58.2251	12.1809	Fors, Trollhättan kommun	SE
+Lyckeberg	o	58.3333	13.3184	Vinköl, Skara kommun	SE
+Lyckeberg	o	58.3506	13.2609	Västra Gerum, Skara kommun	SE
+Lyckeberg	o	58.8204	14.9714	Hammar, Askersunds kommun	SE
+Lyckebo	o	55.3953	13.0312	Maglarp, Trelleborgs kommun	SE
+Lyckebo	o	55.5117	14.1700	Östra Herrestad, Simrishamns kommun	SE
+Lyckebo	o	55.6601	13.8894	Lövestad, Sjöbo kommun	SE
+Lyckebo	o	56.3835	13.6186	Vittsjö, Hässleholms kommun	SE
+Lyckebo	o	56.4242	14.6694	Almundsryd, Tingsryds kommun	SE
+Lyckebo	o	56.6312	15.2376	Linneryd, Tingsryds kommun	SE
+Lyckebo	o	56.6692	15.0006	Nöbbele, Växjö kommun	SE
+Lyckebo	o	56.8913	13.7960	Angelstad, Ljungby kommun	SE
+Lyckebo	o	56.9226	14.7969	Växjö kommun	SE
+Lyckebo	o	56.9965	15.2701	Lenhovda, Uppvidinge kommun	SE
+Lyckebo	o	57.0680	14.6197	Moheda, Alvesta kommun	SE
+Lyckebo	o	57.2434	16.4464	Oskarshamn, Oskarshamns kommun	SE
+Lyckebo	o	57.2542	16.4646	Oskarshamn, Oskarshamns kommun	SE
+Lyckebo	o	57.2706	13.1932	Håcksvik, Svenljunga kommun	SE
+Lyckebo	o	57.3175	12.6845	Gunnarsjö, Varbergs kommun	SE
+Lyckebo	o	57.3366	12.4126	Horred, Marks kommun	SE
+Lyckebo	o	57.3903	13.5181	Båraryd, Gislaveds kommun	SE
+Lyckebo	o	57.4149	13.3227	Ambjörnarp, Tranemo kommun	SE
+Lyckebo	o	57.4325	12.5171	Surteby-Kattunga, Marks kommun	SE
+Lyckebo	o	57.4362	15.4250	Ökna, Vetlanda kommun	SE
+Lyckebo	o	57.4521	12.4445	Fotskäl, Marks kommun	SE
+Lyckebo	o	57.5024	14.8041	Norra Sandsjö, Nässjö kommun	SE
+Lyckebo	o	57.5188	12.3513	Sätila, Marks kommun	SE
+Lyckebo	o	57.5315	12.1587	Älvsåker, Kungsbacka kommun	SE
+Lyckebo	o	57.5372	12.5272	Hyssna, Marks kommun	SE
+Lyckebo	o	57.5412	12.6802	Kinna, Marks kommun	SE
+Lyckebo	o	57.7625	12.7842	Sandhult, Borås kommun	SE
+Lyckebo	o	57.7899	16.4117	Törnsfall, Västerviks kommun	SE
+Lyckebo	o	57.8104	12.8298	Bredared, Borås kommun	SE
+Lyckebo	o	57.8424	13.1248	Varnum, Ulricehamns kommun	SE
+Lyckebo	o	57.8572	13.2396	Härna, Ulricehamns kommun	SE
+Lyckebo	o	57.8856	13.5679	Knätte, Ulricehamns kommun	SE
+Lyckebo	o	57.9766	16.7751	Loftahammar, Västerviks kommun	SE
+Lyckebo	o	58.1044	16.7460	Tryserum, Valdemarsviks kommun	SE
+Lyckebo	o	58.1892	16.8387	Gryt, Valdemarsviks kommun	SE
+Lyckebo	o	58.2426	14.6167	Ödeshög, Ödeshögs kommun	SE
+Lyckebo	o	58.2463	12.2612	Gärdhem, Trollhättan kommun	SE
+Lyckebo	o	58.3018	12.0675	Forshälla, Uddevalla kommun	SE
+Lyckebo	o	58.3564	16.2097	Östra Ryd, Söderköpings kommun	SE
+Lyckebo	o	58.4088	15.8188	Bankekind, Linköpings kommun	SE
+Lyckebo	o	58.4682	12.3325	Frändefors, Vänersborgs kommun	SE
+Lyckebo	o	58.5059	11.4570	Bärfendal, Munkedals kommun	SE
+Lyckebo	o	58.5276	12.0883	Ödeborg, Färgelanda kommun	SE
+Lyckebo	o	58.6614	14.2095	Halna, Töreboda kommun	SE
+Lyckebo	o	58.8141	16.4658	Björkvik, Katrineholms kommun	SE
+Lyckebo	o	58.8148	12.5112	Skållerud, Melleruds kommun	SE
+Lyckebo	o	58.9200	17.0968	Ludgo, Nyköpings kommun	SE
+Lyckebo	o	59.0250	16.0361	Västra Vingåker, Vingåkers kommun	SE
+Lyckebo	o	59.1993	12.8009	Kila, Säffle kommun	SE
+Lyckebo	o	59.2800	16.1219	Öja, Eskilstuna kommun	SE
+Lyckebo	o	59.2811	17.2001	Mariefred, Strängnäs kommun	SE
+Lyckebo	o	59.3708	16.2875	Råby-Rekarne, Eskilstuna kommun	SE
+Lyckebo	o	59.3985	16.4340	Torshälla, Eskilstuna kommun	SE
+Lyckebo	o	59.5438	18.2726	Össeby-Garn, Vallentuna kommun	SE
+Lyckebo	o	59.5569	15.5887	Fellingsbro, Lindesbergs kommun	SE
+Lyckebo	o	59.6238	18.6190	Länna, Norrtälje kommun	SE
+Lyckebo	o	59.6851	15.1698	Linde, Lindesbergs kommun	SE
+Lyckebo	o	59.9217	17.8569	Rasbo, Uppsala kommun	SE
+Lyckebo	o	59.9568	17.6858	Uppsala kommun	SE
+Lyckebo	o	60.3314	18.2677	Börstil, Östhammars kommun	SE
+Lyckebo	o	63.2987	14.1684	Alsen, Krokoms kommun	SE
+Lyckebo	o	63.7252	19.3346	Nordmaling, Nordmalings kommun	SE
+Lyckebo	o	63.9876	20.0902	Umeå kommun	SE
+Lyckebo	o	65.2061	16.1841	Vilhelmina kommun	SE
+Lyckebo	o	65.8122	17.5871	Arjeplog, Arjeplogs kommun	SE
+Lyckebo	o	66.1023	21.9832	Råneå, Bodens kommun	SE
+Lyckebo	o	66.3002	20.8109	Edefors, Bodens kommun	SE
+Lyckeboda	o	55.9994	14.4227	Trolle-Ljungby, Kristianstads kommun	SE
+Lyckeboda	o	56.7029	15.1861	Hovmantorp, Lessebo kommun	SE
+Lyckeborg	o	56.7025	15.2945	Ljuder, Lessebo kommun	SE
+Lyckeborg	o	57.6505	16.1857	Hjorted, Västerviks kommun	SE
+Lyckebotten	o	58.4353	12.0203	Lane-Ryr, Uddevalla kommun	SE
+Lyckeby	o	56.2014	15.6498	Augerum, Karlskrona kommun	SE
+Lyckeby	o	56.4417	14.0262	Osby kommun	SE
+Lyckeby	o	56.8562	15.7504	Hälleberga, Nybro kommun	SE
+Lyckeby	o	57.0524	15.4801	Älghult, Uppvidinge kommun	SE
+Lyckeby	o	57.0704	15.1501	Nottebäck, Uppvidinge kommun	SE
+Lyckeby	o	57.1209	15.4724	Åseda, Uppvidinge kommun	SE
+Lyckeby	o	57.1751	15.3072	Åseda, Uppvidinge kommun	SE
+Lyckeby	o	57.3254	16.4720	Döderhult, Oskarshamns kommun	SE
+Lyckeby	o	57.3285	15.5453	Virserum, Hultsfreds kommun	SE
+Lyckeby	o	57.3910	16.0600	Kristdala, Oskarshamns kommun	SE
+Lyckeby	o	57.7379	16.1734	Blackstad, Västerviks kommun	SE
+Lyckebygget	o	56.2043	13.4970	Röke, Hässleholms kommun	SE
+Lyckebygget	o	56.4052	13.5719	Skånes-Fagerhult, Örkelljunga kommun	SE
+Lyckebyn	o	59.1885	18.2137	Österhaninge, Haninge kommun	SE
+Lyckebäck	o	57.2954	17.0220	Böda, Borgholms kommun	SE
+Lyckebäckarna	o	56.1612	15.8383	Jämjö, Karlskrona kommun	SE
+Lyckedal	o	56.0047	14.0428	Vä, Kristianstads kommun	SE
+Lyckedal	o	56.0571	14.3063	Kiaby, Kristianstads kommun	SE
+Lyckedal	o	56.1241	14.2660	Österslöv, Kristianstads kommun	SE
+Lyckedal	o	56.2936	15.9914	Kristianopel, Karlskrona kommun	SE
+Lyckedal	o	56.3520	16.0507	Söderåkra, Torsås kommun	SE
+Lyckedal	o	56.4838	14.9394	Tingsås, Tingsryds kommun	SE
+Lyckedal	o	56.6049	14.9958	Väckelsång, Tingsryds kommun	SE
+Lyckedal	o	56.6664	12.9150	Snöstorp, Halmstads kommun	SE
+Lyckedal	o	56.7095	14.8708	Uråsa, Växjö kommun	SE
+Lyckedal	o	56.7192	12.7918	Vapnö, Halmstads kommun	SE
+Lyckedal	o	56.7592	12.7019	Harplinge, Halmstads kommun	SE
+Lyckedal	o	56.7761	14.9570	Östra Torsås, Växjö kommun	SE
+Lyckedal	o	56.8297	14.6392	Öja, Växjö kommun	SE
+Lyckedal	o	57.0265	15.0302	Dädesjö, Växjö kommun	SE
+Lyckedal	o	57.5138	16.5398	Misterhult, Oskarshamns kommun	SE
+Lyckedal	o	58.4461	13.5996	Istrum, Skara kommun	SE
+Lyckedal	o	59.4118	18.3983	Värmdö, Vaxholms kommun	SE
+Lyckegård	o	56.8943	14.5342	Alvesta kommun	SE
+Lyckegården	o	57.7028	13.1329	Toarp, Borås kommun	SE
+Lyckegården	o	57.7981	13.0985	Rångedala, Borås kommun	SE
+Lyckegården	o	58.2303	13.8182	Kungslena, Tidaholms kommun	SE
+Lyckehaga	o	57.8322	11.9221	Säve, Göteborgs kommun	SE
+Lyckehem	o	56.3210	14.6783	Kyrkhult, Olofströms kommun	SE
+Lyckehem	o	58.0051	12.8142	Algutstorp, Vårgårda kommun	SE
+Lyckehult	o	57.1795	15.8240	Fågelfors, Högsby kommun	SE
+Lyckehusen	o	55.7536	12.9933	Löddeköpinge, Kävlinge kommun	SE
+Lyckehusen	o	56.7500	13.0000	Skåne	SE
+Lyckekulle	o	57.5063	11.9730	Släp, Kungsbacka kommun	SE
+Lyckekullen	o	56.7794	13.8460	Kånna, Ljungby kommun	SE
+Lyckekullen	o	58.5743	14.3597	Mölltorp, Karlsborgs kommun	SE
+Lyckekärr	o	57.5720	11.9709	Askim, Göteborgs kommun	SE
+Lyckekärret	o	58.9122	14.9094	Askersund, Askersunds kommun	SE
+Lyckelns	o	61.8010	16.5819	Delsbo, Hudiksvalls kommun	SE
+Lyckelund	o	57.1919	15.9754	Högsby kommun	SE
+Lyckemad	o	58.0002	13.0474	Grude, Herrljunga kommun	SE
+Lyckemad	o	58.2314	12.4317	Väne-Åsaka, Trollhättan kommun	SE
+Lyckemåla	o	57.2715	16.1490	Döderhult, Oskarshamns kommun	SE
+Lyckenbo	o	64.4534	20.4538	Burträsk, Skellefteå kommun	SE
+Lyckenäs	o	57.0399	16.5022	Mönsterås kommun	SE
+Lyckeområdet	o	56.1453	13.2879	Vedby, Klippans kommun	SE
+Lycker	o	57.5185	11.9673	Släp, Kungsbacka kommun	SE
+Lyckerum	o	57.9448	15.9186	Hycklinge, Kinda kommun	SE
+Lyckeryd	o	57.6228	12.6306	Hyssna, Marks kommun	SE
+Lyckeryd	o	57.9042	15.0966	Asby, Ydre kommun	SE
+Lyckeröd	o	55.4805	14.0224	Tosterup, Tomelilla kommun	SE
+Lyckeröd	o	55.5994	13.7900	Röddinge, Sjöbo kommun	SE
+Lyckes	o	57.8831	12.3373	Stora Lundby, Lerums kommun	SE
+Lyckes-Eriks	o	58.4175	13.8141	Skövde kommun	SE
+Lyckesborg	o	56.4691	15.7853	Gullabo, Torsås kommun	SE
+Lyckeström	o	56.5178	16.0457	Halltorp, Kalmar kommun	SE
+Lycket	o	56.3405	13.2183	Våxtorp, Laholms kommun	SE
+Lycket	o	56.4236	13.3448	Hishult, Laholms kommun	SE
+Lycketorp	o	56.1875	15.6778	Lösen, Karlskrona kommun	SE
+Lycketorp	o	57.5777	14.4906	Malmbäck, Nässjö kommun	SE
+Lycketorp	o	58.1287	15.2265	Malexander, Boxholms kommun	SE
+Lycketorp	o	58.1836	15.1393	Åsbo, Boxholms kommun	SE
+Lycketorp	o	58.1950	16.0816	Gärdserum, Åtvidabergs kommun	SE
+Lycketorp	o	58.2173	14.9372	Rinna, Boxholms kommun	SE
+Lycketorp	o	58.2980	15.0880	Mjölby kommun	SE
+Lycketorp	o	58.3507	15.1285	Högby, Mjölby kommun	SE
+Lycketorp	o	58.4055	14.9965	Orlunda, Vadstena kommun	SE
+Lycketorp	o	58.4178	15.3218	Västerlösa, Linköpings kommun	SE
+Lycketorp	o	58.4224	14.8811	Vadstena kommun	SE
+Lycketorp	o	58.4541	15.9795	Skärkind, Norrköpings kommun	SE
+Lycketorp	o	58.5310	16.5136	Kuddby, Norrköpings kommun	SE
+Lycketorp	o	59.0516	15.1354	Hallsberg, Hallsbergs kommun	SE
+Lycketorp	o	59.2987	14.1427	Varnum, Kristinehamns kommun	SE
+Lycketorp	o	59.4065	17.6589	Färentuna, Ekerö kommun	SE
+Lycketorp	o	61.3942	16.3336	Bollnäs kommun	SE
+Lycketorpet	o	56.3206	14.0030	Östra Broby, Östra Göinge kommun	SE
+Lycketorpet	o	56.8704	13.0138	Torup, Hylte kommun	SE
+Lyckeudden	o	62.6983	17.0784	Ljustorp, Timrå kommun	SE
+Lyckevallen	o	58.3955	15.2388	Normlösa, Mjölby kommun	SE
+Lyckeåborg	o	56.2293	15.6905	Augerum, Karlskrona kommun	SE
+Lyckeås	o	58.5432	15.9495	Kimstad, Norrköpings kommun	SE
+Lyckgården	o	58.5422	13.9298	Väring, Skövde kommun	SE
+Lyckgården	o	58.5439	13.9554	Flistad, Skövde kommun	SE
+Lyckhem	o	56.1734	15.6842	Lösen, Karlskrona kommun	SE
+Lyckhem	o	56.5803	14.9401	Väckelsång, Tingsryds kommun	SE
+Lyckhem	o	56.7005	14.5592	Västra Torsås, Alvesta kommun	SE
+Lyckhem	o	56.9163	13.9080	Berga, Ljungby kommun	SE
+Lyckhem	o	57.2428	12.6716	Karl Gustav, Varbergs kommun	SE
+Lyckhem	o	57.3097	12.8293	Mjöbäck, Svenljunga kommun	SE
+Lyckhem	o	57.3478	12.4353	Horred, Marks kommun	SE
+Lyckhem	o	57.3671	15.6776	Gårdveda, Hultsfreds kommun	SE
+Lyckhem	o	57.4320	12.5180	Surteby-Kattunga, Marks kommun	SE
+Lyckhem	o	57.4729	12.7182	Örby, Marks kommun	SE
+Lyckhem	o	57.5771	12.6404	Seglora, Borås kommun	SE
+Lyckhem	o	57.6035	11.9564	Askim, Göteborgs kommun	SE
+Lyckhem	o	57.6163	12.4474	Björketorp, Härryda kommun	SE
+Lyckhem	o	57.6200	12.5943	Hyssna, Marks kommun	SE
+Lyckhem	o	57.6377	14.9175	Höreda, Eksjö kommun	SE
+Lyckhem	o	57.6722	12.3445	Härryda kommun	SE
+Lyckhem	o	57.7742	12.1313	Angered, Göteborgs kommun	SE
+Lyckhem	o	57.7869	16.6291	Lofta, Västerviks kommun	SE
+Lyckhem	o	57.8068	16.5006	Törnsfall, Västerviks kommun	SE
+Lyckhem	o	57.8119	12.3897	Skallsjö, Lerums kommun	SE
+Lyckhem	o	57.8325	15.2407	Sund, Ydre kommun	SE
+Lyckhem	o	57.8574	15.0872	Västra Ryd, Ydre kommun	SE
+Lyckhem	o	57.8917	11.9451	Kareby, Kungälvs kommun	SE
+Lyckhem	o	57.9283	14.7964	Lommaryd, Aneby kommun	SE
+Lyckhem	o	57.9445	15.1390	Torpa, Ydre kommun	SE
+Lyckhem	o	58.0028	13.1675	Norra Säm, Herrljunga kommun	SE
+Lyckhem	o	58.0195	13.1024	Södra Björke, Herrljunga kommun	SE
+Lyckhem	o	58.1217	15.4611	Ulrika, Linköpings kommun	SE
+Lyckhem	o	58.1496	15.7536	Tjärstad, Kinda kommun	SE
+Lyckhem	o	58.1515	11.8119	Långelanda, Orust kommun	SE
+Lyckhem	o	58.1995	13.0070	Södra Lundby, Vara kommun	SE
+Lyckhem	o	58.2241	15.2097	Åsbo, Boxholms kommun	SE
+Lyckhem	o	58.2346	12.2329	Gärdhem, Trollhättan kommun	SE
+Lyckhem	o	58.2427	11.8845	Resteröd, Uddevalla kommun	SE
+Lyckhem	o	58.2818	12.4958	Norra Björke, Trollhättan kommun	SE
+Lyckhem	o	58.3039	14.8302	Svanshals, Ödeshögs kommun	SE
+Lyckhem	o	58.3141	11.8754	Forshälla, Uddevalla kommun	SE
+Lyckhem	o	58.3232	15.6501	Skeda, Linköpings kommun	SE
+Lyckhem	o	58.3268	12.9527	Uvered, Lidköpings kommun	SE
+Lyckhem	o	58.3338	15.0666	Högby, Mjölby kommun	SE
+Lyckhem	o	58.3357	12.6273	Flo, Grästorps kommun	SE
+Lyckhem	o	58.3379	13.3072	Vinköl, Skara kommun	SE
+Lyckhem	o	58.3450	14.9711	Appuna, Mjölby kommun	SE
+Lyckhem	o	58.3514	15.3530	Sjögestad, Linköpings kommun	SE
+Lyckhem	o	58.3673	15.1252	Högby, Mjölby kommun	SE
+Lyckhem	o	58.3695	15.0150	Bjälbo, Mjölby kommun	SE
+Lyckhem	o	58.3707	15.5597	Slaka, Linköpings kommun	SE
+Lyckhem	o	58.3809	11.9958	Lane-Ryr, Uddevalla kommun	SE
+Lyckhem	o	58.3884	12.7657	Håle, Grästorps kommun	SE
+Lyckhem	o	58.4237	14.8322	Örberga, Vadstena kommun	SE
+Lyckhem	o	58.4431	14.7837	Örberga, Vadstena kommun	SE
+Lyckhem	o	58.4484	15.7288	Rystad, Linköpings kommun	SE
+Lyckhem	o	58.4803	15.0800	Västra Stenby, Motala kommun	SE
+Lyckhem	o	58.4873	15.3002	Klockrike, Motala kommun	SE
+Lyckhem	o	58.4906	11.6992	Foss, Munkedals kommun	SE
+Lyckhem	o	58.4907	11.6275	Håby, Munkedals kommun	SE
+Lyckhem	o	58.5094	15.4602	Ljung, Linköpings kommun	SE
+Lyckhem	o	58.6322	14.9911	Västra Ny, Motala kommun	SE
+Lyckhem	o	58.7773	13.7802	Torsö, Mariestads kommun	SE
+Lyckhem	o	58.8101	12.1526	Bäcke, Bengtsfors kommun	SE
+Lyckhem	o	59.2859	16.4255	Husby-Rekarne, Eskilstuna kommun	SE
+Lyckhem	o	59.5879	16.2194	Hallstahammar, Hallstahammars kommun	SE
+Lyckhem	o	59.6885	15.8230	Hed, Skinnskattebergs kommun	SE
+Lyckhem	o	59.8280	19.0576	Björkö-Arholma, Norrtälje kommun	SE
+Lyckhem	o	59.8433	18.7405	Roslags-Bro, Norrtälje kommun	SE
+Lyckhogen	o	58.5182	11.5484	Svarteborg, Munkedals kommun	SE
+Lyckholm	o	58.4157	11.3558	Askum, Sotenäs kommun	SE
+Lyckholmen	o	58.0895	13.8049	Valstad, Tidaholms kommun	SE
+Lyckhult	o	56.5034	16.0984	Halltorp, Kalmar kommun	SE
+Lyckhult	o	56.7768	14.4069	Vislanda, Alvesta kommun	SE
+Lyckhult	o	57.2383	15.9010	Fågelfors, Högsby kommun	SE
+Lyckhult	o	57.5748	13.2995	Månstad, Tranemo kommun	SE
+Lyckmans	o	59.7806	16.4095	Haraker, Västerås kommun	SE
+Lyckoberg	o	57.3703	14.6308	Norra Ljunga, Sävsjö kommun	SE
+Lyckoberget	o	57.6268	13.3437	Finnekumla, Ulricehamns kommun	SE
+Lyckobro	o	58.4184	11.4877	Bro, Lysekils kommun	SE
+Lyckorna	o	56.3054	12.9228	Hjärnarp, Ängelholms kommun	SE
+Lyckorna	o	56.5423	13.5057	Hinneryd, Markaryds kommun	SE
+Lyckorna	o	56.8742	12.6994	Slöinge, Falkenbergs kommun	SE
+Lyckorna	o	56.9094	12.7141	Årstad, Falkenbergs kommun	SE
+Lyckorna	o	57.1094	13.1936	Södra Hestra, Gislaveds kommun	SE
+Lyckorna	o	57.2644	12.6596	Karl Gustav, Varbergs kommun	SE
+Lyckorna	o	57.2822	13.0220	Mårdaklev, Svenljunga kommun	SE
+Lyckorna	o	57.2960	13.2969	Bosebo, Gislaveds kommun	SE
+Lyckorna	o	57.3508	12.7182	Älekulla, Marks kommun	SE
+Lyckorna	o	57.3770	12.5691	Öxnevalla, Marks kommun	SE
+Lyckorna	o	57.3828	12.7411	Torestorp, Marks kommun	SE
+Lyckorna	o	57.3971	12.2706	Gällinge, Kungsbacka kommun	SE
+Lyckorna	o	57.4197	16.5796	Misterhult, Oskarshamns kommun	SE
+Lyckorna	o	57.4244	13.6386	Källeryd, Gnosjö kommun	SE
+Lyckorna	o	57.4693	13.1782	Örsås, Svenljunga kommun	SE
+Lyckorna	o	57.4785	13.1018	Svenljunga kommun	SE
+Lyckorna	o	57.4930	13.8629	Stengårdshult, Gislaveds kommun	SE
+Lyckorna	o	57.4957	14.1571	Byarum, Vaggeryds kommun	SE
+Lyckorna	o	57.5199	13.4295	Tranemo kommun	SE
+Lyckorna	o	57.5728	12.6907	Seglora, Borås kommun	SE
+Lyckorna	o	57.6393	12.1687	Råda, Härryda kommun	SE
+Lyckorna	o	57.6563	13.3383	Finnekumla, Ulricehamns kommun	SE
+Lyckorna	o	57.7312	13.5884	Gullered, Ulricehamns kommun	SE
+Lyckorna	o	57.7313	13.8755	Mulseryd, Jönköpings kommun	SE
+Lyckorna	o	57.7481	13.7596	Bottnaryd, Jönköpings kommun	SE
+Lyckorna	o	57.7927	13.3017	Södra Ving, Ulricehamns kommun	SE
+Lyckorna	o	57.8236	13.3839	Ulricehamn, Ulricehamns kommun	SE
+Lyckorna	o	57.8461	13.4378	Timmele, Ulricehamns kommun	SE
+Lyckorna	o	57.8496	13.0435	Fristad, Borås kommun	SE
+Lyckorna	o	57.8713	13.0265	Borgstena, Borås kommun	SE
+Lyckorna	o	57.8764	13.7905	Bjurbäck, Mullsjö kommun	SE
+Lyckorna	o	57.8834	13.5459	Böne, Ulricehamns kommun	SE
+Lyckorna	o	57.9119	13.1587	Od, Herrljunga kommun	SE
+Lyckorna	o	57.9122	13.1985	Od, Herrljunga kommun	SE
+Lyckorna	o	57.9504	11.6186	Stenkyrka, Tjörns kommun	SE
+Lyckorna	o	58.0121	13.8495	Sandhem, Mullsjö kommun	SE
+Lyckorna	o	58.0352	13.2707	Eriksberg, Herrljunga kommun	SE
+Lyckorna	o	58.0700	13.2478	Mjäldrunga, Herrljunga kommun	SE
+Lyckorna	o	58.0771	13.4241	Grolanda, Falköpings kommun	SE
+Lyckorna	o	58.0787	13.8496	Vättak, Tidaholms kommun	SE
+Lyckorna	o	58.0898	13.5320	Kinneved, Falköpings kommun	SE
+Lyckorna	o	58.1611	13.2263	Larv, Vara kommun	SE
+Lyckorna	o	58.1794	12.9538	Laske-Vedum, Vara kommun	SE
+Lyckorna	o	58.2123	11.9007	Ljung, Uddevalla kommun	SE
+Lyckorna	o	58.2189	14.0714	Fröjered, Tidaholms kommun	SE
+Lyckorna	o	58.2415	13.5405	Gudhem, Falköpings kommun	SE
+Lyckorna	o	58.3457	15.2561	Veta, Mjölby kommun	SE
+Lyckorna	o	58.4854	12.3102	Frändefors, Vänersborgs kommun	SE
+Lyckorna	o	58.5419	12.3958	Brålanda, Vänersborgs kommun	SE
+Lyckorna	o	58.6359	13.4800	Forshem, Götene kommun	SE
+Lyckorna	o	58.7103	12.2885	Ör, Melleruds kommun	SE
+Lyckorna	o	58.7415	15.0035	Hammar, Askersunds kommun	SE
+Lyckorna	o	59.2893	13.1156	Ed, Grums kommun	SE
+Lyckorna	o	59.5085	13.4156	Forshaga kommun	SE
+Lyckorna	o	59.5451	13.4964	Forshaga kommun	SE
+Lyckorna	o	59.5736	13.1974	Frykerud, Kils kommun	SE
+Lyckorna	o	59.6016	13.4813	Nedre Ullerud, Forshaga kommun	SE
+Lyckorna	o	59.6449	13.1340	Frykerud, Kils kommun	SE
+Lyckorna	o	59.6731	12.8826	Brunskog, Arvika kommun	SE
+Lyckorna	o	59.8011	13.1735	Sunne kommun	SE
+Lyckorna	o	59.8089	12.4171	Eda kommun	SE
+Lyckorna	o	59.8377	12.5379	Gunnarskog, Arvika kommun	SE
+Lyckorna	o	59.9868	13.2659	Lysvik, Sunne kommun	SE
+Lyckoträsk	o	65.5213	20.5242	Piteå kommun	SE
+Lyckoträskstugan	o	65.4811	20.6387	Piteå kommun	SE
+Lycksaberg	o	65.0168	18.0473	Lycksele kommun	SE
+Lycksandbol	o	59.4434	12.9707	Värmskog, Grums kommun	SE
+Lycksele	o	64.5921	18.6153	Lycksele kommun	SE
+Lycksholm	o	56.6198	14.2362	Stenbrohult, Älmhults kommun	SE
+Lycksjön	o	62.4990	16.6590	Stöde, Sundsvalls kommun	SE
+Lycksta	o	56.2774	13.2817	Örkelljunga kommun	SE
+Lycksta	o	59.6689	15.2002	Lindesberg, Lindesbergs kommun	SE
+Lycksta	o	59.6942	16.5698	Romfartuna, Västerås kommun	SE
+Lycksäter	o	57.4377	12.5293	Surteby-Kattunga, Marks kommun	SE
+Lycktorp	o	58.0526	16.3348	Ukna, Västerviks kommun	SE
+Lycktorp	o	58.1156	16.2849	Ukna, Västerviks kommun	SE
+Lycktorpet	o	63.4447	15.5891	Hammerdal, Strömsunds kommun	SE
+Lycktäppan	o	59.9696	13.5277	Norra Råda, Hagfors kommun	SE
+Lyckäng	o	57.0018	14.2400	Rydaholm, Värnamo kommun	SE
+Lyckäng	o	57.5431	12.6792	Kinna, Marks kommun	SE
+Lyckäng	o	57.5699	12.3372	Sätila, Marks kommun	SE
+Lyckäng	o	57.8786	11.7348	Lycke, Kungälvs kommun	SE
+Lyckäng	o	57.9042	13.3512	Hällstad, Ulricehamns kommun	SE
+Lyckängen	o	57.6169	12.2924	Landvetter, Härryda kommun	SE
+Lyckängen	o	59.7917	12.5292	Gunnarskog, Arvika kommun	SE
+Lyckängen	o	59.9489	12.4348	Eda kommun	SE
+Lyckå	o	56.1942	15.6501	Lösen, Karlskrona kommun	SE
+Lyckåker	o	57.6187	18.2864	Visby, Gotland kommun	SE
+Lyckåkra	o	55.6411	13.7995	Tolånga, Sjöbo kommun	SE
+Lyckås	o	55.5234	13.8769	Högestad, Ystads kommun	SE
+Lyckås	o	55.8721	13.1195	Norra Skrävlinge, Svalövs kommun	SE
+Lyckås	o	56.0398	14.2501	Fjälkinge, Kristianstads kommun	SE
+Lyckås	o	56.1648	13.0866	Klippan, Klippans kommun	SE
+Lyckås	o	56.1657	14.3190	Oppmanna, Kristianstads kommun	SE
+Lyckås	o	56.2027	14.3929	Vånga, Kristianstads kommun	SE
+Lyckås	o	56.6304	14.3785	Virestad, Älmhults kommun	SE
+Lyckås	o	56.6949	14.9169	Uråsa, Växjö kommun	SE
+Lyckås	o	56.8202	13.5598	Odensjö, Ljungby kommun	SE
+Lyckås	o	56.8203	14.9729	Hemmesjö, Växjö kommun	SE
+Lyckås	o	56.8210	14.9069	Tegnaby, Växjö kommun	SE
+Lyckås	o	56.8520	14.7245	Bergunda, Växjö kommun	SE
+Lyckås	o	56.9565	14.6370	Härlöv, Alvesta kommun	SE
+Lyckås	o	57.1225	13.2263	Södra Hestra, Gislaveds kommun	SE
+Lyckås	o	57.1946	16.3995	Döderhult, Oskarshamns kommun	SE
+Lyckås	o	57.3736	15.0012	Myresjö, Vetlanda kommun	SE
+Lyckås	o	57.3995	13.0683	Örsås, Svenljunga kommun	SE
+Lyckås	o	57.4073	15.5602	Järeda, Hultsfreds kommun	SE
+Lyckås	o	57.4114	14.8764	Nävelsjö, Vetlanda kommun	SE
+Lyckås	o	57.4122	13.2787	Ambjörnarp, Tranemo kommun	SE
+Lyckås	o	57.4151	13.8066	Åsenhöga, Gnosjö kommun	SE
+Lyckås	o	57.4282	15.3573	Ökna, Vetlanda kommun	SE
+Lyckås	o	57.4288	14.6850	Vallsjö, Sävsjö kommun	SE
+Lyckås	o	57.4323	13.9631	Åker, Vaggeryds kommun	SE
+Lyckås	o	57.4467	15.0068	Näsby, Vetlanda kommun	SE
+Lyckås	o	57.4597	13.6294	Öreryd, Gislaveds kommun	SE
+Lyckås	o	57.4865	12.9983	Redslared, Svenljunga kommun	SE
+Lyckås	o	57.4987	13.5695	Nittorp, Tranemo kommun	SE
+Lyckås	o	57.5016	13.7619	Valdshult, Gislaveds kommun	SE
+Lyckås	o	57.5240	15.2690	Edshult, Eksjö kommun	SE
+Lyckås	o	57.5492	15.0967	Mellby, Eksjö kommun	SE
+Lyckås	o	57.5840	14.4728	Malmbäck, Nässjö kommun	SE
+Lyckås	o	57.5950	15.0828	Höreda, Eksjö kommun	SE
+Lyckås	o	57.6517	15.0248	Höreda, Eksjö kommun	SE
+Lyckås	o	57.6982	12.5436	Bollebygd, Bollebygds kommun	SE
+Lyckås	o	57.7220	13.8606	Mulseryd, Jönköpings kommun	SE
+Lyckås	o	57.7344	12.7354	Sandhult, Borås kommun	SE
+Lyckås	o	57.7464	16.0879	Locknevi, Vimmerby kommun	SE
+Lyckås	o	57.7569	15.8828	Djursdala, Vimmerby kommun	SE
+Lyckås	o	57.7703	14.7600	Flisby, Nässjö kommun	SE
+Lyckås	o	57.7730	13.4150	Ulricehamn, Ulricehamns kommun	SE
+Lyckås	o	57.8354	13.5313	Hössna, Ulricehamns kommun	SE
+Lyckås	o	57.8382	14.7221	Bälaryd, Aneby kommun	SE
+Lyckås	o	57.8733	15.0077	Askeryd, Aneby kommun	SE
+Lyckås	o	57.8775	14.3324	Skärstad, Jönköpings kommun	SE
+Lyckås	o	57.9048	14.5997	Vireda, Aneby kommun	SE
+Lyckås	o	57.9375	14.9139	Frinnaryd, Aneby kommun	SE
+Lyckås	o	57.9694	14.0023	Gustav Adolf, Habo kommun	SE
+Lyckås	o	58.0192	14.0075	Härja, Tidaholms kommun	SE
+Lyckås	o	58.0353	13.1643	Skölvene, Herrljunga kommun	SE
+Lyckås	o	58.0497	14.9226	Säby, Tranås kommun	SE
+Lyckås	o	58.1949	16.6258	Ringarum, Valdemarsviks kommun	SE
+Lyckås	o	58.2005	13.8634	Acklinga, Tidaholms kommun	SE
+Lyckås	o	58.2123	13.6367	Valtorp, Falköpings kommun	SE
+Lyckås	o	58.2737	14.8565	Rök, Ödeshögs kommun	SE
+Lyckås	o	58.3399	15.8516	Bankekind, Linköpings kommun	SE
+Lyckås	o	59.1228	18.0374	Västerhaninge, Haninge kommun	SE
+Lyckås	o	59.1960	16.0293	Julita, Katrineholms kommun	SE
+Lyckås	o	59.3157	15.1882	Hovsta, Örebro kommun	SE
+Lyckås	o	59.3985	17.6572	Färentuna, Ekerö kommun	SE
+Lyckås	o	59.4938	13.5581	Alster, Karlstads kommun	SE
+Lyckås	o	59.5854	15.9084	Odensvi, Köpings kommun	SE
+Lyckås	o	59.7494	17.9095	Östuna, Knivsta kommun	SE
+Lyckås	o	59.8662	12.5056	Gunnarskog, Arvika kommun	SE
+Lyckås	o	59.9452	12.4336	Eda kommun	SE
+Lyckås	o	59.9572	17.6890	Uppsala kommun	SE
+Lyckåsa	o	55.8433	13.6386	Lyby, Hörby kommun	SE
+Lyckåsa	o	58.0413	12.4636	Långared, Alingsås kommun	SE
+Lyckåsen	o	57.5473	15.3831	Kråkshult, Eksjö kommun	SE
+Lyckåsen	o	57.6927	16.3035	Hjorted, Västerviks kommun	SE
+Lyckåsen	o	59.2131	18.1385	Huddinge kommun	SE
+Lyckåsen	o	59.4048	13.1798	Nor, Karlstads kommun	SE
+Lyckåsen	o	59.4063	16.7413	Jäder, Eskilstuna kommun	SE
+Lyckåsen	o	59.8300	12.2972	Eda kommun	SE
+Lyckåskärr	o	60.0368	16.3005	Västerfärnebo, Sala kommun	SE
+Lyckö	o	55.6463	13.1045	Burlöv, Burlövs kommun	SE
+Lyckö	o	58.0391	15.1587	Malexander, Boxholms kommun	SE
+Lyckö	o	58.5764	13.0627	Strö, Lidköpings kommun	SE
+Nedre Lyckan	o	59.5634	12.5070	Glava, Arvika kommun	SE
+Nedre Lyckan	o	59.6108	16.2832	Hallstahammar, Hallstahammars kommun	SE
+Nedre Lycke	o	57.5702	14.4850	Malmbäck, Nässjö kommun	SE
+Nedre Lycke	o	58.4874	11.6225	Håby, Munkedals kommun	SE
+Nedre Lycke	o	58.4920	11.6820	Foss, Munkedals kommun	SE
+Norra Lyckan	o	58.7854	14.9747	Hammar, Askersunds kommun	SE
+Norra Lyckan	o	59.9671	13.5355	Norra Råda, Hagfors kommun	SE
+Norra Lycke	o	59.4436	12.7700	Stavnäs, Arvika kommun	SE
+Stora Lyckan	o	58.0779	14.3720	Visingsö, Jönköpings kommun	SE
+Stora Lycke	o	56.7086	14.8733	Uråsa, Växjö kommun	SE
+Stora Lycke	o	57.8748	11.7273	Lycke, Kungälvs kommun	SE
+Stora Lycke	o	58.3522	13.6219	Norra Lundby, Skara kommun	SE
+Stora Lycketorp	o	58.3537	15.1259	Högby, Mjölby kommun	SE
+Södra Lyckan	o	59.8230	12.5359	Gunnarskog, Arvika kommun	SE
+Södra Lyckan	o	59.9651	13.5327	Norra Råda, Hagfors kommun	SE
+Södra Lycke	o	57.4127	14.0713	Tofteryd, Vaggeryds kommun	SE
+Södra Lycke	o	59.4410	12.7698	Stavnäs, Arvika kommun	SE
+Södra lyckan	o	58.7815	14.9740	Hammar, Askersunds kommun	SE
+Västra Lyckås	o	57.4155	13.9414	Åker, Vaggeryds kommun	SE
+Övre Lyckan	o	59.5647	12.5097	Glava, Arvika kommun	SE
+Övre Lyckan	o	59.6126	16.2952	Hallstahammar, Hallstahammars kommun	SE
+Övre Lycke	o	57.5718	14.4881	Malmbäck, Nässjö kommun	SE
+Övre Lycke	o	58.4882	11.6211	Håby, Munkedals kommun	SE
+Övre Lycke	o	58.5003	11.7588	Foss, Munkedals kommun	SE
+Lyckaviken	v	59.6083	12.9961	Brunskog, Arvika kommun	SE
+Lycke kile	v	57.8772	11.6980	Lycke, Kungälvs kommun	SE
+Lyckebyfjärden	v	56.1754	15.6302	Lösen, Karlskrona kommun	SE
+Lyckefjärd	v	57.0408	16.5145	Mönsterås kommun	SE
+Lyckefjärd	v	57.0561	16.5228	Mönsterås kommun	SE
+Lyckelshålet	v	61.8699	14.3904	Lillhärdal, Härjedalens kommun	SE
+Lyckenäsaviken	v	56.1214	15.4701	Hasslö, Karlskrona kommun	SE
+Lyckepottan	v	58.6512	11.2633	Tanum, Tanums kommun	SE
+Lyckeviken	v	57.2934	12.6773	Gunnarsjö, Varbergs kommun	SE
+Lyckeviken	v	57.4449	16.0163	Vena, Hultsfreds kommun	SE
+Lyckfjärden	v	57.5445	16.6873	Misterhult, Oskarshamns kommun	SE
+Lycksjöviken	v	62.4960	16.6341	Stöde, Sundsvalls kommun	SE
+Lyckviken	v	59.3953	14.3349	Bjurtjärn, Storfors kommun	SE
+Lycköviken	v	58.0382	15.1612	Malexander, Boxholms kommun	SE

@@ -1,0 +1,99 @@
+Vaskivuori	T	67.6446	21.0693	Kiruna kommun	SE
+Vaskelovo	T	60.3957	30.3542	Leningrad oblast	RU	12388
+Vaskút	T	46.1078	18.9851	Bács-Kiskun	HU	3613
+Vāskas	T	36.5887	52.4711	Mazandaran	IR	899
+Vaskasjöarna	s	59.1324	17.5829	Ytterjärna, Södertälje kommun	SE
+Vasksjön	s	60.1996	15.2794	Norrbärke, Smedjebackens kommun	SE
+Vasksjön	s	65.5913	15.7148	Tärna, Storumans kommun	SE
+Väsk-Olletjärnen	s	61.4012	13.0867	Transtrand, Malung-Sälens kommun	SE
+Väskarltjärnen	s	61.4216	13.2791	Älvdalen, Älvdalens kommun	SE
+Väsken	s	65.4858	15.1178	Tärna, Storumans kommun	SE
+Vaskanoja	a	60.6513	25.6764	Porvoo, Nyland	FI
+Vaskarbekken	a	60.2942	9.7198	Ringerike, Buskerud	NO
+Vaskarbekken	a	66.0498	14.0458	Hemnes, Nordland fylke	NO
+Vaskarelva	a	61.4075	5.9684	Sunnfjord, Vestland fylke	NO
+Vaskarelva	a	69.3890	19.2669	Balsfjord, Troms fylke	NO
+Vaskarelva	a	70.0509	20.7794	Skjervøy, Troms fylke	NO
+Vaskaris	s	57.1597	23.0367	Tukums Municipality	LV
+Vaskarlitjørna	s	63.9250	10.4282	Åfjord, Trøndelag fylke	NO
+Vaskarvatnet	s	62.0064	5.7385	Volda, Møre og Romsdal	NO
+Vaskebekk	a	59.7534	10.3927	Asker, Akershus fylke	NO
+Vaskebekken	a	60.6351	10.0277	Sør-Aurdal, Innlandet fylke	NO
+Vaskegroi	a	60.8710	6.5537	Voss, Vestland fylke	NO
+Vaskemeerzugschloot	a	53.3506	7.3259	Niedersachsen	DE
+Vaskenjärvi	s	66.2887	26.1201	Rovaniemi, Lappland	FI
+Vaskeribekken	a	61.3468	10.1032	Gausdal, Innlandet fylke	NO
+Vaskertjern	s	59.5802	9.8748	Kongsberg, Buskerud	NO
+Vaskesjøen	s	60.0418	11.4716	Nes, Akershus fylke	NO
+Vasketjenn	s	59.0626	9.5117	Bamble, Telemark fylke	NO
+Vasketjern	s	59.4323	11.5816	Marker, Østfold fylke	NO
+Vasketjern	s	60.0552	11.8225	Sør-Odal, Innlandet fylke	NO
+Vasketjern	s	60.2027	9.7357	Krødsherad, Buskerud	NO
+Vaskevatnet	s	61.0222	6.2114	Vik, Vestland fylke	NO
+Vaskijärvi	s	60.5706	24.3489	Nyland	FI
+Vaskijärvi	s	60.8425	22.2723	Egentliga Finland	FI
+Vaskilammi	s	62.2224	23.7262	Ylä-Pirkanmaa, Birkaland	FI
+Vaskilampi	s	63.7102	25.9130	Nivala-Haapajärvi, Norra Österbotten	FI
+Vaskilampi	s	64.8754	28.7219	Kehys-Kainuu, Kajanaland	FI
+Vaskinnelva	a	68.8993	16.4499	Harstad, Troms fylke	NO
+Vaskioja	a	65.4874	27.4945	Oulunkaari, Norra Österbotten	FI
+Vaskioja	a	66.1284	25.5298	Kemi-Tornio, Lappland	FI
+Vaskionjoki	a	60.4812	22.9987	Egentliga Finland	FI
+Vaskisjoki	a	68.5071	26.8550	Pohjois-Lappi, Lappland	FI
+Vaskisselkä	s	68.9186	27.3282	Pohjois-Lappi, Lappland	FI
+Vaskissuvanto	a	68.5064	26.8928	Pohjois-Lappi, Lappland	FI
+Vaskivaaranoja	a	67.4605	28.8763	Itä-Lappi, Lappland	FI
+Vaskivesi	s	62.1584	23.7174	Birkaland	FI
+Vaskjala Paisjärv	s	59.3500	24.9500	Harju län	EE
+Vaskjala-Ülemiste Kanal	a	59.4119	24.8039	Harju län	EE
+Vaskjõgi	a	58.2836	24.6422	Pärnu län	EE
+Vaskna Järv	s	57.7092	27.0753	Võru län	EE
+Vaskoforsen	a	63.6616	23.4700	Jakobstadsregionen, Österbotten	FI
+Vaskohaanoja	a	60.6107	26.6667	Kotka-Hamina, Kymmenedalen	FI
+Vaskoja	a	61.4675	29.0377	Imatra, Södra Karelen	FI
+Vaskojoki	a	68.9006	26.6398	Lappland	FI
+Vaskojängänjoki	a	68.8438	25.7306	Pohjois-Lappi, Lappland	FI
+Vaskojärvi	s	68.6907	25.3318	Pohjois-Lappi, Lappland	FI
+Vaskolompola	s	68.5972	25.1745	Pohjois-Lappi, Lappland	FI
+Vaskonjärvi	s	66.1159	28.1939	Itä-Lappi, Lappland	FI
+Vaskonlampi	s	62.8608	29.0004	Koillis-Savo, Landskapet Norra Savolax	FI
+Vaskonpyytämälampi	s	69.3507	28.4350	Pohjois-Lappi, Lappland	FI
+Vaskova	a	48.4961	23.2975	Transkarpatiens oblast	UA
+Vaskovuolle	a	60.6146	26.6545	Kotka-Hamina, Kymmenedalen	FI
+Vaskunjärvi	s	61.8745	24.0916	Ylä-Pirkanmaa, Birkaland	FI
+Vaskunoja	a	61.5880	22.2732	Pori, Satakunta	FI
+Vaskuunjärvi	s	62.2224	23.5291	Birkaland	FI
+Vaská	a	65.4865	-18.6406	Nordöst	IS
+Vaskåstjørna	s	62.2555	11.0561	Tolga, Innlandet fylke	NO
+Vaškutė	a	55.3492	23.3565	Raseiniai, Kaunas	LT
+Våskelandstjønna	s	58.3279	6.8819	Kvinesdal, Agder fylke	NO
+Vaskan	o	59.1282	17.5915	Ytterjärna, Södertälje kommun	SE
+Vaskan	o	59.7927	16.4323	Haraker, Västerås kommun	SE
+Vaskarbo	o	60.2000	15.2667	Smedjebackens kommun	SE
+Vaskebäcken	o	59.5797	14.5060	Grythyttan, Hällefors kommun	SE
+Vasken	o	58.3896	13.3502	Händene, Skara kommun	SE
+Vaskesta	o	59.8802	17.6954	Vaksala, Uppsala kommun	SE
+Vasketorp	o	57.6721	15.9803	Frödinge, Vimmerby kommun	SE
+Vaskhus	o	59.1044	17.6427	Ytterjärna, Södertälje kommun	SE
+Vaskmyran	o	59.6983	16.7738	Tortuna, Västerås kommun	SE
+Vaskås	o	57.9892	13.3751	Börstig, Falköpings kommun	SE
+Väskan	o	59.0662	14.8231	Viby, Hallsbergs kommun	SE
+Väsken	o	65.4915	15.1727	Tärna, Storumans kommun	SE
+Väskinde	o	57.6886	18.4278	Gotland	SE
+Väskinds	o	57.7035	18.4280	Väskinde, Gotland kommun	SE
+Väskinge	o	60.0328	18.2411	Alunda, Östhammars kommun	SE
+Vaskelankulma	o	61.1887	23.3304	Etelä-Pirkanmaa, Birkaland	FI
+Vaski	o	65.0353	24.9755	Oulu, Norra Österbotten	FI
+Vaskijärvi	o	60.5844	24.3446	Helsinki sub-region, Nyland	FI
+Vaskinn	o	68.8894	16.4454	Harstad, Troms fylke	NO
+Vaskio	o	60.4861	22.9902	Salo, Egentliga Finland	FI
+Vaskiperä	o	61.9496	22.9087	Luoteis-Pirkanmaa, Birkaland	FI
+Vaskiranta	o	61.0144	22.3737	Rauma, Satakunta	FI
+Vaskivesi	o	62.1363	23.6755	Ylä-Pirkanmaa, Birkaland	FI
+Vasklot	o	63.0906	21.5715	Vaasa, Österbotten	FI		Vaskiluoto
+Vaskoinmäki	o	60.5598	24.2093	Nyland	FI
+Vaskuu	o	62.2148	23.5601	Ylä-Pirkanmaa, Birkaland	FI
+Vaskarhöljen	v	59.0611	11.3928	Lommeland, Strömstads kommun	SE
+Vaskenäsviken	v	60.3678	17.0882	Hedesunda, Gävle kommun	SE
+Vaskeviken	v	57.9353	11.6343	Rönnäng, Tjörns kommun	SE
+Vaskhusviken	v	59.1016	17.6519	Ytterjärna, Södertälje kommun	SE

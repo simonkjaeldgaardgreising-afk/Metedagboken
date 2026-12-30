@@ -1,0 +1,184 @@
+Gaomi	T	36.3833	119.7528	Shandong	CN	391986
+Gaozhou	T	21.9197	110.8568	Guangdong	CN	292164
+Gaoping	T	30.7758	106.1029	Sichuan	CN	204368
+Gao	T	16.2717	-0.0447		ML	133110
+Gaojing	T	31.3223	121.4751	Shanghai	CN	127512
+Gaoyou	T	32.7893	119.4418	Jiangsu	CN	90911
+Gaoliu	T	36.8000	118.5000	Shandong	CN	67339
+Gaogou	T	34.0175	119.1886	Jiangsu	CN	56214
+Gaoliang	T	30.8239	108.3022	Chongqing	CN	49357
+Gao’an	T	30.2902	107.4620	Chongqing	CN	49218
+Gaoliu	T	34.3167	118.5167	Jiangsu	CN	48485
+Gaoua	T	10.3314	-3.1820	Sud-Ouest	BF	45284
+Gaojia	T	30.0204	107.8600	Chongqing	CN	43944
+Gaozuo	T	33.9031	118.0397	Jiangsu	CN	43419
+Gao	T	11.6497	-2.1778	Centre-Ouest	BF	26453
+Gaoqiao	T	31.3688	108.2421	Chongqing	CN	23608
+Gaofeng	T	30.2197	107.4079	Chongqing	CN	20747
+Gaofeng	T	30.7128	108.3419	Chongqing	CN	19550
+Gaolou	T	34.7608	104.6767	Gansu	CN	18170
+Gaoulou	T	5.0335	-6.1514	Bas-Sassandra	CI	15794
+Gaogu	T	29.3956	108.0658	Chongqing	CN	15522
+Gaosheng	T	29.7178	105.5783	Chongqing	CN	13995
+Gaotian	T	28.4901	108.8407	Chongqing	CN	13608
+Gaoping	T	29.8410	105.6666	Chongqing	CN	13523
+Gaoyan	T	31.9357	108.6199	Chongqing	CN	11655
+Gaoxin	T	22.5476	113.9406	Guangdong	CN	9216
+Gao Fa Cheng Chi Yuan	T	22.5232	114.0576	Guangdong	CN	8953
+Gaoual	T	11.7500	-13.2000	Boke Region	GN	7461
+Gaoguan	T	31.8490	108.8908	Chongqing	CN	7294
+Gaouroubré	T	5.2806	-6.2461	Bas-Sassandra	CI	6713
+Gaolou	T	30.0477	105.9792	Chongqing	CN	6364
+Gaoqiao	T	34.0953	105.9488	Gansu	CN	6061
+Gaoussoukro	T	5.2484	-2.9712	Comoé District	CI	5318
+Gaonan	T	32.1329	108.5150	Chongqing	CN	5099
+Gaoth Dobhair	T	55.0503	-8.2319	Ulster	IE	4200	Gweedore
+Gaozhuang	T	39.2692	117.9756	Tianjin	CN	3011
+Gaoniang	T	26.8425	109.1789	Guizhou	CN	2500
+Gaona	T	-25.2411	-64.0397	Salta	AR	2171
+Gaoqiao	T	26.6336	110.9000	Hunan	CN	1670
+Gaozeng	T	25.8017	108.9375	Guizhou	CN	1650
+Gaolé-Graba	T	7.5798	-7.3599	Montagnes	CI	1537
+Gaowu	T	25.5625	108.9080	Guizhou	CN	1246
+Gaoya	T	7.0915	-7.4056	Montagnes	CI	1174
+Gaojingzhuang	T	39.4161	117.6300	Tianjin	CN	1167
+Gaoyi	T	26.9594	110.0156	Hunan	CN	1110
+Gaougnagbolilié	T	5.8840	-5.8477	Goh-Djiboua	CI	1022
+Gaotè	T	7.7193	-7.4744	Montagnes	CI	718
+Gaobazhou	T	30.4378	111.4182	Hubei	CN
+Gaobei	T	24.9784	116.8709	Fujian	CN
+Gaobeidian	T	39.3254	115.8688	Hebei	CN
+Gaobeijie	T	36.8580	115.6828	Hebei	CN
+Gaobu	T	23.0844	113.7178	Guangdong	CN
+Gaobu	T	30.0092	120.6642	Zhejiang	CN
+Gaocang	T	24.3220	102.5219	Yunnan	CN
+Gaochang	T	42.9408	89.1862	Xinjiang	CN
+Gaocheng	T	28.1019	114.3495	Jiangxi	CN
+Gaocheng	T	29.9881	100.2694	Sichuan	CN
+Gaocheng	T	31.4566	119.8063	Jiangsu	CN
+Gaocheng	T	31.9470	113.4422	Hubei	CN
+Gaocheng	T	38.0247	114.8367	Hebei	CN
+Gaochengtou	T	29.5825	120.0611	Zhejiang	CN
+Gaocun	T	22.9442	111.8883	Guangdong	CN
+Gaocun	T	27.8773	109.7848	Hunan	CN
+Gaocun	T	28.3422	114.4344	Jiangxi	CN
+Gaocun	T	37.0844	122.1933	Shandong	CN
+Gaodi	T	21.4981	110.9847	Guangdong	CN
+Gaodian	T	31.5890	114.2282	Hubei	CN
+Gaodian	T	32.6393	113.2354	Henan	CN
+Gaodianzi	T	40.3835	120.1392	Liaoning	CN
+Gaofeng	T	22.9593	112.0417	Guangdong	CN
+Gaofeng	T	28.6667	110.1833	Hunan	CN
+Gaofeng	T	29.4368	110.9171	Hunan	CN
+Gaofeng	T	29.6427	115.5556	Jiangxi	CN
+Gaogang	T	24.0210	113.5802	Guangdong	CN
+Gaogongdao	T	34.6958	119.4750	Jiangsu	CN
+Gaoguan	T	24.2583	114.7176	Guangdong	CN
+Gaohe	T	30.7417	116.8426	Anhui	CN
+Gaohong	T	30.3204	119.7215	Zhejiang	CN
+Gaohu	T	28.3367	120.2178	Zhejiang	CN
+Gaohu	T	28.9261	115.2364	Jiangxi	CN
+Gaojia	T	29.0011	117.3825	Jiangxi	CN
+Gaojia	T	29.0040	119.0293	Zhejiang	CN
+Gaojia	T	31.8261	121.5839	Jiangsu	CN
+Gaojia	T	34.3605	107.0677	Shaanxi	CN
+Gaojiabu	T	39.7925	112.4461	Shanxi	CN
+Gaojiacun	T	25.2586	104.0634	Yunnan	CN
+Gaojialing	T	29.1675	116.7823	Jiangxi	CN
+Gaojialing	T	32.9346	107.0330	Shaanxi	CN
+Gaojian	T	29.2787	114.0678	Hubei	CN
+Gaojiayan	T	30.6088	111.0557	Hubei	CN
+Gaojiazhuang	T	33.0446	119.9830	Jiangsu	CN
+Gaojimiao	T	29.6417	112.4257	Hubei	CN
+Gaokan	T	40.7732	122.3742	Liaoning	CN
+Gaolan	T	28.0246	114.7061	Jiangxi	CN
+Gaolan Chengguanzhen	T	36.3347	103.9456	Gansu	CN
+Gaoleshan	T	29.6782	109.1445	Hubei	CN
+Gaoliang	T	23.2831	111.9417	Guangdong	CN
+Gaoliban	T	44.8833	121.8000	Inner Mongolia	CN
+Gaoling	T	29.7352	112.3112	Hubei	CN
+Gaoling	T	37.2939	121.5222	Shandong	CN
+Gaoling	T	40.1457	120.0081	Liaoning	CN
+Gaoling	T	40.6022	117.1046	Beijing	CN
+Gaoliying	T	40.1706	116.4963	Beijing	CN
+Gaolong	T	26.0562	115.7220	Jiangxi	CN
+Gaolong	T	26.9503	113.7868	Hunan	CN
+Gaoluo	T	29.7322	109.4913	Hubei	CN
+Gaomiaoji	T	32.9290	118.9970	Anhui	CN
+Gaoming	T	32.2503	120.3710	Jiangsu	CN
+Gaongo	T	12.0041	-1.1645	Centre-Sud	BF
+Gaopai	T	25.4896	115.6082	Jiangxi	CN
+Gaopeng	T	38.3537	114.9938	Henan	CN
+Gaopi	T	24.1920	116.6336	Guangdong	CN
+Gaoping	T	27.4800	111.1425	Hunan	CN
+Gaoping	T	27.9271	116.1549	Jiangxi	CN
+Gaoping	T	30.6636	110.0796	Hubei	CN
+Gaopo	T	32.0915	106.3380	Sichuan	CN
+Gaopu	T	23.1566	115.9665	Guangdong	CN
+Gaoqiao	T	21.6091	109.7637	Guangdong	CN
+Gaoqiao	T	26.5603	117.7750	Fujian	CN
+Gaoqiao	T	28.5886	121.2279	Zhejiang	CN
+Gaoqiao	T	28.6076	114.2073	Jiangxi	CN
+Gaoqiao	T	29.1745	110.9874	Hunan	CN
+Gaoqiao	T	29.8565	114.5128	Hubei	CN
+Gaoqiao	T	29.9081	121.4542	Zhejiang	CN
+Gaoqiao	T	30.1020	119.9369	Zhejiang	CN
+Gaoqiao	T	30.5249	120.5437	Zhejiang	CN
+Gaoqiao	T	30.7996	118.5734	Anhui	CN
+Gaoqiao	T	31.2028	114.5644	Hubei	CN
+Gaoqiao	T	31.2285	110.5436	Hubei	CN
+Gaoqiao	T	32.0928	106.8370	Sichuan	CN
+Gaoqiao	T	32.2291	119.6492	Jiangsu	CN
+Gaoqiao	T	34.2433	108.7056	Shaanxi	CN
+Gaoqiao	T	40.8988	120.9969	Liaoning	CN
+Gaoqiaolou	T	27.0197	114.3651	Jiangxi	CN
+Gaoqiu	T	33.1588	112.0760	Henan	CN
+Gaosha	T	26.4278	117.9057	Fujian	CN
+Gaoshan	T	21.6544	110.8983	Guangdong	CN
+Gaoshan	T	25.4715	119.5573	Fujian	CN
+Gaoshan	T	25.7864	112.3144	Hunan	CN
+Gaoshan	T	28.5000	108.1667	Guizhou	CN
+Gaoshanzi	T	41.5479	122.0495	Liaoning	CN
+Gaoshi	T	27.0333	114.2035	Jiangxi	CN
+Gaoshi	T	28.2642	120.1256	Zhejiang	CN
+Gaoshibei	T	30.5516	112.6691	Hubei	CN
+Gaotai	T	33.0189	106.8548	Shaanxi	CN
+Gaotai	T	36.4487	106.3776	Ningxia	CN
+Gaotai	T	40.3791	120.2332	Liaoning	CN
+Gaotai Chengguanzhen	T	39.3446	99.8002	Gansu	CN
+Gaotaizi	T	46.1319	124.7942	Heilongjiang	CN
+Gaotan	T	23.1836	115.3040	Guangdong	CN
+Gaotang	T	23.7251	116.9458	Guangdong	CN
+Gaotang	T	26.8033	117.5870	Fujian	CN
+Gaotang	T	29.4147	115.7749	Jiangxi	CN
+Gaotang	T	34.4066	109.6520	Shaanxi	CN
+Gaotang	T	36.8597	116.2221	Shandong	CN
+Gaotangling	T	28.3667	112.8167	Hunan	CN
+Gaotian	T	23.8170	113.1805	Guangdong	CN
+Gaotian	T	26.4713	116.4698	Jiangxi	CN
+Gaotian	T	27.7628	116.8483	Jiangxi	CN
+Gaotieling	T	29.8617	113.7927	Hubei	CN
+Gaotuan	T	37.4658	121.1431	Shandong	CN
+Gaotun	T	40.4340	122.6029	Liaoning	CN
+Gaotuo	T	41.1340	122.6597	Liaoning	CN
+Gaoxian	T	35.7191	111.4204	Shanxi	CN
+Gaoxiang	T	29.9284	119.5907	Zhejiang	CN
+Gaoxing	T	26.4331	115.2825	Jiangxi	CN
+Gaoxu	T	34.3333	119.0083	Jiangsu	CN
+Gaoya	T	34.8968	107.3142	Shaanxi	CN
+Gaoyang	T	30.7661	112.5125	Hubei	CN
+Gaoyang	T	31.0994	108.6791	Chongqing	CN
+Gaoyang	T	31.2311	110.7620	Hubei	CN
+Gaoyang	T	38.6908	115.7720	Hebei	CN
+Gaoyao	T	23.0243	112.4455	Guangdong	CN
+Gaoyao	T	24.9858	102.6225	Yunnan	CN
+Gaoyi	T	32.7436	113.4565	Henan	CN
+Gaoyi	T	37.6036	114.6035	Hebei	CN
+Gaoyou	T	32.7761	119.4731	Jiangsu	CN
+Gaoyu	T	30.8212	119.6080	Zhejiang	CN
+Gaoyunshan	T	25.1690	115.5219	Jiangxi	CN
+Gaozhai	T	36.5438	101.9860	Qinghai	CN
+Gaozhou	T	28.1285	118.0740	Jiangxi	CN
+Gaozhuang	T	34.4644	108.9273	Shaanxi	CN
+Gaozi	T	32.1695	119.3019	Jiangsu	CN
+Gao’er	T	28.9235	120.5805	Zhejiang	CN

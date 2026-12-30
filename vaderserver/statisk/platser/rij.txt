@@ -1,0 +1,78 @@
+Rijeka	T	45.3267	14.4424	Primorje-Gorski kotar	HR	107964
+Rijswijk	T	52.0363	4.3250	Sydholland	NL	47299
+Rijssen	T	52.3067	6.5181	Overijssel	NL	27740
+Rijokri	T	28.5139	77.1151	Delhi	IN	19148
+Rijau	T	11.1039	5.2556	Niger	NG	16613
+Rijen	T	51.5908	4.9194	Noord-Brabant	NL	16230
+Rijkevorsel	T	51.3479	4.7605	Flandern	BE	10606
+Rijnsburg	T	52.1900	4.4417	Sydholland	NL	7990
+Rijmenam	T	51.0016	4.5841	Flandern	BE	5755
+Rijsenhout	T	52.2583	4.7139	Nordholland	NL	4400
+De Rijp	T	52.5567	4.8458	Nordholland	NL	4245
+Rijsbergen	T	51.5175	4.6972	Noord-Brabant	NL	4140
+Rijsoord	T	51.8508	4.5958	Sydholland	NL	3045
+Rijswijk	T	51.7975	5.0250	Noord-Brabant	NL	1862
+Rijpwetering	T	52.1925	4.5833	Sydholland	NL	1605
+Rijkhoven	T	50.8329	5.5150	Flandern	BE	1349
+Rijnsaterwoude	T	52.1958	4.6708	Sydholland	NL	1130
+Rijkel	T	50.8094	5.2614	Flandern	BE	758
+Rijckholt	T	50.7992	5.7319	Limburg	NL	665
+Rijbakjávrrie	s	65.4277	17.5803	Sorsele kommun	SE
+Rijbasjávrátje	s	66.2691	16.3078	Arjeplog, Arjeplogs kommun	SE
+Rijbasjávrátje	s	66.2729	16.3530	Arjeplog, Arjeplogs kommun	SE
+Rijddajiegŋa	s	67.3032	17.4317	Jokkmokk, Jokkmokks kommun	SE
+Rijddanjunjesjågåsj	a	67.2808	17.5642	Jokkmokk, Jokkmokks kommun	SE
+Rijddanjunjesjågåsj	s	67.2716	17.5506	Jokkmokk, Jokkmokks kommun	SE
+Rijddeljávrre	s	67.4279	19.3424	Gällivare kommun	SE
+Rijddeljåhkå	a	67.4333	19.4734	Gällivare kommun	SE
+Rijddom	s	66.4528	17.7982	Arjeplog, Arjeplogs kommun	SE
+Rijhkarjaevrie	s	65.7890	14.8114	Tärna, Storumans kommun	SE
+Rijkká	s	66.6216	20.5764	Jokkmokk, Jokkmokks kommun	SE
+Rijkárjávrrie	s	66.1416	15.4165	Sorsele kommun	SE
+Rijmmojåhkå	a	66.8308	20.0205	Jokkmokk, Jokkmokks kommun	SE
+Rijmojávrátj	s	66.3418	17.0782	Arjeplog, Arjeplogs kommun	SE
+Rijmojågåtj	a	66.3665	17.1278	Arjeplog, Arjeplogs kommun	SE
+Rijmojågåtj	s	66.3636	17.1170	Arjeplog, Arjeplogs kommun	SE
+Rijppajávrrie	s	65.4363	19.6086	Arvidsjaur, Arvidsjaurs kommun	SE
+Rijsiejaevrieh	s	64.4998	14.7436	Frostviken, Strömsunds kommun	SE
+Rijsjaevrie	s	65.6540	14.6700	Tärna, Storumans kommun	SE
+Rijsjjaevrie	s	65.1913	15.4584	Vilhelmina kommun	SE
+Rijsjjohke	a	65.2006	15.5214	Vilhelmina kommun	SE
+Rijsjohke	a	65.6738	14.6152	Tärna, Storumans kommun	SE
+Rijsjohke	s	65.6659	14.6163	Tärna, Storumans kommun	SE
+Rijtsemjávrre	s	67.6821	17.4535	Jokkmokk, Gällivare kommun	SE
+Rijtsemjávrátja	s	67.7545	17.5481	Gällivare kommun	SE
+Rijtsemjåhkå	a	67.7384	17.4823	Gällivare kommun	SE
+De Rijd	a	53.3334	5.7659	Friesland	NL
+De Rijn	a	52.8806	5.5027	Friesland	NL
+De Rijt	a	50.8167	4.0000	Provincie Oost-Vlaanderen, Flandern	BE
+Rijas Dīķis	s	56.5967	22.6947	Zvārdes pagasts, Saldus Rajons	LV
+Rijas Dīķis	s	56.6100	22.6842	Zvārdes pagasts, Saldus Rajons	LV
+Rijas Dīķis	s	56.7853	21.7603	Laidu pagasts, Kuldīga Municipality	LV
+Rijas Ezers	s	57.1300	25.6378	Taurenes pagasts, Cēsis kommun	LV
+Rijeka	a	43.3233	19.5772		RS
+Rijeka	a	43.9619	19.9667		RS
+Rijeka	a	45.2103	15.7725		HR
+Rijeka	a	45.2275	17.6542		HR
+Rijeka	a	45.2594	17.6661		HR
+Rijeka	a	45.4917	18.0236		HR
+Rijeka	a	45.6603	17.2758		HR
+Rijeka Dubrovačka	a	42.6678	18.0783	Dubrovnik-Neretva	HR
+Riječica	a	43.5644	19.5404		RS
+Riječica	a	44.2952	19.2480		RS
+Rijksche Wetering	a	51.8627	5.5609	Gelderland	NL
+Rijn-Schiekanaal	a	52.0500	4.3500	Sydholland	NL
+Rijsbeek	a	50.9333	5.2000	Provincie Limburg, Flandern	BE
+Rijschootbeek	a	51.2000	3.7667	Provincie Oost-Vlaanderen, Flandern	BE
+Rijtsche Loop	a	51.7333	5.4833	Noord-Brabant	NL
+Rijbak	o	65.6225	18.0878	Arjeplog, Arjeplogs kommun	SE
+Rijbake	o	65.7699	17.6750	Arjeplog, Arjeplogs kommun	SE
+Rijbas	o	66.2541	16.3224	Arjeplog, Arjeplogs kommun	SE
+Rijmojågåtj	o	66.3510	17.0635	Arjeplog, Arjeplogs kommun	SE
+Rijppaluokkta	o	65.9433	19.1282	Arvidsjaur, Arvidsjaurs kommun	SE
+Rijsiejohke	o	64.7053	15.5396	Dorotea kommun	SE
+Rijtjem	o	67.7227	17.4716	Gällivare kommun	SE
+Västra Rijtsemjåhkå	o	67.7207	17.4372	Gällivare kommun	SE
+Västra Rijtsemjåhkå	o	67.7210	17.3759	Gällivare kommun	SE
+Östra Rijtsemjåhkå	o	67.6998	17.5317	Gällivare kommun	SE
+Östra Rijtsemjåhkå	o	67.7030	17.5970	Gällivare kommun	SE

@@ -1,0 +1,1336 @@
+Sandviken	T	63.0848	21.6172	Österbotten	FI	4700	Hietalahti
+Sandved	T	55.2630	11.5217	Själland	DK	686
+Sandvika	T	59.8907	10.5277	Akershus fylke	NO
+Sandvika	T	64.4638	13.5913	Trøndelag fylke	NO
+Sandvadsbäcken	a	56.2513	15.3566	Edestad, Ronneby kommun	SE
+Sandvadsbäcken	a	57.1758	16.1499	Fliseryd, Mönsterås kommun	SE
+Sandvadsbäcken	a	58.2833	11.7200	Torp, Orust kommun	SE
+Sandvadsbäcken	a	58.4656	13.3171	Hangelösa, Götene kommun	SE
+Sandvadsdammen	s	57.9934	13.2092	Norra Säm, Herrljunga kommun	SE
+Sandvasselbäcken	a	61.1562	14.3923	Våmhus, Mora kommun	SE
+Sandvasseln	a	61.4005	14.8920	Orsa kommun	SE
+Sandvasseltjärnen	s	61.1627	14.3842	Våmhus, Mora kommun	SE
+Sandvasslan	a	61.4000	14.9167	Dalarna	SE
+Sandvatten	s	58.9741	11.4526	Skee, Strömstads kommun	SE
+Sandvattnet	s	58.8420	11.4581	Lur, Tanums kommun	SE
+Sandvik	s	56.2046	16.4180	Ås, Mörbylånga kommun	SE
+Sandvik	s	56.3739	16.3892	Södra Möckleby, Mörbylånga kommun	SE
+Sandvik	s	56.9114	18.2135	Sundre, Gotland kommun	SE
+Sandvik	s	57.4685	16.3791	Kristdala, Oskarshamns kommun	SE
+Sandvikabäcken	a	56.1704	14.9158	Asarum, Karlshamns kommun	SE
+Sandvikabäcken	a	57.9765	14.3892	Ölmstad, Jönköpings kommun	SE
+Sandvikbäcken	a	59.7698	13.3683	Sunne kommun	SE
+Sandvikbäcken	a	62.8991	15.0950	Revsund, Bräcke kommun	SE
+Sandvikbäcken	a	63.5829	14.8321	Föllinge, Krokoms kommun	SE
+Sandvikbäcken	a	64.9261	20.3211	Jörn, Skellefteå kommun	SE
+Sandvikbäcken	a	65.0305	19.1563	Norsjö kommun	SE
+Sandvikbäcken	a	65.4069	17.0203	Sorsele kommun	SE
+Sandviken	a	64.0771	19.9306	Umeå kommun	SE
+Sandviken	s	56.0130	14.5896	Mjällby, Sölvesborgs kommun	SE
+Sandviken	s	57.1715	17.0471	Högby, Borgholms kommun	SE
+Sandviken	s	57.3929	18.8498	Gammelgarn, Gotland kommun	SE
+Sandviken	s	57.5087	18.7523	Anga, Gotland kommun	SE
+Sandviken	s	57.8303	19.0629	Bunge, Gotland kommun	SE
+Sandviken	s	58.4739	14.8251	Nässja, Vadstena kommun	SE
+Sandviken	s	58.5749	12.9581	Söne, Lidköpings kommun	SE
+Sandviken	s	58.9390	14.3458	Finnerödja, Laxå kommun	SE
+Sandviken	s	59.2950	12.1356	Silbodal, Årjängs kommun	SE
+Sandviken	s	59.7665	14.3007	Färnebo, Filipstads kommun	SE
+Sandviken	s	60.4318	18.1142	Forsmark, Östhammars kommun	SE
+Sandviken	s	61.1625	17.0074	Skog, Söderhamns kommun	SE
+Sandviken	s	61.2128	15.7638	Alfta, Ovanåkers kommun	SE
+Sandviken	s	61.6834	17.3511	Rogsta, Hudiksvalls kommun	SE
+Sandviken	s	63.1821	13.4602	Undersåker, Åre kommun	SE
+Sandviken	s	64.1253	20.9352	Bygdeå, Robertsfors kommun	SE
+Sandviken	s	64.1272	20.9786	Bygdeå, Robertsfors kommun	SE
+Sandviken	s	64.8335	19.7516	Norsjö kommun	SE
+Sandviken	s	64.8711	18.0354	Lycksele kommun	SE
+Sandviken	s	65.7570	20.5689	Älvsby, Älvsbyns kommun	SE
+Sandviken	s	66.1918	23.2203	Överkalix kommun	SE
+Sandviken	s	66.2473	23.2250	Hietaniemi, Övertorneå kommun	SE
+Sandvikesjön	s	58.5925	11.8792	Färgelanda kommun	SE
+Sandviks Långtjärn	s	61.9724	16.0812	Ljusdal, Ljusdals kommun	SE
+Sandviks Långtjärn	s	61.9737	16.1182	Ljusdal, Ljusdals kommun	SE
+Sandviks-Lungan	s	61.9688	16.1036	Ljusdal, Ljusdals kommun	SE
+Sandviksbäcken	a	57.9140	13.7721	Kölingared, Ulricehamns kommun	SE
+Sandviksbäcken	a	60.5433	17.6154	Västland, Tierps kommun	SE
+Sandviksbäcken	a	63.5962	14.7754	Föllinge, Krokoms kommun	SE
+Sandviksbäcken	a	65.0082	21.3729	Byske, Skellefteå kommun	SE
+Sandviksdiket	a	63.6256	19.9585	Hörnefors, Umeå kommun	SE
+Sandviksfjorden	s	56.1528	14.9117	Hällaryd, Karlshamns kommun	SE
+Sandviksforsen	a	64.0768	19.9262	Umeå kommun	SE
+Sandviksjön	s	63.6185	14.7459	Föllinge, Krokoms kommun	SE
+Sandviksjön	s	64.6288	18.3851	Lycksele kommun	SE
+Sandvikssjön	s	58.7959	14.2250	Älgarås, Töreboda kommun	SE
+Sandvikssjön	s	59.1401	18.4011	Dalarö, Haninge kommun	SE
+Sandvikssjön	s	63.0660	18.6799	Nätra, Örnsköldsviks kommun	SE
+Sandvikssjön	s	63.5552	16.2238	Ramsele, Sollefteå kommun	SE
+Sandvikssundet	s	64.5689	21.4131	Bureå, Skellefteå kommun	SE
+Sandvikstjärnarna	s	60.7569	13.1766	Lima, Malung-Sälens kommun	SE
+Sandvikstjärnen	s	60.5993	15.9390	Vika, Falu kommun	SE
+Sandvikstjärnen	s	63.6225	19.9597	Hörnefors, Umeå kommun	SE
+Sandviksträsket	s	64.8787	18.0180	Lycksele kommun	SE
+Sandviktjärnen	s	63.7021	14.7301	Föllinge, Krokoms kommun	SE
+Sandvikån	a	62.5987	14.0467	Klövsjö, Bergs kommun	SE
+Stora Sandviken	s	66.1956	23.1995	Överkalix kommun	SE
+Sändviken	s	60.4053	17.1695	Hedesunda, Gävle kommun	SE
+Nedre Sandvann	s	59.1414	9.3329	Skien, Telemark fylke	NO
+Sandvabekken	a	59.2586	8.0668	Fyresdal, Telemark fylke	NO
+Sandvadbekken	a	59.7328	10.3839	Asker, Akershus fylke	NO
+Sandvadtjørna	s	59.5188	5.6608	Vindafjord, Rogaland fylke	NO
+Sandvann	s	58.1502	8.1507	Kristiansand, Agder fylke	NO
+Sandvann	s	58.1601	7.2235	Lyngdal, Agder fylke	NO
+Sandvann	s	58.1623	7.7184	Kristiansand, Agder fylke	NO
+Sandvann	s	58.2189	6.8000	Farsund, Agder fylke	NO
+Sandvann	s	58.3576	6.9001	Flekkefjord, Agder fylke	NO
+Sandvann	s	59.0010	9.3028	Bamble, Telemark fylke	NO
+Sandvannet	s	58.2283	7.2706	Lindesnes, Agder fylke	NO
+Sandvannet	s	58.6962	8.9628	Tvedestrand, Agder fylke	NO
+Sandvannet	s	60.4400	9.8598	Ringerike, Buskerud	NO
+Sandvannsbekken	a	58.1294	7.4206	Lindesnes, Agder fylke	NO
+Sandvannsbekken	a	59.0024	9.3072	Bamble, Telemark fylke	NO
+Sandvannsbekken	a	59.2597	11.4865	Rakkestad, Østfold fylke	NO
+Sandvannselva	a	58.6817	8.9592	Tvedestrand, Agder fylke	NO
+Sandvarmyrane	s	58.3572	6.1773	Sokndal, Rogaland fylke	NO
+Sandvassbekken	a	58.3634	7.1400	Hægebostad, Agder fylke	NO
+Sandvassbekken	a	58.7991	6.8483	Sirdal, Agder fylke	NO
+Sandvassbekken	a	58.9290	7.9086	Bygland, Agder fylke	NO
+Sandvassbekken	a	58.9842	8.9182	Gjerstad, Agder fylke	NO
+Sandvassbekken	a	59.5888	5.3483	Sveio, Vestland fylke	NO
+Sandvassbekken	a	59.8246	7.4476	Vinje, Telemark fylke	NO
+Sandvasselva	a	60.3667	9.8333	Ringerike, Buskerud	NO
+Sandvasselva	a	63.6936	8.7582	Frøya, Trøndelag fylke	NO
+Sandvasselva	a	64.0184	10.9230	Steinkjer, Trøndelag fylke	NO
+Sandvasselva	a	67.1268	14.7518	Bodø, Nordland fylke	NO
+Sandvasselva	a	68.1685	16.0757	Hamarøy, Nordland fylke	NO
+Sandvasselva	a	69.6469	30.9245	Sør-Varanger, Finnmark fylke	NO
+Sandvasslågen	a	62.4451	8.5493	Sunndal, Møre og Romsdal	NO
+Sandvassløken	s	59.1250	7.3809	Valle, Agder fylke	NO
+Sandvasslønan	s	58.7013	7.3148	Åseral, Agder fylke	NO
+Sandvassostjørna	s	63.5505	9.0764	Hitra, Trøndelag fylke	NO
+Sandvasspøyta	s	59.8985	8.3549	Tinn, Telemark fylke	NO
+Sandvasstjødn	s	58.8031	6.8534	Sirdal, Agder fylke	NO
+Sandvasstjønn	s	58.9091	8.2072	Åmli, Agder fylke	NO
+Sandvasstjønna	s	59.1046	8.6286	Nissedal, Telemark fylke	NO
+Sandvasstjønna	s	59.1300	7.8985	Fyresdal, Telemark fylke	NO
+Sandvasstjønnane	s	59.8379	7.5016	Vinje, Telemark fylke	NO
+Sandvasstjønnæ	s	58.7930	7.2484	Åseral, Agder fylke	NO
+Sandvasstjørn	s	59.7578	6.6656	Sauda, Rogaland fylke	NO
+Sandvasstjørna	s	58.5822	6.5347	Lund, Rogaland fylke	NO
+Sandvasstjørna	s	58.8027	8.5953	Åmli, Agder fylke	NO
+Sandvasstjørni	s	59.0215	7.7237	Bygland, Agder fylke	NO
+Sandvasstjørnin	s	58.7911	7.2178	Åseral, Agder fylke	NO
+Sandvassåe	a	59.9215	8.5450	Tinn, Telemark fylke	NO
+Sandvassåga	a	66.9063	14.2812	Gildeskål, Nordland fylke	NO
+Sandvassåi	a	59.0547	8.1314	Fyresdal, Telemark fylke	NO
+Sandvassånæ	a	58.7956	7.2591	Åseral, Agder fylke	NO
+Sandvassøybekken	a	62.5590	8.4628	Sunndal, Møre og Romsdal	NO
+Sandvatn	a	63.4000	-18.6667	Syd	IS
+Sandvatn	s	58.3868	7.3055	Hægebostad, Agder fylke	NO
+Sandvatn	s	58.4868	6.7782	Flekkefjord, Agder fylke	NO
+Sandvatn	s	58.6030	6.8064	Sirdal, Agder fylke	NO
+Sandvatn	s	58.6680	8.7354	Åmli, Agder fylke	NO
+Sandvatn	s	58.7035	7.7135	Bygland, Agder fylke	NO
+Sandvatn	s	58.7776	7.1822	Åseral, Agder fylke	NO
+Sandvatn	s	58.7901	6.8473	Sirdal, Agder fylke	NO
+Sandvatn	s	58.7923	7.5422	Åseral, Agder fylke	NO
+Sandvatn	s	58.7957	8.5940	Åmli, Agder fylke	NO
+Sandvatn	s	58.8349	8.4696	Åmli, Agder fylke	NO
+Sandvatn	s	58.8773	8.6863	Nissedal, Telemark fylke	NO
+Sandvatn	s	58.8781	6.7915	Sirdal, Agder fylke	NO
+Sandvatn	s	58.9056	8.2035	Åmli, Agder fylke	NO
+Sandvatn	s	58.9232	11.5596	Halden, Østfold fylke	NO
+Sandvatn	s	58.9927	8.3804	Nissedal, Telemark fylke	NO
+Sandvatn	s	58.9984	8.9051	Drangedal, Telemark fylke	NO
+Sandvatn	s	59.0485	7.3513	Valle, Agder fylke	NO
+Sandvatn	s	59.1017	8.6215	Nissedal, Telemark fylke	NO
+Sandvatn	s	59.1174	7.9031	Fyresdal, Telemark fylke	NO
+Sandvatn	s	59.2746	7.0412	Bykle, Agder fylke	NO
+Sandvatn	s	59.8062	9.0906	Tinn, Telemark fylke	NO
+Sandvatn	s	59.8690	7.2689	Vinje, Telemark fylke	NO
+Sandvatn	s	59.9194	8.5419	Tinn, Telemark fylke	NO
+Sandvatn	s	60.0559	7.4818	Vinje, Telemark fylke	NO
+Sandvatn	s	60.5724	9.3254	Nesbyen, Buskerud	NO
+Sandvatn	s	60.5896	8.7245	Ål, Buskerud	NO
+Sandvatn	s	63.3833	8.0500	Møre og Romsdal	NO
+Sandvatn	s	64.0382	-18.7415	Syd	IS
+Sandvatn	s	64.3429	-21.2253	Huvudstadsregion	IS
+Sandvatn	s	64.4301	-20.1778	Syd	IS
+Sandvatn	s	64.4667	-20.4667	Syd	IS
+Sandvatn	s	64.6273	-21.2013	Västra	IS
+Sandvatn	s	64.6333	-22.3667	Västra	IS
+Sandvatn	s	65.2999	-14.6765	Öst	IS
+Sandvatn	s	65.5096	-17.2079	Nordöst	IS
+Sandvatn	s	65.6366	-17.0967	Nordöst	IS
+Sandvatn	s	65.9624	-17.4287	Nordöst	IS
+Sandvatn	s	66.2013	-15.9518	Nordöst	IS
+Sandvatn store	s	59.1366	7.3709	Valle, Agder fylke	NO
+Sandvatn øyde	s	59.1356	7.3577	Valle, Agder fylke	NO
+Sandvatn,store	s	59.8961	8.3734	Tinn, Telemark fylke	NO
+Sandvatna	s	59.7092	6.2523	Etne, Vestland fylke	NO
+Sandvatna	s	59.8669	6.1351	Kvinnherad, Vestland fylke	NO
+Sandvatna	s	61.2167	5.3833	Hyllestad, Vestland fylke	NO
+Sandvatna	s	62.3935	5.6167	Herøy, Møre og Romsdal	NO
+Sandvatna	s	63.5490	8.8609	Hitra, Trøndelag fylke	NO
+Sandvatna	s	64.0271	10.9006	Steinkjer, Trøndelag fylke	NO
+Sandvatnet	s	58.1569	6.9021	Lyngdal, Agder fylke	NO
+Sandvatnet	s	58.2253	6.9982	Lyngdal, Agder fylke	NO
+Sandvatnet	s	58.2278	7.2702	Lindesnes, Agder fylke	NO
+Sandvatnet	s	58.3693	7.1541	Hægebostad, Agder fylke	NO
+Sandvatnet	s	58.4072	6.8786	Flekkefjord, Agder fylke	NO
+Sandvatnet	s	58.4335	7.7169	Vennesla, Agder fylke	NO
+Sandvatnet	s	58.4487	8.4114	Grimstad, Agder fylke	NO
+Sandvatnet	s	58.5372	7.2073	Hægebostad, Agder fylke	NO
+Sandvatnet	s	58.5786	6.7527	Sirdal, Agder fylke	NO
+Sandvatnet	s	58.5807	6.5420	Lund, Rogaland fylke	NO
+Sandvatnet	s	58.6019	5.9223	Bjerkreim, Rogaland fylke	NO
+Sandvatnet	s	58.6116	7.5194	Åseral, Agder fylke	NO
+Sandvatnet	s	58.6432	8.7646	Tvedestrand, Agder fylke	NO
+Sandvatnet	s	58.6938	7.3058	Åseral, Agder fylke	NO
+Sandvatnet	s	58.7887	9.1562	Risør, Agder fylke	NO
+Sandvatnet	s	58.8334	7.3606	Åseral, Agder fylke	NO
+Sandvatnet	s	58.9277	9.1208	Drangedal, Telemark fylke	NO
+Sandvatnet	s	58.9640	6.6316	Gjesdal, Rogaland fylke	NO
+Sandvatnet	s	58.9773	6.3571	Sandnes, Rogaland fylke	NO
+Sandvatnet	s	58.9944	7.2253	Valle, Agder fylke	NO
+Sandvatnet	s	59.0543	8.1157	Fyresdal, Telemark fylke	NO
+Sandvatnet	s	59.0870	8.7540	Drangedal, Telemark fylke	NO
+Sandvatnet	s	59.0873	6.3863	Sandnes, Rogaland fylke	NO
+Sandvatnet	s	59.0988	8.2853	Fyresdal, Telemark fylke	NO
+Sandvatnet	s	59.1801	6.7126	Hjelmeland, Rogaland fylke	NO
+Sandvatnet	s	59.1874	6.5528	Hjelmeland, Rogaland fylke	NO
+Sandvatnet	s	59.1891	8.8694	Drangedal, Telemark fylke	NO
+Sandvatnet	s	59.2136	5.2454	Karmøy, Rogaland fylke	NO
+Sandvatnet	s	59.2251	8.2427	Fyresdal, Telemark fylke	NO
+Sandvatnet	s	59.2277	5.3951	Bokn, Rogaland fylke	NO
+Sandvatnet	s	59.5466	6.8841	Suldal, Rogaland fylke	NO
+Sandvatnet	s	59.6667	7.0724	Suldal, Rogaland fylke	NO
+Sandvatnet	s	59.7848	6.3079	Etne, Vestland fylke	NO
+Sandvatnet	s	59.7880	8.3402	Tinn, Telemark fylke	NO
+Sandvatnet	s	59.8335	7.4656	Vinje, Telemark fylke	NO
+Sandvatnet	s	59.8574	6.4875	Etne, Vestland fylke	NO
+Sandvatnet	s	60.1716	7.0553	Ullensvang, Vestland fylke	NO
+Sandvatnet	s	61.3648	9.1164	Øystre Slidre, Innlandet fylke	NO
+Sandvatnet	s	62.1983	9.2345	Lesja, Innlandet fylke	NO
+Sandvatnet	s	62.4500	8.5000	Møre og Romsdal	NO
+Sandvatnet	s	62.4534	8.5691	Sunndal, Møre og Romsdal	NO
+Sandvatnet	s	62.5543	8.4917	Sunndal, Møre og Romsdal	NO
+Sandvatnet	s	63.3092	8.8409	Aure, Møre og Romsdal	NO
+Sandvatnet	s	63.4185	7.9158	Smøla, Møre og Romsdal	NO
+Sandvatnet	s	63.5163	8.5083	Hitra, Trøndelag fylke	NO
+Sandvatnet	s	63.5532	9.0758	Hitra, Trøndelag fylke	NO
+Sandvatnet	s	63.6861	8.4999	Frøya, Trøndelag fylke	NO
+Sandvatnet	s	63.6996	8.7472	Frøya, Trøndelag fylke	NO
+Sandvatnet	s	63.8562	10.4674	Åfjord, Trøndelag fylke	NO
+Sandvatnet	s	64.0423	10.2044	Åfjord, Trøndelag fylke	NO
+Sandvatnet	s	64.2487	10.8308	Osen, Trøndelag fylke	NO
+Sandvatnet	s	64.4346	11.2513	Namsos, Trøndelag fylke	NO
+Sandvatnet	s	64.5762	11.4288	Namsos, Trøndelag fylke	NO
+Sandvatnet	s	64.9814	11.9683	Nærøysund, Trøndelag fylke	NO
+Sandvatnet	s	66.1224	13.6962	Hemnes, Nordland fylke	NO
+Sandvatnet	s	66.8997	14.2850	Gildeskål, Nordland fylke	NO
+Sandvatnet	s	66.9602	14.0727	Gildeskål, Nordland fylke	NO
+Sandvatnet	s	67.1186	15.1948	Bodø, Nordland fylke	NO
+Sandvatnet	s	67.2096	14.9136	Bodø, Nordland fylke	NO
+Sandvatnet	s	68.0431	16.5781	Hamarøy, Nordland fylke	NO
+Sandvatnet	s	68.1600	16.0710	Hamarøy, Nordland fylke	NO
+Sandvatnet	s	69.4765	19.6403	Tromsø, Troms fylke	NO
+Sandvatnet	s	69.6271	30.8698	Sør-Varanger, Finnmark fylke	NO
+Sandvatnet	s	70.1831	19.8837	Karlsøy, Troms fylke	NO
+Sandvatnet	s	70.3721	22.7639	Alta, Finnmark fylke	NO
+Sandvatnet	s	70.6647	22.5482	Hasvik, Finnmark fylke	NO
+Sandvatnet	s	70.7772	24.5651	Måsøy, Finnmark fylke	NO
+Sandvatnet,in	s	63.5433	8.8710	Hitra, Trøndelag fylke	NO
+Sandvatnet,l	s	59.5304	5.2980	Sveio, Vestland fylke	NO
+Sandvatnet,lisle	s	59.1483	7.3884	Valle, Agder fylke	NO
+Sandvatnet,litla	s	59.0867	6.4285	Sandnes, Rogaland fylke	NO
+Sandvatnet,nedre	s	59.2669	11.5052	Rakkestad, Østfold fylke	NO
+Sandvatnet,nedre	s	60.3098	9.3058	Sigdal, Buskerud	NO
+Sandvatnet,nedre	s	64.0497	10.6953	Åfjord, Trøndelag fylke	NO
+Sandvatnet,s	s	58.7961	7.6399	Bygland, Agder fylke	NO
+Sandvatnet,store	s	66.7846	14.1827	Gildeskål, Nordland fylke	NO
+Sandvatnet,store	s	67.1122	14.6620	Beiarn, Nordland fylke	NO
+Sandvatnet,vesle	s	59.9230	8.5473	Tinn, Telemark fylke	NO
+Sandvatnet,øvre	s	59.2727	11.5245	Rakkestad, Østfold fylke	NO
+Sandvatnet,øvre	s	60.3243	9.3101	Sigdal, Buskerud	NO
+Sandvatnet,øvre	s	64.0459	10.6947	Åfjord, Trøndelag fylke	NO
+Sandvatnet,øyde	s	59.1346	7.3578	Valle, Agder fylke	NO
+Sandvatni	s	58.9719	7.4378	Bygland, Agder fylke	NO
+Sandvegelva	a	66.0825	12.7241	Leirfjord, Nordland fylke	NO
+Sandveistjønn	s	58.6145	7.5629	Åseral, Agder fylke	NO
+Sandvevatnet	s	60.0416	6.5411	Ullensvang, Vestland fylke	NO
+Sandvika	a	61.7514	6.7892	Stryn, Vestland fylke	NO
+Sandvika	s	59.9502	10.0785	Modum, Buskerud	NO
+Sandvikagrovi	a	61.1822	6.5285	Sogndal, Vestland fylke	NO
+Sandvikavatnet	s	60.4442	4.9175	Øygarden, Vestland fylke	NO
+Sandvikbekken	a	59.6644	11.5364	Aurskog-Høland, Akershus fylke	NO
+Sandvikbekken	a	60.1185	6.2799	Kvinnherad, Vestland fylke	NO
+Sandvikbekken	a	62.2722	10.4328	Tynset, Innlandet fylke	NO
+Sandvikbekken	a	62.5597	11.8716	Røros, Trøndelag fylke	NO
+Sandvikbekken	a	62.9481	8.1422	Tingvoll, Møre og Romsdal	NO
+Sandvikbekken	a	62.9694	7.3276	Hustadvika, Møre og Romsdal	NO
+Sandvikbekken	a	63.2307	8.1094	Aure, Møre og Romsdal	NO
+Sandvikbekken	a	63.4295	10.7152	Malvik, Trøndelag fylke	NO
+Sandvikbekken	a	63.5541	8.5685	Hitra, Trøndelag fylke	NO
+Sandvikbekken	a	63.7763	10.1231	Indre Fosen, Trøndelag fylke	NO
+Sandvikbekken	a	64.9452	11.4135	Nærøysund, Trøndelag fylke	NO
+Sandvikbekken	a	65.0878	12.0105	Bindal, Nordland fylke	NO
+Sandvikbekken	a	65.9083	14.3183	Hemnes, Nordland fylke	NO
+Sandvikbekken	a	65.9393	13.4055	Vefsn, Nordland fylke	NO
+Sandvikbekken	a	66.2088	13.8123	Hemnes, Nordland fylke	NO
+Sandvikbekken	a	66.2855	12.8682	Nesna, Nordland fylke	NO
+Sandvikbekken	a	69.1257	19.0828	Balsfjord, Troms fylke	NO
+Sandvikelva	a	61.2758	5.6704	Fjaler, Vestland fylke	NO
+Sandvikelva	a	62.6071	6.4736	Ålesund, Møre og Romsdal	NO
+Sandvikelva	a	62.7074	8.5601	Sunndal, Møre og Romsdal	NO
+Sandvikelva	a	62.7347	7.7164	Molde, Møre og Romsdal	NO
+Sandvikelva	a	62.7407	8.1276	Molde, Møre og Romsdal	NO
+Sandvikelva	a	63.0676	8.1227	Tingvoll, Møre og Romsdal	NO
+Sandvikelva	a	66.5500	13.5500	Nordland fylke	NO
+Sandvikelva	a	67.3295	15.1314	Fauske, Nordland fylke	NO
+Sandvikelva	a	68.9026	17.2172	Ibestad, Troms fylke	NO
+Sandvikelva	a	69.0057	16.5234	Harstad, Troms fylke	NO
+Sandvikelva	a	69.2449	18.0309	Senja, Troms fylke	NO
+Sandvikelva	a	69.5287	18.1665	Tromsø, Troms fylke	NO
+Sandvikelva	a	69.5592	17.7247	Senja, Troms fylke	NO
+Sandvikelva	a	69.6124	18.0857	Tromsø, Troms fylke	NO
+Sandviken	s	62.8793	21.2718	Österbotten	FI
+Sandviken	s	63.3834	21.2169	Vaasa, Österbotten	FI
+Sandvikevatnet	s	59.9184	6.3673	Etne, Vestland fylke	NO
+Sandvikfonna	a	62.5528	7.4216	Rauma, Møre og Romsdal	NO
+Sandvikgrova	a	62.7330	8.1099	Molde, Møre og Romsdal	NO
+Sandvikløken	a	62.8502	7.0161	Hustadvika, Møre og Romsdal	NO
+Sandvikputten	s	60.0921	10.6977	Oslo	NO
+Sandviksbekken	a	60.5034	6.8776	Ulvik, Vestland fylke	NO
+Sandvikselva	a	59.8858	10.5294	Bærum, Akershus fylke	NO
+Sandvikselva	a	62.0148	6.0154	Volda, Møre og Romsdal	NO
+Sandvikstemmen	s	59.3597	5.7024	Tysvær, Rogaland fylke	NO
+Sandvikstjønna	s	60.4472	5.7059	Vaksdal, Vestland fylke	NO
+Sandvikstjørna	s	59.4811	5.8350	Vindafjord, Rogaland fylke	NO
+Sandviksvatnet	s	61.9774	5.2922	Stad, Vestland fylke	NO
+Sandvikteppingje	s	61.8661	8.8637	Lom, Innlandet fylke	NO
+Sandviktjernet	s	59.4505	9.6701	Kongsberg, Buskerud	NO
+Sandviktjødn	s	58.2633	6.4802	Flekkefjord, Agder fylke	NO
+Sandviktjødna	s	58.2069	6.7527	Farsund, Agder fylke	NO
+Sandviktjønna	s	63.1215	7.8552	Kristiansund, Møre og Romsdal	NO
+Sandviktjønni	s	59.7880	7.2550	Vinje, Telemark fylke	NO
+Sandviktjørna	s	59.3244	6.1709	Suldal, Rogaland fylke	NO
+Sandviktjørna	s	59.3642	5.6606	Tysvær, Rogaland fylke	NO
+Sandviktjørna	s	61.6444	12.1533	Engerdal, Innlandet fylke	NO
+Sandviktjørnan	s	69.8756	18.9070	Tromsø, Troms fylke	NO
+Sandvikvannet	s	69.8743	18.8996	Tromsø, Troms fylke	NO
+Sandvikvatnan	s	66.5036	13.5135	Rødøy, Nordland fylke	NO
+Sandvikvatnet	s	59.2837	5.4930	Tysvær, Rogaland fylke	NO
+Sandvikvatnet	s	59.8126	5.1813	Bømlo, Vestland fylke	NO
+Sandvikvatnet	s	60.2400	5.0014	Øygarden, Vestland fylke	NO
+Sandvikvatnet	s	60.4433	4.9771	Øygarden, Vestland fylke	NO
+Sandvikvatnet	s	60.6126	5.3527	Alver, Vestland fylke	NO
+Sandvikvatnet	s	62.1500	5.4960	Vanylven, Møre og Romsdal	NO
+Sandvikvatnet	s	62.9812	8.1521	Tingvoll, Møre og Romsdal	NO
+Sandvikvatnet	s	69.5315	18.1867	Tromsø, Troms fylke	NO
+Sandvikvatnet	s	70.6709	23.0241	Hammerfest, Finnmark fylke	NO
+Sandvikvatnet	s	70.7114	22.7898	Hasvik, Finnmark fylke	NO
+Sandvikvatnet	s	71.0747	28.2451	Gamvik, Finnmark fylke	NO
+Sandvodlaupet	a	59.4397	7.1405	Bykle, Agder fylke	NO
+Sandvollbekken	a	66.3738	14.5670	Rana, Nordland fylke	NO
+Sandvotni	s	58.5573	6.3778	Lund, Rogaland fylke	NO
+Sandvågelva	a	67.9194	15.0513	Steigen, Nordland fylke	NO
+Øvre Sandvann	s	59.1482	9.3322	Skien, Telemark fylke	NO
+Lilla Sandvad	o	59.3648	15.6561	Götlunda, Arboga kommun	SE
+Lilla Sandvik	o	56.2141	14.3004	Oppmanna, Kristianstads kommun	SE
+Lilla Sandvik	o	57.4525	12.6704	Skene, Marks kommun	SE
+Lilla Sandvik	o	58.1898	15.6336	Vårdnäs, Linköpings kommun	SE
+Lilla Sandvik	o	58.5420	15.6248	Stjärnorp, Linköpings kommun	SE
+Lilla Sandvik	o	59.6858	14.7696	Järnboås, Nora kommun	SE
+Lilla Sandviken	o	58.2353	16.4162	Hannäs, Åtvidabergs kommun	SE
+Lilla Sandviken	o	58.3009	11.7297	Torp, Orust kommun	SE
+Lilla Sandviken	o	59.4782	16.1681	Munktorp, Köpings kommun	SE
+Norra Sandvik	o	59.4498	14.7262	Viker, Nora kommun	SE
+Norra Sandvik	o	61.9855	16.0527	Ljusdal, Ljusdals kommun	SE
+Norra Sandviken	o	59.8681	12.0258	Skillingmark, Eda kommun	SE
+Sandvad	o	56.4561	13.1315	Ränneslöv, Laholms kommun	SE
+Sandvad	o	57.5507	12.5439	Hyssna, Marks kommun	SE
+Sandvad	o	57.5559	12.5079	Hyssna, Marks kommun	SE
+Sandvad	o	57.7993	12.9822	Fristad, Borås kommun	SE
+Sandvad	o	59.1260	15.5232	Asker, Örebro kommun	SE
+Sandvad	o	59.8246	15.6588	Skinnskatteberg, Skinnskattebergs kommun	SE
+Sandvad	o	60.5039	17.5599	Västland, Tierps kommun	SE
+Sandvad	o	60.5487	17.8851	Hållnäs, Tierps kommun	SE
+Sandvadet	o	56.6159	15.6729	Vissefjärda, Emmaboda kommun	SE
+Sandvadet	o	57.2924	13.0415	Mårdaklev, Svenljunga kommun	SE
+Sandvadet	o	57.7763	12.1757	Lerum, Lerums kommun	SE
+Sandvadet	o	57.8508	11.9859	Rödbo, Göteborgs kommun	SE
+Sandvadet	o	58.0648	12.6971	Bergstena, Vårgårda kommun	SE
+Sandvadet	o	58.1122	14.1500	Brandstorp, Habo kommun	SE
+Sandvadet	o	58.1922	11.8138	Myckleby, Orust kommun	SE
+Sandvadet	o	58.2037	12.3903	Väne-Åsaka, Trollhättan kommun	SE
+Sandvadet	o	58.2180	12.9901	Önum, Vara kommun	SE
+Sandvadet	o	58.2360	12.4878	Väne-Åsaka, Trollhättan kommun	SE
+Sandvadet	o	58.2413	13.3029	Norra Vånga, Vara kommun	SE
+Sandvadet	o	58.4343	14.1852	Tibro kommun	SE
+Sandvadet	o	58.4429	14.4422	Brevik, Karlsborgs kommun	SE
+Sandvadet	o	58.4607	11.3256	Tossene, Sotenäs kommun	SE
+Sandvadet	o	58.4728	13.9940	Locketorp, Skövde kommun	SE
+Sandvadet	o	59.0624	11.1821	Hogdal, Strömstads kommun	SE
+Sandvadet	o	59.5340	14.9847	Nora kommun	SE
+Sandvadshagen	o	58.1802	13.2206	Larv, Vara kommun	SE
+Sandvadsåsen	o	58.0688	12.1029	Västerlanda, Lilla Edets kommun	SE
+Sandvall	o	58.5560	11.9347	Färgelanda kommun	SE
+Sandvalla	o	61.7425	17.1198	Hudiksvall, Hudiksvalls kommun	SE
+Sandvallen	o	62.1933	13.7742	Linsell, Härjedalens kommun	SE
+Sandvallsäng	o	57.4953	12.6389	Skene, Marks kommun	SE
+Sandvarp	o	62.8168	18.0391	Nora, Kramfors kommun	SE
+Sandvarp	o	62.8362	18.2293	Nora, Kramfors kommun	SE
+Sandvarpet	o	58.0678	16.7208	Östra Ed, Valdemarsviks kommun	SE
+Sandvarpet	o	61.6047	17.1836	Njutånger, Hudiksvalls kommun	SE
+Sandvarpsudden	o	65.3266	17.9635	Sorsele kommun	SE
+Sandvik	o	56.1727	14.9161	Asarum, Karlshamns kommun	SE
+Sandvik	o	56.1747	15.3247	Edestad, Ronneby kommun	SE
+Sandvik	o	56.5534	16.2411	Hagby, Kalmar kommun	SE
+Sandvik	o	56.6316	15.2394	Linneryd, Tingsryds kommun	SE
+Sandvik	o	56.6598	14.8161	Jät, Växjö kommun	SE
+Sandvik	o	56.7127	14.7570	Kalvsvik, Växjö kommun	SE
+Sandvik	o	56.8013	14.9574	Tegnaby, Växjö kommun	SE
+Sandvik	o	56.8557	14.3065	Hjortsberga, Alvesta kommun	SE
+Sandvik	o	56.9244	14.8579	Gårdsby, Växjö kommun	SE
+Sandvik	o	56.9321	13.7982	Berga, Ljungby kommun	SE
+Sandvik	o	56.9791	13.5410	Södra Unnaryd, Hylte kommun	SE
+Sandvik	o	57.0117	14.6886	Ormesberga, Växjö kommun	SE
+Sandvik	o	57.0375	13.7045	Ås, Gislaveds kommun	SE
+Sandvik	o	57.0591	14.3711	Mistelås, Alvesta kommun	SE
+Sandvik	o	57.0697	16.8589	Persnäs, Borgholms kommun	SE
+Sandvik	o	57.0715	16.8336	Borgholms kommun	SE
+Sandvik	o	57.0927	14.6072	Berg, Växjö kommun	SE
+Sandvik	o	57.1007	15.1655	Nottebäck, Uppvidinge kommun	SE
+Sandvik	o	57.1752	13.1664	Sandvik, Gislaveds kommun	SE
+Sandvik	o	57.2218	14.7826	Asa, Växjö kommun	SE
+Sandvik	o	57.2231	16.4799	Döderhult, Oskarshamns kommun	SE
+Sandvik	o	57.2268	14.6452	Hultsjö, Sävsjö kommun	SE
+Sandvik	o	57.2317	14.3841	Nydala, Värnamo kommun	SE
+Sandvik	o	57.2653	14.8032	Fröderyd, Vetlanda kommun	SE
+Sandvik	o	57.2865	16.3401	Döderhult, Oskarshamns kommun	SE
+Sandvik	o	57.3638	16.2902	Kristdala, Oskarshamns kommun	SE
+Sandvik	o	57.3711	16.6338	Misterhult, Oskarshamns kommun	SE
+Sandvik	o	57.3985	16.3624	Misterhult, Oskarshamns kommun	SE
+Sandvik	o	57.4076	12.5740	Surteby-Kattunga, Marks kommun	SE
+Sandvik	o	57.4719	16.5832	Misterhult, Oskarshamns kommun	SE
+Sandvik	o	57.4726	16.3826	Kristdala, Oskarshamns kommun	SE
+Sandvik	o	57.5494	16.1821	Tuna, Vimmerby kommun	SE
+Sandvik	o	57.5588	15.5563	Hässleby, Eksjö kommun	SE
+Sandvik	o	57.6367	11.7786	Styrsö, Göteborgs kommun	SE
+Sandvik	o	57.6653	15.1042	Hult, Eksjö kommun	SE
+Sandvik	o	57.6981	11.7619	Torslanda, Göteborgs kommun	SE
+Sandvik	o	57.7025	14.2631	Rogberga, Jönköpings kommun	SE
+Sandvik	o	57.7121	14.1797	Barnarp, Jönköpings kommun	SE
+Sandvik	o	57.7276	12.4674	Bollebygd, Bollebygds kommun	SE
+Sandvik	o	57.7833	16.5171	Törnsfall, Västerviks kommun	SE
+Sandvik	o	57.7969	12.9810	Fristad, Borås kommun	SE
+Sandvik	o	57.7972	11.8155	Harestad, Kungälvs kommun	SE
+Sandvik	o	57.8038	14.5301	Järsnäs, Jönköpings kommun	SE
+Sandvik	o	57.8165	13.8522	Bottnaryd, Jönköpings kommun	SE
+Sandvik	o	57.8429	12.5473	Hemsjö, Alingsås kommun	SE
+Sandvik	o	57.8528	12.4522	Hemsjö, Alingsås kommun	SE
+Sandvik	o	57.8595	14.5062	Haurida, Aneby kommun	SE
+Sandvik	o	57.8629	15.1917	Sund, Ydre kommun	SE
+Sandvik	o	57.8759	14.2978	Skärstad, Jönköpings kommun	SE
+Sandvik	o	57.8807	16.5777	Lofta, Västerviks kommun	SE
+Sandvik	o	57.8904	16.7008	Loftahammar, Västerviks kommun	SE
+Sandvik	o	57.8944	12.8631	Nårunga, Vårgårda kommun	SE
+Sandvik	o	57.9051	16.5419	Lofta, Västerviks kommun	SE
+Sandvik	o	57.9089	13.5351	Blidsberg, Ulricehamns kommun	SE
+Sandvik	o	57.9103	13.7643	Kölingared, Ulricehamns kommun	SE
+Sandvik	o	57.9372	12.4360	Alingsås kommun	SE
+Sandvik	o	57.9592	15.9344	Hycklinge, Kinda kommun	SE
+Sandvik	o	57.9760	14.4960	Gränna, Jönköpings kommun	SE
+Sandvik	o	57.9769	14.3965	Ölmstad, Jönköpings kommun	SE
+Sandvik	o	58.0200	15.0670	Säby, Tranås kommun	SE
+Sandvik	o	58.0928	11.4946	Mollösund, Orust kommun	SE
+Sandvik	o	58.1142	15.6231	Tjärstad, Kinda kommun	SE
+Sandvik	o	58.1491	15.1904	Åsbo, Boxholms kommun	SE
+Sandvik	o	58.1917	16.6357	Ringarum, Valdemarsviks kommun	SE
+Sandvik	o	58.1964	15.5917	Vårdnäs, Linköpings kommun	SE
+Sandvik	o	58.2132	15.6727	Vårdnäs, Linköpings kommun	SE
+Sandvik	o	58.2403	11.5128	Dragsmark, Uddevalla kommun	SE
+Sandvik	o	58.2502	11.8159	Myckleby, Orust kommun	SE
+Sandvik	o	58.2660	14.9146	Rinna, Boxholms kommun	SE
+Sandvik	o	58.2840	15.5142	Nykil, Linköpings kommun	SE
+Sandvik	o	58.3021	16.8703	Sankt Anna, Söderköpings kommun	SE
+Sandvik	o	58.3131	15.8751	Grebo, Åtvidabergs kommun	SE
+Sandvik	o	58.3473	15.1606	Mjölby kommun	SE
+Sandvik	o	58.3608	11.4079	Bro, Lysekils kommun	SE
+Sandvik	o	58.3687	11.6152	Skredsvik, Uddevalla kommun	SE
+Sandvik	o	58.4170	11.4318	Bro, Lysekils kommun	SE
+Sandvik	o	58.4242	15.4677	Kärna, Linköpings kommun	SE
+Sandvik	o	58.4422	16.7923	Rönö, Norrköpings kommun	SE
+Sandvik	o	58.4630	11.7525	Foss, Munkedals kommun	SE
+Sandvik	o	58.5395	15.6234	Stjärnorp, Linköpings kommun	SE
+Sandvik	o	58.5495	12.0262	Ödeborg, Färgelanda kommun	SE
+Sandvik	o	58.5586	11.2465	Kville, Tanums kommun	SE
+Sandvik	o	58.5605	11.6579	Svarteborg, Munkedals kommun	SE
+Sandvik	o	58.6274	16.7428	Kvarsebo, Norrköpings kommun	SE
+Sandvik	o	58.6963	15.4055	Tjällmo, Motala kommun	SE
+Sandvik	o	58.7963	17.4085	Bälinge, Nyköpings kommun	SE
+Sandvik	o	58.7970	14.2253	Älgarås, Töreboda kommun	SE
+Sandvik	o	58.8083	17.8501	Torö, Nynäshamns kommun	SE
+Sandvik	o	58.8134	16.0653	Skedevi, Finspångs kommun	SE
+Sandvik	o	58.8374	16.5355	Björkvik, Katrineholms kommun	SE
+Sandvik	o	58.8518	17.5339	Trosa-Vagnhärad, Trosa kommun	SE
+Sandvik	o	58.8877	16.2861	Stora Malm, Katrineholms kommun	SE
+Sandvik	o	58.8910	15.5184	Bo, Hallsbergs kommun	SE
+Sandvik	o	58.8910	16.1215	Östra Vingåker, Katrineholms kommun	SE
+Sandvik	o	58.9125	16.4402	Bettna, Flens kommun	SE
+Sandvik	o	58.9131	17.5940	Trosa-Vagnhärad, Trosa kommun	SE
+Sandvik	o	58.9250	17.7357	Sorunda, Nynäshamns kommun	SE
+Sandvik	o	58.9469	17.2131	Ludgo, Nyköpings kommun	SE
+Sandvik	o	58.9635	17.6131	Hölö, Södertälje kommun	SE
+Sandvik	o	58.9667	15.9184	Västra Vingåker, Vingåkers kommun	SE
+Sandvik	o	58.9887	16.9197	Ripsa, Nyköpings kommun	SE
+Sandvik	o	59.0150	11.1281	Hogdal, Strömstads kommun	SE
+Sandvik	o	59.0392	17.1197	Björnlunda, Gnesta kommun	SE
+Sandvik	o	59.0531	14.6363	Skagershult, Laxå kommun	SE
+Sandvik	o	59.0629	18.4416	Ornö, Haninge kommun	SE
+Sandvik	o	59.0712	16.3819	Floda, Katrineholms kommun	SE
+Sandvik	o	59.0724	15.2735	Ekeby, Kumla kommun	SE
+Sandvik	o	59.0820	16.5414	Mellösa, Flens kommun	SE
+Sandvik	o	59.1009	15.0052	Hardemo, Kumla kommun	SE
+Sandvik	o	59.1182	16.7830	Hyltinge, Flens kommun	SE
+Sandvik	o	59.1258	15.5188	Asker, Örebro kommun	SE
+Sandvik	o	59.1852	14.0613	Visnum, Kristinehamns kommun	SE
+Sandvik	o	59.2156	16.9246	Länna, Strängnäs kommun	SE
+Sandvik	o	59.2290	17.0942	Åker, Strängnäs kommun	SE
+Sandvik	o	59.2711	16.5039	Husby-Rekarne, Eskilstuna kommun	SE
+Sandvik	o	59.2947	15.7737	Götlunda, Arboga kommun	SE
+Sandvik	o	59.3029	17.2431	Toresund, Strängnäs kommun	SE
+Sandvik	o	59.3416	17.5034	Adelsö, Ekerö kommun	SE
+Sandvik	o	59.4046	17.7657	Järfälla kommun	SE
+Sandvik	o	59.4127	17.6122	Färentuna, Ekerö kommun	SE
+Sandvik	o	59.4187	17.5526	Munsö, Ekerö kommun	SE
+Sandvik	o	59.4356	17.5916	Låssa, Upplands-Bro kommun	SE
+Sandvik	o	59.5603	17.0950	Vallby, Enköpings kommun	SE
+Sandvik	o	59.5688	17.4308	Övergran, Håbo kommun	SE
+Sandvik	o	59.5801	17.8217	Norrsunda, Sigtuna kommun	SE
+Sandvik	o	59.6155	18.3435	Össeby-Garn, Vallentuna kommun	SE
+Sandvik	o	59.6523	15.2038	Lindesberg, Lindesbergs kommun	SE
+Sandvik	o	59.6630	17.5233	Häggeby, Håbo kommun	SE
+Sandvik	o	59.7755	14.2973	Färnebo, Filipstads kommun	SE
+Sandvik	o	59.9261	17.9144	Rasbo, Uppsala kommun	SE
+Sandvik	o	60.0176	13.3200	Ekshärad, Hagfors kommun	SE
+Sandvik	o	60.1870	17.0116	Nora, Heby kommun	SE
+Sandvik	o	60.2149	18.5375	Harg, Östhammars kommun	SE
+Sandvik	o	60.2765	18.4159	Börstil, Östhammars kommun	SE
+Sandvik	o	60.3262	15.4553	Silvberg, Säters kommun	SE
+Sandvik	o	60.7106	17.2552	Gävle kommun	SE
+Sandvik	o	60.7823	16.9101	Valbo, Gävle kommun	SE
+Sandvik	o	61.9667	16.0333	Ljusdals kommun	SE
+Sandvik	o	62.5270	15.9209	Borgsjö, Ånge kommun	SE
+Sandvik	o	63.7128	20.3716	Umeå kommun	SE
+Sandvik	o	64.6314	18.3881	Lycksele kommun	SE
+Sandvik	o	64.7041	15.4866	Dorotea kommun	SE
+Sandvik	o	64.7698	19.8019	Norsjö kommun	SE
+Sandvik	o	65.2512	16.8172	Stensele, Storumans kommun	SE
+Sandvik	o	65.7291	15.3039	Tärna, Storumans kommun	SE
+Sandvik	o	65.7363	23.7639	Nedertorneå, Haparanda kommun	SE
+Sandvik	o	65.9833	18.2217	Arjeplog, Arjeplogs kommun	SE
+Sandvikanäs	o	57.6702	15.1085	Hult, Eksjö kommun	SE
+Sandvikdalen	o	62.5889	14.0630	Klövsjö, Bergs kommun	SE
+Sandviken	o	56.0236	14.6096	Mjällby, Sölvesborgs kommun	SE
+Sandviken	o	56.4885	15.0494	Södra Sandsjö, Tingsryds kommun	SE
+Sandviken	o	57.1399	13.1868	Södra Hestra, Gislaveds kommun	SE
+Sandviken	o	57.7676	16.0356	Locknevi, Vimmerby kommun	SE
+Sandviken	o	57.8202	16.3368	Hallingeberg, Västerviks kommun	SE
+Sandviken	o	57.8258	16.5563	Lofta, Västerviks kommun	SE
+Sandviken	o	57.9141	16.2599	Gamleby, Västerviks kommun	SE
+Sandviken	o	57.9142	15.6319	Kisa, Kinda kommun	SE
+Sandviken	o	57.9152	15.7662	Horn, Kinda kommun	SE
+Sandviken	o	58.0161	16.6755	Östra Ed, Valdemarsviks kommun	SE
+Sandviken	o	58.0454	16.4883	Västra Ed, Västerviks kommun	SE
+Sandviken	o	58.0935	12.3523	Hålanda, Ale kommun	SE
+Sandviken	o	58.1021	14.9960	Säby, Tranås kommun	SE
+Sandviken	o	58.1977	15.8919	Åtvid, Åtvidabergs kommun	SE
+Sandviken	o	58.2589	12.0981	Hjärtum, Lilla Edets kommun	SE
+Sandviken	o	58.3155	11.5199	Lyse, Lysekils kommun	SE
+Sandviken	o	58.4245	16.3093	Drothem, Söderköpings kommun	SE
+Sandviken	o	58.5235	16.8336	Jonsberg, Norrköpings kommun	SE
+Sandviken	o	58.5344	16.2294	Norrköping, Norrköpings kommun	SE
+Sandviken	o	58.5667	12.9870	Skalunda, Lidköpings kommun	SE
+Sandviken	o	58.5918	13.1815	Sunnersberg, Lidköpings kommun	SE
+Sandviken	o	58.6018	11.8582	Hede, Färgelanda kommun	SE
+Sandviken	o	58.6138	16.0713	Norrköping, Norrköpings kommun	SE
+Sandviken	o	58.6141	13.1853	Otterstad, Lidköpings kommun	SE
+Sandviken	o	58.6252	15.1351	Kristberg, Motala kommun	SE
+Sandviken	o	58.6417	13.0769	Otterstad, Lidköpings kommun	SE
+Sandviken	o	58.7120	15.9824	Risinge, Finspångs kommun	SE
+Sandviken	o	58.7184	14.7398	Hammar, Askersunds kommun	SE
+Sandviken	o	58.7508	12.4042	Gunnarsnäs, Melleruds kommun	SE
+Sandviken	o	58.7533	14.4030	Undenäs, Karlsborgs kommun	SE
+Sandviken	o	58.7723	15.8106	Risinge, Finspångs kommun	SE
+Sandviken	o	58.8210	12.2125	Bäcke, Bengtsfors kommun	SE
+Sandviken	o	58.8517	14.6514	Askersund, Askersunds kommun	SE
+Sandviken	o	58.9135	15.8835	Skedevi, Finspångs kommun	SE
+Sandviken	o	58.9342	14.3664	Finnerödja, Laxå kommun	SE
+Sandviken	o	58.9365	12.2722	Steneby, Bengtsfors kommun	SE
+Sandviken	o	58.9878	15.7344	Västra Vingåker, Vingåkers kommun	SE
+Sandviken	o	59.0150	12.2749	Laxarby, Bengtsfors kommun	SE
+Sandviken	o	59.0252	13.0473	Botilsäter, Säffle kommun	SE
+Sandviken	o	59.0476	15.3571	Svennevad, Hallsbergs kommun	SE
+Sandviken	o	59.0578	17.7027	Grödinge, Botkyrka kommun	SE
+Sandviken	o	59.0811	12.9057	Säffle kommun	SE
+Sandviken	o	59.1018	12.6028	Mo, Åmåls kommun	SE
+Sandviken	o	59.1575	12.8871	Säffle kommun	SE
+Sandviken	o	59.2340	11.9958	Blomskog, Årjängs kommun	SE
+Sandviken	o	59.2442	18.5757	Ingarö, Värmdö kommun	SE
+Sandviken	o	59.2647	11.8540	Trankil, Årjängs kommun	SE
+Sandviken	o	59.2716	17.4814	Ytterenhörna, Södertälje kommun	SE
+Sandviken	o	59.3306	14.5668	Karlskoga kommun	SE
+Sandviken	o	59.3374	13.8070	Väse, Karlstads kommun	SE
+Sandviken	o	59.3574	18.4577	Värmdö kommun	SE
+Sandviken	o	59.3727	18.6361	Djurö, Värmdö kommun	SE
+Sandviken	o	59.3845	13.9332	Ölme, Kristinehamns kommun	SE
+Sandviken	o	59.4216	14.0827	Ölme, Kristinehamns kommun	SE
+Sandviken	o	59.4307	13.0854	Grums kommun	SE
+Sandviken	o	59.4496	18.3037	Österåker, Österåkers kommun	SE
+Sandviken	o	59.4534	18.1504	Östra Ryd, Österåkers kommun	SE
+Sandviken	o	59.4740	16.1718	Munktorp, Köpings kommun	SE
+Sandviken	o	59.4899	18.3365	Österåker, Österåkers kommun	SE
+Sandviken	o	59.5022	11.8639	Töcksmark, Årjängs kommun	SE
+Sandviken	o	59.5196	13.6420	Alster, Karlstads kommun	SE
+Sandviken	o	59.5320	18.6896	Ljusterö, Österåkers kommun	SE
+Sandviken	o	59.5371	14.1647	Lungsund, Storfors kommun	SE
+Sandviken	o	59.5587	12.7192	Högerud, Arvika kommun	SE
+Sandviken	o	59.5881	18.7977	Blidö, Norrtälje kommun	SE
+Sandviken	o	59.5973	13.1888	Frykerud, Kils kommun	SE
+Sandviken	o	59.6011	18.9073	Blidö, Norrtälje kommun	SE
+Sandviken	o	59.6133	12.8547	Brunskog, Arvika kommun	SE
+Sandviken	o	59.6249	18.6704	Länna, Norrtälje kommun	SE
+Sandviken	o	59.6475	11.9021	Östervallskog, Årjängs kommun	SE
+Sandviken	o	59.7461	13.3743	Östra Ämtervik, Sunne kommun	SE
+Sandviken	o	59.7480	18.6442	Frötuna, Norrtälje kommun	SE
+Sandviken	o	59.7521	14.4413	Grythyttan, Hällefors kommun	SE
+Sandviken	o	59.7645	13.7008	Älvsbacka, Karlstads kommun	SE
+Sandviken	o	59.7657	18.8869	Rådmansö, Norrtälje kommun	SE
+Sandviken	o	59.7905	18.9395	Vätö, Norrtälje kommun	SE
+Sandviken	o	59.7931	14.7355	Hjulsjö, Hällefors kommun	SE
+Sandviken	o	59.8419	18.8802	Roslags-Bro, Norrtälje kommun	SE
+Sandviken	o	59.8516	18.1187	Almunge, Uppsala kommun	SE
+Sandviken	o	59.8678	16.4218	Fläckebo, Sala kommun	SE
+Sandviken	o	59.8925	12.8946	Gräsmark, Sunne kommun	SE
+Sandviken	o	59.9233	16.5409	Sala kommun	SE
+Sandviken	o	59.9462	16.0974	Karbenning, Norbergs kommun	SE
+Sandviken	o	59.9824	18.8769	Väddö, Norrtälje kommun	SE
+Sandviken	o	59.9885	13.8113	Gustav Adolf, Hagfors kommun	SE
+Sandviken	o	60.0253	17.5702	Björklinge, Uppsala kommun	SE
+Sandviken	o	60.1375	17.3031	Harbo, Heby kommun	SE
+Sandviken	o	60.2157	14.9815	Grangärde, Ludvika kommun	SE
+Sandviken	o	60.3112	16.4194	By, Avesta kommun	SE
+Sandviken	o	60.4289	16.2303	Husby, Hedemora kommun	SE
+Sandviken	o	60.5396	17.6124	Västland, Tierps kommun	SE
+Sandviken	o	60.5426	14.8259	Floda, Gagnefs kommun	SE
+Sandviken	o	60.5876	15.7426	Vika, Falu kommun	SE
+Sandviken	o	60.6053	16.7880	Sandviken, Sandvikens kommun	SE
+Sandviken	o	60.9944	15.4652	Rättvik, Rättviks kommun	SE
+Sandviken	o	61.8536	12.2178	Idre, Älvdalens kommun	SE
+Sandviken	o	62.3599	13.7568	Hede, Härjedalens kommun	SE
+Sandviken	o	62.8899	18.2938	Nordingrå, Kramfors kommun	SE
+Sandviken	o	62.9065	15.0833	Revsund, Bräcke kommun	SE
+Sandviken	o	62.9576	17.7204	Gudmundrå, Kramfors kommun	SE
+Sandviken	o	63.0669	18.6907	Nätra, Örnsköldsviks kommun	SE
+Sandviken	o	63.1457	14.2616	Marby, Åre kommun	SE
+Sandviken	o	63.1522	14.5880	Frösö, Östersunds kommun	SE
+Sandviken	o	63.5592	16.2360	Ramsele, Sollefteå kommun	SE
+Sandviken	o	63.6121	14.7790	Föllinge, Krokoms kommun	SE
+Sandviken	o	63.7771	15.5658	Hammerdal, Strömsunds kommun	SE
+Sandviken	o	63.8885	13.0239	Kall, Åre kommun	SE
+Sandviken	o	64.5380	21.0193	Bureå, Skellefteå kommun	SE
+Sandviken	o	64.7661	21.2673	Skellefteå kommun	SE
+Sandviken	o	65.0042	21.3629	Byske, Skellefteå kommun	SE
+Sandviken	o	65.7701	19.3945	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandviken	o	65.7990	23.4097	Nederkalix, Kalix kommun	SE
+Sandviken	o	65.8180	23.1593	Nederkalix, Kalix kommun	SE
+Sandviken	o	66.0215	21.9398	Råneå, Luleå kommun	SE
+Sandviken	o	66.2848	22.9231	Överkalix kommun	SE
+Sandviken	o	66.6266	16.2214	Arjeplog, Arjeplogs kommun	SE
+Sandviken	o	66.6541	22.6212	Överkalix kommun	SE
+Sandvikhön	o	63.6042	14.8383	Föllinge, Krokoms kommun	SE
+Sandviks kvarn	o	57.0726	16.8602	Persnäs, Borgholms kommun	SE
+Sandviksbacken	o	65.9091	22.6159	Töre, Kalix kommun	SE
+Sandviksbacken	o	65.9096	22.5700	Råneå, Kalix kommun	SE
+Sandviksbaden	o	59.0088	15.2222	Hallsberg, Hallsbergs kommun	SE
+Sandviksbodarna	o	62.8533	15.7051	Nyhem, Bräcke kommun	SE
+Sandviksgärdet	o	58.6775	16.1968	Kvillinge, Norrköpings kommun	SE
+Sandvikshult	o	58.1177	15.5439	Tjärstad, Kinda kommun	SE
+Sandviksjö	o	63.6333	14.7333	Krokoms kommun	SE
+Sandviksjön	o	63.6375	14.7353	Föllinge, Krokoms kommun	SE
+Sandvikslyckan	o	56.7100	14.7480	Kalvsvik, Växjö kommun	SE
+Sandviksmon	o	64.4596	15.9828	Dorotea kommun	SE
+Sandviksmoren	o	64.5667	21.3833	Skellefteå kommun	SE
+Sandviksstugan	o	58.9843	16.9037	Ripsa, Nyköpings kommun	SE
+Sandvikstorp	o	58.7773	16.4018	Kila, Nyköpings kommun	SE
+Sandvikstorp	o	59.2140	16.9102	Länna, Strängnäs kommun	SE
+Sandvikstorp	o	59.4465	14.7330	Viker, Nora kommun	SE
+Sandvikstorp	o	59.6782	14.9188	Järnboås, Nora kommun	SE
+Sandvikstorpet	o	56.1443	14.8440	Karlshamn, Karlshamns kommun	SE
+Sandvikstugan	o	57.5723	16.0427	Tuna, Vimmerby kommun	SE
+Sandviksudden	o	59.1651	18.6519	Nämdö, Värmdö kommun	SE
+Sandviksudden	o	60.1511	15.2201	Ludvika kommun	SE
+Sandviksås	o	57.8914	12.8583	Tämta, Borås kommun	SE
+Sandvreta	o	60.3219	18.1830	Börstil, Östhammars kommun	SE
+Sandvreten	o	59.3313	16.6901	Kjula, Eskilstuna kommun	SE
+Sandvreten	o	59.3467	16.5096	Eskilstuna kommun	SE
+Sandvreten	o	59.4120	18.1771	Östra Ryd, Vaxholms kommun	SE
+Sandvreten	o	59.5336	18.2272	Össeby-Garn, Vallentuna kommun	SE
+Sandvreten	o	59.5354	17.5073	Kalmar, Håbo kommun	SE
+Sandvreten	o	59.6375	17.7844	Odensala, Sigtuna kommun	SE
+Sandvreten	o	59.6996	18.4094	Rö, Norrtälje kommun	SE
+Sandvreten	o	59.7422	17.1501	Långtora, Enköpings kommun	SE
+Sandvreten	o	59.8035	17.9073	Lagga, Knivsta kommun	SE
+Sandvreten	o	59.8048	17.2157	Nysätra, Enköpings kommun	SE
+Sandvreten	o	59.9168	17.1129	Vittinge, Heby kommun	SE
+Sandvreten	o	59.9377	17.1808	Järlåsa, Uppsala kommun	SE
+Sandvreten	o	60.0984	16.8617	Nora, Heby kommun	SE
+Sandvreten	o	61.1228	16.8070	Skog, Söderhamns kommun	SE
+Sandvången	o	55.6038	14.2741	Gladsax, Simrishamns kommun	SE
+Stora Sandvad	o	59.3636	15.6575	Götlunda, Arboga kommun	SE
+Stora Sandvik	o	56.2194	14.2822	Oppmanna, Kristianstads kommun	SE
+Stora Sandviken	o	58.2347	16.4182	Hannäs, Åtvidabergs kommun	SE
+Stora Sandviken	o	58.3009	11.7351	Torp, Orust kommun	SE
+Södra Sandvad	o	59.2625	15.3122	Örebro kommun	SE
+Södra Sandvik	o	57.5357	16.3806	Hjorted, Västerviks kommun	SE
+Södra Sandvik	o	57.7955	12.9762	Fristad, Borås kommun	SE
+Södra Sandvik	o	59.4389	14.7225	Viker, Nora kommun	SE
+Södra Sandvik	o	61.9731	16.0464	Ljusdal, Ljusdals kommun	SE
+Södra Sandviken	o	59.8643	12.0234	Skillingmark, Eda kommun	SE
+Södra Sandviken	o	65.6132	18.6967	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Sandvik	o	64.8980	16.6931	Vilhelmina kommun	SE
+Östra Sandvik	o	64.8922	16.7213	Vilhelmina kommun	SE
+Sandve	o	59.1753	5.1959	Karmøy, Rogaland fylke	NO	326
+Sandvad	o	55.8033	9.4590	Vejle Kommune, Syddanmark	DK
+Sandvad	o	55.9085	9.4414	Hedensted Kommune, Mittjylland	DK
+Sandvad	o	55.9833	9.7167	Horsens Kommune, Mittjylland	DK
+Sandvatn	o	58.4833	6.8000	Flekkefjord, Agder fylke	NO
+Sandvig	o	55.0598	12.1180	Vordingborg Kommune, Själland	DK
+Sandvig	o	55.2868	14.7851	Bornholm Kommune, Huvudstadsregionen	DK
+Sandviga	o	58.4388	8.7779	Arendal, Agder fylke	NO
+Sandvik	o	60.3556	5.6914	Samnanger, Vestland fylke	NO
+Sandvik	o	62.1667	5.4500	Vanylven, Møre og Romsdal	NO
+Sandvik	o	63.4958	23.6191	Jakobstadsregionen, Österbotten	FI
+Sandvik	o	65.9411	13.4044	Vefsn, Nordland fylke	NO
+Sandvik	o	66.8167	13.7000	Meløy, Nordland fylke	NO
+Sandvik	o	69.5297	18.1550	Tromsø, Troms fylke	NO
+Sandvik,yt	o	70.3276	25.1658	Porsanger, Finnmark fylke	NO
+Sandvika	o	58.5700	9.0012	Tvedestrand, Agder fylke	NO
+Sandvika	o	59.5325	10.3722	Holmestrand, Vestfold fylke	NO
+Sandvika	o	60.7779	11.0943	Stange, Innlandet fylke	NO
+Sandvika	o	62.9500	8.1500	Tingvoll, Møre og Romsdal	NO
+Sandvika	o	63.6500	12.2500	Verdal, Trøndelag fylke	NO
+Sandvika	o	63.7527	8.6789	Frøya, Trøndelag fylke	NO
+Sandvika	o	67.1849	14.2416	Gildeskål, Nordland fylke	NO
+Sandvika	o	68.9178	15.0628	Øksnes, Nordland fylke	NO
+Sandvika	o	69.5392	18.9848	Tromsø, Troms fylke	NO
+Sandvikberget	o	64.3230	10.4539	Osen, Trøndelag fylke	NO
+Sandviken	o	60.4059	5.3242	Bergen, Vestland fylke	NO
+Sandvikja	o	61.6000	5.2500	Kinn, Vestland fylke	NO
+Sandviknes	o	62.0750	5.4175	Stad, Vestland fylke	NO
+Sandviksåsen	o	59.6352	6.2973	Sauda, Rogaland fylke	NO
+Sandvikvågen	o	59.9681	5.3322	Fitjar, Vestland fylke	NO
+Sandvikvær	o	71.0777	24.7020	Måsøy, Finnmark fylke	NO
+Sandvin	o	60.0167	6.5667	Ullensvang, Vestland fylke	NO
+Sandvoll	o	59.7628	10.9143	Nordre Follo, Akershus fylke	NO
+Sandvoll	o	59.8094	5.8128	Kvinnherad, Vestland fylke	NO
+Sandvollen	o	59.8396	10.8120	Oslo	NO
+Sandvågen	o	67.9189	15.0694	Steigen, Nordland fylke	NO
+Inre Sandviken	v	61.5576	17.3347	Hudiksvall, Hudiksvalls kommun	SE
+Lill-Sandviken	v	60.9588	16.9238	Hamrånge, Gävle kommun	SE
+Lill-Sandviken	v	63.3365	19.2046	Grundsunda, Örnsköldsviks kommun	SE
+Lill-Sandviken	v	65.0152	21.4086	Byske, Skellefteå kommun	SE
+Lill-Sandviken	v	65.7461	23.1930	Nederkalix, Kalix kommun	SE
+Lill-Sandviken	v	65.7596	20.5963	Älvsby, Älvsbyns kommun	SE
+Lill-Sandviken	v	65.7769	23.4110	Nederkalix, Kalix kommun	SE
+Lill-Sandviken	v	65.8038	23.4102	Nederkalix, Kalix kommun	SE
+Lilla Sandvarpet	v	59.0934	18.6162	Nämdö, Värmdö kommun	SE
+Lilla Sandvik	v	56.1208	15.6954	Sturkö, Karlskrona kommun	SE
+Lilla Sandvik	v	57.8823	12.5067	Hemsjö, Alingsås kommun	SE
+Lilla Sandvik	v	58.2494	11.5730	Dragsmark, Uddevalla kommun	SE
+Lilla Sandvik	v	58.3776	11.3181	Askum, Sotenäs kommun	SE
+Lilla Sandvik	v	58.4770	12.7637	Friel, Lidköpings kommun	SE
+Lilla Sandvik	v	58.6910	12.1577	Järbo, Färgelanda kommun	SE
+Lilla Sandvik	v	58.8317	13.9554	Enåsa, Mariestads kommun	SE
+Lilla Sandviken	v	57.1051	16.5997	Mönsterås kommun	SE
+Lilla Sandviken	v	57.4040	12.9240	Holsljunga, Svenljunga kommun	SE
+Lilla Sandviken	v	58.7587	14.3923	Undenäs, Karlsborgs kommun	SE
+Lilla Sandviken	v	58.7904	17.4105	Bälinge, Nyköpings kommun	SE
+Lilla Sandviken	v	59.0302	18.1957	Muskö, Haninge kommun	SE
+Lilla Sandviken	v	59.1161	18.5029	Ornö, Haninge kommun	SE
+Lilla Sandviken	v	59.2443	18.5837	Ingarö, Värmdö kommun	SE
+Lilla Sandviken	v	59.3430	18.4701	Värmdö kommun	SE
+Lilla Sandviken	v	59.3471	18.8739	Djurö, Värmdö kommun	SE
+Lilla Sandviken	v	59.4889	16.9570	Aspö, Strängnäs kommun	SE
+Lilla Sandviken	v	60.4958	18.3708	Gräsö, Östhammars kommun	SE
+Lilla Sandviken	v	60.9879	15.4614	Rättvik, Rättviks kommun	SE
+Norra Sandvarpet	v	59.5403	18.8326	Ljusterö, Österåkers kommun	SE
+Norra Sandvarpsviken	v	62.8209	18.0542	Nora, Kramfors kommun	SE
+Norra Sandviken	v	59.1341	18.5860	Nämdö, Värmdö kommun	SE
+Norra Sandviken	v	59.2686	14.0431	Varnum, Kristinehamns kommun	SE
+Norra Sandviken	v	59.4246	17.3237	Ytterselö, Strängnäs kommun	SE
+Norra Sandviken	v	61.9844	16.0401	Ljusdal, Ljusdals kommun	SE
+Sandvarpen	v	58.4993	16.9758	Jonsberg, Norrköpings kommun	SE
+Sandvarpen	v	62.8177	18.0675	Nora, Kramfors kommun	SE
+Sandvarpet	v	58.8797	12.6394	Ånimskog, Åmåls kommun	SE
+Sandvarpet	v	59.0937	18.6209	Nämdö, Värmdö kommun	SE
+Sandvarpet	v	60.4695	18.0709	Hållnäs, Tierps kommun	SE
+Sandvarpet	v	62.2247	17.4626	Njurunda, Sundsvalls kommun	SE
+Sandvik	v	56.1165	14.9686	Hällaryd, Karlshamns kommun	SE
+Sandvik	v	56.1224	15.7322	Ramdala, Karlskrona kommun	SE
+Sandvik	v	56.1432	15.7488	Ramdala, Karlskrona kommun	SE
+Sandvik	v	56.1666	15.0723	Bräkne-Hoby, Ronneby kommun	SE
+Sandvik	v	56.1957	15.9631	Kristianopel, Karlskrona kommun	SE
+Sandvik	v	56.2071	16.4201	Ås, Mörbylånga kommun	SE
+Sandvik	v	56.3771	16.4020	Södra Möckleby, Mörbylånga kommun	SE
+Sandvik	v	56.6319	16.2616	Hossmo, Kalmar kommun	SE
+Sandvik	v	56.8298	13.6067	Odensjö, Ljungby kommun	SE
+Sandvik	v	56.8677	13.3254	Femsjö, Hylte kommun	SE
+Sandvik	v	56.9124	18.2155	Sundre, Gotland kommun	SE
+Sandvik	v	56.9352	15.9014	Bäckebo, Nybro kommun	SE
+Sandvik	v	56.9748	14.0629	Dörarp, Ljungby kommun	SE
+Sandvik	v	57.0164	15.9978	Högsby kommun	SE
+Sandvik	v	57.0706	15.0260	Drev, Växjö kommun	SE
+Sandvik	v	57.1217	15.1417	Nottebäck, Uppvidinge kommun	SE
+Sandvik	v	57.1492	16.5257	Döderhult, Oskarshamns kommun	SE
+Sandvik	v	57.1875	12.1562	Ås, Varbergs kommun	SE
+Sandvik	v	57.2225	16.4803	Döderhult, Oskarshamns kommun	SE
+Sandvik	v	57.2392	12.9432	Älvsered, Falkenbergs kommun	SE
+Sandvik	v	57.2690	15.3711	Näshult, Vetlanda kommun	SE
+Sandvik	v	57.6037	11.9211	Askim, Göteborgs kommun	SE
+Sandvik	v	57.6172	11.7619	Styrsö, Göteborgs kommun	SE
+Sandvik	v	57.6341	11.7754	Styrsö, Göteborgs kommun	SE
+Sandvik	v	57.6949	11.6264	Öckerö kommun	SE
+Sandvik	v	57.7122	16.1774	Blackstad, Västerviks kommun	SE
+Sandvik	v	57.7250	12.4871	Bollebygd, Bollebygds kommun	SE
+Sandvik	v	57.7376	16.7075	Loftahammar, Västerviks kommun	SE
+Sandvik	v	57.7401	12.5179	Bollebygd, Bollebygds kommun	SE
+Sandvik	v	57.8629	11.6122	Lycke, Kungälvs kommun	SE
+Sandvik	v	57.9100	18.9475	Fleringe, Gotland kommun	SE
+Sandvik	v	57.9869	15.8283	Oppeby, Kinda kommun	SE
+Sandvik	v	58.0962	11.4847	Morlanda, Orust kommun	SE
+Sandvik	v	58.1064	16.7857	Gryt, Valdemarsviks kommun	SE
+Sandvik	v	58.1584	15.7907	Tjärstad, Kinda kommun	SE
+Sandvik	v	58.1814	16.4275	Hannäs, Åtvidabergs kommun	SE
+Sandvik	v	58.2442	15.9640	Åtvid, Åtvidabergs kommun	SE
+Sandvik	v	58.2532	16.8938	Gryt, Valdemarsviks kommun	SE
+Sandvik	v	58.2617	16.2402	Yxnerum, Åtvidabergs kommun	SE
+Sandvik	v	58.2776	15.9608	Värna, Åtvidabergs kommun	SE
+Sandvik	v	58.2884	11.8155	Forshälla, Uddevalla kommun	SE
+Sandvik	v	58.3076	15.8433	Grebo, Åtvidabergs kommun	SE
+Sandvik	v	58.3597	11.4113	Bro, Lysekils kommun	SE
+Sandvik	v	58.3633	11.4353	Brastad, Lysekils kommun	SE
+Sandvik	v	58.5211	15.8813	Kimstad, Norrköpings kommun	SE
+Sandvik	v	58.7325	13.7228	Torsö, Mariestads kommun	SE
+Sandvik	v	58.7349	17.4606	Bälinge, Nyköpings kommun	SE
+Sandvik	v	58.8338	13.8342	Torsö, Mariestads kommun	SE
+Sandvik	v	58.8382	13.7023	Torsö, Mariestads kommun	SE
+Sandvik	v	58.9447	18.2290	Utö, Haninge kommun	SE
+Sandvik	v	59.0741	13.9513	Visnums-Kil, Kristinehamns kommun	SE
+Sandvik	v	59.2245	14.6772	Knista, Lekebergs kommun	SE
+Sandvik	v	59.2751	15.9112	Västermo, Eskilstuna kommun	SE
+Sandvik	v	59.4857	17.2588	Kungs-Husby, Enköpings kommun	SE
+Sandvik	v	59.7817	15.3570	Ramsberg, Lindesbergs kommun	SE
+Sandvik	v	60.6202	17.2247	Gävle kommun	SE
+Sandvik	v	60.6544	17.3461	Gävle kommun	SE
+Sandvik	v	60.6863	17.3133	Gävle kommun	SE
+Sandvik	v	61.2002	14.8985	Orsa kommun	SE
+Sandvik	v	61.3268	16.8683	Mo, Söderhamns kommun	SE
+Sandvik	v	61.4658	13.2724	Älvdalen, Älvdalens kommun	SE
+Sandvikarna	v	59.0450	18.1514	Muskö, Haninge kommun	SE
+Sandvikarna	v	64.3345	21.4102	Lövånger, Skellefteå kommun	SE
+Sandvikaviken	v	56.8513	14.2998	Vislanda, Alvesta kommun	SE
+Sandvikebukten	v	58.2201	11.8799	Resteröd, Uddevalla kommun	SE
+Sandviken	v	56.0145	14.6000	Mjällby, Sölvesborgs kommun	SE
+Sandviken	v	56.0330	15.7996	Torhamn, Karlskrona kommun	SE
+Sandviken	v	56.0992	15.4615	Hasslö, Karlskrona kommun	SE
+Sandviken	v	56.1466	15.4472	Förkärla, Ronneby kommun	SE
+Sandviken	v	56.1593	15.7278	Ramdala, Karlskrona kommun	SE
+Sandviken	v	56.3824	15.5171	Sillhövda, Karlskrona kommun	SE
+Sandviken	v	56.7921	13.7470	Annerstad, Ljungby kommun	SE
+Sandviken	v	56.8710	16.6270	Räpplinge, Borgholms kommun	SE
+Sandviken	v	56.8827	13.5477	Odensjö, Ljungby kommun	SE
+Sandviken	v	56.9057	14.6212	Lekaryd, Alvesta kommun	SE
+Sandviken	v	56.9107	13.5584	Södra Unnaryd, Hylte kommun	SE
+Sandviken	v	56.9664	13.6548	Södra Unnaryd, Hylte kommun	SE
+Sandviken	v	56.9776	12.7370	Vessige, Falkenbergs kommun	SE
+Sandviken	v	57.0626	16.5521	Mönsterås kommun	SE
+Sandviken	v	57.0692	16.8526	Persnäs, Borgholms kommun	SE
+Sandviken	v	57.1083	16.0155	Högsby kommun	SE
+Sandviken	v	57.1128	16.5317	Mönsterås kommun	SE
+Sandviken	v	57.1144	15.3611	Nottebäck, Uppvidinge kommun	SE
+Sandviken	v	57.1566	15.6501	Fagerhult, Högsby kommun	SE
+Sandviken	v	57.1745	17.0539	Högby, Borgholms kommun	SE
+Sandviken	v	57.2022	14.7351	Asa, Växjö kommun	SE
+Sandviken	v	57.2189	13.1933	Burseryd, Gislaveds kommun	SE
+Sandviken	v	57.3012	16.9742	Böda, Borgholms kommun	SE
+Sandviken	v	57.3359	15.3837	Stenberga, Vetlanda kommun	SE
+Sandviken	v	57.3923	18.8825	Gammelgarn, Gotland kommun	SE
+Sandviken	v	57.4173	18.9259	Östergarn, Gotland kommun	SE
+Sandviken	v	57.4391	18.1254	Västergarn, Gotland kommun	SE
+Sandviken	v	57.5051	12.3640	Sätila, Marks kommun	SE
+Sandviken	v	57.5106	18.7512	Anga, Gotland kommun	SE
+Sandviken	v	57.5393	14.6728	Almesåkra, Nässjö kommun	SE
+Sandviken	v	57.5481	16.5907	Misterhult, Oskarshamns kommun	SE
+Sandviken	v	57.5548	15.2704	Edshult, Eksjö kommun	SE
+Sandviken	v	57.5739	16.6778	Misterhult, Oskarshamns kommun	SE
+Sandviken	v	57.5750	12.6449	Seglora, Borås kommun	SE
+Sandviken	v	57.5936	16.6014	Västrum, Västerviks kommun	SE
+Sandviken	v	57.6208	14.8665	Höreda, Eksjö kommun	SE
+Sandviken	v	57.6283	13.4210	Gällstad, Ulricehamns kommun	SE
+Sandviken	v	57.6475	15.7549	Vimmerby kommun	SE
+Sandviken	v	57.6874	16.6924	Västrum, Västerviks kommun	SE
+Sandviken	v	57.7272	18.8471	Lärbro, Gotland kommun	SE
+Sandviken	v	57.7349	11.7263	Torslanda, Göteborgs kommun	SE
+Sandviken	v	57.7563	16.4039	Törnsfall, Västerviks kommun	SE
+Sandviken	v	57.7869	11.6005	Öckerö kommun	SE
+Sandviken	v	57.8310	19.0682	Bunge, Gotland kommun	SE
+Sandviken	v	57.9017	16.5231	Lofta, Västerviks kommun	SE
+Sandviken	v	57.9127	15.6277	Kisa, Kinda kommun	SE
+Sandviken	v	57.9298	16.7779	Loftahammar, Västerviks kommun	SE
+Sandviken	v	57.9317	11.6221	Rönnäng, Tjörns kommun	SE
+Sandviken	v	57.9740	16.6818	Loftahammar, Västerviks kommun	SE
+Sandviken	v	58.0101	11.7591	Valla, Tjörns kommun	SE
+Sandviken	v	58.0178	12.4852	Långared, Alingsås kommun	SE
+Sandviken	v	58.0378	16.4379	Västra Ed, Västerviks kommun	SE
+Sandviken	v	58.0392	15.1839	Malexander, Boxholms kommun	SE
+Sandviken	v	58.0615	15.0687	Blåvik, Boxholms kommun	SE
+Sandviken	v	58.0823	14.7546	Linderås, Tranås kommun	SE
+Sandviken	v	58.1162	11.8353	Ödsmål, Stenungsunds kommun	SE
+Sandviken	v	58.1396	15.5179	Nykil, Linköpings kommun	SE
+Sandviken	v	58.2048	15.6405	Vårdnäs, Linköpings kommun	SE
+Sandviken	v	58.2157	11.9607	Ljung, Uddevalla kommun	SE
+Sandviken	v	58.2186	16.9101	Gryt, Valdemarsviks kommun	SE
+Sandviken	v	58.2375	16.4147	Hannäs, Åtvidabergs kommun	SE
+Sandviken	v	58.2475	16.1912	Yxnerum, Åtvidabergs kommun	SE
+Sandviken	v	58.2522	15.7061	Vårdnäs, Linköpings kommun	SE
+Sandviken	v	58.2540	11.6138	Bokenäs, Uddevalla kommun	SE
+Sandviken	v	58.2694	11.9407	Forshälla, Uddevalla kommun	SE
+Sandviken	v	58.2937	12.1562	Trollhättan kommun	SE
+Sandviken	v	58.3500	16.7902	Sankt Anna, Söderköpings kommun	SE
+Sandviken	v	58.3704	11.6154	Skredsvik, Uddevalla kommun	SE
+Sandviken	v	58.3863	16.5458	Skällvik, Söderköpings kommun	SE
+Sandviken	v	58.4035	16.7337	Sankt Anna, Söderköpings kommun	SE
+Sandviken	v	58.4078	12.5304	Vänersnäs, Vänersborgs kommun	SE
+Sandviken	v	58.4399	12.5626	Vänersnäs, Vänersborgs kommun	SE
+Sandviken	v	58.4417	16.7897	Rönö, Norrköpings kommun	SE
+Sandviken	v	58.4569	16.1941	Västra Husby, Söderköpings kommun	SE
+Sandviken	v	58.4741	12.4042	Gestad, Vänersborgs kommun	SE
+Sandviken	v	58.4835	11.3404	Tossene, Sotenäs kommun	SE
+Sandviken	v	58.5744	12.9759	Rackeby, Lidköpings kommun	SE
+Sandviken	v	58.5887	15.9505	Kullerstad, Norrköpings kommun	SE
+Sandviken	v	58.6123	13.1873	Otterstad, Lidköpings kommun	SE
+Sandviken	v	58.6282	14.5639	Undenäs, Karlsborgs kommun	SE
+Sandviken	v	58.6393	15.0334	Västra Ny, Motala kommun	SE
+Sandviken	v	58.6436	15.8700	Risinge, Finspångs kommun	SE
+Sandviken	v	58.6447	13.2137	Otterstad, Lidköpings kommun	SE
+Sandviken	v	58.6549	14.6128	Undenäs, Karlsborgs kommun	SE
+Sandviken	v	58.6619	17.1247	Oxelösund, Oxelösunds kommun	SE
+Sandviken	v	58.6733	14.6424	Undenäs, Karlsborgs kommun	SE
+Sandviken	v	58.6795	14.3228	Undenäs, Karlsborgs kommun	SE
+Sandviken	v	58.6951	14.7063	Hammar, Askersunds kommun	SE
+Sandviken	v	58.6998	13.7517	Leksberg, Mariestads kommun	SE
+Sandviken	v	58.7105	14.7366	Hammar, Askersunds kommun	SE
+Sandviken	v	58.7289	14.9694	Hammar, Askersunds kommun	SE
+Sandviken	v	58.7368	17.2973	Tystberga, Nyköpings kommun	SE
+Sandviken	v	58.7582	14.3944	Undenäs, Karlsborgs kommun	SE
+Sandviken	v	58.7640	17.4643	Bälinge, Nyköpings kommun	SE
+Sandviken	v	58.7769	15.4180	Tjällmo, Motala kommun	SE
+Sandviken	v	58.7959	13.2455	Eskilsäter, Säffle kommun	SE
+Sandviken	v	58.8077	12.2018	Bäcke, Bengtsfors kommun	SE
+Sandviken	v	58.8175	17.6624	Trosa-Vagnhärad, Trosa kommun	SE
+Sandviken	v	58.8178	12.4909	Skållerud, Melleruds kommun	SE
+Sandviken	v	58.8182	17.2097	Tystberga, Nyköpings kommun	SE
+Sandviken	v	58.8226	14.4086	Finnerödja, Laxå kommun	SE
+Sandviken	v	58.8248	14.9653	Hammar, Askersunds kommun	SE
+Sandviken	v	58.8275	17.9211	Ösmo, Nynäshamns kommun	SE
+Sandviken	v	58.8302	13.7917	Torsö, Mariestads kommun	SE
+Sandviken	v	58.8537	17.7020	Mörkö, Södertälje kommun	SE
+Sandviken	v	58.8568	15.9242	Skedevi, Finspångs kommun	SE
+Sandviken	v	58.8572	12.6245	Ånimskog, Åmåls kommun	SE
+Sandviken	v	58.8668	13.8576	Torsö, Mariestads kommun	SE
+Sandviken	v	58.8859	11.1695	Tjärnö, Strömstads kommun	SE
+Sandviken	v	58.8921	15.5223	Bo, Hallsbergs kommun	SE
+Sandviken	v	58.8930	12.3594	Tisselskog, Bengtsfors kommun	SE
+Sandviken	v	58.8964	17.8305	Ösmo, Nynäshamns kommun	SE
+Sandviken	v	58.9209	13.1256	Eskilsäter, Säffle kommun	SE
+Sandviken	v	58.9311	15.2772	Lerbäck, Askersunds kommun	SE
+Sandviken	v	58.9344	13.9883	Amnehärad, Gullspångs kommun	SE
+Sandviken	v	58.9391	14.3579	Finnerödja, Laxå kommun	SE
+Sandviken	v	58.9439	16.0022	Östra Vingåker, Katrineholms kommun	SE
+Sandviken	v	58.9547	16.2485	Stora Malm, Katrineholms kommun	SE
+Sandviken	v	58.9591	15.8952	Skedevi, Finspångs kommun	SE
+Sandviken	v	58.9639	16.8830	Ripsa, Nyköpings kommun	SE
+Sandviken	v	58.9651	12.1252	Håbol, Dals-Ed kommun	SE
+Sandviken	v	58.9656	13.2351	Eskilsäter, Säffle kommun	SE
+Sandviken	v	58.9686	13.0608	Millesvik, Säffle kommun	SE
+Sandviken	v	58.9749	18.3391	Utö, Haninge kommun	SE
+Sandviken	v	58.9872	15.7223	Regna, Finspångs kommun	SE
+Sandviken	v	58.9919	15.1112	Lerbäck, Askersunds kommun	SE
+Sandviken	v	58.9925	11.4504	Skee, Strömstads kommun	SE
+Sandviken	v	58.9935	18.0286	Ösmo, Nynäshamns kommun	SE
+Sandviken	v	59.0131	11.9078	Dals-Ed kommun	SE
+Sandviken	v	59.0187	15.5360	Asker, Örebro kommun	SE
+Sandviken	v	59.0221	14.2228	Södra Råda, Gullspångs kommun	SE
+Sandviken	v	59.0353	18.5133	Ornö, Haninge kommun	SE
+Sandviken	v	59.0388	12.1986	Ärtemark, Bengtsfors kommun	SE
+Sandviken	v	59.0388	17.1166	Björnlunda, Gnesta kommun	SE
+Sandviken	v	59.0419	12.9270	Säffle kommun	SE
+Sandviken	v	59.0438	12.9036	Säffle kommun	SE
+Sandviken	v	59.0556	17.6957	Grödinge, Botkyrka kommun	SE
+Sandviken	v	59.0686	17.1994	Björnlunda, Gnesta kommun	SE
+Sandviken	v	59.0925	18.6383	Nämdö, Värmdö kommun	SE
+Sandviken	v	59.1002	12.1858	Ärtemark, Bengtsfors kommun	SE
+Sandviken	v	59.1021	12.6008	Mo, Åmåls kommun	SE
+Sandviken	v	59.1023	16.0551	Julita, Katrineholms kommun	SE
+Sandviken	v	59.1069	18.7429	Nämdö, Värmdö kommun	SE
+Sandviken	v	59.1366	17.6212	Tveta, Södertälje kommun	SE
+Sandviken	v	59.1658	18.6372	Nämdö, Värmdö kommun	SE
+Sandviken	v	59.1880	18.7074	Nämdö, Värmdö kommun	SE
+Sandviken	v	59.1911	18.4549	Dalarö, Haninge kommun	SE
+Sandviken	v	59.2060	18.7509	Nämdö, Värmdö kommun	SE
+Sandviken	v	59.2071	13.1398	Bro, Säffle kommun	SE
+Sandviken	v	59.2142	14.0826	Visnum, Kristinehamns kommun	SE
+Sandviken	v	59.2214	16.3686	Näshulta, Eskilstuna kommun	SE
+Sandviken	v	59.2235	18.5373	Ingarö, Värmdö kommun	SE
+Sandviken	v	59.2346	11.9877	Blomskog, Årjängs kommun	SE
+Sandviken	v	59.2366	12.4906	Svanskog, Säffle kommun	SE
+Sandviken	v	59.2427	18.5753	Ingarö, Värmdö kommun	SE
+Sandviken	v	59.2437	12.5582	Svanskog, Säffle kommun	SE
+Sandviken	v	59.2455	14.0652	Varnum, Kristinehamns kommun	SE
+Sandviken	v	59.2547	12.2080	Sillerud, Årjängs kommun	SE
+Sandviken	v	59.2689	18.2644	Nacka kommun	SE
+Sandviken	v	59.2739	13.4943	Hammarö kommun	SE
+Sandviken	v	59.2743	13.1470	Ed, Grums kommun	SE
+Sandviken	v	59.2806	18.7322	Djurö, Värmdö kommun	SE
+Sandviken	v	59.2915	16.2915	Lista, Eskilstuna kommun	SE
+Sandviken	v	59.2962	12.1536	Silbodal, Årjängs kommun	SE
+Sandviken	v	59.2968	18.7722	Djurö, Värmdö kommun	SE
+Sandviken	v	59.2976	13.9443	Ölme, Kristinehamns kommun	SE
+Sandviken	v	59.2978	18.4487	Ingarö, Värmdö kommun	SE
+Sandviken	v	59.3009	13.1892	Segerstad, Karlstads kommun	SE
+Sandviken	v	59.3025	18.6711	Djurö, Värmdö kommun	SE
+Sandviken	v	59.3031	12.7024	Långserud, Säffle kommun	SE
+Sandviken	v	59.3093	13.9055	Ölme, Kristinehamns kommun	SE
+Sandviken	v	59.3114	13.2921	Segerstad, Karlstads kommun	SE
+Sandviken	v	59.3124	17.5587	Adelsö, Ekerö kommun	SE
+Sandviken	v	59.3201	18.6470	Värmdö kommun	SE
+Sandviken	v	59.3327	13.8598	Väse, Karlstads kommun	SE
+Sandviken	v	59.3406	12.4417	Sillerud, Årjängs kommun	SE
+Sandviken	v	59.3410	17.5014	Adelsö, Ekerö kommun	SE
+Sandviken	v	59.3421	17.8049	Lovö, Ekerö kommun	SE
+Sandviken	v	59.3512	17.4883	Adelsö, Ekerö kommun	SE
+Sandviken	v	59.3592	18.4582	Värmdö kommun	SE
+Sandviken	v	59.3696	14.3622	Bjurtjärn, Storfors kommun	SE
+Sandviken	v	59.3733	18.6384	Djurö, Värmdö kommun	SE
+Sandviken	v	59.3734	12.2392	Sillerud, Årjängs kommun	SE
+Sandviken	v	59.3876	18.8286	Möja, Värmdö kommun	SE
+Sandviken	v	59.3902	18.6358	Värmdö kommun	SE
+Sandviken	v	59.3904	18.1117	Lidingö kommun	SE
+Sandviken	v	59.3961	18.5314	Värmdö kommun	SE
+Sandviken	v	59.4132	18.1608	Östra Ryd, Vaxholms kommun	SE
+Sandviken	v	59.4185	18.4562	Värmdö kommun	SE
+Sandviken	v	59.4223	17.3777	Torsvi, Enköpings kommun	SE
+Sandviken	v	59.4231	17.5490	Munsö, Ekerö kommun	SE
+Sandviken	v	59.4300	18.5805	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.4325	13.0836	Grums kommun	SE
+Sandviken	v	59.4326	18.5993	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.4329	18.3083	Österåker, Vaxholms kommun	SE
+Sandviken	v	59.4434	17.2570	Ytterselö, Strängnäs kommun	SE
+Sandviken	v	59.4544	18.5979	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.4608	17.1069	Överselö, Strängnäs kommun	SE
+Sandviken	v	59.4633	16.7546	Helgarö, Strängnäs kommun	SE
+Sandviken	v	59.4659	18.6248	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.4667	18.7791	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.4710	16.7116	Helgarö, Strängnäs kommun	SE
+Sandviken	v	59.4854	14.0948	Lungsund, Storfors kommun	SE
+Sandviken	v	59.4996	11.8568	Töcksmark, Årjängs kommun	SE
+Sandviken	v	59.5037	14.9097	Nora kommun	SE
+Sandviken	v	59.5149	18.5608	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.5249	16.6915	Kärrbo, Västerås kommun	SE
+Sandviken	v	59.5322	12.9193	Värmskog, Grums kommun	SE
+Sandviken	v	59.5515	18.6287	Ljusterö, Österåkers kommun	SE
+Sandviken	v	59.5612	12.7214	Högerud, Arvika kommun	SE
+Sandviken	v	59.5704	15.7408	Västra Skedvi, Köpings kommun	SE
+Sandviken	v	59.5768	17.0456	Enköpings-Näs, Enköpings kommun	SE
+Sandviken	v	59.5822	18.8547	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.5823	12.8260	Högerud, Arvika kommun	SE
+Sandviken	v	59.5872	18.7918	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.5919	12.6178	Arvika kommun	SE
+Sandviken	v	59.6018	18.9092	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.6131	18.7168	Länna, Norrtälje kommun	SE
+Sandviken	v	59.6142	12.8373	Brunskog, Arvika kommun	SE
+Sandviken	v	59.6206	18.9371	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.6233	18.6676	Länna, Norrtälje kommun	SE
+Sandviken	v	59.6363	14.5156	Grythyttan, Hällefors kommun	SE
+Sandviken	v	59.6443	13.3020	Stora Kil, Kils kommun	SE
+Sandviken	v	59.6481	19.0428	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.6521	15.2014	Lindesberg, Lindesbergs kommun	SE
+Sandviken	v	59.6568	19.1385	Blidö, Norrtälje kommun	SE
+Sandviken	v	59.6684	19.2054	Rådmansö, Norrtälje kommun	SE
+Sandviken	v	59.6783	14.6067	Grythyttan, Hällefors kommun	SE
+Sandviken	v	59.6866	13.9144	Brattfors, Filipstads kommun	SE
+Sandviken	v	59.7068	15.7995	Hed, Skinnskattebergs kommun	SE
+Sandviken	v	59.7209	12.6302	Gunnarskog, Arvika kommun	SE
+Sandviken	v	59.7275	12.4493	Ny, Arvika kommun	SE
+Sandviken	v	59.7389	13.3764	Övre Ullerud, Forshaga kommun	SE
+Sandviken	v	59.7664	13.6988	Älvsbacka, Karlstads kommun	SE
+Sandviken	v	59.7698	14.3042	Färnebo, Filipstads kommun	SE
+Sandviken	v	59.7724	15.8452	Gunnilbo, Skinnskattebergs kommun	SE
+Sandviken	v	59.7725	17.6404	Alsike, Knivsta kommun	SE
+Sandviken	v	59.7746	15.9537	Gunnilbo, Skinnskattebergs kommun	SE
+Sandviken	v	59.7857	14.0692	Färnebo, Filipstads kommun	SE
+Sandviken	v	59.7875	18.9320	Vätö, Norrtälje kommun	SE
+Sandviken	v	59.7963	19.1144	Björkö-Arholma, Norrtälje kommun	SE
+Sandviken	v	59.8177	15.1258	Ramsberg, Lindesbergs kommun	SE
+Sandviken	v	59.8223	18.3080	Fasterna, Norrtälje kommun	SE
+Sandviken	v	59.8255	14.6018	Hällefors kommun	SE
+Sandviken	v	59.8329	18.5698	Estuna, Norrtälje kommun	SE
+Sandviken	v	59.8346	19.1409	Björkö-Arholma, Norrtälje kommun	SE
+Sandviken	v	59.8393	18.5094	Lohärad, Norrtälje kommun	SE
+Sandviken	v	59.8548	19.1399	Björkö-Arholma, Norrtälje kommun	SE
+Sandviken	v	59.8565	14.9511	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sandviken	v	59.8625	15.1533	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sandviken	v	59.8627	17.0468	Vittinge, Heby kommun	SE
+Sandviken	v	59.8630	11.9134	Skillingmark, Eda kommun	SE
+Sandviken	v	59.8762	18.9756	Björkö-Arholma, Norrtälje kommun	SE
+Sandviken	v	59.8904	14.6682	Hällefors kommun	SE
+Sandviken	v	59.8921	14.6050	Hällefors kommun	SE
+Sandviken	v	59.9060	18.9921	Väddö, Norrtälje kommun	SE
+Sandviken	v	59.9117	18.6243	Söderby-Karl, Norrtälje kommun	SE
+Sandviken	v	59.9175	18.9413	Väddö, Norrtälje kommun	SE
+Sandviken	v	59.9322	13.7964	Norra Råda, Hagfors kommun	SE
+Sandviken	v	59.9384	16.0014	Västervåla, Fagersta kommun	SE
+Sandviken	v	59.9401	14.1520	Nordmark, Filipstads kommun	SE
+Sandviken	v	59.9428	16.4445	Kila, Sala kommun	SE
+Sandviken	v	59.9450	15.4696	Malingsbo, Smedjebackens kommun	SE
+Sandviken	v	59.9460	16.1261	Karbenning, Norbergs kommun	SE
+Sandviken	v	59.9554	13.1417	Sunne kommun	SE
+Sandviken	v	59.9608	15.2678	Malingsbo, Smedjebackens kommun	SE
+Sandviken	v	59.9759	15.8740	Fagersta kommun	SE
+Sandviken	v	59.9810	18.7703	Väddö, Norrtälje kommun	SE
+Sandviken	v	59.9810	18.8826	Väddö, Norrtälje kommun	SE
+Sandviken	v	59.9937	16.0530	Karbenning, Norbergs kommun	SE
+Sandviken	v	60.0576	17.0862	Huddunge, Heby kommun	SE
+Sandviken	v	60.0864	18.7593	Häverö, Norrtälje kommun	SE
+Sandviken	v	60.1059	15.5115	Söderbärke, Smedjebackens kommun	SE
+Sandviken	v	60.1901	15.2259	Ludvika kommun	SE
+Sandviken	v	60.1963	16.7501	Österfärnebo, Sandvikens kommun	SE
+Sandviken	v	60.2069	18.7588	Singö, Norrtälje kommun	SE
+Sandviken	v	60.2272	15.5662	Norrbärke, Smedjebackens kommun	SE
+Sandviken	v	60.2332	18.7695	Singö, Norrtälje kommun	SE
+Sandviken	v	60.2601	18.5744	Börstil, Östhammars kommun	SE
+Sandviken	v	60.2655	18.6697	Gräsö, Östhammars kommun	SE
+Sandviken	v	60.2820	13.8830	Malung, Malung-Sälens kommun	SE
+Sandviken	v	60.3159	16.4193	By, Avesta kommun	SE
+Sandviken	v	60.3586	13.9135	Malung, Malung-Sälens kommun	SE
+Sandviken	v	60.3913	14.1074	Äppelbo, Vansbro kommun	SE
+Sandviken	v	60.4096	13.8138	Malung, Malung-Sälens kommun	SE
+Sandviken	v	60.5405	14.8190	Floda, Gagnefs kommun	SE
+Sandviken	v	60.5836	15.7508	Vika, Falu kommun	SE
+Sandviken	v	60.7403	15.5668	Stora Kopparberg, Falu kommun	SE
+Sandviken	v	60.7587	13.1808	Lima, Malung-Sälens kommun	SE
+Sandviken	v	60.7862	14.7057	Siljansnäs, Leksands kommun	SE
+Sandviken	v	60.8011	15.1993	Leksand, Leksands kommun	SE
+Sandviken	v	61.0009	16.7487	Ockelbo kommun	SE
+Sandviken	v	61.0203	17.0566	Hamrånge, Gävle kommun	SE
+Sandviken	v	61.0904	16.4377	Hanebo, Bollnäs kommun	SE
+Sandviken	v	61.0951	17.1932	Skog, Söderhamns kommun	SE
+Sandviken	v	61.0983	16.0042	Bollnäs kommun	SE
+Sandviken	v	61.1630	17.0294	Söderala, Söderhamns kommun	SE
+Sandviken	v	61.1755	16.0564	Alfta, Ovanåkers kommun	SE
+Sandviken	v	61.2135	15.7850	Alfta, Ovanåkers kommun	SE
+Sandviken	v	61.2154	17.1593	Söderala, Söderhamns kommun	SE
+Sandviken	v	61.2311	16.7948	Söderala, Söderhamns kommun	SE
+Sandviken	v	61.2421	16.2866	Bollnäs kommun	SE
+Sandviken	v	61.2439	16.6300	Segersta, Bollnäs kommun	SE
+Sandviken	v	61.3016	17.1308	Söderhamn, Söderhamns kommun	SE
+Sandviken	v	61.5395	17.4136	Hudiksvall, Hudiksvalls kommun	SE
+Sandviken	v	61.6021	16.6874	Nianfors, Hudiksvalls kommun	SE
+Sandviken	v	61.6178	15.7364	Järvsö, Ljusdals kommun	SE
+Sandviken	v	61.6422	16.4188	Järvsö, Ljusdals kommun	SE
+Sandviken	v	61.6841	17.3734	Rogsta, Hudiksvalls kommun	SE
+Sandviken	v	61.9929	17.0196	Bergsjö, Nordanstigs kommun	SE
+Sandviken	v	62.1312	17.1604	Gnarp, Nordanstigs kommun	SE
+Sandviken	v	62.2532	16.9103	Attmar, Sundsvalls kommun	SE
+Sandviken	v	62.2706	15.9713	Torp, Ånge kommun	SE
+Sandviken	v	62.2921	15.8818	Borgsjö, Ånge kommun	SE
+Sandviken	v	62.3442	15.8667	Borgsjö, Ånge kommun	SE
+Sandviken	v	62.5084	17.7303	Hässjö, Timrå kommun	SE
+Sandviken	v	62.5287	15.9225	Borgsjö, Ånge kommun	SE
+Sandviken	v	62.5868	17.6913	Häggdånger, Härnösands kommun	SE
+Sandviken	v	62.6755	17.5817	Stigsjö, Härnösands kommun	SE
+Sandviken	v	62.6939	16.2394	Torp, Ånge kommun	SE
+Sandviken	v	62.7003	15.4360	Bräcke kommun	SE
+Sandviken	v	62.7347	14.4231	Berg, Bergs kommun	SE
+Sandviken	v	62.7654	17.1897	Ljustorp, Timrå kommun	SE
+Sandviken	v	62.8045	14.8075	Bodsjö, Bräcke kommun	SE
+Sandviken	v	62.8288	14.6257	Hackås, Bergs kommun	SE
+Sandviken	v	62.8444	16.4239	Hällesjö, Bräcke kommun	SE
+Sandviken	v	62.8777	14.4139	Myssjö, Bergs kommun	SE
+Sandviken	v	62.8855	18.2244	Nora, Kramfors kommun	SE
+Sandviken	v	62.9079	15.0923	Revsund, Bräcke kommun	SE
+Sandviken	v	62.9545	14.8740	Lockne, Östersunds kommun	SE
+Sandviken	v	62.9657	15.8928	Hällesjö, Bräcke kommun	SE
+Sandviken	v	63.0063	18.0007	Bjärtrå, Kramfors kommun	SE
+Sandviken	v	63.0266	18.0000	Bjärtrå, Kramfors kommun	SE
+Sandviken	v	63.0710	18.6918	Nätra, Örnsköldsviks kommun	SE
+Sandviken	v	63.0980	18.0535	Ullånger, Kramfors kommun	SE
+Sandviken	v	63.1444	14.2651	Marby, Åre kommun	SE
+Sandviken	v	63.1810	13.4688	Undersåker, Åre kommun	SE
+Sandviken	v	63.2212	18.9159	Arnäs, Örnsköldsviks kommun	SE
+Sandviken	v	63.2626	18.8749	Arnäs, Örnsköldsviks kommun	SE
+Sandviken	v	63.2818	19.1451	Grundsunda, Örnsköldsviks kommun	SE
+Sandviken	v	63.3310	19.1854	Grundsunda, Örnsköldsviks kommun	SE
+Sandviken	v	63.3463	18.8704	Arnäs, Örnsköldsviks kommun	SE
+Sandviken	v	63.4434	18.2000	Anundsjö, Örnsköldsviks kommun	SE
+Sandviken	v	63.4844	19.5073	Nordmaling, Nordmalings kommun	SE
+Sandviken	v	63.5408	18.6879	Gideå, Örnsköldsviks kommun	SE
+Sandviken	v	63.6138	19.9620	Hörnefors, Umeå kommun	SE
+Sandviken	v	63.6280	19.4019	Nordmaling, Nordmalings kommun	SE
+Sandviken	v	63.6342	19.0861	Gideå, Örnsköldsviks kommun	SE
+Sandviken	v	63.6477	17.6715	Anundsjö, Örnsköldsviks kommun	SE
+Sandviken	v	63.6646	17.4665	Anundsjö, Örnsköldsviks kommun	SE
+Sandviken	v	63.7228	18.3201	Björna, Örnsköldsviks kommun	SE
+Sandviken	v	63.7436	14.1178	Föllinge, Krokoms kommun	SE
+Sandviken	v	63.7561	18.8209	Trehörningsjö, Örnsköldsviks kommun	SE
+Sandviken	v	63.7978	20.5238	Sävar, Umeå kommun	SE
+Sandviken	v	63.8820	14.3558	Föllinge, Krokoms kommun	SE
+Sandviken	v	63.9032	18.4387	Bjurholm, Bjurholms kommun	SE
+Sandviken	v	63.9426	14.3737	Hotagen, Krokoms kommun	SE
+Sandviken	v	64.0191	20.8242	Bygdeå, Robertsfors kommun	SE
+Sandviken	v	64.0549	17.3880	Åsele kommun	SE
+Sandviken	v	64.0782	15.9384	Alanäs, Strömsunds kommun	SE
+Sandviken	v	64.1258	20.9479	Bygdeå, Robertsfors kommun	SE
+Sandviken	v	64.1371	17.7552	Åsele kommun	SE
+Sandviken	v	64.2203	19.1990	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.2858	21.2292	Lövånger, Skellefteå kommun	SE
+Sandviken	v	64.2906	15.2106	Alanäs, Strömsunds kommun	SE
+Sandviken	v	64.3418	19.6509	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.3456	20.3923	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.3537	19.2274	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.3659	20.4566	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.3779	21.3507	Lövånger, Skellefteå kommun	SE
+Sandviken	v	64.3974	14.6223	Frostviken, Strömsunds kommun	SE
+Sandviken	v	64.4168	20.4107	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.4262	19.6206	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.4347	19.9592	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.4456	19.0561	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.4690	21.5267	Lövånger, Skellefteå kommun	SE
+Sandviken	v	64.4806	19.9760	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.4813	20.1870	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.5118	21.5122	Lövånger, Skellefteå kommun	SE
+Sandviken	v	64.5325	19.4568	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.5433	21.0348	Bureå, Skellefteå kommun	SE
+Sandviken	v	64.5692	21.4129	Bureå, Skellefteå kommun	SE
+Sandviken	v	64.5886	19.7014	Degerfors, Vindelns kommun	SE
+Sandviken	v	64.6165	17.2252	Vilhelmina kommun	SE
+Sandviken	v	64.6242	17.0278	Vilhelmina kommun	SE
+Sandviken	v	64.6865	19.4726	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.6877	19.8189	Burträsk, Skellefteå kommun	SE
+Sandviken	v	64.6948	20.9239	Skellefteå kommun	SE
+Sandviken	v	64.7646	21.2740	Skellefteå kommun	SE
+Sandviken	v	64.7704	19.7987	Norsjö kommun	SE
+Sandviken	v	64.8333	19.7760	Norsjö kommun	SE
+Sandviken	v	64.8333	20.7083	Skellefteå kommun	SE
+Sandviken	v	64.8442	20.3595	Skellefteå kommun	SE
+Sandviken	v	64.8490	19.7413	Norsjö kommun	SE
+Sandviken	v	64.8511	19.6977	Norsjö kommun	SE
+Sandviken	v	64.8718	18.0553	Lycksele kommun	SE
+Sandviken	v	64.8772	21.2742	Byske, Skellefteå kommun	SE
+Sandviken	v	64.9014	20.3500	Skellefteå kommun	SE
+Sandviken	v	64.9218	20.3199	Jörn, Skellefteå kommun	SE
+Sandviken	v	64.9584	19.1659	Norsjö kommun	SE
+Sandviken	v	64.9625	21.3364	Byske, Skellefteå kommun	SE
+Sandviken	v	65.0044	21.3893	Byske, Skellefteå kommun	SE
+Sandviken	v	65.0265	19.9765	Jörn, Skellefteå kommun	SE
+Sandviken	v	65.0286	19.1474	Norsjö kommun	SE
+Sandviken	v	65.0923	19.3349	Norsjö kommun	SE
+Sandviken	v	65.1109	21.5276	Hortlax, Piteå kommun	SE
+Sandviken	v	65.3529	17.2594	Sorsele kommun	SE
+Sandviken	v	65.4107	22.0366	Nederluleå, Luleå kommun	SE
+Sandviken	v	65.4639	19.8091	Piteå kommun	SE
+Sandviken	v	65.4928	20.5854	Piteå kommun	SE
+Sandviken	v	65.5122	22.1117	Nederluleå, Luleå kommun	SE
+Sandviken	v	65.5159	19.0325	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandviken	v	65.5994	20.6883	Älvsby, Älvsbyns kommun	SE
+Sandviken	v	65.6242	19.1872	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandviken	v	65.6402	19.0903	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandviken	v	65.6475	22.3088	Nederluleå, Luleå kommun	SE
+Sandviken	v	65.6637	22.7657	Råneå, Luleå kommun	SE
+Sandviken	v	65.6748	23.0865	Nederkalix, Kalix kommun	SE
+Sandviken	v	65.6882	22.3562	Nederluleå, Luleå kommun	SE
+Sandviken	v	65.7096	22.7897	Töre, Kalix kommun	SE
+Sandviken	v	65.7384	23.7543	Nedertorneå, Haparanda kommun	SE
+Sandviken	v	65.7423	22.9334	Töre, Kalix kommun	SE
+Sandviken	v	65.7508	23.1884	Nederkalix, Kalix kommun	SE
+Sandviken	v	65.7558	20.5919	Älvsby, Älvsbyns kommun	SE
+Sandviken	v	65.7725	22.6082	Råneå, Luleå kommun	SE
+Sandviken	v	65.7900	23.2987	Nederkalix, Kalix kommun	SE
+Sandviken	v	65.8189	23.1925	Nederkalix, Kalix kommun	SE
+Sandviken	v	65.8211	22.3503	Råneå, Luleå kommun	SE
+Sandviken	v	65.8612	22.4213	Råneå, Luleå kommun	SE
+Sandviken	v	65.8810	20.9073	Överluleå, Bodens kommun	SE
+Sandviken	v	65.9166	21.4557	Överluleå, Bodens kommun	SE
+Sandviken	v	65.9605	20.5193	Älvsby, Älvsbyns kommun	SE
+Sandviken	v	66.0147	21.9377	Råneå, Luleå kommun	SE
+Sandviken	v	66.0775	23.2480	Nederkalix, Kalix kommun	SE
+Sandviken	v	66.1038	22.7784	Töre, Kalix kommun	SE
+Sandviken	v	66.1258	22.3229	Råneå, Luleå kommun	SE
+Sandviken	v	66.1922	21.7854	Råneå, Bodens kommun	SE
+Sandviken	v	66.2761	18.4212	Arjeplog, Arjeplogs kommun	SE
+Sandviken	v	66.3310	23.2061	Hietaniemi, Övertorneå kommun	SE
+Sandviken	v	66.6223	19.4954	Jokkmokk, Jokkmokks kommun	SE
+Sandviken	v	67.1388	20.6263	Gällivare kommun	SE
+Sandvikesand	v	58.9385	14.3624	Finnerödja, Laxå kommun	SE
+Sandvikesundet	v	57.1704	13.1392	Sandvik, Gislaveds kommun	SE
+Sandviksfjorden	v	56.1467	14.9046	Karlshamn, Karlshamns kommun	SE
+Sandviksfjärden	v	60.6053	16.7985	Sandviken, Sandvikens kommun	SE
+Sandviksholsviken	v	60.9637	14.6304	Mora kommun	SE
+Sandviksströmmen	v	62.3628	13.7750	Hede, Härjedalens kommun	SE
+Sandvikssundet	v	64.5748	21.4238	Bureå, Skellefteå kommun	SE
+Sandviksviken	v	56.6548	14.7768	Jät, Växjö kommun	SE
+Sandviksviken	v	57.9067	13.7582	Kölingared, Ulricehamns kommun	SE
+Sandviksviken	v	58.7560	12.4026	Gunnarsnäs, Melleruds kommun	SE
+Sandviksviken	v	58.9501	17.2169	Ludgo, Nyköpings kommun	SE
+Sandviksviken	v	59.5673	17.4269	Övergran, Håbo kommun	SE
+Stor-Sandviken	v	60.9552	16.9149	Hamrånge, Gävle kommun	SE
+Stor-Sandviken	v	62.3930	17.7286	Tynderö, Timrå kommun	SE
+Stor-Sandviken	v	63.4506	13.2805	Kall, Åre kommun	SE
+Stor-Sandviken	v	64.3665	20.4429	Burträsk, Skellefteå kommun	SE
+Stor-Sandviken	v	65.0159	21.4362	Byske, Skellefteå kommun	SE
+Stor-Sandviken	v	65.7996	23.4110	Nederkalix, Kalix kommun	SE
+Stora Sandvarpet	v	59.0946	18.6180	Nämdö, Värmdö kommun	SE
+Stora Sandvik	v	56.1176	15.7000	Sturkö, Karlskrona kommun	SE
+Stora Sandvik	v	57.8830	12.5104	Alingsås kommun	SE
+Stora Sandvik	v	58.2465	11.5701	Dragsmark, Uddevalla kommun	SE
+Stora Sandvik	v	58.3767	11.3187	Askum, Sotenäs kommun	SE
+Stora Sandvik	v	58.4816	12.7676	Friel, Lidköpings kommun	SE
+Stora Sandvik	v	58.6929	12.1646	Järbo, Färgelanda kommun	SE
+Stora Sandvik	v	58.8294	13.9568	Enåsa, Mariestads kommun	SE
+Stora Sandviken	v	56.8710	13.7613	Angelstad, Ljungby kommun	SE
+Stora Sandviken	v	57.1047	16.5967	Mönsterås kommun	SE
+Stora Sandviken	v	57.4056	12.9231	Holsljunga, Svenljunga kommun	SE
+Stora Sandviken	v	57.9298	11.6393	Rönnäng, Tjörns kommun	SE
+Stora Sandviken	v	58.7940	17.4198	Bälinge, Nyköpings kommun	SE
+Stora Sandviken	v	59.0316	18.1951	Muskö, Haninge kommun	SE
+Stora Sandviken	v	59.1194	18.5172	Ornö, Haninge kommun	SE
+Stora Sandviken	v	59.3508	18.8751	Djurö, Värmdö kommun	SE
+Stora Sandviken	v	59.4867	16.9612	Aspö, Strängnäs kommun	SE
+Stora Sandviken	v	59.6865	14.7723	Järnboås, Nora kommun	SE
+Stora Sandviken	v	59.8570	19.1403	Björkö-Arholma, Norrtälje kommun	SE
+Stora Sandviken	v	60.4976	18.3694	Gräsö, Östhammars kommun	SE
+Sändviken	v	60.4069	17.1759	Hedesunda, Gävle kommun	SE
+Södra Sandvarpet	v	59.5355	18.8397	Ljusterö, Österåkers kommun	SE
+Södra Sandvik	v	58.9708	18.3591	Utö, Haninge kommun	SE
+Södra Sandvik	v	59.0197	18.2159	Muskö, Haninge kommun	SE
+Södra Sandviken	v	59.1232	18.5797	Nämdö, Värmdö kommun	SE
+Södra Sandviken	v	59.1670	18.6513	Nämdö, Värmdö kommun	SE
+Södra Sandviken	v	59.2667	14.0406	Varnum, Kristinehamns kommun	SE
+Södra Sandviken	v	59.4140	17.3435	Ytterselö, Strängnäs kommun	SE
+Södra Sandviken	v	61.9731	16.0327	Ljusdal, Ljusdals kommun	SE
+Västra Sandviken	v	59.3360	17.3763	Överenhörna, Södertälje kommun	SE
+Västra Sandviken	v	59.7756	18.9115	Rådmansö, Norrtälje kommun	SE
+Yttre Sandviken	v	61.5549	17.3345	Hudiksvall, Hudiksvalls kommun	SE

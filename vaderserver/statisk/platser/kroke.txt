@@ -1,0 +1,368 @@
+Krokek	T	58.6677	16.3695	Norrköpings kommun	SE	5053
+Krokeés	T	36.8830	22.5468	Peloponnese	GR	2138
+Krokebäcken	a	57.3721	13.3781	Ambjörnarp, Tranemo kommun	SE
+Krokebäcken	a	57.9065	11.9019	Kareby, Kungälvs kommun	SE
+Krokedan	a	64.3017	17.2408	Åsele kommun	SE
+Krokedeström	a	56.9650	16.3522	Ålem, Mönsterås kommun	SE
+Krokegyl	s	56.3843	14.2825	Örkened, Osby kommun	SE
+Krokegöl	s	56.8860	15.4570	Lenhovda, Uppvidinge kommun	SE
+Krokegöl	s	56.9321	15.2937	Lenhovda, Uppvidinge kommun	SE
+Krokegöl	s	57.1310	14.7353	Asa, Växjö kommun	SE
+Krokegöl	s	57.3095	16.2615	Döderhult, Oskarshamns kommun	SE
+Kroken	a	60.8083	12.7793	Norra Finnskoga, Torsby kommun	SE
+Kroken	a	62.9201	16.6789	Fors, Ragunda kommun	SE
+Kroken	s	56.3361	14.9429	Hällaryd, Karlshamns kommun	SE
+Kroken	s	58.7060	16.2735	Kvillinge, Norrköpings kommun	SE
+Kroken	s	59.6031	14.8365	Nora kommun	SE
+Kroken	s	63.5254	19.7188	Nordmaling, Nordmalings kommun	SE
+Krokenbäck	a	60.6631	16.9689	Valbo, Gävle kommun	SE
+Krokesund	s	58.8616	11.1753	Tjärnö, Strömstads kommun	SE
+Kroketjärnbäcken	a	62.7485	16.4167	Holm, Sundsvalls kommun	SE
+Kroketjärnen	s	62.7416	16.4301	Holm, Sundsvalls kommun	SE
+Krokevatten	s	58.1381	11.4939	Morlanda, Orust kommun	SE
+Krokevattnet	s	58.2518	12.0363	Forshälla, Uddevalla kommun	SE
+Krökedammen	s	60.6901	15.5246	Stora Kopparberg, Falu kommun	SE
+Krökemyst	s	57.5523	11.9751	Släp, Kungsbacka kommun	SE
+Lilla Krokevattnet	s	58.8456	12.2923	Dalskog, Melleruds kommun	SE
+Stora Krokevattnet	s	58.8418	12.3020	Dalskog, Melleruds kommun	SE
+Västra Krokevattnet	s	58.4222	11.8602	Herrestad, Uddevalla kommun	SE
+Östra Krokevattnet	s	58.4334	11.9490	Herrestad, Uddevalla kommun	SE
+Kroke - vatnet	s	61.0178	4.7043	Solund, Vestland fylke	NO
+Krokebekken	a	59.1165	7.5315	Valle, Agder fylke	NO
+Krokebekken	a	59.2463	7.3749	Valle, Agder fylke	NO
+Krokedalsbekken	a	59.7586	11.3041	Indre Østfold, Østfold fylke	NO
+Krokedalsvatnet	s	61.9686	5.3569	Kinn, Vestland fylke	NO
+Krokedalsvatnet	s	62.1345	5.4681	Vanylven, Møre og Romsdal	NO
+Krokedyblan	s	58.3654	7.2619	Hægebostad, Agder fylke	NO
+Krokeelva	a	62.0027	5.5537	Vanylven, Møre og Romsdal	NO
+Krokefonna	a	62.1694	6.3814	Ørsta, Møre og Romsdal	NO
+Krokelbekken	a	59.0815	7.3832	Valle, Agder fylke	NO
+Krokeleintjerne	s	60.9141	8.3747	Hemsedal, Buskerud	NO
+Krokelivatnet	s	61.0065	5.5236	Gulen, Vestland fylke	NO
+Krokelsvatnet	s	59.9928	5.6498	Tysnes, Vestland fylke	NO
+Krokelva	a	61.0091	6.1299	Høyanger, Vestland fylke	NO
+Krokelva	a	61.8445	5.0870	Bremanger, Vestland fylke	NO
+Krokelva	a	62.5423	6.5788	Ålesund, Møre og Romsdal	NO
+Krokelva	a	63.4954	8.8684	Hitra, Trøndelag fylke	NO
+Krokelva	a	63.5584	9.5201	Trøndelag fylke	NO
+Krokelva	a	63.9150	10.1403	Åfjord, Trøndelag fylke	NO
+Krokelva	a	64.5464	11.1424	Namsos, Trøndelag fylke	NO
+Krokelva	a	65.0526	12.2516	Bindal, Nordland fylke	NO
+Krokelva	a	67.0982	14.4077	Beiarn, Nordland fylke	NO
+Krokelva	a	67.2263	15.5479	Fauske, Nordland fylke	NO
+Krokelva	a	67.4892	15.1248	Sørfold, Nordland fylke	NO
+Krokelva	a	67.6501	15.8918	Sørfold, Nordland fylke	NO
+Krokelva	a	68.3150	14.4897	Vågan, Nordland fylke	NO
+Krokelva	a	68.3209	14.3366	Vågan, Nordland fylke	NO
+Krokelva	a	68.3376	16.8956	Narvik, Nordland fylke	NO
+Krokelva	a	68.4086	14.6742	Hadsel, Nordland fylke	NO
+Krokelva	a	68.5020	16.7162	Evenes, Nordland fylke	NO
+Krokelva	a	68.5431	17.7237	Narvik, Nordland fylke	NO
+Krokelva	a	68.5551	14.7216	Hadsel, Nordland fylke	NO
+Krokelva	a	68.8318	17.0472	Ibestad, Troms fylke	NO
+Krokelva	a	68.8788	17.6484	Salangen, Troms fylke	NO
+Krokelva	a	68.9143	19.7078	Målselv, Troms fylke	NO
+Krokelva	a	68.9340	15.7462	Andøy, Nordland fylke	NO
+Krokelva	a	68.9681	17.7230	Salangen, Troms fylke	NO
+Krokelva	a	68.9807	15.1496	Øksnes, Nordland fylke	NO
+Krokelva	a	69.0828	15.8609	Andøy, Nordland fylke	NO
+Krokelva	a	69.2050	17.8776	Senja, Troms fylke	NO
+Krokelva	a	69.2150	19.2089	Balsfjord, Troms fylke	NO
+Krokelva	a	69.2712	18.7826	Balsfjord, Troms fylke	NO
+Krokelva	a	69.2747	17.1573	Senja, Troms fylke	NO
+Krokelva	a	69.3020	19.5176	Balsfjord, Troms fylke	NO
+Krokelva	a	69.3858	17.4067	Senja, Troms fylke	NO
+Krokelva	a	69.4049	18.6659	Balsfjord, Troms fylke	NO
+Krokelva	a	69.4136	17.8466	Senja, Troms fylke	NO
+Krokelva	a	69.4474	17.9499	Senja, Troms fylke	NO
+Krokelva	a	69.5007	18.4524	Balsfjord, Troms fylke	NO
+Krokelva	a	69.5172	20.3732	Kåfjord, Troms fylke	NO
+Krokelva	a	69.7703	18.3900	Tromsø, Troms fylke	NO
+Krokelva	a	69.8218	20.2409	Lyngen, Troms fylke	NO
+Krokelva	a	69.8895	19.4203	Karlsøy, Troms fylke	NO
+Krokelva	a	69.9354	19.7968	Karlsøy, Troms fylke	NO
+Krokelva	a	69.9768	19.6517	Karlsøy, Troms fylke	NO
+Krokelva	a	70.1283	23.3822	Alta, Finnmark fylke	NO
+Krokelva	a	70.3610	31.0243	Vardø kommune, Finnmark fylke	NO
+Krokelva	a	70.8083	24.6261	Måsøy, Finnmark fylke	NO
+Krokelvi	a	60.7180	5.2736	Alver, Vestland fylke	NO
+Krokelvi	a	61.1765	6.9465	Sogndal, Vestland fylke	NO
+Krokelvvatnan,øvre	s	69.6437	19.1197	Tromsø, Troms fylke	NO
+Krokelvvatnet	s	69.2060	19.2031	Balsfjord, Troms fylke	NO
+Krokelvvatnet	s	69.3950	17.4901	Senja, Troms fylke	NO
+Krokelvvatnet,nedre	s	69.6584	19.1054	Tromsø, Troms fylke	NO
+Kroken	a	62.9027	6.9798	Hustadvika, Møre og Romsdal	NO
+Kroken	a	63.0252	8.7579	Surnadal, Møre og Romsdal	NO
+Krokengbekken	a	64.1257	11.8139	Steinkjer, Trøndelag fylke	NO
+Krokengbekken	a	65.9462	13.7622	Hemnes, Nordland fylke	NO
+Kroketbekken	a	62.3924	11.1647	Tolga, Innlandet fylke	NO
+Kroketbekken	a	62.5310	11.1279	Os, Innlandet fylke	NO
+Kroketbekken	a	63.0820	11.7228	Tydal, Trøndelag fylke	NO
+Kroketegrova	a	62.3466	7.4394	Fjord, Møre og Romsdal	NO
+Kroketetjørni	s	61.9671	8.1322	Skjåk, Innlandet fylke	NO
+Kroketevatnet	s	62.4340	6.9963	Fjord, Møre og Romsdal	NO
+Kroketevatnet	s	68.4394	17.9656	Narvik, Nordland fylke	NO
+Kroketjern	s	61.8988	11.9215	Engerdal, Innlandet fylke	NO
+Kroketjønn	s	59.1265	7.3677	Valle, Agder fylke	NO
+Kroketjørn	s	58.2151	7.0868	Lyngdal, Agder fylke	NO
+Kroketjørn	s	59.8493	8.5018	Tinn, Telemark fylke	NO
+Kroketjørn,vle	s	59.8515	8.5086	Tinn, Telemark fylke	NO
+Kroketjørna	s	59.6169	5.2054	Bømlo, Vestland fylke	NO
+Kroketjørna	s	61.5608	5.7365	Sunnfjord, Vestland fylke	NO
+Kroketjørna	s	61.9130	5.3254	Kinn, Vestland fylke	NO
+Kroketjørnane	s	59.1709	7.7343	Fyresdal, Telemark fylke	NO
+Kroketloken	s	62.5366	11.0719	Os, Innlandet fylke	NO
+Krokettjønna	s	62.4107	11.4905	Os, Innlandet fylke	NO
+Krokevann	s	58.1786	7.7843	Kristiansand, Agder fylke	NO
+Krokevannet	s	58.0620	7.3338	Lindesnes, Agder fylke	NO
+Krokevannsbekken	a	58.1771	7.7916	Kristiansand, Agder fylke	NO
+Krokevassbekken	a	58.4284	8.2382	Birkenes, Agder fylke	NO
+Krokevasselva	a	60.9743	5.7201	Høyanger, Vestland fylke	NO
+Krokevassåni	a	59.5584	7.1346	Bykle, Agder fylke	NO
+Krokevatn	s	58.3237	7.0707	Kvinesdal, Agder fylke	NO
+Krokevatn	s	58.3351	8.1221	Birkenes, Agder fylke	NO
+Krokevatn	s	58.4766	6.9823	Kvinesdal, Agder fylke	NO
+Krokevatn	s	58.6148	7.5858	Evje og Hornnes, Agder fylke	NO
+Krokevatn	s	58.6521	7.3152	Åseral, Agder fylke	NO
+Krokevatn	s	58.7667	7.2604	Åseral, Agder fylke	NO
+Krokevatn	s	58.7988	7.1169	Kvinesdal, Agder fylke	NO
+Krokevatn	s	58.8209	6.8933	Sirdal, Agder fylke	NO
+Krokevatn	s	58.9264	8.0679	Åmli, Agder fylke	NO
+Krokevatn	s	59.4009	7.0725	Bykle, Agder fylke	NO
+Krokevatn	s	59.5516	7.1202	Bykle, Agder fylke	NO
+Krokevatn Evre	s	59.0147	7.4212	Valle, Agder fylke	NO
+Krokevatn evre	s	59.2016	7.3756	Valle, Agder fylke	NO
+Krokevatn neire	s	59.1863	7.3758	Valle, Agder fylke	NO
+Krokevatna,nordre	s	61.8059	5.3330	Bremanger, Vestland fylke	NO
+Krokevatnet	s	58.1511	7.2883	Lindesnes, Agder fylke	NO
+Krokevatnet	s	58.1684	7.9269	Kristiansand, Agder fylke	NO
+Krokevatnet	s	58.4150	6.4696	Sokndal, Rogaland fylke	NO
+Krokevatnet	s	58.4294	8.2312	Birkenes, Agder fylke	NO
+Krokevatnet	s	58.5033	6.7049	Sirdal, Agder fylke	NO
+Krokevatnet	s	58.5812	6.7837	Sirdal, Agder fylke	NO
+Krokevatnet	s	58.6133	6.9961	Kvinesdal, Agder fylke	NO
+Krokevatnet	s	58.7452	7.1231	Kvinesdal, Agder fylke	NO
+Krokevatnet	s	58.8016	7.2870	Åseral, Agder fylke	NO
+Krokevatnet	s	58.9061	7.0838	Sirdal, Agder fylke	NO
+Krokevatnet	s	58.9962	7.2703	Valle, Agder fylke	NO
+Krokevatnet	s	59.0124	7.4364	Valle, Agder fylke	NO
+Krokevatnet	s	59.4017	7.0835	Bykle, Agder fylke	NO
+Krokevatnet	s	60.8341	5.4597	Masfjorden, Vestland fylke	NO
+Krokevatnet	s	60.9847	5.7058	Høyanger, Vestland fylke	NO
+Krokevatnet	s	61.0643	4.7823	Solund, Vestland fylke	NO
+Krokevatnet	s	61.4424	6.2174	Sunnfjord, Vestland fylke	NO
+Krokevatnet	s	61.4552	5.9689	Sunnfjord, Vestland fylke	NO
+Krokevatnet	s	61.9944	5.4955	Vanylven, Møre og Romsdal	NO
+Krokevatnet,l	s	58.8967	7.0964	Sirdal, Agder fylke	NO
+Krokevatni,austre	s	58.9460	7.4135	Bygland, Agder fylke	NO
+Krokevatni,vestre	s	58.9457	7.3977	Bygland, Agder fylke	NO
+Krokevatntjødna	s	58.3053	7.1335	Hægebostad, Agder fylke	NO
+Krokevatnæ	s	58.7914	7.6126	Åseral, Agder fylke	NO
+Krokevja	a	60.8731	10.1480	Nordre Land, Innlandet fylke	NO
+Krøkelva	a	69.4079	19.0758	Balsfjord, Troms fylke	NO
+Krokebjörk	o	58.8686	17.5032	Trosa-Vagnhärad, Trosa kommun	SE
+Krokebo	o	58.2459	14.9114	Rinna, Boxholms kommun	SE
+Krokebol	o	59.6904	12.3187	Köla, Eda kommun	SE
+Krokebro	o	56.2491	15.6962	Lösen, Karlskrona kommun	SE
+Krokebro	o	58.4499	13.9439	Locketorp, Skövde kommun	SE
+Krokedala	o	56.6964	13.0327	Snöstorp, Halmstads kommun	SE
+Krokegården	o	57.6385	11.9246	Askim, Göteborgs kommun	SE
+Krokegården	o	57.8216	11.8666	Harestad, Kungälvs kommun	SE
+Krokeholm	o	55.8774	13.6710	Fulltofta, Hörby kommun	SE
+Krokek	o	57.4632	14.3953	Svenarum, Vaggeryds kommun	SE
+Krokek	o	57.5363	14.2965	Svenarum, Vaggeryds kommun	SE
+Krokelund	o	56.2460	15.7078	Augerum, Karlskrona kommun	SE
+Kroken	o	56.1022	13.1220	Västra Sönnarslöv, Klippans kommun	SE
+Kroken	o	56.1057	15.5212	Aspö, Karlskrona kommun	SE
+Kroken	o	56.1219	14.9754	Hällaryd, Karlshamns kommun	SE
+Kroken	o	56.1244	13.3102	Riseberga, Klippans kommun	SE
+Kroken	o	56.2981	15.7243	Augerum, Karlskrona kommun	SE
+Kroken	o	56.3458	14.3444	Örkened, Osby kommun	SE
+Kroken	o	56.3462	12.8379	Förslöv, Båstads kommun	SE
+Kroken	o	56.4038	14.4125	Örkened, Osby kommun	SE
+Kroken	o	56.4421	12.9355	Skummeslöv, Laholms kommun	SE
+Kroken	o	56.5341	15.5576	Vissefjärda, Emmaboda kommun	SE
+Kroken	o	56.6246	14.1899	Stenbrohult, Älmhults kommun	SE
+Kroken	o	56.8144	15.9918	Kristvalla, Nybro kommun	SE
+Kroken	o	56.8742	12.7507	Asige, Falkenbergs kommun	SE
+Kroken	o	56.9890	15.0382	Dädesjö, Växjö kommun	SE
+Kroken	o	57.0841	14.8563	Tolg, Växjö kommun	SE
+Kroken	o	57.1017	16.1453	Långemåla, Högsby kommun	SE
+Kroken	o	57.1617	18.4553	Rone, Gotland kommun	SE
+Kroken	o	57.3336	12.5187	Istorp, Marks kommun	SE
+Kroken	o	57.4238	12.3671	Förlanda, Kungsbacka kommun	SE
+Kroken	o	57.4684	12.0382	Vallda, Kungsbacka kommun	SE
+Kroken	o	57.5023	13.4853	Nittorp, Tranemo kommun	SE
+Kroken	o	57.5111	13.0972	Ullasjö, Svenljunga kommun	SE
+Kroken	o	57.5861	15.8846	Vimmerby kommun	SE
+Kroken	o	57.5890	12.8785	Kinnarumma, Borås kommun	SE
+Kroken	o	57.5995	12.1644	Lindome, Mölndals kommun	SE
+Kroken	o	57.6278	13.4055	Södra Säm, Ulricehamns kommun	SE
+Kroken	o	57.6350	12.0183	Mölndal, Mölndals kommun	SE
+Kroken	o	57.7508	16.7087	Loftahammar, Västerviks kommun	SE
+Kroken	o	57.8046	11.9512	Säve, Göteborgs kommun	SE
+Kroken	o	57.8158	11.8437	Harestad, Kungälvs kommun	SE
+Kroken	o	57.8195	13.0667	Tärby, Borås kommun	SE
+Kroken	o	57.8284	13.4390	Timmele, Ulricehamns kommun	SE
+Kroken	o	57.8295	14.1043	Bankeryd, Jönköpings kommun	SE
+Kroken	o	57.8872	12.0901	Nödinge, Ale kommun	SE
+Kroken	o	57.8906	11.7183	Lycke, Kungälvs kommun	SE
+Kroken	o	57.8937	12.1863	Starrkärr, Ale kommun	SE
+Kroken	o	57.9257	12.0113	Romelanda, Kungälvs kommun	SE
+Kroken	o	57.9464	11.6119	Rönnäng, Tjörns kommun	SE
+Kroken	o	57.9684	11.5960	Stenkyrka, Tjörns kommun	SE
+Kroken	o	57.9884	13.6407	Fivlered, Falköpings kommun	SE
+Kroken	o	57.9937	11.5759	Stenkyrka, Tjörns kommun	SE
+Kroken	o	58.0058	16.7991	Östra Ed, Valdemarsviks kommun	SE
+Kroken	o	58.0098	12.1616	Sankt Peder, Lilla Edets kommun	SE
+Kroken	o	58.0854	11.7393	Valla, Tjörns kommun	SE
+Kroken	o	58.1076	12.4848	Erska, Alingsås kommun	SE
+Kroken	o	58.1267	11.6648	Stala, Orust kommun	SE
+Kroken	o	58.1313	11.5888	Tegneby, Orust kommun	SE
+Kroken	o	58.1371	13.6614	Karleby, Falköpings kommun	SE
+Kroken	o	58.1478	12.2571	Rommele, Trollhättan kommun	SE
+Kroken	o	58.1522	13.0389	Österbitterna, Vara kommun	SE
+Kroken	o	58.1582	12.4263	Lagmansered, Trollhättan kommun	SE
+Kroken	o	58.1628	12.1969	Fors, Trollhättan kommun	SE
+Kroken	o	58.1709	12.9512	Laske-Vedum, Vara kommun	SE
+Kroken	o	58.2011	12.7386	Bäreberg, Essunga kommun	SE
+Kroken	o	58.2092	11.9539	Ljung, Uddevalla kommun	SE
+Kroken	o	58.2135	11.7410	Myckleby, Orust kommun	SE
+Kroken	o	58.2155	13.0088	Södra Lundby, Vara kommun	SE
+Kroken	o	58.2171	11.5764	Morlanda, Orust kommun	SE
+Kroken	o	58.2333	12.3036	Gärdhem, Trollhättan kommun	SE
+Kroken	o	58.2403	13.2115	Edsvära, Vara kommun	SE
+Kroken	o	58.2594	12.4700	Väne-Åsaka, Trollhättan kommun	SE
+Kroken	o	58.2599	13.5167	Bjurum, Falköpings kommun	SE
+Kroken	o	58.2809	16.6298	Ringarum, Valdemarsviks kommun	SE
+Kroken	o	58.2942	11.6097	Bokenäs, Uddevalla kommun	SE
+Kroken	o	58.3062	12.8305	Sparlösa, Vara kommun	SE
+Kroken	o	58.3204	12.3685	Västra Tunhem, Vänersborgs kommun	SE
+Kroken	o	58.3544	13.0271	Uvered, Lidköpings kommun	SE
+Kroken	o	58.3711	11.5195	Brastad, Lysekils kommun	SE
+Kroken	o	58.3768	13.5269	Stenum, Skara kommun	SE
+Kroken	o	58.3804	13.2193	Skallmeja, Skara kommun	SE
+Kroken	o	58.3844	13.0498	Järpås, Lidköpings kommun	SE
+Kroken	o	58.3904	11.3110	Askum, Sotenäs kommun	SE
+Kroken	o	58.4001	14.0111	Sventorp, Skövde kommun	SE
+Kroken	o	58.4041	13.0611	Trässberg, Lidköpings kommun	SE
+Kroken	o	58.4126	12.0320	Lane-Ryr, Uddevalla kommun	SE
+Kroken	o	58.4168	13.3840	Händene, Skara kommun	SE
+Kroken	o	58.4330	12.9772	Gillstad, Lidköpings kommun	SE
+Kroken	o	58.4493	11.4714	Bro, Lysekils kommun	SE
+Kroken	o	58.4546	13.4245	Ova, Götene kommun	SE
+Kroken	o	58.4567	13.2837	Sävare, Lidköpings kommun	SE
+Kroken	o	58.4629	12.9299	Väla, Lidköpings kommun	SE
+Kroken	o	58.5069	16.5979	Östra Ny, Norrköpings kommun	SE
+Kroken	o	58.5389	13.9547	Väring, Skövde kommun	SE
+Kroken	o	58.5514	12.0177	Ödeborg, Färgelanda kommun	SE
+Kroken	o	58.5527	15.8059	Vånga, Norrköpings kommun	SE
+Kroken	o	58.5730	11.9384	Färgelanda kommun	SE
+Kroken	o	58.5833	14.0466	Mo, Töreboda kommun	SE
+Kroken	o	58.6005	11.5555	Svarteborg, Munkedals kommun	SE
+Kroken	o	58.6011	11.9952	Färgelanda kommun	SE
+Kroken	o	58.6081	11.4890	Kville, Tanums kommun	SE
+Kroken	o	58.6521	11.5093	Mo, Tanums kommun	SE
+Kroken	o	58.6548	13.2118	Otterstad, Lidköpings kommun	SE
+Kroken	o	58.6609	12.4772	Järn, Melleruds kommun	SE
+Kroken	o	58.6953	15.5827	Hällestad, Finspångs kommun	SE
+Kroken	o	58.7325	11.3671	Tanum, Tanums kommun	SE
+Kroken	o	58.7728	12.4454	Skållerud, Melleruds kommun	SE
+Kroken	o	58.7957	11.5801	Naverstad, Tanums kommun	SE
+Kroken	o	58.8150	11.2180	Lur, Tanums kommun	SE
+Kroken	o	58.8310	11.2829	Lur, Tanums kommun	SE
+Kroken	o	58.8517	11.1698	Tjärnö, Strömstads kommun	SE
+Kroken	o	58.8705	12.1750	Ödskölt, Bengtsfors kommun	SE
+Kroken	o	58.8886	11.3193	Skee, Strömstads kommun	SE
+Kroken	o	58.9012	11.1584	Tjärnö, Strömstads kommun	SE
+Kroken	o	58.9194	12.6290	Tydje, Åmåls kommun	SE
+Kroken	o	59.0065	12.6132	Tösse, Åmåls kommun	SE
+Kroken	o	59.0269	12.2958	Laxarby, Bengtsfors kommun	SE
+Kroken	o	59.0601	12.6124	Åmål, Åmåls kommun	SE
+Kroken	o	59.0750	13.0632	Botilsäter, Säffle kommun	SE
+Kroken	o	59.1077	13.0523	Huggenäs, Säffle kommun	SE
+Kroken	o	59.1109	17.7137	Grödinge, Botkyrka kommun	SE
+Kroken	o	59.1178	15.4714	Asker, Örebro kommun	SE
+Kroken	o	59.1310	12.6300	Mo, Åmåls kommun	SE
+Kroken	o	59.2002	15.5006	Stora Mellösa, Örebro kommun	SE
+Kroken	o	59.2425	14.9862	Vintrosa, Örebro kommun	SE
+Kroken	o	59.3944	12.7814	Gillberga, Säffle kommun	SE
+Kroken	o	59.5353	18.7076	Ljusterö, Österåkers kommun	SE
+Kroken	o	59.5450	11.9626	Holmedal, Årjängs kommun	SE
+Kroken	o	59.5565	12.1144	Karlanda, Årjängs kommun	SE
+Kroken	o	59.6656	17.7939	Odensala, Sigtuna kommun	SE
+Kroken	o	59.7601	12.5676	Gunnarskog, Arvika kommun	SE
+Kroken	o	59.8026	13.2801	Sunne kommun	SE
+Kroken	o	59.8062	17.8472	Lagga, Knivsta kommun	SE
+Kroken	o	59.8289	19.1174	Björkö-Arholma, Norrtälje kommun	SE
+Kroken	o	59.8402	13.1885	Sunne kommun	SE
+Kroken	o	59.8811	17.7184	Vaksala, Uppsala kommun	SE
+Kroken	o	59.9305	18.0529	Almunge, Uppsala kommun	SE
+Kroken	o	60.0890	13.5099	Ekshärad, Hagfors kommun	SE
+Kroken	o	60.2383	12.8548	Östmark, Torsby kommun	SE
+Kroken	o	60.3579	12.9190	Vitsand, Torsby kommun	SE
+Kroken	o	60.5460	15.7675	Vika, Falu kommun	SE
+Kroken	o	60.9551	13.8829	Venjan, Mora kommun	SE
+Kroken	o	61.8358	16.8045	Norrbo, Hudiksvalls kommun	SE
+Kroken	o	63.3044	18.9605	Arnäs, Örnsköldsviks kommun	SE
+Kroken	o	64.6627	19.8174	Burträsk, Skellefteå kommun	SE
+Kroken	o	65.4563	21.6590	Norrfjärden, Piteå kommun	SE
+Kroken	o	65.7834	22.1692	Nederluleå, Luleå kommun	SE
+Kroken	o	65.8144	23.4127	Nederkalix, Kalix kommun	SE
+Kroken	o	65.9205	23.3765	Nederkalix, Kalix kommun	SE
+Krokens	o	57.1650	14.1248	Voxtorp, Värnamo kommun	SE
+Krokens gård	o	58.9978	11.4309	Skee, Strömstads kommun	SE
+Krokestugan	o	58.4258	11.8581	Herrestad, Uddevalla kommun	SE
+Krokevad	o	58.4851	13.7320	Lerdala, Skövde kommun	SE
+Krokevattnet	o	58.4228	11.9337	Herrestad, Uddevalla kommun	SE
+Krökebäcken	o	59.5867	14.5272	Grythyttan, Hällefors kommun	SE
+Kröken	o	57.8238	11.8228	Harestad, Kungälvs kommun	SE
+Kröken	o	58.0365	11.5926	Klövedal, Tjörns kommun	SE
+Kröken	o	58.5910	13.8024	Ek, Mariestads kommun	SE
+Kröken	o	58.7672	13.8052	Torsö, Mariestads kommun	SE
+Kröken	o	58.8273	13.7348	Torsö, Mariestads kommun	SE
+Kröken	o	59.1436	14.8077	Edsberg, Lekebergs kommun	SE
+Kröken	o	59.2350	14.3901	Degerfors kommun	SE
+Krökerud	o	59.5250	13.1411	Frykerud, Kils kommun	SE
+Krökesbo	o	57.7158	14.5127	Forserum, Nässjö kommun	SE
+Kröket	o	59.4677	14.8564	Viker, Nora kommun	SE
+Kröket	o	59.5075	14.7193	Grythyttan, Hällefors kommun	SE
+Lilla Krokek	o	58.1384	14.5796	Ödeshög, Ödeshögs kommun	SE
+Lilla Krokek	o	58.7069	16.3735	Krokek, Norrköpings kommun	SE
+Lilla Krokemo	o	58.2519	15.2993	Västra Harg, Mjölby kommun	SE
+Norra Kroken	o	58.6509	12.3344	Ör, Melleruds kommun	SE
+Stora Krokek	o	58.1313	14.6010	Ödeshög, Ödeshögs kommun	SE
+Stora Krokemo	o	58.2538	15.2965	Västra Harg, Mjölby kommun	SE
+Södra Kroken	o	58.6546	12.3202	Ör, Melleruds kommun	SE
+Västra Kroken	o	56.3735	15.1573	Backaryd, Ronneby kommun	SE
+Östra Kroken	o	56.3701	15.1467	Backaryd, Ronneby kommun	SE
+Krokeidet	o	60.2272	5.2972	Bergen, Vestland fylke	NO	377	Krokeide
+Krokedal	o	59.7667	11.3167	Lillestrøm, Akershus fylke	NO
+Krokemoa	o	59.1335	10.1734	Sandefjord, Vestfold fylke	NO
+Kroken	o	59.8988	10.8395	Oslo	NO
+Kroken	o	60.0143	11.0258	Lillestrøm, Akershus fylke	NO
+Kroken	o	60.7000	12.0167	Åsnes, Innlandet fylke	NO
+Kroken	o	60.9500	10.7667	Ringsaker, Innlandet fylke	NO
+Kroken	o	62.5623	11.3937	Røros, Trøndelag fylke	NO
+Kroken	o	62.6741	11.4051	Røros, Trøndelag fylke	NO
+Kroken	o	62.8635	8.5126	Sunndal, Møre og Romsdal	NO
+Kroken	o	63.9167	10.1667	Åfjord, Trøndelag fylke	NO
+Kroken	o	66.3650	12.3601	Lurøy, Nordland fylke	NO
+Kroken	o	69.5661	20.5949	Kåfjord, Troms fylke	NO
+Kroken	o	69.6833	19.0833	Tromsø, Troms fylke	NO
+Krokenskogen	o	59.1279	10.1773	Sandefjord, Vestfold fylke	NO
+Kroken	v	56.0762	15.7568	Torhamn, Karlskrona kommun	SE
+Kroken	v	57.1612	18.4521	Rone, Gotland kommun	SE
+Kroken	v	57.2242	18.6921	När, Gotland kommun	SE
+Kroken	v	57.5885	16.5461	Hjorted, Västerviks kommun	SE
+Kroken	v	58.3289	11.8404	Herrestad, Uddevalla kommun	SE
+Kroken	v	58.5098	11.2646	Svenneby, Tanums kommun	SE
+Kroken	v	58.9782	17.7151	Mörkö, Södertälje kommun	SE
+Kroken	v	63.4499	19.7000	Nordmaling, Nordmalings kommun	SE
+Kroken	v	63.8048	20.9849	Holmön, Umeå kommun	SE
+Kroken	v	64.5728	16.9151	Vilhelmina kommun	SE
+Kroken	v	65.0421	21.4585	Byske, Skellefteå kommun	SE
+Kroken	v	65.7033	22.3362	Nederluleå, Luleå kommun	SE
+Krokeviken	v	58.6964	15.5866	Hällestad, Finspångs kommun	SE
+Västra kroken	v	57.8469	16.6730	Loftahammar, Västerviks kommun	SE
+Östra kroken	v	58.2384	16.9778	Gryt, Valdemarsviks kommun	SE

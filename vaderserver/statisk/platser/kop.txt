@@ -1,0 +1,766 @@
+Köping	T	59.5146	15.9841	Köpings kommun	SE	18355
+Kopparberg	T	59.8744	15.0055	Ljusnarsbergs kommun	SE	3065
+Kopparmora	T	59.3370	18.5563	Värmdö kommun	SE	2280
+Köpingebro	T	55.4533	13.9311	Ystads kommun	SE	1254
+Köpmanholmen	T	63.1685	18.5963	Örnsköldsviks kommun	SE	1194
+Köpingsvik	T	56.8780	16.7276	Borgholms kommun	SE
+Köpenhamn	T	55.6759	12.5655	Huvudstadsregionen	DK	1153615	Copenhagen
+Kopeysk	T	55.1169	61.6181	Tjeljabinsk	RU	70780
+Koppal	T	15.3452	76.1548	Karnataka	IN	70698
+Köpenick	T	52.4455	13.5746	State of Berlin	DE	67148
+Kopargaon	T	19.8824	74.4761	Maharashtra	IN	65273
+Kopali	T	22.8372	86.1916	Jharkhand	IN	43256
+Kópavogur	T	64.1123	-21.9130	Huvudstadsregion	IS	40040
+Kopāganj	T	26.0192	83.5663	Uttar Pradesh	IN	33539
+Kop’ung	T	40.6039	125.9467	Chagang	KP	31572
+Kopargo	T	9.8411	1.5423	Donga	BJ	28605
+Koper	T	45.5482	13.7296	Urban Municipality of Koper	SI	25753
+Koprivnica	T	46.1636	16.8297	Koprivnica-Križevci	HR	22262
+Kopawor	T	34.5286	74.2640	Jammu and Kashmir	IN	21771
+Kopřivnice	T	49.5995	18.1448	Moravian-Silesian Region	CZ	21245
+koppana Agrahara	T	12.8551	77.6671	Karnataka	IN	20622
+Koppies	T	-27.2418	27.5742	Fristaten	ZA	16537
+Kopoky	T	-25.2000	45.2000	Androy	MG	15000
+Kopong	T	-24.4833	25.8833	South-East	BW	13823
+Kopervik	T	59.2835	5.3067	Rogaland fylke	NO	11561
+Kopyl’	T	53.1516	27.0913	Minsk voblast	BY	9767
+Koptëvo	T	55.8330	37.5220	Moskva oblast	RU	9700
+Kopychyntsi	T	49.1030	25.9116	Ternopil oblast	UA	6502
+Köprübaşı	T	40.8069	40.1144	Trabzon	TR	5317
+Koppa	T	13.5304	75.3633	Karnataka	IN	5124
+Köprübaşı	T	38.7497	28.4047	Manisa	TR	4688
+Kopernika	T	49.8176	19.0139	Śląsk	PL	4092
+Koplik	T	42.2136	19.4364	Shkodër County	AL	4078
+Kopanskaya	T	46.2787	38.4798	Krasnodar	RU	4008
+Kopashnovo	T	48.2176	23.4837	Transkarpatiens oblast	UA	3010
+Koprivsjtitsa	T	42.6333	24.3500	Sofijska oblast	BG	2885	Koprivshtitsa
+Kopéragui	T	5.7923	-6.6617	Bas-Sassandra	CI	2569
+Kopčany	T	48.7872	17.1135	Trnava	SK	2537
+Koprzywnica	T	50.5934	21.5838	Święty Krzyż	PL	2536
+Koprulu	T	37.0133	35.3355	Adana	TR	2372
+Koprinka	T	42.6333	25.3333	Stara Zagora	BG	2264
+Kop van Zuid	T	51.9055	4.4871	Sydholland	NL	2235
+Kopidlno	T	50.3308	15.2703	Hradec Králové Region	CZ	2231
+Kopanós	T	40.6338	22.1289	Mellersta Makedonien	GR	2202
+Kopomá	T	20.6487	-89.8996	Yucatán	MX	2026
+Koppigen	T	47.1313	7.6052	Bern	CH	1977
+Kopor’ye	T	59.7063	29.0420	Leningrad oblast	RU	1500
+Köprübaşı	T	36.1091	32.8434	Mersin	TR	1290
+Kopliku i Siperm	T	42.2283	19.4667	Shkodër County	AL	1259
+Kopaihorod	T	48.8537	27.8018	Vinnytsia oblast	UA	1247
+Kop Zeedijk	T	52.3758	4.9002	Nordholland	NL	1150
+Kopuaranga	T	-40.8333	175.6667	Wellington	NZ	1130
+Koprivnički Bregi	T	46.1386	16.9058	Koprivnica-Križevci	HR	1118
+Kopiémévogo	T	9.6827	-5.5427	Savanes	CI	1117
+Kopani	T	47.7596	38.3376	Donetsk oblast	UA	1102
+Koppang	T	61.5722	11.0466	Innlandet fylke	NO	1101
+Köprüler	T	39.8784	44.5161	Iğdır	TR	1095
+Kopčevec	T	45.8038	16.2135	Zagreb	HR	1060
+Koprivnički Ivanec	T	46.2028	16.8167	Koprivnica-Križevci	HR	997
+Kopidougou	T	5.5514	-5.5186	Goh-Djiboua	CI	972
+Kopanáki	T	37.2891	21.8185	Peloponnese	GR	913
+Kopytkowo	T	53.7373	18.6491	Pomorze	PL	903
+Kopys’	T	54.3209	30.2885	Vitsebsks voblast	BY	900
+Kopynivtsi	T	48.5434	22.6395	Transkarpatiens oblast	UA	803
+Kopanka	T	49.9835	19.7932	Lillpolens vojvodskap	PL	767
+Koppel	T	40.8342	-80.3223	Pennsylvania	US	743
+Koprucu	T	41.4712	41.5586	Artvin	TR	729
+Kopačin Dol	T	41.9590	21.1387	Zhelino	MK	715
+Kopuzlu	T	37.9531	40.9592	Diyarbakır	TR	710
+Kopingué	T	8.9467	-3.1816	Zanzan	CI	697
+Koprivnica	T	49.1567	21.3943	Prešov	SK	658
+Kopstal	T	49.6644	6.0731	Capellen	LU	657
+Kopperston	T	37.7484	-81.5696	West Virginia	US	616
+Kopfing im Innkreis	T	48.4399	13.6584	Oberösterreich	AT	585
+Köprübaşı Mahallesi	T	40.4666	42.8031	Kars	TR	573
+Kopte	T	21.0555	-89.2307	Yucatán	MX	556
+Koparan	T	39.7268	32.6676	Ankara	TR	520
+Köppling	T	47.0093	15.2446	Steiermark	AT	520
+Koppl	T	47.8081	13.1556	Salzburg	AT	456
+Kopp	T	50.1833	6.5833	Rheinland-Pfalz	DE	197
+Köprübaşı	T	41.0475	35.5169	Samsun	TR	106
+Kopachivka	T	50.8797	25.2227	Volyn oblast	UA
+Kopang Satu	T	-8.6335	116.3517	West Nusa Tenggara	ID
+Kopači	T	43.6783	19.0284	Srpska	BA
+Kopen	T	-8.3085	114.1738	Jawa Timur	ID
+Kopen	T	-8.3621	114.1487	Jawa Timur	ID
+Kopi	T	-6.4401	106.0585	Banten	ID
+Kopibaru	T	-6.1620	105.8729	Banten	ID
+Kopibera	T	-6.1548	105.8734	Banten	ID
+Kopok	T	-6.9436	113.4060	Jawa Timur	ID
+Kopral	T	-8.1819	112.4548	Jawa Timur	ID
+Kop’yëvo	T	54.9926	89.8229	Chakassien	RU
+Köprüköy	T	39.9660	41.8684	Erzurum	TR
+Köprülü	T	36.7316	32.1846	Antalya	TR
+Köprüören	T	39.5083	29.7623	Kütahya	TR
+Kopladutjärnen	s	64.6422	21.1197	Bureå, Skellefteå kommun	SE
+Kopottbäcken	a	59.7641	14.6531	Hällefors kommun	SE
+Kopotten	s	59.4079	14.6020	Karlskoga kommun	SE
+Kopotten	s	59.7704	14.6457	Hällefors kommun	SE
+Koppajärvi	s	68.2415	22.0876	Karesuando, Kiruna kommun	SE
+Koppan	s	57.1880	14.6511	Asa, Växjö kommun	SE
+Kopparbolskärret	s	58.7625	16.3809	Kila, Nyköpings kommun	SE
+Kopparbäcken	a	58.4785	14.4246	Mölltorp, Karlsborgs kommun	SE
+Kopparbäcken	a	59.2870	14.2864	Varnum, Kristinehamns kommun	SE
+Kopparbäcken	a	59.6191	15.0844	Lindesberg, Lindesbergs kommun	SE
+Kopparbäcken	a	59.6290	13.3311	Stora Kil, Kils kommun	SE
+Kopparbäcken	a	59.6322	15.7108	Västra Skedvi, Köpings kommun	SE
+Kopparbäcken	a	63.4655	12.8564	Åre kommun	SE
+Koppardammen	s	57.3607	14.4411	Vrigstad, Sävsjö kommun	SE
+Kopparebäcken	a	59.5529	12.2860	Karlanda, Årjängs kommun	SE
+Kopparegölen	s	57.9700	14.6098	Vireda, Aneby kommun	SE
+Kopparen	s	59.6306	15.7220	Kolsva, Köpings kommun	SE
+Kopparesjön	s	56.3398	14.4851	Kyrkhult, Olofströms kommun	SE
+Koppargravarna	s	55.5636	13.2454	Hyby, Svedala kommun	SE
+Koppargruvbäcken	a	60.1372	16.3970	Folkärna, Avesta kommun	SE
+Koppargrytan	s	58.9841	11.8020	Dals-Ed kommun	SE
+Koppargrönbäcken	a	63.4590	13.1036	Kall, Åre kommun	SE
+Koppargölakärret	s	58.6600	15.0036	Västra Ny, Motala kommun	SE
+Koppargölen	s	58.5478	15.6828	Stjärnorp, Linköpings kommun	SE
+Kopparhytteån	a	60.0243	15.0905	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Kopparhäjegyl	s	56.4066	14.7732	Almundsryd, Tingsryds kommun	SE
+Kopparhöljan	a	56.5788	13.3272	Knäred, Laholms kommun	SE
+Kopparkitteln	s	58.4119	11.8120	Skredsvik, Uddevalla kommun	SE
+Kopparmyrbäcken	a	63.7970	18.6612	Björna, Örnsköldsviks kommun	SE
+Kopparnässtruckorna	a	65.4506	21.4342	Norrfjärden, Piteå kommun	SE
+Kopparpagölen	s	57.9515	14.6704	Adelöv, Tranås kommun	SE
+Kopparsjärv	s	66.4679	22.3790	Överkalix kommun	SE
+Kopparsjärvsbäcken	a	66.4830	22.3659	Överkalix kommun	SE
+Kopparsjön	s	58.4921	14.3939	Mölltorp, Karlsborgs kommun	SE
+Kopparsjön	s	58.6106	15.1346	Kristberg, Motala kommun	SE
+Kopparslagarbäcken	a	63.2800	18.6516	Själevad, Örnsköldsviks kommun	SE
+Koppartjärnen	s	58.8901	11.7878	Töftedal, Dals-Ed kommun	SE
+Koppartjärnen	s	59.1590	14.5430	Nysund, Degerfors kommun	SE
+Koppartjärnen	s	59.3274	11.9153	Trankil, Årjängs kommun	SE
+Koppartjärnen	s	59.5642	11.9196	Töcksmark, Årjängs kommun	SE
+Koppartjärnen	s	59.6073	11.8903	Östervallskog, Årjängs kommun	SE
+Koppartjärnen	s	59.8858	14.7159	Hjulsjö, Hällefors kommun	SE
+Koppartjärnen	s	59.9546	14.8476	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Koppartjärnen	s	59.9825	15.4437	Söderbärke, Smedjebackens kommun	SE
+Koppartjärnen	s	60.5552	16.5900	Ovansjö, Sandvikens kommun	SE
+Koppartjärnen	s	63.4051	17.3682	Resele, Sollefteå kommun	SE
+Koppartjärnen	s	63.6655	19.3579	Nordmaling, Nordmalings kommun	SE
+Koppartjärnen	s	63.9706	19.0654	Bjurholm, Bjurholms kommun	SE
+Koppartjärnen	s	66.3057	19.6976	Jokkmokk, Jokkmokks kommun	SE
+Koppartjärnet	s	58.9936	12.0691	Håbol, Dals-Ed kommun	SE
+Koppartjärnet	s	59.6173	12.2026	Järnskog, Eda kommun	SE
+Koppartjärnsbäcken	a	59.1583	14.5303	Nysund, Degerfors kommun	SE
+Koppartjärnsbäcken	a	59.3257	11.9174	Trankil, Årjängs kommun	SE
+Koppartorpstjärnen	s	59.8334	13.4019	Ransäter, Munkfors kommun	SE
+Kopparviken	s	59.1882	11.8754	Torrskog, Bengtsfors kommun	SE
+Kopparån	a	63.8898	14.3477	Laxsjö, Krokoms kommun	SE
+Koppegöl	s	56.4660	14.8829	Urshult, Tingsryds kommun	SE
+Koppelojärvi	s	67.3443	22.3839	Tärendö, Pajala kommun	SE
+Koppelojärvi	s	67.8106	22.4910	Kiruna kommun	SE
+Koppelonniva	a	66.1482	23.4111	Hietaniemi, Övertorneå kommun	SE
+Koppersjön	s	56.4470	15.4053	Eringsboda, Ronneby kommun	SE
+Kopperudstjärnet	s	59.2810	12.5869	Långserud, Säffle kommun	SE
+Kopperödsån	a	58.4177	12.0256	Lane-Ryr, Uddevalla kommun	SE
+Koppessibäcken	a	61.1325	16.1146	Bollnäs kommun	SE
+Koppetorpssjön	s	58.2063	16.7694	Gryt, Valdemarsviks kommun	SE
+Koppgöl	s	56.6233	15.1129	Linneryd, Tingsryds kommun	SE
+Koppgölen	s	57.4750	16.2171	Kristdala, Oskarshamns kommun	SE
+Koppgölen	s	57.4960	16.1788	Vena, Hultsfreds kommun	SE
+Koppgölen	s	57.8843	15.6876	Horn, Kinda kommun	SE
+Koppingesjön	s	56.6002	14.3585	Virestad, Älmhults kommun	SE
+Koppismyrbäcken	a	64.6048	21.0338	Bureå, Skellefteå kommun	SE
+Koppitjärnbäcken	a	64.4223	20.8454	Nysätra, Robertsfors kommun	SE
+Koppitjärnen	s	64.4252	20.8355	Nysätra, Robertsfors kommun	SE
+Koppojärvi	s	67.0461	20.8484	Gällivare kommun	SE
+Koppomsbäcken	a	59.6900	12.2356	Köla, Eda kommun	SE
+Kopporna	s	58.7106	16.3401	Krokek, Norrköpings kommun	SE
+Koppotsjoki	a	66.6496	20.8398	Jokkmokk, Jokkmokks kommun	SE
+Koppsjön	s	58.6661	15.4862	Hällestad, Finspångs kommun	SE
+Kopptjärnarna	s	63.7203	20.9147	Holmön, Umeå kommun	SE
+Kopptjärnen	s	59.5563	12.2634	Karlanda, Årjängs kommun	SE
+Kopptjärnet	s	59.6135	12.6857	Arvika kommun	SE
+Koppungeån	a	58.2971	11.9187	Forshälla, Uddevalla kommun	SE
+Koppungstjärnet	s	59.0309	12.4302	Edsleskog, Åmåls kommun	SE
+Koptjärnarna	s	61.6113	13.0721	Särna, Älvdalens kommun	SE
+Kopumpan	s	59.9667	17.0917	Vittinge, Heby kommun	SE
+Köpabäcken	a	57.1922	14.4679	Hjälmseryd, Sävsjö kommun	SE
+Köpabäcken	a	57.5828	14.1011	Byarum, Vaggeryds kommun	SE
+Köpestjärnen	s	65.3451	16.6573	Stensele, Storumans kommun	SE
+Köphultasjö	s	56.4129	13.5210	Markaryd, Markaryds kommun	SE
+Köphultssjön	s	56.4167	13.5167		SE
+Köpingsån	a	59.5024	16.0218	Köping, Köpings kommun	SE
+Köpmanbäcken	a	60.3647	16.6070	Österfärnebo, Sandvikens kommun	SE
+Köpmantjärnbäcken	a	63.0843	17.8436	Styrnäs, Kramfors kommun	SE
+Köpmantjärnen	s	62.2080	16.8386	Attmar, Sundsvalls kommun	SE
+Köpmantjärnen	s	63.0801	17.8595	Styrnäs, Kramfors kommun	SE
+Köpmyrbäcken	a	63.3076	18.1794	Sidensjö, Örnsköldsviks kommun	SE
+Köppvallkällan	a	61.8809	12.6705	Idre, Älvdalens kommun	SE
+Köpsjön	s	56.5911	13.4219	Hinneryd, Markaryds kommun	SE
+Köpsjön	s	57.0155	13.8710	Dannäs, Värnamo kommun	SE
+Lilla Kopparetjärnen	s	59.5473	12.2610	Karlanda, Årjängs kommun	SE
+Lilla Köperödssjön	s	58.3656	12.0233	Lane-Ryr, Uddevalla kommun	SE
+Stora Kopparetjärnen	s	59.5468	12.2700	Karlanda, Årjängs kommun	SE
+Stora Koppen	s	61.2069	16.3569	Bollnäs kommun	SE
+Stora Köperödssjön	s	58.3609	12.0232	Lane-Ryr, Uddevalla kommun	SE
+Västra Koppartjärnen	s	59.6710	11.9893	Östervallskog, Årjängs kommun	SE
+Östra Koppartjärnen	s	59.6742	12.0027	Östervallskog, Årjängs kommun	SE
+Jezioro Kopanickie	s	52.1235	15.9063	Storpolens vojvodskap	PL
+Jezioro Kopań	s	54.4819	16.4519	Västpommerns vojvodskap	PL
+Jezioro Koprowo	s	53.9783	14.6499	Västpommerns vojvodskap	PL
+Kopa	s	59.4237	9.7884	Larvik, Vestfold fylke	NO
+Kopakanpuro	a	64.2461	29.5265	Kehys-Kainuu, Kajanaland	FI
+Kopakkaoja	a	64.0870	24.5021	Ylivieska, Norra Österbotten	FI
+Kopane	s	62.2993	5.8768	Ulstein, Møre og Romsdal	NO
+Kopanica	a	52.0169	16.1634	Storpolens vojvodskap	PL
+Kopanjek Kanal	a	45.9836	17.2858		HR
+Kopanjärvi	s	61.8159	24.8069	Jämsä, Mellersta Finland	FI
+Kopankoski	a	61.1474	23.6340	Etelä-Pirkanmaa, Birkaland	FI
+Kopanlampi	s	61.2187	26.3096	Lahti, Päijänne-Tavastland	FI
+Kopanoja	a	60.2520	23.5072	Egentliga Finland	FI
+Kopanoja	a	60.6255	22.9693	Egentliga Finland	FI
+Kopanpuro	a	66.0980	29.4526	Koillismaa, Norra Österbotten	FI
+Kopara	s	66.3531	23.7064	Torniolaakso, Lappland	FI
+Koparajärvi	s	68.5678	24.7671	Tunturi-Lappi, Lappland	FI
+Koparalampi	s	69.5035	28.5614	Pohjois-Lappi, Lappland	FI
+Kopardipilen	s	59.6552	9.1453	Notodden, Telemark fylke	NO
+Koparlona	s	61.1574	4.9687	Solund, Vestland fylke	NO
+Koparvatnet	s	60.4165	5.2358	Askøy, Vestland fylke	NO
+Kopatsíno Réma	a	40.9500	23.3667		GR
+Kopačica	a	42.5264	18.3381	Dubrovnik-Neretva	HR
+Kopačko Jezero	s	45.6028	18.8528	Osijek-Baranja	HR
+Kopačnica	a	46.1067	14.1186		SI
+Kopchin	a	48.3674	24.6573		UA
+Kopegrova	a	61.8766	6.8655	Stryn, Vestland fylke	NO
+Kopen	s	59.4333	9.3000	Midt-Telemark, Telemark fylke	NO
+Kopendorfer Au	a	54.4820	11.0112	Schleswig-Holstein	DE
+Kopernica	a	48.6652	18.8734	Banská Bystrica	SK
+Koperoja	a	60.6159	21.7506	Vakka-Suomi, Egentliga Finland	FI
+Kopevatnet	s	62.0520	5.3909	Stad, Vestland fylke	NO
+Kopfergraben	a	47.5035	11.4185	Bayern	DE
+Kopheibeek	a	50.7500	4.2167	Flandern	BE
+Kopinonlampi	s	61.8582	27.2273	Mikkeli, Södra Savolax	FI
+Kopiolampi	s	65.1981	28.4258	Kehys-Kainuu, Kajanaland	FI
+Kopionlammit	s	66.1093	27.5598	Itä-Lappi, Lappland	FI
+Kopistuksenperä	a	65.6733	27.6935	Oulunkaari, Norra Österbotten	FI
+Kopiunes Ezers	s	56.9686	27.0600	Lazdukalna pagasts, Balvi Municipality	LV
+Kopla	a	52.3000	16.9167	Storpolens vojvodskap	PL
+Koplandtjern	s	59.9302	9.8716	Modum, Buskerud	NO
+Kopljević	a	44.6908	19.5931		RS
+Koplyčianka	a	54.7082	25.0745	Vilnius District Municipality, Vilnius	LT
+Kopna	a	61.9960	5.8079	Volda, Møre og Romsdal	NO
+Kopolanjoki	a	61.5711	25.1686	Tampere, Birkaland	FI
+Kopolanlampi	s	63.1826	28.4290	Kuopio, Landskapet Norra Savolax	FI
+Kopolanoja	a	62.1622	28.2166	Savonlinna, Södra Savolax	FI
+Koponen	s	64.2805	29.5719	Kajanaland	FI
+Koponoja	a	61.1681	21.8311	Rauma, Satakunta	FI
+Koposenpuro	a	62.8366	30.2331	Joensuu, Norra Karelen	FI
+Kopottilampi	s	62.9365	29.9067	Joensuu, Norra Karelen	FI
+Koppa-Suolikas	s	60.3400	24.5602	Helsinki sub-region, Nyland	FI
+Koppaelva	a	62.1091	6.2994	Ørsta, Møre og Romsdal	NO
+Koppagrovi	a	61.4750	6.7399	Sogndal, Vestland fylke	NO
+Koppajärvi	s	61.3192	25.0911	Lahti, Päijänne-Tavastland	FI
+Koppalammi	s	60.5097	24.4341	Helsinki sub-region, Nyland	FI
+Koppalampi	s	60.4816	24.5995	Helsinki sub-region, Nyland	FI
+Koppalampi	s	60.5736	24.0644	Nyland	FI
+Koppalampi	s	63.1116	24.8662	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Koppalampi	s	64.3213	25.6185	Haapavesi-Siikalatva, Norra Österbotten	FI
+Koppalampi	s	67.0075	26.9592	Itä-Lappi, Lappland	FI
+Koppalanjoki	a	63.1774	28.9789	Joensuu, Norra Karelen	FI
+Koppalanjärvi	s	63.1689	29.0083	Joensuu, Norra Karelen	FI
+Koppangsvatnet	s	69.6818	20.2011	Lyngen, Troms fylke	NO
+Kopparbekken	a	63.2603	8.9094	Heim, Trøndelag fylke	NO
+Koppardalvatnet	s	70.6983	22.8272	Hasvik, Finnmark fylke	NO
+Koppardammen	s	64.5539	13.1906	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Kopparelva	a	69.8955	19.4201	Karlsøy, Troms fylke	NO
+Kopparelva	a	70.0191	21.9389	Kvænangen, Troms fylke	NO
+Kopparskardelva	a	68.7426	18.2464	Bardu, Troms fylke	NO
+Kopparskardtjørna	s	68.7579	18.7056	Bardu, Troms fylke	NO
+Koppartjønn	s	59.3858	8.7934	Seljord, Telemark fylke	NO
+Koppartjørn	s	58.8636	8.5980	Åmli, Agder fylke	NO
+Koppartjørna	s	63.7963	9.7503	Ørland, Trøndelag fylke	NO
+Koppartjørnane	s	58.9671	8.6786	Nissedal, Telemark fylke	NO
+Kopparträsk	s	60.1480	24.0086	Nyland	FI
+Kopparvassåga	a	66.3331	14.8718	Nordland fylke	NO
+Kopparvatnet	s	58.8706	8.6002	Åmli, Agder fylke	NO
+Kopparvatnet	s	66.3724	14.9319	Rana, Nordland fylke	NO
+Kopparvatnet	s	69.8993	19.3830	Karlsøy, Troms fylke	NO
+Kopparvikelva	a	70.1619	19.0489	Karlsøy, Troms fylke	NO
+Koppaskreda	a	61.3100	6.5397	Sogndal, Vestland fylke	NO
+Koppavaska	a	61.5210	7.4372	Luster, Vestland fylke	NO
+Koppe-elva	a	62.0229	6.3850	Volda, Møre og Romsdal	NO
+Koppedalsvatnet	s	62.0772	5.7748	Vanylven, Møre og Romsdal	NO
+Koppeelva	a	62.0749	5.8927	Volda, Møre og Romsdal	NO
+Koppeelva	a	62.4040	5.9797	Hareid, Møre og Romsdal	NO
+Koppefonna	a	62.1496	6.3896	Ørsta, Møre og Romsdal	NO
+Koppegrova	a	61.9839	6.0537	Volda, Møre og Romsdal	NO
+Koppelbecke	a	52.2983	7.2272	Niedersachsen	DE
+Koppelgraben	a	52.7202	13.0792	Brandenburg	DE
+Koppelinoja	a	65.3442	25.3625	Oulunkaari, Norra Österbotten	FI
+Koppelinoja	a	66.3074	23.8356	Torniolaakso, Lappland	FI
+Koppellucher Graben	a	52.8832	12.5406	Brandenburg	DE
+Koppelo	s	64.9100	29.4175	Kehys-Kainuu, Kajanaland	FI
+Koppelo-oja	a	61.9716	28.2979	Savonlinna, Södra Savolax	FI
+Koppelo-oja	a	63.5848	24.3622	Kokkola, Mellersta Österbotten	FI
+Koppelo-oja	a	64.4578	25.1900	Raahe, Norra Österbotten	FI
+Koppelo-oja	a	65.5398	25.9380	Oulu, Norra Österbotten	FI
+Koppelo-oja	a	66.3743	27.2601	Itä-Lappi, Lappland	FI
+Koppelo-oja	a	68.5374	27.1533	Pohjois-Lappi, Lappland	FI
+Koppeloja	a	60.3982	24.2676	Nyland	FI
+Koppelojoki	a	63.6947	28.7521	Pielisen Karjala, Norra Karelen	FI
+Koppelojoki	a	65.6830	29.9556		FI
+Koppelojoki	a	65.9035	29.9694	Koillismaa, Norra Österbotten	FI
+Koppelojoki	a	66.1804	27.6121	Itä-Lappi, Lappland	FI
+Koppelojärvi	s	61.7275	21.6522	Pori, Satakunta	FI
+Koppelojärvi	s	61.8273	24.4602	Ylä-Pirkanmaa, Birkaland	FI
+Koppelojärvi	s	62.5485	24.5637	Keuruu, Mellersta Finland	FI
+Koppelojärvi	s	63.6951	28.6588	Norra Karelen	FI
+Koppelojärvi	s	65.8990	29.9974	Norra Österbotten	FI
+Koppelojärvi	s	66.1680	27.6388	Lappland	FI
+Koppelojärvi	s	66.3756	28.9265	Koillismaa, Norra Österbotten	FI
+Koppelojärvi	s	66.3907	27.2466	Itä-Lappi, Lappland	FI
+Koppelojärvi	s	68.2856	24.9247	Tunturi-Lappi, Lappland	FI
+Koppelokorvenlampi	s	66.4141	28.7077	Koillismaa, Norra Österbotten	FI
+Koppelolamminpuro	a	64.8556	27.6051	Kehys-Kainuu, Kajanaland	FI
+Koppelolammit	s	61.7372	24.2196	Tampere, Birkaland	FI
+Koppelolampi	s	62.1244	24.8719	Jämsä, Mellersta Finland	FI
+Koppelolampi	s	63.1538	30.8506	Pielisen Karjala, Norra Karelen	FI
+Koppelolampi	s	63.3166	30.7567	Pielisen Karjala, Norra Karelen	FI
+Koppelolampi	s	63.6029	30.1937	Pielisen Karjala, Norra Karelen	FI
+Koppelolampi	s	63.6583	29.8944	Pielisen Karjala, Norra Karelen	FI
+Koppelolampi	s	63.7967	29.2852	Pielisen Karjala, Norra Karelen	FI
+Koppelolampi	s	64.0138	29.2921	Kehys-Kainuu, Kajanaland	FI
+Koppelolampi	s	64.3023	30.2483	Kehys-Kainuu, Kajanaland	FI
+Koppelolampi	s	64.8580	27.5927	Kehys-Kainuu, Kajanaland	FI
+Koppelolampi	s	64.9235	29.4770	Kehys-Kainuu, Kajanaland	FI
+Koppelolampi	s	65.1353	25.9405	Oulu, Norra Österbotten	FI
+Koppelolampi	s	65.2105	27.1704	Oulunkaari, Norra Österbotten	FI
+Koppelolampi	s	65.3316	29.5213	Kehys-Kainuu, Kajanaland	FI
+Koppelolampi	s	65.4216	28.6292	Koillismaa, Norra Österbotten	FI
+Koppelolampi	s	65.4367	28.5923	Koillismaa, Norra Österbotten	FI
+Koppelolampi	s	65.8392	29.6766	Koillismaa, Norra Österbotten	FI
+Koppelolampi	s	66.1118	27.1148	Rovaniemi, Lappland	FI
+Koppelolampi	s	66.3724	29.6267		FI
+Koppelolampi	s	66.3804	28.9272	Koillismaa, Norra Österbotten	FI
+Koppelolampi	s	67.4113	27.6029	Itä-Lappi, Lappland	FI
+Koppelolampi	s	68.5334	27.1073	Pohjois-Lappi, Lappland	FI
+Koppelonhukkumalampi	s	68.5809	27.5864	Pohjois-Lappi, Lappland	FI
+Koppelonkurunjärvi	s	70.3353	25.5903	Porsanger, Finnmark fylke	NO
+Koppelonsilmä	s	62.1532	24.9180	Jämsä, Mellersta Finland	FI
+Koppelopuro	a	63.6746	29.8951	Pielisen Karjala, Norra Karelen	FI
+Koppelopuro	a	63.8300	27.1079	Ylä-Savo, Landskapet Norra Savolax	FI
+Koppelopuro	a	63.9501	26.7462	Ylä-Savo, Landskapet Norra Savolax	FI
+Koppelopuro	a	65.3239	29.5081	Kehys-Kainuu, Kajanaland	FI
+Koppelopuro	a	65.8405	29.6658	Koillismaa, Norra Österbotten	FI
+Koppelopuro	a	66.1295	29.2925	Koillismaa, Norra Österbotten	FI
+Koppelorovanoja	a	66.2631	24.8967	Kemi-Tornio, Lappland	FI
+Koppeloselkä	s	66.1039	27.0721	Rovaniemi, Lappland	FI
+Koppelosuvanto	a	67.6132	26.1172	Pohjois-Lappi, Lappland	FI
+Koppelovaaranoja	a	66.7889	24.0381	Torniolaakso, Lappland	FI
+Koppelva	a	61.9878	5.9932	Volda, Møre og Romsdal	NO
+Koppelva	a	62.0363	6.4150	Volda, Møre og Romsdal	NO
+Koppelva	a	62.2403	6.3501	Ørsta, Møre og Romsdal	NO
+Koppelva	a	62.2821	6.1185	Ørsta, Møre og Romsdal	NO
+Koppenteich	s	51.4000	14.7333	Sachsen	DE
+Koppentraun	a	47.5833	13.7167		AT
+Koppenwinkellacke	s	47.5667	13.7333	Oberösterreich	AT
+Kopperdammen	s	63.4242	10.2803	Trondheim, Trøndelag fylke	NO
+Kopperhaugtjern	s	60.0392	10.6644	Oslo	NO
+Kopperistuukki	s	62.6212	25.9577	Äänekoski, Mellersta Finland	FI
+Kopperojärvi	s	65.5040	25.4230	Oulunkaari, Norra Österbotten	FI
+Kopperpahler Au	a	54.3448	10.0650	Schleswig-Holstein	DE
+Kopperudbekken	a	59.6264	11.5157	Aurskog-Høland, Akershus fylke	NO
+Kopperviktjernet	s	69.5732	30.1530	Sør-Varanger, Finnmark fylke	NO
+Koppesettjønn	s	59.6357	9.1456	Notodden, Telemark fylke	NO
+Koppevatnet	s	61.9343	5.2824	Stad, Vestland fylke	NO
+Koppevatnet	s	62.1415	5.5354	Vanylven, Møre og Romsdal	NO
+Koppevatnet	s	62.1447	5.7418	Vanylven, Møre og Romsdal	NO
+Koppevatnet	s	62.1789	5.8851	Volda, Møre og Romsdal	NO
+Koppevatnet	s	62.2833	6.0680	Ørsta, Møre og Romsdal	NO
+Koppevatnet	s	62.3768	5.9594	Hareid, Møre og Romsdal	NO
+Kopphaugtjønna	s	61.7710	6.5273	Gloppen, Vestland fylke	NO
+Koppiaislampi	s	65.2239	28.8238	Kehys-Kainuu, Kajanaland	FI
+Koppielva	a	70.0408	22.1490	Kvænangen, Troms fylke	NO
+Koppilampi	s	63.1185	27.3868	Kuopio, Landskapet Norra Savolax	FI
+Koppilonoja	a	60.6319	22.7195	Egentliga Finland	FI
+Koppivatnet	s	70.0471	22.1349	Kvænangen, Troms fylke	NO
+Koppmoelva	a	69.5857	18.9469	Tromsø, Troms fylke	NO
+Kopptjern	s	59.9371	11.7414	Aurskog-Høland, Akershus fylke	NO
+Kopptjønn	s	58.0958	7.8667	Kristiansand, Agder fylke	NO
+Kopptjørnin	s	61.8060	8.8272	Lom, Innlandet fylke	NO
+Koppvasselva	a	68.1567	16.7143	Narvik, Nordland fylke	NO
+Koppvatnet	s	64.1839	11.6840	Steinkjer, Trøndelag fylke	NO
+Koppvatnet	s	65.6530	12.5684	Vevelstad, Nordland fylke	NO
+Koppvatnet	s	68.1664	16.6399	Narvik, Nordland fylke	NO
+Koppvatnet,l	s	68.1547	16.6903	Narvik, Nordland fylke	NO
+Koppány	a	46.5862	18.4313		HU
+Koppâjävri	s	69.1446	28.0746	Pohjois-Lappi, Lappland	FI
+Koprajoki	a	66.3074	28.9972	Koillismaa, Norra Österbotten	FI
+Kopralampi	s	63.0170	29.6887	Joensuu, Norra Karelen	FI
+Kopralampi	s	64.7027	29.9402	Kehys-Kainuu, Kajanaland	FI
+Koprapuro	a	63.0386	29.6738	Joensuu, Norra Karelen	FI
+Kopraslahti	s	63.4848	29.3398	Pielisen Karjala, Norra Karelen	FI
+Kopreinbach	a	46.4911	14.6728	Kärnten	AT
+Koprinka	s	42.6167	25.3000	Stara Zagora	BG
+Kopriva	a	42.3145	22.4919	Kyustendil	BG
+Kopriven	a	42.1135	23.0338	Kyustendil	BG
+Koprivnica	a	42.3842	22.0258		RS
+Koprivnica	a	46.1497	16.8822		HR
+Koprivnica	a	46.2331	15.2442		SI
+Koprivska Reka	a	41.9667	24.7167	Plovdiv	BG
+Koprová	a	49.1500	19.9167	Prešov	SK
+Kopru	s	62.6306	26.3257	Äänekoski, Mellersta Finland	FI
+Koprzywianka	a	50.5667	21.6667	Nedre Karpaternas vojvodskap	PL
+Kopsalampi	s	63.3232	29.2409	Joensuu, Norra Karelen	FI
+Kopsalampi	s	65.6505	28.9695	Koillismaa, Norra Österbotten	FI
+Kopsamo	s	61.7848	24.4731	Ylä-Pirkanmaa, Birkaland	FI
+Kopsanjärvi	s	63.2623	30.6026	Pielisen Karjala, Norra Karelen	FI
+Kopsanlampi	s	63.7523	24.1391	Kaustinen, Mellersta Österbotten	FI
+Kopsanpuro	a	63.2655	30.6075	Pielisen Karjala, Norra Karelen	FI
+Kopsaoja	a	65.6460	28.9641	Koillismaa, Norra Österbotten	FI
+Kopsapuro	a	64.2143	29.2030	Kehys-Kainuu, Kajanaland	FI
+Kopsjoki	a	61.1723	24.7467	Hämeenlinna, Egentliga Tavastland	FI
+Kopstadelva	a	59.5692	10.0766	Holmestrand, Vestfold fylke	NO
+Kopsusjoki	a	68.0316	27.7476	Lappland	FI
+Kopsusjärvi	s	68.2360	27.5569	Lappland	FI
+Kopsuslampi	s	68.1068	27.9863	Pohjois-Lappi, Lappland	FI
+Kopsuslampi	s	68.2418	27.5689	Pohjois-Lappi, Lappland	FI
+Kopsusoja	a	68.2392	27.5627	Pohjois-Lappi, Lappland	FI
+Kopukkajärvi	s	68.7259	28.4835	Pohjois-Lappi, Lappland	FI
+Kopytkówka	a	53.5467	22.8721	Podlasie	PL
+Kopytná	a	49.6333	18.7167	Moravian-Silesian Region	CZ
+Kopējais Dīķis	s	56.7358	21.7194	Kazdangas pagasts, South Kurzeme Municipality	LV
+Kopūstiskių Ežeras	s	55.0773	25.2851	Moletai, Utena	LT
+Kõpu Jõgi	a	58.3906	25.3006	Viljandi län	EE
+Köpchensee	s	52.6258	13.3703	State of Berlin	DE
+Köpernitzer See	s	53.0761	12.9660	Brandenburg	DE
+Köpinlammit	s	64.2044	28.5878	Kajaani, Kajanaland	FI
+Köpinpuro	a	64.6979	27.6913	Kehys-Kainuu, Kajanaland	FI
+Köppernitz	a	53.8949	11.4532	Mecklenburg-Vorpommern	DE
+Köpänlampi	s	62.3214	24.8841	Keuruu, Mellersta Finland	FI
+Köpönoja	a	65.6458	26.9913	Oulunkaari, Norra Österbotten	FI
+Ķopas Dīķis	s	57.2161	25.0131	Līgatnes pagasts, Cēsis kommun	LV
+Gamla Köpstad	o	57.0419	12.2572	Varbergs kommun	SE
+Gamla Köpstad	o	57.0446	12.2900	Träslöv, Varbergs kommun	SE
+Kopallen	o	58.0047	11.6478	Stenkyrka, Tjörns kommun	SE
+Kopallen	o	58.7405	11.3576	Tanum, Tanums kommun	SE
+Koparven	o	60.1772	17.5495	Vendel, Tierps kommun	SE
+Koparvet	o	60.5508	15.8097	Vika, Falu kommun	SE
+Koperud	o	59.1739	12.1353	Torrskog, Bengtsfors kommun	SE
+Koppar-Erkes	o	61.7551	16.2208	Järvsö, Ljusdals kommun	SE
+Kopparberg	o	58.9294	15.2868	Lerbäck, Askersunds kommun	SE
+Kopparberg	o	65.7010	15.9497	Tärna, Storumans kommun	SE
+Kopparbo	o	58.6577	16.4693	Krokek, Norrköpings kommun	SE
+Kopparbo	o	59.9800	15.4499	Söderbärke, Smedjebackens kommun	SE
+Kopparbol	o	58.7550	16.3769	Kila, Nyköpings kommun	SE
+Kopparbol	o	58.8987	16.4424	Björkvik, Katrineholms kommun	SE
+Kopparbol	o	58.9261	12.2859	Steneby, Bengtsfors kommun	SE
+Kopparbolet	o	58.6611	13.6531	Björsäter, Mariestads kommun	SE
+Kopparbolstorp	o	58.7514	16.3786	Kila, Nyköpings kommun	SE
+Koppardalen	o	58.7691	15.4306	Tjällmo, Motala kommun	SE
+Koppardalen	o	58.8360	11.9434	Rölanda, Dals-Ed kommun	SE
+Koppardalen	o	60.1472	16.1760	Avesta kommun	SE
+Koppardammen	o	58.2455	12.4604	Väne-Åsaka, Trollhättan kommun	SE
+Koppardy	o	58.3169	15.8226	Grebo, Åtvidabergs kommun	SE
+Kopparebo	o	57.1844	13.1162	Kalv, Svenljunga kommun	SE
+Kopparebol	o	58.7756	12.3536	Dalskog, Melleruds kommun	SE
+Kopparebygd	o	56.5130	13.9664	Göteryd, Älmhults kommun	SE
+Kopparebäcken	o	59.5520	12.2991	Karlanda, Årjängs kommun	SE
+Kopparemåla	o	56.3123	14.6013	Kyrkhult, Olofströms kommun	SE
+Kopparemåla	o	56.3669	15.6668	Rödeby, Karlskrona kommun	SE
+Kopparemåla	o	56.9353	14.1611	Ryssby, Ljungby kommun	SE
+Kopparfall	o	58.7346	15.3619	Tjällmo, Motala kommun	SE
+Kopparfall	o	58.8032	15.2831	Godegård, Motala kommun	SE
+Kopparfly	o	56.7111	15.6694	Algutsboda, Emmaboda kommun	SE
+Kopparforsstugan	o	60.7869	14.2751	Sollerön, Mora kommun	SE
+Koppargärdet	o	56.7294	12.6929	Harplinge, Halmstads kommun	SE
+Koppargården	o	58.2335	12.8337	Södra Kedum, Vara kommun	SE
+Koppargården	o	65.8865	22.9681	Nederkalix, Kalix kommun	SE
+Kopparhaga	o	59.2230	17.2982	Taxinge, Nykvarns kommun	SE
+Kopparhagen	o	58.0817	12.3789	Hålanda, Ale kommun	SE
+Kopparhaget	o	59.8902	12.8401	Gräsmark, Sunne kommun	SE
+Kopparhemmet	o	57.4474	13.3655	Tranemo kommun	SE
+Kopparhemmet	o	57.6637	13.5268	Dalstorp, Tranemo kommun	SE
+Kopparholm	o	56.4071	15.6853	Augerum, Karlskrona kommun	SE
+Kopparhult	o	57.9987	12.4079	Skepplanda, Ale kommun	SE
+Kopparhult	o	58.0576	15.0775	Blåvik, Boxholms kommun	SE
+Kopparhult	o	58.2119	16.7822	Gryt, Valdemarsviks kommun	SE
+Kopparhult	o	58.2135	15.5483	Nykil, Linköpings kommun	SE
+Kopparhult	o	58.5908	11.7239	Hede, Munkedals kommun	SE
+Kopparhult	o	58.7250	14.4827	Tived, Laxå kommun	SE
+Kopparhult	o	58.7351	15.3645	Tjällmo, Motala kommun	SE
+Kopparhultet	o	58.6124	15.1353	Motala kommun	SE
+Kopparhults kvarn	o	58.1214	14.1450	Brandstorp, Habo kommun	SE
+Kopparhyttan	o	58.7502	15.1084	Godegård, Motala kommun	SE
+Kopparhyttan	o	59.5328	14.8137	Nora kommun	SE
+Kopparhyttan	o	59.6444	14.8736	Järnboås, Nora kommun	SE
+Kopparhyttan	o	60.3059	15.1460	Grangärde, Ludvika kommun	SE
+Kopparhäll	o	57.1601	16.3173	Fliseryd, Mönsterås kommun	SE
+Kopparhögarna	o	55.8977	12.8428	Säby, Landskrona kommun	SE
+Kopparkulla	o	58.2816	14.1329	Korsberga, Hjo kommun	SE
+Kopparkulla	o	58.5025	14.2420	Ransberg, Tibro kommun	SE
+Kopparkullen	o	58.2977	12.4089	Västra Tunhem, Vänersborgs kommun	SE
+Kopparkullen	o	58.8733	15.6883	Regna, Finspångs kommun	SE
+Kopparkärret	o	57.5983	11.9564	Askim, Göteborgs kommun	SE
+Kopparlunden	o	59.6170	16.5564	Västerås kommun	SE
+Kopparlyckan	o	57.2154	12.2421	Ås, Varbergs kommun	SE
+Kopparmalms	o	61.3855	15.7758	Ovanåker, Ovanåkers kommun	SE
+Kopparmalms	o	61.3879	15.8722	Ovanåker, Ovanåkers kommun	SE
+Kopparmöllan	o	56.1983	13.1339	Östra Ljungby, Klippans kommun	SE
+Kopparnäs	o	59.5584	18.6059	Roslags-Kulla, Österåkers kommun	SE
+Kopparnäs	o	65.4014	21.4370	Norrfjärden, Piteå kommun	SE
+Kopparp	o	55.6534	13.4656	Veberöd, Lunds kommun	SE
+Kopparp	o	57.4850	15.3725	Ökna, Vetlanda kommun	SE
+Kopparp	o	57.5255	15.3239	Edshult, Eksjö kommun	SE
+Kopparp	o	57.5315	15.0399	Vetlanda kommun	SE
+Kopparp	o	57.8748	14.9461	Marbäck, Aneby kommun	SE
+Kopparp	o	57.9501	14.6651	Vireda, Aneby kommun	SE
+Kopparp	o	57.9725	14.4065	Ölmstad, Jönköpings kommun	SE
+Kopparp	o	58.0571	14.8990	Säby, Tranås kommun	SE
+Kopparp	o	58.1008	14.8201	Trehörna, Ödeshögs kommun	SE
+Kopparp	o	58.1135	14.5754	Ödeshög, Ödeshögs kommun	SE
+Kopparrud	o	59.0060	13.1364	Ölserud, Säffle kommun	SE
+Koppars	o	60.5574	16.5866	Ovansjö, Sandvikens kommun	SE
+Koppars	o	61.3914	15.8787	Ovanåker, Ovanåkers kommun	SE
+Koppars	o	61.4073	15.7591	Ovanåker, Ovanåkers kommun	SE
+Koppars	o	61.9121	17.0076	Bergsjö, Nordanstigs kommun	SE
+Koppars	o	65.3920	21.4648	Norrfjärden, Piteå kommun	SE
+Kopparsheden	o	66.4697	22.4564	Överkalix kommun	SE
+Kopparsjärv	o	66.4738	22.3998	Överkalix kommun	SE
+Kopparskallen	o	59.4786	14.8942	Viker, Nora kommun	SE
+Kopparskogen	o	58.8834	12.4040	Tisselskog, Bengtsfors kommun	SE
+Kopparslagargården	o	56.1659	14.7728	Mörrum, Karlshamns kommun	SE
+Kopparslagarn	o	57.7319	12.1667	Partille kommun	SE
+Kopparslät	o	56.9278	16.1731	Bäckebo, Nybro kommun	SE
+Koppartjärn	o	59.3267	11.9176	Trankil, Årjängs kommun	SE
+Koppartjärn	o	60.5688	16.5673	Ovansjö, Sandvikens kommun	SE
+Koppartoft	o	57.3226	12.4278	Horred, Marks kommun	SE
+Koppartorp	o	56.8348	16.1154	Åby, Kalmar kommun	SE
+Koppartorp	o	58.2059	16.7964	Gryt, Valdemarsviks kommun	SE
+Koppartorp	o	58.6073	15.1350	Kristberg, Motala kommun	SE
+Koppartorp	o	58.6486	16.8696	Tunaberg, Nyköpings kommun	SE
+Koppartorp	o	58.8726	16.9142	Råby-Rönö, Nyköpings kommun	SE
+Koppartorp	o	58.9564	16.2354	Stora Malm, Katrineholms kommun	SE
+Koppartorp	o	58.9738	16.2532	Stora Malm, Katrineholms kommun	SE
+Koppartorp	o	59.2417	16.7246	Ärla, Eskilstuna kommun	SE
+Koppartorp	o	59.5613	14.7290	Nora kommun	SE
+Koppartälten	o	59.3640	18.0297	Solna kommun	SE
+Koppartån	o	57.7322	13.2443	Tvärred, Ulricehamns kommun	SE
+Koppartån	o	57.7592	13.3279	Tvärred, Ulricehamns kommun	SE
+Kopparudden	o	57.6919	13.2656	Dannike, Borås kommun	SE
+Kopparudden	o	60.0059	14.0789	Nordmark, Filipstads kommun	SE
+Kopparverket	o	59.8081	15.5693	Skinnskatteberg, Skinnskattebergs kommun	SE
+Kopparviken	o	59.2821	16.3246	Gillberga, Eskilstuna kommun	SE
+Kopparås	o	57.1256	14.4830	Slätthög, Alvesta kommun	SE
+Kopparås	o	57.9301	12.3398	Östad, Lerums kommun	SE
+Kopparåsen	o	68.4253	18.5104	Kiruna kommun	SE
+Kopparöd	o	56.1762	14.2113	Knislinge, Östra Göinge kommun	SE
+Koppbo	o	59.6293	16.3338	Lillhärad, Västerås kommun	SE
+Koppeberg	o	57.5185	15.2087	Skede, Vetlanda kommun	SE
+Koppegården	o	58.3181	12.3763	Västra Tunhem, Vänersborgs kommun	SE
+Koppekull	o	56.5895	15.4314	Långasjö, Emmaboda kommun	SE
+Koppekull	o	56.6887	15.3154	Ljuder, Lessebo kommun	SE
+Koppekull	o	56.9014	15.6115	Hälleberga, Nybro kommun	SE
+Koppen	o	63.9259	20.0210	Umeå kommun	SE
+Kopper	o	58.0659	11.8423	Norum, Stenungsunds kommun	SE
+Kopperarp	o	57.9664	15.4574	Tidersrum, Kinda kommun	SE
+Kopperdalen	o	58.3438	12.1555	Väne-Ryr, Vänersborgs kommun	SE
+Kopperud	o	59.2801	12.5814	Långserud, Säffle kommun	SE
+Kopperöd	o	58.2160	11.6926	Röra, Orust kommun	SE
+Kopperöd	o	58.3360	11.4519	Lyse, Lysekils kommun	SE
+Kopperöd	o	58.4515	11.5397	Bro, Lysekils kommun	SE
+Koppetorp	o	57.6688	15.9508	Frödinge, Vimmerby kommun	SE
+Koppetorp	o	58.1773	15.4782	Ulrika, Linköpings kommun	SE
+Koppetorp	o	58.6734	15.4895	Hällestad, Finspångs kommun	SE
+Koppetorp	o	58.8043	15.2887	Godegård, Motala kommun	SE
+Koppingebygd	o	56.6072	14.3708	Virestad, Älmhults kommun	SE
+Koppom	o	59.7092	12.1498	Järnskog, Eda kommun	SE
+Koppomssätern	o	59.6829	12.2369	Köla, Eda kommun	SE
+Koppraböle	o	57.2152	15.7312	Fagerhult, Högsby kommun	SE
+Koppramåla	o	56.8354	15.2582	Herråkra, Uppvidinge kommun	SE
+Koppramåla	o	57.4980	16.6013	Misterhult, Oskarshamns kommun	SE
+Koppramåla	o	57.5042	15.9239	Vena, Hultsfreds kommun	SE
+Kopprarp	o	56.2043	14.9136	Hällaryd, Karlshamns kommun	SE
+Kopprarpskvarn	o	56.2124	14.9268	Hällaryd, Karlshamns kommun	SE
+Koppslagårdarna	o	60.5361	15.2977	Stora Tuna, Borlänge kommun	SE
+Koppslahyttan	o	60.3861	15.3827	Stora Tuna, Borlänge kommun	SE
+Koppstugan	o	59.0010	16.4827	Lerbo, Katrineholms kommun	SE
+Koppsäng	o	59.6576	12.5078	Arvika kommun	SE
+Kopptorp	o	59.0434	15.2969	Sköllersta, Hallsbergs kommun	SE
+Koppungen	o	58.2922	11.9185	Forshälla, Uddevalla kommun	SE
+Koppungen	o	59.0291	12.4186	Laxarby, Bengtsfors kommun	SE
+Koppungen	o	59.0578	12.5095	Edsleskog, Åmåls kommun	SE
+Koppungen	o	59.2286	12.6036	Svanskog, Säffle kommun	SE
+Koppänge	o	61.8705	15.9831	Ljusdal, Ljusdals kommun	SE
+Koppängen	o	58.5767	16.7147	Häradshammar, Norrköpings kommun	SE
+Koppön	o	58.6700	15.4622	Tjällmo, Motala kommun	SE
+Köp	o	56.5996	14.5373	Västra Torsås, Alvesta kommun	SE
+Köp	o	56.6666	14.5263	Västra Torsås, Alvesta kommun	SE
+Köp	o	57.0098	13.8706	Vittaryd, Ljungby kommun	SE
+Köp	o	58.6697	15.8200	Risinge, Finspångs kommun	SE
+Köpalla	o	59.9642	16.6231	Sala kommun	SE
+Köparegården	o	58.0889	12.9014	Eggvena, Herrljunga kommun	SE
+Köparegården	o	58.1144	13.6452	Slöta, Falköpings kommun	SE
+Köpberga	o	59.1676	15.5501	Stora Mellösa, Örebro kommun	SE
+Köpe	o	56.1313	15.3422	Listerby, Ronneby kommun	SE
+Köpegullet	o	58.7368	12.2217	Dalskog, Melleruds kommun	SE
+Köpegårda	o	56.1933	15.0415	Åryd, Karlshamns kommun	SE
+Köpeljung	o	56.6721	13.4612	Torpa, Ljungby kommun	SE
+Köpelycke	o	56.1409	14.5880	Gammalstorp, Sölvesborgs kommun	SE
+Köpenhamn	o	56.6409	12.8918	Halmstad, Halmstads kommun	SE
+Köpenhamn	o	58.3088	13.0087	Hällum, Vara kommun	SE
+Köpenhamn	o	58.6941	15.1756	Godegård, Motala kommun	SE
+Köpenhamn	o	59.0817	16.9849	Gryt, Gnesta kommun	SE
+Köpenhamn	o	59.4677	17.5848	Låssa, Upplands-Bro kommun	SE
+Köpenhamn	o	62.5017	17.3810	Timrå kommun	SE
+Köpenhamn	o	66.8968	17.8535	Jokkmokk, Jokkmokks kommun	SE
+Köperöd	o	58.1642	11.4649	Morlanda, Orust kommun	SE
+Köperöd	o	58.3066	11.9729	Forshälla, Uddevalla kommun	SE
+Köperöd	o	58.3728	12.0122	Lane-Ryr, Uddevalla kommun	SE
+Köpestad	o	58.5684	11.5569	Svarteborg, Munkedals kommun	SE
+Köpet	o	56.5949	13.4174	Hinneryd, Markaryds kommun	SE
+Köpet	o	56.7299	14.2025	Agunnaryd, Ljungby kommun	SE
+Köpet	o	57.5734	14.1068	Byarum, Vaggeryds kommun	SE
+Köpetorp	o	58.4145	15.6712	Linköping, Linköpings kommun	SE
+Köphult	o	56.4137	13.5455	Markaryd, Markaryds kommun	SE
+Köphult	o	57.0229	14.2272	Rydaholm, Värnamo kommun	SE
+Köpinge	o	55.4504	13.9584	Stora Köpinge, Ystads kommun	SE
+Köpinge	o	55.9430	14.1528	Köpinge, Kristianstads kommun	SE
+Köpinge	o	56.1767	13.4497	Perstorp, Perstorps kommun	SE
+Köpinge	o	56.5275	12.9927	Laholm, Laholms kommun	SE
+Köpinge	o	56.8714	16.7180	Köping, Borgholms kommun	SE
+Köpinge	o	59.2456	17.0831	Åker, Strängnäs kommun	SE
+Köpingegård	o	55.4647	13.9301	Stora Köpinge, Ystads kommun	SE
+Köpingegården	o	56.0201	12.7715	Helsingborg kommun	SE
+Köpingehus	o	55.9465	14.1450	Köpinge, Kristianstads kommun	SE
+Köpingemölla	o	55.4647	13.9352	Stora Köpinge, Ystads kommun	SE
+Köpingen	o	58.2115	12.1622	Fors, Trollhättan kommun	SE
+Köpingen	o	58.5791	13.0868	Strö, Lidköpings kommun	SE
+Köpingen	o	61.0975	15.9387	Alfta, Ovanåkers kommun	SE
+Köpingsberg	o	55.4504	13.9757	Stora Köpinge, Ystads kommun	SE
+Köpingsberg	o	55.9249	13.0177	Sireköpinge, Svalövs kommun	SE
+Köpingsbergs Nygård	o	55.4573	13.9744	Stora Köpinge, Ystads kommun	SE
+Köpingsbergs egnahem	o	55.4444	13.9824	Stora Köpinge, Ystads kommun	SE
+Köpingsö	o	56.1754	15.6640	Lösen, Karlskrona kommun	SE
+Köpingsön	o	59.4852	16.0325	Köping, Köpings kommun	SE
+Köpma	o	58.6952	15.6946	Risinge, Finspångs kommun	SE
+Köpmanhamn	o	59.9647	15.8467	Fagersta kommun	SE
+Köpmanholm	o	59.6606	18.9321	Blidö, Norrtälje kommun	SE
+Köpmanhällan	o	62.6652	18.0190	Säbrå, Härnösands kommun	SE
+Köpmannatorpet	o	56.3648	14.2010	Glimåkra, Östra Göinge kommun	SE
+Köpmannebro	o	58.7754	12.5075	Skållerud, Melleruds kommun	SE
+Köpmans	o	61.3629	15.9216	Ovanåker, Ovanåkers kommun	SE
+Köpmansbacken	o	58.5306	11.2833	Tanums kommun	SE
+Köpmanstorp	o	57.8620	13.5592	Knätte, Ulricehamns kommun	SE
+Köpmansudden	o	59.2790	15.8393	Götlunda, Arboga kommun	SE
+Köpsgärde	o	57.0132	12.4015	Tvååker, Varbergs kommun	SE
+Köpshult	o	58.7992	16.1962	Simonstorp, Norrköpings kommun	SE
+Köpsta	o	59.1348	15.4145	Asker, Örebro kommun	SE
+Köpsta	o	59.6191	16.7972	Kungsåra, Västerås kommun	SE
+Köpstad	o	57.3652	14.4871	Vrigstad, Sävsjö kommun	SE
+Köpstaden	o	56.8025	15.8615	Madesjö, Nybro kommun	SE
+Köpstaden	o	57.4113	11.9731	Onsala, Kungsbacka kommun	SE
+Köpstaden	o	60.4752	17.7602	Österlövsta, Tierps kommun	SE
+Köpstadsö	o	57.6295	11.8020	Styrsö, Göteborgs kommun	SE
+Köpstafallen	o	59.1133	15.4329	Asker, Örebro kommun	SE
+Köpstafallet	o	59.1168	15.4283	Asker, Örebro kommun	SE
+Köpstorpet	o	57.5811	14.1144	Byarum, Vaggeryds kommun	SE
+Köpung	o	59.5143	13.2245	Frykerud, Kils kommun	SE
+Lilla Kopparbol	o	58.9222	15.4819	Bo, Hallsbergs kommun	SE
+Lilla Kopparhult	o	58.1347	14.1451	Brandstorp, Habo kommun	SE
+Lilla Koppartorp	o	58.8818	16.8380	Husby-Oppunda, Nyköpings kommun	SE
+Lilla Koppartorp	o	59.0984	17.5065	Överjärna, Södertälje kommun	SE
+Lilla Koppartorpet	o	58.8995	14.8193	Askersund, Askersunds kommun	SE
+Lilla Kopperud	o	58.4648	12.1124	Frändefors, Vänersborgs kommun	SE
+Lilla Kopperöd	o	58.3987	11.9881	Lane-Ryr, Uddevalla kommun	SE
+Lilla Koppetorp	o	58.4179	16.0366	Gårdeby, Söderköpings kommun	SE
+Lilla Koppom	o	59.6994	12.1284	Järnskog, Eda kommun	SE
+Lilla Köpinge	o	55.4617	13.9126	Stora Herrestad, Ystads kommun	SE
+Nedre Kopparbo	o	57.6880	12.2804	Härryda kommun	SE
+Norra Kopparbo	o	56.7650	16.0696	Kristvalla, Nybro kommun	SE
+Norra Kopparetorp	o	56.1983	14.3536	Vånga, Kristianstads kommun	SE
+Norra Kopparmora	o	59.3417	18.5750	Värmdö kommun	SE
+Nya Koppartorp	o	59.0950	17.5004	Överjärna, Södertälje kommun	SE
+Nya Köping	o	56.8704	16.7148	Köping, Borgholms kommun	SE
+Stora Kopparbol	o	58.9217	15.4744	Bo, Hallsbergs kommun	SE
+Stora Kopparhult	o	58.1363	14.1428	Brandstorp, Habo kommun	SE
+Stora Koppartorp	o	59.0988	17.4809	Överjärna, Södertälje kommun	SE
+Stora Kopperud	o	58.4699	12.1132	Frändefors, Vänersborgs kommun	SE
+Stora Kopperöd	o	58.4037	11.9877	Lane-Ryr, Uddevalla kommun	SE
+Stora Koppetorp	o	58.4200	16.0449	Östra Ryd, Söderköpings kommun	SE
+Stora Koppom	o	59.7055	12.1390	Järnskog, Eda kommun	SE
+Stora Köpinge	o	55.4704	13.9494	Stora Köpinge, Ystads kommun	SE
+Södra Kopparbo	o	56.7648	16.0660	Kristvalla, Nybro kommun	SE
+Södra Kopparetorp	o	56.1932	14.3576	Vånga, Kristianstads kommun	SE
+Södra Kopparmora	o	59.3321	18.5798	Värmdö kommun	SE
+Övre Kopparbo	o	57.6864	12.2822	Härryda kommun	SE
+Övre Kopparbäcken	o	59.5190	14.9470	Nora kommun	SE
+Kopperå	o	63.3928	11.8475	Meråker, Trøndelag fylke	NO	209
+Koparviki	o	60.7833	9.6000	Sør-Aurdal, Innlandet fylke	NO
+Kopero	o	64.0119	26.0420	Nivala-Haapajärvi, Norra Österbotten	FI
+Kopila	o	60.5021	23.8217	Salo, Egentliga Finland	FI
+Kopina	o	62.9307	28.6046	Koillis-Savo, Landskapet Norra Savolax	FI
+Kopisto	o	64.4534	24.4406	Raahe, Norra Österbotten	FI
+Kopois	o	60.1575	21.5300	Åboland-Turunmaa, Egentliga Finland	FI
+Kopola	o	62.3896	24.8432	Keuruu, Mellersta Finland	FI
+Kopola	o	62.8667	28.8500	Koillis-Savo, Landskapet Norra Savolax	FI
+Koposenperä	o	63.9383	25.9054	Nivala-Haapajärvi, Norra Österbotten	FI
+Koppala	o	61.6281	24.5205	Tampere, Birkaland	FI
+Koppalainen	o	61.4000	22.7000	Lounais-Pirkanmaa, Birkaland	FI
+Koppalaisenmaa	o	61.3957	22.6689	Birkaland	FI
+Kopparanta	o	65.0374	26.0837	Oulu, Norra Österbotten	FI
+Kopparnäs	o	60.0560	24.2394	Raaseporin, Nyland	FI
+Kopparö	o	59.9167	23.5167	Raaseporin, Nyland	FI
+Kopparö	o	60.2580	22.2296	Åboland-Turunmaa, Egentliga Finland	FI
+Koppelinkulma	o	61.0286	26.6094	Kymmenedalen	FI
+Koppelo	o	63.7073	28.5987	Pielisen Karjala, Norra Karelen	FI
+Koppelo	o	68.7305	27.6443	Pohjois-Lappi, Lappland	FI
+Koppeloharju	o	63.7667	26.7667	Ylä-Savo, Landskapet Norra Savolax	FI
+Koppelojärvi	o	61.8240	24.4582	Ylä-Pirkanmaa, Birkaland	FI
+Koppelomaa	o	64.5674	25.0504	Raahe, Norra Österbotten	FI
+Koppelonkylä	o	62.0815	21.9822	Suupohja, Södra Österbotten	FI
+Koppelonperä	o	65.9031	29.9913	Koillismaa, Norra Österbotten	FI
+Koppi	o	61.4054	28.3401	Imatra, Södra Karelen	FI
+Koppiosaari	o	62.8090	21.7913	Seinäjoki, Södra Österbotten	FI
+Koppola	o	63.2333	27.5000	Ylä-Savo, Landskapet Norra Savolax	FI
+Kopras	o	63.4911	29.3393	Pielisen Karjala, Norra Karelen	FI
+Kopravaara	o	63.0272	29.7088	Joensuu, Norra Karelen	FI
+Kopsa	o	64.5824	24.7051	Raahe, Norra Österbotten	FI
+Kopsa	o	64.8284	25.9707	Oulu, Norra Österbotten	FI
+Kopsala	o	61.2983	29.0453	Imatra, Södra Karelen	FI
+Kopsala	o	61.3191	28.9852	Imatra, Södra Karelen	FI
+Kopsala	o	63.7799	24.2101	Kaustinen, Mellersta Österbotten	FI
+Kopsamo	o	61.7937	24.4550	Ylä-Pirkanmaa, Birkaland	FI
+Kopsankylä	o	63.1944	26.7259	Ylä-Savo, Landskapet Norra Savolax	FI
+Kopsankylä	o	63.3058	26.8563	Ylä-Savo, Landskapet Norra Savolax	FI
+Kopsanperä	o	62.4167	23.8541	Ylä-Pirkanmaa, Birkaland	FI
+Kopsaperä	o	63.1565	25.1125	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kopseng	o	60.1833	9.3833	Sigdal, Buskerud	NO
+Kopstad	o	59.4231	10.3650	Horten, Vestfold fylke	NO
+Kopstad	o	59.5551	10.0981	Holmestrand, Vestfold fylke	NO
+Kopsuo	o	61.1802	25.7038	Lahti, Päijänne-Tavastland	FI
+Kopuri	o	61.9027	29.1705	Savonlinna, Södra Savolax	FI
+Köpböle	o	59.9781	23.6086	Raaseporin, Nyland	FI
+Köpinkulma	o	60.6190	25.4815	Porvoo, Nyland	FI
+Köpskog	o	60.0716	23.6234	Raaseporin, Nyland	FI
+Kopinfjärden	v	60.3795	14.1017	Äppelbo, Vansbro kommun	SE
+Koppardalsviken	v	58.7958	17.3423	Bälinge, Nyköpings kommun	SE
+Kopparevik	v	56.9856	16.0475	Långemåla, Högsby kommun	SE
+Kopparhyttviken	v	60.3053	15.1486	Grangärde, Ludvika kommun	SE
+Kopparnäsviken	v	59.5582	18.6084	Roslags-Kulla, Österåkers kommun	SE
+Kopparpaviken	v	57.5296	15.3369	Edshult, Eksjö kommun	SE
+Kopparskallsviken	v	59.4815	14.8988	Viker, Nora kommun	SE
+Kopparsundet	v	58.8205	15.7842	Regna, Finspångs kommun	SE
+Kopparsviken	v	59.0605	12.8951	Säffle kommun	SE
+Kopparviken	v	58.8182	11.1902	Lur, Tanums kommun	SE
+Kopparviken	v	59.1840	11.8787	Torrskog, Bengtsfors kommun	SE
+Kopparviken	v	59.1991	11.8804	Torrskog, Bengtsfors kommun	SE
+Kopparviken	v	59.4657	17.4282	Veckholm, Enköpings kommun	SE
+Kopparviken	v	59.5646	18.6358	Roslags-Kulla, Österåkers kommun	SE
+Kopparviken	v	59.7253	14.4857	Grythyttan, Hällefors kommun	SE
+Kopparviken	v	60.6010	15.4398	Aspeboda, Falu kommun	SE
+Kopparviken	v	60.6909	17.2469	Gävle kommun	SE
+Kopparviken	v	61.9133	17.0076	Bergsjö, Nordanstigs kommun	SE
+Köpegullsviken	v	58.7371	12.2234	Dalskog, Melleruds kommun	SE
+Köpegårdaviken	v	56.1878	15.0455	Åryd, Karlshamns kommun	SE
+Köpenhamnsviken	v	57.9744	14.7213	Adelöv, Tranås kommun	SE
+Köpenhamnsviken	v	58.8719	17.7858	Sorunda, Nynäshamns kommun	SE
+Köpenhamnsviken	v	59.4689	17.5826	Låssa, Upplands-Bro kommun	SE
+Köpingsvik	v	56.8835	16.7191	Köping, Borgholms kommun	SE
+Köpingsviken	v	62.3120	17.4476	Njurunda, Sundsvalls kommun	SE
+Köpmanhällsviken	v	62.6684	18.0155	Säbrå, Härnösands kommun	SE
+Köpmanskärsviken	v	59.3137	17.5551	Adelsö, Ekerö kommun	SE

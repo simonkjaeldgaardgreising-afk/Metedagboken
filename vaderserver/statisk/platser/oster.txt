@@ -1,0 +1,166 @@
++
+Oster	T	50.9497	30.8773	Tjernihiv oblast	UA	5564
+Oster	T	54.0170	32.8019	Smolensk	RU	1894
+Oster	a	48.7167	13.4833	Bayern	DE
+Oster	a	50.9193	30.8385	Chernivtsi	UA
+Öster	o	55.8348	13.3109	Eslöv, Eslövs kommun	SE
+Öster	o	56.8774	14.8228	Växjö kommun	SE
+Öster	o	57.7797	14.1836	Jönköping, Jönköpings kommun	SE
+Öster	o	58.2735	11.7291	Torp, Orust kommun	SE
+Öster	o	58.7558	17.0172	Nyköping, Nyköpings kommun	SE
+Öster	o	58.9913	16.2127	Katrineholm, Katrineholms kommun	SE
+Öster	o	59.2618	17.2300	Mariefred, Strängnäs kommun	SE
+Öster	o	59.3742	16.5343	Eskilstuna kommun	SE
+Öster	o	59.7829	16.3859	Haraker, Västerås kommun	SE
+Öster	o	60.6784	17.1532	Gävle kommun	SE
+Öster	o	61.2998	17.0671	Söderhamn, Söderhamns kommun	SE
+Östersund	T	63.1747	14.6287	Östersunds kommun	SE	49806
+Österbybruk	T	60.2011	17.9077	Östhammars kommun	SE	2331
+Östervåla	T	60.1787	17.1856	Heby kommun	SE	1696
+Österbymo	T	57.8287	15.2690	Ydre kommun	SE	897
+Österforse	T	63.1566	17.0256	Sollefteå kommun	SE
+Österfärnebo	T	60.3066	16.7953	Sandvikens kommun	SE
+Österslöv	T	56.0968	14.2483	Kristianstads kommun	SE
+Österstad	T	58.5204	15.1819	Motala kommun	SE
+Osterholz-Scharmbeck	T	53.2266	8.7923	Niedersachsen	DE	31405
+Osterley	T	51.4803	-0.3540	England	GB	13031
+Osterhofen	T	48.7000	13.0222	Bayern	DE	11870
+Ostercappeln	T	52.3500	8.2333	Niedersachsen	DE	9605
+Osternienburger Land	T	51.8000	12.0167	Sachsen-Anhalt	DE	9115
+Osterburg	T	52.7870	11.7543	Sachsen-Anhalt	DE	7231
+Osterburken	T	49.4300	9.4225	Baden-Württemberg	DE	6371
+Osterrönfeld	T	54.2901	9.6990	Schleswig-Holstein	DE	5213
+Östermark	T	62.4819	21.7416	Södra Österbotten	FI	4628	Teuva
+Osteria Grande	T	44.4284	11.5218	Emilia-Romagna	IT	4103
+Osterwieck	T	51.9699	10.7104	Sachsen-Anhalt	DE	3837
+Österås	T	60.4521	22.3094	Egentliga Finland	FI	2940	Itäharju
+Osterville	T	41.6284	-70.3870	Massachusetts	US	2911
+Osteria Nuova	T	44.5846	11.2374	Emilia-Romagna	IT	2338
+Ostermiething	T	48.0464	12.8294	Oberösterreich	AT	2206
+Osternienburg	T	51.7938	12.0262	Sachsen-Anhalt	DE	2179
+Osteria del Gatto	T	43.2850	12.7450	Umbrien	IT	1415
+Österfeld	T	48.7370	9.1150	Baden-Württemberg	DE	1383
+Osterfeld	T	51.0801	11.9305	Sachsen-Anhalt	DE	1365
+Osterspai	T	50.2445	7.6123	Rheinland-Pfalz	DE	1351
+Osteria Nuova	T	42.0372	12.3092	Lazio	IT	1210
+Osteria	T	43.5495	13.0219	The Marches	IT	1144
+Osterhausen	T	51.4542	11.5046	Sachsen-Anhalt	DE	1087
+Ostereistedt	T	53.3021	9.1713	Niedersachsen	DE	995
+Osterby	T	54.4535	9.7514	Schleswig-Holstein	DE	906
+Osterberg	T	48.1500	10.1667	Bayern	DE	873
+Osteria di Ramazzano	T	43.1712	12.4619	Umbrien	IT	813
+Øster Vedsted	T	55.3147	8.7361	Syddanmark	DK	810
+Oster-Ohrstedt	T	54.5151	9.2219	Schleswig-Holstein	DE	697
+Osterzell	T	47.8833	10.7500	Bayern	DE	688
+Osterstedt	T	54.1082	9.5744	Schleswig-Holstein	DE	668
+Osterbruch	T	53.7781	8.9412	Niedersachsen	DE	583
+Östersundom	T	60.2578	25.1928	Nyland	FI	542
+Osterwohle	T	52.8369	11.0082	Sachsen-Anhalt	DE	521
+Osteria della Fontana	T	41.7286	13.1434	Lazio	IT	520
+Osteria Nuova	T	43.7305	11.3443	Toscana	IT	511
+Osterhorn	T	53.8676	9.7025	Schleswig-Holstein	DE	441
+Osterhever	T	54.3855	8.7660	Schleswig-Holstein	DE	249
+Osterwitz	T	46.8594	15.0900	Steiermark	AT	128
+Osteria dei Cacciatori-Stella	T	44.4304	8.4712	Ligurien	IT	122
+Osterby	T	54.8000	9.2167	Schleswig-Holstein	DE
+Ostermundigen	T	46.9569	7.4902	Bern	CH
+Osterode am Harz	T	51.7269	10.2509	Niedersachsen	DE
+Osterrade	T	54.1869	9.3539	Schleswig-Holstein	DE
+Inre Östertjärnen	s	64.5787	18.3422	Lycksele kommun	SE
+Lilla Östersjön	s	57.0314	16.5203	Mönsterås kommun	SE
+Stora Östersjön	s	57.0303	16.5172	Mönsterås kommun	SE
+Stora Östersund	s	59.7489	19.1373	Rådmansö, Norrtälje kommun	SE
+Yttre Östertjärnen	s	64.5775	18.3586	Lycksele kommun	SE
+Öster Långtjärnen	s	62.8120	13.0990	Storsjö, Bergs kommun	SE
+Öster Rådalsbäcken	a	59.9719	13.3343	Norra Råda, Hagfors kommun	SE
+Öster Stockån	a	62.6275	13.3832	Storsjö, Bergs kommun	SE
+Öster Vattnan	s	62.3284	12.7051	Tännäs, Härjedalens kommun	SE
+Öster-Abborrvikarna	s	62.3121	12.6452	Tännäs, Härjedalens kommun	SE
+Öster-Andsjön	s	62.9586	15.0870	Revsund, Bräcke kommun	SE
+Öster-Baksjön	s	64.5911	15.0130	Frostviken, Strömsunds kommun	SE
+Öster-Bergsjötjärnen	s	63.8532	15.9596	Fjällsjö, Strömsunds kommun	SE
+Öster-Bjurbäcken	a	64.3318	15.3960	Alanäs, Strömsunds kommun	SE
+Öster-Bjärmen	s	63.1591	15.0814	Brunflo, Östersunds kommun	SE
+Öster-Bjärten	s	62.7337	16.6269	Liden, Sundsvalls kommun	SE
+Öster-Björntjärnen	s	59.7218	13.0192	Västra Ämtervik, Sunne kommun	SE
+Öster-Blektjärnen	s	63.8506	16.1962	Fjällsjö, Strömsunds kommun	SE
+Öster-Bodsjön	s	61.9586	14.4908	Sveg, Härjedalens kommun	SE
+Öster-Borrsjön	s	61.8844	15.2312	Los, Ljusdals kommun	SE
+Öster-Bredvattensjön	s	64.0257	17.3843	Åsele kommun	SE
+Öster-Broktjärnen	s	63.8944	15.8809	Ström, Strömsunds kommun	SE
+Öster-Degerdalsbäcken	a	63.9688	20.1652	Umeå kommun	SE
+Öster-Fanasjön	s	63.7894	20.9012	Holmön, Umeå kommun	SE
+Öster-Fjällån	a	63.3425	12.2005	Åre kommun	SE
+Öster-Flodalstjärnen	s	64.3243	15.3307	Alanäs, Strömsunds kommun	SE
+Öster-Flärksjön	s	63.0561	15.8260	Håsjö, Bräcke kommun	SE
+Öster-Gatusjön	s	63.6029	16.4539	Ramsele, Sollefteå kommun	SE
+Öster-Gjordbäcksjön	s	63.2705	17.3104	Ed, Sollefteå kommun	SE
+Öster-Gravtjärnen	s	62.8568	15.7768	Nyhem, Bräcke kommun	SE
+Öster-Grundsjön	s	64.5386	15.6596	Dorotea kommun	SE
+Öster-Gråssjön	s	62.7628	15.7583	Bräcke kommun	SE
+Öster-Gråviktjärnen	s	63.6825	12.6223	Kall, Åre kommun	SE
+Öster-Grössjötjärnen	s	63.8625	16.4472	Fjällsjö, Strömsunds kommun	SE
+Öster-Gåstjärnen	s	63.2241	17.4082	Multrå, Sollefteå kommun	SE
+Öster-Gåstjärnen	s	63.8313	15.9983	Fjällsjö, Strömsunds kommun	SE
+Öster-Harrbäcken	a	64.1216	15.7647	Alanäs, Strömsunds kommun	SE
+Öster-Harvattnet	s	63.8451	14.8002	Laxsjö, Krokoms kommun	SE
+Öster-Hasslingen	s	64.0274	14.3564	Hotagen, Krokoms kommun	SE
+Öster-Havstobäcken	a	63.3213	13.5739	Mörsil, Åre kommun	SE
+Öster-Henan	a	62.7552	13.2462	Storsjö, Bergs kommun	SE
+Öster-Henan	s	62.6900	13.3115	Storsjö, Bergs kommun	SE
+Öster-Henan	s	62.7379	13.2614	Storsjö, Bergs kommun	SE
+Öster-Holmtjärnen	s	63.0391	16.0286	Håsjö, Bräcke kommun	SE
+Öster-Hundhålen	s	63.7329	13.8963	Offerdal, Krokoms kommun	SE
+Öster-Hundsjön	s	64.6301	15.6863	Dorotea kommun	SE
+Öster-Höksjön	s	62.8409	14.8389	Bodsjö, Bräcke kommun	SE
+Öster-Jansjön	s	63.8411	16.4278	Fjällsjö, Strömsunds kommun	SE
+Öster-Janstjärnen	s	64.0306	19.6287	Vännäs kommun	SE
+Öster-Järnåstjärnen	s	62.1603	17.3151	Njurunda, Sundsvalls kommun	SE
+Öster-Kjolsjön	s	63.5884	12.8099	Kall, Åre kommun	SE
+Öster-Kjolån	a	63.5733	12.8692	Kall, Åre kommun	SE
+Öster-Knuttjärnen	s	63.9921	16.1800	Bodum, Strömsunds kommun	SE
+Öster-Korstjärnen	s	63.3293	12.6919	Åre kommun	SE
+Öster-Kroksjön	s	62.6841	15.1430	Bodsjö, Bräcke kommun	SE
+Öster-Kroksjön	s	64.2517	18.0132	Fredrika, Åsele kommun	SE
+Öster-Krutsjötjärnen	s	64.3853	16.9939	Åsele kommun	SE
+Öster-Kråkbäcken	a	64.1858	17.2471	Åsele kommun	SE
+Öster-Kvarnbäcken	a	62.5275	14.2083	Klövsjö, Bergs kommun	SE
+Öster-Kyrktjärnen	s	63.8382	16.1281	Fjällsjö, Strömsunds kommun	SE
+Öster-Lapptjärnen	s	63.7645	16.5802	Fjällsjö, Strömsunds kommun	SE
+Öster-Lerbäcken	a	63.3201	12.4882	Åre kommun	SE
+Öster-Lillsjöbäcken	a	62.8238	15.8881	Hällesjö, Bräcke kommun	SE
+Öster-Lillsjön	s	62.8142	15.8892	Hällesjö, Bräcke kommun	SE
+Öster-Lillsjön	s	63.8936	14.7690	Laxsjö, Krokoms kommun	SE
+Öster-Lillsjön	s	64.3216	16.6043	Dorotea kommun	SE
+Öster-Lillån	a	63.4798	12.4575	Åre kommun	SE
+Öster-Linsjön	s	62.3024	15.2202	Haverö, Ånge kommun	SE
+Öster-Långbäcken	a	64.1761	20.1134	Umeå kommun	SE
+Öster-Långedsjön	s	62.2670	16.8773	Attmar, Sundsvalls kommun	SE
+Öster-Långseltjärnen	s	63.2951	15.3865	Stugun, Ragunda kommun	SE
+Öster-Långtjärnen	s	63.4381	12.9900	Åre kommun	SE
+Öster-Långtjärnen	s	63.9054	14.6961	Laxsjö, Krokoms kommun	SE
+Öster-Långvattnet	s	63.9122	16.4999	Fjällsjö, Strömsunds kommun	SE
+Öster-Lövholmsbäcken	a	64.2182	16.1861	Tåsjö, Strömsunds kommun	SE
+Öster-Lövsjön	s	62.4640	16.9962	Sättna, Sundsvalls kommun	SE
+Öster-Mjöingen	s	62.7002	13.6776	Åsarne, Bergs kommun	SE
+Öster-Mosjön	s	63.3885	17.2334	Resele, Sollefteå kommun	SE
+Öster-Märlingen	s	62.7109	15.3180	Bräcke kommun	SE
+Öster-Mörtsjön	s	62.9101	16.4252	Hällesjö, Bräcke kommun	SE
+Öster-Nordtjärnen	s	62.6660	14.6932	Berg, Bergs kommun	SE
+Öster-Noren	s	63.4505	12.7823	Åre kommun	SE
+Öster-Norrmarksjön	s	60.8155	17.1188	Hille, Gävle kommun	SE
+Öster-Nymyrbäcken	a	64.5089	16.1390	Dorotea kommun	SE
+Öster-Nytjärnarna	s	63.3455	16.1153	Ragunda kommun	SE
+Öster-Nässjön	s	62.2270	12.6081	Tännäs, Härjedalens kommun	SE
+Öster-Näversjön	s	63.4254	14.4155	Aspås, Krokoms kommun	SE
+Öster-Näversjön	s	63.4305	14.3814	Offerdal, Krokoms kommun	SE
+Öster-Orrmyrtjärnen	s	63.6931	19.3351	Nordmaling, Nordmalings kommun	SE
+Öster-Oxögat	s	62.7117	14.8149	Hackås, Bergs kommun	SE
+Öster-Ringsjön	s	63.0524	16.0651	Håsjö, Bräcke kommun	SE
+Öster-Rocksjön	s	63.7447	17.2953	Anundsjö, Örnsköldsviks kommun	SE
+Öster-Rotsjöbäcken	a	62.9243	15.8345	Nyhem, Bräcke kommun	SE
+Öster-Rotsjön	s	62.8278	13.2292	Storsjö, Bergs kommun	SE
+Öster-Rotsjön	s	62.9233	15.8644	Nyhem, Bräcke kommun	SE
+Öster-Rudsjön	s	63.8418	16.0902	Fjällsjö, Strömsunds kommun	SE
+Öster-Rudtjärnen	s	62.0917	15.8225	Ramsjö, Ljusdals kommun	SE
+Öster-Rännöbodsjön	s	62.3348	17.0068	Tuna, Sundsvalls kommun	SE

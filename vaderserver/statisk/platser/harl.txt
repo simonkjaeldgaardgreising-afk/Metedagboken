@@ -1,0 +1,73 @@
+Harlösa	T	55.7217	13.5288	Eslövs kommun	SE	780
+Harlem	T	40.8079	-73.9454	New York	US	116345
+Harlow	T	51.7766	0.1116	England	GB	93300
+Harlingen	T	26.1906	-97.6961	Texas	US	65774
+Harlesden	T	51.5381	-0.2502	England	GB	17162
+Harlingen	T	53.1748	5.4224	Friesland	NL	16119
+Hârlău	T	47.4333	26.9000	Iași	RO	11295
+Harleysville	T	40.2796	-75.3871	Pennsylvania	US	9286
+Harlan	T	41.6530	-95.3256	Iowa	US	5002
+Harleston	T	52.4030	1.2966	England	GB	4458
+Harlev	T	56.1410	9.9960	Mittjylland	DK	3990
+Harlem	T	33.4146	-82.3126	Georgia	US	2967
+Hårlev	T	55.3494	12.2338	Själland	DK	2957
+Harlem	T	26.7376	-80.9509	Florida	US	2658
+Harlem Park	T	39.2960	-76.6401	Maryland	US	2582
+Harlaxton	T	-27.5333	151.9667	Queensland	AU	2518
+Harlington	T	51.9629	-0.4924	England	GB	2297
+Harlem Heights	T	26.5162	-81.9279	Florida	US	1975
+Harly	T	49.8377	3.3100	Hauts-de-France	FR	1839
+Harlech	T	52.8594	-4.1083	Wales	GB	1762
+Harlan	T	36.8431	-83.3218	Kentucky	US	1639
+Harlan	T	41.1962	-84.9197	Indiana	US	1634
+Harland	T	48.1616	15.6384	Niederösterreich	AT	1559
+Harlax	T	60.3912	22.2170	Egentliga Finland	FI	1316	Haarla
+Harleigh	T	40.9806	-75.9713	Pennsylvania	US	1104
+Harlowton	T	46.4355	-109.8344	Montana	US	979
+Harlem	T	48.5333	-108.7840	Montana	US	822
+Harlaxton	T	52.8845	-0.6880	England	GB	782
+Hârlești	T	46.8167	26.8833	Bacău	RO	729
+Harleyville	T	33.2146	-80.4479	South Carolina	US	694
+Harlange	T	49.9314	5.7900	Wiltz	LU	590
+Harley	T	52.6000	-2.6000	England	GB
+Härlanda tjärn	s	57.7079	12.0500	Göteborg, Göteborgs kommun	SE
+Härlatorpssjön	s	56.9956	14.4606	Slätthög, Alvesta kommun	SE
+Härlen	s	56.5235	14.4842	Härlunda, Älmhults kommun	SE
+Härlingstorpsbäcken	a	58.2561	13.2008	Edsvära, Vara kommun	SE
+Härlingstorpskanalen	a	58.3676	13.5748	Norra Ving, Skara kommun	SE
+Hårlandsbäcken	a	57.7392	13.9019	Mulseryd, Jönköpings kommun	SE
+Harlake	a	52.5359	10.1872	Niedersachsen	DE
+Harlange	a	49.8833	5.7833	Wiltz	LU
+Harlaugbekken	a	61.7367	9.3739	Sel, Innlandet fylke	NO
+Harlaw Reservoir	s	55.8704	-3.3093	Skottland	GB
+Harle	a	53.7070	7.8086	Niedersachsen	DE
+Harlebach	a	51.4839	8.6035	Nordrhein-Westfalen	DE
+Harlinbekken	a	68.9442	15.6403	Andøy, Nordland fylke	NO
+Harlingervaart	a	53.1036	5.5121	Friesland	NL
+Hårlandsvatnet	s	59.6599	6.0893	Etne, Vestland fylke	NO
+Harling-Röna	o	60.2480	12.8025	Östmark, Torsby kommun	SE
+Harlinge	o	58.9394	16.5846	Bettna, Flens kommun	SE
+Harlinge	o	58.9447	17.3194	Torsåker, Gnesta kommun	SE
+Harlingelund	o	58.9366	16.5793	Bettna, Flens kommun	SE
+Harlund	o	58.7120	16.7828	Lunda, Nyköpings kommun	SE
+Harlund	o	59.3726	15.7499	Götlunda, Arboga kommun	SE
+Harlyckan	o	59.3177	12.9849	Borgvik, Grums kommun	SE
+Harlösagården	o	55.7236	13.5363	Harlösa, Eslövs kommun	SE
+Harlöt	o	59.1198	17.7390	Grödinge, Botkyrka kommun	SE
+Härlatorp	o	56.9941	14.4827	Slätthög, Alvesta kommun	SE
+Härled	o	59.7878	17.0715	Torstuna, Enköpings kommun	SE
+Härlenäs	o	56.5424	14.4599	Härlunda, Älmhults kommun	SE
+Härlingetorp	o	56.9601	14.6827	Ör, Växjö kommun	SE
+Härlingsgården	o	58.6234	13.4969	Forshem, Götene kommun	SE
+Härlingstorp	o	58.2518	13.2012	Edsvära, Vara kommun	SE
+Härlingstorp	o	58.3693	13.5661	Norra Ving, Skara kommun	SE
+Härlingstorp	o	58.8257	14.0073	Lyrestad, Mariestads kommun	SE
+Härlogsbyn	o	58.6608	12.4108	Holm, Melleruds kommun	SE
+Härlunda	o	58.3297	13.4129	Härlunda, Skara kommun	SE
+Härlycke	o	58.1453	11.6412	Stala, Orust kommun	SE
+Härlycketegen	o	58.0900	11.5758	Stala, Orust kommun	SE
+Härlöv	o	56.0186	14.1192	Kristianstad, Kristianstads kommun	SE
+Härlöv	o	56.9624	14.6412	Härlöv, Alvesta kommun	SE
+Hårlanda	o	57.7416	13.8964	Mulseryd, Jönköpings kommun	SE
+Hårleby	o	58.1599	11.6390	Stala, Orust kommun	SE
+Harløse	o	55.9203	12.2018	Hillerød Kommune, Huvudstadsregionen	DK

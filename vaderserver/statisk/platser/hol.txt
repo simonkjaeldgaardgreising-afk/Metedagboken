@@ -1,0 +1,170 @@
++
+Hols kommun	T	60.6151	8.2940	Buskerud	NO		Hol
+Høl	s	58.7768	8.8577	Vegårshei, Agder fylke	NO
+Høl	s	58.8066	9.2028	Kragerø, Telemark fylke	NO
+Høl	s	58.9390	9.1715	Drangedal, Telemark fylke	NO
+Høl	s	59.0010	9.5880	Bamble, Telemark fylke	NO
+Høl	s	59.0974	9.0056	Drangedal, Telemark fylke	NO
+Hol	o	57.9753	12.6724	Hol, Vårgårda kommun	SE
+Hol	o	58.3149	12.3974	Västra Tunhem, Vänersborgs kommun	SE
+Hol	o	59.2779	12.2858	Sillerud, Årjängs kommun	SE
+Hol	o	62.8687	18.0539	Nora, Kramfors kommun	SE
+Höl	o	59.2818	18.6840	Djurö, Värmdö kommun	SE
+Hol	o	62.5667	9.6333	Oppdal, Trøndelag fylke	NO
+Hol	o	62.8000	7.1667	Hustadvika, Møre og Romsdal	NO
+Hol	o	62.8500	9.8333	Rennebu, Trøndelag fylke	NO
+Hol	o	63.0000	9.7500	Orkland, Trøndelag fylke	NO
+Hol	o	63.0167	7.5667	Averøy, Møre og Romsdal	NO
+Hol	o	68.1445	13.6506	Vestvågøy, Nordland fylke	NO
+Hol	o	68.5490	16.3922	Tjeldsund, Troms fylke	NO
+Høl	o	55.6310	9.7439	Vejle Kommune, Syddanmark	DK
+Höllviken	T	55.4118	12.9538	Vellinge kommun	SE	14889
+Holmsund	T	63.7031	20.3764	Umeå kommun	SE	5962
+Hölö	T	59.0243	17.5402	Södertälje kommun	SE	1477
+Holsbybrunn	T	57.4388	15.2123	Vetlanda kommun	SE	783
+Holm	T	56.7349	12.8553	Halmstads kommun	SE	764
+Holmeja	T	55.5560	13.2755	Svedala kommun	SE
+Holmsjö	T	56.4196	15.5386	Karlskrona kommun	SE
+Holsljunga	T	57.4096	12.9691	Svenljunga kommun	SE
+Höljes	T	60.9049	12.5950	Torsby kommun	SE
+Holguín	T	20.8872	-76.2631	Provincia de Holguín	CU	319102
+Holon	T	32.0122	34.7783	Tel Aviv	IL	191829	H̱olon
+Hollywood	T	34.0983	-118.3267	Kalifornien	US	167664
+Hollywood	T	26.0112	-80.1495	Florida	US	149728
+Holosiyiv	T	50.3443	30.5518	Kyiv City	UA	62200
+Holloway	T	51.5524	-0.1250	England	GB	41329
+Holyoke	T	42.2043	-72.6162	Massachusetts	US	40684
+Holešovice	T	50.1047	14.4495	Prague	CZ	37664
+Hollister	T	36.8524	-121.4016	Kalifornien	US	37462
+Holland	T	42.7875	-86.1089	Michigan	US	33742
+Holstebro	T	56.3601	8.6161	Mittjylland	DK	32072
+Holly Springs	T	35.6513	-78.8336	North Carolina	US	31377
+Holladay	T	40.6688	-111.8247	Utah	US	30864
+Holenarasipura	T	12.7864	76.2433	Karnataka	IN	29974
+Holbæk	T	55.7175	11.7128	Själland	DK	29608
+Holmesburg	T	40.0415	-75.0280	Pennsylvania	US	28046
+Holbrook	T	40.8123	-73.0784	New York	US	27195
+Holubivka	T	48.6375	38.6428	Luhansk oblast	UA	26654
+Holt	T	42.6406	-84.5152	Michigan	US	23973
+Hollola	T	61.0000	25.5000	Päijänne-Tavastland	FI	22843
+Holiday	T	28.1878	-82.7395	Florida	US	22403
+Holzminden	T	51.8280	9.4455	Niedersachsen	DE	20998
+Hola	T	-1.4826	40.0334	Tana River	KE	20912
+Hollis	T	40.7134	-73.7671	New York	US	20269
+Holtsville	T	40.8154	-73.0451	New York	US	19714
+Holzwickede	T	51.5000	7.6333	Nordrhein-Westfalen	DE	17821
+Holden	T	42.3518	-71.8634	Massachusetts	US	17016
+Holzkirchen	T	47.8766	11.7018	Bayern	DE	16770
+Holalkere	T	14.0429	76.1850	Karnataka	IN	15783
+Holambra	T	-22.6331	-47.0556	São Paulo	BR	15094
+Hollogne-aux-Pierres	T	50.6406	5.4718	Vallonien	BE	14944
+Hollins	T	37.3413	-79.9431	Virginia	US	14673
+Holliston	T	42.2001	-71.4245	Massachusetts	US	14010
+Hola Prystan	T	46.5297	32.5241	Kherson	UA	13544
+Holywood	T	54.6386	-5.8247	Nordirland	GB	13109
+Holborn	T	51.5175	-0.1205	England	GB	13023
+Holiday City-Berkeley	T	39.9638	-74.2780	New Jersey	US	12831
+Hollinwood	T	53.5167	-2.1333	England	GB	12310
+Holland Drive	T	1.3100	103.7929		SG	12010
+Holboca	T	47.1500	27.7000	Iași	RO	11971
+Holly Hill	T	29.2436	-81.0376	Florida	US	11943
+Holzgerlingen	T	48.6397	9.0115	Baden-Württemberg	DE	11613
+Holešov	T	49.3333	17.5783	Zlín	CZ	11544
+Holyhead	T	53.3062	-4.6321	Wales	GB	11431
+Holíč	T	48.8111	17.1624	Trnava	SK	11024
+Holland Village	T	1.3119	103.7933		SG	10840
+Holbrook	T	42.1551	-71.0087	Massachusetts	US	10791
+Holly Springs	T	34.1740	-84.5013	Georgia	US	10719
+Holywell	T	51.6475	-0.4251	England	GB	9900
+Holmen	T	43.9633	-91.2562	Wisconsin	US	9651
+Holma	T	9.8986	13.0545	Adamawa	NG	9199
+Holsbeek	T	50.9210	4.7575	Flandern	BE	9094
+Holzen	T	51.4450	7.5258	Nordrhein-Westfalen	DE	8805
+Hōlualoa	T	19.6198	-155.9483	Hawaii	US	8538
+Holmwood	T	52.1234	-106.5390	Saskatchewan	CA	8495
+Holland Park	T	-27.5170	153.0674	Queensland	AU	7983
+Holbeach	T	52.8040	0.0144	England	GB	7914
+Holly Springs	T	31.3157	-89.9779	Mississippi	US	7901
+Hollerich	T	49.6031	6.1142	Luxembourg	LU	7781
+Hollis	T	42.7431	-71.5917	New Hampshire	US	7711
+Hollymead	T	38.1171	-78.4417	Virginia	US	7690
+Holly Springs	T	34.7676	-89.4487	Mississippi	US	7610
+Hollabrunn	T	48.5500	16.0833	Niederösterreich	AT	7600
+Holle	T	52.0872	10.1601	Niedersachsen	DE	7349
+Holywell	T	53.2747	-3.2290	Wales	GB	6969
+Holm-Seppensen	T	53.2873	9.8697	Niedersachsen	DE	6903
+Holmivskyi	T	48.4039	38.0820	Donetsk oblast	UA	6750
+Holdorf	T	52.5810	8.1273	Niedersachsen	DE	6557
+Holtville	T	32.8112	-115.3803	Kalifornien	US	6404
+Holland Park West	T	-27.5263	153.0605	Queensland	AU	6266
+Holice	T	50.0660	15.9859	Pardubice Region	CZ	6219
+Holly	T	42.7920	-83.6277	Michigan	US	6169
+Holmestrand kommun	T	59.4876	10.3176	Vestfold fylke	NO	6135	Holmestrand
+Holovanivsk	T	48.3874	30.4595	Kirovohrad oblast	UA	5857
+Hollidaysburg	T	40.4273	-78.3889	Pennsylvania	US	5784
+Holsworthy	T	-33.9833	150.9667	New South Wales	AU	5771
+Holdenville	T	35.0804	-96.3992	Oklahoma	US	5750
+Holmes Chapel	T	53.2014	-2.3574	England	GB	5605
+Holdrege	T	40.4403	-99.3698	Nebraska	US	5561
+Holbeck	T	53.7836	-1.5679	England	GB	5505
+Hollfeld	T	49.9379	11.2915	Bayern	DE	5206
+Hollick-Kenyon	T	53.6221	-113.4246	Alberta	CA	5189
+Holytown	T	55.8201	-3.9727	Skottland	GB	5080
+Holbrook	T	34.9023	-110.1582	Arizona	US	5019
+Hollywood	T	32.7343	-80.2418	South Carolina	US	4962
+Lake Holiday	T	41.6129	-88.6721	Illinois	US	4761
+Holýšov	T	49.5936	13.1013	Plzeň Region	CZ	4659
+Hollis Center	T	43.6051	-70.5931	Maine	US	4637
+Hollandscheveld	T	52.7058	6.5389	Drenthe	NL	4560
+Holt	T	-35.2244	149.0119	Australian Capital Territory	AU	4524
+Hollister	T	36.6212	-93.2155	Missouri	US	4499
+Holoby	T	51.0880	25.0088	Volyn oblast	UA	4203
+Holmes Beach	T	27.4953	-82.7109	Florida	US	4199
+Holtville	T	32.6362	-86.3266	Alabama	US	4096
+Holliston	T	52.1100	-106.6301	Saskatchewan	CA	4050
+Holhol	T	11.3103	42.9294	Ali Sabieh	DJ	3875
+Holt	T	52.9059	1.0886	England	GB	3810
+Holzheim	T	48.5142	10.5306	Bayern	DE	3755
+Holton le Clay	T	53.5052	-0.0630	England	GB	3691
+Holiday City South	T	39.9532	-74.2378	New Jersey	US	3689
+Holden Heights	T	28.4967	-81.3879	Florida	US	3679
+Holt	T	33.2340	-87.4844	Alabama	US	3638
+Holts Summit	T	38.6403	-92.1224	Missouri	US	3600
+Holod	T	46.7833	22.1333	Bihor	RO	3493
+Holyrood	T	53.5299	-113.4514	Alberta	CA	3320
+Hollywood Park	T	29.6005	-98.4872	Texas	US	3298
+Holton	T	39.4653	-95.7364	Kansas	US	3263
+Holzweißig	T	51.5982	12.3084	Sachsen-Anhalt	DE	3250
+Holden Hill	T	-34.8516	138.6723	South Australia	AU	3224
+Holywell Green	T	53.6741	-1.8668	England	GB	3178
+Holovne	T	51.3366	24.0794	Volyn oblast	UA	3155
+Holm	T	53.6200	9.6741	Schleswig-Holstein	DE	3094
+Hollenstedt	T	53.3668	9.7172	Niedersachsen	DE	3092
+Holloman Air Force Base	T	32.8483	-106.0998	New Mexico	US	3054
+Holsted	T	55.5109	8.9187	Syddanmark	DK	3034
+Holden	T	44.7529	-68.6789	Maine	US	2939
+Holtzheim	T	48.5582	7.6443	Grand Est	FR	2900
+Holiday Shores	T	38.9220	-89.9407	Illinois	US	2882
+Hollywell	T	-27.9008	153.3961	Queensland	AU	2826
+Holubyne	T	48.5694	22.9718	Transkarpatiens oblast	UA	2781
+Holly Lake Ranch	T	32.7134	-95.1976	Texas	US	2774
+Hollihaka	T	65.0078	25.4553	Norra Österbotten	FI	2716
+Holsworthy	T	50.8120	-4.3538	England	GB	2641
+Hollandale	T	33.1690	-90.8540	Mississippi	US	2545
+Holder	T	-35.3344	149.0461	Australian Capital Territory	AU	2539
+Holly Hills	T	39.6676	-104.9180	Colorado	US	2521
+Holyrood	T	47.3832	-53.1314	Newfoundland och Labrador	CA	2471
+Hollingworth	T	53.4630	-1.9910	England	GB	2447
+Holz	T	50.8642	6.0742	Limburg	NL	2390
+Holloways Beach	T	-16.8421	145.7392	Queensland	AU	2376
+Holiday Island	T	36.4853	-93.7321	Arkansas	US	2373
+Hollenbach	T	48.4833	11.0667	Bayern	DE	2372
+Holmview	T	-27.7163	153.1704	Queensland	AU	2342
+Holvasti	T	61.4834	23.9275	Birkaland	FI	2336
+Holtze	T	-12.4485	131.0056	Northern Territory	AU	2333
+Holzhausen	T	50.7364	8.1384	Nordrhein-Westfalen	DE	2311
+Holden	T	38.7142	-93.9913	Missouri	US	2263
+Holyoke	T	40.5844	-102.3024	Colorado	US	2251
+Hölstein	T	47.4229	7.7704	Basel-Landschaft	CH	2249
+Holtland	T	53.2809	7.5763	Niedersachsen	DE	2248
+Holovkivka	T	48.5762	33.0712	Kirovohrad oblast	UA	2217

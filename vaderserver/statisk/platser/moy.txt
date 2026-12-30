@@ -1,0 +1,86 @@
+Moyobamba	T	-6.0344	-76.9742	San Martín	PE	50073
+Moyale	T	3.5266	39.0561	Marsabit	KE	47850
+Moyotzingo	T	19.2481	-98.4049	Puebla	MX	27137
+Moyo	T	3.6609	31.7247	Northern Region	UG	18800
+Moyynkum	T	44.2831	72.9437	Zhambyl	KZ	10923
+Moyeuvre-Grande	T	49.2529	6.0447	Grand Est	FR	9099
+Moyuta	T	14.0386	-90.0808	Jutiapa	GT	8145
+Moya	T	-12.3097	44.4368	Anjouan	KM	7529
+Moya	T	28.1111	-15.5829	Kanarieöarna	ES	7492
+Moyamba	T	8.1590	-12.4317	Södra provinsen	SL	6700
+LeMoyne	T	45.5001	-73.4936	Quebec	CA	4855	Le Moyne
+Moyross	T	52.6820	-8.6395	Munster	IE	4448
+Moyogalpa	T	11.5401	-85.6980	Rivas	NI	3940
+Moyock	T	36.5246	-76.1783	North Carolina	US	3759
+Moyotepec	T	18.7221	-98.9949	Morelos	MX	3677
+Moyenmoutier	T	48.3773	6.9005	Grand Est	FR	3340
+Moyahua de Estrada	T	21.2661	-103.1659	Zacatecas	MX	2132
+Moyoapan	T	18.9165	-97.0456	Veracruz	MX	2073
+Moyynty	T	47.2197	73.3544	Qaraghandy oblysy	KZ	2049
+Moyos	T	17.3589	-92.6413	Chiapas	MX	1945
+Moyako	T	8.9015	-7.1253	Woroba	CI	1756
+Moycullen	T	53.3378	-9.1800	Connacht	IE	1704
+Moya	T	8.9169	-7.4201	Denguélé	CI	1315
+Moyaux	T	49.1951	0.3560	Normandie	FR	1294
+Moy	T	54.4500	-6.6667	Nordirland	GB	1234
+Moyrazès	T	44.3434	2.4391	Occitanie	FR	1146
+Moye	T	45.8757	5.9129	Auvergne-Rhône-Alpes	FR	1022
+Moyotepec (Moyotepec de Juárez)	T	17.3317	-98.6856	Guerrero	MX	1007
+Moyon	T	49.0005	-1.1186	Normandie	FR	916
+Moyotla	T	18.7217	-96.0147	Veracruz	MX	752
+Moyie Springs	T	48.7263	-116.1885	Idaho	US	717
+Moya	T	-12.4231	-75.1540	Huancavelica	PE	693
+Moyenneville	T	50.0708	1.7503	Hauts-de-France	FR	635
+Moyobamba	T	-14.3760	-73.8933	Ayacucho	PE	596
+Moyenneville	T	49.4902	2.6353	Hauts-de-France	FR	552
+Moyvillers	T	49.4149	2.6511	Hauts-de-France	FR	536
+Moyeuvre-Petite	T	49.2701	6.0255	Grand Est	FR	525
+Moyen	T	48.4845	6.5691	Grand Est	FR	517
+Moyotepec	T	18.4492	-97.0847	Puebla	MX	514
+Moylough	T	53.4833	-8.5667	Connacht	IE	503
+Moyuela	T	41.1279	-0.9223	Aragonien	ES	310
+Moya	T	39.9500	-1.3667	Kastilien-La Mancha	ES	242
+Moyuan	T	26.6792	117.5503	Fujian	CN
+Loch Moy	s	57.3667	-4.0500	Highland, Skottland	GB
+Lough Moylan	s	52.2417	-7.9322	County Tipperary, Munster	IE
+Moy Burn	a	57.3833	-4.0667	Highland, Skottland	GB
+Moyduff Lough	s	54.0269	-6.9392		IE
+Moylan Lough	s	54.0194	-6.6958	County Monaghan, Ulster	IE
+Moyola River	a	54.7500	-6.5167	Nordirland	GB
+Moyree River	a	52.9417	-8.9533	Clare, Munster	IE
+Möykkylampi	s	63.3542	28.8683	Joensuu, Norra Karelen	FI
+Möykkylampi	s	65.1389	25.7334	Oulu, Norra Österbotten	FI
+Möykkylampi	s	66.6580	26.9282	Itä-Lappi, Lappland	FI
+Möykkylänjärvi	s	64.5316	24.8366	Raahe, Norra Österbotten	FI
+Möykkynen	s	64.5879	28.1638	Kajanaland	FI
+Möykkysenjoki	a	64.5240	28.1976	Kajanaland	FI
+Möykynlampi	s	64.1007	28.2419	Kajaani, Kajanaland	FI
+Möykynluoma	a	62.3312	22.0940	Suupohja, Södra Österbotten	FI
+Möykynpuro	a	64.1028	28.1915	Kajaani, Kajanaland	FI
+Möyryoja	a	68.9452	28.2392	Pohjois-Lappi, Lappland	FI
+Møyadalselvi	a	60.5768	5.8441	Vaksdal, Vestland fylke	NO
+Møybekken	a	65.8465	12.4037	Alstahaug, Nordland fylke	NO
+Møyretjern	s	59.6540	9.7990	Øvre Eiker, Buskerud	NO
+Møyretjønn	s	59.6059	8.5789	Hjartdal, Telemark fylke	NO
+Møysalvatnet,nedre	s	68.5117	15.4798	Lødingen, Nordland fylke	NO
+Møytla	a	64.0167	11.8095	Trøndelag fylke	NO
+Møyttjørna	s	63.5734	8.9951	Hitra, Trøndelag fylke	NO
+Møyvatnet	s	60.3669	4.9893	Øygarden, Vestland fylke	NO
+Møyåni	a	60.5484	6.2103	Voss, Vestland fylke	NO
+River Moy	a	54.1852	-9.1396	Mayo County, Connacht	IE
+River Moyle	a	52.4006	-7.6353	County Tipperary, Munster	IE
+Río Moyuela	a	41.1512	-0.8321	Provincia de Zaragoza, Aragonien	ES
+Étang du Moyen	s	48.5667	4.7167	Marne, Grand Est	FR
+Øvre Møysalvatnet	s	68.5283	15.4206	Lødingen, Nordland fylke	NO
+Möykky	o	62.1893	21.9822	Suupohja, Södra Österbotten	FI
+Möykky	o	62.3167	22.1333	Suupohja, Södra Österbotten	FI
+Möykkykylä	o	62.3186	22.1454	Suupohja, Södra Österbotten	FI
+Möykkylänperä	o	64.2464	26.6046	Haapavesi-Siikalatva, Norra Österbotten	FI
+Möykkymäki	o	63.5833	26.8833	Ylä-Savo, Landskapet Norra Savolax	FI
+Möykkyperä	o	64.5399	24.8414	Raahe, Norra Österbotten	FI
+Möyrylä	o	64.0412	25.4945	Haapavesi-Siikalatva, Norra Österbotten	FI
+Möyrynpää	o	60.6419	26.1202	Loviisa, Nyland	FI
+Möyryperä	o	64.3170	25.1583	Ylivieska, Norra Österbotten	FI
+Møyebakken	o	59.1233	10.4281	Færder, Vestfold fylke	NO
+Møylandsletta	o	59.3073	10.1683	Vestfold fylke	NO
+Møystad	o	60.9333	11.6167	Elverum, Innlandet fylke	NO

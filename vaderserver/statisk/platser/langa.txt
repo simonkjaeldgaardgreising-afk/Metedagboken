@@ -1,0 +1,570 @@
+Långås	T	56.9763	12.4429	Falkenbergs kommun	SE	539
+Langarūd	T	37.1955	50.1526	Gilan	IR	79445
+Langao Chengguanzhen	T	32.3003	108.8931	Shaanxi	CN	35348
+Langatian	T	8.5208	123.2324	Zamboangahalvön	PH	3518
+Langå	T	56.3903	9.8949	Mittjylland	DK	2901
+Langar	T	30.0754	57.2610	Kerman	IR	1818
+Langama	T	7.8708	-5.1312	Vallée du Bandama	CI	1317
+Langa de Duero	T	41.6099	-3.4006	Kastilien-Leon	ES	876
+Langan	T	48.2448	-1.8532	Bretagne	FR	843
+Langast	T	48.2813	-2.6630	Bretagne	FR	672
+Langau	T	48.8321	15.7156	Niederösterreich	AT	628
+Langa	T	41.0055	-4.8595	Kastilien-Leon	ES	550
+Langa	T	-12.1258	-76.4211	Lima	PE	548
+Langangen	T	59.0877	9.8046	Telemark fylke	NO	505
+Langayo	T	41.5699	-4.1987	Kastilien-Leon	ES	392
+Langa del Castillo	T	41.2120	-1.3985	Aragonien	ES	177
+Langang	T	44.2628	129.4074	Heilongjiang	CN
+Langao	T	37.6423	120.5864	Shandong	CN
+Langar	T	35.9947	68.0508	Samangan	AF
+Langar	T	40.5205	71.6602	Fergana	UZ
+Langara	T	-4.0248	122.9906	Southeast Sulawesi	ID
+Langas	s	67.4012	18.5068	Gällivare kommun	SE
+Långa Acksjön	s	59.2316	17.4694	Ytterenhörna, Södertälje kommun	SE
+Långa Getsjön	s	58.6977	16.2678	Krokek, Norrköpings kommun	SE
+Långa gyl	s	56.4800	14.5402	Härlunda, Älmhults kommun	SE
+Långa göl	s	56.4357	14.8945	Urshult, Tingsryds kommun	SE
+Långa kärr	s	55.8263	13.3166	Eslöv, Eslövs kommun	SE
+Långa sjö	s	56.6262	13.5533	Hinneryd, Markaryds kommun	SE
+Långa tjärnarna	s	59.8473	15.2565	Ramsberg, Lindesbergs kommun	SE
+Långa tjärnen	s	59.6903	14.6991	Grythyttan, Hällefors kommun	SE
+Långa tjärnen	s	60.0221	13.4005	Ekshärad, Hagfors kommun	SE
+Långa vad	a	58.1933	12.0921	Hjärtum, Lilla Edets kommun	SE
+Långa vik	s	58.3293	16.6175	Börrum, Söderköpings kommun	SE
+Långabergstjärnen	s	61.5959	15.5976	Ovanåker, Ovanåkers kommun	SE
+Långabäck	a	61.3333	15.6667	Gävleborg	SE
+Långabäcken	a	61.2164	15.9423	Alfta, Ovanåkers kommun	SE
+Långabäcken	a	61.3141	15.7283	Ovanåker, Ovanåkers kommun	SE
+Långabäckstjärnen	s	61.3111	15.7406	Ovanåker, Ovanåkers kommun	SE
+Långaedet	a	59.2128	17.1450	Åker, Strängnäs kommun	SE
+Långagna	s	58.4268	11.8648	Herrestad, Uddevalla kommun	SE
+Långagyl	s	56.3355	14.9087	Ringamåla, Karlshamns kommun	SE
+Långagyl	s	56.3952	14.4071	Örkened, Osby kommun	SE
+Långagylet	s	56.2665	14.8607	Asarum, Karlshamns kommun	SE
+Långagylet	s	56.3169	14.5850	Kyrkhult, Olofströms kommun	SE
+Långagöl	s	56.5608	14.6845	Almundsryd, Tingsryds kommun	SE
+Långagölen	s	56.2537	15.6865	Augerum, Karlskrona kommun	SE
+Långakorra	s	55.6259	14.2188	Rörum, Simrishamns kommun	SE
+Långakärrsbäck	a	56.0436	13.4409	Färingtofta, Klippans kommun	SE
+Långalen	s	60.2631	15.5144	Silvberg, Säters kommun	SE
+Långalmsfjärden	s	60.2785	18.4896	Börstil, Östhammars kommun	SE
+Långamyrbäcken	a	58.9274	11.7169	Töftedal, Dals-Ed kommun	SE
+Långan	a	63.3826	14.6139	Lit, Östersunds kommun	SE
+Långan	a	63.4041	14.5694	Aspås, Krokoms kommun	SE
+Långan	a	63.5075	14.4040	Aspås, Krokoms kommun	SE
+Långan	s	57.2328	12.1059	Värö, Varbergs kommun	SE
+Långan	s	63.3453	14.6611	Lit, Östersunds kommun	SE
+Långan	s	63.5361	14.3231	Offerdal, Krokoms kommun	SE
+Långanäsagölen	s	57.6299	14.9357	Höreda, Eksjö kommun	SE
+Långanäsagölen	s	57.9696	15.2433	Asby, Ydre kommun	SE
+Långanäsasjön	s	57.6351	14.9451	Höreda, Eksjö kommun	SE
+Långaredbäcken	a	57.2338	12.4407	Grimmared, Varbergs kommun	SE
+Långaredsdamm	s	57.9343	12.8484	Ljur, Vårgårda kommun	SE
+Långaresjö	s	57.4050	12.2324	Gällinge, Kungsbacka kommun	SE
+Långarödbäcken	a	56.0448	13.3218	Riseberga, Klippans kommun	SE
+Långasen	s	61.5361	15.5972	Ovanåker, Ovanåkers kommun	SE
+Långasjö	s	56.2449	13.0597	Össjö, Ängelholms kommun	SE
+Långasjö	s	56.3317	13.3876	Örkelljunga kommun	SE
+Långasjö	s	56.9788	12.7642	Vessige, Falkenbergs kommun	SE
+Långasjö	s	57.0977	13.0578	Gunnarp, Falkenbergs kommun	SE
+Långasjö	s	57.1554	12.9726	Gunnarp, Falkenbergs kommun	SE
+Långasjö	s	57.1811	12.5419	Skällinge, Varbergs kommun	SE
+Långasjöbäcken	a	56.3585	15.4118	Tving, Karlskrona kommun	SE
+Långasjöbäcken	a	56.9821	12.7601	Vessige, Falkenbergs kommun	SE
+Långasjögyl	s	56.3510	14.7689	Ringamåla, Karlshamns kommun	SE
+Långasjögyl	s	56.4318	14.5008	Kyrkhult, Olofströms kommun	SE
+Långasjögölen	s	56.2059	15.2188	Ronneby kommun	SE
+Långasjögölen	s	56.3411	15.3667	Hjortsberga, Ronneby kommun	SE
+Långasjön	s	56.2053	15.2245	Ronneby kommun	SE
+Långasjön	s	56.2354	14.8400	Asarum, Karlshamns kommun	SE
+Långasjön	s	56.2795	15.6620	Rödeby, Karlskrona kommun	SE
+Långasjön	s	56.3009	15.0416	Bräkne-Hoby, Ronneby kommun	SE
+Långasjön	s	56.3036	15.7670	Augerum, Karlskrona kommun	SE
+Långasjön	s	56.3378	15.3741	Hjortsberga, Ronneby kommun	SE
+Långasjön	s	56.3436	15.0875	Bräkne-Hoby, Ronneby kommun	SE
+Långasjön	s	56.3492	14.4856	Kyrkhult, Olofströms kommun	SE
+Långasjön	s	56.3526	14.7543	Ringamåla, Karlshamns kommun	SE
+Långasjön	s	56.3665	15.4677	Tving, Karlskrona kommun	SE
+Långasjön	s	56.3709	14.4329	Kyrkhult, Olofströms kommun	SE
+Långasjön	s	56.3719	14.9484	Ringamåla, Karlshamns kommun	SE
+Långasjön	s	56.3735	15.3990	Eringsboda, Ronneby kommun	SE
+Långasjön	s	56.3741	15.1731	Backaryd, Ronneby kommun	SE
+Långasjön	s	56.4309	15.4482	Tving, Karlskrona kommun	SE
+Långasjön	s	56.4406	14.5079	Kyrkhult, Olofströms kommun	SE
+Långasjön	s	56.5112	14.5083	Härlunda, Älmhults kommun	SE
+Långasjön	s	56.9225	12.9510	Halland	SE
+Långasjön	s	57.0985	12.9568	Krogsered, Falkenbergs kommun	SE
+Långasjön	s	57.2128	12.5979	Nösslinge, Varbergs kommun	SE
+Långasjön	s	57.3712	13.9782	Kävsjö, Gnosjö kommun	SE
+Långasjön	s	57.6193	13.2127	Länghem, Tranemo kommun	SE
+Långasjön	s	57.6684	13.0700	Toarp, Borås kommun	SE
+Långasjön	s	57.7005	12.6846	Bollebygd, Bollebygds kommun	SE
+Långasjösjön	s	56.5833	15.4333	Kalmar	SE
+Långaskögledammen	s	57.5785	15.3165	Bellö, Eksjö kommun	SE
+Långaspen	s	61.2997	15.5951	Voxna, Ovanåkers kommun	SE
+Långatjärnen	s	57.5798	12.3684	Sätila, Marks kommun	SE
+Långatjärnen	s	57.6574	12.7021	Seglora, Borås kommun	SE
+Långatjärnen	s	57.7175	12.8121	Sandhult, Borås kommun	SE
+Långatjärnet	s	57.5616	12.1624	Älvsåker, Kungsbacka kommun	SE
+Långavadsbäcken	a	56.4782	13.0944	Ysby, Laholms kommun	SE
+Långavan	a	62.3382	14.0374	Vemdalen, Härjedalens kommun	SE
+Långavan	a	64.3768	19.1078	Degerfors, Vindelns kommun	SE
+Långavan	a	65.8722	21.3941	Överluleå, Bodens kommun	SE
+Långavan	s	62.8643	13.2729	Storsjö, Bergs kommun	SE
+Långavan	s	62.8645	13.5605	Åsarne, Bergs kommun	SE
+Långavan	s	63.4533	19.6934	Nordmaling, Nordmalings kommun	SE
+Långavan	s	65.3489	17.5834	Sorsele kommun	SE
+Långängesbäcken	a	60.6310	15.8458	Sundborn, Falu kommun	SE
+Långängesbäcken	a	60.7273	16.1015	Sundborn, Falu kommun	SE
+Långängesbäcken	a	60.8023	14.6846	Siljansnäs, Leksands kommun	SE
+Långängesbäcken	a	60.9915	14.7637	Mora kommun	SE
+Långängesbäcken	a	61.2180	16.3837	Bollnäs kommun	SE
+Långängesbäcken	a	64.0764	19.4876	Degerfors, Vindelns kommun	SE
+Långängesbäcken	a	65.1131	16.7785	Stensele, Storumans kommun	SE
+Långängesbäcken	a	65.2054	21.1138	Hortlax, Piteå kommun	SE
+Långängesforsen	a	64.8359	20.9435	Skellefteå kommun	SE
+Långängestjärnen	s	61.4205	15.2440	Ore, Rättviks kommun	SE
+Långängsbäcken	a	59.6154	15.2950	Lindesberg, Lindesbergs kommun	SE
+Långängsbäcken	a	59.6383	15.9247	Odensvi, Köpings kommun	SE
+Långängsbäcken	a	59.7026	16.9907	Sparrsätra, Enköpings kommun	SE
+Långängtjärnarna	s	61.1436	13.8910	Älvdalen, Älvdalens kommun	SE
+Långåbergsbäcken	a	61.6842	15.6526	Färila, Ljusdals kommun	SE
+Långåkersbäcken	a	57.6095	12.0113	Kållered, Mölndals kommun	SE
+Långåkerssjön	s	63.4326	18.6702	Arnäs, Örnsköldsviks kommun	SE
+Långån	a	60.3139	17.8926	Österlövsta, Tierps kommun	SE
+Långån	a	63.2632	16.6576	Helgum, Sollefteå kommun	SE
+Långåsagölen	s	57.6816	14.5808	Barkeryd, Nässjö kommun	SE
+Långåsasjön	s	57.3863	12.8447	Öxabäck, Marks kommun	SE
+Långåsbäcken	a	62.6182	16.5473	Holm, Sundsvalls kommun	SE
+Långåsbäcken	a	63.3138	16.7328	Helgum, Sollefteå kommun	SE
+Långåsetjärnen	s	57.6209	12.3460	Sätila, Marks kommun	SE
+Långåsevatten	s	58.0804	12.0571	Västerlanda, Lilla Edets kommun	SE
+Långåssjöarna	s	60.1829	15.6901	Söderbärke, Smedjebackens kommun	SE
+Långåssjön	s	57.9757	12.2892	Skepplanda, Ale kommun	SE
+Långåstjärnbäcken	a	62.9976	15.1806	Sundsjö, Bräcke kommun	SE
+Långåstjärnen	s	60.2440	13.1299	Fryksände, Torsby kommun	SE
+Långåstjärnen	s	62.4668	16.5214	Stöde, Sundsvalls kommun	SE
+Långåstjärnen	s	62.9927	15.1853	Sundsjö, Bräcke kommun	SE
+Nedre Långasjön	s	56.4316	14.7297	Almundsryd, Tingsryds kommun	SE
+Norra Långasjön	s	56.9232	12.9531	Torup, Hylte kommun	SE
+Norra Långåsbäcken	a	63.4928	16.7757	Ådals-Liden, Sollefteå kommun	SE
+Södra Långasjön	s	56.9134	12.9445	Slättåkra, Halmstads kommun	SE
+Södra Långåsbäcken	a	63.4842	16.7884	Ådals-Liden, Sollefteå kommun	SE
+Yttre Langas	s	66.5960	20.7490	Jokkmokk, Jokkmokks kommun	SE
+Övre Långasjön	s	56.4401	14.7387	Almundsryd, Tingsryds kommun	SE
+Langa Fjelldragstjørna	s	58.3477	6.4761	Sokndal, Rogaland fylke	NO
+Langa Lona	s	58.3475	7.1271	Hægebostad, Agder fylke	NO
+Langa Rupetjønn	s	58.5925	6.7687	Sirdal, Agder fylke	NO
+Langa Tjørna	s	58.7212	6.1447	Bjerkreim, Rogaland fylke	NO
+Langaarveen	s	53.0865	6.5106	Drenthe	NL
+Langaberget	s	60.3347	5.3126	Bergen, Vestland fylke	NO
+Langadalsvatnet	s	63.9295	10.8864	Steinkjer, Trøndelag fylke	NO
+Langadalsá	a	65.4592	-15.5049	Öst	IS
+Langadalsá	a	65.9040	-22.3461	Västfjordarna	IS
+Langadrag	a	64.9033	-17.7109	Nordöst	IS
+Langadrag	a	65.0319	-17.6362	Nordöst	IS
+Langadrag	a	65.2442	-17.2379	Nordöst	IS
+Langafjelltjørna	s	60.4298	5.2170	Askøy, Vestland fylke	NO
+Langafonnvatnet	s	61.0064	6.7896	Vik, Vestland fylke	NO
+Langageiti	a	60.8819	6.8239	Aurland, Vestland fylke	NO
+Langagil	a	64.1033	-17.7060	Syd	IS
+Langagilslón	s	64.0718	-17.1502	Öst	IS
+Langagilsvatnet	s	60.0945	6.2606	Kvinnherad, Vestland fylke	NO
+Langagjelsbekken	a	60.1065	6.2663	Kvinnherad, Vestland fylke	NO
+Langakių II Tvenkinys	s	55.1783	23.5874	Kėdainiai, Kaunas	LT
+Langakių III Tvenkinys	s	55.1812	23.5849	Kėdainiai, Kaunas	LT
+Langakių Tvenkinys	s	55.1810	23.5830	Kėdainiai, Kaunas	LT
+Langalandsvatnet	s	59.4723	5.6476	Vindafjord, Rogaland fylke	NO
+Langamúlakriki	a	65.8167	-16.0333	Nordöst	IS
+Langangselva	a	58.5534	8.8914	Tvedestrand, Agder fylke	NO
+Langangsvannet	s	58.5392	8.8734	Arendal, Agder fylke	NO
+Langanstjenn	s	58.7350	8.9393	Vegårshei, Agder fylke	NO
+Langarholmssundet	a	63.6510	22.8411	Jakobstadsregionen, Österbotten	FI
+Langaskjos	a	60.1393	6.5741	Ullensvang, Vestland fylke	NO
+Langatjødn	s	58.4449	6.7759	Flekkefjord, Agder fylke	NO
+Langatjødna	s	58.3087	7.2436	Hægebostad, Agder fylke	NO
+Langatjønn	s	58.4103	7.5833	Lindesnes, Agder fylke	NO
+Langatjønn	s	58.4301	6.8858	Kvinesdal, Agder fylke	NO
+Langatjønna	s	61.6838	5.6610	Kinn, Vestland fylke	NO
+Langatjønnæ	s	58.6880	7.3857	Åseral, Agder fylke	NO
+Langatjønnæ	s	58.7339	7.5637	Åseral, Agder fylke	NO
+Langatjønnæ	s	58.7843	7.4716	Åseral, Agder fylke	NO
+Langatjørn	s	58.3841	6.6513	Flekkefjord, Agder fylke	NO
+Langatjørn	s	58.7576	7.3236	Åseral, Agder fylke	NO
+Langatjørn	s	58.7616	6.8668	Sirdal, Agder fylke	NO
+Langatjørn	s	58.8224	7.4909	Åseral, Agder fylke	NO
+Langatjørn	s	58.9128	6.5343	Gjesdal, Rogaland fylke	NO
+Langatjørn	s	58.9708	6.6894	Sirdal, Agder fylke	NO
+Langatjørna	s	58.3506	6.4384	Sokndal, Rogaland fylke	NO
+Langatjørna	s	58.7711	6.1792	Bjerkreim, Rogaland fylke	NO
+Langatjørna	s	58.8342	6.4197	Gjesdal, Rogaland fylke	NO
+Langatjørna	s	59.4224	6.7274	Suldal, Rogaland fylke	NO
+Langatjørna	s	59.4742	5.3379	Haugesund, Rogaland fylke	NO
+Langatjørna	s	59.5508	6.7169	Suldal, Rogaland fylke	NO
+Langatjørna	s	59.6889	6.8621	Suldal, Rogaland fylke	NO
+Langatjørna	s	60.3182	5.0299	Øygarden, Vestland fylke	NO
+Langatjørna	s	60.3286	5.7336	Bjørnafjorden, Vestland fylke	NO
+Langatjørna	s	60.3506	5.3201	Bergen, Vestland fylke	NO
+Langatjørnane	s	60.5002	5.0558	Askøy, Vestland fylke	NO
+Langatjørni	s	58.7227	7.6261	Åseral, Agder fylke	NO
+Langatjørni	s	58.7236	6.4697	Bjerkreim, Rogaland fylke	NO
+Langatjørni	s	58.8138	6.8541	Sirdal, Agder fylke	NO
+Langatjørni	s	60.3471	7.1140	Ullensvang, Vestland fylke	NO
+Langatjørni	s	60.3630	5.9100	Samnanger, Vestland fylke	NO
+Langatjørni	s	60.4472	5.9885	Kvam, Vestland fylke	NO
+Langatjørni	s	60.5509	6.3135	Voss, Vestland fylke	NO
+Langatjørni	s	60.6924	6.7033	Voss, Vestland fylke	NO
+Langatjørni	s	60.6962	6.5353	Voss, Vestland fylke	NO
+Langatjørni	s	60.7738	6.3339	Voss, Vestland fylke	NO
+Langavassbekken	a	58.7400	6.0493	Gjesdal, Rogaland fylke	NO
+Langavatn	s	58.7929	6.1981	Gjesdal, Rogaland fylke	NO
+Langavatn	s	64.1170	-21.6881	Huvudstadsregion	IS
+Langavatn	s	64.1301	-18.8142	Syd	IS
+Langavatn	s	64.4907	-20.5253	Syd	IS
+Langavatn	s	64.7833	-21.7858	Västra	IS
+Langavatn	s	64.8096	-23.0301	Västra	IS
+Langavatn	s	64.8996	-20.8335	Borgarbyggð, Västra	IS
+Langavatn	s	64.9728	-15.2724	Öst	IS
+Langavatn	s	65.1760	-14.8895	Öst	IS
+Langavatn	s	65.1991	-20.1033	Nordväst	IS
+Langavatn	s	65.4126	-14.8829	Öst	IS
+Langavatn	s	65.5971	-15.4840	Öst	IS
+Langavatn	s	65.6667	-16.1833	Nordöst	IS
+Langavatn	s	65.8269	-17.2735	Nordöst	IS
+Langavatn	s	65.9461	-20.1866	Nordväst	IS
+Langavatnet	s	58.7062	7.5344	Åseral, Agder fylke	NO
+Langavatnet	s	58.7192	6.2808	Bjerkreim, Rogaland fylke	NO
+Langavatnet	s	58.7575	6.4176	Gjesdal, Rogaland fylke	NO
+Langavatnet	s	58.8297	6.3358	Gjesdal, Rogaland fylke	NO
+Langavatnet	s	58.9608	6.3966	Sandnes, Rogaland fylke	NO
+Langavatnet	s	59.0570	6.2267	Sandnes, Rogaland fylke	NO
+Langavatnet	s	59.3387	6.5033	Hjelmeland, Rogaland fylke	NO
+Langavatnet	s	59.4545	6.7080	Suldal, Rogaland fylke	NO
+Langavatnet	s	59.5620	5.9413	Vindafjord, Rogaland fylke	NO
+Langavatnet	s	59.5941	5.6397	Vindafjord, Rogaland fylke	NO
+Langavatnet	s	59.6005	5.4123	Sveio, Vestland fylke	NO
+Langavatnet	s	59.6295	5.8293	Vindafjord, Rogaland fylke	NO
+Langavatnet	s	59.9326	6.6391	Ullensvang, Vestland fylke	NO
+Langavatnet	s	60.0659	6.7496	Ullensvang, Vestland fylke	NO
+Langavatnet	s	60.1910	6.1774	Ullensvang, Vestland fylke	NO
+Langavatnet	s	60.2343	5.0743	Øygarden, Vestland fylke	NO
+Langavatnet	s	60.2550	7.5200	Eidfjord, Vestland fylke	NO
+Langavatnet	s	60.2897	6.8961	Ullensvang, Vestland fylke	NO
+Langavatnet	s	60.3020	5.5919	Samnanger, Vestland fylke	NO
+Langavatnet	s	60.3036	5.2211	Bergen, Vestland fylke	NO
+Langavatnet	s	60.3047	6.9981	Ullensvang, Vestland fylke	NO
+Langavatnet	s	60.3343	5.4117	Bergen, Vestland fylke	NO
+Langavatnet	s	60.3365	5.9870	Kvam, Vestland fylke	NO
+Langavatnet	s	60.3817	5.1411	Øygarden, Vestland fylke	NO
+Langavatnet	s	60.4016	5.6496	Samnanger, Vestland fylke	NO
+Langavatnet	s	60.4823	5.3363	Bergen, Vestland fylke	NO
+Langavatnet	s	60.4969	5.6933	Osterøy, Vestland fylke	NO
+Langavatnet	s	60.7450	5.2138	Alver, Vestland fylke	NO
+Langavatnet	s	60.7684	7.6974	Aurland, Vestland fylke	NO
+Langavatnet	s	60.7732	7.5092	Aurland, Vestland fylke	NO
+Langavatnet	s	60.8107	6.0950	Vaksdal, Vestland fylke	NO
+Langavatnet	s	60.8612	5.7212	Masfjorden, Vestland fylke	NO
+Langavatnet	s	60.8887	7.4626	Aurland, Vestland fylke	NO
+Langavatnet	s	60.9165	5.5779	Masfjorden, Vestland fylke	NO
+Langavatnet	s	60.9338	5.8589	Modalen, Vestland fylke	NO
+Langavatnet	s	61.0022	6.6724	Vik, Vestland fylke	NO
+Langavatnet	s	61.1317	6.6543	Vik, Vestland fylke	NO
+Langavatnet	s	61.2178	6.3034	Sogndal, Vestland fylke	NO
+Langavatnet	s	61.2577	6.9463	Sogndal, Vestland fylke	NO
+Langavotni	s	60.7998	7.5242	Aurland, Vestland fylke	NO
+Langaáskvísl	a	66.0648	-15.9175	Nordöst	IS
+Langá	a	64.5882	-21.9901	Borgarbyggð, Västra	IS
+Langádha Réma	a	38.8006	20.6368	Lefkada, Ionian Islands	GR
+Langåa	a	59.3465	8.9965	Nome, Telemark fylke	NO
+Langåkerselva	a	68.9271	16.6242	Harstad, Troms fylke	NO
+Langårevatnet	s	63.6959	10.1561	Indre Fosen, Trøndelag fylke	NO
+Langåsbekken	a	59.9111	10.4074	Bærum, Akershus fylke	NO
+Langåsbekken	a	60.9545	11.8927	Elverum, Innlandet fylke	NO
+Langåsbekken	a	61.8183	10.9674	Rendalen, Innlandet fylke	NO
+Langåsdammen	s	63.7095	11.3316	Levanger, Trøndelag fylke	NO
+Langåsdulpene	s	60.3233	12.3140	Kongsvinger, Innlandet fylke	NO
+Langåsløken	a	62.7626	7.5750	Molde, Møre og Romsdal	NO
+Langåstjenn	s	58.7161	8.7018	Vegårshei, Agder fylke	NO
+Langåstjernet	s	60.5667	11.8583	Åsnes, Innlandet fylke	NO
+Langåstjønn	s	58.4787	7.9769	Iveland, Agder fylke	NO
+Langåstjønn	s	59.2464	9.2721	Nome, Telemark fylke	NO
+Langåstjønna	s	63.9621	11.3793	Steinkjer, Trøndelag fylke	NO
+Langåstjønna	s	68.1360	15.9505	Hamarøy, Nordland fylke	NO
+Langåstjønna	s	68.6383	14.6003	Bø, Nordland fylke	NO
+Langåstjønnene	s	61.4271	12.3582	Trysil, Innlandet fylke	NO
+Langåstjørna	s	59.7879	5.2733	Bømlo, Vestland fylke	NO
+Langåstjørna	s	63.6999	10.3930	Indre Fosen, Trøndelag fylke	NO
+Langåsvatnet	s	63.1183	10.0304	Melhus, Trøndelag fylke	NO
+Langåsvikelva	a	69.9970	19.6526	Karlsøy, Troms fylke	NO
+Loch Langavat	s	57.4333	-7.2667	Eilean Siar, Skottland	GB
+Loch Langavat	s	57.8000	-7.0167	Eilean Siar, Skottland	GB
+Loch Langavat	s	58.0667	-6.8000	Eilean Siar, Skottland	GB
+Loch Langavat	s	58.4000	-6.2500	Eilean Siar, Skottland	GB
+Långängsbäcken	a	60.1129	23.9033	Nyland	FI
+Långängsån	a	63.5501	22.7669	Jakobstadsregionen, Österbotten	FI
+Långåminnbäcken	a	62.8973	21.6689	Österbotten	FI
+Långån	a	60.0597	23.7789	Nyland	FI
+Långån	a	62.8317	21.7222	Österbotten	FI		Heiniluoma
+Långån	a	62.8702	21.7404	Södra Österbotten	FI		Murtojoki
+Lilla Långared	o	57.9427	12.8670	Ljur, Vårgårda kommun	SE
+Lilla Långaröd	o	55.7987	13.8360	Långaröd, Hörby kommun	SE
+Lilla Långaskede	o	58.4493	14.0113	Sventorp, Skövde kommun	SE
+Lilla Långåsen	o	58.9073	14.5729	Laxå kommun	SE
+Längan	o	59.6519	16.7597	Björksta, Västerås kommun	SE
+Långa Backen	o	59.7299	15.4872	Ramsberg, Lindesbergs kommun	SE
+Långa Slät	o	56.7195	15.8106	Madesjö, Nybro kommun	SE
+Långa backen	o	59.7449	15.3265	Ramsberg, Lindesbergs kommun	SE
+Långa landet	o	60.4749	15.6228	Torsång, Borlänge kommun	SE
+Långa raden	o	59.1138	17.6604	Ytterjärna, Södertälje kommun	SE
+Långa raden	o	59.9057	17.8621	Rasbo, Uppsala kommun	SE
+Långaberg	o	56.8545	12.5634	Skrea, Falkenbergs kommun	SE
+Långaberg	o	57.2526	12.3425	Veddige, Varbergs kommun	SE
+Långaberg	o	57.3567	12.5107	Istorp, Marks kommun	SE
+Långaberget	o	58.1637	13.2651	Trävattna, Falköpings kommun	SE
+Långabjär	o	57.2039	12.1933	Ås, Varbergs kommun	SE
+Långabrohult	o	56.5486	14.3441	Virestad, Älmhults kommun	SE
+Långagärdet	o	57.6692	13.6133	Grönahög, Ulricehamns kommun	SE
+Långagården	o	57.2048	15.4447	Åseda, Uppvidinge kommun	SE
+Långahall	o	56.8887	14.6675	Bergunda, Växjö kommun	SE
+Långaholmen	o	57.5187	14.7226	Norra Sandsjö, Nässjö kommun	SE
+Långahus	o	55.6353	13.5968	Vomb, Lunds kommun	SE
+Långakrogen	o	58.3133	13.4508	Bjärka, Skara kommun	SE
+Långakärr	o	56.3647	15.7649	Augerum, Karlskrona kommun	SE
+Långakärr	o	57.2981	12.3133	Veddige, Varbergs kommun	SE
+Långakärr	o	57.5846	12.5233	Hyssna, Marks kommun	SE
+Långaliden	o	58.1058	12.7193	Barne-Åsaka, Essunga kommun	SE
+Långalma	o	60.2645	18.4743	Börstil, Östhammars kommun	SE
+Långalt	o	56.3774	13.3475	Skånes-Fagerhult, Örkelljunga kommun	SE
+Långaläst	o	58.1036	13.3217	Floby, Falköpings kommun	SE
+Långan	o	63.5544	14.3055	Offerdal, Krokoms kommun	SE
+Långansgård	o	57.0413	12.6667	Okome, Falkenbergs kommun	SE
+Långanskogen	o	57.0568	12.5382	Sibbarp, Varbergs kommun	SE
+Långanäs	o	57.1327	14.8027	Tolg, Växjö kommun	SE
+Långanäs	o	57.6317	14.9737	Höreda, Eksjö kommun	SE
+Långanäs	o	60.4750	18.4384	Gräsö, Östhammars kommun	SE
+Långanäsgårdarna	o	60.9333	13.3486	Lima, Malung-Sälens kommun	SE
+Långanässjöbaden	o	57.6369	14.9514	Höreda, Eksjö kommun	SE
+Långared	o	56.7479	12.7105	Harplinge, Halmstads kommun	SE
+Långared	o	57.2327	12.4473	Grimmared, Varbergs kommun	SE
+Långared	o	57.5574	12.5743	Hyssna, Marks kommun	SE
+Långared	o	57.6000	13.4725	Dalstorp, Tranemo kommun	SE
+Långared	o	57.7950	12.2776	Lerum, Lerums kommun	SE
+Långared	o	57.8522	13.3768	Timmele, Ulricehamns kommun	SE
+Långared	o	57.8934	13.0864	Borgstena, Borås kommun	SE
+Långared	o	57.9378	12.8515	Ljur, Vårgårda kommun	SE
+Långared	o	57.9490	13.2844	Murum, Ulricehamns kommun	SE
+Långared	o	58.0449	12.5178	Långared, Alingsås kommun	SE
+Långarekull	o	57.1368	13.2073	Södra Hestra, Gislaveds kommun	SE
+Långaremossen	o	57.3695	12.4668	Horred, Marks kommun	SE
+Långarnö	o	59.5784	17.2643	Lillkyrka, Enköpings kommun	SE
+Långarnö gård	o	59.5846	17.2754	Villberga, Enköpings kommun	SE
+Långarsbo	o	60.1663	17.0658	Östervåla, Heby kommun	SE
+Långarum	o	57.6408	13.7587	Norra Unnaryd, Jönköpings kommun	SE
+Långarum	o	57.6691	14.7538	Norra Solberga, Nässjö kommun	SE
+Långaryd	o	55.5802	14.2997	Gladsax, Simrishamns kommun	SE
+Långaryd	o	56.5146	14.7625	Almundsryd, Tingsryds kommun	SE
+Långaryd	o	56.7908	14.6758	Vederslöv, Växjö kommun	SE
+Långaryd	o	57.0396	13.3475	Långaryd, Hylte kommun	SE
+Långaryd	o	57.2022	15.2841	Åseda, Uppvidinge kommun	SE
+Långaryd	o	57.2212	15.4154	Näshult, Vetlanda kommun	SE
+Långaryd	o	57.7934	13.3173	Södra Ving, Ulricehamns kommun	SE
+Långaryd	o	58.0242	14.9053	Säby, Tranås kommun	SE
+Långarydet	o	57.8392	13.4764	Timmele, Ulricehamns kommun	SE
+Långarydet	o	57.8771	12.9363	Vänga, Borås kommun	SE
+Långarås	o	57.2118	12.3316	Ås, Varbergs kommun	SE
+Långaröd	o	55.7886	13.8385	Långaröd, Hörby kommun	SE
+Långaröd	o	55.9234	13.2949	Billinge, Eslövs kommun	SE
+Långaröd	o	55.9697	13.1662	Konga, Svalövs kommun	SE
+Långaröd	o	56.0010	13.3129	Röstånga, Svalövs kommun	SE
+Långaröd	o	56.0174	13.9146	Djurröd, Kristianstads kommun	SE
+Långaröd	o	56.1574	13.9816	Gumlösa, Hässleholms kommun	SE
+Långaröd	o	56.1914	12.5734	Höganäs kommun	SE
+Långaröd	o	56.2945	13.8604	Farstorp, Hässleholms kommun	SE
+Långarödsgården	o	56.0127	13.9207	Djurröd, Kristianstads kommun	SE
+Långarör	o	56.9251	14.8524	Gårdsby, Växjö kommun	SE
+Långarör	o	56.9283	14.8260	Växjö kommun	SE
+Långasand	o	56.8288	12.5728	Eftra, Falkenbergs kommun	SE
+Långasand	o	59.2084	15.9697	Julita, Katrineholms kommun	SE
+Långasjö	o	56.4263	15.4609	Tving, Karlskrona kommun	SE
+Långasjö	o	56.5812	15.4475	Långasjö, Emmaboda kommun	SE
+Långasjömåla	o	56.4002	14.9776	Tingsås, Ronneby kommun	SE
+Långasjömåla	o	56.4018	14.9204	Tingsås, Tingsryds kommun	SE
+Långasjömåla	o	56.5065	14.5091	Härlunda, Älmhults kommun	SE
+Långasjönäs	o	56.2484	14.8999	Asarum, Karlshamns kommun	SE
+Långasjönäs	o	57.9766	15.6153	Kisa, Kinda kommun	SE
+Långasjötorp	o	56.3753	14.9500	Öljehult, Ronneby kommun	SE
+Långaskede	o	58.4527	14.0366	Sventorp, Skövde kommun	SE
+Långaskog	o	56.6266	13.9863	Pjätteryd, Älmhults kommun	SE
+Långaskruv	o	56.8968	15.5988	Hälleberga, Nybro kommun	SE
+Långaskruv	o	56.9458	15.6976	Älghult, Uppvidinge kommun	SE
+Långaskögle	o	57.5702	15.3094	Bellö, Eksjö kommun	SE
+Långasten	o	56.6738	14.4550	Västra Torsås, Alvesta kommun	SE
+Långaström	o	56.6411	15.9600	Mortorp, Kalmar kommun	SE
+Långatorp	o	58.2549	13.9642	Fröjered, Tidaholms kommun	SE
+Långatorp	o	58.2751	13.9103	Edåsa, Skövde kommun	SE
+Långav	o	60.6464	12.9978	Dalby, Torsby kommun	SE
+Långavastugan	o	64.3791	19.1020	Degerfors, Vindelns kommun	SE
+Långaveka	o	56.8516	12.5858	Eftra, Falkenbergs kommun	SE
+Långaveka	o	56.9350	12.3828	Morup, Falkenbergs kommun	SE
+Långavheden	o	60.6482	13.0037	Dalby, Torsby kommun	SE
+Långavsätern	o	60.6097	12.9197	Dalby, Torsby kommun	SE
+Långäckra	o	57.4778	12.8232	Örby, Marks kommun	SE
+Långäckran	o	58.0016	13.5578	Kölaby, Ulricehamns kommun	SE
+Långängarna	o	59.5894	16.4367	Dingtuna, Västerås kommun	SE
+Långängarna	o	60.4808	16.7045	Årsunda, Sandvikens kommun	SE
+Långängarna	o	60.6001	16.6574	Ovansjö, Sandvikens kommun	SE
+Långänge	o	63.0333	17.6867	Ytterlännäs, Kramfors kommun	SE
+Långänge	o	63.0359	14.8006	Lockne, Östersunds kommun	SE
+Långängen	o	55.5783	12.9660	Malmö kommun	SE
+Långängen	o	57.8254	11.8267	Harestad, Kungälvs kommun	SE
+Långängen	o	58.3196	16.0210	Björsäter, Åtvidabergs kommun	SE
+Långängen	o	58.4160	15.1894	Vallerstad, Mjölby kommun	SE
+Långängen	o	58.4336	15.7075	Rystad, Linköpings kommun	SE
+Långängen	o	58.6812	16.4350	Krokek, Norrköpings kommun	SE
+Långängen	o	58.9689	15.3092	Svennevad, Hallsbergs kommun	SE
+Långängen	o	59.0548	15.1090	Hallsberg, Hallsbergs kommun	SE
+Långängen	o	59.0644	15.9685	Västra Vingåker, Vingåkers kommun	SE
+Långängen	o	59.0921	17.0351	Gryt, Gnesta kommun	SE
+Långängen	o	59.1238	17.8105	Grödinge, Botkyrka kommun	SE
+Långängen	o	59.2019	17.2508	Taxinge, Nykvarns kommun	SE
+Långängen	o	59.3355	16.8609	Härad, Strängnäs kommun	SE
+Långängen	o	59.3572	18.1930	Lidingö kommun	SE
+Långängen	o	59.3817	18.0709	Stocksund, Danderyds kommun	SE
+Långängen	o	59.4224	17.6525	Hilleshög, Ekerö kommun	SE
+Långängen	o	59.5259	12.0960	Karlanda, Årjängs kommun	SE
+Långängen	o	59.6092	18.4592	Riala, Norrtälje kommun	SE
+Långängen	o	59.6282	15.2914	Lindesberg, Lindesbergs kommun	SE
+Långängen	o	59.6653	13.0248	Brunskog, Arvika kommun	SE
+Långängen	o	59.7889	18.9864	Vätö, Norrtälje kommun	SE
+Långängen	o	59.8483	17.9146	Funbo, Uppsala kommun	SE
+Långängen	o	60.0707	17.5425	Björklinge, Uppsala kommun	SE
+Långängen	o	60.1208	18.6313	Häverö, Norrtälje kommun	SE
+Långängen	o	60.1855	17.1625	Östervåla, Heby kommun	SE
+Långängen	o	60.2354	18.3209	Börstil, Östhammars kommun	SE
+Långängen	o	60.3916	18.0796	Forsmark, Östhammars kommun	SE
+Långängen	o	65.1222	16.7502	Stensele, Storumans kommun	SE
+Långängena	o	61.6735	13.3034	Särna, Älvdalens kommun	SE
+Långänget	o	60.8055	14.6804	Siljansnäs, Leksands kommun	SE
+Långänget	o	60.9630	16.6404	Ockelbo kommun	SE
+Långänget	o	62.6398	16.4254	Torp, Ånge kommun	SE
+Långänget	o	62.8439	18.0803	Nora, Kramfors kommun	SE
+Långängskrogen	o	59.5872	16.4368	Dingtuna, Västerås kommun	SE
+Långängsvreten	o	59.6462	18.5287	Riala, Norrtälje kommun	SE
+Långå	o	62.4462	13.2636	Hede, Härjedalens kommun	SE
+Långåker	o	57.6063	12.0233	Kållered, Mölndals kommun	SE
+Långåker	o	58.6943	13.9835	Bäck, Töreboda kommun	SE
+Långåker	o	58.7287	11.2164	Tanum, Tanums kommun	SE
+Långåker	o	59.7151	15.1141	Linde, Lindesbergs kommun	SE
+Långåker	o	60.0090	17.7357	Lena, Uppsala kommun	SE
+Långåker	o	60.0474	17.4997	Björklinge, Uppsala kommun	SE
+Långåker	o	61.3627	16.9625	Norrala, Söderhamns kommun	SE
+Långåker	o	63.1833	14.5897	Frösö, Östersunds kommun	SE
+Långåker	o	63.9326	19.5459	Vännäs kommun	SE
+Långåker	o	64.0382	20.3067	Umeå kommun	SE
+Långåkra	o	55.4407	13.2332	Fru Alstad, Trelleborgs kommun	SE
+Långåkra	o	55.5834	13.9569	Tryde, Tomelilla kommun	SE
+Långåkra	o	55.8410	13.2542	Remmarlöv, Eslövs kommun	SE
+Långåkra	o	56.7540	15.8276	Madesjö, Nybro kommun	SE
+Långåna	o	59.3625	12.0093	Blomskog, Årjängs kommun	SE
+Långås	o	57.0101	12.4283	Morup, Falkenbergs kommun	SE
+Långås	o	57.1433	12.3617	Gödestad, Varbergs kommun	SE
+Långås	o	57.2910	12.5597	Kungsäter, Varbergs kommun	SE
+Långås	o	57.3272	12.2010	Frillesås, Kungsbacka kommun	SE
+Långås	o	57.3669	12.2371	Gällinge, Kungsbacka kommun	SE
+Långås	o	57.3811	12.8482	Öxabäck, Marks kommun	SE
+Långås	o	57.4925	15.2532	Skede, Vetlanda kommun	SE
+Långås	o	57.5566	12.0333	Lindome, Mölndals kommun	SE
+Långås	o	57.6299	12.3459	Sätila, Marks kommun	SE
+Långås	o	57.6615	12.7191	Seglora, Borås kommun	SE
+Långås	o	57.6759	12.6680	Bollebygd, Bollebygds kommun	SE
+Långås	o	57.7933	12.5790	Ödenäs, Alingsås kommun	SE
+Långås	o	57.8917	11.6417	Lycke, Kungälvs kommun	SE
+Långås	o	57.9938	12.4255	Långared, Alingsås kommun	SE
+Långås	o	58.0260	12.4214	Långared, Alingsås kommun	SE
+Långås	o	58.0809	12.1063	Västerlanda, Lilla Edets kommun	SE
+Långås	o	58.0926	13.2878	Hällestad, Falköpings kommun	SE
+Långås	o	58.1019	12.1565	Fuxerna, Lilla Edets kommun	SE
+Långås	o	58.2635	13.4291	Bjurum, Falköpings kommun	SE
+Långås	o	58.2987	13.4368	Bjärka, Skara kommun	SE
+Långås	o	58.3124	12.1216	Väne-Ryr, Vänersborgs kommun	SE
+Långås	o	58.4781	14.1976	Ransberg, Tibro kommun	SE
+Långås	o	58.5502	11.9449	Ödeborg, Färgelanda kommun	SE
+Långås	o	59.0078	14.1390	Södra Råda, Gullspångs kommun	SE
+Långås	o	59.3944	12.2115	Sillerud, Årjängs kommun	SE
+Långåsa	o	57.6817	14.5699	Barkeryd, Nässjö kommun	SE
+Långåsbråten	o	59.8832	12.9951	Sunne kommun	SE
+Långåsen	o	57.3358	12.7809	Älekulla, Marks kommun	SE
+Långåsen	o	57.7008	12.7110	Bollebygd, Bollebygds kommun	SE
+Långåsen	o	57.7249	12.5388	Bollebygd, Bollebygds kommun	SE
+Långåsen	o	57.7249	12.6414	Bollebygd, Bollebygds kommun	SE
+Långåsen	o	57.7567	12.5784	Töllsjö, Bollebygds kommun	SE
+Långåsen	o	57.8754	13.5069	Böne, Ulricehamns kommun	SE
+Långåsen	o	58.6280	13.9579	Hjälstad, Töreboda kommun	SE
+Långåsen	o	58.7721	14.3413	Älgarås, Töreboda kommun	SE
+Långåsen	o	58.7837	11.8038	Gesäter, Dals-Ed kommun	SE
+Långåsen	o	58.8084	13.7522	Torsö, Mariestads kommun	SE
+Långåsen	o	59.0369	14.3778	Nysund, Degerfors kommun	SE
+Långåsen	o	59.4914	13.9222	Väse, Karlstads kommun	SE
+Långåsen	o	59.5866	12.1134	Karlanda, Årjängs kommun	SE
+Långåsen	o	59.7645	14.7728	Hjulsjö, Hällefors kommun	SE
+Långåsen	o	59.8400	14.7320	Hjulsjö, Hällefors kommun	SE
+Långåsen	o	60.2189	14.7288	Grangärde, Ludvika kommun	SE
+Långåsen	o	60.3450	12.7146	Östmark, Torsby kommun	SE
+Långåsen	o	62.2827	16.2462	Torp, Ånge kommun	SE
+Långåsen	o	62.6202	16.5674	Holm, Sundsvalls kommun	SE
+Långåsen	o	63.8777	15.8709	Ström, Strömsunds kommun	SE
+Långåsfallet	o	60.1843	14.7817	Grangärde, Ludvika kommun	SE
+Långåstorp	o	59.7699	14.7829	Hjulsjö, Hällefors kommun	SE
+Nedre Långåker	o	58.3813	15.7922	Bankekind, Linköpings kommun	SE
+Norra Långakärr	o	56.1778	14.8856	Karlshamn, Karlshamns kommun	SE
+Stora Långared	o	57.9405	12.8550	Ljur, Vårgårda kommun	SE
+Stora Långaskede	o	58.4502	14.0171	Sventorp, Skövde kommun	SE
+Stora Långåsen	o	58.9061	14.5690	Laxå kommun	SE
+Södra Långan	o	63.4543	14.4849	Aspås, Krokoms kommun	SE
+Östra Långängen	o	59.6377	16.0563	Odensvi, Köpings kommun	SE
+Övre Långasjö	o	56.4312	15.4247	Eringsboda, Ronneby kommun	SE
+Övre Långasjö	o	56.4326	15.4497	Tving, Karlskrona kommun	SE
+Övre Långåker	o	58.3796	15.7908	Bankekind, Linköpings kommun	SE
+Langansböle	o	59.9954	23.5147	Raaseporin, Nyland	FI
+Langå	o	55.1942	10.7218	Nyborg Kommune, Syddanmark	DK
+Langåker	o	59.2178	5.1789	Karmøy, Rogaland fylke	NO
+Langås	o	59.1686	10.0906	Larvik, Vestfold fylke	NO
+Langåsen	o	63.6930	8.7691	Frøya, Trøndelag fylke	NO
+Långängen	o	60.4042	25.9260	Porvoo, Nyland	FI		Pitkäniitty
+Långängen	o	62.7838	21.7046	Vaasa, Österbotten	FI
+Långåminne	o	62.8920	21.7260	Vaasa, Österbotten	FI
+Långåsmossen	o	62.3308	21.4509	Sydösterbotten, Österbotten	FI
+Långa bukten	v	57.5507	16.6701	Misterhult, Oskarshamns kommun	SE
+Långa forsen	v	60.6909	13.1676	Dalby, Torsby kommun	SE
+Långa hölj	v	56.9350	15.9255	Kråksmåla, Nybro kommun	SE
+Långa uddsviken	v	58.7456	17.3822	Bälinge, Nyköpings kommun	SE
+Långa vik	v	57.3206	16.5745	Döderhult, Oskarshamns kommun	SE
+Långa viken	v	57.5978	14.6055	Almesåkra, Nässjö kommun	SE
+Långa viken	v	58.6896	17.1604	Oxelösund, Oxelösunds kommun	SE
+Långa viken	v	58.7587	14.3914	Undenäs, Karlsborgs kommun	SE
+Långa viken	v	58.7920	14.7373	Askersund, Askersunds kommun	SE
+Långa viken	v	59.6651	14.5912	Grythyttan, Hällefors kommun	SE
+Långa viken	v	59.6930	14.7848	Järnboås, Nora kommun	SE
+Långa viken	v	59.8866	15.2419	Ramsberg, Lindesbergs kommun	SE
+Långafallsviken	v	58.9526	15.7626	Skedevi, Finspångs kommun	SE
+Långamadsviken	v	57.1459	14.6476	Berg, Växjö kommun	SE
+Långareviken	v	57.5721	12.9386	Kinnarumma, Borås kommun	SE
+Långavan	v	64.4776	20.1286	Burträsk, Skellefteå kommun	SE
+Långavan	v	64.8325	18.1034	Lycksele kommun	SE
+Långavan	v	65.3454	17.5804	Sorsele kommun	SE
+Långavan	v	65.4588	17.5797	Sorsele kommun	SE
+Långavan	v	66.0183	21.1012	Edefors, Bodens kommun	SE
+Långavarp	v	57.0550	15.7350	Älghult, Uppvidinge kommun	SE
+Långavik	v	56.6248	14.7792	Urshult, Tingsryds kommun	SE
+Långavik	v	57.3454	15.6380	Virserum, Hultsfreds kommun	SE
+Långavik	v	57.7624	16.5021	Törnsfall, Västerviks kommun	SE
+Långavik	v	58.5929	15.3599	Brunneby, Motala kommun	SE
+Långaviken	v	57.2255	15.1755	Nottebäck, Uppvidinge kommun	SE
+Långaviken	v	58.6096	14.2010	Ekeskog, Töreboda kommun	SE
+Långaviken	v	59.8601	15.1421	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Långängessundet	v	66.0757	20.9365	Edefors, Bodens kommun	SE
+Långängkilen	v	58.7856	11.1547	Tanum, Tanums kommun	SE
+Långängsilder	v	61.1459	13.9024	Älvdalen, Älvdalens kommun	SE
+Långängsviken	v	59.5862	18.7791	Blidö, Norrtälje kommun	SE
+Långängsviken	v	59.6461	18.9201	Blidö, Norrtälje kommun	SE
+Långånsviken	v	59.3659	12.0118	Blomskog, Årjängs kommun	SE

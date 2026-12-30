@@ -1,0 +1,98 @@
+Torgau	T	51.5602	12.9962	Sachsen	DE	18746
+Torgelow	T	53.6337	14.0123	Mecklenburg-Vorpommern	DE	10665
+Torghay	T	49.6307	63.4903	Kostanay	KZ	5277
+Torgiano	T	43.0276	12.4401	Umbrien	IT	2816
+Torgokaha	T	9.3933	-5.6339	Savanes	CI	1543
+Torgnon	T	45.8062	7.5698	Aostadalen	IT	497
+Torgelow am See	T	53.5577	12.7749	Mecklenburg-Vorpommern	DE	464
+Torgasjöbäcken	a	57.3163	13.3111	Sjötofta, Tranemo kommun	SE
+Torgasjön	s	57.3201	13.3203	Sjötofta, Tranemo kommun	SE
+Torgategölen	s	57.5539	14.3842	Malmbäck, Nässjö kommun	SE
+Torgdyveln	s	59.2829	12.3858	Sillerud, Årjängs kommun	SE
+Torgeltjärnen	s	61.1572	14.8308	Orsa kommun	SE
+Torgerslundstjärnen	s	58.8001	11.4746	Naverstad, Tanums kommun	SE
+Torgilsrudsälven	a	59.8344	12.1875	Köla, Eda kommun	SE
+Torgöl	s	57.0977	16.3988	Mönsterås kommun	SE
+Torgöl	s	58.0922	16.1572	Gärdserum, Åtvidabergs kommun	SE
+Torgölen	s	56.2254	15.7070	Lösen, Karlskrona kommun	SE
+Torgölen	s	57.1742	16.3168	Fliseryd, Mönsterås kommun	SE
+Torgölen	s	58.1630	15.2983	Västra Harg, Mjölby kommun	SE
+Torgölen	s	58.2983	16.1800	Yxnerum, Åtvidabergs kommun	SE
+Torgölen	s	58.6960	15.1925	Godegård, Motala kommun	SE
+Torgölen	s	58.7822	15.1767	Godegård, Motala kommun	SE
+Torgölen	s	58.8219	15.3587	Tjällmo, Motala kommun	SE
+Torgalnupkjelda	a	61.4686	12.3887	Trysil, Innlandet fylke	NO
+Torgalskjelda	a	61.2491	12.5721	Trysil, Innlandet fylke	NO
+Torgardstjennet	s	60.4206	12.4412	Grue, Innlandet fylke	NO
+Torgardstjennsbekken	a	60.4196	12.4530	Grue, Innlandet fylke	NO
+Torgeirtjernet	s	60.5980	9.2612	Nesbyen, Buskerud	NO
+Torgelower See	s	53.5617	12.7881	Mecklenburg-Vorpommern	DE
+Torgelowsee	s	53.2494	13.3835	Brandenburg	DE
+Torgerbekk	a	59.9712	10.2548	Modum, Buskerud	NO
+Torgershølbekken	a	60.5719	9.8310	Ringerike, Buskerud	NO
+Torgerslåbekken	a	61.7655	10.3025	Stor-Elvdal, Innlandet fylke	NO
+Torgerødbekken	a	58.9253	9.3640	Kragerø, Telemark fylke	NO
+Torgetjernet	s	60.0394	10.3512	Hole, Buskerud	NO
+Torgettjernet	s	59.3093	11.6478	Aremark, Østfold fylke	NO
+Torghagendammen	s	59.7627	10.5902	Nesodden, Akershus fylke	NO
+Torgrimsmyrtjenn	s	58.8435	8.8398	Vegårshei, Agder fylke	NO
+Torgrimstjønn	s	58.2336	7.9524	Vennesla, Agder fylke	NO
+Torgrimstjørna	s	58.7628	6.5982	Sirdal, Agder fylke	NO
+Torgrund Bottnen	s	63.0783	21.3941	Vaasa, Österbotten	FI
+Torgunrudelva	a	60.5326	11.1709	Eidsvoll, Akershus fylke	NO
+Øvre Torgrimstjønn	s	58.7580	6.6055	Sirdal, Agder fylke	NO
+Gamla Torg	o	56.8330	13.9308	Ljungby kommun	SE
+Gamla Torget	o	57.8667	12.0000	Kungälvs kommun	SE
+Norra Torgestad	o	58.3425	11.5409	Lyse, Lysekils kommun	SE
+Södra Torgestad	o	58.3369	11.5404	Lyse, Lysekils kommun	SE
+Torgatan	o	57.5597	14.3796	Malmbäck, Nässjö kommun	SE
+Torgelsbyn	o	59.2193	12.2686	Sillerud, Årjängs kommun	SE
+Torgens	o	57.4598	12.5738	Berghem, Marks kommun	SE
+Torgersbyn	o	58.7159	11.9104	Lerdal, Färgelanda kommun	SE
+Torgerslund	o	58.7937	11.4570	Lur, Tanums kommun	SE
+Torgersröd	o	58.2992	12.0747	Forshälla, Uddevalla kommun	SE
+Torgersröd	o	58.7951	11.4978	Naverstad, Tanums kommun	SE
+Torgesta	o	59.6783	16.8990	Bred, Enköpings kommun	SE
+Torgesta	o	59.6829	16.9337	Sparrsätra, Enköpings kommun	SE
+Torgestad	o	58.3167	11.5250	Lysekils kommun	SE
+Torgestorp	o	57.1812	12.4485	Skällinge, Varbergs kommun	SE
+Torgestorp	o	57.8383	12.2675	Stora Lundby, Lerums kommun	SE
+Torget	o	57.4333	15.1000	Vetlanda kommun	SE
+Torget	o	57.4869	14.7932	Norra Sandsjö, Nässjö kommun	SE
+Torget	o	57.5623	13.2169	Länghem, Tranemo kommun	SE
+Torget	o	57.6022	13.2666	Länghem, Tranemo kommun	SE
+Torget	o	57.8115	13.2977	Södra Ving, Ulricehamns kommun	SE
+Torget	o	58.0369	14.6696	Adelöv, Tranås kommun	SE
+Torget	o	58.1585	13.7070	Mularp, Falköpings kommun	SE
+Torget	o	58.2120	11.5032	Morlanda, Orust kommun	SE
+Torget	o	58.2170	15.7042	Vårdnäs, Linköpings kommun	SE
+Torget	o	58.2304	12.6275	Främmestad, Essunga kommun	SE
+Torget	o	58.5777	15.4111	Ljung, Linköpings kommun	SE
+Torget	o	58.8729	16.4849	Björkvik, Katrineholms kommun	SE
+Torget	o	59.2229	14.8672	Knista, Lekebergs kommun	SE
+Torget	o	59.2851	12.3985	Sillerud, Årjängs kommun	SE
+Torget	o	59.3018	16.1403	Öja, Eskilstuna kommun	SE
+Torget	o	59.6139	17.4506	Övergran, Håbo kommun	SE
+Torget	o	59.6412	17.5700	Häggeby, Håbo kommun	SE
+Torget	o	59.7108	13.2394	Östra Ämtervik, Sunne kommun	SE
+Torget	o	59.9940	17.5751	Björklinge, Uppsala kommun	SE
+Torget	o	60.0271	14.7336	Grangärde, Ludvika kommun	SE
+Torget	o	63.1518	16.3120	Ragunda kommun	SE
+Torghägnaden	o	60.3277	18.0876	Valö, Östhammars kommun	SE
+Torgilsrud	o	59.8185	12.1641	Köla, Eda kommun	SE
+Torgonö	o	58.8639	11.2254	Tjärnö, Strömstads kommun	SE
+Torgrimshult	o	58.6895	13.9329	Bäck, Töreboda kommun	SE
+Torgrinsbyn	o	58.7726	12.4118	Skållerud, Melleruds kommun	SE
+Torgunnehagen	o	58.5677	12.4399	Gestad, Vänersborgs kommun	SE
+Torgärderud	o	58.5690	12.2514	Sundals-Ryr, Vänersborgs kommun	SE
+Torgården	o	60.1074	17.2188	Harbo, Heby kommun	SE
+Torgås	o	60.9765	13.3414	Lima, Malung-Sälens kommun	SE
+Torgöl	o	56.2260	15.7071	Lösen, Karlskrona kommun	SE
+Torgauten	o	59.1667	10.8667	Fredrikstad, Østfold fylke	NO
+Torgernes	o	69.0194	15.8319	Andøy, Nordland fylke	NO
+Torget	o	59.8086	10.6911	Tønsberg, Vestfold fylke	NO
+Torget	o	61.0471	9.3642	Nord-Aurdal, Innlandet fylke	NO
+Torget	o	65.4333	12.1000	Brønnøy, Nordland fylke	NO
+Torgaviken	v	57.7579	12.4748	Bollebygd, Bollebygds kommun	SE
+Torgestadbukten	v	58.3395	11.5428	Lyse, Lysekils kommun	SE
+Torget	v	60.4069	18.2953	Forsmark, Östhammars kommun	SE

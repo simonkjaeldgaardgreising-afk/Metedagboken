@@ -1,0 +1,384 @@
+Linneryd	T	56.6573	15.1248	Tingsryds kommun	SE
+Linnei	T	23.7615	120.6188	Taiwan	TW	16856
+Linnich	T	50.9800	6.2705	Nordrhein-Westfalen	DE	13827
+Linnainmaa	T	61.4950	23.8862	Birkaland	FI	6453
+Linn	T	51.3374	6.6424	Nordrhein-Westfalen	DE	5911
+Linnanmaa	T	65.0556	25.4664	Norra Österbotten	FI	4278
+Linne	T	51.1550	5.9389	Limburg	NL	3645
+Linntown	T	40.9590	-76.8991	Pennsylvania	US	1489
+Linn	T	38.4859	-91.8504	Missouri	US	1429
+Linnoitus	T	61.0665	28.1822	Södra Karelen	FI	1392
+Linneus	T	46.0387	-67.9600	Maine	US	927
+Linnell Camp	T	36.3089	-119.2226	Kalifornien	US	849
+Linn Valley	T	38.3775	-94.7094	Kansas	US	806
+Linn	T	26.5601	-98.1219	Texas	US	801
+Linneus	T	39.8786	-93.1888	Missouri	US	270
+Lill-Linnan	a	62.0915	14.6320	Älvros, Härjedalens kommun	SE
+Linna å	a	57.9371	15.1286	Torpa, Ydre kommun	SE
+Linnabäcken	a	58.1974	12.9660	Laske-Vedum, Vara kommun	SE
+Linnabäcken	a	60.3557	14.1282	Järna, Vansbro kommun	SE
+Linnan	a	62.0666	14.6327	Älvros, Härjedalens kommun	SE
+Linnarebäcken	a	57.5069	14.1508	Byarum, Vaggeryds kommun	SE
+Linnaren	s	59.1353	17.0651	Gåsinge-Dillnäs, Gnesta kommun	SE
+Linnbergstjärnen	s	62.0940	14.6946	Älvros, Härjedalens kommun	SE
+Linnbäcken	a	61.0023	12.2411	Norra Finnskoga, Torsby kommun	SE
+Linnbäcken	a	62.3141	15.2711	Haverö, Ånge kommun	SE
+Linneasjön	s	56.7385	15.9189	Nybro kommun	SE
+Linneasjön	s	58.6078	11.4648	Kville, Tanums kommun	SE
+Linnebjörkesjön	s	56.9672	15.1740	Dädesjö, Växjö kommun	SE
+Linnebjörkeån	a	56.9575	15.1318	Dädesjö, Växjö kommun	SE
+Linnebäcken	a	57.1322	12.4697	Rolfstorp, Varbergs kommun	SE
+Linneforsån	a	56.5689	15.5711	Vissefjärda, Emmaboda kommun	SE
+Linnegårdssjön	s	57.0510	13.8754	Dannäs, Värnamo kommun	SE
+Linnegårdstjärnen	s	66.0404	17.5207	Arjeplog, Arjeplogs kommun	SE
+Linnehultagölen	s	56.7171	15.1674	Hovmantorp, Lessebo kommun	SE
+Linnekullabäcken	a	55.9180	13.9241	Västra Vram, Kristianstads kommun	SE
+Linnekärrssjö	s	57.2964	12.6200	Kungsäter, Varbergs kommun	SE
+Linnemyr	s	58.1521	11.4927	Tegneby, Orust kommun	SE
+Linnemålagölen	s	57.8612	15.1392	Asby, Ydre kommun	SE
+Linnersbäcken	a	59.8349	13.2523	Sunne kommun	SE
+Linnersbäcken	a	60.0036	13.1925	Lysvik, Sunne kommun	SE
+Linnerydssjön	s	56.6473	15.1456	Linneryd, Tingsryds kommun	SE
+Linnerydssjön	s	57.5280	14.3449	Malmbäck, Nässjö kommun	SE
+Linnesjö	s	57.1158	12.4974	Rolfstorp, Varbergs kommun	SE
+Linnesjön	s	57.3007	14.7680	Hultsjö, Sävsjö kommun	SE
+Linnesjön	s	57.3248	14.7532	Hultsjö, Sävsjö kommun	SE
+Linnesjön	s	57.3729	14.1572	Hagshult, Vaggeryds kommun	SE
+Linneån	a	57.2829	14.7316	Hultsjö, Sävsjö kommun	SE
+Linneån	a	57.3468	14.8723	Fröderyd, Vetlanda kommun	SE
+Linnhöjdstjärnen	s	59.8848	14.3712	Gåsborn, Filipstads kommun	SE
+Linnoset	s	62.0580	14.6297	Älvros, Härjedalens kommun	SE
+Linntjärnen	s	58.7486	11.8234	Krokstad, Munkedals kommun	SE
+Linntjärnen	s	58.7566	11.7721	Krokstad, Munkedals kommun	SE
+Linntjärnen	s	59.3242	11.8608	Trankil, Årjängs kommun	SE
+Linntjärnen	s	59.3402	12.0210	Blomskog, Årjängs kommun	SE
+Linntjärnen	s	59.4149	12.7186	Stavnäs, Arvika kommun	SE
+Linntjärnen	s	62.0868	14.6377	Älvros, Härjedalens kommun	SE
+Linntjärnsälven	a	59.3421	12.0185	Blomskog, Årjängs kommun	SE
+Linnäsbäcken	a	64.1050	16.0785	Tåsjö, Strömsunds kommun	SE
+Linnäsbäcken	a	64.6740	13.8390	Frostviken, Strömsunds kommun	SE
+Linnäsviken	s	60.5802	16.6464	Ovansjö, Sandvikens kommun	SE
+Linnåstjärnen	s	61.1312	16.3092	Bollnäs kommun	SE
+Linnögöl	s	57.2599	13.2699	Burseryd, Gislaveds kommun	SE
+Linnögölen	s	57.2626	13.2843	Burseryd, Gislaveds kommun	SE
+Linnösgölen	s	57.6600	14.2492	Rogberga, Jönköpings kommun	SE
+Linnadalsbekken	a	59.3370	9.1482	Nome, Telemark fylke	NO
+Linnajoki	a	61.3898	23.8027	Tampere, Birkaland	FI
+Linnajoki	a	61.5215	26.5183	Mikkeli, Södra Savolax	FI
+Linnajärvi	s	61.3232	26.4056	Södra Savolax	FI
+Linnajärvi	s	61.3871	23.8350	Tampere, Birkaland	FI
+Linnajärvi	s	61.4242	24.2624	Tampere, Birkaland	FI
+Linnajärvi	s	61.6327	25.1862	Tampere, Birkaland	FI
+Linnajärvi	s	61.6330	27.1930	Mikkeli, Södra Savolax	FI
+Linnalampi	s	61.4460	29.2259	Imatra, Södra Karelen	FI
+Linnalampi	s	61.7069	25.8649	Lahti, Päijänne-Tavastland	FI
+Linnalampi	s	62.7270	31.0094	Joensuu, Norra Karelen	FI
+Linnalampi	s	64.0919	27.8156	Kajaani, Kajanaland	FI
+Linnalampi	s	64.2468	28.8297	Kajaani, Kajanaland	FI
+Linnalampi	s	64.2505	28.7045	Kajaani, Kajanaland	FI
+Linnalampi	s	65.1124	29.8711	Kehys-Kainuu, Kajanaland	FI
+Linnalampi	s	65.8287	25.6703	Kemi-Tornio, Lappland	FI
+Linnamäenpurnu	s	60.8691	28.0954	Lappeenranta, Södra Karelen	FI
+Linnanen	s	61.6534	27.3533	Mikkeli, Södra Savolax	FI
+Linnanen	s	61.7317	27.4608	Mikkeli, Södra Savolax	FI
+Linnanen	s	62.0757	24.8487	Keuruu, Mellersta Finland	FI
+Linnanjärvi	s	62.1079	23.0799	Luoteis-Pirkanmaa, Birkaland	FI
+Linnanlampi	s	63.3088	27.1640	Kuopio, Landskapet Norra Savolax	FI
+Linnanlampi	s	64.7698	29.6851	Kehys-Kainuu, Kajanaland	FI
+Linnanoja	a	60.4892	24.8963	Nyland	FI
+Linnanoja	a	60.9979	21.7153	Egentliga Finland	FI
+Linnanoja	a	62.5535	21.9958	Suupohja, Södra Österbotten	FI
+Linnanpuro	a	62.6690	24.1800	Kuusiokunnat, Södra Österbotten	FI
+Linnanpuro	a	63.5384	26.5185	Ylä-Savo, Landskapet Norra Savolax	FI
+Linnanpuro	a	64.7689	29.6657	Kehys-Kainuu, Kajanaland	FI
+Linnanpuro	a	65.0155	29.3528	Kehys-Kainuu, Kajanaland	FI
+Linnansaarenlampi	s	62.1084	28.5007	Savonlinna, Södra Savolax	FI
+Linnansappirjoki	a	70.2914	25.5188	Porsanger, Finnmark fylke	NO
+Linnanträsk	s	60.2628	25.2923	Nyland	FI
+Linnapuro	a	61.7543	28.3163	Savonlinna, Södra Savolax	FI
+Linnapuro	a	63.7960	27.2364	Ylä-Savo, Landskapet Norra Savolax	FI
+Linnapuro	a	64.1067	27.8266	Kajaani, Kajanaland	FI
+Linnarinpuro	a	63.1905	29.2235	Joensuu, Norra Karelen	FI
+Linnarträsket	s	59.9409	22.8816	Nyland	FI		Linnaträsket
+Linnaselkä	s	61.1116	28.3419	Lappeenranta, Södra Karelen	FI
+Linnaselkä	s	63.0119	25.5121	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Linnaslampi	s	61.7991	27.2982	Mikkeli, Södra Savolax	FI
+Linnatjennet	s	59.8940	12.1245	Eidskog, Innlandet fylke	NO
+Linnau	a	54.7007	9.0623	Schleswig-Holstein	DE
+Linnavannet	s	59.6056	10.5904	Asker, Akershus fylke	NO
+Linnavuorenoja	a	60.9163	25.4983	Lahti, Päijänne-Tavastland	FI
+Linnbek	a	54.2912	9.6762	Schleswig-Holstein	DE
+Linnbekken	a	61.0058	12.2279	Våler, Innlandet fylke	NO
+Linnbekken	a	62.0191	12.2182	Engerdal, Innlandet fylke	NO
+Linndalsvatna	s	62.5050	9.1973	Sunndal, Møre og Romsdal	NO
+Linnepe	a	51.3292	8.0062	Nordrhein-Westfalen	DE
+Linnetjennet	s	60.0458	12.4545	Kongsvinger, Innlandet fylke	NO
+Linnetjønna	s	58.2665	6.9753	Kvinesdal, Agder fylke	NO
+Linnevatna	s	58.6445	6.2385	Bjerkreim, Rogaland fylke	NO
+Linniinjoki	a	61.3927	28.9506	Imatra, Södra Karelen	FI
+Linniinjärvi	s	61.4051	28.9602	Imatra, Södra Karelen	FI
+Linnjajavri	s	69.1346	23.2894	Kautokeino, Finnmark fylke	NO
+Linnjajavri	s	70.1513	24.2074	Hammerfest, Finnmark fylke	NO
+Linnjajåkka	a	70.3256	24.2232	Hammerfest, Finnmark fylke	NO
+Linnjaluobbal	s	70.1475	24.1625	Hammerfest, Finnmark fylke	NO
+Linnolammi	s	61.1972	25.4888	Lahti, Päijänne-Tavastland	FI
+Linnonselkä	s	65.4668	28.6936	Koillismaa, Norra Österbotten	FI
+Linntjennet	s	60.8081	11.6850	Elverum, Innlandet fylke	NO
+Linntjern	s	59.6619	11.4321	Indre Østfold, Østfold fylke	NO
+Linntjern	s	59.7161	11.5287	Aurskog-Høland, Akershus fylke	NO
+Linnulaht	s	58.2497	22.4429	Saaremaa vald, Saare län	EE
+Linnunlahti	s	62.3896	30.1976	Keski-Karjala, Norra Karelen	FI
+Linnunlammi	s	61.6673	24.2978	Tampere, Birkaland	FI
+Linnunlampi	s	61.6388	27.9858	Mikkeli, Södra Savolax	FI
+Linnunlampi	s	66.8036	26.2328	Rovaniemi, Lappland	FI
+Linnunoja	a	66.2563	25.2357	Rovaniemi, Lappland	FI
+Linnunpuro	a	62.6412	30.0584	Joensuu, Norra Karelen	FI
+Linnunpuro	a	62.9905	23.9852	Järviseutu, Södra Österbotten	FI
+Linnunrajanmukka	a	67.9605	24.7841	Tunturi-Lappi, Lappland	FI
+Linnuslampi	s	61.2435	24.6081	Hämeenlinna, Egentliga Tavastland	FI
+Linnuslampi	s	61.3634	26.0713	Lahti, Päijänne-Tavastland	FI
+Linnusluoma	a	62.5721	22.7817	Seinäjoki, Södra Österbotten	FI
+Linnusluoma	a	62.6044	22.8745	Seinäjoki, Södra Österbotten	FI
+Linnusoja	a	61.3546	26.0855	Lahti, Päijänne-Tavastland	FI
+Linnåna	a	58.6418	6.2450	Bjerkreim, Rogaland fylke	NO
+Loch Linnhe	s	56.6500	-5.3500	Highland, Skottland	GB
+Lilla Linneberga	o	58.5071	16.5246	Å, Norrköpings kommun	SE
+Linna	o	57.7631	14.3621	Lekeryd, Jönköpings kommun	SE
+Linna	o	58.5952	14.2654	Beateberg, Töreboda kommun	SE
+Linna	o	60.2159	13.5065	Ekshärad, Hagfors kommun	SE
+Linna	o	60.2344	12.8451	Östmark, Torsby kommun	SE
+Linna	o	60.2838	12.7536	Östmark, Torsby kommun	SE
+Linna	o	60.3131	12.6999	Östmark, Torsby kommun	SE
+Linna	o	60.3511	12.8597	Östmark, Torsby kommun	SE
+Linna	o	60.3512	14.1392	Järna, Vansbro kommun	SE
+Linna	o	60.3533	12.7331	Östmark, Torsby kommun	SE
+Linna	o	60.7113	12.8715	Dalby, Torsby kommun	SE
+Linnaheden	o	59.9903	12.8785	Gräsmark, Sunne kommun	SE
+Linnarhult	o	57.7807	12.0592	Angered, Göteborgs kommun	SE
+Linnarp	o	57.1273	12.4922	Rolfstorp, Varbergs kommun	SE
+Linnarshemmet	o	57.8566	13.7666	Bjurbäck, Mullsjö kommun	SE
+Linnarshemmet	o	57.9528	13.7029	Fivlered, Falköpings kommun	SE
+Linnarstorp	o	57.6954	13.2818	Tvärred, Ulricehamns kommun	SE
+Linnarstorp	o	58.2474	14.0800	Fröjered, Tidaholms kommun	SE
+Linnarstugan	o	59.1331	17.0615	Gåsinge-Dillnäs, Gnesta kommun	SE
+Linnas	o	61.3462	16.0411	Alfta, Ovanåkers kommun	SE
+Linnberget	o	62.0822	14.6681	Älvros, Härjedalens kommun	SE
+Linnbäckåsen	o	62.3042	15.2593	Haverö, Ånge kommun	SE
+Linndalen	o	59.5468	12.9891	Boda, Kils kommun	SE
+Linneaberg	o	59.9447	17.4271	Jumkil, Uppsala kommun	SE
+Linneaberg	o	60.0523	18.1400	Alunda, Östhammars kommun	SE
+Linneaborg	o	57.8537	14.1010	Bankeryd, Jönköpings kommun	SE
+Linneadal	o	59.1490	18.0103	Huddinge kommun	SE
+Linneagården	o	58.0061	11.8367	Jörlanda, Stenungsunds kommun	SE
+Linnebacka	o	58.7134	11.2043	Tanum, Tanums kommun	SE
+Linnebacken	o	56.7752	12.8529	Kvibille, Halmstads kommun	SE
+Linnebacken	o	56.7870	13.8517	Kånna, Ljungby kommun	SE
+Linnebacken	o	56.9968	13.8837	Vittaryd, Ljungby kommun	SE
+Linnebacken	o	57.0090	13.6828	Ås, Gislaveds kommun	SE
+Linnebacken	o	57.0759	13.8911	Dannäs, Värnamo kommun	SE
+Linnebacken	o	58.2427	12.5398	Trökörna, Grästorps kommun	SE
+Linnebacken	o	58.4284	12.0825	Lane-Ryr, Uddevalla kommun	SE
+Linneberg	o	56.1881	14.0872	Knislinge, Östra Göinge kommun	SE
+Linneberg	o	56.6923	13.0566	Snöstorp, Halmstads kommun	SE
+Linneberg	o	56.7685	15.2875	Lessebo kommun	SE
+Linneberg	o	57.0199	13.2758	Långaryd, Hylte kommun	SE
+Linneberg	o	57.0843	13.2882	Långaryd, Hylte kommun	SE
+Linneberg	o	57.1393	15.2907	Nottebäck, Uppvidinge kommun	SE
+Linneberg	o	57.2545	12.6322	Karl Gustav, Varbergs kommun	SE
+Linneberg	o	57.2849	15.3440	Lemnhult, Vetlanda kommun	SE
+Linneberg	o	57.4157	15.3723	Alseda, Vetlanda kommun	SE
+Linneberg	o	57.6341	14.9557	Höreda, Eksjö kommun	SE
+Linneberg	o	57.8746	15.1652	Asby, Ydre kommun	SE
+Linneberg	o	57.9405	15.4833	Tidersrum, Kinda kommun	SE
+Linneberg	o	58.0828	15.5474	Västra Eneby, Kinda kommun	SE
+Linneberg	o	58.1386	15.2510	Malexander, Boxholms kommun	SE
+Linneberg	o	58.1815	15.4881	Ulrika, Linköpings kommun	SE
+Linneberg	o	58.2228	15.0701	Ekeby, Boxholms kommun	SE
+Linneberg	o	58.2371	11.8110	Myckleby, Orust kommun	SE
+Linneberg	o	58.3529	15.1031	Högby, Mjölby kommun	SE
+Linneberg	o	58.8697	14.8608	Askersund, Askersunds kommun	SE
+Linneberg	o	58.9960	14.9129	Snavlunda, Askersunds kommun	SE
+Linneberg	o	59.0620	14.9819	Viby, Hallsbergs kommun	SE
+Linneberg	o	59.0812	14.7714	Tångeråsa, Lekebergs kommun	SE
+Linneberg	o	59.2234	15.0011	Vintrosa, Örebro kommun	SE
+Linneberg	o	59.2252	14.7933	Knista, Lekebergs kommun	SE
+Linneberg	o	59.4258	15.2140	Axberg, Örebro kommun	SE
+Linneberg	o	59.5111	13.0575	Grums kommun	SE
+Linneberg	o	59.7204	13.1356	Västra Ämtervik, Sunne kommun	SE
+Linneberg	o	60.0232	13.7896	Gustav Adolf, Hagfors kommun	SE
+Linneberga	o	58.0620	15.3823	Kisa, Kinda kommun	SE
+Linneberga	o	58.4035	15.7676	Vårdsberg, Linköpings kommun	SE
+Linneberga	o	58.4038	15.7966	Bankekind, Linköpings kommun	SE
+Linneberga	o	58.4999	16.5127	Å, Norrköpings kommun	SE
+Linneberget	o	57.6061	15.4132	Bellö, Eksjö kommun	SE
+Linneberget	o	57.6439	15.2419	Hult, Eksjö kommun	SE
+Linneberget	o	58.3273	12.2220	Vänersborg, Vänersborgs kommun	SE
+Linnebergstorp	o	59.2191	15.0044	Vintrosa, Örebro kommun	SE
+Linnebjär	o	56.0718	13.6254	Matteröd, Hässleholms kommun	SE
+Linnebjärshus	o	55.7304	13.2937	Odarslöv, Lunds kommun	SE
+Linnebjörke	o	56.9739	15.1385	Dädesjö, Växjö kommun	SE
+Linnebjörke	o	57.1595	14.8430	Asa, Växjö kommun	SE
+Linnebo	o	57.4763	13.9253	Åker, Vaggeryds kommun	SE
+Linnebo	o	58.3006	11.6198	Bokenäs, Uddevalla kommun	SE
+Linneboda	o	56.5503	14.0686	Stenbrohult, Älmhults kommun	SE
+Linneboda	o	56.5620	13.5022	Hinneryd, Markaryds kommun	SE
+Linneborg	o	56.9669	13.5738	Södra Unnaryd, Hylte kommun	SE
+Linneborg	o	57.0082	15.3100	Lenhovda, Uppvidinge kommun	SE
+Linnebråten	o	57.2746	14.0310	Värnamo kommun	SE
+Linneby	o	58.3529	11.9439	Uddevalla kommun	SE
+Linnebäck	o	59.3253	14.3903	Karlskoga kommun	SE
+Linnebäck	o	59.3429	14.3797	Karlskoga kommun	SE
+Linnebäckstorp	o	59.3457	14.3713	Karlskoga kommun	SE
+Linnedal	o	56.5910	15.1743	Linneryd, Tingsryds kommun	SE
+Linnedal	o	56.6889	15.1958	Linneryd, Tingsryds kommun	SE
+Linnedal	o	56.9874	14.6856	Ör, Växjö kommun	SE
+Linnedal	o	57.0284	13.2584	Långaryd, Hylte kommun	SE
+Linnedal	o	57.2441	12.2949	Veddige, Varbergs kommun	SE
+Linnedal	o	57.6171	12.4537	Björketorp, Härryda kommun	SE
+Linnedal	o	57.9766	14.8028	Linderås, Tranås kommun	SE
+Linneebacken	o	58.3801	11.3495	Askum, Sotenäs kommun	SE
+Linneeberg	o	59.1660	18.0475	Huddinge kommun	SE
+Linneedal	o	56.6662	13.6823	Nöttja, Ljungby kommun	SE
+Linnefalla	o	56.3390	13.8384	Verum, Hässleholms kommun	SE
+Linnefalla	o	56.5015	13.9352	Hallaryd, Älmhults kommun	SE
+Linnefalla	o	56.5295	14.0173	Göteryd, Älmhults kommun	SE
+Linnefjäll	o	57.7125	11.7610	Torslanda, Göteborgs kommun	SE
+Linnefors	o	56.5092	14.0490	Hallaryd, Älmhults kommun	SE
+Linnefors	o	56.5668	15.5674	Vissefjärda, Emmaboda kommun	SE
+Linnefors	o	58.2513	15.0701	Ekeby, Boxholms kommun	SE
+Linnefors	o	58.9237	14.9892	Lerbäck, Askersunds kommun	SE
+Linnefred	o	56.2131	14.1077	Knislinge, Östra Göinge kommun	SE
+Linnefällan	o	57.8333	13.9307	Bottnaryd, Jönköpings kommun	SE
+Linnefälle	o	56.5734	14.3613	Virestad, Älmhults kommun	SE
+Linnegård	o	57.0298	15.5094	Älghult, Uppvidinge kommun	SE
+Linnegården	o	57.0524	13.8794	Dannäs, Värnamo kommun	SE
+Linnehult	o	56.7129	15.1626	Hovmantorp, Lessebo kommun	SE
+Linnehöjden	o	59.4201	14.4551	Karlskoga kommun	SE
+Linnehörn	o	56.6596	14.5545	Västra Torsås, Alvesta kommun	SE
+Linneklev	o	58.1370	12.1392	Fuxerna, Lilla Edets kommun	SE
+Linnekulla	o	55.9159	13.9109	Västra Vram, Kristianstads kommun	SE
+Linnekulla	o	56.5724	14.8924	Väckelsång, Tingsryds kommun	SE
+Linnekulla	o	57.0497	14.3553	Mistelås, Alvesta kommun	SE
+Linnekullatorpet	o	57.9384	15.0858	Torpa, Ydre kommun	SE
+Linnekullen	o	57.6827	13.8153	Mulseryd, Jönköpings kommun	SE
+Linnekullen	o	57.7027	13.2979	Tvärred, Ulricehamns kommun	SE
+Linnekullen	o	57.8883	13.8714	Habo kommun	SE
+Linnekullen	o	58.5098	12.1610	Frändefors, Vänersborgs kommun	SE
+Linnekärr	o	56.6485	14.5463	Västra Torsås, Alvesta kommun	SE
+Linnelund	o	59.2715	14.9689	Tysslinge, Örebro kommun	SE
+Linnemon	o	58.7667	11.6688	Naverstad, Tanums kommun	SE
+Linnemålen	o	57.8579	15.1412	Asby, Ydre kommun	SE
+Linnerhöjden	o	60.1139	14.0749	Rämmen, Filipstads kommun	SE
+Linnero	o	55.7193	13.0712	Fjelie, Lomma kommun	SE
+Linnersbäcken	o	59.9951	13.1936	Lysvik, Sunne kommun	SE
+Linnersdal	o	58.0468	15.9545	Oppeby, Kinda kommun	SE
+Linnersmåla	o	56.5822	14.8872	Väckelsång, Tingsryds kommun	SE
+Linnertgården	o	60.1577	13.0391	Fryksände, Torsby kommun	SE
+Linnerud	o	58.9108	15.2936	Lerbäck, Askersunds kommun	SE
+Linnerud	o	59.4535	13.1453	Grums kommun	SE
+Linnerud	o	59.8865	12.0447	Skillingmark, Eda kommun	SE
+Linneryd	o	56.5051	14.5090	Härlunda, Älmhults kommun	SE
+Linneryd	o	56.5798	13.6447	Hinneryd, Markaryds kommun	SE
+Linneryd	o	56.6672	14.5508	Västra Torsås, Alvesta kommun	SE
+Linneryd	o	56.9462	14.4799	Hjortsberga, Alvesta kommun	SE
+Linneryd	o	57.4019	14.1451	Tofteryd, Vaggeryds kommun	SE
+Linneryd	o	57.5236	14.3445	Malmbäck, Nässjö kommun	SE
+Linneryd	o	57.6165	15.2523	Edshult, Eksjö kommun	SE
+Linneryd	o	57.6372	14.9572	Höreda, Eksjö kommun	SE
+Linneryd	o	57.6517	15.5070	Hässleby, Eksjö kommun	SE
+Linneryd	o	58.0634	15.3758	Malexander, Boxholms kommun	SE
+Linneröd	o	56.1621	13.2852	Vedby, Klippans kommun	SE
+Linneröd	o	58.6292	11.7998	Krokstad, Munkedals kommun	SE
+Linnesgård	o	56.7855	12.6772	Steninge, Halmstads kommun	SE
+Linneskog	o	57.8126	13.6715	Gullered, Ulricehamns kommun	SE
+Linneskogen	o	57.1281	12.4676	Grimeton, Varbergs kommun	SE
+Linneskruv	o	56.7816	15.2745	Lessebo kommun	SE
+Linneskruv	o	56.7825	15.2485	Hovmantorp, Lessebo kommun	SE
+Linneslätt	o	56.2529	13.0523	Össjö, Ängelholms kommun	SE
+Linneslätt	o	58.3579	13.4866	Stenum, Skara kommun	SE
+Linnestofta	o	56.1736	13.2487	Vedby, Klippans kommun	SE
+Linnestorp	o	57.0244	14.2506	Rydaholm, Värnamo kommun	SE
+Linnestorp	o	58.2497	15.0006	Ekeby, Boxholms kommun	SE
+Linnesås	o	57.0883	12.7962	Gällared, Falkenbergs kommun	SE
+Linnevad	o	58.5342	15.1103	Motala kommun	SE
+Linnevall	o	59.8627	11.9646	Skillingmark, Eda kommun	SE
+Linnevallen	o	58.4798	15.2578	Fornåsa, Motala kommun	SE
+Linnevalstorp	o	59.0817	14.2418	Rudskoga, Kristinehamns kommun	SE
+Linneveken	o	57.1305	13.7649	Torskinge, Värnamo kommun	SE
+Linnevik	o	56.7821	14.3614	Vislanda, Alvesta kommun	SE
+Linnevik	o	57.2640	14.5643	Hjälmseryd, Sävsjö kommun	SE
+Linnkojan	o	60.4245	12.6073	Östmark, Torsby kommun	SE
+Linnkvarnen	o	62.0686	14.6318	Älvros, Härjedalens kommun	SE
+Linnmon	o	64.5057	13.9448	Frostviken, Strömsunds kommun	SE
+Linnsättern	o	60.0566	12.7922	Gräsmark, Sunne kommun	SE
+Linnängen	o	59.6173	14.0731	Brattfors, Filipstads kommun	SE
+Linnäs	o	57.6900	16.2860	Hjorted, Västerviks kommun	SE
+Linnäs	o	58.1403	15.6992	Tjärstad, Kinda kommun	SE
+Linnäs	o	58.5983	16.6918	Östra Husby, Norrköpings kommun	SE
+Linnäs	o	59.0921	16.6108	Mellösa, Flens kommun	SE
+Linnäs	o	59.2468	15.4676	Stora Mellösa, Örebro kommun	SE
+Linnästorp	o	58.5956	16.6935	Östra Husby, Norrköpings kommun	SE
+Linnås	o	56.9389	14.2694	Rydaholm, Värnamo kommun	SE
+Linnås	o	57.0791	13.2793	Långaryd, Hylte kommun	SE
+Linnås	o	57.4509	13.9940	Åker, Vaggeryds kommun	SE
+Linnåsen	o	57.0973	14.1161	Tånnö, Värnamo kommun	SE
+Linnéaholm	o	56.7131	13.5903	Torpa, Ljungby kommun	SE
+Linnéaholm	o	59.3750	18.0182	Solna kommun	SE
+Linnéhuset	o	59.8192	17.7011	Danmark, Uppsala kommun	SE
+Linnés Hammarby	o	59.8200	17.7996	Danmark, Knivsta kommun	SE
+Linnö	o	57.2621	13.2764	Burseryd, Gislaveds kommun	SE
+Linnön	o	57.6544	14.2524	Rogberga, Jönköpings kommun	SE
+Norra Linneberga	o	58.5063	16.5138	Å, Norrköpings kommun	SE
+Norra Linnekulla	o	57.9454	15.1112	Torpa, Ydre kommun	SE
+Norra Linneryd	o	57.4080	14.1481	Tofteryd, Vaggeryds kommun	SE
+Södra Linneberga	o	58.4985	16.5151	Å, Norrköpings kommun	SE
+Södra Linnekulla	o	57.9412	15.1190	Torpa, Ydre kommun	SE
+Södra Linneryd	o	57.4002	14.1501	Tofteryd, Vaggeryds kommun	SE
+Östra Linnås	o	57.4496	14.0122	Åker, Vaggeryds kommun	SE
+Linna	o	62.4833	24.9000	Keuruu, Mellersta Finland	FI
+Linna	o	62.6826	25.4136	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Linna	o	62.9201	22.6462	Seinäjoki, Södra Österbotten	FI
+Linna	o	63.3644	23.5750	Järviseutu, Södra Österbotten	FI
+Linnainen	o	60.9357	25.7691	Lahti, Päijänne-Tavastland	FI
+Linnais	o	60.2634	24.7725	Helsinki sub-region, Nyland	FI		Linnainen
+Linnamaa	o	61.2205	21.6295	Rauma, Satakunta	FI
+Linnamaa	o	61.2687	23.4691	Tampere, Birkaland	FI
+Linnamäki	o	60.6077	22.0738	Egentliga Finland	FI
+Linnamäki	o	61.9093	25.1726	Jämsä, Mellersta Finland	FI
+Linnanen	o	61.1283	24.0275	Etelä-Pirkanmaa, Birkaland	FI
+Linnaniemi	o	60.2626	23.9194	Helsinki sub-region, Nyland	FI
+Linnankoski	o	61.1807	28.8116	Imatra, Södra Karelen	FI
+Linnankulma	o	61.7158	22.4065	Pohjois-Satakunta, Satakunta	FI
+Linnankylä	o	62.1164	23.0962	Luoteis-Pirkanmaa, Birkaland	FI
+Linnankylä	o	62.4847	24.9083	Keuruu, Mellersta Finland	FI
+Linnanmäki	o	62.9976	23.9836	Järviseutu, Södra Österbotten	FI
+Linnanmäki	o	63.7763	24.2916	Kaustinen, Mellersta Österbotten	FI
+Linnanpekki	o	60.5363	25.8131	Porvoo, Nyland	FI
+Linnanperä	o	62.4430	23.5642	Kuusiokunnat, Södra Österbotten	FI
+Linnanperä	o	62.4665	25.2332	Jyväskylä, Mellersta Finland	FI
+Linnanperä	o	63.3079	25.5691	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Linnansuo	o	61.1779	28.8272	Imatra, Södra Karelen	FI
+Linnantaus	o	64.2500	27.7500	Kajaani, Kajanaland	FI
+Linnas	o	63.1114	22.5956	Vaasa, Österbotten	FI
+Linnava	o	63.3986	29.6758	Pielisen Karjala, Norra Karelen	FI
+Linnavuori	o	61.4901	23.3513	Tampere, Birkaland	FI
+Linnerup	o	55.9012	9.5005	Hedensted Kommune, Mittjylland	DK
+Linnes	o	61.5667	12.5000	Trysil, Innlandet fylke	NO
+Linneset	o	64.0640	14.0146	Lierne, Trøndelag fylke	NO
+Linnom	o	59.2835	10.4625	Vestfold fylke	NO
+Linnum	o	59.0167	9.9667	Larvik, Vestfold fylke	NO
+Linnunlahti	o	62.6051	29.7286	Joensuu, Norra Karelen	FI
+Linnunpelto	o	60.3716	23.1727	Egentliga Finland	FI
+Linnunpää	o	60.3897	22.5790	Turku, Egentliga Finland	FI
+Linnus	o	61.5155	23.1298	Lounais-Pirkanmaa, Birkaland	FI
+Linnusperä	o	63.8166	23.1962	Kokkola, Mellersta Österbotten	FI
+Stenberga	o	60.5366	22.0019	Turku, Egentliga Finland	FI		Linnavuori
+Lilla Linnebergskärr	v	58.1307	15.2680	Malexander, Boxholms kommun	SE
+Linnebergsviken	v	56.9346	13.7513	Bolmsö, Ljungby kommun	SE
+Linnedalsviken	v	57.7398	14.6788	Flisby, Nässjö kommun	SE
+Linneråsviken	v	57.0688	15.8207	Kråksmåla, Nybro kommun	SE
+Linneviken	v	56.8574	13.2679	Torup, Hylte kommun	SE
+Linnhuvudsundet	v	59.1453	17.2391	Gåsinge-Dillnäs, Gnesta kommun	SE
+Linnäsviken	v	58.6017	16.6967	Östra Husby, Norrköpings kommun	SE
+Linnäsviken	v	64.1124	16.0848	Tåsjö, Strömsunds kommun	SE
+Stora Linnebergskärr	v	58.1296	15.2716	Malexander, Boxholms kommun	SE

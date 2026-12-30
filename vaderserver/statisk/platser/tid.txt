@@ -1,0 +1,89 @@
+Tidan	T	58.5683	14.0110	Skövde kommun	SE	989
+Tidjikja	T	18.5564	-11.4271	Tagant	MR	13479
+Tidworth	T	51.2314	-1.6632	England	GB	12089
+Tidāvūr	T	11.4940	78.6975	Tamil Nadu	IN	8230
+Tidmaine	T	27.0827	-0.1086	Adrar	DZ	4442
+Tiddas	T	33.5695	-6.2659	Rabat-Salé-Kénitra	MA	3843
+Tidman	T	8.2986	126.3389	Caraga	PH	3154
+Tideswell	T	53.2781	-1.7729	England	GB	1647
+Tidnish	T	45.9937	-64.0095	Nova Scotia	CA	1327
+Tiddische	T	52.5175	10.8076	Niedersachsen	DE	1283
+Tide Head	T	47.9853	-66.7783	New Brunswick	CA	951
+Tidiala-Banbarasso	T	8.5213	-4.2917	Vallée du Bandama	CI	766
+Tidioute	T	41.6851	-79.4031	Pennsylvania	US	673
+Tidhar	T	31.3790	34.6296	Södra distriktet	IL	653
+Tidbury Green	T	52.3809	-1.8562	England	GB
+Tideng Pale	T	3.6082	116.9067	North Kalimantan	ID
+Tidili Mesfioua	T	31.4659	-7.6120	Marrakesh-Safi	MA
+Tidong	T	22.5953	113.0908	Guangdong	CN
+Tidan	a	57.8066	13.6521	Gullered, Ulricehamns kommun	SE
+Tidan	a	57.8625	13.7722	Bjurbäck, Mullsjö kommun	SE
+Tidan	a	57.9120	13.7268	Kölingared, Ulricehamns kommun	SE
+Tidan	a	57.9992	13.8480	Sandhem, Mullsjö kommun	SE
+Tidan	a	58.0927	13.8956	Vättak, Tidaholms kommun	SE
+Tidan	a	58.2235	13.9742	Acklinga, Tidaholms kommun	SE
+Tidan	a	58.2743	14.0549	Fridene, Hjo kommun	SE
+Tidan	a	58.4161	14.1388	Tibro kommun	SE
+Tidan	a	58.5004	14.1727	Ransberg, Tibro kommun	SE
+Tidan	a	58.5412	14.1651	Bällefors, Töreboda kommun	SE
+Tidan	a	58.5790	14.0294	Vad, Skövde kommun	SE
+Tidan	a	58.5902	14.0458	Mo, Töreboda kommun	SE
+Tidan	a	58.6401	13.8532	Ullervad, Mariestads kommun	SE
+Tidan	s	57.7990	13.6545	Gullered, Ulricehamns kommun	SE
+Tidan	s	57.8591	13.7674	Bjurbäck, Mullsjö kommun	SE
+Tidan	s	57.8918	13.8153	Bjurbäck, Mullsjö kommun	SE
+Tidan	s	57.9102	13.6825	Kölingared, Ulricehamns kommun	SE
+Tidan	s	57.9864	13.8319	Sandhem, Mullsjö kommun	SE
+Tidan	s	58.1159	13.9274	Velinga, Tidaholms kommun	SE
+Tidan	s	58.2218	13.9766	Fröjered, Tidaholms kommun	SE
+Tidan	s	58.3897	14.1255	Tibro kommun	SE
+Tidan	s	58.5278	14.1730	Bällefors, Töreboda kommun	SE
+Tidan	s	58.5865	13.9504	Sveneby, Töreboda kommun	SE
+Tidan	s	58.6386	13.8476	Ullervad, Mariestads kommun	SE
+Tidbergstjärnen	s	61.2324	15.4206	Ore, Rättviks kommun	SE
+Tidersrumsgölen	s	57.9276	15.4836	Tidersrum, Kinda kommun	SE
+Tidersrumssjön	s	57.9222	15.4779	Tidersrum, Kinda kommun	SE
+Tidnojoki	a	66.9185	20.9941	Gällivare kommun	SE
+Tidtjärnarna	s	61.7456	12.5216	Idre, Älvdalens kommun	SE
+River Tiddy	a	50.4000	-4.3000	England	GB
+Tidekanal	a	53.5251	10.0719	Hamburg	DE
+Tidelva	a	69.7767	19.4475	Tromsø, Troms fylke	NO
+Tidelvvatnet	s	69.7684	19.4582	Tromsø, Troms fylke	NO
+Tidemannsvatnan	s	66.8245	14.0185	Meløy, Nordland fylke	NO
+Tidikas	a	55.1643	22.8271	Jurbarkas, Tauragė	LT
+Tidis	a	55.7676	22.0323	Rietavas, Telšiai	LT
+Tidvesja	a	60.9721	6.9600	Aurland, Vestland fylke	NO
+Lilla Tidersrum	o	57.9239	15.4993	Tidersrum, Kinda kommun	SE
+Lilla Tidö	o	59.4000	16.5667	Eskilstuna kommun	SE
+Stora Tidersrum	o	57.9261	15.4867	Tidersrum, Kinda kommun	SE
+Stora Tidö	o	59.4047	16.5664	Hammarby, Eskilstuna kommun	SE
+Tidaberg	o	58.0497	13.8806	Härja, Tidaholms kommun	SE
+Tidaberg	o	58.7378	16.6939	Lunda, Nyköpings kommun	SE
+Tidaborg	o	58.3864	14.1382	Tibro kommun	SE
+Tidafors	o	57.9956	13.8480	Sandhem, Mullsjö kommun	SE
+Tidafors	o	58.2524	14.0358	Fröjered, Tidaholms kommun	SE
+Tidafors	o	59.6461	13.6999	Nyed, Karlstads kommun	SE
+Tidaholm	o	58.1816	13.9104	Acklinga, Tidaholms kommun	SE
+Tidaholm	o	58.1853	13.9486	Tidaholm, Tidaholms kommun	SE
+Tidaholm	o	59.6931	14.6460	Grythyttan, Hällefors kommun	SE
+Tidala	o	55.4604	14.2389	Östra Hoby, Simrishamns kommun	SE
+Tidalund	o	57.8408	13.6443	Liared, Ulricehamns kommun	SE
+Tidalund	o	58.2559	14.0590	Fröjered, Tidaholms kommun	SE
+Tidavad	o	58.5769	13.8424	Tidavad, Mariestads kommun	SE
+Tideberg	o	57.0517	14.5920	Moheda, Alvesta kommun	SE
+Tideberg	o	58.4306	14.1460	Tibro kommun	SE
+Tidehäll	o	58.2863	14.0486	Fridene, Hjo kommun	SE
+Tidemanstorp	o	56.2916	13.5689	Vittsjö, Hässleholms kommun	SE
+Tidersrum	o	57.5720	16.3308	Hjorted, Västerviks kommun	SE
+Tidesta	o	59.3115	15.4274	Glanshammar, Örebro kommun	SE
+Tidhem	o	56.0948	14.2726	Österslöv, Kristianstads kommun	SE
+Tidholmen	o	58.4264	14.1299	Tibro kommun	SE
+Tidingshyttan	o	58.7450	15.3358	Tjällmo, Motala kommun	SE
+Tidkehyttan	o	58.6594	16.8770	Tunaberg, Nyköpings kommun	SE
+Tidlundstorp	o	60.0713	17.6784	Viksta, Uppsala kommun	SE
+Tidnokenttä	o	66.9299	20.9629	Gällivare kommun	SE
+Tidsberg	o	59.8919	17.4772	Börje, Uppsala kommun	SE
+Tidäng	o	57.0779	15.2255	Nottebäck, Uppvidinge kommun	SE
+Tidö	o	59.5060	16.4799	Rytterne, Västerås kommun	SE
+Tidö-Lindö	o	59.5133	16.4871	Rytterne, Västerås kommun	SE
+Tidselbak	o	57.3794	9.8391	Hjørring Kommune, Nordjylland	DK

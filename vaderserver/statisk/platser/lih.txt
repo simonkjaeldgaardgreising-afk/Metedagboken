@@ -1,0 +1,73 @@
+Lihe	T	30.8161	108.2622	Chongqing	CN	23264
+Lihue	T	21.9812	-159.3721	Hawaii	US	6455
+Lihula	T	58.6814	23.8453	Pärnu län	EE	1457
+Lihulești	T	44.9858	23.6591	Gorj	RO	860
+Lihai	T	30.1201	120.7580	Zhejiang	CN
+Lihen	T	29.7542	116.9922	Anhui	CN
+Liheng	T	34.1333	119.0500	Jiangsu	CN
+Lihou	T	36.5029	113.3695	Shanxi	CN
+Lihu	T	23.3604	116.0407	Guangdong	CN
+Lihu	T	31.5257	120.2628	Jiangsu	CN
+Lihajoki	a	67.8625	22.3568	Kiruna kommun	SE
+Lihajärvi	s	67.8700	22.3594	Kiruna kommun	SE
+Lihkahaluokta	s	66.4012	17.7362	Arjeplog, Arjeplogs kommun	SE
+Liholsån	a	60.7687	15.4275	Bjursås, Falu kommun	SE
+Lihtijohka	a	67.8892	17.6790	Gällivare kommun	SE
+Lihtijávrrit	s	67.8747	17.9685	Gällivare kommun	SE
+Lihtulantto	s	67.7205	23.2207	Muonionalusta, Pajala kommun	SE
+Lihajoki	a	62.3539	25.0809	Jyväskylä, Mellersta Finland	FI
+Lihajoki	a	66.3178	24.1444	Torniolaakso, Lappland	FI
+Lihajärvi	s	68.9003	26.1185	Pohjois-Lappi, Lappland	FI
+Lihajärvi	s	69.1966	27.7759	Pohjois-Lappi, Lappland	FI
+Lihakonelo	a	67.2707	28.2124	Itä-Lappi, Lappland	FI
+Lihakurunoja	a	68.1509	28.4831	Pohjois-Lappi, Lappland	FI
+Lihalamminoja	a	66.2669	25.5906	Rovaniemi, Lappland	FI
+Lihalamminoja	a	66.2710	26.0977	Rovaniemi, Lappland	FI
+Lihalammit	s	66.2500	26.1333	Lappland	FI
+Lihalampi	s	62.4039	25.0790	Jyväskylä, Mellersta Finland	FI
+Lihalampi	s	66.1519	29.8475	Koillismaa, Norra Österbotten	FI
+Lihalampi	s	66.1833	26.0308	Rovaniemi, Lappland	FI
+Lihalampi	s	66.3045	25.6240	Rovaniemi, Lappland	FI
+Lihallbekken	a	61.2084	8.9971	Øystre Slidre, Innlandet fylke	NO
+Lihansuonoja	a	60.6869	23.3515	Egentliga Finland	FI
+Lihaoja	a	65.8532	27.5055	Oulunkaari, Norra Österbotten	FI
+Lihapuro	a	65.5165	29.4561	Koillismaa, Norra Österbotten	FI
+Lihaugbekken	a	63.0434	8.6404	Surnadal, Møre og Romsdal	NO
+Lihava	s	60.3529	23.7581	Helsinki sub-region, Nyland	FI
+Lihava	s	60.7119	27.9247	Lappeenranta, Södra Karelen	FI
+Lihava	s	61.5183	26.5368	Mikkeli, Södra Savolax	FI
+Lihavainen	s	61.3106	25.9528	Lahti, Päijänne-Tavastland	FI
+Lihavajärvi	s	61.4028	28.8244	Imatra, Södra Karelen	FI
+Lihavalampi	s	61.1186	27.3417	Lappeenranta, Södra Karelen	FI
+Lihavalampi	s	61.1488	27.2408	Lappeenranta, Södra Karelen	FI
+Lihavalampi	s	62.1877	27.9942	Varkaus, Landskapet Norra Savolax	FI
+Lihavanlampi	s	62.1270	27.2390	Pieksämäki, Södra Savolax	FI
+Lihavaoja	a	61.1537	27.2390	Lappeenranta, Södra Karelen	FI
+Lihavaselkä	s	62.1839	28.0142	Varkaus, Landskapet Norra Savolax	FI
+Lihavasiikajärvi	s	68.3925	28.1567	Pohjois-Lappi, Lappland	FI
+Lihavasiikajärvi	s	68.6453	28.2333	Pohjois-Lappi, Lappland	FI
+Liheintjønni	s	59.5843	7.7187	Tokke, Telemark fylke	NO
+Lihesttjørn	s	58.3575	6.1304	Sokndal, Rogaland fylke	NO
+Lihjamonlampi	s	62.3469	24.7169	Keuruu, Mellersta Finland	FI
+Lihlhamne	s	59.2874	23.4073	Lääne-Nigula vald, Lääne län	EE
+Lihllaie	s	59.2878	23.3868	Lääne-Nigula vald, Lääne län	EE
+Lihlnäsdappen	s	59.2860	23.4122	Lääne-Nigula vald, Lääne län	EE
+Lihmonoja	a	61.2884	23.5972	Tampere, Birkaland	FI
+Liholampi	s	65.5021	29.7534	Koillismaa, Norra Österbotten	FI
+Liholttjernet	s	59.0335	11.4621	Halden, Østfold fylke	NO
+Lihoury	a	43.4857	-1.1278	Pyrénées-Atlantiques, New Aquitaine	FR
+Lihpiejaevrie	s	63.4619	12.1596	Meråker, Trøndelag fylke	NO
+Lihtsejaevrie	s	63.8366	10.4114	Åfjord, Trøndelag fylke	NO
+Lihtsejaevrie	s	63.9390	10.8094	Steinkjer, Trøndelag fylke	NO
+Lihvasenpuro	a	62.2569	24.5614	Keuruu, Mellersta Finland	FI
+Lihagen	o	59.5899	17.6025	Håtuna, Upplands-Bro kommun	SE
+Lihem	o	56.7882	14.7922	Dänningelanda, Växjö kommun	SE
+Liholen	o	60.7719	15.4339	Bjursås, Falu kommun	SE
+Lihult	o	55.5623	13.5833	Blentarp, Sjöbo kommun	SE
+Lihme	o	56.6003	8.7302	Skive Kommune, Mittjylland	DK	275
+Lihasula	o	61.5614	24.1687	Tampere, Birkaland	FI
+Lihavanpää	o	61.5251	26.5518	Mikkeli, Södra Savolax	FI
+Lihjamo	o	62.3486	24.7262	Keuruu, Mellersta Finland	FI
+Lihmskov	o	55.6694	9.3101	Vejle Kommune, Syddanmark	DK
+Liholt	o	59.0333	11.4500	Halden, Østfold fylke	NO
+Lihkahaluokta	v	66.4043	17.7619	Arjeplog, Arjeplogs kommun	SE

@@ -1,0 +1,164 @@
++
+Kall	T	50.5422	6.5630	Nordrhein-Westfalen	DE	11903
+Kall	a	50.6916	6.4527	Nordrhein-Westfalen	DE
+Kall	o	63.4789	13.2563	Kall, Åre kommun	SE
+Kall	o	65.7377	22.1666	Nederluleå, Luleå kommun	SE
+Kall	o	65.8697	23.5022	Nederkalix, Kalix kommun	SE
+Kall	o	65.8732	22.7671	Töre, Kalix kommun	SE
+Kall	o	65.8966	22.9370	Nederkalix, Kalix kommun	SE
+Kall	o	65.9168	22.4473	Råneå, Luleå kommun	SE
+Kall	o	65.9216	23.4035	Nederkalix, Kalix kommun	SE
+Kall	o	66.3560	23.1632	Överkalix kommun	SE
+Käll	o	63.1500	17.3833	Sollefteå kommun	SE
+Kåll	o	57.2384	12.7976	Fagered, Falkenbergs kommun	SE
+Kåll	o	63.5804	22.6440	Jakobstadsregionen, Österbotten	FI
+Kållered	T	57.6095	12.0514	Mölndals kommun	SE	6784
+Kallinge	T	56.2502	15.2861	Ronneby kommun	SE	4664
+Källby	T	58.5066	13.3024	Götene kommun	SE	1737
+Kallax	T	65.5271	22.0623	Luleå kommun	SE
+Kållekärr	T	58.0274	11.6646	Tjörns kommun	SE
+Kallakurichi	T	11.7338	78.9592	Tamil Nadu	IN	1682687
+Kallang	T	1.3333	103.8667		SG	101290
+Kallithea	T	37.9500	23.7000	Attica	GR	100641	Kallithéa
+Kalliyoor	T	8.4313	77.0129	Kerala	IN	40816
+Kallakkurichchi	T	11.7404	78.9590	Tamil Nadu	IN	40449
+Kalliyasshēri	T	11.9755	75.3645	Kerala	IN	31122
+Kallamchavadi	T	12.9531	80.1308	Tamil Nadu	IN	30702
+Berghäll	T	60.1843	24.9503	Nyland	FI	27051	Kallio
+Kallidaikurichi	T	8.6859	77.4659	Tamil Nadu	IN	26398
+Kallam	T	18.5751	76.0219	Maharashtra	IN	25713
+Kallūr Vadakummuri	T	10.2532	76.3281	Kerala	IN	25259
+Kalleribhāgam	T	9.0540	76.5580	Kerala	IN	21723
+Kallangur	T	-27.2520	152.9923	Queensland	AU	20222
+Kallukuttam	T	8.1887	77.2878	Tamil Nadu	IN	19093
+Kallūr Tekkumuri	T	10.2401	76.3236	Kerala	IN	17480
+Kallar Kahar	T	32.7800	72.6979	Punjab	PK	15800
+Kallakkudi	T	10.9768	78.9513	Tamil Nadu	IN	11604
+Kallupatti	T	9.7167	77.8667	Tamil Nadu	IN	10762
+Kalleh Bast	T	36.6407	52.6292	Mazandaran	IR	7889
+Kalloní	T	39.2332	26.2072	North Aegean	GR	7762
+Kallettumkara	T	10.3439	76.2681	Kerala	IN	7097
+Kallvik	T	60.1929	25.1368	Nyland	FI	6854	Kallahti
+Kallaroo	T	-31.7910	115.7530	Western Australia	AU	5042
+Kállósemjén	T	47.8608	21.9393	Szabolcs-Szatmár-Bereg	HU	3968
+Kallithéa	T	40.2739	22.5778	Mellersta Makedonien	GR	2933
+Kallmünz	T	49.1609	11.9605	Bayern	DE	2895
+Kallo	T	51.2525	4.2755	Flandern	BE	2395
+Kallifóni	T	39.2771	21.9613	Thessaly	GR	1991
+Kálló	T	47.7486	19.4861	Nógrád	HU	1579
+Kallnach	T	47.0203	7.2355	Bern	CH	1545
+Kallista	T	-37.8982	145.3823	Victoria	AU	1418
+Kallithéa	T	40.0737	23.4464	Mellersta Makedonien	GR	1236
+Kallstadt	T	49.4908	8.1761	Rheinland-Pfalz	DE	1148
+Kallífytos	T	41.1728	24.2153	Östra Makedonien och Thrakien	GR	1098
+Kallíthiro	T	39.2810	21.9049	Thessaly	GR	1098
+Kållby	T	63.6254	22.8959	Österbotten	FI	1083
+Kallikomo	T	37.5833	21.5833	West Greece	GR	1008
+Kallimasiá	T	38.2935	26.1021	North Aegean	GR	958
+Kallithéa	T	37.5517	21.8199	West Greece	GR	949
+Kallitechnoúpoli	T	38.0264	23.9576	Attica	GR	923
+Kallithéa	T	37.9103	22.1159	West Greece	GR	884
+Kallaste	T	58.6631	27.1616	Tartu län	EE	714
+Kallithea - Moustafádhes	T	38.3112	23.4392	Central Greece	GR	700
+Kalloní	T	37.5388	23.2887	Attica	GR	669
+Kallitéros	T	37.7579	20.9007	Ionian Islands	GR	627
+Kallmerode	T	51.3500	10.3000	Thuringia	DE	623
+Kallham	T	48.2849	13.7109	Oberösterreich	AT	580
+Kallípoli	T	40.7900	22.2334	Mellersta Makedonien	GR	556
+Kallmet	T	41.4181	19.8214	Tirana	AL
+Kallmeti i Madh	T	41.8489	19.6869	Lezhë County	AL
+Kallaflyet	s	60.0659	14.0200	Rämmen, Filipstads kommun	SE
+Kallaggan	a	64.8219	20.1642	Skellefteå kommun	SE
+Kallagylet	s	56.3041	14.9408	Hällaryd, Karlshamns kommun	SE
+Kallamålagölen	s	56.5614	15.4664	Långasjö, Emmaboda kommun	SE
+Kallanlompolo	s	67.0321	21.3154	Gällivare kommun	SE
+Kallas	s	60.3010	16.0607	Hedemora kommun	SE
+Kallasbäcken	a	60.2120	12.5689	Lekvattnet, Torsby kommun	SE
+Kallasjön	s	56.8158	14.2982	Ryssby, Ljungby kommun	SE
+Kallasjön	s	57.1172	13.5898	Kållerstad, Gislaveds kommun	SE
+Kallasjön	s	65.7683	21.6403	Överluleå, Bodens kommun	SE
+Kallaton	s	60.8631	16.3906	Ockelbo kommun	SE
+Kallaxfjärden	s	65.5173	22.0759	Nederluleå, Luleå kommun	SE
+Kallaxtjärnen	s	65.5264	22.0108	Nederluleå, Luleå kommun	SE
+Kallbergssjön	s	61.4413	15.2752	Ore, Rättviks kommun	SE
+Kallbergstjärnen	s	61.0213	12.9127	Lima, Malung-Sälens kommun	SE
+Kallbergstjärnen	s	61.4062	15.3412	Voxna, Ovanåkers kommun	SE
+Kallbergsån	a	61.4068	15.3511	Voxna, Ovanåkers kommun	SE
+Kallbergsån	a	61.4375	15.2486	Ore, Rättviks kommun	SE
+Kallblästbäck	a	61.6167	13.7667		SE
+Kallblästbäcken	a	61.6259	13.7813	Älvdalen, Älvdalens kommun	SE
+Kallbrunnsbäck	a	61.1000	13.8167	Dalarna	SE
+Kallbrännbäcken	a	64.4547	21.1939	Lövånger, Skellefteå kommun	SE
+Kallbäck	a	60.4333	12.7667	Värmland	SE
+Kallbäck	a	60.7850	14.0907	Venjan, Mora kommun	SE
+Kallbäck	a	61.1833	15.2833	Dalarna	SE
+Kallbäcken	a	56.9908	15.2340	Lenhovda, Uppvidinge kommun	SE
+Kallbäcken	a	59.3467	12.6105	Långserud, Säffle kommun	SE
+Kallbäcken	a	59.5609	13.4223	Stora Kil, Kils kommun	SE
+Kallbäcken	a	59.5840	12.3851	Älgå, Arvika kommun	SE
+Kallbäcken	a	59.7875	15.5493	Skinnskatteberg, Skinnskattebergs kommun	SE
+Kallbäcken	a	59.9236	12.7436	Gräsmark, Sunne kommun	SE
+Kallbäcken	a	59.9749	13.4966	Norra Råda, Hagfors kommun	SE
+Kallbäcken	a	60.4504	12.7715	Nyskoga, Torsby kommun	SE
+Kallbäcken	a	60.5256	13.2804	Norra Ny, Torsby kommun	SE
+Kallbäcken	a	60.7385	14.8715	Siljansnäs, Leksands kommun	SE
+Kallbäcken	a	60.9634	14.9155	Rättvik, Rättviks kommun	SE
+Kallbäcken	a	61.1866	15.2983	Ore, Rättviks kommun	SE
+Kallbäcken	a	61.7742	15.0906	Los, Ljusdals kommun	SE
+Kallbäcken	a	61.9759	16.4601	Bjuråker, Hudiksvalls kommun	SE
+Kallbäcken	a	62.0900	14.3141	Sveg, Härjedalens kommun	SE
+Kallbäcken	a	62.1161	16.6977	Hassela, Nordanstigs kommun	SE
+Kallbäcken	a	62.3091	16.4847	Stöde, Sundsvalls kommun	SE
+Kallbäcken	a	62.4349	16.2329	Torp, Ånge kommun	SE
+Kallbäcken	a	62.4980	16.6172	Stöde, Sundsvalls kommun	SE
+Kallbäcken	a	62.5724	17.6812	Häggdånger, Härnösands kommun	SE
+Kallbäcken	a	62.8634	14.7685	Hackås, Bergs kommun	SE
+Kallbäcken	a	63.0529	16.4401	Ragunda kommun	SE
+Kallbäcken	a	63.2515	17.2668	Ed, Sollefteå kommun	SE
+Kallbäcken	a	63.4759	12.8005	Åre kommun	SE
+Kallbäcken	a	63.5190	14.2559	Offerdal, Krokoms kommun	SE
+Kallbäcken	a	63.5291	18.0300	Anundsjö, Örnsköldsviks kommun	SE
+Kallbäcken	a	63.7239	18.5613	Björna, Örnsköldsviks kommun	SE
+Kallbäcken	a	63.8115	16.3661	Fjällsjö, Strömsunds kommun	SE
+Kallbäcken	a	63.8608	19.9940	Umeå kommun	SE
+Kallbäcken	a	63.8952	19.8229	Vännäs kommun	SE
+Kallbäcken	a	64.0071	19.1450	Bjurholm, Bjurholms kommun	SE
+Kallbäcken	a	64.0772	20.4859	Sävar, Umeå kommun	SE
+Kallbäcken	a	64.3245	20.5154	Burträsk, Skellefteå kommun	SE
+Kallbäcken	a	64.7501	20.6836	Skellefteå kommun	SE
+Kallbäcken	a	65.2484	21.2670	Hortlax, Piteå kommun	SE
+Kallbäcken	a	66.0688	23.3884	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.2685	20.8861	Edefors, Bodens kommun	SE
+Kallbäcken	a	66.2755	23.2085	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.3921	23.1794	Hietaniemi, Övertorneå kommun	SE
+Kallbäcken	a	66.6976	22.1197	Överkalix kommun	SE
+Kallbäckstjärnen	s	62.5762	17.6764	Häggdånger, Härnösands kommun	SE
+Kallbäcktjärnen	s	65.5838	17.7346	Sorsele kommun	SE
+Kalldalen	a	63.9217	19.7498	Vännäs kommun	SE
+Kalldalsbäcken	a	62.5882	17.8231	Häggdånger, Härnösands kommun	SE
+Kalldalsbäcken	a	63.3251	18.4719	Själevad, Örnsköldsviks kommun	SE
+Kalldiket	a	64.8532	20.2150	Skellefteå kommun	SE
+Kalldolpen	s	63.2284	13.1238	Undersåker, Åre kommun	SE
+Kallebodatjärnet	s	59.4702	12.2409	Silbodal, Årjängs kommun	SE
+Kallebron	a	64.8669	20.0634	Norsjö kommun	SE
+Kallebäck	a	58.8228	12.1497	Bäcke, Bengtsfors kommun	SE
+Kallebäck	a	58.8280	11.8925	Rölanda, Dals-Ed kommun	SE
+Kallebäcken	a	57.7195	14.0946	Norrahammar, Jönköpings kommun	SE
+Kallebäcken	a	58.8522	12.0556	Dals-Ed kommun	SE
+Kallebäcken	a	59.3150	12.0122	Blomskog, Årjängs kommun	SE
+Kallemortjärnen	s	64.6405	19.6097	Burträsk, Skellefteå kommun	SE
+Kalles bäck	a	60.3329	14.8140	Grangärde, Ludvika kommun	SE
+Kalles gyl	s	56.3290	13.5745	Vittsjö, Hässleholms kommun	SE
+Kalles tjärn	s	57.5362	12.5707	Hajom, Marks kommun	SE
+Kallesdammen	a	61.0156	16.0909	Bollnäs kommun	SE
+Kallesdiken	s	65.6272	17.1459	Sorsele kommun	SE
+Kallestjärnen	s	65.4741	15.9329	Stensele, Storumans kommun	SE
+Kallestjärnen	s	66.5678	20.4677	Jokkmokk, Jokkmokks kommun	SE
+Kalletjärnarna	s	63.6282	14.3564	Föllinge, Krokoms kommun	SE
+Kalletjärnen	s	60.6451	14.0633	Järna, Vansbro kommun	SE
+Kalletjärnen	s	61.1238	12.8189	Lima, Malung-Sälens kommun	SE
+Kalletjärnen	s	63.7653	15.2260	Hammerdal, Strömsunds kommun	SE
+Kalletjärnen	s	65.2998	19.9104	Jörn, Skellefteå kommun	SE
+Kallfjärden	s	65.3552	22.1872	Nederluleå, Luleå kommun	SE
+Kallforsen	a	63.5779	14.3309	Offerdal, Krokoms kommun	SE
+Kallforsån	a	59.1055	17.5544	Överjärna, Södertälje kommun	SE

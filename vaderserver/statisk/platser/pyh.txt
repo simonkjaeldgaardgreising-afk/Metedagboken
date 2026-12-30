@@ -1,0 +1,140 @@
+Pyhäselkä	T	62.4333	29.9667	Norra Karelen	FI	7210
+Pyhäjärvi	T	67.0701	27.2176	Lappland	FI	6094
+Pyttis	T	60.4935	26.5435	Kymmenedalen	FI	4964	Pyhtää
+Pyhäjärvi	T	63.6812	25.9812	Norra Österbotten	FI	4639
+Pyhäjoki	T	64.4667	24.2333	Norra Österbotten	FI	2970
+Pyhäranta	T	60.9500	21.4500	Egentliga Finland	FI	1910
+Pyhäntä	T	64.1000	26.3167	Norra Österbotten	FI	1674
+Pyhra	T	48.1591	15.6862	Niederösterreich	AT	1197
+Pyhäsalmi	T	63.6833	25.9833	Norra Österbotten	FI
+Pyhäjoki	a	66.6280	23.6102	Övertorneå kommun	SE
+Pyhäjoki	a	66.7986	23.4915	Övertorneå kommun	SE
+Pyhäjärvi	s	66.6492	23.6126	Övertorneå kommun	SE
+Pyhäjärvi	s	67.9625	22.2720	Kiruna kommun	SE
+Pyhikki	s	62.6405	24.2751	Kuusiokunnat, Södra Österbotten	FI
+Pyhitty	s	61.7395	27.4529	Mikkeli, Södra Savolax	FI
+Pyhitty	s	62.2589	27.2340	Södra Savolax	FI
+Pyhityksenlampi	s	65.8039	28.3024	Koillismaa, Norra Österbotten	FI
+Pyhrnbach	a	47.5500	14.2500	Steiermark	AT
+Pyhtäänjoki	a	62.2867	26.0118	Jyväskylä, Mellersta Finland	FI
+Pyhtäänjärvi	s	62.3211	26.0300	Mellersta Finland	FI
+Pyhtönen	s	62.1041	24.4771	Ylä-Pirkanmaa, Birkaland	FI
+Pyhtöslampi	s	62.1085	24.4932	Ylä-Pirkanmaa, Birkaland	FI
+Pyhäjoki	a	61.0257	22.3767	Rauma, Satakunta	FI
+Pyhäjoki	a	61.2636	25.7215	Lahti, Päijänne-Tavastland	FI
+Pyhäjoki	a	61.4642	23.6474	Tampere, Birkaland	FI
+Pyhäjoki	a	62.8120	26.0324	Äänekoski, Mellersta Finland	FI
+Pyhäjoki	a	64.4871	24.2112	Norra Österbotten	FI
+Pyhäjoki	a	65.3430	28.6549	Kehys-Kainuu, Kajanaland	FI
+Pyhäjoki	a	66.1286	29.0684	Koillismaa, Norra Österbotten	FI
+Pyhäjoki	a	66.8172	28.6952	Itä-Lappi, Lappland	FI
+Pyhäjoki	a	66.9645	27.5186	Lappland	FI
+Pyhäjoki	a	67.2085	28.4891	Lappland	FI
+Pyhäjoki	a	68.0269	24.1563	Lappland	FI
+Pyhäjoki	a	68.1698	23.3814	Tunturi-Lappi, Lappland	FI
+Pyhäjärvenjoki	a	61.4572	22.1353	Satakunta	FI
+Pyhäjärvenoja	a	66.0204	25.7107	Kemi-Tornio, Lappland	FI
+Pyhäjärvenoja	a	68.8416	28.3672	Pohjois-Lappi, Lappland	FI
+Pyhäjärvi	s	60.5435	24.1894	Nyland	FI
+Pyhäjärvi	s	60.7167	26.0167	Päijänne-Tavastland	FI
+Pyhäjärvi	s	60.7892	23.7553	Egentliga Tavastland	FI
+Pyhäjärvi	s	61.0000	22.3000	Satakunta	FI
+Pyhäjärvi	s	61.1736	24.6963	Egentliga Tavastland	FI
+Pyhäjärvi	s	61.2444	25.6795	Päijänne-Tavastland	FI
+Pyhäjärvi	s	61.3104	26.3602	Päijänne-Tavastland	FI
+Pyhäjärvi	s	61.3467	24.4451	Tampere, Birkaland	FI
+Pyhäjärvi	s	61.4080	23.4764	Birkaland	FI
+Pyhäjärvi	s	61.4813	22.0922	Satakunta	FI
+Pyhäjärvi	s	61.6433	25.4505	Tampere, Birkaland	FI
+Pyhäjärvi	s	61.6979	23.1175	Tampere, Birkaland	FI
+Pyhäjärvi	s	61.7556	27.9753	Södra Savolax	FI
+Pyhäjärvi	s	61.9362	28.2334	Savonlinna, Södra Savolax	FI
+Pyhäjärvi	s	62.2518	25.2856	Jyväskylä, Mellersta Finland	FI
+Pyhäjärvi	s	62.2888	26.7799	Södra Savolax	FI
+Pyhäjärvi	s	62.7275	25.4393	Mellersta Finland	FI
+Pyhäjärvi	s	62.7603	26.1374	Äänekoski, Mellersta Finland	FI
+Pyhäjärvi	s	63.5833	25.9500	Norra Österbotten	FI
+Pyhäjärvi	s	65.3268	28.6957	Kajanaland	FI
+Pyhäjärvi	s	66.0443	25.6581	Kemi-Tornio, Lappland	FI
+Pyhäjärvi	s	66.1239	29.1558	Norra Österbotten	FI
+Pyhäjärvi	s	66.3638	29.1499	Koillismaa, Norra Österbotten	FI
+Pyhäjärvi	s	66.7995	28.7373	Lappland	FI
+Pyhäjärvi	s	66.8321	26.4822	Lappland	FI
+Pyhäjärvi	s	67.0550	27.2208	Lappland	FI
+Pyhäjärvi	s	67.3424	28.7916	Lappland	FI
+Pyhäjärvi	s	67.6858	24.3677	Lappland	FI
+Pyhäjärvi	s	67.7833	24.6075	Lappland	FI
+Pyhäjärvi	s	68.2034	23.3512	Lappland	FI
+Pyhäjärvi	s	68.2178	25.0732	Lappland	FI
+Pyhäjärvi	s	68.3303	23.7672	Tunturi-Lappi, Lappland	FI
+Pyhäjärvi	s	68.8309	28.1630	Pohjois-Lappi, Lappland	FI
+Pyhäjärvi	s	68.8916	25.9680	Lappland	FI
+Pyhäjärvi	s	69.4532	26.2950	Pohjois-Lappi, Lappland	FI
+Pyhäkosken Kanava	a	61.4302	26.6954	Mikkeli, Södra Savolax	FI
+Pyhäkoski	a	62.7095	25.3541	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pyhälammi	s	60.2833	23.6287	Salo, Egentliga Finland	FI
+Pyhälammi	s	60.7103	24.0834	Egentliga Tavastland	FI
+Pyhälampi	s	61.0845	27.9513	Egentliga Tavastland	FI
+Pyhälampi	s	61.1930	24.7059	Hämeenlinna, Egentliga Tavastland	FI
+Pyhälampi	s	61.2392	28.8955	Imatra, Södra Karelen	FI
+Pyhälampi	s	61.6592	27.1952	Mikkeli, Södra Savolax	FI
+Pyhälampi	s	62.3486	27.6049	Pieksämäki, Södra Savolax	FI
+Pyhälampi	s	64.6075	29.9945	Kehys-Kainuu, Kajanaland	FI
+Pyhälampi	s	65.9474	29.3377	Koillismaa, Norra Österbotten	FI
+Pyhälampi	s	65.9905	26.2876	Rovaniemi, Lappland	FI
+Pyhälampi	s	66.3588	29.1485	Koillismaa, Norra Österbotten	FI
+Pyhälampi	s	66.4774	27.5609	Itä-Lappi, Lappland	FI
+Pyhälampi	s	66.7963	26.9811	Itä-Lappi, Lappland	FI
+Pyhälampi	s	67.0955	26.9432	Itä-Lappi, Lappland	FI
+Pyhältö	s	60.7418	27.3498	Kymmenedalen	FI
+Pyhäluoma	s	62.2013	26.9389	Pieksämäki, Södra Savolax	FI
+Pyhänkasteenlampi	s	67.0208	27.1940	Itä-Lappi, Lappland	FI
+Pyhännänjoki	a	64.1778	26.4092	Haapavesi-Siikalatva, Norra Österbotten	FI
+Pyhännänjoki	a	64.5323	28.3323	Kajaani, Kajanaland	FI
+Pyhännänjärvi	s	64.1084	26.3173	Norra Österbotten	FI
+Pyhännänkoski	s	64.5043	28.3726	Kajaani, Kajanaland	FI
+Pyhännänpuro	a	64.5365	28.3308	Kajaani, Kajanaland	FI
+Pyhänpohtianjärvi	s	61.3655	24.4219	Tampere, Birkaland	FI
+Pyhänpuro	a	64.0679	30.0836	Kehys-Kainuu, Kajanaland	FI
+Pyhäoja	a	60.8692	25.2417	Lahti, Päijänne-Tavastland	FI
+Pyhäoja	a	61.4757	23.8836	Tampere, Birkaland	FI
+Pyhäoja	a	66.8419	26.4790	Rovaniemi, Lappland	FI
+Pyhäpuro	a	67.6996	24.3540	Tunturi-Lappi, Lappland	FI
+Pyhäselkä	s	62.5166	29.6644	Norra Karelen	FI
+Pyhäselänjoki	a	68.9188	26.0031	Pohjois-Lappi, Lappland	FI
+Pyhätlammi	s	61.6396	25.6916	Lahti, Päijänne-Tavastland	FI
+Pyhätselkä	s	61.6539	25.6518	Päijänne-Tavastland	FI
+Pyhävesi	s	61.4300	26.7966	Mikkeli, Södra Savolax	FI
+Pyhäjärvi	o	66.6635	23.6786	Övertorneå kommun	SE
+Pyhe	o	60.6576	21.8748	Turku, Egentliga Finland	FI
+Pyhitty	o	62.2544	27.2835	Pieksämäki, Södra Savolax	FI
+Pyhtilä	o	64.6914	24.5311	Raahe, Norra Österbotten	FI
+Pyhähuhta	o	67.0500	27.2000	Itä-Lappi, Lappland	FI
+Pyhäjoki	o	61.0194	22.3992	Rauma, Satakunta	FI
+Pyhäjärvi	o	60.5333	24.2167	Helsinki sub-region, Nyland	FI
+Pyhäjärvi	o	62.2783	26.7387	Pieksämäki, Södra Savolax	FI
+Pyhäjärvi	o	62.7667	25.5000	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pyhäkoski	o	61.4276	26.7089	Mikkeli, Södra Savolax	FI
+Pyhäkoski	o	62.7120	25.3628	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pyhäkylä	o	65.3344	28.7465	Kehys-Kainuu, Kajanaland	FI
+Pyhälahti	o	60.9832	24.1567	Hämeenlinna, Egentliga Tavastland	FI
+Pyhälahti	o	62.8073	26.1029	Äänekoski, Mellersta Finland	FI
+Pyhälahti	o	63.0948	23.7787	Järviseutu, Södra Österbotten	FI
+Pyhälammi	o	60.2820	23.6273	Egentliga Finland	FI
+Pyhällys	o	61.2432	22.6768	Satakunta	FI
+Pyhäloukas	o	60.3850	22.8919	Egentliga Finland	FI
+Pyhältö	o	60.5168	22.5865	Egentliga Finland	FI
+Pyhältö	o	60.7493	27.3386	Kotka-Hamina, Kymmenedalen	FI
+Pyhältö	o	61.2396	23.7888	Tampere, Birkaland	FI
+Pyhäluoto	o	64.4667	24.2167	Raahe, Norra Österbotten	FI
+Pyhälä	o	65.3333	28.7000	Kehys-Kainuu, Kajanaland	FI
+Pyhälänmäki	o	64.1062	25.5386	Haapavesi-Siikalatva, Norra Österbotten	FI
+Pyhämaa	o	60.9528	21.3719	Vakka-Suomi, Egentliga Finland	FI
+Pyhämäki	o	61.2667	25.7167	Lahti, Päijänne-Tavastland	FI
+Pyhäniemi	o	61.0481	25.4843	Lahti, Päijänne-Tavastland	FI
+Pyhänkoski	o	64.3514	24.4282	Ylivieska, Norra Österbotten	FI
+Pyhänsivu	o	64.8516	26.1861	Oulu, Norra Österbotten	FI
+Pyhäntaka	o	61.0756	25.8172	Lahti, Päijänne-Tavastland	FI
+Pyhäntä	o	64.4566	28.3356	Kajaani, Kajanaland	FI
+Pyhäperä	o	62.7548	24.7920	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pyhäsalmi	o	60.9613	21.3321	Vakka-Suomi, Egentliga Finland	FI

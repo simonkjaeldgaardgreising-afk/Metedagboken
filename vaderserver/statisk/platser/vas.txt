@@ -1,0 +1,154 @@
++
+Vas	T	45.9380	11.9358	Veneto	IT	487
+Vås	s	61.6558	15.8210	Järvsö, Ljusdals kommun	SE
+Vås	o	62.1550	15.5081	Ramsjö, Ljusdals kommun	SE
+Västra Kvarken	S	63.7022	20.6404	flera kommuner	SE
+Västra Silen	S	59.2556	12.1343	flera kommuner	SE
+Västerås	T	59.6047	16.4999	Västerås kommun	SE	127799
+Västervik	T	57.7589	16.6467	Västerviks kommun	SE	21178
+Västra Ingelstad	T	55.4890	13.1093	Vellinge kommun	SE	824
+Västra Karup	T	56.4103	12.7410	Båstads kommun	SE	552
+Västerfärnebo	T	59.9449	16.2862	Sala kommun	SE	533
+Väse	T	59.3831	13.8466	Karlstads kommun	SE	519
+Vaskivuori	T	67.6446	21.0693	Kiruna kommun	SE
+Västerberg	T	60.5929	16.5540	Sandvikens kommun	SE
+Västerhaninge	T	59.1177	18.1136	Haninge kommun	SE
+Västerljung	T	58.9222	17.4452	Trosa kommun	SE
+Västerlösa	T	58.4192	15.3402	Linköpings kommun	SE
+Västermyckeläng	T	61.2089	14.0283	Älvdalens kommun	SE
+Västra Husby	T	58.4831	16.1799	Söderköpings kommun	SE
+Västra Torup	T	56.1419	13.5056	Hässleholms kommun	SE
+Västra Ämtervik	T	59.7269	13.1528	Sunne kommun	SE
+Västra Jerusalem	T	31.7820	35.2196	Jerusalem	IL	400000	West Jerusalem
+Vasyl'evsky Ostrov	T	59.9409	30.2538	Sankt Petersburg	RU	203058
+Vasco da Gama	T	15.3958	73.8157	Goa	IN	100485
+Vasa	T	63.0960	21.6158	Österbotten	FI	69819	Vaasa
+Vaslui	T	46.6333	27.7333	Vaslui County	RO	63035
+Vasto	T	42.1115	14.7065	Abruzzo	IT	41409
+Vasylkiv	T	50.1802	30.3119	Kyiv Oblast	UA	37068
+Vassouras	T	-22.4039	-43.6625	Rio de Janeiro	BR	35904
+Vāsudevanallūr	T	9.2417	77.4118	Tamil Nadu	IN	21361
+Vasind	T	19.4084	73.2629	Maharashtra	IN	20561
+Vasil’yevo	T	55.8301	48.7173	Tatarstan	RU	16800
+Vaso	T	22.6608	72.7552	Gujarat	IN	15934
+Väståboland	T	60.2997	22.3004	Egentliga Finland	FI	15498
+Vasyurinskaya	T	45.1181	39.4240	Krasnodar	RU	12830
+Vasylivka	T	47.4422	35.2821	Zaporizjzja oblast	UA	12567
+Vaskelovo	T	60.3957	30.3542	Leningrad oblast	RU	12388
+Vasilevo	T	41.4742	22.6451		MK	12382
+Vasylkivka	T	48.2082	36.0221	Dnipropetrovsk	UA	12028
+Vassala	T	15.5571	-5.5160	Hodh Ech Chargui	MR	10982
+Vashon	T	47.4473	-122.4599	Washington	US	10624
+Vasiliká	T	40.4797	23.1369	Mellersta Makedonien	GR	9578
+Vásárosnamény	T	48.1254	22.3133	Szabolcs-Szatmár-Bereg	HU	9310
+Vasilaţi	T	44.2878	26.4475	Călărași	RO	7840
+Västra Baggböle	T	60.2415	24.9270	Nyland	FI	7001	Länsi-Pakila
+Vasilikón	T	38.4259	23.6719	Central Greece	GR	6571
+Västerkulla	T	60.2463	25.1178	Nyland	FI	5865	Länsimäki
+Vasyshcheve	T	49.8347	36.3312	Charkiv oblast	UA	5862
+Västra Böle	T	60.1986	24.9231	Nyland	FI	5413	Länsi-Pasila
+Vashkivtsi	T	48.3839	25.5175	Chernivtsi	UA	5312
+Vasoldsberg	T	47.0163	15.5584	Steiermark	AT	4858
+Vasvár	T	47.0493	16.7995	Vas	HU	4613
+Vassalboro	T	44.4592	-69.6775	Maine	US	4208
+Hammarbacken	T	60.4410	22.3060	Egentliga Finland	FI	3949	Vasaramäki
+Vasylivka	T	45.6433	28.8330	Odessa oblast	UA	3902
+Vasanello	T	42.4151	12.3477	Lazio	IT	3881
+Vashkivtsi	T	48.4094	27.1322	Chernivtsi	UA	3662
+Vaskút	T	46.1078	18.9851	Bács-Kiskun	HU	3613
+Vasilyevichy	T	52.2512	29.8288	Homyel’ Voblasc’	BY	3143
+Vaşcău	T	46.4667	22.4667	Bihor	RO	2722
+Vassar	T	43.3720	-83.5833	Michigan	US	2620
+Vasil’yevskiy Mokh	T	57.0132	35.9190	Tver	RU	2363
+Vasse	T	-33.6934	115.2678	Western Australia	AU	2325
+Väststranden	T	60.4392	22.2358	Egentliga Finland	FI	2319	Länsiranta
+Vasylivka	T	46.6084	30.3058	Odessa oblast	UA	2068
+Vasad	T	47.3240	19.4037	Pest	HU	1988
+Vasīān	T	33.4908	48.0492	Lorestan	IR	1817
+Vassy	T	48.8538	-0.6748	Normandie	FR	1734
+Vassilies	T	35.2706	25.1378	Kreta	GR	1662
+Vasiutyntsi	T	49.4504	32.4642	Tjerkasy oblast	UA	1616
+Vasles	T	46.5757	-0.0252	New Aquitaine	FR	1615
+Vasilikí	T	39.6398	21.7045	Thessaly	GR	1388
+Vasylivka	T	48.5265	27.4738	Chernivtsi	UA	1372
+Vasilyevka	T	45.1394	34.7229	Autonoma republiken Krim	UA	1331
+Vasyliv	T	48.6058	25.8432	Chernivtsi	UA	1229
+Vasylivka	T	45.5217	29.1632	Odessa oblast	UA	1220
+Vasselay	T	47.1569	2.3896	Centre-Val de Loire	FR	1124
+Vășad	T	47.5186	22.2566	Bihor	RO	1078
+Vas’kovo	T	64.4122	40.4639	Archangelsk	RU	1057
+Vasil’sursk	T	56.1314	46.0160	Nizjnij Novgorod	RU	1038
+Vassi	T	-12.2319	44.3425	Anjouan	KM	944	Vassy
+Vastorf	T	53.1980	10.5456	Niedersachsen	DE	943
+Vasteville	T	49.5950	-1.7748	Normandie	FR	899
+Vāskas	T	36.5887	52.4711	Mazandaran	IR	899
+Vasylivka	T	47.6722	38.5159	Donetsk oblast	UA	878
+Vasalemma	T	59.2442	24.2900	Harju län	EE	856
+Vascon	T	45.7217	12.2919	Veneto	IT	854
+Vasylivka	T	49.6363	35.1939	Poltava oblast	UA	853
+Vasylivka	T	47.0747	32.8571	Mykolajiv oblast	UA	829
+Vasaj	T	34.3201	48.2252	Hamadan	IR	820
+Vasile Alecsandri	T	45.4529	27.8008	Galați	RO	794
+Västanfjärd	T	60.0500	22.6833	Egentliga Finland	FI	783
+Vastseliina	T	57.7297	27.2936	Võru län	EE	773
+Vass	T	35.2563	-79.2823	North Carolina	US	749
+Vasylivka	T	49.6383	34.9009	Poltava oblast	UA	723
+Vasylivka	T	49.5576	33.3211	Poltava oblast	UA	716
+Vasylivka	T	46.8015	31.4190	Mykolajiv oblast	UA	714
+Vasile Alecsandri	T	44.7955	28.5069	Tulcea	RO	695
+Vasiloúdi	T	40.6319	23.1903	Mellersta Makedonien	GR	673
+Vasilópoulo	T	38.5924	21.0888	West Greece	GR	636
+Vășcăuți	T	47.9676	26.0233	Suceava	RO	604
+Vasylivka	T	48.8429	33.2826	Kirovohrad oblast	UA	594
+Vasylivka	T	47.5653	30.6175	Odessa oblast	UA	551
+Río Vasco	T	19.7628	-97.1197	Veracruz	MX	545
+Vasì	T	38.3374	16.4479	Kalabrien	IT	543
+Vaše	T	46.1343	14.3954	Municipality of Medvode	SI	535
+Vasylivka	T	46.1720	29.3876	Odessa oblast	UA	533
+Vassar	T	38.6472	-95.6225	Kansas	US	530
+Vastse-Kuuste	T	58.1678	26.9286	Põlva län	EE	510
+Vastogirardi	T	41.7746	14.2584	Molise	IT	488
+Vassena	T	45.9300	9.2840	Lombardiet	IT	359
+Vasia	T	43.9327	7.9539	Ligurien	IT	216
+Vasylkivtsi	T	49.0919	26.0770	Ternopil oblast	UA
+Inre Västansjön	s	63.7408	18.9536	Trehörningsjö, Örnsköldsviks kommun	SE
+Lilla Vasselsjön	s	61.2000	14.2167	Dalarna	SE
+Lilla Vassgalen	s	60.4852	14.1324	Järna, Vansbro kommun	SE
+Lilla Vassjön	s	61.5880	14.7775	Hamra, Ljusdals kommun	SE
+Lilla Väsjön	s	60.7088	16.0818	Svärdsjö, Falu kommun	SE
+Lilla Västersjön	s	58.0878	12.0592	Västerlanda, Lilla Edets kommun	SE
+Nedre Vassbotten	s	59.8793	12.5170	Gunnarskog, Arvika kommun	SE
+Norra Vassåstjärnen	s	58.8390	11.4596	Lur, Tanums kommun	SE
+Norra Västgöttjärnen	s	59.6143	14.4476	Kroppa, Filipstads kommun	SE
+Norra Våsen	s	61.4866	15.7080	Ovanåker, Ovanåkers kommun	SE
+Stora Vasselsjön	s	59.8369	14.8338	Hjulsjö, Hällefors kommun	SE
+Stora Vasselsjön	s	61.2167	14.2333	Dalarna	SE
+Stora Vassgaln	s	60.5000	14.1167	Dalarna	SE
+Stora Vassjön	s	61.5762	14.7742	Hamra, Ljusdals kommun	SE
+Stora Väsjön	s	60.7170	16.0695	Svärdsjö, Falu kommun	SE
+Södra Vassåstjärnen	s	58.8373	11.4604	Lur, Tanums kommun	SE
+Södra Västbotjärnen	s	61.4058	15.6687	Ovanåker, Ovanåkers kommun	SE
+Södra Västgöttjärnen	s	59.6025	14.4430	Kroppa, Filipstads kommun	SE
+Södra Våsen	s	61.4822	15.6934	Ovanåker, Ovanåkers kommun	SE
+Vasa bäck	a	57.7368	12.7890	Sandhult, Borås kommun	SE
+Vasabäck	a	57.9271	12.9003	Ljur, Vårgårda kommun	SE
+Vasabäcken	a	56.3391	14.5888	Kyrkhult, Olofströms kommun	SE
+Vasabäcken	a	56.8467	16.0107	Kristvalla, Nybro kommun	SE
+Vasabäcken	a	57.4479	14.1500	Tofteryd, Vaggeryds kommun	SE
+Vasabäcken	a	57.5291	14.0386	Byarum, Vaggeryds kommun	SE
+Vasabäcken	a	57.9421	13.8663	Nykyrka, Mullsjö kommun	SE
+Vasabäcken	a	57.9668	13.1574	Hov, Herrljunga kommun	SE
+Vasabäcken	a	60.7924	14.6938	Siljansnäs, Leksands kommun	SE
+Vasabäcken	a	62.8846	16.3613	Hällesjö, Bräcke kommun	SE
+Vasagropen	a	57.6465	11.9629	Mölndal, Mölndals kommun	SE
+Vasamyrbäcken	a	63.1252	15.6867	Stugun, Ragunda kommun	SE
+Vasamyrtjärnen	s	63.1279	15.6702	Stugun, Ragunda kommun	SE
+Vasarajoki	a	67.1001	20.8238	Gällivare kommun	SE
+Vasarajoki	a	67.8969	21.7558	Kiruna kommun	SE
+Vasarajärvi	s	67.1372	20.6142	Gällivare kommun	SE
+Vasarajärvi	s	67.9012	21.7922	Kiruna kommun	SE
+Vasaralantto	s	67.1135	20.7256	Gällivare kommun	SE
+Vasaraälv	a	67.1000	20.9500	Norrbotten	SE
+Vasarebäcken	a	57.3695	14.0646	Åker, Vaggeryds kommun	SE
+Vasasjön	s	56.1601	13.1546	Klippan, Klippans kommun	SE
+Vasasjön	s	57.4094	12.5524	Surteby-Kattunga, Marks kommun	SE

@@ -1,0 +1,69 @@
+Stendal	T	52.6058	11.8609	Sachsen-Anhalt	DE	37722
+Stende	T	57.1450	22.5348	Talsu novads	LV	1532
+Nedre Stendammen	s	59.9173	15.8472	Fagersta kommun	SE
+Stendalsbäcken	a	58.5361	11.8423	Valbo-Ryr, Munkedals kommun	SE
+Stendalsbäcken	a	59.8347	12.0482	Skillingmark, Eda kommun	SE
+Stendalsbäcken	a	60.1559	13.2951	Ekshärad, Hagfors kommun	SE
+Stendalsbäcken	a	63.4061	16.2367	Edsele, Sollefteå kommun	SE
+Stendalsbäcken	a	63.7105	19.7832	Hörnefors, Umeå kommun	SE
+Stendalsbäcken	a	64.5501	16.3158	Vilhelmina kommun	SE
+Stendammbäcken	a	64.1391	17.1333	Åsele kommun	SE
+Stendammbäcken	a	65.5018	17.3620	Sorsele kommun	SE
+Stendammen	s	58.0376	12.0980	Västerlanda, Lilla Edets kommun	SE
+Stendammen	s	59.5488	14.9023	Nora kommun	SE
+Stendammforsen	a	64.1167	19.3193	Degerfors, Vindelns kommun	SE
+Stendammsforsen	a	64.1330	19.3821	Degerfors, Vindelns kommun	SE
+Stendikestjärnen	s	62.1046	13.0014	Linsell, Härjedalens kommun	SE
+Stendiket	a	58.1869	14.2187	Södra Fågelås, Hjo kommun	SE
+Stendiket	a	64.6816	20.0731	Norsjö kommun	SE
+Stendiket	s	64.5350	19.6873	Degerfors, Vindelns kommun	SE
+Stendolpan	s	60.0007	12.4085	Eda kommun	SE
+Övre Stendammen	s	59.9195	15.8476	Fagersta kommun	SE
+Övre Stendammet	a	63.3002	16.2520	Ragunda kommun	SE
+Stendalsbekken	a	62.5801	11.4390	Røros, Trøndelag fylke	NO
+Stendalsbekken	a	68.7063	18.6716	Bardu, Troms fylke	NO
+Stendalstjønna	s	61.9741	11.9684	Engerdal, Innlandet fylke	NO
+Stendammen	s	60.7511	11.5303	Løten, Innlandet fylke	NO
+Stendavatnet	s	60.2705	5.3404	Bergen, Vestland fylke	NO
+Stende	a	57.5414	21.9112	Ventspils kommun	LV
+Stenderuper Au	a	54.7631	9.9032	Schleswig-Holstein	DE
+Stendlitz	a	53.3116	13.0800	Mecklenburg-Vorpommern	DE
+Stendorfer See	s	54.1619	10.7066	Schleswig-Holstein	DE
+Øvre Stendamtjern	s	59.2048	11.6161	Aremark, Østfold fylke	NO
+Stendal	o	56.7393	12.7615	Harplinge, Halmstads kommun	SE
+Stendala	o	55.5372	14.2779	Järrestad, Simrishamns kommun	SE
+Stendala	o	55.6821	13.9711	Fågeltofta, Tomelilla kommun	SE
+Stendala	o	57.3051	18.1709	Eksta, Gotland kommun	SE
+Stendala	o	57.3713	15.0777	Bäckseda, Vetlanda kommun	SE
+Stendala	o	57.4021	14.9445	Myresjö, Vetlanda kommun	SE
+Stendalen	o	56.8686	14.4629	Blädinge, Alvesta kommun	SE
+Stendalen	o	56.9758	14.5821	Moheda, Alvesta kommun	SE
+Stendalen	o	57.1459	16.1346	Högsby kommun	SE
+Stendalen	o	57.7049	12.6950	Bollebygd, Bollebygds kommun	SE
+Stendalen	o	58.1448	13.0333	Österbitterna, Vara kommun	SE
+Stendalen	o	58.4920	13.6030	Vättlösa, Götene kommun	SE
+Stendalen	o	59.1495	17.7662	Grödinge, Botkyrka kommun	SE
+Stendalen	o	59.8626	12.4620	Gunnarskog, Arvika kommun	SE
+Stendalen	o	60.2795	18.6456	Gräsö, Östhammars kommun	SE
+Stendalsmölla	o	56.3401	12.9022	Hjärnarp, Ängelholms kommun	SE
+Stendalsstugan	o	62.2565	15.2328	Ytterhogdal, Härjedalens kommun	SE
+Stendalsstugan	o	62.2601	15.1692	Haverö, Ånge kommun	SE
+Stendammen	o	58.0342	12.1055	Västerlanda, Lilla Edets kommun	SE
+Stendammen	o	58.2423	11.9912	Ljung, Uddevalla kommun	SE
+Stendörren	o	58.7435	17.4008	Bälinge, Nyköpings kommun	SE
+Stend	o	60.2742	5.3331	Bergen, Vestland fylke	NO
+Stendal	o	59.8535	10.8300	Oslo	NO
+Stenderup	o	54.9297	9.6983	Sønderborg Kommune, Syddanmark	DK
+Stenderup	o	55.2152	9.0511	Tønder Kommune, Syddanmark	DK
+Stenderup	o	55.2460	9.6134	Haderslev Kommune, Syddanmark	DK
+Stenderup	o	55.3467	9.1304	Vejen Kommune, Syddanmark	DK
+Stenderup	o	55.4460	8.8843	Vejen Kommune, Syddanmark	DK
+Stenderup	o	55.6949	8.8407	Billund Kommune, Syddanmark	DK
+Stenderup	o	55.7921	9.8097	Hedensted Kommune, Mittjylland	DK
+Stendis	o	56.4147	8.8351	Holstebro Kommune, Mittjylland	DK
+Stendalsviken	v	60.2809	18.6459	Gräsö, Östhammars kommun	SE
+Stendammen	v	60.5625	14.8121	Leksand, Leksands kommun	SE
+Stendammsviken	v	64.0367	20.9004	Bygdeå, Robertsfors kommun	SE
+Stendåshålet	v	58.7780	17.5131	Västerljung, Trosa kommun	SE
+Stendörren	v	58.7439	17.3994	Bälinge, Nyköpings kommun	SE
+Stendörrsviken	v	59.1763	18.4818	Dalarö, Haninge kommun	SE

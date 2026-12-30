@@ -1,0 +1,625 @@
+Skurup	T	55.4784	13.4886	Skurups kommun	SE	8040
+Skutskär	T	60.6392	17.4046	Älvkarleby kommun	SE	6279
+Skultorp	T	58.3414	13.8163	Skövde kommun	SE	3644
+Skultuna	T	59.7170	16.4157	Västerås kommun	SE	3378
+Skummeslövsstrand	T	56.4632	12.9274	Laholms kommun	SE
+Skummeslövstrand	T	56.4824	12.9360	Laholms kommun	SE
+Skudai	T	1.5374	103.6578	Johor	MY	159733
+Skuratovskiy	T	54.1015	37.6038	Tula	RU	13325
+Skuodas	T	56.2706	21.5321	Klaipėda	LT	5508
+Skuteč	T	49.8435	15.9965	Pardubice Region	CZ	5020
+Skui	T	59.9275	10.4475	Akershus fylke	NO	3487
+Skudeneshavn	T	59.1495	5.2591	Rogaland fylke	NO	3334
+Skulsk	T	52.4820	18.3311	Storpolens vojvodskap	PL	1400
+Skuhrov nad Bělou	T	50.2295	16.2923	Hradec Králové Region	CZ	1060
+Skuhrov	T	50.6760	15.2133	Liberec Region	CZ	507
+Skúvoy	T	61.7710	-6.8050	Sandoy	FO	53
+Lill-Skurträsket	s	65.5389	15.0676	Tärna, Storumans kommun	SE
+Lill-Skurträsket	s	65.5393	15.1013	Tärna, Storumans kommun	SE
+Lill-Skutetjärnen	s	62.9912	14.6625	Näs, Östersunds kommun	SE
+Lill-Skutviken	s	61.8201	17.3516	Rogsta, Hudiksvalls kommun	SE
+Nedre Skurtjärnen	s	64.1964	19.1224	Örträsk, Lycksele kommun	SE
+Norra Skultasjön	s	60.3185	15.3412	Silvberg, Säters kommun	SE
+Skuahtanjaevrie	s	63.8919	13.7592	Offerdal, Krokoms kommun	SE
+Skubbörmyrbäcken	a	61.0563	13.7920	Venjan, Mora kommun	SE
+Skuckan	a	61.6123	14.0112	Mora kommun	SE
+Skuckan	a	61.6302	14.0744	Lillhärdal, Härjedalens kommun	SE
+Skuckumyrtjärnen	s	62.5912	14.6019	Rätan, Bergs kommun	SE
+Skudojåhkå	a	66.7417	18.7522	Jokkmokk, Jokkmokks kommun	SE
+Skudoluokta	s	66.7201	18.7745	Jokkmokk, Jokkmokks kommun	SE
+Skuehttejávrrie	s	65.6017	18.7240	Arvidsjaur, Arvidsjaurs kommun	SE
+Skugg-Eriktjärnen	s	62.0725	13.0565	Linsell, Härjedalens kommun	SE
+Skuggbotjärnen	s	60.5265	15.9450	Stora Skedvi, Säters kommun	SE
+Skuggbäcken	a	62.2740	14.5646	Överhogdal, Härjedalens kommun	SE
+Skuggebogöl	s	57.2115	14.3863	Nydala, Värnamo kommun	SE
+Skuggälven	a	58.9207	11.4130	Skee, Strömstads kommun	SE
+Skuhpeguojkka	a	66.4602	18.0182	Arjeplog, Arjeplogs kommun	SE
+Skuhpeguojkka	s	66.4598	18.0113	Arjeplog, Arjeplogs kommun	SE
+Skuhpesavon	a	66.4517	18.0367	Arjeplog, Arjeplogs kommun	SE
+Skuhpesavon	s	66.4486	18.0364	Arjeplog, Arjeplogs kommun	SE
+Skujbejávrre	s	66.5403	20.9700	Jokkmokk, Jokkmokks kommun	SE
+Skulejohka	a	67.8205	21.4266	Kiruna kommun	SE
+Skulejávri	s	67.8449	21.6372	Kiruna kommun	SE
+Skulesjaure	s	67.1500	20.1667	Norrbotten	SE
+Skulesjokk	a	67.1000	20.2833	Norrbotten	SE
+Skulesjön	s	63.1575	18.4486	Nätra, Örnsköldsviks kommun	SE
+Skulevatten	s	57.7800	12.1141	Angered, Göteborgs kommun	SE
+Skuleviken	s	63.1598	18.4070	Nätra, Örnsköldsviks kommun	SE
+Skuleån	a	63.1488	18.3994	Nätra, Örnsköldsviks kommun	SE
+Skulingen	s	56.6913	14.5332	Västra Torsås, Alvesta kommun	SE
+Skulisjjávrásj	s	67.1501	20.1305	Gällivare kommun	SE
+Skulisjjåhkå	a	67.1401	20.1983	Gällivare kommun	SE
+Skulkienjaevrie	s	63.9090	13.4589	Offerdal, Krokoms kommun	SE
+Skullbergsmyrtjärnen	s	65.2683	20.2611	Jörn, Skellefteå kommun	SE
+Skullerstabäcken	a	62.8599	18.0132	Nora, Kramfors kommun	SE
+Skullerstasjön	s	62.8579	17.9880	Nora, Kramfors kommun	SE
+Skullumjohka	a	67.4799	20.9436	Gällivare kommun	SE
+Skullumjávri	s	67.5109	20.8510	Gällivare kommun	SE
+Skullumluoppal	s	67.5395	20.7862	Gällivare kommun	SE
+Skultarpasjön	s	57.6026	15.3110	Edshult, Eksjö kommun	SE
+Skumbergstjärnen	s	61.6665	17.1666	Idenor, Hudiksvalls kommun	SE
+Skummebäcken	a	57.5044	15.1499	Skede, Vetlanda kommun	SE
+Skumpottan	s	56.3679	15.3120	Tving, Karlskrona kommun	SE
+Skumsåstjärnen	s	63.5515	16.6911	Ådals-Liden, Sollefteå kommun	SE
+Skundern	s	59.1769	16.7030	Dunker, Flens kommun	SE
+Skuntagöl	s	56.5516	15.3363	Älmeboda, Tingsryds kommun	SE
+Skuoddejávrátj	s	66.4091	16.5247	Arjeplog, Arjeplogs kommun	SE
+Skuoddejávrátj	s	66.4104	16.4833	Arjeplog, Arjeplogs kommun	SE
+Skuogejávrre	s	67.9401	16.9950	Gällivare kommun	SE
+Skuogejávrre	s	67.9419	17.0409	Gällivare kommun	SE
+Skuogejåhkå	a	67.9656	16.9384	Gällivare kommun	SE
+Skuokejaure	s	67.9430	17.0017	Norrbotten	SE
+Skuokimjokk	a	67.6333	19.6000	Norrbotten	SE
+Skuolkenjaure	s	63.9167	13.4333	Jämtland	SE
+Skuollijávri	s	67.7368	18.9803	Gällivare kommun	SE
+Skuorrejávrrie	s	65.8744	19.3463	Arvidsjaur, Arvidsjaurs kommun	SE
+Skuortajávrátje	s	66.4185	15.7290	Arjeplog, Arjeplogs kommun	SE
+Skuovduoke	s	65.8736	16.7291	Sorsele kommun	SE
+Skuran	a	64.1531	19.1518	Degerfors, Vindelns kommun	SE
+Skuran	a	64.1891	19.1029	Örträsk, Lycksele kommun	SE
+Skuran	s	64.1481	19.1512	Degerfors, Vindelns kommun	SE
+Skuran	s	64.1913	19.0807	Örträsk, Lycksele kommun	SE
+Skurbergstjärnen	s	62.0137	15.0184	Ängersjö, Härjedalens kommun	SE
+Skurdalssjön	s	63.3711	12.1195	Åre kommun	SE
+Skureboviken	s	58.0962	15.1410	Malexander, Boxholms kommun	SE
+Skureboån	a	57.0691	15.9955	Högsby kommun	SE
+Skuremålagölen	s	56.2581	15.3480	Edestad, Ronneby kommun	SE
+Skurisforsen	a	66.3002	20.6725	Jokkmokk, Jokkmokks kommun	SE
+Skurmanbäck	a	61.2277	14.0034	Älvdalen, Älvdalens kommun	SE
+Skursjöbäcken	a	64.3208	20.6062	Bygdeå, Robertsfors kommun	SE
+Skurtjärnen	s	60.4455	16.3143	Husby, Hofors kommun	SE
+Skurtjärnsbäcken	a	60.4455	16.3058	Husby, Hedemora kommun	SE
+Skurträskbäcken	a	65.5596	15.1044	Tärna, Storumans kommun	SE
+Skurträsket	s	64.2065	19.0103	Örträsk, Lycksele kommun	SE
+Skurträsket	s	65.5435	15.0960	Tärna, Storumans kommun	SE
+Skurubäcken	a	64.9714	20.7735	Byske, Skellefteå kommun	SE
+Skurufjärden	s	62.8548	15.2524	Revsund, Bräcke kommun	SE
+Skurugöl	s	57.3351	15.6813	Virserum, Hultsfreds kommun	SE
+Skurugölen	s	57.6672	15.0231	Eksjö kommun	SE
+Skurusjön	s	57.6873	15.5226	Rumskulla, Vimmerby kommun	SE
+Skurutjärnen	s	62.8374	15.2627	Revsund, Bräcke kommun	SE
+Skurvekärr	s	57.5096	12.1920	Tölö, Kungsbacka kommun	SE
+Skurvrruomjuhka	a	66.0190	16.8451	Arjeplog, Arjeplogs kommun	SE
+Skuråsbäcken	a	60.9230	13.8028	Venjan, Mora kommun	SE
+Skuråstjärnarna	s	60.9110	13.8206	Venjan, Mora kommun	SE
+Skutarydbäcken	a	56.6150	15.5969	Vissefjärda, Emmaboda kommun	SE
+Skutbosjön	s	58.7024	15.7868	Risinge, Finspångs kommun	SE
+Skutesjön	s	57.4880	12.7460	Örby, Marks kommun	SE
+Skutetjärnen	s	62.9950	14.6554	Näs, Östersunds kommun	SE
+Skuteviksmyrarna	s	58.2096	11.4159	Skaftö, Lysekils kommun	SE
+Skuttersbäck	a	57.8771	15.9824	Hycklinge, Kinda kommun	SE
+Skuttjärnbäcken	a	63.4518	13.0178	Åre kommun	SE
+Skuttjärnen	s	63.4543	13.0280	Åre kommun	SE
+Skuttjärnet	s	59.7628	11.9488	Skillingmark, Eda kommun	SE
+Skuttjärnet	s	59.7895	12.4737	Ny, Arvika kommun	SE
+Skuttjärnsbäcken	a	59.7627	11.9375	Skillingmark, Eda kommun	SE
+Skuttran	a	57.2421	12.3556	Sällstorp, Varbergs kommun	SE
+Skuttran	s	57.1958	12.3938	Stamnared, Varbergs kommun	SE
+Skuttran	s	57.2417	12.3456	Veddige, Varbergs kommun	SE
+Skutåfallet	a	63.4785	13.0915	Kall, Åre kommun	SE
+Skutån	a	63.4719	13.1030	Kall, Åre kommun	SE
+Skutåstjärnbäcken	a	63.6271	16.8249	Junsele, Sollefteå kommun	SE
+Skutåstjärnen	s	63.6254	16.8407	Junsele, Sollefteå kommun	SE
+Skutögonen	s	59.0337	11.8179	Dals-Ed kommun	SE
+Skuvan	a	62.5307	13.9270	Vemdalen, Härjedalens kommun	SE
+Skuvddojávrre	s	66.4335	19.8884	Jokkmokk, Jokkmokks kommun	SE
+Skuvrajávrre	s	66.7909	20.4675	Gällivare kommun	SE
+Skuvrejávrátja	s	66.8875	18.0495	Jokkmokk, Jokkmokks kommun	SE
+Skuvrruomskájddie	a	65.9650	17.0301	Arjeplog, Arjeplogs kommun	SE
+Skuvtjärnen	s	62.0497	17.0659	Bergsjö, Nordanstigs kommun	SE
+Skuörrieke	s	65.6335	19.9121	Arvidsjaur, Arvidsjaurs kommun	SE
+Södra Skultasjön	s	60.3145	15.3415	Stora Tuna, Borlänge kommun	SE
+Västra Skultjärnen	s	63.6561	13.2422	Kall, Åre kommun	SE
+Östra Skultjärnen	s	63.6432	13.2799	Kall, Åre kommun	SE
+Övre Skurtjärnen	s	64.2021	19.1255	Örträsk, Lycksele kommun	SE
+Jezioro Skulska Wieś	s	52.4667	18.3167	Storpolens vojvodskap	PL
+Nedre Skulhomtjønn	s	59.0198	8.3793	Fyresdal, Telemark fylke	NO
+Nedre Skuritjønna	s	61.4877	9.9628	Sør-Fron, Innlandet fylke	NO
+Nedre Skurven	s	60.5058	8.7404	Nesbyen, Buskerud	NO
+Norra Skutsund	s	63.5100	22.3243	Jakobstadsregionen, Österbotten	FI
+Skudalselva	a	61.7487	5.0285	Bremanger, Vestland fylke	NO
+Skudalsvatnet	s	61.7426	5.0332	Bremanger, Vestland fylke	NO
+Skudetjørn	s	58.7920	6.2891	Gjesdal, Rogaland fylke	NO
+Skudlanska Reka	a	43.2799	19.8879		RS
+Skudåa	a	65.6883	11.8993	Vega, Nordland fylke	NO
+Skuggabjørgelvi	a	60.3048	7.0333	Ullensvang, Vestland fylke	NO
+Skuggafjallakvísl	a	63.9797	-18.6439	Syd	IS
+Skuggatjørna	s	58.6606	6.2661	Bjerkreim, Rogaland fylke	NO
+Skuggebekken	a	59.8860	10.2494	Lier, Buskerud	NO
+Skuggebubekken	a	59.2062	8.4348	Nissedal, Telemark fylke	NO
+Skuggedalsbekken	a	58.1599	7.7362	Kristiansand, Agder fylke	NO
+Skuggelitjønn	s	58.2602	7.0887	Lyngdal, Agder fylke	NO
+Skuggelitjønn	s	58.2748	7.8513	Vennesla, Agder fylke	NO
+Skuggemyrtjenna	s	59.0508	9.2599	Drangedal, Telemark fylke	NO
+Skuggetjenn	s	58.9246	8.9834	Gjerstad, Agder fylke	NO
+Skuggetjern	s	58.8972	9.0696	Gjerstad, Agder fylke	NO
+Skuggetjønn	s	58.5616	7.9972	Birkenes, Agder fylke	NO
+Skuggetjønn	s	58.8023	7.3025	Åseral, Agder fylke	NO
+Skuggetjønn	s	58.8269	7.4139	Åseral, Agder fylke	NO
+Skuggetjønn	s	58.8340	7.8872	Bygland, Agder fylke	NO
+Skuggetjønnbekken	a	59.3704	7.2622	Bykle, Agder fylke	NO
+Skuggevatnet	s	61.5906	7.9931	Lom, Innlandet fylke	NO
+Skuggeviktjenn	s	58.5344	8.7641	Arendal, Agder fylke	NO
+Skuggåna	a	58.1630	7.7448	Kristiansand, Agder fylke	NO
+Skuhrovský potok	a	49.6000	13.9167		CZ
+Skuhčaranája	a	70.0556	27.5576	Pohjois-Lappi, Lappland	FI
+Skuhččamjávri	s	67.7626	16.0150	Hamarøy, Nordland fylke	NO
+Skuislys	a	55.8133	23.4707	Radviliškis, Šiauliai	LT
+Skujaine	a	56.4945	23.4231	Dobele Municipality	LV
+Skujas Ezers	s	57.4633	24.6116	Limbaži Municipality	LV
+Skujatne	a	56.8200	27.1676	Balvi Municipality	LV
+Skukkatjørnane	s	60.4349	6.0174	Kvam, Vestland fylke	NO
+Skukulträsket	s	60.5121	26.4387	Loviisa, Nyland	FI		Kukuljärvi
+Skula	a	62.9542	10.8647	Midtre Gauldal, Trøndelag fylke	NO
+Skulbergtjørni	s	58.6365	7.2893	Åseral, Agder fylke	NO
+Skulebergvatnet	s	58.2860	7.9182	Vennesla, Agder fylke	NO
+Skuleelva	a	59.8220	5.9206	Kvinnherad, Vestland fylke	NO
+Skulehomtjørnane	s	59.0216	8.3724	Fyresdal, Telemark fylke	NO
+Skulehusbekken	a	59.5363	9.2583	Notodden, Telemark fylke	NO
+Skulehustjørna	s	58.5160	7.9024	Iveland, Agder fylke	NO
+Skulehusvatnet	s	60.3976	4.9978	Øygarden, Vestland fylke	NO
+Skulerudvann	s	59.6643	11.5469	Aurskog-Høland, Akershus fylke	NO
+Skuletjønn	s	58.2831	7.9173	Vennesla, Agder fylke	NO
+Skulevatnet	s	59.8306	5.9347	Kvinnherad, Vestland fylke	NO
+Skulhaugtjørna	s	63.4440	8.0300	Smøla, Møre og Romsdal	NO
+Skulhomtjønna	s	59.0376	8.6251	Nissedal, Telemark fylke	NO
+Skulhuselva	a	60.9167	10.6500	Gjøvik, Innlandet fylke	NO
+Skullbruvatnet	s	68.1629	13.6229	Vestvågøy, Nordland fylke	NO
+Skullenvatnet	s	66.0130	14.5421	Hemnes, Nordland fylke	NO
+Skullerudtjernet	s	59.8882	10.9400	Lørenskog, Akershus fylke	NO
+Skullevassbekken	a	59.2202	7.4544	Valle, Agder fylke	NO
+Skullvassbekken	a	59.7184	7.8769	Vinje, Telemark fylke	NO
+Skulnesbekken	a	66.8719	14.9467	Beiarn, Nordland fylke	NO
+Skulpen	s	63.3947	8.7270	Aure, Møre og Romsdal	NO
+Skulpetjønna	s	58.1401	6.9517	Lyngdal, Agder fylke	NO
+Skulsfjordvatnet	s	69.8251	18.8173	Tromsø, Troms fylke	NO
+Skulskie Jezioro	s	52.4920	18.3179	Storpolens vojvodskap	PL
+Skulstadvatnet	s	60.4333	5.6517	Bergen, Vestland fylke	NO
+Skultbekken	a	62.9449	10.4726	Midtre Gauldal, Trøndelag fylke	NO
+Skultjørn	s	58.3592	6.3594	Sokndal, Rogaland fylke	NO
+Skultjørna	s	64.2130	13.9309	Lierne, Trøndelag fylke	NO
+Skultjørna	s	64.5057	11.3617	Namsos, Trøndelag fylke	NO
+Skultjørnan	s	58.5366	6.6318	Flekkefjord, Agder fylke	NO
+Skultrevannet	s	59.0722	9.2692	Drangedal, Telemark fylke	NO
+Skulvaelva	a	69.3677	19.5853	Tromsø, Troms fylke	NO
+Skulvajávri	s	69.3664	19.5521	Tromsø, Troms fylke	NO
+Skulåna	a	61.2330	6.8427	Sogndal, Vestland fylke	NO
+Skumdalstjønna	s	58.2474	8.3081	Lillesand, Agder fylke	NO
+Skumdalsvatnet	s	62.0162	5.4467	Stad, Vestland fylke	NO
+Skumpatjørna	s	59.3338	5.4417	Tysvær, Rogaland fylke	NO
+Skumpedypilbekken	a	59.4777	11.5895	Marker, Østfold fylke	NO
+Skumpedypilen	s	59.4736	11.5853	Marker, Østfold fylke	NO
+Skumseterbekken	a	59.3646	9.7159	Siljan, Telemark fylke	NO
+Skumsjøen	s	60.7467	10.5404	Gjøvik, Innlandet fylke	NO
+Skumstjørna	s	63.5047	8.5835	Hitra, Trøndelag fylke	NO
+Skumstødvatna	s	62.0581	5.7957	Vanylven, Møre og Romsdal	NO
+Skumtjern	s	59.5732	9.6603	Kongsberg, Buskerud	NO
+Skumtjønn Nørdre	s	59.1429	7.7105	Valle, Agder fylke	NO
+Skumtjønn Syndre	s	59.1377	7.7128	Valle, Agder fylke	NO
+Skuodo Tvenkinys	s	56.2597	21.4968	Skuodas, Klaipėda	LT
+Skuohttarláddot	s	70.4986	25.8128	Porsanger, Finnmark fylke	NO
+Skuolfejavri	s	69.8580	25.7095	Karasjok, Finnmark fylke	NO
+Skuolffeláttu	s	69.8397	27.3928	Pohjois-Lappi, Lappland	FI
+Skuolfája	a	69.7886	26.8392	Pohjois-Lappi, Lappland	FI
+Skuor'dna	a	69.0961	22.4597	Kautokeino, Finnmark fylke	NO
+Skuortajávri,bajit	s	67.1164	15.8427	Fauske, Nordland fylke	NO
+Skuortajávri,vuolit	s	67.1251	15.8376	Fauske, Nordland fylke	NO
+Skuovgiljávrrit	s	69.9783	24.5342	Porsanger, Finnmark fylke	NO
+Skuravatna	s	62.3251	6.8799	Stranda, Møre og Romsdal	NO
+Skurbynas	a	55.5128	22.0205	Šilalė, Tauragė	LT
+Skurdalsfjorden	s	60.4691	8.2827	Hol, Buskerud	NO
+Skurdalstjødn	s	60.4720	8.1691	Hol, Buskerud	NO
+Skurdalsvolldammen	s	63.3580	11.9977	Meråker, Trøndelag fylke	NO
+Skurdalsåa	a	61.5473	9.8120	Sør-Fron, Innlandet fylke	NO
+Skurdalsåa	a	63.3626	12.0129	Meråker, Trøndelag fylke	NO
+Skuregrovi	a	60.8408	7.2928	Aurland, Vestland fylke	NO
+Skuregrovi	a	61.2709	7.2024	Sogndal, Vestland fylke	NO
+Skuretjønna	s	58.1387	7.4051	Lindesnes, Agder fylke	NO
+Skurevasstjønni	s	59.6808	7.3081	Vinje, Telemark fylke	NO
+Skurevasstjørnane,heimre	s	59.5795	7.6151	Tokke, Telemark fylke	NO
+Skurevatn	s	59.5832	7.1723	Bykle, Agder fylke	NO
+Skurevatn	s	59.5833	7.5555	Tokke, Telemark fylke	NO
+Skurevatn	s	59.6705	7.3097	Vinje, Telemark fylke	NO
+Skurevatnet	s	59.9577	7.1845	Ullensvang, Vestland fylke	NO
+Skurgrasbekken	a	61.2480	10.4815	Øyer, Innlandet fylke	NO
+Skurgrova	a	62.4420	7.0039	Ålesund, Møre og Romsdal	NO
+Skurisbekken	a	66.3451	14.2633	Rana, Nordland fylke	NO
+Skuritjønnbekken	a	61.4895	9.9696	Sør-Fron, Innlandet fylke	NO
+Skurslåttjønna	s	64.2499	12.6241	Snåase - Snåsa, Trøndelag fylke	NO
+Skurtjørna	s	62.8177	11.7797	Røros, Trøndelag fylke	NO
+Skurufjelltjørna	s	61.3163	12.1072	Trysil, Innlandet fylke	NO
+Skurva	a	61.4403	9.4521	Sør-Fron, Innlandet fylke	NO
+Skurva	s	61.5754	8.0047	Lom, Innlandet fylke	NO
+Skurvbekken	a	60.4059	11.8404	Grue, Innlandet fylke	NO
+Skurvedalsbekken	a	58.8098	6.8071	Sirdal, Agder fylke	NO
+Skurvedalsputten	s	60.3899	10.6996	Gran, Innlandet fylke	NO
+Skurvegrovi	a	61.1964	6.9972	Sogndal, Vestland fylke	NO
+Skurvekolltjern	s	59.3508	9.7793	Siljan, Telemark fylke	NO
+Skurvelva	a	64.0667	10.6833	Trøndelag fylke	NO
+Skurvenattjern	s	60.4127	9.0858	Nesbyen, Buskerud	NO
+Skurvenatttjødne	s	60.7016	8.0661	Hol, Buskerud	NO
+Skurvenosvatnet	s	61.5426	7.6692	Luster, Vestland fylke	NO
+Skurvenuttjønnane	s	59.6925	7.2338	Vinje, Telemark fylke	NO
+Skurveostjønnin	s	62.1651	8.0405	Lesja, Innlandet fylke	NO
+Skurvetjern	s	60.5680	11.0129	Østre Toten, Innlandet fylke	NO
+Skurvetjønn	s	59.4184	8.0420	Tokke, Telemark fylke	NO
+Skurvetjørna	s	58.7497	5.8984	Gjesdal, Rogaland fylke	NO
+Skurvetjørni	s	60.2161	8.9172	Nore og Uvdal, Buskerud	NO
+Skurvsjøen	s	60.5587	11.6623	Nord-Odal, Innlandet fylke	NO
+Skurvtjønna	s	63.7842	10.4383	Steinkjer, Trøndelag fylke	NO
+Skurvtjønnbekken	a	64.1082	11.0207	Steinkjer, Trøndelag fylke	NO
+Skurvtjønnin	s	64.1067	11.0129	Steinkjer, Trøndelag fylke	NO
+Skurvtjørna	s	64.2451	11.8274	Steinkjer, Trøndelag fylke	NO
+Skurvtjørna,austre	s	63.7857	10.4421	Åfjord, Trøndelag fylke	NO
+Skurvtjørna,vestre	s	63.7749	10.4194	Indre Fosen, Trøndelag fylke	NO
+Skurvtjørnin	s	64.0996	10.7472	Åfjord, Trøndelag fylke	NO
+Skurvvatnet	s	64.1155	10.7174	Åfjord, Trøndelag fylke	NO
+Skurvåstjønna	s	65.8436	13.4317	Vefsn, Nordland fylke	NO
+Skurvåsvatnet	s	60.5068	9.0539	Nesbyen, Buskerud	NO
+Skuråbekken	a	60.0864	8.9494	Tinn, Telemark fylke	NO
+Skurčojávri	s	70.5532	24.1290	Hammerfest, Finnmark fylke	NO
+Skusetelva	a	62.2081	7.1342	Fjord, Møre og Romsdal	NO
+Skustadsetertjern	s	59.9470	10.2002	Lier, Buskerud	NO
+Skutalvatnet	s	70.1020	18.7591	Karlsøy, Troms fylke	NO
+Skutatjørna	s	59.7936	6.2650	Etne, Vestland fylke	NO
+Skutbekken	a	60.6412	10.2310	Søndre Land, Innlandet fylke	NO
+Skutbäcken	a	63.6325	22.7743	Jakobstadsregionen, Österbotten	FI
+Skutebekken	a	59.8781	8.6737	Tinn, Telemark fylke	NO
+Skutebekken	a	59.9536	10.5792	Bærum, Akershus fylke	NO
+Skutebekken	a	61.2225	8.9664	Øystre Slidre, Innlandet fylke	NO
+Skutetjerna	s	60.0458	10.9627	Gjerdrum, Akershus fylke	NO
+Skutetjønnæ	s	58.5589	7.2967	Åseral, Agder fylke	NO
+Skutevatna	s	59.2833	6.7333	Rogaland fylke	NO
+Skutevatna	s	59.4436	6.4629	Suldal, Rogaland fylke	NO
+Skutevatnet,s	s	59.2769	6.7090	Hjelmeland, Rogaland fylke	NO
+Skutgrovi	a	61.4134	7.1889	Luster, Vestland fylke	NO
+Skutlestjørni	s	60.6165	6.5102	Voss, Vestland fylke	NO
+Skutskardtjørni	s	60.6414	6.3905	Voss, Vestland fylke	NO
+Skutsæterbekken	a	60.5896	10.1455	Søndre Land, Innlandet fylke	NO
+Skutsæterbergetjenn	s	60.6094	10.1480	Søndre Land, Innlandet fylke	NO
+Skutsætertjernet	s	60.5922	10.1507	Søndre Land, Innlandet fylke	NO
+Skuttivatnet	s	67.1261	14.5292	Bodø, Nordland fylke	NO
+Skuttjedne	s	60.8166	9.2873	Nord-Aurdal, Innlandet fylke	NO
+Skutulas	a	56.4333	22.1667	Saldus Rajons	LV
+Skutvikelva	a	69.3578	18.6897	Balsfjord, Troms fylke	NO
+Skutvikvatnet	s	69.3767	18.7212	Balsfjord, Troms fylke	NO
+Skutåna	a	58.5884	8.0066	Evje og Hornnes, Agder fylke	NO
+Skuvdujåkka	a	70.6010	26.0065	Porsanger, Finnmark fylke	NO
+Skuvgejohka	a	70.1198	28.5731	Nesseby, Finnmark fylke	NO
+Skuvgejávrrit	s	69.8868	29.9015	Sør-Varanger, Finnmark fylke	NO
+Skuvlajavri	s	69.1063	23.2884	Kautokeino, Finnmark fylke	NO
+Skuvlajohka	a	69.1147	23.2896	Kautokeino, Finnmark fylke	NO
+Skuvllolbmáája	a	69.4381	25.5658	Karasjok, Finnmark fylke	NO
+Skuvtejavrit	s	70.5309	27.8952	Tana, Finnmark fylke	NO
+Skuvtejåkka	a	70.5297	27.9206	Tana, Finnmark fylke	NO
+Skuåna	a	58.3043	7.4969	Lindesnes, Agder fylke	NO
+Skuŋkajohka	a	67.8470	16.1752	Hamarøy, Nordland fylke	NO
+Skuŋkajávri	s	67.8475	16.1615	Hamarøy, Nordland fylke	NO
+Skúfnavötn	s	65.9033	-22.1440	Västfjordarna	IS
+Skúlagil	a	64.4624	-21.2298	Västra	IS
+Skúmsstaðavatn	s	63.6993	-20.4764	Rangárþing Eystra, Syd	IS
+Skútatjörn	s	65.2043	-20.2276	Nordväst	IS
+Øvre Skulhomtjønn	s	59.0221	8.3692	Fyresdal, Telemark fylke	NO
+Øvre Skuritjønna	s	61.4850	9.9605	Sør-Fron, Innlandet fylke	NO
+Øvre Skurven	s	60.5076	8.7443	Nesbyen, Buskerud	NO
+Škurlėnas	a	55.7043	24.0397	Radviliškis, Šiauliai	LT
+Lilla Skuddarp	o	56.0653	13.5515	Norra Rörum, Höörs kommun	SE
+Lilla Skuggan	o	59.3669	18.0878	Stockholm, Stockholms kommun	SE
+Lilla Skulan	o	58.7874	12.3296	Dalskog, Melleruds kommun	SE
+Lilla Skuleboda	o	58.3367	12.1629	Väne-Ryr, Vänersborgs kommun	SE
+Lilla Skuru	o	58.9041	15.0120	Lerbäck, Askersunds kommun	SE
+Norra Skunkabo	o	57.0684	14.1818	Voxtorp, Värnamo kommun	SE
+Norra Skutaryd	o	56.6220	15.5939	Vissefjärda, Emmaboda kommun	SE
+Skubbebo	o	56.3252	16.0236	Söderåkra, Torsås kommun	SE
+Skubbetorp	o	56.8187	16.1097	Åby, Kalmar kommun	SE
+Skubbhult	o	56.9330	13.3529	Femsjö, Hylte kommun	SE
+Skubbviken	o	60.6098	17.5717	Älvkarleby kommun	SE
+Skuberget	o	60.3169	17.6131	Tierp, Tierps kommun	SE
+Skucku	o	62.7833	14.5000	Bergs kommun	SE
+Skuckuvallen	o	61.6288	14.0675	Lillhärdal, Härjedalens kommun	SE
+Skudaröd	o	55.8322	14.0934	Degeberga, Kristianstads kommun	SE
+Skuddarp	o	56.0690	13.5224	Färingtofta, Höörs kommun	SE
+Skuggan	o	57.0886	14.8432	Tolg, Växjö kommun	SE
+Skuggan	o	58.3960	16.0210	Örtomta, Linköpings kommun	SE
+Skuggan	o	58.4267	13.0973	Norra Härene, Lidköpings kommun	SE
+Skuggan	o	58.4891	15.0832	Västra Stenby, Motala kommun	SE
+Skuggan	o	59.4620	15.3888	Frövi, Lindesbergs kommun	SE
+Skuggan	o	59.4937	18.5354	Ljusterö, Österåkers kommun	SE
+Skuggan	o	59.5696	16.9490	Teda, Enköpings kommun	SE
+Skuggan	o	59.6656	17.6624	Haga, Sigtuna kommun	SE
+Skuggan	o	59.6988	16.6035	Hubbo, Västerås kommun	SE
+Skuggan	o	59.7720	17.8559	Lagga, Knivsta kommun	SE
+Skuggan	o	59.8337	16.7421	Tärna, Sala kommun	SE
+Skuggan	o	59.9339	16.5644	Sala kommun	SE
+Skuggan	o	59.9600	17.3852	Jumkil, Uppsala kommun	SE
+Skuggan	o	59.9798	12.6919	Gunnarskog, Arvika kommun	SE
+Skuggan	o	60.0721	18.0854	Alunda, Östhammars kommun	SE
+Skuggarvet	o	60.6569	15.6751	Stora Kopparberg, Falu kommun	SE
+Skuggbo	o	60.1013	16.2096	Folkärna, Avesta kommun	SE
+Skuggbo	o	60.4371	15.8114	Stora Skedvi, Säters kommun	SE
+Skuggbol	o	58.9022	16.3807	Björkvik, Katrineholms kommun	SE
+Skuggeberget	o	60.5601	12.6048	Södra Finnskoga, Torsby kommun	SE
+Skuggebo	o	57.2092	14.3867	Nydala, Värnamo kommun	SE
+Skuggebo	o	58.1866	15.4275	Ulrika, Linköpings kommun	SE
+Skuggebo	o	58.6682	16.1543	Kvillinge, Norrköpings kommun	SE
+Skuggebo	o	59.9182	16.4129	Kila, Sala kommun	SE
+Skuggen	o	59.3059	15.4036	Glanshammar, Örebro kommun	SE
+Skuggen	o	59.5946	17.9439	Skånela, Sigtuna kommun	SE
+Skuggetorp	o	58.9104	12.1941	Steneby, Bengtsfors kommun	SE
+Skuggkojan	o	62.3713	14.2506	Rätan, Bergs kommun	SE
+Skuggvik	o	59.3022	17.6646	Ekerö kommun	SE
+Skuggåsen	o	59.9739	12.5746	Gunnarskog, Arvika kommun	SE
+Skuhppe	o	66.4513	18.0294	Arjeplog, Arjeplogs kommun	SE
+Skulaled	o	58.3334	13.8163	Sjogerstad, Skövde kommun	SE
+Skulatorp	o	56.5804	14.5060	Västra Torsås, Alvesta kommun	SE
+Skulatorp	o	56.5879	14.5626	Västra Torsås, Alvesta kommun	SE
+Skulatorp	o	56.5977	14.5115	Västra Torsås, Alvesta kommun	SE
+Skulatorp	o	56.6823	14.5120	Västra Torsås, Alvesta kommun	SE
+Skule	o	63.1534	18.4072	Nätra, Örnsköldsviks kommun	SE
+Skulebo	o	58.5343	14.0564	Götlunda, Skövde kommun	SE
+Skulebäck	o	57.1438	15.6816	Fagerhult, Högsby kommun	SE
+Skulegården	o	58.2294	12.4205	Väne-Åsaka, Trollhättan kommun	SE
+Skulegården	o	58.2464	12.4189	Väne-Åsaka, Trollhättan kommun	SE
+Skulegården	o	58.3444	12.5554	Flo, Grästorps kommun	SE
+Skulestad	o	58.6069	11.5593	Svarteborg, Munkedals kommun	SE
+Skuletorp	o	58.4486	12.5744	Vänersnäs, Vänersborgs kommun	SE
+Skulevik	o	58.4242	11.6157	Foss, Munkedals kommun	SE
+Skulkarp	o	56.2874	13.6236	Norra Åkarp, Hässleholms kommun	SE
+Skullagården	o	56.6473	14.9185	Väckelsång, Tingsryds kommun	SE
+Skullagården	o	56.7088	15.0568	Nöbbele, Växjö kommun	SE
+Skullalund	o	59.9868	17.2254	Jumkil, Uppsala kommun	SE
+Skullaryd	o	57.7603	14.9196	Flisby, Nässjö kommun	SE
+Skullebo	o	58.2691	15.5745	Skeda, Linköpings kommun	SE
+Skullebo gård	o	58.2039	15.5010	Nykil, Linköpings kommun	SE
+Skullen	o	57.7303	13.2142	Äspered, Borås kommun	SE
+Skullersta	o	62.8593	18.0185	Nora, Kramfors kommun	SE
+Skullerstabölen	o	62.8597	17.9790	Nora, Kramfors kommun	SE
+Skullingstorp	o	58.4263	16.2823	Drothem, Söderköpings kommun	SE
+Skullsered	o	57.8751	13.2156	Grovare, Ulricehamns kommun	SE
+Skulltorp	o	57.7356	12.1302	Partille kommun	SE
+Skulltorp	o	58.2693	13.1689	Kvänum, Vara kommun	SE
+Skulnäs	o	63.1622	18.4141	Nätra, Örnsköldsviks kommun	SE
+Skulsta	o	59.4399	15.5480	Fellingsbro, Lindesbergs kommun	SE
+Skultagården	o	57.1169	12.3100	Träslöv, Varbergs kommun	SE
+Skultagården	o	58.1068	13.8216	Valstad, Tidaholms kommun	SE
+Skultan	o	57.5891	13.0186	Sexdrega, Svenljunga kommun	SE
+Skultarp	o	57.5992	15.3098	Edshult, Eksjö kommun	SE
+Skulten	o	57.9984	11.7149	Valla, Tjörns kommun	SE
+Skulten	o	58.2388	13.4588	Vilske-Kleva, Falköpings kommun	SE
+Skulten	o	58.6366	14.0062	Trästena, Töreboda kommun	SE
+Skulten	o	58.8502	11.1932	Tjärnö, Strömstads kommun	SE
+Skulten	o	58.9904	11.2329	Skee, Strömstads kommun	SE
+Skultens	o	61.6795	16.2428	Järvsö, Ljusdals kommun	SE
+Skultmossmon	o	59.9511	12.3877	Eda kommun	SE
+Skultum	o	58.3165	13.3994	Härlunda, Skara kommun	SE
+Skultuna-Rålken	o	59.7584	16.3164	Skultuna, Västerås kommun	SE
+Skultunagården	o	59.7226	16.4278	Skultuna, Västerås kommun	SE
+Skultäppan	o	58.3964	13.4340	Skara kommun	SE
+Skumbo	o	58.4677	16.1382	Västra Husby, Söderköpings kommun	SE
+Skummarhagen	o	59.3366	15.6802	Götlunda, Arboga kommun	SE
+Skummarmyren	o	60.7783	12.8134	Dalby, Torsby kommun	SE
+Skummarängen	o	59.6724	18.5936	Länna, Norrtälje kommun	SE
+Skumme	o	57.4966	15.1471	Skede, Vetlanda kommun	SE
+Skumme	o	58.1793	13.2458	Trävattna, Falköpings kommun	SE
+Skummedal	o	58.3154	11.4297	Lyse, Lysekils kommun	SE
+Skummenäs	o	57.4323	13.2479	Ambjörnarp, Tranemo kommun	SE
+Skummershus	o	55.9385	13.4097	Munkarp, Höörs kommun	SE
+Skummeslöv	o	56.4550	12.9584	Skummeslöv, Laholms kommun	SE
+Skummeslövsstrand	o	56.4612	12.8539	Båstads kommun	SE
+Skummestorp	o	57.9278	13.8556	Nykyrka, Mullsjö kommun	SE
+Skumpa	o	62.0149	16.3072	Bjuråker, Hudiksvalls kommun	SE
+Skumpagården	o	58.1682	12.9592	Laske-Vedum, Vara kommun	SE
+Skumpagården	o	58.3108	13.1105	Jung, Vara kommun	SE
+Skumpagården	o	58.3241	13.1066	Jung, Vara kommun	SE
+Skumpamåla	o	56.4535	15.4209	Eringsboda, Ronneby kommun	SE
+Skumparp	o	55.5379	12.9672	Bunkeflo, Malmö kommun	SE
+Skumparp	o	55.7443	13.7678	Fränninge, Sjöbo kommun	SE
+Skumpbacken	o	61.0376	16.7800	Skog, Ockelbo kommun	SE
+Skumpbacken	o	61.1380	15.2368	Ore, Rättviks kommun	SE
+Skumpe	o	56.8952	12.6504	Årstad, Falkenbergs kommun	SE
+Skumpehyttan	o	59.5857	11.7143	Töcksmark, Årjängs kommun	SE
+Skumperud	o	59.2651	12.7023	Gillberga, Säffle kommun	SE
+Skumprike	o	57.3475	16.4911	Misterhult, Oskarshamns kommun	SE
+Skuntamåla	o	56.5525	15.3415	Älmeboda, Tingsryds kommun	SE
+Skuntås	o	58.1920	13.6182	Falköping, Falköpings kommun	SE
+Skuohttuo	o	65.6461	18.5300	Arvidsjaur, Arvidsjaurs kommun	SE
+Skuorrejaur	o	65.8863	19.3314	Arvidsjaur, Arvidsjaurs kommun	SE
+Skurbo	o	57.9679	15.0919	Torpa, Ydre kommun	SE
+Skurebo	o	56.5456	15.4258	Långasjö, Emmaboda kommun	SE
+Skurebo	o	57.0667	15.9833	Högsby kommun	SE
+Skurebo	o	57.3620	15.2082	Nye, Vetlanda kommun	SE
+Skurebo	o	58.0994	15.1475	Malexander, Boxholms kommun	SE
+Skuremåla	o	56.2563	15.3525	Edestad, Ronneby kommun	SE
+Skureå	o	63.3362	18.1308	Sidensjö, Örnsköldsviks kommun	SE
+Skureåbodarna	o	63.3612	18.1464	Sidensjö, Örnsköldsviks kommun	SE
+Skurholmen	o	65.5832	22.1937	Luleå kommun	SE
+Skurholmsstaden	o	65.5869	22.1862	Luleå kommun	SE
+Skurpåsen	o	59.5825	14.4838	Grythyttan, Hällefors kommun	SE
+Skursjön	o	64.3348	20.6022	Burträsk, Skellefteå kommun	SE
+Skurträsk	o	64.2087	19.0594	Örträsk, Lycksele kommun	SE
+Skuru	o	57.6852	15.5175	Rumskulla, Vimmerby kommun	SE
+Skuru	o	57.7556	15.3881	Svinhult, Ydre kommun	SE
+Skuru	o	57.8769	15.3430	Norra Vi, Ydre kommun	SE
+Skuru	o	58.9111	15.0020	Lerbäck, Askersunds kommun	SE
+Skuru	o	59.3202	18.2068	Nacka kommun	SE
+Skurubo	o	57.6656	15.0211	Eksjö kommun	SE
+Skurubodarna	o	62.8362	15.0057	Bodsjö, Bräcke kommun	SE
+Skurubodarna	o	62.8509	15.2545	Revsund, Bräcke kommun	SE
+Skurudal	o	57.3338	15.6755	Virserum, Hultsfreds kommun	SE
+Skurudal	o	64.9540	20.7827	Byske, Skellefteå kommun	SE
+Skurugata	o	57.7145	15.0907	Eksjö kommun	SE
+Skurun	o	62.8489	14.9599	Bodsjö, Bräcke kommun	SE
+Skurusund	o	59.5087	16.8765	Ängsö, Västerås kommun	SE
+Skurvåsen	o	58.7632	12.2418	Dalskog, Melleruds kommun	SE
+Skuråsen	o	61.5370	14.2789	Mora kommun	SE
+Skurö	o	57.3926	16.5912	Misterhult, Oskarshamns kommun	SE
+Skutan	o	59.1612	18.1857	Österhaninge, Haninge kommun	SE
+Skutberget	o	59.3730	13.3907	Karlstad, Karlstads kommun	SE
+Skutbergsgården	o	59.3713	13.3957	Karlstad, Karlstads kommun	SE
+Skute	o	62.9985	14.6477	Näs, Östersunds kommun	SE
+Skutebacke	o	58.4341	12.6001	Vänersnäs, Vänersborgs kommun	SE
+Skutebacken	o	57.4719	11.9254	Vallda, Kungsbacka kommun	SE
+Skutebacken	o	58.4335	11.5798	Bro, Lysekils kommun	SE
+Skutebacken	o	58.4904	11.3388	Svenneby, Tanums kommun	SE
+Skutebacken	o	58.6269	11.2672	Tanum, Tanums kommun	SE
+Skutegården	o	58.0896	14.3758	Visingsö, Jönköpings kommun	SE
+Skuteholm	o	56.9448	16.4687	Ålem, Mönsterås kommun	SE
+Skuteklåvan	o	58.8815	11.2043	Skee, Strömstads kommun	SE
+Skutelyckan	o	58.4030	11.5355	Brastad, Lysekils kommun	SE
+Skuterud	o	58.6326	12.5325	Grinstad, Melleruds kommun	SE
+Skutevik	o	57.7304	11.6759	Öckerö kommun	SE
+Skutevik	o	58.2084	11.4166	Skaftö, Lysekils kommun	SE
+Skutevik	o	58.2099	11.8414	Myckleby, Orust kommun	SE
+Skutgård	o	56.9151	12.4104	Stafsinge, Falkenbergs kommun	SE
+Skuthamn	o	57.3113	16.5668	Döderhult, Oskarshamns kommun	SE
+Skuthamn	o	65.2718	21.5208	Piteå kommun	SE
+Skuthamn	o	65.4786	21.2227	Piteå kommun	SE
+Skutholmen	o	59.4876	16.4803	Rytterne, Västerås kommun	SE
+Skutskär	o	60.6160	17.3688	Älvkarleby kommun	SE
+Skutstugan	o	58.7601	17.1238	Svärta, Nyköpings kommun	SE
+Skutterstad	o	57.8457	16.1337	Blackstad, Västerviks kommun	SE
+Skuttlings	o	57.7796	18.8250	Lärbro, Gotland kommun	SE
+Skuttorp	o	59.0731	14.9657	Viby, Hallsbergs kommun	SE
+Skuttorp	o	60.3323	15.3977	Silvberg, Säters kommun	SE
+Skuttorpet	o	63.4744	13.1015	Kall, Åre kommun	SE
+Skuttunge	o	60.0000	17.5167	Uppsala kommun	SE
+Skuttungeby	o	59.9924	17.4727	Skuttunge, Uppsala kommun	SE
+Skuttäppan	o	60.4780	15.8248	Stora Skedvi, Säters kommun	SE
+Skutudden	o	60.5831	15.7424	Vika, Falu kommun	SE
+Skutvik	o	59.3508	18.4197	Gustavsberg, Värmdö kommun	SE
+Skutvrak	o	59.5798	18.8941	Blidö, Norrtälje kommun	SE
+Stora Skuddarp	o	56.0674	13.5448	Norra Rörum, Höörs kommun	SE
+Stora Skuggan	o	59.3628	18.0776	Stockholm, Stockholms kommun	SE
+Stora Skuleboda	o	58.3355	12.1572	Väne-Ryr, Vänersborgs kommun	SE
+Södra Skultbacken	o	60.1383	16.1358	Avesta kommun	SE
+Södra Skunkabo	o	57.0669	14.1833	Voxtorp, Värnamo kommun	SE
+Södra Skutaryd	o	56.6175	15.5943	Vissefjärda, Emmaboda kommun	SE
+Skudalen	o	61.3333	5.8667	Sunnfjord, Vestland fylke	NO
+Skuderløse	o	55.2997	11.8771	Faxe Kommune, Själland	DK
+Skudstrup	o	55.4380	9.1851	Vejen Kommune, Syddanmark	DK
+Skuerup	o	55.5441	11.5644	Sorø Kommune, Själland	DK
+Skuggen	o	62.4688	6.2474	Ålesund, Møre og Romsdal	NO
+Skukkelvik	o	68.2000	14.0000	Vestvågøy, Nordland fylke	NO
+Skuldelev	o	55.7800	12.0182	Frederikssund Kommune, Huvudstadsregionen	DK
+Skulerud	o	59.6737	11.5467	Aurskog-Høland, Akershus fylke	NO
+Skulerudgrinda	o	60.0153	11.2980	Lillestrøm, Akershus fylke	NO
+Skulestadmo	o	60.6584	6.4297	Voss, Vestland fylke	NO
+Skullbacka	o	63.5659	23.5271	Jakobstadsregionen, Österbotten	FI
+Skullbru	o	68.1707	13.6225	Vestvågøy, Nordland fylke	NO
+Skullerud	o	60.1037	12.3251	Kongsvinger, Innlandet fylke	NO
+Skullgammen	o	69.7833	19.1000	Tromsø, Troms fylke	NO
+Skulsfjord	o	69.8020	18.7690	Tromsø, Troms fylke	NO
+Skulstad	o	60.4333	5.6500	Bergen, Vestland fylke	NO
+Skultas	o	63.5729	22.8800	Jakobstadsregionen, Österbotten	FI
+Skurasbacken	o	63.0313	21.8069	Vaasa, Österbotten	FI
+Skurtveit	o	60.5708	5.0409	Alver, Vestland fylke	NO
+Skuru	o	60.1012	23.5534	Raaseporin, Nyland	FI
+Skurvurback	o	62.8451	21.3991	Vaasa, Österbotten	FI
+Skutas	o	63.4966	22.8508	Jakobstadsregionen, Österbotten	FI
+Skutebakken	o	58.9723	9.8893	Larvik, Vestfold fylke	NO
+Skutebo	o	58.9715	9.8902	Larvik, Vestfold fylke	NO
+Skutevik	o	60.3000	6.1667	Kvam, Vestland fylke	NO
+Skutle	o	60.6167	6.5000	Voss, Vestland fylke	NO
+Skutnabba	o	63.6404	22.6788	Jakobstadsregionen, Österbotten	FI
+Skutnabba	o	63.6508	23.2258	Jakobstadsregionen, Österbotten	FI
+Skutvika	o	68.0154	15.3319	Hamarøy, Nordland fylke	NO
+Skutviken	o	61.6161	21.6170	Pori, Satakunta	FI		Skuutviiki
+Skuvgi	o	70.1202	28.5726	Nesseby, Finnmark fylke	NO
+Skuvgi	o	70.4686	28.3647	Tana, Finnmark fylke	NO
+Inre Skurholmsfjärden	v	65.5807	22.1843	Luleå kommun	SE
+Lilla Skutviken	v	58.8061	17.6706	Trosa-Vagnhärad, Trosa kommun	SE
+Lilla Skutviken	v	59.4073	18.3434	Vaxholm, Vaxholms kommun	SE
+Norra Skutehamn	v	58.3431	11.3424	Askum, Sotenäs kommun	SE
+Skuckuviken	v	61.6147	14.1637	Mora kommun	SE
+Skuckuviken	v	62.8054	14.5111	Berg, Bergs kommun	SE
+Skudoluokta	v	66.7196	18.7924	Jokkmokk, Jokkmokks kommun	SE
+Skuffen	v	58.2269	11.5758	Morlanda, Orust kommun	SE
+Skuggeboviken	v	57.2156	14.3819	Nydala, Värnamo kommun	SE
+Skuggetorpsviken	v	58.9173	12.2123	Steneby, Bengtsfors kommun	SE
+Skulerinnaren	v	58.4521	12.5670	Vänersnäs, Vänersborgs kommun	SE
+Skulevik	v	58.4227	11.6042	Foss, Munkedals kommun	SE
+Skulhålsviken	v	62.8978	14.9643	Bodsjö, Bräcke kommun	SE
+Skumbukterna	v	58.9034	10.9865	Tjärnö, Strömstads kommun	SE
+Skummarskroken	v	62.5389	17.8798	Häggdånger, Härnösands kommun	SE
+Skummevik	v	56.7659	15.2379	Lessebo kommun	SE
+Skummevik	v	57.1295	15.1429	Nottebäck, Uppvidinge kommun	SE
+Skumvik	v	56.5653	15.7037	Vissefjärda, Emmaboda kommun	SE
+Skurholmsfjärden	v	65.5869	22.1754	Luleå kommun	SE
+Skurklev	v	57.9742	16.7365	Loftahammar, Västerviks kommun	SE
+Skurufjärden	v	62.8560	15.2705	Revsund, Bräcke kommun	SE
+Skurusundet	v	59.3131	18.2216	Boo, Nacka kommun	SE
+Skurusundet	v	59.3255	18.2200	Boo, Nacka kommun	SE
+Skurusundet	v	59.5066	16.8781	Ängsö, Västerås kommun	SE
+Skuruviken	v	62.8484	15.2596	Revsund, Bräcke kommun	SE
+Skutebackbukten	v	58.6260	11.2673	Tanum, Tanums kommun	SE
+Skutebacke lera	v	58.4328	11.5810	Bro, Lysekils kommun	SE
+Skutebackesand	v	58.4875	11.3359	Svenneby, Tanums kommun	SE
+Skuteveken	v	57.4031	16.6554	Misterhult, Oskarshamns kommun	SE
+Skutevik	v	57.0408	16.5683	Mönsterås kommun	SE
+Skutevik	v	58.2724	11.6852	Torp, Orust kommun	SE
+Skutevik	v	58.3248	11.8140	Herrestad, Uddevalla kommun	SE
+Skutevik	v	58.3538	11.4229	Lyse, Lysekils kommun	SE
+Skutevik	v	58.4250	11.2679	Askum, Sotenäs kommun	SE
+Skutevikarna	v	58.3834	11.3750	Askum, Sotenäs kommun	SE
+Skuteviken	v	58.3978	12.5147	Vänersnäs, Vänersborgs kommun	SE
+Skuteviken	v	58.7428	11.2455	Tanum, Tanums kommun	SE
+Skuthamn	v	59.0073	13.9562	Amnehärad, Gullspångs kommun	SE
+Skuthamnshålet	v	64.6834	21.2239	Skellefteå kommun	SE
+Skuthamnsviken	v	65.2772	21.4964	Piteå kommun	SE
+Skutholmsviken	v	59.4887	16.4815	Rytterne, Västerås kommun	SE
+Skuthällviken	v	63.7525	15.7308	Ström, Strömsunds kommun	SE
+Skuthålet	v	58.9646	18.5570	Ornö, Haninge kommun	SE
+Skutloppet	v	58.1122	11.4192	Morlanda, Orust kommun	SE
+Skutrevik	v	56.6122	15.6243	Vissefjärda, Emmaboda kommun	SE
+Skutstad	v	60.8535	14.0692	Venjan, Mora kommun	SE
+Skutsundet	v	60.4623	18.1082	Hållnäs, Tierps kommun	SE
+Skutten	v	57.8899	16.6285	Loftahammar, Västerviks kommun	SE
+Skutterösundet	v	59.4648	16.3904	Tumbo, Eskilstuna kommun	SE
+Skutvik	v	57.5001	16.7365	Misterhult, Oskarshamns kommun	SE
+Skutvik	v	57.8879	16.5624	Lofta, Västerviks kommun	SE
+Skutvik	v	58.7572	17.4669	Bälinge, Nyköpings kommun	SE
+Skutviken	v	57.6516	11.7911	Styrsö, Göteborgs kommun	SE
+Skutviken	v	57.8463	16.5330	Lofta, Västerviks kommun	SE
+Skutviken	v	58.5028	16.9556	Jonsberg, Norrköpings kommun	SE
+Skutviken	v	58.5776	16.7877	Häradshammar, Norrköpings kommun	SE
+Skutviken	v	58.7715	17.8581	Torö, Nynäshamns kommun	SE
+Skutviken	v	58.9251	18.1676	Utö, Haninge kommun	SE
+Skutviken	v	59.0062	13.9558	Amnehärad, Gullspångs kommun	SE
+Skutviken	v	59.2968	18.2770	Nacka kommun	SE
+Skutviken	v	59.3715	18.3914	Värmdö, Vaxholms kommun	SE
+Skutviken	v	59.4550	18.5259	Ljusterö, Österåkers kommun	SE
+Skutviken	v	59.5051	18.4951	Österåker, Österåkers kommun	SE
+Skutviken	v	59.5612	18.6733	Ljusterö, Österåkers kommun	SE
+Skutviken	v	60.1437	18.7900	Singö, Norrtälje kommun	SE
+Skutviken	v	60.4782	15.8278	Stora Skedvi, Säters kommun	SE
+Skutviken	v	60.4829	15.6610	Vika, Falu kommun	SE
+Skutviken	v	60.5371	15.7037	Vika, Falu kommun	SE
+Skutviken	v	61.8180	17.3497	Rogsta, Hudiksvalls kommun	SE
+Skutviken	v	61.8590	17.3258	Harmånger, Nordanstigs kommun	SE
+Skutviken	v	62.9427	18.4751	Nordingrå, Kramfors kommun	SE
+Skutviken	v	65.5934	22.1473	Luleå kommun	SE
+Skutvikhålet	v	63.6942	20.9093	Holmön, Umeå kommun	SE
+Skutvraksviken	v	62.1983	17.6814	Njurunda, Sundsvalls kommun	SE
+Stora Skutviken	v	58.8042	17.6697	Trosa-Vagnhärad, Trosa kommun	SE
+Stora Skutviken	v	59.4082	18.3354	Vaxholm, Vaxholms kommun	SE
+Södra Skutehamn	v	58.3396	11.3412	Askum, Sotenäs kommun	SE

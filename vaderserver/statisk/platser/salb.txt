@@ -1,0 +1,67 @@
+Salbohed	T	59.9098	16.3472	Sala kommun	SE
+Salbris	T	47.4242	2.0512	Centre-Val de Loire	FR	5810
+Salbert	T	47.6696	6.8127	Bourgogne-Franche-Comté	FR	2262
+Salbertrand	T	45.0735	6.8874	Piedmont	IT	467
+Salbergstjärnen	s	64.5883	19.8748	Burträsk, Skellefteå kommun	SE
+Salbobäcken	a	59.8033	14.9238	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salbosjön	s	59.8452	14.9041	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salbäcken	a	58.3665	16.3244	Ringarum, Valdemarsviks kommun	SE
+Stora Salbosjön	s	59.9724	18.4385	Ununge, Norrtälje kommun	SE
+Sälbergsån	a	60.7190	13.3815	Malung, Malung-Sälens kommun	SE
+Sälbäcken	a	60.4857	15.0693	Gagnef, Gagnefs kommun	SE
+Sälbäcken	a	60.5371	15.1872	Gagnef, Gagnefs kommun	SE
+Sälbäcken	a	60.8238	13.8528	Malung, Malung-Sälens kommun	SE
+Sälbäcken	a	60.9047	13.7880	Venjan, Mora kommun	SE
+Sälbäcken	a	61.8491	14.1768	Lillhärdal, Härjedalens kommun	SE
+Sålbåk	s	66.7008	17.5525	Arjeplog, Arjeplogs kommun	SE
+Sålbåkjávre	s	66.5434	18.5834	Jokkmokk, Jokkmokks kommun	SE
+Sålbåkjågåsj	a	66.5725	18.5639	Jokkmokk, Jokkmokks kommun	SE
+Sålbåkjågåsj	s	66.5731	18.5550	Jokkmokk, Jokkmokks kommun	SE
+Salbakkelva	a	62.9762	7.2083	Hustadvika, Møre og Romsdal	NO
+Salbergsbekken	a	63.8535	11.3956	Inderøy, Trøndelag fylke	NO
+Salbergtjernet	s	60.5392	12.1448	Grue, Innlandet fylke	NO
+Salbergvatnet	s	66.8936	15.7125	Saltdal, Nordland fylke	NO
+Salbmejohka	a	69.5700	21.8067	Kvænangen, Troms fylke	NO
+Salbotnelva	a	62.6779	8.2460	Molde, Møre og Romsdal	NO
+Salbottjern	s	60.4332	10.1467	Ringerike, Buskerud	NO
+Salbotvatnet	s	59.1203	9.7821	Porsgrunn, Telemark fylke	NO
+Salbuelva	a	60.9663	5.2672	Gulen, Vestland fylke	NO
+Salbutjørna	s	61.2247	5.1997	Hyllestad, Vestland fylke	NO
+Salbuvikvatnet	s	64.0509	10.1012	Åfjord, Trøndelag fylke	NO
+Salbacken	o	59.2779	16.1519	Öja, Eskilstuna kommun	SE
+Salberg	o	62.9282	18.3812	Nordingrå, Kramfors kommun	SE
+Salberg	o	63.5825	19.1842	Gideå, Örnsköldsviks kommun	SE
+Salberg	o	64.5703	19.9002	Burträsk, Skellefteå kommun	SE
+Salberg	o	65.5861	21.0969	Älvsby, Älvsbyns kommun	SE
+Salberga	o	59.6460	18.2228	Kårsta, Vallentuna kommun	SE
+Salberga	o	59.9277	16.5826	Sala kommun	SE
+Salberga	o	60.4642	17.7650	Österlövsta, Tierps kommun	SE
+Salberget	o	58.3877	15.3069	Viby, Mjölby kommun	SE
+Salberget	o	59.2237	12.9102	Kila, Säffle kommun	SE
+Salberget	o	64.5667	19.9167	Skellefteå kommun	SE
+Salbergstorp	o	58.5690	11.9122	Färgelanda kommun	SE
+Salbergstorp	o	59.1099	17.9794	Västerhaninge, Haninge kommun	SE
+Salbjörke	o	59.3447	16.7199	Kjula, Eskilstuna kommun	SE
+Salbjörkstorp	o	59.3462	16.7302	Kjula, Eskilstuna kommun	SE
+Salbo	o	58.5399	12.3200	Brålanda, Vänersborgs kommun	SE
+Salbo	o	59.8092	14.9103	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salboborn	o	59.8259	14.9285	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salboheden	o	58.5341	12.3555	Brålanda, Vänersborgs kommun	SE
+Salbohult	o	59.8036	14.9114	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salby	o	59.3297	17.2312	Toresund, Strängnäs kommun	SE
+Salby	o	59.6486	18.2157	Kårsta, Vallentuna kommun	SE
+Sälberget	o	60.3497	14.5593	Nås, Vansbro kommun	SE
+Sälbo	o	61.2337	13.2174	Transtrand, Malung-Sälens kommun	SE
+Sälbod	o	61.3812	13.4863	Älvdalen, Älvdalens kommun	SE
+Sälbäck	o	60.9667	14.4500	Mora kommun	SE
+Västra Salbofall	o	59.7905	14.9166	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Sälboda	o	59.7548	12.5376	Gunnarskog, Arvika kommun	SE
+Östra Salbofall	o	59.8111	14.9499	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Östra Sälboda	o	59.7545	12.5493	Gunnarskog, Arvika kommun	SE
+Salbostad	o	58.1805	8.0860	Kristiansand, Agder fylke	NO
+Salbu	o	61.2238	5.2028	Hyllestad, Vestland fylke	NO
+Salby	o	55.4935	10.6578	Kerteminde Kommune, Syddanmark	DK
+Salboströmmen	v	58.3556	12.6356	Ås, Grästorps kommun	SE
+Salbotjärnen	v	59.8179	14.9200	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Salbäcksviken	v	58.3689	16.3222	Ringarum, Valdemarsviks kommun	SE
+Sålboten	v	63.2854	15.0857	Lit, Östersunds kommun	SE

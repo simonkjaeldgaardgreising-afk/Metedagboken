@@ -1,0 +1,152 @@
++
+Șanț	T	47.4500	24.9000	Bistrița-Năsăud	RO	2909
+Santiago de Chile	T	-33.4569	-70.6483	Región Metropolitana de Santiago	CL	4837295	Santiago
+Santo Domingo	T	18.4719	-69.8923	Nacional	DO	2201941
+Santa Cruz de la Sierra	T	-17.7863	-63.1812	Santa Cruz	BO	1831434
+Santiago de Querétaro	T	20.5881	-100.3881	Querétaro Arteaga	MX	1594212
+Santiago de los Caballeros	T	19.4504	-70.6908	Santiago	DO	1200000
+Santo Domingo Oeste	T	18.5000	-70.0000	Santo Domingo	DO	701269
+Santo Domingo Este	T	18.4851	-69.8476	Santo Domingo	DO	700000
+Santo André	T	-23.6639	-46.5383	São Paulo	BR	662373
+Santiago de Cuba	T	20.0229	-75.8217	Provincia de Santiago de Cuba	CU	555865
+Santa Marta	T	11.2386	-74.1943	Magdalena	CO	499192
+Santo Domingo de los Colorados	T	-0.2537	-79.1763	Santo Domingo de los Tsáchilas	EC	458580
+Santos	T	-23.9608	-46.3336	São Paulo	BR	418608
+Santa Fe	T	-31.6488	-60.7087		AR	391164
+Santarém	T	-2.4431	-54.7083	Pará	BR	360871
+Santa Ana	T	33.7456	-117.8678	Kalifornien	US	310227
+Santa Catarina	T	25.6732	-100.4581	Nuevo León	MX	304052
+Santol	T	15.1622	120.5675	Centrala Luzon	PH	298976
+Santa Teresa del Tuy	T	10.2329	-66.6647	Miranda	VE	278890
+Santa Maria	T	-29.6842	-53.8069	Rio Grande do Sul	BR	271735
+Santiago del Estero	T	-27.8005	-64.2629		AR	252192
+Santiago de Surco	T	-12.1359	-77.0074	Lima	PE	251648
+Santa Clara	T	22.4071	-79.9658	Provincia de Villa Clara	CU	250512
+Sant Martí	T	41.4181	2.1993	Katalonien	ES	235719
+Santa Luzia	T	-19.7697	-43.8514	Minas Gerais	BR	219132
+Santa Rosa	T	14.3122	121.1114	Calabarzon	PH	216650
+Santa Cruz de Tenerife	T	28.4682	-16.2546	Kanarieöarna	ES	211359
+Santa Bárbara d'Oeste	T	-22.7536	-47.4136	São Paulo	BR	189456
+Santa Anita - Los Ficus	T	-12.0505	-76.9733	Lima	PE	184614
+Sants-Montjuїc	T	41.3726	2.1546	Katalonien	ES	183120	Sants-Montjuïc
+Santa Clarita	T	34.3917	-118.5426	Kalifornien	US	182371
+Santa Rosa	T	38.4405	-122.7144	Kalifornien	US	178127
+Santa Ana	T	13.9883	-89.5568	Santa Ana department	SV	176661
+Santander	T	43.4659	-3.8049	Kantabrien	ES	173635
+Santana de Parnaíba	T	-23.4442	-46.9178	São Paulo	BR	163787
+Santa Rita	T	-7.1139	-34.9781	Paraíba	BR	149910
+Sant Andreu	T	41.4354	2.1898	Katalonien	ES	142598
+Santa Cruz do Sul	T	-29.7175	-52.4258	Rio Grande do Sul	BR	138270
+Santo António	T	22.2021	113.5439	Guangdong	CN	129800
+Santa Cruz	T	14.6000	120.9833	National Capital Region	PH	126735
+Santa Clara	T	37.3541	-121.9552	Kalifornien	US	126215
+Santa Tecla	T	13.6774	-89.2833	La Libertad Department	SV	124694
+Santa Coloma de Gramenet	T	41.4515	2.2081	Katalonien	ES	118821
+Santana	T	-0.0382	-51.1748	Amapá	BR	118803
+Santa Maria	T	-16.0310	-48.0293	Federala distrikt	BR	116622
+Santana	T	-23.4903	-46.6387	São Paulo	BR	115689
+Santa Lucía Cotzumalguapa	T	14.3351	-91.0234	Escuintla	GT	112780
+Santo Antônio de Jesus	T	-12.9689	-39.2614	Bahia	BR	109791
+Santiago	T	16.6881	121.5487	Cagayandalen	PH	108414
+Santa Cruz	T	14.2814	121.4161	Calabarzon	PH	108145
+Santa Maria	T	34.9530	-120.4357	Kalifornien	US	105093
+Santa Cruz do Capibaribe	T	-7.9575	-36.2047	Pernambuco	BR	104854
+Santa Rosa	T	-36.6162	-64.2899	La Pampa	AR	102860
+Santiago de Compostela	T	42.8805	-8.5457	Galicien	ES	99536
+Santander de Quilichao	T	3.0097	-76.4850	Cauca	CO	99354
+Santa Cruz de Yojoa	T	14.9809	-87.8909	Departamento de Cortés	HN	97848
+Santa Monica	T	34.0195	-118.4914	Kalifornien	US	93220
+Santa Barbara	T	34.4208	-119.6982	Kalifornien	US	91842
+Santa Fe	T	35.6870	-105.9378	New Mexico	US	87505
+Santo Amaro	T	-23.6454	-46.7039	São Paulo	BR	85349
+Santa Inês	T	-3.6667	-45.3800	Maranhão	BR	85014
+Sant Boi de Llobregat	T	41.3436	2.0366	Katalonien	ES	82428
+Lagoa Santa	T	-19.6301	-43.9009	Minas Gerais	BR	81299
+Santa Cecilia	T	-23.5318	-46.6529	São Paulo	BR	80972
+Santa Catarina Pinula	T	14.5705	-90.4993	Guatemala	GT	80582
+Sant Cugat del Vallès	T	41.4706	2.0861	Katalonien	ES	79253
+Santa Cruz del Quiché	T	15.0299	-91.1488	Departamento del Quiché	GT	78279
+Santo Ângelo	T	-28.2992	-54.2631	Rio Grande do Sul	BR	77568
+Santa Rosa	T	-27.8708	-54.4814	Rio Grande do Sul	BR	77519
+Santa Cruz de Barahona	T	18.2086	-71.1007	Barahona	DO	77160
+Sant'Ana do Livramento	T	-30.8908	-55.5328	Rio Grande do Sul	BR	76321
+Santo Antônio do Descoberto	T	-15.9397	-48.2550	Goiás	BR	75829
+Santa Lucía	T	27.9117	-15.5407	Kanarieöarna	ES	71863
+Santa Isabel do Pará	T	-1.2986	-48.1606	Pará	BR	71837
+Santa María Chimalhuacán	T	19.4215	-98.9504	Mexiko	MX	70519
+Santa Cruz de Mara	T	10.7927	-71.6851	Zulia	VE	69781
+Santo Domingo Tehuantepec	T	16.3246	-95.2410	Oaxaca	MX	67739
+Santa Cruz Xoxocotlán	T	17.0296	-96.7352	Oaxaca	MX	67086
+Santa Cruz	T	15.7654	119.9092	Centrala Luzon	PH	66647
+Santa Cruz	T	36.9741	-122.0308	Kalifornien	US	64220
+Santiago	T	-13.5273	-71.9843	Cusco	PE	64075
+Santa Lucía	T	-31.5405	-68.4979	San Juan	AR	62697
+Santo Amaro	T	-12.5467	-38.7119	Bahia	BR	60131
+Santutxu	T	43.2535	-2.9161	Baskien	ES	60000
+Santo Tomé	T	-31.6627	-60.7653	Santa Fe	AR	59072
+Santa Rosa de Cabal	T	4.8689	-75.6219	Risaralda	CO	57928
+Santee	T	32.8384	-116.9739	Kalifornien	US	57787
+Santa Luzia	T	-3.9633	-45.6583	Maranhão	BR	57635
+Santo Tomas	T	14.1079	121.1414	Calabarzon	PH	57438
+Santiago Teyahualco	T	19.6589	-99.1247	Mexiko	MX	53684
+Santa Isabel	T	-23.3156	-46.2214	São Paulo	BR	53174
+Santo Estêvão	T	-12.4303	-39.2514	Bahia	BR	52276
+Santiago	T	-29.1917	-54.8672	Rio Grande do Sul	BR	48938
+Santa Ana Chiautempan	T	19.3066	-98.1877	Tlaxcala	MX	48030
+Santangpu	T	27.4056	111.9869	Hunan	CN	48000
+Santana do Ipanema	T	-9.3783	-37.2453	Alagoas	BR	47397
+Santa Ana	T	15.0955	120.7670	Centrala Luzon	PH	47158
+Sant Gervasi - Galvany	T	41.3975	2.1430	Katalonien	ES	47043
+Santurtzi	T	43.3284	-3.0325	Baskien	ES	46978
+Santa Cruz do Rio Pardo	T	-22.8989	-49.6325	São Paulo	BR	46442
+Santa Bárbara	T	7.8135	-71.1779	Barinas	VE	45808
+Santo Domingo	T	22.5867	-80.2426	Provincia de Villa Clara	CU	45476
+Santiago de Veraguas	T	8.1000	-80.9833	Veraguas	PA	45355
+Santana do Paraíso	T	-19.3636	-42.5686	Minas Gerais	BR	44800
+Santo Antônio da Platina	T	-23.2950	-50.0772	Paraná	BR	44369
+Santa Quitéria	T	-4.3319	-40.1567	Ceará	BR	43711
+Santo Antônio de Pádua	T	-21.5394	-42.1803	Rio de Janeiro	BR	43686
+Santo Antônio da Patrulha	T	-29.8175	-50.5197	Rio Grande do Sul	BR	42947
+Sant Feliu de Llobregat	T	41.3833	2.0500	Katalonien	ES	42919
+Santa Maria da Boa Vista	T	-8.8078	-39.8256	Pernambuco	BR	42782
+Santa Helena	T	-2.2311	-45.3000	Maranhão	BR	42483
+Santos Dumont	T	-21.4567	-43.5525	Minas Gerais	BR	42406
+Santa Elena	T	-2.2265	-80.8581		EC	42214
+Santyoku	T	37.4406	129.1708	Gangwon-do	KR	42145
+Santa Rosa	T	-3.4557	-79.9637	El Oro	EC	41816
+Santa Maria de Jetibá	T	-20.0275	-40.7434	Espírito Santo	BR	41636
+Santo António dos Olivais	T	40.2180	-8.4052	Coimbra	PT	41150
+Sants	T	41.3743	2.1383	Katalonien	ES	40831
+Santa Rita do Sapucaí	T	-22.2522	-45.7033	Minas Gerais	BR	40635
+Santa Rosalía de Camargo	T	27.6789	-105.1716	Chihuahua	MX	40221
+Santa Maria da Vitória	T	-13.3881	-44.1987	Bahia	BR	39775
+Santo Ovídio	T	41.1138	-8.6023	Porto	PT	38544
+Santa Helena de Goiás	T	-17.8136	-50.5969	Goiás	BR	38492
+Sant Antoni	T	41.3786	2.1594	Katalonien	ES	38182
+Santa Rosa de Osos	T	6.6474	-75.4603	Antioquia	CO	37864
+Santaluz	T	-11.2558	-39.3747	Bahia	BR	37834
+Santa Cruz	T	-6.2294	-36.0228	Rio Grande do Norte	BR	37313
+Santos Lugares	T	-34.6031	-58.5407	Buenos Aires	AR	37267
+Santa Rita	T	-3.1390	-44.3252	Maranhão	BR	37035
+Santa Teresa	T	19.8450	-99.2333	Mexiko	MX	36845
+Santiago	T	25.4260	-100.1540	Nuevo León	MX	36840
+Sant Adrià de Besòs	T	41.4307	2.2186	Katalonien	ES	36669
+Santa Teresa	T	-22.9177	-43.1881	Rio de Janeiro	BR	35873
+Santa Ana	T	7.6429	-72.2764	Táchira	VE	35452
+Santiago de las Vegas	T	22.9700	-82.3869	Havana	CU	35241
+Santa Cruz	T	-34.6388	-71.3658	Región de O'Higgins	CL	34914
+Santa Fé do Sul	T	-20.2111	-50.9258	São Paulo	BR	34794
+Santa Cruz del Sur	T	20.7155	-77.9955	Camagüey	CU	34601
+Sant'Antimo	T	40.9422	14.2348	Kampanien	IT	33561
+Santiago Atitlán	T	14.6382	-91.2290	Departamento de Sololá	GT	33309
+Santana do Acaraú	T	-3.4606	-40.2122	Ceará	BR	32654
+Santa Rosa Beach	T	30.3960	-86.2288	Florida	US	32459
+Santana do Araguaia	T	-9.3350	-50.3500	Pará	BR	32413
+Sant Joan Despí	T	41.3672	2.0574	Katalonien	ES	32030
+Santo Antônio do Tauá	T	-1.1519	-48.1294	Pará	BR	31918
+Santa Rita	T	10.5364	-71.5110	Zulia	VE	31810
+Santa Pola	T	38.1917	-0.5658	Valencia	ES	31760
+Santa Maria Capua Vetere	T	41.0816	14.2534	Kampanien	IT	31743
+Santa Eulària des Riu	T	38.9846	1.5341	Balearerna	ES	31314
+Santa Paula	T	34.3542	-119.0593	Kalifornien	US	30546
+Santa Bárbara	T	-19.9594	-43.4153	Minas Gerais	BR	30466

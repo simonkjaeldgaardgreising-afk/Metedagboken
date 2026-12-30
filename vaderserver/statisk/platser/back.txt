@@ -1,0 +1,279 @@
++
+Bäck	a	53.9291	14.1077	Mecklenburg-Vorpommern	DE
+Back	o	57.7927	15.7987	Södra Vi, Vimmerby kommun	SE
+Back	o	57.9577	15.8150	Horn, Kinda kommun	SE
+Back	o	58.0253	16.6312	Östra Ed, Valdemarsviks kommun	SE
+Back	o	58.0286	16.5673	Västra Ed, Västerviks kommun	SE
+Back	o	58.0306	16.3685	Västra Ed, Västerviks kommun	SE
+Back	o	58.0696	16.6423	Östra Ed, Valdemarsviks kommun	SE
+Back	o	58.1463	16.7272	Gryt, Valdemarsviks kommun	SE
+Back	o	58.2147	15.3075	Västra Harg, Mjölby kommun	SE
+Back	o	58.2849	16.3639	Ringarum, Valdemarsviks kommun	SE
+Back	o	58.3034	15.2140	Sya, Mjölby kommun	SE
+Back	o	58.3299	16.4343	Ringarum, Valdemarsviks kommun	SE
+Back	o	58.3366	15.2432	Sya, Mjölby kommun	SE
+Back	o	58.3480	16.6087	Börrum, Söderköpings kommun	SE
+Back	o	58.4181	15.9198	Örtomta, Linköpings kommun	SE
+Back	o	58.4211	15.8456	Askeby, Linköpings kommun	SE
+Back	o	58.4387	16.6000	Skällvik, Söderköpings kommun	SE
+Back	o	58.4655	16.3525	Skönberga, Söderköpings kommun	SE
+Back	o	58.4702	15.4318	Flistad, Linköpings kommun	SE
+Back	o	58.4714	16.4065	Skönberga, Söderköpings kommun	SE
+Back	o	58.5035	16.2797	Drothem, Söderköpings kommun	SE
+Back	o	58.5242	16.0103	Kimstad, Norrköpings kommun	SE
+Back	o	58.5263	16.3965	Tåby, Norrköpings kommun	SE
+Back	o	60.0675	16.5095	Möklinta, Sala kommun	SE
+Back	o	65.6812	22.1018	Nederluleå, Luleå kommun	SE
+Bäck	o	56.1029	15.5461	Aspö, Karlskrona kommun	SE
+Bäck	o	56.7385	13.8771	Hamneda, Ljungby kommun	SE
+Bäck	o	56.8321	16.1489	Åby, Kalmar kommun	SE
+Bäck	o	56.9051	13.4060	Femsjö, Hylte kommun	SE
+Bäck	o	56.9242	14.4133	Hjortsberga, Alvesta kommun	SE
+Bäck	o	57.0384	13.8560	Dannäs, Värnamo kommun	SE
+Bäck	o	57.0838	13.1207	Gryteryd, Gislaveds kommun	SE
+Bäck	o	57.1104	15.4810	Åseda, Uppvidinge kommun	SE
+Bäck	o	57.1988	13.0395	Kalv, Svenljunga kommun	SE
+Bäck	o	57.2159	12.2325	Ås, Varbergs kommun	SE
+Bäck	o	57.2597	13.2684	Håcksvik, Svenljunga kommun	SE
+Bäck	o	57.2922	15.1479	Korsberga, Vetlanda kommun	SE
+Bäck	o	57.3102	12.6533	Gunnarsjö, Varbergs kommun	SE
+Bäck	o	57.4037	12.1361	Fjärås, Kungsbacka kommun	SE
+Bäck	o	57.4111	12.1643	Fjärås, Kungsbacka kommun	SE
+Bäck	o	57.4937	14.1904	Byarum, Vaggeryds kommun	SE
+Bäck	o	57.5983	13.9310	Bondstorp, Vaggeryds kommun	SE
+Bäck	o	57.6719	13.2236	Dannike, Borås kommun	SE
+Bäck	o	57.7831	12.8117	Sandhult, Borås kommun	SE
+Bäck	o	57.7988	14.8353	Flisby, Nässjö kommun	SE
+Bäck	o	57.8216	12.8217	Bredared, Borås kommun	SE
+Bäck	o	57.8521	12.5368	Hemsjö, Alingsås kommun	SE
+Bäck	o	57.9768	15.0559	Torpa, Ydre kommun	SE
+Bäck	o	57.9846	15.6139	Kisa, Kinda kommun	SE
+Bäck	o	58.0055	12.0986	Romelanda, Kungälvs kommun	SE
+Bäck	o	58.0226	14.8310	Linderås, Tranås kommun	SE
+Bäck	o	58.0240	12.1374	Västerlanda, Lilla Edets kommun	SE
+Bäck	o	58.0294	14.9970	Tranås kommun	SE
+Bäck	o	58.0363	15.9912	Oppeby, Kinda kommun	SE
+Bäck	o	58.0993	13.7983	Valstad, Tidaholms kommun	SE
+Bäck	o	58.1530	14.7073	Stora Åby, Ödeshögs kommun	SE
+Bäck	o	58.1574	15.4299	Ulrika, Linköpings kommun	SE
+Bäck	o	58.1626	14.8255	Trehörna, Ödeshögs kommun	SE
+Bäck	o	58.1640	12.9332	Eling, Vara kommun	SE
+Bäck	o	58.2073	15.7279	Vårdnäs, Linköpings kommun	SE
+Bäck	o	58.2284	12.6985	Främmestad, Essunga kommun	SE
+Bäck	o	58.2303	12.4733	Väne-Åsaka, Trollhättan kommun	SE
+Bäck	o	58.2342	15.5268	Nykil, Linköpings kommun	SE
+Bäck	o	58.2881	15.8261	Grebo, Åtvidabergs kommun	SE
+Bäck	o	58.3020	15.5923	Skeda, Linköpings kommun	SE
+Bäck	o	58.3042	15.7669	Vist, Linköpings kommun	SE
+Bäck	o	58.3929	15.3814	Rappestad, Linköpings kommun	SE
+Bäck	o	58.3944	15.2051	Herrberga, Mjölby kommun	SE
+Bäck	o	58.4168	15.3179	Västerlösa, Linköpings kommun	SE
+Bäck	o	58.4758	14.9541	Hagebyhöga, Vadstena kommun	SE
+Bäck	o	58.4953	14.1526	Ransberg, Tibro kommun	SE
+Bäck	o	58.4954	15.1408	Ask, Motala kommun	SE
+Bäck	o	58.6949	14.0268	Bäck, Töreboda kommun	SE
+Bäck	o	58.8982	15.4741	Bo, Hallsbergs kommun	SE
+Bäck	o	59.0104	15.4692	Asker, Örebro kommun	SE
+Bäck	o	59.0189	14.6978	Viby, Laxå kommun	SE
+Bäck	o	59.0736	15.1613	Hallsberg, Hallsbergs kommun	SE
+Bäck	o	59.1104	12.9402	Säffle kommun	SE
+Bäck	o	59.1547	12.7403	Tveta, Säffle kommun	SE
+Bäck	o	59.1707	16.0624	Julita, Katrineholms kommun	SE
+Bäck	o	59.2408	15.0038	Vintrosa, Örebro kommun	SE
+Bäck	o	59.3396	15.5291	Lillkyrka, Örebro kommun	SE
+Bäck	o	59.3660	14.5717	Karlskoga kommun	SE
+Bäck	o	59.4119	13.8586	Väse, Karlstads kommun	SE
+Bäck	o	59.4387	13.7347	Östra Fågelvik, Karlstads kommun	SE
+Bäck	o	59.4506	15.5970	Fellingsbro, Lindesbergs kommun	SE
+Bäck	o	59.4648	15.4357	Frövi, Lindesbergs kommun	SE
+Bäck	o	59.5136	14.2726	Storfors kommun	SE
+Bäck	o	59.6236	13.4811	Nedre Ullerud, Forshaga kommun	SE
+Bäck	o	59.6923	15.7633	Hed, Skinnskattebergs kommun	SE
+Bäck	o	59.7135	13.4988	Övre Ullerud, Forshaga kommun	SE
+Bäck	o	59.8236	18.2856	Fasterna, Norrtälje kommun	SE
+Bäck	o	59.9409	13.2261	Sunne kommun	SE
+Bäck	o	60.4003	17.0209	Hedesunda, Gävle kommun	SE
+Bäck	o	60.4303	15.3340	Stora Tuna, Borlänge kommun	SE
+Bäck	o	60.6512	16.9827	Valbo, Gävle kommun	SE
+Bäck	o	60.8487	15.1205	Rättvik, Rättviks kommun	SE
+Bäck	o	61.1401	14.4382	Våmhus, Mora kommun	SE
+Bäck	o	61.7259	16.9895	Forsa, Hudiksvalls kommun	SE
+Bäck	o	62.6006	17.0468	Indal, Sundsvalls kommun	SE
+Bäck	o	63.1332	14.1795	Hallen, Åre kommun	SE
+Bäck	o	63.2125	18.6923	Nätra, Örnsköldsviks kommun	SE
+Bäck	o	64.0947	20.8868	Bygdeå, Robertsfors kommun	SE
+Bäck	o	64.6053	19.1542	Degerfors, Vindelns kommun	SE
+Bäck	o	65.4653	20.5440	Piteå kommun	SE
+Bäck	o	65.6329	22.1381	Nederluleå, Luleå kommun	SE
+Bäck	o	65.6366	22.2393	Nederluleå, Luleå kommun	SE
+Bäck	o	66.5150	22.9186	Överkalix kommun	SE
+Lilla Bäck	o	57.9067	16.7108	Loftahammar, Västerviks kommun	SE
+Lilla Bäck	o	58.2165	14.9939	Ekeby, Boxholms kommun	SE
+Lilla Bäck	o	58.2317	12.6934	Främmestad, Essunga kommun	SE
+Nedre Bäck	o	57.9996	12.1174	Romelanda, Kungälvs kommun	SE
+Nedre Bäck	o	64.5398	21.3258	Bureå, Skellefteå kommun	SE
+Norra Bäck	o	56.6827	16.6522	Runsten, Borgholms kommun	SE
+Norra Bäck	o	58.0195	11.6257	Stenkyrka, Tjörns kommun	SE
+Stora Bäck	o	57.5021	12.0494	Tölö, Kungsbacka kommun	SE
+Stora Bäck	o	58.2176	14.9992	Ekeby, Boxholms kommun	SE
+Södra Bäck	o	56.6748	16.6550	Runsten, Borgholms kommun	SE
+Södra Bäck	o	56.9226	14.4032	Hjortsberga, Alvesta kommun	SE
+Södra Bäck	o	57.9914	11.6853	Stenkyrka, Tjörns kommun	SE
+Västra Bäck	o	57.2574	13.2511	Håcksvik, Svenljunga kommun	SE
+Östra-Bäck	o	57.2570	13.2627	Håcksvik, Svenljunga kommun	SE
+Övre Bäck	o	64.5118	21.2207	Lövånger, Skellefteå kommun	SE
+Övre Bäck	o	64.5150	21.2522	Bureå, Skellefteå kommun	SE
+Back	o	62.1183	21.5139	Sydösterbotten, Österbotten	FI
+Back	o	63.1167	22.6667	Seinäjoki, Södra Österbotten	FI
+Back	o	63.3763	22.6721	Jakobstadsregionen, Österbotten	FI
+Bäck	o	63.7333	23.0167	Jakobstadsregionen, Österbotten	FI
+Bäckefors	T	58.8094	12.1641	Bengtsfors kommun	SE	709
+Backaryd	T	56.3457	15.1470	Ronneby kommun	SE
+Bäckaskog	T	56.0474	14.3372	Kristianstads kommun	SE
+Backnang	T	48.9474	9.4372	Baden-Württemberg	DE	38818
+Bačka Palanka	T	45.2497	19.3966	Vojvodina	RS	29449
+Back Mountain	T	41.3359	-75.9963	Pennsylvania	US	26973
+Back Bay	T	42.3501	-71.0870	Massachusetts	US	17577
+Bačka Topola	T	45.8152	19.6318	Vojvodina	RS	16154
+Bačko Petrovo Selo	T	45.7068	20.0793	Vojvodina	RS	8959
+Bäckby	T	60.2950	25.0230	Nyland	FI	7974	Viertola
+Bački Petrovac	T	45.3606	19.5917	Vojvodina	RS	7229
+Back of the Hill	T	42.3293	-71.1110	Massachusetts	US	6272
+Bačko Gradište	T	45.5327	20.0308	Vojvodina	RS	5764
+Bački Breg	T	45.9203	18.9294	Vojvodina	RS	1770
+Backworth	T	55.0423	-1.5278	England	GB	1399
+Backiling	T	18.2865	121.5855	Cagayandalen	PH	1259
+Baćkowice	T	50.7919	21.2321	Święty Krzyż	PL	540
+Backbarrow	T	54.2555	-2.9882	England	GB	512
+Back-Annatjärnen	s	60.5984	13.5121	Malung, Malung-Sälens kommun	SE
+Back-Månsbäcken	a	62.5977	13.5759	Hede, Härjedalens kommun	SE
+Back-Olabäcken	a	61.0089	12.8671	Lima, Malung-Sälens kommun	SE
+Back-Olovtjärnen	s	61.2622	13.5983	Älvdalen, Älvdalens kommun	SE
+Back-Rolftjärnen	s	61.6113	12.8517	Särna, Älvdalens kommun	SE
+Backa göl	s	56.6703	15.3229	Ljuder, Lessebo kommun	SE
+Backabäcken	a	61.6790	16.1249	Järvsö, Ljusdals kommun	SE
+Backadammen	s	58.2398	14.1913	Norra Fågelås, Hjo kommun	SE
+Backagöl	s	56.7920	15.2624	Lessebo kommun	SE
+Backagölen	s	57.0882	13.0239	Krogsered, Falkenbergs kommun	SE
+Backagölen	s	57.2725	15.0138	Bäckaby, Vetlanda kommun	SE
+Backahögstertjärnet	s	60.7724	12.6279	Södra Finnskoga, Torsby kommun	SE
+Backasjön	s	56.6423	13.0677	Tönnersjö, Halmstads kommun	SE
+Backasjön	s	58.9876	16.1528	Östra Vingåker, Katrineholms kommun	SE
+Backatjärnskanalen	a	59.8740	13.1889	Sunne kommun	SE
+Backaån	a	58.8588	15.6648	Regna, Finspångs kommun	SE
+Backbodbäcken	a	62.5004	16.3017	Torp, Ånge kommun	SE
+Backbytjärnen	s	60.6772	13.7213	Malung, Malung-Sälens kommun	SE
+Backbäcken	a	59.7402	13.2329	Östra Ämtervik, Sunne kommun	SE
+Backbäcken	a	59.9431	13.7848	Norra Råda, Hagfors kommun	SE
+Backbäcken	a	60.1276	12.7554	Lekvattnet, Torsby kommun	SE
+Backbäcken	a	62.4553	14.1209	Klövsjö, Bergs kommun	SE
+Backbäcken	a	62.5405	14.0988	Klövsjö, Bergs kommun	SE
+Backbäcken	a	62.7062	16.8767	Liden, Sundsvalls kommun	SE
+Backebäcken	a	57.1075	13.8731	Forsheda, Värnamo kommun	SE
+Backebäcken	a	58.8627	12.1952	Ödskölt, Bengtsfors kommun	SE
+Backebäcken	a	58.9762	12.1290	Ärtemark, Bengtsfors kommun	SE
+Backegårds göl	s	57.3064	15.9211	Mörlunda, Hultsfreds kommun	SE
+Backemotjärnen	s	60.1632	12.5357	Lekvattnet, Torsby kommun	SE
+Backesjön	s	63.8150	16.4079	Fjällsjö, Strömsunds kommun	SE
+Backesjönoret	a	63.8059	16.4132	Fjällsjö, Strömsunds kommun	SE
+Backestjärnen	s	62.4791	16.2989	Torp, Ånge kommun	SE
+Backetjärnen	s	58.7099	11.7085	Krokstad, Munkedals kommun	SE
+Backetjärnen	s	58.7724	11.6152	Naverstad, Tanums kommun	SE
+Backetjärnen	s	59.2215	12.9427	Bro, Säffle kommun	SE
+Backetjärnen	s	62.5259	17.6353	Hässjö, Timrå kommun	SE
+Backetjärnet	s	58.7972	11.9199	Rölanda, Dals-Ed kommun	SE
+Backetjärnet	s	59.0689	12.3801	Laxarby, Bengtsfors kommun	SE
+Backeån	a	63.0831	18.2424	Vibyggerå, Kramfors kommun	SE
+Backfäbodtjärnen	s	62.6952	16.8872	Liden, Sundsvalls kommun	SE
+Backgöl	s	56.5809	15.6481	Vissefjärda, Emmaboda kommun	SE
+Backgölen	s	57.5980	15.1029	Hult, Eksjö kommun	SE
+Backholmstjärnen	s	62.3827	14.7905	Överhogdal, Härjedalens kommun	SE
+Backholsbäcken	a	61.0171	13.3519	Lima, Malung-Sälens kommun	SE
+Backkälltjärnen	s	62.3436	13.5953	Hede, Härjedalens kommun	SE
+Backlundsströmmen	a	61.4626	15.4623	Voxna, Ovanåkers kommun	SE
+Backmyrn	s	66.4833	21.0167	Norrbotten	SE
+Backrilles tjärn	s	60.2960	15.1186	Grangärde, Ludvika kommun	SE
+Backrönningsb	a	59.8634	12.2659	Eda kommun	SE
+Backselet	a	64.9560	21.1785	Byske, Skellefteå kommun	SE
+Backsjöarna	s	60.6150	16.2406	Ovansjö, Sandvikens kommun	SE
+Backsjöbäcken	a	62.8814	16.3190	Hällesjö, Bräcke kommun	SE
+Backsjöbäcken	a	63.7229	16.7592	Junsele, Sollefteå kommun	SE
+Backsjöbäcken	a	63.7937	16.8943	Junsele, Sollefteå kommun	SE
+Backsjön	s	59.7951	12.5357	Gunnarskog, Arvika kommun	SE
+Backsjön	s	60.3449	12.5902	Östmark, Torsby kommun	SE
+Backsjön	s	60.4387	12.6101	Östmark, Torsby kommun	SE
+Backsjön	s	60.5441	15.1702	Gagnef, Gagnefs kommun	SE
+Backsjön	s	61.8124	16.4902	Delsbo, Hudiksvalls kommun	SE
+Backsjön	s	62.6667	14.5333	Jämtland	SE
+Backsjön	s	62.8822	16.2978	Hällesjö, Bräcke kommun	SE
+Backsjön	s	63.3280	17.3300	Ed, Sollefteå kommun	SE
+Backsjön	s	63.4374	17.0238	Resele, Sollefteå kommun	SE
+Backsjön	s	63.4527	17.3367	Resele, Sollefteå kommun	SE
+Backsjön	s	63.7308	16.7575	Junsele, Sollefteå kommun	SE
+Backsjön	s	63.7911	16.9340	Junsele, Sollefteå kommun	SE
+Backsjösjön	s	63.3251	18.6251	Själevad, Örnsköldsviks kommun	SE
+Backsjötjärnen	s	64.6718	15.2288	Frostviken, Strömsunds kommun	SE
+Backsjöån	a	62.6800	14.4627	Berg, Bergs kommun	SE
+Backsälsvalen	a	60.7000	13.8000	Dalarna	SE
+Backsälsvallen	a	60.6669	13.8522	Malung, Malung-Sälens kommun	SE
+Backtjärnbäcken	a	63.3804	18.2200	Sidensjö, Örnsköldsviks kommun	SE
+Backtjärnen	s	59.2962	12.8565	Gillberga, Säffle kommun	SE
+Backtjärnen	s	59.9484	13.7833	Norra Råda, Hagfors kommun	SE
+Backtjärnen	s	60.0760	13.7803	Gustav Adolf, Hagfors kommun	SE
+Backtjärnen	s	60.5559	14.7070	Floda, Gagnefs kommun	SE
+Backtjärnen	s	60.7160	15.7657	Svärdsjö, Falu kommun	SE
+Backtjärnen	s	61.0362	13.4430	Transtrand, Malung-Sälens kommun	SE
+Backtjärnen	s	61.0550	15.5733	Rättvik, Rättviks kommun	SE
+Backtjärnen	s	62.0540	14.6566	Älvros, Härjedalens kommun	SE
+Backtjärnen	s	62.4325	16.9521	Selånger, Sundsvalls kommun	SE
+Backtjärnen	s	62.9710	16.0351	Håsjö, Bräcke kommun	SE
+Backtjärnen	s	63.1192	13.7314	Hallen, Åre kommun	SE
+Backtjärnen	s	63.2843	17.8893	Sidensjö, Örnsköldsviks kommun	SE
+Backtjärnen	s	63.2876	14.5784	Ås, Krokoms kommun	SE
+Backtjärnen	s	63.3582	18.1626	Sidensjö, Örnsköldsviks kommun	SE
+Backtjärnen	s	63.3745	18.2165	Sidensjö, Örnsköldsviks kommun	SE
+Backtjärnen	s	63.3856	18.8975	Arnäs, Örnsköldsviks kommun	SE
+Backtjärnen	s	63.9648	15.8349	Ström, Strömsunds kommun	SE
+Backtjärnen	s	66.3122	20.4139	Jokkmokk, Jokkmokks kommun	SE
+Backträsket	s	65.5554	21.2885	Norrfjärden, Piteå kommun	SE
+Backtäktbäcken	a	61.2245	13.1539	Transtrand, Malung-Sälens kommun	SE
+Backtäktsbäcken	a	60.4735	15.6684	Vika, Falu kommun	SE
+Backussjön	s	60.3012	15.6822	Säter, Säters kommun	SE
+Backviken	s	63.2828	14.3192	Rödön, Krokoms kommun	SE
+Backälven	a	59.1661	12.7942	Kila, Säffle kommun	SE
+Backån	a	63.5123	13.2280	Kall, Åre kommun	SE
+Bäckabobäcken	a	57.3779	12.9248	Holsljunga, Svenljunga kommun	SE
+Bäckabäcken	a	63.4627	16.4647	Ramsele, Sollefteå kommun	SE
+Bäckabäcken	a	64.3752	20.8943	Nysätra, Robertsfors kommun	SE
+Bäckafallasjön	s	57.6051	14.6394	Nässjö kommun	SE
+Bäckagylet	s	56.3325	14.8682	Ringamåla, Karlshamns kommun	SE
+Bäckagårdsån	a	57.7384	13.4300	Marbäck, Ulricehamns kommun	SE
+Bäckagölen	s	57.9584	15.2243	Asby, Ydre kommun	SE
+Bäckakanalen	a	56.7044	13.3020	Breared, Halmstads kommun	SE
+Bäckaklovstjärnen	s	62.2189	15.7907	Ramsjö, Ljusdals kommun	SE
+Bäckalilltjärnen	s	61.7719	15.9664	Ljusdal, Ljusdals kommun	SE
+Bäckarforsen	a	64.4112	19.2793	Degerfors, Vindelns kommun	SE
+Bäckarna	a	62.6139	14.0012	Klövsjö, Bergs kommun	SE
+Bäckartjärnen	s	61.7242	16.6948	Delsbo, Hudiksvalls kommun	SE
+Bäckarydsgölen	s	57.3304	14.3020	Nydala, Värnamo kommun	SE
+Bäckasjö	s	58.1041	13.0420	Bråttensby, Herrljunga kommun	SE
+Bäckasjögölen	s	56.3309	15.1687	Backaryd, Ronneby kommun	SE
+Bäckasjön	s	56.3245	15.1688	Backaryd, Ronneby kommun	SE
+Bäckasjön	s	56.4185	14.5528	Kyrkhult, Olofströms kommun	SE
+Bäckasjön	s	58.7225	14.6940	Undenäs, Karlsborgs kommun	SE
+Bäckaskogsgölen	s	57.3800	14.7113	Sävsjö kommun	SE
+Bäckaskogsgölen	s	57.6886	14.7171	Nässjö kommun	SE
+Bäckaskogssjön	s	57.4763	12.8114	Örby, Marks kommun	SE
+Bäckatjärnen	s	62.2236	15.7663	Ramsjö, Ljusdals kommun	SE
+Bäckavabäcken	a	65.9554	22.4466	Råneå, Luleå kommun	SE
+Bäckbobäcken	a	59.9694	12.9760	Sunne kommun	SE
+Bäckbybäcken	a	59.6587	16.4480	Västerås kommun	SE
+Bäckdalsbäcken	a	61.2932	14.3167	Mora kommun	SE
+Bäckdalsbäcken	a	63.3714	13.7265	Alsen, Krokoms kommun	SE
+Bäckdalsbäcken	a	63.7749	14.1377	Föllinge, Krokoms kommun	SE
+Bäckdalsdiket	a	63.5938	14.9721	Gåxsjö, Strömsunds kommun	SE
+Bäckdalstjärnarna	s	62.7986	17.2181	Ljustorp, Timrå kommun	SE
+Bäckdalstjärnen	s	64.4452	14.4985	Frostviken, Strömsunds kommun	SE
+Bäckdrolbäcken	a	63.2339	13.7126	Mörsil, Åre kommun	SE
+Bäckdrolsbäcken	a	63.4378	14.7439	Lit, Östersunds kommun	SE
+Bäckebobäcken	a	57.9852	14.0877	Gustav Adolf, Habo kommun	SE

@@ -1,0 +1,23 @@
+En Nahud	T	12.7000	28.4333	West Kordofan	SD	108008	An Nuhūd
+En Nedjma	T	35.6478	-0.5695	Oran	DZ	51665
+Naqoura	T	33.1181	35.1397	Mohafazat Liban-Sud	LB	24910	En Nâqoûra
+‘En Boqeq	T	31.1994	35.3625	Södra distriktet	IL	1400
+‘En Ayyala	T	32.6290	34.9448	Haifa	IL	1260
+‘En Dor	T	32.6568	35.4164	Norra distriktet	IL	1165
+‘En Ya‘aqov	T	33.0099	35.2308	Norra distriktet	IL	1137
+‘En Karmel	T	32.6769	34.9525	Haifa	IL	922
+‘En HaMifrats	T	32.9031	35.0962	Norra distriktet	IL	873
+‘En Ẕurim	T	31.6946	34.7194	Södra distriktet	IL	863
+‘En HaShofet	T	32.5953	35.1000	Norra distriktet	IL	861
+‘En HaH̱oresh	T	32.3860	34.9396	Centrala distriktet	IL	836
+‘En Ha‘Emeq	T	32.6302	35.0839	Norra distriktet	IL	803
+‘En HaNetsiv	T	32.4715	35.5001	Norra distriktet	IL	749
+‘En Yahav	T	30.6582	35.2375	Södra distriktet	IL	742
+‘En Gedi	T	31.4524	35.3844	Södra distriktet	IL	718
+‘En Gev	T	32.7832	35.6388	Norra distriktet	IL	676
+‘En Hod	T	32.7000	34.9826	Haifa	IL	605
+‘En ‘Iron	T	32.4838	35.0095	Haifa	IL	546
+Lill-En	s	59.9108	13.3840	Sunne kommun	SE
+Stor-En	s	59.9191	13.4147	Norra Råda, Hagfors kommun	SE
+En	o	56.6346	13.8375	Hamneda, Ljungby kommun	SE
+En	o	59.1080	12.1737	Ärtemark, Bengtsfors kommun	SE

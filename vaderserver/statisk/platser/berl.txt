@@ -1,0 +1,72 @@
+Berlin	T	52.5244	13.4105	State of Berlin	DE	3426354
+Berlin Köpenick	T	52.4425	13.5823	State of Berlin	DE	59561
+Berlin-Friedenau	T	52.4713	13.3281	State of Berlin	DE	27998	Friedenau
+Berlare	T	51.0333	4.0000	Flandern	BE	13853
+Berlín	T	13.5000	-88.5333	Usulutan	SV	11313
+Berlaar	T	51.1176	4.6584	Flandern	BE	10370
+Berlin	T	44.4687	-71.1851	New Hampshire	US	9367
+Berlin	T	39.7912	-74.9291	New Jersey	US	7590
+Berlin	T	43.9680	-88.9434	Wisconsin	US	5420
+Berla	T	21.5258	81.4784	Chhattisgarh	IN	5165
+Berlin	T	38.3226	-75.2177	Maryland	US	5065
+Berlicum	T	51.6775	5.4000	Noord-Brabant	NL	4250
+Berlaimont	T	50.2015	3.8134	Hauts-de-France	FR	3314
+Berloz	T	50.6983	5.2124	Vallonien	BE	2770
+Berltsum	T	53.2437	5.6510	Friesland	NL	2685
+Berlanga	T	38.2833	-5.8167	Extremadura	ES	2627
+Berliner Vorstadt	T	52.4119	13.0832	Brandenburg	DE	2488
+Berlin	T	42.3812	-71.6370	Massachusetts	US	2422
+Berlim	T	17.0211	-25.0720	Porto Novo	CV	2115
+Berlin	T	39.9206	-78.9578	Pennsylvania	US	2019
+Berlstedt	T	51.0614	11.2429	Thuringia	DE	1718
+Berlingo	T	45.5028	10.0344	Lombardiet	IT	1656
+Berlişte	T	44.9867	21.4631	Caraș-Severin	RO	1326
+Berlingerode	T	51.4577	10.2384	Thuringia	DE	1248
+Berlohy	T	48.9648	24.2484	Ivano-Frankivsk oblast	UA	1238
+Berlyn	T	50.1199	25.0761	Lviv oblast	UA	1128
+Berlanga de Duero	T	41.4656	-2.8615	Kastilien-Leon	ES	1091
+Berlín	T	14.8428	-88.4945	Santa Bárbara Department	HN	1050
+Berlevåg	T	70.8578	29.0864	Finnmark fylke	NO	906
+Berlin	T	40.5612	-81.7943	Ohio	US	898
+Berlinghetto	T	45.5107	10.0410	Lombardiet	IT	885
+Berlinţi	T	48.3105	26.9370	Briceni	MD	781
+Berlín	T	18.9183	-96.9219	Veracruz	MX	781
+Berlin Heights	T	41.3253	-82.4932	Ohio	US	690
+Berlin	T	54.0060	61.1931	Tjeljabinsk	RU	613
+Berlin	T	31.0682	-83.6238	Georgia	US	559
+Berlin	T	54.0352	10.4491	Schleswig-Holstein	DE	520
+Berlanga del Bierzo	T	42.7310	-6.6056	Kastilien-Leon	ES	412
+Berleşti	T	44.9167	23.6667	Gorj	RO	276
+Berlangas de Roa	T	41.6891	-3.8728	Kastilien-Leon	ES	219
+Berlingen	T	50.2389	6.7193	Rheinland-Pfalz	DE
+Berladynka	a	48.3571	29.5220	Vinnytsia oblast	UA
+Berlandstjønn	s	58.6383	8.0706	Froland, Agder fylke	NO
+Berlandstjønna	s	60.5106	5.0698	Askøy, Vestland fylke	NO
+Berle	a	48.9563	4.1529	Marne, Grand Est	FR
+Berle de Captieux	a	44.8761	-0.7776	Gironde, New Aquitaine	FR
+Berle de la Capelle	a	44.8775	-0.7778	Gironde, New Aquitaine	FR
+Berle du Gargouilh	a	45.1171	-0.8390	Gironde, New Aquitaine	FR
+Berlikilen	s	58.8733	8.6157	Åmli, Agder fylke	NO
+Berlikumerwijd	a	53.2320	5.6057	Friesland	NL
+Berlin-Spandauer-Schifffahrtskanal	a	52.5605	13.2312	State of Berlin	DE
+Berlinchener Kanal	a	53.2043	12.4897	Brandenburg	DE
+Berlinchener See	s	53.2208	12.5771	Brandenburg	DE
+Berliner Au	a	54.0218	10.4588	Schleswig-Holstein	DE
+Berliner See	s	53.9232	13.8452	Mecklenburg-Vorpommern	DE
+Berlitjørnane	s	58.8599	8.6184	Åmli, Agder fylke	NO
+Berlė	a	56.1307	24.5604		LT
+Berlin	o	56.2551	13.0127	Munka Ljungby, Ängelholms kommun	SE
+Berlin	o	56.8407	14.7954	Växjö kommun	SE
+Berlin	o	57.8502	14.3475	Skärstad, Jönköpings kommun	SE
+Berlin	o	58.2949	16.2891	Yxnerum, Åtvidabergs kommun	SE
+Berlin	o	58.8091	16.5623	Björkvik, Katrineholms kommun	SE
+Berlin	o	59.3458	17.6182	Ekerö kommun	SE
+Berlin	o	59.4228	17.2088	Överselö, Strängnäs kommun	SE
+Berlin	o	59.5021	17.3513	Veckholm, Enköpings kommun	SE
+Berlineberg	o	58.4438	11.3921	Tossene, Sotenäs kommun	SE
+Berlins	o	62.4805	16.4546	Stöde, Sundsvalls kommun	SE
+Berland	o	60.2500	5.9167	Bjørnafjorden, Vestland fylke	NO
+Berland	o	60.5249	5.0549	Askøy, Vestland fylke	NO
+Berle	o	61.8333	5.1167	Bremanger, Vestland fylke	NO
+Berlinsviken	v	59.3487	17.6154	Ekerö kommun	SE
+Berlinsviken	v	62.4812	16.4557	Stöde, Sundsvalls kommun	SE

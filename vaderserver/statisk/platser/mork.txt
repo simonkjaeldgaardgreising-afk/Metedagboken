@@ -1,0 +1,567 @@
+Mørkhøj	T	55.7259	12.4702	Huvudstadsregionen	DK	10000
+Morki	T	56.4324	48.9990	Marij El	RU	9568
+Morkovice-Slížany	T	49.2473	17.2113	Zlín	CZ	2998
+Mořkov	T	49.5368	18.0597	Moravian-Silesian Region	CZ	2414
+Morkhoven	T	51.1189	4.8188	Flandern	BE	2092
+Mørkøv	T	55.6517	11.5015	Själland	DK	1862
+Morkoyun	T	38.2114	39.8980	Diyarbakır	TR	842
+Morkůvky	T	48.9661	16.8622	Södra Mähren	CZ	529
+Lill-Mörkullan	s	62.9746	14.7029	Näs, Östersunds kommun	SE
+Lilla Mörkatjärnen	s	57.7003	12.6930	Bollebygd, Bollebygds kommun	SE
+Lilla Mörkegöl	s	57.1810	15.9219	Högsby kommun	SE
+Lilla Mörkemalen	s	57.3500	13.4333		SE
+Lilla Mörken	s	57.9631	12.5035	Alingsås kommun	SE
+Lilla Mörkevattnet	s	58.2063	12.0022	Grinneröd, Uddevalla kommun	SE
+Lilla Mörkgölen	s	57.6116	16.4064	Hjorted, Västerviks kommun	SE
+Lilla Mörkgölen	s	57.8543	14.9574	Askeryd, Aneby kommun	SE
+Morkarl-Djupsjön	s	60.7203	14.4586	Siljansnäs, Leksands kommun	SE
+Morkarlstjärnen	s	60.7408	15.3275	Bjursås, Falu kommun	SE
+Morkullen	s	60.3886	14.9691	Gagnef, Gagnefs kommun	SE
+Morkulltjärnen	s	60.6786	13.6323	Malung, Malung-Sälens kommun	SE
+Mörka Agntjärnen	s	57.6326	12.6339	Hyssna, Marks kommun	SE
+Mörka Getsjön	s	58.6940	16.2938	Krokek, Norrköpings kommun	SE
+Mörka göl	s	57.2006	14.2400	Fryele, Värnamo kommun	SE
+Mörka göl	s	57.3494	15.1583	Bäckseda, Vetlanda kommun	SE
+Mörka sjö	s	57.2582	15.2830	Näshult, Vetlanda kommun	SE
+Mörka tjärnen	s	57.3525	12.7971	Öxabäck, Marks kommun	SE
+Mörka tjärnen	s	58.6950	12.2087	Järbo, Färgelanda kommun	SE
+Mörka tärnen	s	58.9787	15.1444	Lerbäck, Askersunds kommun	SE
+Mörka-Per	s	57.3880	12.4040	Horred, Marks kommun	SE
+Mörkabosjö	s	57.9101	12.7252	Skogsbygden, Vårgårda kommun	SE
+Mörkadalsbäcken	a	60.2890	14.1104	Äppelbo, Vansbro kommun	SE
+Mörkagyl	s	56.2518	15.0577	Bräkne-Hoby, Ronneby kommun	SE
+Mörkagölen	s	56.2492	15.7872	Ramdala, Karlskrona kommun	SE
+Mörkagölen	s	56.3836	15.4151	Tving, Karlskrona kommun	SE
+Mörkahålkärret	s	58.3125	14.6488	Västra Tollstad, Ödeshögs kommun	SE
+Mörkakärr	s	57.3724	12.7849	Öxabäck, Marks kommun	SE
+Mörkakärr	s	57.4001	12.4288	Surteby-Kattunga, Marks kommun	SE
+Mörkakärr	s	57.4312	12.7759	Öxabäck, Marks kommun	SE
+Mörkan	s	58.0627	16.1572	Gärdserum, Åtvidabergs kommun	SE
+Mörkarebäcken	a	57.6629	12.4257	Björketorp, Härryda kommun	SE
+Mörkarfjärden	s	59.0685	17.7374	Grödinge, Botkyrka kommun	SE
+Mörkasjön	s	56.3800	15.4955	Tving, Karlskrona kommun	SE
+Mörkasjön	s	56.3887	15.4101	Tving, Karlskrona kommun	SE
+Mörkasjön	s	56.4119	15.4736	Tving, Karlskrona kommun	SE
+Mörkasjön	s	57.3773	12.8692	Öxabäck, Marks kommun	SE
+Mörkasjön	s	57.7856	12.8087	Sandhult, Borås kommun	SE
+Mörkatjärnen	s	57.2843	12.6606	Gunnarsjö, Varbergs kommun	SE
+Mörkatjärnen	s	57.4977	12.3356	Fjärås, Kungsbacka kommun	SE
+Mörkatjärnen	s	57.5885	12.5997	Hyssna, Marks kommun	SE
+Mörkatjärnen	s	57.5957	12.3621	Sätila, Marks kommun	SE
+Mörkatjärnen	s	57.6339	12.5961	Bollebygd, Bollebygds kommun	SE
+Mörkatjärnen	s	57.6497	12.7519	Seglora, Borås kommun	SE
+Mörkatjärnen	s	57.7817	12.5689	Töllsjö, Bollebygds kommun	SE
+Mörkatjärnet	s	57.7403	12.3156	Lerum, Lerums kommun	SE
+Mörkavatten	s	57.5250	12.2777	Fjärås, Kungsbacka kommun	SE
+Mörkavik	s	57.2560	15.3312	Lemnhult, Vetlanda kommun	SE
+Mörkbäcken	a	57.7389	12.3246	Lerum, Lerums kommun	SE
+Mörkbäcken	a	58.1542	16.0650	Gärdserum, Åtvidabergs kommun	SE
+Mörkbäcken	a	61.7762	17.2795	Rogsta, Hudiksvalls kommun	SE
+Mörkdalsbäcken	a	60.5865	12.6739	Södra Finnskoga, Torsby kommun	SE
+Mörke-Malen	s	57.3500	13.4398	Båraryd, Gislaveds kommun	SE
+Mörkebäcken	a	57.4152	13.3663	Ambjörnarp, Tranemo kommun	SE
+Mörkebäcken	a	58.3539	14.2216	Mofalla, Hjo kommun	SE
+Mörkedalsbäcken	a	58.4292	11.4585	Bro, Lysekils kommun	SE
+Mörkegöl	s	56.3463	15.7887	Augerum, Karlskrona kommun	SE
+Mörkegöl	s	57.1211	15.6861	Fagerhult, Högsby kommun	SE
+Mörkegöl	s	57.1478	15.5288	Åseda, Uppvidinge kommun	SE
+Mörkegöl	s	57.1803	15.9298	Högsby kommun	SE
+Mörkegöl	s	57.2292	15.5076	Näshult, Vetlanda kommun	SE
+Mörkegöl	s	57.2705	14.9747	Bäckaby, Vetlanda kommun	SE
+Mörkegöl	s	57.2876	15.0801	Korsberga, Vetlanda kommun	SE
+Mörkegöl	s	57.3087	14.9596	Bäckaby, Vetlanda kommun	SE
+Mörkegöl	s	57.3312	13.2926	Sjötofta, Tranemo kommun	SE
+Mörkegöl	s	57.4344	15.4956	Ökna, Vetlanda kommun	SE
+Mörkegöl	s	57.9742	16.1666	Dalhem, Västerviks kommun	SE
+Mörkekärr	s	57.2559	12.6906	Karl Gustav, Varbergs kommun	SE
+Mörken	s	58.3884	11.8798	Herrestad, Uddevalla kommun	SE
+Mörkerbäcken	a	60.0433	12.8545	Gräsmark, Sunne kommun	SE
+Mörkertjärnen	s	61.5034	13.2448	Särna, Älvdalens kommun	SE
+Mörkerudsbäcken	a	59.9627	13.0331	Sunne kommun	SE
+Mörkerödtjärnen	s	58.8626	11.4463	Lur, Tanums kommun	SE
+Mörkestjärnen	s	59.1805	14.5098	Nysund, Degerfors kommun	SE
+Mörkestjärnsbäcken	a	59.1801	14.4986	Nysund, Degerfors kommun	SE
+Mörkesundet	s	59.5890	11.6945	Töcksmark, Årjängs kommun	SE
+Mörketjärnen	s	57.6727	12.3682	Härryda kommun	SE
+Mörketjärnen	s	57.7186	12.5337	Bollebygd, Bollebygds kommun	SE
+Mörketjärnen	s	57.8958	12.2979	Kilanda, Ale kommun	SE
+Mörketjärnet	s	58.7044	11.6089	Mo, Tanums kommun	SE
+Mörkevatten	s	57.5724	12.2532	Älvsåker, Kungsbacka kommun	SE
+Mörkevattnet	s	57.7659	12.0960	Angered, Göteborgs kommun	SE
+Mörkevattnet	s	58.1307	12.0319	Hjärtum, Lilla Edets kommun	SE
+Mörkfjorden	s	61.6439	12.7513	Särna, Älvdalens kommun	SE
+Mörkgöl	s	57.7662	16.4195	Törnsfall, Västerviks kommun	SE
+Mörkgölen	s	57.2939	15.9467	Mörlunda, Hultsfreds kommun	SE
+Mörkgölen	s	57.5646	14.3558	Malmbäck, Nässjö kommun	SE
+Mörkhultabäcken	a	59.0067	15.3836	Svennevad, Hallsbergs kommun	SE
+Mörklången	s	58.2011	15.1231	Åsbo, Boxholms kommun	SE
+Mörkmobäcken	a	63.2674	16.8270	Helgum, Sollefteå kommun	SE
+Mörknet	s	61.0579	15.0724	Rättvik, Rättviks kommun	SE
+Mörksjön	s	57.2436	15.8481	Fågelfors, Högsby kommun	SE
+Mörksjön	s	57.5640	13.5879	Ljungsarp, Tranemo kommun	SE
+Mörksjön	s	59.1587	17.2754	Gåsinge-Dillnäs, Gnesta kommun	SE
+Mörkskiren	s	58.8872	16.1535	Östra Vingåker, Katrineholms kommun	SE
+Mörktjärn	s	60.0667	15.3500	Dalarna	SE
+Mörktjärnen	s	59.1917	14.6220	Kvistbro, Lekebergs kommun	SE
+Mörktjärnen	s	59.2128	14.6962	Knista, Lekebergs kommun	SE
+Mörktjärnen	s	59.3966	14.1741	Varnum, Kristinehamns kommun	SE
+Mörktjärnen	s	59.5007	12.2147	Silbodal, Årjängs kommun	SE
+Mörktjärnen	s	60.0615	15.3558	Norrbärke, Smedjebackens kommun	SE
+Mörktjärnen	s	60.0929	16.0385	Norberg, Norbergs kommun	SE
+Mörktjärnen	s	60.4701	14.3400	Järna, Vansbro kommun	SE
+Mörktjärnen	s	61.2881	14.0175	Älvdalen, Älvdalens kommun	SE
+Mörkviken	s	57.3959	16.3717	Misterhult, Oskarshamns kommun	SE
+Mörkängestjärnen	s	60.7913	15.8598	Svärdsjö, Falu kommun	SE
+Mörkån	a	60.6688	14.8312	Leksand, Leksands kommun	SE
+Mörkåsbäcken	a	60.8027	13.7239	Malung, Malung-Sälens kommun	SE
+Mörkåsbäcken	a	62.0974	17.0386	Gnarp, Nordanstigs kommun	SE
+Mörkåstjärnen	s	60.8039	13.7299	Malung, Malung-Sälens kommun	SE
+Mörkåstjärnen	s	60.8634	13.5577	Lima, Malung-Sälens kommun	SE
+Mörkåstjärnen	s	62.0952	17.0489	Gnarp, Nordanstigs kommun	SE
+Mörköfjärden	s	58.9378	17.6212	Trosa-Vagnhärad, Södertälje kommun	SE
+Mörköfjärden	s	59.0667	17.7500	Stockholm	SE
+Mörkösjö	s	57.6833	13.6833	Västra Götaland	SE
+Stora Mörka	s	58.0635	12.0530	Västerlanda, Lilla Edets kommun	SE
+Stora Mörkatjärnen	s	57.6964	12.6894	Bollebygd, Bollebygds kommun	SE
+Stora Mörken	s	57.9649	12.5065	Alingsås kommun	SE
+Stora Mörken	s	58.2411	15.7706	Vårdnäs, Linköpings kommun	SE
+Stora Mörkevattnet	s	58.2093	12.0004	Hjärtum, Uddevalla kommun	SE
+Stora Mörkgölen	s	57.8591	14.9566	Askeryd, Aneby kommun	SE
+Morka-Koldedøla	a	61.3789	7.9847	Årdal, Vestland fylke	NO
+Morkabekken	a	60.6080	5.9381	Voss, Vestland fylke	NO
+Morkabekken	a	61.4064	10.1384	Ringebu, Innlandet fylke	NO
+Morkabekken	a	61.7528	9.6901	Nord-Fron, Innlandet fylke	NO
+Morkagrova	a	62.7767	7.4691	Molde, Møre og Romsdal	NO
+Morkamyrtjønnin	s	64.3994	10.9030	Flatanger, Trøndelag fylke	NO
+Morkateiggrøvene	a	61.4855	7.2754	Luster, Vestland fylke	NO
+Morkatjørni	s	61.8010	7.6109	Skjåk, Innlandet fylke	NO
+Morkavatnet	s	59.8421	5.5786	Stord, Vestland fylke	NO
+Morkavatnet	s	62.1324	5.2605	Stad, Vestland fylke	NO
+Morkavatnet	s	62.2049	5.6174	Sande, Møre og Romsdal	NO
+Morkavatnet	s	64.4412	10.9780	Flatanger, Trøndelag fylke	NO
+Morkavo Upelis	a	54.1239	23.7275	Lazdijai, Alytus	LT
+Morkebekken	a	61.4672	10.2954	Ringebu, Innlandet fylke	NO
+Morketjenn	s	58.9008	8.9428	Gjerstad, Agder fylke	NO
+Morketjørn	s	58.9985	8.0294	Fyresdal, Telemark fylke	NO
+Morketjørn	s	59.2696	7.8270	Fyresdal, Telemark fylke	NO
+Morketjørna	s	59.7913	5.1369	Bømlo, Vestland fylke	NO
+Morkiškis	a	55.4580	23.5495		LT
+Morkiškių Ežeras	s	54.6005	23.1413	Vilkaviškis District Municipality, Marijampolė	LT
+Morkiškų Ežeras	s	56.0984	22.2615	Telšiai	LT
+Morkjelda	a	61.4159	12.2668	Trysil, Innlandet fylke	NO
+Morkkajoki	a	66.8765	26.9620	Itä-Lappi, Lappland	FI
+Morktjønn	s	59.8237	8.3553	Tinn, Telemark fylke	NO
+Morktjørnet	s	61.4748	10.3052	Ringebu, Innlandet fylke	NO
+Morkåe	a	59.8237	8.3627	Tinn, Telemark fylke	NO
+Morkė	a	55.5800	22.8625	Kelmė, Šiauliai	LT
+Morķu Dīķis	s	56.5661	21.4467	Durbes pagasts, South Kurzeme Municipality	LV
+Mörka Krokoträsket	s	63.7114	23.5470	Jakobstadsregionen, Österbotten	FI
+Mörkbäck	a	60.1046	23.9434	Nyland	FI
+Mörkbäcken	a	60.1535	23.5303	Raaseporin, Nyland	FI
+Mörkbäcken	a	60.1628	23.6019	Raaseporin, Nyland	FI
+Mörkinlampi	s	61.1523	26.9599	Kouvola, Kymmenedalen	FI
+Mörksjön	s	59.9660	23.3288	Nyland	FI
+Mörkträsket	s	60.5817	25.8302	Porvoo, Nyland	FI		Pimijärvi
+Mörkträsket	s	63.6796	23.0744	Jakobstadsregionen, Österbotten	FI
+Mörköjoki	a	62.0443	29.6460	Keski-Karjala, Norra Karelen	FI
+Mörkökoski	a	62.5821	25.9303	Äänekoski, Mellersta Finland	FI
+Mörkölampi	s	62.3493	25.5313	Jyväskylä, Mellersta Finland	FI
+Mörkölampi	s	63.0509	29.8162	Pielisen Karjala, Norra Karelen	FI
+Mörkölampi	s	63.4661	28.6006	Koillis-Savo, Landskapet Norra Savolax	FI
+Mörköpuro	a	62.9138	30.6313	Joensuu, Norra Karelen	FI
+Mörköpuro	a	63.5152	29.5345	Pielisen Karjala, Norra Karelen	FI
+Mörkösuvanto	a	64.6905	27.9093	Kehys-Kainuu, Kajanaland	FI
+Mörkösuvanto	a	64.7238	28.2016	Kehys-Kainuu, Kajanaland	FI
+Mørka	a	60.4886	11.0486	Hurdal, Akershus fylke	NO
+Mørkabekken	a	60.9146	9.2362	Nord-Aurdal, Innlandet fylke	NO
+Mørkadalsvatnet	s	59.5687	5.6158	Vindafjord, Rogaland fylke	NO
+Mørkatjørna	s	59.5664	5.9493	Vindafjord, Rogaland fylke	NO
+Mørkatjørna	s	59.5900	5.4898	Sveio, Vestland fylke	NO
+Mørkatjørna	s	59.8289	5.3963	Stord, Vestland fylke	NO
+Mørkavasstjørna	s	59.5707	5.9446	Vindafjord, Rogaland fylke	NO
+Mørkavatn	s	59.5638	5.3442	Sveio, Vestland fylke	NO
+Mørkavatnet	s	59.0839	5.6186	Stavanger, Rogaland fylke	NO
+Mørkavatnet	s	59.5050	5.2633	Sveio, Vestland fylke	NO
+Mørkavatnet	s	59.6176	6.0961	Etne, Vestland fylke	NO
+Mørkavatnet	s	59.6788	5.8796	Etne, Vestland fylke	NO
+Mørkavatnet	s	59.6878	6.1949	Etne, Vestland fylke	NO
+Mørkavatnet	s	59.8342	5.3978	Stord, Vestland fylke	NO
+Mørkbekken	a	59.5641	10.9826	Indre Østfold, Østfold fylke	NO
+Mørkbekken	a	59.7424	10.8931	Nordre Follo, Akershus fylke	NO
+Mørkbekken	a	66.0183	14.0865	Hemnes, Nordland fylke	NO
+Mørkbekktjørna	s	66.0038	14.0899	Hemnes, Nordland fylke	NO
+Mørkbotnvatnet	s	62.6927	8.3452	Sunndal, Møre og Romsdal	NO
+Mørkdalsbekken	a	62.7633	8.5012	Sunndal, Møre og Romsdal	NO
+Mørkdalsbekken	a	63.1577	8.6731	Heim, Trøndelag fylke	NO
+Mørkdalselva	a	68.3310	14.5134	Vågan, Nordland fylke	NO
+Mørkdalstjørna	s	63.3717	10.6758	Malvik, Trøndelag fylke	NO
+Mørkdalstjørna	s	63.6074	8.7960	Hitra, Trøndelag fylke	NO
+Mørkdalstjørna	s	68.2508	14.0253	Vestvågøy, Nordland fylke	NO
+Mørkdalsvatnet	s	63.5685	8.7279	Hitra, Trøndelag fylke	NO
+Mørkdalsvatnet	s	63.7564	8.7592	Frøya, Trøndelag fylke	NO
+Mørkdalsvatnet	s	68.2090	13.5979	Vestvågøy, Nordland fylke	NO
+Mørkdalsvatnet	s	68.2800	13.8918	Vestvågøy, Nordland fylke	NO
+Mørkdalsvatnet	s	68.3338	14.5509	Vågan, Nordland fylke	NO
+Mørkebekk	a	58.7677	8.5198	Åmli, Agder fylke	NO
+Mørkebuvatnet	s	59.0638	6.4201	Sandnes, Rogaland fylke	NO
+Mørkedalsbekken	a	58.6524	7.8968	Evje og Hornnes, Agder fylke	NO
+Mørkedalsbekken	a	59.3302	8.4992	Kviteseid, Telemark fylke	NO
+Mørkedalsbekken	a	60.8286	9.6225	Sør-Aurdal, Innlandet fylke	NO
+Mørkedalselva	a	61.7263	5.0969	Bremanger, Vestland fylke	NO
+Mørkedalselva	a	63.0963	8.0640	Tingvoll, Møre og Romsdal	NO
+Mørkedalstjednet	s	60.8193	9.6312	Sør-Aurdal, Innlandet fylke	NO
+Mørkedalstjern	s	59.6358	9.5644	Kongsberg, Buskerud	NO
+Mørkedalstjønn	s	58.1320	7.8452	Kristiansand, Agder fylke	NO
+Mørkedalstjørn	s	58.3957	6.2185	Sokndal, Rogaland fylke	NO
+Mørkedalstjørna	s	64.2529	10.4477	Osen, Trøndelag fylke	NO
+Mørkedalsvatn	s	61.7315	5.0781	Bremanger, Vestland fylke	NO
+Mørkedalsvatnet	s	63.0892	8.0703	Tingvoll, Møre og Romsdal	NO
+Mørkedalsvatnet	s	63.4752	8.5003	Hitra, Trøndelag fylke	NO
+Mørkedalsvatnet	s	68.1314	13.3666	Flakstad, Nordland fylke	NO
+Mørkedokktjernet	s	60.5575	9.1717	Nesbyen, Buskerud	NO
+Mørkelitjønn	s	58.6691	8.5207	Froland, Agder fylke	NO
+Mørkelitjønn	s	59.6051	8.3807	Seljord, Telemark fylke	NO
+Mørkelivatnet	s	58.3925	8.1436	Birkenes, Agder fylke	NO
+Mørkelva	a	59.5017	10.9267	Våler, Østfold fylke	NO
+Mørkelva	a	68.7515	17.3090	Gratangen, Troms fylke	NO
+Mørkeneselva	a	68.7475	17.0643	Ibestad, Troms fylke	NO
+Mørkesmyrbekken	a	61.2166	11.2181	Stor-Elvdal, Innlandet fylke	NO
+Mørkestjønn	s	58.0694	7.1859	Lindesnes, Agder fylke	NO
+Mørkestøltjønn	s	58.2394	8.0880	Kristiansand, Agder fylke	NO
+Mørkestøltjønn	s	58.3590	7.6368	Vennesla, Agder fylke	NO
+Mørketjenn	s	58.9903	8.9745	Gjerstad, Agder fylke	NO
+Mørketjern	s	59.2999	11.5947	Aremark, Østfold fylke	NO
+Mørketjødn	s	58.2703	6.7029	Flekkefjord, Agder fylke	NO
+Mørketjødna	s	58.6236	6.8514	Kvinesdal, Agder fylke	NO
+Mørketjønn	s	58.6919	7.5469	Åseral, Agder fylke	NO
+Mørketjønn	s	58.7636	8.6403	Åmli, Agder fylke	NO
+Mørketjønn	s	58.8580	8.2148	Åmli, Agder fylke	NO
+Mørketjønn	s	58.9577	8.1460	Åmli, Agder fylke	NO
+Mørketjønn	s	59.1562	7.7715	Fyresdal, Telemark fylke	NO
+Mørketjønn	s	59.2602	8.1627	Fyresdal, Telemark fylke	NO
+Mørketjønn	s	59.3634	7.8310	Tokke, Telemark fylke	NO
+Mørketjønn	s	59.5064	8.7892	Notodden, Telemark fylke	NO
+Mørketjønn	s	59.6726	8.6802	Hjartdal, Telemark fylke	NO
+Mørketjønna	s	58.1040	7.3697	Lindesnes, Agder fylke	NO
+Mørketjønnbekken	a	58.8662	8.2069	Åmli, Agder fylke	NO
+Mørketjørn	s	58.7417	8.5420	Åmli, Agder fylke	NO
+Mørketjørn	s	58.9650	8.3834	Nissedal, Telemark fylke	NO
+Mørketjørn	s	59.0685	8.0497	Fyresdal, Telemark fylke	NO
+Mørketjørn	s	59.2032	7.9229	Fyresdal, Telemark fylke	NO
+Mørketjørn	s	59.3323	7.4353	Valle, Agder fylke	NO
+Mørketjørn	s	59.6292	8.4799	Seljord, Telemark fylke	NO
+Mørketjørna	s	59.4004	6.2501	Suldal, Rogaland fylke	NO
+Mørketjørna	s	59.6790	5.2089	Bømlo, Vestland fylke	NO
+Mørketjørna	s	61.1868	4.9729	Solund, Vestland fylke	NO
+Mørketjørnane	s	58.7862	8.6370	Åmli, Agder fylke	NO
+Mørketjørnsbekken	a	59.6763	5.2070	Bømlo, Vestland fylke	NO
+Mørketopytten	s	59.5655	10.5176	Asker, Akershus fylke	NO
+Mørkevann	s	58.1379	6.7856	Farsund, Agder fylke	NO
+Mørkevann	s	58.2758	7.7676	Vennesla, Agder fylke	NO
+Mørkevannet	s	58.1628	7.4181	Lindesnes, Agder fylke	NO
+Mørkevatn	s	58.6303	6.3734	Eigersund, Rogaland fylke	NO
+Mørkevatnet	s	58.3577	7.6460	Vennesla, Agder fylke	NO
+Mørkevatnet	s	58.6545	7.8887	Evje og Hornnes, Agder fylke	NO
+Mørkevatnet	s	58.6703	6.2818	Bjerkreim, Rogaland fylke	NO
+Mørkevatnet	s	60.2590	5.2721	Bergen, Vestland fylke	NO
+Mørkevatnet	s	61.9781	6.0907	Volda, Møre og Romsdal	NO
+Mørkevatnet	s	62.1346	5.5135	Vanylven, Møre og Romsdal	NO
+Mørkevatnet	s	62.3027	5.9004	Ulstein, Møre og Romsdal	NO
+Mørkevatnet	s	62.7114	6.8126	Molde, Møre og Romsdal	NO
+Mørkevatnet	s	68.8904	17.3501	Ibestad, Troms fylke	NO
+Mørkevatnet	s	68.8912	17.9297	Salangen, Troms fylke	NO
+Mørkfjellelva	a	68.2352	13.9170	Vestvågøy, Nordland fylke	NO
+Mørkholbekken	a	65.8063	13.9220	Hemnes, Nordland fylke	NO
+Mørkholbekken	a	68.3327	16.7626	Narvik, Nordland fylke	NO
+Mørkholmbekken	a	60.9935	11.2011	Hamar, Innlandet fylke	NO
+Mørkholtjern	s	59.6446	11.5924	Marker, Østfold fylke	NO
+Mørkholtnuttjønni	s	59.3446	7.1819	Bykle, Agder fylke	NO
+Mørkholttjenn	s	59.7832	11.8517	Aurskog-Høland, Akershus fylke	NO
+Mørklitjønna	s	62.8207	8.0463	Molde, Møre og Romsdal	NO
+Mørkreitjern	s	59.0653	8.8770	Drangedal, Telemark fylke	NO
+Mørksjøen	s	60.5259	11.0202	Østre Toten, Innlandet fylke	NO
+Mørksund	s	59.5883	11.6907	Marker, Østfold fylke	NO
+Mørktjenn	s	58.9327	9.2196	Kragerø, Telemark fylke	NO
+Mørktjenn	s	59.0970	8.7027	Drangedal, Telemark fylke	NO
+Mørktjennelva	a	59.1262	9.1080	Drangedal, Telemark fylke	NO
+Mørktjern	s	59.0064	8.9159	Drangedal, Telemark fylke	NO
+Mørktjern	s	59.1301	9.1121	Drangedal, Telemark fylke	NO
+Mørktjern	s	59.3380	11.3188	Rakkestad, Østfold fylke	NO
+Mørktjern	s	59.9413	9.5211	Flesberg, Buskerud	NO
+Mørktjerna	s	58.7966	9.0176	Gjerstad, Agder fylke	NO
+Mørktjernet	s	60.3701	11.4548	Nord-Odal, Innlandet fylke	NO
+Mørktjønn	s	59.3287	8.1832	Fyresdal, Telemark fylke	NO
+Mørktjønn	s	59.6881	8.3150	Seljord, Telemark fylke	NO
+Mørkvann	s	58.2553	7.8892	Vennesla, Agder fylke	NO
+Mørkvann	s	58.3484	7.7970	Vennesla, Agder fylke	NO
+Mørkvann	s	58.8108	9.3434	Kragerø, Telemark fylke	NO
+Mørkvannet	s	58.1794	6.7654	Farsund, Agder fylke	NO
+Mørkvannet	s	59.6647	10.5108	Asker, Akershus fylke	NO
+Mørkvassbekken	a	59.2687	8.6613	Drangedal, Telemark fylke	NO
+Mørkvasselva	a	62.6550	7.8574	Molde, Møre og Romsdal	NO
+Mørkvasselva	a	66.1308	13.6671	Vefsn, Nordland fylke	NO
+Mørkvassløken	a	59.2738	8.6602	Drangedal, Telemark fylke	NO
+Mørkvatn	s	59.2639	8.8822	Nome, Telemark fylke	NO
+Mørkvatnet	s	59.2779	8.6571	Drangedal, Telemark fylke	NO
+Mørkvatnet	s	59.4072	8.6382	Seljord, Telemark fylke	NO
+Mørkvatnet	s	62.6322	7.9033	Molde, Møre og Romsdal	NO
+Mørkvatnet	s	62.8131	8.0126	Molde, Møre og Romsdal	NO
+Mørkvatnet	s	66.1340	13.6890	Vefsn, Nordland fylke	NO
+Mørkvatnet	s	68.0396	15.3819	Hamarøy, Nordland fylke	NO
+Mørkvedelva	a	68.0303	13.1882	Flakstad, Nordland fylke	NO
+Mørkvegbekken	a	58.3827	8.6184	Grimstad, Agder fylke	NO
+Mørkvetjørn	s	58.9277	5.9126	Sandnes, Rogaland fylke	NO
+Mørkviktjenna	s	58.9299	9.4640	Kragerø, Telemark fylke	NO
+Mørkåa	a	60.3822	11.4622	Nord-Odal, Innlandet fylke	NO
+Mørkåstjerna	s	59.8668	11.0554	Rælingen, Akershus fylke	NO
+Morkarla	o	60.1406	17.9559	Morkarla, Östhammars kommun	SE
+Morkarlby	o	60.9974	14.4990	Mora kommun	SE
+Morkulla	o	59.0213	18.0083	Ösmo, Nynäshamns kommun	SE
+Morkullboda	o	59.5860	18.5296	Roslags-Kulla, Österåkers kommun	SE
+Morkullen	o	58.5271	15.0918	Motala kommun	SE
+Morkullen	o	60.1348	17.9853	Morkarla, Östhammars kommun	SE
+Mörk	o	59.0146	11.1730	Hogdal, Strömstads kommun	SE
+Mörk	o	59.0865	11.3399	Lommeland, Strömstads kommun	SE
+Mörka	o	61.6932	16.1406	Järvsö, Ljusdals kommun	SE
+Mörkabo	o	57.9061	12.7183	Skogsbygden, Vårgårda kommun	SE
+Mörkabo	o	57.9206	13.5410	Blidsberg, Ulricehamns kommun	SE
+Mörkadal	o	56.6667	15.2417	Linneryd, Tingsryds kommun	SE
+Mörkagården	o	56.2076	14.7393	Mörrum, Karlshamns kommun	SE
+Mörkagården	o	58.1674	13.6406	Karleby, Falköpings kommun	SE
+Mörkagården	o	58.1864	13.6067	Falköping, Falköpings kommun	SE
+Mörkagården	o	58.2765	13.2220	Norra Vånga, Vara kommun	SE
+Mörkagården	o	58.3096	13.2511	Öttum, Vara kommun	SE
+Mörkahult	o	56.3004	13.2627	Örkelljunga kommun	SE
+Mörkahult	o	56.4637	15.0764	Södra Sandsjö, Tingsryds kommun	SE
+Mörkahult	o	56.5473	13.8439	Göteryd, Älmhults kommun	SE
+Mörkahult	o	56.6298	13.8683	Hamneda, Ljungby kommun	SE
+Mörkahult	o	56.9288	15.3829	Lenhovda, Uppvidinge kommun	SE
+Mörkamåla	o	56.3321	14.6298	Kyrkhult, Olofströms kommun	SE
+Mörkas	o	61.6734	16.3297	Järvsö, Ljusdals kommun	SE
+Mörkasbo	o	59.0684	15.3942	Sköllersta, Hallsbergs kommun	SE
+Mörkavad	o	55.8174	14.0767	Degeberga, Kristianstads kommun	SE
+Mörkaveka	o	56.7760	13.1761	Breared, Halmstads kommun	SE
+Mörkdal	o	58.9052	17.9679	Nynäshamn, Nynäshamns kommun	SE
+Mörkdalen	o	59.2023	18.3354	Tyresö kommun	SE
+Mörkebacka	o	58.9238	11.3953	Skee, Strömstads kommun	SE
+Mörkebo	o	57.2321	13.9454	Värnamo kommun	SE
+Mörkebo	o	57.2343	13.2935	Burseryd, Gislaveds kommun	SE
+Mörkebo	o	57.4440	14.0603	Åker, Vaggeryds kommun	SE
+Mörkedal	o	58.1128	16.8186	Gryt, Valdemarsviks kommun	SE
+Mörkedal	o	58.3242	16.0879	Björsäter, Åtvidabergs kommun	SE
+Mörkegiljan	o	58.1997	11.5467	Morlanda, Orust kommun	SE
+Mörkehagen	o	58.7061	11.6125	Mo, Tanums kommun	SE
+Mörkehultet	o	59.0944	11.3390	Lommeland, Strömstads kommun	SE
+Mörkekärr	o	57.7446	16.5838	Törnsfall, Västerviks kommun	SE
+Mörkelund	o	58.6101	13.3882	Medelplana, Götene kommun	SE
+Mörkemad	o	56.8111	16.1057	Åby, Kalmar kommun	SE
+Mörken	o	58.6692	11.5956	Mo, Tanums kommun	SE
+Mörkens	o	61.9540	16.4780	Bjuråker, Hudiksvalls kommun	SE
+Mörkerud	o	59.0529	12.4460	Edsleskog, Åmåls kommun	SE
+Mörkerud	o	59.3991	13.1581	Nor, Karlstads kommun	SE
+Mörkerud	o	59.5891	13.1125	Frykerud, Kils kommun	SE
+Mörkerud	o	59.7979	13.1990	Sunne kommun	SE
+Mörkerud	o	59.8521	11.9374	Skillingmark, Eda kommun	SE
+Mörkerud	o	59.9176	13.2447	Sunne kommun	SE
+Mörkerud	o	60.3519	12.9398	Vitsand, Torsby kommun	SE
+Mörkerås	o	56.8051	15.6589	Algutsboda, Emmaboda kommun	SE
+Mörkesbo	o	57.8523	14.4159	Svarttorp, Jönköpings kommun	SE
+Mörkeskog	o	57.0143	16.4042	Mönsterås kommun	SE
+Mörkeskog	o	58.2692	15.1245	Åsbo, Boxholms kommun	SE
+Mörkestugan	o	57.2424	12.7916	Fagered, Falkenbergs kommun	SE
+Mörket	o	58.4946	11.3991	Tossene, Sotenäs kommun	SE
+Mörketorp	o	58.2424	15.8085	Vist, Linköpings kommun	SE
+Mörkgölehorv	o	57.2947	15.9511	Mörlunda, Hultsfreds kommun	SE
+Mörkheden	o	65.8974	22.2864	Råneå, Luleå kommun	SE
+Mörkhult	o	56.3551	13.5221	Vittsjö, Hässleholms kommun	SE
+Mörkhult	o	56.4138	14.1421	Osby kommun	SE
+Mörkhult	o	56.6212	13.2647	Veinge, Laholms kommun	SE
+Mörkhult	o	57.3723	14.1801	Hagshult, Vaggeryds kommun	SE
+Mörkhult	o	57.3901	13.3443	Ambjörnarp, Tranemo kommun	SE
+Mörkhult	o	57.4234	12.7765	Öxabäck, Marks kommun	SE
+Mörkhult	o	57.5060	12.7699	Örby, Marks kommun	SE
+Mörkhult	o	57.8583	14.9509	Askeryd, Aneby kommun	SE
+Mörkhult	o	58.0414	14.8641	Säby, Tranås kommun	SE
+Mörkhult	o	58.0419	14.0065	Härja, Tidaholms kommun	SE
+Mörkhult	o	58.5641	11.3069	Kville, Tanums kommun	SE
+Mörkhult	o	58.6063	15.7402	Vånga, Norrköpings kommun	SE
+Mörkhult	o	58.6812	16.4395	Krokek, Norrköpings kommun	SE
+Mörkhult	o	58.6835	15.9820	Risinge, Finspångs kommun	SE
+Mörkhult	o	58.7027	15.6491	Hällestad, Finspångs kommun	SE
+Mörkhult	o	58.8624	11.7917	Töftedal, Dals-Ed kommun	SE
+Mörkhult	o	58.9442	15.1418	Lerbäck, Askersunds kommun	SE
+Mörkhulta	o	58.9409	16.0597	Östra Vingåker, Katrineholms kommun	SE
+Mörkhultet	o	57.4419	14.2457	Tofteryd, Vaggeryds kommun	SE
+Mörkhultet	o	59.7382	14.2153	Färnebo, Filipstads kommun	SE
+Mörkhäll	o	59.0434	16.4788	Sköldinge, Katrineholms kommun	SE
+Mörkilt	o	56.6167	13.2500	Laholms kommun	SE
+Mörklången	o	58.2030	15.1208	Åsbo, Boxholms kommun	SE
+Mörkmoren	o	64.7506	20.8012	Skellefteå kommun	SE
+Mörkret	o	58.2633	12.7943	Malma, Essunga kommun	SE
+Mörkret	o	58.5174	12.5022	Gestad, Vänersborgs kommun	SE
+Mörkret	o	59.4364	16.3938	Tumbo, Eskilstuna kommun	SE
+Mörkret	o	61.6481	12.7190	Särna, Älvdalens kommun	SE
+Mörks	o	61.4925	16.3969	Arbrå, Bollnäs kommun	SE
+Mörkstugan	o	58.6425	16.9728	Tunaberg, Nyköpings kommun	SE
+Mörkstugan	o	58.8296	17.2407	Tystberga, Nyköpings kommun	SE
+Mörksund	o	59.0591	16.8932	Hyltinge, Flens kommun	SE
+Mörkullen	o	60.1671	13.4537	Ekshärad, Hagfors kommun	SE
+Mörkvik	o	57.8808	16.6533	Loftahammar, Västerviks kommun	SE
+Mörkvik	o	60.6446	16.4704	Ovansjö, Sandvikens kommun	SE
+Mörkviken	o	58.0530	15.2277	Malexander, Boxholms kommun	SE
+Mörkviken	o	59.7980	18.9873	Vätö, Norrtälje kommun	SE
+Mörkvreten	o	59.9705	18.0068	Stavby, Uppsala kommun	SE
+Mörkängen	o	59.3005	16.8883	Härad, Strängnäs kommun	SE
+Mörkärr	o	59.2916	13.0972	Ed, Grums kommun	SE
+Mörkö	o	57.6883	13.7043	Ölsremma, Ulricehamns kommun	SE
+Mörkö	o	58.2958	16.7788	Sankt Anna, Söderköpings kommun	SE
+Mörkö	o	60.3213	15.7636	Säter, Säters kommun	SE
+Norra Mörkaskog	o	57.0600	15.0718	Sjösås, Växjö kommun	SE
+Södra Mörkaskog	o	57.0576	15.0739	Dädesjö, Växjö kommun	SE
+Västra Mörk	o	59.0881	11.3365	Lommeland, Strömstads kommun	SE
+Västra Mörkviken	o	59.3583	14.3185	Bjurtjärn, Storfors kommun	SE
+Östra Mörk	o	59.0860	11.3452	Lommeland, Strömstads kommun	SE
+Östra Mörkviken	o	59.3546	14.3454	Bjurtjärn, Storfors kommun	SE
+Mork	o	62.1687	6.0219	Volda, Møre og Romsdal	NO	70
+Mork	o	59.5500	10.7000	Vestby, Akershus fylke	NO
+Mork	o	59.9500	11.3167	Lillestrøm, Akershus fylke	NO
+Mork	o	61.4667	10.2833	Ringebu, Innlandet fylke	NO
+Morkagardan	o	62.6096	9.7770	Oppdal, Trøndelag fylke	NO
+Morkastrand	o	63.9833	10.1333	Åfjord, Trøndelag fylke	NO
+Morki	o	60.6331	5.0694	Alver, Vestland fylke	NO
+Morkkaperä	o	66.8744	27.0196	Itä-Lappi, Lappland	FI
+Mörkby	o	60.3167	22.1833	Åboland-Turunmaa, Egentliga Finland	FI
+Mörkvik	o	60.3236	22.4614	Åboland-Turunmaa, Egentliga Finland	FI
+Mörkölinja	o	60.8988	26.6605	Kouvola, Kymmenedalen	FI
+Mörkölä	o	64.7333	28.1500	Kehys-Kainuu, Kajanaland	FI
+Mørk	o	59.6000	9.7167	Kongsberg, Buskerud	NO
+Mørkasselodden	o	59.5290	10.3617	Holmestrand, Vestfold fylke	NO
+Mørke	o	56.3345	10.3819	Syddjurs Kommune, Mittjylland	DK
+Mørkedal	o	63.1000	8.0500	Tingvoll, Møre og Romsdal	NO
+Mørkeset	o	62.5167	6.4833	Ålesund, Møre og Romsdal	NO
+Mørkfoss	o	59.6589	11.2257	Indre Østfold, Østfold fylke	NO
+Mørkholt	o	55.6514	9.7188	Vejle Kommune, Syddanmark	DK
+Mørkved	o	59.6000	11.2500	Indre Østfold, Østfold fylke	NO
+Mørkved	o	67.2833	14.5333	Bodø, Nordland fylke	NO
+Mørkøv Kirkeby	o	55.6668	11.5195	Holbæk Kommune, Själland	DK
+Morkulleviken	v	57.8697	15.3675	Norra Vi, Ydre kommun	SE
+Morkulltjärnsviken	v	60.0518	14.7693	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Mörka hålet	v	58.2590	17.0031	Gryt, Valdemarsviks kommun	SE
+Mörka krok	v	58.1399	16.7075	Tryserum, Valdemarsviks kommun	SE
+Mörka vik	v	57.5333	16.0458	Vena, Hultsfreds kommun	SE
+Mörka vik	v	58.7870	15.7793	Risinge, Finspångs kommun	SE
+Mörka viken	v	58.2753	12.1149	Hjärtum, Lilla Edets kommun	SE
+Mörka viken	v	58.6266	15.5990	Stjärnorp, Linköpings kommun	SE
+Mörka viken	v	58.8162	15.8408	Risinge, Finspångs kommun	SE
+Mörka viken	v	58.9112	15.5213	Bo, Hallsbergs kommun	SE
+Mörka viken	v	58.9261	15.3162	Svennevad, Hallsbergs kommun	SE
+Mörka viken	v	58.9515	15.9867	Östra Vingåker, Katrineholms kommun	SE
+Mörka viken	v	59.1244	16.9316	Gryt, Gnesta kommun	SE
+Mörka viken	v	59.6588	13.8297	Nyed, Karlstads kommun	SE
+Mörkabås	v	58.3620	16.3672	Ringarum, Valdemarsviks kommun	SE
+Mörkahål	v	57.2481	15.2334	Lemnhult, Vetlanda kommun	SE
+Mörkahålsviken	v	56.6312	14.1540	Stenbrohult, Älmhults kommun	SE
+Mörkakärr	v	57.8062	16.5307	Törnsfall, Västerviks kommun	SE
+Mörkarfjärden	v	59.0675	17.7492	Sorunda, Nynäshamns kommun	SE
+Mörkasjö	v	57.6365	12.8340	Seglora, Borås kommun	SE
+Mörkavik	v	56.0958	15.6374	Sturkö, Karlskrona kommun	SE
+Mörkavik	v	56.3123	14.3816	Örkened, Osby kommun	SE
+Mörkavik	v	57.4396	15.7274	Målilla, Hultsfreds kommun	SE
+Mörkaviken	v	57.9517	14.5114	Gränna, Jönköpings kommun	SE
+Mörkaviken	v	59.0018	16.8520	Årdala, Flens kommun	SE
+Mörkaviken	v	59.0154	17.4373	Vårdinge, Södertälje kommun	SE
+Mörkbäcksviken	v	57.8593	16.5321	Gamleby, Västerviks kommun	SE
+Mörke hål	v	58.3794	11.4429	Brastad, Lysekils kommun	SE
+Mörke krok	v	58.3282	16.9400	Sankt Anna, Söderköpings kommun	SE
+Mörkebås	v	58.2181	16.8152	Gryt, Valdemarsviks kommun	SE
+Mörkebås	v	58.2342	16.8102	Gryt, Valdemarsviks kommun	SE
+Mörkedalsviken	v	58.1137	16.8229	Gryt, Valdemarsviks kommun	SE
+Mörkehål	v	57.4989	15.1086	Skede, Vetlanda kommun	SE
+Mörkekrok	v	57.8293	16.7642	Loftahammar, Västerviks kommun	SE
+Mörkekrok	v	58.3379	16.8624	Sankt Anna, Söderköpings kommun	SE
+Mörkekrok	v	58.3399	16.9063	Sankt Anna, Söderköpings kommun	SE
+Mörkevarpet	v	59.0647	11.3900	Lommeland, Strömstads kommun	SE
+Mörkevik	v	56.1019	15.5980	Tjurkö, Karlskrona kommun	SE
+Mörkevik	v	56.1380	15.7182	Ramdala, Karlskrona kommun	SE
+Mörkevik	v	56.2303	14.2881	Vånga, Kristianstads kommun	SE
+Mörkevik	v	56.2620	14.2850	Hjärsås, Östra Göinge kommun	SE
+Mörkevik	v	56.9351	15.8623	Kråksmåla, Nybro kommun	SE
+Mörkevik	v	57.0655	15.9368	Kråksmåla, Nybro kommun	SE
+Mörkevik	v	57.1624	16.3564	Fliseryd, Mönsterås kommun	SE
+Mörkevik	v	57.3356	16.4677	Döderhult, Oskarshamns kommun	SE
+Mörkevik	v	57.4959	15.3064	Ökna, Vetlanda kommun	SE
+Mörkevik	v	57.5203	15.3942	Kråkshult, Eksjö kommun	SE
+Mörkevik	v	57.5206	16.0802	Vena, Hultsfreds kommun	SE
+Mörkevik	v	57.5369	15.2040	Mellby, Eksjö kommun	SE
+Mörkevik	v	57.5620	15.2889	Bellö, Eksjö kommun	SE
+Mörkevik	v	57.5643	15.1746	Edshult, Eksjö kommun	SE
+Mörkevik	v	57.6183	16.2800	Hjorted, Västerviks kommun	SE
+Mörkevik	v	57.6330	15.0727	Höreda, Eksjö kommun	SE
+Mörkevik	v	57.9758	13.1828	Alboga, Herrljunga kommun	SE
+Mörkevik	v	58.4757	11.8136	Valbo-Ryr, Munkedals kommun	SE
+Mörkevik	v	58.5700	15.4536	Ljung, Linköpings kommun	SE
+Mörkeviken	v	57.2519	13.7609	Kulltorp, Gnosjö kommun	SE
+Mörkhultaviken	v	57.3699	14.1697	Hagshult, Vaggeryds kommun	SE
+Mörkhultsviken	v	57.8579	14.9484	Askeryd, Aneby kommun	SE
+Mörkhålet	v	60.9052	13.5107	Lima, Malung-Sälens kommun	SE
+Mörkhålsviken	v	58.1136	15.5129	Västra Eneby, Kinda kommun	SE
+Mörkkrokshålet	v	58.7389	17.8685	Torö, Nynäshamns kommun	SE
+Mörkret	v	60.2227	15.5586	Norrbärke, Smedjebackens kommun	SE
+Mörkret	v	62.4122	17.7370	Tynderö, Timrå kommun	SE
+Mörkreviken	v	59.7290	18.7570	Frötuna, Norrtälje kommun	SE
+Mörksundet	v	59.0555	16.8926	Hyltinge, Flens kommun	SE
+Mörksundsviken	v	59.0553	16.8802	Hyltinge, Flens kommun	SE
+Mörkvik	v	57.9227	16.7092	Loftahammar, Västerviks kommun	SE
+Mörkvik	v	57.9840	15.8234	Oppeby, Kinda kommun	SE
+Mörkvik	v	58.0013	15.8838	Oppeby, Kinda kommun	SE
+Mörkvik	v	58.0098	15.8217	Oppeby, Kinda kommun	SE
+Mörkvik	v	58.0505	15.8780	Oppeby, Kinda kommun	SE
+Mörkvik	v	58.2475	15.9643	Åtvid, Åtvidabergs kommun	SE
+Mörkvik	v	58.2763	16.8396	Gryt, Valdemarsviks kommun	SE
+Mörkvik	v	58.3206	16.7959	Sankt Anna, Söderköpings kommun	SE
+Mörkvik	v	58.8835	18.1230	Utö, Haninge kommun	SE
+Mörkviken	v	57.3600	16.2543	Kristdala, Oskarshamns kommun	SE
+Mörkviken	v	57.4663	16.6676	Misterhult, Oskarshamns kommun	SE
+Mörkviken	v	57.4740	15.9907	Vena, Hultsfreds kommun	SE
+Mörkviken	v	57.4780	16.4054	Kristdala, Oskarshamns kommun	SE
+Mörkviken	v	57.5446	16.6629	Misterhult, Oskarshamns kommun	SE
+Mörkviken	v	57.5554	16.4263	Hjorted, Västerviks kommun	SE
+Mörkviken	v	57.5847	16.6009	Västrum, Västerviks kommun	SE
+Mörkviken	v	57.5867	16.6349	Västrum, Västerviks kommun	SE
+Mörkviken	v	57.6596	16.5982	Västrum, Västerviks kommun	SE
+Mörkviken	v	57.7120	16.1078	Locknevi, Vimmerby kommun	SE
+Mörkviken	v	57.9551	16.5933	Västra Ed, Västerviks kommun	SE
+Mörkviken	v	58.0012	16.6562	Östra Ed, Valdemarsviks kommun	SE
+Mörkviken	v	58.0270	14.7567	Linderås, Tranås kommun	SE
+Mörkviken	v	58.0663	15.9290	Kättilstad, Kinda kommun	SE
+Mörkviken	v	58.0717	16.4311	Västra Ed, Västerviks kommun	SE
+Mörkviken	v	58.0765	15.4886	Kisa, Kinda kommun	SE
+Mörkviken	v	58.0834	14.7613	Linderås, Tranås kommun	SE
+Mörkviken	v	58.1439	15.5363	Nykil, Linköpings kommun	SE
+Mörkviken	v	58.1442	16.3670	Hannäs, Åtvidabergs kommun	SE
+Mörkviken	v	58.1679	16.2145	Gärdserum, Åtvidabergs kommun	SE
+Mörkviken	v	58.1741	16.3261	Hannäs, Åtvidabergs kommun	SE
+Mörkviken	v	58.1851	15.6007	Tjärstad, Kinda kommun	SE
+Mörkviken	v	58.2182	15.7527	Vårdnäs, Linköpings kommun	SE
+Mörkviken	v	58.2511	16.1882	Yxnerum, Åtvidabergs kommun	SE
+Mörkviken	v	58.6151	16.9174	Tunaberg, Nyköpings kommun	SE
+Mörkviken	v	58.6430	15.4769	Tjällmo, Motala kommun	SE
+Mörkviken	v	58.7354	15.7505	Risinge, Finspångs kommun	SE
+Mörkviken	v	58.8024	17.7046	Trosa-Vagnhärad, Trosa kommun	SE
+Mörkviken	v	58.8655	16.0696	Skedevi, Finspångs kommun	SE
+Mörkviken	v	58.8713	15.7869	Regna, Finspångs kommun	SE
+Mörkviken	v	58.8742	15.2872	Lerbäck, Askersunds kommun	SE
+Mörkviken	v	58.8840	15.8327	Skedevi, Finspångs kommun	SE
+Mörkviken	v	58.9110	16.0784	Skedevi, Finspångs kommun	SE
+Mörkviken	v	58.9436	15.6383	Regna, Finspångs kommun	SE
+Mörkviken	v	58.9825	16.8899	Ripsa, Nyköpings kommun	SE
+Mörkviken	v	59.0121	15.1318	Hallsberg, Hallsbergs kommun	SE
+Mörkviken	v	59.0573	18.5266	Ornö, Haninge kommun	SE
+Mörkviken	v	59.2889	14.6640	Karlskoga kommun	SE
+Mörkviken	v	59.3573	14.3379	Bjurtjärn, Storfors kommun	SE
+Mörkviken	v	59.5648	14.6066	Grythyttan, Hällefors kommun	SE
+Mörkviken	v	60.3164	14.4699	Nås, Vansbro kommun	SE
+Mörkviken	v	60.4744	16.1802	Husby, Hedemora kommun	SE
+Mörkviken	v	61.6195	17.1924	Njutånger, Hudiksvalls kommun	SE
+Mörköfjärden	v	58.2921	16.7775	Sankt Anna, Söderköpings kommun	SE
+Mörköfjärden	v	58.9341	17.6264	Mörkö, Södertälje kommun	SE

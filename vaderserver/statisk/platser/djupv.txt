@@ -1,0 +1,364 @@
+Djupvarpet	s	59.1593	18.7204	Nämdö, Värmdö kommun	SE
+Djupvarpstjärnen	s	62.0726	17.4426	Gnarp, Nordanstigs kommun	SE
+Djupvatten	s	58.1316	11.4919	Morlanda, Orust kommun	SE
+Djupvattenån	a	64.2430	14.9136	Ström, Strömsunds kommun	SE
+Djupvattnet	s	63.1246	18.1747	Vibyggerå, Kramfors kommun	SE
+Djupvattnet	s	63.6842	15.8216	Ström, Strömsunds kommun	SE
+Djupvattnet	s	63.9823	14.6933	Laxsjö, Krokoms kommun	SE
+Djupvattnet	s	64.2013	14.5294	Hotagen, Krokoms kommun	SE
+Djupvattnet	s	64.2492	14.9072	Ström, Strömsunds kommun	SE
+Djupvattnet	s	64.3418	14.4301	Frostviken, Strömsunds kommun	SE
+Djupvattnet	s	64.3846	14.1522	Hotagen, Krokoms kommun	SE
+Djupvattnet	s	64.7149	13.8134	Frostviken, Strömsunds kommun	SE
+Djupvattsflyn	s	64.2106	14.5412	Hotagen, Krokoms kommun	SE
+Djupvattsån	a	63.8376	14.2987	Föllinge, Krokoms kommun	SE
+Djupvattsån	a	63.9707	14.7288	Hotagen, Krokoms kommun	SE
+Djupvikbäcken	a	65.8117	17.5538	Arjeplog, Arjeplogs kommun	SE
+Djupviken	s	59.2330	17.4419	Ytterenhörna, Södertälje kommun	SE
+Djupviken	s	60.7162	15.4234	Bjursås, Falu kommun	SE
+Djupviken	s	61.2316	17.1877	Söderhamn, Söderhamns kommun	SE
+Djupviken	s	64.7017	21.2588	Skellefteå kommun	SE
+Djupviken	s	65.8095	23.5518	Nederkalix, Kalix kommun	SE
+Djupviksbäcken	a	65.4490	20.7670	Piteå kommun	SE
+Djupviksbäcken	a	65.8223	23.5471	Nederkalix, Kalix kommun	SE
+Djupviksjön	s	59.1540	17.2435	Gåsinge-Dillnäs, Gnesta kommun	SE
+Djupvikstjärnet	s	59.0097	12.2093	Ärtemark, Bengtsfors kommun	SE
+Djupviktjärnen	s	64.4810	19.4380	Degerfors, Vindelns kommun	SE
+Djupviktjärnen	s	64.5235	19.4534	Degerfors, Vindelns kommun	SE
+Djupviktjärnen	s	65.7603	22.6811	Töre, Kalix kommun	SE
+Djupvågen	s	63.5161	15.4589	Hammerdal, Strömsunds kommun	SE
+Lill-Djupvattnet	s	63.8253	14.2433	Föllinge, Krokoms kommun	SE
+Lill-Djupvattnet	s	63.9805	14.6231	Hotagen, Krokoms kommun	SE
+Lill-Djupvattsån	a	63.8269	14.2587	Föllinge, Krokoms kommun	SE
+Lill-Djupviken	s	65.3217	21.3784	Hortlax, Piteå kommun	SE
+Lilla Djupvattnet	s	63.8167	14.2500	Jämtland	SE
+Stor-Djupvattnet	s	63.8365	14.2664	Föllinge, Krokoms kommun	SE
+Stor-Djupviken	s	65.3205	21.3765	Hortlax, Piteå kommun	SE
+Stora Djupvattnet	s	63.8333	14.2667	Jämtland	SE
+Djupvannet	s	69.8594	21.1328	Nordreisa, Troms fylke	NO
+Djupvannet	s	70.1679	20.6397	Skjervøy, Troms fylke	NO
+Djupvassbekken	a	63.7033	10.3473	Indre Fosen, Trøndelag fylke	NO
+Djupvassbekken	a	64.3347	11.4517	Namsos, Trøndelag fylke	NO
+Djupvassbekken	a	64.3772	10.9523	Flatanger, Trøndelag fylke	NO
+Djupvasselva	a	64.4303	13.6171	Lierne, Trøndelag fylke	NO
+Djupvasselva	a	66.8620	14.9591	Beiarn, Nordland fylke	NO
+Djupvasselva	a	70.5731	29.6455	Båtsfjord, Finnmark fylke	NO
+Djupvasskardbekken	a	66.1945	15.0673	Rana, Nordland fylke	NO
+Djupvasskardtjørna	s	66.1907	15.1116	Rana, Nordland fylke	NO
+Djupvassløken	a	59.8483	9.3145	Flesberg, Buskerud	NO
+Djupvasspytten	s	70.5669	29.5875	Båtsfjord, Finnmark fylke	NO
+Djupvatn	s	69.5708	29.9137	Sør-Varanger, Finnmark fylke	NO
+Djupvatn	s	70.6729	22.8903	Hammerfest, Finnmark fylke	NO
+Djupvatn	s	70.8705	24.9112	Måsøy, Finnmark fylke	NO
+Djupvatna	s	64.3622	10.9853	Flatanger, Trøndelag fylke	NO
+Djupvatnan	s	69.7030	30.5892	Sør-Varanger, Finnmark fylke	NO
+Djupvatnbekken	a	69.5318	29.9396	Sør-Varanger, Finnmark fylke	NO
+Djupvatnet	s	59.1163	8.6131	Nissedal, Telemark fylke	NO
+Djupvatnet	s	59.8538	9.3161	Flesberg, Buskerud	NO
+Djupvatnet	s	60.1801	10.4702	Ringerike, Buskerud	NO
+Djupvatnet	s	62.0240	7.3048	Stranda, Møre og Romsdal	NO
+Djupvatnet	s	62.1375	6.7421	Ørsta, Møre og Romsdal	NO
+Djupvatnet	s	62.1700	7.9005	Skjåk, Innlandet fylke	NO
+Djupvatnet	s	63.0861	9.3422	Rindal, Trøndelag fylke	NO
+Djupvatnet	s	64.2383	13.9788	Lierne, Trøndelag fylke	NO
+Djupvatnet	s	64.4148	13.5632	Lierne, Trøndelag fylke	NO
+Djupvatnet	s	65.3719	12.4846	Brønnøy, Nordland fylke	NO
+Djupvatnet	s	66.8617	14.9758	Beiarn, Nordland fylke	NO
+Djupvatnet	s	67.4192	15.3788	Fauske, Nordland fylke	NO
+Djupvatnet	s	67.9332	15.9212	Hamarøy, Nordland fylke	NO
+Djupvatnet	s	68.2988	16.6655	Narvik, Nordland fylke	NO
+Djupvatnet	s	68.5661	17.4643	Narvik, Nordland fylke	NO
+Djupvatnet	s	68.8509	17.3498	Ibestad, Troms fylke	NO
+Djupvatnet	s	68.8683	18.2300	Bardu, Troms fylke	NO
+Djupvatnet	s	69.4946	29.8593	Sør-Varanger, Finnmark fylke	NO
+Djupvatnet	s	69.5387	29.9171	Sør-Varanger, Finnmark fylke	NO
+Djupvatnet	s	69.6491	19.5416	Tromsø, Troms fylke	NO
+Djupvatnet	s	69.8122	22.3252	Kvænangen, Troms fylke	NO
+Djupvatnet	s	70.5584	29.5906	Båtsfjord, Finnmark fylke	NO
+Djupvatnet	s	70.6178	22.6562	Hasvik, Finnmark fylke	NO
+Djupvatnet,l	s	69.7090	30.6024	Sør-Varanger, Finnmark fylke	NO
+Djupvatnet,litle	s	59.1055	8.6621	Nissedal, Telemark fylke	NO
+Djupvattensträsket	s	63.2736	22.2666	Vaasa, Österbotten	FI
+Djupvikelva	a	65.0257	12.1777	Bindal, Nordland fylke	NO
+Djupvikelva	a	70.7844	26.2564	Nordkapp, Finnmark fylke	NO
+Djupviken	s	63.8386	22.7847	Jakobstadsregionen, Österbotten	FI
+Djupvikträsket	s	63.2776	21.6414	Vaasa, Österbotten	FI
+Djupvikvannet	s	70.7478	26.3486	Lebesby, Finnmark fylke	NO
+Djupvikvatnan	s	70.0977	20.0300	Karlsøy, Troms fylke	NO
+Djupvikvatnet	s	58.2679	6.6730	Flekkefjord, Agder fylke	NO
+Djupvikvatnet	s	61.0328	4.7050	Solund, Vestland fylke	NO
+Djupvikvatnet	s	62.2715	5.8003	Herøy, Møre og Romsdal	NO
+Djupvikvatnet	s	64.4663	10.8794	Flatanger, Trøndelag fylke	NO
+Djupvikvatnet	s	67.8035	15.5271	Steigen, Nordland fylke	NO
+Djupvikvatnet	s	70.0983	23.3828	Alta, Finnmark fylke	NO
+Djupvikvatnet	s	70.5226	22.3817	Hasvik, Finnmark fylke	NO
+Djupvågelva	a	69.4954	18.8330	Tromsø, Troms fylke	NO
+Djupvågskardet	a	69.1725	18.1108	Sørreisa, Troms fylke	NO
+Djupvadet	o	58.1682	14.7772	Stora Åby, Ödeshögs kommun	SE
+Djupvassen	o	59.6030	14.9737	Nora kommun	SE
+Djupvattsberget	o	63.9731	14.7293	Hotagen, Krokoms kommun	SE
+Djupvattsbodarna	o	63.8452	14.2790	Föllinge, Krokoms kommun	SE
+Djupvik	o	56.1186	15.5226	Aspö, Karlskrona kommun	SE
+Djupvik	o	57.0186	16.8034	Föra, Borgholms kommun	SE
+Djupvik	o	57.8730	18.8490	Fleringe, Gotland kommun	SE
+Djupvik	o	57.9917	11.6911	Stenkyrka, Tjörns kommun	SE
+Djupvik	o	58.2543	11.8111	Myckleby, Orust kommun	SE
+Djupvik	o	58.4443	16.8226	Rönö, Norrköpings kommun	SE
+Djupvik	o	58.6227	15.0856	Motala kommun	SE
+Djupvik	o	58.6353	16.6760	Kvarsebo, Norrköpings kommun	SE
+Djupvik	o	58.6357	16.6462	Kvarsebo, Norrköpings kommun	SE
+Djupvik	o	58.7565	17.1167	Svärta, Nyköpings kommun	SE
+Djupvik	o	58.8206	16.3330	Björkvik, Katrineholms kommun	SE
+Djupvik	o	58.8228	16.8083	Bärbo, Nyköpings kommun	SE
+Djupvik	o	58.8760	17.4572	Västerljung, Trosa kommun	SE
+Djupvik	o	58.9226	11.9335	Dals-Ed kommun	SE
+Djupvik	o	58.9236	16.0680	Östra Vingåker, Katrineholms kommun	SE
+Djupvik	o	58.9423	16.6786	Blacksta, Flens kommun	SE
+Djupvik	o	59.0059	17.0314	Ripsa, Nyköpings kommun	SE
+Djupvik	o	59.0515	16.4768	Sköldinge, Katrineholms kommun	SE
+Djupvik	o	59.2346	17.4455	Ytterenhörna, Södertälje kommun	SE
+Djupvik	o	59.2364	16.1854	Näshulta, Eskilstuna kommun	SE
+Djupvik	o	59.3174	17.2679	Toresund, Strängnäs kommun	SE
+Djupvik	o	59.3689	17.0936	Strängnäs kommun	SE
+Djupvik	o	59.4134	17.0444	Aspö, Strängnäs kommun	SE
+Djupvik	o	59.6073	17.7767	Sigtuna kommun	SE
+Djupvik	o	60.1882	16.4708	By, Avesta kommun	SE
+Djupvik	o	60.8932	17.1196	Hamrånge, Gävle kommun	SE
+Djupvik	o	61.2800	17.1764	Norrala, Söderhamns kommun	SE
+Djupvik	o	63.7107	20.3658	Umeå kommun	SE
+Djupvik	o	64.4828	19.4455	Degerfors, Vindelns kommun	SE
+Djupvik	o	64.7896	18.6008	Lycksele kommun	SE
+Djupvik	o	65.5919	20.8363	Älvsby, Älvsbyns kommun	SE
+Djupvike	o	57.4270	18.9073	Östergarn, Gotland kommun	SE
+Djupviken	o	57.3555	16.5412	Misterhult, Oskarshamns kommun	SE
+Djupviken	o	57.9437	15.1699	Asby, Ydre kommun	SE
+Djupviken	o	58.7203	14.4331	Undenäs, Karlsborgs kommun	SE
+Djupviken	o	59.0033	12.2139	Ärtemark, Bengtsfors kommun	SE
+Djupviken	o	59.1552	17.2412	Gåsinge-Dillnäs, Gnesta kommun	SE
+Djupviken	o	59.2296	12.8469	Kila, Säffle kommun	SE
+Djupviken	o	59.6740	14.5272	Grythyttan, Hällefors kommun	SE
+Djupviken	o	59.7715	17.6450	Alsike, Knivsta kommun	SE
+Djupviken	o	59.8575	15.6617	Skinnskatteberg, Skinnskattebergs kommun	SE
+Djupviken	o	60.3789	17.3515	Tierp, Tierps kommun	SE
+Djupviken	o	60.4654	16.6179	Torsåker, Hofors kommun	SE
+Djupviken	o	62.6709	16.5140	Holm, Sundsvalls kommun	SE
+Djupviken	o	65.3287	21.4773	Piteå kommun	SE
+Djupviken	o	68.4620	18.6847	Kiruna kommun	SE
+Djupviksnäs	o	58.8268	16.3352	Björkvik, Katrineholms kommun	SE
+Djupviksskatan	o	65.0961	21.5305	Hortlax, Piteå kommun	SE
+Djupviksängen	o	58.8825	14.9516	Askersund, Askersunds kommun	SE
+Djupvreten	o	59.7277	17.8229	Knivsta kommun	SE
+Lilla Djupvik	o	58.6267	15.0631	Motala kommun	SE
+Lilla Djupviksstugan	o	58.7552	17.1342	Svärta, Nyköpings kommun	SE
+Norra Djupviken	o	59.6702	14.5500	Grythyttan, Hällefors kommun	SE
+Stora Djupviken	o	58.8837	14.9374	Askersund, Askersunds kommun	SE
+Södra Djupviken	o	59.6613	14.5506	Grythyttan, Hällefors kommun	SE
+Västra Djupvik	o	58.7543	17.1171	Svärta, Nyköpings kommun	SE
+Östra Djupvik	o	58.7501	17.1332	Svärta, Nyköpings kommun	SE
+Djupvik	o	58.2725	6.6783	Flekkefjord, Agder fylke	NO
+Djupvik	o	62.1667	21.6333	Sydösterbotten, Österbotten	FI
+Djupvik	o	63.4333	7.8667	Smøla, Møre og Romsdal	NO
+Djupvik	o	66.8667	13.7167	Meløy, Nordland fylke	NO
+Djupvik	o	67.8919	15.1508	Steigen, Nordland fylke	NO
+Djupvik	o	69.7514	20.4926	Kåfjord, Troms fylke	NO
+Djupvika	o	67.3718	15.5411	Sørfold, Nordland fylke	NO
+Djupvika	o	68.7069	16.9568	Tjeldsund, Troms fylke	NO
+Djupvåg	o	69.1699	18.1149	Sørreisa, Troms fylke	NO
+Djupvarp	v	56.8083	16.8117	Bredsättra, Borgholms kommun	SE
+Djupvarpet	v	57.5131	16.6703	Misterhult, Oskarshamns kommun	SE
+Djupvarpet	v	58.6275	11.2345	Tanum, Tanums kommun	SE
+Djupvarpet	v	59.3932	18.7968	Möja, Värmdö kommun	SE
+Djupvarpet	v	62.3921	17.7378	Tynderö, Timrå kommun	SE
+Djupvarpet	v	62.5013	17.7872	Häggdånger, Härnösands kommun	SE
+Djupvarpet	v	64.5246	21.4077	Bureå, Skellefteå kommun	SE
+Djupvik	v	56.1195	15.5221	Aspö, Karlskrona kommun	SE
+Djupvik	v	56.2450	16.4075	Ås, Mörbylånga kommun	SE
+Djupvik	v	56.7845	15.0632	Furuby, Växjö kommun	SE
+Djupvik	v	57.5748	11.7929	Styrsö, Göteborgs kommun	SE
+Djupvik	v	57.8781	18.8303	Fleringe, Gotland kommun	SE
+Djupvik	v	58.0360	15.7899	Oppeby, Kinda kommun	SE
+Djupvik	v	58.0917	11.6190	Stala, Orust kommun	SE
+Djupvik	v	58.1554	15.7992	Tjärstad, Kinda kommun	SE
+Djupvik	v	58.1650	11.3757	Gullholmen, Orust kommun	SE
+Djupvik	v	58.2680	11.6695	Bokenäs, Uddevalla kommun	SE
+Djupvik	v	58.4658	16.5307	Å, Norrköpings kommun	SE
+Djupvik	v	58.5893	15.9557	Kullerstad, Norrköpings kommun	SE
+Djupvik	v	58.7036	13.1918	Otterstad, Lidköpings kommun	SE
+Djupvik	v	58.9045	11.6340	Naverstad, Tanums kommun	SE
+Djupvik	v	59.0709	18.2030	Österhaninge, Haninge kommun	SE
+Djupvik	v	59.1077	18.4884	Ornö, Haninge kommun	SE
+Djupvik	v	59.1488	18.4378	Dalarö, Haninge kommun	SE
+Djupvik	v	59.2333	17.7787	Botkyrka kommun	SE
+Djupvik	v	59.2426	16.1769	Öja, Eskilstuna kommun	SE
+Djupvik	v	59.5404	17.6818	Bro, Upplands-Bro kommun	SE
+Djupvik	v	59.5530	17.4435	Kalmar, Håbo kommun	SE
+Djupvik	v	59.6047	17.5168	Yttergran, Håbo kommun	SE
+Djupvik	v	60.2399	18.4252	Harg, Östhammars kommun	SE
+Djupvik	v	60.2556	18.6654	Gräsö, Östhammars kommun	SE
+Djupvik	v	60.3965	14.9973	Gagnef, Gagnefs kommun	SE
+Djupvik	v	60.7958	14.2061	Venjan, Mora kommun	SE
+Djupvik	v	60.9256	14.4958	Mora kommun	SE
+Djupvik	v	61.0274	14.9565	Rättvik, Rättviks kommun	SE
+Djupvik	v	61.1126	15.6365	Rättvik, Rättviks kommun	SE
+Djupvik	v	61.1147	14.5051	Våmhus, Mora kommun	SE
+Djupvik	v	61.1183	13.9148	Älvdalen, Älvdalens kommun	SE
+Djupvik	v	61.3345	13.3882	Älvdalen, Älvdalens kommun	SE
+Djupviken	v	57.1500	16.5338	Döderhult, Oskarshamns kommun	SE
+Djupviken	v	57.1866	16.4589	Döderhult, Oskarshamns kommun	SE
+Djupviken	v	57.5172	16.6547	Misterhult, Oskarshamns kommun	SE
+Djupviken	v	57.5718	16.6451	Misterhult, Västerviks kommun	SE
+Djupviken	v	57.6508	16.3631	Hjorted, Västerviks kommun	SE
+Djupviken	v	57.6725	16.6485	Västrum, Västerviks kommun	SE
+Djupviken	v	57.8442	12.4244	Skallsjö, Lerums kommun	SE
+Djupviken	v	57.9202	16.5951	Loftahammar, Västerviks kommun	SE
+Djupviken	v	58.0801	11.4717	Mollösund, Orust kommun	SE
+Djupviken	v	58.0923	11.9510	Ucklum, Stenungsunds kommun	SE
+Djupviken	v	58.1182	11.8383	Ödsmål, Stenungsunds kommun	SE
+Djupviken	v	58.1448	15.8495	Kättilstad, Kinda kommun	SE
+Djupviken	v	58.2528	17.0138	Gryt, Valdemarsviks kommun	SE
+Djupviken	v	58.4422	16.8031	Rönö, Norrköpings kommun	SE
+Djupviken	v	58.6248	14.3773	Undenäs, Karlsborgs kommun	SE
+Djupviken	v	58.6279	14.5581	Undenäs, Karlsborgs kommun	SE
+Djupviken	v	58.6596	17.1070	Oxelösund, Oxelösunds kommun	SE
+Djupviken	v	58.7145	14.7914	Hammar, Askersunds kommun	SE
+Djupviken	v	58.7790	17.4711	Bälinge, Nyköpings kommun	SE
+Djupviken	v	58.8246	16.7988	Stigtomta, Nyköpings kommun	SE
+Djupviken	v	58.8316	16.3060	Björkvik, Katrineholms kommun	SE
+Djupviken	v	58.8587	15.2726	Godegård, Motala kommun	SE
+Djupviken	v	58.8669	15.2508	Lerbäck, Askersunds kommun	SE
+Djupviken	v	58.8814	14.9408	Askersund, Askersunds kommun	SE
+Djupviken	v	58.9241	16.0626	Östra Vingåker, Katrineholms kommun	SE
+Djupviken	v	58.9550	16.5747	Blacksta, Flens kommun	SE
+Djupviken	v	58.9752	18.0177	Ösmo, Nynäshamns kommun	SE
+Djupviken	v	58.9773	15.8067	Skedevi, Finspångs kommun	SE
+Djupviken	v	58.9878	18.1651	Muskö, Haninge kommun	SE
+Djupviken	v	58.9969	18.3932	Ornö, Haninge kommun	SE
+Djupviken	v	59.0035	15.1744	Hallsberg, Hallsbergs kommun	SE
+Djupviken	v	59.0124	18.1866	Muskö, Haninge kommun	SE
+Djupviken	v	59.0338	18.3525	Ornö, Haninge kommun	SE
+Djupviken	v	59.0340	18.1724	Muskö, Haninge kommun	SE
+Djupviken	v	59.0470	14.1773	Rudskoga, Kristinehamns kommun	SE
+Djupviken	v	59.0539	18.1054	Västerhaninge, Haninge kommun	SE
+Djupviken	v	59.1352	17.5098	Tveta, Södertälje kommun	SE
+Djupviken	v	59.1894	18.4018	Tyresö kommun	SE
+Djupviken	v	59.2416	16.1882	Näshulta, Eskilstuna kommun	SE
+Djupviken	v	59.2443	18.6123	Ingarö, Värmdö kommun	SE
+Djupviken	v	59.2554	18.6548	Värmdö kommun	SE
+Djupviken	v	59.3139	18.8315	Djurö, Värmdö kommun	SE
+Djupviken	v	59.3684	13.6107	Karlstad, Karlstads kommun	SE
+Djupviken	v	59.3693	18.7097	Djurö, Värmdö kommun	SE
+Djupviken	v	59.3718	18.6258	Djurö, Värmdö kommun	SE
+Djupviken	v	59.3821	18.8116	Möja, Värmdö kommun	SE
+Djupviken	v	59.3992	18.1397	Östra Ryd, Lidingö kommun	SE
+Djupviken	v	59.4220	17.6959	Hilleshög, Ekerö kommun	SE
+Djupviken	v	59.4319	15.3137	Ervalla, Örebro kommun	SE
+Djupviken	v	59.4326	18.5725	Ljusterö, Österåkers kommun	SE
+Djupviken	v	59.4526	18.3864	Österåker, Österåkers kommun	SE
+Djupviken	v	59.4924	18.7478	Ljusterö, Österåkers kommun	SE
+Djupviken	v	59.5308	18.6758	Ljusterö, Österåkers kommun	SE
+Djupviken	v	59.5747	14.8847	Nora kommun	SE
+Djupviken	v	59.6078	18.8617	Blidö, Norrtälje kommun	SE
+Djupviken	v	59.6213	19.0200	Blidö, Norrtälje kommun	SE
+Djupviken	v	59.6268	18.7715	Länna, Norrtälje kommun	SE
+Djupviken	v	59.6341	12.5592	Arvika kommun	SE
+Djupviken	v	59.6676	14.5481	Grythyttan, Hällefors kommun	SE
+Djupviken	v	59.6782	14.6298	Grythyttan, Hällefors kommun	SE
+Djupviken	v	59.7240	17.5501	Skokloster, Håbo kommun	SE
+Djupviken	v	59.7408	18.8838	Frötuna, Norrtälje kommun	SE
+Djupviken	v	59.7747	17.6443	Alsike, Knivsta kommun	SE
+Djupviken	v	59.7753	14.2136	Färnebo, Filipstads kommun	SE
+Djupviken	v	59.7961	15.6079	Skinnskatteberg, Skinnskattebergs kommun	SE
+Djupviken	v	59.9775	15.1921	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Djupviken	v	59.9956	15.1286	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Djupviken	v	60.0063	15.6927	Söderbärke, Smedjebackens kommun	SE
+Djupviken	v	60.0077	15.2302	Norrbärke, Smedjebackens kommun	SE
+Djupviken	v	60.0506	17.0989	Huddunge, Heby kommun	SE
+Djupviken	v	60.0939	15.5358	Söderbärke, Smedjebackens kommun	SE
+Djupviken	v	60.1387	16.3692	Folkärna, Avesta kommun	SE
+Djupviken	v	60.1620	15.2925	Norrbärke, Smedjebackens kommun	SE
+Djupviken	v	60.1850	18.4835	Harg, Östhammars kommun	SE
+Djupviken	v	60.1905	18.7664	Singö, Norrtälje kommun	SE
+Djupviken	v	60.2052	16.3232	Folkärna, Avesta kommun	SE
+Djupviken	v	60.2064	16.8130	Nora, Heby kommun	SE
+Djupviken	v	60.2846	14.4326	Nås, Vansbro kommun	SE
+Djupviken	v	60.3612	16.8417	Österfärnebo, Sandvikens kommun	SE
+Djupviken	v	60.5562	15.9096	Vika, Falu kommun	SE
+Djupviken	v	60.5817	15.9586	Vika, Falu kommun	SE
+Djupviken	v	60.6841	16.0888	Sundborn, Falu kommun	SE
+Djupviken	v	60.9321	12.8975	Lima, Malung-Sälens kommun	SE
+Djupviken	v	60.9407	15.3415	Rättvik, Rättviks kommun	SE
+Djupviken	v	60.9698	15.6933	Enviken, Falu kommun	SE
+Djupviken	v	61.0245	13.9964	Mora kommun	SE
+Djupviken	v	61.0269	16.7277	Ockelbo kommun	SE
+Djupviken	v	61.0566	15.9856	Bollnäs kommun	SE
+Djupviken	v	61.0624	14.4311	Mora kommun	SE
+Djupviken	v	61.0974	17.1904	Skog, Söderhamns kommun	SE
+Djupviken	v	61.1701	16.0181	Alfta, Ovanåkers kommun	SE
+Djupviken	v	61.2320	17.1983	Söderhamn, Söderhamns kommun	SE
+Djupviken	v	61.5783	17.1894	Njutånger, Hudiksvalls kommun	SE
+Djupviken	v	61.8064	12.4589	Idre, Älvdalens kommun	SE
+Djupviken	v	62.0445	16.1473	Ljusdal, Ljusdals kommun	SE
+Djupviken	v	62.1811	14.9180	Ytterhogdal, Härjedalens kommun	SE
+Djupviken	v	62.3608	12.5917	Tännäs, Härjedalens kommun	SE
+Djupviken	v	62.6264	14.1242	Klövsjö, Bergs kommun	SE
+Djupviken	v	62.6707	16.5179	Holm, Sundsvalls kommun	SE
+Djupviken	v	62.7335	14.6267	Berg, Bergs kommun	SE
+Djupviken	v	62.7682	16.9638	Liden, Sundsvalls kommun	SE
+Djupviken	v	62.8046	16.7783	Liden, Sundsvalls kommun	SE
+Djupviken	v	63.0222	15.0919	Sundsjö, Bräcke kommun	SE
+Djupviken	v	63.0481	18.5423	Vibyggerå, Kramfors kommun	SE
+Djupviken	v	63.0742	18.6674	Nätra, Örnsköldsviks kommun	SE
+Djupviken	v	63.1947	18.0506	Sidensjö, Örnsköldsviks kommun	SE
+Djupviken	v	63.4801	19.3177	Nordmaling, Nordmalings kommun	SE
+Djupviken	v	63.4924	15.5165	Hammerdal, Strömsunds kommun	SE
+Djupviken	v	63.4951	19.6521	Nordmaling, Nordmalings kommun	SE
+Djupviken	v	63.5193	19.4363	Nordmaling, Nordmalings kommun	SE
+Djupviken	v	63.6308	15.5672	Hammerdal, Strömsunds kommun	SE
+Djupviken	v	63.6574	20.1576	Umeå kommun	SE
+Djupviken	v	63.6704	20.2650	Umeå kommun	SE
+Djupviken	v	63.8036	14.5424	Laxsjö, Krokoms kommun	SE
+Djupviken	v	63.8554	20.6825	Sävar, Umeå kommun	SE
+Djupviken	v	63.8760	15.4672	Ström, Strömsunds kommun	SE
+Djupviken	v	63.9265	13.7704	Offerdal, Krokoms kommun	SE
+Djupviken	v	64.0306	16.0764	Bodum, Strömsunds kommun	SE
+Djupviken	v	64.0806	16.2365	Tåsjö, Strömsunds kommun	SE
+Djupviken	v	64.1303	19.0781	Bjurholm, Bjurholms kommun	SE
+Djupviken	v	64.3702	19.7482	Degerfors, Vindelns kommun	SE
+Djupviken	v	64.4631	21.0175	Lövånger, Skellefteå kommun	SE
+Djupviken	v	64.4800	19.4498	Degerfors, Vindelns kommun	SE
+Djupviken	v	64.7036	21.2598	Skellefteå kommun	SE
+Djupviken	v	64.9440	19.3328	Norsjö kommun	SE
+Djupviken	v	65.0646	19.4030	Norsjö kommun	SE
+Djupviken	v	65.0960	21.5238	Hortlax, Piteå kommun	SE
+Djupviken	v	65.3227	19.4388	Arvidsjaur, Arvidsjaurs kommun	SE
+Djupviken	v	65.3652	18.1024	Sorsele kommun	SE
+Djupviken	v	65.4437	22.4123	Nederluleå, Luleå kommun	SE
+Djupviken	v	65.4458	20.7803	Piteå kommun	SE
+Djupviken	v	65.5306	20.8074	Piteå kommun	SE
+Djupviken	v	65.5421	20.7435	Piteå kommun	SE
+Djupviken	v	65.5890	20.8309	Älvsby, Älvsbyns kommun	SE
+Djupviken	v	65.6691	19.0994	Arvidsjaur, Arvidsjaurs kommun	SE
+Djupviken	v	65.7266	20.6788	Älvsby, Älvsbyns kommun	SE
+Djupviken	v	65.7631	22.6882	Töre, Kalix kommun	SE
+Djupviken	v	65.7693	18.2261	Arjeplog, Arjeplogs kommun	SE
+Djupviken	v	65.8137	23.5541	Nederkalix, Kalix kommun	SE
+Djupviken	v	65.8326	22.8226	Nederkalix, Kalix kommun	SE
+Djupviken	v	65.9016	19.2171	Arvidsjaur, Arvidsjaurs kommun	SE
+Djupviken	v	66.1096	21.9376	Råneå, Bodens kommun	SE
+Djupviken	v	66.1239	21.7514	Råneå, Bodens kommun	SE
+Djupviken	v	66.1239	22.7217	Töre, Kalix kommun	SE
+Djupviken	v	66.1559	22.4586	Töre, Kalix kommun	SE
+Djupviken	v	66.2007	21.7460	Råneå, Bodens kommun	SE
+Djupviken	v	66.2019	22.7421	Överkalix kommun	SE
+Djupvikeviken	v	57.3573	16.5526	Misterhult, Oskarshamns kommun	SE
+Djupvågen	v	63.3880	15.6415	Borgvattnet, Ragunda kommun	SE
+Lill-Djupviken	v	61.1441	14.3198	Våmhus, Mora kommun	SE
+Lilla Djupviken	v	57.5988	16.6941	Västrum, Västerviks kommun	SE
+Lilla Djupviken	v	59.1316	17.3593	Vårdinge, Södertälje kommun	SE
+Lilla Djupviken	v	59.7718	14.2188	Färnebo, Filipstads kommun	SE
+Lilla Djupviken	v	65.5402	20.7534	Piteå kommun	SE
+Stor-Djupviken	v	61.1439	14.3138	Våmhus, Mora kommun	SE
+Stora Djupviken	v	57.5993	16.6961	Västrum, Västerviks kommun	SE
+Stora Djupviken	v	59.1295	17.3573	Vårdinge, Södertälje kommun	SE
+Västra Djupvik	v	57.7752	18.9767	Rute, Gotland kommun	SE
+Östra Djupvik	v	57.7744	18.9827	Rute, Gotland kommun	SE

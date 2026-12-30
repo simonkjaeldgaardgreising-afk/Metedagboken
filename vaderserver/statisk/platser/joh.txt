@@ -1,0 +1,830 @@
+Johannedal	T	62.4352	17.3801	Sundsvalls kommun	SE	2592
+Johannishus	T	56.2201	15.4176	Ronneby kommun	SE	766
+Johansfors	T	56.6968	15.5417	Emmaboda kommun	SE
+Johannesburg	T	-26.2023	28.0436	Gauteng	ZA	9418183
+Johor Baharu	T	1.4655	103.7578	Johor	MY	858118	Johor Bahru
+Johns Creek	T	34.0289	-84.1986	Georgia	US	83335
+Johnson City	T	36.3134	-82.3535	Tennessee	US	66027
+Johor Jaya	T	1.5392	103.8092	Johor	MY	66000
+Johnston	T	41.8219	-71.5067	Rhode Island	US	29247
+Johnston	T	41.6730	-93.6977	Iowa	US	20871
+Johnstown	T	40.3267	-78.9220	Pennsylvania	US	19966
+Johannisthal	T	52.4465	13.5066	State of Berlin	DE	19960
+Johi	T	26.6923	67.6143	Sindh	PK	16311
+Johnstone	T	55.8291	-4.5160	Skottland	GB	15930
+Johnstown	T	40.3369	-104.9122	Colorado	US	14896
+Johnson City	T	42.1156	-75.9588	New York	US	14773
+Johnsonville	T	-41.2213	174.8030	Wellington	NZ	12150
+Johin	T	5.8046	-6.7844	Bas-Sassandra	CI	11281
+Jõhvi	T	59.3592	27.4211	Ida-Viru län	EE	10130
+Johnstown	T	43.0067	-74.3676	New York	US	8345
+Johannesvorstadt	T	50.9923	11.0346	Thuringia	DE	7525
+Johnson Lane	T	39.0480	-119.7221	Nevada	US	6490
+Johnsburg	T	42.3800	-88.2420	Illinois	US	6310
+Johanngeorgenstadt	T	50.4325	12.7114	Sachsen	DE	5573
+Jöhlingen	T	49.0322	8.5735	Baden-Württemberg	DE	5336
+Johnstown	T	40.1537	-82.6852	Ohio	US	4918
+Johannesberg	T	50.0316	9.1425	Bayern	DE	3914
+Johnson	T	36.1329	-94.1655	Arkansas	US	3634
+Johnston City	T	37.8206	-88.9276	Illinois	US	3500
+Johnson Creek	T	43.0761	-88.7743	Wisconsin	US	2913
+Johnsonburg	T	40.8862	-78.8778	Pennsylvania	US	2818
+Johanniskirchen	T	48.5333	12.9500	Bayern	DE	2470
+Jöhstadt	T	50.5123	13.0946	Sachsen	DE	2413
+River John	T	45.7501	-63.0487	Nova Scotia	CA	2399
+Johnsonburg	T	41.4906	-78.6750	Pennsylvania	US	2371
+Johnston	T	33.8321	-81.8009	South Carolina	US	2348
+Johnston	T	-12.4876	131.0117	Northern Territory	AU	2042
+Johnston Square	T	39.3035	-76.6062	Maryland	US	1993
+Johnson City	T	30.2769	-98.4120	Texas	US	1959
+Johnston	T	51.7556	-4.9967	Wales	GB	1941
+Johnsonville	T	36.0601	-87.9528	Tennessee	US	1748
+John Day	T	44.4160	-118.9530	Oregon	US	1680
+Johnsonville	T	33.8179	-79.4492	South Carolina	US	1504
+Johnson	T	44.6356	-72.6804	Vermont	US	1451
+Johnson	T	37.5706	-101.7510	Kansas	US	1327
+Johnstonville	T	40.3843	-120.5875	Kalifornien	US	1024
+Johnstown	T	53.2383	-6.6222	Leinster	IE	1005
+John Sam Lake	T	48.1093	-122.2460	Washington	US	956
+Johns Hopkins Homewood	T	39.3293	-76.6213	Maryland	US	742
+Johnshaven	T	56.7943	-2.3362	Skottland	GB	670
+Johnson Siding	T	44.0847	-103.4380	South Dakota	US	659
+Johnstown Bridge	T	53.4039	-6.8589	Leinster	IE	650
+Johnson City	T	45.4046	-122.5790	Oregon	US	580
+Johnsbach	T	47.5333	14.5833	Steiermark	AT	142
+Joho	T	-6.8664	111.5861	Jawa Tengah	ID
+Johogunung	T	-6.7175	111.5025	Jawa Tengah	ID
+Johan-Arntstjärnen	s	65.7436	16.9270	Sorsele kommun	SE
+Johan-Danielsforsen	a	65.1379	21.0064	Byske, Skellefteå kommun	SE
+Johan-Embriktstjärnen	s	62.0006	13.9740	Sveg, Härjedalens kommun	SE
+Johan-Ersabäcken	a	63.5193	14.8127	Häggenås, Östersunds kommun	SE
+Johan-Olofshålet	s	64.9126	19.0410	Norsjö kommun	SE
+Johan-Petterstjärnen	s	64.3290	16.2391	Dorotea kommun	SE
+Johannahålet	s	62.9261	16.7722	Fors, Ragunda kommun	SE
+Johannatjärnen	s	65.8402	18.1462	Arjeplog, Arjeplogs kommun	SE
+Johannes bäck	a	56.5464	15.3113	Älmeboda, Tingsryds kommun	SE
+Johannesbobäcken	a	63.9319	18.8908	Bjurholm, Bjurholms kommun	SE
+Johannesbotjärnen	s	63.9336	18.8995	Bjurholm, Bjurholms kommun	SE
+Johannesforsdammet	s	62.2166	16.6433	Attmar, Sundsvalls kommun	SE
+Johannessjöarna	s	66.6722	20.5296	Jokkmokk, Jokkmokks kommun	SE
+Johannestjärnen	s	59.9529	15.5106	Malingsbo, Smedjebackens kommun	SE
+Johannikällan	a	61.4782	12.9272	Särna, Älvdalens kommun	SE
+Johannikällan	s	61.4717	12.9277	Särna, Älvdalens kommun	SE
+Johanssonssjön	s	66.6711	20.9635	Gällivare kommun	SE
+Johanstjärnen	s	61.1800	12.8371	Lima, Malung-Sälens kommun	SE
+Johanstjärnen	s	62.3588	16.0016	Torp, Ånge kommun	SE
+Johantjärnarna	s	63.8746	14.3890	Laxsjö, Krokoms kommun	SE
+Johantjärnarna	s	63.8768	14.3585	Föllinge, Krokoms kommun	SE
+Johantjärnen	s	64.8148	19.3502	Norsjö kommun	SE
+Johantjärnen	s	65.7565	19.4437	Arvidsjaur, Arvidsjaurs kommun	SE
+Johkajávri	s	67.7844	20.6404	Kiruna kommun	SE
+Johkenjeana	a	63.2223	12.0756	Åre kommun	SE
+Johkenjeana	s	63.2195	12.0501	Åre kommun	SE
+Johkenjuananjohke	a	63.1093	12.4147	Undersåker, Åre kommun	SE
+Joholabäcken	a	60.4134	12.7152	Östmark, Torsby kommun	SE
+Johánasjávri	s	67.9071	19.9330	Kiruna kommun	SE
+Johålet	s	63.7960	13.1555	Kall, Åre kommun	SE
+Johåltjärnen	s	63.7977	15.1399	Gåxsjö, Strömsunds kommun	SE
+Johan Frisokanaal	a	52.8843	5.3918	Friesland	NL
+Johan Lund-bekken	a	65.2013	13.2966	Grane, Nordland fylke	NO
+Johan-Karlbekken	a	69.1655	18.4702	Målselv, Troms fylke	NO
+Johanandersobekken	a	65.5178	13.8157	Hattfjelldal, Nordland fylke	NO
+Johanbekken	a	63.9954	11.9340	Steinkjer, Trøndelag fylke	NO
+Johanbekken	a	64.7343	12.2323	Høylandet, Trøndelag fylke	NO
+Johanelva	a	65.5770	12.4100	Vevelstad, Nordland fylke	NO
+Johanelva	a	68.7801	17.6000	Lavangen, Troms fylke	NO
+Johanelva	a	69.2980	17.8121	Senja, Troms fylke	NO
+Johanlitjørna	s	64.2677	10.6560	Osen, Trøndelag fylke	NO
+Johannakildbekken	a	65.4803	14.3358	Hattfjelldal, Nordland fylke	NO
+Johannavannet	s	70.0399	21.2559	Skjervøy, Troms fylke	NO
+Johannes Brack	s	53.0663	11.3432	Brandenburg	DE
+Johannes Posttocht	a	52.6604	5.7180	Flevoland	NL
+Johannes Teich	s	51.6833	14.5167	Brandenburg	DE
+Johannes-bekken	a	66.3296	13.5315	Rana, Nordland fylke	NO
+Johannesbach	a	52.0634	8.6028	Nordrhein-Westfalen	DE
+Johannesbekken	a	64.3175	12.6998	Snåase - Snåsa, Trøndelag fylke	NO
+Johannesbekken	a	65.5288	14.4673	Hattfjelldal, Nordland fylke	NO
+Johannesbekken	a	66.0071	13.3178	Vefsn, Nordland fylke	NO
+Johanneselva	a	68.9966	17.8822	Dyrøy, Troms fylke	NO
+Johannesgraben	a	48.9327	12.3948	Bayern	DE
+Johanneslabekken	a	69.2595	18.6652	Målselv, Troms fylke	NO
+Johannesmobekken	a	66.0703	13.9190	Hemnes, Nordland fylke	NO
+Johannesolabekken	a	61.2110	11.9008	Trysil, Innlandet fylke	NO
+Johannestjønna	s	63.9103	11.6829	Steinkjer, Trøndelag fylke	NO
+Johannestjønna	s	64.8382	13.1533	Namsskogan, Trøndelag fylke	NO
+Johannestjørna	s	66.3903	14.7830	Rana, Nordland fylke	NO
+Johannesvatna	s	70.8464	27.8481	Gamvik, Finnmark fylke	NO
+Johannesvatnet	s	58.9568	5.8707	Sandnes, Rogaland fylke	NO
+Johannesvatnet	s	59.3387	5.2240	Karmøy, Rogaland fylke	NO
+Johanneswijk	a	52.7458	6.5692	Drenthe	NL
+Johannisbek	a	54.3073	10.7852	Schleswig-Holstein	DE
+Johannisgraben	a	52.5255	9.7724	Niedersachsen	DE
+Johanpettertjørna	s	64.1394	10.5332	Åfjord, Trøndelag fylke	NO
+Johanpullen	s	60.7532	10.0467	Nordre Land, Innlandet fylke	NO
+Johansdamman	s	59.2814	8.8122	Kviteseid, Telemark fylke	NO
+Johanslettbekken	a	63.1120	10.0932	Melhus, Trøndelag fylke	NO
+Johanslibekken	a	62.5107	9.0426	Sunndal, Møre og Romsdal	NO
+Johanstitjørna	s	61.2943	5.2307	Fjaler, Vestland fylke	NO
+Johanstjern	s	60.2089	10.5293	Jevnaker, Akershus fylke	NO
+Johanstjørna	s	58.4647	6.4924	Lund, Rogaland fylke	NO
+Johanteigbekken	a	65.8944	13.9728	Hemnes, Nordland fylke	NO
+Johantjønna	s	63.6877	8.5225	Frøya, Trøndelag fylke	NO
+Johantjønna	s	66.1957	14.2981	Rana, Nordland fylke	NO
+Johantjørna	s	64.7312	12.2350	Høylandet, Trøndelag fylke	NO
+Johanvatn	s	70.6522	23.0013	Hammerfest, Finnmark fylke	NO
+Johanvatnet	s	65.5700	12.4404	Vevelstad, Nordland fylke	NO
+Johanvatnet	s	67.3458	14.7336	Bodø, Nordland fylke	NO
+Johanvatnet	s	67.4323	15.3244	Fauske, Nordland fylke	NO
+Johdasjärvi	s	61.1039	26.5862	Kouvola, Kymmenedalen	FI
+Johillelva	a	61.7436	6.0473	Gloppen, Vestland fylke	NO
+Johkageašláddot	s	70.0346	27.5864	Pohjois-Lappi, Lappland	FI
+Johkalahkit	a	69.1507	19.4441	Balsfjord, Troms fylke	NO
+Johkaluoppal	s	69.7307	23.8336	Alta, Finnmark fylke	NO
+Johkamohkki	a	69.6342	27.1850	Pohjois-Lappi, Lappland	FI
+Johkanoja	a	67.2309	28.5238	Itä-Lappi, Lappland	FI
+Johns River	a	52.2667	-7.1000		IE
+Johnsbach	a	47.5833	14.5833	Steiermark	AT
+Johnstown Lough	s	53.6062	-7.1539	Westmeath, Leinster	IE
+Johnsåstjønnan	s	58.2097	7.5510	Lindesnes, Agder fylke	NO
+Joholbekken	a	64.2595	11.3657	Namsos, Trøndelag fylke	NO
+Johteenoja	a	61.9464	24.8036	Jämsä, Mellersta Finland	FI
+Johtinjohka	a	70.1855	28.5748	Nesseby, Finnmark fylke	NO
+Johttejárjohka	a	69.4910	27.5179	Pohjois-Lappi, Lappland	FI
+Johushølen	s	61.5494	10.1402	Ringebu, Innlandet fylke	NO
+Jóhannsgil	a	66.0000	-17.0667	Nordöst	IS
+Jõhve Oja	a	58.4331	24.7856	Pärnu län	EE
+Johan-Gabriels	o	63.5554	13.8499	Offerdal, Krokoms kommun	SE
+Johan-Håkansgården	o	58.2915	13.7283	Stenstorp, Falköpings kommun	SE
+Johan-Lars	o	63.4862	13.0988	Kall, Åre kommun	SE
+Johan-Larsgården	o	59.9343	14.1262	Nordmark, Filipstads kommun	SE
+Johan-Nilsabodarna	o	63.7582	14.6501	Föllinge, Krokoms kommun	SE
+Johan-Simsasvallen	o	61.8355	16.2066	Ljusdal, Ljusdals kommun	SE
+Johankölen	o	62.4324	14.2160	Klövsjö, Bergs kommun	SE
+Johannalund	o	58.2320	16.5709	Ringarum, Valdemarsviks kommun	SE
+Johannas	o	57.2413	12.7061	Källsjö, Falkenbergs kommun	SE
+Johanneberg	o	56.4580	12.9407	Skummeslöv, Laholms kommun	SE
+Johanneberg	o	57.4841	15.5345	Karlstorp, Vetlanda kommun	SE
+Johanneberg	o	57.6885	11.9853	Göteborg, Göteborgs kommun	SE
+Johanneberg	o	57.7859	12.2375	Lerum, Lerums kommun	SE
+Johanneberg	o	57.8363	12.3736	Skallsjö, Lerums kommun	SE
+Johanneberg	o	58.0621	12.1596	Tunge, Lilla Edets kommun	SE
+Johanneberg	o	58.3344	14.2753	Hjo kommun	SE
+Johanneberg	o	58.3697	14.0982	Värsås, Skövde kommun	SE
+Johanneberg	o	58.3795	14.3095	Grevbäck, Hjo kommun	SE
+Johanneberg	o	58.3878	12.7608	Särestad, Grästorps kommun	SE
+Johanneberg	o	58.5002	12.9978	Örslösa, Lidköpings kommun	SE
+Johanneberg	o	58.5100	13.4855	Vättlösa, Götene kommun	SE
+Johanneberg	o	58.9066	16.7988	Husby-Oppunda, Nyköpings kommun	SE
+Johanneberg	o	58.9604	17.3481	Torsåker, Gnesta kommun	SE
+Johanneberg	o	59.3936	13.1337	Grums kommun	SE
+Johanneberg	o	59.6797	17.3987	Hjälsta, Enköpings kommun	SE
+Johanneberg	o	59.7426	18.1260	Gottröra, Norrtälje kommun	SE
+Johannebo	o	62.9160	17.9680	Skog, Kramfors kommun	SE
+Johannebo	o	63.0666	17.6140	Dal, Kramfors kommun	SE
+Johanneborg	o	59.8527	18.1830	Almunge, Uppsala kommun	SE
+Johannedal	o	56.6649	15.8544	Madesjö, Nybro kommun	SE
+Johannedal	o	57.6766	12.3320	Härryda kommun	SE
+Johannedal	o	57.6945	12.5105	Bollebygd, Bollebygds kommun	SE
+Johannedal	o	58.2328	13.5966	Gudhem, Falköpings kommun	SE
+Johannedal	o	58.4822	14.0943	Götlunda, Skövde kommun	SE
+Johannedal	o	59.0968	15.8360	Västra Vingåker, Vingåkers kommun	SE
+Johannedal	o	59.5710	17.0293	Enköpings-Näs, Enköpings kommun	SE
+Johannedal	o	59.7067	17.7604	Knivsta kommun	SE
+Johannedal	o	59.7633	17.7581	Alsike, Knivsta kommun	SE
+Johannedalsboningarna	o	62.7697	16.8078	Liden, Sundsvalls kommun	SE
+Johannehill	o	59.7431	18.2074	Gottröra, Norrtälje kommun	SE
+Johannelund	o	56.0928	14.0904	Färlöv, Kristianstads kommun	SE
+Johannelund	o	56.5889	13.6753	Traryd, Markaryds kommun	SE
+Johannelund	o	56.6212	14.5567	Västra Torsås, Alvesta kommun	SE
+Johannelund	o	56.8086	14.5100	Blädinge, Alvesta kommun	SE
+Johannelund	o	56.8980	14.6730	Bergunda, Växjö kommun	SE
+Johannelund	o	57.0828	16.3469	Mönsterås kommun	SE
+Johannelund	o	57.3338	16.1820	Kristdala, Oskarshamns kommun	SE
+Johannelund	o	57.3688	14.9497	Myresjö, Vetlanda kommun	SE
+Johannelund	o	57.3891	15.0817	Bäckseda, Vetlanda kommun	SE
+Johannelund	o	57.5624	13.1264	Sexdrega, Svenljunga kommun	SE
+Johannelund	o	57.6640	11.8599	Göteborg, Göteborgs kommun	SE
+Johannelund	o	57.8274	16.3277	Hallingeberg, Västerviks kommun	SE
+Johannelund	o	57.8768	14.8120	Lommaryd, Aneby kommun	SE
+Johannelund	o	57.8800	16.1849	Odensvi, Västerviks kommun	SE
+Johannelund	o	57.8884	14.8912	Marbäck, Aneby kommun	SE
+Johannelund	o	57.9179	12.7702	Nårunga, Vårgårda kommun	SE
+Johannelund	o	58.0829	13.3254	Grolanda, Falköpings kommun	SE
+Johannelund	o	58.1403	14.0252	Daretorp, Tidaholms kommun	SE
+Johannelund	o	58.1485	13.9301	Baltak, Tidaholms kommun	SE
+Johannelund	o	58.1551	16.4931	Tryserum, Valdemarsviks kommun	SE
+Johannelund	o	58.2460	14.6623	Ödeshög, Ödeshögs kommun	SE
+Johannelund	o	58.2628	13.6463	Segerstad, Falköpings kommun	SE
+Johannelund	o	58.3122	11.8456	Forshälla, Uddevalla kommun	SE
+Johannelund	o	58.3649	12.7707	Håle, Grästorps kommun	SE
+Johannelund	o	58.3707	14.2001	Tibro kommun	SE
+Johannelund	o	58.3938	15.6665	Linköping, Linköpings kommun	SE
+Johannelund	o	58.3980	14.2687	Tibro kommun	SE
+Johannelund	o	58.4306	16.4525	Mogata, Söderköpings kommun	SE
+Johannelund	o	58.4413	16.7552	Rönö, Norrköpings kommun	SE
+Johannelund	o	58.4624	15.9823	Skärkind, Norrköpings kommun	SE
+Johannelund	o	58.5701	13.8421	Tidavad, Mariestads kommun	SE
+Johannelund	o	58.5997	14.1904	Ekeskog, Töreboda kommun	SE
+Johannelund	o	58.6127	16.4525	Östra Stenby, Norrköpings kommun	SE
+Johannelund	o	58.6229	13.9968	Hjälstad, Töreboda kommun	SE
+Johannelund	o	58.6596	11.7903	Krokstad, Munkedals kommun	SE
+Johannelund	o	58.6785	13.8016	Leksberg, Mariestads kommun	SE
+Johannelund	o	58.8669	14.3235	Hova, Gullspångs kommun	SE
+Johannelund	o	59.0904	15.2221	Kumla kommun	SE
+Johannelund	o	59.1468	12.8683	Tveta, Säffle kommun	SE
+Johannelund	o	59.2851	14.9230	Vintrosa, Örebro kommun	SE
+Johannelund	o	59.3423	17.9822	Stockholm, Stockholms kommun	SE
+Johannelund	o	59.3540	15.6859	Götlunda, Arboga kommun	SE
+Johannelund	o	59.3884	18.4807	Värmdö kommun	SE
+Johannelund	o	59.4094	17.6597	Färentuna, Ekerö kommun	SE
+Johannelund	o	59.4675	14.5041	Karlskoga kommun	SE
+Johannelund	o	59.4733	18.5308	Ljusterö, Österåkers kommun	SE
+Johannelund	o	59.4773	18.2729	Österåker, Österåkers kommun	SE
+Johannelund	o	59.5060	17.9167	Hammarby, Upplands Väsby kommun	SE
+Johannelund	o	59.5666	18.1877	Vada, Vallentuna kommun	SE
+Johannelund	o	59.5991	18.0623	Markim, Vallentuna kommun	SE
+Johannelund	o	59.6940	18.2602	Närtuna, Norrtälje kommun	SE
+Johannelund	o	59.7362	18.2690	Rimbo, Norrtälje kommun	SE
+Johannelund	o	59.7507	17.3492	Gryta, Enköpings kommun	SE
+Johannelund	o	59.7830	17.9247	Östuna, Knivsta kommun	SE
+Johannelund	o	59.7924	17.5550	Uppsala-Näs, Uppsala kommun	SE
+Johannelund	o	59.7938	17.4755	Ramsta, Uppsala kommun	SE
+Johannelund	o	59.7972	18.7171	Estuna, Norrtälje kommun	SE
+Johannelund	o	59.7976	18.8047	Roslags-Bro, Norrtälje kommun	SE
+Johannelund	o	59.8531	17.4841	Vänge, Uppsala kommun	SE
+Johannelund	o	59.8562	17.2644	Skogs-Tibble, Uppsala kommun	SE
+Johannelund	o	59.8593	17.7164	Uppsala kommun	SE
+Johannelund	o	59.9045	18.2655	Knutby, Uppsala kommun	SE
+Johannelund	o	59.9127	17.9048	Rasbo, Uppsala kommun	SE
+Johannelund	o	59.9340	18.1211	Faringe, Uppsala kommun	SE
+Johannelund	o	59.9668	17.7161	Lena, Uppsala kommun	SE
+Johannelund	o	60.0466	16.2239	Västerfärnebo, Sala kommun	SE
+Johannelund	o	60.2474	18.3864	Harg, Östhammars kommun	SE
+Johannelund	o	60.2815	18.2712	Börstil, Östhammars kommun	SE
+Johannelund	o	60.3571	18.4804	Gräsö, Östhammars kommun	SE
+Johannelund	o	62.7510	17.9105	Högsjö, Härnösands kommun	SE
+Johannelund	o	62.7553	17.8721	Säbrå, Härnösands kommun	SE
+Johannelund	o	64.3429	19.1502	Degerfors, Vindelns kommun	SE
+Johannelund	o	64.8208	19.5702	Norsjö kommun	SE
+Johannelund	o	65.0301	19.9349	Jörn, Skellefteå kommun	SE
+Johannelund	o	65.8200	17.6243	Arjeplog, Arjeplogs kommun	SE
+Johannelund	o	66.0021	21.1596	Edefors, Bodens kommun	SE
+Johannero	o	57.0462	13.3658	Långaryd, Hylte kommun	SE
+Johannero	o	59.8388	18.1776	Almunge, Uppsala kommun	SE
+Johannero	o	61.3075	17.1455	Söderhamn, Söderhamns kommun	SE
+Johannes	o	61.2623	16.6739	Segersta, Bollnäs kommun	SE
+Johannes	o	61.7760	15.9378	Färila, Ljusdals kommun	SE
+Johannes fält	o	57.5075	12.5985	Skene, Marks kommun	SE
+Johannes hus	o	56.1370	14.5818	Gammalstorp, Sölvesborgs kommun	SE
+Johannes minne	o	58.1991	12.2227	Fors, Trollhättan kommun	SE
+Johannesberg	o	56.0511	13.9495	Önnestad, Kristianstads kommun	SE
+Johannesberg	o	56.2206	15.7064	Lösen, Karlskrona kommun	SE
+Johannesberg	o	56.2386	14.5587	Jämshög, Olofströms kommun	SE
+Johannesberg	o	56.2630	15.6072	Rödeby, Karlskrona kommun	SE
+Johannesberg	o	56.4769	14.9245	Tingsås, Tingsryds kommun	SE
+Johannesberg	o	56.5752	14.1837	Stenbrohult, Älmhults kommun	SE
+Johannesberg	o	56.7764	12.7361	Rävinge, Halmstads kommun	SE
+Johannesberg	o	56.8027	13.4564	Lidhult, Ljungby kommun	SE
+Johannesberg	o	56.8554	16.6535	Räpplinge, Borgholms kommun	SE
+Johannesberg	o	56.8723	14.7422	Bergunda, Växjö kommun	SE
+Johannesberg	o	56.9868	15.6170	Älghult, Uppvidinge kommun	SE
+Johannesberg	o	57.0151	14.5906	Moheda, Alvesta kommun	SE
+Johannesberg	o	57.1391	15.6581	Fagerhult, Högsby kommun	SE
+Johannesberg	o	57.1419	13.8435	Forsheda, Värnamo kommun	SE
+Johannesberg	o	57.2041	14.9584	Ramkvilla, Vetlanda kommun	SE
+Johannesberg	o	57.2425	15.7729	Mörlunda, Hultsfreds kommun	SE
+Johannesberg	o	57.2455	14.1590	Fryele, Värnamo kommun	SE
+Johannesberg	o	57.2604	14.0372	Värnamo kommun	SE
+Johannesberg	o	57.3652	12.4422	Horred, Marks kommun	SE
+Johannesberg	o	57.3732	14.8610	Lannaskede, Vetlanda kommun	SE
+Johannesberg	o	57.4266	14.6696	Vallsjö, Sävsjö kommun	SE
+Johannesberg	o	57.4349	12.4919	Surteby-Kattunga, Marks kommun	SE
+Johannesberg	o	57.4442	15.0049	Näsby, Vetlanda kommun	SE
+Johannesberg	o	57.4461	15.0718	Vetlanda kommun	SE
+Johannesberg	o	57.4465	16.3586	Misterhult, Oskarshamns kommun	SE
+Johannesberg	o	57.4861	15.2027	Skede, Vetlanda kommun	SE
+Johannesberg	o	57.4924	13.1687	Ullasjö, Svenljunga kommun	SE
+Johannesberg	o	57.5183	15.4592	Karlstorp, Vetlanda kommun	SE
+Johannesberg	o	57.5324	14.9238	Björkö, Vetlanda kommun	SE
+Johannesberg	o	57.5478	15.0572	Mellby, Eksjö kommun	SE
+Johannesberg	o	57.6030	14.7025	Nässjö kommun	SE
+Johannesberg	o	57.6984	13.1823	Toarp, Borås kommun	SE
+Johannesberg	o	57.7016	14.1821	Barnarp, Jönköpings kommun	SE
+Johannesberg	o	57.7115	14.8426	Norra Solberga, Nässjö kommun	SE
+Johannesberg	o	57.7219	15.3133	Svinhult, Ydre kommun	SE
+Johannesberg	o	57.7447	16.6548	Västervik, Västerviks kommun	SE
+Johannesberg	o	57.7559	14.8013	Flisby, Nässjö kommun	SE
+Johannesberg	o	57.7941	12.2082	Bergum, Göteborgs kommun	SE
+Johannesberg	o	57.8245	16.5142	Törnsfall, Västerviks kommun	SE
+Johannesberg	o	57.8472	14.9009	Bredestad, Aneby kommun	SE
+Johannesberg	o	57.8603	14.7058	Lommaryd, Aneby kommun	SE
+Johannesberg	o	57.8678	13.7752	Bjurbäck, Mullsjö kommun	SE
+Johannesberg	o	57.9140	14.7283	Lommaryd, Aneby kommun	SE
+Johannesberg	o	57.9334	16.7187	Loftahammar, Västerviks kommun	SE
+Johannesberg	o	57.9988	14.4313	Jönköpings kommun	SE
+Johannesberg	o	58.0065	11.8363	Jörlanda, Stenungsunds kommun	SE
+Johannesberg	o	58.0342	11.8813	Spekeröd, Stenungsunds kommun	SE
+Johannesberg	o	58.0635	13.1547	Källunga, Herrljunga kommun	SE
+Johannesberg	o	58.0837	14.7433	Linderås, Tranås kommun	SE
+Johannesberg	o	58.1252	15.0094	Ekeby, Boxholms kommun	SE
+Johannesberg	o	58.1450	16.0880	Gärdserum, Åtvidabergs kommun	SE
+Johannesberg	o	58.1864	12.1538	Åsbräcka, Lilla Edets kommun	SE
+Johannesberg	o	58.2092	16.1628	Gärdserum, Åtvidabergs kommun	SE
+Johannesberg	o	58.2199	15.1638	Åsbo, Boxholms kommun	SE
+Johannesberg	o	58.2439	15.0184	Ekeby, Boxholms kommun	SE
+Johannesberg	o	58.2487	12.6710	Främmestad, Essunga kommun	SE
+Johannesberg	o	58.2866	12.4753	Norra Björke, Trollhättan kommun	SE
+Johannesberg	o	58.3584	14.1972	Tibro kommun	SE
+Johannesberg	o	58.3628	16.4242	Ringarum, Valdemarsviks kommun	SE
+Johannesberg	o	58.3766	15.0828	Skänninge, Mjölby kommun	SE
+Johannesberg	o	58.4214	16.1621	Östra Ryd, Söderköpings kommun	SE
+Johannesberg	o	58.4233	13.8108	Skövde kommun	SE
+Johannesberg	o	58.4786	15.2811	Älvestad, Motala kommun	SE
+Johannesberg	o	58.4982	15.3659	Klockrike, Motala kommun	SE
+Johannesberg	o	58.5313	16.1869	Norrköping, Norrköpings kommun	SE
+Johannesberg	o	58.5398	11.3622	Kville, Tanums kommun	SE
+Johannesberg	o	58.5675	16.5488	Östra Husby, Norrköpings kommun	SE
+Johannesberg	o	58.6087	15.2320	Kristberg, Motala kommun	SE
+Johannesberg	o	58.6437	15.2120	Kristberg, Motala kommun	SE
+Johannesberg	o	58.6701	16.3965	Krokek, Norrköpings kommun	SE
+Johannesberg	o	58.6738	14.2452	Halna, Töreboda kommun	SE
+Johannesberg	o	58.7091	13.8401	Mariestad, Mariestads kommun	SE
+Johannesberg	o	58.7203	14.0767	Fredsberg, Töreboda kommun	SE
+Johannesberg	o	58.7493	14.2338	Älgarås, Töreboda kommun	SE
+Johannesberg	o	58.8228	17.2441	Tystberga, Nyköpings kommun	SE
+Johannesberg	o	58.8605	16.4487	Björkvik, Katrineholms kommun	SE
+Johannesberg	o	58.8896	17.2508	Sättersta, Nyköpings kommun	SE
+Johannesberg	o	58.9362	16.5357	Bettna, Flens kommun	SE
+Johannesberg	o	58.9368	16.5085	Lerbo, Katrineholms kommun	SE
+Johannesberg	o	58.9449	17.0234	Lid, Nyköpings kommun	SE
+Johannesberg	o	58.9750	15.4468	Svennevad, Hallsbergs kommun	SE
+Johannesberg	o	59.0131	17.4345	Vårdinge, Södertälje kommun	SE
+Johannesberg	o	59.0236	17.5048	Hölö, Södertälje kommun	SE
+Johannesberg	o	59.0317	16.1057	Västra Vingåker, Vingåkers kommun	SE
+Johannesberg	o	59.0746	17.1201	Björnlunda, Gnesta kommun	SE
+Johannesberg	o	59.1013	15.5524	Asker, Örebro kommun	SE
+Johannesberg	o	59.1075	18.0230	Västerhaninge, Haninge kommun	SE
+Johannesberg	o	59.1086	15.1239	Kumla kommun	SE
+Johannesberg	o	59.1322	15.3275	Sköllersta, Hallsbergs kommun	SE
+Johannesberg	o	59.1889	15.9863	Julita, Katrineholms kommun	SE
+Johannesberg	o	59.2181	17.3076	Taxinge, Nykvarns kommun	SE
+Johannesberg	o	59.2376	13.0841	Bro, Säffle kommun	SE
+Johannesberg	o	59.2436	15.0410	Vintrosa, Örebro kommun	SE
+Johannesberg	o	59.2558	16.5021	Husby-Rekarne, Eskilstuna kommun	SE
+Johannesberg	o	59.2693	17.1896	Mariefred, Strängnäs kommun	SE
+Johannesberg	o	59.2704	17.3914	Ytterenhörna, Södertälje kommun	SE
+Johannesberg	o	59.2783	16.5580	Ärla, Eskilstuna kommun	SE
+Johannesberg	o	59.2957	17.7053	Ekerö kommun	SE
+Johannesberg	o	59.3127	16.1385	Öja, Eskilstuna kommun	SE
+Johannesberg	o	59.3136	17.7769	Skå, Ekerö kommun	SE
+Johannesberg	o	59.3340	15.9625	Västermo, Eskilstuna kommun	SE
+Johannesberg	o	59.3400	14.1301	Kristinehamn, Kristinehamns kommun	SE
+Johannesberg	o	59.3609	16.4041	Eskilstuna kommun	SE
+Johannesberg	o	59.3704	17.1897	Överselö, Strängnäs kommun	SE
+Johannesberg	o	59.3722	18.5725	Värmdö kommun	SE
+Johannesberg	o	59.3761	17.6965	Hilleshög, Ekerö kommun	SE
+Johannesberg	o	59.3895	17.5752	Munsö, Ekerö kommun	SE
+Johannesberg	o	59.4003	18.3368	Vaxholm, Vaxholms kommun	SE
+Johannesberg	o	59.4104	16.0757	Kung Karl, Kungsörs kommun	SE
+Johannesberg	o	59.4421	18.3042	Österåker, Österåkers kommun	SE
+Johannesberg	o	59.4699	15.5304	Fellingsbro, Lindesbergs kommun	SE
+Johannesberg	o	59.5267	16.0802	Munktorp, Köpings kommun	SE
+Johannesberg	o	59.5319	13.9599	Väse, Karlstads kommun	SE
+Johannesberg	o	59.5325	15.2527	Lindesberg, Lindesbergs kommun	SE
+Johannesberg	o	59.5335	15.9038	Kolsva, Köpings kommun	SE
+Johannesberg	o	59.5495	16.5276	Västerås-Barkarö, Västerås kommun	SE
+Johannesberg	o	59.5667	15.9729	Odensvi, Köpings kommun	SE
+Johannesberg	o	59.5753	16.2571	Hallstahammar, Hallstahammars kommun	SE
+Johannesberg	o	59.6137	18.1115	Orkesta, Vallentuna kommun	SE
+Johannesberg	o	59.6245	16.2571	Hallstahammar, Hallstahammars kommun	SE
+Johannesberg	o	59.6374	17.5927	Håtuna, Upplands-Bro kommun	SE
+Johannesberg	o	59.6765	18.0793	Lunda, Sigtuna kommun	SE
+Johannesberg	o	59.7038	17.7027	Vassunda, Knivsta kommun	SE
+Johannesberg	o	59.7077	17.7848	Knivsta kommun	SE
+Johannesberg	o	59.7230	17.4494	Fittja, Enköpings kommun	SE
+Johannesberg	o	59.7313	18.2077	Gottröra, Norrtälje kommun	SE
+Johannesberg	o	59.7314	18.5216	Husby-Sjuhundra, Norrtälje kommun	SE
+Johannesberg	o	59.7414	17.9074	Östuna, Knivsta kommun	SE
+Johannesberg	o	59.7510	16.7108	Sevalla, Västerås kommun	SE
+Johannesberg	o	59.7542	17.4133	Balingsta, Uppsala kommun	SE
+Johannesberg	o	59.7559	17.4754	Västeråker, Uppsala kommun	SE
+Johannesberg	o	59.7612	18.0076	Husby-Långhundra, Knivsta kommun	SE
+Johannesberg	o	59.7655	18.4925	Skederid, Norrtälje kommun	SE
+Johannesberg	o	59.7691	16.7378	Sevalla, Västerås kommun	SE
+Johannesberg	o	59.7707	17.7612	Alsike, Knivsta kommun	SE
+Johannesberg	o	59.7755	18.6195	Malsta, Norrtälje kommun	SE
+Johannesberg	o	59.8099	17.3829	Hagby, Uppsala kommun	SE
+Johannesberg	o	59.8296	15.0494	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Johannesberg	o	59.8347	16.3821	Fläckebo, Sala kommun	SE
+Johannesberg	o	59.8377	18.4304	Edsbro, Norrtälje kommun	SE
+Johannesberg	o	59.8733	18.4735	Edsbro, Norrtälje kommun	SE
+Johannesberg	o	59.8966	16.7560	Norrby, Sala kommun	SE
+Johannesberg	o	59.8998	17.8400	Rasbo, Uppsala kommun	SE
+Johannesberg	o	59.9065	16.2754	Västerfärnebo, Sala kommun	SE
+Johannesberg	o	59.9094	17.6643	Uppsala kommun	SE
+Johannesberg	o	59.9285	16.8515	Västerlövsta, Heby kommun	SE
+Johannesberg	o	59.9611	17.7805	Rasbo, Uppsala kommun	SE
+Johannesberg	o	59.9932	18.8030	Väddö, Norrtälje kommun	SE
+Johannesberg	o	59.9987	17.8722	Rasbokil, Uppsala kommun	SE
+Johannesberg	o	60.0176	17.3097	Bälinge, Uppsala kommun	SE
+Johannesberg	o	60.0307	17.8775	Rasbokil, Uppsala kommun	SE
+Johannesberg	o	60.0388	18.6716	Häverö, Norrtälje kommun	SE
+Johannesberg	o	60.0715	18.2306	Ekeby, Östhammars kommun	SE
+Johannesberg	o	60.1215	17.1967	Harbo, Heby kommun	SE
+Johannesberg	o	60.1843	16.2877	Folkärna, Avesta kommun	SE
+Johannesberg	o	60.1859	17.1117	Östervåla, Heby kommun	SE
+Johannesberg	o	60.2357	18.5280	Börstil, Östhammars kommun	SE
+Johannesberg	o	60.2933	18.2883	Börstil, Östhammars kommun	SE
+Johannesberg	o	60.3068	18.0591	Valö, Östhammars kommun	SE
+Johannesberg	o	60.3089	18.2405	Börstil, Östhammars kommun	SE
+Johannesberg	o	60.3833	15.7500	Säters kommun	SE
+Johannesberg	o	61.8420	16.5589	Delsbo, Hudiksvalls kommun	SE
+Johannesberg	o	61.8577	15.2119	Los, Ljusdals kommun	SE
+Johannesberg	o	63.0010	17.6723	Ytterlännäs, Kramfors kommun	SE
+Johannesberg	o	63.0229	17.4000	Ytterlännäs, Kramfors kommun	SE
+Johannesberg	o	63.4159	17.8139	Skorped, Örnsköldsviks kommun	SE
+Johannesberg	o	63.8331	16.3362	Fjällsjö, Strömsunds kommun	SE
+Johannesberg	o	66.0760	23.2536	Nederkalix, Kalix kommun	SE
+Johannesbo	o	59.6295	16.4731	Västerås kommun	SE
+Johannesbodarna	o	63.1054	15.3248	Sundsjö, Bräcke kommun	SE
+Johannesbodarna	o	63.2421	16.2520	Ragunda kommun	SE
+Johannesbodarna	o	64.6085	15.5362	Dorotea kommun	SE
+Johannesborg	o	56.6175	15.3736	Ljuder, Lessebo kommun	SE
+Johannesborg	o	56.6654	16.3213	Kalmar kommun	SE
+Johannesborg	o	57.8982	16.7275	Loftahammar, Västerviks kommun	SE
+Johannesborg	o	58.8809	15.0221	Hammar, Askersunds kommun	SE
+Johannesborg	o	59.1536	14.8567	Edsberg, Lekebergs kommun	SE
+Johannesborg	o	59.3075	16.8652	Härad, Strängnäs kommun	SE
+Johannesborg	o	59.8665	18.7237	Söderby-Karl, Norrtälje kommun	SE
+Johannesburg	o	60.0468	18.5609	Edebo, Norrtälje kommun	SE
+Johannesbäck	o	59.8695	16.3755	Fläckebo, Sala kommun	SE
+Johannesdal	o	55.4567	13.2468	Fru Alstad, Trelleborgs kommun	SE
+Johannesdal	o	56.5907	15.6244	Vissefjärda, Emmaboda kommun	SE
+Johannesdal	o	56.7155	15.3366	Ljuder, Lessebo kommun	SE
+Johannesdal	o	56.7361	14.8886	Östra Torsås, Växjö kommun	SE
+Johannesdal	o	56.8286	16.1667	Åby, Kalmar kommun	SE
+Johannesdal	o	56.8756	15.3827	Ekeberga, Lessebo kommun	SE
+Johannesdal	o	57.0979	15.1988	Nottebäck, Uppvidinge kommun	SE
+Johannesdal	o	57.3965	15.0308	Näsby, Vetlanda kommun	SE
+Johannesdal	o	57.7490	16.6507	Västervik, Västerviks kommun	SE
+Johannesdal	o	58.0645	14.4957	Gränna, Jönköpings kommun	SE
+Johannesdal	o	58.3640	15.0440	Bjälbo, Mjölby kommun	SE
+Johannesdal	o	58.4310	15.1368	Vallerstad, Mjölby kommun	SE
+Johannesdal	o	58.5189	16.2634	Drothem, Söderköpings kommun	SE
+Johannesdal	o	58.5927	16.5523	Östra Husby, Norrköpings kommun	SE
+Johannesdal	o	58.7127	14.1717	Töreboda kommun	SE
+Johannesdal	o	58.8097	16.8136	Stigtomta, Nyköpings kommun	SE
+Johannesdal	o	58.8789	17.5044	Trosa-Vagnhärad, Trosa kommun	SE
+Johannesdal	o	58.9385	18.0218	Ösmo, Nynäshamns kommun	SE
+Johannesdal	o	58.9550	17.0592	Ludgo, Nyköpings kommun	SE
+Johannesdal	o	58.9637	17.8372	Ösmo, Nynäshamns kommun	SE
+Johannesdal	o	58.9640	17.8098	Sorunda, Nynäshamns kommun	SE
+Johannesdal	o	59.0073	18.1386	Muskö, Haninge kommun	SE
+Johannesdal	o	59.0865	15.0875	Kumla kommun	SE
+Johannesdal	o	59.2416	17.2000	Mariefred, Strängnäs kommun	SE
+Johannesdal	o	59.2494	18.4242	Ingarö, Värmdö kommun	SE
+Johannesdal	o	59.2639	17.4830	Ytterenhörna, Södertälje kommun	SE
+Johannesdal	o	59.2784	17.8759	Stockholm, Stockholms kommun	SE
+Johannesdal	o	59.3346	18.6873	Djurö, Värmdö kommun	SE
+Johannesdal	o	59.3668	16.1820	Kung Karl, Kungsörs kommun	SE
+Johannesdal	o	59.3779	17.2589	Ytterselö, Strängnäs kommun	SE
+Johannesdal	o	59.3822	18.4903	Värmdö kommun	SE
+Johannesdal	o	59.4395	17.0143	Aspö, Strängnäs kommun	SE
+Johannesdal	o	59.4536	18.2104	Östra Ryd, Österåkers kommun	SE
+Johannesdal	o	59.5042	17.9288	Hammarby, Upplands Väsby kommun	SE
+Johannesdal	o	59.5278	15.5962	Fellingsbro, Lindesbergs kommun	SE
+Johannesdal	o	59.5340	17.0254	Enköpings-Näs, Enköpings kommun	SE
+Johannesdal	o	59.5984	15.9570	Odensvi, Köpings kommun	SE
+Johannesdal	o	59.7038	17.6905	Vassunda, Knivsta kommun	SE
+Johannesdal	o	59.7275	18.5119	Husby-Sjuhundra, Norrtälje kommun	SE
+Johannesdal	o	59.7958	17.8510	Lagga, Knivsta kommun	SE
+Johannesdal	o	59.7975	18.0516	Husby-Långhundra, Knivsta kommun	SE
+Johannesdal	o	59.8668	18.1372	Almunge, Uppsala kommun	SE
+Johannesdal	o	59.8893	17.2865	Åland, Uppsala kommun	SE
+Johannesdal	o	59.9776	18.0470	Stavby, Uppsala kommun	SE
+Johannesdal	o	60.0409	17.8505	Rasbokil, Uppsala kommun	SE
+Johannesdal	o	60.0523	18.1454	Alunda, Östhammars kommun	SE
+Johannesdal	o	60.3314	18.2881	Börstil, Östhammars kommun	SE
+Johannesfors	o	62.2138	16.6501	Attmar, Sundsvalls kommun	SE
+Johannesfors	o	62.2142	16.6845	Hassela, Sundsvalls kommun	SE
+Johannesfors	o	63.9501	20.5596	Sävar, Umeå kommun	SE
+Johannesfred	o	59.3467	17.9738	Stockholms kommun	SE
+Johannesfred	o	59.4771	17.8388	Ed, Upplands Väsby kommun	SE
+Johannesfält	o	56.5470	13.1736	Veinge, Laholms kommun	SE
+Johannesfält	o	56.6481	14.4091	Virestad, Älmhults kommun	SE
+Johannesgården	o	57.6532	11.8933	Göteborg, Göteborgs kommun	SE
+Johannesholm	o	56.3029	15.5665	Fridlevstad, Karlskrona kommun	SE
+Johanneshov	o	59.2910	18.0741	Stockholm, Stockholms kommun	SE
+Johanneshus	o	55.8789	13.4059	Stehag, Eslövs kommun	SE
+Johanneshus	o	56.0849	13.6409	Brönnestad, Hässleholms kommun	SE
+Johanneshus	o	56.1591	13.1971	Vedby, Klippans kommun	SE
+Johanneshus	o	56.1879	12.8034	Välinge, Helsingborg kommun	SE
+Johanneshus	o	56.4902	14.8107	Urshult, Tingsryds kommun	SE
+Johanneshus	o	56.9815	13.9230	Vittaryd, Ljungby kommun	SE
+Johanneshus	o	57.5848	11.9374	Askim, Göteborgs kommun	SE
+Johanneshus	o	58.0192	14.1629	Brandstorp, Habo kommun	SE
+Johanneslund	o	56.3656	14.5080	Kyrkhult, Olofströms kommun	SE
+Johanneslund	o	56.4761	14.9264	Tingsås, Tingsryds kommun	SE
+Johanneslund	o	56.7183	15.8086	Madesjö, Nybro kommun	SE
+Johanneslund	o	56.7332	16.1879	Förlösa, Kalmar kommun	SE
+Johanneslund	o	56.7646	16.3241	Åby, Kalmar kommun	SE
+Johanneslund	o	56.7886	14.9891	Tegnaby, Växjö kommun	SE
+Johanneslund	o	57.0776	14.8694	Tolg, Växjö kommun	SE
+Johanneslund	o	57.2363	16.4471	Döderhult, Oskarshamns kommun	SE
+Johanneslund	o	57.5790	15.1731	Edshult, Eksjö kommun	SE
+Johanneslund	o	57.7770	13.2104	Äspered, Borås kommun	SE
+Johanneslund	o	57.8012	14.3241	Hakarp, Jönköpings kommun	SE
+Johanneslund	o	57.8350	13.0306	Fristad, Borås kommun	SE
+Johanneslund	o	57.8599	16.3897	Gamleby, Västerviks kommun	SE
+Johanneslund	o	57.8707	16.2316	Hallingeberg, Västerviks kommun	SE
+Johanneslund	o	58.1301	16.3361	Hannäs, Åtvidabergs kommun	SE
+Johanneslund	o	58.1833	13.7245	Åsle, Falköpings kommun	SE
+Johanneslund	o	58.2863	14.0200	Fridene, Hjo kommun	SE
+Johanneslund	o	58.3399	12.2179	Vänersborg, Vänersborgs kommun	SE
+Johanneslund	o	58.3771	15.0842	Skänninge, Mjölby kommun	SE
+Johanneslund	o	58.4133	12.7743	Tun, Lidköpings kommun	SE
+Johanneslund	o	58.4430	15.1124	Styra, Motala kommun	SE
+Johanneslund	o	58.4743	16.7550	Jonsberg, Norrköpings kommun	SE
+Johanneslund	o	58.6036	15.0867	Motala kommun	SE
+Johanneslund	o	58.7067	16.7757	Lunda, Nyköpings kommun	SE
+Johanneslund	o	58.7108	15.8340	Risinge, Finspångs kommun	SE
+Johanneslund	o	58.7266	14.1992	Fredsberg, Töreboda kommun	SE
+Johanneslund	o	58.7606	16.5320	Kila, Nyköpings kommun	SE
+Johanneslund	o	58.8003	15.3901	Tjällmo, Motala kommun	SE
+Johanneslund	o	58.8292	15.0795	Hammar, Askersunds kommun	SE
+Johanneslund	o	58.8577	16.9583	Runtuna, Nyköpings kommun	SE
+Johanneslund	o	58.9079	17.8993	Nynäshamn, Nynäshamns kommun	SE
+Johanneslund	o	58.9608	15.0493	Lerbäck, Askersunds kommun	SE
+Johanneslund	o	58.9700	17.9074	Ösmo, Nynäshamns kommun	SE
+Johanneslund	o	58.9825	17.7857	Sorunda, Nynäshamns kommun	SE
+Johanneslund	o	59.0156	16.4599	Sköldinge, Katrineholms kommun	SE
+Johanneslund	o	59.0183	17.4822	Hölö, Södertälje kommun	SE
+Johanneslund	o	59.0283	17.3351	Frustuna, Gnesta kommun	SE
+Johanneslund	o	59.0317	16.3003	Floda, Katrineholms kommun	SE
+Johanneslund	o	59.0447	15.7791	Västra Vingåker, Vingåkers kommun	SE
+Johanneslund	o	59.0480	18.4248	Ornö, Haninge kommun	SE
+Johanneslund	o	59.0759	15.7838	Västra Vingåker, Vingåkers kommun	SE
+Johanneslund	o	59.1013	15.0431	Hardemo, Kumla kommun	SE
+Johanneslund	o	59.1086	17.6366	Ytterjärna, Södertälje kommun	SE
+Johanneslund	o	59.1283	16.6351	Mellösa, Flens kommun	SE
+Johanneslund	o	59.1575	15.0529	Kumla kommun	SE
+Johanneslund	o	59.2180	15.1963	Gällersta, Örebro kommun	SE
+Johanneslund	o	59.2242	15.4794	Stora Mellösa, Örebro kommun	SE
+Johanneslund	o	59.2420	17.1344	Åker, Strängnäs kommun	SE
+Johanneslund	o	59.3208	17.2178	Toresund, Strängnäs kommun	SE
+Johanneslund	o	59.3408	15.5253	Lillkyrka, Örebro kommun	SE
+Johanneslund	o	59.3558	16.2709	Lista, Eskilstuna kommun	SE
+Johanneslund	o	59.3681	16.5623	Eskilstuna kommun	SE
+Johanneslund	o	59.3741	15.6654	Götlunda, Arboga kommun	SE
+Johanneslund	o	59.3934	15.5377	Fellingsbro, Lindesbergs kommun	SE
+Johanneslund	o	59.4478	15.2443	Ervalla, Örebro kommun	SE
+Johanneslund	o	59.4581	15.4103	Frövi, Lindesbergs kommun	SE
+Johanneslund	o	59.4641	16.7022	Jäder, Eskilstuna kommun	SE
+Johanneslund	o	59.4759	15.5266	Fellingsbro, Lindesbergs kommun	SE
+Johanneslund	o	59.5246	15.4046	Fellingsbro, Lindesbergs kommun	SE
+Johanneslund	o	59.5274	14.9199	Nora kommun	SE
+Johanneslund	o	59.5314	15.2660	Lindesberg, Lindesbergs kommun	SE
+Johanneslund	o	59.5315	15.5868	Fellingsbro, Lindesbergs kommun	SE
+Johanneslund	o	59.5780	17.2482	Boglösa, Enköpings kommun	SE
+Johanneslund	o	59.5791	16.8378	Kungsåra, Västerås kommun	SE
+Johanneslund	o	59.5877	15.7355	Västra Skedvi, Köpings kommun	SE
+Johanneslund	o	59.5914	17.6043	Håtuna, Upplands-Bro kommun	SE
+Johanneslund	o	59.6040	17.5878	Håtuna, Upplands-Bro kommun	SE
+Johanneslund	o	59.6145	16.7183	Irsta, Västerås kommun	SE
+Johanneslund	o	59.6358	18.2028	Frösunda, Vallentuna kommun	SE
+Johanneslund	o	59.6389	16.4124	Västerås kommun	SE
+Johanneslund	o	59.6429	17.4649	Övergran, Håbo kommun	SE
+Johanneslund	o	59.6544	16.9692	Tillinge, Enköpings kommun	SE
+Johanneslund	o	59.6647	18.0487	Lunda, Sigtuna kommun	SE
+Johanneslund	o	59.6944	18.3716	Rö, Norrtälje kommun	SE
+Johanneslund	o	59.7133	15.3746	Ramsberg, Lindesbergs kommun	SE
+Johanneslund	o	59.7320	17.7115	Alsike, Knivsta kommun	SE
+Johanneslund	o	59.7562	16.9905	Simtuna, Enköpings kommun	SE
+Johanneslund	o	59.7815	17.0107	Simtuna, Enköpings kommun	SE
+Johanneslund	o	59.8035	16.6206	Kumla, Sala kommun	SE
+Johanneslund	o	59.8390	18.6576	Estuna, Norrtälje kommun	SE
+Johanneslund	o	59.8777	17.1958	Skogs-Tibble, Uppsala kommun	SE
+Johanneslund	o	59.8786	18.4788	Edsbro, Norrtälje kommun	SE
+Johanneslund	o	59.8890	16.3698	Fläckebo, Sala kommun	SE
+Johanneslund	o	59.9036	18.7040	Söderby-Karl, Norrtälje kommun	SE
+Johanneslund	o	59.9080	17.6533	Uppsala kommun	SE
+Johanneslund	o	59.9117	17.1569	Järlåsa, Uppsala kommun	SE
+Johanneslund	o	59.9176	18.7487	Söderby-Karl, Norrtälje kommun	SE
+Johanneslund	o	59.9209	16.8881	Västerlövsta, Heby kommun	SE
+Johanneslund	o	59.9380	16.6850	Norrby, Sala kommun	SE
+Johanneslund	o	59.9605	16.8309	Västerlövsta, Heby kommun	SE
+Johanneslund	o	59.9616	17.4007	Jumkil, Uppsala kommun	SE
+Johanneslund	o	59.9668	15.0657	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Johanneslund	o	60.0272	17.9665	Stavby, Uppsala kommun	SE
+Johanneslund	o	60.0542	16.8020	Enåker, Heby kommun	SE
+Johanneslund	o	60.0569	16.7623	Enåker, Heby kommun	SE
+Johanneslund	o	60.0587	18.2944	Ekeby, Östhammars kommun	SE
+Johanneslund	o	60.1173	17.3455	Björklinge, Uppsala kommun	SE
+Johanneslund	o	60.1189	17.0256	Nora, Heby kommun	SE
+Johanneslund	o	60.1238	17.5040	Viksta, Uppsala kommun	SE
+Johanneslund	o	60.1645	17.1943	Östervåla, Heby kommun	SE
+Johanneslund	o	60.1749	16.9810	Nora, Heby kommun	SE
+Johanneslund	o	60.1986	12.6335	Lekvattnet, Torsby kommun	SE
+Johanneslund	o	60.2077	18.5482	Harg, Östhammars kommun	SE
+Johanneslund	o	60.2188	18.2685	Hökhuvud, Östhammars kommun	SE
+Johanneslund	o	60.2972	18.4732	Börstil, Östhammars kommun	SE
+Johanneslund	o	60.3019	18.2775	Börstil, Östhammars kommun	SE
+Johanneslund	o	60.6450	17.1163	Valbo, Gävle kommun	SE
+Johanneslund	o	63.0226	18.1989	Ullånger, Kramfors kommun	SE
+Johanneslund	o	63.0777	18.2555	Vibyggerå, Kramfors kommun	SE
+Johanneslund	o	63.9390	19.3190	Bjurholm, Bjurholms kommun	SE
+Johanneslund	o	64.1595	20.8604	Bygdeå, Robertsfors kommun	SE
+Johanneslust	o	55.4676	14.1196	Hörup, Ystads kommun	SE
+Johanneslust	o	55.6007	13.0441	Malmö kommun	SE
+Johanneslust	o	55.6725	13.9380	Lövestad, Sjöbo kommun	SE
+Johannesminne	o	56.1149	12.7574	Fleninge, Helsingborg kommun	SE
+Johannesnäs	o	59.1443	16.7970	Dunker, Flens kommun	SE
+Johannesnäs	o	59.1486	16.7712	Lilla Malma, Flens kommun	SE
+Johannesnäs	o	59.2968	16.8217	Härad, Strängnäs kommun	SE
+Johannesro	o	55.4809	14.0629	Bollerup, Tomelilla kommun	SE
+Johannestorp	o	57.1385	12.8858	Gällared, Falkenbergs kommun	SE
+Johannestorp	o	58.3273	13.9299	Hagelberg, Skövde kommun	SE
+Johannestorp	o	58.6847	11.4424	Tanum, Tanums kommun	SE
+Johannestorp	o	59.3410	16.9169	Härad, Strängnäs kommun	SE
+Johannestorp	o	59.5352	13.9643	Väse, Karlstads kommun	SE
+Johannestorpet	o	63.2069	16.0063	Ragunda kommun	SE
+Johannesudd	o	59.5533	18.0312	Vallentuna kommun	SE
+Johannesvik	o	58.3716	11.2830	Askum, Sotenäs kommun	SE
+Johannesvik	o	60.2999	18.3236	Börstil, Östhammars kommun	SE
+Johannevik	o	60.0250	18.7833	Norrtälje kommun	SE
+Johannisberg	o	58.1873	16.6754	Gryt, Valdemarsviks kommun	SE
+Johannisberg	o	58.3025	13.4929	Bjärka, Skara kommun	SE
+Johannisberg	o	58.6659	16.8778	Tunaberg, Nyköpings kommun	SE
+Johannisberg	o	58.6794	16.4493	Krokek, Norrköpings kommun	SE
+Johannisberg	o	58.7219	16.9796	Nikolai, Nyköpings kommun	SE
+Johannisberg	o	58.7512	15.4220	Tjällmo, Motala kommun	SE
+Johannisberg	o	58.8203	15.2523	Godegård, Motala kommun	SE
+Johannisberg	o	58.8578	17.4843	Västerljung, Trosa kommun	SE
+Johannisberg	o	58.8671	16.6852	Vrena, Nyköpings kommun	SE
+Johannisberg	o	59.1145	17.8570	Grödinge, Botkyrka kommun	SE
+Johannisberg	o	59.3984	15.9143	Arboga kommun	SE
+Johannisberg	o	59.5800	15.9294	Odensvi, Köpings kommun	SE
+Johannisberg	o	59.5829	16.5163	Västerås kommun	SE
+Johannisberg	o	59.7318	17.1548	Långtora, Enköpings kommun	SE
+Johannisberg	o	59.7349	16.9530	Frösthult, Enköpings kommun	SE
+Johannisberg	o	60.0514	18.1218	Alunda, Östhammars kommun	SE
+Johannisberg	o	60.0653	17.9578	Alunda, Östhammars kommun	SE
+Johannisberg	o	60.3882	15.7443	Stora Skedvi, Säters kommun	SE
+Johannisberg	o	62.5015	16.0243	Torp, Ånge kommun	SE
+Johannisberg	o	63.2521	18.8117	Arnäs, Örnsköldsviks kommun	SE
+Johannisberg	o	63.4167	17.8000	Jämtland	SE
+Johannisberg	o	65.3500	18.1833	Sorsele kommun	SE
+Johannisberg	o	65.8403	23.1136	Nederkalix, Kalix kommun	SE
+Johannisberg	o	66.6195	22.7119	Överkalix kommun	SE
+Johannisborg	o	58.1918	16.0418	Åtvid, Åtvidabergs kommun	SE
+Johannisbäck	o	59.9184	16.5337	Sala kommun	SE
+Johannisdal	o	59.0189	16.8512	Helgesta, Flens kommun	SE
+Johannisdal	o	59.4638	15.4402	Frövi, Lindesbergs kommun	SE
+Johannisdal	o	59.5268	15.9935	Köping, Köpings kommun	SE
+Johannisdal	o	60.0792	17.9093	Alunda, Östhammars kommun	SE
+Johannisfors	o	60.3480	18.2132	Forsmark, Östhammars kommun	SE
+Johannisfors	o	60.3518	18.1810	Valö, Östhammars kommun	SE
+Johannisfors	o	65.7842	21.2766	Överluleå, Bodens kommun	SE
+Johannisholm	o	60.8253	14.0905	Venjan, Mora kommun	SE
+Johannishus	o	55.5105	13.7012	Skårby, Ystads kommun	SE
+Johannislund	o	58.7451	15.4578	Tjällmo, Motala kommun	SE
+Johannislund	o	59.1310	16.4408	Floda, Katrineholms kommun	SE
+Johannislund	o	59.4425	16.0799	Kungs-Barkarö, Kungsörs kommun	SE
+Johannislund	o	59.7904	18.5454	Lohärad, Norrtälje kommun	SE
+Johannislund	o	60.2767	18.3386	Börstil, Östhammars kommun	SE
+Johannisro	o	65.9308	22.6176	Töre, Kalix kommun	SE
+Johannistorp	o	56.6466	12.8905	Halmstad, Halmstads kommun	SE
+Johannistorp	o	59.4175	17.0009	Aspö, Strängnäs kommun	SE
+Johansatorpet	o	56.3959	15.3739	Tving, Karlskrona kommun	SE
+Johansberg	o	56.2934	14.5457	Jämshög, Olofströms kommun	SE
+Johansberg	o	56.5752	13.7138	Traryd, Markaryds kommun	SE
+Johansberg	o	56.5819	13.7996	Traryd, Markaryds kommun	SE
+Johansberg	o	56.6375	15.3392	Ljuder, Lessebo kommun	SE
+Johansberg	o	56.7828	15.6357	Algutsboda, Emmaboda kommun	SE
+Johansberg	o	56.8128	14.0570	Södra Ljunga, Ljungby kommun	SE
+Johansberg	o	56.8246	15.2347	Lessebo kommun	SE
+Johansberg	o	56.8898	13.9521	Berga, Ljungby kommun	SE
+Johansberg	o	56.9732	12.4584	Stafsinge, Falkenbergs kommun	SE
+Johansberg	o	57.0252	14.4697	Slätthög, Alvesta kommun	SE
+Johansberg	o	57.0771	13.5954	Kållerstad, Gislaveds kommun	SE
+Johansberg	o	57.0957	14.9562	Hornaryd, Växjö kommun	SE
+Johansberg	o	57.1253	13.2733	Södra Hestra, Gislaveds kommun	SE
+Johansberg	o	57.1594	13.6777	Bredaryd, Värnamo kommun	SE
+Johansberg	o	57.3240	13.0145	Östra Frölunda, Svenljunga kommun	SE
+Johansberg	o	57.3351	13.5397	Båraryd, Gislaveds kommun	SE
+Johansberg	o	57.3603	13.9533	Kävsjö, Gnosjö kommun	SE
+Johansberg	o	57.5461	13.2151	Länghem, Tranemo kommun	SE
+Johansberg	o	57.5611	13.6060	Ljungsarp, Tranemo kommun	SE
+Johansberg	o	57.6393	13.2356	Länghem, Tranemo kommun	SE
+Johansberg	o	58.6186	13.4689	Forshem, Götene kommun	SE
+Johansberg	o	59.1916	15.5023	Stora Mellösa, Örebro kommun	SE
+Johansberg	o	59.2137	17.6625	Södertälje kommun	SE
+Johansberg	o	63.5727	19.0413	Gideå, Örnsköldsviks kommun	SE
+Johansbo	o	57.0841	13.2786	Långaryd, Hylte kommun	SE
+Johansbo	o	59.9720	15.7173	Fagersta kommun	SE
+Johansbo	o	63.1872	18.6364	Nätra, Örnsköldsviks kommun	SE
+Johansbo	o	63.3052	18.2656	Sidensjö, Örnsköldsviks kommun	SE
+Johansboda	o	56.8497	14.3393	Vislanda, Alvesta kommun	SE
+Johansborg	o	56.3174	14.6556	Kyrkhult, Olofströms kommun	SE
+Johansborg	o	56.7201	15.6797	Algutsboda, Emmaboda kommun	SE
+Johansborg	o	58.4098	14.7373	Rogslösa, Vadstena kommun	SE
+Johansborg	o	60.1848	17.2074	Östervåla, Heby kommun	SE
+Johansbygget	o	57.2858	14.3873	Nydala, Värnamo kommun	SE
+Johansbygget	o	57.3573	14.2720	Hagshult, Vaggeryds kommun	SE
+Johansdal	o	56.4467	13.6235	Markaryd, Markaryds kommun	SE
+Johansdal	o	56.5289	13.8601	Göteryd, Älmhults kommun	SE
+Johansdal	o	56.6128	15.4264	Långasjö, Emmaboda kommun	SE
+Johansdal	o	56.6284	13.9445	Göteryd, Älmhults kommun	SE
+Johansdal	o	56.6306	14.0313	Pjätteryd, Älmhults kommun	SE
+Johansdal	o	56.6403	14.0994	Pjätteryd, Älmhults kommun	SE
+Johansdal	o	56.6615	16.1741	Ljungby, Kalmar kommun	SE
+Johansdal	o	56.6628	15.3819	Ljuder, Lessebo kommun	SE
+Johansdal	o	56.7189	15.2583	Ljuder, Lessebo kommun	SE
+Johansdal	o	56.7189	15.6447	Algutsboda, Emmaboda kommun	SE
+Johansdal	o	56.7713	15.5813	Algutsboda, Emmaboda kommun	SE
+Johansdal	o	56.8080	13.7041	Angelstad, Ljungby kommun	SE
+Johansdal	o	56.8492	14.6186	Öja, Växjö kommun	SE
+Johansdal	o	56.9258	13.5023	Södra Unnaryd, Hylte kommun	SE
+Johansdal	o	57.1116	16.1694	Fliseryd, Mönsterås kommun	SE
+Johansdal	o	57.2651	13.1148	Kalv, Svenljunga kommun	SE
+Johansdal	o	57.4758	14.3424	Svenarum, Vaggeryds kommun	SE
+Johansdal	o	57.5268	16.5532	Misterhult, Oskarshamns kommun	SE
+Johansdal	o	57.8284	13.3095	Södra Ving, Ulricehamns kommun	SE
+Johansdal	o	58.8649	14.1274	Lyrestad, Mariestads kommun	SE
+Johansdal	o	59.0714	15.2769	Sköllersta, Hallsbergs kommun	SE
+Johansdal	o	59.2339	15.1519	Örebro kommun	SE
+Johansdal	o	59.3272	18.1472	Stockholm, Stockholms kommun	SE
+Johansfors	o	56.2277	15.6846	Augerum, Karlskrona kommun	SE
+Johansfors	o	56.8487	12.9502	Slättåkra, Halmstads kommun	SE
+Johansgården	o	56.7607	13.9815	Södra Ljunga, Ljungby kommun	SE
+Johansgården	o	56.9546	13.9444	Berga, Ljungby kommun	SE
+Johansgården	o	56.9555	13.9704	Vittaryd, Ljungby kommun	SE
+Johansgården	o	56.9755	15.2648	Lenhovda, Uppvidinge kommun	SE
+Johanshagen	o	59.4757	15.7265	Medåker, Arboga kommun	SE
+Johansholm	o	56.7615	15.5122	Algutsboda, Emmaboda kommun	SE
+Johansjö	o	57.6472	13.6834	Ölsremma, Tranemo kommun	SE
+Johanskojan	o	64.7014	16.9846	Vilhelmina kommun	SE
+Johanslund	o	56.5424	13.6493	Hinneryd, Markaryds kommun	SE
+Johanslund	o	56.6590	15.5631	Algutsboda, Emmaboda kommun	SE
+Johanslund	o	56.9922	13.8538	Vittaryd, Ljungby kommun	SE
+Johanslund	o	57.0921	13.2895	Långaryd, Hylte kommun	SE
+Johanslund	o	57.1133	13.2413	Södra Hestra, Gislaveds kommun	SE
+Johanslund	o	57.1236	16.2456	Fliseryd, Mönsterås kommun	SE
+Johanslund	o	57.2585	13.1387	Kalv, Svenljunga kommun	SE
+Johanslund	o	57.7440	14.1207	Norrahammar, Jönköpings kommun	SE
+Johanslund	o	58.9745	16.6447	Blacksta, Flens kommun	SE
+Johanslund	o	59.1424	14.6427	Kvistbro, Lekebergs kommun	SE
+Johansro	o	56.5168	13.6895	Traryd, Markaryds kommun	SE
+Johansro	o	58.5714	13.8418	Tidavad, Mariestads kommun	SE
+Johanssonstorpet	o	63.1667	17.8303	Boteå, Sollefteå kommun	SE
+Johanstorp	o	56.6333	15.3345	Ljuder, Lessebo kommun	SE
+Johanstorp	o	56.6571	15.5267	Algutsboda, Emmaboda kommun	SE
+Johanstorp	o	56.6614	16.1612	Ljungby, Kalmar kommun	SE
+Johanstorp	o	56.6888	15.0955	Nöbbele, Växjö kommun	SE
+Johanstorp	o	56.7425	15.8015	Madesjö, Nybro kommun	SE
+Johanstorp	o	56.7503	14.8244	Tävelsås, Växjö kommun	SE
+Johanstorp	o	56.9381	15.4208	Lenhovda, Uppvidinge kommun	SE
+Johanstorp	o	56.9535	15.6658	Älghult, Uppvidinge kommun	SE
+Johanstorp	o	57.0355	15.6153	Älghult, Uppvidinge kommun	SE
+Johanstorp	o	57.1264	15.6559	Fagerhult, Högsby kommun	SE
+Johanstorp	o	57.1636	15.1638	Nottebäck, Uppvidinge kommun	SE
+Johanstorp	o	57.6065	15.2909	Edshult, Eksjö kommun	SE
+Johanstorp	o	57.6653	15.3298	Ingatorp, Eksjö kommun	SE
+Johanstorp	o	57.7517	14.0833	Norrahammar, Jönköpings kommun	SE
+Johanstorp	o	57.7886	15.0239	Askeryd, Aneby kommun	SE
+Johanstorp	o	57.7964	14.1063	Järstorp, Jönköpings kommun	SE
+Johanstorp	o	57.9324	12.8404	Ljur, Vårgårda kommun	SE
+Johanstorp	o	58.3514	14.0688	Värsås, Skövde kommun	SE
+Johanstorp	o	58.4285	13.1160	Norra Härene, Lidköpings kommun	SE
+Johanstorp	o	58.4292	14.1134	Tibro kommun	SE
+Johanstorp	o	58.4318	12.9797	Gillstad, Lidköpings kommun	SE
+Johanstorp	o	58.6035	13.6849	Lugnås, Mariestads kommun	SE
+Johanstorp	o	58.6824	13.6520	Björsäter, Mariestads kommun	SE
+Johanstorp	o	58.9271	15.4843	Bo, Hallsbergs kommun	SE
+Johanstorp	o	59.1136	14.7886	Tångeråsa, Lekebergs kommun	SE
+Johanstorp	o	61.3198	14.6549	Orsa kommun	SE
+Johantorp	o	58.4228	13.0358	Kållands-Åsaka, Lidköpings kommun	SE
+John Ericssongården	o	59.8551	14.2611	Färnebo, Filipstads kommun	SE
+John-Daniels	o	61.3213	15.9114	Alfta, Ovanåkers kommun	SE
+Johnsberg	o	57.2384	14.7800	Hultsjö, Sävsjö kommun	SE
+Johnsfarm	o	56.4464	12.9839	Skummeslöv, Laholms kommun	SE
+Johola	o	60.4185	12.7195	Östmark, Torsby kommun	SE
+Lilla Johannesberg	o	58.4440	16.2418	Drothem, Söderköpings kommun	SE
+Norra Johannisberg	o	65.3761	18.3046	Malå kommun	SE
+Stora  Johannesberg	o	58.4444	16.2407	Drothem, Söderköpings kommun	SE
+Stora Johannesberg	o	58.4448	16.2397	Drothem, Söderköpings kommun	SE
+Stora Johannisberg	o	59.3631	15.8474	Arboga kommun	SE
+Stora Johansberg	o	56.5357	13.7173	Traryd, Markaryds kommun	SE
+Södra Johannisberg	o	65.3610	18.2073	Sorsele kommun	SE
+Västra Johannisberg	o	65.4005	18.1487	Sorsele kommun	SE
+Johannesdal	o	62.8233	21.6891	Vaasa, Österbotten	FI
+Johannevik	o	60.0167	24.5167	Helsinki sub-region, Nyland	FI
+Johannislund	o	60.4609	23.6795	Salo, Egentliga Finland	FI
+Johteenkulma	o	60.5299	21.3857	Egentliga Finland	FI
+Johan-Persviken	v	62.3547	13.7707	Hede, Härjedalens kommun	SE
+Johannesbergsviken	v	57.3305	15.0052	Myresjö, Vetlanda kommun	SE
+Johannesvik	v	58.3736	11.2847	Askum, Sotenäs kommun	SE
+Johannesviken	v	61.5622	17.3702	Hudiksvall, Hudiksvalls kommun	SE
+Johannislundsviken	v	58.7472	15.4580	Tjällmo, Motala kommun	SE
+Johannisviken	v	63.4239	13.3451	Kall, Åre kommun	SE
+Johansvik	v	56.5648	15.1866	Linneryd, Tingsryds kommun	SE

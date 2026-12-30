@@ -1,0 +1,924 @@
+Kyrkhult	T	56.3520	14.6006	Olofströms kommun	SE	980
+Kyrkheddinge	T	55.6451	13.2660	Staffanstorps kommun	SE
+Kyrksten	T	59.4400	14.3931	Storfors kommun	SE
+Kyrkslätt	T	60.1238	24.4385	Nyland	FI	41821	Kirkkonummi
+Kyrenia	T	35.3363	33.3173		CY	26701
+Kyritz	T	52.9421	12.3970	Brandenburg	DE	10274
+Kyren	T	51.6823	102.1404	Burjatien	RU	5334
+Kyrnasivka	T	48.5918	28.9792	Vinnytsia oblast	UA	4997
+Kyra	T	49.5795	111.9766	Zabaykalskiy (Transbaikal) Kray	RU	4452
+Kyrylivka	T	46.3718	35.3701	Zaporizjzja oblast	UA	3464
+Kyrykivka	T	50.3639	35.1148	Sumy oblast	UA	3202
+Kyrksæterøra	T	63.2906	9.0891	Trøndelag fylke	NO	2471
+Kyrnychky	T	45.7054	29.0691	Odessa oblast	UA	2245
+Kyriáki	T	38.3537	22.7884	Central Greece	GR	1804
+Kýria	T	41.0990	24.2891	Östra Makedonien och Thrakien	GR	1535
+Kyryakivka	T	47.0566	31.8508	Mykolajiv oblast	UA	1223
+Kyrás Vrýsi	T	37.9130	22.9865	Peloponnese	GR	1128
+Kyrá Chrysikoú	T	39.6403	19.8352	Ionian Islands	GR	563
+Kyrgyz-Kyshtak	T	40.3105	71.3497	Batken	KG
+Kyrkjebygda	T	58.6152	7.4139	Agder fylke	NO
+Kyrö	T	60.7000	22.7500	Egentliga Finland	FI
+Kyraflybäcken	a	56.6651	13.3486	Veinge, Laholms kommun	SE
+Kyralamm	s	60.1528	14.7773	Grangärde, Ludvika kommun	SE
+Kyralamm	s	60.2265	14.6735	Grangärde, Ludvika kommun	SE
+Kyrkarpssjön	s	57.3353	14.4436	Vrigstad, Sävsjö kommun	SE
+Kyrkbergsbäcken	a	64.4212	15.3094	Alanäs, Strömsunds kommun	SE
+Kyrkbergstjärnen	s	64.4269	15.3268	Alanäs, Strömsunds kommun	SE
+Kyrkbergtjärnen	s	65.3079	16.7653	Stensele, Storumans kommun	SE
+Kyrkbodbäcken	a	63.4102	14.9115	Häggenås, Östersunds kommun	SE
+Kyrkbolstjärnen	s	60.7156	15.2189	Leksand, Leksands kommun	SE
+Kyrkbrobäcken	a	62.3238	16.7870	Tuna, Sundsvalls kommun	SE
+Kyrkbybäcken	a	61.7274	15.1868	Los, Ljusdals kommun	SE
+Kyrkbyssundet	a	65.3785	21.2698	Piteå kommun	SE
+Kyrkbysviken	s	65.3835	21.2567	Piteå kommun	SE
+Kyrkbytjärnen	s	60.5169	15.7219	Vika, Falu kommun	SE
+Kyrkbytjärnen	s	61.2470	16.5618	Hanebo, Bollnäs kommun	SE
+Kyrkbytjärnen	s	61.7221	15.1688	Los, Ljusdals kommun	SE
+Kyrkbyvågen	s	61.7131	16.1836	Järvsö, Ljusdals kommun	SE
+Kyrkbyån	a	61.9845	17.0649	Bergsjö, Nordanstigs kommun	SE
+Kyrkbäcken	a	56.4770	13.3280	Knäred, Laholms kommun	SE
+Kyrkbäcken	a	57.6549	13.8966	Angerdshestra, Jönköpings kommun	SE
+Kyrkbäcken	a	59.9750	15.0594	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Kyrkbäcken	a	62.7875	13.9146	Myssjö, Bergs kommun	SE
+Kyrkbäcken	a	62.8415	14.9430	Bodsjö, Bräcke kommun	SE
+Kyrkbäcken	a	63.2601	15.4013	Stugun, Ragunda kommun	SE
+Kyrkbäcken	a	64.2341	16.9805	Åsele kommun	SE
+Kyrkbäcken	a	64.4702	16.1427	Dorotea kommun	SE
+Kyrkbäcken	a	65.0940	20.7396	Byske, Skellefteå kommun	SE
+Kyrkbäcktjärnen	s	65.0990	20.7981	Byske, Skellefteå kommun	SE
+Kyrkbäckträsket	s	64.6491	20.6851	Skellefteå kommun	SE
+Kyrkdiket	s	63.8032	21.0044	Holmön, Umeå kommun	SE
+Kyrkebergstjärnen	s	57.4947	12.4331	Tostared, Marks kommun	SE
+Kyrkeby kile	s	57.9914	11.7918	Jörlanda, Stenungsunds kommun	SE
+Kyrkebydamm	s	57.5066	12.0142	Släp, Kungsbacka kommun	SE
+Kyrkebysjön	s	59.2644	13.0956	Ed, Grums kommun	SE
+Kyrkebysjön	s	59.2774	13.0864	Ed, Grums kommun	SE
+Kyrkebytjärnet	s	59.5799	11.8297	Östervallskog, Årjängs kommun	SE
+Kyrkebäck	a	57.5318	15.4168	Kråkshult, Eksjö kommun	SE
+Kyrkebäcken	a	56.5175	14.6700	Almundsryd, Tingsryds kommun	SE
+Kyrkebäcken	a	56.7881	15.0320	Östra Torsås, Växjö kommun	SE
+Kyrkebäcken	a	57.2602	13.6201	Anderstorp, Gislaveds kommun	SE
+Kyrkebäcken	a	57.3624	14.9603	Myresjö, Vetlanda kommun	SE
+Kyrkebäcken	a	57.5954	12.8734	Kinnarumma, Borås kommun	SE
+Kyrkebäcken	a	57.6241	13.1360	Hillared, Svenljunga kommun	SE
+Kyrkebäcken	a	57.7924	14.3061	Hakarp, Jönköpings kommun	SE
+Kyrkebäcken	a	57.8551	11.9204	Ytterby, Kungälvs kommun	SE
+Kyrkegölen	s	57.0187	13.5416	Södra Unnaryd, Hylte kommun	SE
+Kyrkekvillen	a	57.1564	16.3607	Fliseryd, Mönsterås kommun	SE
+Kyrkeledsjön	s	56.9017	13.1609	Torup, Hylte kommun	SE
+Kyrkerudsbäcken	a	59.3777	12.0942	Silbodal, Årjängs kommun	SE
+Kyrkerödjebäcken	a	57.7009	14.0597	Norrahammar, Jönköpings kommun	SE
+Kyrkesjön	s	56.3085	13.0849	Tåssjö, Ängelholms kommun	SE
+Kyrkesjön	s	56.5998	15.2506	Älmeboda, Tingsryds kommun	SE
+Kyrkesjön	s	57.0282	14.7409	Ormesberga, Växjö kommun	SE
+Kyrkesjön	s	57.1575	12.8329	Gällared, Falkenbergs kommun	SE
+Kyrkesjön	s	57.3430	13.5121	Båraryd, Gislaveds kommun	SE
+Kyrkesjön	s	57.4181	13.2963	Ambjörnarp, Tranemo kommun	SE
+Kyrkesjön	s	57.4568	13.0440	Revesjö, Svenljunga kommun	SE
+Kyrkesjön	s	57.6231	15.1326	Hult, Eksjö kommun	SE
+Kyrkesjön	s	58.3001	12.4857	Västra Tunhem, Vänersborgs kommun	SE
+Kyrkesjön	s	58.3519	12.1010	Lane-Ryr, Uddevalla kommun	SE
+Kyrkesjön	s	58.9627	14.8933	Snavlunda, Askersunds kommun	SE
+Kyrkesolabäcken	a	61.8962	13.5668	Lillhärdal, Härjedalens kommun	SE
+Kyrketakstjärnen	s	61.2017	15.9546	Alfta, Ovanåkers kommun	SE
+Kyrketjärnet	s	58.6750	11.8825	Sanne, Munkedals kommun	SE
+Kyrketjärnet	s	59.3494	12.5288	Långserud, Säffle kommun	SE
+Kyrketjärnet	s	59.4036	12.4271	Sillerud, Årjängs kommun	SE
+Kyrketjärnet	s	59.7360	11.9732	Järnskog, Eda kommun	SE
+Kyrkfallstjärnen	s	60.1156	14.7184	Grangärde, Ludvika kommun	SE
+Kyrkfjärden	s	56.1319	15.6857	Sturkö, Karlskrona kommun	SE
+Kyrkfjärden	s	58.9907	16.7116	Forssa, Flens kommun	SE
+Kyrkfjärden	s	59.2670	17.7452	Botkyrka kommun	SE
+Kyrkfjärden	s	59.4357	18.1782	Östra Ryd, Österåkers kommun	SE
+Kyrkflotjärnen	s	63.8383	16.5465	Fjällsjö, Strömsunds kommun	SE
+Kyrkglot	s	57.0324	16.5197	Mönsterås kommun	SE
+Kyrkgöl	s	58.0087	16.1302	Dalhem, Västerviks kommun	SE
+Kyrkgölen	s	56.9262	14.4766	Hjortsberga, Alvesta kommun	SE
+Kyrkgölen	s	57.0901	13.3792	Långaryd, Hylte kommun	SE
+Kyrkgölen	s	58.6794	16.2280	Kvillinge, Norrköpings kommun	SE
+Kyrkidan	a	63.9069	20.5515	Sävar, Umeå kommun	SE
+Kyrkkamfjärden	s	61.3645	13.2426	Transtrand, Malung-Sälens kommun	SE
+Kyrkmossbäcken	a	60.0000	14.2221	Rämmen, Filipstads kommun	SE
+Kyrkmosstjärnen	s	59.5018	14.0843	Lungsund, Storfors kommun	SE
+Kyrkmyrbäcken	a	64.1038	19.3571	Degerfors, Vindelns kommun	SE
+Kyrkmyrbäcken	a	64.1188	18.2898	Fredrika, Åsele kommun	SE
+Kyrkmyrtjärnarna	s	62.7195	15.7502	Bräcke kommun	SE
+Kyrkogårdstjärnen	s	61.7824	14.8862	Los, Ljusdals kommun	SE
+Kyrkogölen	s	57.3568	14.6845	Hjärtlanda, Sävsjö kommun	SE
+Kyrksjön	s	56.3000	13.0667	Skåne	SE
+Kyrksjön	s	56.5256	15.5960	Vissefjärda, Emmaboda kommun	SE
+Kyrksjön	s	56.7386	14.9266	Östra Torsås, Växjö kommun	SE
+Kyrksjön	s	57.1459	12.6908	Ullared, Falkenbergs kommun	SE
+Kyrksjön	s	57.1462	12.9416	Gunnarp, Falkenbergs kommun	SE
+Kyrksjön	s	57.6986	16.4660	Gladhammar, Västerviks kommun	SE
+Kyrksjön	s	57.8008	16.4599	Törnsfall, Västerviks kommun	SE
+Kyrksjön	s	57.8998	16.1320	Odensvi, Västerviks kommun	SE
+Kyrksjön	s	58.1692	16.4870	Tryserum, Valdemarsviks kommun	SE
+Kyrksjön	s	58.5044	14.3964	Mölltorp, Karlsborgs kommun	SE
+Kyrksjön	s	58.7176	16.3930	Kila, Nyköpings kommun	SE
+Kyrksjön	s	58.9566	15.0697	Lerbäck, Askersunds kommun	SE
+Kyrksjön	s	59.0083	17.5700	Hölö, Södertälje kommun	SE
+Kyrksjön	s	59.0738	17.1622	Björnlunda, Gnesta kommun	SE
+Kyrksjön	s	59.0746	16.3769	Floda, Katrineholms kommun	SE
+Kyrksjön	s	59.0960	16.9781	Gryt, Gnesta kommun	SE
+Kyrksjön	s	59.1364	17.7859	Grödinge, Botkyrka kommun	SE
+Kyrksjön	s	59.3496	17.9152	Stockholm, Stockholms kommun	SE
+Kyrksjön	s	59.5289	18.6242	Ljusterö, Österåkers kommun	SE
+Kyrksjön	s	59.7361	18.6516	Frötuna, Norrtälje kommun	SE
+Kyrksjön	s	60.1884	12.6740	Lekvattnet, Torsby kommun	SE
+Kyrksjön	s	60.2527	17.7072	Tegelsmora, Tierps kommun	SE
+Kyrksjön	s	61.5032	16.3778	Arbrå, Bollnäs kommun	SE
+Kyrksjön	s	61.7252	16.9452	Forsa, Hudiksvalls kommun	SE
+Kyrksjön	s	61.8243	16.0833	Ljusdal, Ljusdals kommun	SE
+Kyrksjön	s	61.8620	17.0454	Ilsbo, Nordanstigs kommun	SE
+Kyrksjön	s	61.9158	17.2334	Harmånger, Nordanstigs kommun	SE
+Kyrksjön	s	61.9710	17.0748	Bergsjö, Nordanstigs kommun	SE
+Kyrksjön	s	62.1608	14.9282	Ytterhogdal, Härjedalens kommun	SE
+Kyrksjön	s	62.3711	15.0819	Haverö, Ånge kommun	SE
+Kyrksjön	s	62.5471	17.8131	Häggdånger, Härnösands kommun	SE
+Kyrksjön	s	64.3601	21.3085	Lövånger, Skellefteå kommun	SE
+Kyrksjöån	a	59.0726	17.1733	Björnlunda, Gnesta kommun	SE
+Kyrkstenbäcken	a	63.8666	16.0021	Fjällsjö, Strömsunds kommun	SE
+Kyrktjärn	s	61.3400	16.0742	Ovanåkers kommun	SE
+Kyrktjärnarna	s	62.8494	15.9826	Hällesjö, Bräcke kommun	SE
+Kyrktjärnbäcken	a	64.3179	20.4391	Burträsk, Skellefteå kommun	SE
+Kyrktjärnbäcken	a	65.4867	21.4843	Norrfjärden, Piteå kommun	SE
+Kyrktjärnbäcken	a	66.5375	20.3749	Jokkmokk, Jokkmokks kommun	SE
+Kyrktjärnen	s	58.9180	11.8199	Dals-Ed kommun	SE
+Kyrktjärnen	s	59.8656	15.2521	Ramsberg, Lindesbergs kommun	SE
+Kyrktjärnen	s	60.6474	16.0326	Sundborn, Falu kommun	SE
+Kyrktjärnen	s	61.3428	16.0745	Alfta, Ovanåkers kommun	SE
+Kyrktjärnen	s	61.8589	17.0484	Ilsbo, Nordanstigs kommun	SE
+Kyrktjärnen	s	62.0474	15.0916	Ytterhogdal, Härjedalens kommun	SE
+Kyrktjärnen	s	62.2819	16.4505	Stöde, Sundsvalls kommun	SE
+Kyrktjärnen	s	62.3267	16.5137	Stöde, Sundsvalls kommun	SE
+Kyrktjärnen	s	63.7051	19.6139	Nordmaling, Nordmalings kommun	SE
+Kyrktjärnen	s	63.8294	18.8828	Nordmaling, Nordmalings kommun	SE
+Kyrktjärnen	s	64.0839	17.9637	Fredrika, Åsele kommun	SE
+Kyrktjärnen	s	64.0893	17.0014	Åsele kommun	SE
+Kyrktjärnen	s	64.2507	16.9502	Åsele kommun	SE
+Kyrktjärnen	s	64.2834	20.9902	Nysätra, Robertsfors kommun	SE
+Kyrktjärnen	s	64.3239	20.4367	Burträsk, Skellefteå kommun	SE
+Kyrktjärnen	s	64.5187	20.6624	Burträsk, Skellefteå kommun	SE
+Kyrktjärnen	s	64.7054	18.9041	Lycksele kommun	SE
+Kyrktjärnen	s	64.7810	18.5505	Lycksele kommun	SE
+Kyrktjärnen	s	64.8948	18.3046	Lycksele kommun	SE
+Kyrktjärnen	s	65.4917	21.4790	Norrfjärden, Piteå kommun	SE
+Kyrktjärnen	s	65.5118	17.4824	Sorsele kommun	SE
+Kyrktjärnen	s	65.5411	17.5136	Sorsele kommun	SE
+Kyrktjärnen	s	65.5758	19.8151	Arvidsjaur, Arvidsjaurs kommun	SE
+Kyrktjärnen	s	66.5358	20.3673	Jokkmokk, Jokkmokks kommun	SE
+Kyrktärnen	s	58.8748	15.2970	Lerbäck, Askersunds kommun	SE
+Kyrkviken	a	64.1358	16.2583	Tåsjö, Strömsunds kommun	SE
+Kyrkviken	s	59.4513	14.3055	Bjurtjärn, Storfors kommun	SE
+Kyrkviken	s	59.6381	12.5811	Arvika kommun	SE
+Kyrkviken	s	62.9169	17.7942	Gudmundrå, Kramfors kommun	SE
+Kyrkviken	s	64.3236	16.2446	Dorotea kommun	SE
+Kyrkvikspussen	s	61.5615	17.3318	Hudiksvall, Hudiksvalls kommun	SE
+Kyrkvägabäcken	a	65.4513	18.0425	Sorsele kommun	SE
+Kyrkvägstjärnen	s	64.9278	20.1030	Jörn, Skellefteå kommun	SE
+Kyrkängesbäcken	a	63.4080	12.9954	Åre kommun	SE
+Kyrkängsbäcken	a	57.5144	15.4440	Kråkshult, Eksjö kommun	SE
+Kyrkån	a	58.9293	14.4375	Finnerödja, Laxå kommun	SE
+Kyrkån	a	59.0991	16.8065	Hyltinge, Flens kommun	SE
+Kyrkån	a	59.6245	18.1841	Frösunda, Vallentuna kommun	SE
+Kyrkån	a	60.1840	17.1663	Östervåla, Heby kommun	SE
+Kyrkån	a	60.6535	12.7495	Södra Finnskoga, Torsby kommun	SE
+Kyrkåsbäcken	a	62.7408	14.4836	Berg, Bergs kommun	SE
+Kyrkåstjärnen	s	62.2074	17.5954	Njurunda, Sundsvalls kommun	SE
+Kyröjoki	a	66.9579	23.5941	Pajala kommun	SE
+Lill-Kyrktjärnen	s	63.9386	16.4775	Bodum, Strömsunds kommun	SE
+Lilla Kyrktjärnen	s	64.5480	19.9792	Burträsk, Skellefteå kommun	SE
+Stor-Kyrktjärnen	s	63.9368	16.4804	Bodum, Strömsunds kommun	SE
+Stora Kyrktjärnen	s	64.5488	19.9861	Burträsk, Skellefteå kommun	SE
+Västra Kyrkviken	s	65.8257	18.0518	Arjeplog, Arjeplogs kommun	SE
+Kyra	a	61.7438	5.9606	Gloppen, Vestland fylke	NO
+Kyrabekken	a	59.9807	6.6945	Ullensvang, Vestland fylke	NO
+Kyrabotnelva	a	62.7009	6.8599	Molde, Møre og Romsdal	NO
+Kyrajukelen	s	60.8363	6.7513	Aurland, Vestland fylke	NO
+Kyranesvatnet	s	61.6490	5.2559	Kinn, Vestland fylke	NO
+Kyratjørna	s	61.5820	5.6338	Kinn, Vestland fylke	NO
+Kyratjørni	s	60.6038	6.0174	Voss, Vestland fylke	NO
+Kyrauebekken	a	58.1370	7.7058	Kristiansand, Agder fylke	NO
+Kyrauga	s	58.3946	7.1480	Hægebostad, Agder fylke	NO
+Kyrauga	s	58.4775	7.6499	Evje og Hornnes, Agder fylke	NO
+Kyrauga	s	58.7072	6.8607	Sirdal, Agder fylke	NO
+Kyrauga	s	59.8968	8.4015	Tinn, Telemark fylke	NO
+Kyrauga	s	60.5785	6.5762	Voss, Vestland fylke	NO
+Kyrauga	s	60.6900	6.7065	Voss, Vestland fylke	NO
+Kyrauga	s	61.2872	7.0667	Sogndal, Vestland fylke	NO
+Kyrauga nedre	s	58.8531	7.5978	Bygland, Agder fylke	NO
+Kyrauga øvre	s	58.8516	7.5889	Bygland, Agder fylke	NO
+Kyrauge	s	58.1428	7.1159	Lyngdal, Agder fylke	NO
+Kyraugo	s	59.7585	8.1608	Vinje, Telemark fylke	NO
+Kyravatnet	s	61.3004	6.1159	Sunnfjord, Vestland fylke	NO
+Kyravatnet	s	61.3036	6.3389	Sunnfjord, Vestland fylke	NO
+Kyravatni	s	61.3471	7.6824	Årdal, Vestland fylke	NO
+Kyrbach	a	49.8729	7.3827	Rheinland-Pfalz	DE
+Kyrbekken	a	59.9694	8.0013	Vinje, Telemark fylke	NO
+Kyrbekktjørnane	s	59.9872	8.0234	Vinje, Telemark fylke	NO
+Kyrdalsvatnet	s	59.2458	6.0391	Hjelmeland, Rogaland fylke	NO
+Kyreauga	s	58.3811	7.1356	Hægebostad, Agder fylke	NO
+Kyrebotnvatnet	s	61.0157	5.7483	Høyanger, Vestland fylke	NO
+Kyrebottenbekk	a	60.7836	5.9823	Vaksdal, Vestland fylke	NO
+Kyrebutjørni	s	58.5584	7.4977	Åseral, Agder fylke	NO
+Kyreggbekken	a	61.8248	8.7718	Lom, Innlandet fylke	NO
+Kyrelitjørni	s	59.3503	7.5016	Valle, Agder fylke	NO
+Kyrelvi	a	60.5741	7.0607	Ulvik, Vestland fylke	NO
+Kyrelvi	a	61.0934	6.5991	Vik, Vestland fylke	NO
+Kyremonbekkjen	a	58.6622	6.9792	Kvinesdal, Agder fylke	NO
+Kyremyrtjønn	s	58.5350	8.2533	Birkenes, Agder fylke	NO
+Kyretjerni	s	61.1092	7.8017	Lærdal, Vestland fylke	NO
+Kyretjødn	s	58.3889	6.6530	Flekkefjord, Agder fylke	NO
+Kyretjønn	s	58.1827	7.5647	Lindesnes, Agder fylke	NO
+Kyretjønn	s	58.3626	7.6324	Vennesla, Agder fylke	NO
+Kyrevatn	s	58.6883	7.1627	Kvinesdal, Agder fylke	NO
+Kyrevatn,øvre	s	58.6775	7.1526	Kvinesdal, Agder fylke	NO
+Kyrevatnet	s	58.3921	7.1497	Hægebostad, Agder fylke	NO
+Kyrevatnet	s	58.6883	7.2061	Åseral, Agder fylke	NO
+Kyrevatnet	s	61.3803	7.7863	Årdal, Vestland fylke	NO
+Kyrfonnbekken	a	59.7169	6.1534	Etne, Vestland fylke	NO
+Kyrfonndalsvatnet	s	62.3811	7.4424	Fjord, Møre og Romsdal	NO
+Kyrfonngrova	a	62.3537	7.4173	Fjord, Møre og Romsdal	NO
+Kyrfossbekken	a	61.2359	7.7360	Årdal, Vestland fylke	NO
+Kyrhyzh	a	45.7827	29.1518	Odessa oblast	UA
+Kyritzer Königsfließ	a	52.9563	12.4105	Brandenburg	DE
+Kyrjukulen	a	60.9394	6.9409	Aurland, Vestland fylke	NO
+Kyrkbäcken	a	63.6237	22.8168	Jakobstadsregionen, Österbotten	FI
+Kyrkfaret	a	63.1856	21.9622	Vaasa, Österbotten	FI
+Kyrkjebekken	a	58.6880	6.4305	Bjerkreim, Rogaland fylke	NO
+Kyrkjebekken	a	59.5778	8.1691	Vinje, Telemark fylke	NO
+Kyrkjebekken	a	59.8552	8.9970	Tinn, Telemark fylke	NO
+Kyrkjedalsgrovi	a	61.2363	7.2434	Sogndal, Vestland fylke	NO
+Kyrkjedalsvatnet	s	61.5799	7.1656	Luster, Vestland fylke	NO
+Kyrkjedalsvatni	s	61.2461	7.2218	Sogndal, Vestland fylke	NO
+Kyrkjedørsvatne	s	60.6448	7.6570	Hol, Buskerud	NO
+Kyrkjeelva	a	62.6991	6.7085	Molde, Møre og Romsdal	NO
+Kyrkjegrova	a	62.2571	7.2412	Fjord, Møre og Romsdal	NO
+Kyrkjeklettbekken	a	62.0267	10.1534	Folldal, Innlandet fylke	NO
+Kyrkjenibbvatnet	s	60.3461	5.0575	Øygarden, Vestland fylke	NO
+Kyrkjenostjørnin	s	59.0569	7.2440	Valle, Agder fylke	NO
+Kyrkjeskardtjerni	s	61.1967	8.1085	Vang, Innlandet fylke	NO
+Kyrkjeskardtjørni	s	60.5076	5.6239	Osterøy, Vestland fylke	NO
+Kyrkjesteinsbekken	a	60.2360	7.1534	Ullensvang, Vestland fylke	NO
+Kyrkjesteinsgrova	a	62.4251	6.6143	Sykkylven, Møre og Romsdal	NO
+Kyrkjesteintjødna	s	58.6133	7.1326	Hægebostad, Agder fylke	NO
+Kyrkjesteinvatnet	s	58.6150	7.1389	Hægebostad, Agder fylke	NO
+Kyrkjesteinvatnet	s	61.8809	6.2065	Stad, Vestland fylke	NO
+Kyrkjestøyltjønni	s	59.7604	7.6445	Vinje, Telemark fylke	NO
+Kyrkjesvora	a	61.7957	5.9619	Gloppen, Vestland fylke	NO
+Kyrkjetjenn	s	58.3958	8.4270	Grimstad, Agder fylke	NO
+Kyrkjetjerni	s	60.7815	8.5297	Ål, Buskerud	NO
+Kyrkjetjønn	s	58.6290	8.2601	Froland, Agder fylke	NO
+Kyrkjetjønna	s	59.6904	9.0304	Notodden, Telemark fylke	NO
+Kyrkjetjønnan	s	60.0108	8.7762	Tinn, Telemark fylke	NO
+Kyrkjetjørn	s	58.5823	8.1546	Birkenes, Agder fylke	NO
+Kyrkjetjørn	s	59.8169	9.1737	Tinn, Telemark fylke	NO
+Kyrkjetjørna	s	59.5625	5.4071	Sveio, Vestland fylke	NO
+Kyrkjetjørni	s	61.5409	8.3094	Lom, Innlandet fylke	NO
+Kyrkjetjørnin	s	61.9864	7.9244	Skjåk, Innlandet fylke	NO
+Kyrkjevatnet	s	59.9366	5.3740	Fitjar, Vestland fylke	NO
+Kyrkjevatnet	s	60.0020	5.4945	Tysnes, Vestland fylke	NO
+Kyrkjevatnet	s	60.3463	5.0586	Øygarden, Vestland fylke	NO
+Kyrkjevatnet	s	60.7373	6.0692	Voss, Vestland fylke	NO
+Kyrkjevatnet	s	61.3119	7.9970	Årdal, Vestland fylke	NO
+Kyrkjevatnet,in	s	61.3180	8.0328	Årdal, Vestland fylke	NO
+Kyrkjevikvatnet	s	60.2938	5.0620	Øygarden, Vestland fylke	NO
+Kyrkjevollgrova	a	62.1946	6.2263	Ørsta, Møre og Romsdal	NO
+Kyrkjistølskiladn	s	61.1756	8.1089	Vang, Innlandet fylke	NO
+Kyrkleivtjønn	s	58.2522	8.0389	Kristiansand, Agder fylke	NO
+Kyrkoiaske Ozero	s	45.0760	36.2139	Autonoma republiken Krim	UA
+Kyrksjön	s	60.0982	23.6953	Raaseporin, Nyland	FI
+Kyrkträsket	s	60.6654	25.8680	Nyland	FI		Kirkkojärvi
+Kyrkådran	a	61.4391	21.8813	Pori, Satakunta	FI		Kirkkojuoppa
+Kyrkån	a	60.1790	24.2182	Helsinki sub-region, Nyland	FI
+Kyrkösjärven Tekojärvi	s	62.7366	22.8036	Seinäjoki, Södra Österbotten	FI
+Kyrkösjärvi	s	62.7356	22.8049	Seinäjoki, Södra Österbotten	FI
+Kyrningsvatni	s	61.6581	7.8421	Luster, Vestland fylke	NO
+Kyro älv	a	63.2167	21.7667	Österbotten	FI		Kyrönjoki
+Kyrputten	s	60.6522	9.5129	Sør-Aurdal, Innlandet fylke	NO
+Kyrrdalsvatna	s	61.7387	6.1005	Gloppen, Vestland fylke	NO
+Kyrsbekk	a	59.7029	9.1931	Notodden, Telemark fylke	NO
+Kyrsjuklebekken	a	60.4360	6.7837	Ullensvang, Vestland fylke	NO
+Kyrskartjenn	s	60.2428	9.1933	Sigdal, Buskerud	NO
+Kyrstjønnsbekken	a	58.5505	8.3528	Birkenes, Agder fylke	NO
+Kyrstjørn	s	59.8323	8.7878	Hjartdal, Telemark fylke	NO
+Kyrsvatnet,litle	s	59.0885	9.1377	Drangedal, Telemark fylke	NO
+Kyrsveltbekken	a	59.7230	7.6487	Vinje, Telemark fylke	NO
+Kyrsyänjoki	a	61.8596	28.1599	Savonlinna, Södra Savolax	FI
+Kyrsyänjärvi	s	61.8283	28.2003	Södra Savolax	FI
+Kyrsäjärvi	s	61.2333	24.8380	Hämeenlinna, Egentliga Tavastland	FI
+Kyrsänlampi	s	62.1161	29.1974	Savonlinna, Södra Savolax	FI
+Kyrsänlampi	s	62.5487	27.0305	Sisä-Savo, Landskapet Norra Savolax	FI
+Kyrtjednbekken	a	61.0050	9.7649	Etnedal, Innlandet fylke	NO
+Kyrtjednet	s	60.8424	9.6074	Etnedal, Innlandet fylke	NO
+Kyrtjednet	s	60.9325	9.6958	Etnedal, Innlandet fylke	NO
+Kyrtjednet	s	61.1598	9.2604	Øystre Slidre, Innlandet fylke	NO
+Kyrtjernet	s	60.8931	9.3848	Nord-Aurdal, Innlandet fylke	NO
+Kyrtjernputten	s	61.0086	9.7956	Nordre Land, Innlandet fylke	NO
+Kyrtjønn	s	58.1833	7.9892	Kristiansand, Agder fylke	NO
+Kyrtjønn	s	58.5725	8.5788	Froland, Agder fylke	NO
+Kyrtjørn	s	58.5483	8.3504	Birkenes, Agder fylke	NO
+Kyrtjørn,østre	s	58.7825	8.7792	Vegårshei, Agder fylke	NO
+Kyrtjørna	s	58.6755	5.9739	Gjesdal, Rogaland fylke	NO
+Kyrtjørna	s	58.9229	8.7497	Nissedal, Telemark fylke	NO
+Kyrvatnet	s	59.1821	8.5984	Nissedal, Telemark fylke	NO
+Kyrvatnet	s	61.1095	6.6432	Vik, Vestland fylke	NO
+Kyrvollbekken	a	66.3885	12.8350	Lurøy, Nordland fylke	NO
+Kyrvönjärvi	s	67.1546	24.2967	Tunturi-Lappi, Lappland	FI
+Kyrás Lagkádi Réma	a	37.7029	21.3199	West Greece	GR
+Kyråna	a	62.5036	7.5720	Rauma, Møre og Romsdal	NO
+Kyråstjønn	s	58.0634	6.9653	Farsund, Agder fylke	NO
+Kyröjoki	a	61.5695	23.0212	Lounais-Pirkanmaa, Birkaland	FI
+Kyröjoki	a	66.7287	27.5838	Itä-Lappi, Lappland	FI
+Kyröjärvi	s	63.3496	23.3188	Järviseutu, Södra Österbotten	FI
+Kyröjärvi	s	66.7412	27.6255	Lappland	FI
+Kyrölampi	s	64.9835	26.0967	Oulu, Norra Österbotten	FI
+Kyrön Kaituri	s	62.1812	24.2954	Ylä-Pirkanmaa, Birkaland	FI
+Kyrönjoki	a	62.8017	28.2701	Kuopio, Landskapet Norra Savolax	FI
+Kyrönjoki	a	63.5667	28.9344	Pielisen Karjala, Norra Karelen	FI
+Kyrönlampi	s	60.6171	27.1186	Kotka-Hamina, Kymmenedalen	FI
+Kyrönlampi	s	63.5816	27.6074	Ylä-Savo, Landskapet Norra Savolax	FI
+Kyrönlampi	s	63.5850	27.5975	Ylä-Savo, Landskapet Norra Savolax	FI
+Kyrönlampi	s	64.1849	24.9453	Ylivieska, Norra Österbotten	FI
+Kyrönlampi	s	64.5630	28.7075	Kehys-Kainuu, Kajanaland	FI
+Kyrönlampi	s	64.8586	28.5624	Kehys-Kainuu, Kajanaland	FI
+Kyrönlampi	s	64.8750	29.0845	Kehys-Kainuu, Kajanaland	FI
+Kyrönoja	a	60.2627	23.3467	Salo, Egentliga Finland	FI
+Kyrönoja	a	60.4817	24.2120	Helsinki sub-region, Nyland	FI
+Kyrönoja	a	60.5634	24.2277	Nyland	FI
+Kyrönoja	a	60.7215	25.5912	Lahti, Päijänne-Tavastland	FI
+Kyrönoja	a	60.7927	25.5679	Lahti, Päijänne-Tavastland	FI
+Kyrönoja	a	60.9149	22.9275	Egentliga Finland	FI
+Kyrönoja	a	61.1189	23.0171	Lounais-Pirkanmaa, Birkaland	FI
+Kyrönpuro	a	63.0140	24.0851	Järviseutu, Södra Österbotten	FI
+Kyrönpuro	a	63.1259	29.4804	Joensuu, Norra Karelen	FI
+Kyrönpuro	a	63.1696	25.9413	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Kyrönpuro	a	63.5844	27.5762	Ylä-Savo, Landskapet Norra Savolax	FI
+Kyrönpuro	a	64.2365	27.4077	Kajaani, Kajanaland	FI
+Kyrönpuro	a	64.3032	28.5549	Kajaani, Kajanaland	FI
+Kyrönpuro	a	64.4978	28.4449	Kajaani, Kajanaland	FI
+Kyröoja	a	63.5936	23.7277	Kaustinen, Mellersta Österbotten	FI
+Kyröpäkki	a	63.3539	23.3359	Järviseutu, Södra Österbotten	FI
+Kyrösalmi	s	63.3334	23.3065	Järviseutu, Södra Österbotten	FI
+Kyrösjärvi	s	61.7618	23.1539	Birkaland	FI
+Kyrösjärvi	s	62.6605	23.4493	Kuusiokunnat, Södra Österbotten	FI
+Kyrösluoma	a	62.7221	23.4509	Kuusiokunnat, Södra Österbotten	FI
+Kyrøye	s	58.1133	7.6835	Kristiansand, Agder fylke	NO
+Gamla Kyrkbyn	o	61.3167	16.8500	Söderhamns kommun	SE
+Kyringstorp	o	57.6371	14.8631	Eksjö kommun	SE
+Kyrkan	o	59.0489	11.3908	Näsinge, Strömstads kommun	SE
+Kyrkans klev	o	57.5622	12.4076	Sätila, Marks kommun	SE
+Kyrkansgård	o	57.0628	12.4103	Spannarp, Varbergs kommun	SE
+Kyrkarp	o	57.3066	13.3731	Bosebo, Gislaveds kommun	SE
+Kyrkarp	o	57.3370	14.4407	Vrigstad, Sävsjö kommun	SE
+Kyrkarp	o	58.0189	13.3556	Jäla, Falköpings kommun	SE
+Kyrkarp	o	58.0356	13.8917	Utvängstorp, Mullsjö kommun	SE
+Kyrkbacken	o	55.9101	12.6718	Sankt Ibb, Landskrona kommun	SE
+Kyrkbacken	o	57.6278	12.8388	Kinnarumma, Borås kommun	SE
+Kyrkbacken	o	58.9818	17.9136	Ösmo, Nynäshamns kommun	SE
+Kyrkbacken	o	59.0551	18.0216	Västerhaninge, Haninge kommun	SE
+Kyrkbacken	o	59.6147	16.5422	Västerås kommun	SE
+Kyrkbacken	o	60.6167	15.6346	Falun, Falu kommun	SE
+Kyrkbacken	o	62.1079	16.7063	Hassela, Nordanstigs kommun	SE
+Kyrkbacken	o	62.9321	18.3854	Nordingrå, Kramfors kommun	SE
+Kyrkbacken	o	65.7309	23.7438	Nedertorneå, Haparanda kommun	SE
+Kyrkberg	o	65.2649	16.7855	Stensele, Storumans kommun	SE
+Kyrkberga	o	59.3896	13.1041	Grums kommun	SE
+Kyrkberget	o	59.3757	17.0314	Strängnäs kommun	SE
+Kyrkberget	o	59.8650	14.2838	Färnebo, Filipstads kommun	SE
+Kyrkberget	o	60.4116	15.8133	Stora Skedvi, Säters kommun	SE
+Kyrkberget	o	65.5069	21.4486	Norrfjärden, Piteå kommun	SE
+Kyrkbergsbodarna	o	65.3105	16.9396	Stensele, Storumans kommun	SE
+Kyrkbol	o	58.9939	16.7347	Forssa, Flens kommun	SE
+Kyrkbol	o	60.7152	15.1969	Leksand, Leksands kommun	SE
+Kyrkbolandet	o	64.6167	13.9333	Strömsunds kommun	SE
+Kyrkbollandet	o	64.6135	13.8958	Frostviken, Strömsunds kommun	SE
+Kyrkbrinken	o	58.1463	16.6002	Tryserum, Valdemarsviks kommun	SE
+Kyrkbron	o	62.3207	16.8124	Tuna, Sundsvalls kommun	SE
+Kyrkbruket	o	58.4088	14.1808	Tibro kommun	SE
+Kyrkbråten	o	59.7540	12.8221	Mangskog, Arvika kommun	SE
+Kyrkby	o	57.5264	18.4453	Gotland	SE
+Kyrkbybacken	o	61.2426	16.5189	Hanebo, Bollnäs kommun	SE
+Kyrkbyheden	o	60.0631	15.5630	Söderbärke, Smedjebackens kommun	SE
+Kyrkbyn	o	56.1924	13.0812	Östra Ljungby, Klippans kommun	SE
+Kyrkbyn	o	56.2834	13.9534	Hästveda, Hässleholms kommun	SE
+Kyrkbyn	o	56.6371	16.2301	Hossmo, Kalmar kommun	SE
+Kyrkbyn	o	57.6319	15.1283	Hult, Eksjö kommun	SE
+Kyrkbyn	o	57.7136	11.9123	Göteborg, Göteborgs kommun	SE
+Kyrkbyn	o	57.8872	14.0224	Habo kommun	SE
+Kyrkbyn	o	59.3274	15.4759	Lillkyrka, Örebro kommun	SE
+Kyrkbyn	o	59.5604	16.2344	Kolbäck, Hallstahammars kommun	SE
+Kyrkbyn	o	59.5874	17.6573	Håbo-Tibble, Upplands-Bro kommun	SE
+Kyrkbyn	o	59.8771	17.6870	Vaksala, Uppsala kommun	SE
+Kyrkbyn	o	59.9124	17.2190	Järlåsa, Uppsala kommun	SE
+Kyrkbyn	o	59.9808	18.1731	Faringe, Uppsala kommun	SE
+Kyrkbyn	o	60.0163	13.1415	Lysvik, Sunne kommun	SE
+Kyrkbyn	o	60.0667	15.5620	Söderbärke, Smedjebackens kommun	SE
+Kyrkbyn	o	60.1648	16.2176	Grytnäs, Avesta kommun	SE
+Kyrkbyn	o	60.2034	16.4676	By, Avesta kommun	SE
+Kyrkbyn	o	60.2283	17.8969	Film, Östhammars kommun	SE
+Kyrkbyn	o	60.2985	17.4419	Tierp, Tierps kommun	SE
+Kyrkbyn	o	60.4058	15.8044	Stora Skedvi, Säters kommun	SE
+Kyrkbyn	o	60.5102	15.7096	Vika, Falu kommun	SE
+Kyrkbyn	o	60.5891	15.0684	Gagnef, Gagnefs kommun	SE
+Kyrkbyn	o	60.6834	15.4945	Stora Kopparberg, Falu kommun	SE
+Kyrkbyn	o	60.7520	15.9109	Svärdsjö, Falu kommun	SE
+Kyrkbyn	o	61.2331	14.0433	Älvdalen, Älvdalens kommun	SE
+Kyrkbyn	o	61.3151	16.8530	Mo, Söderhamns kommun	SE
+Kyrkbyn	o	61.6005	16.3132	Undersvik, Bollnäs kommun	SE
+Kyrkbyn	o	61.7131	16.1794	Järvsö, Ljusdals kommun	SE
+Kyrkbyn	o	61.7254	15.1783	Los, Ljusdals kommun	SE
+Kyrkbyn	o	61.8518	14.0527	Lillhärdal, Härjedalens kommun	SE
+Kyrkbyn	o	61.9875	17.0571	Bergsjö, Nordanstigs kommun	SE
+Kyrkbyn	o	62.1019	16.7346	Hassela, Nordanstigs kommun	SE
+Kyrkbyn	o	62.8433	14.9473	Bodsjö, Bräcke kommun	SE
+Kyrkbyn	o	63.2235	14.8318	Kyrkås, Östersunds kommun	SE
+Kyrkbyn	o	65.3867	21.2612	Piteå kommun	SE
+Kyrkbyn	o	65.6458	22.0208	Nederluleå, Luleå kommun	SE
+Kyrkbyns fäbodar	o	60.7351	16.1495	Svärdsjö, Falu kommun	SE
+Kyrkbytorp	o	59.5816	17.6760	Håbo-Tibble, Upplands-Bro kommun	SE
+Kyrkbytorpen	o	59.7232	17.0696	Härnevi, Enköpings kommun	SE
+Kyrkbyåsen	o	60.2077	16.4709	By, Avesta kommun	SE
+Kyrkbäcken	o	64.6514	20.6826	Skellefteå kommun	SE
+Kyrkdal	o	63.0599	17.6252	Dal, Kramfors kommun	SE
+Kyrkdalen	o	58.1463	12.5737	Stora Mellby, Alingsås kommun	SE
+Kyrke	o	57.9310	13.0393	Molla, Herrljunga kommun	SE
+Kyrkebacka	o	57.3697	12.5414	Öxnevalla, Marks kommun	SE
+Kyrkebacka	o	58.2863	11.9228	Forshälla, Uddevalla kommun	SE
+Kyrkebacka	o	58.5833	13.0711	Strö, Lidköpings kommun	SE
+Kyrkebacken	o	57.4080	13.1534	Örsås, Svenljunga kommun	SE
+Kyrkeberg	o	57.0300	12.5489	Sibbarp, Varbergs kommun	SE
+Kyrkeberg	o	57.9157	13.2897	Murum, Ulricehamns kommun	SE
+Kyrkeberga	o	58.1495	12.7961	Barne-Åsaka, Essunga kommun	SE
+Kyrkebinge	o	57.5701	18.7177	Gothem, Gotland kommun	SE
+Kyrkebjärs	o	57.5779	18.7341	Gothem, Gotland kommun	SE
+Kyrkebo	o	56.4532	15.8189	Gullabo, Torsås kommun	SE
+Kyrkebo	o	57.7750	12.8123	Sandhult, Borås kommun	SE
+Kyrkebo	o	58.4173	13.2152	Hasslösa, Lidköpings kommun	SE
+Kyrkebo	o	58.4201	13.3015	Hasslösa, Lidköpings kommun	SE
+Kyrkebo	o	58.4234	13.2600	Hasslösa, Lidköpings kommun	SE
+Kyrkebol	o	57.0237	13.0921	Kinnared, Hylte kommun	SE
+Kyrkebol	o	57.4037	14.5021	Hylletofta, Sävsjö kommun	SE
+Kyrkebol	o	57.9833	12.9172	Ornunga, Vårgårda kommun	SE
+Kyrkebol	o	58.0899	13.3842	Grolanda, Falköpings kommun	SE
+Kyrkebol	o	58.6250	12.3304	Ör, Melleruds kommun	SE
+Kyrkebol	o	58.6668	12.4979	Järn, Melleruds kommun	SE
+Kyrkebol	o	59.2786	12.6687	Långserud, Säffle kommun	SE
+Kyrkebol	o	59.4367	13.0260	Grums kommun	SE
+Kyrkebol	o	59.7203	12.4461	Ny, Arvika kommun	SE
+Kyrkebol	o	60.3896	13.2891	Norra Ny, Torsby kommun	SE
+Kyrkebolet	o	58.3248	14.0370	Värsås, Skövde kommun	SE
+Kyrkebols	o	57.3146	18.5839	Garde, Gotland kommun	SE
+Kyrkebols	o	57.7738	18.8907	Hellvi, Gotland kommun	SE
+Kyrkebomåla	o	56.4489	15.8070	Gullabo, Torsås kommun	SE
+Kyrkebro	o	57.5352	12.8754	Skephult, Marks kommun	SE
+Kyrkebron	o	57.4111	11.9894	Onsala, Kungsbacka kommun	SE
+Kyrkebräckan	o	58.5510	13.4165	Kinne-Kleva, Götene kommun	SE
+Kyrkebråten	o	58.3604	14.0830	Värsås, Skövde kommun	SE
+Kyrkeby	o	56.5380	15.6070	Vissefjärda, Emmaboda kommun	SE
+Kyrkeby	o	57.1688	18.2400	Hablingbo, Gotland kommun	SE
+Kyrkeby	o	57.1854	18.2681	Hablingbo, Gotland kommun	SE
+Kyrkeby	o	57.3419	18.5004	Etelhem, Gotland kommun	SE
+Kyrkeby	o	57.8166	11.8336	Harestad, Kungälvs kommun	SE
+Kyrkeby	o	57.9892	11.8230	Jörlanda, Stenungsunds kommun	SE
+Kyrkeby	o	58.0914	12.1231	Västerlanda, Lilla Edets kommun	SE
+Kyrkeby	o	58.3138	15.9266	Värna, Åtvidabergs kommun	SE
+Kyrkeby	o	58.3174	11.4287	Lyse, Lysekils kommun	SE
+Kyrkeby	o	59.1908	15.1466	Mosjö, Örebro kommun	SE
+Kyrkebyn	o	58.1952	11.5031	Morlanda, Orust kommun	SE
+Kyrkebyn	o	58.3950	12.0649	Lane-Ryr, Uddevalla kommun	SE
+Kyrkebyn	o	58.5516	12.4498	Gestad, Vänersborgs kommun	SE
+Kyrkebyn	o	59.2835	13.0755	Ed, Grums kommun	SE
+Kyrkebyn	o	59.5819	11.8347	Östervallskog, Årjängs kommun	SE
+Kyrkebyn	o	59.6602	12.5668	Arvika kommun	SE
+Kyrkebyn	o	59.6706	12.9336	Brunskog, Arvika kommun	SE
+Kyrkebys	o	57.8411	18.6647	Hangvar, Gotland kommun	SE
+Kyrkegrinden	o	58.7259	11.1944	Tanum, Tanums kommun	SE
+Kyrkegården	o	58.0947	13.6248	Slöta, Falköpings kommun	SE
+Kyrkegården	o	58.1159	13.6240	Slöta, Falköpings kommun	SE
+Kyrkegården	o	58.2075	13.7159	Tiarp, Falköpings kommun	SE
+Kyrkegården	o	58.2715	13.6967	Brunnhem, Falköpings kommun	SE
+Kyrkehall	o	58.2711	15.3810	Gammalkil, Linköpings kommun	SE
+Kyrkehed	o	58.6178	11.3558	Kville, Tanums kommun	SE
+Kyrkehögen	o	59.1905	11.8905	Torrskog, Bengtsfors kommun	SE
+Kyrkekullen	o	56.6781	14.9173	Uråsa, Växjö kommun	SE
+Kyrkekullen	o	57.5493	12.5033	Hyssna, Marks kommun	SE
+Kyrkekvarn	o	57.9953	13.8442	Sandhem, Mullsjö kommun	SE
+Kyrkeled	o	56.4294	13.0181	Hasslöv, Laholms kommun	SE
+Kyrkeledet	o	56.9001	13.1555	Torup, Hylte kommun	SE
+Kyrkeledet	o	58.1315	13.8508	Suntak, Tidaholms kommun	SE
+Kyrkeliden	o	58.5739	12.0034	Färgelanda kommun	SE
+Kyrkelund	o	56.7505	16.2527	Förlösa, Kalmar kommun	SE
+Kyrkelund	o	57.3060	15.1230	Korsberga, Vetlanda kommun	SE
+Kyrkelund	o	58.0851	13.1618	Källunga, Herrljunga kommun	SE
+Kyrkelund	o	58.0978	13.3687	Grolanda, Falköpings kommun	SE
+Kyrkelund	o	58.5854	13.5272	Fullösa, Götene kommun	SE
+Kyrkemo	o	56.9494	15.3271	Lenhovda, Uppvidinge kommun	SE
+Kyrkemossen	o	58.4424	13.6224	Istrum, Skara kommun	SE
+Kyrkemyren	o	58.3298	11.6776	Högås, Uddevalla kommun	SE
+Kyrkemyren	o	58.3624	11.6477	Skredsvik, Uddevalla kommun	SE
+Kyrkenorum	o	58.0558	11.8598	Norum, Stenungsunds kommun	SE
+Kyrkenäs	o	57.2733	15.3947	Näshult, Vetlanda kommun	SE
+Kyrkenäs	o	58.0497	11.8363	Norum, Stenungsunds kommun	SE
+Kyrker	o	56.9597	18.2309	Vamlingbo, Gotland kommun	SE
+Kyrkerud	o	58.9406	12.5684	Tydje, Åmåls kommun	SE
+Kyrkerud	o	59.1229	12.9642	Säffle kommun	SE
+Kyrkerud	o	59.3739	12.1032	Silbodal, Årjängs kommun	SE
+Kyrkerudslunden	o	59.1268	12.9652	Säffle kommun	SE
+Kyrkeryd	o	56.6934	15.9991	Sankt Sigfrid, Nybro kommun	SE
+Kyrkeryd	o	56.9360	14.9863	Gårdsby, Växjö kommun	SE
+Kyrkeryd	o	56.9884	14.2801	Rydaholm, Värnamo kommun	SE
+Kyrkeryd	o	57.6570	13.3342	Finnekumla, Ulricehamns kommun	SE
+Kyrkeryd	o	57.9165	14.0704	Habo kommun	SE
+Kyrkeryd	o	57.9356	13.7580	Kölingared, Ulricehamns kommun	SE
+Kyrkeröd	o	55.6409	14.0786	Sankt Olof, Simrishamns kommun	SE
+Kyrkeröd	o	58.1615	11.6702	Stala, Orust kommun	SE
+Kyrkerör	o	58.1661	13.5523	Falköping, Falköpings kommun	SE
+Kyrkerör	o	58.2397	13.9075	Hömb, Tidaholms kommun	SE
+Kyrkeskogen	o	58.2744	14.1264	Korsberga, Hjo kommun	SE
+Kyrkeslätt	o	58.0355	11.8635	Spekeröd, Stenungsunds kommun	SE
+Kyrkeslätt	o	58.0390	13.6335	Norra Åsarp, Falköpings kommun	SE
+Kyrkeslätt	o	58.0611	13.3439	Grolanda, Falköpings kommun	SE
+Kyrkeslätt	o	58.5839	14.1192	Bällefors, Töreboda kommun	SE
+Kyrkestigen	o	58.5377	11.3176	Svenneby, Tanums kommun	SE
+Kyrkestättan	o	58.1824	13.1079	Larv, Vara kommun	SE
+Kyrkesund	o	58.0150	11.5209	Klövedal, Tjörns kommun	SE
+Kyrketomten	o	58.2179	12.6773	Främmestad, Essunga kommun	SE
+Kyrketorp	o	56.1943	13.7680	Vankiva, Hässleholms kommun	SE
+Kyrketorp	o	56.7520	16.2542	Förlösa, Kalmar kommun	SE
+Kyrketorp	o	57.0482	15.2077	Granhult, Uppvidinge kommun	SE
+Kyrketorp	o	57.2507	17.0617	Böda, Borgholms kommun	SE
+Kyrketorp	o	57.3989	14.7070	Sävsjö kommun	SE
+Kyrketorp	o	57.9220	13.0278	Molla, Herrljunga kommun	SE
+Kyrketorp	o	58.0753	13.3995	Grolanda, Falköpings kommun	SE
+Kyrketorp	o	58.1374	13.0068	Österbitterna, Vara kommun	SE
+Kyrketorp	o	58.1550	12.9785	Västerbitterna, Vara kommun	SE
+Kyrketorp	o	58.2488	13.7113	Södra Kyrketorp, Falköpings kommun	SE
+Kyrketorp	o	58.2561	12.6086	Trökörna, Grästorps kommun	SE
+Kyrketorp	o	58.2742	13.0329	Skarstad, Vara kommun	SE
+Kyrketorp	o	58.4164	15.4851	Kärna, Linköpings kommun	SE
+Kyrketorp	o	58.4475	15.7162	Rystad, Linköpings kommun	SE
+Kyrketorp	o	58.4566	15.9175	Gistad, Linköpings kommun	SE
+Kyrketorp	o	58.4980	13.7708	Berg, Skövde kommun	SE
+Kyrketorp	o	58.5839	14.0931	Bällefors, Töreboda kommun	SE
+Kyrketorp	o	58.6226	13.6175	Forshem, Götene kommun	SE
+Kyrketorp	o	58.6569	15.0745	Västra Ny, Motala kommun	SE
+Kyrketorp	o	58.7514	14.1635	Fredsberg, Töreboda kommun	SE
+Kyrketorp	o	59.1393	13.0058	Huggenäs, Säffle kommun	SE
+Kyrketorpet	o	57.5552	13.3797	Limmared, Tranemo kommun	SE
+Kyrketorpet	o	57.9636	12.8897	Ornunga, Vårgårda kommun	SE
+Kyrketorpet	o	57.9764	12.8549	Kvinnestad, Vårgårda kommun	SE
+Kyrketorpet	o	58.4510	15.0818	Styra, Motala kommun	SE
+Kyrkfallet	o	58.7432	15.9911	Risinge, Finspångs kommun	SE
+Kyrkfallet	o	59.1151	14.0126	Visnums-Kil, Kristinehamns kommun	SE
+Kyrkfallet	o	59.1189	14.7984	Tångeråsa, Lekebergs kommun	SE
+Kyrkfallet	o	60.2845	14.6159	Nås, Vansbro kommun	SE
+Kyrkfallet	o	60.5340	16.5140	Torsåker, Hofors kommun	SE
+Kyrkgärdet	o	59.8162	18.9198	Vätö, Norrtälje kommun	SE
+Kyrkgärdet	o	60.0640	18.0736	Alunda, Östhammars kommun	SE
+Kyrkgölet	o	59.1630	16.5607	Mellösa, Flens kommun	SE
+Kyrkhagen	o	57.7066	13.3373	Tvärred, Ulricehamns kommun	SE
+Kyrkhagen	o	58.5760	13.1164	Sunnersberg, Lidköpings kommun	SE
+Kyrkhagen	o	58.9869	17.9207	Ösmo, Nynäshamns kommun	SE
+Kyrkhamn	o	59.3903	17.7523	Hilleshög, Ekerö kommun	SE
+Kyrkheden	o	59.8343	14.1015	Nordmark, Filipstads kommun	SE
+Kyrkheden	o	60.1775	13.4883	Ekshärad, Hagfors kommun	SE
+Kyrkheden	o	60.6855	12.9367	Dalby, Torsby kommun	SE
+Kyrkholmen	o	66.0492	17.8795	Arjeplog, Arjeplogs kommun	SE
+Kyrkhult	o	55.8042	13.5287	Högseröd, Eslövs kommun	SE
+Kyrkhult	o	55.8324	13.7249	Hörby kommun	SE
+Kyrkhult	o	56.4017	12.8990	Östra Karup, Båstads kommun	SE
+Kyrkhult	o	56.5538	13.2810	Knäred, Laholms kommun	SE
+Kyrkhult	o	57.6229	12.4466	Björketorp, Härryda kommun	SE
+Kyrkhult	o	58.0873	13.1643	Källunga, Herrljunga kommun	SE
+Kyrkhuset	o	58.0104	11.6257	Stenkyrka, Tjörns kommun	SE
+Kyrkhävden	o	58.9084	14.4383	Finnerödja, Laxå kommun	SE
+Kyrkhävdshagen	o	58.9107	14.4301	Finnerödja, Laxå kommun	SE
+Kyrkjuves	o	57.4061	18.7998	Gammelgarn, Gotland kommun	SE
+Kyrkjuves	o	57.4504	18.5239	Vänge, Gotland kommun	SE
+Kyrkkilen	o	62.7974	14.7827	Bodsjö, Bräcke kommun	SE
+Kyrkkullen	o	57.9434	16.4972	Lofta, Västerviks kommun	SE
+Kyrklasse	o	57.4736	18.3671	Atlingbo, Gotland kommun	SE
+Kyrkliden	o	57.5566	13.3790	Limmared, Tranemo kommun	SE
+Kyrkliden	o	58.7921	12.4291	Skållerud, Melleruds kommun	SE
+Kyrklyckan	o	59.7687	13.4475	Ransäter, Munkfors kommun	SE
+Kyrkmarken	o	58.2656	15.4248	Nykil, Linköpings kommun	SE
+Kyrkmon	o	59.1311	14.1779	Visnum, Kristinehamns kommun	SE
+Kyrkmon	o	62.2694	17.3643	Njurunda, Sundsvalls kommun	SE
+Kyrkmyran	o	65.5101	20.4715	Piteå kommun	SE
+Kyrkmyren	o	58.0423	11.5382	Klövedal, Tjörns kommun	SE
+Kyrkmyren	o	59.1380	12.8994	Säffle kommun	SE
+Kyrkmyren	o	59.1472	14.1583	Visnum, Kristinehamns kommun	SE
+Kyrkmyren	o	62.7682	14.5178	Berg, Bergs kommun	SE
+Kyrknäs	o	60.2173	12.8663	Östmark, Torsby kommun	SE
+Kyrknäs	o	60.3087	12.9971	Vitsand, Torsby kommun	SE
+Kyrknäset	o	63.9784	14.2170	Hotagen, Krokoms kommun	SE
+Kyrkobacka	o	57.0918	12.6392	Svartrå, Falkenbergs kommun	SE
+Kyrkobacka	o	58.0869	12.2395	Ale-Skövde, Lilla Edets kommun	SE
+Kyrkobacken	o	57.5053	12.7412	Örby, Marks kommun	SE
+Kyrkobacken	o	58.4724	13.0367	Kållands-Åsaka, Lidköpings kommun	SE
+Kyrkobacken	o	58.6259	13.6222	Bredsäter, Mariestads kommun	SE
+Kyrkobol	o	56.8031	14.9029	Tegnaby, Växjö kommun	SE
+Kyrkobol	o	57.1314	14.2845	Gällaryd, Värnamo kommun	SE
+Kyrkobol	o	57.4343	13.5904	Norra Hestra, Gislaveds kommun	SE
+Kyrkoby	o	55.6357	13.1431	Görslöv, Staffanstorps kommun	SE
+Kyrkobyn	o	57.5042	11.9932	Släp, Kungsbacka kommun	SE
+Kyrkobyn	o	58.3490	12.1109	Väne-Ryr, Vänersborgs kommun	SE
+Kyrkobyn	o	61.0874	13.3093	Transtrand, Malung-Sälens kommun	SE
+Kyrkobyn-Dala	o	57.5127	12.0019	Släp, Kungsbacka kommun	SE
+Kyrkofallet	o	59.0742	15.0656	Hallsberg, Hallsbergs kommun	SE
+Kyrkofjäll	o	58.0442	11.5819	Klövedal, Tjörns kommun	SE
+Kyrkogården	o	58.1549	13.7930	Dimbo, Tidaholms kommun	SE
+Kyrkogården	o	58.2320	13.7818	Kungslena, Tidaholms kommun	SE
+Kyrkogården	o	58.2487	13.6237	Håkantorp, Falköpings kommun	SE
+Kyrkogårdsön	o	58.6833	14.7000	Karlsborgs kommun	SE
+Kyrkoheden	o	58.3901	11.5264	Brastad, Lysekils kommun	SE
+Kyrkoherdebostället	o	60.4041	15.8005	Stora Skedvi, Säters kommun	SE
+Kyrkoherdegården	o	63.1054	16.3734	Ragunda kommun	SE
+Kyrkoholmarna	o	56.1741	13.6691	Finja, Hässleholms kommun	SE
+Kyrkohumpen	o	58.2886	15.1999	Västra Harg, Mjölby kommun	SE
+Kyrkokvarn	o	58.2158	13.4553	Vilske-Kleva, Falköpings kommun	SE
+Kyrkoköpinge	o	55.3831	13.1844	Kyrkoköpinge, Trelleborgs kommun	SE
+Kyrkolid	o	57.3233	15.0015	Myresjö, Vetlanda kommun	SE
+Kyrkoliden	o	58.3442	13.0321	Trässberg, Lidköpings kommun	SE
+Kyrkoliden	o	58.4076	14.1774	Tibro kommun	SE
+Kyrkolycke	o	56.2990	13.2705	Örkelljunga kommun	SE
+Kyrkomad	o	57.1328	14.1307	Voxtorp, Värnamo kommun	SE
+Kyrkonäs	o	57.8216	14.7161	Bälaryd, Aneby kommun	SE
+Kyrkoryd	o	57.5276	15.3976	Kråkshult, Eksjö kommun	SE
+Kyrkoryd	o	57.8325	13.9471	Bottnaryd, Jönköpings kommun	SE
+Kyrkoryk	o	58.6830	11.3663	Tanum, Tanums kommun	SE
+Kyrkoryr	o	58.5577	11.6333	Svarteborg, Munkedals kommun	SE
+Kyrkosanden	o	58.9358	11.2590	Skee, Strömstads kommun	SE
+Kyrkoskogen	o	57.9021	13.3035	Hällstad, Ulricehamns kommun	SE
+Kyrkoslätt	o	56.8523	12.9526	Slättåkra, Halmstads kommun	SE
+Kyrkosund	o	58.8702	11.0562	Tjärnö, Strömstads kommun	SE
+Kyrkotegen	o	57.9701	11.8955	Jörlanda, Stenungsunds kommun	SE
+Kyrkotoften	o	55.7230	13.3400	Södra Sandby, Lunds kommun	SE
+Kyrkotorp	o	57.0223	14.7203	Ormesberga, Växjö kommun	SE
+Kyrkotorp	o	57.1039	15.0614	Sjösås, Växjö kommun	SE
+Kyrkotorp	o	57.1627	14.9560	Ramkvilla, Vetlanda kommun	SE
+Kyrkotorp	o	57.1890	13.5925	Reftele, Gislaveds kommun	SE
+Kyrkotorp	o	57.2418	15.0532	Södra Solberga, Vetlanda kommun	SE
+Kyrkotorp	o	57.3313	12.2364	Frillesås, Kungsbacka kommun	SE
+Kyrkotorp	o	57.3342	15.4546	Stenberga, Vetlanda kommun	SE
+Kyrkotorp	o	57.3678	14.8581	Lannaskede, Vetlanda kommun	SE
+Kyrkotorp	o	57.3797	12.3233	Idala, Kungsbacka kommun	SE
+Kyrkotorp	o	57.5443	12.1256	Älvsåker, Kungsbacka kommun	SE
+Kyrkotorp	o	59.0921	14.7789	Tångeråsa, Lekebergs kommun	SE
+Kyrkotorp	o	59.1605	14.8111	Kvistbro, Lekebergs kommun	SE
+Kyrkotorpet	o	57.0908	14.8261	Tolg, Växjö kommun	SE
+Kyrkovången	o	55.7235	13.3549	Södra Sandby, Lunds kommun	SE
+Kyrkruder	o	58.0986	14.1845	Brandstorp, Habo kommun	SE
+Kyrkskogen	o	60.0321	12.5109	Bogen, Arvika kommun	SE
+Kyrkskogen	o	60.0869	16.5635	Möklinta, Sala kommun	SE
+Kyrkslätt	o	56.7714	15.8576	Madesjö, Nybro kommun	SE
+Kyrkslätts-Nybodarna	o	63.2022	16.5628	Ragunda, Sollefteå kommun	SE
+Kyrkstadbacken	o	59.9443	13.5514	Norra Råda, Hagfors kommun	SE
+Kyrkstaden	o	64.3707	21.3161	Lövånger, Skellefteå kommun	SE
+Kyrkstaden	o	64.6280	16.6497	Vilhelmina kommun	SE
+Kyrkstugan	o	63.8104	20.3538	Umeå kommun	SE
+Kyrksveden	o	57.7104	16.1422	Locknevi, Vimmerby kommun	SE
+Kyrksveden	o	60.1630	15.5115	Norrbärke, Smedjebackens kommun	SE
+Kyrksvedja	o	59.8540	18.0031	Almunge, Uppsala kommun	SE
+Kyrksvedjan	o	60.1225	18.4511	Harg, Östhammars kommun	SE
+Kyrksvedjan	o	62.8120	18.0317	Nora, Kramfors kommun	SE
+Kyrksätern	o	60.0084	13.2254	Lysvik, Sunne kommun	SE
+Kyrksätter	o	58.2980	15.2067	Mjölby kommun	SE
+Kyrktjärn	o	63.9357	19.2754	Bjurholm, Bjurholms kommun	SE
+Kyrktorget	o	58.4490	14.8929	Vadstena kommun	SE
+Kyrktorp	o	59.1516	17.7981	Grödinge, Botkyrka kommun	SE
+Kyrktorpet	o	58.7085	16.3774	Kila, Nyköpings kommun	SE
+Kyrktåsjö	o	64.2204	15.9391	Tåsjö, Strömsunds kommun	SE
+Kyrkudden	o	59.2442	12.4557	Svanskog, Säffle kommun	SE
+Kyrkudden	o	59.3045	18.6892	Djurö, Värmdö kommun	SE
+Kyrkuddens station	o	59.2375	12.4853	Svanskog, Säffle kommun	SE
+Kyrkvaktarbol	o	58.9998	17.6681	Mörkö, Södertälje kommun	SE
+Kyrkvallen	o	58.3735	12.8897	Slädene, Vara kommun	SE
+Kyrkvik	o	57.7933	16.4926	Törnsfall, Västerviks kommun	SE
+Kyrkviken	o	60.0665	14.9197	Grangärde, Ludvika kommun	SE
+Kyrkviken	o	64.1339	16.2577	Tåsjö, Strömsunds kommun	SE
+Kyrkvreten	o	59.1066	18.1189	Västerhaninge, Haninge kommun	SE
+Kyrkvreten	o	59.5177	17.9718	Fresta, Upplands Väsby kommun	SE
+Kyrkäng	o	57.4299	12.5496	Berghem, Marks kommun	SE
+Kyrkäng	o	57.9204	13.2869	Murum, Ulricehamns kommun	SE
+Kyrkäng	o	59.4754	11.9566	Holmedal, Årjängs kommun	SE
+Kyrkängarna	o	55.5666	13.3087	Hyby, Svedala kommun	SE
+Kyrkängen	o	57.5776	12.1063	Lindome, Mölndals kommun	SE
+Kyrkängen	o	57.9804	13.6150	Solberga, Falköpings kommun	SE
+Kyrkängen	o	58.0547	12.1993	Ale-Skövde, Lilla Edets kommun	SE
+Kyrkängen	o	58.3701	13.3286	Synnerby, Skara kommun	SE
+Kyrkängen	o	58.5455	11.9941	Ödeborg, Färgelanda kommun	SE
+Kyrkängen	o	58.8126	14.2459	Älgarås, Töreboda kommun	SE
+Kyrkängen	o	59.3123	15.6238	Lillkyrka, Örebro kommun	SE
+Kyrkängen	o	59.8266	16.9217	Altuna, Enköpings kommun	SE
+Kyrkängen	o	60.4281	13.2386	Norra Ny, Torsby kommun	SE
+Kyrkängsbråten	o	58.8141	14.2859	Älgarås, Töreboda kommun	SE
+Kyrkås	o	57.6740	13.4017	Södra Säm, Ulricehamns kommun	SE
+Kyrkås	o	58.1369	12.7141	Kyrkås, Essunga kommun	SE
+Kyrkås	o	58.3317	12.9326	Levene, Vara kommun	SE
+Kyrkås	o	63.2167	14.8500	Östersunds kommun	SE
+Kyrkåsebacken	o	58.2148	12.7048	Bäreberg, Essunga kommun	SE
+Kyrkåsen	o	57.4405	12.8281	Öxabäck, Marks kommun	SE
+Kyrkåsen	o	57.4813	12.8097	Örby, Marks kommun	SE
+Kyrkåsen	o	59.1010	14.7816	Tångeråsa, Lekebergs kommun	SE
+Kyrkåsen	o	59.3816	12.1252	Silbodal, Årjängs kommun	SE
+Kyrkåsen	o	59.7179	12.4665	Ny, Arvika kommun	SE
+Kyrkåsen	o	60.6222	16.7842	Sandviken, Sandvikens kommun	SE
+Kyrkåsstugan	o	59.0971	14.7824	Tångeråsa, Lekebergs kommun	SE
+Kyrkön	o	56.4651	14.6438	Almundsryd, Tingsryds kommun	SE
+Kyrkön	o	56.5475	14.5302	Härlunda, Älmhults kommun	SE
+Kyrkön	o	58.3553	13.5173	Stenum, Skara kommun	SE
+Kyrsta	o	59.9799	17.6506	Ärentuna, Uppsala kommun	SE
+Lilla Kyrkebyn	o	58.5236	12.4634	Gestad, Vänersborgs kommun	SE
+Lilla Kyrkebys	o	57.6830	18.6271	Hejnum, Gotland kommun	SE
+Lilla Kyrketorp	o	58.7546	14.1608	Fredsberg, Töreboda kommun	SE
+Lilla Kyrkofallet	o	59.0701	15.0620	Hallsberg, Hallsbergs kommun	SE
+Nedre Kyrkvik	o	60.0731	14.9377	Grangärde, Ludvika kommun	SE
+Norra Kyrkbyn	o	61.5000	16.3667	Bollnäs kommun	SE
+Stora Kyrkebyn	o	58.5316	12.4568	Gestad, Vänersborgs kommun	SE
+Stora Kyrkebys	o	57.6810	18.6266	Hejnum, Gotland kommun	SE
+Södra Kyrkbyn	o	60.1564	16.2228	Grytnäs, Avesta kommun	SE
+Södra Kyrkbyn	o	60.3964	15.7674	Stora Skedvi, Säters kommun	SE
+Södra Kyrkbyn	o	61.3272	16.0619	Alfta, Ovanåkers kommun	SE
+Södra Kyrkbyn	o	61.4843	16.3739	Arbrå, Bollnäs kommun	SE
+Västra Kyrkbäcken	o	64.6493	20.6394	Skellefteå kommun	SE
+Övre Kyrkbyn	o	60.1588	16.1999	Grytnäs, Avesta kommun	SE
+Övre Kyrkbyn	o	61.7236	16.1624	Järvsö, Ljusdals kommun	SE
+Övre Kyrkbyn	o	62.4538	12.6919	Tännäs, Härjedalens kommun	SE
+Övre Kyrkvik	o	60.0663	14.9402	Grangärde, Ludvika kommun	SE
+Kyrkjebø	o	61.1634	5.9047	Høyanger, Vestland fylke	NO	245
+Kyringe	o	55.5215	11.6775	Holbæk Kommune, Själland	DK
+Kyrkbacken	o	60.0446	22.6684	Egentliga Finland	FI
+Kyrkbacken	o	62.9372	21.5725	Vaasa, Österbotten	FI
+Kyrkbacken	o	63.8290	23.1362	Kokkola, Mellersta Österbotten	FI
+Kyrkbyn	o	63.5000	22.5167	Jakobstadsregionen, Österbotten	FI
+Kyrkfallet	o	62.1424	21.5590	Sydösterbotten, Österbotten	FI
+Kyrkjebygdi	o	58.6152	7.4139	Åseral, Agder fylke	NO
+Kyrkjebygdi	o	59.1604	8.5353	Nissedal, Telemark fylke	NO
+Kyrkjebø	o	61.3167	9.8500	Gausdal, Innlandet fylke	NO
+Kyrkjebøen	o	60.8667	8.5500	Hemsedal, Buskerud	NO
+Kyrkjemoen	o	59.6333	8.4000	Seljord, Telemark fylke	NO
+Kyrkmalmen	o	60.0527	23.2862	Nyland	FI
+Kyrkoby	o	63.5000	23.6000	Jakobstadsregionen, Österbotten	FI
+Kyrkoby	o	63.6521	22.7250	Jakobstadsregionen, Österbotten	FI
+Kyrkomalm	o	60.2992	22.3142	Åboland-Turunmaa, Egentliga Finland	FI
+Kyrksundet	o	59.8767	22.4909	Åboland-Turunmaa, Egentliga Finland	FI
+Kyrkäng	o	60.3259	22.3668	Åboland-Turunmaa, Egentliga Finland	FI
+Kyrkåker	o	60.1595	21.5693	Egentliga Finland	FI
+Kyrkönmaa	o	61.2392	23.2397	Lounais-Pirkanmaa, Birkaland	FI
+Kyroboas	o	63.2290	22.4904	Vaasa, Österbotten	FI
+Kyromossen	o	63.0722	22.2530	Vaasa, Österbotten	FI
+Kyrpar	o	63.5305	22.9404	Jakobstadsregionen, Österbotten	FI
+Kyrping	o	59.7500	6.1167	Etne, Vestland fylke	NO
+Kyrsyä	o	61.8509	28.1868	Savonlinna, Södra Savolax	FI
+Kyrsyänsalo	o	61.8141	28.1744	Savonlinna, Södra Savolax	FI
+Kyrvönkylä	o	61.7802	22.3663	Pohjois-Satakunta, Satakunta	FI
+Kyrö	o	64.8000	28.2500	Kehys-Kainuu, Kajanaland	FI
+Kyrölä	o	60.4606	25.1089	Helsinki sub-region, Nyland	FI
+Kyrölä	o	60.6041	25.5133	Porvoo, Nyland	FI
+Kyrönkorpi	o	60.9664	22.8298	Egentliga Finland	FI
+Kyrönkylä	o	61.0451	26.5183	Kouvola, Kymmenedalen	FI
+Kyrönlahti	o	61.7042	23.5414	Tampere, Birkaland	FI
+Kyrönoja	o	60.7243	25.5371	Lahti, Päijänne-Tavastland	FI
+Kyrönperä	o	60.9701	23.3463	Forssa, Egentliga Tavastland	FI
+Kyröskoski	o	61.6726	23.1735	Tampere, Birkaland	FI
+Kyröspohja	o	61.6247	23.1635	Tampere, Birkaland	FI
+Kyrkan	v	57.0274	16.5382	Mönsterås kommun	SE
+Kyrkan	v	57.1514	16.3596	Fliseryd, Mönsterås kommun	SE
+Kyrkbacksviken	v	60.2173	15.5718	Norrbärke, Smedjebackens kommun	SE
+Kyrkbolviken	v	64.6123	13.9306	Frostviken, Strömsunds kommun	SE
+Kyrkbyviken	v	60.1996	16.4714	By, Avesta kommun	SE
+Kyrkbyviken	v	61.6148	16.3270	Undersvik, Bollnäs kommun	SE
+Kyrkebackaviken	v	57.2976	12.7414	Älekulla, Marks kommun	SE
+Kyrkebolsviken	v	59.2802	12.6678	Långserud, Säffle kommun	SE
+Kyrkeby Sandvik	v	57.7948	11.8047	Harestad, Kungälvs kommun	SE
+Kyrkeby kile	v	57.9920	11.8061	Jörlanda, Stenungsunds kommun	SE
+Kyrkefjällssund	v	57.3717	11.9429	Onsala, Kungsbacka kommun	SE
+Kyrkeledviken	v	56.8511	13.3614	Lidhult, Ljungby kommun	SE
+Kyrkesjön	v	59.7255	12.4736	Ny, Arvika kommun	SE
+Kyrkestensviken	v	60.2490	16.7623	Österfärnebo, Sandvikens kommun	SE
+Kyrkesund	v	58.0255	11.5118	Klövedal, Tjörns kommun	SE
+Kyrkesviken	v	63.2520	19.0673	Grundsunda, Örnsköldsviks kommun	SE
+Kyrkevik	v	58.2687	11.4329	Lysekil, Lysekils kommun	SE
+Kyrkevik	v	58.3623	11.3573	Askum, Sotenäs kommun	SE
+Kyrkeviken	v	56.0991	14.4165	Ivö, Kristianstads kommun	SE
+Kyrkeviken	v	56.8616	13.6151	Odensjö, Ljungby kommun	SE
+Kyrkeviken	v	57.1991	15.7165	Fagerhult, Högsby kommun	SE
+Kyrkeviken	v	57.2417	13.0770	Kalv, Svenljunga kommun	SE
+Kyrkeviken	v	58.7627	14.6238	Tived, Laxå kommun	SE
+Kyrkeviken	v	59.1684	12.0827	Torrskog, Bengtsfors kommun	SE
+Kyrkeviken	v	59.4298	11.9323	Holmedal, Årjängs kommun	SE
+Kyrkeviken	v	59.6321	11.8612	Östervallskog, Årjängs kommun	SE
+Kyrkfjärden	v	56.1275	15.6894	Sturkö, Karlskrona kommun	SE
+Kyrkfjärden	v	58.9944	16.7246	Forssa, Flens kommun	SE
+Kyrkfjärden	v	59.0281	16.7778	Helgesta, Flens kommun	SE
+Kyrkfjärden	v	59.2674	17.7558	Ekerö kommun	SE
+Kyrkfjärden	v	59.4372	18.1914	Östra Ryd, Österåkers kommun	SE
+Kyrkfjärden	v	59.7478	18.9471	Rådmansö, Norrtälje kommun	SE
+Kyrkgårdsvik	v	57.5047	16.7183	Misterhult, Oskarshamns kommun	SE
+Kyrkhamnen	v	59.5690	19.0288	Blidö, Norrtälje kommun	SE
+Kyrkhålet	v	60.1953	16.1680	Grytnäs, Avesta kommun	SE
+Kyrkkamfjärden	v	61.3676	13.2439	Transtrand, Malung-Sälens kommun	SE
+Kyrkogårdsbukten	v	58.5892	11.1955	Kville, Tanums kommun	SE
+Kyrkogårdsvik	v	58.3444	11.3494	Askum, Sotenäs kommun	SE
+Kyrkogårdsviken	v	58.3579	11.3220	Askum, Sotenäs kommun	SE
+Kyrkogårdsviken	v	58.3775	11.2870	Askum, Sotenäs kommun	SE
+Kyrkrotaviken	v	58.8435	15.9766	Skedevi, Finspångs kommun	SE
+Kyrkskogviken	v	60.0166	12.5171	Bogen, Arvika kommun	SE
+Kyrkstadkrok	v	58.4018	16.8380	Sankt Anna, Söderköpings kommun	SE
+Kyrkstadviken	v	59.4935	12.4197	Glava, Arvika kommun	SE
+Kyrkströmmen	v	61.7349	16.9402	Forsa, Hudiksvalls kommun	SE
+Kyrksundet	v	56.2635	14.4838	Jämshög, Olofströms kommun	SE
+Kyrksundet	v	57.4304	13.2665	Ambjörnarp, Tranemo kommun	SE
+Kyrksundet	v	58.3667	16.3338	Ringarum, Valdemarsviks kommun	SE
+Kyrksundet	v	58.9956	16.7069	Forssa, Flens kommun	SE
+Kyrksundet	v	59.2586	18.3418	Nacka kommun	SE
+Kyrksundet	v	59.4143	18.3184	Östra Ryd, Vaxholms kommun	SE
+Kyrksundet	v	62.8723	18.0885	Nora, Kramfors kommun	SE
+Kyrkvik	v	57.6694	16.2606	Hjorted, Västerviks kommun	SE
+Kyrkviken	v	56.6819	15.3207	Ljuder, Lessebo kommun	SE
+Kyrkviken	v	56.9181	13.4699	Södra Unnaryd, Hylte kommun	SE
+Kyrkviken	v	57.4000	13.2057	Örsås, Svenljunga kommun	SE
+Kyrkviken	v	57.4153	12.9516	Holsljunga, Svenljunga kommun	SE
+Kyrkviken	v	57.4277	16.3179	Kristdala, Oskarshamns kommun	SE
+Kyrkviken	v	57.5473	16.1221	Tuna, Vimmerby kommun	SE
+Kyrkviken	v	57.5482	16.6258	Misterhult, Oskarshamns kommun	SE
+Kyrkviken	v	57.6490	15.9661	Frödinge, Vimmerby kommun	SE
+Kyrkviken	v	57.7921	16.4916	Törnsfall, Västerviks kommun	SE
+Kyrkviken	v	57.9155	19.1379	Fårö, Gotland kommun	SE
+Kyrkviken	v	58.1215	15.7229	Tjärstad, Kinda kommun	SE
+Kyrkviken	v	58.1814	16.7924	Gryt, Valdemarsviks kommun	SE
+Kyrkviken	v	58.6435	14.4694	Undenäs, Karlsborgs kommun	SE
+Kyrkviken	v	58.7845	16.1610	Simonstorp, Norrköpings kommun	SE
+Kyrkviken	v	58.8009	15.6113	Hällestad, Finspångs kommun	SE
+Kyrkviken	v	58.8148	11.1803	Lur, Tanums kommun	SE
+Kyrkviken	v	58.8956	15.6974	Regna, Finspångs kommun	SE
+Kyrkviken	v	58.8966	15.1358	Lerbäck, Askersunds kommun	SE
+Kyrkviken	v	58.9396	15.8497	Skedevi, Finspångs kommun	SE
+Kyrkviken	v	58.9407	15.8882	Skedevi, Finspångs kommun	SE
+Kyrkviken	v	58.9589	18.2950	Utö, Haninge kommun	SE
+Kyrkviken	v	58.9987	12.3746	Laxarby, Bengtsfors kommun	SE
+Kyrkviken	v	59.0503	16.4792	Sköldinge, Katrineholms kommun	SE
+Kyrkviken	v	59.0509	18.4360	Ornö, Haninge kommun	SE
+Kyrkviken	v	59.0838	17.2914	Kattnäs, Gnesta kommun	SE
+Kyrkviken	v	59.2041	18.1852	Österhaninge, Haninge kommun	SE
+Kyrkviken	v	59.2258	18.6123	Ingarö, Värmdö kommun	SE
+Kyrkviken	v	59.3055	18.1362	Nacka kommun	SE
+Kyrkviken	v	59.3513	17.2232	Toresund, Strängnäs kommun	SE
+Kyrkviken	v	59.3656	18.1761	Lidingö kommun	SE
+Kyrkviken	v	59.4041	18.8833	Möja, Värmdö kommun	SE
+Kyrkviken	v	59.4455	19.4999	Blidö, Norrtälje kommun	SE
+Kyrkviken	v	59.4529	14.3183	Bjurtjärn, Storfors kommun	SE
+Kyrkviken	v	59.5045	17.8691	Ed, Upplands Väsby kommun	SE
+Kyrkviken	v	59.5264	18.0637	Vallentuna kommun	SE
+Kyrkviken	v	59.5729	12.6655	Högerud, Arvika kommun	SE
+Kyrkviken	v	59.6157	18.8886	Blidö, Norrtälje kommun	SE
+Kyrkviken	v	59.6435	12.5795	Arvika kommun	SE
+Kyrkviken	v	59.6514	14.3776	Kroppa, Filipstads kommun	SE
+Kyrkviken	v	59.7263	17.6780	Vassunda, Knivsta kommun	SE
+Kyrkviken	v	59.7327	17.6584	Alsike, Knivsta kommun	SE
+Kyrkviken	v	59.7338	14.2453	Färnebo, Filipstads kommun	SE
+Kyrkviken	v	59.7348	14.5625	Grythyttan, Hällefors kommun	SE
+Kyrkviken	v	59.7726	15.3302	Ramsberg, Lindesbergs kommun	SE
+Kyrkviken	v	59.8050	19.1113	Björkö-Arholma, Norrtälje kommun	SE
+Kyrkviken	v	59.9292	15.4402	Malingsbo, Smedjebackens kommun	SE
+Kyrkviken	v	60.0710	14.9252	Grangärde, Ludvika kommun	SE
+Kyrkviken	v	60.1225	15.8766	Norberg, Norbergs kommun	SE
+Kyrkviken	v	60.2996	14.5909	Nås, Vansbro kommun	SE
+Kyrkviken	v	60.5274	16.7336	Årsunda, Sandvikens kommun	SE
+Kyrkviken	v	61.5591	17.3332	Hudiksvall, Hudiksvalls kommun	SE
+Kyrkviken	v	61.8547	12.7243	Idre, Älvdalens kommun	SE
+Kyrkviken	v	62.6550	16.6302	Holm, Sundsvalls kommun	SE
+Kyrkviken	v	62.9039	14.8520	Bodsjö, Bräcke kommun	SE
+Kyrkviken	v	63.1020	18.0824	Ullånger, Kramfors kommun	SE
+Kyrkviken	v	63.1672	15.5850	Stugun, Ragunda kommun	SE
+Kyrkviken	v	63.6642	17.4454	Anundsjö, Örnsköldsviks kommun	SE
+Kyrkviken	v	63.6800	17.2179	Junsele, Sollefteå kommun	SE
+Kyrkviken	v	63.7847	15.7321	Ström, Strömsunds kommun	SE
+Kyrkviken	v	63.9949	19.2692	Bjurholm, Bjurholms kommun	SE
+Kyrkviken	v	64.0011	15.6266	Ström, Strömsunds kommun	SE
+Kyrkviken	v	64.2134	15.9180	Tåsjö, Strömsunds kommun	SE
+Kyrkviken	v	64.3230	16.2471	Dorotea kommun	SE
+Kyrkviken	v	64.3444	16.1861	Dorotea kommun	SE
+Kyrkviken	v	64.3789	17.6378	Åsele kommun	SE
+Kyrkviken	v	65.0927	17.3832	Stensele, Storumans kommun	SE
+Kyrkviken	v	65.4989	20.7408	Piteå kommun	SE
+Kyrkviken	v	65.5129	20.4720	Piteå kommun	SE
+Kyrkviken	v	65.5317	19.0164	Arvidsjaur, Arvidsjaurs kommun	SE
+Kyrkviken	v	65.5359	17.0317	Sorsele kommun	SE
+Kyrkviken	v	65.5861	20.6093	Piteå kommun	SE
+Kyrkviken	v	65.8729	22.3622	Råneå, Luleå kommun	SE
+Kyrkvägsvedviken	v	62.9884	15.3711	Sundsjö, Bräcke kommun	SE
+Kyrkvägsviken	v	58.2492	16.2141	Yxnerum, Åtvidabergs kommun	SE
+Kyrkängesviken	v	60.2589	16.8350	Österfärnebo, Sandvikens kommun	SE
+Kyrkängsviken	v	59.3126	15.6210	Lillkyrka, Örebro kommun	SE
+Norra Kyrkogårdsviken	v	58.6449	17.1761	Oxelösund, Oxelösunds kommun	SE
+Stora Kyrksundet	v	59.4309	11.9325	Holmedal, Årjängs kommun	SE
+Södra Kyrkogårdsviken	v	58.6426	17.1749	Oxelösund, Oxelösunds kommun	SE
+Västra Kyrkviken	v	59.4492	11.8443	Västra Fågelvik, Årjängs kommun	SE
+Västra Kyrkviken	v	65.8274	18.0553	Arjeplog, Arjeplogs kommun	SE
+Östra Kyrkviken	v	59.4499	11.8490	Västra Fågelvik, Årjängs kommun	SE
+Östra Kyrkviken	v	65.8238	18.0587	Arjeplog, Arjeplogs kommun	SE

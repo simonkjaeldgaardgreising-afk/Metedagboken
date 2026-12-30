@@ -1,0 +1,152 @@
++
+Köl	o	56.7465	16.0099	Madesjö, Nybro kommun	SE
+Kolken	S	56.4988	13.3197	flera kommuner	SE
+Kolsva	T	59.6001	15.8507	Köpings kommun	SE	2440
+Kolbäck	T	59.5585	16.2326	Hallstahammars kommun	SE	2034
+Kolkata	T	22.5626	88.3630	Bengalen	IN	4631392
+Köln	T	50.9333	6.9500	Nordrhein-Westfalen	DE	1024621
+Kolwezi	T	-10.7148	25.4667	Lualaba	CD	790248
+Kolhāpur	T	16.6956	74.2317	Maharashtra	IN	549236
+Quilon	T	8.8811	76.5847	Kerala	IN	367107	Kollam
+Kolomna	T	55.0711	38.7840	Moskva oblast	RU	147690
+Kolpino	T	59.7507	30.5886	Sankt Petersburg	RU	138979
+Kolār	T	13.1377	78.1300	Karnataka	IN	138462
+Kolda	T	12.8939	-14.9413		SN	103574
+Kolar	T	23.1648	77.4189	Madhya Pradesh	IN	87882
+Kolonnawa	T	6.9329	79.8848	Västprovinsen	LK	64887
+Kolea	T	36.6389	2.7685	Tipaza	DZ	61643
+Kolding	T	55.4904	9.4722	Syddanmark	DK	61638
+Kolomyya	T	48.5250	25.0371	Ivano-Frankivsk oblast	UA	60821
+Kolaboui	T	10.7957	-14.3997	Boke Region	GN	57251
+Kollegāl	T	12.1545	77.1105	Karnataka	IN	57149
+Kolokani	T	13.5739	-8.0327	Koulikoro	ML	48774
+Kol’chugino	T	56.3045	39.3766	Vladimir	RU	45912
+Kołobrzeg	T	54.1756	15.5834	Västpommerns vojvodskap	PL	44377
+Kolomyagi	T	60.0243	30.2849	Sankt Petersburg	RU	39945
+Kollancode	T	8.2890	77.1080	Tamil Nadu	IN	38385
+Kolín	T	50.0281	15.1998	Mellersta Böhmen	CZ	33392
+Kolenté	T	10.2858	-12.4370	Kindia Region	GN	31312
+Kolomenskoye	T	55.6667	37.6833	Moskva	RU	30000
+Kolpashevo	T	58.3201	82.9030	Tomsk	RU	27876
+Kolasib	T	24.2239	92.6787	Mizoram	IN	25000
+Koło	T	52.2002	18.6386	Storpolens vojvodskap	PL	23493
+Kollivāyal	T	11.4998	76.4815	Tamil Nadu	IN	21943
+Kola'a	T	-9.4411	159.9700	Honiara	SB	20783
+Kollo	T	13.3043	2.3390	Tillaberi	NE	19957
+Kolavallúr	T	11.7507	75.6199	Kerala	IN	19817
+Kolāras	T	25.2193	77.6117	Madhya Pradesh	IN	19781
+Kolkhozobod	T	37.5882	68.6589	Chatlon	TJ	18476
+Kolbermoor	T	47.8496	12.0670	Bayern	DE	17941
+Kolaccheri	T	11.9763	75.4167	Kerala	IN	17095
+Kolia	T	9.7651	-6.4637	Savanes	CI	15716
+Koluszki	T	51.7387	19.8199	Łódź vojvodskap	PL	13343
+Kōlazhi	T	10.5724	76.2187	Kerala	IN	11540
+Kolyvan’	T	55.3089	82.7420	Novosibirsk	RU	10807
+Kolno	T	53.4115	21.9291	Podlasie	PL	10659
+Kola	T	68.8814	33.0177	Murmansk oblast	RU	10600
+Kolárovo	T	47.9229	17.9847	Nitra	SK	10470
+Kolbuszowa	T	50.2441	21.7761	Nedre Karpaternas vojvodskap	PL	10442
+Kolkwitz	T	51.7500	14.2500	Brandenburg	DE	10225
+Kolondiéba	T	11.0894	-6.8929	Sikasso	ML	10041
+Koltushi	T	59.9297	30.6446	Leningrad oblast	RU	10000
+Kol’tsovo	T	54.9420	83.1919	Novosibirsk	RU	9976
+Koloniya	T	46.7506	36.8140	Zaporizjzja oblast	UA	9776
+Kolāyat	T	27.8381	72.9597	Rajasthan	IN	9684
+Kolappalūr	T	11.3791	77.4293	Tamil Nadu	IN	9607
+Kollankoil	T	11.1281	77.7436	Tamil Nadu	IN	9196
+Kolāksar	T	36.4963	52.3440	Mazandaran	IR	8843
+Kololi	T	13.4500	-16.7167	Western	GM	8710
+Kolvi	T	23.9421	75.5986	Rajasthan	IN	8584
+Kolyshley	T	52.7005	44.5367	Penza	RU	8371
+Kolki	T	17.9792	74.4500	Maharashtra	IN	8054
+Kolvānaq	T	38.1002	46.9894	Östazarbaijan	IR	7465
+Kolpna	T	52.2226	37.0310	Orjol	RU	7081
+Kolossi	T	34.6686	32.9338	Eparchía Lárnakas	CY	6478
+Kolonia	T	6.9640	158.2062	Pohnpei State	FM	6074
+Kolodeznyy	T	51.3333	39.1833	Voronezj	RU	5857
+Kölleda	T	51.1874	11.2449	Thuringia	DE	5824
+Kolosovka	T	56.4689	73.6168	Omsk	RU	5759
+Kolāhī	T	27.0607	56.8727	Hormozgan	IR	5686
+Kolonia Town	T	6.9640	158.2060	Pohnpei State	FM	5681
+Kolitzheim	T	49.9167	10.2333	Bayern	DE	5602
+Kolambe	T	12.9647	74.9086	Karnataka	IN	5592
+Kollum	T	53.2769	6.1529	Friesland	NL	5529
+Kolkhoz Imeni Kirova	T	41.8371	72.8978	Dzjalal-Abad	KG	5518
+Kolinkivtsy	T	48.4125	26.1246	Chernivtsi	UA	5245
+Kolo	T	-29.6888	27.6875	Maseru	LS	5233
+Kolt	T	56.1084	10.0699	Mittjylland	DK	5061
+Kolochava	T	48.4264	23.6981	Transkarpatiens oblast	UA	4839
+Kolchyno	T	48.4694	22.7578	Transkarpatiens oblast	UA	4261
+Kolimbari	T	35.5412	23.7799	Kreta	GR	4139	Kolympári
+Kölliken	T	47.3334	8.0224	Aargau	CH	4059
+Kol’chugino	T	44.9437	33.7886	Autonoma republiken Krim	UA	3992
+Kolonyama	T	-29.0651	27.7331		LS	3989
+Kolari	T	67.3305	23.7779	Lappland	FI	3952
+Koltubanovskiy	T	52.9407	52.0269	Orenburg	RU	3831
+Koloniya Zastav’ye	T	50.8167	27.0333	Rivne Oblast	UA	3642
+Kologriv	T	58.8267	44.3183	Kostroma	RU	3605
+Kolon	T	9.0436	-4.2147	Savanes	CI	3400
+Kologo	T	8.9758	-6.8867	Woroba	CI	3384
+Kolonowskie	T	50.6534	18.3849	Opole vojvodskap	PL	3382
+Kolodenka	T	50.5856	26.3160	Rivne Oblast	UA	3052
+Kolbudy	T	54.2699	18.4664	Pomorze	PL	3012
+Kollumersweach	T	53.2622	6.0754	Friesland	NL	3010
+Kolia	T	7.4987	-3.2206	Zanzan	CI	3006
+Kołbiel	T	52.0643	21.4815	Masoviens vojvodskap	PL	3000
+Kolašin	T	42.8223	19.5165	Opština Kolašin	ME	2989
+Koloa-Poipu	T	21.8945	-159.4647	Hawaii	US	2936
+Kollnburg	T	49.0466	12.8612	Bayern	DE	2934
+Kolindrós	T	40.4789	22.4832	Mellersta Makedonien	GR	2914
+Kolobovo	T	56.7020	41.3417	Ivanovo	RU	2910
+Kolape	T	5.0703	119.8969	Muslimska Mindanao	PH	2825
+Kolchanovo	T	60.0165	32.5884	Leningrad oblast	RU	2802
+Kolyubakino	T	55.6680	36.5323	Moskva oblast	RU	2724
+Kolomak	T	49.8406	35.2996	Charkiv oblast	UA	2681
+Kolumbug	T	6.5239	124.6083	Soccsksargen	PH	2548
+Kölln-Reisiek	T	53.7575	9.6977	Schleswig-Holstein	DE	2541
+Kolambugan	T	8.1144	123.8971	Norra Mindanao	PH	2427
+Kolokaha	T	8.9715	-5.1927	Vallée du Bandama	CI	2365
+Kolūr	T	37.3885	48.7224	Ardabil	IR	2347
+Koloriāng	T	27.9100	93.3550	Arunachal Pradesh	IN	2345
+Koloa	T	21.9036	-159.4666	Hawaii	US	2144
+Kolodne	T	48.1650	23.5996	Transkarpatiens oblast	UA	2119
+Koleczkowo	T	54.4863	18.3437	Pomorze	PL	2000
+Kolanukonda	T	16.4539	80.6105	Andhra Pradesh	IN	1947
+Kolut	T	45.8929	18.9276	Vojvodina	RS	1886
+Kollbrunn	T	47.4579	8.7829	Zürich	CH	1848
+Kolárovice	T	49.2723	18.5333	Žilina	SK	1817
+Kollmar	T	53.7294	9.4788	Schleswig-Holstein	DE	1793
+Kolchikón	T	40.7566	23.1338	Mellersta Makedonien	GR	1768
+Kolarovo	T	41.3638	23.1067	Blagoevgrad	BG	1697
+Kolsass	T	47.3000	11.6333	Tyrolen	AT	1682
+Koloděje	T	50.0626	14.6426	Prague	CZ	1626
+Kolíňany	T	48.3606	18.1969	Nitra	SK	1532
+Kolychivka	T	51.4156	31.3030	Tjernihiv oblast	UA	1468
+Kolvereid	T	64.8655	11.6046	Trøndelag fylke	NO	1467
+Kolinec	T	49.2989	13.4390	Plzeň Region	CZ	1388
+Kolbingen	T	48.0523	8.8896	Baden-Württemberg	DE	1332
+Kołaczyce	T	49.8074	21.4341	Nedre Karpaternas vojvodskap	PL	1316
+Kolongonoua	T	7.6747	-5.1617	Vallée du Bandama	CI	1313
+Kolā Kūb	T	36.4333	59.6272	Razavikhorasan	IR	1272
+Kolta	T	48.0174	18.4124	Nitra	SK	1257
+Kołczygłowy	T	54.2390	17.2315	Pomorze	PL	1233
+Kolikro Aouniénou	T	7.8136	-5.4450	Vallée du Bandama	CI	1226
+Kolonga	T	-21.1333	-175.0667	Tongatapu	TO	1206
+Kolonia Opacz	T	52.1792	20.9010	Masoviens vojvodskap	PL	1200
+Kolontayiv	T	49.9798	34.9596	Charkiv oblast	UA	1192
+Koliakro	T	7.0023	-4.3854	Lacs	CI	1180
+Kolokaha	T	9.0484	-6.0935	Savanes	CI	1162
+Kolonza	T	10.6490	-6.4068	Savanes	CI	1144
+Koliko	T	10.1847	-7.4427	Denguélé	CI	1138
+Kölbingen	T	50.5500	7.9333	Rheinland-Pfalz	DE	1129
+Kolkā Sarā	T	37.1295	50.2654	Gilan	IR	1118
+Kolosky	T	45.2710	33.2997	Autonoma republiken Krim	UA	1116
+Kolhorn	T	52.7942	4.8889	Nordholland	NL	1100
+Kollbrunn / Kollbrunn (Dorfkern)	T	47.4575	8.7741	Zürich	CH	1040
+Kolsko	T	51.9615	15.9599	Lubusz	PL	1000
+Kołaczkowo	T	53.0336	17.7843	Kujawy-Pomorze	PL	1000
+Kolodeznoye	T	45.2268	34.3370	Autonoma republiken Krim	UA	997
+Koloveč	T	49.4868	13.1088	Plzeň Region	CZ	984
+Kolū Deh	T	36.5538	52.3052	Mazandaran	IR	948
+Kolonshchyna	T	50.4519	29.9483	Kyiv Oblast	UA	941
+Kolā Sar	T	38.3431	48.5379	Ardabil	IR	932

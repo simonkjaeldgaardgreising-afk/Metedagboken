@@ -1,0 +1,63 @@
+Baro	T	8.6157	6.4185	Niger	NG	26821
+Barogo	T	12.5500	-0.9667	Plateau-Central	BF	26539
+Baroda	T	25.5000	76.6500	Madhya Pradesh	IN	18437
+Barona	T	45.4371	9.1544	Lombardiet	IT	16616
+Barod	T	23.7889	75.8116	Madhya Pradesh	IN	13834
+Baronissi	T	40.7482	14.7738	Kampanien	IT	12383
+Barotac Nuevo	T	10.8942	122.7044	Västra Visayas	PH	11641
+Barobo	T	8.5353	126.1214	Caraga	PH	9893
+Barotac Viejo	T	11.0419	122.8522	Västra Visayas	PH	8611
+Barop	T	51.4817	7.4320	Nordrhein-Westfalen	DE	8170
+Barora	T	23.7920	86.2287	Jharkhand	IN	3890
+Barong Barong	T	8.8535	117.8939	Mimaropa	PH	3604
+Baroy	T	8.0269	123.7784	Norra Mindanao	PH	3195
+Barongis	T	7.2611	124.5642	Soccsksargen	PH	2987
+Baro	T	15.9990	120.6735	Ilocosregionen	PH	2906
+Baró de Viver	T	41.4458	2.1990	Katalonien	ES	2541
+Barong	T	18.0576	120.7340	Ilocosregionen	PH	2392
+Baro Kunda	T	13.4833	-15.2667	Lower River Division	GM	1991
+Barooga	T	-35.9060	145.6959	New South Wales	AU	1811
+Barone	T	38.8522	16.6393	Kalabrien	IT	1077
+Baron	T	44.8219	-0.3128	New Aquitaine	FR	938
+Baroda	T	41.9575	-86.4856	Michigan	US	850
+Barotén	T	26.4007	-108.6526	Sinaloa	MX	846
+Baron	T	49.1730	2.7305	Hauts-de-France	FR	819
+Baroco-Manois	T	5.7187	-5.2416	Goh-Djiboua	CI	689
+Baron-sur-Odon	T	49.1322	-0.4779	Normandie	FR	683
+Barone Canavese	T	45.3258	7.8734	Piedmont	IT	547
+Barolo	T	44.6109	7.9428	Piedmont	IT	428
+Baroh	T	-9.4884	119.0430	East Nusa Tenggara	ID
+Baron	T	-7.0129	112.4533	Jawa Timur	ID
+Baros	T	-7.0746	108.0442	Jawa Barat	ID
+Barouéli	T	13.0770	-6.8312	Ségou	ML
+Baronetjärnet	s	59.1725	12.6281	Mo, Åmåls kommun	SE
+Baronhålan	s	59.9067	13.0306	Sunne kommun	SE
+Baronsselet	s	65.5985	21.4740	Nederluleå, Luleå kommun	SE
+Barontjärnen	s	66.0305	20.5245	Edefors, Bodens kommun	SE
+Barodalsbekken	a	63.3133	10.8137	Malvik, Trøndelag fylke	NO
+Baromlaki-víztározó	s	48.0360	18.3147		SK
+Barona Dīķis	s	57.3161	22.0081	Puzes pagasts, Ventspils kommun	LV
+Baronas	a	54.2593	24.6824	Varėna, Alytus	LT
+Baronas	a	56.1707	24.7558	Biržai, Panevėžys	LT
+Baronu Hes Ūdenskrātuve	s	56.8083	21.5253	Lažas pagasts, South Kurzeme Municipality	LV
+Barony River	a	51.7625	-9.5269	County Cork, Munster	IE
+Baronėle	a	54.9833	25.2165	Vilnius District Municipality, Vilnius	LT
+Barovo Dere	a	42.1125	24.0231	Pazardzhik	BG
+Baroúkas Réma	a	40.4333	20.8667		GR
+Lago Barone	s	46.4021	8.7520	Locarno District, Ticino	CH
+Rio Barosa	a	41.1538	-7.7843	Viseu	PT
+Étang des Barons	s	47.2966	1.4585	Loire-et-Cher, Centre-Val de Loire	FR
+Baronbackarna	o	59.2897	15.1977	Örebro kommun	SE
+Baronsselet	o	65.5929	21.4737	Norrfjärden, Piteå kommun	SE
+Barölet	o	58.5388	12.9874	Söne, Lidköpings kommun	SE
+Barösund	o	58.1945	16.8968	Gryt, Valdemarsviks kommun	SE
+Bärön	o	59.2726	13.2291	Segerstad, Karlstads kommun	SE
+Bärötorpet	o	58.9764	13.0376	Millesvik, Säffle kommun	SE
+Båröd	o	57.9015	11.8069	Hålta, Kungälvs kommun	SE
+Båröd	o	58.3167	11.6627	Högås, Uddevalla kommun	SE
+Lilla Barön	o	58.3989	15.9195	Örtomta, Linköpings kommun	SE
+Stora Barön	o	58.3992	15.9239	Örtomta, Linköpings kommun	SE
+Barösund	o	59.9763	23.8814	Raaseporin, Nyland	FI
+Barösund	v	58.1872	16.9009	Gryt, Valdemarsviks kommun	SE
+Bärösundet	v	58.9748	13.0501	Millesvik, Säffle kommun	SE
+Bärösundet	v	59.2759	13.2159	Segerstad, Karlstads kommun	SE

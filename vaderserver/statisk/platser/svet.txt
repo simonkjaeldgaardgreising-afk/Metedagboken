@@ -1,0 +1,70 @@
+Svetlanovskiy	T	60.0028	30.3305	Leningrad oblast	RU	85508
+Svetlogorsk	T	52.6329	29.7389	Homyel’ Voblasc’	BY	61812
+Svetlograd	T	45.3274	42.8562	Stavropol	RU	39727
+Svetlyy	T	54.6750	20.1347	Kaliningrad	RU	22119
+Svetogorsk	T	61.1121	28.8632	Leningrad oblast	RU	15733
+Sveti Nikole	T	41.8696	21.9527		MK	13292
+Svetlyy Yar	T	48.4745	44.7850	Volgograd	RU	13131
+Svetlyy	T	51.6737	45.6305	Saratov	RU	12222
+Svetlogorsk	T	54.9399	20.1548	Kaliningrad	RU	11000
+Svetlyy	T	50.8196	60.8507	Orenburg	RU	8976
+Svetlyy	T	56.9167	85.9667	Tomsk	RU	7536
+Světlá nad Sázavou	T	49.6680	15.4039	Vysocina	CZ	6394
+Sveti Vlas	T	42.7136	27.7587	Burgas	BG	3875
+Svetlopolyansk	T	59.4184	52.3605	Kirov	RU	3176
+Sveti Ivan Zelina	T	45.9599	16.2433	Zagreb	HR	2583
+Svetovrachane	T	42.7826	23.3877	Sofia-Capital	BG	2172
+Sveti Anton	T	45.5258	13.8319	Urban Municipality of Koper	SI	1736
+Svetloye	T	45.6332	34.6626	Autonoma republiken Krim	UA	1608
+Sveti Filip i Jakov	T	43.9647	15.4300	Zadar-regionen	HR	1603
+Světice	T	49.9701	14.6658	Mellersta Böhmen	CZ	1457
+Svetlogorsk	T	66.9376	88.3526	Krasnojarsk	RU	1398
+Sveta Marija	T	46.3322	16.7445	Međimurje	HR	1374
+Sveta Nedjelja	T	45.7983	15.7806	Zagreb	HR	1363
+Světlá Hora	T	50.0464	17.3994	Moravian-Silesian Region	CZ	1337
+Svetlaya	T	46.5406	138.3313	Primorje	RU	1109
+Sveti Duh	T	46.1833	14.3333	Skofja Loka kommun	SI	1066
+Sveti Petar u Šumi	T	45.1836	13.8683	Istrien	HR	1051
+Sveti Ivan Žabno	T	45.9461	16.6133	Koprivnica-Križevci	HR	1049
+Svetlîi	T	46.0174	28.5682	Gagauzien	MD	1037
+Světlá pod Ještědem	T	50.7112	14.9859	Liberec Region	CZ	972
+Světec	T	50.5761	13.8116	Ústí nad Labem Region	CZ	941
+Sveti Križ Začretje	T	46.0808	15.9111	Krapina-Zagorje	HR	922
+Sveti Ðurađ	T	45.7389	18.2461	Osijek-Baranja	HR	704
+Sveto Mitrani	T	41.3218	21.3050	Krushevo	MK	614
+Sveti Petar	T	45.2684	15.2059	Karlovac	HR	613
+Sveta	T	41.2673	21.2724	Demir Hisar	MK	590
+Sveta Petka	T	41.9412	21.3336	Sopište	MK	590
+Sveti Ilija	T	46.2469	16.3253	Varaždin	HR	572
+Sveti Ðurđ	T	46.2844	16.6042	Varaždin	HR	556
+Sveti Petar Ludbreški	T	46.2514	16.6925	Varaždin	HR	546
+Sveti Juraj	T	44.9283	14.9219	Lika-Senj	HR	542
+Sveti Matej	T	45.9667	16.0667	Krapina-Zagorje	HR	502
+Sveti Martin na Muri	T	46.5250	16.3627	Međimurje	HR	452
+Sveti Tomaž	T	46.4835	16.0791	Municipality of Sveti Tomaž	SI	284
+Sveti Lovreč	T	45.1758	13.7419	Istrien	HR	267
+Svetvinčenat	T	45.0881	13.8836	Istrien	HR	245
+Sveti Petar Orehovec	T	46.0795	16.4543	Koprivnica-Križevci	HR	226
+Sveti Jurij	T	46.5695	16.0235	Municipality of Sveti Jurij ob Ščavnici	SI	209
+Västra Sveten	s	60.0525	15.5117	Söderbärke, Smedjebackens kommun	SE
+Östra Sveten	s	60.0553	15.5410	Söderbärke, Smedjebackens kommun	SE
+Sveta Petka	a	42.1816	24.0975	Pazardzhik	BG
+Svetjødn	s	58.4171	6.7693	Flekkefjord, Agder fylke	NO
+Svetjørn	s	60.4828	6.6215	Voss, Vestland fylke	NO
+Svetjørna	s	63.3098	10.8647	Malvik, Trøndelag fylke	NO
+Svetlya	a	42.5361	22.8356	Pernik	BG
+Svetostevanska Reka	a	43.5303	21.8023		RS
+Svetus	a	54.3875	24.4084	Alytaus rajonas, Alytus	LT
+Svetyčia	a	55.4811	26.2660	Ignalina, Utena	LT
+Svētaine	a	56.4560	23.2358	Dobele Municipality	LV
+Svēte	a	57.3314	21.9525	Ventspils kommun	LV
+Svētes Ezers	s	56.6176	22.9832	Dobele Municipality	LV
+Svētupe	a	56.5130	24.8217	Bauska Municipality	LV
+Svētupe	a	57.6850	24.3585	Limbaži Municipality	LV
+Svētā Jāņa Upīte	a	56.5637	27.5508	Rēzekne Municipality	LV
+Švetelė	a	56.3667	23.3667		LT
+Švėtelė II	a	56.3709	23.4096	Joniškis, Šiauliai	LT
+Švėtė	a	56.7192	23.6482	Jelgava Municipality	LV
+Gamla Svettåker	o	63.9590	19.9075	Vännäs kommun	SE
+Sveta gård	o	60.0512	15.5226	Söderbärke, Smedjebackens kommun	SE
+Svettåker	o	63.9723	19.9204	Vännäs kommun	SE

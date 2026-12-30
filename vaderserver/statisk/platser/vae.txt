@@ -1,0 +1,93 @@
+Værløse	T	55.7825	12.3686	Huvudstadsregionen	DK	13197
+Væggerløse	T	54.7124	11.9254	Själland	DK	1292
+Vaesrade	T	50.9292	5.9069	Limburg	NL	975
+Vaegkiejohke	a	65.2388	14.5182	Vilhelmina kommun	SE
+Vaegkiejohke	s	65.2321	14.5128	Vilhelmina kommun	SE
+Vaelliejaevrieh	s	64.5405	14.4343	Frostviken, Strömsunds kommun	SE
+Vaellieloebpele	s	65.5279	15.8165	Tärna, Storumans kommun	SE
+Vaellienjaevrie	s	64.6606	14.6760	Frostviken, Strömsunds kommun	SE
+Vaellienjaevrie	s	65.4773	14.8428	Tärna, Storumans kommun	SE
+Vaellienjohke	a	63.7261	12.7761	Kall, Åre kommun	SE
+Vaellienjohke	a	64.7882	14.7987	Frostviken, Strömsunds kommun	SE
+Vaellienjohke	a	64.8426	15.2771	Dorotea kommun	SE
+Vaellienjohke	a	65.1651	16.8060	Stensele, Storumans kommun	SE
+Vaellienjohke	a	65.3425	14.9347	Vilhelmina kommun	SE
+Vaellienjohke	s	63.7246	12.7668	Kall, Åre kommun	SE
+Vaellienjohke	s	64.7834	14.7881	Frostviken, Strömsunds kommun	SE
+Vaellienjohke	s	64.8547	15.2570	Dorotea kommun	SE
+Vaellienjohke	s	65.3516	14.9243	Vilhelmina kommun	SE
+Nedre Vælsvatnet	s	60.2763	10.0349	Ringerike, Buskerud	NO
+Vae	s	70.8286	27.9447	Gamvik, Finnmark fylke	NO
+Vaekienjaevrie	s	65.6483	14.2481	Hattfjelldal, Nordland fylke	NO
+Vaelva	a	69.0777	17.5066	Dyrøy, Troms fylke	NO
+Vaemaanoja	a	63.9104	23.8743	Kokkola, Mellersta Österbotten	FI
+Vaemla Jõgi	a	58.8355	22.8619	Dagö län	EE
+Våervatn	s	59.9213	8.4801	Tinn, Telemark fylke	NO
+Våeråi	a	59.8886	8.4967	Tinn, Telemark fylke	NO
+Vædingsvatnan	s	58.6709	6.8759	Kvinesdal, Agder fylke	NO
+Væggeldalstjønna	s	63.7326	10.6598	Indre Fosen, Trøndelag fylke	NO
+Væikanjavrit	s	69.2202	22.9065	Kautokeino, Finnmark fylke	NO
+Væjetjavri	s	70.8039	25.7028	Nordkapp, Finnmark fylke	NO
+Væjroe-johke	a	65.0380	13.4726	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Væla	a	60.2000	10.0500	Ringerike, Buskerud	NO
+Vælabekken	a	63.1637	11.4924	Selbu, Trøndelag fylke	NO
+Vælegurjåkka	a	70.0494	28.0314	Tana, Finnmark fylke	NO
+Væleren	s	60.1111	10.0216	Ringerike, Buskerud	NO
+Vælsputten	s	59.8356	10.9724	Enebakk, Akershus fylke	NO
+Vælsvatna	s	60.2833	10.0167	Ringerike, Buskerud	NO
+Vælsvatna	s	60.3000	10.2667	Ringerike, Buskerud	NO
+Vælsvatnet,nordre	s	60.3085	10.2699	Jevnaker, Akershus fylke	NO
+Væltjørn	s	59.3958	8.8298	Midt-Telemark, Telemark fylke	NO
+Væltvatnet	s	60.7104	10.1818	Søndre Land, Innlandet fylke	NO
+Vænevatn	s	61.2903	5.7099	Sunnfjord, Vestland fylke	NO
+Væravollbekken	a	63.0908	10.1735	Melhus, Trøndelag fylke	NO
+Værdašjåkka	a	69.8167	24.2500	Porsanger, Finnmark fylke	NO
+Værdnašjåkka	a	69.2777	23.7385	Kautokeino, Finnmark fylke	NO
+Værebro Å	a	55.7807	12.0895		DK
+Væremsvatnet	s	64.9232	11.5279	Nærøysund, Trøndelag fylke	NO
+Væresaunbekken	a	63.3652	10.5543	Trondheim, Trøndelag fylke	NO
+Væretjern	s	59.2029	11.3989	Halden, Østfold fylke	NO
+Væringen	s	59.7197	9.0367	Notodden, Telemark fylke	NO
+Væringsvatn,øvre	s	59.6075	7.1631	Bykle, Agder fylke	NO
+Væringsvatnet	s	59.5920	7.2214	Bykle, Agder fylke	NO
+Værneselva	a	69.3383	17.0892	Senja, Troms fylke	NO
+Værnestjørna	s	63.3549	10.9817	Stjørdal, Trøndelag fylke	NO
+Værtjenn	s	59.0425	9.3256	Drangedal, Telemark fylke	NO
+Værtjenn	s	59.0985	8.7874	Drangedal, Telemark fylke	NO
+Værtjern	s	60.0395	9.7851	Modum, Buskerud	NO
+Værtjern	s	60.2785	9.3548	Sigdal, Buskerud	NO
+Væråsbekken	a	58.7708	8.6408	Åmli, Agder fylke	NO
+Væråtjønna	s	62.1790	10.9317	Tynset, Innlandet fylke	NO
+Væstanjaevrie,åårjel	s	65.5522	12.9825	Vevelstad, Nordland fylke	NO
+Væstirjåkka	a	70.6180	25.3260	Porsanger, Finnmark fylke	NO
+Vætavatnet	s	62.9824	8.8530	Surnadal, Møre og Romsdal	NO
+Vætesiget	a	59.3490	7.3398	Bykle, Agder fylke	NO
+Vætingstjørn	s	58.9417	7.8437	Bygland, Agder fylke	NO
+Vætingvatnet	s	59.4703	6.6078	Suldal, Rogaland fylke	NO
+Øvre Vælsvannet	s	60.2856	10.0107	Ringerike, Buskerud	NO
+Vaelliennjuana	o	65.5865	15.1997	Tärna, Storumans kommun	SE
+Vaenvaa	o	67.2667	22.3000	Pajala kommun	SE
+Vaenvaara	o	67.2698	22.2929	Tärendö, Pajala kommun	SE
+Vaenvaara	o	67.2746	22.2569	Tärendö, Pajala kommun	SE
+Våeryd	o	57.6597	14.2754	Rogberga, Jönköpings kommun	SE
+Væde	o	55.4281	10.1515	Nordfyns Kommune, Syddanmark	DK
+Væggerskilde	o	56.1176	8.5806	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Vækerø	o	59.9151	10.6561	Oslo	NO
+Vækker	o	70.2955	25.5191	Porsanger, Finnmark fylke	NO
+Vængemose	o	55.0746	10.7448	Svendborg Kommune, Syddanmark	DK
+Vængesgård	o	54.9655	12.3457	Vordingborg Kommune, Själland	DK
+Været	o	70.0620	29.8563	Vadsø, Finnmark fylke	NO
+Været	o	70.0696	30.0030	Vadsø, Finnmark fylke	NO
+Været	o	70.0761	30.1038	Vadsø, Finnmark fylke	NO
+Været	o	71.0051	23.8970	Måsøy, Finnmark fylke	NO
+Værløse	o	55.2756	12.1454	Faxe Kommune, Själland	DK
+Værmelandshuse	o	55.0457	14.8401	Bornholm Kommune, Huvudstadsregionen	DK
+Værnes	o	66.6500	13.2000	Rødøy, Nordland fylke	NO
+Værnes	o	66.6833	13.2333	Rødøy, Nordland fylke	NO
+Værningen	o	59.0692	10.1941	Larvik, Vestfold fylke	NO
+Værslev	o	55.6562	11.2105	Kalundborg Kommune, Själland	DK
+Værum	o	56.4041	9.9903	Randers Kommune, Mittjylland	DK
+Værvågen	o	58.9833	9.8333	Larvik, Vestfold fylke	NO
+Værøy	o	67.6667	12.6500	Nordland fylke	NO
+Væth	o	56.4010	9.9413	Randers Kommune, Mittjylland	DK
+Væting	o	58.4667	8.2667	Birkenes, Agder fylke	NO

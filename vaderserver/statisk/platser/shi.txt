@@ -1,0 +1,595 @@
+Shijiazhuang	T	38.0414	114.4786	Hebei	CN	5758403
+Shiyan	T	32.6475	110.7781	Hubei	CN	3460000
+Shiraz	T	29.6103	52.5311	Fars	IR	1249942
+Shivaji Nagar	T	18.5302	73.8526	Maharashtra	IN	1000000
+Shizuishan	T	38.9808	106.3892	Ningxia	CN	739400
+Shizuoka	T	34.9833	138.3833	Shizuoka prefektur	JP	693389
+Shihezi	T	44.3023	86.0369	Xinjiang	CN	572772
+Shinagawa	T	33.6363	133.0057	Ehime prefektur	JP	422488
+Shibganj	T	25.0015	89.3227	Rajshahi	BD	378701
+Shinjuku	T	35.6912	139.7085	Tokyo prefektur	JP	349385
+Shivamogga	T	13.9316	75.5679	Karnataka	IN	322650
+Shibīn al Kawm	T	30.5526	31.0090	Guvernementet Al-Minufiyya	EG	267945
+Shimonoseki	T	33.9555	130.9371	Yamaguchi prefektur	JP	265684
+Shiqi	T	22.5168	113.3852	Guangdong	CN	257472
+Shijie	T	23.0955	113.7919	Guangdong	CN	246960
+Shibuya	T	35.6589	139.7066	Tokyo prefektur	JP	230609
+Shikarpur	T	27.9556	68.6382	Sindh	PK	204938
+Shivpuri	T	25.4238	77.6622	Madhya Pradesh	IN	179977
+Shimla	T	31.1044	77.1666	Himachal Pradesh	IN	173503
+Shillong	T	25.5689	91.8831	Meghalaya	IN	143229
+Shimotoda	T	35.8150	139.6853	Saitama prefektur	JP	140899
+Shinyanga	T	-3.6639	33.4212		TZ	139727
+Shiqiao	T	22.9464	113.3577	Guangdong	CN	135308
+Shilong	T	23.1144	113.8472	Guangdong	CN	109733
+Shikohābād	T	27.1080	78.5866	Uttar Pradesh	IN	99678
+Shibata	T	37.9500	139.3333	Niigata prefektur	JP	96236
+Shimada	T	34.8167	138.1833	Shizuoka prefektur	JP	95719
+Shizilu	T	35.1711	118.8289	Shandong	CN	86749
+Shīrvān	T	37.3967	57.9295	Nordkhorasan	IR	82790
+Shikokuchūō	T	33.9754	133.5489	Ehime prefektur	JP	82754
+Shiwan	T	23.0011	113.0770	Guangdong	CN	82031
+Shitanjing	T	39.2342	106.3439	Ningxia	CN	78765
+Shirpur	T	21.3482	74.8804	Maharashtra	IN	76905
+Shiki	T	35.8333	139.5833	Saitama prefektur	JP	76445
+Shibukawa	T	36.4833	139.0000	Gunma prefektur	JP	76098
+Shirbīn	T	31.1969	31.5243	Ad-Daqahliyya	EG	76081
+Shibīn al Qanāţir	T	30.3127	31.3202	Al-Qalyubiyya	EG	73711
+Shixing	T	24.9482	114.0657	Guangdong	CN	72996
+Shiguai	T	40.7058	110.2856	Inner Mongolia	CN	70357
+Shima	T	28.9877	105.9244	Chongqing	CN	69881
+Shima	T	24.4465	117.8122	Fujian	CN	68375
+Shiojiri	T	36.1000	137.9667	Nagano prefektur	JP	67241
+Shikang	T	21.7667	109.3167	Guangxi	CN	64818
+Shimodate	T	36.3000	139.9833	Ibaraki prefektur	JP	63666
+Shizhai	T	34.8056	116.6389	Jiangsu	CN	62956
+Shiroi	T	35.8000	140.0667	Chiba prefektur	JP	62441
+Shimotsuke	T	36.4132	139.8662	Tochigi prefektur	JP	60274
+Shirakawa	T	37.1195	140.2621	Fukushima prefektur	JP	59491
+Shiqiaozi	T	36.1617	119.2631	Shandong	CN	58538
+Shibuzi	T	36.1239	119.1028	Shandong	CN	58333
+Shibirghān	T	36.6676	65.7529	Jowzjan	AF	55641
+Shijōnawate	T	34.7333	135.6833	Osaka prefektur	JP	55177
+Shilin	T	24.8188	103.3324	Yunnan	CN	55000
+Shiquan	T	33.0408	108.2364	Shaanxi	CN	53422
+Shiogama	T	38.3167	141.0333	Miyagi prefektur	JP	52662
+Shiraoka	T	36.0184	139.6603	Saitama prefektur	JP	52214
+Shiyan	T	30.0834	107.1722	Chongqing	CN	48193
+Shināş	T	24.7426	56.4670	Al Batinah North	OM	48009
+Shima	T	34.3333	136.8333	Mie prefektur	JP	47774
+Shido	T	34.3233	134.1733	Kagawa prefektur	JP	47003
+Shime	T	33.5870	130.4868	Fukuoka prefektur	JP	46377
+Shijiao	T	28.9244	106.7561	Chongqing	CN	46097
+Shinden	T	35.9997	139.6249	Saitama prefektur	JP	44841
+Shinshiro	T	34.9000	137.5000	Aichi prefektur	JP	44355
+Shihao	T	28.5408	106.6807	Chongqing	CN	43680
+Shimabara	T	32.7833	130.3667	Nagasaki prefektur	JP	43338
+Shimo-tsuma	T	36.1833	139.9667	Ibaraki prefektur	JP	42521
+Shiji	T	34.2000	118.4833	Jiangsu	CN	41652
+Shirone	T	37.7635	139.0220	Niigata prefektur	JP	41406
+Shinjō	T	38.7586	140.3008	Yamagata prefektur	JP	41140
+Shiwan	T	21.7500	109.2000	Guangxi	CN	40330
+Shichuan	T	29.7658	106.8228	Chongqing	CN	39645
+Shili	T	33.9518	105.2925	Gansu	CN	38961
+Shinshicho	T	7.2056	37.7778	Central Ethiopia Regional State	ET	38400
+Shikaripura	T	14.2698	75.3564	Karnataka	IN	36015
+Shirdi	T	19.7662	74.4774	Maharashtra	IN	36004
+Shibganj	T	24.6850	88.1564	Rajshahi	BD	35961
+Shimen	T	29.1004	106.0330	Chongqing	CN	35665
+Shisō	T	34.9811	134.5640	Hyogo prefektur	JP	35639
+Shidui	T	36.3933	119.3086	Shandong	CN	35367
+Shikārpūr	T	28.2807	78.0141	Uttar Pradesh	IN	34649
+Shiroishi	T	38.0033	140.6183	Miyagi prefektur	JP	33330
+Shingū	T	33.7140	130.4313	Fukuoka prefektur	JP	32927
+Shimoda	T	32.9458	132.9863	Kochi prefektur	JP	32694
+Shimada	T	32.7568	130.7904	Kumamoto prefektur	JP	32510
+Shirley	T	52.4107	-1.8195	England	GB	32000
+Shibushi	T	31.4760	131.1011	Kagoshima prefektur	JP	30231
+Shiyeli	T	44.1706	66.7338	Kyzylorda	KZ	29832
+Shīnḏanḏ	T	33.3029	62.1474	Herat	AF	29264
+Shizhi	T	30.0530	107.7943	Chongqing	CN	29085
+Shiqiao	T	34.1539	105.1297	Gansu	CN	29050
+Shipley	T	53.8333	-1.7667	England	GB	28544
+Shiggaon	T	14.9905	75.2250	Karnataka	IN	28207
+Shirley	T	40.8015	-72.8676	New York	US	27854
+Shingū	T	33.7333	135.9833	Wakayama prefektur	JP	27491
+Shituo	T	29.7161	107.1356	Chongqing	CN	26144
+Shimo-furano	T	43.3500	142.3833	Hokkaido	JP	25872
+Shiraguppi	T	16.6187	74.7091	Maharashtra	IN	25000
+Shivpur Charcha	T	23.3289	82.5281	Chhattisgarh	IN	23514
+Shīshgarh	T	28.7293	79.3147	Uttar Pradesh	IN	23471
+Shirahama	T	33.6833	135.3500	Wakayama prefektur	JP	23325
+Shirahamachō-usazakiminami	T	34.7833	134.7167	Hyogo prefektur	JP	23180
+Shima	T	29.6312	105.8307	Chongqing	CN	22820
+Shibao	T	34.1079	105.3158	Gansu	CN	22621
+Shizunai-furukawachō	T	42.3339	142.3669	Hokkaido	JP	22436
+Shigang	T	31.1361	109.3643	Chongqing	CN	22126
+Shibetsu	T	43.6590	145.1320	Hokkaido	JP	21744
+Sjimanovsk	T	52.0032	127.6762	Amur	RU	21466	Shimanovsk
+Shimoda	T	34.6765	138.9446	Shizuoka prefektur	JP	21402
+Shin’ichi	T	34.5554	133.2730	Hiroshima prefektur	JP	21030
+Shigu	T	26.8685	99.9563	Yunnan	CN	21006
+Shisui	T	35.7167	140.2667	Chiba prefektur	JP	20745
+Shilong	T	29.2822	106.8981	Chongqing	CN	20431
+Shiozawa	T	37.0376	138.8487	Niigata prefektur	JP	20178
+Shilongba	T	26.5793	101.3632	Yunnan	CN	20074
+Shimosuwa	T	36.0713	138.0820	Nagano prefektur	JP	20055
+Shitan	T	30.0690	106.5029	Chongqing	CN	19375
+Shimokizukuri	T	40.8161	140.3754	Aomori prefektur	JP	18907
+Shirati	T	-1.1333	33.9833	Mara	TZ	18904
+Shimoigusa	T	35.7215	139.6220	Tokyo prefektur	JP	18269
+Shibetsu	T	44.1714	142.3952	Hokkaido	JP	17858
+Shiraoi	T	42.5500	141.3500	Hokkaido	JP	17759
+Shirhatti	T	15.2335	75.5800	Karnataka	IN	17610
+Shioiri	T	34.1561	133.8515	Kagawa prefektur	JP	17401
+Shimobuchi	T	34.3862	135.7871	Nara prefektur	JP	16728
+Shintomi	T	32.0632	131.4869	Miyazaki prefektur	JP	16564
+Shizukuishi	T	39.6941	140.9844	Iwate prefektur	JP	16263
+Shilovo	T	54.3201	40.8796	Rjazan	RU	16159
+Shiwan	T	29.6148	105.8946	Chongqing	CN	16103
+Shively	T	38.2001	-85.8227	Kentucky	US	15713
+Shimo’ochiai	T	35.7202	139.7020	Tokyo prefektur	JP	15583
+Shihui	T	29.5718	108.6102	Chongqing	CN	15205
+Shichinohe	T	40.6911	141.1547	Aomori prefektur	JP	14556
+Shirley	T	51.3776	-0.0496	England	GB	14296
+Shidi	T	28.7526	109.1923	Chongqing	CN	14152
+Shijak	T	41.3456	19.5672	Durrës County	AL	14138
+Shilka	T	51.8514	116.0285	Zabaykalskiy (Transbaikal) Kray	RU	14132
+Shiyu	T	29.7716	106.0934	Chongqing	CN	14050
+Shivaji Nagar	T	20.1265	79.0336	Maharashtra	IN	13877
+Shijiba	T	33.0669	104.4528	Gansu	CN	13791
+Shi Yomi	T	28.5300	94.3732	Arunachal Pradesh	IN	13310
+Shiloh	T	38.5614	-89.8973	Illinois	US	12961
+Shimura	T	35.7760	139.6904	Tokyo prefektur	JP	12853
+Shirwal	T	18.1506	73.9779	Maharashtra	IN	12703
+Shimen	T	25.2904	121.5662	Taipei	TW	12645
+Shitāb Diāra	T	25.7563	84.6133	Bihar	IN	11800
+Shiida	T	33.6534	131.0580	Fukuoka prefektur	JP	11737
+Shipunovo	T	52.2173	82.2675	Altaj	RU	11431
+Shichijō	T	34.1195	134.4056	Tokushima prefektur	JP	11384
+Shīrūd	T	36.8503	50.8032	Mazandaran	IR	11377
+Shitan	T	29.1761	106.8853	Chongqing	CN	11295
+Shiloh	T	39.8187	-84.2285	Ohio	US	11272
+Shivatkar	T	18.1016	74.2142	Maharashtra	IN	11228
+Shiloh	T	39.9781	-76.7972	Pennsylvania	US	11218
+Shiloh	T	41.0417	-78.2914	Pennsylvania	US	11217
+Shixia	T	33.7834	105.3877	Gansu	CN	11072
+Shin’imazato	T	34.6616	135.5479	Osaka prefektur	JP	10986
+Shimogamo	T	34.8622	133.8117	Okayama prefektur	JP	10886
+Shirebrook	T	53.2033	-1.2134	England	GB	10885
+Shimen	T	33.4860	104.7382	Gansu	CN	10862
+Shi’an	T	30.5903	107.9766	Chongqing	CN	10857
+Shibayama	T	40.6120	141.3350	Aomori prefektur	JP	10447
+Shixi	T	29.3352	107.0393	Chongqing	CN	9982
+Shildon	T	54.6300	-1.6429	England	GB	9976
+Shimizu	T	43.0061	142.8847	Hokkaido	JP	9784
+Shijia	T	29.2368	108.6116	Chongqing	CN	9629
+Shifang	T	33.0027	104.5714	Gansu	CN	9572
+Shiqian	T	27.5225	108.2281	Guizhou	CN	9571
+Shilin	T	28.8763	106.9022	Chongqing	CN	9404
+Shira	T	54.4938	89.9705	Chakassien	RU	9358
+Shijiang	T	27.0819	110.7933	Hunan	CN	9330
+Shinkafi	T	13.0730	6.5057	Zamfara	NG	9324
+Shiye	T	28.3817	109.0575	Chongqing	CN	9069
+Shijialiang	T	29.7879	106.4724	Chongqing	CN	8773
+Shirud	T	20.7353	74.8919	Maharashtra	IN	8455
+Shiprock	T	36.7856	-108.6870	New Mexico	US	8295
+Shinkoyasu	T	35.4904	139.6550	Kanagawa prefektur	JP	8227
+Shiqiao	T	29.1983	107.8289	Chongqing	CN	8151
+Shimo-ichigi	T	33.8305	136.0514	Mie prefektur	JP	8079
+Shiranuka	T	42.9629	144.0890	Hokkaido	JP	7972
+Shiliu	T	29.6099	108.4617	Chongqing	CN	7757
+Shiravāgilu	T	12.5492	74.9876	Kerala	IN	7630
+Shinmachi	T	35.1874	140.3579	Chiba prefektur	JP	7523
+Shianda	T	0.3194	34.5735	Kakamega	KE	7502
+Shiding	T	24.9930	121.6555	Taipei	TW	7370
+Shibecha	T	43.2784	144.5631	Hokkaido	JP	7230
+Shimen	T	34.7360	103.7015	Gansu	CN	7156
+Shibayama	T	35.6833	140.4333	Chiba prefektur	JP	7122
+Shimonita	T	36.2167	138.7833	Gunma prefektur	JP	7058
+Shibam	T	15.9269	48.6267	Guvernementet Hadhramaut	YE	7000	Shibām
+Shirley	T	-43.4983	172.6501	Canterbury	NZ	6990
+Shiromoto	T	31.2408	130.7885	Kagoshima prefektur	JP	6944
+Shiqiang	T	29.2743	107.2039	Chongqing	CN	6832
+Shivrājpur	T	22.4232	73.6086	Gujarat	IN	6705
+Shikama	T	38.5479	140.8570	Miyagi prefektur	JP	6698
+Shikhany	T	52.1161	47.1990	Saratov	RU	6688
+Shields	T	43.4153	-84.0564	Michigan	US	6587
+Shivnandanpur	T	23.1902	82.9532	Chhattisgarh	IN	6567
+Shijia	T	30.2865	108.3252	Chongqing	CN	6312
+Shintoku	T	43.0747	142.8347	Hokkaido	JP	6285
+Shifnal	T	52.6704	-2.3725	England	GB	6240
+Shibli–Umm al-Ghanam	T	32.6910	35.4010	Norra distriktet	IL	5995
+Shirgaon	T	19.6959	72.7153	Maharashtra	IN	5971
+Shirochanka	T	46.6562	38.3368	Krasnodar	RU	5853
+Shihoro	T	43.1667	143.2500	Hokkaido	JP	5848
+Shizi	T	33.7440	104.6803	Gansu	CN	5766
+Shippensburg	T	40.0506	-77.5203	Pennsylvania	US	5559
+Shimoichi	T	34.3709	135.7877	Nara prefektur	JP	5378
+Shiriya	T	12.6334	74.9308	Kerala	IN	5277
+Shigony	T	53.3862	48.6741	Samara	RU	5268
+Shikaoi	T	43.1047	142.9987	Hokkaido	JP	5266
+Shillington	T	40.3079	-75.9655	Pennsylvania	US	5265
+Shimomatsumoto	T	37.2531	140.2423	Fukushima prefektur	JP	5194
+Shilian	T	29.0687	106.9245	Chongqing	CN	5153
+Shimoseki	T	38.0913	139.5598	Niigata prefektur	JP	5144
+Shipston on Stour	T	52.0606	-1.6278	England	GB	5038
+Shiremoor	T	55.0354	-1.5095	England	GB	4889
+Shibli	T	32.6938	35.3920	Norra distriktet	IL	4800
+Shitara	T	35.1000	137.5667	Aichi prefektur	JP	4531
+Shimoyuge	T	34.9243	133.9639	Okayama prefektur	JP	4530
+Shingle Springs	T	38.6657	-120.9261	Kalifornien	US	4432
+Shipol	T	42.8636	20.8489	Mitrovica	XK	4195
+Shimorskoye	T	55.3281	42.0256	Nizjnij Novgorod	RU	4147
+Shipyard	T	17.8938	-88.6545	Orange Walk	BZ	4070
+Shijing	T	24.6196	118.4244	Fujian	CN	4000
+Shingli Bala	T	34.6787	72.9849	Nordvästra gränsprovinsen	PK	4000
+Shirahama	T	24.3610	123.7484	Okinawa prefektur	JP	3942
+Shikabe	T	42.0297	140.8228	Hokkaido	JP	3920
+Shishkin Les	T	55.4126	37.1887	Moskva	RU	3913
+Shinshimokawa	T	44.2449	142.6774	Hokkaido	JP	3836
+Shipitsyno	T	61.2806	46.5208	Archangelsk	RU	3780
+Shimsk	T	58.2100	30.7179	Novgorod	RU	3755
+Shīshavān	T	37.4643	45.8891	Östazarbaijan	IR	3737
+Shimojō	T	35.3974	137.7860	Nagano prefektur	JP	3545
+Shirland	T	53.1215	-1.4046	England	GB	3447
+Shilaoren Shequ	T	36.0980	120.4909	Shandong	CN	3355
+Shīrāmīn	T	37.6404	45.8686	Östazarbaijan	IR	3282
+Shikhazany	T	55.5605	47.3930	Tjuvasjien	RU	3060
+Shimizu	T	38.7036	140.2256	Yamagata prefektur	JP	3028
+Shitlu	T	34.2368	74.3510	Jammu and Kashmir	IN	2926
+Shipton under Wychwood	T	51.8603	-1.5985	England	GB	2892
+Shinuhayr	T	39.4367	46.3179	Siunik	AM	2646
+Shinbashi	T	35.6638	139.7552	Tokyo prefektur	JP	2617
+Shippagan	T	47.7442	-64.7080	New Brunswick	CA	2580
+Shipan	T	29.1392	108.2041	Chongqing	CN	2537
+Shimshit	T	32.7332	35.2472	Norra distriktet	IL	2514
+Shība	T	32.4667	131.1575	Miyazaki prefektur	JP	2503
+Shieldhill	T	55.9728	-3.7679	Skottland	GB	2470
+Shikinejima	T	34.3271	139.2182	Tokyo prefektur	JP	2441
+Shimoni	T	-4.6476	39.3817	Kwale	KE	2374
+Shiringushi	T	53.8485	42.7676	Mordvinien	RU	2369
+Shitkino	T	56.3703	98.3543	Irkutsk	RU	2363
+Shingletown	T	40.4924	-121.8892	Kalifornien	US	2283
+Shimogotō	T	40.4922	141.1757	Aomori prefektur	JP	2197
+Shinnecock Hills	T	40.8909	-72.4637	New York	US	2188
+Shinnston	T	39.3956	-80.3001	West Virginia	US	2171
+Shirakamut	T	40.8529	44.1637	Lori	AM	2142
+Shiner	T	29.4291	-97.1705	Texas	US	2139
+Shil’da	T	51.8143	59.7744	Orenburg	RU	2106
+Shikotan	T	43.7992	146.7216	Sachalin	RU	2100
+Shīrvāneh	T	34.7953	46.9639	Kurdistan	IR	2092
+Shīr Maḩalleh	T	36.6299	52.4994	Mazandaran	IR	2073
+Shimokawauchi	T	37.3333	140.8333	Fukushima prefektur	JP	2044
+Shivani Pisa	T	20.0955	76.4530	Maharashtra	IN	2021
+Shīrāz	T	37.4344	45.9095	Östazarbaijan	IR	1995
+Shipdham	T	52.6292	0.8858	England	GB	1860
+Shilbottle	T	55.3710	-1.6882	England	GB	1834
+Shiel Hill	T	-45.8884	170.5301	Otago	NZ	1830
+Shirokovskiy	T	58.8411	57.7850	Perm	RU	1823
+Shindisi	T	41.6646	44.7675	Tbilisi	GE	1722
+Shipka	T	42.7117	25.3353	Stara Zagora	BG	1604
+Shiremanstown	T	40.2234	-76.9536	Pennsylvania	US	1580
+Shīrvāneh Deh	T	37.7288	46.9080	Östazarbaijan	IR	1573
+Shirokiy	T	49.7573	129.5174	Amur	RU	1519
+Shirokoye	T	45.2003	34.0507	Autonoma republiken Krim	UA	1491
+Shikitsu	T	34.5124	136.2029	Nara prefektur	JP	1479
+Shillington	T	51.9934	-0.3601	England	GB	1447
+Shirley	T	42.5437	-71.6495	Massachusetts	US	1441
+Shīveh	T	36.3376	48.3921	Zanjan	IR	1439
+Shilo	T	49.8055	-99.6463	Manitoba	CA	1419
+Shipley Hill	T	39.2863	-76.6571	Maryland	US	1404
+Shīrāvand	T	33.7602	47.0888	Ilam	IR	1391
+Shīr Kolā	T	36.5172	52.2179	Mazandaran	IR	1342
+Shimukappu	T	43.0000	142.4167	Hokkaido	JP	1306
+Shibakōen	T	35.6578	139.7476	Tokyo prefektur	JP	1278
+Shirasawa	T	40.5901	140.2840	Aomori prefektur	JP	1265
+Shimonakatsukawa	T	37.3373	139.6069	Fukushima prefektur	JP	1246
+Shillingstone	T	50.8957	-2.2449	England	GB	1170
+Ship Bottom	T	39.6429	-74.1804	New Jersey	US	1135
+Shirokaya Rechka	T	56.7986	60.4852	Sverdlovsk	RU	1131
+Shinpokh	T	34.3296	71.1785	Nordvästra gränsprovinsen	PK	1111
+Shinglehouse	T	41.9637	-78.1908	Pennsylvania	US	1093
+Shipham	T	51.3143	-2.8001	England	GB	1087
+Shirak	T	40.8404	43.9158	Sjirak	AM	1038
+Shima	T	32.0126	106.4283	Sichuan	CN	1000
+Shiqiao	T	39.6908	117.2961	Tianjin	CN	999
+Shishintonil	T	16.8483	-92.4844	Chiapas	MX	999
+Shīt	T	36.4783	53.5583	Mazandaran	IR	959
+Shinjō	T	35.1667	133.5667	Okayama prefektur	JP	951
+Shilla	T	-9.2307	-77.6257	Ancash	PE	943
+Shirland	T	42.4445	-89.1976	Illinois	US	936
+Shimianzhuang	T	39.4092	117.1581	Tianjin	CN	927
+Shiocton	T	44.4447	-88.5790	Wisconsin	US	921
+Shīt	T	36.9778	48.6991	Zanjan	IR	896
+Shīzand	T	35.7360	49.5245	Qazvin	IR	866
+Shickshinny	T	41.1531	-76.1502	Pennsylvania	US	827
+Shirley	T	39.8920	-85.5769	Indiana	US	827
+Shikharkh	T	40.3312	46.8857	Tärtär	AZ	800
+Shilat	T	31.9193	35.0176		IL	771
+Shīrāyeh	T	37.3345	49.7937	Gilan	IR	761
+Shimoikehara	T	34.0373	135.9660	Nara prefektur	JP	753
+Shipshewana	T	41.6728	-85.5803	Indiana	US	684
+Shiplake	T	51.5006	-0.9026	England	GB	682
+Shilovo	T	53.1916	38.5455	Tula	RU	669
+Shinrone	T	52.9825	-7.9244	Leinster	IE	645
+Shiloh	T	40.9176	-74.9307	New Jersey	US	642
+Shiloh	T	40.9667	-82.6004	Ohio	US	630
+Shirac	T	-7.3492	-78.0478	Cajamarca	PE	626
+Shirakavan	T	40.6522	43.7454	Sjirak	AM	611
+Shipman	T	39.1176	-90.0443	Illinois	US	603
+Shindler	T	43.4750	-96.6487	South Dakota	US	584
+Shishmaref	T	66.2562	-166.0723	Alaska	US	580
+Shīr Maḩalleh	T	37.0927	50.3691	Gilan	IR	574
+Shirokiy	T	63.0754	148.0436	Magadan	RU	543
+Shishkino	T	45.3120	33.2057	Autonoma republiken Krim	UA	528
+Shimbillo	T	-6.8255	-76.3401	San Martín	PE	526
+Shipman	T	37.7238	-78.8392	Virginia	US	507
+Shiloh	T	39.4590	-75.2991	New Jersey	US	505
+Shiptonthorpe	T	53.8793	-0.7061	England	GB	503
+Shirley	T	52.9701	-1.6755	England	GB	240
+Shiba	T	23.5362	114.5723	Guangdong	CN
+Shibajiazi	T	42.6685	123.7559	Liaoning	CN
+Shiban	T	22.1534	110.7147	Guangdong	CN
+Shiban	T	29.4252	106.3524	Chongqing	CN
+Shibantan	T	29.1567	111.6341	Hunan	CN
+Shibao	T	30.4236	108.1922	Chongqing	CN
+Shibaocheng	T	39.8000	96.0667	Gansu	CN
+Shibei	T	27.6978	118.3601	Fujian	CN
+Shibi	T	19.1652	110.3029	Hainan	CN
+Shibi	T	22.9774	113.2760	Guangdong	CN
+Shibi	T	28.7300	115.5690	Jiangxi	CN
+Shibām	T	15.5094	43.9044	Al-Mahwit	YE
+Shicang	T	25.6024	118.7518	Fujian	CN
+Shicao	T	34.7504	109.9411	Shaanxi	CN
+Shicha	T	36.0079	106.5498	Ningxia	CN
+Shichao	T	28.4097	108.0401	Guizhou	CN
+Shicheng	T	21.5973	110.2739	Guangdong	CN
+Shicheng	T	29.4655	113.9268	Hubei	CN
+Shicheng	T	40.5404	116.8133	Beijing	CN
+Shichuan	T	29.4411	118.1664	Anhui	CN
+Shichuan	T	30.2949	118.6706	Anhui	CN
+Shicong	T	30.7230	120.2626	Zhejiang	CN
+Shide	T	34.3911	108.4272	Shaanxi	CN
+Shidixi	T	29.0428	110.1029	Hunan	CN
+Shidong	T	23.6206	112.0672	Guangdong	CN
+Shidu	T	29.2114	114.9325	Jiangxi	CN
+Shidu	T	39.6423	115.5857	Beijing	CN
+Shifan	T	28.1935	121.0215	Zhejiang	CN
+Shifang	T	25.0349	116.2239	Fujian	CN
+Shifo	T	29.1686	119.1051	Zhejiang	CN
+Shifosi	T	29.9520	115.6244	Hubei	CN
+Shifosi	T	33.0791	112.1556	Henan	CN
+Shifu	T	29.8430	119.7832	Zhejiang	CN
+Shigang	T	28.4431	115.6253	Jiangxi	CN
+Shigang	T	32.2187	120.9749	Jiangsu	CN
+Shigaoshan	T	29.5136	109.4653	Hunan	CN
+Shigar	T	35.4238	75.7391	Gilgit-Baltistan	PK
+Shigezhuang	T	39.2967	116.8914	Tianjin	CN
+Shigongqiao	T	29.1833	111.8667	Hunan	CN
+Shigou	T	23.3704	112.5719	Guangdong	CN
+Shigou	T	34.6966	107.0537	Shaanxi	CN
+Shigu	T	21.8250	110.7647	Guangdong	CN
+Shigu	T	25.3392	118.2470	Fujian	CN
+Shigu	T	32.7529	111.3559	Hubei	CN
+Shigu	T	34.3515	107.1432	Shaanxi	CN
+Shiguan	T	32.4599	118.5738	Anhui	CN
+Shigui	T	31.1882	118.3647	Anhui	CN
+Shigutang	T	24.3616	113.1461	Guangdong	CN
+Shihe	T	29.7313	107.0509	Chongqing	CN
+Shihe	T	30.7582	113.0807	Hubei	CN
+Shihe	T	44.5119	129.2575	Heilongjiang	CN
+Shihua	T	32.2784	111.4562	Hubei	CN
+Shihuajian	T	28.4765	114.5417	Jiangxi	CN
+Shihuang	T	29.5393	120.6524	Zhejiang	CN
+Shihudang	T	30.9852	121.1145	Shanghai	CN
+Shihuipu	T	24.2664	113.2307	Guangdong	CN
+Shihuiqiao	T	30.5532	112.2723	Hubei	CN
+Shihuiyao	T	36.3829	101.8803	Qinghai	CN
+Shihuiyao	T	37.5093	121.3681	Shandong	CN
+Shihuiyao	T	40.3126	123.1056	Liaoning	CN
+Shijia	T	34.8177	109.3832	Shaanxi	CN
+Shijian	T	23.5173	112.4588	Guangdong	CN
+Shijian	T	28.4832	120.1472	Zhejiang	CN
+Shijiang	T	27.8216	115.7241	Jiangxi	CN
+Shijiao	T	21.8793	110.3101	Guangdong	CN
+Shijiao	T	23.5520	112.9699	Guangdong	CN
+Shijiao	T	23.8695	113.5284	Guangdong	CN
+Shijiao	T	24.0053	114.3531	Guangdong	CN
+Shijiaying	T	39.8566	115.6636	Beijing	CN
+Shijiayuan	T	33.2897	106.0053	Shaanxi	CN
+Shijiazhai	T	34.0780	109.1493	Shaanxi	CN
+Shijiazhai	T	38.9244	114.2661	Hebei	CN
+Shijiazhuang	T	38.5754	112.0159	Shanxi	CN
+Shijie	T	24.5020	102.1586	Yunnan	CN
+Shijie	T	30.9426	119.2200	Anhui	CN
+Shijing	T	21.6985	110.0233	Guangdong	CN
+Shijing	T	23.2074	113.2311	Guangdong	CN
+Shijing	T	34.0283	108.5886	Shaanxi	CN
+Shijing	T	38.1060	114.2900	Hebei	CN
+Shikeng	T	24.3902	115.8288	Guangdong	CN
+Shikou	T	28.8291	116.6251	Jiangxi	CN
+Shili	T	31.6142	113.8801	Hubei	CN
+Shili	T	34.4230	103.9531	Gansu	CN
+Shiliang	T	28.1729	108.7517	Guizhou	CN
+Shiliang	T	29.0203	118.7829	Zhejiang	CN
+Shiliang	T	29.2410	121.0432	Zhejiang	CN
+Shiliang	T	32.6918	118.8733	Anhui	CN
+Shiliang	T	37.5775	120.6614	Shandong	CN
+Shilibu	T	40.3587	116.7957	Beijing	CN
+Shiligang	T	28.8717	117.4938	Jiangxi	CN
+Shiling	T	18.6643	109.7788	Hainan	CN
+Shiling	T	21.6510	110.1271	Guangdong	CN
+Shiling	T	23.4564	113.1519	Guangdong	CN
+Shiling	T	33.3968	113.8192	Henan	CN
+Shilipu	T	30.5617	114.2136	Hubei	CN
+Shilipu	T	30.6093	112.1807	Hubei	CN
+Shilipu	T	33.8817	113.4305	Henan	CN
+Shiliting	T	24.8478	113.5650	Guangdong	CN
+Shiliyuan	T	34.8969	108.4750	Shaanxi	CN
+Shilong	T	29.8152	107.2950	Chongqing	CN
+Shilong	T	30.8954	112.8422	Hubei	CN
+Shilong	T	33.9007	112.8877	Henan	CN
+Shilou	T	22.9734	113.4872	Guangdong	CN
+Shilu	T	19.2598	109.0488	Hainan	CN
+Shilu	T	31.3117	120.5941	Jiangsu	CN
+Shima	T	24.2863	115.8258	Guangdong	CN
+Shima	T	26.9959	115.7425	Jiangxi	CN
+Shimanto	T	33.0783	132.8523	Kochi prefektur	JP
+Shimeitang	T	29.1936	112.0702	Hunan	CN
+Shimen	T	25.8896	99.3687	Yunnan	CN
+Shimen	T	27.2269	111.0300	Hunan	CN
+Shimen	T	27.7794	116.6589	Jiangxi	CN
+Shimen	T	29.6297	118.4319	Anhui	CN
+Shimen	T	30.6275	120.4425	Zhejiang	CN
+Shimen	T	31.1322	109.0367	Chongqing	CN
+Shimen	T	33.2886	112.4845	Henan	CN
+Shimen	T	35.2561	111.5422	Shanxi	CN
+Shimen	T	38.9561	114.5734	Hebei	CN
+Shimen	T	43.0333	129.0167	Jilin	CN
+Shimenjie	T	29.5775	116.7671	Jiangxi	CN
+Shimenkou	T	41.3724	113.3012	Inner Mongolia	CN
+Shimenlou	T	28.9705	114.8541	Jiangxi	CN
+Shimenqiao	T	28.9052	111.7361	Hunan	CN
+Shimiaozi	T	40.6569	123.5142	Liaoning	CN
+Shimonoseki	T	34.1674	131.0001	Yamaguchi prefektur	JP
+Shinaihai	T	36.9824	99.6290	Qinghai	CN
+Shinan	T	29.2793	113.7130	Hubei	CN
+Shinao	T	28.3909	115.2906	Jiangxi	CN
+Shinfield	T	51.4054	-0.9453	England	GB
+Shiniu	T	34.5076	108.0727	Shaanxi	CN
+Shiniujiang	T	28.4333	112.1589	Hunan	CN
+Shipai	T	23.0878	113.9475	Guangdong	CN
+Shipai	T	25.6544	117.8303	Fujian	CN
+Shipai	T	30.9864	112.5009	Hubei	CN
+Shipaidong	T	29.5727	109.5869	Hunan	CN
+Shiping	T	28.2787	107.6022	Guizhou	CN
+Shipton	T	51.8675	-1.9442	England	GB
+Shipu	T	30.9152	118.3835	Anhui	CN
+Shipu	T	32.0506	112.0742	Hubei	CN
+Shiqi	T	22.9564	113.4334	Guangdong	CN
+Shiqi	T	29.8225	121.5044	Zhejiang	CN
+Shiqi	T	42.9561	128.5272	Jilin	CN
+Shiqiao	T	27.9820	120.5592	Zhejiang	CN
+Shiqiao	T	31.4421	118.6002	Anhui	CN
+Shiqiao	T	31.9379	118.4164	Jiangsu	CN
+Shiqiao	T	32.3126	119.4558	Jiangsu	CN
+Shiqiao	T	32.3517	111.9750	Hubei	CN
+Shiqiao	T	33.9206	113.1559	Henan	CN
+Shiqiao	T	33.9250	113.8981	Henan	CN
+Shiqiao	T	34.7586	108.6594	Shaanxi	CN
+Shiqiao	T	40.6361	122.4975	Liaoning	CN
+Shiqiao	T	45.0032	84.2917	Heilongjiang	CN
+Shiqiaotou	T	28.3561	121.4512	Zhejiang	CN
+Shiqiaoyi	T	31.2581	112.2184	Hubei	CN
+Shiqiu	T	31.6493	118.9087	Jiangsu	CN
+Shiquan	T	47.6826	126.6198	Heilongjiang	CN
+Shiran	T	28.3506	120.4084	Zhejiang	CN
+Shiree	T	45.8500	103.4000	Övörhangay	MN
+Shiree	T	47.4971	96.8031	Dzabkhan	MN
+Shireet	T	45.7273	112.3556	Sühbaatar	MN
+Shiren	T	28.6560	117.8978	Jiangxi	CN
+Shiren	T	41.9630	126.5659	Jilin	CN
+Shiren	T	46.2926	126.8909	Heilongjiang	CN
+Shirgjan	T	41.0519	20.0533	Elbasan County	AL
+Shirong	T	29.3509	102.6525	Sichuan	CN
+Shisandaogou	T	41.4292	127.7786	Jilin	CN
+Shisanli	T	29.0051	118.9075	Zhejiang	CN
+Shisanling	T	40.2704	116.2253	Beijing	CN
+Shishan	T	19.9355	110.2043	Hainan	CN
+Shishan	T	23.1239	113.0088	Guangdong	CN
+Shishan	T	24.4475	116.0859	Guangdong	CN
+Shishan	T	27.2122	116.4962	Jiangxi	CN
+Shishan	T	29.3610	116.4829	Jiangxi	CN
+Shishan	T	31.2988	120.5652	Jiangsu	CN
+Shishang	T	26.6246	116.0581	Jiangxi	CN
+Shishi	T	24.7420	118.6364	Fujian	CN
+Shishi	T	28.2591	114.7713	Jiangxi	CN
+Shishi	T	28.5018	117.9735	Jiangxi	CN
+Shishtavec	T	41.9800	20.6058	Kukës County	AL
+Shisidaogou	T	41.4517	127.9217	Jilin	CN
+Shitan	T	23.1753	113.7858	Guangdong	CN
+Shitan	T	24.1286	112.7638	Guangdong	CN
+Shitan	T	28.1299	115.8380	Jiangxi	CN
+Shitan	T	34.5748	108.3574	Shaanxi	CN
+Shitang	T	25.0749	113.5672	Guangdong	CN
+Shitang	T	28.1142	117.8449	Jiangxi	CN
+Shitang	T	28.2233	119.6656	Zhejiang	CN
+Shitong	T	38.4290	114.5018	Henan	CN
+Shitouhe	T	46.1169	130.8881	Heilongjiang	CN
+Shitouhezi	T	44.8699	128.6852	Heilongjiang	CN
+Shitouzui	T	30.9930	115.7526	Hubei	CN
+Shitun	T	27.3577	118.7526	Fujian	CN
+Shiveegovĭ	T	46.1056	108.6206	Govĭ-Sumber	MN
+Shiwan	T	21.6680	110.5363	Guangdong	CN
+Shiwan	T	23.1399	113.8530	Guangdong	CN
+Shiwang	T	22.5271	111.9283	Guangdong	CN
+Shiwei	T	51.3333	119.9000	Inner Mongolia	CN
+Shixi	T	28.1954	120.2432	Zhejiang	CN
+Shixi	T	28.7400	114.9096	Jiangxi	CN
+Shixi	T	28.8391	107.1175	Guizhou	CN
+Shixia	T	27.6731	116.9021	Jiangxi	CN
+Shixian	T	43.0833	129.7667	Jilin	CN
+Shixiang	T	29.6879	120.0850	Zhejiang	CN
+Shixiang	T	35.8331	102.5403	Qinghai	CN
+Shiyan	T	22.6859	113.9412	Guangdong	CN
+Shiyan	T	32.7225	120.1832	Jiangsu	CN
+Shiyan	T	44.1767	129.3354	Heilongjiang	CN
+Shiyang	T	25.7522	112.2344	Hunan	CN
+Shiyang	T	27.3684	119.8967	Zhejiang	CN
+Shiyang	T	27.8528	119.8602	Zhejiang	CN
+Shiyang	T	31.9500	118.2750	Anhui	CN
+Shiyaogou	T	41.2878	113.0703	Inner Mongolia	CN
+Shiye	T	32.2138	119.3036	Jiangsu	CN
+Shiyuan	T	35.7527	102.8073	Qinghai	CN
+Shiyuetian	T	19.3287	108.9489	Hainan	CN
+Shiyun	T	18.9948	109.6008	Hainan	CN
+Shizhen	T	28.8543	116.9662	Jiangxi	CN
+Shizheng	T	24.5154	115.8268	Guangdong	CN
+Shizhong	T	47.5260	125.9602	Heilongjiang	CN
+Shizhu	T	28.8457	120.0960	Zhejiang	CN
+Shizhuang	T	31.9184	120.0246	Jiangsu	CN
+Shizhuang	T	32.1470	120.5175	Jiangsu	CN
+Shizi	T	25.7628	112.1194	Hunan	CN
+Shizi	T	29.6028	115.8362	Jiangxi	CN
+Shizi	T	30.1129	108.0488	Chongqing	CN
+Shizi	T	30.3875	115.6034	Hubei	CN
+Shizi	T	30.9806	119.1281	Anhui	CN
+Shiziba	T	27.9796	104.1806	Yunnan	CN
+Shizijie	T	40.0619	122.4890	Liaoning	CN
+Shizikeng	T	24.0864	115.4033	Guangdong	CN
+Shizikou	T	29.9872	112.0130	Hubei	CN
+Shiziling	T	21.8888	110.8222	Guangdong	CN
+Shiziqiao	T	28.9796	110.0686	Hunan	CN
+Shizishan	T	30.4857	114.3292	Hubei	CN
+Shizong	T	32.1930	121.1216	Jiangsu	CN
+Shizui	T	23.6177	112.1586	Guangdong	CN
+Shiḩan as Suflá	T	17.7700	52.4892	Al-Mahrah	YE
+Shi’ao	T	29.0028	114.1867	Jiangxi	CN
+Shi’erdaogou	T	41.4644	127.5444	Jilin	CN
+Shīn	T	34.7786	36.4237	Homs	SY
+Shīr Gāh	T	36.2987	52.8902	Mazandaran	IR
+Loch Shiel	s	56.7833	-5.5833	Highland, Skottland	GB
+Loch Shin	s	58.1000	-4.5667	Highland, Skottland	GB
+Lough Shindilla	s	53.4500	-9.5667	County Galway, Connacht	IE
+Lough Shivnagh	s	54.5569	-7.9814	County Donegal, Ulster	IE
+Lough Shivnagh	s	54.7689	-8.2003	County Donegal, Ulster	IE
+River Shiel	a	56.7500	-5.7833	Highland, Skottland	GB
+River Shiel	a	57.1680	-5.3000	Highland, Skottland	GB
+River Shin	a	57.9354	-4.4132	Highland, Skottland	GB
+River Shira	a	56.2489	-5.0438	Argyll and Bute, Skottland	GB
+Shibdon Pond	s	54.9595	-1.6952	England	GB
+Shiel Burn	a	57.5333	-2.8167	Moray, Skottland	GB
+Shilver Burn	a	57.1926	-2.0883	Aberdeen City, Skottland	GB
+Shinan Lough	s	53.9892	-6.9200	An Cabhán, Ulster	IE
+Shinnel Water	a	55.2167	-3.8333	Skottland	GB
+Shipa	a	43.2667	25.8833	Veliko Tarnovo	BG
+Shipkovichka Reka	a	42.6224	22.5285	Pernik	BG
+Shirine	a	43.1776	23.1557	Montana	BG
+Shirmers Burn	a	55.0333	-4.1000	Skottland	GB
+Shirok Dol	a	42.9676	22.8631	Sofijska oblast	BG
+Shirokolashka Reka	a	41.7223	24.4230	Smolyan	BG
+Shirov Dol	a	41.4994	25.5104	Kardzhali	BG
+Shisten	a	51.0801	28.7657	Zhytomyr Oblast	UA
+Shiven River	a	53.5000	-8.2833		IE
+Shiven River	a	53.5167	-8.4500	County Galway, Connacht	IE

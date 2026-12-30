@@ -1,0 +1,81 @@
+Sörforsa	T	61.7174	16.9823	Hudiksvalls kommun	SE	1581
+Sörfors	T	63.8742	20.0327	Umeå kommun	SE
+Sörfabäcken	a	60.7500	16.4333	Gävleborg	SE
+Sörfallegölen	s	58.0499	15.8585	Oppeby, Kinda kommun	SE
+Sörfallsbäcken	a	60.0316	14.7933	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sörfjärden	s	59.3846	16.8407	Jäder, Strängnäs kommun	SE
+Sörfjärden	s	59.4013	16.8150	Jäder, Eskilstuna kommun	SE
+Sörfjärden	s	60.5855	17.6102	Älvkarleby, Tierps kommun	SE
+Sörfjärden	s	61.4221	17.1156	Enånger, Hudiksvalls kommun	SE
+Sörfjärden	s	63.7069	20.8888	Holmön, Umeå kommun	SE
+Sörfjärden	s	64.0627	20.9339	Bygdeå, Robertsfors kommun	SE
+Sörfjärden	s	64.6692	21.2308	Bureå, Skellefteå kommun	SE
+Sörfjärden	s	65.6201	22.2456	Nederluleå, Luleå kommun	SE
+Sörfjärden	s	65.9155	17.7316	Arjeplog, Arjeplogs kommun	SE
+Sörflagen	s	58.3362	16.9330	Sankt Anna, Söderköpings kommun	SE
+Sörflugen	s	61.5881	15.4362	Ovanåker, Ovanåkers kommun	SE
+Sörflugtjärnen	s	61.5885	15.4425	Ovanåker, Ovanåkers kommun	SE
+Sörflärken	s	62.8438	17.9599	Nora, Kramfors kommun	SE
+Sörforsen	a	64.5266	16.7386	Vilhelmina kommun	SE
+Sörforsen	a	65.8510	22.2789	Råneå, Luleå kommun	SE
+Sørfallgrovi	a	60.9075	7.0281	Aurland, Vestland fylke	NO
+Sørfjelldalstjørna	s	63.8194	9.7861	Ørland, Trøndelag fylke	NO
+Sørfjelltjønna	s	68.2215	13.7630	Vestvågøy, Nordland fylke	NO
+Sørfjelltjønnan	s	65.4458	12.7590	Brønnøy, Nordland fylke	NO
+Sørfjordelva	a	66.4424	13.2459	Rødøy, Nordland fylke	NO
+Sørfjordelva	a	67.5787	15.8883	Sørfold, Nordland fylke	NO
+Sørfjordelva	a	71.0303	27.8090	Gamvik, Finnmark fylke	NO
+Sørfjorden	s	58.7859	8.8385	Vegårshei, Agder fylke	NO
+Sørfjordvatnet	s	66.4403	13.2304	Rødøy, Nordland fylke	NO
+Sørfjordvatnet	s	67.5668	15.9164	Sørfold, Nordland fylke	NO
+Sørfjordvatnet,in	s	70.7266	27.3288	Lebesby, Finnmark fylke	NO
+Sørfjordvatnet,nedre	s	68.0634	16.6443	Hamarøy, Nordland fylke	NO
+Sørfjordvatnet,yt	s	70.7355	27.3481	Lebesby, Finnmark fylke	NO
+Sørfjordvatnet,øvre	s	68.0543	16.6431	Hamarøy, Nordland fylke	NO
+Södra Sörflärke	o	63.4709	17.9122	Anundsjö, Örnsköldsviks kommun	SE
+Sörfall	o	57.9531	15.9611	Hycklinge, Kinda kommun	SE
+Sörfall	o	58.0529	15.8499	Oppeby, Kinda kommun	SE
+Sörfalla	o	58.5997	14.5099	Undenäs, Karlsborgs kommun	SE
+Sörfalla	o	58.6423	14.5764	Undenäs, Karlsborgs kommun	SE
+Sörfalla	o	58.9730	15.8016	Skedevi, Finspångs kommun	SE
+Sörfallet	o	58.1793	15.9117	Åtvid, Åtvidabergs kommun	SE
+Sörfallsskogen	o	58.7227	14.2929	Älgarås, Töreboda kommun	SE
+Sörfennsta	o	59.4034	16.2182	Torpa, Kungsörs kommun	SE
+Sörfjolsta	o	62.2752	17.0705	Sundsvalls kommun	SE
+Sörfjärden	o	62.0279	17.4179	Gnarp, Nordanstigs kommun	SE
+Sörfjärden	o	64.0639	20.9588	Bygdeå, Robertsfors kommun	SE
+Sörfjärden	o	64.2417	21.1643	Nysätra, Robertsfors kommun	SE
+Sörfly	o	61.2554	16.5184	Hanebo, Bollnäs kommun	SE
+Sörflärke	o	63.3000	19.0667	Örnsköldsviks kommun	SE
+Sörflärke	o	63.4810	17.9345	Anundsjö, Örnsköldsviks kommun	SE
+Sörfors	o	62.2850	17.0313	Attmar, Sundsvalls kommun	SE
+Sörfors	o	64.0303	19.0941	Bjurholm, Bjurholms kommun	SE
+Sörfors	o	64.1253	20.6112	Bygdeå, Robertsfors kommun	SE
+Sörfors	o	64.1487	19.3942	Degerfors, Vindelns kommun	SE
+Sörfors	o	64.1752	19.4712	Degerfors, Vindelns kommun	SE
+Sörfors	o	64.6167	15.4667	Dorotea kommun	SE
+Sörfors gård	o	62.2914	17.0606	Attmar, Sundsvalls kommun	SE
+Sörfäbodarna	o	60.9177	16.9731	Hamrånge, Gävle kommun	SE
+Sörfäboden	o	60.6689	16.2263	Svärdsjö, Falu kommun	SE
+Sørfinnset	o	66.9779	13.9831	Gildeskål, Nordland fylke	NO
+Sørfjord	o	69.5877	18.2863	Tromsø, Troms fylke	NO
+Sørfjorden	o	66.4899	13.2911	Rødøy, Nordland fylke	NO
+Sørfjorden	o	68.7031	15.7014	Sortland, Nordland fylke	NO
+Sørfjordmo	o	67.5770	15.8863	Sørfold, Nordland fylke	NO
+Sørfossbogen	o	69.0959	18.1923	Sørreisa, Troms fylke	NO
+Sørfugløy	o	67.0560	13.7789	Gildeskål, Nordland fylke	NO
+Sörfjärden	v	59.4062	16.8335	Fogdö, Strängnäs kommun	SE
+Sörfjärden	v	59.4298	16.7831	Helgarö, Strängnäs kommun	SE
+Sörfjärden	v	60.5785	17.6151	Västland, Tierps kommun	SE
+Sörfjärden	v	61.0459	17.1566	Hamrånge, Gävle kommun	SE
+Sörfjärden	v	61.4236	17.1293	Enånger, Hudiksvalls kommun	SE
+Sörfjärden	v	61.9520	17.3443	Jättendal, Nordanstigs kommun	SE
+Sörfjärden	v	62.0229	17.4330	Gnarp, Nordanstigs kommun	SE
+Sörfjärden	v	63.8121	20.6858	Sävar, Umeå kommun	SE
+Sörfjärden	v	64.2399	21.1698	Nysätra, Robertsfors kommun	SE
+Sörfjärden	v	64.6753	21.2275	Skellefteå kommun	SE
+Sörfjärden	v	65.3120	21.4729	Piteå kommun	SE
+Sörfjärden	v	65.6217	22.2536	Nederluleå, Luleå kommun	SE
+Sörflagen	v	58.3764	16.9163	Sankt Anna, Söderköpings kommun	SE
+Sörflagen	v	58.3998	16.8859	Sankt Anna, Söderköpings kommun	SE
+Sörforsen	v	63.8724	20.0543	Umeå kommun	SE

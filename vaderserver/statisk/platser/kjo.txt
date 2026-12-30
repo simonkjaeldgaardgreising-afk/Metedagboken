@@ -1,0 +1,289 @@
+Kjøpsvik	T	68.0970	16.3742	Nordland fylke	NO	960
+Kjøllefjord	T	70.9457	27.3465	Finnmark fylke	NO	945
+Kjolen	s	61.5374	17.3767	Hudiksvall, Hudiksvalls kommun	SE
+Kjösen	s	61.6333	16.9500	Gävleborg	SE
+Västra Kjolsjön	s	63.6167	12.7333	Jämtland	SE
+Östra Kjolsjön	s	63.5833	12.8000	Jämtland	SE
+Kjolgumbekken	a	64.6272	12.3727	Høylandet, Trøndelag fylke	NO
+Kjolgumtjørna	s	64.6129	12.3971	Høylandet, Trøndelag fylke	NO
+Kjolstjern	s	58.7140	8.7620	Vegårshei, Agder fylke	NO
+Kjommetjørni	s	59.9814	9.4210	Rollag, Buskerud	NO
+Kjondalsbekken	a	61.8954	9.5610	Sel, Innlandet fylke	NO
+Kjondalsbekken,s	a	61.8782	9.6161	Sel, Innlandet fylke	NO
+Kjonåstjenn	s	58.7568	9.0970	Risør, Agder fylke	NO
+Kjorlsjokka	a	68.3095	16.6419	Narvik, Nordland fylke	NO
+Kjosar Vand	s	59.9539	9.5737	Flesberg, Buskerud	NO
+Kjosbekken	a	60.1540	11.0850	Ullensaker, Akershus fylke	NO
+Kjosebekken	a	59.5825	11.0614	Indre Østfold, Østfold fylke	NO
+Kjoselva	a	68.0052	15.6561	Hamarøy, Nordland fylke	NO
+Kjoselva	a	69.2094	18.1429	Senja, Troms fylke	NO
+Kjoselva	a	69.3803	19.2168	Balsfjord, Troms fylke	NO
+Kjoselva	a	69.4058	18.0070	Senja, Troms fylke	NO
+Kjoselva	a	69.4830	17.4902	Senja, Troms fylke	NO
+Kjoselva	a	69.5727	19.1379	Tromsø, Troms fylke	NO
+Kjoselva	a	69.6876	18.7635	Tromsø, Troms fylke	NO
+Kjoselva	a	69.7325	19.1499	Tromsø, Troms fylke	NO
+Kjoselva	a	69.8354	18.8037	Tromsø, Troms fylke	NO
+Kjoselva	a	69.9312	19.4699	Karlsøy, Troms fylke	NO
+Kjoselva	a	70.0721	18.9463	Karlsøy, Troms fylke	NO
+Kjoselvvatnet	s	69.7195	19.1381	Tromsø, Troms fylke	NO
+Kjosen	a	70.2289	20.6744	Skjervøy, Troms fylke	NO
+Kjosen	a	70.4793	28.3759	Tana, Finnmark fylke	NO
+Kjosen	s	60.0039	5.0897	Austevoll, Vestland fylke	NO
+Kjosen	s	68.8581	18.1873	Bardu, Troms fylke	NO
+Kjosetjønn	s	58.1027	7.8736	Kristiansand, Agder fylke	NO
+Kjosevasstjørnin	s	58.7711	7.6289	Åseral, Agder fylke	NO
+Kjosevatn	s	58.7519	7.6440	Åseral, Agder fylke	NO
+Kjoshellevatnet	s	60.3469	6.0964	Kvam, Vestland fylke	NO
+Kjosneselva	a	69.0980	19.0526	Målselv, Troms fylke	NO
+Kjosstaultjønn	s	59.6037	8.2876	Seljord, Telemark fylke	NO
+Kjostjern	s	60.1996	9.8585	Ringerike, Buskerud	NO
+Kjostjønna	s	68.1445	15.9713	Hamarøy, Nordland fylke	NO
+Kjostjøynne	s	62.0043	7.6311	Skjåk, Innlandet fylke	NO
+Kjosvatnet	s	58.6703	7.9995	Froland, Agder fylke	NO
+Kjosvatnet	s	69.1885	19.1942	Balsfjord, Troms fylke	NO
+Kjosvatnet	s	70.7984	28.1103	Gamvik, Finnmark fylke	NO
+Kjóavatn	s	65.5250	-23.9667	Västfjordarna	IS
+Kjøadalstjørni	s	61.2930	7.3675	Luster, Vestland fylke	NO
+Kjøagjeli	a	61.2814	7.3579	Luster, Vestland fylke	NO
+Kjøbekken	a	68.6465	18.2407	Bardu, Troms fylke	NO
+Kjødna i Grånekjerran	s	58.4487	7.4386	Lyngdal, Agder fylke	NO
+Kjødnebekken	a	58.2880	7.2699	Lyngdal, Agder fylke	NO
+Kjødnesgrovi	a	60.9320	6.8657	Aurland, Vestland fylke	NO
+Kjødnå	s	58.2727	7.3056	Lyngdal, Agder fylke	NO
+Kjøelva	a	68.5992	14.8997	Hadsel, Nordland fylke	NO
+Kjøelva	a	69.8277	21.1295	Nordreisa, Troms fylke	NO
+Kjøetjønna	s	61.4766	9.8702	Sør-Fron, Innlandet fylke	NO
+Kjøhølen	s	60.1406	6.0159	Kvinnherad, Vestland fylke	NO
+Kjøkentjørnin	s	64.8854	12.0154	Nærøysund, Trøndelag fylke	NO
+Kjøkkenbuktelva	a	65.9273	13.9256	Hemnes, Nordland fylke	NO
+Kjølabekken	a	62.9006	7.5400	Hustadvika, Møre og Romsdal	NO
+Kjølasjøen	s	59.2064	11.4322	Halden, Østfold fylke	NO
+Kjølatjednet	s	61.1410	9.2897	Øystre Slidre, Innlandet fylke	NO
+Kjølavatnet	s	61.2449	9.0964	Øystre Slidre, Innlandet fylke	NO
+Kjølavatnet	s	62.8830	7.5418	Hustadvika, Møre og Romsdal	NO
+Kjølaåne	a	61.1428	9.3099	Øystre Slidre, Innlandet fylke	NO
+Kjølbekken	a	59.1951	11.4586	Halden, Østfold fylke	NO
+Kjølbekken	a	60.7237	11.5385	Løten, Innlandet fylke	NO
+Kjølbekken	a	61.2177	12.6385	Trysil, Innlandet fylke	NO
+Kjølbekken	a	62.0100	10.7003	Alvdal, Innlandet fylke	NO
+Kjølbekken	a	62.7910	9.5789	Rennebu, Trøndelag fylke	NO
+Kjølbekken	a	63.0040	10.8284	Midtre Gauldal, Trøndelag fylke	NO
+Kjølbekken	a	63.0061	10.6928	Midtre Gauldal, Trøndelag fylke	NO
+Kjølbekken	a	63.2607	10.1633	Skaun, Trøndelag fylke	NO
+Kjølbekken	a	63.5323	11.9207	Meråker, Trøndelag fylke	NO
+Kjølbekken	a	63.7506	9.7257	Ørland, Trøndelag fylke	NO
+Kjølbekken	a	64.2296	11.4483	Namsos, Trøndelag fylke	NO
+Kjølbekken	a	65.8608	13.2084	Vefsn, Nordland fylke	NO
+Kjølbergsbekken	a	61.0485	12.1501	Våler, Innlandet fylke	NO
+Kjølbergtjerna	s	61.0254	12.1410	Våler, Innlandet fylke	NO
+Kjølbubekken	a	59.5201	9.4212	Midt-Telemark, Telemark fylke	NO
+Kjøldalsbekken	a	60.4824	9.3055	Flå, Buskerud	NO
+Kjøldalsbekken	a	62.9094	10.1868	Midtre Gauldal, Trøndelag fylke	NO
+Kjøldgruvbekken	a	62.1462	10.9886	Tynset, Innlandet fylke	NO
+Kjølelva	a	62.9041	7.5199	Hustadvika, Møre og Romsdal	NO
+Kjølen	s	61.1374	9.3119	Øystre Slidre, Innlandet fylke	NO
+Kjølen,søre	s	61.2489	9.1174	Øystre Slidre, Innlandet fylke	NO
+Kjøleva	a	69.0074	15.1384	Øksnes, Nordland fylke	NO
+Kjølevassbekken	a	60.0197	9.0491	Rollag, Buskerud	NO
+Kjølevatnet,nordre	s	60.0097	9.0397	Rollag, Buskerud	NO
+Kjølevatnet,s	s	59.9988	9.0397	Rollag, Buskerud	NO
+Kjølevatni	s	60.3278	6.7438	Ullensvang, Vestland fylke	NO
+Kjølgtjønnbekken	a	64.6073	12.4033	Høylandet, Trøndelag fylke	NO
+Kjølibekken	a	62.8273	11.6420	Holtålen, Trøndelag fylke	NO
+Kjølitjørna	s	62.6601	11.1426	Røros, Trøndelag fylke	NO
+Kjøljua	a	60.9167	10.0667	Nordre Land, Innlandet fylke	NO
+Kjølkrovatnet	s	70.0524	19.1903	Karlsøy, Troms fylke	NO
+Kjøllandsvatnet	s	58.5797	5.8983	Bjerkreim, Rogaland fylke	NO
+Kjøllbekken	a	61.3983	10.5694	Øyer, Innlandet fylke	NO
+Kjøllbekken	a	63.0534	11.7043	Tydal, Trøndelag fylke	NO
+Kjøllbekken	a	68.8497	19.5679	Målselv, Troms fylke	NO
+Kjølldalsbekken	a	62.0952	10.5285	Alvdal, Innlandet fylke	NO
+Kjøllåsbekken	a	61.3754	10.4462	Øyer, Innlandet fylke	NO
+Kjølmyrbekken	a	60.3876	12.1274	Grue, Innlandet fylke	NO
+Kjølo	a	60.3051	6.7478	Ullensvang, Vestland fylke	NO
+Kjølo	a	60.4351	6.1610	Kvam, Vestland fylke	NO
+Kjølpåsbekken	a	64.1091	11.7151	Steinkjer, Trøndelag fylke	NO
+Kjølsalkjelda	a	61.4094	12.2754	Trysil, Innlandet fylke	NO
+Kjølsetsætertjennet	s	60.4570	11.8446	Grue, Innlandet fylke	NO
+Kjølsjøbekken	a	61.7385	10.8915	Stor-Elvdal, Innlandet fylke	NO
+Kjølsjøen	s	60.9306	9.9143	Nordre Land, Innlandet fylke	NO
+Kjølsjøen	s	61.7425	10.8776	Stor-Elvdal, Innlandet fylke	NO
+Kjølspytten	s	58.4367	7.0777	Kvinesdal, Agder fylke	NO
+Kjølstadelva	a	64.7209	12.3738	Høylandet, Trøndelag fylke	NO
+Kjøltjennet	s	60.5050	11.4358	Nord-Odal, Innlandet fylke	NO
+Kjøltjern	s	60.4190	9.9225	Ringerike, Buskerud	NO
+Kjøltjernbekken	a	59.9971	11.6061	Aurskog-Høland, Akershus fylke	NO
+Kjøltjerndumpa	s	60.1707	11.1435	Ullensaker, Akershus fylke	NO
+Kjøltjernet	s	60.5873	11.6087	Stange, Innlandet fylke	NO
+Kjøltjernet	s	60.8799	12.1386	Våler, Innlandet fylke	NO
+Kjøltjødna	s	58.5259	7.0114	Kvinesdal, Agder fylke	NO
+Kjøltjønn	s	59.3576	9.0488	Nome, Telemark fylke	NO
+Kjøltjønna	s	63.1784	9.5168	Orkland, Trøndelag fylke	NO
+Kjøltjønna	s	63.2656	8.7280	Aure, Møre og Romsdal	NO
+Kjøltjønna	s	66.0352	13.6121	Vefsn, Nordland fylke	NO
+Kjøltjønnene	s	63.2713	8.7229	Aure, Møre og Romsdal	NO
+Kjøltjørna	s	62.0036	10.7725	Alvdal, Innlandet fylke	NO
+Kjøltjørnbekken	a	61.9957	10.7920	Alvdal, Innlandet fylke	NO
+Kjølvannet	s	69.7537	21.9882	Kvænangen, Troms fylke	NO
+Kjølvannet (Storsjøen)	s	59.1964	11.4082	Halden, Østfold fylke	NO
+Kjølvatna	s	67.9146	13.0126	Moskenes, Nordland fylke	NO
+Kjølvatnet	s	63.2442	10.1359	Skaun, Trøndelag fylke	NO
+Kjølvatnet	s	63.4890	9.6961	Orkland, Trøndelag fylke	NO
+Kjølvatnet	s	64.2689	10.6892	Osen, Trøndelag fylke	NO
+Kjølvatnet	s	66.6615	14.1297	Rana, Nordland fylke	NO
+Kjølvatnet	s	69.0026	15.1162	Øksnes, Nordland fylke	NO
+Kjølvatnet	s	70.0368	19.1645	Karlsøy, Troms fylke	NO
+Kjølåkerbekken	a	64.1363	10.6746	Åfjord, Trøndelag fylke	NO
+Kjølåsvatnet	s	59.9509	9.5116	Flesberg, Buskerud	NO
+Kjømmeåi	a	59.9717	9.3438	Rollag, Buskerud	NO
+Kjøndalbekken	a	59.0600	10.1001	Larvik, Vestfold fylke	NO
+Kjøndaltjønna	s	59.0703	10.0996	Larvik, Vestfold fylke	NO
+Kjønestjørn	s	59.2427	7.6517	Valle, Agder fylke	NO
+Kjønna	s	58.2672	7.8078	Vennesla, Agder fylke	NO
+Kjønna	s	58.4332	7.7333	Vennesla, Agder fylke	NO
+Kjønna	s	68.3773	17.5963	Narvik, Nordland fylke	NO
+Kjønna	s	70.6494	23.6520	Hammerfest, Finnmark fylke	NO
+Kjønnbekk	a	59.4415	9.9400	Larvik, Vestfold fylke	NO
+Kjønnbekken	a	58.5532	7.0281	Kvinesdal, Agder fylke	NO
+Kjønnerødvannet	s	59.3835	10.1671	Tønsberg, Vestfold fylke	NO
+Kjønnesvikvatn	s	59.3434	7.6589	Tokke, Telemark fylke	NO
+Kjønnesvikåi	a	59.3417	7.6171	Tokke, Telemark fylke	NO
+Kjønnlitjørna	s	63.2757	9.6951	Orkland, Trøndelag fylke	NO
+Kjønstadputten	s	60.2203	10.8980	Nannestad, Akershus fylke	NO
+Kjønsvikelva	a	63.3474	9.1019	Heim, Trøndelag fylke	NO
+Kjønsvikvatnet	s	63.3459	9.0846	Heim, Trøndelag fylke	NO
+Kjøotjednet	s	60.8585	9.7901	Nordre Land, Innlandet fylke	NO
+Kjøpangertjønne	s	61.8154	9.1185	Vågå, Innlandet fylke	NO
+Kjøpstadbekken	a	59.3040	7.6979	Valle, Agder fylke	NO
+Kjøpstadtjørn	s	59.3106	7.7003	Valle, Agder fylke	NO
+Kjøpstadvatnet	s	62.5478	7.0852	Vestnes, Møre og Romsdal	NO
+Kjøpsvikvatnet	s	68.1075	16.3524	Narvik, Nordland fylke	NO
+Kjøpvatn	s	59.3098	7.7826	Fyresdal, Telemark fylke	NO
+Kjørbekkdalelva	a	68.3684	16.8481	Narvik, Nordland fylke	NO
+Kjørbekken	a	61.3403	9.2732	Sør-Fron, Innlandet fylke	NO
+Kjørdalsbekken	a	66.0862	13.7990	Hemnes, Nordland fylke	NO
+Kjørdalstjønne	s	62.1120	10.0687	Folldal, Innlandet fylke	NO
+Kjøreldgrova	a	62.6923	7.6301	Rauma, Møre og Romsdal	NO
+Kjørelva	a	63.4205	9.9458	Orkland, Trøndelag fylke	NO
+Kjøremsvatnet	s	63.8872	10.0001	Åfjord, Trøndelag fylke	NO
+Kjøreslåka	a	70.1242	30.1876	Vadsø, Finnmark fylke	NO
+Kjørhaugvatnet	s	66.7648	13.3396	Meløy, Nordland fylke	NO
+Kjørildalsvatnet	s	63.4968	8.8597	Hitra, Trøndelag fylke	NO
+Kjøringsvatnet	s	64.8904	12.2452	Nærøysund, Trøndelag fylke	NO
+Kjørisvatnan	s	68.0708	17.6822	Narvik, Nordland fylke	NO
+Kjørisvatnet,nedre	s	68.0774	17.6566	Narvik, Nordland fylke	NO
+Kjørkbybekken	a	63.4423	11.6529	Meråker, Trøndelag fylke	NO
+Kjørkbytjønna	s	63.4439	11.6546	Meråker, Trøndelag fylke	NO
+Kjørkerotjenn	s	60.0188	9.5466	Sigdal, Buskerud	NO
+Kjørketjønn	s	58.1555	7.6447	Lindesnes, Agder fylke	NO
+Kjørketjønn	s	58.3484	8.1006	Birkenes, Agder fylke	NO
+Kjørketjørn	s	58.6409	8.3202	Froland, Agder fylke	NO
+Kjørkjelona	s	61.5806	9.4061	Nord-Fron, Innlandet fylke	NO
+Kjørkjestavatnet	s	58.8142	6.1028	Gjesdal, Rogaland fylke	NO
+Kjørkjevatnet	s	59.8757	9.2586	Flesberg, Buskerud	NO
+Kjørkjiknatt-tjednet	s	60.9612	9.5027	Nord-Aurdal, Innlandet fylke	NO
+Kjørkveitjennene	s	58.7351	8.9066	Vegårshei, Agder fylke	NO
+Kjørli	a	60.9962	7.7119	Lærdal, Vestland fylke	NO
+Kjørligrovi	a	61.0006	7.6980	Lærdal, Vestland fylke	NO
+Kjørmotjørnan	s	58.5483	6.4343	Lund, Rogaland fylke	NO
+Kjørneselva	a	69.5284	19.1990	Tromsø, Troms fylke	NO
+Kjørobekken	a	61.0825	9.4549	Etnedal, Innlandet fylke	NO
+Kjørrabekken	a	66.5422	15.0265	Rana, Nordland fylke	NO
+Kjørrbekken	a	68.9387	15.5668	Andøy, Nordland fylke	NO
+Kjørrkleivvatnet	s	58.1964	6.7256	Farsund, Agder fylke	NO
+Kjørrlauken	a	68.4935	16.9018	Evenes, Nordland fylke	NO
+Kjørrvatnet	s	58.5940	6.1575	Bjerkreim, Rogaland fylke	NO
+Kjørsetdalen	a	62.3582	7.3801	Fjord, Møre og Romsdal	NO
+Kjørsetelva	a	62.3569	7.3584	Fjord, Møre og Romsdal	NO
+Kjørskardtjørna	s	64.4396	13.2417	Lierne, Trøndelag fylke	NO
+Kjørskedaltjørna	s	58.3858	6.5063	Sokndal, Rogaland fylke	NO
+Kjørsletjenn	s	60.1780	9.4610	Sigdal, Buskerud	NO
+Kjørsletjern	s	60.3565	10.3058	Jevnaker, Akershus fylke	NO
+Kjørsletjørn	s	58.3655	6.1765	Sokndal, Rogaland fylke	NO
+Kjørstadelva	a	59.5777	9.7259	Kongsberg, Buskerud	NO
+Kjørstadvatnet	s	63.4464	8.3879	Hitra, Trøndelag fylke	NO
+Kjørstadvatnet	s	68.6391	14.9581	Hadsel, Nordland fylke	NO
+Kjørtjønne	s	62.1131	10.0668	Folldal, Innlandet fylke	NO
+Kjørull	s	58.9624	8.5679	Nissedal, Telemark fylke	NO
+Kjørvatnet	s	68.7682	14.9923	Øksnes, Nordland fylke	NO
+Kjørvebekken	a	58.1528	7.8231	Kristiansand, Agder fylke	NO
+Kjørvegrøsttjønnan	s	61.9716	11.9851	Engerdal, Innlandet fylke	NO
+Kjørylldals-bekken	a	63.3227	9.4429	Trøndelag fylke	NO
+Kjøråa	a	62.0594	12.0028	Engerdal, Innlandet fylke	NO
+Kjørågelva	a	66.7752	13.3283	Meløy, Nordland fylke	NO
+Kjøråsøvja	s	64.0156	12.1600	Steinkjer, Trøndelag fylke	NO
+Kjøsbekken	a	63.1555	9.9092	Melhus, Trøndelag fylke	NO
+Kjøsketømmerputten	s	60.5697	11.1015	Østre Toten, Innlandet fylke	NO
+Kjøsnesbekken	a	63.1840	10.8838	Selbu, Trøndelag fylke	NO
+Kjøsnesfjorden	s	61.5400	6.5294	Sunnfjord, Vestland fylke	NO
+Kjøstveittjørna	s	58.1884	8.2406	Lillesand, Agder fylke	NO
+Kjøsvatnet	s	63.4958	9.2271	Hitra, Trøndelag fylke	NO
+Kjøsvikelva	a	65.2840	12.2520	Sømna, Nordland fylke	NO
+Kjøtaelva	a	61.7527	5.9604	Gloppen, Vestland fylke	NO
+Kjøtaåi	a	59.5686	8.6291	Seljord, Telemark fylke	NO
+Kjøtbekken	a	59.9588	6.9660	Ullensvang, Vestland fylke	NO
+Kjøthellergrovi	a	61.0118	7.6958	Lærdal, Vestland fylke	NO
+Kjøtjørna	s	61.3428	4.9421	Askvoll, Vestland fylke	NO
+Kjøtjørna	s	68.3662	15.3841	Lødingen, Nordland fylke	NO
+Kjøtlo	a	60.5889	6.4855	Voss, Vestland fylke	NO
+Kjøtrødsbekken	a	62.8338	10.3471	Midtre Gauldal, Trøndelag fylke	NO
+Kjøtrødstjørna	s	62.8330	10.3453	Midtre Gauldal, Trøndelag fylke	NO
+Kjøtvikvatnet	s	70.8361	23.3519	Hammerfest, Finnmark fylke	NO
+Kjøtåa	a	62.4625	8.2764	Molde, Møre og Romsdal	NO
+Kjøtåi	a	59.5592	8.6001	Seljord, Telemark fylke	NO
+Kjøtåvatnet	s	62.4925	8.2546	Molde, Møre og Romsdal	NO
+Kjøvdalsvatnet	s	62.6296	7.9421	Molde, Møre og Romsdal	NO
+Kjøvetjørn	s	59.7954	9.1982	Notodden, Telemark fylke	NO
+Kjøvrustbekken	a	62.1178	9.9162	Folldal, Innlandet fylke	NO
+Kjøvskardvatnet	s	62.6181	7.9190	Molde, Møre og Romsdal	NO
+Kjøyabekken	a	59.7528	10.7032	Frogn, Akershus fylke	NO
+Kjøytabekken	a	59.7054	9.5766	Kongsberg, Buskerud	NO
+Kjøytebekken	a	58.5974	7.6607	Evje og Hornnes, Agder fylke	NO
+Kjøyttjørna	s	64.4314	13.9464	Lierne, Trøndelag fylke	NO
+Øvre Kjøltjørna	s	63.2694	8.7173	Aure, Møre og Romsdal	NO
+Kjortlinge	o	58.6152	16.4560	Östra Stenby, Norrköpings kommun	SE
+Östra Kjoland	o	63.5833	12.8333	Åre kommun	SE
+Kjoltan	o	67.0500	14.9833	Bodø, Nordland fylke	NO
+Kjomme	o	59.9667	9.3167	Rollag, Buskerud	NO
+Kjonevollen	o	59.3913	10.1170	Vestfold fylke	NO
+Kjos	o	59.5833	11.0667	Indre Østfold, Østfold fylke	NO
+Kjos	o	60.1500	11.0833	Ullensaker, Akershus fylke	NO
+Kjose	o	59.1068	9.9195	Larvik, Vestfold fylke	NO
+Kjøde	o	62.0038	5.4518	Stad, Vestland fylke	NO
+Kjøkkelvik	o	60.3893	5.2299	Bergen, Vestland fylke	NO
+Kjølebrønn	o	58.8311	9.2751	Kragerø, Telemark fylke	NO
+Kjølevik	o	59.1085	5.9559	Strand, Rogaland fylke	NO
+Kjølhaug	o	62.1167	10.5667	Alvdal, Innlandet fylke	NO
+Kjøligruva	o	62.8667	11.6167	Holtålen, Trøndelag fylke	NO
+Kjølsberget	o	59.0238	10.1449	Larvik, Vestfold fylke	NO
+Kjølstad	o	59.9500	9.9667	Modum, Buskerud	NO
+Kjølstadløkka	o	59.2411	11.0230	Fredrikstad, Østfold fylke	NO
+Kjønnås	o	61.5492	10.0880	Ringebu, Innlandet fylke	NO
+Kjønnøya	o	58.9411	9.6222	Bamble, Telemark fylke	NO
+Kjønstad	o	63.7667	11.2833	Levanger, Trøndelag fylke	NO
+Kjønsvik	o	63.3500	9.1167	Heim, Trøndelag fylke	NO
+Kjøpmannskjær	o	59.1729	10.3834	Færder, Vestfold fylke	NO
+Kjøpstad	o	67.0680	14.2564	Gildeskål, Nordland fylke	NO
+Kjøra	o	63.4169	9.9603	Orkland, Trøndelag fylke	NO
+Kjørbekkhøgda	o	59.1765	9.6198	Skien, Telemark fylke	NO
+Kjørem	o	61.6667	9.6500	Nord-Fron, Innlandet fylke	NO
+Kjøremsgrendi	o	62.0941	9.0500	Lesja, Innlandet fylke	NO
+Kjørestad	o	58.0906	6.7984	Farsund, Agder fylke	NO
+Kjørholt	o	59.0667	9.6667	Porsgrunn, Telemark fylke	NO
+Kjørkbyen	o	63.4433	11.6479	Meråker, Trøndelag fylke	NO
+Kjørkleiv	o	58.1951	6.7353	Farsund, Agder fylke	NO
+Kjørmo	o	58.5333	6.4833	Lund, Rogaland fylke	NO
+Kjørrvik	o	61.3833	4.9333	Askvoll, Vestland fylke	NO
+Kjørstad	o	58.9500	9.6000	Bamble, Telemark fylke	NO
+Kjørstad	o	68.6667	14.9333	Hadsel, Nordland fylke	NO
+Kjørsvik	o	63.0333	7.6833	Averøy, Møre og Romsdal	NO
+Kjørsvik	o	63.4107	8.7264	Aure, Møre og Romsdal	NO
+Kjørven	o	60.3000	10.5667	Lunner, Akershus fylke	NO
+Kjøsnes	o	63.2086	10.9473	Selbu, Trøndelag fylke	NO
+Kjøsnesvoll	o	63.1833	10.9000	Selbu, Trøndelag fylke	NO
+Kjøvangen	o	59.5378	10.6661	Vestby, Akershus fylke	NO
+Kjøya	o	59.7539	10.7300	Ås, Akershus fylke	NO
+Kjøydevåg	o	58.2388	6.5310	Flekkefjord, Agder fylke	NO
+Kjolsäcken	v	61.9581	17.4823	Jättendal, Nordanstigs kommun	SE
+Kjortelsviken	v	56.0877	15.7806	Torhamn, Karlskrona kommun	SE

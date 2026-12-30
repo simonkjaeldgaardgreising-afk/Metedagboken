@@ -1,0 +1,1555 @@
+Västra Kvarken	S	63.7022	20.6404	flera kommuner	SE
+Västra Silen	S	59.2556	12.1343	flera kommuner	SE
+Västra Ingelstad	T	55.4890	13.1093	Vellinge kommun	SE	824
+Västra Karup	T	56.4103	12.7410	Båstads kommun	SE	552
+Västra Husby	T	58.4831	16.1799	Söderköpings kommun	SE
+Västra Torup	T	56.1419	13.5056	Hässleholms kommun	SE
+Västra Ämtervik	T	59.7269	13.1528	Sunne kommun	SE
+Västra Jerusalem	T	31.7820	35.2196	Jerusalem	IL	400000	West Jerusalem
+Västra Baggböle	T	60.2415	24.9270	Nyland	FI	7001	Länsi-Pakila
+Västra Böle	T	60.1986	24.9231	Nyland	FI	5413	Länsi-Pasila
+Västra Abborrsjön	s	59.9902	12.6142	Gunnarskog, Arvika kommun	SE
+Västra Abborrtjärnen	s	59.7771	13.8862	Brattfors, Filipstads kommun	SE
+Västra Abborrtjärnen	s	60.2224	12.8988	Fryksände, Torsby kommun	SE
+Västra Abborrtjärnen	s	60.2599	13.3415	Norra Ny, Torsby kommun	SE
+Västra Abborrtjärnen	s	61.0241	14.9752	Rättvik, Rättviks kommun	SE
+Västra Abborrtjärnen	s	61.1594	16.6359	Hanebo, Bollnäs kommun	SE
+Västra Abborrtjärnet	s	59.4058	12.3997	Sillerud, Årjängs kommun	SE
+Västra Abborrtjärnet	s	59.7511	11.9356	Skillingmark, Eda kommun	SE
+Västra Abborrträsket	s	65.8365	19.7716	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Abborrvikarna	s	62.3167	12.6000	Jämtland	SE
+Västra Altjärnen	s	61.3386	15.8647	Ovanåker, Ovanåkers kommun	SE
+Västra Appokjaure	s	66.4389	19.8199	Jokkmokk, Jokkmokks kommun	SE
+Västra Arhustjärnen	s	60.7661	13.9470	Malung, Malung-Sälens kommun	SE
+Västra Averåbäcken	a	60.7576	12.9792	Dalby, Torsby kommun	SE
+Västra Baksjön	s	64.6000	14.9500	Jämtland	SE
+Västra Bastutjärnen	s	65.4276	20.9568	Piteå kommun	SE
+Västra Bergtjärnen	s	63.1721	15.1151	Kyrkås, Östersunds kommun	SE
+Västra Björntjärnen	s	59.7365	14.3927	Färnebo, Filipstads kommun	SE
+Västra Björntjärnen	s	63.5788	17.9637	Anundsjö, Örnsköldsviks kommun	SE
+Västra Blanktjärnarna	s	63.1192	12.9119	Undersåker, Åre kommun	SE
+Västra Bläcketjärnet	s	59.7708	11.9554	Skillingmark, Eda kommun	SE
+Västra Blåkölbäcken	a	66.3506	21.5022	Gällivare kommun	SE
+Västra Bodtjärnen	s	63.3015	14.1220	Näskott, Krokoms kommun	SE
+Västra Bodtjärnen	s	65.0811	19.3642	Norsjö kommun	SE
+Västra Borrsjön	s	61.9000	15.1833	Gävleborg	SE
+Västra Bosjön	s	61.2319	16.8156	Söderala, Söderhamns kommun	SE
+Västra Brattmyrtjärnen	s	63.7538	16.3769	Fjällsjö, Strömsunds kommun	SE
+Västra Brattsjön	s	63.5896	17.8145	Anundsjö, Örnsköldsviks kommun	SE
+Västra Brynterudsbäcken	a	58.8520	14.4527	Finnerödja, Laxå kommun	SE
+Västra Brytjärnen	s	60.9397	14.3924	Mora kommun	SE
+Västra Bränntjärnen	s	60.4537	12.6676	Nyskoga, Torsby kommun	SE
+Västra Brännåstjärnen	s	61.9549	16.8370	Delsbo, Hudiksvalls kommun	SE
+Västra Bråtvallstjärnet	s	59.0571	11.7496	Nössemark, Dals-Ed kommun	SE
+Västra Bubäcken	a	60.4442	13.1126	Norra Ny, Torsby kommun	SE
+Västra Bunnertjärnen	s	63.1367	12.5118	Undersåker, Åre kommun	SE
+Västra Bunnran	a	63.2333	12.5333	Jämtland	SE
+Västra Buvattnet	s	59.4409	12.4480	Glava, Arvika kommun	SE
+Västra Buvattnet	s	59.6730	12.2523	Köla, Eda kommun	SE
+Västra Bäckelbergstjärnen	s	60.2810	13.5264	Ekshärad, Hagfors kommun	SE
+Västra Bäcken	a	59.8885	13.4966	Norra Råda, Hagfors kommun	SE
+Västra Bäcklungerbäcken	a	63.6492	14.0342	Offerdal, Krokoms kommun	SE
+Västra Bäcktjärnen	s	63.1097	15.4271	Sundsjö, Bräcke kommun	SE
+Västra Bärtejaure	s	65.9692	16.3987	Sorsele kommun	SE
+Västra Bångbäcken	a	63.6615	13.4316	Kall, Åre kommun	SE
+Västra Båtsasjön	s	65.8995	18.1153	Arjeplog, Arjeplogs kommun	SE
+Västra Dalkarlsån	a	64.1463	20.6128	Bygdeå, Robertsfors kommun	SE
+Västra Dalkarlsån	a	64.2065	20.4929	Bygdeå, Robertsfors kommun	SE
+Västra Dammängsbäcken	a	59.7423	13.6070	Övre Ullerud, Forshaga kommun	SE
+Västra Degermyrbäcken	a	65.0091	20.2568	Jörn, Skellefteå kommun	SE
+Västra Djupbäcken	a	61.0748	13.3869	Transtrand, Malung-Sälens kommun	SE
+Västra Djupbäcken	a	66.1867	23.0695	Överkalix kommun	SE
+Västra Djupedalstjärnen	s	59.5091	14.5324	Karlskoga kommun	SE
+Västra Djuptjärnen	s	60.9247	15.1817	Rättvik, Rättviks kommun	SE
+Västra Djursjötjärnen	s	64.6645	17.3399	Vilhelmina kommun	SE
+Västra Dofsetjärnen	s	60.9127	13.5398	Lima, Malung-Sälens kommun	SE
+Västra Dryvistjärnen	s	60.8140	13.9691	Malung, Malung-Sälens kommun	SE
+Västra Dulpan	s	59.7783	12.7074	Gunnarskog, Arvika kommun	SE
+Västra Dålpekjaure	s	65.6472	18.8698	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Dårejaure	s	65.4564	19.5918	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Ecklingen	s	63.2500	15.4833	Jämtland	SE
+Västra Ekesjön	s	56.3979	14.4844	Kyrkhult, Olofströms kommun	SE
+Västra Ekorrån	a	62.9758	12.2056	Undersåker, Åre kommun	SE
+Västra Fegen	s	57.2240	13.1400	Kalv, Svenljunga kommun	SE
+Västra Fegen	s	57.2392	13.1384	Kalv, Svenljunga kommun	SE
+Västra Femmatjärnen	s	61.5029	15.0093	Hamra, Ljusdals kommun	SE
+Västra Finngårdstjärnen	s	64.6818	13.9387	Frostviken, Strömsunds kommun	SE
+Västra Fiskbäcken	a	61.6638	12.3800	Särna, Älvdalens kommun	SE
+Västra Fisklösen	s	58.8180	14.7582	Askersund, Askersunds kommun	SE
+Västra Fisksjön	s	63.1042	15.5078	Stugun, Ragunda kommun	SE
+Västra Fisktjärnen	s	61.6311	12.3827	Särna, Älvdalens kommun	SE
+Västra Fisktjärnen	s	63.9073	14.1617	Hotagen, Krokoms kommun	SE
+Västra Fiskuträsket	s	65.1425	19.0551	Malå kommun	SE
+Västra Fiskåvattnet	s	64.4270	14.7164	Frostviken, Strömsunds kommun	SE
+Västra Fjälltjärnen	s	60.3443	13.6626	Ekshärad, Hagfors kommun	SE
+Västra Forstjärnen	s	62.9183	14.9835	Revsund, Bräcke kommun	SE
+Västra Fräkentjärnen	s	59.7024	15.6014	Hed, Skinnskattebergs kommun	SE
+Västra Fröstsjötjärnen	s	62.3713	12.6882	Tännäs, Härjedalens kommun	SE
+Västra Fäbodbäcken	a	65.8783	16.2997	Sorsele kommun	SE
+Västra Färdkällan	a	61.1772	13.0784	Transtrand, Malung-Sälens kommun	SE
+Västra Fångvattnet	s	63.1333	13.1833	Jämtland	SE
+Västra Fårnästjärnen	s	64.9770	15.3361	Vilhelmina kommun	SE
+Västra Gangsjajaure	s	65.9791	18.7528	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Gansåstjärnen	s	60.8324	15.3877	Leksand, Leksands kommun	SE
+Västra Gardabäcken	a	64.6171	15.6836	Dorotea kommun	SE
+Västra Garditjärnen	s	66.0055	17.6293	Arjeplog, Arjeplogs kommun	SE
+Västra Garsjön	s	60.8667	14.2500	Dalarna	SE
+Västra Gatusjötjärnen	s	63.6064	16.4629	Ramsele, Sollefteå kommun	SE
+Västra Geasjön	s	62.1731	16.1061	Ljusdal, Ljusdals kommun	SE
+Västra Gelgo	s	65.9547	17.4475	Arjeplog, Arjeplogs kommun	SE
+Västra Glommersträsket	s	65.2591	19.6162	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Gopalsjön	s	61.0630	14.1139	Mora kommun	SE
+Västra Gransjön	s	57.4472	13.2593	Ambjörnarp, Tranemo kommun	SE
+Västra Grantjärn	s	60.3000	13.6333	Värmland	SE
+Västra Grantjärnen	s	60.3008	13.6331	Ekshärad, Hagfors kommun	SE
+Västra Gravaretjärnen	s	59.6190	11.7275	Östervallskog, Årjängs kommun	SE
+Västra Gravatjärnen	s	62.9400	17.6015	Gudmundrå, Kramfors kommun	SE
+Västra Grundsjön	s	64.5930	17.2501	Vilhelmina kommun	SE
+Västra Grundträsktjärnen	s	64.8540	19.9256	Norsjö kommun	SE
+Västra Grundvattnet	s	64.0349	14.9062	Hotagen, Krokoms kommun	SE
+Västra Grycktjärnen	s	60.9755	12.8619	Lima, Malung-Sälens kommun	SE
+Västra Grysjön	s	60.5480	13.2851	Norra Ny, Torsby kommun	SE
+Västra Grälebogölen	s	58.0265	14.5523	Gränna, Jönköpings kommun	SE
+Västra Gråssjön	s	62.7833	15.6500	Jämtland	SE
+Västra Grönrönneln	a	64.9630	15.2950	Vilhelmina kommun	SE
+Västra Gullstjärnstjärnen	s	63.8870	14.2471	Hotagen, Krokoms kommun	SE
+Västra Gäddsjön	s	59.8060	14.5110	Hällefors kommun	SE
+Västra Gäddtjärnen	s	59.9008	14.1314	Nordmark, Filipstads kommun	SE
+Västra Gäddtjärnen	s	60.6587	13.3213	Malung, Malung-Sälens kommun	SE
+Västra Gällsjön	s	60.1087	13.6734	Ekshärad, Hagfors kommun	SE
+Västra Gällsjön	s	61.1429	16.3369	Bollnäs kommun	SE
+Västra Gässlingen	s	61.2857	16.2861	Bollnäs kommun	SE
+Västra Gåbdejaure	s	65.8120	19.7979	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Gångborstjärnarna	s	61.1796	15.6982	Alfta, Ovanåkers kommun	SE
+Västra Gårdsjön	s	60.2828	13.1651	Norra Ny, Torsby kommun	SE
+Västra Gåsloken	s	61.2802	14.4007	Våmhus, Mora kommun	SE
+Västra Gåstjärnen	s	60.4499	13.5726	Malung, Malung-Sälens kommun	SE
+Västra Görsjön	s	60.0284	13.7646	Gustav Adolf, Hagfors kommun	SE
+Västra Hagasjön	s	59.4000	14.8667	Örebro	SE
+Västra Haksjön	s	58.8982	11.8223	Töftedal, Dals-Ed kommun	SE
+Västra Halstjärnen	s	61.0244	15.0890	Rättvik, Rättviks kommun	SE
+Västra Hamnkanalen	a	55.6063	12.9928	Malmö kommun	SE
+Västra Harasjön	s	56.3483	14.4247	Jämshög, Olofströms kommun	SE
+Västra Harasjön	s	60.2195	13.4114	Ekshärad, Hagfors kommun	SE
+Västra Harrsjön	s	63.2914	14.2735	Rödön, Krokoms kommun	SE
+Västra Harrvaltnet	s	63.8500	14.7667	Jämtland	SE
+Västra Hedtjärnen	s	60.2161	14.5176	Säfsnäs, Ludvika kommun	SE
+Västra Helagssjön	s	62.8698	12.4498	Storsjö, Bergs kommun	SE
+Västra Helagsån	a	62.8694	12.4111	Storsjö, Bergs kommun	SE
+Västra Helgtjärnen	s	63.1544	13.1658	Undersåker, Åre kommun	SE
+Västra Henan	a	62.7667	13.2167	Jämtland	SE
+Västra Hinnsjön	s	60.1183	13.3456	Ekshärad, Hagfors kommun	SE
+Västra Hisjön	s	61.9579	13.9402	Lillhärdal, Härjedalens kommun	SE
+Västra Hisjön	s	61.9606	13.9732	Lillhärdal, Härjedalens kommun	SE
+Västra Hjärtsjön	s	56.3344	14.9578	Hällaryd, Karlshamns kommun	SE
+Västra Holmtjärnen	s	59.4793	12.2719	Silbodal, Årjängs kommun	SE
+Västra Holmtjärnen	s	64.9075	18.9632	Lycksele kommun	SE
+Västra Homnatjärnen	s	61.3387	15.6556	Ovanåker, Ovanåkers kommun	SE
+Västra Huftasjön	s	65.3547	17.4751	Sorsele kommun	SE
+Västra Hultasjön	s	56.3414	14.4466	Kyrkhult, Olofströms kommun	SE
+Västra Hulttjärnen	s	59.8810	14.1659	Nordmark, Filipstads kommun	SE
+Västra Hundtjärnen	s	61.2976	16.1446	Bollnäs kommun	SE
+Västra Häbbersträsket	s	65.3753	19.3474	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Hällbergsbäcken	a	66.5189	23.0510	Överkalix kommun	SE
+Västra Hävlungen	s	61.9344	16.2354	Ljusdal, Ljusdals kommun	SE
+Västra Håarna	s	60.8150	13.6365	Malung, Malung-Sälens kommun	SE
+Västra Hålbäcken	a	60.6111	13.3817	Malung, Malung-Sälens kommun	SE
+Västra Håtjärnen	s	60.9720	13.4977	Lima, Malung-Sälens kommun	SE
+Västra Högstasjön	s	62.9043	17.7531	Gudmundrå, Kramfors kommun	SE
+Västra Hökasjö	s	56.8804	14.2970	Rydaholm, Värnamo kommun	SE
+Västra Höljedalstjärnet	s	61.0170	12.2732	Norra Finnskoga, Torsby kommun	SE
+Västra Idvattensjön	s	64.0960	17.4195	Åsele kommun	SE
+Västra Idvattnet	s	64.1000	17.4167	Västerbotten	SE
+Västra Idåsgölen	s	57.1671	15.7827	Fågelfors, Högsby kommun	SE
+Västra Ingsjön	s	57.6082	12.2974	Sätila, Marks kommun	SE
+Västra Insjön	s	59.9018	18.9510	Väddö, Norrtälje kommun	SE
+Västra Jippmokksjön	s	65.3021	16.3727	Stensele, Storumans kommun	SE
+Västra Jola	a	60.2000	13.1500	Värmland	SE
+Västra Jolen	a	60.2209	13.1592	Fryksände, Torsby kommun	SE
+Västra Jolen	a	60.3001	13.2257	Norra Ny, Torsby kommun	SE
+Västra Jolen	s	60.2374	13.1621	Norra Ny, Torsby kommun	SE
+Västra Jordbacktjärnen	s	59.8445	13.6737	Sunnemo, Hagfors kommun	SE
+Västra Jordbäcken	a	66.1406	14.8014	Tärna, Storumans kommun	SE
+Västra Jutis	s	66.2313	17.2258	Arjeplog, Arjeplogs kommun	SE
+Västra Jutis	s	66.2511	17.1894	Arjeplog, Arjeplogs kommun	SE
+Västra Järfojaur	s	65.9262	18.7152	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Järnmyrtjärnen	s	65.3160	18.9947	Malå kommun	SE
+Västra Jåttåjaure	s	65.9512	19.2851	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Jönsen	s	61.1597	16.2097	Bollnäs kommun	SE
+Västra Kadnja	s	66.4571	19.6654	Jokkmokk, Jokkmokks kommun	SE
+Västra Kalvtjärnen	s	62.1344	15.0137	Ytterhogdal, Härjedalens kommun	SE
+Västra Kavelbrotjärnet	s	59.7799	12.0767	Järnskog, Eda kommun	SE
+Västra Kikkejaure	s	65.6738	19.0480	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Kikkejaure	s	65.7037	18.9728	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Kikkejaure	s	65.7486	18.8778	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Kilen	s	60.1505	12.9421	Fryksände, Torsby kommun	SE
+Västra Kinnvallbäcken	a	61.0238	13.1026	Lima, Malung-Sälens kommun	SE
+Västra Kjolsjön	s	63.6167	12.7333	Jämtland	SE
+Västra Klitvallsbäcken	a	65.2767	15.7410	Vilhelmina kommun	SE
+Västra Klättbäcken	a	60.6196	12.8619	Dalby, Torsby kommun	SE
+Västra Kniperedstjärnen	s	57.6154	12.1366	Lindome, Mölndals kommun	SE
+Västra Knipmyrbäcken	a	65.4779	19.1437	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Knävatten	s	58.6688	11.7080	Krokstad, Munkedals kommun	SE
+Västra Koppartjärnen	s	59.6710	11.9893	Östervallskog, Årjängs kommun	SE
+Västra Korstjärn	s	59.1588	12.2798	Vårvik, Bengtsfors kommun	SE
+Västra Korstjärnen	s	59.1610	12.2946	Vårvik, Bengtsfors kommun	SE
+Västra Kortingvattnet	s	63.8133	16.9069	Junsele, Sollefteå kommun	SE
+Västra Kortingvattnet	s	63.9607	16.9254	Åsele kommun	SE
+Västra Kotjärnen	s	59.5002	12.2753	Silbodal, Årjängs kommun	SE
+Västra Kotjärnen	s	60.3590	13.9501	Äppelbo, Vansbro kommun	SE
+Västra Krokevattnet	s	58.4222	11.8602	Herrestad, Uddevalla kommun	SE
+Västra Kroksjön	s	56.2604	14.9025	Asarum, Karlshamns kommun	SE
+Västra Kroktjärnen	s	59.5119	12.2265	Silbodal, Årjängs kommun	SE
+Västra Kroktjärnen	s	59.9710	14.2662	Gåsborn, Filipstads kommun	SE
+Västra Kroktjärnen	s	62.6356	12.2119	Tännäs, Härjedalens kommun	SE
+Västra Kroppedammen	s	57.6550	12.1552	Råda, Härryda kommun	SE
+Västra Kråkbergstjärnen	s	60.9422	14.2475	Mora kommun	SE
+Västra Kråkträsket	s	64.6493	18.7429	Lycksele kommun	SE
+Västra Kullstjärnen	s	61.0204	13.1121	Lima, Malung-Sälens kommun	SE
+Västra Kulltjärnet	s	59.9150	12.6667	Gunnarskog, Arvika kommun	SE
+Västra Kulsjön	s	57.8361	12.7655	Bredared, Borås kommun	SE
+Västra Kvarntjärnen	s	59.2764	11.8596	Trankil, Årjängs kommun	SE
+Västra Kvien	s	60.4000	13.7667	Dalarna	SE
+Västra Kvisseln	a	62.2500	14.3500	Jämtland	SE
+Västra Kyrkviken	s	65.8257	18.0518	Arjeplog, Arjeplogs kommun	SE
+Västra Kännetjärn	s	62.1167	15.1833	Jämtland	SE
+Västra Käringbergstjärnen	s	62.7539	16.3416	Hällesjö, Bräcke kommun	SE
+Västra Kåsjön	s	57.6425	12.4065	Björketorp, Härryda kommun	SE
+Västra Kölsjön	s	61.7333	14.6167	Gävleborg	SE
+Västra Kölsjön	s	62.1882	16.4194	Hassela, Nordanstigs kommun	SE
+Västra Köttsjön	s	63.3500	15.9500	Jämtland	SE
+Västra Ladmyrtjärnen	s	63.3999	17.3960	Resele, Sollefteå kommun	SE
+Västra Ladtjärnen	s	60.6026	13.9249	Malung, Malung-Sälens kommun	SE
+Västra Lagtjärnen	s	65.4553	17.9203	Sorsele kommun	SE
+Västra Lainejaure	s	65.2498	18.8599	Malå kommun	SE
+Västra Lairobäcken	a	65.7169	17.3123	Sorsele kommun	SE
+Västra Lairoträsket	s	65.7482	17.3874	Sorsele kommun	SE
+Västra Lakaviken	s	65.7686	22.2486	Nederluleå, Luleå kommun	SE
+Västra Lakotjärnen	s	60.2486	13.9968	Äppelbo, Vansbro kommun	SE
+Västra Lappskotjärnen	s	63.4552	17.0480	Resele, Sollefteå kommun	SE
+Västra Lassebäcken	a	59.9809	13.3687	Norra Råda, Hagfors kommun	SE
+Västra Laxsjön	s	58.9010	14.6512	Laxå kommun	SE
+Västra Laxsjön	s	58.9226	14.6357	Laxå kommun	SE
+Västra Leukerträsket	s	65.3370	17.7407	Sorsele kommun	SE
+Västra Lidbäcken	a	60.6149	13.9013	Malung, Malung-Sälens kommun	SE
+Västra Lidmyrtjärnen	s	65.3308	16.4372	Stensele, Storumans kommun	SE
+Västra Lill-Abborrtjärnen	s	63.9338	14.3159	Hotagen, Krokoms kommun	SE
+Västra Lillbäcken	a	64.5866	17.6238	Vilhelmina kommun	SE
+Västra Lillingen	s	61.6679	12.4437	Särna, Älvdalens kommun	SE
+Västra Lillsjön	s	63.9000	14.7667	Jämtland	SE
+Västra Lilltjärnen	s	65.3763	17.3799	Sorsele kommun	SE
+Västra Lillträsket	s	64.8367	20.7442	Skellefteå kommun	SE
+Västra Lillån	a	63.7051	13.7109	Offerdal, Krokoms kommun	SE
+Västra Limsjaure	s	66.4370	18.2129	Arjeplog, Arjeplogs kommun	SE
+Västra Lindbergstjärnen	s	65.6023	20.6449	Älvsby, Älvsbyns kommun	SE
+Västra Lindsjön	s	60.8672	14.2526	Mora kommun	SE
+Västra Lingtjärnen	s	64.0458	14.0085	Hotagen, Krokoms kommun	SE
+Västra Linsjön	s	62.3000	15.1833	Västernorrland	SE
+Västra Loitoträsket	s	65.5993	17.7089	Sorsele kommun	SE
+Västra Lomsjön	s	58.6971	14.5860	Tived, Laxå kommun	SE
+Västra Lomtjärnen	s	65.7507	17.9489	Arjeplog, Arjeplogs kommun	SE
+Västra Lomtjärnet	s	59.8757	12.1494	Köla, Eda kommun	SE
+Västra Lysevattnet	s	58.8675	11.8273	Töftedal, Dals-Ed kommun	SE
+Västra Lägern	s	57.7620	15.0990	Västra Ryd, Ydre kommun	SE
+Västra Lägern	s	57.7867	15.0767	Askeryd, Aneby kommun	SE
+Västra Lägern	s	57.8359	15.0780	Västra Ryd, Ydre kommun	SE
+Västra Långevattnet	s	57.6966	12.0710	Göteborg, Göteborgs kommun	SE
+Västra Långmyrtjärnen	s	63.5357	16.0000	Ramsele, Sollefteå kommun	SE
+Västra Långtjärn	s	63.9000	14.6833	Jämtland	SE
+Västra Långtjärnen	s	63.8635	14.1891	Hotagen, Krokoms kommun	SE
+Västra Långtjärnen	s	63.9396	14.2525	Hotagen, Krokoms kommun	SE
+Västra Långtjärnen	s	64.5765	19.1631	Degerfors, Vindelns kommun	SE
+Västra Långtjärnen	s	65.2784	17.7261	Sorsele kommun	SE
+Västra Långtjärnen	s	65.5956	18.7328	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Långtjärnen	s	65.7173	17.1949	Sorsele kommun	SE
+Västra Långtjärnsbäcken	a	59.8229	12.4623	Eda kommun	SE
+Västra Långträsket	s	65.6119	20.7611	Älvsby, Älvsbyns kommun	SE
+Västra Lövhöjdtjärnen	s	64.4448	15.1213	Ström, Strömsunds kommun	SE
+Västra Lövtjärn	s	60.0333	14.7000	Dalarna	SE
+Västra Lövtjärnen	s	60.0283	14.7056	Grangärde, Ludvika kommun	SE
+Västra Magsjön	s	59.2120	16.8991	Dunker, Flens kommun	SE
+Västra Malmvattensjön	s	62.9655	17.0428	Graninge, Sollefteå kommun	SE
+Västra Maretjärnet	s	59.8601	12.0926	Köla, Eda kommun	SE
+Västra Marssjön	s	65.0212	15.3651	Vilhelmina kommun	SE
+Västra Martatjärnen	s	60.3118	13.2669	Norra Ny, Torsby kommun	SE
+Västra Massiljan	s	63.3046	14.2505	Rödön, Krokoms kommun	SE
+Västra Mattarbodumsjön	s	63.6000	18.6500	Västernorrland	SE
+Västra Mellanbergstjärnen	s	65.7464	20.7201	Älvsby, Älvsbyns kommun	SE
+Västra Milfallssandsbäcken	a	60.0102	13.7585	Norra Råda, Hagfors kommun	SE
+Västra Miltjärnen	s	59.8359	13.8068	Sunnemo, Hagfors kommun	SE
+Västra Molltjärnet	s	59.7832	12.8864	Mangskog, Arvika kommun	SE
+Västra Molntjärnen	s	60.4809	13.0946	Norra Ny, Torsby kommun	SE
+Västra Mosstjärnen	s	59.4380	12.0819	Silbodal, Årjängs kommun	SE
+Västra Mullejaure	s	65.7923	17.6724	Arjeplog, Arjeplogs kommun	SE
+Västra Mullejaure	s	65.8008	17.6368	Arjeplog, Arjeplogs kommun	SE
+Västra Muorrejaure	s	65.6575	18.6949	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Muskusträsket	s	65.7204	20.6336	Älvsby, Älvsbyns kommun	SE
+Västra Myrdalstjärnen	s	62.7199	16.9332	Liden, Sundsvalls kommun	SE
+Västra Myrsjön	s	59.7562	14.6001	Grythyttan, Hällefors kommun	SE
+Västra Märlingen	s	62.7333	15.2833	Jämtland	SE
+Västra Märratjärnen	s	63.6094	13.7247	Offerdal, Krokoms kommun	SE
+Västra Mången	s	59.9640	14.5768	Hällefors kommun	SE
+Västra Månstorpsgölen	s	57.7806	15.3645	Svinhult, Ydre kommun	SE
+Västra Mögsjön	s	59.6000	11.8500	Värmland	SE
+Västra Mörtsjön	s	59.8771	18.4475	Edsbro, Norrtälje kommun	SE
+Västra Mörtsjön	s	63.2030	15.6402	Stugun, Ragunda kommun	SE
+Västra Mörttjärnen	s	61.2541	13.1524	Transtrand, Malung-Sälens kommun	SE
+Västra Mörttjärnen	s	65.6519	19.2689	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Mörttjärnet	s	59.7903	11.9709	Skillingmark, Eda kommun	SE
+Västra Mörtträsket	s	66.3446	20.6269	Jokkmokk, Jokkmokks kommun	SE
+Västra Nappsjötjärnen	s	64.3115	16.1992	Dorotea kommun	SE
+Västra Nedsjön	s	57.7142	12.4657	Björketorp, Härryda kommun	SE
+Västra Njuollajaure	s	65.7078	17.9060	Arjeplog, Arjeplogs kommun	SE
+Västra Noren	s	59.8477	15.9253	Gunnilbo, Skinnskattebergs kommun	SE
+Västra Noren	s	62.7667	14.7500	Jämtland	SE
+Västra Norn	s	63.4833	12.7667	Jämtland	SE
+Västra Nottjärn	s	61.1333	16.0167	Gävleborg	SE
+Västra Nottjärnen	s	59.9459	14.3087	Gåsborn, Filipstads kommun	SE
+Västra Nottjärnen	s	61.1348	16.0205	Alfta, Ovanåkers kommun	SE
+Västra Nyasen	s	61.4085	15.8705	Ovanåker, Ovanåkers kommun	SE
+Västra Nybyggsbäcken	a	64.1828	19.9202	Degerfors, Vindelns kommun	SE
+Västra Nässjön	s	62.2500	12.5500	Jämtland	SE
+Västra Nästjärnen	s	60.1977	13.5816	Ekshärad, Hagfors kommun	SE
+Västra Nästtjärnen	s	63.5749	13.3667	Kall, Åre kommun	SE
+Västra Näversjön	s	63.4500	14.3833	Jämtland	SE
+Västra Nåssjön	s	63.0833	17.2333	Västernorrland	SE
+Västra Nösjön	s	57.7167	12.4500		SE
+Västra Nöttjärnet	s	59.7367	12.6594	Arvika kommun	SE
+Västra Oddbärvattnet	s	63.8333	16.5167	Jämtland	SE
+Västra Olsträsket	s	65.5326	18.0553	Sorsele kommun	SE
+Västra Orlundsån	a	56.1595	14.6287	Gammalstorp, Sölvesborgs kommun	SE
+Västra Orlundsån	a	56.2179	14.5942	Jämshög, Olofströms kommun	SE
+Västra Orremossetjärnen	s	59.6165	11.9842	Östervallskog, Årjängs kommun	SE
+Västra Oxtjärnen	s	62.9310	17.6737	Gudmundrå, Kramfors kommun	SE
+Västra Oxtjärnen	s	62.9333	15.1314	Revsund, Bräcke kommun	SE
+Västra Oxögat	s	63.7063	19.1952	Nordmaling, Nordmalings kommun	SE
+Västra Pahajärvi	s	66.4374	23.3667	Övertorneå kommun	SE
+Västra Paradistjärnen	s	57.6584	12.1696	Råda, Härryda kommun	SE
+Västra Petterstjärnen	s	62.9065	17.2373	Graninge, Sollefteå kommun	SE
+Västra Pimptjärnen	s	62.9444	17.1846	Graninge, Sollefteå kommun	SE
+Västra Porsmyrtjärnen	s	60.2110	15.3323	Norrbärke, Smedjebackens kommun	SE
+Västra Puornajaure	s	66.2639	19.6196	Jokkmokk, Jokkmokks kommun	SE
+Västra Rackokalven	s	65.0960	17.1689	Stensele, Storumans kommun	SE
+Västra Radnejaure	s	65.9919	18.1951	Arjeplog, Arjeplogs kommun	SE
+Västra Radtjärnen	s	60.7022	14.4564	Siljansnäs, Leksands kommun	SE
+Västra Rakflyet	s	59.8911	14.1128	Nordmark, Filipstads kommun	SE
+Västra Rammsjön	s	56.4574	14.8256	Urshult, Tingsryds kommun	SE
+Västra Rammtjärnen	s	59.3994	12.6940	Stavnäs, Arvika kommun	SE
+Västra Rebraur	s	66.1314	18.2571	Arjeplog, Arjeplogs kommun	SE
+Västra Regnsjön	s	57.4343	13.5494	Norra Hestra, Gislaveds kommun	SE
+Västra Ricktjärnen	s	60.3086	14.8019	Grangärde, Ludvika kommun	SE
+Västra Ringlet	s	65.5994	19.1679	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Ringsjön	s	55.8909	13.4776	Bosjökloster, Höörs kommun	SE
+Västra Ringsjön	s	63.0667	16.0167	Jämtland	SE
+Västra Rissjön	s	64.7500	15.3833	Västerbotten	SE
+Västra Rosseltjärnen	s	62.4853	12.6806	Tännäs, Härjedalens kommun	SE
+Västra Rotsjön	s	60.5071	13.5573	Malung, Malung-Sälens kommun	SE
+Västra Rotsjön	s	62.9333	15.8167	Jämtland	SE
+Västra Rotån	a	60.4758	13.5768	Malung, Malung-Sälens kommun	SE
+Västra Rubäcken	a	63.6341	13.5710	Offerdal, Krokoms kommun	SE
+Västra Rudtjärnen	s	59.5196	12.2458	Silbodal, Årjängs kommun	SE
+Västra Rädsjön	s	61.2167	14.4667	Dalarna	SE
+Västra Råbergsbäck	a	61.5000	14.8667	Gävleborg	SE
+Västra Råbergsbäcken	a	61.5441	14.8431	Hamra, Ljusdals kommun	SE
+Västra Råbergstjärnen	s	61.3810	15.6931	Ovanåker, Ovanåkers kommun	SE
+Västra Råtjärnen	s	59.9594	12.9527	Sunne kommun	SE
+Västra Råtjärnen	s	61.7098	15.5645	Färila, Ljusdals kommun	SE
+Västra Råvojaure	s	65.8614	16.7697	Sorsele kommun	SE
+Västra Rödhällan	a	61.5500	13.4000	Dalarna	SE
+Västra Rödingsjön	s	64.9421	15.9778	Vilhelmina kommun	SE
+Västra Rödingträsket	s	65.7038	15.0442	Tärna, Storumans kommun	SE
+Västra Rödsjön	s	62.3833	12.3167	Jämtland	SE
+Västra Röningssjön	s	63.3051	15.6692	Stugun, Ragunda kommun	SE
+Västra Rönningsjön	s	63.3167	15.6667	Jämtland	SE
+Västra Rörsjön	s	57.7296	12.5417	Bollebygd, Bollebygds kommun	SE
+Västra Saggen	s	61.1322	16.1508	Bollnäs kommun	SE
+Västra Sakrisvattnet	s	64.4557	14.5337	Frostviken, Strömsunds kommun	SE
+Västra Sakrivattnet	s	64.4513	14.5369	Strömsunds kommun	SE
+Västra Sandbäcken	a	65.6227	16.5480	Sorsele kommun	SE
+Västra Sandsjön	s	60.1000	13.9333	Värmland	SE
+Västra Sandåstjärnen	s	61.7735	15.9548	Färila, Ljusdals kommun	SE
+Västra Sarvasjaure	s	65.6758	19.3686	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Saxarfjärden	s	59.4341	18.4785	Värmdö kommun	SE
+Västra Sicklingen	s	62.2920	12.7398	Tännäs, Härjedalens kommun	SE
+Västra Sifiltjärnen	s	59.9600	14.3500	Gåsborn, Filipstads kommun	SE
+Västra Siksjön	s	62.1534	16.0178	Ljusdal, Ljusdals kommun	SE
+Västra Sillersjön	s	61.9478	15.1680	Färila, Ljusdals kommun	SE
+Västra Silsjön	s	63.7667	16.3000	Jämtland	SE
+Västra Sittsjön	s	63.1167	15.6333	Jämtland	SE
+Västra Sjatjerim	s	66.7255	19.7256	Jokkmokk, Jokkmokks kommun	SE
+Västra Sjugarsjön	s	62.1806	15.0015	Ytterhogdal, Härjedalens kommun	SE
+Västra Sjusjön	s	61.9155	16.5503	Bjuråker, Hudiksvalls kommun	SE
+Västra Sjötjärnen	s	63.8254	17.3027	Anundsjö, Örnsköldsviks kommun	SE
+Västra Skallbergstjärnen	s	60.0198	13.4140	Ekshärad, Hagfors kommun	SE
+Västra Skaltjärnen	s	63.2706	13.2583	Undersåker, Åre kommun	SE
+Västra Skiljetjärnen	s	65.1851	19.0068	Malå kommun	SE
+Västra Skinnsjön	s	62.6000	16.0667	Västernorrland	SE
+Västra Skog-Olatjärnen	s	61.1500	12.7565	Lima, Malung-Sälens kommun	SE
+Västra Skogstjärn	s	61.0667	15.9333	Gävleborg	SE
+Västra Skogsträsket	s	65.7825	23.0612	Nederkalix, Kalix kommun	SE
+Västra Skoträsket	s	65.3175	17.8426	Sorsele kommun	SE
+Västra Skottjärnen	s	59.9158	13.8403	Sunnemo, Hagfors kommun	SE
+Västra Skrucksorkatjärnen	s	62.9112	14.0047	Myssjö, Bergs kommun	SE
+Västra Skultjärnen	s	63.6561	13.2422	Kall, Åre kommun	SE
+Västra Skälsjön	s	59.9330	15.5321	Skinnskatteberg, Skinnskattebergs kommun	SE
+Västra Skärjen	s	59.6677	14.3025	Kroppa, Filipstads kommun	SE
+Västra Skärsjön	s	60.9500	12.7333	Värmland	SE
+Västra Sladtjärnen	s	65.5197	20.7578	Piteå kommun	SE
+Västra Slogtjärnen	s	60.1607	14.4512	Säfsnäs, Ludvika kommun	SE
+Västra Slomvattnet	s	59.7126	12.7095	Arvika kommun	SE
+Västra Slängsåstjärnen	s	62.0771	16.4158	Bjuråker, Hudiksvalls kommun	SE
+Västra Slättfjällstjärnen	s	58.8882	11.8330	Dals-Ed kommun	SE
+Västra Slåttestjärnen	s	64.6882	19.0361	Lycksele kommun	SE
+Västra Smidjetjärnen	s	65.0069	19.3719	Norsjö kommun	SE
+Västra Småsjön	s	58.8593	14.4058	Finnerödja, Laxå kommun	SE
+Västra Småtjärnen	s	58.9597	11.7072	Töftedal, Dals-Ed kommun	SE
+Västra Småvattnet	s	64.8221	14.1781	Frostviken, Strömsunds kommun	SE
+Västra Snartjärnet	s	59.7699	12.6666	Gunnarskog, Arvika kommun	SE
+Västra Snubbtjärnen	s	61.7879	15.8590	Färila, Ljusdals kommun	SE
+Västra Snöråsflotjärnen	s	63.5711	15.9951	Ramsele, Sollefteå kommun	SE
+Västra Sockträsket	s	66.5589	22.3721	Överkalix kommun	SE
+Västra Solsjön	s	59.0827	12.2734	Laxarby, Bengtsfors kommun	SE
+Västra Sorkan	a	60.2654	12.9388	Fryksände, Torsby kommun	SE
+Västra Sorrödsjön	s	56.0962	13.2784	Riseberga, Klippans kommun	SE
+Västra Sotsjön	s	62.3333	15.2333	Västernorrland	SE
+Västra Sottjärnet	s	59.4414	12.3652	Sillerud, Årjängs kommun	SE
+Västra Spjuttjärnen	s	59.4533	12.6237	Stavnäs, Arvika kommun	SE
+Västra Spraggtjärnen	s	60.0094	13.3941	Ekshärad, Hagfors kommun	SE
+Västra Stapeltjärnen	s	65.7376	20.3840	Älvsby, Älvsbyns kommun	SE
+Västra Stavarsjön	s	63.9876	18.2619	Fredrika, Åsele kommun	SE
+Västra Stavasjön	s	63.9833	18.2667	Västerbotten	SE
+Västra Stenbergstjärnen	s	63.0489	17.0177	Graninge, Sollefteå kommun	SE
+Västra Stenbäcken	a	60.4609	13.6976	Malung, Malung-Sälens kommun	SE
+Västra Stensjön	s	59.1261	17.2994	Frustuna, Gnesta kommun	SE
+Västra Stentjärnen	s	59.2222	11.8572	Torrskog, Bengtsfors kommun	SE
+Västra Stentjärnen	s	62.0784	15.0067	Ytterhogdal, Härjedalens kommun	SE
+Västra Stentjärnen	s	66.2362	19.7947	Jokkmokk, Jokkmokks kommun	SE
+Västra Stentjärnet	s	60.0336	12.4594	Bogen, Arvika kommun	SE
+Västra Stenträsket	s	65.3595	17.0071	Sorsele kommun	SE
+Västra Stocktjärnet	s	60.0716	12.5666	Bogen, Arvika kommun	SE
+Västra Stora Gallsjön	s	56.2900	14.6657	Jämshög, Olofströms kommun	SE
+Västra Storbäcken	a	62.5782	12.6208	Tännäs, Härjedalens kommun	SE
+Västra Storbäcken	a	63.1568	12.9760	Undersåker, Åre kommun	SE
+Västra Storlidbäcken	a	64.7717	13.9581	Frostviken, Strömsunds kommun	SE
+Västra Stormyrtjärnen	s	65.4791	20.5905	Piteå kommun	SE
+Västra Stortjärnen	s	63.8675	15.0853	Laxsjö, Krokoms kommun	SE
+Västra Streiksjön	s	64.8030	17.2855	Stensele, Storumans kommun	SE
+Västra Stråtjejaure	s	65.7795	17.8198	Arjeplog, Arjeplogs kommun	SE
+Västra Stugusjön	s	62.6573	15.3255	Bräcke kommun	SE
+Västra Stutvattensjön	s	64.6156	15.9797	Dorotea kommun	SE
+Västra Styran	s	58.9750	17.8486	Sorunda, Nynäshamns kommun	SE
+Västra Stångtjärnet	s	60.6054	12.7909	Södra Finnskoga, Torsby kommun	SE
+Västra Störhusträsket	s	65.8578	20.3547	Älvsby, Älvsbyns kommun	SE
+Västra Stötjärnen	s	60.3444	13.1961	Norra Ny, Torsby kommun	SE
+Västra Sundsjön	s	59.9755	13.9747	Gustav Adolf, Hagfors kommun	SE
+Västra Sundtjärnen	s	59.8341	13.4219	Ransäter, Munkfors kommun	SE
+Västra Sundtjärnen	s	65.5726	16.9784	Sorsele kommun	SE
+Västra Suoppetjaure	s	65.8894	16.2415	Sorsele kommun	SE
+Västra Svalltjärnen	s	59.9059	14.4503	Hällefors kommun	SE
+Västra Svan	s	59.2000	12.5167	Värmland	SE
+Västra Svanaloken	s	62.7423	15.2392	Revsund, Bräcke kommun	SE
+Västra Svansjön	s	56.3654	14.7938	Ringamåla, Karlshamns kommun	SE
+Västra Svansjön	s	60.9102	15.6099	Rättvik, Rättviks kommun	SE
+Västra Svarttjärnen	s	59.3353	14.8410	Tysslinge, Örebro kommun	SE
+Västra Svarttjärnen	s	59.6826	11.8991	Östervallskog, Årjängs kommun	SE
+Västra Svarttjärnen	s	60.7052	13.0699	Dalby, Torsby kommun	SE
+Västra Svarttjärnen	s	62.5303	16.9272	Sättna, Sundsvalls kommun	SE
+Västra Svarttjärnet	s	58.8562	12.3658	Tisselskog, Bengtsfors kommun	SE
+Västra Svarttjärnet	s	59.6708	12.0400	Järnskog, Eda kommun	SE
+Västra Svarttjärnet	s	59.8503	12.6535	Gunnarskog, Arvika kommun	SE
+Västra Svarttärnan	s	60.8051	17.1206	Hille, Gävle kommun	SE
+Västra Svartån	a	58.5050	13.5827	Holmestad, Götene kommun	SE
+Västra Svedjebäcken	a	66.1167	23.1333	Norrbotten	SE
+Västra Sveten	s	60.0525	15.5117	Söderbärke, Smedjebackens kommun	SE
+Västra Sväfån	a	64.4167	14.7500	Jämtland	SE
+Västra Svärjetjärnen	s	60.2720	13.1973	Norra Ny, Torsby kommun	SE
+Västra Syltjärnen	s	61.9750	16.6512	Bjuråker, Hudiksvalls kommun	SE
+Västra Syterbäcken	a	65.8715	15.1086	Tärna, Storumans kommun	SE
+Västra Sävsjön	s	59.5485	14.0326	Lungsund, Storfors kommun	SE
+Västra Sävtjärnet	s	59.4861	12.5470	Glava, Arvika kommun	SE
+Västra Sågtjärnen	s	60.4175	13.1049	Norra Ny, Torsby kommun	SE
+Västra Sösjön	s	62.8833	16.3333	Jämtland	SE
+Västra Tallbotjärnen	s	60.1387	13.7840	Gustav Adolf, Hagfors kommun	SE
+Västra Talltjärnsdulpan	s	59.7775	12.6748	Gunnarskog, Arvika kommun	SE
+Västra Tallvattensjön	s	64.3722	16.3629	Dorotea kommun	SE
+Västra Tarmtjärnen	s	62.0361	15.9981	Ljusdal, Ljusdals kommun	SE
+Västra Tenern	s	58.8599	15.7859	Regna, Finspångs kommun	SE
+Västra Tiktjärnen	s	63.6650	17.8551	Anundsjö, Örnsköldsviks kommun	SE
+Västra Tittbäcken	a	60.5778	13.2340	Dalby, Torsby kommun	SE
+Västra Tjetnek	s	66.5960	19.9488	Jokkmokk, Jokkmokks kommun	SE
+Västra Tjärnmyrtjärnen	s	63.5103	16.4012	Ramsele, Sollefteå kommun	SE
+Västra Tjärnåstjärnen	s	62.3948	16.7918	Stöde, Sundsvalls kommun	SE
+Västra Tjålmejaure	s	66.6520	20.2553	Jokkmokk, Jokkmokks kommun	SE
+Västra Toften	s	58.7529	14.6668	Tived, Laxå kommun	SE
+Västra Torsbysjön	s	60.1333	12.8833	Värmland	SE
+Västra Tosskärstjärnen	s	62.0078	17.4364	Gnarp, Nordanstigs kommun	SE
+Västra Trapporsjön	s	65.9594	18.0773	Arjeplog, Arjeplogs kommun	SE
+Västra Trehörningen	s	56.8281	14.3123	Vislanda, Alvesta kommun	SE
+Västra Trollögat	s	59.4470	12.1055	Silbodal, Årjängs kommun	SE
+Västra Trytjärnen	s	57.5692	12.2328	Älvsåker, Kungsbacka kommun	SE
+Västra Tväråstjärnen	s	60.4489	13.3709	Norra Ny, Torsby kommun	SE
+Västra Täckelsjön	s	62.9167	16.0167	Jämtland	SE
+Västra Tönnetstjärnen	s	60.2314	13.4748	Ekshärad, Hagfors kommun	SE
+Västra Törnästjärnen	s	60.7681	13.8556	Malung, Malung-Sälens kommun	SE
+Västra Ulvtjärn	s	60.2500	15.6667	Dalarna	SE
+Västra Ulvtjärnen	s	60.2440	15.6801	Säter, Säters kommun	SE
+Västra Ulvtjärnet	s	59.7612	12.0902	Järnskog, Eda kommun	SE
+Västra Vakern	s	60.3833	14.0833	Dalarna	SE
+Västra Vallsbäcken	a	61.8888	15.2895	Färila, Ljusdals kommun	SE
+Västra Vallsjön	s	56.4333	13.1167	Halland	SE
+Västra Vallsjön	s	60.7528	13.3196	Malung, Malung-Sälens kommun	SE
+Västra Valsjön	s	57.8109	12.7174	Sandhult, Borås kommun	SE
+Västra Varddyveln	s	59.6348	11.9122	Östervallskog, Årjängs kommun	SE
+Västra Vattensjön	s	62.5399	15.4334	Borgsjö, Ånge kommun	SE
+Västra Vattensjön	s	63.1417	13.1973	Undersåker, Åre kommun	SE
+Västra Vattnan	s	62.3500	12.6167	Jämtland	SE
+Västra Vejejaur	s	65.7687	17.9708	Arjeplog, Arjeplogs kommun	SE
+Västra Verbosjön	s	65.3777	18.1032	Sorsele kommun	SE
+Västra Vikflotjärnen	s	63.5163	16.5032	Ramsele, Sollefteå kommun	SE
+Västra Villmyrtjärnen	s	60.6346	12.9225	Dalby, Torsby kommun	SE
+Västra Vingarna	s	62.3500	12.5333	Jämtland	SE
+Västra Vinträsket	s	65.2327	18.0551	Sorsele kommun	SE
+Västra Virtjärnen	s	60.2844	13.6656	Ekshärad, Hagfors kommun	SE
+Västra Vitbergstjärnen	s	64.7707	20.9720	Skellefteå kommun	SE
+Västra Vitten	s	58.9855	15.7031	Västra Vingåker, Vingåkers kommun	SE
+Västra Vitvattenssjön	s	63.7333	18.9667	Västerbotten	SE
+Västra Vägtjärnen	s	58.7736	12.2517	Bäcke, Bengtsfors kommun	SE
+Västra Värsjön	s	62.9677	15.2728	Sundsjö, Bräcke kommun	SE
+Västra Vålen	s	59.7439	16.0714	Sura, Surahammars kommun	SE
+Västra Vångagylet	s	56.2640	14.6813	Jämshög, Olofströms kommun	SE
+Västra bäcken	a	59.0946	15.5571	Asker, Örebro kommun	SE
+Västra bäcken	a	60.1390	13.5665	Ekshärad, Hagfors kommun	SE
+Västra bäcken	a	60.2958	13.3222	Norra Ny, Torsby kommun	SE
+Västra bäcken	a	60.3934	12.8551	Vitsand, Torsby kommun	SE
+Västra fjärden	s	56.1282	15.4883	Hasslö, Karlskrona kommun	SE
+Västra fjärden	s	57.0354	16.5558	Mönsterås kommun	SE
+Västra flärken	s	63.2649	18.0263	Sidensjö, Örnsköldsviks kommun	SE
+Västra gyl	s	56.4759	14.5370	Härlunda, Älmhults kommun	SE
+Västra göl	s	57.2432	14.6649	Hultsjö, Sävsjö kommun	SE
+Västra gölen	s	58.8446	16.0333	Skedevi, Finspångs kommun	SE
+Västra kanalen	a	59.7336	14.8722	Hjulsjö, Hällefors kommun	SE
+Västra sjö	s	56.2931	13.7487	Farstorp, Hässleholms kommun	SE
+Västra sjön	s	56.6460	16.3005	Dörby, Kalmar kommun	SE
+Västra sjön	s	59.6099	15.4067	Ramsberg, Lindesbergs kommun	SE
+Västra tjärnen	s	59.5408	14.6855	Nora kommun	SE
+Västra tjärnen	s	60.4330	13.1656	Norra Ny, Torsby kommun	SE
+Västra tjärnen	s	64.4459	15.0693	Ström, Strömsunds kommun	SE
+Västra tjärnet	s	57.1323	12.8522	Gällared, Falkenbergs kommun	SE
+Västra Älgsimmen	s	59.3733	14.8480	Tysslinge, Örebro kommun	SE
+Västra Älgsjön	s	60.6278	13.4767	Malung, Malung-Sälens kommun	SE
+Västra Älgtjärnen	s	63.1976	13.5288	Mattmar, Åre kommun	SE
+Västra Älten	s	56.4065	15.5103	Sillhövda, Karlskrona kommun	SE
+Västra Ämnatjärnen	s	61.3309	15.7872	Ovanåker, Ovanåkers kommun	SE
+Västra Ängtjärnen	s	59.7437	15.5832	Skinnskatteberg, Skinnskattebergs kommun	SE
+Västra Ärsimmen	s	59.3833	14.8333	Örebro	SE
+Västra Ärsjön	s	61.0499	12.9653	Lima, Malung-Sälens kommun	SE
+Västra Ässjön	s	62.1167	16.6000	Gävleborg	SE
+Västra Ässjösjön	s	62.1120	16.6034	Hassela, Nordanstigs kommun	SE
+Västra Ållojaure	s	66.6632	19.8883	Jokkmokk, Jokkmokks kommun	SE
+Västra Åselbäcktjärnen	s	60.6129	12.8486	Dalby, Torsby kommun	SE
+Västra Åsjön	s	60.5333	13.4333	Dalarna	SE
+Västra Åssjön	s	60.5309	13.4285	Malung, Malung-Sälens kommun	SE
+Västra Örasjön	s	62.6048	16.2054	Torp, Ånge kommun	SE
+Västra Öratjärnen	s	62.1059	14.7909	Ytterhogdal, Härjedalens kommun	SE
+Västra Öresjön	s	57.4013	12.5864	Öxnevalla, Marks kommun	SE
+Västra Öresjön	s	57.4129	12.6054	Surteby-Kattunga, Marks kommun	SE
+Västra Örsjökälltjärnen	s	61.0672	12.9460	Lima, Malung-Sälens kommun	SE
+Västra Örsjön	s	60.2510	13.6793	Ekshärad, Hagfors kommun	SE
+Västra Örten	s	59.6454	13.5704	Nedre Ullerud, Forshaga kommun	SE
+Västra Örten	s	59.6539	13.6344	Nyed, Karlstads kommun	SE
+Västra Örten	s	59.6553	13.5966	Övre Ullerud, Forshaga kommun	SE
+Västra Örten	s	59.6785	13.5943	Älvsbacka, Karlstads kommun	SE
+Västra Ösen	s	61.2634	16.3304	Bollnäs kommun	SE
+Västra Ösjösjön	s	62.6906	12.3252	Tännäs, Härjedalens kommun	SE
+Västra Överängsbäcken	a	61.5802	12.4620	Särna, Älvdalens kommun	SE
+Västra ån	a	59.2324	14.7029	Knista, Lekebergs kommun	SE
+Västra Lillträsket	s	60.0128	23.3866	Nyland	FI
+Västra Långträsket	s	63.1618	21.7657	Vaasa, Österbotten	FI
+Västra Abborrsjön	o	59.9917	12.5944	Gunnarskog, Arvika kommun	SE
+Västra Ackkärrstorp	o	59.5121	14.1339	Lungsund, Storfors kommun	SE
+Västra Acksjön	o	59.6500	13.7333	Karlstads kommun	SE
+Västra Agebo	o	56.6791	15.8343	Madesjö, Nybro kommun	SE
+Västra Alarp	o	57.9235	13.4818	Blidsberg, Ulricehamns kommun	SE
+Västra Almarkaröd	o	55.8271	13.7115	Hörby kommun	SE
+Västra Alsjö	o	56.6318	15.8108	Oskar, Nybro kommun	SE
+Västra Alsjö	o	56.6343	15.6267	Vissefjärda, Emmaboda kommun	SE
+Västra Alstad	o	55.4472	13.2089	Västra Alstad, Trelleborgs kommun	SE
+Västra Andersbo	o	59.9907	17.2293	Jumkil, Uppsala kommun	SE
+Västra Angvågen	o	63.6333	13.9667	Krokoms kommun	SE
+Västra Ansvar	o	66.6091	22.7422	Överkalix kommun	SE
+Västra Armasjärvi	o	66.3089	23.4827	Hietaniemi, Övertorneå kommun	SE
+Västra Aspång	o	58.6005	11.5314	Svarteborg, Munkedals kommun	SE
+Västra Attarp	o	57.7429	15.2831	Svinhult, Ydre kommun	SE
+Västra Backa	o	59.0294	14.8270	Viby, Hallsbergs kommun	SE
+Västra Backemon	o	59.8649	12.6188	Gunnarskog, Arvika kommun	SE
+Västra Backen	o	59.0828	14.6716	Skagershult, Laxå kommun	SE
+Västra Backen	o	60.1447	12.9578	Fryksände, Torsby kommun	SE
+Västra Backtäkten	o	61.9883	17.0640	Bergsjö, Nordanstigs kommun	SE
+Västra Balkbodarna	o	60.6673	14.8419	Leksand, Leksands kommun	SE
+Västra Basseberg	o	57.4679	13.9194	Åker, Vaggeryds kommun	SE
+Västra Berg	o	58.1113	11.8616	Ödsmål, Stenungsunds kommun	SE
+Västra Berg	o	58.1429	12.0199	Hjärtum, Lilla Edets kommun	SE
+Västra Berg	o	58.8896	12.4874	Ånimskog, Åmåls kommun	SE
+Västra Berg	o	59.5441	14.2522	Storfors kommun	SE
+Västra Berga	o	56.0687	12.7081	Helsingborg kommun	SE
+Västra Berga	o	59.6794	12.5305	Arvika kommun	SE
+Västra Berga	o	60.0193	13.0917	Lysvik, Sunne kommun	SE
+Västra Berge	o	61.8333	16.5000	Hudiksvalls kommun	SE
+Västra Berget	o	56.6545	14.8614	Väckelsång, Tingsryds kommun	SE
+Västra Berget	o	57.9594	12.5642	Rödene, Alingsås kommun	SE
+Västra Berget	o	59.4372	14.8561	Viker, Nora kommun	SE
+Västra Bergfallet	o	58.9416	14.8417	Snavlunda, Askersunds kommun	SE
+Västra Bergum	o	57.8124	12.1681	Bergum, Göteborgs kommun	SE
+Västra Birsta	o	62.4448	17.3267	Skön, Sundsvalls kommun	SE
+Västra Bjurvik	o	59.0568	14.1931	Rudskoga, Kristinehamns kommun	SE
+Västra Björkhöjden	o	63.4404	16.0353	Ramsele, Ragunda kommun	SE
+Västra Björkhöjden	o	63.4420	15.9977	Ramsele, Sollefteå kommun	SE
+Västra Björklund	o	59.5982	15.3439	Lindesberg, Lindesbergs kommun	SE
+Västra Björnamåla	o	56.2854	14.8924	Asarum, Karlshamns kommun	SE
+Västra Björnen	o	63.3934	13.1290	Åre kommun	SE
+Västra Björntjärn	o	59.3049	14.6629	Karlskoga kommun	SE
+Västra Bleken	o	58.6116	12.2197	Sundals-Ryr, Vänersborgs kommun	SE
+Västra Blisterliden	o	64.4255	20.2779	Burträsk, Skellefteå kommun	SE
+Västra Blöthult	o	59.7535	13.0326	Västra Ämtervik, Sunne kommun	SE
+Västra Bockabo	o	56.4889	15.6523	Vissefjärda, Emmaboda kommun	SE
+Västra Boda	o	57.6892	12.8025	Borås kommun	SE
+Västra Boda	o	57.8714	12.8573	Vänga, Borås kommun	SE
+Västra Boda	o	59.2702	12.2132	Sillerud, Årjängs kommun	SE
+Västra Boda	o	59.3554	11.9243	Trankil, Årjängs kommun	SE
+Västra Boda	o	59.3970	11.7952	Västra Fågelvik, Årjängs kommun	SE
+Västra Boda	o	59.8500	12.0000	Eda kommun	SE
+Västra Bodane	o	58.5229	12.1246	Frändefors, Vänersborgs kommun	SE
+Västra Bodane	o	59.0164	12.5264	Edsleskog, Åmåls kommun	SE
+Västra Bodarne	o	57.8924	12.4767	Alingsås kommun	SE
+Västra Bodvallen	o	66.0500	21.0167	Bodens kommun	SE
+Västra Bogane	o	58.2163	11.7819	Myckleby, Orust kommun	SE
+Västra Bollasjö	o	56.3439	15.5775	Fridlevstad, Karlskrona kommun	SE
+Västra Bollestad	o	57.8906	11.8807	Hålta, Kungälvs kommun	SE
+Västra Bollestad	o	57.8937	11.9427	Kareby, Kungälvs kommun	SE
+Västra Bomhus	o	55.5598	13.3835	Genarp, Lunds kommun	SE
+Västra Bondagården	o	56.6562	14.9022	Väckelsång, Tingsryds kommun	SE
+Västra Bondäng	o	59.0715	18.2115	Österhaninge, Haninge kommun	SE
+Västra Bor	o	59.5608	15.2761	Lindesberg, Lindesbergs kommun	SE
+Västra Borgvik	o	59.3547	12.9321	Borgvik, Grums kommun	SE
+Västra Born	o	60.4767	14.0330	Äppelbo, Vansbro kommun	SE
+Västra Born	o	60.9587	15.2558	Rättvik, Rättviks kommun	SE
+Västra Born	o	61.3552	15.5608	Voxna, Ovanåkers kommun	SE
+Västra Borstatorp	o	56.7069	15.5047	Algutsboda, Emmaboda kommun	SE
+Västra Bovallen	o	66.0505	21.0086	Edefors, Bodens kommun	SE
+Västra Brandshagen	o	58.3883	13.4785	Skara kommun	SE
+Västra Brantelid	o	56.5399	14.3010	Virestad, Älmhults kommun	SE
+Västra Brattebäcken	o	59.3755	14.4026	Karlskoga kommun	SE
+Västra Brattmon	o	63.6167	14.0667	Krokoms kommun	SE
+Västra Braxsele	o	63.9390	19.3855	Bjurholm, Bjurholms kommun	SE
+Västra Bredasjö	o	56.5489	15.6635	Vissefjärda, Emmaboda kommun	SE
+Västra Bredsjö	o	59.9894	15.1937	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Bredsjönäs	o	60.2367	13.8940	Malung, Malung-Sälens kommun	SE
+Västra Brevik	o	59.7279	12.3370	Ny, Arvika kommun	SE
+Västra Bro	o	58.6710	11.3243	Tanum, Tanums kommun	SE
+Västra Brobacken	o	59.9799	13.5303	Norra Råda, Hagfors kommun	SE
+Västra Broby	o	56.1167	12.8833	Åstorps kommun	SE
+Västra Brosäter	o	59.1760	13.0695	Bro, Säffle kommun	SE
+Västra Brosättra	o	59.7397	18.2804	Rimbo, Norrtälje kommun	SE
+Västra Brudbadet	o	57.6540	14.9399	Eksjö kommun	SE
+Västra Bräcke	o	58.8625	12.4636	Ånimskog, Åmåls kommun	SE
+Västra Bränning	o	57.9438	13.2467	Od, Herrljunga kommun	SE
+Västra Brännorna	o	56.0910	13.5938	Matteröd, Hässleholms kommun	SE
+Västra Brännåsen	o	59.3603	12.3900	Sillerud, Årjängs kommun	SE
+Västra Bråstorp	o	58.5615	15.0248	Motala kommun	SE
+Västra Bråten	o	59.6757	12.9684	Brunskog, Arvika kommun	SE
+Västra Brönässätern	o	60.5589	12.9622	Dalby, Torsby kommun	SE
+Västra Bröta	o	59.1052	17.8464	Grödinge, Botkyrka kommun	SE
+Västra Bygget	o	57.2551	13.6470	Anderstorp, Gislaveds kommun	SE
+Västra Bygget	o	58.7565	13.7565	Torsö, Mariestads kommun	SE
+Västra Byggningen	o	60.1103	13.5559	Ekshärad, Hagfors kommun	SE
+Västra Byn	o	59.1167	12.6333	Åmåls kommun	SE
+Västra Bäck	o	57.2574	13.2511	Håcksvik, Svenljunga kommun	SE
+Västra Bäckadrågen	o	58.6333	13.5465	Forshem, Götene kommun	SE
+Västra Bäckebo	o	57.8867	13.9026	Habo kommun	SE
+Västra Bäcken	o	60.4051	12.8510	Vitsand, Torsby kommun	SE
+Västra Bäcktorp	o	59.7200	14.8519	Hjulsjö, Hällefors kommun	SE
+Västra Bäckängen	o	60.0895	13.0865	Fryksände, Torsby kommun	SE
+Västra Bälganet	o	56.3767	14.9511	Öljehult, Ronneby kommun	SE
+Västra Bänkarekull	o	57.1130	13.3911	Långaryd, Hylte kommun	SE
+Västra Båljan	o	58.0824	12.1886	Ale-Skövde, Lilla Edets kommun	SE
+Västra Bår	o	59.5667	15.2500	Lindesbergs kommun	SE
+Västra Bö	o	58.1595	11.7806	Långelanda, Orust kommun	SE
+Västra Bökestad	o	58.4003	15.6819	Linköping, Linköpings kommun	SE
+Västra Bölan	o	61.4822	16.9251	Enånger, Hudiksvalls kommun	SE
+Västra Bön	o	59.5128	11.8356	Töcksmark, Årjängs kommun	SE
+Västra Bön	o	59.5291	12.0107	Karlanda, Årjängs kommun	SE
+Västra Daglösviken	o	59.6340	14.2307	Färnebo, Filipstads kommun	SE
+Västra Dalarna	o	58.4538	11.4362	Tossene, Sotenäs kommun	SE
+Västra Dalby	o	59.5346	17.3437	Veckholm, Enköpings kommun	SE
+Västra Dalkullen	o	58.7011	14.9622	Hammar, Askersunds kommun	SE
+Västra Daltorp	o	58.8761	14.3333	Hova, Gullspångs kommun	SE
+Västra Deje	o	59.5654	13.4844	Nedre Ullerud, Forshaga kommun	SE
+Västra Derome	o	57.2120	12.2731	Ås, Varbergs kommun	SE
+Västra Djupdalen	o	60.0926	13.0972	Fryksände, Torsby kommun	SE
+Västra Djupkärra	o	60.0667	15.7833	Norbergs kommun	SE
+Västra Djupvik	o	58.7543	17.1171	Svärta, Nyköpings kommun	SE
+Västra Djurle	o	56.7235	14.8487	Tävelsås, Växjö kommun	SE
+Västra Djurledet	o	58.2962	14.6407	Västra Tollstad, Ödeshögs kommun	SE
+Västra Domvik	o	59.5844	14.6080	Grythyttan, Hällefors kommun	SE
+Västra Dunderberget	o	60.1085	14.5071	Säfsnäs, Ludvika kommun	SE
+Västra Ebbared	o	57.7500	12.8667	Borås	SE
+Västra Ed	o	58.0167	16.4667	Västerviks kommun	SE
+Västra Ed	o	65.9474	22.1176	Råneå, Luleå kommun	SE
+Västra Edet	o	58.7136	14.3606	Undenäs, Karlsborgs kommun	SE
+Västra Edsmyren	o	58.9198	11.9075	Dals-Ed kommun	SE
+Västra Edstena	o	58.6205	11.9485	Högsäter, Färgelanda kommun	SE
+Västra Eggvena	o	58.0833	12.8667	Herrljunga kommun	SE
+Västra Egnahem	o	55.3796	13.1414	Trelleborg, Trelleborgs kommun	SE
+Västra Egnahem	o	59.8283	14.7163	Hjulsjö, Hällefors kommun	SE
+Västra Ejaröd	o	56.0515	13.7790	Norra Mellby, Hässleholms kommun	SE
+Västra Eka	o	59.8075	18.6672	Estuna, Norrtälje kommun	SE
+Västra Ekeby	o	59.4153	16.1342	Kung Karl, Kungsörs kommun	SE
+Västra Ekedal	o	59.3220	18.3366	Gustavsberg, Värmdö kommun	SE
+Västra Ekenäs	o	57.1093	13.2695	Södra Hestra, Gislaveds kommun	SE
+Västra Ekenäs	o	58.4551	12.3088	Frändefors, Vänersborgs kommun	SE
+Västra Eketorp	o	58.9933	14.1218	Södra Råda, Gullspångs kommun	SE
+Västra Eknö	o	57.5879	16.6834	Västrum, Västerviks kommun	SE
+Västra Eknö	o	59.4420	15.9932	Björskog, Kungsörs kommun	SE
+Västra Ekås	o	57.6918	15.2360	Ingatorp, Eksjö kommun	SE
+Västra Ekåsen	o	57.6050	12.3377	Sätila, Marks kommun	SE
+Västra Eldslösa	o	58.3103	15.1329	Mjölby kommun	SE
+Västra Emmabo	o	56.6167	15.5667	Emmaboda kommun	SE
+Västra Eneby	o	58.0104	15.7055	Västra Eneby, Kinda kommun	SE
+Västra Eningsnäs	o	57.6815	12.7511	Seglora, Borås kommun	SE
+Västra Eriksberg	o	65.0218	19.9674	Jörn, Skellefteå kommun	SE
+Västra Erikstorp	o	59.2831	15.7851	Götlunda, Arboga kommun	SE
+Västra Ertseröd	o	58.6770	11.2855	Tanum, Tanums kommun	SE
+Västra Estabo	o	58.9765	15.0499	Lerbäck, Askersunds kommun	SE
+Västra Fagerhult	o	57.7686	14.6926	Flisby, Nässjö kommun	SE
+Västra Fagerslätt	o	57.7426	14.2380	Rogberga, Jönköpings kommun	SE
+Västra Falkträsket	o	64.7385	20.8923	Skellefteå kommun	SE
+Västra Falla	o	58.9298	14.9790	Snavlunda, Askersunds kommun	SE
+Västra Fallet	o	59.3695	15.5705	Fellingsbro, Lindesbergs kommun	SE
+Västra Fallet	o	59.6072	15.6816	Västra Skedvi, Köpings kommun	SE
+Västra Fallet	o	59.6200	15.1334	Lindesberg, Lindesbergs kommun	SE
+Västra Fallet	o	59.6277	13.2359	Stora Kil, Kils kommun	SE
+Västra Fallet	o	59.7519	15.2697	Ramsberg, Lindesbergs kommun	SE
+Västra Fallet	o	59.9844	16.5149	Sala kommun	SE
+Västra Fallåsen	o	61.0216	16.5680	Ockelbo kommun	SE
+Västra Finntorp	o	59.0758	12.5828	Mo, Åmåls kommun	SE
+Västra Finntorp	o	59.5881	15.3180	Lindesberg, Lindesbergs kommun	SE
+Västra Fisksjölandet	o	63.1167	15.4833	Ragunda kommun	SE
+Västra Fjälla	o	58.7807	11.8373	Gesäter, Dals-Ed kommun	SE
+Västra Fjällbo	o	59.7548	14.5066	Grythyttan, Hällefors kommun	SE
+Västra Fjället	o	58.6692	11.7176	Krokstad, Munkedals kommun	SE
+Västra Fjätdalen	o	62.1635	12.8097	Idre, Älvdalens kommun	SE
+Västra Flakaträsk	o	66.0803	22.6572	Töre, Kalix kommun	SE
+Västra Flaken	o	56.5532	15.3637	Långasjö, Emmaboda kommun	SE
+Västra Flinka	o	56.2508	13.2499	Örkelljunga kommun	SE
+Västra Flogned	o	59.7713	12.2515	Köla, Eda kommun	SE
+Västra Flor	o	61.3083	16.7622	Mo, Söderhamns kommun	SE
+Västra Flybo	o	58.4435	12.2929	Frändefors, Vänersborgs kommun	SE
+Västra Flyboda	o	56.4087	14.3190	Örkened, Osby kommun	SE
+Västra Folkestad	o	58.9153	11.2955	Skee, Strömstads kommun	SE
+Västra Forestad	o	56.0350	13.3353	Riseberga, Klippans kommun	SE
+Västra Fornås	o	58.4822	15.2335	Fornåsa, Motala kommun	SE
+Västra Fors	o	59.4932	15.4406	Fellingsbro, Lindesbergs kommun	SE
+Västra Fors	o	60.7303	13.5124	Malung, Malung-Sälens kommun	SE
+Västra Forsöle	o	58.3370	12.6505	Flo, Grästorps kommun	SE
+Västra Frutäppan	o	58.8487	16.5314	Björkvik, Katrineholms kommun	SE
+Västra Frölunda	o	57.6467	11.9294	Göteborgs stad	SE
+Västra Furtan	o	59.6448	12.7473	Brunskog, Arvika kommun	SE
+Västra Fyrby	o	59.3051	16.1524	Öja, Eskilstuna kommun	SE
+Västra Fän	o	58.9035	17.5343	Trosa kommun	SE
+Västra Färdkällan	o	61.1768	13.0715	Transtrand, Malung-Sälens kommun	SE
+Västra Fågelberget	o	64.3928	14.5526	Frostviken, Strömsunds kommun	SE
+Västra Fågelvik	o	59.4508	11.8469	Årjängs kommun	SE
+Västra Fåglasjö	o	56.5246	15.4527	Vissefjärda, Emmaboda kommun	SE
+Västra Fållen	o	56.8691	14.1537	Ryssby, Ljungby kommun	SE
+Västra Fårträsk	o	65.5106	17.9390	Sorsele kommun	SE
+Västra Föne	o	61.8320	15.8236	Färila, Ljusdals kommun	SE
+Västra Gafsele	o	64.0164	17.2588	Åsele kommun	SE
+Västra Gansåsen	o	60.8386	15.3756	Leksand, Leksands kommun	SE
+Västra Garanshult	o	56.6460	14.2918	Virestad, Älmhults kommun	SE
+Västra Gatan	o	58.5783	12.3207	Brålanda, Vänersborgs kommun	SE
+Västra Gatan	o	59.5613	15.2938	Lindesberg, Lindesbergs kommun	SE
+Västra Genastorp	o	56.3298	13.9800	Osby kommun	SE
+Västra Genastorp	o	56.3442	13.9992	Osby kommun	SE
+Västra Gillmarken	o	59.5698	17.4943	Kalmar, Håbo kommun	SE
+Västra Gjutåsen	o	60.2045	13.2797	Ekshärad, Hagfors kommun	SE
+Västra Glifsån	o	59.7722	15.4382	Ramsberg, Lindesbergs kommun	SE
+Västra Glänne	o	59.5611	13.1555	Frykerud, Kils kommun	SE
+Västra Gottbol	o	59.0667	14.2833	Kristinehamns kommun	SE
+Västra Gottne	o	63.4348	18.3897	Mo, Örnsköldsviks kommun	SE
+Västra Granberg	o	60.1975	12.8071	Fryksände, Torsby kommun	SE
+Västra Granhammar	o	59.2051	14.9434	Vintrosa, Örebro kommun	SE
+Västra Granhed	o	59.1120	16.4277	Floda, Katrineholms kommun	SE
+Västra Grannäs	o	61.1870	16.0026	Alfta, Ovanåkers kommun	SE
+Västra Gransjö	o	63.1667	16.8833	Sollefteå kommun	SE
+Västra Granudden	o	65.6451	18.5846	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Grevie	o	55.4690	13.0745	Södra Åkarp, Vellinge kommun	SE
+Västra Grinderum	o	57.6272	15.9912	Frödinge, Vimmerby kommun	SE
+Västra Grindstugan	o	59.1659	16.0118	Julita, Katrineholms kommun	SE
+Västra Grindtorpet	o	59.3681	15.0425	Kil, Örebro kommun	SE
+Västra Grunuberg	o	61.0898	14.7933	Orsa kommun	SE
+Västra Grysta	o	59.0716	16.4524	Sköldinge, Katrineholms kommun	SE
+Västra Gryttved	o	59.8222	12.1959	Köla, Eda kommun	SE
+Västra Grälebo	o	58.0287	14.5573	Gränna, Jönköpings kommun	SE
+Västra Gränd	o	57.6231	13.0598	Ljushult, Borås kommun	SE
+Västra Gränö	o	57.3938	15.5370	Järeda, Hultsfreds kommun	SE
+Västra Grönberg	o	58.7182	15.0754	Godegård, Motala kommun	SE
+Västra Gunnamo	o	57.1710	14.3501	Gällaryd, Värnamo kommun	SE
+Västra Guntorp	o	57.6740	13.6072	Grönahög, Ulricehamns kommun	SE
+Västra Gäddsjön	o	59.8075	14.5306	Hällefors kommun	SE
+Västra Gällsjöbo	o	61.1456	16.3455	Bollnäs kommun	SE
+Västra Gärde	o	57.4175	13.9424	Åker, Vaggeryds kommun	SE
+Västra Gärde	o	64.3916	21.3140	Lövånger, Skellefteå kommun	SE
+Västra Gärdet	o	57.2201	13.7774	Bredaryd, Värnamo kommun	SE
+Västra Gärdsbol	o	59.1227	14.3193	Nysund, Degerfors kommun	SE
+Västra Gärsjötorp	o	59.9242	16.2048	Västerfärnebo, Sala kommun	SE
+Västra Gåbde	o	65.8046	19.8193	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Gårda	o	56.1062	15.6044	Tjurkö, Karlskrona kommun	SE
+Västra Gåstjärnberg	o	60.4487	13.5913	Malung, Malung-Sälens kommun	SE
+Västra Göberget	o	60.0975	15.3361	Norrbärke, Smedjebackens kommun	SE
+Västra Gödalen	o	59.4713	12.0457	Karlanda, Årjängs kommun	SE
+Västra Gödeberg	o	57.5728	14.6029	Almesåkra, Nässjö kommun	SE
+Västra Göksvala	o	59.2138	14.8791	Knista, Lekebergs kommun	SE
+Västra Göksvalla	o	59.2167	14.8667	Lekebergs kommun	SE
+Västra Gölstugan	o	59.1813	15.9681	Julita, Katrineholms kommun	SE
+Västra Haddåsen	o	58.1084	14.6320	Ödeshög, Ödeshögs kommun	SE
+Västra Hagby	o	59.3200	15.6498	Götlunda, Arboga kommun	SE
+Västra Hagen	o	56.1803	15.2293	Ronneby kommun	SE
+Västra Hagen	o	57.3378	12.4360	Horred, Marks kommun	SE
+Västra Hagen	o	57.4202	11.9368	Onsala, Kungsbacka kommun	SE
+Västra Hagen	o	59.5360	15.1674	Lindesberg, Lindesbergs kommun	SE
+Västra Hagen	o	59.5454	14.9213	Nora kommun	SE
+Västra Hagen	o	59.6959	15.0465	Linde, Lindesbergs kommun	SE
+Västra Haget	o	59.8974	12.6402	Gunnarskog, Arvika kommun	SE
+Västra Haghult	o	56.4754	13.4823	Markaryd, Markaryds kommun	SE
+Västra Hagstugan	o	58.9704	15.9851	Västra Vingåker, Vingåkers kommun	SE
+Västra Halls	o	60.3141	17.4396	Tierp, Tierps kommun	SE
+Västra Hammerö	o	57.4778	12.0877	Kungsbacka kommun	SE
+Västra Hansbo	o	65.0446	16.4152	Vilhelmina kommun	SE
+Västra Harberg	o	60.1670	13.7676	Gustav Adolf, Hagfors kommun	SE
+Västra Harg	o	58.2667	15.2500	Mjölby kommun	SE
+Västra Harås	o	58.0399	11.9180	Spekeröd, Stenungsunds kommun	SE
+Västra Hasselbo	o	59.8839	17.1627	Järlåsa, Uppsala kommun	SE
+Västra Hed	o	57.2728	12.2986	Veddige, Varbergs kommun	SE
+Västra Hede	o	57.8995	11.8767	Hålta, Kungälvs kommun	SE
+Västra Hedemora	o	59.2725	16.6534	Ärla, Eskilstuna kommun	SE
+Västra Heden	o	57.9481	12.5615	Alingsås kommun	SE
+Västra Heden	o	59.1841	16.1498	Julita, Katrineholms kommun	SE
+Västra Hedetorp	o	59.9833	13.4975	Norra Råda, Hagfors kommun	SE
+Västra Hedängen	o	58.8736	11.2415	Skee, Strömstads kommun	SE
+Västra Hedängen	o	58.8805	11.2718	Skee, Strömstads kommun	SE
+Västra Hedåssätern	o	60.5264	13.2293	Norra Ny, Torsby kommun	SE
+Västra Herkhult	o	58.1671	15.0125	Ekeby, Boxholms kommun	SE
+Västra Hindalebyn	o	58.8809	11.9869	Dals-Ed kommun	SE
+Västra Hinsetakan	o	58.6104	12.2705	Sundals-Ryr, Vänersborgs kommun	SE
+Västra Hinshyttan	o	60.4717	16.0078	Husby, Hedemora kommun	SE
+Västra Hjoggböle	o	64.5749	20.9353	Bureå, Skellefteå kommun	SE
+Västra Hjälteby	o	58.0494	11.7044	Valla, Tjörns kommun	SE
+Västra Hjärta	o	58.9376	15.2660	Lerbäck, Askersunds kommun	SE
+Västra Hoby	o	55.7879	13.1638	Västra Hoby, Lunds kommun	SE
+Västra Holmlund	o	64.7873	20.4935	Skellefteå kommun	SE
+Västra Holmsvattensel	o	66.2247	21.3812	Råneå, Bodens kommun	SE
+Västra Hovlanda	o	59.3158	13.5331	Hammarö kommun	SE
+Västra Hult	o	56.3626	15.1419	Backaryd, Ronneby kommun	SE
+Västra Hult	o	56.5146	15.6654	Vissefjärda, Emmaboda kommun	SE
+Västra Hult	o	57.1033	14.3091	Gällaryd, Värnamo kommun	SE
+Västra Hult	o	57.1405	14.0078	Värnamo kommun	SE
+Västra Hult	o	57.3135	14.3186	Nydala, Värnamo kommun	SE
+Västra Hult	o	57.3579	14.0163	Åker, Vaggeryds kommun	SE
+Västra Hult	o	57.5432	14.6583	Almesåkra, Nässjö kommun	SE
+Västra Hult	o	57.5435	14.1535	Byarum, Vaggeryds kommun	SE
+Västra Hult	o	57.9313	15.1736	Asby, Ydre kommun	SE
+Västra Hult	o	59.5797	13.8182	Nyed, Karlstads kommun	SE
+Västra Hult	o	59.5854	15.3669	Lindesberg, Lindesbergs kommun	SE
+Västra Hultet	o	58.2623	15.4517	Nykil, Linköpings kommun	SE
+Västra Hultstugan	o	59.0286	15.9177	Västra Vingåker, Vingåkers kommun	SE
+Västra Hulu	o	57.1191	13.1823	Södra Hestra, Gislaveds kommun	SE
+Västra Hulvik	o	59.1552	14.7808	Kvistbro, Lekebergs kommun	SE
+Västra Hummelkölen	o	61.6647	15.6376	Färila, Ljusdals kommun	SE
+Västra Hundsäng	o	55.7941	13.4001	Skarhult, Eslövs kommun	SE
+Västra Hunghult	o	57.6375	12.6879	Seglora, Borås kommun	SE
+Västra Hungvik	o	59.5797	12.6793	Högerud, Arvika kommun	SE
+Västra Husby	o	59.4263	16.9500	Vansö, Strängnäs kommun	SE
+Västra Hyggås	o	57.1530	13.2359	Södra Hestra, Gislaveds kommun	SE
+Västra Hyltan	o	56.4267	13.9349	Osby kommun	SE
+Västra Hylte	o	56.9899	13.2227	Färgaryd, Hylte kommun	SE
+Västra Hylte	o	57.0026	13.2910	Färgaryd, Hylte kommun	SE
+Västra Häljestad	o	58.5095	16.4227	Kuddby, Norrköpings kommun	SE
+Västra Hällasjö	o	56.6725	15.5123	Algutsboda, Emmaboda kommun	SE
+Västra Hällstorp	o	57.7281	14.1296	Barnarp, Jönköpings kommun	SE
+Västra Hämmen	o	58.8680	11.3622	Skee, Strömstads kommun	SE
+Västra Härja	o	59.0217	14.8184	Viby, Hallsbergs kommun	SE
+Västra Hässelmara	o	59.0836	18.4108	Ornö, Haninge kommun	SE
+Västra Hävden	o	59.6539	13.7752	Nyed, Karlstads kommun	SE
+Västra Håhult	o	57.6178	12.9842	Kinnarumma, Borås kommun	SE
+Västra Högahult	o	56.6199	13.7506	Hinneryd, Markaryds kommun	SE
+Västra Högen	o	58.9167	12.1333	Bengtsfors kommun	SE
+Västra Högkulla	o	65.0128	19.0194	Norsjö kommun	SE
+Västra Högliden	o	65.1053	20.2068	Jörn, Skellefteå kommun	SE
+Västra Höglunda	o	59.1295	12.8947	Säffle kommun	SE
+Västra Höjden	o	59.5428	14.6483	Nora kommun	SE
+Västra Hökesäter	o	58.8779	11.8624	Dals-Ed kommun	SE
+Västra Hökmark	o	64.4430	21.2342	Lövånger, Skellefteå kommun	SE
+Västra Höle	o	61.3966	16.6053	Rengsjö, Bollnäs kommun	SE
+Västra Höreda	o	57.7547	14.4548	Lekeryd, Jönköpings kommun	SE
+Västra Ingaryd	o	57.0588	13.6565	Ås, Gislaveds kommun	SE
+Västra Ingersby	o	59.7936	13.0705	Sunne kommun	SE
+Västra Jakobsberg	o	59.4251	17.8124	Järfälla kommun	SE
+Västra Johannisberg	o	65.4005	18.1487	Sorsele kommun	SE
+Västra Jonsbo	o	57.2270	13.7920	Bredaryd, Värnamo kommun	SE
+Västra Jordal	o	57.9765	11.9112	Jörlanda, Stenungsunds kommun	SE
+Västra Jordkullen	o	59.5854	14.2585	Storfors kommun	SE
+Västra Jämteböle	o	64.0019	19.7710	Vännäs kommun	SE
+Västra Jära	o	57.7494	13.9135	Mulseryd, Jönköpings kommun	SE
+Västra Jära	o	57.7536	13.9518	Mulseryd, Jönköpings kommun	SE
+Västra Järsjön	o	60.2689	15.3675	Norrbärke, Smedjebackens kommun	SE
+Västra Järskalleby	o	58.6370	14.9618	Västra Ny, Motala kommun	SE
+Västra Jössefors	o	59.6690	12.4464	Älgå, Arvika kommun	SE
+Västra Kalhult	o	56.3667	14.0167	Osby kommun	SE
+Västra Kallset	o	57.1644	13.3091	Villstad, Gislaveds kommun	SE
+Västra Kalsrud	o	58.5031	12.3157	Frändefors, Vänersborgs kommun	SE
+Västra Kalvia	o	57.1491	13.2218	Södra Hestra, Gislaveds kommun	SE
+Västra Kannik	o	55.7017	13.0768	Fjelie, Lomma kommun	SE
+Västra Karaby	o	55.8095	13.0481	Västra Karaby, Kävlinge kommun	SE
+Västra Karlberg	o	65.8354	21.3816	Överluleå, Bodens kommun	SE
+Västra Karlsborg	o	58.9197	16.5532	Bettna, Flens kommun	SE
+Västra Karlsmyran	o	63.0779	16.8517	Graninge, Sollefteå kommun	SE
+Västra Karlsnäs	o	55.8798	13.1197	Norra Skrävlinge, Svalövs kommun	SE
+Västra Karlstorp	o	58.2852	15.2016	Västra Harg, Mjölby kommun	SE
+Västra Karsbo	o	56.3205	15.8721	Torsås kommun	SE
+Västra Kasamark	o	63.7663	19.9252	Umeå kommun	SE
+Västra Kattala	o	58.8858	15.5517	Bo, Hallsbergs kommun	SE
+Västra Kattarp	o	55.5783	13.0316	Malmö kommun	SE
+Västra Kedevad	o	58.4158	14.8575	Strå, Vadstena kommun	SE
+Västra Kedjeåsen	o	59.4752	14.4836	Karlskoga kommun	SE
+Västra Kesasjärv	o	66.2994	22.3449	Överkalix kommun	SE
+Västra Kiilisjärvi	o	66.2500	23.1833	Överkalix kommun	SE
+Västra Kirjaluokta	o	67.4066	18.7483	Gällivare kommun	SE
+Västra Klagstorp	o	55.5283	12.9913	Västra Klagstorp, Malmö kommun	SE
+Västra Klagstorp	o	55.5285	12.9599	Västra Klagstorp, Malmö kommun	SE
+Västra Klappe	o	56.1563	12.6548	Viken, Höganäs kommun	SE
+Västra Klarbäck	o	58.8804	12.3009	Tisselskog, Bengtsfors kommun	SE
+Västra Klasbäck	o	58.5766	15.4204	Ljung, Linköpings kommun	SE
+Västra Klennoret	o	59.4635	14.2161	Lungsund, Storfors kommun	SE
+Västra Klippingsbo	o	56.5286	15.6912	Vissefjärda, Emmaboda kommun	SE
+Västra Kloten	o	59.8709	15.2518	Ramsberg, Lindesbergs kommun	SE
+Västra Klypen	o	59.7992	12.6520	Gunnarskog, Arvika kommun	SE
+Västra Klätten	o	60.1145	13.1165	Fryksände, Torsby kommun	SE
+Västra Knyttkärr	o	59.0167	12.6833	Åmåls kommun	SE
+Västra Knåll	o	59.5506	12.5409	Glava, Arvika kommun	SE
+Västra Kohagen	o	59.1601	15.5887	Lännäs, Örebro kommun	SE
+Västra Kolberga	o	58.9467	16.2437	Stora Malm, Katrineholms kommun	SE
+Västra Kollungeröd	o	58.1749	11.7729	Långelanda, Orust kommun	SE
+Västra Kolsäter	o	58.7667	11.8000	Munkedals kommun	SE
+Västra Koltorpet	o	58.2625	15.0488	Ekeby, Boxholms kommun	SE
+Västra Kommedalen	o	58.2570	15.0608	Ekeby, Boxholms kommun	SE
+Västra Komsta	o	62.5000	16.1333	Ånge kommun	SE
+Västra Korsbyn	o	58.8967	12.4915	Ånimskog, Åmåls kommun	SE
+Västra Korsvik	o	58.4266	11.6473	Foss, Munkedals kommun	SE
+Västra Korungeröd	o	58.7909	11.5403	Naverstad, Tanums kommun	SE
+Västra Kottorp	o	58.5498	15.4917	Stjärnorp, Linköpings kommun	SE
+Västra Kroken	o	56.3735	15.1573	Backaryd, Ronneby kommun	SE
+Västra Kroknäs	o	64.1684	20.3209	Sävar, Umeå kommun	SE
+Västra Kryckeltjärn	o	64.2435	19.7993	Degerfors, Vindelns kommun	SE
+Västra Kråkerum	o	57.0488	16.4368	Mönsterås kommun	SE
+Västra Kråktorp	o	59.5210	12.6298	Glava, Arvika kommun	SE
+Västra Kråpan	o	62.0679	17.4082	Gnarp, Nordanstigs kommun	SE
+Västra Kulla	o	57.8900	15.0448	Asby, Ydre kommun	SE
+Västra Kullshestra	o	57.5776	13.8336	Stengårdshult, Gislaveds kommun	SE
+Västra Kulltorp	o	57.3056	16.1301	Döderhult, Oskarshamns kommun	SE
+Västra Kulltorp	o	58.8352	16.2847	Björkvik, Katrineholms kommun	SE
+Västra Kumla	o	59.2041	17.4011	Turinge, Nykvarns kommun	SE
+Västra Kvarn	o	56.2762	12.8510	Barkåkra, Ängelholms kommun	SE
+Västra Kvarnaryd	o	57.1752	13.3325	Villstad, Gislaveds kommun	SE
+Västra Kvarnsjöbacken	o	58.7172	14.5044	Tived, Laxå kommun	SE
+Västra Kyrkbäcken	o	64.6493	20.6394	Skellefteå kommun	SE
+Västra Kälen	o	63.3500	14.3833	Krokoms kommun	SE
+Västra Källan	o	59.9713	15.3934	Malingsbo, Smedjebackens kommun	SE
+Västra Kännestorp	o	58.0235	11.8617	Spekeröd, Stenungsunds kommun	SE
+Västra Kärne	o	59.4533	14.4844	Karlskoga kommun	SE
+Västra Kärr	o	58.4135	15.0802	Allhelgona, Mjölby kommun	SE
+Västra Kärr	o	58.6032	12.3371	Erikstad, Melleruds kommun	SE
+Västra Kärr	o	59.2353	12.0897	Vårvik, Bengtsfors kommun	SE
+Västra Kärr	o	60.1154	13.0563	Fryksände, Torsby kommun	SE
+Västra Kärra	o	59.3500	13.2331	Karlstads kommun	SE
+Västra Kärret	o	59.3683	14.0784	Varnum, Kristinehamns kommun	SE
+Västra Kärrhuset	o	56.0494	13.6833	Norra Mellby, Hässleholms kommun	SE
+Västra Kärrsjö	o	63.7413	18.5381	Björna, Örnsköldsviks kommun	SE
+Västra Kärrstorp	o	55.4992	13.1587	Västra Kärrstorp, Svedala kommun	SE
+Västra Kåphult	o	56.4670	13.3134	Knäred, Laholms kommun	SE
+Västra Kåsböle	o	64.5072	21.2895	Lövånger, Skellefteå kommun	SE
+Västra Kölsjön	o	59.8601	15.1285	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Ladängen	o	59.9150	14.0888	Nordmark, Filipstads kommun	SE
+Västra Lagnö	o	59.5369	18.7311	Ljusterö, Österåkers kommun	SE
+Västra Lainejaur	o	65.2395	18.8446	Malå kommun	SE
+Västra Lainijaur	o	65.2333	18.8500	Malå kommun	SE
+Västra Laisvall	o	66.1015	17.1192	Arjeplog, Arjeplogs kommun	SE
+Västra Laxviken	o	63.8100	14.6490	Laxsjö, Krokoms kommun	SE
+Västra Ledinge	o	59.6909	18.4673	Skederid, Norrtälje kommun	SE
+Västra Lerkvilla	o	58.7540	11.8559	Lerdal, Färgelanda kommun	SE
+Västra Lersätter	o	59.4999	13.2903	Stora Kil, Kils kommun	SE
+Västra Libby	o	59.7352	18.5436	Husby-Sjuhundra, Norrtälje kommun	SE
+Västra Lidekvarn	o	57.0831	14.8196	Tolg, Växjö kommun	SE
+Västra Liden	o	65.3075	21.2240	Piteå kommun	SE
+Västra Lillaverke	o	56.6535	15.8612	Oskar, Nybro kommun	SE
+Västra Lillmon	o	60.8634	13.3836	Lima, Malung-Sälens kommun	SE
+Västra Lillselet	o	66.5656	22.7470	Överkalix kommun	SE
+Västra Limmingsviken	o	59.5863	14.5535	Grythyttan, Hällefors kommun	SE
+Västra Lindhult	o	58.9032	14.3861	Finnerödja, Laxå kommun	SE
+Västra Lindsrödjan	o	58.8736	14.8525	Askersund, Askersunds kommun	SE
+Västra Lindstorp	o	57.9075	15.2731	Asby, Ydre kommun	SE
+Västra Lindstorp	o	58.7116	12.4089	Gunnarsnäs, Melleruds kommun	SE
+Västra Lindås	o	57.5633	11.9432	Askim, Göteborgs kommun	SE
+Västra Ljungberg	o	57.4306	13.9968	Åker, Vaggeryds kommun	SE
+Västra Ljungby	o	56.0361	14.3340	Nymö, Kristianstads kommun	SE
+Västra Ljungby	o	56.3339	12.7745	Förslöv, Båstads kommun	SE
+Västra Lonntorp	o	59.3742	14.4697	Karlskoga kommun	SE
+Västra Lund	o	57.8883	15.5309	Tidersrum, Kinda kommun	SE
+Västra Lund	o	57.9517	16.2416	Odensvi, Västerviks kommun	SE
+Västra Lund	o	58.1523	15.6998	Tjärstad, Kinda kommun	SE
+Västra Lund	o	58.2717	15.5325	Nykil, Linköpings kommun	SE
+Västra Lund	o	58.3011	15.0674	Mjölby kommun	SE
+Västra Lund	o	58.3618	15.5123	Slaka, Linköpings kommun	SE
+Västra Lund	o	58.4004	15.0697	Skänninge, Mjölby kommun	SE
+Västra Lund	o	58.4659	15.4158	Flistad, Linköpings kommun	SE
+Västra Lund	o	58.5633	15.0687	Motala kommun	SE
+Västra Lund	o	58.6018	14.8922	Motala kommun	SE
+Västra Lund	o	58.6599	15.3071	Kristberg, Motala kommun	SE
+Västra Lundbacken	o	65.5228	18.9062	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Lundby	o	58.3214	15.1118	Mjölby kommun	SE
+Västra Lunde	o	62.3277	17.0161	Tuna, Sundsvalls kommun	SE
+Västra Lungstorp	o	59.5768	14.2045	Lungsund, Storfors kommun	SE
+Västra Lunnagården	o	56.9046	14.5790	Alvesta kommun	SE
+Västra Luspenåive	o	65.5330	19.3628	Arvidsjaur, Arvidsjaurs kommun	SE
+Västra Luspevárre	o	66.3832	18.6567	Arjeplog, Arjeplogs kommun	SE
+Västra Luspevárre	o	66.3851	18.6232	Arjeplog, Arjeplogs kommun	SE
+Västra Lyckås	o	57.4155	13.9414	Åker, Vaggeryds kommun	SE
+Västra Lärketorp	o	58.3459	15.1487	Mjölby kommun	SE
+Västra Långstrand	o	61.1451	13.2667	Transtrand, Malung-Sälens kommun	SE
+Västra Låsberget	o	60.1584	14.9224	Grangärde, Ludvika kommun	SE
+Västra Löa	o	59.7960	15.1440	Ramsberg, Lindesbergs kommun	SE
+Västra Lönnsvik	o	59.6062	17.8337	Husby-Ärlinghundra, Sigtuna kommun	SE
+Västra Lövfallet	o	59.9076	14.8818	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Lövlund	o	59.1766	15.9986	Julita, Katrineholms kommun	SE
+Västra Lövnäs	o	59.3683	13.8246	Väse, Karlstads kommun	SE
+Västra Lövsjön	o	63.7493	14.7134	Föllinge, Krokoms kommun	SE
+Västra Lövås	o	61.5409	16.7776	Enånger, Hudiksvalls kommun	SE
+Västra Madesjö	o	56.7306	15.8280	Madesjö, Nybro kommun	SE
+Västra Malmagen	o	62.6167	12.1333	Härjedalens kommun	SE
+Västra Malsjö	o	59.3954	13.0383	Grums kommun	SE
+Västra Mangfalla	o	59.7090	12.8430	Brunskog, Arvika kommun	SE
+Västra Mark	o	56.8876	14.7643	Växjö kommun	SE
+Västra Mark	o	58.8462	15.7377	Regna, Finspångs kommun	SE
+Västra Mark	o	59.2833	15.1667	Örebro kommun	SE
+Västra Mellby	o	56.5070	12.9683	Laholm, Laholms kommun	SE
+Västra Meltorp	o	58.7763	15.2980	Godegård, Motala kommun	SE
+Västra Merasjärvi	o	67.9218	23.1910	Muonionalusta, Pajala kommun	SE
+Västra Mesele	o	64.2395	19.6259	Degerfors, Vindelns kommun	SE
+Västra Mo	o	57.2551	14.4682	Hjälmseryd, Sävsjö kommun	SE
+Västra Mobäcken	o	58.0882	13.7206	Näs, Falköpings kommun	SE
+Västra Moghult	o	57.5095	13.5023	Nittorp, Tranemo kommun	SE
+Västra Mon	o	59.8829	13.2100	Sunne kommun	SE
+Västra Mossen	o	59.6465	14.9866	Lindesberg, Lindesbergs kommun	SE
+Västra Mosstorp	o	58.9166	16.5125	Bettna, Flens kommun	SE
+Västra Mostugan	o	59.1841	15.9503	Julita, Katrineholms kommun	SE
+Västra Munkflohögen	o	63.5694	14.9298	Häggenås, Östersunds kommun	SE
+Västra Myckelberget	o	60.6230	13.9376	Malung, Malung-Sälens kommun	SE
+Västra Myckelåsen	o	62.5755	16.2464	Torp, Ånge kommun	SE
+Västra Myra	o	61.5123	17.0014	Enånger, Hudiksvalls kommun	SE
+Västra Myrbäck	o	63.8441	19.9567	Umeå kommun	SE
+Västra Myren	o	60.0681	13.5777	Ekshärad, Hagfors kommun	SE
+Västra Märsön	o	59.5241	16.9976	Enköpings-Näs, Enköpings kommun	SE
+Västra Målajord	o	57.0667	14.8333	Växjö kommun	SE
+Västra Månsamåla	o	56.7517	15.5244	Algutsboda, Emmaboda kommun	SE
+Västra Mölnemad	o	58.0776	12.5627	Långared, Alingsås kommun	SE
+Västra Mörk	o	59.0881	11.3365	Lommeland, Strömstads kommun	SE
+Västra Mörkviken	o	59.3583	14.3185	Bjurtjärn, Storfors kommun	SE
+Västra Mörtnäs	o	59.5822	12.2379	Karlanda, Årjängs kommun	SE
+Västra Nereby	o	57.8143	11.8471	Harestad, Kungälvs kommun	SE
+Västra Nikkala	o	65.8109	23.8106	Nedertorneå, Haparanda kommun	SE
+Västra Nordhult	o	58.8034	14.6938	Askersund, Askersunds kommun	SE
+Västra Nordtorp	o	58.9840	13.1187	Millesvik, Säffle kommun	SE
+Västra Nordängen	o	58.8375	11.6920	Naverstad, Tanums kommun	SE
+Västra Nordås	o	63.9769	18.1072	Fredrika, Åsele kommun	SE
+Västra Nornäs	o	61.4333	13.2333	Älvdalens kommun	SE
+Västra Ny	o	58.6331	14.9831	Motala kommun	SE
+Västra Nybble	o	59.4448	15.5455	Fellingsbro, Lindesbergs kommun	SE
+Västra Nybbletorpet	o	57.6841	15.8352	Vimmerby kommun	SE
+Västra Nybygget	o	58.8027	14.2787	Älgarås, Töreboda kommun	SE
+Västra Nybygget	o	58.9753	17.6828	Mörkö, Södertälje kommun	SE
+Västra Nybygget	o	59.8241	14.9686	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Nybyn	o	66.3666	22.8240	Överkalix kommun	SE
+Västra Nydala	o	56.8321	14.3254	Vislanda, Alvesta kommun	SE
+Västra Nyhem	o	58.1520	12.7531	Essunga kommun	SE
+Västra Nyland	o	63.7035	15.1566	Gåxsjö, Strömsunds kommun	SE
+Västra Nyliden	o	64.7336	20.1211	Skellefteå kommun	SE
+Västra Nyrup	o	55.9652	13.4704	Munkarp, Höörs kommun	SE
+Västra Nyvallen	o	62.0965	16.9640	Bergsjö, Nordanstigs kommun	SE
+Västra Närby	o	61.3667	16.9667	Söderhamns kommun	SE
+Västra Närlunda	o	58.6769	14.3568	Undenäs, Karlsborgs kommun	SE
+Västra Näs	o	56.0191	14.5791	Mjällby, Sölvesborgs kommun	SE
+Västra Näs	o	57.6061	14.8801	Höreda, Eksjö kommun	SE
+Västra Näs	o	58.0949	11.6823	Valla, Tjörns kommun	SE
+Västra Näs	o	59.4453	14.2444	Bjurtjärn, Storfors kommun	SE
+Västra Näs	o	59.8743	12.9139	Gräsmark, Sunne kommun	SE
+Västra Näsberg	o	61.7941	15.6460	Färila, Ljusdals kommun	SE
+Västra Näset	o	64.3794	21.0375	Lövånger, Skellefteå kommun	SE
+Västra Nässja	o	57.3471	14.0492	Åker, Vaggeryds kommun	SE
+Västra Nästansjö	o	64.8360	16.4619	Vilhelmina kommun	SE
+Västra Nöbbelöv	o	55.4354	13.6185	Västra Nöbbelöv, Skurups kommun	SE
+Västra Nötön	o	59.0698	14.0439	Visnums-Kil, Kristinehamns kommun	SE
+Västra Odarslöv	o	55.7440	13.2447	Odarslöv, Lunds kommun	SE
+Västra Odensala	o	63.1500	14.6833	Östersunds kommun	SE
+Västra Ofors	o	60.8578	13.4036	Lima, Malung-Sälens kommun	SE
+Västra Olasbyn	o	59.0031	11.9700	Håbol, Dals-Ed kommun	SE
+Västra Olinge	o	56.2086	14.0374	Gryt, Östra Göinge kommun	SE
+Västra Olsätterstorp	o	59.7345	13.4791	Övre Ullerud, Forshaga kommun	SE
+Västra Ormsjö	o	64.4187	16.0187	Dorotea kommun	SE
+Västra Oron	o	57.7921	15.0679	Askeryd, Aneby kommun	SE
+Västra Ovanby	o	60.0897	18.1804	Ekeby, Östhammars kommun	SE
+Västra Oxnö	o	58.8900	17.8397	Torö, Nynäshamns kommun	SE
+Västra Pengfors	o	63.9328	19.6520	Vännäs kommun	SE
+Västra Perstorp	o	58.8012	14.6567	Askersund, Askersunds kommun	SE
+Västra Porris	o	57.5868	12.1341	Lindome, Mölndals kommun	SE
+Västra Posjärv	o	66.4520	23.0729	Överkalix kommun	SE
+Västra Prästgårdsängen	o	58.5316	13.4950	Götene kommun	SE
+Västra Pukaberg	o	56.4023	15.5144	Sillhövda, Karlskrona kommun	SE
+Västra Puttarna	o	58.3056	11.4639	Lyse, Lysekils kommun	SE
+Västra Päckfallet	o	60.2588	13.9713	Äppelbo, Vansbro kommun	SE
+Västra Radnejaur	o	65.9967	18.1670	Arjeplog, Arjeplogs kommun	SE
+Västra Rajski	o	60.4572	12.7358	Nyskoga, Torsby kommun	SE
+Västra Ramlösa	o	56.0333	12.7333	Helsingborg	SE
+Västra Ramnebo	o	57.5083	16.4657	Misterhult, Oskarshamns kommun	SE
+Västra Rannekärr	o	57.9777	11.8915	Jörlanda, Stenungsunds kommun	SE
+Västra Ravelsbygd	o	56.8333	15.9167	Nybro kommun	SE
+Västra Resebo	o	56.7862	15.8477	Madesjö, Nybro kommun	SE
+Västra Resteröd	o	58.2575	11.8733	Resteröd, Uddevalla kommun	SE
+Västra Rickeby	o	59.6899	17.8766	Odensala, Sigtuna kommun	SE
+Västra Rickeby	o	59.7422	18.1357	Gottröra, Norrtälje kommun	SE
+Västra Rijtsemjåhkå	o	67.7207	17.4372	Gällivare kommun	SE
+Västra Rijtsemjåhkå	o	67.7210	17.3759	Gällivare kommun	SE
+Västra Ringarp	o	56.2504	13.2993	Örkelljunga kommun	SE
+Västra Ringby	o	57.9191	11.9286	Kareby, Kungälvs kommun	SE
+Västra Ringstad	o	59.6027	13.1106	Frykerud, Kils kommun	SE
+Västra Risliden	o	64.6546	20.3151	Burträsk, Skellefteå kommun	SE
+Västra Romnarp	o	57.8987	14.3018	Skärstad, Jönköpings kommun	SE
+Västra Roteberg	o	61.3974	15.8188	Ovanåker, Ovanåkers kommun	SE
+Västra Rud	o	59.1356	15.7171	Lännäs, Örebro kommun	SE
+Västra Rud	o	59.5055	12.6913	Stavnäs, Arvika kommun	SE
+Västra Ruvallen	o	62.6020	12.5812	Tännäs, Härjedalens kommun	SE
+Västra Ryd	o	55.5484	13.1892	Skabersjö, Svedala kommun	SE
+Västra Ryd	o	55.9842	13.9223	Träne, Kristianstads kommun	SE
+Västra Ryd	o	56.3042	15.1787	Bräkne-Hoby, Ronneby kommun	SE
+Västra Ryd	o	57.8000	15.1500	Ydre kommun	SE
+Västra Ryda	o	57.5258	13.4659	Nittorp, Tranemo kommun	SE
+Västra Ryda	o	57.9238	13.2521	Murum, Ulricehamns kommun	SE
+Västra Rynninge	o	59.2400	15.4889	Stora Mellösa, Örebro kommun	SE
+Västra Ryr	o	57.9170	12.0293	Romelanda, Kungälvs kommun	SE
+Västra Råbäcken	o	65.7609	21.5437	Överluleå, Bodens kommun	SE
+Västra Rågrena	o	57.5175	14.6560	Bringetofta, Nässjö kommun	SE
+Västra Röd	o	57.8035	11.8226	Harestad, Kungälvs kommun	SE
+Västra Röd	o	57.8504	11.7631	Torsby, Kungälvs kommun	SE
+Västra Röd	o	58.0336	11.7085	Valla, Tjörns kommun	SE
+Västra Röd	o	58.0811	11.9819	Ucklum, Stenungsunds kommun	SE
+Västra Röd	o	58.0922	12.0901	Västerlanda, Lilla Edets kommun	SE
+Västra Röd	o	58.1238	11.7413	Långelanda, Orust kommun	SE
+Västra Rödeby	o	56.2531	15.6144	Rödeby, Karlskrona kommun	SE
+Västra Rödja	o	58.7034	15.1023	Godegård, Motala kommun	SE
+Västra Rödjan	o	57.0308	14.0442	Dörarp, Ljungby kommun	SE
+Västra Rölanda	o	58.5259	12.1898	Frändefors, Vänersborgs kommun	SE
+Västra Rönnedal	o	56.9014	14.5343	Alvesta kommun	SE
+Västra Rönningen	o	58.8843	12.1189	Ödskölt, Bengtsfors kommun	SE
+Västra Rönningen	o	59.7685	12.5585	Gunnarskog, Arvika kommun	SE
+Västra Rönningstorp	o	60.2858	17.9834	Valö, Östhammars kommun	SE
+Västra Rönnäs	o	60.7036	15.1218	Leksand, Leksands kommun	SE
+Västra Rörbäck	o	58.2641	11.5666	Bokenäs, Uddevalla kommun	SE
+Västra Rösbacken	o	60.1066	12.7811	Lekvattnet, Torsby kommun	SE
+Västra Salbofall	o	59.7905	14.9166	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Sallerup	o	55.8254	13.2595	Eslöv, Eslövs kommun	SE
+Västra Sandbäcken	o	59.2972	14.6588	Karlskoga kommun	SE
+Västra Sandsjärv	o	66.3611	22.6319	Överkalix kommun	SE
+Västra Sandsjön	o	59.9790	15.1527	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Sandstugan	o	59.0265	15.9820	Västra Vingåker, Vingåkers kommun	SE
+Västra Sandvik	o	64.8980	16.6931	Vilhelmina kommun	SE
+Västra Segelhult	o	58.6259	16.8811	Tunaberg, Nyköpings kommun	SE
+Västra Segersta	o	58.8247	17.3161	Bälinge, Nyköpings kommun	SE
+Västra Seglehult	o	56.9401	13.3174	Färgaryd, Hylte kommun	SE
+Västra Segmon	o	59.2692	13.0221	Ed, Grums kommun	SE
+Västra Sikvik	o	60.6755	17.2700	Gävle kommun	SE
+Västra Sirbomark	o	59.0842	14.3545	Nysund, Degerfors kommun	SE
+Västra Sirsjötorp	o	59.1012	14.4756	Nysund, Degerfors kommun	SE
+Västra Sjulsmark	o	64.1366	20.6276	Bygdeå, Robertsfors kommun	SE
+Västra Sjöbo	o	56.8423	16.0726	Kristvalla, Nybro kommun	SE
+Västra Sjögar	o	58.9462	12.6110	Tydje, Åmåls kommun	SE
+Västra Sjöslätt	o	57.8582	13.3118	Södra Ving, Ulricehamns kommun	SE
+Västra Sjötorp	o	58.5967	14.1825	Ekeskog, Töreboda kommun	SE
+Västra Skagene	o	59.2947	13.4835	Hammarö kommun	SE
+Västra Skarpåsen	o	58.5176	15.4716	Ljung, Linköpings kommun	SE
+Västra Skarsvad	o	59.6565	16.8476	Björksta, Västerås kommun	SE
+Västra Skavåsen	o	61.0565	14.7453	Orsa kommun	SE
+Västra Skedebäckshult	o	56.8322	15.8132	Madesjö, Nybro kommun	SE
+Västra Skedvi	o	59.5667	15.6833	Köpings kommun	SE
+Västra Skirbråten	o	58.8117	14.7040	Askersund, Askersunds kommun	SE
+Västra Skog	o	57.4195	12.2788	Förlanda, Kungsbacka kommun	SE
+Västra Skogen	o	57.0395	14.0385	Dörarp, Ljungby kommun	SE
+Västra Skogen	o	58.6979	13.7866	Leksberg, Mariestads kommun	SE
+Västra Skoghuset	o	55.4752	13.9688	Tosterup, Tomelilla kommun	SE
+Västra Skogskärr	o	59.1771	14.3346	Nysund, Degerfors kommun	SE
+Västra Skogstorp	o	58.6035	15.7541	Vånga, Norrköpings kommun	SE
+Västra Skogstorp	o	59.8329	15.2856	Ramsberg, Lindesbergs kommun	SE
+Västra Skogstorpet	o	58.9971	12.5188	Fröskog, Åmåls kommun	SE
+Västra Skruke	o	59.1290	15.3921	Sköllersta, Hallsbergs kommun	SE
+Västra Skrussrud	o	59.2401	12.7859	Kila, Säffle kommun	SE
+Västra Skräddartorp	o	59.9866	15.3211	Malingsbo, Smedjebackens kommun	SE
+Västra Skrävlinge	o	55.5833	13.0333	Malmö	SE
+Västra Skråmträsk	o	64.6553	20.5675	Burträsk, Skellefteå kommun	SE
+Västra Skyberg	o	59.6276	12.4721	Älgå, Arvika kommun	SE
+Västra Skymnäs	o	59.9104	13.5055	Norra Råda, Hagfors kommun	SE
+Västra Skägga	o	59.4152	18.4419	Värmdö kommun	SE
+Västra Skälö	o	57.5893	16.6062	Västrum, Västerviks kommun	SE
+Västra Skörje	o	56.3667	15.1333	Ronneby kommun	SE
+Västra Slingsö	o	57.6365	16.4915	Västrum, Västerviks kommun	SE
+Västra Slätafly	o	56.3593	15.8616	Torsås kommun	SE
+Västra Slätten	o	60.3051	14.2095	Järna, Vansbro kommun	SE
+Västra Slätthult	o	57.7669	12.3329	Lerum, Lerums kommun	SE
+Västra Slättom	o	59.3925	14.0189	Ölme, Kristinehamns kommun	SE
+Västra Smedbyn	o	59.2296	12.7028	Kila, Säffle kommun	SE
+Västra Smedjebol	o	58.8386	16.4716	Björkvik, Katrineholms kommun	SE
+Västra Smedshus	o	56.4242	13.0832	Våxtorp, Laholms kommun	SE
+Västra Småsjöga	o	59.2390	16.5652	Ärla, Eskilstuna kommun	SE
+Västra Solberg	o	58.5006	11.6233	Håby, Munkedals kommun	SE
+Västra Solberga	o	60.6893	15.1841	Ål, Leksands kommun	SE
+Västra Solbergshöjden	o	60.1161	14.3938	Säfsnäs, Ludvika kommun	SE
+Västra Solhöjden	o	57.8990	14.0769	Habo kommun	SE
+Västra Speke	o	59.7078	12.5469	Arvika kommun	SE
+Västra Spång	o	56.2895	13.3001	Örkelljunga kommun	SE
+Västra Spöland	o	63.9460	19.8630	Vännäs kommun	SE
+Västra Stackmora	o	61.1301	14.6604	Orsa kommun	SE
+Västra Stadsskogen	o	59.3733	17.0068	Strängnäs kommun	SE
+Västra Stale	o	58.2827	11.5976	Bokenäs, Uddevalla kommun	SE
+Västra Stamphult	o	56.8006	15.5926	Algutsboda, Emmaboda kommun	SE
+Västra Staversvad	o	56.1971	14.3081	Oppmanna, Kristianstads kommun	SE
+Västra Stavträsk	o	65.0245	20.0511	Jörn, Skellefteå kommun	SE
+Västra Stenby	o	58.4832	15.0458	Västra Stenby, Motala kommun	SE
+Västra Stenerud	o	59.4586	11.9231	Holmedal, Årjängs kommun	SE
+Västra Stenharn	o	60.0861	14.7582	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Stenshult	o	55.7891	14.0608	Hörröd, Kristianstads kommun	SE
+Västra Stenshult	o	58.5116	12.2060	Frändefors, Vänersborgs kommun	SE
+Västra Stensjö	o	56.3702	15.5201	Fridlevstad, Karlskrona kommun	SE
+Västra Stenstorp	o	58.9454	16.6627	Blacksta, Flens kommun	SE
+Västra Stenåsen	o	59.4989	13.3338	Stora Kil, Kils kommun	SE
+Västra Stigen	o	58.5700	12.0489	Färgelanda kommun	SE
+Västra Storbyn	o	61.1173	14.4685	Våmhus, Mora kommun	SE
+Västra Stornäs	o	65.0507	15.0889	Vilhelmina kommun	SE
+Västra Strand	o	60.1717	12.6894	Lekvattnet, Torsby kommun	SE
+Västra Strand	o	66.9743	19.7604	Jokkmokk, Jokkmokks kommun	SE
+Västra Strinne	o	62.9833	17.8833	Kramfors kommun	SE
+Västra Strö	o	55.8778	13.2463	Västra Strö, Eslövs kommun	SE
+Västra Stugusjö	o	62.6667	15.3167	Bräcke kommun	SE
+Västra Stugusjön	o	62.6716	15.3347	Bräcke kommun	SE
+Västra Stuttjärnsfall	o	59.8178	14.9771	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Stärkesmark	o	64.0301	19.7007	Vännäs kommun	SE
+Västra Stärte	o	61.4333	16.7667	Söderhamns kommun	SE
+Västra Sund	o	59.4899	15.0442	Nora kommun	SE
+Västra Sund	o	59.6285	12.5614	Arvika kommun	SE
+Västra Sund	o	60.0452	13.6614	Hagfors kommun	SE
+Västra Sundby	o	59.2590	15.3730	Örebro kommun	SE
+Västra Sunna	o	58.0228	11.5305	Klövedal, Tjörns kommun	SE
+Västra Sunnäs	o	59.3352	14.0143	Ölme, Kristinehamns kommun	SE
+Västra Svalered	o	58.0317	12.2252	Sankt Peder, Lilla Edets kommun	SE
+Västra Svartbyn	o	66.2592	22.8145	Överkalix kommun	SE
+Västra Svarteberg	o	59.3096	13.9985	Ölme, Kristinehamns kommun	SE
+Västra Svartnäs	o	60.9075	16.0351	Svartnäs, Falu kommun	SE
+Västra Svederna	o	58.0689	12.4733	Långared, Alingsås kommun	SE
+Västra Svedjebodarna	o	62.9146	14.2182	Myssjö, Bergs kommun	SE
+Västra Svenstorp	o	56.3933	14.0817	Osby kommun	SE
+Västra Svingebo	o	57.4617	16.1032	Vena, Hultsfreds kommun	SE
+Västra Syninge	o	59.7541	18.4904	Skederid, Norrtälje kommun	SE
+Västra Synneröd	o	57.8532	11.8609	Ytterby, Kungälvs kommun	SE
+Västra Sälboda	o	59.7548	12.5376	Gunnarskog, Arvika kommun	SE
+Västra Sävesbo	o	57.7867	12.2079	Lerum, Lerums kommun	SE
+Västra Sävsbo	o	60.3546	16.3647	By, Avesta kommun	SE
+Västra Sävshult	o	57.6513	13.0271	Ljushult, Borås kommun	SE
+Västra Sävsjö	o	56.7246	15.7911	Madesjö, Nybro kommun	SE
+Västra Söderlidstorp	o	59.9180	12.7877	Gräsmark, Sunne kommun	SE
+Västra Sönnarslöv	o	56.1167	13.1167	Klippans kommun	SE
+Västra Sörby	o	59.4323	15.6739	Fellingsbro, Lindesbergs kommun	SE
+Västra Takene	o	59.2208	12.8135	Kila, Säffle kommun	SE
+Västra Takene	o	59.2754	13.4963	Hammarö kommun	SE
+Västra Tandö	o	60.8379	13.3801	Lima, Malung-Sälens kommun	SE
+Västra Tansjö	o	56.5500	13.5833	Markaryds kommun	SE
+Västra Tegen	o	59.1166	14.3297	Nysund, Degerfors kommun	SE
+Västra Tinhult	o	59.4691	12.6150	Stavnäs, Arvika kommun	SE
+Västra Tintjärn	o	59.4594	12.6124	Glava, Arvika kommun	SE
+Västra Tockarp	o	56.3445	13.2851	Örkelljunga kommun	SE
+Västra Tolerud	o	59.4705	13.3140	Grava, Karlstads kommun	SE
+Västra Tomaslunden	o	57.4159	15.0399	Näsby, Vetlanda kommun	SE
+Västra Tommarp	o	55.4000	13.1000	Trelleborgs kommun	SE
+Västra Tomta	o	59.2587	14.9267	Hidinge, Örebro kommun	SE
+Västra Tomten	o	59.6992	12.8828	Brunskog, Arvika kommun	SE
+Västra Tomten	o	60.2235	13.0085	Fryksände, Torsby kommun	SE
+Västra Torp	o	55.3522	13.2994	Lilla Isie, Trelleborgs kommun	SE
+Västra Torp	o	58.0086	11.8241	Jörlanda, Stenungsunds kommun	SE
+Västra Torp	o	58.4633	15.6816	Rystad, Linköpings kommun	SE
+Västra Torp	o	58.7431	16.8819	Bergshammar, Nyköpings kommun	SE
+Västra Torp	o	58.8963	11.9727	Dals-Ed kommun	SE
+Västra Torp	o	59.1318	14.9813	Kräcklinge, Lekebergs kommun	SE
+Västra Torpa	o	58.2769	14.8969	Väderstad, Boxholms kommun	SE
+Västra Torsebro	o	58.8739	16.4743	Björkvik, Katrineholms kommun	SE
+Västra Torserud	o	59.3237	12.9377	Borgvik, Grums kommun	SE
+Västra Torskbäcken	o	59.7731	15.4374	Ramsberg, Lindesbergs kommun	SE
+Västra Torsrud	o	58.4549	14.1439	Ransberg, Tibro kommun	SE
+Västra Torsås	o	56.7000	14.5667	Alvesta kommun	SE
+Västra Torsö	o	56.0059	14.6407	Mjällby, Sölvesborgs kommun	SE
+Västra Torvesta	o	59.4589	15.5434	Fellingsbro, Lindesbergs kommun	SE
+Västra Tosseberg	o	59.9828	13.0718	Sunne kommun	SE
+Västra Tranuberget	o	60.5331	13.5451	Malung, Malung-Sälens kommun	SE
+Västra Träskliden	o	64.8653	19.3567	Norsjö kommun	SE
+Västra Trättlanda	o	59.2955	12.0507	Blomskog, Årjängs kommun	SE
+Västra Trösten	o	61.9739	17.0899	Bergsjö, Nordanstigs kommun	SE
+Västra Tuggarp	o	58.0765	14.5406	Gränna, Jönköpings kommun	SE
+Västra Tunhem	o	58.3101	12.4052	Västra Tunhem, Vänersborgs kommun	SE
+Västra Tvärnö	o	60.2125	18.5011	Harg, Östhammars kommun	SE
+Västra Tybble	o	58.7919	15.2794	Godegård, Motala kommun	SE
+Västra Tye	o	59.3435	13.5553	Hammarö kommun	SE
+Västra Tängby	o	59.5576	17.3137	Löt, Enköpings kommun	SE
+Västra Täppan	o	60.1139	13.5508	Ekshärad, Hagfors kommun	SE
+Västra Tåsjö	o	64.2500	15.8667	Strömsunds kommun	SE
+Västra Tönnet	o	60.2320	13.4547	Ekshärad, Hagfors kommun	SE
+Västra Ubbarp	o	57.6952	14.2198	Barnarp, Jönköpings kommun	SE
+Västra Uggelsäter	o	59.1170	13.0530	Huggenäs, Säffle kommun	SE
+Västra Ullen	o	59.9956	13.7339	Norra Råda, Hagfors kommun	SE
+Västra Uppsjön	o	59.2161	14.1719	Visnum, Kristinehamns kommun	SE
+Västra Utsjö	o	60.6365	13.7287	Malung, Malung-Sälens kommun	SE
+Västra Uttersjön	o	64.4824	21.3395	Lövånger, Skellefteå kommun	SE
+Västra Vad	o	59.0200	15.9689	Västra Vingåker, Vingåkers kommun	SE
+Västra Vad	o	59.7667	16.8500	Enköpings kommun	SE
+Västra Vad	o	60.4323	17.6044	Västland, Tierps kommun	SE
+Västra Vadje	o	60.2541	13.0092	Fryksände, Torsby kommun	SE
+Västra Vadslund	o	58.9959	15.9967	Västra Vingåker, Vingåkers kommun	SE
+Västra Vall	o	59.3825	13.9850	Ölme, Kristinehamns kommun	SE
+Västra Valla	o	58.3941	15.5735	Linköping, Linköpings kommun	SE
+Västra Vallby	o	58.0478	12.1835	Ale-Skövde, Lilla Edets kommun	SE
+Västra Vallby	o	59.9500	17.8333	Uppsala kommun	SE
+Västra Valler	o	57.9526	12.0538	Romelanda, Kungälvs kommun	SE
+Västra Vallersta	o	59.1633	15.0712	Kumla kommun	SE
+Västra Valliden	o	64.7005	20.4688	Skellefteå kommun	SE
+Västra Valunda	o	59.1141	14.1548	Visnum, Kristinehamns kommun	SE
+Västra Vansbro	o	60.5117	14.2009	Järna, Vansbro kommun	SE
+Västra Vargträsk	o	64.2065	18.6241	Örträsk, Lycksele kommun	SE
+Västra Ve	o	59.4221	13.8245	Väse, Karlstads kommun	SE
+Västra Vedhult	o	57.6253	12.9540	Kinnarumma, Borås kommun	SE
+Västra Vedåkra	o	55.7892	13.6332	Västerstad, Hörby kommun	SE
+Västra Vegred	o	58.9876	16.4310	Lerbo, Katrineholms kommun	SE
+Västra Vemmenhög	o	55.4285	13.4721	Västra Vemmenhög, Skurups kommun	SE
+Västra Vemmerlöv	o	55.4167	13.1500	Trelleborgs kommun	SE
+Västra Via	o	59.2447	14.9430	Vintrosa, Örebro kommun	SE
+Västra Viebo	o	57.7569	12.4243	Skallsjö, Lerums kommun	SE
+Västra Vik	o	57.6693	12.9290	Kinnarumma, Borås kommun	SE
+Västra Vike	o	63.3000	16.4500	Sollefteå kommun	SE
+Västra Viker	o	59.3849	11.8832	Västra Fågelvik, Årjängs kommun	SE
+Västra Villastaden	o	57.4874	12.0705	Kungsbacka kommun	SE
+Västra Vingåker	o	59.0538	15.8733	Västra Vingåker, Vingåkers kommun	SE
+Västra Vinnäset	o	66.5441	22.7402	Överkalix kommun	SE
+Västra Vintergatan	o	59.0648	15.9854	Västra Vingåker, Vingåkers kommun	SE
+Västra Virestad	o	55.4094	13.2409	Gylle, Trelleborgs kommun	SE
+Västra Vitlanda	o	58.9905	12.5853	Tösse, Åmåls kommun	SE
+Västra Vitnjul	o	66.1503	16.0084	Sorsele kommun	SE
+Västra Vitsgarn	o	59.0440	18.1634	Muskö, Haninge kommun	SE
+Västra Vram	o	55.9276	13.9563	Västra Vram, Kristianstads kommun	SE
+Västra Vret	o	56.8833	13.5833	Ljungby kommun	SE
+Västra Vreta	o	59.5228	15.9302	Köping, Köpings kommun	SE
+Västra Vreten	o	59.7356	18.2097	Gottröra, Norrtälje kommun	SE
+Västra Vägla	o	56.4825	13.8086	Hallaryd, Älmhults kommun	SE
+Västra Välje	o	56.6098	14.3072	Virestad, Älmhults kommun	SE
+Västra Vällinge	o	59.6555	17.2238	Litslena, Enköpings kommun	SE
+Västra Vännfors	o	64.0008	19.9034	Vännäs kommun	SE
+Västra Väppeby	o	59.5368	17.3094	Veckholm, Enköpings kommun	SE
+Västra Väppeby	o	59.5688	17.0352	Enköpings-Näs, Enköpings kommun	SE
+Västra Värlinge	o	55.4290	13.0960	Bodarp, Trelleborgs kommun	SE
+Västra Vässby	o	57.0260	16.8804	Föra, Borgholms kommun	SE
+Västra Vässby	o	58.7200	12.4244	Gunnarsnäs, Melleruds kommun	SE
+Västra Västerberg	o	60.8325	17.0384	Hamrånge, Gävle kommun	SE
+Västra Växbo	o	61.4007	16.5028	Bollnäs kommun	SE
+Västra Växsjö	o	61.4116	16.3831	Bollnäs kommun	SE
+Västra Vågartorp	o	59.5106	15.2801	Lindesberg, Lindesbergs kommun	SE
+Västra Vång	o	55.3893	13.1284	Trelleborg, Trelleborgs kommun	SE
+Västra Vång	o	56.2609	15.4183	Hjortsberga, Ronneby kommun	SE
+Västra Yttringe	o	59.3697	18.1913	Lidingö kommun	SE
+Västra Yxnerum	o	57.8958	15.2842	Asby, Ydre kommun	SE
+Västra bro	o	56.7305	15.1992	Hovmantorp, Lessebo kommun	SE
+Västra byn	o	60.8776	14.9326	Rättvik, Rättviks kommun	SE
+Västra fallet	o	59.7351	15.1185	Linde, Lindesbergs kommun	SE
+Västra fäladen	o	55.8903	12.8221	Landskrona kommun	SE
+Västra förstaden	o	55.5916	12.9506	Malmö kommun	SE
+Västra gärdet	o	56.8981	12.4817	Falkenberg, Falkenbergs kommun	SE
+Västra gärdet	o	57.6979	11.6485	Öckerö kommun	SE
+Västra gärdet	o	59.6618	17.0746	Vårfrukyrka, Enköpings kommun	SE
+Västra gården	o	56.7171	14.5809	Skatelöv, Alvesta kommun	SE
+Västra gården	o	57.3627	14.4565	Vrigstad, Sävsjö kommun	SE
+Västra gården	o	59.0541	15.3735	Sköllersta, Hallsbergs kommun	SE
+Västra gården	o	59.0988	15.5803	Asker, Örebro kommun	SE
+Västra gården	o	59.4439	15.6967	Fellingsbro, Lindesbergs kommun	SE
+Västra gården	o	59.5513	15.3225	Lindesberg, Lindesbergs kommun	SE
+Västra gården	o	59.5558	15.3557	Lindesberg, Lindesbergs kommun	SE
+Västra gården	o	59.7501	15.1338	Linde, Lindesbergs kommun	SE
+Västra hage	o	56.9664	14.2979	Rydaholm, Värnamo kommun	SE
+Västra hamnområdet	o	55.6146	12.9766	Malmö kommun	SE
+Västra hamnområdet	o	58.5117	13.1641	Lidköping, Lidköpings kommun	SE
+Västra kvarn	o	58.0477	14.1812	Brandstorp, Habo kommun	SE
+Västra malmen	o	56.6556	16.6381	Norra Möckleby, Mörbylånga kommun	SE
+Västra malmen	o	56.7066	16.6507	Runsten, Borgholms kommun	SE
+Västra sjöstaden	o	55.4318	13.7833	Hedeskoga, Ystads kommun	SE
+Västra sten	o	59.5187	14.0421	Lungsund, Storfors kommun	SE
+Västra stommen	o	57.3975	14.7470	Vallsjö, Sävsjö kommun	SE
+Västra torp	o	56.4842	14.0456	Loshult, Osby kommun	SE
+Västra Älgsjö	o	58.4001	14.9774	Bjälbo, Mjölby kommun	SE
+Västra Älvhöjden	o	60.0057	14.7514	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Älvsala	o	59.3036	18.6262	Värmdö kommun	SE
+Västra Ängabo	o	57.9128	12.5551	Alingsås kommun	SE
+Västra Ängby	o	59.7242	17.7698	Knivsta kommun	SE
+Västra Ängegärde	o	57.8821	11.9796	Ytterby, Kungälvs kommun	SE
+Västra Ängen	o	59.3877	12.7757	Gillberga, Säffle kommun	SE
+Västra Ängen	o	60.0738	13.1470	Lysvik, Sunne kommun	SE
+Västra Ängen	o	60.1706	12.6916	Lekvattnet, Torsby kommun	SE
+Västra Ängö	o	58.1362	11.6559	Stala, Orust kommun	SE
+Västra Ärnäs	o	60.9006	13.3506	Lima, Malung-Sälens kommun	SE
+Västra Å	o	58.9129	16.4233	Björkvik, Katrineholms kommun	SE
+Västra Å	o	58.9988	15.0288	Lerbäck, Askersunds kommun	SE
+Västra Åby	o	59.1119	15.0699	Hardemo, Kumla kommun	SE
+Västra Åkralt	o	56.9986	13.2265	Färgaryd, Hylte kommun	SE
+Västra Åliden	o	65.1023	19.9819	Jörn, Skellefteå kommun	SE
+Västra Ålstorp	o	55.8253	12.9496	Västra Karaby, Kävlinge kommun	SE
+Västra Ålsätter	o	59.0242	16.0846	Västra Vingåker, Vingåkers kommun	SE
+Västra Årena	o	57.4063	15.6819	Gårdveda, Hultsfreds kommun	SE
+Västra Ås	o	59.5258	14.9748	Nora kommun	SE
+Västra Åsen	o	58.6447	14.2262	Halna, Töreboda kommun	SE
+Västra Åsen	o	58.7284	11.8940	Lerdal, Färgelanda kommun	SE
+Västra Åsen	o	59.0571	12.6725	Åmål, Åmåls kommun	SE
+Västra Åsen	o	59.8081	13.9049	Färnebo, Filipstads kommun	SE
+Västra Ögården	o	59.2320	12.0197	Blomskog, Årjängs kommun	SE
+Västra Öja	o	59.1060	14.9383	Hardemo, Kumla kommun	SE
+Västra Öje	o	60.8119	13.8425	Malung, Malung-Sälens kommun	SE
+Västra Öjungsbo	o	61.2298	16.0424	Alfta, Ovanåkers kommun	SE
+Västra Önne	o	57.9983	11.6095	Stenkyrka, Tjörns kommun	SE
+Västra Önneröd	o	57.7000	12.1998	Landvetter, Härryda kommun	SE
+Västra Önneröd	o	57.7361	11.8434	Björlanda, Göteborgs kommun	SE
+Västra Örnberget	o	60.5696	17.7962	Hållnäs, Tierps kommun	SE
+Västra Örträsk	o	64.1331	18.8927	Örträsk, Lycksele kommun	SE
+Västra Ösby	o	59.1386	18.2963	Österhaninge, Haninge kommun	SE
+Västra Öskevik	o	59.6090	14.9788	Nora kommun	SE
+Västra Överrödå	o	64.1321	19.9370	Degerfors, Vindelns kommun	SE
+Västra Övre	o	59.5206	15.4669	Fellingsbro, Lindesbergs kommun	SE
+Västra Öxared	o	57.4504	12.3054	Förlanda, Kungsbacka kommun	SE
+Västra	o	60.3303	24.7657	Helsinki sub-region, Nyland	FI		Vestra
+Västra Rösund	o	59.9439	23.6492	Raaseporin, Nyland	FI
+Västra Saverkeit	o	60.2178	21.4294	Åboland-Turunmaa, Egentliga Finland	FI
+Västra ändan	o	61.6027	21.8534	Pori, Satakunta	FI		Lahdenmaa
+Västra ändan	o	62.1201	21.3219	Sydösterbotten, Österbotten	FI
+Västra ändan	o	63.2709	22.1076	Vaasa, Österbotten	FI
+Västra Banviken	v	61.1483	15.6986	Alfta, Ovanåkers kommun	SE
+Västra Bergviken	v	59.6291	11.8905	Östervallskog, Årjängs kommun	SE
+Västra Bergösundet	v	58.7306	17.2923	Tystberga, Nyköpings kommun	SE
+Västra Bergösundet	v	58.7391	17.4679	Bälinge, Nyköpings kommun	SE
+Västra Bergöviken	v	58.7291	17.2962	Tystberga, Nyköpings kommun	SE
+Västra Björsviken	v	60.2723	12.8073	Östmark, Torsby kommun	SE
+Västra Bomviken	v	65.0841	19.3289	Norsjö kommun	SE
+Västra Bredviken	v	59.3558	13.6387	Karlstad, Karlstads kommun	SE
+Västra Brändösund	v	59.3502	18.9228	Djurö, Värmdö kommun	SE
+Västra Brännöviken	v	61.5777	17.1679	Njutånger, Hudiksvalls kommun	SE
+Västra Bukten	v	58.9058	11.1075	Tjärnö, Strömstads kommun	SE
+Västra Djupvik	v	57.7752	18.9767	Rute, Gotland kommun	SE
+Västra Djursnäsviken	v	59.0397	16.0491	Västra Vingåker, Vingåkers kommun	SE
+Västra Dragsnäsviken	v	56.1589	15.1957	Ronneby kommun	SE
+Västra Dragsviken	v	56.6453	16.3215	Kalmar kommun	SE
+Västra Drevet	v	59.6630	12.2555	Köla, Eda kommun	SE
+Västra Flagen	v	58.3748	16.8858	Sankt Anna, Söderköpings kommun	SE
+Västra Foröviken	v	62.7620	17.9921	Högsjö, Härnösands kommun	SE
+Västra Funboholmsviken	v	61.5559	17.1634	Enånger, Hudiksvalls kommun	SE
+Västra Grunnsvik	v	57.9778	19.2852	Fårö, Gotland kommun	SE
+Västra Grönviken	v	58.6761	17.0120	Oxelösund, Oxelösunds kommun	SE
+Västra Gård-viken	v	64.4844	20.1518	Burträsk, Skellefteå kommun	SE
+Västra Halsvik	v	58.8556	18.1039	Utö, Haninge kommun	SE
+Västra Hamnen	v	62.0142	17.6249	Gnarp, Nordanstigs kommun	SE
+Västra Hästnäsviken	v	61.3239	13.1825	Transtrand, Malung-Sälens kommun	SE
+Västra Hålavik	v	56.1371	14.8313	Karlshamn, Karlshamns kommun	SE
+Västra Jällmaren	v	57.5335	16.7523	Misterhult, Oskarshamns kommun	SE
+Västra Keöbågen	v	58.3641	11.3184	Askum, Sotenäs kommun	SE
+Västra Klenstadviken	v	59.3638	13.3182	Segerstad, Karlstads kommun	SE
+Västra Kosbågen	v	58.6655	11.2008	Tanum, Tanums kommun	SE
+Västra Koviken	v	58.6161	16.9370	Tunaberg, Nyköpings kommun	SE
+Västra Kyrkviken	v	59.4492	11.8443	Västra Fågelvik, Årjängs kommun	SE
+Västra Kyrkviken	v	65.8274	18.0553	Arjeplog, Arjeplogs kommun	SE
+Västra Kålöbogen	v	58.4765	11.3014	Svenneby, Tanums kommun	SE
+Västra Kåvsundet	v	60.9097	13.9902	Venjan, Mora kommun	SE
+Västra Lakaviken	v	65.7702	22.2525	Nederluleå, Luleå kommun	SE
+Västra Lermaren	v	59.6749	18.8648	Länna, Norrtälje kommun	SE
+Västra Lomviken	v	64.9888	18.9135	Norsjö kommun	SE
+Västra Länsviken	v	60.3280	13.7926	Malung, Malung-Sälens kommun	SE
+Västra Långvik	v	59.2844	14.6560	Karlskoga kommun	SE
+Västra Långviken	v	63.9526	14.8138	Laxsjö, Krokoms kommun	SE
+Västra Löten	v	59.2610	13.5070	Hammarö kommun	SE
+Västra Maren	v	58.7164	17.2030	Svärta, Nyköpings kommun	SE
+Västra Mjölkhamnen	v	57.5584	16.7430	Misterhult, Oskarshamns kommun	SE
+Västra Mossviken	v	59.8298	13.6733	Sunnemo, Hagfors kommun	SE
+Västra Mögsundet	v	59.6086	14.6797	Grythyttan, Hällefors kommun	SE
+Västra Möviken	v	59.2701	13.5540	Hammarö kommun	SE
+Västra Naversburo	v	58.8248	17.6344	Trosa-Vagnhärad, Trosa kommun	SE
+Västra Nästeviksviken	v	59.4095	11.8827	Västra Fågelvik, Årjängs kommun	SE
+Västra Rörvikssundet	v	58.7242	17.2422	Svärta, Nyköpings kommun	SE
+Västra Salmet	v	61.5347	15.0879	Hamra, Ljusdals kommun	SE
+Västra Sanddamm	v	57.2182	12.1320	Värö, Varbergs kommun	SE
+Västra Sandviken	v	59.3360	17.3763	Överenhörna, Södertälje kommun	SE
+Västra Sandviken	v	59.7756	18.9115	Rådmansö, Norrtälje kommun	SE
+Västra Saxarfjärden	v	59.4489	18.4377	Värmdö kommun	SE
+Västra Skackelviken	v	58.7922	12.5297	Skållerud, Melleruds kommun	SE
+Västra Skeppstaden	v	57.1879	14.6200	Asa, Växjö kommun	SE
+Västra Stadsfjärden	v	58.8870	17.5476	Trosa-Vagnhärad, Trosa kommun	SE
+Västra Stadsviken	v	63.5528	19.7936	Hörnefors, Umeå kommun	SE
+Västra Stenvik	v	56.6364	16.3147	Kalmar kommun	SE
+Västra Storviken	v	61.1574	15.6462	Rättvik, Rättviks kommun	SE
+Västra Svalviken	v	59.5921	14.3016	Storfors kommun	SE
+Västra Svartviken	v	59.6208	14.6938	Grythyttan, Hällefors kommun	SE
+Västra Sönnerboviken	v	63.1608	15.1444	Kyrkås, Östersunds kommun	SE
+Västra Söruddsviken	v	61.7137	17.5295	Hudiksvall, Hudiksvalls kommun	SE
+Västra Tjuvnäsasundet	v	59.1859	15.5968	Stora Mellösa, Örebro kommun	SE
+Västra Torsviken	v	59.4081	18.6409	Värmdö kommun	SE
+Västra Torsöviken	v	56.0021	14.6292	Mjällby, Sölvesborgs kommun	SE
+Västra Trollsundet	v	59.3753	11.9340	Holmedal, Årjängs kommun	SE
+Västra Uddaviken	v	57.2557	14.7661	Skepperstad, Sävsjö kommun	SE
+Västra Varp	v	57.2086	16.4590	Döderhult, Oskarshamns kommun	SE
+Västra Vattengården	v	56.0271	15.7871	Torhamn, Karlskrona kommun	SE
+Västra Viken	v	59.5990	12.6085	Arvika kommun	SE
+Västra Viken	v	59.8145	19.1140	Björkö-Arholma, Norrtälje kommun	SE
+Västra Vogtjärnen	v	63.4958	16.4799	Ramsele, Sollefteå kommun	SE
+Västra Värmviken	v	59.0074	14.0278	Amnehärad, Gullspångs kommun	SE
+Västra bäcken	v	59.2638	16.0560	Öja, Eskilstuna kommun	SE
+Västra dammen	v	57.9751	11.5991	Stenkyrka, Tjörns kommun	SE
+Västra fjärden	v	56.1330	15.5056	Förkärla, Ronneby kommun	SE
+Västra fjärden	v	56.1337	15.4732	Förkärla, Ronneby kommun	SE
+Västra fjärden	v	57.0352	16.5541	Mönsterås kommun	SE
+Västra fladen	v	58.9333	18.2992	Utö, Haninge kommun	SE
+Västra fladen	v	59.1330	18.6854	Nämdö, Värmdö kommun	SE
+Västra glot	v	57.2844	16.5000	Oskarshamn, Oskarshamns kommun	SE
+Västra hamnen	v	56.9989	16.9164	Föra, Borgholms kommun	SE
+Västra hamnen	v	57.2799	16.6191	Döderhult, Oskarshamns kommun	SE
+Västra hamnen	v	58.7449	17.8636	Torö, Nynäshamns kommun	SE
+Västra hamnen	v	59.2819	13.7349	Väse, Karlstads kommun	SE
+Västra kanalen	v	62.4352	17.6348	Tynderö, Timrå kommun	SE
+Västra kroken	v	57.8469	16.6730	Loftahammar, Västerviks kommun	SE
+Västra sjön	v	56.6437	16.3095	Kalmar kommun	SE
+Västra stäket	v	58.0116	16.7659	Östra Ed, Valdemarsviks kommun	SE
+Västra sund	v	57.8289	16.0136	Locknevi, Vimmerby kommun	SE
+Västra sund	v	57.9211	11.7234	Lycke, Kungälvs kommun	SE
+Västra sundet	v	59.1670	18.6343	Nämdö, Värmdö kommun	SE
+Västra sundet	v	59.6066	12.4372	Älgå, Arvika kommun	SE
+Västra sundet	v	62.1623	16.1825	Bjuråker, Hudiksvalls kommun	SE
+Västra varpet	v	58.8090	17.5140	Västerljung, Trosa kommun	SE
+Västra varpet	v	59.0113	18.3734	Ornö, Haninge kommun	SE
+Västra veken	v	57.6495	16.6224	Västrum, Västerviks kommun	SE
+Västra viken	v	58.1889	16.8820	Gryt, Valdemarsviks kommun	SE
+Västra viken	v	58.7274	17.1786	Svärta, Nyköpings kommun	SE
+Västra viken	v	58.9585	15.9626	Västra Vingåker, Vingåkers kommun	SE
+Västra viken	v	59.2710	16.1712	Öja, Eskilstuna kommun	SE
+Västra viken	v	59.5213	14.6667	Grythyttan, Hällefors kommun	SE
+Västra viken	v	59.6365	15.6719	Västra Skedvi, Köpings kommun	SE
+Västra viken	v	60.8319	13.9497	Malung, Malung-Sälens kommun	SE

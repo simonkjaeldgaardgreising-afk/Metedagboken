@@ -1,0 +1,113 @@
+Agege	T	6.6156	3.3334	Lagos	NG	683600
+Ageo	T	35.9714	139.6138	Saitama prefektur	JP	226940
+Agen	T	44.2020	0.6206	New Aquitaine	FR	34367
+Agenebode	T	7.1051	6.6938	Edo	NG	12730
+Agerola	T	40.6377	14.5388	Kampanien	IT	7348
+Ageyevo	T	54.1588	36.4693	Tula	RU	5934
+Agematsu	T	35.7846	137.6927	Nagano prefektur	JP	4131
+Les Ageux	T	49.3167	2.6000	Hauts-de-France	FR	1211
+Agerskov	T	55.1289	9.1355	Syddanmark	DK	1159
+Agello	T	43.0706	12.2387	Umbrien	IT	909
+Agency	T	39.6447	-94.7400	Missouri	US	672
+Agency	T	40.9950	-92.3068	Iowa	US	641
+Àger	T	42.0000	0.7667	Katalonien	ES	503
+Agethorst	T	54.0195	9.4359	Schleswig-Holstein	DE	208
+Ageflo	s	57.1721	12.2681	Lindberg, Varbergs kommun	SE
+Agen	s	59.7305	14.4869	Grythyttan, Hällefors kommun	SE
+Agen	s	59.7610	14.0498	Färnebo, Filipstads kommun	SE
+Agen	s	59.7773	14.1273	Färnebo, Filipstads kommun	SE
+Agen	s	59.9043	14.5475	Hällefors kommun	SE
+Agen	s	59.9147	14.5975	Hällefors kommun	SE
+Agen	s	61.8232	12.3581	Idre, Älvdalens kommun	SE
+Agentjärn	s	65.6833	20.6667	Norrbotten	SE
+Ageröds damm	s	55.9432	13.4071	Munkarp, Höörs kommun	SE
+Stor-Agertjärnen	s	60.4989	13.9509	Äppelbo, Vansbro kommun	SE
+Ägegöl	s	57.5758	15.8773	Vimmerby kommun	SE
+Ägersgölen	s	57.6807	15.1221	Hult, Eksjö kommun	SE
+Ägesbäcken	a	61.0802	14.2725	Mora kommun	SE
+Ågelsjön	s	58.6808	16.0984	Kvillinge, Norrköpings kommun	SE
+Ågestasjön	s	59.2239	18.0721	Huddinge kommun	SE
+Agenbach	a	48.6361	8.7603	Baden-Württemberg	DE
+Ageniškio Tvenkinys	s	56.1784	24.9484	Biržai, Panevėžys	LT
+Ageniškė	a	56.1717	24.9468	Biržai, Panevėžys	LT
+Ager	a	48.0833	13.8500	Oberösterreich	AT
+Aģe	a	57.3170	24.4057	Saulkrasti Municipality	LV
+Aģes Dzirnavezers	s	57.3289	24.4956	Skultes pagasts, Limbaži Municipality	LV
+Aģes Ezers	s	57.2988	24.8194	Sigulda Municipality	LV
+Ágér	a	47.1833	20.9667	Bekes County	HU
+Ägelsee	s	46.6478	7.5425	Frutigen-Niedersimmental District, Bern	CH
+Ägelsee	s	47.4007	8.3596	Bezirk Baden, Aargau	CH
+Ägelsee	s	47.5579	8.8623	Thurgau	CH
+Ägelsee	s	47.5662	7.8796	Bezirk Rheinfelden, Aargau	CH
+Ägerisee	s	47.1217	8.6191	Zug	CH
+Ågebekk	a	59.7359	7.8578	Vinje, Telemark fylke	NO
+Ågedalsbekken	a	58.3559	7.3934	Lyngdal, Agder fylke	NO
+Ågedalsvatnet	s	58.2788	7.0443	Kvinesdal, Agder fylke	NO
+Ågevatnet	s	58.2860	7.4824	Lindesnes, Agder fylke	NO
+Āģēre	a	56.5426	21.5787	South Kurzeme Municipality	LV
+Agelstad	o	58.5681	16.5078	Östra Stenby, Norrköpings kommun	SE
+Agelund	o	55.6628	13.4308	Hällestad, Lunds kommun	SE
+Agen	o	59.2499	14.1761	Varnum, Kristinehamns kommun	SE
+Agerbo	o	58.5433	16.4204	Kuddby, Norrköpings kommun	SE
+Agerhus	o	58.9012	11.9606	Dals-Ed kommun	SE
+Agersta	o	59.9400	17.4549	Jumkil, Uppsala kommun	SE
+Agerum	o	56.1436	14.6407	Gammalstorp, Sölvesborgs kommun	SE
+Agerum	o	56.1483	14.6036	Gammalstorp, Sölvesborgs kommun	SE
+Agerum	o	56.1593	14.6561	Gammalstorp, Sölvesborgs kommun	SE
+Ageröd	o	55.9388	13.4086	Munkarp, Höörs kommun	SE
+Ageröds gård	o	55.9368	13.4106	Munkarp, Höörs kommun	SE
+Agerör	o	56.9122	12.4069	Stafsinge, Falkenbergs kommun	SE
+Agetomta	o	58.5457	16.3123	Furingstad, Norrköpings kommun	SE
+Agetorp	o	59.2478	14.1807	Varnum, Kristinehamns kommun	SE
+Lilla Agetomta	o	58.5466	16.3090	Furingstad, Norrköpings kommun	SE
+Nedre Ågelsjö	o	58.6884	16.0801	Kvillinge, Norrköpings kommun	SE
+Stora Agebo	o	56.6692	15.8394	Madesjö, Nybro kommun	SE
+Stora Agetomta	o	58.5438	16.3150	Furingstad, Norrköpings kommun	SE
+Södra Agebo	o	56.6659	15.8303	Madesjö, Nybro kommun	SE
+Västra Agebo	o	56.6791	15.8343	Madesjö, Nybro kommun	SE
+Ägelsta	o	59.0898	14.8558	Edsberg, Lekebergs kommun	SE
+Ägersgöl	o	57.6783	15.1257	Hult, Eksjö kommun	SE
+Ägersryd	o	57.7632	14.9910	Askeryd, Aneby kommun	SE
+Ägerstorp	o	58.3529	16.3286	Ringarum, Valdemarsviks kommun	SE
+Ågeberg	o	56.1971	15.1218	Bräkne-Hoby, Ronneby kommun	SE
+Ågersta	o	59.5815	17.3358	Löt, Enköpings kommun	SE
+Ågerup	o	55.5527	13.5825	Blentarp, Sjöbo kommun	SE
+Ågerup	o	56.0100	13.4620	Norra Rörum, Höörs kommun	SE
+Ågerupshus	o	55.5621	13.5624	Blentarp, Sjöbo kommun	SE
+Ågerupsmölla	o	56.0250	13.4738	Norra Rörum, Höörs kommun	SE
+Ågesta	o	59.2212	18.0834	Huddinge kommun	SE
+Ågestagården	o	59.2260	18.1019	Huddinge kommun	SE
+Övre Ågelsjö	o	58.6880	16.0586	Kvillinge, Norrköpings kommun	SE
+Agedrup	o	55.4324	10.4888	Odense Kommune, Syddanmark	DK
+Agerbæk	o	55.6000	8.8000	Varde Kommune, Syddanmark	DK
+Agerfeld	o	56.2500	8.6167	Herning Kommune, Mittjylland	DK
+Agerholm	o	57.0191	8.5928	Thisted Kommune, Nordjylland	DK
+Agerkrog	o	55.7220	8.5964	Varde Kommune, Syddanmark	DK
+Agernæs	o	55.5902	10.3403	Nordfyns Kommune, Syddanmark	DK
+Agersbæk	o	56.1500	8.2667	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Agerskov	o	56.4167	9.3167	Viborg Kommune, Mittjylland	DK
+Agerskov Hede	o	56.2500	9.2000	Viborg Kommune, Mittjylland	DK
+Agersnap	o	55.8000	8.6833	Varde Kommune, Syddanmark	DK
+Agersted	o	57.1998	10.3814	Brønderslev Kommune, Nordjylland	DK
+Agersø By	o	55.2122	11.1895	Slagelse Kommune, Själland	DK
+Agerup	o	55.2497	11.5926	Næstved Kommune, Själland	DK
+Agerø	o	56.7123	8.5748	Morsø Kommune, Nordjylland	DK
+Ågeby	o	54.7594	11.2948	Lolland Kommune, Själland	DK
+Ågedal	o	58.4000	7.4167	Lyngdal, Agder fylke	NO
+Ågerup	o	55.4885	11.9063	Ringsted Kommune, Själland	DK
+Ågerup	o	55.6618	11.7580	Holbæk Kommune, Själland	DK
+Ågerup	o	55.6950	12.1579	Roskilde Kommune, Själland	DK
+Ågerup	o	55.7212	12.3309	Ballerup Kommune, Huvudstadsregionen	DK
+Ågerup	o	55.7386	10.9927	Kalundborg Kommune, Själland	DK
+Ågerup	o	56.0292	12.1536	Gribskov Kommune, Huvudstadsregionen	DK
+Agen	v	59.6286	14.6380	Grythyttan, Hällefors kommun	SE
+Agen	v	59.6450	14.5572	Grythyttan, Hällefors kommun	SE
+Agen	v	59.8062	14.3184	Färnebo, Filipstads kommun	SE
+Agen	v	59.9032	14.3265	Gåsborn, Filipstads kommun	SE
+Agen	v	59.9051	14.1649	Nordmark, Filipstads kommun	SE
+Agen	v	60.3394	13.9000	Malung, Malung-Sälens kommun	SE
+Agervik	v	56.9057	12.4087	Stafsinge, Falkenbergs kommun	SE
+Lill-Agen	v	59.7061	14.5567	Grythyttan, Hällefors kommun	SE
+Stor-Agen	v	59.7032	14.5697	Grythyttan, Hällefors kommun	SE
+Ägersfjärd	v	58.3575	16.3569	Ringarum, Valdemarsviks kommun	SE
+Ägersvik	v	58.3544	16.3509	Ringarum, Valdemarsviks kommun	SE

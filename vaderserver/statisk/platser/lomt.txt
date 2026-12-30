@@ -1,0 +1,957 @@
+Inre Lomtjärnen	s	65.3441	16.3478	Stensele, Storumans kommun	SE
+Inre Lomtjärnen	s	65.5167	20.0909	Piteå kommun	SE
+Lill-Lomtjärnen	s	61.0098	12.5983	Norra Finnskoga, Torsby kommun	SE
+Lill-Lomtjärnen	s	62.0101	15.0274	Ängersjö, Härjedalens kommun	SE
+Lill-Lomtjärnen	s	62.2071	14.8918	Ytterhogdal, Härjedalens kommun	SE
+Lill-Lomtjärnen	s	62.6503	17.4786	Ljustorp, Timrå kommun	SE
+Lill-Lomtjärnen	s	62.7223	16.9536	Liden, Sundsvalls kommun	SE
+Lill-Lomtjärnen	s	63.1248	18.1132	Vibyggerå, Kramfors kommun	SE
+Lill-Lomtjärnen	s	63.7101	20.2746	Umeå kommun	SE
+Lill-Lomtjärnen	s	64.0528	19.0262	Bjurholm, Bjurholms kommun	SE
+Lill-Lomtjärnen	s	64.5384	19.9169	Burträsk, Skellefteå kommun	SE
+Lill-Lomtjärnen	s	64.5945	20.3799	Burträsk, Skellefteå kommun	SE
+Lill-Lomtjärnen	s	64.5945	20.4120	Burträsk, Skellefteå kommun	SE
+Lill-Lomtjärnen	s	64.8567	20.2936	Skellefteå kommun	SE
+Lilla Lomtjärnen	s	57.5642	12.2616	Älvsåker, Kungsbacka kommun	SE
+Lilla Lomtjärnen	s	60.0678	16.0442	Karbenning, Norbergs kommun	SE
+Lilla Lomtjärnen	s	60.3181	15.9232	Hedemora kommun	SE
+Lilla Lomtjärnen	s	60.3489	14.5147	Nås, Vansbro kommun	SE
+Lilla Lomtjärnen	s	60.3587	15.4193	Stora Tuna, Borlänge kommun	SE
+Lilla Lomtjärnen	s	60.9646	13.5113	Lima, Malung-Sälens kommun	SE
+Lilla Lomtjärnen	s	61.0029	16.3470	Ockelbo kommun	SE
+Lilla Lomtjärnen	s	61.9692	12.5659	Idre, Älvdalens kommun	SE
+Lomtestjärnen	s	63.3572	18.6044	Själevad, Örnsköldsviks kommun	SE
+Lomtjärn	s	60.0667	14.9833	Dalarna	SE
+Lomtjärn	s	60.3833	16.1500	Dalarna	SE
+Lomtjärn	s	60.5000	14.1833	Dalarna	SE
+Lomtjärn	s	62.3500	15.2167	Västernorrland	SE
+Lomtjärnarna	s	59.1966	14.5203	Nysund, Degerfors kommun	SE
+Lomtjärnarna	s	59.3667	14.8667	Örebro	SE
+Lomtjärnarna	s	59.8588	13.5388	Ransäter, Munkfors kommun	SE
+Lomtjärnarna	s	60.2640	14.3993	Nås, Vansbro kommun	SE
+Lomtjärnarna	s	60.2732	15.1367	Grangärde, Ludvika kommun	SE
+Lomtjärnarna	s	60.4186	13.7556	Malung, Malung-Sälens kommun	SE
+Lomtjärnarna	s	60.7386	13.3257	Malung, Malung-Sälens kommun	SE
+Lomtjärnarna	s	61.3596	13.6950	Älvdalen, Älvdalens kommun	SE
+Lomtjärnarna	s	61.4968	15.3884	Voxna, Ovanåkers kommun	SE
+Lomtjärnarna	s	63.3485	15.3266	Lit, Östersunds kommun	SE
+Lomtjärnarna	s	64.1292	19.0687	Bjurholm, Bjurholms kommun	SE
+Lomtjärnarna	s	65.2120	16.5804	Stensele, Storumans kommun	SE
+Lomtjärnarna	s	65.4335	17.5124	Sorsele kommun	SE
+Lomtjärnarna	s	65.5772	18.9641	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnarna	s	66.0269	23.1371	Nederkalix, Kalix kommun	SE
+Lomtjärnbäcken	a	61.8031	14.6073	Hamra, Ljusdals kommun	SE
+Lomtjärnbäcken	a	62.2853	17.3285	Njurunda, Sundsvalls kommun	SE
+Lomtjärnbäcken	a	62.4643	16.3907	Torp, Ånge kommun	SE
+Lomtjärnbäcken	a	63.0493	15.9143	Håsjö, Bräcke kommun	SE
+Lomtjärnbäcken	a	63.1218	16.2245	Ragunda kommun	SE
+Lomtjärnbäcken	a	63.3209	19.1048	Grundsunda, Örnsköldsviks kommun	SE
+Lomtjärnbäcken	a	63.3411	14.4739	Rödön, Krokoms kommun	SE
+Lomtjärnbäcken	a	63.7943	20.3939	Umeå kommun	SE
+Lomtjärnbäcken	a	64.0459	19.0413	Bjurholm, Bjurholms kommun	SE
+Lomtjärnbäcken	a	64.2088	15.5841	Alanäs, Strömsunds kommun	SE
+Lomtjärnbäcken	a	64.2335	15.1344	Ström, Strömsunds kommun	SE
+Lomtjärnbäcken	a	64.3499	15.9371	Tåsjö, Strömsunds kommun	SE
+Lomtjärnbäcken	a	64.8647	19.8592	Norsjö kommun	SE
+Lomtjärnbäcken	a	65.2947	21.1477	Piteå kommun	SE
+Lomtjärnbäcken	a	65.5050	19.7951	Piteå kommun	SE
+Lomtjärnbäcken	a	65.5778	17.8729	Sorsele kommun	SE
+Lomtjärnen	s	57.5743	13.1591	Sexdrega, Svenljunga kommun	SE
+Lomtjärnen	s	57.6478	12.6756	Seglora, Borås kommun	SE
+Lomtjärnen	s	57.6707	12.7460	Seglora, Borås kommun	SE
+Lomtjärnen	s	57.6743	12.7176	Bollebygd, Bollebygds kommun	SE
+Lomtjärnen	s	57.6809	12.7677	Seglora, Borås kommun	SE
+Lomtjärnen	s	57.6944	12.6730	Bollebygd, Bollebygds kommun	SE
+Lomtjärnen	s	57.9002	12.5987	Alingsås kommun	SE
+Lomtjärnen	s	59.1439	14.3885	Nysund, Degerfors kommun	SE
+Lomtjärnen	s	59.2510	12.3609	Sillerud, Årjängs kommun	SE
+Lomtjärnen	s	59.2685	14.6565	Karlskoga kommun	SE
+Lomtjärnen	s	59.2874	12.4968	Långserud, Säffle kommun	SE
+Lomtjärnen	s	59.2942	14.7406	Karlskoga kommun	SE
+Lomtjärnen	s	59.3035	11.8753	Trankil, Årjängs kommun	SE
+Lomtjärnen	s	59.3040	12.2303	Sillerud, Årjängs kommun	SE
+Lomtjärnen	s	59.3156	12.1746	Silbodal, Årjängs kommun	SE
+Lomtjärnen	s	59.3467	14.6624	Karlskoga kommun	SE
+Lomtjärnen	s	59.3569	14.8736	Tysslinge, Örebro kommun	SE
+Lomtjärnen	s	59.4274	12.6088	Stavnäs, Arvika kommun	SE
+Lomtjärnen	s	59.4314	15.0589	Kil, Örebro kommun	SE
+Lomtjärnen	s	59.4457	14.5832	Karlskoga kommun	SE
+Lomtjärnen	s	59.4518	14.9796	Nora kommun	SE
+Lomtjärnen	s	59.4744	12.5720	Glava, Arvika kommun	SE
+Lomtjärnen	s	59.4871	13.4389	Grava, Karlstads kommun	SE
+Lomtjärnen	s	59.4926	11.9234	Holmedal, Årjängs kommun	SE
+Lomtjärnen	s	59.4972	11.8290	Töcksmark, Årjängs kommun	SE
+Lomtjärnen	s	59.5406	12.2401	Karlanda, Årjängs kommun	SE
+Lomtjärnen	s	59.5462	11.8517	Töcksmark, Årjängs kommun	SE
+Lomtjärnen	s	59.5637	14.3728	Storfors kommun	SE
+Lomtjärnen	s	59.5668	14.7670	Nora kommun	SE
+Lomtjärnen	s	59.5856	11.9814	Holmedal, Årjängs kommun	SE
+Lomtjärnen	s	59.5897	12.2078	Karlanda, Årjängs kommun	SE
+Lomtjärnen	s	59.5978	15.4001	Ramsberg, Lindesbergs kommun	SE
+Lomtjärnen	s	59.5997	11.7855	Töcksmark, Årjängs kommun	SE
+Lomtjärnen	s	59.6044	15.5702	Fellingsbro, Lindesbergs kommun	SE
+Lomtjärnen	s	59.6172	14.4287	Kroppa, Filipstads kommun	SE
+Lomtjärnen	s	59.6253	14.4548	Grythyttan, Hällefors kommun	SE
+Lomtjärnen	s	59.6418	14.3704	Kroppa, Filipstads kommun	SE
+Lomtjärnen	s	59.6442	15.3118	Lindesberg, Lindesbergs kommun	SE
+Lomtjärnen	s	59.6549	12.8413	Brunskog, Arvika kommun	SE
+Lomtjärnen	s	59.6680	15.5814	Västra Skedvi, Köpings kommun	SE
+Lomtjärnen	s	59.6749	14.4108	Kroppa, Filipstads kommun	SE
+Lomtjärnen	s	59.6794	14.9661	Lindesberg, Lindesbergs kommun	SE
+Lomtjärnen	s	59.7075	15.0439	Linde, Lindesbergs kommun	SE
+Lomtjärnen	s	59.7102	14.6885	Grythyttan, Hällefors kommun	SE
+Lomtjärnen	s	59.7121	13.7493	Älvsbacka, Karlstads kommun	SE
+Lomtjärnen	s	59.7131	13.8089	Nyed, Karlstads kommun	SE
+Lomtjärnen	s	59.7322	12.7710	Mangskog, Arvika kommun	SE
+Lomtjärnen	s	59.7367	13.9673	Brattfors, Filipstads kommun	SE
+Lomtjärnen	s	59.7601	14.6389	Grythyttan, Hällefors kommun	SE
+Lomtjärnen	s	59.7710	16.0227	Ramnäs, Surahammars kommun	SE
+Lomtjärnen	s	59.7754	14.1810	Färnebo, Filipstads kommun	SE
+Lomtjärnen	s	59.7953	13.3723	Ransäter, Munkfors kommun	SE
+Lomtjärnen	s	59.8329	15.6629	Skinnskatteberg, Skinnskattebergs kommun	SE
+Lomtjärnen	s	59.8470	14.8556	Hjulsjö, Hällefors kommun	SE
+Lomtjärnen	s	59.8571	13.6703	Sunnemo, Hagfors kommun	SE
+Lomtjärnen	s	59.8600	13.9590	Färnebo, Filipstads kommun	SE
+Lomtjärnen	s	59.8931	13.7616	Sunnemo, Hagfors kommun	SE
+Lomtjärnen	s	59.9127	14.6775	Hällefors kommun	SE
+Lomtjärnen	s	59.9198	14.3415	Gåsborn, Filipstads kommun	SE
+Lomtjärnen	s	59.9283	14.3866	Hällefors kommun	SE
+Lomtjärnen	s	59.9491	12.9376	Gräsmark, Sunne kommun	SE
+Lomtjärnen	s	59.9577	14.0243	Nordmark, Filipstads kommun	SE
+Lomtjärnen	s	59.9855	14.9646	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lomtjärnen	s	59.9886	15.2687	Norrbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	59.9925	15.0858	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lomtjärnen	s	60.0040	14.0865	Nordmark, Filipstads kommun	SE
+Lomtjärnen	s	60.0066	15.9223	Norberg, Norbergs kommun	SE
+Lomtjärnen	s	60.0262	15.6705	Söderbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	60.0529	13.8524	Gustav Adolf, Hagfors kommun	SE
+Lomtjärnen	s	60.0648	14.7517	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lomtjärnen	s	60.0695	14.6484	Säfsnäs, Ludvika kommun	SE
+Lomtjärnen	s	60.0865	13.7230	Gustav Adolf, Hagfors kommun	SE
+Lomtjärnen	s	60.1010	14.0260	Rämmen, Filipstads kommun	SE
+Lomtjärnen	s	60.1150	12.6483	Lekvattnet, Torsby kommun	SE
+Lomtjärnen	s	60.1200	15.9538	Norberg, Norbergs kommun	SE
+Lomtjärnen	s	60.1330	15.6342	Söderbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	60.1385	14.0256	Rämmen, Filipstads kommun	SE
+Lomtjärnen	s	60.1409	12.9651	Fryksände, Torsby kommun	SE
+Lomtjärnen	s	60.1859	15.8865	Hedemora kommun	SE
+Lomtjärnen	s	60.1896	16.4017	By, Avesta kommun	SE
+Lomtjärnen	s	60.1924	13.9466	Malung, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.1926	15.3760	Norrbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	60.1963	14.4190	Säfsnäs, Ludvika kommun	SE
+Lomtjärnen	s	60.2104	15.5360	Norrbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	60.2187	13.9638	Malung, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.2364	15.4246	Norrbärke, Smedjebackens kommun	SE
+Lomtjärnen	s	60.2504	14.8517	Grangärde, Ludvika kommun	SE
+Lomtjärnen	s	60.2513	14.4961	Nås, Vansbro kommun	SE
+Lomtjärnen	s	60.2586	13.0209	Fryksände, Torsby kommun	SE
+Lomtjärnen	s	60.2633	15.7336	Säter, Säters kommun	SE
+Lomtjärnen	s	60.3112	14.6312	Floda, Gagnefs kommun	SE
+Lomtjärnen	s	60.3347	13.1201	Vitsand, Torsby kommun	SE
+Lomtjärnen	s	60.3573	16.4308	By, Avesta kommun	SE
+Lomtjärnen	s	60.3607	15.0980	Grangärde, Ludvika kommun	SE
+Lomtjärnen	s	60.3866	16.1446	Husby, Hedemora kommun	SE
+Lomtjärnen	s	60.4362	15.6411	Gustafs, Säters kommun	SE
+Lomtjärnen	s	60.4402	12.8656	Fryksände, Torsby kommun	SE
+Lomtjärnen	s	60.4506	13.2503	Norra Ny, Torsby kommun	SE
+Lomtjärnen	s	60.4837	13.9080	Malung, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.4874	15.3332	Stora Tuna, Borlänge kommun	SE
+Lomtjärnen	s	60.5065	14.1947	Järna, Vansbro kommun	SE
+Lomtjärnen	s	60.5150	13.3154	Norra Ny, Torsby kommun	SE
+Lomtjärnen	s	60.5245	13.9609	Äppelbo, Vansbro kommun	SE
+Lomtjärnen	s	60.5252	14.8593	Floda, Gagnefs kommun	SE
+Lomtjärnen	s	60.5516	14.4566	Järna, Vansbro kommun	SE
+Lomtjärnen	s	60.5766	14.2724	Järna, Vansbro kommun	SE
+Lomtjärnen	s	60.6131	16.1683	Sundborn, Falu kommun	SE
+Lomtjärnen	s	60.6170	15.9624	Sundborn, Falu kommun	SE
+Lomtjärnen	s	60.6265	16.1489	Sundborn, Falu kommun	SE
+Lomtjärnen	s	60.6604	13.2106	Dalby, Torsby kommun	SE
+Lomtjärnen	s	60.7366	16.7038	Järbo, Sandvikens kommun	SE
+Lomtjärnen	s	60.7968	14.1855	Venjan, Mora kommun	SE
+Lomtjärnen	s	60.8032	15.6073	Enviken, Falu kommun	SE
+Lomtjärnen	s	60.8764	14.0701	Mora kommun	SE
+Lomtjärnen	s	60.9026	16.0357	Svartnäs, Falu kommun	SE
+Lomtjärnen	s	60.9045	12.3277	Norra Finnskoga, Torsby kommun	SE
+Lomtjärnen	s	60.9352	13.4788	Lima, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.9368	13.9094	Venjan, Mora kommun	SE
+Lomtjärnen	s	60.9492	12.4780	Norra Finnskoga, Torsby kommun	SE
+Lomtjärnen	s	60.9525	12.9036	Lima, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.9705	12.8655	Lima, Malung-Sälens kommun	SE
+Lomtjärnen	s	60.9872	16.0080	Svartnäs, Falu kommun	SE
+Lomtjärnen	s	61.0082	12.5901	Norra Finnskoga, Torsby kommun	SE
+Lomtjärnen	s	61.0802	12.9299	Lima, Malung-Sälens kommun	SE
+Lomtjärnen	s	61.1075	17.0188	Skog, Söderhamns kommun	SE
+Lomtjärnen	s	61.1177	14.4299	Våmhus, Mora kommun	SE
+Lomtjärnen	s	61.1319	16.3960	Hanebo, Bollnäs kommun	SE
+Lomtjärnen	s	61.1390	14.4929	Våmhus, Mora kommun	SE
+Lomtjärnen	s	61.1541	16.0416	Alfta, Ovanåkers kommun	SE
+Lomtjärnen	s	61.1554	16.9530	Skog, Söderhamns kommun	SE
+Lomtjärnen	s	61.1851	16.0757	Bollnäs kommun	SE
+Lomtjärnen	s	61.1863	15.7480	Alfta, Ovanåkers kommun	SE
+Lomtjärnen	s	61.2384	17.1494	Söderala, Söderhamns kommun	SE
+Lomtjärnen	s	61.2941	15.6678	Voxna, Ovanåkers kommun	SE
+Lomtjärnen	s	61.3068	15.5988	Voxna, Ovanåkers kommun	SE
+Lomtjärnen	s	61.3390	16.0433	Alfta, Ovanåkers kommun	SE
+Lomtjärnen	s	61.3500	15.1322	Ore, Rättviks kommun	SE
+Lomtjärnen	s	61.4232	13.2558	Älvdalen, Älvdalens kommun	SE
+Lomtjärnen	s	61.4330	15.3586	Voxna, Ovanåkers kommun	SE
+Lomtjärnen	s	61.4650	15.2168	Ore, Rättviks kommun	SE
+Lomtjärnen	s	61.4947	17.0909	Enånger, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.5798	13.1624	Särna, Älvdalens kommun	SE
+Lomtjärnen	s	61.5905	15.4888	Ovanåker, Ovanåkers kommun	SE
+Lomtjärnen	s	61.6219	16.5868	Arbrå, Bollnäs kommun	SE
+Lomtjärnen	s	61.6359	16.9103	Forsa, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.6395	15.4668	Färila, Ljusdals kommun	SE
+Lomtjärnen	s	61.6517	17.0193	Njutånger, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.6590	15.2777	Los, Ljusdals kommun	SE
+Lomtjärnen	s	61.6867	17.1731	Idenor, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.6895	15.2562	Los, Ljusdals kommun	SE
+Lomtjärnen	s	61.6907	13.0904	Särna, Älvdalens kommun	SE
+Lomtjärnen	s	61.7597	12.1942	Idre, Älvdalens kommun	SE
+Lomtjärnen	s	61.7755	16.4831	Delsbo, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.7793	14.1439	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.8043	14.6602	Hamra, Ljusdals kommun	SE
+Lomtjärnen	s	61.8051	14.6154	Hamra, Ljusdals kommun	SE
+Lomtjärnen	s	61.8158	12.8393	Idre, Älvdalens kommun	SE
+Lomtjärnen	s	61.8265	14.0329	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.8499	16.4656	Delsbo, Hudiksvalls kommun	SE
+Lomtjärnen	s	61.8678	14.2352	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.8849	17.1634	Harmånger, Nordanstigs kommun	SE
+Lomtjärnen	s	61.9227	12.3700	Idre, Älvdalens kommun	SE
+Lomtjärnen	s	61.9263	14.2313	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.9509	16.1383	Ljusdal, Ljusdals kommun	SE
+Lomtjärnen	s	61.9679	16.9243	Bergsjö, Nordanstigs kommun	SE
+Lomtjärnen	s	61.9760	13.4978	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.9771	15.9635	Ljusdal, Ljusdals kommun	SE
+Lomtjärnen	s	61.9794	13.9792	Lillhärdal, Härjedalens kommun	SE
+Lomtjärnen	s	61.9908	16.0361	Ljusdal, Ljusdals kommun	SE
+Lomtjärnen	s	62.0008	14.2967	Sveg, Härjedalens kommun	SE
+Lomtjärnen	s	62.0270	12.6712	Idre, Älvdalens kommun	SE
+Lomtjärnen	s	62.0424	17.4059	Gnarp, Nordanstigs kommun	SE
+Lomtjärnen	s	62.1004	14.0084	Sveg, Härjedalens kommun	SE
+Lomtjärnen	s	62.1388	16.3085	Bjuråker, Hudiksvalls kommun	SE
+Lomtjärnen	s	62.1431	15.0261	Ytterhogdal, Härjedalens kommun	SE
+Lomtjärnen	s	62.1683	17.2333	Njurunda, Sundsvalls kommun	SE
+Lomtjärnen	s	62.1889	15.6076	Ramsjö, Ljusdals kommun	SE
+Lomtjärnen	s	62.2030	14.9029	Ytterhogdal, Härjedalens kommun	SE
+Lomtjärnen	s	62.2269	17.1334	Attmar, Sundsvalls kommun	SE
+Lomtjärnen	s	62.2458	17.3055	Njurunda, Sundsvalls kommun	SE
+Lomtjärnen	s	62.2911	17.3242	Njurunda, Sundsvalls kommun	SE
+Lomtjärnen	s	62.2974	14.0163	Vemdalen, Härjedalens kommun	SE
+Lomtjärnen	s	62.2996	16.7723	Tuna, Sundsvalls kommun	SE
+Lomtjärnen	s	62.3017	16.3336	Torp, Ånge kommun	SE
+Lomtjärnen	s	62.3211	15.0168	Haverö, Ånge kommun	SE
+Lomtjärnen	s	62.3363	13.1106	Hede, Härjedalens kommun	SE
+Lomtjärnen	s	62.3363	15.0581	Haverö, Ånge kommun	SE
+Lomtjärnen	s	62.3443	15.2170	Haverö, Ånge kommun	SE
+Lomtjärnen	s	62.3683	15.0721	Haverö, Ånge kommun	SE
+Lomtjärnen	s	62.3844	13.6876	Hede, Härjedalens kommun	SE
+Lomtjärnen	s	62.3884	14.9801	Haverö, Ånge kommun	SE
+Lomtjärnen	s	62.4550	14.5593	Rätan, Bergs kommun	SE
+Lomtjärnen	s	62.4552	12.7498	Tännäs, Härjedalens kommun	SE
+Lomtjärnen	s	62.4705	16.3906	Torp, Ånge kommun	SE
+Lomtjärnen	s	62.5908	17.8563	Säbrå, Härnösands kommun	SE
+Lomtjärnen	s	62.6348	17.2785	Ljustorp, Timrå kommun	SE
+Lomtjärnen	s	62.7208	17.8681	Säbrå, Härnösands kommun	SE
+Lomtjärnen	s	62.7253	16.9618	Liden, Sundsvalls kommun	SE
+Lomtjärnen	s	62.7736	17.6360	Säbrå, Härnösands kommun	SE
+Lomtjärnen	s	62.7977	17.0002	Liden, Sundsvalls kommun	SE
+Lomtjärnen	s	62.7991	17.2479	Ljustorp, Timrå kommun	SE
+Lomtjärnen	s	62.8026	14.9188	Bodsjö, Bräcke kommun	SE
+Lomtjärnen	s	62.8172	15.1853	Revsund, Bräcke kommun	SE
+Lomtjärnen	s	62.8189	17.5510	Högsjö, Härnösands kommun	SE
+Lomtjärnen	s	62.8879	17.7892	Gudmundrå, Kramfors kommun	SE
+Lomtjärnen	s	62.9112	17.5110	Gudmundrå, Kramfors kommun	SE
+Lomtjärnen	s	62.9376	17.6159	Gudmundrå, Kramfors kommun	SE
+Lomtjärnen	s	62.9500	14.7538	Näs, Östersunds kommun	SE
+Lomtjärnen	s	62.9643	18.3774	Nordingrå, Kramfors kommun	SE
+Lomtjärnen	s	62.9840	17.6183	Ytterlännäs, Kramfors kommun	SE
+Lomtjärnen	s	62.9850	17.9285	Bjärtrå, Kramfors kommun	SE
+Lomtjärnen	s	63.0267	17.9253	Bjärtrå, Kramfors kommun	SE
+Lomtjärnen	s	63.0513	15.9075	Håsjö, Bräcke kommun	SE
+Lomtjärnen	s	63.0790	15.1739	Sundsjö, Bräcke kommun	SE
+Lomtjärnen	s	63.0899	17.6116	Dal, Kramfors kommun	SE
+Lomtjärnen	s	63.1108	18.0813	Vibyggerå, Kramfors kommun	SE
+Lomtjärnen	s	63.1284	16.2082	Ragunda kommun	SE
+Lomtjärnen	s	63.1731	16.2854	Ragunda kommun	SE
+Lomtjärnen	s	63.1788	15.2212	Lit, Östersunds kommun	SE
+Lomtjärnen	s	63.1834	15.1206	Lit, Östersunds kommun	SE
+Lomtjärnen	s	63.2044	17.3839	Multrå, Sollefteå kommun	SE
+Lomtjärnen	s	63.2593	18.5977	Nätra, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.2640	12.4566	Åre kommun	SE
+Lomtjärnen	s	63.2916	15.0462	Lit, Östersunds kommun	SE
+Lomtjärnen	s	63.2980	16.7994	Helgum, Sollefteå kommun	SE
+Lomtjärnen	s	63.3270	18.9990	Arnäs, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.3499	14.4586	Aspås, Krokoms kommun	SE
+Lomtjärnen	s	63.3859	18.9058	Arnäs, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.4142	14.2307	Offerdal, Krokoms kommun	SE
+Lomtjärnen	s	63.4510	12.8765	Åre kommun	SE
+Lomtjärnen	s	63.4534	14.3389	Offerdal, Krokoms kommun	SE
+Lomtjärnen	s	63.4754	19.1924	Grundsunda, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.5011	13.2320	Kall, Åre kommun	SE
+Lomtjärnen	s	63.5106	18.8110	Gideå, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.5233	13.1496	Kall, Åre kommun	SE
+Lomtjärnen	s	63.5252	18.6845	Gideå, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.5840	19.0584	Gideå, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.5875	17.2557	Ådals-Liden, Sollefteå kommun	SE
+Lomtjärnen	s	63.6246	19.5634	Nordmaling, Nordmalings kommun	SE
+Lomtjärnen	s	63.6385	13.9529	Offerdal, Krokoms kommun	SE
+Lomtjärnen	s	63.6477	15.5644	Hammerdal, Strömsunds kommun	SE
+Lomtjärnen	s	63.6709	20.1064	Hörnefors, Umeå kommun	SE
+Lomtjärnen	s	63.6982	18.5171	Björna, Örnsköldsviks kommun	SE
+Lomtjärnen	s	63.7094	16.2039	Fjällsjö, Strömsunds kommun	SE
+Lomtjärnen	s	63.7096	19.5126	Nordmaling, Nordmalings kommun	SE
+Lomtjärnen	s	63.7348	19.5332	Nordmaling, Nordmalings kommun	SE
+Lomtjärnen	s	63.7380	16.2697	Fjällsjö, Strömsunds kommun	SE
+Lomtjärnen	s	63.7536	14.9646	Gåxsjö, Strömsunds kommun	SE
+Lomtjärnen	s	63.7760	14.9766	Gåxsjö, Strömsunds kommun	SE
+Lomtjärnen	s	63.7777	20.0117	Umeå kommun	SE
+Lomtjärnen	s	63.7954	20.3960	Umeå kommun	SE
+Lomtjärnen	s	63.8164	20.3718	Umeå kommun	SE
+Lomtjärnen	s	63.8196	14.4464	Föllinge, Krokoms kommun	SE
+Lomtjärnen	s	63.8459	15.7403	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	63.8550	18.8087	Bjurholm, Bjurholms kommun	SE
+Lomtjärnen	s	63.8628	15.7141	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	63.8889	16.3921	Fjällsjö, Strömsunds kommun	SE
+Lomtjärnen	s	63.9614	18.6569	Bjurholm, Bjurholms kommun	SE
+Lomtjärnen	s	63.9702	18.7908	Bjurholm, Bjurholms kommun	SE
+Lomtjärnen	s	63.9740	19.7138	Vännäs kommun	SE
+Lomtjärnen	s	63.9777	14.4986	Hotagen, Krokoms kommun	SE
+Lomtjärnen	s	64.0198	14.0610	Hotagen, Krokoms kommun	SE
+Lomtjärnen	s	64.0264	19.2893	Bjurholm, Bjurholms kommun	SE
+Lomtjärnen	s	64.0304	19.7709	Vännäs kommun	SE
+Lomtjärnen	s	64.0419	19.0251	Bjurholm, Bjurholms kommun	SE
+Lomtjärnen	s	64.0538	17.6308	Åsele kommun	SE
+Lomtjärnen	s	64.0575	18.7047	Fredrika, Åsele kommun	SE
+Lomtjärnen	s	64.0806	15.9485	Bodum, Strömsunds kommun	SE
+Lomtjärnen	s	64.1263	20.9313	Bygdeå, Robertsfors kommun	SE
+Lomtjärnen	s	64.1921	15.1475	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	64.1943	20.9430	Bygdeå, Robertsfors kommun	SE
+Lomtjärnen	s	64.1953	17.9414	Fredrika, Åsele kommun	SE
+Lomtjärnen	s	64.1976	15.5754	Alanäs, Strömsunds kommun	SE
+Lomtjärnen	s	64.2102	17.7460	Åsele kommun	SE
+Lomtjärnen	s	64.2329	15.1226	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	64.2582	20.4535	Bygdeå, Robertsfors kommun	SE
+Lomtjärnen	s	64.2843	15.2414	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	64.2865	18.2871	Fredrika, Åsele kommun	SE
+Lomtjärnen	s	64.2911	21.0516	Nysätra, Robertsfors kommun	SE
+Lomtjärnen	s	64.2983	21.3310	Lövånger, Skellefteå kommun	SE
+Lomtjärnen	s	64.3035	20.1767	Sävar, Umeå kommun	SE
+Lomtjärnen	s	64.3048	19.6992	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.3235	18.7314	Lycksele kommun	SE
+Lomtjärnen	s	64.3316	14.7632	Frostviken, Strömsunds kommun	SE
+Lomtjärnen	s	64.3361	17.5410	Åsele kommun	SE
+Lomtjärnen	s	64.3439	19.8048	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.3444	15.9305	Tåsjö, Strömsunds kommun	SE
+Lomtjärnen	s	64.3480	16.2235	Dorotea kommun	SE
+Lomtjärnen	s	64.3746	19.2358	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.4002	21.4398	Lövånger, Skellefteå kommun	SE
+Lomtjärnen	s	64.4012	21.1023	Lövånger, Skellefteå kommun	SE
+Lomtjärnen	s	64.4101	14.3703	Frostviken, Strömsunds kommun	SE
+Lomtjärnen	s	64.4657	21.2654	Lövånger, Skellefteå kommun	SE
+Lomtjärnen	s	64.4820	14.3986	Frostviken, Strömsunds kommun	SE
+Lomtjärnen	s	64.4843	21.2044	Lövånger, Skellefteå kommun	SE
+Lomtjärnen	s	64.4978	19.6759	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.5012	19.4319	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.5100	15.2143	Ström, Strömsunds kommun	SE
+Lomtjärnen	s	64.5188	18.6962	Lycksele kommun	SE
+Lomtjärnen	s	64.5289	19.6477	Degerfors, Vindelns kommun	SE
+Lomtjärnen	s	64.5910	20.0214	Burträsk, Skellefteå kommun	SE
+Lomtjärnen	s	64.5925	18.2035	Lycksele kommun	SE
+Lomtjärnen	s	64.6209	21.1476	Bureå, Skellefteå kommun	SE
+Lomtjärnen	s	64.6529	18.8316	Lycksele kommun	SE
+Lomtjärnen	s	64.6696	19.8434	Burträsk, Skellefteå kommun	SE
+Lomtjärnen	s	64.7480	15.2503	Dorotea kommun	SE
+Lomtjärnen	s	64.7711	19.2595	Lycksele kommun	SE
+Lomtjärnen	s	64.7891	20.9967	Skellefteå kommun	SE
+Lomtjärnen	s	64.8212	20.3852	Skellefteå kommun	SE
+Lomtjärnen	s	64.8420	20.6865	Skellefteå kommun	SE
+Lomtjärnen	s	64.8430	18.0246	Lycksele kommun	SE
+Lomtjärnen	s	64.8531	20.2981	Skellefteå kommun	SE
+Lomtjärnen	s	64.8664	19.8395	Norsjö kommun	SE
+Lomtjärnen	s	64.8849	16.7284	Vilhelmina kommun	SE
+Lomtjärnen	s	64.9051	21.1565	Byske, Skellefteå kommun	SE
+Lomtjärnen	s	64.9201	19.4796	Norsjö kommun	SE
+Lomtjärnen	s	64.9700	19.7171	Norsjö kommun	SE
+Lomtjärnen	s	64.9731	19.1788	Norsjö kommun	SE
+Lomtjärnen	s	64.9805	15.3903	Vilhelmina kommun	SE
+Lomtjärnen	s	65.0329	15.6438	Vilhelmina kommun	SE
+Lomtjärnen	s	65.0517	17.3603	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.0603	19.7641	Norsjö kommun	SE
+Lomtjärnen	s	65.0652	19.1274	Norsjö kommun	SE
+Lomtjärnen	s	65.0702	16.8153	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.1218	16.4523	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.1602	21.3796	Hortlax, Piteå kommun	SE
+Lomtjärnen	s	65.2191	18.3581	Malå kommun	SE
+Lomtjärnen	s	65.2266	20.0967	Jörn, Skellefteå kommun	SE
+Lomtjärnen	s	65.2463	19.7810	Jörn, Skellefteå kommun	SE
+Lomtjärnen	s	65.2620	16.4838	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.2769	21.3297	Hortlax, Piteå kommun	SE
+Lomtjärnen	s	65.2775	17.8726	Sorsele kommun	SE
+Lomtjärnen	s	65.2960	21.1366	Piteå kommun	SE
+Lomtjärnen	s	65.3027	16.5888	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.3139	17.6665	Sorsele kommun	SE
+Lomtjärnen	s	65.3245	16.6594	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.3247	21.4324	Piteå kommun	SE
+Lomtjärnen	s	65.3332	19.1258	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.3368	18.8811	Malå kommun	SE
+Lomtjärnen	s	65.3408	19.3718	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.3516	17.4422	Sorsele kommun	SE
+Lomtjärnen	s	65.3575	20.0447	Piteå kommun	SE
+Lomtjärnen	s	65.3964	19.0569	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.4100	16.4826	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.4129	20.2264	Piteå kommun	SE
+Lomtjärnen	s	65.4178	18.7374	Malå kommun	SE
+Lomtjärnen	s	65.4216	19.6046	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.4324	19.3072	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.4480	16.0304	Stensele, Storumans kommun	SE
+Lomtjärnen	s	65.4506	17.8029	Sorsele kommun	SE
+Lomtjärnen	s	65.4516	15.2005	Tärna, Storumans kommun	SE
+Lomtjärnen	s	65.4608	18.9474	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.4630	18.8365	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.4858	22.5143	Nederluleå, Luleå kommun	SE
+Lomtjärnen	s	65.4895	18.5333	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.5051	19.7931	Piteå kommun	SE
+Lomtjärnen	s	65.5265	18.9421	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.5395	21.1701	Piteå kommun	SE
+Lomtjärnen	s	65.5424	22.0206	Nederluleå, Luleå kommun	SE
+Lomtjärnen	s	65.5654	16.9717	Sorsele kommun	SE
+Lomtjärnen	s	65.5664	19.2160	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.5667	17.8718	Sorsele kommun	SE
+Lomtjärnen	s	65.5736	22.5495	Nederluleå, Luleå kommun	SE
+Lomtjärnen	s	65.5858	18.9098	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.6027	19.2548	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.6177	18.6082	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.6217	19.1079	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.6386	19.3054	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.6739	21.0134	Älvsby, Älvsbyns kommun	SE
+Lomtjärnen	s	65.6835	17.1467	Sorsele kommun	SE
+Lomtjärnen	s	65.6983	15.2123	Tärna, Storumans kommun	SE
+Lomtjärnen	s	65.7183	14.9353	Tärna, Storumans kommun	SE
+Lomtjärnen	s	65.7312	20.8268	Älvsby, Älvsbyns kommun	SE
+Lomtjärnen	s	65.7402	18.5041	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.7421	19.4729	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.7829	19.5849	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.7951	22.6463	Töre, Kalix kommun	SE
+Lomtjärnen	s	65.8099	18.1017	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	65.8223	17.7576	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	65.8274	22.5718	Råneå, Luleå kommun	SE
+Lomtjärnen	s	65.8384	19.8040	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.8655	18.9262	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnen	s	65.9030	23.1008	Nederkalix, Kalix kommun	SE
+Lomtjärnen	s	65.9066	22.2247	Råneå, Luleå kommun	SE
+Lomtjärnen	s	65.9109	23.0231	Nederkalix, Kalix kommun	SE
+Lomtjärnen	s	65.9295	22.7030	Töre, Kalix kommun	SE
+Lomtjärnen	s	65.9299	22.8589	Töre, Kalix kommun	SE
+Lomtjärnen	s	65.9472	23.0331	Nederkalix, Kalix kommun	SE
+Lomtjärnen	s	65.9758	23.1501	Nederkalix, Kalix kommun	SE
+Lomtjärnen	s	65.9762	20.0708	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	65.9916	23.0444	Nederkalix, Kalix kommun	SE
+Lomtjärnen	s	65.9925	22.2527	Råneå, Luleå kommun	SE
+Lomtjärnen	s	65.9985	18.4092	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	66.1040	22.7034	Töre, Kalix kommun	SE
+Lomtjärnen	s	66.1110	18.0299	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	66.1357	22.8365	Töre, Kalix kommun	SE
+Lomtjärnen	s	66.1821	19.8911	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.1841	20.2157	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.2736	21.0723	Edefors, Bodens kommun	SE
+Lomtjärnen	s	66.2845	16.6540	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	66.3080	20.1433	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.3328	20.1186	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.3482	21.4059	Gällivare kommun	SE
+Lomtjärnen	s	66.3774	20.8803	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.4287	19.7103	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.5782	19.9072	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.5978	20.0079	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnen	s	66.6429	15.8376	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnen	s	66.7690	19.2717	Jokkmokk, Jokkmokks kommun	SE
+Lomtjärnet	s	58.8818	12.4553	Ånimskog, Åmåls kommun	SE
+Lomtjärnet	s	59.1776	12.4694	Svanskog, Säffle kommun	SE
+Lomtjärnet	s	59.2299	12.0347	Blomskog, Årjängs kommun	SE
+Lomtjärnet	s	59.8642	12.7109	Gunnarskog, Arvika kommun	SE
+Lomtjärnet	s	59.8801	12.8195	Gräsmark, Sunne kommun	SE
+Lomtjärnet	s	59.8842	12.9739	Sunne kommun	SE
+Lomtjärnet	s	59.9174	12.7066	Gräsmark, Sunne kommun	SE
+Lomtjärnet	s	59.9213	12.4567	Gunnarskog, Arvika kommun	SE
+Lomtjärnet	s	59.9605	12.6851	Gunnarskog, Arvika kommun	SE
+Lomtjärnet	s	60.0042	12.4161	Eda kommun	SE
+Lomtjärnet	s	60.0467	12.4948	Bogen, Arvika kommun	SE
+Lomtjärnet	s	60.7789	12.3761	Södra Finnskoga, Torsby kommun	SE
+Lomtjärnsbäcken	a	59.6301	14.4527	Grythyttan, Hällefors kommun	SE
+Lomtjärnsbäcken	a	59.7077	14.7038	Grythyttan, Hällefors kommun	SE
+Lomtjärnsbäcken	a	59.7236	13.9518	Brattfors, Filipstads kommun	SE
+Lomtjärnsbäcken	a	59.8593	12.7133	Mangskog, Arvika kommun	SE
+Lomtjärnsbäcken	a	60.0793	14.6616	Säfsnäs, Ludvika kommun	SE
+Lomtjärnsbäcken	a	60.2124	13.9644	Malung, Malung-Sälens kommun	SE
+Lomtjärnsbäcken	a	60.3610	15.0890	Grangärde, Ludvika kommun	SE
+Lomtjärnsbäcken	a	61.9201	16.9063	Bergsjö, Nordanstigs kommun	SE
+Lomtjärnsbäcken	a	62.1364	16.3503	Bjuråker, Hudiksvalls kommun	SE
+Lomtjärnsbäcken	a	62.9917	17.6165	Ytterlännäs, Kramfors kommun	SE
+Lomtjärnsbäcken	a	63.0201	17.9236	Bjärtrå, Kramfors kommun	SE
+Lomtjärnsmyrbäcken	a	63.8145	20.3685	Umeå kommun	SE
+Lomträsket	s	65.2140	17.5555	Sorsele kommun	SE
+Lomträsket	s	65.5840	16.2699	Stensele, Storumans kommun	SE
+Lomträsket	s	65.7690	19.6240	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomträsket	s	65.7995	19.6179	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomträsket	s	65.8048	19.5764	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomträsket	s	66.3633	20.6058	Jokkmokk, Jokkmokks kommun	SE
+Lomträsket	s	66.4099	21.8298	Råneå, Bodens kommun	SE
+Lomträsket	s	66.4562	22.9306	Överkalix kommun	SE
+Lomtärnen	s	58.7946	14.5621	Tived, Laxå kommun	SE
+Lomtärnen	s	58.8135	14.6827	Askersund, Askersunds kommun	SE
+Lomtärnsbäcken	a	58.8212	14.6721	Askersund, Askersunds kommun	SE
+Norra Lomtjärnen	s	59.8901	13.4278	Norra Råda, Hagfors kommun	SE
+Norra Lomtjärnen	s	60.3776	13.0378	Vitsand, Torsby kommun	SE
+Norra Lomtjärnen	s	60.9113	12.7270	Norra Finnskoga, Torsby kommun	SE
+Norra Lomtjärnen	s	64.8372	18.3778	Lycksele kommun	SE
+Stor-Lomtjärnen	s	62.0081	15.0314	Ängersjö, Härjedalens kommun	SE
+Stor-Lomtjärnen	s	62.6607	17.4672	Ljustorp, Timrå kommun	SE
+Stor-Lomtjärnen	s	63.7115	20.2851	Umeå kommun	SE
+Stor-Lomtjärnen	s	64.0483	19.0037	Bjurholm, Bjurholms kommun	SE
+Stor-Lomtjärnen	s	64.5386	19.9262	Burträsk, Skellefteå kommun	SE
+Stor-Lomtjärnen	s	64.5935	20.4171	Burträsk, Skellefteå kommun	SE
+Stora Lomtjärnen	s	57.5642	12.2571	Älvsåker, Kungsbacka kommun	SE
+Stora Lomtjärnen	s	60.0723	16.0469	Karbenning, Norbergs kommun	SE
+Stora Lomtjärnen	s	60.3203	15.9239	Hedemora kommun	SE
+Stora Lomtjärnen	s	60.3505	14.5149	Nås, Vansbro kommun	SE
+Stora Lomtjärnen	s	60.3620	15.4190	Stora Tuna, Borlänge kommun	SE
+Stora Lomtjärnen	s	60.9629	13.5091	Lima, Malung-Sälens kommun	SE
+Stora Lomtjärnen	s	61.0012	16.3512	Ockelbo kommun	SE
+Stora Lomtjärnen	s	61.9686	12.5627	Idre, Älvdalens kommun	SE
+Södra Lomtjärnen	s	59.8805	13.4269	Norra Råda, Hagfors kommun	SE
+Södra Lomtjärnen	s	60.3736	13.0381	Vitsand, Torsby kommun	SE
+Södra Lomtjärnen	s	60.9085	12.7328	Norra Finnskoga, Torsby kommun	SE
+Södra Lomtjärnen	s	64.8141	18.3890	Lycksele kommun	SE
+Södra Lomtjärnen	s	65.3413	16.3368	Stensele, Storumans kommun	SE
+Västra Lomtjärnen	s	65.7507	17.9489	Arjeplog, Arjeplogs kommun	SE
+Västra Lomtjärnet	s	59.8757	12.1494	Köla, Eda kommun	SE
+Yttre Lomtjärnen	s	65.5131	20.0990	Piteå kommun	SE
+Östra Lomtjärnen	s	65.3360	16.3623	Stensele, Storumans kommun	SE
+Östra Lomtjärnen	s	65.7418	17.9498	Arjeplog, Arjeplogs kommun	SE
+Östra Lomtjärnet	s	59.8750	12.1732	Köla, Eda kommun	SE
+Lomtj.	s	64.0499	11.2823	Steinkjer, Trøndelag fylke	NO
+Lomtjedn	s	61.0494	9.1486	Vestre Slidre, Innlandet fylke	NO
+Lomtjednbekken	a	61.1798	9.1426	Øystre Slidre, Innlandet fylke	NO
+Lomtjedne	s	60.9377	9.4516	Nord-Aurdal, Innlandet fylke	NO
+Lomtjednet	s	61.1770	9.1458	Øystre Slidre, Innlandet fylke	NO
+Lomtjednet	s	61.2389	8.9092	Øystre Slidre, Innlandet fylke	NO
+Lomtjenn	s	58.4080	8.5259	Grimstad, Agder fylke	NO
+Lomtjenn	s	59.0185	9.5305	Bamble, Telemark fylke	NO
+Lomtjenn	s	59.0768	9.1402	Drangedal, Telemark fylke	NO
+Lomtjenn	s	60.3613	11.0945	Hurdal, Akershus fylke	NO
+Lomtjennet	s	59.9484	12.2471	Eidskog, Innlandet fylke	NO
+Lomtjennsbekken	a	60.3989	11.8473	Grue, Innlandet fylke	NO
+Lomtjern	s	59.1511	9.0691	Drangedal, Telemark fylke	NO
+Lomtjern	s	59.2894	11.3666	Rakkestad, Østfold fylke	NO
+Lomtjern	s	59.7002	11.3716	Aurskog-Høland, Akershus fylke	NO
+Lomtjern	s	59.8212	11.8162	Aurskog-Høland, Akershus fylke	NO
+Lomtjern	s	59.8711	9.4137	Flesberg, Buskerud	NO
+Lomtjern	s	59.9247	11.9574	Eidskog, Innlandet fylke	NO
+Lomtjern	s	59.9258	12.0586	Eidskog, Innlandet fylke	NO
+Lomtjern	s	59.9627	11.6727	Aurskog-Høland, Akershus fylke	NO
+Lomtjern	s	60.1052	12.1296	Eidskog, Innlandet fylke	NO
+Lomtjern	s	60.1052	12.3512	Kongsvinger, Innlandet fylke	NO
+Lomtjern	s	60.3165	11.3395	Eidsvoll, Akershus fylke	NO
+Lomtjern	s	60.3352	10.8767	Gran, Innlandet fylke	NO
+Lomtjern	s	60.3353	9.5775	Flå, Buskerud	NO
+Lomtjern	s	60.3584	10.2329	Jevnaker, Akershus fylke	NO
+Lomtjern	s	60.3993	9.9681	Ringerike, Buskerud	NO
+Lomtjern	s	60.4035	10.3286	Gran, Innlandet fylke	NO
+Lomtjern	s	60.4589	10.1436	Ringerike, Buskerud	NO
+Lomtjern	s	60.4915	10.6928	Hurdal, Akershus fylke	NO
+Lomtjern	s	60.5003	10.0233	Ringerike, Buskerud	NO
+Lomtjern	s	60.6320	9.1049	Nesbyen, Buskerud	NO
+Lomtjern	s	60.8433	8.7414	Hemsedal, Buskerud	NO
+Lomtjern	s	60.9357	8.9031	Vestre Slidre, Innlandet fylke	NO
+Lomtjerna	s	58.8024	9.1201	Gjerstad, Agder fylke	NO
+Lomtjerna	s	59.8540	9.2778	Flesberg, Buskerud	NO
+Lomtjerna	s	60.0935	9.9976	Ringerike, Buskerud	NO
+Lomtjerna	s	62.7291	7.5125	Molde, Møre og Romsdal	NO
+Lomtjernbekken	a	60.3175	9.9375	Ringerike, Buskerud	NO
+Lomtjernbekken	a	60.4299	10.1525	Ringerike, Buskerud	NO
+Lomtjernbekken	a	60.5129	11.0581	Hurdal, Akershus fylke	NO
+Lomtjernene	s	61.2176	6.9118	Sogndal, Vestland fylke	NO
+Lomtjernet	s	59.2247	11.3898	Halden, Østfold fylke	NO
+Lomtjernet	s	60.2978	12.2645	Kongsvinger, Innlandet fylke	NO
+Lomtjernet	s	60.3963	9.6785	Flå, Buskerud	NO
+Lomtjernet	s	60.4138	10.8405	Gran, Innlandet fylke	NO
+Lomtjernet	s	60.5113	11.0453	Hurdal, Akershus fylke	NO
+Lomtjernet	s	60.5495	11.9377	Åsnes, Innlandet fylke	NO
+Lomtjernet	s	60.5551	12.5416	Åsnes, Innlandet fylke	NO
+Lomtjernet	s	60.5653	8.7961	Nesbyen, Buskerud	NO
+Lomtjernet	s	60.5841	10.5447	Vestre Toten, Innlandet fylke	NO
+Lomtjernet	s	60.5969	11.7867	Våler, Innlandet fylke	NO
+Lomtjernet	s	60.7578	9.9502	Nordre Land, Innlandet fylke	NO
+Lomtjernet	s	60.7833	12.0863	Åsnes, Innlandet fylke	NO
+Lomtjernet	s	60.8211	10.1738	Nordre Land, Innlandet fylke	NO
+Lomtjernet	s	61.0367	8.8501	Vestre Slidre, Innlandet fylke	NO
+Lomtjernet	s	61.1405	11.4309	Åmot, Innlandet fylke	NO
+Lomtjernet	s	68.6915	14.9296	Sortland, Nordland fylke	NO
+Lomtjernet	s	69.3810	17.8492	Senja, Troms fylke	NO
+Lomtjernet	s	69.5673	29.9149	Sør-Varanger, Finnmark fylke	NO
+Lomtjernet,Vesle	s	60.3733	11.8184	Grue, Innlandet fylke	NO
+Lomtjerni	s	60.9256	8.8149	Vestre Slidre, Innlandet fylke	NO
+Lomtjernsbekken	a	60.4978	11.2867	Stange, Innlandet fylke	NO
+Lomtjødn	s	58.3253	6.6715	Flekkefjord, Agder fylke	NO
+Lomtjødn	s	58.3849	6.7675	Flekkefjord, Agder fylke	NO
+Lomtjødn	s	58.3957	7.1412	Hægebostad, Agder fylke	NO
+Lomtjødn	s	58.5534	6.7717	Sirdal, Agder fylke	NO
+Lomtjødn	s	58.8224	6.7565	Sirdal, Agder fylke	NO
+Lomtjønn	s	58.1729	7.7753	Kristiansand, Agder fylke	NO
+Lomtjønn	s	58.2096	7.1634	Lyngdal, Agder fylke	NO
+Lomtjønn	s	58.3148	6.8619	Kvinesdal, Agder fylke	NO
+Lomtjønn	s	58.3570	7.7406	Vennesla, Agder fylke	NO
+Lomtjønn	s	58.6435	6.5540	Sirdal, Agder fylke	NO
+Lomtjønn	s	58.6571	7.8050	Evje og Hornnes, Agder fylke	NO
+Lomtjønn	s	58.8046	8.2062	Åmli, Agder fylke	NO
+Lomtjønn	s	59.0845	8.0125	Fyresdal, Telemark fylke	NO
+Lomtjønn	s	59.1580	7.5945	Valle, Agder fylke	NO
+Lomtjønn	s	59.3040	8.9734	Nome, Telemark fylke	NO
+Lomtjønn	s	59.3623	7.9215	Tokke, Telemark fylke	NO
+Lomtjønn	s	59.4396	8.2985	Kviteseid, Telemark fylke	NO
+Lomtjønn	s	59.5300	9.1393	Notodden, Telemark fylke	NO
+Lomtjønn	s	59.5795	8.3521	Seljord, Telemark fylke	NO
+Lomtjønn	s	59.6694	7.8569	Vinje, Telemark fylke	NO
+Lomtjønn	s	59.6855	7.5565	Vinje, Telemark fylke	NO
+Lomtjønn	s	59.7529	8.6891	Hjartdal, Telemark fylke	NO
+Lomtjønn	s	62.1231	9.1809	Dovre, Innlandet fylke	NO
+Lomtjønn	s	62.1854	12.1881	Engerdal, Innlandet fylke	NO
+Lomtjønna	a	61.4946	9.7989	Sør-Fron, Innlandet fylke	NO
+Lomtjønna	s	58.0913	6.9709	Farsund, Agder fylke	NO
+Lomtjønna	s	61.3931	9.2828	Nord-Fron, Innlandet fylke	NO
+Lomtjønna	s	61.9693	6.0240	Volda, Møre og Romsdal	NO
+Lomtjønna	s	62.3561	8.0134	Rauma, Møre og Romsdal	NO
+Lomtjønna	s	62.4416	8.5691	Sunndal, Møre og Romsdal	NO
+Lomtjønna	s	62.4630	10.3900	Tynset, Innlandet fylke	NO
+Lomtjønna	s	62.5267	9.0074	Sunndal, Møre og Romsdal	NO
+Lomtjønna	s	62.5743	7.3195	Rauma, Møre og Romsdal	NO
+Lomtjønna	s	62.5984	11.0979	Os, Innlandet fylke	NO
+Lomtjønna	s	62.6239	8.2960	Sunndal, Møre og Romsdal	NO
+Lomtjønna	s	62.6928	11.7407	Røros, Trøndelag fylke	NO
+Lomtjønna	s	62.7601	8.4980	Sunndal, Møre og Romsdal	NO
+Lomtjønna	s	62.7971	10.7985	Midtre Gauldal, Trøndelag fylke	NO
+Lomtjønna	s	62.8037	7.8795	Molde, Møre og Romsdal	NO
+Lomtjønna	s	62.8092	7.6557	Molde, Møre og Romsdal	NO
+Lomtjønna	s	62.9583	7.1510	Hustadvika, Møre og Romsdal	NO
+Lomtjønna	s	62.9935	8.0720	Tingvoll, Møre og Romsdal	NO
+Lomtjønna	s	63.0527	7.6065	Averøy, Møre og Romsdal	NO
+Lomtjønna	s	63.1280	7.8030	Kristiansund, Møre og Romsdal	NO
+Lomtjønna	s	63.1328	8.2902	Heim, Trøndelag fylke	NO
+Lomtjønna	s	63.2234	8.0970	Aure, Møre og Romsdal	NO
+Lomtjønna	s	63.3192	11.7073	Meråker, Trøndelag fylke	NO
+Lomtjønna	s	63.4408	11.8852	Meråker, Trøndelag fylke	NO
+Lomtjønna	s	63.4664	12.0438	Meråker, Trøndelag fylke	NO
+Lomtjønna	s	63.5376	11.9133	Meråker, Trøndelag fylke	NO
+Lomtjønna	s	63.6372	10.5360	Indre Fosen, Trøndelag fylke	NO
+Lomtjønna	s	63.6721	11.4755	Levanger, Trøndelag fylke	NO
+Lomtjønna	s	63.6768	12.0440	Verdal, Trøndelag fylke	NO
+Lomtjønna	s	63.7933	8.6336	Frøya, Trøndelag fylke	NO
+Lomtjønna	s	63.8060	11.7278	Verdal, Trøndelag fylke	NO
+Lomtjønna	s	64.0194	10.8394	Steinkjer, Trøndelag fylke	NO
+Lomtjønna	s	64.1518	11.7465	Steinkjer, Trøndelag fylke	NO
+Lomtjønna	s	64.2104	10.9962	Namsos, Trøndelag fylke	NO
+Lomtjønna	s	64.2388	12.6379	Snåase - Snåsa, Trøndelag fylke	NO
+Lomtjønna	s	64.2448	12.0927	Snåase - Snåsa, Trøndelag fylke	NO
+Lomtjønna	s	64.2756	10.6996	Osen, Trøndelag fylke	NO
+Lomtjønna	s	64.2994	12.5359	Snåase - Snåsa, Trøndelag fylke	NO
+Lomtjønna	s	64.3699	11.6090	Namsos, Trøndelag fylke	NO
+Lomtjønna	s	64.3812	10.8786	Flatanger, Trøndelag fylke	NO
+Lomtjønna	s	64.4368	12.3702	Grong, Trøndelag fylke	NO
+Lomtjønna	s	64.4829	10.6618	Flatanger, Trøndelag fylke	NO
+Lomtjønna	s	64.5547	10.9918	Flatanger, Trøndelag fylke	NO
+Lomtjønna	s	64.6351	11.1109	Namsos, Trøndelag fylke	NO
+Lomtjønna	s	64.7036	12.3685	Høylandet, Trøndelag fylke	NO
+Lomtjønna	s	64.7188	11.5328	Namsos, Trøndelag fylke	NO
+Lomtjønna	s	64.8012	11.7658	Nærøysund, Trøndelag fylke	NO
+Lomtjønna	s	64.9780	12.3012	Bindal, Nordland fylke	NO
+Lomtjønna	s	65.0488	12.0053	Nærøysund, Trøndelag fylke	NO
+Lomtjønna	s	65.2525	13.3176	Grane, Nordland fylke	NO
+Lomtjønna	s	65.4658	12.7944	Brønnøy, Nordland fylke	NO
+Lomtjønna	s	65.5545	14.1886	Hattfjelldal, Nordland fylke	NO
+Lomtjønna	s	65.5811	13.9245	Hattfjelldal, Nordland fylke	NO
+Lomtjønna	s	65.7774	14.1745	Hattfjelldal, Nordland fylke	NO
+Lomtjønna	s	65.9762	13.8276	Hemnes, Nordland fylke	NO
+Lomtjønna	s	66.0520	12.9814	Leirfjord, Nordland fylke	NO
+Lomtjønna	s	66.0643	12.5303	Dønna, Nordland fylke	NO
+Lomtjønna	s	66.1548	14.0340	Hemnes, Nordland fylke	NO
+Lomtjønna	s	66.2303	13.6959	Hemnes, Nordland fylke	NO
+Lomtjønna	s	66.2387	14.1981	Rana, Nordland fylke	NO
+Lomtjønna	s	66.2982	13.6195	Rana, Nordland fylke	NO
+Lomtjønna	s	67.0257	15.7992	Saltdal, Nordland fylke	NO
+Lomtjønna	s	67.0482	14.2221	Gildeskål, Nordland fylke	NO
+Lomtjønna	s	67.0718	14.9062	Bodø, Nordland fylke	NO
+Lomtjønna	s	67.0812	15.2871	Saltdal, Nordland fylke	NO
+Lomtjønna	s	67.3350	15.3004	Fauske, Nordland fylke	NO
+Lomtjønna	s	67.4948	15.2764	Sørfold, Nordland fylke	NO
+Lomtjønna	s	67.4958	14.7374	Bodø, Nordland fylke	NO
+Lomtjønna	s	67.7625	15.1914	Steigen, Nordland fylke	NO
+Lomtjønna	s	67.8159	15.8052	Steigen, Nordland fylke	NO
+Lomtjønna	s	67.9105	15.8616	Hamarøy, Nordland fylke	NO
+Lomtjønna	s	68.0074	13.1512	Flakstad, Nordland fylke	NO
+Lomtjønna	s	68.0406	13.3415	Flakstad, Nordland fylke	NO
+Lomtjønna	s	68.0608	15.8637	Hamarøy, Nordland fylke	NO
+Lomtjønna	s	68.1023	13.2398	Flakstad, Nordland fylke	NO
+Lomtjønna	s	68.3725	15.2530	Lødingen, Nordland fylke	NO
+Lomtjønna	s	68.4079	17.3589	Narvik, Nordland fylke	NO
+Lomtjønna	s	68.6646	16.9870	Tjeldsund, Troms fylke	NO
+Lomtjønna	s	68.6761	15.5006	Sortland, Nordland fylke	NO
+Lomtjønna	s	68.8002	14.7890	Øksnes, Nordland fylke	NO
+Lomtjønna	s	68.8339	18.2890	Bardu, Troms fylke	NO
+Lomtjønna	s	69.0402	17.4675	Dyrøy, Troms fylke	NO
+Lomtjønna	s	69.0822	19.2233	Balsfjord, Troms fylke	NO
+Lomtjønna	s	69.1312	18.9796	Målselv, Troms fylke	NO
+Lomtjønna	s	69.1319	17.2716	Senja, Troms fylke	NO
+Lomtjønna	s	69.2344	18.5552	Målselv, Troms fylke	NO
+Lomtjønna	s	69.2454	29.1384	Sør-Varanger, Finnmark fylke	NO
+Lomtjønna	s	69.2733	16.1068	Andøy, Nordland fylke	NO
+Lomtjønna	s	69.2836	17.1661	Senja, Troms fylke	NO
+Lomtjønna	s	69.3054	18.7784	Balsfjord, Troms fylke	NO
+Lomtjønna	s	69.5697	17.5506	Senja, Troms fylke	NO
+Lomtjønna	s	69.8820	21.3223	Nordreisa, Troms fylke	NO
+Lomtjønna	s	70.0391	18.6670	Tromsø, Troms fylke	NO
+Lomtjønnan	s	58.4275	7.6570	Lindesnes, Agder fylke	NO
+Lomtjønnan	s	62.8063	7.5166	Molde, Møre og Romsdal	NO
+Lomtjønnan	s	66.3918	14.5672	Rana, Nordland fylke	NO
+Lomtjønnan	s	66.7250	13.3399	Rødøy, Nordland fylke	NO
+Lomtjønnan	s	68.2453	16.0207	Hamarøy, Nordland fylke	NO
+Lomtjønnbekken	a	59.2527	7.3803	Valle, Agder fylke	NO
+Lomtjønnbekken	a	60.0585	8.4814	Tinn, Telemark fylke	NO
+Lomtjønnbekken	a	63.0620	8.6791	Surnadal, Møre og Romsdal	NO
+Lomtjønnbekken	a	63.0786	8.8143	Surnadal, Møre og Romsdal	NO
+Lomtjønnbekken	a	63.4110	11.8075	Meråker, Trøndelag fylke	NO
+Lomtjønnbekken	a	64.1562	11.6398	Steinkjer, Trøndelag fylke	NO
+Lomtjønnbekken	a	64.3754	10.8604	Flatanger, Trøndelag fylke	NO
+Lomtjønnbekken	a	65.7780	14.1666	Hattfjelldal, Nordland fylke	NO
+Lomtjønnbekken	a	66.1079	13.5075	Vefsn, Nordland fylke	NO
+Lomtjønnbekken	a	66.2331	13.6910	Hemnes, Nordland fylke	NO
+Lomtjønnbekken	a	66.3093	13.7971	Rana, Nordland fylke	NO
+Lomtjønndiket	a	67.3404	15.2984	Fauske, Nordland fylke	NO
+Lomtjønne	s	61.8244	8.8899	Vågå, Innlandet fylke	NO
+Lomtjønne	s	62.0821	9.9669	Folldal, Innlandet fylke	NO
+Lomtjønnene	s	68.3978	16.1605	Tjeldsund, Troms fylke	NO
+Lomtjønnin	s	62.9467	7.0793	Hustadvika, Møre og Romsdal	NO
+Lomtjønnin	s	63.0641	9.2732	Rindal, Trøndelag fylke	NO
+Lomtjønnin	s	64.0209	11.9491	Steinkjer, Trøndelag fylke	NO
+Lomtjønnin	s	64.3611	10.7536	Flatanger, Trøndelag fylke	NO
+Lomtjønnin	s	64.7543	11.6958	Nærøysund, Trøndelag fylke	NO
+Lomtjønnin	s	64.9004	13.6492	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Lomtjønnin	s	65.0113	13.8710	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Lomtjønnmyran	s	63.7745	11.8846	Verdal, Trøndelag fylke	NO
+Lomtjønnvatnet	s	68.9592	17.7183	Salangen, Troms fylke	NO
+Lomtjørn	s	58.1818	8.1547	Lillesand, Agder fylke	NO
+Lomtjørn	s	58.3604	7.6496	Vennesla, Agder fylke	NO
+Lomtjørn	s	58.3837	7.1543	Hægebostad, Agder fylke	NO
+Lomtjørn	s	58.3957	6.6783	Flekkefjord, Agder fylke	NO
+Lomtjørn	s	58.4058	7.4537	Lyngdal, Agder fylke	NO
+Lomtjørn	s	58.5173	6.7818	Sirdal, Agder fylke	NO
+Lomtjørn	s	58.5385	6.9356	Kvinesdal, Agder fylke	NO
+Lomtjørn	s	58.6068	8.4062	Froland, Agder fylke	NO
+Lomtjørn	s	58.7039	6.2257	Bjerkreim, Rogaland fylke	NO
+Lomtjørn	s	58.7301	7.7302	Bygland, Agder fylke	NO
+Lomtjørn	s	58.8229	6.7744	Sirdal, Agder fylke	NO
+Lomtjørn	s	58.8981	6.8681	Sirdal, Agder fylke	NO
+Lomtjørn	s	59.2513	7.3795	Valle, Agder fylke	NO
+Lomtjørn	s	59.3217	8.7259	Kviteseid, Telemark fylke	NO
+Lomtjørn	s	59.4099	8.5323	Kviteseid, Telemark fylke	NO
+Lomtjørn	s	59.6258	8.4527	Seljord, Telemark fylke	NO
+Lomtjørn	s	59.6494	7.9448	Vinje, Telemark fylke	NO
+Lomtjørn	s	59.6906	8.5481	Hjartdal, Telemark fylke	NO
+Lomtjørn	s	59.7940	8.9691	Notodden, Telemark fylke	NO
+Lomtjørn	s	59.7963	6.8098	Ullensvang, Vestland fylke	NO
+Lomtjørn	s	59.9395	8.9111	Tinn, Telemark fylke	NO
+Lomtjørn	s	59.9848	6.5351	Ullensvang, Vestland fylke	NO
+Lomtjørn	s	60.0910	9.1321	Rollag, Buskerud	NO
+Lomtjørn	s	60.4093	8.4594	Hol, Buskerud	NO
+Lomtjørn	s	60.6894	5.7089	Vaksdal, Vestland fylke	NO
+Lomtjørn	s	61.1198	7.4743	Lærdal, Vestland fylke	NO
+Lomtjørn	s	61.2176	7.0354	Sogndal, Vestland fylke	NO
+Lomtjørn	s	62.3035	5.9539	Hareid, Møre og Romsdal	NO
+Lomtjørn	s	68.8497	17.0228	Ibestad, Troms fylke	NO
+Lomtjørna	s	58.1310	7.2833	Lindesnes, Agder fylke	NO
+Lomtjørna	s	58.3961	7.6854	Vennesla, Agder fylke	NO
+Lomtjørna	s	58.5099	7.8768	Iveland, Agder fylke	NO
+Lomtjørna	s	59.8453	5.5858	Stord, Vestland fylke	NO
+Lomtjørna	s	59.9130	5.2430	Fitjar, Vestland fylke	NO
+Lomtjørna	s	59.9950	5.6221	Tysnes, Vestland fylke	NO
+Lomtjørna	s	60.1050	9.2802	Sigdal, Buskerud	NO
+Lomtjørna	s	60.1546	6.2546	Kvinnherad, Vestland fylke	NO
+Lomtjørna	s	61.0027	5.5051	Gulen, Vestland fylke	NO
+Lomtjørna	s	61.0243	4.6771	Solund, Vestland fylke	NO
+Lomtjørna	s	61.0532	5.0618	Gulen, Vestland fylke	NO
+Lomtjørna	s	61.0860	5.6499	Høyanger, Vestland fylke	NO
+Lomtjørna	s	61.0937	5.7895	Høyanger, Vestland fylke	NO
+Lomtjørna	s	61.1468	5.3658	Hyllestad, Vestland fylke	NO
+Lomtjørna	s	61.1984	4.9662	Solund, Vestland fylke	NO
+Lomtjørna	s	61.2513	5.0658	Fjaler, Vestland fylke	NO
+Lomtjørna	s	61.3200	12.4020	Trysil, Innlandet fylke	NO
+Lomtjørna	s	61.4214	5.8822	Sunnfjord, Vestland fylke	NO
+Lomtjørna	s	61.5106	11.6206	Rendalen, Innlandet fylke	NO
+Lomtjørna	s	61.5782	5.5201	Kinn, Vestland fylke	NO
+Lomtjørna	s	61.6488	11.4374	Rendalen, Innlandet fylke	NO
+Lomtjørna	s	61.7636	9.7122	Nord-Fron, Innlandet fylke	NO
+Lomtjørna	s	61.7952	6.0799	Gloppen, Vestland fylke	NO
+Lomtjørna	s	61.9173	6.6559	Stryn, Vestland fylke	NO
+Lomtjørna	s	61.9404	6.1619	Stad, Vestland fylke	NO
+Lomtjørna	s	62.1521	5.5708	Vanylven, Møre og Romsdal	NO
+Lomtjørna	s	62.3753	10.9974	Tolga, Innlandet fylke	NO
+Lomtjørna	s	62.4897	11.9859	Røros, Trøndelag fylke	NO
+Lomtjørna	s	62.4930	8.5260	Sunndal, Møre og Romsdal	NO
+Lomtjørna	s	62.5524	11.2452	Os, Innlandet fylke	NO
+Lomtjørna	s	62.6564	7.2778	Molde, Møre og Romsdal	NO
+Lomtjørna	s	62.6574	7.6202	Rauma, Møre og Romsdal	NO
+Lomtjørna	s	62.7052	6.8059	Molde, Møre og Romsdal	NO
+Lomtjørna	s	62.7215	11.9017	Røros, Trøndelag fylke	NO
+Lomtjørna	s	62.7572	6.4628	Ålesund, Møre og Romsdal	NO
+Lomtjørna	s	62.7717	7.3692	Molde, Møre og Romsdal	NO
+Lomtjørna	s	62.7758	8.8581	Surnadal, Møre og Romsdal	NO
+Lomtjørna	s	62.7789	8.7550	Surnadal, Møre og Romsdal	NO
+Lomtjørna	s	62.7822	10.4408	Midtre Gauldal, Trøndelag fylke	NO
+Lomtjørna	s	62.8138	8.3107	Tingvoll, Møre og Romsdal	NO
+Lomtjørna	s	62.8572	8.5576	Sunndal, Møre og Romsdal	NO
+Lomtjørna	s	62.8939	8.2476	Tingvoll, Møre og Romsdal	NO
+Lomtjørna	s	62.9125	10.0536	Midtre Gauldal, Trøndelag fylke	NO
+Lomtjørna	s	62.9718	8.1756	Tingvoll, Møre og Romsdal	NO
+Lomtjørna	s	63.0217	11.6762	Tydal, Trøndelag fylke	NO
+Lomtjørna	s	63.0344	10.3613	Midtre Gauldal, Trøndelag fylke	NO
+Lomtjørna	s	63.0631	8.6822	Surnadal, Møre og Romsdal	NO
+Lomtjørna	s	63.0795	8.5545	Heim, Trøndelag fylke	NO
+Lomtjørna	s	63.0975	8.2224	Heim, Trøndelag fylke	NO
+Lomtjørna	s	63.1262	10.2055	Melhus, Trøndelag fylke	NO
+Lomtjørna	s	63.2296	10.5965	Trondheim, Trøndelag fylke	NO
+Lomtjørna	s	63.3566	9.0983	Heim, Trøndelag fylke	NO
+Lomtjørna	s	63.4042	10.1998	Trondheim, Trøndelag fylke	NO
+Lomtjørna	s	63.4113	9.5453	Orkland, Trøndelag fylke	NO
+Lomtjørna	s	63.4144	8.8197	Heim, Trøndelag fylke	NO
+Lomtjørna	s	63.4740	9.2428	Hitra, Trøndelag fylke	NO
+Lomtjørna	s	63.5082	9.7284	Orkland, Trøndelag fylke	NO
+Lomtjørna	s	63.5423	9.0953	Hitra, Trøndelag fylke	NO
+Lomtjørna	s	63.5552	11.0882	Stjørdal, Trøndelag fylke	NO
+Lomtjørna	s	63.7321	9.7945	Ørland, Trøndelag fylke	NO
+Lomtjørna	s	63.7914	12.3938	Verdal, Trøndelag fylke	NO
+Lomtjørna	s	63.8328	10.0438	Ørland, Trøndelag fylke	NO
+Lomtjørna	s	63.9002	10.1714	Åfjord, Trøndelag fylke	NO
+Lomtjørna	s	63.9169	10.3771	Åfjord, Trøndelag fylke	NO
+Lomtjørna	s	63.9494	10.5220	Åfjord, Trøndelag fylke	NO
+Lomtjørna	s	64.1211	12.8637	Snåase - Snåsa, Trøndelag fylke	NO
+Lomtjørna	s	64.1482	10.4373	Åfjord, Trøndelag fylke	NO
+Lomtjørna	s	64.1510	10.6203	Åfjord, Trøndelag fylke	NO
+Lomtjørna	s	64.1904	11.8769	Steinkjer, Trøndelag fylke	NO
+Lomtjørna	s	64.3379	11.8370	Overhalla, Trøndelag fylke	NO
+Lomtjørna	s	64.3420	11.4561	Namsos, Trøndelag fylke	NO
+Lomtjørna	s	64.6089	12.6170	Grong, Trøndelag fylke	NO
+Lomtjørna	s	64.7559	13.4922	Lierne, Trøndelag fylke	NO
+Lomtjørna	s	64.8382	13.0279	Namsskogan, Trøndelag fylke	NO
+Lomtjørna	s	64.8582	12.0001	Nærøysund, Trøndelag fylke	NO
+Lomtjørna	s	65.1072	11.9448	Bindal, Nordland fylke	NO
+Lomtjørna	s	65.1338	13.3195	Grane, Nordland fylke	NO
+Lomtjørna	s	65.3734	12.6180	Brønnøy, Nordland fylke	NO
+Lomtjørna	s	65.5865	12.5189	Brønnøy, Nordland fylke	NO
+Lomtjørna	s	65.6811	13.3038	Vefsn, Nordland fylke	NO
+Lomtjørna	s	65.6822	14.0550	Hattfjelldal, Nordland fylke	NO
+Lomtjørna	s	65.8122	13.8389	Hemnes, Nordland fylke	NO
+Lomtjørna	s	65.8579	13.3964	Vefsn, Nordland fylke	NO
+Lomtjørna	s	65.8970	14.1725	Hemnes, Nordland fylke	NO
+Lomtjørna	s	65.9063	14.4856	Hemnes, Nordland fylke	NO
+Lomtjørna	s	65.9384	12.8574	Vefsn, Nordland fylke	NO
+Lomtjørna	s	65.9458	14.0363	Hemnes, Nordland fylke	NO
+Lomtjørna	s	66.0377	13.6744	Vefsn, Nordland fylke	NO
+Lomtjørna	s	66.0650	13.7804	Hemnes, Nordland fylke	NO
+Lomtjørna	s	66.0730	14.3245	Hemnes, Nordland fylke	NO
+Lomtjørna	s	66.2241	14.5644	Rana, Nordland fylke	NO
+Lomtjørna	s	66.2839	13.6855	Rana, Nordland fylke	NO
+Lomtjørna	s	66.2929	13.4837	Rana, Nordland fylke	NO
+Lomtjørna	s	66.3060	13.7948	Rana, Nordland fylke	NO
+Lomtjørna	s	66.4015	13.9261	Rana, Nordland fylke	NO
+Lomtjørna	s	66.4118	15.0408	Rana, Nordland fylke	NO
+Lomtjørna	s	66.8396	13.5467	Meløy, Nordland fylke	NO
+Lomtjørna	s	67.1234	15.1058	Bodø, Nordland fylke	NO
+Lomtjørna	s	67.1254	14.7591	Bodø, Nordland fylke	NO
+Lomtjørna	s	67.2912	15.5119	Fauske, Nordland fylke	NO
+Lomtjørna	s	67.3611	14.7923	Bodø, Nordland fylke	NO
+Lomtjørna	s	67.4235	15.6027	Sørfold, Nordland fylke	NO
+Lomtjørna	s	67.4630	15.4525	Sørfold, Nordland fylke	NO
+Lomtjørna	s	67.8262	14.8039	Steigen, Nordland fylke	NO
+Lomtjørna	s	67.9014	15.3533	Steigen, Nordland fylke	NO
+Lomtjørna	s	68.0935	13.3045	Flakstad, Nordland fylke	NO
+Lomtjørna	s	68.2549	14.3560	Vågan, Nordland fylke	NO
+Lomtjørna	s	68.3354	16.7842	Narvik, Nordland fylke	NO
+Lomtjørna	s	68.3473	16.1037	Narvik, Nordland fylke	NO
+Lomtjørna	s	68.3801	16.3474	Narvik, Nordland fylke	NO
+Lomtjørna	s	68.4415	15.9058	Lødingen, Nordland fylke	NO
+Lomtjørna	s	68.4839	16.6047	Evenes, Nordland fylke	NO
+Lomtjørna	s	68.4915	18.0219	Narvik, Nordland fylke	NO
+Lomtjørna	s	68.5493	16.3439	Tjeldsund, Troms fylke	NO
+Lomtjørna	s	68.6319	17.1659	Tjeldsund, Troms fylke	NO
+Lomtjørna	s	68.6630	16.5554	Harstad, Troms fylke	NO
+Lomtjørna	s	68.7805	15.4940	Sortland, Nordland fylke	NO
+Lomtjørna	s	68.8870	18.2043	Bardu, Troms fylke	NO
+Lomtjørna	s	69.9483	18.9355	Tromsø, Troms fylke	NO
+Lomtjørna,l	s	66.1495	13.7583	Hemnes, Nordland fylke	NO
+Lomtjørna,midtre	s	61.6706	11.2484	Rendalen, Innlandet fylke	NO
+Lomtjørna,nedre	s	61.6697	11.2415	Rendalen, Innlandet fylke	NO
+Lomtjørna,store	s	66.1484	13.7621	Hemnes, Nordland fylke	NO
+Lomtjørna,øvre	s	61.6759	11.2569	Rendalen, Innlandet fylke	NO
+Lomtjørna,øvre	s	61.7582	11.5932	Rendalen, Innlandet fylke	NO
+Lomtjørnan	s	61.5125	12.1743	Trysil, Innlandet fylke	NO
+Lomtjørnan	s	62.9392	10.4239	Midtre Gauldal, Trøndelag fylke	NO
+Lomtjørnan	s	65.2848	12.1754	Sømna, Nordland fylke	NO
+Lomtjørnan	s	65.4488	12.8634	Brønnøy, Nordland fylke	NO
+Lomtjørnan	s	65.6284	12.5974	Vevelstad, Nordland fylke	NO
+Lomtjørnan	s	65.6589	12.8486	Vevelstad, Nordland fylke	NO
+Lomtjørnan	s	67.6261	15.5373	Sørfold, Nordland fylke	NO
+Lomtjørnane	s	59.0803	8.0068	Fyresdal, Telemark fylke	NO
+Lomtjørnbekken	a	61.7604	11.5789	Rendalen, Innlandet fylke	NO
+Lomtjørnbekken	a	62.5563	11.2569	Røros, Trøndelag fylke	NO
+Lomtjørnbekken	a	62.6543	11.6010	Røros, Trøndelag fylke	NO
+Lomtjørnbekken	a	63.0456	9.6272	Orkland, Trøndelag fylke	NO
+Lomtjørnbekken	a	63.1528	10.3215	Melhus, Trøndelag fylke	NO
+Lomtjørnbekken	a	63.1599	9.7943	Orkland, Trøndelag fylke	NO
+Lomtjørnbekken	a	63.4815	9.4139	Orkland, Trøndelag fylke	NO
+Lomtjørnbekken	a	63.7970	10.2017	Indre Fosen, Trøndelag fylke	NO
+Lomtjørnbekken	a	65.6265	13.8697	Hattfjelldal, Nordland fylke	NO
+Lomtjørnene	s	61.7525	11.5895	Rendalen, Innlandet fylke	NO
+Lomtjørni	s	58.5497	7.0716	Hægebostad, Agder fylke	NO
+Lomtjørni	s	59.9787	9.0735	Rollag, Buskerud	NO
+Lomtjørni	s	60.0559	8.4968	Tinn, Telemark fylke	NO
+Lomtjørni	s	60.2758	9.0393	Nore og Uvdal, Buskerud	NO
+Lomtjørni	s	60.5849	6.7872	Voss, Vestland fylke	NO
+Lomtjørni	s	60.6450	6.2849	Voss, Vestland fylke	NO
+Lomtjørni	s	60.6462	4.8001	Øygarden, Vestland fylke	NO
+Lomtjørni	s	60.7728	5.5240	Alver, Vestland fylke	NO
+Lomtjørni	s	60.9896	6.9984	Aurland, Vestland fylke	NO
+Lomtjørni	s	61.0911	7.4461	Lærdal, Vestland fylke	NO
+Lomtjørni	s	61.0971	7.0924	Lærdal, Vestland fylke	NO
+Lomtjørni	s	61.6026	9.1354	Sel, Innlandet fylke	NO
+Lomtjørni	s	61.8039	9.0136	Vågå, Innlandet fylke	NO
+Lomtjørni	s	62.1452	9.0760	Lesja, Innlandet fylke	NO
+Lomtjørni	s	62.1852	9.5222	Dovre, Innlandet fylke	NO
+Lomtjørni	s	62.2696	8.1483	Lesja, Innlandet fylke	NO
+Lomtjørni	s	62.2741	8.6932	Lesja, Innlandet fylke	NO
+Lomtjørnin	s	62.8619	7.1010	Hustadvika, Møre og Romsdal	NO
+Lomtjørnin	s	62.9410	8.5612	Surnadal, Møre og Romsdal	NO
+Lomtjørnin	s	64.1792	12.6744	Snåase - Snåsa, Trøndelag fylke	NO
+Lomtjørnin	s	64.8174	12.9562	Namsskogan, Trøndelag fylke	NO
+Lomtjørnin	s	64.8767	11.4747	Nærøysund, Trøndelag fylke	NO
+Lomtoppvatna	s	70.6789	29.1047	Berlevåg kommune, Finnmark fylke	NO
+Lomträsket	s	60.0256	23.7671	Nyland	FI
+Nedre Lomtjern	s	60.3944	10.8088	Gran, Innlandet fylke	NO
+Nedre Lomtjern	s	60.8762	8.8510	Hemsedal, Buskerud	NO
+Øvre Lomtjern	s	60.3985	10.8058	Gran, Innlandet fylke	NO
+Øvre Lomtjern	s	60.8786	8.8544	Hemsedal, Buskerud	NO
+Lomtjärn	o	65.5823	18.9093	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtjärnsstugan	o	66.6523	15.8816	Arjeplog, Arjeplogs kommun	SE
+Lomtjärnvallen	o	63.4498	12.8730	Åre kommun	SE
+Lomtorpet	o	60.3401	15.6506	Säter, Säters kommun	SE
+Lomträsk	o	65.7811	19.5706	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomträsk	o	66.4505	22.9552	Överkalix kommun	SE
+Lomträskstugan	o	65.7777	19.6153	Arvidsjaur, Arvidsjaurs kommun	SE
+Lomtärn	o	58.8163	14.6452	Askersund, Askersunds kommun	SE
+Lomtjärnen	v	59.8821	15.2551	Ramsberg, Lindesbergs kommun	SE
+Lomtjärnen	v	60.3057	15.5610	Gustafs, Säters kommun	SE
+Lomtjärnen	v	61.7603	12.1981	Idre, Älvdalens kommun	SE
+Lomtjärnsnoret	v	64.3761	19.2419	Degerfors, Vindelns kommun	SE
+Lomtjärnsviken	v	59.8706	12.1809	Köla, Eda kommun	SE
+Lomtjärnviken	v	62.8049	14.9172	Bodsjö, Bräcke kommun	SE
+Lomtjärnviken	v	63.9641	18.6629	Bjurholm, Bjurholms kommun	SE
+Lomtjärnviken	v	64.1959	15.1414	Ström, Strömsunds kommun	SE
+Lomtjärnviken	v	64.6245	21.1402	Bureå, Skellefteå kommun	SE

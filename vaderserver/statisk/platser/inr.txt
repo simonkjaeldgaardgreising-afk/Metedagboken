@@ -1,0 +1,255 @@
+Inriville	T	-32.9441	-62.2298	Córdoba	AR	3778
+Inra fladen	s	59.6652	18.7128	Länna, Norrtälje kommun	SE
+Inre Abborrviken	s	65.7978	22.5413	Råneå, Luleå kommun	SE
+Inre Arvidsträsk	s	65.5667	20.8167	Norrbotten	SE
+Inre Arvidsträsket	s	65.5844	20.8396	Älvsby, Älvsbyns kommun	SE
+Inre Aspmyrbäcken	a	63.5517	19.1926	Grundsunda, Örnsköldsviks kommun	SE
+Inre Avatjärnen	s	66.1773	21.3459	Råneå, Bodens kommun	SE
+Inre Bergomssjön	s	63.2291	18.5678	Nätra, Örnsköldsviks kommun	SE
+Inre Bergvattensjön	s	65.0192	18.2431	Lycksele kommun	SE
+Inre Bjursträsk	s	65.6167	21.4833	Norrbotten	SE
+Inre Bjursträsket	s	65.6143	21.5278	Nederluleå, Luleå kommun	SE
+Inre Bjursträsket	s	65.6205	21.4981	Nederluleå, Luleå kommun	SE
+Inre Bjurtjärnen	s	65.8030	22.6457	Töre, Kalix kommun	SE
+Inre Brandbergstjärnen	s	65.9617	23.0540	Nederkalix, Kalix kommun	SE
+Inre Brändköltjärnen	s	65.6006	21.8005	Nederluleå, Luleå kommun	SE
+Inre Daltjärnen	s	66.1467	21.9037	Råneå, Bodens kommun	SE
+Inre Dammiträsket	s	66.5895	22.5324	Överkalix kommun	SE
+Inre Doliasjön	s	64.5423	17.9472	Lycksele kommun	SE
+Inre Ertsjärv	s	66.6000	22.1333	Norrbotten	SE
+Inre Fågeltjärnen	s	65.2138	21.4985	Hortlax, Piteå kommun	SE
+Inre Grundtjärnen	s	64.7122	18.7705	Lycksele kommun	SE
+Inre Grundträsket	s	65.5225	20.8666	Piteå kommun	SE
+Inre Grundträsket	s	66.1470	21.1550	Edefors, Bodens kommun	SE
+Inre Grästjärnen	s	65.5608	20.5327	Piteå kommun	SE
+Inre Guorkasjön	s	64.9500	18.3000	Västerbotten	SE
+Inre Gurkasjön	s	64.9471	18.2967	Lycksele kommun	SE
+Inre Gäddträsket	s	64.4271	18.8263	Lycksele kommun	SE
+Inre Gåsefjärden	s	56.0990	15.7390	Ramdala, Karlskrona kommun	SE
+Inre Harrtjärn	s	68.3583	19.0464	Norrbotten	SE
+Inre Hattjärnen	s	65.8924	21.0922	Överluleå, Bodens kommun	SE
+Inre Hollsvattnet	s	65.9873	21.3746	Överluleå, Bodens kommun	SE
+Inre Holmviken	s	64.8713	21.1731	Byske, Skellefteå kommun	SE
+Inre Holsvattnet	s	65.9833	21.3667	Norrbotten	SE
+Inre Hummelfjärden	s	60.3298	18.4228	Öregrund, Östhammars kommun	SE
+Inre Hustjärnen	s	65.5872	20.9038	Älvsby, Älvsbyns kommun	SE
+Inre Huvträsket	s	65.4830	20.1828	Piteå kommun	SE
+Inre Jippmokksjön	s	65.3239	16.3184	Stensele, Storumans kommun	SE
+Inre Joranträsket	s	64.9590	17.3422	Stensele, Storumans kommun	SE
+Inre Jovanträsk	s	64.9667	17.3667	Västerbotten	SE
+Inre Jävreträsk	s	65.2333	21.4333	Norrbotten	SE
+Inre Kalvträsket	s	65.0008	18.6950	Lycksele kommun	SE
+Inre Kamträsket	s	65.6646	21.0277	Älvsby, Älvsbyns kommun	SE
+Inre Keupaträsket	s	65.4116	20.8310	Piteå kommun	SE
+Inre Kipträsk	s	64.7833	19.4000	Västerbotten	SE
+Inre Kluddbäcken	a	64.2158	19.8646	Degerfors, Vindelns kommun	SE
+Inre Kvarnträsk	s	65.8333	22.5500	Norrbotten	SE
+Inre Kvarnträsket	s	65.8303	22.5410	Råneå, Luleå kommun	SE
+Inre Kvavasträsket	s	65.7867	21.9162	Nederluleå, Luleå kommun	SE
+Inre Käfte	s	58.3336	16.9061	Sankt Anna, Söderköpings kommun	SE
+Inre Lappkåtatjärnen	s	64.3923	19.7387	Degerfors, Vindelns kommun	SE
+Inre Lappmyrtjärnen	s	66.0823	22.4955	Töre, Kalix kommun	SE
+Inre Lapptjärnen	s	65.4012	20.4057	Piteå kommun	SE
+Inre Lappträsktjärnen	s	65.9067	20.8275	Överluleå, Bodens kommun	SE
+Inre Lemelsjön	s	63.6833	18.9333	Västernorrland	SE
+Inre Lemesjön	s	63.6806	18.9356	Trehörningsjö, Örnsköldsviks kommun	SE
+Inre Lill-Lappträsket	s	66.2160	21.6636	Råneå, Bodens kommun	SE
+Inre Lindvikstjärnen	s	65.8504	20.8568	Älvsby, Älvsbyns kommun	SE
+Inre Lombtjärnen	s	66.1939	22.3687	Överkalix kommun	SE
+Inre Lomtjärnen	s	65.3441	16.3478	Stensele, Storumans kommun	SE
+Inre Lomtjärnen	s	65.5167	20.0909	Piteå kommun	SE
+Inre Långsjön	s	65.4228	21.7924	Norrfjärden, Piteå kommun	SE
+Inre Långtjärnen	s	65.2821	18.2560	Malå kommun	SE
+Inre Långträsket	s	65.4322	20.2078	Piteå kommun	SE
+Inre Långträsktjärnen	s	65.4305	20.2016	Piteå kommun	SE
+Inre Mjövattnet	s	65.9637	20.9097	Edefors, Bodens kommun	SE
+Inre Moåtjärnen	s	66.1227	22.4627	Töre, Kalix kommun	SE
+Inre Myrsjön	s	64.9317	20.9093	Byske, Skellefteå kommun	SE
+Inre Märkjärv	s	66.6369	22.8096	Överkalix kommun	SE
+Inre Mörtsjötjärnen	s	64.2021	19.0211	Örträsk, Lycksele kommun	SE
+Inre Mörtträsket	s	65.3317	17.9894	Sorsele kommun	SE
+Inre Mörtträsket	s	66.1251	21.9363	Råneå, Bodens kommun	SE
+Inre Nammestjärnen	s	65.5045	17.6610	Sorsele kommun	SE
+Inre Nordsjösjön	s	63.7500	18.8500	Västernorrland	SE
+Inre Norrfjärden	s	60.4906	18.4150	Gräsö, Östhammars kommun	SE
+Inre Nästräsket	s	65.9186	20.0565	Arvidsjaur, Arvidsjaurs kommun	SE
+Inre Nöltjärnen	s	64.7266	18.7437	Lycksele kommun	SE
+Inre Olovssjön	s	64.9279	16.9199	Stensele, Storumans kommun	SE
+Inre Palamstjärnen	s	63.8892	19.2615	Bjurholm, Bjurholms kommun	SE
+Inre Raivomyrtjärnen	s	65.2773	18.2185	Malå kommun	SE
+Inre Rappoträsket	s	66.3740	20.9350	Edefors, Bodens kommun	SE
+Inre Rismyrtjärnen	s	66.2038	22.4617	Överkalix kommun	SE
+Inre Rustjärnen	s	65.9788	21.4829	Överluleå, Bodens kommun	SE
+Inre Rödingstjärnen	s	66.0893	20.5685	Edefors, Bodens kommun	SE
+Inre Rödingträsksjön	s	63.9938	18.1998	Fredrika, Åsele kommun	SE
+Inre Saltpannviken	s	61.8416	17.3270	Rogsta, Hudiksvalls kommun	SE
+Inre Sandtjärnen	s	65.5307	20.8408	Piteå kommun	SE
+Inre Sandtjärnen	s	65.6921	20.5390	Älvsby, Älvsbyns kommun	SE
+Inre Skitoviken	s	65.2091	21.8247	Piteå kommun	SE
+Inre Skivsjön	s	63.8000	18.6500	Västernorrland	SE
+Inre Slibmesjön	s	65.9853	17.6186	Arjeplog, Arjeplogs kommun	SE
+Inre Slåttertjärnen	s	64.6816	18.9177	Lycksele kommun	SE
+Inre Småträsk	s	64.6500	19.3500	Västerbotten	SE
+Inre Småträsket	s	65.8187	22.9282	Nederkalix, Kalix kommun	SE
+Inre Sprängstjärnen	s	63.9171	18.9535	Bjurholm, Bjurholms kommun	SE
+Inre Stenträsket	s	65.4174	20.3172	Piteå kommun	SE
+Inre Stockviken	s	56.9915	18.3209	Öja, Gotland kommun	SE
+Inre Stortjärnen	s	65.0013	18.3484	Lycksele kommun	SE
+Inre Stortjärnen	s	65.3072	17.6300	Sorsele kommun	SE
+Inre Strycktjärnen	s	66.0930	22.2039	Råneå, Luleå kommun	SE
+Inre Svartträsket	s	65.4649	21.6847	Norrfjärden, Piteå kommun	SE
+Inre Svenumyrtjärnen	s	65.1187	19.7275	Jörn, Skellefteå kommun	SE
+Inre Sörträsket	s	64.7116	18.8718	Lycksele kommun	SE
+Inre Trutmyrtjärnen	s	65.0034	21.1579	Byske, Skellefteå kommun	SE
+Inre Träsket	s	65.4667	21.8000	Norrbotten	SE
+Inre Tväråträsk	s	64.9167	18.3167	Västerbotten	SE
+Inre Tväråträsk	s	65.1167	20.5833	Västerbotten	SE
+Inre Tväråträsket	s	64.9142	18.2782	Lycksele kommun	SE
+Inre Tväråträsket	s	65.1075	20.5767	Jörn, Skellefteå kommun	SE
+Inre Tvåtjärnen	s	64.6876	18.3845	Lycksele kommun	SE
+Inre Tvåtjärnen	s	64.7358	18.8376	Lycksele kommun	SE
+Inre Verkansjön	s	64.9939	16.7868	Stensele, Storumans kommun	SE
+Inre Vidbäcksträsket	s	64.2732	19.1339	Degerfors, Vindelns kommun	SE
+Inre Västansjön	s	63.7408	18.9536	Trehörningsjö, Örnsköldsviks kommun	SE
+Inre fjärden	s	60.6871	17.1779	Gävle kommun	SE
+Inre hamnen	s	65.4301	21.9725	Nederluleå, Luleå kommun	SE
+Inre träsket	s	65.8942	23.5696	Nedertorneå, Haparanda kommun	SE
+Inre Åsvattnet	s	65.2001	16.2978	Vilhelmina kommun	SE
+Inre Åsvattnet	s	65.2048	16.3817	Stensele, Storumans kommun	SE
+Inre Östertjärnen	s	64.5787	18.3422	Lycksele kommun	SE
+Inre-Fjälabodtjärnen	s	64.4442	19.2944	Degerfors, Vindelns kommun	SE
+Inre-Fredrikstjärnen	s	65.0806	21.0201	Byske, Skellefteå kommun	SE
+Inre-Fällträsket	s	66.0036	22.1199	Råneå, Luleå kommun	SE
+Inre-Grövetjärnen	s	64.4337	19.2846	Degerfors, Vindelns kommun	SE
+Inre-Hemmingen	s	64.7861	19.6302	Norsjö kommun	SE
+Inre-Hundtjärnen	s	64.3242	20.0500	Sävar, Umeå kommun	SE
+Inre-Hålfjärden	s	65.0268	21.4928	Byske, Skellefteå kommun	SE
+Inre-Jävreträsket	s	65.2297	21.4192	Hortlax, Piteå kommun	SE
+Inre-Kippträsket	s	64.7843	19.3883	Norsjö kommun	SE
+Inre-Kroksjön	s	64.4569	19.0429	Degerfors, Vindelns kommun	SE
+Inre-Kroktjärnen	s	64.4658	19.3328	Degerfors, Vindelns kommun	SE
+Inre-Ljusvattnet	s	64.4423	19.9671	Degerfors, Vindelns kommun	SE
+Inre-Ljusvattnet	s	64.6237	20.4814	Burträsk, Skellefteå kommun	SE
+Inre-Långtjärnen	s	64.9518	18.9879	Norsjö kommun	SE
+Inre-Långtjärnen	s	65.2688	19.9293	Jörn, Skellefteå kommun	SE
+Inre-Långträsket	s	64.8646	19.8683	Norsjö kommun	SE
+Inre-Mjöträsket	s	65.8461	23.5800	Nederkalix, Kalix kommun	SE
+Inre-Mjöträsket	s	65.8467	23.5433	Nederkalix, Kalix kommun	SE
+Inre-Orrtjärnen	s	65.2639	20.4856	Jörn, Skellefteå kommun	SE
+Inre-Pylttjärnen	s	64.3885	19.2145	Degerfors, Vindelns kommun	SE
+Inre-Småträsket	s	64.6452	19.3591	Degerfors, Vindelns kommun	SE
+Inre-Småvattnet	s	64.6100	20.3881	Burträsk, Skellefteå kommun	SE
+Inre-Småvattnet	s	65.0088	20.7590	Byske, Skellefteå kommun	SE
+Inre-Stensträsket	s	65.4424	21.7696	Norrfjärden, Piteå kommun	SE
+Inre-Stormyrtjärnen	s	64.5953	19.2256	Degerfors, Vindelns kommun	SE
+Inre-Storslytjärnen	s	65.0987	21.0984	Byske, Skellefteå kommun	SE
+Inre-Stortjärnen	s	64.4207	19.1656	Degerfors, Vindelns kommun	SE
+Inre-Tallträsket	s	64.4934	20.1001	Burträsk, Skellefteå kommun	SE
+Inre-Torrlidtjärnen	s	64.3539	19.8092	Degerfors, Vindelns kommun	SE
+Inre-Utlandstjärnen	s	64.3948	19.2831	Degerfors, Vindelns kommun	SE
+Inre-Vistträsket	s	65.1271	20.4618	Jörn, Skellefteå kommun	SE
+Inrebäcken	a	64.9826	16.8818	Stensele, Storumans kommun	SE
+Inrefjärden	s	65.3006	21.4351	Hortlax, Piteå kommun	SE
+Inregylet	s	56.3119	14.6672	Kyrkhult, Olofströms kommun	SE
+Inregärdbäcken	a	64.8099	20.3090	Skellefteå kommun	SE
+Inregölen	s	65.7380	23.2279	Nederkalix, Kalix kommun	SE
+Inrekällan	s	58.4058	11.8463	Herrestad, Uddevalla kommun	SE
+Inreselet	s	65.3101	19.8853	Jörn, Skellefteå kommun	SE
+Inreselet	s	66.1497	22.1162	Råneå, Luleå kommun	SE
+Inresjön	s	65.9989	22.8065	Töre, Kalix kommun	SE
+Inretjärnarna	s	65.5678	20.9227	Älvsby, Älvsbyns kommun	SE
+Inretjärnarna	s	66.1836	22.0066	Råneå, Bodens kommun	SE
+Inretjärnbäcken	a	66.1224	22.4715	Töre, Kalix kommun	SE
+Inretjärnen	s	64.9443	19.5685	Norsjö kommun	SE
+Inretjärnen	s	64.9745	19.6716	Norsjö kommun	SE
+Inretjärnen	s	65.1043	20.1247	Jörn, Skellefteå kommun	SE
+Inretjärnen	s	65.1626	20.3774	Jörn, Skellefteå kommun	SE
+Inretjärnen	s	65.2926	19.0596	Malå kommun	SE
+Inretjärnen	s	65.3696	16.1367	Tärna, Storumans kommun	SE
+Inretjärnen	s	65.3738	21.3305	Piteå kommun	SE
+Inretjärnen	s	66.0787	22.5577	Töre, Kalix kommun	SE
+Inretjärnen	s	66.1644	22.0868	Råneå, Luleå kommun	SE
+Inretjärnen	s	66.3817	21.0507	Jokkmokk, Jokkmokks kommun	SE
+Inreträsket	s	64.3828	19.9274	Degerfors, Vindelns kommun	SE
+Inreträsket	s	64.5652	20.1080	Burträsk, Skellefteå kommun	SE
+Inreträsket	s	64.5742	20.7081	Burträsk, Skellefteå kommun	SE
+Inreträsket	s	65.4463	21.7257	Norrfjärden, Piteå kommun	SE
+Inreträsket	s	65.8007	22.6827	Töre, Kalix kommun	SE
+Inreträsket	s	66.1147	21.5544	Råneå, Bodens kommun	SE
+Inreviken	s	64.7176	21.1196	Skellefteå kommun	SE
+Lill-Inretjärnen	s	64.9471	19.5695	Norsjö kommun	SE
+Inre Bräcke	o	58.1490	11.6039	Tegneby, Orust kommun	SE
+Inre Byvattnet	o	63.3946	17.6087	Skorped, Örnsköldsviks kommun	SE
+Inre Grönliden	o	64.7312	20.1693	Skellefteå kommun	SE
+Inre Kulfors	o	64.2353	19.4905	Degerfors, Vindelns kommun	SE
+Inre Lövholm	o	65.0344	20.8176	Byske, Skellefteå kommun	SE
+Inre Nästräsk	o	65.9138	20.0599	Arvidsjaur, Arvidsjaurs kommun	SE
+Inre Skäret	o	65.6590	22.1953	Nederluleå, Luleå kommun	SE
+Inre Sunnanå	o	64.0200	19.0869	Bjurholm, Bjurholms kommun	SE
+Inre Sållaren	o	59.3788	13.7451	Östra Fågelvik, Karlstads kommun	SE
+Inre Tarsmyran	o	64.8714	20.5681	Skellefteå kommun	SE
+Inre Trehörningsjö	o	63.7075	18.7663	Trehörningsjö, Örnsköldsviks kommun	SE
+Inre Ultervattnet	o	64.3156	20.7383	Bygdeå, Robertsfors kommun	SE
+Inre Öreström	o	64.0814	18.9977	Bjurholm, Bjurholms kommun	SE
+Inre-Stormark	o	64.9674	20.8762	Byske, Skellefteå kommun	SE
+Inrebodarna	o	64.7822	20.6946	Skellefteå kommun	SE
+Inrebyn	o	65.6169	21.6581	Nederluleå, Luleå kommun	SE
+Inra Dotterviken	v	59.4187	18.6851	Värmdö kommun	SE
+Inra Grottvik	v	62.0137	17.4348	Gnarp, Nordanstigs kommun	SE
+Inra Hagsuddsviken	v	60.3186	18.5933	Gräsö, Östhammars kommun	SE
+Inra Norsviken	v	59.4149	18.7009	Värmdö kommun	SE
+Inra Storhamn	v	61.4413	17.2040	Enånger, Hudiksvalls kommun	SE
+Inra fladen	v	59.1015	18.4005	Ornö, Haninge kommun	SE
+Inre Bastufjärden	v	63.9687	20.8487	Bygdeå, Robertsfors kommun	SE
+Inre Blindsundet	v	65.5074	22.0112	Nederluleå, Luleå kommun	SE
+Inre Bottenkilen	v	58.5670	11.2797	Kville, Tanums kommun	SE
+Inre Dragsbågen	v	58.3258	11.3291	Askum, Sotenäs kommun	SE
+Inre Garviken	v	58.8536	11.1541	Tjärnö, Strömstads kommun	SE
+Inre Glåman	v	61.5668	17.3193	Hudiksvall, Hudiksvalls kommun	SE
+Inre Gullö-viken	v	62.8540	18.0442	Nora, Kramfors kommun	SE
+Inre Gäddvikssundet	v	61.7041	17.2786	Hälsingtuna, Hudiksvalls kommun	SE
+Inre Gåsefjärden	v	56.0982	15.7591	Torhamn, Karlskrona kommun	SE
+Inre Gåsveken	v	57.3805	16.6245	Misterhult, Oskarshamns kommun	SE
+Inre Hamnholmsviken	v	60.2766	18.5608	Börstil, Östhammars kommun	SE
+Inre Husängsviken	v	58.7733	14.8369	Hammar, Askersunds kommun	SE
+Inre Katsmaren	v	58.8278	17.6222	Trosa-Vagnhärad, Trosa kommun	SE
+Inre Kilen	v	58.0662	11.5274	Tegneby, Orust kommun	SE
+Inre Kulisviken	v	64.4751	19.7146	Degerfors, Vindelns kommun	SE
+Inre Lundflagen	v	58.5021	17.0112	Jonsberg, Norrköpings kommun	SE
+Inre Långöbågen	v	58.3483	11.2674	Askum, Sotenäs kommun	SE
+Inre Nyckelholmssundet	v	57.3903	16.6346	Misterhult, Oskarshamns kommun	SE
+Inre Orrholmsviken	v	64.8230	21.0450	Skellefteå kommun	SE
+Inre Pinnarviken	v	61.3050	17.1632	Norrala, Söderhamns kommun	SE
+Inre Ramnösund	v	58.6519	17.0726	Oxelösund, Oxelösunds kommun	SE
+Inre Ryssand	v	61.5617	17.3157	Hudiksvall, Hudiksvalls kommun	SE
+Inre Rönnskärsviken	v	64.8992	21.2696	Byske, Skellefteå kommun	SE
+Inre Sandviken	v	61.5576	17.3347	Hudiksvall, Hudiksvalls kommun	SE
+Inre Skurholmsfjärden	v	65.5807	22.1843	Luleå kommun	SE
+Inre Skärkarlsviken	v	62.0293	17.4455	Gnarp, Nordanstigs kommun	SE
+Inre Sköllbergsvik	v	58.3507	11.3605	Bro, Lysekils kommun	SE
+Inre Stenbågen	v	58.4067	11.2365	Askum, Sotenäs kommun	SE
+Inre Stockviken	v	56.9916	18.3422	Hamra, Gotland kommun	SE
+Inre Storviken	v	61.6845	17.3272	Hälsingtuna, Hudiksvalls kommun	SE
+Inre Stutekullhålet	v	58.6054	11.1979	Kville, Tanums kommun	SE
+Inre Svajan	v	56.1682	15.0495	Åryd, Karlshamns kommun	SE
+Inre Svepen	v	58.9941	18.1414	Muskö, Haninge kommun	SE
+Inre Tormessundet	v	59.3150	13.8263	Väse, Karlstads kommun	SE
+Inre Trappvarp	v	58.3142	16.9473	Sankt Anna, Söderköpings kommun	SE
+Inre Tväravan	v	65.5266	17.3946	Sorsele kommun	SE
+Inre Tynderösundet	v	62.4374	17.6481	Tynderö, Timrå kommun	SE
+Inre Varpet	v	65.7722	22.3009	Nederluleå, Luleå kommun	SE
+Inre Vattengatan	v	57.3688	16.6105	Misterhult, Oskarshamns kommun	SE
+Inre fjärden	v	56.1761	15.4286	Förkärla, Ronneby kommun	SE
+Inre fjärden	v	60.6832	17.2041	Gävle kommun	SE
+Inre fjärden	v	61.7823	17.3522	Rogsta, Hudiksvalls kommun	SE
+Inre hamnen	v	59.3751	13.5086	Karlstad, Karlstads kommun	SE
+Inre hamnen	v	61.3084	17.0749	Söderhamn, Söderhamns kommun	SE
+Inre-Djupsundet	v	64.6534	19.6781	Burträsk, Skellefteå kommun	SE
+Inre-Holmträsket	v	64.7181	19.6048	Burträsk, Skellefteå kommun	SE
+Inre-Renholmsviken	v	65.4700	22.0108	Nederluleå, Luleå kommun	SE
+Inre-Sanden	v	64.6696	19.5678	Burträsk, Skellefteå kommun	SE
+Inrefjärden	v	65.3024	21.4457	Hortlax, Piteå kommun	SE
+Inreträsket	v	65.6833	21.4359	Nederluleå, Luleå kommun	SE
+Inreträsket	v	66.2268	21.7716	Råneå, Bodens kommun	SE
+Inreviken	v	65.1068	21.0361	Byske, Skellefteå kommun	SE
+Inreviken	v	66.1266	22.3780	Töre, Kalix kommun	SE

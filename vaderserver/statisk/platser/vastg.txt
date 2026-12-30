@@ -1,0 +1,66 @@
+Norra Västgöttjärnen	s	59.6143	14.4476	Kroppa, Filipstads kommun	SE
+Södra Västgöttjärnen	s	59.6025	14.4430	Kroppa, Filipstads kommun	SE
+Västgrenen	a	65.8556	20.8660	Älvsby, Älvsbyns kommun	SE
+Västgrenen	a	65.9054	20.7609	Edefors, Bodens kommun	SE
+Västgårdsdrolbäcken	a	63.4338	13.7776	Alsen, Krokoms kommun	SE
+Västgårdstjärnen	s	62.6030	16.5625	Holm, Sundsvalls kommun	SE
+Västgöta mader	s	58.8615	12.1035	Ödskölt, Bengtsfors kommun	SE
+Västgötagölen	s	57.5067	16.2460	Tuna, Vimmerby kommun	SE
+Västgötbäcken	a	59.5522	13.9614	Väse, Karlstads kommun	SE
+Västgötbäcken	a	59.6055	14.1291	Färnebo, Filipstads kommun	SE
+Västgötesjön	s	59.6127	14.5072	Grythyttan, Hällefors kommun	SE
+Västgöttjärnen	s	60.4524	12.9153	Nyskoga, Torsby kommun	SE
+Västgöttjärnen	s	60.7199	12.9831	Dalby, Torsby kommun	SE
+Lilla Västgötetorp	o	59.6166	14.5002	Grythyttan, Hällefors kommun	SE
+Västgranvåg	o	63.1985	17.1849	Långsele, Sollefteå kommun	SE
+Västgranvågbodarna	o	63.1506	17.1384	Sollefteå kommun	SE
+Västgärde	o	58.0231	13.1166	Skölvene, Herrljunga kommun	SE
+Västgärde	o	60.8291	15.1122	Rättvik, Rättviks kommun	SE
+Västgärdet	o	59.3644	13.2208	Segerstad, Karlstads kommun	SE
+Västgärds	o	60.8057	15.1126	Leksand, Leksands kommun	SE
+Västgård	o	55.5411	14.1111	Smedstorp, Tomelilla kommun	SE
+Västgård	o	59.0333	11.3393	Näsinge, Strömstads kommun	SE
+Västgård	o	59.5651	12.1370	Karlanda, Årjängs kommun	SE
+Västgård	o	60.5455	14.3593	Järna, Vansbro kommun	SE
+Västgård	o	63.4738	13.2190	Kall, Åre kommun	SE
+Västgården	o	55.5449	14.1514	Stiby, Simrishamns kommun	SE
+Västgården	o	58.8390	11.4063	Lur, Tanums kommun	SE
+Västgården	o	59.0556	11.9692	Håbol, Dals-Ed kommun	SE
+Västgården	o	59.2753	17.6982	Ekerö kommun	SE
+Västgården	o	59.5183	12.8915	Värmskog, Grums kommun	SE
+Västgården	o	59.5426	12.7937	Stavnäs, Arvika kommun	SE
+Västgården	o	59.5715	12.8311	Stavnäs, Arvika kommun	SE
+Västgården	o	60.1654	12.7342	Lekvattnet, Torsby kommun	SE
+Västgården	o	60.4344	12.9739	Nyskoga, Torsby kommun	SE
+Västgården	o	60.4915	12.6718	Nyskoga, Torsby kommun	SE
+Västgården	o	60.6630	12.9541	Dalby, Torsby kommun	SE
+Västgården	o	60.6949	12.4638	Södra Finnskoga, Torsby kommun	SE
+Västgården	o	60.7803	12.4522	Södra Finnskoga, Torsby kommun	SE
+Västgården	o	62.7664	14.5594	Berg, Bergs kommun	SE
+Västgården	o	62.7930	14.6815	Hackås, Bergs kommun	SE
+Västgården	o	62.9927	14.3190	Oviken, Bergs kommun	SE
+Västgården	o	63.3542	18.6527	Själevad, Örnsköldsviks kommun	SE
+Västgårds	o	61.3617	16.1231	Alfta, Ovanåkers kommun	SE
+Västgårds	o	61.3689	15.8542	Ovanåker, Ovanåkers kommun	SE
+Västgårds	o	61.6004	16.3030	Undersvik, Bollnäs kommun	SE
+Västgårdsbodarna	o	62.1991	17.0418	Attmar, Sundsvalls kommun	SE
+Västgårdsbodarna	o	63.6256	15.1610	Hammerdal, Strömsunds kommun	SE
+Västgårdsbodarna	o	63.6885	15.1085	Gåxsjö, Strömsunds kommun	SE
+Västgårdsbodarna	o	63.7220	15.3038	Hammerdal, Strömsunds kommun	SE
+Västgötagården	o	58.0266	13.5573	Norra Åsarp, Falköpings kommun	SE
+Västgötagården	o	58.0547	13.5948	Smula, Falköpings kommun	SE
+Västgötagården	o	59.1609	16.4724	Mellösa, Flens kommun	SE
+Västgötatorp	o	57.5506	14.3592	Malmbäck, Nässjö kommun	SE
+Västgötatorp	o	59.4115	12.7379	Stavnäs, Arvika kommun	SE
+Västgötatorp	o	59.7808	18.3339	Fasterna, Norrtälje kommun	SE
+Västgötetorp	o	58.6801	16.0165	Norrköping, Norrköpings kommun	SE
+Västgötetorp	o	59.6084	16.3702	Dingtuna, Västerås kommun	SE
+Västgötetorp	o	59.6192	14.4978	Grythyttan, Hällefors kommun	SE
+Västgöthyttan	o	59.5129	14.8312	Nora kommun	SE
+Västgöthyttefors	o	59.5024	14.7479	Nora kommun	SE
+Västgöttorp	o	59.6549	15.7487	Kolsva, Köpings kommun	SE
+Västgöttorpet	o	59.2369	15.5178	Stora Mellösa, Örebro kommun	SE
+Västgårdsviken	v	61.3619	16.1184	Alfta, Ovanåkers kommun	SE
+Västgårdsviken	v	63.0106	15.1013	Sundsjö, Bräcke kommun	SE
+Västgötesundet	v	57.9056	15.4374	Tidersrum, Kinda kommun	SE
+Västgötviken	v	59.5949	14.4529	Kroppa, Filipstads kommun	SE

@@ -1,0 +1,87 @@
+Zielona Góra	T	51.9355	15.5064	Lubusz	PL	118433
+Zielonka	T	52.3038	21.1602	Masoviens vojvodskap	PL	17518
+Zierikzee	T	51.6500	3.9194	Zeeland	NL	10483
+Zierbena	T	43.3500	-3.0833	Baskien	ES	9418
+Ziębice	T	50.6012	17.0406	Nedre Schlesiens vojvodskap	PL	9328
+Ziéagui	T	5.5640	-6.9069	Bas-Sassandra	CI	7086
+Zierenberg	T	51.3695	9.3016	Hessen	DE	6782
+Žiežmariai	T	54.8073	24.4407	Kaunas	LT	3268
+Ziemetshausen	T	48.2924	10.5350	Bayern	DE	3049
+Zielonki	T	50.1209	19.9216	Lillpolens vojvodskap	PL	2936
+Ziesar	T	52.2662	12.2900	Brandenburg	DE	2875
+Zielitz	T	52.2896	11.6757	Sachsen-Anhalt	DE	2154
+Ziersdorf	T	48.5303	15.9269	Niederösterreich	AT	1585
+Ziesendorf	T	53.9943	12.0393	Mecklenburg-Vorpommern	DE	1350
+Ziévaso	T	9.4209	-7.5858	Denguélé	CI	1283
+Ziédougou	T	9.2529	-6.4881	Savanes	CI	1279
+Ziertheim	T	48.6524	10.3988	Bayern	DE	1011
+Ziegelheim	T	50.9333	12.5500	Thuringia	DE	959
+Zienkolo	T	9.4877	-5.8265	Savanes	CI	952
+Ziethen	T	53.6944	10.8095	Schleswig-Holstein	DE	888
+Ziegelroda	T	51.3329	11.4663	Sachsen-Anhalt	DE	874
+Zielonki-Wieś	T	52.2533	20.8061	Masoviens vojvodskap	PL	861
+Ziegendorf	T	53.2960	11.8139	Mecklenburg-Vorpommern	DE	792
+Ziegenrück	T	50.6075	11.6498	Thuringia	DE	784
+Zierow	T	53.9258	11.3763	Mecklenburg-Vorpommern	DE	748
+Zielina	T	50.4410	17.7941	Opole vojvodskap	PL	650
+Ziegenhain	T	50.6833	7.5333	Rheinland-Pfalz	DE	135
+Jezioro Zienkowskie	s	51.4749	23.0818	Powiat parczewski, Lublins vojvodskap	PL
+Ziebach	a	50.9440	9.8859	Hessen	DE
+Zieblbach	a	48.5389	13.4506	Oberösterreich	AT
+Ziebna	a	51.4716	15.2367	Lubusz	PL
+Ziedene	a	57.5271	25.1609	Valmiera	LV
+Ziednuvalnyi Kanal	a	45.4825	33.6570	Autonoma republiken Krim	UA
+Ziegelbach	a	47.6000	13.7833	Steiermark	AT
+Ziegelbach	a	48.6500	8.7333	Baden-Württemberg	DE
+Ziegeleikanal	a	53.1908	11.3458	Mecklenburg-Vorpommern	DE
+Ziegeleipfuhl	s	52.5500	14.0167	Brandenburg	DE
+Ziegeleisee	s	52.6174	13.3345	State of Berlin	DE
+Ziegeleiweiher	s	47.3292	8.4694	Zürich	CH
+Ziegelgraben	a	54.3114	12.4789	Mecklenburg-Vorpommern	DE
+Ziegelkanal	a	53.8146	13.7936	Mecklenburg-Vorpommern	DE
+Ziegelsee	s	53.6549	11.4242	Mecklenburg-Vorpommern	DE
+Ziegelteich	s	51.7667	13.8000	Brandenburg	DE
+Ziegelteich	s	52.4079	10.7875	Niedersachsen	DE
+Ziegelweier	s	47.5567	8.7598	Zürich	CH
+Ziegelweiher	s	47.9383	10.8204	Bayern	DE
+Ziegelwiesenkanal	a	53.4671	9.9792	Hamburg	DE
+Ziegenbach	a	49.8545	10.9889	Bayern	DE
+Ziegenbach	a	52.3963	9.2765	Niedersachsen	DE
+Ziegenbeek	a	51.8812	6.4133	Gelderland	NL
+Ziegenberger Teich	s	51.7833	10.3667	Niedersachsen	DE
+Ziegengraben	a	52.6070	14.5173	Brandenburg	DE
+Ziekoerbach	a	51.8833	12.4333	Sachsen-Anhalt	DE
+Zielawa	a	52.0318	23.2850	Lublins vojvodskap	PL
+Zielbeek	a	51.0833	4.3500	Provincie Antwerpen, Flandern	BE
+Zielona	a	51.0833	17.0833	Nedre Schlesiens vojvodskap	PL
+Zielona	a	53.0259	18.4246	Kujawy-Pomorze	PL
+Ziemkensee	s	53.3333	13.9833	Brandenburg	DE
+Ziemssee	s	53.1700	12.8529	Brandenburg	DE
+Ziepbeek	a	50.9545	5.7311	Provincie Limburg, Flandern	BE
+Ziepragraben	a	52.1047	11.8987	Sachsen-Anhalt	DE
+Zierbeek	a	50.8500	4.2000	Province du Hainaut, Vallonien	BE
+Zierker See	s	53.3615	13.0364	Mecklenburg-Vorpommern	DE
+Ziernsee	s	53.2055	13.0735	Mecklenburg-Vorpommern	DE
+Zierzsee	s	53.3541	12.9584	Mecklenburg-Vorpommern	DE
+Ziese	a	54.0318	13.7432	Mecklenburg-Vorpommern	DE
+Ziese	a	54.0880	13.5007	Mecklenburg-Vorpommern	DE
+Zieselbach	a	48.7833	8.8333	Baden-Württemberg	DE
+Zieselbach	a	52.0412	10.6126		DE
+Zieskenbach	a	53.2264	12.0312	Brandenburg	DE
+Zieskensee	s	53.5333	13.0833	Mecklenburg-Vorpommern	DE
+Ziestsee	s	52.2333	13.8000	Brandenburg	DE
+Ziestsee	s	52.2643	13.7529	Brandenburg	DE
+Ziestsee	s	53.2599	13.4909	Brandenburg	DE
+Ziethe	a	51.7399	11.8222	Sachsen-Anhalt	DE
+Ziethener Mühlbach	a	53.8500	13.6833	Mecklenburg-Vorpommern	DE
+Žiedupys	a	55.2282	23.8530	Kėdainiai, Kaunas	LT
+Žiedupė	a	55.4156	23.6467		LT
+Žiegelė	a	55.7456	25.7641	Zarasai, Utena	LT
+Žiegždris	a	55.0432	23.4910	Sakiai, Marijampolė	LT
+Žiegždupis	a	54.4400	24.3537	Alytaus rajonas, Alytus	LT
+Žiezdis	s	55.8167	22.2833		LT
+Žiezdė	a	55.7873	22.3397	Telšiai	LT
+Žiežmara	a	54.9169	24.7743	Kaišiadorys, Kaunas	LT
+Žiežmarė	a	54.8031	24.4137	Kaišiadorys, Kaunas	LT
+Žiežmojus	a	55.4345	24.2965		LT
+Žiežulna	a	55.4629	25.9529	Utena	LT

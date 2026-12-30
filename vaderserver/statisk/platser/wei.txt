@@ -1,0 +1,441 @@
+Weifang	T	36.7100	119.1019	Shandong	CN	9386705
+Weinan	T	34.5035	109.5089	Shaanxi	CN	1199290
+Weihai	T	37.5091	122.1136	Shandong	CN	844310
+Weimar	T	50.9803	11.3290	Thuringia	DE	64727
+Weining	T	26.8500	104.2333	Guizhou	CN	56744
+Weimiao	T	34.5833	117.0667	Jiangsu	CN	51820
+Weiji	T	34.0333	117.9500	Jiangsu	CN	48069
+Weissensee	T	52.5563	13.4665	State of Berlin	DE	47693	Weißensee
+Weinheim	T	49.5489	8.6670	Baden-Württemberg	DE	43325
+Weiden	T	49.6768	12.1561	Bayern	DE	42550
+Weixinghu	T	29.2445	105.8800	Chongqing	CN	38112
+Weissenfels	T	51.2015	11.9684	Sachsen-Anhalt	DE	37929	Weißenfels
+Weituo	T	30.0398	106.1470	Chongqing	CN	36068
+Weil am Rhein	T	47.5933	7.6208	Baden-Württemberg	DE	32236
+Weidian	T	35.1024	105.5656	Gansu	CN	26896
+Weiterstadt	T	49.9039	8.5887	Hessen	DE	26583
+Weinstadt-Endersbach	T	48.8131	9.3639	Baden-Württemberg	DE	26166
+Weingarten	T	47.8101	9.6386	Baden-Württemberg	DE	23802
+Weilheim	T	47.8415	11.1548	Bayern	DE	23378
+Weirton Heights	T	40.4084	-80.5392	West Virginia	US	19450
+Weir	T	27.0186	77.1764	Rajasthan	IN	19385
+Weil der Stadt	T	48.7495	8.8718	Baden-Württemberg	DE	19338
+Weirton	T	40.4190	-80.5895	West Virginia	US	19175
+Weiwu'eryuqiwen	T	43.7560	81.8606	Xinjiang	CN	18669
+Weissenburg in Bayern	T	49.0309	10.9722	Bayern	DE	18345	Weißenburg in Bayern
+Weilerswist	T	50.7529	6.8459	Nordrhein-Westfalen	DE	16321
+Weisswasser	T	51.5040	14.6402	Sachsen	DE	15002	Weißwasser
+Weilong	T	29.6232	106.0067	Chongqing	CN	14690
+Weilburg	T	50.4844	8.2625	Hessen	DE	13798
+Weißenhorn	T	48.3050	10.1605	Bayern	DE	13377
+Weigelstown	T	39.9837	-76.8225	Pennsylvania	US	12875
+Weinsberg	T	49.1513	9.2876	Baden-Württemberg	DE	11855
+Weixin	T	30.0468	105.8915	Chongqing	CN	10872
+Weinböhla	T	51.1667	13.5667	Sachsen	DE	10456
+Weil im Schönbuch	T	48.6227	9.0635	Baden-Württemberg	DE	10037
+Weiz	T	47.2167	15.6167	Steiermark	AT	9803
+Weilheim an der Teck	T	48.6157	9.5375	Baden-Württemberg	DE	9634
+Weingarten	T	49.0546	8.5268	Baden-Württemberg	DE	9556
+Weinfelden	T	47.5667	9.1000	Thurgau	CH	9414
+Weinberg	T	52.2570	10.4745	Niedersachsen	DE	8924
+Weilmünster	T	50.4314	8.3767	Hessen	DE	8704
+Weida	T	50.7745	12.0603	Thuringia	DE	8528
+Weissach	T	48.8469	8.9283	Baden-Württemberg	DE	7712
+Weißenthurm	T	50.4172	7.4507	Rheinland-Pfalz	DE	7639
+Weikersheim	T	49.4787	9.8998	Baden-Württemberg	DE	7569
+Weiler-Simmerberg	T	47.5826	9.9135	Bayern	DE	6510
+Weiskirchen	T	49.5500	6.8167	Saarland	DE	6316
+Weisendorf	T	49.6228	10.8253	Bayern	DE	6118
+Weiser	T	44.2510	-116.9693	Idaho	US	5317
+Weitramsdorf	T	50.2560	10.8799	Bayern	DE	5183
+Weitnau	T	47.6417	10.1273	Bayern	DE	5143
+Weisi Science & Technology Garden	T	22.6847	113.7823	Guangdong	CN	5000
+Weismain	T	50.0851	11.2402	Bayern	DE	4840
+Weinbach	T	50.4384	8.2913	Hessen	DE	4763
+Weilerbach	T	49.4833	7.6333	Rheinland-Pfalz	DE	4476
+Weir Views	T	-37.7312	144.5758	Victoria	AU	4390
+Weiherhammer	T	49.6333	12.0667	Bayern	DE	4036
+Weißensee	T	51.1999	11.0691	Thuringia	DE	3720
+Weil	T	48.1172	10.9216	Bayern	DE	3664
+Weischlitz	T	50.4500	12.0667	Sachsen	DE	3614
+Weinlos	T	53.4600	-113.4140	Alberta	CA	3445
+Weidhausen bei Coburg	T	50.2035	11.1401	Bayern	DE	3331
+Weidling	T	48.2910	16.3087	Niederösterreich	AT	3280
+Weilheim	T	47.6667	8.2333	Baden-Württemberg	DE	3185
+Weichs	T	48.3833	11.4167	Bayern	DE	3123
+Weißenbrunn	T	50.2000	11.3500	Bayern	DE	3110
+Weißenberg	T	51.1964	14.6587	Sachsen	DE	3067
+Weipa	T	-12.6235	141.8788	Queensland	AU	2830
+Weihenzell	T	49.3500	10.6167	Bayern	DE	2829
+Weißenborn	T	50.7395	12.4705	Sachsen	DE	2747
+Weigelsdorf	T	47.9500	16.4000	Niederösterreich	AT	2723
+Weisenbach	T	48.7276	8.3538	Baden-Württemberg	DE	2720
+Weiler	T	49.9570	7.8648	Rheinland-Pfalz	DE	2712
+Wein Nawng	T	21.8358	98.5870	Shanstaten	MM	2690
+Weißensberg	T	47.5813	9.7259	Bayern	DE	2655
+Weitbruch	T	48.7546	7.7793	Grand Est	FR	2609
+Weiden am See	T	47.9253	16.8690	Burgenland	AT	2560
+Weistrach	T	48.0500	14.5833	Niederösterreich	AT	2484
+Weimerskirch	T	49.6280	6.1360	Luxembourg	LU	2480
+Weihmichl	T	48.6000	12.0500	Bayern	DE	2479
+Weiding	T	49.2628	12.7631	Bayern	DE	2472
+Weitefeld	T	50.7254	7.9280	Rheinland-Pfalz	DE	2451
+Weilbach	T	49.6681	9.2164	Bayern	DE	2342
+Weidenbach	T	49.1982	10.6449	Bayern	DE	2276
+Weiler	T	47.2997	9.6500	Vorarlberg	AT	2275
+Weissach	T	47.5709	12.1625	Tyrolen	AT	2245
+Weichering	T	48.7171	11.3214	Bayern	DE	2244
+Weiwangzhuang	T	39.0250	117.4408	Tianjin	CN	2214
+Weimar	T	29.7030	-96.7805	Texas	US	2161
+Weitersburg	T	50.4167	7.6000	Rheinland-Pfalz	DE	2152
+Weibersbrunn	T	49.9308	9.3661	Bayern	DE	2142
+Weisweil	T	48.1994	7.6771	Baden-Württemberg	DE	2114
+Weißbach	T	49.2972	9.5953	Baden-Württemberg	DE	2082
+Weidenthal	T	49.4167	8.0000	Rheinland-Pfalz	DE	2018
+Weilersbach	T	49.7500	11.1167	Bayern	DE	1985
+Weisslingen	T	47.4306	8.7679	Zürich	CH	1975
+Weinsheim	T	49.8333	7.7667	Rheinland-Pfalz	DE	1893
+Weiningen	T	47.4202	8.4364	Zürich	CH	1753
+Weissport East	T	40.8370	-75.6864	Pennsylvania	US	1624
+Weitenhagen	T	54.0537	13.4100	Mecklenburg-Vorpommern	DE	1604
+Weibern	T	50.4081	7.1467	Rheinland-Pfalz	DE	1585
+Weitra	T	48.7000	14.8833	Niederösterreich	AT	1548
+Weingarten	T	49.2595	8.2862	Rheinland-Pfalz	DE	1532
+Weiteveen	T	52.6725	6.9875	Drenthe	NL	1510
+Weißenborn-Lüderode	T	51.5319	10.4189	Thuringia	DE	1495
+Weißkeißel	T	51.4941	14.7151	Sachsen	DE	1481
+Weißandt-Gölzau	T	51.6707	12.0734	Sachsen-Anhalt	DE	1434
+Weiltingen	T	49.0388	10.4505	Bayern	DE	1433
+Weitendorf	T	46.8961	15.4669	Steiermark	AT	1382
+Weißdorf	T	50.1833	11.8500	Bayern	DE	1382
+Weijpoort	T	52.0817	4.8028	Sydholland	NL	1370
+Weißenborn	T	50.9239	11.8795	Thuringia	DE	1311
+Weigendorf	T	49.4977	11.5687	Bayern	DE	1292
+Weidenstetten	T	48.5525	9.9961	Baden-Württemberg	DE	1249
+Weissenbach am Lech	T	47.4416	10.6407	Tyrolen	AT	1230
+Weißkirchen in Steiermark	T	47.1541	14.7388	Steiermark	AT	1218
+Weiten	T	49.5301	6.5406	Saarland	DE	1209
+Weißenbach bei Liezen	T	47.5727	14.2045	Steiermark	AT	1200
+Weisel	T	50.1167	7.8000	Rheinland-Pfalz	DE	1161
+Weikendorf	T	48.3444	16.7665	Niederösterreich	AT	1134
+Weichstetten	T	48.1210	14.3209	Oberösterreich	AT	1120
+Weikersdorf am Steinfelde	T	47.8061	16.1439	Niederösterreich	AT	1103
+Weisen	T	53.0252	11.7871	Brandenburg	DE	1103
+Weisskirchen an der Traun	T	48.1620	14.1240	Oberösterreich	AT	1081
+Weißenohe	T	49.6309	11.2537	Bayern	DE	1080
+Weinsheim	T	50.2333	6.4667	Rheinland-Pfalz	DE	1046
+Weißig	T	51.2919	13.4412	Sachsen	DE	1013
+Weigenheim	T	49.5758	10.2644	Bayern	DE	978
+Weiten-Gesäß	T	49.7018	9.0501	Hessen	DE	961
+Weidman	T	43.6875	-84.9689	Michigan	US	959
+Weissenbach an der Triesting	T	47.9821	16.0393	Niederösterreich	AT	923
+Weinzierl	T	48.1275	15.1261	Niederösterreich	AT	915
+Weilar	T	50.7667	10.1500	Thuringia	DE	898
+Weiach	T	47.5591	8.4334	Zürich	CH	897
+Weißenkirchen in der Wachau	T	48.3979	15.4693	Niederösterreich	AT	887
+Weißenberg	T	50.6846	8.1064	Rheinland-Pfalz	DE	845
+Weiach / Weiach (Dorfkern)	T	47.5562	8.4385	Zürich	CH	827
+Weidingen	T	49.9707	5.9388	Wiltz	LU	795
+Weinburg	T	48.1135	15.5329	Niederösterreich	AT	783
+Weibern	T	48.1833	13.7000	Oberösterreich	AT	776
+Weinolsheim	T	49.8158	8.2728	Rheinland-Pfalz	DE	714
+Weifa	T	51.0758	14.3612	Sachsen	DE	700
+Weiswampach	T	50.1372	6.0750	Clervaux	LU	691
+Weiner	T	35.6204	-90.8984	Arkansas	US	688
+Weissbriach	T	46.6841	13.2528	Kärnten	AT	684
+Weidelbach	T	50.8135	8.2714	Hessen	DE	666
+Weir	T	37.3100	-94.7719	Kansas	US	647
+Weitersfeld	T	48.7810	15.8134	Niederösterreich	AT	640
+Weilen unter den Rinnen	T	48.1898	8.7649	Baden-Württemberg	DE	638
+Weißenbach	T	47.4234	13.7792	Steiermark	AT	614
+Weiler bei Weinsberg	T	49.1185	9.3978	Baden-Württemberg	DE	600
+Weissenstein	T	46.6858	13.7303	Kärnten	AT	592
+Weiterswiller	T	48.8541	7.4117	Grand Est	FR	582
+Weid (bei Adetswil)	T	47.3400	8.8492	Zürich	CH	576
+Weitersfeld an der Mur	T	46.7000	15.7167	Steiermark	AT	568
+Weislingen	T	48.9205	7.2538	Grand Est	FR	556
+Weidenhahn	T	50.5472	7.8339	Rheinland-Pfalz	DE	542
+Weißenschirmbach	T	51.3140	11.5508	Sachsen-Anhalt	DE	540
+Weidlingbach	T	48.2667	16.2500	Niederösterreich	AT	537
+Weiler	T	50.3167	7.1167	Rheinland-Pfalz	DE	527
+Weifersdorf	T	48.1276	14.2337	Oberösterreich	AT	526
+Weitensfeld	T	46.8474	14.1921	Kärnten	AT	520
+Weidum	T	53.1457	5.7433	Friesland	NL	510
+Weitendorf	T	53.8963	11.3536	Mecklenburg-Vorpommern	DE	509
+Weinbourg	T	48.8713	7.4414	Grand Est	FR	506
+Weitersweiler	T	49.6167	8.0000	Rheinland-Pfalz	DE	490
+Weiler-la-Tour	T	49.5408	6.2008	Luxembourg	LU	484
+Weinähr	T	50.3228	7.8469	Rheinland-Pfalz	DE	482
+Weira	T	50.7000	11.7167	Thuringia	DE	427
+Weiten	T	48.2910	15.2650	Niederösterreich	AT	405
+Weißendorf	T	50.6833	12.0000	Thuringia	DE	372
+Weitersfelden	T	48.4773	14.7255	Oberösterreich	AT	363
+Weingraben	T	47.5139	16.3637	Burgenland	AT	343
+Weinburg am Saßbach	T	46.7536	15.7211	Steiermark	AT	326
+Weidenbach	T	50.1333	6.7167	Rheinland-Pfalz	DE	273
+Weitersborn	T	49.8500	7.5333	Rheinland-Pfalz	DE	256
+Weinzierl am Walde	T	48.4321	15.4321	Niederösterreich	AT	236
+Weidingen	T	50.0167	6.3833	Rheinland-Pfalz	DE	207
+Weilbach	T	48.2773	13.3717	Oberösterreich	AT	188
+Weichselbaum	T	46.9416	16.1871	Burgenland	AT	118
+Weidenbach	T	50.1500	7.8833	Rheinland-Pfalz	DE	118
+Weiden bei Rechnitz	T	47.3000	16.3500	Burgenland	AT	113
+Weiden	T	49.8167	7.3000	Rheinland-Pfalz	DE	97
+Weitersbach	T	49.8667	7.3167	Rheinland-Pfalz	DE	85
+Weißenkirchen im Attergau	T	47.9496	13.4184	Oberösterreich	AT	31
+Wei Xian	T	36.3571	114.9303	Hebei	CN
+Weibin	T	34.3158	108.6458	Shaanxi	CN
+Weibin	T	35.3033	113.8533	Henan	CN
+Weichang	T	41.9476	117.7579	Hebei	CN
+Weicheng	T	34.3314	108.7169	Shaanxi	CN
+Weicheng	T	34.3842	108.7781	Shaanxi	CN
+Weicun	T	31.9694	119.9270	Jiangsu	CN
+Weidi	T	22.7133	111.6667	Guangdong	CN
+Weidihu	T	28.9764	111.9621	Hunan	CN
+Weiding	T	49.4833	12.5667	Bayern	DE
+Weidong	T	33.7419	113.3303	Henan	CN
+Weidu	T	34.0365	113.8249	Henan	CN
+Weifen	T	38.4806	111.1666	Shanxi	CN
+Weifeng	T	34.1951	108.6134	Shaanxi	CN
+Weiguo	T	45.0238	127.3483	Heilongjiang	CN
+Weiguo	T	46.8942	127.8101	Heilongjiang	CN
+Weihe	T	32.9952	105.3247	Gansu	CN
+Weihe	T	44.9554	128.3774	Heilongjiang	CN
+Weihui	T	35.4075	114.0592	Henan	CN
+Weikoro	T	-8.1986	123.8282	East Nusa Tenggara	ID
+Weiler	T	50.1500	7.0833	Rheinland-Pfalz	DE
+Weiping	T	29.7270	118.7844	Zhejiang	CN
+Weiqi	T	38.6333	101.1000	Gansu	CN
+Weirong	T	35.3675	105.7610	Gansu	CN
+Weisenheim am Berg	T	49.5131	8.1539	Rheinland-Pfalz	DE
+Weisenheim am Sand	T	49.5181	8.2478	Rheinland-Pfalz	DE
+Weishahe	T	41.7369	126.7483	Jilin	CN
+Weishan	T	25.2291	100.3068	Yunnan	CN
+Weishan	T	29.3300	120.4348	Zhejiang	CN
+Weishanzhuang	T	39.6296	116.4164	Beijing	CN
+Weishi	T	34.4149	114.1824	Henan	CN
+Weishui	T	29.9871	111.6115	Hubei	CN
+Weishui	T	38.0336	114.1367	Hebei	CN
+Weitang	T	30.8502	120.9114	Zhejiang	CN
+Weitang	T	31.4649	120.6452	Jiangsu	CN
+Weitian	T	27.7131	118.7867	Fujian	CN
+Weiting	T	31.3465	120.6940	Jiangsu	CN
+Weixi	T	28.2478	110.5636	Hunan	CN
+Weixin	T	28.9329	120.6138	Zhejiang	CN
+Weixin	T	29.7597	111.1079	Hunan	CN
+Weixin	T	34.6670	103.8685	Gansu	CN
+Weixing	T	46.7183	126.6580	Heilongjiang	CN
+Weiyang	T	34.2980	108.9400	Shaanxi	CN
+Weiyang	T	34.3549	108.7395	Shaanxi	CN
+Weiyanggong	T	34.2894	108.9106	Shaanxi	CN
+Weiyuan	T	23.4683	100.6835	Yunnan	CN
+Weiyuan	T	36.8532	101.9917	Qinghai	CN
+Weiyuan	T	39.9486	112.3415	Shanxi	CN
+Weiyuankou	T	30.1333	115.2333	Hubei	CN
+Weize	T	24.7077	103.4050	Yunnan	CN
+Weizhai	T	34.1077	109.1717	Shaanxi	CN
+Weizheng	T	23.6507	112.7314	Guangdong	CN
+Weizhou	T	31.4927	103.5849	Sichuan	CN
+Weizhou	T	38.1061	114.1500	Hebei	CN
+Weizhuang	T	34.9736	109.9273	Shaanxi	CN
+Weiziyu	T	40.4819	122.7270	Liaoning	CN
+Weiziyu	T	41.4362	124.5049	Liaoning	CN
+Weißbach	T	50.8167	11.7833	Thuringia	DE
+Weißenborn	T	51.1251	10.1160	Hessen	DE
+Weibe	a	50.8781	7.8692	Nordrhein-Westfalen	DE
+Weibeek	a	51.1167	3.9833	Provincie Oost-Vlaanderen, Flandern	BE
+Weiberner Bach	a	50.3851	7.1149	Rheinland-Pfalz	DE
+Weibersbach	a	49.9270	9.3926	Bayern	DE
+Weichelsee	s	53.1192	9.3890	Niedersachsen	DE
+Weicher Berg	s	52.8667	13.9667	Brandenburg	DE
+Weichholzaa	a	52.4427	7.6236	Regierungsbezirk Münster, Nordrhein-Westfalen	DE
+Weichsel Bach	a	47.2333	12.8333	Salzburg	AT
+Weid Graben	a	49.5500	8.3167	Rheinland-Pfalz	DE
+Weida	a	50.7953	12.0890		DE
+Weida	a	51.4689	11.6963	Sachsen-Anhalt	DE
+Weidatalsperre	s	50.6977	11.9899	Thuringia	DE
+Weidbach	a	49.7856	9.5979	Regierungsbezirk Unterfranken, Bayern	DE
+Weidbach	a	50.6950	8.4779	Hessen	DE
+Weidbach	a	50.9129	10.9166	Thuringia	DE
+Weidebach	a	53.1560	9.2638	Niedersachsen	DE
+Weiden-Graben	a	49.8922	10.9882	Upper Franconia, Bayern	DE
+Weidenbach	a	47.7945	11.1976	Bayern	DE
+Weidenbach	a	48.0187	10.1711	Bayern	DE
+Weidenbach	a	48.2833	16.9167	Niederösterreich	AT
+Weidenbach	a	48.3190	8.9499	Baden-Württemberg	DE
+Weidenbach	a	48.3500	16.8500	Niederösterreich	AT
+Weidenbach	a	49.4500	10.1167	Bayern	DE
+Weidenbach	a	50.4000	10.3667	Bayern	DE
+Weidenbach	a	50.4813	7.0239	Rheinland-Pfalz	DE
+Weidener Kanal	a	47.9197	16.8506	Burgenland	AT
+Weidengraben	a	48.1546	16.1332	Niederösterreich	AT
+Weidengraben	a	49.6076	8.1571	Rheinland-Pfalz	DE
+Weidengraben	a	52.7296	12.0884	Sachsen-Anhalt	DE
+Weidinggraben	a	47.3000	13.1667	Salzburg	AT
+Weidleinsbach	a	49.9667	10.0500	Bayern	DE
+Weidleinsgraben	a	49.4000	10.2000	Bayern	DE
+Weidlingbach	a	48.3000	16.3333	Niederösterreich	AT
+Weidmoosgraben	a	47.9124	12.9009	Bayern	DE
+Weidsee	s	47.9008	12.8185	Bayern	DE
+Weidumer Feart	a	53.1479	5.7377	Friesland	NL
+Weierbach	a	51.6833	7.0333	Nordrhein-Westfalen	DE
+Weierbeek	a	50.9243	5.2277	Provincie Limburg, Flandern	BE
+Weierkenbeek	a	50.8500	5.6000	Provincie Limburg, Flandern	BE
+Weierteich	s	47.0592	14.2483	Steiermark	AT
+Weigenbach	a	48.0823	8.6017	Baden-Württemberg	DE
+Weiher Diepoldsau	s	47.3806	9.6719	Wahlkreis Rheintal, Saint Gallen	CH
+Weiher Diepoldsau	s	47.3834	9.6733	Wahlkreis Rheintal, Saint Gallen	CH
+Weiherbach	a	47.5500	10.3500	Bayern	DE
+Weiherbach	a	47.9329	9.1254	Baden-Württemberg	DE
+Weiherbach	a	48.0302	9.3684	Baden-Württemberg	DE
+Weiherbach	a	48.1317	8.6650	Baden-Württemberg	DE
+Weiherbach	a	48.2000	9.6833	Baden-Württemberg	DE
+Weiherbach	a	48.3833	9.1167	Baden-Württemberg	DE
+Weiherbach	a	48.6333	9.2667	Baden-Württemberg	DE
+Weiherbach	a	48.7164	11.0490	Bayern	DE
+Weiherbach	a	50.0922	6.3640	Rheinland-Pfalz	DE
+Weiherbach	a	50.8576	11.7284	Thuringia	DE
+Weihergraben	a	49.8035	11.5816	Bayern	DE
+Weiherhof	s	47.4440	8.9911	Bezirk Münchwilen, Thurgau	CH
+Weihersbach	a	49.9065	9.4674	Bayern	DE
+Weihersbach	a	51.0167	10.4000	Thuringia	DE
+Weihung	a	48.3652	9.9965	Baden-Württemberg	DE
+Weijen Bus	s	52.5196	4.7260	Gemeente Uitgeest, Nordholland	NL
+Weil	a	50.4735	8.2652	Hessen	DE
+Weilach	a	48.5674	11.2697	Bayern	DE
+Weilbach	a	47.8002	8.7212	Baden-Württemberg	DE
+Weilbach	a	50.0353	8.4512	Hessen	DE
+Weilerbach	a	47.7409	8.4450	Baden-Württemberg	DE
+Weilerbach	a	48.5167	9.0333	Baden-Württemberg	DE
+Weilerbach	a	48.6667	9.7000	Baden-Württemberg	DE
+Weilerbach	a	49.8286	6.3913	Rheinland-Pfalz	DE
+Weilergraben	a	47.7972	8.4914	Baden-Württemberg	DE
+Weilroder Eller	a	51.5500	10.3667		DE
+Weimeersbeek	a	51.0333	2.9667	Provincie West-Vlaanderen, Flandern	BE
+Weinbach	a	49.3236	6.6034	Saarland	DE
+Weinbach	a	49.4103	8.2373	Rheinland-Pfalz	DE
+Weinbach	a	50.4667	8.3000	Hessen	DE
+Weinbergssee	s	52.5167	14.3500	Brandenburg	DE
+Weinbergsteich	s	51.4333	13.9333	Brandenburg	DE
+Weinernbach	a	48.8194	15.4750	Niederösterreich	AT
+Weinfelder Maar	s	50.1762	6.8502	Rheinland-Pfalz	DE
+Weingartengraben	a	49.9646	10.6569	Bayern	DE
+Weingartensee	s	46.0635	7.8392	Visp District, Valais	CH
+Weingarterbach	a	49.1000	8.5167	Baden-Württemberg	DE
+Weingruberbach	a	47.3833	14.4667	Steiermark	AT
+Weinmannsbach	a	49.6667	10.5000	Bayern	DE
+Weinwiesenbach	a	49.7353	7.6891	Rheinland-Pfalz	DE
+Weisbach	a	50.3913	10.0913	Bayern	DE
+Weisbach	a	50.8678	8.0780	Nordrhein-Westfalen	DE
+Weismain	a	50.1147	11.2351	Bayern	DE
+Weiss	a	48.1243	7.3365	Haut-Rhin, Grand Est	FR
+Weissach Bach	a	47.5667	12.1500	Tyrolen	AT
+Weissbach	a	47.0500	13.7167	Salzburg	AT
+Weisse Elster	a	51.4333	11.9500	Sachsen-Anhalt	DE		Weiße Elster
+Weissen Bach	a	47.2833	11.5333	Tyrolen	AT
+Weissen Bach	a	48.0000	15.3667	Niederösterreich	AT
+Weissenbach	a	46.6503	13.7789	Kärnten	AT
+Weissenbach	a	46.7058	13.6717	Kärnten	AT
+Weissenbach	a	47.0500	13.0667	Salzburg	AT
+Weissenbach	a	47.3500	15.7000	Steiermark	AT
+Weissenbach	a	47.5000	16.3000	Niederösterreich	AT
+Weissenbach	a	47.7167	13.5167	Salzburg	AT
+Weisseneck Bach	a	47.7656	13.9534	Oberösterreich	AT
+Weissenmoorstrom	a	54.0585	9.1262	Schleswig-Holstein	DE
+Weissensee	s	46.7064	13.3539	Kärnten	AT
+Weissensee	s	47.3667	10.8667	Tyrolen	AT
+Weissensee	s	52.5543	13.4634	State of Berlin	DE		Weißensee
+Weisshornsee	s	46.3726	7.4761	Sierre District, Valais	CH
+Weisspriachbach	a	47.1333	13.7333	Salzburg	AT
+Weisssee	s	47.0136	13.0088	Politischer Bezirk Spittal an der Drau, Kärnten	AT
+Weiten Bach	a	48.2403	15.2834	Niederösterreich	AT
+Weitenbach	a	48.5669	15.8531	Niederösterreich	AT
+Weitendorfer Haussee	s	53.3583	13.3982	Mecklenburg-Vorpommern	DE
+Weitgraben	a	47.3833	14.5000	Steiermark	AT
+Weitgraben	a	47.5833	13.7167	Steiermark	AT
+Weitsee	s	47.6823	12.5619	Bayern	DE
+Weitzschkerbach	a	51.4322	11.6752	Sachsen-Anhalt	DE
+Weive	a	51.1079	8.6283	Nordrhein-Westfalen	DE
+Weizbach	a	47.1167	15.4333	Steiermark	AT
+Weizbach	a	47.1629	15.6653	Steiermark	AT
+Weißa	a	50.4303	10.8461	Thuringia	DE
+Weißach	a	47.4754	9.8558		AT
+Weißach	a	47.6957	11.7379	Bayern	DE
+Weißach	a	48.9500	9.4500	Baden-Württemberg	DE
+Weißach	a	49.0336	8.7081	Baden-Württemberg	DE
+Weißbach	a	47.6749	12.9241	Bayern	DE
+Weißbach	a	47.6886	12.8020	Bayern	DE
+Weißbach	a	48.1315	7.8233	Baden-Württemberg	DE
+Weißbach	a	48.2401	11.7489	Bayern	DE
+Weißbach	a	48.7383	13.8200	Oberösterreich	AT
+Weißbach	a	49.5273	12.5746		CZ
+Weißbach	a	49.5299	12.5871	Bayern	DE
+Weißbach	a	50.5125	10.6032	Thuringia	DE
+Weißbach	a	50.5333	12.6000	Sachsen	DE
+Weißbach	a	50.7908	13.2598	Sachsen	DE
+Weißbach	a	50.8293	11.7893	Thuringia	DE
+Weißbach	a	51.0350	10.9736	Thuringia	DE
+Weißbach	a	51.1833	9.8167	Hessen	DE
+Weißbach	a	51.2000	12.7500	Sachsen	DE
+Weißbachl	a	47.5583	11.7539	Tyrolen	AT
+Weiße Achen	a	47.8045	12.5295	Bayern	DE
+Weiße Göltzsch	a	50.4889	12.3932	Sachsen	DE
+Weiße Laber	a	49.0299	11.5794	Bayern	DE
+Weiße Mulde	a	50.4027	12.4075	Sachsen	DE
+Weiße Riede	a	52.8577	8.4715	Niedersachsen	DE
+Weiße Schwarza	a	50.5585	11.0605	Thuringia	DE
+Weiße Sehma	a	50.4667	12.9833	Sachsen	DE
+Weiße Sulm	a	46.7353	15.3361	Steiermark	AT
+Weiße Traun	a	47.8333	12.6500	Bayern	DE
+Weiße Valepp	a	47.6194	11.8906	Bayern	DE
+Weißen Bach	a	47.5333	10.4167	Bayern	DE
+Weißenbach	a	46.8367	14.8425	Kärnten	AT
+Weißenbach	a	46.9500	15.8667	Steiermark	AT
+Weißenbach	a	47.1500	12.6167	Salzburg	AT
+Weißenbach	a	47.3428	9.9618	Politischer Bezirk Bregenz, Vorarlberg	AT
+Weißenbach	a	47.4333	13.7833	Steiermark	AT
+Weißenbach	a	47.5375	10.4146	Bayern	DE
+Weißenbach	a	47.5500	14.2000	Steiermark	AT
+Weißenbach	a	47.6167	13.8167	Steiermark	AT
+Weißenbach	a	47.6212	10.9626	Bayern	DE
+Weißenbach	a	47.6667	13.6000	Oberösterreich	AT
+Weißenbach	a	47.6769	14.1217	Oberösterreich	AT
+Weißenbach	a	48.0783	16.2266	Niederösterreich	AT
+Weißenbach	a	48.9000	15.2333	Niederösterreich	AT
+Weißenbach	a	50.1937	9.7353	Bayern	DE
+Weißenberger Weiher	s	47.5855	9.7276	Bayern	DE
+Weißenhofbach	a	49.1667	9.2833	Baden-Württemberg	DE
+Weißensee	s	47.3167	13.9667	Steiermark	AT
+Weißensee	s	47.5704	10.6368	Bayern	DE
+Weißenseegraben	a	49.5833	11.0333	Bayern	DE
+Weißenstädter See	s	50.1020	11.8780	Upper Franconia, Bayern	DE
+Weißer Bach	a	51.0667	10.7000	Thuringia	DE
+Weißer Graben	a	49.0833	8.3833	Baden-Württemberg	DE
+Weißer Graben	a	52.2833	14.3167	Brandenburg	DE
+Weißer Graben	a	52.7772	9.3643	Niedersachsen	DE
+Weißer Graben	a	53.6216	13.7576	Mecklenburg-Vorpommern	DE
+Weißer Main	a	50.0876	11.3994	Upper Franconia, Bayern	DE
+Weißer Moorgraben	a	52.5278	9.4370	Niedersachsen	DE
+Weißer Regen	a	49.1597	12.8319	Bayern	DE
+Weißer Schöps	a	51.3997	14.6107	Sachsen	DE
+Weißer See	s	52.4400	13.0386	Brandenburg	DE
+Weißer See	s	52.5127	12.4940	Brandenburg	DE
+Weißer See	s	52.5667	14.1333	Brandenburg	DE
+Weißer See	s	52.9002	13.2531	Brandenburg	DE
+Weißer See	s	52.9132	13.9480	Brandenburg	DE
+Weißer See	s	53.1366	13.1090	Brandenburg	DE
+Weißer See	s	53.4493	12.8517	Mecklenburg-Vorpommern	DE
+Weißer See	s	53.5588	9.3245	Niedersachsen	DE
+Weißer See	s	53.7775	11.7406	Mecklenburg-Vorpommern	DE
+Weißer Seeteich	s	51.4500	14.3167	Sachsen	DE
+Weißer Wehbach	a	50.7270	6.3459	Nordrhein-Westfalen	DE
+Weißeritz	a	51.0633	13.6866	Sachsen	DE
+Weißes Wasser	a	51.8500	10.4500	Niedersachsen	DE
+Weißes Wasser	a	53.7858	9.4735	Schleswig-Holstein	DE
+Weißiger Großteich	s	51.3335	14.1217	Sachsen	DE
+Weißlofer	a	47.6773	12.4960	Bayern	DE
+Weißriegelgraben	a	47.6167	14.5333	Steiermark	AT
+Weißsee	s	47.1312	12.6192	Politischer Bezirk Zell am See, Salzburg	AT
+Weißwasserbach	a	51.5667	10.0833	Niedersachsen	DE
+Weibullsholm	o	55.8750	12.8500	Landskrona	SE
+Weiss A/S	o	56.7200	10.1266	Mariagerfjord Kommune, Nordjylland	DK

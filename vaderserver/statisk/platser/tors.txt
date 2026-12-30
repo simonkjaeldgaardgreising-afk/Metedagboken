@@ -1,0 +1,865 @@
+Torslanda	T	57.7348	11.7836	Göteborgs kommun	SE	10129
+Torshälla	T	59.4177	16.4855	Eskilstuna kommun	SE	8928
+Torsby	T	60.1415	12.9950	Torsby kommun	SE	4419
+Torsåker	T	60.5132	16.4811	Hofors kommun	SE	848
+Torsång	T	60.4652	15.5664	Borlänge kommun	SE	712
+Torsby	T	59.3390	18.4848	Värmdö kommun	SE
+Torsebro	T	56.1023	14.1327	Kristianstads kommun	SE
+Torshamn	T	62.0097	-6.7716	Streymoy	FO	13200	Tórshavn
+Torsdagsön	T	-10.5826	142.2195	Queensland	AU	2805	Thursday Island
+Torske	T	49.0172	37.9613	Donetsk oblast	UA	1653
+Torsa	T	45.8737	13.1166	Friuli Venezia Giulia	IT	880
+Torsac	T	45.5631	0.2144	New Aquitaine	FR	747
+Torserajah	T	-6.9797	112.8991	Jawa Timur	ID
+Torsobih	T	-7.0004	113.0553	Jawa Timur	ID
+Lilla Torsktjärnen	s	60.3197	14.9582	Grangärde, Ludvika kommun	SE
+Lilla Torstjärnen	s	60.5028	16.3156	Torsåker, Hofors kommun	SE
+Norra Torsjön	s	60.9270	13.6601	Venjan, Mora kommun	SE
+Stora Torstjärnet	s	58.9130	11.8661	Dals-Ed kommun	SE
+Södra Torsjön	s	60.9022	13.6753	Venjan, Mora kommun	SE
+Tors dammar	s	57.6930	12.1110	Partille kommun	SE
+Tors dike	a	57.0238	14.0516	Dörarp, Ljungby kommun	SE
+Torsabäcken	a	57.9062	13.5754	Böne, Ulricehamns kommun	SE
+Torsagöl	s	56.9188	15.8001	Älghult, Uppvidinge kommun	SE
+Torsbobäcken	a	59.8283	16.9933	Torstuna, Enköpings kommun	SE
+Torsbodabäcken	a	62.5288	17.4887	Hässjö, Timrå kommun	SE
+Torsborn	s	60.8667	13.0500	Dalarna	SE
+Torsbottnen	s	59.0823	14.0456	Visnums-Kil, Kristinehamns kommun	SE
+Torsbroån	a	58.9576	14.9045	Snavlunda, Askersunds kommun	SE
+Torsbyfjärden	s	59.3457	18.4521	Gustavsberg, Värmdö kommun	SE
+Torsbysjöarna	s	60.1316	12.8756	Fryksände, Torsby kommun	SE
+Torsbäcken	a	56.8004	16.3561	Ryssby, Kalmar kommun	SE
+Torsbäcken	a	59.4242	15.4675	Ödeby, Örebro kommun	SE
+Torsbäcken	a	62.5079	15.4516	Borgsjö, Ånge kommun	SE
+Torsbäcken	a	63.3379	17.1137	Resele, Sollefteå kommun	SE
+Torsbäcken	a	63.4560	16.8549	Ådals-Liden, Sollefteå kommun	SE
+Torsbäcken	a	63.5894	19.4708	Nordmaling, Nordmalings kommun	SE
+Torsbölessjön	s	63.3830	18.8690	Arnäs, Örnsköldsviks kommun	SE
+Torsbölesån	a	63.3894	18.8938	Arnäs, Örnsköldsviks kommun	SE
+Torsdagstjärnbäcken	a	61.1387	16.2568	Bollnäs kommun	SE
+Torsdagstjärnen	s	61.1402	16.2435	Bollnäs kommun	SE
+Torsdagstjärnen	s	61.1407	16.2951	Bollnäs kommun	SE
+Torsdagstjärnen	s	64.3979	19.7574	Degerfors, Vindelns kommun	SE
+Torsdagstjärnen	s	64.6802	17.9022	Lycksele kommun	SE
+Torsdalsbäcken	a	62.4850	17.2907	Timrå kommun	SE
+Torse göl	s	56.5640	15.3431	Älmeboda, Tingsryds kommun	SE
+Torserydssjön	s	56.8104	13.4805	Lidhult, Ljungby kommun	SE
+Torsfallsbäcken	a	59.6368	14.7177	Grythyttan, Hällefors kommun	SE
+Torsfjärden	s	64.3290	14.9351	Ström, Strömsunds kommun	SE
+Torsforsen	a	63.4824	19.0257	Gideå, Örnsköldsviks kommun	SE
+Torsgårdbäcken	a	63.1132	16.2214	Ragunda kommun	SE
+Torshytte-Dammsjön	s	60.4327	16.3977	Torsåker, Hofors kommun	SE
+Torshällaån	a	59.4372	16.4894	Torshälla, Eskilstuna kommun	SE
+Torsjöbäck	a	60.9500	13.6500	Dalarna	SE
+Torsjöbäcken	a	57.9740	12.7934	Siene, Vårgårda kommun	SE
+Torsjöbäcken	a	58.7626	14.3029	Älgarås, Töreboda kommun	SE
+Torsjöbäcken	a	60.9222	13.6575	Venjan, Mora kommun	SE
+Torsjöhålet	s	63.7509	20.9299	Holmön, Umeå kommun	SE
+Torsjön	s	56.5899	15.7395	Vissefjärda, Emmaboda kommun	SE
+Torsjön	s	56.7488	12.9638	Enslöv, Halmstads kommun	SE
+Torsjön	s	56.7617	14.9080	Östra Torsås, Växjö kommun	SE
+Torsjön	s	56.8248	13.0844	Enslöv, Halmstads kommun	SE
+Torsjön	s	57.2429	13.2384	Burseryd, Gislaveds kommun	SE
+Torsjön	s	57.2837	12.4018	Veddige, Varbergs kommun	SE
+Torsjön	s	57.9619	12.7838	Siene, Vårgårda kommun	SE
+Torsjön	s	58.3718	12.5024	Vänersnäs, Vänersborgs kommun	SE
+Torsjön	s	58.6746	16.3285	Krokek, Norrköpings kommun	SE
+Torsjön	s	58.7018	15.1985	Godegård, Motala kommun	SE
+Torsjön	s	58.7658	14.3092	Älgarås, Töreboda kommun	SE
+Torsjövattnet	s	63.7540	20.9244	Holmön, Umeå kommun	SE
+Torsjöån	a	57.6259	14.9910	Höreda, Eksjö kommun	SE
+Torskabotten	s	57.8078	12.4326	Skallsjö, Lerums kommun	SE
+Torskbäcken	a	59.7847	15.4365	Ramsberg, Lindesbergs kommun	SE
+Torskebäcken	a	57.7208	12.1849	Partille kommun	SE
+Torskebäcken	a	57.7375	12.2157	Lerum, Lerums kommun	SE
+Torskebäcken	a	59.1471	12.3896	Laxarby, Bengtsfors kommun	SE
+Torskegöl	s	57.0205	15.9111	Kråksmåla, Nybro kommun	SE
+Torsketjärnen	s	57.7283	12.2117	Partille kommun	SE
+Torskflån	a	60.3004	14.1522	Järna, Vansbro kommun	SE
+Torskgöl	s	57.6536	16.2111	Hjorted, Västerviks kommun	SE
+Torskgölen	s	58.3050	16.2906	Yxnerum, Åtvidabergs kommun	SE
+Torsklok	s	60.6231	15.3425	Stora Tuna, Borlänge kommun	SE
+Torsklok	s	60.9005	13.9253	Venjan, Mora kommun	SE
+Torsklokarna	s	60.8506	13.8906	Malung, Malung-Sälens kommun	SE
+Torskloktjärnen	s	60.7739	13.5264	Malung, Malung-Sälens kommun	SE
+Torsktjärn	s	60.3167	14.9500	Dalarna	SE
+Torsktjärn	s	60.3500	15.4667	Dalarna	SE
+Torsktjärn	s	60.7167	16.0000	Dalarna	SE
+Torsktjärnen	s	59.9938	15.4545	Söderbärke, Smedjebackens kommun	SE
+Torsktjärnen	s	60.3161	14.9629	Grangärde, Ludvika kommun	SE
+Torsktjärnen	s	60.3355	15.1068	Grangärde, Ludvika kommun	SE
+Torsktjärnen	s	60.3569	15.4704	Silvberg, Säters kommun	SE
+Torsktjärnen	s	60.4906	14.5434	Nås, Vansbro kommun	SE
+Torsktjärnen	s	60.5626	15.1857	Gagnef, Gagnefs kommun	SE
+Torsktjärnen	s	60.6726	15.2686	Ål, Leksands kommun	SE
+Torsktjärnen	s	60.7211	16.0181	Svärdsjö, Falu kommun	SE
+Torsktjärnen	s	60.7766	15.7811	Svärdsjö, Falu kommun	SE
+Torsktjärnen	s	60.8179	13.7658	Malung, Malung-Sälens kommun	SE
+Torsktjärnen	s	61.0824	14.3474	Mora kommun	SE
+Torsktjärnsbäcken	a	60.7766	15.7597	Svärdsjö, Falu kommun	SE
+Torsktjärnsbäcken	a	60.8249	13.7635	Malung, Malung-Sälens kommun	SE
+Torskärr	s	57.3301	12.4046	Horred, Marks kommun	SE
+Torsmovasseln	a	61.2091	14.9726	Orsa kommun	SE
+Torsmovasslan	a	61.2000	14.9667	Dalarna	SE
+Torssjön	s	57.5619	13.4640	Nittorp, Tranemo kommun	SE
+Torssjön	s	62.5190	15.4365	Borgsjö, Ånge kommun	SE
+Torssjötjärnen	s	62.5214	15.4310	Borgsjö, Ånge kommun	SE
+Torstamålahöljor	a	56.7649	15.6159	Algutsboda, Emmaboda kommun	SE
+Torstanesjön	s	58.4698	11.9032	Torp, Färgelanda kommun	SE
+Torstens tjärn	s	58.7379	11.7369	Krokstad, Munkedals kommun	SE
+Torstensmålasjön	s	56.4652	14.6201	Almundsryd, Tingsryds kommun	SE
+Torstesjö	s	56.6389	13.7973	Hamneda, Ljungby kommun	SE
+Torstesjö	s	56.7076	13.6306	Torpa, Ljungby kommun	SE
+Torstjärn	s	60.0000	15.4500	Dalarna	SE
+Torstjärnarna	s	62.2734	14.7572	Överhogdal, Härjedalens kommun	SE
+Torstjärnen	s	60.4985	16.3009	Torsåker, Hofors kommun	SE
+Torstjärnen	s	60.5318	14.2505	Järna, Vansbro kommun	SE
+Torstjärnen	s	60.6311	13.3655	Malung, Malung-Sälens kommun	SE
+Torstjärnen	s	62.2978	14.8659	Överhogdal, Härjedalens kommun	SE
+Torstjärnet	s	58.8036	12.2269	Bäcke, Bengtsfors kommun	SE
+Torstorpagölen	s	57.6232	14.9789	Höreda, Eksjö kommun	SE
+Torstädar brya	s	57.0271	18.3087	Öja, Gotland kommun	SE
+Torsundtjärnen	s	62.3289	13.7561	Hede, Härjedalens kommun	SE
+Torsvattnet	s	58.4010	11.8326	Herrestad, Uddevalla kommun	SE
+Torsvattnet	s	59.5215	11.8703	Töcksmark, Årjängs kommun	SE
+Torsviken	s	64.0392	14.1730	Hotagen, Krokoms kommun	SE
+Torsviksån	a	57.6986	14.1599	Barnarp, Jönköpings kommun	SE
+Torsviviken	s	59.4742	17.3634	Torsvi, Enköpings kommun	SE
+Torsängesbäcken	a	63.8245	20.5192	Sävar, Umeå kommun	SE
+Torsån	a	63.3137	18.7923	Arnäs, Örnsköldsviks kommun	SE
+Torsåstjärnen	s	61.8267	13.6206	Lillhärdal, Härjedalens kommun	SE
+Torsåsån	a	56.4150	15.9891	Torsås kommun	SE
+Törsabäcken	a	58.6904	14.3972	Undenäs, Karlsborgs kommun	SE
+Törsbosjön	s	57.6616	14.5803	Barkeryd, Nässjö kommun	SE
+Törstabäcken	a	63.1366	17.7475	Boteå, Sollefteå kommun	SE
+Törstatjärnen	s	63.1387	17.7502	Boteå, Sollefteå kommun	SE
+Törstegölen	s	56.4660	14.9907	Tingsås, Tingsryds kommun	SE
+Törsängebäcken	a	58.8637	11.9681	Rölanda, Dals-Ed kommun	SE
+Västra Torsbysjön	s	60.1333	12.8833	Värmland	SE
+Östra Torsbysjön	s	60.1333	12.9000	Värmland	SE
+Torsajoki	a	61.4687	29.0396	Imatra, Södra Karelen	FI
+Torsanjoki	a	61.4429	29.2890	Imatra, Södra Karelen	FI
+Torsanjärvi	s	61.4365	29.1322	Imatra, Södra Karelen	FI
+Torsanoja	a	67.6386	25.2659	Tunturi-Lappi, Lappland	FI
+Torsbekk	a	58.9790	8.3969	Nissedal, Telemark fylke	NO
+Torsbekk	a	59.4531	11.7490	Marker, Østfold fylke	NO
+Torsbekken	a	60.1201	10.8042	Nittedal, Akershus fylke	NO
+Torsbekken	a	60.9368	10.4985	Gjøvik, Innlandet fylke	NO
+Torsbjørka	a	63.4000	11.7500	Trøndelag fylke	NO
+Torsbutjørnan	s	60.4540	8.2619	Hol, Buskerud	NO
+Torsbölebäcken	a	60.1417	22.8564	Egentliga Finland	FI
+Torsdalstjønna	s	59.2074	7.7639	Fyresdal, Telemark fylke	NO
+Torsdalstjønnane	s	59.1908	7.7587	Fyresdal, Telemark fylke	NO
+Torsdalstjørna	s	58.8407	8.5024	Åmli, Agder fylke	NO
+Torsdalstjørni	s	59.3268	8.7740	Kviteseid, Telemark fylke	NO
+Torsdalsvatnet	s	61.3683	10.1072	Gausdal, Innlandet fylke	NO
+Torsdibelen	s	58.7652	6.6522	Sirdal, Agder fylke	NO
+Torseen	s	47.1667	11.6833	Tyrolen	AT
+Torselva	a	64.0950	10.9338	Steinkjer, Trøndelag fylke	NO
+Torselva	a	68.4723	15.8572	Lødingen, Nordland fylke	NO
+Torsengbekken	a	63.8521	10.2136	Åfjord, Trøndelag fylke	NO
+Torsengertjern	s	59.1009	11.6897	Aremark, Østfold fylke	NO
+Torsengtjørna	s	63.8415	10.1685	Ørland, Trøndelag fylke	NO
+Torsetbekken	a	60.0758	8.9007	Tinn, Telemark fylke	NO
+Torsetbekken	a	60.3764	8.4979	Nore og Uvdal, Buskerud	NO
+Torsetelva	a	63.2417	8.6064	Aure, Møre og Romsdal	NO
+Torsetvatnet	s	60.3642	8.5070	Nore og Uvdal, Buskerud	NO
+Torsetvatnet	s	63.2583	8.6949	Aure, Møre og Romsdal	NO
+Torsgardsbekken	a	60.8649	11.1286	Hamar, Innlandet fylke	NO
+Torshalltjønn	s	60.1760	8.3414	Tinn, Telemark fylke	NO
+Torshaugtjønna	s	64.3175	11.4593	Namsos, Trøndelag fylke	NO
+Torshuslona	s	58.1697	7.3905	Lindesnes, Agder fylke	NO
+Torshøltjønn	s	59.3689	9.3944	Skien, Telemark fylke	NO
+Torsidalselva	a	63.7783	9.7314	Ørland, Trøndelag fylke	NO
+Torside Reservoir	s	53.4833	-1.9000	England	GB
+Torskaneselvi	a	61.0540	6.3192	Vik, Vestland fylke	NO
+Torskartjødn	s	58.2691	6.4529	Flekkefjord, Agder fylke	NO
+Torskebergtjenn	s	58.6940	9.0916	Risør, Agder fylke	NO
+Torsketjønn	s	58.2194	7.4508	Lindesnes, Agder fylke	NO
+Torskfjelltjenna	s	59.0606	9.1610	Drangedal, Telemark fylke	NO
+Torskortjørn	s	59.4115	5.3491	Haugesund, Rogaland fylke	NO
+Torslandbekken	a	59.6234	8.6351	Hjartdal, Telemark fylke	NO
+Torsloken	s	62.7011	11.9041	Røros, Trøndelag fylke	NO
+Torslåbekken	a	61.5660	9.3011	Nord-Fron, Innlandet fylke	NO
+Torsmyrtjenn	s	58.7407	8.9169	Vegårshei, Agder fylke	NO
+Torsneselva	a	60.2370	6.2039	Ullensvang, Vestland fylke	NO
+Torsnesvatn	s	60.2370	6.2485	Ullensvang, Vestland fylke	NO
+Torsnesvatnet	s	60.2371	6.2542	Ullensvang, Vestland fylke	NO
+Torsnikkgrova	a	62.3207	6.8819	Stranda, Møre og Romsdal	NO
+Torsrudbekken	a	59.8586	10.2842	Lier, Buskerud	NO
+Torsstølstjørnane	s	59.3068	6.5054	Hjelmeland, Rogaland fylke	NO
+Torstaddammen	s	59.8595	10.4759	Asker, Akershus fylke	NO
+Torsteinrudtjern	s	60.1324	9.6892	Krødsherad, Buskerud	NO
+Torsteinsetvatnet	s	58.9744	11.5902	Halden, Østfold fylke	NO
+Torsteinsskreda	a	61.3295	6.5526	Sogndal, Vestland fylke	NO
+Torsteinstjenn	s	59.0083	8.8274	Drangedal, Telemark fylke	NO
+Torsteinstjernet	s	60.9054	12.1091	Våler, Innlandet fylke	NO
+Torsteinstjønn	s	60.2923	6.0426	Kvam, Vestland fylke	NO
+Torsteinstjørna	s	58.4580	6.0984	Eigersund, Rogaland fylke	NO
+Torsteinstjørna	s	59.9539	5.5235	Tysnes, Vestland fylke	NO
+Torsteinstjørni	s	60.5500	7.5606	Ulvik, Vestland fylke	NO
+Torsteinstjørni	s	61.9121	10.0737	Folldal, Innlandet fylke	NO
+Torsteinsvatnet	s	58.8150	6.0731	Gjesdal, Rogaland fylke	NO
+Torsteinsvatnet	s	60.3365	6.1237	Kvam, Vestland fylke	NO
+Torsteintjørna	s	59.0395	9.9283	Larvik, Vestfold fylke	NO
+Torsteinvatnet	s	60.7865	5.3328	Masfjorden, Vestland fylke	NO
+Torstenstjern	s	60.4165	10.1239	Ringerike, Buskerud	NO
+Torstentjønnin	s	64.3058	12.0874	Snåase - Snåsa, Trøndelag fylke	NO
+Torstjenna	s	63.1414	10.8390	Selbu, Trøndelag fylke	NO
+Torstjern	s	59.1262	8.9613	Drangedal, Telemark fylke	NO
+Torstjern	s	59.7521	11.6884	Aurskog-Høland, Akershus fylke	NO
+Torstjernet	s	60.4979	12.1339	Grue, Innlandet fylke	NO
+Torstjødn	s	58.4306	7.0808	Kvinesdal, Agder fylke	NO
+Torstjødn	s	58.6460	6.7973	Sirdal, Agder fylke	NO
+Torstjønn	s	58.4351	7.3351	Lyngdal, Agder fylke	NO
+Torstjønn	s	58.7735	6.6587	Sirdal, Agder fylke	NO
+Torstjønna	s	58.0580	7.6003	Lindesnes, Agder fylke	NO
+Torstjønni	s	60.0370	7.9848	Vinje, Telemark fylke	NO
+Torstjørna	s	58.5921	5.8432	Hå, Rogaland fylke	NO
+Torstjørna	s	58.6757	5.9593	Gjesdal, Rogaland fylke	NO
+Torstjørna	s	58.9864	8.4012	Nissedal, Telemark fylke	NO
+Torstjørna	s	63.3544	10.8105	Malvik, Trøndelag fylke	NO
+Torstjørni	s	58.6312	7.1621	Hægebostad, Agder fylke	NO
+Torstulløken	a	59.9104	9.0256	Tinn, Telemark fylke	NO
+Torstveittjønn	s	58.4743	7.9041	Iveland, Agder fylke	NO
+Torstøyltjønni	s	59.4258	7.8880	Tokke, Telemark fylke	NO
+Torsvassbekken	a	63.7649	10.8841	Inderøy, Trøndelag fylke	NO
+Torsvassbekken	a	64.0902	10.8417	Steinkjer, Trøndelag fylke	NO
+Torsvasstjønn	s	59.0681	8.6403	Nissedal, Telemark fylke	NO
+Torsvatn	s	58.7667	6.6548	Sirdal, Agder fylke	NO
+Torsvatnet	s	58.2797	6.5712	Flekkefjord, Agder fylke	NO
+Torsvatnet	s	61.5854	5.6000	Kinn, Vestland fylke	NO
+Torsvatnet	s	62.1504	7.8236	Skjåk, Innlandet fylke	NO
+Torsvatnet	s	63.7739	10.9029	Inderøy, Trøndelag fylke	NO
+Torsvatnet	s	64.0999	10.9104	Steinkjer, Trøndelag fylke	NO
+Torsvatnet	s	68.4772	15.8318	Lødingen, Nordland fylke	NO
+Torsvatnet,austre	s	59.0686	8.6535	Nissedal, Telemark fylke	NO
+Torsvebekken	a	61.0723	10.4868	Lillehammer, Innlandet fylke	NO
+Torsäulerbach	a	47.5000	14.4167	Steiermark	AT
+Torsån	a	61.8775	21.6543	Södra Savolax	FI		Tuorijoki
+Torsöträsket	s	63.6107	22.3959	Jakobstadsregionen, Österbotten	FI
+Törsilölampi	s	62.4734	24.5297	Keuruu, Mellersta Finland	FI
+Törsilölampi	s	66.4994	28.1464	Itä-Lappi, Lappland	FI
+Törsynjoki	a	62.4087	28.9114	Joensuu, Norra Karelen	FI
+Törsynlampi	s	62.3986	28.9056	Joensuu, Norra Karelen	FI
+Törsämönlampi	s	64.8334	29.3989	Kehys-Kainuu, Kajanaland	FI
+Törsämönpuro	a	64.7875	30.0375	Kehys-Kainuu, Kajanaland	FI
+Törsövänlampi	s	61.7713	29.5066	Savonlinna, Södra Savolax	FI
+Tørsjødalstjørna	s	63.1609	11.0189	Selbu, Trøndelag fylke	NO
+Tørstadbrønnen	s	63.5378	10.0886	Indre Fosen, Trøndelag fylke	NO
+Tørstadvatnet	s	63.5259	10.0955	Indre Fosen, Trøndelag fylke	NO
+Tørstebekken	a	68.8752	17.6210	Salangen, Troms fylke	NO
+Tørstjønna	s	63.0705	9.1514	Rindal, Trøndelag fylke	NO
+Øvre Torstjenn	s	59.1267	8.9542	Drangedal, Telemark fylke	NO
+Lilla Torsjö	o	56.1553	13.5420	Västra Torup, Hässleholms kommun	SE
+Lilla Torsjö	o	58.3962	16.1583	Östra Ryd, Söderköpings kommun	SE
+Lilla Torskhult	o	58.6356	16.9871	Tunaberg, Nyköpings kommun	SE
+Lilla Torsrud	o	58.4543	14.1518	Ransberg, Tibro kommun	SE
+Lilla Törsatorp	o	58.4617	13.8031	Säter, Skövde kommun	SE
+Nedre Torsbacken	o	63.5283	18.5371	Björna, Örnsköldsviks kommun	SE
+Nedre Törsrud	o	59.1200	12.5085	Edsleskog, Åmåls kommun	SE
+Norra Torsborg	o	59.6829	17.6458	Haga, Sigtuna kommun	SE
+Norra Torstad	o	56.9001	14.9944	Hemmesjö, Växjö kommun	SE
+Norra Törsbo	o	56.6000	15.5000	Emmaboda kommun	SE
+Stora Torsjö	o	56.1612	13.5548	Västra Torup, Hässleholms kommun	SE
+Stora Torsjö	o	58.3945	16.1501	Östra Ryd, Söderköpings kommun	SE
+Stora Torskhult	o	58.6421	16.9826	Tunaberg, Nyköpings kommun	SE
+Södra Torsborg	o	59.6770	17.6500	Haga, Sigtuna kommun	SE
+Södra Torskbäcken	o	59.7735	15.4365	Ramsberg, Lindesbergs kommun	SE
+Södra Torstad	o	56.8967	14.9810	Hemmesjö, Växjö kommun	SE
+Södra Törsbo	o	56.5833	15.5000	Emmaboda kommun	SE
+Tors	o	57.2034	12.4614	Skällinge, Varbergs kommun	SE
+Tors	o	57.6583	18.4173	Bro, Gotland kommun	SE
+Tors	o	57.6813	14.1822	Barnarp, Jönköpings kommun	SE
+Tors	o	60.3858	15.8955	Stora Skedvi, Säters kommun	SE
+Tors	o	61.3472	15.9264	Ovanåker, Ovanåkers kommun	SE
+Tors lokal	o	62.4661	17.4467	Alnö, Sundsvalls kommun	SE
+Tors-Perodlingen	o	60.7686	13.6962	Malung, Malung-Sälens kommun	SE
+Tors-Råberget	o	60.8417	13.5114	Lima, Malung-Sälens kommun	SE
+Torsa	o	56.3145	13.4965	Skånes-Fagerhult, Örkelljunga kommun	SE
+Torsa	o	61.6550	16.1715	Järvsö, Ljusdals kommun	SE
+Torsaberga	o	56.8421	13.2953	Femsjö, Hylte kommun	SE
+Torsabjörke	o	56.1685	14.6025	Gammalstorp, Sölvesborgs kommun	SE
+Torsabjörke	o	56.1686	14.5737	Näsum, Bromölla kommun	SE
+Torsabygget	o	61.5784	15.9005	Järvsö, Ljusdals kommun	SE
+Torsagården	o	56.7202	14.6933	Kalvsvik, Växjö kommun	SE
+Torsagården	o	56.7957	15.1129	Hovmantorp, Lessebo kommun	SE
+Torsagården	o	56.8658	14.9722	Hemmesjö, Växjö kommun	SE
+Torsagården	o	56.8695	14.1738	Ryssby, Ljungby kommun	SE
+Torsagården	o	56.8953	15.0929	Furuby, Växjö kommun	SE
+Torsagården	o	57.6324	12.9075	Kinnarumma, Borås kommun	SE
+Torsagården	o	58.1694	13.4398	Gökhem, Falköpings kommun	SE
+Torsakulla	o	56.5694	13.2736	Knäred, Laholms kommun	SE
+Torsarvet	o	60.7220	15.2198	Leksand, Leksands kommun	SE
+Torsarvet	o	61.8437	15.7999	Färila, Ljusdals kommun	SE
+Torsatorp	o	56.6044	14.7099	Almundsryd, Tingsryds kommun	SE
+Torsatorpet	o	56.5132	15.1103	Södra Sandsjö, Tingsryds kommun	SE
+Torsbacka	o	56.0979	14.1461	Fjälkestad, Kristianstads kommun	SE
+Torsbacka	o	56.1083	15.8379	Torhamn, Karlskrona kommun	SE
+Torsbacka	o	61.0723	15.1768	Boda, Rättviks kommun	SE
+Torsbacken	o	59.7699	16.8442	Simtuna, Enköpings kommun	SE
+Torsbacken	o	63.5345	18.5294	Björna, Örnsköldsviks kommun	SE
+Torsberg	o	56.4933	13.6412	Markaryd, Markaryds kommun	SE
+Torsberg	o	57.2672	12.5752	Karl Gustav, Varbergs kommun	SE
+Torsberg	o	57.6107	15.0031	Höreda, Eksjö kommun	SE
+Torsberg	o	57.7675	13.1949	Äspered, Borås kommun	SE
+Torsberg	o	58.3520	11.7946	Herrestad, Uddevalla kommun	SE
+Torsberg	o	58.3712	11.8061	Herrestad, Uddevalla kommun	SE
+Torsberg	o	58.3907	11.4765	Brastad, Lysekils kommun	SE
+Torsberg	o	58.4655	13.2860	Sävare, Lidköpings kommun	SE
+Torsberg	o	58.5132	13.8907	Horn, Skövde kommun	SE
+Torsberg	o	58.5429	11.9638	Ödeborg, Färgelanda kommun	SE
+Torsberg	o	58.6169	13.9887	Hjälstad, Töreboda kommun	SE
+Torsberg	o	58.6274	14.1090	Fägre, Töreboda kommun	SE
+Torsberg	o	58.8983	16.1514	Östra Vingåker, Katrineholms kommun	SE
+Torsberg	o	59.4618	16.6784	Jäder, Eskilstuna kommun	SE
+Torsberg	o	59.5368	17.3392	Veckholm, Enköpings kommun	SE
+Torsberg	o	59.5548	17.5123	Kalmar, Håbo kommun	SE
+Torsberg	o	59.7710	17.0699	Torstuna, Enköpings kommun	SE
+Torsberg	o	59.8713	13.1960	Sunne kommun	SE
+Torsberg	o	60.1706	14.8460	Grangärde, Ludvika kommun	SE
+Torsberga	o	58.8819	17.1002	Runtuna, Nyköpings kommun	SE
+Torsberga	o	59.3152	16.6166	Stenkvista, Eskilstuna kommun	SE
+Torsberget	o	57.6716	13.5791	Grönahög, Ulricehamns kommun	SE
+Torsberget	o	58.1336	11.5491	Tegneby, Orust kommun	SE
+Torsberget	o	59.6641	13.5666	Övre Ullerud, Forshaga kommun	SE
+Torsbergsbacke	o	59.8222	17.3231	Skogs-Tibble, Uppsala kommun	SE
+Torsbo	o	55.4269	13.4492	Önnarp, Trelleborgs kommun	SE
+Torsbo	o	55.5034	13.4593	Skurup, Skurups kommun	SE
+Torsbo	o	57.4057	14.0497	Åker, Vaggeryds kommun	SE
+Torsbo	o	57.4139	12.7806	Öxabäck, Marks kommun	SE
+Torsbo	o	57.5091	14.1391	Byarum, Vaggeryds kommun	SE
+Torsbo	o	57.6209	13.4692	Gällstad, Ulricehamns kommun	SE
+Torsbo	o	58.2757	14.1316	Korsberga, Hjo kommun	SE
+Torsbo	o	58.4171	12.1021	Lane-Ryr, Uddevalla kommun	SE
+Torsbo	o	58.5436	11.3422	Kville, Tanums kommun	SE
+Torsbo	o	59.0956	16.1734	Floda, Katrineholms kommun	SE
+Torsbo	o	59.5175	14.6311	Grythyttan, Hällefors kommun	SE
+Torsbo	o	60.3875	17.1111	Hedesunda, Gävle kommun	SE
+Torsboda	o	62.5269	17.4853	Hässjö, Timrå kommun	SE
+Torsbodarna	o	61.0999	15.4974	Boda, Rättviks kommun	SE
+Torsborg	o	56.1816	15.7029	Lösen, Karlskrona kommun	SE
+Torsborg	o	56.6329	16.5184	Torslunda, Mörbylånga kommun	SE
+Torsborg	o	56.8846	13.6102	Odensjö, Ljungby kommun	SE
+Torsborg	o	57.0402	16.2482	Långemåla, Högsby kommun	SE
+Torsborg	o	57.0946	13.9464	Hånger, Värnamo kommun	SE
+Torsborg	o	57.2284	14.9956	Ramkvilla, Vetlanda kommun	SE
+Torsborg	o	57.2687	14.2979	Nydala, Värnamo kommun	SE
+Torsborg	o	57.7197	16.4480	Gladhammar, Västerviks kommun	SE
+Torsborg	o	57.8850	16.5831	Lofta, Västerviks kommun	SE
+Torsborg	o	57.9301	12.3978	Östad, Lerums kommun	SE
+Torsborg	o	58.1975	16.1489	Gärdserum, Åtvidabergs kommun	SE
+Torsborg	o	58.2943	13.9789	Edåsa, Skövde kommun	SE
+Torsborg	o	58.3223	13.7108	Häggum, Skövde kommun	SE
+Torsborg	o	58.3957	13.1724	Norra Härene, Lidköpings kommun	SE
+Torsborg	o	58.4514	13.7044	Öglunda, Skara kommun	SE
+Torsborg	o	58.5021	13.4221	Skälvum, Götene kommun	SE
+Torsborg	o	58.5493	15.8870	Kimstad, Norrköpings kommun	SE
+Torsborg	o	58.5607	13.4344	Kinne-Kleva, Götene kommun	SE
+Torsborg	o	58.5970	13.4364	Österplana, Götene kommun	SE
+Torsborg	o	58.7754	14.7511	Askersund, Askersunds kommun	SE
+Torsborg	o	59.0205	15.9107	Västra Vingåker, Vingåkers kommun	SE
+Torsborg	o	59.0797	16.2241	Floda, Katrineholms kommun	SE
+Torsborg	o	59.0993	16.0284	Österåker, Vingåkers kommun	SE
+Torsborg	o	59.2200	15.4745	Stora Mellösa, Örebro kommun	SE
+Torsborg	o	59.3080	16.2772	Lista, Eskilstuna kommun	SE
+Torsborg	o	59.3950	16.6072	Hammarby, Eskilstuna kommun	SE
+Torsborg	o	59.6550	16.4730	Västerås kommun	SE
+Torsborg	o	59.6591	17.3211	Husby-Sjutolft, Enköpings kommun	SE
+Torsborg	o	59.6831	17.6497	Sigtuna kommun	SE
+Torsborg	o	59.7234	18.5265	Husby-Sjuhundra, Norrtälje kommun	SE
+Torsborg	o	59.7343	17.1486	Långtora, Enköpings kommun	SE
+Torsborg	o	59.7479	17.0443	Torstuna, Enköpings kommun	SE
+Torsborg	o	59.8033	18.9301	Vätö, Norrtälje kommun	SE
+Torsborg	o	59.8391	19.0129	Björkö-Arholma, Norrtälje kommun	SE
+Torsborg	o	60.0834	17.7417	Tensta, Uppsala kommun	SE
+Torsborg	o	62.8248	13.4393	Storsjö, Bergs kommun	SE
+Torsbovallen	o	60.1209	15.1057	Ludvika kommun	SE
+Torsbro	o	58.9797	15.6795	Asker, Örebro kommun	SE
+Torsbro	o	59.7963	17.4321	Ramsta, Uppsala kommun	SE
+Torsby	o	57.8363	11.7778	Torsby, Kungälvs kommun	SE
+Torsby	o	58.1531	11.5955	Tegneby, Orust kommun	SE
+Torsby	o	59.8673	13.2466	Sunne kommun	SE
+Torsby	o	59.9795	13.6544	Norra Råda, Hagfors kommun	SE
+Torsby En	o	59.9667	13.6500	Hagfors kommun	SE
+Torsby Två	o	59.9833	13.6500	Hagfors kommun	SE
+Torsbyn	o	58.5153	11.9168	Torp, Färgelanda kommun	SE
+Torsbyn	o	59.0065	12.6824	Åmål, Åmåls kommun	SE
+Torsbyn	o	59.5484	11.8198	Töcksmark, Årjängs kommun	SE
+Torsbysågen	o	59.9908	13.7054	Norra Råda, Hagfors kommun	SE
+Torsbäck	o	56.7335	14.9832	Östra Torsås, Växjö kommun	SE
+Torsbäck	o	57.1617	12.4745	Rolfstorp, Varbergs kommun	SE
+Torsbäcken	o	63.5820	19.4642	Nordmaling, Nordmalings kommun	SE
+Torsböle	o	63.3798	18.8744	Arnäs, Örnsköldsviks kommun	SE
+Torsdagsberget	o	61.5739	15.8659	Järvsö, Ljusdals kommun	SE
+Torsdal	o	57.4441	14.3021	Svenarum, Vaggeryds kommun	SE
+Torsdal	o	58.6625	13.8039	Leksberg, Mariestads kommun	SE
+Torsdal	o	58.6949	15.4167	Tjällmo, Motala kommun	SE
+Torsdalen	o	57.6855	12.2308	Landvetter, Härryda kommun	SE
+Torsdalen	o	57.7890	13.8461	Bottnaryd, Jönköpings kommun	SE
+Torsdalen	o	59.3833	16.4833	Eskilstuna kommun	SE
+Torse	o	57.3144	12.5241	Istorp, Marks kommun	SE
+Torseberga	o	58.4827	12.9753	Väla, Lidköpings kommun	SE
+Torsebo	o	57.2331	12.6992	Källsjö, Falkenbergs kommun	SE
+Torsebo	o	57.2816	15.7239	Tveta, Hultsfreds kommun	SE
+Torsebo	o	57.3282	12.6640	Gunnarsjö, Varbergs kommun	SE
+Torsebo	o	58.1339	15.0175	Ekeby, Boxholms kommun	SE
+Torsebokärr	o	58.1475	14.9501	Ekeby, Boxholms kommun	SE
+Torsebro bruk	o	56.1085	14.1261	Färlöv, Kristianstads kommun	SE
+Torsegård	o	56.8736	12.6314	Eftra, Falkenbergs kommun	SE
+Torsegården	o	57.1342	12.2946	Lindberg, Varbergs kommun	SE
+Torseke	o	56.0963	14.1503	Fjälkestad, Kristianstads kommun	SE
+Torsells torp	o	56.4750	16.0539	Söderåkra, Torsås kommun	SE
+Torsered	o	57.5814	12.5395	Hyssna, Marks kommun	SE
+Torsered	o	57.6590	13.1886	Hillared, Svenljunga kommun	SE
+Torserud	o	59.0740	13.1676	Botilsäter, Säffle kommun	SE
+Torserud	o	59.7147	12.1726	Järnskog, Eda kommun	SE
+Torserud	o	59.8941	11.9780	Skillingmark, Eda kommun	SE
+Torseryd	o	56.8019	13.5091	Odensjö, Ljungby kommun	SE
+Torseryd	o	56.8154	13.5115	Odensjö, Ljungby kommun	SE
+Torseröd	o	58.3086	11.5346	Bokenäs, Uddevalla kommun	SE
+Torseröd	o	58.7865	11.2439	Tanum, Tanums kommun	SE
+Torset	o	56.1337	12.7313	Allerum, Helsingborg kommun	SE
+Torset	o	56.9818	13.9641	Vittaryd, Ljungby kommun	SE
+Torset	o	57.3989	14.7236	Vallsjö, Sävsjö kommun	SE
+Torsfall	o	57.7269	16.4329	Gladhammar, Västerviks kommun	SE
+Torsfallet	o	59.6330	14.7151	Grythyttan, Hällefors kommun	SE
+Torsfjärden	o	64.3405	14.9910	Ström, Strömsunds kommun	SE
+Torsfäboda	o	64.2469	20.9853	Nysätra, Robertsfors kommun	SE
+Torsgärdet	o	58.1236	11.7042	Stala, Orust kommun	SE
+Torsgård	o	57.1690	12.3450	Lindberg, Varbergs kommun	SE
+Torsgård	o	57.2041	12.2121	Ås, Varbergs kommun	SE
+Torsgård	o	57.4154	12.1542	Fjärås, Kungsbacka kommun	SE
+Torsgård	o	63.1112	16.3802	Ragunda kommun	SE
+Torsgård	o	63.2008	15.4384	Stugun, Ragunda kommun	SE
+Torsgården	o	55.4643	13.0156	Vellinge kommun	SE
+Torsgården	o	55.9105	12.6795	Sankt Ibb, Landskrona kommun	SE
+Torsgården	o	56.6240	13.7921	Hamneda, Ljungby kommun	SE
+Torsgården	o	57.1603	12.4235	Valinge, Varbergs kommun	SE
+Torsgården	o	57.1752	12.3156	Lindberg, Varbergs kommun	SE
+Torsgården	o	57.2007	12.2986	Ås, Varbergs kommun	SE
+Torsgården	o	57.4205	15.3522	Alseda, Vetlanda kommun	SE
+Torsgården	o	57.4302	15.1432	Vetlanda kommun	SE
+Torsgården	o	57.6514	11.9793	Mölndal, Mölndals kommun	SE
+Torsgården	o	57.9485	13.2167	Od, Herrljunga kommun	SE
+Torsgården	o	58.2631	12.9658	Vara kommun	SE
+Torsgården	o	58.3837	12.8141	Håle, Grästorps kommun	SE
+Torsgården	o	58.4248	13.2089	Lindärva, Lidköpings kommun	SE
+Torsgården	o	58.5110	13.4042	Skälvum, Götene kommun	SE
+Torsgårds-Gammelbodarna	o	63.1717	16.5352	Ragunda kommun	SE
+Torshag	o	58.1640	15.7176	Tjärstad, Kinda kommun	SE
+Torshag	o	58.1683	16.5948	Tryserum, Valdemarsviks kommun	SE
+Torshag	o	58.4344	15.8501	Askeby, Linköpings kommun	SE
+Torshag	o	58.6761	16.1719	Kvillinge, Norrköpings kommun	SE
+Torshag	o	59.1028	15.8289	Västra Vingåker, Vingåkers kommun	SE
+Torshag	o	59.2903	16.0561	Västermo, Eskilstuna kommun	SE
+Torshaga	o	56.7537	15.1655	Hovmantorp, Lessebo kommun	SE
+Torshaga	o	56.9514	16.3863	Ålem, Mönsterås kommun	SE
+Torshagen	o	59.3630	13.8835	Ölme, Kristinehamns kommun	SE
+Torshall	o	55.9154	13.1496	Torrlösa, Svalövs kommun	SE
+Torshall	o	58.5803	16.5541	Östra Husby, Norrköpings kommun	SE
+Torshall	o	59.1255	16.5298	Mellösa, Flens kommun	SE
+Torshall	o	59.3193	16.6044	Stenkvista, Eskilstuna kommun	SE
+Torshamn	o	57.3806	15.0671	Bäckseda, Vetlanda kommun	SE
+Torshem	o	56.1479	13.7351	Hässleholm, Hässleholms kommun	SE
+Torshem	o	56.5407	15.3516	Älmeboda, Tingsryds kommun	SE
+Torshill	o	55.4445	13.2163	Västra Alstad, Trelleborgs kommun	SE
+Torshill	o	55.8438	13.6535	Hörby kommun	SE
+Torsholm	o	56.7982	15.1208	Hovmantorp, Lessebo kommun	SE
+Torsholm	o	56.9418	12.5075	Vinberg, Falkenbergs kommun	SE
+Torsholm	o	56.9769	13.9735	Vittaryd, Ljungby kommun	SE
+Torsholm	o	57.3958	14.7400	Vallsjö, Sävsjö kommun	SE
+Torsholm	o	59.3196	16.6116	Stenkvista, Eskilstuna kommun	SE
+Torsholma	o	56.4959	13.9857	Hallaryd, Älmhults kommun	SE
+Torsholma	o	59.6356	18.1773	Frösunda, Vallentuna kommun	SE
+Torsholmen	o	58.1078	13.5740	Slöta, Falköpings kommun	SE
+Torsholmen	o	59.8408	14.4543	Hällefors kommun	SE
+Torshult	o	56.1374	12.6639	Allerum, Helsingborg kommun	SE
+Torshult	o	56.9898	15.9003	Kråksmåla, Nybro kommun	SE
+Torshult	o	57.0675	14.7510	Berg, Växjö kommun	SE
+Torshult	o	57.3649	16.3010	Kristdala, Oskarshamns kommun	SE
+Torshult	o	57.5240	16.4812	Misterhult, Oskarshamns kommun	SE
+Torshult	o	58.7059	15.0638	Godegård, Motala kommun	SE
+Torshultamåla	o	56.9937	15.8925	Kråksmåla, Nybro kommun	SE
+Torshultet	o	57.2752	13.0138	Mårdaklev, Svenljunga kommun	SE
+Torshyddan	o	59.6372	18.1671	Frösunda, Vallentuna kommun	SE
+Torshyttan	o	60.4350	16.3959	Torsåker, Hofors kommun	SE
+Torshäll	o	57.0646	14.7537	Berg, Växjö kommun	SE
+Torshäll	o	59.3180	18.4765	Värmdö kommun	SE
+Torshälla	o	56.5116	14.0523	Hallaryd, Älmhults kommun	SE
+Torshälla huvud	o	59.4578	16.4641	Torshälla, Eskilstuna kommun	SE
+Torshällatorp	o	59.2982	16.0762	Västermo, Eskilstuna kommun	SE
+Torshög	o	55.4083	13.2077	Gylle, Trelleborgs kommun	SE
+Torshög	o	56.9777	12.7078	Vessige, Falkenbergs kommun	SE
+Torshög	o	57.3188	12.8914	Mjöbäck, Svenljunga kommun	SE
+Torshög	o	58.4656	13.2838	Sävare, Lidköpings kommun	SE
+Torshögen	o	56.6637	14.9281	Väckelsång, Tingsryds kommun	SE
+Torsjö	o	55.4506	13.5444	Örsjö, Skurups kommun	SE
+Torsjö	o	56.1043	13.2908	Riseberga, Klippans kommun	SE
+Torsjö	o	56.5863	15.7062	Vissefjärda, Emmaboda kommun	SE
+Torsjö	o	56.5957	15.7549	Vissefjärda, Emmaboda kommun	SE
+Torsjö	o	56.7618	14.9229	Östra Torsås, Växjö kommun	SE
+Torsjö	o	56.9630	12.7039	Vessige, Falkenbergs kommun	SE
+Torsjö	o	57.1723	12.9178	Gunnarp, Falkenbergs kommun	SE
+Torsjö	o	57.6122	15.0061	Höreda, Eksjö kommun	SE
+Torsjö	o	57.6284	14.9917	Höreda, Eksjö kommun	SE
+Torsjö	o	58.3951	16.1551	Östra Ryd, Söderköpings kommun	SE
+Torsjö	o	58.8112	15.2395	Godegård, Motala kommun	SE
+Torsjö	o	58.9004	15.8709	Skedevi, Finspångs kommun	SE
+Torsjö gård	o	55.4496	13.5541	Solberga, Skurups kommun	SE
+Torsjödal	o	59.2035	17.5566	Södertälje, Nykvarns kommun	SE
+Torsjöhult	o	56.7876	14.9851	Östra Torsås, Växjö kommun	SE
+Torsjöhult	o	58.7662	14.3175	Älgarås, Töreboda kommun	SE
+Torsjöhöjden	o	59.6318	14.3976	Kroppa, Filipstads kommun	SE
+Torsjötorp	o	58.3843	16.1600	Östra Ryd, Söderköpings kommun	SE
+Torsjöåsen	o	60.9015	13.6814	Venjan, Mora kommun	SE
+Torskbråten	o	59.1078	18.4816	Ornö, Haninge kommun	SE
+Torskbäcken	o	59.7437	14.3704	Färnebo, Filipstads kommun	SE
+Torskebo	o	59.8601	16.6669	Norrby, Sala kommun	SE
+Torskebäcken	o	59.7333	14.3500	Filipstads kommun	SE
+Torsked	o	59.6853	13.6290	Älvsbacka, Karlstads kommun	SE
+Torskedtorpet	o	59.6889	13.6283	Älvsbacka, Karlstads kommun	SE
+Torskemåla	o	56.8907	15.9783	Bäckebo, Nybro kommun	SE
+Torsken	o	58.0167	11.4833	Tjörns kommun	SE
+Torskhålan	o	59.0135	11.4340	Skee, Strömstads kommun	SE
+Torskinge	o	57.1009	13.8285	Torskinge, Värnamo kommun	SE
+Torskinge	o	57.1119	13.8138	Torskinge, Värnamo kommun	SE
+Torskmossen	o	59.9359	16.6531	Sala kommun	SE
+Torskog	o	58.0337	12.1388	Västerlanda, Lilla Edets kommun	SE
+Torskojan	o	59.7669	17.4926	Västeråker, Uppsala kommun	SE
+Torskors	o	56.2167	15.6333	Karlskrona kommun	SE
+Torskors industriområde	o	56.2185	15.6433	Augerum, Karlskrona kommun	SE
+Torskrok	o	57.4019	14.9828	Näsby, Vetlanda kommun	SE
+Torskudden	o	58.1556	11.8583	Stenungsunds kommun	SE
+Torskvarn	o	57.6783	15.7911	Vimmerby kommun	SE
+Torskär	o	58.6666	16.3230	Krokek, Norrköpings kommun	SE
+Torslanda Hög	o	57.7302	11.7644	Torslanda, Göteborgs kommun	SE
+Torslehult	o	56.4362	13.7880	Visseltofta, Osby kommun	SE
+Torsliden	o	57.9078	16.0433	Hycklinge, Kinda kommun	SE
+Torslund	o	55.7392	13.4296	Hammarlunda, Eslövs kommun	SE
+Torslund	o	56.6693	12.9549	Snöstorp, Halmstads kommun	SE
+Torslund	o	56.7109	14.7578	Kalvsvik, Växjö kommun	SE
+Torslund	o	56.7337	14.9353	Östra Torsås, Växjö kommun	SE
+Torslund	o	56.7657	14.9332	Östra Torsås, Växjö kommun	SE
+Torslund	o	56.8105	15.1891	Hovmantorp, Lessebo kommun	SE
+Torslund	o	56.8775	14.9700	Hemmesjö, Växjö kommun	SE
+Torslund	o	56.8918	15.0892	Furuby, Växjö kommun	SE
+Torslund	o	57.0033	15.0736	Dädesjö, Växjö kommun	SE
+Torslund	o	57.0266	14.6405	Ör, Växjö kommun	SE
+Torslund	o	57.3443	14.0542	Åker, Vaggeryds kommun	SE
+Torslund	o	57.6221	14.9651	Höreda, Eksjö kommun	SE
+Torslund	o	57.6348	14.9163	Höreda, Eksjö kommun	SE
+Torslund	o	57.9540	12.8585	Ljur, Vårgårda kommun	SE
+Torslund	o	58.3553	15.1338	Högby, Mjölby kommun	SE
+Torslund	o	58.4224	13.2120	Lindärva, Lidköpings kommun	SE
+Torslund	o	58.5033	13.4180	Skälvum, Götene kommun	SE
+Torslund	o	58.5900	16.5095	Östra Stenby, Norrköpings kommun	SE
+Torslund	o	58.7289	14.1005	Fredsberg, Töreboda kommun	SE
+Torslund	o	59.2501	17.6631	Salem, Södertälje kommun	SE
+Torslund	o	59.5112	16.2167	Munktorp, Köpings kommun	SE
+Torslund	o	59.6633	15.5281	Västra Skedvi, Köpings kommun	SE
+Torslund	o	59.6905	17.8380	Odensala, Sigtuna kommun	SE
+Torslund	o	59.8015	17.3564	Hagby, Uppsala kommun	SE
+Torslund	o	59.8628	18.0612	Almunge, Uppsala kommun	SE
+Torslund	o	59.8952	17.7018	Vaksala, Uppsala kommun	SE
+Torslund	o	60.2991	18.2864	Börstil, Östhammars kommun	SE
+Torslund	o	61.9062	17.0331	Bergsjö, Nordanstigs kommun	SE
+Torslunda	o	56.6310	16.5175	Torslunda, Mörbylånga kommun	SE
+Torslunda	o	56.6879	15.7935	Örsjö, Nybro kommun	SE
+Torslunda	o	58.9106	16.8286	Husby-Oppunda, Nyköpings kommun	SE
+Torslunda	o	59.3042	16.6203	Stenkvista, Eskilstuna kommun	SE
+Torslunda	o	59.3552	17.6945	Sånga, Ekerö kommun	SE
+Torslunda	o	59.4917	17.9947	Täby kommun	SE
+Torslunda	o	59.6375	18.1742	Frösunda, Vallentuna kommun	SE
+Torslunda	o	59.6797	17.6907	Haga, Sigtuna kommun	SE
+Torslunda	o	59.7196	17.2723	Fröslunda, Enköpings kommun	SE
+Torslunda	o	59.7230	18.5332	Husby-Sjuhundra, Norrtälje kommun	SE
+Torslunda	o	59.7521	17.0474	Torstuna, Enköpings kommun	SE
+Torslunda	o	60.3115	17.4873	Tierp, Tierps kommun	SE
+Torslätt	o	55.4611	13.1221	Östra Grevie, Vellinge kommun	SE
+Torslätt	o	56.9581	12.4512	Stafsinge, Falkenbergs kommun	SE
+Torslöt	o	59.6999	17.8203	Knivsta kommun	SE
+Torsmo	o	61.2031	14.9546	Orsa kommun	SE
+Torsmobacken	o	59.5869	18.6285	Länna, Norrtälje kommun	SE
+Torsmogården	o	61.1970	14.9672	Orsa kommun	SE
+Torsmosse	o	58.5968	13.1697	Sunnersberg, Lidköpings kommun	SE
+Torsmossen	o	59.3381	15.1329	Örebro kommun	SE
+Torsmossen	o	59.5884	15.8894	Kolsva, Köpings kommun	SE
+Torsmosstorp	o	59.0300	15.8171	Västra Vingåker, Vingåkers kommun	SE
+Torsmyra	o	60.1692	17.5924	Vendel, Tierps kommun	SE
+Torsmyran	o	64.3190	20.8357	Nysätra, Robertsfors kommun	SE
+Torsmysten	o	58.8480	14.0318	Lyrestad, Mariestads kommun	SE
+Torsmålen	o	57.7523	15.5031	Rumskulla, Vimmerby kommun	SE
+Torsmålen	o	57.9223	15.1213	Torpa, Ydre kommun	SE
+Torsmålen	o	57.9848	15.2213	Asby, Ydre kommun	SE
+Torsne	o	60.0644	18.1769	Alunda, Östhammars kommun	SE
+Torsnäs	o	55.8962	13.1462	Torrlösa, Svalövs kommun	SE
+Torsnäs	o	56.7831	14.9061	Östra Torsås, Växjö kommun	SE
+Torsnäs	o	57.1551	13.3034	Södra Hestra, Gislaveds kommun	SE
+Torsnäs	o	58.2667	15.2325	Västra Harg, Mjölby kommun	SE
+Torsnäs	o	58.9755	18.1524	Muskö, Haninge kommun	SE
+Torsnäs	o	59.0489	18.3581	Ornö, Haninge kommun	SE
+Torsnäs	o	59.1990	12.2767	Sillerud, Årjängs kommun	SE
+Torsnäs	o	62.1050	16.6619	Hassela, Nordanstigs kommun	SE
+Torsred	o	58.2837	12.2604	Trollhättan kommun	SE
+Torsrum	o	56.9536	16.3912	Ålem, Mönsterås kommun	SE
+Torsryd	o	57.2898	15.0539	Korsberga, Vetlanda kommun	SE
+Torsstugan	o	57.3818	15.8189	Målilla, Hultsfreds kommun	SE
+Torsstugan	o	59.7211	12.0897	Järnskog, Eda kommun	SE
+Torssund	o	57.9123	15.8393	Horn, Kinda kommun	SE
+Torssvedjan	o	62.4215	16.5632	Stöde, Sundsvalls kommun	SE
+Torst-Oletorpet	o	58.5836	12.4717	Bolstad, Melleruds kommun	SE
+Torsta	o	57.0623	12.6430	Köinge, Falkenbergs kommun	SE
+Torsta	o	58.8233	16.7383	Nykyrka, Nyköpings kommun	SE
+Torsta	o	59.1623	15.3051	Ekeby, Kumla kommun	SE
+Torsta	o	59.5089	16.3336	Rytterne, Västerås kommun	SE
+Torsta	o	63.2490	14.5546	Ås, Krokoms kommun	SE
+Torstad	o	57.7819	12.6854	Töllsjö, Bollebygds kommun	SE
+Torstalycke	o	56.7323	14.7070	Kalvsvik, Växjö kommun	SE
+Torstamåla	o	56.7600	15.5950	Algutsboda, Emmaboda kommun	SE
+Torstane	o	58.4648	11.8806	Valbo-Ryr, Munkedals kommun	SE
+Torsteboda	o	56.2127	14.7024	Mörrum, Karlshamns kommun	SE
+Torstenboda	o	59.7314	18.8827	Frötuna, Norrtälje kommun	SE
+Torstensbyn	o	59.2251	12.7742	Kila, Säffle kommun	SE
+Torstensered	o	57.6167	13.2333	Tranemo kommun	SE
+Torstensgården	o	56.6473	13.8981	Hamneda, Ljungby kommun	SE
+Torstensgården	o	57.8572	12.9205	Vänga, Borås kommun	SE
+Torstensgården	o	58.2514	13.6832	Segerstad, Falköpings kommun	SE
+Torstensgården	o	58.3156	13.6222	Bolum, Falköpings kommun	SE
+Torstensgården	o	58.3362	12.7151	Bjärby, Grästorps kommun	SE
+Torstensgården	o	58.3795	13.2664	Synnerby, Skara kommun	SE
+Torstensgården	o	58.3803	13.0073	Järpås, Lidköpings kommun	SE
+Torstensgården	o	58.4179	13.1939	Norra Härene, Lidköpings kommun	SE
+Torstensgården	o	58.5471	13.5344	Kinne-Vedum, Götene kommun	SE
+Torstensmåla	o	56.4605	14.6470	Almundsryd, Tingsryds kommun	SE
+Torstensmåla	o	56.4628	14.5892	Härlunda, Älmhults kommun	SE
+Torstensred	o	57.5939	12.5498	Hyssna, Marks kommun	SE
+Torstensrud	o	59.0095	13.1454	Ölserud, Säffle kommun	SE
+Torstenstorp	o	58.4266	13.1997	Norra Härene, Lidköpings kommun	SE
+Torstenstorp	o	58.5537	14.2651	Beateberg, Töreboda kommun	SE
+Torstenstorp	o	58.7035	13.9248	Hassle, Mariestads kommun	SE
+Torstenstorp	o	59.0996	12.8772	Säffle kommun	SE
+Torstensäng	o	58.3968	12.1320	Lane-Ryr, Uddevalla kommun	SE
+Torsterud	o	59.1723	12.9356	Säffle kommun	SE
+Torstorp	o	56.3437	13.8708	Farstorp, Hässleholms kommun	SE
+Torstorp	o	56.9384	12.5874	Vinberg, Falkenbergs kommun	SE
+Torstorp	o	56.9614	12.7192	Abild, Falkenbergs kommun	SE
+Torstorp	o	57.1223	12.4587	Grimeton, Varbergs kommun	SE
+Torstorp	o	57.2473	12.3195	Veddige, Varbergs kommun	SE
+Torstorp	o	57.2852	13.6750	Anderstorp, Gislaveds kommun	SE
+Torstorp	o	57.3843	15.0008	Myresjö, Vetlanda kommun	SE
+Torstorp	o	57.4948	13.1291	Svenljunga kommun	SE
+Torstorp	o	57.6258	14.9859	Höreda, Eksjö kommun	SE
+Torstorp	o	57.8128	12.9801	Fristad, Borås kommun	SE
+Torstorp	o	57.8367	14.7845	Bälaryd, Aneby kommun	SE
+Torstorp	o	58.0041	14.4917	Gränna, Jönköpings kommun	SE
+Torstorp	o	58.0949	13.5670	Slöta, Falköpings kommun	SE
+Torstorp	o	58.2275	15.2662	Västra Harg, Mjölby kommun	SE
+Torstorp	o	58.2741	15.5182	Nykil, Linköpings kommun	SE
+Torstorp	o	58.2834	15.8573	Grebo, Åtvidabergs kommun	SE
+Torstorp	o	58.4253	16.2209	Östra Ryd, Söderköpings kommun	SE
+Torstorp	o	58.4609	15.7090	Rystad, Linköpings kommun	SE
+Torstorp	o	58.4807	16.2620	Drothem, Söderköpings kommun	SE
+Torstorp	o	58.4862	15.0526	Västra Stenby, Motala kommun	SE
+Torstorp	o	58.4959	14.0655	Götlunda, Skövde kommun	SE
+Torstorp	o	58.5122	12.3713	Brålanda, Vänersborgs kommun	SE
+Torstorp	o	58.5888	12.0768	Färgelanda kommun	SE
+Torstorp	o	58.6944	15.7363	Risinge, Finspångs kommun	SE
+Torstorp	o	58.7257	14.0991	Fredsberg, Töreboda kommun	SE
+Torstorp	o	58.7385	17.2279	Svärta, Nyköpings kommun	SE
+Torstorp	o	58.8484	12.0859	Dals-Ed kommun	SE
+Torstorp	o	58.9564	14.9030	Snavlunda, Askersunds kommun	SE
+Torstorp	o	59.3407	15.1290	Örebro kommun	SE
+Torstorp gård	o	57.1225	12.4488	Grimeton, Varbergs kommun	SE
+Torstorpet	o	58.0913	15.2175	Malexander, Boxholms kommun	SE
+Torstorpet	o	58.1469	12.2130	Fors, Trollhättan kommun	SE
+Torstorpet	o	59.2734	11.9300	Trankil, Årjängs kommun	SE
+Torstugan	o	58.1910	15.5783	Vårdnäs, Linköpings kommun	SE
+Torstugan	o	58.6781	16.3286	Krokek, Norrköpings kommun	SE
+Torstuna	o	59.7667	17.0833	Enköpings kommun	SE
+Torstunaby	o	59.7713	17.0870	Torstuna, Enköpings kommun	SE
+Torstäkten	o	60.8141	13.1315	Lima, Malung-Sälens kommun	SE
+Torstäva	o	56.1763	15.7175	Lösen, Karlskrona kommun	SE
+Torsudden	o	58.0696	15.0393	Blåvik, Boxholms kommun	SE
+Torsudden	o	59.7587	15.4129	Ramsberg, Lindesbergs kommun	SE
+Torsudder	o	58.0667	15.0333	Boxholms kommun	SE
+Torsvallen	o	60.6604	17.0580	Valbo, Gävle kommun	SE
+Torsvi	o	57.3151	13.0605	Östra Frölunda, Svenljunga kommun	SE
+Torsvi	o	58.8176	17.8683	Torö, Nynäshamns kommun	SE
+Torsvi gård	o	59.4894	17.3245	Torsvi, Enköpings kommun	SE
+Torsviby	o	59.4809	17.3494	Torsvi, Enköpings kommun	SE
+Torsvid	o	58.9513	14.0984	Amnehärad, Gullspångs kommun	SE
+Torsvik	o	55.3804	13.2774	Simlinge, Trelleborgs kommun	SE
+Torsvik	o	55.4381	13.5486	Skivarp, Skurups kommun	SE
+Torsvik	o	55.9120	13.1496	Torrlösa, Svalövs kommun	SE
+Torsvik	o	57.3836	13.7354	Åsenhöga, Gnosjö kommun	SE
+Torsvik	o	57.6030	13.0913	Sexdrega, Svenljunga kommun	SE
+Torsvik	o	57.6985	14.1696	Barnarp, Jönköpings kommun	SE
+Torsvik	o	57.9871	16.4781	Västra Ed, Västerviks kommun	SE
+Torsvik	o	58.3649	11.3472	Askum, Sotenäs kommun	SE
+Torsvik	o	59.0667	16.9269	Hyltinge, Flens kommun	SE
+Torsvik	o	59.3649	18.1201	Lidingö kommun	SE
+Torsvik	o	59.6768	17.6428	Haga, Sigtuna kommun	SE
+Torsvik	o	62.6335	17.9297	Härnösand, Härnösands kommun	SE
+Torsviken	o	58.6720	16.3294	Krokek, Norrköpings kommun	SE
+Torsäng	o	56.0874	14.1393	Fjälkestad, Kristianstads kommun	SE
+Torsäng	o	57.2617	12.5685	Karl Gustav, Varbergs kommun	SE
+Torsäng	o	57.3787	12.5343	Öxnevalla, Marks kommun	SE
+Torsäng	o	58.7919	14.8401	Askersund, Askersunds kommun	SE
+Torsäng	o	59.5913	12.8960	Brunskog, Arvika kommun	SE
+Torsäng	o	62.9647	15.1790	Sundsjö, Bräcke kommun	SE
+Torsängen	o	58.6248	13.1453	Otterstad, Lidköpings kommun	SE
+Torsängen	o	59.0893	16.6826	Mellösa, Flens kommun	SE
+Torsängen	o	59.9592	13.0796	Sunne kommun	SE
+Torsängsbodarna	o	63.0332	15.0869	Sundsjö, Bräcke kommun	SE
+Torsäter	o	58.6050	13.4427	Fullösa, Götene kommun	SE
+Torsätra	o	59.7827	17.3912	Hagby, Uppsala kommun	SE
+Torsättra	o	59.0941	17.3268	Vårdinge, Södertälje kommun	SE
+Torsättra	o	59.1479	17.4685	Turinge, Nykvarns kommun	SE
+Torsåker	o	59.1415	15.9054	Österåker, Vingåkers kommun	SE
+Torsåker	o	59.5510	17.9340	Hammarby, Upplands Väsby kommun	SE
+Torsåker	o	63.0667	17.7500	Kramfors kommun	SE
+Torsåker	o	63.8431	19.5121	Nordmaling, Nordmalings kommun	SE
+Torsåkra	o	57.9091	15.8448	Horn, Kinda kommun	SE
+Torsås	o	56.4125	16.0137	Torsås kommun	SE
+Torsås	o	56.4809	13.5959	Markaryd, Markaryds kommun	SE
+Torsås	o	56.7458	14.9384	Östra Torsås, Växjö kommun	SE
+Torsås	o	57.3155	12.8942	Mjöbäck, Svenljunga kommun	SE
+Torsås	o	57.7238	14.1703	Barnarp, Jönköpings kommun	SE
+Torsås	o	57.7702	13.3309	Ulricehamn, Ulricehamns kommun	SE
+Torsåsby	o	56.6920	14.5711	Västra Torsås, Alvesta kommun	SE
+Torsåsen	o	56.9283	12.3948	Morup, Falkenbergs kommun	SE
+Torsö	o	56.0000	14.6500	Sölvesborgs kommun	SE
+Torsö	o	56.5869	14.6401	Västra Torsås, Alvesta kommun	SE
+Torsö	o	57.6200	13.2395	Länghem, Tranemo kommun	SE
+Torsö läge	o	56.0065	14.6212	Mjällby, Sölvesborgs kommun	SE
+Törs	o	61.9215	16.4993	Bjuråker, Hudiksvalls kommun	SE
+Törsagården	o	58.0571	14.3398	Visingsö, Jönköpings kommun	SE
+Törsagården	o	58.3046	13.2020	Kvänum, Vara kommun	SE
+Törsagården	o	58.3618	12.6270	Sal, Grästorps kommun	SE
+Törsatorp	o	58.4776	13.9755	Locketorp, Skövde kommun	SE
+Törsatorp	o	58.4872	14.0719	Locketorp, Skövde kommun	SE
+Törsatorp	o	58.7160	14.1589	Töreboda kommun	SE
+Törsbo	o	56.5901	15.5028	Vissefjärda, Emmaboda kommun	SE
+Törsbo	o	56.6059	16.0336	Mortorp, Kalmar kommun	SE
+Törsbo	o	57.6649	14.5535	Barkeryd, Nässjö kommun	SE
+Törsbo kvarn	o	56.5976	15.4896	Långasjö, Emmaboda kommun	SE
+Törsbolund	o	57.6748	14.5591	Barkeryd, Nässjö kommun	SE
+Törsbyn	o	58.7524	12.4329	Holm, Melleruds kommun	SE
+Törserud	o	59.3538	13.8617	Väse, Karlstads kommun	SE
+Törsetorp	o	59.3830	15.3601	Glanshammar, Örebro kommun	SE
+Törsgården	o	58.1807	12.2364	Rommele, Trollhättan kommun	SE
+Törsjö	o	59.2023	15.1669	Mosjö, Örebro kommun	SE
+Törsrud	o	59.1179	12.5095	Edsleskog, Åmåls kommun	SE
+Törsta	o	58.7386	16.7631	Lunda, Nyköpings kommun	SE
+Törsta	o	63.1328	17.7382	Boteå, Sollefteå kommun	SE
+Törstabodarna	o	63.1870	17.9314	Boteå, Sollefteå kommun	SE
+Törstalund	o	58.7123	16.7574	Lunda, Nyköpings kommun	SE
+Törsthemmet	o	57.0164	14.2340	Rydaholm, Värnamo kommun	SE
+Törstorp	o	58.1092	12.2753	Ale-Skövde, Lilla Edets kommun	SE
+Törsängen	o	58.8720	11.9593	Dals-Ed kommun	SE
+Västra Torsebro	o	58.8739	16.4743	Björkvik, Katrineholms kommun	SE
+Västra Torserud	o	59.3237	12.9377	Borgvik, Grums kommun	SE
+Västra Torskbäcken	o	59.7731	15.4374	Ramsberg, Lindesbergs kommun	SE
+Västra Torsrud	o	58.4549	14.1439	Ransberg, Tibro kommun	SE
+Västra Torsås	o	56.7000	14.5667	Alvesta kommun	SE
+Västra Torsö	o	56.0059	14.6407	Mjällby, Sölvesborgs kommun	SE
+Östra Torsebro	o	58.8699	16.4874	Björkvik, Katrineholms kommun	SE
+Östra Torsrud	o	58.4476	14.2538	Ransberg, Tibro kommun	SE
+Östra Torsås	o	56.7333	14.9167	Växjö kommun	SE
+Östra Torsö	o	55.9979	14.6524	Mjällby, Sölvesborgs kommun	SE
+Övre Torsbacken	o	63.5330	18.5364	Björna, Örnsköldsviks kommun	SE
+Torsken kommun	o	69.3387	17.1055	Senja, Troms fylke	NO	208	Torsken
+Torsanpää	o	61.4696	29.0379	Imatra, Södra Karelen	FI
+Torsansalo	o	61.4562	29.1750	Imatra, Södra Karelen	FI
+Torsantaka	o	61.4955	28.9113	Imatra, Södra Karelen	FI
+Torsbjerg	o	55.1806	9.2906	Haderslev Kommune, Syddanmark	DK
+Torsby	o	60.0000	9.9667	Modum, Buskerud	NO
+Torsböle	o	60.1405	22.7861	Åboland-Turunmaa, Egentliga Finland	FI
+Torsböle	o	60.1554	23.6631	Raaseporin, Nyland	FI
+Torsdalen	o	61.3667	10.1017	Gausdal, Innlandet fylke	NO
+Torset	o	60.8333	8.6000	Hemsedal, Buskerud	NO
+Torset	o	63.2333	8.5833	Aure, Møre og Romsdal	NO
+Torsetnes	o	63.2500	8.5500	Aure, Møre og Romsdal	NO
+Torsholt	o	59.2726	9.7222	Siljan, Telemark fylke	NO
+Torshus	o	63.2667	9.7833	Orkland, Trøndelag fylke	NO
+Torshøj	o	57.3373	10.3080	Frederikshavn Kommune, Nordjylland	DK
+Torsland	o	58.6500	7.4333	Åseral, Agder fylke	NO
+Torslev	o	57.0743	9.4850	Jammerbugt Kommune, Nordjylland	DK
+Torsli	o	69.2000	17.6667	Senja, Troms fylke	NO
+Torslunde	o	54.6937	11.4903	Lolland Kommune, Själland	DK
+Torslunde	o	54.9230	11.0721	Lolland Kommune, Själland	DK
+Torslunde	o	55.6254	12.2540	Ishøj Kommune, Huvudstadsregionen	DK
+Torslunde	o	55.7110	11.4912	Holbæk Kommune, Själland	DK
+Torsnes	o	59.5167	5.8167	Vindafjord, Rogaland fylke	NO
+Torsnäs	o	61.4798	21.7171	Pori, Satakunta	FI		Tuorsniemi
+Torsrudgrenda	o	60.8169	9.5446	Sør-Aurdal, Innlandet fylke	NO
+Torstad	o	64.9000	11.3500	Nærøysund, Trøndelag fylke	NO
+Torsted	o	55.8321	9.8226	Horsens Kommune, Mittjylland	DK
+Torsted	o	56.2000	8.4167	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Torsted	o	56.9721	8.6176	Thisted Kommune, Nordjylland	DK
+Torsted Mølleby	o	56.8280	9.7019	Rebild Kommune, Nordjylland	DK
+Torsteinbu	o	59.4667	6.0500	Vindafjord, Rogaland fylke	NO
+Torsteinsvik	o	60.4917	4.9381	Øygarden, Vestland fylke	NO
+Torsthoved	o	54.8878	9.8888	Sønderborg Kommune, Syddanmark	DK
+Torstila	o	60.5485	22.5919	Egentliga Finland	FI
+Torstila	o	62.9163	22.0724	Vaasa, Österbotten	FI
+Torstinmäki	o	61.4356	23.0771	Lounais-Pirkanmaa, Birkaland	FI
+Torstrup	o	55.6774	8.5699	Varde Kommune, Syddanmark	DK
+Torstvet	o	59.0735	10.0467	Larvik, Vestfold fylke	NO
+Torstvetlia	o	59.0740	10.0503	Larvik, Vestfold fylke	NO
+Torsviken	o	60.1381	24.6201	Helsinki sub-region, Nyland	FI
+Torsvikvågen	o	66.2000	12.5500	Dønna, Nordland fylke	NO
+Torsvåg	o	70.2431	19.4966	Karlsøy, Troms fylke	NO
+Torsæter	o	60.9333	10.9667	Ringsaker, Innlandet fylke	NO
+Torsøy	o	59.0274	10.1493	Larvik, Vestfold fylke	NO
+Tørsbøl	o	54.9133	9.4935	Sønderborg Kommune, Syddanmark	DK
+Tørslev	o	55.8111	12.0235	Frederikssund Kommune, Huvudstadsregionen	DK
+Tørslev	o	56.5297	10.3449	Norddjurs Kommune, Mittjylland	DK
+Lilla Torstjärnet	v	58.9073	11.8708	Dals-Ed kommun	SE
+Tors vik	v	58.8425	14.9804	Hammar, Askersunds kommun	SE
+Torsbyfjärden	v	59.3360	18.4635	Värmdö kommun	SE
+Torsdagsviken	v	64.3478	21.4458	Lövånger, Skellefteå kommun	SE
+Torsfjärdsviken	v	64.3364	15.0344	Ström, Strömsunds kommun	SE
+Torsforsselet	v	63.4749	19.0286	Gideå, Örnsköldsviks kommun	SE
+Torshamnsviken	v	57.3815	15.0639	Bäckseda, Vetlanda kommun	SE
+Torshamnsviken	v	63.6651	20.2719	Umeå kommun	SE
+Torsjöhålet	v	63.7535	20.9335	Holmön, Umeå kommun	SE
+Torsjöviken	v	58.8864	15.8793	Skedevi, Finspångs kommun	SE
+Torsjöviken	v	58.8959	15.8688	Skedevi, Finspångs kommun	SE
+Torskbäckviken	v	59.7351	14.3445	Färnebo, Filipstads kommun	SE
+Torskedviken	v	59.6789	13.6254	Älvsbacka, Karlstads kommun	SE
+Torskehålet	v	58.6584	11.2510	Tanum, Tanums kommun	SE
+Torskviken	v	58.2597	17.0322	Gryt, Valdemarsviks kommun	SE
+Torskåsviken	v	60.3203	17.1289	Hedesunda, Gävle kommun	SE
+Torslandaviken	v	57.7065	11.7975	Göteborg, Göteborgs kommun	SE
+Torsnäsviken	v	58.9777	18.1526	Muskö, Haninge kommun	SE
+Torsnäsviken	v	59.2082	15.6508	Stora Mellösa, Örebro kommun	SE
+Torsnäsviken	v	60.5042	13.9681	Äppelbo, Vansbro kommun	SE
+Torsteflage	v	57.4510	16.6910	Misterhult, Oskarshamns kommun	SE
+Torstens vik	v	58.0146	11.5480	Klövedal, Tjörns kommun	SE
+Torstensvik	v	57.3180	12.1531	Frillesås, Kungsbacka kommun	SE
+Torstensviken	v	59.8553	15.5545	Skinnskatteberg, Skinnskattebergs kommun	SE
+Torstävaviken	v	56.1719	15.7170	Ramdala, Karlskrona kommun	SE
+Torsundet	v	62.3265	13.7565	Hede, Härjedalens kommun	SE
+Torsvik	v	56.9123	12.3945	Stafsinge, Falkenbergs kommun	SE
+Torsvik	v	57.6980	11.7402	Torslanda, Göteborgs kommun	SE
+Torsvik	v	57.8570	15.7932	Horn, Kinda kommun	SE
+Torsvikarna	v	58.3628	11.3448	Askum, Sotenäs kommun	SE
+Torsviken	v	58.1250	15.6896	Tjärstad, Kinda kommun	SE
+Torsviken	v	58.9585	17.9831	Ösmo, Nynäshamns kommun	SE
+Torsviken	v	59.3317	13.2595	Segerstad, Karlstads kommun	SE
+Torsviken	v	59.4697	16.1112	Munktorp, Köpings kommun	SE
+Torsviken	v	59.5184	11.8515	Töcksmark, Årjängs kommun	SE
+Torsviken	v	59.9806	12.7606	Gräsmark, Sunne kommun	SE
+Torsviken	v	61.3491	15.9343	Ovanåker, Ovanåkers kommun	SE
+Torsviken	v	64.0406	14.1926	Hotagen, Krokoms kommun	SE
+Torsviviken	v	59.4573	17.3989	Veckholm, Enköpings kommun	SE
+Torsviviken	v	59.4762	17.3723	Torsvi, Enköpings kommun	SE
+Torsängesviken	v	63.8170	20.5194	Sävar, Umeå kommun	SE
+Torsängsviken	v	59.3048	13.5703	Hammarö kommun	SE
+Torsängviken	v	62.9634	15.1751	Sundsjö, Bräcke kommun	SE
+Västra Torsviken	v	59.4081	18.6409	Värmdö kommun	SE
+Västra Torsöviken	v	56.0021	14.6292	Mjällby, Sölvesborgs kommun	SE
+Östra Torsviken	v	59.4080	18.6498	Värmdö kommun	SE
+Östra Torsöviken	v	55.9965	14.6557	Mjällby, Sölvesborgs kommun	SE

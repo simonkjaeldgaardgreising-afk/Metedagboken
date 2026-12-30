@@ -1,0 +1,57 @@
+Ilvesheim	T	49.4740	8.5674	Baden-Württemberg	DE	7667
+Ilva Mică	T	47.3167	24.6667	Bistrița-Năsăud	RO	3431
+Ilva Mare	T	47.3667	24.9000	Bistrița-Năsăud	RO	2574
+Ilvedatjärnbäcken	a	64.2246	19.5139	Degerfors, Vindelns kommun	SE
+Ilvedatjärnen	s	64.2438	19.5223	Degerfors, Vindelns kommun	SE
+Ilvertjärnen	s	57.5848	12.5938	Hyssna, Marks kommun	SE
+Ilvesbäcken	a	66.1769	23.2649	Hietaniemi, Övertorneå kommun	SE
+Ilvesoja	a	66.1763	23.2648	Hietaniemi, Övertorneå kommun	SE
+Ilvesoja	a	66.9015	23.6548	Övertorneå kommun	SE
+Ilvädersträsket	s	64.4167	20.1296	Burträsk, Skellefteå kommun	SE
+Ilvåstjärnen	s	62.9219	16.1870	Hällesjö, Bräcke kommun	SE
+Ilva	a	47.3167	24.6667		RO
+Ilvankajärvi	s	61.3101	23.8920	Tampere, Birkaland	FI
+Ilverdalstjørni	s	59.2765	7.7594	Fyresdal, Telemark fylke	NO
+Ilvesjoki	a	61.7551	23.9501	Tampere, Birkaland	FI
+Ilvesjoki	a	62.1771	26.0313	Jyväskylä, Mellersta Finland	FI
+Ilvesjoki	a	62.2533	24.7915	Keuruu, Mellersta Finland	FI
+Ilvesjoki	a	62.3977	22.8000	Seinäjoki, Södra Österbotten	FI
+Ilvesjärvi	s	61.8024	24.1594	Tampere, Birkaland	FI
+Ilvesjärvi	s	62.2497	24.7910	Keuruu, Mellersta Finland	FI
+Ilvesjärvi	s	62.2687	23.9955	Ylä-Pirkanmaa, Birkaland	FI
+Ilvesjärvi	s	62.7047	27.4762	Sisä-Savo, Landskapet Norra Savolax	FI
+Ilvesjärvi	s	64.5565	28.9890	Kajanaland	FI
+Ilveslammi	s	61.7478	24.0416	Tampere, Birkaland	FI
+Ilveslammit	s	61.5445	23.1373	Tampere, Birkaland	FI
+Ilveslammit	s	62.7522	24.3339	Järviseutu, Södra Österbotten	FI
+Ilveslammit	s	63.5462	29.6775	Pielisen Karjala, Norra Karelen	FI
+Ilveslampi	s	62.2471	24.7778	Keuruu, Mellersta Finland	FI
+Ilveslampi	s	62.2587	29.0992	Savonlinna, Södra Savolax	FI
+Ilveslampi	s	62.5666	27.0501	Sisä-Savo, Landskapet Norra Savolax	FI
+Ilveslampi	s	62.8709	27.4920	Kuopio, Landskapet Norra Savolax	FI
+Ilveslampi	s	62.9130	24.9217	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilveslampi	s	63.4575	29.9460	Pielisen Karjala, Norra Karelen	FI
+Ilveslampi	s	63.5125	26.6181	Ylä-Savo, Landskapet Norra Savolax	FI
+Ilvesoja	a	60.9310	23.6343	Egentliga Tavastland	FI
+Ilvespuro	a	62.6897	27.5097	Varkaus, Landskapet Norra Savolax	FI
+Ilvespuro	a	62.7607	24.3240	Järviseutu, Södra Österbotten	FI
+Ilvespuro	a	62.9148	24.8968	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Ilvespuro	a	63.4625	27.1249	Ylä-Savo, Landskapet Norra Savolax	FI
+Ilvespuro	a	63.5594	29.6947	Pielisen Karjala, Norra Karelen	FI
+Ilvespuro	a	63.6938	28.4656	Koillis-Savo, Landskapet Norra Savolax	FI
+Ilvespuro	a	64.6907	27.9528	Kehys-Kainuu, Kajanaland	FI
+Ilvessyvä	s	61.6720	26.5017	Joutsa, Mellersta Finland	FI
+Ilvetjørni	s	61.7809	8.7453	Lom, Innlandet fylke	NO
+Ilvollelva	a	63.0044	7.6942	Averøy, Møre og Romsdal	NO
+Ilvad	o	61.7833	15.7667	Ljusdals kommun	SE
+Ilvanbo	o	59.0528	15.3787	Sköllersta, Hallsbergs kommun	SE
+Ilves	o	60.8604	27.8909	Lappeenranta, Södra Karelen	FI
+Ilvesaho	o	62.6754	26.2588	Äänekoski, Mellersta Finland	FI
+Ilvesjoki	o	62.3478	22.7078	Seinäjoki, Södra Österbotten	FI
+Ilvesjärvi	o	62.7000	27.4667	Sisä-Savo, Landskapet Norra Savolax	FI
+Ilvesjärvi	o	64.5500	28.9667	Kehys-Kainuu, Kajanaland	FI
+Ilveskorpi	o	64.3826	25.0245	Raahe, Norra Österbotten	FI
+Ilvesoja	o	60.9243	23.6604	Egentliga Tavastland	FI
+Ilvesperä	o	62.2310	23.5038	Ylä-Pirkanmaa, Birkaland	FI
+Ilvessalo	o	62.2532	29.1227	Savonlinna, Södra Savolax	FI
+Ilvesvuori	o	61.4562	24.7129	Tampere, Birkaland	FI

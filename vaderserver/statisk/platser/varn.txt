@@ -1,0 +1,156 @@
+Värnamo	T	57.1943	14.0517	Värnamo kommun	SE	19061
+Varnhem	T	58.3833	13.6438	Skara kommun	SE	662
+Varna	T	43.2191	27.9102		BG	318737
+Varnāmkhvāst	T	32.3564	51.3787	Esfahan	IR	18700
+Varnsdorf	T	50.9115	14.6182	Ústí nad Labem Region	CZ	14645
+Varna	T	53.3798	60.9731	Tjeljabinsk	RU	9906
+Varniţa	T	46.8661	29.4664	Anenii Noi	MD	4000
+Varnavino	T	57.4017	45.0894	Nizjnij Novgorod	RU	3278
+Varnville	T	32.8504	-81.0793	South Carolina	US	2067
+Varna	T	46.7390	11.6375	Sydtyrolen	IT	1848
+Varnell	T	34.9012	-84.9738	Georgia	US	1790
+Varnávas	T	38.2236	23.9231	Attica	GR	1771
+Varna	T	44.6791	19.6515	Central Serbia	RS	1549
+Varnița	T	44.8068	25.9453	Prahova	RO	1092
+Varniai	T	55.7443	22.3725	Telšiai	LT	961
+Varnakesh	T	37.6559	47.4490	Östazarbaijan	IR	916
+Varnița	T	45.9713	26.9636	Vrancea	RO	589
+Varnamtown	T	33.9357	-78.2486	North Carolina	US	572
+Lill-Varnsträsket	s	66.0833	19.2833	Norrbotten	SE
+Lilla Varningen	s	66.6908	22.0730	Överkalix kommun	SE
+Varnan	a	59.3379	14.1411	Kristinehamn, Kristinehamns kommun	SE
+Varningen	s	66.6860	22.0842	Överkalix kommun	SE
+Varnloken	s	61.9922	14.1160	Sveg, Härjedalens kommun	SE
+Varnumsviken	s	59.3167	14.0684	Kristinehamn, Kristinehamns kommun	SE
+Varnömagen	s	59.0285	18.3827	Ornö, Haninge kommun	SE
+Värnasjön	s	57.8001	12.8320	Bredared, Borås kommun	SE
+Värnasjön	s	58.3093	15.9378	Värna, Åtvidabergs kommun	SE
+Värnaån	a	58.9565	16.4843	Lerbo, Katrineholms kommun	SE
+Värnbergssjön	s	59.8214	18.7919	Roslags-Bro, Norrtälje kommun	SE
+Värnbäcken	a	57.0629	12.5265	Dagsås, Varbergs kommun	SE
+Värnebodammen	s	58.9639	12.4129	Fröskog, Åmåls kommun	SE
+Värnen	s	57.3081	15.2686	Lemnhult, Vetlanda kommun	SE
+Värnforsdammen	s	57.4782	15.0278	Vetlanda kommun	SE
+Värnässjön	s	58.3408	15.9171	Bankekind, Linköpings kommun	SE
+Lake Varna	s	43.1903	27.8250	Varna	BG
+Varna-Devnya	a	43.2040	27.7944	Varna	BG
+Varnaitis	a	55.4541	22.7844	Raseiniai, Kaunas	LT
+Varnaka	a	55.0667	24.2716	Jonava, Kaunas	LT
+Varnakio Upalis	a	56.1366	21.9017	Skuodas, Klaipėda	LT
+Varnakė	a	55.2212	25.2326		LT
+Varnalaukis	a	55.4074	24.7416	Ukmergė, Vilnius	LT
+Varnalizdis	a	56.0332	24.6956	Biržai, Panevėžys	LT
+Varnaližis	a	55.1499	23.9885		LT
+Varnas	a	55.2507	22.5450	Tauragė	LT
+Varnaupis	a	55.9683	24.9067	Kupiškis, Panevėžys	LT
+Varnaviču Ezers	s	55.8216	27.2930	Krāslava Municipality	LV
+Varnelė	a	55.7237	22.3650	Telšiai	LT
+Varnelė	a	55.7670	22.4325	Telšiai	LT
+Varnensko Ezero	s	43.1911	27.8209	Varna	BG
+Varninė	a	55.9098	21.3787	Kretinga, Klaipėda	LT
+Varniškių Ežeras	s	54.9721	25.3827	Vilnius District Municipality, Vilnius	LT
+Varnobalis	a	55.4776	23.9094	Kėdainiai, Kaunas	LT
+Varntreskbekken	a	65.8229	14.2086	Hattfjelldal, Nordland fylke	NO
+Varnupis	a	54.7668	23.0780	Sakiai, Marijampolė	LT
+Varnupis	a	56.1532	24.8337	Biržai, Panevėžys	LT
+Varnupys	a	55.5662	25.3786	Anykščiai, Utena	LT
+Varnupė	a	55.1339	23.9780		LT
+Varnvatnet	s	65.7877	14.2798	Hattfjelldal, Nordland fylke	NO
+Varnė	a	55.4494	22.7829		LT
+Värngjutdiket	a	63.4999	23.2200	Jakobstadsregionen, Österbotten	FI
+Nedre Värnäs	o	60.4333	13.2500	Torsby kommun	SE
+Norra Värna	o	58.3204	15.9129	Värna, Åtvidabergs kommun	SE
+Södra Värna	o	58.3171	15.9139	Värna, Åtvidabergs kommun	SE
+Varnberga	o	59.2681	17.4678	Ytterenhörna, Södertälje kommun	SE
+Varnby	o	59.2667	17.4333	Södertälje kommun	SE
+Varneby	o	59.2706	17.4405	Ytterenhörna, Södertälje kommun	SE
+Varnebylund	o	59.2700	17.4540	Ytterenhörna, Södertälje kommun	SE
+Varnum	o	57.8167	13.1333	Borås	SE
+Varnumskulle	o	57.8167	13.1500	Ulricehamns kommun	SE
+Varnäs	o	56.1585	15.4584	Förkärla, Ronneby kommun	SE
+Varnäs	o	58.3271	14.9497	Väderstad, Mjölby kommun	SE
+Varnäs	o	59.6350	14.6089	Grythyttan, Hällefors kommun	SE
+Varnö	o	59.0306	18.3718	Ornö, Haninge kommun	SE
+Värn	o	59.6854	18.6265	Länna, Norrtälje kommun	SE
+Värn	o	59.9362	18.6557	Söderby-Karl, Norrtälje kommun	SE
+Värna	o	58.1492	15.7633	Tjärstad, Kinda kommun	SE
+Värna	o	58.3167	15.9167	Åtvidabergs kommun	SE
+Värna	o	58.9567	16.4806	Lerbo, Katrineholms kommun	SE
+Värnaby	o	56.5109	16.1301	Halltorp, Kalmar kommun	SE
+Värnagården	o	56.6901	16.0576	Sankt Sigfrid, Nybro kommun	SE
+Värnaholm	o	58.2040	16.1565	Gärdserum, Åtvidabergs kommun	SE
+Värnahult	o	57.8031	12.8328	Bredared, Borås kommun	SE
+Värnamo	o	57.1851	13.9921	Värnamo kommun	SE
+Värnamo	o	57.3704	16.2008	Kristdala, Oskarshamns kommun	SE
+Värnamo	o	57.4152	16.5270	Misterhult, Oskarshamns kommun	SE
+Värnamo	o	57.9552	15.7315	Västra Eneby, Kinda kommun	SE
+Värnamo	o	58.3158	15.9284	Värna, Åtvidabergs kommun	SE
+Värnamo	o	58.6639	13.1394	Otterstad, Lidköpings kommun	SE
+Värnamohorva	o	57.4110	16.5571	Misterhult, Oskarshamns kommun	SE
+Värnan	o	59.7548	18.3945	Rimbo, Norrtälje kommun	SE
+Värnan	o	60.6386	16.6342	Ovansjö, Sandvikens kommun	SE
+Värnanäs	o	56.4981	16.1499	Halltorp, Kalmar kommun	SE
+Värnanäs	o	57.1756	14.0990	Värnamo kommun	SE
+Värnanäs	o	58.7789	17.4931	Västerljung, Trosa kommun	SE
+Värnanäs	o	59.2601	14.0657	Varnum, Kristinehamns kommun	SE
+Värnarp	o	57.8226	15.1047	Västra Ryd, Ydre kommun	SE
+Värnarum	o	56.5160	16.1348	Halltorp, Kalmar kommun	SE
+Värnasjöhult	o	57.8004	12.8289	Bredared, Borås kommun	SE
+Värnberg	o	59.8244	18.7666	Roslags-Bro, Norrtälje kommun	SE
+Värnbo	o	59.5574	15.8959	Kolsva, Köpings kommun	SE
+Värnbo	o	59.5930	16.0445	Munktorp, Köpings kommun	SE
+Värnbo	o	59.8060	17.3689	Hagby, Uppsala kommun	SE
+Värnbo	o	59.8292	17.2175	Nysätra, Uppsala kommun	SE
+Värnbo	o	60.1536	15.3669	Norrbärke, Smedjebackens kommun	SE
+Värndal	o	59.8066	17.3535	Hagby, Uppsala kommun	SE
+Värne	o	57.5375	15.1030	Mellby, Eksjö kommun	SE
+Värnebo	o	58.9670	12.4009	Tisselskog, Bengtsfors kommun	SE
+Värnen	o	55.6207	13.4139	Gödelöv, Lunds kommun	SE
+Värnen	o	56.5043	13.0295	Laholm, Laholms kommun	SE
+Värneslätt	o	57.5361	15.0903	Mellby, Eksjö kommun	SE
+Värnet	o	58.6195	11.4795	Kville, Tanums kommun	SE
+Värnetorp	o	55.6684	13.1752	Uppåkra, Staffanstorps kommun	SE
+Värnforsen	o	57.4769	15.0293	Vetlanda kommun	SE
+Värnhem	o	55.3984	13.5544	Östra Vemmenhög, Skurups kommun	SE
+Värnhem	o	55.6050	13.0260	Malmö kommun	SE
+Värnhem	o	56.7689	15.8786	Madesjö, Nybro kommun	SE
+Värnhem	o	57.0877	14.9763	Drev, Växjö kommun	SE
+Värnhem	o	57.2038	15.1628	Nottebäck, Uppvidinge kommun	SE
+Värnhem	o	57.2932	14.8437	Fröderyd, Vetlanda kommun	SE
+Värnhem	o	57.4397	15.4228	Ökna, Vetlanda kommun	SE
+Värnhem	o	57.6210	18.2888	Visby, Gotland kommun	SE
+Värnhem	o	59.5593	15.4702	Fellingsbro, Lindesbergs kommun	SE
+Värningsvikstorp	o	59.3820	14.2984	Bjurtjärn, Storfors kommun	SE
+Värnkulla	o	56.7584	15.4894	Algutsboda, Emmaboda kommun	SE
+Värnlund	o	58.8815	16.6777	Vrena, Nyköpings kommun	SE
+Värns	o	63.0287	18.3897	Vibyggerå, Kramfors kommun	SE
+Värnsberg	o	58.5628	15.9375	Kimstad, Norrköpings kommun	SE
+Värnsborg	o	56.6404	14.0279	Pjätteryd, Älmhults kommun	SE
+Värnsborg	o	57.9895	15.6114	Kisa, Kinda kommun	SE
+Värnsborg	o	58.2011	14.6223	Ödeshög, Ödeshögs kommun	SE
+Värnsborg	o	59.1370	15.9808	Österåker, Vingåkers kommun	SE
+Värnsta	o	59.0803	14.9095	Viby, Hallsbergs kommun	SE
+Värnsta	o	59.5677	17.2716	Lillkyrka, Enköpings kommun	SE
+Värntofta	o	55.3920	13.3927	Källstorp, Trelleborgs kommun	SE
+Värntorp	o	59.7260	16.1603	Sura, Surahammars kommun	SE
+Värntorp	o	59.8063	16.4376	Haraker, Västerås kommun	SE
+Värntorpet	o	58.3099	15.9255	Värna, Åtvidabergs kommun	SE
+Värnvik	o	57.8278	14.3679	Svarttorp, Jönköpings kommun	SE
+Värnäs	o	57.1831	14.5451	Hjälmseryd, Sävsjö kommun	SE
+Värnäs	o	58.3325	15.9319	Värna, Åtvidabergs kommun	SE
+Värnäs	o	60.4318	13.2470	Norra Ny, Torsby kommun	SE
+Värnäs-Tväråssätern	o	60.4564	13.3801	Norra Ny, Torsby kommun	SE
+Värnäsmon	o	60.4230	13.2542	Norra Ny, Torsby kommun	SE
+Värnås	o	58.5699	12.0202	Färgelanda kommun	SE
+Vårnäs	o	59.0061	15.9157	Västra Vingåker, Vingåkers kommun	SE
+Övre Värnäs	o	60.4352	13.2441	Norra Ny, Torsby kommun	SE
+Varnæs	o	55.0136	9.5686	Aabenraa Kommune, Syddanmark	DK
+Värnå	o	63.5943	23.0902	Jakobstadsregionen, Österbotten	FI		Värnum
+Vårnäs	o	60.0667	24.4833	Helsinki sub-region, Nyland	FI
+Varnumsviken	v	59.3259	14.0745	Kristinehamn, Kristinehamns kommun	SE
+Varnässundet	v	59.6315	14.6079	Grythyttan, Hällefors kommun	SE
+Varnöfladen	v	59.0122	18.3872	Ornö, Haninge kommun	SE
+Värnevik	v	57.7766	18.9501	Hellvi, Gotland kommun	SE
+Värnsviken	v	59.6375	18.9047	Blidö, Norrtälje kommun	SE
+Värnsviken	v	63.0330	18.3991	Vibyggerå, Kramfors kommun	SE
+Värnviken	v	60.3782	17.0820	Hedesunda, Gävle kommun	SE

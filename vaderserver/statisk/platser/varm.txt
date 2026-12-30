@@ -1,0 +1,134 @@
+Värmeln	S	59.5710	12.8831	flera kommuner	SE
+Värmlandsbro	T	59.1838	13.0197	Säffle kommun	SE
+Varmahang	T	34.7952	46.8856	Kurdistan	IR	1125
+Varmo	T	45.8863	12.9901	Friuli Venezia Giulia	IT	709
+Varmatān	T	36.4945	52.5651	Mazandaran	IR	515
+Lilla Värmeln	s	59.4191	12.9223	Gillberga, Grums kommun	SE
+Lilla Värmeln	s	59.4220	12.8687	Gillberga, Säffle kommun	SE
+Lilla Värmen	s	57.1948	14.5537	Hjälmseryd, Sävsjö kommun	SE
+Lilla Värmgöl	s	58.0497	16.2247	Överum, Västerviks kommun	SE
+Stora Värmen	s	57.1938	14.5519	Hjälmseryd, Sävsjö kommun	SE
+Stora Värmgöl	s	58.0458	16.2244	Överum, Västerviks kommun	SE
+Varmastabäcken	a	60.4256	13.1315	Norra Ny, Torsby kommun	SE
+Varmbladstjärnen	s	65.3723	16.7627	Stensele, Storumans kommun	SE
+Varmsätrabäcken	a	59.8620	16.7212	Norrby, Sala kommun	SE
+Varmtjärnen	s	65.2189	20.3749	Jörn, Skellefteå kommun	SE
+Varmtjärnen	s	65.5425	17.9388	Sorsele kommun	SE
+Varmvattensjön	s	67.0139	21.0832	Gällivare kommun	SE
+Varmvattsbäcken	a	64.0968	20.0057	Umeå kommun	SE
+Varmvattssjön	s	64.0774	20.0471	Umeå kommun	SE
+Varmängestjärnen	s	64.5853	20.2581	Burträsk, Skellefteå kommun	SE
+Värmanet	a	56.2154	14.4434	Näsum, Bromölla kommun	SE
+Värmasjön	s	56.2904	15.6668	Rödeby, Karlskrona kommun	SE
+Värmdalen	s	60.9572	15.2313	Boda, Rättviks kommun	SE
+Värmdalstjärnen	s	60.9572	15.2407	Rättvik, Rättviks kommun	SE
+Värmderåsbäcken	a	61.3433	15.0517	Orsa kommun	SE
+Värmderåssjön	s	61.3586	15.0228	Orsa kommun	SE
+Värmen	s	57.2000	14.5667		SE
+Värmlandshålet	s	63.6870	20.3916	Umeå kommun	SE
+Värmlandsströmmen	a	61.7202	14.9607	Hamra, Ljusdals kommun	SE
+Värmlången	s	58.1048	15.3454	Ulrika, Linköpings kommun	SE
+Värmseln	s	59.4468	12.7761	Stavnäs, Arvika kommun	SE
+Värmsjöbäcken	a	59.6073	15.3100	Lindesberg, Lindesbergs kommun	SE
+Värmsjön	s	59.6235	15.3039	Lindesberg, Lindesbergs kommun	SE
+Värmslan	s	57.7455	16.3949	Gladhammar, Västerviks kommun	SE
+Värmullen	s	60.0370	13.6759	Hagfors kommun	SE
+Värmullen	s	60.0549	13.6569	Hagfors kommun	SE
+Värmunderydsdammen	s	57.4829	15.0248	Vetlanda kommun	SE
+Värmyrbäcken	a	63.4039	18.9395	Arnäs, Örnsköldsviks kommun	SE
+Värmån	a	58.8000	15.7833	Östergötland	SE
+Vårmtjärnen	s	59.8088	15.2159	Ramsberg, Lindesbergs kommun	SE
+Varmajoki	a	61.8624	25.8566	Joutsa, Mellersta Finland	FI
+Varmalampi	s	61.8715	25.9017	Joutsa, Mellersta Finland	FI
+Varmalampi	s	66.6744	26.9699	Itä-Lappi, Lappland	FI
+Varmavatnet	s	60.4948	5.6573	Osterøy, Vestland fylke	NO
+Varmbekken	a	62.3615	10.9166	Tolga, Innlandet fylke	NO
+Varmbekken	a	69.0149	18.6319	Målselv, Troms fylke	NO
+Varmbubekken	a	63.2892	10.2487	Melhus, Trøndelag fylke	NO
+Varmedalstjønna	s	59.1546	7.7470	Fyresdal, Telemark fylke	NO
+Varmekrotjørna	s	59.4495	6.3225	Suldal, Rogaland fylke	NO
+Varmekrotjørni	s	59.6141	8.0483	Vinje, Telemark fylke	NO
+Varmekråtjørna	s	58.8329	5.9579	Sandnes, Rogaland fylke	NO
+Varmekråtjørna	s	59.5256	6.2190	Suldal, Rogaland fylke	NO
+Varmelvvatnet	s	70.4256	23.7248	Hammerfest, Finnmark fylke	NO
+Varmetjønn	s	58.1249	7.5988	Kristiansand, Agder fylke	NO
+Varmetjørni	s	60.7735	5.6308	Alver, Vestland fylke	NO
+Varmhullvatnet	s	69.7451	30.2373	Sør-Varanger, Finnmark fylke	NO
+Varmikė	a	55.7156	22.6643	Kelmė, Šiauliai	LT
+Varmlandstjørni	s	62.0419	8.9188	Lesja, Innlandet fylke	NO
+Varmoelva	a	68.5376	16.4967	Tjeldsund, Troms fylke	NO
+Varmsbekken	a	61.8263	11.7662	Engerdal, Innlandet fylke	NO
+Varmvatnet	s	66.7931	13.7894	Meløy, Nordland fylke	NO
+Varmåni	a	60.7573	5.6296	Alver, Vestland fylke	NO
+Varmė	a	55.7906	22.7250	Kelmė, Šiauliai	LT
+Vārme	a	56.8899	22.1342	Kuldīga Municipality	LV
+Södra Värmanshult	o	56.4100	15.1441	Backaryd, Ronneby kommun	SE
+Varmanshuvud	o	57.1166	12.5828	Rolfstorp, Varbergs kommun	SE
+Varmlösa	o	55.4755	13.6310	Katslösa, Skurups kommun	SE
+Varmskär	o	60.3532	18.5321	Gräsö, Östhammars kommun	SE
+Varmsätra	o	59.8718	16.7209	Norrby, Sala kommun	SE
+Varmvattnet	o	64.0741	20.0653	Umeå kommun	SE
+Varmvattnet	o	64.0882	20.0181	Umeå kommun	SE
+Värma	o	58.9684	16.9194	Ripsa, Nyköpings kommun	SE
+Värmagården	o	58.2555	13.8881	Ljunghem, Skövde kommun	SE
+Värmagården	o	58.3156	13.7816	Sjogerstad, Skövde kommun	SE
+Värmagården	o	58.5098	13.3904	Skälvum, Götene kommun	SE
+Värmagården	o	58.5852	13.4637	Fullösa, Götene kommun	SE
+Värmanshult	o	56.4225	15.1249	Backaryd, Ronneby kommun	SE
+Värmanshult	o	56.4261	14.2437	Örkened, Osby kommun	SE
+Värmanshult	o	56.7629	14.3251	Vislanda, Alvesta kommun	SE
+Värmansmåla	o	56.3297	15.1445	Bräkne-Hoby, Ronneby kommun	SE
+Värmansnäs	o	56.2863	15.3823	Hjortsberga, Ronneby kommun	SE
+Värmbol	o	58.9903	16.1608	Östra Vingåker, Katrineholms kommun	SE
+Värmbron	o	57.1876	14.5844	Hjälmseryd, Sävsjö kommun	SE
+Värmdövik	o	59.3070	18.5065	Värmdö kommun	SE
+Värmegården	o	58.5271	13.0127	Örslösa, Lidköpings kommun	SE
+Värmekullen	o	56.2602	15.7051	Augerum, Karlskrona kommun	SE
+Värmelsjö	o	59.4197	12.9311	Värmskog, Grums kommun	SE
+Värmerud	o	59.3776	12.9389	Borgvik, Grums kommun	SE
+Värmes hage	o	58.2112	12.4042	Väne-Åsaka, Trollhättan kommun	SE
+Värmeshult	o	57.1090	14.2693	Gällaryd, Värnamo kommun	SE
+Värmesundet	o	59.1129	12.3544	Laxarby, Bengtsfors kommun	SE
+Värmland	o	55.5722	13.6044	Blentarp, Sjöbo kommun	SE
+Värmland	o	56.8553	12.7289	Asige, Falkenbergs kommun	SE
+Värmland	o	60.8350	16.5053	Ockelbo kommun	SE
+Värmland	o	65.0959	16.8411	Stensele, Storumans kommun	SE
+Värmlands	o	62.2438	16.8096	Attmar, Sundsvalls kommun	SE
+Värmlands Bro	o	59.1814	13.0155	Säffle kommun	SE
+Värmlands Säby	o	59.0912	14.1466	Visnum, Kristinehamns kommun	SE
+Värmlandsbro	o	58.9622	11.2082	Skee, Strömstads kommun	SE
+Värmlandsgården	o	60.0506	13.8662	Gustav Adolf, Hagfors kommun	SE
+Värmlandsstugan	o	58.7655	16.2484	Simonstorp, Norrköpings kommun	SE
+Värmlandstorp	o	60.1662	18.2401	Hökhuvud, Östhammars kommun	SE
+Värmon	o	63.3489	14.1783	Alsen, Krokoms kommun	SE
+Värmsjö	o	56.8748	13.9027	Berga, Ljungby kommun	SE
+Värmskog	o	59.4535	12.9079	Värmskog, Grums kommun	SE
+Värmskog	o	66.1120	23.3126	Hietaniemi, Övertorneå kommun	SE
+Värmskogen	o	59.7617	15.1219	Linde, Lindesbergs kommun	SE
+Värmstugan	o	58.9345	16.5148	Lerbo, Katrineholms kommun	SE
+Värmunderyd	o	57.4838	15.0183	Vetlanda kommun	SE
+Värmvik	o	57.8506	16.5053	Gamleby, Västerviks kommun	SE
+Värmvikssund	o	57.8515	16.4891	Gamleby, Västerviks kommun	SE
+Värmö	o	55.8748	13.0325	Billeberga, Svalövs kommun	SE
+Vårmyrbäcken	o	63.5977	17.5868	Anundsjö, Örnsköldsviks kommun	SE
+Varmark	o	55.4469	9.6078	Kolding Kommune, Syddanmark	DK
+Varming	o	55.3160	8.8565	Esbjerg Kommune, Syddanmark	DK
+Varminglund	o	55.2864	8.8954	Esbjerg Kommune, Syddanmark	DK
+Varmo	o	61.9402	29.9363	Keski-Karjala, Norra Karelen	FI
+Värminmäki	o	61.7235	23.6244	Tampere, Birkaland	FI
+Värmälä	o	60.6724	23.2309	Egentliga Finland	FI
+Lilla Värmlandsviken	v	57.8391	16.5328	Lofta, Västerviks kommun	SE
+Stora Värmlandsviken	v	57.8419	16.5317	Lofta, Västerviks kommun	SE
+Varma vrå	v	57.3846	15.2025	Alseda, Vetlanda kommun	SE
+Varmviken	v	63.2808	14.3246	Rödön, Krokoms kommun	SE
+Värmansviken	v	56.3761	15.5186	Fridlevstad, Karlskrona kommun	SE
+Värmaviken	v	58.8253	15.8076	Risinge, Finspångs kommun	SE
+Värmaviken	v	58.9700	16.9500	Ripsa, Nyköpings kommun	SE
+Värmeströmmen	v	58.3722	12.6398	Sal, Grästorps kommun	SE
+Värmesundet	v	59.1153	12.3577	Laxarby, Bengtsfors kommun	SE
+Värmskog-sundet	v	59.4584	12.9321	Värmskog, Grums kommun	SE
+Värmvik	v	58.2787	16.3680	Ringarum, Valdemarsviks kommun	SE
+Värmviken	v	58.8253	15.7823	Regna, Finspångs kommun	SE
+Värmvikssundet	v	57.8476	16.4944	Gamleby, Västerviks kommun	SE
+Västra Värmviken	v	59.0074	14.0278	Amnehärad, Gullspångs kommun	SE
+Östra Värmviken	v	59.0079	14.0306	Amnehärad, Gullspångs kommun	SE

@@ -1,0 +1,68 @@
+Axstedt	T	53.3547	8.7749	Niedersachsen	DE	1182
+Axsjöbäcken	a	58.5926	15.5618	Stjärnorp, Linköpings kommun	SE
+Axsjöbäcken	a	59.1280	14.5847	Nysund, Degerfors kommun	SE
+Axsjöbäcken	a	60.4185	16.7923	Hedesunda, Gävle kommun	SE
+Axsjön	s	57.0838	13.5349	Kållerstad, Gislaveds kommun	SE
+Axsjön	s	57.7088	16.3467	Hallingeberg, Västerviks kommun	SE
+Axsjön	s	57.8395	15.3746	Norra Vi, Ydre kommun	SE
+Axsjön	s	57.8755	15.9558	Hycklinge, Kinda kommun	SE
+Axsjön	s	57.9396	13.1031	Molla, Herrljunga kommun	SE
+Axsjön	s	57.9651	15.7112	Västra Eneby, Kinda kommun	SE
+Axsjön	s	58.0397	15.2721	Malexander, Boxholms kommun	SE
+Axsjön	s	58.0420	15.3362	Malexander, Boxholms kommun	SE
+Axsjön	s	58.1200	15.3758	Ulrika, Linköpings kommun	SE
+Axsjön	s	58.1263	16.3165	Hannäs, Åtvidabergs kommun	SE
+Axsjön	s	58.1702	15.8210	Kättilstad, Kinda kommun	SE
+Axsjön	s	58.1818	16.4231	Tryserum, Valdemarsviks kommun	SE
+Axsjön	s	58.2292	15.9458	Åtvid, Åtvidabergs kommun	SE
+Axsjön	s	58.2402	16.0547	Björsäter, Åtvidabergs kommun	SE
+Axsjön	s	58.3248	16.1897	Björsäter, Åtvidabergs kommun	SE
+Axsjön	s	58.3601	16.5075	Ringarum, Valdemarsviks kommun	SE
+Axsjön	s	58.5891	15.7329	Vånga, Norrköpings kommun	SE
+Axsjön	s	58.5897	15.5619	Stjärnorp, Linköpings kommun	SE
+Axsjön	s	58.6814	15.7749	Risinge, Finspångs kommun	SE
+Axsjön	s	58.7163	15.8604	Risinge, Finspångs kommun	SE
+Axsjön	s	58.8115	15.3138	Godegård, Motala kommun	SE
+Axsjön	s	58.8359	14.8846	Askersund, Askersunds kommun	SE
+Axsjön	s	58.8994	16.0053	Skedevi, Finspångs kommun	SE
+Axsjön	s	58.9107	15.8113	Skedevi, Finspångs kommun	SE
+Axsjön	s	58.9191	15.1877	Lerbäck, Askersunds kommun	SE
+Axsjön	s	59.0086	17.1569	Björnlunda, Gnesta kommun	SE
+Axsjön	s	59.0572	16.7835	Helgesta, Flens kommun	SE
+Axsjön	s	59.1322	17.3059	Frustuna, Gnesta kommun	SE
+Axsjön	s	59.1468	16.5782	Mellösa, Flens kommun	SE
+Axsjön	s	59.1473	17.2568	Gåsinge-Dillnäs, Gnesta kommun	SE
+Axsjön	s	59.1602	16.9346	Gryt, Gnesta kommun	SE
+Axsjön	s	59.1680	17.1514	Gåsinge-Dillnäs, Gnesta kommun	SE
+Axsjön	s	59.1893	16.9846	Gryt, Gnesta kommun	SE
+Axsjön	s	59.1906	16.9301	Gryt, Gnesta kommun	SE
+Axsjön	s	59.9291	16.9513	Vittinge, Heby kommun	SE
+Axsjön	s	59.9596	17.0584	Vittinge, Heby kommun	SE
+Axsjön	s	60.0011	17.1311	Vittinge, Heby kommun	SE
+Axsjön	s	60.4252	16.7910	Hedesunda, Gävle kommun	SE
+Axsjöränniln	a	59.1879	16.9187	Dunker, Flens kommun	SE
+Axsjöströmmen	a	59.1510	17.2569	Gåsinge-Dillnäs, Gnesta kommun	SE
+Lilla Axsjön	s	58.0331	16.0517	Dalhem, Västerviks kommun	SE
+Lilla Axsjön	s	58.9500	15.1263	Lerbäck, Askersunds kommun	SE
+Lilla Axsjön	s	59.3216	14.8599	Tysslinge, Örebro kommun	SE
+Norra Axsjön	s	59.1532	14.5873	Kvistbro, Lekebergs kommun	SE
+Stora Axsjön	s	58.0379	16.0361	Dalhem, Västerviks kommun	SE
+Stora Axsjön	s	58.9472	15.1034	Lerbäck, Askersunds kommun	SE
+Stora Axsjön	s	59.3276	14.8629	Tysslinge, Örebro kommun	SE
+Södra Axsjön	s	59.1499	14.5761	Kvistbro, Lekebergs kommun	SE
+Axsjö	o	58.8297	14.8861	Askersund, Askersunds kommun	SE
+Axsjö	o	59.9258	16.9559	Vittinge, Heby kommun	SE
+Axsjöboda	o	59.3169	14.8971	Tysslinge, Örebro kommun	SE
+Axsjöbäck	o	58.1888	16.4272	Tryserum, Valdemarsviks kommun	SE
+Axsjödal	o	57.9389	13.0800	Molla, Herrljunga kommun	SE
+Axsjöfallet	o	58.9502	15.1193	Lerbäck, Askersunds kommun	SE
+Axsjöfallet	o	59.3261	14.8913	Tysslinge, Örebro kommun	SE
+Axsjöhult	o	58.0439	15.3329	Malexander, Boxholms kommun	SE
+Axsjöliden	o	59.0077	17.1594	Björnlunda, Gnesta kommun	SE
+Axsjölund	o	59.1651	14.6057	Kvistbro, Lekebergs kommun	SE
+Axsjön	o	58.5876	15.7363	Vånga, Norrköpings kommun	SE
+Axsjötorpet	o	57.0853	13.5402	Kållerstad, Gislaveds kommun	SE
+Axsjötorpet	o	58.9474	15.1256	Lerbäck, Askersunds kommun	SE
+Axsjövik	o	58.8972	16.0026	Skedevi, Finspångs kommun	SE
+Axstad	o	58.3470	15.0562	Högby, Mjölby kommun	SE
+Axsjöviken	v	59.1628	14.6045	Kvistbro, Lekebergs kommun	SE

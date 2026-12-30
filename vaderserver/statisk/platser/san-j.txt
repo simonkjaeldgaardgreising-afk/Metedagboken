@@ -1,0 +1,822 @@
+San Jose	T	37.3394	-121.8950	Kalifornien	US	997368
+San Juan	T	18.4663	-66.1057		PR	418140
+San Jose del Monte	T	14.8139	121.0453	Centrala Luzon	PH	357828
+San José	T	9.9339	-84.0849		CR	335007
+San Juan de los Morros	T	9.9125	-67.3540	Guárico	VE	160868
+San Juan Bautista Tuxtepec	T	18.0883	-96.1253	Oaxaca	MX	159452	Tuxtepec
+San Jose	T	12.3528	121.0676	Mimaropa	PH	143495
+San Juan del Río	T	20.3890	-99.9964	Querétaro Arteaga	MX	138878
+San Juan Sacatepéquez	T	14.7189	-90.6442	Guatemala	GT	136886
+San José del Cabo	T	23.0541	-109.7037	Baja California Sur	MX	136285
+San Juan	T	14.5641	121.1343	Calabarzon	PH	135535
+San Juan	T	14.6000	121.0333	National Capital Region	PH	134312
+San Juan	T	-31.5373	-68.5257		AR	109123
+San Justo	T	-34.6811	-58.5638	Buenos Aires	AR	105274
+San Juan Bautista	T	11.0124	-63.9441	Nueva Esparta	VE	90387
+San José de Guanipa	T	8.8872	-64.1651	Anzoátegui	VE	83092
+San José Pinula	T	14.5460	-90.4129	Guatemala	GT	79844
+San Juan	T	-3.7761	-73.2814	Loreto	PE	78153
+San Juan de la Maguana	T	18.8064	-71.2263	San Juan	DO	72950
+San Joaquín	T	10.2606	-67.7935	Carabobo	VE	69894
+San José de las Lajas	T	22.9612	-82.1515	Provincia Mayabeque	CU	54847
+San Josecito	T	7.6611	-72.2201	Táchira	VE	54669
+San José del Guaviare	T	2.5680	-72.6397	Guaviare	CO	52815
+San Juan de los Lagos	T	21.2489	-102.3304	Jalisco	MX	48684
+San Jacinto	T	33.7839	-116.9586	Kalifornien	US	46951
+San Javier	T	-35.5952	-71.7292	Maule Region	CL	40189
+San Juan del Cesar	T	10.7711	-73.0031	La Guajira	CO	40069
+San José del Castillo	T	20.5117	-103.2369	Jalisco	MX	39246
+San José de los Cerrillos	T	-24.8971	-65.4844	Salta	AR	37950
+San Jerónimo Cuatro Vientos	T	19.2931	-98.8417	Mexiko	MX	36778
+San Juan	T	26.1892	-98.1553	Texas	US	36556
+San Juan Capistrano	T	33.5017	-117.6625	Kalifornien	US	36454
+San José de Mayo	T	-34.3390	-56.7134	San José	UY	35883
+San Jose	T	13.3500	123.5500	Bikolregionen	PH	35768
+San José de Metán	T	-25.4971	-64.9711	Salta	AR	34601
+San Juan Nepomuceno	T	9.9516	-75.0820	Bolívar	CO	34110
+San Javier	T	37.8063	-0.8374	Murcia	ES	31432
+San José	T	10.9519	-85.1357	Alajuela	CR	31430
+San José Guadalupe Otzacatipan	T	19.3447	-99.5919	Mexiko	MX	31299
+San Jose	T	10.1800	125.5683	Caraga	PH	26735
+San Jerónimo Chicahualco	T	19.2814	-99.5944	Mexiko	MX	26281
+San Juan	T	9.9619	-84.0788	San José	CR	26047
+San Juan Ixtayopan	T	19.2319	-98.9987	Mexico City	MX	24120
+San Jacinto	T	9.8277	-75.1217	Bolívar	CO	23576
+San José Iturbide	T	21.0002	-100.3858	Guanajuato	MX	23471
+San Jorge Pueblo Nuevo	T	19.2542	-99.6278	Mexiko	MX	23107
+San José del Valle	T	20.7638	-105.2281	Nayarit	MX	22541
+San José de Barlovento	T	10.3012	-65.9905	Miranda	VE	22352
+San Justo	T	-30.7899	-60.5928	Santa Fe	AR	21809
+San José de Ocoa	T	18.5468	-70.5069		DO	21148
+San Juan de Aznalfarache	T	37.3581	-6.0373	Andalusien	ES	20779
+San Juan de Urabá	T	8.7592	-76.5297	Antioquia	CO	19992
+San Juan Zitlaltepec	T	19.8103	-99.1473	Mexiko	MX	19600
+San José de Colinas	T	15.0410	-88.3019	Santa Bárbara Department	HN	18791
+San José de los Olvera	T	20.5526	-100.4151	Querétaro Arteaga	MX	18406
+San José del Quince	T	20.5417	-103.2842	Jalisco	MX	17669
+San Jorge	T	-31.8971	-61.8599	Santa Fe	AR	16873
+San Juan Bautista	T	-26.6703	-57.1407	Misiones	PY	16593
+San Juan de Flores	T	14.2667	-87.0333	Departamento de Francisco Morazán	HN	16070
+San Javier	T	-30.5807	-59.9296	Santa Fe	AR	15606
+San Juan de Dios	T	9.8781	-84.0844	San José	CR	15469
+San Jose Village	T	14.9682	145.6200	Tinian	MP	15000
+San José el Alto	T	20.6534	-100.3822	Querétaro Arteaga	MX	14094
+San José del Rincón	T	-31.6043	-60.5676	Santa Fe	AR	13996
+San Jacinto Amilpas	T	17.1019	-96.7623	Oaxaca	MX	13860
+San José de Jáchal	T	-30.2416	-68.7466	San Juan	AR	13810
+San Juan Chamelco	T	15.4243	-90.3304	Departamento de Alta Verapaz	GT	13264
+San Jerónimo	T	6.4434	-75.7281	Antioquia	CO	13158
+San Julián	T	21.0103	-102.1797	Jalisco	MX	12949
+San Javier	T	-27.8740	-55.1349	Misiones	AR	12859
+San Juan	T	-1.6667	-79.7667	Los Ríos	EC	12819
+San Juan	T	-15.3653	-75.1622	Ica	PE	12795
+San José	T	-28.3876	-65.7009	Catamarca	AR	12700
+San Juan Bautista	T	40.4507	-3.6564	regionen Madrid	ES	12445
+San Juan de las Huertas	T	19.2464	-99.7567	Mexiko	MX	12253
+San Josecito	T	10.0127	-84.1075	Heredia	CR	12195
+San Juan Tezompa	T	19.2065	-98.9606	Mexiko	MX	11819
+San Juan Bautista	T	7.9647	-80.4162	Herrera	PA	11798
+San José de Feliciano	T	-30.3855	-58.7503	Entre Ríos	AR	11137
+San Juan Cotzal	T	15.4337	-91.0348	Departamento del Quiché	GT	11046
+San Juanito	T	27.9721	-107.6011	Chihuahua	MX	10535
+San Jacinto	T	16.0726	120.4383	Ilocosregionen	PH	10529
+San Juan de Abajo	T	20.8150	-105.1930	Nayarit	MX	10442
+San José de la Mariquina	T	-39.5363	-72.9657	Región de Los Ríos	CL	9999
+San José de Las Matas	T	19.3392	-70.9382	Santiago	DO	9853
+San Juan de Opoa	T	14.7790	-88.6964	Departamento de Copán	HN	9709
+San Juan de la Vega	T	20.6242	-100.7609	Guanajuato	MX	9597
+San José de Gracia	T	19.9896	-103.0215	Michoacán de Ocampo	MX	9537
+San Juan de Betulia	T	9.2735	-75.2410	Sucre	CO	9092
+Río San Juan	T	19.6439	-70.0764	María Trinidad Sánchez	DO	8983
+San Jeronimo De Tunan	T	-11.9559	-75.2841	Junín	PE	8772
+San José Ixtapa (Barrio Viejo)	T	17.7022	-101.6194	Guerrero	MX	8698
+San Juan Tilapa	T	19.2217	-99.6598	Mexiko	MX	8420
+San Juan Xiutetelco	T	19.7956	-97.3258	Puebla	MX	8251
+San Juan Tepulco	T	19.1171	-97.9885	Puebla	MX	8232
+San José las Palmas	T	19.3677	-98.9340	Mexiko	MX	8203
+San Jerónimo	T	15.0603	-90.2405	Departamento de Baja Verapaz	GT	8093
+San Juan Nepomuceno	T	-26.1123	-55.9386	Caazapá	PY	7893
+San José de Comayagua	T	14.7333	-88.0333	Departamento de Comayagua	HN	7856
+San Juan del Sur	T	11.2529	-85.8705	Rivas	NI	7790
+San Juan	T	10.1025	-84.3169	Alajuela	CR	7729
+San Julian	T	-17.7833	-62.8667	Santa Cruz	BO	7706
+San Jacinto	T	12.5677	123.7337	Bikolregionen	PH	7637
+San José el Verde	T	20.5554	-103.2784	Jalisco	MX	7556
+San Jose	T	15.0333	120.7833	Centrala Luzon	PH	7461
+San José	T	-6.7381	-79.8275	Lambayeque	PE	7434
+San Jerónimo de Juárez	T	17.1366	-100.4692	Guerrero	MX	7200
+San Jorge	T	11.4558	-85.8031	Rivas	NI	7158
+San Juan Opico	T	13.8761	-89.3597	La Libertad Department	SV	7127
+San Juan Cosalá	T	20.2876	-103.3411	Jalisco	MX	6973
+San Juan Bautista	T	-14.0108	-75.7358	Ica	PE	6871
+San Juan del Puerto	T	37.3167	-6.8414	Andalusien	ES	6834
+San Jeronimito	T	17.5671	-101.3448	Guerrero	MX	6830
+San Joaquín Coapango	T	19.5411	-98.8305	Mexiko	MX	6774
+San Juan Tehuixtitlán	T	19.0548	-98.7695	Mexiko	MX	6743
+San Juan Huactzinco	T	19.2334	-98.2526	Tlaxcala	MX	6687
+San Jerónimo Coyula	T	18.8944	-98.5171	Puebla	MX	6622
+San Jose De Sisa	T	-6.6137	-76.6931	San Martín	PE	6546
+San Jerónimo Amanalco	T	19.5180	-98.7616	Mexiko	MX	6519
+San José	T	-27.7692	-55.7803	Misiones	AR	6452
+San José Acatempa	T	14.2653	-90.1269	Jutiapa	GT	6367
+San Jose	T	7.7367	125.0703	Norra Mindanao	PH	6345
+San Juan Cancuc	T	16.8928	-92.3697	Chiapas	MX	6327
+San Juan Tuxco	T	19.2594	-98.4517	Puebla	MX	6170
+San Jose	T	9.8006	118.7569	Mimaropa	PH	6079
+San José Poaquil	T	14.8181	-90.9125	Departamento de Chimaltenango	GT	5987
+San Juan Tepa	T	20.2158	-99.0655	Hidalgo	MX	5932
+San Jose	T	17.1500	121.6000	Cagayandalen	PH	5905
+San José Tetel	T	19.4331	-98.1595	Tlaxcala	MX	5884
+San José Temascatío	T	20.6918	-101.2603	Guanajuato	MX	5839
+San José Xicohténcatl	T	19.3544	-97.8308	Tlaxcala	MX	5761
+San Juan Pueblo	T	15.5833	-87.2333	Atlántida	HN	5735
+San José de la Dormida	T	-30.3563	-63.9504	Córdoba	AR	5727
+San José de Maipo	T	-33.6391	-70.3532	Región Metropolitana de Santiago	CL	5675
+San Jerónimo	T	-13.6514	-73.3639	Apurímac	PE	5609
+San Juan Colorado	T	16.4607	-97.9543	Oaxaca	MX	5561
+San Juan Bautista Valle Nacional	T	17.7754	-96.3039	Oaxaca	MX	5488
+San José Teacalco	T	19.3356	-98.0645	Tlaxcala	MX	5381
+San Juanito de Escobedo	T	20.7982	-104.0016	Jalisco	MX	5373
+San Jose de Lourdes	T	23.2765	-103.0097	Zacatecas	MX	5339
+San José el Vidrio	T	19.6533	-99.3842	Mexiko	MX	5204
+San José de Gracia	T	20.6747	-102.5699	Jalisco	MX	5190
+San José Agua Azul	T	20.4857	-100.6564	Guanajuato	MX	5139
+San Juan Coajomulco	T	19.7531	-99.9686	Mexiko	MX	5137
+San José de los Arroyos	T	-25.5331	-56.7323	Caaguazú Department	PY	5117
+San Juan	T	15.2897	120.0648	Centrala Luzon	PH	5034
+San Juan de la Rambla	T	28.3928	-16.6502	Kanarieöarna	ES	5007
+San Juan de Limay	T	13.1760	-86.6123	Estelí	NI	4997
+San José de Gracia	T	22.1473	-102.4153	Aguascalientes	MX	4927
+San Juan Ixcaquixtla	T	18.4607	-97.8310	Puebla	MX	4922
+San José del Golfo	T	14.7641	-90.3723	Guatemala	GT	4908
+San Joaquin	T	10.5880	122.1397	Västra Visayas	PH	4893
+San José el Cuartel	T	18.9597	-99.5772	Mexiko	MX	4855
+San Jerónimo Acazulco	T	19.2653	-99.4149	Mexiko	MX	4827
+San José Chiapa	T	19.2411	-97.7664	Puebla	MX	4821
+San Jerónimo Ocotitla	T	19.0313	-97.9636	Puebla	MX	4809
+San Juan La Laguna	T	14.6945	-91.2867	Departamento de Sololá	GT	4608
+San Jose	T	17.8927	121.8713	Cagayandalen	PH	4533
+San Juan de Abajo	T	21.0555	-101.6340	Guanajuato	MX	4514
+San Joaquin	T	12.1670	124.4300	Östra Visayas	PH	4497
+San José Vista Hermosa	T	18.6546	-99.2655	Morelos	MX	4447
+San Jorge Tezoquipan	T	19.3209	-98.3132	Tlaxcala	MX	4438
+San Juan Yautepec	T	19.3480	-99.3423	Mexiko	MX	4374
+San José de Bácum	T	27.5147	-110.1443	Sonora	MX	4318
+San Juan Guichicovi	T	16.9623	-95.0942	Oaxaca	MX	4284
+San Juan Tuxtepec	T	19.8584	-99.6324	Mexiko	MX	4251
+San Juan Cacahuatepec	T	16.6153	-98.1550	Oaxaca	MX	4236
+San José del Progreso	T	16.0961	-97.6970	Oaxaca	MX	4110
+San Juan Evangelista	T	17.8862	-95.1396	Veracruz	MX	4044
+San Joaquin	T	36.6066	-120.1890	Kalifornien	US	4022
+San José	T	8.9270	-79.7336	Panamá Oeste Province	PA	3982
+San Juan Amecac	T	18.8347	-98.6591	Puebla	MX	3956
+San Jacinto	T	-34.5446	-55.8715	Canelones	UY	3954
+San José	T	-26.8020	-66.0670	Catamarca	AR	3923
+San Juan de las Manzanas	T	19.5511	-99.8383	Mexiko	MX	3887
+San Juan de Río Coco	T	13.5448	-86.1650	Madriz	NI	3820
+San Juan Tepecoculco	T	18.9831	-98.7875	Mexiko	MX	3790
+San Jose	T	10.7703	122.5339	Västra Visayas	PH	3771
+San Jose	T	10.9889	125.0353	Östra Visayas	PH	3744
+San José de Llanos	T	20.8546	-101.3102	Guanajuato	MX	3732
+San Juan del Llanito	T	20.5129	-100.5407	Guanajuato	MX	3729
+San Juan del Surutú	T	-17.4833	-63.7000	Santa Cruz	BO	3707
+San Juan Cotzocón	T	17.1637	-95.7826	Oaxaca	MX	3700
+Raboso	T	18.5715	-98.4396	Puebla	MX	3637	San Juan Raboso
+San José Atlán	T	20.3385	-99.6711	Hidalgo	MX	3557
+San José Tzal	T	20.8229	-89.6606	Yucatán	MX	3543
+San Juan Xochiaca	T	19.0118	-99.5397	Mexiko	MX	3536
+San Juan	T	15.0231	120.6771	Centrala Luzon	PH	3514
+San Jose	T	18.1958	-88.5712	Orange Walk	BZ	3499
+San Joaquin	T	14.0470	121.2186	Calabarzon	PH	3498
+San Jerónimo Zacualpan	T	19.2408	-98.2614	Tlaxcala	MX	3485
+San José Chiltepec	T	17.9468	-96.1687	Oaxaca	MX	3457
+San Jerónimo Ixtapantongo	T	19.5398	-99.7685	Mexiko	MX	3449
+San José Huipana	T	20.2786	-101.4690	Michoacán de Ocampo	MX	3396
+San Juan Tetla	T	19.2155	-98.5048	Puebla	MX	3355
+San José Acateno	T	20.1307	-97.2100	Puebla	MX	3352
+San Juan Chamula	T	16.7842	-92.6896	Chiapas	MX	3329	Chamula
+San José	T	18.3983	-66.2557	Toa Baja	PR	3278
+San Juan	T	14.0572	121.2293	Calabarzon	PH	3212
+San Joaquin Hills	T	33.6117	-117.8367	Kalifornien	US	3176
+San Juan	T	17.7422	120.4583	Ilocosregionen	PH	3148
+San José Poliutla	T	18.2729	-100.3911	Guerrero	MX	3088
+San Jerónimo	T	22.6537	-102.4928	Zacatecas	MX	3080
+San Julian	T	11.7536	125.4558	Östra Visayas	PH	3069
+San Juan Xoconusco	T	19.3121	-100.2584	Mexiko	MX	3022
+San Juan Guelavía	T	16.9551	-96.5438	Oaxaca	MX	3002
+San Juan Teacalco	T	19.8041	-98.8533	Mexiko	MX	2970
+San Juan	T	19.2490	-100.0335	Mexiko	MX	2962
+San Juan del Rio del Centauro del Norte	T	24.7782	-104.4583	Durango	MX	2912
+San Juan de Otates	T	21.1120	-101.5601	Guanajuato	MX	2905
+San Juan	T	10.3865	122.8651	Västra Visayas	PH	2894
+San Juan Pan de Arriba	T	21.4724	-100.9194	Guanajuato	MX	2867
+San José del Progreso	T	16.6867	-96.6847	Oaxaca	MX	2833
+San José de la Montaña	T	6.8503	-75.6833	Antioquia	CO	2819
+San Jose de Buan	T	12.0529	125.0251	Östra Visayas	PH	2811
+San Jose	T	13.2463	123.3714	Bikolregionen	PH	2792
+San Jacinto	T	15.5450	120.6696	Centrala Luzon	PH	2771
+San José el Saladillo (El Saladillo)	T	22.6850	-102.0378	Zacatecas	MX	2718
+San Juan Bautista	T	14.4227	-91.1790	Suchitepeque	GT	2680
+San Juan Guarita	T	14.1833	-88.8167	Departamento de Lempira	HN	2678
+San Juan Jalpa Centro	T	19.6981	-99.9300	Mexiko	MX	2667
+San Juan Tahitic	T	19.9361	-97.5508	Puebla	MX	2644
+San Juan	T	13.5232	122.5813	Calabarzon	PH	2642
+San Juan de Arama	T	3.3699	-73.8727	Meta	CO	2636
+San Juan Tilcuautla	T	20.1567	-98.8014	Hidalgo	MX	2630
+San Juan Benito Juárez (San Juan Tararameo)	T	19.9169	-101.1286	Michoacán de Ocampo	MX	2613
+San José Aztatla	T	19.3100	-98.1265	Tlaxcala	MX	2586
+San José Tejamanil	T	19.4314	-99.3589	Mexiko	MX	2578
+San Jerónimo Bonchete	T	19.6311	-99.9495	Mexiko	MX	2564
+San Jerónimo de los Jarros	T	19.8786	-99.9233	Mexiko	MX	2555
+San Juan Teitipac	T	16.9296	-96.6064	Oaxaca	MX	2545
+San Juan Ixcoy	T	15.6002	-91.4464	Huehuetenango	GT	2535
+San Juan del Estado	T	17.2740	-96.7994	Oaxaca	MX	2531
+San Juan	T	17.4056	121.7475	Cagayandalen	PH	2517
+San José de Guanajuato	T	20.5565	-100.8929	Guanajuato	MX	2500
+San Jerónimo Almoloya	T	18.9411	-98.0106	Puebla	MX	2482
+San Jerónimo	T	19.2426	-100.0222	Mexiko	MX	2472
+San José de Mendoza	T	20.6888	-101.2145	Guanajuato	MX	2445
+San Jose Soccoths	T	17.0845	-89.1301	Cayo	BZ	2424
+San José El Ídolo	T	14.4502	-91.4222	Suchitepeque	GT	2412
+San Juan de los Jarros	T	19.8619	-99.9161	Mexiko	MX	2411
+San José Tenería (Tenería)	T	18.9503	-99.5431	Mexiko	MX	2402
+San Juan Bautista la Raya	T	16.9862	-96.7247	Oaxaca	MX	2395
+San José del Palmar	T	4.8957	-76.2344	Chocó	CO	2392
+San Jerónimo	T	13.1767	-87.1364	Choluteca	HN	2381
+San José de Bocay	T	13.5420	-85.5394	Jinotega	NI	2367
+San José de Raíces	T	24.5703	-100.2401	Nuevo León	MX	2365
+San José La Arada	T	14.7227	-89.5860	Chiquimula	GT	2361
+San Jacinto	T	22.3486	-102.2336	Aguascalientes	MX	2356
+San Juan Totolcintla	T	17.9067	-99.3269	Guerrero	MX	2326
+San Juan Ahuehueyo	T	18.7150	-98.9328	Morelos	MX	2325
+San José Carpinteros	T	18.9947	-97.9117	Puebla	MX	2316
+San Jose	T	13.8521	120.9495	Calabarzon	PH	2311
+San Jerónimo Tlacochahuaya	T	17.0083	-96.5817	Oaxaca	MX	2302
+San José Buenavista el Grande	T	19.4111	-99.5803	Mexiko	MX	2279
+San Jacinto	T	19.3620	-99.3242	Mexiko	MX	2252
+San Juan la Isla	T	19.1295	-99.5705	Mexiko	MX	2244
+San Juan Tecuaco	T	14.0836	-90.2665	Departamento de Santa Rosa	GT	2210
+San José Buenavista	T	18.6595	-97.5791	Puebla	MX	2196
+San Juan Pueblo Nuevo	T	19.7755	-99.0189	Mexiko	MX	2186
+San José de la Laja	T	20.6185	-99.9756	Querétaro Arteaga	MX	2156
+San Jose Palmar	T	18.0620	-88.5635	Orange Walk	BZ	2146
+San Juan Quiahue	T	16.3022	-97.3173	Oaxaca	MX	2120
+San Juan Epatlán	T	18.6427	-98.3725	Puebla	MX	2118
+San José de los Remates	T	12.5975	-85.7617	Boaco	NI	2115
+San Juan de Oriente	T	11.9062	-86.0734	Masaya	NI	2111
+San José Monte Chiquito	T	18.4961	-97.4381	Puebla	MX	2103
+San Juan Achichilco	T	20.1789	-99.3130	Hidalgo	MX	2095
+San José Tilapa	T	18.1636	-97.1014	Puebla	MX	2081
+San Justo de la Vega	T	42.4570	-6.0183	Kastilien-Leon	ES	2077
+San José Casas Caídas	T	20.4211	-102.4407	Jalisco	MX	2067
+San José Chapayal	T	17.3006	-92.8903	Chiapas	MX	2059
+San Juan	T	11.0006	124.5392	Östra Visayas	PH	2056
+San Juanito Itzícuaro	T	19.6723	-101.2539	Michoacán de Ocampo	MX	2044
+San José Chacalapa	T	15.8296	-96.4639	Oaxaca	MX	2041
+San José	T	19.0081	-99.6630	Mexiko	MX	2013
+San Juan Atzingo	T	18.2986	-97.3861	Puebla	MX	2008
+San Juan De Los Platanos	T	19.1371	-102.4393	Michoacán de Ocampo	MX	2000
+San José del Cerrito de Camargo	T	20.4192	-101.0422	Guanajuato	MX	1998
+San Joaquín	T	20.9156	-99.5652	Querétaro Arteaga	MX	1985
+San José de Viñedo	T	25.6492	-103.4005	Durango	MX	1984
+San Juan Atenco	T	19.0867	-97.5407	Puebla	MX	1977
+San José	T	19.8031	-97.3339	Puebla	MX	1969
+San Juan Bautista	T	36.8455	-121.5380	Kalifornien	US	1961
+San Juan Cuauhtémoc	T	19.3884	-98.5976	Puebla	MX	1961
+San Jerónimo de Araceo	T	20.3255	-101.1820	Guanajuato	MX	1960
+San José Comalco	T	19.4689	-99.6259	Mexiko	MX	1955
+San José Tenejapa	T	19.0156	-96.8431	Veracruz	MX	1954
+San Juan Tecomatlán	T	20.3282	-103.1008	Jalisco	MX	1950
+San Juan de Moró	T	40.0599	-0.1369	Valencia	ES	1947
+San José	T	-8.3354	-74.5961	Ucayali	PE	1939
+San Juan Jicayán	T	16.4758	-98.0125	Oaxaca	MX	1925
+San Juan Atitán	T	15.4289	-91.6240	Huehuetenango	GT	1910
+San José	T	15.3167	-87.1667	Departamento de Yoro	HN	1897
+San Juan Bautista Lo de Soto	T	16.5120	-98.3477	Oaxaca	MX	1890
+San Javier	T	20.7523	-99.7171	Querétaro Arteaga	MX	1871
+San José Río Manzo	T	17.6699	-95.8792	Oaxaca	MX	1862
+San Jerónimo Tulijá	T	17.2236	-91.7897	Chiapas	MX	1859
+San Jorge Nuchita	T	17.6567	-98.1031	Oaxaca	MX	1852
+San José del Puente	T	19.7206	-99.1967	Mexiko	MX	1820
+San Juan Coxtocan	T	19.1386	-98.8471	Mexiko	MX	1810
+San José Yocnajab	T	16.2538	-92.0870	Chiapas	MX	1809
+San Jerónimo Purenchécuaro	T	19.6791	-101.6121	Michoacán de Ocampo	MX	1798
+San Jerónimo	T	14.6267	-87.6067	Departamento de Comayagua	HN	1789
+San José	T	14.9024	-88.7206	Departamento de Copán	HN	1789
+San Juan Mazatlán	T	17.0299	-95.4461	Oaxaca	MX	1787
+San Javier	T	-32.6652	-58.1332	Río Negro	UY	1781
+San José	T	1.6966	-78.2448	Nariño	CO	1772
+San Jerónimo Yahuiche	T	17.1086	-96.7697	Oaxaca	MX	1762
+San Joaquín	T	-25.0285	-56.0428	Caaguazú Department	PY	1745
+San José Toxi	T	19.8681	-99.9335	Mexiko	MX	1735
+San José de Tapia	T	18.8472	-96.9539	Veracruz	MX	1725
+San José del Jagüey	T	20.7372	-99.9244	Querétaro Arteaga	MX	1725
+San Juan Volador	T	18.2634	-94.6511	Veracruz	MX	1725
+San José	T	5.0807	-75.7917	Caldas	CO	1724
+San Jacinto	T	20.3974	-103.0579	Jalisco	MX	1717
+San Juan de Guadalupe	T	24.6322	-102.7813	Durango	MX	1712
+San José la Hacienda	T	16.9794	-99.0667	Guerrero	MX	1706
+San Juan Solís	T	20.1574	-98.9312	Hidalgo	MX	1701
+San José Neria	T	18.9933	-96.9992	Veracruz	MX	1698
+San Jerónimo Taviche	T	16.7138	-96.5937	Oaxaca	MX	1688
+San José Súchil	T	18.8878	-97.2372	Veracruz	MX	1684
+San José Atoyatenco	T	19.2508	-98.3553	Tlaxcala	MX	1672
+San José del Tapanco	T	21.7710	-99.9085	San Luis Potosí	MX	1670
+San Juan Juquila Mixes	T	16.9358	-95.9182	Oaxaca	MX	1668
+San José de Castellanos	T	22.1098	-101.5529	Zacatecas	MX	1667
+San Juan de los Arcos	T	20.6048	-103.7192	Jalisco	MX	1665
+San Jacinto	T	25.4802	-103.7375	Durango	MX	1661
+San Juan de los Reyes (Luis Valenzuela)	T	18.5178	-95.4489	Veracruz	MX	1646
+San José del Rincón Centro	T	19.6611	-100.1521	Mexiko	MX	1638
+San José de Tarros	T	15.3000	-88.7000	Santa Bárbara Department	HN	1634
+San José de Cervera	T	20.9678	-101.3025	Guanajuato	MX	1629
+San Juan Ermita	T	14.7647	-89.4301	Chiquimula	GT	1623
+San José Ithó	T	20.1642	-100.1271	Querétaro Arteaga	MX	1587
+San Juan Cabeza del Río	T	16.7528	-97.8824	Oaxaca	MX	1586
+San José la Garzona	T	16.6803	-96.6385	Oaxaca	MX	1583
+San José del Potrero	T	21.1279	-101.5979	Guanajuato	MX	1581
+San José del Tunal	T	19.7906	-99.8400	Mexiko	MX	1567
+San Juan de la Virgen	T	-3.6272	-80.4307	Tumbes	PE	1559
+San José Buenavista	T	20.7349	-100.4103	Querétaro Arteaga	MX	1554
+San José de Mojarras	T	21.4252	-104.6092	Nayarit	MX	1544
+San Juan Ahuehueco	T	21.0417	-98.9069	Hidalgo	MX	1535
+San Jacopo al Girone	T	43.7696	11.3403	Toscana	IT	1531
+San Joaquin	T	18.3527	-88.4420	Corozal	BZ	1528
+San José Ozumba	T	19.2331	-97.7283	Puebla	MX	1528
+San Juan	T	-8.3228	-74.6041	Ucayali	PE	1528
+San Jacinto	T	14.6769	-89.5027	Chiquimula	GT	1519
+San Joaquín del Monte	T	19.4166	-99.9042	Mexiko	MX	1514
+San Juan del Paraná	T	-27.3026	-55.9639	Itapúa	PY	1492
+San Juan Atepec	T	17.4274	-96.5394	Oaxaca	MX	1479
+San Juan	T	25.5420	-99.8412	Nuevo León	MX	1478
+San Juan Pancoac	T	19.1492	-98.4419	Puebla	MX	1476
+San José Lachiguiri	T	16.3782	-96.3359	Oaxaca	MX	1474
+San Jerónimo el Grande	T	18.2117	-100.5018	Guerrero	MX	1472
+San Juan Totolapan	T	19.5304	-98.7272	Mexiko	MX	1467
+San Juan de los Cués	T	18.0467	-97.0601	Oaxaca	MX	1464
+San José	T	14.2481	-87.9595	Departamento de La Paz	HN	1463
+San José Cuaro	T	19.9883	-101.2519	Michoacán de Ocampo	MX	1463
+San Javier	T	20.6676	-101.4294	Guanajuato	MX	1462
+San José Tlacotitlán	T	18.9858	-98.8061	Mexiko	MX	1462
+San Juan Bautista Jayacatlán	T	17.4233	-96.8228	Oaxaca	MX	1462
+San Juan Tizahuapan	T	20.0506	-98.6663	Hidalgo	MX	1457
+San Juan de Dios (Naranjas de Dios)	T	18.5497	-99.5558	Guerrero	MX	1457
+San Juan Atezcapan	T	19.1678	-100.1855	Mexiko	MX	1456
+San José Pathé	T	19.4353	-99.6311	Mexiko	MX	1455
+San José las Lomas	T	19.4794	-99.6705	Mexiko	MX	1448
+San Juan Lagunas	T	16.9975	-97.9307	Oaxaca	MX	1446
+San Juan de la Arena	T	43.5590	-6.0743	Asturien	ES	1445
+San José	T	8.5354	-79.9236	Panamá Oeste Province	PA	1444
+San José Villarreal	T	19.5328	-97.8975	Tlaxcala	MX	1444
+San Juan Chilateca	T	16.8303	-96.6694	Oaxaca	MX	1442
+San Jerónimo Coaltepec	T	20.0039	-97.8664	Puebla	MX	1438
+San José del Boquerón	T	15.5186	-87.8979	Departamento de Cortés	HN	1432
+San José de Cusmapa	T	13.2884	-86.6554	Madriz	NI	1419
+San José de Ayala	T	20.3870	-101.4423	Guanajuato	MX	1415
+San Juan de Sabinas	T	27.9289	-101.3038	Coahuila	MX	1415
+San Jerónimo Totoltepec	T	19.3148	-100.2027	Mexiko	MX	1383
+San José de Abajo	T	18.7758	-96.7772	Veracruz	MX	1379
+San José del Sitio	T	19.6032	-99.6691	Mexiko	MX	1378
+San Julián	T	19.2540	-96.2642	Veracruz	MX	1374
+San Juan Huiluco	T	18.7890	-98.4494	Puebla	MX	1358
+San José Villa de Allende	T	19.3750	-100.1492	Mexiko	MX	1354
+San Juan Colón	T	18.5772	-98.5583	Puebla	MX	1345
+San Juan Bautista	T	22.1453	-105.0972	Nayarit	MX	1344
+San Juan Hueyapan	T	20.0300	-98.2819	Hidalgo	MX	1343
+San Juan Quiotepec	T	17.6005	-96.5884	Oaxaca	MX	1338
+San José el Llanito	T	19.3023	-99.4795	Mexiko	MX	1333
+San José Viborillas	T	20.5678	-100.6336	Guanajuato	MX	1325
+San José de Zaragoza	T	25.2274	-103.4678	Durango	MX	1321
+San Juan Tomasquillo Herradura	T	19.1722	-99.4039	Mexiko	MX	1315
+San Juan Tabaá	T	17.3051	-96.2073	Oaxaca	MX	1312
+San José Ojetenán	T	15.2167	-91.9667	Departamento de San Marcos	GT	1269
+San Juan de los Plátanos	T	19.1365	-102.4390	Michoacán de Ocampo	MX	1268
+San Juan Quetzalcoapan	T	19.3795	-98.0711	Tlaxcala	MX	1262
+San Juan Metaltepec	T	17.1756	-95.9117	Oaxaca	MX	1259
+San José de Gracia	T	24.4750	-104.7414	Durango	MX	1256
+San José de la Era	T	22.8507	-102.4224	Zacatecas	MX	1253
+San José el Nuevo	T	20.4439	-100.7719	Guanajuato	MX	1250
+San Juan Cuautla	T	18.2442	-96.9567	Puebla	MX	1244
+San Juan Bautista Cacalote	T	20.3481	-100.7883	Guanajuato	MX	1241
+San Juan Sautla	T	17.8580	-96.6744	Oaxaca	MX	1239
+San José Cuamantzingo	T	19.5156	-98.2537	Tlaxcala	MX	1237
+San Juan Seco de Valencia	T	18.3088	-95.1554	Veracruz	MX	1237
+San José de Abajo [Unidad Habitacional]	T	18.9197	-96.9636	Veracruz	MX	1236
+San Juan del Río	T	16.8829	-96.1607	Oaxaca	MX	1231
+San Joaquín	T	20.5056	-99.7752	Hidalgo	MX	1228
+San José de Gracia	T	18.6434	-97.8473	Puebla	MX	1225
+San Juan Cote Ejido	T	19.6052	-99.9591	Mexiko	MX	1224
+San José de la Montaña	T	20.6004	-101.0730	Guanajuato	MX	1222
+San Juan Diuxi	T	17.2821	-97.3734	Oaxaca	MX	1222
+San José Boqui	T	19.7017	-99.7286	Mexiko	MX	1219
+San José de Aura	T	27.5878	-101.3725	Coahuila	MX	1219
+San José de los Reynoso	T	21.0725	-102.2847	Jalisco	MX	1213
+San Juan Coatzospam	T	18.0500	-96.7630	Oaxaca	MX	1212
+San José	T	16.9833	-89.9000	Petén	GT	1201
+San José de Bernalejo (El Guayabo)	T	20.6400	-101.4014	Guanajuato	MX	1200
+San José Solís	T	20.0000	-100.0536	Mexiko	MX	1197
+San Juan Lachao	T	16.1589	-97.1245	Oaxaca	MX	1195
+San Juan Tlacotompa (Tlacotompa)	T	18.9411	-98.7906	Mexiko	MX	1193
+San José de Durán (Los Troncoso)	T	21.0631	-101.6742	Guanajuato	MX	1188
+San Juan del Río	T	17.4928	-95.7603	Oaxaca	MX	1177
+San Juan Jaripeo	T	20.0053	-100.7611	Guanajuato	MX	1173
+San José de Rancho Nuevo (Los Arrieros)	T	21.5964	-101.0039	Guanajuato	MX	1172
+San José de las Flores	T	20.6483	-102.9665	Jalisco	MX	1166
+San Jerónimo Xayacatlán	T	18.2203	-97.9129	Puebla	MX	1163
+San José Chalmita	T	18.8586	-99.5483	Mexiko	MX	1163
+San Juan Texcalpan	T	18.9358	-98.9289	Morelos	MX	1162
+San José del Torreón	T	21.4744	-101.4706	Guanajuato	MX	1149
+San Juan Tezongo	T	19.8447	-97.3639	Puebla	MX	1144
+San José del Caliche (El Caliche)	T	21.1253	-101.9300	Jalisco	MX	1138
+San José Piedras Negras	T	15.8364	-96.5909	Oaxaca	MX	1135
+San Joaquín	T	15.0605	-88.9119	Departamento de Copán	HN	1130
+San José Cuyachapa	T	18.8547	-97.3140	Puebla	MX	1129
+San José	T	21.0692	-98.5944	Hidalgo	MX	1126
+San Juan Jaltepec	T	17.3528	-95.6617	Oaxaca	MX	1118
+San José del Rodeo	T	20.9208	-101.2164	Guanajuato	MX	1113
+San José Yashitinín	T	16.6547	-92.4450	Chiapas	MX	1109
+San José de la Paz	T	20.5505	-102.0588	Jalisco	MX	1107
+San Juan Bautista Coixtlahuaca	T	17.7248	-97.3238	Oaxaca	MX	1107
+San Juan Bautista Tlacoatzintepec	T	17.8596	-96.5863	Oaxaca	MX	1103
+San José Corral Blanco	T	19.9088	-98.1781	Puebla	MX	1099
+San José Tenango	T	18.1511	-96.7173	Oaxaca	MX	1097
+San José de Miranda	T	6.6587	-72.7334	Santander	CO	1096
+San José del Potrero	T	14.8400	-87.2840	Departamento de Comayagua	HN	1091
+San Juan Daxthi	T	20.0984	-99.5260	Mexiko	MX	1089
+San Jerónimo Axochitlán	T	18.2783	-97.2628	Puebla	MX	1088
+San José Manzanitos	T	19.2611	-97.2147	Puebla	MX	1088
+San José de Guaymas	T	27.9867	-110.8798	Sonora	MX	1088
+San José de Las Conchas	T	13.3253	-87.3956	Choluteca	HN	1084
+San José las Chicharras	T	15.6435	-92.2069	Chiapas	MX	1080
+San Juanico Sector Uno	T	19.9370	-99.7681	Mexiko	MX	1080
+San Juan Lachigalla	T	16.5918	-96.5484	Oaxaca	MX	1077
+San Juan de la Vaquería	T	25.2535	-101.2166	Coahuila	MX	1077
+San José Tepeyahualco	T	19.5994	-98.2689	Tlaxcala	MX	1074
+San José Buena Vista	T	18.4053	-97.2683	Puebla	MX	1073
+San José de Río Tinto	T	14.9333	-85.7000	Departamento de Olancho	HN	1071
+San Juan Zapotitlán	T	17.8053	-96.6064	Oaxaca	MX	1068
+San José Independencia	T	18.7558	-96.9450	Veracruz	MX	1053
+San Juan de Planes	T	14.9333	-88.7833	Departamento de Copán	HN	1048
+San Jerónimo	T	14.9667	-88.8667	Departamento de Copán	HN	1046
+San Julio	T	25.9364	-103.4208	Durango	MX	1046
+San José Tepuzas	T	20.3542	-100.3753	Querétaro Arteaga	MX	1045
+San José Ocotillos	T	20.2076	-98.6142	Hidalgo	MX	1040
+San José del Progreso	T	18.9345	-99.7912	Mexiko	MX	1039
+San Juan	T	16.5623	-88.5153	Stann Creek	BZ	1039
+San José de las Flores	T	17.3500	-95.3991	Oaxaca	MX	1038
+San José Boxay	T	20.2624	-99.1008	Hidalgo	MX	1037
+San José de Gracia	T	22.4811	-105.3779	Nayarit	MX	1037
+San Juan de Viña	T	19.3441	-101.4786	Michoacán de Ocampo	MX	1033
+San Juan Grande	T	20.3763	-101.5272	Guanajuato	MX	1027
+San Juan Tejaluca	T	18.8992	-98.4047	Puebla	MX	1027
+San Joaquín Zorrillos	T	20.6212	-103.0174	Jalisco	MX	1020
+San José Mezapa Sección I	T	19.1631	-99.4550	Mexiko	MX	1016
+San José Tlacuitlapan	T	18.7076	-97.6254	Puebla	MX	1016
+San José	T	36.7605	-2.1091	Andalusien	ES	1012
+San José de las Pilas	T	20.6525	-101.0453	Guanajuato	MX	1010
+San José Barbabosa	T	19.2758	-99.7200	Mexiko	MX	1009
+San Juan de Iris	T	-11.6832	-76.5250	Lima	PE	998
+San José de las Flores	T	16.4021	-97.7430	Oaxaca	MX	997
+San Juan Acatitlán	T	19.0100	-100.2899	Mexiko	MX	997
+San José de Gómez	T	22.1225	-100.7092	San Luis Potosí	MX	996
+San José Buenavista	T	17.6733	-98.5258	Guerrero	MX	990
+San José Oriente	T	20.8611	-89.1026	Yucatán	MX	990
+San José de Félix	T	23.7222	-103.7458	Zacatecas	MX	985
+San José del Río	T	22.1240	-102.0608	Aguascalientes	MX	983
+San José de Gracia	T	20.0973	-103.4404	Jalisco	MX	982
+San José de Gracia	T	20.8983	-101.4469	Guanajuato	MX	981
+San José Llano Cieneguilla	T	16.0290	-96.9076	Oaxaca	MX	972
+San Jerónimo Coatlán	T	16.2317	-96.8693	Oaxaca	MX	961
+San José Estancia Grande	T	16.3647	-98.2510	Oaxaca	MX	960
+San Juan Bautista	T	-33.6371	-78.8337	Valparaiso	CL	960
+San José de Pane	T	14.4833	-87.8333	Departamento de Comayagua	HN	958
+San Juan de los Llanos	T	16.6561	-98.4997	Guerrero	MX	958
+San Juan de Razos	T	20.5550	-101.2281	Guanajuato	MX	957
+San José Ayuquila	T	17.9421	-97.9686	Oaxaca	MX	952
+San Juan Atzingo	T	19.0098	-99.3852	Mexiko	MX	949
+San José el Amate	T	14.9952	-92.4375	Chiapas	MX	947
+San José de Saramuro	T	-4.7184	-74.9220	Loreto	PE	946
+San José de Jorge López	T	20.6700	-101.3994	Guanajuato	MX	945
+San Juan Tetitlán	T	18.9728	-99.5700	Mexiko	MX	943
+San José de Pare	T	6.0175	-73.5470	Boyacá	CO	941
+San Juan Espanatica	T	19.4967	-103.4022	Jalisco	MX	941
+San José de Magallanes	T	19.6878	-100.5019	Michoacán de Ocampo	MX	936
+San Juanico Centro	T	19.8528	-100.0333	Mexiko	MX	934
+San José Manialtepec	T	15.9748	-97.2441	Oaxaca	MX	933
+San José el Rincón	T	18.8858	-98.1992	Puebla	MX	929
+San Juan de la Puerta	T	20.7301	-101.7136	Guanajuato	MX	926
+San José la Costa	T	19.4317	-99.6433	Mexiko	MX	925
+San Juan Tlalpujahuilla (Tlalpujahuilla)	T	19.7903	-100.1642	Michoacán de Ocampo	MX	917
+San Jerónimo	T	23.8126	-105.5470	Durango	MX	915
+San José del Reparo	T	20.2078	-101.5203	Michoacán de Ocampo	MX	913
+San José Loma Grande	T	18.9947	-96.9369	Veracruz	MX	912
+San José del Carmen	T	22.7664	-102.2747	Zacatecas	MX	910
+San Juan Otzolotepec	T	17.2885	-95.5940	Oaxaca	MX	909
+San Juan Tepepa	T	18.9739	-98.1544	Puebla	MX	909
+San Juan	T	-7.2918	-78.4976	Cajamarca	PE	908
+San Juan Tetelcingo	T	17.9219	-99.5183	Guerrero	MX	907
+San Jerónimo Mavatí	T	19.6044	-99.9450	Mexiko	MX	905
+San Jerónimo Silacayoapilla	T	17.8105	-97.8448	Oaxaca	MX	903
+San José de Allende	T	20.8573	-101.0337	Guanajuato	MX	899
+San Juancito	T	14.2195	-87.0656	Departamento de Francisco Morazán	HN	895
+San Jacinto	T	-16.5914	-72.7073	Arequipa	PE	894
+San Jose	T	16.2671	-89.0936	Toledo	BZ	889
+San José de Oriente	T	15.0333	-88.1167	Santa Bárbara Department	HN	888
+San José de la Presa	T	20.6111	-100.7522	Guanajuato	MX	887
+San Jose de Reyes	T	24.4399	-103.1302	Durango	MX	877
+San José de Manantiales	T	20.5970	-100.9115	Guanajuato	MX	877
+San José del Carmen	T	20.2741	-100.8927	Guanajuato	MX	873
+San Juan Atzompa	T	18.7450	-98.0245	Puebla	MX	872
+San Juan Piñas	T	17.2236	-98.1441	Oaxaca	MX	871
+San José Vista Hermosa	T	16.9917	-98.6812	Guerrero	MX	870
+San Jerónimo Tecóatl	T	18.1667	-96.9125	Oaxaca	MX	869
+San Juan Petlapa	T	17.4694	-96.0360	Oaxaca	MX	867
+San Jerónimo	T	18.5329	-101.3257	Michoacán de Ocampo	MX	866
+San Juan Bautista Coapala	T	17.4414	-98.8394	Guerrero	MX	864
+San José Cuaracurio	T	20.1006	-101.1591	Guanajuato	MX	862
+San Juan Huerta	T	19.7957	-100.4060	Michoacán de Ocampo	MX	860
+San José de González	T	20.5036	-101.5214	Guanajuato	MX	855
+San Juan Bautista Guelache	T	17.2299	-96.7784	Oaxaca	MX	855
+San Jacinto	T	19.1536	-98.2487	Puebla	MX	850
+San José de la Brecha	T	25.3401	-108.4394	Sinaloa	MX	848
+San José de los Pozos	T	20.3497	-103.5700	Jalisco	MX	848
+San Juan Tulija (San Juan)	T	17.2411	-91.9681	Chiapas	MX	847
+San José Soto	T	19.7819	-100.3347	Michoacán de Ocampo	MX	846
+San Joaquín	T	6.4300	-72.8677	Santander	CO	844
+San José Chacayá	T	14.7710	-91.2156	Departamento de Sololá	GT	839
+San Juan Vallarta	T	18.7331	-98.5008	Puebla	MX	839
+San José la Epifania	T	19.7172	-99.6420	Mexiko	MX	831
+San Jerónimo	T	18.3806	-100.6719	Michoacán de Ocampo	MX	829
+San José Xacxamayo	T	18.8617	-98.1662	Puebla	MX	827
+San Juan Ocotepec	T	18.9350	-98.5472	Puebla	MX	825
+San Jerónimo	T	16.8778	-98.3611	Guerrero	MX	824
+San José Llano Grande	T	19.0521	-97.3538	Puebla	MX	823
+San José del Arenal	T	18.8663	-99.7084	Mexiko	MX	819
+San José de los Llanos	T	14.8861	-92.4536	Chiapas	MX	815
+San José del Carmen	T	17.8695	-94.0851	Veracruz	MX	815
+San Javier	T	26.6720	-108.4598	Sinaloa	MX	813
+San Juan Yaeé	T	17.4299	-96.2836	Oaxaca	MX	812
+San Juanito o la Botija	T	15.7906	-96.7856	Oaxaca	MX	812
+San Juan	T	23.0120	-102.3787	Zacatecas	MX	808
+San Juanico	T	20.5346	-99.2435	Hidalgo	MX	807
+San José de Conitaca (Nuevo Conitaca)	T	24.1208	-106.8828	Sinaloa	MX	806
+San José las Palmas	T	16.3342	-92.0144	Chiapas	MX	806
+San José Independencia	T	18.2392	-96.6458	Oaxaca	MX	805
+San José de las Flores	T	16.9135	-98.0464	Guerrero	MX	805
+San José del Peñasco	T	16.3195	-96.5039	Oaxaca	MX	805
+San José de Ranchos	T	23.4760	-103.7799	Zacatecas	MX	804
+San Juan el Sabino	T	20.3283	-99.3740	Hidalgo	MX	804
+San José Balsa Camarón	T	18.9354	-96.7047	Veracruz	MX	801
+San José Deguedó	T	20.0752	-99.5535	Mexiko	MX	799
+San Juan	T	18.4088	-92.9783	Tabasco	MX	799
+San Juan Chancalaíto	T	17.3428	-91.7261	Chiapas	MX	792
+San Juan Puerto Montaña	T	17.2789	-98.5203	Guerrero	MX	791
+San Juan Teponaxtla	T	17.0314	-97.8567	Oaxaca	MX	791
+San José de la Laguna	T	18.9466	-100.1713	Mexiko	MX	788
+San Juan Bautista	T	19.2011	-99.4567	Mexiko	MX	778
+San José Texaluca	T	18.8975	-98.1322	Puebla	MX	776
+San José del Carmen	T	19.4636	-103.7650	Jalisco	MX	770
+San Juan de Dios	T	20.4168	-87.7256	Quintana Roo	MX	770
+San Juan Llano Grande	T	18.0663	-98.0866	Puebla	MX	769
+San José	T	18.2456	-92.3083	Tabasco	MX	767
+San José Piedra Gorda	T	19.8037	-99.3611	Hidalgo	MX	766
+San José Maspac	T	17.2964	-93.3108	Chiapas	MX	764
+San Juan (Las Joyas)	T	17.8206	-99.0669	Guerrero	MX	764
+San José de la Niña	T	25.8735	-103.2184	Coahuila	MX	763
+San José de Avino	T	24.5237	-104.2973	Durango	MX	760
+San José	T	20.5639	-97.7014	Puebla	MX	757
+San José el Hueyate (Barra de San José)	T	14.9194	-92.6233	Chiapas	MX	756
+San José del Maluco	T	20.1460	-101.6859	Michoacán de Ocampo	MX	755
+San José Jiquilpan	T	19.6269	-98.3866	Hidalgo	MX	754
+San José de Rábago	T	20.1631	-101.8949	Michoacán de Ocampo	MX	751
+San Juan de La Libertad	T	-11.2506	-75.6913	Junín	PE	747
+San José del Valle	T	20.4687	-102.5920	Jalisco	MX	746
+San José Monteverde	T	17.4936	-97.7244	Oaxaca	MX	737
+San José Corrales	T	19.7239	-100.2569	Michoacán de Ocampo	MX	736
+San Juan Viejo	T	20.0942	-100.7494	Guanajuato	MX	734
+San José de las Torres	T	19.6567	-101.1192	Michoacán de Ocampo	MX	729
+San Juan Teocalcingo	T	18.3888	-99.1250	Guerrero	MX	729
+San Juan de la Natura	T	22.3627	-102.2209	Aguascalientes	MX	729
+San José las Bocas	T	18.6061	-98.4161	Puebla	MX	725
+San Juan Bautista Tlachichilco	T	17.6223	-98.3432	Oaxaca	MX	725
+San Juan de la Cruz	T	20.6348	-100.9119	Guanajuato	MX	725
+San Jerónimo	T	15.0408	-92.1373	Chiapas	MX	723
+San José Xochixtlán	T	17.2034	-97.8183	Oaxaca	MX	722
+San José del Llano	T	25.7868	-107.3379	Sinaloa	MX	722
+San José Pequetzén	T	21.6294	-98.9594	San Luis Potosí	MX	719
+San Juan Coyula	T	17.9147	-96.9100	Oaxaca	MX	719
+San José de la Palma	T	21.0942	-100.9481	Guanajuato	MX	714
+San Juan de las Tablas	T	19.6729	-99.4220	Mexiko	MX	713
+San Juan	T	-14.6602	-74.2022	Ayacucho	PE	712
+San José el Potrero	T	18.6458	-99.4717	Guerrero	MX	711
+San Juan Nepomuceno	T	18.3927	-98.0190	Puebla	MX	711
+San José de Gracia (San José Ocumicho)	T	19.8219	-102.2272	Michoacán de Ocampo	MX	710
+San José del Río	T	23.2023	-103.2711	Zacatecas	MX	707
+San Juan Guivini	T	16.0999	-96.1943	Oaxaca	MX	702
+San Juan Bautista Mier	T	19.2358	-97.8631	Tlaxcala	MX	699
+San Jose	T	36.0392	-106.0981	New Mexico	US	695
+San José del Chilar	T	17.7114	-96.9372	Oaxaca	MX	690
+San José Acoculco	T	19.9692	-99.3011	Hidalgo	MX	688
+San José de Tránsito	T	20.9311	-101.3315	Guanajuato	MX	683
+San José de Andaychagua	T	-11.7505	-76.0119	Junín	PE	679
+San Juan Teponaxtla	T	17.7181	-96.7211	Oaxaca	MX	679
+San Juan del Río	T	17.0297	-99.9499	Guerrero	MX	679
+San José de Araceo	T	20.3783	-101.1650	Guanajuato	MX	675
+San Juan Chámacua	T	18.2681	-100.6808	Guerrero	MX	673
+San Juan Ixtilmaco	T	19.6661	-98.4495	Hidalgo	MX	671
+San José de Ojo Zarco	T	20.3240	-101.0229	Guanajuato	MX	668
+San José Babícora	T	29.2507	-107.7480	Chihuahua	MX	667
+San José del Río	T	19.6306	-99.8189	Mexiko	MX	667
+San José de Otates	T	20.7827	-101.7997	Guanajuato	MX	664
+San Juan (San Juan de Coyotillos)	T	22.3814	-101.1706	San Luis Potosí	MX	663
+San José los Barbechos (Los Barbechos)	T	19.6436	-99.4203	Mexiko	MX	658
+San José Río Verde (La Boquilla)	T	16.1367	-97.7531	Oaxaca	MX	654
+San Jorge el Zapote	T	17.9130	-97.9973	Oaxaca	MX	653
+San José de los Barcos	T	21.3090	-101.2493	Guanajuato	MX	650
+San José del Alamito	T	23.1409	-103.0404	Zacatecas	MX	649
+San José Palma Gorda	T	20.0221	-98.7510	Hidalgo	MX	647
+San Juanico	T	26.2561	-112.4802	Baja California Sur	MX	647
+San José Buenavista	T	16.6222	-92.7308	Chiapas	MX	644
+San Javier	T	20.4542	-100.0619	Querétaro Arteaga	MX	643
+San José Ixtepec	T	15.3517	-92.3774	Chiapas	MX	642
+San Juan del Monte	T	20.9164	-103.1265	Jalisco	MX	642
+San Jacinto Chilateca	T	16.8398	-96.6843	Oaxaca	MX	641
+San Jerónimo	T	20.2346	-98.8468	Hidalgo	MX	641
+San Juan del Tejal	T	8.4875	-82.4912	Chiriquí	PA	641
+San José Tepoxtla	T	19.3817	-98.1569	Tlaxcala	MX	638
+San José (San José de los Meléndez)	T	21.4208	-103.1253	Zacatecas	MX	636
+San José de los Laureles	T	19.3367	-101.4608	Michoacán de Ocampo	MX	636
+San Juan sin Agua	T	22.9372	-100.4876	San Luis Potosí	MX	635
+San José de Chuén	T	19.2750	-101.7600	Michoacán de Ocampo	MX	634
+San Jerónimo	T	20.9908	-101.8753	Guanajuato	MX	633
+San José Buenavista	T	16.8519	-98.4959	Guerrero	MX	633
+San Jacinto Tlacotepec	T	16.5209	-97.3863	Oaxaca	MX	630
+San Juan Copala	T	17.1864	-97.9627	Oaxaca	MX	630
+San Juan del Pozo	T	16.4262	-91.7113	Chiapas	MX	627
+San Juan de la Nava	T	40.4788	-4.6824	Kastilien-Leon	ES	626
+San José de Secce	T	-12.7657	-74.2530	Ayacucho	PE	625
+San José la Capilla	T	19.2241	-97.3793	Puebla	MX	625
+San José Acatla	T	19.1908	-97.1200	Puebla	MX	621
+San Juan	T	18.8453	-99.5797	Mexiko	MX	621
+San José	T	16.7106	-91.3969	Chiapas	MX	620
+San José Pastorías	T	19.5642	-96.5706	Veracruz	MX	620
+San José Coapa	T	19.5578	-101.3861	Michoacán de Ocampo	MX	619
+San Juan Portezuelo	T	18.9214	-98.3572	Puebla	MX	618
+San Jerónimo Caleras	T	18.8450	-98.3417	Puebla	MX	617
+San Jerónimo	T	17.9845	-95.7009	Veracruz	MX	616
+San Juan de la Cruz	T	18.2664	-100.6697	Guerrero	MX	616
+San Juan Ozolotepec	T	16.1331	-96.2592	Oaxaca	MX	615
+San Jose	T	40.3056	-89.6029	Illinois	US	614
+San José de la Calera	T	20.9760	-101.7641	Guanajuato	MX	614
+San Juan Diquiyu	T	17.5749	-97.8424	Oaxaca	MX	613
+San José de Morteros	T	24.3458	-102.9460	Zacatecas	MX	612
+San José del Llano	T	23.5348	-99.9354	Tamaulipas	MX	612
+San Juan Juquila Vijanos	T	17.3547	-96.3033	Oaxaca	MX	610
+San José Masiaca	T	26.7458	-109.2456	Sonora	MX	607
+San José de Bellavista	T	25.8691	-103.7138	Durango	MX	607
+San José Atotonilco	T	16.1056	-97.1814	Oaxaca	MX	604
+San Juan la Ciénega	T	17.8510	-98.2805	Oaxaca	MX	602
+San Joaquín	T	20.4825	-102.5000	Jalisco	MX	598
+San José Pathuitz	T	17.1879	-91.6616	Chiapas	MX	598
+San Joaquín de Omaguas	T	-4.2707	-73.4116	Loreto	PE	597
+San Juan Teita	T	17.0967	-97.4147	Oaxaca	MX	595
+San Juan de Chacña	T	-13.9240	-73.1819	Apurímac	PE	593
+San José Guerrero	T	18.9943	-97.5379	Puebla	MX	592
+San Juan	T	36.0519	-106.0683	New Mexico	US	592
+San José	T	17.2764	-99.1142	Guerrero	MX	591
+San Juan de Cacazú	T	-10.6560	-75.1154	Pasco	PE	590
+San José la Libertad	T	19.4849	-97.7019	Puebla	MX	586
+San Juan Rómulo Calzada	T	16.6322	-91.6119	Chiapas	MX	584
+San Juan de Huirpacancha	T	-13.9564	-75.2387	Huancavelica	PE	583
+San José	T	7.9553	-80.8482	Herrera	PA	580
+San José del Arbolito	T	22.6792	-100.8444	San Luis Potosí	MX	577
+San Juan de Llanos	T	21.2778	-101.3154	Guanajuato	MX	572
+San Juan de las Flores	T	17.3163	-100.3972	Guerrero	MX	571
+San José Lagunas	T	18.1136	-96.3841	Oaxaca	MX	570
+San José	T	16.5094	-97.4580	Oaxaca	MX	568
+San Jerónimo Palantla	T	17.5283	-99.0883	Guerrero	MX	566
+San José Tizates	T	18.8380	-99.8106	Mexiko	MX	565
+San José	T	19.6595	-98.9097	Mexiko	MX	561
+San José Teacalco	T	19.1119	-97.0989	Veracruz	MX	558
+San Jerónimo	T	20.3986	-102.3393	Jalisco	MX	557
+San José de Huarcaya	T	-13.8269	-74.3853	Ayacucho	PE	557
+San José Zetina	T	18.9213	-98.2735	Puebla	MX	555
+San Juan Tetitlán	T	18.6073	-100.1982	Mexiko	MX	553
+San José Yutatuyaa	T	16.4492	-98.0433	Oaxaca	MX	551
+San José del Pacífico	T	16.1708	-96.5021	Oaxaca	MX	550
+San Juan de Chito	T	-13.6396	-73.9261	Ayacucho	PE	549
+San José Buenavista	T	19.7736	-97.5653	Puebla	MX	542
+San Juanico Sector Dos	T	19.9383	-99.7850	Mexiko	MX	542
+San José	T	-6.2946	-78.4791	Cajamarca	PE	541
+San José del Rincón	T	19.7664	-103.8579	Jalisco	MX	541
+San José de Tomate	T	-14.3381	-74.7774	Ayacucho	PE	538
+San Jerónimo Zegache	T	16.8511	-96.7500	Oaxaca	MX	536
+San José Barroso	T	19.1889	-97.6222	Puebla	MX	534
+San Jacinto	T	19.0556	-98.0664	Puebla	MX	531
+San Juan Luvina	T	17.5051	-96.5498	Oaxaca	MX	529
+San Juan Toavela	T	17.5269	-96.0650	Oaxaca	MX	527
+San José	T	7.6770	-80.2434	Los Santos	PA	523
+San José del Carmen	T	18.4206	-92.7886	Tabasco	MX	519
+San José de las Flores	T	23.9033	-99.1170	Tamaulipas	MX	518
+San Juan Yucuita	T	17.5117	-97.2704	Oaxaca	MX	517
+San Juan	T	23.8789	-106.3239	Sinaloa	MX	516
+San José Grande	T	19.2233	-101.5606	Michoacán de Ocampo	MX	515
+San Juanico	T	19.8448	-102.6769	Michoacán de Ocampo	MX	515
+San José Tipceh	T	20.4617	-89.6703	Yucatán	MX	513
+San Juanito	T	23.4551	-99.4147	Tamaulipas	MX	512
+San José Guelatová de Díaz	T	16.7894	-96.7847	Oaxaca	MX	508
+San José de la Trinidad	T	19.7725	-101.1581	Michoacán de Ocampo	MX	508
+San Jose	T	32.8201	-109.5920	Arizona	US	506
+San Juan Bautista	T	16.4628	-91.6375	Chiapas	MX	506
+San Juan Capistrano	T	22.6430	-104.1010	Zacatecas	MX	505
+San Juan Yosocani	T	16.4341	-97.9005	Oaxaca	MX	504
+San Juan Huiloapan	T	18.8947	-97.2806	Puebla	MX	503
+San Jerónimo Nuchita	T	17.6436	-98.0936	Oaxaca	MX	501
+San Juan Sayultepec	T	17.4531	-97.2849	Oaxaca	MX	501
+San Javier	T	28.5959	-109.7397	Sonora	MX	457
+San Juan Yatzona	T	17.4019	-96.1692	Oaxaca	MX	428
+San Juan Ihualtepec	T	17.7399	-98.2886	Oaxaca	MX	408
+San Juan de Dios	T	8.5512	-80.2262	Coclé	PA	400
+San Juan de Énova	T	39.0710	-0.4870	Valencia	ES	386
+San José de Quero	T	-12.0854	-75.5363	Junín	PE	383
+San Justo	T	42.1332	-6.6239	Kastilien-Leon	ES	328
+San Juan de Tantaranche	T	-12.1135	-76.1826	Lima	PE	319
+San Juan del Molinillo	T	40.4591	-4.8171	Kastilien-Leon	ES	315
+San Joaquín	T	-12.2844	-76.1464	Lima	PE	260
+San Juan Ñumí	T	17.3978	-97.7061	Oaxaca	MX	214
+San Juan	T	8.3032	-81.0135	Veraguas	PA	193
+San Juan de Salinas	T	-14.9911	-70.1057	Puno	PE	181
+San Juan del Monte	T	41.6831	-3.5234	Kastilien-Leon	ES	168
+San Juan	T	-13.2035	-75.6346	Huancavelica	PE	146
+San Juan Achiutla	T	17.3445	-97.5085	Oaxaca	MX	146
+San José de Ushua	T	-15.2248	-73.2267	Ayacucho	PE	127
+San Juan de la Encinilla	T	40.8302	-4.8396	Kastilien-Leon	ES	121
+San Juan de Lanca	T	-11.8751	-76.5450	Lima	PE	114
+San Jerónimo Sosola	T	17.3667	-97.0332	Oaxaca	MX	95
+San José	T	8.4658	-80.8037	Veraguas	PA	84
+San Javier de Alpabamba	T	-15.0566	-73.3224	Ayacucho	PE	80
+San Jacinto	T	-3.6419	-80.4475	Tumbes	PE
+San Jacinto	T	-4.8433	-80.8764	Piura	PE
+San Jacinto de Bua	T	-0.1475	-79.3944	Santo Domingo de los Tsáchilas	EC
+San Jacinto de Buena Fe	T	-0.8941	-79.4899	Los Ríos	EC		San Jacinto de Buena Fé
+San Jacinto del Cauca	T	8.2498	-74.7208	Bolívar	CO
+San Jorge	T	11.9808	124.8239	Östra Visayas	PH
+San Jorge	T	14.9259	-89.5888	Departamento de Zacapa	GT
+San Jose	T	10.7450	121.9415	Västra Visayas	PH
+San Jose	T	12.5296	124.4875	Östra Visayas	PH
+San Jose	T	13.6993	123.5178	Bikolregionen	PH
+San Jose	T	13.8784	121.1045	Calabarzon	PH
+San Jose	T	9.4119	123.2381	Centrala Visayas	PH
+San José	T	-14.6820	-70.1590	Puno	PE
+San José	T	-16.6185	-72.7367	Arequipa	PE
+San José	T	-3.6278	-79.6552	El Oro	EC
+San José	T	1.4745	-77.0814	Nariño	CO
+San José	T	8.3705	-81.4153	Veraguas	PA
+San José Ojetenam	T	15.2344	-91.9732	Departamento de San Marcos	GT
+San José de Aerocuar	T	10.5997	-63.3285	Sucre	VE
+San José de Ancón	T	-1.7599	-80.7690	Santa Elena	EC
+San José de Bolívar	T	7.9124	-71.9725	Táchira	VE
+San José de Chaltura	T	0.3537	-78.1950	Imbabura	EC
+San José de Chazo	T	-1.5303	-78.5530	Chimborazo	EC
+San José de Guaribe	T	9.8603	-65.8131	Guárico	VE
+San José de Lourdes	T	-5.1053	-78.9136	Cajamarca	PE
+San José de Quichinche	T	0.2368	-78.2888	Imbabura	EC
+San José de Uré	T	7.7864	-75.5337	Córdoba	CO
+San José del Alto	T	-5.4651	-79.0176	Cajamarca	PE
+San José del Fragua	T	1.3320	-75.9741	Caquetá	CO
+San José del Tambo	T	-1.9561	-79.2363	Bolívar	EC
+San José del Valle	T	36.6055	-5.7989	Andalusien	ES
+San Juan	T	-1.6271	-79.5600	Los Ríos	EC
+San Juan	T	-1.6338	-78.7826	Chimborazo	EC
+San Juan	T	-21.2667	-65.3000	Chuquisaca	BO
+San Juan	T	-3.8850	-73.5672	Loreto	PE
+San Juan	T	10.2669	125.1756	Östra Visayas	PH
+San Juan	T	13.8338	121.3982	Calabarzon	PH
+San Juan	T	16.6686	120.3414	Ilocosregionen	PH
+San Juan	T	17.6829	120.7324	Kordiljärernas administrativa region	PH
+San Juan	T	8.2796	-81.9954	Chiriquí	PA
+San Juan	T	9.1603	123.4926	Centrala Visayas	PH
+San Juan Bautista	T	-13.1637	-74.2218	Ayacucho	PE
+San Juan Bautista	T	-34.8090	-58.2762	Buenos Aires	AR
+San Juan Bosco	T	-3.1191	-78.5309	Morona Santiago	EC
+San Juan Mixtepec	T	17.3054	-97.8316	Oaxaca	MX
+San Juan Mixtepec Distrito Veintiséis	T	16.2774	-96.3001	Oaxaca	MX
+San Juan Ostuncalco	T	14.8733	-91.6897	Departamento de Quetzaltenango	GT
+San Juan de Cutervo	T	-6.1634	-78.5979	Cajamarca	PE
+San Juan de Cuturapi	T	-16.2701	-69.1775	Puno	PE
+San Juan de Ilumán	T	0.2730	-78.2336	Imbabura	EC
+San Juan de Manapiare	T	5.3266	-66.0540	Amazonas	VE
+San Juan de Pastocalle	T	-0.7269	-78.6355	Cotopaxi	EC
+San Juan de Payara	T	7.6464	-67.6072	Apure	VE
+San Juan de Rioseco	T	4.8478	-74.6215	Cundinamarca	CO
+San Juan de Rontoy	T	-9.1752	-77.0025	Ancash	PE
+San Juan de Virundo	T	-14.2506	-72.6811	Apurímac	PE
+San Juan de los Cayos	T	11.1720	-68.4128	Falcón	VE
+San Juan del Oro	T	-14.2210	-69.1544	Puno	PE
+San Juan y Martínez	T	22.2795	-83.8401	Pinar del Río	CU
+San Juanito	T	4.4610	-73.6805	Meta	CO
+San Julian	T	-17.8062	-62.8954	Santa Cruz	BO
+San Julián de Muskiz	T	43.3333	-3.1000	Baskien	ES
+Río San Juan	a	41.2929	-3.8421	Provincia de Segovia, Kastilien-Leon	ES
+Río San Julián	a	42.4931	-3.0856		ES
+Río de San Juan	a	37.5322	-4.1005	Province of Córdoba, Andalusien	ES

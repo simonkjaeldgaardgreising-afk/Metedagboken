@@ -1,0 +1,78 @@
+Vapi	T	20.3717	72.9049	Gujarat	IN	163630
+Vapi INA	T	20.3601	72.9311	Gujarat	IN	34162
+Vaprio d'Adda	T	45.5764	9.5241	Lombardiet	IT	7901
+Vapnyarka	T	48.5311	28.7470	Vinnytsia oblast	UA	7316
+Friherrs	T	60.2629	24.8252	Nyland	FI	3987	Vapaala
+Vápenná	T	50.2834	17.0976	Olomouc Region	CZ	1181
+Vapleu	T	6.8251	-8.2686	Montagnes	CI	1151
+Vaprio D'Agogna	T	45.6032	8.5540	Piedmont	IT	901
+Vapniarka	T	46.5730	30.8878	Odessa oblast	UA	731
+Nedre Vapstsjön	s	65.4124	14.7116	Vilhelmina kommun	SE
+Vapajärvi	s	68.1892	22.4262	Karesuando, Kiruna kommun	SE
+Vapelbäcken	a	62.3281	17.2955	Njurunda, Sundsvalls kommun	SE
+Vapenbäcksån	a	56.9023	15.5271	Hälleberga, Nybro kommun	SE
+Vaplan	s	62.9409	15.0014	Revsund, Bräcke kommun	SE
+Vappa	s	58.0607	16.1176	Dalhem, Västerviks kommun	SE
+Vappebogölen	s	57.9674	16.1501	Dalhem, Västerviks kommun	SE
+Vapplan	s	63.4181	18.0130	Anundsjö, Örnsköldsviks kommun	SE
+Vapstjärnen	s	65.6908	16.3482	Sorsele kommun	SE
+Vapstälven	a	65.4195	14.6366	Vilhelmina kommun	SE
+Vapstälven	a	65.4307	14.5859	Tärna, Storumans kommun	SE
+Váppsájiegge	a	66.5314	19.0243	Jokkmokk, Jokkmokks kommun	SE
+Váppsájåhkå	a	66.5545	19.0344	Jokkmokk, Jokkmokks kommun	SE
+Väppsájávrátj	s	66.7810	17.0340	Arjeplog, Arjeplogs kommun	SE
+Väppsájåhkå	a	66.4748	17.6159	Arjeplog, Arjeplogs kommun	SE
+Väppsájåhkå	a	66.5125	17.4527	Arjeplog, Arjeplogs kommun	SE
+Väppsájåhkå	a	66.7886	17.0967	Arjeplog, Arjeplogs kommun	SE
+Övre Vapstsjön	s	65.4255	14.9499	Vilhelmina, Storumans kommun	SE
+Övre Vapstsjön	s	65.4280	14.8875	Tärna, Storumans kommun	SE
+Vapa	a	43.1719	20.1439		RS
+Vapa	a	43.3002	20.0253		RS
+Vapaasuvanto	a	67.1991	24.8328	Tunturi-Lappi, Lappland	FI
+Vapalampi	s	65.8407	27.3139	Oulunkaari, Norra Österbotten	FI
+Vapalampi	s	66.1729	29.7409	Koillismaa, Norra Österbotten	FI
+Vapalampi	s	67.2867	28.2766	Itä-Lappi, Lappland	FI
+Vapanen	s	61.6671	29.4203	Savonlinna, Södra Savolax	FI
+Vapaniva	a	67.2891	28.2814	Itä-Lappi, Lappland	FI
+Vapaoja	a	65.8292	27.3560	Oulunkaari, Norra Österbotten	FI
+Vapenný Potok	a	48.6458	18.9653	Banská Bystrica	SK
+Vappulampi	s	61.1664	27.3089	Lappeenranta, Södra Karelen	FI
+Vapsa	a	54.5488	24.3767		LT
+Vapsoríou Réma	a	40.6333	21.2333		GR
+Vapunlampi	s	63.4840	29.8152	Pielisen Karjala, Norra Karelen	FI
+Vapunlampi	s	64.6344	28.8924	Kehys-Kainuu, Kajanaland	FI
+Vapunlampi	s	64.7148	28.8130	Kehys-Kainuu, Kajanaland	FI
+Vapunlampi	s	65.6846	29.8190	Koillismaa, Norra Österbotten	FI
+Vapunlampi	s	65.8664	29.4875	Koillismaa, Norra Österbotten	FI
+Vapunoja	a	60.6375	24.8011	Helsinki sub-region, Nyland	FI
+Vapunpuro	a	64.4570	28.3096	Kajaani, Kajanaland	FI
+Vápovka	a	49.0833	15.4333	Södra Böhmen	CZ
+Lilla Väppeby	o	59.5666	17.0311	Enköpings-Näs, Enköpings kommun	SE
+Vapelnäs	o	62.3264	17.3633	Njurunda, Sundsvalls kommun	SE
+Vapenvilan	o	59.3396	15.4798	Lillkyrka, Örebro kommun	SE
+Vaplan	o	63.3354	14.2211	Näskott, Krokoms kommun	SE
+Vaple	o	62.3340	17.3272	Njurunda, Sundsvalls kommun	SE
+Vapnö	o	56.7136	12.8233	Holm, Halmstads kommun	SE
+Vappa	o	59.6189	17.0267	Tillinge, Enköpings kommun	SE
+Vappa by	o	59.6274	17.0177	Tillinge, Enköpings kommun	SE
+Vappebo	o	57.9654	16.1448	Dalhem, Västerviks kommun	SE
+Vappeby	o	59.7801	17.1127	Torstuna, Enköpings kommun	SE
+Vappersta	o	58.9465	17.4042	Torsåker, Gnesta kommun	SE
+Vapsberg	o	65.6941	16.4326	Sorsele kommun	SE
+Vapskojan	o	65.6852	16.3738	Sorsele kommun	SE
+Väpnaberget	o	64.1555	16.0686	Tåsjö, Strömsunds kommun	SE
+Väpnargården	o	55.5542	13.3197	Hyby, Svedala kommun	SE
+Väppeby	o	59.5564	17.5201	Kalmar, Håbo kommun	SE
+Väppeby	o	59.5669	17.0213	Enköpings-Näs, Enköpings kommun	SE
+Väppeby	o	59.7689	17.8841	Östuna, Knivsta kommun	SE
+Väppebyberget	o	59.5615	17.5139	Kalmar, Håbo kommun	SE
+Väppebylund	o	59.5316	17.3122	Veckholm, Enköpings kommun	SE
+Väpplingen	o	59.3546	15.1913	Hovsta, Örebro kommun	SE
+Västra Väppeby	o	59.5368	17.3094	Veckholm, Enköpings kommun	SE
+Västra Väppeby	o	59.5688	17.0352	Enköpings-Näs, Enköpings kommun	SE
+Östra Väppeby	o	59.5399	17.3137	Veckholm, Enköpings kommun	SE
+Östra Väppeby	o	59.5673	17.0382	Enköpings-Näs, Enköpings kommun	SE
+Frisudden	o	60.1543	24.7264	Helsinki sub-region, Nyland	FI		Vapaaniemi
+Vapanen	o	61.6637	29.4130	Savonlinna, Södra Savolax	FI
+Vapavaara	o	66.1839	29.7000	Koillismaa, Norra Österbotten	FI
+Vapperstaviken	v	58.9449	17.4216	Västerljung, Trosa kommun	SE

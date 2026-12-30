@@ -1,0 +1,132 @@
+Västra Ämtervik	T	59.7269	13.1528	Sunne kommun	SE
+Āmta	T	22.5834	88.0104	Bengalen	IN	16753
+Amtzell	T	47.7000	9.7500	Baden-Württemberg	DE	3530
+Lill-Ämten	s	58.8091	14.5809	Tived, Laxå kommun	SE
+Lill-Ämten	s	59.9139	12.3398	Eda kommun	SE
+Lilla Ämten	s	59.6774	14.6616	Grythyttan, Hällefors kommun	SE
+Nedre Ämten	s	57.7194	16.1260	Locknevi, Vimmerby kommun	SE
+Nedre Ämtvikssjön	s	58.9649	17.0883	Ludgo, Nyköpings kommun	SE
+Norra Ämten	s	59.2667	14.6333	Örebro	SE
+Norra Ämten	s	59.5356	14.0963	Lungsund, Storfors kommun	SE
+Stor-Ämten	s	58.8153	14.5950	Tived, Laxå kommun	SE
+Stora Amten	s	58.8167	14.5833	Örebro	SE
+Stora Ämten	s	59.6704	14.6587	Grythyttan, Hällefors kommun	SE
+Södra Ämten	s	59.5223	14.0807	Lungsund, Storfors kommun	SE
+Ämtan	a	59.7844	13.2258	Sunne kommun	SE
+Ämtan	s	59.7721	13.2237	Östra Ämtervik, Sunne kommun	SE
+Ämtarevatten	s	57.9636	12.3519	Östad, Lerums kommun	SE
+Ämtasjön	s	57.1805	12.6940	Ullared, Falkenbergs kommun	SE
+Ämtasjön	s	57.2651	12.7239	Gunnarsjö, Varbergs kommun	SE
+Ämtasjön	s	57.4036	13.3206	Ambjörnarp, Tranemo kommun	SE
+Ämtatärnen	s	58.7419	14.6155	Tived, Laxå kommun	SE
+Ämtbäcken	a	59.2647	14.6369	Karlskoga kommun	SE
+Ämtbäcken	a	59.6773	14.6642	Grythyttan, Hällefors kommun	SE
+Ämtbäcken	a	59.9438	12.6110	Gunnarskog, Arvika kommun	SE
+Ämtebäck	a	58.2200	16.2188	Yxnerum, Åtvidabergs kommun	SE
+Ämtefallsjön	s	58.1038	15.4266	Ulrika, Linköpings kommun	SE
+Ämten	s	57.1931	15.3720	Åseda, Uppvidinge kommun	SE
+Ämten	s	57.7006	13.1571	Toarp, Borås kommun	SE
+Ämten	s	57.8540	15.9299	Horn, Kinda kommun	SE
+Ämten	s	57.9858	16.2122	Dalhem, Västerviks kommun	SE
+Ämten	s	58.0510	16.2526	Ukna, Västerviks kommun	SE
+Ämten	s	58.1199	15.9956	Åtvid, Åtvidabergs kommun	SE
+Ämten	s	58.2014	16.2025	Gärdserum, Åtvidabergs kommun	SE
+Ämten	s	58.2638	16.5376	Ringarum, Valdemarsviks kommun	SE
+Ämten	s	58.3199	16.2548	Östra Ryd, Söderköpings kommun	SE
+Ämten	s	58.4363	13.6627	Eggby, Skara kommun	SE
+Ämten	s	58.6148	15.5412	Hällestad, Finspångs kommun	SE
+Ämten	s	58.7254	16.0437	Simonstorp, Norrköpings kommun	SE
+Ämten	s	58.7397	16.2557	Simonstorp, Norrköpings kommun	SE
+Ämten	s	58.7555	15.6368	Hällestad, Finspångs kommun	SE
+Ämten	s	58.9474	15.5725	Regna, Finspångs kommun	SE
+Ämten	s	58.9833	16.2167	Södermanland	SE
+Ämten	s	59.3332	14.2643	Varnum, Kristinehamns kommun	SE
+Ämten	s	59.4518	14.9506	Nora kommun	SE
+Ämten	s	59.6240	15.4370	Fellingsbro, Lindesbergs kommun	SE
+Ämten	s	59.9175	12.3313	Eda kommun	SE
+Ämten	s	59.9494	12.5827	Gunnarskog, Arvika kommun	SE
+Ämten	s	60.1067	13.7520	Gustav Adolf, Hagfors kommun	SE
+Ämten	s	60.3004	13.5491	Ekshärad, Hagfors kommun	SE
+Ämtenäsegöl	s	58.1342	16.0025	Åtvid, Åtvidabergs kommun	SE
+Ämterudsälven	a	59.3512	14.2647	Bjurtjärn, Storfors kommun	SE
+Ämthyttsjön	s	59.8182	15.6319	Skinnskatteberg, Skinnskattebergs kommun	SE
+Ämtsjon	s	59.3333	14.2500	Värmland	SE
+Ämtsjön	s	59.1745	14.2404	Visnum, Kristinehamns kommun	SE
+Ämtsjön	s	60.1449	12.7897	Fryksände, Torsby kommun	SE
+Ämtögat	s	59.2619	14.6521	Karlskoga kommun	SE
+Ämtökolken	s	56.4717	13.3752	Knäred, Laholms kommun	SE
+Ämtösjön	s	56.4739	13.3740	Knäred, Laholms kommun	SE
+Åmtjärnarna	s	60.2289	13.5706	Ekshärad, Hagfors kommun	SE
+Åmtjärnen	s	64.4957	19.4685	Degerfors, Vindelns kommun	SE
+Åmträsket	s	64.4526	19.4598	Degerfors, Vindelns kommun	SE
+Åmträsket	s	64.4769	19.4835	Degerfors, Vindelns kommun	SE
+Åmträsket	s	64.7534	18.7867	Lycksele kommun	SE
+Åmträsket	s	64.8792	19.1028	Norsjö kommun	SE
+Åmträskkalven	s	64.7551	18.7595	Lycksele kommun	SE
+Övre Ämten	s	57.7522	16.1279	Locknevi, Vimmerby kommun	SE
+Övre Ämtvikssjön	s	58.9543	17.0963	Ludgo, Nyköpings kommun	SE
+Amtmannskanal	a	52.7682	12.8789	Brandenburg	DE
+Amtsgraben	a	53.5902	11.6656	Mecklenburg-Vorpommern	DE
+Amtssee	s	52.8951	13.8871	Brandenburg	DE
+Amtwiesteich	s	48.7667	15.0667	Niederösterreich	AT
+Nedre Åmtjørni	s	58.7364	7.7097	Bygland, Agder fylke	NO
+Åmtjørna	s	62.1688	6.2023	Ørsta, Møre og Romsdal	NO
+Åmtjørni,øvre	s	58.7387	7.7061	Bygland, Agder fylke	NO
+Amtorp	o	59.4310	16.4215	Tumbo, Eskilstuna kommun	SE
+Lilla Ämtefall	o	58.1008	15.4212	Ulrika, Linköpings kommun	SE
+Lilla Ämtnäs	o	58.6884	16.9922	Nikolai, Nyköpings kommun	SE
+Norra Ämten	o	60.1113	13.7521	Gustav Adolf, Hagfors kommun	SE
+Norra Ämterud	o	59.9250	12.2868	Eda kommun	SE
+Norra Ämtheden	o	59.3294	14.2301	Varnum, Kristinehamns kommun	SE
+Stora Ämtefall	o	58.1033	15.4023	Ulrika, Linköpings kommun	SE
+Södra Ämten	o	60.0967	13.7332	Gustav Adolf, Hagfors kommun	SE
+Södra Ämterud	o	59.9094	12.3009	Eda kommun	SE
+Södra Ämtheden	o	59.3254	14.2502	Varnum, Kristinehamns kommun	SE
+Ämta	o	58.7064	15.4451	Tjällmo, Motala kommun	SE
+Ämta	o	59.0274	15.2710	Svennevad, Hallsbergs kommun	SE
+Ämtan	o	59.8589	13.2277	Sunne kommun	SE
+Ämtashult	o	57.4056	13.3229	Ambjörnarp, Tranemo kommun	SE
+Ämtatorp	o	58.7515	14.6318	Tived, Laxå kommun	SE
+Ämtatorpet	o	58.7093	15.4430	Tjällmo, Motala kommun	SE
+Ämtbjörk	o	60.0893	13.5792	Ekshärad, Hagfors kommun	SE
+Ämtbjörkberg	o	60.0948	13.5804	Ekshärad, Hagfors kommun	SE
+Ämte	o	57.7420	16.1225	Locknevi, Vimmerby kommun	SE
+Ämtebo	o	57.7595	16.1344	Locknevi, Vimmerby kommun	SE
+Ämtebo	o	57.8540	15.9464	Hycklinge, Kinda kommun	SE
+Ämtefall	o	58.7413	16.2687	Simonstorp, Norrköpings kommun	SE
+Ämtelid	o	57.7619	16.1325	Locknevi, Vimmerby kommun	SE
+Ämten	o	59.3341	14.2559	Varnum, Kristinehamns kommun	SE
+Ämten	o	59.5461	14.1285	Lungsund, Storfors kommun	SE
+Ämtenäs	o	58.1382	15.9929	Åtvid, Åtvidabergs kommun	SE
+Ämtenäs	o	58.2082	16.2079	Gärdserum, Åtvidabergs kommun	SE
+Ämterud	o	59.3495	14.2683	Bjurtjärn, Storfors kommun	SE
+Ämtetorp	o	58.7271	16.0460	Simonstorp, Norrköpings kommun	SE
+Ämtetorpet	o	58.7570	15.6552	Hällestad, Finspångs kommun	SE
+Ämtevik	o	58.3341	16.8571	Sankt Anna, Söderköpings kommun	SE
+Ämtfalla	o	59.3086	14.2517	Varnum, Kristinehamns kommun	SE
+Ämthyttan	o	59.8272	15.6228	Skinnskatteberg, Skinnskattebergs kommun	SE
+Ämtliden	o	59.9114	12.3253	Eda kommun	SE
+Ämtmaren	o	57.9587	16.7547	Loftahammar, Västerviks kommun	SE
+Ämtnäs	o	58.6851	16.9875	Nikolai, Nyköpings kommun	SE
+Ämtnäset	o	59.5325	14.1000	Lungsund, Storfors kommun	SE
+Ämtsvederna	o	58.0532	16.2551	Ukna, Västerviks kommun	SE
+Ämtsätter	o	59.0501	15.2556	Hallsberg, Hallsbergs kommun	SE
+Ämtvik	o	58.9625	17.0952	Ludgo, Nyköpings kommun	SE
+Ämtö	o	58.2608	16.8677	Gryt, Valdemarsviks kommun	SE
+Ämtö	o	58.4314	13.6630	Eggby, Skara kommun	SE
+Ämtödala	o	58.2474	16.5575	Ringarum, Valdemarsviks kommun	SE
+Ämtöholm	o	57.9793	16.2255	Dalhem, Västerviks kommun	SE
+Ämtöholm	o	58.2594	16.5450	Ringarum, Valdemarsviks kommun	SE
+Ämtön	o	56.4705	13.3718	Knäred, Laholms kommun	SE
+Åmtorp	o	64.5344	19.3755	Degerfors, Vindelns kommun	SE
+Åmträsk	o	64.8860	19.1028	Norsjö kommun	SE
+Amtoft	o	57.0070	8.9423	Thisted Kommune, Nordjylland	DK
+Ämtö	o	61.6433	21.6114	Pori, Satakunta	FI		Amttoo
+Ämtaviken	v	58.7497	14.6174	Tived, Laxå kommun	SE
+Ämtenäsviken	v	58.1262	15.9904	Åtvid, Åtvidabergs kommun	SE
+Ämtesundet	v	59.4594	14.9547	Nora kommun	SE
+Ämtevik	v	57.3760	12.4652	Horred, Marks kommun	SE
+Ämteviken	v	58.3399	16.8536	Sankt Anna, Söderköpings kommun	SE
+Ämtmarsviken	v	57.9585	16.7587	Loftahammar, Västerviks kommun	SE
+Ämtviken	v	58.2663	16.8895	Gryt, Valdemarsviks kommun	SE
+Ämtviken	v	60.0909	13.7579	Gustav Adolf, Hagfors kommun	SE

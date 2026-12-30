@@ -1,0 +1,756 @@
+Perstorp	T	56.1405	13.3931	Perstorps kommun	SE	5847
+Pershagen	T	59.1526	17.6453	Södertälje kommun	SE	2235
+Persberg	T	59.7487	14.2501	Filipstads kommun	SE
+Persbo	T	60.2055	15.2249	Ludvika kommun	SE
+Persön	T	65.7417	22.1579	Luleå kommun	SE
+Persianovka	T	47.5273	39.4193	Rostov oblast	RU	15730
+Perşembe	T	41.0656	37.7714	Ordu	TR	11808
+Persan	T	49.1534	2.2722	Île-de-France	FR	9314
+Pershore	T	52.1116	-2.0759	England	GB	7626
+Perseverance	T	-4.6044	55.4643		SC	6209
+Perșinari	T	44.8019	25.4988	Dâmbovița	RO	2938
+Persico Dosimo	T	45.1859	10.1052	Lombardiet	IT	2657
+Pers-Jussy	T	46.1059	6.2695	Auvergne-Rhône-Alpes	FR	2386
+Persjotravneve	T	51.3931	28.8711	Zhytomyr Oblast	UA	2350	Kvartsytne
+Pershyi Zanasyp	T	49.0652	33.4329	Poltava oblast	UA	2240
+Persenbeug	T	48.1873	15.0881	Niederösterreich	AT	1286
+Perșani	T	45.7816	25.2128	Brașov	RO	1104
+Pershozvanivka	T	48.3378	39.4256	Luhansk oblast	UA	1071
+Perșunari	T	45.0568	26.4478	Prahova	RO	1039
+Perštejn	T	50.3817	13.1102	Ústí nad Labem Region	CZ	1017
+Persac	T	46.3446	0.7064	New Aquitaine	FR	933
+Pershe viddilennya Zolotoyi Balky	T	44.5325	33.5941	Sevastopol City	UA	551
+Perscheid	T	50.0667	7.7000	Rheinland-Pfalz	DE	383
+Persen	T	-8.5311	114.3245	Jawa Timur	ID
+Perşembe	T	41.4187	32.1598	Zonguldak	TR
+Lill-Perstjärnen	s	63.0597	15.0991	Brunflo, Östersunds kommun	SE
+Lilla-Perstabbe	s	62.2816	15.4831	Ramsjö, Ljusdals kommun	SE
+Pers bäck	a	60.4255	15.9494	Husby, Hedemora kommun	SE
+Pers tjärne	s	59.8319	13.9768	Färnebo, Filipstads kommun	SE
+Persabäcken	a	57.9469	13.6706	Fivlered, Falköpings kommun	SE
+Persbobäcken	a	60.6622	15.4870	Stora Kopparberg, Falu kommun	SE
+Persbodtjärnen	s	64.8713	20.6666	Skellefteå kommun	SE
+Persborgsgölen	s	56.1987	15.2597	Ronneby kommun	SE
+Persbybäcken	a	59.7911	13.2103	Sunne kommun	SE
+Persbäck	a	61.2737	14.1797	Älvdalen, Älvdalens kommun	SE
+Persbäcken	a	60.6529	12.9968	Dalby, Torsby kommun	SE
+Persbäcken	a	60.8326	16.0141	Svärdsjö, Falu kommun	SE
+Persejoki	a	66.3798	23.5841	Övertorneå kommun	SE
+Persejärvi	s	66.3785	23.5754	Övertorneå kommun	SE
+Persforsen	a	64.8805	20.7745	Skellefteå kommun	SE
+Persgärdeån	a	56.2565	14.9857	Hällaryd, Karlshamns kommun	SE
+Persgöl	s	57.2034	14.4202	Hjälmseryd, Sävsjö kommun	SE
+Persgöl	s	57.4821	15.9260	Vena, Hultsfreds kommun	SE
+Persgölen	s	57.6044	16.2689	Hjorted, Västerviks kommun	SE
+Pershyttbäcken	a	59.8242	15.6277	Skinnskatteberg, Skinnskattebergs kommun	SE
+Pershålet	s	64.9893	20.7111	Byske, Skellefteå kommun	SE
+Persilamp	s	60.1989	12.6215	Lekvattnet, Torsby kommun	SE
+Persmyrbäcken	a	61.9332	15.0743	Ängersjö, Härjedalens kommun	SE
+Persmyrbäcken	a	62.5031	14.3269	Klövsjö, Bergs kommun	SE
+Persmyrbäcken	a	63.9946	15.9149	Alanäs, Strömsunds kommun	SE
+Persmyrbäcken	a	64.9615	20.7562	Byske, Skellefteå kommun	SE
+Persmyrtjärnen	s	62.4081	13.4272	Hede, Härjedalens kommun	SE
+Persomajoki	a	66.1468	23.4133	Hietaniemi, Övertorneå kommun	SE
+Persomajärvi	s	66.2069	23.3819	Hietaniemi, Övertorneå kommun	SE
+Perssjön	s	56.9932	12.8020	Vessige, Falkenbergs kommun	SE
+Perstjärnen	s	57.5865	12.5576	Hyssna, Marks kommun	SE
+Perstjärnen	s	59.4187	12.0749	Silbodal, Årjängs kommun	SE
+Perstjärnen	s	61.0902	13.8740	Älvdalen, Älvdalens kommun	SE
+Perstjärnen	s	63.0182	16.3586	Håsjö, Bräcke kommun	SE
+Perstorpa sjö	s	57.3375	13.3187	Sjötofta, Tranemo kommun	SE
+Perstorpabäcken	a	57.5443	14.7326	Norra Sandsjö, Nässjö kommun	SE
+Perstorpabäcken	a	58.9047	14.7573	Askersund, Askersunds kommun	SE
+Perstorpagölen	s	56.8274	14.7545	Bergunda, Växjö kommun	SE
+Perstorpagölen	s	57.6605	15.3008	Ingatorp, Eksjö kommun	SE
+Perstorpegöl	s	57.6783	15.9097	Vimmerby kommun	SE
+Perstorpesjön	s	58.6747	15.3741	Tjällmo, Motala kommun	SE
+Perstorpsbäcken	a	56.1398	13.3468	Perstorp, Perstorps kommun	SE
+Perstorpsbäcken	a	56.1653	13.4833	Västra Torup, Hässleholms kommun	SE
+Perstorpsbäcken	a	59.5625	14.5254	Grythyttan, Hällefors kommun	SE
+Perstorpsgölen	s	56.5159	15.0456	Södra Sandsjö, Tingsryds kommun	SE
+Perstorpsgölen	s	57.6882	14.9312	Eksjö kommun	SE
+Perstorpsgölen	s	57.8683	15.2189	Sund, Ydre kommun	SE
+Perstorpsgölen	s	57.8871	15.5796	Tidersrum, Kinda kommun	SE
+Perstorpstjärnen	s	58.7549	12.2024	Dalskog, Melleruds kommun	SE
+Persängestjärnen	s	65.1981	21.2430	Hortlax, Piteå kommun	SE
+Persöbäcken	a	65.9980	22.3376	Råneå, Luleå kommun	SE
+Persöfjärden	s	65.7762	22.1180	Nederluleå, Luleå kommun	SE
+Stor-Pers sjö	s	60.3490	15.3585	Stora Tuna, Borlänge kommun	SE
+Stor-Perstjärnen	s	63.0624	15.0991	Brunflo, Östersunds kommun	SE
+Persauslammit	s	63.4350	30.2734	Pielisen Karjala, Norra Karelen	FI
+Persbakk-Vatnet	s	70.1130	19.5264	Karlsøy, Troms fylke	NO
+Persbakkelva	a	70.1164	19.5571	Karlsøy, Troms fylke	NO
+Persbekk	a	58.2703	8.3323	Lillesand, Agder fylke	NO
+Persbekken	a	58.9305	8.1024	Åmli, Agder fylke	NO
+Persbekken	a	58.9723	6.8433	Sirdal, Agder fylke	NO
+Persbekken	a	60.3444	10.8675	Gran, Innlandet fylke	NO
+Persbekken	a	62.0067	9.5007	Dovre, Innlandet fylke	NO
+Persbekken	a	62.1827	11.6149	Tolga, Innlandet fylke	NO
+Persbekken	a	62.1897	10.3870	Alvdal, Innlandet fylke	NO
+Persbråtabekken	a	60.1015	11.4507	Nes, Akershus fylke	NO
+Persbuåi	a	60.0380	9.0610	Rollag, Buskerud	NO
+Persbybekken	a	65.5049	13.9947	Hattfjelldal, Nordland fylke	NO
+Perschling	a	48.3333	15.9667	Niederösterreich	AT
+Perschling-Hochwasserkanal	a	48.2833	15.9000	Niederösterreich	AT
+Persejärvi	s	65.3939	29.2017	Kehys-Kainuu, Kajanaland	FI
+Persekorouma	s	66.0372	28.7486	Norra Österbotten	FI
+Persekuoppa	a	68.3513	25.5951	Pohjois-Lappi, Lappland	FI
+Perselammi	s	61.6079	25.7896	Lahti, Päijänne-Tavastland	FI
+Perselampi	s	62.3242	27.6640	Varkaus, Landskapet Norra Savolax	FI
+Perselampi	s	62.5850	28.6964	Joensuu, Norra Karelen	FI
+Perselampi	s	63.0358	26.2798	Sisä-Savo, Landskapet Norra Savolax	FI
+Perselampi	s	64.2536	28.7232	Kajaani, Kajanaland	FI
+Perselampi	s	65.3154	26.6141	Oulunkaari, Norra Österbotten	FI
+Perselampi	s	65.4600	29.0196	Koillismaa, Norra Österbotten	FI
+Perselampi	s	65.5452	28.5556	Koillismaa, Norra Österbotten	FI
+Perseoja	a	68.3252	24.9864	Tunturi-Lappi, Lappland	FI
+Persepuro	a	62.7514	24.8546	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Persepyöreinen	s	62.7252	27.3678	Kuopio, Landskapet Norra Savolax	FI
+Persesilmälampi	s	66.1130	27.3113	Rovaniemi, Lappland	FI
+Persesilmälampi	s	67.1077	27.6043	Itä-Lappi, Lappland	FI
+Persesilmänlampi	s	63.6538	24.9434	Nivala-Haapajärvi, Norra Österbotten	FI
+Pershagtjørna	s	58.7704	6.0337	Gjesdal, Rogaland fylke	NO
+Persheitjørna	s	64.2151	10.7327	Osen, Trøndelag fylke	NO
+Persholbekken	a	59.3180	9.4448	Skien, Telemark fylke	NO
+Persholet	s	63.4015	10.7302	Malvik, Trøndelag fylke	NO
+Pershusvatnet	s	60.1805	10.5175	Jevnaker, Akershus fylke	NO
+Persilengtjern	s	59.7996	10.6226	Nesodden, Akershus fylke	NO
+Perskalampi	s	62.3603	29.0516	Joensuu, Norra Karelen	FI
+Perskåsbekken	a	59.1931	9.3217	Skien, Telemark fylke	NO
+Perslammi	s	60.7503	24.0782	Riihimäki, Egentliga Tavastland	FI
+Perslammi	s	61.7332	22.2748	Pori, Satakunta	FI
+Perslampi	s	61.3352	28.9269	Imatra, Södra Karelen	FI
+Perslampi	s	61.4131	27.1275	Mikkeli, Södra Savolax	FI
+Perslampi	s	61.6110	29.7107	Imatra, Södra Karelen	FI
+Persleiggrovi	a	60.7526	6.5150	Voss, Vestland fylke	NO
+Perslettbekken	a	63.6482	10.3461	Trøndelag fylke	NO
+Perslættbekken	a	63.1563	8.9316	Heim, Trøndelag fylke	NO
+Persmyrtjenn	s	58.7540	8.6542	Vegårshei, Agder fylke	NO
+Personlammi	s	61.5618	24.0553	Tampere, Birkaland	FI
+Personlampi	s	62.6365	26.7995	Sisä-Savo, Landskapet Norra Savolax	FI
+Personoja	a	61.5563	24.0508	Tampere, Birkaland	FI
+Personoja	a	65.4219	25.3599	Oulunkaari, Norra Österbotten	FI
+Perspytten	s	58.4722	7.0783	Kvinesdal, Agder fylke	NO
+Perssilmänlammit	s	64.3429	28.8821	Kehys-Kainuu, Kajanaland	FI
+Persteņa Ezers	s	55.8983	27.1806	Krāslava, Krāslava Municipality	LV
+Perstilla	s	68.7433	16.3725	Harstad, Troms fylke	NO
+Perstjenn	s	58.6939	8.9167	Vegårshei, Agder fylke	NO
+Perstjenn	s	58.8187	9.0447	Gjerstad, Agder fylke	NO
+Perstjenn	s	58.9835	9.1920	Drangedal, Telemark fylke	NO
+Perstjenn	s	59.1760	9.1770	Drangedal, Telemark fylke	NO
+Perstjernet	s	60.5203	11.7179	Nord-Odal, Innlandet fylke	NO
+Perstjernet	s	61.3313	9.1506	Øystre Slidre, Innlandet fylke	NO
+Perstjødn	s	58.6932	7.0362	Kvinesdal, Agder fylke	NO
+Perstjødne	s	58.7072	7.1668	Kvinesdal, Agder fylke	NO
+Perstjønn	s	58.2254	7.6434	Lindesnes, Agder fylke	NO
+Perstjønn	s	58.9729	8.6423	Nissedal, Telemark fylke	NO
+Perstjønn	s	59.5020	9.2360	Notodden, Telemark fylke	NO
+Perstjønnan	s	60.3217	8.2805	Nore og Uvdal, Buskerud	NO
+Perstjønnbekken	a	58.9751	8.6422	Nissedal, Telemark fylke	NO
+Perstjørn	s	59.5054	9.4678	Midt-Telemark, Telemark fylke	NO
+Perstjørna	s	58.7042	6.0445	Bjerkreim, Rogaland fylke	NO
+Perstjørna	s	58.9280	8.0973	Åmli, Agder fylke	NO
+Perstjørna	s	63.8524	11.0010	Inderøy, Trøndelag fylke	NO
+Perstjørni	s	62.2229	8.5626	Lesja, Innlandet fylke	NO
+Perstølputten	s	61.0397	9.5324	Etnedal, Innlandet fylke	NO
+Persvangen	a	60.1179	12.3918	Kongsvinger, Innlandet fylke	NO
+Persvatn	s	58.8632	7.0318	Sirdal, Agder fylke	NO
+Persvatn	s	59.3394	8.4162	Kviteseid, Telemark fylke	NO
+Persvetjernet	s	60.9977	10.6644	Ringsaker, Innlandet fylke	NO
+Persætersjøen	s	60.7583	12.1226	Åsnes, Innlandet fylke	NO
+Persöfladan	s	59.9622	23.6120	Nyland	FI
+Persøkkbekken	a	60.5384	12.2590	Grue, Innlandet fylke	NO
+Peršokšna	a	55.1248	25.9018	Svencionys, Vilnius	LT
+Peršėkė	a	54.3167	23.8333		LT
+Peršėkė	a	54.5288	23.8920		LT
+Pērse	a	56.6377	25.4151	Aizkraukle Municipality	LV
+Pērses Dzirnavezers	s	56.6550	25.4456	Kokneses pagasts, Aizkraukle Municipality	LV
+Étang des Personnes	s	48.5319	0.8461	Orne, Normandie	FR
+Gamla Pershyttan	o	59.4931	14.9987	Nora kommun	SE
+Lill-Pers	o	61.4336	15.4819	Voxna, Ovanåkers kommun	SE
+Lilla Persbo	o	58.2684	12.4547	Norra Björke, Trollhättan kommun	SE
+Lilla Perstorp	o	55.5436	13.4603	Genarp, Lunds kommun	SE
+Lilla Perstorp	o	57.3340	13.3184	Sjötofta, Tranemo kommun	SE
+Lilla Perstorp	o	57.7771	14.6033	Järsnäs, Jönköpings kommun	SE
+Lilla Perstorp	o	58.5379	15.6005	Stjärnorp, Linköpings kommun	SE
+Lilla Perstorp	o	58.5879	14.4720	Undenäs, Karlsborgs kommun	SE
+Lilla Perstorp	o	58.6864	14.2472	Halna, Töreboda kommun	SE
+Nedre Persbo	o	60.1850	15.2156	Ludvika kommun	SE
+Norra Persby	o	60.6667	12.9833	Torsby kommun	SE
+Norra Pershyttan	o	60.3364	15.9050	Hedemora kommun	SE
+Norra Persmåla	o	56.7499	15.9713	Madesjö, Nybro kommun	SE
+Norra Perstorp	o	58.9055	14.7646	Askersund, Askersunds kommun	SE
+Nya Pershyttan	o	59.4700	14.9479	Nora kommun	SE
+Pers	o	57.1634	12.5507	Skällinge, Varbergs kommun	SE
+Pers	o	57.1642	12.2690	Lindberg, Varbergs kommun	SE
+Pers	o	60.0415	16.5020	Möklinta, Sala kommun	SE
+Pers	o	60.1705	16.4181	By, Avesta kommun	SE
+Pers	o	60.2426	16.4542	By, Avesta kommun	SE
+Pers	o	60.5101	16.7083	Årsunda, Sandvikens kommun	SE
+Pers	o	60.5137	16.7358	Årsunda, Sandvikens kommun	SE
+Pers	o	60.5461	16.8402	Årsunda, Sandvikens kommun	SE
+Pers	o	60.6196	16.9721	Valbo, Gävle kommun	SE
+Pers	o	60.6631	16.8004	Sandviken, Sandvikens kommun	SE
+Pers	o	60.6890	16.3215	Ovansjö, Sandvikens kommun	SE
+Pers	o	60.7269	15.8069	Svärdsjö, Falu kommun	SE
+Pers	o	61.5894	14.1903	Mora kommun	SE
+Pers	o	61.7532	16.1914	Järvsö, Ljusdals kommun	SE
+Pers	o	61.9153	17.0048	Bergsjö, Nordanstigs kommun	SE
+Pers fäbod	o	60.5087	16.3207	Torsåker, Hofors kommun	SE
+Pers fäbodar	o	60.6809	16.7727	Sandviken, Sandvikens kommun	SE
+Pers kas	o	58.4690	11.4309	Tossene, Sotenäs kommun	SE
+Persagården	o	57.1052	14.0509	Tånnö, Värnamo kommun	SE
+Persagården	o	57.9932	13.3911	Börstig, Falköpings kommun	SE
+Persahusen	o	55.7010	14.1504	Ravlunda, Simrishamns kommun	SE
+Persarvet	o	60.6638	15.8503	Sundborn, Falu kommun	SE
+Persastället	o	56.4987	13.8273	Hallaryd, Älmhults kommun	SE
+Persatorp	o	56.8687	14.2166	Ryssby, Ljungby kommun	SE
+Persatorpet	o	56.6646	14.0144	Pjätteryd, Älmhults kommun	SE
+Persatorps grenadjärtorp	o	56.8924	14.1683	Ryssby, Ljungby kommun	SE
+Persbacka	o	60.6464	16.5538	Ovansjö, Sandvikens kommun	SE
+Persbacka	o	60.7130	17.1656	Hille, Gävle kommun	SE
+Persbacka	o	61.2100	16.6080	Hanebo, Bollnäs kommun	SE
+Persbacka	o	61.2921	17.1318	Söderhamn, Söderhamns kommun	SE
+Persbacka	o	61.4529	16.4585	Arbrå, Bollnäs kommun	SE
+Persbacka	o	65.7903	17.6202	Arjeplog, Arjeplogs kommun	SE
+Persberg	o	56.3267	14.6497	Kyrkhult, Olofströms kommun	SE
+Persberg	o	58.2934	13.5936	Hornborga, Falköpings kommun	SE
+Persberg	o	58.3396	13.8580	Norra Kyrketorp, Skövde kommun	SE
+Persberg	o	58.3475	13.9594	Varola, Skövde kommun	SE
+Persberg	o	58.6103	13.7335	Lugnås, Mariestads kommun	SE
+Persberg	o	58.8797	14.9948	Hammar, Askersunds kommun	SE
+Persberg	o	58.8954	14.8364	Askersund, Askersunds kommun	SE
+Persberg	o	59.0071	17.6924	Mörkö, Södertälje kommun	SE
+Persberg	o	59.0699	15.7629	Västra Vingåker, Vingåkers kommun	SE
+Persberg	o	59.1247	15.8355	Västra Vingåker, Vingåkers kommun	SE
+Persberg	o	59.1815	18.0774	Huddinge kommun	SE
+Persberg	o	59.2270	15.0046	Vintrosa, Örebro kommun	SE
+Persberg	o	59.2377	15.2031	Örebro kommun	SE
+Persberg	o	59.2533	15.3755	Örebro kommun	SE
+Persberg	o	59.3396	15.4911	Lillkyrka, Örebro kommun	SE
+Persberg	o	59.3436	15.5184	Lillkyrka, Örebro kommun	SE
+Persberg	o	59.4683	15.2791	Frövi, Lindesbergs kommun	SE
+Persberg	o	59.5651	16.1271	Munktorp, Köpings kommun	SE
+Persberg	o	59.7159	17.4198	Fittja, Enköpings kommun	SE
+Persberg	o	59.7213	17.8369	Knivsta kommun	SE
+Persberg	o	59.9815	13.4146	Norra Råda, Hagfors kommun	SE
+Persberg	o	60.5466	16.3940	Torsåker, Hofors kommun	SE
+Persberg	o	61.1353	16.5611	Hanebo, Bollnäs kommun	SE
+Persberg	o	61.2959	16.9562	Söderala, Söderhamns kommun	SE
+Persberg	o	61.3002	13.1321	Transtrand, Malung-Sälens kommun	SE
+Persberg	o	65.5266	20.6393	Piteå kommun	SE
+Persberga	o	58.9418	16.7551	Årdala, Flens kommun	SE
+Persberget	o	59.7424	14.2627	Färnebo, Filipstads kommun	SE
+Persbo	o	55.3782	13.2957	Södra Åby, Trelleborgs kommun	SE
+Persbo	o	55.4026	14.1488	Löderup, Ystads kommun	SE
+Persbo	o	55.4137	13.5756	Skivarp, Skurups kommun	SE
+Persbo	o	55.4540	13.9443	Stora Köpinge, Ystads kommun	SE
+Persbo	o	55.6361	13.2517	Kyrkheddinge, Staffanstorps kommun	SE
+Persbo	o	55.7601	12.9263	Barsebäck, Kävlinge kommun	SE
+Persbo	o	55.7646	13.0684	Stävie, Kävlinge kommun	SE
+Persbo	o	56.1225	12.9163	Björnekulla, Åstorps kommun	SE
+Persbo	o	56.2177	14.7439	Mörrum, Karlshamns kommun	SE
+Persbo	o	56.4762	15.8108	Gullabo, Torsås kommun	SE
+Persbo	o	57.6920	15.4214	Ingatorp, Eksjö kommun	SE
+Persbo	o	57.7534	14.7785	Flisby, Nässjö kommun	SE
+Persbo	o	57.8004	13.2371	Södra Ving, Ulricehamns kommun	SE
+Persbo	o	58.0793	13.6739	Vartofta-Åsaka, Falköpings kommun	SE
+Persbo	o	58.1055	15.5642	Tjärstad, Kinda kommun	SE
+Persbo	o	58.1522	16.3778	Hannäs, Åtvidabergs kommun	SE
+Persbo	o	58.1858	13.5618	Falköping, Falköpings kommun	SE
+Persbo	o	58.2301	14.2174	Norra Fågelås, Hjo kommun	SE
+Persbo	o	58.2346	14.0972	Fröjered, Tidaholms kommun	SE
+Persbo	o	58.2719	12.4801	Norra Björke, Trollhättan kommun	SE
+Persbo	o	58.2791	14.0307	Fridene, Hjo kommun	SE
+Persbo	o	58.2994	15.6374	Skeda, Linköpings kommun	SE
+Persbo	o	58.3377	14.0269	Värsås, Skövde kommun	SE
+Persbo	o	58.4095	13.6010	Skärv, Skara kommun	SE
+Persbo	o	58.4657	13.3311	Hangelösa, Götene kommun	SE
+Persbo	o	58.4693	15.0311	Västra Stenby, Motala kommun	SE
+Persbo	o	58.6822	14.3085	Undenäs, Karlsborgs kommun	SE
+Persbo	o	59.4928	13.7553	Väse, Karlstads kommun	SE
+Persbo	o	59.4948	16.3564	Rytterne, Västerås kommun	SE
+Persbo	o	59.5068	16.1201	Munktorp, Köpings kommun	SE
+Persbo	o	59.5466	16.7202	Kärrbo, Västerås kommun	SE
+Persbo	o	59.5469	16.2070	Kolbäck, Hallstahammars kommun	SE
+Persbo	o	59.5742	15.7085	Västra Skedvi, Köpings kommun	SE
+Persbo	o	59.5960	15.2767	Lindesberg, Lindesbergs kommun	SE
+Persbo	o	59.5962	16.2481	Hallstahammar, Hallstahammars kommun	SE
+Persbo	o	59.6075	16.3048	Hallstahammar, Hallstahammars kommun	SE
+Persbo	o	59.6267	16.4662	Västerås kommun	SE
+Persbo	o	59.6533	16.3481	Lillhärad, Västerås kommun	SE
+Persbo	o	59.6619	15.4528	Ramsberg, Lindesbergs kommun	SE
+Persbo	o	59.6830	15.9530	Gunnilbo, Skinnskattebergs kommun	SE
+Persbo	o	59.7625	17.5602	Dalby, Uppsala kommun	SE
+Persbo	o	59.7803	17.2170	Nysätra, Enköpings kommun	SE
+Persbo	o	59.7832	15.2889	Ramsberg, Lindesbergs kommun	SE
+Persbo	o	59.7844	16.6898	Sevalla, Västerås kommun	SE
+Persbo	o	59.7912	16.5983	Kumla, Sala kommun	SE
+Persbo	o	59.8450	16.6865	Tärna, Sala kommun	SE
+Persbo	o	59.8492	16.9069	Altuna, Enköpings kommun	SE
+Persbo	o	59.8717	17.3098	Åland, Uppsala kommun	SE
+Persbo	o	59.8788	16.0701	Ramnäs, Surahammars kommun	SE
+Persbo	o	59.8939	15.5953	Skinnskatteberg, Skinnskattebergs kommun	SE
+Persbo	o	59.9176	16.4217	Kila, Sala kommun	SE
+Persbo	o	59.9361	17.2087	Järlåsa, Uppsala kommun	SE
+Persbo	o	59.9456	16.8329	Västerlövsta, Heby kommun	SE
+Persbo	o	59.9594	16.6154	Sala kommun	SE
+Persbo	o	60.0021	16.3675	Västerfärnebo, Sala kommun	SE
+Persbo	o	60.0212	14.9272	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Persbo	o	60.0258	16.9856	Huddunge, Heby kommun	SE
+Persbo	o	60.0321	17.4618	Skuttunge, Uppsala kommun	SE
+Persbo	o	60.0335	16.1345	Karbenning, Norbergs kommun	SE
+Persbo	o	60.0504	16.7766	Enåker, Heby kommun	SE
+Persbo	o	60.0524	15.9272	Norberg, Norbergs kommun	SE
+Persbo	o	60.1395	17.3511	Björklinge, Uppsala kommun	SE
+Persbo	o	60.2022	17.4001	Tierp, Tierps kommun	SE
+Persbo	o	60.2203	17.2082	Östervåla, Heby kommun	SE
+Persbo	o	60.2627	16.2154	Garpenberg, Hedemora kommun	SE
+Persbo	o	60.3829	15.8216	Stora Skedvi, Säters kommun	SE
+Persbo	o	60.4197	16.5381	Torsåker, Hofors kommun	SE
+Persbo	o	60.4745	15.5149	Stora Tuna, Borlänge kommun	SE
+Persbo	o	60.4764	15.7641	Vika, Falu kommun	SE
+Persbo	o	60.5163	17.6540	Västland, Tierps kommun	SE
+Persbo	o	60.9260	16.7243	Ockelbo kommun	SE
+Persbo	o	61.0666	16.3583	Hanebo, Bollnäs kommun	SE
+Persbo	o	61.3477	13.2126	Transtrand, Malung-Sälens kommun	SE
+Persbo	o	61.6113	14.0597	Mora kommun	SE
+Persbo	o	61.6880	14.7508	Hamra, Ljusdals kommun	SE
+Persbo	o	61.7803	17.0191	Hög, Hudiksvalls kommun	SE
+Persbo	o	61.8354	16.7578	Norrbo, Hudiksvalls kommun	SE
+Persbo	o	61.8623	16.5504	Bjuråker, Hudiksvalls kommun	SE
+Persbo	o	61.9228	17.1222	Harmånger, Nordanstigs kommun	SE
+Persbo	o	61.9465	16.3508	Bjuråker, Hudiksvalls kommun	SE
+Persbo	o	62.3570	13.8889	Vemdalen, Härjedalens kommun	SE
+Persbo	o	63.1537	17.4154	Multrå, Sollefteå kommun	SE
+Persbo	o	63.3732	18.4158	Mo, Örnsköldsviks kommun	SE
+Persboda	o	59.2521	17.6561	Salem, Södertälje kommun	SE
+Persboda	o	59.5527	18.5200	Roslags-Kulla, Österåkers kommun	SE
+Persboda	o	59.5931	18.4669	Riala, Norrtälje kommun	SE
+Persboda	o	59.6394	15.0523	Linde, Lindesbergs kommun	SE
+Persboda	o	62.3052	17.1326	Tuna, Sundsvalls kommun	SE
+Persbodarna	o	60.3500	15.9000	Hedemora kommun	SE
+Persbodarne	o	60.3410	15.8807	Hedemora kommun	SE
+Persbol	o	59.0738	14.2919	Rudskoga, Kristinehamns kommun	SE
+Persbol	o	59.1229	14.9323	Hackvad, Lekebergs kommun	SE
+Persbol	o	59.1521	14.1792	Visnum, Kristinehamns kommun	SE
+Persbol	o	59.4619	14.0137	Ölme, Kristinehamns kommun	SE
+Persbol	o	59.4763	14.0116	Ölme, Karlstads kommun	SE
+Persbol	o	59.5377	13.9690	Väse, Karlstads kommun	SE
+Persbol	o	59.6350	13.6787	Nyed, Karlstads kommun	SE
+Persbolund	o	60.4997	16.4936	Torsåker, Hofors kommun	SE
+Persborg	o	55.5819	13.0302	Malmö kommun	SE
+Persborg	o	55.5907	13.3514	Lyngby, Lunds kommun	SE
+Persborg	o	56.0986	15.8283	Torhamn, Karlskrona kommun	SE
+Persborg	o	56.2011	15.2789	Ronneby kommun	SE
+Persborg	o	56.2864	15.5734	Fridlevstad, Karlskrona kommun	SE
+Persborg	o	56.5980	14.2322	Stenbrohult, Älmhults kommun	SE
+Persborg	o	56.8107	14.6016	Öja, Växjö kommun	SE
+Persborg	o	58.9209	11.2058	Skee, Strömstads kommun	SE
+Persborg	o	58.9882	15.8640	Skedevi, Finspångs kommun	SE
+Persborg	o	59.0957	15.9637	Österåker, Vingåkers kommun	SE
+Persborg	o	59.2655	16.5982	Ärla, Eskilstuna kommun	SE
+Persborg	o	59.6478	18.2362	Kårsta, Vallentuna kommun	SE
+Persborg	o	59.7769	17.5628	Dalby, Uppsala kommun	SE
+Persborg	o	59.7796	17.8733	Lagga, Knivsta kommun	SE
+Persborg	o	59.7835	17.8231	Lagga, Knivsta kommun	SE
+Persborg	o	59.9130	18.1310	Almunge, Uppsala kommun	SE
+Persborg	o	60.3956	16.7195	Österfärnebo, Sandvikens kommun	SE
+Persborg	o	60.6483	17.0519	Valbo, Gävle kommun	SE
+Persborg	o	60.6605	16.7923	Sandviken, Sandvikens kommun	SE
+Persborg	o	60.7138	17.2536	Gävle kommun	SE
+Persborg	o	60.8975	15.0784	Rättvik, Rättviks kommun	SE
+Persby	o	59.6615	13.1384	Västra Ämtervik, Sunne kommun	SE
+Persby	o	59.7955	13.2042	Sunne kommun	SE
+Persby	o	60.1577	13.0237	Fryksände, Torsby kommun	SE
+Persby	o	60.6520	12.9875	Dalby, Torsby kommun	SE
+Persbygget	o	57.4161	14.2352	Tofteryd, Vaggeryds kommun	SE
+Persbyhammar	o	59.1088	12.5876	Mo, Åmåls kommun	SE
+Persbyheden	o	60.6560	12.9881	Dalby, Torsby kommun	SE
+Persbylånga	o	60.2438	17.7231	Tegelsmora, Tierps kommun	SE
+Persbyn	o	59.1210	12.6376	Mo, Åmåls kommun	SE
+Persbyn	o	59.2110	12.2713	Sillerud, Årjängs kommun	SE
+Persbäcken	o	59.5958	15.1964	Lindesberg, Lindesbergs kommun	SE
+Persdal	o	57.4104	13.2757	Ambjörnarp, Tranemo kommun	SE
+Persdal	o	58.6731	16.2210	Kvillinge, Norrköpings kommun	SE
+Persdal	o	59.0809	15.7685	Västra Vingåker, Vingåkers kommun	SE
+Persdal	o	59.6405	18.1746	Frösunda, Vallentuna kommun	SE
+Persdal	o	59.9305	16.5728	Sala kommun	SE
+Persdala	o	55.4780	13.9511	Stora Köpinge, Ystads kommun	SE
+Perseberget	o	59.0083	11.3484	Näsinge, Strömstads kommun	SE
+Persegård	o	55.4346	13.5114	Svenstorp, Skurups kommun	SE
+Persegården	o	58.7744	11.5513	Naverstad, Tanums kommun	SE
+Persemölla	o	55.4319	13.5115	Svenstorp, Skurups kommun	SE
+Perserud	o	59.2321	12.7567	Kila, Säffle kommun	SE
+Perserud	o	59.6963	12.5207	Ny, Arvika kommun	SE
+Perserud	o	59.7233	12.6648	Arvika kommun	SE
+Perserud	o	60.0593	12.5693	Bogen, Arvika kommun	SE
+Perses	o	59.5430	12.5982	Glava, Arvika kommun	SE
+Perses	o	61.2938	16.5390	Segersta, Bollnäs kommun	SE
+Perses	o	61.3060	16.8704	Mo, Söderhamns kommun	SE
+Persfält	o	56.6069	12.9445	Trönninge, Halmstads kommun	SE
+Persgruvan	o	59.8455	15.5609	Skinnskatteberg, Skinnskattebergs kommun	SE
+Persgärde	o	56.2632	14.9578	Hällaryd, Karlshamns kommun	SE
+Persgård	o	55.9887	14.3469	Trolle-Ljungby, Kristianstads kommun	SE
+Persgård	o	56.0452	14.3957	Gualöv, Bromölla kommun	SE
+Persgård	o	56.0538	12.7465	Helsingborg kommun	SE
+Persgård	o	56.7576	13.9342	Södra Ljunga, Ljungby kommun	SE
+Persgård	o	57.0555	12.5446	Sibbarp, Varbergs kommun	SE
+Persgård	o	57.0957	12.3513	Hunnestad, Varbergs kommun	SE
+Persgård	o	57.2815	12.4046	Veddige, Varbergs kommun	SE
+Persgård	o	57.4751	12.1633	Fjärås, Kungsbacka kommun	SE
+Persgården	o	55.4584	13.1464	Stora Slågarp, Trelleborgs kommun	SE
+Persgården	o	55.6204	13.5950	Everlöv, Sjöbo kommun	SE
+Persgården	o	56.1304	13.3894	Perstorp, Perstorps kommun	SE
+Persgården	o	56.6066	13.2819	Veinge, Laholms kommun	SE
+Persgården	o	56.7139	14.7266	Kalvsvik, Växjö kommun	SE
+Persgården	o	56.7482	14.5586	Skatelöv, Alvesta kommun	SE
+Persgården	o	56.7542	14.6224	Skatelöv, Alvesta kommun	SE
+Persgården	o	56.7786	13.9086	Kånna, Ljungby kommun	SE
+Persgården	o	56.8259	14.5874	Öja, Växjö kommun	SE
+Persgården	o	56.8575	14.6041	Öja, Växjö kommun	SE
+Persgården	o	57.0031	14.5087	Slätthög, Alvesta kommun	SE
+Persgården	o	57.3254	15.2824	Nye, Vetlanda kommun	SE
+Persgården	o	57.3512	15.2783	Nye, Vetlanda kommun	SE
+Persgården	o	57.3902	15.2733	Alseda, Vetlanda kommun	SE
+Persgården	o	57.4008	15.3216	Alseda, Vetlanda kommun	SE
+Persgården	o	57.4744	12.6248	Skene, Marks kommun	SE
+Persgården	o	57.7631	12.5722	Töllsjö, Bollebygds kommun	SE
+Persgården	o	58.0169	14.3205	Visingsö, Jönköpings kommun	SE
+Persgården	o	58.2109	13.1045	Längjum, Vara kommun	SE
+Persgården	o	58.2246	12.3892	Väne-Åsaka, Trollhättan kommun	SE
+Persgården	o	58.2760	12.4111	Västra Tunhem, Vänersborgs kommun	SE
+Persgården	o	58.3462	11.8359	Herrestad, Uddevalla kommun	SE
+Persgården	o	58.4515	12.7762	Friel, Lidköpings kommun	SE
+Persgården	o	58.5243	14.0206	Götlunda, Skövde kommun	SE
+Persgården	o	58.5534	11.4847	Kville, Tanums kommun	SE
+Persgården	o	58.5800	13.0905	Strö, Lidköpings kommun	SE
+Persgården	o	58.6630	13.8146	Leksberg, Mariestads kommun	SE
+Persgården	o	59.7918	15.1482	Ramsberg, Lindesbergs kommun	SE
+Persgården	o	60.6556	12.9747	Dalby, Torsby kommun	SE
+Persgårdsbodarna	o	63.3624	13.7608	Alsen, Krokoms kommun	SE
+Pershage	o	60.0579	16.7474	Enåker, Heby kommun	SE
+Pershaget	o	59.7108	12.6748	Arvika kommun	SE
+Persheden	o	60.5787	13.0881	Dalby, Torsby kommun	SE
+Pershem	o	56.6847	16.2434	Dörby, Kalmar kommun	SE
+Pershem	o	60.7212	16.7956	Sandviken, Sandvikens kommun	SE
+Pershem	o	61.4131	16.4169	Bollnäs kommun	SE
+Pershem	o	61.9388	17.1724	Harmånger, Nordanstigs kommun	SE
+Pershult	o	56.3837	13.2569	Våxtorp, Laholms kommun	SE
+Pershult	o	56.4105	13.2316	Våxtorp, Laholms kommun	SE
+Pershult	o	56.5945	13.3651	Knäred, Laholms kommun	SE
+Pershult	o	57.5448	15.0128	Höreda, Eksjö kommun	SE
+Pershult	o	57.6556	15.2551	Hult, Eksjö kommun	SE
+Pershult	o	57.7380	14.2114	Barnarp, Jönköpings kommun	SE
+Pershult	o	58.1841	15.5953	Tjärstad, Kinda kommun	SE
+Pershultet	o	56.8769	13.0739	Torup, Hylte kommun	SE
+Pershyttan	o	58.6426	15.5845	Hällestad, Finspångs kommun	SE
+Pershyttan	o	59.4998	14.9768	Nora kommun	SE
+Pershyttan	o	59.5020	15.0130	Nora kommun	SE
+Pershäll	o	56.0081	13.0793	Kågeröd, Svalövs kommun	SE
+Pershöjd	o	59.7066	14.1885	Filipstad, Filipstads kommun	SE
+Pershöjd	o	59.8292	13.9708	Färnebo, Filipstads kommun	SE
+Persköp	o	56.2630	13.1548	Rya, Örkelljunga kommun	SE
+Persliden	o	64.7493	19.9074	Norsjö kommun	SE
+Perslund	o	55.8033	13.1775	Stora Harrie, Kävlinge kommun	SE
+Perslund	o	57.3329	13.3043	Sjötofta, Tranemo kommun	SE
+Perslund	o	58.0961	16.0959	Gärdserum, Åtvidabergs kommun	SE
+Perslund	o	58.9015	14.5376	Finnerödja, Laxå kommun	SE
+Perslund	o	59.1238	15.8955	Österåker, Vingåkers kommun	SE
+Perslund	o	59.8020	17.7585	Danmark, Uppsala kommun	SE
+Perslund	o	60.0887	16.5326	Möklinta, Sala kommun	SE
+Perslund	o	60.9662	16.4231	Ockelbo kommun	SE
+Perslunden	o	62.9203	17.8883	Bjärtrå, Kramfors kommun	SE
+Persmyren	o	58.9082	12.6062	Tydje, Åmåls kommun	SE
+Persmyren	o	62.5032	14.3116	Klövsjö, Bergs kommun	SE
+Persmåla	o	56.2513	15.7727	Augerum, Karlskrona kommun	SE
+Persmåla	o	56.5538	15.2797	Älmeboda, Tingsryds kommun	SE
+Persmåla	o	56.7008	15.4939	Algutsboda, Emmaboda kommun	SE
+Persmåla	o	56.7498	15.9790	Madesjö, Nybro kommun	SE
+Persmåla	o	56.8606	16.2552	Ryssby, Kalmar kommun	SE
+Persmåla	o	57.2228	15.1283	Södra Solberga, Vetlanda kommun	SE
+Persmåla	o	57.2615	16.0168	Mörlunda, Hultsfreds kommun	SE
+Persmålen	o	58.1455	15.1710	Åsbo, Boxholms kommun	SE
+Persmålen	o	58.2867	15.1501	Mjölby kommun	SE
+Persnäs	o	57.0667	16.9348	Persnäs, Borgholms kommun	SE
+Persnäs	o	57.2695	16.0577	Döderhult, Oskarshamns kommun	SE
+Persomajärvi	o	66.1965	23.3851	Hietaniemi, Övertorneå kommun	SE
+Persraningen	o	64.2860	20.9378	Nysätra, Robertsfors kommun	SE
+Persro	o	56.5573	15.6387	Vissefjärda, Emmaboda kommun	SE
+Persro	o	58.4600	13.5007	Ledsjö, Götene kommun	SE
+Persstugan	o	59.1371	16.0711	Julita, Katrineholms kommun	SE
+Persta	o	65.9616	22.3842	Råneå, Luleå kommun	SE
+Perstorp	o	55.4577	13.0480	Håslöv, Vellinge kommun	SE
+Perstorp	o	55.5152	13.3026	Börringe, Svedala kommun	SE
+Perstorp	o	55.6292	14.1403	Sankt Olof, Simrishamns kommun	SE
+Perstorp	o	55.8625	13.6650	Hörby kommun	SE
+Perstorp	o	55.9371	13.2154	Torrlösa, Svalövs kommun	SE
+Perstorp	o	55.9642	13.5450	Höör, Höörs kommun	SE
+Perstorp	o	56.1142	14.2287	Österslöv, Kristianstads kommun	SE
+Perstorp	o	56.1225	14.5720	Näsum, Bromölla kommun	SE
+Perstorp	o	56.1759	13.1502	Klippan, Klippans kommun	SE
+Perstorp	o	56.1821	14.3161	Oppmanna, Kristianstads kommun	SE
+Perstorp	o	56.1862	14.7310	Mörrum, Karlshamns kommun	SE
+Perstorp	o	56.2084	12.9488	Höja, Ängelholms kommun	SE
+Perstorp	o	56.2162	15.1184	Bräkne-Hoby, Ronneby kommun	SE
+Perstorp	o	56.2304	15.8467	Jämjö, Karlskrona kommun	SE
+Perstorp	o	56.2793	14.0732	Östra Broby, Östra Göinge kommun	SE
+Perstorp	o	56.2832	15.5322	Fridlevstad, Karlskrona kommun	SE
+Perstorp	o	56.3027	12.9981	Tåssjö, Ängelholms kommun	SE
+Perstorp	o	56.3245	14.5903	Kyrkhult, Olofströms kommun	SE
+Perstorp	o	56.3688	13.5817	Vittsjö, Hässleholms kommun	SE
+Perstorp	o	56.3709	16.4270	Södra Möckleby, Mörbylånga kommun	SE
+Perstorp	o	56.3879	12.9208	Östra Karup, Båstads kommun	SE
+Perstorp	o	56.4128	15.5702	Sillhövda, Karlskrona kommun	SE
+Perstorp	o	56.4350	12.7412	Hov, Båstads kommun	SE
+Perstorp	o	56.4365	12.6577	Hov, Båstads kommun	SE
+Perstorp	o	56.4699	16.0105	Söderåkra, Torsås kommun	SE
+Perstorp	o	56.4700	13.5568	Markaryd, Markaryds kommun	SE
+Perstorp	o	56.4767	13.1766	Ränneslöv, Laholms kommun	SE
+Perstorp	o	56.5212	15.0536	Södra Sandsjö, Tingsryds kommun	SE
+Perstorp	o	56.5415	14.0673	Göteryd, Älmhults kommun	SE
+Perstorp	o	56.5425	13.7412	Traryd, Markaryds kommun	SE
+Perstorp	o	56.5515	13.7057	Traryd, Markaryds kommun	SE
+Perstorp	o	56.5737	14.0211	Pjätteryd, Älmhults kommun	SE
+Perstorp	o	56.5957	14.1220	Pjätteryd, Älmhults kommun	SE
+Perstorp	o	56.5988	14.2914	Virestad, Älmhults kommun	SE
+Perstorp	o	56.6161	13.0107	Eldsberga, Halmstads kommun	SE
+Perstorp	o	56.6505	14.2854	Virestad, Älmhults kommun	SE
+Perstorp	o	56.6821	16.2424	Dörby, Kalmar kommun	SE
+Perstorp	o	56.6843	14.0805	Pjätteryd, Älmhults kommun	SE
+Perstorp	o	56.7000	15.4999	Algutsboda, Emmaboda kommun	SE
+Perstorp	o	56.7167	14.9922	Nöbbele, Växjö kommun	SE
+Perstorp	o	56.7213	14.1697	Agunnaryd, Ljungby kommun	SE
+Perstorp	o	56.7368	16.1580	Förlösa, Kalmar kommun	SE
+Perstorp	o	56.7438	12.9006	Övraby, Halmstads kommun	SE
+Perstorp	o	56.8227	13.7795	Angelstad, Ljungby kommun	SE
+Perstorp	o	56.8273	12.7364	Getinge, Halmstads kommun	SE
+Perstorp	o	56.8287	14.7561	Bergunda, Växjö kommun	SE
+Perstorp	o	56.8336	15.9851	Kristvalla, Nybro kommun	SE
+Perstorp	o	56.8553	14.5010	Blädinge, Alvesta kommun	SE
+Perstorp	o	56.8598	12.6811	Slöinge, Falkenbergs kommun	SE
+Perstorp	o	56.9231	12.7142	Abild, Falkenbergs kommun	SE
+Perstorp	o	56.9294	14.6319	Lekaryd, Alvesta kommun	SE
+Perstorp	o	56.9297	14.4161	Hjortsberga, Alvesta kommun	SE
+Perstorp	o	56.9838	13.8702	Vittaryd, Ljungby kommun	SE
+Perstorp	o	56.9864	13.7046	Ås, Ljungby kommun	SE
+Perstorp	o	57.0647	12.4374	Dagsås, Varbergs kommun	SE
+Perstorp	o	57.0940	13.8549	Torskinge, Värnamo kommun	SE
+Perstorp	o	57.1082	13.5686	Kållerstad, Gislaveds kommun	SE
+Perstorp	o	57.1212	14.8167	Tolg, Växjö kommun	SE
+Perstorp	o	57.1577	13.8365	Forsheda, Värnamo kommun	SE
+Perstorp	o	57.1588	14.9811	Ramkvilla, Vetlanda kommun	SE
+Perstorp	o	57.1787	13.9781	Värnamo kommun	SE
+Perstorp	o	57.2390	13.7299	Bredaryd, Värnamo kommun	SE
+Perstorp	o	57.2644	14.8899	Bäckaby, Vetlanda kommun	SE
+Perstorp	o	57.2725	13.7316	Kulltorp, Gnosjö kommun	SE
+Perstorp	o	57.3285	15.1608	Korsberga, Vetlanda kommun	SE
+Perstorp	o	57.3359	13.3234	Sjötofta, Tranemo kommun	SE
+Perstorp	o	57.3869	14.1456	Tofteryd, Vaggeryds kommun	SE
+Perstorp	o	57.4208	13.5093	Norra Hestra, Gislaveds kommun	SE
+Perstorp	o	57.4228	14.8640	Nävelsjö, Vetlanda kommun	SE
+Perstorp	o	57.4761	13.9115	Åker, Vaggeryds kommun	SE
+Perstorp	o	57.4805	15.0962	Vetlanda kommun	SE
+Perstorp	o	57.5253	12.6487	Kinna, Marks kommun	SE
+Perstorp	o	57.5455	14.7230	Norra Sandsjö, Nässjö kommun	SE
+Perstorp	o	57.5464	15.3498	Bellö, Eksjö kommun	SE
+Perstorp	o	57.5526	14.3408	Ödestugu, Jönköpings kommun	SE
+Perstorp	o	57.5810	13.0266	Sexdrega, Svenljunga kommun	SE
+Perstorp	o	57.6049	15.0444	Höreda, Eksjö kommun	SE
+Perstorp	o	57.6459	15.6981	Pelarne, Vimmerby kommun	SE
+Perstorp	o	57.6530	15.3076	Ingatorp, Eksjö kommun	SE
+Perstorp	o	57.6788	15.9015	Vimmerby kommun	SE
+Perstorp	o	57.7149	15.9891	Frödinge, Vimmerby kommun	SE
+Perstorp	o	57.7201	14.2870	Rogberga, Jönköpings kommun	SE
+Perstorp	o	57.7387	14.4209	Öggestorp, Jönköpings kommun	SE
+Perstorp	o	57.7482	15.8734	Djursdala, Vimmerby kommun	SE
+Perstorp	o	57.7644	15.0049	Askeryd, Aneby kommun	SE
+Perstorp	o	57.7768	14.1004	Norrahammar, Jönköpings kommun	SE
+Perstorp	o	57.7815	14.5938	Järsnäs, Jönköpings kommun	SE
+Perstorp	o	57.7815	16.2216	Blackstad, Västerviks kommun	SE
+Perstorp	o	57.7832	16.0616	Locknevi, Vimmerby kommun	SE
+Perstorp	o	57.7878	14.7202	Bälaryd, Aneby kommun	SE
+Perstorp	o	57.7917	15.1497	Västra Ryd, Ydre kommun	SE
+Perstorp	o	57.7960	15.6317	Södra Vi, Vimmerby kommun	SE
+Perstorp	o	57.8281	14.7910	Bälaryd, Aneby kommun	SE
+Perstorp	o	57.8354	16.2474	Hallingeberg, Västerviks kommun	SE
+Perstorp	o	57.8661	15.2220	Sund, Ydre kommun	SE
+Perstorp	o	57.8689	14.9791	Askeryd, Aneby kommun	SE
+Perstorp	o	57.8726	14.3866	Skärstad, Jönköpings kommun	SE
+Perstorp	o	57.8827	15.4386	Norra Vi, Ydre kommun	SE
+Perstorp	o	57.8841	15.5746	Tidersrum, Kinda kommun	SE
+Perstorp	o	57.8929	13.9446	Habo kommun	SE
+Perstorp	o	57.8966	16.2649	Hallingeberg, Västerviks kommun	SE
+Perstorp	o	57.9228	15.2309	Asby, Ydre kommun	SE
+Perstorp	o	57.9523	14.4742	Ölmstad, Jönköpings kommun	SE
+Perstorp	o	57.9681	15.9938	Hycklinge, Kinda kommun	SE
+Perstorp	o	58.0175	14.8970	Säby, Tranås kommun	SE
+Perstorp	o	58.1717	15.0089	Ekeby, Boxholms kommun	SE
+Perstorp	o	58.1912	15.1722	Åsbo, Boxholms kommun	SE
+Perstorp	o	58.1960	13.1346	Larv, Vara kommun	SE
+Perstorp	o	58.2053	13.8838	Acklinga, Tidaholms kommun	SE
+Perstorp	o	58.2091	12.8389	Södra Kedum, Vara kommun	SE
+Perstorp	o	58.2125	14.9098	Rinna, Boxholms kommun	SE
+Perstorp	o	58.2380	15.2849	Västra Harg, Mjölby kommun	SE
+Perstorp	o	58.2666	14.9995	Ekeby, Boxholms kommun	SE
+Perstorp	o	58.2680	14.0772	Fridene, Hjo kommun	SE
+Perstorp	o	58.2853	15.4093	Gammalkil, Linköpings kommun	SE
+Perstorp	o	58.2896	13.8342	Borgunda, Falköpings kommun	SE
+Perstorp	o	58.2978	16.0924	Björsäter, Åtvidabergs kommun	SE
+Perstorp	o	58.3021	13.6347	Broddetorp, Falköpings kommun	SE
+Perstorp	o	58.3138	14.0604	Värsås, Skövde kommun	SE
+Perstorp	o	58.3493	15.8190	Bankekind, Linköpings kommun	SE
+Perstorp	o	58.3708	14.2025	Tibro kommun	SE
+Perstorp	o	58.3838	15.2490	Veta, Mjölby kommun	SE
+Perstorp	o	58.3857	14.3032	Grevbäck, Hjo kommun	SE
+Perstorp	o	58.3872	15.8162	Bankekind, Linköpings kommun	SE
+Perstorp	o	58.3985	14.7858	Herrestad, Vadstena kommun	SE
+Perstorp	o	58.4110	15.7087	Vårdsberg, Linköpings kommun	SE
+Perstorp	o	58.4610	14.2809	Ransberg, Tibro kommun	SE
+Perstorp	o	58.4620	13.9542	Locketorp, Skövde kommun	SE
+Perstorp	o	58.4762	15.6596	Rystad, Linköpings kommun	SE
+Perstorp	o	58.4820	15.8978	Gistad, Linköpings kommun	SE
+Perstorp	o	58.4877	16.2697	Drothem, Söderköpings kommun	SE
+Perstorp	o	58.5052	15.2700	Fornåsa, Motala kommun	SE
+Perstorp	o	58.5271	15.5025	Vreta kloster, Linköpings kommun	SE
+Perstorp	o	58.5489	15.6032	Stjärnorp, Linköpings kommun	SE
+Perstorp	o	58.5513	13.1271	Sunnersberg, Lidköpings kommun	SE
+Perstorp	o	58.5748	15.3915	Ljung, Linköpings kommun	SE
+Perstorp	o	58.5771	13.3843	Medelplana, Götene kommun	SE
+Perstorp	o	58.6017	14.1542	Ekeskog, Töreboda kommun	SE
+Perstorp	o	58.6066	13.9441	Sveneby, Töreboda kommun	SE
+Perstorp	o	58.6105	13.1075	Strö, Lidköpings kommun	SE
+Perstorp	o	58.6106	13.4267	Österplana, Götene kommun	SE
+Perstorp	o	58.6475	15.5691	Hällestad, Finspångs kommun	SE
+Perstorp	o	58.6652	15.7813	Risinge, Finspångs kommun	SE
+Perstorp	o	58.6746	15.3825	Tjällmo, Motala kommun	SE
+Perstorp	o	58.6884	13.8676	Ullervad, Mariestads kommun	SE
+Perstorp	o	58.6965	14.1648	Töreboda kommun	SE
+Perstorp	o	58.7307	14.4148	Undenäs, Karlsborgs kommun	SE
+Perstorp	o	58.7463	14.5054	Tived, Laxå kommun	SE
+Perstorp	o	58.7672	15.1193	Godegård, Motala kommun	SE
+Perstorp	o	58.7968	14.2282	Älgarås, Töreboda kommun	SE
+Perstorp	o	58.8033	12.3117	Dalskog, Melleruds kommun	SE
+Perstorp	o	58.8923	15.4452	Bo, Hallsbergs kommun	SE
+Perstorp	o	58.8975	15.7938	Skedevi, Finspångs kommun	SE
+Perstorp	o	58.9140	14.9779	Lerbäck, Askersunds kommun	SE
+Perstorp	o	58.9183	15.2000	Lerbäck, Askersunds kommun	SE
+Perstorp	o	58.9815	14.7947	Snavlunda, Askersunds kommun	SE
+Perstorp	o	58.9858	15.9825	Västra Vingåker, Vingåkers kommun	SE
+Perstorp	o	58.9892	15.3217	Svennevad, Hallsbergs kommun	SE
+Perstorp	o	58.9978	17.7589	Sorunda, Nynäshamns kommun	SE
+Perstorp	o	59.0107	14.5643	Laxå kommun	SE
+Perstorp	o	59.0181	14.8016	Viby, Hallsbergs kommun	SE
+Perstorp	o	59.0475	15.0043	Viby, Hallsbergs kommun	SE
+Perstorp	o	59.0579	15.7095	Västra Vingåker, Vingåkers kommun	SE
+Perstorp	o	59.0665	16.0872	Västra Vingåker, Vingåkers kommun	SE
+Perstorp	o	59.0834	14.9943	Hardemo, Kumla kommun	SE
+Perstorp	o	59.0923	15.3205	Sköllersta, Hallsbergs kommun	SE
+Perstorp	o	59.0979	14.3237	Rudskoga, Kristinehamns kommun	SE
+Perstorp	o	59.0994	18.1915	Österhaninge, Haninge kommun	SE
+Perstorp	o	59.1069	14.8799	Edsberg, Lekebergs kommun	SE
+Perstorp	o	59.1105	14.9862	Hardemo, Kumla kommun	SE
+Perstorp	o	59.1327	14.6266	Kvistbro, Lekebergs kommun	SE
+Perstorp	o	59.1372	15.1786	Kumla kommun	SE
+Perstorp	o	59.1579	14.7874	Kvistbro, Lekebergs kommun	SE
+Perstorp	o	59.1594	15.0077	Kräcklinge, Lekebergs kommun	SE
+Perstorp	o	59.1857	16.0709	Julita, Katrineholms kommun	SE
+Perstorp	o	59.2387	15.1067	Mosjö, Örebro kommun	SE
+Perstorp	o	59.2423	15.2968	Örebro kommun	SE
+Perstorp	o	59.2539	15.3489	Örebro kommun	SE
+Perstorp	o	59.2693	14.9695	Tysslinge, Örebro kommun	SE
+Perstorp	o	59.2812	16.6610	Ärla, Eskilstuna kommun	SE
+Perstorp	o	59.3185	16.8834	Härad, Strängnäs kommun	SE
+Perstorp	o	59.3415	15.4293	Glanshammar, Örebro kommun	SE
+Perstorp	o	59.3786	15.1391	Kil, Örebro kommun	SE
+Perstorp	o	59.5278	15.9149	Köping, Köpings kommun	SE
+Perstorp	o	59.5400	13.9599	Väse, Karlstads kommun	SE
+Perstorp	o	59.5467	13.1952	Frykerud, Kils kommun	SE
+Perstorp	o	59.6022	14.9807	Nora kommun	SE
+Perstorp	o	59.6101	18.3018	Össeby-Garn, Vallentuna kommun	SE
+Perstorp	o	59.6419	13.5433	Nedre Ullerud, Forshaga kommun	SE
+Perstorp	o	59.6664	14.2044	Filipstad, Filipstads kommun	SE
+Perstorp	o	59.6805	13.1754	Västra Ämtervik, Sunne kommun	SE
+Perstorp	o	60.0775	12.8326	Gräsmark, Sunne kommun	SE
+Perstorp	o	60.1940	12.6178	Lekvattnet, Torsby kommun	SE
+Perstorp	o	60.4065	13.0018	Vitsand, Torsby kommun	SE
+Perstorp	o	60.8684	17.3055	Hille, Gävle kommun	SE
+Perstorp	o	60.8947	12.6122	Norra Finnskoga, Torsby kommun	SE
+Perstorp	o	61.5981	16.2895	Undersvik, Bollnäs kommun	SE
+Perstorp	o	63.0683	17.6117	Dal, Kramfors kommun	SE
+Perstorp	o	63.3594	14.2787	Näskott, Krokoms kommun	SE
+Perstorp	o	63.4951	19.4344	Nordmaling, Nordmalings kommun	SE
+Perstorp	o	65.1069	21.4003	Byske, Skellefteå kommun	SE
+Perstorp	o	65.5679	19.2482	Arvidsjaur, Arvidsjaurs kommun	SE
+Perstorpastugan	o	59.0268	16.2474	Floda, Katrineholms kommun	SE
+Perstorpet	o	56.3570	14.2589	Glimåkra, Östra Göinge kommun	SE
+Perstorpet	o	56.6501	16.1314	Ljungby, Kalmar kommun	SE
+Perstorpet	o	56.6628	16.1708	Ljungby, Kalmar kommun	SE
+Perstorpet	o	56.8148	16.3786	Ryssby, Kalmar kommun	SE
+Perstorpet	o	57.1026	16.5142	Mönsterås kommun	SE
+Perstorpet	o	57.4493	15.9340	Målilla, Hultsfreds kommun	SE
+Perstorpet	o	57.4540	16.5558	Misterhult, Oskarshamns kommun	SE
+Perstorpet	o	57.4683	13.2135	Örsås, Svenljunga kommun	SE
+Perstorpet	o	57.5326	16.0141	Vena, Hultsfreds kommun	SE
+Perstorpet	o	57.5460	16.1313	Tuna, Vimmerby kommun	SE
+Perstorpet	o	57.6058	15.9430	Vimmerby kommun	SE
+Perstorpet	o	57.6340	13.0354	Ljushult, Borås kommun	SE
+Perstorpet	o	57.6887	16.4672	Gladhammar, Västerviks kommun	SE
+Perstorpet	o	59.5839	18.1639	Frösunda, Vallentuna kommun	SE
+Perstorpet	o	61.9697	15.7866	Ljusdal, Ljusdals kommun	SE
+Perstorpsdal	o	55.4347	13.4143	Önnarp, Trelleborgs kommun	SE
+Perstorpsgården	o	56.0634	13.4310	Färingtofta, Klippans kommun	SE
+Perstorpsgården	o	56.9810	13.7206	Bolmsö, Ljungby kommun	SE
+Perstorpshus	o	55.5750	13.4780	Genarp, Lunds kommun	SE
+Perstu	o	56.8400	14.3136	Vislanda, Alvesta kommun	SE
+Persudde	o	59.2260	18.1810	Tyresö kommun	SE
+Persvik	o	57.6333	16.3667	Västerviks kommun	SE
+Persvik	o	58.4501	15.1767	Vallerstad, Mjölby kommun	SE
+Persäng	o	58.2328	11.5416	Morlanda, Orust kommun	SE
+Persås	o	59.2878	14.1554	Varnum, Kristinehamns kommun	SE
+Persåsen	o	62.9054	14.3144	Myssjö, Bergs kommun	SE
+Persö	o	57.6469	14.9373	Eksjö kommun	SE
+Persöbyn	o	65.3479	21.2788	Piteå kommun	SE
+Persön	o	56.6245	14.5250	Västra Torsås, Alvesta kommun	SE
+Stor-Persbodarna	o	60.3493	15.3550	Stora Tuna, Borlänge kommun	SE
+Stor-Persbodarna	o	60.7107	15.1887	Leksand, Leksands kommun	SE
+Stora Persbo	o	58.2667	12.4569	Norra Björke, Trollhättan kommun	SE
+Stora Perslotten	o	55.6318	14.1012	Sankt Olof, Simrishamns kommun	SE
+Stora Persmåla	o	56.7474	15.9663	Madesjö, Nybro kommun	SE
+Stora Perstorp	o	55.5808	13.4748	Genarp, Lunds kommun	SE
+Stora Perstorp	o	56.2742	14.2543	Glimåkra, Östra Göinge kommun	SE
+Stora Perstorp	o	57.3413	13.3223	Sjötofta, Tranemo kommun	SE
+Stora Perstorp	o	58.5882	14.4866	Undenäs, Karlsborgs kommun	SE
+Södra Persby	o	60.6500	12.9833	Torsby kommun	SE
+Södra Pershyttan	o	60.3308	15.9125	Hedemora kommun	SE
+Västra Perstorp	o	58.8012	14.6567	Askersund, Askersunds kommun	SE
+Östra Persmåla	o	56.7476	15.9790	Madesjö, Nybro kommun	SE
+Östra Perstorp	o	58.8948	14.7801	Askersund, Askersunds kommun	SE
+Övre Persbo	o	60.1903	15.2212	Ludvika kommun	SE
+Övre Persgärde	o	56.2852	14.9492	Hällaryd, Karlshamns kommun	SE
+Persaunet	o	63.4316	10.4489	Trondheim, Trøndelag fylke	NO
+Persböle	o	60.0865	23.4140	Raaseporin, Nyland	FI
+Pers gryta	v	59.0274	17.7467	Sorunda, Nynäshamns kommun	SE
+Pers håla	v	59.0947	11.2572	Hogdal, Strömstads kommun	SE
+Persanviken	v	55.9723	14.3880	Trolle-Ljungby, Kristianstads kommun	SE
+Persarvsviken	v	60.6575	15.8424	Sundborn, Falu kommun	SE
+Persaviken	v	57.1766	15.0146	Ramkvilla, Vetlanda kommun	SE
+Perserudsviken	v	59.7314	12.7367	Arvika kommun	SE
+Persgruvviken	v	59.8435	15.5642	Skinnskatteberg, Skinnskattebergs kommun	SE
+Persholmsvikarna	v	59.1136	18.4889	Ornö, Haninge kommun	SE
+Perslidviken	v	64.7452	19.9024	Norsjö kommun	SE
+Persmanninlahti	v	67.8635	20.7058	Kiruna kommun	SE
+Persmarsviken	v	59.6292	18.7161	Länna, Norrtälje kommun	SE
+Persmyrviken	v	63.3233	14.7100	Lit, Östersunds kommun	SE
+Persnäsvik	v	57.0490	16.9501	Persnäs, Borgholms kommun	SE
+Perstorpaviken	v	56.1112	14.2248	Österslöv, Kristianstads kommun	SE
+Perstorpaviken	v	57.5467	16.1263	Tuna, Vimmerby kommun	SE
+Perstorpsfjärden	v	58.8948	15.7797	Skedevi, Finspångs kommun	SE
+Persvarp	v	57.2915	16.4908	Oskarshamn, Oskarshamns kommun	SE
+Persveviken	v	61.1055	16.8519	Skog, Söderhamns kommun	SE
+Persvik	v	57.6408	15.7773	Vimmerby kommun	SE
+Persviken	v	58.2726	12.1551	Trollhättan kommun	SE
+Persviken	v	58.9723	15.3812	Svennevad, Hallsbergs kommun	SE
+Persviken	v	59.0599	17.1179	Björnlunda, Gnesta kommun	SE
+Persviken	v	63.0595	18.4885	Vibyggerå, Kramfors kommun	SE
+Persviken	v	65.6014	18.0305	Sorsele kommun	SE

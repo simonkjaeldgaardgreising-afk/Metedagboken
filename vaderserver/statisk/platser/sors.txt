@@ -1,0 +1,325 @@
+Sorsele	T	65.5361	17.5498	Sorsele kommun	SE	1175
+Sörstafors	T	59.5838	16.2118	Hallstahammars kommun	SE
+Sorsogon	T	12.9739	123.9933	Bikolregionen	PH	187670
+Sorsk	T	54.0013	90.2515	Chakassien	RU	13035
+Sorso	T	40.7995	8.5757	Sardinien	IT	11419
+Lilla Sörsjön	s	56.7441	15.3793	Ljuder, Lessebo kommun	SE
+Lilla Sörsjön	s	57.9794	12.0053	Romelanda, Kungälvs kommun	SE
+Lilla Sörsjön	s	59.9415	15.2388	Ramsberg, Lindesbergs kommun	SE
+Sorsalamp	s	60.0874	12.6412	Gräsmark, Sunne kommun	SE
+Sorsalamp	s	60.1508	12.5611	Lekvattnet, Torsby kommun	SE
+Sorsalampi	s	61.9134	15.2375	Färila, Ljusdals kommun	SE
+Sorsansbergtjärnen	s	60.2915	13.9445	Malung, Malung-Sälens kommun	SE
+Sorssjön	s	62.9464	14.5393	Hackås, Bergs kommun	SE
+Stora Sörsjön	s	56.7468	15.3796	Ljuder, Lessebo kommun	SE
+Stora Sörsjön	s	57.9800	12.0003	Romelanda, Kungälvs kommun	SE
+Stora Sörsjön	s	59.9453	15.2230	Ramsberg, Lindesbergs kommun	SE
+Sörselet	a	65.1184	20.7941	Byske, Skellefteå kommun	SE
+Sörselet	s	65.0578	20.0918	Jörn, Skellefteå kommun	SE
+Sörsjö	s	57.5119	13.9659	Bondstorp, Vaggeryds kommun	SE
+Sörsjöbäcken	a	56.8916	15.9824	Bäckebo, Nybro kommun	SE
+Sörsjöbäcken	a	60.4884	13.3937	Norra Ny, Torsby kommun	SE
+Sörsjöbäcken	a	62.5426	17.0109	Indal, Sundsvalls kommun	SE
+Sörsjögölen	s	58.7179	16.1093	Simonstorp, Norrköpings kommun	SE
+Sörsjön	s	56.3004	13.3459	Örkelljunga kommun	SE
+Sörsjön	s	56.3749	15.4564	Tving, Karlskrona kommun	SE
+Sörsjön	s	56.4910	15.4964	Vissefjärda, Emmaboda kommun	SE
+Sörsjön	s	56.4998	14.8815	Tingsås, Tingsryds kommun	SE
+Sörsjön	s	56.5330	15.4891	Vissefjärda, Emmaboda kommun	SE
+Sörsjön	s	56.5350	13.2164	Laholm, Laholms kommun	SE
+Sörsjön	s	56.5844	15.7329	Vissefjärda, Emmaboda kommun	SE
+Sörsjön	s	56.8861	15.9763	Bäckebo, Nybro kommun	SE
+Sörsjön	s	56.9983	13.5484	Södra Unnaryd, Hylte kommun	SE
+Sörsjön	s	57.0234	14.4770	Slätthög, Alvesta kommun	SE
+Sörsjön	s	57.1698	13.9876	Värnamo kommun	SE
+Sörsjön	s	57.2874	14.5312	Hjälmseryd, Sävsjö kommun	SE
+Sörsjön	s	57.3709	13.6121	Källeryd, Gnosjö kommun	SE
+Sörsjön	s	57.4225	13.7092	Källeryd, Gnosjö kommun	SE
+Sörsjön	s	57.4881	14.5168	Bringetofta, Nässjö kommun	SE
+Sörsjön	s	57.4977	14.6383	Bringetofta, Nässjö kommun	SE
+Sörsjön	s	57.5825	12.9753	Ljushult, Borås kommun	SE
+Sörsjön	s	57.6373	12.6116	Bollebygd, Bollebygds kommun	SE
+Sörsjön	s	57.6941	14.0863	Norrahammar, Jönköpings kommun	SE
+Sörsjön	s	57.7859	13.6066	Gullered, Ulricehamns kommun	SE
+Sörsjön	s	57.8759	12.7202	Skogsbygden, Vårgårda kommun	SE
+Sörsjön	s	57.8819	12.8843	Tämta, Borås kommun	SE
+Sörsjön	s	57.9467	12.9167	Ornunga, Vårgårda kommun	SE
+Sörsjön	s	57.9646	11.9984	Romelanda, Kungälvs kommun	SE
+Sörsjön	s	58.6013	15.4270	Ljung, Linköpings kommun	SE
+Sörsjön	s	58.7115	16.1321	Kvillinge, Norrköpings kommun	SE
+Sörsjön	s	58.7312	16.0870	Simonstorp, Norrköpings kommun	SE
+Sörsjön	s	58.7685	15.0781	Hammar, Askersunds kommun	SE
+Sörsjön	s	58.8862	15.1459	Lerbäck, Askersunds kommun	SE
+Sörsjön	s	58.9357	15.7936	Skedevi, Finspångs kommun	SE
+Sörsjön	s	58.9551	15.6315	Regna, Finspångs kommun	SE
+Sörsjön	s	58.9569	15.2042	Lerbäck, Askersunds kommun	SE
+Sörsjön	s	58.9852	17.5567	Hölö, Södertälje kommun	SE
+Sörsjön	s	59.6883	16.0673	Sura, Surahammars kommun	SE
+Sörsjön	s	59.7834	15.1691	Ramsberg, Lindesbergs kommun	SE
+Sörsjön	s	60.0506	15.6764	Söderbärke, Smedjebackens kommun	SE
+Sörsjön	s	60.1223	17.2953	Harbo, Heby kommun	SE
+Sörsjön	s	60.4782	13.4061	Norra Ny, Torsby kommun	SE
+Sörsjön	s	60.8012	16.9436	Hille, Gävle kommun	SE
+Sörsjön	s	61.1018	16.7934	Skog, Söderhamns kommun	SE
+Sörsjön	s	61.4067	13.0787	Transtrand, Malung-Sälens kommun	SE
+Sörsjön	s	61.5333	16.5667	Gävleborg	SE
+Sörsjön	s	61.6926	16.8152	Forsa, Hudiksvalls kommun	SE
+Sörsjön	s	61.8843	17.2992	Harmånger, Nordanstigs kommun	SE
+Sörsjön	s	61.9577	16.9667	Bergsjö, Nordanstigs kommun	SE
+Sörsjön	s	62.1019	16.3062	Bjuråker, Hudiksvalls kommun	SE
+Sörsjön	s	62.5411	16.9964	Indal, Sundsvalls kommun	SE
+Sörsjön	s	62.6820	16.1272	Torp, Ånge kommun	SE
+Sörsjön	s	63.0637	16.6072	Fors, Ragunda kommun	SE
+Sörsjön	s	63.2095	16.6618	Helgum, Sollefteå kommun	SE
+Sörsjön	s	63.5163	17.6246	Anundsjö, Örnsköldsviks kommun	SE
+Sörsjön	s	63.7555	16.1750	Fjällsjö, Strömsunds kommun	SE
+Sörsjön	s	64.2002	20.3055	Sävar, Umeå kommun	SE
+Sörsjön	s	64.2358	16.7832	Åsele kommun	SE
+Sörsjön	s	64.3671	15.3080	Alanäs, Strömsunds kommun	SE
+Sörsjön	s	64.3998	18.2321	Lycksele kommun	SE
+Sörsjön	s	64.4111	21.1925	Lövånger, Skellefteå kommun	SE
+Sörsjön	s	64.5335	15.3088	Frostviken, Strömsunds kommun	SE
+Sörsjön	s	64.5860	19.1844	Degerfors, Vindelns kommun	SE
+Sörsjön	s	64.7208	18.1237	Lycksele kommun	SE
+Sörsjön	s	64.9928	15.5706	Vilhelmina kommun	SE
+Sörsjön	s	65.0903	18.4486	Lycksele kommun	SE
+Sörsjön	s	65.5687	19.3660	Arvidsjaur, Arvidsjaurs kommun	SE
+Sörskataviken	s	65.4986	22.1042	Nederluleå, Luleå kommun	SE
+Sörskogstjärnen	s	60.6629	15.2810	Ål, Leksands kommun	SE
+Sörskottetjärnet	s	59.0185	11.8641	Dals-Ed kommun	SE
+Sörslåttjärnen	s	65.3516	17.0704	Sorsele kommun	SE
+Sörslåttjärnen	s	65.4402	17.2529	Sorsele kommun	SE
+Sörstävlösjön	s	56.7331	16.3167	Kalmar	SE
+Sörsundet	a	64.9829	21.3377	Byske, Skellefteå kommun	SE
+Sörsundet	s	63.7415	20.8615	Holmön, Umeå kommun	SE
+Sörsundet	s	65.0594	17.5650	Stensele, Storumans kommun	SE
+Sörsundsbäcken	a	61.6970	17.5038	Rogsta, Hudiksvalls kommun	SE
+Sörsåge damm	s	58.4168	14.2411	Tibro kommun	SE
+Sorsa-apajanniva	a	67.7858	27.7558	Pohjois-Lappi, Lappland	FI
+Sorsa-apajansuvanto	a	67.7870	27.7646	Pohjois-Lappi, Lappland	FI
+Sorsajoki	a	60.7494	26.8126	Kouvola, Kymmenedalen	FI
+Sorsajoki	a	66.5584	29.0660	Itä-Lappi, Lappland	FI
+Sorsajoki	a	67.3697	29.3635	Lappland	FI
+Sorsajoki	a	67.4217	29.9868		FI
+Sorsajärvi	s	62.0263	24.7631	Jämsä, Mellersta Finland	FI
+Sorsajärvi	s	62.3074	28.1514	Varkaus, Landskapet Norra Savolax	FI
+Sorsajärvi	s	63.6148	28.8377	Pielisen Karjala, Norra Karelen	FI
+Sorsajärvi	s	66.3370	29.2739	Koillismaa, Norra Österbotten	FI
+Sorsajärvi	s	66.5675	29.1569	Lappland	FI
+Sorsajärvi	s	66.7937	27.3742	Lappland	FI
+Sorsalammet	s	69.2884	26.8357	Pohjois-Lappi, Lappland	FI
+Sorsalammi	s	60.5353	24.9003	Helsinki sub-region, Nyland	FI
+Sorsalammi	s	60.6889	24.2619	Riihimäki, Egentliga Tavastland	FI
+Sorsalammi	s	60.8684	24.1625	Hämeenlinna, Egentliga Tavastland	FI
+Sorsalammi	s	61.4970	23.7832	Tampere, Birkaland	FI
+Sorsalammi	s	61.7858	23.3969	Tampere, Birkaland	FI
+Sorsalammi	s	61.8400	25.4346	Jämsä, Mellersta Finland	FI
+Sorsalammi	s	61.9313	23.5203	Tampere, Birkaland	FI
+Sorsalammit	s	67.1001	27.6131	Itä-Lappi, Lappland	FI
+Sorsalampi	s	61.2121	27.2982	Mikkeli, Södra Savolax	FI
+Sorsalampi	s	61.4905	28.2060	Mikkeli, Södra Savolax	FI
+Sorsalampi	s	61.5410	27.2619	Mikkeli, Södra Savolax	FI
+Sorsalampi	s	61.6279	26.9176	Mikkeli, Södra Savolax	FI
+Sorsalampi	s	62.0225	29.7032	Keski-Karjala, Norra Karelen	FI
+Sorsalampi	s	62.0360	29.1994	Savonlinna, Södra Savolax	FI
+Sorsalampi	s	62.2273	28.5732	Varkaus, Landskapet Norra Savolax	FI
+Sorsalampi	s	62.3922	29.1390	Joensuu, Norra Karelen	FI
+Sorsalampi	s	63.0420	28.8973	Koillis-Savo, Landskapet Norra Savolax	FI
+Sorsalampi	s	63.0497	24.8653	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Sorsalampi	s	63.2284	28.9526	Joensuu, Norra Karelen	FI
+Sorsalampi	s	64.6797	24.5703	Raahe, Norra Österbotten	FI
+Sorsalampi	s	66.2399	28.3270	Itä-Lappi, Lappland	FI
+Sorsalampi	s	66.2420	28.3473	Itä-Lappi, Lappland	FI
+Sorsalampi	s	66.5687	29.2078	Itä-Lappi, Lappland	FI
+Sorsamo	s	60.6406	24.1449	Egentliga Tavastland	FI
+Sorsamo	s	61.0647	24.7984	Hämeenlinna, Egentliga Tavastland	FI
+Sorsamo-oja	a	67.4469	27.0721	Pohjois-Lappi, Lappland	FI
+Sorsanhaara	a	66.8438	27.3379	Itä-Lappi, Lappland	FI
+Sorsanjoki	a	61.6228	26.9014	Mikkeli, Södra Savolax	FI
+Sorsanjoki	a	62.4762	28.4420	Joensuu, Norra Karelen	FI
+Sorsanlammi	s	62.2466	23.9942	Ylä-Pirkanmaa, Birkaland	FI
+Sorsanlampi	s	62.7043	29.5258	Joensuu, Norra Karelen	FI
+Sorsanlampi	s	62.9344	29.1887	Joensuu, Norra Karelen	FI
+Sorsanselkä	s	61.9167	25.9931	Joutsa, Mellersta Finland	FI
+Sorsaoja	a	62.0009	24.7843	Jämsä, Mellersta Finland	FI
+Sorsaoja	a	65.5903	28.2129	Koillismaa, Norra Österbotten	FI
+Sorsaoja	a	66.5717	29.3711	Itä-Lappi, Lappland	FI
+Sorsapuro	a	61.8230	25.4622	Jämsä, Mellersta Finland	FI
+Sorsasuvanto	a	67.5701	27.3625	Pohjois-Lappi, Lappland	FI
+Sorsavaaranlampi	s	66.5519	29.4338	Itä-Lappi, Lappland	FI
+Sorsavesi	s	62.4833	27.5500		FI
+Sorstijoki	a	69.0228	28.5745	Pohjois-Lappi, Lappland	FI
+Sorstijärvet	s	69.2926	28.5718	Lappland	FI
+Sorsuanoja	a	65.1071	26.6352	Oulunkaari, Norra Österbotten	FI
+Sørsendalsvatna	s	61.6747	6.2732	Gloppen, Vestland fylke	NO
+Sørseterbekken	a	64.4428	13.4059	Lierne, Trøndelag fylke	NO
+Sørsjøbekken	a	62.3796	10.4722	Tynset, Innlandet fylke	NO
+Sørsjøen	s	61.8844	11.9685	Engerdal, Innlandet fylke	NO
+Sørsjøen	s	62.3826	10.4640	Tynset, Innlandet fylke	NO
+Sørsjøtjørn	s	61.8811	11.9919	Engerdal, Innlandet fylke	NO
+Sørskardbekken	a	64.0897	10.4865	Åfjord, Trøndelag fylke	NO
+Sørskardbekken	a	66.0632	14.2325	Hemnes, Nordland fylke	NO
+Sørskardelva	a	67.4099	15.2834	Fauske, Nordland fylke	NO
+Sørskarvatnet	s	67.4158	15.2496	Fauske, Nordland fylke	NO
+Sørskotvatnet	s	67.8122	14.8153	Steigen, Nordland fylke	NO
+Sørskurutjørna	s	62.8803	10.8206	Midtre Gauldal, Trøndelag fylke	NO
+Sørste stebekk	a	68.9330	18.5008	Bardu, Troms fylke	NO
+Sørstebekken	a	62.3692	10.7433	Tynset, Innlandet fylke	NO
+Sørstjernbekken	a	60.9090	12.0696	Våler, Innlandet fylke	NO
+Sørstrauman	s	65.2892	12.5697	Bindal, Nordland fylke	NO
+Sørstubekken	a	62.3949	10.5793	Tynset, Innlandet fylke	NO
+Sørstubekken	a	63.3204	9.0906	Heim, Trøndelag fylke	NO
+Sørstuelva	a	65.0625	12.2053	Bindal, Nordland fylke	NO
+Sørsvadvatnet	s	67.5314	15.8728	Sørfold, Nordland fylke	NO
+Sørsvatn	s	58.4593	8.7066	Arendal, Agder fylke	NO
+Sørsåssjøen	s	60.7600	11.8140	Våler, Innlandet fylke	NO
+Sørsæterbekken	a	60.4166	10.9176	Hurdal, Akershus fylke	NO
+Sorselegården	o	65.5429	17.5451	Sorsele kommun	SE
+Sörs på backen	o	61.7123	16.9043	Forsa, Hudiksvalls kommun	SE
+Sörsalbo	o	59.9012	16.3426	Västerfärnebo, Sala kommun	SE
+Sörsandnäset	o	65.6352	15.1641	Tärna, Storumans kommun	SE
+Sörse	o	57.0937	12.2643	Varberg, Varbergs kommun	SE
+Sörsellnäs	o	60.4167	15.3667	Borlänge kommun	SE
+Sörsidan	o	62.4121	17.6396	Tynderö, Timrå kommun	SE
+Sörsidan	o	62.5109	15.6659	Borgsjö, Ånge kommun	SE
+Sörsidan	o	64.1182	18.9715	Örträsk, Lycksele kommun	SE
+Sörsidan	o	64.9072	21.1956	Byske, Skellefteå kommun	SE
+Sörsidan	o	65.7256	22.1536	Nederluleå, Luleå kommun	SE
+Sörsidan	o	65.8411	22.3203	Råneå, Luleå kommun	SE
+Sörsidan	o	65.8442	22.2687	Råneå, Luleå kommun	SE
+Sörsidan	o	66.1955	21.6304	Råneå, Bodens kommun	SE
+Sörsjö	o	57.1681	13.9970	Värnamo kommun	SE
+Sörsjö	o	57.2116	13.4078	Villstad, Gislaveds kommun	SE
+Sörsjö	o	57.2888	13.7088	Gnosjö kommun	SE
+Sörsjö	o	64.4006	18.2368	Lycksele kommun	SE
+Sörsjön	o	59.9464	15.2193	Ramsberg, Lindesbergs kommun	SE
+Sörsjön	o	61.4058	13.1114	Transtrand, Malung-Sälens kommun	SE
+Sörsjötorp	o	58.7219	16.1162	Simonstorp, Norrköpings kommun	SE
+Sörskog	o	56.9522	13.8087	Tannåker, Ljungby kommun	SE
+Sörskog	o	56.9835	14.7735	Tjureda, Växjö kommun	SE
+Sörskog	o	57.2449	14.0259	Värnamo kommun	SE
+Sörskog	o	57.3850	13.8437	Åsenhöga, Gnosjö kommun	SE
+Sörskog	o	59.6091	17.2275	Boglösa, Enköpings kommun	SE
+Sörskog	o	60.6677	15.2757	Ål, Leksands kommun	SE
+Sörskog	o	60.8155	15.3804	Bjursås, Falu kommun	SE
+Sörskog	o	62.0593	17.4257	Gnarp, Nordanstigs kommun	SE
+Sörskog	o	62.1626	17.4622	Njurunda, Sundsvalls kommun	SE
+Sörskogen	o	57.7046	12.6902	Bollebygd, Bollebygds kommun	SE
+Sörskogen	o	57.7554	14.3091	Hakarp, Jönköpings kommun	SE
+Sörskogen	o	58.3722	13.4415	Skara kommun	SE
+Sörskogen	o	58.4609	13.5919	Istrum, Skara kommun	SE
+Sörskogen	o	58.4853	13.3032	Skeby, Götene kommun	SE
+Sörskogen	o	58.5247	12.1946	Frändefors, Vänersborgs kommun	SE
+Sörskogen	o	58.6021	11.6996	Hede, Munkedals kommun	SE
+Sörskogen	o	58.6987	13.9000	Ullervad, Mariestads kommun	SE
+Sörskogen	o	58.8727	12.6338	Ånimskog, Åmåls kommun	SE
+Sörskogen	o	59.2252	17.9898	Huddinge kommun	SE
+Sörskogen	o	60.1181	17.0919	Östervåla, Heby kommun	SE
+Sörskottan	o	59.0174	11.8645	Dals-Ed kommun	SE
+Sörskär	o	62.0599	17.4320	Gnarp, Nordanstigs kommun	SE
+Sörskåra	o	58.9846	17.6752	Mörkö, Södertälje kommun	SE
+Sörslyta	o	59.5804	15.9433	Odensvi, Köpings kommun	SE
+Sörslytalund	o	59.5957	15.9330	Odensvi, Köpings kommun	SE
+Sörslätt	o	57.8079	11.8169	Harestad, Kungälvs kommun	SE
+Sörslätt	o	57.8199	11.9289	Säve, Göteborgs kommun	SE
+Sörslätten	o	59.4392	11.8115	Västra Fågelvik, Årjängs kommun	SE
+Sörspånga	o	59.7731	16.4054	Haraker, Västerås kommun	SE
+Sörsta	o	58.9871	16.6079	Vadsbro, Flens kommun	SE
+Sörsta	o	65.9599	22.3920	Råneå, Luleå kommun	SE
+Sörstad	o	58.1685	15.3614	Västra Harg, Mjölby kommun	SE
+Sörstad	o	58.3045	15.1189	Mjölby kommun	SE
+Sörstad	o	58.3585	15.4621	Vikingstad, Linköpings kommun	SE
+Sörstadkullen	o	58.1696	15.3679	Västra Harg, Mjölby kommun	SE
+Sörstadsstugan	o	58.3201	16.0276	Björsäter, Åtvidabergs kommun	SE
+Sörstadtorp	o	58.4414	15.4027	Björkeberg, Linköpings kommun	SE
+Sörstene	o	58.9199	17.4940	Trosa-Vagnhärad, Trosa kommun	SE
+Sörstommen	o	57.9557	12.5695	Alingsås kommun	SE
+Sörstrand	o	64.1495	17.3133	Åsele kommun	SE
+Sörstrand	o	64.1753	15.1999	Ström, Strömsunds kommun	SE
+Sörstrand	o	64.3574	16.0823	Dorotea kommun	SE
+Sörstrand	o	65.8408	20.4161	Älvsby, Älvsbyns kommun	SE
+Sörstrand	o	65.9983	21.1751	Edefors, Bodens kommun	SE
+Sörstrand	o	66.0614	18.9343	Arvidsjaur, Arvidsjaurs kommun	SE
+Sörstugan	o	57.5015	13.7414	Valdshult, Gislaveds kommun	SE
+Sörstugan	o	57.8132	15.7033	Södra Vi, Vimmerby kommun	SE
+Sörstugan	o	57.8963	15.5670	Tidersrum, Kinda kommun	SE
+Sörstugan	o	57.9107	15.6411	Kisa, Kinda kommun	SE
+Sörstugan	o	57.9486	15.4716	Tidersrum, Kinda kommun	SE
+Sörstugan	o	58.0121	15.3684	Malexander, Boxholms kommun	SE
+Sörstugan	o	58.1173	15.6859	Tjärstad, Kinda kommun	SE
+Sörstugan	o	58.1400	15.4005	Ulrika, Linköpings kommun	SE
+Sörstugan	o	58.2040	15.3956	Gammalkil, Linköpings kommun	SE
+Sörstugan	o	58.2044	15.5766	Vårdnäs, Linköpings kommun	SE
+Sörstugan	o	58.2089	15.4688	Nykil, Linköpings kommun	SE
+Sörstugan	o	58.6495	11.8532	Sanne, Munkedals kommun	SE
+Sörstugan	o	58.8535	14.5270	Finnerödja, Laxå kommun	SE
+Sörstugan	o	59.0012	11.9875	Håbol, Dals-Ed kommun	SE
+Sörstugan	o	59.0219	16.4361	Sköldinge, Katrineholms kommun	SE
+Sörstugan	o	59.1759	16.4228	Floda, Katrineholms kommun	SE
+Sörstugan	o	59.3318	15.5656	Lillkyrka, Örebro kommun	SE
+Sörstugan	o	59.7616	12.3945	Ny, Arvika kommun	SE
+Sörstugan	o	60.6519	12.7002	Södra Finnskoga, Torsby kommun	SE
+Sörstugan	o	60.7090	17.3344	Gävle kommun	SE
+Sörstun	o	60.1995	16.9613	Nora, Heby kommun	SE
+Sörstun	o	60.5613	12.6528	Södra Finnskoga, Torsby kommun	SE
+Sörstävlö	o	56.7462	16.3302	Åby, Kalmar kommun	SE
+Sörsundet	o	65.5296	21.8990	Nederluleå, Luleå kommun	SE
+Sörsvedje	o	63.1870	18.4890	Nätra, Örnsköldsviks kommun	SE
+Sörsvidjan	o	64.9548	20.5988	Skellefteå kommun	SE
+Sörsylta	o	59.5068	16.1954	Munktorp, Köpings kommun	SE
+Sörsäter	o	58.7688	12.0221	Råggärd, Färgelanda kommun	SE
+Sörsäter	o	58.9265	11.7767	Dals-Ed kommun	SE
+Sörsätern	o	60.0245	12.4447	Eda kommun	SE
+Sörsätra	o	59.7193	16.7879	Simtuna, Enköpings kommun	SE
+Sörsätter	o	58.7992	16.5804	Björkvik, Katrineholms kommun	SE
+Sörsätter	o	59.1035	15.2614	Ekeby, Kumla kommun	SE
+Sörsätter	o	59.2810	15.8496	Arboga kommun	SE
+Sörsätter	o	59.3392	15.2588	Axberg, Örebro kommun	SE
+Sörsätter	o	59.3396	15.5777	Lillkyrka, Örebro kommun	SE
+Sörsätter	o	59.3735	15.6534	Götlunda, Arboga kommun	SE
+Sörsågen	o	58.4147	14.2403	Tibro kommun	SE
+Sorsa	o	64.2333	27.0000	Kajaani, Kajanaland	FI
+Sorsakorpi	o	60.3930	25.1452	Helsinki sub-region, Nyland	FI
+Sorsakoski	o	62.4500	27.6667	Varkaus, Landskapet Norra Savolax	FI
+Sorsakoski	o	62.4567	27.6562	Varkaus, Landskapet Norra Savolax	FI
+Sorsala	o	60.9675	27.2029	Kouvola, Kymmenedalen	FI
+Sorsala	o	63.3262	30.0610	Pielisen Karjala, Norra Karelen	FI
+Sorsaperä	o	64.4558	26.5905	Norra Österbotten	FI
+Sorsasalo	o	62.9585	27.6835	Kuopio, Landskapet Norra Savolax	FI
+Sorsavaara	o	65.6021	28.2301	Koillismaa, Norra Österbotten	FI
+Sorsuanperä	o	65.1112	26.6352	Oulunkaari, Norra Österbotten	FI
+Sørsand	o	68.9167	14.8500	Øksnes, Nordland fylke	NO
+Sørsdal	o	59.8500	10.2500	Lier, Buskerud	NO
+Sørsjona	o	66.2667	13.5500	Rana, Nordland fylke	NO
+Sørsjøen	o	66.8188	13.4152	Meløy, Nordland fylke	NO
+Sørskaget	o	63.7000	8.5167	Frøya, Trøndelag fylke	NO
+Sørskaget	o	63.8158	11.4165	Verdal, Trøndelag fylke	NO
+Sørskogbygda	o	60.9422	11.7720	Elverum, Innlandet fylke	NO
+Sørskår	o	59.1280	6.0638	Strand, Rogaland fylke	NO
+Sørstrand	o	61.3971	10.2098	Ringebu, Innlandet fylke	NO
+Sørstranda	o	59.5584	10.4222	Asker, Akershus fylke	NO
+Sørstraumen	o	69.8418	21.8594	Kvænangen, Troms fylke	NO
+Sørstrøno	o	60.1667	5.3667	Bjørnafjorden, Vestland fylke	NO
+Sørsylte	o	62.5333	7.1333	Vestnes, Møre og Romsdal	NO
+Sörsida	v	57.9963	16.7233	Östra Ed, Valdemarsviks kommun	SE
+Sörsjön	v	56.7391	15.2350	Lessebo kommun	SE
+Sörsjön	v	56.7414	15.1880	Hovmantorp, Lessebo kommun	SE
+Sörsjön	v	57.4847	14.3735	Svenarum, Vaggeryds kommun	SE
+Sörsjön	v	57.7172	12.6691	Bollebygd, Bollebygds kommun	SE
+Sörsjön	v	57.9456	12.9227	Ornunga, Vårgårda kommun	SE
+Sörsjön	v	58.0946	15.5334	Västra Eneby, Kinda kommun	SE
+Sörsjön	v	62.3248	16.5483	Stöde, Sundsvalls kommun	SE
+Sörsjön	v	62.6207	16.8182	Liden, Sundsvalls kommun	SE
+Sörsjön	v	63.6556	17.5973	Anundsjö, Örnsköldsviks kommun	SE
+Sörsjösundet	v	64.3992	17.2266	Åsele kommun	SE
+Sörskataviken	v	65.4997	22.1039	Nederluleå, Luleå kommun	SE
+Sörstrocken	v	64.6298	14.1043	Frostviken, Strömsunds kommun	SE
+Sörsundet	v	60.8910	17.2219	Hamrånge, Gävle kommun	SE
+Sörsundet	v	61.7005	17.5104	Rogsta, Hudiksvalls kommun	SE
+Sörsundet	v	63.7440	20.8763	Holmön, Umeå kommun	SE
+Sörsundet	v	64.8834	19.4352	Norsjö kommun	SE
+Sörsundet	v	65.0637	17.5756	Stensele, Storumans kommun	SE
+Sörsundsviken	v	58.2492	16.8786	Gryt, Valdemarsviks kommun	SE
+Sörsvaldresviken	v	58.9245	15.1490	Lerbäck, Askersunds kommun	SE
+Sörsvik	v	59.3359	17.7707	Skå, Ekerö kommun	SE
+Sörsviken	v	59.7516	18.2731	Rimbo, Norrtälje kommun	SE

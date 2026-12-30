@@ -1,0 +1,153 @@
+Juárez	T	31.7202	-106.4608	Chihuahua	MX	1512450	Ciudad Juárez
+Ciudad Nezahualcóyotl	T	19.4006	-99.0148	Mexiko	MX	1077208	Ciudad Nezahualcoyotl
+Guayana	T	8.3512	-62.6410	Bolívar	VE	978202	Ciudad Guayana
+Ciudad Guadalupe	T	25.6766	-100.2591	Nuevo León	MX	673616	Guadalupe
+Ciudad López Mateos	T	19.5437	-99.2345	Mexiko	MX	489160
+Ciudad Apodaca	T	25.7814	-100.1891	Nuevo León	MX	467157
+Ciudad General Escobedo	T	25.7966	-100.3177	Nuevo León	MX	454967
+Ciudad Bolívar	T	8.1237	-63.5469	Bolívar	VE	412619
+Ciudad Victoria	T	23.7406	-99.1436	Tamaulipas	MX	332100
+Ciudad Obregón	T	27.4864	-109.9408	Sonora	MX	329404
+Ciudad Benito Juárez	T	25.6466	-100.0914	Nuevo León	MX	308285
+Ciudad del Este	T	-25.5036	-54.6507	Alto Paraná Department	PY	301815
+Ciudad Ojeda	T	10.2016	-71.3148	Zulia	VE	240283
+Ciudad Lineal	T	40.4451	-3.6513	regionen Madrid	ES	228171
+Ciudad Acuña	T	29.3232	-100.9522	Coahuila	MX	216099
+Ciudad Madero	T	22.2475	-97.8367	Tamaulipas	MX	197216
+Ciudad Lázaro Cárdenas	T	17.9626	-102.1989	Michoacán de Ocampo	MX	196003
+Ciudad del Carmen	T	18.6459	-91.8299	Campeche	MX	191238
+Ciudad de Las Heras	T	-32.8509	-68.8360	Mendoza	AR	189067
+Ciudad Camilo Cienfuegos	T	23.1608	-82.3280	Havana	CU	178041
+Delicias	T	28.1901	-105.4701	Chihuahua	MX	148045	Ciudad Delicias
+Ciudad Valles	T	21.9963	-99.0109	San Luis Potosí	MX	124644
+Ciudad de Villa de Álvarez	T	19.2672	-103.7378	Colima	MX	117600
+Ciudad Guzmán	T	19.7041	-103.4638	Jalisco	MX	111975
+Ciutat Vella	T	41.3802	2.1732	Katalonien	ES	102347
+Ciudad Río Bravo	T	25.9851	-98.0896	Tamaulipas	MX	95647
+Ciudad Mante	T	22.7428	-98.9717	Tamaulipas	MX	84787
+Ciudad Satelite	T	-16.4308	-71.5292	Arequipa	PE	76410
+Ciudad Choluteca	T	13.3057	-87.1788	Choluteca	HN	75872
+Ciudad Real	T	38.9863	-3.9291	Kastilien-La Mancha	ES	74743
+Ciudad Hidalgo	T	19.6896	-100.5550	Michoacán de Ocampo	MX	60542
+Ciudad de Huajuapan de León	T	17.8079	-97.7796	Oaxaca	MX	53043
+Ciudad Bolivia	T	8.3530	-70.5712	Barinas	VE	52476
+Ciudad Piar	T	7.4521	-63.3199	Bolívar	VE	51967
+Ciudad Sandino	T	12.1589	-86.3442	Managua Department	NI	50000
+Ciudad Constitución	T	25.0321	-111.6626	Baja California Sur	MX	40935
+Ciudad Mendoza	T	18.8065	-97.1787	Veracruz	MX	35641
+Ciudad Melchor Múzquiz	T	27.8793	-101.5161	Coahuila	MX	35060
+Ciudad Vieja	T	14.5240	-90.7631	Departamento de Sacatepéquez	GT	33405
+Ciudad Sabinas Hidalgo	T	26.5019	-100.1812	Nuevo León	MX	33068
+Ciudad Fernández	T	21.9404	-100.0115	San Luis Potosí	MX	32006
+Ciutadella	T	40.0011	3.8414	Balearerna	ES	29160
+Ciudad de Allende	T	25.2812	-100.0193	Nuevo León	MX	26065
+Ciudad Altamirano	T	18.3566	-100.6697	Guerrero	MX	25168
+Ciudad Serdán	T	18.9886	-97.4464	Puebla	MX	23824
+Ciudad Bolívar	T	5.8539	-76.0253	Antioquia	CO	23361
+Ciudad Miguel Alemán	T	26.3982	-99.0286	Tamaulipas	MX	19997
+Ciudad Nueva	T	18.4671	-69.8934	Nacional	DO	18756
+Ciudad Jardín	T	40.4483	-3.6730	regionen Madrid	ES	18513
+Ciudad de Huitzuco	T	18.3059	-99.3339	Guerrero	MX	17475
+Ciudad Guadalupe Victoria	T	32.2888	-115.1031	Baja California	MX	17119
+Ciudad Universitaria	T	40.4560	-3.7384	regionen Madrid	ES	16364
+Ciudad de Armería	T	18.9369	-103.9648	Colima	MX	15923
+Ciudad Hidalgo	T	14.6797	-92.1508	Chiapas	MX	14606
+Ciudad Rodrigo	T	40.6000	-6.5333	Kastilien-Leon	ES	14080
+Ciudad Manuel Doblado	T	20.7278	-101.9530	Guanajuato	MX	13956
+Ciudad Darío	T	12.7314	-86.1240	Matagalpa	NI	13318
+Ciudad de Nanacamilpa	T	19.4934	-98.5366	Tlaxcala	MX	12177
+Ciudad Quesada	T	38.0650	-0.7167	Valencia	ES	11622
+Ciudad Gustavo Díaz Ordaz	T	26.2318	-98.5965	Tamaulipas	MX	11523
+Ciudad Tecún Umán	T	14.6774	-92.1404	Departamento de San Marcos	GT	11432
+Ciudad del Maíz	T	22.4019	-99.6047	San Luis Potosí	MX	10391
+Ciutat Meridiana	T	41.4612	2.1749	Katalonien	ES	10349
+Ciudad de Chiautla de Tapia	T	18.3000	-98.6039	Puebla	MX	10320
+Ciurea	T	47.0500	27.5667	Iași	RO	10110
+Ciudad Arce	T	13.8403	-89.4472	La Libertad Department	SV	10095
+Ciudad Tula	T	22.9968	-99.7119	Tamaulipas	MX	10043
+Ciudad Cuauhtémoc	T	22.1844	-97.8347	Veracruz	MX	9740
+Ciudad de Tlatlauquitepec	T	19.8528	-97.4953	Puebla	MX	9047
+Ciudad Insurgentes	T	25.2634	-111.7744	Baja California Sur	MX	8741
+Ciudad Barrios	T	13.7667	-88.2667	San Miguel Department	SV	8491
+Ciudad Camargo	T	26.3148	-98.8331	Tamaulipas	MX	7984
+Ciudad Guerrero	T	28.5493	-107.4840	Chihuahua	MX	7751
+Ciudad Coahuila	T	32.1935	-114.9996	Baja California	MX	7596
+Ciudad de Jocotitlán	T	19.7114	-99.7862	Mexiko	MX	7575
+Ciudad Cerralvo	T	26.0860	-99.6165	Nuevo León	MX	7169
+Ciudad Apaxtla de Castrejón	T	18.1301	-99.9316	Guerrero	MX	7037
+Ciudad Ayala	T	18.7669	-98.9822	Morelos	MX	6777
+Ciudad General Terán	T	25.2590	-99.6828	Nuevo León	MX	6333
+Ciudad de Cuetzalan	T	20.0186	-97.5211	Puebla	MX	5957
+Ciupercenii Noi	T	43.9097	22.9483	Dolj	RO	5949
+Ciudad Coahuila (Kilómetro Cincuenta y Siete)	T	32.1956	-115.0025	Baja California	MX	5617
+Ciucsângeorgiu	T	46.3167	25.9500	Harghita County	RO	4821
+Ciumani	T	46.6833	25.5167	Harghita County	RO	4428
+Ciumeghiu	T	46.7333	21.5833	Bihor	RO	4419
+Ciucea	T	46.9500	22.8167	Cluj	RO	4393
+Ciudad Satélite del Norte	T	25.9147	-100.2656	Nuevo León	MX	3375
+Ciuani	T	44.2333	25.6500	Teleorman	RO	3334
+Ciudad de Villaldama	T	26.5014	-100.4271	Nuevo León	MX	2912
+Ciugud	T	46.0500	23.6167	Alba	RO	2613
+La Ciudad	T	23.7328	-105.6912	Durango	MX	2609
+Ciupercenii Vechi	T	43.9451	22.8947	Dolj	RO	2577
+Ciulniţa	T	44.5333	27.3500	Ialomița	RO	2529
+Ciucurova	T	44.9333	28.4833	Tulcea	RO	2328
+Ciudad Cuauhtémoc	T	15.6660	-92.0045	Chiapas	MX	2325
+Ciudad Morelos	T	32.3439	-117.0106	Baja California	MX	2040
+Ciugheș	T	46.5222	26.1197	Bacău	RO	2040
+Ciudad de la Paz	T	1.5925	10.8236	Djibloho	GQ	2000
+Ciuperceni	T	43.7667	24.9500	Teleorman	RO	1865
+Ciudad Antigua	T	13.6406	-86.3081	Nueva Segovia	NI	1787
+Ciuperceni	T	44.9333	23.0167	Gorj	RO	1735
+Ciuperceni	T	44.3175	25.3787	Teleorman	RO	1624
+Ciurila	T	46.6500	23.5500	Cluj	RO	1506
+Ciumbrud	T	46.3081	23.7622	Alba	RO	1504
+Ciudad Satélite	T	22.1108	-100.7958	San Luis Potosí	MX	1448
+Ciumești	T	47.6638	22.3407	Satu Mare	RO	1378
+Ciuruleasa	T	46.2500	23.0333	Alba	RO	1333
+Ciuchici	T	44.9414	21.6100	Caraș-Severin	RO	1222
+Ciușlea	T	45.7876	27.3064	Vrancea	RO	1151
+Ciucani	T	46.2570	25.9474	Harghita County	RO	1121
+Ciudad Guzmán [CERESO]	T	19.6519	-103.5000	Jalisco	MX	1086
+Ciulnița	T	44.7877	25.1539	Argeș	RO	1049
+Ciutelec	T	47.2620	22.3869	Bihor	RO	1008
+Ciurari	T	44.2545	25.0457	Teleorman	RO	927
+Ciudanoviţa	T	45.1447	21.7978	Caraș-Severin	RO	752
+Ciuguzel	T	46.2834	23.8587	Alba	RO	749
+Ciupelnița	T	44.8450	26.2348	Prahova	RO	747
+Ciuturești	T	46.6916	27.1236	Bacău	RO	747
+Ciuta	T	45.2609	26.5231	Buzău	RO	743
+Ciudad Maya	T	16.7394	-93.3158	Chiapas	MX	715
+Ciurbești	T	47.0967	27.5352	Iași	RO	669
+Ciudad De Dios	T	-7.3035	-79.4770	La Libertad	PE	667
+Ciudad del Sol	T	19.4778	-90.7031	Campeche	MX	628
+Ciureștii Noi	T	46.1009	27.6394	Galați	RO	582
+Ciurari-Deal	T	44.4333	25.4333	Teleorman	RO	568
+Ciucani	T	46.3667	26.9333	Bacău	RO	566
+Ciudad Chemuyil	T	20.3486	-87.3531	Quintana Roo	MX	548
+Ciungetu	T	45.3869	23.9536	Vâlcea	RO	538
+Ciurești	T	46.0786	27.6356	Galați	RO	508
+Ciutadilla	T	41.5611	1.1394	Katalonien	ES	256
+Ciudad Constitución	T	-9.8655	-75.0081	Pasco	PE	183
+Ciudad De Nutrias	T	8.0953	-69.3080	Barinas	VE
+Ciudad de Atlixco	T	18.9037	-98.4392	Puebla	MX
+Ciudad del Libertador General San Martín	T	-34.5779	-58.5386	Buenos Aires	AR
+Ciudian	T	-7.4596	107.9011	Jawa Barat	ID
+Ciulu	T	-7.5130	108.6537	Jawa Barat	ID
+Ciunil Barat	T	-6.6974	105.6639	Banten	ID
+Ciusul	T	-6.7386	106.3452	Banten	ID
+Ciuyah	T	-7.3508	108.0582	Jawa Barat	ID
+Ciubota	a	46.4036	27.5264	Comuna Puieşti, Vaslui County	RO
+Ciucurova	a	44.8545	28.5975	Comuna Slava Cercheză, Tulcea	RO
+Ciugriovis	a	56.2677	23.3921	Joniškis, Šiauliai	LT
+Ciukača Ezers	s	56.2136	27.6347	Ezernieku pagasts, Krāslava Municipality	LV
+Ciulniţa	a	45.2896	27.3912	Comuna Grădiştea, Brăila	RO
+Ciumârna	a	47.6481	25.5737	Comuna Vatra Moldoviţei, Suceava	RO
+Ciuncă	a	47.2093	27.0521	Comuna Ion Neculce, Iași	RO
+Río Ciurana	a	41.1321	0.6447	Província de Tarragona, Katalonien	ES
+Río de Ciudadeja	a	37.8500	-5.3833	Province of Córdoba, Andalusien	ES
+Čiudiškių Tvenkinys	s	54.6937	23.8905	Prienai, Kaunas	LT
+Čiukiškių Ežeras	s	54.6917	24.9575	Trakai, Vilnius	LT
+Čiulotas	a	54.9707	24.3318	Jonava, Kaunas	LT
+Čiurlelis	a	55.8630	21.7575	Plungė, Telšiai	LT
+Čiučišu Dzirnavezers	s	56.3203	28.0544	Lauderu pagasts, Ludza Municipality	LV

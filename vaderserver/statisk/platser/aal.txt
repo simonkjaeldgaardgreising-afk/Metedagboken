@@ -1,0 +1,60 @@
+Ålborg	T	57.0480	9.9187	Nordjylland	DK	142937	Aalborg
+Aalst	T	50.9360	4.0355	Flandern	BE	77534
+Aalen	T	48.8378	10.0933	Baden-Württemberg	DE	67085
+Aalten	T	51.9250	6.5806	Gelderland	NL	19141
+Aalter	T	51.0902	3.4469	Flandern	BE	18802
+Aalsmeer	T	52.2592	4.7597	Nordholland	NL	13730
+Aalanden	T	52.5333	6.1007	Overijssel	NL	13375
+Aalburg	T	51.7548	5.1316	Noord-Brabant	NL	6588
+Aalst	T	51.3967	5.4778	Noord-Brabant	NL	3480
+Aalbeke	T	50.7785	3.2295	Flandern	BE	2922
+Aalden	T	52.7900	6.7181	Drenthe	NL	1625
+Aalst	T	51.7825	5.1278	Gelderland	NL	1580
+Aalma ech Chaab	T	33.1045	35.1820	Mohafazat Liban-Sud	LB	1080
+Aalterbrug	T	51.1093	3.4338	Flandern	BE	1000
+Aalst	T	50.7820	5.2092	Flandern	BE	747
+Aalsmeerderbrug	T	52.2742	4.7500	Nordholland	NL	525
+Aalasjoki	a	68.2645	22.2223	Karesuando, Kiruna kommun	SE
+Aallehkenjaevrie	s	64.1990	14.5000	Hotagen, Krokoms kommun	SE
+Aallejegaejsienjaevrie	s	64.0673	13.3854	Offerdal, Krokoms kommun	SE
+Åålbïerjenjaevrie	s	62.9358	13.4876	Oviken, Bergs kommun	SE
+Aalaoja	a	67.7040	24.3439	Tunturi-Lappi, Lappland	FI
+Aalbaach	a	49.6204	6.3924	Grevenmacher	LU
+Aalbach	a	49.7692	9.5591	Bayern	DE
+Aalbach	a	53.5887	13.2375	Mecklenburg-Vorpommern	DE
+Aalbach	a	53.7727	12.4386	Mecklenburg-Vorpommern	DE
+Aalbeek	a	53.9881	10.8138	Schleswig-Holstein	DE
+Aalbek	a	53.9623	10.7706	Schleswig-Holstein	DE
+Aalbek	a	54.0493	9.8974	Schleswig-Holstein	DE
+Aalbek	a	54.2858	10.0374	Schleswig-Holstein	DE
+Aalderstroom	a	52.7865	6.7305	Drenthe	NL
+Aaldonksche Beek	a	51.7167	5.9667	Limburg	NL
+Aalesjaevrie	s	65.5805	14.1397	Hattfjelldal, Nordland fylke	NO
+Aalesjaevrienjohke	a	65.5688	14.1956	Nordland fylke	NO
+Aaletajärvi	s	68.7855	24.0518		FI
+Aalfleet	a	52.8955	8.9871	Niedersachsen	DE
+Aalgraben	a	53.1573	13.6206	Brandenburg	DE
+Aalisjoki	a	66.8326	24.4138	Lappland	FI
+Aalisjärvi	s	67.0109	24.5344	Lappland	FI
+Aaljoki	a	60.2157	23.2370	Salo, Egentliga Finland	FI
+Aalkasten	s	52.4376	14.4554	Brandenburg	DE
+Aalkistensee	s	48.9937	8.7598	Baden-Württemberg	DE
+Aallerjohke	a	64.4682	14.0336	Trøndelag fylke	NO
+Aallije-johke	a	64.9178	13.9252	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Aallopinoja	a	60.5261	25.0807	Nyland	FI
+Aalmoeisloot	a	53.2297	6.0289	Friesland	NL
+Aalopinoja	a	60.3194	23.0862	Egentliga Finland	FI
+Aalsee	s	53.2833	13.9333	Brandenburg	DE
+Aalsee	s	53.5667	13.9000	Mecklenburg-Vorpommern	DE
+Aalsjõen	s	60.2245	10.5587	Lunner, Akershus fylke	NO
+Aalskreek	a	51.6662	4.5300	Noord-Brabant	NL
+Aalst	a	51.4447	5.1272	Noord-Brabant	NL
+Aalstrom	a	54.1008	9.0301	Schleswig-Holstein	DE
+Aaltoenjaevrie	s	65.1938	14.1461	Hattfjelldal, Nordland fylke	NO
+Aaltosenoja	a	65.5939	27.1851	Oulunkaari, Norra Österbotten	FI
+Äälisjärvi	s	69.4417	29.0667	Pohjois-Lappi, Lappland	FI
+Äältöoja	a	67.9630	26.8977	Pohjois-Lappi, Lappland	FI
+Aalisjoki	o	66.3900	22.9394	Överkalix kommun	SE
+Aalisjärvi	o	66.4289	22.8883	Överkalix kommun	SE
+Aaljoki	o	60.2610	23.2637	Salo, Egentliga Finland	FI
+Aallonkulma	o	61.5493	22.5397	Pori, Satakunta	FI

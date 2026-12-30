@@ -1,0 +1,370 @@
+Kvarnselet	a	62.9596	15.9139	Hällesjö, Bräcke kommun	SE
+Kvarnselet	a	64.4332	15.5327	Tåsjö, Strömsunds kommun	SE
+Kvarnselet	a	64.6151	19.9258	Burträsk, Skellefteå kommun	SE
+Kvarnselet	a	64.8894	16.3067	Vilhelmina kommun	SE
+Kvarnselet	a	65.0671	20.6892	Byske, Skellefteå kommun	SE
+Kvarnselet	a	65.1284	21.1730	Byske, Skellefteå kommun	SE
+Kvarnselet	a	65.1539	19.6451	Norsjö kommun	SE
+Kvarnselet	a	65.1687	18.2410	Lycksele kommun	SE
+Kvarnselet	a	65.2717	20.3405	Jörn, Skellefteå kommun	SE
+Kvarnselet	a	65.2773	21.1025	Piteå kommun	SE
+Kvarnselet	a	65.3403	20.0575	Jörn, Skellefteå kommun	SE
+Kvarnselet	a	65.7500	20.9419	Älvsby, Älvsbyns kommun	SE
+Kvarnselet	a	65.7854	20.5798	Älvsby, Älvsbyns kommun	SE
+Kvarnselet	a	66.1891	22.1540	Råneå, Luleå kommun	SE
+Kvarnselet	s	62.7644	15.2889	Bräcke kommun	SE
+Kvarnselet	s	62.8640	14.9923	Revsund, Bräcke kommun	SE
+Kvarnselet	s	63.4625	16.2856	Ramsele, Sollefteå kommun	SE
+Kvarnselet	s	64.4302	15.5099	Tåsjö, Strömsunds kommun	SE
+Kvarnselet	s	64.6177	21.1629	Bureå, Skellefteå kommun	SE
+Kvarnselet	s	65.3612	20.3251	Piteå kommun	SE
+Kvarnselet	s	65.7156	19.9261	Arvidsjaur, Arvidsjaurs kommun	SE
+Kvarnselet	s	66.1286	22.2378	Råneå, Luleå kommun	SE
+Kvarnsgölen	s	58.6318	15.2836	Kristberg, Motala kommun	SE
+Kvarnsjö huvud	s	59.9581	15.5588	Söderbärke, Smedjebackens kommun	SE
+Kvarnsjöarna	s	57.3492	13.1108	Håcksvik, Svenljunga kommun	SE
+Kvarnsjöbäcken	a	57.9779	12.2863	Skepplanda, Ale kommun	SE
+Kvarnsjöbäcken	a	58.1034	12.5033	Erska, Alingsås kommun	SE
+Kvarnsjöbäcken	a	58.7948	14.8266	Askersund, Askersunds kommun	SE
+Kvarnsjöbäcken	a	58.9083	14.4763	Finnerödja, Laxå kommun	SE
+Kvarnsjöbäcken	a	59.1633	17.9275	Botkyrka kommun	SE
+Kvarnsjöbäcken	a	63.4182	18.6972	Arnäs, Örnsköldsviks kommun	SE
+Kvarnsjögöl	s	57.3222	15.7684	Tveta, Hultsfreds kommun	SE
+Kvarnsjömyrtjärnen	s	62.5917	14.6224	Rätan, Bergs kommun	SE
+Kvarnsjön	s	56.5899	15.7432	Vissefjärda, Emmaboda kommun	SE
+Kvarnsjön	s	56.7759	15.2208	Lessebo kommun	SE
+Kvarnsjön	s	56.7936	13.3338	Lidhult, Ljungby kommun	SE
+Kvarnsjön	s	56.8614	15.1878	Herråkra, Uppvidinge kommun	SE
+Kvarnsjön	s	56.8736	13.4936	Odensjö, Ljungby kommun	SE
+Kvarnsjön	s	56.8888	13.5457	Södra Unnaryd, Hylte kommun	SE
+Kvarnsjön	s	57.0467	12.9723	Drängsered, Hylte kommun	SE
+Kvarnsjön	s	57.0918	15.7707	Fagerhult, Högsby kommun	SE
+Kvarnsjön	s	57.1012	12.9470	Krogsered, Falkenbergs kommun	SE
+Kvarnsjön	s	57.1162	14.1801	Voxtorp, Värnamo kommun	SE
+Kvarnsjön	s	57.1336	13.0518	Gunnarp, Falkenbergs kommun	SE
+Kvarnsjön	s	57.1544	12.8359	Gällared, Falkenbergs kommun	SE
+Kvarnsjön	s	57.1566	13.0686	Kalv, Svenljunga kommun	SE
+Kvarnsjön	s	57.1649	12.8840	Gunnarp, Falkenbergs kommun	SE
+Kvarnsjön	s	57.2048	12.9941	Mårdaklev, Svenljunga kommun	SE
+Kvarnsjön	s	57.2411	12.7842	Fagered, Falkenbergs kommun	SE
+Kvarnsjön	s	57.2477	13.2318	Burseryd, Gislaveds kommun	SE
+Kvarnsjön	s	57.2616	12.8029	Fagered, Falkenbergs kommun	SE
+Kvarnsjön	s	57.2843	12.8985	Mjöbäck, Svenljunga kommun	SE
+Kvarnsjön	s	57.2846	12.7535	Älekulla, Marks kommun	SE
+Kvarnsjön	s	57.3167	12.9185	Mjöbäck, Svenljunga kommun	SE
+Kvarnsjön	s	57.3220	12.9702	Östra Frölunda, Svenljunga kommun	SE
+Kvarnsjön	s	57.3226	15.7750	Tveta, Hultsfreds kommun	SE
+Kvarnsjön	s	57.3700	13.2748	Sjötofta, Tranemo kommun	SE
+Kvarnsjön	s	57.4548	13.2043	Örsås, Svenljunga kommun	SE
+Kvarnsjön	s	57.4863	12.4419	Fotskäl, Marks kommun	SE
+Kvarnsjön	s	57.5555	16.0929	Tuna, Vimmerby kommun	SE
+Kvarnsjön	s	57.5893	14.2152	Byarum, Vaggeryds kommun	SE
+Kvarnsjön	s	57.6278	16.4464	Hjorted, Västerviks kommun	SE
+Kvarnsjön	s	57.6338	13.1244	Hillared, Svenljunga kommun	SE
+Kvarnsjön	s	57.6826	12.8213	Borås kommun	SE
+Kvarnsjön	s	57.7142	12.8742	Borås kommun	SE
+Kvarnsjön	s	57.7558	12.9069	Borås kommun	SE
+Kvarnsjön	s	57.7654	16.2701	Blackstad, Västerviks kommun	SE
+Kvarnsjön	s	57.7974	16.5233	Törnsfall, Västerviks kommun	SE
+Kvarnsjön	s	57.8057	15.4498	Svinhult, Ydre kommun	SE
+Kvarnsjön	s	57.9449	15.6222	Kisa, Kinda kommun	SE
+Kvarnsjön	s	57.9506	12.5167	Alingsås kommun	SE
+Kvarnsjön	s	57.9936	12.4474	Långared, Alingsås kommun	SE
+Kvarnsjön	s	58.0134	12.0482	Romelanda, Kungälvs kommun	SE
+Kvarnsjön	s	58.0493	12.0216	Ucklum, Stenungsunds kommun	SE
+Kvarnsjön	s	58.0498	11.9817	Ucklum, Stenungsunds kommun	SE
+Kvarnsjön	s	58.0813	12.0085	Ucklum, Stenungsunds kommun	SE
+Kvarnsjön	s	58.0882	16.2985	Ukna, Västerviks kommun	SE
+Kvarnsjön	s	58.1141	12.0212	Ucklum, Stenungsunds kommun	SE
+Kvarnsjön	s	58.1251	15.3268	Ulrika, Linköpings kommun	SE
+Kvarnsjön	s	58.1336	15.8667	Kättilstad, Kinda kommun	SE
+Kvarnsjön	s	58.1409	16.4620	Tryserum, Valdemarsviks kommun	SE
+Kvarnsjön	s	58.1633	16.4723	Tryserum, Valdemarsviks kommun	SE
+Kvarnsjön	s	58.2293	16.2161	Yxnerum, Åtvidabergs kommun	SE
+Kvarnsjön	s	58.3001	12.4953	Västra Tunhem, Vänersborgs kommun	SE
+Kvarnsjön	s	58.3437	16.2252	Östra Ryd, Söderköpings kommun	SE
+Kvarnsjön	s	58.5087	13.6017	Vättlösa, Götene kommun	SE
+Kvarnsjön	s	58.6196	12.1245	Högsäter, Färgelanda kommun	SE
+Kvarnsjön	s	58.6232	14.5324	Undenäs, Karlsborgs kommun	SE
+Kvarnsjön	s	58.6478	15.0117	Västra Ny, Motala kommun	SE
+Kvarnsjön	s	58.6619	15.0970	Västra Ny, Motala kommun	SE
+Kvarnsjön	s	58.6700	14.5272	Undenäs, Karlsborgs kommun	SE
+Kvarnsjön	s	58.6772	15.1886	Kristberg, Motala kommun	SE
+Kvarnsjön	s	58.6901	14.9921	Hammar, Motala kommun	SE
+Kvarnsjön	s	58.7153	14.5063	Undenäs, Karlsborgs kommun	SE
+Kvarnsjön	s	58.7210	14.5432	Tived, Laxå kommun	SE
+Kvarnsjön	s	58.7459	15.8119	Risinge, Finspångs kommun	SE
+Kvarnsjön	s	58.7489	15.0050	Hammar, Askersunds kommun	SE
+Kvarnsjön	s	58.7794	16.6681	Stigtomta, Nyköpings kommun	SE
+Kvarnsjön	s	58.7957	14.6068	Tived, Laxå kommun	SE
+Kvarnsjön	s	58.7966	14.8243	Askersund, Askersunds kommun	SE
+Kvarnsjön	s	58.8290	14.6256	Tived, Laxå kommun	SE
+Kvarnsjön	s	58.8425	14.4352	Finnerödja, Laxå kommun	SE
+Kvarnsjön	s	58.8923	14.9513	Askersund, Askersunds kommun	SE
+Kvarnsjön	s	58.8963	14.8147	Askersund, Askersunds kommun	SE
+Kvarnsjön	s	58.9020	16.2375	Stora Malm, Katrineholms kommun	SE
+Kvarnsjön	s	58.9160	15.6608	Regna, Finspångs kommun	SE
+Kvarnsjön	s	58.9335	17.3732	Torsåker, Nyköpings kommun	SE
+Kvarnsjön	s	58.9718	17.4470	Trosa-Vagnhärad, Trosa kommun	SE
+Kvarnsjön	s	58.9770	15.7438	Västra Vingåker, Vingåkers kommun	SE
+Kvarnsjön	s	58.9776	16.3822	Stora Malm, Katrineholms kommun	SE
+Kvarnsjön	s	59.0034	17.4889	Hölö, Södertälje kommun	SE
+Kvarnsjön	s	59.0104	16.6755	Forssa, Flens kommun	SE
+Kvarnsjön	s	59.0304	16.9081	Helgesta, Flens kommun	SE
+Kvarnsjön	s	59.0325	17.1168	Björnlunda, Gnesta kommun	SE
+Kvarnsjön	s	59.0338	16.6074	Flen, Flens kommun	SE
+Kvarnsjön	s	59.0512	16.7911	Helgesta, Flens kommun	SE
+Kvarnsjön	s	59.0597	16.7251	Helgesta, Flens kommun	SE
+Kvarnsjön	s	59.0826	16.9107	Hyltinge, Flens kommun	SE
+Kvarnsjön	s	59.0972	17.3434	Vårdinge, Södertälje kommun	SE
+Kvarnsjön	s	59.1127	17.2932	Frustuna, Gnesta kommun	SE
+Kvarnsjön	s	59.1211	17.5381	Överjärna, Södertälje kommun	SE
+Kvarnsjön	s	59.1274	16.6110	Mellösa, Flens kommun	SE
+Kvarnsjön	s	59.1332	16.8329	Dunker, Flens kommun	SE
+Kvarnsjön	s	59.1474	17.7954	Grödinge, Botkyrka kommun	SE
+Kvarnsjön	s	59.1550	16.9112	Gryt, Gnesta kommun	SE
+Kvarnsjön	s	59.1555	17.9393	Botkyrka kommun	SE
+Kvarnsjön	s	59.1640	16.9592	Gryt, Gnesta kommun	SE
+Kvarnsjön	s	59.1901	17.9880	Huddinge kommun	SE
+Kvarnsjön	s	59.1910	18.0811	Huddinge kommun	SE
+Kvarnsjön	s	59.1999	17.8085	Botkyrka kommun	SE
+Kvarnsjön	s	59.2101	16.8587	Dunker, Flens kommun	SE
+Kvarnsjön	s	59.2589	18.6219	Värmdö kommun	SE
+Kvarnsjön	s	59.2752	18.6650	Djurö, Värmdö kommun	SE
+Kvarnsjön	s	59.2977	17.1949	Toresund, Strängnäs kommun	SE
+Kvarnsjön	s	59.3098	14.8255	Hidinge, Lekebergs kommun	SE
+Kvarnsjön	s	59.3125	18.3976	Gustavsberg, Värmdö kommun	SE
+Kvarnsjön	s	59.3435	18.2566	Boo, Nacka kommun	SE
+Kvarnsjön	s	59.3690	15.9462	Arboga kommun	SE
+Kvarnsjön	s	59.4167	15.0029	Kil, Örebro kommun	SE
+Kvarnsjön	s	59.4197	12.4834	Sillerud, Årjängs kommun	SE
+Kvarnsjön	s	59.5118	18.4683	Österåker, Österåkers kommun	SE
+Kvarnsjön	s	59.5547	18.4476	Österåker, Österåkers kommun	SE
+Kvarnsjön	s	59.6244	15.7401	Kolsva, Köpings kommun	SE
+Kvarnsjön	s	59.7096	18.7231	Frötuna, Norrtälje kommun	SE
+Kvarnsjön	s	59.7532	18.8291	Frötuna, Norrtälje kommun	SE
+Kvarnsjön	s	59.8695	13.8961	Färnebo, Filipstads kommun	SE
+Kvarnsjön	s	59.9047	18.4098	Edsbro, Norrtälje kommun	SE
+Kvarnsjön	s	59.9218	18.3806	Knutby, Uppsala kommun	SE
+Kvarnsjön	s	59.9365	14.6304	Hällefors kommun	SE
+Kvarnsjön	s	59.9500	15.5500		SE
+Kvarnsjön	s	59.9727	16.3876	Västerfärnebo, Sala kommun	SE
+Kvarnsjön	s	60.1832	15.7801	Söderbärke, Smedjebackens kommun	SE
+Kvarnsjön	s	60.2764	13.3294	Norra Ny, Torsby kommun	SE
+Kvarnsjön	s	60.2806	13.8409	Malung, Malung-Sälens kommun	SE
+Kvarnsjön	s	60.3038	14.1448	Järna, Vansbro kommun	SE
+Kvarnsjön	s	60.3263	15.1005	Grangärde, Ludvika kommun	SE
+Kvarnsjön	s	60.3502	16.2900	Garpenberg, Hedemora kommun	SE
+Kvarnsjön	s	60.3534	13.6487	Ekshärad, Hagfors kommun	SE
+Kvarnsjön	s	60.4898	14.6311	Floda, Gagnefs kommun	SE
+Kvarnsjön	s	60.5011	14.7676	Floda, Gagnefs kommun	SE
+Kvarnsjön	s	60.5319	16.0139	Stora Skedvi, Säters kommun	SE
+Kvarnsjön	s	60.5329	14.2641	Järna, Vansbro kommun	SE
+Kvarnsjön	s	60.6070	14.3221	Järna, Vansbro kommun	SE
+Kvarnsjön	s	60.8964	12.6974	Norra Finnskoga, Torsby kommun	SE
+Kvarnsjön	s	61.3790	14.4025	Orsa kommun	SE
+Kvarnsjön	s	61.5668	15.0483	Hamra, Ljusdals kommun	SE
+Kvarnsjön	s	61.7652	15.1313	Los, Ljusdals kommun	SE
+Kvarnsjön	s	61.9611	14.9321	Ängersjö, Härjedalens kommun	SE
+Kvarnsjön	s	62.1942	15.6565	Ramsjö, Ljusdals kommun	SE
+Kvarnsjön	s	62.2405	16.8087	Attmar, Sundsvalls kommun	SE
+Kvarnsjön	s	62.5506	14.3811	Klövsjö, Bergs kommun	SE
+Kvarnsjön	s	63.0283	16.3467	Håsjö, Bräcke kommun	SE
+Kvarnsjön	s	63.0292	18.6633	Nätra, Örnsköldsviks kommun	SE
+Kvarnsjön	s	63.4273	18.6836	Arnäs, Örnsköldsviks kommun	SE
+Kvarnsjön	s	63.4990	19.6730	Nordmaling, Nordmalings kommun	SE
+Kvarnsjön	s	63.5157	13.1870	Kall, Åre kommun	SE
+Kvarnsjön	s	64.0503	17.6095	Åsele kommun	SE
+Kvarnsjön	s	64.1465	16.2303	Tåsjö, Strömsunds kommun	SE
+Kvarnsjön	s	64.2568	20.1018	Sävar, Umeå kommun	SE
+Kvarnsjön	s	64.5185	21.3813	Bureå, Skellefteå kommun	SE
+Kvarnsjön	s	64.9604	15.3871	Vilhelmina kommun	SE
+Kvarnsjötjärnen	s	60.8932	12.7055	Norra Finnskoga, Torsby kommun	SE
+Kvarnsjöå	a	57.2833	12.8833	Västra Götaland	SE
+Kvarnskobäcken	a	63.3023	17.1530	Resele, Sollefteå kommun	SE
+Kvarnstenarna	a	59.3773	14.4423	Karlskoga kommun	SE
+Kvarnstentjärnen	s	65.5753	16.9772	Sorsele kommun	SE
+Kvarnstryckan	a	65.2296	20.8019	Piteå kommun	SE
+Kvarnströmmen	a	60.6495	16.7769	Sandviken, Sandvikens kommun	SE
+Kvarnströmmen	a	61.5031	15.4260	Voxna, Ovanåkers kommun	SE
+Kvarnströmmen	a	61.5823	15.7830	Alfta, Ovanåkers kommun	SE
+Kvarnströmmen	a	61.8299	14.8126	Los, Ljusdals kommun	SE
+Kvarnströmmen	a	62.1423	14.1142	Sveg, Härjedalens kommun	SE
+Kvarnströmmen	a	62.2003	14.6781	Älvros, Härjedalens kommun	SE
+Kvarnströmmen	a	62.3822	15.1053	Haverö, Ånge kommun	SE
+Kvarnströmmen	a	62.5536	12.5729	Tännäs, Härjedalens kommun	SE
+Kvarnströmmen	a	63.0478	15.8484	Håsjö, Bräcke kommun	SE
+Kvarnströmmen	a	63.9161	16.1327	Bodum, Strömsunds kommun	SE
+Kvarnströmmen	s	62.0107	15.2737	Färila, Ljusdals kommun	SE
+Kvarnstugubäcken	a	58.9678	15.1659	Lerbäck, Askersunds kommun	SE
+Kvarnstugusjön	s	58.9723	15.1612	Lerbäck, Askersunds kommun	SE
+Kvarnstuån	a	59.3176	18.5537	Värmdö kommun	SE
+Kvarnsvedbäcken	a	63.0565	14.6713	Lockne, Östersunds kommun	SE
+Kvarnsvedbäcken	a	63.3335	13.5318	Mörsil, Åre kommun	SE
+Kvarnsvedforsen	a	60.5253	15.4233	Borlänge kommun	SE
+Kvarnsån	a	58.6686	15.3553	Kristberg, Motala kommun	SE
+Lilla Kvarnsjön	s	56.7350	12.9838	Enslöv, Halmstads kommun	SE
+Lilla Kvarnsjön	s	57.2678	12.5848	Karl Gustav, Varbergs kommun	SE
+Lilla Kvarnsjön	s	57.4448	13.0648	Revesjö, Svenljunga kommun	SE
+Lilla Kvarnsjön	s	58.1014	12.4570	Lagmansered, Trollhättan kommun	SE
+Lilla Kvarnsjön	s	58.1364	15.9238	Kättilstad, Kinda kommun	SE
+Lilla Kvarnsjön	s	59.1404	17.2631	Kattnäs, Gnesta kommun	SE
+Mellersta Kvarnsjön	s	57.9806	12.3023	Skepplanda, Ale kommun	SE
+Nedre Kvarnsjön	s	57.9806	12.2937	Skepplanda, Ale kommun	SE
+Nedre Kvarnsjön	s	58.9055	14.4723	Finnerödja, Laxå kommun	SE
+Nedre Kvarnsjön	s	59.9497	15.5560	Skinnskatteberg, Skinnskattebergs kommun	SE
+Nedre Kvarnsjön	s	63.7631	18.0997	Anundsjö, Örnsköldsviks kommun	SE
+Norra Kvarnsjön	s	58.6167	15.4333	Östergötland	SE
+Stor-Kvarnsjön	s	63.8496	20.6440	Sävar, Umeå kommun	SE
+Stora Kvarnsjön	s	56.7337	12.9800	Enslöv, Halmstads kommun	SE
+Stora Kvarnsjön	s	57.2700	12.5848	Karl Gustav, Varbergs kommun	SE
+Stora Kvarnsjön	s	57.4424	13.0454	Revesjö, Svenljunga kommun	SE
+Stora Kvarnsjön	s	58.1000	12.4493	Lagmansered, Trollhättan kommun	SE
+Stora Kvarnsjön	s	58.1267	15.8992	Kättilstad, Kinda kommun	SE
+Stora Kvarnsjön	s	59.1414	17.2485	Gåsinge-Dillnäs, Gnesta kommun	SE
+Södra Kvarnsjön	s	58.6167	15.4167	Östergötland	SE
+Övre Kvarnsjön	s	57.9837	12.3082	Skepplanda, Ale kommun	SE
+Övre Kvarnsjön	s	58.9118	14.4810	Finnerödja, Laxå kommun	SE
+Övre Kvarnsjön	s	59.9547	15.5595	Söderbärke, Smedjebackens kommun	SE
+Övre Kvarnsjön	s	63.7657	18.0917	Anundsjö, Örnsköldsviks kommun	SE
+Kvarnsjö	s	60.1522	23.5406	Raaseporin, Nyland	FI
+Kvarnsjön	s	60.1299	23.6724	Raaseporin, Nyland	FI
+Kvarnsand	o	60.0800	18.8315	Väddö, Norrtälje kommun	SE
+Kvarnsanden	o	64.2249	21.1931	Nysätra, Robertsfors kommun	SE
+Kvarnsborg	o	57.0527	16.8799	Persnäs, Borgholms kommun	SE
+Kvarnsele	o	64.5377	19.3427	Degerfors, Vindelns kommun	SE
+Kvarnsjö	o	62.5629	14.3933	Klövsjö, Bergs kommun	SE
+Kvarnsjöfallet	o	58.6831	15.1911	Godegård, Motala kommun	SE
+Kvarnsjöfallet	o	58.9091	14.4853	Finnerödja, Laxå kommun	SE
+Kvarnsjöliden	o	64.2522	20.0797	Degerfors, Vindelns kommun	SE
+Kvarnsjöliden	o	64.2526	20.1109	Sävar, Umeå kommun	SE
+Kvarnsjömyran	o	61.7632	15.1226	Los, Ljusdals kommun	SE
+Kvarnsjön	o	58.9369	17.3702	Torsåker, Gnesta kommun	SE
+Kvarnsjön	o	62.1971	15.6624	Ramsjö, Ljusdals kommun	SE
+Kvarnsjörås	o	56.7802	15.2037	Hovmantorp, Lessebo kommun	SE
+Kvarnsjöstugan	o	58.9800	15.7496	Västra Vingåker, Vingåkers kommun	SE
+Kvarnsjötorp	o	58.9366	17.3787	Torsåker, Gnesta kommun	SE
+Kvarnsjötorp	o	59.3054	17.1970	Toresund, Strängnäs kommun	SE
+Kvarnsjövik	o	57.9600	15.0886	Torpa, Ydre kommun	SE
+Kvarnsjövreten	o	59.5142	18.4763	Österåker, Österåkers kommun	SE
+Kvarnskatan	o	65.7182	20.6985	Älvsby, Älvsbyns kommun	SE
+Kvarnskogen	o	58.3897	12.2077	Frändefors, Vänersborgs kommun	SE
+Kvarnskogen	o	58.9304	12.2914	Steneby, Bengtsfors kommun	SE
+Kvarnslund	o	58.0516	14.4986	Gränna, Jönköpings kommun	SE
+Kvarnslätt	o	56.5845	14.8279	Urshult, Tingsryds kommun	SE
+Kvarnslätt	o	57.5676	12.4166	Sätila, Marks kommun	SE
+Kvarnslätt	o	58.2685	12.6379	Trökörna, Grästorps kommun	SE
+Kvarnslätten	o	56.2305	15.9963	Kristianopel, Karlskrona kommun	SE
+Kvarnslätten	o	58.3291	13.7207	Häggum, Skövde kommun	SE
+Kvarnslätten	o	58.3552	13.4862	Stenum, Skara kommun	SE
+Kvarnslätten	o	58.4629	13.6017	Istrum, Skara kommun	SE
+Kvarnslätten	o	62.5476	16.4612	Torp, Ånge kommun	SE
+Kvarnsnäs	o	60.1213	15.5240	Söderbärke, Smedjebackens kommun	SE
+Kvarnsta	o	63.6442	16.0812	Ramsele, Sollefteå kommun	SE
+Kvarnstad	o	57.1326	16.9894	Källa, Borgholms kommun	SE
+Kvarnstad	o	57.9046	14.8419	Frinnaryd, Aneby kommun	SE
+Kvarnstadheden	o	59.7794	13.4766	Ransäter, Munkfors kommun	SE
+Kvarnstallet	o	59.2509	16.2707	Näshulta, Eskilstuna kommun	SE
+Kvarnströmsstugan	o	61.8564	13.4380	Lillhärdal, Härjedalens kommun	SE
+Kvarnströmsstugan	o	61.8590	13.4775	Lillhärdal, Härjedalens kommun	SE
+Kvarnstugan	o	57.2071	12.5196	Skällinge, Varbergs kommun	SE
+Kvarnstugan	o	57.2329	16.3931	Döderhult, Oskarshamns kommun	SE
+Kvarnstugan	o	57.4154	16.5847	Misterhult, Oskarshamns kommun	SE
+Kvarnstugan	o	57.4155	15.6160	Järeda, Hultsfreds kommun	SE
+Kvarnstugan	o	57.5453	16.4866	Misterhult, Oskarshamns kommun	SE
+Kvarnstugan	o	57.5597	16.5537	Misterhult, Oskarshamns kommun	SE
+Kvarnstugan	o	57.6019	15.3849	Ingatorp, Eksjö kommun	SE
+Kvarnstugan	o	57.6528	15.3884	Ingatorp, Eksjö kommun	SE
+Kvarnstugan	o	57.6782	15.6257	Rumskulla, Vimmerby kommun	SE
+Kvarnstugan	o	57.7066	13.8073	Mulseryd, Jönköpings kommun	SE
+Kvarnstugan	o	57.7267	15.3920	Svinhult, Ydre kommun	SE
+Kvarnstugan	o	57.7944	12.9028	Bredared, Borås kommun	SE
+Kvarnstugan	o	57.8864	15.6035	Tidersrum, Kinda kommun	SE
+Kvarnstugan	o	57.9155	15.1907	Asby, Ydre kommun	SE
+Kvarnstugan	o	57.9557	15.4179	Norra Vi, Ydre kommun	SE
+Kvarnstugan	o	58.0046	16.0061	Oppeby, Kinda kommun	SE
+Kvarnstugan	o	58.1384	16.8189	Gryt, Valdemarsviks kommun	SE
+Kvarnstugan	o	58.1692	15.2484	Åsbo, Boxholms kommun	SE
+Kvarnstugan	o	58.1910	15.2940	Västra Harg, Mjölby kommun	SE
+Kvarnstugan	o	58.2865	15.0887	Mjölby kommun	SE
+Kvarnstugan	o	58.3839	16.5635	Skällvik, Söderköpings kommun	SE
+Kvarnstugan	o	58.5357	15.5791	Stjärnorp, Linköpings kommun	SE
+Kvarnstugan	o	58.5869	15.5069	Stjärnorp, Linköpings kommun	SE
+Kvarnstugan	o	58.7666	14.7650	Hammar, Askersunds kommun	SE
+Kvarnstugan	o	58.8029	17.8306	Torö, Nynäshamns kommun	SE
+Kvarnstugan	o	58.8324	15.8585	Risinge, Finspångs kommun	SE
+Kvarnstugan	o	58.8530	17.3790	Västerljung, Trosa kommun	SE
+Kvarnstugan	o	58.8810	15.1283	Lerbäck, Askersunds kommun	SE
+Kvarnstugan	o	58.9167	16.9806	Lid, Nyköpings kommun	SE
+Kvarnstugan	o	58.9355	17.3637	Torsåker, Gnesta kommun	SE
+Kvarnstugan	o	58.9453	16.1837	Östra Vingåker, Katrineholms kommun	SE
+Kvarnstugan	o	58.9665	18.3236	Utö, Haninge kommun	SE
+Kvarnstugan	o	58.9666	14.8932	Snavlunda, Askersunds kommun	SE
+Kvarnstugan	o	59.0162	16.7143	Forssa, Flens kommun	SE
+Kvarnstugan	o	59.0349	16.3183	Floda, Katrineholms kommun	SE
+Kvarnstugan	o	59.0477	16.2380	Floda, Katrineholms kommun	SE
+Kvarnstugan	o	59.0701	16.5580	Flen, Flens kommun	SE
+Kvarnstugan	o	59.1344	16.6841	Lilla Malma, Flens kommun	SE
+Kvarnstugan	o	59.1604	16.1034	Julita, Katrineholms kommun	SE
+Kvarnstugan	o	59.3642	18.5475	Värmdö kommun	SE
+Kvarnstugan	o	59.3661	16.7844	Barva, Eskilstuna kommun	SE
+Kvarnstugan	o	59.3819	17.1880	Överselö, Strängnäs kommun	SE
+Kvarnstugan	o	59.3987	17.5687	Munsö, Ekerö kommun	SE
+Kvarnstugan	o	59.4127	17.7087	Hilleshög, Ekerö kommun	SE
+Kvarnstugan	o	59.5293	17.6695	Bro, Upplands-Bro kommun	SE
+Kvarnstugan	o	59.5501	17.9289	Hammarby, Upplands Väsby kommun	SE
+Kvarnstugan	o	59.5600	18.2354	Össeby-Garn, Vallentuna kommun	SE
+Kvarnstugan	o	59.5834	16.9967	Svinnegarn, Enköpings kommun	SE
+Kvarnstugan	o	59.6583	18.1650	Frösunda, Vallentuna kommun	SE
+Kvarnstugan	o	59.6868	18.1030	Skepptuna, Sigtuna kommun	SE
+Kvarnstugan	o	59.7481	17.8754	Östuna, Knivsta kommun	SE
+Kvarnstugan	o	59.8486	18.7899	Roslags-Bro, Norrtälje kommun	SE
+Kvarnstugan	o	63.0131	16.6696	Fors, Ragunda kommun	SE
+Kvarnstugan	o	63.9248	17.3000	Åsele kommun	SE
+Kvarnsved	o	62.7632	15.2962	Bräcke kommun	SE
+Kvarnsved	o	62.9672	15.0059	Brunflo, Östersunds kommun	SE
+Kvarnsved	o	63.0163	14.3582	Oviken, Bergs kommun	SE
+Kvarnsved	o	63.1800	14.5858	Frösö, Östersunds kommun	SE
+Kvarnsved	o	63.2564	13.7705	Mattmar, Åre kommun	SE
+Kvarnsved	o	63.2740	14.6942	Ås, Krokoms kommun	SE
+Kvarnsved	o	63.3319	13.5239	Mörsil, Åre kommun	SE
+Kvarnsveden	o	57.8054	16.4352	Törnsfall, Västerviks kommun	SE
+Kvarnsveden	o	58.0389	15.8562	Oppeby, Kinda kommun	SE
+Kvarnsveden	o	58.1292	15.8588	Kättilstad, Kinda kommun	SE
+Kvarnsveden	o	60.4257	15.8018	Stora Skedvi, Säters kommun	SE
+Kvarnsveden	o	60.5236	15.4123	Borlänge kommun	SE
+Kvarnsveden	o	61.7300	15.8582	Färila, Ljusdals kommun	SE
+Kvarnsveden	o	62.0351	16.2949	Bjuråker, Hudiksvalls kommun	SE
+Kvarnsveden	o	62.1841	15.6612	Ramsjö, Ljusdals kommun	SE
+Kvarnsvedja	o	64.1000	20.0000	Umeå kommun	SE
+Kvarnsvedjan	o	57.7765	13.3650	Ulricehamn, Ulricehamns kommun	SE
+Kvarnsvedjan	o	62.3298	16.9327	Tuna, Sundsvalls kommun	SE
+Kvarnsvedjan	o	62.3929	16.8417	Stöde, Sundsvalls kommun	SE
+Kvarnsvedjan	o	62.5783	16.6311	Holm, Sundsvalls kommun	SE
+Kvarnsvedjan	o	62.5960	16.4049	Torp, Ånge kommun	SE
+Kvarnsvedjan	o	62.7222	17.8376	Säbrå, Härnösands kommun	SE
+Kvarnsvedjan	o	63.5165	18.6018	Björna, Örnsköldsviks kommun	SE
+Kvarnsvedjan	o	63.8607	20.0692	Umeå kommun	SE
+Kvarnsvedjan	o	63.8716	19.6427	Vännäs kommun	SE
+Kvarnsvedjan	o	64.0945	20.0017	Umeå kommun	SE
+Kvarnsvedjan	o	64.4002	20.7373	Burträsk, Skellefteå kommun	SE
+Kvarnsvedjan	o	64.6395	20.5316	Burträsk, Skellefteå kommun	SE
+Kvarnsvidjan	o	64.9974	21.3109	Byske, Skellefteå kommun	SE
+Kvarnsätter	o	58.1966	16.5063	Tryserum, Valdemarsviks kommun	SE
+Kvarnsätter	o	58.2242	16.5976	Ringarum, Valdemarsviks kommun	SE
+Kvarnsätter	o	58.2547	16.6519	Ringarum, Valdemarsviks kommun	SE
+Kvarnsätter	o	59.1312	15.2775	Ekeby, Kumla kommun	SE
+Kvarnsätter	o	59.2255	16.4830	Husby-Rekarne, Eskilstuna kommun	SE
+Västra Kvarnsjöbacken	o	58.7172	14.5044	Tived, Laxå kommun	SE
+Östra Kvarnsjöbacken	o	58.7179	14.5062	Tived, Laxå kommun	SE
+Gamla Kvarnsviken	v	58.7986	15.8111	Risinge, Finspångs kommun	SE
+Kvarnselet	v	64.1214	15.9914	Tåsjö, Strömsunds kommun	SE
+Kvarnselet	v	65.0515	19.3651	Norsjö kommun	SE
+Kvarnsjön	v	61.5665	15.0612	Hamra, Ljusdals kommun	SE
+Kvarnströmmen	v	57.3467	16.4708	Misterhult, Oskarshamns kommun	SE
+Kvarnströmmen	v	61.9737	14.5072	Sveg, Härjedalens kommun	SE
+Kvarnströmmen	v	62.0155	15.2856	Färila, Ljusdals kommun	SE
+Kvarnströmmen	v	66.0642	17.8189	Arjeplog, Arjeplogs kommun	SE
+Kvarnsundet	v	59.9104	14.3218	Gåsborn, Filipstads kommun	SE
+Kvarnsundet	v	63.1198	15.0955	Brunflo, Östersunds kommun	SE
+Kvarnsätt	v	58.3605	16.4605	Ringarum, Valdemarsviks kommun	SE

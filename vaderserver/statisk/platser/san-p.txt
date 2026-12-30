@@ -1,0 +1,456 @@
+San Pedro Sula	T	15.5059	-88.0259	Departamento de Cortés	HN	801259
+San-Pédro	T	4.7485	-6.6363	Bas-Sassandra	CI	390654
+San Pedro	T	14.3595	121.0473	Calabarzon	PH	348968
+San Pablo City	T	14.0683	121.3256	Calabarzon	PH	300166	San Pablo
+San Pedro de Macorís	T	18.4539	-69.3086		DO	217899
+San Pablo de las Salinas	T	19.6660	-99.0898	Mexiko	MX	156191
+San Pedro Garza García	T	25.6616	-100.4034	Nuevo León	MX	132128
+San Pedro de la Paz	T	-36.8390	-73.1003	Biobio	CL	121631
+San Pedro	T	33.7358	-118.2923	Kalifornien	US	83556
+San Pedro de Copán	T	14.6167	-88.8667	Departamento de Copán	HN	63829
+San Pedro Ayampuc	T	14.7794	-90.4532	Guatemala	GT	58609
+San Pedro de Jujuy	T	-24.2313	-64.8661	Jujuy	AR	58430
+San Pedro	T	25.7560	-102.9839	Coahuila	MX	48746
+San Pedro	T	-33.6792	-59.6663	Buenos Aires	AR	47452
+San Pedro	T	25.4333	-103.2167	Coahuila	MX	41165
+San Pedro Sacatepéquez	T	14.9681	-91.7617	Departamento de San Marcos	GT	40021
+San Pascual	T	13.8104	121.0220	Calabarzon	PH	39395
+San Pablo	T	10.0515	-75.2678	Bolívar	CO	37160
+San Pablo Autopan	T	19.3570	-99.6571	Mexiko	MX	35141
+San Pedro Alcántara	T	36.4884	-4.9912	Andalusien	ES	34922
+San Pawl il-Baħar	T	35.9506	14.4156		MT	32042
+San Pedro de Urabá	T	8.2752	-76.3764	Antioquia	CO	30527
+San Pablo	T	37.9622	-122.3455	Kalifornien	US	30407
+San Paolo	T	41.1248	16.7926	Apulien	IT	29800
+San Pedro	T	9.9283	-84.0507	San José	CR	27477
+San Pedro del Pinatar	T	37.8357	-0.7910	Murcia	ES	23738
+San Pedro	T	-26.6218	-54.1090	Misiones	AR	23736
+San Pablo	T	9.9956	-84.0966	Heredia	CR	21662
+San Pedro Totoltepec	T	19.3125	-99.5726	Mexiko	MX	21076
+San Pablo Jocopilas	T	14.5888	-91.4519	Suchitepeque	GT	20433
+San Pascual	T	40.4429	-3.6535	regionen Madrid	ES	18327
+San Po Kong	T	22.3355	114.1967	Wong Tai Sin District	HK	18199
+San Pa Tong	T	18.6283	98.8957	Chiang Mai	TH	17773
+San Pedro	T	17.9160	-87.9659	Belize	BZ	17429
+San Pietro a Patierno	T	40.8857	14.2901	Kampanien	IT	17324
+San Pedro Carchá	T	15.4774	-90.3110	Departamento de Alta Verapaz	GT	16353
+San Pedro de Lloc	T	-7.4289	-79.5042	La Libertad	PE	16250
+San Pablo Oztotepec	T	19.1865	-99.0736	Mexico City	MX	15507
+San Pedro Sacatepéquez	T	14.6861	-90.6425	Guatemala	GT	14315
+San Pedro Pochutla	T	15.7455	-96.4657	Oaxaca	MX	13685
+San Pablo	T	14.9327	-92.0041	Departamento de San Marcos	GT	13668
+San Pietro Vernotico	T	40.4889	17.9975	Apulien	IT	13667
+San Pedro Tultepec	T	19.2663	-99.5105	Mexiko	MX	13634
+San Pedro Apatlaco	T	18.7931	-98.9597	Morelos	MX	12630
+San Pedro de los Baños	T	19.6696	-99.8357	Mexiko	MX	12149
+San Pedro Cahro	T	20.1155	-102.6533	Michoacán de Ocampo	MX	11987
+San Pedro Los Baños	T	19.6254	-99.8217	Mexiko	MX	11886
+San Prisco	T	41.0859	14.2767	Kampanien	IT	11869
+San Pedro Mártir	T	20.6179	-100.4704	Querétaro Arteaga	MX	11552
+San Pedro de Ycuamandyyú	T	-24.0853	-57.0874	San Pedro	PY	11548
+San Pedro	T	9.3956	-75.0648	Sucre	CO	11489
+San Pedro Tlaltizapan	T	19.1994	-99.4991	Mexiko	MX	11472
+San Pablo Atlazalpan	T	19.2170	-98.9085	Mexiko	MX	11236
+San Pedro de Atacama	T	-22.9111	-68.2011	Antofagasta	CL	10960
+San Pedro Zacapa	T	14.7565	-88.1137	Santa Bárbara Department	HN	10535
+San Pancrazio Salentino	T	40.4180	17.8342	Apulien	IT	10184
+San Pedro La Laguna	T	14.6930	-91.2720	Departamento de Sololá	GT	9681
+San Pedro Cholula	T	19.2644	-99.4864	Mexiko	MX	8941
+San Pedro	T	6.4614	-75.5578	Antioquia	CO	8801
+San Pablo Huixtepec	T	16.8215	-96.7815	Oaxaca	MX	8786
+San Pedro Buenavista	T	16.0833	-93.1167	Chiapas	MX	8390
+San Pedro Piedra Gorda	T	22.4500	-102.3456	Zacatecas	MX	8297
+San Pedro Atocpan	T	19.2016	-99.0496	Mexico City	MX	8283
+San Pablo Villa de Mitla	T	16.9217	-96.3629	Oaxaca	MX	8167
+San Pablo	T	10.9123	123.1418	Västra Visayas	PH	8046
+San Pietro in Casale	T	44.7008	11.4049	Emilia-Romagna	IT	8022
+San Patricio	T	19.2253	-104.7045	Jalisco	MX	7569
+San Pedro Tapanatepec	T	16.3711	-94.1931	Oaxaca	MX	7441
+San Pedro de Tutule	T	14.2515	-87.8541	Departamento de La Paz	HN	7165
+San Pedro Arriba	T	19.4840	-99.5640	Mexiko	MX	7040
+San Pietro Clarenza	T	37.5688	15.0229	Sicilien	IT	6886
+San Pedro de Coche	T	10.7815	-63.9964	Nueva Esparta	VE	6704
+San Pablo	T	1.6725	-77.0139	Nariño	CO	6522
+San Pablo La Laguna	T	14.7209	-91.2724	Departamento de Sololá	GT	6186
+San Pietro in Cariano	T	45.5175	10.8862	Veneto	IT	6119
+San Pablo Viejo Abajo	T	8.4546	-82.5049	Chiriquí	PA	5992
+San Pascual	T	13.1289	122.9771	Bikolregionen	PH	5939
+San Paolo di Civitate	T	41.7389	15.2608	Apulien	IT	5898
+San Pablo de Borbur	T	5.6514	-74.0699	Boyacá	CO	5839
+San Pedro de Cajas	T	-11.2506	-75.8612	Junín	PE	5758
+San Pedro del Paraná	T	-26.8339	-56.2069	Itapúa	PY	5722
+San Pelayo	T	8.9583	-75.8363	Córdoba	CO	5637
+San Policarpio	T	12.0686	124.5695	Östra Visayas	PH	5616
+San Pedro Abajo	T	19.4854	-99.5807	Mexiko	MX	5581
+San Pedro Zictepec	T	19.0373	-99.5777	Mexiko	MX	5571
+San Pablo Huitzo	T	17.2774	-96.8853	Oaxaca	MX	5519
+San Pedro	T	3.9945	-76.2288	Valle del Cauca	CO	5473
+San Pablo Tecalco	T	19.6723	-98.9580	Mexiko	MX	5344
+San Pedro Tlanixco	T	19.0634	-99.6521	Mexiko	MX	5307
+San Pablo	T	-40.4135	-73.0109	Región de Los Lagos	CL	5279
+San Pedro Itzicán	T	20.3172	-102.9541	Jalisco	MX	5199
+San Pedro	T	10.8018	121.9499	Västra Visayas	PH	5026
+San Pedro de Tiquina	T	-16.2372	-68.8506	La Paz	BO	5002	San Pedro
+San Pedro Amuzgos	T	16.6539	-98.0918	Oaxaca	MX	4925
+San Pietro di Feletto	T	45.9139	12.2510	Veneto	IT	4890
+San Pedro Mártir	T	17.9794	-94.6094	Veracruz	MX	4855
+San Paolo d'Argon	T	45.6884	9.8023	Lombardiet	IT	4757
+San Pedro Jicayán	T	16.4514	-98.0143	Oaxaca	MX	4710
+San Pedro el Alto	T	19.5843	-99.8805	Mexiko	MX	4708
+San Pedro Nexapa	T	19.0831	-98.7358	Mexiko	MX	4633
+San Pedro de los Naranjos	T	20.2261	-100.9375	Guanajuato	MX	4494
+San Pedro Huaquilpan	T	19.9914	-98.8676	Hidalgo	MX	4459
+San Pablo Guilá	T	16.8031	-96.4401	Oaxaca	MX	4303
+San Pedro las Playas	T	16.8230	-99.7309	Guerrero	MX	4292
+San Pedro Atlapulco	T	19.2431	-99.3945	Mexiko	MX	4288
+San Pedro del Rosal	T	19.7781	-99.8125	Mexiko	MX	4277
+San Pedro Xalpa	T	19.8257	-99.1849	Mexiko	MX	4168
+San Polo d'Enza	T	44.6269	10.4267	Emilia-Romagna	IT	4158
+San Pedro	T	7.3419	126.5175	Davaoregionen	PH	4079
+San Pietro a Maida	T	38.8473	16.3412	Kalabrien	IT	4019
+San Pedro One	T	14.0534	121.1454	Calabarzon	PH	4010
+San Pedro Comitancillo	T	16.4909	-95.1575	Oaxaca	MX	3941
+San Pedro Zacachimalpa	T	18.9428	-98.1561	Puebla	MX	3889
+San Pellegrino Terme	T	45.8344	9.6675	Lombardiet	IT	3828
+San Polo	T	44.8896	10.3568	Emilia-Romagna	IT	3820
+San Pedro Mixtepec Distrito Veintiséis	T	16.2719	-96.2839	Oaxaca	MX	3816
+San Pedro Lagunillas	T	21.2218	-104.7511	Nayarit	MX	3753
+San Pedro Tenango	T	20.5071	-100.6330	Guanajuato	MX	3674
+San Pablo Tolimán	T	20.8570	-99.8999	Querétaro Arteaga	MX	3667
+San Pablo Etla	T	17.1440	-96.7481	Oaxaca	MX	3658
+San Patricio	T	15.0977	120.7288	Centrala Luzon	PH	3647
+San Pedro	T	10.9610	124.8197	Östra Visayas	PH	3603
+San Pietro in Lama	T	40.3071	18.1279	Apulien	IT	3600
+San Paolo	T	45.3725	10.0240	Lombardiet	IT	3593
+San Policarpo	T	12.1791	125.5072	Östra Visayas	PH	3581
+San Pedro Necta	T	15.4914	-91.7655	Huehuetenango	GT	3554
+San Pedro Tlacotepec	T	19.3958	-98.0459	Tlaxcala	MX	3523
+San Pablo Huantepec	T	19.9684	-99.4919	Mexiko	MX	3518
+San Pedro Ixcatlán	T	18.1460	-96.5100	Oaxaca	MX	3504
+San Pablo	T	-14.2028	-71.3156	Cusco	PE	3486
+San Paolo Bel Sito	T	40.9135	14.5486	Kampanien	IT	3422
+San Pedro Muñoztla	T	19.2817	-98.1669	Tlaxcala	MX	3411
+San Pascual	T	9.9538	124.4287	Centrala Visayas	PH	3351
+San Pablo	T	7.6564	123.4608	Zamboangahalvön	PH	3346
+San Pedro Apartado	T	15.8370	120.5652	Ilocosregionen	PH	3331
+San Pedro Pinula	T	14.6635	-89.8462	Jalapa	GT	3302
+San Pablo de Tiquina	T	-16.2179	-68.8428	La Paz	BO	3245
+San Piero in Bagno	T	43.8579	11.9772	Emilia-Romagna	IT	3210
+San Pablito	T	20.3007	-98.1620	Puebla	MX	3178
+San Pablo de las Tunas	T	18.9956	-97.7097	Puebla	MX	3162
+San Pedro Benito Juárez	T	18.9472	-98.5514	Puebla	MX	3153
+San Possidonio	T	44.8740	10.9809	Emilia-Romagna	IT	3129
+San Pablo Tacachico	T	13.9756	-89.3400	La Libertad Department	SV	3033
+San Pedro	T	17.2000	121.8833	Cagayandalen	PH	3027
+San Pedro	T	-18.2869	-59.8174	Santa Cruz	BO	2990
+San Piero a Sieve	T	43.9625	11.3243	Toscana	IT	2951
+San Polo di Piave	T	45.7897	12.3929	Veneto	IT	2945
+San Pietro in Gu	T	45.6088	11.6736	Veneto	IT	2927
+San Pietro	T	40.8240	14.7848	Kampanien	IT	2898
+San Prospero	T	44.7897	11.0221	Emilia-Romagna	IT	2874
+San Pedro Huilotepec	T	16.2451	-95.1509	Oaxaca	MX	2827
+San Pedro Tepetitlán	T	19.6283	-98.8890	Mexiko	MX	2805
+San Pedro Quiatoni	T	16.7832	-96.0313	Oaxaca	MX	2792
+San Pedro Ixtlahuaca	T	17.0636	-96.8184	Oaxaca	MX	2751
+San Pedro Tenango el Nuevo	T	20.5314	-100.6723	Guanajuato	MX	2738
+San Pedro Limón	T	18.5834	-100.3065	Mexiko	MX	2722
+San Pedro	T	12.4608	121.0104	Mimaropa	PH	2698
+San Pedro Yancuitlalpan	T	19.0775	-98.4833	Puebla	MX	2694
+San Pietro	T	45.4421	11.1297	Veneto	IT	2667
+San Pedro Huitzizilapan	T	19.4023	-99.4755	Mexiko	MX	2659
+San Pedro Masahuat	T	13.5436	-89.0386	La Paz	SV	2654
+San Pedro Chiautzingo	T	19.5707	-98.7886	Mexiko	MX	2636
+San Pablo Ixayoc	T	19.4729	-98.7953	Mexiko	MX	2608
+San Pedro Atoyac	T	16.4898	-97.9863	Oaxaca	MX	2527
+San Pascual	T	15.5015	120.6672	Centrala Luzon	PH	2467
+San Pedro de la Hortaliza (Ejido Almoloyán)	T	19.3881	-99.8178	Mexiko	MX	2459
+San Pedro Xochiteotla	T	19.3079	-98.1386	Tlaxcala	MX	2421
+San Pedro	T	12.0167	124.0000	Bikolregionen	PH	2318
+San Pedro Huamelula	T	16.0288	-95.6679	Oaxaca	MX	2247
+Du-San Pya	T	17.0382	96.1400	Yangonregionen	MM	2173
+San Pedro y San Pablo Ayutla	T	17.0274	-96.0763	Oaxaca	MX	2134
+San Pedro Tlaquilpan	T	19.9439	-98.7529	Hidalgo	MX	2126
+San Pedro el Alto	T	19.9106	-99.9636	Mexiko	MX	2095
+San Pablo Ahuatempa	T	18.9814	-98.3589	Puebla	MX	2066
+San Piero Patti	T	38.0521	14.9682	Sicilien	IT	2056
+San Pedro de los Metates	T	19.8989	-99.8583	Mexiko	MX	2048
+San Pasqual	T	33.0917	-116.9539	Kalifornien	US	2041
+San Pedro Xalcaltzinco	T	19.2278	-98.2281	Tlaxcala	MX	2025
+San Pedro de Muiños	T	41.9536	-7.9780	Galicien	ES	1962
+San Polo dei Cavalieri	T	42.0104	12.8399	Lazio	IT	1953
+San Pablo Ixquitlán	T	19.7094	-98.7883	Mexiko	MX	1928
+San Pedro de los Sauces	T	19.7864	-101.1378	Michoacán de Ocampo	MX	1925
+San Pancrazio	T	44.3581	12.0785	Emilia-Romagna	IT	1909
+San Pedro Jácuaro	T	19.7148	-100.6442	Michoacán de Ocampo	MX	1896
+San Pedro Tlachichilco	T	20.1610	-98.2633	Hidalgo	MX	1896
+San Pedro Tejalpa	T	19.2565	-99.7916	Mexiko	MX	1892
+San Pedro Nichtalucum	T	17.0344	-92.7269	Chiapas	MX	1881
+San Pierino	T	43.7142	10.8137	Toscana	IT	1881
+San Pablo Anicano	T	18.1239	-98.0850	Puebla	MX	1865
+San Pedro Sochiápam	T	17.8254	-96.6639	Oaxaca	MX	1843
+San Pedro Atmatla	T	19.9108	-97.9675	Puebla	MX	1809
+San Pedro Tenayac	T	19.0467	-100.1769	Mexiko	MX	1802
+San Pedro Ozumacín	T	17.6786	-96.2256	Oaxaca	MX	1783
+San Pablo Tejalpa	T	18.8667	-99.5911	Mexiko	MX	1782
+San Pedro Arriba 3ra. Sección	T	19.5008	-99.5572	Mexiko	MX	1770
+San Pedro Tulixtlahuaca	T	16.5397	-98.0347	Oaxaca	MX	1717
+San Pedro de Guasayán	T	-27.9539	-65.1665	Santiago del Estero	AR	1715
+San Pedro la Joya	T	19.0653	-97.8381	Puebla	MX	1708
+San Pietro Capofiume	T	44.6504	11.6480	Emilia-Romagna	IT	1708
+San Pier Niceto	T	38.1605	15.3498	Sicilien	IT	1703
+San Pedro Guasave	T	25.5373	-108.4561	Sinaloa	MX	1679
+San Pedro Mártir	T	16.7436	-96.7106	Oaxaca	MX	1674
+San Pablo	T	22.5599	-102.1000	Zacatecas	MX	1635
+San Pietro In Vincoli	T	44.3005	12.1456	Emilia-Romagna	IT	1609
+San Pedro Totolápam	T	16.6667	-96.3024	Oaxaca	MX	1585
+San Pablo de los Remedios	T	19.6411	-99.8383	Mexiko	MX	1555
+San Pier d'Isonzo	T	45.8445	13.4676	Friuli Venezia Giulia	IT	1552
+San Patricio	T	-26.9763	-56.8269	Misiones	PY	1525
+San Pietro Belvedere	T	43.5701	10.6660	Toscana	IT	1504
+San Pablo Pixtún	T	19.1336	-90.7319	Campeche	MX	1498
+San Paolo	T	46.4721	11.2602	Sydtyrolen	IT	1472
+San Pedro Nuevo	T	27.0214	-109.6318	Sonora	MX	1466
+San Pietro Apostolo	T	39.0041	16.4678	Kalabrien	IT	1463
+San Pedro	T	16.2715	-88.9544	Toledo	BZ	1454
+San Pedro Apóstol	T	16.7369	-96.7247	Oaxaca	MX	1447
+San Pietro al Natisone	T	46.1144	13.4830	Friuli Venezia Giulia	IT	1445
+San Pedro Petlacotla	T	20.4119	-97.9144	Puebla	MX	1444
+San Pablo Huacano	T	17.1958	-93.2075	Chiapas	MX	1427
+San Pablo de los Gallos	T	19.6772	-99.2461	Mexiko	MX	1417
+San Pedro Juchaltengo	T	16.3453	-97.0895	Oaxaca	MX	1404
+San Pietro in Guarano	T	39.3416	16.3130	Kalabrien	IT	1355
+San Pedro Cacahuatepec	T	16.8150	-99.6683	Guerrero	MX	1353
+San Pedro Tarímbaro	T	19.8052	-100.2229	Michoacán de Ocampo	MX	1353
+San Pedro Ecatepec	T	19.5216	-98.1547	Tlaxcala	MX	1335
+San Pietro di Morubio	T	45.2425	11.2270	Veneto	IT	1332
+San Pedro del Rincón	T	19.4352	-100.0135	Mexiko	MX	1308
+San Pablo Atotonilco	T	19.7946	-99.8218	Mexiko	MX	1297
+San Pedro Huitzapula Norte (Huitzapula Norte)	T	17.4264	-98.8059	Guerrero	MX	1297
+San Pedro Cuayuca	T	18.4821	-98.1832	Puebla	MX	1287
+San Pedro Matamoros	T	19.3697	-98.5547	Puebla	MX	1286
+San Pedro	T	38.8249	-2.1828	Kastilien-La Mancha	ES	1277
+San Pablo Atzompa	T	17.2472	-98.3700	Guerrero	MX	1252
+San Pedro Temamatla	T	18.9255	-97.5120	Puebla	MX	1252
+San Pedro Cuitlapan	T	16.9731	-98.2517	Guerrero	MX	1249
+San Pietro Val Lemina	T	44.9065	7.3109	Piedmont	IT	1247
+San Pedro Tesistán	T	20.2285	-103.4143	Jalisco	MX	1242
+San Pedro Chimay	T	20.8660	-89.5795	Yucatán	MX	1241
+San Pablo	T	18.2106	-88.5661	Orange Walk	BZ	1238
+San Pablo Pejo	T	20.0340	-100.9372	Guanajuato	MX	1227
+San Pedro Ocotepec	T	16.9559	-95.8465	Oaxaca	MX	1224
+San Pedro Tetitlán	T	18.2597	-97.3231	Puebla	MX	1214
+San Pablo de Pillao	T	-9.7870	-75.9994	Huánuco	PE	1182
+San Pedro de Ibarra	T	21.4836	-101.5418	Guanajuato	MX	1164
+San Pietro Viminario	T	45.2450	11.8205	Veneto	IT	1153
+San Pedro	T	20.3207	-100.2849	Querétaro Arteaga	MX	1152
+San Pedro Cajonos	T	17.1688	-96.2624	Oaxaca	MX	1142
+San Pietro in Volta	T	45.3154	12.3152	Veneto	IT	1140
+San Polo	T	44.9787	9.7407	Emilia-Romagna	IT	1137
+San Potito Sannitico	T	41.3370	14.3918	Kampanien	IT	1136
+San Pedro Coyutla	T	21.2233	-98.4300	Veracruz	MX	1123
+San Pedro Denxhi Centro	T	20.2503	-99.9673	Mexiko	MX	1119
+San Pietro al Tanagro	T	40.4549	15.4869	Kampanien	IT	1117
+San Pablo Yaganiza	T	17.1447	-96.2299	Oaxaca	MX	1108
+San Pedro Taviche	T	16.6378	-96.5367	Oaxaca	MX	1089
+San Pedro Itztla	T	20.2747	-97.9345	Puebla	MX	1081
+San Pedro de la Cueva	T	29.2879	-109.7417	Sonora	MX	1056
+San Potito Ultra	T	40.9280	14.8712	Kampanien	IT	1055
+San Pablo el Grande	T	20.3600	-98.1601	Hidalgo	MX	1053
+San Pédro Jocopilas	T	15.0953	-91.1513	Departamento del Quiché	GT	1040
+San Pietro Mussolino	T	45.5836	11.2593	Veneto	IT	1014
+San Prospero	T	44.7763	10.4010	Emilia-Romagna	IT	1008
+San Pedro Tlaolantongo	T	20.2312	-97.8021	Puebla	MX	1004
+San Pedro Tlapacoyan	T	20.0581	-97.0983	Veracruz	MX	1003
+San Pedro Yutniotic	T	16.0866	-91.3869	Chiapas	MX	996
+San Pablo	T	-6.8081	-76.5731	San Martín	PE	979
+San Polo in Chianti	T	43.6723	11.3594	Toscana	IT	976
+San Pedro	T	20.8182	-104.0622	Jalisco	MX	970
+San Pedro Chimaltepec	T	16.9958	-95.6596	Oaxaca	MX	948
+San Pedro Pedernal	T	16.6634	-92.3225	Chiapas	MX	942
+San Pedro Viejo	T	27.0181	-109.6228	Sonora	MX	933
+San Pedro Guegorexe	T	16.8725	-96.6726	Oaxaca	MX	929
+San Pablo	T	20.4631	-97.1907	Veracruz	MX	916
+San Pedro Teyuca	T	18.7548	-98.4499	Puebla	MX	916
+San Pablo Mitecatlán	T	20.7069	-98.5218	Veracruz	MX	913
+San Pietro	T	46.2582	9.3846	Lombardiet	IT	906
+San Pedro de Coris	T	-12.5787	-74.4105	Huancavelica	PE	894
+San Pedro Chicozapotes	T	17.7688	-96.9585	Oaxaca	MX	884
+San Pedro Ocopetatillo	T	18.1851	-96.9126	Oaxaca	MX	884
+San Pietro	T	45.0054	7.7647	Piedmont	IT	883
+San Pedro de Ruíz	T	20.2870	-102.5708	Jalisco	MX	879
+San Pedro Hueyahualco	T	18.6806	-99.9778	Mexiko	MX	869
+San Patrizio	T	44.4922	11.8252	Emilia-Romagna	IT	859
+San Pedro del Monte (La Huizachera)	T	21.0313	-101.7150	Guanajuato	MX	857
+San Pedro Paredes	T	25.5325	-108.4399	Sinaloa	MX	856
+San Pedro Arriba 4ta. Sección (Cinco Reales)	T	19.4872	-99.5672	Mexiko	MX	853
+San Pietro di Cadore	T	46.5719	12.5869	Veneto	IT	853
+San Pietro	T	44.7726	11.0448	Emilia-Romagna	IT	851
+San Pancrazio	T	45.4245	11.0226	Veneto	IT	850
+San Pedro el Alto	T	17.1497	-97.4607	Oaxaca	MX	850
+San Pedro Yeloixtlahuacan	T	18.1170	-98.0770	Puebla	MX	842
+San Pedro Nextlalpan	T	20.1518	-99.3869	Hidalgo	MX	841
+San Pedro Huitzquilico	T	21.4567	-99.0116	San Luis Potosí	MX	829
+San Pedro Ocotlán	T	21.5332	-103.3084	Zacatecas	MX	828
+San Pedro Tidaá	T	17.3405	-97.3771	Oaxaca	MX	826
+San Pietro Infine	T	41.4455	13.9603	Kampanien	IT	823
+San Pedro el Alto	T	16.8085	-97.0533	Oaxaca	MX	821
+San Pedro Galdames	T	43.2500	-3.1000	Baskien	ES	812
+San Paolo Solbrito	T	44.9507	7.9707	Piedmont	IT	811
+San Pablo	T	32.2495	-106.7728	New Mexico	US	806
+San Pedro de Mérida	T	38.9501	-6.1864	Extremadura	ES	791
+San Pedro el Chico	T	19.6208	-99.9097	Mexiko	MX	789
+San Pablo Malacatepec	T	19.3722	-100.1564	Mexiko	MX	785
+San Pedro y las Garzas	T	18.0891	-100.5202	Guerrero	MX	783
+San Pablo	T	20.2052	-100.5353	Guanajuato	MX	780
+San Pietro Mosezzo	T	45.4545	8.5445	Piedmont	IT	776
+San Pedro Jocotipac	T	17.7688	-97.0790	Oaxaca	MX	775
+San Pietro	T	43.1188	12.2786	Umbrien	IT	773
+San Pedro Petlacala	T	17.5804	-98.6723	Guerrero	MX	769
+San Pedro Peralta	T	18.7007	-88.8562	Quintana Roo	MX	766
+San Pedro Chacabal	T	21.1352	-89.1930	Yucatán	MX	765
+San Pedro la Gloria	T	19.9860	-99.0018	Mexiko	MX	765
+San Pablo	T	20.7864	-100.8122	Guanajuato	MX	764
+San Pedro Yólox	T	17.5890	-96.5519	Oaxaca	MX	763
+San Pedro Mártir Quiechapa	T	16.4148	-96.2460	Oaxaca	MX	753
+San Pedro Aytec	T	17.6978	-98.5261	Guerrero	MX	752
+San Pietro In Bevagna	T	40.3090	17.6776	Apulien	IT	744
+San Pablo Coatlán	T	16.2240	-96.7827	Oaxaca	MX	738
+San Pedro la Tejería	T	16.7285	-92.5100	Chiapas	MX	738
+San Paolo-Cannistrà	T	38.1333	15.2333	Sicilien	IT	737
+San Pedro	T	31.4763	-95.3783	Texas	US	733
+San Pietro Piturno	T	40.8673	17.0848	Apulien	IT	726
+San Pedro	T	8.7946	-79.5547	Panamá	PA	722
+San Pedro el Alto	T	16.0351	-96.4736	Oaxaca	MX	716
+San Pablo	T	26.0521	-109.2779	Sinaloa	MX	715
+San Pablo	T	25.7286	-103.0748	Coahuila	MX	708
+San Pedro Ojo Zarco	T	22.3281	-101.0233	San Luis Potosí	MX	701
+San Pedro Ixhuatepec	T	18.7953	-98.6364	Puebla	MX	696
+San Pedro Coatlán	T	16.2540	-96.7446	Oaxaca	MX	694
+San Pedro Pareo	T	19.5330	-101.6704	Michoacán de Ocampo	MX	692
+San Pablo Xúchil	T	19.8072	-98.7647	Mexiko	MX	689
+San Pedro Ñumí	T	17.3772	-97.6692	Oaxaca	MX	687
+San Prospero	T	44.3645	11.7755	Emilia-Romagna	IT	684
+San Pietro in Valle	T	41.6038	14.4821	Molise	IT	683
+San Pablo Potrerillos	T	20.3097	-100.0783	Querétaro Arteaga	MX	679
+San Pedro	T	8.7255	-80.2222	Coclé	PA	677
+San Pablo Viejo Arriba	T	8.4832	-82.5040	Chiriquí	PA	666
+San Pedro Cuyaltepec	T	17.7705	-96.7899	Oaxaca	MX	665
+San Pedro Denxhi Segundo Cuartel	T	20.2264	-99.9603	Mexiko	MX	665
+San Pablo de Ycuámandyyú	T	-24.1500	-57.0667	San Pedro	PY	659
+San Pietro	T	45.3809	9.0981	Lombardiet	IT	658
+San Potito	T	44.4323	11.9399	Emilia-Romagna	IT	658
+San Pantaleo	T	41.0457	9.4676	Sardinien	IT	654
+San Pedro Evangelista	T	17.1831	-95.2611	Oaxaca	MX	644
+San Pedro Toxín	T	19.5900	-103.9678	Jalisco	MX	644
+San Pedro	T	-5.0882	-80.0346	Piura	PE	642
+San Pedro de Ceque	T	42.0433	-6.0724	Kastilien-Leon	ES	636
+San Pedro del Río	T	16.5099	-97.4812	Oaxaca	MX	636
+San Pedro Amatlán	T	16.3270	-96.4490	Oaxaca	MX	635
+San Pedro del Gallo	T	25.5651	-104.2927	Durango	MX	634
+San Pedro Naranjestil	T	18.2994	-103.1328	Michoacán de Ocampo	MX	632
+San Pedrillo	T	-4.9048	-80.2890	Piura	PE	630
+San Pedro Acatlán Grande	T	17.0503	-95.5200	Oaxaca	MX	629
+San Pedro de los Agustinos	T	20.2270	-100.5680	Guanajuato	MX	628
+San Pablo Oxtotipan	T	20.3388	-99.3738	Hidalgo	MX	626
+San Pietro di Caridà	T	38.5237	16.1353	Kalabrien	IT	622
+San Pablo Lachiriega	T	16.8411	-96.0108	Oaxaca	MX	614
+San Pietro	T	46.6413	11.6828	Sydtyrolen	IT	614
+San Pedro de Latarce	T	41.7356	-5.3259	Kastilien-Leon	ES	611
+San Pedro	T	18.3377	-88.4949	Corozal	BZ	608
+San Pablo	T	16.6122	-88.5804	Toledo	BZ	599
+San Pedro Ayacaxtepec	T	17.1192	-95.8803	Oaxaca	MX	595
+San Pablo	T	21.1764	-100.6939	Guanajuato	MX	591
+San Pier Marina	T	38.1999	15.3258	Sicilien	IT	591
+San Piero in Campo	T	42.7523	10.2115	Toscana	IT	589
+San Pietro	T	40.9095	14.1652	Kampanien	IT	585
+San Pedro Yaneri	T	17.4199	-96.3546	Oaxaca	MX	579
+San Pedro del Romeral	T	43.1151	-3.8186	Kantabrien	ES	579
+San Pablo Soyatitlanapan	T	18.6552	-98.1493	Puebla	MX	577
+San Pedro de Chonta	T	-8.6562	-76.8750	Huánuco	PE	577
+San Pietro	T	41.0596	16.9186	Apulien	IT	575
+San Pedro Xochicuaco	T	21.2233	-98.9922	Hidalgo	MX	569
+San Pedro	T	23.9258	-110.2634	Baja California Sur	MX	568
+San Pedro Ixcatán	T	22.0389	-104.9346	Nayarit	MX	568
+San Pablo de Rancho Grande	T	23.5520	-102.9136	Zacatecas	MX	566
+San Perlita	T	26.5012	-97.6397	Texas	US	566
+San Pablo	T	20.0888	-99.9776	Querétaro Arteaga	MX	565
+San Pedro de Chuparo	T	-13.5237	-73.6842	Apurímac	PE	564
+San Pedro de Chunan	T	-11.7262	-75.4861	Junín	PE	558
+San Pantaleone	T	37.9886	15.8424	Kalabrien	IT	556
+San Pedro del Espino	T	8.1387	-81.0820	Veraguas	PA	554
+San Pedro de Larcay	T	-14.1689	-73.5729	Ayacucho	PE	553
+San Pablo Hidalgo	T	18.5824	-99.0437	Morelos	MX	540
+San Pedro de Chinatú (Ranchería San Pedro)	T	26.1856	-106.6211	Chihuahua	MX	540
+San Pedro el Achiote (San Pedro Mártir)	T	17.0003	-92.9314	Chiapas	MX	540
+San Pedro	T	17.3960	-92.2143	Chiapas	MX	539
+San Pietro in Trento	T	44.3175	12.0822	Emilia-Romagna	IT	539
+San Pedro Manrique	T	42.0286	-2.2310	Kastilien-Leon	ES	536
+San Pedro Calantla	T	18.5964	-98.3956	Puebla	MX	531
+San Pedro	T	25.9818	-97.5964	Texas	US	530
+San Pedro	T	-5.5962	-78.5744	Amazonas	PE	527
+San Pedro	T	-14.7671	-74.0976	Ayacucho	PE	517
+San Pedro	T	20.6112	-99.5185	Hidalgo	MX	516
+San Pablo Topiltepec	T	16.1787	-96.0235	Oaxaca	MX	515
+San Pedro Leapi	T	16.3339	-96.1279	Oaxaca	MX	515
+San Procopio	T	38.2821	15.8908	Kalabrien	IT	514
+San Pedro Siniyuvi	T	16.9844	-97.8408	Oaxaca	MX	513
+San Pedro Capula	T	20.5131	-99.1561	Hidalgo	MX	509
+San Pedro	T	26.5226	-108.4738	Sinaloa	MX	503
+San Pedro (San Pedro Carano)	T	20.1294	-101.5131	Michoacán de Ocampo	MX	503
+San Pedro del Arroyo	T	40.8021	-4.8708	Kastilien-Leon	ES	499
+San Pietro Valdastico	T	45.8867	11.3616	Veneto	IT	494
+San Pietro Avellana	T	41.7889	14.1832	Molise	IT	488
+San Pedro Jaltepetongo	T	17.6877	-97.0352	Oaxaca	MX	458
+San Pedro y San Pablo Tequixtepec	T	18.0609	-97.7181	Oaxaca	MX	458
+San Pablo Nuevo	T	8.4277	-82.5001	Chiriquí	PA	435
+San Paolo di Jesi	T	43.4546	13.1728	The Marches	IT	431
+San Pablo Macuiltianguis	T	17.5342	-96.5534	Oaxaca	MX	371
+San Pedro de Gaíllos	T	41.2266	-3.8092	Kastilien-Leon	ES	368
+San Pio delle Camere	T	42.2842	13.6557	Abruzzo	IT	345
+San Pedro de Rozados	T	40.7901	-5.7372	Kastilien-Leon	ES	343
+San Pedro Bercianos	T	42.3914	-5.7134	Kastilien-Leon	ES	337
+San Pancrazio	T	46.5860	11.0857	Sydtyrolen	IT	323
+San Pablo Cuatro Venados	T	16.9821	-96.8915	Oaxaca	MX	295
+San Paolo Albanese	T	40.0357	16.3350	Basilicate	IT	285
+San Pedro Mártir Yucuxaco	T	17.4325	-97.6101	Oaxaca	MX	276
+San Panfilo d'Ocre	T	42.2862	13.4752	Abruzzo	IT	254
+San Pietro in Cerro	T	45.0214	9.9499	Emilia-Romagna	IT	254
+San Pedro	T	-12.1303	-76.2164	Lima	PE	243
+San Ponso	T	45.3510	7.6711	Piedmont	IT	240
+San Pedro Coxcaltepec Cántaros	T	17.4997	-97.1377	Oaxaca	MX	207
+San Pietro d'Olba	T	44.4876	8.5895	Ligurien	IT	206
+San Pietro in Amantea	T	39.1366	16.1124	Kalabrien	IT	206
+San Pedro Topiltepec	T	17.4369	-97.3432	Oaxaca	MX	174
+San Pablo de la Moraleja	T	41.1610	-4.7776	Kastilien-Leon	ES	167
+San Polo Matese	T	41.4593	14.4934	Molise	IT	160
+San Pelayo de Guareña	T	41.1158	-5.8570	Kastilien-Leon	ES	148
+San Pedro de Cachi	T	-13.0853	-74.3930	Ayacucho	PE	138
+San Pedro del Valle	T	41.0333	-5.8602	Kastilien-Leon	ES	125
+San Pedro Palmiches	T	40.4296	-2.4060	Kastilien-La Mancha	ES	92
+San Pascual	T	40.8814	-4.7561	Kastilien-Leon	ES	48
+San Pelayo	T	41.6803	-5.0340	Kastilien-Leon	ES	40
+San Pablo	T	-7.1167	-78.8333	Cajamarca	PE
+San Pablo	T	10.2493	-68.8443	Yaracuy	VE
+San Pablo	T	7.4775	-73.9226	Bolívar	CO
+San Pablo	T	9.6832	-84.0405	San José	CR
+San Pablo de Tenta	T	-3.5981	-79.2879	Loja	EC
+San Pedro	T	-13.0485	-75.6483	Ica	PE
+San Pedro	T	-13.3989	-76.1590	Ica	PE
+San Pedro	T	-14.1867	-71.3417	Cusco	PE
+San Pedro	T	-19.6167	-64.5000	Chuquisaca	BO
+San Pedro De Cachora	T	-13.6333	-72.8833	Apurímac	PE
+San Pedro Huamburque	T	-13.3967	-73.5936	Apurímac	PE
+San Pedro Mixtepec Distrito Veintidós	T	15.9828	-97.0829	Oaxaca	MX
+San Pedro de La Bendita	T	-3.9426	-79.4346	Loja	EC
+San Pedro de Los Cofanes	T	-0.1379	-76.8530	Sucumbíos	EC
+San Pedro de Lóvago	T	12.1294	-85.1152	Chontales	NI
+San Pedro de Pillao	T	-10.4375	-76.4973	Pasco	PE
+San Pedro de Suma	T	-0.2178	-79.5412	Manabí	EC
+San Pedro de Vilcabamba	T	-4.2427	-79.2216	Loja	EC
+San Pedro del Norte	T	13.2761	-86.8778	Chinandega	NI
+Embalse de San Pedro	s	38.3000	-5.3333	Province of Córdoba, Andalusien	ES
+Lago San Puoto	s	41.2833	13.4000	Lazio	IT
+Laguna San Pedro	s	38.9331	-2.8374	Provincia de Albacete, Kastilien-La Mancha	ES
+Laguna de San Pedro	s	39.1171	-5.3233	Provincia de Badajoz, Extremadura	ES
+Río San Pedro	a	36.5279	-6.2202	Provincia de Cádiz, Andalusien	ES
+Río de San Pedro	a	42.5333	-3.9167	Provincia de Burgos, Kastilien-Leon	ES

@@ -1,0 +1,251 @@
+Graneros	T	-34.0686	-70.7275	Región de O'Higgins	CL	23301
+Graneros	T	-27.6489	-65.4400	Tucumán	AR	5263
+Grañén	T	41.9410	-0.3694	Aragonien	ES	1991
+Grane	T	44.7326	4.9220	Auvergne-Rhône-Alpes	FR	1693
+Granera	T	41.7274	2.0592	Katalonien	ES	80
+Granebobäcken	a	57.8415	14.7378	Bälaryd, Aneby kommun	SE
+Granebogölen	s	57.8550	16.3266	Gamleby, Västerviks kommun	SE
+Granebäck	a	57.2431	15.4900	Näshult, Vetlanda kommun	SE
+Granebäcken	a	57.3848	13.5572	Båraryd, Gislaveds kommun	SE
+Granebäcken	a	57.8069	13.7453	Bottnaryd, Jönköpings kommun	SE
+Granedebäcken	a	64.1263	15.6316	Alanäs, Strömsunds kommun	SE
+Granegöl	s	56.9882	15.9305	Kråksmåla, Nybro kommun	SE
+Granegöl	s	57.0126	15.8524	Kråksmåla, Nybro kommun	SE
+Granegöl	s	57.1424	15.8297	Fågelfors, Högsby kommun	SE
+Granen	s	60.4931	14.8042	Floda, Gagnefs kommun	SE
+Granersviken	s	63.4632	19.7113	Nordmaling, Nordmalings kommun	SE
+Granevadsån	a	56.8790	13.1172	Torup, Hylte kommun	SE
+Lilla Granesjön	s	57.2792	15.4742	Stenberga, Vetlanda kommun	SE
+Stora Granesjön	s	57.2860	15.4745	Stenberga, Vetlanda kommun	SE
+Grane	a	51.8914	10.2219	Niedersachsen	DE
+Grane Langsø	s	56.0181	9.4523	Silkeborg Kommune, Mittjylland	DK
+Granebach	a	51.9500	10.3500	Niedersachsen	DE
+Granebekk	a	58.3984	8.4816	Grimstad, Agder fylke	NO
+Granedalstjønn	s	58.3719	8.0656	Birkenes, Agder fylke	NO
+Graneelva	a	61.3615	5.0150	Askvoll, Vestland fylke	NO
+Graneggtjørna	s	62.0404	11.6576	Engerdal, Innlandet fylke	NO
+Graneistjednet	s	60.9518	8.9888	Nord-Aurdal, Innlandet fylke	NO
+Granerudbekken	a	59.9861	12.1433	Eidskog, Innlandet fylke	NO
+Granerudsjøen	s	60.4806	11.3087	Stange, Innlandet fylke	NO
+Granerudstjernet	s	60.4066	11.5649	Nord-Odal, Innlandet fylke	NO
+Granerudtjernet	s	59.7887	10.6355	Nesodden, Akershus fylke	NO
+Granesbekken	a	63.7016	11.8834	Verdal, Trøndelag fylke	NO
+Granestausee	s	51.9085	10.3695	Niedersachsen	DE
+Granetjenn	s	58.3733	8.3733	Grimstad, Agder fylke	NO
+Granevatnet	s	61.3579	5.0140	Askvoll, Vestland fylke	NO
+Graney River	a	52.9081	-6.8383	Kildare, Leinster	IE
+Gråneselva	a	69.9751	22.0595	Kvænangen, Troms fylke	NO
+Grånetjønn	s	58.6988	7.6222	Åseral, Agder fylke	NO
+Grånetjørn	s	58.8617	7.0422	Sirdal, Agder fylke	NO
+Grånetjørn	s	58.8792	7.1637	Bygland, Agder fylke	NO
+Lough Graney	s	52.9825	-8.6606	Clare, Munster	IE
+River Graney	a	52.9642	-8.6403	Clare, Munster	IE
+Grane	o	59.7027	17.8077	Knivsta kommun	SE
+Granebacken	o	58.6619	14.4166	Undenäs, Karlsborgs kommun	SE
+Graneberg	o	55.6917	13.9067	Lövestad, Sjöbo kommun	SE
+Graneberg	o	55.7085	13.8855	Lövestad, Sjöbo kommun	SE
+Graneberg	o	57.2533	15.3675	Näshult, Vetlanda kommun	SE
+Graneberg	o	57.3867	15.6042	Järeda, Hultsfreds kommun	SE
+Graneberg	o	57.4255	15.3713	Ökna, Vetlanda kommun	SE
+Graneberg	o	58.8737	17.0865	Runtuna, Nyköpings kommun	SE
+Graneberg	o	58.9260	16.8101	Husby-Oppunda, Nyköpings kommun	SE
+Graneberg	o	58.9535	14.8674	Snavlunda, Askersunds kommun	SE
+Graneberg	o	59.0309	14.8074	Viby, Hallsbergs kommun	SE
+Graneberg	o	59.0625	14.8870	Viby, Hallsbergs kommun	SE
+Graneberg	o	59.0836	17.0687	Gryt, Gnesta kommun	SE
+Graneberg	o	59.1433	14.8527	Edsberg, Lekebergs kommun	SE
+Graneberg	o	59.1473	16.8586	Dunker, Flens kommun	SE
+Graneberg	o	59.3728	17.2275	Ytterselö, Strängnäs kommun	SE
+Graneberg	o	59.3787	15.8811	Arboga kommun	SE
+Graneberg	o	59.3787	17.1905	Ytterselö, Strängnäs kommun	SE
+Graneberg	o	59.4952	17.2710	Kungs-Husby, Enköpings kommun	SE
+Graneberg	o	59.5023	17.0080	Aspö, Strängnäs kommun	SE
+Graneberg	o	59.5496	17.1812	Vallby, Enköpings kommun	SE
+Graneberg	o	59.5842	17.4986	Yttergran, Håbo kommun	SE
+Graneberg	o	59.6721	17.2640	Litslena, Enköpings kommun	SE
+Graneberg	o	59.7470	17.4304	Balingsta, Uppsala kommun	SE
+Graneberg	o	59.7630	17.1739	Nysätra, Enköpings kommun	SE
+Graneberg	o	59.7863	17.6340	Uppsala kommun	SE
+Graneberg	o	59.8512	17.5227	Läby, Uppsala kommun	SE
+Graneberg	o	59.9213	16.9577	Vittinge, Heby kommun	SE
+Graneberg	o	60.0331	18.7906	Väddö, Norrtälje kommun	SE
+Graneberg	o	60.6701	17.2677	Gävle kommun	SE
+Granebo	o	55.5734	13.7415	Sövde, Sjöbo kommun	SE
+Granebo	o	55.6895	13.7898	Vollsjö, Sjöbo kommun	SE
+Granebo	o	56.1102	13.9064	Vinslöv, Hässleholms kommun	SE
+Granebo	o	56.5174	14.8267	Urshult, Tingsryds kommun	SE
+Granebo	o	56.6324	14.1888	Stenbrohult, Älmhults kommun	SE
+Granebo	o	56.7265	15.1989	Hovmantorp, Lessebo kommun	SE
+Granebo	o	56.8921	14.6930	Bergunda, Växjö kommun	SE
+Granebo	o	57.1799	13.1776	Sandvik, Gislaveds kommun	SE
+Granebo	o	57.6077	18.2435	Västerhejde, Gotland kommun	SE
+Granebo	o	57.8005	16.2544	Hallingeberg, Västerviks kommun	SE
+Granebo	o	57.8438	13.1577	Varnum, Ulricehamns kommun	SE
+Granebo	o	57.8574	16.3316	Gamleby, Västerviks kommun	SE
+Granebo	o	58.4195	15.7325	Vårdsberg, Linköpings kommun	SE
+Granebo	o	58.4899	16.7815	Jonsberg, Norrköpings kommun	SE
+Granebo	o	58.8329	15.9282	Skedevi, Finspångs kommun	SE
+Granebo	o	58.8741	17.0815	Runtuna, Nyköpings kommun	SE
+Granebo	o	58.9495	14.6238	Laxå kommun	SE
+Granebo	o	59.1653	16.1450	Julita, Katrineholms kommun	SE
+Granebo	o	59.1687	15.9804	Julita, Katrineholms kommun	SE
+Granebo	o	59.4391	12.8017	Stavnäs, Arvika kommun	SE
+Granebo	o	59.6616	15.2453	Lindesberg, Lindesbergs kommun	SE
+Granebo	o	59.7058	12.2780	Köla, Eda kommun	SE
+Granebo	o	63.0778	17.7574	Torsåker, Kramfors kommun	SE
+Graneborg	o	55.5440	14.0919	Östra Ingelstad, Tomelilla kommun	SE
+Graneborg	o	55.5674	14.1573	Stiby, Simrishamns kommun	SE
+Graneborg	o	55.6364	14.0059	Fågeltofta, Tomelilla kommun	SE
+Graneborg	o	55.9379	13.3747	Stehag, Eslövs kommun	SE
+Graneborg	o	56.3531	14.6643	Kyrkhult, Olofströms kommun	SE
+Graneborg	o	56.9893	15.2669	Lenhovda, Uppvidinge kommun	SE
+Graneborg	o	57.0334	15.2220	Granhult, Uppvidinge kommun	SE
+Graneborg	o	59.8872	18.2233	Knutby, Uppsala kommun	SE
+Graneborg	o	60.9482	14.1539	Mora kommun	SE
+Graneborg	o	62.6634	17.8875	Säbrå, Härnösands kommun	SE
+Granebylund	o	57.0939	16.1210	Långemåla, Högsby kommun	SE
+Graned	o	64.5062	18.3153	Lycksele kommun	SE
+Granedal	o	55.5028	12.9617	Gessie, Vellinge kommun	SE
+Granedal	o	55.5131	13.0102	Tygelsjö, Malmö kommun	SE
+Granedal	o	55.6293	13.1304	Görslöv, Staffanstorps kommun	SE
+Granedal	o	55.6583	13.4163	Hällestad, Lunds kommun	SE
+Granedal	o	57.3587	15.0332	Myresjö, Vetlanda kommun	SE
+Granede	o	59.3445	18.4732	Värmdö kommun	SE
+Granefors	o	56.2080	14.8752	Asarum, Karlshamns kommun	SE
+Granefors	o	57.0535	14.5731	Moheda, Alvesta kommun	SE
+Granefors	o	57.4997	14.2934	Svenarum, Vaggeryds kommun	SE
+Granefällan	o	56.8898	15.0358	Furuby, Växjö kommun	SE
+Granehem	o	55.7714	13.6399	Västerstad, Hörby kommun	SE
+Granehill	o	55.6826	13.8311	Tolånga, Sjöbo kommun	SE
+Granehill	o	57.0046	15.2978	Lenhovda, Uppvidinge kommun	SE
+Graneholm	o	55.8904	13.2730	Trollenäs, Eslövs kommun	SE
+Graneholm	o	56.2021	13.7332	Vankiva, Hässleholms kommun	SE
+Graneholm	o	59.2279	15.0785	Mosjö, Örebro kommun	SE
+Granehult	o	56.1329	13.8918	Vinslöv, Hässleholms kommun	SE
+Granehult	o	57.0927	15.2587	Nottebäck, Uppvidinge kommun	SE
+Granehäll	o	56.0990	13.0686	Kvidinge, Åstorps kommun	SE
+Granehäll	o	56.1699	13.6850	Finja, Hässleholms kommun	SE
+Granelid	o	58.1589	12.5716	Stora Mellby, Alingsås kommun	SE
+Graneliden	o	57.9272	11.8078	Solberga, Kungälvs kommun	SE
+Graneliden	o	62.9961	18.2704	Nordingrå, Kramfors kommun	SE
+Granelund	o	55.5202	14.0633	Kverrestad, Tomelilla kommun	SE
+Granelund	o	55.5308	14.2629	Östra Tommarp, Simrishamns kommun	SE
+Granelund	o	55.5395	13.9875	Ullstorp, Tomelilla kommun	SE
+Granelund	o	55.5495	14.0983	Smedstorp, Tomelilla kommun	SE
+Granelund	o	55.6157	14.0117	Tranås, Tomelilla kommun	SE
+Granelund	o	55.6424	13.4690	Veberöd, Lunds kommun	SE
+Granelund	o	55.6678	14.2079	Södra Mellby, Simrishamns kommun	SE
+Granelund	o	55.7347	13.3557	Södra Sandby, Lunds kommun	SE
+Granelund	o	55.8523	13.9845	Huaröd, Kristianstads kommun	SE
+Granelund	o	55.9039	14.1753	Everöd, Kristianstads kommun	SE
+Granelund	o	56.0054	13.8652	Djurröd, Kristianstads kommun	SE
+Granelund	o	56.3756	14.8253	Urshult, Tingsryds kommun	SE
+Granelund	o	56.5567	14.7483	Urshult, Tingsryds kommun	SE
+Granelund	o	56.6023	13.5849	Hinneryd, Markaryds kommun	SE
+Granelund	o	56.6254	14.3532	Virestad, Älmhults kommun	SE
+Granelund	o	56.6368	14.2812	Virestad, Älmhults kommun	SE
+Granelund	o	56.6724	14.6656	Kalvsvik, Växjö kommun	SE
+Granelund	o	56.7255	13.5445	Torpa, Ljungby kommun	SE
+Granelund	o	56.7338	14.6804	Kalvsvik, Växjö kommun	SE
+Granelund	o	56.7752	14.5392	Skatelöv, Alvesta kommun	SE
+Granelund	o	56.8061	14.1421	Ryssby, Ljungby kommun	SE
+Granelund	o	56.9515	13.7268	Bolmsö, Ljungby kommun	SE
+Granelund	o	56.9718	13.7920	Tannåker, Ljungby kommun	SE
+Granelund	o	57.0158	13.6070	Ås, Gislaveds kommun	SE
+Granelund	o	57.0546	13.8622	Dannäs, Värnamo kommun	SE
+Granelund	o	57.1750	13.9223	Kärda, Värnamo kommun	SE
+Granelund	o	57.2062	15.2774	Åseda, Uppvidinge kommun	SE
+Granelund	o	57.2332	15.2706	Lemnhult, Vetlanda kommun	SE
+Granelund	o	57.3251	15.4617	Stenberga, Vetlanda kommun	SE
+Granelund	o	57.4410	15.3012	Alseda, Vetlanda kommun	SE
+Granelund	o	57.4540	15.1055	Vetlanda kommun	SE
+Granelund	o	57.5154	14.4652	Malmbäck, Nässjö kommun	SE
+Granelund	o	57.5171	15.0028	Vetlanda kommun	SE
+Granelund	o	57.6031	13.2897	Länghem, Tranemo kommun	SE
+Granelund	o	57.6516	13.3328	Finnekumla, Ulricehamns kommun	SE
+Granelund	o	57.6517	15.1231	Hult, Eksjö kommun	SE
+Granelund	o	57.6897	14.6252	Barkeryd, Nässjö kommun	SE
+Granelund	o	57.7309	14.7440	Norra Solberga, Nässjö kommun	SE
+Granelund	o	57.7491	13.0804	Toarp, Borås kommun	SE
+Granelund	o	57.8283	13.0887	Tärby, Borås kommun	SE
+Granelund	o	57.8568	13.2990	Södra Ving, Ulricehamns kommun	SE
+Granelund	o	57.8885	14.0702	Habo kommun	SE
+Granelund	o	57.8910	14.7130	Lommaryd, Aneby kommun	SE
+Granelund	o	57.9076	14.6311	Vireda, Aneby kommun	SE
+Granelund	o	57.9092	13.2405	Murum, Ulricehamns kommun	SE
+Granelund	o	57.9119	13.1767	Od, Herrljunga kommun	SE
+Granelund	o	57.9169	15.0241	Torpa, Ydre kommun	SE
+Granelund	o	57.9530	14.7811	Linderås, Tranås kommun	SE
+Granelund	o	57.9870	13.3169	Broddarp, Herrljunga kommun	SE
+Granelund	o	57.9988	14.7516	Linderås, Tranås kommun	SE
+Granelund	o	58.0092	14.6791	Adelöv, Tranås kommun	SE
+Granelund	o	58.0504	14.9821	Tranås kommun	SE
+Granelund	o	58.2123	14.0958	Fröjered, Tidaholms kommun	SE
+Granelund	o	58.2417	14.0253	Fröjered, Tidaholms kommun	SE
+Granelund	o	58.2424	13.4344	Vilske-Kleva, Falköpings kommun	SE
+Granelund	o	58.3898	13.5334	Norra Ving, Skara kommun	SE
+Granelund	o	58.4181	13.4074	Skara kommun	SE
+Granelund	o	58.4429	13.7001	Öglunda, Skara kommun	SE
+Granelund	o	58.5121	13.5339	Vättlösa, Götene kommun	SE
+Granelund	o	58.5536	13.6100	Holmestad, Götene kommun	SE
+Granelund	o	58.8526	14.1538	Hova, Gullspångs kommun	SE
+Granelund	o	58.9861	14.8823	Snavlunda, Askersunds kommun	SE
+Granelund	o	59.0103	14.7260	Viby, Hallsbergs kommun	SE
+Granelund	o	59.0373	14.8108	Viby, Hallsbergs kommun	SE
+Granelund	o	59.0689	14.9734	Viby, Hallsbergs kommun	SE
+Granelund	o	59.0829	14.8537	Edsberg, Lekebergs kommun	SE
+Granelund	o	59.0999	15.1409	Kumla kommun	SE
+Granelund	o	59.1729	14.8192	Kvistbro, Lekebergs kommun	SE
+Granelund	o	59.2353	15.2524	Örebro kommun	SE
+Granelund	o	59.3694	14.6050	Karlskoga kommun	SE
+Granelund	o	59.5329	16.2413	Kolbäck, Hallstahammars kommun	SE
+Granelund	o	59.5415	17.5172	Kalmar, Håbo kommun	SE
+Granelund	o	59.5580	17.1594	Vallby, Enköpings kommun	SE
+Granelund	o	59.6171	16.4079	Dingtuna, Västerås kommun	SE
+Granelund	o	59.8190	16.9563	Altuna, Enköpings kommun	SE
+Granelund	o	59.8305	19.0641	Björkö-Arholma, Norrtälje kommun	SE
+Granelund	o	59.8729	16.6317	Sala kommun	SE
+Granelund	o	60.2599	17.7189	Tegelsmora, Tierps kommun	SE
+Granemossen	o	57.8835	11.7892	Hålta, Kungälvs kommun	SE
+Granemåla	o	56.3889	15.7282	Augerum, Karlskrona kommun	SE
+Granen	o	56.8264	13.0600	Enslöv, Halmstads kommun	SE
+Granen	o	57.5433	14.3887	Malmbäck, Nässjö kommun	SE
+Granen	o	57.7469	13.8519	Bottnaryd, Jönköpings kommun	SE
+Granen	o	57.7938	14.0622	Järstorp, Jönköpings kommun	SE
+Granen	o	59.2494	16.2636	Näshulta, Eskilstuna kommun	SE
+Granen	o	59.8154	14.1142	Nordmark, Filipstads kommun	SE
+Granerum	o	57.0902	16.3632	Mönsterås kommun	SE
+Graneryd	o	56.5948	14.2885	Virestad, Älmhults kommun	SE
+Graneråsen	o	57.6019	11.9520	Askim, Göteborgs kommun	SE
+Graneslätt	o	57.3005	15.4079	Stenberga, Vetlanda kommun	SE
+Granesta	o	58.8699	17.0888	Runtuna, Nyköpings kommun	SE
+Granet	o	55.9790	14.1569	Kristianstad, Kristianstads kommun	SE
+Granet	o	56.3106	15.7337	Augerum, Karlskrona kommun	SE
+Granet	o	56.7461	15.0430	Nöbbele, Växjö kommun	SE
+Granet	o	56.8649	13.7710	Angelstad, Ljungby kommun	SE
+Granet	o	56.9168	13.8394	Berga, Ljungby kommun	SE
+Granet	o	56.9463	16.0128	Bäckebo, Nybro kommun	SE
+Granet	o	57.0015	12.9979	Drängsered, Hylte kommun	SE
+Granet	o	57.0036	14.0166	Dörarp, Ljungby kommun	SE
+Granet	o	57.0678	12.4812	Dagsås, Varbergs kommun	SE
+Granet	o	57.9171	12.8079	Nårunga, Vårgårda kommun	SE
+Granet	o	58.0548	13.4487	Kinneved, Falköpings kommun	SE
+Granet	o	58.2053	13.1818	Larv, Vara kommun	SE
+Granetorp	o	55.8389	14.0626	Degeberga, Kristianstads kommun	SE
+Granetorp	o	56.1708	13.5735	Finja, Hässleholms kommun	SE
+Granetorp	o	56.3734	13.5769	Vittsjö, Hässleholms kommun	SE
+Granevik	o	60.1128	13.0055	Fryksände, Torsby kommun	SE
+Granevång	o	56.2400	14.5390	Jämshög, Olofströms kommun	SE
+Gräne	o	56.7010	16.0231	Sankt Sigfrid, Nybro kommun	SE
+Gräne	o	57.3778	12.9119	Holsljunga, Svenljunga kommun	SE
+Gräne	o	57.4444	18.3457	Väte, Gotland kommun	SE
+Gräne	o	57.4579	18.3530	Väte, Gotland kommun	SE
+Gräne	o	57.7917	18.5858	Stenkyrka, Gotland kommun	SE
+Gränebo	o	57.0561	16.3617	Mönsterås kommun	SE
+Gränerum	o	57.2867	16.4217	Döderhult, Oskarshamns kommun	SE
+Gränerumekvarn	o	57.3026	16.4547	Döderhult, Oskarshamns kommun	SE
+Gränetorp	o	57.9936	14.4766	Gränna, Jönköpings kommun	SE
+Granerød	o	59.2252	10.2623	Vestfold fylke	NO
+Granerviken	v	60.8728	14.0145	Mora kommun	SE
+Graneviken	v	57.2577	15.6759	Tveta, Hultsfreds kommun	SE
+Gräneviken	v	57.3876	12.9244	Holsljunga, Svenljunga kommun	SE

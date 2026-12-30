@@ -1,0 +1,153 @@
+Río Segundo	T	-31.6501	-63.9117	Córdoba	AR	22171
+Río Segundo	T	10.2398	-84.3171	Alajuela	CR	9853
+Río San Juan	T	19.6439	-70.0764	María Trinidad Sánchez	DO	8983
+Rio Saliceto	T	44.8115	10.8041	Emilia-Romagna	IT	5167
+Rio Sono	T	-9.3436	-47.9019	Tocantins	BR	4798
+Rio Salso-Case Bernardi	T	43.8344	12.6903	The Marches	IT	1425
+Río Sereno	T	8.8195	-82.8604	Chiriquí	PA	1368
+Río Seco Puente de Doria	T	20.2109	-98.5008	Hidalgo	MX	1215
+Río Seco 2da. Sección (Santiaguito)	T	18.1375	-93.2758	Tabasco	MX	1148
+Río Santiago	T	17.2538	-100.3169	Guerrero	MX	946
+Rio San Martino	T	45.5923	12.1116	Veneto	IT	866
+Río Seco 1ra. Sección	T	18.1092	-93.3133	Tabasco	MX	864
+Río Santiago	T	18.1226	-96.7600	Oaxaca	MX	786
+Río Seco 2da. Sección C	T	18.0841	-93.3764	Tabasco	MX	738
+Río Sapo	T	18.2717	-96.7186	Oaxaca	MX	681
+Río Seco	T	15.9356	-95.7523	Oaxaca	MX	654
+Río Seco 3ra. Sección (La Playita)	T	18.1639	-93.2589	Tabasco	MX	641
+Río Seco	T	-10.9099	-75.2929	Junín	PE	538
+Rio S. Matteo	a	45.4583	12.3594	Provincia di Venezia, Veneto	IT
+Rio Sabor	a	41.1765	-7.1111	Bragança	PT
+Rio Sado	a	38.4985	-8.8673	Setúbal	PT
+Rio Salas	a	41.9167	-8.0833		ES
+Rio San Daniele	a	45.4343	12.3557	Provincia di Venezia, Veneto	IT
+Rio San Leo	a	41.6667	14.2000	Molise	IT
+Rio San Luzio	a	41.6000	13.5167	Lazio	IT
+Rio San Martino	a	43.8199	7.7964	Ligurien	IT
+Rio San Silvestro	a	42.3333	12.4500	Lazio	IT
+Rio Sangue	a	39.0823	-9.2142	Lissabon distrikt	PT
+Rio Sanguinhedo	a	41.3525	-8.4989	Porto	PT
+Rio Sant'Iona	a	42.0500	13.4833	Abruzzo	IT
+Rio Santa Croce	a	41.2500	13.6667	Lazio	IT
+Rio Santa Maria	a	41.7000	13.1167	Lazio	IT
+Rio Santa Osanna	a	40.8364	8.3033	Sardinien	IT
+Rio Sardinha	a	40.8000	-8.5833	Aveiro	PT
+Rio Sasso	a	43.9500	11.9000	Emilia-Romagna	IT
+Rio Satão	a	40.1775	-8.1690	Coimbra	PT
+Rio Scandarella	a	42.6500	13.2667	Lazio	IT
+Rio Scannella	a	43.6500	11.8167	Toscana	IT
+Rio Scaricalasino	a	43.5000	13.5333	The Marches	IT
+Rio Scortacchiari	a	43.1167	13.0833	The Marches	IT
+Rio Secco	a	41.5333	13.8333	Lazio	IT
+Rio Secco	a	42.1167	14.3333	Abruzzo	IT
+Rio Secco	a	42.2833	12.4167	Lazio	IT
+Rio Secco	a	42.3333	11.9833	Lazio	IT
+Rio Seco	a	37.2163	-8.0235	Faro	PT
+Rio Seco	a	39.5167	-8.9333	Leiria	PT
+Rio Seco	a	40.3718	-7.9223	Coimbra	PT
+Rio Seco	a	40.7544	-6.8684	Guarda	PT
+Rio Segura	a	38.0873	-0.7249	Provincia de Alicante, Valencia	ES
+Rio Seia	a	40.4222	-7.9469	Coimbra	PT
+Rio Seixo	a	41.7167	-8.7000	Viana do Castelo	PT
+Rio Selho	a	41.4124	-8.3779	Braga	PT
+Rio Selva dei Molini	a	46.9000	11.9500	Sydtyrolen	IT
+Rio Seromenha	a	41.1566	-7.8470	Vila Real	PT
+Rio Serra	a	40.6033	8.3547	Sardinien	IT
+Rio Sever	a	39.6667	-7.5333		PT
+Rio Simão	a	41.1667	-8.4833	Porto	PT
+Rio Sizandro	a	39.1015	-9.4029	Lissabon distrikt	PT
+Rio Solda	a	46.6333	10.6000	Sydtyrolen	IT
+Rio Soliggine	a	43.6500	11.8333	Toscana	IT
+Rio Sorcelle	a	42.3333	12.4167	Lazio	IT
+Rio Sorraia	a	38.8943	-8.9100	Santarém	PT
+Rio Sottile	a	41.5000	13.5833	Lazio	IT
+Rio Strocca	a	45.3732	12.3389	Provincia di Venezia, Veneto	IT
+Rio Sul	a	40.7588	-8.0581	Viseu	PT
+Rio Surrau	a	41.1833	9.0333	Sardinien	IT
+Rio São Vicente	a	41.2954	-7.5514	Vila Real	PT
+Río Sabar	a	36.9316	-4.2198	Provincia de Málaga, Andalusien	ES
+Río Saja	a	43.4351	-4.0348	Provincia de Cantabria, Kantabrien	ES
+Río Salado	a	36.2739	-6.0657	Provincia de Cádiz, Andalusien	ES
+Río Salado	a	36.4333	-6.1833	Provincia de Cádiz, Andalusien	ES
+Río Salado	a	36.6345	-6.3118	Provincia de Cádiz, Andalusien	ES
+Río Salado	a	37.5761	-4.1615	Province of Córdoba, Andalusien	ES
+Río Salado	a	37.6416	-3.5357	Provincia de Jaén, Andalusien	ES
+Río Salado	a	41.0056	-2.7853	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río Salado	a	41.5812	-5.6688	Provincia de Zamora, Kastilien-Leon	ES
+Río Salado	a	42.3517	-2.2909	Provincia de La Rioja, La Rioja	ES
+Río Salazar	a	42.6387	-1.3169	Provincia de Navarra, Navarra	ES
+Río Salcedal	a	42.0762	-3.3732	Provincia de Burgos, Kastilien-Leon	ES
+Río Salgüero	a	42.3178	-3.5486	Provincia de Burgos, Kastilien-Leon	ES
+Río Salor	a	39.6573	-7.0645	Provincia de Cáceres, Extremadura	ES
+Río Salón	a	42.9471	-3.4700	Provincia de Burgos, Kastilien-Leon	ES
+Río Samo	a	42.9685	-8.3500	Provincia da Coruña, Galicien	ES
+Río San Francisco	a	42.7833	-8.8833	Provincia da Coruña, Galicien	ES
+Río San Juan	a	41.2929	-3.8421	Provincia de Segovia, Kastilien-Leon	ES
+Río San Julián	a	42.4931	-3.0856		ES
+Río San Martín	a	39.6667	-1.5833	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río San Martín	a	40.0119	-2.2399	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río San Martín	a	42.0619	-3.3881	Provincia de Burgos, Kastilien-Leon	ES
+Río San Miguel	a	42.2550	-7.1582	Provincia de Ourense, Galicien	ES
+Río San Pedro	a	36.5279	-6.2202	Provincia de Cádiz, Andalusien	ES
+Río Sangusín	a	40.4665	-5.9676	Provincia de Salamanca, Kastilien-Leon	ES
+Río Santa María	a	39.3089	-6.0645	Provincia de Cáceres, Extremadura	ES
+Río Santa María	a	41.1277	-0.9239		ES
+Río Santiago	a	42.2833	-4.1667	Provincia de Burgos, Kastilien-Leon	ES
+Río Saona	a	39.3594	-2.8267	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río Sapo	a	42.0674	-6.4610	Provincia de Zamora, Kastilien-Leon	ES
+Río Sar	a	42.7201	-8.6701	Provincia de Pontevedra, Galicien	ES
+Río Sardinilla	a	38.2080	-3.9925	Provincia de Jaén, Andalusien	ES
+Río Sardiñeira	a	42.6537	-7.6994	Provincia de Lugo, Galicien	ES
+Río Sarria	a	42.8663	-7.4514	Provincia de Lugo, Galicien	ES
+Río Saá	a	42.5560	-7.4363	Provincia de Lugo, Galicien	ES
+Río Seco	a	36.6230	-5.1473	Provincia de Málaga, Andalusien	ES
+Río Seco	a	36.6771	-4.7660	Provincia de Málaga, Andalusien	ES
+Río Seco	a	36.7478	-4.0788	Provincia de Málaga, Andalusien	ES
+Río Seco	a	37.8809	-0.7540	Provincia de Alicante, Valencia	ES
+Río Seco	a	39.1833	-0.5167	Província de València, Valencia	ES
+Río Seco	a	39.8833	-0.0500	Província de Castelló, Valencia	ES
+Río Seco	a	40.0084	0.0104	Província de Castelló, Valencia	ES
+Río Seco	a	40.3500	-0.2000	Província de Castelló, Valencia	ES
+Río Seco	a	40.5677	-0.7894	Provincia de Teruel, Aragonien	ES
+Río Seco	a	40.9791	-5.9636	Provincia de Salamanca, Kastilien-Leon	ES
+Río Seco	a	40.9917	-0.6931	Provincia de Teruel, Aragonien	ES
+Río Seco	a	41.0659	-3.2081	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río Seco	a	41.1253	-0.9291		ES
+Río Seco	a	42.2805	-3.5381	Provincia de Burgos, Kastilien-Leon	ES
+Río Seco	a	42.6845	-7.7178	Provincia de Lugo, Galicien	ES
+Río Seco	a	42.8509	-7.9951	Provincia da Coruña, Galicien	ES
+Río Sed	a	41.5519	0.5815	Província de Lleida, Katalonien	ES
+Río Segundera	a	42.1220	-6.7538	Provincia de Zamora, Kastilien-Leon	ES
+Río Segura	a	38.1121	-0.6419		ES
+Río Segura	a	40.8667	-0.9345	Provincia de Teruel, Aragonien	ES
+Río Seixo	a	43.6833	-7.8833	Provincia da Coruña, Galicien	ES
+Río Sella	a	38.5495	-0.2650	Provincia de Alicante, Valencia	ES
+Río Sella	a	43.4587	-5.0636	Province of Asturias, Asturien	ES
+Río Sellent	a	39.0760	-0.5804	Província de València, Valencia	ES
+Río Selmo	a	42.5076	-6.8378		ES
+Río Sequillo	a	41.5472	-3.0756	Provincia de Soria, Kastilien-Leon	ES
+Río Sequillo	a	41.7422	-5.5122		ES
+Río Serpis	a	38.7463	-0.4302	Provincia de Alicante, Valencia	ES
+Río Serpis	a	38.9906	-0.1520	Província de València, Valencia	ES
+Río Sierro	a	37.3511	-2.3744	Almería, Andalusien	ES
+Río Sil	a	42.4499	-7.7113	Provincia de Ourense, Galicien	ES
+Río Silvadillo	a	39.3166	-5.1696		ES
+Río Silván	a	42.3774	-6.6376	Provincia de León, Kastilien-Leon	ES
+Río Sionlla	a	42.9530	-8.5227	Provincia da Coruña, Galicien	ES
+Río Siruela	a	39.0240	-5.1455	Provincia de Badajoz, Extremadura	ES
+Río Soldón	a	42.4449	-7.2257	Provincia de Lugo, Galicien	ES
+Río Somiedo	a	43.1667	-6.3000	Province of Asturias, Asturien	ES
+Río Sonella	a	39.9500	-0.2167	Província de Castelló, Valencia	ES
+Río Sonsaz	a	41.1543	-3.1963	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río Sor	a	43.6995	-7.7086	Provincia da Coruña, Galicien	ES
+Río Sorbe	a	40.8453	-3.1332	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río Sotillo	a	38.1667	-5.5667		ES
+Río Sotillo	a	40.4378	-4.3409	Provincia de Ávila, Kastilien-Leon	ES
+Río Sotillo	a	42.3957	-6.7206		ES
+Río Sotón	a	42.0111	-0.7621	Provincia de Huesca, Aragonien	ES
+Río Soutochao	a	43.5565	-7.8582	Provincia da Coruña, Galicien	ES
+Río Sucio	a	36.8813	-3.4339	Provincia de Granada, Andalusien	ES
+Río Sus	a	40.9939	-0.7593	Provincia de Teruel, Aragonien	ES
+Río Susia	a	42.2721	0.2116	Provincia de Huesca, Aragonien	ES
+rio Sorino	a	45.8626	10.5717	Provincia autonoma di Trento, Sydtyrolen	IT
+rio santa Barbara	a	45.8325	10.5389	Provincia autonoma di Trento, Sydtyrolen	IT

@@ -1,0 +1,103 @@
+Ostbevern	T	52.0402	7.8423	Nordrhein-Westfalen	DE	10644
+Østbirk	T	55.9648	9.7556	Mittjylland	DK	2644
+Östbacktjärnen	s	63.4185	13.8304	Alsen, Krokoms kommun	SE
+Östbergsbodbäcken	a	62.6488	14.5693	Berg, Bergs kommun	SE
+Östbergsbodsjön	s	62.6414	14.5841	Berg, Bergs kommun	SE
+Östbergsbäcken	a	62.7690	14.4810	Berg, Bergs kommun	SE
+Östbergstjärnen	s	62.7476	14.5106	Berg, Bergs kommun	SE
+Östby-Noren	s	63.0101	15.4434	Sundsjö, Bräcke kommun	SE
+Östbybäcken	a	62.8317	17.8207	Högsjö, Härnösands kommun	SE
+Östbytjärnen	s	62.8194	17.8367	Högsjö, Härnösands kommun	SE
+Östbytjärnen	s	63.2067	14.1506	Hallen, Åre kommun	SE
+Östbyån	a	61.0929	16.8017	Skog, Söderhamns kommun	SE
+Östbäcken	a	61.9207	16.7316	Norrbo, Hudiksvalls kommun	SE
+Østbekken	a	60.3566	9.9262	Ringerike, Buskerud	NO
+Østbybekken	a	59.4444	11.3885	Rakkestad, Østfold fylke	NO
+Østbybekken	a	59.5578	10.0783	Holmestrand, Vestfold fylke	NO
+Østbybekken	a	60.1692	11.0127	Nannestad, Akershus fylke	NO
+Østbybekken	a	60.6274	11.2079	Stange, Innlandet fylke	NO
+Østbyputten	s	59.9096	11.0199	Lørenskog, Akershus fylke	NO
+Lilla Östborn	o	60.6120	15.7643	Stora Kopparberg, Falu kommun	SE
+Norra Östbro	o	59.1860	13.0178	Bro, Säffle kommun	SE
+Ostbacken	o	57.9708	13.8631	Sandhem, Mullsjö kommun	SE
+Ostbo	o	60.4471	15.9985	Husby, Hedemora kommun	SE
+Stora Östborn	o	60.6149	15.7696	Stora Kopparberg, Falu kommun	SE
+Östbacken	o	59.2102	12.9046	Kila, Säffle kommun	SE
+Östbacken	o	62.4120	13.5603	Hede, Härjedalens kommun	SE
+Östbacken	o	63.4148	13.8192	Alsen, Krokoms kommun	SE
+Östbackskojan	o	63.4469	13.8811	Alsen, Krokoms kommun	SE
+Östbackvallen	o	62.5077	14.2309	Klövsjö, Bergs kommun	SE
+Östberg	o	62.7772	14.4637	Berg, Bergs kommun	SE
+Östberg	o	63.1778	14.5984	Frösö, Östersunds kommun	SE
+Östberga	o	59.0845	16.6080	Mellösa, Flens kommun	SE
+Östberga	o	59.2237	17.0098	Åker, Strängnäs kommun	SE
+Östberga	o	59.2886	18.0295	Stockholm, Stockholms kommun	SE
+Östberget	o	62.1509	13.9126	Linsell, Härjedalens kommun	SE
+Östbergs	o	60.3515	16.6058	Österfärnebo, Sandvikens kommun	SE
+Östbergs	o	61.4005	15.8045	Ovanåker, Ovanåkers kommun	SE
+Östbergsbodarna	o	62.6403	14.6158	Berg, Bergs kommun	SE
+Östbergstorpet	o	59.7774	17.5553	Dalby, Uppsala kommun	SE
+Östbjörka	o	60.9701	15.1303	Rättvik, Rättviks kommun	SE
+Östbjörke	o	58.2901	12.5191	Norra Björke, Trollhättan kommun	SE
+Östbo	o	55.5743	14.2488	Östra Vemmerlöv, Simrishamns kommun	SE
+Östbo	o	59.6341	12.1390	Järnskog, Eda kommun	SE
+Östbo	o	59.8935	15.0486	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Östbo	o	60.2027	16.0371	Hedemora kommun	SE
+Östbo	o	61.3097	16.7966	Mo, Söderhamns kommun	SE
+Östbo	o	62.9188	17.8891	Bjärtrå, Kramfors kommun	SE
+Östboda	o	62.7105	15.2068	Bodsjö, Bräcke kommun	SE
+Östbodarna	o	62.5221	14.4013	Klövsjö, Bergs kommun	SE
+Östbodarna	o	62.7312	15.3194	Bräcke kommun	SE
+Östbröte	o	59.4915	18.7471	Ljusterö, Österåkers kommun	SE
+Östby	o	58.4649	13.1546	Hovby, Lidköpings kommun	SE
+Östby	o	58.5377	11.9609	Ödeborg, Färgelanda kommun	SE
+Östby	o	58.6767	11.9793	Rännelanda, Färgelanda kommun	SE
+Östby	o	58.8527	11.5831	Naverstad, Tanums kommun	SE
+Östby	o	59.0901	12.7357	Åmål, Åmåls kommun	SE
+Östby	o	59.4230	12.1398	Silbodal, Årjängs kommun	SE
+Östby	o	59.5052	12.1671	Silbodal, Årjängs kommun	SE
+Östby	o	59.5563	13.0253	Boda, Kils kommun	SE
+Östby	o	59.6653	12.5456	Arvika kommun	SE
+Östby	o	59.7307	13.1246	Västra Ämtervik, Sunne kommun	SE
+Östby	o	59.7504	12.6383	Gunnarskog, Arvika kommun	SE
+Östby	o	59.8326	12.3289	Eda kommun	SE
+Östby	o	59.8813	12.3513	Eda kommun	SE
+Östby	o	60.6979	16.6285	Järbo, Sandvikens kommun	SE
+Östby	o	60.8891	16.7418	Ockelbo kommun	SE
+Östby	o	61.5500	17.0167	Hudiksvalls kommun	SE
+Östby	o	61.7319	17.3237	Rogsta, Hudiksvalls kommun	SE
+Östby	o	62.5293	15.9782	Borgsjö, Ånge kommun	SE
+Östby	o	62.8240	17.8298	Högsjö, Härnösands kommun	SE
+Östby	o	62.9272	17.7310	Gudmundrå, Kramfors kommun	SE
+Östby	o	62.9390	17.7095	Gudmundrå, Kramfors kommun	SE
+Östby	o	63.6783	17.5292	Anundsjö, Örnsköldsviks kommun	SE
+Östbyberget	o	60.8844	16.7979	Ockelbo kommun	SE
+Östbydal	o	57.6391	12.2008	Råda, Härryda kommun	SE
+Östbydal	o	62.9334	17.7394	Gudmundrå, Kramfors kommun	SE
+Östbyn	o	59.0151	13.1828	Ölserud, Säffle kommun	SE
+Östbyn	o	59.6519	12.8076	Brunskog, Arvika kommun	SE
+Östbyn	o	62.4476	17.6581	Tynderö, Timrå kommun	SE
+Östbyn	o	62.5333	15.9833	Ånge kommun	SE
+Östbyn	o	62.6482	16.6542	Holm, Sundsvalls kommun	SE
+Östbyn	o	62.9957	15.3862	Sundsjö, Bräcke kommun	SE
+Östbyn	o	63.0021	14.8137	Lockne, Östersunds kommun	SE
+Östbyn	o	63.9913	16.0013	Bodum, Strömsunds kommun	SE
+Östbyn	o	64.1551	20.9285	Bygdeå, Robertsfors kommun	SE
+Östbyn	o	64.2604	20.6620	Bygdeå, Robertsfors kommun	SE
+Östbyn	o	64.3334	21.1466	Nysätra, Robertsfors kommun	SE
+Östbyn	o	65.0238	20.7470	Byske, Skellefteå kommun	SE
+Östbyn	o	65.1035	21.0471	Byske, Skellefteå kommun	SE
+Östbytjärn	o	62.8224	17.8357	Högsjö, Härnösands kommun	SE
+Östbäck	o	58.2270	13.1219	Längjum, Vara kommun	SE
+Østberg	o	60.8500	11.0000	Ringsaker, Innlandet fylke	NO
+Østborg	o	63.7500	11.3833	Levanger, Trøndelag fylke	NO
+Østborg	o	64.1087	13.9820	Lierne, Trøndelag fylke	NO
+Østby	o	55.7568	12.0392	Frederikssund Kommune, Huvudstadsregionen	DK
+Østby	o	59.7500	11.4333	Aurskog-Høland, Akershus fylke	NO
+Østby	o	60.2833	10.6667	Lunner, Akershus fylke	NO
+Østby	o	61.2540	12.5269	Trysil, Innlandet fylke	NO
+Østby	o	62.2857	10.7679	Tynset, Innlandet fylke	NO
+Østby	o	63.0508	11.6730	Tydal, Trøndelag fylke	NO
+Østbyåsen	o	59.0404	10.1222	Larvik, Vestfold fylke	NO
+Östbergsviken	v	60.9772	15.4882	Rättvik, Rättviks kommun	SE
+Östbyviken	v	63.2133	14.1557	Hallen, Åre kommun	SE

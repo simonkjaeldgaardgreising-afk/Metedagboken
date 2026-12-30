@@ -1,0 +1,334 @@
+Skoropuskovskiy	T	56.3667	38.1667	Moskva oblast	RU	5434
+Skorodnoye	T	51.0710	37.2276	Belgorod	RU	3677
+Skórcz	T	53.7944	18.5256	Pomorze	PL	3564
+Skorokhodove	T	49.7744	35.0741	Poltava oblast	UA	3238
+Skörping	T	56.8363	9.8925	Nordjylland	DK	2971	Skørping
+Skoroszyce	T	50.5965	17.3824	Opole vojvodskap	PL	1400
+Skorodystyk	T	49.5352	32.3127	Tjerkasy oblast	UA	1269
+Skorogoszcz	T	50.7592	17.6820	Opole vojvodskap	PL	1200
+Skórzec	T	52.1073	22.1305	Masoviens vojvodskap	PL	969
+Skorošice	T	50.3085	17.0806	Olomouc Region	CZ	659
+Skorykivka	T	49.8150	32.0851	Tjerkasy oblast	UA	580
+Skoronice	T	48.9813	17.1534	Södra Mähren	CZ	527
+Skore	T	40.1072	20.3664	Gjirokastër County	AL
+Skoryky	T	49.5976	26.1407	Ternopil oblast	UA
+Lill-Skorvan	a	62.4128	14.0168	Vemdalen, Härjedalens kommun	SE
+Lill-Skorvtjärnen	s	62.6883	16.8486	Liden, Sundsvalls kommun	SE
+Lilla Skörjesjön	s	56.3508	15.0932	Bräkne-Hoby, Ronneby kommun	SE
+Nedre Skörmingsjön	s	62.0264	13.7487	Sveg, Härjedalens kommun	SE
+Skordbäck	a	61.1650	13.8879	Älvdalen, Älvdalens kommun	SE
+Skordmyrbäcken	a	61.1738	14.2390	Älvdalen, Älvdalens kommun	SE
+Skordtjärnen	s	61.1584	14.2535	Älvdalen, Älvdalens kommun	SE
+Skorebäcken	a	61.8222	14.2287	Lillhärdal, Härjedalens kommun	SE
+Skornjobäcken	a	65.3000	14.7167	Västerbotten	SE
+Skorombäcken	a	65.9651	17.0293	Arjeplog, Arjeplogs kommun	SE
+Skorombäcken	a	66.0193	16.8463	Arjeplog, Arjeplogs kommun	SE
+Skorparpesjön	s	57.6057	15.7132	Pelarne, Vimmerby kommun	SE
+Skorran	s	63.5435	19.7524	Hörnefors, Umeå kommun	SE
+Skorrmyrtjärnen	s	62.9288	17.3177	Graninge, Sollefteå kommun	SE
+Skorrputtan	s	56.5172	15.5498	Vissefjärda, Emmaboda kommun	SE
+Skorrtjärnen	s	60.7342	15.4794	Bjursås, Falu kommun	SE
+Skorrtjärnån	a	60.7335	15.4825	Bjursås, Falu kommun	SE
+Skorrvattnet	s	64.0519	15.0276	Ström, Strömsunds kommun	SE
+Skorsbäcken	a	60.6739	15.0505	Leksand, Leksands kommun	SE
+Skorvan	a	62.1901	13.7056	Linsell, Härjedalens kommun	SE
+Skorvan	a	62.3185	13.0433	Hede, Härjedalens kommun	SE
+Skorvan	a	62.4005	14.0167	Vemdalen, Härjedalens kommun	SE
+Skorvbergstjärnarna	s	61.9142	16.3650	Delsbo, Hudiksvalls kommun	SE
+Skorvbergstjärnen	s	64.5866	19.9519	Burträsk, Skellefteå kommun	SE
+Skorvbäcken	a	63.5188	18.9062	Gideå, Örnsköldsviks kommun	SE
+Skorvbäcken	a	64.6001	19.9338	Burträsk, Skellefteå kommun	SE
+Skorvbäcken	a	64.8372	19.8907	Norsjö kommun	SE
+Skorvdalslokarna	s	62.3399	13.0404	Hede, Härjedalens kommun	SE
+Skorvelgraven	s	63.7884	20.9185	Holmön, Umeå kommun	SE
+Skorven	s	63.0693	15.2538	Sundsjö, Bräcke kommun	SE
+Skorvholmbäcken	a	65.8006	16.6550	Sorsele kommun	SE
+Skorvhögtjärnen	s	63.3660	13.0499	Åre kommun	SE
+Skorvkällan	s	62.4321	14.0334	Vemdalen, Härjedalens kommun	SE
+Skorvlobbtjärnen	s	64.9175	18.3295	Lycksele kommun	SE
+Skorvmyrtjärnen	s	64.1906	16.4407	Dorotea kommun	SE
+Skorvtjärnarna	s	66.5587	22.4929	Överkalix kommun	SE
+Skorvtjärnbäcken	a	64.5688	20.8187	Burträsk, Skellefteå kommun	SE
+Skorvtjärnbäcken	a	64.5879	19.9395	Burträsk, Skellefteå kommun	SE
+Skorvtjärnbäcken	a	64.8182	20.2877	Skellefteå kommun	SE
+Skorvtjärnen	s	61.2275	13.6806	Älvdalen, Älvdalens kommun	SE
+Skorvtjärnen	s	61.7175	16.3952	Järvsö, Ljusdals kommun	SE
+Skorvtjärnen	s	62.6720	17.0177	Indal, Sundsvalls kommun	SE
+Skorvtjärnen	s	62.7177	16.1378	Hällesjö, Bräcke kommun	SE
+Skorvtjärnen	s	62.8433	17.3353	Viksjö, Härnösands kommun	SE
+Skorvtjärnen	s	63.3079	18.3627	Själevad, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.3442	18.3053	Sidensjö, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.3443	18.2485	Sidensjö, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.3910	18.6506	Själevad, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.5293	18.8950	Gideå, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.5613	18.8487	Gideå, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.5908	18.4734	Björna, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.5933	18.3889	Björna, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.6156	15.3610	Hammerdal, Strömsunds kommun	SE
+Skorvtjärnen	s	63.6357	18.4776	Björna, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.7798	18.3624	Björna, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	63.7996	18.7003	Trehörningsjö, Örnsköldsviks kommun	SE
+Skorvtjärnen	s	64.4593	19.0832	Degerfors, Vindelns kommun	SE
+Skorvtjärnen	s	64.5692	20.8109	Burträsk, Skellefteå kommun	SE
+Skorvtjärnen	s	64.5787	19.9518	Burträsk, Skellefteå kommun	SE
+Skorvtjärnen	s	64.6158	20.7717	Skellefteå kommun	SE
+Skorvtjärnen	s	64.6451	19.6108	Burträsk, Skellefteå kommun	SE
+Skorvtjärnen	s	64.7487	19.2682	Degerfors, Vindelns kommun	SE
+Skorvtjärnen	s	64.7551	20.3627	Skellefteå kommun	SE
+Skorvtjärnen	s	64.8162	20.2763	Skellefteå kommun	SE
+Skorvtjärnen	s	64.9186	20.2137	Jörn, Skellefteå kommun	SE
+Skorvtjärnen	s	64.9439	20.4338	Skellefteå kommun	SE
+Skorvtjärnen	s	65.0277	16.8891	Stensele, Storumans kommun	SE
+Skorvtjärnen	s	65.0816	19.1862	Norsjö kommun	SE
+Skorvtjärnen	s	65.0832	18.2864	Lycksele kommun	SE
+Skorvtjärnen	s	65.5258	16.5377	Stensele, Storumans kommun	SE
+Skorvtjärnen	s	65.5513	19.7090	Arvidsjaur, Arvidsjaurs kommun	SE
+Skorvtjärnen	s	65.8905	22.8938	Nederkalix, Kalix kommun	SE
+Skorvtjärnen	s	66.0082	17.2709	Arjeplog, Arjeplogs kommun	SE
+Skorvtjärnen	s	66.0980	20.3923	Jokkmokk, Jokkmokks kommun	SE
+Skorvtjärnen	s	66.2192	20.8458	Edefors, Bodens kommun	SE
+Skorvtjärnen	s	66.3219	21.0278	Edefors, Bodens kommun	SE
+Skorvträskbäcken	a	64.5845	19.9319	Burträsk, Skellefteå kommun	SE
+Skorvträsket	s	64.5854	19.9143	Burträsk, Skellefteå kommun	SE
+Skörbosjön	s	58.0133	12.5694	Lena, Vårgårda kommun	SE
+Skörbäcken	a	62.9241	14.3205	Myssjö, Bergs kommun	SE
+Skördrissjön	s	60.5862	13.4811	Malung, Malung-Sälens kommun	SE
+Skördristjärnen	s	60.5831	13.5019	Malung, Malung-Sälens kommun	SE
+Skördrisån	a	60.5814	13.5054	Malung, Malung-Sälens kommun	SE
+Skördtjärnen	s	65.9504	22.8544	Töre, Kalix kommun	SE
+Sköregöl	s	57.2003	15.8957	Fågelfors, Högsby kommun	SE
+Skörforsen	a	64.8931	19.6283	Norsjö kommun	SE
+Skörmingan	a	62.0271	13.7277	Sveg, Härjedalens kommun	SE
+Skörmingbäcken	a	62.0362	13.7379	Sveg, Härjedalens kommun	SE
+Skörserummesjön	s	57.9976	16.3281	Överum, Västerviks kommun	SE
+Sköruvjaure	s	65.8833	15.9667	Västerbotten	SE
+Skörven	s	62.1313	16.0427	Ljusdal, Ljusdals kommun	SE
+Skörvingen	s	62.7374	14.7821	Hackås, Bergs kommun	SE
+Skörvingtjärnen	s	62.7422	14.7890	Bodsjö, Bräcke kommun	SE
+Skörvingån	a	62.7310	14.8004	Hackås, Bergs kommun	SE
+Stor-Skorvtjärnen	s	62.6880	16.8423	Liden, Sundsvalls kommun	SE
+Stora Skörjesjön	s	56.3419	15.1196	Bräkne-Hoby, Ronneby kommun	SE
+Övre Skörmingsjön	s	62.0377	13.6760	Sveg, Härjedalens kommun	SE
+Skora	a	51.2667	16.0833	Nedre Schlesiens vojvodskap	PL
+Skora	a	63.3791	11.6948	Meråker, Trøndelag fylke	NO
+Skorabekken	a	60.3958	6.1316	Kvam, Vestland fylke	NO
+Skorabotnvatnet	s	61.7995	5.1809	Bremanger, Vestland fylke	NO
+Skoradalstjørni	s	60.4575	5.8460	Samnanger, Vestland fylke	NO
+Skoraelva	a	62.0304	5.6414	Vanylven, Møre og Romsdal	NO
+Skorafossgrova	a	61.3995	6.3034	Sunnfjord, Vestland fylke	NO
+Skorajávri	s	69.4402	21.2184	Nordreisa, Troms fylke	NO
+Skoralibekken	a	59.5783	7.8224	Tokke, Telemark fylke	NO
+Skoralielva	a	61.2620	5.5586	Fjaler, Vestland fylke	NO
+Skoralitjørn	s	59.5789	7.8352	Vinje, Telemark fylke	NO
+Skorarvatn	s	66.2564	-22.3234	Västfjordarna	IS
+Skoratjørn	s	60.3185	5.8310	Bjørnafjorden, Vestland fylke	NO
+Skoratjørna	s	58.8005	6.0416	Gjesdal, Rogaland fylke	NO
+Skoratjørna	s	59.1492	6.0591	Hjelmeland, Rogaland fylke	NO
+Skoratjørna	s	59.3566	6.5787	Hjelmeland, Rogaland fylke	NO
+Skoratjørna	s	60.0537	5.4208	Tysnes, Vestland fylke	NO
+Skoratjørna	s	60.2935	5.4988	Bergen, Vestland fylke	NO
+Skoravatnet	s	59.9873	5.6555	Tysnes, Vestland fylke	NO
+Skoravatnet	s	62.6086	6.5403	Ålesund, Møre og Romsdal	NO
+Skorbekk	a	59.4206	8.1087	Tokke, Telemark fylke	NO
+Skorbekken	a	59.2275	7.5905	Valle, Agder fylke	NO
+Skorbekken	a	59.6781	9.2817	Notodden, Telemark fylke	NO
+Skorbekken	a	61.5134	12.4623	Trysil, Innlandet fylke	NO
+Skorbekken	a	61.5345	11.9817	Trysil, Innlandet fylke	NO
+Skorbekken	a	62.8214	11.8592	Tydal, Trøndelag fylke	NO
+Skorbøelva	a	62.2828	6.9447	Stranda, Møre og Romsdal	NO
+Skordalsbekken	a	59.4588	7.2696	Bykle, Agder fylke	NO
+Skordalselva	a	61.7385	5.8760	Gloppen, Vestland fylke	NO
+Skordalstjønna	s	63.5683	11.0467	Levanger, Trøndelag fylke	NO
+Skordåa	a	63.0983	9.7116	Orkland, Trøndelag fylke	NO
+Skorebekk	a	58.6448	7.4381	Åseral, Agder fylke	NO
+Skorebekken	a	59.0508	7.5178	Valle, Agder fylke	NO
+Skorebekkjen	a	58.4389	7.4158	Lyngdal, Agder fylke	NO
+Skorefjellbekken	a	58.6536	6.6002	Sirdal, Agder fylke	NO
+Skorefjelltjønn	s	58.5489	7.9259	Iveland, Agder fylke	NO
+Skorehomtjønna	s	58.6629	6.5717	Sirdal, Agder fylke	NO
+Skorelva	a	62.1767	6.5236	Ørsta, Møre og Romsdal	NO
+Skorelvvatnet	s	69.6047	18.3984	Tromsø, Troms fylke	NO
+Skoretjørn	s	58.5763	7.6512	Evje og Hornnes, Agder fylke	NO
+Skorevatna	s	62.0539	5.8226	Vanylven, Møre og Romsdal	NO
+Skorfjelltjønna	s	58.6441	6.6047	Sirdal, Agder fylke	NO
+Skorga	a	61.1323	6.4440	Sogndal, Vestland fylke	NO
+Skorga	a	62.7028	7.7881	Molde, Møre og Romsdal	NO
+Skorgeelva	a	59.2000	10.1333	Sandefjord, Vestfold fylke	NO
+Skorgeelva	a	59.2058	10.1158	Vestfold fylke	NO
+Skorgeelva	a	62.2190	6.0571	Ørsta, Møre og Romsdal	NO
+Skorgeelva	a	62.2730	6.1567	Ørsta, Møre og Romsdal	NO
+Skorgeelva	a	62.5667	7.1167	Møre og Romsdal	NO
+Skorgevatnet	s	61.9838	5.4610	Vanylven, Møre og Romsdal	NO
+Skorgevatnet	s	62.2591	6.1314	Ørsta, Møre og Romsdal	NO
+Skorillelva	a	63.3641	9.3824	Trøndelag fylke	NO
+Skornatjønna	s	62.1108	6.1619	Volda, Møre og Romsdal	NO
+Skorokulpen	s	60.6325	11.5346	Stange, Innlandet fylke	NO
+Skorotinci	a	45.1189	18.8908		HR
+Skorovatn	s	64.6465	13.0633	Namsskogan, Trøndelag fylke	NO
+Skorovatn,l	s	64.6439	13.1075	Namsskogan, Trøndelag fylke	NO
+Skorpavatnet	s	59.9436	5.8244	Kvinnherad, Vestland fylke	NO
+Skorpen	s	59.8205	10.0951	Lier, Buskerud	NO
+Skorpetindtjørne,nedre	s	60.8049	7.8350	Hol, Buskerud	NO
+Skorpetindtjørni,Øvre	s	60.8120	7.8486	Hol, Buskerud	NO
+Skorpetindvatnet	s	60.7476	7.8310	Hol, Buskerud	NO
+Skorpetjørnan	s	60.7777	7.8241	Hol, Buskerud	NO
+Skorpevatnet	s	59.3535	5.7628	Tysvær, Rogaland fylke	NO
+Skorpevatnet	s	61.5881	4.8257	Kinn, Vestland fylke	NO
+Skorra	a	62.7267	11.7320	Røros, Trøndelag fylke	NO
+Skorradalsvatn	s	64.5162	-21.4693	Västra	IS
+Skorravíkurá	a	65.1162	-22.1122	Västra	IS
+Skorrbekken	a	63.5318	10.1757	Trøndelag fylke	NO
+Skorrebekken	a	58.2847	8.2844	Lillesand, Agder fylke	NO
+Skorrelva	a	67.8572	16.0934	Hamarøy, Nordland fylke	NO
+Skorretjønnene	s	58.2837	8.2789	Lillesand, Agder fylke	NO
+Skorrigorrivatnet	s	67.1008	14.8056	Bodø, Nordland fylke	NO
+Skorsbekken,syndre	a	62.3722	10.5418	Tynset, Innlandet fylke	NO
+Skorsdalselvi	a	60.7962	5.9845	Vaksdal, Vestland fylke	NO
+Skorselva	a	61.2201	5.3710	Hyllestad, Vestland fylke	NO
+Skorselvi	a	60.5062	7.0197	Eidfjord, Vestland fylke	NO
+Skorsetvatnet	s	60.6789	6.1564	Voss, Vestland fylke	NO
+Skorsetvatnet	s	60.7329	6.5376	Voss, Vestland fylke	NO
+Skorskreda	a	61.2883	6.5396	Sogndal, Vestland fylke	NO
+Skorstein	a	63.5725	10.2175	Trøndelag fylke	NO
+Skorsteinelva	a	61.7893	4.8101	Bremanger, Vestland fylke	NO
+Skorsteinskreda	a	61.2326	6.4821	Sogndal, Vestland fylke	NO
+Skorstjørna	s	61.1179	5.2508	Hyllestad, Vestland fylke	NO
+Skorstjørna	s	61.2196	5.3479	Hyllestad, Vestland fylke	NO
+Skorstøltjenn	s	58.8054	8.9830	Vegårshei, Agder fylke	NO
+Skorstølvatnet	s	58.8012	9.0423	Gjerstad, Agder fylke	NO
+Skorsvatnet	s	60.4108	6.2238	Kvam, Vestland fylke	NO
+Skorsvatnet	s	61.1519	4.9965	Solund, Vestland fylke	NO
+Skorsåa	a	62.0227	10.9497	Rendalen, Innlandet fylke	NO
+Skorsåna	a	58.6000	8.2000	Froland, Agder fylke	NO
+Skorsåsjøen	s	63.0479	11.7921	Tydal, Trøndelag fylke	NO
+Skorsåstjønn	s	58.4160	7.7342	Vennesla, Agder fylke	NO
+Skortbekken	a	62.0131	9.5857	Dovre, Innlandet fylke	NO
+Skortjenna	s	63.0645	11.0936	Selbu, Trøndelag fylke	NO
+Skortjønn	s	58.1619	7.1619	Lyngdal, Agder fylke	NO
+Skortjønn	s	58.6510	7.4330	Åseral, Agder fylke	NO
+Skortjønna	s	63.4268	12.0109	Meråker, Trøndelag fylke	NO
+Skortjørn	s	59.1594	7.7886	Fyresdal, Telemark fylke	NO
+Skortjørna	s	62.5981	10.0490	Rennebu, Trøndelag fylke	NO
+Skortsejohka	a	69.8328	21.4062	Nordreisa, Troms fylke	NO
+Skorttjenn	s	59.0519	8.8681	Drangedal, Telemark fylke	NO
+Skoruski Potok	a	44.0211	21.9800		RS
+Skorva	a	61.0393	7.5322	Lærdal, Vestland fylke	NO
+Skorva	a	61.0567	7.3726	Lærdal, Vestland fylke	NO
+Skorva	a	61.7210	6.4810	Gloppen, Vestland fylke	NO
+Skorva	a	63.3185	9.7761	Orkland, Trøndelag fylke	NO
+Skorvatna	s	61.6935	5.7170	Gloppen, Vestland fylke	NO
+Skorvebekken	a	59.5806	5.4355	Sveio, Vestland fylke	NO
+Skorveelva	a	61.4629	5.3136	Askvoll, Vestland fylke	NO
+Skorvetjern	s	58.9790	9.1378	Drangedal, Telemark fylke	NO
+Skorvetjødn	s	58.3993	6.8119	Flekkefjord, Agder fylke	NO
+Skorvevatnet	s	60.6460	6.1443	Voss, Vestland fylke	NO
+Skorvevatnet	s	61.7102	6.4821	Gloppen, Vestland fylke	NO
+Skorvheitjønna	a	63.1819	8.5295	Aure, Møre og Romsdal	NO
+Skorvlandlaupet	a	62.6186	8.9226	Sunndal, Møre og Romsdal	NO
+Skorvskardbekken	a	63.6945	10.2244	Indre Fosen, Trøndelag fylke	NO
+Skorvtjørnbekken	a	63.3235	9.7748	Orkland, Trøndelag fylke	NO
+Skorvtjørnbekken	a	63.7648	10.3961	Indre Fosen, Trøndelag fylke	NO
+Skorá	a	64.3343	-21.6325	Huvudstadsregion	IS
+Skoråna	a	59.1743	6.7401	Hjelmeland, Rogaland fylke	NO
+Skoråna	a	59.3765	6.3320	Suldal, Rogaland fylke	NO
+Skoråne	a	59.1573	7.8112	Fyresdal, Telemark fylke	NO
+Skoråstjørna	s	59.3850	5.8537	Tysvær, Rogaland fylke	NO
+Skørabekken	a	66.1071	13.4611	Vefsn, Nordland fylke	NO
+Skørastaultjønni	s	59.3533	8.4832	Kviteseid, Telemark fylke	NO
+Skørbergbekken	a	63.0960	11.3787	Tydal, Trøndelag fylke	NO
+Skørsø	s	56.5481	8.8536	Holstebro Kommune, Mittjylland	DK
+Skørvadn	s	61.0455	9.3434	Nord-Aurdal, Innlandet fylke	NO
+Lilla Skörebo	o	56.4513	15.8690	Gullabo, Torsås kommun	SE
+Norra Skördrisberget	o	60.5701	13.4781	Malung, Malung-Sälens kommun	SE
+Skord	o	61.1639	14.2595	Älvdalen, Älvdalens kommun	SE
+Skorkebo	o	59.9639	16.7274	Norrby, Sala kommun	SE
+Skorne	o	64.8378	15.7695	Vilhelmina kommun	SE
+Skornome	o	59.7775	17.3928	Hagby, Uppsala kommun	SE
+Skorparp	o	57.6076	15.7103	Pelarne, Vimmerby kommun	SE
+Skorped	o	63.3894	17.8761	Skorped, Örnsköldsviks kommun	SE
+Skorpelid	o	56.8334	16.3704	Ryssby, Kalmar kommun	SE
+Skorperyd	o	58.1793	14.6050	Ödeshög, Ödeshögs kommun	SE
+Skorpetorp	o	57.1255	16.2410	Fliseryd, Mönsterås kommun	SE
+Skorpetorp	o	57.1944	16.3694	Döderhult, Oskarshamns kommun	SE
+Skorphult	o	55.8524	13.9734	Huaröd, Kristianstads kommun	SE
+Skorphuset	o	59.5171	13.5454	Alster, Karlstads kommun	SE
+Skorpstugan	o	60.2004	17.7236	Tegelsmora, Tierps kommun	SE
+Skorrhagen	o	59.0633	13.1617	Botilsäter, Säffle kommun	SE
+Skorrö	o	56.3632	16.0259	Söderåkra, Torsås kommun	SE
+Skorsta	o	63.0153	15.0764	Sundsjö, Bräcke kommun	SE
+Skorstensgården	o	56.2984	12.8894	Hjärnarp, Ängelholms kommun	SE
+Skortebo	o	57.9272	15.1369	Asby, Ydre kommun	SE
+Skorteby	o	58.3818	15.2969	Viby, Mjölby kommun	SE
+Skortsed	o	63.3100	18.7759	Arnäs, Örnsköldsviks kommun	SE
+Skortsjö	o	63.3720	18.4151	Mo, Örnsköldsviks kommun	SE
+Skorvarp	o	57.9613	13.9025	Sandhem, Mullsjö kommun	SE
+Skorvbrännan	o	64.5896	19.9306	Burträsk, Skellefteå kommun	SE
+Skorvdalsvallen	o	62.1968	13.7171	Linsell, Härjedalens kommun	SE
+Skorvhällen	o	60.5059	17.5865	Västland, Tierps kommun	SE
+Skör	o	63.2500	14.8667	Östersunds kommun	SE
+Skörbo	o	58.2371	11.7957	Myckleby, Orust kommun	SE
+Skörbo	o	58.4926	11.4871	Bärfendal, Munkedals kommun	SE
+Skörboliden	o	58.4962	11.4832	Bärfendal, Munkedals kommun	SE
+Skörby	o	59.5494	17.3662	Hacksta, Enköpings kommun	SE
+Skörby	o	59.5653	17.4847	Kalmar, Håbo kommun	SE
+Skörda	o	56.7607	14.4880	Vislanda, Alvesta kommun	SE
+Skördatorp	o	56.7530	14.4880	Vislanda, Alvesta kommun	SE
+Skördefall	o	58.0350	15.4018	Kisa, Kinda kommun	SE
+Skördåker	o	60.6511	13.7431	Malung, Malung-Sälens kommun	SE
+Skörebo	o	56.4425	15.8822	Gullabo, Torsås kommun	SE
+Skörebomåla	o	56.4510	15.8696	Gullabo, Torsås kommun	SE
+Skörgrå	o	59.8557	17.2851	Skogs-Tibble, Uppsala kommun	SE
+Skörhult	o	57.2401	14.4728	Hjälmseryd, Sävsjö kommun	SE
+Skörje	o	56.3645	15.1317	Öljehult, Ronneby kommun	SE
+Skörkulla	o	59.9073	17.5598	Bälinge, Uppsala kommun	SE
+Skörpan	o	58.6485	12.0647	Högsäter, Färgelanda kommun	SE
+Skörpinge	o	56.2264	12.8668	Strövelstorp, Ängelholms kommun	SE
+Skörpinge boställe	o	56.2223	12.8600	Ängelholm, Ängelholms kommun	SE
+Skörsbo	o	58.0707	12.1122	Västerlanda, Lilla Edets kommun	SE
+Skörsemo	o	56.1855	14.6714	Mörrum, Karlshamns kommun	SE
+Skörserum	o	57.9958	16.3504	Överum, Västerviks kommun	SE
+Skörsta	o	59.6610	17.8510	Odensala, Sigtuna kommun	SE
+Skörstorp	o	58.1294	13.7277	Skörstorp, Falköpings kommun	SE
+Skörtinge	o	58.4990	16.0387	Skärkind, Norrköpings kommun	SE
+Skörtorp	o	57.3170	15.5101	Stenberga, Vetlanda kommun	SE
+Skörtorp	o	58.1493	11.6350	Stala, Orust kommun	SE
+Skörtsmåla	o	58.1306	16.7690	Gryt, Valdemarsviks kommun	SE
+Skörvalla	o	57.5182	11.9294	Släp, Kungsbacka kommun	SE
+Södra Skördrisberget	o	60.5579	13.4966	Malung, Malung-Sälens kommun	SE
+Västra Skörje	o	56.3667	15.1333	Ronneby kommun	SE
+Östra Skörje	o	56.3667	15.1333	Ronneby kommun	SE
+Skor	o	58.2034	7.7108	Lindesnes, Agder fylke	NO
+Skor	o	59.2485	6.0794	Hjelmeland, Rogaland fylke	NO
+Skor	o	60.5000	7.0167	Eidfjord, Vestland fylke	NO
+Skora	o	61.5000	12.5167	Trysil, Innlandet fylke	NO
+Skorbreivik	o	62.6062	6.5693	Ålesund, Møre og Romsdal	NO
+Skoregrendi	o	59.6482	8.3521	Seljord, Telemark fylke	NO
+Skorga	o	62.5833	7.1167	Vestnes, Møre og Romsdal	NO
+Skorhaug	o	61.9167	5.9500	Stad, Vestland fylke	NO
+Skori	o	59.6500	8.3500	Seljord, Telemark fylke	NO
+Skori	o	60.0833	5.9167	Kvinnherad, Vestland fylke	NO
+Skorilla	o	63.3833	9.3833	Orkland, Trøndelag fylke	NO
+Skoro	o	60.6667	8.0167	Hol, Buskerud	NO
+Skorovatn	o	64.6439	13.1135	Namsskogan, Trøndelag fylke	NO
+Skorpa	o	61.5833	4.8167	Kinn, Vestland fylke	NO
+Skorpa	o	69.9333	21.7167	Kvænangen, Troms fylke	NO
+Skorstad	o	64.5667	11.1667	Namsos, Trøndelag fylke	NO
+Skorup	o	56.2806	9.7435	Silkeborg Kommune, Mittjylland	DK
+Skördböle	o	61.4590	21.9600	Pori, Satakunta	FI		Kuorila
+Skørbæk	o	56.9187	9.5510	Ålborg Kommune, Nordjylland	DK
+Skørpinge	o	55.2691	12.3657	Stevns Kommune, Själland	DK
+Skørpinge	o	55.3402	11.3780	Slagelse Kommune, Själland	DK
+Skørring	o	56.3627	10.2758	Syddjurs Kommune, Mittjylland	DK
+Skørringe	o	54.8500	11.9667	Guldborgsund Kommune, Själland	DK
+Skorpehåla	v	56.1550	14.7394	Elleholm, Karlshamns kommun	SE
+Skorstensviken	v	65.3705	16.1659	Stensele, Storumans kommun	SE
+Skorsviken	v	62.7489	17.9602	Högsjö, Härnösands kommun	SE
+Skorven	v	58.6244	13.1696	Otterstad, Lidköpings kommun	SE
+Skorvevik	v	58.3577	11.3620	Bro, Lysekils kommun	SE
+Skorvgrundsundet	v	65.7539	23.2490	Nederkalix, Kalix kommun	SE
+Skorvhällsundet	v	60.6692	17.2990	Gävle kommun	SE
+Skorvstensviken	v	60.6467	16.1304	Sundborn, Falu kommun	SE
+Skorvviken	v	63.7732	20.5623	Sävar, Umeå kommun	SE
+Skorvviken	v	65.1355	21.6922	Piteå kommun	SE
+Skorvörviken	v	64.7756	21.1489	Skellefteå kommun	SE
+Skörvallaviken	v	57.5134	11.9370	Släp, Kungsbacka kommun	SE

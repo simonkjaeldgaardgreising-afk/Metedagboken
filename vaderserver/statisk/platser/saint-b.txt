@@ -1,0 +1,93 @@
+Saint-Brieuc	T	48.5151	-2.7684	Bretagne	FR	52774
+Saint-Benoît	T	-21.0379	55.7155	Reunion	RE	37023
+Saint-Bruno-de-Montarville	T	45.5334	-73.3492	Quebec	CA	24388
+Saint-Barthélémy	T	43.3310	5.4024	Provence-Alpes-Côte d'Azur	FR	18655
+Saint-Basile-le-Grand	T	45.5334	-73.2825	Quebec	CA	15605
+Saint-Brice-sous-Forêt	T	49.0013	2.3536	Île-de-France	FR	13606
+Saint-Barnabé	T	43.3000	5.4167	Provence-Alpes-Côte d'Azur	FR	12070
+Saint-Brevin-les-Pins	T	47.2469	-2.1665	Pays de la Loire	FR	10396
+Saint-Benoît	T	46.5502	0.3418	New Aquitaine	FR	7598
+Saint-Berthevin	T	48.0692	-0.8261	Pays de la Loire	FR	6887
+Saint Blazey	T	50.3633	-4.7189	England	GB	6575
+Saint-Bonnet-de-Mure	T	45.6904	5.0291	Auvergne-Rhône-Alpes	FR	5890
+Saint-Barthélemy	T	43.7177	7.2502	Provence-Alpes-Côte d'Azur	FR	5488
+Saint Bernard	T	39.1670	-84.4985	Ohio	US	4368
+Saint-Brice-Courcelles	T	49.2667	3.9833	Grand Est	FR	3570
+Saint-Baldoph	T	45.5312	5.9522	Auvergne-Rhône-Alpes	FR	3093
+Saint-Blaise	T	47.0151	6.9883	Neuchâtel	CH	3089
+Saint-Brès	T	43.6673	4.0293	Occitanie	FR	2811
+Saint-Bruno	T	48.4668	-71.6491	Quebec	CA	2636
+Saint-Brice-en-Coglès	T	48.4109	-1.3665	Bretagne	FR	2617
+Saint-Benoît-de-Carmaux	T	44.0520	2.1291	Occitanie	FR	2371
+Saint-Branchs	T	47.2266	0.7731	Centre-Val de Loire	FR	2307
+Saint Bonifacius	T	44.9055	-93.7475	Minnesota	US	2283
+Saint-Brandan	T	48.3897	-2.8698	Bretagne	FR	2232
+Saint-Beauzire	T	45.8496	3.1795	Auvergne-Rhône-Alpes	FR	2114
+Saint Bonaventure	T	42.0803	-78.4750	New York	US	2044
+Saint-Bon-Tarentaise	T	45.4337	6.6369	Auvergne-Rhône-Alpes	FR	1992
+Saint-Benoît-sur-Loire	T	47.8056	2.3127	Centre-Val de Loire	FR	1975
+Saint-Briac-sur-Mer	T	48.6205	-2.1335	Bretagne	FR	1934
+Saint-Barthélemy-de-Vals	T	45.1694	4.8716	Auvergne-Rhône-Alpes	FR	1728
+Saint-Bonnet-près-Riom	T	45.9297	3.1131	Auvergne-Rhône-Alpes	FR	1673
+Saint Bees	T	54.4918	-3.5899	England	GB	1644
+Saint-Bonnet-le-Château	T	45.4240	4.0671	Auvergne-Rhône-Alpes	FR	1630
+Saint-Benoît-Labre	T	46.0702	-70.7933	Quebec	CA	1617
+Saint-Bonnet-en-Champsaur	T	44.6833	6.0833	Provence-Alpes-Côte d'Azur	FR	1608
+Saint-Bernard-de-Lacolle	T	45.0799	-73.4350	Quebec	CA	1542
+Saint-Brice-sur-Vienne	T	45.8798	0.9535	New Aquitaine	FR	1445
+Saint-Barnabé	T	48.1371	-2.7036	Bretagne	FR	1414
+Saint Boswells	T	55.5730	-2.6441	Skottland	GB	1400
+Saint-Barnabé-Sud	T	45.7298	-72.9224	Quebec	CA	1387
+Saint-Béron	T	45.5031	5.7279	Auvergne-Rhône-Alpes	FR	1345
+Saint-Bonnet-les-Oules	T	45.5495	4.3252	Auvergne-Rhône-Alpes	FR	1294
+Saint-Bauzille-de-Putois	T	43.8955	3.7362	Occitanie	FR	1283
+Saint-Benin-d'Azy	T	46.9991	3.3927	Bourgogne-Franche-Comté	FR	1275
+Saint-Bruno-de-Guigues	T	47.4669	-79.4330	Quebec	CA	1100
+Saint-Bris-le-Vineux	T	47.7440	3.6492	Bourgogne-Franche-Comté	FR	1097
+Saint-Benjamin	T	46.2842	-70.5937	Quebec	CA	1090
+Saint-Brisson-sur-Loire	T	47.6469	2.6823	Centre-Val de Loire	FR	1077
+Saint-Baudelle	T	48.2806	-0.6402	Pays de la Loire	FR	1062
+Saint-Boniface	T	46.5001	-75.9826	Quebec	CA	1035
+Saint-Berain-sous-Sanvignes	T	46.7068	4.2941	Bourgogne-Franche-Comté	FR	1025
+Saint-Brice	T	45.6883	-0.2770	New Aquitaine	FR	1021
+Saint-Broladre	T	48.5868	-1.6568	Bretagne	FR	1020
+Saint-Blimont	T	50.1205	1.5745	Hauts-de-France	FR	980
+Saint-Bômer-les-Forges	T	48.6441	-0.6329	Normandie	FR	976
+Saint-Blaise-du-Buis	T	45.3776	5.5180	Auvergne-Rhône-Alpes	FR	929
+Saint-Blaise	T	43.8216	7.2377	Provence-Alpes-Côte d'Azur	FR	927
+Saint-Barthélemy	T	47.7501	6.5838	Bourgogne-Franche-Comté	FR	926
+Saint-Bénigne	T	46.4391	4.9717	Auvergne-Rhône-Alpes	FR	910
+Saint-Bonnet-sur-Gironde	T	45.3548	-0.6600	New Aquitaine	FR	893
+Saint-Barthélemy	T	44.9997	5.6294	Auvergne-Rhône-Alpes	FR	875
+Saint-Benoît-des-Ondes	T	48.6203	-1.8542	Bretagne	FR	872
+Saint-Bonnet-de-Joux	T	46.4825	4.4383	Bourgogne-Franche-Comté	FR	863
+Saint-Babel	T	45.5969	3.2999	Auvergne-Rhône-Alpes	FR	836
+Saint-Bauzille-de-Montmel	T	43.7697	3.9553	Occitanie	FR	825
+Saint-Bauzille-de-la-Sylve	T	43.6172	3.5463	Occitanie	FR	822
+Saint-Benoît-la-Forêt	T	47.2230	0.3227	Centre-Val de Loire	FR	809
+Saint-Brice	T	48.5676	3.3241	Île-de-France	FR	798
+Saint-Bonnet-Tronçais	T	46.6601	2.6932	Auvergne-Rhône-Alpes	FR	791
+Saint-Benoît-du-Sault	T	46.4404	1.3908	Centre-Val de Loire	FR	770
+Saint-Bonnet-le-Courreau	T	45.6610	3.9451	Auvergne-Rhône-Alpes	FR	764
+Saint-Basile	T	47.3915	-68.2711	New Brunswick	CA	717
+Saint-Barthélemy-le-Plain	T	45.0543	4.7468	Auvergne-Rhône-Alpes	FR	702
+Saint-Bueil	T	45.4767	5.6870	Auvergne-Rhône-Alpes	FR	697
+Saint-Bonnet-de-Rochefort	T	46.1463	3.1383	Auvergne-Rhône-Alpes	FR	666
+Saint Bernice	T	39.7092	-87.5214	Indiana	US	646
+Saint-Benoît	T	45.6949	5.5889	Auvergne-Rhône-Alpes	FR	635
+Saint-Bonnet-du-Gard	T	43.9267	4.5444	Occitanie	FR	631
+Saint-Baudille-de-la-Tour	T	45.7879	5.3403	Auvergne-Rhône-Alpes	FR	612
+Saint-Barthélemy-Lestra	T	45.7182	4.3404	Auvergne-Rhône-Alpes	FR	601
+Saint-Brice-de-Landelles	T	48.5328	-1.1526	Normandie	FR	592
+Saint-Biez-en-Belin	T	47.8220	0.2387	Pays de la Loire	FR	587
+Saint-Bardoux	T	45.0894	4.9749	Auvergne-Rhône-Alpes	FR	584
+Saint-Bernard-de-l'Île-aux-Coudres	T	47.0686	-70.5417	Quebec	CA	576
+Saint-Bonnet-de-Chavagne	T	45.1260	5.2317	Auvergne-Rhône-Alpes	FR	575
+Saint-Barthélemy-de-Séchilienne	T	45.0492	5.8293	Auvergne-Rhône-Alpes	FR	569
+Saint-Beauzély	T	44.1656	2.9579	Occitanie	FR	554
+Saint-Bonnet-de-Bellac	T	46.1686	0.9543	New Aquitaine	FR	537
+Saint-Bernard	T	45.3287	5.9029	Auvergne-Rhône-Alpes	FR	512
+Saint-Bonnet-Briance	T	45.7077	1.4760	New Aquitaine	FR	507
+Saint Bernard	T	10.2833	125.1833	Östra Visayas	PH
+Saint-Bonnette	a	45.2500	1.7667	Corrèze, New Aquitaine	FR
+Étang de Saint-Bonnet	s	46.6533	2.6879	Allier, Auvergne-Rhône-Alpes	FR

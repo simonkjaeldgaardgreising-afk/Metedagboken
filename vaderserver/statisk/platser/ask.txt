@@ -1,0 +1,691 @@
+Askersund	T	58.8786	14.9104	Askersunds kommun	SE	3997
+Askeby	T	58.4062	15.8504	Linköpings kommun	SE	503
+Askersby	T	59.1521	15.4744	Örebro kommun	SE
+Askim	T	57.6395	11.9345	Göteborgs kommun	SE
+Äsköping	T	59.1492	16.0712	Katrineholms kommun	SE
+Askers kommun	T	59.8333	10.4372	Akershus fylke	NO	61906	Asker
+Aşkale	T	39.9208	40.6950	Erzurum	TR	15462
+Askim	T	59.5833	11.1629	Østfold fylke	NO	12482
+Askarovo	T	53.3333	58.5171	Basjkirien	RU	9208
+Askiz	T	53.1313	90.5282	Chakassien	RU	6928
+Ask	T	60.0713	11.0362	Akershus fylke	NO	6890
+Askino	T	56.0878	56.5782	Basjkirien	RU	6866
+Askern	T	53.6164	-1.1524	England	GB	5570
+Askiz	T	53.1372	90.4283	Chakassien	RU	4977
+Askola	T	60.5333	25.6000	Nyland	FI	4515
+Askam in Furness	T	54.1872	-3.2047	England	GB	3274
+Askaniya-Nova	T	46.4541	33.8713	Kherson	UA	2696
+Askis	T	60.2814	24.7836	Nyland	FI	1849	Askisto
+Askyaran	T	39.9391	46.8316	Khojaly	AZ	1639
+Askeriye	T	37.7510	30.3573	Burdur	TR	1480
+Askeaton	T	52.5997	-8.9756	Munster	IE	1137
+Askós	T	40.7495	23.3876	Mellersta Makedonien	GR	1014
+Villnäs	T	60.5667	21.8667	Egentliga Finland	FI	1004	Askainen
+‘Askarī	T	27.4181	52.7517	Bushehr	IR	907
+Aşkale	T	39.7955	43.0342	Ağrı	TR	888
+Askham Bryan	T	53.9288	-1.1614	England	GB	564
+Askham Richard	T	53.9249	-1.1848	England	GB
+Askira	T	10.6509	12.9088	Borno	NG
+Askvoll	T	61.3467	5.0622	Vestland fylke	NO
+Ask-Olovstjärnen	s	61.1338	14.4926	Våmhus, Mora kommun	SE
+Askaken	s	56.8165	13.4445	Lidhult, Ljungby kommun	SE
+Askalångaristjärnen	s	61.1834	15.9412	Alfta, Ovanåkers kommun	SE
+Askarbäcken	a	59.6126	15.7261	Västra Skedvi, Köpings kommun	SE
+Askaremålabäcken	a	56.9885	15.8535	Kråksmåla, Nybro kommun	SE
+Askaremålagyl	s	56.3809	15.0728	Öljehult, Ronneby kommun	SE
+Askarna	s	61.6998	15.9028	Järvsö, Ljusdals kommun	SE
+Askasjoki	a	67.9133	21.3280	Kiruna kommun	SE
+Askasjoki	a	67.9469	20.2297	Kiruna kommun	SE
+Askasjoki	a	68.3802	22.3065	Karesuando, Kiruna kommun	SE
+Askebodasjön	s	56.6250	13.5407	Hinneryd, Markaryds kommun	SE
+Askebäcken	a	58.8567	14.3699	Finnerödja, Laxå kommun	SE
+Askebäcken	a	58.9111	14.6103	Laxå kommun	SE
+Askedamm	s	55.5261	14.0939	Östra Ingelstad, Tomelilla kommun	SE
+Askedrågtjärnet	s	59.6553	12.0762	Järnskog, Eda kommun	SE
+Askegylet	s	56.2682	14.7486	Asarum, Karlshamns kommun	SE
+Asken	s	57.7489	16.7878	Västerviks kommun	SE
+Asken	s	57.7515	16.7363	Loftahammar, Västerviks kommun	SE
+Askeröfjorden	s	58.0862	11.7867	Norum, Stenungsunds kommun	SE
+Askesbäcken	a	58.5264	15.1416	Ask, Motala kommun	SE
+Askesjö	s	59.0929	12.0490	Ärtemark, Bengtsfors kommun	SE
+Askesjö	s	59.1156	12.0706	Torrskog, Bengtsfors kommun	SE
+Askesjön	s	59.1167	12.0833	Västra Götaland	SE
+Askesjön	s	59.7594	12.3403	Köla, Eda kommun	SE
+Askesjön	s	59.8331	11.9591	Skillingmark, Eda kommun	SE
+Askeslättesjön	s	58.5524	11.7970	Hede, Munkedals kommun	SE
+Asketjärnen	s	58.9081	11.6308	Naverstad, Tanums kommun	SE
+Asketjärnen	s	59.4869	11.9105	Holmedal, Årjängs kommun	SE
+Asketjärnen	s	62.8783	17.3210	Viksjö, Härnösands kommun	SE
+Asketjärnet	s	59.8119	12.0972	Köla, Eda kommun	SE
+Asketorpegölen	s	58.2807	15.8446	Grebo, Åtvidabergs kommun	SE
+Askfallsbäcken	a	60.2887	17.6249	Tegelsmora, Tierps kommun	SE
+Askhamnsbäcken	a	60.5811	17.8425	Hållnäs, Tierps kommun	SE
+Askijärvi	s	66.8140	23.7146	Övertorneå kommun	SE
+Askims fjord	s	57.5837	11.8478	Styrsö, Göteborgs kommun	SE
+Askimsviken	s	57.6152	11.9053	Göteborg, Göteborgs kommun	SE
+Askrikefjärden	s	59.3796	18.2468	Lidingö kommun	SE
+Askrikefjärden	s	59.3817	18.2107	Lidingö kommun	SE
+Askristjärnen	s	60.6539	13.5038	Malung, Malung-Sälens kommun	SE
+Asksjön	s	57.5209	12.5040	Hajom, Marks kommun	SE
+Asksjön	s	57.6433	12.3990	Björketorp, Härryda kommun	SE
+Asksjön	s	59.7667	12.3333	Värmland	SE
+Asköbäcken	a	59.5452	16.4643	Västerås-Barkarö, Västerås kommun	SE
+Asköfjärden	s	58.8228	17.6969	Mörkö, Södertälje kommun	SE
+Asköfjärden	s	58.8311	17.6727	Trosa-Vagnhärad, Södertälje kommun	SE
+Asköfjärden	s	59.5172	16.4658	Västerås-Barkarö, Västerås kommun	SE
+Asköfors	a	60.1777	16.1029	Grytnäs, Avesta kommun	SE
+Askösjön	s	60.1738	16.1115	Grytnäs, Avesta kommun	SE
+Aškkasjohka	a	67.9128	21.3284	Kiruna kommun	SE
+Aškkasjohka	a	67.9465	20.2297	Kiruna kommun	SE
+Lill-Åskasjön	s	63.6272	17.8145	Anundsjö, Örnsköldsviks kommun	SE
+Lilla Askakan	s	60.8667	15.7000	Dalarna	SE
+Lilla Askakaren	s	60.8611	15.7059	Enviken, Falu kommun	SE
+Lilla Askaken	s	57.1532	13.1797	Sandvik, Gislaveds kommun	SE
+Lilla Askegylet	s	56.4719	14.7557	Almundsryd, Tingsryds kommun	SE
+Lilla Askgölen	s	58.7182	16.1961	Kvillinge, Norrköpings kommun	SE
+Lilla Äskan	a	60.3000	14.5333	Dalarna	SE
+Lilla Åskaken	s	60.6472	14.5790	Leksand, Leksands kommun	SE
+Norra Åskagstjärn	s	59.7000	14.3667	Värmland	SE
+Norra Åskagstjärnen	s	59.6898	14.3525	Kroppa, Filipstads kommun	SE
+Norra Åskaken	s	60.9833	14.2000	Dalarna	SE
+Stor-Åskasjön	s	63.6161	17.8872	Anundsjö, Örnsköldsviks kommun	SE
+Stora Askakan	s	60.8667	15.7333	Dalarna	SE
+Stora Askakaren	s	60.8635	15.7320	Enviken, Falu kommun	SE
+Stora Askaken	s	57.1633	13.1734	Södra Hestra, Gislaveds kommun	SE
+Stora Askegylet	s	56.4715	14.7601	Almundsryd, Tingsryds kommun	SE
+Stora Askgölen	s	58.7200	16.1921	Simonstorp, Norrköpings kommun	SE
+Stora Åskaken	s	60.6636	14.5716	Leksand, Leksands kommun	SE
+Södra Åskagstjärn	s	59.6833	14.3667	Värmland	SE
+Södra Åskagstjärnen	s	59.6826	14.3766	Kroppa, Filipstads kommun	SE
+Södra Åskaken	s	60.9167	14.2833	Dalarna	SE
+Äskabäck	a	57.0168	14.0471	Dörarp, Ljungby kommun	SE
+Äskan	a	60.2219	14.5021	Säfsnäs, Ludvika kommun	SE
+Äskan	a	60.3081	14.5401	Nås, Vansbro kommun	SE
+Äskan	s	56.3514	15.0655	Öljehult, Ronneby kommun	SE
+Äskan	s	60.2741	14.5034	Nås, Vansbro kommun	SE
+Äskan	s	60.3609	14.5114	Nås, Vansbro kommun	SE
+Äskasjön	s	58.7386	14.3534	Älgarås, Töreboda kommun	SE
+Äskbäcken	a	60.2667	14.5000	Dalarna	SE
+Äskebäck	a	57.0208	15.0614	Dädesjö, Växjö kommun	SE
+Äskebäckasjön	s	56.6036	15.3331	Älmeboda, Tingsryds kommun	SE
+Äskebäcken	a	56.8066	16.0062	Kristvalla, Nybro kommun	SE
+Äskebäcken	a	57.7692	14.6754	Flisby, Nässjö kommun	SE
+Äskebäcken	a	58.1635	13.5189	Marka, Falköpings kommun	SE
+Äskegylet	s	56.3321	14.9194	Ringamåla, Karlshamns kommun	SE
+Äskegylet	s	56.4356	14.5453	Kyrkhult, Olofströms kommun	SE
+Äskegölen	s	56.9819	15.9791	Kråksmåla, Nybro kommun	SE
+Äskegölen	s	57.9218	15.7881	Horn, Kinda kommun	SE
+Äskekärrsvatten	s	58.1347	11.4987	Morlanda, Orust kommun	SE
+Äskekärrsviken	s	58.8089	12.5458	Ånimskog, Åmåls kommun	SE
+Äskerydsgölen	s	58.0597	14.6359	Adelöv, Tranås kommun	SE
+Äskgöl	s	57.7942	16.3130	Hallingeberg, Västerviks kommun	SE
+Äskgöl	s	57.9128	15.7206	Horn, Kinda kommun	SE
+Äskhultesjön	s	57.5674	16.2755	Hjorted, Västerviks kommun	SE
+Äskiln	s	59.7140	15.9807	Gunnilbo, Skinnskattebergs kommun	SE
+Äskjabäcken	a	63.0284	18.2024	Ullånger, Kramfors kommun	SE
+Äsktjärnarna	s	60.2167	14.5167	Dalarna	SE
+Äskåkersvät	s	57.8585	19.0267	Bunge, Gotland kommun	SE
+Äskåsagölen	s	57.2440	13.7179	Kulltorp, Gnosjö kommun	SE
+Åskabäcken	a	63.5976	17.9358	Anundsjö, Örnsköldsviks kommun	SE
+Åskagen	s	60.1184	13.7523	Gustav Adolf, Hagfors kommun	SE
+Åskaken	s	58.4247	12.1104	Frändefors, Vänersborgs kommun	SE
+Åskaken	s	60.5763	14.0607	Järna, Vansbro kommun	SE
+Åskaken	s	60.5953	13.3151	Dalby, Torsby kommun	SE
+Åskapen	s	61.0787	15.0634	Ore, Rättviks kommun	SE
+Åskasjjågåsj	a	67.4016	19.5393	Gällivare kommun	SE
+Åskasjjågåsj	s	67.3955	19.5349	Gällivare kommun	SE
+Åskatjärnen	s	63.6031	17.8947	Anundsjö, Örnsköldsviks kommun	SE
+Åskbäcken	a	59.7523	16.1375	Ramnäs, Surahammars kommun	SE
+Åskebäcken	a	57.9326	14.4029	Ölmstad, Jönköpings kommun	SE
+Åskogsdamm	s	57.2697	14.9830	Bäckaby, Vetlanda kommun	SE
+Åskogsjön	s	57.2778	14.9843	Bäckaby, Vetlanda kommun	SE
+Åskosajaure	s	67.3667	19.4167	Norrbotten	SE
+Åskottån	a	63.2769	14.6930	Ås, Krokoms kommun	SE
+Åskvitan	a	61.8726	12.8150	Idre, Älvdalens kommun	SE
+Åskällen	s	56.6434	15.3870	Ljuder, Lessebo kommun	SE
+Åskärsviken	s	61.4407	17.1913	Enånger, Hudiksvalls kommun	SE
+Askalstjern	s	59.0621	11.6203	Halden, Østfold fylke	NO
+Askanjärvi	s	65.0677	27.8140	Kajanaland	FI
+Askanoja	a	65.4489	28.6178	Koillismaa, Norra Österbotten	FI
+Askanselkä	s	66.5477	27.7543	Itä-Lappi, Lappland	FI
+Askartjørna	s	58.5169	7.8857	Iveland, Agder fylke	NO
+Askdammen	s	60.0637	11.0195	Gjerdrum, Akershus fylke	NO
+Askebekk	a	59.1132	9.0417	Drangedal, Telemark fylke	NO
+Askebekk	a	59.2027	9.1916	Nome, Telemark fylke	NO
+Askebekken	a	58.3820	7.6054	Lindesnes, Agder fylke	NO
+Askebutjønn	s	58.2957	6.8652	Kvinesdal, Agder fylke	NO
+Askedalsbekken	a	59.6207	11.4595	Indre Østfold, Østfold fylke	NO
+Askedalsbekken	a	59.6773	5.2197	Bømlo, Vestland fylke	NO
+Askedalsbekken	a	60.0766	9.5421	Sigdal, Buskerud	NO
+Askedalselva	a	59.3002	9.8424	Larvik, Vestfold fylke	NO
+Askedalstjenn	s	58.6441	9.0395	Tvedestrand, Agder fylke	NO
+Askedalstjønna	s	58.1285	7.7004	Kristiansand, Agder fylke	NO
+Askedalstjørna	s	59.6816	5.2210	Bømlo, Vestland fylke	NO
+Askeelva	a	69.4224	20.1218	Lyngen, Troms fylke	NO
+Askehaugtjernet	s	59.7248	10.7509	Ås, Akershus fylke	NO
+Askekjerrtjenn	s	58.7787	9.0783	Risør, Agder fylke	NO
+Askekråni	a	60.7064	5.5651	Alver, Vestland fylke	NO
+Askelandstjørna	s	60.6499	5.1169	Alver, Vestland fylke	NO
+Askelandsvatnet	s	60.4792	5.4942	Osterøy, Vestland fylke	NO
+Askeleentakanen	s	62.3816	25.7721	Jyväskylä, Mellersta Finland	FI
+Askelitjern	s	60.2572	10.2768	Ringerike, Buskerud	NO
+Askellampi	s	66.0353	28.4429	Itä-Lappi, Lappland	FI
+Askeløken	a	60.0183	9.9527	Modum, Buskerud	NO
+Askemyrbekken	a	60.3374	10.1780	Ringerike, Buskerud	NO
+Askenbekken	a	59.6118	10.2485	Holmestrand, Vestfold fylke	NO
+Askenstrykene	a	59.6234	10.2908	Holmestrand, Vestfold fylke	NO
+Askeren	s	60.1012	10.7490	Oslo	NO
+Askerudbekken	a	60.0094	10.1292	Modum, Buskerud	NO
+Askerødtjern	s	59.5306	10.8811	Våler, Østfold fylke	NO
+Asketjern	s	58.9092	11.6296	Halden, Østfold fylke	NO
+Asketjern	s	59.6638	11.4506	Indre Østfold, Østfold fylke	NO
+Asketjern	s	60.0473	9.8791	Modum, Buskerud	NO
+Asketjern	s	60.1979	9.2955	Sigdal, Buskerud	NO
+Asketjerna	s	60.1100	9.8784	Modum, Buskerud	NO
+Asketjernet	s	58.9968	9.9484	Larvik, Vestfold fylke	NO
+Asketjernet	s	59.3136	11.5878	Aremark, Østfold fylke	NO
+Asketjernmyra	s	60.0467	9.8814	Modum, Buskerud	NO
+Asketjønn	s	59.6911	9.0814	Notodden, Telemark fylke	NO
+Askevannet	s	59.5115	11.4256	Indre Østfold, Østfold fylke	NO
+Askevannet	s	59.8317	10.9004	Oslo	NO
+Askevatnet	s	58.1403	7.1525	Lyngdal, Agder fylke	NO
+Askevatnet	s	60.4861	5.1827	Askøy, Vestland fylke	NO
+Askevatnet	s	69.8776	22.9967	Alta, Finnmark fylke	NO
+Askevatnet,s	s	59.3017	11.5088	Rakkestad, Østfold fylke	NO
+Askeviktjern	s	59.8073	11.8046	Aurskog-Høland, Akershus fylke	NO
+Askeåna	a	58.5078	8.3502	Birkenes, Agder fylke	NO
+Askildsbekken	a	60.3796	11.4981	Nord-Odal, Innlandet fylke	NO
+Askilshustjødn	s	58.3858	6.8735	Flekkefjord, Agder fylke	NO
+Askilsvannet	s	59.6203	10.1679	Holmestrand, Vestfold fylke	NO
+Askinjoki	a	66.1174	28.9594	Koillismaa, Norra Österbotten	FI
+Askjavikelvi	a	61.3329	7.0707	Luster, Vestland fylke	NO
+Askjellsdalsvatnet	s	60.8864	6.1832	Vaksdal, Vestland fylke	NO
+Askjemvatnet	s	59.2888	10.1896	Sandefjord, Vestfold fylke	NO
+Askjumbekken	a	59.9895	10.0765	Modum, Buskerud	NO
+Askjumbekken	a	60.3835	11.1652	Eidsvoll, Akershus fylke	NO
+Askjumtjernet	s	60.3962	10.4481	Gran, Innlandet fylke	NO
+Asklipinós Potamós	a	36.0397	27.9451	South Aegean	GR
+Asklundvatnet	s	63.5878	10.7292	Frosta, Trøndelag fylke	NO
+Askolan Kanava	a	62.3327	27.9204	Varkaus, Landskapet Norra Savolax	FI
+Askortjenn	s	58.4053	8.3094	Birkenes, Agder fylke	NO
+Askosnvatnet	s	59.6927	5.2044	Bømlo, Vestland fylke	NO
+Askottjønna	s	59.1108	8.5854	Nissedal, Telemark fylke	NO
+Asktjern	s	59.7796	9.7807	Øvre Eiker, Buskerud	NO
+Asktjern	s	60.1730	10.0366	Ringerike, Buskerud	NO
+Askvatnet	s	61.3815	5.0631	Askvoll, Vestland fylke	NO
+Askvikbekken	a	60.6575	10.3028	Søndre Land, Innlandet fylke	NO
+Askvikstemmen	s	59.3864	5.9653	Suldal, Rogaland fylke	NO
+Askvollbekken	a	61.0257	11.5103	Elverum, Innlandet fylke	NO
+Aškasjavri	s	68.9858	23.6773	Kautokeino, Finnmark fylke	NO
+Aškasjavri	s	69.1647	22.2457	Nordreisa, Troms fylke	NO
+Aškasjavri	s	69.3549	23.6579	Kautokeino, Finnmark fylke	NO
+Aškasjåkka	a	68.9685	24.0075	Kautokeino, Finnmark fylke	NO
+Aškasjåkka	a	68.9903	24.7334	Kautokeino, Finnmark fylke	NO
+Aškasjåkka	a	69.3854	23.6289	Kautokeino, Finnmark fylke	NO
+Aškkasjogaš	a	69.4240	24.9169	Karasjok, Finnmark fylke	NO
+Aškkasjohjávri	s	69.7782	27.8684	Pohjois-Lappi, Lappland	FI
+Aškkasjohka	a	69.0905	25.5461	Karasjok, Finnmark fylke	NO
+Aškkasjohka	a	69.2032	22.2591	Nordreisa, Troms fylke	NO
+Aškkasjohka	a	69.6460	27.0796	Pohjois-Lappi, Lappland	FI
+Aškkasjohka	a	69.8535	28.0013	Pohjois-Lappi, Lappland	FI
+Aškkasjohláttu	s	69.6483	27.0781	Pohjois-Lappi, Lappland	FI
+Aškkasjávrrit	s	70.1960	26.3549	Lebesby, Finnmark fylke	NO
+Áskris Réma	a	38.2708	23.1509	Central Greece	GR
+Åskaljavri	s	68.8330	23.1867	Kautokeino, Finnmark fylke	NO
+Åskjerfjorden	s	60.8898	9.4398	Nord-Aurdal, Innlandet fylke	NO
+Åskjeåa	a	62.4335	8.8566	Sunndal, Møre og Romsdal	NO
+Åskora	a	61.8106	5.6688	Bremanger, Vestland fylke	NO
+Åskorvatnet	s	61.8015	5.6626	Bremanger, Vestland fylke	NO
+Åskåra	s	61.7833	5.6667	Bremanger, Vestland fylke	NO
+Ask	o	55.9645	13.2500	Ask, Svalövs kommun	SE
+Ask	o	56.8837	14.7020	Bergunda, Växjö kommun	SE
+Ask	o	58.5188	15.1337	Ask, Motala kommun	SE
+Ask	o	58.5515	15.9741	Kimstad, Norrköpings kommun	SE
+Ask	o	59.1240	13.0076	Huggenäs, Säffle kommun	SE
+Aska	o	56.2029	13.8704	Norra Sandby, Hässleholms kommun	SE
+Aska	o	57.7958	16.6782	Loftahammar, Västerviks kommun	SE
+Aska	o	58.0856	15.7358	Hägerstad, Kinda kommun	SE
+Aska	o	58.4506	14.9816	Hagebyhöga, Vadstena kommun	SE
+Aska	o	59.0529	17.8049	Sorunda, Nynäshamns kommun	SE
+Aska	o	59.2530	17.4562	Ytterenhörna, Södertälje kommun	SE
+Aska	o	61.3345	15.9243	Alfta, Ovanåkers kommun	SE
+Askagården	o	58.1273	13.7582	Östra Gerum, Tidaholms kommun	SE
+Askamölla	o	55.9714	13.2651	Ask, Svalövs kommun	SE
+Askanäs	o	57.7547	13.2412	Äspered, Borås kommun	SE
+Askarboda	o	59.0974	15.9525	Österåker, Vingåkers kommun	SE
+Askarboda	o	59.4071	15.1555	Axberg, Örebro kommun	SE
+Askarbol	o	58.8558	16.5061	Björkvik, Katrineholms kommun	SE
+Askarbäck	o	60.0345	17.3865	Bälinge, Uppsala kommun	SE
+Askardal	o	59.1721	16.4216	Floda, Katrineholms kommun	SE
+Askare	o	59.3886	16.9017	Vansö, Strängnäs kommun	SE
+Askarebolet	o	56.2904	13.1631	Tåssjö, Ängelholms kommun	SE
+Askareby	o	58.5871	15.0171	Motala kommun	SE
+Askarebygget	o	56.7999	13.2629	Breared, Halmstads kommun	SE
+Askarehuset	o	55.9759	13.6992	Häglinge, Hässleholms kommun	SE
+Askaremåla	o	56.3169	14.9312	Ringamåla, Karlshamns kommun	SE
+Askaremåla	o	56.3199	14.9068	Ringamåla, Karlshamns kommun	SE
+Askaremåla	o	56.3827	15.0746	Öljehult, Ronneby kommun	SE
+Askaremåla	o	56.5747	15.2423	Älmeboda, Tingsryds kommun	SE
+Askaremåla	o	56.7000	15.4167	Lessebo kommun	SE
+Askaremåla	o	56.8883	16.2518	Ryssby, Kalmar kommun	SE
+Askaremåla	o	56.9922	15.8534	Kråksmåla, Nybro kommun	SE
+Askaremåla	o	57.4833	16.6333	Oskarshamns kommun	SE
+Askaremålen	o	58.0595	14.6939	Adelöv, Tranås kommun	SE
+Askaremålen	o	58.1786	14.9708	Ekeby, Boxholms kommun	SE
+Askarevadet	o	58.1510	15.1292	Åsbo, Boxholms kommun	SE
+Askarp	o	57.3308	15.5096	Stenberga, Vetlanda kommun	SE
+Askarp	o	57.9563	14.4272	Gränna, Jönköpings kommun	SE
+Askarshäll	o	59.3863	16.3479	Råby-Rekarne, Eskilstuna kommun	SE
+Askartorp	o	59.0031	17.1569	Björnlunda, Gnesta kommun	SE
+Askartorp	o	59.6030	15.7353	Västra Skedvi, Köpings kommun	SE
+Askarvik	o	59.2764	18.3794	Ingarö, Värmdö kommun	SE
+Askatorpet	o	56.8635	15.0844	Furuby, Växjö kommun	SE
+Aske	o	59.6073	17.6429	Håtuna, Upplands-Bro kommun	SE
+Askebacken	o	58.3146	13.6130	Bolum, Falköpings kommun	SE
+Askeberga	o	56.7406	15.0170	Nöbbele, Växjö kommun	SE
+Askeberga	o	58.5803	13.9882	Vad, Skövde kommun	SE
+Askeberget	o	58.3921	13.5670	Skärv, Skara kommun	SE
+Askebo	o	57.2944	13.4016	Våthult, Gislaveds kommun	SE
+Askeboda	o	56.1787	15.1674	Ronneby kommun	SE
+Askebogården	o	57.9331	13.0567	Molla, Herrljunga kommun	SE
+Askebruket	o	57.6208	15.5942	Hässleby, Eksjö kommun	SE
+Askebäcken	o	57.6007	16.4032	Hjorted, Västerviks kommun	SE
+Askebäcken	o	58.0650	13.3861	Grolanda, Falköpings kommun	SE
+Askebäckshult	o	57.5987	16.4146	Hjorted, Västerviks kommun	SE
+Askedal	o	57.0834	14.4713	Slätthög, Alvesta kommun	SE
+Askedal	o	58.2069	16.5210	Ringarum, Valdemarsviks kommun	SE
+Askedalen	o	57.5981	12.3063	Sätila, Marks kommun	SE
+Askedalen	o	58.6434	12.6290	Grinstad, Melleruds kommun	SE
+Askedalen	o	59.0178	12.6590	Tösse, Åmåls kommun	SE
+Askedalen	o	59.1956	13.0467	Bro, Säffle kommun	SE
+Askedraget	o	58.3512	12.2466	Vänersborg, Vänersborgs kommun	SE
+Askedraget	o	58.5519	11.9178	Färgelanda kommun	SE
+Askegården	o	55.4848	14.2849	Östra Nöbbelöv, Simrishamns kommun	SE
+Askegården	o	58.0084	16.5802	Västra Ed, Västerviks kommun	SE
+Askegården	o	58.3523	15.0754	Högby, Mjölby kommun	SE
+Askegården	o	58.3948	15.1407	Allhelgona, Mjölby kommun	SE
+Askegården	o	58.4565	14.9749	Hagebyhöga, Vadstena kommun	SE
+Askegården	o	58.4659	15.5161	Vreta kloster, Linköpings kommun	SE
+Askeklåvorna	o	58.6446	11.5034	Kville, Tanums kommun	SE
+Askekärr	o	58.5368	11.3245	Svenneby, Tanums kommun	SE
+Askekärret	o	57.8375	11.9208	Säve, Göteborgs kommun	SE
+Askekärret	o	58.1095	11.8525	Ödsmål, Stenungsunds kommun	SE
+Askelid	o	57.1597	15.0591	Sjösås, Växjö kommun	SE
+Askelid	o	58.4180	12.2134	Frändefors, Vänersborgs kommun	SE
+Askelund	o	56.5042	15.6756	Vissefjärda, Emmaboda kommun	SE
+Askelund	o	56.5044	15.1318	Södra Sandsjö, Tingsryds kommun	SE
+Askelund	o	56.6461	14.7165	Kalvsvik, Växjö kommun	SE
+Askelund	o	58.4766	13.8461	Säter, Skövde kommun	SE
+Askelund	o	58.7186	14.1112	Töreboda kommun	SE
+Askelunda	o	56.4343	15.8620	Gullabo, Torsås kommun	SE
+Askelunda	o	56.9851	16.8240	Alböke, Borgholms kommun	SE
+Askemossen	o	58.8232	14.0683	Lyrestad, Mariestads kommun	SE
+Askemyr	o	59.0391	11.2155	Hogdal, Strömstads kommun	SE
+Askemyren	o	58.3187	11.6061	Bokenäs, Uddevalla kommun	SE
+Askemyren	o	58.6457	12.6375	Grinstad, Melleruds kommun	SE
+Asken	o	56.8260	16.1735	Åby, Kalmar kommun	SE
+Asken	o	58.6780	11.2652	Tanum, Tanums kommun	SE
+Askenberg	o	56.9625	15.0421	Dädesjö, Växjö kommun	SE
+Askenstorp	o	58.2632	14.2155	Norra Fågelås, Hjo kommun	SE
+Askenäs	o	56.6113	13.8889	Göteryd, Älmhults kommun	SE
+Askenäs	o	57.0071	15.1956	Dädesjö, Växjö kommun	SE
+Asker	o	59.1500	15.4667	Örebro kommun	SE
+Asker	o	59.4644	17.7252	Kungsängen, Upplands-Bro kommun	SE
+Askerkärret	o	59.2977	14.3812	Degerfors kommun	SE
+Askers	o	61.2136	17.0901	Söderala, Söderhamns kommun	SE
+Askersby	o	59.7969	13.2120	Sunne kommun	SE
+Askersred	o	57.5232	12.5330	Hajom, Marks kommun	SE
+Askersredsnabb	o	57.5225	12.5119	Hajom, Marks kommun	SE
+Askerstorp	o	58.7774	14.7902	Hammar, Askersunds kommun	SE
+Askersund	o	58.7151	16.2592	Kvillinge, Norrköpings kommun	SE
+Askersund	o	58.8790	14.8543	Askersund, Askersunds kommun	SE
+Askersund	o	58.8984	16.3068	Stora Malm, Katrineholms kommun	SE
+Askersund	o	60.0380	17.3394	Skuttunge, Uppsala kommun	SE
+Askersundsby	o	58.8889	14.8915	Askersund, Askersunds kommun	SE
+Askerud	o	59.0591	13.1607	Botilsäter, Säffle kommun	SE
+Askerud	o	59.8872	13.1539	Sunne kommun	SE
+Askerudssätter	o	59.9125	13.2660	Sunne kommun	SE
+Askerum	o	57.9063	16.6395	Loftahammar, Västerviks kommun	SE
+Askeryd	o	57.2305	15.8026	Fågelfors, Högsby kommun	SE
+Askeryd	o	57.8062	15.0053	Askeryd, Aneby kommun	SE
+Askeryds kyrkby	o	57.7989	14.9885	Askeryd, Aneby kommun	SE
+Askeröd	o	55.7574	13.5988	Västerstad, Hörby kommun	SE
+Askeröd	o	58.2531	12.1959	Hjärtum, Lilla Edets kommun	SE
+Askeröd	o	58.6281	11.4956	Kville, Tanums kommun	SE
+Askerödshuset	o	55.7025	13.6230	Öved, Sjöbo kommun	SE
+Askesby	o	57.7921	11.8764	Säve, Göteborgs kommun	SE
+Askesby Högen	o	57.7955	11.8779	Säve, Göteborgs kommun	SE
+Askeslätt	o	58.5628	11.8024	Hede, Munkedals kommun	SE
+Askesta	o	61.2480	16.9992	Söderala, Söderhamns kommun	SE
+Askesta	o	61.2718	16.9938	Söderala, Söderhamns kommun	SE
+Askestorp	o	58.4003	13.9141	Forsby, Skövde kommun	SE
+Askestorpa kvarn	o	58.3991	13.9047	Forsby, Skövde kommun	SE
+Askesum	o	58.3657	16.5976	Skällvik, Söderköpings kommun	SE
+Askesum	o	58.3670	16.5713	Börrum, Söderköpings kommun	SE
+Asketorp	o	58.7891	13.9768	Enåsa, Mariestads kommun	SE
+Asketorp	o	58.8689	15.7119	Regna, Finspångs kommun	SE
+Asketveten	o	58.8752	12.2345	Ödskölt, Bengtsfors kommun	SE
+Askeviken	o	58.9099	11.1659	Tjärnö, Strömstads kommun	SE
+Askeviken	o	59.0151	11.2323	Hogdal, Strömstads kommun	SE
+Askeviksbadet	o	58.8850	13.9509	Lyrestad, Mariestads kommun	SE
+Askfall	o	60.2897	17.6122	Tierp, Tierps kommun	SE
+Askgården	o	56.3488	12.7844	Förslöv, Båstads kommun	SE
+Askhagen	o	59.3866	13.0800	Grums kommun	SE
+Askhill	o	55.7485	13.5887	Västerstad, Hörby kommun	SE
+Askholm	o	60.4993	17.7297	Österlövsta, Tierps kommun	SE
+Askholmen	o	57.6984	14.4890	Forserum, Nässjö kommun	SE
+Askholmen	o	59.5089	16.5170	Rytterne, Västerås kommun	SE
+Askholmen	o	60.1543	18.4916	Harg, Östhammars kommun	SE
+Askhult	o	56.9909	12.3937	Morup, Falkenbergs kommun	SE
+Askhult	o	59.2852	13.5049	Hammarö kommun	SE
+Askhyttan	o	58.9215	15.8287	Skedevi, Finspångs kommun	SE
+Askimstorpet	o	57.9298	12.1389	Starrkärr, Ale kommun	SE
+Askjum	o	58.2384	12.7588	Malma, Essunga kommun	SE
+Askkilen	o	59.3831	18.7785	Möja, Värmdö kommun	SE
+Asklanda	o	57.8151	12.9938	Fristad, Borås kommun	SE
+Asklanda	o	57.9904	12.9249	Asklanda, Vårgårda kommun	SE
+Asklanda kvarn	o	58.0028	12.9149	Kvinnestad, Vårgårda kommun	SE
+Asklanda kvarn	o	58.0040	12.9435	Asklanda, Vårgårda kommun	SE
+Askliden	o	55.3900	13.2871	Simlinge, Trelleborgs kommun	SE
+Askliden	o	55.4933	13.5042	Skurup, Skurups kommun	SE
+Askliden	o	55.6884	13.7887	Vollsjö, Sjöbo kommun	SE
+Asklunda	o	55.4030	13.2125	Gylle, Trelleborgs kommun	SE
+Asklunda	o	55.4775	13.0300	Eskilstorp, Vellinge kommun	SE
+Asklunda	o	55.6466	13.7720	Tolånga, Sjöbo kommun	SE
+Asklunda	o	55.8002	13.1581	Stora Harrie, Kävlinge kommun	SE
+Asklunda	o	59.2304	14.8935	Hidinge, Lekebergs kommun	SE
+Asklunden	o	58.3994	11.3683	Askum, Sotenäs kommun	SE
+Asklundstorp	o	59.3139	15.0281	Tysslinge, Örebro kommun	SE
+Asknäs	o	59.0509	17.8016	Sorunda, Nynäshamns kommun	SE
+Asknäs	o	59.2725	17.7515	Ekerö kommun	SE
+Askome	o	57.0187	12.6762	Askome, Falkenbergs kommun	SE
+Askrike	o	59.3770	18.1701	Lidingö kommun	SE
+Asksjöbacke	o	57.5173	12.5067	Hajom, Marks kommun	SE
+Askskär	o	60.4863	18.3948	Gräsö, Östhammars kommun	SE
+Asksätter	o	58.3154	15.5962	Skeda, Linköpings kommun	SE
+Asksätter	o	58.3337	15.8257	Bankekind, Linköpings kommun	SE
+Asktorp	o	59.6798	15.7507	Hed, Skinnskattebergs kommun	SE
+Asktorpet	o	58.4215	15.8845	Askeby, Linköpings kommun	SE
+Askugnen	o	58.8317	16.8306	Bärbo, Nyköpings kommun	SE
+Askum	o	58.4167	11.3333	Sotenäs kommun	SE
+Askummetorp	o	56.8897	14.7054	Bergunda, Växjö kommun	SE
+Askunga	o	56.3047	15.5396	Fridlevstad, Karlskrona kommun	SE
+Askunnemåla	o	56.5656	15.1964	Linneryd, Tingsryds kommun	SE
+Askustorp	o	56.2544	13.9556	Hästveda, Hässleholms kommun	SE
+Askvik	o	59.0951	18.2826	Österhaninge, Haninge kommun	SE
+Askvreten	o	59.5748	18.5765	Roslags-Kulla, Österåkers kommun	SE
+Askåker	o	57.5493	13.5879	Ljungsarp, Tranemo kommun	SE
+Askåsen	o	57.8901	13.7455	Kölingared, Ulricehamns kommun	SE
+Askö	o	59.1364	16.0005	Österåker, Vingåkers kommun	SE
+Askö	o	59.5353	16.4803	Västerås-Barkarö, Västerås kommun	SE
+Askö	o	60.1745	16.1129	Grytnäs, Avesta kommun	SE
+Asköberg	o	60.1717	16.0986	Grytnäs, Avesta kommun	SE
+Asköborg	o	59.1411	15.9971	Österåker, Vingåkers kommun	SE
+Askölund	o	59.1312	15.9995	Österåker, Vingåkers kommun	SE
+Askön	o	60.2470	18.3254	Börstil, Östhammars kommun	SE
+Askötorp	o	58.8077	17.6772	Trosa-Vagnhärad, Trosa kommun	SE
+Lilla Aska	o	58.3686	15.5656	Slaka, Linköpings kommun	SE
+Lilla Askefällan	o	58.1353	15.3924	Ulrika, Linköpings kommun	SE
+Lilla Askeröd	o	55.6015	13.9069	Vanstad, Sjöbo kommun	SE
+Lilla Askrännilen	o	59.3126	16.8752	Härad, Strängnäs kommun	SE
+Lilla Askum	o	58.4169	11.3387	Askum, Sotenäs kommun	SE
+Lilla Askö	o	57.9814	16.7451	Loftahammar, Västerviks kommun	SE
+Lilla Äskedal	o	59.3259	16.0543	Västermo, Eskilstuna kommun	SE
+Lilla Äskedalen	o	59.3241	16.1895	Öja, Eskilstuna kommun	SE
+Lilla Äskered	o	56.8181	12.6800	Eftra, Falkenbergs kommun	SE
+Lilla Äskås	o	57.1680	15.0491	Sjösås, Växjö kommun	SE
+Lilla Äskås	o	57.5562	14.7840	Norra Sandsjö, Nässjö kommun	SE
+Nedre Askåker	o	57.5464	13.5888	Ljungsarp, Tranemo kommun	SE
+Norra Ask	o	59.3888	13.0795	Grums kommun	SE
+Norra Askaremåla	o	56.6938	15.4010	Ljuder, Lessebo kommun	SE
+Norra Askaremåla	o	56.6952	15.4269	Algutsboda, Emmaboda kommun	SE
+Norra Askö	o	58.8236	17.6406	Trosa-Vagnhärad, Trosa kommun	SE
+Norra Äskedalen	o	58.8420	16.4456	Björkvik, Katrineholms kommun	SE
+Norra Äskekärr	o	58.1157	12.6817	Magra, Alingsås kommun	SE
+Norra Äskeryd	o	57.0245	13.1415	Långaryd, Hylte kommun	SE
+Stora  Askö	o	57.9879	16.7605	Loftahammar, Västerviks kommun	SE
+Stora Aska	o	58.3755	15.5874	Slaka, Linköpings kommun	SE
+Stora Askefällan	o	58.1349	15.3962	Ulrika, Linköpings kommun	SE
+Stora Askeröd	o	55.6017	13.8891	Vanstad, Sjöbo kommun	SE
+Stora Askrännilen	o	59.3082	16.8780	Härad, Strängnäs kommun	SE
+Stora Askum	o	58.4229	11.3363	Askum, Sotenäs kommun	SE
+Stora Askö	o	57.9881	16.7588	Loftahammar, Västerviks kommun	SE
+Stora Äskedal	o	59.3263	16.0657	Västermo, Eskilstuna kommun	SE
+Stora Äskedalen	o	59.3235	16.1946	Öja, Eskilstuna kommun	SE
+Stora Äskered	o	56.8132	12.6730	Steninge, Halmstads kommun	SE
+Stora Äskås	o	57.1713	15.0571	Sjösås, Växjö kommun	SE
+Stora Äskås	o	57.5485	14.7832	Norra Sandsjö, Nässjö kommun	SE
+Södra Ask	o	59.3867	13.0958	Grums kommun	SE
+Södra Askaremåla	o	56.6792	15.4241	Algutsboda, Emmaboda kommun	SE
+Södra Askö	o	58.8108	17.6748	Trosa-Vagnhärad, Trosa kommun	SE
+Södra Äskeryd	o	57.0199	13.1359	Långaryd, Hylte kommun	SE
+Äskabygget	o	56.4852	13.1882	Ränneslöv, Laholms kommun	SE
+Äskan	o	56.3327	15.1874	Backaryd, Ronneby kommun	SE
+Äskatorp	o	55.9496	12.8954	Härslöv, Landskrona kommun	SE
+Äskatorp	o	57.4317	12.1318	Fjärås, Kungsbacka kommun	SE
+Äskdalen	o	58.2803	16.5437	Ringarum, Valdemarsviks kommun	SE
+Äskebacka	o	57.4837	12.3022	Fjärås, Kungsbacka kommun	SE
+Äskebacka	o	58.3452	11.6320	Skredsvik, Uddevalla kommun	SE
+Äskeberga	o	56.2982	13.8842	Hästveda, Hässleholms kommun	SE
+Äskeberga	o	58.6017	14.9705	Motala kommun	SE
+Äskebo	o	57.0371	13.1956	Långaryd, Hylte kommun	SE
+Äskebo	o	57.3665	12.5613	Öxnevalla, Marks kommun	SE
+Äskebol	o	59.5126	13.2101	Frykerud, Kils kommun	SE
+Äskebron	o	58.5124	14.3349	Ransberg, Tibro kommun	SE
+Äskebråten	o	57.8034	13.9574	Bottnaryd, Jönköpings kommun	SE
+Äskebäck	o	56.6153	15.3383	Älmeboda, Lessebo kommun	SE
+Äskebäck	o	56.8943	14.9214	Gårdsby, Växjö kommun	SE
+Äskebäck	o	56.9151	15.9630	Bäckebo, Nybro kommun	SE
+Äskebäck	o	57.1562	15.6141	Fagerhult, Högsby kommun	SE
+Äskebäck	o	57.2239	16.0768	Högsby kommun	SE
+Äskebäck	o	57.9421	15.6398	Kisa, Kinda kommun	SE
+Äskebäck	o	58.0312	14.7068	Adelöv, Tranås kommun	SE
+Äskebäck	o	58.6315	14.9492	Västra Ny, Motala kommun	SE
+Äskebäcken	o	57.7992	15.9769	Locknevi, Vimmerby kommun	SE
+Äskebäcken	o	58.3241	15.6554	Linköping, Linköpings kommun	SE
+Äskebäcken	o	58.5083	14.3648	Mölltorp, Karlsborgs kommun	SE
+Äskebäcken	o	58.8275	14.7121	Askersund, Askersunds kommun	SE
+Äskebäcksmåla	o	56.4054	16.0355	Torsås kommun	SE
+Äskedal	o	55.5545	13.1769	Skabersjö, Svedala kommun	SE
+Äskedal	o	57.9390	16.7431	Loftahammar, Västerviks kommun	SE
+Äskedalen	o	57.9663	13.9164	Habo kommun	SE
+Äskedalen	o	58.1668	12.4800	Lagmansered, Trollhättan kommun	SE
+Äskedalen	o	58.1695	15.8681	Kättilstad, Kinda kommun	SE
+Äskedalen	o	58.7767	15.6628	Hällestad, Finspångs kommun	SE
+Äskedalen	o	58.7995	16.5347	Björkvik, Katrineholms kommun	SE
+Äskedalen	o	58.9821	15.9901	Västra Vingåker, Vingåkers kommun	SE
+Äskedalen	o	59.2131	17.1098	Åker, Strängnäs kommun	SE
+Äskedalen	o	59.2592	12.2555	Sillerud, Årjängs kommun	SE
+Äskedalskärr	o	59.3490	16.1982	Lista, Eskilstuna kommun	SE
+Äskedraget	o	58.4022	11.9322	Uddevalla kommun	SE
+Äskegärde	o	57.7140	12.4867	Bollebygd, Bollebygds kommun	SE
+Äskekulla	o	56.5970	14.7716	Urshult, Tingsryds kommun	SE
+Äskekärr	o	56.3870	15.7573	Augerum, Karlskrona kommun	SE
+Äskekärr	o	57.2085	14.4878	Hjälmseryd, Sävsjö kommun	SE
+Äskekärr	o	57.4752	12.3819	Tostared, Marks kommun	SE
+Äskekärr	o	57.9369	12.0799	Starrkärr, Ale kommun	SE
+Äskekärr	o	58.1115	12.6719	Magra, Alingsås kommun	SE
+Äskekärr	o	58.1320	11.5236	Tegneby, Orust kommun	SE
+Äskekärr	o	58.4081	12.2434	Frändefors, Vänersborgs kommun	SE
+Äskekärr	o	58.6264	13.5816	Forshem, Götene kommun	SE
+Äskekärr	o	58.7067	14.0368	Bäck, Töreboda kommun	SE
+Äskekärr	o	58.7262	13.8985	Berga, Mariestads kommun	SE
+Äskekärr	o	58.8157	12.5341	Ånimskog, Åmåls kommun	SE
+Äskekärra	o	56.1546	14.4868	Näsum, Bromölla kommun	SE
+Äskekärret	o	56.2448	15.3653	Edestad, Ronneby kommun	SE
+Äskelid	o	58.2129	14.2023	Södra Fågelås, Hjo kommun	SE
+Äskeliden	o	58.4735	13.7786	Berg, Skövde kommun	SE
+Äskeliden	o	58.6113	14.2607	Beateberg, Töreboda kommun	SE
+Äskelund	o	57.2906	14.7608	Hultsjö, Sävsjö kommun	SE
+Äskelund	o	57.7681	14.4089	Lekeryd, Jönköpings kommun	SE
+Äskelunda	o	59.9382	17.4952	Bälinge, Uppsala kommun	SE
+Äskelycke	o	56.3667	15.1425	Backaryd, Ronneby kommun	SE
+Äskemo	o	56.2002	14.6587	Mörrum, Karlshamns kommun	SE
+Äskemålen	o	57.8007	14.3693	Lekeryd, Jönköpings kommun	SE
+Äskemålen	o	58.6098	15.6756	Vånga, Norrköpings kommun	SE
+Äskenäs	o	57.6562	14.8351	Norra Solberga, Nässjö kommun	SE
+Äskerud	o	59.3865	12.2125	Sillerud, Årjängs kommun	SE
+Äskeryd	o	57.0217	13.1373	Långaryd, Hylte kommun	SE
+Äskeryd	o	57.9833	14.9086	Säby, Tranås kommun	SE
+Äskeryd	o	58.0603	14.6447	Adelöv, Tranås kommun	SE
+Äskeråsen	o	58.0631	14.0100	Härja, Tidaholms kommun	SE
+Äskeröd	o	56.0101	13.5577	Norra Rörum, Höörs kommun	SE
+Äskeröd	o	56.3246	14.0949	Glimåkra, Östra Göinge kommun	SE
+Äskeröds boställe	o	55.7864	14.1245	Maglehem, Kristianstads kommun	SE
+Äskes	o	57.4168	18.2548	Sanda, Gotland kommun	SE
+Äskeslätt	o	57.7888	13.3268	Ulricehamn, Ulricehamns kommun	SE
+Äskestock	o	57.6112	16.6083	Västrum, Västerviks kommun	SE
+Äskestock	o	57.6622	16.6061	Västrum, Västerviks kommun	SE
+Äskesätra	o	58.7404	15.6682	Hällestad, Finspångs kommun	SE
+Äsketan	o	59.1172	12.7593	Åmål, Säffle kommun	SE
+Äsketan	o	59.3004	12.7479	Gillberga, Säffle kommun	SE
+Äsketorp	o	56.1842	15.4786	Förkärla, Ronneby kommun	SE
+Äsketorp	o	56.2391	15.4269	Hjortsberga, Ronneby kommun	SE
+Äsketorp	o	57.1345	14.5485	Aneboda, Växjö kommun	SE
+Äsketorp	o	58.0156	16.2660	Överum, Västerviks kommun	SE
+Äsketorpet	o	58.0514	16.5427	Västra Ed, Västerviks kommun	SE
+Äskfälterud	o	59.1205	12.7771	Tveta, Säffle kommun	SE
+Äskhult	o	57.0421	12.9701	Drängsered, Hylte kommun	SE
+Äskhult	o	57.4262	12.2852	Förlanda, Kungsbacka kommun	SE
+Äskhult	o	57.6287	14.8223	Norra Solberga, Nässjö kommun	SE
+Äskhult	o	57.6315	12.9717	Kinnarumma, Borås kommun	SE
+Äskhult	o	57.8759	14.0559	Habo kommun	SE
+Äskilt	o	56.7875	13.3021	Breared, Halmstads kommun	SE
+Äskja	o	63.0184	18.1906	Ullånger, Kramfors kommun	SE
+Äskya	o	56.5641	14.1763	Stenbrohult, Älmhults kommun	SE
+Äskås	o	57.1438	14.5564	Aneboda, Växjö kommun	SE
+Äskås	o	57.1667	15.0500	Växjö kommun	SE
+Äskås	o	57.2374	13.1059	Kalv, Svenljunga kommun	SE
+Äskås	o	57.5164	15.0075	Vetlanda kommun	SE
+Äskåsen	o	61.0761	14.9819	Orsa kommun	SE
+Äskåslund	o	57.1325	14.5550	Aneboda, Växjö kommun	SE
+Åskafällamåla	o	56.4731	15.2652	Älmeboda, Tingsryds kommun	SE
+Åskagen	o	59.6968	14.3694	Kroppa, Filipstads kommun	SE
+Åskagen	o	60.1193	13.7726	Gustav Adolf, Hagfors kommun	SE
+Åskagsberg	o	60.2853	12.5166	Östmark, Torsby kommun	SE
+Åskakbodarna	o	60.6697	14.5956	Leksand, Leksands kommun	SE
+Åskakehagen	o	58.4213	12.0962	Lane-Ryr, Uddevalla kommun	SE
+Åskatan	o	66.0927	22.9149	Töre, Kalix kommun	SE
+Åskebro	o	59.5740	16.3084	Säby, Hallstahammars kommun	SE
+Åskefälla	o	56.5056	15.2511	Älmeboda, Tingsryds kommun	SE
+Åskefällalund	o	56.4766	15.2622	Älmeboda, Tingsryds kommun	SE
+Åskesta	o	59.5166	16.0945	Munktorp, Köpings kommun	SE
+Åskesvedjan	o	57.8079	12.9558	Fristad, Borås kommun	SE
+Åskilje	o	64.9036	17.8619	Stensele, Storumans kommun	SE
+Åskiljeby	o	64.9086	17.8294	Stensele, Storumans kommun	SE
+Åskillnan	o	58.8060	14.8358	Askersund, Askersunds kommun	SE
+Åskloster	o	57.2161	12.2040	Värö, Varbergs kommun	SE
+Åskog	o	56.7926	13.5680	Odensjö, Ljungby kommun	SE
+Åskog	o	57.2720	14.9837	Bäckaby, Vetlanda kommun	SE
+Åskog	o	58.3997	16.4381	Mogata, Söderköpings kommun	SE
+Åskog	o	59.2611	12.5482	Långserud, Säffle kommun	SE
+Åskogen	o	65.9290	21.7909	Överluleå, Bodens kommun	SE
+Åskogkvarn	o	57.2697	14.9817	Bäckaby, Vetlanda kommun	SE
+Åskogsbråten	o	59.2632	12.5367	Långserud, Säffle kommun	SE
+Åskogsängen	o	59.2467	12.5427	Långserud, Säffle kommun	SE
+Åskojan	o	62.3691	13.6483	Hede, Härjedalens kommun	SE
+Åskott	o	63.2801	14.6903	Ås, Krokoms kommun	SE
+Åskskalla	o	58.2826	11.7629	Torp, Orust kommun	SE
+Åskullen	o	59.3339	14.5744	Karlskoga kommun	SE
+Åskällan	o	59.9566	13.6326	Norra Råda, Hagfors kommun	SE
+Åskärr	o	57.3009	12.1751	Stråvalla, Varbergs kommun	SE
+Åskärr	o	59.2827	16.8952	Länna, Strängnäs kommun	SE
+Åskärret	o	58.8543	14.2519	Hova, Gullspångs kommun	SE
+Åskögle	o	57.4174	16.0428	Kristdala, Oskarshamns kommun	SE
+Östra Askugnen	o	58.8329	16.8350	Bärbo, Nyköpings kommun	SE
+Östra Äskekärr	o	58.1130	12.6815	Magra, Alingsås kommun	SE
+Övre Askåker	o	57.5505	13.5889	Ljungsarp, Tranemo kommun	SE
+Övre Åskog	o	58.3934	16.4484	Mogata, Söderköpings kommun	SE
+Ask	o	56.0311	10.1259	Aarhus Kommune, Mittjylland	DK
+Ask	o	60.1354	10.1680	Ringerike, Buskerud	NO
+Ask	o	60.4787	5.2133	Askøy, Vestland fylke	NO
+Ask	o	61.3500	5.1000	Askvoll, Vestland fylke	NO
+Aska	o	67.2894	26.6969	Pohjois-Lappi, Lappland	FI
+Askainen	o	60.6167	22.3348	Turku, Egentliga Finland	FI
+Askala	o	60.4879	22.6875	Turku, Egentliga Finland	FI
+Askankylä	o	65.0500	27.7667	Kehys-Kainuu, Kajanaland	FI
+Askanmäki	o	65.0520	27.7721	Kehys-Kainuu, Kajanaland	FI
+Askeby	o	54.9239	12.1771	Vordingborg Kommune, Själland	DK
+Askeby	o	55.5153	10.2164	Nordfyns Kommune, Syddanmark	DK
+Askedalen	o	58.2594	7.9532	Vennesla, Agder fylke	NO
+Askedalen	o	59.0287	9.8523	Larvik, Vestfold fylke	NO
+Askeland	o	60.4667	5.4667	Osterøy, Vestland fylke	NO
+Askeland	o	60.6456	5.1264	Alver, Vestland fylke	NO
+Askeland	o	60.6602	5.4302	Alver, Vestland fylke	NO
+Askenga	o	59.8721	10.4796	Asker, Akershus fylke	NO
+Askgrenda	o	59.8122	10.2026	Lier, Buskerud	NO
+Askholtbakken	o	59.6648	10.1997	Holmestrand, Vestfold fylke	NO
+Askildrup	o	56.3930	10.0634	Randers Kommune, Mittjylland	DK
+Askildrup	o	56.8693	9.9835	Rebild Kommune, Nordjylland	DK
+Askilt	o	59.4333	9.1333	Midt-Telemark, Telemark fylke	NO
+Askim	o	59.4167	10.3399	Horten, Vestfold fylke	NO
+Askim	o	60.4000	10.4500	Gran, Innlandet fylke	NO
+Askjem	o	63.5074	9.9964	Indre Fosen, Trøndelag fylke	NO
+Askkroken	o	60.0659	10.9118	Nittedal, Akershus fylke	NO
+Askland	o	58.8726	8.3019	Åmli, Agder fylke	NO
+Asklev	o	56.0921	9.4697	Silkeborg Kommune, Mittjylland	DK
+Askola	o	60.2372	23.8873	Helsinki sub-region, Nyland	FI
+Askola	o	60.9595	27.8114	Lappeenranta, Södra Karelen	FI
+Askola	o	61.2728	22.2828	Pori, Satakunta	FI
+Askolanmäki	o	60.8939	27.9205	Lappeenranta, Södra Karelen	FI
+Askosberget	o	60.3500	12.5167	Grue, Innlandet fylke	NO
+Askov	o	55.4706	9.0975	Vejen Kommune, Syddanmark	DK
+Askov	o	56.1896	8.5800	Herning Kommune, Mittjylland	DK
+Askov Huse	o	55.1866	11.9242	Næstved Kommune, Själland	DK
+Askskär	o	59.9039	23.0283	Raaseporin, Nyland	FI
+Askvik	o	59.2167	6.1333	Hjelmeland, Rogaland fylke	NO
+Askvik	o	60.1772	5.3808	Bjørnafjorden, Vestland fylke	NO
+Askvika	o	59.3833	5.9500	Suldal, Rogaland fylke	NO
+Askvåg	o	62.9833	7.0833	Hustadvika, Møre og Romsdal	NO
+Askø	o	54.7500	11.3000	Lolland Kommune, Själland	DK
+Askø By	o	54.8980	11.4921	Lolland Kommune, Själland	DK
+Åskal	o	68.8392	23.1846	Kautokeino, Finnmark fylke	NO
+Åskollen	o	59.7186	10.2597	Drammen, Buskerud	NO
+Askbukten	v	57.5206	16.7453	Misterhult, Oskarshamns kommun	SE
+Asken	v	57.7597	16.7418	Loftahammar, Västerviks kommun	SE
+Askepellaviken	v	57.9974	14.4929	Gränna, Jönköpings kommun	SE
+Askerö sund	v	58.0953	11.7565	Valla, Tjörns kommun	SE
+Askeröfjorden	v	58.0856	11.7910	Norum, Stenungsunds kommun	SE
+Asketunnan	v	57.3670	11.9875	Onsala, Kungsbacka kommun	SE
+Askfatet	v	59.1370	18.4014	Dalarö, Haninge kommun	SE
+Askfatshamnen	v	59.1356	18.4017	Dalarö, Haninge kommun	SE
+Askfladen	v	59.5592	18.6926	Ljusterö, Österåkers kommun	SE
+Askfladen	v	59.6382	18.8351	Länna, Norrtälje kommun	SE
+Askfladen	v	59.8196	19.0434	Björkö-Arholma, Norrtälje kommun	SE
+Askhamnsviken	v	60.5830	17.8412	Hållnäs, Tierps kommun	SE
+Askholmsviken	v	60.1574	18.5008	Harg, Östhammars kommun	SE
+Askims fjord	v	57.5636	11.8885	Askim, Göteborgs kommun	SE
+Askims fjord	v	57.5860	11.8635	Göteborg, Göteborgs kommun	SE
+Askimsviken	v	57.6022	11.9006	Askim, Göteborgs kommun	SE
+Askimsviken	v	57.6228	11.9216	Askim, Göteborgs kommun	SE
+Askkilen	v	59.4117	18.6983	Värmdö kommun	SE
+Askkjusan	v	59.2192	18.7820	Nämdö, Värmdö kommun	SE
+Askkjusen	v	59.2096	18.7894	Nämdö, Värmdö kommun	SE
+Askladviken	v	58.8148	14.3645	Hova, Gullspångs kommun	SE
+Askrikefjärden	v	59.3834	18.2263	Östra Ryd, Vaxholms kommun	SE
+Askskärsfjärden	v	60.4838	18.3835	Gräsö, Östhammars kommun	SE
+Asksundet	v	59.7693	19.0377	Rådmansö, Norrtälje kommun	SE
+Askvarpet	v	59.1498	18.6917	Nämdö, Värmdö kommun	SE
+Askvarpet	v	59.1620	18.7023	Nämdö, Värmdö kommun	SE
+Askvarpet	v	59.6355	18.8401	Länna, Norrtälje kommun	SE
+Askviken	v	56.9615	18.1683	Vamlingbo, Gotland kommun	SE
+Askviken	v	59.0276	18.5548	Ornö, Haninge kommun	SE
+Askviken	v	59.0973	18.2772	Österhaninge, Haninge kommun	SE
+Askviken	v	65.3193	21.6015	Piteå kommun	SE
+Asköfjärden	v	59.5152	16.4810	Rytterne, Västerås kommun	SE
+Askörsundet	v	60.4569	18.1422	Hållnäs, Tierps kommun	SE
+Askösundet	v	57.9847	16.7533	Loftahammar, Västerviks kommun	SE
+Lilla Askkilen	v	59.3665	18.8111	Möja, Värmdö kommun	SE
+Stora Askkilen	v	59.3691	18.8105	Möja, Värmdö kommun	SE
+Äskebäckeviken	v	58.6293	14.9407	Västra Ny, Motala kommun	SE
+Äskedal	v	57.5346	16.7453	Misterhult, Oskarshamns kommun	SE
+Äskekärrsviken	v	58.8108	12.5450	Ånimskog, Åmåls kommun	SE
+Äskeviken	v	58.8867	14.0098	Lyrestad, Mariestads kommun	SE
+Äskkilen	v	58.1285	16.8261	Gryt, Valdemarsviks kommun	SE
+Äskviken	v	58.1763	16.1359	Gärdserum, Åtvidabergs kommun	SE
+Äskviken	v	58.1837	16.0420	Åtvid, Åtvidabergs kommun	SE
+Äsköviken	v	58.1617	15.6829	Tjärstad, Kinda kommun	SE
+Åskagviken	v	60.1221	13.7633	Gustav Adolf, Hagfors kommun	SE
+Åskgropen	v	59.1670	18.6312	Nämdö, Värmdö kommun	SE
+Åskärrsviken	v	59.8708	18.5339	Edsbro, Norrtälje kommun	SE
+Åskögleviken	v	57.4146	16.0335	Kristdala, Oskarshamns kommun	SE

@@ -1,0 +1,103 @@
+Melati	T	-7.7333	110.3667	Yogyakarta	ID	67090
+Mélagouin	T	7.3648	-7.8045	Montagnes	CI	1534
+Melay	T	47.1833	-0.6943	Pays de la Loire	FR	1517
+Mélapleu	T	7.5479	-7.6520	Montagnes	CI	1388
+Melara	T	45.0642	11.2012	Veneto	IT	1294
+Melano	T	45.9220	8.9843	Ticino	CH	1133
+La Melada	T	22.4754	-100.9691	San Luis Potosí	MX	960
+Melay	T	46.2167	4.0333	Bourgogne-Franche-Comté	FR	832
+Mélamare	T	49.5369	0.4551	Normandie	FR	759
+Melazzo	T	44.6439	8.4250	Piedmont	IT	276
+Meládeia	T	34.9882	32.5067	Eparchía Páfou	CY	20
+Melahayu	T	-7.0260	108.8269	Jawa Tengah	ID
+Melahue	T	-9.7522	124.4100	East Nusa Tenggara	ID
+Melan	T	41.6542	20.4653	Dibër County	AL
+Melati	T	-8.5072	118.6234	West Nusa Tenggara	ID
+Melati	T	-8.5666	118.9275	West Nusa Tenggara	ID
+Melakträsket	s	65.5374	19.8676	Arvidsjaur, Arvidsjaurs kommun	SE
+Mela	a	61.7916	9.1973	Vågå, Innlandet fylke	NO
+Mela	a	62.3268	10.0313	Folldal, Innlandet fylke	NO
+Melabekken	a	62.9464	10.7316	Midtre Gauldal, Trøndelag fylke	NO
+Melabekken	a	64.2322	10.6720	Osen, Trøndelag fylke	NO
+Melach	a	47.2667	11.2500	Tyrolen	AT
+Melaelva	a	63.3155	8.6681	Aure, Møre og Romsdal	NO
+Melaelvi	a	60.9258	7.4910	Aurland, Vestland fylke	NO
+Melajoki	a	61.9413	23.1548	Luoteis-Pirkanmaa, Birkaland	FI
+Melajoki	a	64.3983	27.6432	Kajaani, Kajanaland	FI
+Melajärvi	s	61.6951	23.4511	Tampere, Birkaland	FI
+Melajärvi	s	68.9507	22.0775	Lappland	FI
+Melakko	s	62.4400	30.4640	Joensuu, Norra Karelen	FI
+Melakvísl	a	65.1167	-21.1500	Húnaþing Vestra, Nordväst	IS
+Melalampi	s	62.6128	24.6326	Keuruu, Mellersta Finland	FI
+Melalampi	s	63.1125	30.1189	Pielisen Karjala, Norra Karelen	FI
+Melalampi	s	63.4852	30.3204	Pielisen Karjala, Norra Karelen	FI
+Melalampi	s	64.4779	24.7746	Raahe, Norra Österbotten	FI
+Melalampi	s	66.1933	29.6056	Koillismaa, Norra Österbotten	FI
+Melalampi	s	66.3179	29.2537	Koillismaa, Norra Österbotten	FI
+Melalampi	s	67.3877	26.7054	Lappland	FI
+Melamalampi	s	61.5245	27.6393	Mikkeli, Södra Savolax	FI
+Melandgrove	a	60.5514	8.2899	Hol, Buskerud	NO
+Melandsbekken	a	63.3441	9.7930	Orkland, Trøndelag fylke	NO
+Melandsbekken	a	66.0817	13.9247	Hemnes, Nordland fylke	NO
+Melandsgjela	a	61.3123	6.5793	Sogndal, Vestland fylke	NO
+Melandstjødn	s	58.3215	6.7912	Kvinesdal, Agder fylke	NO
+Melandstjørn	s	59.8661	8.5910	Tinn, Telemark fylke	NO
+Melandstjørna	s	58.8981	5.8547	Sandnes, Rogaland fylke	NO
+Melandstjørna	s	59.4939	5.5465	Vindafjord, Rogaland fylke	NO
+Melandsvatnan	s	70.6931	23.6634	Hammerfest, Finnmark fylke	NO
+Melandsvatnet	s	58.3391	6.7959	Kvinesdal, Agder fylke	NO
+Melanen	s	51.5204	4.2891	Noord-Brabant	NL
+Melanen	s	61.9011	28.1220	Savonlinna, Södra Savolax	FI
+Melanen	s	62.6325	27.6220	Varkaus, Landskapet Norra Savolax	FI
+Melangsee	s	52.1608	13.9885	Brandenburg	DE
+Melanka	a	47.6317	30.2877	Odessa oblast	UA
+Melanshtitsa	a	42.6743	22.5265	Pernik	BG
+Melaoja	a	67.3759	26.6196	Pohjois-Lappi, Lappland	FI
+Melapuro	a	62.4520	30.4514	Joensuu, Norra Karelen	FI
+Melapuro	a	62.6073	24.6076	Keuruu, Mellersta Finland	FI
+Melapuro	a	63.4933	30.2966	Pielisen Karjala, Norra Karelen	FI
+Melasjärvi	s	62.0257	24.5659	Ylä-Pirkanmaa, Birkaland	FI
+Melautjernet	s	59.0343	9.9387	Larvik, Vestfold fylke	NO
+Melavatn	s	64.4167	-22.0167	Västra	IS
+Melavatnet	s	63.3143	8.6793	Aure, Møre og Romsdal	NO
+Melavatnet	s	69.1160	15.6569	Andøy, Nordland fylke	NO
+Melavesi	s	62.9488	28.1357	Landskapet Norra Savolax	FI
+Melavotni	s	60.9187	7.4992	Aurland, Vestland fylke	NO
+Melåa	a	60.0052	10.1023	Modum, Buskerud	NO
+Melåsbekken	a	60.2191	10.7794	Nannestad, Akershus fylke	NO
+Melåselva	a	59.2264	8.9441	Drangedal, Telemark fylke	NO
+Melåvatnan	s	68.6500	16.2333	Kvæfjord, Troms fylke	NO
+Mélas Potamós	a	38.5014	23.2580	Central Greece	GR
+Rivière de Melaja	a	42.5063	9.0069	Upper Corsica, Korsika	FR
+Mela	o	57.4054	15.0880	Bäckseda, Vetlanda kommun	SE
+Mela	o	58.7018	16.2046	Kvillinge, Norrköpings kommun	SE
+Melaksberg	o	58.2156	11.9296	Ljung, Uddevalla kommun	SE
+Melandersbodarna	o	63.0994	17.3260	Sollefteå kommun	SE
+Melandersbodarna	o	63.0999	17.3644	Multrå, Sollefteå kommun	SE
+Melangården	o	58.0888	14.8211	Trehörna, Ödeshögs kommun	SE
+Meläng	o	57.7403	16.2324	Blackstad, Västerviks kommun	SE
+Melängen	o	58.4323	16.4903	Mogata, Söderköpings kommun	SE
+Melängen	o	60.4735	17.9675	Hållnäs, Tierps kommun	SE
+Melån	o	58.8943	14.6688	Laxå kommun	SE
+Melån	o	58.9198	16.4073	Stora Malm, Katrineholms kommun	SE
+Melalahti	o	62.9150	28.1635	Kuopio, Landskapet Norra Savolax	FI
+Melalahti	o	64.4056	27.6676	Kajaani, Kajanaland	FI
+Meland	o	58.1500	6.9833	Lyngdal, Agder fylke	NO
+Meland	o	58.5000	7.1667	Hægebostad, Agder fylke	NO
+Meland	o	58.9500	5.6167	Sola, Rogaland fylke	NO
+Meland	o	59.2500	6.3667	Hjelmeland, Rogaland fylke	NO
+Meland	o	59.3833	6.5333	Suldal, Rogaland fylke	NO
+Meland	o	59.6500	5.9000	Etne, Vestland fylke	NO
+Meland	o	59.7742	5.2014	Bømlo, Vestland fylke	NO
+Meland	o	60.6833	5.9667	Voss, Vestland fylke	NO
+Meland	o	60.7667	6.4667	Voss, Vestland fylke	NO
+Meland	o	63.3167	8.6667	Aure, Møre og Romsdal	NO
+Meland	o	63.6167	8.7333	Hitra, Trøndelag fylke	NO
+Meland	o	66.0667	13.9500	Hemnes, Nordland fylke	NO
+Meland	o	70.6790	23.6396	Hammerfest, Finnmark fylke	NO
+Melands kommun	o	60.5333	5.2000	Alver, Vestland fylke	NO		Meland
+Melandsjø	o	63.6291	8.7319	Hitra, Trøndelag fylke	NO
+Melaniemi	o	62.9312	28.1421	Kuopio, Landskapet Norra Savolax	FI
+Melau	o	59.0284	9.9360	Larvik, Vestfold fylke	NO
+Melåen	o	68.6642	16.0817	Kvæfjord, Troms fylke	NO
+Melåsberget	o	60.8268	11.7197	Elverum, Innlandet fylke	NO

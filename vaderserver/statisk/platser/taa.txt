@@ -1,0 +1,80 @@
+Taal	T	13.8799	120.9231	Calabarzon	PH	39745
+Taastrup	T	55.6501	12.3016	Huvudstadsregionen	DK	35238
+Taatala	T	61.4699	23.7797	Birkaland	FI	990
+Taarstedt	T	54.5690	9.6878	Schleswig-Holstein	DE	862
+Taabinga	T	-26.5833	151.8333	Queensland	AU	540
+Davidsstad	T	60.9167	27.5667	Södra Karelen	FI		Taavetti
+Taabo	T	6.1998	-5.1088	Lagunes	CI
+Taanikurkkio	a	67.7562	22.4329	Kiruna kommun	SE
+Taanikurkkio	s	67.7545	22.4484	Kiruna kommun	SE
+Taatsajärvi	s	68.9241	20.8476	Karesuando, Kiruna kommun	SE
+Taatsaluspa	a	68.9193	20.8764	Karesuando, Kiruna kommun	SE
+Taatsasuanto	a	68.9084	20.8899	Karesuando, Kiruna kommun	SE
+Taavaeno	a	68.5015	20.9292	Karesuando, Kiruna kommun	SE
+Taavaeno	s	68.5015	20.9144	Karesuando, Kiruna kommun	SE
+Taavajoki	a	68.4086	20.9734	Karesuando, Kiruna kommun	SE
+Tåagölen	s	57.3725	14.5474	Norra Ljunga, Sävsjö kommun	SE
+Taaiveen	s	52.8137	6.4895	Drenthe	NL
+Taakastenoja	a	60.7719	21.7369	Egentliga Finland	FI
+Taalin Kotajärvi	s	69.1183	27.3393	Pohjois-Lappi, Lappland	FI
+Taalinlahdenoja	a	61.4021	21.5328	Satakunta	FI
+Taalinlammi	s	62.7076	22.0761	Seinäjoki, Södra Österbotten	FI
+Taalnâhjävri	s	69.0951	27.6299	Pohjois-Lappi, Lappland	FI
+Taalo-oja	a	67.7986	24.9090	Tunturi-Lappi, Lappland	FI
+Taalojärvi	s	67.7980	24.8825	Tunturi-Lappi, Lappland	FI
+Taaniporinjärvi	s	68.6321	23.9248	Tunturi-Lappi, Lappland	FI
+Taaniporinoja	a	68.6275	23.9296	Tunturi-Lappi, Lappland	FI
+Taanisoja	a	62.1695	29.5280	Keski-Karjala, Norra Karelen	FI
+Taapajoki	a	66.9173	25.0613	Lappland	FI
+Taapalompolonoja	a	67.1110	24.6303	Tunturi-Lappi, Lappland	FI
+Taarajoki	a	60.8384	26.2301	Lahti, Päijänne-Tavastland	FI
+Taarilampi	s	61.5379	29.3157	Imatra, Södra Karelen	FI
+Taaromajärvi	s	67.8160	24.3831	Lappland	FI
+Taaromaoja	a	67.8144	24.4553	Tunturi-Lappi, Lappland	FI
+Taarumjärvi	s	69.0211	28.1564	Pohjois-Lappi, Lappland	FI
+Taasianoja	a	60.8263	26.4490	Päijänne-Tavastland	FI
+Taatiainen	s	61.8011	27.3234	Mikkeli, Södra Savolax	FI
+Taatiaisenoja	a	61.7976	27.3461	Mikkeli, Södra Savolax	FI
+Taatinoja	a	60.9410	23.2108	Egentliga Finland	FI
+Taatonjärvi	s	63.1575	28.1941	Kuopio, Landskapet Norra Savolax	FI
+Taatonlampi	s	63.0186	30.3241	Pielisen Karjala, Norra Karelen	FI
+Taatsajärvi	s	68.9250	20.8514	Södra Österbotten	FI
+Taatsasuvanto	a	68.9084	20.8907	Tunturi-Lappi, Lappland	FI
+Taatsijärvi	s	68.2184	25.5724	Lappland	FI
+Taatsin Piernakka	a	68.1884	25.6697	Tunturi-Lappi, Lappland	FI
+Taattistenjärvi	s	60.4561	21.8943	Egentliga Finland	FI
+Taaveeb Elijävri	s	69.2955	27.4244	Pohjois-Lappi, Lappland	FI
+Taavelinjoki	a	64.2488	28.4360	Kajaani, Kajanaland	FI
+Taavetinkanava	a	63.3383	27.3106	Ylä-Savo, Landskapet Norra Savolax	FI
+Taavetinlampi	s	66.1426	26.4066	Rovaniemi, Lappland	FI
+Taavetinoja	a	66.1070	26.3895	Rovaniemi, Lappland	FI
+Taavetinpuro	a	64.9992	27.6082	Kehys-Kainuu, Kajanaland	FI
+Taavetinrapuus	s	64.9267	29.4037	Kehys-Kainuu, Kajanaland	FI
+Taavihtalampi	s	63.1421	29.2438	Joensuu, Norra Karelen	FI
+Taavinpuro	a	62.7688	30.7167	Joensuu, Norra Karelen	FI
+Tessjö Ån	a	60.4258	26.4092	Nyland	FI		Taasianjoki
+Tärnträsket	s	60.1719	23.6827	Raaseporin, Nyland	FI		Taarnalammi
+Tääksi Oja	a	58.5633	25.6133	Viljandi län	EE
+Tääriskä	s	65.5294	29.0577	Koillismaa, Norra Österbotten	FI
+Taaveniku	o	66.5727	23.8519	Övertorneå kommun	SE
+Taavo	o	66.5695	23.8529	Övertorneå kommun	SE
+Taavola	o	65.8704	24.1201	Nedertorneå, Haparanda kommun	SE
+Taavola	o	66.5634	23.8555	Övertorneå kommun	SE
+Taavonkenttä	o	66.5838	23.7475	Övertorneå kommun	SE
+Tåaskräddars	o	57.5349	12.4820	Sätila, Marks kommun	SE
+Tåäng	o	57.2592	12.2171	Värö, Varbergs kommun	SE
+Taalikkala	o	60.9649	28.3025	Lappeenranta, Södra Karelen	FI
+Taamarla	o	60.1484	23.0166	Egentliga Finland	FI
+Taaniperä	o	63.9268	24.7733	Nivala-Haapajärvi, Norra Österbotten	FI
+Taanonkulma	o	61.2946	21.9048	Satakunta	FI
+Taapajärvi	o	67.1068	24.6997	Tunturi-Lappi, Lappland	FI
+Taappola	o	60.9167	24.7000	Hämeenlinna, Egentliga Tavastland	FI
+Taasia	o	60.7500	26.2833	Loviisa, Nyland	FI
+Taastrup Valby	o	55.6333	12.3167	Ishøj Kommune, Huvudstadsregionen	DK
+Taatanperä	o	65.2137	25.3582	Oulu, Norra Österbotten	FI
+Taati	o	61.4167	22.6333	Lounais-Pirkanmaa, Birkaland	FI
+Taatila	o	60.4939	22.4587	Turku, Egentliga Finland	FI
+Taatila	o	60.5088	22.7734	Turku, Egentliga Finland	FI
+Taattola	o	64.0016	28.1100	Kajaani, Kajanaland	FI
+Taaveli	o	61.5835	27.3415	Mikkeli, Södra Savolax	FI
+Taavelinkulma	o	61.0615	25.5065	Lahti, Päijänne-Tavastland	FI

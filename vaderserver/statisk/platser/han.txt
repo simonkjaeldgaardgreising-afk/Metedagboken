@@ -1,0 +1,183 @@
++
+Han	T	39.1592	30.8614	Eskişehir	TR
+Hån	s	60.1949	14.4101	Säfsnäs, Ludvika kommun	SE
+Hån	s	60.2003	13.2280	Ekshärad, Hagfors kommun	SE
+Hån	s	60.2326	12.8506	Östmark, Torsby kommun	SE
+Hån	s	60.4796	13.2945	Norra Ny, Torsby kommun	SE
+Hån	s	60.5834	13.6225	Malung, Malung-Sälens kommun	SE
+Hån	s	60.5863	13.8514	Malung, Malung-Sälens kommun	SE
+Hån	s	60.6528	13.5856	Malung, Malung-Sälens kommun	SE
+Hån	s	60.7112	13.6149	Malung, Malung-Sälens kommun	SE
+Hån	s	60.7361	13.8662	Malung, Malung-Sälens kommun	SE
+Hån	s	61.5378	12.7548	Särna, Älvdalens kommun	SE
+Hån	s	61.8586	14.0678	Lillhärdal, Härjedalens kommun	SE
+Hån	s	62.2466	13.8397	Linsell, Härjedalens kommun	SE
+Hån	s	62.3360	12.4431	Tännäs, Härjedalens kommun	SE
+Hån	s	62.4377	12.6445	Tännäs, Härjedalens kommun	SE
+Hån	s	62.5454	12.1182	Tännäs, Härjedalens kommun	SE
+Hån	s	62.9887	13.7587	Oviken, Bergs kommun	SE
+Lilla Hån	s	60.2611	15.6741	Säter, Säters kommun	SE
+Lilla Hån	s	60.4309	14.3706	Nås, Vansbro kommun	SE
+Stora Hån	s	60.2597	15.6652	Säter, Säters kommun	SE
+Stora Hån	s	60.4366	14.3576	Nås, Vansbro kommun	SE
+Stora Hån	s	60.7908	12.9454	Dalby, Torsby kommun	SE
+Hän	o	59.4223	11.9359	Holmedal, Årjängs kommun	SE
+Hån	o	59.5035	11.7874	Töcksmark, Årjängs kommun	SE
+Hån	o	59.8043	13.0410	Sunne kommun	SE
+Hån	o	60.1491	13.1102	Fryksände, Torsby kommun	SE
+Hån	o	60.1800	14.4313	Säfsnäs, Ludvika kommun	SE
+Nedre Hån	o	59.5000	11.7833	Årjängs kommun	SE
+Övre Hån	o	59.5057	11.7699	Töcksmark, Årjängs kommun	SE
+Hån	v	60.5838	13.6286	Malung, Malung-Sälens kommun	SE
+Hån	v	62.0333	14.4446	Sveg, Härjedalens kommun	SE
+Stora Hån	v	60.7852	12.9362	Dalby, Torsby kommun	SE
+Hanöbukten	S	55.9858	14.4832	flera kommuner	SE
+Hanaskog	T	56.1572	14.1036	Östra Göinge kommun	SE	1385
+Hangzhou	T	30.2936	120.1614	Zhejiang	CN	11936010
+Hanoi	T	21.0245	105.8412		VN	8053663
+Hanjishart	T	34.3931	74.3403	Jammu and Kashmir	IN	1431395
+Hanjishart	T	34.3930	74.3402	Jammu and Kashmir	IN	1431383
+Handan	T	36.6100	114.4876	Hebei	CN	1358318
+Hanzhong	T	33.0751	107.0221	Shaanxi	CN	1006557
+Hannover	T	52.3705	9.7332	Niedersachsen	DE	515140
+Hancheng	T	35.4603	110.4292	Shaanxi	CN	397020
+Hanam	T	37.5400	127.2056	Gyeonggi-do	KR	254415
+Hangu	T	39.2489	117.7892	Tianjin	CN	208369
+Hanfeng	T	31.1695	108.4031	Chongqing	CN	196528
+Hanumāngarh	T	29.5818	74.3294	Rajasthan	IN	155687
+Handa	T	34.8833	136.9333	Aichi prefektur	JP	117884
+Handeni	T	-5.4333	38.0167	Tanga	TZ	108968
+Hanjia	T	29.2952	108.1613	Chongqing	CN	108430
+Hanamaki	T	39.3833	141.1167	Iwate prefektur	JP	94691
+Hanting	T	36.7708	119.2108	Shandong	CN	90637
+Hanau	T	50.1342	8.9142	Hessen	DE	88648	Hanau am Main
+Hanchuan	T	30.6500	113.7667	Hubei	CN	87737
+Hānsi	T	29.1024	75.9625	Haryana	IN	86770
+Hannō	T	35.8519	139.3181	Saitama prefektur	JP	80361
+Hanyin Chengguanzhen	T	32.8914	108.5047	Shaanxi	CN	66926
+Hanyū	T	36.1667	139.5333	Saitama prefektur	JP	58686
+Hanford	T	36.3274	-119.6457	Kalifornien	US	55659
+Hannan	T	34.3333	135.2500	Osaka prefektur	JP	52350
+Hanyuan	T	32.8340	106.2503	Shaanxi	CN	50440
+Hanwang	T	34.1944	117.0833	Jiangsu	CN	47205
+Stade	T	53.5941	9.4730	Niedersachsen	DE	45634	Hansestadt Stade
+Han’airike	T	37.5417	80.1174	Xinjiang	CN	43751
+Hanover Park	T	41.9995	-88.1451	Illinois	US	38333
+Hanover	T	39.1929	-76.7241	Maryland	US	38088
+Hanyuan	T	34.0108	105.2919	Gansu	CN	37284
+Hanawa	T	40.1836	140.7872	Akita prefektur	JP	36925
+Hang Hau	T	22.3181	114.2699	Sai Kung District	HK	36529
+Hangu	T	33.5320	71.0595	Nordvästra gränsprovinsen	PK	36150
+Hāngal	T	14.7646	75.1246	Karnataka	IN	28159
+Hanwang	T	33.3431	105.0105	Gansu	CN	27674
+Hann. Münden	T	51.4151	9.6505	Niedersachsen	DE	25073	Hannoversch Münden
+Hanworth	T	51.4333	-0.3833	England	GB	23563
+Hanwella Ihala	T	6.9012	80.0852	Västprovinsen	LK	22918
+Hansestadt Salzwedel	T	52.8530	11.1529	Sachsen-Anhalt	DE	21058
+Haney	T	49.2167	-122.6000	British Columbia	CA	21041
+Hanahan	T	32.9185	-80.0220	South Carolina	US	17997
+Hang Dong	T	18.6870	98.9194	Chiang Mai	TH	17931
+Handiā	T	25.3638	82.1865	Uttar Pradesh	IN	17861
+Hannibal	T	39.7084	-91.3585	Missouri	US	17839
+Hanover	T	42.1132	-70.8120	Massachusetts	US	16906
+Hanumana	T	24.7789	82.0960	Madhya Pradesh	IN	16771
+Handlová	T	48.7276	18.7601	Trenčín Region	SK	15694
+Hanover	T	39.8007	-76.9830	Pennsylvania	US	15496
+Haneda	T	35.5491	139.7456	Tokyo prefektur	JP	14885
+Hannut	T	50.6714	5.0790	Vallonien	BE	14129
+Hankey	T	-33.8331	24.8836	Östra Kapprovinsen	ZA	14091
+Handwāra	T	34.3968	74.2814	Jammu and Kashmir	IN	13600
+Hanımçiftliği	T	38.3785	38.3348	Malatya	TR	13322
+Hantsavichy	T	52.7587	26.4310	Brest	BY	13155
+Hanover	T	40.8045	-74.3668	New Jersey	US	12898
+Hansot	T	21.5850	72.8076	Gujarat	IN	12525
+Hàng Trạm	T	20.3947	105.6224	Phu Tho	VN	11503
+Hanyuan	T	33.9549	104.6887	Gansu	CN	11463
+Hanūr	T	12.0874	77.3021	Karnataka	IN	11066
+Hani	T	38.4074	40.3858	Diyarbakır	TR	11055
+Hanlin	T	33.4754	104.9022	Gansu	CN	10798
+Hanumantanpatti	T	9.7858	77.3170	Tamil Nadu	IN	10619
+Hanbin	T	43.9385	81.2614	Xinjiang	CN	10407
+Hannié	T	5.1940	-7.3530	Bas-Sassandra	CI	10356
+Hanson	T	42.0751	-70.8800	Massachusetts	US	10209
+Hanceville	T	51.9192	-123.0446	British Columbia	CA	10000
+Hangö	T	59.8333	22.9500	Nyland	FI	9962	Hanko
+Hani i Elezit	T	42.1500	21.2967	Ferizaj	XK	9389
+Hanover	T	43.7023	-72.2895	New Hampshire	US	8636
+Hanawa	T	36.9473	140.4165	Fukushima prefektur	JP	8369
+Hānspura	T	25.0572	84.5490	Bihar	IN	7940
+Hanover	T	44.1501	-81.0330	Ontario	CA	7688
+Hanjiashu	T	39.1875	117.0731	Tianjin	CN	7533
+Hanga Roa	T	-27.1525	-109.4244	Valparaiso	CL	7322
+Han Chey	T	12.2582	105.9484	Kratie	KH	6358
+Handewitt	T	54.7667	9.3333	Schleswig-Holstein	DE	6152
+Hänigsen	T	52.4850	10.0854	Niedersachsen	DE	6033
+Hansaviertel	T	52.5185	13.3418	State of Berlin	DE	5629
+Hanak	T	41.2334	42.8404	Ardahan	TR	5122
+Hanwell	T	45.8831	-66.7690	New Brunswick	CA	5108
+Hanjiayuan	T	52.0634	125.7312	Heilongjiang	CN	5107
+Hangha	T	7.9397	-11.1413	Östra provinsen	SL	5007
+Hanychi	T	48.1270	23.8210	Transkarpatiens oblast	UA	4986
+Ḩannā	T	31.1987	51.7232	Esfahan	IR	4922
+Hanban	T	33.8727	104.1842	Gansu	CN	4907
+Han Chey	T	12.1433	105.5270	Kampong Cham	KH	4891
+Hana	T	5.6899	-6.8233	Bas-Sassandra	CI	4870
+Hanstedt	T	53.2580	10.0144	Niedersachsen	DE	4574
+Hancock	T	47.1269	-88.5810	Michigan	US	4555
+Hankensbüttel	T	52.7285	10.6062	Niedersachsen	DE	4487
+Hankasalmi	T	62.3833	26.4333	Mellersta Finland	FI	4468
+Hank	T	51.7350	4.8972	Noord-Brabant	NL	4323
+Han Pijesak	T	44.0816	18.9526	Srpska	BA	4206
+Hangu	T	47.0500	26.0333	Neamț	RO	4046
+Hanamā‘ulu	T	21.9940	-159.3550	Hawaii	US	3835
+Hanušovce nad Topľou	T	49.0269	21.5041	Prešov	SK	3782
+Hanover	T	38.7142	-85.4736	Indiana	US	3543
+Hannahs Mill	T	32.9329	-84.3494	Georgia	US	3298
+Hanover	T	45.1558	-93.6663	Minnesota	US	3289
+Hanceville	T	34.0607	-86.7675	Alabama	US	3281
+Handzame	T	51.0254	3.0032	Flandern	BE	3150
+Hanna	T	51.6334	-111.9018	Alberta	CA	3140
+Hansville	T	47.9187	-122.5543	Washington	US	3091
+Hanerau-Hademarschen	T	54.1244	9.4209	Schleswig-Holstein	DE	3074
+Hănțești	T	47.7551	26.3737	Suceava	RO	2920
+Hanušovice	T	50.0805	16.9364	Olomouc Region	CZ	2837
+Hanapēpē Heights	T	21.9163	-159.5899	Hawaii	US	2692
+Hanapēpē	T	21.9073	-159.5944	Hawaii	US	2638
+Hanches	T	48.6011	1.6514	Centre-Val de Loire	FR	2583
+Handeloh	T	53.2456	9.8392	Niedersachsen	DE	2508
+Hannans	T	-30.7191	121.4548	Western Australia	AU	2495
+Hanu Conachi	T	45.5865	27.5948	Galați	RO	2484
+Handrabury	T	47.7173	29.8681	Odessa oblast	UA	2477
+Hanönü	T	41.6270	34.4667	Kastamonu	TR	2445
+Hangou	T	39.2908	117.0900	Tianjin	CN	2400
+Hăneşti	T	47.9167	26.9833	Botoșani	RO	2339
+Hanhofen	T	49.3167	8.3408	Rheinland-Pfalz	DE	2304
+Hanlon-Longwood	T	39.3182	-76.6695	Maryland	US	2240
+Hancock	T	44.5292	-68.2536	Maine	US	2232
+Hanley Hills	T	38.6859	-90.3237	Missouri	US	2126
+Hanköy	T	36.9508	40.1985	Şanlıurfa	TR	2123
+Hansbeke	T	51.0744	3.5357	Flandern	BE	2112
+Hanstholm	T	57.1155	8.6172	Nordjylland	DK	2104
+Handorf	T	53.3408	10.3465	Niedersachsen	DE	2063
+Hantsindzi	T	-11.4318	43.4110	Grande Comore	KM	2004
+Hangard	T	49.3826	7.2105	Saarland	DE	1970
+Handsworth	T	49.3545	-123.1043	British Columbia	CA	1965
+Hanslope	T	52.1142	-0.8267	England	GB	1916
+Handréma	T	-12.6811	45.0996	Bandraboua	YT	1829
+Hanvec	T	48.3275	-4.1613	Bretagne	FR	1690
+Hannivka	T	48.2424	33.4637	Kirovohrad oblast	UA	1655
+Hancock	T	39.6990	-78.1797	Maryland	US	1550
+Handzlówka	T	49.9953	22.2231	Nedre Karpaternas vojvodskap	PL	1500
+Hangenbieten	T	48.5598	7.6146	Grand Est	FR	1472
+Hanzā	T	29.3013	57.1896	Kerman	IR	1452
+Hanover	T	-32.8190	27.4806	Östra Kapprovinsen	ZA	1437
+Hangony	T	48.2333	20.2000	Borsod-Abaúj-Zemplén	HU	1386
+Handel	T	51.5800	5.7097	Noord-Brabant	NL	1310
+Hantsport	T	45.0666	-64.1797	Nova Scotia	CA	1253
+Hansen	T	42.5307	-114.3010	Idaho	US	1249
+Hana	T	20.7581	-155.9903	Hawaii	US	1235
+Hanna City	T	40.6917	-89.7951	Illinois	US	1232
+Hanwood	T	-34.3310	146.0414	New South Wales	AU	1227
+Hanmer Springs	T	-42.5167	172.8167	Canterbury	NZ	1180
+Hanover	T	40.0798	-82.2610	Ohio	US	1131
+Han-sur-Lesse	T	50.1267	5.1862	Vallonien	BE	1061

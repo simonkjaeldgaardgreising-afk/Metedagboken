@@ -1,0 +1,156 @@
+Erlangen	T	49.5910	11.0078	Bayern	DE	102675
+Erlin	T	23.9005	120.3689	Taiwan	TW	43652
+Erlun	T	23.7705	120.4134	Taiwan	TW	25183
+Erlanger	T	39.0167	-84.6008	Kentucky	US	18797
+Erlang	T	30.3626	105.9921	Chongqing	CN	17295
+Erlensee	T	50.1630	8.9782	Hessen	DE	12663
+Erlenbach am Main	T	49.8034	9.1631	Bayern	DE	9717
+Erlang	T	33.8395	105.5883	Gansu	CN	4977
+Erlenbach	T	49.1725	9.2683	Baden-Württemberg	DE	4853
+Erlenbach	T	47.3030	8.5974	Zürich	CH	4519
+Erlau	T	51.0094	12.9455	Sachsen	DE	3638
+Erlen	T	47.5481	9.2341	Thurgau	CH	3057
+Erlands Point-Kitsap Lake	T	47.5972	-122.7023	Washington	US	2935
+Erligheim	T	49.0225	9.0972	Baden-Württemberg	DE	2697
+Erlenbach	T	49.9786	9.6446	Bayern	DE	2381
+Erlinsbach	T	47.3975	8.0080	Solothurn	CH	2258
+Erlbach	T	50.3167	12.3667	Sachsen	DE	1895
+Erlenbach im Simmental	T	46.6602	7.5545	Bern	CH	1730
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie	T	47.2995	8.6019	Zürich	CH	1709
+Erlenmoos	T	48.0653	9.9757	Baden-Württemberg	DE	1650
+Erlabrunn	T	49.8597	9.8442	Bayern	DE	1584
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie	T	47.3066	8.6027	Zürich	CH	1470
+Erlton	T	51.0284	-114.0619	Alberta	CA	1280
+Erlbach	T	48.3000	12.7833	Bayern	DE	1239
+Erlach	T	47.0422	7.0973	Bern	CH	1108
+Erlabrunn	T	50.4725	12.7073	Sachsen	DE	964
+Erlauf	T	48.1833	15.1833	Niederösterreich	AT	961
+Erler	T	38.4836	41.7278	Bitlis	TR	920
+Erla	T	48.1990	14.5710	Niederösterreich	AT	799
+Erlenbach	T	49.1107	8.1872	Rheinland-Pfalz	DE	733
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie	T	47.3005	8.5949	Zürich	CH	729
+Erleks	T	55.6021	40.3850	Vladimir	RU	700
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie	T	47.3053	8.5903	Zürich	CH	611
+Erl	T	47.6833	12.1833	Tyrolen	AT	593
+Erla	T	42.1173	-0.9502	Aragonien	ES	432
+Erli	T	44.1372	8.1043	Ligurien	IT	184
+Erlangkou	T	31.9697	118.1277	Anhui	CN
+Erlestoke	T	51.2847	-2.0544	England	GB
+Erling	T	31.8797	119.5956	Jiangsu	CN
+Erliugong	T	44.0529	87.1704	Xinjiang	CN
+Erlong	T	33.2196	112.1847	Henan	CN
+Erlandsbergssjön	s	59.1434	16.7536	Lilla Malma, Flens kommun	SE
+Erlandsbobäcken	a	59.8467	15.8383	Gunnilbo, Skinnskattebergs kommun	SE
+Erlandssjön	s	63.3632	15.4994	Stugun, Ragunda kommun	SE
+Erlandssjöån	a	63.3589	15.4377	Hammerdal, Strömsunds kommun	SE
+Erlandstjärnen	s	64.1880	18.9882	Örträsk, Lycksele kommun	SE
+Erlandstorpabäcken	a	58.2362	14.2057	Norra Fågelås, Hjo kommun	SE
+Erlandsträsket	s	64.2117	19.0056	Örträsk, Lycksele kommun	SE
+Erlandsån	a	62.2603	14.5313	Sveg, Härjedalens kommun	SE
+Erlanträsket	s	64.6726	17.9064	Lycksele kommun	SE
+Erlången	s	58.3167	15.8000	Östergötland	SE
+Erla	a	56.2302	21.5258	Skuodas, Klaipėda	LT
+Erlabach	a	48.2000	14.6167	Niederösterreich	AT
+Erlachbach	a	48.7817	13.0523	Bayern	DE
+Erlache	s	49.6578	8.6001	Hessen	DE
+Erlakas	a	55.8958	23.7287		LT
+Erlampi	s	60.9234	28.1893	Lappeenranta, Södra Karelen	FI
+Erlandsdalsvatnet	s	58.9725	6.0398	Strand, Rogaland fylke	NO
+Erlandstjønna	s	64.4514	10.8050	Flatanger, Trøndelag fylke	NO
+Erlandstjørna	s	59.4410	5.5943	Tysvær, Rogaland fylke	NO
+Erlandsvannet	s	58.1250	7.4231	Lindesnes, Agder fylke	NO
+Erlandsvatnet	s	59.4415	5.5786	Tysvær, Rogaland fylke	NO
+Erlandsvatnet	s	59.7676	5.2429	Bømlo, Vestland fylke	NO
+Erlauf	a	48.2000	15.1833	Niederösterreich	AT
+Erlauf-Stausee	s	47.8167	15.3000	Niederösterreich	AT
+Erlaufsee	s	47.7922	15.2725	Steiermark	AT
+Erlbach	a	46.7556	12.5300	Tyrolen	AT
+Erlbach	a	48.2003	11.3996	Bayern	DE
+Erlbach	a	48.3167	9.9000	Baden-Württemberg	DE
+Erlbach	a	49.7793	11.5430	Bayern	DE
+Erlbach	a	51.0333	12.8000	Sachsen	DE
+Erlbach	a	51.7169	8.5714	Nordrhein-Westfalen	DE
+Erlebach	a	51.8000	7.7500	Nordrhein-Westfalen	DE
+Erlegrovi	a	60.7547	7.0983	Aurland, Vestland fylke	NO
+Erlenbach	a	47.7749	8.3293	Baden-Württemberg	DE
+Erlenbach	a	48.4000	7.9000	Baden-Württemberg	DE
+Erlenbach	a	48.9500	8.8500	Baden-Württemberg	DE
+Erlenbach	a	49.0667	9.2667	Baden-Württemberg	DE
+Erlenbach	a	49.1142	8.3398	Rheinland-Pfalz	DE
+Erlenbach	a	49.3431	9.5281	Baden-Württemberg	DE
+Erlenbach	a	49.3495	7.8703	Rheinland-Pfalz	DE
+Erlenbach	a	49.4383	7.9799	Rheinland-Pfalz	DE
+Erlenbach	a	49.7622	10.9887	Bayern	DE
+Erlenbach	a	49.8423	9.5980	Bayern	DE
+Erlenbach	a	50.1784	8.7219	Hessen	DE
+Erlendtjørna	s	65.1440	13.3559	Grane, Nordland fylke	NO
+Erlensee	s	47.9233	12.1358	Upper Bavaria, Bayern	DE
+Erlensee	s	49.7691	8.5924	Hessen	DE
+Erlenteich	s	51.4167	13.8333	Brandenburg	DE
+Erlesbach	a	49.8833	10.6000	Bayern	DE
+Erlesbach	a	49.9000	10.5500	Bayern	DE
+Erletxetako errekea / Arroyo de Erletxeta	a	43.2364	-2.8028	Bizkaia, Baskien	ES
+Erlgraben	a	47.5667	14.3833	Steiermark	AT
+Erlgraben	a	51.0000	11.3833	Thuringia	DE
+Erlibekken	a	62.3317	11.6625	Os, Innlandet fylke	NO
+Erlibekken	a	69.8734	23.1026	Alta, Finnmark fylke	NO
+Erlichbach	a	51.0167	14.8667	Sachsen	DE
+Erlingavatnet	s	61.1461	6.4552	Sogndal, Vestland fylke	NO
+Erlingsgrove	a	60.6778	8.2730	Ål, Buskerud	NO
+Erlomsbekken	a	58.7223	6.0705	Bjerkreim, Rogaland fylke	NO
+Erlomstjørna	s	58.7223	6.0612	Bjerkreim, Rogaland fylke	NO
+Erlteich	s	50.1650	12.2046	Bayern	DE
+Erläu	a	48.5620	13.5810	Bayern	DE
+Erløken	a	61.7995	8.9196	Lom, Innlandet fylke	NO
+Erløken	a	61.8017	8.8158	Lom, Innlandet fylke	NO
+Erlandbo	o	60.2161	17.6010	Vendel, Tierps kommun	SE
+Erlandsberg	o	59.1226	16.5391	Mellösa, Flens kommun	SE
+Erlandsberg	o	59.1415	16.7593	Lilla Malma, Flens kommun	SE
+Erlandsberg	o	59.4568	15.6894	Fellingsbro, Lindesbergs kommun	SE
+Erlandsbo	o	56.9899	13.9506	Vittaryd, Ljungby kommun	SE
+Erlandsbo	o	57.0093	14.0411	Dörarp, Ljungby kommun	SE
+Erlandsbo	o	57.1938	13.5900	Reftele, Gislaveds kommun	SE
+Erlandsbo	o	57.1996	13.3960	Villstad, Gislaveds kommun	SE
+Erlandsbo	o	57.2657	13.9623	Kävsjö, Gnosjö kommun	SE
+Erlandsbo	o	57.5603	13.0993	Sexdrega, Svenljunga kommun	SE
+Erlandsbo	o	57.9226	14.4819	Ölmstad, Jönköpings kommun	SE
+Erlandsbo	o	58.0764	14.3678	Visingsö, Jönköpings kommun	SE
+Erlandsbo	o	59.7987	16.6483	Kumla, Sala kommun	SE
+Erlandsbo	o	59.8448	15.8439	Gunnilbo, Skinnskattebergs kommun	SE
+Erlandsbo	o	60.0236	16.0503	Karbenning, Norbergs kommun	SE
+Erlandsborg	o	59.0793	17.1253	Björnlunda, Gnesta kommun	SE
+Erlandsbygget	o	56.4951	13.3747	Knäred, Laholms kommun	SE
+Erlandsbygget	o	56.5481	13.2360	Veinge, Laholms kommun	SE
+Erlandsdal	o	55.5210	13.2261	Svedala kommun	SE
+Erlandseröd	o	58.9474	11.2271	Skee, Strömstads kommun	SE
+Erlandsgård	o	57.1584	12.4614	Rolfstorp, Varbergs kommun	SE
+Erlandsgården	o	56.9371	13.9395	Berga, Ljungby kommun	SE
+Erlandsgården	o	56.9413	14.9611	Gårdsby, Växjö kommun	SE
+Erlandsgården	o	57.1044	12.2985	Träslöv, Varbergs kommun	SE
+Erlandsgården	o	57.1631	14.0671	Värnamo kommun	SE
+Erlandsgården	o	57.2186	14.1110	Värnamo kommun	SE
+Erlandsgården	o	58.2163	14.6201	Ödeshög, Ödeshögs kommun	SE
+Erlandshemmet	o	57.9486	13.8849	Nykyrka, Mullsjö kommun	SE
+Erlandsholm	o	59.7562	18.2871	Fasterna, Norrtälje kommun	SE
+Erlandshus	o	56.6905	12.9145	Snöstorp, Halmstads kommun	SE
+Erlandslund	o	58.2593	15.9051	Grebo, Åtvidabergs kommun	SE
+Erlandsro	o	55.5486	12.9767	Bunkeflo, Malmö kommun	SE
+Erlandsrud	o	58.6931	12.4672	Holm, Melleruds kommun	SE
+Erlandsrödjan	o	58.1271	14.0636	Daretorp, Tidaholms kommun	SE
+Erlandstorp	o	57.5749	14.3539	Malmbäck, Nässjö kommun	SE
+Erlandstorp	o	58.2371	14.2027	Norra Fågelås, Hjo kommun	SE
+Erlandstorp	o	59.0712	17.0833	Björnlunda, Gnesta kommun	SE
+Erlandstorp	o	59.9699	15.1555	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Erlingsborg	o	59.6902	18.4813	Skederid, Norrtälje kommun	SE
+Erlingsrud	o	59.8095	12.2509	Köla, Eda kommun	SE
+Erlingstugan	o	59.2872	16.6698	Ärla, Eskilstuna kommun	SE
+Erlunda	o	58.4081	14.7971	Herrestad, Vadstena kommun	SE
+Lilla Erlandsbo	o	58.5969	14.9906	Västra Ny, Motala kommun	SE
+Lilla Erlandsbo	o	60.0247	16.0460	Karbenning, Norbergs kommun	SE
+Stora Erlandsbo	o	58.5949	14.9942	Västra Ny, Motala kommun	SE
+Erlandsbacken	o	62.3040	21.4609	Sydösterbotten, Österbotten	FI
+Erlandsböle	o	60.4801	25.8462	Loviisa, Nyland	FI
+Erlev	o	55.2425	9.4738	Haderslev Kommune, Syddanmark	DK
+Erlia	o	62.4167	11.0833	Tolga, Innlandet fylke	NO
+Erlandsboviken	v	59.8465	15.8510	Gunnilbo, Skinnskattebergs kommun	SE
+Erlandsviken	v	59.2619	17.2724	Kärnbo, Strängnäs kommun	SE

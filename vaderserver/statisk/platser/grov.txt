@@ -1,0 +1,200 @@
+Grove City	T	39.8815	-83.0930	Ohio	US	39388
+Groves	T	29.9483	-93.9171	Texas	US	15750
+Grovedale	T	-38.2000	144.3500	Victoria	AU	14869
+Groveton	T	38.7673	-77.0847	Virginia	US	14598
+Grover Beach	T	35.1216	-120.6213	Kalifornien	US	13600
+Grovetown	T	33.4504	-82.1982	Georgia	US	13093
+Groveland	T	28.5581	-81.8512	Florida	US	11528
+Lake Grove	T	40.8529	-73.1151	New York	US	11235
+River Grove	T	41.9259	-87.8359	Illinois	US	10219
+Grove	T	51.6095	-1.4219	England	GB	8336
+Grove City	T	41.1578	-80.0887	Pennsylvania	US	8193
+Grove	T	36.5937	-94.7691	Oklahoma	US	6751
+Groveland	T	42.7604	-71.0315	Massachusetts	US	6143
+Groveport	T	39.8784	-82.8838	Ohio	US	5737
+Grove Hall	T	42.3112	-71.0745	Massachusetts	US	5245
+Groveville	T	40.1698	-74.6715	New Jersey	US	2945
+Grovenor	T	53.5464	-113.5721	Alberta	CA	2347
+Grove City	T	26.9142	-82.3270	Florida	US	1804
+Grove Park	T	39.3404	-76.7026	Maryland	US	1776
+Grove Hill	T	31.7088	-87.7772	Alabama	US	1494
+Grovesend	T	51.6847	-4.0383	Wales	GB	1131
+Groveton	T	44.5987	-71.5112	New Hampshire	US	1118
+Groveton	T	31.0549	-95.1258	Texas	US	1024
+Grovéhio	T	6.5215	-6.3046	Sassandra-Marahoue	CI	955
+Groveland	T	43.2199	-112.3725	Idaho	US	877
+Grover	T	35.1746	-81.4498	North Carolina	US	701
+Grove City	T	45.1505	-94.6830	Minnesota	US	616
+Groveland	T	37.8383	-120.2327	Kalifornien	US	601
+Grove	T	53.5276	10.4952	Schleswig-Holstein	DE	244
+Groven	T	54.3000	8.9880	Schleswig-Holstein	DE	121
+Grovan	a	61.8235	16.0702	Ljusdal, Ljusdals kommun	SE
+Grovansjön	s	63.7825	17.1730	Junsele, Sollefteå kommun	SE
+Groven	a	63.8112	19.5486	Nordmaling, Nordmalings kommun	SE
+Groven	a	64.1397	20.3732	Sävar, Umeå kommun	SE
+Groven	a	64.4169	19.7602	Degerfors, Vindelns kommun	SE
+Grovern	s	65.7946	14.9604	Tärna, Storumans kommun	SE
+Groviktjärnen	s	63.7633	20.4518	Umeå kommun	SE
+Grovsand	s	61.7245	17.5172	Hudiksvall, Hudiksvalls kommun	SE
+Grovsjöbäcken	a	64.2945	17.8268	Åsele kommun	SE
+Grovsjön	s	64.2934	17.8365	Åsele kommun	SE
+Grövebäcken	a	59.0562	12.3771	Laxarby, Bengtsfors kommun	SE
+Grövelbergstjärnarna	s	60.8572	15.4195	Leksand, Leksands kommun	SE
+Grövelbäcken	a	60.8506	15.4401	Leksand, Leksands kommun	SE
+Grövelbäcken	a	60.8679	15.4147	Rättvik, Rättviks kommun	SE
+Grövelhån	s	61.9654	12.5417	Idre, Älvdalens kommun	SE
+Grövelsjön	s	62.1107	12.2930	Idre, Älvdalens kommun	SE
+Grövelsjön	s	62.1358	12.3124	Idre, Älvdalens kommun	SE
+Gröveltjärnen	s	61.7292	13.2650	Särna, Älvdalens kommun	SE
+Grövelån	a	60.8594	15.4607	Leksand, Leksands kommun	SE
+Gröven	s	63.3158	14.9283	Lit, Östersunds kommun	SE
+Grövetjärnen	s	64.4959	19.4560	Degerfors, Vindelns kommun	SE
+Grövetjärnen	s	64.9348	18.9764	Norsjö kommun	SE
+Grövlan	a	61.9325	12.6469	Idre, Älvdalens kommun	SE
+Grövlan	a	62.0895	12.3024	Idre, Älvdalens kommun	SE
+Grövlan	s	59.6206	14.8371	Nora kommun	SE
+Grövlan	s	61.9420	12.5999	Idre, Älvdalens kommun	SE
+Grövlan	s	62.0398	12.3318	Idre, Älvdalens kommun	SE
+Grövsjön	s	62.1273	14.4484	Sveg, Härjedalens kommun	SE
+Grövtjärnen	s	58.8023	11.7669	Krokstad, Munkedals kommun	SE
+Grövtjärnen	s	63.0186	14.9695	Brunflo, Östersunds kommun	SE
+Grövträsket	s	65.1302	18.4724	Malå kommun	SE
+Grövträsket	s	65.1319	18.4388	Malå, Lycksele kommun	SE
+Inre-Grövetjärnen	s	64.4337	19.2846	Degerfors, Vindelns kommun	SE
+Nedre Grovern	s	65.7950	14.9960	Tärna, Storumans kommun	SE
+Övre Grovern	s	65.7854	14.9431	Tärna, Storumans kommun	SE
+Grova	a	61.4519	5.3395	Askvoll, Vestland fylke	NO
+Grova	a	61.5713	5.0887	Kinn, Vestland fylke	NO
+Grova	a	61.9515	6.4744	Volda, Møre og Romsdal	NO
+Grova	a	62.1543	5.9206	Volda, Møre og Romsdal	NO
+Grova	a	62.5375	7.7083	Rauma, Møre og Romsdal	NO
+Grova	a	62.5590	9.0720	Sunndal, Møre og Romsdal	NO
+Grova	a	62.5969	6.3290	Ålesund, Møre og Romsdal	NO
+Grova	a	62.6446	7.0834	Vestnes, Møre og Romsdal	NO
+Grova	a	62.7837	8.5190	Sunndal, Møre og Romsdal	NO
+Grova	a	64.5959	12.2684	Høylandet, Trøndelag fylke	NO
+Grova-elva	a	62.9901	7.5924	Averøy, Møre og Romsdal	NO
+Grovabekken	a	62.7416	9.5412	Oppdal, Trøndelag fylke	NO
+Grovabekken	a	63.6124	10.0806	Indre Fosen, Trøndelag fylke	NO
+Grovabekken	a	64.5404	11.0310	Flatanger, Trøndelag fylke	NO
+Grovabekken	a	65.0880	12.4876	Bindal, Nordland fylke	NO
+Grovadøla	a	60.7484	7.1485	Aurland, Vestland fylke	NO
+Grovaengåa	a	64.5757	12.5914	Grong, Trøndelag fylke	NO
+Grovahaugbekken	a	64.0365	10.6043	Åfjord, Trøndelag fylke	NO
+Grovanelva	a	62.7992	7.6443	Molde, Møre og Romsdal	NO
+Grovaråi	a	59.7025	8.8334	Hjartdal, Telemark fylke	NO
+Grovaseterdalselva	a	64.1517	10.5023	Åfjord, Trøndelag fylke	NO
+Grovaskarsvatnet	s	62.2901	7.9244	Rauma, Møre og Romsdal	NO
+Grovasselva	a	60.0063	5.6250	Tysnes, Vestland fylke	NO
+Grovatjønna	s	62.7362	9.5330	Oppdal, Trøndelag fylke	NO
+Grovatjørna	s	64.5342	11.0308	Namsos, Trøndelag fylke	NO
+Grovatnet	s	60.0102	5.6373	Tysnes, Vestland fylke	NO
+Grovatnet	s	67.1520	15.9058	Fauske, Nordland fylke	NO
+Grovatnet	s	67.6162	15.5042	Sørfold, Nordland fylke	NO
+Grovavatnet	s	62.9841	7.5815	Averøy, Møre og Romsdal	NO
+Grovavatnet	s	63.5977	8.7116	Hitra, Trøndelag fylke	NO
+Grovavatnet	s	64.1370	10.5098	Åfjord, Trøndelag fylke	NO
+Grovbekken	a	62.0191	8.8357	Lesja, Innlandet fylke	NO
+Grovbekken	a	65.4359	12.8157	Brønnøy, Nordland fylke	NO
+Grovdalstjønna	s	64.8067	11.7964	Nærøysund, Trøndelag fylke	NO
+Grove	a	53.5350	8.8230	Niedersachsen	DE
+Grove	a	53.6356	7.6864	Niedersachsen	DE
+Grovebekken	a	60.4744	8.3171	Hol, Buskerud	NO
+Groveleitelva	a	68.7759	14.5110	Bø, Nordland fylke	NO
+Grovelva	a	61.9712	5.9896	Stad, Vestland fylke	NO
+Grovelva	a	67.1255	15.0413	Bodø, Nordland fylke	NO
+Grovelva	a	68.8401	16.3643	Harstad, Troms fylke	NO
+Groven	a	65.7009	11.9601	Vega, Nordland fylke	NO
+Grovene	a	60.3587	5.5432	Bergen, Vestland fylke	NO
+Groverbach	a	52.0624	7.5426	Nordrhein-Westfalen	DE
+Grovetjødn	s	60.4815	8.3473	Hol, Buskerud	NO
+Grovevatnet	s	60.9963	7.4690	Lærdal, Vestland fylke	NO
+Grovgjuvvatnet,nedre	s	60.7215	7.4062	Aurland, Vestland fylke	NO
+Grovhtemehkienjaevrieh	s	65.1667	12.8849	Bindal, Nordland fylke	NO
+Grovi	a	61.3220	6.5619	Sogndal, Vestland fylke	NO
+Grovi	a	62.2373	9.0571	Lesja, Innlandet fylke	NO
+Grovi som kjem ut or fjellet	a	61.4860	6.7626	Sogndal, Vestland fylke	NO
+Grovi,nordre	a	62.0717	8.3136	Lesja, Innlandet fylke	NO
+Grovi,s	a	62.0716	8.3232	Lesja, Innlandet fylke	NO
+Grovi,store	a	61.0043	7.4847	Lærdal, Vestland fylke	NO
+Grovi,vetle	a	61.0076	7.4824	Lærdal, Vestland fylke	NO
+Grovlielva	a	63.9146	10.1462	Åfjord, Trøndelag fylke	NO
+Grovlivatnet	s	63.9050	10.1585	Åfjord, Trøndelag fylke	NO
+Grovndalstjønni	s	59.4742	7.1701	Bykle, Agder fylke	NO
+Grovnedalsbekken	a	59.4776	7.1839	Bykle, Agder fylke	NO
+Grovselvi	a	60.8748	7.4179	Aurland, Vestland fylke	NO
+Grovsjön	s	62.7186	21.4915	Sydösterbotten, Österbotten	FI
+Grovstjern	s	60.4363	11.0992	Hurdal, Akershus fylke	NO
+Grovstjernbekken	a	60.4317	11.0970	Hurdal, Akershus fylke	NO
+Grovstjørni	s	59.8515	9.0398	Tinn, Telemark fylke	NO
+Grovtjern	s	60.7479	8.9645	Gol, Buskerud	NO
+Grovtjønnbekken	a	64.5644	12.0938	Overhalla, Trøndelag fylke	NO
+Grovtjørn	s	59.0661	8.6076	Nissedal, Telemark fylke	NO
+Grovåskardløken	a	59.9967	8.9565	Tinn, Telemark fylke	NO
+Grovåskardtjønne	s	59.9884	8.9620	Tinn, Telemark fylke	NO
+Grøvabekken	a	61.0100	9.4873	Nord-Aurdal, Innlandet fylke	NO
+Grøvabekken	a	61.2279	8.8873	Øystre Slidre, Innlandet fylke	NO
+Grøvane	a	60.7682	8.4655	Ål, Buskerud	NO
+Grøvelselvi	a	60.5779	5.6013	Osterøy, Vestland fylke	NO
+Grøvelsjøen,l	s	62.1290	12.1167	Engerdal, Innlandet fylke	NO
+Grøvelvatnet	s	62.6801	7.8471	Molde, Møre og Romsdal	NO
+Grøvelåga	a	66.3190	13.2412	Rana, Nordland fylke	NO
+Grøvenbekken	a	65.4086	14.2495	Hattfjelldal, Nordland fylke	NO
+Grøvene	a	58.5742	8.8873	Tvedestrand, Agder fylke	NO
+Grøvene	a	62.2743	7.0565	Fjord, Møre og Romsdal	NO
+Grøvern	a	62.7665	7.1049	Hustadvika, Møre og Romsdal	NO
+Grøvi nordre	a	62.2970	8.7378	Lesja, Innlandet fylke	NO
+Grøvi,s	a	62.2942	8.7467	Lesja, Innlandet fylke	NO
+Grøvja	a	58.7533	6.6151	Sirdal, Agder fylke	NO
+Grøvja	a	63.0206	10.2255	Midtre Gauldal, Trøndelag fylke	NO
+Grøvla	a	61.3672	5.5120	Fjaler, Vestland fylke	NO
+Grøvla	a	61.5067	5.9581	Sunnfjord, Vestland fylke	NO
+Grøvla	a	62.7129	8.5620	Sunndal, Møre og Romsdal	NO
+Grøvla,fremre	a	62.6939	7.8914	Molde, Møre og Romsdal	NO
+Grøvla,heimre	a	62.7069	7.9068	Molde, Møre og Romsdal	NO
+Grøvletjern	s	59.2593	11.3278	Sarpsborg, Østfold fylke	NO
+Grøvlevatnet	s	61.2604	5.6208	Fjaler, Vestland fylke	NO
+Grøvrene	a	62.0011	5.9972	Volda, Møre og Romsdal	NO
+Grøvsbekken	a	61.8915	10.7388	Rendalen, Innlandet fylke	NO
+Grøvsdøla	a	61.0837	8.5587	Vang, Innlandet fylke	NO
+Grøvsputten	s	60.6440	9.3771	Sør-Aurdal, Innlandet fylke	NO
+Grøvstølsvatnet	s	59.2181	6.2934	Hjelmeland, Rogaland fylke	NO
+Grøvtjønna	s	62.3147	10.7571	Tynset, Innlandet fylke	NO
+Grøvtjørna	s	65.7614	13.2043	Vefsn, Nordland fylke	NO
+Øvre Grovgjuvvatnet	s	60.7224	7.4334	Aurland, Vestland fylke	NO
+Grova	o	58.7437	16.7854	Lunda, Nyköpings kommun	SE
+Grova	o	58.8744	16.3861	Björkvik, Katrineholms kommun	SE
+Grovamålen	o	56.7384	15.5808	Algutsboda, Emmaboda kommun	SE
+Grove	o	56.8043	13.2511	Breared, Halmstads kommun	SE
+Groveda	o	58.1676	15.7047	Tjärstad, Kinda kommun	SE
+Grovens	o	61.9421	16.4928	Bjuråker, Hudiksvalls kommun	SE
+Groves	o	58.2724	14.2478	Norra Fågelås, Hjo kommun	SE
+Grovikbodarna	o	63.4197	15.9623	Borgvattnet, Ragunda kommun	SE
+Groviken	o	58.9202	11.1712	Tjärnö, Strömstads kommun	SE
+Grovsanden	o	64.1997	21.0719	Nysätra, Robertsfors kommun	SE
+Grovsta	o	59.6687	18.6866	Länna, Norrtälje kommun	SE
+Grovstanäs	o	59.6702	18.7174	Länna, Norrtälje kommun	SE
+Grovö	o	59.7299	18.8515	Frötuna, Norrtälje kommun	SE
+Gröv	o	58.4575	11.5060	Bro, Lysekils kommun	SE
+Gröva	o	58.1365	11.5396	Tegneby, Orust kommun	SE
+Gröveldalsvallen	o	61.9631	12.5551	Idre, Älvdalens kommun	SE
+Grövelsjön	o	62.0970	12.3101	Idre, Älvdalens kommun	SE
+Gröven	o	59.0529	12.3724	Laxarby, Bengtsfors kommun	SE
+Grövik	o	58.2910	16.8442	Sankt Anna, Söderköpings kommun	SE
+Grövsbol	o	59.0847	16.0238	Österåker, Vingåkers kommun	SE
+Grov	o	59.8438	5.5270	Stord, Vestland fylke	NO
+Grov	o	61.3333	5.0167	Askvoll, Vestland fylke	NO
+Grov	o	68.6764	17.1208	Tjeldsund, Troms fylke	NO
+Grova	o	59.2170	8.7716	Drangedal, Telemark fylke	NO
+Grova	o	63.2944	9.8445	Orkland, Trøndelag fylke	NO
+Grovastøl	o	59.9167	6.9167	Ullensvang, Vestland fylke	NO
+Grove	o	56.3126	9.0412	Herning Kommune, Mittjylland	DK
+Groven	o	59.6500	8.3667	Seljord, Telemark fylke	NO
+Grøvet	o	58.8990	11.5145	Halden, Østfold fylke	NO
+Grovaviken	v	58.8758	16.3732	Björkvik, Katrineholms kommun	SE
+Groviken	v	62.6685	14.2877	Åsarne, Bergs kommun	SE
+Groviken	v	63.4183	15.9575	Borgvattnet, Ragunda kommun	SE
+Groviken	v	63.7601	20.4537	Umeå kommun	SE
+Gröven	v	63.2062	13.1006	Undersåker, Åre kommun	SE
+Gröven	v	63.3162	14.9293	Lit, Östersunds kommun	SE
+Grövik	v	58.5863	12.5923	Bolstad, Melleruds kommun	SE

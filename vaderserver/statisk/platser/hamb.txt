@@ -1,0 +1,98 @@
+Hamburgsund	T	58.5596	11.2626	Tanums kommun	SE	706
+Hamburg	T	53.5507	9.9930		DE	1973896
+Hamburg-Nord	T	53.5894	9.9840	Hamburg	DE	315514
+Hamburg-Mitte	T	53.5500	10.0167	Hamburg	DE	301231
+Hamburg-Billstedt	T	53.5500	10.1333	Hamburg	DE	71077	Billstedt
+Hamburg-Wilhelmsburg	T	53.4928	10.0137	Hamburg	DE	53064	Wilhelmsburg
+Hamburg-Ottensen	T	53.5569	9.9184	Hamburg	DE	35136	Ottensen
+Hamburg-Bahrenfeld	T	53.5737	9.9001	Hamburg	DE	31051	Bahrenfeld
+Hambantota	T	6.1241	81.1185	Sydprovinsen	LK	19999
+Hamburg-Alsterdorf	T	53.6108	10.0131	Hamburg	DE	15227	Alsterdorf
+Hamburg-Blankenese	T	53.5570	9.8059	Hamburg	DE	13637	Blankenese
+Hambühren	T	52.6296	9.9717	Niedersachsen	DE	10259
+Hamburg	T	42.7159	-78.8295	New York	US	9576
+Hambergen	T	53.3083	8.8252	Niedersachsen	DE	5472
+Hambrücken	T	49.1900	8.5406	Baden-Württemberg	DE	5302
+Hamburg	T	40.5556	-75.9819	Pennsylvania	US	4398
+Hamble-le-Rice	T	50.8597	-1.3243	England	GB	3939
+Hamburg	T	41.1534	-74.5763	New Jersey	US	3155
+Hamburg	T	33.2282	-91.7976	Arkansas	US	2791
+Hambach	T	49.0594	7.0353	Grand Est	FR	2587
+Hamburg-Altstadt	T	53.5500	10.0000	Hamburg	DE	2332
+Hambleton	T	53.7667	-1.1667	England	GB	1749
+Hamburg	T	-33.2904	27.4747	Östra Kapprovinsen	ZA	1615
+Hambanathi	T	-29.5542	31.1051	KwaZulu-Natal	ZA	1520
+Hamberge	T	53.8394	10.5823	Schleswig-Holstein	DE	1357
+Hambye	T	48.9480	-1.2642	Normandie	FR	1141
+Hamburg	T	40.6044	-95.6578	Iowa	US	1082
+Hambledon	T	50.9316	-1.0810	England	GB	702
+Hambuch	T	50.2248	7.1823	Rheinland-Pfalz	DE	683
+Hamba	T	45.8633	24.1972	Sibiu	RO	645
+Hamba	T	-12.2744	43.6319	Mohéli	KM	585
+Hambers	T	48.2543	-0.4179	Pays de la Loire	FR	569
+Hambach	T	50.4000	7.9833	Rheinland-Pfalz	DE	527
+Hamburg	T	44.7333	-93.9672	Minnesota	US	520
+Hamberang Sabrang	T	-6.5380	106.4032	Banten	ID
+Hambergs jökel	s	67.5792	17.4423	Jokkmokk, Jokkmokks kommun	SE
+Hamborgsån	a	57.1785	14.6365	Asa, Växjö kommun	SE
+Hambach	a	48.9833	9.9167	Baden-Württemberg	DE
+Hambach	a	49.6544	8.5817	Hessen	DE
+Hambach	a	49.6853	7.2431	Rheinland-Pfalz	DE
+Hambar Dere	a	41.4247	25.9147	Haskovo	BG
+Hambardere	a	41.7833	25.0167	Smolyan	BG
+Hambarliyska	a	42.1500	26.5333	Yambol	BG
+Hamborgvatnet	s	69.6218	30.3355	Sør-Varanger, Finnmark fylke	NO
+Hambrockbach	a	52.9282	9.8080	Niedersachsen	DE
+River Hamble	a	50.8477	-1.3085	Hampshire, England	GB
+Hamberg	o	56.7281	12.7532	Harplinge, Halmstads kommun	SE
+Hamberg	o	59.1671	16.4677	Mellösa, Flens kommun	SE
+Hamberget	o	61.9912	17.0922	Bergsjö, Nordanstigs kommun	SE
+Hambergs	o	61.2360	16.5751	Hanebo, Bollnäs kommun	SE
+Hambergstorpet	o	62.9540	14.5652	Näs, Östersunds kommun	SE
+Hambologen	o	61.2809	16.5257	Hanebo, Bollnäs kommun	SE
+Hamborg	o	56.8621	14.8841	Växjö kommun	SE
+Hamborg	o	56.9323	14.6887	Öjaby, Växjö kommun	SE
+Hamborg	o	58.2118	11.7374	Myckleby, Orust kommun	SE
+Hamborg	o	58.2221	11.8091	Myckleby, Orust kommun	SE
+Hamborg	o	58.2671	11.7184	Torp, Orust kommun	SE
+Hamborg	o	63.6568	12.8790	Kall, Åre kommun	SE
+Hamborgskvarn	o	57.1789	14.6293	Aneboda, Växjö kommun	SE
+Hamborgvallen	o	63.6711	12.8125	Kall, Åre kommun	SE
+Hamburg	o	55.4939	13.7727	Sövestad, Ystads kommun	SE
+Hamburg	o	55.5181	13.5653	Slimminge, Skurups kommun	SE
+Hamburg	o	55.5837	13.2776	Hyby, Svedala kommun	SE
+Hamburg	o	56.1421	13.2194	Vedby, Klippans kommun	SE
+Hamburg	o	56.6324	15.4218	Långasjö, Emmaboda kommun	SE
+Hamburg	o	56.6950	14.7966	Jät, Växjö kommun	SE
+Hamburg	o	57.0116	14.6549	Ör, Växjö kommun	SE
+Hamburg	o	57.4197	16.6801	Misterhult, Oskarshamns kommun	SE
+Hamburg	o	57.6025	16.3377	Hjorted, Västerviks kommun	SE
+Hamburg	o	57.6598	16.5768	Västrum, Västerviks kommun	SE
+Hamburg	o	57.8155	16.4850	Törnsfall, Västerviks kommun	SE
+Hamburg	o	57.8423	11.9287	Säve, Göteborgs kommun	SE
+Hamburg	o	57.9694	13.8162	Sandhem, Mullsjö kommun	SE
+Hamburg	o	58.0108	11.8143	Jörlanda, Stenungsunds kommun	SE
+Hamburg	o	58.1461	11.7469	Långelanda, Orust kommun	SE
+Hamburg	o	58.1517	11.6830	Stala, Orust kommun	SE
+Hamburg	o	58.1611	11.7244	Långelanda, Orust kommun	SE
+Hamburg	o	58.1754	11.5820	Tegneby, Orust kommun	SE
+Hamburg	o	58.1775	11.8109	Långelanda, Orust kommun	SE
+Hamburg	o	58.1899	11.6370	Röra, Orust kommun	SE
+Hamburg	o	58.3659	16.4245	Skönberga, Söderköpings kommun	SE
+Hamburg	o	58.4338	16.1152	Gårdeby, Söderköpings kommun	SE
+Hamburg	o	58.4582	11.6263	Foss, Munkedals kommun	SE
+Hamburg	o	58.5066	14.4420	Mölltorp, Karlsborgs kommun	SE
+Hamburg	o	58.5091	15.4871	Vreta kloster, Linköpings kommun	SE
+Hamburg	o	58.5179	15.2853	Brunneby, Motala kommun	SE
+Hamburg	o	58.5383	15.3763	Klockrike, Motala kommun	SE
+Hamburg	o	58.7279	14.3806	Undenäs, Karlsborgs kommun	SE
+Hamburg	o	58.7304	14.2817	Älgarås, Töreboda kommun	SE
+Hamburg	o	59.0604	11.9362	Håbol, Dals-Ed kommun	SE
+Nedre Hamburg	o	59.7342	18.8263	Frötuna, Norrtälje kommun	SE
+Övre Hamburg	o	59.7358	18.8307	Frötuna, Norrtälje kommun	SE
+Hamborg	o	57.1144	8.6484	Thisted Kommune, Nordjylland	DK
+Hamburglandet	o	63.6709	8.3085	Frøya, Trøndelag fylke	NO
+Hamborgsviken	v	57.1776	14.6352	Aneboda, Växjö kommun	SE
+Hamburgsfladen	v	59.7361	18.8280	Frötuna, Norrtälje kommun	SE
+Hamburgsund	v	58.5379	11.2787	Kville, Tanums kommun	SE
+Hamburgviken	v	57.6599	16.5806	Västrum, Västerviks kommun	SE

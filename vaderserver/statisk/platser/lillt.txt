@@ -1,0 +1,806 @@
+Lilltjärnet	S	59.7921	12.4801	flera kommuner	SE
+Lilltannsjön	s	63.2775	17.7209	Skorped, Örnsköldsviks kommun	SE
+Lilltannån	a	63.2719	17.6915	Överlännäs, Sollefteå kommun	SE
+Lillterrsjön	s	63.6488	16.5712	Ramsele, Sollefteå kommun	SE
+Lilltjärn	s	63.9667	15.8833	Jämtland	SE
+Lilltjärnarna	s	65.5764	18.0961	Sorsele kommun	SE
+Lilltjärnbäck	a	61.1375	14.2891	Älvdalen, Älvdalens kommun	SE
+Lilltjärnbäcken	a	62.3332	13.5499	Hede, Härjedalens kommun	SE
+Lilltjärnbäcken	a	62.7422	16.5155	Holm, Sundsvalls kommun	SE
+Lilltjärnbäcken	a	62.7997	16.0606	Hällesjö, Bräcke kommun	SE
+Lilltjärnbäcken	a	62.8216	15.0690	Revsund, Bräcke kommun	SE
+Lilltjärnbäcken	a	62.8972	16.4452	Fors, Ragunda kommun	SE
+Lilltjärnbäcken	a	62.9050	16.0126	Hällesjö, Bräcke kommun	SE
+Lilltjärnbäcken	a	63.0081	15.4116	Sundsjö, Bräcke kommun	SE
+Lilltjärnbäcken	a	63.0953	16.0576	Ragunda kommun	SE
+Lilltjärnbäcken	a	63.1238	15.2415	Brunflo, Östersunds kommun	SE
+Lilltjärnbäcken	a	63.8294	14.8308	Laxsjö, Krokoms kommun	SE
+Lilltjärnbäcken	a	63.9593	15.8938	Ström, Strömsunds kommun	SE
+Lilltjärnbäcken	a	64.0018	15.4729	Ström, Strömsunds kommun	SE
+Lilltjärnbäcken	a	64.0059	19.3140	Bjurholm, Bjurholms kommun	SE
+Lilltjärnbäcken	a	64.0327	16.8104	Dorotea kommun	SE
+Lilltjärnbäcken	a	64.0335	20.8012	Bygdeå, Robertsfors kommun	SE
+Lilltjärnbäcken	a	64.0738	14.1520	Hotagen, Krokoms kommun	SE
+Lilltjärnbäcken	a	64.2287	16.0857	Tåsjö, Strömsunds kommun	SE
+Lilltjärnbäcken	a	64.3060	20.1483	Sävar, Umeå kommun	SE
+Lilltjärnbäcken	a	64.3248	20.4878	Burträsk, Skellefteå kommun	SE
+Lilltjärnbäcken	a	64.3740	20.2926	Burträsk, Skellefteå kommun	SE
+Lilltjärnbäcken	a	64.4010	19.3986	Degerfors, Vindelns kommun	SE
+Lilltjärnbäcken	a	64.4170	15.5505	Tåsjö, Strömsunds kommun	SE
+Lilltjärnbäcken	a	64.4362	19.6008	Degerfors, Vindelns kommun	SE
+Lilltjärnbäcken	a	65.0419	19.5293	Norsjö kommun	SE
+Lilltjärnbäcken	a	65.4554	18.5899	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnbäcken	a	65.6271	21.2163	Älvsby, Älvsbyns kommun	SE
+Lilltjärnbäcken	a	66.0820	23.1993	Nederkalix, Kalix kommun	SE
+Lilltjärnbäcken	a	66.1335	21.7348	Råneå, Bodens kommun	SE
+Lilltjärndiket	s	63.6955	19.7493	Nordmaling, Nordmalings kommun	SE
+Lilltjärnen	s	57.6255	12.2872	Landvetter, Härryda kommun	SE
+Lilltjärnen	s	57.6387	12.3991	Björketorp, Härryda kommun	SE
+Lilltjärnen	s	57.6772	12.4259	Björketorp, Härryda kommun	SE
+Lilltjärnen	s	58.3576	12.1682	Vänersborg, Vänersborgs kommun	SE
+Lilltjärnen	s	58.8181	14.3191	Älgarås, Töreboda kommun	SE
+Lilltjärnen	s	59.3409	12.8922	Gillberga, Säffle kommun	SE
+Lilltjärnen	s	59.3787	12.8765	Gillberga, Säffle kommun	SE
+Lilltjärnen	s	59.4167	12.2520	Sillerud, Årjängs kommun	SE
+Lilltjärnen	s	59.4644	12.3834	Glava, Arvika kommun	SE
+Lilltjärnen	s	59.4773	12.2263	Silbodal, Årjängs kommun	SE
+Lilltjärnen	s	59.5337	12.1196	Karlanda, Årjängs kommun	SE
+Lilltjärnen	s	59.5684	13.3686	Stora Kil, Kils kommun	SE
+Lilltjärnen	s	59.6347	13.3397	Stora Kil, Kils kommun	SE
+Lilltjärnen	s	59.6927	13.5631	Övre Ullerud, Forshaga kommun	SE
+Lilltjärnen	s	59.6970	12.8484	Brunskog, Arvika kommun	SE
+Lilltjärnen	s	59.7032	12.7446	Brunskog, Arvika kommun	SE
+Lilltjärnen	s	59.7034	13.0545	Västra Ämtervik, Sunne kommun	SE
+Lilltjärnen	s	59.7077	13.0124	Västra Ämtervik, Sunne kommun	SE
+Lilltjärnen	s	59.7300	13.7211	Nyed, Karlstads kommun	SE
+Lilltjärnen	s	59.8073	13.3773	Ransäter, Munkfors kommun	SE
+Lilltjärnen	s	59.8093	14.0304	Färnebo, Filipstads kommun	SE
+Lilltjärnen	s	59.8188	14.7876	Hjulsjö, Hällefors kommun	SE
+Lilltjärnen	s	59.8809	13.7519	Sunnemo, Hagfors kommun	SE
+Lilltjärnen	s	59.9226	13.3454	Sunne kommun	SE
+Lilltjärnen	s	59.9806	12.9577	Sunne kommun	SE
+Lilltjärnen	s	60.0114	13.0235	Lysvik, Sunne kommun	SE
+Lilltjärnen	s	60.0120	12.5827	Bogen, Arvika kommun	SE
+Lilltjärnen	s	60.0735	13.9385	Gustav Adolf, Hagfors kommun	SE
+Lilltjärnen	s	60.0929	14.3351	Säfsnäs, Ludvika kommun	SE
+Lilltjärnen	s	60.2041	12.9275	Fryksände, Torsby kommun	SE
+Lilltjärnen	s	60.2128	14.1908	Säfsnäs, Ludvika kommun	SE
+Lilltjärnen	s	60.2136	12.6828	Östmark, Torsby kommun	SE
+Lilltjärnen	s	60.2289	12.8913	Fryksände, Torsby kommun	SE
+Lilltjärnen	s	60.2528	14.0363	Äppelbo, Vansbro kommun	SE
+Lilltjärnen	s	60.2531	14.1662	Nås, Vansbro kommun	SE
+Lilltjärnen	s	60.2701	12.9717	Fryksände, Torsby kommun	SE
+Lilltjärnen	s	60.2730	13.9763	Äppelbo, Vansbro kommun	SE
+Lilltjärnen	s	60.2927	13.5354	Ekshärad, Hagfors kommun	SE
+Lilltjärnen	s	60.3074	12.5140	Östmark, Torsby kommun	SE
+Lilltjärnen	s	60.3818	12.7591	Östmark, Torsby kommun	SE
+Lilltjärnen	s	60.7038	15.0338	Leksand, Leksands kommun	SE
+Lilltjärnen	s	60.7401	14.3541	Sollerön, Mora kommun	SE
+Lilltjärnen	s	60.7733	14.2035	Venjan, Mora kommun	SE
+Lilltjärnen	s	60.7839	16.8934	Ockelbo kommun	SE
+Lilltjärnen	s	60.8094	14.2482	Sollerön, Mora kommun	SE
+Lilltjärnen	s	60.8102	17.1161	Hille, Gävle kommun	SE
+Lilltjärnen	s	60.9357	15.2105	Rättvik, Rättviks kommun	SE
+Lilltjärnen	s	60.9542	13.7475	Venjan, Mora kommun	SE
+Lilltjärnen	s	60.9548	16.8962	Hamrånge, Gävle kommun	SE
+Lilltjärnen	s	61.0242	14.4156	Mora kommun	SE
+Lilltjärnen	s	61.0349	14.1513	Mora kommun	SE
+Lilltjärnen	s	61.0621	16.0008	Bollnäs kommun	SE
+Lilltjärnen	s	61.0944	17.0997	Skog, Söderhamns kommun	SE
+Lilltjärnen	s	61.1239	15.7067	Alfta, Ovanåkers kommun	SE
+Lilltjärnen	s	61.1329	15.2162	Ore, Rättviks kommun	SE
+Lilltjärnen	s	61.1404	14.2727	Älvdalen, Älvdalens kommun	SE
+Lilltjärnen	s	61.1583	15.3907	Ore, Rättviks kommun	SE
+Lilltjärnen	s	61.1883	16.1986	Bollnäs kommun	SE
+Lilltjärnen	s	61.2350	14.1886	Våmhus, Mora kommun	SE
+Lilltjärnen	s	61.2834	14.0040	Älvdalen, Älvdalens kommun	SE
+Lilltjärnen	s	61.2935	15.1956	Ore, Rättviks kommun	SE
+Lilltjärnen	s	61.3191	17.0267	Norrala, Söderhamns kommun	SE
+Lilltjärnen	s	61.3373	16.8763	Mo, Söderhamns kommun	SE
+Lilltjärnen	s	61.3829	15.5585	Voxna, Ovanåkers kommun	SE
+Lilltjärnen	s	61.3997	15.8998	Ovanåker, Ovanåkers kommun	SE
+Lilltjärnen	s	61.4644	16.6012	Arbrå, Bollnäs kommun	SE
+Lilltjärnen	s	61.4688	15.7881	Ovanåker, Ovanåkers kommun	SE
+Lilltjärnen	s	61.4871	14.7404	Orsa kommun	SE
+Lilltjärnen	s	61.5228	15.3969	Voxna, Ovanåkers kommun	SE
+Lilltjärnen	s	61.5322	15.5964	Ovanåker, Ovanåkers kommun	SE
+Lilltjärnen	s	61.5630	15.5269	Ovanåker, Ovanåkers kommun	SE
+Lilltjärnen	s	61.6508	15.4614	Färila, Ljusdals kommun	SE
+Lilltjärnen	s	61.6775	12.6587	Särna, Älvdalens kommun	SE
+Lilltjärnen	s	61.7220	15.1268	Los, Ljusdals kommun	SE
+Lilltjärnen	s	61.7225	15.2918	Los, Ljusdals kommun	SE
+Lilltjärnen	s	61.7500	15.8008	Färila, Ljusdals kommun	SE
+Lilltjärnen	s	61.7554	15.4636	Färila, Ljusdals kommun	SE
+Lilltjärnen	s	61.7563	15.3538	Ljusdal, Ljusdals kommun	SE
+Lilltjärnen	s	61.7636	14.9188	Los, Ljusdals kommun	SE
+Lilltjärnen	s	61.7647	15.5074	Färila, Ljusdals kommun	SE
+Lilltjärnen	s	61.7915	13.0059	Särna, Älvdalens kommun	SE
+Lilltjärnen	s	61.8077	12.4789	Idre, Älvdalens kommun	SE
+Lilltjärnen	s	61.8179	14.9921	Los, Ljusdals kommun	SE
+Lilltjärnen	s	61.8594	15.8685	Ljusdal, Ljusdals kommun	SE
+Lilltjärnen	s	61.9038	16.3476	Delsbo, Hudiksvalls kommun	SE
+Lilltjärnen	s	61.9363	14.6929	Älvros, Härjedalens kommun	SE
+Lilltjärnen	s	61.9670	13.1013	Idre, Älvdalens kommun	SE
+Lilltjärnen	s	61.9749	17.3275	Jättendal, Nordanstigs kommun	SE
+Lilltjärnen	s	62.0052	15.6278	Ljusdal, Ljusdals kommun	SE
+Lilltjärnen	s	62.0231	14.4285	Sveg, Härjedalens kommun	SE
+Lilltjärnen	s	62.0394	12.3491	Idre, Älvdalens kommun	SE
+Lilltjärnen	s	62.0456	15.3204	Färila, Ljusdals kommun	SE
+Lilltjärnen	s	62.0578	14.7254	Älvros, Härjedalens kommun	SE
+Lilltjärnen	s	62.0658	12.7543	Idre, Älvdalens kommun	SE
+Lilltjärnen	s	62.0666	15.9368	Ljusdal, Ljusdals kommun	SE
+Lilltjärnen	s	62.1223	14.2555	Sveg, Härjedalens kommun	SE
+Lilltjärnen	s	62.1283	17.3713	Gnarp, Nordanstigs kommun	SE
+Lilltjärnen	s	62.1451	16.0720	Ljusdal, Ljusdals kommun	SE
+Lilltjärnen	s	62.1492	16.8953	Hassela, Nordanstigs kommun	SE
+Lilltjärnen	s	62.1564	16.3095	Bjuråker, Hudiksvalls kommun	SE
+Lilltjärnen	s	62.1846	15.6801	Ramsjö, Ljusdals kommun	SE
+Lilltjärnen	s	62.2140	16.7048	Attmar, Sundsvalls kommun	SE
+Lilltjärnen	s	62.2311	15.7080	Ramsjö, Ljusdals kommun	SE
+Lilltjärnen	s	62.2461	15.1901	Ytterhogdal, Härjedalens kommun	SE
+Lilltjärnen	s	62.2712	17.1828	Attmar, Sundsvalls kommun	SE
+Lilltjärnen	s	62.2753	16.8056	Attmar, Sundsvalls kommun	SE
+Lilltjärnen	s	62.3011	16.1382	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.3253	17.0399	Tuna, Sundsvalls kommun	SE
+Lilltjärnen	s	62.3393	14.6454	Rätan, Bergs kommun	SE
+Lilltjärnen	s	62.3614	14.6232	Rätan, Bergs kommun	SE
+Lilltjärnen	s	62.3657	15.9301	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.3667	13.3275	Hede, Härjedalens kommun	SE
+Lilltjärnen	s	62.3769	15.4655	Haverö, Ånge kommun	SE
+Lilltjärnen	s	62.4069	15.8731	Borgsjö, Ånge kommun	SE
+Lilltjärnen	s	62.4247	16.1002	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.4530	12.5952	Tännäs, Härjedalens kommun	SE
+Lilltjärnen	s	62.4692	16.3948	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.4693	12.6235	Tännäs, Härjedalens kommun	SE
+Lilltjärnen	s	62.4765	15.1971	Haverö, Ånge kommun	SE
+Lilltjärnen	s	62.4858	12.8999	Hede, Härjedalens kommun	SE
+Lilltjärnen	s	62.5075	15.0823	Haverö, Ånge kommun	SE
+Lilltjärnen	s	62.5180	16.0654	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.5238	16.1977	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.5343	16.9912	Indal, Sundsvalls kommun	SE
+Lilltjärnen	s	62.5364	17.6164	Hässjö, Timrå kommun	SE
+Lilltjärnen	s	62.5392	12.3206	Tännäs, Härjedalens kommun	SE
+Lilltjärnen	s	62.5541	13.0624	Hede, Härjedalens kommun	SE
+Lilltjärnen	s	62.5602	14.6687	Rätan, Bergs kommun	SE
+Lilltjärnen	s	62.5605	13.6867	Vemdalen, Härjedalens kommun	SE
+Lilltjärnen	s	62.5677	16.5085	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.5822	14.8935	Haverö, Ånge kommun	SE
+Lilltjärnen	s	62.5848	13.0767	Hede, Härjedalens kommun	SE
+Lilltjärnen	s	62.5944	16.6577	Holm, Sundsvalls kommun	SE
+Lilltjärnen	s	62.6067	16.0787	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.6210	14.8243	Hackås, Bergs kommun	SE
+Lilltjärnen	s	62.6249	13.1445	Hede, Härjedalens kommun	SE
+Lilltjärnen	s	62.6469	14.3247	Åsarne, Bergs kommun	SE
+Lilltjärnen	s	62.6574	16.5196	Holm, Sundsvalls kommun	SE
+Lilltjärnen	s	62.6613	14.8972	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.6618	16.3742	Torp, Ånge kommun	SE
+Lilltjärnen	s	62.6711	15.2273	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.6727	16.8632	Liden, Sundsvalls kommun	SE
+Lilltjärnen	s	62.6732	13.2722	Storsjö, Bergs kommun	SE
+Lilltjärnen	s	62.6760	14.8152	Hackås, Bergs kommun	SE
+Lilltjärnen	s	62.6822	15.5854	Bräcke kommun	SE
+Lilltjärnen	s	62.6838	15.2003	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.6865	17.7964	Säbrå, Härnösands kommun	SE
+Lilltjärnen	s	62.6916	15.1190	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.6924	14.9240	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.6974	16.4894	Holm, Sundsvalls kommun	SE
+Lilltjärnen	s	62.7111	13.6638	Åsarne, Bergs kommun	SE
+Lilltjärnen	s	62.7174	13.9385	Åsarne, Bergs kommun	SE
+Lilltjärnen	s	62.7209	16.4191	Holm, Sundsvalls kommun	SE
+Lilltjärnen	s	62.7248	16.1806	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.7249	15.5889	Bräcke kommun	SE
+Lilltjärnen	s	62.7315	15.0515	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.7389	15.1910	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.7473	16.5051	Holm, Sundsvalls kommun	SE
+Lilltjärnen	s	62.7612	13.7862	Åsarne, Bergs kommun	SE
+Lilltjärnen	s	62.7654	15.8277	Bräcke kommun	SE
+Lilltjärnen	s	62.7690	13.8379	Åsarne, Bergs kommun	SE
+Lilltjärnen	s	62.7698	15.4090	Bräcke kommun	SE
+Lilltjärnen	s	62.7818	15.1983	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.7913	15.4446	Bräcke kommun	SE
+Lilltjärnen	s	62.7925	14.7504	Hackås, Bergs kommun	SE
+Lilltjärnen	s	62.7952	16.0867	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.7987	14.5696	Berg, Bergs kommun	SE
+Lilltjärnen	s	62.8028	13.9755	Myssjö, Bergs kommun	SE
+Lilltjärnen	s	62.8237	15.0680	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.8294	15.9818	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.8304	15.2685	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.8537	14.9177	Bodsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.8628	15.7307	Nyhem, Bräcke kommun	SE
+Lilltjärnen	s	62.8822	14.0525	Myssjö, Bergs kommun	SE
+Lilltjärnen	s	62.8825	15.3094	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.8857	16.4654	Fors, Ragunda kommun	SE
+Lilltjärnen	s	62.8894	15.6982	Nyhem, Bräcke kommun	SE
+Lilltjärnen	s	62.8916	15.0523	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.8921	15.5861	Nyhem, Bräcke kommun	SE
+Lilltjärnen	s	62.8964	15.9774	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9029	16.3374	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9106	14.2633	Myssjö, Bergs kommun	SE
+Lilltjärnen	s	62.9211	15.2091	Revsund, Bräcke kommun	SE
+Lilltjärnen	s	62.9220	16.1295	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9221	14.7132	Näs, Östersunds kommun	SE
+Lilltjärnen	s	62.9278	16.7664	Fors, Ragunda kommun	SE
+Lilltjärnen	s	62.9496	15.9925	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9593	15.1145	Sundsjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9726	15.8894	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9762	15.8169	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9775	13.2814	Oviken, Bergs kommun	SE
+Lilltjärnen	s	62.9832	15.7792	Hällesjö, Bräcke kommun	SE
+Lilltjärnen	s	62.9865	15.0418	Brunflo, Östersunds kommun	SE
+Lilltjärnen	s	62.9987	17.7152	Ytterlännäs, Kramfors kommun	SE
+Lilltjärnen	s	63.0126	15.1656	Sundsjö, Bräcke kommun	SE
+Lilltjärnen	s	63.0135	18.1075	Ullånger, Kramfors kommun	SE
+Lilltjärnen	s	63.0220	15.7018	Nyhem, Bräcke kommun	SE
+Lilltjärnen	s	63.0295	14.9541	Brunflo, Östersunds kommun	SE
+Lilltjärnen	s	63.0329	16.0379	Håsjö, Bräcke kommun	SE
+Lilltjärnen	s	63.0368	15.0805	Sundsjö, Bräcke kommun	SE
+Lilltjärnen	s	63.0442	14.2858	Oviken, Bergs kommun	SE
+Lilltjärnen	s	63.0593	15.4005	Sundsjö, Bräcke kommun	SE
+Lilltjärnen	s	63.0644	18.4671	Vibyggerå, Kramfors kommun	SE
+Lilltjärnen	s	63.0939	15.8834	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.0965	16.0698	Ragunda kommun	SE
+Lilltjärnen	s	63.1071	15.6646	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.1253	17.5898	Överlännäs, Sollefteå kommun	SE
+Lilltjärnen	s	63.1261	15.2510	Brunflo, Östersunds kommun	SE
+Lilltjärnen	s	63.1357	18.0870	Vibyggerå, Kramfors kommun	SE
+Lilltjärnen	s	63.1538	18.5944	Nätra, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.1546	15.4131	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.1720	16.2928	Ragunda kommun	SE
+Lilltjärnen	s	63.1790	13.7887	Hallen, Åre kommun	SE
+Lilltjärnen	s	63.1806	18.0241	Vibyggerå, Kramfors kommun	SE
+Lilltjärnen	s	63.1812	15.8064	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.1835	13.1915	Undersåker, Åre kommun	SE
+Lilltjärnen	s	63.1975	15.3495	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.2212	15.4370	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.2472	15.0677	Lit, Östersunds kommun	SE
+Lilltjärnen	s	63.2530	14.0597	Hallen, Åre kommun	SE
+Lilltjärnen	s	63.2569	15.5426	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.2604	16.4231	Edsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.2693	15.1581	Lit, Östersunds kommun	SE
+Lilltjärnen	s	63.2710	15.3674	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.2736	15.3211	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.2899	14.5842	Ås, Krokoms kommun	SE
+Lilltjärnen	s	63.2935	14.3872	Rödön, Krokoms kommun	SE
+Lilltjärnen	s	63.2965	18.6173	Själevad, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.3033	16.1103	Ragunda kommun	SE
+Lilltjärnen	s	63.3034	13.2580	Undersåker, Åre kommun	SE
+Lilltjärnen	s	63.3062	14.3452	Näskott, Krokoms kommun	SE
+Lilltjärnen	s	63.3116	14.2268	Näskott, Krokoms kommun	SE
+Lilltjärnen	s	63.3131	15.6973	Stugun, Ragunda kommun	SE
+Lilltjärnen	s	63.3186	15.4240	Lit, Östersunds kommun	SE
+Lilltjärnen	s	63.3349	15.1477	Lit, Östersunds kommun	SE
+Lilltjärnen	s	63.3354	17.4658	Ed, Sollefteå kommun	SE
+Lilltjärnen	s	63.3372	12.5255	Åre kommun	SE
+Lilltjärnen	s	63.3447	14.2705	Näskott, Krokoms kommun	SE
+Lilltjärnen	s	63.3529	13.9258	Alsen, Krokoms kommun	SE
+Lilltjärnen	s	63.3818	14.6654	Lit, Östersunds kommun	SE
+Lilltjärnen	s	63.3820	16.2698	Edsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.4030	17.2577	Resele, Sollefteå kommun	SE
+Lilltjärnen	s	63.4167	16.6810	Edsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.4221	14.2349	Offerdal, Krokoms kommun	SE
+Lilltjärnen	s	63.4357	19.2363	Grundsunda, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.4400	16.3846	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.4427	16.9585	Ådals-Liden, Sollefteå kommun	SE
+Lilltjärnen	s	63.4477	13.4068	Kall, Åre kommun	SE
+Lilltjärnen	s	63.4562	18.7374	Arnäs, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.4961	16.3497	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.4974	14.3539	Offerdal, Krokoms kommun	SE
+Lilltjärnen	s	63.5130	18.9586	Gideå, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.5360	16.5092	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.5365	16.1635	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.5369	18.9287	Gideå, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.5407	18.7820	Gideå, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.5497	17.2686	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.5551	15.6047	Hammerdal, Strömsunds kommun	SE
+Lilltjärnen	s	63.5621	15.5271	Hammerdal, Strömsunds kommun	SE
+Lilltjärnen	s	63.5646	16.3376	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.5655	12.8295	Kall, Åre kommun	SE
+Lilltjärnen	s	63.5672	18.9504	Gideå, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.5743	15.9964	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.5827	15.5333	Hammerdal, Strömsunds kommun	SE
+Lilltjärnen	s	63.5849	13.9589	Offerdal, Krokoms kommun	SE
+Lilltjärnen	s	63.6101	17.3513	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.6124	12.4944	Åre kommun	SE
+Lilltjärnen	s	63.6164	12.8146	Kall, Åre kommun	SE
+Lilltjärnen	s	63.6248	12.8918	Kall, Åre kommun	SE
+Lilltjärnen	s	63.6294	19.4707	Nordmaling, Nordmalings kommun	SE
+Lilltjärnen	s	63.6443	16.3319	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.6590	14.2775	Föllinge, Krokoms kommun	SE
+Lilltjärnen	s	63.6600	17.2308	Ådals-Liden, Sollefteå kommun	SE
+Lilltjärnen	s	63.6745	17.4565	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.6767	14.7518	Föllinge, Krokoms kommun	SE
+Lilltjärnen	s	63.6776	16.0785	Ramsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.6803	18.7955	Trehörningsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.6836	13.0786	Kall, Åre kommun	SE
+Lilltjärnen	s	63.6895	19.4201	Nordmaling, Nordmalings kommun	SE
+Lilltjärnen	s	63.6904	16.1443	Fjällsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.7000	15.7878	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.7200	15.2407	Hammerdal, Strömsunds kommun	SE
+Lilltjärnen	s	63.7357	13.9008	Offerdal, Krokoms kommun	SE
+Lilltjärnen	s	63.7463	15.8499	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.7476	13.0516	Kall, Åre kommun	SE
+Lilltjärnen	s	63.7519	15.1630	Gåxsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.7548	15.0722	Gåxsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.7647	12.4056	Kall, Åre kommun	SE
+Lilltjärnen	s	63.7709	15.9688	Fjällsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.7720	17.3883	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.7749	12.4448	Kall, Åre kommun	SE
+Lilltjärnen	s	63.7802	19.9641	Umeå kommun	SE
+Lilltjärnen	s	63.7823	15.0726	Gåxsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.7896	15.8111	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.8020	15.3362	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.8022	14.5136	Laxsjö, Krokoms kommun	SE
+Lilltjärnen	s	63.8057	12.9251	Kall, Åre kommun	SE
+Lilltjärnen	s	63.8170	14.8509	Laxsjö, Krokoms kommun	SE
+Lilltjärnen	s	63.8170	18.5528	Björna, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8171	15.9349	Fjällsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.8271	17.3449	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8310	18.0182	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8330	17.6782	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8340	14.8353	Laxsjö, Krokoms kommun	SE
+Lilltjärnen	s	63.8355	19.5485	Nordmaling, Nordmalings kommun	SE
+Lilltjärnen	s	63.8356	13.8586	Offerdal, Krokoms kommun	SE
+Lilltjärnen	s	63.8692	15.0910	Laxsjö, Krokoms kommun	SE
+Lilltjärnen	s	63.8704	17.6134	Anundsjö, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8747	18.4044	Björna, Örnsköldsviks kommun	SE
+Lilltjärnen	s	63.8885	15.4799	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.9013	16.6702	Junsele, Sollefteå kommun	SE
+Lilltjärnen	s	63.9124	15.7922	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.9197	17.7961	Åsele kommun	SE
+Lilltjärnen	s	63.9332	19.2816	Bjurholm, Bjurholms kommun	SE
+Lilltjärnen	s	63.9398	16.5108	Fjällsjö, Strömsunds kommun	SE
+Lilltjärnen	s	63.9402	16.2226	Bodum, Strömsunds kommun	SE
+Lilltjärnen	s	63.9426	16.0729	Bodum, Strömsunds kommun	SE
+Lilltjärnen	s	63.9666	16.3110	Bodum, Strömsunds kommun	SE
+Lilltjärnen	s	63.9668	15.8962	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	63.9681	17.8880	Åsele kommun	SE
+Lilltjärnen	s	64.0050	15.5668	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.0099	15.4703	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.0146	14.0125	Hotagen, Krokoms kommun	SE
+Lilltjärnen	s	64.0202	17.4737	Åsele kommun	SE
+Lilltjärnen	s	64.0243	15.1930	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.0315	19.4872	Vännäs kommun	SE
+Lilltjärnen	s	64.0368	19.9911	Umeå kommun	SE
+Lilltjärnen	s	64.0383	16.8184	Dorotea kommun	SE
+Lilltjärnen	s	64.0487	19.4388	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.0574	15.3432	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.0658	19.0040	Bjurholm, Bjurholms kommun	SE
+Lilltjärnen	s	64.0745	14.1708	Hotagen, Krokoms kommun	SE
+Lilltjärnen	s	64.0905	20.4847	Sävar, Umeå kommun	SE
+Lilltjärnen	s	64.0980	15.9232	Tåsjö, Strömsunds kommun	SE
+Lilltjärnen	s	64.0998	15.7705	Alanäs, Strömsunds kommun	SE
+Lilltjärnen	s	64.1043	20.5777	Bygdeå, Robertsfors kommun	SE
+Lilltjärnen	s	64.1045	17.3931	Åsele kommun	SE
+Lilltjärnen	s	64.1093	16.9710	Åsele kommun	SE
+Lilltjärnen	s	64.1207	19.6485	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.1223	17.4429	Åsele kommun	SE
+Lilltjärnen	s	64.1301	14.2059	Hotagen, Krokoms kommun	SE
+Lilltjärnen	s	64.1403	20.3951	Sävar, Umeå kommun	SE
+Lilltjärnen	s	64.1637	15.9272	Tåsjö, Strömsunds kommun	SE
+Lilltjärnen	s	64.1822	20.5503	Bygdeå, Robertsfors kommun	SE
+Lilltjärnen	s	64.1882	15.1620	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.2114	15.4690	Alanäs, Strömsunds kommun	SE
+Lilltjärnen	s	64.2196	20.4164	Bygdeå, Robertsfors kommun	SE
+Lilltjärnen	s	64.2280	16.8366	Åsele kommun	SE
+Lilltjärnen	s	64.2518	19.4321	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.2536	19.7478	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.2681	16.3935	Dorotea kommun	SE
+Lilltjärnen	s	64.2749	16.2423	Dorotea kommun	SE
+Lilltjärnen	s	64.2843	20.0770	Sävar, Umeå kommun	SE
+Lilltjärnen	s	64.3071	20.7889	Bygdeå, Robertsfors kommun	SE
+Lilltjärnen	s	64.3073	20.1319	Sävar, Umeå kommun	SE
+Lilltjärnen	s	64.3139	19.3556	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.3260	14.6863	Frostviken, Strömsunds kommun	SE
+Lilltjärnen	s	64.3272	18.0320	Fredrika, Åsele kommun	SE
+Lilltjärnen	s	64.3295	20.2166	Sävar, Umeå kommun	SE
+Lilltjärnen	s	64.3328	14.9811	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.3364	20.4825	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.3667	19.9805	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.3699	20.2985	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.3748	15.8590	Dorotea kommun	SE
+Lilltjärnen	s	64.3767	17.8473	Åsele kommun	SE
+Lilltjärnen	s	64.3780	15.3417	Alanäs, Strömsunds kommun	SE
+Lilltjärnen	s	64.3954	19.9768	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.3965	19.4460	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.3991	21.3793	Lövånger, Skellefteå kommun	SE
+Lilltjärnen	s	64.4030	19.4120	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.4045	18.2656	Lycksele kommun	SE
+Lilltjärnen	s	64.4089	15.5253	Tåsjö, Strömsunds kommun	SE
+Lilltjärnen	s	64.4248	19.3154	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.4319	17.7220	Åsele kommun	SE
+Lilltjärnen	s	64.4374	19.5959	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.4448	19.7695	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.4543	15.1327	Ström, Strömsunds kommun	SE
+Lilltjärnen	s	64.4600	17.2873	Vilhelmina kommun	SE
+Lilltjärnen	s	64.4688	19.0872	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.4724	20.1435	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.4728	15.0546	Frostviken, Strömsunds kommun	SE
+Lilltjärnen	s	64.4757	19.9985	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.4758	19.9446	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.5137	15.4066	Tåsjö, Strömsunds kommun	SE
+Lilltjärnen	s	64.5241	21.0907	Lövånger, Skellefteå kommun	SE
+Lilltjärnen	s	64.5255	19.5308	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5272	17.0570	Vilhelmina kommun	SE
+Lilltjärnen	s	64.5347	19.6757	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5460	19.7754	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5471	19.8203	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.5533	15.6367	Dorotea kommun	SE
+Lilltjärnen	s	64.5574	19.6116	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5611	19.7611	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5823	21.1584	Bureå, Skellefteå kommun	SE
+Lilltjärnen	s	64.5824	20.5871	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.5849	14.1448	Frostviken, Strömsunds kommun	SE
+Lilltjärnen	s	64.5867	19.2682	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5950	19.5904	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.5966	19.3916	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.6012	18.6625	Lycksele kommun	SE
+Lilltjärnen	s	64.6051	19.4223	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.6182	19.2486	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.6283	16.8943	Vilhelmina kommun	SE
+Lilltjärnen	s	64.6551	17.5510	Vilhelmina kommun	SE
+Lilltjärnen	s	64.6654	13.8087	Frostviken, Strömsunds kommun	SE
+Lilltjärnen	s	64.6813	19.5183	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.6938	21.2222	Skellefteå kommun	SE
+Lilltjärnen	s	64.7070	19.2451	Degerfors, Vindelns kommun	SE
+Lilltjärnen	s	64.7253	17.7692	Lycksele kommun	SE
+Lilltjärnen	s	64.7272	18.3482	Lycksele kommun	SE
+Lilltjärnen	s	64.7280	17.6910	Lycksele kommun	SE
+Lilltjärnen	s	64.7318	20.2896	Skellefteå kommun	SE
+Lilltjärnen	s	64.7520	19.6800	Burträsk, Skellefteå kommun	SE
+Lilltjärnen	s	64.7652	21.2617	Skellefteå kommun	SE
+Lilltjärnen	s	64.7696	19.7518	Norsjö kommun	SE
+Lilltjärnen	s	64.7765	19.8809	Norsjö kommun	SE
+Lilltjärnen	s	64.7818	18.1578	Lycksele kommun	SE
+Lilltjärnen	s	64.7853	19.3753	Norsjö kommun	SE
+Lilltjärnen	s	64.8216	18.8770	Lycksele kommun	SE
+Lilltjärnen	s	64.8304	20.3854	Skellefteå kommun	SE
+Lilltjärnen	s	64.8398	20.5872	Skellefteå kommun	SE
+Lilltjärnen	s	64.8406	18.1561	Lycksele kommun	SE
+Lilltjärnen	s	64.8417	20.4328	Skellefteå kommun	SE
+Lilltjärnen	s	64.8494	20.0575	Norsjö kommun	SE
+Lilltjärnen	s	64.8505	18.5150	Lycksele kommun	SE
+Lilltjärnen	s	64.8551	19.9535	Norsjö kommun	SE
+Lilltjärnen	s	64.8640	19.0957	Lycksele kommun	SE
+Lilltjärnen	s	64.8855	20.2122	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	64.9028	14.1686	Frostviken, Strömsunds kommun	SE
+Lilltjärnen	s	64.9107	16.9602	Stensele, Storumans kommun	SE
+Lilltjärnen	s	64.9193	19.4619	Norsjö kommun	SE
+Lilltjärnen	s	64.9436	19.6098	Norsjö kommun	SE
+Lilltjärnen	s	64.9651	20.1252	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	64.9685	20.2354	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	64.9715	18.2074	Lycksele kommun	SE
+Lilltjärnen	s	64.9919	18.8606	Norsjö kommun	SE
+Lilltjärnen	s	64.9936	19.0028	Norsjö kommun	SE
+Lilltjärnen	s	65.0335	19.9823	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	65.0343	21.1543	Byske, Skellefteå kommun	SE
+Lilltjärnen	s	65.0445	19.5199	Norsjö kommun	SE
+Lilltjärnen	s	65.0733	21.2928	Byske, Skellefteå kommun	SE
+Lilltjärnen	s	65.0810	18.9117	Malå kommun	SE
+Lilltjärnen	s	65.0825	19.6403	Norsjö kommun	SE
+Lilltjärnen	s	65.0970	19.4292	Norsjö kommun	SE
+Lilltjärnen	s	65.1072	18.4348	Lycksele kommun	SE
+Lilltjärnen	s	65.1265	20.2990	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	65.1313	16.6063	Stensele, Storumans kommun	SE
+Lilltjärnen	s	65.1484	20.5576	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	65.2401	20.6778	Piteå kommun	SE
+Lilltjärnen	s	65.2410	16.5785	Stensele, Storumans kommun	SE
+Lilltjärnen	s	65.2817	20.0805	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	65.2978	19.9669	Jörn, Skellefteå kommun	SE
+Lilltjärnen	s	65.3375	20.1648	Piteå kommun	SE
+Lilltjärnen	s	65.3662	16.1411	Stensele, Storumans kommun	SE
+Lilltjärnen	s	65.3800	20.1733	Piteå kommun	SE
+Lilltjärnen	s	65.3953	20.4131	Piteå kommun	SE
+Lilltjärnen	s	65.3979	18.8987	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.4170	21.9107	Nederluleå, Luleå kommun	SE
+Lilltjärnen	s	65.4583	18.5830	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.5036	20.7310	Piteå kommun	SE
+Lilltjärnen	s	65.5243	19.7368	Piteå kommun	SE
+Lilltjärnen	s	65.5459	21.4188	Norrfjärden, Piteå kommun	SE
+Lilltjärnen	s	65.5564	20.1554	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.5612	18.6619	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.5875	17.7660	Sorsele kommun	SE
+Lilltjärnen	s	65.5981	20.4607	Piteå kommun	SE
+Lilltjärnen	s	65.5995	21.3033	Norrfjärden, Piteå kommun	SE
+Lilltjärnen	s	65.6017	18.1281	Arjeplog, Arjeplogs kommun	SE
+Lilltjärnen	s	65.6196	19.1964	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.6339	21.2037	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.6390	20.7612	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.6467	21.5914	Nederluleå, Luleå kommun	SE
+Lilltjärnen	s	65.6485	18.3370	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.6946	17.7605	Arjeplog, Arjeplogs kommun	SE
+Lilltjärnen	s	65.6998	20.0986	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.7032	20.7444	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.7068	17.9815	Arjeplog, Arjeplogs kommun	SE
+Lilltjärnen	s	65.7235	20.1173	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.7353	20.6541	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.7399	20.1479	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.7623	19.4665	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnen	s	65.7801	17.5021	Arjeplog, Arjeplogs kommun	SE
+Lilltjärnen	s	65.8137	21.3519	Överluleå, Bodens kommun	SE
+Lilltjärnen	s	65.8186	20.3137	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.8216	21.0241	Överluleå, Bodens kommun	SE
+Lilltjärnen	s	65.8449	22.5202	Råneå, Luleå kommun	SE
+Lilltjärnen	s	65.8510	22.0064	Överluleå, Bodens kommun	SE
+Lilltjärnen	s	65.8575	21.8587	Överluleå, Bodens kommun	SE
+Lilltjärnen	s	65.8800	20.2138	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.9067	20.7399	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.9092	22.9485	Nederkalix, Kalix kommun	SE
+Lilltjärnen	s	65.9133	23.1164	Nederkalix, Kalix kommun	SE
+Lilltjärnen	s	65.9161	20.2652	Älvsby, Älvsbyns kommun	SE
+Lilltjärnen	s	65.9232	22.5108	Råneå, Luleå kommun	SE
+Lilltjärnen	s	65.9457	21.4158	Överluleå, Bodens kommun	SE
+Lilltjärnen	s	65.9514	23.0286	Nederkalix, Kalix kommun	SE
+Lilltjärnen	s	65.9530	22.2533	Råneå, Luleå kommun	SE
+Lilltjärnen	s	65.9635	22.0839	Råneå, Luleå kommun	SE
+Lilltjärnen	s	66.0020	21.7610	Råneå, Bodens kommun	SE
+Lilltjärnen	s	66.0203	22.6196	Töre, Kalix kommun	SE
+Lilltjärnen	s	66.0433	21.9578	Råneå, Luleå kommun	SE
+Lilltjärnen	s	66.0677	22.4252	Töre, Kalix kommun	SE
+Lilltjärnen	s	66.0739	23.2046	Nederkalix, Kalix kommun	SE
+Lilltjärnen	s	66.1116	21.9581	Råneå, Bodens kommun	SE
+Lilltjärnen	s	66.1343	21.7313	Råneå, Bodens kommun	SE
+Lilltjärnen	s	66.1827	20.5721	Edefors, Bodens kommun	SE
+Lilltjärnen	s	66.2174	20.8439	Edefors, Bodens kommun	SE
+Lilltjärnen	s	66.2316	21.0679	Edefors, Bodens kommun	SE
+Lilltjärnen	s	66.3570	18.5475	Arjeplog, Arjeplogs kommun	SE
+Lilltjärnen	s	66.3688	22.0392	Överkalix kommun	SE
+Lilltjärnen	s	66.3828	20.9985	Edefors, Bodens kommun	SE
+Lilltjärnet	s	58.9758	11.9271	Håbol, Dals-Ed kommun	SE
+Lilltjärnet	s	59.0514	12.4925	Edsleskog, Åmåls kommun	SE
+Lilltjärnet	s	59.2666	12.5331	Långserud, Säffle kommun	SE
+Lilltjärnet	s	59.7282	12.9389	Brunskog, Arvika kommun	SE
+Lilltjärnet	s	59.8379	12.0381	Skillingmark, Eda kommun	SE
+Lilltjärnet	s	60.6779	12.7757	Södra Finnskoga, Torsby kommun	SE
+Lilltjärnflotjärnen	s	62.7163	15.5180	Bräcke kommun	SE
+Lilltjärnhålet	s	62.8130	15.9180	Hällesjö, Bräcke kommun	SE
+Lilltjärnrn	s	65.2659	20.2375	Jörn, Skellefteå kommun	SE
+Lilltjärnsbäcken	a	58.8204	14.3178	Älgarås, Töreboda kommun	SE
+Lilltjärnsbäcken	a	60.0780	13.9299	Gustav Adolf, Hagfors kommun	SE
+Lilltjärnsbäcken	a	61.3813	15.5612	Voxna, Ovanåkers kommun	SE
+Lilltjärnsbäcken	a	61.8586	15.8747	Ljusdal, Ljusdals kommun	SE
+Lilltjärnsbäcken	a	62.2744	16.8070	Attmar, Sundsvalls kommun	SE
+Lilltjärnsbäcken	a	62.6024	15.5246	Borgsjö, Ånge kommun	SE
+Lilltjärnsbäcken	a	64.0428	19.4958	Degerfors, Vindelns kommun	SE
+Lilltrysslingen	s	59.0833	14.5000	Örebro	SE
+Lillträsk	s	57.8842	18.9980	Bunge, Gotland kommun	SE
+Lillträsk	s	65.8833	22.1167	Norrbotten	SE
+Lillträskbäcken	a	64.8826	20.2139	Jörn, Skellefteå kommun	SE
+Lillträskbäcken	a	64.9095	20.6205	Skellefteå kommun	SE
+Lillträskbäcken	a	65.0832	19.6358	Norsjö kommun	SE
+Lillträskbäcken	a	65.1764	20.4788	Jörn, Skellefteå kommun	SE
+Lillträskbäcken	a	65.2905	19.8465	Jörn, Skellefteå kommun	SE
+Lillträskbäcken	a	65.3364	20.1776	Piteå kommun	SE
+Lillträskbäcken	a	65.6742	21.1108	Älvsby, Älvsbyns kommun	SE
+Lillträskbäcken	a	65.9133	22.2607	Råneå, Luleå kommun	SE
+Lillträskbäcken	a	65.9464	21.4271	Överluleå, Bodens kommun	SE
+Lillträskbäcken	a	66.1040	22.5251	Töre, Kalix kommun	SE
+Lillträskbäcken	a	66.1868	21.8212	Råneå, Bodens kommun	SE
+Lillträskbäcken	a	66.2833	22.2167	Norrbotten	SE
+Lillträsket	s	59.4483	18.6754	Värmdö kommun	SE
+Lillträsket	s	59.4717	18.7687	Ljusterö, Österåkers kommun	SE
+Lillträsket	s	59.4735	18.2511	Österåker, Österåkers kommun	SE
+Lillträsket	s	59.7777	19.1772	Rådmansö, Norrtälje kommun	SE
+Lillträsket	s	59.8022	18.9629	Vätö, Norrtälje kommun	SE
+Lillträsket	s	59.8286	18.9013	Vätö, Norrtälje kommun	SE
+Lillträsket	s	60.3403	18.1794	Börstil, Östhammars kommun	SE
+Lillträsket	s	63.5546	19.7688	Hörnefors, Umeå kommun	SE
+Lillträsket	s	64.1455	20.4480	Sävar, Umeå kommun	SE
+Lillträsket	s	64.2323	19.9728	Degerfors, Vindelns kommun	SE
+Lillträsket	s	64.2433	19.2549	Degerfors, Vindelns kommun	SE
+Lillträsket	s	64.3689	19.9661	Degerfors, Vindelns kommun	SE
+Lillträsket	s	64.4024	20.1238	Burträsk, Skellefteå kommun	SE
+Lillträsket	s	64.4487	18.0674	Lycksele kommun	SE
+Lillträsket	s	64.4803	18.9793	Lycksele kommun	SE
+Lillträsket	s	64.5118	21.3579	Lövånger, Skellefteå kommun	SE
+Lillträsket	s	64.5385	21.3454	Bureå, Skellefteå kommun	SE
+Lillträsket	s	64.5570	19.4129	Degerfors, Vindelns kommun	SE
+Lillträsket	s	64.5582	20.1444	Burträsk, Skellefteå kommun	SE
+Lillträsket	s	64.6720	18.0051	Lycksele kommun	SE
+Lillträsket	s	64.8240	19.3629	Norsjö kommun	SE
+Lillträsket	s	64.9341	20.6544	Skellefteå kommun	SE
+Lillträsket	s	64.9380	19.3596	Norsjö kommun	SE
+Lillträsket	s	64.9452	20.1922	Jörn, Skellefteå kommun	SE
+Lillträsket	s	64.9974	18.5610	Lycksele kommun	SE
+Lillträsket	s	65.0459	19.3405	Norsjö kommun	SE
+Lillträsket	s	65.0772	20.0576	Jörn, Skellefteå kommun	SE
+Lillträsket	s	65.0807	19.6193	Norsjö kommun	SE
+Lillträsket	s	65.1207	21.4947	Hortlax, Piteå kommun	SE
+Lillträsket	s	65.1712	20.4677	Jörn, Skellefteå kommun	SE
+Lillträsket	s	65.1945	19.4177	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	s	65.1955	18.3467	Malå kommun	SE
+Lillträsket	s	65.2164	19.6067	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	s	65.2283	18.1300	Sorsele kommun	SE
+Lillträsket	s	65.2742	18.9950	Malå kommun	SE
+Lillträsket	s	65.2867	19.8363	Jörn, Skellefteå kommun	SE
+Lillträsket	s	65.3269	17.9586	Sorsele kommun	SE
+Lillträsket	s	65.3371	19.3419	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	s	65.3414	20.1632	Piteå kommun	SE
+Lillträsket	s	65.3524	19.4578	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	s	65.3557	19.9119	Jörn, Skellefteå kommun	SE
+Lillträsket	s	65.3568	17.8199	Sorsele kommun	SE
+Lillträsket	s	65.3978	19.2477	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	s	65.4399	20.5665	Piteå kommun	SE
+Lillträsket	s	65.4493	21.6165	Norrfjärden, Piteå kommun	SE
+Lillträsket	s	65.4709	20.9824	Piteå kommun	SE
+Lillträsket	s	65.4990	20.9736	Piteå kommun	SE
+Lillträsket	s	65.5052	20.7587	Piteå kommun	SE
+Lillträsket	s	65.5365	20.9471	Älvsby, Älvsbyns kommun	SE
+Lillträsket	s	65.5646	20.8596	Älvsby, Älvsbyns kommun	SE
+Lillträsket	s	65.5858	17.7598	Sorsele kommun	SE
+Lillträsket	s	65.6012	21.8436	Nederluleå, Luleå kommun	SE
+Lillträsket	s	65.6719	20.7634	Älvsby, Älvsbyns kommun	SE
+Lillträsket	s	65.6740	21.1279	Älvsby, Älvsbyns kommun	SE
+Lillträsket	s	65.7542	22.3003	Nederluleå, Luleå kommun	SE
+Lillträsket	s	65.7938	23.0816	Nederkalix, Kalix kommun	SE
+Lillträsket	s	65.8098	21.8143	Överluleå, Bodens kommun	SE
+Lillträsket	s	65.8164	17.0001	Sorsele kommun	SE
+Lillträsket	s	65.8338	21.8909	Överluleå, Bodens kommun	SE
+Lillträsket	s	65.8392	22.6629	Töre, Kalix kommun	SE
+Lillträsket	s	65.8756	23.5284	Nederkalix, Kalix kommun	SE
+Lillträsket	s	65.8789	22.1131	Råneå, Luleå kommun	SE
+Lillträsket	s	65.9164	22.2530	Råneå, Luleå kommun	SE
+Lillträsket	s	65.9528	22.1665	Råneå, Luleå kommun	SE
+Lillträsket	s	66.0105	21.6083	Råneå, Bodens kommun	SE
+Lillträsket	s	66.0286	22.0458	Råneå, Luleå kommun	SE
+Lillträsket	s	66.0473	22.2555	Råneå, Luleå kommun	SE
+Lillträsket	s	66.0953	22.8325	Töre, Kalix kommun	SE
+Lillträsket	s	66.1023	22.5154	Töre, Kalix kommun	SE
+Lillträsket	s	66.1199	22.2668	Råneå, Luleå kommun	SE
+Lillträsket	s	66.1451	21.9657	Råneå, Bodens kommun	SE
+Lillträsket	s	66.1652	22.9711	Överkalix kommun	SE
+Lillträsket	s	66.1988	21.8157	Råneå, Bodens kommun	SE
+Lillträsket	s	66.2007	21.9411	Råneå, Bodens kommun	SE
+Lillträsket	s	66.2741	22.1241	Råneå, Luleå kommun	SE
+Lillträsket	s	66.3210	22.1609	Överkalix kommun	SE
+Lillträsket	s	66.4273	22.8412	Överkalix kommun	SE
+Lillträsket	s	66.4941	22.5263	Överkalix kommun	SE
+Lillträsket	s	66.6489	22.1906	Överkalix kommun	SE
+Lillträskgraven	a	65.1181	21.4897	Hortlax, Piteå kommun	SE
+Lillträsktjärnen	s	65.9505	21.4279	Överluleå, Bodens kommun	SE
+Lillträskån	a	66.3175	22.1756	Överkalix kommun	SE
+Lilltunnmyrtjärnen	s	60.9240	15.7495	Enviken, Falu kommun	SE
+Lilltupptjärnen	s	60.8843	15.6473	Enviken, Falu kommun	SE
+Lillturingen	s	59.2333	17.4333	Stockholm	SE
+Lilltärnan	s	60.5743	17.1633	Gävle kommun	SE
+Lilltärnen	s	58.7576	14.7088	Askersund, Askersunds kommun	SE
+Lilltöveln	s	57.9285	15.5620	Kisa, Kinda kommun	SE
+Nedre Lilltjärnen	s	61.2537	16.1949	Bollnäs kommun	SE
+Nedre Lilltjärnen	s	63.5582	12.8906	Kall, Åre kommun	SE
+Nedre Lilltjärnen	s	64.3723	15.3380	Alanäs, Strömsunds kommun	SE
+Nedre Lilltjärnen	s	65.7893	15.0312	Tärna, Storumans kommun	SE
+Nedre-Lillträsket	s	65.2190	21.3236	Hortlax, Piteå kommun	SE
+Norra Lilltjärnen	s	62.8409	16.2185	Hällesjö, Bräcke kommun	SE
+Norra Lillträsk	s	65.2167	21.3167	Norrbotten	SE
+Södra Lilltjärnen	s	62.8386	16.2085	Hällesjö, Bräcke kommun	SE
+Södra Lillträsket	s	66.4815	22.2948	Överkalix kommun	SE
+Västra Lilltjärnen	s	65.3763	17.3799	Sorsele kommun	SE
+Västra Lillträsket	s	64.8367	20.7442	Skellefteå kommun	SE
+Östra Lilltjärnen	s	65.3623	17.4042	Sorsele kommun	SE
+Östra Lillträsk	s	65.2167	21.3500	Norrbotten	SE
+Östra Lillträsket	s	64.8298	20.7859	Skellefteå kommun	SE
+Övre Lilltjärnen	s	61.2567	16.1914	Bollnäs kommun	SE
+Övre Lilltjärnen	s	63.5614	12.8781	Kall, Åre kommun	SE
+Övre Lilltjärnen	s	65.7855	14.9944	Tärna, Storumans kommun	SE
+Övre-Lillträsket	s	65.2162	21.3458	Hortlax, Piteå kommun	SE
+Lilltjärnen	s	60.0227	23.8671	Nyland	FI
+Lilltjärnen	s	60.0692	23.4759	Nyland	FI
+Lilltregrenspotten	s	60.1723	23.5145	Raaseporin, Nyland	FI
+Lillträsk	s	60.0396	24.5053	Nyland	FI
+Lillträsk	s	60.0527	23.1928	Raaseporin, Nyland	FI
+Lillträsk	s	60.0642	23.3741	Nyland	FI
+Lillträsk	s	60.0695	24.4013	Helsinki sub-region, Nyland	FI
+Lillträsk	s	60.0884	23.1435	Raaseporin, Nyland	FI
+Lillträsk	s	60.0889	24.5200	Nyland	FI
+Lillträsk	s	60.0891	23.2391	Raaseporin, Nyland	FI
+Lillträsk	s	60.1081	24.3992	Helsinki sub-region, Nyland	FI
+Lillträsk	s	60.1129	23.0624	Salo, Egentliga Finland	FI		Vähäjärvi
+Lillträsk	s	60.2156	24.2206	Nyland	FI
+Lillträsk	s	60.3019	24.6531	Helsinki sub-region, Nyland	FI
+Lillträsk	s	60.3302	25.3299	Helsinki sub-region, Nyland	FI
+Lillträsk	s	63.1897	22.1688	Vaasa, Österbotten	FI
+Lillträsk	s	63.2117	22.0937	Vaasa, Österbotten	FI
+Lillträsk	s	63.2146	22.1553	Vaasa, Österbotten	FI
+Lillträsk	s	63.2748	22.3425	Vaasa, Österbotten	FI
+Lillträsk	s	63.2814	21.1146	Vaasa, Österbotten	FI
+Lillträsket	s	59.8785	23.3906	Nyland	FI
+Lillträsket	s	59.9246	22.9191	Nyland	FI
+Lillträsket	s	59.9270	22.4653	Åboland-Turunmaa, Egentliga Finland	FI
+Lillträsket	s	59.9372	23.5791	Raaseporin, Nyland	FI
+Lillträsket	s	59.9445	23.0470	Nyland	FI
+Lillträsket	s	59.9715	23.2394	Raaseporin, Nyland	FI
+Lillträsket	s	59.9866	23.4027	Nyland	FI
+Lillträsket	s	60.0163	23.2444	Raaseporin, Nyland	FI
+Lillträsket	s	60.0224	23.3710	Nyland	FI
+Lillträsket	s	60.0329	23.1243	Raaseporin, Nyland	FI
+Lillträsket	s	60.0354	23.6430	Raaseporin, Nyland	FI
+Lillträsket	s	60.0472	22.3928	Åboland-Turunmaa, Egentliga Finland	FI
+Lillträsket	s	60.0724	22.5497	Egentliga Finland	FI
+Lillträsket	s	60.0875	23.3407	Nyland	FI
+Lillträsket	s	60.1095	23.5619	Raaseporin, Nyland	FI
+Lillträsket	s	60.1541	22.0019	Egentliga Finland	FI
+Lillträsket	s	60.2006	21.8195	Åboland-Turunmaa, Egentliga Finland	FI
+Lillträsket	s	60.3447	25.7921	Porvoo, Nyland	FI
+Lillträsket	s	60.4075	25.7189	Porvoo, Nyland	FI
+Lillträsket	s	60.4216	26.1282	Nyland	FI
+Lillträsket	s	60.6430	25.7858	Porvoo, Nyland	FI
+Lillträsket	s	62.0152	21.4919	Pori, Satakunta	FI		Vähäjärvi
+Lillträsket	s	62.3419	21.4326	Sydösterbotten, Österbotten	FI
+Lillträsket	s	62.3845	21.5258	Sydösterbotten, Österbotten	FI
+Lillträsket	s	62.5103	21.2550	Sydösterbotten, Österbotten	FI
+Lillträsket	s	62.7792	21.6125	Österbotten	FI
+Lillträsket	s	63.1171	21.9542	Vaasa, Österbotten	FI
+Lillträsket	s	63.3090	21.6621	Vaasa, Österbotten	FI
+Lillträsket	s	63.5307	23.2214	Jakobstadsregionen, Österbotten	FI
+Lillträsket	s	63.5709	22.3679	Jakobstadsregionen, Österbotten	FI
+Lillträsket	s	63.6544	23.0763	Jakobstadsregionen, Österbotten	FI
+Lillträsket	s	63.6939	23.0979	Jakobstadsregionen, Österbotten	FI
+Lillträsket	s	63.8842	23.2531	Kokkola, Mellersta Österbotten	FI		Pieni Päiväjärvi
+Lilltärnan	s	60.4369	25.7956	Porvoo, Nyland	FI
+Västra Lillträsket	s	60.0128	23.3866	Nyland	FI
+Östra Lillträsket	s	60.0146	23.3962	Nyland	FI
+Lilltannsjö	o	63.2697	17.7427	Skorped, Örnsköldsviks kommun	SE
+Lillterrsjö	o	63.6667	16.5833	Sollefteå kommun	SE
+Lilltjära	o	61.2100	16.6281	Hanebo, Bollnäs kommun	SE
+Lilltjäran	o	59.7440	18.2409	Fasterna, Norrtälje kommun	SE
+Lilltjärn	o	59.8492	12.7622	Mangskog, Arvika kommun	SE
+Lilltjärn	o	65.1143	19.2227	Malå kommun	SE
+Lilltjärnbodarna	o	62.8625	15.7212	Nyhem, Bräcke kommun	SE
+Lilltjärnbrännan	o	64.9205	19.4589	Norsjö kommun	SE
+Lilltjärnen	o	62.5834	15.5284	Borgsjö, Ånge kommun	SE
+Lilltjärnkojan	o	64.1893	15.1634	Ström, Strömsunds kommun	SE
+Lilltjärnkojan	o	65.8095	19.6953	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilltjärnlandet	o	66.0753	23.1904	Nederkalix, Kalix kommun	SE
+Lilltjärnmyran	o	63.4987	16.8992	Ådals-Liden, Sollefteå kommun	SE
+Lilltjärnvallen	o	62.5598	13.6910	Vemdalen, Härjedalens kommun	SE
+Lilltomta	o	59.0562	17.1874	Björnlunda, Gnesta kommun	SE
+Lilltomta	o	59.1075	17.1514	Gåsinge-Dillnäs, Gnesta kommun	SE
+Lilltomta	o	59.5276	17.7523	Västra Ryd, Upplands-Bro kommun	SE
+Lilltomta	o	59.5620	15.5797	Fellingsbro, Lindesbergs kommun	SE
+Lilltorp	o	56.1690	12.6771	Väsby, Höganäs kommun	SE
+Lilltorp	o	58.9716	17.5253	Trosa-Vagnhärad, Trosa kommun	SE
+Lilltorp	o	58.9845	17.6711	Mörkö, Södertälje kommun	SE
+Lilltorp	o	58.9862	16.9347	Ripsa, Nyköpings kommun	SE
+Lilltorp	o	58.9991	17.1230	Björnlunda, Gnesta kommun	SE
+Lilltorp	o	59.0442	12.6138	Åmål, Åmåls kommun	SE
+Lilltorp	o	59.3458	18.7251	Djurö, Värmdö kommun	SE
+Lilltorp	o	59.4534	18.5642	Ljusterö, Österåkers kommun	SE
+Lilltorp	o	59.5420	17.8368	Ed, Upplands Väsby kommun	SE
+Lilltorp	o	59.7250	19.0077	Rådmansö, Norrtälje kommun	SE
+Lilltorp	o	59.9580	13.0916	Sunne kommun	SE
+Lilltorp	o	60.4438	16.5637	Torsåker, Hofors kommun	SE
+Lilltorpet	o	55.6152	13.4403	Gödelöv, Lunds kommun	SE
+Lilltorpet	o	58.0244	14.1301	Brandstorp, Habo kommun	SE
+Lilltorpet	o	58.3034	14.8303	Svanshals, Ödeshögs kommun	SE
+Lilltorpet	o	59.9043	15.0217	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lilltorpet	o	60.5950	15.5730	Stora Kopparberg, Falu kommun	SE
+Lillträsk	o	64.2333	19.9833	Vindelns kommun	SE
+Lillträsk	o	65.0828	19.6288	Norsjö kommun	SE
+Lillträsk	o	65.2881	19.8509	Jörn, Skellefteå kommun	SE
+Lillträsk	o	65.5051	20.7483	Piteå kommun	SE
+Lillträsk	o	65.6652	20.7680	Älvsby, Älvsbyns kommun	SE
+Lillträsk	o	66.0279	22.0498	Råneå, Luleå kommun	SE
+Lillträsk	o	66.0872	21.9763	Råneå, Bodens kommun	SE
+Lillträsk	o	66.1642	22.9973	Nederkalix, Kalix kommun	SE
+Lilltua	o	56.1665	14.1212	Knislinge, Östra Göinge kommun	SE
+Lilltäkt	o	60.6283	15.7485	Sundborn, Falu kommun	SE
+Lilltäppan	o	59.0607	17.5010	Överjärna, Södertälje kommun	SE
+Lilltäppan	o	59.7537	15.1467	Linde, Lindesbergs kommun	SE
+Lilltäppan	o	60.0942	16.5849	Möklinta, Sala kommun	SE
+Lilltäppan	o	60.1472	13.4186	Ekshärad, Hagfors kommun	SE
+Lilltäppan	o	60.1709	13.4475	Ekshärad, Hagfors kommun	SE
+Norra Lillterrsjö	o	63.6589	16.5876	Ramsele, Sollefteå kommun	SE
+Södra Lillterrsjö	o	63.6491	16.6017	Ramsele, Sollefteå kommun	SE
+Östra Lillträsk	o	64.8327	20.7663	Skellefteå kommun	SE
+Lilltervo	o	60.2249	22.1990	Åboland-Turunmaa, Egentliga Finland	FI
+Lilltötar	o	60.1450	23.9760	Helsinki sub-region, Nyland	FI
+Lilltannåviken	v	63.2591	17.6950	Överlännäs, Sollefteå kommun	SE
+Lilltjärnen	v	62.5999	17.6543	Stigsjö, Härnösands kommun	SE
+Lilltjärnen	v	63.9213	16.0875	Fjällsjö, Strömsunds kommun	SE
+Lilltjärnviken	v	64.0196	13.9954	Hotagen, Krokoms kommun	SE
+Lilltjärnviken	v	64.4742	20.1432	Burträsk, Skellefteå kommun	SE
+Lilltjärnviken	v	64.8193	19.3433	Norsjö kommun	SE
+Lilltjärnviken	v	65.6218	19.1914	Arvidsjaur, Arvidsjaurs kommun	SE
+Lillträsket	v	64.9790	20.6891	Byske, Skellefteå kommun	SE
+Lillträsket	v	65.3579	17.8211	Sorsele kommun	SE
+Lillträsket	v	65.9593	21.4379	Överluleå, Bodens kommun	SE
+Lilltrön	v	58.9652	17.2665	Frustuna, Gnesta kommun	SE

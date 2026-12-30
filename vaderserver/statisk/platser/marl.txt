@@ -1,0 +1,73 @@
+Marl	T	51.6567	7.0904	Nordrhein-Westfalen	DE	91398
+Marlboro	T	40.3154	-74.2463	New Jersey	US	40191
+Marlborough	T	42.3459	-71.5523	Massachusetts	US	39818
+Marlow	T	51.5693	-0.7742	England	GB	18261
+Marly-le-Roi	T	48.8667	2.0833	Île-de-France	FR	17404
+Marlborough	T	49.2295	-122.9899	British Columbia	CA	14169
+Marly	T	50.3456	3.5496	Hauts-de-France	FR	11681
+Marly	T	49.0638	6.1543	Grand Est	FR	10997
+Marlton	T	39.8912	-74.9218	New Jersey	US	10133
+Marlboro Village	T	38.8305	-76.7696	Maryland	US	9438
+Marlton	T	38.7737	-76.7900	Maryland	US	9031
+Marlborough	T	51.0592	-113.9681	Alberta	CA	8910
+Marlborough	T	51.4203	-1.7295	England	GB	8395
+Marlborough Park	T	51.0583	-113.9444	Alberta	CA	8290
+Marly	T	46.7761	7.1646	Fribourg	CH	7653
+Marles-les-Mines	T	50.5048	2.5088	Hauts-de-France	FR	6198
+Marly-la-Ville	T	49.0820	2.5035	Île-de-France	FR	6034
+Marlin	T	31.3063	-96.8980	Texas	US	5682
+Marlow Heights	T	38.8210	-76.9540	Maryland	US	5618
+Marlow	T	54.1544	12.5726	Mecklenburg-Vorpommern	DE	4881
+Marlow	T	34.6481	-97.9581	Oklahoma	US	4594
+Marliéria	T	-19.7122	-42.7322	Minas Gerais	BR	4592
+Marlboro Meadows	T	38.8362	-76.7150	Maryland	US	3672
+Marlboro	T	41.6056	-73.9715	New York	US	3669
+Marlenheim	T	48.6213	7.4910	Grand Est	FR	3559
+Marle	T	49.7401	3.7706	Hauts-de-France	FR	2561
+Marlborough	T	38.5703	-90.3371	Missouri	US	2191
+Marlengo	T	46.6526	11.1455	Sydtyrolen	IT	1942
+Marldon	T	50.4551	-3.5968	England	GB	1838
+Marleston	T	-34.9476	138.5596	South Australia	AU	1817
+Marlette	T	43.3270	-83.0802	Michigan	US	1801
+Marloffstein	T	49.6179	11.0632	Bayern	DE	1612
+Marles-en-Brie	T	48.7278	2.8800	Île-de-France	FR	1476
+Marlhes	T	45.2831	4.3962	Auvergne-Rhône-Alpes	FR	1462
+Marloth Park	T	-25.3651	31.7846	Mpumalanga	ZA	1198
+Marlborough	T	42.9042	-72.2079	New Hampshire	US	1094
+Marlinton	T	38.2234	-80.0945	West Virginia	US	1029
+Marlow	T	43.1159	-72.1970	New Hampshire	US	796
+Marlens	T	45.7656	6.3445	Auvergne-Rhône-Alpes	FR	775
+Marlow Lagoon	T	-12.4913	130.9641	Northern Territory	AU	753
+Marlieux	T	46.0644	5.0722	Auvergne-Rhône-Alpes	FR	736
+Marlton	T	49.8625	-97.2716	Manitoba	CA	705
+Marlin	T	40.6784	-76.2452	Pennsylvania	US	661
+Marl	T	52.4845	8.3658	Niedersachsen	DE	570
+Marle	T	52.4242	6.4806	Overijssel	NL	550
+Marlo	T	-37.7962	148.5319	Victoria	AU	520
+Marliana	T	43.9338	10.7702	Toscana	IT	134
+Marlabeng	T	-6.8943	112.9838	Jawa Timur	ID
+Marloken	s	62.0713	15.9762	Ljusdal, Ljusdals kommun	SE
+Marlången	s	58.7580	15.3981	Tjällmo, Motala kommun	SE
+Märlobäcken	a	62.4713	17.2980	Timrå kommun	SE
+Västra Märlingen	s	62.7333	15.2833	Jämtland	SE
+Östra Märlingen	s	62.7167	15.3167	Jämtland	SE
+Marl Loch	s	56.0191	-2.8562	East Lothian, Skottland	GB
+Marlach	a	49.4366	8.3053	Rheinland-Pfalz	DE
+Marlakan	s	62.8775	7.9242	Gjemnes, Møre og Romsdal	NO
+Marleitenbach	a	48.3000	16.1667	Niederösterreich	AT
+Marlhioux	a	45.3000	2.4000	Cantal, Auvergne-Rhône-Alpes	FR
+Marlie Loch	s	56.5667	-3.4000	Perth and Kinross, Skottland	GB
+Marlinska Reka	a	45.7603	16.8347		HR
+Marlower Bach	a	54.5217	13.5119	Mecklenburg-Vorpommern	DE
+Märlam	s	60.2910	24.5808	Helsinki sub-region, Nyland	FI		Meerlampi
+Mårlitjørn	s	58.8124	7.6872	Bygland, Agder fylke	NO
+Marlingshult	o	58.7560	15.3906	Tjällmo, Motala kommun	SE
+Marlingstorp	o	58.7663	15.4018	Tjällmo, Motala kommun	SE
+Märlan	o	57.5841	15.8922	Vimmerby kommun	SE
+Märlan	o	62.0349	15.8775	Ljusdal, Ljusdals kommun	SE
+Märlingsbodarna	o	62.7470	15.2803	Bräcke kommun	SE
+Märlingsbodarna	o	62.7474	15.2487	Bodsjö, Bräcke kommun	SE
+Märlmon	o	62.7785	15.2952	Bräcke kommun	SE
+Märlo	o	62.4723	17.2997	Timrå kommun	SE
+Marland	o	60.3500	5.0667	Øygarden, Vestland fylke	NO
+Märlax	o	60.4533	26.2551	Loviisa, Nyland	FI		Määrlahti

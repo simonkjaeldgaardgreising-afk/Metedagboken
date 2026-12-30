@@ -1,0 +1,104 @@
+Hallviken	s	63.7615	15.5576	Hammerdal, Strömsunds kommun	SE
+Hällvasseln	a	61.2308	14.5286	Orsa kommun	SE
+Hällvasslan	a	61.2333	14.5833	Dalarna	SE
+Hällvatten-Räbbvattnet	s	63.9480	16.0010	Bodum, Strömsunds kommun	SE
+Hällvattenån	a	63.9835	16.0140	Bodum, Strömsunds kommun	SE
+Hällvattmyrbäcken	a	63.9778	15.9775	Bodum, Strömsunds kommun	SE
+Hällvattnet	s	63.5024	17.6748	Anundsjö, Örnsköldsviks kommun	SE
+Hällviken	s	63.7666	16.7253	Junsele, Sollefteå kommun	SE
+Hållvadet	a	62.5843	13.6935	Vemdalen, Härjedalens kommun	SE
+Hållviksjön	s	59.9429	18.4167	Edsbro, Norrtälje kommun	SE
+Lill-Hällvattenbäcken	a	64.0153	15.9585	Alanäs, Strömsunds kommun	SE
+Lill-Hällvattnet	s	64.0321	15.9442	Alanäs, Strömsunds kommun	SE
+Lilla Hällvattnet	s	64.0333	15.9333	Jämtland	SE
+Stor-Hällvattnet	s	63.9998	15.9290	Alanäs, Strömsunds kommun	SE
+Stora Hällvattnet	s	64.0000	15.9667	Jämtland	SE
+Hallvardsbekken	a	63.1150	11.7015	Tydal, Trøndelag fylke	NO
+Hallvardstjørna	s	63.3587	10.7891	Malvik, Trøndelag fylke	NO
+Hallvardtindvatnan	s	66.1182	13.3935	Vefsn, Nordland fylke	NO
+Hallvardtjønna	s	63.8257	10.5718	Steinkjer, Trøndelag fylke	NO
+Hallvardtjørna	s	62.9409	11.8891	Tydal, Trøndelag fylke	NO
+Hallvardtjørna	s	64.5404	13.4464	Lierne, Trøndelag fylke	NO
+Hallvardtjørna	s	65.2982	13.3559	Grane, Nordland fylke	NO
+Hallvardåtbekken	a	62.6581	11.5218	Røros, Trøndelag fylke	NO
+Hallvarptjenn	s	59.0692	9.8135	Porsgrunn, Telemark fylke	NO
+Hallvorsbekken	a	59.0603	7.2106	Valle, Agder fylke	NO
+Hallvorsdippel	s	59.1705	9.8103	Porsgrunn, Telemark fylke	NO
+Hallvorstjørn	s	59.0612	7.2007	Valle, Agder fylke	NO
+Hallvorstjørn	s	59.6181	9.1800	Notodden, Telemark fylke	NO
+Hallvorstjørni	s	59.0020	7.2497	Valle, Agder fylke	NO
+Hallvortjønnloken	s	62.4560	12.0462	Røros, Trøndelag fylke	NO
+Hallvallen	o	63.1439	14.0326	Hallen, Åre kommun	SE
+Hallvards	o	56.9798	18.2341	Vamlingbo, Gotland kommun	SE
+Hallvards	o	57.5820	18.2288	Västerhejde, Gotland kommun	SE
+Hallvide	o	57.1740	18.3899	Eke, Gotland kommun	SE
+Hallvide	o	57.2162	18.2331	Silte, Gotland kommun	SE
+Hallvide	o	57.5496	18.5122	Dalhem, Gotland kommun	SE
+Hallvik	o	57.3559	12.8975	Mjöbäck, Svenljunga kommun	SE
+Hallvik	o	57.6749	12.9559	Borås kommun	SE
+Hallvik	o	57.7931	12.9748	Fristad, Borås kommun	SE
+Hallviken	o	59.0142	16.7598	Forssa, Flens kommun	SE
+Hallviken	o	63.7344	15.5208	Hammerdal, Strömsunds kommun	SE
+Hällvallen	o	65.3659	21.4357	Piteå kommun	SE
+Hällvattnet	o	63.9933	15.9919	Bodum, Strömsunds kommun	SE
+Hällveberg	o	57.3623	16.4548	Misterhult, Oskarshamns kommun	SE
+Hällvik	o	59.0456	16.1451	Floda, Katrineholms kommun	SE
+Hällvik	o	59.5020	17.2426	Kungs-Husby, Enköpings kommun	SE
+Hällvik	o	66.1155	17.8911	Arjeplog, Arjeplogs kommun	SE
+Hällviken	o	59.5529	15.4867	Fellingsbro, Lindesbergs kommun	SE
+Hällviks soldattorp	o	59.0574	16.1329	Floda, Katrineholms kommun	SE
+Hällvreten	o	59.3685	16.4307	Eskilstuna kommun	SE
+Hällvreten	o	60.0686	17.2441	Harbo, Heby kommun	SE
+Hållvallen	o	61.5179	13.1437	Särna, Älvdalens kommun	SE
+Hållvallen	o	61.7309	14.7461	Hamra, Ljusdals kommun	SE
+Hållvallen	o	61.7606	12.8486	Särna, Älvdalens kommun	SE
+Hållvallen	o	61.8825	13.7512	Lillhärdal, Härjedalens kommun	SE
+Hållvallen	o	62.5142	12.4929	Tännäs, Härjedalens kommun	SE
+Hållvallen	o	62.5830	13.6516	Vemdalen, Härjedalens kommun	SE
+Hållvallen	o	62.6714	13.1708	Hede, Härjedalens kommun	SE
+Hållvallen	o	62.7789	13.1465	Storsjö, Bergs kommun	SE
+Hållvallen	o	63.2377	12.9511	Undersåker, Åre kommun	SE
+Hållvastby	o	59.6453	18.4580	Riala, Norrtälje kommun	SE
+Hållvastbynäs	o	59.6526	18.4442	Riala, Norrtälje kommun	SE
+Hållvik	o	59.9320	18.4128	Edsbro, Norrtälje kommun	SE
+Lilla Hallvards	o	57.1810	18.1742	Hablingbo, Gotland kommun	SE
+Stora Hallvards	o	57.2227	18.2437	Silte, Gotland kommun	SE
+Hallvorsrud	o	60.2667	10.5333	Jevnaker, Akershus fylke	NO
+Hallviken	v	59.2728	16.1867	Öja, Eskilstuna kommun	SE
+Hallviken	v	59.3732	13.4207	Karlstad, Karlstads kommun	SE
+Hallviken	v	63.7652	15.5553	Hammerdal, Strömsunds kommun	SE
+Hallvuopio	v	67.4328	22.5490	Junosuando, Pajala kommun	SE
+Hällvarpet	v	61.4411	17.1806	Enånger, Hudiksvalls kommun	SE
+Hällvattenviken	v	63.9556	16.1317	Bodum, Strömsunds kommun	SE
+Hällvik	v	59.5014	17.2405	Kungs-Husby, Enköpings kommun	SE
+Hällvik	v	60.2712	18.6573	Gräsö, Östhammars kommun	SE
+Hällvikarna	v	60.8963	17.1639	Hamrånge, Gävle kommun	SE
+Hällviken	v	57.9380	16.7599	Loftahammar, Västerviks kommun	SE
+Hällviken	v	59.2066	18.8421	Nämdö, Värmdö kommun	SE
+Hällviken	v	59.2615	16.0641	Öja, Eskilstuna kommun	SE
+Hällviken	v	60.0476	15.5209	Söderbärke, Smedjebackens kommun	SE
+Hällviken	v	60.3123	18.5898	Gräsö, Östhammars kommun	SE
+Hällviken	v	60.4209	16.9089	Hedesunda, Gävle kommun	SE
+Hällviken	v	60.6818	15.4454	Stora Kopparberg, Falu kommun	SE
+Hällviken	v	60.7614	15.2467	Leksand, Leksands kommun	SE
+Hällviken	v	61.7258	16.6878	Delsbo, Hudiksvalls kommun	SE
+Hällviken	v	62.1695	17.0777	Attmar, Sundsvalls kommun	SE
+Hällviken	v	62.7336	15.2909	Bräcke kommun	SE
+Hällviken	v	63.2392	18.5186	Nätra, Örnsköldsviks kommun	SE
+Hällviken	v	63.5194	18.4434	Björna, Örnsköldsviks kommun	SE
+Hällviken	v	63.6384	16.1429	Ramsele, Sollefteå kommun	SE
+Hällviken	v	63.6689	16.9434	Junsele, Sollefteå kommun	SE
+Hällviken	v	63.6738	18.4311	Björna, Örnsköldsviks kommun	SE
+Hällviken	v	63.7664	16.7263	Junsele, Sollefteå kommun	SE
+Hällviken	v	64.1182	16.7633	Dorotea kommun	SE
+Hällviken	v	64.1382	17.7290	Åsele kommun	SE
+Hällviken	v	64.3718	21.1392	Lövånger, Skellefteå kommun	SE
+Hällviken	v	64.4643	21.2736	Lövånger, Skellefteå kommun	SE
+Hällviken	v	64.6667	21.1502	Bureå, Skellefteå kommun	SE
+Hällviken	v	65.8935	22.4144	Råneå, Luleå kommun	SE
+Hällviken	v	65.9722	21.8066	Råneå, Bodens kommun	SE
+Hällviken	v	66.0810	17.9251	Arjeplog, Arjeplogs kommun	SE
+Hållvik	v	61.1154	14.1037	Mora kommun	SE
+Hållviken	v	58.6667	15.9342	Risinge, Finspångs kommun	SE
+Norra Hållviken	v	60.9328	13.4852	Lima, Malung-Sälens kommun	SE
+Södra Hållviken	v	60.9270	13.4927	Lima, Malung-Sälens kommun	SE

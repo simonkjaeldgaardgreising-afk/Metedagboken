@@ -1,0 +1,55 @@
+Hoeryŏng	T	42.4411	129.7460	North Hamgyong	KP	43831
+Hoensbroek	T	50.9239	5.9253	Limburg	NL	25000
+Hoeyang	T	38.7103	127.5983	Kangwŏn-do	KP	21111
+Hoemul-li	T	41.4339	129.6700	North Hamgyong	KP	11681
+Hœnheim	T	48.6222	7.7555	Grand Est	FR	10921
+Hoeilaart	T	50.7673	4.4684	Flandern	BE	10272
+Hoevelaken	T	52.1750	5.4583	Gelderland	NL	9800
+Hoek van Holland	T	51.9775	4.1333	Sydholland	NL	9400
+Hoeselt	T	50.8471	5.4877	Flandern	BE	9265
+Hoevenen	T	51.3060	4.4020	Flandern	BE	8473
+Hoeven	T	51.5792	4.5833	Noord-Brabant	NL	4895
+Hoerdt	T	48.6976	7.7829	Grand Est	FR	4347	Hœrdt
+Hoedspruit	T	-24.3512	30.9533	Limpopo	ZA	3782
+Hoegaarden	T	50.7756	4.8895	Flandern	BE	3226
+Hoepertingen	T	50.8122	5.2844	Flandern	BE	2264
+Hoeven	T	51.6721	5.6344	Noord-Brabant	NL	1960
+Hoeleden	T	50.8666	4.9854	Flandern	BE	1831
+Hoek	T	53.2045	5.8019	Friesland	NL	1100
+Hoes Heights	T	39.3405	-76.6371	Maryland	US	930
+Hoenderloo	T	52.1175	5.8792	Gelderland	NL	730
+Hoelbeek	T	50.8721	5.5591	Flandern	BE	537
+Hoelea	T	-8.2156	123.7414	East Nusa Tenggara	ID
+Hoenam	T	36.4445	127.5803	North Chungcheong	KR
+Hoedet	a	62.0017	13.7651	Sveg, Härjedalens kommun	SE
+Hoe Stream	a	51.3101	-0.5450	Surrey, England	GB
+Hoefgraaf	a	51.7511	5.3532	Noord-Brabant	NL
+Hoeggbekken	a	63.0563	11.6081	Tydal, Trøndelag fylke	NO
+Hoekevaart	a	51.3038	3.3626	Provincie West-Vlaanderen, Flandern	BE
+Hoeksloot	a	52.7212	5.2737	Nordholland	NL
+Hoeksmeer	s	53.2936	6.7857	Groningen	NL
+Hoekvaart	a	52.8356	5.0179	Nordholland	NL
+Hoekwanttocht	a	52.4258	5.6265	Flevoland	NL
+Hoemelva	a	62.5679	8.1123	Molde, Møre og Romsdal	NO
+Hoemsbekken	a	63.2176	11.2543	Selbu, Trøndelag fylke	NO
+Hoemselva	a	63.6937	11.2131	Levanger, Trøndelag fylke	NO
+Hoenderbeek	a	51.1000	5.1167	Provincie Limburg, Flandern	BE
+Hoendernesterbeek	a	52.1531	6.1809	Gelderland	NL
+Hoendiep	a	53.2138	6.5459	Gemeente Groningen, Groningen	NL
+Hoensvannet	s	59.7888	9.7618	Øvre Eiker, Buskerud	NO
+Hoensvannsløken	s	59.7966	9.7646	Øvre Eiker, Buskerud	NO
+Hoerediep	a	53.2548	6.3361	Groningen	NL
+Hoevelakensche Beek	a	52.1699	5.4958	Gelderland	NL
+Hoevenbeek	a	50.9333	5.2167	Provincie Limburg, Flandern	BE
+Hoevervaart	a	52.6240	4.6806	Nordholland	NL
+Hoezenbroekbeck	a	50.8000	4.1000	Flandern	BE
+Hoëgne	a	50.5667	5.8000	Province de Liège, Vallonien	BE
+Hoëne	a	48.5462	0.4342	Orne, Normandie	FR
+Lough Hoe	s	54.0753	-8.9614	Sligo, Connacht	IE
+Lough Hoe River	a	54.0753	-8.9114	Sligo, Connacht	IE
+Hoeberg	o	57.5356	15.3996	Kråkshult, Eksjö kommun	SE
+Hoed	o	56.3165	10.8112	Syddjurs Kommune, Mittjylland	DK
+Hoem	o	62.9606	8.0320	Gjemnes, Møre og Romsdal	NO
+Høed	o	55.2325	10.0419	Assens Kommune, Syddanmark	DK
+Høed	o	55.5134	11.8463	Ringsted Kommune, Själland	DK
+Høed	o	55.6748	11.4429	Holbæk Kommune, Själland	DK

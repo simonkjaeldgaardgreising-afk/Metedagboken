@@ -1,0 +1,922 @@
+Storskog	T	60.2696	25.0540	Nyland	FI	16452	Suurmetsä
+Storslett	T	69.7678	21.0247	Troms fylke	NO	1455
+Storsteinnes	T	69.2408	19.2344	Troms fylke	NO	1076
+Inre-Storslytjärnen	s	65.0987	21.0984	Byske, Skellefteå kommun	SE
+Lill-Storsjöavan	s	62.8844	13.4899	Oviken, Bergs kommun	SE
+Norra Storsjön	s	62.0510	15.3174	Färila, Ljusdals kommun	SE
+Stor-Storsjöavan	s	62.8894	13.4818	Oviken, Bergs kommun	SE
+Storsaivis	s	66.4581	21.8853	Gällivare kommun	SE
+Storsandbäcken	a	64.0091	20.8910	Bygdeå, Robertsfors kommun	SE
+Storsandforsen	a	60.0165	13.5486	Norra Råda, Hagfors kommun	SE
+Storsandsbäcken	a	59.6400	14.7240	Grythyttan, Hällefors kommun	SE
+Storsandsbäcken	a	59.8475	14.5911	Hällefors kommun	SE
+Storsandsjön	s	64.1333	19.1000	Västerbotten	SE
+Storsandviken	s	63.5081	19.7251	Nordmaling, Nordmalings kommun	SE
+Storsandviken	s	63.8513	18.4833	Bjurholm, Bjurholms kommun	SE
+Storselbäcken	a	64.5829	15.5195	Dorotea kommun	SE
+Storselet	a	63.1076	15.7432	Stugun, Ragunda kommun	SE
+Storselet	a	63.1247	15.1004	Brunflo, Östersunds kommun	SE
+Storselet	a	63.2602	15.0388	Lit, Östersunds kommun	SE
+Storselet	a	63.5817	14.4124	Aspås, Krokoms kommun	SE
+Storselet	a	64.1257	15.9374	Tåsjö, Strömsunds kommun	SE
+Storselet	a	64.3915	20.0248	Degerfors, Vindelns kommun	SE
+Storselet	a	64.4014	19.7319	Degerfors, Vindelns kommun	SE
+Storselet	a	64.4497	19.9158	Degerfors, Vindelns kommun	SE
+Storselet	a	64.5644	20.0780	Burträsk, Skellefteå kommun	SE
+Storselet	a	64.5811	15.4995	Dorotea kommun	SE
+Storselet	a	64.6059	20.9705	Bureå, Skellefteå kommun	SE
+Storselet	a	64.7972	15.2946	Dorotea kommun	SE
+Storselet	a	64.9326	20.5603	Skellefteå kommun	SE
+Storselet	a	65.1823	20.8729	Byske, Skellefteå kommun	SE
+Storselet	a	65.2190	19.5796	Arvidsjaur, Arvidsjaurs kommun	SE
+Storselet	a	65.2829	15.9537	Vilhelmina kommun	SE
+Storselet	a	65.4149	18.1626	Sorsele kommun	SE
+Storselet	a	65.4559	19.4439	Arvidsjaur, Arvidsjaurs kommun	SE
+Storselet	a	65.5410	21.2080	Piteå kommun	SE
+Storselet	a	65.5483	20.9773	Älvsby, Älvsbyns kommun	SE
+Storselet	a	65.6691	18.1434	Arjeplog, Arjeplogs kommun	SE
+Storselet	a	66.3041	21.8375	Råneå, Bodens kommun	SE
+Storselet	s	62.8138	14.8745	Bodsjö, Bräcke kommun	SE
+Storselet	s	62.8340	15.7830	Nyhem, Bräcke kommun	SE
+Storselet	s	63.4382	17.6227	Skorped, Örnsköldsviks kommun	SE
+Storselet	s	63.4704	17.6043	Skorped, Örnsköldsviks kommun	SE
+Storselet	s	63.7500	17.8024	Anundsjö, Örnsköldsviks kommun	SE
+Storselet	s	64.2855	15.3868	Alanäs, Strömsunds kommun	SE
+Storselet	s	64.3059	15.8781	Tåsjö, Strömsunds kommun	SE
+Storselet	s	64.4484	19.9196	Degerfors, Vindelns kommun	SE
+Storselet	s	64.5659	20.2993	Burträsk, Skellefteå kommun	SE
+Storselet	s	64.5780	19.8586	Burträsk, Skellefteå kommun	SE
+Storselet	s	64.5812	15.4636	Dorotea kommun	SE
+Storselet	s	64.5941	19.9599	Burträsk, Skellefteå kommun	SE
+Storselet	s	64.6055	20.9528	Bureå, Skellefteå kommun	SE
+Storselet	s	64.7982	15.2875	Dorotea kommun	SE
+Storselet	s	64.8605	19.1147	Lycksele kommun	SE
+Storselet	s	64.8974	16.2929	Vilhelmina kommun	SE
+Storselet	s	64.9764	18.9581	Norsjö kommun	SE
+Storselet	s	64.9797	19.0064	Norsjö kommun	SE
+Storselet	s	65.0033	18.7697	Malå kommun	SE
+Storselet	s	65.0652	20.1018	Jörn, Skellefteå kommun	SE
+Storselet	s	65.1756	17.4978	Stensele, Storumans kommun	SE
+Storselet	s	65.2159	19.5796	Arvidsjaur, Arvidsjaurs kommun	SE
+Storselet	s	65.4118	18.1486	Sorsele kommun	SE
+Storselet	s	65.6694	18.1242	Arjeplog, Arjeplogs kommun	SE
+Storselet	s	65.9101	17.2840	Arjeplog, Arjeplogs kommun	SE
+Storselet	s	66.0959	22.8968	Töre, Kalix kommun	SE
+Storselet	s	66.2698	18.3563	Arjeplog, Arjeplogs kommun	SE
+Storselet	s	66.3039	21.8126	Råneå, Bodens kommun	SE
+Storselet	s	66.3609	21.7859	Råneå, Bodens kommun	SE
+Storselet	s	66.7634	18.1823	Jokkmokk, Jokkmokks kommun	SE
+Storselforsen	a	62.8532	15.8167	Hällesjö, Bräcke kommun	SE
+Storselforsen	a	64.3835	20.0359	Degerfors, Vindelns kommun	SE
+Storselforsen	a	64.9566	19.4275	Norsjö kommun	SE
+Storselforsen	a	65.5449	21.2087	Piteå kommun	SE
+Storselmorbäcken	a	64.9568	19.4398	Norsjö kommun	SE
+Storselssjön	s	63.7557	18.1154	Anundsjö, Örnsköldsviks kommun	SE
+Storselsån	a	63.7214	18.1954	Anundsjö, Örnsköldsviks kommun	SE
+Storseltjärnen	s	65.6675	18.1328	Arjeplog, Arjeplogs kommun	SE
+Storsickentjärnen	s	63.7172	13.9175	Offerdal, Krokoms kommun	SE
+Storsillret	s	61.8183	12.3845	Idre, Älvdalens kommun	SE
+Storsillret	s	61.8648	15.0971	Ängersjö, Härjedalens kommun	SE
+Storsillret	s	61.8936	12.4972	Idre, Älvdalens kommun	SE
+Storsillret	s	62.6625	16.2846	Torp, Ånge kommun	SE
+Storsjouten	s	64.5667	15.0000	Jämtland	SE
+Storsjöbäcken	a	61.6403	15.7938	Järvsö, Ljusdals kommun	SE
+Storsjöbäcken	a	61.7960	15.2660	Färila, Ljusdals kommun	SE
+Storsjöbäcken	a	63.5278	19.6468	Nordmaling, Nordmalings kommun	SE
+Storsjöbäcken	a	63.5765	17.1064	Ådals-Liden, Sollefteå kommun	SE
+Storsjöbäcken	a	63.8585	18.6150	Bjurholm, Bjurholms kommun	SE
+Storsjöbäcken	a	64.1355	17.6994	Åsele kommun	SE
+Storsjödalbäcken	a	64.6099	15.3567	Dorotea kommun	SE
+Storsjödammet	s	62.5371	17.6933	Häggdånger, Härnösands kommun	SE
+Storsjöloken	s	62.7634	13.4390	Storsjö, Bergs kommun	SE
+Storsjön	s	56.4167	13.4333		SE
+Storsjön	s	56.4307	13.1266	Våxtorp, Laholms kommun	SE
+Storsjön	s	56.5772	15.7607	Vissefjärda, Emmaboda kommun	SE
+Storsjön	s	56.7205	13.2586	Breared, Halmstads kommun	SE
+Storsjön	s	56.7597	15.2341	Lessebo kommun	SE
+Storsjön	s	57.0159	12.8894	Drängsered, Hylte kommun	SE
+Storsjön	s	57.0595	13.4186	Långaryd, Hylte kommun	SE
+Storsjön	s	57.3126	14.4342	Vrigstad, Sävsjö kommun	SE
+Storsjön	s	57.6370	12.8135	Seglora, Borås kommun	SE
+Storsjön	s	57.7127	16.2369	Hjorted, Västerviks kommun	SE
+Storsjön	s	57.7155	14.4921	Barkeryd, Nässjö kommun	SE
+Storsjön	s	57.9390	16.4000	Lofta, Västerviks kommun	SE
+Storsjön	s	57.9557	12.7223	Horla, Vårgårda kommun	SE
+Storsjön	s	57.9923	12.0532	Romelanda, Kungälvs kommun	SE
+Storsjön	s	58.0316	16.4499	Västra Ed, Västerviks kommun	SE
+Storsjön	s	58.0354	16.4066	Västra Ed, Västerviks kommun	SE
+Storsjön	s	58.0745	16.6925	Tryserum, Valdemarsviks kommun	SE
+Storsjön	s	58.1822	16.3160	Hannäs, Åtvidabergs kommun	SE
+Storsjön	s	58.2057	15.7408	Vårdnäs, Linköpings kommun	SE
+Storsjön	s	58.2505	15.4032	Gammalkil, Linköpings kommun	SE
+Storsjön	s	58.3211	16.5211	Ringarum, Valdemarsviks kommun	SE
+Storsjön	s	58.3331	16.2717	Östra Ryd, Söderköpings kommun	SE
+Storsjön	s	58.5074	16.2698	Drothem, Söderköpings kommun	SE
+Storsjön	s	58.8086	12.2112	Bäcke, Bengtsfors kommun	SE
+Storsjön	s	58.8780	15.2490	Lerbäck, Askersunds kommun	SE
+Storsjön	s	58.8973	16.2635	Stora Malm, Katrineholms kommun	SE
+Storsjön	s	58.9471	15.6488	Regna, Finspångs kommun	SE
+Storsjön	s	59.0697	17.2233	Björnlunda, Gnesta kommun	SE
+Storsjön	s	59.0723	17.1908	Björnlunda, Gnesta kommun	SE
+Storsjön	s	59.0879	17.1727	Gåsinge-Dillnäs, Gnesta kommun	SE
+Storsjön	s	59.2284	14.6760	Knista, Lekebergs kommun	SE
+Storsjön	s	59.2662	18.6193	Värmdö kommun	SE
+Storsjön	s	59.3669	15.3166	Axberg, Örebro kommun	SE
+Storsjön	s	59.4370	18.8922	Möja, Värmdö kommun	SE
+Storsjön	s	59.5667	18.4046	Össeby-Garn, Vallentuna kommun	SE
+Storsjön	s	59.5771	18.1157	Orkesta, Vallentuna kommun	SE
+Storsjön	s	59.5833	15.0833	Örebro	SE
+Storsjön	s	59.5862	18.4276	Össeby-Garn, Vallentuna kommun	SE
+Storsjön	s	59.6646	18.5390	Länna, Norrtälje kommun	SE
+Storsjön	s	59.7220	17.9997	Vidbo, Sigtuna kommun	SE
+Storsjön	s	59.8899	15.6598	Skinnskatteberg, Skinnskattebergs kommun	SE
+Storsjön	s	59.9971	18.4977	Edebo, Norrtälje kommun	SE
+Storsjön	s	60.0142	18.6994	Häverö, Norrtälje kommun	SE
+Storsjön	s	60.0259	18.4964	Edebo, Norrtälje kommun	SE
+Storsjön	s	60.0723	16.5042	Möklinta, Sala kommun	SE
+Storsjön	s	60.0778	12.6473	Gräsmark, Sunne kommun	SE
+Storsjön	s	60.1132	14.6535	Grangärde, Ludvika kommun	SE
+Storsjön	s	60.1265	13.8935	Gustav Adolf, Hagfors kommun	SE
+Storsjön	s	60.1319	16.0351	Norberg, Norbergs kommun	SE
+Storsjön	s	60.1782	15.9747	Norberg, Norbergs kommun	SE
+Storsjön	s	60.4231	16.9072	Hedesunda, Gävle kommun	SE
+Storsjön	s	60.5332	13.6781	Malung, Malung-Sälens kommun	SE
+Storsjön	s	60.5371	16.7026	Årsunda, Sandvikens kommun	SE
+Storsjön	s	60.5538	14.4653	Järna, Vansbro kommun	SE
+Storsjön	s	60.5634	16.6961	Ovansjö, Sandvikens kommun	SE
+Storsjön	s	60.5706	16.7394	Ovansjö, Sandvikens kommun	SE
+Storsjön	s	60.5806	16.8480	Årsunda, Sandvikens kommun	SE
+Storsjön	s	60.5983	16.6418	Ovansjö, Sandvikens kommun	SE
+Storsjön	s	60.6020	16.7989	Sandviken, Sandvikens kommun	SE
+Storsjön	s	60.6095	16.8496	Valbo, Gävle kommun	SE
+Storsjön	s	60.8299	16.2602	Svärdsjö, Falu kommun	SE
+Storsjön	s	60.9470	16.9166	Hamrånge, Gävle kommun	SE
+Storsjön	s	60.9703	17.1203	Hamrånge, Gävle kommun	SE
+Storsjön	s	61.1085	16.6577	Skog, Söderhamns kommun	SE
+Storsjön	s	61.1467	15.4415	Ore, Rättviks kommun	SE
+Storsjön	s	61.1762	13.6815	Älvdalen, Älvdalens kommun	SE
+Storsjön	s	61.2438	17.1650	Söderhamn, Söderhamns kommun	SE
+Storsjön	s	61.2833	16.5667	Gävleborg	SE
+Storsjön	s	61.4870	16.6998	Bollnäs, Söderhamns kommun	SE
+Storsjön	s	61.5585	16.6455	Nianfors, Hudiksvalls kommun	SE
+Storsjön	s	61.5833	14.9833	Gävleborg	SE
+Storsjön	s	61.6471	15.4964	Färila, Ljusdals kommun	SE
+Storsjön	s	61.6503	15.7668	Järvsö, Ljusdals kommun	SE
+Storsjön	s	61.6578	16.9536	Forsa, Hudiksvalls kommun	SE
+Storsjön	s	61.8092	15.2374	Färila, Ljusdals kommun	SE
+Storsjön	s	61.9514	17.1231	Harmånger, Nordanstigs kommun	SE
+Storsjön	s	61.9616	17.1649	Bergsjö, Nordanstigs kommun	SE
+Storsjön	s	61.9776	16.0130	Ljusdal, Ljusdals kommun	SE
+Storsjön	s	61.9841	15.9385	Ljusdal, Ljusdals kommun	SE
+Storsjön	s	62.0051	15.9634	Ljusdal, Ljusdals kommun	SE
+Storsjön	s	62.0500	15.3333	Gävleborg	SE
+Storsjön	s	62.5417	17.6777	Hässjö, Timrå kommun	SE
+Storsjön	s	62.5514	17.6572	Hässjö, Timrå kommun	SE
+Storsjön	s	62.6438	17.0015	Indal, Sundsvalls kommun	SE
+Storsjön	s	62.7737	13.7205	Åsarne, Bergs kommun	SE
+Storsjön	s	62.7930	13.1488	Storsjö, Bergs kommun	SE
+Storsjön	s	62.8072	14.4605	Berg, Bergs kommun	SE
+Storsjön	s	62.8189	14.4860	Berg, Bergs kommun	SE
+Storsjön	s	62.8511	14.4027	Berg, Bergs kommun	SE
+Storsjön	s	62.8587	14.4580	Myssjö, Bergs kommun	SE
+Storsjön	s	62.8654	14.4084	Myssjö, Bergs kommun	SE
+Storsjön	s	62.9009	14.4717	Hackås, Bergs kommun	SE
+Storsjön	s	62.9021	14.3752	Myssjö, Bergs kommun	SE
+Storsjön	s	62.9090	18.0921	Nora, Kramfors kommun	SE
+Storsjön	s	62.9123	18.3306	Nordingrå, Kramfors kommun	SE
+Storsjön	s	62.9163	18.0523	Nora, Kramfors kommun	SE
+Storsjön	s	62.9247	14.4612	Myssjö, Bergs kommun	SE
+Storsjön	s	62.9442	14.3651	Myssjö, Bergs kommun	SE
+Storsjön	s	62.9810	14.3538	Oviken, Bergs kommun	SE
+Storsjön	s	62.9924	14.4665	Oviken, Bergs kommun	SE
+Storsjön	s	63.0832	14.7883	Brunflo, Östersunds kommun	SE
+Storsjön	s	63.0855	14.4067	Sunne, Östersunds kommun	SE
+Storsjön	s	63.1047	14.7637	Marieby, Östersunds kommun	SE
+Storsjön	s	63.1215	14.3739	Norderön, Östersunds kommun	SE
+Storsjön	s	63.1429	14.6744	Östersund, Östersunds kommun	SE
+Storsjön	s	63.1590	14.4724	Sunne, Östersunds kommun	SE
+Storsjön	s	63.1626	14.2771	Norderön, Östersunds kommun	SE
+Storsjön	s	63.1796	14.1385	Hallen, Åre kommun	SE
+Storsjön	s	63.2007	14.6264	Östersund, Östersunds kommun	SE
+Storsjön	s	63.2011	14.3106	Norderön, Östersunds kommun	SE
+Storsjön	s	63.2044	14.4194	Frösö, Östersunds kommun	SE
+Storsjön	s	63.2132	14.2721	Hallen, Åre kommun	SE
+Storsjön	s	63.2354	14.5094	Rödön, Krokoms kommun	SE
+Storsjön	s	63.2368	14.1560	Hallen, Åre kommun	SE
+Storsjön	s	63.2392	14.2862	Rödön, Krokoms kommun	SE
+Storsjön	s	63.2493	13.9860	Hallen, Åre kommun	SE
+Storsjön	s	63.2779	14.2400	Rödön, Krokoms kommun	SE
+Storsjön	s	63.2819	14.1415	Alsen, Krokoms kommun	SE
+Storsjön	s	63.2916	14.4806	Rödön, Krokoms kommun	SE
+Storsjön	s	63.3251	14.0139	Alsen, Krokoms kommun	SE
+Storsjön	s	63.3611	17.3432	Resele, Sollefteå kommun	SE
+Storsjön	s	63.5402	17.2614	Ådals-Liden, Sollefteå kommun	SE
+Storsjön	s	63.5439	19.6354	Nordmaling, Nordmalings kommun	SE
+Storsjön	s	63.5453	17.1371	Ådals-Liden, Sollefteå kommun	SE
+Storsjön	s	63.5909	12.1597	Åre kommun	SE
+Storsjön	s	63.6256	18.6646	Björna, Örnsköldsviks kommun	SE
+Storsjön	s	63.7031	20.3692	Umeå kommun	SE
+Storsjön	s	63.7921	18.5776	Björna, Örnsköldsviks kommun	SE
+Storsjön	s	63.8651	18.5997	Bjurholm, Bjurholms kommun	SE
+Storsjön	s	63.8813	17.5560	Anundsjö, Örnsköldsviks kommun	SE
+Storsjön	s	64.0301	18.8060	Bjurholm, Bjurholms kommun	SE
+Storsjön	s	64.1244	19.6901	Degerfors, Vindelns kommun	SE
+Storsjön	s	64.1513	17.6371	Åsele kommun	SE
+Storsjön	s	64.6074	15.3036	Frostviken, Strömsunds kommun	SE
+Storsjön	s	66.3424	23.1680	Överkalix kommun	SE
+Storsjön	s	67.2781	20.7556	Gällivare kommun	SE
+Storsjöviken	s	64.1303	17.7086	Åsele kommun	SE
+Storsjöälven	a	60.1358	13.8682	Gustav Adolf, Hagfors kommun	SE
+Storsjöån	a	60.1528	14.6588	Grangärde, Ludvika kommun	SE
+Storskogsviken	s	65.6041	15.9752	Stensele, Storumans kommun	SE
+Storskullabäcken	a	58.2523	13.8679	Hömb, Tidaholms kommun	SE
+Storskälen	s	62.7833	16.9500	Sundsvalls kommun	SE
+Storskärbäcken	a	61.3704	13.3508	Älvdalen, Älvdalens kommun	SE
+Storskåltjärn	s	62.0667	15.0167	Jämtland	SE
+Storsladan	s	64.5882	21.3105	Bureå, Skellefteå kommun	SE
+Storslitingarna	s	63.1167	13.4500	Jämtland	SE
+Storslyckan	s	63.2433	13.4646	Undersåker, Åre kommun	SE
+Storslytjärnen	s	65.0513	21.0979	Byske, Skellefteå kommun	SE
+Storslåttjärnen	s	64.9173	18.8791	Lycksele kommun	SE
+Storspraggen	s	60.2262	13.2766	Norra Ny, Torsby kommun	SE
+Storstamnstjärnen	s	61.2736	13.6092	Älvdalen, Älvdalens kommun	SE
+Storstenbittjärnen	s	64.5923	15.7922	Dorotea kommun	SE
+Storstenbäcken	a	63.2336	16.1622	Ragunda kommun	SE
+Storstenbäcken	a	63.4261	16.9653	Ådals-Liden, Sollefteå kommun	SE
+Storstendiket	a	65.8911	20.4441	Älvsby, Älvsbyns kommun	SE
+Storstendiket	s	63.7861	20.9205	Holmön, Umeå kommun	SE
+Storstenflobäcken	a	62.3658	13.3577	Hede, Härjedalens kommun	SE
+Storstenforsen	a	65.3945	17.8962	Sorsele kommun	SE
+Storstenforsen	a	65.4847	17.7908	Sorsele kommun	SE
+Storstenforsen	a	66.6129	22.4062	Överkalix kommun	SE
+Storstenforsen	s	65.4837	17.7929	Sorsele kommun	SE
+Storstengropen	s	65.8158	20.4865	Älvsby, Älvsbyns kommun	SE
+Storstenmyrbäcken	a	64.8571	19.7479	Norsjö kommun	SE
+Storstenmyrbäcken	a	65.1494	21.1306	Byske, Skellefteå kommun	SE
+Storstenmyrbäcken	a	66.1023	20.5089	Edefors, Bodens kommun	SE
+Storstensbäckarna	s	60.5247	18.0024	Hållnäs, Tierps kommun	SE
+Storstensbäcken	a	62.1888	16.9220	Attmar, Sundsvalls kommun	SE
+Storstensdammen	a	61.6462	15.4750	Färila, Ljusdals kommun	SE
+Storstenselet	a	65.3451	20.5760	Piteå kommun	SE
+Storstenselet	s	65.3456	20.5747	Piteå kommun	SE
+Storstensforsen	a	63.3213	13.2037	Åre kommun	SE
+Storstensforsen	a	65.1464	17.7733	Sorsele kommun	SE
+Storstenskölen	s	61.7372	12.5614	Idre, Älvdalens kommun	SE
+Storstensloken	s	62.2127	15.0731	Ytterhogdal, Härjedalens kommun	SE
+Storstensloken	s	63.1957	15.2761	Stugun, Ragunda kommun	SE
+Storstensströmmen	a	61.6451	15.4750	Färila, Ljusdals kommun	SE
+Storstenstjärnarna	s	63.7842	18.3541	Björna, Örnsköldsviks kommun	SE
+Storstenstjärnbäcken	a	63.7813	18.3563	Björna, Örnsköldsviks kommun	SE
+Storstenstjärnen	s	61.7709	14.7003	Hamra, Ljusdals kommun	SE
+Storstenstjärnen	s	62.0505	15.0718	Ytterhogdal, Härjedalens kommun	SE
+Storstenstjärnen	s	63.3706	15.3255	Häggenås, Östersunds kommun	SE
+Storstenstjärnen	s	64.5619	14.2800	Frostviken, Strömsunds kommun	SE
+Storstenstjärnen	s	65.0251	21.5173	Byske, Skellefteå kommun	SE
+Storstenstjärnen	s	65.1045	17.9989	Sorsele kommun	SE
+Storstenströmmen	a	63.0108	16.9718	Graninge, Sollefteå kommun	SE
+Storstensviken	s	61.1134	17.2951	Söderhamn, Söderhamns kommun	SE
+Storstensviken	s	61.8937	12.3385	Idre, Älvdalens kommun	SE
+Storstentjärnarna	s	64.4053	17.9279	Åsele kommun	SE
+Storstentjärnarna	s	65.0178	19.5532	Norsjö kommun	SE
+Storstentjärnen	s	64.1220	14.8504	Hotagen, Krokoms kommun	SE
+Storstentjärnen	s	64.2875	20.0302	Sävar, Umeå kommun	SE
+Storstentjärnen	s	64.3287	16.1440	Dorotea kommun	SE
+Storstentjärnen	s	64.3825	20.0814	Degerfors, Vindelns kommun	SE
+Storstentjärnen	s	64.6039	18.5980	Lycksele kommun	SE
+Storstentjärnen	s	65.1212	15.9193	Vilhelmina kommun	SE
+Storstentjärnen	s	65.2761	16.6276	Stensele, Storumans kommun	SE
+Storstentjärnen	s	65.5365	20.9152	Älvsby, Älvsbyns kommun	SE
+Storstentjärnen	s	65.8741	17.5972	Arjeplog, Arjeplogs kommun	SE
+Storstenviken	s	64.8008	21.1063	Skellefteå kommun	SE
+Storstopet	a	60.4872	14.9051	Gagnef, Gagnefs kommun	SE
+Storstrandbäcken	a	64.6251	20.6891	Skellefteå kommun	SE
+Storstrandviken	s	65.6713	22.5852	Nederluleå, Luleå kommun	SE
+Storstrucken	s	64.6927	16.3791	Vilhelmina kommun	SE
+Storstrycken	a	66.0064	21.9766	Råneå, Luleå kommun	SE
+Storsträskavan	s	65.6091	21.3220	Norrfjärden, Piteå kommun	SE
+Storsträskbäcken	a	65.4970	21.1417	Piteå kommun	SE
+Storsträsket	s	65.4892	21.0756	Piteå kommun	SE
+Storsträsket	s	65.6066	21.3358	Norrfjärden, Piteå kommun	SE
+Storströmmen	a	59.3274	18.7117	Djurö, Värmdö kommun	SE
+Storströmmen	a	59.4248	15.4315	Ödeby, Örebro kommun	SE
+Storströmmen	a	60.4082	15.4114	Stora Tuna, Borlänge kommun	SE
+Storströmmen	a	63.0232	16.0366	Håsjö, Bräcke kommun	SE
+Storströmmen	a	63.7475	15.0985	Gåxsjö, Strömsunds kommun	SE
+Storströmmen	a	64.6873	19.2191	Degerfors, Vindelns kommun	SE
+Storströmsjön	s	64.1167	19.2167	Västerbotten	SE
+Storstupet	a	61.2266	14.7893	Orsa kommun	SE
+Storstupet	a	61.8738	12.4698	Idre, Älvdalens kommun	SE
+Storstupet	s	61.2254	14.7684	Orsa kommun	SE
+Storstälpen	s	59.5858	14.3787	Kroppa, Filipstads kommun	SE
+Storstöttjärnen	s	62.2493	12.6471	Tännäs, Härjedalens kommun	SE
+Storsugnet	a	61.3411	13.7401	Älvdalen, Älvdalens kommun	SE
+Storsund	s	57.5645	18.7781	Gothem, Gotland kommun	SE
+Storsundet	a	64.7079	21.0804	Skellefteå kommun	SE
+Storsundet	a	65.0468	17.3064	Stensele, Storumans kommun	SE
+Storsundet	s	59.2560	17.2703	Kärnbo, Strängnäs kommun	SE
+Storsundet	s	61.5505	17.3540	Hudiksvall, Hudiksvalls kommun	SE
+Storsundet	s	64.8067	19.7541	Norsjö kommun	SE
+Storsundet	s	65.6045	18.1404	Arjeplog, Arjeplogs kommun	SE
+Storsvadbäcken	a	61.3576	15.8460	Ovanåker, Ovanåkers kommun	SE
+Storsvatjärnen	s	61.0814	16.1188	Bollnäs kommun	SE
+Storsvedbäcken	a	60.4233	15.3614	Stora Tuna, Borlänge kommun	SE
+Storsvedbäcken	a	60.5815	15.1468	Gagnef, Gagnefs kommun	SE
+Storsvedjebäcken	a	63.1333	18.1853	Vibyggerå, Kramfors kommun	SE
+Storsvedjeforsen	a	62.6881	17.1596	Ljustorp, Timrå kommun	SE
+Storsvedjeforsen	a	63.8259	20.3958	Umeå kommun	SE
+Storsvedjeranningsbäcken	a	63.7757	19.3224	Nordmaling, Nordmalings kommun	SE
+Storsvedsbäcken	a	60.7007	15.3506	Ål, Leksands kommun	SE
+Storsvedsbäcken	a	61.0569	16.3352	Hanebo, Bollnäs kommun	SE
+Storsvedtjärnen	s	61.3283	13.2897	Transtrand, Malung-Sälens kommun	SE
+Storsvedtjärnen	s	61.7442	14.5226	Hamra, Ljusdals kommun	SE
+Storsvidjetjärnen	s	64.6810	20.7938	Skellefteå kommun	SE
+Storsynsbäcken	a	60.1870	13.0046	Fryksände, Torsby kommun	SE
+Storsäldret	a	62.1137	12.9887	Linsell, Härjedalens kommun	SE
+Storsävarträsket	s	64.3932	20.0617	Degerfors, Vindelns kommun	SE
+Storsävarträsket	s	64.4159	20.0092	Degerfors, Vindelns kommun	SE
+Storsävarträsket	s	64.4368	19.9074	Degerfors, Vindelns kommun	SE
+Störsttjärnen	s	64.7757	20.6265	Skellefteå kommun	SE
+Störsvikbäcken	a	64.3690	21.4556	Lövånger, Skellefteå kommun	SE
+Södra Storsjön	s	62.0406	15.3314	Färila, Ljusdals kommun	SE
+Yttre-Storslytjärnen	s	65.0930	21.1055	Byske, Skellefteå kommun	SE
+Nedre Storskjærelvvatnet	s	70.0653	19.8672	Karlsøy, Troms fylke	NO
+Storsagelvvatnet	s	69.0490	18.9347	Målselv, Troms fylke	NO
+Storsandbakkelva	a	67.6179	15.4459	Sørfold, Nordland fylke	NO
+Storsandbekken	a	62.3810	9.8188	Oppdal, Trøndelag fylke	NO
+Storsandbekken	a	63.3296	9.9312	Skaun, Trøndelag fylke	NO
+Storsandelva	a	69.8266	21.0219	Nordreisa, Troms fylke	NO
+Storsandneselva	a	69.9694	20.7749	Skjervøy, Troms fylke	NO
+Storsandtjenna	s	63.1208	10.9741	Selbu, Trøndelag fylke	NO
+Storsandtjenna	s	63.1644	10.7453	Selbu, Trøndelag fylke	NO
+Storsandtjønna	s	62.7647	11.0854	Holtålen, Trøndelag fylke	NO
+Storsandtjørna	s	62.6164	11.1645	Røros, Trøndelag fylke	NO
+Storsandungen	s	60.6520	10.1197	Søndre Land, Innlandet fylke	NO
+Storsandvatn	s	69.9983	29.3579	Sør-Varanger, Finnmark fylke	NO
+Storsandåa	a	62.8983	10.7137	Midtre Gauldal, Trøndelag fylke	NO
+Storsea	a	62.5570	9.0615	Sunndal, Møre og Romsdal	NO
+Storseggeltjønna	s	63.1639	9.4915	Orkland, Trøndelag fylke	NO
+Storseglbekken	a	60.7746	5.8713	Vaksdal, Vestland fylke	NO
+Storseilgrova	a	62.2556	7.8828	Rauma, Møre og Romsdal	NO
+Storsettjørni	s	60.6491	5.4700	Alver, Vestland fylke	NO
+Storsiket	a	70.4201	30.7724	Vardø kommune, Finnmark fylke	NO
+Storsirtjenna	s	63.3392	11.2127	Selbu, Trøndelag fylke	NO
+Storsjona	s	66.1441	12.3141	Dønna, Nordland fylke	NO
+Storsjyvatnet	s	66.6080	13.2990	Rødøy, Nordland fylke	NO
+Storsjöbäcken	a	62.9439	21.5448	Österbotten	FI
+Storsjöträsket	s	62.0235	21.4342	Sydösterbotten, Österbotten	FI
+Storsjøbekken	a	64.9166	11.7008	Nærøysund, Trøndelag fylke	NO
+Storsjøen	s	60.3673	11.6483	Nord-Odal, Innlandet fylke	NO
+Storsjøen	s	61.2400	12.7978	Trysil, Innlandet fylke	NO
+Storsjøen	s	61.4773	11.2738	Rendalen, Innlandet fylke	NO
+Storsjøen	s	61.5833	11.2000	Rendalen, Innlandet fylke	NO
+Storsjøen	s	61.6657	11.9368	Engerdal, Innlandet fylke	NO
+Storsjøen	s	61.7836	10.9785	Rendalen, Innlandet fylke	NO
+Storsjøen	s	62.0734	12.0442	Engerdal, Innlandet fylke	NO
+Storsjøen	s	62.3064	11.2664	Tolga, Innlandet fylke	NO
+Storsjøen	s	63.3013	11.1222	Selbu, Trøndelag fylke	NO
+Storsjøen	s	63.5927	12.1256	Meråker, Trøndelag fylke	NO
+Storskara	a	63.3477	11.6340	Meråker, Trøndelag fylke	NO
+Storskardbekken	a	59.2080	8.0205	Fyresdal, Telemark fylke	NO
+Storskardbekken	a	62.0793	10.4276	Alvdal, Innlandet fylke	NO
+Storskardbekken	a	63.6561	12.0408	Verdal, Trøndelag fylke	NO
+Storskardbekken	a	63.9978	10.3861	Åfjord, Trøndelag fylke	NO
+Storskardbekken	a	65.2215	13.4638	Grane, Nordland fylke	NO
+Storskardbekken	a	65.4159	13.4292	Grane, Nordland fylke	NO
+Storskardbekken	a	65.9775	13.3337	Vefsn, Nordland fylke	NO
+Storskardelva	a	65.7532	14.3923	Hattfjelldal, Nordland fylke	NO
+Storskardelva	a	68.2626	16.6913	Narvik, Nordland fylke	NO
+Storskardlitjørna	s	64.9352	12.0988	Nærøysund, Trøndelag fylke	NO
+Storskardsbekken	a	64.9773	12.0051	Nærøysund, Trøndelag fylke	NO
+Storskardtjønna	s	64.4461	11.5684	Namsos, Trøndelag fylke	NO
+Storskardtjørna	s	63.1603	10.3282	Melhus, Trøndelag fylke	NO
+Storskardtjørna	s	64.1109	10.2681	Åfjord, Trøndelag fylke	NO
+Storskardtjørnan	s	64.9289	11.7959	Nærøysund, Trøndelag fylke	NO
+Storskardvatnet	s	64.9795	11.9970	Nærøysund, Trøndelag fylke	NO
+Storskardvatnet	s	69.6399	19.2202	Tromsø, Troms fylke	NO
+Storskarelva	a	69.3932	18.2601	Senja, Troms fylke	NO
+Storskarselva	a	66.8390	13.8100	Meløy, Nordland fylke	NO
+Storskarstjørna	s	60.3523	5.1321	Øygarden, Vestland fylke	NO
+Storskarvatnet	s	61.9235	5.2652	Kinn, Vestland fylke	NO
+Storskarvatnet	s	68.6833	16.3769	Kvæfjord, Troms fylke	NO
+Storskavlbekken	a	65.2416	13.9872	Nordland fylke	NO
+Storskinnelva	a	69.9565	18.7592	Tromsø, Troms fylke	NO
+Storskjeri	s	63.8500	10.5167	Trøndelag fylke	NO
+Storskogbekken	a	65.5849	13.2849	Grane, Nordland fylke	NO
+Storskogbekken	a	65.9900	13.7442	Hemnes, Nordland fylke	NO
+Storskogelva	a	68.0208	15.6351	Hamarøy, Nordland fylke	NO
+Storskogelva	a	70.0807	20.5761	Skjervøy, Troms fylke	NO
+Storskogelva	a	70.1168	30.1218	Vadsø, Finnmark fylke	NO
+Storskoggrova	a	62.5390	7.8417	Rauma, Møre og Romsdal	NO
+Storskogsvatnet	s	61.6885	4.8479	Kinn, Vestland fylke	NO
+Storskogtjønna	s	62.5145	11.8304	Røros, Trøndelag fylke	NO
+Storskogtjønna	s	65.6465	13.3148	Grane, Nordland fylke	NO
+Storskogvatnet	s	63.5410	8.6523	Hitra, Trøndelag fylke	NO
+Storskogvatnet	s	67.4673	15.9642	Nordland fylke	NO
+Storskogvatnet	s	67.4673	15.9642	Sørfold, Nordland fylke	NO
+Storskogvatnet	s	71.0814	25.3786	Nordkapp, Finnmark fylke	NO
+Storskogåsvatnet	s	68.6782	14.6000	Bø, Nordland fylke	NO
+Storskorgrovi	a	60.8626	6.7734	Aurland, Vestland fylke	NO
+Storskorstadvatnet	s	64.5562	11.1896	Namsos, Trøndelag fylke	NO
+Storskortjørna	s	61.0351	4.6900	Solund, Vestland fylke	NO
+Storskorvatnet	s	69.8046	20.2966	Lyngen, Troms fylke	NO
+Storskovannet	s	70.1427	19.7333	Karlsøy, Troms fylke	NO
+Storskrea	a	62.3314	6.6586	Sykkylven, Møre og Romsdal	NO
+Storskreda	a	61.4185	6.7814	Sogndal, Vestland fylke	NO
+Storskreda	a	62.0768	7.2093	Stranda, Møre og Romsdal	NO
+Storskreda	a	62.1347	6.9218	Stranda, Møre og Romsdal	NO
+Storskredelva	a	69.1436	19.7890	Balsfjord, Troms fylke	NO
+Storskredelva	a	69.3527	20.2466	Storfjord, Troms fylke	NO
+Storskredelva	a	69.8555	19.6854	Karlsøy, Troms fylke	NO
+Storskredgrovi	a	60.9023	6.8516	Aurland, Vestland fylke	NO
+Storskridubekken	a	61.8272	9.5409	Sel, Innlandet fylke	NO
+Storskriubekken	a	60.8616	8.3856	Hemsedal, Buskerud	NO
+Storskriubekken	a	61.5082	8.8973	Vågå, Innlandet fylke	NO
+Storskriubekken	a	61.6696	9.1345	Vågå, Innlandet fylke	NO
+Storskøytebanen	s	71.0080	23.9068	Måsøy, Finnmark fylke	NO
+Storslemsjøen	s	63.2467	9.9407	Skaun, Trøndelag fylke	NO
+Storslett-elva	a	69.6033	18.0684	Tromsø, Troms fylke	NO
+Storslett-tjednet	s	60.9712	9.5230	Etnedal, Innlandet fylke	NO
+Storslettbekken	a	63.3027	9.4461	Trøndelag fylke	NO
+Storslettbekken	a	66.8101	14.6309	Beiarn, Nordland fylke	NO
+Storslettelva	a	68.6735	17.7358	Gratangen, Troms fylke	NO
+Storsletthammarbekken	a	62.6052	8.5143	Sunndal, Møre og Romsdal	NO
+Storslettmyrbekken	a	63.2350	9.8707	Orkland, Trøndelag fylke	NO
+Storslindvatnet	s	63.1480	10.9868	Selbu, Trøndelag fylke	NO
+Storslitjønn	s	59.7249	9.3183	Notodden, Telemark fylke	NO
+Storsloken	s	60.9447	11.3715	Løten, Innlandet fylke	NO
+Storslottbekken	a	63.8498	10.8655	Inderøy, Trøndelag fylke	NO
+Storslåbekken	a	61.4760	9.7349	Sør-Fron, Innlandet fylke	NO
+Storslåbekken	a	61.5667	10.6869	Stor-Elvdal, Innlandet fylke	NO
+Storslåbekken	a	61.7654	10.3355	Stor-Elvdal, Innlandet fylke	NO
+Storslågåbekken	a	61.2719	10.1005	Gausdal, Innlandet fylke	NO
+Storslågåbekken	a	62.1672	9.9764	Folldal, Innlandet fylke	NO
+Storslågåbekken	a	62.2676	10.0083	Folldal, Innlandet fylke	NO
+Storslågåtjerni	s	62.0425	8.9308	Lesja, Innlandet fylke	NO
+Storslågåvatnet	s	62.2020	9.2676	Lesja, Innlandet fylke	NO
+Storslåtlbekken	a	62.9853	11.0813	Holtålen, Trøndelag fylke	NO
+Storslåtta	a	58.9860	9.0928	Drangedal, Telemark fylke	NO
+Storslåttbekken	a	63.0687	9.5811	Orkland, Trøndelag fylke	NO
+Storslåttelva	a	64.2431	12.6343	Snåase - Snåsa, Trøndelag fylke	NO
+Storslåttjenna	s	63.1367	11.0910	Selbu, Trøndelag fylke	NO
+Storslåttjønna	s	61.2396	12.5396	Trysil, Innlandet fylke	NO
+Storslåttvatnet	s	58.9915	9.0927	Drangedal, Telemark fylke	NO
+Storslætt-tjønna	s	63.5583	10.0416	Indre Fosen, Trøndelag fylke	NO
+Storslættbekken	a	62.9311	10.3780	Midtre Gauldal, Trøndelag fylke	NO
+Storslættbekken	a	63.0249	10.5260	Midtre Gauldal, Trøndelag fylke	NO
+Storslættbekken	a	63.1060	8.9248	Surnadal, Møre og Romsdal	NO
+Storslættjønna	s	63.0188	8.9666	Surnadal, Møre og Romsdal	NO
+Storslættjønna	s	64.6373	11.4579	Namsos, Trøndelag fylke	NO
+Storslættjørna	s	63.8295	10.0258	Ørland, Trøndelag fylke	NO
+Storsmåsjøen	s	67.5587	16.2001	Sørfold, Nordland fylke	NO
+Storsnestjønna	s	61.5733	12.0546	Trysil, Innlandet fylke	NO
+Storsnøfonnbekken	a	62.7351	10.6612	Midtre Gauldal, Trøndelag fylke	NO
+Storsomrungvatnet	s	62.6562	8.9102	Sunndal, Møre og Romsdal	NO
+Storsosbottnen	s	63.3525	21.2604	Vaasa, Österbotten	FI
+Storstakkslættbekken	a	62.9563	9.1440	Rindal, Trøndelag fylke	NO
+Storstampbekken	a	68.8286	18.5358	Bardu, Troms fylke	NO
+Storstarrloken	s	62.5750	11.8490	Røros, Trøndelag fylke	NO
+Storstavåsbekken	a	63.2263	9.0256	Heim, Trøndelag fylke	NO
+Storstebekken	a	58.5610	8.8350	Arendal, Agder fylke	NO
+Storsteinan	a	65.0497	12.3574	Bindal, Nordland fylke	NO
+Storsteinbekken	a	59.8128	9.4105	Flesberg, Buskerud	NO
+Storsteinbekken	a	60.3752	7.0325	Eidfjord, Vestland fylke	NO
+Storsteinbekken	a	61.4960	9.0947	Nord-Fron, Innlandet fylke	NO
+Storsteinbekken	a	61.6753	12.0905	Engerdal, Innlandet fylke	NO
+Storsteinbekken	a	62.4031	10.6717	Tolga, Innlandet fylke	NO
+Storsteinbekken	a	63.6010	11.6738	Levanger, Trøndelag fylke	NO
+Storsteinbekken	a	64.7121	13.7593	Lierne, Trøndelag fylke	NO
+Storsteinbekken	a	64.9562	13.5651	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Storsteinbekken	a	66.6925	15.4669	Saltdal, Nordland fylke	NO
+Storsteinbiten	a	62.3333	8.0572	Rauma, Møre og Romsdal	NO
+Storsteinelva	a	64.1454	12.7043	Snåase - Snåsa, Trøndelag fylke	NO
+Storsteinelva	a	66.2273	14.1647	Rana, Nordland fylke	NO
+Storsteinelva	a	66.6672	15.4199	Nordland fylke	NO
+Storsteinelva	a	69.3792	19.1907	Balsfjord, Troms fylke	NO
+Storsteinholbekken	a	60.5281	12.2746	Åsnes, Innlandet fylke	NO
+Storsteinpluttan	s	64.2443	13.8100	Lierne, Trøndelag fylke	NO
+Storsteinplutten	s	64.5721	13.5181	Lierne, Trøndelag fylke	NO
+Storsteinputten	s	61.0769	9.6316	Etnedal, Innlandet fylke	NO
+Storsteinsjøen	s	64.1414	12.6552	Snåase - Snåsa, Trøndelag fylke	NO
+Storsteinskogbekken	a	63.0904	8.5886	Heim, Trøndelag fylke	NO
+Storsteintjønn	s	58.4384	8.4356	Grimstad, Agder fylke	NO
+Storsteintjønn	s	58.7974	7.3170	Åseral, Agder fylke	NO
+Storsteintjønn	s	60.0748	8.8270	Tinn, Telemark fylke	NO
+Storsteintjønna	s	69.0424	15.5093	Andøy, Nordland fylke	NO
+Storsteintjønnan	s	62.1812	12.1135	Engerdal, Innlandet fylke	NO
+Storsteintjørna	s	59.5033	8.9733	Midt-Telemark, Telemark fylke	NO
+Storsteintjørna	s	61.1841	12.3210	Trysil, Innlandet fylke	NO
+Storsteintjørna	s	64.0854	13.8454	Lierne, Trøndelag fylke	NO
+Storsteintjørna	s	64.1029	13.7392	Lierne, Trøndelag fylke	NO
+Storsteintjørna	s	64.2132	14.0172	Lierne, Trøndelag fylke	NO
+Storsteintjørna	s	64.3212	13.7580	Lierne, Trøndelag fylke	NO
+Storsteintjørna	s	64.4192	12.8557	Snåase - Snåsa, Trøndelag fylke	NO
+Storsteintjørni	s	61.8328	7.8477	Skjåk, Innlandet fylke	NO
+Storsteintjørni	s	62.2452	8.6651	Lesja, Innlandet fylke	NO
+Storsteinvannet	s	69.9353	22.4365	Alta, Finnmark fylke	NO
+Storsteinvatnet	s	59.2115	6.3521	Hjelmeland, Rogaland fylke	NO
+Storsteinvatnet	s	59.2730	6.8938	Bykle, Agder fylke	NO
+Storsteinvatnet	s	59.7956	8.3542	Tinn, Telemark fylke	NO
+Storsteinvatnet	s	63.7245	8.6886	Frøya, Trøndelag fylke	NO
+Storsteinvatnet	s	69.5572	29.8010	Sør-Varanger, Finnmark fylke	NO
+Storsteinvatnet	s	69.6855	30.5493	Sør-Varanger, Finnmark fylke	NO
+Storsteinvatnet	s	70.6963	27.2760	Lebesby, Finnmark fylke	NO
+Storsteinvikbekken	a	64.4091	11.3104	Namsos, Trøndelag fylke	NO
+Storsteinvikelva	a	69.9564	18.7344	Tromsø, Troms fylke	NO
+Storsteinåi	a	61.9068	9.5342	Sel, Innlandet fylke	NO
+Storstemtjørna	s	58.2208	8.3277	Lillesand, Agder fylke	NO
+Storstemvatnet	s	60.8370	5.2402	Masfjorden, Vestland fylke	NO
+Storstenbekken	a	61.6096	12.1272	Trysil, Innlandet fylke	NO
+Storstenloken	s	61.4794	12.5180	Trysil, Innlandet fylke	NO
+Storstenspott	s	63.1860	22.1694	Vaasa, Österbotten	FI
+Storstensträsket	s	63.2491	22.0626	Vaasa, Österbotten	FI
+Storstetjenn	s	58.6257	8.7352	Froland, Agder fylke	NO
+Storstibekken	a	63.2100	8.2933	Aure, Møre og Romsdal	NO
+Storstibekken	a	65.0216	12.0662	Bindal, Nordland fylke	NO
+Storstiklingen	s	60.9242	9.5371	Etnedal, Innlandet fylke	NO
+Storstilbekken	a	61.2324	10.8035	Ringsaker, Innlandet fylke	NO
+Storstilla	s	67.0171	15.9709	Saltdal, Nordland fylke	NO
+Storstomdalsåga	a	66.5281	14.6937	Nordland fylke	NO
+Storstrandbekken	a	66.1368	13.8301	Hemnes, Nordland fylke	NO
+Storstraumvatnet	s	68.7663	15.1605	Sortland, Nordland fylke	NO
+Storstrivatnet	s	64.2443	13.9985	Lierne, Trøndelag fylke	NO
+Storstråkan	a	60.4622	26.3891	Loviisa, Nyland	FI
+Storstråndtjønn	s	59.6914	7.6019	Vinje, Telemark fylke	NO
+Storströmmen	a	63.3145	21.6894	Vaasa, Österbotten	FI
+Storstultjønna	s	61.4970	9.8155	Sør-Fron, Innlandet fylke	NO
+Storstyranvatn	s	70.1656	28.4158	Nesseby, Finnmark fylke	NO
+Storstølgrova	a	62.5934	7.6626	Rauma, Møre og Romsdal	NO
+Storstøllibekken	a	60.8237	9.4273	Sør-Aurdal, Innlandet fylke	NO
+Storstøltjernet	s	60.9339	9.4677	Nord-Aurdal, Innlandet fylke	NO
+Storstølvatnet	s	60.5106	5.0285	Askøy, Vestland fylke	NO
+Storstølvatnet	s	62.5984	7.6825	Rauma, Møre og Romsdal	NO
+Storstølåne	a	60.8855	9.0676	Nord-Aurdal, Innlandet fylke	NO
+Storstølåne	a	61.1235	8.4060	Vang, Innlandet fylke	NO
+Storsulvatnet	s	68.6977	17.3448	Gratangen, Troms fylke	NO
+Storsund	a	63.2126	21.3742	Vaasa, Österbotten	FI
+Storsund	s	63.3512	21.3938	Vaasa, Österbotten	FI
+Storsund - Vatnet	s	61.0463	4.6700	Solund, Vestland fylke	NO
+Storsundet	a	60.4135	26.3809	Loviisa, Nyland	FI
+Storsundsfladan	s	63.2142	21.3794	Vaasa, Österbotten	FI
+Storsvarttjønna	s	64.8825	12.4133	Høylandet, Trøndelag fylke	NO
+Storsvebekken	a	61.0855	12.1044	Elverum, Innlandet fylke	NO
+Storsvebekken	a	61.1845	10.1002	Gausdal, Innlandet fylke	NO
+Storsvebekken	a	63.8612	11.0179	Inderøy, Trøndelag fylke	NO
+Storsvehallbekken	a	64.7275	12.2660	Høylandet, Trøndelag fylke	NO
+Storsvetjønna	s	61.0910	12.0839	Trysil, Innlandet fylke	NO
+Storsvetjørna	s	63.6384	10.8973	Frosta, Trøndelag fylke	NO
+Storsvorelva	a	62.6053	6.5656	Ålesund, Møre og Romsdal	NO
+Storsya	a	63.0146	9.6236	Orkland, Trøndelag fylke	NO
+Storsørdalsvtn	s	67.3602	15.4230	Fauske, Nordland fylke	NO
+Storsøvassbekken	a	60.6193	10.0846	Søndre Land, Innlandet fylke	NO
+Storsøyen	s	64.3697	11.7818	Overhalla, Trøndelag fylke	NO
+Størsettjenna	s	63.3387	11.2494	Selbu, Trøndelag fylke	NO
+Størsgrovbekken	a	64.2658	10.4986	Osen, Trøndelag fylke	NO
+Størstelva	a	69.2423	15.9669	Andøy, Nordland fylke	NO
+Norra Storsjön	o	59.2330	14.6803	Knista, Lekebergs kommun	SE
+Stors	o	60.4164	15.9082	Stora Skedvi, Säters kommun	SE
+Stors	o	60.4295	15.7325	Stora Skedvi, Säters kommun	SE
+Storsaivis	o	66.4485	21.8986	Gällivare kommun	SE
+Storsand	o	60.0467	15.0155	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Storsand	o	60.1399	15.5122	Norrbärke, Smedjebackens kommun	SE
+Storsand	o	60.5468	17.7558	Hållnäs, Tierps kommun	SE
+Storsand	o	60.5666	17.7907	Hållnäs, Tierps kommun	SE
+Storsand	o	60.7173	17.2597	Gävle kommun	SE
+Storsand	o	61.7549	17.3963	Rogsta, Hudiksvalls kommun	SE
+Storsand	o	62.4954	17.6601	Hässjö, Timrå kommun	SE
+Storsand	o	62.7491	15.3754	Bräcke kommun	SE
+Storsand	o	64.0062	20.8700	Bygdeå, Robertsfors kommun	SE
+Storsand	o	64.2469	20.6412	Bygdeå, Robertsfors kommun	SE
+Storsand	o	64.4308	21.5702	Lövånger, Skellefteå kommun	SE
+Storsand	o	65.6179	22.0323	Nederluleå, Luleå kommun	SE
+Storsand	o	65.6946	15.3924	Tärna, Storumans kommun	SE
+Storsand	o	66.2859	20.7849	Edefors, Bodens kommun	SE
+Storsanden	o	64.3760	20.4868	Burträsk, Skellefteå kommun	SE
+Storsandgärdan	o	64.4421	20.5512	Burträsk, Skellefteå kommun	SE
+Storsandheden	o	61.6794	13.2236	Särna, Älvdalens kommun	SE
+Storsandnäset	o	65.6467	15.2360	Tärna, Storumans kommun	SE
+Storsandsjö	o	64.3078	19.7909	Degerfors, Vindelns kommun	SE
+Storsandsjö	o	64.3202	19.7742	Degerfors, Vindelns kommun	SE
+Storsandsjön	o	64.4523	20.9179	Lövånger, Skellefteå kommun	SE
+Storsela	o	62.8204	17.6381	Högsjö, Härnösands kommun	SE
+Storselbodarna	o	62.8314	15.7471	Nyhem, Bräcke kommun	SE
+Storsele	o	63.7392	18.1551	Anundsjö, Örnsköldsviks kommun	SE
+Storsele	o	64.8167	16.8167	Vilhelmina kommun	SE
+Storseleby	o	64.8166	16.7849	Vilhelmina kommun	SE
+Storselet	o	64.5823	15.5052	Dorotea kommun	SE
+Storselet	o	64.9314	20.5184	Skellefteå kommun	SE
+Storselet	o	64.9514	19.4266	Norsjö kommun	SE
+Storselet	o	65.1800	18.9342	Malå kommun	SE
+Storsicke	o	59.3178	15.3737	Glanshammar, Örebro kommun	SE
+Storsien	o	66.0424	23.0391	Nederkalix, Kalix kommun	SE
+Storsjö	o	58.0622	16.3623	Ukna, Västerviks kommun	SE
+Storsjö	o	61.8118	15.2487	Färila, Ljusdals kommun	SE
+Storsjö	o	62.8012	13.0627	Storsjö, Bergs kommun	SE
+Storsjö	o	63.8707	17.6022	Anundsjö, Örnsköldsviks kommun	SE
+Storsjö	o	64.1333	17.6667	Åsele kommun	SE
+Storsjö	o	65.7653	17.0198	Sorsele kommun	SE
+Storsjögården	o	57.6458	12.8325	Seglora, Borås kommun	SE
+Storsjön	o	61.4730	16.7210	Trönö, Söderhamns kommun	SE
+Storsjöstrand	o	57.9569	12.7262	Horla, Vårgårda kommun	SE
+Storsjöstrand	o	62.5446	17.6482	Hässjö, Timrå kommun	SE
+Storsjöviken	o	60.0485	16.8450	Enåker, Heby kommun	SE
+Storskog	o	65.6309	16.0026	Stensele, Storumans kommun	SE
+Storskogen	o	57.8127	13.3087	Södra Ving, Ulricehamns kommun	SE
+Storskogen	o	57.8437	12.6229	Ödenäs, Alingsås kommun	SE
+Storskogen	o	57.8454	12.6495	Töllsjö, Bollebygds kommun	SE
+Storskogen	o	58.3259	15.5844	Skeda, Linköpings kommun	SE
+Storskogen	o	58.4109	13.5481	Skärv, Skara kommun	SE
+Storskogen	o	58.5795	11.8005	Hede, Munkedals kommun	SE
+Storskogen	o	58.6896	11.8269	Sanne, Munkedals kommun	SE
+Storskogen	o	58.9873	11.2574	Skee, Strömstads kommun	SE
+Storskogen	o	59.3689	17.9766	Sundbyberg, Sundbybergs kommun	SE
+Storskogsmyren	o	58.5319	11.4635	Kville, Tanums kommun	SE
+Storskolan	o	63.3020	19.0659	Grundsunda, Örnsköldsviks kommun	SE
+Storskullen	o	58.2501	13.8631	Hömb, Tidaholms kommun	SE
+Storskäret	o	60.3710	18.2495	Forsmark, Östhammars kommun	SE
+Storslätt	o	57.5411	13.1381	Ullasjö, Svenljunga kommun	SE
+Storslätt	o	58.5880	13.9016	Odensåker, Mariestads kommun	SE
+Storslätt	o	60.0884	17.7045	Viksta, Uppsala kommun	SE
+Storslätten	o	58.3819	14.0324	Värsås, Skövde kommun	SE
+Storslätten	o	59.9120	17.9723	Almunge, Uppsala kommun	SE
+Storslätten	o	59.9216	13.6983	Norra Råda, Hagfors kommun	SE
+Storslätten	o	60.3033	15.1228	Grangärde, Ludvika kommun	SE
+Storslätten	o	60.8121	15.6032	Enviken, Falu kommun	SE
+Storslåttan	o	60.0812	18.0057	Alunda, Östhammars kommun	SE
+Storslåttarna	o	62.7374	17.5850	Stigsjö, Härnösands kommun	SE
+Storslåttern	o	59.5532	16.8805	Ängsö, Västerås kommun	SE
+Storsmåla	o	58.2517	15.6248	Vårdnäs, Linköpings kommun	SE
+Storstamnskojan	o	61.2725	13.6162	Älvdalen, Älvdalens kommun	SE
+Storsten	o	57.8690	12.6135	Alingsås kommun	SE
+Storsten	o	59.5409	17.1730	Vallby, Enköpings kommun	SE
+Storsten	o	59.7683	18.6883	Norrtälje kommun	SE
+Storsten	o	59.9067	17.7235	Vaksala, Uppsala kommun	SE
+Storsten	o	60.4907	15.5475	Torsång, Borlänge kommun	SE
+Storsten	o	60.5232	17.9970	Hållnäs, Tierps kommun	SE
+Storsten	o	65.1825	16.8885	Stensele, Storumans kommun	SE
+Storstenbodarna	o	65.3898	21.0296	Piteå kommun	SE
+Storstenen	o	59.7340	13.3336	Östra Ämtervik, Sunne kommun	SE
+Storstengärdan	o	66.2081	21.8178	Råneå, Bodens kommun	SE
+Storstenmoren	o	63.8512	20.4857	Sävar, Umeå kommun	SE
+Storstens	o	60.7653	17.1699	Hille, Gävle kommun	SE
+Storstens fäbodar	o	60.5425	16.6826	Årsunda, Sandvikens kommun	SE
+Storstensmyran	o	63.4750	18.7990	Arnäs, Örnsköldsviks kommun	SE
+Storstenstorp	o	59.7480	14.1524	Färnebo, Filipstads kommun	SE
+Storstensås	o	58.1066	13.1647	Källunga, Herrljunga kommun	SE
+Storstorpet	o	59.4102	12.9737	Värmskog, Grums kommun	SE
+Storstrand	o	65.3307	21.3917	Piteå kommun	SE
+Storstreck	o	60.5195	16.3246	Torsåker, Hofors kommun	SE
+Storsträsk	o	65.4848	21.1143	Piteå kommun	SE
+Storström	o	59.4747	18.5719	Ljusterö, Österåkers kommun	SE
+Storstu	o	59.1202	15.8889	Österåker, Vingåkers kommun	SE
+Storstu	o	60.0805	16.4627	Möklinta, Sala kommun	SE
+Storstugan	o	57.5648	13.7722	Norra Unnaryd, Jönköpings kommun	SE
+Storstugan	o	58.7292	17.1402	Svärta, Nyköpings kommun	SE
+Storstugan	o	59.0129	18.1722	Muskö, Haninge kommun	SE
+Storstugan	o	59.4424	11.8103	Västra Fågelvik, Årjängs kommun	SE
+Storstugan	o	59.7689	13.1696	Östra Ämtervik, Sunne kommun	SE
+Storsugnsstugan	o	61.3361	13.7351	Älvdalen, Älvdalens kommun	SE
+Storsund	o	60.5112	15.5949	Torsång, Borlänge kommun	SE
+Storsund	o	65.5779	20.6274	Piteå kommun	SE
+Storsundet	o	59.2468	16.4258	Näshulta, Eskilstuna kommun	SE
+Storsundet	o	65.3443	19.4359	Arvidsjaur, Arvidsjaurs kommun	SE
+Storsundet	o	66.6389	22.2208	Överkalix kommun	SE
+Storsva	o	61.2442	16.4073	Bollnäs kommun	SE
+Storsvad	o	60.7008	15.4339	Bjursås, Falu kommun	SE
+Storsvad	o	61.3135	16.1475	Alfta, Ovanåkers kommun	SE
+Storsved	o	59.3546	18.5728	Värmdö kommun	SE
+Storsved	o	59.3836	16.3774	Torshälla, Eskilstuna kommun	SE
+Storsved	o	59.4314	18.9177	Möja, Värmdö kommun	SE
+Storsved	o	60.6594	16.4559	Ovansjö, Sandvikens kommun	SE
+Storsved	o	61.1989	16.6510	Hanebo, Bollnäs kommun	SE
+Storsved	o	61.7229	16.1093	Järvsö, Ljusdals kommun	SE
+Storsved	o	62.0491	17.1793	Gnarp, Nordanstigs kommun	SE
+Storsved	o	62.6862	14.3706	Berg, Bergs kommun	SE
+Storsved	o	62.7520	15.5053	Bräcke kommun	SE
+Storsved	o	62.9891	14.7131	Näs, Östersunds kommun	SE
+Storsved	o	62.9989	14.7927	Lockne, Östersunds kommun	SE
+Storsved	o	63.1130	14.4322	Sunne, Östersunds kommun	SE
+Storsved	o	63.1707	14.7987	Brunflo, Östersunds kommun	SE
+Storsvedbåtstaden	o	61.7887	14.6018	Hamra, Ljusdals kommun	SE
+Storsvedden	o	60.3307	18.2863	Börstil, Östhammars kommun	SE
+Storsveden	o	59.3917	18.6927	Värmdö kommun	SE
+Storsveden	o	60.4121	15.7480	Stora Skedvi, Säters kommun	SE
+Storsveden	o	60.4272	15.3569	Stora Tuna, Borlänge kommun	SE
+Storsveden	o	60.5232	16.6942	Årsunda, Sandvikens kommun	SE
+Storsveden	o	60.6442	15.8389	Sundborn, Falu kommun	SE
+Storsveden	o	60.6667	16.7833	Sandvikens kommun	SE
+Storsveden	o	60.6900	15.8729	Svärdsjö, Falu kommun	SE
+Storsveden	o	60.7202	15.7475	Svärdsjö, Falu kommun	SE
+Storsveden	o	60.7434	15.4270	Bjursås, Falu kommun	SE
+Storsveden	o	60.9015	16.6795	Ockelbo kommun	SE
+Storsveden	o	60.9537	17.0406	Hamrånge, Gävle kommun	SE
+Storsveden	o	61.2056	16.4244	Bollnäs kommun	SE
+Storsveden	o	61.2637	16.3726	Bollnäs kommun	SE
+Storsveden	o	61.3459	16.0222	Alfta, Ovanåkers kommun	SE
+Storsveden	o	61.4131	16.5123	Bollnäs kommun	SE
+Storsveden	o	61.7528	16.9287	Forsa, Hudiksvalls kommun	SE
+Storsveden	o	61.9219	17.1275	Harmånger, Nordanstigs kommun	SE
+Storsveden	o	61.9675	17.2073	Jättendal, Nordanstigs kommun	SE
+Storsveden	o	61.9885	16.9026	Bergsjö, Nordanstigs kommun	SE
+Storsveden	o	62.1258	17.3327	Gnarp, Nordanstigs kommun	SE
+Storsvedet	o	59.2588	16.8695	Länna, Strängnäs kommun	SE
+Storsvedja	o	60.0702	17.5319	Björklinge, Uppsala kommun	SE
+Storsvedjan	o	59.9660	18.1333	Faringe, Uppsala kommun	SE
+Storsvedjan	o	62.0097	17.2423	Jättendal, Nordanstigs kommun	SE
+Storsvedjan	o	62.3022	17.2856	Njurunda, Sundsvalls kommun	SE
+Storsvedjan	o	62.6897	17.5439	Stigsjö, Härnösands kommun	SE
+Storsvedjan	o	62.7637	17.4276	Viksjö, Härnösands kommun	SE
+Storsvedjan	o	62.8156	18.1912	Nora, Kramfors kommun	SE
+Storsvedjan	o	62.9312	17.8597	Bjärtrå, Kramfors kommun	SE
+Storsvedjan	o	63.1381	18.2210	Vibyggerå, Kramfors kommun	SE
+Storsvedjan	o	63.1597	16.1978	Ragunda kommun	SE
+Storsvedjan	o	63.2046	18.7747	Själevad, Örnsköldsviks kommun	SE
+Storsvedjan	o	66.2309	22.6529	Överkalix kommun	SE
+Storsvedjeriset	o	63.3250	17.9501	Skorped, Örnsköldsviks kommun	SE
+Storsvedriset	o	62.7092	17.5426	Stigsjö, Härnösands kommun	SE
+Storsvedvallen	o	61.8471	14.4364	Lillhärdal, Härjedalens kommun	SE
+Storsvian	o	60.1000	18.7583	Norrtälje kommun	SE
+Storsvidjan	o	64.7374	20.7796	Skellefteå kommun	SE
+Storsäng	o	60.5086	16.3716	Torsåker, Hofors kommun	SE
+Storsätern	o	62.0628	12.3254	Idre, Älvdalens kommun	SE
+Storsätra	o	59.8561	17.3459	Skogs-Tibble, Uppsala kommun	SE
+Storsätter	o	59.2256	15.3056	Gällersta, Örebro kommun	SE
+Storsättern	o	59.9355	12.9881	Sunne kommun	SE
+Storsättra	o	59.6042	18.1984	Vada, Vallentuna kommun	SE
+Storsättra	o	59.6620	17.9843	Lunda, Sigtuna kommun	SE
+Storsättra	o	59.7817	18.0760	Husby-Långhundra, Knivsta kommun	SE
+Storsävarträsk	o	64.4304	19.8845	Degerfors, Vindelns kommun	SE
+Storsågen	o	62.9099	14.5645	Hackås, Bergs kommun	SE
+Störs	o	61.3841	16.0429	Alfta, Ovanåkers kommun	SE
+Störsbäcken	o	61.9170	15.8472	Ljusdal, Ljusdals kommun	SE
+Störshult	o	57.1888	12.9876	Mårdaklev, Svenljunga kommun	SE
+Störshult	o	57.1891	13.0140	Kalv, Svenljunga kommun	SE
+Störsjö	o	56.9134	12.8577	Asige, Falkenbergs kommun	SE
+Störstorp	o	57.3155	15.3664	Stenberga, Vetlanda kommun	SE
+Störstugan	o	61.1116	15.2524	Ore, Rättviks kommun	SE
+Yttre Störshult	o	57.0167	12.9833	Västra Götaland	SE
+Yttre Störshult	o	57.1849	13.0012	Kalv, Svenljunga kommun	SE
+Övre Storsätern	o	62.0716	12.3076	Idre, Älvdalens kommun	SE
+Övre Störshult	o	57.1940	12.9990	Kalv, Svenljunga kommun	SE
+Storsand	o	59.6519	10.5939	Asker, Akershus fylke	NO
+Storsand	o	61.4987	21.7969	Pori, Satakunta	FI		Isosanta
+Storsanden	o	63.1611	21.5374	Vaasa, Österbotten	FI
+Storseløya	o	66.5500	12.8500	Rødøy, Nordland fylke	NO
+Storsjö	o	62.0180	21.4220	Sydösterbotten, Österbotten	FI
+Storsjön	o	62.8619	21.5395	Vaasa, Österbotten	FI
+Storskog	o	68.7494	17.1145	Ibestad, Troms fylke	NO
+Storskog	o	69.6608	30.2083	Sør-Varanger, Finnmark fylke	NO
+Storslett	o	69.5833	20.5833	Kåfjord, Troms fylke	NO
+Storsletta	o	69.8227	20.5299	Nordreisa, Troms fylke	NO
+Storsteinen	o	67.2691	15.4211	Fauske, Nordland fylke	NO
+Storsteinlia	o	66.3833	14.1667	Rana, Nordland fylke	NO
+Storsteinnes	o	69.3322	18.8905	Balsfjord, Troms fylke	NO
+Storsteinnes	o	69.6130	19.8805	Lyngen, Troms fylke	NO
+Storsteinnes	o	69.6500	19.0167	Tromsø, Troms fylke	NO
+Storstenviken	o	63.8667	10.8667	Inderøy, Trøndelag fylke	NO
+Storsula	o	64.8928	10.7969	Nærøysund, Trøndelag fylke	NO
+Storsvea	o	61.0911	12.1046	Trysil, Innlandet fylke	NO
+Storsvea	o	61.2364	12.7568	Trysil, Innlandet fylke	NO
+Storsved	o	63.3981	22.4523	Jakobstadsregionen, Österbotten	FI
+Storsveden	o	62.8608	21.4227	Vaasa, Österbotten	FI
+Storsvingen	o	65.5791	14.0128	Hattfjelldal, Nordland fylke	NO
+Storsæter	o	63.1833	8.1667	Aure, Møre og Romsdal	NO
+Storsætra	o	61.1560	10.1139	Gausdal, Innlandet fylke	NO
+Störsby	o	60.1833	24.1333	Helsinki sub-region, Nyland	FI
+Störsvik	o	60.0804	24.2904	Helsinki sub-region, Nyland	FI
+Størsbøl	o	55.5092	8.6933	Esbjerg Kommune, Syddanmark	DK
+Storsand	v	58.8079	17.6866	Trosa-Vagnhärad, Trosa kommun	SE
+Storsand	v	58.8768	18.1348	Utö, Haninge kommun	SE
+Storsand	v	59.0476	18.3471	Ornö, Haninge kommun	SE
+Storsand	v	59.1918	13.1473	Bro, Säffle kommun	SE
+Storsand	v	59.7788	19.1336	Vätö, Norrtälje kommun	SE
+Storsand	v	59.8429	14.5930	Hällefors kommun	SE
+Storsand	v	60.4008	18.3985	Gräsö, Östhammars kommun	SE
+Storsand	v	61.3076	17.2139	Söderhamn, Söderhamns kommun	SE
+Storsand	v	61.7923	17.3712	Rogsta, Hudiksvalls kommun	SE
+Storsand	v	63.1453	18.4815	Nätra, Örnsköldsviks kommun	SE
+Storsand	v	63.5351	15.8906	Hammerdal, Strömsunds kommun	SE
+Storsand	v	63.6615	20.1693	Umeå kommun	SE
+Storsand	v	63.9874	15.8288	Alanäs, Strömsunds kommun	SE
+Storsand	v	64.6062	21.2527	Bureå, Skellefteå kommun	SE
+Storsanden	v	59.4685	18.7077	Ljusterö, Österåkers kommun	SE
+Storsanden	v	60.1580	18.7825	Singö, Norrtälje kommun	SE
+Storsanden	v	60.9118	13.9969	Mora kommun	SE
+Storsanden	v	63.2052	18.8502	Själevad, Örnsköldsviks kommun	SE
+Storsanden	v	63.4433	16.2857	Ramsele, Sollefteå kommun	SE
+Storsanden	v	63.8035	15.8460	Ström, Strömsunds kommun	SE
+Storsanden	v	64.0634	15.7202	Alanäs, Strömsunds kommun	SE
+Storsanden	v	64.6114	13.8503	Frostviken, Strömsunds kommun	SE
+Storsanden	v	65.1974	19.7760	Jörn, Skellefteå kommun	SE
+Storsandsfjärden	v	61.7575	17.3748	Rogsta, Hudiksvalls kommun	SE
+Storsandshålet	v	60.5949	17.9222	Hållnäs, Tierps kommun	SE
+Storsandsviken	v	58.9070	18.2198	Utö, Haninge kommun	SE
+Storsandsviken	v	59.6432	14.7161	Grythyttan, Hällefors kommun	SE
+Storsandsviken	v	60.1367	15.5125	Norrbärke, Smedjebackens kommun	SE
+Storsandviken	v	59.2310	16.0565	Julita, Katrineholms kommun	SE
+Storsandviken	v	62.7450	14.8041	Bodsjö, Bräcke kommun	SE
+Storsandviken	v	62.7957	15.2873	Revsund, Bräcke kommun	SE
+Storsandviken	v	62.8687	18.2011	Nora, Kramfors kommun	SE
+Storsandviken	v	63.5082	19.7266	Nordmaling, Nordmalings kommun	SE
+Storsandviken	v	63.8504	18.4821	Björna, Örnsköldsviks kommun	SE
+Storsandviken	v	64.2957	20.7323	Bygdeå, Robertsfors kommun	SE
+Storsandviken	v	64.3778	20.4884	Burträsk, Skellefteå kommun	SE
+Storsandviken	v	64.4355	21.5852	Lövånger, Skellefteå kommun	SE
+Storselet	v	62.7770	14.7967	Hackås, Bergs kommun	SE
+Storselet	v	62.7951	14.7987	Bodsjö, Bräcke kommun	SE
+Storselet	v	63.2201	15.5735	Stugun, Ragunda kommun	SE
+Storselet	v	63.2505	15.1467	Lit, Östersunds kommun	SE
+Storselet	v	64.2865	15.4087	Alanäs, Strömsunds kommun	SE
+Storselet	v	64.9529	19.4197	Norsjö kommun	SE
+Storselet	v	64.9804	19.0008	Norsjö kommun	SE
+Storselet	v	66.7638	18.2028	Jokkmokk, Jokkmokks kommun	SE
+Storselviken	v	65.0672	20.1019	Jörn, Skellefteå kommun	SE
+Storsikaggan	v	65.5111	16.8530	Sorsele kommun	SE
+Storsindran	v	61.9441	17.1632	Harmånger, Nordanstigs kommun	SE
+Storsjäldret	v	63.5400	13.6438	Alsen, Krokoms kommun	SE
+Storsjäldret	v	63.7064	13.4977	Offerdal, Krokoms kommun	SE
+Storsjögapet	v	56.6953	14.0316	Södra Ljunga, Ljungby kommun	SE
+Storsjön	v	56.2600	14.4703	Jämshög, Olofströms kommun	SE
+Storsjön	v	56.3522	14.2519	Glimåkra, Östra Göinge kommun	SE
+Storsjön	v	57.3623	15.5281	Virserum, Hultsfreds kommun	SE
+Storsjön	v	57.3986	13.1988	Örsås, Svenljunga kommun	SE
+Storsjön	v	57.4021	15.0404	Bäckseda, Vetlanda kommun	SE
+Storsjön	v	57.4240	13.2703	Ambjörnarp, Tranemo kommun	SE
+Storsjön	v	58.9444	15.9656	Skedevi, Finspångs kommun	SE
+Storsjön	v	59.8018	13.5643	Ransäter, Munkfors kommun	SE
+Storsjön	v	61.4974	14.4458	Orsa kommun	SE
+Storsjön	v	61.6429	15.5264	Färila, Ljusdals kommun	SE
+Storsjön	v	61.6490	15.5055	Färila, Ljusdals kommun	SE
+Storsjösundet	v	62.0455	15.3335	Färila, Ljusdals kommun	SE
+Storsjöviken	v	64.1313	17.7120	Åsele kommun	SE
+Storskogsviken	v	65.6044	15.9841	Stensele, Storumans kommun	SE
+Storskrevsviken	v	60.2775	18.6620	Gräsö, Östhammars kommun	SE
+Storskärsfladen	v	59.4889	18.9096	Ljusterö, Österåkers kommun	SE
+Storskärsviken	v	61.1294	17.1815	Söderala, Söderhamns kommun	SE
+Storsladan	v	64.5882	21.3243	Bureå, Skellefteå kommun	SE
+Storslättviken	v	60.3006	15.1301	Grangärde, Ludvika kommun	SE
+Storstenforsen	v	63.7183	16.0857	Fjällsjö, Strömsunds kommun	SE
+Storstensaggan	v	65.0854	20.8656	Byske, Skellefteå kommun	SE
+Storstenssanden	v	65.0241	21.5267	Byske, Skellefteå kommun	SE
+Storstensuddviken	v	64.7305	21.2220	Skellefteå kommun	SE
+Storstensviken	v	61.4477	15.2100	Ore, Rättviks kommun	SE
+Storstensviken	v	61.5800	14.9934	Hamra, Ljusdals kommun	SE
+Storstensviken	v	61.9155	15.9320	Ljusdal, Ljusdals kommun	SE
+Storstensviken	v	62.0014	15.2235	Färila, Ljusdals kommun	SE
+Storstensviken	v	62.1102	17.4702	Gnarp, Nordanstigs kommun	SE
+Storstensviken	v	63.1935	13.0514	Undersåker, Åre kommun	SE
+Storstensviken	v	63.7158	16.4166	Fjällsjö, Strömsunds kommun	SE
+Storstenviken	v	63.3991	15.3636	Hammerdal, Strömsunds kommun	SE
+Storstenviken	v	63.4675	19.2797	Grundsunda, Örnsköldsviks kommun	SE
+Storstenviken	v	63.9104	16.0623	Fjällsjö, Strömsunds kommun	SE
+Storstenviken	v	64.0567	15.4003	Ström, Strömsunds kommun	SE
+Storstenviken	v	64.2303	15.2389	Ström, Strömsunds kommun	SE
+Storstenviken	v	64.3127	15.1333	Alanäs, Strömsunds kommun	SE
+Storstenviken	v	64.3671	19.2124	Degerfors, Vindelns kommun	SE
+Storstenviken	v	64.8019	21.1032	Skellefteå kommun	SE
+Storstenviken	v	64.8098	20.6947	Skellefteå kommun	SE
+Storstenviken	v	64.8507	20.3592	Skellefteå kommun	SE
+Storstenviken	v	65.7613	22.6608	Töre, Kalix kommun	SE
+Storstenviken	v	66.0546	18.3418	Arjeplog, Arjeplogs kommun	SE
+Storstenviken	v	66.2153	21.7757	Råneå, Bodens kommun	SE
+Storstrandviken	v	62.8208	15.4002	Bräcke kommun	SE
+Storstrandviken	v	65.6703	22.6217	Nederluleå, Luleå kommun	SE
+Storströmmen	v	59.6140	18.7341	Länna, Norrtälje kommun	SE
+Storströmmen	v	62.3725	13.7616	Hede, Härjedalens kommun	SE
+Storströmmen	v	62.5118	15.6834	Borgsjö, Ånge kommun	SE
+Storstängslen	v	65.9739	22.2078	Råneå, Luleå kommun	SE
+Storsund	v	57.1213	18.4354	Grötlingbo, Gotland kommun	SE
+Storsund	v	60.1690	13.7466	Gustav Adolf, Hagfors kommun	SE
+Storsund	v	65.5809	20.8599	Älvsby, Älvsbyns kommun	SE
+Storsundet	v	57.6139	16.6517	Västrum, Västerviks kommun	SE
+Storsundet	v	58.0594	15.7759	Hägerstad, Kinda kommun	SE
+Storsundet	v	58.7462	14.8305	Hammar, Askersunds kommun	SE
+Storsundet	v	58.8548	17.8700	Ösmo, Nynäshamns kommun	SE
+Storsundet	v	59.0100	14.0121	Amnehärad, Gullspångs kommun	SE
+Storsundet	v	59.0223	14.0643	Amnehärad, Gullspångs kommun	SE
+Storsundet	v	59.0821	18.6193	Nämdö, Värmdö kommun	SE
+Storsundet	v	59.2569	17.2811	Kärnbo, Strängnäs kommun	SE
+Storsundet	v	59.6064	12.7943	Högerud, Arvika kommun	SE
+Storsundet	v	59.7127	18.9279	Rådmansö, Norrtälje kommun	SE
+Storsundet	v	60.4914	18.0470	Hållnäs, Tierps kommun	SE
+Storsundet	v	60.5468	14.8400	Floda, Gagnefs kommun	SE
+Storsundet	v	60.8337	13.8145	Malung, Malung-Sälens kommun	SE
+Storsundet	v	60.9768	15.5119	Rättvik, Rättviks kommun	SE
+Storsundet	v	61.5581	17.3562	Hudiksvall, Hudiksvalls kommun	SE
+Storsundet	v	61.6443	15.5365	Färila, Ljusdals kommun	SE
+Storsundet	v	61.6844	15.4912	Färila, Ljusdals kommun	SE
+Storsundet	v	62.8692	18.4778	Nordingrå, Kramfors kommun	SE
+Storsundet	v	63.7394	12.9386	Kall, Åre kommun	SE
+Storsundet	v	64.5579	20.1250	Burträsk, Skellefteå kommun	SE
+Storsundet	v	64.8088	19.7538	Norsjö kommun	SE
+Storsundet	v	64.9585	19.7385	Norsjö kommun	SE
+Storsundet	v	65.1299	20.4558	Jörn, Skellefteå kommun	SE
+Storsundet	v	65.2186	15.9204	Vilhelmina kommun	SE
+Storsundet	v	65.6098	18.1451	Arjeplog, Arjeplogs kommun	SE
+Storsundet	v	65.6121	20.7056	Älvsby, Älvsbyns kommun	SE
+Storsundet	v	66.1563	22.4650	Töre, Kalix kommun	SE
+Storsundviken	v	64.0489	15.6124	Ström, Strömsunds kommun	SE
+Storsundviken	v	65.3425	19.4305	Arvidsjaur, Arvidsjaurs kommun	SE
+Storsvedsviken	v	60.6916	15.8743	Svärdsjö, Falu kommun	SE
+Storsvedviken	v	63.8793	15.4177	Ström, Strömsunds kommun	SE
+Storsätraviken	v	59.1721	17.2026	Gåsinge-Dillnäs, Gnesta kommun	SE
+Störsviken	v	64.3613	21.4674	Lövånger, Skellefteå kommun	SE

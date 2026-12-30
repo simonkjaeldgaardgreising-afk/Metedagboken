@@ -1,0 +1,66 @@
+Uvarovo	T	51.9820	42.2617	Stavropol	RU	28771
+Uva	T	56.9908	52.1852	Udmurtien	RU	19143
+Uvalde	T	29.2097	-99.7862	Texas	US	16476
+Úvaly	T	50.0739	14.7308	Mellersta Böhmen	CZ	7507
+Uvat	T	59.1423	68.8888	Tiumen	RU	4581
+Uvarovka	T	55.5292	35.6071	Moskva oblast	RU	3136
+Uvalde Estates	T	29.1652	-99.8323	Texas	US	2171
+Uvarovka	T	45.4511	34.7881	Autonoma republiken Krim	UA	1136
+Uvary	T	46.0457	48.0356	Astrakan	RU	1034
+Úvalno	T	50.0472	17.7447	Moravian-Silesian Region	CZ	938
+Uvarovo	T	45.2626	35.6651	Autonoma republiken Krim	UA	855
+Uvalda	T	32.0357	-82.5082	Georgia	US	585
+Lilla Uvängssjön	s	58.9346	15.7449	Regna, Finspångs kommun	SE
+Stora Uvängssjön	s	58.9266	15.7388	Regna, Finspångs kommun	SE
+Uvagöl	s	57.0898	15.8623	Fagerhult, Högsby kommun	SE
+Uvagölen	s	57.8726	15.3859	Norra Vi, Ydre kommun	SE
+Uvakulletärnen	s	58.7337	14.7312	Hammar, Askersunds kommun	SE
+Uvan	a	60.0518	13.6981	Hagfors kommun	SE
+Uvan	a	60.2024	13.8333	Gustav Adolf, Hagfors kommun	SE
+Uvan	a	60.3265	13.7921	Malung, Malung-Sälens kommun	SE
+Uvan	a	60.5019	13.7012	Malung, Malung-Sälens kommun	SE
+Uvan	a	60.6408	13.6260	Malung, Malung-Sälens kommun	SE
+Uvan	s	60.0456	13.6421	Norra Råda, Hagfors kommun	SE
+Uvan	s	60.0577	13.7010	Hagfors kommun	SE
+Uvan	s	60.1153	13.7760	Gustav Adolf, Hagfors kommun	SE
+Uvan	s	60.1973	13.8244	Gustav Adolf, Hagfors kommun	SE
+Uvan	s	60.3240	13.7856	Malung, Malung-Sälens kommun	SE
+Uvan	s	60.4949	13.6987	Malung, Malung-Sälens kommun	SE
+Uvasen	s	61.3390	16.1078	Alfta, Ovanåkers kommun	SE
+Uvasjön	s	56.9461	15.8227	Älghult, Uppvidinge kommun	SE
+Uvastugegölen	s	57.4682	14.9703	Näsby, Vetlanda kommun	SE
+Uvån	a	63.3726	18.0141	Skorped, Örnsköldsviks kommun	SE
+Uvåsbäcken	a	61.6789	16.3016	Järvsö, Ljusdals kommun	SE
+Uvåssjön	s	61.6849	16.2757	Järvsö, Ljusdals kommun	SE
+Uva	s	64.5824	27.9993	Kajanaland	FI
+Uvac	a	43.6000	19.5000		RS
+Uvann	s	58.7315	8.9814	Vegårshei, Agder fylke	NO
+Uvannet	s	58.0329	7.3661	Lindesnes, Agder fylke	NO
+Uvannet	s	58.1215	7.4458	Lindesnes, Agder fylke	NO
+Uvasstjenn	s	58.5145	8.5514	Froland, Agder fylke	NO
+Uvassvatna	s	59.4059	9.4449	Skien, Telemark fylke	NO
+Uvatjørn	s	58.5715	5.9851	Bjerkreim, Rogaland fylke	NO
+Uvatn	s	58.5156	8.5437	Froland, Agder fylke	NO
+Uvatn	s	58.6247	8.5747	Froland, Agder fylke	NO
+Uvatn	s	58.7331	8.2317	Åmli, Agder fylke	NO
+Uvatn	s	59.7492	8.1678	Vinje, Telemark fylke	NO
+Uvåa	a	62.9897	9.7223	Orkland, Trøndelag fylke	NO
+Uvaberget	o	58.8019	14.8472	Askersund, Askersunds kommun	SE
+Uvabo	o	61.3568	15.5535	Voxna, Ovanåkers kommun	SE
+Uvafors	o	56.9408	15.8551	Kråksmåla, Nybro kommun	SE
+Uvahult	o	56.9524	15.8435	Älghult, Nybro kommun	SE
+Uvanäs	o	56.5812	14.9169	Väckelsång, Tingsryds kommun	SE
+Uvanäs	o	56.9412	15.8297	Älghult, Uppvidinge kommun	SE
+Uvanäs	o	57.4373	15.3818	Ökna, Vetlanda kommun	SE
+Uvanå	o	60.2882	13.7824	Gustav Adolf, Hagfors kommun	SE
+Uvasgårdarna	o	61.3403	16.1138	Alfta, Ovanåkers kommun	SE
+Uvatorp	o	56.9438	15.8531	Kråksmåla, Nybro kommun	SE
+Uvatorp	o	58.6201	15.0287	Västra Ny, Motala kommun	SE
+Uvängen	o	58.9317	15.7417	Regna, Finspångs kommun	SE
+Uvängen	o	59.0337	17.8212	Sorunda, Nynäshamns kommun	SE
+Uvås	o	61.6924	16.2647	Järvsö, Ljusdals kommun	SE
+Uvås	o	61.7237	16.2951	Järvsö, Ljusdals kommun	SE
+Uva	o	64.5755	28.0528	Kajaani, Kajanaland	FI
+Uvåg	o	68.6667	14.6667	Bø, Nordland fylke	NO
+Uvagölen	v	57.8383	15.3382	Sund, Ydre kommun	SE
+Uvan	v	60.4653	13.7425	Malung, Malung-Sälens kommun	SE

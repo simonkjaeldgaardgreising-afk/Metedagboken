@@ -1,0 +1,81 @@
+Da Nang	T	16.0678	108.2208	Da Nang City	VN	1276000
+Ðà Lạt	T	11.9465	108.4419	Lam Dong	VN	258014
+Lagoa da Prata	T	-20.0225	-45.5436	Minas Gerais	BR	53927
+Da’an	T	29.3831	106.0148	Chongqing	CN	48371
+Lago da Pedra	T	-4.5603	-45.1315	Maranhão	BR	44403
+Dā‘il	T	32.7535	36.1308	Dar'a	SY	29408
+Da Nyin Kone	T	16.9334	96.0931	Yangonregionen	MM	22688
+Lagoa da Canoa	T	-9.8297	-36.7378	Alagoas	BR	18831
+Lagoa da Confusão	T	-10.7936	-49.6236	Tocantins	BR	13676
+Da	T	6.9745	-7.5465	Montagnes	CI	4543
+Lago da Vaca	T	0.0893	-51.0564	Amapá	BR	2891
+Da-an Sur	T	11.2612	122.4202	Västra Visayas	PH	2085
+Da Yei Lu	T	16.4376	96.1941	Yangonregionen	MM	1944
+Da Noke San Pya	T	16.6176	96.2171	Yangonregionen	MM	1871
+Rio da Conceição	T	-11.4003	-46.8833	Tocantins	BR	1822
+Da La Ban	T	16.9440	96.3602	Yangonregionen	MM	1050
+Da Qaidam	T	37.8333	95.3000	Qinghai	CN
+Da’an	T	18.6957	109.2098	Hainan	CN
+Da’an	T	19.2854	109.3685	Hainan	CN
+Da’an	T	23.0683	115.6376	Guangdong	CN
+Da’an	T	27.4542	119.8817	Zhejiang	CN
+Da’an	T	27.5101	119.5185	Fujian	CN
+Da’an	T	33.0558	106.2958	Shaanxi	CN
+Da’an	T	41.8356	126.1272	Jilin	CN
+Da’anping	T	29.5360	109.6714	Hunan	CN
+Da’anshan	T	39.8860	115.7786	Beijing	CN
+Da’ao	T	22.4857	113.2064	Guangdong	CN
+Da’ao	T	28.4391	120.5306	Chongqing	CN
+Đà Bắc	T	20.8771	105.2542	Phu Tho	VN
+Đạ Tẻh	T	11.5115	107.4909	Lam Dong	VN
+Lago da Atalaia	s	37.9167	-7.9000	Beja	PT
+Lagoa da Achada	s	38.6833	-27.1833	Azorerna	PT
+Lagoa da Amoreira	s	37.7833	-8.3667	Beja	PT
+Lagoa da Barradinha	s	37.8500	-8.4000	Beja	PT
+Lagoa da Besteira	s	37.9626	-8.0015	Beja	PT
+Lagoa da Bexiga	s	40.0667	-8.8500	Coimbra	PT
+Lagoa da Caniveta	s	38.1500	-8.0333	Beja	PT
+Lagoa da Carazona	s	37.9333	-7.8167	Beja	PT
+Lagoa da Carrasqueira	s	37.9987	-8.2304	Beja	PT
+Lagoa da Casa Branca	s	38.1673	-8.0916	Beja	PT
+Lagoa da Defeza	s	37.8667	-8.3833	Setúbal	PT
+Lagoa da Dorde	s	37.8500	-7.4167	Beja	PT
+Lagoa da Francelha	s	40.3333	-7.6333	Guarda	PT
+Lagoa da Laborela	s	37.7833	-8.3500	Beja	PT
+Lagoa da Nave	s	37.2190	-8.0465	Faro	PT
+Lagoa da Pedra	s	37.9902	-8.3059	Setúbal	PT
+Lagoa da Ponte	s	37.9689	-7.9945	Beja	PT
+Lagoa da Sancha	s	38.0167	-8.8333	Setúbal	PT
+Lagoa da Torre	s	37.8500	-8.4000	Beja	PT
+Lagoa da Vela	s	40.2693	-8.7919	Coimbra	PT
+Lagoa da Zambujeira	s	37.9750	-8.2162	Beja	PT
+Lagoa da Zorra	s	37.9287	-7.8051	Beja	PT
+Rio da Areia	a	39.5747	-9.0703	Leiria	PT
+Rio da Armada	a	41.9539	-8.2113	Viana do Castelo	PT
+Rio da Bouça Nova	a	41.4500	-7.5333	Vila Real	PT
+Rio da Carvalhosa	a	41.2942	-8.3717	Porto	PT
+Rio da Costa	a	38.7907	-9.1701	Lissabon distrikt	PT
+Rio da Fonte	a	38.7833	-9.1667	Lissabon distrikt	PT
+Rio da Foz do Guincho	a	38.7286	-9.4769	Lissabon distrikt	PT
+Rio da Gadanha	a	42.0603	-8.5266	Viana do Castelo	PT
+Rio da Granja	a	38.8368	-9.3493	Lissabon distrikt	PT
+Rio da Granja	a	41.0301	-8.6465	Porto	PT
+Rio da Igreja Velha	a	39.8500	-8.6833	Leiria	PT
+Rio da Lagoa	a	39.3500	-9.3667	Leiria	PT
+Rio da Lama	a	39.6050	-8.9735	Leiria	PT
+Rio da Lameira	a	40.3667	-7.9333	Coimbra	PT
+Rio da Mata	a	38.7609	-9.4865	Lissabon distrikt	PT
+Rio da Mula	a	38.7885	-9.4510	Lissabon distrikt	PT
+Rio da Peneda	a	41.9289	-8.2246	Viana do Castelo	PT
+Rio da Quintã	a	40.8000	-8.5667	Aveiro	PT
+Rio da Raimunda	a	39.0667	-9.3667	Lissabon distrikt	PT
+Rio da Ribeira	a	41.6000	-7.8500	Braga	PT
+Rio da Riguinha	a	41.1833	-8.6833	Porto	PT
+Rio da Sequa	a	37.1268	-7.6502	Faro	PT
+Rio da Serra	a	40.4492	-8.4550	Aveiro	PT
+Rio da Veiga	a	41.5167	-8.4333	Braga	PT
+Rio da Veiga	a	41.9408	-8.2460	Viana do Castelo	PT
+Rio da Vila	a	41.4500	-7.9667	Braga	PT
+Río da Furna	a	41.9915	-8.6896	Provincia de Pontevedra, Galicien	ES
+Río da Gandariña	a	42.2167	-8.7167	Provincia de Pontevedra, Galicien	ES
+Río da Groba	a	42.1114	-8.8208	Provincia de Pontevedra, Galicien	ES

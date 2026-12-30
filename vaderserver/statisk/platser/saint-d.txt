@@ -1,0 +1,63 @@
+Saint-Denis	T	-20.8823	55.4504	Reunion	RE	154765
+Saint-Denis	T	48.9356	2.3539	Île-de-France	FR	96128
+Saint-Dizier	T	48.6377	4.9489	Grand Est	FR	31918
+Saint-Dié-des-Vosges	T	48.2843	6.9492	Grand Est	FR	24628
+Saint-Doulchard	T	47.1037	2.3520	Centre-Val de Loire	FR	9433
+Saint Dennis	T	38.1884	-85.8458	Kentucky	US	9177
+Saint-Denis-en-Val	T	47.8732	1.9660	Centre-Val de Loire	FR	7632
+Saint-Denis-lès-Bourg	T	46.2022	5.1892	Auvergne-Rhône-Alpes	FR	4917
+Saint-Denis-de-Brompton	T	45.4578	-72.0803	Quebec	CA	4594
+Saint-Denis-de-Pile	T	44.9915	-0.2061	New Aquitaine	FR	4512
+Saint-Didier-en-Velay	T	45.3026	4.2751	Auvergne-Rhône-Alpes	FR	3144
+Saint-Didier-sur-Chalaronne	T	46.1771	4.8163	Auvergne-Rhône-Alpes	FR	2521
+Saint-Damien	T	46.3349	-73.4787	Quebec	CA	2393
+Saint Dennis	T	50.3833	-4.8833	England	GB	2206
+Saint-Denis-en-Bugey	T	45.9496	5.3277	Auvergne-Rhône-Alpes	FR	2132
+Saint-Dolay	T	47.5448	-2.1549	Bretagne	FR	2116
+Saint-Didier	T	44.0042	5.1105	Provence-Alpes-Côte d'Azur	FR	1982
+Saint-Drézéry	T	43.7320	3.9781	Occitanie	FR	1974
+Saint-Denis-la-Chevasse	T	46.8225	-1.3588	Pays de la Loire	FR	1775
+Saint-Désir	T	49.1406	0.2140	Normandie	FR	1768
+Saint-Denis-de-Gastines	T	48.3421	-0.8576	Pays de la Loire	FR	1764
+St David's	T	51.8809	-5.2655	Wales	GB	1751	Saint Davids
+Saint-Didier-de-Formans	T	45.9597	4.7841	Auvergne-Rhône-Alpes	FR	1700
+Saint David	T	31.9043	-110.2142	Arizona	US	1699
+Saint-Denis-les-Ponts	T	48.0669	1.2976	Centre-Val de Loire	FR	1626
+Saint-Denis	T	50.4905	4.0205	Vallonien	BE	1601
+Saint-Domineuc	T	48.3730	-1.8763	Bretagne	FR	1576
+Saint-Didier-de-la-Tour	T	45.5575	5.4803	Auvergne-Rhône-Alpes	FR	1535
+Saint-Donan	T	48.4703	-2.8853	Bretagne	FR	1421
+Saint-Didier	T	48.0949	-1.3716	Bretagne	FR	1400
+Saint-Denis	T	50.5357	4.7828	Vallonien	BE	1354
+Saint-Damase	T	45.5334	-72.9991	Quebec	CA	1349
+Saint-Denis-de-Cabanne	T	46.1725	4.2145	Auvergne-Rhône-Alpes	FR	1323
+Saint David’s	T	12.0490	-61.6688	Saint David	GD	1321
+Saint-Didier-sous-Riverie	T	45.5963	4.6065	Auvergne-Rhône-Alpes	FR	1214
+Saint-Donat-de-Montcalm	T	46.3187	-74.2217	Quebec	CA	1213
+Saint-Denis-d'Oléron	T	46.0342	-1.3783	New Aquitaine	FR	1172
+Saint-Dyé-sur-Loire	T	47.6559	1.4885	Centre-Val de Loire	FR	1089
+Saint-Denis-sur-Sarthon	T	48.4532	-0.0472	Normandie	FR	1082
+Saint-Denis-sur-Richelieu	T	45.7834	-73.1492	Quebec	CA	1067
+Saint-Denis-sur-Loire	T	47.6248	1.3876	Centre-Val de Loire	FR	945
+Saint-David	T	45.9570	-72.8551	Quebec	CA	872
+Saint-Désert	T	46.7544	4.7107	Bourgogne-Franche-Comté	FR	866
+Saint-Dizier-Leyrenne	T	46.0296	1.7118	New Aquitaine	FR	865
+Saint-Denis-lès-Rebais	T	48.8355	3.2102	Île-de-France	FR	860
+Saint-Denis-de-Méré	T	48.8697	-0.5173	Normandie	FR	840
+Saint-Donat	T	48.4959	-68.2537	Quebec	CA	835
+Saint-Didier-des-Bois	T	49.2380	1.0317	Normandie	FR	781
+Saint-Didier-sous-Aubenas	T	44.6070	4.4153	Auvergne-Rhône-Alpes	FR	725
+Saint-Désirat	T	45.2561	4.7849	Auvergne-Rhône-Alpes	FR	722
+Saint-Didace	T	46.3308	-73.2798	Quebec	CA	688
+Saint-Dionisy	T	43.8051	4.2282	Occitanie	FR	688
+Saint-Denis-lès-Sens	T	48.2282	3.2662	Bourgogne-Franche-Comté	FR	663
+Saint-Denis-le-Vêtu	T	48.9864	-1.4038	Normandie	FR	610
+Saint-Derrien	T	48.5479	-4.1816	Bretagne	FR	600
+Saint David	T	40.4934	-90.0487	Illinois	US	589
+Saint-Dizant-du-Gua	T	45.4330	-0.7032	New Aquitaine	FR	588
+Saint-Dier-d'Auvergne	T	45.6760	3.4825	Auvergne-Rhône-Alpes	FR	577
+Saint-Damase-de-L'Islet	T	47.1990	-70.1269	Quebec	CA	563
+Saint-Denis-sur-Coise	T	45.6141	4.4252	Auvergne-Rhône-Alpes	FR	558
+Saint-Denis-De La Bouteillerie	T	47.5025	-69.9379	Quebec	CA	518
+Saint-Denis-le-Thiboult	T	49.4592	1.3636	Normandie	FR	502
+Saint-Denis	T	45.7526	7.5553	Aostadalen	IT	94

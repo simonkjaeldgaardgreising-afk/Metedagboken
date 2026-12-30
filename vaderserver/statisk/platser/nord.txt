@@ -1,0 +1,155 @@
++
+Rivière-du-Nord	T	47.7231	-65.1839	New Brunswick	CA	3530
+Nord	o	58.4461	11.3800	Tossene, Sotenäs kommun	SE
+Nord	o	62.1226	16.5789	Hassela, Nordanstigs kommun	SE
+Nord	o	65.7109	20.5358	Älvsby, Älvsbyns kommun	SE
+Nordmaling	T	63.5707	19.4864	Nordmalings kommun	SE	2671
+Nordkroken	T	58.3819	12.4171	Vänersborgs kommun	SE
+Norderstedt	T	53.7018	9.9933	Schleswig-Holstein	DE	82844
+Nordhorn	T	52.4308	7.0683	Niedersachsen	DE	52803
+Nordhausen	T	51.5018	10.7957	Thuringia	DE	43912
+Nordsjö	T	60.2096	25.1420	Nyland	FI	38961	Vuosaari
+Nordenham	T	53.5010	8.4896	Niedersachsen	DE	25889
+Norden	T	53.5955	7.2062	Niedersachsen	DE	24767
+Nördlingen	T	48.8512	10.4887	Bayern	DE	20352
+Nordstadt	T	52.3856	9.7159	Niedersachsen	DE	17429
+Nordestina	T	-10.8225	-39.4269	Bahia	BR	13164
+Nordstemmen	T	52.1620	9.7835	Niedersachsen	DE	13148
+Nördliche Innenstadt	T	52.3987	13.0583	Brandenburg	DE	12500
+Nordkirchen	T	51.7383	7.5220	Nordrhein-Westfalen	DE	10231
+Nordwalde	T	52.0833	7.4833	Nordrhein-Westfalen	DE	9453
+Nordenstadt	T	50.0646	8.3432	Hessen	DE	7829
+Nordholz	T	53.7845	8.6135	Niedersachsen	DE	7616
+Nordheim	T	49.1086	9.1278	Baden-Württemberg	DE	7440
+Norderney	T	53.7080	7.1572	Niedersachsen	DE	5949
+Nordborg	T	55.0573	9.7408	Syddanmark	DK	5661
+Nordeste	T	37.8333	-25.1500	Azorerna	PT	4937
+Nordbahnhof	T	52.2792	10.5247	Niedersachsen	DE	3965
+Nordstranda	T	62.5138	6.1317	Møre og Romsdal	NO	3700
+Húsavík	T	66.0415	-17.3383	Nordöst	IS	3234	Norðurþing
+Nordfjordeid	T	61.9122	5.9856	Vestland fylke	NO	2974
+Nordhastedt	T	54.1730	9.1811	Schleswig-Holstein	DE	2764
+Nordby	T	55.4460	8.3979	Syddanmark	DK	2736
+Nordendorf	T	48.5948	10.8318	Bayern	DE	2274
+Nordiya	T	32.3143	34.8957	Centrala distriktet	IL	2128
+Nordhalben	T	50.3741	11.5099	Bayern	DE	2077
+Nordrach	T	48.4000	8.0833	Baden-Württemberg	DE	2027
+Norddeich	T	53.6135	7.1604	Niedersachsen	DE	1759
+Nordhouse	T	48.4483	7.6733	Grand Est	FR	1541
+Nordleda	T	53.7682	8.8209	Niedersachsen	DE	1184
+Nordseeheilbad Wangerooge	T	53.7905	7.9007	Niedersachsen	DE	1081
+Nordheim	T	49.8587	10.1854	Bayern	DE	1012
+Nordgermersleben	T	52.2108	11.3374	Sachsen-Anhalt	DE	956
+Nords Wharf	T	-33.1313	151.6072	New South Wales	AU	860
+Nordkisa	T	60.1858	11.2630	Akershus fylke	NO	853
+Nordsehl	T	52.3500	9.1833	Niedersachsen	DE	837
+Norderstapel	T	54.3600	9.2408	Schleswig-Holstein	DE	829
+Nordheim	T	48.6353	7.5082	Grand Est	FR	774
+Norderbrarup	T	54.6540	9.7686	Schleswig-Holstein	DE	688
+Norðragøta	T	62.2007	-6.7419	Eysturoy	FO	668
+Norddorf	T	54.6797	8.3330	Schleswig-Holstein	DE	651
+Nordausques	T	50.8185	2.0811	Hauts-de-France	FR	647
+Nordhofen	T	50.5167	7.7500	Rheinland-Pfalz	DE	536
+Nordhackstedt	T	54.7333	9.1667	Schleswig-Holstein	DE	516
+Norddeich	T	54.2169	8.8981	Schleswig-Holstein	DE	442
+Norderwöhrden	T	54.2000	9.0167	Schleswig-Holstein	DE	286
+Norderheistedt	T	54.2441	9.1470	Schleswig-Holstein	DE	149
+Inre Nordsjösjön	s	63.7500	18.8500	Västernorrland	SE
+Lill-Nordsjön	s	62.9403	17.4889	Ytterlännäs, Kramfors kommun	SE
+Nedre Nordströmstjärnen	s	62.1212	15.9380	Ljusdal, Ljusdals kommun	SE
+Nord-Klyxen	s	60.6486	17.4865	Älvkarleby kommun	SE
+Nord-Kvien	s	60.4281	13.7766	Malung, Malung-Sälens kommun	SE
+Nord-Lilltjärnen	s	66.4377	22.6426	Överkalix kommun	SE
+Nord-Vammsjön	s	58.8972	11.4463	Skee, Strömstads kommun	SE
+Nordaltjärnen	s	66.2666	16.9909	Arjeplog, Arjeplogs kommun	SE
+Nordan-Ågstjärnarna	s	60.7811	15.9978	Svärdsjö, Falu kommun	SE
+Nordanbackbäcken	a	63.8895	15.0428	Laxsjö, Krokoms kommun	SE
+Nordanbacktjärnen	s	63.8804	14.8817	Laxsjö, Krokoms kommun	SE
+Nordanbackvågen	a	63.8902	15.0647	Laxsjö, Krokoms kommun	SE
+Nordanbergsbäcken	a	61.3132	16.9427	Söderala, Söderhamns kommun	SE
+Nordanbergstjärnen	s	62.2770	15.8600	Ramsjö, Ljusdals kommun	SE
+Nordanbergstjärnen	s	62.9150	15.1244	Revsund, Bräcke kommun	SE
+Nordanbergstjärnen	s	63.5743	15.9886	Ramsele, Sollefteå kommun	SE
+Nordanbergsängsbäcken	a	60.5657	14.8707	Leksand, Leksands kommun	SE
+Nordanbobäcken	a	61.2626	16.0384	Alfta, Ovanåkers kommun	SE
+Nordanbäcken	a	61.4083	13.0572	Transtrand, Malung-Sälens kommun	SE
+Nordanbäcktjärnen	s	62.4420	14.7434	Rätan, Bergs kommun	SE
+Nordanebäcken	a	61.9020	15.3031	Färila, Ljusdals kommun	SE
+Nordanfjällstjärnen	s	64.7643	14.1165	Frostviken, Strömsunds kommun	SE
+Nordankältjärnen	s	64.4692	15.0850	Ström, Strömsunds kommun	SE
+Nordankölbäcken	a	66.1559	22.7149	Töre, Kalix kommun	SE
+Nordansjöbäcken	a	62.4942	17.2117	Timrå kommun	SE
+Nordansjön	s	58.7925	14.2235	Älgarås, Töreboda kommun	SE
+Nordansjön	s	62.8720	16.9626	Liden, Sundsvalls kommun	SE
+Nordansjösjön	s	62.5128	17.1675	Sättna, Sundsvalls kommun	SE
+Nordansjötjärnen	s	62.8815	16.9600	Liden, Sundsvalls kommun	SE
+Nordanskogs damm	s	57.4732	14.4938	Hylletofta, Sävsjö kommun	SE
+Nordanskogs damm	s	57.4742	14.4684	Hylletofta, Sävsjö kommun	SE
+Nordantjärnbäcken	a	66.4647	23.0187	Överkalix kommun	SE
+Nordantjärnen	s	66.4543	23.0364	Överkalix kommun	SE
+Nordanviken	s	63.9199	14.2152	Hotagen, Krokoms kommun	SE
+Nordanåsbäcken	a	63.9874	18.9535	Bjurholm, Bjurholms kommun	SE
+Nordanåsån	a	63.3283	18.6840	Själevad, Örnsköldsviks kommun	SE
+Nordare Lersjön	s	59.8859	12.1783	Eda kommun	SE
+Nordbobäcken	a	57.8787	13.7388	Kölingared, Ulricehamns kommun	SE
+Nordbodtjärnen	s	62.8083	14.5376	Berg, Bergs kommun	SE
+Nordbodtjärnen	s	64.0309	15.4634	Ström, Strömsunds kommun	SE
+Nordbottenbäcken	a	63.2450	12.9426	Undersåker, Åre kommun	SE
+Nordbyholsbäcken	a	60.7940	12.3953	Södra Finnskoga, Torsby kommun	SE
+Nordbäcken	a	57.5529	12.5210	Hyssna, Marks kommun	SE
+Nordbäcken	a	58.1101	12.7288	Barne-Åsaka, Essunga kommun	SE
+Nordbäcken	s	65.3220	18.3056	Malå kommun	SE
+Nordbäcksboån	a	60.4007	16.2981	Husby, Hedemora kommun	SE
+Norddalsån	a	58.1489	11.6546	Stala, Orust kommun	SE
+Norddammabäcken	a	55.9555	13.4060	Hallaröd, Höörs kommun	SE
+Norddammarna	s	59.8510	13.9563	Färnebo, Filipstads kommun	SE
+Norddammen	s	59.8500	13.9500	Värmland	SE
+Norddammsflyet	s	59.8478	13.9650	Färnebo, Filipstads kommun	SE
+Norder-Gråssjön	s	63.3875	12.3421	Åre kommun	SE
+Norder-Holmtjärnen	s	63.3340	12.7396	Åre kommun	SE
+Norder-Holmtjärnen	s	64.4994	14.8524	Frostviken, Strömsunds kommun	SE
+Norder-Högtjärnen	s	63.3661	12.4774	Åre kommun	SE
+Norder-Rensjön	s	63.3967	12.2506	Åre kommun	SE
+Norder-Sandtjärnen	s	63.3117	12.0518	Åre kommun	SE
+Norder-Tvärån	a	63.2139	12.3533	Undersåker, Åre kommun	SE
+Norder-Åsvalltjärnen	s	63.3178	12.1390	Åre kommun	SE
+Norderhamn	s	57.2935	17.9573	Gotland kommun	SE
+Nordervallbäcken	a	63.5801	12.3829	Åre kommun	SE
+Norderängsbäcken	a	61.4542	14.7945	Orsa kommun	SE
+Norderån	a	63.4096	12.3470	Åre kommun	SE
+Norderåssjön	s	63.4498	14.8981	Häggenås, Östersunds kommun	SE
+Nordfjäln	s	63.7667	12.9333	Jämtland	SE
+Nordfjärden	s	63.7630	12.9169	Kall, Åre kommun	SE
+Nordflätiken	s	64.3635	16.1803	Dorotea kommun	SE
+Nordgårdsbäcken	a	57.8677	13.5753	Knätte, Ulricehamns kommun	SE
+Nordgårdstjärnen	s	63.9137	15.6915	Ström, Strömsunds kommun	SE
+Nordgårdstjärnet	s	58.9463	12.2457	Steneby, Bengtsfors kommun	SE
+Nordhagasjöarna	s	56.9608	12.7981	Abild, Falkenbergs kommun	SE
+Nordhultasjön	s	58.8033	14.7101	Askersund, Askersunds kommun	SE
+Nordhögbäcken	a	62.4141	14.3755	Rätan, Bergs kommun	SE
+Nordibäcken	a	64.7552	18.3868	Lycksele kommun	SE
+Nordinsbäcken	a	62.9084	16.6837	Liden, Sundsvalls kommun	SE
+Nordintjärnen	s	63.6412	14.2395	Offerdal, Krokoms kommun	SE
+Norditjärnarna	s	65.1310	16.6906	Stensele, Storumans kommun	SE
+Nordiängstjärnarna	s	60.6155	15.0371	Leksand, Leksands kommun	SE
+Nordkapstjärnen	s	61.6025	14.5509	Hamra, Ljusdals kommun	SE
+Nordkvistbäcken	a	65.2697	17.4492	Sorsele kommun	SE
+Nordliga kärret	s	58.1552	13.2023	Larv, Vara kommun	SE
+Nordlobblet	s	65.4316	19.3496	Arvidsjaur, Arvidsjaurs kommun	SE
+Nordlundstjärnen	s	65.6803	19.3555	Arvidsjaur, Arvidsjaurs kommun	SE
+Nordlunnanetjärnen	s	58.6667	12.1988	Högsäter, Färgelanda kommun	SE
+Nordmalingsfjärden	s	63.5214	19.5137	Nordmaling, Nordmalings kommun	SE
+Nordmalingstjärnen	s	63.7719	18.9213	Trehörningsjö, Örnsköldsviks kommun	SE
+Nordmalingstjärnen	s	63.8754	18.5266	Bjurholm, Bjurholms kommun	SE
+Nordmarksälven	a	59.7994	14.0988	Färnebo, Filipstads kommun	SE
+Nordmosstjärnen	s	59.9828	14.8047	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nordmyrasjön	s	60.1627	16.8679	Nora, Heby kommun	SE
+Nordmyrbäcken	a	63.6725	13.0956	Kall, Åre kommun	SE
+Nordmyrtjärnen	s	63.4888	14.2647	Offerdal, Krokoms kommun	SE
+Nordre Hålsjö	s	57.5219	12.2774	Fjärås, Kungsbacka kommun	SE
+Nordre Svansjön	s	57.1996	13.0995	Kalv, Svenljunga kommun	SE
+Nordre Toften	s	58.7582	14.6667	Tived, Laxå kommun	SE
+Nordre Vallstjärnen	s	60.4386	13.9263	Äppelbo, Vansbro kommun	SE
+Nordre älv	a	57.8070	11.8672	Säve, Göteborgs kommun	SE
+Nordre älv	a	57.8117	11.8690	Harestad, Kungälvs kommun	SE
+Nordre älvs fjord	s	57.7672	11.7315	Björlanda, Göteborgs kommun	SE

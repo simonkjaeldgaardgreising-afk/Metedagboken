@@ -1,0 +1,153 @@
++
+Piên	T	-26.0981	-49.4292	Paraná	BR	12882
+Pień	s	52.2725	15.4385	Powiat świebodziński, Lubusz	PL
+Piendamo	T	2.6392	-76.5306	Cauca	CO	44000
+Pieńsk	T	51.2490	15.0468	Nedre Schlesiens vojvodskap	PL	5813
+Pieniężno	T	54.2365	20.1283	Warmia-Mazury	PL	2845
+Piennes	T	49.3096	5.7801	Grand Est	FR	2497
+Pienaarsrivier	T	-25.2042	28.3011	Limpopo	ZA	2272
+Pienza	T	43.0787	11.6767	Toscana	IT	1249
+Pieniążkowice	T	49.4980	19.8804	Lillpolens vojvodskap	PL	863
+Pieni Joukhaisjärvi	s	67.2326	19.9438	Gällivare kommun	SE
+Pieni Pajeltesjärvi	s	67.5667	20.2500	Norrbotten	SE
+Pieni Salmijärvi	s	67.5667	20.3667	Norrbotten	SE
+Lillträsket	s	63.8842	23.2531	Kokkola, Mellersta Österbotten	FI		Pieni Päiväjärvi
+Piena Dīķis	s	56.7492	21.8106	Laidu pagasts, Kuldīga Municipality	LV
+Pienami	s	61.8357	25.1528	Jämsä, Mellersta Finland	FI
+Pienangajärvi	s	64.7000	27.2833	Kajanaland	FI
+Pienankojoki	a	64.7000	27.3667	Kajanaland	FI
+Pienasensaivo	s	68.6666	23.9585	Tunturi-Lappi, Lappland	FI
+Pienauja	a	55.5645	21.9613	Šilalė, Tauragė	LT
+Pienemmät Lovilammit	s	67.0236	26.7537	Itä-Lappi, Lappland	FI
+Pienempi Kuivajärvi	s	68.6113	27.8684	Pohjois-Lappi, Lappland	FI
+Pienempivesi	s	62.0817	26.7032	Mikkeli, Södra Savolax	FI
+Pienen Mäkijärven Puro	a	63.8613	27.0562	Ylä-Savo, Landskapet Norra Savolax	FI
+Pienen Palovaaran Lampi	s	64.5130	29.8733	Kehys-Kainuu, Kajanaland	FI
+Pienen Riitavaaran Aluslampi	s	64.3947	28.7337	Kajaani, Kajanaland	FI
+Pienen-Korisevan Puro	a	63.0435	30.1621	Pielisen Karjala, Norra Karelen	FI
+Pienen-Manalaisen Puro	a	62.6856	24.3348	Kuusiokunnat, Södra Österbotten	FI
+Pienen-Matalan Peukalo	s	61.2137	26.9421	Mikkeli, Södra Savolax	FI
+Pienen-Rommakon Puro	a	64.2111	29.3005	Kehys-Kainuu, Kajanaland	FI
+Pienen-Värtin Puro	a	62.9549	27.2929	Kuopio, Landskapet Norra Savolax	FI
+Pienenlamminjoki	a	61.2414	29.0022	Imatra, Södra Karelen	FI
+Pienenniranoja	a	61.3033	29.2390	Imatra, Södra Karelen	FI
+Pienenpyöreänapaja	s	62.4255	26.8555	Pieksämäki, Södra Savolax	FI
+Pienet Ahmalammit	s	66.5689	28.7971	Itä-Lappi, Lappland	FI
+Pienet Ahmolammit	s	63.5283	29.8990	Pielisen Karjala, Norra Karelen	FI
+Pienet Haaralammit	s	64.8123	28.3810	Kehys-Kainuu, Kajanaland	FI
+Pienet Hangaslammit	s	64.7773	29.7671	Kehys-Kainuu, Kajanaland	FI
+Pienet Hankalammit	s	62.9532	30.2141	Joensuu, Norra Karelen	FI
+Pienet Haukilammit	s	62.7732	25.1019	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pienet Haukilammit	s	63.4698	25.9954	Nivala-Haapajärvi, Norra Österbotten	FI
+Pienet Haukilammit	s	66.8191	26.8380	Itä-Lappi, Lappland	FI
+Pienet Heinälammit	s	62.5908	31.1183	Joensuu, Norra Karelen	FI
+Pienet Heinälammit	s	62.8460	25.3357	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pienet Hoskonlammit	s	63.1052	31.1968	Joensuu, Norra Karelen	FI
+Pienet Junkilammit	s	66.8367	27.7980	Itä-Lappi, Lappland	FI
+Pienet Kakaranlammit	s	63.0736	29.0152	Joensuu, Norra Karelen	FI
+Pienet Kangaslammit	s	60.7345	27.4753	Kotka-Hamina, Kymmenedalen	FI
+Pienet Kangaslammit	s	63.4153	27.3462	Ylä-Savo, Landskapet Norra Savolax	FI
+Pienet Karjolammit	s	63.0692	30.9272	Joensuu, Norra Karelen	FI
+Pienet Kivilammit	s	63.7472	29.0125	Pielisen Karjala, Norra Karelen	FI
+Pienet Koilammit	s	61.8676	28.6320	Savonlinna, Södra Savolax	FI
+Pienet Korppilammit	s	63.9720	28.3522	Kajaani, Kajanaland	FI
+Pienet Kuikkalammet	s	62.6481	29.9485	Joensuu, Norra Karelen	FI
+Pienet Kölkänlammit	s	63.0362	31.1227	Joensuu, Norra Karelen	FI
+Pienet Lassinlammit	s	63.7697	28.9146	Pielisen Karjala, Norra Karelen	FI
+Pienet Lavalammit	s	66.6450	27.7612	Itä-Lappi, Lappland	FI
+Pienet Mustanlammit	s	63.5207	28.6347	Pielisen Karjala, Norra Karelen	FI
+Pienet Mätäslammit	s	64.6578	28.7464	Kehys-Kainuu, Kajanaland	FI
+Pienet Nälkölammit	s	63.0632	28.9414	Joensuu, Norra Karelen	FI
+Pienet Olkilammit	s	65.2065	29.7994	Kehys-Kainuu, Kajanaland	FI
+Pienet Ollinlammit	s	62.8734	24.3973	Järviseutu, Södra Österbotten	FI
+Pienet Orilammit	s	62.8686	28.3658	Koillis-Savo, Landskapet Norra Savolax	FI
+Pienet Oudonlammit	s	64.7061	28.9361	Kehys-Kainuu, Kajanaland	FI
+Pienet Pahkalammit	s	63.3803	24.5505	Kaustinen, Mellersta Österbotten	FI
+Pienet Paskolammit	s	62.3772	30.1789	Keski-Karjala, Norra Karelen	FI
+Pienet Pesälammit	s	62.9607	30.9578	Joensuu, Norra Karelen	FI
+Pienet Pesälammit	s	62.9652	30.9309	Joensuu, Norra Karelen	FI
+Pienet Petäjäjärvet	s	62.0931	29.5494	Keski-Karjala, Norra Karelen	FI
+Pienet Rapalammit	s	65.3806	29.4660	Kehys-Kainuu, Kajanaland	FI
+Pienet Riihilammit	s	63.2040	30.5959	Pielisen Karjala, Norra Karelen	FI
+Pienet Ristilammit	s	65.0069	29.2277	Kehys-Kainuu, Kajanaland	FI
+Pienet Ritolammit	s	64.8769	29.4561	Kehys-Kainuu, Kajanaland	FI
+Pienet Saarilammit	s	63.5782	28.2456	Koillis-Savo, Landskapet Norra Savolax	FI
+Pienet Salkkarinlammit	s	65.6628	29.6532	Koillismaa, Norra Österbotten	FI
+Pienet Salmilammit	s	63.3147	30.7776	Pielisen Karjala, Norra Karelen	FI
+Pienet Suolammit	s	61.3692	26.9941	Mikkeli, Södra Savolax	FI
+Pienet Suolammit	s	63.3217	30.7763	Pielisen Karjala, Norra Karelen	FI
+Pienet Tahinlammit	s	62.2967	27.1989	Pieksämäki, Södra Savolax	FI
+Pienet Tervakirnut	s	63.1101	28.7989	Koillis-Savo, Landskapet Norra Savolax	FI
+Pienet Teyrilammit	s	62.7869	28.9411	Koillis-Savo, Landskapet Norra Savolax	FI
+Pienet Tontinlammit	s	61.6492	28.4309	Savonlinna, Södra Savolax	FI
+Pienet Verkkolammit	s	63.2486	30.5972	Pielisen Karjala, Norra Karelen	FI
+Pienet Vihtalammit	s	62.5336	25.5045	Jyväskylä, Mellersta Finland	FI
+Pienet Vuorilammit	s	63.9464	28.2630	Kajaani, Kajanaland	FI
+Pienet Yölammit	s	63.1548	24.7393	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pienet-Kaijat	s	63.2090	27.9417	Kuopio, Landskapet Norra Savolax	FI
+Pienet-Kasurit	s	63.2966	29.0573	Joensuu, Norra Karelen	FI
+Pienet-Koposet	s	63.5366	30.3339	Pielisen Karjala, Norra Karelen	FI
+Pienet-Ohmot	s	61.5544	27.8744	Mikkeli, Södra Savolax	FI
+Pienet-Saarikaiset	s	62.5706	26.9893	Sisä-Savo, Landskapet Norra Savolax	FI
+Pienet-Sulamot	s	63.2349	30.3601	Pielisen Karjala, Norra Karelen	FI
+Pienet-Väärät	s	62.8980	29.9903	Joensuu, Norra Karelen	FI
+Pienetlammit	s	61.3727	27.4743	Mikkeli, Södra Savolax	FI
+Pienetlammit	s	62.2816	28.9570	Savonlinna, Södra Savolax	FI
+Pienetlammit	s	62.9113	30.0017	Joensuu, Norra Karelen	FI
+Pienetlammit	s	63.1952	24.7610	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pienetlammit	s	63.2626	30.4690	Pielisen Karjala, Norra Karelen	FI
+Pienetlammit	s	63.3526	28.7762	Joensuu, Norra Karelen	FI
+Pienetlammit	s	63.4286	30.1571	Pielisen Karjala, Norra Karelen	FI
+Pienetlammit	s	63.4862	25.1843	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pienetlammit	s	64.4776	29.4636	Kehys-Kainuu, Kajanaland	FI
+Pienetlammit	s	64.6007	29.8166	Kehys-Kainuu, Kajanaland	FI
+Pieni Aapalampi	s	66.5976	27.9733	Itä-Lappi, Lappland	FI
+Pieni Ahmalampi	s	61.5830	28.7042	Savonlinna, Södra Savolax	FI
+Pieni Ahmalampi	s	66.8456	27.7682	Itä-Lappi, Lappland	FI
+Pieni Ahmolampi	s	63.7922	29.1669	Pielisen Karjala, Norra Karelen	FI
+Pieni Ahosenlampi	s	62.9829	28.6627	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Ahvenainen	s	62.4333	26.9500	Södra Savolax	FI
+Pieni Ahvenislampi	s	63.0855	26.4446	Ylä-Savo, Landskapet Norra Savolax	FI
+Pieni Ahvenjärvi	s	61.6523	24.2101	Tampere, Birkaland	FI
+Pieni Ahvenjärvi	s	61.7514	24.5829	Tampere, Birkaland	FI
+Pieni Ahvenjärvi	s	61.7526	24.6246	Tampere, Birkaland	FI
+Pieni Ahvenjärvi	s	62.8811	30.9606	Joensuu, Norra Karelen	FI
+Pieni Ahvenjärvi	s	63.5101	23.6715	Kaustinen, Mellersta Österbotten	FI
+Pieni Ahvenlampi	s	61.4563	27.6756	Mikkeli, Södra Savolax	FI
+Pieni Ahvenlampi	s	61.5815	28.8550	Savonlinna, Södra Savolax	FI
+Pieni Ahvenlampi	s	61.7115	27.5102	Mikkeli, Södra Savolax	FI
+Pieni Ahvenlampi	s	61.8936	28.6155	Savonlinna, Södra Savolax	FI
+Pieni Ahvenlampi	s	61.9541	26.0133	Joutsa, Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.2601	24.2296	Keuruu, Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.2831	28.8876	Joensuu, Norra Karelen	FI
+Pieni Ahvenlampi	s	62.3361	30.6077	Keski-Karjala, Norra Karelen	FI
+Pieni Ahvenlampi	s	62.3860	23.7448	Ylä-Pirkanmaa, Birkaland	FI
+Pieni Ahvenlampi	s	62.4508	25.7611	Jyväskylä, Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.5669	25.0432	Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.6172	27.5931	Varkaus, Landskapet Norra Savolax	FI
+Pieni Ahvenlampi	s	62.7428	28.3294	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Ahvenlampi	s	62.8599	25.4231	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.9140	25.3589	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pieni Ahvenlampi	s	62.9260	28.7425	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Ahvenlampi	s	62.9406	29.9471	Joensuu, Norra Karelen	FI
+Pieni Ahvenlampi	s	63.0021	30.1250	Joensuu, Norra Karelen	FI
+Pieni Ahvenlampi	s	63.7002	27.0584	Ylä-Savo, Landskapet Norra Savolax	FI
+Pieni Ahvenlampi	s	63.7927	29.3425	Pielisen Karjala, Norra Karelen	FI
+Pieni Ahvenlampi	s	63.9498	29.6905	Kehys-Kainuu, Kajanaland	FI
+Pieni Ahvenlampi	s	64.6600	28.3927	Kehys-Kainuu, Kajanaland	FI
+Pieni Ahvenlampi	s	66.0207	26.0326	Rovaniemi, Lappland	FI
+Pieni Ahvenlampi	s	66.0550	27.9387	Itä-Lappi, Lappland	FI
+Pieni Aidaslampi	s	63.1302	25.3523	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Pieni Airijärvi	s	66.5646	24.9608	Torniolaakso, Lappland	FI
+Pieni Aitalampi	s	62.0676	30.4581	Keski-Karjala, Norra Karelen	FI
+Pieni Aitalampi	s	62.9050	28.5271	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Aitalampi	s	63.0667	28.7535	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Aitalampi	s	63.4096	30.4048	Pielisen Karjala, Norra Karelen	FI
+Pieni Aitalampi	s	66.7180	27.0132	Itä-Lappi, Lappland	FI
+Pieni Aitjärvi	s	61.5678	26.5743	Mikkeli, Södra Savolax	FI
+Pieni Aittalampi	s	61.4166	28.9959	Imatra, Södra Karelen	FI
+Pieni Aittojärvi	s	62.9366	27.3853	Kuopio, Landskapet Norra Savolax	FI
+Pieni Aittojärvi	s	63.1108	28.6694	Koillis-Savo, Landskapet Norra Savolax	FI
+Pieni Aittojärvi	s	64.3855	29.0662	Kehys-Kainuu, Kajanaland	FI
+Pieni Aittolampi	s	61.9569	29.7786	Keski-Karjala, Norra Karelen	FI
+Pieni Aittolampi	s	63.8437	28.2747	Kajaani, Kajanaland	FI

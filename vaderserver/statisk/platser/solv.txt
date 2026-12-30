@@ -1,0 +1,317 @@
+Sölvesborg	T	56.0628	14.6038	Sölvesborgs kommun	SE	8972
+Solvarbo	T	60.3902	15.6804	Säters kommun	SE
+Solvik	T	60.2033	25.1532	Nyland	FI	8033	Aurinkolahti
+Solvay	T	43.0581	-76.2074	New York	US	6425
+Solvang	T	34.5958	-120.1376	Kalifornien	US	5741
+Solva	T	51.8740	-5.1968	Wales	GB	710
+Solvalladammen	s	56.7145	12.7842	Vapnö, Halmstads kommun	SE
+Solvarbo-Byrtjärnen	s	60.2302	15.6234	Säter, Säters kommun	SE
+Solventjärnarna	s	65.4725	17.6773	Sorsele kommun	SE
+Solvenviken	s	65.4532	17.6735	Sorsele kommun	SE
+Solviksälven	a	59.0980	12.3423	Laxarby, Bengtsfors kommun	SE
+Sölvbacka strömmar	a	62.7840	13.2881	Storsjö, Bergs kommun	SE
+Sölvbacka strömmar	s	62.7837	13.2821	Storsjö, Bergs kommun	SE
+Sölvbackhån	s	62.7852	13.2190	Storsjö, Bergs kommun	SE
+Sölvikstjärnen	s	58.7872	11.7395	Krokstad, Munkedals kommun	SE
+River Solva	a	51.8703	-5.1958	Pembrokeshire, Wales	GB
+Solvannselva	a	69.9302	19.3844	Karlsøy, Troms fylke	NO
+Solvatnan	s	58.3959	7.1015	Kvinesdal, Agder fylke	NO
+Solvatnet	s	69.9211	19.3500	Karlsøy, Troms fylke	NO
+Solvatnet,nedre	s	60.2190	7.0528	Ullensvang, Vestland fylke	NO
+Solvatnet,øvre	s	60.2079	7.0327	Ullensvang, Vestland fylke	NO
+Solverødbekken	a	59.3195	9.6330	Siljan, Telemark fylke	NO
+Solvollbekken	a	65.9484	13.1306	Vefsn, Nordland fylke	NO
+Solvollbekkjen	a	66.0865	13.0956	Leirfjord, Nordland fylke	NO
+Solvolltjørna	s	69.0309	19.3561	Målselv, Troms fylke	NO
+Solvågbekken	a	66.8409	15.5197	Saltdal, Nordland fylke	NO
+Sölvadalsá	a	65.3680	-18.1508	Nordöst	IS
+Sölvagil	a	64.2802	-20.4206	Syd	IS
+Sølvauget	s	69.1365	19.0006	Målselv, Troms fylke	NO
+Sølvbekken	a	58.6660	6.7279	Sirdal, Agder fylke	NO
+Sølvbekken	a	59.9838	10.4299	Bærum, Akershus fylke	NO
+Sølvbekken	a	60.7659	11.8949	Våler, Innlandet fylke	NO
+Sølvbekken	a	60.7938	11.6456	Elverum, Innlandet fylke	NO
+Sølvbekken	a	61.6672	12.1812	Engerdal, Innlandet fylke	NO
+Sølvbekken	a	63.8733	11.5270	Steinkjer, Trøndelag fylke	NO
+Sølvbekken	a	66.4482	15.3630	Rana, Nordland fylke	NO
+Sølvbekken	a	67.0438	15.8431	Saltdal, Nordland fylke	NO
+Sølvbekken	a	69.7653	23.1762	Alta, Finnmark fylke	NO
+Sølvbergbekken	a	60.4909	9.0345	Nesbyen, Buskerud	NO
+Sølvbergtjern	s	60.3781	10.3246	Gran, Innlandet fylke	NO
+Sølvbergtjørna	s	64.2957	11.3956	Namsos, Trøndelag fylke	NO
+Sølvdalsbekken	a	62.2476	10.8575	Tynset, Innlandet fylke	NO
+Sølvdalstjønna	s	58.2960	8.0468	Vennesla, Agder fylke	NO
+Sølvdobla	s	59.8437	10.8797	Oslo	NO
+Sølvdoblabekken	a	59.8382	10.8825	Oslo	NO
+Sølvelva	a	67.9415	15.8018	Hamarøy, Nordland fylke	NO
+Sølvelva,austre	a	68.6741	17.8004	Gratangen, Troms fylke	NO
+Sølvelva,vestre	a	68.6768	17.7904	Gratangen, Troms fylke	NO
+Sølverudtjønna	s	59.5098	9.4699	Midt-Telemark, Telemark fylke	NO
+Sølvestjønn	s	59.5608	9.0143	Notodden, Telemark fylke	NO
+Sølvesvaelva	a	61.2429	5.6068	Fjaler, Vestland fylke	NO
+Sølvfjellvatnet	s	68.6899	17.8090	Gratangen, Troms fylke	NO
+Sølvfokktjenn	s	58.9247	9.0067	Gjerstad, Agder fylke	NO
+Sølvfosselva	a	69.2656	17.6017	Senja, Troms fylke	NO
+Sølvputten	s	59.7771	11.0377	Enebakk, Akershus fylke	NO
+Sølvputten	s	60.3846	11.1111	Hurdal, Akershus fylke	NO
+Sølvskakkeltjørna	s	63.2620	10.3505	Melhus, Trøndelag fylke	NO
+Sølvskakkeltjørna	s	63.3813	10.2833	Trondheim, Trøndelag fylke	NO
+Sølvskardvatnan	s	67.4363	15.9421	Sørfold, Nordland fylke	NO
+Sølvskideklet	s	64.2251	11.8285	Steinkjer, Trøndelag fylke	NO
+Sølvskålholtjønna	s	64.3049	10.9358	Flatanger, Trøndelag fylke	NO
+Sølvsmeden	s	68.4688	17.9826	Narvik, Nordland fylke	NO
+Sølvsteintjørna	s	58.5723	5.9588	Bjerkreim, Rogaland fylke	NO
+Sølvtjenn	s	59.1023	8.7173	Drangedal, Telemark fylke	NO
+Sølvtjern	s	60.2316	12.2508	Kongsvinger, Innlandet fylke	NO
+Sølvtjernet	s	60.2737	11.9431	Kongsvinger, Innlandet fylke	NO
+Sølvtjernsbekken	a	60.2540	10.7692	Lunner, Akershus fylke	NO
+Sølvtjønnbekken	s	59.9080	9.2675	Rollag, Buskerud	NO
+Sølvtjørn	s	59.9051	9.2574	Rollag, Buskerud	NO
+Øvre Sølvfastvatnet	s	66.6338	13.5944	Rødøy, Nordland fylke	NO
+Solvalla	o	55.4851	14.0104	Tosterup, Tomelilla kommun	SE
+Solvalla	o	55.5413	13.7615	Sövde, Sjöbo kommun	SE
+Solvalla	o	55.5672	13.8924	Ramsåsa, Tomelilla kommun	SE
+Solvalla	o	56.1489	12.9358	Ausås, Ängelholms kommun	SE
+Solvalla	o	56.7149	12.7834	Vapnö, Halmstads kommun	SE
+Solvalla	o	57.0059	14.7011	Ormesberga, Växjö kommun	SE
+Solvalla	o	57.0950	14.0483	Tånnö, Värnamo kommun	SE
+Solvalla	o	57.2061	14.1021	Värnamo kommun	SE
+Solvalla	o	57.2313	13.7752	Bredaryd, Värnamo kommun	SE
+Solvalla	o	57.4709	13.1084	Svenljunga kommun	SE
+Solvalla	o	57.5809	12.5093	Hyssna, Marks kommun	SE
+Solvalla	o	57.8700	15.8720	Horn, Kinda kommun	SE
+Solvalla	o	57.9663	13.4681	Börstig, Falköpings kommun	SE
+Solvalla	o	58.4505	15.5438	Kaga, Linköpings kommun	SE
+Solvalla	o	58.6828	13.1526	Otterstad, Lidköpings kommun	SE
+Solvalla	o	58.9693	16.5847	Vadsbro, Flens kommun	SE
+Solvalla	o	59.0852	17.0839	Björnlunda, Gnesta kommun	SE
+Solvalla	o	59.3113	15.7767	Götlunda, Arboga kommun	SE
+Solvalla	o	59.7179	16.5723	Romfartuna, Västerås kommun	SE
+Solvalla	o	59.9145	17.8372	Rasbo, Uppsala kommun	SE
+Solvalla	o	59.9489	18.1452	Faringe, Uppsala kommun	SE
+Solvalla	o	59.9595	16.2901	Västerfärnebo, Sala kommun	SE
+Solvalla	o	60.0775	17.0510	Huddunge, Heby kommun	SE
+Solvalla	o	60.1505	16.9496	Nora, Heby kommun	SE
+Solvallen	o	57.9628	12.5618	Rödene, Alingsås kommun	SE
+Solvallen	o	59.8126	17.3172	Skogs-Tibble, Uppsala kommun	SE
+Solvallen	o	59.9853	17.5941	Ärentuna, Uppsala kommun	SE
+Solvallen	o	60.1935	17.2062	Östervåla, Heby kommun	SE
+Solvallen	o	63.3890	13.0768	Åre kommun	SE
+Solvarp	o	57.8845	15.2207	Asby, Ydre kommun	SE
+Solvarv	o	57.9881	15.4094	Tidersrum, Kinda kommun	SE
+Solveden	o	57.8713	12.4461	Hemsjö, Alingsås kommun	SE
+Solvenmyran	o	65.4633	17.6896	Sorsele kommun	SE
+Solvesta	o	58.1333	16.3333	Västerviks kommun	SE
+Solvestad	o	58.1434	16.3560	Hannäs, Åtvidabergs kommun	SE
+Solvik	o	55.3875	13.0338	Maglarp, Trelleborgs kommun	SE
+Solvik	o	55.7472	13.1332	Vallkärra, Lunds kommun	SE
+Solvik	o	55.9177	14.1420	Köpinge, Kristianstads kommun	SE
+Solvik	o	56.1641	14.7739	Mörrum, Karlshamns kommun	SE
+Solvik	o	56.1705	15.3133	Edestad, Ronneby kommun	SE
+Solvik	o	56.2665	15.5128	Fridlevstad, Karlskrona kommun	SE
+Solvik	o	56.5499	13.9715	Göteryd, Älmhults kommun	SE
+Solvik	o	56.6040	13.9939	Pjätteryd, Älmhults kommun	SE
+Solvik	o	56.7688	15.1545	Hovmantorp, Lessebo kommun	SE
+Solvik	o	56.7973	16.4049	Ryssby, Kalmar kommun	SE
+Solvik	o	57.2377	12.6732	Karl Gustav, Varbergs kommun	SE
+Solvik	o	57.3366	15.3207	Nye, Vetlanda kommun	SE
+Solvik	o	57.3401	13.9090	Kävsjö, Gnosjö kommun	SE
+Solvik	o	57.3731	12.5332	Öxnevalla, Marks kommun	SE
+Solvik	o	57.3850	13.8868	Åsenhöga, Gnosjö kommun	SE
+Solvik	o	57.4394	13.2297	Ambjörnarp, Tranemo kommun	SE
+Solvik	o	57.4574	12.7035	Örby, Marks kommun	SE
+Solvik	o	57.5257	14.8777	Björkö, Vetlanda kommun	SE
+Solvik	o	57.6010	16.7235	Västrum, Västerviks kommun	SE
+Solvik	o	57.6011	14.6838	Nässjö kommun	SE
+Solvik	o	57.6047	11.7887	Styrsö, Göteborgs kommun	SE
+Solvik	o	57.6336	13.3139	Länghem, Tranemo kommun	SE
+Solvik	o	57.6931	16.3030	Hjorted, Västerviks kommun	SE
+Solvik	o	57.7495	13.2655	Tvärred, Ulricehamns kommun	SE
+Solvik	o	57.7857	14.2143	Jönköping, Jönköpings kommun	SE
+Solvik	o	57.7881	13.3881	Ulricehamn, Ulricehamns kommun	SE
+Solvik	o	57.8324	16.7539	Loftahammar, Västerviks kommun	SE
+Solvik	o	57.8759	11.6204	Lycke, Kungälvs kommun	SE
+Solvik	o	57.8836	16.6287	Loftahammar, Västerviks kommun	SE
+Solvik	o	57.9329	12.4669	Alingsås kommun	SE
+Solvik	o	57.9475	14.5087	Gränna, Jönköpings kommun	SE
+Solvik	o	57.9589	16.5870	Västra Ed, Västerviks kommun	SE
+Solvik	o	58.0356	15.8245	Oppeby, Kinda kommun	SE
+Solvik	o	58.0630	11.7497	Valla, Tjörns kommun	SE
+Solvik	o	58.0693	16.1812	Ukna, Västerviks kommun	SE
+Solvik	o	58.1404	14.7098	Stora Åby, Ödeshögs kommun	SE
+Solvik	o	58.1482	15.6896	Tjärstad, Kinda kommun	SE
+Solvik	o	58.1547	11.9740	Grinneröd, Uddevalla kommun	SE
+Solvik	o	58.1606	15.3108	Västra Harg, Mjölby kommun	SE
+Solvik	o	58.1726	16.8471	Gryt, Valdemarsviks kommun	SE
+Solvik	o	58.2024	14.7315	Västra Tollstad, Ödeshögs kommun	SE
+Solvik	o	58.2306	15.0859	Åsbo, Boxholms kommun	SE
+Solvik	o	58.2789	14.9321	Rinna, Boxholms kommun	SE
+Solvik	o	58.2797	14.0308	Fridene, Hjo kommun	SE
+Solvik	o	58.2845	15.8531	Grebo, Åtvidabergs kommun	SE
+Solvik	o	58.3027	16.1072	Björsäter, Åtvidabergs kommun	SE
+Solvik	o	58.3392	13.9719	Varola, Skövde kommun	SE
+Solvik	o	58.3641	14.6970	Väversunda, Vadstena kommun	SE
+Solvik	o	58.3924	11.2576	Askum, Sotenäs kommun	SE
+Solvik	o	58.3933	11.3843	Tossene, Sotenäs kommun	SE
+Solvik	o	58.4019	14.8078	Herrestad, Vadstena kommun	SE
+Solvik	o	58.4083	14.9793	Orlunda, Vadstena kommun	SE
+Solvik	o	58.4210	11.6435	Foss, Munkedals kommun	SE
+Solvik	o	58.4474	16.6266	Östra Ny, Norrköpings kommun	SE
+Solvik	o	58.4499	12.6222	Vänersnäs, Vänersborgs kommun	SE
+Solvik	o	58.5166	13.2889	Källby, Götene kommun	SE
+Solvik	o	58.5384	15.0979	Motala kommun	SE
+Solvik	o	58.5427	15.6387	Stjärnorp, Linköpings kommun	SE
+Solvik	o	58.5547	14.0740	Bällefors, Töreboda kommun	SE
+Solvik	o	58.6436	16.3337	Dagsberg, Norrköpings kommun	SE
+Solvik	o	58.6543	15.8516	Risinge, Finspångs kommun	SE
+Solvik	o	58.6553	14.9631	Västra Ny, Motala kommun	SE
+Solvik	o	58.6860	13.1981	Otterstad, Lidköpings kommun	SE
+Solvik	o	58.7032	14.7119	Hammar, Askersunds kommun	SE
+Solvik	o	58.7107	11.2127	Tanum, Tanums kommun	SE
+Solvik	o	58.7335	16.4110	Kila, Nyköpings kommun	SE
+Solvik	o	58.7611	11.2076	Tanum, Tanums kommun	SE
+Solvik	o	58.7817	13.8649	Hassle, Mariestads kommun	SE
+Solvik	o	58.8187	17.4773	Västerljung, Trosa kommun	SE
+Solvik	o	58.8245	17.8187	Torö, Nynäshamns kommun	SE
+Solvik	o	58.8273	14.9687	Hammar, Askersunds kommun	SE
+Solvik	o	58.8658	16.7329	Vrena, Nyköpings kommun	SE
+Solvik	o	58.9009	17.0933	Spelvik, Nyköpings kommun	SE
+Solvik	o	58.9182	16.0648	Skedevi, Finspångs kommun	SE
+Solvik	o	58.9208	13.1574	Eskilsäter, Säffle kommun	SE
+Solvik	o	58.9260	11.1713	Strömstad, Strömstads kommun	SE
+Solvik	o	58.9364	18.0219	Ösmo, Nynäshamns kommun	SE
+Solvik	o	58.9392	17.2575	Lästringe, Nyköpings kommun	SE
+Solvik	o	58.9557	17.3222	Torsåker, Gnesta kommun	SE
+Solvik	o	58.9584	11.1049	Skee, Strömstads kommun	SE
+Solvik	o	59.0104	11.4400	Skee, Strömstads kommun	SE
+Solvik	o	59.0113	16.3908	Sköldinge, Katrineholms kommun	SE
+Solvik	o	59.0123	16.7583	Forssa, Flens kommun	SE
+Solvik	o	59.0124	18.1414	Muskö, Haninge kommun	SE
+Solvik	o	59.0453	12.7844	Tveta, Säffle kommun	SE
+Solvik	o	59.0480	17.6210	Ytterjärna, Södertälje kommun	SE
+Solvik	o	59.0765	16.9860	Gryt, Gnesta kommun	SE
+Solvik	o	59.0933	12.3361	Laxarby, Bengtsfors kommun	SE
+Solvik	o	59.1084	18.0280	Västerhaninge, Haninge kommun	SE
+Solvik	o	59.1496	16.7198	Lilla Malma, Flens kommun	SE
+Solvik	o	59.1535	17.0687	Gåsinge-Dillnäs, Gnesta kommun	SE
+Solvik	o	59.1860	18.6998	Nämdö, Värmdö kommun	SE
+Solvik	o	59.2523	17.6523	Salem, Södertälje kommun	SE
+Solvik	o	59.2826	16.2582	Lista, Eskilstuna kommun	SE
+Solvik	o	59.2912	18.3809	Ingarö, Värmdö kommun	SE
+Solvik	o	59.3071	13.2045	Segerstad, Karlstads kommun	SE
+Solvik	o	59.3397	17.6668	Sånga, Ekerö kommun	SE
+Solvik	o	59.3454	15.1836	Hovsta, Örebro kommun	SE
+Solvik	o	59.3599	18.3188	Boo, Nacka kommun	SE
+Solvik	o	59.3730	12.2162	Sillerud, Årjängs kommun	SE
+Solvik	o	59.3850	17.5722	Munsö, Ekerö kommun	SE
+Solvik	o	59.3992	17.6251	Färentuna, Ekerö kommun	SE
+Solvik	o	59.4151	18.8586	Möja, Värmdö kommun	SE
+Solvik	o	59.4336	16.4270	Torshälla, Eskilstuna kommun	SE
+Solvik	o	59.4526	18.5705	Ljusterö, Österåkers kommun	SE
+Solvik	o	59.4972	18.5351	Ljusterö, Österåkers kommun	SE
+Solvik	o	59.5028	13.4023	Forshaga kommun	SE
+Solvik	o	59.5338	16.9031	Ängsö, Västerås kommun	SE
+Solvik	o	59.5397	14.2935	Storfors kommun	SE
+Solvik	o	59.5503	13.0881	Boda, Kils kommun	SE
+Solvik	o	59.5577	16.7877	Kärrbo, Västerås kommun	SE
+Solvik	o	59.5611	17.1068	Vallby, Enköpings kommun	SE
+Solvik	o	59.5668	15.3042	Lindesberg, Lindesbergs kommun	SE
+Solvik	o	59.5816	18.4688	Riala, Norrtälje kommun	SE
+Solvik	o	59.6078	13.0573	Boda, Kils kommun	SE
+Solvik	o	59.6347	18.6659	Länna, Norrtälje kommun	SE
+Solvik	o	59.6351	16.9807	Tillinge, Enköpings kommun	SE
+Solvik	o	59.6525	12.9462	Brunskog, Arvika kommun	SE
+Solvik	o	59.6526	12.6311	Arvika kommun	SE
+Solvik	o	59.6951	18.4076	Rö, Norrtälje kommun	SE
+Solvik	o	59.7246	18.4844	Skederid, Norrtälje kommun	SE
+Solvik	o	59.8255	17.1778	Österunda, Enköpings kommun	SE
+Solvik	o	59.8267	19.0535	Björkö-Arholma, Norrtälje kommun	SE
+Solvik	o	59.9236	18.8948	Väddö, Norrtälje kommun	SE
+Solvik	o	59.9462	16.5393	Sala kommun	SE
+Solvik	o	59.9549	18.1499	Faringe, Uppsala kommun	SE
+Solvik	o	60.0425	16.9634	Huddunge, Heby kommun	SE
+Solvik	o	60.0604	17.2206	Harbo, Heby kommun	SE
+Solvik	o	60.1019	18.7877	Väddö, Norrtälje kommun	SE
+Solvik	o	60.2872	18.5156	Börstil, Östhammars kommun	SE
+Solvik	o	60.2894	13.4154	Norra Ny, Torsby kommun	SE
+Solvik	o	60.3496	18.1981	Forsmark, Östhammars kommun	SE
+Solvik	o	60.4426	17.2151	Hedesunda, Gävle kommun	SE
+Solvik	o	60.6590	17.3163	Gävle kommun	SE
+Solvik	o	61.3158	15.8699	Alfta, Ovanåkers kommun	SE
+Solvik	o	63.0390	18.3524	Vibyggerå, Kramfors kommun	SE
+Solvik	o	63.2633	13.9191	Mattmar, Åre kommun	SE
+Solvik	o	64.2082	19.7067	Degerfors, Vindelns kommun	SE
+Solvik	o	64.8663	21.0141	Byske, Skellefteå kommun	SE
+Solvik	o	65.0354	15.4074	Vilhelmina kommun	SE
+Solviken	o	57.7757	12.6059	Töllsjö, Bollebygds kommun	SE
+Solviken	o	57.8375	12.9502	Fristad, Borås kommun	SE
+Solviken	o	57.9621	15.1492	Torpa, Ydre kommun	SE
+Solviken	o	58.1265	11.8415	Ödsmål, Stenungsunds kommun	SE
+Solviken	o	58.2379	11.6106	Röra, Orust kommun	SE
+Solviken	o	58.4741	16.9302	Jonsberg, Norrköpings kommun	SE
+Solviken	o	58.5562	14.4436	Undenäs, Karlsborgs kommun	SE
+Solviken	o	58.6238	14.3501	Undenäs, Karlsborgs kommun	SE
+Solviken	o	59.3607	17.2435	Ytterselö, Strängnäs kommun	SE
+Solviken	o	59.7103	15.1255	Linde, Lindesbergs kommun	SE
+Solviken	o	59.9570	16.9613	Västerlövsta, Heby kommun	SE
+Solviken	o	59.9735	17.3560	Jumkil, Uppsala kommun	SE
+Solviken	o	60.4762	18.0716	Hållnäs, Tierps kommun	SE
+Solviks grindar	o	59.0592	17.4948	Överjärna, Södertälje kommun	SE
+Solvikstorp	o	59.1570	17.0656	Gåsinge-Dillnäs, Gnesta kommun	SE
+Solvillan	o	56.9541	15.3192	Lenhovda, Uppvidinge kommun	SE
+Solvind	o	59.6655	12.5356	Arvika kommun	SE
+Solvinden	o	67.8341	20.2703	Kiruna kommun	SE
+Solvreten	o	59.7874	17.5426	Dalby, Uppsala kommun	SE
+Solväggen	o	59.2018	12.5416	Svanskog, Säffle kommun	SE
+Solvändan	o	56.8776	14.8522	Växjö kommun	SE
+Solvången	o	55.6022	14.2894	Gladsax, Simrishamns kommun	SE
+Sölvarp	o	57.9278	13.2861	Murum, Ulricehamns kommun	SE
+Sölvarp	o	58.0135	14.5848	Gränna, Jönköpings kommun	SE
+Sölvatorp	o	58.0252	12.7368	Kullings-Skövde, Vårgårda kommun	SE
+Sölvatorp	o	58.0412	12.7681	Kullings-Skövde, Vårgårda kommun	SE
+Sölvbacken	o	62.9601	14.3934	Oviken, Bergs kommun	SE
+Sölve	o	56.0556	14.6245	Sölvesborg, Sölvesborgs kommun	SE
+Sölvedal	o	56.0537	14.6312	Sölvesborg, Sölvesborgs kommun	SE
+Sölvegården	o	55.5392	13.9651	Ullstorp, Tomelilla kommun	SE
+Sölvesborg	o	56.0402	14.5664	Sölvesborg, Sölvesborgs kommun	SE
+Sölvesborg	o	58.8643	15.3793	Bo, Hallsbergs kommun	SE
+Sölvsved	o	63.4753	13.3054	Kall, Åre kommun	SE
+Sölvtorp	o	58.2274	12.4236	Väne-Åsaka, Trollhättan kommun	SE
+Solvalla	o	60.2979	24.5541	Helsinki sub-region, Nyland	FI
+Solvang	o	59.3187	10.1611	Vestfold fylke	NO
+Solvang	o	60.8500	5.9833	Modalen, Vestland fylke	NO
+Solvang hagekoloni	o	59.9548	10.7276	Oslo	NO
+Solvangfeltet	o	59.1144	10.4056	Færder, Vestfold fylke	NO
+Solverud	o	59.4333	9.1333	Midt-Telemark, Telemark fylke	NO
+Solvik	o	59.8651	10.7502	Oslo	NO
+Solvik	o	60.2012	24.3808	Helsinki sub-region, Nyland	FI
+Solvik	o	60.2758	24.5851	Helsinki sub-region, Nyland	FI
+Solvik	o	67.2214	15.5895	Fauske, Nordland fylke	NO
+Solvinsbacken	o	62.7360	21.2747	Vaasa, Österbotten	FI
+Solvoll Pleiehjem	o	59.4163	10.2573	Tønsberg, Vestfold fylke	NO
+Solvorn	o	61.3013	7.2475	Luster, Vestland fylke	NO
+Sølvberg	o	61.8383	6.4617	Stryn, Vestland fylke	NO
+Solvbergsviken	v	64.6491	19.7259	Burträsk, Skellefteå kommun	SE
+Solvenviken	v	65.4536	17.6977	Sorsele kommun	SE
+Solvik	v	57.4137	14.7461	Vallsjö, Sävsjö kommun	SE
+Solvik	v	61.2842	16.3973	Bollnäs kommun	SE
+Solvik	v	62.1358	17.3938	Gnarp, Nordanstigs kommun	SE
+Solvikbukten	v	58.7594	11.2068	Tanum, Tanums kommun	SE
+Solviken	v	56.1621	15.6441	Lösen, Karlskrona kommun	SE
+Solviken	v	56.2894	12.4846	Brunnby, Höganäs kommun	SE
+Solviken	v	57.6958	11.7039	Torslanda, Göteborgs kommun	SE
+Solviken	v	57.7327	14.6883	Nässjö kommun	SE
+Solviken	v	58.2984	16.1221	Björsäter, Åtvidabergs kommun	SE
+Solviken	v	59.0098	17.3678	Vårdinge, Södertälje kommun	SE
+Solviken	v	59.5328	17.0645	Enköpings-Näs, Enköpings kommun	SE
+Solviken	v	59.5468	17.4141	Hacksta, Enköpings kommun	SE
+Solviken	v	59.7110	15.1309	Linde, Lindesbergs kommun	SE
+Solviken	v	59.8588	16.3206	Fläckebo, Sala kommun	SE
+Solviken	v	60.3083	15.1890	Grangärde, Ludvika kommun	SE
+Solviken	v	60.9944	14.6019	Mora kommun	SE
+Solvviken	v	65.7184	20.5962	Älvsby, Älvsbyns kommun	SE
+Sölvbackhån	v	62.7874	13.2378	Storsjö, Bergs kommun	SE
+Sölvesborgsviken	v	56.0376	14.5908	Mjällby, Sölvesborgs kommun	SE
+Sölvesborgsviken	v	56.0541	14.6019	Sölvesborg, Sölvesborgs kommun	SE
+Sölvik	v	58.8053	12.2210	Bäcke, Bengtsfors kommun	SE
+Sölvik	v	58.8257	11.7149	Naverstad, Tanums kommun	SE

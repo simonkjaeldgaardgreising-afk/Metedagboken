@@ -1,0 +1,366 @@
+Karhal	T	27.0009	78.9394	Uttar Pradesh	IN	26693
+Karhula	T	60.5216	26.9312	Kymmenedalen	FI	22867
+Karhumäki	T	62.9145	34.4586	Karelska republiken	RU	16551	Medvezh’yegorsk
+Björnkärr	T	60.2277	24.6234	Nyland	FI	2717	Karhusuo
+Karhuvuori	T	61.0444	28.2441	Södra Karelen	FI	2049
+Karhakkajoki	a	66.0255	23.8848	Karl Gustav, Haparanda kommun	SE
+Karhakkajärvet	s	68.2285	22.8000	Karesuando, Kiruna kommun	SE
+Karhakkajärvi	s	66.9032	22.4958	Korpilombolo, Pajala kommun	SE
+Karhakkajärvi	s	68.0795	23.3133	Muonionalusta, Pajala kommun	SE
+Karhujoki	a	66.0502	23.8273	Karl Gustav, Haparanda kommun	SE
+Karhujoki	a	67.0384	23.3227	Pajala kommun	SE
+Karhujärvi	s	66.1821	23.5801	Hietaniemi, Övertorneå kommun	SE
+Karhujärvi	s	67.0613	23.1972	Korpilombolo, Pajala kommun	SE
+Karhujärvi	s	67.1797	21.4134	Gällivare kommun	SE
+Karhujärvi	s	67.4364	22.6011	Junosuando, Pajala kommun	SE
+Karhulompolo	s	66.4651	23.5643	Övertorneå kommun	SE
+Karhunpesänoja	a	67.0495	23.2712	Pajala kommun	SE
+Karhuoja	a	66.1756	23.5942	Hietaniemi, Övertorneå kommun	SE
+Karhuoja	a	66.4033	23.5156	Övertorneå kommun	SE
+Björnträsk	s	60.2214	24.2892	Nyland	FI		Karhujärvi
+Karhakistonoja	a	67.3270	26.1859	Pohjois-Lappi, Lappland	FI
+Karhakkajärvi	s	67.9631	25.0302	Tunturi-Lappi, Lappland	FI
+Karhakkamaanjärvi	s	68.3558	25.1036	Lappland	FI
+Karhakkamaanoja	a	66.8902	25.1743	Rovaniemi, Lappland	FI
+Karhakkaoja	a	66.2110	24.1010	Kemi-Tornio, Lappland	FI
+Karhakkaoja	a	66.6328	24.4646	Torniolaakso, Lappland	FI
+Karhakkaoja	a	67.1068	23.8370	Tunturi-Lappi, Lappland	FI
+Karhakkariipi	s	66.8116	24.4480	Torniolaakso, Lappland	FI
+Karhapuro	a	65.8506	29.2909	Koillismaa, Norra Österbotten	FI
+Karhapäänlampi	s	62.8796	30.8858	Joensuu, Norra Karelen	FI
+Karhejärvi	s	61.7194	23.4459	Birkaland	FI
+Karhelammi	s	61.6937	23.4125	Tampere, Birkaland	FI
+Karhelammi	s	61.7499	23.4252	Tampere, Birkaland	FI
+Karhijärvi	s	60.6167	27.3831	Kymmenedalen	FI
+Karhijärvi	s	61.3984	28.4101	Imatra, Södra Karelen	FI
+Karhijärvi	s	61.5762	22.5029	Satakunta	FI
+Karhijärvi	s	61.7197	25.3005	Tampere, Birkaland	FI
+Karhijärvi	s	62.1757	25.6319	Jyväskylä, Mellersta Finland	FI
+Karhilamminoja	a	62.2935	28.4594	Varkaus, Landskapet Norra Savolax	FI
+Karhilammit	s	61.2957	27.1443	Mikkeli, Södra Savolax	FI
+Karhilammit	s	62.3006	28.4476	Varkaus, Landskapet Norra Savolax	FI
+Karhilammit	s	63.0683	30.4213	Pielisen Karjala, Norra Karelen	FI
+Karhilammit	s	65.5490	28.5404	Koillismaa, Norra Österbotten	FI
+Karhilampi	s	61.4604	27.6344	Mikkeli, Södra Savolax	FI
+Karhilampi	s	61.7676	28.3781	Savonlinna, Södra Savolax	FI
+Karhilampi	s	62.7778	28.8846	Joensuu, Norra Karelen	FI
+Karhilampi	s	63.2221	30.3291	Pielisen Karjala, Norra Karelen	FI
+Karhilampi	s	63.9547	28.5463	Kajaani, Kajanaland	FI
+Karhilampi	s	64.2308	28.5889	Kajaani, Kajanaland	FI
+Karhilampi	s	64.8044	27.9780	Kehys-Kainuu, Kajanaland	FI
+Karhioja	a	61.5573	27.4773	Mikkeli, Södra Savolax	FI
+Karhipuro	a	63.2685	27.5166	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhipuro	a	63.7507	29.8722	Kehys-Kainuu, Kajanaland	FI
+Karhisenlampi	s	64.5045	28.8069	Kajaani, Kajanaland	FI
+Karho-oja	a	64.7747	26.1362	Oulu, Norra Österbotten	FI
+Karhonvesi	s	63.0180	28.0375	Kuopio, Landskapet Norra Savolax	FI
+Karhu-Kalmo	s	65.9003	28.4808	Itä-Lappi, Lappland	FI
+Karhuaronoja	a	60.7069	25.2181	Nyland	FI
+Karhuhetteenoja	a	65.2050	28.1913	Kehys-Kainuu, Kajanaland	FI
+Karhujoki	a	63.6102	28.9114	Pielisen Karjala, Norra Karelen	FI
+Karhujoki	a	64.5518	29.0192	Kehys-Kainuu, Kajanaland	FI
+Karhujoki	a	65.3238	28.5947	Koillismaa, Norra Österbotten	FI
+Karhujoki	a	66.1076	28.0485	Itä-Lappi, Lappland	FI
+Karhujoki	a	66.5749	23.9991	Torniolaakso, Lappland	FI
+Karhujupukanpuro	a	66.4627	24.6170	Torniolaakso, Lappland	FI
+Karhujärvi	s	61.2137	25.1977	Hämeenlinna, Egentliga Tavastland	FI
+Karhujärvi	s	61.2397	24.8013	Hämeenlinna, Egentliga Tavastland	FI
+Karhujärvi	s	61.3130	25.1654	Lahti, Päijänne-Tavastland	FI
+Karhujärvi	s	61.4316	27.8282	Mikkeli, Södra Savolax	FI
+Karhujärvi	s	61.5144	22.6561	Lounais-Pirkanmaa, Birkaland	FI
+Karhujärvi	s	61.6121	25.0391	Tampere, Birkaland	FI
+Karhujärvi	s	61.8486	24.2527	Ylä-Pirkanmaa, Birkaland	FI
+Karhujärvi	s	61.9516	23.0772	Luoteis-Pirkanmaa, Birkaland	FI
+Karhujärvi	s	62.0326	24.7672	Keuruu, Mellersta Finland	FI
+Karhujärvi	s	62.2961	21.9399	Suupohja, Södra Österbotten	FI
+Karhujärvi	s	62.3219	25.8009	Jyväskylä, Mellersta Finland	FI
+Karhujärvi	s	62.3976	25.7985	Jyväskylä, Mellersta Finland	FI
+Karhujärvi	s	63.6066	28.9150	Pielisen Karjala, Norra Karelen	FI
+Karhujärvi	s	64.5159	29.0078	Kajanaland	FI
+Karhujärvi	s	64.5996	27.8106	Kajanaland	FI
+Karhujärvi	s	64.6833	26.0877	Oulu, Norra Österbotten	FI
+Karhujärvi	s	64.7014	29.9760	Kehys-Kainuu, Kajanaland	FI
+Karhujärvi	s	64.9044	26.3951	Oulu, Norra Österbotten	FI
+Karhujärvi	s	65.5834	26.4785	Norra Österbotten	FI
+Karhujärvi	s	65.6862	24.8537	Kemi-Tornio, Lappland	FI
+Karhujärvi	s	65.9698	29.3705	Koillismaa, Norra Österbotten	FI
+Karhujärvi	s	66.1519	23.9865	Kemi-Tornio, Lappland	FI
+Karhujärvi	s	66.3206	29.3754	Koillismaa, Norra Österbotten	FI
+Karhujärvi	s	66.4913	28.4038	Lappland	FI
+Karhujärvi	s	66.6544	24.9808	Torniolaakso, Lappland	FI
+Karhujärvi	s	67.2967	24.4760	Tunturi-Lappi, Lappland	FI
+Karhujärvi	s	68.1474	23.7497	Tunturi-Lappi, Lappland	FI
+Karhujärvi	s	68.6614	26.3926	Pohjois-Lappi, Lappland	FI
+Karhujärvi	s	69.1890	27.0318	Lappland	FI
+Karhujärvi	s	69.1987	26.9352	Pohjois-Lappi, Lappland	FI
+Karhukorvenjärvi	s	63.9075	23.6079	Kokkola, Mellersta Österbotten	FI
+Karhukoski	a	61.6786	22.9254	Tampere, Birkaland	FI
+Karhukoski	a	64.1212	26.7284	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karhukurunjärvet	s	70.0362	25.0570	Porsanger, Finnmark fylke	NO
+Karhukurunoja	a	67.0066	25.8881	Rovaniemi, Lappland	FI
+Karhukuusikonlampi	s	66.3268	26.0893	Rovaniemi, Lappland	FI
+Karhulammi	s	60.1520	23.5034	Raaseporin, Nyland	FI
+Karhulammi	s	60.8811	24.0832	Hämeenlinna, Egentliga Tavastland	FI
+Karhulammi	s	61.0067	25.9163	Lahti, Päijänne-Tavastland	FI
+Karhulammi	s	62.0426	25.2542	Jämsä, Mellersta Finland	FI
+Karhulammi	s	62.0485	23.8625	Ylä-Pirkanmaa, Birkaland	FI
+Karhulammi	s	62.0941	25.2647	Jämsä, Mellersta Finland	FI
+Karhulammi	s	62.1646	25.1189	Jyväskylä, Mellersta Finland	FI
+Karhulammi	s	62.2237	24.2503	Ylä-Pirkanmaa, Birkaland	FI
+Karhulammit	s	62.8849	30.0079	Joensuu, Norra Karelen	FI
+Karhulammit	s	63.1761	30.7830	Pielisen Karjala, Norra Karelen	FI
+Karhulammit	s	63.8961	29.1104	Kajaani, Kajanaland	FI
+Karhulammit	s	64.1235	26.7216	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karhulammit	s	65.3701	28.9949	Kehys-Kainuu, Kajanaland	FI
+Karhulammit	s	65.4981	28.9866	Koillismaa, Norra Österbotten	FI
+Karhulammit	s	66.1439	26.4515	Rovaniemi, Lappland	FI
+Karhulampi	s	60.8778	27.3976	Lappeenranta, Södra Karelen	FI
+Karhulampi	s	60.9789	27.2840	Lappeenranta, Södra Karelen	FI
+Karhulampi	s	61.0214	27.1377	Kouvola, Kymmenedalen	FI
+Karhulampi	s	61.0851	26.4547	Kouvola, Kymmenedalen	FI
+Karhulampi	s	61.1839	26.3782	Kouvola, Kymmenedalen	FI
+Karhulampi	s	61.2112	26.8977	Kouvola, Kymmenedalen	FI
+Karhulampi	s	61.2155	26.1107	Lahti, Päijänne-Tavastland	FI
+Karhulampi	s	61.2388	26.9617	Mikkeli, Södra Savolax	FI
+Karhulampi	s	61.2392	26.5043	Kouvola, Kymmenedalen	FI
+Karhulampi	s	61.2552	26.3774	Lahti, Päijänne-Tavastland	FI
+Karhulampi	s	61.3092	27.2513	Mikkeli, Södra Savolax	FI
+Karhulampi	s	61.3366	27.1036	Mikkeli, Södra Savolax	FI
+Karhulampi	s	61.3622	27.2557	Mikkeli, Södra Savolax	FI
+Karhulampi	s	61.3665	27.1561	Mikkeli, Södra Savolax	FI
+Karhulampi	s	61.3874	28.4781	Imatra, Södra Karelen	FI
+Karhulampi	s	61.4359	28.8105	Imatra, Södra Karelen	FI
+Karhulampi	s	61.7495	27.5722	Pieksämäki, Södra Savolax	FI
+Karhulampi	s	61.8341	23.2246	Luoteis-Pirkanmaa, Birkaland	FI
+Karhulampi	s	61.9460	25.9546	Joutsa, Mellersta Finland	FI
+Karhulampi	s	62.0417	26.2248	Jyväskylä, Mellersta Finland	FI
+Karhulampi	s	62.1321	24.9261	Jämsä, Mellersta Finland	FI
+Karhulampi	s	62.2225	30.5788	Keski-Karjala, Norra Karelen	FI
+Karhulampi	s	62.2968	26.1338	Jyväskylä, Mellersta Finland	FI
+Karhulampi	s	62.4588	25.6153	Jyväskylä, Mellersta Finland	FI
+Karhulampi	s	62.4842	26.7840	Sisä-Savo, Landskapet Norra Savolax	FI
+Karhulampi	s	62.5624	27.0871	Sisä-Savo, Landskapet Norra Savolax	FI
+Karhulampi	s	62.6921	26.6949	Sisä-Savo, Landskapet Norra Savolax	FI
+Karhulampi	s	62.7291	25.6523	Äänekoski, Mellersta Finland	FI
+Karhulampi	s	62.8201	27.4542	Kuopio, Landskapet Norra Savolax	FI
+Karhulampi	s	62.8362	27.3361	Kuopio, Landskapet Norra Savolax	FI
+Karhulampi	s	63.0354	30.6688	Joensuu, Norra Karelen	FI
+Karhulampi	s	63.0501	25.6256	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Karhulampi	s	63.1719	24.6770	Kaustinen, Mellersta Österbotten	FI
+Karhulampi	s	63.1821	25.3487	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Karhulampi	s	63.1843	30.9310	Pielisen Karjala, Norra Karelen	FI
+Karhulampi	s	63.3221	30.9027	Pielisen Karjala, Norra Karelen	FI
+Karhulampi	s	63.3271	28.5760	Koillis-Savo, Landskapet Norra Savolax	FI
+Karhulampi	s	63.4117	24.8530	Kaustinen, Mellersta Österbotten	FI
+Karhulampi	s	63.4146	24.5930	Kaustinen, Mellersta Österbotten	FI
+Karhulampi	s	63.4375	30.3204	Pielisen Karjala, Norra Karelen	FI
+Karhulampi	s	63.4408	27.6846	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhulampi	s	63.5746	29.2812	Pielisen Karjala, Norra Karelen	FI
+Karhulampi	s	63.7570	28.8905	Pielisen Karjala, Norra Karelen	FI
+Karhulampi	s	63.7774	29.8795	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	63.8477	28.3274	Kajaani, Kajanaland	FI
+Karhulampi	s	63.9076	29.0526	Kajaani, Kajanaland	FI
+Karhulampi	s	63.9379	30.1873	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	63.9701	27.7343	Kajaani, Kajanaland	FI
+Karhulampi	s	64.1559	27.5559	Kajaani, Kajanaland	FI
+Karhulampi	s	64.3549	30.0540	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.4073	30.0047	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.4202	29.6366	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.5137	28.8792	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.7109	29.9234	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.8230	29.4850	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.8437	28.0066	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.8576	29.4340	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	64.8823	29.6156	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	65.2157	28.9221	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	65.2853	28.6736	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	65.3698	29.2956	Kehys-Kainuu, Kajanaland	FI
+Karhulampi	s	65.4039	27.9395	Oulunkaari, Norra Österbotten	FI
+Karhulampi	s	65.4137	27.3317	Oulunkaari, Norra Österbotten	FI
+Karhulampi	s	65.4632	29.7354		FI
+Karhulampi	s	65.7660	28.6976	Koillismaa, Norra Österbotten	FI
+Karhulampi	s	65.9185	27.8769	Itä-Lappi, Lappland	FI
+Karhulampi	s	66.1253	29.8312	Koillismaa, Norra Österbotten	FI
+Karhulampi	s	66.1849	27.9927	Itä-Lappi, Lappland	FI
+Karhulampi	s	66.2274	26.1254	Rovaniemi, Lappland	FI
+Karhulampi	s	66.2809	25.2926	Rovaniemi, Lappland	FI
+Karhulampi	s	66.4451	24.8187	Torniolaakso, Lappland	FI
+Karhulampi	s	66.5230	28.9522	Itä-Lappi, Lappland	FI
+Karhulampi	s	66.6566	26.4372	Rovaniemi, Lappland	FI
+Karhulampi	s	66.6646	25.2678	Rovaniemi, Lappland	FI
+Karhulampi	s	66.7596	28.7714	Itä-Lappi, Lappland	FI
+Karhulampi	s	68.8029	26.7915	Pohjois-Lappi, Lappland	FI
+Karhulanjärvi	s	60.9044	26.8251	Kouvola, Kymmenedalen	FI
+Karhuluoma	a	62.2749	22.2935	Suupohja, Södra Österbotten	FI
+Karhumutka	a	65.3289	29.5242	Kehys-Kainuu, Kajanaland	FI
+Karhuniva	a	64.9147	26.3852	Oulu, Norra Österbotten	FI
+Karhuniva	a	65.6847	26.6558	Oulunkaari, Norra Österbotten	FI
+Karhunjuomalampi	s	67.0198	27.1764	Itä-Lappi, Lappland	FI
+Karhunkanava	a	62.3619	30.0631	Keski-Karjala, Norra Karelen	FI
+Karhunleikkolampi	s	66.6260	28.7003	Itä-Lappi, Lappland	FI
+Karhunluoma	a	62.9522	23.1401	Seinäjoki, Södra Österbotten	FI
+Karhunmurronoja	a	61.1826	23.2212	Lounais-Pirkanmaa, Birkaland	FI
+Karhunoja	a	60.4309	22.4698	Turku, Egentliga Finland	FI
+Karhunoja	a	60.4551	22.7146	Egentliga Finland	FI
+Karhunoja	a	60.5678	25.3147	Helsinki sub-region, Nyland	FI
+Karhunoja	a	60.7308	22.7192	Egentliga Finland	FI
+Karhunoro	a	65.7325	29.1470	Koillismaa, Norra Österbotten	FI
+Karhunpesälampi	s	66.1776	26.3907	Rovaniemi, Lappland	FI
+Karhunpesälampi	s	68.5617	28.0274	Pohjois-Lappi, Lappland	FI
+Karhunpesäoja	a	67.2460	26.9533	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	60.6563	22.2270	Egentliga Finland	FI
+Karhuoja	a	61.2739	26.3738	Lahti, Päijänne-Tavastland	FI
+Karhuoja	a	61.5005	22.6891	Lounais-Pirkanmaa, Birkaland	FI
+Karhuoja	a	61.5132	22.7230	Lounais-Pirkanmaa, Birkaland	FI
+Karhuoja	a	61.5139	24.5586	Tampere, Birkaland	FI
+Karhuoja	a	61.9375	25.9728	Joutsa, Mellersta Finland	FI
+Karhuoja	a	62.0382	25.4177	Jyväskylä, Mellersta Finland	FI
+Karhuoja	a	63.5232	23.8671	Kaustinen, Mellersta Österbotten	FI
+Karhuoja	a	63.8736	24.0525	Kokkola, Mellersta Österbotten	FI
+Karhuoja	a	64.3478	25.5065	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karhuoja	a	64.9060	26.4216	Oulu, Norra Österbotten	FI
+Karhuoja	a	64.9607	25.3933	Oulu, Norra Österbotten	FI
+Karhuoja	a	65.2607	25.8810	Oulu, Norra Österbotten	FI
+Karhuoja	a	65.3488	28.5760	Koillismaa, Norra Österbotten	FI
+Karhuoja	a	65.4192	27.9627	Koillismaa, Norra Österbotten	FI
+Karhuoja	a	65.5343	26.5457	Oulunkaari, Norra Österbotten	FI
+Karhuoja	a	65.5906	26.6170	Oulunkaari, Norra Österbotten	FI
+Karhuoja	a	65.6369	26.1790	Oulunkaari, Norra Österbotten	FI
+Karhuoja	a	65.6843	26.6556	Oulunkaari, Norra Österbotten	FI
+Karhuoja	a	66.1971	25.0782	Kemi-Tornio, Lappland	FI
+Karhuoja	a	66.4047	26.5094	Rovaniemi, Lappland	FI
+Karhuoja	a	66.4446	26.5053	Rovaniemi, Lappland	FI
+Karhuoja	a	67.1139	28.9752	Itä-Lappi, Lappland	FI
+Karhuoja	a	67.2532	24.0314	Tunturi-Lappi, Lappland	FI
+Karhuoja	a	67.2907	24.6392	Tunturi-Lappi, Lappland	FI
+Karhuoja	a	67.3739	25.8524	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	67.4238	26.8199	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	67.4908	28.3261	Itä-Lappi, Lappland	FI
+Karhuoja	a	67.5746	23.6379	Tunturi-Lappi, Lappland	FI
+Karhuoja	a	67.7040	26.5339	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	67.9030	29.2284	Itä-Lappi, Lappland	FI
+Karhuoja	a	69.1120	26.5459	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	69.1274	26.4871	Pohjois-Lappi, Lappland	FI
+Karhuoja	a	69.2312	27.0200	Pohjois-Lappi, Lappland	FI
+Karhuperä	s	66.1778	27.9496	Itä-Lappi, Lappland	FI
+Karhupuro	a	62.3173	25.7337	Jyväskylä, Mellersta Finland	FI
+Karhupuro	a	62.4417	25.4066	Jyväskylä, Mellersta Finland	FI
+Karhupuro	a	62.4478	24.9005	Keuruu, Mellersta Finland	FI
+Karhupuro	a	62.8156	30.1890	Joensuu, Norra Karelen	FI
+Karhupuro	a	62.8183	27.4975	Kuopio, Landskapet Norra Savolax	FI
+Karhupuro	a	62.8908	30.0282	Joensuu, Norra Karelen	FI
+Karhupuro	a	63.0509	25.4782	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Karhupuro	a	63.0839	25.5961	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Karhupuro	a	63.1300	31.1292	Joensuu, Norra Karelen	FI
+Karhupuro	a	63.2534	30.7594	Pielisen Karjala, Norra Karelen	FI
+Karhupuro	a	63.3395	28.0232	Kuopio, Landskapet Norra Savolax	FI
+Karhupuro	a	63.4290	30.3294	Pielisen Karjala, Norra Karelen	FI
+Karhupuro	a	63.4725	27.4681	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhupuro	a	63.5048	28.4823	Koillis-Savo, Landskapet Norra Savolax	FI
+Karhupuro	a	63.5487	29.3341	Pielisen Karjala, Norra Karelen	FI
+Karhupuro	a	63.5893	29.2758	Pielisen Karjala, Norra Karelen	FI
+Karhupuro	a	63.5974	24.8436	Nivala-Haapajärvi, Norra Österbotten	FI
+Karhupuro	a	63.7122	26.0984	Nivala-Haapajärvi, Norra Österbotten	FI
+Karhupuro	a	63.7741	29.8526	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	63.8070	26.5481	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhupuro	a	64.4339	27.5586	Kajaani, Kajanaland	FI
+Karhupuro	a	64.6056	28.5362	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.6179	27.7941	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.7112	29.9760	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.7623	29.1793	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.8200	27.8975	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.8252	29.5183	Kehys-Kainuu, Kajanaland	FI
+Karhupuro	a	64.8878	29.6368		FI
+Karhupuro	a	65.8451	29.8493	Koillismaa, Norra Österbotten	FI
+Karhupuro	a	65.9619	29.4194	Koillismaa, Norra Österbotten	FI
+Karhupuro	a	66.1769	27.9566	Itä-Lappi, Lappland	FI
+Karhupäänlampi	s	62.3250	30.3305	Keski-Karjala, Norra Karelen	FI
+Karhuriipi	s	66.7842	24.2890	Torniolaakso, Lappland	FI
+Karhurompaanlammit	s	66.4623	24.8172	Torniolaakso, Lappland	FI
+Karhuselkä	s	61.2332	28.6387	Imatra, Södra Karelen	FI
+Karhuselkä	s	64.4381	28.4019	Kajanaland	FI
+Karhuselkä	s	66.1088	28.0938	Lappland	FI
+Karhusjärvi	s	61.0315	28.3533	Södra Karelen	FI
+Karhuspuro	a	63.6182	26.4883	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhusuonlampi	s	65.8456	25.8660	Rovaniemi, Lappland	FI
+Karhuvaaranoja	a	68.5094	26.6058	Pohjois-Lappi, Lappland	FI
+Karhuvaaranoja	a	68.5945	27.5297	Pohjois-Lappi, Lappland	FI
+Karhuviidanoja	a	64.3435	26.0439	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karhuvirta	a	65.9483	25.9217	Rovaniemi, Lappland	FI
+Karhüttenbach	a	47.3000	14.5833	Steiermark	AT
+Karhakkasaajokojan	o	66.9093	22.4897	Korpilombolo, Pajala kommun	SE
+Karhult	o	56.4593	14.0798	Loshult, Osby kommun	SE
+Karhult	o	56.7715	14.2482	Agunnaryd, Ljungby kommun	SE
+Karhuvaara	o	66.0149	23.9023	Karl Gustav, Haparanda kommun	SE
+Karhuvaara	o	66.2079	23.3743	Hietaniemi, Övertorneå kommun	SE
+Kårholmen	o	58.1616	13.2347	Trävattna, Falköpings kommun	SE
+Kårholmen	o	58.6123	16.3220	Dagsberg, Norrköpings kommun	SE
+Karhe	o	61.7280	23.4395	Tampere, Birkaland	FI
+Karhi	o	60.7709	24.8895	Riihimäki, Egentliga Tavastland	FI
+Karhi	o	63.9744	23.4179	Kokkola, Mellersta Österbotten	FI
+Karhia	o	61.1007	22.3961	Rauma, Satakunta	FI
+Karhila	o	62.0598	28.0970	Savonlinna, Södra Savolax	FI
+Karhila	o	62.3451	28.4768	Joensuu, Norra Karelen	FI
+Karhila	o	62.5013	24.8078	Keuruu, Mellersta Finland	FI
+Karhiniemi	o	61.2293	22.6451	Pori, Satakunta	FI
+Karhiperä	o	62.5379	24.8169	Keuruu, Mellersta Finland	FI
+Karhiperä	o	62.9740	24.8960	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Karhivaara	o	63.2273	30.0920	Pielisen Karjala, Norra Karelen	FI
+Karhoinen	o	61.7667	22.8667	Luoteis-Pirkanmaa, Birkaland	FI
+Karhoismaja	o	61.7667	22.3792	Pohjois-Satakunta, Satakunta	FI
+Karhujärvi	o	66.4992	28.3482	Itä-Lappi, Lappland	FI
+Karhukangas	o	63.2283	26.8038	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhukangas	o	63.7688	26.8856	Ylä-Savo, Landskapet Norra Savolax	FI
+Karhukangas	o	64.3387	25.4291	Haapavesi-Siikalatva, Norra Österbotten	FI
+Karhukangas	o	64.8167	25.9477	Oulu, Norra Österbotten	FI
+Karhukorpi	o	60.3719	25.8076	Porvoo, Nyland	FI
+Karhukorpi	o	61.4696	21.9412	Satakunta	FI
+Karhukorpi	o	63.4359	24.2590	Kaustinen, Mellersta Österbotten	FI
+Karhula	o	60.5500	22.7167	Turku, Egentliga Finland	FI
+Karhula	o	60.8271	22.9902	Loimaa, Egentliga Finland	FI
+Karhula	o	60.9025	26.8387	Kouvola, Kymmenedalen	FI
+Karhula	o	61.0540	28.4848	Lappeenranta, Södra Karelen	FI
+Karhula	o	61.1652	27.5509	Lappeenranta, Södra Karelen	FI
+Karhula	o	61.3006	27.5438	Mikkeli, Södra Savolax	FI
+Karhula	o	61.3240	28.9908	Imatra, Södra Karelen	FI
+Karhula	o	62.1167	30.2667	Keski-Karjala, Norra Karelen	FI
+Karhula	o	62.9776	23.9013	Järviseutu, Södra Österbotten	FI
+Karhula	o	63.0634	22.4444	Seinäjoki, Södra Österbotten	FI
+Karhulahti	o	62.6040	27.8264	Varkaus, Landskapet Norra Savolax	FI
+Karhulankulma	o	60.6560	24.3148	Riihimäki, Egentliga Tavastland	FI
+Karhulankylä	o	64.5209	28.1021	Kajaani, Kajanaland	FI
+Karhulanmäki	o	62.5664	27.0813	Sisä-Savo, Landskapet Norra Savolax	FI
+Karhulanperä	o	63.9876	23.4202	Kokkola, Mellersta Österbotten	FI
+Karhuluoto	o	61.5815	21.4906	Pori, Satakunta	FI
+Karhumaa	o	61.5126	22.6573	Lounais-Pirkanmaa, Birkaland	FI
+Karhumäki	o	61.2043	28.7604	Imatra, Södra Karelen	FI
+Karhumäki	o	61.7951	28.5081	Savonlinna, Södra Savolax	FI
+Karhumäki	o	62.8197	27.4618	Kuopio, Landskapet Norra Savolax	FI
+Karhumäki	o	64.5947	27.7907	Kehys-Kainuu, Kajanaland	FI
+Karhunkangas	o	60.7196	26.8327	Kouvola, Kymmenedalen	FI
+Karhunkorpi	o	60.4494	24.1521	Helsinki sub-region, Nyland	FI
+Karhunkorpi	o	60.4900	24.8556	Helsinki sub-region, Nyland	FI
+Karhunkorpi	o	60.6308	23.6638	Egentliga Finland	FI
+Karhunkylä	o	60.8610	27.6824	Lappeenranta, Södra Karelen	FI
+Karhunkylä	o	60.9820	28.1534	Lappeenranta, Södra Karelen	FI
+Karhunkylä	o	61.0745	27.7042	Lappeenranta, Södra Karelen	FI
+Karhunkylä	o	61.6833	22.3167	Pori, Satakunta	FI
+Karhunkylä	o	62.2956	24.1754	Keuruu, Mellersta Finland	FI
+Karhunkylä	o	62.9500	22.6500	Seinäjoki, Södra Österbotten	FI
+Karhunkylä	o	62.9571	23.1312	Seinäjoki, Södra Österbotten	FI
+Karhunmäki	o	62.9380	22.8379	Seinäjoki, Södra Österbotten	FI
+Karhunoja	o	60.7243	22.7259	Loimaa, Egentliga Finland	FI
+Karhunperä	o	64.8143	25.9354	Oulu, Norra Österbotten	FI
+Karhunpää	o	61.1999	28.0225	Lappeenranta, Södra Karelen	FI
+Karhunpää	o	63.6160	28.9003	Pielisen Karjala, Norra Karelen	FI
+Karhunsalo	o	62.8313	30.1632	Joensuu, Norra Karelen	FI
+Karhuperä	o	62.5255	23.0413	Seinäjoki, Södra Österbotten	FI
+Karhusaari	o	60.8891	26.0621	Lahti, Päijänne-Tavastland	FI
+Karhusaari	o	61.9138	22.5028	Pohjois-Satakunta, Satakunta	FI
+Karhusaari	o	63.2409	23.8268	Järviseutu, Södra Österbotten	FI
+Karhusjärvi	o	61.0295	28.3718	Lappeenranta, Södra Karelen	FI
+Karhusuo	o	61.0872	22.2738	Rauma, Satakunta	FI
+Karhusuo	o	61.1486	28.9001	Imatra, Södra Karelen	FI
+Karhuvaara	o	64.5225	29.0184	Kehys-Kainuu, Kajanaland	FI
+Kårhamn	o	70.5445	23.1483	Hammerfest, Finnmark fylke	NO
+Karhulahti	v	66.2010	23.3675	Hietaniemi, Övertorneå kommun	SE

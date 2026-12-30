@@ -1,0 +1,82 @@
+Staunton	T	38.1499	-79.0732	Virginia	US	24416
+Stăuceni	T	47.0964	28.8679	Chișinău Municipality	MD	10617
+Staufenberg	T	50.6620	8.7316	Hessen	DE	8346
+Staunton	T	39.0123	-89.7912	Illinois	US	5018
+Stauchitz	T	51.2435	13.2144	Sachsen	DE	3463
+Stăuceni	T	47.7167	26.7500	Botoșani	RO	3279
+Staufen	T	47.3820	8.1668	Aargau	CH	2424
+Staudernheim	T	49.7767	7.6889	Rheinland-Pfalz	DE	1601
+Staudach-Egerndach	T	47.7833	12.4833	Bayern	DE	1172
+Staudt	T	50.4667	7.8333	Rheinland-Pfalz	DE	999
+Staudach	T	47.3141	15.9467	Steiermark	AT	821
+Staunton	T	39.4875	-87.1889	Indiana	US	519
+Staubecken	s	48.2833	9.8333	Baden-Württemberg	DE
+Staubecken	s	53.4250	10.4003	Schleswig-Holstein	DE
+Staubekken	a	66.4621	13.3518	Rødøy, Nordland fylke	NO
+Stauchbach	a	48.5436	8.6678	Baden-Württemberg	DE
+Staudbach	a	49.1500	8.9333	Baden-Württemberg	DE
+Staudenbach	a	47.6393	11.7359	Bayern	DE
+Staudenplangraben	a	47.7000	14.5000	Oberösterreich	AT
+Staudweiher	s	47.6667	9.9500	Baden-Württemberg	DE
+Staufensee	s	47.3808	9.7786	Vorarlberg	AT
+Staufjellvatnet	s	70.9441	24.1588	Måsøy, Finnmark fylke	NO
+Staugardtjørni	s	60.6453	8.5192	Ål, Buskerud	NO
+Staulbekken	a	66.6387	13.2331	Rødøy, Nordland fylke	NO
+Staulengbekken	a	66.2461	13.9905	Rana, Nordland fylke	NO
+Staultjørna	s	65.7932	13.2721	Vefsn, Nordland fylke	NO
+Staulvågbekken	a	65.4289	12.5620	Brønnøy, Nordland fylke	NO
+Staumsæterbekken	a	61.1536	10.0363	Gausdal, Innlandet fylke	NO
+Staupa	a	61.2444	11.0609	Åmot, Innlandet fylke	NO
+Staupane	s	60.3548	4.9624	Øygarden, Vestland fylke	NO
+Staupelva	a	68.9611	16.4362	Harstad, Troms fylke	NO
+Staupo	a	60.4211	7.0965	Eidfjord, Vestland fylke	NO
+Stauptjernet	s	61.2748	11.0368	Stor-Elvdal, Innlandet fylke	NO
+Staupåga	a	66.7515	14.5658	Beiarn, Nordland fylke	NO
+Staupåga	a	66.9568	14.4343	Beiarn, Nordland fylke	NO
+Staupåvatnan	s	66.9510	14.4491	Nordland fylke	NO
+Staura	a	44.9288	25.7412	Comuna Dărmăneşti, Dâmbovița	RO
+Staurdalstjørna	s	61.4122	5.3778	Askvoll, Vestland fylke	NO
+Staurdalsvatnet	s	61.1525	5.3452	Hyllestad, Vestland fylke	NO
+Staurdalsvatnet	s	68.1331	13.3575	Flakstad, Nordland fylke	NO
+Staurfjellvatnet	s	63.5320	8.9219	Hitra, Trøndelag fylke	NO
+Staurlibekken	a	58.4956	7.4119	Åseral, Agder fylke	NO
+Staurloken	a	68.6613	17.9140	Lavangen, Troms fylke	NO
+Staurputtene	s	60.0185	10.8419	Nittedal, Akershus fylke	NO
+Staursetbekken	a	63.5137	11.0187	Stjørdal, Trøndelag fylke	NO
+Staursetbekken	a	63.6671	10.1800	Indre Fosen, Trøndelag fylke	NO
+Staursetgrova	a	62.5044	7.4399	Rauma, Møre og Romsdal	NO
+Staursetsetervatnet	s	63.1529	8.8631	Heim, Trøndelag fylke	NO
+Staurskartjørn	s	59.6051	5.9496	Etne, Vestland fylke	NO
+Staurtjødn	s	58.4023	6.8176	Flekkefjord, Agder fylke	NO
+Staurtjørn	s	60.7360	8.3601	Ål, Buskerud	NO
+Staurtjørna	s	64.2518	10.5230	Osen, Trøndelag fylke	NO
+Stauråstjørna	s	59.4339	5.7282	Vindafjord, Rogaland fylke	NO
+Staurøytjørna	s	60.8226	5.1892	Masfjorden, Vestland fylke	NO
+Stausee	s	47.2500	12.7333	Salzburg	AT
+Stausee	s	52.9005	13.3677	Brandenburg	DE
+Stausee Annabrücke	s	46.5567	14.4353	Kärnten	AT
+Stausee Dedelow	s	53.3622	13.7908	Brandenburg	DE
+Stausee Farpen	s	53.9594	11.5688	Mecklenburg-Vorpommern	DE
+Stausee Garichti	s	46.9556	9.0997	Glarus	CH
+Stausee Gibidum	s	46.3750	8.0028	Brig District, Valais	CH
+Stausee Hohenfelden	s	50.8764	11.1794	Thuringia	DE
+Stausee Isel	s	46.7797	9.6931	Region Plessur, Graubünden	CH
+Stausee Mattmark	s	46.0373	7.9601	Valais	CH
+Stausee Mattmark	s	46.0376	7.9608	Visp District, Valais	CH
+Stausee Mooserboden	s	47.1667	12.7167	Salzburg	AT
+Stausee Münster	s	49.4297	10.0483	Baden-Württemberg	DE
+Stausee Niederried	s	46.9952	7.2447	Seeland District, Bern	CH
+Stausee Wasserfallboden	s	47.1833	12.7167	Salzburg	AT
+Stautlandstjønn	s	58.0862	6.9924	Farsund, Agder fylke	NO
+Stauvnsjøen	s	61.2532	11.0623	Stor-Elvdal, Innlandet fylke	NO
+Stauweiher	s	47.4018	9.8808	Politischer Bezirk Bregenz, Vorarlberg	AT
+Stauweiher	s	48.5000	12.0500	Bayern	DE
+Stauweiher Spiezmoos	s	46.6896	7.6638	Frutigen-Niedersimmental District, Bern	CH
+Stauweiher Spiezmoos	s	46.6906	7.6611	Frutigen-Niedersimmental District, Bern	CH
+Stäudd	o	59.4718	16.1179	Munktorp, Köpings kommun	SE
+Staubø	o	58.5636	8.9831	Arendal, Agder fylke	NO
+Stauning	o	55.9655	8.3679	Ringkøbing-Skjern Kommune, Mittjylland	DK
+Staup	o	60.6833	6.4667	Voss, Vestland fylke	NO
+Staurset	o	63.6440	9.8646	Indre Fosen, Trøndelag fylke	NO
+Staurustgrende	o	61.8677	8.5168	Lom, Innlandet fylke	NO
+Stausland	o	58.0876	7.8374	Kristiansand, Agder fylke	NO

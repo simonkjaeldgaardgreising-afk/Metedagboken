@@ -1,0 +1,151 @@
++
+Lilltjärnet	S	59.7921	12.4801	flera kommuner	SE
+Lilla Edet	T	58.1314	12.1394	Lilla Edets kommun	SE	3772
+Lilla Tjärby	T	56.5289	13.0561	Laholms kommun	SE	872
+Lilla Harrie	T	55.7919	13.2030	Kävlinge kommun	SE
+Lillhaga	T	61.8346	16.0536	Ljusdals kommun	SE
+Lillkyrka	T	59.5607	17.2501	Enköpings kommun	SE
+Lillpite	T	65.3748	21.1545	Piteå kommun	SE
+Lilongwe	T	-13.9669	33.7873	Central Region	MW	1115815
+Lille	T	50.6339	3.0551	Hauts-de-France	FR	238695
+Lillestrøm	T	59.9560	11.0492	Akershus fylke	NO	89684
+Liloan	T	10.3991	123.9992	Centrala Visayas	PH	49198
+Lillehammer	T	61.1151	10.4663	Innlandet fylke	NO	29011
+Liliha - Kapalama	T	21.3374	-157.8542	Hawaii	US	24953
+Les Lilas	T	48.8800	2.4160	Île-de-France	FR	21124
+Lilienthal	T	53.1419	8.9034	Niedersachsen	DE	18293
+Lilydale	T	-37.7500	145.3500	Victoria	AU	17348
+Lillerød	T	55.8750	12.3458	Huvudstadsregionen	DK	16741
+Lille	T	51.2420	4.8231	Flandern	BE	15466
+Lilio	T	14.1313	121.4362	Calabarzon	PH	15246
+Lilburn	T	33.8901	-84.1430	Georgia	US	12655
+Liliani	T	32.2039	72.9512	Punjab	PK	12211
+Lilia	T	21.5368	71.3636	Gujarat	IN	10359
+Lillers	T	50.5635	2.4804	Hauts-de-France	FR	10104
+Lillebonne	T	49.5203	0.5362	Normandie	FR	9797
+Liliyo	T	5.9947	-6.3573	Bas-Sassandra	CI	8086
+Lillesand kommun	T	58.2488	8.3778	Agder fylke	NO	7966	Lillesand
+Lilyfield	T	-33.8750	151.1653	New South Wales	AU	7641
+Lillydale	T	-24.8664	31.3689	Limpopo	ZA	6799
+Lillhoplax	T	60.2050	24.8955	Nyland	FI	6706	Pikku-Huopalahti
+Liloy	T	8.1144	122.6594	Zamboangahalvön	PH	4784
+Lillkyro	T	63.0564	22.1058	Österbotten	FI	4638	Vähäkyrö
+Lillois-Witterzée	T	50.6455	4.3668	Vallonien	BE	4350
+Liloan	T	10.1581	125.1181	Östra Visayas	PH	3549
+Liloan	T	11.0442	124.5506	Östra Visayas	PH	3521
+Lillington	T	35.3993	-78.8158	North Carolina	US	3476
+Liliongan	T	7.3628	124.7928	Soccsksargen	PH	3049
+Lillo	T	39.7233	-3.3062	Kastilien-La Mancha	ES	2615
+Lillooet	T	50.6856	-121.9420	British Columbia	CA	2324
+Liliești	T	45.0346	25.8855	Prahova	RO	2204
+Lille Skensved	T	55.5098	12.1351	Själland	DK	1696
+Lilieci	T	46.6286	26.8718	Bacău	RO	1627
+Liljendal	T	60.5735	26.0526	Nyland	FI	1455
+Lilli Pilli	T	-34.0683	151.1157	New South Wales	AU	1358
+Lillian	T	30.4130	-87.4369	Alabama	US	1330
+Lill Heikkilä	T	60.4339	22.2569	Egentliga Finland	FI	1153	Vähäheikkilä
+Lilbourn	T	36.5923	-89.6154	Missouri	US	1137
+Lily Lake	T	41.9489	-88.4779	Illinois	US	1032
+Lilleshall	T	52.7342	-2.4032	England	GB	942
+Lilly	T	40.4259	-78.6200	Pennsylvania	US	929
+Lilydale	T	44.9161	-93.1261	Minnesota	US	872
+Lilé	T	9.3837	-7.2331	Denguélé	CI	852
+Līlāb	T	38.6690	46.2113	Östazarbaijan	IR	764
+Lilieci	T	44.5495	26.3783	Ialomița	RO	671
+Lilli Pilli	T	-35.7759	150.2280	New South Wales	AU	602
+Lilydale	T	-41.2503	147.2176	Tasmanien	AU	568
+Lilesville	T	34.9676	-79.9845	North Carolina	US	505
+Lillianes	T	45.6295	7.8413	Aostadalen	IT	370
+Lilienfeld	T	48.0131	15.5966	Niederösterreich	AT	359
+Lila	T	9.5918	124.0958	Centrala Visayas	PH
+Lile	T	22.5364	113.0829	Guangdong	CN
+Lili	T	30.9941	120.7069	Jiangsu	CN
+Lilian	T	23.1169	113.5410	Guangdong	CN
+Liliana	T	-9.6976	124.1397	East Nusa Tenggara	ID
+Liliangzi	T	36.3811	107.8182	Gansu	CN
+Liliba	T	-10.1733	123.6374	East Nusa Tenggara	ID
+Lilin	T	22.9939	114.2153	Guangdong	CN
+Lilin	T	28.8634	117.1650	Jiangxi	CN
+Lilin Satu	T	-8.6193	116.3645	West Nusa Tenggara	ID
+Inre Lill-Lappträsket	s	66.2160	21.6636	Råneå, Bodens kommun	SE
+Lil-Blåbergsträsket	s	64.6333	20.2333	Västerbotten	SE
+Liljan	s	60.5444	15.6006	Aspeboda, Falu kommun	SE
+Liljan	s	60.7075	15.8796	Svärdsjö, Falu kommun	SE
+Liljendalsälven	a	60.1473	14.0546	Rämmen, Filipstads kommun	SE
+Liljeslåttsbäcken	a	62.0224	15.6926	Ljusdal, Ljusdals kommun	SE
+Lill-Abborravan	a	64.5134	19.3398	Degerfors, Vindelns kommun	SE
+Lill-Abborrsjön	s	63.0828	17.1346	Sollefteå kommun	SE
+Lill-Abborrsjön	s	63.6793	20.0830	Hörnefors, Umeå kommun	SE
+Lill-Abborrtjärnbäcken	a	62.6400	14.6364	Berg, Bergs kommun	SE
+Lill-Abborrtjärnen	s	60.4985	12.9050	Nyskoga, Torsby kommun	SE
+Lill-Abborrtjärnen	s	61.2260	13.7047	Älvdalen, Älvdalens kommun	SE
+Lill-Abborrtjärnen	s	61.5724	13.3097	Särna, Älvdalens kommun	SE
+Lill-Abborrtjärnen	s	61.6926	13.2935	Särna, Älvdalens kommun	SE
+Lill-Abborrtjärnen	s	61.9492	14.6293	Älvros, Härjedalens kommun	SE
+Lill-Abborrtjärnen	s	61.9545	13.0181	Idre, Älvdalens kommun	SE
+Lill-Abborrtjärnen	s	62.1603	15.0496	Ytterhogdal, Härjedalens kommun	SE
+Lill-Abborrtjärnen	s	62.4152	15.7205	Borgsjö, Ånge kommun	SE
+Lill-Abborrtjärnen	s	62.6048	14.9879	Bodsjö, Bräcke kommun	SE
+Lill-Abborrtjärnen	s	62.6419	14.6446	Berg, Bergs kommun	SE
+Lill-Abborrtjärnen	s	62.8006	16.9370	Liden, Sundsvalls kommun	SE
+Lill-Abborrtjärnen	s	63.0081	17.9178	Bjärtrå, Kramfors kommun	SE
+Lill-Abborrtjärnen	s	63.5697	14.5151	Aspås, Krokoms kommun	SE
+Lill-Abborrtjärnen	s	63.6071	14.3797	Offerdal, Krokoms kommun	SE
+Lill-Abborrtjärnen	s	63.6528	18.4777	Björna, Örnsköldsviks kommun	SE
+Lill-Abborrtjärnen	s	63.7489	17.5591	Anundsjö, Örnsköldsviks kommun	SE
+Lill-Abborrtjärnen	s	63.7496	15.1534	Gåxsjö, Strömsunds kommun	SE
+Lill-Abborrtjärnen	s	63.7548	16.5899	Fjällsjö, Strömsunds kommun	SE
+Lill-Abborrtjärnen	s	63.7805	14.5054	Laxsjö, Krokoms kommun	SE
+Lill-Abborrtjärnen	s	63.7980	18.3283	Björna, Örnsköldsviks kommun	SE
+Lill-Abborrtjärnen	s	63.8113	14.4288	Föllinge, Krokoms kommun	SE
+Lill-Abborrtjärnen	s	63.8718	14.8858	Laxsjö, Krokoms kommun	SE
+Lill-Abborrtjärnen	s	64.2300	19.7487	Degerfors, Vindelns kommun	SE
+Lill-Abborrtjärnen	s	64.2410	20.0466	Degerfors, Vindelns kommun	SE
+Lill-Abborrtjärnen	s	64.2702	14.9495	Ström, Strömsunds kommun	SE
+Lill-Abborrtjärnen	s	64.2821	19.7779	Degerfors, Vindelns kommun	SE
+Lill-Abborrtjärnen	s	64.2946	20.7008	Bygdeå, Robertsfors kommun	SE
+Lill-Abborrtjärnen	s	64.5235	18.0452	Lycksele kommun	SE
+Lill-Abborrtjärnen	s	64.5463	19.4219	Degerfors, Vindelns kommun	SE
+Lill-Abborrtjärnen	s	64.6000	19.7963	Burträsk, Skellefteå kommun	SE
+Lill-Abborrtjärnen	s	64.7142	18.1597	Lycksele kommun	SE
+Lill-Abborrtjärnen	s	65.0472	20.6363	Jörn, Skellefteå kommun	SE
+Lill-Abborrtjärnen	s	65.0664	19.3195	Norsjö kommun	SE
+Lill-Abborrtjärnen	s	65.4192	19.4433	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Abborrtjärnen	s	65.4714	19.5890	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Abborrtjärnen	s	65.4846	20.9532	Piteå kommun	SE
+Lill-Abborrtjärnen	s	65.4992	17.2525	Sorsele kommun	SE
+Lill-Abborrtjärnen	s	65.5238	16.9178	Sorsele kommun	SE
+Lill-Abborrtjärnen	s	65.5507	21.1549	Piteå kommun	SE
+Lill-Abborrtjärnen	s	65.5602	19.1549	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Abborrtjärnen	s	66.0646	22.0418	Råneå, Luleå kommun	SE
+Lill-Abborrtjärnen	s	66.2928	21.3868	Råneå, Bodens kommun	SE
+Lill-Abborrtjärnet	s	59.9012	12.7171	Gräsmark, Sunne kommun	SE
+Lill-Abborrträsket	s	65.2864	20.6980	Piteå kommun	SE
+Lill-Abborrträsket	s	66.3716	20.6670	Jokkmokk, Jokkmokks kommun	SE
+Lill-Abborrvattnet	s	63.7247	16.6310	Junsele, Sollefteå kommun	SE
+Lill-Abmortjärnen	s	65.6385	19.2741	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Acksjön	s	63.1116	13.5721	Hallen, Åre kommun	SE
+Lill-Acksjötjärnen	s	61.5734	15.3274	Los, Ljusdals kommun	SE
+Lill-Adakträsket	s	65.3548	18.5894	Malå kommun	SE
+Lill-Aftonsbäcken	a	62.8853	17.6373	Gudmundrå, Kramfors kommun	SE
+Lill-Aironjauratj	s	66.4191	20.7882	Jokkmokk, Jokkmokks kommun	SE
+Lill-Aksejaure	s	66.2872	20.5733	Jokkmokk, Jokkmokks kommun	SE
+Lill-Aldertjärnen	s	63.7498	19.8155	Hörnefors, Umeå kommun	SE
+Lill-Alderån	a	63.4392	16.5763	Edsele, Sollefteå kommun	SE
+Lill-Allmänningsbäcken	a	62.8013	16.0273	Hällesjö, Bräcke kommun	SE
+Lill-Allmänningstjärnen	s	62.8108	16.0356	Hällesjö, Bräcke kommun	SE
+Lill-Allvattnet	s	64.0116	15.4819	Ström, Strömsunds kommun	SE
+Lill-Almyrtjärnen	s	65.3028	20.1018	Jörn, Skellefteå kommun	SE
+Lill-Alskasjön	s	64.3519	18.1917	Fredrika, Åsele kommun	SE
+Lill-Andtjärnen	s	63.9683	19.5054	Vännäs kommun	SE
+Lill-Antebäcken	a	63.4718	13.1463	Kall, Åre kommun	SE
+Lill-Antnästräsket	s	65.5708	21.8973	Nederluleå, Luleå kommun	SE
+Lill-Anttjärnen	s	65.4834	20.1174	Piteå kommun	SE
+Lill-Arasjön	s	64.5719	17.6253	Vilhelmina kommun	SE
+Lill-Arbost	s	65.5680	20.1116	Arvidsjaur, Arvidsjaurs kommun	SE
+Lill-Arksjön	s	64.6435	15.7144	Dorotea kommun	SE
+Lill-Armsjön	s	63.9549	19.3156	Bjurholm, Bjurholms kommun	SE
+Lill-Arvträsket	s	65.4649	16.8155	Sorsele kommun	SE
+Lill-Aspsjön	s	63.1250	17.1253	Sollefteå kommun	SE
+Lill-Aspsjön	s	63.3836	17.2848	Resele, Sollefteå kommun	SE
+Lill-Aspsjön	s	63.3924	17.5017	Skorped, Örnsköldsviks kommun	SE

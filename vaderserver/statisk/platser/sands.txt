@@ -1,0 +1,558 @@
+Sandskogen	T	55.7590	12.9828	Kävlinge kommun	SE	689
+Sandslån	T	63.0144	17.8044	Kramfors kommun	SE
+Sandston	T	37.5235	-77.3158	Virginia	US	7571
+Sandstone Valley	T	51.1381	-114.0937	Alberta	CA	5795
+Sandstone Point	T	-27.0837	153.1324	Queensland	AU	3831
+Sandstone	T	46.1311	-92.8674	Minnesota	US	2768
+Sands Point	T	40.8518	-73.7187	New York	US	2752
+Sandsund	T	63.6476	22.7298	Österbotten	FI	1998
+Sandstedt	T	53.3598	8.5214	Niedersachsen	DE	1808
+Sandsli	T	60.3032	5.2855	Vestland fylke	NO	1070
+Gamla Sandsjögroven	a	64.4280	20.9592	Lövånger, Skellefteå kommun	SE
+Lill-Sandsjön	s	60.2573	12.6086	Östmark, Torsby kommun	SE
+Lill-Sandsjön	s	64.1059	19.0871	Bjurholm, Bjurholms kommun	SE
+Lill-Sandsjön	s	64.3050	19.7364	Degerfors, Vindelns kommun	SE
+Lill-Sandsjön	s	64.3166	19.6989	Degerfors, Vindelns kommun	SE
+Lill-Sandsjön	s	64.4474	20.8993	Lövånger, Skellefteå kommun	SE
+Lilla Sandsjögölen	s	57.7258	15.6013	Rumskulla, Vimmerby kommun	SE
+Lilla Sandsjön	s	57.8864	12.1304	Starrkärr, Ale kommun	SE
+Lilla Sandsjön	s	59.9033	14.5871	Hällefors kommun	SE
+Lilla Sandsjön	s	59.9700	15.1358	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Lilla Sandsjön	s	60.1564	14.6410	Grangärde, Ludvika kommun	SE
+Lilla Sandsjön	s	64.3167	19.7000	Västerbotten	SE
+Lilla Sandsjötjärnen	s	59.9707	15.1273	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Nedre Sandselet	s	65.8154	16.7135	Sorsele kommun	SE
+Nedre Sandsjön	s	60.7798	16.5279	Järbo, Sandvikens kommun	SE
+Norra Sandsjön	s	58.6682	11.6808	Mo, Tanums kommun	SE
+Sandsbäcken	a	63.2631	17.1582	Ed, Sollefteå kommun	SE
+Sandsbäcken	a	63.2961	12.8956	Undersåker, Åre kommun	SE
+Sandselavan	a	65.2953	17.6730	Sorsele kommun	SE
+Sandselet	a	64.9284	15.6926	Vilhelmina kommun	SE
+Sandselet	a	65.3072	17.6605	Sorsele kommun	SE
+Sandselet	s	65.2997	17.6562	Sorsele kommun	SE
+Sandselforsen	a	65.8231	16.6294	Sorsele kommun	SE
+Sandselforsen	s	65.8210	16.5956	Sorsele kommun	SE
+Sandseredsgölen	s	57.0844	13.0669	Drängsered, Hylte kommun	SE
+Sandserydsgölen	s	57.2530	13.4332	Villstad, Gislaveds kommun	SE
+Sandserydssjön	s	57.2516	13.4546	Villstad, Gislaveds kommun	SE
+Sandserydsån	a	57.7464	14.0661	Norrahammar, Jönköpings kommun	SE
+Sandsforsen	a	62.1152	14.0053	Sveg, Härjedalens kommun	SE
+Sandsforsen	s	62.1123	13.9810	Sveg, Härjedalens kommun	SE
+Sandsgropen	a	63.9732	19.6111	Vännäs kommun	SE
+Sandsikebäcken	a	58.8505	11.7447	Töftedal, Dals-Ed kommun	SE
+Sandsjärv	s	66.3313	22.7360	Överkalix kommun	SE
+Sandsjärv	s	66.3461	22.6811	Överkalix kommun	SE
+Sandsjärv	s	66.3665	22.6676	Överkalix kommun	SE
+Sandsjö	s	57.3932	12.7065	Torestorp, Marks kommun	SE
+Sandsjö	s	57.5496	12.0349	Tölö, Kungsbacka kommun	SE
+Sandsjöbäck	a	56.5000	13.6667	Kronoberg	SE
+Sandsjöbäck	a	57.7235	15.5840	Rumskulla, Vimmerby kommun	SE
+Sandsjöbäcken	a	56.4979	13.7189	Traryd, Markaryds kommun	SE
+Sandsjöbäcken	a	60.1530	14.6578	Grangärde, Ludvika kommun	SE
+Sandsjöbäcken	a	60.7733	16.5259	Järbo, Sandvikens kommun	SE
+Sandsjöbäcken	a	61.5043	15.4129	Voxna, Ovanåkers kommun	SE
+Sandsjöbäcken	a	62.6799	16.3495	Torp, Ånge kommun	SE
+Sandsjöbäcken	a	64.4450	17.9653	Lycksele kommun	SE
+Sandsjöbäcken	a	64.4551	17.7715	Åsele kommun	SE
+Sandsjöbäcken	a	64.5467	21.3044	Bureå, Skellefteå kommun	SE
+Sandsjöbäcken	a	64.8494	16.1703	Vilhelmina kommun	SE
+Sandsjögroven	a	64.4330	20.9359	Lövånger, Skellefteå kommun	SE
+Sandsjön	s	56.2686	14.9538	Hällaryd, Karlshamns kommun	SE
+Sandsjön	s	56.4945	13.7103	Markaryd, Markaryds kommun	SE
+Sandsjön	s	56.5206	15.1380	Södra Sandsjö, Tingsryds kommun	SE
+Sandsjön	s	56.5497	15.1616	Linneryd, Tingsryds kommun	SE
+Sandsjön	s	56.7708	13.3997	Vrå, Ljungby kommun	SE
+Sandsjön	s	56.8616	13.3167	Femsjö, Hylte kommun	SE
+Sandsjön	s	56.8629	13.1430	Enslöv, Halmstads kommun	SE
+Sandsjön	s	56.9074	15.3383	Lenhovda, Uppvidinge kommun	SE
+Sandsjön	s	56.9191	15.3542	Lenhovda, Uppvidinge kommun	SE
+Sandsjön	s	56.9475	13.1796	Torup, Hylte kommun	SE
+Sandsjön	s	57.0797	13.0444	Drängsered, Hylte kommun	SE
+Sandsjön	s	57.1607	15.8308	Fågelfors, Högsby kommun	SE
+Sandsjön	s	57.4680	14.7722	Norra Sandsjö, Nässjö kommun	SE
+Sandsjön	s	57.5419	14.2286	Byarum, Vaggeryds kommun	SE
+Sandsjön	s	57.5616	12.4950	Hyssna, Marks kommun	SE
+Sandsjön	s	57.5857	16.3690	Hjorted, Västerviks kommun	SE
+Sandsjön	s	57.6451	12.3353	Härryda kommun	SE
+Sandsjön	s	57.7142	12.2670	Härryda kommun	SE
+Sandsjön	s	57.7183	15.5982	Rumskulla, Vimmerby kommun	SE
+Sandsjön	s	57.8725	12.9459	Vänga, Borås kommun	SE
+Sandsjön	s	57.9062	12.8058	Nårunga, Vårgårda kommun	SE
+Sandsjön	s	57.9158	16.2647	Hallingeberg, Västerviks kommun	SE
+Sandsjön	s	58.4545	12.7997	Friel, Lidköpings kommun	SE
+Sandsjön	s	58.7408	14.7459	Hammar, Askersunds kommun	SE
+Sandsjön	s	59.0440	11.9729	Håbol, Dals-Ed kommun	SE
+Sandsjön	s	59.2175	16.7768	Dunker, Flens kommun	SE
+Sandsjön	s	59.3496	12.8673	Gillberga, Säffle kommun	SE
+Sandsjön	s	59.5667	14.6000	Örebro	SE
+Sandsjön	s	59.5726	11.9705	Holmedal, Årjängs kommun	SE
+Sandsjön	s	59.8875	14.0863	Nordmark, Filipstads kommun	SE
+Sandsjön	s	59.8955	14.6032	Hällefors kommun	SE
+Sandsjön	s	60.1000	13.9667	Värmland	SE
+Sandsjön	s	60.5686	15.1010	Gagnef, Gagnefs kommun	SE
+Sandsjön	s	61.5046	15.3992	Voxna, Ovanåkers kommun	SE
+Sandsjön	s	61.5926	14.8306	Hamra, Ljusdals kommun	SE
+Sandsjön	s	63.8608	18.2516	Björna, Örnsköldsviks kommun	SE
+Sandsjön	s	64.4542	17.7847	Åsele kommun	SE
+Sandsjön	s	64.5505	21.2950	Bureå, Skellefteå kommun	SE
+Sandsjön	s	64.6897	16.6763	Vilhelmina kommun	SE
+Sandsjön	s	64.8819	16.1469	Vilhelmina kommun	SE
+Sandsjön	s	64.8895	16.7042	Vilhelmina kommun	SE
+Sandsjön	s	65.2319	17.6865	Sorsele kommun	SE
+Sandsjötjärnen	s	57.8705	12.1551	Starrkärr, Ale kommun	SE
+Sandsjötjärnen	s	59.8687	14.5998	Hällefors kommun	SE
+Sandsjötjärnen	s	59.9601	15.1635	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sandsjötjärnen	s	61.6020	14.8173	Hamra, Ljusdals kommun	SE
+Sandsjötjärnen	s	64.8896	16.1329	Vilhelmina kommun	SE
+Sandsjötärnen	s	58.7416	14.7634	Hammar, Askersunds kommun	SE
+Sandsjöälven	a	59.8591	14.0915	Nordmark, Filipstads kommun	SE
+Sandsjöälven	a	60.1117	13.9286	Gustav Adolf, Hagfors kommun	SE
+Sandsjöån	a	56.8661	15.3430	Ekeberga, Lessebo kommun	SE
+Sandsjöån	a	56.8886	15.3342	Lenhovda, Uppvidinge kommun	SE
+Sandsjöån	a	61.5461	14.9361	Hamra, Ljusdals kommun	SE
+Sandsken	s	57.9351	13.1437	Od, Herrljunga kommun	SE
+Sandslån	s	64.9727	21.3518	Byske, Skellefteå kommun	SE
+Sandstjärnen	s	62.7866	16.1530	Hällesjö, Bräcke kommun	SE
+Sandströmsforsen	a	63.6018	19.0856	Gideå, Örnsköldsviks kommun	SE
+Sandstubbabäcken	a	59.0199	14.7400	Viby, Hallsbergs kommun	SE
+Sandstubbabäcken	a	59.0350	14.7088	Tångeråsa, Lekebergs kommun	SE
+Sandstugugölen	s	57.5476	15.7085	Lönneberga, Hultsfreds kommun	SE
+Sandsvedbäcken	a	62.0169	17.2215	Jättendal, Nordanstigs kommun	SE
+Sandsvedjebäcken	a	62.9820	17.1943	Graninge, Sollefteå kommun	SE
+Sandsvedjebäcken	a	63.0567	18.1870	Ullånger, Kramfors kommun	SE
+Sandsvedstjärnen	s	61.6064	17.2239	Njutånger, Hudiksvalls kommun	SE
+Sandsviken	s	57.8988	19.0360	Fårö, Gotland kommun	SE
+Sandsäterbäcken	a	60.2670	12.7095	Östmark, Torsby kommun	SE
+Stor-Sandsjön	s	60.2622	12.6144	Östmark, Torsby kommun	SE
+Stor-Sandsjön	s	64.0985	19.1192	Bjurholm, Bjurholms kommun	SE
+Stor-Sandsjön	s	64.1366	19.0940	Bjurholm, Lycksele kommun	SE
+Stor-Sandsjön	s	64.1527	19.0842	Örträsk, Lycksele kommun	SE
+Stor-Sandsjön	s	64.1532	19.0386	Örträsk, Lycksele kommun	SE
+Stor-Sandsjön	s	64.3275	19.7192	Degerfors, Vindelns kommun	SE
+Stor-Sandsjön	s	64.3335	19.7631	Degerfors, Vindelns kommun	SE
+Stor-Sandsjön	s	64.4321	20.9195	Lövånger, Skellefteå kommun	SE
+Stor-Sandsjön	s	64.4331	20.8850	Nysätra, Robertsfors kommun	SE
+Stora Sandsjögölen	s	57.7242	15.5995	Rumskulla, Vimmerby kommun	SE
+Stora Sandsjön	s	57.8782	12.1559	Starrkärr, Ale kommun	SE
+Stora Sandsjön	s	59.9541	15.1598	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Stora Sandsjön	s	60.1884	14.6157	Säfsnäs, Ludvika kommun	SE
+Stora Sandsjön	s	64.3333	19.7167	Västerbotten	SE
+Södra Sandsjön	s	58.6622	11.6822	Mo, Tanums kommun	SE
+Västra Sandsjön	s	60.1000	13.9333	Värmland	SE
+Övre Sandselet	s	65.8176	16.6478	Sorsele kommun	SE
+Övre Sandsjön	s	60.7889	16.5256	Järbo, Sandvikens kommun	SE
+Nedre Sandskardvatnet	s	68.7907	15.1580	Øksnes, Nordland fylke	NO
+Sandsavatnet	s	59.4192	6.5648	Suldal, Rogaland fylke	NO
+Sandsbekken	a	59.9059	10.2906	Lier, Buskerud	NO
+Sandsbekken	a	61.5219	9.7100	Nord-Fron, Innlandet fylke	NO
+Sandsbekken	a	61.7781	11.1849	Rendalen, Innlandet fylke	NO
+Sandsbekken	a	62.9567	7.2768	Hustadvika, Møre og Romsdal	NO
+Sandsbråtebekken	a	60.3898	11.0768	Hurdal, Akershus fylke	NO
+Sandsdalsvatnet	s	68.3055	14.2270	Vågan, Nordland fylke	NO
+Sandsee	s	53.3667	11.9833	Mecklenburg-Vorpommern	DE
+Sandsee	s	53.6333	11.9833	Mecklenburg-Vorpommern	DE
+Sandselva	a	68.4239	14.6276	Hadsel, Nordland fylke	NO
+Sandselva	a	68.5400	16.3147	Tjeldsund, Troms fylke	NO
+Sandselva	a	69.3833	18.6167	Balsfjord, Troms fylke	NO
+Sandsetelva	a	68.7974	14.9552	Øksnes, Nordland fylke	NO
+Sandsetertjenn	s	60.5754	10.4790	Søndre Land, Innlandet fylke	NO
+Sandsetvatnet	s	59.7436	8.3273	Seljord, Telemark fylke	NO
+Sandsetvatnet	s	68.8024	14.9589	Øksnes, Nordland fylke	NO
+Sandsheivannet	s	58.1690	6.8018	Farsund, Agder fylke	NO
+Sandside Burn	a	58.5500	-3.7833	Highland, Skottland	GB
+Sandsjø	s	59.1155	11.6189	Halden, Østfold fylke	NO
+Sandsjøbekken	a	60.4105	12.4586	Grue, Innlandet fylke	NO
+Sandsjøen	s	60.3852	12.4971	Grue, Innlandet fylke	NO
+Sandsjøen	s	64.4344	13.6831	Lierne, Trøndelag fylke	NO
+Sandskabäcken	a	63.4967	22.3100	Jakobstadsregionen, Österbotten	FI
+Sandskarbekken	a	65.1095	12.6054	Bindal, Nordland fylke	NO
+Sandskarbekken	a	65.5133	14.2995	Hattfjelldal, Nordland fylke	NO
+Sandskardelva	a	65.3989	13.9306	Hattfjelldal, Nordland fylke	NO
+Sandskardtjørna	s	65.1056	12.6058	Bindal, Nordland fylke	NO
+Sandskardtjørna	s	65.1302	13.4340	Grane, Nordland fylke	NO
+Sandskardtjørna	s	65.3884	13.8836	Hattfjelldal, Nordland fylke	NO
+Sandskardvatnet,øvre	s	68.7914	15.1468	Øksnes, Nordland fylke	NO
+Sandskarelva	a	68.7841	15.0957	Sortland, Nordland fylke	NO
+Sandskorgrova	a	62.1985	7.0445	Stranda, Møre og Romsdal	NO
+Sandskreda	a	61.2305	6.5315	Sogndal, Vestland fylke	NO
+Sandskreda	a	61.7415	7.3521	Luster, Vestland fylke	NO
+Sandskredbekken	a	68.9040	18.9688	Målselv, Troms fylke	NO
+Sandskredgrovi	a	60.8780	6.8504	Aurland, Vestland fylke	NO
+Sandslettbekken	a	60.9773	8.3692	Hemsedal, Buskerud	NO
+Sandslettvatnet	s	68.3345	14.5046	Vågan, Nordland fylke	NO
+Sandspøyla	s	59.3322	5.5755	Tysvær, Rogaland fylke	NO
+Sandsskreda	a	61.2570	6.4901	Sogndal, Vestland fylke	NO
+Sandsskreda	a	61.4072	6.7670	Sogndal, Vestland fylke	NO
+Sandstadsæterbekken	a	64.1099	12.2350	Snåase - Snåsa, Trøndelag fylke	NO
+Sandsteigelvi	a	61.3160	6.9628	Sogndal, Vestland fylke	NO
+Sandstjørna	s	61.5193	9.7179	Nord-Fron, Innlandet fylke	NO
+Sandstrakelva	a	66.0595	12.3899	Dønna, Nordland fylke	NO
+Sandstrandelva	a	68.7311	15.3372	Sortland, Nordland fylke	NO
+Sandstultjønna	s	59.3936	8.8928	Midt-Telemark, Telemark fylke	NO
+Sandsunsbäcken	a	63.2027	22.0408	Vaasa, Österbotten	FI
+Sandsuntjønna	s	59.1169	9.9285	Larvik, Vestfold fylke	NO
+Sandsvarttjønndalsbekken	a	63.7327	10.7865	Trøndelag fylke	NO
+Sandsvatn	s	58.8084	7.9444	Bygland, Agder fylke	NO
+Sandsvatnet	s	59.3335	5.5681	Tysvær, Rogaland fylke	NO
+Sandsvatnet	s	59.4744	6.3779	Suldal, Rogaland fylke	NO
+Sandsvatnet	s	59.5864	5.3525	Sveio, Vestland fylke	NO
+Sandsvatnet	s	68.4119	14.6166	Hadsel, Nordland fylke	NO
+Sandsvatnet	s	68.5311	16.3466	Tjeldsund, Troms fylke	NO
+Sandsvatnet	s	69.3967	18.6686	Balsfjord, Troms fylke	NO
+Sandsvora	a	61.7855	5.9442	Gloppen, Vestland fylke	NO
+Sandsvora	a	61.8856	7.2583	Stryn, Vestland fylke	NO
+Sandsvora	a	62.6417	6.7114	Vestnes, Møre og Romsdal	NO
+Sandsåi	a	59.5682	8.3602	Seljord, Telemark fylke	NO
+Sandsætertjenn	s	60.5836	10.4018	Søndre Land, Innlandet fylke	NO
+Sandsætertjern	s	59.6475	10.0250	Holmestrand, Vestfold fylke	NO
+Mellersta Sandsjärv	o	66.3611	22.6846	Överkalix kommun	SE
+Nedre Sandstugan	o	58.7067	16.8694	Tuna, Nyköpings kommun	SE
+Norra Sandsjärv	o	66.3810	22.6660	Överkalix kommun	SE
+Norra Sandsjö	o	57.4670	14.7657	Norra Sandsjö, Nässjö kommun	SE
+Sands	o	61.1528	15.8889	Alfta, Ovanåkers kommun	SE
+Sands	o	62.2058	17.2890	Njurunda, Sundsvalls kommun	SE
+Sandsbacka	o	57.6378	12.3707	Björketorp, Härryda kommun	SE
+Sandsberg	o	57.2358	15.0441	Södra Solberga, Vetlanda kommun	SE
+Sandsberg	o	57.2661	15.0218	Bäckaby, Vetlanda kommun	SE
+Sandsberg	o	57.2780	13.5995	Anderstorp, Gislaveds kommun	SE
+Sandsberg	o	57.3660	15.3973	Skirö, Vetlanda kommun	SE
+Sandsberg	o	57.4486	15.2612	Alseda, Vetlanda kommun	SE
+Sandsberg	o	58.2798	14.9676	Rinna, Boxholms kommun	SE
+Sandsberg	o	60.6577	15.7771	Sundborn, Falu kommun	SE
+Sandsbodarna	o	61.4894	16.7345	Trönö, Söderhamns kommun	SE
+Sandsbodarna	o	63.2668	17.0757	Ed, Sollefteå kommun	SE
+Sandsbodarna	o	63.2676	17.0365	Långsele, Sollefteå kommun	SE
+Sandsborg	o	56.8026	16.2366	Åby, Kalmar kommun	SE
+Sandsborg	o	57.0323	15.3792	Lenhovda, Uppvidinge kommun	SE
+Sandsborg	o	59.1087	17.4340	Överjärna, Södertälje kommun	SE
+Sandsborg	o	59.1256	17.9061	Grödinge, Botkyrka kommun	SE
+Sandsborg	o	59.3759	13.9371	Ölme, Kristinehamns kommun	SE
+Sandsbro	o	56.7181	14.7572	Kalvsvik, Växjö kommun	SE
+Sandsbro	o	56.9105	14.8539	Gårdsby, Växjö kommun	SE
+Sandsbro	o	57.1915	14.3231	Gällaryd, Värnamo kommun	SE
+Sandsbråten	o	59.6551	12.4411	Älgå, Arvika kommun	SE
+Sandsbäck	o	59.1420	15.6459	Lännäs, Örebro kommun	SE
+Sandsböla	o	57.4346	16.6206	Misterhult, Oskarshamns kommun	SE
+Sandsdal	o	57.2174	14.4124	Nydala, Värnamo kommun	SE
+Sandsebo	o	57.5410	13.8493	Stengårdshult, Gislaveds kommun	SE
+Sandsebo kvarn	o	57.5464	13.8655	Stengårdshult, Gislaveds kommun	SE
+Sandsele	o	65.2979	17.6591	Sorsele kommun	SE
+Sandsered	o	57.0754	13.0442	Drängsered, Hylte kommun	SE
+Sandsered	o	57.3894	12.7133	Torestorp, Marks kommun	SE
+Sandseryd	o	57.2449	13.4461	Villstad, Gislaveds kommun	SE
+Sandseryd	o	57.2568	13.4260	Villstad, Gislaveds kommun	SE
+Sandseryd	o	57.7410	14.0869	Norrahammar, Jönköpings kommun	SE
+Sandsgården	o	59.7379	12.2520	Köla, Eda kommun	SE
+Sandshagen	o	57.1429	14.7843	Asa, Växjö kommun	SE
+Sandshagen	o	57.8608	15.1939	Sund, Ydre kommun	SE
+Sandshagen	o	59.2647	15.5892	Stora Mellösa, Örebro kommun	SE
+Sandsholm	o	57.3928	14.1817	Tofteryd, Vaggeryds kommun	SE
+Sandshult	o	56.9488	13.1675	Torup, Hylte kommun	SE
+Sandshult	o	57.1870	16.4559	Döderhult, Oskarshamns kommun	SE
+Sandshult	o	57.2018	16.3906	Döderhult, Oskarshamns kommun	SE
+Sandshult	o	57.3036	15.9770	Mörlunda, Hultsfreds kommun	SE
+Sandshult	o	57.3496	13.4840	Båraryd, Gislaveds kommun	SE
+Sandshult	o	57.5217	16.2056	Tuna, Vimmerby kommun	SE
+Sandshult	o	57.5594	15.5585	Hässleby, Eksjö kommun	SE
+Sandshult	o	57.5792	15.1450	Hult, Eksjö kommun	SE
+Sandshult	o	57.6004	16.1038	Tuna, Vimmerby kommun	SE
+Sandshult	o	57.6028	16.3345	Hjorted, Västerviks kommun	SE
+Sandshult	o	57.9672	15.5833	Kisa, Kinda kommun	SE
+Sandsik	o	58.6311	12.0981	Högsäter, Färgelanda kommun	SE
+Sandsiken	o	58.2331	12.1640	Hjärtum, Lilla Edets kommun	SE
+Sandsilt	o	56.9500	13.1667	Hylte kommun	SE
+Sandsjö	o	57.0180	14.7096	Ormesberga, Växjö kommun	SE
+Sandsjö	o	57.4136	13.3183	Ambjörnarp, Tranemo kommun	SE
+Sandsjö	o	57.6049	13.1758	Hillared, Svenljunga kommun	SE
+Sandsjö	o	57.6761	13.4919	Gällstad, Ulricehamns kommun	SE
+Sandsjö	o	57.9196	15.7736	Horn, Kinda kommun	SE
+Sandsjö	o	59.1845	14.9786	Kräcklinge, Lekebergs kommun	SE
+Sandsjö	o	61.6320	14.8723	Hamra, Ljusdals kommun	SE
+Sandsjö	o	64.4395	17.7326	Åsele kommun	SE
+Sandsjö	o	64.4518	17.7632	Åsele kommun	SE
+Sandsjö	o	65.2338	17.7392	Sorsele kommun	SE
+Sandsjöbacka	o	57.5456	12.0216	Tölö, Kungsbacka kommun	SE
+Sandsjöbaden	o	57.4800	14.7850	Norra Sandsjö, Nässjö kommun	SE
+Sandsjöbergsvallen	o	61.5878	14.8073	Hamra, Ljusdals kommun	SE
+Sandsjöborg	o	55.9816	14.2658	Rinkaby, Kristianstads kommun	SE
+Sandsjöbryggan	o	59.8953	14.0877	Nordmark, Filipstads kommun	SE
+Sandsjödal	o	57.8838	12.1386	Starrkärr, Ale kommun	SE
+Sandsjöfallet	o	59.9053	14.5915	Hällefors kommun	SE
+Sandsjöfors	o	57.4896	14.7408	Norra Sandsjö, Nässjö kommun	SE
+Sandsjöfors	o	57.4951	14.7968	Norra Sandsjö, Nässjö kommun	SE
+Sandsjöholm	o	56.3337	13.4140	Skånes-Fagerhult, Örkelljunga kommun	SE
+Sandsjöhult	o	57.8833	12.1303	Starrkärr, Ale kommun	SE
+Sandsjöhyttan	o	59.9167	14.1000	Filipstads kommun	SE
+Sandsjöhöjden	o	59.5590	14.6440	Nora kommun	SE
+Sandsjön	o	57.6157	13.0858	Sexdrega, Svenljunga kommun	SE
+Sandsjön	o	59.8744	14.5997	Hällefors kommun	SE
+Sandsjön	o	59.9091	14.0969	Nordmark, Filipstads kommun	SE
+Sandsjön	o	59.9780	15.1557	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sandsjönäs	o	56.4724	14.4600	Härlunda, Älmhults kommun	SE
+Sandsjönäs	o	57.6045	13.0984	Sexdrega, Svenljunga kommun	SE
+Sandsjönäs	o	64.1395	19.1088	Örträsk, Lycksele kommun	SE
+Sandsjönäs	o	65.2451	17.6200	Sorsele kommun	SE
+Sandsjöryd	o	57.1354	15.4020	Åseda, Uppvidinge kommun	SE
+Sandsjötorp	o	59.4912	14.3231	Bjurtjärn, Storfors kommun	SE
+Sandsjötorp	o	59.9673	15.1554	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Sandskog	o	56.6453	15.2869	Linneryd, Tingsryds kommun	SE
+Sandskog	o	56.6720	14.9094	Uråsa, Växjö kommun	SE
+Sandskog	o	57.0009	15.2642	Lenhovda, Uppvidinge kommun	SE
+Sandskog	o	57.0704	15.0975	Sjösås, Växjö kommun	SE
+Sandskog	o	57.1598	14.4199	Hjälmseryd, Sävsjö kommun	SE
+Sandskog	o	57.1939	15.2529	Åseda, Uppvidinge kommun	SE
+Sandskog	o	57.3274	15.1130	Korsberga, Vetlanda kommun	SE
+Sandskog	o	57.4309	15.2255	Alseda, Vetlanda kommun	SE
+Sandskog	o	63.6983	18.8654	Trehörningsjö, Örnsköldsviks kommun	SE
+Sandskogen	o	65.9359	22.1276	Råneå, Luleå kommun	SE
+Sandskogstorp	o	59.4154	16.0647	Kung Karl, Kungsörs kommun	SE
+Sandskvarn	o	58.2306	15.2206	Åsbo, Boxholms kommun	SE
+Sandskär	o	58.7791	13.7427	Torsö, Mariestads kommun	SE
+Sandskär	o	65.5667	23.7500	Haparanda kommun	SE
+Sandslandet	o	59.8268	14.2675	Färnebo, Filipstads kommun	SE
+Sandslund	o	57.3963	15.0927	Bäckseda, Vetlanda kommun	SE
+Sandslät	o	56.6227	16.0754	Ljungby, Kalmar kommun	SE
+Sandslät	o	56.8991	16.3680	Ålem, Mönsterås kommun	SE
+Sandslät	o	57.0735	16.2657	Fliseryd, Mönsterås kommun	SE
+Sandslätt	o	56.4780	15.2073	Södra Sandsjö, Tingsryds kommun	SE
+Sandslätt	o	56.7200	12.6927	Harplinge, Halmstads kommun	SE
+Sandslätt	o	56.8909	12.5085	Falkenberg, Falkenbergs kommun	SE
+Sandslätt	o	56.9064	15.5619	Hälleberga, Nybro kommun	SE
+Sandslätt	o	56.9270	15.9422	Bäckebo, Nybro kommun	SE
+Sandslätt	o	56.9652	15.8036	Älghult, Uppvidinge kommun	SE
+Sandslätt	o	57.1543	16.3315	Fliseryd, Mönsterås kommun	SE
+Sandslätt	o	57.2090	15.9096	Fågelfors, Högsby kommun	SE
+Sandslätt	o	57.2218	15.7431	Fagerhult, Högsby kommun	SE
+Sandslätt	o	57.2539	16.1471	Högsby kommun	SE
+Sandslätt	o	57.2706	15.0244	Bäckaby, Vetlanda kommun	SE
+Sandslätt	o	57.3414	15.6044	Virserum, Hultsfreds kommun	SE
+Sandslätt	o	57.3867	15.7628	Målilla, Hultsfreds kommun	SE
+Sandslätt	o	57.4299	15.2723	Alseda, Vetlanda kommun	SE
+Sandslätt	o	57.5201	14.9027	Björkö, Vetlanda kommun	SE
+Sandslätt	o	57.5658	13.2316	Länghem, Tranemo kommun	SE
+Sandslätt	o	57.7083	13.4221	Södra Säm, Ulricehamns kommun	SE
+Sandslätt	o	57.8659	13.3499	Hällstad, Ulricehamns kommun	SE
+Sandslätt	o	58.1865	12.9369	Laske-Vedum, Vara kommun	SE
+Sandslätt	o	58.2726	11.5149	Dragsmark, Uddevalla kommun	SE
+Sandslätt	o	58.5852	14.1195	Bällefors, Töreboda kommun	SE
+Sandslätt	o	59.1854	14.9610	Kräcklinge, Lekebergs kommun	SE
+Sandslätt	o	59.3122	16.6821	Kjula, Eskilstuna kommun	SE
+Sandslätten	o	56.3233	15.9276	Torsås kommun	SE
+Sandslätthusen	o	55.7033	13.4957	Revinge, Lunds kommun	SE
+Sandslättvik	o	57.7056	13.3976	Södra Säm, Ulricehamns kommun	SE
+Sandsmon	o	63.2584	17.1755	Ed, Sollefteå kommun	SE
+Sandsnäs	o	57.6780	16.1929	Hjorted, Västerviks kommun	SE
+Sandsnäs	o	57.9745	13.1887	Alboga, Herrljunga kommun	SE
+Sandsta	o	59.5391	16.0932	Munktorp, Köpings kommun	SE
+Sandsta	o	60.1325	15.3085	Norrbärke, Smedjebackens kommun	SE
+Sandstaberg	o	59.6999	12.6427	Arvika kommun	SE
+Sandstad	o	57.8272	15.2179	Sund, Ydre kommun	SE
+Sandstad	o	58.7896	15.7730	Risinge, Finspångs kommun	SE
+Sandstad	o	59.1862	15.5350	Stora Mellösa, Örebro kommun	SE
+Sandstad	o	60.2965	15.1990	Grangärde, Ludvika kommun	SE
+Sandstaden	o	56.7438	15.0619	Nöbbele, Växjö kommun	SE
+Sandstalund	o	59.5413	16.1139	Munktorp, Köpings kommun	SE
+Sandsten	o	57.5610	16.3332	Hjorted, Västerviks kommun	SE
+Sandsten	o	62.5079	17.7752	Häggdånger, Härnösands kommun	SE
+Sandstenerud	o	59.3761	13.0376	Grums kommun	SE
+Sandstensberget	o	67.8611	20.2571	Kiruna kommun	SE
+Sandstenstorp	o	59.1397	15.1991	Kumla kommun	SE
+Sandstenstäppan	o	59.1415	15.1985	Kumla kommun	SE
+Sandstorp	o	57.4203	14.8110	Norra Sandsjö, Nässjö kommun	SE
+Sandstorp	o	57.5161	14.7671	Norra Sandsjö, Nässjö kommun	SE
+Sandstorp	o	57.7902	15.9325	Djursdala, Vimmerby kommun	SE
+Sandstorp	o	57.7962	15.7219	Södra Vi, Vimmerby kommun	SE
+Sandstorp	o	57.8706	15.6475	Kisa, Kinda kommun	SE
+Sandstorp	o	58.0446	15.2840	Malexander, Boxholms kommun	SE
+Sandstorp	o	58.1169	15.5581	Tjärstad, Kinda kommun	SE
+Sandstorp	o	58.1683	15.5078	Nykil, Linköpings kommun	SE
+Sandstorp	o	58.2356	15.2972	Västra Harg, Mjölby kommun	SE
+Sandstorp	o	58.3002	15.0797	Mjölby kommun	SE
+Sandstorp	o	58.3075	15.0578	Hogstad, Mjölby kommun	SE
+Sandstorp	o	58.3148	15.6587	Skeda, Linköpings kommun	SE
+Sandstorp	o	58.3534	15.5869	Skeda, Linköpings kommun	SE
+Sandstorp	o	58.3589	15.3387	Viby, Mjölby kommun	SE
+Sandstorp	o	58.3696	15.1098	Skänninge, Mjölby kommun	SE
+Sandstorp	o	58.3889	15.3979	Rappestad, Linköpings kommun	SE
+Sandstorp	o	58.4009	15.2482	Normlösa, Mjölby kommun	SE
+Sandstorp	o	58.4344	15.4819	Ledberg, Linköpings kommun	SE
+Sandstorp	o	58.4824	15.1403	Varv, Motala kommun	SE
+Sandstorp	o	58.5204	15.1447	Ask, Motala kommun	SE
+Sandstorp	o	58.5989	14.8841	Motala kommun	SE
+Sandstorp	o	58.8853	14.2150	Hova, Gullspångs kommun	SE
+Sandstorp	o	58.9030	15.2175	Lerbäck, Askersunds kommun	SE
+Sandstorp	o	59.0441	15.1630	Hallsberg, Hallsbergs kommun	SE
+Sandströms	o	65.6753	22.0918	Nederluleå, Luleå kommun	SE
+Sandströmstorpet	o	62.9486	16.7318	Fors, Ragunda kommun	SE
+Sandstubbetorp	o	59.0099	14.7453	Viby, Laxå kommun	SE
+Sandstugan	o	55.9292	13.2928	Billinge, Eslövs kommun	SE
+Sandstugan	o	57.5440	15.7060	Lönneberga, Hultsfreds kommun	SE
+Sandstugan	o	57.6266	15.9829	Vimmerby kommun	SE
+Sandstugan	o	57.6267	16.1660	Hjorted, Västerviks kommun	SE
+Sandstugan	o	57.6429	16.0702	Frödinge, Vimmerby kommun	SE
+Sandstugan	o	57.6677	15.3735	Ingatorp, Eksjö kommun	SE
+Sandstugan	o	57.7116	15.5574	Rumskulla, Vimmerby kommun	SE
+Sandstugan	o	57.8325	16.7283	Loftahammar, Västerviks kommun	SE
+Sandstugan	o	57.9224	15.2022	Asby, Ydre kommun	SE
+Sandstugan	o	57.9540	15.1097	Torpa, Ydre kommun	SE
+Sandstugan	o	57.9708	16.2532	Dalhem, Västerviks kommun	SE
+Sandstugan	o	57.9938	15.4283	Tidersrum, Kinda kommun	SE
+Sandstugan	o	57.9968	14.8010	Linderås, Tranås kommun	SE
+Sandstugan	o	58.0149	15.4477	Kisa, Kinda kommun	SE
+Sandstugan	o	58.0240	15.3356	Malexander, Boxholms kommun	SE
+Sandstugan	o	58.0296	14.6795	Adelöv, Tranås kommun	SE
+Sandstugan	o	58.0865	14.9925	Säby, Tranås kommun	SE
+Sandstugan	o	58.0905	14.6791	Adelöv, Tranås kommun	SE
+Sandstugan	o	58.1369	15.8689	Kättilstad, Kinda kommun	SE
+Sandstugan	o	58.1482	15.3888	Ulrika, Linköpings kommun	SE
+Sandstugan	o	58.2153	15.2056	Åsbo, Boxholms kommun	SE
+Sandstugan	o	58.2215	14.7128	Stora Åby, Ödeshögs kommun	SE
+Sandstugan	o	58.2219	15.5833	Vårdnäs, Linköpings kommun	SE
+Sandstugan	o	58.2432	15.3006	Västra Harg, Mjölby kommun	SE
+Sandstugan	o	58.2585	15.5548	Skeda, Linköpings kommun	SE
+Sandstugan	o	58.2598	14.9670	Rinna, Boxholms kommun	SE
+Sandstugan	o	58.2996	15.9198	Värna, Åtvidabergs kommun	SE
+Sandstugan	o	58.3045	14.1133	Korsberga, Hjo kommun	SE
+Sandstugan	o	58.3166	16.0162	Björsäter, Åtvidabergs kommun	SE
+Sandstugan	o	58.3199	15.2284	Sya, Mjölby kommun	SE
+Sandstugan	o	58.3347	15.5151	Slaka, Linköpings kommun	SE
+Sandstugan	o	58.3700	15.3490	Sjögestad, Linköpings kommun	SE
+Sandstugan	o	58.3992	13.5070	Skånings-Åsaka, Skara kommun	SE
+Sandstugan	o	58.4141	15.8388	Askeby, Linköpings kommun	SE
+Sandstugan	o	58.4771	15.2643	Fornåsa, Motala kommun	SE
+Sandstugan	o	58.4896	15.4603	Vreta kloster, Linköpings kommun	SE
+Sandstugan	o	58.5208	16.0218	Kimstad, Norrköpings kommun	SE
+Sandstugan	o	58.5242	15.3277	Brunneby, Motala kommun	SE
+Sandstugan	o	58.5659	13.5222	Kinne-Vedum, Götene kommun	SE
+Sandstugan	o	58.5816	15.1086	Motala kommun	SE
+Sandstugan	o	58.6225	15.3007	Kristberg, Motala kommun	SE
+Sandstugan	o	58.6509	14.3920	Undenäs, Karlsborgs kommun	SE
+Sandstugan	o	58.6537	16.8969	Tunaberg, Nyköpings kommun	SE
+Sandstugan	o	58.6584	14.2389	Halna, Töreboda kommun	SE
+Sandstugan	o	58.7065	16.8751	Tuna, Nyköpings kommun	SE
+Sandstugan	o	58.7200	16.7462	Lunda, Nyköpings kommun	SE
+Sandstugan	o	58.7203	15.4313	Tjällmo, Motala kommun	SE
+Sandstugan	o	58.7410	15.0146	Hammar, Askersunds kommun	SE
+Sandstugan	o	58.7428	17.1264	Svärta, Nyköpings kommun	SE
+Sandstugan	o	58.7542	16.4436	Kila, Nyköpings kommun	SE
+Sandstugan	o	58.7585	17.2172	Tystberga, Nyköpings kommun	SE
+Sandstugan	o	58.7728	15.4078	Tjällmo, Motala kommun	SE
+Sandstugan	o	58.7870	16.5652	Björkvik, Katrineholms kommun	SE
+Sandstugan	o	58.8112	15.9363	Skedevi, Finspångs kommun	SE
+Sandstugan	o	58.8201	17.8518	Torö, Nynäshamns kommun	SE
+Sandstugan	o	58.8313	16.8043	Nykyrka, Nyköpings kommun	SE
+Sandstugan	o	58.8322	16.8711	Bärbo, Nyköpings kommun	SE
+Sandstugan	o	58.8436	17.9306	Ösmo, Nynäshamns kommun	SE
+Sandstugan	o	58.8606	17.1125	Runtuna, Nyköpings kommun	SE
+Sandstugan	o	58.8717	16.8980	Råby-Rönö, Nyköpings kommun	SE
+Sandstugan	o	58.8965	17.4730	Västerljung, Trosa kommun	SE
+Sandstugan	o	58.9042	16.8114	Husby-Oppunda, Nyköpings kommun	SE
+Sandstugan	o	58.9150	16.0305	Skedevi, Finspångs kommun	SE
+Sandstugan	o	58.9253	17.5701	Trosa-Vagnhärad, Trosa kommun	SE
+Sandstugan	o	58.9373	16.4187	Stora Malm, Katrineholms kommun	SE
+Sandstugan	o	58.9467	15.8722	Skedevi, Finspångs kommun	SE
+Sandstugan	o	58.9617	16.2321	Stora Malm, Katrineholms kommun	SE
+Sandstugan	o	58.9698	16.7137	Forssa, Flens kommun	SE
+Sandstugan	o	58.9923	16.7952	Årdala, Flens kommun	SE
+Sandstugan	o	59.0123	15.8939	Västra Vingåker, Vingåkers kommun	SE
+Sandstugan	o	59.0381	16.7879	Helgesta, Flens kommun	SE
+Sandstugan	o	59.0397	16.3201	Floda, Katrineholms kommun	SE
+Sandstugan	o	59.1011	15.9746	Österåker, Vingåkers kommun	SE
+Sandstugan	o	59.1472	17.0328	Gåsinge-Dillnäs, Gnesta kommun	SE
+Sandstugan	o	59.1714	16.4764	Mellösa, Flens kommun	SE
+Sandstugan	o	59.2399	16.2301	Näshulta, Eskilstuna kommun	SE
+Sandstugan	o	59.2816	16.1220	Öja, Eskilstuna kommun	SE
+Sandstugan	o	59.3455	15.9128	Arboga kommun	SE
+Sandstugan	o	59.3921	16.4057	Torshälla, Eskilstuna kommun	SE
+Sandsundet	o	65.7715	22.9762	Nederkalix, Kalix kommun	SE
+Sandsved	o	61.5878	16.3745	Arbrå, Bollnäs kommun	SE
+Sandsved	o	62.7121	14.6876	Hackås, Bergs kommun	SE
+Sandsved	o	62.8707	15.0966	Revsund, Bräcke kommun	SE
+Sandsveden	o	58.0058	16.4679	Västra Ed, Västerviks kommun	SE
+Sandsveden	o	58.0106	16.5712	Västra Ed, Västerviks kommun	SE
+Sandsveden	o	58.0521	15.9664	Kättilstad, Kinda kommun	SE
+Sandsveden	o	58.3650	16.3836	Ringarum, Valdemarsviks kommun	SE
+Sandsveden	o	58.4035	16.1974	Östra Ryd, Söderköpings kommun	SE
+Sandsveden	o	58.4073	16.2852	Drothem, Söderköpings kommun	SE
+Sandsveden	o	59.8551	18.1281	Almunge, Uppsala kommun	SE
+Sandsveden	o	61.1936	16.5155	Hanebo, Bollnäs kommun	SE
+Sandsvederna	o	58.0295	16.3102	Överum, Västerviks kommun	SE
+Sandsvedjan	o	59.7732	18.0429	Husby-Långhundra, Knivsta kommun	SE
+Sandsvedjan	o	62.0126	17.2164	Jättendal, Nordanstigs kommun	SE
+Sandsvedjan	o	62.4887	16.8636	Sättna, Sundsvalls kommun	SE
+Sandsvedjan	o	62.8120	18.0840	Nora, Kramfors kommun	SE
+Sandsvedjan	o	63.0537	18.1939	Ullånger, Kramfors kommun	SE
+Sandsviken	o	62.6406	16.6228	Holm, Sundsvalls kommun	SE
+Sandsäterbro	o	60.2154	16.0597	Hedemora kommun	SE
+Sandsätern	o	60.2580	12.8643	Östmark, Torsby kommun	SE
+Sandsätern	o	60.2662	12.7169	Östmark, Torsby kommun	SE
+Sandsätern	o	60.7383	12.9410	Dalby, Torsby kommun	SE
+Sandsätersbro	o	60.2167	16.0500	Hedemora kommun	SE
+Sandsätter	o	58.3165	15.8717	Grebo, Åtvidabergs kommun	SE
+Sandsätter	o	58.3388	16.0298	Björsäter, Åtvidabergs kommun	SE
+Sandsätter	o	58.3975	16.0031	Örtomta, Linköpings kommun	SE
+Stora Sandsbro	o	56.9181	14.8561	Gårdsby, Växjö kommun	SE
+Stora Sandsjöhöjden	o	60.1829	14.5932	Säfsnäs, Ludvika kommun	SE
+Södra Sandsjärv	o	66.3271	22.7326	Överkalix kommun	SE
+Västra Sandsjärv	o	66.3611	22.6319	Överkalix kommun	SE
+Västra Sandsjön	o	59.9790	15.1527	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Västra Sandstugan	o	59.0265	15.9820	Västra Vingåker, Vingåkers kommun	SE
+Yttre Sandslätt	o	57.7082	13.4011	Södra Säm, Ulricehamns kommun	SE
+Östra Sandsjö	o	65.2115	17.7150	Sorsele kommun	SE
+Östra Sandsjön	o	59.9768	15.1566	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Östra Sandstugan	o	59.0275	16.0055	Västra Vingåker, Vingåkers kommun	SE
+Övre Sandsele	o	65.8239	16.6501	Sorsele kommun	SE
+Övre Sandslätt	o	57.7110	13.4005	Marbäck, Ulricehamns kommun	SE
+Sandsberget	o	58.9659	9.8608	Larvik, Vestfold fylke	NO
+Sandset	o	68.7932	14.9343	Øksnes, Nordland fylke	NO
+Sandshamn	o	62.2514	5.4792	Sande, Møre og Romsdal	NO
+Sandsletta	o	68.3333	14.5000	Vågan, Nordland fylke	NO
+Sandsmork	o	58.4667	6.6667	Flekkefjord, Agder fylke	NO
+Sandstad	o	63.5224	9.0954	Hitra, Trøndelag fylke	NO
+Sandstrak	o	66.0646	12.3970	Dønna, Nordland fylke	NO
+Sandstrand	o	63.8592	23.0971	Kokkola, Mellersta Österbotten	FI		Sannanranta
+Sandstrand	o	68.6782	16.7866	Tjeldsund, Troms fylke	NO
+Sandstrand	o	68.7500	15.3500	Sortland, Nordland fylke	NO
+Sandstræde	o	55.2333	11.7667	Næstved Kommune, Själland	DK
+Sandstøl	o	59.6500	8.0333	Vinje, Telemark fylke	NO
+Sandsund	o	68.0880	13.6420	Vestvågøy, Nordland fylke	NO
+Lill-Sandsviken	v	63.3519	19.2516	Grundsunda, Örnsköldsviks kommun	SE
+Sandsbäckviken	v	63.2934	12.8933	Undersåker, Åre kommun	SE
+Sandsjöns-ände	v	57.7064	12.2668	Härryda kommun	SE
+Sandsjönäsviken	v	57.6119	13.0823	Sexdrega, Svenljunga kommun	SE
+Sandsjötjärnen	v	59.8987	14.0999	Nordmark, Filipstads kommun	SE
+Sandsjöviken	v	57.6741	13.4897	Gällstad, Ulricehamns kommun	SE
+Sandsjöviken	v	61.6496	14.9351	Hamra, Ljusdals kommun	SE
+Sandsjövägsviken	v	61.5815	15.0185	Hamra, Ljusdals kommun	SE
+Sandske sand	v	57.9334	13.1603	Od, Herrljunga kommun	SE
+Sandskottsviken	v	60.2241	18.4638	Börstil, Östhammars kommun	SE
+Sandskärsslädan	v	63.7413	20.5596	Sävar, Umeå kommun	SE
+Sandskärssund	v	58.9431	18.1743	Utö, Haninge kommun	SE
+Sandskärsviken	v	59.5545	16.5396	Västerås-Barkarö, Västerås kommun	SE
+Sandskärsviken	v	63.8292	20.6887	Sävar, Umeå kommun	SE
+Sandskärsviken	v	64.5226	21.5278	Lövånger, Skellefteå kommun	SE
+Sandskålviken	v	60.5242	13.9690	Äppelbo, Vansbro kommun	SE
+Sandslättviken	v	57.7069	13.3974	Södra Säm, Ulricehamns kommun	SE
+Sandslån	v	62.5724	17.9428	Härnösand, Härnösands kommun	SE
+Sandslån	v	64.9739	21.3511	Byske, Skellefteå kommun	SE
+Sandsmyrviken	v	63.2569	14.9010	Lit, Östersunds kommun	SE
+Sandsnäskroken	v	62.1256	16.0931	Ljusdal, Ljusdals kommun	SE
+Sandstad	v	59.5784	13.6964	Nyed, Karlstads kommun	SE
+Sandstensfjärden	v	62.5011	17.7748	Häggdånger, Härnösands kommun	SE
+Sandstuguviken	v	58.9193	16.0209	Skedevi, Finspångs kommun	SE
+Sandstuviken	v	58.8607	16.7271	Vrena, Nyköpings kommun	SE
+Sandställsviken	v	60.7713	17.2989	Hille, Gävle kommun	SE
+Sandsundet	v	56.9344	13.6478	Södra Unnaryd, Hylte kommun	SE
+Sandsundet	v	58.4599	12.6338	Vänersnäs, Vänersborgs kommun	SE
+Sandsundet	v	59.9184	15.2772	Ramsberg, Lindesbergs kommun	SE
+Sandsvedje-viken	v	62.8116	18.0941	Nora, Kramfors kommun	SE
+Sandsvik	v	58.6682	11.9566	Rännelanda, Färgelanda kommun	SE
+Sandsviken	v	57.9005	19.0527	Fårö, Gotland kommun	SE
+Sandsviken	v	59.2656	18.6539	Värmdö kommun	SE
+Sandsviken	v	61.3923	16.6868	Rengsjö, Bollnäs kommun	SE
+Sandsviken	v	62.6405	16.6267	Holm, Sundsvalls kommun	SE
+Sandsviken	v	62.7795	16.7834	Liden, Sundsvalls kommun	SE
+Sandsviken	v	62.7881	16.1566	Hällesjö, Bräcke kommun	SE
+Sandsviken	v	63.3244	16.0246	Ragunda kommun	SE
+Stor-Sandsviken	v	63.3567	19.2490	Grundsunda, Örnsköldsviks kommun	SE
+Östra Sandskärsviken	v	64.5221	21.5376	Lövånger, Skellefteå kommun	SE

@@ -1,0 +1,151 @@
++
+Svedala	T	55.5120	13.2299	Svedala kommun	SE	11796
+Svenljunga	T	57.4992	13.1268	Svenljunga kommun	SE	3592
+Sveg	T	62.0382	14.3640	Härjedalens kommun	SE	2543
+Svenstavik	T	62.7636	14.4259	Bergs kommun	SE	916
+Svensbyn	T	65.3145	21.2346	Piteå kommun	SE
+Svenshögen	T	58.1440	11.9406	Stenungsunds kommun	SE
+Svenstorp	T	56.3422	12.9291	Ängelholms kommun	SE
+Svetlanovskiy	T	60.0028	30.3305	Leningrad oblast	RU	85508
+Svetlogorsk	T	52.6329	29.7389	Homyel’ Voblasc’	BY	61812
+Svetlograd	T	45.3274	42.8562	Stavropol	RU	39727
+Svendborg	T	55.0598	10.6068	Syddanmark	DK	27300
+Svetlyy	T	54.6750	20.1347	Kaliningrad	RU	22119
+Svetogorsk	T	61.1121	28.8632	Leningrad oblast	RU	15733
+Sveti Nikole	T	41.8696	21.9527		MK	13292
+Svetlyy Yar	T	48.4745	44.7850	Volgograd	RU	13131
+Svetlyy	T	51.6737	45.6305	Saratov	RU	12222
+Svetlogorsk	T	54.9399	20.1548	Kaliningrad	RU	11000
+Svetlyy	T	50.8196	60.8507	Orenburg	RU	8976
+Svenstrup	T	56.6026	9.9436	Nordjylland	DK	8002
+Svenstrup	T	56.9723	9.8481	Nordjylland	DK	8002
+Svetlyy	T	56.9167	85.9667	Tomsk	RU	7536
+Světlá nad Sázavou	T	49.6680	15.4039	Vysocina	CZ	6394
+Svesa	T	51.9513	33.9338	Sumy oblast	UA	6186
+Svedängen	T	60.2536	24.9283	Nyland	FI	5905	Paloheinä
+Sverdlovskiy	T	55.9097	38.1498	Moskva oblast	RU	5636
+Švenčionys	T	55.1350	26.1590	Vilnius	LT	5538
+Svecha	T	58.2779	47.5123	Kirov	RU	4971
+Švenčionėliai	T	55.1616	26.0018	Vilnius	LT	4726
+Svelvik kommun	T	59.6137	10.4087	Buskerud	NO	3926	Svelvik
+Sveti Vlas	T	42.7136	27.7587	Burgas	BG	3875
+Svejbæk	T	56.1326	9.6329	Mittjylland	DK	3743
+Sven’	T	53.1822	34.5511	Brjasnk	RU	3491
+Svensson Heights	T	-24.8857	152.3318	Queensland	AU	3192
+Svetlopolyansk	T	59.4184	52.3605	Kirov	RU	3176
+Sveti Ivan Zelina	T	45.9599	16.2433	Zagreb	HR	2583
+Svebølle	T	55.6518	11.2866	Själland	DK	2186
+Svetovrachane	T	42.7826	23.3877	Sofia-Capital	BG	2172
+Šventoji	T	56.0261	21.0841	Klaipėda	LT	2000
+Sveti Anton	T	45.5258	13.8319	Urban Municipality of Koper	SI	1736
+Svederník	T	49.2653	18.6467	Žilina	SK	1733
+Svetloye	T	45.6332	34.6626	Autonoma republiken Krim	UA	1608
+Sveti Filip i Jakov	T	43.9647	15.4300	Zadar-regionen	HR	1603
+Sveio kommun	T	59.5419	5.3518	Vestland fylke	NO	1529	Sveio
+Světice	T	49.9701	14.6658	Mellersta Böhmen	CZ	1457
+Svetlogorsk	T	66.9376	88.3526	Krasnojarsk	RU	1398
+Sveta Marija	T	46.3322	16.7445	Međimurje	HR	1374
+Sveta Nedjelja	T	45.7983	15.7806	Zagreb	HR	1363
+Světlá Hora	T	50.0464	17.3994	Moravian-Silesian Region	CZ	1337
+Svelgen	T	61.7698	5.2954	Vestland fylke	NO	1207
+Svetlaya	T	46.5406	138.3313	Primorje	RU	1109
+Sveti Duh	T	46.1833	14.3333	Skofja Loka kommun	SI	1066
+Sveti Petar u Šumi	T	45.1836	13.8683	Istrien	HR	1051
+Sveti Ivan Žabno	T	45.9461	16.6133	Koprivnica-Križevci	HR	1049
+Svetlîi	T	46.0174	28.5682	Gagauzien	MD	1037
+Světlá pod Ještědem	T	50.7112	14.9859	Liberec Region	CZ	972
+Světec	T	50.5761	13.8116	Ústí nad Labem Region	CZ	941
+Sverdlov	T	41.0965	44.3984	Lori	AM	939
+Sveti Križ Začretje	T	46.0808	15.9111	Krapina-Zagorje	HR	922
+Sveaborg	T	60.1478	24.9856	Nyland	FI	900	Suomenlinna
+Šveicarija	T	55.0478	24.2647	Kaunas	LT	812
+Sveti Ðurađ	T	45.7389	18.2461	Osijek-Baranja	HR	704
+Sveržov	T	49.3348	21.1611	Prešov	SK	619
+Sveto Mitrani	T	41.3218	21.3050	Krushevo	MK	614
+Sveti Petar	T	45.2684	15.2059	Karlovac	HR	613
+Svémyslice	T	50.1459	14.6481	Mellersta Böhmen	CZ	599
+Sveta	T	41.2673	21.2724	Demir Hisar	MK	590
+Sveta Petka	T	41.9412	21.3336	Sopište	MK	590
+Sveti Ilija	T	46.2469	16.3253	Varaždin	HR	572
+Sveti Ðurđ	T	46.2844	16.6042	Varaždin	HR	556
+Sveti Petar Ludbreški	T	46.2514	16.6925	Varaždin	HR	546
+Sveti Juraj	T	44.9283	14.9219	Lika-Senj	HR	542
+Sveti Matej	T	45.9667	16.0667	Krapina-Zagorje	HR	502
+Sveti Martin na Muri	T	46.5250	16.3627	Međimurje	HR	452
+Sveti Tomaž	T	46.4835	16.0791	Municipality of Sveti Tomaž	SI	284
+Sveti Lovreč	T	45.1758	13.7419	Istrien	HR	267
+Svetvinčenat	T	45.0881	13.8836	Istrien	HR	245
+Sveti Petar Orehovec	T	46.0795	16.4543	Koprivnica-Križevci	HR	226
+Sveti Jurij	T	46.5695	16.0235	Municipality of Sveti Jurij ob Ščavnici	SI	209
+Inre Svenumyrtjärnen	s	65.1187	19.7275	Jörn, Skellefteå kommun	SE
+Lill-Svenskmyrtjärnen	s	62.3183	15.5102	Ramsjö, Ljusdals kommun	SE
+Lilla Sventjärnen	s	61.5251	15.2750	Los, Ljusdals kommun	SE
+Nedre Svedjetjärnen	s	63.7502	17.3605	Anundsjö, Örnsköldsviks kommun	SE
+Norra Svensken	s	59.9332	14.5157	Hällefors kommun	SE
+Stor-Sventjärnen	s	61.7653	14.4073	Lillhärdal, Härjedalens kommun	SE
+Stora Sventjärnen	s	61.5275	15.2925	Voxna, Ovanåkers kommun	SE
+Sveaborgstjärnen	s	61.2605	15.0288	Orsa kommun	SE
+Svedbergstjärn	s	63.6167	15.9833	Västernorrland	SE
+Svedbergstjärnen	s	62.0609	14.0403	Sveg, Härjedalens kommun	SE
+Svedbergstjärnen	s	62.2351	16.0817	Ramsjö, Ljusdals kommun	SE
+Svedbergsviken	s	63.6156	15.9796	Ramsele, Sollefteå kommun	SE
+Svedbobäcken	a	59.9648	16.3023	Västerfärnebo, Sala kommun	SE
+Svedbodbäcken	a	63.6622	14.5583	Föllinge, Krokoms kommun	SE
+Svedbosjön	s	60.2359	16.0324	Hedemora kommun	SE
+Svedbotjärnsbäcken	a	62.9778	17.4456	Ytterlännäs, Kramfors kommun	SE
+Svedbäcken	a	62.0569	14.0555	Sveg, Härjedalens kommun	SE
+Svedbäcken	a	63.3108	14.4798	Rödön, Krokoms kommun	SE
+Svedbäcken	a	63.3283	13.8661	Mattmar, Åre kommun	SE
+Svedbäckstjärnen	s	62.3551	15.4904	Haverö, Ånge kommun	SE
+Svedetjärnen	s	57.7402	12.2944	Lerum, Lerums kommun	SE
+Svedforsen	a	62.0953	13.9200	Sveg, Härjedalens kommun	SE
+Svedjasundet	s	61.2515	16.7042	Segersta, Bollnäs kommun	SE
+Svedjaån	a	61.7269	16.6261	Delsbo, Hudiksvalls kommun	SE
+Svedjebergstjärnen	s	64.0086	16.5860	Bodum, Strömsunds kommun	SE
+Svedjebodbäcken	a	62.8514	13.8480	Oviken, Bergs kommun	SE
+Svedjebäcken	a	57.7180	13.5438	Gällstad, Ulricehamns kommun	SE
+Svedjebäcken	a	60.6722	15.3334	Ål, Leksands kommun	SE
+Svedjebäcken	a	60.7489	15.4106	Bjursås, Falu kommun	SE
+Svedjebäcken	a	61.8447	16.0006	Ljusdal, Ljusdals kommun	SE
+Svedjebäcken	a	62.2001	17.1960	Njurunda, Sundsvalls kommun	SE
+Svedjebäcken	a	62.3768	15.1782	Haverö, Ånge kommun	SE
+Svedjebäcken	a	62.9806	14.9997	Brunflo, Östersunds kommun	SE
+Svedjebäcken	a	63.7191	15.4958	Hammerdal, Strömsunds kommun	SE
+Svedjebäcken	a	64.0022	19.8020	Vännäs kommun	SE
+Svedjebäcken	a	64.3056	19.1440	Degerfors, Vindelns kommun	SE
+Svedjebäcken	a	64.3455	18.4415	Lycksele kommun	SE
+Svedjebäcken	a	65.4125	21.7701	Norrfjärden, Piteå kommun	SE
+Svedjebäcken	a	66.0142	22.1551	Råneå, Luleå kommun	SE
+Svedjebäcken	a	66.1363	23.1105	Nederkalix, Kalix kommun	SE
+Svedjebäcksavan	a	64.3075	19.1549	Degerfors, Vindelns kommun	SE
+Svedjefjärden	s	63.1832	18.5110	Nätra, Örnsköldsviks kommun	SE
+Svedjeforsen	a	66.0936	22.8962	Töre, Kalix kommun	SE
+Svedjemyrbäcken	a	63.9360	16.8790	Junsele, Sollefteå kommun	SE
+Svedjemyrbäcken	a	64.8723	19.4336	Norsjö kommun	SE
+Svedjemyrtjärnen	s	65.5137	20.3267	Piteå kommun	SE
+Svedjesjön	s	63.1045	14.5190	Sunne, Östersunds kommun	SE
+Svedjesjön	s	64.0161	17.6658	Åsele kommun	SE
+Svedjesjön	s	65.1448	18.6481	Malå kommun	SE
+Svedjetjärnen	s	62.1031	16.7434	Hassela, Nordanstigs kommun	SE
+Svedjetjärnen	s	62.2120	17.3074	Njurunda, Sundsvalls kommun	SE
+Svedjetjärnen	s	62.4868	17.6507	Hässjö, Timrå kommun	SE
+Svedjetjärnen	s	62.5013	17.6396	Hässjö, Timrå kommun	SE
+Svedjetjärnen	s	62.9658	15.0147	Brunflo, Östersunds kommun	SE
+Svedjetjärnen	s	63.6719	17.3977	Anundsjö, Örnsköldsviks kommun	SE
+Svedjetjärnen	s	65.2606	19.1151	Malå kommun	SE
+Svedjeån	a	60.2244	16.1998	Grytnäs, Avesta kommun	SE
+Svedjeån	a	62.9725	18.1763	Ullånger, Kramfors kommun	SE
+Svedjeån	a	63.0046	17.6817	Ytterlännäs, Kramfors kommun	SE
+Svedmyrbäcken	a	60.8470	13.7630	Malung, Malung-Sälens kommun	SE
+Svedsjön	s	58.0437	14.0186	Härja, Tidaholms kommun	SE
+Svedskalltjärnen	s	64.5136	19.6282	Degerfors, Vindelns kommun	SE
+Svedstjärnen	s	60.6116	13.9897	Malung, Malung-Sälens kommun	SE
+Svedstjärnen	s	60.6784	15.8569	Svärdsjö, Falu kommun	SE
+Svedstjärnen	s	61.7640	16.5147	Delsbo, Hudiksvalls kommun	SE
+Svedsängesbäcken	a	61.9397	15.8200	Ljusdal, Ljusdals kommun	SE
+Svedtjärnen	s	61.5409	16.9976	Enånger, Hudiksvalls kommun	SE
+Svedtjärnen	s	61.8997	17.1398	Harmånger, Nordanstigs kommun	SE
+Svedtjärnen	s	64.3097	14.9772	Ström, Strömsunds kommun	SE
+Svedubäcken	a	62.5052	13.4596	Hede, Härjedalens kommun	SE
+Svedubäcken	a	64.6440	20.7805	Skellefteå kommun	SE
+Sveduåsbäck	a	61.2223	13.9384	Älvdalen, Älvdalens kommun	SE

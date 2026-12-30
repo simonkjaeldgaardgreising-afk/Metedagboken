@@ -1,0 +1,131 @@
+Matkabäcken	a	66.3296	23.2441	Hietaniemi, Övertorneå kommun	SE
+Matkajärvi	s	68.1233	23.0933	Karesuando, Kiruna kommun	SE
+Matkakoski	a	66.1485	23.9273	Karl Gustav, Haparanda kommun	SE
+Matkakoski	s	68.3828	21.5683	Karesuando, Kiruna kommun	SE
+Matkaoja	a	66.3294	23.2431	Hietaniemi, Övertorneå kommun	SE
+Matkrabban	s	57.6210	16.4561	Hjorted, Västerviks kommun	SE
+Matkullen	s	59.6862	15.5778	Västra Skedvi, Köpings kommun	SE
+Matkuskoski	a	67.4959	23.4046	Pajala kommun	SE
+Matkuskoski	s	67.4971	23.3723	Pajala kommun	SE
+Matka-aavanlammit	s	66.9574	27.3997	Itä-Lappi, Lappland	FI
+Matka-aavanlampi	s	66.9691	27.3909	Itä-Lappi, Lappland	FI
+Matkajoki	a	65.9818	29.1428	Koillismaa, Norra Österbotten	FI
+Matkajoki	a	66.5511	27.0702	Itä-Lappi, Lappland	FI
+Matkajärvenoja	a	64.8399	24.9670	Raahe, Norra Österbotten	FI
+Matkajärvi	s	61.5319	23.9905	Tampere, Birkaland	FI
+Matkajärvi	s	64.6732	26.4467	Oulunkaari, Norra Österbotten	FI
+Matkajärvi	s	64.8842	26.0305	Oulu, Norra Österbotten	FI
+Matkajärvi	s	66.1812	26.4408	Rovaniemi, Lappland	FI
+Matkajärvi	s	66.4972	27.9928	Lappland	FI
+Matkajärvi	s	66.5759	26.9943	Itä-Lappi, Lappland	FI
+Matkakoski	a	64.7582	27.0374	Norra Österbotten	FI
+Matkalahti	s	62.6791	30.0529	Joensuu, Norra Karelen	FI
+Matkalammit	s	63.0836	31.3253		FI
+Matkalammit	s	63.0843	30.9937	Joensuu, Norra Karelen	FI
+Matkalammit	s	64.6230	27.9676	Kehys-Kainuu, Kajanaland	FI
+Matkalammit	s	65.0206	27.7977	Kehys-Kainuu, Kajanaland	FI
+Matkalampi	s	62.0344	30.4396	Keski-Karjala, Norra Karelen	FI
+Matkalampi	s	62.3927	30.0145	Joensuu, Norra Karelen	FI
+Matkalampi	s	62.6285	29.4877	Joensuu, Norra Karelen	FI
+Matkalampi	s	62.6724	29.1542	Joensuu, Norra Karelen	FI
+Matkalampi	s	63.1559	29.4614	Joensuu, Norra Karelen	FI
+Matkalampi	s	64.2662	28.0580	Kajaani, Kajanaland	FI
+Matkalampi	s	64.5324	28.6332	Kajaani, Kajanaland	FI
+Matkalampi	s	64.6065	27.2653	Norra Österbotten	FI
+Matkalampi	s	64.7137	26.2245	Oulu, Norra Österbotten	FI
+Matkalampi	s	64.7179	26.2347	Oulu, Norra Österbotten	FI
+Matkalampi	s	64.7513	29.5540	Kehys-Kainuu, Kajanaland	FI
+Matkalampi	s	64.8186	28.1735	Kehys-Kainuu, Kajanaland	FI
+Matkalampi	s	64.8273	26.6116	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	64.9399	25.8414	Oulu, Norra Österbotten	FI
+Matkalampi	s	65.1829	29.0111	Kehys-Kainuu, Kajanaland	FI
+Matkalampi	s	65.2188	26.4177	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	65.3206	26.5896	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	65.3699	26.8447	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	65.4544	26.6301	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	65.4613	27.3995	Oulunkaari, Norra Österbotten	FI
+Matkalampi	s	65.7054	29.2786	Koillismaa, Norra Österbotten	FI
+Matkalampi	s	65.7716	29.3389	Koillismaa, Norra Österbotten	FI
+Matkalampi	s	65.9409	28.2556	Itä-Lappi, Lappland	FI
+Matkalampi	s	66.2094	28.0407	Itä-Lappi, Lappland	FI
+Matkalampi	s	66.5407	27.2528	Itä-Lappi, Lappland	FI
+Matkalampi	s	66.5606	26.0002	Rovaniemi, Lappland	FI
+Matkalampi	s	66.5769	26.9842	Itä-Lappi, Lappland	FI
+Matkankoski	a	61.9246	21.9803	Pohjois-Satakunta, Satakunta	FI
+Matkaoja	a	65.2206	26.4033	Oulunkaari, Norra Österbotten	FI
+Matkaoja	a	65.4465	27.4092	Oulunkaari, Norra Österbotten	FI
+Matkaoja	a	66.4987	27.9096	Itä-Lappi, Lappland	FI
+Matkapuro	a	64.8135	28.1968	Kehys-Kainuu, Kajanaland	FI
+Matkapuro	a	65.7727	29.3260	Koillismaa, Norra Österbotten	FI
+Matkareenlampi	s	65.5247	29.3439	Koillismaa, Norra Österbotten	FI
+Matkari	s	61.1393	25.0755	Hämeenlinna, Egentliga Tavastland	FI
+Matkaselkä	s	66.0404	28.3464	Itä-Lappi, Lappland	FI
+Matkaselänlammit	s	66.4718	28.0176	Itä-Lappi, Lappland	FI
+Matkatjoki	a	68.8569	26.6727	Pohjois-Lappi, Lappland	FI
+Matkauomanoja	a	66.4925	28.0094	Itä-Lappi, Lappland	FI
+Matkijärvi	s	61.2931	24.6749	Tampere, Birkaland	FI
+Matkista	s	60.9822	8.7732	Vestre Slidre, Innlandet fylke	NO
+Matkleppbekken	a	59.5949	8.7676	Hjartdal, Telemark fylke	NO
+Matko-oja	a	64.2460	24.9883	Ylivieska, Norra Österbotten	FI
+Matkolammi	s	61.0183	24.5393	Hämeenlinna, Egentliga Tavastland	FI
+Matkolampi	s	60.9499	28.1520	Lappeenranta, Södra Karelen	FI
+Matkolampi	s	61.3664	29.1201	Imatra, Södra Karelen	FI
+Matkolampi	s	61.5463	28.8317	Savonlinna, Södra Savolax	FI
+Matkolampi	s	63.5672	28.0039	Ylä-Savo, Landskapet Norra Savolax	FI
+Matkonjoki	a	62.0735	29.2423	Savonlinna, Södra Savolax	FI
+Matkonjärvi	s	62.0755	29.2187	Savonlinna, Södra Savolax	FI
+Matkonlampi	s	61.5303	29.1789	Imatra, Södra Karelen	FI
+Matkonlampi	s	61.7919	29.5893	Savonlinna, Södra Savolax	FI
+Matkoslampi	s	61.2882	26.8443	Mikkeli, Södra Savolax	FI
+Matkovitsa	a	42.5913	22.7233	Pernik	BG
+Matkroktjørna	s	65.1406	12.6111	Bindal, Nordland fylke	NO
+Matkråbekken	a	65.3809	12.5981	Brønnøy, Nordland fylke	NO
+Matkuksenpuro	a	64.6066	28.0601	Kajaani, Kajanaland	FI
+Matkules Dīķis	s	56.9811	22.5956	Matkules pagasts, Tukums Municipality	LV
+Matkunjärvi	s	60.9899	23.5031	Forssa, Egentliga Tavastland	FI
+Matkunlammi	s	60.5351	24.7110	Nyland	FI
+Matkunoja	a	60.4954	24.7694	Nyland	FI
+Matkus	s	61.9837	25.9993	Joutsa, Mellersta Finland	FI
+Matkus	s	62.4191	27.3276	Pieksämäki, Södra Savolax	FI
+Matkus	s	62.8183	27.6028	Kuopio, Landskapet Norra Savolax	FI
+Matkus	s	62.8326	27.5814	Kuopio, Landskapet Norra Savolax	FI
+Matkusjoki	a	61.0353	22.6778	Satakunta	FI
+Matkusjoki	a	61.4528	27.2777	Mikkeli, Södra Savolax	FI
+Matkusjoki	a	63.3389	24.9189	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Matkusjoki	a	63.5480	27.4768	Landskapet Norra Savolax	FI
+Matkusjoki	a	63.6586	28.8018	Pielisen Karjala, Norra Karelen	FI
+Matkusjärvi	s	61.7182	25.0742	Tampere, Birkaland	FI
+Matkuslammi	s	61.7257	22.3149	Pori, Satakunta	FI
+Matkuslammi	s	61.8057	21.9921	Pohjois-Satakunta, Satakunta	FI
+Matkuslammit	s	62.5812	23.6958	Kuusiokunnat, Södra Österbotten	FI
+Matkuslampi	s	60.9148	26.5116	Päijänne-Tavastland	FI
+Matkuslampi	s	61.1800	26.3880	Kouvola, Kymmenedalen	FI
+Matkuslampi	s	61.3044	25.8931	Lahti, Päijänne-Tavastland	FI
+Matkuslampi	s	61.4935	27.8386	Mikkeli, Södra Savolax	FI
+Matkuslampi	s	61.5770	26.7676	Mikkeli, Södra Savolax	FI
+Matkuslampi	s	61.6219	28.0090	Mikkeli, Södra Savolax	FI
+Matkuslampi	s	62.0051	26.3695	Joutsa, Mellersta Finland	FI
+Matkuslampi	s	62.2874	27.6246	Pieksämäki, Södra Savolax	FI
+Matkuslampi	s	62.4731	27.9774	Varkaus, Landskapet Norra Savolax	FI
+Matkuslampi	s	62.4919	26.5862	Sisä-Savo, Landskapet Norra Savolax	FI
+Matkuslampi	s	62.5198	27.8706	Varkaus, Landskapet Norra Savolax	FI
+Matkuslampi	s	62.9305	25.7176	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Matkuslampi	s	63.9974	29.2505	Kehys-Kainuu, Kajanaland	FI
+Matkuslampi	s	64.5686	25.3981	Raahe, Norra Österbotten	FI
+Matkuspuro	a	62.4158	27.3469	Pieksämäki, Södra Savolax	FI
+Matkutjärvi	s	61.7552	25.8118	Joutsa, Mellersta Finland	FI
+Matkói Tó	s	46.8000	19.6833	Bács-Kiskun	HU
+Matkajärvi	o	66.3145	23.3177	Hietaniemi, Övertorneå kommun	SE
+Matkull	o	57.0868	14.6365	Berg, Växjö kommun	SE
+Matkaniva	o	64.2406	25.0125	Ylivieska, Norra Österbotten	FI
+Matkantaka	o	61.2080	24.4410	Hämeenlinna, Egentliga Tavastland	FI
+Matko	o	62.0917	29.1998	Savonlinna, Södra Savolax	FI
+Matkolampi	o	61.6833	29.5667	Imatra, Södra Karelen	FI
+Matkonmäki	o	61.6882	29.5242	Savonlinna, Södra Savolax	FI
+Matkonvaara	o	61.6970	29.5619	Imatra, Södra Karelen	FI
+Matku	o	60.9616	23.5074	Forssa, Egentliga Tavastland	FI
+Matkus	o	62.8230	27.5966	Kuopio, Landskapet Norra Savolax	FI
+Matkusjoki	o	61.0390	22.6427	Pori, Satakunta	FI
+Matkusjoki	o	63.3305	24.8629	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Mätkistö	o	60.6955	26.1215	Lahti, Päijänne-Tavastland	FI
+Matkakoski	v	68.3829	21.5685	Karesuando, Kiruna kommun	SE

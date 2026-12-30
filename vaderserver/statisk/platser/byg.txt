@@ -1,0 +1,450 @@
+Bygdeå	T	64.0597	20.8621	Robertsfors kommun	SE	512
+Bygdsiljum	T	64.3511	20.5103	Skellefteå kommun	SE
+Bygland	T	58.8285	7.7962	Agder fylke	NO
+Bygdefjärden	s	64.0352	20.9411	Bygdeå, Robertsfors kommun	SE
+Bygdeträsket	s	64.3735	20.4529	Burträsk, Skellefteå kommun	SE
+Bygdeträsket	s	64.4046	20.4614	Burträsk, Skellefteå kommun	SE
+Bygdvattenbäcken	a	64.3770	15.2525	Alanäs, Strömsunds kommun	SE
+Bygdvattentjärnen	s	64.3818	15.2255	Alanäs, Strömsunds kommun	SE
+Bygdvattnet	s	64.3866	15.2061	Alanäs, Strömsunds kommun	SE
+Byggagölen	s	57.0617	15.6278	Älghult, Uppvidinge kommun	SE
+Byggbäcken	a	59.5122	14.6657	Grythyttan, Hällefors kommun	SE
+Byggdomsfäbodtjärnen	s	63.3801	18.9142	Arnäs, Örnsköldsviks kommun	SE
+Byggebäcken	a	57.2680	15.0957	Korsberga, Vetlanda kommun	SE
+Byggebäcken	a	59.0012	15.5582	Asker, Örebro kommun	SE
+Byggebäcken	a	61.6447	13.1359	Särna, Älvdalens kommun	SE
+Byggegölen	s	57.2642	15.1014	Korsberga, Vetlanda kommun	SE
+Byggegölen	s	57.3430	14.8360	Fröderyd, Vetlanda kommun	SE
+Byggegölen	s	58.0852	15.5897	Västra Eneby, Kinda kommun	SE
+Byggesbäcken	a	61.7675	15.4726	Färila, Ljusdals kommun	SE
+Byggeshån	s	62.4163	13.0396	Hede, Härjedalens kommun	SE
+Byggesjön	s	57.1410	14.2387	Gällaryd, Värnamo kommun	SE
+Byggestjärnen	s	57.2936	12.9279	Mjöbäck, Svenljunga kommun	SE
+Byggestjärnen	s	62.7313	15.4883	Bräcke kommun	SE
+Byggestjärnen	s	62.8854	14.8800	Bodsjö, Bräcke kommun	SE
+Byggetjärnen	s	65.8876	22.0441	Råneå, Luleå kommun	SE
+Byggflyet	s	59.7203	14.6557	Grythyttan, Hällefors kommun	SE
+Byggningan	a	61.7800	12.8132	Idre, Älvdalens kommun	SE
+Byggningan	s	61.7745	12.8829	Särna, Älvdalens kommun	SE
+Byggningbäcken	a	61.7857	12.6679	Idre, Älvdalens kommun	SE
+Byggningsbäcken	a	60.6321	15.8495	Sundborn, Falu kommun	SE
+Byggningsjön	s	61.7740	12.7067	Idre, Älvdalens kommun	SE
+Byggningstjärnen	s	62.4198	15.6690	Borgsjö, Ånge kommun	SE
+Byggvattensjöbäcken	a	62.5063	16.6015	Stöde, Sundsvalls kommun	SE
+Byggvattensjön	s	62.5172	16.5703	Stöde, Sundsvalls kommun	SE
+Byggölen	s	58.1161	15.5630	Tjärstad, Kinda kommun	SE
+Byglingarna	s	61.1112	15.3157	Ore, Rättviks kommun	SE
+Lilla Bygölen	s	58.7841	15.3234	Godegård, Motala kommun	SE
+Stora Bygdeträsket	s	64.4167	20.4667	Västerbotten	SE
+Stora Bygölen	s	58.7840	15.3302	Godegård, Motala kommun	SE
+Bygdatjørni	s	60.8696	6.5171	Voss, Vestland fylke	NO
+Bygdin	s	61.3500	8.6000	Vang, Innlandet fylke	NO
+Bygdin	s	61.3623	8.3815	Vang, Innlandet fylke	NO
+Byggesbekken	a	64.5007	13.9195	Lierne, Trøndelag fylke	NO
+Byggstaultjørni	s	59.4073	8.3617	Kviteseid, Telemark fylke	NO
+Bygholm Å	a	55.8545	9.8610	Mittjylland	DK
+Byglandsfjorden	s	58.8011	7.7807	Bygland, Agder fylke	NO
+Bygningsbekken	a	68.7356	18.1342	Bardu, Troms fylke	NO
+Bygningselva	a	62.5948	7.2385	Rauma, Møre og Romsdal	NO
+Bygd	o	58.8195	17.3275	Bälinge, Nyköpings kommun	SE
+Bygdens	o	60.3952	15.0130	Gagnef, Gagnefs kommun	SE
+Bygdenäs	o	63.8467	20.6475	Sävar, Umeå kommun	SE
+Bygdeträsk	o	64.4198	20.5493	Burträsk, Skellefteå kommun	SE
+Bygdeträskliden	o	64.4474	20.5633	Burträsk, Skellefteå kommun	SE
+Bygdeåborg	o	64.0609	20.8549	Bygdeå, Robertsfors kommun	SE
+Bygdom	o	63.3500	18.8667	Örnsköldsviks kommun	SE
+Bygdslätten	o	58.8903	16.3198	Björkvik, Katrineholms kommun	SE
+Bygdås	o	57.6388	15.3671	Ingatorp, Eksjö kommun	SE
+Byggars	o	62.0990	16.6811	Hassela, Nordanstigs kommun	SE
+Byggdom	o	63.3472	18.8745	Arnäs, Örnsköldsviks kommun	SE
+Byggdomsfäbodarna	o	63.3796	18.9219	Arnäs, Örnsköldsviks kommun	SE
+Byggeback	o	59.4772	17.0828	Aspö, Strängnäs kommun	SE
+Byggebacken	o	58.8528	17.0148	Runtuna, Nyköpings kommun	SE
+Byggemon	o	58.6597	14.4836	Undenäs, Karlsborgs kommun	SE
+Byggena	o	59.5484	17.0132	Enköpings-Näs, Enköpings kommun	SE
+Byggens	o	60.9188	16.0909	Svartnäs, Falu kommun	SE
+Byggerud	o	59.0092	12.3217	Laxarby, Bengtsfors kommun	SE
+Byggerud	o	59.0566	12.4969	Edsleskog, Åmåls kommun	SE
+Bygges	o	61.3282	16.0676	Alfta, Ovanåkers kommun	SE
+Bygges	o	61.3410	16.1988	Bollnäs kommun	SE
+Bygges	o	61.5288	16.4664	Arbrå, Bollnäs kommun	SE
+Bygges	o	61.5750	16.0186	Järvsö, Ljusdals kommun	SE
+Bygges	o	61.6776	15.2313	Los, Ljusdals kommun	SE
+Byggestorpet	o	56.4343	14.2472	Örkened, Osby kommun	SE
+Bygget	o	55.4719	13.3010	Anderslöv, Trelleborgs kommun	SE
+Bygget	o	55.7553	13.9988	Andrarum, Tomelilla kommun	SE
+Bygget	o	56.0754	13.6795	Brönnestad, Hässleholms kommun	SE
+Bygget	o	56.1481	13.5099	Västra Torup, Hässleholms kommun	SE
+Bygget	o	56.3556	13.8012	Verum, Hässleholms kommun	SE
+Bygget	o	56.3706	15.1665	Backaryd, Ronneby kommun	SE
+Bygget	o	56.4845	13.4956	Markaryd, Markaryds kommun	SE
+Bygget	o	56.4916	13.5608	Markaryd, Markaryds kommun	SE
+Bygget	o	56.4994	14.4639	Härlunda, Älmhults kommun	SE
+Bygget	o	56.5202	13.6790	Traryd, Markaryds kommun	SE
+Bygget	o	56.5444	13.6155	Hinneryd, Markaryds kommun	SE
+Bygget	o	56.5658	13.5638	Hinneryd, Markaryds kommun	SE
+Bygget	o	56.5824	13.4747	Hinneryd, Markaryds kommun	SE
+Bygget	o	56.6320	15.2380	Linneryd, Tingsryds kommun	SE
+Bygget	o	56.6351	14.2906	Virestad, Älmhults kommun	SE
+Bygget	o	56.6391	13.5874	Hinneryd, Markaryds kommun	SE
+Bygget	o	56.6517	14.0351	Pjätteryd, Älmhults kommun	SE
+Bygget	o	56.6594	13.4838	Torpa, Ljungby kommun	SE
+Bygget	o	56.6835	13.6480	Torpa, Ljungby kommun	SE
+Bygget	o	56.6837	13.9590	Södra Ljunga, Ljungby kommun	SE
+Bygget	o	56.6904	13.1163	Tönnersjö, Halmstads kommun	SE
+Bygget	o	56.7069	14.1089	Agunnaryd, Ljungby kommun	SE
+Bygget	o	56.7201	12.8122	Vapnö, Halmstads kommun	SE
+Bygget	o	56.7284	14.3667	Virestad, Älmhults kommun	SE
+Bygget	o	56.7360	14.8321	Tävelsås, Växjö kommun	SE
+Bygget	o	56.7697	13.8226	Annerstad, Ljungby kommun	SE
+Bygget	o	56.7755	13.9040	Kånna, Ljungby kommun	SE
+Bygget	o	56.7966	13.8377	Angelstad, Ljungby kommun	SE
+Bygget	o	56.8098	13.2754	Breared, Halmstads kommun	SE
+Bygget	o	56.8185	14.5963	Öja, Växjö kommun	SE
+Bygget	o	56.8195	13.9939	Ljungby kommun	SE
+Bygget	o	56.8516	14.6129	Öja, Växjö kommun	SE
+Bygget	o	56.8966	14.7113	Bergunda, Växjö kommun	SE
+Bygget	o	56.9136	14.3582	Hjortsberga, Alvesta kommun	SE
+Bygget	o	56.9260	13.9187	Berga, Ljungby kommun	SE
+Bygget	o	56.9308	14.4429	Hjortsberga, Alvesta kommun	SE
+Bygget	o	56.9322	14.0002	Berga, Ljungby kommun	SE
+Bygget	o	56.9632	14.2955	Rydaholm, Värnamo kommun	SE
+Bygget	o	56.9828	15.8284	Älghult, Uppvidinge kommun	SE
+Bygget	o	57.0021	13.4964	Södra Unnaryd, Hylte kommun	SE
+Bygget	o	57.0050	13.5379	Södra Unnaryd, Hylte kommun	SE
+Bygget	o	57.0195	15.2415	Granhult, Uppvidinge kommun	SE
+Bygget	o	57.0474	14.2666	Rydaholm, Värnamo kommun	SE
+Bygget	o	57.0550	14.6400	Ör, Växjö kommun	SE
+Bygget	o	57.0724	13.6768	Ås, Gislaveds kommun	SE
+Bygget	o	57.0851	14.4057	Slätthög, Alvesta kommun	SE
+Bygget	o	57.0867	13.5566	Kållerstad, Gislaveds kommun	SE
+Bygget	o	57.0965	13.9855	Hånger, Värnamo kommun	SE
+Bygget	o	57.1207	12.8268	Gällared, Falkenbergs kommun	SE
+Bygget	o	57.1443	14.2339	Gällaryd, Värnamo kommun	SE
+Bygget	o	57.1491	14.1402	Voxtorp, Värnamo kommun	SE
+Bygget	o	57.1758	14.0893	Värnamo kommun	SE
+Bygget	o	57.1906	13.4293	Villstad, Gislaveds kommun	SE
+Bygget	o	57.2154	16.0939	Högsby kommun	SE
+Bygget	o	57.2208	13.9792	Värnamo kommun	SE
+Bygget	o	57.2264	14.1598	Fryele, Värnamo kommun	SE
+Bygget	o	57.2412	14.7517	Hultsjö, Sävsjö kommun	SE
+Bygget	o	57.2557	13.6624	Anderstorp, Gislaveds kommun	SE
+Bygget	o	57.2644	15.0954	Korsberga, Vetlanda kommun	SE
+Bygget	o	57.2743	14.4230	Nydala, Värnamo kommun	SE
+Bygget	o	57.2917	12.9257	Mjöbäck, Svenljunga kommun	SE
+Bygget	o	57.3302	15.9370	Mörlunda, Hultsfreds kommun	SE
+Bygget	o	57.3456	12.9952	Östra Frölunda, Svenljunga kommun	SE
+Bygget	o	57.3709	16.0321	Mörlunda, Hultsfreds kommun	SE
+Bygget	o	57.3744	15.8400	Målilla, Hultsfreds kommun	SE
+Bygget	o	57.3877	13.3436	Sjötofta, Tranemo kommun	SE
+Bygget	o	57.3991	12.9582	Holsljunga, Svenljunga kommun	SE
+Bygget	o	57.4197	13.8451	Åsenhöga, Gnosjö kommun	SE
+Bygget	o	57.4326	13.9408	Åker, Vaggeryds kommun	SE
+Bygget	o	57.4466	16.5286	Misterhult, Oskarshamns kommun	SE
+Bygget	o	57.4482	14.6529	Norra Ljunga, Sävsjö kommun	SE
+Bygget	o	57.4590	14.0579	Tofteryd, Vaggeryds kommun	SE
+Bygget	o	57.4650	12.6584	Skene, Marks kommun	SE
+Bygget	o	57.4915	15.8118	Målilla, Hultsfreds kommun	SE
+Bygget	o	57.5047	14.3722	Svenarum, Vaggeryds kommun	SE
+Bygget	o	57.5079	12.9759	Redslared, Svenljunga kommun	SE
+Bygget	o	57.5142	13.8086	Valdshult, Gislaveds kommun	SE
+Bygget	o	57.5309	13.1131	Ullasjö, Svenljunga kommun	SE
+Bygget	o	57.5359	15.8303	Vimmerby kommun	SE
+Bygget	o	57.5482	13.5037	Nittorp, Tranemo kommun	SE
+Bygget	o	57.6188	14.2196	Ödestugu, Jönköpings kommun	SE
+Bygget	o	57.6276	16.0381	Frödinge, Vimmerby kommun	SE
+Bygget	o	57.6300	13.7987	Mulseryd, Jönköpings kommun	SE
+Bygget	o	57.6510	16.0397	Frödinge, Vimmerby kommun	SE
+Bygget	o	57.6748	14.6087	Barkeryd, Nässjö kommun	SE
+Bygget	o	57.6990	14.7464	Norra Solberga, Nässjö kommun	SE
+Bygget	o	57.7038	13.7626	Mulseryd, Jönköpings kommun	SE
+Bygget	o	57.7106	14.8531	Norra Solberga, Nässjö kommun	SE
+Bygget	o	57.7148	14.6915	Nässjö kommun	SE
+Bygget	o	57.7215	14.4169	Öggestorp, Jönköpings kommun	SE
+Bygget	o	57.7422	14.4202	Lekeryd, Jönköpings kommun	SE
+Bygget	o	57.7504	14.8504	Flisby, Nässjö kommun	SE
+Bygget	o	57.7636	14.7672	Flisby, Nässjö kommun	SE
+Bygget	o	57.7906	16.4494	Törnsfall, Västerviks kommun	SE
+Bygget	o	57.8215	16.4193	Törnsfall, Västerviks kommun	SE
+Bygget	o	57.8444	14.6402	Bälaryd, Aneby kommun	SE
+Bygget	o	57.8498	14.0299	Bankeryd, Jönköpings kommun	SE
+Bygget	o	57.8606	14.7039	Lommaryd, Aneby kommun	SE
+Bygget	o	57.8632	16.0479	Locknevi, Vimmerby kommun	SE
+Bygget	o	57.9008	14.9894	Marbäck, Aneby kommun	SE
+Bygget	o	57.9203	16.4259	Lofta, Västerviks kommun	SE
+Bygget	o	57.9216	15.9689	Hycklinge, Kinda kommun	SE
+Bygget	o	57.9266	16.0732	Odensvi, Västerviks kommun	SE
+Bygget	o	57.9545	15.9853	Hycklinge, Kinda kommun	SE
+Bygget	o	57.9578	14.7589	Linderås, Tranås kommun	SE
+Bygget	o	57.9648	14.9076	Säby, Tranås kommun	SE
+Bygget	o	57.9659	15.0457	Torpa, Ydre kommun	SE
+Bygget	o	57.9669	16.0359	Hycklinge, Kinda kommun	SE
+Bygget	o	57.9784	14.7110	Adelöv, Tranås kommun	SE
+Bygget	o	57.9824	16.4833	Västra Ed, Västerviks kommun	SE
+Bygget	o	58.0281	13.4519	Brismene, Falköpings kommun	SE
+Bygget	o	58.0306	16.6763	Östra Ed, Valdemarsviks kommun	SE
+Bygget	o	58.0332	16.2245	Överum, Västerviks kommun	SE
+Bygget	o	58.0460	14.8299	Säby, Tranås kommun	SE
+Bygget	o	58.0597	15.8319	Oppeby, Kinda kommun	SE
+Bygget	o	58.0896	15.5742	Västra Eneby, Kinda kommun	SE
+Bygget	o	58.1005	14.8715	Trehörna, Ödeshögs kommun	SE
+Bygget	o	58.1076	15.8643	Kättilstad, Kinda kommun	SE
+Bygget	o	58.1089	16.7709	Gryt, Valdemarsviks kommun	SE
+Bygget	o	58.1139	14.1706	Brandstorp, Habo kommun	SE
+Bygget	o	58.1250	14.9236	Säby, Tranås kommun	SE
+Bygget	o	58.1381	14.8404	Trehörna, Ödeshögs kommun	SE
+Bygget	o	58.1477	15.2046	Åsbo, Boxholms kommun	SE
+Bygget	o	58.1717	15.5755	Tjärstad, Kinda kommun	SE
+Bygget	o	58.1780	16.6813	Gryt, Valdemarsviks kommun	SE
+Bygget	o	58.1870	14.9612	Rinna, Boxholms kommun	SE
+Bygget	o	58.1958	15.1574	Åsbo, Boxholms kommun	SE
+Bygget	o	58.1970	13.8512	Acklinga, Tidaholms kommun	SE
+Bygget	o	58.1993	15.8894	Åtvid, Åtvidabergs kommun	SE
+Bygget	o	58.2133	15.5760	Vårdnäs, Linköpings kommun	SE
+Bygget	o	58.2141	14.1135	Fröjered, Tidaholms kommun	SE
+Bygget	o	58.2309	16.6121	Ringarum, Valdemarsviks kommun	SE
+Bygget	o	58.2319	15.2081	Åsbo, Boxholms kommun	SE
+Bygget	o	58.2495	14.9691	Ekeby, Boxholms kommun	SE
+Bygget	o	58.2552	16.5162	Ringarum, Valdemarsviks kommun	SE
+Bygget	o	58.2585	15.0225	Ekeby, Boxholms kommun	SE
+Bygget	o	58.2941	16.3876	Ringarum, Valdemarsviks kommun	SE
+Bygget	o	58.3004	16.4724	Ringarum, Valdemarsviks kommun	SE
+Bygget	o	58.3009	16.8569	Sankt Anna, Söderköpings kommun	SE
+Bygget	o	58.3186	16.3908	Ringarum, Valdemarsviks kommun	SE
+Bygget	o	58.3414	15.6169	Skeda, Linköpings kommun	SE
+Bygget	o	58.3480	15.9852	Björsäter, Åtvidabergs kommun	SE
+Bygget	o	58.3612	16.1102	Östra Ryd, Söderköpings kommun	SE
+Bygget	o	58.3780	16.4606	Mogata, Söderköpings kommun	SE
+Bygget	o	58.4151	16.1606	Östra Ryd, Söderköpings kommun	SE
+Bygget	o	58.4414	14.8426	Örberga, Vadstena kommun	SE
+Bygget	o	58.4637	13.6124	Istrum, Skara kommun	SE
+Bygget	o	58.4866	16.7263	Häradshammar, Norrköpings kommun	SE
+Bygget	o	58.5065	15.4151	Ljung, Linköpings kommun	SE
+Bygget	o	58.5160	16.2809	Norrköping, Norrköpings kommun	SE
+Bygget	o	58.5257	15.4079	Ljung, Linköpings kommun	SE
+Bygget	o	58.5403	14.4484	Undenäs, Karlsborgs kommun	SE
+Bygget	o	58.5410	15.3206	Brunneby, Motala kommun	SE
+Bygget	o	58.5540	15.5856	Stjärnorp, Linköpings kommun	SE
+Bygget	o	58.5582	14.4001	Mölltorp, Karlsborgs kommun	SE
+Bygget	o	58.5851	14.4700	Undenäs, Karlsborgs kommun	SE
+Bygget	o	58.5853	15.9091	Kullerstad, Norrköpings kommun	SE
+Bygget	o	58.5863	15.1843	Kristberg, Motala kommun	SE
+Bygget	o	58.5928	14.3424	Undenäs, Karlsborgs kommun	SE
+Bygget	o	58.6208	14.3148	Undenäs, Karlsborgs kommun	SE
+Bygget	o	58.6386	11.9497	Högsäter, Färgelanda kommun	SE
+Bygget	o	58.6411	11.9779	Högsäter, Färgelanda kommun	SE
+Bygget	o	58.6417	16.9332	Tunaberg, Nyköpings kommun	SE
+Bygget	o	58.6741	15.3122	Tjällmo, Motala kommun	SE
+Bygget	o	58.6836	15.4066	Tjällmo, Motala kommun	SE
+Bygget	o	58.6958	12.0107	Rännelanda, Färgelanda kommun	SE
+Bygget	o	58.7158	15.6764	Hällestad, Finspångs kommun	SE
+Bygget	o	58.7215	14.1988	Fredsberg, Töreboda kommun	SE
+Bygget	o	58.7776	13.9135	Berga, Mariestads kommun	SE
+Bygget	o	58.8110	16.7334	Stigtomta, Nyköpings kommun	SE
+Bygget	o	58.8147	16.9445	Helgona, Nyköpings kommun	SE
+Bygget	o	58.8458	15.5547	Hällestad, Finspångs kommun	SE
+Bygget	o	58.8500	15.2660	Godegård, Motala kommun	SE
+Bygget	o	58.8517	14.8542	Askersund, Askersunds kommun	SE
+Bygget	o	58.8564	14.0080	Lyrestad, Mariestads kommun	SE
+Bygget	o	58.8889	15.7196	Regna, Finspångs kommun	SE
+Bygget	o	58.8926	17.5157	Trosa-Vagnhärad, Trosa kommun	SE
+Bygget	o	58.8968	15.6619	Regna, Finspångs kommun	SE
+Bygget	o	58.9042	16.5907	Bettna, Flens kommun	SE
+Bygget	o	58.9075	16.9574	Lid, Nyköpings kommun	SE
+Bygget	o	58.9527	16.3776	Stora Malm, Katrineholms kommun	SE
+Bygget	o	58.9571	17.3799	Torsåker, Gnesta kommun	SE
+Bygget	o	58.9613	16.3204	Stora Malm, Katrineholms kommun	SE
+Bygget	o	58.9753	16.6000	Vadsbro, Flens kommun	SE
+Bygget	o	58.9843	16.3649	Stora Malm, Katrineholms kommun	SE
+Bygget	o	58.9866	14.8070	Viby, Hallsbergs kommun	SE
+Bygget	o	58.9896	15.0927	Lerbäck, Askersunds kommun	SE
+Bygget	o	59.0028	16.8264	Årdala, Flens kommun	SE
+Bygget	o	59.0188	16.5727	Flen, Flens kommun	SE
+Bygget	o	59.0194	13.2073	Ölserud, Säffle kommun	SE
+Bygget	o	59.0244	16.3234	Sköldinge, Katrineholms kommun	SE
+Bygget	o	59.0317	17.1772	Björnlunda, Gnesta kommun	SE
+Bygget	o	59.0452	15.1186	Hallsberg, Hallsbergs kommun	SE
+Bygget	o	59.0463	12.2220	Ärtemark, Bengtsfors kommun	SE
+Bygget	o	59.0513	16.6786	Flen, Flens kommun	SE
+Bygget	o	59.0619	17.0012	Gryt, Gnesta kommun	SE
+Bygget	o	59.0943	16.8406	Hyltinge, Flens kommun	SE
+Bygget	o	59.1101	15.9941	Österåker, Vingåkers kommun	SE
+Bygget	o	59.1155	14.0422	Visnums-Kil, Kristinehamns kommun	SE
+Bygget	o	59.1259	12.8231	Tveta, Säffle kommun	SE
+Bygget	o	59.1652	15.2576	Ekeby, Kumla kommun	SE
+Bygget	o	59.1757	16.8027	Dunker, Flens kommun	SE
+Bygget	o	59.1775	12.9370	Säffle kommun	SE
+Bygget	o	59.1787	16.2401	Näshulta, Eskilstuna kommun	SE
+Bygget	o	59.1943	17.4467	Turinge, Nykvarns kommun	SE
+Bygget	o	59.1998	17.5439	Södertälje, Nykvarns kommun	SE
+Bygget	o	59.2220	17.7924	Botkyrka kommun	SE
+Bygget	o	59.2334	17.4365	Turinge, Nykvarns kommun	SE
+Bygget	o	59.2371	15.4910	Stora Mellösa, Örebro kommun	SE
+Bygget	o	59.2471	17.1617	Kärnbo, Strängnäs kommun	SE
+Bygget	o	59.2645	15.0818	Örebro kommun	SE
+Bygget	o	59.2720	17.0520	Åker, Strängnäs kommun	SE
+Bygget	o	59.2803	14.7153	Karlskoga kommun	SE
+Bygget	o	59.2867	16.2037	Öja, Eskilstuna kommun	SE
+Bygget	o	59.2912	15.0684	Gräve, Örebro kommun	SE
+Bygget	o	59.2956	17.0476	Åker, Strängnäs kommun	SE
+Bygget	o	59.2999	17.4115	Överenhörna, Södertälje kommun	SE
+Bygget	o	59.3072	16.2821	Lista, Eskilstuna kommun	SE
+Bygget	o	59.3145	16.6095	Stenkvista, Eskilstuna kommun	SE
+Bygget	o	59.3570	13.9289	Ölme, Kristinehamns kommun	SE
+Bygget	o	59.3879	17.3093	Ytterselö, Strängnäs kommun	SE
+Bygget	o	59.3959	12.8406	Gillberga, Säffle kommun	SE
+Bygget	o	59.4136	16.4030	Tumbo, Eskilstuna kommun	SE
+Bygget	o	59.4174	14.3225	Bjurtjärn, Storfors kommun	SE
+Bygget	o	59.4292	15.4327	Frövi, Lindesbergs kommun	SE
+Bygget	o	59.4670	13.3287	Grava, Karlstads kommun	SE
+Bygget	o	59.4996	15.4978	Fellingsbro, Lindesbergs kommun	SE
+Bygget	o	59.5168	14.6674	Grythyttan, Hällefors kommun	SE
+Bygget	o	59.5492	15.4091	Fellingsbro, Lindesbergs kommun	SE
+Bygget	o	59.5555	17.9470	Hammarby, Upplands Väsby kommun	SE
+Bygget	o	59.5786	16.7610	Irsta, Västerås kommun	SE
+Bygget	o	59.5977	15.9948	Odensvi, Köpings kommun	SE
+Bygget	o	59.6072	17.0434	Svinnegarn, Enköpings kommun	SE
+Bygget	o	59.6083	16.6583	Irsta, Västerås kommun	SE
+Bygget	o	59.6131	15.8077	Kolsva, Köpings kommun	SE
+Bygget	o	59.6187	14.5612	Grythyttan, Hällefors kommun	SE
+Bygget	o	59.6215	13.5096	Nedre Ullerud, Forshaga kommun	SE
+Bygget	o	59.6468	15.6160	Västra Skedvi, Köpings kommun	SE
+Bygget	o	59.6502	16.7018	Västerås kommun	SE
+Bygget	o	59.6507	15.5358	Västra Skedvi, Köpings kommun	SE
+Bygget	o	59.6891	18.4632	Skederid, Norrtälje kommun	SE
+Bygget	o	59.7614	18.4716	Skederid, Norrtälje kommun	SE
+Bygget	o	59.7632	18.1347	Gottröra, Norrtälje kommun	SE
+Bygget	o	59.7971	18.2531	Fasterna, Norrtälje kommun	SE
+Bygget	o	59.9381	14.2228	Gåsborn, Filipstads kommun	SE
+Bygget	o	60.0967	13.7957	Gustav Adolf, Hagfors kommun	SE
+Bygget	o	60.1296	14.0852	Rämmen, Filipstads kommun	SE
+Bygget	o	60.1901	14.0709	Rämmen, Filipstads kommun	SE
+Bygget	o	60.2033	15.4326	Norrbärke, Smedjebackens kommun	SE
+Bygget	o	60.3348	17.8848	Österlövsta, Tierps kommun	SE
+Bygget	o	61.4608	16.1897	Alfta, Ovanåkers kommun	SE
+Bygget	o	61.7828	14.9283	Los, Ljusdals kommun	SE
+Bygget	o	61.9147	17.1809	Harmånger, Nordanstigs kommun	SE
+Bygget	o	61.9228	17.0129	Bergsjö, Nordanstigs kommun	SE
+Bygget	o	61.9335	17.1409	Harmånger, Nordanstigs kommun	SE
+Bygget	o	61.9919	17.0807	Bergsjö, Nordanstigs kommun	SE
+Bygget	o	62.0028	16.9085	Bergsjö, Nordanstigs kommun	SE
+Bygget	o	62.0114	16.9414	Bergsjö, Nordanstigs kommun	SE
+Bygget	o	62.0546	16.5997	Bjuråker, Hudiksvalls kommun	SE
+Bygget	o	62.0782	16.5456	Bjuråker, Hudiksvalls kommun	SE
+Bygget	o	62.1404	16.8595	Hassela, Nordanstigs kommun	SE
+Bygget	o	62.1419	16.4651	Hassela, Nordanstigs kommun	SE
+Bygget	o	62.3671	14.0209	Vemdalen, Härjedalens kommun	SE
+Bygget	o	62.4742	13.8611	Vemdalen, Härjedalens kommun	SE
+Bygget	o	62.6681	14.8167	Hackås, Bergs kommun	SE
+Bygget	o	62.7297	15.4829	Bräcke kommun	SE
+Bygget	o	62.7669	14.4139	Berg, Bergs kommun	SE
+Bygget	o	62.7943	15.2765	Revsund, Bräcke kommun	SE
+Bygget	o	62.8127	15.3449	Revsund, Bräcke kommun	SE
+Bygget	o	62.8845	14.8740	Bodsjö, Bräcke kommun	SE
+Bygget	o	62.9713	15.7980	Hällesjö, Bräcke kommun	SE
+Bygget	o	63.0728	16.9563	Graninge, Sollefteå kommun	SE
+Bygget	o	63.2154	13.0846	Undersåker, Åre kommun	SE
+Bygget	o	63.3226	14.9266	Lit, Östersunds kommun	SE
+Bygget	o	63.3304	15.9978	Ragunda kommun	SE
+Bygget	o	63.3434	15.2005	Häggenås, Östersunds kommun	SE
+Bygget	o	63.4146	15.8413	Borgvattnet, Ragunda kommun	SE
+Bygget	o	63.5244	14.6740	Lit, Östersunds kommun	SE
+Bygget	o	63.7571	15.1238	Gåxsjö, Strömsunds kommun	SE
+Bygget	o	63.8957	14.8318	Laxsjö, Krokoms kommun	SE
+Bygget	o	64.0050	15.4141	Ström, Strömsunds kommun	SE
+Bygget	o	64.4276	18.0979	Lycksele kommun	SE
+Bygget	o	64.8264	14.1313	Frostviken, Strömsunds kommun	SE
+Bygget	o	65.7371	15.0564	Tärna, Storumans kommun	SE
+Bygget	o	65.9217	21.2790	Överluleå, Bodens kommun	SE
+Bygget	o	66.1056	21.5772	Råneå, Bodens kommun	SE
+Bygget	o	66.1164	22.2435	Råneå, Luleå kommun	SE
+Bygget	o	66.1943	22.1462	Råneå, Luleå kommun	SE
+Bygget	o	66.3075	22.0440	Råneå, Bodens kommun	SE
+Byggetorp	o	59.8060	16.1416	Ramnäs, Surahammars kommun	SE
+Byggevallen	o	61.6317	13.1673	Särna, Älvdalens kommun	SE
+Byggevallen	o	62.6816	12.9042	Tännäs, Härjedalens kommun	SE
+Byggmästarehemmet	o	58.5108	15.5390	Vreta kloster, Linköpings kommun	SE
+Byggmästartorp	o	58.4749	16.5759	Östra Ny, Norrköpings kommun	SE
+Byggmästartorp	o	59.3171	15.2915	Rinkaby, Örebro kommun	SE
+Byggningen	o	56.8165	13.8604	Kånna, Ljungby kommun	SE
+Byggningen	o	58.6480	12.0705	Högsäter, Färgelanda kommun	SE
+Byggningen	o	58.7272	11.9566	Rännelanda, Färgelanda kommun	SE
+Byggningen	o	58.7456	11.8945	Lerdal, Färgelanda kommun	SE
+Byggningen	o	58.7782	17.3918	Bälinge, Nyköpings kommun	SE
+Byggningen	o	58.8612	11.9693	Rölanda, Dals-Ed kommun	SE
+Byggningen	o	58.9021	17.2285	Sättersta, Nyköpings kommun	SE
+Byggningen	o	59.1114	13.0491	Huggenäs, Säffle kommun	SE
+Byggningen	o	59.1793	12.9243	Säffle kommun	SE
+Byggningen	o	59.1981	12.7448	Kila, Säffle kommun	SE
+Byggningen	o	59.2117	12.5393	Svanskog, Säffle kommun	SE
+Byggningen	o	59.3198	12.8451	Gillberga, Säffle kommun	SE
+Byggningen	o	59.3895	11.8953	Västra Fågelvik, Årjängs kommun	SE
+Byggningen	o	59.4050	13.3855	Grava, Karlstads kommun	SE
+Byggningen	o	59.4770	13.3751	Grava, Karlstads kommun	SE
+Byggningen	o	60.1205	13.3029	Ekshärad, Hagfors kommun	SE
+Byggningen	o	60.1671	16.1917	Grytnäs, Avesta kommun	SE
+Byggningen	o	60.1859	12.6865	Lekvattnet, Torsby kommun	SE
+Byggningen	o	60.2706	13.4311	Ekshärad, Hagfors kommun	SE
+Byggningen	o	60.2895	15.8784	Hedemora kommun	SE
+Byggningen	o	60.3223	12.6816	Östmark, Torsby kommun	SE
+Byggningen	o	60.4771	16.0145	Husby, Hedemora kommun	SE
+Byggningen	o	60.6275	15.8611	Sundborn, Falu kommun	SE
+Byggningen	o	60.7609	14.9757	Leksand, Leksands kommun	SE
+Byggningen	o	60.7814	12.4581	Södra Finnskoga, Torsby kommun	SE
+Byggningen	o	61.7011	16.9274	Forsa, Hudiksvalls kommun	SE
+Byggnings	o	65.6770	22.0855	Nederluleå, Luleå kommun	SE
+Byggningsstället	o	60.3436	15.1224	Grangärde, Ludvika kommun	SE
+Byggården	o	65.4988	21.3950	Norrfjärden, Piteå kommun	SE
+Bygärde	o	57.3054	15.1867	Korsberga, Vetlanda kommun	SE
+Bygärde	o	57.3577	13.2860	Sjötofta, Tranemo kommun	SE
+Bygärdet	o	60.9301	13.3662	Lima, Malung-Sälens kommun	SE
+Bygård	o	57.2082	13.6056	Reftele, Gislaveds kommun	SE
+Bygård	o	57.9347	13.2195	Od, Herrljunga kommun	SE
+Bygården	o	55.5887	13.1981	Bara, Svedala kommun	SE
+Bygården	o	55.9849	14.2725	Rinkaby, Kristianstads kommun	SE
+Bygården	o	57.5995	12.8878	Kinnarumma, Borås kommun	SE
+Bygården	o	58.1087	13.6276	Slöta, Falköpings kommun	SE
+Bygården	o	58.1732	13.6596	Karleby, Falköpings kommun	SE
+Bygården	o	58.5869	13.8802	Tidavad, Mariestads kommun	SE
+Bygården	o	58.6238	14.1606	Fägre, Töreboda kommun	SE
+Bygården	o	58.6329	14.0571	Fägre, Töreboda kommun	SE
+Bygården	o	58.6587	14.2133	Halna, Töreboda kommun	SE
+Bygården	o	58.6725	14.1291	Fägre, Töreboda kommun	SE
+Bygården	o	58.7481	14.0297	Färed, Mariestads kommun	SE
+Bygården	o	65.3432	21.1309	Piteå kommun	SE
+Lilla Bygget	o	57.3999	12.9654	Holsljunga, Svenljunga kommun	SE
+Lilla Bygget	o	58.5691	15.6984	Vånga, Norrköpings kommun	SE
+Lilla Bygget	o	58.7553	13.7587	Torsö, Mariestads kommun	SE
+Lilla-Bygd	o	57.6960	13.0721	Toarp, Borås kommun	SE
+Nedre Byggningen	o	61.7838	12.8310	Idre, Älvdalens kommun	SE
+Norra Bygget	o	56.2828	15.3055	Ronneby kommun	SE
+Norra Bygget	o	57.2517	13.6733	Anderstorp, Gislaveds kommun	SE
+Norra bygget	o	57.2880	13.7182	Kulltorp, Gnosjö kommun	SE
+Nya bygget	o	57.3501	13.0735	Östra Frölunda, Svenljunga kommun	SE
+Stora-Bygd	o	57.6966	13.0680	Toarp, Borås kommun	SE
+Södra Bygget	o	56.2777	15.3135	Ronneby kommun	SE
+Västra Bygget	o	57.2551	13.6470	Anderstorp, Gislaveds kommun	SE
+Västra Bygget	o	58.7565	13.7565	Torsö, Mariestads kommun	SE
+Västra Byggningen	o	60.1103	13.5559	Ekshärad, Hagfors kommun	SE
+Östra Byggningen	o	60.1108	13.5563	Ekshärad, Hagfors kommun	SE
+Byglandsfjord	o	58.6661	7.8131	Bygland, Agder fylke	NO	332
+Bygd	o	60.8333	6.4667	Voss, Vestland fylke	NO
+Bygd	o	68.7333	15.4000	Sortland, Nordland fylke	NO
+Byggas	o	63.3961	23.1799	Jakobstadsregionen, Österbotten	FI
+Byggmästar	o	63.7493	22.7228	Jakobstadsregionen, Österbotten	FI
+Byggningsbacka	o	63.5264	23.6074	Jakobstadsregionen, Österbotten	FI
+Byggstøl	o	59.3333	8.2500	Kviteseid, Telemark fylke	NO
+Bygstad	o	61.3738	5.6407	Sunnfjord, Vestland fylke	NO
+Bygum	o	56.6923	9.4468	Vesthimmerland Kommune, Nordjylland	DK
+Bygdefjärden	v	64.0355	20.9174	Bygdeå, Robertsfors kommun	SE
+Byggdomssundet	v	63.3386	18.8574	Arnäs, Örnsköldsviks kommun	SE
+Byggdomsviken	v	63.3364	18.8713	Arnäs, Örnsköldsviks kommun	SE
+Byggesviken	v	56.1572	14.7684	Mörrum, Karlshamns kommun	SE
+Byggesviken	v	58.8586	15.2594	Godegård, Motala kommun	SE
+Byggesviken	v	58.9927	15.0895	Lerbäck, Askersunds kommun	SE
+Byggesviken	v	63.3205	14.9308	Lit, Östersunds kommun	SE
+Byggeviken	v	59.6158	14.5551	Grythyttan, Hällefors kommun	SE
+Byggmästarviken	v	60.3940	17.2763	Tierp, Tierps kommun	SE
+Byggningsgrund	v	59.3085	17.5355	Adelsö, Ekerö kommun	SE
+Byggningssand	v	58.7777	17.3899	Bälinge, Nyköpings kommun	SE
+Bygölen	v	56.9655	16.3482	Ålem, Mönsterås kommun	SE

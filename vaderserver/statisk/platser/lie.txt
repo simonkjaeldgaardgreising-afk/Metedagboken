@@ -1,0 +1,623 @@
+Liège	T	50.6337	5.5675	Vallonien	BE	195278
+Liepāja	T	56.5047	21.0109	Liepaja	LV	67421
+Liévin	T	50.4198	2.7807	Hauts-de-France	FR	34370
+Lier	T	51.1313	4.5704	Flandern	BE	33272
+Lundo	T	60.5103	22.4618	Egentliga Finland	FI	20694	Lieto
+Liễu Giai	T	21.0333	105.8167	Hanoi	VN	20546
+Liebenau	T	47.0333	15.4667	Steiermark	AT	14447
+Liestal	T	47.4845	7.7345	Basel-Landschaft	CH	12832
+Liedekerke	T	50.8689	4.0874	Flandern	BE	11980
+De Lier	T	51.9750	4.2486	Sydholland	NL	11823
+Lienz	T	46.8289	12.7690	Tyrolen	AT	11813
+Lieşti	T	45.6167	27.5167	Galați	RO	10956
+Lieksa	T	63.3167	30.0167	Norra Karelen	FI	10002
+Liesveld	T	51.9325	4.8319	Sydholland	NL	9767
+Liebenburg	T	52.0218	10.4317	Niedersachsen	DE	9492
+Liên Quan	T	21.0572	105.5792	Hanoi	VN	8997
+Lienen	T	52.1500	7.9833	Nordrhein-Westfalen	DE	8797
+Liederbach	T	50.1222	8.4940	Hessen	DE	8602
+Lieusaint	T	48.6348	2.5481	Île-de-France	FR	7018
+Liezen	T	47.5667	14.2333	Steiermark	AT	6494
+Lielvārde	T	56.7207	24.8074	Ogre kommun	LV	5873
+Liên Sơn	T	12.4109	108.1768	Dak Lak	VN	5425
+Liebenwalde	T	52.8713	13.3947	Brandenburg	DE	4649
+Liempde	T	51.5692	5.3722	Noord-Brabant	NL	4170
+Liebenau	T	52.6036	9.0972	Niedersachsen	DE	4009
+Lieboch	T	46.9742	15.3375	Steiermark	AT	3944
+Lieblos	T	50.2079	9.1432	Hessen	DE	3761
+Liebling	T	45.5775	21.3217	Timiș	RO	3705
+Liencres	T	43.4601	-3.9291	Kantabrien	ES	3674
+Liebenau	T	51.4970	9.2821	Hessen	DE	3606
+Lieshout	T	51.5204	5.5948	Noord-Brabant	NL	3530
+Lienden	T	51.9483	5.5181	Gelderland	NL	3470
+Lierneux	T	50.2848	5.7924	Vallonien	BE	3332
+Lievendaal	T	51.4422	5.4341	Noord-Brabant	NL	3175
+Liesek	T	49.3612	19.6749	Žilina	SK	3002
+Lieskau	T	51.5040	11.8621	Sachsen-Anhalt	DE	2711
+Liessel	T	51.4133	5.8208	Noord-Brabant	NL	2395
+Lierna	T	45.9582	9.3051	Lombardiet	IT	2232
+Liers	T	50.6940	5.5646	Vallonien	BE	1840
+Liezele	T	51.0600	4.2804	Flandern	BE	1798
+Liesingtal	T	47.3460	15.0135	Steiermark	AT	1772
+Lietava	T	49.1698	18.6751	Žilina	SK	1728
+Lièpvre	T	48.2717	7.2823	Grand Est	FR	1708
+Lieberose	T	51.9849	14.2999	Brandenburg	DE	1638
+Ließem	T	50.6475	7.1588	Nordrhein-Westfalen	DE	1611
+Liétor	T	38.5427	-1.9537	Kastilien-La Mancha	ES	1557
+Liesse-Notre-Dame	T	49.6167	3.8000	Hauts-de-France	FR	1530
+Liergues	T	45.9714	4.6623	Auvergne-Rhône-Alpes	FR	1496
+Lierop	T	51.4192	5.6792	Noord-Brabant	NL	1460
+Liebstadt	T	50.8642	13.8569	Sachsen	DE	1367
+Liebschwitz	T	50.8279	12.0933	Thuringia	DE	1336
+Lieupleu	T	7.0953	-8.1079	Montagnes	CI	1283
+Lieu-Saint-Amand	T	50.2732	3.3462	Hauts-de-France	FR	1272
+Lieurey	T	49.2302	0.4988	Normandie	FR	1255
+Liesberg	T	47.4040	7.4279	Basel-Landschaft	CH	1210
+Lieser	T	49.9167	7.0167	Rheinland-Pfalz	DE	1185
+Lieuran-lès-Béziers	T	43.4187	3.2369	Occitanie	FR	1054
+Liezēre	T	57.0182	26.0639	Madonas novads	LV	1041
+Liernu	T	50.5832	4.8310	Vallonien	BE	944
+Liedolo	T	45.7923	11.8203	Veneto	IT	938
+Liebenscheid	T	50.6972	8.0983	Rheinland-Pfalz	DE	932
+Liepgarten	T	53.7194	14.0276	Mecklenburg-Vorpommern	DE	895
+Liebensdorf	T	46.9822	15.5673	Steiermark	AT	868
+Liebenfels	T	46.7378	14.2867	Kärnten	AT	807
+Liepe	T	52.8621	13.9695	Brandenburg	DE	801
+Liebsdorf	T	50.7707	12.0326	Thuringia	DE	780
+Lietzen	T	52.4699	14.3401	Brandenburg	DE	779
+Lieserbrücke	T	46.8333	13.4833	Kärnten	AT	763
+Lieblingshof	T	54.0300	12.3292	Mecklenburg-Vorpommern	DE	710
+Liernais	T	47.2067	4.2816	Bourgogne-Franche-Comté	FR	704
+Lielax	T	61.5175	23.6658	Birkaland	FI	701	Lielahti
+Liesfeld	T	47.4758	11.9972	Tyrolen	AT	675
+Liebistorf	T	46.9088	7.1964	Fribourg	CH	658
+Lieuron	T	47.8514	-1.9434	Bretagne	FR	617
+Liessow	T	53.8880	12.3400	Mecklenburg-Vorpommern	DE	582
+Liesle	T	47.0618	5.8139	Bourgogne-Franche-Comté	FR	577
+Lieren	T	52.1625	5.9889	Gelderland	NL	570
+Liebres de Suárez	T	20.4111	-101.9983	Guanajuato	MX	545
+Lieuvillers	T	49.4701	2.4977	Hauts-de-France	FR	545
+Liebshausen	T	50.0333	7.6333	Rheinland-Pfalz	DE	514
+Lièvremont	T	46.9700	6.4233	Bourgogne-Franche-Comté	FR	511
+Lierschied	T	50.1667	7.7500	Rheinland-Pfalz	DE	508
+Liebstedt	T	51.0500	11.4000	Thuringia	DE	446
+Lieg	T	50.1333	7.3500	Rheinland-Pfalz	DE	431
+Liebenstein	T	50.7667	10.8500	Thuringia	DE	415
+Liesenich	T	50.0833	7.2833	Rheinland-Pfalz	DE	361
+Liédena	T	42.6194	-1.2758	Navarra	ES	341
+Ließem	T	50.0333	6.4833	Rheinland-Pfalz	DE	97
+Lierfeld	T	50.1333	6.3667	Rheinland-Pfalz	DE	77
+Liebu	T	39.3256	111.9559	Shanxi	CN
+Liendo	T	43.4008	-3.3703	Kantabrien	ES
+Lieqiao	T	28.5638	117.5223	Jiangxi	CN
+Lierbyen	T	59.7865	10.2445	Buskerud	NO
+Lieth	T	54.1560	9.0608	Schleswig-Holstein	DE
+Liexi	T	28.7861	109.8324	Hunan	CN
+Lieyu	T	23.8239	117.4624	Fujian	CN
+Lieģi	T	56.5817	21.3340	South Kurzeme Municipality	LV
+Liérganes	T	43.3461	-3.7467	Kantabrien	ES
+Liên Chiểu	T	16.0727	108.1582	Da Nang City	VN
+Liên Hương	T	11.2276	108.7237	Lam Dong	VN
+Liễu Đề	T	20.2209	106.1875	Ninh Binh	VN
+Liebben	s	66.9324	18.5880	Jokkmokk, Jokkmokks kommun	SE
+Liebbenguojkka	s	66.9237	18.6024	Jokkmokk, Jokkmokks kommun	SE
+Liedakkasuanto	a	68.3609	21.5571	Karesuando, Kiruna kommun	SE
+Liedakkasuanto	s	68.3607	21.5536	Karesuando, Kiruna kommun	SE
+Liediksavu	a	67.6310	19.3450	Gällivare kommun	SE
+Liediksavu	s	67.6300	19.3335	Gällivare kommun	SE
+Liehittäjäjärvi	s	66.2731	23.4029	Hietaniemi, Övertorneå kommun	SE
+Liehittäjäjärvi	s	66.2894	23.3883	Hietaniemi, Övertorneå kommun	SE
+Liehittäjänjoki	a	66.2740	23.4423	Hietaniemi, Övertorneå kommun	SE
+Liehtjitjávrre	s	67.3948	17.9884	Jokkmokk, Jokkmokks kommun	SE
+Liehtjitjávrre	s	67.3964	18.0302	Jokkmokk, Jokkmokks kommun	SE
+Liejbejávrre	s	66.0689	19.6645	Jokkmokk, Jokkmokks kommun	SE
+Liejbekjåhkå	a	66.4445	18.4158	Arjeplog, Arjeplogs kommun	SE
+Liejbáhpjávrásj	s	66.8224	19.6695	Jokkmokk, Jokkmokks kommun	SE
+Liejbáhpjåhkå	a	66.8073	19.7701	Jokkmokk, Jokkmokks kommun	SE
+Liekerdaelienjohke	a	63.0605	13.7175	Oviken, Bergs kommun	SE
+Liekojoki	a	67.6144	21.2935	Kiruna kommun	SE
+Liekojärvi	s	67.0395	21.2235	Gällivare kommun	SE
+Liekojärvi	s	67.4177	22.8976	Pajala kommun	SE
+Liekojärvi	s	68.3156	21.5280	Karesuando, Kiruna kommun	SE
+Liekovuomanjärvi	s	67.6517	21.2389	Kiruna kommun	SE
+Liemakjávrre	s	67.3206	16.9894	Jokkmokk, Jokkmokks kommun	SE
+Lien	s	58.7579	15.4658	Hällestad, Finspångs kommun	SE
+Lien	s	59.8154	15.5148	Skinnskatteberg, Skinnskattebergs kommun	SE
+Lierhkejejohke	a	66.1355	14.7758	Tärna, Storumans kommun	SE
+Liermejohka	a	67.5568	18.5715	Gällivare kommun	SE
+Liermejávri	s	67.5806	18.5230	Gällivare kommun	SE
+Liestjärnen	s	64.4165	19.5357	Degerfors, Vindelns kommun	SE
+Lietakka	s	66.7578	20.9384	Gällivare kommun	SE
+Lietakkajärvi	s	66.7645	20.9435	Gällivare kommun	SE
+Lietejokk	a	67.8667	17.6167	Norrbotten	SE
+Lietik Sauvon	s	67.6167	19.3333	Norrbotten	SE
+Lietikkajärvi	s	67.1100	20.8612	Gällivare kommun	SE
+Lietjitjaure	s	67.4000	18.0000	Norrbotten	SE
+Lievekjávrre	s	66.7783	18.2000	Jokkmokk, Jokkmokks kommun	SE
+Lievkiesåajjantjåånne	s	63.0610	12.6013	Undersåker, Åre kommun	SE
+Lievkiesåajjantjåånne	s	63.0625	12.6474	Undersåker, Åre kommun	SE
+Lievkiesåajjatjärnen	s	63.0629	12.6474	Undersåker, Åre kommun	SE
+Lievváse	s	65.7639	19.3504	Arvidsjaur, Arvidsjaurs kommun	SE
+Lieđeksavvon	a	68.3605	21.5570	Karesuando, Kiruna kommun	SE
+Lieđvate	s	65.4808	18.4888	Arvidsjaur, Arvidsjaurs kommun	SE
+Lieđvate	s	65.4978	18.3260	Malå kommun	SE
+Lieđvate	s	65.4979	18.4195	Arvidsjaur, Arvidsjaurs kommun	SE
+Lilla Lien	s	59.6217	15.4981	Fellingsbro, Lindesbergs kommun	SE
+Stora Lien	s	59.6256	15.5044	Fellingsbro, Lindesbergs kommun	SE
+Liebeck	a	53.8386	10.9366	Mecklenburg-Vorpommern	DE
+Liebekken	a	58.3514	6.8550	Flekkefjord, Agder fylke	NO
+Liebelbach	a	46.7236	13.4950	Kärnten	AT
+Liebelbach	a	50.9833	7.9000	Nordrhein-Westfalen	DE
+Liebenberger See	s	52.4642	13.9454	Brandenburg	DE
+Lieberbach	a	46.7833	15.6667	Steiermark	AT
+Liebetjavri	s	69.2785	24.1839	Kautokeino, Finnmark fylke	NO
+Liebetjohka	a	69.3749	24.2079	Karasjok, Finnmark fylke	NO
+Lieboch Bach	a	46.9667	15.3333	Steiermark	AT
+Liecenieku Dīķis	s	56.6456	21.3514	Dunalkas pagasts, South Kurzeme Municipality	LV
+Lieda	a	54.9574	23.8000	Kauno rajonas, Kaunas	LT
+Liedas	a	55.2513	23.8218	Kėdainiai, Kaunas	LT
+Liede	a	56.9093	26.7249	Madonas novads	LV
+Liedelė	a	55.2481	25.9390	Svencionys, Vilnius	LT
+Liedelė	a	55.6651	25.8594	Zarasai, Utena	LT
+Liedenkummer Wettern	a	53.5284	9.7755	Hamburg	DE
+Liederbach	a	47.6000	8.1833	Baden-Württemberg	DE
+Liedes Vecupe	s	56.9356	26.5989	Indrānu pagasts, Madonas novads	LV
+Liedeslahti	s	63.4628	24.1224	Kaustinen, Mellersta Österbotten	FI
+Liedesoja	a	63.4628	24.1295	Kaustinen, Mellersta Österbotten	FI
+Liediksdīķis	s	57.0831	21.7711	Ēdoles pagasts, Kuldīga Municipality	LV
+Liedonoja	a	60.4767	23.0032	Egentliga Finland	FI
+Lieduliešu Ezers	s	57.2636	25.8925	Drustu pagasts, Smiltene Municipality	LV
+Lieferingebeek	a	50.8000	4.0500	Provincie Oost-Vlaanderen, Flandern	BE
+Liegu Dīķis	s	56.6492	23.8289	Cenu pagasts, Jelgava Municipality	LV
+Lieho-oja	a	64.9344	27.1302	Oulunkaari, Norra Österbotten	FI
+Lieholampi	s	62.9690	24.6486	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liehujärvi	s	61.5406	24.9440	Tampere, Birkaland	FI
+Liehunjoki	a	63.8467	28.9757	Kajaani, Kajanaland	FI
+Liehunmonttu	s	65.9083	29.8087	Koillismaa, Norra Österbotten	FI
+Liehuoja	a	60.8695	26.1230	Lahti, Päijänne-Tavastland	FI
+Liejeenjoki	a	64.7913	27.7433	Kajanaland	FI
+Lieju-Morkka	s	66.8567	26.9717	Itä-Lappi, Lappland	FI
+Lieju-Palonen	s	63.1088	28.1272	Kuopio, Landskapet Norra Savolax	FI
+Lieju-Salminen	s	63.3130	27.6617	Ylä-Savo, Landskapet Norra Savolax	FI
+Liejulahdenlampi	s	64.5080	29.0264	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	62.0990	22.8947	Luoteis-Pirkanmaa, Birkaland	FI
+Liejulampi	s	62.8653	30.1366	Joensuu, Norra Karelen	FI
+Liejulampi	s	63.1309	24.7320	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liejulampi	s	63.3132	29.1538	Joensuu, Norra Karelen	FI
+Liejulampi	s	63.6398	29.0504	Pielisen Karjala, Norra Karelen	FI
+Liejulampi	s	63.8015	28.8966	Pielisen Karjala, Norra Karelen	FI
+Liejulampi	s	63.8430	29.3823	Pielisen Karjala, Norra Karelen	FI
+Liejulampi	s	63.9538	29.2175	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.1964	29.4243	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.5860	29.6201	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.6676	29.5709	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.7899	27.5452	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.8307	29.1372	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	64.8637	29.1395	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	65.0441	28.8775	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	65.0747	28.4094	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	65.1420	29.4263	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	65.1638	29.7330	Kehys-Kainuu, Kajanaland	FI
+Liejulampi	s	65.2025	26.3195	Oulunkaari, Norra Österbotten	FI
+Liejulampi	s	65.5492	28.6803	Koillismaa, Norra Österbotten	FI
+Liejulampi	s	65.5824	28.6937	Koillismaa, Norra Österbotten	FI
+Liejulampi	s	65.7490	29.6201	Koillismaa, Norra Österbotten	FI
+Liejulampi	s	65.9668	27.1310	Rovaniemi, Lappland	FI
+Liejulampi	s	66.1035	26.8933	Rovaniemi, Lappland	FI
+Liejulampi	s	66.1633	27.7816	Itä-Lappi, Lappland	FI
+Liejulampi	s	66.4146	29.2573	Lappland	FI
+Liejulampi	s	66.9086	27.4649	Itä-Lappi, Lappland	FI
+Liejunpuro	a	62.7018	24.6685	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liejunpuro	a	62.8082	23.9938	Järviseutu, Södra Österbotten	FI
+Liejunpuro	a	63.2055	25.8654	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liejuoja	a	64.0713	26.0961	Haapavesi-Siikalatva, Norra Österbotten	FI
+Liejuoja	a	64.4489	25.2436	Raahe, Norra Österbotten	FI
+Liejuoja	a	65.2102	26.3744	Oulunkaari, Norra Österbotten	FI
+Liejuoja	a	65.2984	26.8832	Oulunkaari, Norra Österbotten	FI
+Liejupuro	a	64.2298	27.3458	Kajaani, Kajanaland	FI
+Liejupuro	a	64.2808	29.7956	Kehys-Kainuu, Kajanaland	FI
+Liejupuro	a	64.6042	28.1809	Kajaani, Kajanaland	FI
+Liejusuonlammit	s	64.6179	28.6172	Kehys-Kainuu, Kajanaland	FI
+Liekaitis	a	54.9793	23.4733		LT
+Liekanmukka	a	67.2412	24.0747	Tunturi-Lappi, Lappland	FI
+Liekersputten	s	60.2355	10.6354	Lunner, Akershus fylke	NO
+Liekkiinoja	a	61.4937	29.3576	Imatra, Södra Karelen	FI
+Liekkojoki	a	66.4880	27.2066	Itä-Lappi, Lappland	FI
+Liekkolamminoja	a	66.7181	25.0068	Rovaniemi, Lappland	FI
+Liekkolammit	s	66.4917	27.0318	Itä-Lappi, Lappland	FI
+Liekmaņu Ezers	s	57.0039	22.1572	Rendas pagasts, Kuldīga Municipality	LV
+Liekna	a	55.6833	21.6022	Klaipėdos rajonas, Klaipėda	LT
+Liekna	a	57.1620	23.0057	Tukums Municipality	LV
+Liekna	s	56.6378	22.3458	Novadnieku pagasts, Saldus Rajons	LV
+Lieknas	a	55.6153	23.7462	Radviliškis, Šiauliai	LT
+Lieknas	a	55.6717	24.4847	Panevėžys District Municipality, Panevėžys	LT
+Lieknas	a	55.9197	24.3934		LT
+Lieknas	a	56.0432	24.2023	Pasvalys, Panevėžys	LT
+Lieknas	a	56.0597	24.6319		LT
+Lieknas	a	56.1730	23.1715	Šiaulių rajonas, Šiauliai	LT
+Lieknelis	a	55.9817	24.1179	Pasvalys, Panevėžys	LT
+Lieknelis	a	56.0000	24.1000		LT
+Lieknelis	a	56.0345	24.6882	Biržai, Panevėžys	LT
+Lieknelė	a	55.7091	25.0851		LT
+Lieknsupe	a	57.5771	22.6260	Talsu novads	LV
+Lieko-oja	a	64.0575	24.4542	Ylivieska, Norra Österbotten	FI
+Liekojärvi	s	61.3646	22.3391	Pori, Satakunta	FI
+Liekojärvi	s	67.7856	23.6678	Lappland	FI
+Liekolampi	s	65.6633	26.4758	Oulunkaari, Norra Österbotten	FI
+Liekolampi	s	66.2250	26.3705	Rovaniemi, Lappland	FI
+Liekomaanoja	a	66.8942	24.2531	Torniolaakso, Lappland	FI
+Liekopuro	a	64.9070	28.3937	Kehys-Kainuu, Kajanaland	FI
+Liekovesi	s	61.3424	22.8814	Lounais-Pirkanmaa, Birkaland	FI
+Lieksanjoki	a	63.3078	30.0116		FI
+Lieksanlampi	s	63.4765	29.7446	Pielisen Karjala, Norra Karelen	FI
+Liekune	s	61.6649	26.7292	Södra Savolax	FI
+Liekupis	a	55.7138	24.2091	Panevėžys District Municipality, Panevėžys	LT
+Liekupis	a	55.7846	24.4295	Panevėžys District Municipality, Panevėžys	LT
+Liekė	a	54.9031	23.6982	Kauno rajonas, Kaunas	LT
+Liekė	a	54.9793	23.4725	Sakiai, Marijampolė	LT
+Liekņu Dīķis	s	56.4817	22.2703	Zaņas pagasts, Saldus Rajons	LV
+Liekņu Dīķis	s	56.5292	22.0867	Pampāļu pagasts, Saldus Rajons	LV
+Lielais Ansis	s	57.4708	25.2431	Kocēnu pagasts, Valmiera	LV
+Lielais Apadu Ezers	s	57.2444	25.6628	Dzērbenes pagasts, Cēsis kommun	LV
+Lielais Asūnes Ezers	s	56.0208	27.6161	Asūnes pagasts, Krāslava Municipality	LV
+Lielais Ausekļu Dīķis	s	56.6869	23.2907	Dobele Municipality	LV
+Lielais Aļņezers	s	57.0525	24.2483	Garkalnes pagasts, Ropaži kommun	LV
+Lielais Baltezers	s	57.0278	24.2951	Ropaži kommun	LV
+Lielais Baltiņš	s	57.5994	26.9628	Veclaicenes pagasts, Aluksne kommun	LV
+Lielais Bezdubens	s	56.8222	21.8764	Turlavas pagasts, Kuldīga Municipality	LV
+Lielais Buzankas Ezers	s	56.3969	27.3536	Čornajas pagasts, Rēzekne Municipality	LV
+Lielais Dīķis	s	57.0006	22.7608	Kandavas pagasts, Tukums Municipality	LV
+Lielais Dūbuļs	s	56.1197	27.0531	Aglonas pagasts, Preiļu novads	LV
+Lielais Ezers	s	56.2094	25.8389	Aknīstes pagasts, Jēkabpils Municipality	LV
+Lielais Ezers	s	57.5136	26.7381	Apes pagasts, Smiltene Municipality	LV
+Lielais Filantmuižas Ezers	s	56.3875	27.8108	Pildas pagasts, Ludza Municipality	LV
+Lielais Gausls	s	56.0508	27.2292	Aulejas pagasts, Krāslava Municipality	LV
+Lielais Gusena Ezers	s	55.9679	27.6167	Krāslava Municipality	LV
+Lielais Ildzis	s	56.1703	27.5100	Andzeļu pagasts, Krāslava Municipality	LV
+Lielais Ilgas Ezers	s	55.8071	26.3218	Augšdaugava Municipality	LV
+Lielais Ilziņu Ezers	s	57.2989	25.7319	Raunas pagasts, Smiltene Municipality	LV
+Lielais Jūdiņu Ezers	s	57.2593	27.4245	Aluksne kommun	LV
+Lielais Jūgezers	s	57.0531	24.2404	Ropaži kommun	LV
+Lielais Kalupa Ezers	s	56.1467	26.5247	Preiļu novads	LV
+Lielais Kangaru Ezers	s	56.9208	24.7255	Ropaži kommun	LV
+Lielais Klauces Ezers	s	56.2856	25.5681	Elkšņu pagasts, Jēkabpils Municipality	LV
+Lielais Klauģis	s	56.8050	26.1764	Mārcienas pagasts, Madonas novads	LV
+Lielais Kumpotis	s	55.7068	26.4506		LT
+Lielais Kūriņa ezers	s	56.7623	27.0591	Rēzekne Municipality	LV
+Lielais Kūrmas Ezers	s	56.4103	27.7828	Pildas pagasts, Ludza Municipality	LV
+Lielais Kūtiņas Ezers	s	57.3589	22.3753	Valdgales pagasts, Talsu novads	LV
+Lielais Lemzeres Dīķis	s	56.5964	22.5767	Cieceres pagasts, Saldus Rajons	LV
+Lielais Ludzas Ezers	s	56.5396	27.7637	Ludza Municipality	LV
+Lielais Lācis	s	56.7950	22.9483	Jaunpils pagasts, Tukums Municipality	LV
+Lielais Līdēris	s	56.9471	26.0267	Madonas novads	LV
+Lielais Melnezers	s	56.4039	24.6708	Skaistkalnes pagasts, Bauska Municipality	LV
+Lielais Melnītis	s	56.6575	26.1889	Ļaudonas pagasts, Madonas novads	LV
+Lielais Mežēku Ezers	s	57.1258	25.2611	Nītaures pagasts, Cēsis kommun	LV
+Lielais Mūrmasts	s	56.6231	26.5175	Madonas novads	LV
+Lielais Nabas Ezers	s	57.0698	21.8128	Kuldīga Municipality	LV
+Lielais Ostrovas Ezers	s	56.3172	26.8686	Silajāņu pagasts, Preiļu novads	LV
+Lielais Ozolmuižas Ezers	s	57.6325	25.0478	Brīvzemnieku pagasts, Limbaži Municipality	LV
+Lielais Ožukns	s	55.9572	27.3025	Krāslava Municipality	LV
+Lielais Paiķis	s	57.5683	26.9842	Veclaicenes pagasts, Aluksne kommun	LV
+Lielais Peisaiņs	s	56.3758	27.6597	Ņukšu pagasts, Ludza Municipality	LV
+Lielais Piena Ezers	s	57.2031	25.5425	Vaives pagasts, Cēsis kommun	LV
+Lielais Plaisu Ezers	s	56.6211	22.5231	Zvārdes pagasts, Saldus Rajons	LV
+Lielais Plencis	s	56.7292	26.1522	Ļaudonas pagasts, Madonas novads	LV
+Lielais Purplis	s	56.5381	21.5700	Bunkas pagasts, South Kurzeme Municipality	LV
+Lielais Pēterezers	s	57.6539	22.2603	Kolkas pagasts, Talsu novads	LV
+Lielais Rožu Ezers	s	57.0619	25.2958	Nītaures pagasts, Cēsis kommun	LV
+Lielais Rāvijs	s	56.9194	26.1978	Sarkaņu pagasts, Madonas novads	LV
+Lielais Svieteņu Ezers	s	56.7606	27.1494	Gaigalavas pagasts, Rēzekne Municipality	LV
+Lielais Sērmulis	s	56.6572	21.6528	Kazdangas pagasts, South Kurzeme Municipality	LV
+Lielais Velniņš	s	57.2400	25.6806	Dzērbenes pagasts, Cēsis kommun	LV
+Lielais Vilku Ezers	s	56.9206	26.8956	Indrānu pagasts, Madonas novads	LV
+Lielais Vārnu Ezers	s	57.4925	27.1703	Mārkalnes pagasts, Aluksne kommun	LV
+Lielapsauju Ezers	s	56.7177	23.0822	Tukums Municipality	LV
+Lielatvaru Dīķis	s	56.9842	24.3431	Garkalnes pagasts, Ropaži kommun	LV
+Lielauces Ezers	s	56.5353	22.9035	Dobele Municipality	LV
+Lielberķenes Dzirnavezers	s	56.4303	23.4797	Vilces pagasts, Jelgava Municipality	LV
+Lielbornes Dzirnavezers	s	55.8672	26.9739	Salienas pagasts, Augšdaugava Municipality	LV
+Lielciesnieku Dīķis	s	57.5408	24.9789	Umurgas pagasts, Limbaži Municipality	LV
+Lielelė	a	54.5535	24.3650	Prienai, Kaunas	LT
+Lielezers	s	56.7469	24.6778	Tomes pagasts, Ogre kommun	LV
+Lielezers	s	56.9800	26.3694	Cesvaines pagasts, Madonas novads	LV
+Lieležeris	s	55.5127	24.2295	Panevėžys District Municipality, Panevėžys	LT
+Lielgrodes Dīķis	s	57.0119	24.8647	Allažu pagasts, Sigulda Municipality	LV
+Lielibach	a	46.9720	8.4670	Nidwalden	CH
+Lielindricas Dzirnavezers	s	55.8639	27.3272	Kalniešu pagasts, Krāslava Municipality	LV
+Lielionių I Tvenkinys	s	54.5733	24.3535	Prienai, Kaunas	LT
+Lielionių II Tvenkinys	s	54.5721	24.3504	Prienai, Kaunas	LT
+Lielplatones Ūdenskrātuve	s	56.4617	23.6639	Lielplatones pagasts, Jelgava Municipality	LV
+Lieluikas Ezers	s	57.1377	24.3860	Ādaži	LV
+Lielukas	a	54.3827	24.7171	Varėna, Alytus	LT
+Lielupe	a	57.0060	23.9359	Riga	LV
+Lielupis	a	55.6558	24.1376	Panevėžys District Municipality, Panevėžys	LT
+Lielurga	a	57.6187	24.3859	Limbaži Municipality	LV
+Lieluvis	a	55.6482	24.1122	Panevėžys District Municipality, Panevėžys	LT
+Lielva	a	59.4785	5.5321	Vindafjord, Rogaland fylke	NO
+Lielva	a	60.3000	5.1162	Øygarden, Vestland fylke	NO
+Lielva	a	67.8968	15.8392	Hamarøy, Nordland fylke	NO
+Lielva	a	68.7535	17.2999	Gratangen, Troms fylke	NO
+Lielva	a	68.8329	17.3679	Ibestad, Troms fylke	NO
+Lielva	a	70.1881	23.2839	Alta, Finnmark fylke	NO
+Lielvi	a	60.3667	9.6333	Flå, Buskerud	NO
+Lielvvatna	s	64.0549	10.1931	Åfjord, Trøndelag fylke	NO
+Lielvvatnet	s	67.9005	15.8170	Hamarøy, Nordland fylke	NO
+Lielvvatnet	s	70.1973	23.2888	Alta, Finnmark fylke	NO
+Lielā Ace	s	56.9300	22.4669	Vānes pagasts, Tukums Municipality	LV
+Lielā Atteka	s	57.4789	25.3961	Kauguru pagasts, Valmiera	LV
+Lielā Dzelve	s	57.4394	24.8569	Limbažu pagasts, Limbaži Municipality	LV
+Lielā Jugla	a	56.9698	24.3241	Ropaži kommun	LV
+Lielā Kolka	s	56.9933	22.6125	Matkules pagasts, Tukums Municipality	LV
+Lielā Kurtoša	s	56.1983	26.9800	Rušonas pagasts, Preiļu novads	LV
+Lielā Paļts	s	56.1884	28.0503	Krāslava Municipality	LV
+Lielā Solka	s	56.1781	26.8503	Rušonas pagasts, Preiļu novads	LV
+Lielā Vecupe	s	57.2808	27.0786	Jaunannas pagasts, Aluksne kommun	LV
+Lielšķēdes Ezers	s	56.8925	22.2536	Vārmes pagasts, Kuldīga Municipality	LV
+Liemihtöoja	a	65.6006	28.3296	Koillismaa, Norra Österbotten	FI
+Liemikankaanoja	a	67.1332	25.2478	Rovaniemi, Lappland	FI
+Liemilampi	s	63.2262	27.1592	Kuopio, Landskapet Norra Savolax	FI
+Liemilampi	s	64.7350	27.1128	Norra Österbotten	FI
+Liemusuvanto	a	67.8735	29.1920	Itä-Lappi, Lappland	FI
+Lien See	s	47.9345	12.3879	Bayern	DE
+Lienbach	a	47.6341	13.3986	Politischer Bezirk Hallein, Salzburg	AT
+Lienbekken	a	60.0297	9.1064	Rollag, Buskerud	NO
+Lienenbach	a	48.7264	16.5300	Niederösterreich	AT
+Lienjoki	a	62.3973	24.3034	Keuruu, Mellersta Finland	FI
+Lienlampi	s	62.7559	31.2947	Joensuu, Norra Karelen	FI
+Lienne	a	50.4167	5.7833	Vallonien	BE
+Liensbek	a	54.0938	10.6265	Schleswig-Holstein	DE
+Liensbekken	a	59.4398	11.3411	Rakkestad, Østfold fylke	NO
+Lientjønna	s	59.2619	8.1652	Fyresdal, Telemark fylke	NO
+Liepalotas	a	54.9495	23.2513	Sakiai, Marijampolė	LT
+Liepas Dzelve	s	57.3000	25.0717	Straupes pagasts, Cēsis kommun	LV
+Liepas Dīķis	s	56.4822	22.1761	Zaņas pagasts, Saldus Rajons	LV
+Liepaslampi	s	61.6782	26.3699	Joutsa, Mellersta Finland	FI
+Liepeika	a	55.4359	24.7560	Ukmergė, Vilnius	LT
+Liepeika	a	55.5115	24.7460		LT
+Liepeka	a	54.8048	24.1786	Kaišiadorys, Kaunas	LT
+Liepelė	a	55.3672	25.2911	Moletai, Utena	LT
+Liepene	a	57.1584	25.0919	Cēsis kommun	LV
+Lieper See	s	52.8594	13.9757	Brandenburg	DE
+Lieper See	s	53.4360	12.9804	Mecklenburg-Vorpommern	DE
+Liepimäjoki	a	68.0461	23.6445	Tunturi-Lappi, Lappland	FI
+Liepimäjärvi	s	68.0301	23.7483	Lappland	FI
+Liepimälompolo	s	68.0481	23.6419	Tunturi-Lappi, Lappland	FI
+Liepiņu Dīķis	s	57.2494	25.5303	Veselavas pagasts, Cēsis kommun	LV
+Liepkalnu Dīķis	s	56.6681	21.2217	Vērgales pagasts, South Kurzeme Municipality	LV
+Liepna	a	57.3526	27.8580		LV
+Liepnas Dzirnezers	s	57.3458	27.4692	Liepnas pagasts, Aluksne kommun	LV
+Liepnitzsee	s	52.7483	13.5132	Brandenburg	DE
+Lieporas	a	56.5215	23.9092	Jelgava Municipality	LV
+Lieppajavri,bajit	s	70.1928	22.9006	Alta, Finnmark fylke	NO
+Lieppajåkka	a	70.2008	22.9189	Alta, Finnmark fylke	NO
+Lieps	s	53.4531	13.1589	Mecklenburg-Vorpommern	DE
+Liepsalas Ezers	s	56.5530	26.5340	Jēkabpils Municipality	LV
+Liepu Dīķis	s	56.9939	21.7078	Ēdoles pagasts, Kuldīga Municipality	LV
+Liepupe	a	57.4636	24.3849	Limbaži Municipality	LV
+Liepupes Dzirnezers	s	57.4642	24.4608	Liepupes pagasts, Limbaži Municipality	LV
+Liepupis	a	55.8833	22.1500		LT
+Liepupys	a	55.4563	24.0505	Panevėžys District Municipality, Panevėžys	LT
+Liepupys	a	55.4713	23.7898	Kėdainiai, Kaunas	LT
+Liepupė	a	55.1805	23.9257	Kėdainiai, Kaunas	LT
+Liepupė	a	55.9133	21.7661	Plungė, Telšiai	LT
+Liepurlampi	s	60.7207	27.9720	Lappeenranta, Södra Karelen	FI
+Liepājas Ezers	s	56.4570	21.0562	South Kurzeme Municipality	LV
+Lier-Damtjern	s	59.6181	11.4596	Indre Østfold, Østfold fylke	NO
+Lieranlampi	s	65.2944	28.1004	Oulunkaari, Norra Österbotten	FI
+Lierbach	a	48.3500	7.8500	Baden-Württemberg	DE
+Lierbekken	a	60.8170	9.7230	Etnedal, Innlandet fylke	NO
+Lierdamtjern øvre	s	59.6183	11.4726	Indre Østfold, Østfold fylke	NO
+Lierdemma	s	60.8257	9.6884	Etnedal, Innlandet fylke	NO
+Lieregasjohka	a	68.6815	21.6042	Tunturi-Lappi, Lappland	FI
+Lierelva	a	59.7494	10.2853	Lier, Buskerud	NO
+Lierengbekken	a	59.3443	10.2562	Vestfold fylke	NO
+Lierinlampi	s	62.8476	29.3836	Joensuu, Norra Karelen	FI
+Liernesbekken	a	64.9843	12.1693	Nærøysund, Trøndelag fylke	NO
+Lierulampi	a	61.8955	23.0406	Luoteis-Pirkanmaa, Birkaland	FI
+Lierulampi	s	66.0964	28.9331	Koillismaa, Norra Österbotten	FI
+Liervatnet	s	59.4986	8.4305	Kviteseid, Telemark fylke	NO
+Liervatnet	s	59.5821	5.4787	Sveio, Vestland fylke	NO
+Liese	a	51.1251	8.6126	Nordrhein-Westfalen	DE
+Liesel	a	46.9214	13.5756	Kärnten	AT
+Liesenbach	a	51.7129	8.2962	Nordrhein-Westfalen	DE
+Lieser	a	46.7833	13.6500	Kärnten	AT
+Lieser Bach	a	49.9156	7.0082	Rheinland-Pfalz	DE
+Liesienselkä	s	61.1080	28.0549	Lappeenranta, Södra Karelen	FI
+Liesijoki	a	61.8858	23.4435	Luoteis-Pirkanmaa, Birkaland	FI
+Liesijärvi	s	61.9438	23.4733	Tampere, Birkaland	FI
+Liesijärvi	s	61.9715	23.2196	Birkaland	FI
+Liesilammi	s	61.9216	23.4651	Tampere, Birkaland	FI
+Liesilampi	s	62.1868	22.9800	Luoteis-Pirkanmaa, Birkaland	FI
+Liesing	a	48.1333	16.4667	Niederösterreich	AT
+Liesing Bach	a	47.3333	15.0333	Steiermark	AT
+Liesioja	a	61.4240	22.3272	Pori, Satakunta	FI
+Liesioja	a	61.9591	23.2259	Luoteis-Pirkanmaa, Birkaland	FI
+Liesjoki	a	61.0473	25.2562	Lahti, Päijänne-Tavastland	FI
+Liesjoki	a	62.4540	24.3642	Keuruu, Mellersta Finland	FI
+Liesjoki	a	63.0323	26.9909	Sisä-Savo, Landskapet Norra Savolax	FI
+Liesjoki	a	63.0806	27.2074	Kuopio, Landskapet Norra Savolax	FI
+Liesjärvenoja	a	60.9132	23.8223	Egentliga Tavastland	FI
+Liesjärvenoja	a	60.9694	21.9863	Rauma, Satakunta	FI
+Liesjärvi	s	60.6696	23.9123		FI
+Liesjärvi	s	60.9216	23.8017	Egentliga Tavastland	FI
+Liesjärvi	s	61.6189	28.1029	Mikkeli, Södra Savolax	FI
+Liesjärvi	s	62.0135	24.8644	Jämsä, Mellersta Finland	FI
+Liesjärvi	s	62.4667	24.4500		FI
+Liesjärvi	s	62.6854	23.9694	Kuusiokunnat, Södra Österbotten	FI
+Liesjärvi	s	63.0288	27.0272	Landskapet Norra Savolax	FI
+Liesjärvi	s	63.0570	27.1605	Landskapet Norra Savolax	FI
+Lieskoskenoja	a	60.8491	28.1567	Lappeenranta, Södra Karelen	FI
+Lieslammi	s	60.7707	24.9803	Egentliga Tavastland	FI
+Lieslammi	s	60.9676	22.0696	Satakunta	FI
+Lieslamminjoki	a	61.6136	28.7767	Savonlinna, Södra Savolax	FI
+Lieslampi	s	61.6256	28.7810	Savonlinna, Södra Savolax	FI
+Liesmäenoja	a	61.1541	24.7988	Hämeenlinna, Egentliga Tavastland	FI
+Lieso	s	63.3097	25.8424	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liesoja	a	61.5427	22.2726	Pori, Satakunta	FI
+Liesoja	a	65.2630	25.3290	Norra Österbotten	FI
+Liesoja	a	65.3092	26.9679	Oulunkaari, Norra Österbotten	FI
+Liesonių I Tvenkinys	s	55.9920	25.6887	Rokiškis, Panevėžys	LT
+Liesonių II Tvenkinys	s	55.9925	25.6846	Rokiškis, Panevėžys	LT
+Liesonjoki	a	63.3169	25.8233	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Liessijoenlatvat	a	67.4463	29.0394	Itä-Lappi, Lappland	FI
+Liessijoki	a	67.5143	29.0372	Lappland	FI
+Liessuonoja	a	65.1532	25.6361	Oulu, Norra Österbotten	FI
+Liesulampi	s	62.5749	27.3804	Sisä-Savo, Landskapet Norra Savolax	FI
+Liesunlampi	s	62.2418	27.6563	Varkaus, Landskapet Norra Savolax	FI
+Liesvesi	s	62.5684	26.2754	Mellersta Finland	FI
+Lietauka	a	55.0244	24.4543	Jonava, Kaunas	LT
+Liete	s	61.9919	30.0601	Keski-Karjala, Norra Karelen	FI
+Lietejoki	a	64.6684	28.4872	Kajanaland	FI
+Lietejärvi	s	63.7410	24.8112	Ylivieska, Norra Österbotten	FI
+Lietejärvi	s	64.6856	28.1995	Kajanaland	FI
+Lietelammit	s	65.8705	26.6398	Rovaniemi, Lappland	FI
+Lietelampi	s	62.2520	29.1925	Savonlinna, Södra Savolax	FI
+Lietelampi	s	62.6392	27.8792	Varkaus, Landskapet Norra Savolax	FI
+Lietelampi	s	62.7867	31.2645	Joensuu, Norra Karelen	FI
+Lietelampi	s	63.3826	30.1966	Pielisen Karjala, Norra Karelen	FI
+Lietelampi	s	63.4223	30.5048	Pielisen Karjala, Norra Karelen	FI
+Lietelampi	s	63.7914	29.5491	Pielisen Karjala, Norra Karelen	FI
+Lietelampi	s	65.0046	29.5582	Kehys-Kainuu, Kajanaland	FI
+Lietensbeek	a	50.6833	4.0167	Province du Hainaut, Vallonien	BE
+Lieteoja	a	65.9089	26.5598	Rovaniemi, Lappland	FI
+Lieteperänoja	a	66.8084	26.0634	Rovaniemi, Lappland	FI
+Lietepuro	a	63.2492	28.8987	Joensuu, Norra Karelen	FI
+Lietepuro	a	63.2574	30.0806	Pielisen Karjala, Norra Karelen	FI
+Lietepuro	a	63.8939	30.0213	Kehys-Kainuu, Kajanaland	FI
+Lieteväylä	a	66.5159	25.7244	Rovaniemi, Lappland	FI
+Liethbach	a	52.7739	9.9046	Niedersachsen	DE
+Liethe	a	51.8285	11.6216	Sachsen-Anhalt	DE
+Liethmoorgraben	a	54.0433	10.5105	Schleswig-Holstein	DE
+Lietjärvi	s	61.4437	26.8485	Mikkeli, Södra Savolax	FI
+Lietjønn	s	58.4230	6.8910	Kvinesdal, Agder fylke	NO
+Lietjønn	s	58.6024	8.0634	Birkenes, Agder fylke	NO
+Lietlahdenjoki	a	61.9725	27.1775	Mikkeli, Södra Savolax	FI
+Lieto-oja	a	60.9530	23.3014	Forssa, Egentliga Tavastland	FI
+Lietoja	a	61.4609	29.0774	Imatra, Södra Karelen	FI
+Lietoja	a	62.9623	31.3768	Joensuu, Norra Karelen	FI
+Lietojanlampi	s	62.9881	31.2694	Joensuu, Norra Karelen	FI
+Lietojoki	a	60.9972	26.1117	Lahti, Päijänne-Tavastland	FI
+Lietolammi	s	60.6219	25.4028	Helsinki sub-region, Nyland	FI
+Lietonoja	a	60.6395	25.3334	Helsinki sub-region, Nyland	FI
+Lietsanoja	a	60.8516	22.4368	Loimaa, Egentliga Finland	FI
+Lietsonkanava	a	62.0178	30.0293	Keski-Karjala, Norra Karelen	FI
+Lietsonlahti	s	62.0150	30.0282	Keski-Karjala, Norra Karelen	FI
+Lietsonselkä	s	62.0120	30.0172	Keski-Karjala, Norra Karelen	FI
+Lietteenoja	a	67.0344	27.5684	Itä-Lappi, Lappland	FI
+Liettilampi	s	65.6165	29.0261	Koillismaa, Norra Österbotten	FI
+Liettilampi	s	65.7764	28.8969	Norra Österbotten	FI
+Lietukka	s	62.7629	28.8744	Joensuu, Norra Karelen	FI
+Lietukka	s	63.1516	28.8407	Norra Karelen	FI
+Lietukka	s	63.1631	29.0788	Joensuu, Norra Karelen	FI
+Lietukkajoki	a	62.7677	28.7989	Joensuu, Norra Karelen	FI
+Lietulampi	s	68.5823	26.7538	Pohjois-Lappi, Lappland	FI
+Lietvesi	s	61.4818	27.9933	Södra Savolax	FI
+Lietzensee	s	52.5064	13.2869	State of Berlin	DE
+Lieure	a	49.3741	1.3813	Eure, Normandie	FR
+Lievakkajoki	a	68.6632	26.8524	Pohjois-Lappi, Lappland	FI
+Lieve	a	51.0596	3.7163	Provincie Oost-Vlaanderen, Flandern	BE
+Lievejärvi	s	61.5859	24.9371	Tampere, Birkaland	FI
+Lievelderbeek	a	52.0167	6.5833	Gelderland	NL
+Lieverse Diep	a	53.1101	6.4432	Gemeente Noordenveld, Drenthe	NL
+Lievestuoreenjärvi	s	62.3200	26.1454	Mellersta Finland	FI
+Lievevaart	a	51.0920	3.6512	Provincie Oost-Vlaanderen, Flandern	BE
+Lievijärvi	s	61.3620	22.5483	Satakunta	FI
+Lieviskänjärvi	s	61.5460	28.7217	Mikkeli, Södra Savolax	FI
+Lievkiesåejtjonne	s	64.5383	13.0476	Namsskogan, Trøndelag fylke	NO
+Lievlanrassejåkka	a	70.2675	28.2668	Tana, Finnmark fylke	NO
+Lievokko-oja	a	66.4453	27.1817	Itä-Lappi, Lappland	FI
+Lievosenjärvi	s	64.1950	26.2113	Norra Österbotten	FI
+Lievosenoja	a	64.2097	26.2391	Haapavesi-Siikalatva, Norra Österbotten	FI
+Lievosenoja	a	64.8020	26.0770	Oulu, Norra Österbotten	FI
+Lievosenpuro	a	62.8405	27.3114	Kuopio, Landskapet Norra Savolax	FI
+Lievostenjoki	a	63.3505	24.6976	Kaustinen, Mellersta Österbotten	FI
+Liezēris	s	57.0058	26.0537	Madonas novads	LV
+Lieđasjávri	s	68.5219	23.3866	Lappland	FI
+Lieģu Dīķis	s	56.6900	23.8439	Cenu pagasts, Jelgava Municipality	LV
+Liešnica	a	48.5465	19.8529	Banská Bystrica	SK
+Liège	a	45.6000	2.2500	Corrèze, New Aquitaine	FR
+Lièpvrette	a	48.2899	7.3812	Bas-Rhin, Grand Est	FR
+Lié	a	48.0144	-2.6510	Morbihan, Bretagne	FR
+River Liever	a	56.4833	-5.1500	Argyll and Bute, Skottland	GB
+Río Liendre	a	40.3558	-2.2240	Provincia de Cuenca, Kastilien-La Mancha	ES
+Étang de la Lieue	s	48.9395	4.8496	Marne, Grand Est	FR
+Étang des Liesses	s	47.9786	2.2929	Loiret, Centre-Val de Loire	FR
+Lieboda	o	64.8276	15.9813	Vilhelmina kommun	SE
+Liedakka	o	68.3673	21.5675	Karesuando, Kiruna kommun	SE
+Liedik	o	67.6259	19.3873	Gällivare kommun	SE
+Liehittäjä	o	66.2661	23.4200	Hietaniemi, Övertorneå kommun	SE
+Lieholm	o	55.4680	13.2587	Fru Alstad, Trelleborgs kommun	SE
+Liekerdaelie	o	63.0782	13.7534	Hallen, Åre kommun	SE
+Liemåla	o	57.3633	15.6384	Gårdveda, Hultsfreds kommun	SE
+Lien	o	55.5329	13.6864	Sövde, Sjöbo kommun	SE
+Lien	o	56.2172	13.9212	Norra Sandby, Hässleholms kommun	SE
+Lien	o	58.9096	11.3705	Skee, Strömstads kommun	SE
+Lien	o	59.0040	11.4199	Skee, Strömstads kommun	SE
+Lien	o	63.0881	16.4788	Ragunda kommun	SE
+Lien	o	63.2555	14.6506	Ås, Krokoms kommun	SE
+Lien	o	63.3683	14.4677	Aspås, Krokoms kommun	SE
+Lien	o	63.5835	13.9810	Offerdal, Krokoms kommun	SE
+Lienshyttan	o	59.8075	15.5361	Skinnskatteberg, Skinnskattebergs kommun	SE
+Liensten	o	58.9058	11.3889	Skee, Strömstads kommun	SE
+Lierna	o	56.0246	13.2297	Riseberga, Klippans kommun	SE
+Liesmedstorp	o	60.4472	13.4880	Norra Ny, Torsby kommun	SE
+Liesta	o	59.7455	18.3955	Rimbo, Norrtälje kommun	SE
+Liestalund	o	59.7464	18.4001	Rimbo, Norrtälje kommun	SE
+Lievek	o	66.7794	18.1212	Jokkmokk, Jokkmokks kommun	SE
+Lieđek	o	68.3602	21.5849	Karesuando, Kiruna kommun	SE
+Norra Lien	o	59.6429	12.1084	Järnskog, Eda kommun	SE
+Södra Lien	o	59.6318	12.1114	Järnskog, Eda kommun	SE
+Liedakkala	o	65.8541	24.5877	Kemi-Tornio, Lappland	FI
+Liedenpohja	o	62.3743	23.6397	Ylä-Pirkanmaa, Birkaland	FI
+Liedenpohja	o	62.5500	23.6667	Kuusiokunnat, Södra Österbotten	FI
+Liedes	o	63.5088	24.0908	Kaustinen, Mellersta Österbotten	FI
+Liedonperä	o	60.6001	22.6735	Turku, Egentliga Finland	FI
+Liefaret	o	59.0763	10.1990	Larvik, Vestfold fylke	NO
+Liehu	o	60.8942	26.0774	Lahti, Päijänne-Tavastland	FI
+Liehunkulma	o	61.5398	24.9154	Tampere, Birkaland	FI
+Liekinvaara	o	64.5987	29.7922	Kehys-Kainuu, Kajanaland	FI
+Liekokylä	o	65.6590	26.4687	Oulunkaari, Norra Österbotten	FI
+Liekonen	o	61.0429	24.2323	Hämeenlinna, Egentliga Tavastland	FI
+Lielahti	o	61.3730	23.0421	Lounais-Pirkanmaa, Birkaland	FI
+Lielax	o	60.3154	22.4088	Åboland-Turunmaa, Egentliga Finland	FI
+Lien	o	60.9218	10.0348	Nordre Land, Innlandet fylke	NO
+Lienden	o	61.2693	10.5797	Øyer, Innlandet fylke	NO
+Lienperä	o	62.3950	24.2850	Keuruu, Mellersta Finland	FI
+Lieponvaara	o	62.6903	30.6787	Joensuu, Norra Karelen	FI
+Lieppa	o	65.1000	27.6500	Kehys-Kainuu, Kajanaland	FI
+Lier	o	59.5833	5.4833	Sveio, Vestland fylke	NO
+Lier	o	59.6493	10.7970	Ås, Akershus fylke	NO
+Lieranta	o	60.5091	21.8724	Turku, Egentliga Finland	FI
+Lierfoss	o	59.9187	11.5318	Aurskog-Høland, Akershus fylke	NO
+Lierskogen	o	59.8198	10.3308	Lier, Buskerud	NO
+Lierstranda	o	59.7554	10.2614	Lier, Buskerud	NO
+Liesharju	o	61.0720	28.3337	Lappeenranta, Södra Karelen	FI
+Liesjärvenkulma	o	60.9272	21.9742	Rauma, Satakunta	FI
+Liesjärvi	o	60.6953	23.9402	Egentliga Tavastland	FI
+Liesjärvi	o	62.4497	24.5034	Keuruu, Mellersta Finland	FI
+Liesjärvi	o	63.0565	27.1541	Kuopio, Landskapet Norra Savolax	FI
+Lieskylä	o	62.5372	23.9081	Kuusiokunnat, Södra Österbotten	FI
+Lieslahti	o	61.1258	27.9007	Lappeenranta, Södra Karelen	FI
+Liesmäki	o	62.7216	23.8407	Kuusiokunnat, Södra Österbotten	FI
+Liesniemi	o	60.3128	22.6875	Egentliga Finland	FI
+Lieso	o	61.1684	24.9129	Hämeenlinna, Egentliga Tavastland	FI
+Lietekylä	o	64.6824	28.2101	Kehys-Kainuu, Kajanaland	FI
+Lietsa	o	60.8130	24.0781	Hämeenlinna, Egentliga Tavastland	FI
+Lietsa	o	60.8160	22.4333	Loimaa, Egentliga Finland	FI
+Lietso	o	62.0147	30.0403	Keski-Karjala, Norra Karelen	FI
+Lietsonkulma	o	60.9685	21.7964	Vakka-Suomi, Egentliga Finland	FI
+Lietsuo	o	60.6217	22.6274	Egentliga Finland	FI
+Liettinen	o	61.1901	21.8670	Rauma, Satakunta	FI
+Lievestuore	o	62.2616	26.1985	Jyväskylä, Mellersta Finland	FI
+Lievikoski	o	61.3546	22.4804	Pori, Satakunta	FI
+Lievisenmäki	o	63.6599	28.3620	Koillis-Savo, Landskapet Norra Savolax	FI
+Lieviskä	o	61.5485	28.7255	Mikkeli, Södra Savolax	FI
+Lieviö	o	60.2775	24.2312	Helsinki sub-region, Nyland	FI
+Lievola	o	62.5872	27.7995	Varkaus, Landskapet Norra Savolax	FI
+Lievola	o	64.3579	25.1257	Raahe, Norra Österbotten	FI
+Lievola	o	64.4333	26.8167	Kajaani, Kajanaland	FI
+Lievoperä	o	64.2693	26.1307	Haapavesi-Siikalatva, Norra Österbotten	FI
+Liebben	v	66.9322	18.5836	Jokkmokk, Jokkmokks kommun	SE
+Liebbenguojkka	v	66.9262	18.6012	Jokkmokk, Jokkmokks kommun	SE
+Lienkalven	v	59.8085	15.4931	Skinnskatteberg, Skinnskattebergs kommun	SE

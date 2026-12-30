@@ -1,0 +1,88 @@
+Blauwgrond	T	5.8434	-55.1193	Paramaribo	SR	31483
+Blauwput	T	50.8859	4.7241	Flandern	BE	30215
+Blaubeuren	T	48.4121	9.7843	Baden-Württemberg	DE	11797
+Blauvelt	T	41.0634	-73.9576	New York	US	5689
+Blaufelden	T	49.2978	9.9739	Baden-Württemberg	DE	5348
+Blaugies	T	50.3722	3.8058	Vallonien	BE	1401
+Blausasc	T	43.8057	7.3648	Provence-Alpes-Côte d'Azur	FR	1302
+Blauzac	T	43.9631	4.3675	Occitanie	FR	1031
+Blauen	T	47.4499	7.5194	Basel-Landschaft	CH	676
+Blauwhuis	T	53.0213	5.5336	Friesland	NL	600
+Blaubach	T	49.5667	7.4000	Rheinland-Pfalz	DE	463
+Blaustein	T	48.4166	9.9174	Baden-Württemberg	DE
+Blausjaure	s	65.2643	18.6271	Malå kommun	SE
+Blausjaurselet	s	65.2694	18.6848	Malå kommun	SE
+Lill-Blausjaure	s	65.2556	18.7198	Malå kommun	SE
+Blau	a	42.9822	2.0031	Aude, Occitanie	FR
+Blau	a	48.3953	9.9906	Baden-Württemberg	DE
+Blaubach	a	49.2589	9.9892	Baden-Württemberg	DE
+Blaubach	a	49.9809	7.9700	Hessen	DE
+Blaudevassbekken	a	58.9427	6.6834	Sirdal, Agder fylke	NO
+Blaudevatn	s	58.9368	6.6944	Sirdal, Agder fylke	NO
+Blaue Flut	a	50.9731	12.4224		DE
+Blaue Kuhle	s	52.3500	11.5500	Sachsen-Anhalt	DE
+Blaue Lacke	s	46.9917	11.1763	Politischer Bezirk Innsbruck Land, Tyrolen	AT
+Blauenbach	a	47.7665	7.6740	Baden-Württemberg	DE
+Blauer See	s	47.2930	9.8480	Politischer Bezirk Dornbirn, Vorarlberg	AT
+Blauer See	s	47.6500	9.7667	Baden-Württemberg	DE
+Blauer See	s	52.4030	9.8512	Niedersachsen	DE
+Blauer See	s	52.4134	7.4144	Niedersachsen	DE
+Blauer See	s	52.4198	9.5503	Niedersachsen	DE
+Blaugrevatnet	s	58.8118	7.2978	Åseral, Agder fylke	NO
+Blaui Glunta	s	46.6720	7.9771	Interlaken-Oberhasli District, Bern	CH
+Blaulache	a	48.5333	9.1333	Baden-Württemberg	DE
+Blaurtjødna	s	60.6736	5.7246	Vaksdal, Vestland fylke	NO
+Blaus Seewji	s	46.1809	8.0418	Brig District, Valais	CH
+Blausee	s	46.2152	7.9505	Valais	CH
+Blausee	s	46.3162	8.1211	Raron District, Valais	CH
+Blausee	s	46.3905	8.0445	Raron District, Valais	CH
+Blausee	s	46.5324	7.6648		CH
+Blausee	s	46.6974	9.0408	Region Surselva, Graubünden	CH
+Blausee	s	46.7712	8.2532	Obwalden	CH
+Blausee	s	49.2874	8.5045	Karlsruhe Region, Baden-Württemberg	DE
+Blauseeli	s	46.6147	8.5113	Uri	CH
+Blautakvísl	a	63.4405	-18.6808	Syd	IS
+Blautakvísl	a	63.9520	-19.3578	Syd	IS
+Blautakvísl	a	64.0050	-17.4684	Syd	IS
+Blautakvísl	a	64.1439	-18.9991	Syd	IS
+Blautakvísl	a	64.1926	-19.4747	Syd	IS
+Blautakvísl	a	64.2929	-19.3491	Syd	IS
+Blautakvísl	a	64.5529	-18.7657	Syd	IS
+Blautbekken	a	62.6666	9.2640	Oppdal, Trøndelag fylke	NO
+Blautbotenbekken	a	64.0987	11.8337	Steinkjer, Trøndelag fylke	NO
+Blautbotn	s	64.0889	11.8304	Steinkjer, Trøndelag fylke	NO
+Blautdalstjenn	s	59.1615	9.3153	Skien, Telemark fylke	NO
+Blautebekk	a	58.5020	8.6748	Froland, Agder fylke	NO
+Blautebekk	a	59.2122	9.3283	Skien, Telemark fylke	NO
+Blautegrjotbekken	a	59.2532	7.4536	Valle, Agder fylke	NO
+Blautegrjotsbekken	a	59.3094	7.4583	Valle, Agder fylke	NO
+Blautemyrbekken heimre	a	59.2698	7.4325	Valle, Agder fylke	NO
+Blautemyrbekken nørdre	a	59.2686	7.4304	Valle, Agder fylke	NO
+Blautetjønn	s	58.3074	8.4138	Lillesand, Agder fylke	NO
+Blautetjønn	s	58.6783	8.4305	Åmli, Agder fylke	NO
+Blautmyrbekken	a	61.5385	9.5538	Nord-Fron, Innlandet fylke	NO
+Blautmyrbekken	a	64.0892	13.0963	Snåase - Snåsa, Trøndelag fylke	NO
+Blautmyrbekken	a	64.8833	13.8458	Raarvihke - Røyrvik, Trøndelag fylke	NO
+Blautmyrelva	a	69.7669	28.9916	Sør-Varanger, Finnmark fylke	NO
+Blautmyrputten	s	60.7707	9.8378	Nordre Land, Innlandet fylke	NO
+Blautmyrtjenn	s	58.7693	8.9167	Vegårshei, Agder fylke	NO
+Blautmyrtjenn	s	58.8051	8.6832	Vegårshei, Agder fylke	NO
+Blautmyrvatnan	s	69.7811	29.0247	Sør-Varanger, Finnmark fylke	NO
+Blautnesbekken	a	64.6683	13.6910	Lierne, Trøndelag fylke	NO
+Blautopf	s	48.4190	9.7830	Baden-Württemberg	DE
+Blautseterbekken	a	64.3080	12.2738	Snåase - Snåsa, Trøndelag fylke	NO
+Blautulón	s	64.0237	-18.5266	Syd	IS
+Blautós	s	64.3464	-22.0179	Västra	IS
+Blauwasser	a	48.1130	7.5835	Baden-Württemberg	DE
+Blauwe Meer	s	52.8831	6.4081	Drenthe	NL
+Blauwe Wetering	a	51.8392	5.5491	Gelderland	NL
+Blauwepoortbeek	a	51.2500	3.7000	Provincie Oost-Vlaanderen, Flandern	BE
+Blauzda	a	55.2833	25.6087	Moletai, Utena	LT
+Blauzgalas	a	55.9526	22.5894	Telšiai	LT
+Blåurbekken	a	60.0551	8.6966	Tinn, Telemark fylke	NO
+Blåurdbekken	a	62.7307	10.4488	Midtre Gauldal, Trøndelag fylke	NO
+Blåurdintjønnan	s	60.1054	8.5166	Tinn, Telemark fylke	NO
+Blåurdtjønn	s	60.1059	8.5114	Tinn, Telemark fylke	NO
+Blåurdtjørna	s	62.7021	10.4637	Midtre Gauldal, Trøndelag fylke	NO
+Blausjaur	o	65.2789	18.6371	Malå kommun	SE
+Blausjaurbrännan	o	65.2681	18.6317	Malå kommun	SE

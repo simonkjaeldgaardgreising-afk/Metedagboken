@@ -1,0 +1,156 @@
+Fjorden	s	56.8602	15.5611	Hälleberga, Nybro kommun	SE
+Fjortontjärnflon	s	62.7225	15.7101	Bräcke kommun	SE
+Fjosoken	s	65.5263	16.8294	Sorsele kommun	SE
+Fjosoken	s	65.6026	16.6394	Sorsele kommun	SE
+Fjölabrobäcken	a	57.0670	12.4045	Spannarp, Varbergs kommun	SE
+Fjölabäcken	a	58.0058	14.1015	Gustav Adolf, Habo kommun	SE
+Fjöladammen	s	60.7464	12.5394	Södra Finnskoga, Torsby kommun	SE
+Fjölatjärnsbäcken	a	59.4915	11.7582	Töcksmark, Årjängs kommun	SE
+Fjölbroån	a	58.2674	13.2568	Norra Vånga, Vara kommun	SE
+Fjölbusjödammen	a	61.7741	12.2439	Idre, Älvdalens kommun	SE
+Fjölbusjön	s	61.7762	12.2281	Idre, Älvdalens kommun	SE
+Fjölbutjärnen	s	61.7710	12.2379	Idre, Älvdalens kommun	SE
+Fjölbäcken	a	60.6048	12.9132	Dalby, Torsby kommun	SE
+Fjöldammen	s	59.6848	14.9070	Järnboås, Nora kommun	SE
+Fjöletjärnen	s	59.4592	12.8213	Stavnäs, Arvika kommun	SE
+Fjölevatten	s	58.5926	11.8468	Hede, Munkedals kommun	SE
+Fjölungstjärnen	s	61.7247	14.4833	Lillhärdal, Härjedalens kommun	SE
+Fjölån	a	58.7865	11.7047	Naverstad, Tanums kommun	SE
+Fjöstjärnen	s	63.3067	15.0932	Lit, Östersunds kommun	SE
+Fjösviken	s	63.8911	14.3549	Hotagen, Krokoms kommun	SE
+Fjösviktjärnen	s	63.8972	14.3423	Hotagen, Krokoms kommun	SE
+Mellersta Fjölatjärnen	s	59.5038	11.7450	Töcksmark, Årjängs kommun	SE
+Norra Fjölatjärnen	s	59.5093	11.7366	Töcksmark, Årjängs kommun	SE
+Södra Fjölatjärnen	s	59.4952	11.7525	Töcksmark, Årjängs kommun	SE
+Fjogstadvatnet	s	58.8872	5.8187	Sandnes, Rogaland fylke	NO
+Fjoltjønna	s	65.5711	14.2358	Hattfjelldal, Nordland fylke	NO
+Fjorda	s	60.4435	10.2347	Gran, Innlandet fylke	NO
+Fjordabekken	a	64.1777	10.2732	Åfjord, Trøndelag fylke	NO
+Fjordatjørnan	s	63.6794	8.5749	Frøya, Trøndelag fylke	NO
+Fjordavatnet	s	63.5565	9.6163	Orkland, Trøndelag fylke	NO
+Fjordbotnelva	a	69.8543	20.8207	Nordreisa, Troms fylke	NO
+Fjordbotnvatnet	s	71.0055	23.9653	Måsøy, Finnmark fylke	NO
+Fjorde Kiletjønni	s	59.6385	7.3901	Bykle, Agder fylke	NO
+Fjordingsbekken	a	62.3269	11.6419	Os, Innlandet fylke	NO
+Fjordingsbekken	a	62.4721	11.1735	Os, Innlandet fylke	NO
+Fjordjordelva	a	68.7316	15.8161	Sortland, Nordland fylke	NO
+Fjordomsbekken	a	63.0883	11.2994	Selbu, Trøndelag fylke	NO
+Fjordongsbekken	a	59.5145	7.3662	Bykle, Agder fylke	NO
+Fjordungråsa	a	58.8582	6.2429	Gjesdal, Rogaland fylke	NO
+Fjordungsbekken	a	58.6031	6.5138	Lund, Rogaland fylke	NO
+Fjordungsbekken	a	60.0031	9.1172	Rollag, Buskerud	NO
+Fjordungsbekken	a	61.7101	11.1305	Rendalen, Innlandet fylke	NO
+Fjordungsbekken	a	61.7487	11.3771	Rendalen, Innlandet fylke	NO
+Fjordungsbekken	a	61.9962	10.3674	Alvdal, Innlandet fylke	NO
+Fjordungsbekken	a	62.0352	11.4814	Rendalen, Innlandet fylke	NO
+Fjordungsbekken	a	62.0494	10.2295	Alvdal, Innlandet fylke	NO
+Fjordungsbekken	a	62.0930	11.0534	Rendalen, Innlandet fylke	NO
+Fjordungstjønna	s	62.3425	11.6455	Os, Innlandet fylke	NO
+Fjordungstjørni	s	58.5490	6.7623	Sirdal, Agder fylke	NO
+Fjordungstjørnin	s	62.0613	10.1951	Alvdal, Innlandet fylke	NO
+Fjordungvatnet	s	58.5051	7.6285	Evje og Hornnes, Agder fylke	NO
+Fjordvatna	s	64.1702	10.2827	Åfjord, Trøndelag fylke	NO
+Fjordvatnet	s	70.5405	23.4105	Hammerfest, Finnmark fylke	NO
+Fjorføtletjørn	s	59.0402	8.5907	Nissedal, Telemark fylke	NO
+Fjoromsbekken	a	63.1467	11.1085	Selbu, Trøndelag fylke	NO
+Fjortjørnane	s	58.1537	8.1633	Lillesand, Agder fylke	NO
+Fjosanbekken	a	60.0674	8.9033	Tinn, Telemark fylke	NO
+Fjosatjørn	s	58.4780	6.2912	Lund, Rogaland fylke	NO
+Fjosbuelva	a	58.9428	8.9428	Gjerstad, Agder fylke	NO
+Fjosbutjern	s	58.9658	8.8952	Gjerstad, Agder fylke	NO
+Fjoshaugbekken	a	59.8042	8.9823	Notodden, Telemark fylke	NO
+Fjoshovdtjørni	s	59.6373	8.6372	Hjartdal, Telemark fylke	NO
+Fjotetjørna	s	59.7304	6.3943	Sauda, Rogaland fylke	NO
+Fjotlandstjødna	s	58.5264	6.9896	Kvinesdal, Agder fylke	NO
+Fjotlandsvatnet	s	58.5199	6.9655	Kvinesdal, Agder fylke	NO
+Fjórðungakvísl	a	64.7780	-18.3014	Syd	IS
+Fjórðungsvatn	s	64.9016	-18.0312	Þingeyjarsveit, Nordöst	IS
+Fjósabölt	s	66.0167	-22.1667	Västfjordarna	IS
+Fjölkoträsket	s	63.6482	23.1265	Jakobstadsregionen, Österbotten	FI
+Fjøbekken	a	60.5345	9.7347	Sør-Aurdal, Innlandet fylke	NO
+Fjøddetjønn store	s	59.2731	7.3210	Valle, Agder fylke	NO
+Fjøddetjønni lisle	s	59.2752	7.3260	Valle, Agder fylke	NO
+Fjøddetjønnin	s	59.0838	7.5854	Valle, Agder fylke	NO
+Fjølabrubekken	a	60.2045	11.9411	Kongsvinger, Innlandet fylke	NO
+Fjølabubekken	a	61.2318	11.6838	Åmot, Innlandet fylke	NO
+Fjølabutjønna	s	61.3980	12.3385	Trysil, Innlandet fylke	NO
+Fjølabutjønni	s	59.6391	8.4882	Seljord, Telemark fylke	NO
+Fjølahyttbekken	a	60.4428	10.6357	Gran, Innlandet fylke	NO
+Fjølangstjern	s	60.7150	9.1260	Gol, Buskerud	NO
+Fjølatjern	s	59.7860	11.5836	Aurskog-Høland, Akershus fylke	NO
+Fjølatjørna	s	64.4042	11.8308	Overhalla, Trøndelag fylke	NO
+Fjølatjørni	s	60.9027	7.2815	Aurland, Vestland fylke	NO
+Fjølbubekken	a	62.0083	11.5181	Rendalen, Innlandet fylke	NO
+Fjølbubekken	a	62.6891	9.3410	Oppdal, Trøndelag fylke	NO
+Fjølbutjenna	s	59.0201	9.4297	Bamble, Telemark fylke	NO
+Fjølbutjønna	s	61.5020	11.1642	Stor-Elvdal, Innlandet fylke	NO
+Fjølbutjørna	s	62.6812	9.3250	Oppdal, Trøndelag fylke	NO
+Fjølbuvannet	s	59.0180	9.4444	Bamble, Telemark fylke	NO
+Fjøllstøylbekken	a	59.3384	8.0466	Fyresdal, Telemark fylke	NO
+Fjølstadbekken	a	63.4140	10.6393	Malvik, Trøndelag fylke	NO
+Fjøltjernet	s	60.7176	10.1301	Søndre Land, Innlandet fylke	NO
+Fjølungen	s	60.0852	12.2366	Eidskog, Innlandet fylke	NO
+Fjølvatnet	s	63.7490	10.4966	Indre Fosen, Trøndelag fylke	NO
+Fjølvikbekken	a	63.5814	10.1944	Trøndelag fylke	NO
+Fjølåa	a	60.5373	11.8140	Åsnes, Innlandet fylke	NO
+Fjølåbekken	a	60.5485	11.7772	Åsnes, Innlandet fylke	NO
+Fjølåstjørna	s	63.2103	9.6544	Orkland, Trøndelag fylke	NO
+Fjøløyvatnet	s	59.0890	5.5832	Stavanger, Rogaland fylke	NO
+Fjøratjenn	s	60.2349	9.4340	Sigdal, Buskerud	NO
+Fjørbekktjernet	s	59.7271	11.9361	Aurskog-Høland, Akershus fylke	NO
+Fjøringsbekken	a	60.3991	7.1554	Eidfjord, Vestland fylke	NO
+Fjørkentjønnet	s	61.3442	10.5579	Øyer, Innlandet fylke	NO
+Fjørni	s	59.0847	7.4511	Valle, Agder fylke	NO
+Fjørsjøen	s	60.1718	12.4292	Kongsvinger, Innlandet fylke	NO
+Fjørungsbekken	a	60.3748	7.1747	Eidfjord, Vestland fylke	NO
+Fjørvatnet	s	69.1704	29.2655	Sør-Varanger, Finnmark fylke	NO
+Fjøsbekken	a	62.8999	7.9999	Gjemnes, Møre og Romsdal	NO
+Fjøsbekken	a	63.0750	9.7801	Orkland, Trøndelag fylke	NO
+Fjøsdalbekken	a	64.4922	13.4987	Lierne, Trøndelag fylke	NO
+Fjøsdalbekkenbekken	a	60.0354	11.5549	Nes, Akershus fylke	NO
+Fjøsdalsbekken	a	60.1694	10.8701	Nannestad, Akershus fylke	NO
+Fjøsdalsvatnet	s	66.9617	14.5415	Beiarn, Nordland fylke	NO
+Fjøselva	a	61.7152	6.3676	Gloppen, Vestland fylke	NO
+Fjøselva	a	69.8040	20.9132	Nordreisa, Troms fylke	NO
+Fjøsen	s	67.6406	15.6377	Sørfold, Nordland fylke	NO
+Fjøslibekken	a	62.7957	8.8060	Surnadal, Møre og Romsdal	NO
+Fjøsmyrdiket	a	67.3072	15.4258	Fauske, Nordland fylke	NO
+Fjøsnavatnet	s	59.6908	5.9064	Etne, Vestland fylke	NO
+Fjøsneselva	a	68.3860	17.5937	Narvik, Nordland fylke	NO
+Fjøsseterbekken	a	60.4683	9.3297	Flå, Buskerud	NO
+Fjøstjenn	s	58.8418	9.0131	Gjerstad, Agder fylke	NO
+Fjøstjønna	s	61.7725	11.5799	Rendalen, Innlandet fylke	NO
+Fjøstjønna	s	62.9083	6.9658	Hustadvika, Møre og Romsdal	NO
+Fjøstjønna	s	63.0408	8.9763	Surnadal, Møre og Romsdal	NO
+Fjøstrøbekken	a	62.5324	11.4832	Røros, Trøndelag fylke	NO
+Fjøsvannet	s	70.1658	19.2193	Karlsøy, Troms fylke	NO
+Fjøsvatnet	s	64.2590	10.6968	Osen, Trøndelag fylke	NO
+Fjøsvikelva	a	70.2401	19.5146	Karlsøy, Troms fylke	NO
+Fjøsåga	a	66.9654	14.6462	Nordland fylke	NO
+Fjøsåstjernet	s	59.4338	9.6355	Kongsberg, Buskerud	NO
+Fjol-Perstorp	o	60.3678	12.6098	Östmark, Torsby kommun	SE
+Fjoln	o	59.6200	13.3449	Stora Kil, Kils kommun	SE
+Fjolsta	o	62.2839	17.0779	Sundsvalls kommun	SE
+Fjorden	o	58.6220	11.2927	Tanum, Tanums kommun	SE
+Fjortontorpet	o	55.9796	13.3289	Billinge, Eslövs kommun	SE
+Fjölbu	o	58.8474	11.6683	Naverstad, Tanums kommun	SE
+Fjöleberget	o	59.4572	12.7750	Stavnäs, Arvika kommun	SE
+Fjölebro	o	56.7223	16.3075	Kläckeberga, Kalmar kommun	SE
+Fjölebro	o	57.9277	13.2292	Od, Herrljunga kommun	SE
+Fjösa	o	62.9047	14.6315	Hackås, Bergs kommun	SE
+Fjösbo	o	59.2073	11.9835	Torrskog, Bengtsfors kommun	SE
+Fjösåsen	o	62.9615	14.2356	Oviken, Bergs kommun	SE
+Norra Fjöle	o	59.4739	12.7776	Stavnäs, Arvika kommun	SE
+Södra Fjöle	o	59.4664	12.7792	Stavnäs, Arvika kommun	SE
+Fjone	o	59.1541	8.4520	Nissedal, Telemark fylke	NO
+Fjordbotn	o	68.6729	17.6958	Gratangen, Troms fylke	NO
+Fjordbukta	o	70.1796	23.3778	Alta, Finnmark fylke	NO
+Fjordgard	o	69.5089	17.6283	Senja, Troms fylke	NO
+Fjordvangen	o	59.8292	10.6952	Nesodden, Akershus fylke	NO
+Fjotland	o	58.5264	6.9921	Kvinesdal, Agder fylke	NO
+Fjørtoft	o	62.7000	6.3667	Ålesund, Møre og Romsdal	NO
+Fjölaviken	v	56.8933	13.6388	Odensjö, Ljungby kommun	SE
+Fjölviken	v	59.4661	12.7675	Stavnäs, Arvika kommun	SE
+Fjösnäsviken	v	63.9570	15.0482	Ström, Strömsunds kommun	SE
+Fjösviken	v	62.9040	14.6274	Hackås, Bergs kommun	SE
+Fjösviken	v	63.8922	14.3574	Hotagen, Krokoms kommun	SE

@@ -1,0 +1,71 @@
+Hahnbach	T	49.5339	11.8030	Bayern	DE	5257
+Hahnville	T	29.9766	-90.4090	Louisiana	US	3344
+Hahn	T	49.7947	8.5555	Hessen	DE	2900
+Hahnstätten	T	50.3000	8.0667	Rheinland-Pfalz	DE	2900
+Hahira	T	30.9913	-83.3727	Georgia	US	2899
+Hahndorf	T	-35.0286	138.8078	South Australia	AU	2715
+Hahnheim	T	49.8608	8.2369	Rheinland-Pfalz	DE	1619
+Hähnichen	T	51.3654	14.8610	Sachsen	DE	1528
+Hahausen	T	51.9500	10.2167	Niedersachsen	DE	953
+HaH̱otrim	T	32.7519	34.9569	Haifa	IL	858
+Hahnenbach	T	49.8096	7.4199	Rheinland-Pfalz	DE	653
+Hahn	T	49.9667	7.2667	Rheinland-Pfalz	DE	542
+Hahnweiler	T	49.5667	7.2167	Rheinland-Pfalz	DE	236
+Hahn bei Marienberg	T	50.6328	7.9411	Rheinland-Pfalz	DE
+Hahoe-dong	T	42.5042	130.4952	North Hamgyong	KP
+Háhkitjávrre	s	66.6623	20.6045	Jokkmokk, Jokkmokks kommun	SE
+Háhkkuojávrieh	s	65.6195	19.7209	Arvidsjaur, Arvidsjaurs kommun	SE
+Háhppmisjjågåsj	a	66.5263	18.8504	Jokkmokk, Jokkmokks kommun	SE
+Háhppmisjjågåsj	s	66.5219	18.8344	Jokkmokk, Jokkmokks kommun	SE
+Hähkkávrrie	s	65.8842	17.6115	Arjeplog, Arjeplogs kommun	SE
+Håhpálisjávrátj	s	66.3142	17.9316	Arjeplog, Arjeplogs kommun	SE
+Håhulteån	a	58.8727	14.3059	Hova, Gullspångs kommun	SE
+Hahilonoja	a	61.2342	23.5994	Tampere, Birkaland	FI
+Hahjärvi	s	61.4419	25.1124	Lahti, Päijänne-Tavastland	FI
+Hahkamanlammi	s	61.9411	21.6000	Pori, Satakunta	FI
+Hahlajoki	a	60.5484	23.9855	Nyland	FI
+Hahle	a	51.5685	10.2206		DE
+Hahmajoki	a	60.8754	25.4788	Lahti, Päijänne-Tavastland	FI
+Hahmajärvi	s	60.8996	25.4474	Päijänne-Tavastland	FI
+Hahmajärvi	s	61.5480	23.0088	Birkaland	FI
+Hahmajärvi	s	61.5892	24.9984	Birkaland	FI
+Hahmo-oja	a	61.2900	22.7111	Birkaland	FI
+Hahmojärvi	s	61.4055	23.5966	Egentliga Finland	FI
+Hahnebach	a	50.8500	13.0833	Sachsen	DE
+Hahnenbach	a	49.7847	7.4612	Rheinland-Pfalz	DE
+Hahnenbach	a	49.9036	7.8281	Rheinland-Pfalz	DE
+Hahnenbach	a	53.0640	9.5725	Niedersachsen	DE
+Hahnenbek	a	53.5594	10.3265	Schleswig-Holstein	DE
+Hahnenkammsee	s	48.9620	10.7200	Regierungsbezirk Mittelfranken, Bayern	DE
+Hahnenknoop-Hetthorner Moorkanal	a	53.4505	8.6200	Niedersachsen	DE
+Hahnenmoorgraben	a	52.5707	10.3396	Niedersachsen	DE
+Hahnenmoorkanal	a	52.6851	7.6480	Niedersachsen	DE
+Hahnensee	s	46.4676	9.8284		CH
+Hahner Bäke	a	53.3000	8.2500	Niedersachsen	DE
+Hahner Bäke	a	53.3033	8.1934	Niedersachsen	DE
+Hahnkampl	a	47.1833	12.6333	Salzburg	AT
+Hahnwiesenbach	a	49.9333	8.6667	Hessen	DE
+Hahnöfer Nebenelbe	a	53.5531	9.7217	Niedersachsen	DE
+Hahpahanjogaš	a	68.7340	26.3432	Pohjois-Lappi, Lappland	FI
+Hahtioja	a	67.0136	27.5797	Itä-Lappi, Lappland	FI
+Hähkiölampi	s	61.9115	23.2436	Luoteis-Pirkanmaa, Birkaland	FI
+Hähkäjärvi	s	60.8623	25.2761	Lahti, Päijänne-Tavastland	FI
+Hähköönjärvi	s	61.7282	22.1546	Pori, Satakunta	FI
+Håheimsvatnet	s	61.5909	6.5072	Sunnfjord, Vestland fylke	NO
+Håhellervatnet	s	59.0337	7.1409	Sirdal, Agder fylke	NO
+Håhellervatnet	s	59.0639	6.5007	Sandnes, Rogaland fylke	NO
+Håhult	o	56.0904	13.0752	Kvidinge, Åstorps kommun	SE
+Håhult	o	57.6167	12.9833	Borås	SE
+Håhult	o	58.8704	14.2981	Hova, Gullspångs kommun	SE
+Västra Håhult	o	57.6178	12.9842	Kinnarumma, Borås kommun	SE
+Östra Håhult	o	57.6210	12.9858	Kinnarumma, Borås kommun	SE
+Hahkala	o	61.3234	23.6933	Tampere, Birkaland	FI
+Hahkola	o	63.0167	22.6500	Seinäjoki, Södra Österbotten	FI
+Hahmajärvi	o	60.8909	25.4519	Lahti, Päijänne-Tavastland	FI
+Hahmajärvi	o	61.5445	23.0240	Lounais-Pirkanmaa, Birkaland	FI
+Hahmajärvi	o	61.5788	25.0374	Tampere, Birkaland	FI
+Hahtomaa	o	63.0513	23.0119	Seinäjoki, Södra Österbotten	FI
+Hähkäniemi	o	60.8576	25.2602	Lahti, Päijänne-Tavastland	FI
+Hähkänä	o	60.4266	23.2234	Salo, Egentliga Finland	FI
+Håheim	o	60.0167	5.5333	Tysnes, Vestland fylke	NO
+Håholmdjupet	v	58.4892	11.3009	Svenneby, Tanums kommun	SE

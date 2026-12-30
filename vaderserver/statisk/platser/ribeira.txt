@@ -1,0 +1,1570 @@
+Ribeirão Preto	T	-21.1775	-47.8103	São Paulo	BR	698642
+Ribeirão das Neves	T	-19.7669	-44.0867	Minas Gerais	BR	346971
+Ribeirão Pires	T	-23.7106	-46.4133	São Paulo	BR	115559
+Ribeira do Pombal	T	-10.8344	-38.5358	Bahia	BR	53956
+Ribeirão	T	-8.5144	-35.3778	Pernambuco	BR	33507
+Ribeira	T	42.7381	-8.4411	Galicien	ES	27518
+Ribeirão da Ilha	T	-27.6993	-48.5322	Santa Catarina	BR	21000
+Ribeirão Branco	T	-24.2208	-48.7656	São Paulo	BR	18627
+Ribeira de Frades	T	40.2050	-8.4793	Coimbra	PT	15315
+Ribeira do Amparo	T	-11.0472	-38.4333	Bahia	BR	14612
+Ribeirão do Pinhal	T	-23.4075	-50.3567	Paraná	BR	12948
+Ribeirão Bonito	T	-22.0667	-48.1761	São Paulo	BR	10989
+Ribeirão Claro	T	-23.1942	-49.7581	Paraná	BR	10645
+Ribeirão Cascalheira	T	-12.9417	-51.8242	Mato Grosso	BR	10431
+Ribeirão do Largo	T	-15.4592	-40.7411	Bahia	BR	9740
+Ribeirão	T	41.3608	-8.5677	Braga	PT	8735
+Ribeirão Grande	T	-24.0992	-48.3653	São Paulo	BR	7450
+Ribeira Brava	T	32.6748	-17.0629	Madeira	PT	5932
+Ribeira de Pena	T	41.5215	-7.8024	Vila Real	PT	5887
+Ribeira Grande	T	38.5167	-28.7000	Azorerna	PT	5198
+Ribeirão do Sul	T	-22.7842	-49.9336	São Paulo	BR	4677
+Ribeirão Corrente	T	-20.4569	-47.5903	São Paulo	BR	4608
+Ribeirão Vermelho	T	-21.1906	-45.0619	Minas Gerais	BR	4080
+Ribeira do Piauí	T	-7.6915	-42.7131	Piauí	BR	4055
+Ribeira Grande	T	37.8218	-25.5214	Azorerna	PT	3968
+Ribeira Bote	T	16.8841	-24.9840	São Vicente	CV	3347
+Ribeira	T	-24.6569	-49.0089	São Paulo	BR	3132
+Ribeira Grande	T	17.1825	-25.0650		CV	3000
+Ribeira Seca	T	37.8167	-25.5333	Azorerna	PT	2950
+Ribeira Brava	T	16.6158	-24.2983		CV	2851
+Ribeirãozinho	T	-16.4891	-52.6943	Mato Grosso	BR	2697
+Ribeira de Craquinha	T	16.8703	-24.9797	São Vicente	CV	2659
+Ribeira de Julião	T	16.8631	-24.9839	São Vicente	CV	2261
+Ribeira da Barca	T	15.1374	-23.7595	Santa Catarina	CV	2048
+Ribeirão dos Índios	T	-21.8381	-51.6020	São Paulo	BR	2025
+Ribeira Funda	T	16.7622	-22.9460	Sal	CV	1405
+Ribeira Afonso	T	0.1960	6.7010	São Tomé Island	ST	1300
+Ribeira Seca	T	37.7220	-25.4179	Azorerna	PT	1106
+Ribeirao Manuel	T	15.1077	-23.7053	Santa Catarina	CV	1086
+Ribeirão Chiqueiro	T	15.0060	-23.5244	São Domingos	CV	1064
+Ribeira Seca	T	38.6000	-27.9833	Azorerna	PT	1025
+Ribeira da Prata	T	15.2295	-23.7453	Tarrafal	CV	1009
+Ribeira de Passarão	T	16.8678	-24.9748	São Vicente	CV	884
+Ribeira Julião	T	16.8559	-24.9871	São Vicente	CV	820
+Ribeira Quente	T	37.7351	-25.2989	Azorerna	PT	767
+Ribeira das Tainhas	T	37.7177	-25.4055	Azorerna	PT	703
+Ribeira Seca	T	15.1015	-23.5334	Santa Cruz	CV	638
+Ribeira Ilhéu	T	15.0368	-24.3773	Mosteiros	CV	635
+Ribeira Peixe	T	0.0904	6.6156	São Tomé Island	ST	590
+Ribeira da Vinha	T	16.8618	-24.9997	São Vicente	CV	532
+Ribeira Filipe	T	14.9873	-24.4314	São Filipe	CV	526
+Ribeira Alcolobra	a	39.4667	-8.3000	Santarém	PT
+Ribeira Barbas de Lebre	a	38.2432	-7.4374	Beja	PT
+Ribeira Bogas de Cima	a	40.0500	-7.7500	Castelo Branco	PT
+Ribeira Brava	a	32.6667	-17.0667	Madeira	PT
+Ribeira Cerdeira	a	39.8167	-8.2667	Castelo Branco	PT
+Ribeira Chã	a	37.7167	-25.4833	Azorerna	PT
+Ribeira Cimeira	a	40.8167	-8.0167	Viseu	PT
+Ribeira Condeixa	a	40.1202	-8.5486	Coimbra	PT
+Ribeira Ferrenha	a	39.1048	-7.4491	Portalegre	PT
+Ribeira Frieira	a	41.5333	-6.7833	Bragança	PT
+Ribeira Funda	a	32.7167	-17.2000	Madeira	PT
+Ribeira Funda	a	32.8167	-16.9333	Madeira	PT
+Ribeira Funda	a	32.8167	-17.1333	Madeira	PT
+Ribeira Funda	a	37.8333	-25.3500	Azorerna	PT
+Ribeira Funda	a	38.6000	-27.9667	Azorerna	PT
+Ribeira Funda	a	38.6167	-28.7333	Azorerna	PT
+Ribeira Grande	a	37.2500	-8.5667	Faro	PT
+Ribeira Grande	a	37.7167	-25.3833	Azorerna	PT
+Ribeira Grande	a	37.7584	-8.3182	Beja	PT
+Ribeira Grande	a	38.4084	-28.1434	Lajes do Pico, Azorerna	PT
+Ribeira Grande	a	38.4152	-8.3326	Setúbal	PT
+Ribeira Grande	a	38.5167	-28.7167	Azorerna	PT
+Ribeira Grande	a	38.7167	-27.3667	Azorerna	PT
+Ribeira Grande	a	39.0340	-7.7625	Portalegre	PT
+Ribeira Grande	a	41.2500	-7.3833	Bragança	PT
+Ribeira Grande	a	42.1000	-7.2833	Provincia de Ourense, Galicien	ES
+Ribeira Janalves	a	38.5500	-28.7500	Azorerna	PT
+Ribeira Joanes	a	38.4131	-28.3641	Lajes do Pico, Azorerna	PT
+Ribeira Nova	a	38.1096	-7.9805	Beja	PT
+Ribeira Nova	a	38.5500	-28.3833	Azorerna	PT
+Ribeira Ota	a	39.0333	-8.9167	Lissabon distrikt	PT
+Ribeira Pequena	a	37.7167	-8.2833	Beja	PT
+Ribeira Pequena	a	38.5850	-8.5305	Évora	PT
+Ribeira Pequena	a	41.3833	-7.2667	Bragança	PT
+Ribeira Pequena	a	42.1000	-7.2833	Provincia de Ourense, Galicien	ES
+Ribeira Porto Novo	a	32.6500	-16.8167	Madeira	PT
+Ribeira Redonda	a	41.3167	-7.2500	Bragança	PT
+Ribeira Rega do Velho	a	40.6500	-6.9167	Guarda	PT
+Ribeira Seca	a	32.7167	-16.7833	Madeira	PT
+Ribeira Seca	a	32.7667	-16.8500	Madeira	PT
+Ribeira Seca	a	37.4333	-8.7500	Beja	PT
+Ribeira Seca	a	37.7167	-25.4167	Azorerna	PT
+Ribeira Seca	a	37.8667	-25.3167	Azorerna	PT
+Ribeira Seca	a	38.5132	-28.3032	São Roque do Pico, Azorerna	PT
+Ribeira Seca	a	38.6000	-27.9833	Azorerna	PT
+Ribeira Seca	a	38.6667	-27.0833	Azorerna	PT
+Ribeira Seca	a	38.6676	-7.5109	Évora	PT
+Ribeira Seca	a	38.7833	-27.2167	Azorerna	PT
+Ribeira Seca do Calhau	a	38.6000	-27.9500	Azorerna	PT
+Ribeira São Bartolomeu	a	39.8500	-7.5000	Castelo Branco	PT
+Ribeira Tem-te-Não-Caias	a	32.7500	-16.8333	Madeira	PT
+Ribeira Tira Calças	a	38.9259	-7.3818	Portalegre	PT
+Ribeira Tosquiada	a	37.8000	-25.1500	Azorerna	PT
+Ribeira Vale Cobrão	a	38.8667	-8.8500	Santarém	PT
+Ribeira Vale Michões	a	38.7598	-8.8305	Santarém	PT
+Ribeira Vale da Ursa	a	38.3077	-8.2876	Setúbal	PT
+Ribeira Vale de Soure	a	40.1667	-8.6500	Coimbra	PT
+Ribeira Velha	a	38.9514	-7.4367	Portalegre	PT
+Ribeira da Aboboreira	a	37.8833	-7.6833	Beja	PT
+Ribeira da Abrancalha	a	39.4500	-8.2333	Santarém	PT
+Ribeira da Afogada	a	40.8500	-6.8667	Guarda	PT
+Ribeira da Agolada	a	38.9833	-8.6833	Santarém	PT
+Ribeira da Agudinha	a	39.4500	-8.2333	Santarém	PT
+Ribeira da Aguentinha	a	37.6500	-8.2667	Beja	PT
+Ribeira da Ajuda	a	38.5057	-8.9261	Setúbal	PT
+Ribeira da Alagada	a	39.7667	-7.5167	Castelo Branco	PT
+Ribeira da Aldeia	a	38.4196	-7.6776	Évora	PT
+Ribeira da Aldeia	a	39.0667	-7.5667	Portalegre	PT
+Ribeira da Aldeia	a	39.2500	-7.7667	Portalegre	PT
+Ribeira da Aldeia	a	41.3352	-8.6211	Porto	PT
+Ribeira da Alforfa	a	40.2721	-7.6191	Castelo Branco	PT
+Ribeira da Alfundega	a	37.6667	-8.5333	Beja	PT
+Ribeira da Alga	a	39.5833	-8.3667	Santarém	PT
+Ribeira da Ameirinha	a	37.5667	-8.6167	Beja	PT
+Ribeira da Ameixeira	a	37.2500	-8.6500	Faro	PT
+Ribeira da Ameixoeira	a	39.1566	-8.9408	Lissabon distrikt	PT
+Ribeira da Amendoeira	a	38.6167	-7.8000	Évora	PT
+Ribeira da Ametade	a	32.7667	-16.8500	Madeira	PT
+Ribeira da Amieira	a	37.1833	-8.6167	Faro	PT
+Ribeira da Amieira	a	37.2500	-8.8167	Faro	PT
+Ribeira da Amieira	a	38.2988	-7.5582	Évora	PT
+Ribeira da Amieira	a	39.4571	-7.4282	Portalegre	PT
+Ribeira da Amieira	a	39.7167	-8.5667	Santarém	PT
+Ribeira da Apeona	a	41.5667	-6.6667	Bragança	PT
+Ribeira da Apostiça	a	38.5201	-9.1548	Setúbal	PT
+Ribeira da Areia	a	38.7821	-27.1268	Praia da Vitória, Azorerna	PT
+Ribeira da Arrancada	a	39.3305	-8.1394	Santarém	PT
+Ribeira da Arrochada	a	41.4333	-6.7000	Bragança	PT
+Ribeira da Artilhosa	a	40.1231	-7.2393	Castelo Branco	PT
+Ribeira da Asgra	a	41.8500	-7.7833	Vila Real	PT
+Ribeira da Asseca	a	37.1550	-7.6951	Faro	PT
+Ribeira da Asseca	a	38.7254	-7.2710	Évora	PT
+Ribeira da Atalaia	a	37.6416	-7.5308	Beja	PT
+Ribeira da Atalaia	a	39.2439	-8.7963	Santarém	PT
+Ribeira da Azambuja	a	38.4084	-7.6749	Évora	PT
+Ribeira da Azenha	a	38.7000	-7.9333	Évora	PT
+Ribeira da Azenha	a	38.9667	-8.1167	Évora	PT
+Ribeira da Azenha	a	40.0834	-8.7369	Coimbra	PT
+Ribeira da Azenha	a	40.9771	-8.5673	Aveiro	PT
+Ribeira da Azilheira	a	37.3833	-8.2833	Faro	PT
+Ribeira da Açoreira	a	41.5167	-7.0833	Bragança	PT
+Ribeira da Badoca	a	38.0500	-8.7667	Setúbal	PT
+Ribeira da Balsa	a	38.3103	-7.7951	Évora	PT
+Ribeira da Balsinha	a	38.0361	-7.2877	Beja	PT
+Ribeira da Bandugem	a	41.2333	-7.7833	Vila Real	PT
+Ribeira da Barranha	a	41.4331	-8.7832	Porto	PT
+Ribeira da Barroca	a	38.8571	-8.1142	Évora	PT
+Ribeira da Barroca	a	39.8167	-8.4500	Leiria	PT
+Ribeira da Barroca	a	40.1167	-7.7167	Castelo Branco	PT
+Ribeira da Barroqueira	a	38.9333	-7.8833	Portalegre	PT
+Ribeira da Beata	a	40.0667	-7.4333	Castelo Branco	PT
+Ribeira da Bemposta	a	41.2760	-6.5189	Bragança	PT
+Ribeira da Bezelga	a	39.5489	-8.3873	Santarém	PT
+Ribeira da Bezerra	a	40.9667	-6.8833	Guarda	PT
+Ribeira da Boaventura	a	32.6667	-16.8000	Madeira	PT
+Ribeira da Boca do Monte	a	40.8071	-8.5600	Aveiro	PT
+Ribeira da Bogueira	a	40.3333	-8.1500	Coimbra	PT
+Ribeira da Boidobra	a	40.2500	-7.4833	Castelo Branco	PT
+Ribeira da Borda do Mistério	a	38.4152	-28.3566	Lajes do Pico, Azorerna	PT
+Ribeira da Bordeira	a	37.1980	-8.9049	Faro	PT
+Ribeira da Bouçã	a	39.8578	-8.2232	Leiria	PT
+Ribeira da Brava	a	38.5333	-9.1000	Setúbal	PT
+Ribeira da Brunheta	a	39.5667	-8.2667	Santarém	PT
+Ribeira da Burga	a	41.3667	-7.0500	Bragança	PT
+Ribeira da Cabida	a	38.7618	-7.7928	Évora	PT
+Ribeira da Cabranosa	a	37.0333	-8.9500	Faro	PT
+Ribeira da Cabreira	a	41.0667	-7.0667	Guarda	PT
+Ribeira da Cabreira	a	41.3359	-7.2980	Bragança	PT
+Ribeira da Cabrita	a	37.5000	-8.3500	Beja	PT
+Ribeira da Cabroeira	a	39.2667	-7.2500	Portalegre	PT
+Ribeira da Cachada	a	41.8833	-7.6667	Vila Real	PT
+Ribeira da Cafua	a	37.8167	-25.4000	Azorerna	PT
+Ribeira da Caixa	a	32.6667	-17.0833	Madeira	PT
+Ribeira da Calanua	a	38.9153	-8.0037	Évora	PT
+Ribeira da Caldeira	a	37.2000	-7.6167	Faro	PT
+Ribeira da Caldeira	a	40.7482	-6.9564	Guarda	PT
+Ribeira da Caleira	a	39.2500	-7.3000	Portalegre	PT
+Ribeira da Calha do Grou	a	39.1167	-8.5333	Santarém	PT
+Ribeira da Calheta	a	32.7167	-17.1833	Madeira	PT
+Ribeira da Calheta	a	38.4333	-28.4667	Azorerna	PT
+Ribeira da Calvária	a	39.6579	-8.8291	Leiria	PT
+Ribeira da Calçada	a	32.7000	-17.1667	Madeira	PT
+Ribeira da Camba	a	41.1199	-8.2925	Porto	PT
+Ribeira da Campainha	a	41.3333	-6.9167	Bragança	PT
+Ribeira da Camuja	a	38.9796	-7.6623	Portalegre	PT
+Ribeira da Canada da Praia	a	38.6833	-27.3333	Azorerna	PT
+Ribeira da Canada das Faias	a	38.7000	-28.2500	Azorerna	PT
+Ribeira da Cancela	a	38.6333	-28.1000	Azorerna	PT
+Ribeira da Candieira	a	37.1667	-8.7500	Faro	PT
+Ribeira da Caneira	a	39.2000	-8.8667	Lissabon distrikt	PT
+Ribeira da Caneja	a	37.5833	-8.6333	Beja	PT
+Ribeira da Canharda	a	40.5751	-7.5807	Guarda	PT
+Ribeira da Caniça	a	39.9751	-7.3451	Castelo Branco	PT
+Ribeira da Canção	a	38.8168	-7.1230	Portalegre	PT
+Ribeira da Capelinha	a	37.6500	-8.6167	Beja	PT
+Ribeira da Carasona	a	38.3197	-8.1113	Beja	PT
+Ribeira da Caravela	a	41.7411	-6.5655	Bragança	PT
+Ribeira da Cardeira	a	37.9451	-7.6803	Beja	PT
+Ribeira da Caridade	a	38.3357	-7.5611	Évora	PT
+Ribeira da Carpinteira	a	40.2833	-7.4833	Castelo Branco	PT
+Ribeira da Carrapateira	a	37.1921	-8.8937	Faro	PT
+Ribeira da Carrasqueira	a	37.2000	-8.2833	Faro	PT
+Ribeira da Carregueirinha	a	39.4500	-8.3667	Santarém	PT
+Ribeira da Carreira	a	39.0248	-7.8595	Portalegre	PT
+Ribeira da Carreira	a	39.8833	-8.8833	Leiria	PT
+Ribeira da Carriça	a	41.1167	-7.4500	Viseu	PT
+Ribeira da Carva	a	41.3833	-7.6000	Vila Real	PT
+Ribeira da Carvalha	a	41.4105	-7.1633	Bragança	PT
+Ribeira da Carvalha	a	41.9529	-7.0460	Bragança	PT
+Ribeira da Casa Velha	a	37.1167	-8.8167	Faro	PT
+Ribeira da Casa Velha	a	38.6833	-28.0667	Azorerna	PT
+Ribeira da Cascalheira	a	38.1034	-8.7850	Setúbal	PT
+Ribeira da Cegadonha	a	41.1167	-7.0500	Bragança	PT
+Ribeira da Cenrada	a	38.2224	-7.6599	Évora	PT
+Ribeira da Cerca	a	37.3156	-8.8026	Faro	PT
+Ribeira da Chada	a	37.7000	-7.8667	Beja	PT
+Ribeira da Chaminé	a	39.0844	-7.6373	Portalegre	PT
+Ribeira da Chapa	a	37.2000	-8.0000	Faro	PT
+Ribeira da Charneca	a	37.6500	-8.2667	Beja	PT
+Ribeira da Choupica	a	41.6605	-7.0422	Bragança	PT
+Ribeira da Cinceira	a	37.1667	-8.8500	Faro	PT
+Ribeira da Cinceira	a	37.8158	-7.9912	Beja	PT
+Ribeira da Codeceira	a	41.8833	-8.6333	Viana do Castelo	PT
+Ribeira da Coinha	a	40.3996	-7.8973	Oliveira do Hospital, Coimbra	PT
+Ribeira da Coitada	a	39.0657	-7.6177	Portalegre	PT
+Ribeira da Coitada	a	41.5146	-7.1297	Bragança	PT
+Ribeira da Colada	a	39.3736	-7.7867	Portalegre	PT
+Ribeira da Corona	a	38.0660	-8.4083	Setúbal	PT
+Ribeira da Corte	a	37.3977	-7.8373	Faro	PT
+Ribeira da Corte	a	38.2824	-7.6093	Évora	PT
+Ribeira da Corte Lobata	a	37.4333	-8.4500	Beja	PT
+Ribeira da Corte Pequena	a	37.8277	-7.8375	Beja	PT
+Ribeira da Corte do Bispo	a	37.1833	-8.7333	Faro	PT
+Ribeira da Corujeira	a	38.8500	-8.3000	Évora	PT
+Ribeira da Corujeira	a	40.3833	-8.7500	Coimbra	PT
+Ribeira da Costureira	a	41.3000	-6.4667	Bragança	PT
+Ribeira da Couraça	a	39.0000	-8.9500	Lissabon distrikt	PT
+Ribeira da Courela	a	38.7301	-8.0534	Évora	PT
+Ribeira da Coutada	a	39.0333	-7.3000	Portalegre	PT
+Ribeira da Coutada	a	39.0667	-7.4385	Portalegre	PT
+Ribeira da Cova Grande	a	32.7167	-17.1333	Madeira	PT
+Ribeira da Cova da Lebre	a	38.8000	-7.1500	Portalegre	PT
+Ribeira da Crancha	a	37.7167	-25.3667	Azorerna	PT
+Ribeira da Crujeira	a	40.9388	-8.5636	Aveiro	PT
+Ribeira da Cruz	a	32.8333	-17.2333	Madeira	PT
+Ribeira da Cruz	a	38.6904	-7.9117	Évora	PT
+Ribeira da Despada	a	37.7500	-8.6500	Beja	PT
+Ribeira da Eirinha	a	41.4167	-6.7667	Bragança	PT
+Ribeira da Enfermaria	a	39.2386	-7.5512	Portalegre	PT
+Ribeira da Enxabarda	a	40.1167	-7.5833	Castelo Branco	PT
+Ribeira da Enxara	a	39.1655	-7.8378	Portalegre	PT
+Ribeira da Ervedosa	a	41.7347	-7.0863	Bragança	PT
+Ribeira da Escada	a	41.3167	-6.8333	Bragança	PT
+Ribeira da Escaleira	a	41.1667	-6.8167	Bragança	PT
+Ribeira da Estação	a	39.2362	-7.5128	Portalegre	PT
+Ribeira da Esteveira	a	37.5231	-7.9067	Beja	PT
+Ribeira da Esteveira	a	39.3798	-8.0256	Santarém	PT
+Ribeira da Estrela	a	40.2722	-7.6195	Castelo Branco	PT
+Ribeira da Faia	a	37.8333	-25.3667	Azorerna	PT
+Ribeira da Faisca	a	40.0500	-7.2333	Castelo Branco	PT
+Ribeira da Faisoa	a	38.4561	-28.1681	São Roque do Pico, Azorerna	PT
+Ribeira da Faleira	a	37.8333	-25.3667	Azorerna	PT
+Ribeira da Falgueirosa	a	40.2667	-8.2000	Coimbra	PT
+Ribeira da Fargela	a	38.8606	-7.7967	Évora	PT
+Ribeira da Farmila	a	40.4167	-8.2167	Viseu	PT
+Ribeira da Feijoeira	a	40.1500	-7.3000	Castelo Branco	PT
+Ribeira da Ferradosa	a	41.1500	-7.3500	Bragança	PT
+Ribeira da Ferraria	a	37.7667	-8.3333	Beja	PT
+Ribeira da Ferraria	a	38.5233	-9.1402	Setúbal	PT
+Ribeira da Fervença	a	38.8500	-9.3500	Lissabon distrikt	PT
+Ribeira da Figueira	a	37.0667	-8.8333	Faro	PT
+Ribeira da Figueira	a	38.0370	-8.3709	Beja	PT
+Ribeira da Fonte	a	40.1667	-8.1833	Coimbra	PT
+Ribeira da Fonte Boa	a	38.6701	-7.8392	Évora	PT
+Ribeira da Fonte Boa	a	40.4313	-7.2806	Guarda	PT
+Ribeira da Fonte Menaval	a	37.1833	-8.0000	Faro	PT
+Ribeira da Fonte Nova	a	38.5833	-28.6333	Azorerna	PT
+Ribeira da Fonte Pipa	a	37.9167	-7.6667	Beja	PT
+Ribeira da Fonte Salgada	a	37.1667	-7.6167	Faro	PT
+Ribeira da Fonte Santa	a	39.6500	-7.1500	Castelo Branco	PT
+Ribeira da Fonte Vicente	a	37.5167	-7.5333	Beja	PT
+Ribeira da Fonte do Almeida	a	38.7833	-27.2333	Azorerna	PT
+Ribeira da Fonte do Perdigão	a	37.8833	-7.6500	Beja	PT
+Ribeira da Fonte do Rego	a	38.5333	-28.6833	Azorerna	PT
+Ribeira da Fonte dos Narizes	a	38.1667	-8.5500	Setúbal	PT
+Ribeira da Fontinha	a	33.0500	-16.3333	Madeira	PT
+Ribeira da Fontinha	a	37.6524	-7.8992	Beja	PT
+Ribeira da Fornalha	a	37.0667	-7.7667	Faro	PT
+Ribeira da Fornalha	a	37.1833	-7.7167	Faro	PT
+Ribeira da Foupana	a	37.3500	-7.4667	Faro	PT
+Ribeira da Foupanilha	a	37.4000	-7.7333	Faro	PT
+Ribeira da Foz	a	39.4667	-8.3500	Santarém	PT
+Ribeira da Foz do Lavadouro	a	37.9167	-7.6500	Beja	PT
+Ribeira da Fraga	a	39.9603	-7.1878	Castelo Branco	PT
+Ribeira da Fraga	a	40.3897	-8.2357	Viseu	PT
+Ribeira da Freicheira	a	38.2147	-8.5097	Setúbal	PT
+Ribeira da Freixa	a	39.6048	-8.8151	Leiria	PT
+Ribeira da Freixada	a	39.6667	-7.8667	Castelo Branco	PT
+Ribeira da Freixeda	a	41.3500	-7.0500	Bragança	PT
+Ribeira da Froia	a	39.7288	-7.7715	Castelo Branco	PT
+Ribeira da Furna	a	42.0360	-8.5552	Viana do Castelo	PT
+Ribeira da Gafa	a	37.1763	-7.6182	Faro	PT
+Ribeira da Gaia	a	40.3662	-7.3549	Castelo Branco	PT
+Ribeira da Galega	a	39.6167	-8.1167	Castelo Branco	PT
+Ribeira da Gata	a	37.7500	-8.2000	Beja	PT
+Ribeira da Gema	a	37.8667	-8.4333	Beja	PT
+Ribeira da Giralda	a	40.6000	-7.0667	Guarda	PT
+Ribeira da Gonçala	a	38.9399	-8.0246	Évora	PT
+Ribeira da Goteira	a	40.7833	-6.8667	Guarda	PT
+Ribeira da Granja	a	38.6833	-28.2000	Azorerna	PT
+Ribeira da Granja	a	41.1500	-8.6500	Porto	PT
+Ribeira da Gricha	a	41.1667	-7.1167	Bragança	PT
+Ribeira da Gricha	a	41.4167	-6.7000	Bragança	PT
+Ribeira da Herdade	a	38.5900	-8.5080	Évora	PT
+Ribeira da Horta da Nora	a	37.7500	-8.0833	Beja	PT
+Ribeira da Infesta	a	41.3833	-8.0500	Braga	PT
+Ribeira da Isna	a	39.7384	-8.2097	Castelo Branco	PT
+Ribeira da Janela	a	32.8500	-17.1500	Madeira	PT
+Ribeira da Jarda	a	38.7000	-9.2833	Lissabon distrikt	PT
+Ribeira da Junqueira	a	37.6500	-8.2667	Beja	PT
+Ribeira da Junqueira	a	37.9247	-8.8068	Setúbal	PT
+Ribeira da Junqueira	a	41.2425	-8.5231	Porto	PT
+Ribeira da Lagariça	a	41.3500	-6.8167	Bragança	PT
+Ribeira da Lagoa Seca	a	37.7000	-8.3000	Beja	PT
+Ribeira da Lagoa das Éguas	a	39.7478	-8.9746	Leiria	PT
+Ribeira da Laje	a	37.6833	-8.4000	Beja	PT
+Ribeira da Laje	a	38.4167	-28.1833	Azorerna	PT
+Ribeira da Laje	a	38.4897	-9.1827	Setúbal	PT
+Ribeira da Laje	a	38.6766	-8.3068	Évora	PT
+Ribeira da Laje	a	38.6837	-9.3134	Lissabon distrikt	PT
+Ribeira da Laje	a	41.6000	-8.0333	Braga	PT
+Ribeira da Lamarosa	a	39.0964	-8.6416	Santarém	PT
+Ribeira da Lameira	a	41.2000	-7.3667	Bragança	PT
+Ribeira da Lameira Nova	a	40.8500	-7.9333	Viseu	PT
+Ribeira da Lampreia	a	37.5948	-7.7134	Beja	PT
+Ribeira da Lampreia	a	39.4650	-8.0070	Santarém	PT
+Ribeira da Landeira	a	40.7670	-8.1683	Viseu	PT
+Ribeira da Lapa	a	38.6667	-28.0333	Azorerna	PT
+Ribeira da Lapa	a	38.7667	-27.3667	Azorerna	PT
+Ribeira da Lapa	a	38.8000	-27.2833	Azorerna	PT
+Ribeira da Lapa	a	41.1833	-7.3833	Viseu	PT
+Ribeira da Lardosa	a	41.1667	-8.1333	Porto	PT
+Ribeira da Lavandeira	a	39.8333	-8.6833	Leiria	PT
+Ribeira da Laça	a	41.3000	-7.0667	Bragança	PT
+Ribeira da Leonor	a	39.0667	-7.6000	Portalegre	PT
+Ribeira da Levada	a	37.9590	-7.9760	Beja	PT
+Ribeira da Levandeira	a	41.5667	-7.3167	Vila Real	PT
+Ribeira da Lichosa	a	39.2643	-7.4450	Portalegre	PT
+Ribeira da Lombega	a	38.5366	-28.7492	Horta, Azorerna	PT
+Ribeira da Lousã	a	39.5333	-8.3833	Santarém	PT
+Ribeira da Luz	a	38.8000	-27.2833	Azorerna	PT
+Ribeira da Lã	a	38.8319	-7.0864	Portalegre	PT
+Ribeira da Líria	a	39.7971	-7.6192	Castelo Branco	PT
+Ribeira da Maceira	a	38.8038	-9.4853	Lissabon distrikt	PT
+Ribeira da Machada	a	37.1500	-8.7333	Faro	PT
+Ribeira da Macheia	a	39.0815	-9.2342	Lissabon distrikt	PT
+Ribeira da Machuqueira	a	38.6982	-7.7681	Évora	PT
+Ribeira da Macieira	a	41.4287	-8.6346	Porto	PT
+Ribeira da Madalena do Mar	a	32.6833	-17.1333	Madeira	PT
+Ribeira da Magueija	a	39.9029	-7.6497	Castelo Branco	PT
+Ribeira da Maia	a	39.5167	-7.8333	Portalegre	PT
+Ribeira da Malhada da Velha	a	40.2667	-8.0500	Coimbra	PT
+Ribeira da Manga	a	38.7000	-28.2333	Azorerna	PT
+Ribeira da Manga	a	41.2000	-8.6167	Porto	PT
+Ribeira da Marcela	a	39.0833	-7.4000	Portalegre	PT
+Ribeira da Mareta	a	38.4155	-9.1890	Setúbal	PT
+Ribeira da Maria Delgada	a	37.7136	-8.0044	Beja	PT
+Ribeira da Mata	a	38.8634	-9.4464	Lissabon distrikt	PT
+Ribeira da Matança	a	39.0616	-7.5468	Portalegre	PT
+Ribeira da Matança	a	41.6333	-6.3500	Bragança	PT
+Ribeira da Medrasda	a	40.8333	-7.1167	Guarda	PT
+Ribeira da Meimoa	a	40.1833	-7.5333	Castelo Branco	PT
+Ribeira da Messejana	a	37.9167	-8.3667	Setúbal	PT
+Ribeira da Mina	a	40.8333	-7.0833	Guarda	PT
+Ribeira da Mina de Aparis	a	38.1139	-7.1039	Beja	PT
+Ribeira da Morgada	a	37.7000	-8.3500	Beja	PT
+Ribeira da Moura	a	40.2667	-7.8833	Coimbra	PT
+Ribeira da Murteira	a	39.0500	-7.2333	Portalegre	PT
+Ribeira da Mãe d’Água	a	37.7000	-25.4333	Azorerna	PT
+Ribeira da Mó	a	40.2333	-7.7000	Castelo Branco	PT
+Ribeira da Nascente	a	38.8849	-7.8816	Évora	PT
+Ribeira da Nave	a	40.3773	-7.6562	Guarda	PT
+Ribeira da Nave da Azinha	a	39.6667	-7.1167	Castelo Branco	PT
+Ribeira da Nave de Haver	a	40.4833	-6.7000		ES
+Ribeira da Nave de Vides	a	40.6000	-7.0500	Guarda	PT
+Ribeira da Ola	a	41.5667	-7.3667	Vila Real	PT
+Ribeira da Olga	a	41.6000	-6.8667	Bragança	PT
+Ribeira da Pachola	a	38.6355	-7.8906	Évora	PT
+Ribeira da Paiteira	a	39.7667	-7.5167	Castelo Branco	PT
+Ribeira da Paiã	a	40.3621	-7.0911	Guarda	PT
+Ribeira da Palheta	a	38.6336	-7.7080	Évora	PT
+Ribeira da Pampilhosa	a	39.9338	-8.1210	Castelo Branco	PT
+Ribeira da Pardiela	a	36.4833	-7.7000	Évora	PT
+Ribeira da Parreira	a	39.0167	-7.9167	Portalegre	PT
+Ribeira da Parrocha	a	38.7167	-7.7667	Évora	PT
+Ribeira da Pasada	a	38.3921	-7.8169	Évora	PT
+Ribeira da Pateira	a	38.5337	-9.0929	Setúbal	PT
+Ribeira da Pecena	a	38.4131	-7.6944	Évora	PT
+Ribeira da Peceninha	a	38.4260	-7.7214	Évora	PT
+Ribeira da Pedreira	a	41.9833	-8.6500	Viana do Castelo	PT
+Ribeira da Pega	a	38.4500	-7.3333	Évora	PT
+Ribeira da Pega	a	40.8254	-7.0874	Guarda	PT
+Ribeira da Peramanca	a	38.4487	-8.0873	Évora	PT
+Ribeira da Peramanca	a	38.5356	-8.0183	Évora	PT
+Ribeira da Pereira	a	39.0484	-7.2992	Portalegre	PT
+Ribeira da Perna Seca	a	37.6500	-8.2333	Beja	PT
+Ribeira da Perna da Negra	a	37.3667	-8.6500	Faro	PT
+Ribeira da Pernaseca	a	38.9333	-7.5833	Évora	PT
+Ribeira da Perraria	a	39.6167	-8.2667	Santarém	PT
+Ribeira da Pesqueira	a	40.3333	-8.1833	Coimbra	PT
+Ribeira da Pipa	a	38.5223	-7.6657	Évora	PT
+Ribeira da Pipa	a	39.7485	-7.4991	Castelo Branco	PT
+Ribeira da Piçarra	a	41.3500	-6.4167	Bragança	PT
+Ribeira da Pomba	a	37.3500	-8.5000	Faro	PT
+Ribeira da Ponta do Sol	a	32.6667	-17.1000	Madeira	PT
+Ribeira da Ponte	a	38.0705	-8.7743	Setúbal	PT
+Ribeira da Ponte	a	38.6667	-27.3000	Azorerna	PT
+Ribeira da Ponte	a	38.8496	-9.2447	Lissabon distrikt	PT
+Ribeira da Ponte Pequena	a	41.9167	-7.8833	Vila Real	PT
+Ribeira da Ponte Velha	a	40.1681	-8.2922	Coimbra	PT
+Ribeira da Ponte da Corva	a	41.2667	-7.6667	Vila Real	PT
+Ribeira da Ponte da Pedra	a	39.4500	-8.4500	Santarém	PT
+Ribeira da Ponte de Pau	a	41.4498	-6.5732	Bragança	PT
+Ribeira da Pontinha	a	40.2500	-8.0167	Coimbra	PT
+Ribeira da Pontinha	a	40.2667	-7.4167	Castelo Branco	PT
+Ribeira da Pontinha	a	40.6000	-7.0667	Guarda	PT
+Ribeira da Portalagem	a	41.7500	-7.7000	Vila Real	PT
+Ribeira da Pouca Farinha	a	40.1817	-7.4710	Castelo Branco	PT
+Ribeira da Pousada	a	41.3833	-7.3667	Bragança	PT
+Ribeira da Pracana	a	39.5746	-7.8156	Santarém	PT
+Ribeira da Praia	a	37.7167	-25.4667	Azorerna	PT
+Ribeira da Prainha	a	38.4268	-28.4214	Madalena, Azorerna	PT
+Ribeira da Prata	a	38.5119	-8.2624	Évora	PT
+Ribeira da Preza	a	40.1333	-7.1667	Castelo Branco	PT
+Ribeira da Prezada	a	39.1067	-9.0731	Lissabon distrikt	PT
+Ribeira da Pucariça	a	39.4333	-8.3333	Santarém	PT
+Ribeira da Pucariça	a	39.4667	-8.2500	Santarém	PT
+Ribeira da Póvoa	a	40.2167	-8.0833	Coimbra	PT
+Ribeira da Póvoa	a	41.5415	-8.2627	Braga	PT
+Ribeira da Quarteira	a	37.0728	-8.1250	Faro	PT
+Ribeira da Quinta	a	38.4174	-7.4693	Évora	PT
+Ribeira da Raia	a	38.9949	-8.2849	Santarém	PT
+Ribeira da Raposeira	a	40.2500	-7.2167	Castelo Branco	PT
+Ribeira da Reforminha	a	38.9667	-7.9167	Portalegre	PT
+Ribeira da Rega	a	41.8690	-7.6412	Vila Real	PT
+Ribeira da Regada	a	41.2667	-7.3333	Bragança	PT
+Ribeira da Reguenga	a	41.5203	-8.7424	Braga	PT
+Ribeira da Represa	a	38.9956	-7.7845	Portalegre	PT
+Ribeira da Represa	a	39.4726	-8.0086	Portalegre	PT
+Ribeira da Ribalonga	a	41.3333	-7.5333	Vila Real	PT
+Ribeira da Ribeirinha	a	38.5916	-28.5999	Horta, Azorerna	PT
+Ribeira da Rocha Fria	a	38.2333	-7.4667	Beja	PT
+Ribeira da Roda	a	39.9192	-7.8807	Castelo Branco	PT
+Ribeira da Roupeira	a	41.1000	-8.1000	Porto	PT
+Ribeira da Sabacheira	a	39.6833	-8.4333	Santarém	PT
+Ribeira da Sachola	a	38.5167	-9.1667	Setúbal	PT
+Ribeira da Salgada	a	37.2269	-8.0122	Faro	PT
+Ribeira da Salgada	a	41.1333	-7.1167	Bragança	PT
+Ribeira da Salgueira	a	39.3450	-7.8628	Portalegre	PT
+Ribeira da Sandoeira	a	39.7167	-8.4667	Santarém	PT
+Ribeira da Sanguinheira	a	39.3736	-8.2317	Santarém	PT
+Ribeira da Santa	a	40.1833	-8.3667	Coimbra	PT
+Ribeira da Santa da Piedade	a	40.0833	-8.3167	Coimbra	PT
+Ribeira da Sarzedinha	a	39.7040	-7.7692	Castelo Branco	PT
+Ribeira da Saúde	a	41.1333	-6.8500	Bragança	PT
+Ribeira da Seca	a	39.0333	-7.4667	Portalegre	PT
+Ribeira da Senhora da Graça	a	40.8582	-8.6222	Aveiro	PT
+Ribeira da Senhora do Fastio	a	40.1833	-7.3833	Castelo Branco	PT
+Ribeira da Senhora do Verde	a	37.2333	-8.5833	Faro	PT
+Ribeira da Serra	a	38.6548	-8.1304	Évora	PT
+Ribeira da Serra da Borges	a	37.0500	-8.9000	Faro	PT
+Ribeira da Serra de Dentro	a	33.0833	-16.3000	Madeira	PT
+Ribeira da Serra de Água	a	32.7000	-17.1667	Madeira	PT
+Ribeira da Sertã	a	39.7543	-8.2273	Castelo Branco	PT
+Ribeira da Seta	a	39.8413	-7.5410	Castelo Branco	PT
+Ribeira da Silva Escura	a	41.2333	-8.6000	Porto	PT
+Ribeira da Silveirinha	a	38.6504	-7.4703	Évora	PT
+Ribeira da Silvã	a	41.1333	-7.3000	Guarda	PT
+Ribeira da Sobrosa	a	37.1670	-8.7143	Faro	PT
+Ribeira da Tabueira	a	37.0500	-7.7500	Faro	PT
+Ribeira da Talica	a	37.8341	-7.6778	Beja	PT
+Ribeira da Tamanqueira	a	37.5833	-8.6333	Beja	PT
+Ribeira da Tamolha	a	39.7433	-8.1288	Castelo Branco	PT
+Ribeira da Teixeira	a	40.1667	-7.9333	Coimbra	PT
+Ribeira da Terra Alta	a	38.4474	-28.0994	Lajes do Pico, Azorerna	PT
+Ribeira da Torre	a	37.0224	-8.9194	Faro	PT
+Ribeira da Torre	a	37.1946	-8.5763	Faro	PT
+Ribeira da Torre	a	37.8167	-8.1167	Beja	PT
+Ribeira da Torre	a	39.8500	-8.2167	Leiria	PT
+Ribeira da Tramagueira	a	37.4653	-8.4869	Beja	PT
+Ribeira da Tramagueira	a	38.1192	-8.0322	Beja	PT
+Ribeira da Travanquinha	a	41.4000	-6.5167	Bragança	PT
+Ribeira da Trugela	a	38.5290	-7.9295	Évora	PT
+Ribeira da Tábua	a	32.6667	-17.0833	Madeira	PT
+Ribeira da Ursa	a	38.7907	-9.4931	Lissabon distrikt	PT
+Ribeira da Vaca	a	32.8167	-17.2500	Madeira	PT
+Ribeira da Vacariça	a	40.3667	-8.4500	Aveiro	PT
+Ribeira da Vaga	a	37.1833	-8.9000	Faro	PT
+Ribeira da Vagarosa	a	37.2333	-8.7167	Faro	PT
+Ribeira da Vale de Gomes	a	37.6333	-8.7000	Beja	PT
+Ribeira da Varziela	a	42.0282	-8.1373	Viana do Castelo	PT
+Ribeira da Veiga	a	41.2833	-6.6333	Bragança	PT
+Ribeira da Veiga da Mira	a	42.0000	-8.6667	Viana do Castelo	PT
+Ribeira da Venda	a	38.9167	-7.5000	Évora	PT
+Ribeira da Venda	a	39.3999	-7.8137	Portalegre	PT
+Ribeira da Vergada	a	40.1000	-8.2333	Coimbra	PT
+Ribeira da Veste	a	32.8167	-17.2333	Madeira	PT
+Ribeira da Vida	a	37.7167	-25.4000	Azorerna	PT
+Ribeira da Vide	a	39.5519	-7.4486	Portalegre	PT
+Ribeira da Vila	a	38.5544	-27.7636	Calheta de São Jorge, Azorerna	PT
+Ribeira da Vila	a	40.5136	-6.9618	Guarda	PT
+Ribeira da Vilalva	a	41.5339	-6.7732	Bragança	PT
+Ribeira da Viscossa	a	38.5159	-7.9839	Évora	PT
+Ribeira da Várzea	a	38.8333	-9.2500	Lissabon distrikt	PT
+Ribeira da Várzea	a	39.6671	-8.7836	Leiria	PT
+Ribeira da Zambujeira	a	37.6833	-8.0833	Beja	PT
+Ribeira da Zambujosa	a	37.1833	-7.6167	Faro	PT
+Ribeira da Zangarilha	a	38.2773	-7.6376	Évora	PT
+Ribeira da Água Azeda	a	37.9296	-8.2040	Beja	PT
+Ribeira da Água Branca	a	37.8248	-8.4299	Beja	PT
+Ribeira da Água Doce	a	38.8322	-8.1979	Santarém	PT
+Ribeira da Água Forte	a	37.9445	-8.1501	Beja	PT
+Ribeira da Água Negra	a	38.9717	-7.9491	Portalegre	PT
+Ribeira da Água de Banhos	a	39.0167	-7.1500	Portalegre	PT
+Ribeira das Abelaneiras	a	40.3833	-6.9167	Guarda	PT
+Ribeira das Aguieiras	a	41.5833	-6.7500	Bragança	PT
+Ribeira das Alcobertas	a	39.3346	-8.8271	Santarém	PT
+Ribeira das Alfambras	a	37.3167	-8.8000	Faro	PT
+Ribeira das Andorinhas	a	41.9076	-6.7738	Bragança	PT
+Ribeira das Arcas	a	41.2167	-6.8833	Bragança	PT
+Ribeira das Arredouças	a	37.5167	-8.5667	Beja	PT
+Ribeira das Atafonas	a	38.4184	-7.7443	Évora	PT
+Ribeira das Barrosas	a	38.8698	-8.3016	Santarém	PT
+Ribeira das Bicas	a	39.3953	-8.2527	Santarém	PT
+Ribeira das Boas Eiras	a	39.4702	-8.0473	Santarém	PT
+Ribeira das Bogas	a	40.0371	-7.8069	Castelo Branco	PT
+Ribeira das Bouças	a	41.1167	-7.0833	Bragança	PT
+Ribeira das Bouças	a	41.8218	-7.8354	Vila Real	PT
+Ribeira das Cabras	a	38.6000	-28.7500	Azorerna	PT
+Ribeira das Cabras	a	40.0833	-8.4333	Coimbra	PT
+Ribeira das Cabras	a	40.8071	-7.0923	Guarda	PT
+Ribeira das Cales	a	32.6500	-16.9000	Madeira	PT
+Ribeira das Canadas	a	41.2000	-7.5167	Vila Real	PT
+Ribeira das Canas	a	37.2333	-8.5500	Faro	PT
+Ribeira das Catorze	a	38.7333	-27.3833	Azorerna	PT
+Ribeira das Chãs de Égua	a	40.2500	-7.8167	Coimbra	PT
+Ribeira das Cinco	a	38.6667	-27.3333	Azorerna	PT
+Ribeira das Cortes	a	40.2152	-7.6136	Castelo Branco	PT
+Ribeira das Cortes Pereiras	a	37.5167	-8.4333	Beja	PT
+Ribeira das Dez	a	38.7000	-27.3667	Azorerna	PT
+Ribeira das Doze	a	38.7167	-27.3667	Azorerna	PT
+Ribeira das Eirozes	a	32.8333	-17.2333	Madeira	PT
+Ribeira das Enguias	a	40.0500	-7.4500	Castelo Branco	PT
+Ribeira das Eradas	a	40.1333	-7.8000	Coimbra	PT
+Ribeira das Ferrarias	a	40.9107	-6.9703	Guarda	PT
+Ribeira das Fontainhas	a	37.4667	-8.5500	Beja	PT
+Ribeira das Fontainhas	a	38.1761	-8.7809	Setúbal	PT
+Ribeira das Fontainhas	a	38.5333	-28.7167	Azorerna	PT
+Ribeira das Fontainhas	a	39.4502	-8.3986	Chamusca, Santarém	PT
+Ribeira das Fontes Santas	a	37.0333	-7.7833	Faro	PT
+Ribeira das Forcadas	a	40.8637	-6.8927	Guarda	PT
+Ribeira das Fragas	a	41.4833	-6.5333	Bragança	PT
+Ribeira das Fráguas	a	39.3667	-8.8500	Santarém	PT
+Ribeira das Galinhas	a	32.7500	-17.2333	Madeira	PT
+Ribeira das Gramelas	a	38.4528	-28.1417	São Roque do Pico, Azorerna	PT
+Ribeira das Gravotas	a	41.1167	-7.9667	Porto	PT
+Ribeira das Holas	a	41.4333	-6.7333	Bragança	PT
+Ribeira das Ilhas	a	38.9869	-9.4193	Lissabon distrikt	PT
+Ribeira das Inguias	a	40.2890	-7.3787	Castelo Branco	PT
+Ribeira das Juntas	a	40.8333	-6.8667	Guarda	PT
+Ribeira das Lajes	a	37.4333	-8.0667	Beja	PT
+Ribeira das Lavadeiras	a	37.0167	-7.9167	Faro	PT
+Ribeira das Lavadeiras	a	41.2000	-7.6500	Vila Real	PT
+Ribeira das Lexívias	a	38.5333	-27.8167	Azorerna	PT
+Ribeira das Longas	a	38.9500	-7.1500	Portalegre	PT
+Ribeira das Merçês	a	37.1911	-8.0066	Faro	PT
+Ribeira das Mestras	a	41.1333	-7.6333	Viseu	PT
+Ribeira das Mulheres	a	38.9899	-7.6792	Portalegre	PT
+Ribeira das Murteiras	a	38.4098	-7.9695	Évora	PT
+Ribeira das Mós	a	41.1167	-7.2167	Guarda	PT
+Ribeira das Mós	a	41.6948	-7.0138	Bragança	PT
+Ribeira das Nove	a	38.6833	-27.3500	Azorerna	PT
+Ribeira das Oito	a	38.6833	-27.3500	Azorerna	PT
+Ribeira das Onze	a	38.7167	-27.3667	Azorerna	PT
+Ribeira das Ovelhas	a	39.0695	-8.5451	Santarém	PT
+Ribeira das Patas	a	37.7167	-25.3833	Azorerna	PT
+Ribeira das Pedras	a	38.7833	-27.1500	Azorerna	PT
+Ribeira das Pereirinhas	a	37.5333	-8.5500	Beja	PT
+Ribeira das Pias	a	41.2500	-6.5833	Bragança	PT
+Ribeira das Pias	a	41.3333	-7.0500	Bragança	PT
+Ribeira das Pimentas	a	37.7000	-8.3667	Beja	PT
+Ribeira das Poldras	a	40.1833	-7.3833	Castelo Branco	PT
+Ribeira das Pontes	a	40.2333	-8.6000	Coimbra	PT
+Ribeira das Pontes	a	41.5333	-8.6000	Braga	PT
+Ribeira das Quebradas	a	39.7333	-8.4500	Leiria	PT
+Ribeira das Rascas	a	37.9500	-7.9667	Beja	PT
+Ribeira das Regadas	a	41.3000	-7.7667	Vila Real	PT
+Ribeira das Romanas	a	38.5833	-27.9167	Azorerna	PT
+Ribeira das Ruivas	a	37.2167	-7.8333	Faro	PT
+Ribeira das Seis	a	38.6833	-27.3500	Azorerna	PT
+Ribeira das Sentieiras	a	39.4833	-8.1833	Santarém	PT
+Ribeira das Tainhas	a	37.7167	-25.4167	Azorerna	PT
+Ribeira das Tapadas	a	39.9688	-6.9140	Castelo Branco	PT
+Ribeira das Toirinhas	a	41.2833	-7.7500	Vila Real	PT
+Ribeira das Travessas	a	39.9639	-6.8895	Castelo Branco	PT
+Ribeira das Trutas	a	39.6833	-8.2333	Castelo Branco	PT
+Ribeira das Três Voltas	a	37.7000	-25.4833	Azorerna	PT
+Ribeira das Tábuas	a	41.1667	-7.2333	Bragança	PT
+Ribeira das Velhas	a	38.4000	-28.2000	Azorerna	PT
+Ribeira das Velhas	a	38.4167	-7.3667	Évora	PT
+Ribeira das Vinhas	a	38.3667	-7.3833	Évora	PT
+Ribeira das Vinhas	a	38.7732	-8.1224	Évora	PT
+Ribeira das Vinhas	a	39.1704	-8.0667	Portalegre	PT
+Ribeira das Águas	a	39.4744	-7.3881	Portalegre	PT
+Ribeira das Águas Alves	a	37.3693	-8.6403	Faro	PT
+Ribeira das Águas Muitas	a	37.5333	-8.3667	Beja	PT
+Ribeira das Águas Novas	a	37.9333	-7.7167	Beja	PT
+Ribeira das Águas Vivas	a	40.8712	-7.3431	Guarda	PT
+Ribeira das Éguas	a	38.4285	-8.4569	Setúbal	PT
+Ribeira das Ínsuas	a	41.9833	-8.6667	Viana do Castelo	PT
+Ribeira de Abóbada	a	38.7355	-9.3379	Lissabon distrikt	PT
+Ribeira de Adela	a	40.1333	-8.0000	Coimbra	PT
+Ribeira de Agodim	a	39.8000	-8.7667	Leiria	PT
+Ribeira de Aguaiva	a	38.7833	-27.1833	Azorerna	PT
+Ribeira de Aguiar	a	41.0451	-7.0481	Guarda	PT
+Ribeira de Aiana	a	38.5199	-9.1582	Setúbal	PT
+Ribeira de Albarqueira	a	40.2667	-8.2833	Coimbra	PT
+Ribeira de Alcabrichel	a	39.1782	-9.3556	Lissabon distrikt	PT
+Ribeira de Alcantarilha	a	37.0984	-8.3517	Faro	PT
+Ribeira de Alcarrache	a	38.2667	-7.4000	Beja	PT
+Ribeira de Alcravissa	a	38.9340	-7.5034	Évora	PT
+Ribeira de Alcáçovas	a	38.4246	-8.2857	Évora	PT
+Ribeira de Alcôrrego	a	39.0167	-7.9667	Portalegre	PT
+Ribeira de Alenquer	a	39.0167	-8.9167	Lissabon distrikt	PT
+Ribeira de Alfaiates	a	40.5000	-6.9500	Guarda	PT
+Ribeira de Alfamar	a	37.8228	-7.6224	Beja	PT
+Ribeira de Alfardagão	a	38.6361	-7.4525	Évora	PT
+Ribeira de Alfeijós	a	39.2218	-7.7855	Portalegre	PT
+Ribeira de Alfeirões	a	39.0833	-7.3667	Portalegre	PT
+Ribeira de Alfeizerão	a	39.4953	-9.1442	Leiria	PT
+Ribeira de Alferrarede	a	39.4926	-8.1773	Santarém	PT
+Ribeira de Alfevre	a	38.3042	-8.4379	Setúbal	PT
+Ribeira de Alfrivida	a	39.7341	-7.4961	Castelo Branco	PT
+Ribeira de Alfundão	a	38.1357	-8.1352	Beja	PT
+Ribeira de Algalé	a	38.2717	-8.3796	Setúbal	PT
+Ribeira de Algalé	a	39.0539	-7.2434	Portalegre	PT
+Ribeira de Alge	a	39.8296	-8.2766	Leiria	PT
+Ribeira de Algibre	a	37.1720	-8.2109	Faro	PT
+Ribeira de Algoz	a	37.1579	-8.3478	Faro	PT
+Ribeira de Algés	a	38.7000	-9.2333	Lissabon distrikt	PT
+Ribeira de Alimonde	a	41.8008	-6.9078	Bragança	PT
+Ribeira de Aljezur	a	37.3488	-8.8462	Faro	PT
+Ribeira de Almaceda	a	39.9378	-7.6217	Castelo Branco	PT
+Ribeira de Almadafe	a	38.9403	-8.0236	Évora	PT
+Ribeira de Almadena	a	37.1001	-8.7595	Faro	PT
+Ribeira de Almeida	a	40.5333	-7.6833	Guarda	PT
+Ribeira de Almofala	a	39.2000	-8.3333	Santarém	PT
+Ribeira de Almoster	a	39.2667	-8.7833	Santarém	PT
+Ribeira de Almoster	a	39.8167	-8.4833	Leiria	PT
+Ribeira de Alportel	a	37.1555	-7.6945	Faro	PT
+Ribeira de Alpriade	a	39.8667	-7.3167	Castelo Branco	PT
+Ribeira de Alte	a	37.1812	-8.2076	Faro	PT
+Ribeira de Alvacar	a	37.6581	-7.7274	Beja	PT
+Ribeira de Alvacarejo	a	37.6667	-7.7833	Beja	PT
+Ribeira de Alvaro Afonso	a	38.2897	-8.0583	Beja	PT
+Ribeira de Alvito	s	38.2901	-7.8967	Évora	PT
+Ribeira de Alvoeira	a	40.2667	-8.0500	Coimbra	PT
+Ribeira de Além	a	38.7667	-27.3667	Azorerna	PT
+Ribeira de Amioso	a	39.8013	-8.1023	Castelo Branco	PT
+Ribeira de Amor	a	39.8056	-8.8557	Leiria	PT
+Ribeira de Ana Loura	a	38.8954	-7.4975	Estremoz, Évora	PT
+Ribeira de Andreu	a	39.2430	-7.9930	Portalegre	PT
+Ribeira de Anha	a	41.6667	-8.8333	Viana do Castelo	PT
+Ribeira de Antanhol	a	40.2117	-8.4879	Coimbra	PT
+Ribeira de Ançã	a	40.2667	-8.5167	Coimbra	PT
+Ribeira de Arade	a	37.1128	-8.5242	Faro	PT
+Ribeira de Arades	a	39.9159	-6.9219	Castelo Branco	PT
+Ribeira de Arca	a	40.4500	-7.9167	Coimbra	PT
+Ribeira de Arcos	a	40.2333	-8.3000	Coimbra	PT
+Ribeira de Arcosso	a	41.7734	-7.4366	Vila Real	PT
+Ribeira de Arcês	a	39.4843	-8.1292	Santarém	PT
+Ribeira de Ardila	a	38.2000	-7.4667	Beja	PT
+Ribeira de Argalé	a	38.2705	-8.3585	Setúbal	PT
+Ribeira de Argea	a	39.4833	-8.4667	Santarém	PT
+Ribeira de Arnela	a	37.3500	-8.1167	Beja	PT
+Ribeira de Arraiolos	a	38.7647	-8.0244	Évora	PT
+Ribeira de Arraiolos	a	39.3667	-8.4667	Santarém	PT
+Ribeira de Arroio	a	38.0979	-7.0492	Beja	PT
+Ribeira de Arronches	a	39.1223	-7.2906	Portalegre	PT
+Ribeira de Arão	a	37.1556	-8.6334	Faro	PT
+Ribeira de Asnes	a	40.3694	-7.0683	Guarda	PT
+Ribeira de Aveleda	a	41.8833	-6.7000	Bragança	PT
+Ribeira de Aviz	a	39.0667	-7.9000	Portalegre	PT
+Ribeira de Azevel	a	38.4331	-7.3432	Évora	PT
+Ribeira de Azibeiro	a	41.5833	-6.9000	Bragança	PT
+Ribeira de Baixo	a	41.5167	-7.3667	Vila Real	PT
+Ribeira de Balocas	a	40.2888	-7.7521	Guarda	PT
+Ribeira de Baltar	a	41.1667	-8.3500	Porto	PT
+Ribeira de Banha	a	38.4833	-7.3500	Évora	PT
+Ribeira de Barcarena	a	38.6977	-9.2762	Lissabon distrikt	PT
+Ribeira de Barge	a	41.6000	-8.4500	Braga	PT
+Ribeira de Bazaguedinha	a	40.1833	-7.1000	Castelo Branco	PT
+Ribeira de Baçal	a	41.8567	-6.7441	Bragança	PT
+Ribeira de Bela Mandil	a	37.0167	-7.8667	Faro	PT
+Ribeira de Beliche	a	37.2648	-7.4318	Faro	PT
+Ribeira de Belver	a	39.4913	-7.9634	Portalegre	PT
+Ribeira de Benaçoitão	a	37.0433	-8.8969	Faro	PT
+Ribeira de Bencafete	a	38.5262	-7.7230	Évora	PT
+Ribeira de Bensafrim	a	37.0991	-8.6664	Faro	PT
+Ribeira de Besteiros	a	39.2167	-7.2833	Portalegre	PT
+Ribeira de Biogal	a	37.0325	-7.9535	Faro	PT
+Ribeira de Boina	a	37.1514	-8.5190	Faro	PT
+Ribeira de Bonamar	a	39.0155	-7.9354	Portalegre	PT
+Ribeira de Borba	a	38.7833	-7.3500	Évora	PT
+Ribeira de Bostelo	a	41.1332	-8.4259	Porto	PT
+Ribeira de Bouceguedim	a	40.9000	-8.1833	Aveiro	PT
+Ribeira de Brazela	a	40.7777	-7.6402	Viseu	PT
+Ribeira de Bruscos	a	40.1167	-8.5167	Coimbra	PT
+Ribeira de Bruçó	a	41.2500	-6.6500	Bragança	PT
+Ribeira de Budens	a	37.0833	-8.8167	Faro	PT
+Ribeira de Busteliberne	a	41.5636	-8.0306	Braga	PT
+Ribeira de Bustelo	a	41.2500	-8.0333	Porto	PT
+Ribeira de Cabrum	a	40.7994	-7.9279	Viseu	PT
+Ribeira de Cabrum	a	41.0946	-8.0275	Viseu	PT
+Ribeira de Cacela	a	37.1582	-7.5438	Faro	PT
+Ribeira de Cachoeira	a	38.9833	-9.0667	Lissabon distrikt	PT
+Ribeira de Cadavais	a	37.4728	-7.4709	Faro	PT
+Ribeira de Cagavai	a	38.2906	-7.5754	Évora	PT
+Ribeira de Caldelas	a	39.8783	-7.3041	Castelo Branco	PT
+Ribeira de Campilhas	a	37.9538	-8.4057	Setúbal	PT
+Ribeira de Campos	a	41.9833	-8.7000	Viana do Castelo	PT
+Ribeira de Canafechal	a	37.3833	-8.1333	Beja	PT
+Ribeira de Canas	a	39.4860	-7.9291	Portalegre	PT
+Ribeira de Canha	a	38.8154	-8.6599	Setúbal	PT
+Ribeira de Canhestres	a	38.0352	-8.2700	Beja	PT
+Ribeira de Caniços	a	38.8068	-8.2317	Évora	PT
+Ribeira de Cantelães	a	41.5915	-8.1297	Braga	PT
+Ribeira de Carcava	a	37.0524	-8.0683	Faro	PT
+Ribeira de Caria	a	40.2674	-7.4406	Castelo Branco	PT
+Ribeira de Carnide	a	40.1191	-8.8295	Coimbra	PT
+Ribeira de Caroucha	a	37.2519	-7.4364	Faro	PT
+Ribeira de Carrazedo	a	41.8000	-6.5500	Bragança	PT
+Ribeira de Carreiros	a	37.6013	-7.6457	Beja	PT
+Ribeira de Carriços	a	37.1842	-7.6248	Faro	PT
+Ribeira de Carvalhais	a	41.4833	-7.1833	Bragança	PT
+Ribeira de Carvalhal Sapa	a	40.1500	-8.0333	Coimbra	PT
+Ribeira de Carvalho	a	40.0333	-7.9909	Coimbra	PT
+Ribeira de Casal Mendo	a	40.4011	-7.9910	Viseu	PT
+Ribeira de Casegas	a	40.1573	-7.6822	Castelo Branco	PT
+Ribeira de Caster	a	40.8333	-8.6333	Aveiro	PT
+Ribeira de Cavalinha	a	39.4416	-7.3706	Portalegre	PT
+Ribeira de Caxarias	a	39.7176	-8.4665	Santarém	PT
+Ribeira de Ceife	a	40.0532	-7.3186	Castelo Branco	PT
+Ribeira de Ceissa	a	39.6702	-8.5275	Santarém	PT
+Ribeira de Ceiça	a	40.0638	-8.7637	Coimbra	PT
+Ribeira de Celavisa	a	40.1675	-8.1131	Coimbra	PT
+Ribeira de Chaqueu	a	41.9833	-8.7000	Viana do Castelo	PT
+Ribeira de Chavãis	a	41.1667	-8.0167	Porto	PT
+Ribeira de Chã de Vales	a	41.4167	-7.6833	Vila Real	PT
+Ribeira de Chão de Maçãs	a	39.5833	-8.4833	Santarém	PT
+Ribeira de Coalhos	a	39.4569	-8.1837	Santarém	PT
+Ribeira de Cobres	a	37.8342	-7.8615	Beja	PT
+Ribeira de Codes	a	39.6333	-8.2333	Santarém	PT
+Ribeira de Codes	a	41.6204	-7.0327	Bragança	PT
+Ribeira de Codis	a	38.1999	-7.4997	Évora	PT
+Ribeira de Cogulo	a	39.4342	-7.5362	Portalegre	PT
+Ribeira de Colares	a	38.8185	-9.4663	Lissabon distrikt	PT
+Ribeira de Coleja	a	41.1667	-7.2500	Bragança	PT
+Ribeira de Conqueiro	a	41.1667	-6.8500	Bragança	PT
+Ribeira de Contença	a	40.7667	-8.1167	Viseu	PT
+Ribeira de Corrição	a	40.0158	-7.3961	Castelo Branco	PT
+Ribeira de Corte Brique	a	37.5500	-8.4833	Beja	PT
+Ribeira de Corte Mourão	a	37.3500	-8.3667	Faro	PT
+Ribeira de Cortegaça	a	40.9550	-8.6385	Aveiro	PT
+Ribeira de Corva	a	38.5667	-8.9000	Setúbal	PT
+Ribeira de Coura	a	40.8000	-7.9167	Viseu	PT
+Ribeira de Covas	a	41.1667	-7.5667	Vila Real	PT
+Ribeira de Covelinhas	a	40.9000	-8.0167	Viseu	PT
+Ribeira de Crasto	a	41.1761	-8.1860	Porto	PT
+Ribeira de Creado	a	40.5333	-7.1333	Guarda	PT
+Ribeira de Creus	a	40.8032	-7.3133	Guarda	PT
+Ribeira de Cré	a	38.8806	-7.9908	Évora	PT
+Ribeira de Cró	a	40.4333	-7.0333	Guarda	PT
+Ribeira de Cujancas	a	39.2325	-7.7724	Portalegre	PT
+Ribeira de Cuncos	a	38.4333	-7.3333		ES
+Ribeira de Cuncos	a	38.7236	-8.4286	Évora	PT
+Ribeira de Curvatos	a	37.4500	-8.0500	Beja	PT
+Ribeira de Cão de Grelo	a	41.7000	-6.6500	Bragança	PT
+Ribeira de Deimãos	a	41.5135	-7.3379	Vila Real	PT
+Ribeira de Dentro	a	38.5135	-28.3034	São Roque do Pico, Azorerna	PT
+Ribeira de Divor	a	38.9774	-8.4751	Santarém	PT
+Ribeira de Duas Igrejas	a	41.4156	-6.3313	Bragança	PT
+Ribeira de Ega	a	39.8500	-7.5167	Castelo Branco	PT
+Ribeira de Eiras	a	39.4818	-7.9967	Portalegre	PT
+Ribeira de Ereixiosa	a	40.8000	-7.9333	Viseu	PT
+Ribeira de Erra	a	38.9733	-8.4977	Santarém	PT
+Ribeira de Escarias	a	41.2500	-6.9167	Bragança	PT
+Ribeira de Esgueira	a	40.6500	-8.6333	Aveiro	PT
+Ribeira de Espiche	a	37.0895	-8.3294	Faro	PT
+Ribeira de Espisio	a	39.2508	-7.9622	Portalegre	PT
+Ribeira de Famalicão	a	40.4043	-7.3987	Guarda	PT
+Ribeira de Febros	a	41.5944	-8.4701	Braga	PT
+Ribeira de Ferradosa	a	41.7667	-6.6500	Bragança	PT
+Ribeira de Ferrarias	a	41.1667	-6.7667	Bragança	PT
+Ribeira de Fervença	a	41.3667	-7.8833	Vila Real	PT
+Ribeira de Fervenças	a	40.0892	-8.3386	Coimbra	PT
+Ribeira de Fezes	a	41.8000	-7.4333		ES
+Ribeira de Figueiró	a	39.5427	-7.8129	Portalegre	PT
+Ribeira de Fivenro	a	39.6185	-7.6462	Portalegre	PT
+Ribeira de Flamengos	a	38.5333	-28.6167	Azorerna	PT
+Ribeira de Folques	a	40.2333	-8.0667	Coimbra	PT
+Ribeira de Fornelos	a	41.7000	-8.8167	Viana do Castelo	PT
+Ribeira de Fouvel	a	39.5792	-7.5846	Portalegre	PT
+Ribeira de Frades	a	40.2167	-8.4833	Coimbra	PT
+Ribeira de Francisco Vieira	a	38.7833	-27.3333	Azorerna	PT
+Ribeira de Franco	a	37.9939	-7.5243	Beja	PT
+Ribeira de Freixo	a	41.1500	-6.8667	Bragança	PT
+Ribeira de Fretos	a	38.8667	-8.0833	Évora	PT
+Ribeira de Fronteira	a	37.2753	-7.7849	Faro	PT
+Ribeira de Gaiteiros	a	40.7854	-7.0098	Guarda	PT
+Ribeira de Gaivão	a	37.7579	-8.3190	Beja	PT
+Ribeira de Galinhas	a	41.1963	-8.1348	Porto	PT
+Ribeira de Gebelim	a	41.4333	-6.9000	Bragança	PT
+Ribeira de Girabolhos	a	40.5333	-7.7167	Guarda	PT
+Ribeira de Godelim	a	38.3333	-7.2667	Évora	PT
+Ribeira de Gouveia	a	40.5546	-7.5972	Guarda	PT
+Ribeira de Grândola	a	38.1312	-8.3545	Setúbal	PT
+Ribeira de Guadramil	a	41.9000	-6.5500		ES
+Ribeira de Guimarães	a	41.1333	-8.3000	Porto	PT
+Ribeira de Janas	a	38.8184	-9.4661	Lissabon distrikt	PT
+Ribeira de Joana Pires	a	38.6333	-28.7333	Azorerna	PT
+Ribeira de Jordana	a	38.9432	-8.0130	Évora	PT
+Ribeira de Jorjais	a	41.3500	-7.5833	Vila Real	PT
+Ribeira de João Delgado	a	32.8000	-17.0833	Madeira	PT
+Ribeira de João de Herodes	a	37.8500	-25.1833	Azorerna	PT
+Ribeira de Labiados	a	41.8333	-6.6667	Bragança	PT
+Ribeira de Lagares	a	40.3167	-8.2333	Coimbra	PT
+Ribeira de Laje	a	41.2836	-8.6889	Porto	PT
+Ribeira de Lamas	a	40.9667	-8.6000	Aveiro	PT
+Ribeira de Lamas de Miro	a	41.6333	-8.0000	Vila Real	PT
+Ribeira de Lamazedo	a	41.1333	-6.9333	Bragança	PT
+Ribeira de Lavre	a	38.8154	-8.6599	Setúbal	PT
+Ribeira de Leandro	a	41.2286	-8.5566	Porto	PT
+Ribeira de Leigido	a	41.2500	-7.9833	Porto	PT
+Ribeira de Lentilhares	a	41.7167	-6.6500	Bragança	PT
+Ribeira de Leomil	a	41.0664	-7.6157	Viseu	PT
+Ribeira de Lila	a	41.5217	-7.2964	Vila Real	PT
+Ribeira de Limas	a	37.8167	-7.6333	Beja	PT
+Ribeira de Linhais	a	39.2458	-7.6224	Portalegre	PT
+Ribeira de Linhares	a	40.5861	-7.5661	Guarda	PT
+Ribeira de Linhares	a	41.2000	-7.4000	Bragança	PT
+Ribeira de Locriz	a	39.6553	-7.6583	Castelo Branco	PT
+Ribeira de Loivos	a	41.6167	-7.5167	Vila Real	PT
+Ribeira de Longo Mel	a	39.2567	-8.0039	Portalegre	PT
+Ribeira de Loriga	a	40.2958	-7.7645	Guarda	PT
+Ribeira de Lorvão	a	40.2333	-8.2833	Coimbra	PT
+Ribeira de Ludares	a	40.6334	-7.7373	Viseu	PT
+Ribeira de Lupe	a	39.0490	-7.7051	Portalegre	PT
+Ribeira de Mac - Abraão	a	38.2272	-7.9841	Beja	PT
+Ribeira de Maceira	a	40.4333	-7.7167	Guarda	PT
+Ribeira de Machede	a	38.5560	-7.7730	Évora	PT
+Ribeira de Machico	a	32.7000	-16.7667	Madeira	PT
+Ribeira de Malade	a	40.7621	-7.0510	Guarda	PT
+Ribeira de Malpique	a	39.4500	-8.3000	Santarém	PT
+Ribeira de Maltim	a	39.0891	-8.3101	Santarém	PT
+Ribeira de Mangas	a	40.9308	-8.6353	Aveiro	PT
+Ribeira de Manguens	a	39.1333	-7.1333	Portalegre	PT
+Ribeira de Manhuncelos	a	41.1768	-8.1820	Porto	PT
+Ribeira de Manuel Vieira	a	38.6833	-27.3333	Azorerna	PT
+Ribeira de Marateca	a	38.5249	-8.7629	Setúbal	PT
+Ribeira de Marchil	a	37.0333	-7.9500	Faro	PT
+Ribeira de Margem	a	39.3365	-7.8966	Portalegre	PT
+Ribeira de Mariares	a	39.0500	-7.3167	Portalegre	PT
+Ribeira de Marim	a	37.0333	-7.8000	Faro	PT
+Ribeira de Marinho	a	38.5000	-28.3000	Azorerna	PT
+Ribeira de Marmelar	a	38.1403	-7.6104	Beja	PT
+Ribeira de Martim Gil	a	39.0702	-8.5444	Santarém	PT
+Ribeira de Marvão	a	39.2167	-7.3333	Portalegre	PT
+Ribeira de Massueime	a	40.9711	-7.1023	Guarda	PT
+Ribeira de Maçainha	a	40.3167	-7.3333	Castelo Branco	PT
+Ribeira de Maçoso	a	41.8667	-6.8833	Bragança	PT
+Ribeira de Mega	a	39.9667	-8.1167	Leiria	PT
+Ribeira de Meiedo	a	41.3333	-6.4167	Bragança	PT
+Ribeira de Meireles	a	41.3833	-7.1667	Bragança	PT
+Ribeira de Melo	a	40.5500	-7.5333	Guarda	PT
+Ribeira de Milhais	a	41.3333	-7.3333	Bragança	PT
+Ribeira de Moinhos	a	40.2167	-8.5833	Coimbra	PT
+Ribeira de Moldes	a	40.9176	-8.1865	Aveiro	PT
+Ribeira de Monchique	a	37.2839	-8.4861	Faro	PT
+Ribeira de Monsanto	a	39.6796	-7.4957	Castelo Branco	PT
+Ribeira de Mora	a	37.5619	-8.2471	Beja	PT
+Ribeira de Morgavel	a	37.9064	-8.7991	Setúbal	PT
+Ribeira de Mortágua	a	40.3342	-8.2280	Viseu	PT
+Ribeira de Mosqueiros	a	38.8098	-7.1375	Portalegre	PT
+Ribeira de Moure	a	40.9777	-8.6063	Aveiro	PT
+Ribeira de Muchalforro	a	38.9281	-9.3487	Lissabon distrikt	PT
+Ribeira de Mucifal	a	38.8068	-9.4411	Lissabon distrikt	PT
+Ribeira de Muge	a	39.1068	-8.7194	Santarém	PT
+Ribeira de Murtega	a	38.1667	-7.0833	Beja	PT
+Ribeira de Murtigão	a	38.1333	-7.2000	Beja	PT
+Ribeira de Murça	a	41.1339	-7.2216	Guarda	PT
+Ribeira de Muzes	a	38.7387	-7.2347	Évora	PT
+Ribeira de Mós	a	41.0370	-6.9072	Bragança	PT
+Ribeira de Nafarros	a	38.8030	-9.4485	Lissabon distrikt	PT
+Ribeira de Niza	a	39.5917	-7.7087	Portalegre	PT
+Ribeira de Noura	a	41.3758	-7.4162	Vila Real	PT
+Ribeira de Odearça	a	38.0851	-7.6550	Beja	PT
+Ribeira de Odeleite	a	37.3488	-7.4455	Faro	PT
+Ribeira de Odelouca	a	37.1768	-8.4853	Faro	PT
+Ribeira de Odivelas	a	38.1923	-8.3018	Setúbal	PT
+Ribeira de Odiáxere	a	37.1545	-8.6336	Faro	PT
+Ribeira de Oeiras	a	37.6350	-7.6657	Beja	PT
+Ribeira de Olmedo	a	41.3667	-6.9000	Bragança	PT
+Ribeira de Orelhão	a	41.3732	-7.2393	Bragança	PT
+Ribeira de Organa	a	40.8009	-7.2088	Guarda	PT
+Ribeira de Oriola	a	38.2910	-7.9002	Beja	PT
+Ribeira de Ornal	a	41.8833	-6.8500	Bragança	PT
+Ribeira de Oura	a	41.6333	-7.6167	Vila Real	PT
+Ribeira de Ourique	a	37.7159	-8.2620	Beja	PT
+Ribeira de Pai Anes	a	39.5271	-7.5929	Portalegre	PT
+Ribeira de Pais Joanes	a	38.0817	-7.0456	Beja	PT
+Ribeira de Pala	a	40.8159	-7.1462	Guarda	PT
+Ribeira de Palhais	a	39.5535	-7.7294	Portalegre	PT
+Ribeira de Palhais	a	40.4192	-7.0383	Guarda	PT
+Ribeira de Palhais	a	40.8500	-8.1333	Aveiro	PT
+Ribeira de Palhavã	a	38.5897	-8.4998	Évora	PT
+Ribeira de Palma	a	39.0333	-7.5000	Portalegre	PT
+Ribeira de Panoias	a	41.5667	-8.4833	Braga	PT
+Ribeira de Paraduça	a	40.7969	-8.2578	Aveiro	PT
+Ribeira de Pardais	a	38.6790	-7.2672	Évora	PT
+Ribeira de Pateiras	a	41.3667	-8.4833	Braga	PT
+Ribeira de Pedrulhos	a	39.0881	-9.3186	Lissabon distrikt	PT
+Ribeira de Pegões	a	38.2167	-7.6500	Évora	PT
+Ribeira de Peitimão	a	41.4833	-7.9667	Braga	PT
+Ribeira de Penacal	a	41.7667	-6.7000	Bragança	PT
+Ribeira de Pina	a	39.0000	-7.1500	Portalegre	PT
+Ribeira de Pinçais	a	38.9167	-8.3333	Santarém	PT
+Ribeira de Poiares	a	40.2477	-8.2802	Coimbra	PT
+Ribeira de Pomares	a	40.2937	-7.9057	Coimbra	PT
+Ribeira de Poriço	a	41.5833	-8.4833	Braga	PT
+Ribeira de Porsim	a	40.1404	-7.6957	Castelo Branco	PT
+Ribeira de Porto Espada	a	39.3585	-7.3768	Portalegre	PT
+Ribeira de Portuzelo	a	41.6993	-8.7971	Viana do Castelo	PT
+Ribeira de Praçais	a	40.0462	-7.9458	Coimbra	PT
+Ribeira de Provincios	a	38.6502	-7.2706	Évora	PT
+Ribeira de Provências	a	41.5333	-8.3167	Braga	PT
+Ribeira de Pussos	a	39.7667	-8.4000	Leiria	PT
+Ribeira de Pêra	a	39.9120	-8.1621	Leiria	PT
+Ribeira de Quinta Grande	a	32.6500	-17.0167	Madeira	PT
+Ribeira de Quintos	a	37.9667	-7.6833	Beja	PT
+Ribeira de Ramalha	a	41.6167	-6.4000	Bragança	PT
+Ribeira de Real	a	41.8833	-8.7667	Viana do Castelo	PT
+Ribeira de Refroias	a	37.8374	-8.6517	Setúbal	PT
+Ribeira de Regouço	a	41.8833	-7.6667	Vila Real	PT
+Ribeira de Reguengo	a	41.1333	-8.3000	Porto	PT
+Ribeira de Remourinho	a	38.4228	-8.3875	Setúbal	PT
+Ribeira de Reveles	a	40.2000	-8.5167	Coimbra	PT
+Ribeira de Ribalonga	a	41.2000	-7.4000	Bragança	PT
+Ribeira de Ribas	a	40.1790	-8.3190	Coimbra	PT
+Ribeira de Ribas	a	40.2667	-8.2667	Coimbra	PT
+Ribeira de Ribelas	a	39.7833	-8.2833	Santarém	PT
+Ribeira de Ridevides	a	41.3167	-7.0667	Bragança	PT
+Ribeira de Rio Maior	a	40.9673	-8.6394	Aveiro	PT
+Ribeira de Rio de Moinhos	a	39.9993	-7.1615	Castelo Branco	PT
+Ribeira de Rochas de Cima	a	40.0333	-7.6667	Castelo Branco	PT
+Ribeira de Rochel	a	40.2333	-8.1167	Coimbra	PT
+Ribeira de Ronca	a	38.1500	-7.4833	Beja	PT
+Ribeira de Róios	a	41.3000	-7.0833	Bragança	PT
+Ribeira de Sabouga	a	40.2500	-8.2000	Coimbra	PT
+Ribeira de Safareja	a	38.1167	-7.2333	Beja	PT
+Ribeira de Safira	a	38.6040	-8.4247	Évora	PT
+Ribeira de Salir	a	39.4943	-9.1432	Leiria	PT
+Ribeira de Salselas	a	41.5167	-6.9000	Bragança	PT
+Ribeira de Samil	a	41.7833	-6.7333	Bragança	PT
+Ribeira de Samouqueiro	a	38.8667	-9.4500	Lissabon distrikt	PT
+Ribeira de Sampaio	a	38.1500	-7.5167	Beja	PT
+Ribeira de Sant'Ana	a	41.6333	-6.4500	Bragança	PT
+Ribeira de Santa Ana	a	37.5333	-8.3167	Beja	PT
+Ribeira de Santa Bárbara	a	38.3937	-28.2102	Lajes do Pico, Azorerna	PT
+Ribeira de Santa Bárbara	a	38.6333	-28.7000	Azorerna	PT
+Ribeira de Santa Catarina	a	38.3670	-8.4880	Setúbal	PT
+Ribeira de Santa Catarina	a	38.5167	-28.7333	Azorerna	PT
+Ribeira de Santa Comba	a	41.1280	-8.4268	Porto	PT
+Ribeira de Santa Comba de Rossas	a	41.6964	-6.7881	Bragança	PT
+Ribeira de Santa Cruz	a	32.6667	-16.7833	Madeira	PT
+Ribeira de Santa Justa	a	41.3167	-7.0500	Bragança	PT
+Ribeira de Santa Luzia	a	32.6333	-16.9000	Madeira	PT
+Ribeira de Santa Margarida	a	39.1037	-8.1222	Portalegre	PT
+Ribeira de Santa Marinha	a	41.1196	-6.8975	Bragança	PT
+Ribeira de Santa Natália	a	41.3068	-8.0489	Porto	PT
+Ribeira de Santa Suzana	a	38.4198	-8.4088	Setúbal	PT
+Ribeira de Santa Suzana	a	38.5500	-7.6833	Évora	PT
+Ribeira de Santa Valha	a	41.6537	-7.2361	Vila Real	PT
+Ribeira de Santa Vitória	a	37.9333	-8.0667	Beja	PT
+Ribeira de Santo Aleixo	a	38.1112	-7.1990	Beja	PT
+Ribeira de Santo Amaro	a	40.4370	-7.3025	Guarda	PT
+Ribeira de Santo António	a	38.6833	-28.1000	Azorerna	PT
+Ribeira de Santo Estêvão	a	38.9333	-8.9000	Lissabon distrikt	PT
+Ribeira de Santos Joões	a	38.7667	-27.1667	Azorerna	PT
+Ribeira de Sao Joao	a	32.7687	-17.2406	Calheta, Madeira	PT
+Ribeira de Sapeira	a	41.8167	-6.6833	Bragança	PT
+Ribeira de Saramago	a	40.1167	-7.2167	Castelo Branco	PT
+Ribeira de Seda	a	38.9412	-8.0556	Évora	PT
+Ribeira de Seixe	a	37.4438	-8.7990	Beja	PT
+Ribeira de Selmes	a	38.1167	-7.7333	Beja	PT
+Ribeira de Selões	a	37.1000	-8.8000	Faro	PT
+Ribeira de Sepelheira	a	39.3510	-7.8413	Portalegre	PT
+Ribeira de Serrazola	a	39.1164	-7.8723	Portalegre	PT
+Ribeira de Sete	a	37.6333	-7.9333	Beja	PT
+Ribeira de Silos	a	41.9167	-6.5667	Bragança	PT
+Ribeira de Silvalde	a	40.9963	-8.6465	Aveiro	PT
+Ribeira de Silveirinhos	a	41.1333	-8.5000	Porto	PT
+Ribeira de Sobradelo	a	41.5667	-8.1833	Braga	PT
+Ribeira de Sor	a	38.9950	-8.2840	Santarém	PT
+Ribeira de Souzel	a	39.0253	-7.7529	Portalegre	PT
+Ribeira de Sucçães	a	41.5167	-7.2167	Bragança	PT
+Ribeira de Sá	a	41.3667	-8.3000	Porto	PT
+Ribeira de Sáfara	a	38.1333	-7.2167	Beja	PT
+Ribeira de São Bartolomeu	a	32.7167	-17.1833	Madeira	PT
+Ribeira de São Bartolomeu	a	39.3913	-7.9298	Portalegre	PT
+Ribeira de São Bento	a	38.6145	-7.6441	Évora	PT
+Ribeira de São Bento	a	40.9391	-8.5638	Aveiro	PT
+Ribeira de São Brissos	a	38.4741	-8.0861	Évora	PT
+Ribeira de São Cibrão	a	41.6923	-7.0155	Bragança	PT
+Ribeira de São Cristóvão	a	37.0000	-7.9000	Faro	PT
+Ribeira de São Cristóvão	a	38.4734	-8.3559	Setúbal	PT
+Ribeira de São Domingos	a	37.8848	-8.4283	Setúbal	PT
+Ribeira de São Domingos	a	38.3000	-8.3167	Setúbal	PT
+Ribeira de São Domingos	a	39.6550	-7.3714	Castelo Branco	PT
+Ribeira de São Francisco	a	36.9458	-25.1417	Azorerna	PT
+Ribeira de São Gonçalo	a	39.4500	-8.3667	Santarém	PT
+Ribeira de São Jorge	a	32.8167	-16.9000	Madeira	PT
+Ribeira de São João	a	32.6333	-16.9167	Madeira	PT
+Ribeira de São João	a	38.5500	-27.8667	Azorerna	PT
+Ribeira de São João	a	39.5839	-7.4857	Portalegre	PT
+Ribeira de São João	a	40.1000	-8.2500	Coimbra	PT
+Ribeira de São Lourenço	a	37.0351	-7.9946	Faro	PT
+Ribeira de São Lourenço	a	39.0239	-9.4027	Lissabon distrikt	PT
+Ribeira de São Mamede	a	41.2423	-7.4213	Vila Real	PT
+Ribeira de São Martinho	a	37.7000	-8.3500	Beja	PT
+Ribeira de São Martinho	a	38.4077	-8.6491	Setúbal	PT
+Ribeira de São Matias	a	38.1167	-7.8500	Beja	PT
+Ribeira de São Matias	a	38.5833	-8.0167	Évora	PT
+Ribeira de São Paio	a	40.3333	-8.1167	Coimbra	PT
+Ribeira de São Paio	a	40.5644	-7.6063	Guarda	PT
+Ribeira de São Pedro	a	38.0769	-7.2932	Beja	PT
+Ribeira de São Pedro	a	38.5167	-28.6667	Azorerna	PT
+Ribeira de São Pedro	a	38.7735	-8.1227	Évora	PT
+Ribeira de São Pedro	a	39.2167	-7.3333	Portalegre	PT
+Ribeira de São Pedro	a	41.5167	-7.3167	Vila Real	PT
+Ribeira de São Pedro de Pomares	a	38.1167	-7.7167	Beja	PT
+Ribeira de São Romão	a	37.9500	-8.4000	Setúbal	PT
+Ribeira de São Romão	a	38.6037	-8.4247	Évora	PT
+Ribeira de São Roque	a	32.7667	-16.8500	Madeira	PT
+Ribeira de São Roque	a	38.8000	-27.3000	Azorerna	PT
+Ribeira de São Sebastião	a	40.3333	-7.3333	Castelo Branco	PT
+Ribeira de São Simão	a	39.6569	-7.5547	Portalegre	PT
+Ribeira de São Simão	a	40.3333	-8.1167	Coimbra	PT
+Ribeira de São Simão	a	41.6833	-8.7667	Viana do Castelo	PT
+Ribeira de São Tiago	a	40.2000	-7.5167	Castelo Branco	PT
+Ribeira de São Tomé	a	38.5390	-27.8397	Calheta de São Jorge, Azorerna	PT
+Ribeira de São Tomé	a	40.0914	-8.6354	Coimbra	PT
+Ribeira de São Vicente	a	32.8000	-17.0500	Madeira	PT
+Ribeira de São Vicente	a	40.0333	-7.5667	Castelo Branco	PT
+Ribeira de Tacões	a	37.6667	-7.8667	Beja	PT
+Ribeira de Tancos	a	39.4582	-8.3961	Chamusca, Santarém	PT
+Ribeira de Tarouca	a	41.0275	-7.7566	Viseu	PT
+Ribeira de Taveiro	a	39.9789	-7.3579	Castelo Branco	PT
+Ribeira de Teixeira	a	40.2891	-7.7515	Guarda	PT
+Ribeira de Teixeiró	a	41.1667	-7.9000	Porto	PT
+Ribeira de Teja	a	41.1360	-7.2783	Guarda	PT
+Ribeira de Telhares	a	37.5000	-8.4833	Beja	PT
+Ribeira de Telhe	a	40.9167	-8.1833	Aveiro	PT
+Ribeira de Tera	a	38.9410	-8.0560	Évora	PT
+Ribeira de Terges	a	37.8167	-7.6500	Beja	PT
+Ribeira de Torgal	a	37.6167	-8.6667	Beja	PT
+Ribeira de Torjais	a	38.1632	-7.4902	Beja	PT
+Ribeira de Torquines	a	37.4835	-8.4882	Beja	PT
+Ribeira de Toutalga	a	38.1694	-7.3956	Beja	PT
+Ribeira de Trancoso	a	41.1000	-8.0167	Porto	PT
+Ribeira de Trigais	a	40.2333	-7.7000	Castelo Branco	PT
+Ribeira de Trás	a	38.6833	-27.2833	Azorerna	PT
+Ribeira de Trás da Serra	a	41.2914	-6.5302	Bragança	PT
+Ribeira de Tábua	a	40.3711	-8.0622	Coimbra	PT
+Ribeira de Uceira	a	41.2000	-7.2500	Bragança	PT
+Ribeira de Unhais da Serra	a	40.2155	-7.6196	Castelo Branco	PT
+Ribeira de Valbom	a	39.1587	-7.8433	Portalegre	PT
+Ribeira de Valbom	a	40.8500	-7.1500	Guarda	PT
+Ribeira de Valcovo	a	40.2833	-7.7000	Guarda	PT
+Ribeira de Vale Barão	a	37.0864	-8.7792	Faro	PT
+Ribeira de Vale Bom	a	40.2167	-8.3333	Coimbra	PT
+Ribeira de Vale Figueira	a	38.5596	-7.5780	Évora	PT
+Ribeira de Vale Morto	a	38.9500	-7.0833	Portalegre	PT
+Ribeira de Vale Mourato	a	39.1167	-7.1500	Portalegre	PT
+Ribeira de Vale Mouro	a	40.7707	-7.2242	Guarda	PT
+Ribeira de Vale Palheiros	a	41.4518	-6.5300	Bragança	PT
+Ribeira de Vale Pocilgão	a	37.0500	-8.8500	Faro	PT
+Ribeira de Vale Raposo	a	39.0167	-6.9667	Portalegre	PT
+Ribeira de Vale Touris	a	37.4333	-8.5333	Beja	PT
+Ribeira de Vale da Cerca	a	37.8167	-7.6333	Beja	PT
+Ribeira de Vale das Hastes	a	37.4167	-8.5167	Beja	PT
+Ribeira de Vale das Mós	a	39.3353	-8.0931	Santarém	PT
+Ribeira de Vale de Boi	a	37.0667	-8.8167	Faro	PT
+Ribeira de Vale de Boi	a	39.2019	-8.0422	Portalegre	PT
+Ribeira de Vale de Crasto	a	41.5667	-6.7500	Bragança	PT
+Ribeira de Vale de Ferreiros	a	40.8500	-6.9000	Guarda	PT
+Ribeira de Vale de Figueira	a	38.5905	-8.4997	Évora	PT
+Ribeira de Vale de João Martins	a	37.1667	-8.6500	Faro	PT
+Ribeira de Vale de Ladrões	a	41.2333	-8.4500	Porto	PT
+Ribeira de Vale de Lobo	a	40.2345	-7.2500	Castelo Branco	PT
+Ribeira de Vale de Moinhos	a	41.4333	-6.7333	Bragança	PT
+Ribeira de Vale de Moinhos	a	41.6580	-6.7584	Bragança	PT
+Ribeira de Vale de Vasco	a	38.5224	-7.6819	Évora	PT
+Ribeira de Vale do Castelo	a	39.4396	-7.6674	Nisa, Portalegre	PT
+Ribeira de Vale do Pereiro	a	38.7899	-7.7990	Évora	PT
+Ribeira de Vales	a	41.1500	-6.8833	Bragança	PT
+Ribeira de Valmar	a	39.8972	-8.6327	Leiria	PT
+Ribeira de Valongo	a	37.1667	-7.5833	Faro	PT
+Ribeira de Valpereiro	a	41.3667	-6.9000	Bragança	PT
+Ribeira de Vasconcilhos	a	37.3149	-7.9970	Faro	PT
+Ribeira de Vascão	a	37.5252	-7.5135	Faro	PT
+Ribeira de Veados	a	41.5667	-6.6833	Bragança	PT
+Ribeira de Veigas	a	41.4333	-6.5000	Bragança	PT
+Ribeira de Vide	a	38.7385	-8.0725	Évora	PT
+Ribeira de Vide	a	39.0667	-7.6500	Portalegre	PT
+Ribeira de Vides	a	41.5667	-8.2333	Braga	PT
+Ribeira de Viduedo	a	41.4167	-6.7000	Bragança	PT
+Ribeira de Vila Boa	a	41.8216	-6.9507	Bragança	PT
+Ribeira de Vila Cova	a	41.0667	-8.4500	Porto	PT
+Ribeira de Vila Nova	a	38.1833	-8.2333	Beja	PT
+Ribeira de Vila Nova	a	40.4333	-8.0667	Viseu	PT
+Ribeira de Vila Verde	a	39.1667	-9.1500	Lissabon distrikt	PT
+Ribeira de Vilar	a	39.2067	-9.1126	Lissabon distrikt	PT
+Ribeira de Vilar Chão	a	41.5833	-8.1333	Braga	PT
+Ribeira de Vilela	a	41.1500	-6.8500	Bragança	PT
+Ribeira de Vinhas	a	41.5500	-6.8167	Bragança	PT
+Ribeira de Viveiros	a	41.6710	-6.6448	Bragança	PT
+Ribeira de Ximassas	a	40.1573	-7.6437	Castelo Branco	PT
+Ribeira de Zebro	a	38.2640	-7.4130	Beja	PT
+Ribeira de Água do Alto	a	37.7167	-25.4500	Azorerna	PT
+Ribeira de Álamo	a	38.3798	-7.3905	Évora	PT
+Ribeira do Adernal	a	37.4500	-8.4333	Beja	PT
+Ribeira do Adão	a	37.5167	-8.0667	Beja	PT
+Ribeira do Adão	a	38.6167	-28.7667	Azorerna	PT
+Ribeira do Aguar	a	38.1750	-7.5717	Beja	PT
+Ribeira do Aguilhão	a	38.4040	-7.9965	Évora	PT
+Ribeira do Albardão	a	38.4620	-7.6805	Évora	PT
+Ribeira do Alberginho	a	38.4096	-8.5453	Setúbal	PT
+Ribeira do Alcaide	a	38.6167	-7.3833	Évora	PT
+Ribeira do Alcube	a	38.5147	-8.9599	Setúbal	PT
+Ribeira do Almagre	a	38.8000	-9.4167	Lissabon distrikt	PT
+Ribeira do Almargem	a	37.1303	-7.6114	Faro	PT
+Ribeira do Almarjão	a	37.6333	-8.2667	Beja	PT
+Ribeira do Almo	a	39.1333	-7.2833	Portalegre	PT
+Ribeira do Almuro	a	39.0198	-7.4959	Portalegre	PT
+Ribeira do Alvito	a	39.7374	-7.7425	Castelo Branco	PT
+Ribeira do Alvoco	a	40.3064	-7.8711	Coimbra	PT
+Ribeira do Alvorão	a	39.4812	-8.5306	Santarém	PT
+Ribeira do Amedo	a	41.7167	-6.6667	Bragança	PT
+Ribeira do Aravil	a	39.6743	-7.2636	Castelo Branco	PT
+Ribeira do Arieiro	a	37.3233	-8.8014	Faro	PT
+Ribeira do Arneiro	a	40.3500	-8.7000	Coimbra	PT
+Ribeira do Arquinho	a	41.2000	-8.6000	Porto	PT
+Ribeira do Arrepia	a	39.0167	-7.7167	Portalegre	PT
+Ribeira do Arrife	a	38.3888	-28.2213	Lajes do Pico, Azorerna	PT
+Ribeira do Arroio	a	37.3866	-8.6499	Faro	PT
+Ribeira do Arroio	a	41.1308	-7.0838	Bragança	PT
+Ribeira do Assumar	a	39.0667	-7.4167	Portalegre	PT
+Ribeira do Avelar	a	40.8186	-7.0406	Guarda	PT
+Ribeira do Azelhal	a	38.0711	-8.7628	Setúbal	PT
+Ribeira do Azevelinho	a	38.5134	-7.3751	Évora	PT
+Ribeira do Açafal	a	39.6454	-7.6651	Castelo Branco	PT
+Ribeira do Bairrol	a	39.5833	-8.3667	Santarém	PT
+Ribeira do Balancho	a	39.3500	-8.1333	Santarém	PT
+Ribeira do Barranco da Corte	a	37.9000	-7.6500	Beja	PT
+Ribeira do Barranco do Diabo	a	37.2667	-8.0333	Faro	PT
+Ribeira do Barranco do Vau	a	37.9333	-7.6667	Beja	PT
+Ribeira do Barrancão	a	38.5537	-8.3671	Évora	PT
+Ribeira do Barranquinho	a	37.5333	-8.5500	Beja	PT
+Ribeira do Belo	a	38.5964	-7.3400	Évora	PT
+Ribeira do Belo Jardim	a	38.7189	-27.0619	Azorerna	PT
+Ribeira do Bemparece	a	37.1833	-7.8000	Faro	PT
+Ribeira do Benol	a	40.2333	-8.2833	Coimbra	PT
+Ribeira do Boco	a	40.8500	-7.3500	Guarda	PT
+Ribeira do Boco	a	41.6167	-6.9000	Bragança	PT
+Ribeira do Boqueirão	a	40.1167	-8.8167	Coimbra	PT
+Ribeira do Borges	a	38.7833	-27.3500	Azorerna	PT
+Ribeira do Borralheiro	a	40.9333	-8.3500	Aveiro	PT
+Ribeira do Bostelim	a	39.7333	-8.1167	Castelo Branco	PT
+Ribeira do Braçal	a	39.2018	-8.8539	Lissabon distrikt	PT
+Ribeira do Braçal	a	39.4833	-8.4000	Santarém	PT
+Ribeira do Braçal	a	39.5833	-8.2167	Santarém	PT
+Ribeira do Braçal	a	39.6833	-8.2333	Castelo Branco	PT
+Ribeira do Braçal	a	40.1859	-7.5307	Castelo Branco	PT
+Ribeira do Brejo de Água	a	39.7333	-8.9833	Leiria	PT
+Ribeira do Bringelo	a	39.0567	-7.6950	Portalegre	PT
+Ribeira do Bufo	a	40.2500	-7.6833	Castelo Branco	PT
+Ribeira do Cabido	a	38.7736	-7.9982	Évora	PT
+Ribeira do Cabo	a	38.5667	-28.7667	Azorerna	PT
+Ribeira do Caio	a	38.9000	-7.0500	Portalegre	PT
+Ribeira do Calacu	a	39.6998	-7.2314	Castelo Branco	PT
+Ribeira do Calastrão	a	38.2621	-7.5914	Évora	PT
+Ribeira do Caldeirão	a	32.7167	-17.1333	Madeira	PT
+Ribeira do Caldeirão	a	39.2727	-7.6891	Portalegre	PT
+Ribeira do Caldeirão	a	40.2500	-7.5833	Castelo Branco	PT
+Ribeira do Calhau	a	33.0667	-16.3000	Madeira	PT
+Ribeira do Calvão	a	41.7333	-7.6000	Vila Real	PT
+Ribeira do Cameijo	a	38.8404	-9.4622	Lissabon distrikt	PT
+Ribeira do Campanário	a	32.6500	-17.0333	Madeira	PT
+Ribeira do Canal	a	38.1322	-8.4977	Setúbal	PT
+Ribeira do Candedo	a	41.0500	-6.9167	Bragança	PT
+Ribeira do Canedo	a	40.3500	-8.4500	Aveiro	PT
+Ribeira do Caniço	a	32.6447	-16.8272	Santa Cruz, Madeira	PT
+Ribeira do Cantinho	a	32.8000	-16.8667	Madeira	PT
+Ribeira do Cardal	a	41.1736	-8.3448	Porto	PT
+Ribeira do Cardoso	a	37.0333	-8.9500	Faro	PT
+Ribeira do Cargual	a	41.7667	-7.7167	Vila Real	PT
+Ribeira do Carneiro	a	41.3500	-7.2667	Bragança	PT
+Ribeira do Carrascal	a	39.1026	-7.5907	Portalegre	PT
+Ribeira do Carregal	a	39.4680	-8.0435	Santarém	PT
+Ribeira do Carregal	a	39.7581	-7.3603	Castelo Branco	PT
+Ribeira do Carril	a	40.5333	-7.5333	Guarda	PT
+Ribeira do Carvalhal	a	32.6833	-17.1333	Madeira	PT
+Ribeira do Carvalhal	a	38.4126	-28.2761	Lajes do Pico, Azorerna	PT
+Ribeira do Carvalhal	a	40.7500	-6.8667	Guarda	PT
+Ribeira do Carvalhal	a	40.7667	-8.1667	Viseu	PT
+Ribeira do Carvalhal	a	41.4500	-6.5333	Bragança	PT
+Ribeira do Carvalhal	a	41.5500	-7.2500	Bragança	PT
+Ribeira do Carvalheiro	a	39.0927	-7.6760	Portalegre	PT
+Ribeira do Carvalho	a	39.0327	-7.6806	Portalegre	PT
+Ribeira do Carvalho	a	39.0720	-7.6290	Portalegre	PT
+Ribeira do Carvalho	a	39.4654	-7.5352	Portalegre	PT
+Ribeira do Carvalhoiço	a	39.4000	-8.2500	Santarém	PT
+Ribeira do Carvoeiro	a	39.5833	-7.9500	Santarém	PT
+Ribeira do Casal	a	41.3167	-8.4833	Porto	PT
+Ribeira do Casalinho	a	40.2333	-7.7000	Castelo Branco	PT
+Ribeira do Casalão	a	39.3481	-8.1497	Santarém	PT
+Ribeira do Casteleiro	a	40.2307	-7.2721	Castelo Branco	PT
+Ribeira do Castinçal	a	40.3333	-8.1500	Coimbra	PT
+Ribeira do Cavalo	a	38.4333	-9.1333	Setúbal	PT
+Ribeira do Cedro	a	38.5667	-27.9000	Azorerna	PT
+Ribeira do Cerejal	a	39.7000	-7.6833	Castelo Branco	PT
+Ribeira do Cerrado	a	37.4500	-8.7333	Beja	PT
+Ribeira do Ceto	a	38.9152	-7.0998	Portalegre	PT
+Ribeira do Chaparral	a	37.9000	-7.6833	Beja	PT
+Ribeira do Chilrão	a	37.3167	-8.6167	Faro	PT
+Ribeira do Chocanal	a	39.2791	-7.6396	Portalegre	PT
+Ribeira do Chouto	a	39.1791	-8.4255	Santarém	PT
+Ribeira do Ciborro	a	38.8715	-8.3225	Santarém	PT
+Ribeira do Coelho	a	37.6333	-8.2667	Beja	PT
+Ribeira do Concinho	a	40.7667	-8.2833	Aveiro	PT
+Ribeira do Convento	a	40.7667	-7.6833	Viseu	PT
+Ribeira do Corcino	a	37.2000	-8.7000	Faro	PT
+Ribeira do Corges	a	40.2504	-7.4708	Castelo Branco	PT
+Ribeira do Cornado	a	39.2616	-7.7154	Portalegre	PT
+Ribeira do Covelo	a	40.3333	-8.1167	Coimbra	PT
+Ribeira do Cubo	a	39.0667	-7.4333	Portalegre	PT
+Ribeira do Cunho	a	41.2833	-6.5333	Bragança	PT
+Ribeira do Curto	a	40.2167	-8.5667	Coimbra	PT
+Ribeira do Degredo	a	37.7183	-25.4533	Azorerna	PT
+Ribeira do Enxoé	a	37.9832	-7.6527	Beja	PT
+Ribeira do Escoural	a	38.5050	-8.2374	Évora	PT
+Ribeira do Espanhol	a	38.8332	-8.1915	Santarém	PT
+Ribeira do Espanhol	a	39.0457	-9.1812	Lissabon distrikt	PT
+Ribeira do Espinhaço de Cão	a	38.0500	-8.4167	Setúbal	PT
+Ribeira do Espinheiro	a	39.4148	-8.7136	Santarém	PT
+Ribeira do Esteves	a	39.6667	-7.7833	Castelo Branco	PT
+Ribeira do Fagundo	a	40.1333	-7.0833	Castelo Branco	PT
+Ribeira do Faial	a	32.7833	-16.8500	Madeira	PT
+Ribeira do Farelo	a	37.1405	-8.5984	Faro	PT
+Ribeira do Faval	a	41.2500	-6.5500	Bragança	PT
+Ribeira do Folhado	a	37.8500	-25.2500	Azorerna	PT
+Ribeira do Fontão	a	40.2500	-8.0500	Coimbra	PT
+Ribeira do Forneco	a	38.0717	-8.7627	Setúbal	PT
+Ribeira do Freixal	a	40.1254	-7.0644	Castelo Branco	PT
+Ribeira do Freixo	a	38.1266	-7.7925	Beja	PT
+Ribeira do Freixo	a	38.4280	-7.7252	Évora	PT
+Ribeira do Freixo	a	38.5800	-7.8438	Évora	PT
+Ribeira do Freixo	a	38.8838	-8.0009	Évora	PT
+Ribeira do Freixo	a	39.2186	-7.7439	Portalegre	PT
+Ribeira do Freixo Seco	a	37.2731	-8.0348	Faro	PT
+Ribeira do Gato	a	38.7500	-27.3833	Azorerna	PT
+Ribeira do Gato	a	39.6743	-7.2647	Castelo Branco	PT
+Ribeira do Gatão	a	39.0333	-7.4667	Portalegre	PT
+Ribeira do Gavião	a	37.2821	-8.2976	Faro	PT
+Ribeira do Gavião	a	37.4833	-8.4667	Beja	PT
+Ribeira do Gavião	a	37.6000	-8.5833	Beja	PT
+Ribeira do Gondufo	a	40.2667	-7.8000	Guarda	PT
+Ribeira do Gorgulão	a	40.8500	-7.1833	Guarda	PT
+Ribeira do Goulo	a	39.8775	-7.6136	Castelo Branco	PT
+Ribeira do Guilherme	a	37.5333	-8.3667	Beja	PT
+Ribeira do Guilherme	a	37.8500	-25.1500	Azorerna	PT
+Ribeira do Inferno	a	32.8000	-17.0667	Madeira	PT
+Ribeira do Inferno	a	41.4167	-6.7667	Bragança	PT
+Ribeira do Inferno	a	41.9000	-7.6667		ES
+Ribeira do Judeu	a	38.9167	-7.1000	Portalegre	PT
+Ribeira do Junca	a	39.2667	-8.8167	Santarém	PT
+Ribeira do Juncal	a	32.7667	-16.8333	Madeira	PT
+Ribeira do Juncal	a	39.0500	-7.5833	Portalegre	PT
+Ribeira do Labroeiro	a	40.9000	-7.1667	Guarda	PT
+Ribeira do Lajido	a	38.4567	-28.1526	São Roque do Pico, Azorerna	PT
+Ribeira do Lameiro	a	37.4000	-8.6667	Beja	PT
+Ribeira do Lapão	a	39.5833	-7.5000	Portalegre	PT
+Ribeira do Lecra	a	39.0318	-7.4974	Portalegre	PT
+Ribeira do Livramento	a	38.5333	-8.8833	Setúbal	PT
+Ribeira do Louredo	a	38.6000	-7.9167	Évora	PT
+Ribeira do Louriçal	a	38.7764	-9.4964	Lissabon distrikt	PT
+Ribeira do Lucefecir	a	38.5513	-7.2980	Évora	PT
+Ribeira do Madrão	a	40.1477	-7.0214	Castelo Branco	PT
+Ribeira do Malimão	a	41.2833	-6.9333	Bragança	PT
+Ribeira do Marmelal	a	39.6482	-7.3586	Castelo Branco	PT
+Ribeira do Marquês	a	32.8000	-16.9000	Madeira	PT
+Ribeira do Matadouro	a	41.3500	-8.4667	Porto	PT
+Ribeira do Mato do Rego	a	39.3726	-7.7952	Portalegre	PT
+Ribeira do Maçapez	a	32.7667	-16.8333	Madeira	PT
+Ribeira do Medal	a	41.2546	-6.8832	Bragança	PT
+Ribeira do Medo	a	41.5833	-6.6833	Bragança	PT
+Ribeira do Medreiro	a	40.9167	-7.5167	Viseu	PT
+Ribeira do Meio	a	41.3833	-6.9333	Bragança	PT
+Ribeira do Melinho	a	38.9113	-7.0514	Portalegre	PT
+Ribeira do Meloeiro	a	39.1069	-7.7212	Portalegre	PT
+Ribeira do Milagres	a	39.7876	-8.8343	Leiria	PT
+Ribeira do Mistério	a	38.4986	-28.2691	São Roque do Pico, Azorerna	PT
+Ribeira do Mocho	a	41.0059	-8.6157	Aveiro	PT
+Ribeira do Moinho	a	40.1333	-7.6667	Castelo Branco	PT
+Ribeira do Moinho	a	41.2333	-7.3000	Bragança	PT
+Ribeira do Moinho Albeiro	a	41.4167	-6.6333	Bragança	PT
+Ribeira do Mondego	a	41.2167	-6.8500	Bragança	PT
+Ribeira do Monte Longo	a	38.9000	-7.1500	Portalegre	PT
+Ribeira do Monte Novo	a	37.3000	-8.7833	Faro	PT
+Ribeira do Monte da Pedra	a	39.3611	-7.7377	Portalegre	PT
+Ribeira do Monte da Vinha	a	37.5500	-8.5500	Beja	PT
+Ribeira do Montinho	a	37.3833	-8.6500	Faro	PT
+Ribeira do Morelinho	a	38.8020	-9.4247	Lissabon distrikt	PT
+Ribeira do Moreno	a	32.6833	-16.7833	Madeira	PT
+Ribeira do Mosteirão	a	37.6000	-7.5167	Beja	PT
+Ribeira do Mouro	a	38.6667	-27.3333	Azorerna	PT
+Ribeira do Nabo	a	38.6500	-28.1667	Azorerna	PT
+Ribeira do Oledo	a	39.8949	-7.3110	Castelo Branco	PT
+Ribeira do Olival	a	39.6997	-8.5639	Santarém	PT
+Ribeira do Olival Basto	a	39.8000	-7.4333	Castelo Branco	PT
+Ribeira do Ouco	a	38.9667	-9.3667	Lissabon distrikt	PT
+Ribeira do Outeiro	a	37.9333	-8.0500	Beja	PT
+Ribeira do Outeiro	a	38.4261	-7.9646	Évora	PT
+Ribeira do Outeiro	a	41.1333	-8.3833	Porto	PT
+Ribeira do Paivô	a	40.8796	-8.1622	Aveiro	PT
+Ribeira do Pamplona	a	38.8000	-27.2833	Azorerna	PT
+Ribeira do Paraíso	a	37.1667	-8.8333	Faro	PT
+Ribeira do Paul	a	39.2936	-9.1637	Leiria	PT
+Ribeira do Paul	a	40.1571	-7.6814	Castelo Branco	PT
+Ribeira do Paul do Mar	a	32.7333	-17.2167	Madeira	PT
+Ribeira do Paço	a	38.0251	-8.0920	Beja	PT
+Ribeira do Pedregal	a	33.1000	-16.3167	Madeira	PT
+Ribeira do Pego	a	41.7167	-8.8667	Viana do Castelo	PT
+Ribeira do Pegão	a	39.0667	-7.6667	Portalegre	PT
+Ribeira do Pelão	a	41.3167	-7.2333	Bragança	PT
+Ribeira do Perregil	a	33.0929	-16.3475	Porto Santo, Madeira	PT
+Ribeira do Pigeiro	a	38.8487	-7.9440	Évora	PT
+Ribeira do Pimenta	a	39.5000	-8.1500	Santarém	PT
+Ribeira do Pinho	a	38.9244	-7.9261	Évora	PT
+Ribeira do Pio	a	41.3167	-6.5167	Bragança	PT
+Ribeira do Piodão	a	40.2913	-7.7857	Guarda	PT
+Ribeira do Pisão	a	38.1192	-8.0158	Beja	PT
+Ribeira do Pisão	a	41.2500	-8.5000	Porto	PT
+Ribeira do Polvorão	a	39.3658	-7.8539	Portalegre	PT
+Ribeira do Pontão	a	41.3333	-6.7500	Bragança	PT
+Ribeira do Porco	a	32.8167	-16.9667	Madeira	PT
+Ribeira do Porto	a	41.2333	-6.5833	Bragança	PT
+Ribeira do Porto	a	41.7660	-6.6762	Bragança	PT
+Ribeira do Porto Moniz	a	32.8500	-17.1667	Madeira	PT
+Ribeira do Pou	a	37.7167	-25.4500	Azorerna	PT
+Ribeira do Poço Redondo	a	40.0500	-7.2333	Castelo Branco	PT
+Ribeira do Poço da Vila	a	37.6827	-8.2525	Beja	PT
+Ribeira do Poço do Burro	a	38.5500	-28.7500	Azorerna	PT
+Ribeira do Poço do Monte	a	41.1833	-8.0000	Porto	PT
+Ribeira do Prado	a	40.8939	-7.1896	Guarda	PT
+Ribeira do Prado	a	41.4500	-6.5167	Bragança	PT
+Ribeira do Preto	a	37.8333	-25.3667	Azorerna	PT
+Ribeira do Prior	a	39.6667	-7.6167	Castelo Branco	PT
+Ribeira do Purgar	a	37.7500	-25.2500	Azorerna	PT
+Ribeira do Pêro Bonito	a	37.9500	-8.2500	Beja	PT
+Ribeira do Rabagão	a	41.7036	-7.9316	Vila Real	PT
+Ribeira do Rabo de Burro	a	41.3500	-6.9167	Bragança	PT
+Ribeira do Ralo	a	40.7667	-7.0000	Guarda	PT
+Ribeira do Rato	a	38.5667	-28.6167	Azorerna	PT
+Ribeira do Resinal	a	41.2333	-6.8667	Bragança	PT
+Ribeira do Ribeirão	a	41.1000	-8.1667	Porto	PT
+Ribeira do Riboizial	a	41.1500	-7.1500	Bragança	PT
+Ribeira do Rico	a	38.9833	-7.1167	Portalegre	PT
+Ribeira do Rinheiro	a	40.1500	-7.1500	Castelo Branco	PT
+Ribeira do Rio	a	39.1167	-7.6667	Portalegre	PT
+Ribeira do Rio Seco	a	37.2186	-7.4704	Faro	PT
+Ribeira do Rio de Mel	a	40.3000	-7.8167	Coimbra	PT
+Ribeira do Rodeio	a	39.4333	-8.3333	Santarém	PT
+Ribeira do Rodo	a	39.3265	-7.6632	Portalegre	PT
+Ribeira do Romeu	a	41.5305	-7.0857	Bragança	PT
+Ribeira do Rosal	a	37.5000	-8.5333	Beja	PT
+Ribeira do Roxo	a	37.9916	-8.3755	Setúbal	PT
+Ribeira do Ruivo	a	37.4667	-8.5833	Beja	PT
+Ribeira do Russilhão	a	41.3000	-7.5500	Vila Real	PT
+Ribeira do Sabugueiro	a	40.4000	-8.2167	Viseu	PT
+Ribeira do Saião	a	40.1500	-8.0333	Coimbra	PT
+Ribeira do Salgueiral	a	41.5333	-7.4333	Vila Real	PT
+Ribeira do Salto	a	36.9833	-25.0500	Azorerna	PT
+Ribeira do Salto	a	37.6639	-8.6232	Beja	PT
+Ribeira do Salto	a	37.8333	-25.3667	Azorerna	PT
+Ribeira do Sancho	a	36.9458	-25.1500	Azorerna	PT
+Ribeira do Seisal	a	32.8000	-16.8833	Madeira	PT
+Ribeira do Seival	a	39.4667	-8.4000	Santarém	PT
+Ribeira do Seixal	a	32.8167	-17.1000	Madeira	PT
+Ribeira do Seixo	a	40.1859	-7.5153	Castelo Branco	PT
+Ribeira do Serrado	a	32.7167	-16.7333	Madeira	PT
+Ribeira do Serrado	a	32.8167	-17.2500	Madeira	PT
+Ribeira do Sinhel	a	40.0060	-8.0773	Coimbra	PT
+Ribeira do Sirol	a	39.7333	-8.8000	Leiria	PT
+Ribeira do Soldão	a	38.4125	-28.2925	Lajes do Pico, Azorerna	PT
+Ribeira do Souto	a	39.5833	-8.2500	Santarém	PT
+Ribeira do Souto	a	41.1333	-6.9333	Bragança	PT
+Ribeira do Souto	a	41.3167	-6.8333	Bragança	PT
+Ribeira do Taboado	a	38.6833	-28.1000	Azorerna	PT
+Ribeira do Tacual	a	37.2000	-8.8833	Faro	PT
+Ribeira do Tamejoso	a	37.5167	-7.5333	Beja	PT
+Ribeira do Tedinho	a	41.0667	-7.6167	Viseu	PT
+Ribeira do Telhal	a	40.6349	-7.0418	Guarda	PT
+Ribeira do Testo	a	38.6500	-27.1167	Azorerna	PT
+Ribeira do Tordo	a	39.7833	-8.4667	Leiria	PT
+Ribeira do Torrão	a	39.0167	-7.1833	Portalegre	PT
+Ribeira do Tremelgo	a	39.7333	-8.9833	Leiria	PT
+Ribeira do Trevisco	a	41.1333	-6.8833	Bragança	PT
+Ribeira do Tristão	a	32.8500	-17.2000	Madeira	PT
+Ribeira do Turgal	a	41.1333	-7.9000	Viseu	PT
+Ribeira do Ulme	a	39.3199	-8.4493	Santarém	PT
+Ribeira do Urzal	a	32.7667	-16.9833	Madeira	PT
+Ribeira do Urzal	a	38.8000	-27.2333	Azorerna	PT
+Ribeira do Valado	a	38.4624	-28.1917	São Roque do Pico, Azorerna	PT
+Ribeira do Vale	a	38.4423	-7.6488	Évora	PT
+Ribeira do Vale	a	40.2500	-7.2167	Castelo Branco	PT
+Ribeira do Vale	a	40.8942	-7.2745	Guarda	PT
+Ribeira do Vale Azedo	a	40.7754	-7.3943	Guarda	PT
+Ribeira do Vale Maior	a	41.2833	-7.4500	Vila Real	PT
+Ribeira do Vale Pocinho	a	37.8333	-8.6167	Setúbal	PT
+Ribeira do Vale Verde	a	38.6333	-28.7000	Azorerna	PT
+Ribeira do Vale da Poldra	a	37.8833	-7.6833	Beja	PT
+Ribeira do Vale da Serra	a	38.1667	-7.6833	Beja	PT
+Ribeira do Vale da Vinha	a	41.1333	-7.1333	Guarda	PT
+Ribeira do Vale da Zorra	a	37.0833	-8.7667	Faro	PT
+Ribeira do Vale das Covas	a	37.4333	-8.6500	Beja	PT
+Ribeira do Vale de Alcaide	a	40.1500	-7.1000	Castelo Branco	PT
+Ribeira do Vale de Açor	a	37.7833	-7.8333	Beja	PT
+Ribeira do Vale de Cabras	a	39.5000	-7.8667	Portalegre	PT
+Ribeira do Vale de Cajata	a	41.9167	-6.6167	Bragança	PT
+Ribeira do Vale de Marinha	a	41.2333	-6.7500	Bragança	PT
+Ribeira do Vale de Porco	a	41.2833	-6.7833	Bragança	PT
+Ribeira do Vale de Prado	a	41.6000	-7.1667	Bragança	PT
+Ribeira do Vale de Santarém	a	41.5000	-7.3833	Vila Real	PT
+Ribeira do Vale de Seda	a	39.1298	-7.7245	Portalegre	PT
+Ribeira do Vale de Água	a	39.4667	-8.0500	Santarém	PT
+Ribeira do Vale do Azinhal	a	38.8000	-27.2500	Azorerna	PT
+Ribeira do Vale do Bispo	a	39.2500	-8.0000	Portalegre	PT
+Ribeira do Vale do Castro	a	39.6833	-8.2333	Santarém	PT
+Ribeira do Vale do Freixo	a	39.0157	-7.8870	Portalegre	PT
+Ribeira do Vale do Nave	a	39.0833	-7.0167	Portalegre	PT
+Ribeira do Vale do Peso	a	39.3432	-7.6475	Portalegre	PT
+Ribeira do Vale do Poço	a	38.8757	-8.0065	Évora	PT
+Ribeira do Vale do Seixo	a	39.5000	-8.4500	Santarém	PT
+Ribeira do Vale do Serrão	a	39.3813	-7.5057	Portalegre	PT
+Ribeira do Vascanito	a	37.3623	-7.9998	Beja	PT
+Ribeira do Vascãozinho	a	37.4000	-7.9333	Faro	PT
+Ribeira do Veiga	a	38.7833	-27.3500	Azorerna	PT
+Ribeira do Verdigão	a	39.0840	-7.6374	Portalegre	PT
+Ribeira do Vidigão	a	37.8931	-7.2837	Beja	PT
+Ribeira do Vigário	a	32.6333	-16.9833	Madeira	PT
+Ribeira do Zacarias	a	41.2581	-6.9082	Bragança	PT
+Ribeira do Zambujo	a	38.7385	-8.0725	Évora	PT
+Ribeira do Zimbral	a	37.1500	-7.6833	Faro	PT
+Ribeira do Álamo	a	37.1677	-7.5066	Faro	PT
+Ribeira do Álamo	a	37.5774	-8.3133	Beja	PT
+Ribeira dos Aguaçais	a	41.3167	-6.5833	Bragança	PT
+Ribeira dos Aivados	a	37.7333	-8.2500	Beja	PT
+Ribeira dos Algares	a	39.4421	-31.1719	Santa Cruz Das Flores, Azorerna	PT
+Ribeira dos Almentolios	a	39.0730	-7.6192	Portalegre	PT
+Ribeira dos Amarelos	a	38.9667	-7.4500	Évora	PT
+Ribeira dos Anodos	a	38.1833	-7.5667	Beja	PT
+Ribeira dos Barrancos	a	38.5894	-7.4508	Évora	PT
+Ribeira dos Biscoitos	a	38.4211	-28.3932	Madalena, Azorerna	PT
+Ribeira dos Bodes	a	38.4282	-28.4558	Madalena, Azorerna	PT
+Ribeira dos Boxinos	a	40.0833	-7.6833	Castelo Branco	PT
+Ribeira dos Cabreiros	a	40.7667	-7.0000	Guarda	PT
+Ribeira dos Cachorros	a	37.7115	-8.3420	Beja	PT
+Ribeira dos Caimbos	a	37.7833	-25.1500	Azorerna	PT
+Ribeira dos Canais	a	39.3126	-7.6572	Portalegre	PT
+Ribeira dos Carneiros	a	37.6833	-8.2500	Beja	PT
+Ribeira dos Carriços	a	37.0667	-8.8333	Faro	PT
+Ribeira dos Carriços	a	40.0500	-8.7833	Coimbra	PT
+Ribeira dos Carvalhiços	a	41.3333	-6.4500	Bragança	PT
+Ribeira dos Carvalhos	a	38.7654	-7.7933	Évora	PT
+Ribeira dos Castelhanos	a	38.1681	-8.5535	Setúbal	PT
+Ribeira dos Castelos	a	39.6667	-7.7833	Castelo Branco	PT
+Ribeira dos Cavalos	a	41.1833	-7.1000	Bragança	PT
+Ribeira dos Coriscos	a	41.9167	-6.6167	Bragança	PT
+Ribeira dos Cortilhões	a	38.1333	-8.6167	Setúbal	PT
+Ribeira dos Coruchos	a	37.1945	-7.9881	Faro	PT
+Ribeira dos Covais	a	40.2330	-7.5973	Castelo Branco	PT
+Ribeira dos Covões	a	40.2167	-8.4500	Coimbra	PT
+Ribeira dos Cubos	a	41.0690	-7.7595	Viseu	PT
+Ribeira dos Duques	a	39.0500	-7.2833	Portalegre	PT
+Ribeira dos Estevais	a	41.2000	-6.8500	Bragança	PT
+Ribeira dos Estieiros	a	37.5000	-8.2833	Beja	PT
+Ribeira dos Ferreiros	a	38.8204	-9.3131	Lissabon distrikt	PT
+Ribeira dos Fitos	a	37.4833	-8.4833	Beja	PT
+Ribeira dos Freixos	a	39.0672	-7.4394	Portalegre	PT
+Ribeira dos Galvões	a	39.0833	-7.4333	Portalegre	PT
+Ribeira dos Gatos	a	38.8000	-27.3167	Azorerna	PT
+Ribeira dos Grandaços	a	37.7012	-8.2492	Beja	PT
+Ribeira dos Grilos	a	40.2500	-7.6833	Castelo Branco	PT
+Ribeira dos Juncainhos	a	41.3500	-6.8167	Bragança	PT
+Ribeira dos Lagos	a	37.1167	-8.8167	Faro	PT
+Ribeira dos Leais	a	38.7167	-27.0667	Azorerna	PT
+Ribeira dos Louriçais	a	37.9333	-8.0833	Beja	PT
+Ribeira dos Marinheiros	a	32.7667	-17.2500	Madeira	PT
+Ribeira dos Marmeleiros	a	39.1000	-7.0667	Portalegre	PT
+Ribeira dos Marmeleiros	a	41.1500	-6.8500	Bragança	PT
+Ribeira dos Migueis	a	37.7833	-8.2667	Beja	PT
+Ribeira dos Minutos	a	38.6500	-8.1333	Évora	PT
+Ribeira dos Moinhos	a	32.6507	-16.8203	Santa Cruz, Madeira	PT
+Ribeira dos Moinhos	a	32.8000	-17.2500	Madeira	PT
+Ribeira dos Moinhos	a	32.8167	-16.9667	Madeira	PT
+Ribeira dos Moinhos	a	37.1920	-8.0070	Faro	PT
+Ribeira dos Moinhos	a	41.2667	-8.7000	Porto	PT
+Ribeira dos Moinhos	a	41.4333	-7.5000	Vila Real	PT
+Ribeira dos Montes	a	40.6372	-7.0990	Guarda	PT
+Ribeira dos Mosqueiros	a	37.0710	-7.7211	Faro	PT
+Ribeira dos Mouchões	a	39.5000	-8.4500	Santarém	PT
+Ribeira dos Nabos	a	37.9660	-8.3252	Setúbal	PT
+Ribeira dos Olivais	a	38.9698	-7.6447	Portalegre	PT
+Ribeira dos Olos	a	40.7833	-7.0167	Guarda	PT
+Ribeira dos Outeiros	a	37.0465	-8.8717	Faro	PT
+Ribeira dos Palames	a	37.7500	-25.2500	Azorerna	PT
+Ribeira dos Pegos	a	38.7485	-8.3146	Évora	PT
+Ribeira dos Pegos	a	39.2775	-7.7976	Portalegre	PT
+Ribeira dos Piscos	a	41.0305	-7.1167	Guarda	PT
+Ribeira dos Poisos dos Pombos	a	37.7333	-25.2500	Azorerna	PT
+Ribeira dos Poços	a	36.9458	-25.1500	Azorerna	PT
+Ribeira dos Pães	a	38.7837	-27.1132	Praia da Vitória, Azorerna	PT
+Ribeira dos Ratinhos	a	37.6833	-8.3500	Beja	PT
+Ribeira dos Sete Rios	a	39.7167	-8.6833	Leiria	PT
+Ribeira dos Socorridos	a	32.6333	-16.9667	Madeira	PT
+Ribeira dos Souseis	a	38.4297	-7.9546	Évora	PT
+Ribeira dos Tarelos	a	37.4333	-7.8500	Faro	PT
+Ribeira dos Tomazes	a	40.2500	-8.7000	Coimbra	PT
+Ribeira dos Torneiros	a	39.0000	-9.1833	Lissabon distrikt	PT
+Ribeira dos Tostões	a	38.9000	-9.3333	Lissabon distrikt	PT
+Ribeira dos Tourões	a	40.8667	-6.8000		PT
+Ribeira dos Vales	a	40.0689	-8.7317	Coimbra	PT
+Ribeira dos Vales	a	41.7833	-6.6833	Bragança	PT
+Ribeira dos Zameiros	a	37.7167	-8.6167	Beja	PT
+Ribeira dos Zebos	a	41.1333	-6.9333	Bragança	PT
+Ribeira d’Água	a	37.8500	-25.2000	Azorerna	PT
+Ribeirão	a	37.3333	-7.5500	Faro	PT

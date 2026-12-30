@@ -1,0 +1,154 @@
++
+Valea	T	44.7224	23.2029	Gorj	RO	866
+Valea	T	45.1080	25.2615	Dâmbovița	RO	781
+Valea	T	46.5633	24.7969	Mureș	RO	656
+Valea Călugărească	T	44.9667	26.1500	Prahova	RO	10378
+Valea lui Mihai	T	47.5167	22.1500	Bihor	RO	10240
+Valea Stanciului	T	43.9833	23.8667	Dolj	RO	6264
+Valea Moldovei	T	47.4730	26.0240	Suceava	RO	5814
+Valea Nucarilor	T	45.0333	28.9333	Tulcea	RO	3968
+Valea Mare	T	44.4667	24.4333	Olt	RO	3961
+Valea Ursului	T	46.8167	27.0833	Neamț	RO	3916
+Valea Crişului	T	45.9167	25.7667	Covasna	RO	3405
+Valea Dragului	T	44.2122	26.3036	Giurgiu	RO	3214
+Valea Mare	T	44.6667	24.0000	Vâlcea	RO	3165
+Valea Mare-Podgoria	T	44.8851	24.9061	Argeș	RO	3102
+Valea Danului	T	45.1833	24.6500	Argeș	RO	3089
+Valea Voievozilor	T	44.9380	25.4852	Dâmbovița	RO	3023
+Valea Seacă	T	46.2428	27.0459	Bacău	RO	2835
+Valea Iaşului	T	45.1833	24.7167	Argeș	RO	2778
+Valea Argovei	T	44.3500	26.7833	Călărași	RO	2756
+Valea Mare	T	44.7833	25.2333	Dâmbovița	RO	2533
+Valea Caselor	T	45.3500	25.1667	Argeș	RO	2528
+Valea Roșie	T	44.1775	26.6346	Călărași	RO	2456
+Valea Seacă	T	46.4648	26.8805	Bacău	RO	2356
+Valea Mărului	T	45.8387	27.6914	Galați	RO	2335
+Valea Mare	T	44.9378	24.2388	Vâlcea	RO	2269
+Valea Chioarului	T	47.4333	23.4833	Maramureș	RO	2252
+Valea Vinului	T	47.7167	23.1833	Satu Mare	RO	2221
+Valea Rece	T	46.6208	25.9583	Harghita County	RO	2205
+Valea Cireșului	T	44.1670	25.5644	Teleorman	RO	2108
+Valea Lupului	T	47.1792	27.4996	Iași	RO	2078
+Valea Ciorii	T	44.7167	27.5667	Ialomița	RO	1996
+Valea Viilor	T	46.0833	24.2833	Sibiu	RO	1991
+Valea Râmnicului	T	45.3640	27.0420	Buzău	RO	1984
+Valea Mare Pravăț	T	45.2917	25.0925	Argeș	RO	1905
+Valea Largă	T	46.6226	24.0776	Mureș	RO	1897
+Valea Lungă Alba Romania	T	46.1259	24.0454	Alba	RO	1858
+Valea Seacă	T	47.2922	26.6688	Iași	RO	1782
+Valea Vișeului	T	47.9120	24.1584	Maramureș	RO	1754
+Valea Teilor	T	45.1115	28.4880	Tulcea	RO	1679
+Valea Leurzii	T	45.1619	25.4853	Dâmbovița	RO	1647
+Valea Seacă	T	47.1394	26.2996	Neamț	RO	1530
+Valea Măcrișului	T	44.7438	26.8301	Ialomița	RO	1512
+Valea Grecului	T	46.7199	28.1012	Vaslui County	RO	1496
+Valea Strâmbă	T	46.6943	25.5996	Harghita County	RO	1457
+Valea lui Ion	T	46.7035	26.6250	Bacău	RO	1452
+Valea Lungă Ogrea	T	45.0598	25.5902	Dâmbovița	RO	1430
+Valea Cânepii	T	45.0750	27.8023	Brăila	RO	1340
+Valea Seacă	T	48.0808	23.1649	Satu Mare	RO	1335
+Valea Arini	T	47.1269	26.2938	Neamț	RO	1326
+Valea Borcutului	T	47.3748	24.6529	Bistrița-Năsăud	RO	1304
+Valea Arinilor	T	46.4979	26.5092	Bacău	RO	1276
+Valea Părului	T	45.3637	26.7771	Buzău	RO	1276
+Valea Merilor	T	44.4717	24.6561	Olt	RO	1259
+Valea Târsei	T	45.1771	25.6332	Prahova	RO	1256
+Valea Dacilor	T	44.1949	28.3178	Constanța	RO	1231
+Valea Șoșii	T	46.4618	26.5499	Bacău	RO	1162
+Valea Mare	T	45.7627	26.0120	Covasna	RO	1156
+Valea Izvoarelor	T	46.4385	24.3760	Mureș	RO	1130
+Valea Popii	T	45.0925	25.0224	Argeș	RO	1123
+Valea Dulce	T	45.1143	26.2079	Prahova	RO	1119
+Valea Părului	T	43.9173	25.4659	Teleorman	RO	1056
+Valea Cucului	T	45.0652	26.2279	Prahova	RO	1030
+Valea Bolvașnița	T	44.9460	22.3902	Caraș-Severin	RO	1018
+Valea Ierii	T	46.6500	23.3500	Cluj	RO	1010
+Valea Mare	T	45.1126	23.0800	Gorj	RO	1010
+Valea lui Pătru	T	44.4723	23.5213	Dolj	RO	995
+Valea Cheii	T	45.1559	24.2491	Vâlcea	RO	989
+Valea Stânii	T	44.9867	24.9647	Argeș	RO	969
+Valea Glodului	T	47.5099	26.4486	Suceava	RO	967
+Valea Ursului	T	44.5900	23.0555	Mehedinți	RO	929
+Valea Bradului	T	46.1514	22.8288	Hunedoara	RO	907
+Valea Popii	T	44.9645	26.1308	Prahova	RO	876
+Valea Mare	T	46.8140	27.4595	Vaslui County	RO	871
+Valea Nandrii	T	45.0181	24.8816	Argeș	RO	861
+Valea Mănăstirii	T	45.0256	25.0123	Argeș	RO	850
+Valea Popii	T	44.1619	26.5473	Călărași	RO	818
+Valea Nucului	T	45.2578	26.7300	Buzău	RO	790
+Valea Bourei	T	47.4251	26.5064	Suceava	RO	789
+Valea Siliștii	T	45.1903	24.9073	Argeș	RO	785
+Valea lui Alb	T	44.7072	24.3147	Olt	RO	782
+Valea Mare	T	46.8322	27.3281	Vaslui County	RO	780
+Valea Corbului	T	44.9114	25.0348	Argeș	RO	764
+Valea Ursului	T	44.8894	24.7711	Argeș	RO	764
+Valea Lungă Gorgota	T	45.0647	25.5595	Dâmbovița	RO	763
+Valea Stâlpului	T	45.2120	26.0154	Prahova	RO	753
+Valea Largă	T	44.9637	26.1982	Prahova	RO	747
+Valea Lupșii	T	46.3807	23.2275	Alba	RO	737
+Valea Bădenilor	T	45.2627	25.1943	Argeș	RO	717
+Valea Oilor	T	47.2437	27.1017	Iași	RO	711
+Valea Bujorului	T	44.0771	25.8335	Giurgiu	RO	709
+Valea lui Darie	T	46.4493	27.9430	Vaslui County	RO	708
+Valea de Brazi	T	45.3180	23.0825	Hunedoara	RO	707
+Valea Mică	T	46.3912	26.9449	Bacău	RO	705
+Valea Sălciilor	T	45.1979	26.6107	Buzău	RO	692
+Valea Seacă	T	46.0845	26.1199	Covasna	RO	687
+Valea lui Enache	T	45.0829	24.6447	Argeș	RO	683
+Valea Nicovani	T	44.9625	26.1899	Prahova	RO	679
+Valea Anilor	T	44.3647	22.9228	Mehedinți	RO	677
+Valea Mare-Bratia	T	45.0727	24.9508	Argeș	RO	676
+Valea Stânii	T	44.2514	26.6164	Călărași	RO	673
+Valea Caselor	T	44.8005	25.2470	Dâmbovița	RO	669
+Valea Plopului	T	45.2959	26.1675	Prahova	RO	665
+Valea Brazilor	T	45.0532	24.6819	Argeș	RO	654
+Valea Pechii	T	45.1905	25.0126	Argeș	RO	648
+Valea Borului	T	45.3058	26.0376	Prahova	RO	636
+Valea Timișului	T	45.3489	22.2659	Caraș-Severin	RO	636
+Valea Cetățuia	T	45.2173	25.2050	Argeș	RO	632
+Valea Fântânilor	T	44.5018	23.4844	Dolj	RO	627
+Valea de Jos	T	46.5721	22.4863	Bihor	RO	617
+Valea Ugra	T	46.5253	25.9767	Harghita County	RO	603
+Valea Plopilor	T	44.2397	25.8201	Giurgiu	RO	598
+Valea Cătinei	T	45.2923	26.2357	Buzău	RO	593
+Valea Stejarului	T	47.8744	23.9895	Maramureș	RO	591
+Valea Crișului	T	46.9510	22.6437	Bihor	RO	586
+Valea Cotești	T	45.6345	27.0758	Vrancea	RO	577
+Valea Deșului	T	44.8554	23.5703	Gorj	RO	576
+Valea Mare	T	45.0595	25.6091	Dâmbovița	RO	573
+Valeapai	T	45.4918	21.7239	Caraș-Severin	RO	570
+Valea Lungului	T	44.3514	23.6673	Dolj	RO	568
+Valea Mare de Criș	T	46.9930	22.5741	Bihor	RO	547
+Valea Vințului	T	46.0176	23.4559	Alba	RO	546
+Valea Sării	T	45.8769	26.7987	Vrancea	RO	545
+Valea Lupului	T	45.3510	26.3455	Buzău	RO	543
+Valea Pojarului	T	44.9323	23.7270	Gorj	RO	532
+Valea Popii	T	44.8673	25.0867	Argeș	RO	526
+Valea Satului	T	46.9535	27.5482	Iași	RO	520
+Valea Viei	T	44.7410	23.3344	Gorj	RO	519
+Valea Anei	T	45.3069	26.1962	Prahova	RO	518
+Valea Mică	T	46.0789	23.2784	Alba	RO	517
+Valea Viei	T	45.3101	26.3489	Buzău	RO	514
+Valea Cufundoasă	T	47.9367	23.9440	Maramureș	RO	502
+Valea Pietrei	T	45.0096	26.2197	Prahova	RO	501
+Valea Râului	T	44.9389	24.3170	Vâlcea	RO	501
+Valea Salciei	T	45.4962	26.8236	Buzău	RO	458
+Valea Lungă-Cricov	T	45.0653	25.5879	Dâmbovița	RO	348
+La Valea Fântâniţei	a	44.0367	24.1608	Comuna Celaru, Dolj	RO
+Valea Adeschi	a	44.8602	28.8061	Comuna Sarichioi, Tulcea	RO
+Valea Adâncata	a	44.2405	24.4827	Comuna Mărunţei, Olt	RO
+Valea Adâncata	a	44.6667	24.3341	Comuna Verguleasa, Olt	RO
+Valea Adâncata	a	44.9084	23.4106	Oraş Ţicleni, Gorj	RO
+Valea Adâncata	a	45.0602	24.0333	Comuna Oteşani, Vâlcea	RO
+Valea Adâncă	a	44.2662	28.5029	Oraş Ovidiu, Constanța	RO
+Valea Adâncă	a	44.8839	28.5908	Comuna Slava Cercheză, Tulcea	RO
+Valea Adâncă	a	45.0333	23.4681	Comuna Scoarţa, Gorj	RO
+Valea Adâncă	a	45.0577	27.5911	Comuna Bordei Verde, Brăila	RO
+Valea Adâncă	a	45.2177	28.5491	Comuna Niculiţel, Tulcea	RO
+Valea Adâncă	a	45.3226	26.9865	Comuna Greabănu, Buzău	RO
+Valea Adâncă	a	45.6802	27.7098	Comuna Pechea, Galați	RO
+Valea Adâncă	a	46.0190	27.9609	Comuna Bereşti-Meria, Galați	RO
+Valea Agrilor	a	46.7155	24.4065	Comuna Râciu, Mureș	RO
+Valea Agriş	a	46.3088	21.7357	Oraş Pâncota, Arad	RO
+Valea Alacului	a	47.7095	24.4915	Oraş Vişeu De Sus, Maramureș	RO
+Valea Albuleasa	a	44.7108	24.3005	Comuna Vultureşti, Olt	RO

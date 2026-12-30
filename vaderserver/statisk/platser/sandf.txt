@@ -1,0 +1,68 @@
+Sandford	T	51.3323	-2.8312	England	GB	2135
+Sandford	T	-42.9333	147.5000	Tasmanien	AU	1834
+Sandford	T	50.8098	-3.6637	England	GB	641
+Lill-Sandforsen	a	65.3119	17.6449	Sorsele kommun	SE
+Sandfallasjön	s	57.5303	12.6245	Skene, Marks kommun	SE
+Sandfjärden	s	58.3020	16.6985	Börrum, Söderköpings kommun	SE
+Sandfjärubäcken	a	64.7168	17.7118	Lycksele kommun	SE
+Sandfjärutjärnen	s	64.7255	17.6875	Lycksele kommun	SE
+Sandforsdammen	s	65.2331	19.2973	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandforsdammen	s	65.2368	19.2651	Arvidsjaur, Arvidsjaurs kommun	SE
+Sandforsen	a	64.9051	20.6158	Skellefteå kommun	SE
+Stor-Sandforsen	a	65.3158	17.6395	Sorsele kommun	SE
+Sandfallbekken	a	60.4743	10.8797	Hurdal, Akershus fylke	NO
+Sandfellskvísl	a	65.1188	-20.4014	Nordväst	IS
+Sandfilåna	a	58.8254	8.3430	Åmli, Agder fylke	NO
+Sandfjellbekken	a	62.6563	10.3318	Tynset, Innlandet fylke	NO
+Sandfjellbekken	a	62.7654	10.2531	Midtre Gauldal, Trøndelag fylke	NO
+Sandfjellelva	a	62.0461	5.8118	Vanylven, Møre og Romsdal	NO
+Sandfjellelva	a	62.7585	10.3394	Midtre Gauldal, Trøndelag fylke	NO
+Sandfjelltjørn	s	58.3646	6.1640	Sokndal, Rogaland fylke	NO
+Sandfjelltjørn	s	62.6607	10.3445	Tynset, Innlandet fylke	NO
+Sandfjellvatnet	s	62.1492	5.6201	Vanylven, Møre og Romsdal	NO
+Sandfjellvatnet	s	63.5443	8.9391	Hitra, Trøndelag fylke	NO
+Sandfjellvatnet	s	70.8256	28.0696	Gamvik, Finnmark fylke	NO
+Sandfjorddalselva	a	70.5733	30.2175	Båtsfjord, Finnmark fylke	NO
+Sandfjordelva	a	70.5067	30.4582	Båtsfjord, Finnmark fylke	NO
+Sandfjordelva	a	70.6424	30.0473	Båtsfjord, Finnmark fylke	NO
+Sandfjordelva	a	70.7870	29.2303	Berlevåg kommune, Finnmark fylke	NO
+Sandfjordelva	a	71.0436	28.0505	Gamvik, Finnmark fylke	NO
+Sandfjordvannet	s	70.9423	27.6536	Lebesby, Finnmark fylke	NO
+Sandfjordvannet nedre	s	71.1436	25.6872	Nordkapp, Finnmark fylke	NO
+Sandfjordvatnet	s	70.6270	22.1077	Hasvik, Finnmark fylke	NO
+Sandfjordvatnet	s	70.9895	24.0447	Måsøy, Finnmark fylke	NO
+Sandfjordvatnet	s	71.0881	27.6466	Lebesby, Finnmark fylke	NO
+Sandfladan	s	63.2159	21.2387	Vaasa, Österbotten	FI
+Sandflotjørna	s	59.9403	7.1444	Ullensvang, Vestland fylke	NO
+Sandflya	s	64.5201	11.1781	Namsos, Trøndelag fylke	NO
+Sandfonna	a	62.1731	6.3302	Ørsta, Møre og Romsdal	NO
+Sandfallet	o	58.5693	15.7627	Vånga, Norrköpings kommun	SE
+Sandfallet	o	58.5882	15.2076	Kristberg, Motala kommun	SE
+Sandfallet	o	58.6034	15.7570	Vånga, Norrköpings kommun	SE
+Sandfallet	o	58.6674	15.8601	Risinge, Finspångs kommun	SE
+Sandfallet	o	58.6711	15.4197	Tjällmo, Motala kommun	SE
+Sandfallet	o	58.6849	15.6350	Hällestad, Finspångs kommun	SE
+Sandfallet	o	58.7553	15.5310	Hällestad, Finspångs kommun	SE
+Sandfallet	o	58.8081	15.4216	Hällestad, Finspångs kommun	SE
+Sandfallet	o	58.8866	15.4319	Bo, Hallsbergs kommun	SE
+Sandfallet	o	58.9094	15.2474	Lerbäck, Askersunds kommun	SE
+Sandfallet	o	59.0906	15.2115	Kumla kommun	SE
+Sandfallet	o	59.1209	14.1051	Visnums-Kil, Kristinehamns kommun	SE
+Sandfallet	o	59.1359	15.6150	Lännäs, Örebro kommun	SE
+Sandfallet	o	59.2081	15.2136	Gällersta, Örebro kommun	SE
+Sandfallet	o	59.2241	15.3828	Norrbyås, Örebro kommun	SE
+Sandfallet	o	59.3296	14.1124	Kristinehamn, Kristinehamns kommun	SE
+Sandfallet	o	59.4260	16.4441	Torshälla, Eskilstuna kommun	SE
+Sandfallet	o	59.6503	15.2603	Lindesberg, Lindesbergs kommun	SE
+Sandfallet	o	59.7865	15.1898	Ramsberg, Lindesbergs kommun	SE
+Sandfallet	o	60.0774	15.6359	Söderbärke, Smedjebackens kommun	SE
+Sandfors	o	58.3968	16.1433	Östra Ryd, Söderköpings kommun	SE
+Sandfors	o	64.9064	20.5840	Skellefteå kommun	SE
+Sandfors	o	65.2342	19.2400	Malå kommun	SE
+Sandfällan	o	57.2831	16.2358	Döderhult, Oskarshamns kommun	SE
+Sandfället	o	58.5582	12.1777	Sundals-Ryr, Vänersborgs kommun	SE
+Sandfjord	o	70.2500	19.5500	Karlsøy, Troms fylke	NO
+Sandfjärden	v	58.2969	16.7143	Sankt Anna, Söderköpings kommun	SE
+Sandfjärden	v	58.3634	16.3567	Ringarum, Valdemarsviks kommun	SE
+Sandfjärdsviken	v	58.3606	16.3678	Ringarum, Valdemarsviks kommun	SE
+Sandfäbodviken	v	64.3349	20.1052	Sävar, Umeå kommun	SE

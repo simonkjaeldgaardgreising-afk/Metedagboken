@@ -1,0 +1,151 @@
++
+Sankt Petersburg	T	59.9386	30.3141		RU	5351935	Saint Petersburg
+Saint Paul	T	44.9444	-93.0933	Minnesota	US	303176
+Saint Louis	T	38.6273	-90.1979	Missouri	US	279695	St. Louis
+Saint-Marc	T	19.1114	-72.7008	Artibonite	HT	266642
+Saint-Louis	T	16.0179	-16.4896		SN	254171
+Saint-Étienne	T	45.4339	4.3900	Auvergne-Rhône-Alpes	FR	176280
+Saint-Denis	T	-20.8823	55.4504	Reunion	RE	154765
+Saint-Quentin-en-Yvelines	T	48.7719	2.0189	Île-de-France	FR	146598
+Saint Peters	T	51.3667	1.4167	England	GB	125370
+Saint-Louis-de-Terrebonne	T	45.7020	-73.7867	Quebec	CA	119944
+Sainte-Foy	T	46.7814	-71.2922	Quebec	CA	111300
+Sainte-Foy–Sillery–Cap-Rouge	T	46.7576	-71.3491	Quebec	CA	111300
+Saint-Paul	T	-21.0096	55.2713	Reunion	RE	105240
+Saint-Laurent	T	45.5001	-73.6659	Quebec	CA	98828
+Saint-Jean-sur-Richelieu	T	45.3071	-73.2626	Quebec	CA	98036
+Saint-Denis	T	48.9356	2.3539	Île-de-France	FR	96128
+Saint-Michel de l'Atalaye	T	19.3708	-72.3347	Artibonite	HT	95216
+Saint-Pierre	T	-21.3393	55.4781	Reunion	RE	84077
+Saint-Hubert	T	45.5001	-73.4158	Quebec	CA	82548
+Saint-Léonard	T	45.5877	-73.5950	Quebec	CA	79495
+Saint Joseph	T	39.7686	-94.8466	Missouri	US	76780
+Saint-Maur-des-Fossés	T	48.7940	2.4932	Île-de-France	FR	75402
+Saint George	T	37.1041	-113.5841	Utah	US	72897
+Saint John	T	45.2708	-66.0562	New Brunswick	CA	71808
+Saint-Nazaire	T	47.2751	-2.2179	Pays de la Loire	FR	67054
+Saint Cloud	T	45.5608	-94.1625	Minnesota	US	65842
+Saint Charles	T	38.7839	-90.4812	Missouri	US	65794
+Saint Clair Shores	T	42.4970	-82.8888	Michigan	US	59715
+Saint-André	T	-20.9633	55.6503	Reunion	RE	57150
+Saint-Michel	T	45.5676	-73.6217	Quebec	CA	56420
+Saint-Quentin	T	49.8489	3.2876	Hauts-de-France	FR	55407
+Saint-Jérôme	T	45.7804	-74.0036	Quebec	CA	54948
+Saint-Louis	T	-21.2858	55.4112	Reunion	RE	53935
+Saint-Brieuc	T	48.5151	-2.7684	Bretagne	FR	52774
+Saint Peters	T	38.8003	-90.6265	Missouri	US	52575
+Saint John's	T	17.1210	-61.8433	Parish of Saint John	AG	51737	Saint John’s
+Saint-Malo	T	48.6474	-2.0088	Bretagne	FR	50676
+Saint Croix	T	17.7275	-64.7470	Saint Croix Island	VI	50601
+Saint-Hyacinthe	T	45.6308	-72.9570	Quebec	CA	50326
+Saint-Gilles	T	50.8276	4.3439	Brysselregionen	BE	50221
+Saint-Herblain	T	47.2115	-1.6510	Pays de la Loire	FR	46898
+Saint Louis Park	T	44.9483	-93.3480	Minnesota	US	45250
+Saint Thomas Mount	T	13.0033	80.1961	Tamil Nadu	IN	43795
+Sainthia	T	23.9483	87.6804	Bengalen	IN	43221
+Saint-Eustache	T	45.5650	-73.9055	Quebec	CA	42062
+Saint-Priest	T	45.6965	4.9439	Auvergne-Rhône-Alpes	FR	41641
+Saint-Germain-en-Laye	T	48.8964	2.0904	Île-de-France	FR	41142
+Saint-Ouen	T	48.9065	2.3334	Île-de-France	FR	39353
+Saint-Joseph	T	-21.3777	55.6169	Reunion	RE	38807
+Saint-Chamond	T	45.4759	4.5129	Auvergne-Rhône-Alpes	FR	38014
+Saint-Raphaël	T	19.4388	-72.1991	Nord	HT	37739
+Saint-Benoît	T	-21.0379	55.7155	Reunion	RE	37023
+Saint Charles	T	38.6032	-76.9386	Maryland	US	36376
+Sainte-Marguerite	T	48.8523	2.3893	Île-de-France	FR	36345
+Saint-Martin-d'Hères	T	45.1787	5.7628	Auvergne-Rhône-Alpes	FR	35528
+Saint Cloud	T	28.2489	-81.2812	Florida	US	35183
+Saint Albans	T	-37.7333	144.8000	Victoria	AU	35091
+Saint-Raphaël	T	43.4233	6.7735	Provence-Alpes-Côte d'Azur	FR	34918
+Saint-Leu	T	-21.1706	55.2882	Reunion	RE	34893
+Sainte-Marie	T	-20.8969	55.5506	Reunion	RE	34344
+Sainte-Geneviève-des-Bois	T	48.6468	2.3197	Île-de-France	FR	33689
+Saint-Dizier	T	48.6377	4.9489	Grand Est	FR	31918
+Saint-Georges	T	46.1135	-70.6653	Quebec	CA	31173
+Saint Neots	T	52.2167	-0.2667	England	GB	30811
+Saint-Ambroise	T	48.8617	2.3754	Île-de-France	FR	30802
+Saint-Médard-en-Jalles	T	44.8955	-0.7178	New Aquitaine	FR	29742
+Saint-Laurent-du-Var	T	43.6732	7.1900	Provence-Alpes-Côte d'Azur	FR	29516
+Saintes	T	45.7474	-0.6349	New Aquitaine	FR	29512
+Saint-Leu	T	46.7306	4.5008	Bourgogne-Franche-Comté	FR	29278
+Saint-Sébastien-sur-Loire	T	47.2077	-1.5033	Pays de la Loire	FR	29238
+Sainte-Julie	T	45.5834	-73.3325	Quebec	CA	29019
+Saint-Étienne-du-Rouvray	T	49.3779	1.1047	Normandie	FR	28953
+Saint-Cloud	T	48.8460	2.2029	Île-de-France	FR	28839
+Saint Helier	T	49.1880	-2.1049	St Helier	JE	28000
+Saint-Josse-ten-Noode	T	50.8538	4.3728	Brysselregionen	BE	27366
+Saint-Constant	T	45.3668	-73.5659	Quebec	CA	27359
+Sainte-Thérèse	T	45.6392	-73.8276	Quebec	CA	25224
+Saint-Dié-des-Vosges	T	48.2843	6.9492	Grand Est	FR	24628
+Saint-Bruno-de-Montarville	T	45.5334	-73.3492	Quebec	CA	24388
+Sainte-Suzanne	T	-20.9062	55.6079	Reunion	RE	24293
+Saint-Laurent-du-Maroni	T	5.5015	-54.0292	Guyane	GF	24287
+Saint-Pol-sur-Mer	T	51.0312	2.3398	Hauts-de-France	FR	23635
+Saint-Ouen-l'Aumône	T	49.0435	2.1213	Île-de-France	FR	22977
+Sainte-Anne	T	16.2256	-61.3810	Guadeloupe	GP	22859
+Saint-Nicolas	T	50.6284	5.5324	Vallonien	BE	22586
+Saint-Ghislain	T	50.4482	3.8189	Vallonien	BE	22500
+Sainte-Foy-lès-Lyon	T	45.7338	4.8026	Auvergne-Rhône-Alpes	FR	21893
+Saint-Lô	T	49.1162	-1.0903	Normandie	FR	21722
+Saint-Mandé	T	48.8386	2.4158	Île-de-France	FR	21261
+Saint Andrews	T	34.0430	-81.1010	South Carolina	US	21151
+Saint-Genis-Laval	T	45.6954	4.7932	Auvergne-Rhône-Alpes	FR	20883
+Saint-Louis	T	47.5921	7.5592	Grand Est	FR	20871
+Saint-Michel-sur-Orge	T	48.6348	2.3083	Île-de-France	FR	20824
+Sainte-Marie	T	14.7835	-60.9923	Martinique	MQ	20380
+Saint-Vincent de Paul	T	48.8807	2.3551	Île-de-France	FR	20336
+Sainte-Rose	T	16.3326	-61.6969	Guadeloupe	GP	20192
+Sainte-Marguerite	T	43.2620	5.4013	Provence-Alpes-Côte d'Azur	FR	19997
+Saint-Lazare	T	45.4001	-74.1326	Quebec	CA	19889
+Saint-Jean-de-Braye	T	47.9130	1.9770	Centre-Val de Loire	FR	19874
+Saint-Gratien	T	48.9735	2.2873	Île-de-France	FR	19737
+Saint Kilda	T	-37.8676	144.9810	Victoria	AU	19490
+Saint-Roch	T	43.7149	7.2919	Provence-Alpes-Côte d'Azur	FR	18764
+Saint-Barthélémy	T	43.3310	5.4024	Provence-Alpes-Côte d'Azur	FR	18655
+St Andrews	T	56.3387	-2.7990	Skottland	GB	18410	Saint Andrews
+Saint Ives	T	-33.7298	151.1598	New South Wales	AU	18384
+Saint-Avold	T	49.1046	6.7040	Grand Est	FR	18281
+Saint-Omer	T	50.7483	2.2609	Hauts-de-France	FR	18250
+Saint-Amand-les-Eaux	T	50.4472	3.4308	Hauts-de-France	FR	17808
+Saint-Jean-de-la-Ruelle	T	47.9113	1.8648	Centre-Val de Loire	FR	17522
+Saint Matthews	T	38.2529	-85.6558	Kentucky	US	17472
+Saint-Lin-Laurentides	T	45.8501	-73.7659	Quebec	CA	17463
+Saint-Cyr-sur-Loire	T	47.4000	0.6667	Centre-Val de Loire	FR	17337
+Saint-Augustin-de-Desmaures	T	46.7406	-71.4513	Quebec	CA	17281
+Saint-Joseph	T	14.6710	-61.0391	Martinique	MQ	16974
+Saint Ives	T	52.3325	-0.0766	England	GB	16815
+Sainte-Catherine	T	45.4001	-73.5825	Quebec	CA	16762
+Saint Pierre	T	-20.2215	57.5343	Moka	MU	16704
+St. Peter Port	T	49.4598	-2.5353	St Peter Port	GG	16488	Saint Peter Port
+St. Michael	T	45.2100	-93.6650	Minnesota	US	16399	Saint Michael
+Saint-Cyr-l'École	T	48.7987	2.0681	Île-de-France	FR	16365
+Sainte-Catherine	T	46.3184	-72.5663	Quebec	CA	16211
+Saint-Loup	T	43.2777	5.4313	Provence-Alpes-Côte d'Azur	FR	16084
+Saint-Leu-la-Forêt	T	49.0167	2.2500	Île-de-France	FR	16075
+Saint-Fons	T	45.7088	4.8533	Auvergne-Rhône-Alpes	FR	16053
+Saint-Avertin	T	47.3636	0.7399	Centre-Val de Loire	FR	16007
+Saint-Égrève	T	45.2331	5.6815	Auvergne-Rhône-Alpes	FR	15904
+Saint-Henri	T	45.4676	-73.6006	Quebec	CA	15800
+Saint-Basile-le-Grand	T	45.5334	-73.2825	Quebec	CA	15605
+Saint-Charles-Borromée	T	46.0501	-73.4659	Quebec	CA	15285
+Saint-Pierre-des-Corps	T	47.3862	0.7485	Centre-Val de Loire	FR	15284
+Saint John West	T	45.2594	-66.0778	New Brunswick	CA	15255
+Saint-Maximin-la-Sainte-Baume	T	43.4481	5.8608	Provence-Alpes-Côte d'Azur	FR	15225
+Saint-Vincent-de-Paul	T	45.6168	-73.6492	Quebec	CA	15194
+Saint John	T	41.4500	-87.4700	Indiana	US	14850
+Saint-Sylvestre	T	43.7225	7.2499	Provence-Alpes-Côte d'Azur	FR	14716
+Saint John East	T	45.2878	-66.0407	New Brunswick	CA	14579
+Lake Saint Louis	T	38.7976	-90.7857	Missouri	US	14545
+Saint-Jean-de-Luz	T	43.3887	-1.6627	New Aquitaine	FR	14514
+Saint-Just	T	43.3170	5.4059	Provence-Alpes-Côte d'Azur	FR	14417
+Saint-Tronc	T	43.2709	5.4229	Provence-Alpes-Côte d'Azur	FR	14372
+Saint-Just-Saint-Rambert	T	45.4997	4.2414	Auvergne-Rhône-Alpes	FR	14313
+Saint-Maurice	T	48.8218	2.4272	Île-de-France	FR	14282
+Sainte-Monique	T	48.7334	-71.8491	Quebec	CA	14150
+Saint Simon Mills	T	31.1708	-81.4073	Georgia	US	13915
+Saint Helena Bay	T	-32.7667	18.0333	Västra Kapprovinsen	ZA	13813
+Saint Ann’s Bay	T	18.4358	-77.2010	Parish of Saint Ann	JM	13671
+Saint-Brice-sous-Forêt	T	49.0013	2.3536	Île-de-France	FR	13606
+Saint-Giniez	T	43.2695	5.3857	Provence-Alpes-Côte d'Azur	FR	13606
+Sainte-Maxime	T	43.3091	6.6385	Provence-Alpes-Côte d'Azur	FR	13582
+Saint-François	T	46.4154	3.9054	Auvergne-Rhône-Alpes	FR	13577

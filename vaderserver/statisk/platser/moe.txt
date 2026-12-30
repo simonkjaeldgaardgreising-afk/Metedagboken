@@ -1,0 +1,108 @@
+Moers	T	51.4534	6.6326	Nordrhein-Westfalen	DE	103487
+Moema	T	-23.5952	-46.6645	São Paulo	BR	81899
+Moengo	T	5.6141	-54.4012	Marowijne	SR	10834
+Moe	T	-38.1783	146.2610	Victoria	AU	9375
+Moema	T	-19.8433	-45.4108	Minas Gerais	BR	7548
+Moëlan-sur-Mer	T	47.8140	-3.6288	Bretagne	FR	6984
+Moerbeke	T	51.1741	3.9300	Flandern	BE	5855
+Moeiwadi	T	16.3894	104.1572	Roi Et	TH	5609
+Moeda	T	-20.3331	-44.0528	Minas Gerais	BR	5125
+Moeciu de Jos	T	45.4833	25.3167	Brașov	RO	4680
+Moerzeke	T	51.0691	4.1614	Flandern	BE	4657
+Moelv	T	60.9333	10.7000	Innlandet fylke	NO	4547
+Moesel	T	51.2383	5.7178	Limburg	NL	3675
+Moerkerke	T	51.2455	3.3425	Flandern	BE	3576
+Moerbeke	T	50.7525	3.9172	Flandern	BE	2840
+Moen	T	50.7701	3.3948	Flandern	BE	2729
+Moena	T	46.3766	11.6594	Sydtyrolen	IT	2300
+Moerewa	T	-35.3833	174.0333	Northland	NZ	1920
+Moera	T	-41.2283	174.9002	Wellington	NZ	1840
+Moeche	T	43.5500	-8.0167	Galicien	ES	1445
+Moere	T	51.1226	2.9558	Flandern	BE	1220
+Moerai	T	-22.4513	-151.3419	Austral Islands	PF	1044
+Moerdijk	T	51.7017	4.6264	Noord-Brabant	NL	1030
+Moenkopi	T	36.1111	-111.2224	Arizona	US	964
+Moelingen	T	50.7569	5.7138	Flandern	BE	850
+Moen	T	69.1304	18.6123	Troms fylke	NO	847
+Moelfre	T	53.3523	-4.2373	Wales	GB	710
+Les Moëres	T	51.0144	2.5489	Hauts-de-France	FR	691
+Moernach	T	47.5043	7.2540	Grand Est	FR	560	Mœrnach
+De Moer	T	51.6242	5.0125	Noord-Brabant	NL	550
+Moestroff	T	49.8678	6.2394	Diekirch	LU	538
+Moëze	T	45.9046	-1.0350	New Aquitaine	FR	530
+Moëslains	T	48.6200	4.8959	Grand Est	FR	526
+Moe South	T	-38.2127	146.2524	Victoria	AU	508
+Moebodagöl	s	57.0726	14.4702	Slätthög, Alvesta kommun	SE
+Moen	s	63.3385	12.8339	Åre kommun	SE
+De Moerkes	s	51.4667	5.0667	Noord-Brabant	NL
+De Moerschans	a	51.2840	4.0703	Zeeland	NL
+Moehlenbäk	a	54.0595	12.4021	Mecklenburg-Vorpommern	DE
+Moelva	a	60.9333	10.6833	Ringsaker, Innlandet fylke	NO
+Moelva	a	65.7223	12.6073	Vevelstad, Nordland fylke	NO
+Moelva	a	67.1605	15.4954	Saltdal, Nordland fylke	NO
+Moelva	a	67.9319	15.5939	Steigen, Nordland fylke	NO
+Moelva	a	68.2756	16.7238	Narvik, Nordland fylke	NO
+Moelva	a	68.5195	17.5818	Narvik, Nordland fylke	NO
+Moelva	a	68.5214	16.6592	Tjeldsund, Troms fylke	NO
+Moelva	a	68.5367	15.2416	Hadsel, Nordland fylke	NO
+Moelva	a	68.5670	15.8458	Kvæfjord, Troms fylke	NO
+Moelva	a	68.6795	17.1503	Tjeldsund, Troms fylke	NO
+Moelva	a	68.8603	17.8739	Salangen, Troms fylke	NO
+Moelva	a	68.8772	17.6683	Salangen, Troms fylke	NO
+Moelva	a	69.4367	18.0414	Senja, Troms fylke	NO
+Moelva	a	69.5880	18.2674	Tromsø, Troms fylke	NO
+Moenbekken	a	59.5827	10.9967	Indre Østfold, Østfold fylke	NO
+Moendelva	a	69.2072	19.5758	Balsfjord, Troms fylke	NO
+Moengbekken	a	65.6209	14.0487	Hattfjelldal, Nordland fylke	NO
+Moensbekken	a	59.5350	11.2592	Indre Østfold, Østfold fylke	NO
+Moenstjenna	s	59.0374	9.4101	Bamble, Telemark fylke	NO
+Moensvatnet	s	60.5967	6.5763	Voss, Vestland fylke	NO
+Moentjern	s	59.5528	11.5129	Indre Østfold, Østfold fylke	NO
+Moerbeek	a	50.8833	3.6667	Provincie Oost-Vlaanderen, Flandern	BE
+Moerbeek	a	50.9167	5.0500	Flandern	BE
+Moerciuc	a	45.2279	29.4597	Comuna C.A. Rosetti, Tulcea	RO
+Moerdiep	a	53.0167	6.0000	Friesland	NL
+Moerdijkvaart	a	51.1333	2.9833	Provincie West-Vlaanderen, Flandern	BE
+Moersbach	a	51.5458	6.5964	Nordrhein-Westfalen	DE
+Moersloot	a	51.4970	4.6886	Noord-Brabant	NL
+Moersloot	a	52.5808	4.7257	Nordholland	NL
+Moerssleat	a	53.3608	6.1121	Friesland	NL
+Moervaart	a	51.1402	3.7780	Provincie Oost-Vlaanderen, Flandern	BE
+Moesa	a	46.2167	9.0333		CH
+Moesbeek	a	50.8500	5.0833	Flandern	BE
+Moespotsvaart	a	52.6900	5.9680	Overijssel	NL
+Moebo	o	57.0754	13.9704	Hånger, Värnamo kommun	SE
+Moeboda	o	56.6362	14.5475	Västra Torsås, Alvesta kommun	SE
+Moeboda	o	57.0578	14.4765	Slätthög, Alvesta kommun	SE
+Moen	o	56.7255	14.2756	Stenbrohult, Älmhults kommun	SE
+Moen	o	56.7568	14.4340	Vislanda, Alvesta kommun	SE
+Moen	o	56.7865	14.0354	Södra Ljunga, Ljungby kommun	SE
+Moen	o	56.9220	14.9710	Hemmesjö, Växjö kommun	SE
+Moen	o	57.0298	15.0364	Dädesjö, Växjö kommun	SE
+Moen	o	57.0788	13.9706	Hånger, Värnamo kommun	SE
+Moen	o	57.3333	13.2667	Tranemo kommun	SE
+Moen	o	57.4016	13.7795	Åsenhöga, Gnosjö kommun	SE
+Moen	o	57.5894	14.9632	Höreda, Eksjö kommun	SE
+Möe	o	58.4856	11.6823	Foss, Munkedals kommun	SE
+Möeklint	o	58.4845	11.6906	Foss, Munkedals kommun	SE
+Moe	o	63.1918	9.7571	Orkland, Trøndelag fylke	NO
+Moelv	o	68.5715	15.8279	Kvæfjord, Troms fylke	NO
+Moen	o	59.0833	9.7167	Porsgrunn, Telemark fylke	NO
+Moen	o	59.4000	8.4667	Kviteseid, Telemark fylke	NO
+Moen	o	59.4500	8.3167	Kviteseid, Telemark fylke	NO
+Moen	o	59.7807	10.6056	Nesodden, Akershus fylke	NO
+Moen	o	59.9115	11.6080	Aurskog-Høland, Akershus fylke	NO
+Moen	o	60.6833	12.1333	Åsnes, Innlandet fylke	NO
+Moen	o	61.0050	10.0265	Nordre Land, Innlandet fylke	NO
+Moen	o	61.1333	10.4500	Lillehammer, Innlandet fylke	NO
+Moen	o	61.4167	11.0833	Stor-Elvdal, Innlandet fylke	NO
+Moen	o	61.6000	9.7833	Nord-Fron, Innlandet fylke	NO
+Moen	o	62.8393	7.2407	Hustadvika, Møre og Romsdal	NO
+Moen	o	63.0667	9.6000	Orkland, Trøndelag fylke	NO
+Moen	o	63.4965	11.3566	Stjørdal, Trøndelag fylke	NO
+Moen	o	63.7500	9.9667	Ørland, Trøndelag fylke	NO
+Moen	o	63.9833	10.4333	Åfjord, Trøndelag fylke	NO
+Moen	o	65.4791	12.3331	Brønnøy, Nordland fylke	NO
+Moen	o	65.9167	13.2333	Vefsn, Nordland fylke	NO
+Moen	o	66.9000	13.6500	Meløy, Nordland fylke	NO
+Moen	o	69.1163	17.7990	Dyrøy, Troms fylke	NO

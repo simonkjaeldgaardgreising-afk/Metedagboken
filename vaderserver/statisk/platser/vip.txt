@@ -1,0 +1,63 @@
+Vipingo	T	-3.8147	39.8128	Kilifi	KE	12183
+Vipiteno	T	46.8931	11.4296	Sydtyrolen	IT	5356
+Vipereşti	T	45.2333	26.4667	Buzău	RO	3600
+Vipperød	T	55.6677	11.7397	Själland	DK	2345
+Vipava	T	45.8459	13.9623	Municipality of Vipava	SI	1771
+Vippachedelhausen	T	51.0814	11.2094	Thuringia	DE	631
+Vippegöl	s	56.4799	14.8572	Urshult, Tingsryds kommun	SE
+Vipperstjärnen	s	64.2153	21.1014	Nysätra, Robertsfors kommun	SE
+Vippsjön	s	57.4013	13.9200	Åker, Vaggeryds kommun	SE
+Vippsjön	s	58.8229	14.7958	Askersund, Askersunds kommun	SE
+Vipanpuro	a	63.4429	30.4152	Pielisen Karjala, Norra Karelen	FI
+Vipava	a	45.9000	13.5500	Friuli Venezia Giulia	IT
+Vipetobekken	a	59.6303	9.3377	Notodden, Telemark fylke	NO
+Vipetotjønn	s	59.6273	9.3619	Notodden, Telemark fylke	NO
+Vippach	a	51.1165	11.0572	Thuringia	DE
+Vippetjødn	s	58.3492	7.1430	Hægebostad, Agder fylke	NO
+Vipulammit	s	63.1960	25.2793	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Vipulampi	s	63.1644	24.3892	Kaustinen, Mellersta Österbotten	FI
+Vipuoja	a	63.9196	24.2762	Ylivieska, Norra Österbotten	FI
+Vipusalonlampi	s	64.3790	29.0446	Kehys-Kainuu, Kajanaland	FI
+Vipuselkä	s	63.0264	25.4398	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Vipusenlampi	s	64.6193	29.9970	Kehys-Kainuu, Kajanaland	FI
+Vipusenlampi	s	65.3188	26.6187	Oulunkaari, Norra Österbotten	FI
+Vipusenpuro	a	63.3220	25.5071	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Vipēdis	s	56.5899	22.9978	Dobele Municipality	LV
+Norra Vipparp	o	57.1190	13.8897	Forsheda, Värnamo kommun	SE
+Vipbacken	o	58.7576	15.5084	Hällestad, Finspångs kommun	SE
+Vipeboden	o	55.7843	14.2021	Maglehem, Kristianstads kommun	SE
+Vipedal	o	56.1185	14.2638	Österslöv, Kristianstads kommun	SE
+Vipehus	o	55.8811	13.3567	Bosarp, Eslövs kommun	SE
+Vipekärr	o	57.4749	11.9663	Vallda, Kungsbacka kommun	SE
+Vipekärr	o	57.6895	11.6564	Öckerö kommun	SE
+Vipelyckan	o	55.7004	13.2239	Lund, Lunds kommun	SE
+Vipeslottet	o	55.9188	13.0005	Sireköpinge, Svalövs kommun	SE
+Vipetomten	o	58.3545	13.2000	Saleby, Lidköpings kommun	SE
+Vipetomten	o	58.5883	13.5011	Fullösa, Götene kommun	SE
+Vipetorp	o	56.7789	16.5853	Högsrum, Borgholms kommun	SE
+Viphagen	o	58.5264	15.3831	Ljung, Linköpings kommun	SE
+Vippabacken	o	66.2967	22.7787	Överkalix kommun	SE
+Vippan	o	58.9672	15.8191	Skedevi, Finspångs kommun	SE
+Vipparp	o	57.4086	13.9294	Åker, Vaggeryds kommun	SE
+Vippeby	o	59.5301	16.0739	Munktorp, Köpings kommun	SE
+Vippentorp	o	59.7042	12.5334	Ny, Arvika kommun	SE
+Vippentorpet	o	56.5024	13.2158	Ränneslöv, Laholms kommun	SE
+Vipperhult	o	57.2161	13.3867	Villstad, Gislaveds kommun	SE
+Vippers	o	62.1339	16.8212	Hassela, Nordanstigs kommun	SE
+Vippersjö	o	58.0035	14.7916	Linderås, Tranås kommun	SE
+Vippersrönningen	o	64.2583	21.0342	Nysätra, Robertsfors kommun	SE
+Vippet	o	58.2486	13.1993	Edsvära, Vara kommun	SE
+Vipphagen	o	59.2046	16.2760	Näshulta, Eskilstuna kommun	SE
+Vippsjötorpet	o	58.8191	14.7694	Askersund, Askersunds kommun	SE
+Vipptorp	o	59.1377	17.7327	Grödinge, Botkyrka kommun	SE
+Viprödsle	o	58.0833	15.3833	Linköpings kommun	SE
+Viprössle	o	58.0780	15.4013	Ulrika, Linköpings kommun	SE
+Viprössle	o	58.0798	15.3756	Malexander, Linköpings kommun	SE
+Viptorp	o	59.3522	16.5196	Eskilstuna kommun	SE
+Vipängen	o	59.8105	17.6429	Uppsala kommun	SE
+Viperud	o	59.6000	9.1167	Notodden, Telemark fylke	NO
+Vippel	o	54.9336	9.2236	Aabenraa Kommune, Syddanmark	DK
+Vippholmsglo	v	57.5346	16.6993	Misterhult, Oskarshamns kommun	SE
+Vippholmssund	v	57.5372	16.7006	Misterhult, Oskarshamns kommun	SE
+Vippjöns	v	57.5348	16.7059	Misterhult, Oskarshamns kommun	SE
+Vippån	v	60.6855	15.4761	Stora Kopparberg, Falu kommun	SE

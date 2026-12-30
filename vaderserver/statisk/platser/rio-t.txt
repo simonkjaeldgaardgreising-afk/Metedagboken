@@ -1,0 +1,120 @@
+Río Tercero	T	-32.1767	-64.1129	Córdoba	AR	53389
+Rio Tinto	T	41.1787	-8.5595	Porto	PT	49966
+Rio Tinto	T	-6.8031	-35.0806	Paraíba	BR	24581
+Rio Tuba	T	8.5061	117.4317	Mimaropa	PH	8944
+Río Turbio	T	-51.5359	-72.3367	Santa Cruz	AR	6650
+Rio Tavares	T	-27.6453	-48.4749	Santa Catarina	BR	2600
+Rio Terrace	T	53.5083	-113.5881	Alberta	CA	1305
+Río Tulija	T	17.2967	-92.0464	Chiapas	MX	524
+Rio Talla	a	43.6167	11.8667	Toscana	IT
+Rio Tamente	a	41.8167	-8.3167	Viana do Castelo	PT
+Rio Tanha	a	41.1746	-7.7655	Vila Real	PT
+Rio Tanui	a	39.9167	8.5167	Sardinien	IT
+Rio Tedo	a	41.1571	-7.6418	Viseu	PT
+Rio Teixeira	a	41.1234	-7.9427	Viseu	PT
+Rio Tenalha	a	41.2500	-7.8167	Vila Real	PT
+Rio Terracina	a	41.4167	13.5833	Lazio	IT
+Rio Terva	a	41.6333	-7.6500	Vila Real	PT
+Rio Teverone	a	41.5000	14.9833	Molise	IT
+Rio Tinhela	a	41.3244	-7.3629	Vila Real	PT
+Rio Tinto	a	41.1438	-8.5792	Porto	PT
+Rio Tinto	a	41.8667	-8.8167	Viana do Castelo	PT
+Rio Tirolle	a	42.7667	11.8500	Lazio	IT
+Rio Torbido	a	42.6000	12.2333	Lazio	IT
+Rio Torno	a	41.4985	-7.6738	Vila Real	PT
+Rio Torto	a	37.5099	-8.4109	Beja	PT
+Rio Torto	a	38.0822	-7.6536	Beja	PT
+Rio Torto	a	38.2831	-7.6100	Évora	PT
+Rio Torto	a	39.4500	-8.2000	Santarém	PT
+Rio Torto	a	39.9742	-7.2245	Castelo Branco	PT
+Rio Torto	a	40.1167	-7.0000	Castelo Branco	PT
+Rio Torto	a	40.5472	-7.6994	Guarda	PT
+Rio Torto	a	41.1438	-8.5779	Porto	PT
+Rio Torto	a	41.1739	-7.5535	Viseu	PT
+Rio Torto	a	41.5617	-7.2564	Vila Real	PT
+Rio Torto	a	41.6000	12.4833	Lazio	IT
+Rio Torto	a	41.7333	14.0333	Abruzzo	IT
+Rio Torto	a	42.2167	13.1333	Lazio	IT
+Rio Trancoso	a	42.1500	-8.2000		ES
+Rio Trancão	a	38.7968	-9.0948	Lissabon distrikt	PT
+Rio Travata	a	41.2500	13.8167	Kampanien	IT
+Rio Trimoletto	a	41.1500	13.8333		IT
+Rio Tripeiro	a	39.8333	-7.6000	Castelo Branco	PT
+Rio Trogola	a	44.0261	11.1114	Provincia di Prato, Toscana	IT
+Rio Troscione	a	43.4667	13.4167	The Marches	IT
+Rio Tua	a	41.2118	-7.4308	Vila Real	PT
+Rio Tuela	a	41.5101	-7.1989	Bragança	PT
+Rio Turrali	a	41.0000	9.0667	Sardinien	IT
+Rio Távora	a	41.1572	-7.5823	Viseu	PT
+Rio Tâmega	a	41.0826	-8.2925	Porto	PT
+Río Tablillas	a	38.5500	-4.1167	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río Taburiente	a	28.7000	-17.8667	Kanarieöarna	ES
+Río Taibilla	a	38.3868	-2.1646	Provincia de Albacete, Kastilien-La Mancha	ES
+Río Tajuña	a	40.1262	-3.5792		ES
+Río Talamillo	a	42.6500	-3.9000	Provincia de Burgos, Kastilien-Leon	ES
+Río Talegones	a	41.4935	-2.8999		ES
+Río Tambre	a	42.8176	-8.8943	Provincia da Coruña, Galicien	ES
+Río Tamuja	a	39.5912	-6.3043	Provincia de Cáceres, Extremadura	ES
+Río Tanea	a	43.2348	-4.4721	Provincia de Cantabria, Kantabrien	ES
+Río Tastavins	a	40.8917	0.1100	Provincia de Teruel, Aragonien	ES
+Río Tavizna	a	36.7152	-5.5224	Provincia de Cádiz, Andalusien	ES
+Río Te	a	42.6667	-8.8333	Provincia da Coruña, Galicien	ES
+Río Tea	a	42.0772	-8.5277	Provincia de Pontevedra, Galicien	ES
+Río Tejadillos	a	40.0667	-1.6167	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río Tella	a	42.7822	-8.5292	Provincia da Coruña, Galicien	ES
+Río Tenebrilla	a	40.6734	-6.4007	Provincia de Salamanca, Kastilien-Leon	ES
+Río Tera	a	41.8148	-2.4481	Provincia de Soria, Kastilien-Leon	ES
+Río Tera	a	41.8993	-5.7397	Provincia de Zamora, Kastilien-Leon	ES
+Río Termes	a	42.0815	-8.3986	Provincia de Pontevedra, Galicien	ES
+Río Terrilla	a	37.7297	-3.0201	Provincia de Jaén, Andalusien	ES
+Río Tinto	a	37.2087	-6.9388		ES
+Río Tinto	a	42.8087	-8.6486	Provincia da Coruña, Galicien	ES
+Río Tioira	a	42.2442	-7.6539	Provincia de Ourense, Galicien	ES
+Río Tirteafuera	a	38.9712	-4.4279	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río Tirón	a	42.5817	-2.8412		ES
+Río Tiétar	a	39.8670	-5.9271		ES
+Río Tordea	a	42.8788	-7.4585	Provincia de Lugo, Galicien	ES
+Río Torete	a	41.4026	-2.7596	Provincia de Soria, Kastilien-Leon	ES
+Río Tormes	a	41.2925	-6.4799		ES
+Río Tornadizos	a	40.6486	-4.7064	Provincia de Ávila, Kastilien-Leon	ES
+Río Tornos	a	40.6000	-0.3167	Provincia de Teruel, Aragonien	ES
+Río Torralba	a	41.9525	-3.0194	Provincia de Burgos, Kastilien-Leon	ES
+Río Torre Segura	a	40.5338	-0.1608	Província de Castelló, Valencia	ES
+Río Torrente	a	36.9271	-3.5636	Provincia de Granada, Andalusien	ES
+Río Torrox	a	36.7273	-3.9548	Provincia de Málaga, Andalusien	ES
+Río Torto	a	43.3000	-7.8667	Provincia de Lugo, Galicien	ES
+Río Torío	a	42.5725	-5.5664	Provincia de León, Kastilien-Leon	ES
+Río Torón	a	42.8355	0.7317	Província de Lleida, Katalonien	ES
+Río Toya	a	37.8931	-3.2099	Provincia de Jaén, Andalusien	ES
+Río Tozo	a	39.6052	-6.1027	Provincia de Cáceres, Extremadura	ES
+Río Trabancos	a	41.4495	-5.1822		ES
+Río Trabaque	a	40.4729	-2.3857	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río Tralgas	a	40.1743	-6.5093	Provincia de Cáceres, Extremadura	ES
+Río Tras da Serra	a	43.5477	-7.7594		ES
+Río Trasmiras	a	42.0649	-7.6601	Provincia de Ourense, Galicien	ES
+Río Travieso	a	43.1076	-8.2916	Provincia da Coruña, Galicien	ES
+Río Trefacio	a	42.1061	-6.6551	Provincia de Zamora, Kastilien-Leon	ES
+Río Trema	a	43.0024	-3.5759	Provincia de Burgos, Kastilien-Leon	ES
+Río Tremor	a	42.6000	-6.4000	Provincia de León, Kastilien-Leon	ES
+Río Trevélez	a	36.9013	-3.3685	Provincia de Granada, Andalusien	ES
+Río Triguera	a	41.9663	-2.9467		ES
+Río Trimaz	a	43.2828	-7.6920	Provincia de Lugo, Galicien	ES
+Río Trubia	a	43.3505	-5.9679	Province of Asturias, Asturien	ES
+Río Truchillas	a	42.2596	-6.4284	Provincia de León, Kastilien-Leon	ES
+Río Trueba	a	42.8915	-3.4821	Provincia de Burgos, Kastilien-Leon	ES
+Río Trujala	a	38.3128	-2.6994	Provincia de Jaén, Andalusien	ES
+Río Tuerto	a	40.6704	-4.4622	Provincia de Ávila, Kastilien-Leon	ES
+Río Tuerto	a	42.2921	-5.8820	Provincia de León, Kastilien-Leon	ES
+Río Tuerto	a	42.4566	-2.7221	Provincia de La Rioja, La Rioja	ES
+Río Turca	a	37.3166	-4.1711	Provincia de Granada, Andalusien	ES
+Río Turia	a	39.4505	-0.3291		ES
+Río Turienzo	a	42.4181	-6.0066	Provincia de León, Kastilien-Leon	ES
+Río Turilla	a	37.7667	-1.8833	Murcia	ES
+Río Turruchel	a	38.5350	-2.7610		ES
+Río Turón	a	43.2108	-5.7866	Province of Asturias, Asturien	ES
+Río Tus	a	38.4100	-2.3080		ES
+Río Tuéjar	a	39.7000	-0.9333	Província de València, Valencia	ES
+Río Tuña	a	42.1989	-8.0297	Provincia de Ourense, Galicien	ES
+Río Támoga	a	43.1665	-7.5976	Provincia de Lugo, Galicien	ES
+rio Tai	a	45.8427	10.5620	Provincia autonoma di Trento, Sydtyrolen	IT
+río Tarafa	a	38.3448	-0.7741	Provincia de Alicante, Valencia	ES

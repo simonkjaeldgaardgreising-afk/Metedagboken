@@ -1,0 +1,430 @@
+Hälsö	T	57.7314	11.6503	Öckerö kommun	SE	586
+Hålsjö	T	61.8291	16.7782	Hudiksvalls kommun	SE
+Halstenbek	T	53.6330	9.8394	Schleswig-Holstein	DE	16212
+Halswell	T	-43.5833	172.5667	Canterbury	NZ	13620
+Halstead	T	51.9451	0.6393	England	GB	11906
+Halsteren	T	51.5283	4.2679	Noord-Brabant	NL	9850
+Halsbrücke	T	50.9500	13.3500	Sachsen	DE	3619
+Hals	T	56.9961	10.3081	Nordjylland	DK	2388
+Halstead	T	38.0014	-97.5087	Kansas	US	2093
+Halsenbach	T	50.1717	7.5567	Rheinland-Pfalz	DE	1301
+Halso	T	63.4667	24.1667	Mellersta Österbotten	FI	993	Halsua
+Halsey	T	44.3840	-123.1098	Oregon	US	942
+Halsbach	T	48.1333	12.6833	Bayern	DE	830
+Halstad	T	47.3516	-96.8287	Minnesota	US	575
+Halstock	T	50.8687	-2.6553	England	GB	546
+Halsou	T	43.3745	-1.4230	New Aquitaine	FR	543
+Halsdorf	T	49.9333	6.3667	Rheinland-Pfalz	DE	83
+Halsham	T	53.7298	-0.0745	England	GB
+Halshaw	T	36.2068	45.2727	Sulaymaniyah	IQ
+Halsabäcken	a	62.9822	16.8792	Fors, Ragunda kommun	SE
+Halsadiket	a	58.0702	12.2727	Ale-Skövde, Lilla Edets kommun	SE
+Halsaredd	s	56.2338	12.6966	Jonstorp, Höganäs kommun	SE
+Halsbäcken	a	60.2846	16.9242	Nora, Heby kommun	SE
+Halsbäcken	a	63.0779	17.6284	Dal, Kramfors kommun	SE
+Halsbäcken	a	63.9328	19.8315	Vännäs kommun	SE
+Halsebosjön	s	58.6117	15.5166	Stjärnorp, Linköpings kommun	SE
+Halsefjorden	s	58.1231	11.7859	Långelanda, Orust kommun	SE
+Halsgårdeå	a	57.3812	18.7242	Ardre, Gotland kommun	SE
+Halsjön	s	56.2343	15.3150	Ronneby kommun	SE
+Halsjön	s	60.5171	14.1360	Järna, Vansbro kommun	SE
+Halsjön	s	60.8901	12.3540	Norra Finnskoga, Torsby kommun	SE
+Halsmyrbäcken	a	64.1433	18.6912	Örträsk, Lycksele kommun	SE
+Halsmyrbäcken	a	66.1272	21.7952	Råneå, Bodens kommun	SE
+Halsrostbäck	a	60.2000	13.5000	Värmland	SE
+Halssjön	s	65.2866	21.5734	Piteå kommun	SE
+Halssvedbäcken	a	63.3302	15.7563	Borgvattnet, Ragunda kommun	SE
+Halstaån	a	61.7603	17.1079	Hälsingtuna, Hudiksvalls kommun	SE
+Halstjärnarna	s	62.3969	14.7707	Rätan, Bergs kommun	SE
+Halstjärnen	s	59.5517	11.7945	Töcksmark, Årjängs kommun	SE
+Halstjärnen	s	59.6690	11.9000	Östervallskog, Årjängs kommun	SE
+Halstjärnen	s	63.3231	18.1555	Sidensjö, Örnsköldsviks kommun	SE
+Halstjärnen	s	64.4605	15.0844	Ström, Strömsunds kommun	SE
+Halstjärnen	s	65.3710	20.5219	Piteå kommun	SE
+Halstjärnen	s	65.3822	19.7934	Arvidsjaur, Arvidsjaurs kommun	SE
+Halstjärnen	s	66.1359	22.3826	Töre, Kalix kommun	SE
+Halstjärnsbäcken	a	59.6598	11.8984	Östervallskog, Årjängs kommun	SE
+Halstjärnsbäcken	a	61.0302	15.0532	Rättvik, Rättviks kommun	SE
+Halsvikbäcken	a	65.9965	22.1105	Råneå, Luleå kommun	SE
+Halsviken	s	62.7840	18.1429	Nora, Kramfors kommun	SE
+Halsviken	s	63.8680	20.7630	Bygdeå, Robertsfors kommun	SE
+Halsängesbäcken	a	65.8460	23.5077	Nederkalix, Kalix kommun	SE
+Halsöfjärden	s	65.7277	23.4086	Nederkalix, Kalix kommun	SE
+Halsömaren	s	59.7711	19.1680	Rådmansö, Norrtälje kommun	SE
+Halsötjärnen	s	65.7222	23.5086	Nederkalix, Kalix kommun	SE
+Hälsbäcken	a	61.5303	16.6138	Enånger, Hudiksvalls kommun	SE
+Hälsbäcken	a	62.9965	16.2412	Håsjö, Bräcke kommun	SE
+Hälsegylet	s	56.5436	14.6091	Västra Torsås, Alvesta kommun	SE
+Hälsen	s	61.5106	16.6462	Enånger, Hudiksvalls kommun	SE
+Hälsetjärnen	s	59.2148	11.8834	Torrskog, Bengtsfors kommun	SE
+Hälsetjärnsdyveln	s	59.2171	11.8844	Torrskog, Bengtsfors kommun	SE
+Hälsingaspen	s	61.2670	15.5034	Ore, Rättviks kommun	SE
+Hälsingbäcken	a	62.4231	14.2994	Rätan, Bergs kommun	SE
+Hälsingbäcken	a	62.5465	16.1353	Torp, Ånge kommun	SE
+Hälsingbäcken	a	63.7681	15.3923	Hammerdal, Strömsunds kommun	SE
+Hälsinge kärr	s	58.5761	15.8806	Kullerstad, Norrköpings kommun	SE
+Hälsingen	s	58.0224	12.4147	Starrkärr, Ale kommun	SE
+Hälsingtjärnen	s	60.0916	14.2636	Säfsnäs, Ludvika kommun	SE
+Hälsingviken	s	61.1333	15.6569	Rättvik, Rättviks kommun	SE
+Hälsjön	s	57.7114	15.3004	Svinhult, Ydre kommun	SE
+Hälsjön	s	63.2833	16.3167		SE
+Hälsobrunnen	s	60.5042	15.9472	Stora Skedvi, Säters kommun	SE
+Hälsåstjärnen	s	60.5162	14.6556	Floda, Gagnefs kommun	SE
+Hålsaxabäcken	a	55.9641	13.4523	Munkarp, Höörs kommun	SE
+Hålsbobäcken	a	60.7225	15.5196	Stora Kopparberg, Falu kommun	SE
+Hålsbodtjärnen	s	63.6618	14.0677	Offerdal, Krokoms kommun	SE
+Hålsbäcken	a	56.9074	13.7960	Angelstad, Ljungby kommun	SE
+Hålsbäcken	a	60.4799	14.6256	Floda, Gagnefs kommun	SE
+Hålsjö	s	59.0593	12.5451	Edsleskog, Åmåls kommun	SE
+Hålsjöbäcken	a	59.9865	17.1064	Järlåsa, Uppsala kommun	SE
+Hålsjöbäcken	a	60.2095	16.3788	Folkärna, Avesta kommun	SE
+Hålsjön	s	56.8424	13.4142	Lidhult, Ljungby kommun	SE
+Hålsjön	s	56.9197	13.1230	Torup, Hylte kommun	SE
+Hålsjön	s	56.9349	12.8794	Asige, Falkenbergs kommun	SE
+Hålsjön	s	57.0257	12.9581	Drängsered, Hylte kommun	SE
+Hålsjön	s	57.3368	14.4624	Vrigstad, Sävsjö kommun	SE
+Hålsjön	s	57.3980	13.4381	Mossebo, Tranemo kommun	SE
+Hålsjön	s	57.4314	13.4171	Mossebo, Tranemo kommun	SE
+Hålsjön	s	57.4566	13.4435	Tranemo kommun	SE
+Hålsjön	s	57.4657	12.7805	Örby, Marks kommun	SE
+Hålsjön	s	57.6267	12.0975	Västra Götaland	SE
+Hålsjön	s	57.6874	12.7497	Bollebygd, Bollebygds kommun	SE
+Hålsjön	s	57.6938	15.4331	Ingatorp, Eksjö kommun	SE
+Hålsjön	s	57.7432	12.8694	Sandhult, Borås kommun	SE
+Hålsjön	s	57.9692	12.9775	Vesene, Herrljunga kommun	SE
+Hålsjön	s	58.0321	12.2576	Hålanda, Ale kommun	SE
+Hålsjön	s	58.4192	12.1407	Frändefors, Vänersborgs kommun	SE
+Hålsjön	s	58.6742	14.5489	Undenäs, Karlsborgs kommun	SE
+Hålsjön	s	59.0448	18.3856	Ornö, Haninge kommun	SE
+Hålsjön	s	59.0667	12.5500	Västra Götaland	SE
+Hålsjön	s	59.0998	17.3290	Vårdinge, Södertälje kommun	SE
+Hålsjön	s	59.1223	17.9567	Västerhaninge, Haninge kommun	SE
+Hålsjön	s	59.5167	14.1667	Värmland	SE
+Hålsjön	s	59.8172	17.2358	Skogs-Tibble, Uppsala kommun	SE
+Hålsjön	s	60.2163	16.3866	By, Avesta kommun	SE
+Hålsjön	s	60.2740	13.2222	Norra Ny, Torsby kommun	SE
+Hålsjön	s	60.6183	15.4346	Aspeboda, Falu kommun	SE
+Hålsjön	s	60.6283	15.2659	Ål, Leksands kommun	SE
+Hålsjön	s	61.0674	16.4720	Hanebo, Bollnäs kommun	SE
+Hålsjön	s	61.6119	16.9304	Nianfors, Hudiksvalls kommun	SE
+Hålsjön	s	64.0710	20.8947	Bygdeå, Robertsfors kommun	SE
+Hålsjönstjärnen	s	61.6194	16.9295	Nianfors, Hudiksvalls kommun	SE
+Hålsjötjärnen	s	57.5173	12.2852	Fjärås, Kungsbacka kommun	SE
+Hålsjöån	a	60.6144	15.4360	Aspeboda, Falu kommun	SE
+Hålskataviken	a	65.9120	22.9184	Töre, Kalix kommun	SE
+Hålskärsleden	s	57.6517	11.6260	Öckerö kommun	SE
+Hålskärstjärnarna	s	61.3019	15.2972	Ore, Rättviks kommun	SE
+Hålskärstjärnsbäcken	a	61.2980	15.2994	Ore, Rättviks kommun	SE
+Hålsköpegölen	s	58.7456	15.5156	Hällestad, Finspångs kommun	SE
+Hålsmyrbäcken	a	65.1032	20.9742	Byske, Skellefteå kommun	SE
+Hålstenbäcken	a	64.5301	20.3133	Burträsk, Skellefteå kommun	SE
+Hålsterselet	a	63.5745	14.4300	Aspås, Krokoms kommun	SE
+Hålstjärn	s	60.4167	16.3167	Dalarna	SE
+Hålstjärnen	s	60.4150	16.3210	Husby, Hedemora kommun	SE
+Hålsängesfjärden	s	61.5622	17.1910	Enånger, Hudiksvalls kommun	SE
+Hålsångbäcken	a	62.8308	18.1646	Nora, Kramfors kommun	SE
+Lill-Halstjärnen	s	66.0778	21.7661	Råneå, Bodens kommun	SE
+Lill-Hälsen	s	61.4996	16.6498	Enånger, Hudiksvalls kommun	SE
+Lilla Halsjön	s	60.2252	16.3466	Folkärna, Avesta kommun	SE
+Lilla Halskölstjärnen	s	60.7709	14.2180	Sollerön, Mora kommun	SE
+Lilla Hålsjön	s	57.5623	12.5972	Hyssna, Marks kommun	SE
+Lilla Hålsjön	s	57.6838	12.1054	Partille kommun	SE
+Lilla Hålsjön	s	59.9901	17.1049	Järlåsa, Uppsala kommun	SE
+Stor-Halstjärnen	s	66.0814	21.7620	Råneå, Bodens kommun	SE
+Stora Halsjön	s	60.2211	16.3287	Folkärna, Avesta kommun	SE
+Stora Halskölstjärnen	s	60.7743	14.2179	Sollerön, Mora kommun	SE
+Stora Hålsjön	s	57.5659	12.6409	Hyssna, Marks kommun	SE
+Stora Hålsjön	s	57.6843	12.1153	Råda, Härryda kommun	SE
+Stora Hålsjön	s	59.9899	17.0954	Järlåsa, Uppsala kommun	SE
+Västra Halstjärnen	s	61.0244	15.0890	Rättvik, Rättviks kommun	SE
+Östra Halstjärnen	s	61.0181	15.1216	Boda, Rättviks kommun	SE
+Halsagrovi	a	60.8640	7.4102	Aurland, Vestland fylke	NO
+Halsagrovi	a	61.2602	7.6749	Årdal, Vestland fylke	NO
+Halsanelva	a	68.0906	13.5226	Vestvågøy, Nordland fylke	NO
+Halsatjerne	s	60.9574	8.3337	Hemsedal, Buskerud	NO
+Halsatjødn	s	58.8374	6.5669	Sirdal, Agder fylke	NO
+Halsatjørn	s	59.4921	5.3632	Haugesund, Rogaland fylke	NO
+Halsatjørn	s	59.9668	6.6815	Ullensvang, Vestland fylke	NO
+Halsatjørni	s	60.7830	6.7622	Voss, Vestland fylke	NO
+Halsatjørni	s	60.9725	8.0464	Lærdal, Vestland fylke	NO
+Halsavatn	s	58.8459	6.5690	Gjesdal, Rogaland fylke	NO
+Halsavatnet	s	60.1822	6.3168	Kvinnherad, Vestland fylke	NO
+Halsavatnet	s	60.8306	6.8348	Voss, Vestland fylke	NO
+Halsavatnet	s	61.2753	7.0650	Sogndal, Vestland fylke	NO
+Halsavatnet	s	66.7329	13.6384	Meløy, Nordland fylke	NO
+Halsbach	a	50.5015	12.7577	Sachsen	DE
+Halsbekken	a	62.7054	9.1392	Oppdal, Trøndelag fylke	NO
+Halsbekken	a	62.9743	9.7607	Orkland, Trøndelag fylke	NO
+Halsbekken	a	63.4091	9.9457	Orkland, Trøndelag fylke	NO
+Halsbekken	a	63.9707	10.9971	Steinkjer, Trøndelag fylke	NO
+Halsbekken	a	64.0108	10.0303	Åfjord, Trøndelag fylke	NO
+Halsbekken	a	64.4950	11.4560	Namsos, Trøndelag fylke	NO
+Halsbekken	a	65.8564	13.2020	Vefsn, Nordland fylke	NO
+Halsbekktjønna	s	62.7187	9.1204	Oppdal, Trøndelag fylke	NO
+Halsbrota	a	61.3041	6.6533	Sogndal, Vestland fylke	NO
+Halsche Vloed	a	51.9928	6.3945	Gelderland	NL
+Halsebach	a	52.9386	9.2093	Niedersachsen	DE
+Halsebach	a	52.9500	11.2167	Niedersachsen	DE
+Halselegbekken	a	59.6404	7.3677	Bykle, Agder fylke	NO
+Halselegtjønni	s	59.6433	7.3751	Bykle, Agder fylke	NO
+Halselva	a	63.0714	8.1007	Tingvoll, Møre og Romsdal	NO
+Halselva	a	67.2201	15.0310	Bodø, Nordland fylke	NO
+Halselva	a	68.7085	14.5821	Bø, Nordland fylke	NO
+Halselva	a	70.1443	20.7584	Skjervøy, Troms fylke	NO
+Halsenbekken	a	60.4796	11.8603	Grue, Innlandet fylke	NO
+Halsentjernet	s	60.4835	11.8580	Grue, Innlandet fylke	NO
+Halsergraben	a	47.3500	13.3000	Salzburg	AT
+Halsetbekken	a	62.9428	10.3465	Midtre Gauldal, Trøndelag fylke	NO
+Halsevatna	s	70.4946	24.0295	Hammerfest, Finnmark fylke	NO
+Halsevatnan	s	68.9261	15.8560	Sortland, Nordland fylke	NO
+Halsevatnet	s	70.6236	24.0955	Hammerfest, Finnmark fylke	NO
+Halsevatnet,nedre	s	70.4955	24.0213	Hammerfest, Finnmark fylke	NO
+Halsevatnet,øvre	s	70.4916	24.0239	Hammerfest, Finnmark fylke	NO
+Halsinpuro	a	65.6072	29.1770	Koillismaa, Norra Österbotten	FI
+Halsionlampi	s	60.9817	27.0816	Kouvola, Kymmenedalen	FI
+Halsjärvi	s	61.2259	25.1396	Hämeenlinna, Egentliga Tavastland	FI
+Halsjøen	s	59.8757	10.9510	Lørenskog, Akershus fylke	NO
+Halsjøen	s	60.8828	12.3144	Våler, Innlandet fylke	NO
+Halsneset	a	62.5840	7.4448	Rauma, Møre og Romsdal	NO
+Halsnestjernet,nordre	s	59.7316	11.6610	Aurskog-Høland, Akershus fylke	NO
+Halsnestjernet,søndre	s	59.7232	11.6562	Aurskog-Høland, Akershus fylke	NO
+Halsnestjørnin	s	63.1597	8.0821	Aure, Møre og Romsdal	NO
+Halsoselva	a	66.7479	13.6191	Meløy, Nordland fylke	NO
+Halssinlampi	s	61.4164	26.8510	Mikkeli, Södra Savolax	FI
+Halsskardtjørni	s	61.1543	7.8981	Lærdal, Vestland fylke	NO
+Halsskärs Insjön	s	63.7011	22.8386	Jakobstadsregionen, Österbotten	FI
+Halsted Å	a	54.8182	11.1556	Själland	DK
+Halsteina	a	63.2882	9.6098	Orkland, Trøndelag fylke	NO
+Halsteinsbekken	a	61.3962	11.8922	Trysil, Innlandet fylke	NO
+Halstimajärvi	s	68.8557	26.7031	Pohjois-Lappi, Lappland	FI
+Halstimalammit	s	68.8693	26.7052	Pohjois-Lappi, Lappland	FI
+Halstimaoja	a	68.8487	26.7119	Pohjois-Lappi, Lappland	FI
+Halstjern	s	59.8296	11.3875	Aurskog-Høland, Akershus fylke	NO
+Halstjern	s	60.0694	10.5035	Ringerike, Buskerud	NO
+Halstjernbekken	a	60.0721	10.4897	Ringerike, Buskerud	NO
+Halstjønn	s	60.2518	8.1894	Nore og Uvdal, Buskerud	NO
+Halstjønna	s	62.7361	10.5936	Midtre Gauldal, Trøndelag fylke	NO
+Halstjønne	s	60.3478	8.1017	Nore og Uvdal, Buskerud	NO
+Halstjørnbekken	a	62.4283	10.3708	Tynset, Innlandet fylke	NO
+Halstjørnbekken	a	62.7565	10.6210	Midtre Gauldal, Trøndelag fylke	NO
+Halstvedtelva	a	59.2986	10.1036	Vestfold fylke	NO
+Halstvedtelva	a	59.3080	10.0925	Sandefjord, Vestfold fylke	NO
+Halstørkletjern	s	59.7035	11.5900	Aurskog-Høland, Akershus fylke	NO
+Halsuanjoki	a	63.4218	23.8167	Mellersta Österbotten	FI
+Halsuanjoki	a	63.4333	24.1667	Mellersta Österbotten	FI
+Halsuanjärvi	s	63.4507	24.1269	Mellersta Österbotten	FI
+Halsusee	s	46.3767	8.2636	Goms District, Valais	CH
+Halsvasselva	a	67.4137	15.3793	Fauske, Nordland fylke	NO
+Halsvasstjørna	s	63.9098	10.3827	Åfjord, Trøndelag fylke	NO
+Halsvatnet	s	59.5490	6.0891	Vindafjord, Rogaland fylke	NO
+Halsvatnet	s	59.5725	5.9832	Vindafjord, Rogaland fylke	NO
+Halsvatnet	s	63.9100	10.3730	Åfjord, Trøndelag fylke	NO
+Halsvatnet	s	64.3983	11.2720	Namsos, Trøndelag fylke	NO
+Halsvatnet	s	65.3539	12.3924	Sømna, Nordland fylke	NO
+Halsvatnet	s	66.7865	14.1015	Meløy, Nordland fylke	NO
+Halsvatnet	s	67.4182	15.3660	Fauske, Nordland fylke	NO
+Halsvatnet	s	69.0617	17.1111	Senja, Troms fylke	NO
+Halsåvatnet	s	58.2864	6.6154	Flekkefjord, Agder fylke	NO
+Halsöträsket	s	63.8781	22.9131	Kokkola, Mellersta Österbotten	FI
+Hálsavatn	s	66.4087	-23.0051	Västfjordarna	IS
+Hálsejárjohka	a	69.6257	30.7218	Sør-Varanger, Finnmark fylke	NO
+Hálslón	s	64.8389	-15.8569	Öst	IS
+Hálsá	a	65.9613	-18.4884	Nordöst	IS
+Hälsängsbäcken	a	60.3356	25.2387	Helsinki sub-region, Nyland	FI
+Øvre Halstjønnan	s	60.2578	8.1775	Nore og Uvdal, Buskerud	NO
+Hals	o	58.1315	11.8197	Långelanda, Orust kommun	SE
+Hals	o	58.3991	11.4786	Brastad, Lysekils kommun	SE
+Halsa	o	57.9870	13.2623	Alboga, Herrljunga kommun	SE
+Halsarp	o	58.0652	13.5055	Kinneved, Falköpings kommun	SE
+Halsaryd	o	57.6800	13.0951	Toarp, Borås kommun	SE
+Halsberg	o	60.3640	17.2924	Tierp, Tierps kommun	SE
+Halsbo	o	57.0369	12.9702	Drängsered, Hylte kommun	SE
+Halsborg	o	59.4025	16.5985	Hammarby, Eskilstuna kommun	SE
+Halsbråten	o	58.7314	16.3672	Krokek, Norrköpings kommun	SE
+Halsbäck	o	58.0511	11.5326	Klövedal, Tjörns kommun	SE
+Halsebo	o	57.6900	15.6919	Södra Vi, Vimmerby kommun	SE
+Halsebo	o	58.2157	16.1200	Gärdserum, Åtvidabergs kommun	SE
+Halseboda	o	58.6145	15.5211	Stjärnorp, Linköpings kommun	SE
+Halsen	o	57.8802	11.6346	Marstrand, Kungälvs kommun	SE
+Halsen	o	58.2972	11.4649	Lyse, Lysekils kommun	SE
+Halsen	o	59.5640	16.6262	Västerås kommun	SE
+Halsen	o	65.7127	20.6761	Älvsby, Älvsbyns kommun	SE
+Halsestorp	o	57.0872	12.6996	Okome, Falkenbergs kommun	SE
+Halsgårde	o	57.3810	18.6933	Ardre, Gotland kommun	SE
+Halshöga	o	58.3677	15.5950	Slaka, Linköpings kommun	SE
+Halsingsbo	o	60.3356	17.3683	Tierp, Tierps kommun	SE
+Halsjärnet	o	57.6252	18.2833	Visby, Gotland kommun	SE
+Halsjön	o	60.2239	16.3274	Folkärna, Avesta kommun	SE
+Halsmo	o	59.5204	13.3376	Stora Kil, Kils kommun	SE
+Halsmyrtorp	o	59.6358	16.3790	Lillhärad, Västerås kommun	SE
+Halsne	o	61.7075	17.2504	Hälsingtuna, Hudiksvalls kommun	SE
+Halsta	o	61.7763	17.0793	Hälsingtuna, Hudiksvalls kommun	SE
+Halstavallen	o	61.8034	17.0457	Hälsingtuna, Hudiksvalls kommun	SE
+Halstra	o	58.4667	15.8167	Linköpings kommun	SE
+Halsvik	o	57.6135	11.7573	Styrsö, Göteborgs kommun	SE
+Halsvik	o	58.6499	11.2765	Tanum, Tanums kommun	SE
+Halsviken	o	63.4683	16.4674	Ramsele, Sollefteå kommun	SE
+Halsäng	o	58.0618	13.4118	Grolanda, Falköpings kommun	SE
+Halsäng	o	59.0083	11.2662	Hogdal, Strömstads kommun	SE
+Halsängen	o	56.4263	16.0552	Söderåkra, Torsås kommun	SE
+Halsön	o	65.5030	21.9987	Nederluleå, Luleå kommun	SE
+Hälsan	o	64.0353	20.8947	Bygdeå, Robertsfors kommun	SE
+Hälsedal	o	58.8259	14.1071	Lyrestad, Mariestads kommun	SE
+Hälsehagen	o	59.0550	14.8934	Viby, Hallsbergs kommun	SE
+Hälselid	o	57.5324	12.7559	Örby, Marks kommun	SE
+Hälselund	o	58.9401	14.0573	Amnehärad, Gullspångs kommun	SE
+Hälserud	o	59.3506	15.5207	Lillkyrka, Örebro kommun	SE
+Hälserud	o	59.8566	13.0828	Sunne kommun	SE
+Hälserud	o	59.9245	12.5076	Gunnarskog, Arvika kommun	SE
+Hälshyttan	o	59.2668	14.8504	Hidinge, Lekebergs kommun	SE
+Hälsing	o	59.2327	16.6899	Ärla, Eskilstuna kommun	SE
+Hälsingbacken	o	60.8925	15.7549	Enviken, Falu kommun	SE
+Hälsingberg	o	60.5938	15.7010	Stora Kopparberg, Falu kommun	SE
+Hälsingberget	o	60.0646	14.2349	Gåsborn, Filipstads kommun	SE
+Hälsingbo	o	59.4787	17.2109	Kungs-Husby, Enköpings kommun	SE
+Hälsingbo	o	59.6523	15.1098	Linde, Lindesbergs kommun	SE
+Hälsingbo	o	60.3660	16.2460	Garpenberg, Hedemora kommun	SE
+Hälsingbo	o	60.4478	16.1863	Husby, Hedemora kommun	SE
+Hälsingborg	o	62.5185	13.6569	Vemdalen, Härjedalens kommun	SE
+Hälsingborg	o	64.1360	19.5274	Degerfors, Vindelns kommun	SE
+Hälsingborn	o	60.6085	15.7877	Vika, Falu kommun	SE
+Hälsinge-Nybo	o	62.0727	15.8359	Ramsjö, Ljusdals kommun	SE
+Hälsingeberg	o	58.3829	11.2630	Askum, Sotenäs kommun	SE
+Hälsingegården	o	61.7132	16.2075	Järvsö, Ljusdals kommun	SE
+Hälsingen	o	60.2999	18.6097	Gräsö, Östhammars kommun	SE
+Hälsingens	o	61.3069	15.8881	Alfta, Ovanåkers kommun	SE
+Hälsingetorp	o	58.0231	12.4229	Långared, Alingsås kommun	SE
+Hälsingfors	o	61.0114	16.8238	Ockelbo kommun	SE
+Hälsingfors	o	64.1179	19.5368	Degerfors, Vindelns kommun	SE
+Hälsingfors	o	64.5530	18.6674	Lycksele kommun	SE
+Hälsinggrubban	o	63.4450	19.0858	Grundsunda, Örnsköldsviks kommun	SE
+Hälsinggruvan	o	60.2643	17.9455	Film, Östhammars kommun	SE
+Hälsinggården	o	60.5897	15.6871	Stora Kopparberg, Falu kommun	SE
+Hälsinggården	o	60.7452	15.6001	Stora Kopparberg, Falu kommun	SE
+Hälsinghamn	o	59.6545	18.9235	Blidö, Norrtälje kommun	SE
+Hälsingkojan	o	62.0337	14.0631	Sveg, Härjedalens kommun	SE
+Hälsingland	o	59.2078	17.6913	Östertälje, Södertälje kommun	SE
+Hälsingland	o	63.7387	15.4817	Hammerdal, Strömsunds kommun	SE
+Hälsinglandet	o	59.9008	18.1310	Almunge, Uppsala kommun	SE
+Hälsinglund	o	64.1095	19.5220	Degerfors, Vindelns kommun	SE
+Hälsingmarken	o	64.4098	20.5820	Burträsk, Skellefteå kommun	SE
+Hälsingmo	o	61.3161	16.7750	Mo, Söderhamns kommun	SE
+Hälsings	o	61.3211	16.0793	Alfta, Ovanåkers kommun	SE
+Hälsingsgård	o	58.2839	13.5678	Sätuna, Falköpings kommun	SE
+Hälsingsgården	o	58.2146	13.5928	Torbjörntorp, Falköpings kommun	SE
+Hälsingsgården	o	58.2831	13.5234	Bjurum, Falköpings kommun	SE
+Hälsingsgården	o	58.2832	13.5518	Sätuna, Falköpings kommun	SE
+Hälsingsgården	o	58.4148	13.2969	Hasslösa, Lidköpings kommun	SE
+Hälsingsgården	o	58.4160	13.2446	Hasslösa, Lidköpings kommun	SE
+Hälsingsta	o	63.0710	17.7295	Torsåker, Kramfors kommun	SE
+Hälsingstrand	o	60.5854	15.6871	Stora Kopparberg, Falu kommun	SE
+Hälsingsvedjan	o	58.0412	12.4420	Långared, Alingsås kommun	SE
+Hälsingsåsen	o	59.2175	14.8049	Knista, Lekebergs kommun	SE
+Hälsingsö	o	57.4388	16.4585	Misterhult, Oskarshamns kommun	SE
+Hälsingtorp	o	59.7358	16.2819	Sura, Surahammars kommun	SE
+Hälsingtorpet	o	59.2193	14.2348	Visnum, Kristinehamns kommun	SE
+Hälsingängen	o	59.9111	16.5509	Sala kommun	SE
+Hälsingör	o	57.4310	18.8155	Gammelgarn, Gotland kommun	SE
+Hälsobacken	o	55.4391	13.8223	Ystad, Ystads kommun	SE
+Hälsta	o	59.6082	16.1104	Berg, Hallstahammars kommun	SE
+Hålsbo	o	59.7541	15.9565	Gunnilbo, Skinnskattebergs kommun	SE
+Hålsbodarna	o	63.6530	14.0770	Offerdal, Krokoms kommun	SE
+Hålsbro	o	55.4127	13.2485	Bösarp, Trelleborgs kommun	SE
+Hålshult	o	56.3415	13.1059	Tåssjö, Ängelholms kommun	SE
+Hålsjön	o	59.8194	17.2299	Nysätra, Enköpings kommun	SE
+Hålsjöängen	o	59.0645	12.5551	Edsleskog, Åmåls kommun	SE
+Hålskogen	o	58.1240	12.4874	Erska, Alingsås kommun	SE
+Hålsköp	o	58.7531	15.5094	Hällestad, Finspångs kommun	SE
+Hålsköpetorp	o	58.7542	15.5045	Hällestad, Finspångs kommun	SE
+Hålsmossen	o	59.0286	16.3410	Sköldinge, Katrineholms kommun	SE
+Hålstaviken	o	59.1375	14.0156	Visnums-Kil, Kristinehamns kommun	SE
+Hålstorp	o	58.7932	16.4609	Björkvik, Katrineholms kommun	SE
+Hålstorp	o	58.9084	16.9726	Lid, Nyköpings kommun	SE
+Hålstugan	o	58.9132	17.3126	Lästringe, Nyköpings kommun	SE
+Hålstugan	o	64.2922	21.2632	Lövånger, Skellefteå kommun	SE
+Hålsungebyn	o	58.7123	12.4340	Holm, Melleruds kommun	SE
+Hålsänge	o	61.5676	17.0405	Enånger, Hudiksvalls kommun	SE
+Lilla Hals	o	58.1316	11.8114	Långelanda, Orust kommun	SE
+Lilla Hals	o	58.5816	14.8724	Motala kommun	SE
+Norra Hålsbo	o	59.7587	15.9295	Gunnilbo, Skinnskattebergs kommun	SE
+Stora Hals	o	58.1275	11.8075	Långelanda, Orust kommun	SE
+Stora Hals	o	58.5838	14.8871	Motala kommun	SE
+Södra Hälsingborg	o	64.1329	19.5212	Degerfors, Vindelns kommun	SE
+Södra Hålsbo	o	59.7500	15.9667	Skinnskattebergs kommun	SE
+Hals	o	63.0833	8.1333	Tingvoll, Møre og Romsdal	NO
+Hals	o	63.1588	8.1676	Aure, Møre og Romsdal	NO
+Halsa	o	63.0718	8.2509	Heim, Trøndelag fylke	NO
+Halsa	o	66.7432	13.5537	Meløy, Nordland fylke	NO
+Halsanaustan	o	63.0690	8.2284	Heim, Trøndelag fylke	NO
+Halse	o	58.0331	7.4517	Lindesnes, Agder fylke	NO
+Halseby	o	55.3573	11.1939	Slagelse Kommune, Själland	DK
+Halsebø	o	68.6800	16.5528	Harstad, Troms fylke	NO
+Halseid	o	59.4833	5.3833	Haugesund, Rogaland fylke	NO
+Halsen	o	59.0383	10.0700	Larvik, Vestfold fylke	NO
+Halsen	o	61.5642	21.6266	Pori, Satakunta	FI		Halssi
+Halsen	o	65.8000	12.5333	Alstahaug, Nordland fylke	NO
+Halsen	o	68.3500	15.5000	Lødingen, Nordland fylke	NO
+Halsen	o	70.5111	24.0253	Hammerfest, Finnmark fylke	NO
+Halsinperä	o	64.3525	26.3334	Haapavesi-Siikalatva, Norra Österbotten	FI
+Halskov	o	54.8010	12.0731	Guldborgsund Kommune, Själland	DK
+Halslax	o	60.2416	22.6192	Åboland-Turunmaa, Egentliga Finland	FI
+Halsmose	o	55.1659	10.1633	Faaborg-Midtfyn Kommune, Syddanmark	DK
+Halsne	o	59.2167	5.9500	Stavanger, Rogaland fylke	NO
+Halssila	o	62.2433	25.7925	Jyväskylä, Mellersta Finland	FI
+Halssin Leirikeskus	o	60.2411	22.6436	Egentliga Finland	FI
+Halsskov	o	55.3424	11.1333	Slagelse Kommune, Själland	DK
+Halsted	o	54.8492	11.2224	Lolland Kommune, Själland	DK
+Halsted Skovby	o	54.8749	11.2522	Lolland Kommune, Själland	DK
+Halsted Tvede	o	54.8667	11.2470	Lolland Kommune, Själland	DK
+Halsvik	o	60.8500	5.1000	Gulen, Vestland fylke	NO
+Halsøyr	o	62.0036	5.1411	Kinn, Vestland fylke	NO
+Hälsingbacken	o	63.1752	22.2003	Vaasa, Österbotten	FI
+Håls	o	56.9110	10.0093	Ålborg Kommune, Nordjylland	DK
+Hålsund	o	60.2333	5.6000	Bjørnafjorden, Vestland fylke	NO
+Lillhalslax	o	60.2500	22.6500	Turku, Egentliga Finland	FI		Halsniemi
+Øvre Halso	o	60.8422	8.4004	Hemsedal, Buskerud	NO
+Gamla Hålsboviken	v	59.7600	15.9504	Gunnilbo, Skinnskattebergs kommun	SE
+Halsahamn	v	56.2231	12.6927	Jonstorp, Höganäs kommun	SE
+Halsaredd	v	56.2343	12.7047	Höganäs kommun	SE
+Halsaviken	v	62.9781	16.8622	Fors, Ragunda kommun	SE
+Halsebukten	v	58.6226	11.2621	Tanum, Tanums kommun	SE
+Halsefjorden	v	58.1091	11.7609	Norum, Stenungsunds kommun	SE
+Halsefjorden	v	58.1191	11.8350	Ödsmål, Stenungsunds kommun	SE
+Halsefjorden	v	58.1227	11.7856	Långelanda, Orust kommun	SE
+Halsen	v	57.5846	12.7967	Fritsla, Marks kommun	SE
+Halshamnen	v	65.7754	22.6926	Töre, Kalix kommun	SE
+Halshorvekroen	v	56.9221	16.4578	Ålem, Mönsterås kommun	SE
+Halsneviken	v	61.7141	17.2488	Hälsingtuna, Hudiksvalls kommun	SE
+Halsskärgraven	v	63.9496	20.8330	Bygdeå, Robertsfors kommun	SE
+Halsskärssundet	v	65.7262	22.3076	Nederluleå, Luleå kommun	SE
+Halssundet	v	58.1194	16.8403	Gryt, Valdemarsviks kommun	SE
+Halsviken	v	61.5209	17.3891	Hudiksvall, Hudiksvalls kommun	SE
+Halsviken	v	62.7865	18.1400	Nora, Kramfors kommun	SE
+Halsviken	v	62.9285	18.4417	Nordingrå, Kramfors kommun	SE
+Halsviken	v	63.0482	17.4233	Dal, Kramfors kommun	SE
+Halsviken	v	63.8705	20.7651	Bygdeå, Robertsfors kommun	SE
+Halsviken	v	65.9713	22.2209	Råneå, Luleå kommun	SE
+Halsviken	v	66.0012	22.1151	Råneå, Luleå kommun	SE
+Halsöfjärden	v	65.7238	23.4551	Nederkalix, Kalix kommun	SE
+Halsöfjärden	v	65.7247	23.4111	Nederkalix, Kalix kommun	SE
+Halsösundet	v	65.3877	21.6955	Norrfjärden, Piteå kommun	SE
+Hälsan	v	62.1063	17.0261	Gnarp, Nordanstigs kommun	SE
+Hälsasundet	v	61.1052	17.1670	Skog, Söderhamns kommun	SE
+Hälsaviken	v	64.0326	20.8974	Bygdeå, Robertsfors kommun	SE
+Hälsingfjärden	v	60.3048	18.6087	Gräsö, Östhammars kommun	SE
+Hälsinghamnsviken	v	59.6548	18.9196	Blidö, Norrtälje kommun	SE
+Hälsingviken	v	61.1389	15.6485	Rättvik, Rättviks kommun	SE
+Hälskerintausta	v	65.7496	23.6859	Nedertorneå, Haparanda kommun	SE
+Hälsö sund	v	58.0906	11.6109	Stala, Orust kommun	SE
+Hålsjönsviken	v	61.6141	16.9291	Nianfors, Hudiksvalls kommun	SE
+Hålskeppet	v	58.8776	15.3375	Bo, Hallsbergs kommun	SE
+Hålskärs sand	v	57.6569	11.6372	Öckerö kommun	SE
+Hålstaviken	v	59.1400	14.0170	Visnums-Kil, Kristinehamns kommun	SE
+Hålsuddsviken	v	60.6679	14.7532	Leksand, Leksands kommun	SE
+Hålsängesfjärden	v	61.5634	17.1885	Enånger, Hudiksvalls kommun	SE
+Hålsångviken	v	62.8242	18.1815	Nora, Kramfors kommun	SE
+Lilla Halsviken	v	65.7967	23.5564	Nederkalix, Kalix kommun	SE
+Lilla Hälsingen	v	58.0166	12.4283	Långared, Alingsås kommun	SE
+Stora Halsviken	v	65.7986	23.5621	Nederkalix, Kalix kommun	SE
+Västra Halsvik	v	58.8556	18.1039	Utö, Haninge kommun	SE
+Östra Halsvik	v	58.8542	18.1075	Utö, Haninge kommun	SE

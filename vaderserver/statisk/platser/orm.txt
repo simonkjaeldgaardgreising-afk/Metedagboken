@@ -1,0 +1,655 @@
+Ormaryd	T	57.6672	14.8325	Nässjö kommun	SE
+Ormoc	T	11.0064	124.6075	Östra Visayas	PH	238545
+Ormond Beach	T	29.2858	-81.0559	Florida	US	40970
+Ormskirk	T	53.5669	-2.8818	England	GB	24073
+Ormeau	T	-27.7679	153.2428	Queensland	AU	14180
+Ormara Tehsil	T	25.2102	64.6363	Baluchistan	PK	13026	Ormara
+Ormesson-sur-Marne	T	48.7863	2.5447	Île-de-France	FR	9922
+Ormond	T	-37.9040	145.0390	Victoria	AU	8328
+Ormond-by-the-Sea	T	29.3491	-81.0665	Florida	US	7406
+Ormiston	T	-27.5167	153.2500	Queensland	AU	5669
+Ormsby Place	T	53.4986	-113.6417	Alberta	CA	5314
+Ormýlia	T	40.2945	23.5433	Mellersta Makedonien	GR	4227
+Ormidhia	T	34.9918	33.7772	Eparchía Lárnakas	CY	4189
+Ormeniş	T	46.0167	25.5500	Brașov	RO	3325
+Ormes	T	47.9415	1.8182	Centre-Val de Loire	FR	3219
+Ormeau Hills	T	-27.7965	153.2567	Queensland	AU	3095
+Ormesby St Margaret	T	52.6751	1.6885	England	GB	2810
+Ormelle	T	45.7778	12.4243	Veneto	IT	2242
+Ormož	T	46.4121	16.1522	Municipality of Ormož	SI	2174
+Ormiston	T	55.9130	-2.9398	Skottland	GB	2040
+Ormalingen	T	47.4694	7.8725	Basel-Landschaft	CH	1803
+Ormstown	T	45.1334	-73.9992	Quebec	CA	1730
+Les Ormes	T	46.9721	0.6061	New Aquitaine	FR	1537
+Ormosbánya	T	48.3500	20.6500	Borsod-Abaúj-Zemplén	HU	1463
+Ormoy	T	48.5749	2.4521	Île-de-France	FR	1311
+Ormea	T	44.1487	7.9120	Piedmont	IT	1276
+Ormeignies	T	50.5950	3.7518	Vallonien	BE	1119
+Ormanlı	T	41.3938	28.4526	İstanbul	TR	1035
+Ormankadı	T	40.1477	28.4518	Bursa	TR	1029
+Ormoy-la-Rivière	T	48.4050	2.1498	Île-de-France	FR	942
+Órmos Korthíou	T	37.7737	24.9504	South Aegean	GR	903
+Les Ormes-sur-Voulzie	T	48.4636	3.2296	Île-de-France	FR	856
+Orman	T	47.0475	23.8210	Cluj	RO	798
+Orménio	T	41.7205	26.2152	Östra Makedonien och Thrakien	GR	750
+Ormoy	T	47.9532	3.5736	Bourgogne-Franche-Comté	FR	715
+Ormindea	T	46.0536	22.8610	Hunedoara	RO	691
+Órma	T	40.9513	21.9261	Mellersta Makedonien	GR	641
+Ormandalı	T	37.9421	42.4859	Siirt	TR	515
+Ormont	T	50.3262	6.4424	Rheinland-Pfalz	DE	378
+Ormaiztegi	T	43.0434	-2.2567	Baskien	ES
+Ormanlı	T	41.1647	31.6142	Zonguldak	TR
+Ormosh	T	39.9459	71.2609	Batken	KG
+Lill-Ormtjärnen	s	62.3064	13.1369	Hede, Härjedalens kommun	SE
+Lill-Ormtjärnen	s	64.5280	19.8804	Burträsk, Skellefteå kommun	SE
+Lilla Ormahålan	s	58.6293	14.5311	Undenäs, Karlsborgs kommun	SE
+Lilla Ormtjärnen	s	59.3797	12.5967	Långserud, Säffle kommun	SE
+Lilla Ormtjärnen	s	59.3938	12.7160	Stavnäs, Arvika kommun	SE
+Lilla Ormtjärnen	s	59.4882	14.6089	Karlskoga kommun	SE
+Lilla Ormtjärnen	s	59.6756	13.9324	Brattfors, Filipstads kommun	SE
+Lilla Ormtjärnen	s	60.9768	16.3297	Ockelbo kommun	SE
+Norra Ormtjärnen	s	60.1320	15.8269	Norberg, Norbergs kommun	SE
+Norra Ormtjärnen	s	61.4389	15.1245	Ore, Rättviks kommun	SE
+Ormabborrtjärnen	s	62.3444	12.5935	Tännäs, Härjedalens kommun	SE
+Ormabäcken	a	57.2652	12.8098	Älvsered, Falkenbergs kommun	SE
+Ormagyl	s	56.3672	14.9899	Åryd, Karlshamns kommun	SE
+Ormagylet	s	56.2246	14.4425	Näsum, Bromölla kommun	SE
+Ormagöl	s	56.9421	15.6467	Älghult, Uppvidinge kommun	SE
+Ormahålorna	s	58.7649	14.5437	Tived, Laxå kommun	SE
+Ormahålorna	s	58.8178	14.6255	Tived, Laxå kommun	SE
+Orman	a	62.5579	12.6066	Tännäs, Härjedalens kommun	SE
+Orman	s	62.5646	12.6068	Tännäs, Härjedalens kommun	SE
+Ormasjö	s	57.5565	12.6540	Kinna, Marks kommun	SE
+Ormasjön	s	58.7466	14.6475	Tived, Laxå kommun	SE
+Ormasjön	s	59.1766	14.6802	Kvistbro, Lekebergs kommun	SE
+Ormbacktjärnen	s	61.2143	15.4381	Ore, Rättviks kommun	SE
+Ormbäck	a	61.2167	15.6000	Dalarna	SE
+Ormbäcken	a	57.8460	11.8848	Ytterby, Kungälvs kommun	SE
+Ormbäcken	a	59.8324	14.1697	Nordmark, Filipstads kommun	SE
+Ormbäcken	a	60.2449	13.5309	Ekshärad, Hagfors kommun	SE
+Ormbäcken	a	60.3436	14.7458	Floda, Gagnefs kommun	SE
+Ormbäcken	a	60.7790	14.8378	Siljansnäs, Leksands kommun	SE
+Ormbäcken	a	61.2100	15.6532	Rättvik, Rättviks kommun	SE
+Ormbäcken	a	61.7424	13.0797	Särna, Älvdalens kommun	SE
+Ormbäcken	a	64.5197	21.2166	Bureå, Skellefteå kommun	SE
+Ormbäcken	a	65.0839	19.1806	Norsjö kommun	SE
+Ormbäcken	a	66.0529	22.3010	Råneå, Luleå kommun	SE
+Ormdyveln	s	58.9986	12.4342	Fröskog, Åmåls kommun	SE
+Orme å	a	58.4326	11.5709	Brastad, Lysekils kommun	SE
+Ormedyveln	s	58.9841	12.1523	Ärtemark, Bengtsfors kommun	SE
+Ormegöl	s	57.3456	15.9223	Mörlunda, Hultsfreds kommun	SE
+Ormelundstjärnen	s	58.8487	11.6500	Naverstad, Tanums kommun	SE
+Ormelundstjärnet	s	58.7622	11.7039	Naverstad, Tanums kommun	SE
+Ormentjärnen	s	61.9990	14.9792	Ängersjö, Härjedalens kommun	SE
+Ormetjärnen	s	57.6534	12.1802	Råda, Härryda kommun	SE
+Ormetjärnen	s	58.6178	12.2040	Sundals-Ryr, Vänersborgs kommun	SE
+Ormetjärnen	s	58.8057	11.6584	Naverstad, Tanums kommun	SE
+Ormetjärnen	s	59.0540	11.8098	Dals-Ed kommun	SE
+Ormetjärnen	s	59.0740	12.0184	Ärtemark, Bengtsfors kommun	SE
+Ormetjärnen	s	59.1018	11.9270	Nössemark, Dals-Ed kommun	SE
+Ormetjärnen	s	59.5700	12.0601	Karlanda, Årjängs kommun	SE
+Ormetjärnen	s	59.5841	11.8758	Töcksmark, Årjängs kommun	SE
+Ormetjärnen	s	59.6057	12.0087	Östervallskog, Årjängs kommun	SE
+Ormetjärnet	s	59.0358	11.9596	Håbol, Dals-Ed kommun	SE
+Ormetjärnet	s	59.1373	12.3248	Laxarby, Bengtsfors kommun	SE
+Ormetjärnet	s	59.7000	12.0252	Järnskog, Eda kommun	SE
+Ormevatten	s	57.9860	11.9003	Jörlanda, Stenungsunds kommun	SE
+Ormevattnet	s	58.4027	11.8301	Herrestad, Uddevalla kommun	SE
+Ormevattnet	s	58.4087	11.8709	Herrestad, Uddevalla kommun	SE
+Ormfjärden	s	60.8922	17.2057	Hamrånge, Gävle kommun	SE
+Ormflyet	s	59.7603	14.0629	Färnebo, Filipstads kommun	SE
+Ormgropen	s	60.0945	13.9444	Gustav Adolf, Hagfors kommun	SE
+Ormgräsbäcken	a	66.2109	20.7047	Edefors, Bodens kommun	SE
+Ormgöl	s	57.7638	16.1902	Blackstad, Västerviks kommun	SE
+Ormgölen	s	57.9605	15.9858	Hycklinge, Kinda kommun	SE
+Ormgölen	s	58.6709	15.5669	Hällestad, Finspångs kommun	SE
+Ormgölen	s	58.7391	16.3003	Krokek, Norrköpings kommun	SE
+Ormhultsgölen	s	57.1053	13.5570	Kållerstad, Gislaveds kommun	SE
+Ormhälltjärnen	s	62.7097	16.9926	Ljustorp, Timrå kommun	SE
+Ormhålan	s	58.6175	14.4922	Undenäs, Karlsborgs kommun	SE
+Ormhålen	s	65.1732	16.8465	Stensele, Storumans kommun	SE
+Ormhålstjärnen	s	65.1207	20.1128	Jörn, Skellefteå kommun	SE
+Ormiltjärnen	s	60.0232	15.4028	Söderbärke, Smedjebackens kommun	SE
+Ormiltjärnen	s	60.5550	14.6533	Floda, Gagnefs kommun	SE
+Ormiltjärnen	s	60.6525	14.3774	Järna, Vansbro kommun	SE
+Ormiltjärnen	s	60.6608	14.2935	Järna, Vansbro kommun	SE
+Ormingesbäcken	a	62.6804	17.2888	Ljustorp, Timrå kommun	SE
+Ormkrokbäcken	a	60.0589	13.4339	Ekshärad, Hagfors kommun	SE
+Ormkullsflyet	s	60.0468	14.2007	Rämmen, Filipstads kommun	SE
+Ormkälltjärnen	s	61.8849	14.6296	Älvros, Härjedalens kommun	SE
+Ormkärrbäcken	a	59.8669	15.8584	Gunnilbo, Skinnskattebergs kommun	SE
+Ormkärrsbäcken	a	59.8790	15.8437	Gunnilbo, Skinnskattebergs kommun	SE
+Ormlokarna	s	61.8118	13.6187	Lillhärdal, Härjedalens kommun	SE
+Ormloken	s	61.5955	13.5454	Särna, Älvdalens kommun	SE
+Ormlången	s	58.7680	15.8243	Risinge, Finspångs kommun	SE
+Ormmossbäcken	a	59.8352	14.2149	Färnebo, Filipstads kommun	SE
+Ormpussen	s	60.1196	16.7784	Nora, Heby kommun	SE
+Ormpussen	s	60.1948	15.7752	Hedemora kommun	SE
+Ormpussen	s	60.3642	15.4276	Stora Tuna, Borlänge kommun	SE
+Ormputten	s	59.1571	18.0470	Huddinge kommun	SE
+Ormputten	s	59.8690	15.8393	Gunnilbo, Skinnskattebergs kommun	SE
+Ormputten	s	59.8972	15.5266	Skinnskatteberg, Skinnskattebergs kommun	SE
+Ormputten	s	60.2421	15.1951	Ludvika kommun	SE
+Ormräjtika	s	60.0440	13.9755	Gustav Adolf, Hagfors kommun	SE
+Ormselet	a	65.6451	20.3072	Älvsby, Älvsbyns kommun	SE
+Ormsjö	s	57.7498	13.3470	Tvärred, Ulricehamns kommun	SE
+Ormsjöbäcken	a	64.2549	17.9164	Åsele kommun	SE
+Ormsjön	s	57.3591	12.7834	Älekulla, Marks kommun	SE
+Ormsjön	s	58.0878	15.2720	Malexander, Boxholms kommun	SE
+Ormsjön	s	58.4093	13.6465	Eggby, Skara kommun	SE
+Ormsjön	s	58.6199	12.0896	Högsäter, Färgelanda kommun	SE
+Ormsjön	s	58.8685	15.8298	Regna, Finspångs kommun	SE
+Ormsjön	s	58.9208	15.8175	Skedevi, Finspångs kommun	SE
+Ormsjön	s	59.1933	16.4110	Floda, Katrineholms kommun	SE
+Ormsjön	s	60.6065	16.1669	Torsåker, Hofors kommun	SE
+Ormsjön	s	61.8127	14.7735	Hamra, Ljusdals kommun	SE
+Ormsjön	s	64.2679	17.9104	Åsele kommun	SE
+Ormsjön	s	64.3867	16.0323	Dorotea kommun	SE
+Ormsjön	s	64.4135	15.9890	Dorotea kommun	SE
+Ormsjöån	a	64.3150	16.1257	Dorotea kommun	SE
+Ormskärtjärnen	s	61.8248	12.4989	Idre, Älvdalens kommun	SE
+Ormslättbäcken	a	64.2389	19.9721	Degerfors, Vindelns kommun	SE
+Ormslättjärnen	s	64.2456	19.9926	Degerfors, Vindelns kommun	SE
+Ormstjärnen	s	61.4046	14.6657	Orsa kommun	SE
+Ormstjärnsbäcken	a	61.4158	14.6655	Orsa kommun	SE
+Ormstjärnsvasseln	a	61.3696	14.6847	Orsa kommun	SE
+Ormsundet	s	59.4498	17.5726	Låssa, Upplands-Bro kommun	SE
+Ormsvedtjärnen	s	63.0591	15.1634	Sundsjö, Bräcke kommun	SE
+Ormtarmen	s	59.7407	16.0222	Sura, Surahammars kommun	SE
+Ormtjärn	s	59.4167	14.7500	Örebro	SE
+Ormtjärn	s	60.0333	13.9667	Värmland	SE
+Ormtjärn	s	61.4000	14.6667	Dalarna	SE
+Ormtjärnarna	s	59.5080	14.0706	Lungsund, Storfors kommun	SE
+Ormtjärnarna	s	65.0702	21.5384	Hortlax, Piteå kommun	SE
+Ormtjärnbäcken	a	60.9810	16.3343	Ockelbo kommun	SE
+Ormtjärnbäcken	a	64.6224	19.8337	Burträsk, Skellefteå kommun	SE
+Ormtjärnbäcken	a	64.8687	19.1631	Norsjö kommun	SE
+Ormtjärnen	s	57.3217	12.7951	Öxabäck, Marks kommun	SE
+Ormtjärnen	s	59.2737	11.8736	Trankil, Årjängs kommun	SE
+Ormtjärnen	s	59.3093	14.9205	Tysslinge, Örebro kommun	SE
+Ormtjärnen	s	59.3387	14.7057	Karlskoga kommun	SE
+Ormtjärnen	s	59.3933	12.7118	Stavnäs, Arvika kommun	SE
+Ormtjärnen	s	59.3942	14.7896	Viker, Nora kommun	SE
+Ormtjärnen	s	59.4136	14.7599	Viker, Nora kommun	SE
+Ormtjärnen	s	59.4251	12.6934	Stavnäs, Arvika kommun	SE
+Ormtjärnen	s	59.4563	12.3340	Glava, Arvika kommun	SE
+Ormtjärnen	s	59.4593	14.1623	Lungsund, Storfors kommun	SE
+Ormtjärnen	s	59.4892	14.7053	Grythyttan, Hällefors kommun	SE
+Ormtjärnen	s	59.5080	14.8615	Nora kommun	SE
+Ormtjärnen	s	59.5112	14.9063	Nora kommun	SE
+Ormtjärnen	s	59.5159	13.9823	Väse, Karlstads kommun	SE
+Ormtjärnen	s	59.5874	14.3306	Storfors kommun	SE
+Ormtjärnen	s	59.6019	14.2403	Kroppa, Filipstads kommun	SE
+Ormtjärnen	s	59.6437	12.4360	Älgå, Arvika kommun	SE
+Ormtjärnen	s	59.7280	12.9547	Brunskog, Arvika kommun	SE
+Ormtjärnen	s	59.7286	13.6341	Övre Ullerud, Forshaga kommun	SE
+Ormtjärnen	s	59.7311	15.3711	Ramsberg, Lindesbergs kommun	SE
+Ormtjärnen	s	59.7314	15.8875	Gunnilbo, Skinnskattebergs kommun	SE
+Ormtjärnen	s	59.7353	14.6305	Grythyttan, Hällefors kommun	SE
+Ormtjärnen	s	59.7626	14.1862	Färnebo, Filipstads kommun	SE
+Ormtjärnen	s	59.7654	14.8380	Hjulsjö, Hällefors kommun	SE
+Ormtjärnen	s	59.8081	15.4179	Ramsberg, Lindesbergs kommun	SE
+Ormtjärnen	s	59.8387	14.7488	Hjulsjö, Hällefors kommun	SE
+Ormtjärnen	s	59.8429	14.9943	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Ormtjärnen	s	59.8570	14.4860	Hällefors kommun	SE
+Ormtjärnen	s	59.9156	14.9184	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Ormtjärnen	s	59.9735	15.0066	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Ormtjärnen	s	59.9822	14.2851	Gåsborn, Filipstads kommun	SE
+Ormtjärnen	s	60.0083	15.4207	Söderbärke, Smedjebackens kommun	SE
+Ormtjärnen	s	60.0102	13.8346	Gustav Adolf, Hagfors kommun	SE
+Ormtjärnen	s	60.0233	12.9564	Sunne kommun	SE
+Ormtjärnen	s	60.0392	13.9650	Gustav Adolf, Hagfors kommun	SE
+Ormtjärnen	s	60.0411	14.5373	Säfsnäs, Ludvika kommun	SE
+Ormtjärnen	s	60.0467	14.2072	Rämmen, Filipstads kommun	SE
+Ormtjärnen	s	60.1656	15.7165	Söderbärke, Smedjebackens kommun	SE
+Ormtjärnen	s	60.1689	15.5933	Söderbärke, Smedjebackens kommun	SE
+Ormtjärnen	s	60.2175	15.8611	Hedemora kommun	SE
+Ormtjärnen	s	60.2275	14.5310	Säfsnäs, Ludvika kommun	SE
+Ormtjärnen	s	60.2790	12.6193	Östmark, Torsby kommun	SE
+Ormtjärnen	s	60.3492	14.7524	Floda, Gagnefs kommun	SE
+Ormtjärnen	s	60.6083	16.2809	Ovansjö, Sandvikens kommun	SE
+Ormtjärnen	s	60.6717	12.7633	Södra Finnskoga, Torsby kommun	SE
+Ormtjärnen	s	60.8542	16.7862	Ockelbo kommun	SE
+Ormtjärnen	s	60.8939	15.7372	Enviken, Falu kommun	SE
+Ormtjärnen	s	60.8962	16.1975	Svartnäs, Falu kommun	SE
+Ormtjärnen	s	60.9022	12.4780	Norra Finnskoga, Torsby kommun	SE
+Ormtjärnen	s	60.9159	13.9344	Venjan, Mora kommun	SE
+Ormtjärnen	s	60.9818	16.3219	Ockelbo kommun	SE
+Ormtjärnen	s	61.0241	13.1479	Lima, Malung-Sälens kommun	SE
+Ormtjärnen	s	61.1695	16.2065	Bollnäs kommun	SE
+Ormtjärnen	s	61.2444	16.1791	Bollnäs kommun	SE
+Ormtjärnen	s	61.3206	13.6639	Älvdalen, Älvdalens kommun	SE
+Ormtjärnen	s	61.3494	15.5581	Voxna, Ovanåkers kommun	SE
+Ormtjärnen	s	61.4851	15.2381	Voxna, Ovanåkers kommun	SE
+Ormtjärnen	s	61.5099	15.5043	Voxna, Ovanåkers kommun	SE
+Ormtjärnen	s	61.7618	14.7916	Hamra, Ljusdals kommun	SE
+Ormtjärnen	s	61.8638	14.5050	Lillhärdal, Härjedalens kommun	SE
+Ormtjärnen	s	61.9163	16.4283	Bjuråker, Hudiksvalls kommun	SE
+Ormtjärnen	s	61.9354	16.1916	Ljusdal, Ljusdals kommun	SE
+Ormtjärnen	s	61.9771	16.4910	Bjuråker, Hudiksvalls kommun	SE
+Ormtjärnen	s	61.9965	16.1677	Ljusdal, Ljusdals kommun	SE
+Ormtjärnen	s	62.0571	15.4141	Ljusdal, Ljusdals kommun	SE
+Ormtjärnen	s	62.4709	16.7785	Stöde, Sundsvalls kommun	SE
+Ormtjärnen	s	62.5492	16.7627	Sättna, Sundsvalls kommun	SE
+Ormtjärnen	s	63.4220	15.2744	Häggenås, Östersunds kommun	SE
+Ormtjärnen	s	63.6097	17.3707	Anundsjö, Örnsköldsviks kommun	SE
+Ormtjärnen	s	63.9951	16.4268	Bodum, Strömsunds kommun	SE
+Ormtjärnen	s	64.0340	15.4954	Ström, Strömsunds kommun	SE
+Ormtjärnen	s	64.3019	20.2473	Sävar, Umeå kommun	SE
+Ormtjärnen	s	64.6164	19.8397	Burträsk, Skellefteå kommun	SE
+Ormtjärnen	s	64.7209	18.8708	Lycksele kommun	SE
+Ormtjärnen	s	64.7621	18.7189	Lycksele kommun	SE
+Ormtjärnen	s	64.8751	19.1651	Norsjö kommun	SE
+Ormtjärnen	s	64.9238	17.5363	Stensele, Storumans kommun	SE
+Ormtjärnen	s	65.3112	19.8249	Jörn, Skellefteå kommun	SE
+Ormtjärnen	s	65.3787	17.8726	Sorsele kommun	SE
+Ormtjärnen	s	65.3963	20.1303	Piteå kommun	SE
+Ormtjärnen	s	65.6335	19.6333	Arvidsjaur, Arvidsjaurs kommun	SE
+Ormtjärnen	s	65.6631	18.2339	Arjeplog, Arjeplogs kommun	SE
+Ormtjärnen	s	65.6680	22.3580	Nederluleå, Luleå kommun	SE
+Ormtjärnen	s	65.7075	19.2226	Arvidsjaur, Arvidsjaurs kommun	SE
+Ormtjärnen	s	65.7602	19.3085	Arvidsjaur, Arvidsjaurs kommun	SE
+Ormtjärnen	s	66.0069	22.2260	Råneå, Luleå kommun	SE
+Ormtjärnen	s	66.0869	22.0880	Råneå, Luleå kommun	SE
+Ormtjärnen	s	66.2343	19.9609	Jokkmokk, Jokkmokks kommun	SE
+Ormtjärnen	s	66.3426	21.8275	Råneå, Bodens kommun	SE
+Ormtjärnet	s	59.4234	12.4520	Sillerud, Årjängs kommun	SE
+Ormtjärnet	s	60.0055	12.6458	Gunnarskog, Arvika kommun	SE
+Ormtjärnet	s	60.0474	12.5110	Bogen, Arvika kommun	SE
+Ormtjärnet	s	60.6166	12.6962	Södra Finnskoga, Torsby kommun	SE
+Ormtjärnsbäcken	a	59.4219	14.7602	Viker, Nora kommun	SE
+Ormtjärnsbäcken	a	59.4906	14.6947	Grythyttan, Hällefors kommun	SE
+Ormtjärnsbäcken	a	59.4910	14.6167	Karlskoga kommun	SE
+Ormtjärnsbäcken	a	59.5990	14.2447	Kroppa, Filipstads kommun	SE
+Ormtjärnsbäcken	a	59.7309	14.6330	Grythyttan, Hällefors kommun	SE
+Ormtjärnsbäcken	a	59.7310	13.6363	Övre Ullerud, Forshaga kommun	SE
+Ormtjärnsbäcken	a	59.8621	14.4721	Hällefors kommun	SE
+Ormtjärnsbäcken	a	61.4160	15.1294	Ore, Rättviks kommun	SE
+Ormvasslan	a	61.3500	14.6833	Dalarna	SE
+Ormviken	s	65.8135	18.0168	Arjeplog, Arjeplogs kommun	SE
+Ormvågstjärnen	s	63.3943	15.6450	Borgvattnet, Ragunda kommun	SE
+Ormygtjärnen	s	62.0870	14.4405	Sveg, Härjedalens kommun	SE
+Ormängessundet	a	66.2299	22.8275	Överkalix kommun	SE
+Ormödjupet	s	57.6243	16.6543	Västrum, Västerviks kommun	SE
+Ormögat	s	57.7022	12.0742	Partille kommun	SE
+Ormögat	s	59.1007	12.2988	Laxarby, Bengtsfors kommun	SE
+Stor-Ormtjärnen	s	62.2948	13.1417	Hede, Härjedalens kommun	SE
+Stor-Ormtjärnen	s	64.5276	19.8886	Burträsk, Skellefteå kommun	SE
+Stora Ormahålan	s	58.6362	14.5271	Undenäs, Karlsborgs kommun	SE
+Stora Ormtjärnen	s	59.3805	12.5993	Långserud, Säffle kommun	SE
+Stora Ormtjärnen	s	59.4939	14.6126	Karlskoga kommun	SE
+Stora Ormtjärnen	s	59.6713	13.9270	Brattfors, Filipstads kommun	SE
+Södra Ormtjärnen	s	60.1285	15.8271	Norberg, Norbergs kommun	SE
+Södra Ormtjärnen	s	61.4239	15.0947	Ore, Rättviks kommun	SE
+Örmalmen	s	59.6205	15.5584	Fellingsbro, Lindesbergs kommun	SE
+Örmobäcken	a	58.8140	15.1746	Lerbäck, Askersunds kommun	SE
+Örmsjön	s	62.5833	14.7833		SE
+Lake Ormož	s	46.3875	16.1725	Varaždin	HR
+Orma	a	61.7088	8.4241	Lom, Innlandet fylke	NO
+Ormabekken	a	60.2558	5.7907	Bjørnafjorden, Vestland fylke	NO
+Ormadalstjørna	s	60.2496	5.0572	Øygarden, Vestland fylke	NO
+Ormajärvi	s	61.0993	24.9666	Egentliga Tavastland	FI
+Ormançon	a	48.5973	5.4047	Meuse, Grand Est	FR
+Ormartjønn	s	59.0206	7.7811	Bygland, Agder fylke	NO
+Ormatjørna	s	59.5496	5.3172	Sveio, Vestland fylke	NO
+Ormaņkalnu Dīķis	s	56.6997	21.6056	Aizputes pagasts, South Kurzeme Municipality	LV
+Ormbekken	a	61.5066	9.8692	Sør-Fron, Innlandet fylke	NO
+Ormbekken	a	61.5203	12.1407	Trysil, Innlandet fylke	NO
+Ormbekken	a	62.3266	11.3795	Tolga, Innlandet fylke	NO
+Ormbekken	a	62.7472	11.2084	Holtålen, Trøndelag fylke	NO
+Ormbekken	a	63.2903	10.0310	Skaun, Trøndelag fylke	NO
+Ormbekken	a	66.3962	14.2310	Rana, Nordland fylke	NO
+Ormbergsbekken	a	60.3212	12.4241	Kongsvinger, Innlandet fylke	NO
+Ormdalsbekken	a	63.1166	8.5322	Heim, Trøndelag fylke	NO
+Ormebekk	a	58.8481	8.8685	Vegårshei, Agder fylke	NO
+Ormebekk	a	59.2287	9.7811	Siljan, Telemark fylke	NO
+Ormebekken	a	58.3870	7.8640	Vennesla, Agder fylke	NO
+Ormebekken	a	58.8504	7.8681	Bygland, Agder fylke	NO
+Ormebekken	a	59.3201	7.1207	Bykle, Agder fylke	NO
+Ormebekken	a	60.7217	9.3815	Sør-Aurdal, Innlandet fylke	NO
+Ormedalselva	a	62.2509	5.9844	Ørsta, Møre og Romsdal	NO
+Ormeflåen	s	59.9010	10.4246	Bærum, Akershus fylke	NO
+Ormegrovtjønn	s	58.6651	8.2722	Froland, Agder fylke	NO
+Ormehommtjønn	s	58.6649	7.7617	Evje og Hornnes, Agder fylke	NO
+Ormejas Ezers	s	55.9861	27.5791	Krāslava Municipality	LV
+Ormeleinbekken	a	60.5481	9.3869	Flå, Buskerud	NO
+Ormelitjønn	s	58.0837	7.1820	Lindesnes, Agder fylke	NO
+Ormelona	s	58.2715	7.0853	Lyngdal, Agder fylke	NO
+Ormeputten	s	61.0425	9.7066	Etnedal, Innlandet fylke	NO
+Ormeresgrova	a	61.3640	6.1792	Sunnfjord, Vestland fylke	NO
+Ormes	a	48.2500	0.3833	Sarthe, Pays de la Loire	FR
+Ormesanden	a	62.1318	6.5633	Ørsta, Møre og Romsdal	NO
+Ormetjenn	s	58.4033	8.4523	Grimstad, Agder fylke	NO
+Ormetjenn	s	58.4542	8.7476	Arendal, Agder fylke	NO
+Ormetjenn	s	60.6929	10.2053	Søndre Land, Innlandet fylke	NO
+Ormetjern	s	58.9027	11.6116	Halden, Østfold fylke	NO
+Ormetjern	s	59.1131	11.6199	Halden, Østfold fylke	NO
+Ormetjern	s	59.5832	9.5727	Kongsberg, Buskerud	NO
+Ormetjern	s	59.6388	10.0304	Holmestrand, Vestfold fylke	NO
+Ormetjern	s	59.6576	9.4479	Kongsberg, Buskerud	NO
+Ormetjern	s	59.9533	10.2035	Lier, Buskerud	NO
+Ormetjern	s	60.0035	10.3171	Hole, Buskerud	NO
+Ormetjern	s	60.0271	10.8360	Nittedal, Akershus fylke	NO
+Ormetjern	s	60.1399	10.0041	Ringerike, Buskerud	NO
+Ormetjern	s	60.3589	9.4496	Flå, Buskerud	NO
+Ormetjern	s	60.3697	10.2497	Jevnaker, Akershus fylke	NO
+Ormetjern	s	60.4273	9.2474	Flå, Buskerud	NO
+Ormetjern	s	60.5918	9.2372	Nesbyen, Buskerud	NO
+Ormetjerna	s	59.2549	11.5932	Aremark, Østfold fylke	NO
+Ormetjerna	s	59.9043	11.6659	Aurskog-Høland, Akershus fylke	NO
+Ormetjerna	s	60.4420	8.9479	Nore og Uvdal, Buskerud	NO
+Ormetjernet	s	60.4368	9.8915	Ringerike, Buskerud	NO
+Ormetjernet	s	60.7385	9.3286	Sør-Aurdal, Innlandet fylke	NO
+Ormetjerni	s	60.8273	8.7043	Hemsedal, Buskerud	NO
+Ormetjernsbekken	a	60.6902	10.1934	Søndre Land, Innlandet fylke	NO
+Ormetjødn	s	58.1855	6.7846	Farsund, Agder fylke	NO
+Ormetjødn	s	58.3272	6.8047	Kvinesdal, Agder fylke	NO
+Ormetjødn	s	58.4946	6.6074	Flekkefjord, Agder fylke	NO
+Ormetjødn	s	58.5254	7.1774	Hægebostad, Agder fylke	NO
+Ormetjønn	s	58.2440	7.1070	Lyngdal, Agder fylke	NO
+Ormetjønn	s	58.2813	8.3497	Lillesand, Agder fylke	NO
+Ormetjønn	s	58.3494	7.0529	Kvinesdal, Agder fylke	NO
+Ormetjønn	s	58.3998	8.1644	Birkenes, Agder fylke	NO
+Ormetjønn	s	58.5211	7.8808	Iveland, Agder fylke	NO
+Ormetjønn	s	58.6059	7.9660	Evje og Hornnes, Agder fylke	NO
+Ormetjønn	s	58.6148	8.5129	Froland, Agder fylke	NO
+Ormetjønn	s	58.6567	8.1033	Froland, Agder fylke	NO
+Ormetjønn	s	58.6939	6.6703	Sirdal, Agder fylke	NO
+Ormetjønn	s	58.7060	7.3850	Åseral, Agder fylke	NO
+Ormetjønn	s	59.0370	7.4204	Valle, Agder fylke	NO
+Ormetjønn	s	59.2034	9.2303	Nome, Telemark fylke	NO
+Ormetjønn	s	59.2179	9.8485	Siljan, Telemark fylke	NO
+Ormetjønn	s	59.2399	8.5644	Nissedal, Telemark fylke	NO
+Ormetjønn	s	59.5694	7.9825	Vinje, Telemark fylke	NO
+Ormetjønn	s	59.6203	9.0618	Notodden, Telemark fylke	NO
+Ormetjønn	s	59.6310	8.5494	Hjartdal, Telemark fylke	NO
+Ormetjønn	s	59.7766	7.5689	Vinje, Telemark fylke	NO
+Ormetjønn	s	59.9517	7.5456	Vinje, Telemark fylke	NO
+Ormetjønn	s	59.9788	9.4343	Rollag, Buskerud	NO
+Ormetjønnan	s	60.3479	8.2829	Nore og Uvdal, Buskerud	NO
+Ormetjønnbekken	a	58.5388	8.2109	Birkenes, Agder fylke	NO
+Ormetjønnbekken	a	59.2038	9.2195	Nome, Telemark fylke	NO
+Ormetjønnbekken	a	59.3781	8.8878	Midt-Telemark, Telemark fylke	NO
+Ormetjønnbekken	a	59.7690	7.5655	Vinje, Telemark fylke	NO
+Ormetjønnbekken	a	59.9507	7.5890	Vinje, Telemark fylke	NO
+Ormetjønne,store	s	60.3563	8.3041	Nore og Uvdal, Buskerud	NO
+Ormetjørn	s	58.3465	6.4004	Sokndal, Rogaland fylke	NO
+Ormetjørn	s	58.5202	6.2919	Lund, Rogaland fylke	NO
+Ormetjørn	s	58.7588	8.0982	Åmli, Agder fylke	NO
+Ormetjørn	s	58.9732	7.5155	Bygland, Agder fylke	NO
+Ormetjørn	s	59.0369	7.4200	Valle, Agder fylke	NO
+Ormetjørn	s	59.3794	8.8749	Midt-Telemark, Telemark fylke	NO
+Ormetjørn	s	59.5892	9.2840	Notodden, Telemark fylke	NO
+Ormetjørn	s	59.6913	8.7995	Hjartdal, Telemark fylke	NO
+Ormetjørn	s	59.6974	9.2944	Notodden, Telemark fylke	NO
+Ormetjørn	s	59.9042	8.5098	Tinn, Telemark fylke	NO
+Ormetjørn	s	59.9983	8.9329	Tinn, Telemark fylke	NO
+Ormetjørnan	s	59.5149	8.8786	Notodden, Telemark fylke	NO
+Ormetjørnane	s	59.0877	8.4314	Nissedal, Telemark fylke	NO
+Ormetjørnene	s	58.9142	7.1447	Sirdal, Agder fylke	NO
+Ormetjørni	s	59.1047	6.9496	Sirdal, Agder fylke	NO
+Ormevannet	s	59.5866	9.8564	Kongsberg, Buskerud	NO
+Ormevatnet	s	58.2127	6.9231	Lyngdal, Agder fylke	NO
+Ormevatnet	s	59.9070	7.3689	Vinje, Telemark fylke	NO
+Ormevatnet	s	60.5323	9.3331	Nesbyen, Buskerud	NO
+Ormevikkilen	s	58.4840	8.8305	Arendal, Agder fylke	NO
+Ormhauggrova	a	62.0502	6.8062	Stranda, Møre og Romsdal	NO
+Ormhullbekken	a	60.8817	12.0939	Våler, Innlandet fylke	NO
+Ormhøgdtjern	s	60.7554	9.8958	Nordre Land, Innlandet fylke	NO
+Ormianna	s	58.3291	6.9267	Kvinesdal, Agder fylke	NO
+Ormijoki	a	61.1119	24.8544	Hämeenlinna, Egentliga Tavastland	FI
+Orminoja	a	60.5444	27.4108	Kotka-Hamina, Kymmenedalen	FI
+Ormkåsbekken	a	61.6114	11.9262	Trysil, Innlandet fylke	NO
+Ormkåsbekken	a	62.4687	11.7747	Røros, Trøndelag fylke	NO
+Ormlibekken	a	66.3127	13.9119	Rana, Nordland fylke	NO
+Ormlidalsbekken	a	60.0020	11.7108	Aurskog-Høland, Akershus fylke	NO
+Ormlitjørna	s	64.0527	10.2448	Åfjord, Trøndelag fylke	NO
+Ormmyrbekken	a	61.1388	12.3050	Trysil, Innlandet fylke	NO
+Ormos-patak	a	48.3000	20.6500	Borsod-Abaúj-Zemplén	HU
+Ormosdalelva	a	62.1562	5.5423	Vanylven, Møre og Romsdal	NO
+Ormpullen	s	60.8685	9.8360	Nordre Land, Innlandet fylke	NO
+Ormputten	s	60.2195	10.7114	Lunner, Akershus fylke	NO
+Ormrustbekken	a	61.9438	10.9964	Rendalen, Innlandet fylke	NO
+Ormsavatnet	s	59.5159	7.1232	Bykle, Agder fylke	NO
+Ormsetbekken	a	59.9972	8.5535	Tinn, Telemark fylke	NO
+Ormsetdalstjønna	s	63.2667	8.6466	Aure, Møre og Romsdal	NO
+Ormsetlonan	s	63.8881	10.7003	Steinkjer, Trøndelag fylke	NO
+Ormsetvatnet	s	63.2621	8.5847	Aure, Møre og Romsdal	NO
+Ormsetvatnet	s	63.8879	10.6729	Steinkjer, Trøndelag fylke	NO
+Ormslettbekken	a	61.5880	9.4520	Nord-Fron, Innlandet fylke	NO
+Ormslitjønn	s	58.8074	7.7269	Bygland, Agder fylke	NO
+Ormslitjørni	s	58.7417	7.7276	Bygland, Agder fylke	NO
+Ormslivatn	s	58.7368	7.7375	Bygland, Agder fylke	NO
+Ormslåttjenn	s	58.8092	8.6821	Vegårshei, Agder fylke	NO
+Ormstadtjennet	s	60.0621	11.2858	Lillestrøm, Akershus fylke	NO
+Ormstedbekken	a	59.0541	8.9142	Drangedal, Telemark fylke	NO
+Ormstjønn	s	58.6554	8.5234	Froland, Agder fylke	NO
+Ormstjønn	s	58.7332	7.5960	Åseral, Agder fylke	NO
+Ormstjønn	s	60.0305	8.4383	Tinn, Telemark fylke	NO
+Ormstjønnbekken	a	60.0282	8.4386	Tinn, Telemark fylke	NO
+Ormstrandtjønna	s	61.0917	12.5794	Trysil, Innlandet fylke	NO
+Ormsvatnet	s	60.3744	6.6027	Ullensvang, Vestland fylke	NO
+Ormsá	a	65.1131	-21.0932	Nordväst	IS
+Ormsæ	s	58.8553	7.9899	Bygland, Agder fylke	NO
+Ormsætjørn	s	58.9237	7.8000	Bygland, Agder fylke	NO
+Ormtjenn	s	58.7475	8.6769	Vegårshei, Agder fylke	NO
+Ormtjenn	s	59.0054	8.8938	Drangedal, Telemark fylke	NO
+Ormtjenn	s	59.0470	9.3317	Drangedal, Telemark fylke	NO
+Ormtjenn	s	59.1922	8.8505	Drangedal, Telemark fylke	NO
+Ormtjenn	s	59.8220	11.8834	Aurskog-Høland, Akershus fylke	NO
+Ormtjenn	s	60.5469	10.2061	Søndre Land, Innlandet fylke	NO
+Ormtjennet	s	60.2910	12.3279	Kongsvinger, Innlandet fylke	NO
+Ormtjennsbekken	a	60.3331	12.4356	Kongsvinger, Innlandet fylke	NO
+Ormtjern	s	58.9265	11.5977	Halden, Østfold fylke	NO
+Ormtjern	s	58.9797	9.1008	Drangedal, Telemark fylke	NO
+Ormtjern	s	59.1271	11.5197	Halden, Østfold fylke	NO
+Ormtjern	s	59.4437	9.9077	Larvik, Vestfold fylke	NO
+Ormtjern	s	59.7822	9.7731	Øvre Eiker, Buskerud	NO
+Ormtjern	s	60.1008	10.5596	Ringerike, Buskerud	NO
+Ormtjern	s	60.3915	11.0902	Hurdal, Akershus fylke	NO
+Ormtjerna	s	58.5653	8.5195	Froland, Agder fylke	NO
+Ormtjerna	s	59.9561	11.6227	Aurskog-Høland, Akershus fylke	NO
+Ormtjernet	s	60.2522	12.1293	Kongsvinger, Innlandet fylke	NO
+Ormtjernet	s	60.3385	12.4225	Kongsvinger, Innlandet fylke	NO
+Ormtjernet	s	60.4490	10.5021	Gran, Innlandet fylke	NO
+Ormtjernet	s	60.5575	11.5301	Stange, Innlandet fylke	NO
+Ormtjernet	s	60.8518	12.2556	Åsnes, Innlandet fylke	NO
+Ormtjernet,austre	s	60.6018	11.0237	Østre Toten, Innlandet fylke	NO
+Ormtjønn	s	58.4135	7.0858	Kvinesdal, Agder fylke	NO
+Ormtjønn	s	59.5321	9.1339	Notodden, Telemark fylke	NO
+Ormtjønna	s	63.0102	9.2517	Rindal, Trøndelag fylke	NO
+Ormtjønnbekken	a	60.3501	8.3548	Nore og Uvdal, Buskerud	NO
+Ormtjørn	s	58.8549	8.6094	Åmli, Agder fylke	NO
+Ormtjørn	s	59.2034	9.0028	Drangedal, Telemark fylke	NO
+Ormtjørn	s	59.2889	9.4331	Skien, Telemark fylke	NO
+Ormtjørn	s	59.3154	9.5302	Skien, Telemark fylke	NO
+Ormtjørn	s	59.3601	9.2968	Midt-Telemark, Telemark fylke	NO
+Ormtjørna	s	63.6336	9.7163	Orkland, Trøndelag fylke	NO
+Ormtjørna	s	64.2339	11.7116	Steinkjer, Trøndelag fylke	NO
+Ormtjørnbekken	a	61.1801	9.8454	Gausdal, Innlandet fylke	NO
+Ormtjørnet	s	61.1821	9.8298	Gausdal, Innlandet fylke	NO
+Ormtjørni	s	60.5290	6.6355	Voss, Vestland fylke	NO
+Ormtjørnin	s	64.5419	11.9038	Overhalla, Trøndelag fylke	NO
+Ormtotjenn	s	59.1296	9.0051	Drangedal, Telemark fylke	NO
+Ormträsk	s	60.1159	23.3731	Nyland	FI		Kärmelampi
+Ormträsk	s	60.1756	24.2633	Nyland	FI
+Ormträsket	s	60.2706	25.3096	Helsinki sub-region, Nyland	FI
+Ormtärnan	s	60.4831	25.8051	Porvoo, Nyland	FI		Käärmejärvi
+Ormurtjønn	s	59.5615	9.3648	Notodden, Telemark fylke	NO
+Ormutusjøen	s	61.9982	11.7138	Engerdal, Innlandet fylke	NO
+Ormvann	s	58.8255	9.3244	Kragerø, Telemark fylke	NO
+Ormvatn	s	58.9639	8.7137	Nissedal, Telemark fylke	NO
+Ormvatnet	s	58.4385	7.5038	Lindesnes, Agder fylke	NO
+Ormvatnet	s	69.7884	21.7885	Kvænangen, Troms fylke	NO
+Ormán Réma	a	41.0333	24.8667		GR
+Ormänginlampi	s	62.0335	21.6999	Suupohja, Södra Österbotten	FI
+Ormåsbekken	a	61.4184	12.1908	Trysil, Innlandet fylke	NO
+Ormåstjørn	s	59.7330	7.7440	Vinje, Telemark fylke	NO
+Ormöbrunnen	s	63.2816	22.0950	Vaasa, Österbotten	FI
+Órmos Agíou Dimitríou	s	36.7296	24.3940	Nomós Kykládon, South Aegean	GR
+Ørmekula	s	60.8627	9.3854	Nord-Aurdal, Innlandet fylke	NO
+Ørmeputten	s	60.8479	9.6640	Etnedal, Innlandet fylke	NO
+Ørmerkesvatnet	s	60.0947	6.3408	Kvinnherad, Vestland fylke	NO
+Ørmetjednet	s	60.9023	9.3540	Nord-Aurdal, Innlandet fylke	NO
+Ørmtjenn	s	58.9996	9.1821	Drangedal, Telemark fylke	NO
+Ørmåsbekken	a	62.7825	11.4131	Holtålen, Trøndelag fylke	NO
+Øvre Ormtjenn	s	59.2064	8.9978	Drangedal, Telemark fylke	NO
+Lilla Ormaslätten	o	58.0344	13.6870	Yllestad, Falköpings kommun	SE
+Lilla Ormåsa	o	57.7811	13.1068	Rångedala, Borås kommun	SE
+Lilla Örmjält	o	58.6250	11.5426	Svarteborg, Munkedals kommun	SE
+Nedre Ormestorp	o	58.3860	16.5617	Skällvik, Söderköpings kommun	SE
+Ormafloerna	o	56.0918	13.7711	Brönnestad, Hässleholms kommun	SE
+Ormakulla	o	56.5376	14.0918	Stenbrohult, Älmhults kommun	SE
+Ormaliden	o	57.3262	15.3811	Stenberga, Vetlanda kommun	SE
+Ormansbyn	o	59.0603	12.1552	Ärtemark, Bengtsfors kommun	SE
+Ormanäs	o	55.9146	13.4772	Munkarp, Höörs kommun	SE
+Ormanäs	o	57.5548	15.3466	Bellö, Eksjö kommun	SE
+Ormaröd	o	55.8413	13.6053	Lyby, Hörby kommun	SE
+Ormaskog	o	57.4690	15.1285	Skede, Vetlanda kommun	SE
+Ormastorp	o	55.8219	13.8305	Östra Sallerup, Hörby kommun	SE
+Ormastorp	o	55.9729	12.9034	Ottarp, Helsingborg kommun	SE
+Ormastorp	o	56.1303	12.8558	Västra Broby, Åstorps kommun	SE
+Ormastorpshult	o	56.2537	15.3695	Hjortsberga, Ronneby kommun	SE
+Ormbacka	o	59.4031	17.8350	Järfälla kommun	SE
+Ormbacken	o	58.9920	17.8258	Sorunda, Nynäshamns kommun	SE
+Ormberg	o	60.1200	12.7918	Fryksände, Torsby kommun	SE
+Ormberg	o	61.8149	16.8176	Norrbo, Hudiksvalls kommun	SE
+Ormberget	o	58.7542	17.3831	Bälinge, Nyköpings kommun	SE
+Ormberget	o	59.6079	16.5191	Västerås kommun	SE
+Ormberget	o	59.7715	14.1550	Färnebo, Filipstads kommun	SE
+Ormdal	o	58.4397	11.5235	Bro, Lysekils kommun	SE
+Ormdal	o	58.6545	16.8424	Tunaberg, Nyköpings kommun	SE
+Ormdalen	o	59.8909	16.2857	Fläckebo, Sala kommun	SE
+Ormebacken	o	58.3704	14.0370	Värsås, Skövde kommun	SE
+Ormebråten	o	58.1826	14.0424	Agnetorp, Tidaholms kommun	SE
+Ormedalen	o	58.8056	13.2374	Eskilsäter, Säffle kommun	SE
+Ormelund	o	58.8517	11.6518	Naverstad, Tanums kommun	SE
+Ormen	o	57.7485	13.9694	Angerdshestra, Jönköpings kommun	SE
+Ormentorp	o	57.9905	12.7784	Siene, Vårgårda kommun	SE
+Ormenäs	o	57.9602	14.4163	Ölmstad, Jönköpings kommun	SE
+Ormenäset	o	59.8378	11.9787	Skillingmark, Eda kommun	SE
+Ormerud	o	58.9819	12.6258	Tösse, Åmåls kommun	SE
+Ormeryd	o	59.9757	17.9726	Stavby, Uppsala kommun	SE
+Ormesberga	o	57.0248	14.7159	Ormesberga, Växjö kommun	SE
+Ormesberga	o	57.0401	14.7307	Ormesberga, Växjö kommun	SE
+Ormeshaga	o	56.7530	15.1442	Hovmantorp, Lessebo kommun	SE
+Ormesik	o	58.2359	12.6280	Främmestad, Essunga kommun	SE
+Ormesta	o	59.0775	15.0348	Hardemo, Kumla kommun	SE
+Ormesta	o	59.2544	15.2752	Örebro kommun	SE
+Ormestad	o	58.3592	11.6118	Skredsvik, Uddevalla kommun	SE
+Ormestad	o	58.5785	16.5320	Östra Husby, Norrköpings kommun	SE
+Ormestorp	o	57.3269	14.6056	Stockaryd, Sävsjö kommun	SE
+Ormestorp	o	57.5232	15.8971	Vena, Hultsfreds kommun	SE
+Ormestorp	o	57.5911	14.4551	Malmbäck, Nässjö kommun	SE
+Ormestorp	o	57.8952	14.9411	Marbäck, Aneby kommun	SE
+Ormestorp	o	57.9157	13.5200	Blidsberg, Ulricehamns kommun	SE
+Ormestorp	o	57.9601	14.4046	Ölmstad, Jönköpings kommun	SE
+Ormestorp	o	58.1506	13.9586	Baltak, Tidaholms kommun	SE
+Ormestorp	o	58.3874	16.5414	Skällvik, Söderköpings kommun	SE
+Ormestorp	o	58.3887	16.5805	Skällvik, Söderköpings kommun	SE
+Ormgården	o	59.4382	14.4557	Bjurtjärn, Storfors kommun	SE
+Ormgården	o	59.4952	18.1528	Östra Ryd, Österåkers kommun	SE
+Ormhagen	o	59.6142	17.2206	Boglösa, Enköpings kommun	SE
+Ormhagen	o	60.4975	15.7873	Vika, Falu kommun	SE
+Ormholmen	o	58.9447	16.8850	Årdala, Flens kommun	SE
+Ormhult	o	56.6470	13.4184	Vrå, Ljungby kommun	SE
+Ormhult	o	59.0267	15.1503	Hallsberg, Hallsbergs kommun	SE
+Ormhäll	o	58.7865	16.7009	Stigtomta, Nyköpings kommun	SE
+Ormhäll	o	59.5069	16.5769	Rytterne, Västerås kommun	SE
+Ormhögen	o	59.1429	11.8575	Nössemark, Dals-Ed kommun	SE
+Ormhöjden	o	60.1529	12.5965	Lekvattnet, Torsby kommun	SE
+Orminge	o	59.3287	18.2545	Boo, Nacka kommun	SE
+Ormkojan	o	61.8752	13.0648	Idre, Älvdalens kommun	SE
+Ormkärr	o	59.2608	18.0043	Stockholm, Stockholms kommun	SE
+Ormkärret	o	59.3854	15.2371	Axberg, Örebro kommun	SE
+Ormkärret	o	59.8656	15.8562	Gunnilbo, Skinnskattebergs kommun	SE
+Ormlidfallet	o	60.2665	13.3448	Norra Ny, Torsby kommun	SE
+Ormnäset	o	60.0451	15.5078	Söderbärke, Smedjebackens kommun	SE
+Ormo	o	57.8444	11.8952	Ytterby, Kungälvs kommun	SE
+Ormsjöbodarna	o	64.4406	15.8299	Dorotea kommun	SE
+Ormsjökojan	o	61.8114	14.7744	Hamra, Ljusdals kommun	SE
+Ormsjötorp	o	58.0891	15.2490	Malexander, Boxholms kommun	SE
+Ormskogstorp	o	58.6689	14.1498	Fägre, Töreboda kommun	SE
+Ormsta	o	59.1101	18.1434	Västerhaninge, Haninge kommun	SE
+Ormsta	o	59.1167	17.1333	Gnesta kommun	SE
+Ormsta	o	59.5467	18.0912	Vallentuna kommun	SE
+Ormstaborg	o	59.1137	18.1457	Västerhaninge, Haninge kommun	SE
+Ormstalund	o	59.5381	18.1044	Vallentuna kommun	SE
+Ormstenstorp	o	59.4716	15.0475	Kil, Örebro kommun	SE
+Ormstorp	o	56.9003	16.1917	Ryssby, Kalmar kommun	SE
+Ormsätter	o	58.5066	16.8159	Jonsberg, Norrköpings kommun	SE
+Ormtjärnshöjden	o	60.0054	12.6547	Gunnarskog, Arvika kommun	SE
+Ormtorp	o	60.0884	12.8272	Gräsmark, Sunne kommun	SE
+Ormudden	o	59.4533	17.5782	Låssa, Upplands-Bro kommun	SE
+Ormudden	o	59.5409	18.4706	Österåker, Österåkers kommun	SE
+Ormvik	o	65.8070	18.0279	Arjeplog, Arjeplogs kommun	SE
+Ormängen	o	59.6373	12.3254	Älgå, Arvika kommun	SE
+Ormängen	o	59.8769	16.4649	Kila, Sala kommun	SE
+Ormåker	o	58.8682	17.3154	Bälinge, Nyköpings kommun	SE
+Ormås	o	57.8011	12.5764	Ödenäs, Alingsås kommun	SE
+Ormås	o	57.8306	12.4487	Hemsjö, Alingsås kommun	SE
+Ormås	o	58.7124	14.3061	Undenäs, Karlsborgs kommun	SE
+Ormåsa	o	57.7824	13.0943	Rångedala, Borås kommun	SE
+Ormåsen	o	59.6631	13.0266	Brunskog, Arvika kommun	SE
+Ormöga	o	56.8499	16.8204	Bredsättra, Borgholms kommun	SE
+Ormöga	o	56.9551	16.7730	Alböke, Borgholms kommun	SE
+Ormön	o	60.2656	18.6575	Gräsö, Östhammars kommun	SE
+Stora Ormaslätten	o	58.0398	13.6927	Yllestad, Falköpings kommun	SE
+Stora Ormåsa	o	57.7862	13.1064	Rångedala, Borås kommun	SE
+Stora Örmjält	o	58.6282	11.5267	Kville, Munkedals kommun	SE
+Västra Ormsjö	o	64.4187	16.0187	Dorotea kommun	SE
+Örmatofta	o	55.9886	14.0306	Träne, Kristianstads kommun	SE
+Örmatofta gård	o	55.9885	14.0372	Vä, Kristianstads kommun	SE
+Örminge	o	58.3918	15.7978	Bankekind, Linköpings kommun	SE
+Örminge	o	58.5454	16.4968	Kuddby, Norrköpings kommun	SE
+Örmjält	o	58.7394	11.6101	Naverstad, Tanums kommun	SE
+Örmon	o	58.8126	15.4166	Bo, Motala kommun	SE
+Örmölla	o	55.4108	13.5768	Skivarp, Skurups kommun	SE
+Östra Ormsjö	o	64.3936	16.0802	Dorotea kommun	SE
+Övre Ormestorp	o	58.3866	16.5548	Skällvik, Söderköpings kommun	SE
+Övre Örminge	o	58.3853	15.7884	Bankekind, Linköpings kommun	SE
+Ormslev	o	56.1251	10.0626	Aarhus Kommune, Mittjylland	DK	357
+Ormavik	o	60.3881	5.0522	Øygarden, Vestland fylke	NO
+Ormelet	o	59.1063	10.4162	Færder, Vestfold fylke	NO
+Ormer	o	59.0667	9.7333	Porsgrunn, Telemark fylke	NO
+Ormeslev	o	55.3494	11.2442	Slagelse Kommune, Själland	DK
+Ormestad	o	58.0667	7.7333	Kristiansand, Agder fylke	NO
+Ormestad	o	59.1122	10.2512	Sandefjord, Vestfold fylke	NO
+Ormhaugen	o	63.2500	10.1500	Skaun, Trøndelag fylke	NO
+Ormheim	o	62.3500	8.0500	Rauma, Møre og Romsdal	NO
+Ormstoft	o	54.9366	9.8044	Sønderborg Kommune, Syddanmark	DK
+Ormstrup	o	56.3283	9.6462	Viborg Kommune, Mittjylland	DK
+Ormsætra	o	60.8885	11.1963	Hamar, Innlandet fylke	NO
+Ormtjørnsætra	o	61.1843	9.8207	Gausdal, Innlandet fylke	NO
+Ørmelen	o	63.7919	11.4638	Verdal, Trøndelag fylke	NO
+Ørmen	o	59.3059	10.8886	Fredrikstad, Østfold fylke	NO
+Orma sund	v	56.5589	14.9950	Tingsås, Tingsryds kommun	SE
+Ormaggan	v	64.0333	18.7582	Bjurholm, Bjurholms kommun	SE
+Ormebågen	v	59.0614	11.1725	Hogdal, Strömstads kommun	SE
+Ormeviken	v	58.4734	12.6090	Vänersnäs, Vänersborgs kommun	SE
+Ormhammarsviken	v	58.5721	13.1774	Sunnersberg, Lidköpings kommun	SE
+Ormklevet	v	59.2533	18.7450	Djurö, Värmdö kommun	SE
+Ormkärrsviken	v	59.8616	15.8695	Gunnilbo, Skinnskattebergs kommun	SE
+Ormkärrsviken	v	60.2098	15.6575	Söderbärke, Smedjebackens kommun	SE
+Ormnäsviken	v	59.5983	12.9520	Brunskog, Arvika kommun	SE
+Ormsand	v	61.5370	17.3979	Hudiksvall, Hudiksvalls kommun	SE
+Ormsjöforsen	v	64.3352	16.1109	Dorotea kommun	SE
+Ormskärsfladen	v	59.0805	18.6263	Nämdö, Värmdö kommun	SE
+Ormskärsfladen	v	59.1708	18.7570	Nämdö, Värmdö kommun	SE
+Ormskärsfladen	v	59.4696	19.2777	Möja, Värmdö kommun	SE
+Ormskärsströmmen	v	59.1699	18.7463	Nämdö, Värmdö kommun	SE
+Ormstensviken	v	59.4505	15.0159	Kil, Örebro kommun	SE
+Ormsundet	v	59.4506	17.5829	Låssa, Upplands-Bro kommun	SE
+Ormtjärnsviken	v	59.8414	14.9903	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Ormtorpviken	v	59.6787	14.4731	Grythyttan, Hällefors kommun	SE
+Ormvik	v	59.2039	18.7581	Nämdö, Värmdö kommun	SE
+Ormvik	v	61.4192	13.2621	Älvdalen, Älvdalens kommun	SE
+Ormviken	v	58.9788	16.7315	Forssa, Flens kommun	SE
+Ormviken	v	59.7602	19.0822	Rådmansö, Norrtälje kommun	SE
+Ormviken	v	61.9530	17.4903	Jättendal, Nordanstigs kommun	SE
+Ormviken	v	64.4789	19.7082	Degerfors, Vindelns kommun	SE
+Ormviken	v	65.8156	18.0182	Arjeplog, Arjeplogs kommun	SE
+Ormåsviken	v	59.6602	13.0282	Brunskog, Arvika kommun	SE
+Ormödjupet	v	57.6220	16.6600	Västrum, Västerviks kommun	SE
+Ormösundet	v	60.1466	18.5411	Edebo, Norrtälje kommun	SE
+Ormöviken	v	58.4534	13.6825	Öglunda, Skara kommun	SE

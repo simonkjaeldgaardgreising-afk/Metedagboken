@@ -1,0 +1,204 @@
+Björndalsbäcken	a	58.9039	12.0566	Dals-Ed kommun	SE
+Björndalsbäcken	a	59.0120	12.3216	Laxarby, Bengtsfors kommun	SE
+Björndalsbäcken	a	59.4792	12.7961	Stavnäs, Arvika kommun	SE
+Björndalsbäcken	a	59.9512	13.5687	Norra Råda, Hagfors kommun	SE
+Björndalsbäcken	a	62.3614	16.4662	Stöde, Sundsvalls kommun	SE
+Björndalsbäcken	a	62.7675	16.4439	Holm, Sundsvalls kommun	SE
+Björndalsbäcken	a	62.8926	17.6301	Gudmundrå, Kramfors kommun	SE
+Björndalsbäcken	a	63.4090	12.6661	Åre kommun	SE
+Björndalsbäcken	a	63.6086	18.6969	Björna, Örnsköldsviks kommun	SE
+Björndalsbäcken	a	63.6703	18.8210	Trehörningsjö, Örnsköldsviks kommun	SE
+Björndalsbäcken	a	64.6954	15.1429	Frostviken, Strömsunds kommun	SE
+Björndalsbäcken	a	65.4442	15.6785	Tärna, Storumans kommun	SE
+Björndalssjön	s	59.6039	18.4231	Riala, Norrtälje kommun	SE
+Björndalstjärnen	s	59.5806	13.0971	Boda, Kils kommun	SE
+Björndalstjärnen	s	59.8678	13.9608	Färnebo, Filipstads kommun	SE
+Björndalstjärnet	s	58.8998	12.0672	Dals-Ed kommun	SE
+Björndammen	a	60.3880	14.2040	Järna, Vansbro kommun	SE
+Björndammen	s	57.7292	12.1107	Partille kommun	SE
+Björndammen	s	58.8958	14.4952	Finnerödja, Laxå kommun	SE
+Björndolpan	s	59.3479	12.5900	Långserud, Säffle kommun	SE
+Björndyveln	s	58.8490	12.3653	Tisselskog, Bengtsfors kommun	SE
+Björndåvan	s	62.1390	17.2132	Gnarp, Nordanstigs kommun	SE
+Bjørndala	a	60.9668	6.1789	Vik, Vestland fylke	NO
+Bjørndalbekken	a	59.9968	9.3241	Rollag, Buskerud	NO
+Bjørndalbekken	a	65.4361	14.0062	Hattfjelldal, Nordland fylke	NO
+Bjørndals-åa	a	59.4903	9.2645	Midt-Telemark, Telemark fylke	NO
+Bjørndalsbekken	a	58.4389	8.0961	Iveland, Agder fylke	NO
+Bjørndalsbekken	a	58.5106	7.5744	Evje og Hornnes, Agder fylke	NO
+Bjørndalsbekken	a	58.6715	8.0824	Froland, Agder fylke	NO
+Bjørndalsbekken	a	58.6741	7.7781	Evje og Hornnes, Agder fylke	NO
+Bjørndalsbekken	a	58.7354	8.3855	Åmli, Agder fylke	NO
+Bjørndalsbekken	a	58.7599	7.8685	Bygland, Agder fylke	NO
+Bjørndalsbekken	a	58.9364	7.8212	Bygland, Agder fylke	NO
+Bjørndalsbekken	a	59.0347	7.5178	Valle, Agder fylke	NO
+Bjørndalsbekken	a	59.4584	9.2786	Midt-Telemark, Telemark fylke	NO
+Bjørndalsbekken	a	59.5607	9.5928	Kongsberg, Buskerud	NO
+Bjørndalsbekken	a	59.6921	9.4368	Kongsberg, Buskerud	NO
+Bjørndalsbekken	a	59.7214	8.8822	Hjartdal, Telemark fylke	NO
+Bjørndalsbekken	a	59.8321	8.5901	Hjartdal, Telemark fylke	NO
+Bjørndalsbekken	a	59.8488	11.2594	Lillestrøm, Akershus fylke	NO
+Bjørndalsbekken	a	59.8654	6.4124	Etne, Vestland fylke	NO
+Bjørndalsbekken	a	59.9907	9.6321	Sigdal, Buskerud	NO
+Bjørndalsbekken	a	60.2156	11.4348	Nes, Akershus fylke	NO
+Bjørndalsbekken	a	60.5542	6.7544	Voss, Vestland fylke	NO
+Bjørndalsbekken	a	60.9892	10.9463	Ringsaker, Innlandet fylke	NO
+Bjørndalsbekken	a	61.7144	9.5159	Sel, Innlandet fylke	NO
+Bjørndalsbekken	a	62.8095	10.4060	Midtre Gauldal, Trøndelag fylke	NO
+Bjørndalsbekken	a	62.8693	7.3212	Hustadvika, Møre og Romsdal	NO
+Bjørndalsbekken	a	62.9966	11.0618	Holtålen, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.1312	10.9781	Selbu, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.1813	11.0901	Selbu, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.2254	10.4159	Melhus, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.4104	9.0202	Heim, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.4966	11.3994	Stjørdal, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.5027	11.0453	Stjørdal, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.5348	10.1015	Indre Fosen, Trøndelag fylke	NO
+Bjørndalsbekken	a	63.7885	11.5825	Verdal, Trøndelag fylke	NO
+Bjørndalsbekken	a	64.1577	11.5799	Steinkjer, Trøndelag fylke	NO
+Bjørndalsbekken	a	64.2973	10.5571	Osen, Trøndelag fylke	NO
+Bjørndalsbekken	a	64.4975	11.4897	Namsos, Trøndelag fylke	NO
+Bjørndalsbekken	a	65.2325	12.6761	Bindal, Nordland fylke	NO
+Bjørndalsbekken	a	65.7349	13.9365	Hattfjelldal, Nordland fylke	NO
+Bjørndalsbekken	a	68.6808	15.7485	Sortland, Nordland fylke	NO
+Bjørndalsbekken	a	69.8817	22.9773	Alta, Finnmark fylke	NO
+Bjørndalsdammen	s	63.1097	9.6719	Orkland, Trøndelag fylke	NO
+Bjørndalsdammene	s	59.2333	10.9485	Fredrikstad, Østfold fylke	NO
+Bjørndalsdiket	a	67.3374	15.3189	Fauske, Nordland fylke	NO
+Bjørndalselva	a	61.0409	5.1899	Gulen, Vestland fylke	NO
+Bjørndalselva	a	61.4964	6.2988	Sunnfjord, Vestland fylke	NO
+Bjørndalselva	a	62.2732	6.0162	Ørsta, Møre og Romsdal	NO
+Bjørndalselva	a	62.9649	7.2453	Hustadvika, Møre og Romsdal	NO
+Bjørndalselva	a	63.3536	9.6750	Orkland, Trøndelag fylke	NO
+Bjørndalselva	a	64.7238	11.9444	Namsos, Trøndelag fylke	NO
+Bjørndalselva	a	67.2005	14.7112	Bodø, Nordland fylke	NO
+Bjørndalselva	a	67.3505	15.5149	Fauske, Nordland fylke	NO
+Bjørndalselva	a	68.6575	16.8413	Tjeldsund, Troms fylke	NO
+Bjørndalselva	a	68.8630	17.3172	Ibestad, Troms fylke	NO
+Bjørndalselva	a	69.8171	21.1826	Nordreisa, Troms fylke	NO
+Bjørndalselva	a	70.1328	20.5295	Skjervøy, Troms fylke	NO
+Bjørndalselvi	a	60.5513	5.5561	Osterøy, Vestland fylke	NO
+Bjørndalstjenn	s	58.7647	8.6682	Vegårshei, Agder fylke	NO
+Bjørndalstjenn	s	58.7718	8.7828	Vegårshei, Agder fylke	NO
+Bjørndalstjenn	s	59.7537	11.7689	Aurskog-Høland, Akershus fylke	NO
+Bjørndalstjenna	s	63.1156	10.9876	Selbu, Trøndelag fylke	NO
+Bjørndalstjern	s	59.0336	9.4854	Bamble, Telemark fylke	NO
+Bjørndalstjern	s	59.7557	9.6290	Flesberg, Buskerud	NO
+Bjørndalstjern	s	60.0701	11.6823	Nes, Akershus fylke	NO
+Bjørndalstjernbekken	a	60.0710	11.6966	Nes, Akershus fylke	NO
+Bjørndalstjernet	s	59.0308	11.6688	Halden, Østfold fylke	NO
+Bjørndalstjernet	s	59.1073	9.8301	Porsgrunn, Telemark fylke	NO
+Bjørndalstjernet,øvre	s	60.7459	9.9198	Sør-Aurdal, Innlandet fylke	NO
+Bjørndalstjønn	s	58.1539	7.6897	Lindesnes, Agder fylke	NO
+Bjørndalstjønn	s	58.5927	8.0884	Birkenes, Agder fylke	NO
+Bjørndalstjønna	s	63.0022	11.0536	Holtålen, Trøndelag fylke	NO
+Bjørndalstjørna	s	58.7357	5.8370	Time, Rogaland fylke	NO
+Bjørndalstjørna	s	60.3617	5.2454	Bergen, Vestland fylke	NO
+Bjørndalstjørna	s	60.5591	5.1137	Alver, Vestland fylke	NO
+Bjørndalstjørna	s	63.3603	9.7040	Orkland, Trøndelag fylke	NO
+Bjørndalstjørna	s	65.5217	14.2940	Hattfjelldal, Nordland fylke	NO
+Bjørndalstjørna	s	65.8456	13.0109	Vefsn, Nordland fylke	NO
+Bjørndalstjørna,nordre	s	63.8450	10.3082	Indre Fosen, Trøndelag fylke	NO
+Bjørndalstjørna,s	s	63.8408	10.3095	Indre Fosen, Trøndelag fylke	NO
+Bjørndalstjørnane	s	59.0201	8.1380	Fyresdal, Telemark fylke	NO
+Bjørndalstjørnane	s	61.0247	7.6916	Lærdal, Vestland fylke	NO
+Bjørndalstjørni	s	58.6257	6.4319	Eigersund, Rogaland fylke	NO
+Bjørndalstjørni	s	59.2153	8.5981	Nissedal, Telemark fylke	NO
+Bjørndalstjørni	s	59.8900	8.8673	Tinn, Telemark fylke	NO
+Bjørndalstjørni	s	60.7737	6.7466	Voss, Vestland fylke	NO
+Bjørndalstjørnin	s	59.3008	7.5836	Valle, Agder fylke	NO
+Bjørndalstjørnin	s	64.8194	12.8520	Namsskogan, Trøndelag fylke	NO
+Bjørndalsvannet	s	59.5600	9.5775	Kongsberg, Buskerud	NO
+Bjørndalsvatn	s	58.5047	7.5503	Evje og Hornnes, Agder fylke	NO
+Bjørndalsvatn	s	59.2349	6.6038	Hjelmeland, Rogaland fylke	NO
+Bjørndalsvatnan	s	68.4527	15.4118	Hadsel, Nordland fylke	NO
+Bjørndalsvatnet	s	58.9524	9.5642	Bamble, Telemark fylke	NO
+Bjørndalsvatnet	s	59.3602	6.3875	Hjelmeland, Rogaland fylke	NO
+Bjørndalsvatnet	s	59.8582	5.1917	Bømlo, Vestland fylke	NO
+Bjørndalsvatnet	s	60.3479	5.2503	Bergen, Vestland fylke	NO
+Bjørndalsvatnet	s	60.5578	5.1033	Alver, Vestland fylke	NO
+Bjørndalsvatnet	s	60.6188	5.4243	Alver, Vestland fylke	NO
+Bjørndalsvatnet	s	60.7968	6.8157	Voss, Vestland fylke	NO
+Bjørndalsvatnet	s	61.8071	5.7946	Bremanger, Vestland fylke	NO
+Bjørndalsvatnet	s	61.9868	5.7620	Volda, Møre og Romsdal	NO
+Bjørndalsvatnet	s	62.2676	6.0198	Ørsta, Møre og Romsdal	NO
+Bjørndalsvatnet	s	62.8623	7.3224	Hustadvika, Møre og Romsdal	NO
+Bjørndalsvatnet	s	63.3846	10.8157	Malvik, Trøndelag fylke	NO
+Bjørndalsvatnet	s	64.3000	10.5823	Osen, Trøndelag fylke	NO
+Bjørndalsvatnet	s	67.0763	13.8012	Gildeskål, Nordland fylke	NO
+Bjørndalsvatnet	s	67.2089	14.7653	Bodø, Nordland fylke	NO
+Bjørndalsvatnet	s	68.0682	15.3842	Hamarøy, Nordland fylke	NO
+Bjørndalsvatnet	s	69.5812	18.0962	Tromsø, Troms fylke	NO
+Bjørndalsvatnet	s	70.1684	19.9579	Karlsøy, Troms fylke	NO
+Bjørndalsvatnet,nordre	s	59.5978	6.1392	Etne, Vestland fylke	NO
+Bjørndalsvatnet,s	s	59.5741	6.1389	Vindafjord, Rogaland fylke	NO
+Bjørndalsvatni	s	58.5478	5.8781	Hå, Rogaland fylke	NO
+Bjørndalvatna	s	70.2191	21.6212	Loppa, Finnmark fylke	NO
+Bjørndalvatnet	s	70.1340	20.5180	Skjervøy, Troms fylke	NO
+Bjørndragarvatnet	s	69.1800	17.6424	Senja, Troms fylke	NO
+Bjørndragvatnet	s	66.1726	13.4748	Hemnes, Nordland fylke	NO
+Bjørndøla	a	60.3188	6.4905	Ullensvang, Vestland fylke	NO
+Bjørndøla	a	60.6037	7.0600	Ulvik, Vestland fylke	NO
+Nedre Bjørndalstjernet	s	60.7408	9.9152	Sør-Aurdal, Innlandet fylke	NO
+Björndal	o	57.9866	15.5274	Kisa, Kinda kommun	SE
+Björndal	o	58.8079	17.2285	Tystberga, Nyköpings kommun	SE
+Björndal	o	58.8603	16.3607	Björkvik, Katrineholms kommun	SE
+Björndal	o	59.3414	17.0149	Strängnäs kommun	SE
+Björndal	o	59.3570	17.7342	Sånga, Ekerö kommun	SE
+Björndal	o	59.3740	16.7242	Kjula, Eskilstuna kommun	SE
+Björndal	o	59.6084	18.4205	Riala, Norrtälje kommun	SE
+Björndal	o	60.0045	17.8458	Rasbokil, Uppsala kommun	SE
+Björndalen	o	55.9166	14.0098	Lyngsjö, Kristianstads kommun	SE
+Björndalen	o	56.9237	12.5683	Vinberg, Falkenbergs kommun	SE
+Björndalen	o	58.3010	15.9001	Grebo, Åtvidabergs kommun	SE
+Björndalen	o	58.3070	12.2802	Trollhättan kommun	SE
+Björndalen	o	58.4113	11.6842	Skredsvik, Uddevalla kommun	SE
+Björndalen	o	58.4228	16.0880	Gårdeby, Söderköpings kommun	SE
+Björndalen	o	58.4536	11.9946	Torp, Färgelanda kommun	SE
+Björndalen	o	58.5218	15.9308	Kimstad, Norrköpings kommun	SE
+Björndalen	o	58.5893	11.7219	Hede, Munkedals kommun	SE
+Björndalen	o	58.6038	11.4690	Kville, Tanums kommun	SE
+Björndalen	o	58.6575	11.8418	Sanne, Munkedals kommun	SE
+Björndalen	o	58.7386	16.3647	Krokek, Norrköpings kommun	SE
+Björndalen	o	58.7760	16.0493	Risinge, Finspångs kommun	SE
+Björndalen	o	58.8981	12.3303	Tisselskog, Bengtsfors kommun	SE
+Björndalen	o	58.9052	12.0653	Dals-Ed kommun	SE
+Björndalen	o	59.1705	17.2086	Gåsinge-Dillnäs, Gnesta kommun	SE
+Björndalen	o	59.2252	18.3701	Tyresö kommun	SE
+Björndalen	o	59.4484	17.0179	Aspö, Strängnäs kommun	SE
+Björndalen	o	59.4501	12.8504	Värmskog, Grums kommun	SE
+Björndalen	o	59.4572	14.0240	Ölme, Kristinehamns kommun	SE
+Björndalen	o	59.4742	14.5449	Karlskoga kommun	SE
+Björndalen	o	59.5940	13.4664	Nedre Ullerud, Forshaga kommun	SE
+Björndalen	o	59.7763	18.4504	Skederid, Norrtälje kommun	SE
+Björndalen	o	60.2104	14.6324	Grangärde, Ludvika kommun	SE
+Björndalen	o	64.7995	16.7168	Vilhelmina kommun	SE
+Björndalsbron	o	59.9552	13.5745	Norra Råda, Hagfors kommun	SE
+Björndalsgården	o	66.0109	23.1290	Nederkalix, Kalix kommun	SE
+Björndalsstugan	o	58.0167	16.1831	Dalhem, Västerviks kommun	SE
+Björndalsstugan	o	58.8097	17.2213	Tystberga, Nyköpings kommun	SE
+Björndalsstugan	o	59.1710	17.2062	Gåsinge-Dillnäs, Gnesta kommun	SE
+Björndalsstugan	o	62.1446	15.3672	Ytterhogdal, Härjedalens kommun	SE
+Björndammen	o	57.7295	12.1118	Partille kommun	SE
+Björndammen	o	58.8594	15.3765	Bo, Hallsbergs kommun	SE
+Björndammen	o	59.0844	17.6912	Grödinge, Botkyrka kommun	SE
+Björndammen	o	59.1235	15.9041	Österåker, Vingåkers kommun	SE
+Björndammen	o	59.2063	16.8214	Dunker, Flens kommun	SE
+Lilla Björndal	o	60.0033	17.8396	Rasbokil, Uppsala kommun	SE
+Lilla Björndalen	o	58.1250	12.3128	Upphärad, Trollhättan kommun	SE
+Lilla Björndalen	o	59.3981	14.6058	Karlskoga kommun	SE
+Stora Björndalen	o	58.1318	12.3298	Upphärad, Trollhättan kommun	SE
+Bjørndal	o	56.6234	8.5257	Struer Kommune, Mittjylland	DK
+Bjørndal	o	59.8378	10.8299	Oslo	NO
+Bjørndal	o	60.3578	5.2447	Bergen, Vestland fylke	NO
+Bjørndal	o	60.5583	5.1119	Alver, Vestland fylke	NO
+Bjørndal	o	69.6201	29.9660	Sør-Varanger, Finnmark fylke	NO
+Bjørndalen	o	59.0698	10.0291	Larvik, Vestfold fylke	NO
+Bjørndalen	o	59.9106	10.9186	Lørenskog, Akershus fylke	NO
+Bjørndalen	o	59.9500	9.8333	Modum, Buskerud	NO
+Bjørndalen	o	64.8333	11.4000	Nærøysund, Trøndelag fylke	NO
+Bjørndrup	o	56.8287	8.8315	Morsø Kommune, Nordjylland	DK
+Björndalsviken	v	59.2009	16.8213	Dunker, Flens kommun	SE
+Björndalsviken	v	59.3825	11.9158	Västra Fågelvik, Årjängs kommun	SE
+Björndalsviken	v	59.4414	17.0248	Aspö, Strängnäs kommun	SE
+Björndalsviken	v	63.6191	12.6559	Åre kommun	SE

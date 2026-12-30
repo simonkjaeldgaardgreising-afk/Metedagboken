@@ -1,0 +1,121 @@
+Häljarp	T	55.8506	12.9093	Landskrona kommun	SE	3134
+Haljala	T	59.4336	26.2614	Lääne-Viru län	EE	1233
+Halju-Rautujärvenoja	a	67.9640	22.6408	Karesuando, Kiruna kommun	SE
+Halju-Rautujärvi	s	67.9601	22.6232	Karesuando, Kiruna kommun	SE
+Haljukursu	a	67.9722	22.6805	Karesuando, Kiruna kommun	SE
+Häljabosjön	s	57.3636	13.1047	Håcksvik, Svenljunga kommun	SE
+Häljabosjön	s	57.4175	13.3780	Mossebo, Tranemo kommun	SE
+Häljabäcken	a	57.6267	12.6913	Seglora, Borås kommun	SE
+Häljaredsån	a	57.7531	13.1134	Toarp, Borås kommun	SE
+Häljasjö	s	57.6528	12.7238	Seglora, Borås kommun	SE
+Häljasjön	s	55.6678	13.5436	Vomb, Lunds kommun	SE
+Häljeflobäcken	a	63.1130	16.5067	Ragunda kommun	SE
+Häljekölsbäcken	a	60.8040	13.6989	Malung, Malung-Sälens kommun	SE
+Häljerödsjön	s	58.2684	11.9328	Forshälla, Uddevalla kommun	SE
+Häljsjön	s	63.5833	14.7000	Jämtland	SE
+Häljån	a	63.4167	15.3333	Jämtland	SE
+Lilla Häljasjön	s	57.7026	13.0107	Borås kommun	SE
+Stora Häljasjön	s	57.7034	13.0151	Toarp, Borås kommun	SE
+Haljala Oja	a	59.3853	26.3514	Lääne-Viru län	EE
+Haljebekken	a	60.8127	5.8448	Modalen, Vestland fylke	NO
+Haljevo Kanal	a	45.7686	18.5572		HR
+Haljunoja	a	67.2125	24.6847	Tunturi-Lappi, Lappland	FI
+Háljejávri	s	67.6521	16.1987	Hamarøy, Nordland fylke	NO
+Håljestjødn	s	58.4284	7.2035	Hægebostad, Agder fylke	NO
+Haljersröd	o	58.2708	11.8648	Forshälla, Uddevalla kommun	SE
+Häljabo	o	57.3655	13.1008	Håcksvik, Svenljunga kommun	SE
+Häljabo	o	57.4217	13.3895	Mossebo, Tranemo kommun	SE
+Häljabo	o	57.7167	13.8167	Jönköpings kommun	SE
+Häljabotorp	o	57.4174	13.3909	Mossebo, Tranemo kommun	SE
+Häljagård	o	57.3514	14.7675	Skepperstad, Sävsjö kommun	SE
+Häljagården	o	57.3181	12.4347	Horred, Marks kommun	SE
+Häljagården	o	58.3280	13.6090	Bolum, Falköpings kommun	SE
+Häljakulla	o	57.2055	15.4719	Åseda, Uppvidinge kommun	SE
+Häljakvarnen	o	57.9950	13.5260	Kölaby, Ulricehamns kommun	SE
+Häljalt	o	56.2159	13.3910	Oderljunga, Perstorps kommun	SE
+Häljalt	o	56.2249	13.4376	Oderljunga, Perstorps kommun	SE
+Häljanäs	o	56.5438	15.3738	Älmeboda, Emmaboda kommun	SE
+Häljared	o	57.1394	12.8548	Gällared, Falkenbergs kommun	SE
+Häljared	o	57.7475	13.0988	Toarp, Borås kommun	SE
+Häljared	o	57.9620	13.4653	Humla, Ulricehamns kommun	SE
+Häljareds kvarn	o	57.7514	13.1129	Toarp, Borås kommun	SE
+Häljarem	o	57.2020	13.2288	Burseryd, Gislaveds kommun	SE
+Häljarp	o	56.4206	12.7907	Västra Karup, Båstads kommun	SE
+Häljarp	o	57.1094	13.6109	Kållerstad, Gislaveds kommun	SE
+Häljarp	o	57.6319	15.4470	Ingatorp, Eksjö kommun	SE
+Häljarp	o	58.0257	13.1581	Skölvene, Herrljunga kommun	SE
+Häljarps mölla	o	55.8623	12.9096	Tofta, Landskrona kommun	SE
+Häljarpsgården	o	55.8613	12.9350	Tofta, Landskrona kommun	SE
+Häljarum	o	56.1848	15.8660	Jämjö, Karlskrona kommun	SE
+Häljaryd	o	56.9449	14.9869	Gårdsby, Växjö kommun	SE
+Häljaryd	o	57.7229	14.3176	Rogberga, Jönköpings kommun	SE
+Häljasjö	o	57.7045	13.0186	Toarp, Borås kommun	SE
+Häljaslätt	o	57.5876	12.4885	Sätila, Marks kommun	SE
+Häljatorp	o	58.4935	13.4936	Ledsjö, Götene kommun	SE
+Häljatorp	o	58.4977	13.8937	Frösve, Skövde kommun	SE
+Häljatorp	o	58.6232	14.1028	Fägre, Töreboda kommun	SE
+Häljatorp	o	58.9021	14.1887	Hova, Gullspångs kommun	SE
+Häljeberg	o	63.4074	13.8583	Alsen, Krokoms kommun	SE
+Häljebo	o	58.2552	12.5853	Trökörna, Grästorps kommun	SE
+Häljebo	o	58.6584	11.5784	Mo, Tanums kommun	SE
+Häljebo	o	59.6345	16.4404	Västerås kommun	SE
+Häljeboda	o	59.9656	12.4133	Eda kommun	SE
+Häljebodafors	o	59.9649	12.4120	Eda kommun	SE
+Häljebol	o	58.3667	12.1000	Uddevalla kommun	SE
+Häljebol	o	58.9069	12.3717	Tisselskog, Bengtsfors kommun	SE
+Häljebol	o	59.3666	12.7682	Gillberga, Säffle kommun	SE
+Häljebolsta	o	59.7524	17.4811	Västeråker, Uppsala kommun	SE
+Häljeby	o	59.5686	16.0988	Munktorp, Köpings kommun	SE
+Häljeby	o	59.8252	13.1481	Sunne kommun	SE
+Häljebyn	o	58.5249	12.3300	Brålanda, Vänersborgs kommun	SE
+Häljebyn	o	58.5483	12.2307	Sundals-Ryr, Vänersborgs kommun	SE
+Häljebyn	o	59.3349	12.3349	Sillerud, Årjängs kommun	SE
+Häljebyn	o	59.5293	11.9498	Holmedal, Årjängs kommun	SE
+Häljedal	o	56.5375	15.3963	Långasjö, Emmaboda kommun	SE
+Häljegård	o	59.8228	13.1610	Sunne kommun	SE
+Häljehögen	o	59.2932	12.5647	Långserud, Säffle kommun	SE
+Häljelund	o	59.2259	12.0926	Blomskog, Bengtsfors kommun	SE
+Häljelöt	o	58.2840	16.6542	Ringarum, Valdemarsviks kommun	SE
+Häljelöt	o	58.2936	16.6793	Börrum, Söderköpings kommun	SE
+Häljemon	o	58.4767	13.4368	Skälvum, Götene kommun	SE
+Häljered	o	57.8036	12.1801	Bergum, Göteborgs kommun	SE
+Häljered	o	57.9431	12.1000	Starrkärr, Ale kommun	SE
+Häljerud	o	58.5159	12.4166	Gestad, Vänersborgs kommun	SE
+Häljerud	o	58.6233	12.4789	Grinstad, Melleruds kommun	SE
+Häljerum	o	56.1833	15.8500	Karlskrona kommun	SE
+Häljeröd	o	57.9253	12.0517	Romelanda, Kungälvs kommun	SE
+Häljeröd	o	57.9473	11.9217	Solberga, Kungälvs kommun	SE
+Häljeröd	o	58.1434	12.0265	Hjärtum, Lilla Edets kommun	SE
+Häljeröd	o	58.2682	11.9231	Forshälla, Uddevalla kommun	SE
+Häljeröd	o	58.4667	11.3500	Sotenäs kommun	SE
+Häljes	o	57.1401	12.5320	Rolfstorp, Varbergs kommun	SE
+Häljesgården	o	57.5641	12.4201	Sätila, Marks kommun	SE
+Häljesgården	o	57.9109	13.0160	Molla, Herrljunga kommun	SE
+Häljesgården	o	58.1796	12.8106	Essunga kommun	SE
+Häljesgården	o	58.1882	12.7796	Essunga kommun	SE
+Häljesta	o	59.5623	16.0814	Munktorp, Köpings kommun	SE
+Häljestad	o	58.5780	16.4959	Östra Stenby, Norrköpings kommun	SE
+Häljestena	o	58.4103	12.8250	Täng, Grästorps kommun	SE
+Häljestena	o	58.7089	11.9701	Rännelanda, Färgelanda kommun	SE
+Häljestorp	o	58.4022	14.0839	Tibro kommun	SE
+Häljestorp	o	58.6796	13.1280	Otterstad, Lidköpings kommun	SE
+Häljorp	o	58.4257	15.1260	Vallerstad, Mjölby kommun	SE
+Häljsätra	o	58.7786	17.2452	Tystberga, Nyköpings kommun	SE
+Häljum	o	62.2621	17.3338	Njurunda, Sundsvalls kommun	SE
+Häljumsvallen	o	62.1863	17.4992	Njurunda, Sundsvalls kommun	SE
+Häljåker	o	61.2880	16.5031	Hanebo, Bollnäs kommun	SE
+Häljåsen	o	57.1115	13.6338	Kållerstad, Gislaveds kommun	SE
+Håljuteberget	o	58.3454	11.9345	Uddevalla kommun	SE
+Lilla Häljarp	o	56.1451	12.9058	Ausås, Ängelholms kommun	SE
+Lilla Häljeröd	o	57.9518	11.9328	Solberga, Kungälvs kommun	SE
+Lilla Häljestad	o	58.5848	16.4964	Östra Stenby, Norrköpings kommun	SE
+Norra Häljaröd	o	56.2177	12.7340	Farhult, Höganäs kommun	SE
+Stora Häljarp	o	56.1410	12.8847	Björnekulla, Åstorps kommun	SE
+Södra Häljaröd	o	56.1976	12.7397	Välinge, Helsingborg kommun	SE
+Södra Häljaröd	o	56.2130	12.7486	Farhult, Höganäs kommun	SE
+Västra Häljestad	o	58.5095	16.4227	Kuddby, Norrköpings kommun	SE
+Halhjem	o	60.1487	5.4293	Bjørnafjorden, Vestland fylke	NO		Haljem
+Häljaremsvik	v	57.2014	13.2327	Burseryd, Gislaveds kommun	SE
+Häljebyviken	v	59.5315	11.9574	Holmedal, Årjängs kommun	SE
+Häljelötsviken	v	58.2683	16.7062	Börrum, Söderköpings kommun	SE
+Häljeviken	v	58.4412	12.5628	Vänersnäs, Vänersborgs kommun	SE

@@ -1,0 +1,79 @@
+Garvăn	T	45.3471	28.1619	Tulcea	RO	1429
+Garvagh	T	54.9833	-6.6667	Nordirland	GB	1372
+Garvín	T	39.7198	-5.3468	Extremadura	ES	104
+Garvarbäcken	a	61.6271	16.2881	Undersvik, Bollnäs kommun	SE
+Garvarbäcken	a	65.9580	22.4792	Råneå, Luleå kommun	SE
+Garvarebäcken	a	55.9683	13.2607	Ask, Svalövs kommun	SE
+Garvarebäcken	a	57.0492	15.1622	Granhult, Uppvidinge kommun	SE
+Garvarebäcken	a	58.2601	12.0857	Forshälla, Uddevalla kommun	SE
+Garvarforsen	a	60.3857	17.2447	Söderfors, Tierps kommun	SE
+Garvarforsen	a	65.9585	22.4945	Råneå, Luleå kommun	SE
+Garvartjärnen	s	63.3781	16.7805	Resele, Sollefteå kommun	SE
+Garveribäcken	a	63.2013	14.0369	Hallen, Åre kommun	SE
+Gárvajávrre	s	66.5333	16.9153	Arjeplog, Arjeplogs kommun	SE
+Gárvajåhkå	a	66.5370	16.9804	Arjeplog, Arjeplogs kommun	SE
+Gärveln	s	58.8308	16.4000	Björkvik, Katrineholms kommun	SE
+Gårvallen	a	60.6592	13.8578	Malung, Malung-Sälens kommun	SE
+Gårvasslan	a	62.2028	13.4682	Linsell, Härjedalens kommun	SE
+Gårvattnet	s	58.0045	11.9509	Spekeröd, Stenungsunds kommun	SE
+Gårviktjärnen	s	64.1223	16.4621	Bodum, Strömsunds kommun	SE
+Gårvågen	a	63.8999	15.0589	Ström, Strömsunds kommun	SE
+Garvagh Burn	a	54.7036	-7.6953	Nordirland	GB
+Garvagh Lough	s	54.2506	-7.8861	An Cabhán, Ulster	IE
+Garvajávri	s	68.5277	16.7333	Tjeldsund, Troms fylke	NO
+Garvajåkka	a	69.8000	22.7833	Alta, Finnmark fylke	NO
+Garvanagh Lough	s	54.5528	-8.1217	County Donegal, Ulster	IE
+Garvinjávri	s	70.0799	28.5622	Nesseby, Finnmark fylke	NO
+Gårvajågaš	a	69.3647	25.1022	Karasjok, Finnmark fylke	NO
+Gårvešjavri	s	69.2165	22.6690	Kautokeino, Finnmark fylke	NO
+Gårvešluobbal	s	69.1982	22.6551	Kautokeino, Finnmark fylke	NO
+Loch Garve	s	57.5833	-4.6667	Highland, Skottland	GB
+River Garvogue	a	54.2833	-8.4833	Sligo, Connacht	IE
+Garvarehemmet	o	57.9556	15.1743	Torpa, Ydre kommun	SE
+Garvarestugan	o	56.5199	14.7658	Urshult, Tingsryds kommun	SE
+Garvarestället	o	56.7594	16.0643	Kristvalla, Nybro kommun	SE
+Garvaretorpet	o	57.9737	13.8158	Sandhem, Mullsjö kommun	SE
+Garvars	o	62.7433	14.4414	Berg, Bergs kommun	SE
+Garvars	o	65.7054	21.8165	Nederluleå, Luleå kommun	SE
+Garvars	o	65.9307	22.4303	Råneå, Luleå kommun	SE
+Garvartorp	o	59.5927	14.9539	Nora kommun	SE
+Garveriet	o	58.0675	15.7780	Hägerstad, Kinda kommun	SE
+Garveriet	o	58.5093	11.5734	Svarteborg, Munkedals kommun	SE
+Garveriet	o	60.1543	12.9418	Fryksände, Torsby kommun	SE
+Garverud	o	58.6351	12.3310	Ör, Melleruds kommun	SE
+Garverud	o	58.6389	12.6423	Grinstad, Melleruds kommun	SE
+Garvinnebo	o	56.9837	13.0251	Torup, Hylte kommun	SE
+Garvkroken	o	59.2685	18.3079	Nacka kommun	SE
+Gårvattensbacken	o	58.0027	11.9450	Spekeröd, Stenungsunds kommun	SE
+Gårvik	o	58.4056	11.5968	Brastad, Munkedals kommun	SE
+Gårvik	o	58.7957	11.1699	Lur, Tanums kommun	SE
+Gårva	o	69.3606	25.1408	Karasjok, Finnmark fylke	NO
+Garvarviken	v	64.9081	19.4659	Norsjö kommun	SE
+Garvarviken	v	65.9299	22.4351	Råneå, Luleå kommun	SE
+Gårvik	v	58.0873	11.5512	Tegneby, Orust kommun	SE
+Gårvik	v	59.5664	15.0082	Nora kommun	SE
+Gårvik	v	62.0589	17.4414	Gnarp, Nordanstigs kommun	SE
+Gårviken	v	58.7272	17.2222	Svärta, Nyköpings kommun	SE
+Gårviken	v	59.2125	13.1356	Bro, Säffle kommun	SE
+Gårviken	v	59.3336	11.9427	Blomskog, Årjängs kommun	SE
+Gårviken	v	59.3860	11.9056	Västra Fågelvik, Årjängs kommun	SE
+Gårviken	v	59.5187	13.0384	Grums kommun	SE
+Gårviken	v	59.6373	12.3997	Älgå, Arvika kommun	SE
+Gårviken	v	59.7678	14.2926	Färnebo, Filipstads kommun	SE
+Gårviken	v	59.7932	12.5820	Gunnarskog, Arvika kommun	SE
+Gårviken	v	59.8008	14.3541	Färnebo, Filipstads kommun	SE
+Gårviken	v	59.8420	14.5780	Hällefors kommun	SE
+Gårviken	v	59.8778	12.7256	Gräsmark, Sunne kommun	SE
+Gårviken	v	59.8846	19.0680	Björkö-Arholma, Norrtälje kommun	SE
+Gårviken	v	61.2013	16.9378	Söderala, Söderhamns kommun	SE
+Gårviken	v	63.1791	16.7299	Helgum, Sollefteå kommun	SE
+Gårviken	v	64.1171	16.7957	Dorotea kommun	SE
+Gårviken	v	64.2138	15.1327	Ström, Strömsunds kommun	SE
+Gårviken	v	64.3070	16.1196	Dorotea kommun	SE
+Inre Garviken	v	58.8536	11.1541	Tjärnö, Strömstads kommun	SE
+Lill-Gårvik	v	61.2793	17.2169	Norrala, Söderhamns kommun	SE
+Lilla Gårvik	v	58.4075	11.6143	Foss, Munkedals kommun	SE
+Mellersta Garviken	v	58.8550	11.1585	Tjärnö, Strömstads kommun	SE
+Stor-Gårvik	v	61.2802	17.2260	Norrala, Söderhamns kommun	SE
+Stora Gårvik	v	58.4063	11.6176	Foss, Munkedals kommun	SE
+Yttre Garviken	v	58.8559	11.1593	Tjärnö, Strömstads kommun	SE

@@ -1,0 +1,509 @@
+Ulvängen	T	58.4756	13.9389	Skövde kommun	SE
+Ulvåker	T	58.4719	13.9315	Skövde kommun	SE
+Ulvsby	T	61.4284	21.8710	Satakunta	FI	12345	Ulvila
+Ulverston	T	54.1959	-3.0963	England	GB	11356
+Ulverstone	T	-41.1603	146.1824	Tasmanien	AU	6189
+Ulvenhout	T	51.5491	4.7993	Noord-Brabant	NL	4520
+Ulvik	T	60.5679	6.9165	Vestland fylke	NO	1067
+Lill-Ulvån	a	63.1494	12.3500	Undersåker, Åre kommun	SE
+Lilla Ulvasjön	s	57.3256	12.5469	Istorp, Marks kommun	SE
+Lilla Ulvattnet	s	59.0812	11.8172	Nössemark, Dals-Ed kommun	SE
+Lilla Ulvattnet	s	59.6456	11.9558	Östervallskog, Årjängs kommun	SE
+Lilla Ulvsjön	s	56.3743	14.4989	Kyrkhult, Olofströms kommun	SE
+Lilla Ulvsjön	s	57.2129	12.6731	Källsjö, Falkenbergs kommun	SE
+Lilla Ulvsjön	s	59.4923	12.1913	Silbodal, Årjängs kommun	SE
+Lilla Ulvsjön	s	60.3140	15.3897	Silvberg, Säters kommun	SE
+Lilla Ulvsjön	s	60.3336	15.4053	Silvberg, Säters kommun	SE
+Lilla Ulvtjärnen	s	59.8247	14.1871	Nordmark, Filipstads kommun	SE
+Nedre Ulvatjärnen	s	59.5790	15.0985	Nora kommun	SE
+Nedre Ulvbergstjärnen	s	62.4299	12.9167	Tännäs, Härjedalens kommun	SE
+Stor-Ulvån	a	63.1645	12.3354	Undersåker, Åre kommun	SE
+Stora Ulvaresjö	s	57.3932	12.5318	Surteby-Kattunga, Marks kommun	SE
+Stora Ulvasjön	s	57.3318	12.5500	Öxnevalla, Marks kommun	SE
+Stora Ulvattnet	s	59.1021	11.7866	Nössemark, Dals-Ed kommun	SE
+Stora Ulvattnet	s	59.6424	11.9496	Östervallskog, Årjängs kommun	SE
+Stora Ulvsjön	s	56.3655	14.4946	Kyrkhult, Olofströms kommun	SE
+Stora Ulvsjön	s	57.2140	12.6661	Källsjö, Falkenbergs kommun	SE
+Stora Ulvsjön	s	59.4925	12.2121	Silbodal, Årjängs kommun	SE
+Stora Ulvsjön	s	60.3416	15.4878	Silvberg, Säters kommun	SE
+Stora Ulvtjärnen	s	59.8216	14.1914	Färnebo, Filipstads kommun	SE
+Ulva å	a	60.0276	16.7587	Enåker, Heby kommun	SE
+Ulvabäcken	a	57.3433	13.3751	Sjötofta, Tranemo kommun	SE
+Ulvagöl	s	57.2302	15.0083	Ramkvilla, Vetlanda kommun	SE
+Ulvagölen	s	56.4869	15.3598	Långasjö, Emmaboda kommun	SE
+Ulvagölen	s	57.8085	15.4668	Norra Vi, Ydre kommun	SE
+Ulvan	a	62.4228	12.9781	Hede, Härjedalens kommun	SE
+Ulvan	s	62.4207	12.9746	Hede, Härjedalens kommun	SE
+Ulvan	s	62.4605	12.9029	Tännäs, Härjedalens kommun	SE
+Ulvarbäcken	a	60.7651	13.5488	Malung, Malung-Sälens kommun	SE
+Ulvasbäcken	a	61.1555	15.4266	Ore, Rättviks kommun	SE
+Ulvasen	s	62.1650	15.8939	Ljusdal, Ljusdals kommun	SE
+Ulvasjön	s	56.3286	15.8164	Augerum, Karlskrona kommun	SE
+Ulvasjön	s	56.4288	15.0541	Backaryd, Ronneby kommun	SE
+Ulvasjön	s	56.4593	15.5015	Sillhövda, Karlskrona kommun	SE
+Ulvasjön	s	56.4977	15.3907	Eringsboda, Ronneby kommun	SE
+Ulvasjön	s	57.3466	12.9556	Östra Frölunda, Svenljunga kommun	SE
+Ulvasån	a	62.1498	15.9910	Ljusdal, Ljusdals kommun	SE
+Ulvatjärnen	s	57.8674	12.4573	Hemsjö, Alingsås kommun	SE
+Ulvatjärnen	s	61.4208	16.0725	Alfta, Ovanåkers kommun	SE
+Ulvatjärnen	s	61.5789	16.8338	Enånger, Hudiksvalls kommun	SE
+Ulvattsdyveln	s	59.6500	11.9477	Östervallskog, Årjängs kommun	SE
+Ulvbergssjön	s	60.4091	15.2735	Stora Tuna, Borlänge kommun	SE
+Ulvbergstjärnen	s	59.6878	13.5376	Övre Ullerud, Forshaga kommun	SE
+Ulvbäcken	a	60.2260	13.6903	Ekshärad, Hagfors kommun	SE
+Ulvebogölen	s	57.3114	14.9930	Lannaskede, Vetlanda kommun	SE
+Ulvebäcken	a	57.8555	13.5367	Knätte, Ulricehamns kommun	SE
+Ulvebäcken	a	58.2313	12.5240	Främmestad, Essunga kommun	SE
+Ulven	s	59.8742	12.7458	Gräsmark, Sunne kommun	SE
+Ulveredssjön	s	56.6535	13.2046	Veinge, Laholms kommun	SE
+Ulverudstjärnen	s	59.6098	14.2285	Färnebo, Filipstads kommun	SE
+Ulverudstjärnet	s	59.3781	12.7216	Gillberga, Säffle kommun	SE
+Ulverydsjön	s	58.5408	15.8788	Kimstad, Norrköpings kommun	SE
+Ulvetjärnen	s	59.4288	12.0691	Silbodal, Årjängs kommun	SE
+Ulvevattnet	s	58.8389	11.6700	Naverstad, Tanums kommun	SE
+Ulvhagabäcken	a	57.0367	12.7746	Askome, Falkenbergs kommun	SE
+Ulvhidtjärnet	s	59.9268	12.4132	Eda kommun	SE
+Ulvhietjärnen	s	59.6176	11.9792	Östervallskog, Årjängs kommun	SE
+Ulvhultsån	a	57.4815	14.0117	Byarum, Vaggeryds kommun	SE
+Ulvikssjön	s	62.9650	18.3514	Nordingrå, Kramfors kommun	SE
+Ulvkisbosjön	s	60.3111	16.6147	Österfärnebo, Sandvikens kommun	SE
+Ulvkisboån	a	60.3000	16.7000	Gävleborg	SE
+Ulvramen	s	59.7940	16.0658	Ramnäs, Surahammars kommun	SE
+Ulvsbäck	a	56.3588	14.4971	Kyrkhult, Olofströms kommun	SE
+Ulvsbäck	a	58.2500	12.4833	Västra Götaland	SE
+Ulvsgöl	s	57.3129	16.0711	Kristdala, Oskarshamns kommun	SE
+Ulvshalen	s	56.3386	14.7626	Ringamåla, Karlshamns kommun	SE
+Ulvsjöarna	s	60.2518	12.6555	Östmark, Torsby kommun	SE
+Ulvsjöbäcken	a	62.9034	15.6331	Nyhem, Bräcke kommun	SE
+Ulvsjön	s	56.4136	14.6199	Kyrkhult, Olofströms kommun	SE
+Ulvsjön	s	56.5120	14.8820	Tingsås, Tingsryds kommun	SE
+Ulvsjön	s	58.4933	14.3647	Ransberg, Tibro kommun	SE
+Ulvsjön	s	59.0739	16.7408	Helgesta, Flens kommun	SE
+Ulvsjön	s	59.1723	16.5163	Mellösa, Flens kommun	SE
+Ulvsjön	s	59.1996	16.7291	Dunker, Flens kommun	SE
+Ulvsjön	s	59.2774	18.1633	Nacka kommun	SE
+Ulvsjön	s	59.5198	15.2305	Lindesberg, Lindesbergs kommun	SE
+Ulvsjön	s	59.6137	12.3008	Älgå, Arvika kommun	SE
+Ulvsjön	s	61.6092	14.1736	Mora kommun	SE
+Ulvsjön	s	62.0619	14.5530	Älvros, Härjedalens kommun	SE
+Ulvsjön	s	62.2628	16.3875	Stöde, Sundsvalls kommun	SE
+Ulvsjön	s	62.9047	15.6876	Nyhem, Bräcke kommun	SE
+Ulvsjötjärnen	s	62.9175	15.6739	Nyhem, Bräcke kommun	SE
+Ulvsjöån	a	62.2416	16.5143	Stöde, Sundsvalls kommun	SE
+Ulvsmålagölen	s	57.7925	14.3891	Lekeryd, Jönköpings kommun	SE
+Ulvsnäsabäcken	a	56.7259	13.0492	Enslöv, Halmstads kommun	SE
+Ulvstabäcken	a	61.6946	16.1403	Järvsö, Ljusdals kommun	SE
+Ulvstatjärnen	s	60.8933	16.6619	Ockelbo kommun	SE
+Ulvstorpasjön	s	57.7570	14.0951	Norrahammar, Jönköpings kommun	SE
+Ulvstorpsbäcken	a	58.3224	12.8284	Sparlösa, Vara kommun	SE
+Ulvtjärnen	s	59.5849	14.4388	Kroppa, Filipstads kommun	SE
+Ulvtjärnen	s	59.7112	12.8054	Mangskog, Arvika kommun	SE
+Ulvtjärnen	s	59.7584	14.1877	Färnebo, Filipstads kommun	SE
+Ulvtjärnen	s	61.5984	14.1777	Mora kommun	SE
+Ulvtjärnen	s	61.9816	13.0852	Idre, Älvdalens kommun	SE
+Ulvviksbäcken	a	63.7855	16.8269	Junsele, Sollefteå kommun	SE
+Ulvvikstjärnen	s	63.7743	16.8345	Junsele, Sollefteå kommun	SE
+Ulvvålbäcken	a	60.1661	12.5425	Lekvattnet, Torsby kommun	SE
+Ulvån	a	58.4868	14.3384	Ransberg, Tibro kommun	SE
+Ulvån	a	60.1922	12.6750	Lekvattnet, Torsby kommun	SE
+Ulvåsabäcken	a	58.5386	15.1513	Ekebyborna, Motala kommun	SE
+Ulvåtjärnen	s	63.1508	12.2340	Undersåker, Åre kommun	SE
+Västra Ulvtjärn	s	60.2500	15.6667	Dalarna	SE
+Västra Ulvtjärnen	s	60.2440	15.6801	Säter, Säters kommun	SE
+Västra Ulvtjärnet	s	59.7612	12.0902	Järnskog, Eda kommun	SE
+Östra Ulvtjärn	s	60.2500	15.7333	Dalarna	SE
+Östra Ulvtjärnet	s	59.7622	12.0961	Köla, Eda kommun	SE
+Övre Ulvatjärnen	s	59.5797	15.1017	Nora kommun	SE
+Övre Ulvbergstjärnen	s	62.4346	12.9290	Tännäs, Härjedalens kommun	SE
+Nedre Ulvsnesvatnet	s	63.3490	8.6590	Aure, Møre og Romsdal	NO
+Stora Ulvaskogvatn	s	58.9662	6.1273	Sandnes, Rogaland fylke	NO
+Stora Ulvattnet	s	59.1000	11.7667		NO		Urdevannet
+Ulva	a	61.2918	10.1201	Gausdal, Innlandet fylke	NO
+Ulva	a	61.2943	10.0047	Gausdal, Innlandet fylke	NO
+Ulva	a	61.8416	6.4956	Stryn, Vestland fylke	NO
+Ulva	a	63.3166	10.0501	Skaun, Trøndelag fylke	NO
+Ulva,yt	a	61.7586	6.3372	Gloppen, Vestland fylke	NO
+Ulvangselva	a	66.0658	12.7664	Leirfjord, Nordland fylke	NO
+Ulvannet	s	59.8162	10.0320	Drammen, Buskerud	NO
+Ulvaskardstjørnane	s	60.5645	6.3181	Voss, Vestland fylke	NO
+Ulvaskarstjørna	s	58.8890	5.9807	Sandnes, Rogaland fylke	NO
+Ulvaskogvatna	s	58.9696	6.1201	Strand, Rogaland fylke	NO
+Ulvassbekken	a	62.6799	10.1572	Tynset, Innlandet fylke	NO
+Ulvatjørn	s	58.6358	5.9500	Bjerkreim, Rogaland fylke	NO
+Ulvatjørna	s	59.8014	5.4421	Stord, Vestland fylke	NO
+Ulvatnet	s	60.6238	5.1153	Alver, Vestland fylke	NO
+Ulvavatnet	s	59.3526	5.4215	Tysvær, Rogaland fylke	NO
+Ulvavatnet	s	59.7910	5.2187	Bømlo, Vestland fylke	NO
+Ulvavollstjørna	s	59.5405	6.0095	Vindafjord, Rogaland fylke	NO
+Ulvavollsvatnet	s	59.5280	6.0013	Vindafjord, Rogaland fylke	NO
+Ulvbekken	a	61.6178	11.0680	Stor-Elvdal, Innlandet fylke	NO
+Ulvbergstjernet	s	60.3687	12.0818	Kongsvinger, Innlandet fylke	NO
+Ulvdalselva	a	61.2692	5.4941	Fjaler, Vestland fylke	NO
+Ulvdalsvatnet	s	61.2871	5.4855	Fjaler, Vestland fylke	NO
+Ulvedalsbekken	a	59.5908	11.6830	Marker, Østfold fylke	NO
+Ulvedalsbekken	a	60.0257	11.0181	Lillestrøm, Akershus fylke	NO
+Ulvedalstjern	s	59.2681	11.6125	Aremark, Østfold fylke	NO
+Ulvedalstjern søndre	s	60.0439	11.0175	Gjerdrum, Akershus fylke	NO
+Ulvedalstjernet,nordre	s	60.0466	11.0173	Gjerdrum, Akershus fylke	NO
+Ulvedalstjørnane	s	61.8489	6.4950	Stryn, Vestland fylke	NO
+Ulvedalsvannet	s	69.9318	22.5225	Alta, Finnmark fylke	NO
+Ulvedalsvatna	s	62.1561	6.6903	Ørsta, Møre og Romsdal	NO
+Ulvedalsvatnet	s	60.9574	5.6822	Masfjorden, Vestland fylke	NO
+Ulvedybet	s	57.0833	9.6427	Jammerbugt Kommune, Nordjylland	DK
+Ulvefallet	a	61.9658	5.1330	Kinn, Vestland fylke	NO
+Ulveflågån	s	61.2541	9.9692	Gausdal, Innlandet fylke	NO
+Ulvekultjenn	s	59.7389	11.8916	Aurskog-Høland, Akershus fylke	NO
+Ulvelibekken	a	60.2940	8.1719	Nore og Uvdal, Buskerud	NO
+Ulvelitjenn	s	60.0769	11.7684	Nes, Akershus fylke	NO
+Ulvemyrbekken	a	61.8205	9.0099	Vågå, Innlandet fylke	NO
+Ulventjørna	s	64.1775	11.5062	Steinkjer, Trøndelag fylke	NO
+Ulvenvatnet	s	59.8140	10.3513	Lier, Buskerud	NO
+Ulverudbekken	a	59.7612	10.0841	Drammen, Buskerud	NO
+Ulverudbekken	a	60.0387	11.1297	Lillestrøm, Akershus fylke	NO
+Ulverødtjønna	s	59.1259	10.1056	Larvik, Vestfold fylke	NO
+Ulvesetvatnet	s	60.3182	5.0437	Øygarden, Vestland fylke	NO
+Ulveslåbekken	a	61.5459	10.2074	Ringebu, Innlandet fylke	NO
+Ulvestadelva	a	62.1659	5.9368	Volda, Møre og Romsdal	NO
+Ulvestadvatnet	s	62.5726	6.6691	Ålesund, Møre og Romsdal	NO
+Ulvestuppbekken	a	59.1011	8.4833	Nissedal, Telemark fylke	NO
+Ulvetindvatn	s	70.6439	22.8886	Hammerfest, Finnmark fylke	NO
+Ulvetjennet	s	60.0561	11.9595	Eidskog, Innlandet fylke	NO
+Ulvetjern	s	59.9584	9.5096	Flesberg, Buskerud	NO
+Ulvetjernet	s	69.8138	29.6654	Sør-Varanger, Finnmark fylke	NO
+Ulvetjørn	s	58.7483	5.7500	Time, Rogaland fylke	NO
+Ulvevannet	s	59.6029	11.6732	Marker, Østfold fylke	NO
+Ulvhildvatnet	s	59.2745	8.9302	Nome, Telemark fylke	NO
+Ulvhustjørn nedra	s	58.5061	5.8672	Eigersund, Rogaland fylke	NO
+Ulvikavatnet	s	60.7876	4.9006	Austrheim, Vestland fylke	NO
+Ulvilammit	s	63.9759	30.3562	Kehys-Kainuu, Kajanaland	FI
+Ulvilanluoma	a	62.8574	22.3773	Seinäjoki, Södra Österbotten	FI
+Ulvillelva	a	63.8068	11.7925	Verdal, Trøndelag fylke	NO
+Ulvinbekken	a	60.4796	11.2574	Eidsvoll, Akershus fylke	NO
+Ulvintjern	s	60.4782	11.2662	Eidsvoll, Akershus fylke	NO
+Ulvisbekken	a	61.0438	9.0242	Vestre Slidre, Innlandet fylke	NO
+Ulvomajärvi	s	68.2207	25.1325	Lappland	FI
+Ulvomaoja	a	68.2143	25.1038	Tunturi-Lappi, Lappland	FI
+Ulvotuinen	s	62.6970	24.4655	Järviseutu, Södra Österbotten	FI
+Ulvrøstfloen	s	62.2306	11.8181	Os, Innlandet fylke	NO
+Ulvsjøen	s	61.1849	11.8038	Trysil, Innlandet fylke	NO
+Ulvslykkjeelvi	a	60.9337	9.6102	Etnedal, Innlandet fylke	NO
+Ulvstjenn	s	58.9220	9.0083	Gjerstad, Agder fylke	NO
+Ulvstjenn	s	59.0097	9.1303	Drangedal, Telemark fylke	NO
+Ulvstjern	s	58.8850	9.0878	Gjerstad, Agder fylke	NO
+Ulvstjønn	s	59.9343	9.1456	Tinn, Telemark fylke	NO
+Ulvstjørna	s	58.5291	5.9346	Eigersund, Rogaland fylke	NO
+Ulvstubekken	a	62.9048	10.2830	Midtre Gauldal, Trøndelag fylke	NO
+Ulvsvann	s	59.2466	9.5273	Skien, Telemark fylke	NO
+Ulvsvatn	s	59.2315	7.8326	Fyresdal, Telemark fylke	NO
+Ulvsvatnet	s	59.7902	5.1520	Bømlo, Vestland fylke	NO
+Ulvtjønnan	s	62.1543	10.8512	Tynset, Innlandet fylke	NO
+Ulvtjørn	s	59.2577	7.6472	Valle, Agder fylke	NO
+Ulvtjørna	s	63.2439	10.3652	Melhus, Trøndelag fylke	NO
+Ulvtjørnet	s	61.3261	10.0360	Gausdal, Innlandet fylke	NO
+Ulvtuvtjørn	s	59.2778	6.9956	Bykle, Agder fylke	NO
+Ulvvatnet	s	60.2990	5.5072	Bergen, Vestland fylke	NO
+Ulvvešjohka	a	70.0068	29.1373	Nesseby, Finnmark fylke	NO
+Ulvvågvatnet	s	63.5857	9.1054	Hitra, Trøndelag fylke	NO
+Ulvåa	a	59.9907	11.7454	Aurskog-Høland, Akershus fylke	NO
+Ulvåa	a	60.8500	12.3000	Våler, Innlandet fylke	NO
+Ulvåa	a	62.2833	8.0167	Møre og Romsdal	NO
+Ulvåbekken	a	61.0415	11.8337	Elverum, Innlandet fylke	NO
+Ulvådalsvatnet	s	62.2479	7.8853	Rauma, Møre og Romsdal	NO
+Ulvågbekken	a	63.5889	9.0945	Hitra, Trøndelag fylke	NO
+Ulvågvatnet	s	68.2848	14.9357	Vågan, Nordland fylke	NO
+Ulvåna	a	61.1724	5.8267	Høyanger, Vestland fylke	NO
+Ulvåsbekken	a	62.4317	10.7529	Tolga, Innlandet fylke	NO
+Ulvåstjern	s	59.5140	11.4972	Indre Østfold, Østfold fylke	NO
+Ulvåvatnet	s	59.2119	5.4132	Bokn, Rogaland fylke	NO
+Ulvøyvatnet	s	68.3544	15.0233	Hadsel, Nordland fylke	NO
+Øvre Ulvsnesvatnet	s	63.3440	8.6406	Aure, Møre og Romsdal	NO
+Lilla Ulvafall	o	56.9387	14.9054	Gårdsby, Växjö kommun	SE
+Lilla Ulvarp	o	57.3322	15.5126	Stenberga, Vetlanda kommun	SE
+Lilla Ulveberg	o	57.6768	15.7866	Vimmerby kommun	SE
+Lilla Ulvebo	o	58.3911	16.6552	Skällvik, Söderköpings kommun	SE
+Lilla Ulveryd	o	58.5407	15.8664	Kimstad, Norrköpings kommun	SE
+Lilla Ulvesked	o	58.7373	11.3428	Tanum, Tanums kommun	SE
+Lilla Ulvsättra	o	59.4558	17.8189	Järfälla kommun	SE
+Lilla Ulvvik	o	59.3237	18.3315	Gustavsberg, Värmdö kommun	SE
+Nedre Ulvsjötorp	o	59.8705	12.7519	Gräsmark, Sunne kommun	SE
+Stora Ulvafall	o	56.9444	14.9095	Gårdsby, Växjö kommun	SE
+Stora Ulvarp	o	57.3297	15.5085	Stenberga, Vetlanda kommun	SE
+Stora Ulvebo	o	58.3838	16.6686	Skällvik, Söderköpings kommun	SE
+Stora Ulveryd	o	58.5422	15.8683	Kimstad, Norrköpings kommun	SE
+Stora Ulvesked	o	58.7416	11.3514	Tanum, Tanums kommun	SE
+Stora Ulvgryt	o	59.2436	15.0771	Täby, Örebro kommun	SE
+Stora Ulvsättra	o	59.4579	17.8225	Järfälla kommun	SE
+Stora Ulvvik	o	59.3245	18.3281	Gustavsberg, Värmdö kommun	SE
+Ulva	o	59.2305	17.1079	Åker, Strängnäs kommun	SE
+Ulva	o	59.9145	17.5764	Bälinge, Uppsala kommun	SE
+Ulva	o	61.3648	16.7284	Mo, Söderhamns kommun	SE
+Ulvabo	o	64.4639	18.6270	Lycksele kommun	SE
+Ulvaboda	o	56.3757	14.6265	Kyrkhult, Olofströms kommun	SE
+Ulvabygget	o	56.6356	13.5747	Hinneryd, Markaryds kommun	SE
+Ulvagraven	o	56.8752	14.4148	Blädinge, Alvesta kommun	SE
+Ulvagården	o	56.8268	15.0924	Furuby, Växjö kommun	SE
+Ulvahallarna	o	56.2888	15.8914	Kristianopel, Karlskrona kommun	SE
+Ulvahult	o	56.5949	15.3390	Älmeboda, Tingsryds kommun	SE
+Ulvahult	o	56.7405	15.0626	Nöbbele, Växjö kommun	SE
+Ulvahult	o	57.5109	14.5891	Bringetofta, Nässjö kommun	SE
+Ulvaklev	o	59.9564	16.0087	Västervåla, Fagersta kommun	SE
+Ulvalid	o	57.4594	15.1659	Skede, Vetlanda kommun	SE
+Ulvanstorp	o	57.2784	12.8065	Älvsered, Falkenbergs kommun	SE
+Ulvansvad	o	59.8600	17.2802	Skogs-Tibble, Uppsala kommun	SE
+Ulvared	o	57.8778	13.2211	Grovare, Ulricehamns kommun	SE
+Ulvarp	o	57.9476	13.6738	Fivlered, Falköpings kommun	SE
+Ulvars	o	59.3543	15.3398	Glanshammar, Örebro kommun	SE
+Ulvaryd	o	56.4432	13.6096	Markaryd, Markaryds kommun	SE
+Ulvarås	o	58.0200	12.5297	Långared, Alingsås kommun	SE
+Ulvas	o	61.9756	13.0877	Idre, Älvdalens kommun	SE
+Ulvasjömåla	o	56.3250	15.8244	Augerum, Karlskrona kommun	SE
+Ulvasjömåla	o	56.4273	15.0572	Backaryd, Ronneby kommun	SE
+Ulvaskog	o	56.8109	15.5240	Ekeberga, Lessebo kommun	SE
+Ulvastorp	o	57.9549	13.2544	Alboga, Herrljunga kommun	SE
+Ulvatorp	o	55.5206	13.6430	Villie, Skurups kommun	SE
+Ulvatorp	o	57.2524	12.3617	Sällstorp, Varbergs kommun	SE
+Ulvatorpet	o	56.6387	14.0555	Pjätteryd, Älmhults kommun	SE
+Ulvbacka	o	61.7692	17.0709	Hälsingtuna, Hudiksvalls kommun	SE
+Ulvberg	o	62.2429	17.3726	Njurunda, Sundsvalls kommun	SE
+Ulvberga	o	56.4548	13.8844	Hallaryd, Älmhults kommun	SE
+Ulvberga	o	56.4652	13.8449	Hallaryd, Älmhults kommun	SE
+Ulvbergstad	o	60.2260	13.6795	Ekshärad, Hagfors kommun	SE
+Ulvbergstjärnen	o	59.6876	13.5703	Övre Ullerud, Forshaga kommun	SE
+Ulvdalen	o	58.4055	16.3615	Skönberga, Söderköpings kommun	SE
+Ulvdalen	o	58.5277	15.9299	Kimstad, Norrköpings kommun	SE
+Ulvebacken	o	58.3108	11.5786	Bokenäs, Uddevalla kommun	SE
+Ulveberg	o	57.6779	15.7650	Södra Vi, Vimmerby kommun	SE
+Ulvebo	o	58.3325	16.2157	Östra Ryd, Söderköpings kommun	SE
+Ulvebo	o	58.3893	12.8470	Lavad, Lidköpings kommun	SE
+Ulveboda	o	57.3083	14.9959	Lannaskede, Vetlanda kommun	SE
+Ulvedalen	o	58.5927	13.1598	Sunnersberg, Lidköpings kommun	SE
+Ulvedalen	o	58.6831	13.1791	Otterstad, Lidköpings kommun	SE
+Ulvedsbo	o	60.2031	17.3933	Tierp, Tierps kommun	SE
+Ulvegärde	o	57.8875	11.9552	Ytterby, Kungälvs kommun	SE
+Ulvehed	o	58.2481	12.0162	Forshälla, Uddevalla kommun	SE
+Ulveket	o	58.4216	13.8446	Skövde kommun	SE
+Ulveklåvan	o	58.9918	11.3925	Skee, Strömstads kommun	SE
+Ulvekroken	o	58.5228	13.0641	Råda, Lidköpings kommun	SE
+Ulvekärr	o	58.5109	11.3448	Svenneby, Tanums kommun	SE
+Ulvekärr	o	58.9037	11.2381	Skee, Strömstads kommun	SE
+Ulvemyr	o	58.3672	11.2607	Askum, Sotenäs kommun	SE
+Ulvemyren	o	58.2362	11.4617	Skaftö, Lysekils kommun	SE
+Ulvemyren	o	58.9340	11.3933	Skee, Strömstads kommun	SE
+Ulvenäs	o	59.5610	11.8444	Töcksmark, Årjängs kommun	SE
+Ulvered	o	56.6618	13.1833	Tönnersjö, Halmstads kommun	SE
+Ulvered	o	58.3415	12.1253	Väne-Ryr, Vänersborgs kommun	SE
+Ulverud	o	59.6135	12.2734	Järnskog, Eda kommun	SE
+Ulverås	o	58.3389	11.6352	Skredsvik, Uddevalla kommun	SE
+Ulveröd	o	58.4013	12.0943	Lane-Ryr, Uddevalla kommun	SE
+Ulveskog	o	57.7405	13.4569	Marbäck, Ulricehamns kommun	SE
+Ulvesta	o	58.9889	17.8451	Sorunda, Nynäshamns kommun	SE
+Ulvesta	o	59.7443	17.9598	Husby-Långhundra, Knivsta kommun	SE
+Ulvesta	o	59.8169	17.0937	Österunda, Enköpings kommun	SE
+Ulvesta soldattorp	o	59.7449	17.9841	Husby-Långhundra, Knivsta kommun	SE
+Ulvestad	o	59.4764	12.1699	Silbodal, Årjängs kommun	SE
+Ulvestorp	o	57.4788	13.6976	Öreryd, Gislaveds kommun	SE
+Ulvestorp	o	57.9413	14.0447	Gustav Adolf, Habo kommun	SE
+Ulvestorp	o	58.0489	12.7350	Fullestad, Vårgårda kommun	SE
+Ulvestorp	o	58.1885	13.9536	Tidaholm, Tidaholms kommun	SE
+Ulvesund	o	57.8255	11.8997	Harestad, Göteborgs kommun	SE
+Ulvesund	o	57.8274	11.8625	Harestad, Kungälvs kommun	SE
+Ulvesund	o	58.0567	15.7120	Hägerstad, Kinda kommun	SE
+Ulvesund	o	58.2244	11.8796	Resteröd, Uddevalla kommun	SE
+Ulvetorp	o	58.3044	12.7621	Hyringa, Grästorps kommun	SE
+Ulvetorp	o	58.6102	16.4746	Östra Stenby, Norrköpings kommun	SE
+Ulveviken	o	58.3025	11.6682	Högås, Uddevalla kommun	SE
+Ulveviken	o	59.4967	11.8943	Töcksmark, Årjängs kommun	SE
+Ulvhaga	o	59.7383	17.7118	Alsike, Knivsta kommun	SE
+Ulvhestra	o	57.6209	13.6591	Ölsremma, Tranemo kommun	SE
+Ulvhult	o	56.9282	13.3052	Färgaryd, Hylte kommun	SE
+Ulvhult	o	58.3119	13.4109	Härlunda, Skara kommun	SE
+Ulvhult	o	58.3845	14.3693	Grevbäck, Hjo kommun	SE
+Ulvhult	o	58.5788	15.2455	Kristberg, Motala kommun	SE
+Ulvhäll	o	59.3630	17.0317	Strängnäs kommun	SE
+Ulvhäll	o	59.4122	16.0801	Kung Karl, Kungsörs kommun	SE
+Ulvikarna	o	58.2648	11.6281	Bokenäs, Uddevalla kommun	SE
+Ulviken	o	59.0841	11.8152	Nössemark, Dals-Ed kommun	SE
+Ulviksbotten	o	58.2644	11.6336	Bokenäs, Uddevalla kommun	SE
+Ulvingebo	o	57.9890	15.5422	Kisa, Kinda kommun	SE
+Ulvkisbo	o	60.3095	16.6758	Österfärnebo, Sandvikens kommun	SE
+Ulvklippan	o	59.4187	15.2503	Axberg, Örebro kommun	SE
+Ulvkälla	o	62.0197	14.3324	Sveg, Härjedalens kommun	SE
+Ulvmyrsfallet	o	59.7610	12.8499	Mangskog, Arvika kommun	SE
+Ulvnäs	o	60.3000	18.5000	Uppsala	SE
+Ulvoberg	o	64.7693	17.2383	Vilhelmina kommun	SE
+Ulvriset	o	59.7639	18.4957	Skederid, Norrtälje kommun	SE
+Ulvs	o	56.2344	13.3753	Oderljunga, Perstorps kommun	SE
+Ulvsberg	o	58.2639	15.3833	Gammalkil, Linköpings kommun	SE
+Ulvsberg	o	59.8537	13.1305	Sunne kommun	SE
+Ulvsbo	o	57.0814	12.6717	Okome, Falkenbergs kommun	SE
+Ulvsbo	o	57.4730	13.3823	Tranemo kommun	SE
+Ulvsbo	o	57.8359	14.1535	Bankeryd, Jönköpings kommun	SE
+Ulvsbo	o	58.0527	14.8916	Säby, Tranås kommun	SE
+Ulvsbo	o	58.0869	14.6974	Adelöv, Tranås kommun	SE
+Ulvsbo	o	58.1514	12.2117	Fors, Trollhättan kommun	SE
+Ulvsbo	o	59.9818	16.4996	Sala kommun	SE
+Ulvsbo	o	60.0121	15.7058	Fagersta kommun	SE
+Ulvsbo	o	60.0477	16.8113	Enåker, Heby kommun	SE
+Ulvsbo	o	60.3078	17.7791	Tegelsmora, Tierps kommun	SE
+Ulvsbo	o	60.3203	16.6714	Österfärnebo, Sandvikens kommun	SE
+Ulvsboda	o	56.7586	14.3395	Vislanda, Alvesta kommun	SE
+Ulvsbol	o	58.5394	12.4121	Gestad, Vänersborgs kommun	SE
+Ulvsbol	o	59.2076	12.7075	Kila, Säffle kommun	SE
+Ulvsbomuren	o	59.8070	16.0577	Ramnäs, Surahammars kommun	SE
+Ulvsbomyren	o	59.8102	16.0387	Ramnäs, Surahammars kommun	SE
+Ulvsborg	o	56.6619	16.2294	Dörby, Kalmar kommun	SE
+Ulvsborg	o	57.8285	16.4704	Törnsfall, Västerviks kommun	SE
+Ulvsby	o	59.4667	13.5667	Karlstads kommun	SE
+Ulvsby	o	59.6236	13.3268	Stora Kil, Kils kommun	SE
+Ulvsby	o	59.6407	13.4444	Övre Ullerud, Forshaga kommun	SE
+Ulvsby	o	59.8627	13.1297	Sunne kommun	SE
+Ulvsbyn	o	58.9532	12.1864	Steneby, Bengtsfors kommun	SE
+Ulvsbyn	o	59.4621	13.5670	Alster, Karlstads kommun	SE
+Ulvsbäck	o	56.4828	13.5802	Markaryd, Markaryds kommun	SE
+Ulvsbäck	o	57.4266	12.1159	Hanhals, Kungsbacka kommun	SE
+Ulvsbäcken	o	58.8664	15.0243	Hammar, Askersunds kommun	SE
+Ulvsdal	o	58.0552	16.2068	Överum, Västerviks kommun	SE
+Ulvsdal	o	58.8427	16.4796	Björkvik, Katrineholms kommun	SE
+Ulvseke	o	60.0074	17.4554	Skuttunge, Uppsala kommun	SE
+Ulvsered	o	57.9765	13.4232	Kärråkra, Ulricehamns kommun	SE
+Ulvshagen	o	58.4536	12.9538	Gillstad, Lidköpings kommun	SE
+Ulvshagen	o	59.3024	16.5169	Stenkvista, Eskilstuna kommun	SE
+Ulvshed	o	57.3148	13.0192	Östra Frölunda, Svenljunga kommun	SE
+Ulvshult	o	56.4128	14.4441	Örkened, Osby kommun	SE
+Ulvshult	o	57.3958	13.3153	Ambjörnarp, Tranemo kommun	SE
+Ulvshult	o	57.4993	13.2465	Ullasjö, Svenljunga kommun	SE
+Ulvshuvdane	o	59.6306	12.1517	Järnskog, Eda kommun	SE
+Ulvshyttan	o	60.3062	15.3768	Silvberg, Säters kommun	SE
+Ulvsjö	o	59.3539	13.9410	Ölme, Kristinehamns kommun	SE
+Ulvsjö	o	62.9001	15.6938	Nyhem, Bräcke kommun	SE
+Ulvsjön	o	59.8797	12.7573	Gräsmark, Sunne kommun	SE
+Ulvsjön	o	60.2572	12.6419	Östmark, Torsby kommun	SE
+Ulvsjön	o	61.5958	14.1923	Mora kommun	SE
+Ulvsjön	o	62.2686	16.4676	Stöde, Sundsvalls kommun	SE
+Ulvsliden	o	60.7106	13.4612	Malung, Malung-Sälens kommun	SE
+Ulvslyckan	o	59.6469	14.1781	Färnebo, Filipstads kommun	SE
+Ulvsmåla	o	56.4004	15.0813	Backaryd, Ronneby kommun	SE
+Ulvsmåla	o	56.4869	15.4156	Eringsboda, Ronneby kommun	SE
+Ulvsmålen	o	57.7977	14.3752	Lekeryd, Jönköpings kommun	SE
+Ulvsnäs	o	55.8751	13.2246	Västra Strö, Eslövs kommun	SE
+Ulvsnäs	o	57.1639	14.2174	Voxtorp, Värnamo kommun	SE
+Ulvsnäs	o	57.2694	14.3334	Nydala, Värnamo kommun	SE
+Ulvsnäs	o	57.7365	14.3956	Öggestorp, Jönköpings kommun	SE
+Ulvsnäs	o	60.2981	18.4993	Börstil, Östhammars kommun	SE
+Ulvsrud	o	58.9485	12.3479	Tisselskog, Bengtsfors kommun	SE
+Ulvsryd	o	56.5000	14.9000	Tingsryds kommun	SE
+Ulvsryd	o	56.7467	14.7111	Vederslöv, Växjö kommun	SE
+Ulvsta	o	59.5599	16.2716	Säby, Hallstahammars kommun	SE
+Ulvsta	o	59.7843	16.4440	Haraker, Västerås kommun	SE
+Ulvsta	o	60.8908	16.6550	Ockelbo kommun	SE
+Ulvsta	o	61.6939	16.1487	Järvsö, Ljusdals kommun	SE
+Ulvsta	o	61.7026	17.1131	Idenor, Hudiksvalls kommun	SE
+Ulvsta	o	61.7269	15.8570	Järvsö, Ljusdals kommun	SE
+Ulvsta	o	61.7552	16.1168	Järvsö, Ljusdals kommun	SE
+Ulvsta	o	61.7727	17.0808	Hälsingtuna, Hudiksvalls kommun	SE
+Ulvstack	o	58.6767	12.0243	Högsäter, Färgelanda kommun	SE
+Ulvstops	o	57.9099	12.1187	Starrkärr, Ale kommun	SE
+Ulvstorp	o	57.4840	14.6937	Norra Sandsjö, Nässjö kommun	SE
+Ulvstorp	o	57.5733	14.2796	Ödestugu, Jönköpings kommun	SE
+Ulvstorp	o	57.7581	14.1005	Norrahammar, Jönköpings kommun	SE
+Ulvstorp	o	57.9508	13.0743	Molla, Herrljunga kommun	SE
+Ulvstorp	o	58.1784	12.1937	Fors, Trollhättan kommun	SE
+Ulvstorp	o	58.3186	12.8254	Sparlösa, Vara kommun	SE
+Ulvstorp	o	58.3915	13.7031	Varnhem, Skara kommun	SE
+Ulvstorp	o	58.5617	16.4489	Konungsund, Norrköpings kommun	SE
+Ulvstorp	o	58.6084	14.1537	Ekeskog, Töreboda kommun	SE
+Ulvstorp	o	58.7118	13.9275	Hassle, Mariestads kommun	SE
+Ulvstorp	o	58.8410	16.4774	Björkvik, Katrineholms kommun	SE
+Ulvstorp	o	59.0014	16.4450	Lerbo, Katrineholms kommun	SE
+Ulvstorp	o	59.1011	15.5592	Asker, Örebro kommun	SE
+Ulvstorp	o	59.1774	16.5151	Mellösa, Flens kommun	SE
+Ulvstorp	o	59.6215	13.5580	Nedre Ullerud, Forshaga kommun	SE
+Ulvstorps kvarn	o	57.5620	14.2793	Ödestugu, Jönköpings kommun	SE
+Ulvsund	o	59.0293	16.9143	Helgesta, Flens kommun	SE
+Ulvsunda	o	59.0938	16.5931	Mellösa, Flens kommun	SE
+Ulvsunda	o	59.3433	17.9616	Stockholm, Stockholms kommun	SE
+Ulvsunda industriområde	o	59.3491	17.9634	Stockholm, Stockholms kommun	SE
+Ulvsundet	o	59.1307	17.3732	Vårdinge, Södertälje kommun	SE
+Ulvsvik	o	59.0703	17.7324	Grödinge, Botkyrka kommun	SE
+Ulvsätern	o	62.0605	12.5199	Idre, Älvdalens kommun	SE
+Ulvsätter	o	59.0644	15.0600	Hallsberg, Hallsbergs kommun	SE
+Ulvsätter	o	59.2456	15.0695	Täby, Örebro kommun	SE
+Ulvsåkra	o	56.7111	15.0617	Nöbbele, Växjö kommun	SE
+Ulvsåkraholm	o	56.7140	15.0687	Nöbbele, Växjö kommun	SE
+Ulvtorp	o	60.8124	16.4608	Ockelbo kommun	SE
+Ulvtorpsmark	o	60.8077	16.4657	Ockelbo kommun	SE
+Ulvudden	o	58.9076	13.2164	Eskilsäter, Säffle kommun	SE
+Ulvunga	o	57.8081	13.2511	Södra Ving, Ulricehamns kommun	SE
+Ulvvad	o	57.2095	12.6817	Källsjö, Falkenbergs kommun	SE
+Ulvvik	o	62.6795	17.9018	Säbrå, Härnösands kommun	SE
+Ulvvik	o	62.9397	18.3928	Nordingrå, Kramfors kommun	SE
+Ulvvik	o	63.7911	16.8359	Junsele, Sollefteå kommun	SE
+Ulvviks By	o	62.6833	17.9000	Härnösands kommun	SE
+Ulvviksbodarna	o	62.7693	17.6490	Säbrå, Härnösands kommun	SE
+Ulvviksbodarna	o	62.9377	18.4242	Nordingrå, Kramfors kommun	SE
+Ulvåker	o	58.3140	12.7131	Hyringa, Grästorps kommun	SE
+Ulvås	o	57.3889	13.0297	Holsljunga, Svenljunga kommun	SE
+Ulvåsa	o	58.5534	15.1522	Ekebyborna, Motala kommun	SE
+Ulvåsa	o	59.0609	17.6274	Ytterjärna, Södertälje kommun	SE
+Ulvåsa	o	59.4573	15.4162	Frövi, Lindesbergs kommun	SE
+Ulvåsa	o	59.4790	13.9188	Väse, Karlstads kommun	SE
+Ulvåsen	o	57.3450	12.9509	Östra Frölunda, Svenljunga kommun	SE
+Ulvåsen	o	57.5857	12.8107	Fritsla, Marks kommun	SE
+Ulvåsen	o	57.6648	12.4223	Björketorp, Härryda kommun	SE
+Ulvåtjärn	o	63.1605	12.2415	Undersåker, Åre kommun	SE
+Ulvö	o	56.5833	14.6333	Alvesta kommun	SE
+Ulvöhamn	o	63.0214	18.6495	Nätra, Örnsköldsviks kommun	SE
+Ulvön	o	56.5935	14.6433	Västra Torsås, Alvesta kommun	SE
+Ulvön	o	59.0982	11.7876	Nössemark, Dals-Ed kommun	SE
+Övre Ulvsjön	o	59.8875	12.7567	Gräsmark, Sunne kommun	SE
+Övre Ulvsjötorp	o	59.8700	12.7520	Gräsmark, Sunne kommun	SE
+Ulvajanniemi	o	61.2831	24.0413	Etelä-Pirkanmaa, Birkaland	FI
+Ulvan	o	63.6667	9.0333	Hitra, Trøndelag fylke	NO
+Ulvangen	o	66.0667	12.7500	Leirfjord, Nordland fylke	NO
+Ulvastad	o	61.3000	6.5667	Sogndal, Vestland fylke	NO
+Ulvekula	o	59.3137	10.1720	Sandefjord, Vestfold fylke	NO
+Ulven	o	60.2058	5.4497	Bjørnafjorden, Vestland fylke	NO
+Ulven	o	60.4833	11.2500	Eidsvoll, Akershus fylke	NO
+Ulven	o	60.9833	10.6500	Ringsaker, Innlandet fylke	NO
+Ulven	o	63.8500	11.1333	Inderøy, Trøndelag fylke	NO
+Ulveroa	o	61.0403	10.5576	Ringsaker, Innlandet fylke	NO
+Ulversøy	o	59.8826	5.0979	Bømlo, Vestland fylke	NO
+Ulvestad	o	61.0500	9.0667	Vestre Slidre, Innlandet fylke	NO
+Ulvestad	o	62.1696	5.9311	Volda, Møre og Romsdal	NO
+Ulvevne	o	59.5550	5.5681	Vindafjord, Rogaland fylke	NO
+Ulvi	o	61.3047	22.7824	Lounais-Pirkanmaa, Birkaland	FI
+Ulvik	o	61.2333	5.1833	Hyllestad, Vestland fylke	NO
+Ulvila	o	62.9732	22.4070	Seinäjoki, Södra Österbotten	FI
+Ulvilanmäki	o	63.7930	27.0609	Ylä-Savo, Landskapet Norra Savolax	FI
+Ulvinmyrane	o	60.4660	11.2698	Eidsvoll, Akershus fylke	NO
+Ulvo	o	62.7008	24.4506	Järviseutu, Södra Österbotten	FI
+Ulvsvåg	o	68.1189	15.8713	Hamarøy, Nordland fylke	NO
+Ulvåa	o	61.1940	11.5612	Åmot, Innlandet fylke	NO
+Ulvågen	o	68.2799	14.9321	Vågan, Nordland fylke	NO
+Ulvågrenda	o	61.8365	11.7324	Engerdal, Innlandet fylke	NO
+Ulvøysund	o	58.1137	8.2101	Lillesand, Agder fylke	NO
+Ulvahejviken	v	56.3094	14.8195	Asarum, Karlshamns kommun	SE
+Ulvasund	v	57.8036	12.4528	Hemsjö, Alingsås kommun	SE
+Ulvasundet	v	56.3116	15.3460	Hjortsberga, Ronneby kommun	SE
+Ulvasundet	v	57.7434	12.3769	Lerum, Lerums kommun	SE
+Ulvesund	v	58.0599	15.7042	Västra Eneby, Kinda kommun	SE
+Ulveviken	v	59.4889	11.8854	Holmedal, Årjängs kommun	SE
+Ulvhällsfjärden	v	59.3687	17.0534	Aspö, Strängnäs kommun	SE
+Ulvsbolsviken	v	59.2070	12.7134	Kila, Säffle kommun	SE
+Ulvsjöviken	v	62.2865	16.4577	Stöde, Sundsvalls kommun	SE
+Ulvstigviken	v	58.5438	14.4975	Karlsborg, Karlsborgs kommun	SE
+Ulvsundasjön	v	59.3410	18.0030	Stockholm, Stockholms kommun	SE
+Ulvsundasjön	v	59.3448	17.9838	Solna kommun	SE
+Ulvsundet	v	59.0615	17.6365	Ytterjärna, Södertälje kommun	SE
+Ulvsundet	v	59.1333	17.3741	Turinge, Nykvarns kommun	SE
+Ulvtjärnsviken	v	60.2319	15.6916	Hedemora kommun	SE
+Ulvungsviken	v	57.8040	13.2487	Södra Ving, Ulricehamns kommun	SE
+Ulvviken	v	62.6747	17.9011	Säbrå, Härnösands kommun	SE
+Ulvviken	v	62.9442	18.3789	Nordingrå, Kramfors kommun	SE
+Ulvviken	v	63.7753	16.8553	Junsele, Sollefteå kommun	SE
+Ulvviksviken	v	59.3227	18.3301	Gustavsberg, Värmdö kommun	SE
+Ulvängsviken	v	57.4397	16.1447	Kristdala, Oskarshamns kommun	SE
+Ulvåsaviken	v	57.5859	12.7996	Fritsla, Marks kommun	SE
+Ulvåsaviken	v	58.5516	15.1411	Ekebyborna, Motala kommun	SE
+Ulvösundet	v	63.0160	18.6384	Nätra, Örnsköldsviks kommun	SE
+Ulvövik	v	56.6155	14.7008	Urshult, Tingsryds kommun	SE

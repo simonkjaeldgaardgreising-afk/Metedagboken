@@ -1,0 +1,270 @@
+Skogabysjö	s	56.5341	13.1381	Laholm, Laholms kommun	SE
+Skogabäcken	a	56.2987	13.2811	Örkelljunga kommun	SE
+Skogabäcken	a	57.3967	13.3679	Ambjörnarp, Tranemo kommun	SE
+Skogagölen	s	57.1608	13.0556	Kalv, Svenljunga kommun	SE
+Skogagölen	s	59.0051	15.2763	Svennevad, Hallsbergs kommun	SE
+Skogagölsbäcken	a	59.0116	15.2703	Svennevad, Hallsbergs kommun	SE
+Skogaretjärnet	s	59.4724	11.9290	Holmedal, Årjängs kommun	SE
+Skogasjön	s	57.2008	12.7640	Fagered, Falkenbergs kommun	SE
+Skogasjön	s	57.2996	12.9055	Mjöbäck, Svenljunga kommun	SE
+Skogasjön	s	58.9890	16.2836	Stora Malm, Katrineholms kommun	SE
+Skogasjön	s	59.0253	15.2773	Svennevad, Hallsbergs kommun	SE
+Skogatjärnen	s	57.7516	12.3504	Lerum, Lerums kommun	SE
+Skogaån	a	59.0107	15.2172	Hallsberg, Hallsbergs kommun	SE
+Skogabekken	a	58.6804	6.5017	Bjerkreim, Rogaland fylke	NO
+Skogabekken	a	64.4590	11.9776	Overhalla, Trøndelag fylke	NO
+Skogaelva	a	61.8189	4.9846	Bremanger, Vestland fylke	NO
+Skogaelva	a	62.5476	6.5609	Ålesund, Møre og Romsdal	NO
+Skogaelva	a	62.9221	7.2354	Hustadvika, Møre og Romsdal	NO
+Skogafjellbekken	a	58.6995	6.6093	Bjerkreim, Rogaland fylke	NO
+Skogagrova	a	62.3987	8.0242	Rauma, Møre og Romsdal	NO
+Skogagrova	a	62.8554	7.2013	Hustadvika, Møre og Romsdal	NO
+Skogakselelva	a	69.3913	19.6101	Tromsø, Troms fylke	NO
+Skogasetbekken	a	60.4349	7.1265	Eidfjord, Vestland fylke	NO
+Skogatjerni	s	60.4774	5.1046	Askøy, Vestland fylke	NO
+Skogatjørna	s	58.3879	6.4050	Sokndal, Rogaland fylke	NO
+Skogatjørna	s	58.5900	6.1280	Bjerkreim, Rogaland fylke	NO
+Skogatjørna	s	58.7014	5.8124	Time, Rogaland fylke	NO
+Skogatjørna	s	58.7064	6.1036	Bjerkreim, Rogaland fylke	NO
+Skogatjørni	s	60.3990	6.0023	Kvam, Vestland fylke	NO
+Skogavatnet	s	59.0045	6.2104	Sandnes, Rogaland fylke	NO
+Skogavatnet	s	61.0301	4.7144	Solund, Vestland fylke	NO
+Skogavatnet	s	61.1227	4.8861	Solund, Vestland fylke	NO
+Skogängsgölen	s	60.1056	23.6229	Raaseporin, Nyland	FI
+Skogåkertjødn	s	58.3337	6.7387	Flekkefjord, Agder fylke	NO
+Skogåna	a	58.7283	5.8555	Time, Rogaland fylke	NO
+Skógá	a	63.5063	-19.5498	Syd	IS
+Lilla Skogatorp	o	58.5639	14.2853	Beateberg, Töreboda kommun	SE
+Norra Skoga	o	60.0657	13.4844	Ekshärad, Hagfors kommun	SE
+Norra Skogaby	o	56.5562	13.1258	Veinge, Laholms kommun	SE
+Skoga	o	56.0282	13.5137	Norra Rörum, Höörs kommun	SE
+Skoga	o	56.9469	13.3196	Färgaryd, Hylte kommun	SE
+Skoga	o	57.0053	15.6098	Älghult, Uppvidinge kommun	SE
+Skoga	o	57.0665	15.8435	Kråksmåla, Nybro kommun	SE
+Skoga	o	57.3578	12.3789	Idala, Kungsbacka kommun	SE
+Skoga	o	57.3908	15.1029	Bäckseda, Vetlanda kommun	SE
+Skoga	o	57.5539	14.3127	Ödestugu, Jönköpings kommun	SE
+Skoga	o	57.9631	14.4975	Gränna, Jönköpings kommun	SE
+Skoga	o	58.5122	16.0020	Kimstad, Norrköpings kommun	SE
+Skoga	o	58.5375	15.7777	Vånga, Norrköpings kommun	SE
+Skoga	o	58.6640	15.4673	Tjällmo, Motala kommun	SE
+Skoga	o	58.8944	17.8401	Torö, Nynäshamns kommun	SE
+Skoga	o	59.0806	16.7445	Helgesta, Flens kommun	SE
+Skoga	o	59.1733	16.5098	Mellösa, Flens kommun	SE
+Skoga	o	59.4481	16.7830	Helgarö, Strängnäs kommun	SE
+Skoga	o	59.5870	15.9711	Odensvi, Köpings kommun	SE
+Skoga	o	59.6387	18.1742	Frösunda, Vallentuna kommun	SE
+Skoga	o	59.6960	18.1397	Närtuna, Norrtälje kommun	SE
+Skoga	o	60.3257	16.0209	Hedemora kommun	SE
+Skoga	o	60.5013	17.5343	Västland, Tierps kommun	SE
+Skoga	o	61.3599	16.9519	Norrala, Söderhamns kommun	SE
+Skoga hamn	o	60.4740	18.4404	Gräsö, Östhammars kommun	SE
+Skogaberg	o	56.5518	13.2431	Veinge, Laholms kommun	SE
+Skogaberg	o	58.9722	15.7497	Västra Vingåker, Vingåkers kommun	SE
+Skogaberg	o	59.1046	15.4242	Asker, Örebro kommun	SE
+Skogaby	o	56.5312	13.1893	Laholm, Laholms kommun	SE
+Skogabybackar	o	56.5580	13.1715	Veinge, Laholms kommun	SE
+Skogabygget	o	57.8094	13.4975	Hössna, Ulricehamns kommun	SE
+Skogadal	o	56.0433	12.9678	Risekatslösa, Bjuvs kommun	SE
+Skogadal	o	59.0016	17.1723	Björnlunda, Gnesta kommun	SE
+Skogafors	o	57.6161	12.6837	Seglora, Borås kommun	SE
+Skogaforsen	o	60.0486	13.5542	Ekshärad, Hagfors kommun	SE
+Skogagård	o	56.7338	12.7196	Harplinge, Halmstads kommun	SE
+Skogagård	o	56.7434	12.6995	Harplinge, Halmstads kommun	SE
+Skogagården	o	57.6309	12.6417	Hyssna, Marks kommun	SE
+Skogagården	o	58.1451	13.9057	Baltak, Tidaholms kommun	SE
+Skogagården	o	58.2382	13.9515	Hömb, Tidaholms kommun	SE
+Skogagården	o	59.2147	14.2353	Visnum, Kristinehamns kommun	SE
+Skogagårds kvarn	o	59.2234	14.2269	Visnum, Kristinehamns kommun	SE
+Skogahagen	o	59.0480	14.6542	Skagershult, Laxå kommun	SE
+Skogaheden	o	60.0707	13.4942	Ekshärad, Hagfors kommun	SE
+Skogaholm	o	57.5841	13.4661	Nittorp, Tranemo kommun	SE
+Skogaholm	o	57.7437	16.5620	Gladhammar, Västerviks kommun	SE
+Skogaholm	o	57.8379	15.2133	Sund, Ydre kommun	SE
+Skogaholm	o	58.2871	15.9220	Grebo, Åtvidabergs kommun	SE
+Skogaholm	o	58.3340	15.4274	Vikingstad, Linköpings kommun	SE
+Skogaholm	o	58.3689	15.8768	Bankekind, Linköpings kommun	SE
+Skogaholm	o	58.5560	15.7490	Vånga, Norrköpings kommun	SE
+Skogaholm	o	58.5822	15.4003	Ljung, Linköpings kommun	SE
+Skogaholm	o	58.6320	15.5113	Stjärnorp, Linköpings kommun	SE
+Skogaholm	o	58.6703	15.4716	Tjällmo, Motala kommun	SE
+Skogaholm	o	58.8231	15.0446	Hammar, Askersunds kommun	SE
+Skogaholm	o	59.0140	15.2884	Svennevad, Hallsbergs kommun	SE
+Skogaholm	o	59.0196	15.2537	Svennevad, Hallsbergs kommun	SE
+Skogaholm	o	59.0398	14.9972	Viby, Hallsbergs kommun	SE
+Skogaholm	o	59.0593	14.4038	Nysund, Degerfors kommun	SE
+Skogaholm	o	59.0705	14.9668	Viby, Hallsbergs kommun	SE
+Skogaholm	o	59.0905	15.1024	Kumla kommun	SE
+Skogaholm	o	59.0963	15.2095	Kumla kommun	SE
+Skogaholm	o	59.1019	15.5514	Asker, Örebro kommun	SE
+Skogaholm	o	59.1074	15.6557	Lännäs, Örebro kommun	SE
+Skogaholm	o	59.1125	15.1987	Kumla kommun	SE
+Skogaholm	o	59.1256	15.8963	Österåker, Vingåkers kommun	SE
+Skogaholm	o	59.1631	15.2389	Ekeby, Kumla kommun	SE
+Skogaholm	o	59.1755	14.6752	Kvistbro, Lekebergs kommun	SE
+Skogaholm	o	59.1788	14.7394	Kvistbro, Lekebergs kommun	SE
+Skogaholm	o	59.1822	15.0588	Täby, Örebro kommun	SE
+Skogaholm	o	59.1990	14.9721	Vintrosa, Örebro kommun	SE
+Skogaholm	o	59.2049	15.0549	Täby, Örebro kommun	SE
+Skogaholm	o	59.2189	15.3078	Gällersta, Örebro kommun	SE
+Skogaholm	o	59.2515	15.0091	Tysslinge, Örebro kommun	SE
+Skogaholm	o	59.2802	15.0970	Gräve, Örebro kommun	SE
+Skogaholm	o	59.3277	15.3048	Rinkaby, Örebro kommun	SE
+Skogaholm	o	59.3453	15.1193	Kil, Örebro kommun	SE
+Skogaholm	o	59.3638	15.8158	Arboga kommun	SE
+Skogaholm	o	59.3746	15.7481	Götlunda, Arboga kommun	SE
+Skogaholm	o	59.4450	15.3134	Frövi, Lindesbergs kommun	SE
+Skogaholm	o	59.4470	16.6900	Jäder, Eskilstuna kommun	SE
+Skogaholm	o	59.4519	15.6487	Fellingsbro, Lindesbergs kommun	SE
+Skogaholm	o	59.4939	15.1842	Ervalla, Örebro kommun	SE
+Skogaholm	o	59.5614	15.5897	Fellingsbro, Lindesbergs kommun	SE
+Skogaholmsskolan	o	59.0186	15.2739	Svennevad, Hallsbergs kommun	SE
+Skogahuset	o	55.8855	13.6834	Fulltofta, Hörby kommun	SE
+Skogaledet	o	58.3515	13.2946	Västra Gerum, Skara kommun	SE
+Skogalid	o	66.4288	17.7312	Arjeplog, Arjeplogs kommun	SE
+Skogalund	o	57.6326	15.9704	Vimmerby kommun	SE
+Skogalund	o	57.7963	15.7322	Södra Vi, Vimmerby kommun	SE
+Skogalund	o	57.9486	15.1451	Torpa, Ydre kommun	SE
+Skogalund	o	58.2373	15.0814	Ekeby, Boxholms kommun	SE
+Skogalund	o	58.3951	13.3386	Synnerby, Skara kommun	SE
+Skogalund	o	58.4045	16.1438	Östra Ryd, Söderköpings kommun	SE
+Skogalund	o	58.4186	13.3528	Händene, Skara kommun	SE
+Skogalund	o	58.4898	15.0758	Västra Stenby, Motala kommun	SE
+Skogalund	o	58.4973	15.1399	Ask, Motala kommun	SE
+Skogalund	o	58.5130	15.4048	Ljung, Linköpings kommun	SE
+Skogalund	o	58.5214	15.0651	Motala kommun	SE
+Skogalund	o	58.5573	15.7538	Vånga, Norrköpings kommun	SE
+Skogalund	o	58.6221	13.6258	Forshem, Götene kommun	SE
+Skogalund	o	58.6416	15.5071	Hällestad, Finspångs kommun	SE
+Skogalund	o	58.6722	15.5580	Hällestad, Finspångs kommun	SE
+Skogalund	o	58.6955	14.1667	Töreboda kommun	SE
+Skogalund	o	58.7034	15.4002	Tjällmo, Motala kommun	SE
+Skogalund	o	58.7540	15.5816	Hällestad, Finspångs kommun	SE
+Skogalund	o	58.8010	14.9855	Hammar, Askersunds kommun	SE
+Skogalund	o	58.8229	15.4414	Bo, Hallsbergs kommun	SE
+Skogalund	o	58.8564	11.5848	Naverstad, Tanums kommun	SE
+Skogalund	o	58.8595	15.6928	Regna, Finspångs kommun	SE
+Skogalund	o	58.8943	16.1511	Östra Vingåker, Katrineholms kommun	SE
+Skogalund	o	58.8978	17.7866	Sorunda, Nynäshamns kommun	SE
+Skogalund	o	58.9675	15.8628	Skedevi, Finspångs kommun	SE
+Skogalund	o	59.0119	15.8432	Skedevi, Finspångs kommun	SE
+Skogalund	o	59.0148	16.2634	Sköldinge, Katrineholms kommun	SE
+Skogalund	o	59.0160	15.7806	Västra Vingåker, Vingåkers kommun	SE
+Skogalund	o	59.0286	14.8883	Viby, Hallsbergs kommun	SE
+Skogalund	o	59.0421	16.2633	Floda, Katrineholms kommun	SE
+Skogalund	o	59.0460	14.9944	Viby, Hallsbergs kommun	SE
+Skogalund	o	59.0651	15.3057	Sköllersta, Hallsbergs kommun	SE
+Skogalund	o	59.0698	14.2520	Rudskoga, Kristinehamns kommun	SE
+Skogalund	o	59.0701	14.9576	Viby, Hallsbergs kommun	SE
+Skogalund	o	59.0717	15.2561	Kumla kommun	SE
+Skogalund	o	59.0784	15.3559	Sköllersta, Hallsbergs kommun	SE
+Skogalund	o	59.0884	15.0696	Kumla kommun	SE
+Skogalund	o	59.1002	15.8070	Västra Vingåker, Vingåkers kommun	SE
+Skogalund	o	59.1012	15.5489	Asker, Örebro kommun	SE
+Skogalund	o	59.1213	15.0371	Hardemo, Kumla kommun	SE
+Skogalund	o	59.1223	15.5585	Asker, Örebro kommun	SE
+Skogalund	o	59.1225	18.3017	Österhaninge, Haninge kommun	SE
+Skogalund	o	59.1252	18.0331	Västerhaninge, Haninge kommun	SE
+Skogalund	o	59.1364	15.0871	Kumla kommun	SE
+Skogalund	o	59.1413	15.1844	Kumla kommun	SE
+Skogalund	o	59.1440	15.4082	Asker, Örebro kommun	SE
+Skogalund	o	59.1567	15.3306	Sköllersta, Hallsbergs kommun	SE
+Skogalund	o	59.1631	15.2307	Ekeby, Kumla kommun	SE
+Skogalund	o	59.1791	14.9269	Knista, Lekebergs kommun	SE
+Skogalund	o	59.2015	14.9807	Vintrosa, Örebro kommun	SE
+Skogalund	o	59.2211	15.3811	Norrbyås, Örebro kommun	SE
+Skogalund	o	59.2229	15.0173	Vintrosa, Örebro kommun	SE
+Skogalund	o	59.2283	15.5644	Stora Mellösa, Örebro kommun	SE
+Skogalund	o	59.2292	15.4137	Stora Mellösa, Örebro kommun	SE
+Skogalund	o	59.2318	14.4520	Degerfors kommun	SE
+Skogalund	o	59.2386	15.1167	Mosjö, Örebro kommun	SE
+Skogalund	o	59.2500	14.9999	Vintrosa, Örebro kommun	SE
+Skogalund	o	59.2586	14.8378	Hidinge, Lekebergs kommun	SE
+Skogalund	o	59.2879	14.5299	Karlskoga kommun	SE
+Skogalund	o	59.3111	18.1886	Nacka kommun	SE
+Skogalund	o	59.3217	15.2454	Hovsta, Örebro kommun	SE
+Skogalund	o	59.3276	17.5705	Adelsö, Ekerö kommun	SE
+Skogalund	o	59.3290	15.4392	Glanshammar, Örebro kommun	SE
+Skogalund	o	59.3419	15.2070	Hovsta, Örebro kommun	SE
+Skogalund	o	59.3481	15.4490	Glanshammar, Örebro kommun	SE
+Skogalund	o	59.3583	15.3440	Glanshammar, Örebro kommun	SE
+Skogalund	o	59.3639	15.2809	Axberg, Örebro kommun	SE
+Skogalund	o	59.3778	15.0323	Kil, Örebro kommun	SE
+Skogalund	o	59.3948	15.9885	Kung Karl, Kungsörs kommun	SE
+Skogalund	o	59.4140	15.4727	Ödeby, Örebro kommun	SE
+Skogalund	o	59.4318	14.7752	Viker, Nora kommun	SE
+Skogalund	o	59.4488	15.3110	Frövi, Lindesbergs kommun	SE
+Skogalund	o	59.4570	15.2589	Ervalla, Örebro kommun	SE
+Skogalund	o	59.4799	14.4865	Karlskoga kommun	SE
+Skogalund	o	59.4930	15.6473	Fellingsbro, Lindesbergs kommun	SE
+Skogalund	o	59.5259	14.9100	Nora kommun	SE
+Skogalund	o	59.5365	17.2836	Kungs-Husby, Enköpings kommun	SE
+Skogalund	o	59.5484	15.0289	Nora kommun	SE
+Skogalund	o	59.5751	15.2362	Lindesberg, Lindesbergs kommun	SE
+Skogalund	o	59.6485	14.9409	Järnboås, Nora kommun	SE
+Skogalund	o	59.6499	15.2259	Lindesberg, Lindesbergs kommun	SE
+Skogalund	o	59.7043	13.6490	Älvsbacka, Karlstads kommun	SE
+Skogalund	o	59.7156	15.0876	Linde, Lindesbergs kommun	SE
+Skogalund	o	59.7708	12.2642	Köla, Eda kommun	SE
+Skogalund	o	59.7906	15.1422	Ramsberg, Lindesbergs kommun	SE
+Skogalund	o	59.8102	14.6401	Hällefors kommun	SE
+Skogalund	o	59.8379	17.0606	Österunda, Enköpings kommun	SE
+Skogalyckan	o	57.2992	12.6088	Kungsäter, Varbergs kommun	SE
+Skogamarken	o	57.9644	13.6527	Fivlered, Falköpings kommun	SE
+Skogamo	o	57.8712	13.9590	Habo kommun	SE
+Skogane	o	58.5997	11.4126	Kville, Tanums kommun	SE
+Skoganäs	o	59.0136	15.7776	Västra Vingåker, Vingåkers kommun	SE
+Skoganäs	o	59.1290	15.5617	Asker, Örebro kommun	SE
+Skogar	o	59.0872	11.2837	Hogdal, Strömstads kommun	SE
+Skogarp	o	57.6018	13.5323	Dalstorp, Tranemo kommun	SE
+Skogars	o	58.5221	14.0864	Bällefors, Skövde kommun	SE
+Skogarsäng	o	59.4088	15.1968	Axberg, Örebro kommun	SE
+Skogarud	o	58.4614	14.1742	Ransberg, Tibro kommun	SE
+Skogaryd	o	56.7769	13.5396	Annerstad, Ljungby kommun	SE
+Skogaryd	o	58.3653	12.1460	Väne-Ryr, Vänersborgs kommun	SE
+Skogaryd	o	58.4604	14.4174	Brevik, Karlsborgs kommun	SE
+Skogarängen	o	60.2508	16.4645	By, Avesta kommun	SE
+Skogas	o	60.4769	16.6886	Årsunda, Sandvikens kommun	SE
+Skogas	o	60.5006	16.7482	Årsunda, Sandvikens kommun	SE
+Skogas	o	60.5199	16.7050	Årsunda, Sandvikens kommun	SE
+Skogastorp	o	58.2353	13.6170	Valtorp, Falköpings kommun	SE
+Skogastorp	o	58.2396	13.7397	Högstena, Falköpings kommun	SE
+Skogastugan	o	57.3558	13.3459	Sjötofta, Tranemo kommun	SE
+Skogatorp	o	56.3707	13.6002	Vittsjö, Hässleholms kommun	SE
+Skogatorp	o	57.8095	12.4297	Skallsjö, Lerums kommun	SE
+Skogatorp	o	57.9107	15.3786	Norra Vi, Ydre kommun	SE
+Skogatorp	o	58.2736	13.6303	Håkantorp, Falköpings kommun	SE
+Skogatorp	o	58.2830	12.7978	Hyringa, Grästorps kommun	SE
+Skogatorp	o	58.3568	13.3263	Vinköl, Skara kommun	SE
+Skogatorp	o	58.4587	14.0201	Väring, Skövde kommun	SE
+Skogatorp	o	58.5803	13.7450	Ekby, Mariestads kommun	SE
+Skogatorp	o	58.6970	14.6499	Undenäs, Karlsborgs kommun	SE
+Skogatorp	o	58.7384	13.8820	Berga, Mariestads kommun	SE
+Skogatorp	o	58.9624	16.6967	Blacksta, Flens kommun	SE
+Skogatorp	o	59.1706	14.7163	Kvistbro, Lekebergs kommun	SE
+Skogatorp	o	59.3132	13.2596	Segerstad, Karlstads kommun	SE
+Skogatorpet	o	57.1146	13.2442	Södra Hestra, Gislaveds kommun	SE
+Skogatorpet	o	57.8503	13.6027	Knätte, Ulricehamns kommun	SE
+Skogavik	o	59.1795	18.7632	Nämdö, Värmdö kommun	SE
+Skogaängarna	o	60.0184	13.4560	Ekshärad, Hagfors kommun	SE
+Skogäng	o	58.0915	14.8462	Trehörna, Ödeshögs kommun	SE
+Skogäng	o	58.1488	14.8560	Trehörna, Ödeshögs kommun	SE
+Skogäng	o	58.2667	14.7993	Rök, Ödeshögs kommun	SE
+Skogäng	o	58.4238	15.0340	Fivelstad, Motala kommun	SE
+Skogängen	o	55.5193	13.5336	Slimminge, Skurups kommun	SE
+Skogängen	o	57.1495	13.9700	Kärda, Värnamo kommun	SE
+Skogängen	o	58.0560	11.6378	Stenkyrka, Tjörns kommun	SE
+Skogängen	o	58.1945	13.7321	Åsle, Falköpings kommun	SE
+Skogängen	o	58.7437	13.9897	Färed, Mariestads kommun	SE
+Skogängen	o	59.9703	17.4681	Bälinge, Uppsala kommun	SE
+Skogås	o	59.2177	18.1595	Huddinge kommun	SE
+Skogåsa	o	55.6969	13.9191	Lövestad, Sjöbo kommun	SE
+Skogåsen	o	59.6257	14.2918	Kroppa, Filipstads kommun	SE
+Stora Skogatorp	o	58.5618	14.3163	Beateberg, Töreboda kommun	SE
+Södra Skoga	o	60.0362	13.4847	Ekshärad, Hagfors kommun	SE
+Södra Skogaby	o	56.5474	13.1343	Veinge, Laholms kommun	SE
+Skogan	o	60.1466	9.0649	Nore og Uvdal, Buskerud	NO
+Skoganvarre	o	69.8398	25.0782	Porsanger, Finnmark fylke	NO
+Skogaviken	v	57.3570	12.3727	Idala, Kungsbacka kommun	SE
+Skogaviken	v	57.5795	12.9528	Kinnarumma, Borås kommun	SE
+Skogaviken	v	57.7495	12.3554	Lerum, Lerums kommun	SE

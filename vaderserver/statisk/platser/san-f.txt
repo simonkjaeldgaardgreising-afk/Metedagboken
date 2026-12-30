@@ -1,0 +1,353 @@
+San Francisco	T	37.7749	-122.4194	Kalifornien	US	827526
+San Francisco Coacalco	T	19.6296	-99.1045	Mexiko	MX	277959
+San Fernando	T	15.0343	120.6844	Centrala Luzon	PH	251248
+San Fernando de Apure	T	7.8896	-67.4718	Apure	VE	229197
+San Felipe	T	10.3401	-68.7430	Yaracuy	VE	206270
+San Francisco de Macorís	T	19.2938	-70.2528	Duarte	DO	124763
+San Francisco De Borja	T	-12.0891	-76.9988	Lima	PE	105076
+San Fernando	T	36.4759	-6.1982	Andalusien	ES	95174
+San Fernando	T	16.6159	120.3166	Ilocosregionen	PH	83003
+San Francisco	T	8.5356	125.9500	Caraga	PH	79718
+San Francisco del Rincón	T	21.0189	-101.8584	Guanajuato	MX	71139
+San Fernando	T	-8.3982	-74.5377	Ucayali	PE	67844
+San Francisco Tesistán	T	20.7973	-103.4771	Jalisco	MX	62397
+San Felipe	T	-32.7498	-70.7258	Valparaiso	CL	59294
+San Francisco	T	-31.4250	-62.0840	Córdoba	AR	59062
+San Francisco El Alto	T	14.9449	-91.4431	Totonicapán	GT	57894
+San Francisco	T	9.9938	-84.1274	Heredia	CR	55923
+San Fernando	T	10.2797	-61.4684		TT	55419
+San Fernando de Henares	T	40.4239	-3.5326	regionen Madrid	ES	39466
+San Fernando	T	24.8471	-98.1488	Tamaulipas	MX	29171
+San Felipe	T	21.4788	-101.2158	Guanajuato	MX	28452
+San Francisco Acuautla	T	19.3467	-98.8555	Mexiko	MX	27960
+San Felipe	T	9.9044	-84.1062	San José	CR	24985
+San Fernando	T	34.2820	-118.4390	Kalifornien	US	24931
+San Francisco Coaxusco	T	19.2681	-99.6226	Mexiko	MX	24900
+San Francisco de Yojoa	T	15.0144	-87.9716	Departamento de Cortés	HN	24740
+San Felipe	T	14.6230	-91.5950	Retalhuleu	GT	24446
+San Fernando	T	10.1624	123.7076	Centrala Visayas	PH	23706
+San Fermín	T	40.3706	-3.6891	regionen Madrid	ES	23598
+San Francisco Zapotitlán	T	14.5894	-91.5214	Suchitepeque	GT	22533
+San Francisco	T	15.3557	120.8400	Centrala Luzon	PH	19570
+San Ferdinando	T	40.8334	14.2475	Kampanien	IT	18404
+San Fernando de Monte Cristi	T	19.8480	-71.6460	Monte Cristi	DO	17001
+San Felipe	T	31.0253	-114.8417	Baja California	MX	16702
+San Felice A Cancello	T	41.0170	14.4874	Kampanien	IT	16571
+San Francisco Tlalcilalcalpan	T	19.2933	-99.7680	Mexiko	MX	16509
+San Francisco	T	13.6941	-88.1041	Morazan	SV	16152
+San Francisco de los Romo	T	22.0721	-102.2722	Aguascalientes	MX	16124
+San Ferdinando di Puglia	T	41.3026	16.0705	Apulien	IT	13734
+San Francisco de Mostazal	T	-33.9822	-70.7104	Región de O'Higgins	CL	12010
+San Fernando de Atabapo	T	4.0456	-67.6993	Amazonas	VE	11929
+San Francisco Ocotlán	T	19.1341	-98.2835	Puebla	MX	11636
+San Francisco Tecoxpa	T	19.1917	-99.0064	Mexico City	MX	11456
+San Francisco Telixtlahuaca	T	17.2963	-96.9048	Oaxaca	MX	10618
+San Francisco Tetlanohcan	T	19.2602	-98.1637	Tlaxcala	MX	9858
+San Francisco del Valle	T	14.4354	-88.9561	Departamento de Ocotepeque	HN	9839
+San Francisco de Coray	T	13.6614	-87.5328	Departamento de Valle	HN	9742
+San Fernando	T	16.8713	-93.2070	Chiapas	MX	9651
+San Felipe Tlalmimilolpan	T	19.2377	-99.6435	Mexiko	MX	9512
+San Francisco	T	14.1167	-88.3667	Departamento de Lempira	HN	9146
+San Francisco	T	10.6461	124.3816	Centrala Visayas	PH	8989
+San Francisco Chimalpa	T	19.4426	-99.3425	Mexiko	MX	8953
+San Francisco Zacacalco	T	19.9287	-98.9819	Mexiko	MX	7420
+San Felice sul Panaro	T	44.8367	11.1379	Emilia-Romagna	IT	7156
+San Francisco Pujiltic	T	16.2792	-92.4532	Chiapas	MX	7137
+San Francisco de Ojuera	T	14.7500	-88.1833	Santa Bárbara Department	HN	7000
+San Francisco Tepeolulco	T	19.8329	-99.9883	Mexiko	MX	6954
+San Felipe Orizatlán	T	21.1711	-98.6078	Hidalgo	MX	6686
+San Felice Circeo	T	41.2372	13.0942	Lazio	IT	6497
+San Fernando	T	13.5656	123.1453	Bikolregionen	PH	6345
+San Fernando	T	12.4833	123.7622	Bikolregionen	PH	6211
+San Felipe Jalapa de Díaz	T	18.0712	-96.5356	Oaxaca	MX	6174
+San Francisco de la Paz	T	14.9000	-86.2000	Departamento de Olancho	HN	5411
+San Francisco Ixhuatan	T	16.3511	-94.4840	Oaxaca	MX	5408
+San Francisco de Asís	T	20.5969	-102.5636	Jalisco	MX	5291
+San Francisco	T	10.1602	124.3110	Centrala Visayas	PH	5047
+San Francisco Magú	T	19.6889	-99.3556	Mexiko	MX	4962
+San Francisco Pichátaro	T	19.5727	-101.8069	Michoacán de Ocampo	MX	4952
+San Felipe Usila	T	17.8855	-96.5268	Oaxaca	MX	4838
+San Francisco del Mar	T	16.3399	-94.5153	Oaxaca	MX	4724
+San Felipe Coamango	T	19.8590	-99.6068	Mexiko	MX	4638
+San Felipe	T	25.6928	-103.3825	Durango	MX	4552
+San Felipe Aztatán	T	22.3838	-105.4190	Nayarit	MX	4546
+San Francisco de Laishi	T	-26.2440	-58.6296	Formosa	AR	4384
+San Francesco al Campo	T	45.2273	7.6548	Piedmont	IT	4363
+San Felipe del Progreso	T	19.7133	-99.9529	Mexiko	MX	4350
+San Francisco	T	1.1764	-76.8784	Putumayo	CO	4350
+San Francisco Soyaniquilpan	T	20.0129	-99.5271	Mexiko	MX	4287
+San Francisco del Oro	T	26.8632	-105.8484	Chihuahua	MX	4249
+San Fermo della Battaglia	T	45.8087	9.0474	Lombardiet	IT	4176
+San Francisco Tepeyecac	T	19.2486	-98.4383	Puebla	MX	4072
+San Francisco del Mar Viejo	T	16.2319	-94.6330	Oaxaca	MX	4033
+San Felipe Teotitlán	T	19.8029	-98.7015	Mexiko	MX	3974
+San Francisco	T	14.9615	120.5453	Centrala Luzon	PH	3960
+San Francisco	T	16.7978	-89.9351	Petén	GT	3954
+San Fratello	T	38.0156	14.5982	Sicilien	IT	3942
+San Ferdinando	T	38.4840	15.9188	Kalabrien	IT	3908
+San Fernando	T	13.6776	-86.3149	Nueva Segovia	NI	3899
+San Floriano-Olmi	T	45.6735	12.3304	Veneto	IT	3720
+San Felipe Old	T	15.5014	120.9078	Centrala Luzon	PH	3707
+San Francisco Xochicuautla	T	19.3729	-99.4453	Mexiko	MX	3613
+San Francisco Ayotuzco	T	19.3658	-99.3569	Mexiko	MX	3459
+San Francisco Tenopalco	T	19.7129	-99.1169	Mexiko	MX	3442
+San Francisco Putla	T	19.1278	-99.6356	Mexiko	MX	3433
+San Francisco Mazapa	T	19.6911	-98.8341	Mexiko	MX	3365
+San Francisco	T	20.5524	-98.0021	Veracruz	MX	3353
+San Francisco Lachigoló	T	17.0153	-96.5991	Oaxaca	MX	3338
+San Francisco Tutla	T	17.0709	-96.6681	Oaxaca	MX	3333
+San Felipe Santiago	T	19.3893	-100.1068	Mexiko	MX	3332
+San Francisco del Monte de Oro	T	-32.6003	-66.1271	San Luis	AR	3295
+San Felipe	T	8.9512	-79.5373	Panamá	PA	3262
+San Francisco Tepexoxuca	T	19.0596	-99.5477	Mexiko	MX	3175
+San Fernando	T	10.7090	123.0695	Västra Visayas	PH	3165
+San Francisco	T	18.9472	-99.6476	Mexiko	MX	3165
+San Felipe	T	14.0184	122.9295	Bikolregionen	PH	3090
+San Felice del Benaco	T	45.5828	10.5538	Lombardiet	IT	3081
+San Francisco	T	19.7772	-97.3281	Puebla	MX	3054
+San Francisco	T	13.7911	122.2876	Calabarzon	PH	3016
+San Francisco	T	13.0367	123.7832	Bikolregionen	PH	2903
+San Francisco	T	11.3196	122.0505	Västra Visayas	PH	2901
+San Fior di Sopra	T	45.9222	12.3614	Veneto	IT	2898
+San Francesco	T	43.7748	11.4484	Toscana	IT	2823
+San Francisco	T	15.6500	-87.0500	Atlántida	HN	2806
+San Francisco	T	4.9788	-74.2927	Cundinamarca	CO	2785
+San Francisco	T	6.1167	-75.9833	Antioquia	CO	2779
+San Felipe los Alzati (Colonia Nueva)	T	19.4897	-100.3739	Michoacán de Ocampo	MX	2747
+San Francisco Cuautlancingo	T	18.9969	-97.4149	Puebla	MX	2703
+San Francisco	T	10.0600	125.1606	Östra Visayas	PH	2676
+San Francisco Curungueo	T	19.4641	-100.3435	Michoacán de Ocampo	MX	2657
+San Francisco Cuapa	T	19.0683	-98.3656	Puebla	MX	2637
+San Francisco Independencia (Santa María Aserradero)	T	19.0689	-97.4303	Puebla	MX	2627
+San Felipe	T	15.8261	120.5975	Centrala Luzon	PH	2570
+San Francisco	T	12.7247	123.9064	Bikolregionen	PH	2541
+San Francisco	T	13.8981	121.2481	Calabarzon	PH	2535
+San Francisco de Becerra	T	14.6333	-86.1000	Departamento de Olancho	HN	2411
+San Francisco (El Calvito)	T	16.3217	-92.5619	Chiapas	MX	2409
+San Felipe Pueblo	T	35.4339	-106.4467	New Mexico	US	2404
+San Francisco de Cuapa	T	12.2688	-85.3821	Chontales	NI	2400
+San Francisco Mihualtepec	T	19.2441	-100.0965	Mexiko	MX	2354
+San Fabian	T	15.5963	120.9066	Centrala Luzon	PH	2335
+San Francisco de Durán	T	21.0044	-101.6208	Guanajuato	MX	2311
+San Felipe Tejalápam	T	17.1113	-96.8542	Oaxaca	MX	2308
+San Francisco	T	9.5281	125.4856	Caraga	PH	2279
+San Francisco Tetetla	T	19.1161	-99.6003	Mexiko	MX	2275
+San Francisco Temetzontla	T	19.3503	-98.2886	Tlaxcala	MX	2260
+San Francisco Chalchihuapan	T	19.7700	-99.8217	Mexiko	MX	2201
+San Francisco	T	15.6289	120.4364	Centrala Luzon	PH	2180
+San Francisco	T	13.3167	123.7500	Bikolregionen	PH	2154
+San Francisco	T	27.6450	-113.4192	Baja California Sur	MX	2152
+San Fernando	T	11.4585	123.2499	Västra Visayas	PH	2136
+San Francisco (Mata Clara)	T	18.8144	-96.7461	Veracruz	MX	2131
+San Francisco Cozoaltepec	T	15.8148	-96.7240	Oaxaca	MX	2121
+San Felipe Cihualtepec	T	17.4776	-95.3677	Oaxaca	MX	2096
+San Francisco Tlaltica	T	19.6583	-98.7750	Mexiko	MX	2095
+San Francisco Zacapexpan	T	19.8803	-97.5961	Puebla	MX	2095
+San Fernando	T	16.3892	121.1324	Cagayandalen	PH	2084
+San Francisco del Chañar	T	-29.7883	-63.9441	Córdoba	AR	2067
+San Francisco Peribán	T	19.5561	-102.3986	Michoacán de Ocampo	MX	2054
+San Francisco (Baños de Agua Caliente)	T	21.0739	-101.4728	Guanajuato	MX	2044
+San Filippo del Mela	T	38.1701	15.2734	Sicilien	IT	2002
+San Floriano	T	45.5180	10.9082	Veneto	IT	2000
+San Francisco Tlacuilohcan	T	19.4017	-98.1928	Tlaxcala	MX	1992
+San Francisco Cheje	T	19.6826	-99.7519	Mexiko	MX	1909
+San Felipe Otlaltepec	T	18.4015	-97.9079	Puebla	MX	1899
+San Felipe	T	17.8730	-88.7733	Orange Walk	BZ	1898
+San Felipe de los Herreros	T	19.6170	-102.1813	Michoacán de Ocampo	MX	1898
+San Francisco	T	8.0584	-81.3743	Veraguas	PA	1898
+San Francisco Uricho	T	19.5712	-101.7158	Michoacán de Ocampo	MX	1832
+San Francisco	T	21.0187	-98.4864	Hidalgo	MX	1831
+San Francisco de la Palma	T	20.6603	-100.5153	Querétaro Arteaga	MX	1825
+San Francisco	T	20.9020	-105.4128	Nayarit	MX	1823
+San Felipe Pueblo Nuevo	T	19.7678	-99.7583	Mexiko	MX	1816
+San Francisco Zentlalpan	T	19.1491	-98.7861	Mexiko	MX	1792
+San Felipe	T	21.5634	-88.2328	Yucatán	MX	1789
+San Francisco	T	8.2454	-80.9737	Veraguas	PA	1785
+San Francisco del Mezquital	T	23.4733	-104.3959	Durango	MX	1742
+San Francisco	T	21.2873	-97.9531	Veracruz	MX	1735
+San Félix	T	-32.3463	-58.1009	Paysandú	UY	1718
+San Francisco Cuayalab	T	21.7326	-98.7175	San Luis Potosí	MX	1706
+San Francisco	T	20.4737	-99.7358	Hidalgo	MX	1697
+San Francisco	T	17.0058	-99.2831	Guerrero	MX	1674
+San Fedele Intelvi	T	45.9677	9.0807	Lombardiet	IT	1672
+San Francisco Javier	T	23.7261	-104.0343	Durango	MX	1669
+San Francisco de Horizonte (Horizonte)	T	25.9369	-103.4169	Durango	MX	1657
+San Fedele Superiore	T	45.9667	9.0667	Lombardiet	IT	1642
+San Félix Hidalgo	T	18.8989	-98.3991	Puebla	MX	1628
+San Fiorano	T	45.1382	9.7206	Lombardiet	IT	1626
+San Fernando	T	9.2797	-74.5339	Bolívar	CO	1615
+San Francisco Grande	T	20.7006	-88.4732	Yucatán	MX	1603
+San Fedele-Lusignano	T	44.0456	8.1808	Ligurien	IT	1585
+San Francisco	T	22.0748	-99.8600	San Luis Potosí	MX	1583
+San Francisco Atotonilco	T	20.1947	-98.1517	Hidalgo	MX	1573
+San Francisco Coatlán	T	16.1818	-96.7610	Oaxaca	MX	1569
+San Francisco de Guzmán	T	19.6203	-99.7747	Mexiko	MX	1562
+San Felipe Hidalgo	T	19.4679	-98.5590	Puebla	MX	1549
+San Fernando	T	18.2697	-94.8843	Veracruz	MX	1448
+San Francisco Tláloc	T	19.3697	-98.4772	Puebla	MX	1445
+San Francisco Oxtotilpan	T	19.1685	-99.9018	Mexiko	MX	1435
+San Francisco de Paula	T	23.0633	-82.2962	Havana	CU	1425
+San Francisco Ozomatlán	T	17.9254	-99.3390	Guerrero	MX	1410
+San Francisco Oztutla	T	17.9613	-98.9853	Guerrero	MX	1393
+San Francisco de Rivas	T	20.3409	-102.5719	Jalisco	MX	1387
+San Francisco	T	21.9990	-101.1591	San Luis Potosí	MX	1353
+San Francisco Jaconá	T	17.2628	-93.0325	Chiapas	MX	1323
+San Fili	T	39.3397	16.1445	Kalabrien	IT	1275
+San Francisco Menéndez	T	13.8431	-90.0158	Ahuachapan	SV	1264
+San Francisco	T	-8.2757	-74.6411	Ucayali	PE	1263
+San Felice	T	45.1430	10.0737	Lombardiet	IT	1229
+San Felipe de Híjar	T	20.9012	-104.7216	Jalisco	MX	1221
+San Francisco la Unión	T	14.9235	-91.5416	Departamento de Quetzaltenango	GT	1170
+San Francisco Javier	T	17.0286	-96.7775	Oaxaca	MX	1162
+San Francisco de Arriba	T	25.7503	-103.1574	Coahuila	MX	1157
+San Francisco de Borja	T	27.9011	-106.6835	Chihuahua	MX	1157
+San Fele	T	40.8165	15.5404	Basilicate	IT	1137
+San Francisco de Tacuichamona	T	24.3612	-107.0770	Sinaloa	MX	1125
+San Felipe Tílpam	T	18.1889	-96.5864	Oaxaca	MX	1118
+San Félix Rijo	T	18.6203	-98.5503	Puebla	MX	1118
+San Felipe Sultepec	T	19.5908	-98.6153	Tlaxcala	MX	1117
+San Francisco Solís	T	19.9291	-100.0458	Mexiko	MX	1100
+San Felipe Tizapa	T	15.2768	-92.6133	Chiapas	MX	1087
+San Francisco Logueche	T	16.3537	-96.3775	Oaxaca	MX	1077
+San Francisco Sola	T	16.5156	-96.9744	Oaxaca	MX	1069
+San Francisco Nacaxtle	T	19.1108	-96.5958	Veracruz	MX	1067
+San Francisco de Cones	T	14.5167	-88.9000	Departamento de Ocotepeque	HN	1066
+San Francisco	T	21.6337	-101.0601	Guanajuato	MX	1065
+San Félix	T	8.2933	-81.8692	Chiriquí	PA	1051
+San Francisco	T	21.2796	-98.8906	San Luis Potosí	MX	1045
+San Francisco Kobén	T	19.9154	-90.4155	Campeche	MX	1045
+San Francisco Loxicha	T	15.9066	-96.6129	Oaxaca	MX	1041
+San Felipe Quiriceo	T	20.4434	-101.2888	Guanajuato	MX	1033
+San Fernando	T	14.6833	-89.1167	Departamento de Ocotepeque	HN	1026
+San Francisco Cuexcontzi	T	19.3202	-97.7109	Tlaxcala	MX	1025
+San Francisco Xochiteopan	T	18.8045	-98.6243	Puebla	MX	984
+San Felipe	T	1.9141	-67.0700	Guainía	CO	982
+San Filippo Superiore	T	38.1655	15.5008	Sicilien	IT	946
+San Felipe	T	25.6752	-102.9758	Coahuila	MX	938
+San Fernando	T	18.9644	-99.7594	Mexiko	MX	931
+San Fernando	T	25.5580	-108.6098	Sinaloa	MX	928
+San Francisco Mitepec	T	19.4392	-98.4482	Tlaxcala	MX	925
+San Felipe Zacatepec	T	19.8426	-98.7842	Mexiko	MX	920
+San Feliciano	T	43.1178	12.1669	Umbrien	IT	908
+San Felipe Lachilló	T	16.0104	-96.1550	Oaxaca	MX	905
+San Francisco Yovego	T	17.5514	-96.2239	Oaxaca	MX	902
+San Francisco	T	19.7162	-103.1941	Jalisco	MX	886
+San Francisco	T	13.3667	-86.9000	Choluteca	HN	883
+San Francisco Ozolotepec	T	16.1003	-96.2207	Oaxaca	MX	871
+San Francisco	T	18.9092	-99.9318	Mexiko	MX	856
+San Francisco del Río	T	19.6919	-99.8939	Mexiko	MX	856
+San Fior di Sotto	T	45.9034	12.3750	Veneto	IT	853
+San Felipe	T	21.9794	-98.9328	San Luis Potosí	MX	851
+San Francisco Puerta Grande	T	20.8759	-101.4838	Guanajuato	MX	847
+San Francisco de Asís	T	18.6266	-100.2800	Mexiko	MX	843
+San Francisco Totoltepec	T	19.3286	-99.5553	Mexiko	MX	840
+San Francisco del Maguey	T	16.5101	-98.3043	Oaxaca	MX	838
+San Felipe de la Rosa	T	19.4910	-100.0526	Mexiko	MX	836
+San Francisco del Progreso	T	19.7297	-97.6083	Puebla	MX	831
+San Felice	T	45.4596	11.0346	Veneto	IT	829
+San Francisquito	T	23.2428	-106.2533	Sinaloa	MX	820
+San Francisco Jayacaxtepec	T	17.2217	-95.9747	Oaxaca	MX	816
+San Francisco Tenexyecac	T	19.2781	-98.3153	Tlaxcala	MX	815
+San Felipe Tenextepec	T	19.0313	-97.8747	Puebla	MX	804
+San Francisco Tepango	T	18.8369	-98.7022	Puebla	MX	802
+San Francisco Shaxní Ejido	T	20.0715	-99.9957	Mexiko	MX	799
+San Felipe Tepemaxalco	T	18.7369	-98.6306	Puebla	MX	797
+San Felipe	T	29.7930	-96.1008	Texas	US	793
+San Francisco Yosocuta	T	17.7462	-97.8184	Oaxaca	MX	793
+San Fatucchio	T	43.0767	12.0517	Umbrien	IT	791
+San Francisco Solo	T	19.7188	-100.0922	Mexiko	MX	788
+San Felipe	T	23.7889	-103.1070	Zacatecas	MX	776
+San Francisco	T	20.8208	-87.5036	Quintana Roo	MX	767
+San Francisco Chindúa	T	17.4287	-97.3122	Oaxaca	MX	756
+San Francisco (Oyozontle)	T	18.3294	-95.8458	Veracruz	MX	752
+San Filippo-Battendieri	T	39.5047	15.9708	Kalabrien	IT	750
+San Francisco de las Tablas	T	19.7657	-99.5291	Mexiko	MX	750
+San Francisco	T	20.5814	-100.1344	Querétaro Arteaga	MX	741
+San Francisco Tecajique	T	20.1680	-98.9465	Hidalgo	MX	737
+San Francisco Tlapancingo	T	17.4833	-98.2681	Oaxaca	MX	709
+San Francisco Epunguio	T	19.7001	-100.4383	Michoacán de Ocampo	MX	707
+San Félix Almazán	T	18.8836	-98.3872	Puebla	MX	705
+San Felipe Primero	T	19.8128	-88.8328	Quintana Roo	MX	703
+San Felipe	T	17.8403	-95.9313	Oaxaca	MX	702
+San Francisco	T	20.3532	-99.9585	Querétaro Arteaga	MX	698
+San Felipe	T	18.9331	-99.6544	Mexiko	MX	697
+San Fernando Coapechapa	T	20.3672	-97.6214	Veracruz	MX	697
+San Francisco Tutepetongo	T	17.7161	-96.8808	Oaxaca	MX	694
+San Fernando de Guaymas	T	27.9727	-110.7120	Sonora	MX	692
+San Felipe (El Chilarillo)	T	20.5156	-101.9817	Guanajuato	MX	678
+San Francisco de Asís	T	16.0014	-92.0172	Chiapas	MX	676
+San Francisco	T	23.0008	-101.9313	San Luis Potosí	MX	675
+San Francisco Buenavista	T	19.0264	-97.8356	Puebla	MX	674
+San Francisco Manzanilla	T	21.2530	-89.0231	Yucatán	MX	669
+San Francisco	T	8.6340	-82.7282	Chiriquí	PA	665
+San Francisco del Progreso	T	25.5924	-102.1706	Coahuila	MX	665
+San Francisco	T	17.9749	-102.1306	Guerrero	MX	663
+San Felipe de Jesús	T	19.6281	-100.1994	Mexiko	MX	662
+San Francisco Caballúa	T	17.4914	-97.7161	Oaxaca	MX	657
+San Francisco de Conchos	T	27.5880	-105.3344	Chihuahua	MX	644
+San Felipe Cuapexco	T	18.8211	-98.7050	Puebla	MX	629
+San Francisco el Rincón	T	16.2814	-92.1333	Chiapas	MX	629
+San Francisco la Paz	T	17.0967	-94.1289	Oaxaca	MX	628
+San Francisco Ixpantepec	T	16.2834	-97.2466	Oaxaca	MX	623
+San Francisco de Lajas	T	23.1181	-105.1022	Durango	MX	610
+San Francisco	T	16.6028	-91.7353	Chiapas	MX	603
+San Francisco Ocotal	T	17.2158	-93.1500	Chiapas	MX	601
+San Fidenzio	T	45.2162	11.5180	Veneto	IT	599
+San Fernando	T	20.8988	-97.8732	Veracruz	MX	596
+San Felipe Toctla	T	18.7614	-98.6997	Puebla	MX	594
+San Fernando	T	18.3213	-88.3544	Corozal	BZ	593
+San Francisco de las Mesillas	T	18.8300	-96.7764	Veracruz	MX	590
+San Francisco	T	-13.4823	-76.0822	Ica	PE	586
+San Francisco de Horta (El Alacrán)	T	20.5761	-101.5539	Guanajuato	MX	585
+San Francisco de Horta (El Gato)	T	20.6221	-101.5299	Guanajuato	MX	584
+San Fernando	T	16.6806	-92.2944	Chiapas	MX	583
+San Francisco Botes	T	18.1143	-88.7176	Quintana Roo	MX	580
+San Felice del Molise	T	41.8900	14.7009	Molise	IT	579
+San Felices de los Gallegos	T	40.8495	-6.7080	Kastilien-Leon	ES	579
+San Francisco de Asís	T	18.4360	-98.2801	Puebla	MX	578
+San Francisco	T	22.2877	-104.4994	Nayarit	MX	577
+San Francisco de la Charca (El Nido)	T	20.6747	-101.3914	Guanajuato	MX	574
+San Fernando	T	21.5783	-104.7851	Nayarit	MX	570
+San Faustino	T	45.6663	10.3439	Lombardiet	IT	554
+San Faustino	T	44.6805	10.7806	Emilia-Romagna	IT	551
+San Francisco Terrerillos	T	19.9102	-98.1640	Puebla	MX	546
+San Francisco de Asís	T	19.4133	-100.1233	Mexiko	MX	536
+San Foca	T	46.0590	12.6947	Friuli Venezia Giulia	IT	530
+San Francisco Guichina	T	16.4729	-96.1059	Oaxaca	MX	525
+San Felipe	T	16.1326	-88.9050	Toledo	BZ	518
+San Francisco Rancho Nuevo	T	18.2597	-98.0608	Puebla	MX	513
+San Francisco Morazán	T	14.1833	-89.0500	Chalatenango Department	SV	506
+San Francisco Cahuacuá	T	16.8962	-97.3058	Oaxaca	MX	503
+San Floro	T	38.8380	16.5187	Kalabrien	IT	444
+San Felipe de Jesús	T	29.8625	-110.2387	Sonora	MX	392
+San Felipe	T	-5.7704	-79.3137	Cajamarca	PE	382
+San Francisco Nuxaño	T	17.3806	-97.3442	Oaxaca	MX	362
+San Floriano del Collio	T	45.9809	13.5887	Friuli Venezia Giulia	IT	297
+San Francisco Cajonos	T	17.1705	-96.2503	Oaxaca	MX	268
+San Francisco Jaltepetongo	T	17.3859	-97.2634	Oaxaca	MX	263
+San Felice	T	46.4943	11.1302	Sydtyrolen	IT	244
+San Francisco Huehuetlán	T	18.1970	-96.9479	Oaxaca	MX	235
+San Francisco de Ravacayco	T	-14.9970	-73.3513	Ayacucho	PE	174
+San Fabian	T	16.1231	120.4056	Ilocosregionen	PH
+San Fabián de Alico	T	-36.5195	-71.5861	Ñuble	CL
+San Felices	T	41.9371	-2.0264	Kastilien-Leon	ES
+San Felipe de Oña	T	-3.4699	-79.1544	Azuay	EC
+San Fernando	T	12.3036	122.6004	Mimaropa	PH
+San Fernando	T	9.2109	-74.3180	Bolívar	CO
+San Fernano	T	-5.9014	-77.2708	San Martín	PE
+San Francisco	T	-12.6246	-73.7878	Ayacucho	PE
+San Francisco	T	-20.7167	-64.7000	Chuquisaca	BO
+San Francisco	T	10.5536	-71.7036	Zulia	VE
+San Francisco	T	5.9643	-75.1017	Antioquia	CO
+San Francisco	T	8.9924	-79.5082	Panamá	PA
+San Francisco	T	9.7769	125.4247	Caraga	PH
+San Francisco Libre	T	12.5050	-86.2994	Managua Department	NI
+San Francisco de Chinimbimi	T	-2.6791	-78.2145	Morona Santiago	EC
+San Francisco de Natabuela	T	0.3384	-78.1938	Imbabura	EC
+San Francisco de Onzole	T	0.8872	-79.0777	Esmeraldas	EC
+San Francisco de Sangayaico	T	-13.7952	-75.2482	Huancavelica	PE
+San Francisco de Yare	T	10.1779	-66.7465	Miranda	VE
+San Francisco del Norte	T	13.1992	-86.7710	Chinandega	NI
+San Francisco del Vergel	T	-4.6784	-79.0455	Zamora Chinchipe	EC
+Lago San Floriano	s	42.4333	11.3667	Toscana	IT
+Río San Francisco	a	42.7833	-8.8833	Provincia da Coruña, Galicien	ES

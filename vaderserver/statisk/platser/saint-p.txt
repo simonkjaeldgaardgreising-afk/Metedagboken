@@ -1,0 +1,215 @@
+Sankt Petersburg	T	59.9386	30.3141		RU	5351935	Saint Petersburg
+Saint Paul	T	44.9444	-93.0933	Minnesota	US	303176
+Saint Peters	T	51.3667	1.4167	England	GB	125370
+Saint-Paul	T	-21.0096	55.2713	Reunion	RE	105240
+Saint-Pierre	T	-21.3393	55.4781	Reunion	RE	84077
+Saint Peters	T	38.8003	-90.6265	Missouri	US	52575
+Saint-Priest	T	45.6965	4.9439	Auvergne-Rhône-Alpes	FR	41641
+Saint-Pol-sur-Mer	T	51.0312	2.3398	Hauts-de-France	FR	23635
+Saint Pierre	T	-20.2215	57.5343	Moka	MU	16704
+St. Peter Port	T	49.4598	-2.5353	St Peter Port	GG	16488	Saint Peter Port
+Saint-Pierre-des-Corps	T	47.3862	0.7485	Centre-Val de Loire	FR	15284
+Saint-Paul-lès-Dax	T	43.7257	-1.0528	New Aquitaine	FR	11839
+Saint Peter	T	44.3236	-93.9580	Minnesota	US	11196
+Saint-Pancrace	T	43.7441	7.2397	Provence-Alpes-Côte d'Azur	FR	10184
+Saint Philip	T	14.8961	-24.4956	São Filipe	CV	10097	São Filipe
+St. Pete Beach	T	27.7253	-82.7412	Florida	US	9346	Saint Pete Beach
+Saint-Pierre	T	43.2928	5.4068	Provence-Alpes-Côte d'Azur	FR	8836
+Saint-Pierre-lès-Elbeuf	T	49.2790	1.0431	Normandie	FR	8602
+Saint-Paul-Trois-Châteaux	T	44.3459	4.7636	Auvergne-Rhône-Alpes	FR	8028
+Saint-Pierre-de-Féric	T	43.7154	7.2384	Provence-Alpes-Côte d'Azur	FR	7940
+Saint-Pierre-du-Mont	T	43.8845	-0.5219	New Aquitaine	FR	7660
+Saint-Pol-de-Léon	T	48.6849	-3.9876	Bretagne	FR	7627
+Saint-Philippe	T	45.3760	-73.4811	Quebec	CA	7597
+Saint-Prix	T	49.0167	2.2667	Île-de-France	FR	7226
+Saint-Péray	T	44.9487	4.8451	Auvergne-Rhône-Alpes	FR	6922
+Saint-Philbert-de-Grand-Lieu	T	47.0357	-1.6409	Pays de la Loire	FR	6757
+Saint-Pierre-d'Oléron	T	45.9437	-1.3059	New Aquitaine	FR	6751
+Saint-Pierre-lès-Nemours	T	48.2673	2.6797	Île-de-France	FR	6435
+Saint-Pierre	T	46.7791	-56.1773		PM	6200
+Saint-Pierre-du-Perray	T	48.6106	2.4943	Île-de-France	FR	6140
+Saint-Priest-en-Jarez	T	45.4739	4.3768	Auvergne-Rhône-Alpes	FR	5924
+Saint-Pierre-d'Irube	T	43.4739	-1.4526	New Aquitaine	FR	5900
+Saint-Pol-sur-Ternoise	T	50.3811	2.3341	Hauts-de-France	FR	5603
+Saint-Pourçain-sur-Sioule	T	46.3075	3.2893	Auvergne-Rhône-Alpes	FR	5480
+Saint-Philippe	T	-21.3609	55.7679	Reunion	RE	5441
+Saint-Pie	T	45.5028	-72.9089	Quebec	CA	5438
+Saint-Pryvé-Saint-Mesmin	T	47.8818	1.8695	Centre-Val de Loire	FR	5382
+Saint-Pathus	T	49.0714	2.7989	Île-de-France	FR	5296
+Saint Paul Park	T	44.8422	-92.9913	Minnesota	US	5279
+Saint-Pée-sur-Nivelle	T	43.3565	-1.5506	New Aquitaine	FR	4682
+Saint-Privat-des-Vieux	T	44.1444	4.1288	Occitanie	FR	4496
+Saint-Prex	T	46.4796	6.4599	Vaud	CH	4461
+Saint-Pierre-de-Chandieu	T	45.6463	5.0148	Auvergne-Rhône-Alpes	FR	4357
+Saint-Pierre	T	14.7431	-61.1754	Martinique	MQ	4125
+Saint-Paul-en-Jarez	T	45.4851	4.5711	Auvergne-Rhône-Alpes	FR	3978
+Saint-Père-en-Retz	T	47.2070	-2.0450	Pays de la Loire	FR	3882
+Saint-Pantaléon-de-Larche	T	45.1412	1.4465	New Aquitaine	FR	3863
+Saint-Pair-sur-Mer	T	48.8145	-1.5676	Normandie	FR	3741
+Saint-Pierre-sur-Dives	T	49.0167	-0.0333	Normandie	FR	3658
+Saint-Palais-sur-Mer	T	45.6425	-1.0881	New Aquitaine	FR	3656
+Saint-Prosper	T	46.2117	-70.4806	Quebec	CA	3596
+Saint-Pascal	T	47.5181	-69.8030	Quebec	CA	3490
+Saint-Pierre-Montlimart	T	47.2698	-1.0274	Pays de la Loire	FR	3238
+Saint Peters	T	-33.9167	151.1833	New South Wales	AU	3199
+Saint-Paul-de-Vence	T	43.7000	7.1167	Provence-Alpes-Côte d'Azur	FR	2984
+Saint-Paul-d'Abbotsford	T	45.4354	-72.8827	Quebec	CA	2886
+Saint-Pierre	T	45.7115	7.2268	Aostadalen	IT	2830
+Saint-Pons-de-Thomières	T	43.4833	2.7667	Occitanie	FR	2792
+Saint-Priest-Taurion	T	45.8866	1.3999	New Aquitaine	FR	2678
+Saint-Parres-aux-Tertres	T	48.2978	4.1175	Grand Est	FR	2663
+Saint Paul’s	T	17.4061	-62.8356	Saint Paul Capesterre	KN	2460
+Saint-Philbert-de-Bouaine	T	46.9875	-1.5196	Pays de la Loire	FR	2413
+Saint-Prest	T	48.4911	1.5303	Centre-Val de Loire	FR	2385
+Saint-Pierre-Quiberon	T	47.5207	-3.1335	Bretagne	FR	2322
+Saint-Pierre-de-Varengeville	T	49.5024	0.9312	Normandie	FR	2318
+Saint Paul	T	41.2147	-98.4581	Nebraska	US	2290
+Saint-Pamphile	T	46.9578	-69.7806	Quebec	CA	2274
+Saint-Pierre-de-Plesguen	T	48.4470	-1.9137	Bretagne	FR	2174
+Saint-Paulien	T	45.1363	3.8129	Auvergne-Rhône-Alpes	FR	2162
+Saint-Paul-de-l'Île-aux-Noix	T	45.1293	-73.2787	Quebec	CA	2141
+Saint-Pierre-la-Palud	T	45.7909	4.6118	Auvergne-Rhône-Alpes	FR	2110
+Saint Paris	T	40.1284	-83.9597	Ohio	US	2089
+Saint-Paul-de-Fenouillet	T	42.8105	2.5044	Occitanie	FR	2049
+Saint-Palais	T	43.3283	-1.0340	New Aquitaine	FR	2038
+Saint Pauls	T	34.8066	-78.9711	North Carolina	US	2035
+Saint-Pierre-le-Moûtier	T	46.7928	3.1166	Bourgogne-Franche-Comté	FR	2023
+Saint-Père-Marc-en-Poulet	T	48.5880	-1.9240	Bretagne	FR	2008
+Saint Pierre du Bois Parish	T	49.4540	-2.6381	St Pierre du Bois	GG	2001
+Saint-Paul-de-Varces	T	45.0718	5.6425	Auvergne-Rhône-Alpes	FR	1978
+Saint-Paul-en-Chablais	T	46.3796	6.6248	Auvergne-Rhône-Alpes	FR	1876
+Saint Paul	T	38.8614	-90.7418	Missouri	US	1829
+Saint-Pierre-Église	T	49.6685	-1.4036	Normandie	FR	1829
+Saint-Pal-de-Mons	T	45.2463	4.2742	Auvergne-Rhône-Alpes	FR	1823
+Saint-Pierre-des-Nids	T	48.3993	-0.0996	Pays de la Loire	FR	1798
+Saint-Placide	T	45.5334	-74.1992	Quebec	CA	1784
+Saint-Pierre	T	49.9038	5.3875	Vallonien	BE	1773
+Saint-Paulet-de-Caisson	T	44.2628	4.5975	Occitanie	FR	1745
+Saint-Pierre-la-Cour	T	48.1148	-1.0265	Pays de la Loire	FR	1711
+Saint-Paterne	T	48.4165	0.1111	Pays de la Loire	FR	1651
+Saint-Paul-lès-Romans	T	45.0673	5.1321	Auvergne-Rhône-Alpes	FR	1613
+Saint-Paterne-Racan	T	47.6021	0.4848	Centre-Val de Loire	FR	1588
+Saint-Pabu	T	48.5650	-4.6003	Bretagne	FR	1561
+Saint-Pargoire	T	43.5285	3.5197	Occitanie	FR	1530
+Saint-Pierre-du-Chemin	T	46.6955	-0.7017	Pays de la Loire	FR	1521
+Saint-Priest-sous-Aixe	T	45.8173	1.0999	New Aquitaine	FR	1521
+Saint-Paul	T	49.4296	2.0076	Hauts-de-France	FR	1509
+Saint-Privat	T	44.6286	4.4149	Auvergne-Rhône-Alpes	FR	1508
+Saint Peter	T	43.8364	-88.3415	Wisconsin	US	1489
+Saint-Porchaire	T	45.8210	-0.7841	New Aquitaine	FR	1437
+Saint-Pierre-du-Vauvray	T	49.2321	1.2212	Normandie	FR	1412
+Saint-Privat-la-Montagne	T	49.1877	6.0387	Grand Est	FR	1408
+Saint-Pé-de-Bigorre	T	43.1036	-0.1599	Occitanie	FR	1391
+Saint-Prouant	T	46.7576	-0.9564	Pays de la Loire	FR	1390
+Saint-Paul	T	45.3984	4.2262	Auvergne-Rhône-Alpes	FR	1353
+Saint-Philibert	T	47.5868	-3.0003	Bretagne	FR	1344
+Saint-Pardoux	T	46.5714	-0.3060	New Aquitaine	FR	1337
+Saint-Pierre-des-Fleurs	T	49.2500	0.9667	Normandie	FR	1330
+Saint-Pierre-de-Bœuf	T	45.3837	4.7460	Auvergne-Rhône-Alpes	FR	1326
+Saint-Pierre-d'Aurillac	T	44.5718	-0.1919	New Aquitaine	FR	1312
+Saint-Parize-le-Châtel	T	46.8545	3.1827	Bourgogne-Franche-Comté	FR	1307
+Saint-Paul-de-Jarrat	T	42.9135	1.6603	Occitanie	FR	1302
+Saint-Paul-de-Varax	T	46.0969	5.1296	Auvergne-Rhône-Alpes	FR	1297
+Saint-Pierre-des-Échaubrognes	T	46.9892	-0.7444	New Aquitaine	FR	1290
+Saint-Pierre-du-Regard	T	48.8429	-0.5463	Normandie	FR	1289
+Saint-Pardoux-Isaac	T	44.6117	0.3728	New Aquitaine	FR	1270
+Saint-Paër	T	49.5145	0.8793	Normandie	FR	1241
+Saint-Paul-en-Forêt	T	43.5671	6.6921	Provence-Alpes-Côte d'Azur	FR	1232
+Saint-Philbert-du-Peuple	T	47.3929	-0.0442	Pays de la Loire	FR	1186
+Saint-Priest	T	44.7165	4.5463	Auvergne-Rhône-Alpes	FR	1178
+Saint-Paul	T	45.7505	1.4320	New Aquitaine	FR	1166
+Saint-Planchers	T	48.8227	-1.5260	Normandie	FR	1158
+Saint-Pardoux-la-Rivière	T	45.4944	0.7459	New Aquitaine	FR	1144
+Saint-Perreux	T	47.6688	-2.1078	Bretagne	FR	1136
+Saint-Paul-des-Landes	T	44.9436	2.3144	Auvergne-Rhône-Alpes	FR	1124
+Saint-Privat	T	45.1383	2.0990	New Aquitaine	FR	1119
+Saint-Piat	T	48.5467	1.5836	Centre-Val de Loire	FR	1114
+Saint-Porquier	T	44.0047	1.1770	Occitanie	FR	1094
+Saint-Pacôme	T	47.4046	-69.9502	Quebec	CA	1087
+Saint-Perdon	T	43.8656	-0.5907	New Aquitaine	FR	1087
+Saint-Pouange	T	48.2266	4.0398	Grand Est	FR	1076
+Saint Paul	T	33.0412	-96.5503	Texas	US	1066
+Saint-Père-sur-Loire	T	47.7667	2.3667	Centre-Val de Loire	FR	1062
+Saint-Pierre-en-Val	T	50.0217	1.4471	Normandie	FR	1054
+Saint-Projet	T	45.7379	0.3608	New Aquitaine	FR	1037
+Saint-Python	T	50.1900	3.4803	Hauts-de-France	FR	1036
+Saint Paul	T	39.4281	-85.6283	Indiana	US	1031
+Saint-Prime	T	48.5924	-72.3355	Quebec	CA	1021
+Saint-Paul-Cap-de-Joux	T	43.6469	1.9754	Occitanie	FR	1015
+Saint-Paul-en-Pareds	T	46.8238	-0.9864	Pays de la Loire	FR	1005
+Saint-Pierre-de-Bailleul	T	49.1233	1.3921	Normandie	FR	989
+Saint-Pierre-des-Landes	T	48.2739	-1.0280	Pays de la Loire	FR	985
+Saint-Parres-lès-Vaudes	T	48.1709	4.2166	Grand Est	FR	983
+Saint Paul	T	36.9054	-82.3110	Virginia	US	970
+Saint-Pierre-de-Maillé	T	46.6789	0.8432	New Aquitaine	FR	965
+Saint-Prim	T	45.4492	4.7845	Auvergne-Rhône-Alpes	FR	946
+Saint-Pierre-le-Vieux	T	46.3868	-0.7496	Pays de la Loire	FR	940
+Saint-Pierre-la-Garenne	T	49.1465	1.3962	Normandie	FR	921
+Saint-Pierre-du-Bosguérard	T	49.2629	0.8828	Normandie	FR	900
+Saint-Pierre-Eynac	T	45.0468	4.0338	Auvergne-Rhône-Alpes	FR	895
+Saint-Paul	T	45.1480	-0.6052	New Aquitaine	FR	890
+Saint-Pierre-de-Chartreuse	T	45.3428	5.8152	Auvergne-Rhône-Alpes	FR	865
+Saint-Pierre-de-Varennes	T	46.8420	4.4992	Bourgogne-Franche-Comté	FR	853
+Saint-Pern	T	48.2881	-1.9871	Bretagne	FR	850
+Saint-Paul-et-Valmalle	T	43.6272	3.6756	Occitanie	FR	846
+Saint-Pierre-de-la-Rivière-du-Sud	T	46.9200	-70.6296	Quebec	CA	840
+Saint-Philbert-sur-Risle	T	49.2961	0.6493	Normandie	FR	832
+Saint-Pierre-Brouck	T	50.8959	2.1866	Hauts-de-France	FR	832
+Saint-Papoul	T	43.3310	2.0368	Occitanie	FR	830
+Saint-Pompain	T	46.4411	-0.6001	New Aquitaine	FR	830
+Saint-Pierre-de-Chignac	T	45.1245	0.8559	New Aquitaine	FR	823
+Saint-Pierre-en-Port	T	49.8058	0.4974	Normandie	FR	822
+Saint-Paul-lès-Durance	T	43.6850	5.7077	Provence-Alpes-Côte d'Azur	FR	821
+Saint-Prix	T	46.2320	3.6510	Auvergne-Rhône-Alpes	FR	821
+Saint-Pandelon	T	43.6705	-1.0392	New Aquitaine	FR	801
+Saint-Paul-le-Jeune	T	44.3402	4.1536	Auvergne-Rhône-Alpes	FR	801
+Saint-Pierre-de-Manneville	T	49.3932	0.9338	Normandie	FR	795
+Saint-Pierre-de-Fursac	T	46.1473	1.5128	New Aquitaine	FR	793
+Saint-Pôtan	T	48.5577	-2.2913	Bretagne	FR	765
+Saint-Pierre-de-Clairac	T	44.1797	0.7606	New Aquitaine	FR	756
+Saint-Pierre-les-Étieux	T	46.7343	2.6229	Centre-Val de Loire	FR	753
+Saint-Pierre-de-Mésage	T	45.0465	5.7906	Auvergne-Rhône-Alpes	FR	725
+Saint-Priest-des-Champs	T	45.9925	2.7642	Auvergne-Rhône-Alpes	FR	710
+Saint-Priest-Bramefant	T	46.0289	3.4409	Auvergne-Rhône-Alpes	FR	696
+Saint-Pierre-de-Bressieux	T	45.3170	5.2868	Auvergne-Rhône-Alpes	FR	689
+Saint-Pierre	T	49.3009	2.6564	Hauts-de-France	FR	682
+Saint-Paul-les-Fonts	T	44.0823	4.6143	Occitanie	FR	669
+Saint-Paul-du-Vernay	T	49.1885	-0.7616	Normandie	FR	668
+Saint-Patrice	T	47.2844	0.2941	Centre-Val de Loire	FR	666
+Saint-Pey-de-Castets	T	44.8141	-0.0640	New Aquitaine	FR	664
+Saint-Privat-des-Prés	T	45.2256	0.2145	New Aquitaine	FR	664
+Saint-Pierre-Bois	T	48.3293	7.3629	Grand Est	FR	652
+Saint-Pierre-de-Trivisy	T	43.7613	2.4343	Occitanie	FR	642
+Saint-Philbert-des-Champs	T	49.2087	0.2829	Normandie	FR	640
+Saint-Puy	T	43.8763	0.4617	Occitanie	FR	630
+St. Paul	T	37.5189	-95.1733	Kansas	US	629	Saint Paul
+Saint-Priest-la-Feuille	T	46.2010	1.5356	New Aquitaine	FR	626
+Saint-Palais	T	47.2327	2.4195	Centre-Val de Loire	FR	619
+Saint-Pardoux-du-Breuil	T	44.4766	0.1928	New Aquitaine	FR	618
+Saint-Paul-sur-Isère	T	45.5980	6.4386	Auvergne-Rhône-Alpes	FR	617
+Saint-Péravy-la-Colombe	T	47.9988	1.7014	Centre-Val de Loire	FR	615
+Saint-Pierre-de-Rivière	T	42.9631	1.5557	Occitanie	FR	603
+Saint-Paul-du-Bois	T	47.0806	-0.5450	Pays de la Loire	FR	600
+Saint-Paul-la-Roche	T	45.4778	0.9983	New Aquitaine	FR	587
+Saint Paul	T	28.0995	-97.5558	Texas	US	584
+Saint-Priest-Ligoure	T	45.6514	1.2909	New Aquitaine	FR	583
+Saint-Paul	T	48.7423	-0.6327	Normandie	FR	575
+Saint-Pierre	T	48.3847	7.4727	Grand Est	FR	567
+Saint-Pons-de-Mauchiens	T	43.5133	3.5142	Occitanie	FR	560
+Saint-Pierre-sur-Orthe	T	48.2106	-0.2072	Pays de la Loire	FR	556
+Saint-Pois	T	48.7500	-1.0667	Normandie	FR	549
+Saint-Pierreville	T	44.8158	4.4870	Auvergne-Rhône-Alpes	FR	534
+Saint-Pierre-de-Véronne-à-Pike-River	T	45.1168	-73.0658	Quebec	CA	525
+Saint-Paul-Mont-Penit	T	46.7969	-1.6619	Pays de la Loire	FR	518
+Saint-Pierre-du-Val	T	49.3963	0.3664	Normandie	FR	517
+Saint-Paul-en-Gâtine	T	46.6329	-0.6161	New Aquitaine	FR	510
+Saint-Privé	T	47.6833	3.0000	Bourgogne-Franche-Comté	FR	508
+Saint Peters	T	16.7727	-62.2173	Saint Peter	MS
+Saint-Philippe-de-La Prairie	T	45.3572	-73.4771	Quebec	CA
+Saint-Pie-V	T	46.0035	-72.7469	Quebec	CA
+Saint-Pierre-les-Becquets	T	46.5001	-72.1991	Quebec	CA
+Saint-Polycarpe	T	45.3001	-74.2992	Quebec	CA
+Lac de Saint-Pardoux	s	46.0333	1.2823	New Aquitaine	FR
+Lac de Saint-Point	s	46.8160	6.3134	Doubs, Bourgogne-Franche-Comté	FR
+Saint Peter’s Lough	s	54.6525	-8.2086	County Donegal, Ulster	IE
+Saint-Pierre	a	50.6167	4.3000	Vallonien	BE

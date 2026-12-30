@@ -1,0 +1,879 @@
+Shanghai	T	31.2222	121.4581		CN	24874500
+Shantou	T	23.3549	116.6788	Guangdong	CN	3838900
+Shaoxing	T	30.0024	120.5786	Zhejiang	CN	2300000
+Shangqiu	T	34.4143	115.6561	Henan	CN	1859723
+Sharjah	T	25.3342	55.4122		AE	1800000
+Shangrao	T	28.4518	117.9429	Jiangxi	CN	1116486
+Shaoguan	T	24.8000	113.5833	Guangdong	CN	1028460
+Shangyu	T	30.0156	120.8711	Zhejiang	CN	839747
+Shaoyang	T	27.2382	111.4621	Hunan	CN	753194
+Shah Alam	T	3.0851	101.5328	Selangor	MY	740750
+Shangluo	T	33.8667	109.9306	Shaanxi	CN	531696
+Sha Tin	T	22.3833	114.1833		HK	495200
+Shanwei	T	22.7820	115.3475	Guangdong	CN	491766
+Sham Shui Po	T	22.3302	114.1595	Sham Shui Po District	HK	431090
+Shāhjānpur	T	27.8817	79.9092	Uttar Pradesh	IN	320434
+Shahrīār	T	35.6588	51.0577	Teheran	IR	309607
+Shahkot	T	31.5709	73.4853	Punjab	PK	244868
+Sjachty	T	47.7192	40.2160	Rostov oblast	RU	221312	Shakhty
+Shagamu	T	6.8485	3.6463	Ogun	NG	214558
+Shashamane	T	7.2000	38.6000	Oromia	ET	208400
+Shangri-La	T	27.8251	99.7078	Yunnan	CN	186400
+Shahuwadi	T	16.9099	73.9465	Maharashtra	IN	180322
+Shāhīn Shahr	T	32.8579	51.5529	Esfahan	IR	173329
+Shahrud	T	36.4182	54.9763	Semnan	IR	165000
+Shāntipur	T	23.2472	88.4330	Bengalen	IN	149983
+Sjachrisabz	T	39.0578	66.8342	Qasjqadarja	UZ	142700	Shahrisabz
+Shanhaiguan	T	40.0012	119.7540	Hebei	CN	140000
+Shahreẕā	T	32.0088	51.8641	Esfahan	IR	134952
+Shangzhi	T	45.2056	128.0024	Heilongjiang	CN	131006
+Shahr-e Kord	T	32.3261	50.8572	Chahar Mahal och Bakhtiari	IR	129153
+Shache	T	38.4167	77.2406	Xinjiang	CN	128145
+Shajing	T	22.7463	113.8190	Guangdong	CN	127089
+Shakargarh	T	32.2636	75.1601	Punjab	PK	126742
+Shahecheng	T	36.9383	114.5058	Hebei	CN	125132
+Shahr-e Ṣadrā	T	29.7997	52.5022	Fars	IR	122226
+Shahdad Kot	T	27.8473	67.9068	Sindh	PK	120687
+Shaoshan	T	27.9167	112.5167	Hunan	CN	118000
+Shahre Jadide Andisheh	T	35.6803	51.0193	Teheran	IR	116062
+Shahdadpur	T	25.9254	68.6228	Sindh	PK	113342
+Shaowu	T	27.3409	117.4831	Fujian	CN	112585
+Shaping	T	22.7702	112.9578	Guangdong	CN	107589
+Shāhzādpur	T	24.1769	89.5988	Rajshahi	BD	102420
+Shabqadar	T	34.2160	71.5548	Nordvästra gränsprovinsen	PK	102340
+Shahrak-e Pardīsān	T	34.5573	50.8020	Qom	IR	100000
+Shāmli	T	29.4497	77.3096	Uttar Pradesh	IN	97966
+Shahdol	T	23.2936	81.3619	Madhya Pradesh	IN	89289
+Shanting	T	35.0753	117.4578	Shandong	CN	80843
+Sha Tin Wai	T	22.3776	114.1975	Sha Tin	HK	80000
+Sjadrinsk	T	56.0862	63.6382	Kurgan	RU	79479	Shadrinsk
+Shap Pat Heung	T	22.4248	114.0358	Yuen Long	HK	77775
+Shangmei	T	27.7428	111.2956	Hunan	CN	75233
+Shancheng	T	34.7953	116.0817	Shandong	CN	74459
+Shāhābād	T	27.6431	79.9402	Uttar Pradesh	IN	73606
+Shakhtarsk	T	48.0566	38.4383	Donetsk oblast	UA	71700
+Shangsi	T	22.1563	107.9795	Guangxi	CN	71468
+Shahrixon	T	40.7133	72.0571	Andizjan	UZ	71400
+Shankou	T	21.6000	109.7167	Guangxi	CN	70153
+Shājāpur	T	23.4264	76.2777	Madhya Pradesh	IN	69263
+Shajing Town	T	22.7385	113.8076	Guangdong	CN	67093
+Shaozhuang	T	36.7470	118.3166	Shandong	CN	66728
+Shangkou	T	36.9656	118.8831	Shandong	CN	65770
+Shawnee	T	39.0417	-94.7202	Kansas	US	65046
+Shanwang	T	36.5454	118.7110	Shandong	CN	63195
+Shāhāda	T	21.5454	74.4711	Maharashtra	IN	61376
+Shanhecun	T	45.7113	128.5803	Heilongjiang	CN	57550
+Sharifabad	T	33.4341	73.3628	Punjab	PK	55027
+Shāhpur	T	16.6960	76.8422	Karnataka	IN	53366
+Shāhābād	T	17.1307	76.9436	Karnataka	IN	52952
+Shahr-e Bābak	T	30.1165	55.1186	Kerman	IR	51620
+Shanji	T	34.2047	117.5956	Jiangsu	CN	50617
+Shakiso	T	5.7649	38.9101	Oromia	ET	47500
+Shaji	T	33.9000	118.1333	Jiangsu	CN	46696
+Shangyun	T	23.0519	99.8284	Yunnan	CN	44918
+Sharypovo	T	55.5400	89.2006	Krasnojarsk	RU	42773
+Shāhābād	T	30.1678	76.8705	Haryana	IN	42607
+Shādegān	T	30.6492	48.6650	Khuzestan	IR	41733
+Shakhtinsk	T	49.7071	72.5932	Qaraghandy oblysy	KZ	41602
+Shāhīn Dezh	T	36.6793	46.5669	Västazarbaijan	IR	41442
+Shamkhir	T	40.8297	46.0178	Şǝmkir	AZ	41300
+Shamakhi	T	40.6314	48.6414	Şamaxı	AZ	40300
+Shakopee	T	44.7980	-93.5269	Minnesota	US	39981
+Sharm el Sheikh	T	27.9158	34.3299	Sina al-Janubiyya	EG	38478	Sharm el-Sheikh
+Shawinigan	T	46.5667	-72.7491	Quebec	CA	38211
+Shahbazpur	T	26.3051	87.2887	Bihar	IN	38000
+Shahe	T	22.5523	113.9791	Guangdong	CN	37722
+Shāhābād	T	28.5668	79.0096	Uttar Pradesh	IN	34962
+Shāhpura	T	27.3912	75.9596	Rajasthan	IN	33895
+Shawei	T	22.5200	114.0338	Guangdong	CN	32980
+Shaqlāwah	T	36.4042	44.3256	Erbil	IQ	32599
+Shamshabad	T	17.2519	78.4184	Telangana	IN	32583
+Shaodian	T	34.1333	118.4333	Jiangsu	CN	32448
+Shaqra	T	25.2402	45.2510	Ar-Riyad	SA	32215
+Shafi Pur Ranhola	T	28.6573	77.0400	Delhi	IN	31944
+Sharqpur Sharif	T	31.4612	74.1009	Punjab	PK	31855
+Shawnee	T	35.3273	-96.9253	Oklahoma	US	31286
+Shambu	T	9.5667	37.1000	Oromia	ET	31100
+Shamsābād	T	27.0172	78.1236	Uttar Pradesh	IN	31009
+Shaping	T	30.4746	107.4359	Chongqing	CN	30928
+Shagang	T	21.6667	109.0333	Guangxi	CN	30710
+Shangpa	T	26.9195	98.9516	Yunnan	CN	30129
+Shatura	T	55.5726	39.5342	Moskva oblast	RU	30069
+Shar’ya	T	58.3685	45.5162	Kostroma	RU	29800
+Shahrak-e Qods	T	35.7594	51.3760	Teheran	IR	29774
+Shāhbāzpur Town	T	24.0530	91.1719	Chittagong	BD	29757
+Shāhpura	T	25.6209	74.9249	Rajasthan	IN	29259
+Shahhat	T	32.8043	21.8661	Al Jabal al Akhdar	LY	29206
+Shangi	T	-2.4036	29.0059	Västra provinsen	RW	28064
+Shanwa	T	-3.1667	33.7667	Simiyu	TZ	28000
+Shaker Heights	T	41.4739	-81.5371	Ohio	US	27646
+Shakhtarske	T	48.3479	36.3964	Dnipropetrovsk	UA	27573
+Shalqar	T	47.8315	59.6193	Aktobe	KZ	27399
+Shakaskraal	T	-29.4493	31.2153	KwaZulu-Natal	ZA	27345
+Shalkar	T	48.0333	48.9000	Atyrau Oblisi	KZ	27072
+Shāhganj	T	26.0496	82.6842	Uttar Pradesh	IN	26510
+Shaykh Miskīn	T	32.8267	36.1605	Dar'a	SY	25920
+Sham Tseng	T	22.3667	114.0500	Tsuen Wan	HK	25893
+Shahrak-e Ţāleqānī	T	30.8350	50.1987	Khuzestan	IR	25808
+Shanghuang	T	31.3205	109.4842	Chongqing	CN	25648
+Shāhedshahr	T	35.5729	51.0850	Teheran	IR	25544
+Shardara	T	41.2583	67.9699	Turkistan	KZ	25356
+Shamsābād	T	27.5371	79.4380	Uttar Pradesh	IN	25266
+Sjali	T	43.1481	45.9019	Tjetjenien	RU	25000	Shali
+Shahe	T	30.8282	108.3503	Chongqing	CN	24915
+Shāmgarh	T	24.1882	75.6390	Madhya Pradesh	IN	24637
+Shandan	T	34.7511	104.8313	Gansu	CN	24235
+Shahriston	T	39.7745	68.8093	Sughd	TJ	22903
+Shakhun’ya	T	57.6760	46.6117	Nizjnij Novgorod	RU	22400
+Shabestar	T	38.1804	45.7028	Östazarbaijan	IR	22181
+Shahrak-e ‘Alā’īn	T	35.5823	51.4556	Teheran	IR	21594
+Shawan	T	33.6274	104.5637	Gansu	CN	21551
+Shahpur Chakar	T	26.1541	68.6501	Sindh	PK	21446
+Shangchong	T	26.2532	108.6578	Guizhou	CN	21425
+Shāzand	T	33.9313	49.4063	Markazi	IR	21181
+Shama Junction	T	5.0181	-1.6644	Western	GH	20946
+Shanghe	T	30.1604	105.9340	Chongqing	CN	20654
+Sharīfābād	T	36.2117	50.1500	Qazvin	IR	20347
+Shāhpur	T	21.2374	76.2256	Madhya Pradesh	IN	19719
+Shaoyun	T	29.9846	105.9842	Chongqing	CN	19174
+Shāhpur	T	29.3501	77.5516	Uttar Pradesh	IN	18874
+Shādīpur Julāna	T	29.1237	76.4052	Haryana	IN	18755
+Shafter	T	35.5005	-119.2718	Kalifornien	US	18336
+Shaoyu	T	34.0641	105.3651	Gansu	CN	18327
+Shāhpur	T	25.6029	84.4041	Bihar	IN	17767
+Shaw	T	38.9121	-77.0214	District of Columbia	US	17639
+Shajing Residential District	T	22.7318	113.8119	Guangdong	CN	17093
+Shaktinagar	T	16.3649	77.3586	Karnataka	IN	17088
+Shāhgarh	T	24.3136	79.1181	Madhya Pradesh	IN	16300
+Shahr Sultan	T	29.5752	71.0221	Punjab	PK	16166
+Shahrak-e Mohandesī-ye Zerā‘ī	T	35.7720	50.9560	Alborz	IR	16104
+Shāhi	T	28.5502	79.3176	Uttar Pradesh	IN	16064
+Shahrak	T	34.1074	64.3052	Ghor	AF	15967
+Shan Chaung	T	16.8603	96.0901	Yangonregionen	MM	15934
+Shāl	T	35.8981	49.7691	Qazvin	IR	15290
+Shadwell	T	51.5114	-0.0566	England	GB	15110
+Shanto	T	7.0236	37.8608	South Ethiopia Regional State	ET	15020
+Shahbā	T	32.8524	36.6285	As-Suwayda'	SY	14784
+Shatian	T	21.5194	109.6557	Guangxi	CN	14686
+Shāhkot	T	31.0817	75.3371	Punjab	IN	14488
+Shani	T	10.2182	12.0606	Borno	NG	14305
+Shankill	T	53.2261	-6.1244	Leinster	IE	14257
+Shahpur	T	32.2682	72.4688	Punjab	PK	14153
+Shankargarh	T	25.1820	81.6177	Uttar Pradesh	IN	14137
+Sharonville	T	39.2681	-84.4133	Ohio	US	13774
+Shāhpura	T	23.1366	79.6640	Madhya Pradesh	IN	13601
+Sharon	T	41.2331	-80.4934	Pennsylvania	US	13562
+Shāhpur	T	24.0312	84.0543	Jharkhand	IN	13513
+Shaktinagar	T	22.1996	69.6591	Gujarat	IN	13463
+Shau Kei Wan	T	22.2777	114.2286	Eastern District	HK	13442
+Shazi	T	30.0278	108.4079	Chongqing	CN	13338
+Shakhan	T	49.8196	72.6541	Qaraghandy oblysy	KZ	13273
+Shāhpur	T	23.8937	79.0507	Madhya Pradesh	IN	13066
+Shahritus	T	37.2621	68.1385	Chatlon	TJ	13042
+Shadow Hills	T	34.2619	-118.3517	Kalifornien	US	13000
+Shaliuhe	T	37.3260	100.1344	Qinghai	CN	12964
+Shāhpur	T	22.1561	70.7707	Gujarat	IN	12867
+Shalateen	T	23.1323	35.5909	Guvernementet Al-Bahr al-Ahmar	EG	12443
+Shalātīn	T	23.1391	35.5982	Guvernementet Al-Bahr al-Ahmar	EG	12421
+Sharāfat	T	32.0877	48.7684	Khuzestan	IR	11757
+Shatou Residential	T	22.5283	114.0430	Guangdong	CN	11738
+Shaydon	T	40.6699	70.3502	Sughd	TJ	11705
+Shāhāpur	T	19.4523	73.3257	Maharashtra	IN	11623
+Shalushka	T	43.5325	43.5661	Kabardinien-Balkarien	RU	11577
+Shady Hills	T	28.4100	-82.5429	Florida	US	11523
+Shailer Park	T	-27.6498	153.1775	Queensland	AU	11517
+Shagonar	T	51.5340	92.9316	Tuva	RU	11415
+Shaba	T	29.4815	108.6386	Chongqing	CN	11414
+Shahr-e Emām	T	32.2277	48.4260	Khuzestan	IR	11393
+Shamsābād	T	23.8149	77.4957	Madhya Pradesh	IN	11329
+Shamsābād	T	32.2984	48.4291	Khuzestan	IR	10858
+Shakawe	T	-18.3654	21.8422	Northwest	BW	10589
+Shakhovskaya	T	56.0308	35.5064	Moskva oblast	RU	10353
+Shamva	T	-17.3116	31.5756	Mashonaland Central	ZW	10317
+Shāpūr Jān	T	29.5323	52.4668	Fars	IR	10280
+Shannon	T	52.7039	-8.8642	Munster	IE	10256
+Shasta Lake	T	40.6804	-122.3708	Kalifornien	US	10159
+Shayu	T	30.2428	106.3673	Chongqing	CN	10117
+Shaba	T	33.7311	105.5641	Gansu	CN	10107
+Shakhtërsk	T	49.1680	142.1157	Sachalin	RU	10100
+Shangde	T	32.9073	104.7696	Gansu	CN	9905
+Shāhjahānpur	T	27.9974	76.4491	Rajasthan	IN	9837
+Shayan	T	43.0340	69.3805	Turkistan	KZ	9536
+Shanmen	T	34.6855	106.3630	Gansu	CN	9486
+Shahrak-e Ja‘farīyeh	T	35.6630	50.9970	Teheran	IR	9452
+Shāhpur	T	23.0245	81.0038	Madhya Pradesh	IN	9394
+Shahe Residential	T	22.5354	113.9800	Guangdong	CN	9302
+Shatale	T	-24.7957	31.0471	Mpumalanga	ZA	9155
+Shawano	T	44.7822	-88.6090	Wisconsin	US	9128
+Shar	T	49.5872	81.0488	Abai Region	KZ	9087
+Shawnessy	T	50.9069	-114.0819	Alberta	CA	9055
+Shahr-e Pīr	T	28.3104	54.3347	Fars	IR	8927
+Shamshi	T	31.8664	77.1472	Himachal Pradesh	IN	8870
+Sharīfābād	T	35.4270	51.7846	Teheran	IR	8870
+Shatki	T	55.1877	44.1207	Nizjnij Novgorod	RU	8773
+Shaughnessy	T	49.2500	-123.1333	British Columbia	CA	8430
+Shamkhal	T	43.0596	47.3373	Dagestan	RU	8375
+Shaft	T	37.1702	49.3998	Gilan	IR	8184
+Shaţḩah	T	35.5051	36.2438	Guvernementet Hamah	SY	8076
+Sharlyk	T	52.9260	54.7409	Orenburg	RU	8072
+Shanklin	T	50.6261	-1.1785	England	GB	8055
+Shabānkāreh	T	29.4723	50.9952	Bushehr	IR	7900
+Shangus	T	33.6969	75.2837	Jammu and Kashmir	IN	7875
+Sharïngol	T	49.2373	106.4300	Selenga	MN	7795
+Sha‘ab	T	32.8901	35.2388	Norra distriktet	IL	7789
+Sha'biyyat Al Hiyar	T	24.5824	55.7467	Emiratet Abu Dhabi	AE	7610
+Shahrak-e Goldasteh	T	35.6044	51.2707	Teheran	IR	7602
+Shajin	T	33.9884	104.8124	Gansu	CN	7558
+Shahbāz	T	33.8794	49.5319	Markazi	IR	7536
+Sharur City	T	39.5530	44.9799	Nachitjevan	AZ	7500
+Shanga	T	11.2137	4.5794	Kebbi	NG	7471
+Shālāsh	T	36.9084	53.9265	Mazandaran	IR	7384
+Shaftesbury	T	51.0053	-2.1933	England	GB	7314
+Shamil’kala	T	42.6871	46.8685	Dagestan	RU	7163
+Shamokin	T	40.7890	-76.5589	Pennsylvania	US	7162
+Shahrak-e Shāţarreh	T	35.5879	51.2872	Teheran	IR	7150
+Shabo	T	46.1266	30.3857	Odessa oblast	UA	7108
+Sharhorod	T	48.7356	28.0846	Vinnytsia oblast	UA	7067
+Shangxing	T	22.7318	113.8302	Guangdong	CN	7032
+Shalamzār	T	32.0465	50.8164	Chahar Mahal och Bakhtiari	IR	6899
+Shanyang	T	26.6702	119.2051	Fujian	CN	6810
+Shangzi	T	22.5811	113.9084	Guangdong	CN	6782
+Shanling	T	29.7363	108.6198	Chongqing	CN	6753
+Sharanga	T	57.1770	46.5380	Nizjnij Novgorod	RU	6709
+Shalya	T	57.2471	58.7298	Sverdlovsk	RU	6689
+Shanwangping	T	29.1475	107.3120	Chongqing	CN	6532
+Sharkan	T	57.2989	53.8712	Udmurtien	RU	6523
+Shakhbout City	T	24.3673	54.6372	Emiratet Abu Dhabi	AE	6515
+Shaffa	T	10.5067	12.3331	Borno	NG	6508
+Shahrak-e Pābedānā	T	31.1344	56.3981	Kerman	IR	6503
+Shahrak-e Salmān Fārsī	T	32.2021	48.2808	Khuzestan	IR	6418
+Shajiang	T	26.7825	119.9669	Fujian	CN	6310
+Shatrovo	T	56.5198	64.6330	Kurgan	RU	6295
+Shahe	T	30.2825	107.5664	Chongqing	CN	6228
+Shankrampet	T	18.0493	77.9142	Telangana	IN	6227
+Shahrak-e Madanī	T	30.5474	49.2593	Khuzestan	IR	6089
+Sharkovshchina	T	55.3681	27.4697	Vitsebsks voblast	BY	5945
+Shāhpūrābād	T	32.8434	51.7432	Esfahan	IR	5915
+Shashe Mooke	T	-21.1879	27.3787	Central	BW	5897
+Shawmont	T	40.0529	-75.2360	Pennsylvania	US	5850
+Shady Side	T	38.8418	-76.5122	Maryland	US	5803
+Shamkhal-Termen	T	43.0339	47.3105	Dagestan	RU	5774
+Shahrak-e Qamşar	T	35.5085	51.4024	Teheran	IR	5717
+Sharon Hill	T	39.9065	-75.2716	Pennsylvania	US	5702
+Shatsk	T	54.0237	41.7170	Rjazan	RU	5686
+Shangping	T	34.1756	104.8615	Gansu	CN	5667
+Sharon	T	42.1237	-71.1787	Massachusetts	US	5658
+Shankar	T	31.1481	75.5323	Punjab	IN	5639
+Shantobe	T	52.4538	68.1748	Aqmola	KZ	5626
+Sharan	T	54.8211	53.9922	Basjkirien	RU	5555
+Shādbād-e Mashāyekh	T	37.9891	46.3585	Östazarbaijan	IR	5524
+Shangan	T	29.0827	108.3548	Chongqing	CN	5410
+Shahrak-e Emām Ḩasan	T	35.4885	51.3457	Teheran	IR	5394
+Shahrinav	T	38.5709	68.3350	Republican Subordination	TJ	5385
+Shalazhi	T	43.0948	45.3590	Tjetjenien	RU	5319
+Shatsk	T	51.4993	23.9359	Volyn oblast	UA	5266
+Shahdād	T	30.4174	57.7067	Kerman	IR	5217
+Shaqqā	T	32.8977	36.6965	As-Suwayda'	SY	5116
+Shaw Heights	T	39.8525	-105.0431	Colorado	US	5116
+Shalmān	T	37.1551	50.2146	Gilan	IR	5102
+Shazui	T	22.5194	114.0327	Guangdong	CN	5092
+Shannon	T	46.8803	-71.5146	Quebec	CA	5086
+Shahe Jiangong	T	22.5502	113.9921	Guangdong	CN	5073
+Shanor-Northvue	T	40.9104	-79.9156	Pennsylvania	US	5051
+Shady Hollow	T	30.1649	-97.8622	Texas	US	5004
+Sha Tau Kok	T	22.5457	114.2238	North District	HK	5001
+Sharabīān	T	37.8817	47.1012	Östazarbaijan	IR	4877
+Shahrak-e Bābā Salmān	T	35.6637	51.1150	Teheran	IR	4859
+Sha'biyyat Milе̄hah	T	25.1352	55.8843	Sharjah	AE	4768
+Shazikou	T	36.1150	120.5372	Shandong	CN	4750
+Shahr Derāz	T	27.1833	60.7258	Sistan och Baluchistan	IR	4618
+Shahbuz	T	39.4072	45.5739	Nachitjevan	AZ	4600
+Shām Churāsi	T	31.5003	75.7492	Punjab	IN	4426
+Shahumyan	T	39.9417	44.5723	Ararat	AM	4387
+Shaijing	T	33.9935	105.5428	Gansu	CN	4361
+Shabelkivka	T	48.7529	37.4923	Donetsk oblast	UA	4354
+Shāhpur	T	22.1953	77.9068	Madhya Pradesh	IN	4302
+Sharpsville	T	41.2592	-80.4720	Pennsylvania	US	4271
+Shahrak-e Almahdī	T	33.4413	49.4928	Lorestan	IR	4261
+Shahrak-e Shahīd Moḩammad Nūrī	T	32.0059	48.8299	Khuzestan	IR	4256
+Sharafkhāneh	T	38.1771	45.4881	Östazarbaijan	IR	4244
+Shalinskoye	T	55.7174	93.7517	Krasnojarsk	RU	4198
+Shatalovo	T	54.3340	32.4465	Smolensk	RU	4142
+Shabāb	T	33.7480	46.6376	Ilam	IR	4088
+Sharlston	T	53.6696	-1.4129	England	GB	4028
+Shangwei Yuanxin	T	22.6033	113.8544	Guangdong	CN	4012
+Shakar	T	31.9720	75.0638	Punjab	IN	4001
+Shallotte	T	33.9732	-78.3858	North Carolina	US	3991
+Shawnigan Lake	T	48.6506	-123.6449	British Columbia	CA	3908
+Shabla	T	43.5398	28.5343	Dobrich	BG	3901
+Shabrovskiy	T	56.6360	60.5806	Sverdlovsk	RU	3868
+Shahjangi	T	25.2314	86.9543	Bihar	IN	3866
+Shablykino	T	52.8564	35.1975	Orjol	RU	3848
+Shahrak-e Emam	T	28.8526	55.0156	Fars	IR	3840
+Shangani	T	-19.7833	29.3667	Midlands	ZW	3835
+Shalqīya	T	44.0095	67.4106	Kyzylorda	KZ	3822
+Shahrabad	T	29.0247	51.2526	Bushehr	IR	3787
+Shannon Hills	T	34.6201	-92.3954	Arkansas	US	3786
+Shahrak-e Mohājerīn	T	32.3499	48.4609	Khuzestan	IR	3774
+Shadyside	T	39.9709	-80.7506	Ohio	US	3714
+Shark River Hills	T	40.1940	-74.0487	New Jersey	US	3697
+Shan Te Gyi Upper	T	17.0374	96.3029	Yangonregionen	MM	3647
+Shamary	T	57.3434	58.2199	Sverdlovsk	RU	3605
+Shavano Park	T	29.5849	-98.5525	Texas	US	3527
+Shalvey	T	-33.7269	150.8053	New South Wales	AU	3437
+Sharpes	T	28.4322	-80.7601	Florida	US	3411
+Sharpsburg	T	40.4945	-79.9264	Pennsylvania	US	3398
+Shackelford	T	37.6138	-120.9927	Kalifornien	US	3371
+Shannondale	T	39.2171	-77.8075	West Virginia	US	3358
+Shapu	T	22.7806	113.8251	Guangdong	CN	3321
+Shaturtorf	T	55.5671	39.4213	Moskva oblast	RU	3312
+Sha Bwa	T	16.6093	95.9379	Yangonregionen	MM	3295
+Shaami-Yurt	T	43.2265	45.3882	Tjetjenien	RU	3209
+Shabian	T	22.5962	113.8450	Guangdong	CN	3208
+Shahriyar	T	40.6120	48.6443	Şamaxı	AZ	3200
+Shalanky	T	48.2275	22.8820	Transkarpatiens oblast	UA	3152
+Shanmen	T	27.2250	110.6928	Hunan	CN	3130
+Shangqi Village	T	24.4114	118.2164	Fujian	TW	3113
+Sjaumiani	T	41.3513	44.7645	Nedre Kartlien	GE	3107	Shaumiani
+Shanxia	T	24.9380	118.8817	Fujian	CN	3093
+Shata	T	-24.7719	31.0394	Mpumalanga	ZA	3073
+Sha Tin Pass Estate	T	22.3498	114.1951	Wong Tai Sin District	HK	3063
+Sharga	T	49.0419	102.0893	Bulgan	MN	3048
+Shalyhyne	T	51.5699	34.1251	Sumy oblast	UA	3031
+Shamīl-e Bālā	T	28.1449	56.0930	Hormozgan	IR	3028
+Shady Spring	T	37.7057	-81.0984	West Virginia	US	2998
+Shady Cove	T	42.6107	-122.8125	Oregon	US	2904
+Shady Shores	T	33.1651	-97.0294	Texas	US	2866
+Shackle Island	T	36.3706	-86.6167	Tennessee	US	2844
+Shangecun	T	22.5785	113.9042	Guangdong	CN	2816
+Shakhta	T	59.0905	57.6575	Perm	RU	2767
+Shalakusha	T	62.2247	40.2539	Archangelsk	RU	2684
+Shafranovo	T	53.9667	54.7667	Basjkirien	RU	2611
+Shamsābād	T	32.1664	50.8535	Chahar Mahal och Bakhtiari	IR	2609
+Shallowater	T	33.6890	-101.9982	Texas	US	2555
+Shabel’skoye	T	46.8528	38.4728	Krasnodar	RU	2500
+Shahumyan	T	40.7748	44.5460	Lori	AM	2491
+Shahrak-e Towḩīd	T	32.2871	48.4283	Khuzestan	IR	2451
+Shapleigh	T	43.5406	-70.8481	Maine	US	2418
+Shahrestān	T	37.4209	49.8111	Gilan	IR	2385
+Sharovechka	T	49.4173	26.9202	Chmelnytskyj oblast	UA	2359
+Shawbury	T	52.7910	-2.6618	England	GB	2317
+Shahrak-e Kheybar	T	32.1519	48.5296	Khuzestan	IR	2301
+Shādbād-e ‘Olyā	T	37.9824	46.4207	Östazarbaijan	IR	2229
+Sharan	T	33.1757	68.7305	Paktika	AF	2200
+Shawnee Hills	T	39.6528	-83.7869	Ohio	US	2171
+Shangaly	T	61.1284	43.3343	Archangelsk	RU	2164
+Shad Bay	T	44.5229	-63.7874	Nova Scotia	CA	2053
+Shawnee Slopes	T	50.9264	-114.0833	Alberta	CA	2020
+Sha‘ar Efrayim	T	32.2898	34.9970	Centrala distriktet	IL	2020
+Shavertown	T	41.3198	-75.9380	Pennsylvania	US	2019
+Sharpton/Glenvale	T	44.3280	-76.6247	Ontario	CA	2005
+Sharpsburg	T	35.8671	-77.8291	North Carolina	US	2003
+Shahrak-e Nahāl Va Baz̄r	T	35.7902	50.9495	Alborz	IR	2001
+Shamrock	T	35.2142	-100.2490	Texas	US	1989
+Sha‘alvim	T	31.8700	34.9872	Centrala distriktet	IL	1987
+Shahrak-e Kūlūrī	T	32.3528	48.4706	Khuzestan	IR	1941
+Sha‘abjereh	T	31.0469	56.2071	Kerman	IR	1883
+Shawnee Land	T	39.1915	-78.3456	Virginia	US	1873
+Shannon	T	34.3368	-85.0713	Georgia	US	1862
+Shaw	T	33.6021	-90.7746	Mississippi	US	1841
+Shaowa	T	34.9783	103.5621	Gansu	CN	1808
+Sharnbrook	T	52.2261	-0.5443	England	GB	1795
+Shadeland	T	40.3736	-86.9489	Indiana	US	1784
+Shahrak-e Beheshtī	T	37.1641	54.9677	Golestan	IR	1778
+Shatoy	T	42.8715	45.6909	Tjetjenien	RU	1775
+Shamsābād	T	27.1865	60.3652	Sistan och Baluchistan	IR	1774
+Shannon	T	34.1162	-88.7117	Mississippi	US	1771
+Shasta	T	40.5993	-122.4920	Kalifornien	US	1771
+Shaganappi	T	51.0385	-114.1280	Alberta	CA	1765
+Shatin	T	39.8361	45.3029	Vayots Dzor	AM	1734
+Shamrock	T	32.5993	-96.8875	Texas	US	1727
+Shamokin Dam	T	40.8487	-76.8197	Pennsylvania	US	1706
+Shamanka	T	52.0724	103.8243	Irkutsk	RU	1700
+Sharivka	T	50.0208	35.4456	Charkiv oblast	UA	1680
+Shakhi	T	53.3361	83.3624	Altaj	RU	1675
+Shāhīnī	T	34.9267	46.7883	Kurdistan	IR	1663
+Shaunavon	T	49.6501	-108.4181	Saskatchewan	CA	1658
+Shannon	T	33.4046	-84.4683	Georgia	US	1654
+Shannon	T	-40.5483	175.4202	Manawatu-Wanganui	NZ	1610
+Sharalday	T	51.0237	107.6446	Burjatien	RU	1600
+Sharakpur	T	31.1406	75.5076	Punjab	IN	1587
+Sharon	T	42.5025	-88.7290	Wisconsin	US	1586
+Shanglin	T	24.4276	118.2305	Fujian	TW	1570
+Shabīlū-ye Soflá	T	37.0057	46.1451	Västazarbaijan	IR	1533
+Shabīlū-ye ‘Olyā	T	37.0039	46.1502	Västazarbaijan	IR	1494
+Shamrayeve	T	48.2992	30.2174	Kirovohrad oblast	UA	1491
+Shahrak-e Nāmjū	T	27.3392	56.3335	Hormozgan	IR	1438
+Sharon	T	31.7896	-89.0987	Mississippi	US	1406
+Sharbot Lake	T	44.7739	-76.6872	Ontario	CA	1400
+Shattuck	T	36.2761	-99.8828	Oklahoma	US	1385
+Shahr Kolā	T	36.5482	51.9981	Mazandaran	IR	1367
+Shadwell	T	53.8546	-1.4726	England	GB	1352
+Shave Tsiyyon	T	32.9810	35.0833	Norra distriktet	IL	1321
+Shangcang	T	39.8994	117.3881	Tianjin	CN	1312
+Shawsville	T	37.1685	-80.2553	Virginia	US	1310
+Sharon	T	-24.8759	152.2699	Queensland	AU	1305
+Shandon	T	35.6553	-120.3754	Kalifornien	US	1295
+Shadoxhurst	T	51.1080	0.8192	England	GB	1287
+Shamsābād-e Borzū	T	29.9659	52.8533	Fars	IR	1281
+Sham‘ Jū	T	26.4974	57.1304	Hormozgan	IR	1280
+Shahumyan	T	40.2139	44.3001	Armavir	AM	1277
+Shamsī	T	32.0991	54.1100	Yazd	IR	1267
+Shayi Community	T	22.7373	113.8047	Guangdong	CN	1265
+Shap	T	54.5315	-2.6755	England	GB	1264
+Sharp-Leadenhall	T	39.2768	-76.6177	Maryland	US	1260
+Shawville	T	45.6001	-76.4827	Quebec	CA	1203
+Shal’skiy	T	61.7970	36.0168	Karelska republiken	RU	1200
+Shakar Pur Baramad	T	28.6208	77.2794	Delhi	IN	1178
+Shahīd Kāmjū	T	36.3851	59.6438	Razavikhorasan	IR	1171
+Shamiram	T	40.2765	44.0985	Aragatsotn	AM	1170
+Shawneetown	T	37.7131	-88.1867	Illinois	US	1164
+Shaburnovo	T	56.5500	37.9333	Moskva oblast	RU	1155
+Shaki	T	39.5650	45.9986	Siunik	AM	1152
+Shamsābād	T	27.4392	57.9028	Kerman	IR	1151
+Shalīvand	T	37.3870	46.4396	Östazarbaijan	IR	1114
+Shāhānpur	T	23.7527	89.1080	Khulna	BD	1106
+Shaumyanovsk	T	40.4179	46.5648	Goranboj	AZ	1100	Ashaghi Aghjakand
+Shanghua	T	22.5807	113.9039	Guangdong	CN	1093
+Shafer	T	45.3869	-92.7477	Minnesota	US	1036
+Shandryholove	T	49.0908	37.7211	Donetsk oblast	UA	1035
+Sharpness	T	51.7197	-2.4775	England	GB	1029
+Shaw	T	53.5667	-2.0833	England	GB	1001
+Shaybah	T	22.5925	54.0960	ash-Sharqiyah	SA	1000
+Shady Point	T	35.1301	-94.6586	Oklahoma	US	997
+Sharnford	T	52.5212	-1.2947	England	GB	985
+Shanglian	T	26.0414	118.6483	Fujian	CN	980
+Shawan	T	27.2008	110.0281	Hunan	CN	980
+Shakhtne	T	47.9834	38.2814	Donetsk oblast	UA	975
+Shaked	T	32.4735	35.1688	Västbanken	PS	972
+Shahrak-e Dastgheyb	T	28.7122	52.7010	Fars	IR	957
+Shahrak-e Valī‘aşr	T	33.3431	46.9933	Ilam	IR	942
+Shabbona	T	41.7681	-88.8770	Illinois	US	933
+Shave Shomeron	T	32.2637	35.1848	Västbanken	PS	929
+Shavand	T	35.3747	49.2101	Hamadan	IR	924
+Shamir	T	33.1660	35.6602	Norra distriktet	IL	922
+Shafir	T	31.6969	34.7297	Södra distriktet	IL	920
+Sharon	T	36.2334	-88.8245	Tennessee	US	916
+Shakhove	T	48.4604	37.3498	Donetsk oblast	UA	899
+Shaghap	T	39.8807	44.8917	Ararat	AM	895
+Shakgwe	T	-23.1072	27.1520	Central	BW	893
+Shaẖar	T	31.6192	34.7242	Södra distriktet	IL	879
+Shaygino	T	57.7675	46.8618	Nizjnij Novgorod	RU	876
+Shahsavārān	T	34.1733	50.0222	Markazi	IR	864
+Lake Shangrila	T	42.5053	-88.0706	Wisconsin	US	861
+Shāh Manz̧ar	T	29.3183	51.8640	Fars	IR	861
+Shamsābād	T	28.7222	54.4016	Fars	IR	843
+Shabtīn	T	31.9733	35.0498	Västbanken	PS	833
+Shaker Church	T	48.0526	-122.2285	Washington	US	830
+Shahrābād	T	35.8007	52.6868	Teheran	IR	822
+Shalimar	T	30.4458	-86.5791	Florida	US	796
+Shangjiang	T	25.9431	108.1081	Guizhou	CN	781
+Shakhvorostivka	T	49.9958	33.4989	Poltava oblast	UA	773
+Sharon Springs	T	38.8978	-101.7521	Kansas	US	761
+Shareshill	T	52.6560	-2.0814	England	GB	759
+Sharivka	T	48.5030	32.7934	Kirovohrad oblast	UA	752
+Sha‘ar Ha‘Amaqim	T	32.7231	35.1112	Haifa	IL	738
+Sharīfābād	T	32.3086	54.0275	Yazd	IR	736
+Shawnee Hills	T	40.1578	-83.1341	Ohio	US	735
+Shaghat	T	39.5679	45.9064	Siunik	AM	734
+Sharon	T	41.8793	-73.4768	Connecticut	US	729
+Shannon	T	42.1547	-89.7398	Illinois	US	712
+Shamlugh	T	41.1679	44.7219	Lori	AM	711
+Sharapova Okhota	T	55.0381	37.4786	Moskva oblast	RU	711
+Shamjārān	T	36.6332	51.5367	Mazandaran	IR	710
+Sharpsburg	T	39.4576	-77.7489	Maryland	US	704
+Shangolābād	T	38.1416	45.6571	Östazarbaijan	IR	699
+Shahrak-e Maskūnī-ye Gawātar	T	25.1641	61.4972	Sistan och Baluchistan	IR	688
+Shadmot Dvora	T	32.6977	35.4366	Norra distriktet	IL	683
+Shadforth	T	-34.9638	117.2692	Western Australia	AU	680
+Shāhvāneh	T	37.0779	45.1268	Västazarbaijan	IR	672
+Shahrak-e Dūrak	T	31.7902	50.7290	Chahar Mahal och Bakhtiari	IR	664
+Shahīd	T	30.8449	51.7399	Esfahan	IR	664
+Shatan	T	28.1092	106.2661	Guizhou	CN	660
+Shāmpur	T	31.0781	75.6585	Punjab	IN	654
+Shaptej	T	42.4986	20.3789	Gjakova	XK	650
+Shawnee	T	39.6048	-82.2115	Ohio	US	646
+Sharptown	T	38.5426	-75.7194	Maryland	US	645
+Shardlow	T	52.8695	-1.3626	England	GB	637
+Shaver Lake	T	37.1041	-119.3176	Kalifornien	US	634
+Sharkivshchyna	T	49.9995	33.4075	Poltava oblast	UA	626
+Shalfleet	T	50.7011	-1.4201	England	GB	605
+Shangliang	T	32.5440	106.8431	Sichuan	CN	600
+Shāhīk	T	33.7015	59.1906	Sydkhorasan	IR	600
+Sharpsville	T	40.3795	-86.0886	Indiana	US	580
+Sha‘ar Menashe	T	32.4496	35.0150	Haifa	IL	574
+Sharona	T	32.7251	35.4674	Norra distriktet	IL	571
+Sharī Marī	T	31.5839	48.8760	Khuzestan	IR	571
+Shānejān	T	38.2263	45.7151	Östazarbaijan	IR	571
+Shalbourne	T	51.3636	-1.5505	England	GB	558
+Shady Grove	T	35.9443	-95.0950	Oklahoma	US	556
+Shahrestānak	T	35.4688	51.1799	Teheran	IR	556
+Shahrestānak	T	35.9699	51.3537	Teheran	IR	556
+Sharow	T	54.1411	-1.5052	England	GB	556
+Sharon	T	34.9510	-81.3409	South Carolina	US	554
+Sha‘ar HaGolan	T	32.6867	35.6039	Norra distriktet	IL	543
+Shanagarry	T	51.8526	-8.0288	Munster	IE	538
+Shapwick	T	51.1402	-2.8326	England	GB	536
+Shaian	T	48.0579	23.3405	Transkarpatiens oblast	UA	534
+Sharānlū	T	37.1572	46.0264	Östazarbaijan	IR	534
+Sharon Springs	T	42.7959	-74.6171	New York	US	528
+Shaw	T	-19.2626	146.7033	Queensland	AU	525
+Shabelnyky	T	49.6885	31.7710	Tjerkasy oblast	UA	513
+Shalva	T	31.5647	34.7685	Södra distriktet	IL	503
+Shaulykha	T	48.9903	30.5834	Tjerkasy oblast	UA	502
+Shaba	T	24.0908	113.0814	Guangdong	CN
+Shaba	T	29.2665	110.0171	Hunan	CN
+Shaba Zhen	T	21.5316	111.4788	Guangdong	CN
+Shabu	T	28.5641	121.1941	Zhejiang	CN
+Shadaogou	T	29.6939	109.5564	Hubei	CN
+Shadaoguan	T	30.1728	111.9220	Hubei	CN
+Shadi	T	29.1900	110.4629	Hunan	CN
+Shadi	T	30.3374	109.7504	Hubei	CN
+Shadili	T	30.1752	122.0391	Zhejiang	CN
+Shading	T	31.2589	94.4956	Tibet	CN
+Shadiping	T	29.6649	109.8215	Hunan	CN
+Shadui	T	22.3051	113.1462	Guangdong	CN
+Shadui	T	29.3053	113.8978	Hubei	CN
+Shafton	T	53.5929	-1.4092	England	GB
+Shagang	T	30.0667	112.6333	Hubei	CN
+Shagang	T	40.3494	122.2570	Liaoning	CN
+Shagari	T	12.6273	4.9930	Sokoto	NG
+Shagedu	T	39.6475	110.8594	Inner Mongolia	CN
+Shagou	T	35.9172	100.9365	Qinghai	CN
+Shaguotun	T	41.1313	120.6913	Liaoning	CN
+Shahdara	T	28.6031	77.1399	Delhi	IN
+Shahe	T	23.9942	112.8792	Guangdong	CN
+Shahe	T	30.9351	113.8227	Hubei	CN
+Shahe	T	32.2030	106.7258	Sichuan	CN
+Shahe	T	36.8608	114.5022	Hebei	CN
+Shahe	T	37.0391	119.7696	Shandong	CN
+Shahe	T	39.1416	100.1784	Gansu	CN
+Shahe	T	39.2708	113.5478	Shanxi	CN
+Shahe	T	40.1232	116.2608	Beijing	CN
+Shahe	T	40.2739	120.2463	Liaoning	CN
+Shahedian	T	32.9969	113.7249	Henan	CN
+Shahejie	T	29.6079	115.8872	Jiangxi	CN
+Shaheying	T	40.8253	120.7633	Liaoning	CN
+Shahezi	T	44.4403	127.6111	Heilongjiang	CN
+Shahmīrpet	T	17.5946	78.5749	Telangana	IN
+Shahr-e Şafā	T	31.8035	66.3238	Zabol	AF
+Shahrak-e Bākharz	T	34.9920	60.3171	Razavikhorasan	IR
+Shahrisabz Shahri	T	39.0521	66.8208	Qasjqadarja	UZ
+Shahrān	T	36.9798	70.7393	Badakhshan	AF
+Shahu	T	22.3898	112.4398	Guangdong	CN
+Shahu	T	30.1725	113.6736	Hubei	CN
+Shahārat al Ghīs	T	16.1841	43.7023	Amran	YE
+Shajiabang	T	31.5486	120.8478	Jiangsu	CN
+Shajia’ao	T	34.6727	107.2303	Shaanxi	CN
+Shajing	T	23.5903	114.0951	Guangdong	CN
+Shajing	T	39.1000	100.2667	Gansu	CN
+Shakou	T	24.4270	113.5158	Guangdong	CN
+Shakou	T	29.9830	113.2855	Hubei	CN
+Shalan	T	44.1660	128.9658	Heilongjiang	CN
+Shalang	T	21.7862	111.2153	Guangdong	CN
+Shalford	T	51.2118	-0.5697	England	GB
+Shalianbao	T	36.0096	102.1114	Qinghai	CN
+Shaliangzi	T	33.8928	108.0104	Shaanxi	CN
+Shaliu	T	29.1500	121.4000	Zhejiang	CN
+Shalizhai	T	40.1813	123.6882	Liaoning	CN
+Shalës	T	40.9986	19.9478	Elbasan County	AL
+Shamboyacu	T	-7.0231	-76.1330	San Martín	PE
+Shamen	T	28.2418	121.3776	Zhejiang	CN
+Shamu	T	30.1063	115.9730	Hubei	CN
+Shanao	T	-6.4113	-76.5940	San Martín	PE
+Shancheng	T	24.4916	117.3457	Fujian	CN
+Shancheng	T	35.8974	114.1811	Henan	CN
+Shancheng	T	36.9568	107.0266	Gansu	CN
+Shandang	T	27.6319	115.7972	Jiangxi	CN
+Shandi	T	29.2432	118.4380	Zhejiang	CN
+Shandongzhuang	T	40.1908	117.1588	Beijing	CN
+Shang Boingor	T	32.9000	99.5833	Qinghai	CN
+Shangba	T	28.8315	107.5804	Guizhou	CN
+Shangbahe	T	30.6510	115.1043	Hubei	CN
+Shangbaishi	T	27.2431	119.7239	Fujian	CN
+Shangbei	T	38.4842	114.4570	Hebei	CN
+Shangcai	T	33.2681	114.2694	Henan	CN
+Shangcai Zhongxing	T	25.2640	116.4162	Fujian	CN
+Shangcheng	T	23.7403	114.6982	Guangdong	CN
+Shangcheng	T	31.8049	115.3987	Henan	CN
+Shangchewan	T	29.8069	113.0088	Hubei	CN
+Shangchuan	T	21.7262	112.7713	Guangdong	CN
+Shangcun	T	34.1552	108.4687	Shaanxi	CN
+Shangcunba	T	30.2821	109.9676	Hubei	CN
+Shangdang	T	32.0735	119.4088	Jiangsu	CN
+Shangdian	T	33.2295	113.4473	Henan	CN
+Shangdongjie	T	29.3297	109.9874	Hunan	CN
+Shangdu	T	42.2501	116.0080	Inner Mongolia	CN
+Shangdundu	T	27.9383	116.2927	Jiangxi	CN
+Shange	T	21.7283	110.9289	Guangdong	CN
+Shangen	T	18.9695	110.4823	Hainan	CN
+Shangfang	T	28.6783	117.0458	Jiangxi	CN
+Shangfang	T	29.2695	118.9161	Zhejiang	CN
+Shangfang	T	38.5283	114.4586	Hebei	CN
+Shangfang Xinjie	T	24.5544	102.5516	Yunnan	CN
+Shangfeng	T	28.7386	114.6771	Jiangxi	CN
+Shangfeng	T	29.9957	118.3530	Anhui	CN
+Shangfu	T	28.6756	115.0041	Jiangxi	CN
+Shanggan	T	25.9274	119.3698	Fujian	CN
+Shanggan	T	30.1731	119.7113	Zhejiang	CN
+Shangganshan	T	28.2071	114.9697	Jiangxi	CN
+Shanggongma	T	33.8333	99.6667	Qinghai	CN
+Shanggu	T	26.8023	115.5829	Jiangxi	CN
+Shangguan	T	24.0993	114.9866	Guangdong	CN
+Shangguan	T	39.0690	112.9291	Shanxi	CN
+Shanghang	T	25.0564	116.4115	Fujian	CN
+Shanghang	T	29.1069	114.4376	Jiangxi	CN
+Shanghe	T	37.3061	117.1535	Shandong	CN
+Shanghexi	T	29.4755	109.8027	Hunan	CN
+Shanghu	T	23.2552	115.5902	Guangdong	CN
+Shanghu	T	28.3466	115.3274	Jiangxi	CN
+Shanghu	T	29.1476	120.6540	Zhejiang	CN
+Shanghu	T	31.6692	120.6280	Jiangsu	CN
+Shanghu	T	46.6372	83.8239	Xinjiang	CN
+Shanghua	T	23.5239	116.7091	Guangdong	CN
+Shanghuang	T	31.5455	119.5651	Jiangsu	CN
+Shanghudi	T	44.5322	85.8729	Heilongjiang	CN
+Shangji	T	47.1521	127.3215	Heilongjiang	CN
+Shangjia	T	46.1239	125.8683	Heilongjiang	CN
+Shangjiahe	T	41.8501	124.4843	Liaoning	CN
+Shangjiangxu	T	25.3558	111.4269	Hunan	CN
+Shangjie	T	25.6701	99.9582	Yunnan	CN
+Shangjin	T	33.1437	110.0396	Hubei	CN
+Shangjing	T	25.6385	119.3060	Fujian	CN
+Shangjing	T	25.7225	117.6672	Fujian	CN
+Shangjiuwu	T	33.9490	112.9777	Henan	CN
+Shangju	T	24.7880	115.9850	Guangdong	CN
+Shangkenglu	T	39.1268	117.2546	Tianjin	CN
+Shangkuli	T	50.2565	120.4623	Inner Mongolia	CN
+Shanglaxiu	T	32.8540	96.5843	Qinghai	CN
+Shangli	T	27.8771	113.7920	Jiangxi	CN
+Shanglin	T	23.4348	108.5979	Guangxi	CN
+Shangling	T	24.6011	114.9898	Guangdong	CN
+Shangliyuan	T	36.2877	107.7173	Gansu	CN
+Shanglu	T	28.2217	117.9470	Jiangxi	CN
+Shangma	T	29.2628	119.0381	Zhejiang	CN
+Shangma	T	35.5900	111.3420	Shanxi	CN
+Shangma	T	41.7814	124.1500	Liaoning	CN
+Shangmachang	T	50.3719	127.3272	Heilongjiang	CN
+Shangmatun	T	40.9431	123.3628	Liaoning	CN
+Shangmofang	T	39.1050	113.0180	Shanxi	CN
+Shangpai	T	31.7457	117.1611	Anhui	CN
+Shangpei	T	31.4744	119.2177	Jiangsu	CN
+Shangping	T	24.4804	114.6019	Guangdong	CN
+Shangping	T	24.7031	115.4457	Guangdong	CN
+Shangping	T	25.9633	117.5074	Fujian	CN
+Shangpu	T	29.9069	120.8310	Zhejiang	CN
+Shangqiao	T	33.7060	113.9567	Henan	CN
+Shangqing	T	25.1097	117.9643	Fujian	CN
+Shangqing	T	28.0461	117.0343	Jiangxi	CN
+Shangrao	T	24.1494	116.9097	Guangdong	CN
+Shangrenli	T	25.8931	111.6431	Hunan	CN
+Shangsanji	T	38.3223	114.2293	Hebei	CN
+Shangsha	T	23.4757	115.6929	Guangdong	CN
+Shangshaleng	T	39.1979	112.4888	Shanxi	CN
+Shangshan	T	28.9505	114.1591	Jiangxi	CN
+Shangsheng	T	47.6443	126.2285	Heilongjiang	CN
+Shangshi	T	31.9424	113.2323	Hubei	CN
+Shangshuai	T	24.2517	112.0367	Guangdong	CN
+Shangshui	T	33.5497	114.6006	Henan	CN
+Shangsong	T	34.2653	107.8760	Shaanxi	CN
+Shangsongfan	T	28.9933	118.5259	Zhejiang	CN
+Shangtang	T	27.3798	116.6538	Jiangxi	CN
+Shangtang	T	28.1554	120.6882	Zhejiang	CN
+Shangtang	T	28.2920	115.7329	Jiangxi	CN
+Shangtang	T	29.3130	114.6415	Jiangxi	CN
+Shangtang	T	30.3157	120.1503	Zhejiang	CN
+Shangtian	T	29.6175	121.4050	Zhejiang	CN
+Shangtianba	T	28.0312	103.8618	Yunnan	CN
+Shangtuhai	T	41.1819	111.3114	Inner Mongolia	CN
+Shanguang	T	30.2072	107.8387	Chongqing	CN
+Shangwu	T	32.2184	106.1434	Sichuan	CN
+Shangwuzhuang	T	36.8539	101.4215	Qinghai	CN
+Shangxi	T	26.9087	115.7635	Jiangxi	CN
+Shangxi	T	29.2849	119.9321	Zhejiang	CN
+Shangxian	T	27.3606	114.9610	Jiangxi	CN
+Shangxing	T	31.5084	119.2860	Jiangsu	CN
+Shangxing	T	31.5286	119.2484	Jiangsu	CN
+Shangxinji	T	31.3123	114.4383	Hubei	CN
+Shangxinzhuang	T	36.4123	101.5697	Qinghai	CN
+Shangyang	T	21.5905	111.5894	Guangdong	CN
+Shangyang	T	27.9647	118.8658	Zhejiang	CN
+Shangyang	T	28.5200	121.0018	Zhejiang	CN
+Shangyanzhuang	T	38.5812	114.2635	Henan	CN
+Shangyi	T	23.2794	114.8247	Guangdong	CN
+Shangyi	T	26.5981	115.1229	Jiangxi	CN
+Shangyi	T	34.8348	108.2647	Shaanxi	CN
+Shangyi	T	41.0804	113.9605	Hebei	CN
+Shangying	T	22.8843	115.5642	Guangdong	CN
+Shangyong	T	25.7342	118.1572	Fujian	CN
+Shangyou	T	47.9631	125.3181	Heilongjiang	CN
+Shangyuan	T	29.0476	118.6559	Zhejiang	CN
+Shangyuan	T	35.6151	111.1324	Shanxi	CN
+Shangyuzhuang	T	38.9076	112.2058	Shanxi	CN
+Shangzhai	T	29.3798	109.3010	Hubei	CN
+Shangzhang	T	28.6670	120.7258	Zhejiang	CN
+Shangzheng	T	28.5983	120.9242	Zhejiang	CN
+Shangzhuang	T	28.2552	115.6820	Jiangxi	CN
+Shangzhuang	T	30.1244	118.4336	Anhui	CN
+Shangzhuang	T	36.9990	122.2867	Shandong	CN
+Shangzhuang	T	38.0313	114.3705	Henan	CN
+Shang’an	T	18.8776	109.8330	Hainan	CN
+Shang’an	T	38.0631	114.2077	Hebei	CN
+Shanhe	T	35.4844	108.3640	Gansu	CN
+Shanhe	T	35.5167	106.1500	Ningxia	CN
+Shanhou	T	29.6617	117.8641	Anhui	CN
+Shanhou	T	31.8748	118.1560	Anhui	CN
+Shanhou	T	46.5897	127.4012	Heilongjiang	CN
+Shanhu	T	25.2311	116.3272	Fujian	CN
+Shanhu	T	29.5958	120.8167	Zhejiang	CN
+Shanhu	T	32.1792	120.3184	Jiangsu	CN
+Shanjiang	T	28.0465	109.4630	Hunan	CN
+Shanjiao	T	27.3223	103.0684	Yunnan	CN
+Shanjie	T	27.0775	111.0194	Hunan	CN
+Shankeng	T	28.3486	120.5174	Chongqing	CN
+Shankou	T	28.0708	120.3165	Zhejiang	CN
+Shankou	T	28.8104	114.4630	Jiangxi	CN
+Shanli	T	29.8765	117.3474	Anhui	CN
+Shanlian	T	30.6968	120.3078	Zhejiang	CN
+Shanmei	T	21.9309	110.8740	Guangdong	CN
+Shanmu	T	29.2667	109.8461	Hunan	CN
+Shanmuqiao	T	29.5381	110.9321	Hunan	CN
+Shanono	T	12.0515	7.9920	Kano	NG
+Shanpan	T	32.2332	118.7512	Jiangsu	CN
+Shanqiandian	T	37.0136	120.8686	Shandong	CN
+Shanshan	T	42.8675	90.2046	Xinjiang	CN
+Shanshi	T	27.2904	114.0572	Jiangxi	CN
+Shanshi	T	44.5758	129.0949	Heilongjiang	CN
+Shanshu	T	28.1114	108.4114	Guizhou	CN
+Shantaizi	T	39.6861	111.4597	Inner Mongolia	CN
+Shantang	T	23.6370	112.9557	Guangdong	CN
+Shantang	T	25.0749	112.5988	Guangdong	CN
+Shantoudian	T	33.7882	113.5221	Henan	CN
+Shanwo	T	29.6106	107.5675	Chongqing	CN
+Shanxi	T	28.0317	110.9544	Hunan	CN
+Shanxi	T	40.9379	120.5429	Liaoning	CN
+Shanxia	T	27.7985	118.3012	Fujian	CN
+Shanxiahu	T	29.8567	120.3530	Zhejiang	CN
+Shanyang	T	30.7666	121.3681	Shanghai	CN
+Shanyang	T	35.2413	113.2590	Henan	CN
+Shanzao	T	28.4692	110.0969	Hunan	CN
+Shanzhou	T	34.7216	111.1014	Henan	CN
+Shanzhuang	T	27.5161	114.5971	Jiangxi	CN
+Shanzidi	T	26.5538	103.2605	Yunnan	CN
+Shaobo	T	32.5308	119.5067	Jiangsu	CN
+Shaochang	T	30.9083	121.7535	Shanghai	CN
+Shaochang Zhen	T	30.9084	121.7529	Shanghai	CN
+Shaogongzhuang	T	39.1550	117.1546	Tianjin	CN
+Shaoha	T	29.0227	109.7682	Hunan	CN
+Shaolian	T	29.7044	118.4627	Anhui	CN
+Shaowen	T	47.5346	124.8966	Heilongjiang	CN
+Shaoyang	T	32.9233	119.8079	Jiangsu	CN
+Shaoyang	T	32.9296	119.8358	Jiangsu	CN
+Shaozhai	T	34.9915	107.8038	Gansu	CN
+Shapa	T	21.5316	111.4788	Guangdong	CN
+Shapaja	T	-6.5797	-76.2628	San Martín	PE
+Shaping	T	25.0863	113.0373	Guangdong	CN
+Shaping	T	29.2308	103.2659	Sichuan	CN
+Shaping	T	29.3762	113.8708	Hubei	CN
+Shapu	T	23.1650	112.6776	Guangdong	CN
+Shapu	T	25.4355	119.5243	Fujian	CN
+Sharas	T	15.7123	43.6493	Hajjah	YE
+Sharbaqty	T	52.4909	78.1556	Pavlodar	KZ
+Sharbulag	T	48.8167	93.1000	Uvs	MN
+Share	T	8.8233	4.9764	Kwara	NG
+Sharga	T	46.2500	95.2667	Gobi-Altaj	MN
+Sharga	T	49.8000	98.8000	Khövsgöl Province	MN
+Sharhulsan	T	44.6500	104.0500	Ömnögobi	MN
+Sharān	T	36.6234	36.9366	Aleppo	SY
+Shashi	T	27.0237	114.0755	Jiangxi	CN
+Shashi	T	30.3072	112.2447	Hubei	CN
+Shashi	T	31.3360	108.8838	Chongqing	CN
+Shatang	T	22.4582	112.5868	Guangdong	CN
+Shatang	T	35.5843	105.9878	Ningxia	CN
+Shataping	T	29.5886	110.0386	Hunan	CN
+Shatian	T	21.9053	110.7200	Guangdong	CN
+Shatian	T	22.8769	114.5519	Guangdong	CN
+Shatian	T	22.9236	113.6117	Guangdong	CN
+Shatian	T	23.9837	113.9318	Guangdong	CN
+Shatian	T	24.1430	116.4471	Guangdong	CN
+Shatian	T	28.3380	118.2807	Jiangxi	CN
+Shatoja	T	-6.5282	-76.7182	San Martín	PE
+Shatou	T	22.9551	113.3361	Guangdong	CN
+Shatou	T	28.1989	120.7573	Zhejiang	CN
+Shatou	T	32.3088	119.5217	Jiangsu	CN
+Shatoujiao	T	22.5546	114.2259	Guangdong	CN
+Shaul’der	T	42.7910	68.3717	Turkistan	KZ
+Shawan	T	22.9105	113.3320	Guangdong	CN
+Shawan	T	27.8531	119.4651	Zhejiang	CN
+Shawan	T	29.4112	103.5433	Sichuan	CN
+Shawo	T	38.9982	114.0423	Hebei	CN
+Shawu	T	26.0194	116.9684	Fujian	CN
+Shaxi	T	22.5056	113.3065	Guangdong	CN
+Shaxi	T	23.5258	116.5866	Guangdong	CN
+Shaxi	T	24.6169	113.6707	Guangdong	CN
+Shaxi	T	26.3344	117.3472	Fujian	CN
+Shaxi	T	26.8936	115.5931	Jiangxi	CN
+Shaxi	T	28.3175	107.9889	Guizhou	CN
+Shaxi	T	29.5160	121.1278	Zhejiang	CN
+Shaxi	T	29.9097	108.7355	Hubei	CN
+Shaxi	T	31.5662	121.0573	Jiangsu	CN
+Shaxiaba	T	25.3224	116.5002	Fujian	CN
+Shaxin	T	25.9933	115.7663	Jiangxi	CN
+Shayang	T	30.7094	112.5885	Hubei	CN
+Shayar	T	41.2232	82.7779	Xinjiang	CN
+Shaykh Amīr Kêlay	T	33.2874	69.9128	Khost	AF
+Shaykh al Ḩadīd	T	36.5007	36.5994	Aleppo	SY
+Shayuan	T	21.4474	110.9818	Guangdong	CN
+Shazhenxi	T	30.9584	110.6011	Hubei	CN
+Shazhou	T	27.7290	116.8258	Jiangxi	CN
+Shazhou	T	32.6696	105.4833	Sichuan	CN
+Shazhou	T	40.1380	94.6623	Gansu	CN
+Shazhouba	T	25.8848	115.9934	Jiangxi	CN
+Shazhuang	T	23.1333	113.8351	Guangdong	CN
+Shazi	T	28.5494	108.5392	Guizhou	CN
+Shazipo	T	28.2236	108.4756	Guizhou	CN
+Shazui	T	30.3591	113.4457	Hubei	CN
+Lough Shannagh	s	54.1667	-6.0167	Nordirland	GB
+Lough Shanoge	s	51.7497	-9.6761	County Cork, Munster	IE
+Lough Shark	s	54.3167	-6.3667	Nordirland	GB
+River Shannon	a	52.5819	-9.6817		IE
+Shablensko Blato	s	43.5729	28.5656	Dobrich	BG
+Shabovitsa	a	43.2368	23.1013	Montana	BG
+Shad Lough	s	53.7333	-8.2667	Roscommon, Connacht	IE
+Shaggie Burn	a	56.3833	-3.8500	Perth and Kinross, Skottland	GB
+Shaitanka	a	47.8348	36.8294	Donetsk oblast	UA
+Shallee River	a	52.8706	-8.9953	Clare, Munster	IE
+Shambucha Dere	a	41.6687	24.2675	Smolyan	BG
+Shammer Lough	s	53.8857	-8.8493	Mayo County, Connacht	IE
+Shanachki Dereta	a	41.5513	24.3791	Smolyan	BG
+Shanakeever Lough	s	53.5044	-10.0053	County Galway, Connacht	IE
+Shanbally River	a	52.2781	-7.9950	County Tipperary, Munster	IE
+Shanballybaun Lough	s	53.9942	-8.1103	Roscommon, Connacht	IE
+Shancorry Lough	s	54.1186	-7.4319	An Cabhán, Ulster	IE
+Shandangan Lough	s	52.7961	-8.7772	Clare, Munster	IE
+Shandangan Lough	s	52.9667	-9.0400	Clare, Munster	IE
+Shanemore’s Lough	s	53.0400	-8.5403	County Galway, Connacht	IE
+Shankill River	a	53.1878	-6.4367	Wicklow, Leinster	IE
+Shankston Loch	s	55.3667	-4.5333	Skottland	GB
+Shannadullaghaun Lough	s	53.3931	-9.4694	County Galway, Connacht	IE
+Shannagh Lough	s	55.2542	-7.6642	County Donegal, Ulster	IE
+Shannaghree Lough	s	53.4022	-9.3425	County Galway, Connacht	IE
+Shannawona Lough	s	53.4014	-9.4472	County Galway, Connacht	IE
+Shanow River	a	52.3667	-9.6500	Kerry, Munster	IE
+Shanowen River	a	52.0725	-8.2642	County Cork, Munster	IE
+Shanowen River	a	52.2289	-9.4531	Kerry, Munster	IE
+Shanowennadrumina Stream	a	52.0736	-8.2297	County Cork, Munster	IE
+Shantemon Lough	s	54.0061	-7.3022	An Cabhán, Ulster	IE
+Shantonagh Lough	s	54.0372	-6.8439	County Monaghan, Ulster	IE
+Shanvaus River	a	54.2900	-8.2083	County Leitrim, Connacht	IE
+Shanvolahan River	a	54.0781	-9.4272	Mayo County, Connacht	IE
+Shapova	a	49.6988	29.0689	Zhytomyr Oblast	UA
+Sharan Dere	a	43.1947	27.7098	Varna	BG
+Shargach Dere	a	41.4382	23.7419	Blagoevgrad	BG
+Shashka	a	41.7000	23.2833	Blagoevgrad	BG
+Shashka	a	43.7871	22.3113		RS
+Shavarna	a	43.3333	25.0167	Lovech	BG
+Shavkoy	a	46.8966	36.0646	Zaporizjzja oblast	UA
+Shaws Lochs	s	55.4667	-2.9667	Skottland	GB
+Shaws Under Loch	s	55.4667	-2.9500	Skottland	GB
+Shaws Upper Loch	s	55.4500	-2.9667	Skottland	GB

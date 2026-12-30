@@ -1,0 +1,784 @@
+Västra Jerusalem	T	31.7820	35.2196	Jerusalem	IL	400000	West Jerusalem
+West Raleigh	T	35.7868	-78.6639	North Carolina	US	338759
+Westonaria	T	-26.3191	27.6486	Gauteng	ZA	156831
+West Valley City	T	40.6916	-112.0011	Utah	US	136208
+West Palm Beach	T	26.7153	-80.0534	Florida	US	120932
+Westminster	T	39.8366	-105.0372	Colorado	US	116317
+West Jordan	T	40.6097	-111.9391	Utah	US	111946
+West Covina	T	34.0686	-117.9390	Kalifornien	US	108484
+West Bromwich	T	52.5187	-1.9945	England	GB	103112
+West Albany	T	42.6831	-73.7785	New York	US	93794
+Westminster	T	33.7592	-118.0067	Kalifornien	US	92114
+West Town	T	41.8938	-87.6749	Illinois	US	86429
+Weston-super-Mare	T	51.3460	-2.9766	England	GB	82903
+Westland	T	42.3242	-83.4002	Michigan	US	82000
+West Ridge	T	41.9997	-87.6928	Illinois	US	72211
+West Gulfport	T	30.4041	-89.0942	Mississippi	US	71329
+Weston	T	26.1004	-80.3998	Florida	US	69959
+West Lynchburg	T	37.4032	-79.1781	Virginia	US	65517
+West Bloomfield Township	T	42.5689	-83.3836	Michigan	US	64690
+West Des Moines	T	41.5772	-93.7113	Iowa	US	64113
+West Hartford	T	41.7620	-72.7420	Connecticut	US	63268
+West Coon Rapids	T	45.1597	-93.3497	Minnesota	US	62528
+Wesel	T	51.6669	6.6204	Nordrhein-Westfalen	DE	61685
+West Hollywood	T	26.0206	-80.1839	Florida	US	60806
+West Allis	T	43.0167	-88.0070	Wisconsin	US	60620
+West Haven	T	41.2707	-72.9471	Connecticut	US	54927
+West New York	T	40.7879	-74.0143	New Jersey	US	53366
+West Sacramento	T	38.5805	-121.5302	Kalifornien	US	52721
+West Orange	T	40.7987	-74.2390	New Jersey	US	48131
+West End	T	49.2833	-123.1333	British Columbia	CA	47200
+West Lafayette	T	40.4259	-86.9081	Indiana	US	45550
+West Vancouver	T	49.3286	-123.1602	British Columbia	CA	45487
+West Seneca	T	42.8501	-78.7998	New York	US	44711
+Wesley Chapel	T	28.2397	-82.3279	Florida	US	44092
+West Babylon	T	40.7182	-73.3543	New York	US	43213
+Wesselsbron	T	-27.8549	26.3658	Fristaten	ZA	42552
+Westfield	T	42.1251	-72.7495	Massachusetts	US	41690
+West Hills	T	34.1973	-118.6440	Kalifornien	US	41426
+Westend	T	52.5171	13.2764	State of Berlin	DE	41328
+Weslaco	T	26.1595	-97.9908	Texas	US	39474
+West Oak Lane	T	40.0693	-75.1663	Pennsylvania	US	38699
+Westerville	T	40.1262	-82.9291	Ohio	US	38384
+Westfield	T	40.0428	-86.1275	Indiana	US	36738
+West Bridgford	T	52.9298	-1.1254	England	GB	36487
+West Hollywood	T	34.0900	-118.3617	Kalifornien	US	36222
+West Torrington	T	41.8184	-73.1437	Connecticut	US	36000
+Wesseling	T	50.8271	6.9747	Nordrhein-Westfalen	DE	35665
+West Little River	T	25.8570	-80.2370	Florida	US	34699
+West Lake Sammamish	T	47.5776	-122.1012	Washington	US	33929
+West Fargo	T	46.8750	-96.9004	North Dakota	US	33597
+West Humber-Clairville	T	43.7162	-79.5964	Ontario	CA	33312
+West Lawn	T	41.7728	-87.7223	Illinois	US	32749
+West Village	T	40.7336	-74.0092	New York	US	32518
+Westlake	T	41.4553	-81.9179	Ohio	US	32428
+West Englewood	T	41.7781	-87.6667	Illinois	US	32156
+Westmont	T	33.9414	-118.3023	Kalifornien	US	31853
+West Bend	T	43.4253	-88.1834	Wisconsin	US	31695
+Westfield	T	40.6590	-74.3474	New Jersey	US	30548
+West Roxbury	T	42.2793	-71.1495	Massachusetts	US	30442
+West Warwick	T	41.6969	-71.5219	Rhode Island	US	30146
+Westchester	T	25.7548	-80.3273	Florida	US	29862
+West Falls Church	T	38.8648	-77.1879	Virginia	US	29207
+West Kelowna	T	49.8625	-119.5833	British Columbia	CA	28793
+West Elkridge	T	39.2071	-76.7269	Maryland	US	28734
+West Islip	T	40.7062	-73.3062	New York	US	28335
+West Springfield	T	42.1070	-72.6204	Massachusetts	US	27912
+West Scarborough	T	43.5704	-70.3878	Maine	US	27706
+West Chicago	T	41.8847	-88.2040	Illinois	US	27447
+West Hill	T	43.7674	-79.1795	Ontario	CA	27392
+West Milford	T	41.1312	-74.3674	New Jersey	US	26968
+West Linn	T	45.3657	-122.6123	Oregon	US	26593
+Westport	T	41.1415	-73.3579	Connecticut	US	26391
+Westminster-Branson	T	43.7788	-79.4524	Ontario	CA	26274
+Westhoughton	T	53.5490	-2.5246	England	GB	26260
+West Whittier-Los Nietos	T	33.9760	-118.0691	Kalifornien	US	25540
+West Memphis	T	35.1465	-90.1845	Arkansas	US	25052
+Westmont	T	41.7959	-87.9756	Illinois	US	24941
+West End	T	47.5345	-52.7661	Newfoundland och Labrador	CA	24755
+Westpark	T	33.6853	-117.8137	Kalifornien	US	22993
+West Odessa	T	31.8423	-102.4988	Texas	US	22707
+West Puente Valley	T	34.0517	-117.9684	Kalifornien	US	22636
+Westerlo	T	51.0905	4.9154	Flandern	BE	22579
+West Springfield	T	38.7726	-77.2211	Virginia	US	22460
+West and East Lealman	T	27.8199	-82.6894	Florida	US	21924
+Westerstede	T	53.2568	7.9274	Niedersachsen	DE	21902
+Westchase	T	28.0550	-82.6098	Florida	US	21747
+West Carson	T	33.8217	-118.2926	Kalifornien	US	21699
+Westford	T	42.5793	-71.4378	Massachusetts	US	21587
+West Pensacola	T	30.4266	-87.2797	Florida	US	21339
+West Lake Stevens	T	47.9934	-122.1018	Washington	US	21047
+West Melbourne	T	28.0717	-80.6534	Florida	US	20679
+Westmount	T	45.4834	-73.5992	Quebec	CA	20494
+West Mifflin	T	40.3634	-79.8664	Pennsylvania	US	20075
+Wesoła	T	52.2545	21.2241	Masoviens vojvodskap	PL	20000
+West Chester	T	39.9610	-75.6080	Pennsylvania	US	19842
+Westwood Plateau	T	49.3046	-122.7934	British Columbia	CA	19776
+West Saint Paul	T	44.9161	-93.1016	Minnesota	US	19540
+West Elsdon	T	41.7939	-87.7245	Illinois	US	19219
+West Hempstead	T	40.7048	-73.6501	New York	US	18862
+Westminster	T	39.5754	-76.9958	Maryland	US	18670
+West Molesey	T	51.3999	-0.3800	England	GB	18565
+Weston	T	43.7036	-79.5151	Ontario	CA	17992
+Westbrook	T	43.6770	-70.3712	Maine	US	17978
+Westerly	T	41.3776	-71.8273	Rhode Island	US	17936
+Westmead	T	-33.8038	150.9877	New South Wales	AU	17835
+West Garfield Park	T	41.8806	-87.7292	Illinois	US	17742
+Westbury	T	51.2600	-2.1875	England	GB	16989
+Westchester	T	41.8506	-87.8820	Illinois	US	16729
+West Pennant Hills	T	-33.7457	151.0476	New South Wales	AU	16162
+West Columbia	T	33.9935	-81.0740	South Carolina	US	16060
+West University Place	T	29.7180	-95.4338	Texas	US	15741
+West Ham	T	51.5333	0.0167	England	GB	15551
+Westbury	T	40.7557	-73.5876	New York	US	15379
+West Bay	T	19.3820	-81.3928		KY	15335
+West Ealing	T	51.5136	-0.3229	England	GB	15169
+West Park	T	25.9845	-80.1989	Florida	US	15097
+Weston	T	44.8908	-89.5476	Wisconsin	US	15069
+West Norriton	T	40.1296	-75.3785	Pennsylvania	US	14702
+West Nipissing	T	46.3716	-79.9245	Ontario	CA	14583
+West Drayton	T	51.5000	-0.4667	England	GB	14370
+West Wodonga	T	-36.1235	146.8519	Victoria	AU	14281
+West Wickham	T	51.3667	-0.0167	England	GB	14276
+Westwood	T	42.2140	-71.2245	Massachusetts	US	14029
+West Derby	T	53.4328	-2.9096	England	GB	13837
+West Richland	T	46.3043	-119.3614	Washington	US	13746
+West Freehold	T	40.2421	-74.3013	New Jersey	US	13613
+Western Springs	T	41.8098	-87.9006	Illinois	US	13369
+West Carrollton City	T	39.6723	-84.2522	Ohio	US	13297
+West Ryde	T	-33.8054	151.0739	New South Wales	AU	13275
+West Clayton	T	49.1291	-122.7157	British Columbia	CA	13102
+West Point Grey	T	49.2667	-123.2000	British Columbia	CA	13065
+West Monroe	T	32.5185	-92.1476	Louisiana	US	12966
+West Watford	T	51.6574	-0.4165	England	GB	12800
+West End	T	26.6871	-78.9770	West Grand Bahama District	BS	12724
+West Valley	T	46.5921	-120.6051	Washington	US	12655
+West Mount Airy	T	40.0526	-75.1980	Pennsylvania	US	12635
+Westerland	T	54.9079	8.3033	Schleswig-Holstein	DE	12500
+West Plains	T	36.7281	-91.8524	Missouri	US	12285
+West Cambie	T	49.1829	-123.1169	British Columbia	CA	12255
+Weststadt	T	53.6347	11.3956	Mecklenburg-Vorpommern	DE	12141
+Westhill	T	57.1526	-2.2797	Skottland	GB	12110
+West Harbour	T	-36.8182	174.6102	Auckland	NZ	12060
+West Haven	T	41.2030	-112.0511	Utah	US	11921
+Westwood Lakes	T	25.7293	-80.3728	Florida	US	11838	Westwood Lake
+West Footscray	T	-37.7975	144.8773	Victoria	AU	11729
+West Henrietta	T	43.0401	-77.6617	New York	US	11691
+Westbourne	T	51.5213	-0.1938	England	GB	11686
+Weston	T	42.3668	-71.3031	Massachusetts	US	11682
+West Springs	T	51.0611	-114.1981	Alberta	CA	11560
+West End	T	51.5123	-0.1436	England	GB	11543
+West Kensington	T	39.9865	-75.1391	Pennsylvania	US	11532
+Westerkappeln	T	52.3156	7.8769	Nordrhein-Westfalen	DE	11397
+West Sedona	T	34.8672	-111.8054	Arizona	US	11299
+Westwood	T	40.9912	-74.0326	New Jersey	US	11247
+Weston-Pellam Park	T	43.6740	-79.4602	Ontario	CA	11098
+West Point	T	33.6076	-88.6503	Mississippi	US	10990
+Westsyde	T	50.7667	-120.3500	British Columbia	CA	10713
+West Perrine	T	25.6059	-80.3628	Florida	US	10602
+West End of London	T	51.5141	-0.1551	England	GB	10575
+West Haverstraw	T	41.2095	-73.9854	New York	US	10421
+West Point	T	41.1183	-112.0841	Utah	US	10345
+West Hoxton	T	-33.9339	150.8323	New South Wales	AU	9978
+Western Heights	T	-36.8782	174.6102	Auckland	NZ	9940
+Westergate	T	50.8399	-0.6712	England	GB	9783
+Westview	T	25.8820	-80.2420	Florida	US	9650
+West Newton	T	42.3501	-71.2328	Massachusetts	US	9347
+West End	T	-27.4792	153.0096	Queensland	AU	9269
+Westhagen	T	52.4042	10.7394	Niedersachsen	DE	9206
+Westerleigh	T	40.6212	-74.1318	New York	US	8927
+West Athens	T	33.9233	-118.3034	Kalifornien	US	8729
+Westwood	T	42.3028	-85.6336	Michigan	US	8653
+Westwego	T	29.9060	-90.1423	Louisiana	US	8542
+Westlake Village	T	34.1458	-118.8056	Kalifornien	US	8507
+Wesley Chapel	T	35.0071	-80.6745	North Carolina	US	8355
+Westfort	T	48.3651	-89.2890	Ontario	CA	8256
+Westmalle	T	51.2977	4.6901	Flandern	BE	8173
+West Busselton	T	-33.6579	115.3229	Western Australia	AU	8072
+West Livingston	T	30.6983	-95.0019	Texas	US	8071
+West Frankfort	T	37.8978	-88.9315	Illinois	US	8067
+West Gate	T	38.7829	-77.4975	Virginia	US	8046
+West Cambridge/Harvard Square	T	42.3725	-71.1195	Massachusetts	US	8023
+West Haven-Sylvan	T	45.5161	-122.7681	Oregon	US	8001
+West Long Branch	T	40.2904	-74.0176	New Jersey	US	7994
+West Gate	T	26.7026	-80.0981	Florida	US	7975
+West Thurrock	T	51.4783	0.2767	England	GB	7795
+West Kirby	T	53.3730	-3.1842	England	GB	7680
+West Helena	T	34.5507	-90.6418	Arkansas	US	7679
+West Boylston	T	42.3668	-71.7856	Massachusetts	US	7612
+West Dundee	T	42.0981	-88.2829	Illinois	US	7395
+Westmere	T	42.6912	-73.8687	New York	US	7284
+Westphalia	T	38.8230	-76.8330	Maryland	US	7266
+West Vero Corridor	T	27.6378	-80.4858	Florida	US	7138
+Westwood	T	49.8722	-97.3001	Manitoba	CA	7110
+West Glens Falls	T	43.3001	-73.6840	New York	US	7071
+West Mersea	T	51.7780	0.9187	England	GB	7057
+Westminster	T	42.5459	-71.9106	Massachusetts	US	7028
+Westerfilde	T	51.5444	7.3742	Nordrhein-Westfalen	DE	6965
+West Coast Village	T	1.3167	103.7500		SG	6870
+West Point	T	41.3915	-73.9560	New York	US	6763
+West Bridgewater	T	42.0190	-71.0078	Massachusetts	US	6750
+Westvale	T	43.4445	-80.5567	Ontario	CA	6730
+West View	T	40.5223	-80.0342	Pennsylvania	US	6685
+West St. Paul	T	50.0104	-97.1421	Manitoba	CA	6682
+West Hillhurst	T	51.0541	-114.1208	Alberta	CA	6635
+Westgate on Sea	T	51.3824	1.3367	England	GB	6594
+West Slope	T	45.4987	-122.7645	Oregon	US	6554
+West Fens	T	42.3430	-71.0984	Massachusetts	US	6548
+West Somerville/Davis Square	T	42.3959	-71.1226	Massachusetts	US	6393
+Westmount	T	44.6473	-63.6108	Nova Scotia	CA	6388
+West Mackay	T	-21.1547	149.1618	Queensland	AU	6339
+West Hallam	T	52.9709	-1.3585	England	GB	6314
+Westport	T	53.8000	-9.5167	Connacht	IE	6198
+West Greenwich	T	41.6370	-71.6600	Rhode Island	US	6135
+Westminster	T	-31.8674	115.8392	Western Australia	AU	6058
+West Concord	T	42.4584	-71.3953	Massachusetts	US	6028
+West Yarmouth	T	41.6501	-70.2411	Massachusetts	US	6012
+West Haven	T	45.5176	-122.7695	Oregon	US	6009
+West Miami	T	25.7570	-80.2960	Florida	US	5965
+Wesley Hills	T	41.1593	-74.0699	New York	US	5935
+West Hattiesburg	T	31.3191	-89.3751	Mississippi	US	5909
+Westmount	T	53.5546	-113.5417	Alberta	CA	5900
+Westhausen	T	48.8833	10.1833	Baden-Württemberg	DE	5884
+Wescosville	T	40.5668	-75.5530	Pennsylvania	US	5872
+Westerburg	T	50.5594	7.9748	Rheinland-Pfalz	DE	5863
+West Hobart	T	-42.8766	147.3069	Tasmanien	AU	5805
+Westmeadows	T	-37.6760	144.8870	Victoria	AU	5780
+West Perth	T	-31.9490	115.8420	Western Australia	AU	5776
+West Modesto	T	37.6175	-121.0391	Kalifornien	US	5682
+West Rancho Dominguez	T	33.8939	-118.2706	Kalifornien	US	5669
+Westville	T	41.5414	-86.9006	Indiana	US	5662
+Westervoort	T	51.9558	5.9722	Gelderland	NL	5635
+West Lakes	T	-34.8730	138.4946	South Australia	AU	5611
+West Hills	T	40.8162	-73.4323	New York	US	5592
+West Melbourne	T	-37.8101	144.9500	Victoria	AU	5588
+West Samoset	T	27.4695	-82.5568	Florida	US	5583
+West Loch Estates	T	21.3724	-158.0242	Hawaii	US	5523
+Westende	T	51.1596	2.7687	Flandern	BE	5522
+West Side Highway	T	46.1840	-122.9172	Washington	US	5517
+West Bountiful	T	40.8938	-111.9019	Utah	US	5511
+West End	T	-40.3659	175.5984	Manawatu-Wanganui	NZ	5510
+West Kingsdown	T	51.3428	0.2613	England	GB	5484
+West Clandon	T	51.2606	-0.5032	England	GB	5422
+Westhill	T	57.4732	-4.1489	Skottland	GB	5410
+West Clarkston-Highland	T	46.4029	-117.0640	Washington	US	5261
+West Tamworth	T	-31.1024	150.9145	New South Wales	AU	5259
+Westerrönfeld	T	54.2795	9.6503	Schleswig-Holstein	DE	5227
+De Westereen	T	53.2573	6.0363	Friesland	NL	5220
+West Pymble	T	-33.7667	151.1333	New South Wales	AU	5211
+Weßling	T	48.0745	11.2482	Bayern	DE	5172
+Westzaan	T	52.4642	4.7722	Nordholland	NL	5131
+Westhofen	T	51.4230	7.5331	Nordrhein-Westfalen	DE	5120
+West Byfleet	T	51.3376	-0.5065	England	GB	5054
+West Salem	T	43.8991	-91.0812	Wisconsin	US	5014
+West Sayville	T	40.7279	-73.0976	New York	US	5011
+West Beach	T	-34.9460	138.5094	South Australia	AU	4986
+West Elmira	T	42.0781	-76.8452	New York	US	4967
+Westvale	T	43.0390	-76.2180	New York	US	4963
+Westmont	T	40.3156	-78.9517	Pennsylvania	US	4938
+Wesendorf	T	52.5921	10.5371	Niedersachsen	DE	4924
+West Kempsey	T	-31.0576	152.8279	New South Wales	AU	4899
+Westkapelle	T	51.3151	3.3017	Flandern	BE	4883
+Westown	T	-39.0714	174.0622	Taranaki	NZ	4790
+West Pittston	T	41.3276	-75.7930	Pennsylvania	US	4772
+West Kilbride	T	55.6900	-4.8577	Skottland	GB	4760
+West Wollongong	T	-34.4248	150.8642	New South Wales	AU	4750
+Westwood	T	38.4831	-82.6699	Kentucky	US	4746
+Westwoods	T	44.2567	-76.5984	Ontario	CA	4730
+West Milton	T	39.9626	-84.3280	Ohio	US	4714
+West Gladstone	T	-23.8612	151.2453	Queensland	AU	4686
+Westlock	T	54.1502	-113.8688	Alberta	CA	4678
+West Bay Shore	T	40.7087	-73.2812	New York	US	4648
+Westlake	T	30.2421	-93.2507	Louisiana	US	4615
+Westerbork	T	52.8500	6.6083	Drenthe	NL	4605
+Westport	T	-41.7526	171.6037	West Coast	NZ	4600
+Westdale	T	49.8541	-97.3157	Manitoba	CA	4570
+West York	T	39.9526	-76.7514	Pennsylvania	US	4569
+West Hazleton	T	40.9587	-75.9960	Pennsylvania	US	4503
+Westerhaar-Vriezenveensewijk	T	52.4558	6.6236	Overijssel	NL	4470
+Westville	T	40.8445	-74.2996	New Jersey	US	4439
+West Royalty	T	46.2584	-63.1626	Prins Edwards ö	CA	4435
+West Peoria	T	40.6925	-89.6279	Illinois	US	4418
+West Ocean City	T	38.3315	-75.1068	Maryland	US	4375
+Westleigh	T	-33.7118	151.0714	New South Wales	AU	4335
+West Wendover	T	40.7391	-114.0734	Nevada	US	4294
+West Jefferson	T	39.9448	-83.2688	Ohio	US	4279
+Westlake	T	-27.5486	152.9128	Queensland	AU	4246
+West Laurel	T	39.1012	-76.8997	Maryland	US	4230
+West End	T	50.9274	-1.3328	England	GB	4227
+Westville	T	39.8679	-75.1316	New Jersey	US	4224
+Westover	T	39.6345	-79.9698	West Virginia	US	4223
+West Newbury	T	42.8015	-70.9898	Massachusetts	US	4221
+West Milwaukee	T	43.0125	-87.9726	Wisconsin	US	4212
+West Bradenton	T	27.5025	-82.6140	Florida	US	4192
+West Reading	T	40.3337	-75.9474	Pennsylvania	US	4191
+Westway	T	31.9587	-106.5781	Texas	US	4188
+West End	T	48.4365	-89.2481	Ontario	CA	4142
+West Croydon	T	-34.8945	138.5593	South Australia	AU	4115
+West Alexander	T	49.9053	-97.1588	Manitoba	CA	4100
+West Bay	T	50.7108	-2.7611	England	GB	4084
+Weston	T	39.0384	-80.4673	West Virginia	US	4082
+West Ulverstone	T	-41.1474	146.1267	Tasmanien	AU	4059
+West Launceston	T	-41.4509	147.1311	Tasmanien	AU	4050
+Westborough	T	42.2695	-71.6162	Massachusetts	US	4045
+Westport	T	35.5012	-80.9787	North Carolina	US	4026
+Westmount	T	43.4556	-80.5275	Ontario	CA	4010
+Westview	T	52.1481	-106.7031	Saskatchewan	CA	3999
+West End	T	-19.2669	146.7937	Queensland	AU	3945
+West Columbia	T	29.1439	-95.6452	Texas	US	3935
+Westcourt	T	-16.9304	145.7530	Queensland	AU	3933
+West Leederville	T	-31.9414	115.8312	Western Australia	AU	3901
+West Moonah	T	-42.8500	147.2818	Tasmanien	AU	3897
+Westeinde	T	53.2085	5.7681	Friesland	NL	3890
+West Pleasant View	T	39.7326	-105.1785	Colorado	US	3840
+Westbrook	T	-27.6167	151.8667	Queensland	AU	3787
+West Albury	T	-36.0798	146.8923	New South Wales	AU	3783
+Westendorf	T	47.4321	12.2141	Tyrolen	AT	3762
+West Pasco	T	46.2454	-119.1828	Washington	US	3739
+West Liberty	T	41.5700	-91.2638	Iowa	US	3728
+West Point	T	32.8779	-85.1833	Georgia	US	3728
+Westenenk	T	52.1962	5.9566	Gelderland	NL	3680
+West Menlo Park	T	37.4335	-122.2030	Kalifornien	US	3659
+West Bathurst	T	-33.4092	149.5632	New South Wales	AU	3655
+Westville	T	45.5669	-62.7153	Nova Scotia	CA	3628
+Wespelaar	T	50.9608	4.6398	Flandern	BE	3612
+West End	T	49.2000	-122.9333	British Columbia	CA	3600
+West DeLand	T	29.0158	-81.3331	Florida	US	3535
+West Monroe	T	41.9139	-83.4316	Michigan	US	3503
+West Heights	T	47.5490	-52.7542	Newfoundland och Labrador	CA	3495
+Weston	T	-35.3358	149.0593	Australian Capital Territory	AU	3480
+West End-Cobb Town	T	33.6525	-85.8742	Alabama	US	3465
+West Orange	T	30.0821	-93.7582	Texas	US	3458
+West End	T	50.6733	-120.3486	British Columbia	CA	3443
+West Nyack	T	41.0965	-73.9729	New York	US	3439
+West Wyomissing	T	40.3245	-75.9908	Pennsylvania	US	3407
+West Point	T	41.8417	-96.7086	Nebraska	US	3368
+Wesenberg	T	53.2803	12.9694	Mecklenburg-Vorpommern	DE	3346
+West Meadowlark Park	T	53.5252	-113.6083	Alberta	CA	3336
+West Point	T	37.5315	-76.7964	Virginia	US	3333
+West Liberty	T	37.9215	-83.2596	Kentucky	US	3330
+Westend	T	60.1638	24.7984	Nyland	FI	3323
+West Lake Hills	T	30.2980	-97.8020	Texas	US	3317
+Westwood	T	53.5766	-113.4992	Alberta	CA	3315
+Westerham	T	51.2663	0.0689	England	GB	3303
+Westheim	T	48.3865	10.8184	Bayern	DE	3300
+West Wyalong	T	-33.9237	147.2047	New South Wales	AU	3276
+Westhofen	T	49.7044	8.2481	Rheinland-Pfalz	DE	3268
+West Point	T	32.7935	-83.8074	Georgia	US	3238
+Wesleyville	T	42.1403	-80.0151	Pennsylvania	US	3226
+Westgate	T	51.0450	-114.1582	Alberta	CA	3225
+West Bergholt	T	51.9122	0.8499	England	GB	3215
+West Union	T	38.7945	-83.5452	Ohio	US	3179
+Westcourt	T	-26.8000	150.1500	Queensland	AU	3177
+West Portsmouth	T	38.7584	-83.0291	Ohio	US	3149
+Wesselburen	T	54.2123	8.9237	Schleswig-Holstein	DE	3146
+Westfield	T	39.3592	-76.5515	Maryland	US	3111
+Westville	T	40.0423	-87.6386	Illinois	US	3105
+West Calder	T	55.8519	-3.5698	Skottland	GB	3100
+Westfália	T	-29.4284	-51.7660	Rio Grande do Sul	BR	3098
+Westfield	T	42.3223	-79.5781	New York	US	3090
+Westhampton	T	40.8245	-72.6662	New York	US	3079
+West Lakes Shore	T	-34.8601	138.4897	South Australia	AU	3055
+West Burlington	T	40.8250	-91.1565	Iowa	US	3047
+West Ballina	T	-28.8620	153.5329	New South Wales	AU	3027
+Westminster	T	30.4138	-91.0876	Louisiana	US	3008
+Westmount	T	46.1355	-60.2192	Nova Scotia	CA	3000
+West Gate	T	22.5728	113.9054	Guangdong	CN	2981
+West Jasper Place	T	53.5361	-113.5833	Alberta	CA	2966
+West Wellow	T	50.9727	-1.5829	England	GB	2929
+Westelijke Eilanden	T	52.3873	4.8876	Nordholland	NL	2915
+Westerheim	T	48.5151	9.6242	Baden-Württemberg	DE	2888
+West	T	31.8024	-97.0917	Texas	US	2883
+West End	T	-44.3884	171.2201	Canterbury	NZ	2880
+West Grove	T	39.8220	-75.8274	Pennsylvania	US	2859
+Westmount	T	52.1337	-106.6862	Saskatchewan	CA	2838
+West Hammond	T	36.6807	-108.0492	New Mexico	US	2790
+West Brattleboro	T	42.8559	-72.6031	Vermont	US	2740
+Westdale	T	-31.0905	150.8568	New South Wales	AU	2739
+West Melton	T	-43.5167	172.3667	Canterbury	NZ	2710
+West Wyoming	T	41.3198	-75.8460	Pennsylvania	US	2703
+West Longview	T	46.1679	-122.9990	Washington	US	2698
+West Ishpeming	T	46.4836	-87.7010	Michigan	US	2662
+West Sand Lake	T	42.6434	-73.6087	New York	US	2660
+Westgate	T	39.2844	-76.7067	Maryland	US	2647
+Westmorland Heights	T	45.2920	-66.0423	New Brunswick	CA	2635
+West Bishop	T	37.3610	-118.4551	Kalifornien	US	2607
+Weston Lakes	T	29.6832	-95.9357	Texas	US	2589
+Westrich	T	51.5179	7.3525	Nordrhein-Westfalen	DE	2570
+West Newton	T	40.2098	-79.7670	Pennsylvania	US	2544
+West Fork	T	35.9243	-94.1885	Arkansas	US	2543
+Westphal	T	44.6855	-63.5414	Nova Scotia	CA	2533
+Westcott	T	51.2244	-0.3720	England	GB	2528
+West-Terschelling	T	53.3591	5.2148	Friesland	NL	2525
+Westridge	T	49.2833	-122.9500	British Columbia	CA	2521
+Westkapelle	T	51.5292	3.4403	Zeeland	NL	2515
+West Tisbury	T	41.3812	-70.6745	Massachusetts	US	2510
+West Belmar	T	40.1693	-74.0354	New Jersey	US	2493
+Westbourne Park	T	-34.9716	138.5952	South Australia	AU	2492
+Westminster	T	34.6648	-83.0965	South Carolina	US	2484
+West Simsbury	T	41.8732	-72.8581	Connecticut	US	2447
+Westmeerbeek	T	51.0613	4.8384	Flandern	BE	2422
+Westbrook Center	T	41.2800	-72.4425	Connecticut	US	2413
+West Union	T	42.9628	-91.8082	Iowa	US	2409
+Westerholt	T	53.5900	7.4568	Niedersachsen	DE	2353
+West Branch	T	41.6714	-91.3465	Iowa	US	2337
+West Rainton	T	54.8167	-1.5000	England	GB	2316
+West Sharyland	T	26.2720	-98.3400	Texas	US	2309
+West Warrenton	T	33.4122	-82.6752	Georgia	US	2300
+Westmoreland	T	36.5620	-86.2480	Tennessee	US	2291
+West Lafayette	T	40.2754	-81.7510	Ohio	US	2286
+West Hill	T	41.2328	-80.5192	Ohio	US	2273
+Western Areas	T	-26.3500	27.7000	Gauteng	ZA	2270
+Westmorland	T	33.0373	-115.6214	Kalifornien	US	2267
+West Malling	T	51.2927	0.4091	England	GB	2266
+Westrozebeke	T	50.9318	3.0100	Flandern	BE	2264
+Westby	T	43.6569	-90.8543	Wisconsin	US	2263
+West Dennis	T	41.6646	-70.1728	Massachusetts	US	2242
+Westmere	T	-36.8554	174.7199	Auckland	NZ	2240
+West Wallsend	T	-32.9000	151.5833	New South Wales	AU	2231
+West Terre Haute	T	39.4650	-87.4500	Indiana	US	2217
+West Forest Park	T	39.3204	-76.6918	Maryland	US	2196
+Westmorland	T	-43.5783	172.6001	Canterbury	NZ	2196
+Westerhausen	T	51.8057	11.0563	Sachsen-Anhalt	DE	2169
+Westerstetten	T	48.5192	9.9549	Baden-Württemberg	DE	2166
+Westoning	T	51.9814	-0.4970	England	GB	2147
+Westview Village	T	53.5525	-113.6978	Alberta	CA	2124
+Westworth	T	32.7574	-97.4108	Texas	US	2124
+Weston Turville	T	51.7917	-0.7577	England	GB	2115
+Westdorpe	T	51.2325	3.8264	Zeeland	NL	2113
+Westeregeln	T	51.9633	11.3926	Sachsen-Anhalt	DE	2099
+Westerheim	T	48.0167	10.3000	Bayern	DE	2077
+Wessobrunn	T	47.8741	11.0246	Bayern	DE	2076
+West Branch	T	44.2764	-84.2386	Michigan	US	2067
+West Carthage	T	43.9742	-75.6152	New York	US	2065
+West Wareham	T	41.7898	-70.7603	Massachusetts	US	2064
+Wessem	T	51.1595	5.8815	Limburg	NL	2050
+Wesoła	T	49.7998	22.1003	Nedre Karpaternas vojvodskap	PL	2048
+West Gate	T	22.5182	114.0565	Guangdong	CN	2038
+West Rutland	T	43.5931	-73.0451	Vermont	US	2024
+Westport	T	46.8901	-124.1041	Washington	US	2023
+Westgate	T	47.5449	-52.7995	Newfoundland och Labrador	CA	2019
+Westwood	T	34.0561	-118.4306	Kalifornien	US	2019
+West Hamburg	T	40.5476	-76.0022	Pennsylvania	US	1979
+Westkerke	T	51.1645	3.0108	Flandern	BE	1975
+Wesley	T	-33.3195	27.3396	Östra Kapprovinsen	ZA	1957
+West Glendive	T	47.1108	-104.7497	Montana	US	1948
+West End	T	42.4687	-75.0938	New York	US	1940
+West Hurley	T	41.9973	-74.1049	New York	US	1939
+Westbury	T	-41.5291	146.8391	Tasmanien	AU	1938
+Wesley	T	15.5667	-61.3167	Saint Andrew	DM	1933
+West Homestead	T	40.3940	-79.9120	Pennsylvania	US	1919
+Wesson	T	31.7013	-90.3976	Mississippi	US	1908
+West Hills	T	39.2974	-76.7066	Maryland	US	1876
+Westmoreland	T	42.9620	-72.4423	New Hampshire	US	1861
+Westerdokseiland	T	52.3859	4.8924	Nordholland	NL	1845
+Westbrook	T	-29.5922	31.1655	KwaZulu-Natal	ZA	1828
+Westendorf	T	47.9333	10.7167	Bayern	DE	1825
+Westernport	T	39.4854	-79.0447	Maryland	US	1810
+West Paris	T	44.3242	-70.5739	Maine	US	1790
+West-Souburg	T	51.4642	3.5917	Zeeland	NL	1790
+West Rockhampton	T	-23.3794	150.4818	Queensland	AU	1783
+West Liberty	T	40.2523	-83.7558	Ohio	US	1775
+West Arlington	T	39.3368	-76.6950	Maryland	US	1773
+Westmaas	T	51.7867	4.4750	Sydholland	NL	1760
+Westons Mills	T	42.0623	-78.3772	New York	US	1750
+West Falmouth	T	41.6043	-70.6345	Massachusetts	US	1738
+West Walton	T	52.6978	0.1741	England	GB	1731
+Weston	T	39.4111	-94.9016	Missouri	US	1724
+Westhampton Beach	T	40.8032	-72.6145	New York	US	1721
+Westheim	T	49.2464	8.3236	Rheinland-Pfalz	DE	1720
+Westwood	T	39.0406	-94.6169	Kansas	US	1719
+West Haddon	T	52.3417	-1.0780	England	GB	1718
+West Lawn	T	40.3298	-75.9944	Pennsylvania	US	1715
+Westergellersen	T	53.2340	10.2462	Niedersachsen	DE	1709
+Westonzoyland	T	51.1085	-2.9284	England	GB	1686
+West Horndon	T	51.5700	0.3400	England	GB	1650
+Westhoffen	T	48.6035	7.4429	Grand Est	FR	1649
+Westwood	T	40.3060	-121.0058	Kalifornien	US	1647
+West Unity	T	41.5862	-84.4350	Ohio	US	1645
+Weston	T	41.3448	-83.7972	Ohio	US	1638
+Westerhoven	T	51.3325	5.3958	Noord-Brabant	NL	1635
+West Eyreton	T	-43.3500	172.3833	Canterbury	NZ	1620
+Westerzicht	T	51.4625	3.5869	Zeeland	NL	1595
+West Liberty	T	40.1698	-80.5937	West Virginia	US	1590
+Westensee	T	54.2745	9.8958	Schleswig-Holstein	DE	1582
+West Tawakoni	T	32.8937	-96.0294	Texas	US	1576
+Westville	T	35.9926	-94.5680	Oklahoma	US	1567
+West Wenatchee	T	47.4437	-120.3534	Washington	US	1565
+West Linton	T	55.7497	-3.3561	Skottland	GB	1530
+Western Lake	T	32.6234	-97.8115	Texas	US	1525
+West Hindmarsh	T	-34.9079	138.5641	South Australia	AU	1516
+West Barnstable	T	41.7057	-70.3745	Massachusetts	US	1508
+Westhampton	T	42.3029	-72.7745	Massachusetts	US	1494
+Westendorf	T	48.5721	10.8405	Bayern	DE	1489
+West Salem	T	40.9714	-82.1099	Ohio	US	1487
+West Ferriday	T	31.6404	-91.5732	Louisiana	US	1478
+Westover	T	33.3496	-86.5358	Alabama	US	1473
+Weston Mills	T	42.0759	-78.3725	New York	US	1472
+West Stockbridge	T	42.3459	-73.3662	Massachusetts	US	1441
+West Baraboo	T	43.4744	-89.7704	Wisconsin	US	1439
+Westport	T	39.1759	-85.5730	Indiana	US	1422
+Western Paradise	T	17.4709	-88.2955	Belize	BZ	1414
+West Brookfield	T	42.2354	-72.1412	Massachusetts	US	1413
+West Chatham	T	41.6812	-69.9911	Massachusetts	US	1410
+Westlaren	T	53.0848	6.6647	Drenthe	NL	1410
+West Beach	T	-33.8746	121.8901	Western Australia	AU	1407
+Weselberg	T	49.3366	7.6078	Rheinland-Pfalz	DE	1402
+Wesseln	T	54.2099	9.0764	Schleswig-Holstein	DE	1398
+West Lamington	T	-30.7471	121.4525	Western Australia	AU	1393
+River West Park	T	49.8667	-97.3183	Manitoba	CA	1390
+West Nowra	T	-34.8859	150.5833	New South Wales	AU	1389
+West Conshohocken	T	40.0698	-75.3163	Pennsylvania	US	1381
+West Gosford	T	-33.4258	151.3170	New South Wales	AU	1365
+Westlake	T	55.2223	-118.8042	Alberta	CA	1363
+West Marion	T	35.6579	-82.0254	North Carolina	US	1348
+West Alexandria	T	39.7445	-84.5322	Ohio	US	1341
+West Yellowstone	T	44.6621	-111.1041	Montana	US	1339
+West Lorne	T	42.6001	-81.5998	Ontario	CA	1337
+Westwoud	T	52.6850	5.1347	Nordholland	NL	1330
+Westridge	T	53.5070	-113.6064	Alberta	CA	1327
+Westeneng	T	52.1275	5.7153	Gelderland	NL	1320
+West Jefferson	T	36.4037	-81.4929	North Carolina	US	1308
+West Swanzey	T	42.8701	-72.3217	New Hampshire	US	1308
+Westerlee	T	53.1458	6.9875	Groningen	NL	1295
+West Leechburg	T	40.6223	-79.6128	Pennsylvania	US	1294
+Westerhorn	T	53.8571	9.6796	Schleswig-Holstein	DE	1293
+Westport	T	39.2621	-76.6355	Maryland	US	1287
+West Fairview	T	40.2751	-76.9155	Pennsylvania	US	1282
+West Horsley	T	51.2603	-0.4556	England	GB	1276
+West Buechel	T	38.1970	-85.6633	Kentucky	US	1269
+Westouter	T	50.7972	2.7465	Flandern	BE	1266
+Westlake	T	32.9912	-97.1950	Texas	US	1264
+West Hills	T	40.8242	-79.5431	Pennsylvania	US	1263
+West Blocton	T	33.1182	-87.1250	Alabama	US	1261
+West Crossett	T	33.1410	-91.9940	Arkansas	US	1256
+West Easton	T	40.6787	-75.2368	Pennsylvania	US	1251
+West Canton	T	35.5379	-82.8582	North Carolina	US	1247
+Weston	T	40.5220	-74.5780	New Jersey	US	1235
+Westfield	T	43.8836	-89.4935	Wisconsin	US	1226
+Westbrook Estates	T	53.4694	-113.5500	Alberta	CA	1225
+Westheim	T	49.0000	10.6667	Bayern	DE	1215
+West Mayfield	T	40.7801	-80.3384	Pennsylvania	US	1213
+Westhaven-Moonstone	T	41.0449	-124.1024	Kalifornien	US	1205
+Westbroek	T	52.1500	5.1250	Utrecht	NL	1197
+Weston	T	-45.0833	170.9167	Otago	NZ	1190
+West Mountain	T	40.0608	-111.7883	Utah	US	1186
+West Kennebunk	T	43.4087	-70.5814	Maine	US	1176
+Westwood	T	51.3346	-2.2797	England	GB	1162
+West Coker	T	50.9191	-2.6871	England	GB	1161
+West Park	T	36.7102	-119.8513	Kalifornien	US	1157
+Westquarter	T	55.9914	-3.7402	Skottland	GB	1150
+Westvleteren	T	50.9274	2.7169	Flandern	BE	1150
+West Kittanning	T	40.8103	-79.5295	Pennsylvania	US	1134
+Westfield Center	T	41.0264	-81.9332	Ohio	US	1134
+West Lynn Terrace	T	49.3322	-123.0261	British Columbia	CA	1125
+Wester-Ohrstedt	T	54.5080	9.1857	Schleswig-Holstein	DE	1124
+Westbury	T	45.5078	-71.6618	Quebec	CA	1097
+West Bunghmun	T	23.1802	92.4870	Mizoram	IN	1081
+West Haven	T	-31.6355	152.7838	New South Wales	AU	1079
+Westmount	T	49.3451	-123.2182	British Columbia	CA	1076
+Weste	T	53.0594	10.7028	Niedersachsen	DE	1062
+Wesburn	T	-37.7667	145.6333	Victoria	AU	1052
+Westfield	T	41.9192	-77.5389	Pennsylvania	US	1052
+West Cape May	T	38.9387	-74.9418	New Jersey	US	1016
+West Woombye	T	-26.6664	152.9256	Queensland	AU	1006
+Westcliff-on-Sea	T	51.5442	0.6918	England	GB	1001
+West Hetālia	T	22.3425	90.3028	Khulna	BD	1000
+Westrichmond	T	-34.9387	138.5521	South Australia	AU	984
+Westlake Corner	T	37.1232	-79.6995	Virginia	US	976
+West Brownsville	T	40.0242	-79.8906	Pennsylvania	US	974
+Wesenberg	T	53.8333	10.5500	Schleswig-Holstein	DE	968
+West Point	T	40.7167	-91.4501	Iowa	US	962
+Westfeld	T	52.0500	9.9167	Niedersachsen	DE	956
+Westerland	T	52.8942	4.9292	Nordholland	NL	950
+Westwood	T	39.9718	-75.8533	Pennsylvania	US	950
+Westphalia	T	42.9295	-84.7986	Michigan	US	937
+Westerdeichstrich	T	54.1615	8.8644	Schleswig-Holstein	DE	926
+Wessington Springs	T	44.0792	-98.5695	South Dakota	US	919
+Westernohe	T	50.5892	8.1003	Rheinland-Pfalz	DE	907
+West Pelzer	T	34.6448	-82.4701	South Carolina	US	906
+West Milton	T	41.0201	-76.8716	Pennsylvania	US	900
+West Swan	T	-31.8460	115.9890	Western Australia	AU	893
+Westrem	T	50.9691	3.8620	Flandern	BE	889
+West Wittering	T	50.7808	-0.8957	England	GB	875
+West Winfield	T	42.8854	-75.1932	New York	US	873
+West Salem	T	38.5209	-88.0048	Illinois	US	872
+West Point	T	37.9995	-85.9436	Kentucky	US	868
+Westminster	T	33.3626	-96.4619	Texas	US	861
+Weston	T	53.0667	-2.4000	England	GB	847
+Westhalten	T	47.9573	7.2600	Grand Est	FR	845
+West Wood	T	39.6052	-110.8424	Utah	US	844
+West Middlesex	T	41.1742	-80.4534	Pennsylvania	US	841
+West Siloam Springs	T	36.1762	-94.5749	Oklahoma	US	840
+West Union	T	39.2965	-80.7771	West Virginia	US	831
+West Runton	T	52.9376	1.2439	England	GB	815
+West Pittsburg	T	40.9328	-80.3634	Pennsylvania	US	808
+Westbury-sub-Mendip	T	51.2356	-2.7172	England	GB	801
+Westerau	T	53.7775	10.4882	Schleswig-Holstein	DE	797
+West Butterwick	T	53.5423	-0.7425	England	GB	795
+Westbeemster	T	52.5750	4.8986	Nordholland	NL	795
+Westhead	T	53.5629	-2.8436	England	GB	795
+Westdorf	T	51.7355	11.4350	Sachsen-Anhalt	DE	794
+Westport	T	43.8993	-69.7084	Maine	US	775
+West Concord	T	44.1536	-92.8996	Minnesota	US	774
+Westmoreland	T	39.3939	-96.4136	Kansas	US	774
+West Farms	T	40.8398	-73.8776	New York	US	772
+West-Graftdijk	T	52.5542	4.7958	Nordholland	NL	765
+West Hamlin	T	38.2856	-82.1957	West Virginia	US	762
+Weston upon Trent	T	52.8484	-1.4012	England	GB	761
+West Bend	T	42.9569	-94.4411	Iowa	US	759
+West Arnhem	T	-12.2352	134.0603	Northern Territory	AU	754
+West Nanticoke	T	41.2218	-76.0152	Pennsylvania	US	749
+Westerwalsede	T	53.0323	9.3630	Niedersachsen	DE	743
+Westerholz	T	54.4902	9.2729	Schleswig-Holstein	DE	741
+Westbrook	T	44.0422	-95.4361	Minnesota	US	726
+West Meon	T	51.0124	-1.0883	England	GB	724
+Westover Hills	T	32.7448	-97.4136	Texas	US	721
+West Felton	T	52.8249	-2.9735	England	GB	720
+West Lebanon	T	40.2700	-87.3867	Indiana	US	703
+West Alto Bonito Colonia	T	26.3142	-98.6634	Texas	US	696
+West Barns	T	55.9938	-2.5535	Skottland	GB	680
+West Point	T	38.3991	-120.5274	Kalifornien	US	674
+West Pennard	T	51.1407	-2.6468	England	GB	670
+Weston under Penyard	T	51.9078	-2.5369	England	GB	670
+West Mansfield	T	40.4020	-83.5452	Ohio	US	667
+Westbury	T	52.6786	-2.9543	England	GB	657
+West City	T	37.9939	-88.9351	Illinois	US	654
+Westwood	T	38.2801	-85.5827	Kentucky	US	651
+Westhumble	T	51.2546	-0.3352	England	GB	649
+Weston	T	45.8137	-118.4247	Oregon	US	647
+West College Corner	T	39.5675	-84.8161	Indiana	US	644
+Westertimke	T	53.2370	9.1308	Niedersachsen	DE	642
+West Stockwith	T	53.4430	-0.8136	England	GB	641
+West Strahan	T	-42.1520	145.3165	Tasmanien	AU	637
+Westergeast	T	53.2918	6.0845	Friesland	NL	635
+West Milford	T	39.2009	-80.4043	West Virginia	US	619
+West Alexander	T	40.1051	-80.5079	Pennsylvania	US	604
+Westley	T	37.5494	-121.1991	Kalifornien	US	603
+West End	T	-28.7817	114.5793	Western Australia	AU	598
+Westpoint	T	40.3450	-87.0431	Indiana	US	594
+West Point	T	34.2387	-86.9592	Alabama	US	593
+West Chinnock	T	50.9182	-2.7588	England	GB	592
+Westfield	T	46.5703	-67.9225	Maine	US	581
+Westfield	T	39.4564	-87.9962	Illinois	US	580
+Westhausen	T	50.3157	10.6624	Thuringia	DE	580
+Westcliffe	T	38.1347	-105.4658	Colorado	US	577
+Westerleigh	T	51.5160	-2.4342	England	GB	575
+West Wildwood	T	39.0023	-74.8243	New Jersey	US	572
+Weston	T	43.2912	-72.7931	Vermont	US	570
+West Baden Springs	T	38.5653	-86.6111	Indiana	US	564
+West-Cappel	T	50.9299	2.5057	Hauts-de-France	FR	544
+West Decatur	T	40.9284	-78.2781	Pennsylvania	US	533
+Wessin	T	53.5726	11.7307	Mecklenburg-Vorpommern	DE	532
+West Alton	T	38.8650	-90.2226	Missouri	US	530
+West Chazy	T	44.8206	-73.5071	New York	US	529
+Weston on the Green	T	51.8642	-1.2288	England	GB	523
+West Valley	T	42.4028	-78.6100	New York	US	518
+Westport	T	44.1839	-73.4357	New York	US	518
+Westhausen	T	51.0167	10.6833	Thuringia	DE	514
+Westerrade	T	53.9348	10.4601	Schleswig-Holstein	DE	512
+West Elizabeth	T	40.2709	-79.8992	Pennsylvania	US	508
+West Stowe	T	-23.9123	151.1302	Queensland	AU	506
+West Pawlet	T	43.3537	-73.2520	Vermont	US	502
+West Toodyay	T	-31.5333	116.4167	Western Australia	AU	502
+West Wratting	T	52.1427	0.3468	England	GB	502
+Westgreußen	T	51.2387	10.9192	Thuringia	DE	449
+Westre	T	54.8500	8.9833	Schleswig-Holstein	DE	397
+Westermoor	T	53.9135	9.6239	Schleswig-Holstein	DE	383
+West Ilsley	T	51.5399	-1.3237	England	GB	332
+Wesselburener Deichhausen	T	54.1755	8.9380	Schleswig-Holstein	DE	150
+Wesselburenerkoog	T	54.2437	8.8705	Schleswig-Holstein	DE	149
+Westerhever	T	54.3824	8.6774	Schleswig-Holstein	DE	121
+West Island	T	-12.1568	96.8225		CC	120
+Westerborstel	T	54.2202	9.2604	Schleswig-Holstein	DE	95
+West Caldwell	T	40.8485	-74.2969	New Jersey	US
+West End Village	T	18.1719	-63.1494	West End	AI
+Westerholz	T	54.8165	9.6717	Schleswig-Holstein	DE
+Weston Underwood	T	52.1457	-0.7386	England	GB
+Westville	T	-33.8291	25.4857	Östra Kapprovinsen	ZA
+Loch of Wester	s	58.5167	-3.1500	Highland, Skottland	GB
+River West Allen	a	54.9167	-2.3000	England	GB
+River Westend	a	53.4333	-1.7667	England	GB
+Weschkenteich	s	51.6667	14.5167	Brandenburg	DE
+Weschnitz	a	49.7103	8.4036	Hessen	DE
+Wesebach	a	51.1638	9.1301	Hessen	DE
+Wesel-Datteln-Kanal	a	51.6366	6.6068	Nordrhein-Westfalen	DE
+Weseler Bach	a	53.2578	9.8703	Niedersachsen	DE
+Wesendorfer See	s	52.6007	10.5146	Niedersachsen	DE
+Wesenitz	a	50.9652	13.8952	Sachsen	DE
+Wesensee	s	52.9069	13.9786	Brandenburg	DE
+Weser	a	50.6167	5.6167	Vallonien	BE
+Weser	a	53.5360	8.5646	Bremen	DE
+Weser	a	53.7445	8.2186	Niedersachsen	DE
+Weser-Elbe-Kanal	a	52.3000	8.9333		DE
+Weserangersbach	a	52.1667	9.2333	Niedersachsen	DE
+Wespelbach	a	50.5567	6.7222	Nordrhein-Westfalen	DE
+Wesseker See	s	54.3039	10.8070	Schleswig-Holstein	DE
+Wessenaurach	a	47.9086	13.6895	Politischer Bezirk Vöcklabruck, Oberösterreich	AT
+West Dipton Burn	a	54.9500	-2.0833	England	GB
+West Steenentocht	a	52.7435	6.0146	Overijssel	NL
+West Warwick Reservoir	s	51.5770	-0.0588	Greater London, England	GB
+West Water	a	55.7333	-3.3500	Skottland	GB
+West Water	a	56.7833	-2.6333	Angus, Skottland	GB
+Westaue	a	52.4543	9.4683	Niedersachsen	DE
+Westbeek	a	51.1028	2.9413	Provincie West-Vlaanderen, Flandern	BE
+Westdorfer Ehe	a	53.6397	7.3529	Niedersachsen	DE
+Westeinderplassen	s	52.2429	4.7298	Nordholland	NL
+Westener Wätern	a	52.8426	9.3039	Niedersachsen	DE
+Westensee	s	54.2838	9.9547	Schleswig-Holstein	DE
+Westenseegraben	a	54.2777	9.9021	Schleswig-Holstein	DE
+Westenwatt	a	54.7599	9.4461	Schleswig-Holstein	DE
+Wester Fearn Burn	a	57.8500	-4.3000	Highland, Skottland	GB
+Wester-Ahe-Kanal	a	52.4833	7.7000	Niedersachsen	DE
+Wester-Sielzug	a	54.3583	8.9574	Schleswig-Holstein	DE
+Wester-Sielzug	a	54.4946	8.8942	Schleswig-Holstein	DE
+WesterDobbe	s	53.3297	5.7326	Friesland	NL
+Westerau	a	54.1538	9.2794	Schleswig-Holstein	DE
+Westerbach	a	48.2000	10.5000	Bayern	DE
+Westerbach	a	50.1169	8.6011	Hessen	DE
+Westerbach	a	51.0604	8.2839	Nordrhein-Westfalen	DE
+Westerbach	a	51.4223	11.4338	Sachsen-Anhalt	DE
+Westerbach	a	51.4889	8.3334	Nordrhein-Westfalen	DE
+Westerbach	a	51.8833	7.7333	Nordrhein-Westfalen	DE
+Westerbach	a	52.0969	10.8106	Niedersachsen	DE
+Westerbach	a	52.5667	7.8500	Niedersachsen	DE
+Westerbeck	a	53.5295	9.4324	Niedersachsen	DE
+Westerbeck	a	53.5569	9.0316	Niedersachsen	DE
+Westerborkerstroom	a	52.8618	6.5545	Drenthe	NL
+Westerdürrach	a	47.5500	11.5333	Bayern	DE
+Westeregalementsloot	a	52.8280	4.7241	Nordholland	NL
+Westerfleth	a	53.9106	8.9855	Schleswig-Holstein	DE
+Westergate	a	53.2271	8.4664	Niedersachsen	DE
+Westerholzer Kanal	a	53.1374	9.4125	Niedersachsen	DE
+Westerkanaal	a	52.3667	4.5333	Nordholland	NL
+Westerkanaal	a	52.3833	4.8833	Nordholland	NL
+Westerlandföhrer Sielzug	a	54.7299	8.4051	Schleswig-Holstein	DE
+Westerlangereis	a	52.7122	4.8773	Nordholland	NL
+Westermeertocht	a	52.6858	5.6068	Flevoland	NL
+Westermoorstrom	a	53.7870	8.7441	Niedersachsen	DE
+Western Cleddau	a	51.7656	-4.8972	Pembrokeshire, Wales	GB
+Westernach	a	48.0485	10.4604	Bayern	DE
+Westernach	a	48.3130	9.8890	Baden-Württemberg	DE
+Westernbach	a	50.2500	9.6167	Hessen	DE
+Westernielandstermaar	a	53.3989	6.4871	Groningen	NL
+Westersche Scharsloot	a	52.9966	5.8886	Friesland	NL
+Westerschloot	a	53.7667	7.6833	Niedersachsen	DE
+Westerstroom	a	52.7539	6.7508	Drenthe	NL
+Westertbach	a	50.8125	7.6023	Nordrhein-Westfalen	DE
+Westerterptocht	a	52.8516	4.9794	Nordholland	NL
+Westertocht	a	52.5634	4.7533	Nordholland	NL
+Westerveldsche Aa	a	52.5555	6.0947	Overijssel	NL
+Westerwehl	a	54.6358	8.5968	Schleswig-Holstein	DE
+Westerwerker See	s	54.8338	9.5233	Schleswig-Holstein	DE
+Westerwijtwerdermaar	a	53.3137	6.6568	Groningen	NL
+Westerwoldsche A	a	53.2333	7.2000		DE
+Westfield Beck	a	54.0086	-1.0844	City of York, England	GB
+Westfield Pill	a	51.7000	-4.9333	Wales	GB
+Westfriesche Vaart	a	52.8084	4.9908	Nordholland	NL
+Westgraben	a	51.8833	13.9667	Brandenburg	DE
+Westgraben	a	52.7450	13.4092	Brandenburg	DE
+Westhafenkanal	a	52.5304	13.2822	State of Berlin	DE
+Westhauser Kreck	a	50.2923	10.7050	Thuringia	DE
+Westheimer Bach	a	50.0000	10.5500	Bayern	DE
+Westkanal	a	53.1833	7.6500	Niedersachsen	DE
+Westkapelsche Watergang	a	51.5333	3.5167	Zeeland	NL
+Westlagune	s	53.7884	7.8704	Niedersachsen	DE
+Westleigh Brook	a	53.4892	-2.5368	Borough of Wigan, England	GB
+Westliche Francoper Wettern	a	53.4988	9.8306	Hamburg	DE
+Westliche Günz	a	48.0500	10.3000	Bayern	DE
+Westliche Günz	a	48.0648	10.3009	Bayern	DE
+Westliche Jäglitz	a	52.9712	12.4023	Brandenburg	DE
+Westlicher Bahnhofskanal	a	53.4648	9.9855	Hamburg	DE
+Westlicher Vorfluter	a	53.0340	8.0981	Niedersachsen	DE
+Westoder	a	53.5167	14.6167		DE
+Westpeene	a	53.6703	12.5694	Mecklenburg-Vorpommern	DE
+Westpeene	a	53.7833	12.8000	Mecklenburg-Vorpommern	DE
+Westport House Lough	s	53.8010	-9.5400	Mayo County, Connacht	IE
+Westrhauderfehnkanal	a	53.1311	7.4856	Niedersachsen	DE
+Westtorfkanal	a	53.8081	13.8375	Mecklenburg-Vorpommern	DE
+Westwässerung	a	52.8417	11.8656	Sachsen-Anhalt	DE
+Wesuwer Schloot	a	52.7468	7.2302	Niedersachsen	DE
+Weßlinger See	s	48.0728	11.2512	Bayern	DE
+Weßnitzbach	a	51.2876	13.5594	Sachsen	DE
+Étang Wespion	s	50.2667	5.1500	Province de Namur, Vallonien	BE
+Westmansvallen	o	62.0410	13.3186	Linsell, Härjedalens kommun	SE

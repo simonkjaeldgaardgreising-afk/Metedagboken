@@ -1,0 +1,62 @@
+Puhi	T	21.9689	-159.4001	Hawaii	US	2906
+Puhechang	T	28.9525	106.8311	Chongqing	CN	1600
+Puhja	T	58.3419	26.3147	Tartu län	EE	1072
+Puhuitzé	T	21.6761	-99.0671	San Luis Potosí	MX	787
+Puhovo	T	45.7910	16.2508	Zagreb	HR	667
+Pühret	T	48.0349	13.7225	Oberösterreich	AT	55
+Puho	T	-8.7136	122.1932	East Nusa Tenggara	ID
+Puhua	T	34.1561	109.3951	Shaanxi	CN
+Puhkurijärvi	s	66.2703	23.5291	Hietaniemi, Övertorneå kommun	SE
+Puhakanjärvi	s	64.4090	29.6271	Kehys-Kainuu, Kajanaland	FI
+Puhakanjärvi	s	68.5194	27.4651	Pohjois-Lappi, Lappland	FI
+Puhakanlammit	s	64.3185	29.9585	Kehys-Kainuu, Kajanaland	FI
+Puhakanlampi	s	62.3854	28.3578	Joensuu, Norra Karelen	FI
+Puhakanlampi	s	63.4999	28.5309	Koillis-Savo, Landskapet Norra Savolax	FI
+Puhakanlampi	s	63.6960	29.3497	Pielisen Karjala, Norra Karelen	FI
+Puhakanlampi	s	64.1384	30.2531	Kehys-Kainuu, Kajanaland	FI
+Puhakanlampi	s	66.6507	25.2161	Rovaniemi, Lappland	FI
+Puhakanoja	a	62.4813	29.5458	Joensuu, Norra Karelen	FI
+Puhakanoja	a	66.6565	25.2017	Rovaniemi, Lappland	FI
+Puhakanpuro	a	64.3185	29.9297	Kehys-Kainuu, Kajanaland	FI
+Puhakanpuronlampi	s	64.3179	29.9288	Kehys-Kainuu, Kajanaland	FI
+Puhakka	s	63.0510	27.3191	Kuopio, Landskapet Norra Savolax	FI
+Puhakkajärvi	s	64.4917	29.9075	Kehys-Kainuu, Kajanaland	FI
+Puhakkalampi	s	64.4049	29.6320	Kehys-Kainuu, Kajanaland	FI
+Puhakkalampi	s	65.8091	27.6778	Oulunkaari, Norra Österbotten	FI
+Puhalluksenjärvi	s	68.5582	24.0688	Tunturi-Lappi, Lappland	FI
+Puhalluksenvuopio	s	68.5585	24.0583	Tunturi-Lappi, Lappland	FI
+Puhallus	a	67.6988	24.1314	Tunturi-Lappi, Lappland	FI
+Puhatu Järv	s	59.1681	27.6842	Ida-Viru län	EE
+Puhatu Oja	a	59.1419	27.6919	Ida-Viru län	EE
+Puhdelammi	s	61.7958	24.2368	Tampere, Birkaland	FI
+Puhinlampi	s	61.7697	27.0354	Mikkeli, Södra Savolax	FI
+Puhinlampi	s	61.7870	26.4574	Mikkeli, Södra Savolax	FI
+Puhkanlampi	s	64.9876	29.4719	Kehys-Kainuu, Kajanaland	FI
+Puhkanpuro	a	64.9758	29.5162	Kehys-Kainuu, Kajanaland	FI
+Puhosjoki	a	65.1924	27.6415	Norra Österbotten	FI
+Puhosjärvi	s	65.3166	27.9232	Norra Österbotten	FI
+Puhoslampi	s	62.0781	29.8757	Keski-Karjala, Norra Karelen	FI
+Puhtaanlampi	s	64.2938	30.2522	Kehys-Kainuu, Kajanaland	FI
+Puhtaanpuro	a	64.2977	30.2433	Kehys-Kainuu, Kajanaland	FI
+Puhumattomanlampi	s	61.4222	26.5343	Mikkeli, Södra Savolax	FI
+Pühajärv	s	58.0289	26.4483	Valga län	EE
+Pühajõgi	a	58.2378	22.3194	Saare län	EE
+Pühajõgi	a	59.4260	27.5339	Ida-Viru län	EE
+Puhkuri	o	66.2758	23.5156	Hietaniemi, Övertorneå kommun	SE
+Puhos	o	65.2774	27.8524	Oulunkaari, Norra Österbotten	FI	224
+Puhakanmäki	o	60.6700	27.4007	Kotka-Hamina, Kymmenedalen	FI
+Puhakanvaara	o	63.6895	29.3401	Pielisen Karjala, Norra Karelen	FI
+Puhakka	o	61.5832	29.0262	Savonlinna, Södra Savolax	FI
+Puhakka	o	62.2591	26.2648	Jyväskylä, Mellersta Finland	FI
+Puhakka	o	63.9339	28.1087	Kajaani, Kajanaland	FI
+Puhar-Onkimaa	o	60.5540	25.5605	Porvoo, Nyland	FI
+Puharila	o	61.6442	24.7309	Tampere, Birkaland	FI
+Puhdaspohja	o	62.2166	25.9689	Jyväskylä, Mellersta Finland	FI
+Puhjo	o	60.9199	26.8486	Kouvola, Kymmenedalen	FI
+Puhju	o	61.5034	21.9759	Pori, Satakunta	FI
+Puho	o	60.6774	22.5857	Loimaa, Egentliga Finland	FI
+Puhos	o	62.0882	29.8917	Keski-Karjala, Norra Karelen	FI
+Puhoskartano	o	62.0951	29.8664	Keski-Karjala, Norra Karelen	FI
+Puhosniemi	o	65.2842	27.8631	Oulunkaari, Norra Österbotten	FI
+Puhossalo	o	62.1512	29.7469	Keski-Karjala, Norra Karelen	FI
+Puhto	o	63.0407	22.8758	Seinäjoki, Södra Österbotten	FI

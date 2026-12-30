@@ -1,0 +1,496 @@
+Rio de Janeiro	T	-22.9064	-43.1822		BR	6747815
+Rio das Ostras	T	-22.5269	-41.9450	Rio de Janeiro	BR	168099
+Rio do Sul	T	-27.2142	-49.6431	Santa Catarina	BR	72006
+Rio de Mouro	T	38.7661	-9.3280	Lissabon distrikt	PT	54695
+Rio das Pedras	T	-22.8433	-47.6061	São Paulo	BR	31328
+Río de Teapa	T	17.7747	-92.9022	Tabasco	MX	26500
+Rio do Antônio	T	-14.4114	-42.0756	Bahia	BR	15448
+Río de Oro	T	8.2922	-73.3849	Cesar	CO	14408
+Rio de Contas	T	-13.5853	-41.8162	Bahia	BR	12878
+Rio do Pires	T	-13.1278	-42.2919	Bahia	BR	11663
+Rio dos Cedros	T	-26.7383	-49.2742	Santa Catarina	BR	10865
+Rio do Fogo	T	-5.2728	-35.3831	Rio Grande do Norte	BR	10672
+Rio de Loba	T	40.6660	-7.8778	Viseu	PT	9529
+Rio das Flores	T	-22.1675	-43.5856	Rio de Janeiro	BR	9264
+Rio Del Mar	T	36.9683	-121.9002	Kalifornien	US	9216
+Rio do Oeste	T	-27.1925	-49.7967	Santa Catarina	BR	7747
+Rio do Campo	T	-26.9489	-50.1414	Santa Catarina	BR	6452
+Rio das Antas	T	-26.8986	-51.0744	Santa Catarina	BR	6253
+Rio do Prado	T	-16.6083	-40.5697	Minas Gerais	BR	4639
+Rio Dell	T	40.4993	-124.1064	Kalifornien	US	3387
+Rio dos Índios	T	-27.3003	-52.8408	Rio Grande do Sul	BR	2835
+Rio dos Bois	T	-9.3450	-48.5353	Tocantins	BR	2833
+Rio Doce	T	-20.2447	-42.8958	Minas Gerais	BR	2484
+Río de Medina	T	23.5007	-103.0169	Zacatecas	MX	2118
+Rio da Conceição	T	-11.4003	-46.8833	Tocantins	BR	1822
+Rio de la Soledad	T	20.1150	-98.7119	Hidalgo	MX	1436
+Río Duque	T	9.2612	-79.6786	Colón	PA	1374
+Rio di Pusteria	T	46.7966	11.6675	Sydtyrolen	IT	1151
+Río de Jesús	T	7.9839	-81.1614	Veraguas	PA	1060
+Río de Tuxtla	T	18.2823	-95.3169	Veracruz	MX	694
+Río de Parras (Otzumatlán)	T	19.7742	-100.8661	Michoacán de Ocampo	MX	597
+Rio Dalmeu	a	40.7667	-7.9667	Viseu	PT
+Rio Dejebe	a	38.2126	-7.4879	Évora	PT
+Rio Dinha	a	40.5031	-8.0534	Viseu	PT
+Rio Diz	a	40.5187	-7.2145	Guarda	PT
+Rio Don Gavino	a	40.6667	8.3167	Sardinien	IT
+Rio Douro	a	41.1452	-8.6756	Vila Nova de Gaia, Porto	PT
+Rio Dueça	a	40.1679	-8.3962	Coimbra	PT
+Rio Dão	a	40.3413	-8.1807	Coimbra	PT
+Rio d'Anterselva	a	46.7739	12.0275	Sydtyrolen	IT
+Rio d'Itri	a	41.2500	13.5833	Lazio	IT
+Rio da Areia	a	39.5747	-9.0703	Leiria	PT
+Rio da Armada	a	41.9539	-8.2113	Viana do Castelo	PT
+Rio da Bouça Nova	a	41.4500	-7.5333	Vila Real	PT
+Rio da Carvalhosa	a	41.2942	-8.3717	Porto	PT
+Rio da Costa	a	38.7907	-9.1701	Lissabon distrikt	PT
+Rio da Fonte	a	38.7833	-9.1667	Lissabon distrikt	PT
+Rio da Foz do Guincho	a	38.7286	-9.4769	Lissabon distrikt	PT
+Rio da Gadanha	a	42.0603	-8.5266	Viana do Castelo	PT
+Rio da Granja	a	38.8368	-9.3493	Lissabon distrikt	PT
+Rio da Granja	a	41.0301	-8.6465	Porto	PT
+Rio da Igreja Velha	a	39.8500	-8.6833	Leiria	PT
+Rio da Lagoa	a	39.3500	-9.3667	Leiria	PT
+Rio da Lama	a	39.6050	-8.9735	Leiria	PT
+Rio da Lameira	a	40.3667	-7.9333	Coimbra	PT
+Rio da Mata	a	38.7609	-9.4865	Lissabon distrikt	PT
+Rio da Mula	a	38.7885	-9.4510	Lissabon distrikt	PT
+Rio da Peneda	a	41.9289	-8.2246	Viana do Castelo	PT
+Rio da Quintã	a	40.8000	-8.5667	Aveiro	PT
+Rio da Raimunda	a	39.0667	-9.3667	Lissabon distrikt	PT
+Rio da Ribeira	a	41.6000	-7.8500	Braga	PT
+Rio da Riguinha	a	41.1833	-8.6833	Porto	PT
+Rio da Sequa	a	37.1268	-7.6502	Faro	PT
+Rio da Serra	a	40.4492	-8.4550	Aveiro	PT
+Rio da Veiga	a	41.5167	-8.4333	Braga	PT
+Rio da Veiga	a	41.9408	-8.2460	Viana do Castelo	PT
+Rio da Vila	a	41.4500	-7.9667	Braga	PT
+Rio das Bojas	a	41.2667	-7.8667	Vila Real	PT
+Rio das Cabras	a	41.0330	-8.6296	Porto	PT
+Rio das Ceroulas	a	39.0667	-9.0500	Lissabon distrikt	PT
+Rio das Enguias	a	38.7500	-8.9167	Santarém	PT
+Rio das Porreiras	a	41.9434	-8.5385	Viana do Castelo	PT
+Rio das Tieiras	a	42.0172	-8.2046	Viana do Castelo	PT
+Rio das Tábuas	a	39.5833	-9.0333	Leiria	PT
+Rio de Alvor	a	37.1333	-8.6167	Faro	PT
+Rio de Amieira	a	39.5000	-9.1500	Leiria	PT
+Rio de Brenhas	a	38.1636	-7.4556	Beja	PT
+Rio de Cabanas	a	41.7667	-8.8667	Viana do Castelo	PT
+Rio de Cabreiro	a	41.9385	-8.4169	Viana do Castelo	PT
+Rio de Calabor	a	41.9167	-6.6833	Bragança	PT
+Rio de Campo de Besteiros	a	40.5500	-8.1167	Viseu	PT
+Rio de Canelas	a	41.0780	-8.6576	Porto	PT
+Rio de Castelões	a	40.4994	-8.1488	Viseu	PT
+Rio de Eiras	a	40.2500	-8.4667	Coimbra	PT
+Rio de Eiriz	a	41.2714	-8.3912	Porto	PT
+Rio de Fafião	a	41.6833	-8.1167	Braga	PT
+Rio de Foja	a	40.1333	-8.7500	Coimbra	PT
+Rio de Frades	a	40.8833	-8.1833	Aveiro	PT
+Rio de Froufe	a	41.8167	-8.3167	Viana do Castelo	PT
+Rio de Germil	a	41.8000	-8.3167	Viana do Castelo	PT
+Rio de Loures	a	38.8349	-9.1386	Lissabon distrikt	PT
+Rio de Ludares	a	40.6336	-7.7366	Viseu	PT
+Rio de Macedo	a	41.6359	-7.1567	Bragança	PT
+Rio de Maceira	a	41.8000	-8.1333	Braga	PT
+Rio de Manilva	a	36.3722	-5.2223	Provincia de Málaga, Andalusien	ES
+Rio de Mel	a	40.7630	-7.9679	Viseu	PT
+Rio de Mouro	a	39.0500	-8.9500	Lissabon distrikt	PT
+Rio de Mouros	a	40.0998	-8.5378	Coimbra	PT
+Rio de Onor	a	41.8054	-6.6993	Bragança	PT
+Rio de Ouro	a	41.4778	-7.9396	Braga	PT
+Rio de Piqueras	a	39.7500	-2.1667	Provincia de Cuenca, Kastilien-La Mancha	ES
+Rio de Porto do Rei	a	41.8833	-7.5500		ES
+Rio de Portuzelo	a	41.8000	-8.3167	Viana do Castelo	PT
+Rio de Sarcerei	a	39.8649	9.4783	Sardinien	IT
+Rio de Sucrasto	a	42.0167	-8.3833	Viana do Castelo	PT
+Rio de São Vicente	a	39.5833	-9.0333	Leiria	PT
+Rio de Trutas	a	41.8130	-7.0381	Bragança	PT
+Rio de Valadares	a	41.0889	-8.6571	Porto	PT
+Rio de Veade	a	41.4056	-7.9647	Braga	PT
+Rio de Vila	a	41.5339	-8.6321	Braga	PT
+Rio de Vilar	a	40.7758	-8.0670	Viseu	PT
+Rio de Vilarinho	a	40.2500	-8.4333	Coimbra	PT
+Rio de'Zèivi	a	41.0833	8.2835	Sardinien	IT
+Rio degli Apoli	a	43.5667	11.1000	Toscana	IT
+Rio dei Carri	a	46.5333	13.6167	Friuli Venezia Giulia	IT
+Rio dei Frassi	a	41.5000	13.5833	Lazio	IT
+Rio dei Giardini	a	45.4293	12.3594	Provincia di Venezia, Veneto	IT
+Rio dei Ginepri	a	41.7167	14.2333	Molise	IT
+Rio dei Lanzi	a	41.1167	14.0333	Kampanien	IT
+Rio del Cattivotempo	a	41.3667	14.1333	Kampanien	IT
+Rio del Lago	a	46.4667	13.5667	Friuli Venezia Giulia	IT
+Rio del Ponte Lungo	a	45.4244	12.3283	Provincia di Venezia, Veneto	IT
+Rio del Ponte Piccolo	a	45.4247	12.3260	Provincia di Venezia, Veneto	IT
+Rio del Vetrai	a	45.4534	12.3517	Provincia di Venezia, Veneto	IT
+Rio del Voglio	a	44.1667	11.2000	Emilia-Romagna	IT
+Rio dell'Aguia	a	43.9823	12.6968	Emilia-Romagna	IT
+Rio dell'Arsenale	a	45.4336	12.3499	Provincia di Venezia, Veneto	IT
+Rio della Croce	a	45.4245	12.3336	Provincia di Venezia, Veneto	IT
+Rio della Fornara	a	41.4167	13.6167	Lazio	IT
+Rio della Mola Franca	a	41.4167	13.6333	Lazio	IT
+Rio della Palada	a	45.4249	12.3272	Provincia di Venezia, Veneto	IT
+Rio della Rossa	a	46.3167	8.2500	Piedmont	IT
+Rio della Tana	a	45.4332	12.3532	Provincia di Venezia, Veneto	IT
+Rio della Teverina	a	43.5167	12.0500	Toscana	IT
+Rio delle Convertite	a	45.4264	12.3213	Provincia di Venezia, Veneto	IT
+Rio delle Vergini	a	45.4353	12.3567	Provincia di Venezia, Veneto	IT
+Rio dello Squero	a	45.3711	12.3388	Provincia di Venezia, Veneto	IT
+Rio di Antas	a	39.4333	8.5000	Sardinien	IT
+Rio di Bartaluccio	a	43.6167	11.0333	Toscana	IT
+Rio di Bona	a	44.3506	9.1908	Ligurien	IT
+Rio di Buriano	a	42.8500	11.0167	Toscana	IT
+Rio di Caposelvi	a	43.5167	11.6000	Toscana	IT
+Rio di Caramagna	a	43.8697	7.9982	Ligurien	IT
+Rio di Casa Franca	a	42.8000	12.1167	Umbrien	IT
+Rio di Casies	a	46.7594	12.0989	Sydtyrolen	IT
+Rio di Cerrito	a	41.3500	14.1500	Kampanien	IT
+Rio di Ferriere	a	44.3667	6.9833	Piedmont	IT
+Rio di Fleres	a	46.9333	11.4500	Sydtyrolen	IT
+Rio di Fonte	a	42.3333	12.9833	Lazio	IT
+Rio di Fundres	a	46.8167	11.7333	Sydtyrolen	IT
+Rio di Palazzolo	a	43.2833	13.3333	The Marches	IT
+Rio di Palente	a	43.2000	13.0500	The Marches	IT
+Rio di Racines	a	46.8833	11.3833	Sydtyrolen	IT
+Rio di San Biagio	a	45.4272	12.3200	Provincia di Venezia, Veneto	IT
+Rio di San Giuseppe	a	45.4309	12.3577	Provincia di Venezia, Veneto	IT
+Rio di San Pietro	a	43.0667	12.7500	Umbrien	IT
+Rio di Sant'Elena	a	45.4264	12.3634	Provincia di Venezia, Veneto	IT
+Rio di Santa Eufemia	a	45.4256	12.3228	Provincia di Venezia, Veneto	IT
+Rio di Santa Luca	a	43.1167	13.1167	The Marches	IT
+Rio di Stava	a	46.2833	11.5000	Sydtyrolen	IT
+Rio di Strada	a	43.1167	13.0500	The Marches	IT
+Rio di Valle Rossa	a	47.0384	12.1518	Sydtyrolen	IT
+Rio di Valles	a	46.8000	11.6667	Sydtyrolen	IT
+Rio do Barreiro	a	40.5126	-8.1766	Viseu	PT
+Rio do Barreiro	a	42.0063	-8.1703	Viana do Castelo	PT
+Rio do Caneiro	a	39.6029	-8.5357	Santarém	PT
+Rio do Couço	a	41.9667	-8.3833	Viana do Castelo	PT
+Rio do Espírito Santo	a	41.0667	-8.6500	Porto	PT
+Rio do Furadouro	a	39.6000	-8.5333	Santarém	PT
+Rio do Gerez	a	41.6833	-8.1833	Braga	PT
+Rio do Jamor	a	38.6991	-9.2509	Lissabon distrikt	PT
+Rio do Juncal	a	41.0252	-8.6452	Porto	PT
+Rio do Meio	a	39.5743	-9.0698	Leiria	PT
+Rio do Noémi	a	40.5560	-6.9372	Guarda	PT
+Rio do Outeiro	a	41.9667	-8.3833	Viana do Castelo	PT
+Rio do Porto	a	38.9333	-9.4167	Lissabon distrikt	PT
+Rio do Ramiscal	a	41.9342	-8.3853	Viana do Castelo	PT
+Rio do Sião	a	41.3500	-7.9000	Vila Real	PT
+Rio do Vale	a	42.0167	-8.5000	Viana do Castelo	PT
+Rio do Vale Madeiro	a	41.8416	-7.2062	Bragança	PT
+Rio do Vale da Vila	a	41.1335	-7.1279	Guarda	PT
+Rio do Xarrama	a	38.2415	-8.3312	Setúbal	PT
+Rio dos Braçais	a	40.1500	-8.3833	Coimbra	PT
+Rio dos Fornos	a	40.2525	-8.4635	Coimbra	PT
+Rio dos Lagos	a	39.6000	-8.9833	Leiria	PT
+Rio dos Moinhos	a	41.8333	-8.3833	Viana do Castelo	PT
+Rio d’Onda	a	41.2667	-8.7333	Porto	PT
+Río Darro	a	37.1802	-3.5578	Provincia de Granada, Andalusien	ES
+Río Dañador	a	38.3731	-3.2714	Provincia de Jaén, Andalusien	ES
+Río Deo	a	43.1829	-8.0165	Provincia da Coruña, Galicien	ES
+Río Despeñaperros	a	38.3055	-3.4791		ES
+Río Deva	a	42.1000	-8.2833	Provincia de Pontevedra, Galicien	ES
+Río Deva	a	43.3933	-4.5124		ES
+Río Deza	a	42.7933	-8.3403	Provincia da Coruña, Galicien	ES
+Río Dilar	a	37.1727	-3.6547	Provincia de Granada, Andalusien	ES
+Río Dobra	a	43.3067	-5.1306	Province of Asturias, Asturien	ES
+Río Dor	a	41.7809	-3.3550	Provincia de Burgos, Kastilien-Leon	ES
+Río Dornillo	a	37.6000	-3.6000	Provincia de Jaén, Andalusien	ES
+Río Dubra	a	42.9622	-8.6504	Provincia da Coruña, Galicien	ES
+Río Duerna	a	42.3102	-5.8967	Provincia de León, Kastilien-Leon	ES
+Río Duje	a	43.2587	-4.8302	Province of Asturias, Asturien	ES
+Río Dulce	a	40.9577	-2.8297	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río Duratón	a	41.6119	-4.1188		ES
+Río Dúrcal	a	36.9327	-3.5810	Provincia de Granada, Andalusien	ES
+Río da Furna	a	41.9915	-8.6896	Provincia de Pontevedra, Galicien	ES
+Río da Gandariña	a	42.2167	-8.7167	Provincia de Pontevedra, Galicien	ES
+Río da Groba	a	42.1114	-8.8208	Provincia de Pontevedra, Galicien	ES
+Río das Balsadas	a	43.5761	-7.5964	Provincia de Lugo, Galicien	ES
+Río das Chousas	a	42.7601	-7.3805	Provincia de Lugo, Galicien	ES
+Río das Forcadas	a	43.6333	-8.0833	Provincia da Coruña, Galicien	ES
+Río das Mestas	a	43.6926	-7.8060	Provincia da Coruña, Galicien	ES
+Río de Abella	a	42.1226	0.9283	Província de Lleida, Katalonien	ES
+Río de Adra	a	36.7391	-2.9780		ES
+Río de Agres	a	38.7833	-0.3833	Provincia de Alicante, Valencia	ES
+Río de Aguas	a	37.1536	-1.8253	Andalusien	ES
+Río de Aguas Blancas	a	37.1649	-3.5147	Provincia de Granada, Andalusien	ES
+Río de Agudo	a	38.9958	-4.9858	Provincia de Badajoz, Extremadura	ES
+Río de Albadalejo	a	39.7359	-2.2056	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Albalate	a	40.3684	-2.2799	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Alcaraz	a	38.6644	-2.5684	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Alcolea	a	36.9564	-3.0138		ES
+Río de Alcora	a	40.0771	-0.1625	Província de Castelló, Valencia	ES
+Río de Algarra	a	39.6833	-1.5667	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Algarrobo	a	36.7449	-4.0501	Provincia de Málaga, Andalusien	ES
+Río de Aljaraque	a	37.2613	-6.9695	Andalusien	ES
+Río de Aller	a	43.1976	-5.7889	Province of Asturias, Asturien	ES
+Río de Angorrilla	a	38.6154	-2.5829	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Antas	a	37.2006	-1.8142	Almería, Andalusien	ES
+Río de Arcos	a	39.9500	-1.2167		ES
+Río de Arenal	a	40.1319	-5.0869	Provincia de Ávila, Kastilien-Leon	ES
+Río de Arteixo	a	43.3122	-8.5077	Provincia da Coruña, Galicien	ES
+Río de Asín	a	42.3333	-1.0333	Provincia de Zaragoza, Aragonien	ES
+Río de Bacarés	a	37.3500	-2.4500	Almería, Andalusien	ES
+Río de Barbanza	a	42.6349	-8.9554	Provincia da Coruña, Galicien	ES
+Río de Baá	a	43.3169	-8.8581	Provincia da Coruña, Galicien	ES
+Río de Baños	a	40.2667	-5.9000	Provincia de Cáceres, Extremadura	ES
+Río de Beas	a	38.2900	-2.9603	Provincia de Jaén, Andalusien	ES
+Río de Bedmar	a	37.9271	-3.4524	Provincia de Jaén, Andalusien	ES
+Río de Bularros	a	40.6904	-4.8904	Provincia de Ávila, Kastilien-Leon	ES
+Río de Cabeiro	a	42.2877	-8.6119	Provincia de Pontevedra, Galicien	ES
+Río de Cabezamalo	a	38.4179	-3.4978	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río de Cabra	a	37.5167	-4.9167	Province of Córdoba, Andalusien	ES
+Río de Cambil	a	37.6548	-3.6049	Provincia de Jaén, Andalusien	ES
+Río de Carral	a	43.1972	-8.6581	Provincia da Coruña, Galicien	ES
+Río de Casal	a	41.9197	-8.1232	Provincia de Ourense, Galicien	ES
+Río de Cauche	a	36.8500	-4.5167	Provincia de Málaga, Andalusien	ES
+Río de Cañahonda	a	39.8172	-2.3835	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Cañamares	a	37.9567	-3.0427	Provincia de Jaén, Andalusien	ES
+Río de Chiclana	a	36.4447	-6.1748	Provincia de Cádiz, Andalusien	ES
+Río de Chiva	a	40.6691	-0.1905	Província de Castelló, Valencia	ES
+Río de Ciudadeja	a	37.8500	-5.3833	Province of Córdoba, Andalusien	ES
+Río de Colomera	a	37.2727	-3.6914	Provincia de Granada, Andalusien	ES
+Río de Colunga	a	43.5000	-5.2667	Province of Asturias, Asturien	ES
+Río de Conques	a	42.1228	0.9020	Província de Lleida, Katalonien	ES
+Río de Cortes	a	38.6957	-2.4878	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Cortes de Arenoso	a	40.1333	-0.5167	Província de Castelló, Valencia	ES
+Río de Corzán	a	42.8649	-8.8064	Provincia da Coruña, Galicien	ES
+Río de Cosa	a	40.8870	-1.1267	Provincia de Teruel, Aragonien	ES
+Río de Couso	a	42.3976	-8.2371	Provincia de Ourense, Galicien	ES
+Río de Cuevas	a	40.2107	0.2647	Província de Castelló, Valencia	ES
+Río de Cúllar	a	37.6167	-2.7333	Provincia de Granada, Andalusien	ES
+Río de Don Juan	a	38.9828	-2.0608	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de El Bosque	a	36.7000	-5.5333	Provincia de Cádiz, Andalusien	ES
+Río de El Horcajo	a	38.6643	-2.5690	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de El Payo	a	40.3278	-6.7352	Provincia de Salamanca, Kastilien-Leon	ES
+Río de Fofán	a	42.5004	-8.7864	Provincia de Pontevedra, Galicien	ES
+Río de Fos	a	42.2000	-8.7333	Provincia de Pontevedra, Galicien	ES
+Río de Fraja	a	36.4658	-5.7335	Provincia de Cádiz, Andalusien	ES
+Río de Fuengirola	a	36.5251	-4.6272	Provincia de Málaga, Andalusien	ES
+Río de Galizano	a	43.4806	-3.6756	Provincia de Cantabria, Kantabrien	ES
+Río de Gandarilla	a	43.3775	-4.4197	Provincia de Cantabria, Kantabrien	ES
+Río de Gandesa	a	41.0069	0.3917	Província de Tarragona, Katalonien	ES
+Río de Guadamatilla	a	38.6853	-5.1021	Province of Córdoba, Andalusien	ES
+Río de Guadix	a	37.3553	-3.1865	Provincia de Granada, Andalusien	ES
+Río de Güi	a	36.7400	-4.0015	Provincia de Málaga, Andalusien	ES
+Río de Henares	a	39.6333	-1.5667	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Huéneja	a	37.1500	-2.7500	Almería, Andalusien	ES
+Río de Jaén	a	37.7657	-3.7524	Provincia de Jaén, Andalusien	ES
+Río de La Cabrera	a	38.1449	-4.1607	Provincia de Jaén, Andalusien	ES
+Río de La Cabrilla	a	37.8667	-5.0333	Province of Córdoba, Andalusien	ES
+Río de La Cañada	a	40.3122	-6.6716	Provincia de Salamanca, Kastilien-Leon	ES
+Río de La Mesta	a	38.6466	-2.4658	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Lanjarón	a	36.8915	-3.5001	Provincia de Granada, Andalusien	ES
+Río de Lanz	a	42.9930	-1.6238	Provincia de Navarra, Navarra	ES
+Río de Laroles	a	36.9791	-3.0111		ES
+Río de Las Ellas	a	42.2045	-8.0334	Provincia de Ourense, Galicien	ES
+Río de Las Lagunas	a	39.9174	-2.6988	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Las Ucés	a	41.2296	-6.5749	Provincia de Salamanca, Kastilien-Leon	ES
+Río de Lladorre	a	42.4956	1.2126	Província de Lleida, Katalonien	ES
+Río de Llanera	a	41.8120	1.3929	Província de Lleida, Katalonien	ES
+Río de Los Olmos	a	40.0500	-0.8667	Provincia de Teruel, Aragonien	ES
+Río de Loureiro	a	43.6165	-7.5900	Provincia de Lugo, Galicien	ES
+Río de Lucena	a	37.3676	-4.6794	Provincia de Sevilla, Andalusien	ES
+Río de Lucena	a	40.1333	-0.2500	Província de Castelló, Valencia	ES
+Río de Magros	a	42.4479	-8.2592	Provincia de Ourense, Galicien	ES
+Río de Maillo	a	40.6167	-6.1667	Provincia de Salamanca, Kastilien-Leon	ES
+Río de Martín	a	42.0615	-3.4191	Provincia de Burgos, Kastilien-Leon	ES
+Río de Maya	a	43.1816	-1.4897	Provincia de Navarra, Navarra	ES
+Río de Mediana	a	40.7503	-4.5492	Provincia de Ávila, Kastilien-Leon	ES
+Río de Mera	a	43.6710	-7.9038	Provincia da Coruña, Galicien	ES
+Río de Molinell	a	40.3333	-0.0500	Província de Castelló, Valencia	ES
+Río de Molinos	a	38.4046	-2.6091	Provincia de Jaén, Andalusien	ES
+Río de Montemayor	a	38.7707	-2.2377	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Montizón	a	38.4167	-3.3333	Provincia de Jaén, Andalusien	ES
+Río de Moreda	a	42.7038	-7.7274	Provincia de Lugo, Galicien	ES
+Río de Morles	a	38.3954	-2.6300	Provincia de Jaén, Andalusien	ES
+Río de Moucide	a	43.6255	-7.3268	Provincia de Lugo, Galicien	ES
+Río de Mougás	a	42.0503	-8.8851	Provincia de Pontevedra, Galicien	ES
+Río de Navacerrada	a	40.7159	-3.8548	Provincia de Madrid, regionen Madrid	ES
+Río de Nueva	a	43.4667	-4.9833	Province of Asturias, Asturien	ES
+Río de Ojén	a	36.5448	-4.6791	Provincia de Málaga, Andalusien	ES
+Río de Olivenza	a	38.7836	-7.1584	Provincia de Badajoz, Extremadura	ES
+Río de Oro	a	35.2857	-2.9375	Kastilien-La Mancha	ES
+Río de Ouro	a	43.5949	-7.2945	Provincia de Lugo, Galicien	ES
+Río de Outeiro	a	42.9667	-7.4333	Provincia de Lugo, Galicien	ES
+Río de Outón	a	43.1333	-8.6833	Provincia da Coruña, Galicien	ES
+Río de Oviedo	a	37.6779	-3.5650	Provincia de Jaén, Andalusien	ES
+Río de Paterna	a	37.0047	-2.9448	Almería, Andalusien	ES
+Río de Perales	a	40.3188	-4.2076	Provincia de Madrid, regionen Madrid	ES
+Río de Perosín	a	40.3119	-6.6722	Provincia de Salamanca, Kastilien-Leon	ES
+Río de Ponte Nova	a	42.3490	-8.6177	Provincia de Pontevedra, Galicien	ES
+Río de Ponte da Pedra	a	43.4501	-7.8850	Provincia da Coruña, Galicien	ES
+Río de Ponte de Boicalvo	a	43.0851	-8.4812	Provincia da Coruña, Galicien	ES
+Río de Pontepedra	a	43.0833	-8.4833	Provincia da Coruña, Galicien	ES
+Río de Portalage	a	42.9337	-8.6895	Provincia da Coruña, Galicien	ES
+Río de Portelano	a	38.6596	-2.4284	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Portigo de Villasenín	a	43.1333	-8.4667	Provincia da Coruña, Galicien	ES
+Río de Porto	a	43.5833	-8.0333	Provincia da Coruña, Galicien	ES
+Río de Punta Umbría	a	37.1689	-6.9458	Andalusien	ES
+Río de Purón	a	43.4087	-4.6959	Province of Asturias, Asturien	ES
+Río de Rabal	a	42.2966	-7.4012	Provincia de Ourense, Galicien	ES
+Río de Ramacastañas	a	40.1519	-5.0659	Provincia de Ávila, Kastilien-Leon	ES
+Río de Rancero	a	37.5884	-3.8265	Provincia de Jaén, Andalusien	ES
+Río de Redondela	a	42.2833	-8.6167	Provincia de Pontevedra, Galicien	ES
+Río de Revallos	a	40.6187	-5.5244	Provincia de Salamanca, Kastilien-Leon	ES
+Río de Revilla	a	42.0274	-3.7604	Provincia de Burgos, Kastilien-Leon	ES
+Río de Riodeva	a	40.1167	-1.2500		ES
+Río de Riu Sec	a	41.0760	0.6569	Província de Tarragona, Katalonien	ES
+Río de Riudevitlles	a	41.4436	1.7843	Província de Barcelona, Katalonien	ES
+Río de Rojos	a	42.8567	-8.6463	Provincia da Coruña, Galicien	ES
+Río de Rosales	a	37.4590	-3.7249		ES
+Río de Ruda	a	42.6999	0.9185	Província de Lleida, Katalonien	ES
+Río de Salobre	a	38.6154	-2.6514	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de San Andrés	a	40.5578	-3.0136	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río de San Antón	a	42.6625	-3.8481	Provincia de Burgos, Kastilien-Leon	ES
+Río de San Gil	a	42.3333	-6.8167	Provincia de Ourense, Galicien	ES
+Río de San Isidro	a	43.1222	-5.5647	Province of Asturias, Asturien	ES
+Río de San Juan	a	37.5322	-4.1005	Province of Córdoba, Andalusien	ES
+Río de San Mamed	a	41.6833	-6.5333	Provincia de Zamora, Kastilien-Leon	ES
+Río de San Marcos	a	39.1833	-4.6667	Provincia de Badajoz, Extremadura	ES
+Río de San Pedro	a	42.5333	-3.9167	Provincia de Burgos, Kastilien-Leon	ES
+Río de Santa Casilda	a	42.6547	-3.4230	Provincia de Burgos, Kastilien-Leon	ES
+Río de Santa María	a	40.4000	-4.7500	Provincia de Ávila, Kastilien-Leon	ES
+Río de Santa María del Campo	a	39.4798	-2.3581	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Santa Águeda	a	41.1651	-3.8544	Provincia de Segovia, Kastilien-Leon	ES
+Río de Sarroca	a	42.3247	0.9366	Província de Lleida, Katalonien	ES
+Río de Seixedo	a	43.3333	-8.5000	Provincia da Coruña, Galicien	ES
+Río de Serranova	a	41.9555	-7.2321	Provincia de Ourense, Galicien	ES
+Río de Sollavientos	a	40.4858	-0.7426	Provincia de Teruel, Aragonien	ES
+Río de Sotuélamos	a	39.1043	-2.5907	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de Susana	a	37.5890	-3.8528	Provincia de Jaén, Andalusien	ES
+Río de Torres	a	37.9525	-3.5536	Provincia de Jaén, Andalusien	ES
+Río de Torrijas	a	40.0500	-0.8667	Provincia de Teruel, Aragonien	ES
+Río de Ubrique	a	36.6664	-5.4851	Provincia de Cádiz, Andalusien	ES
+Río de Valdearazo	a	37.6235	-3.6978	Provincia de Jaén, Andalusien	ES
+Río de Valdehornos	a	39.1833	-4.6500	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río de Valdejudíos	a	39.9258	-2.7022	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Valdemeca	a	40.2858	-1.8004	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Valdemoro del Rey	a	40.2785	-2.6802	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de Viejas	a	39.6184	-5.4454	Provincia de Cáceres, Extremadura	ES
+Río de Villamoure	a	42.9343	-7.5266	Provincia de Lugo, Galicien	ES
+Río de Villanueva de la Fuente	a	38.5455	-2.7491		ES
+Río de Villarrodrigo	a	38.5026	-2.6492	Provincia de Jaén, Andalusien	ES
+Río de Zamáns	a	42.1103	-8.7636	Provincia de Pontevedra, Galicien	ES
+Río de la Aldehuela	a	40.1443	-2.6437	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de la Blasquetilla	a	40.8500	-4.8500	Provincia de Ávila, Kastilien-Leon	ES
+Río de la Bota	a	37.2185	-7.0015	Andalusien	ES
+Río de la Campana	a	38.2500	-3.7000	Provincia de Jaén, Andalusien	ES
+Río de la Cana	a	41.2463	0.5575		ES
+Río de la Cuba	a	40.6127	-0.2862		ES
+Río de la Cueva	a	36.8000	-4.1333	Provincia de Málaga, Andalusien	ES
+Río de la Estacadilla	a	38.9835	-1.9163	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de la Fuente del Berro	a	40.4000	-1.5000	Provincia de Teruel, Aragonien	ES
+Río de la Fuente del Roble	a	38.6084	-2.3279	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de la Garona	a	42.5239	0.2188	Provincia de Huesca, Aragonien	ES
+Río de la Hoz	a	37.2889	-4.3455	Province of Córdoba, Andalusien	ES
+Río de la Hoz	a	40.5137	-2.0192	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de la Hoz	a	41.3030	-3.7320	Provincia de Segovia, Kastilien-Leon	ES
+Río de la Hoz Seca	a	40.5296	-1.8906	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de la Jara	a	36.0421	-5.6320	Provincia de Cádiz, Andalusien	ES
+Río de la Maimona	a	40.0667	-0.5167		ES
+Río de la Marea	a	43.3415	-5.3771	Province of Asturias, Asturien	ES
+Río de la Mesta	a	38.6000	-2.6667	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de la Miel	a	36.1260	-5.4516	Provincia de Cádiz, Andalusien	ES
+Río de la Miel	a	36.7512	-3.8154	Provincia de Málaga, Andalusien	ES
+Río de la Molina	a	42.5808	-3.5793	Provincia de Burgos, Kastilien-Leon	ES
+Río de la Montaña	a	41.9500	-8.0833		ES
+Río de la Nava	a	41.0224	-3.5858	Provincia de Madrid, regionen Madrid	ES
+Río de la Peña	a	37.1402	-5.2920	Provincia de Sevilla, Andalusien	ES
+Río de la Quejola	a	38.8830	-2.1472	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de la Rambla	a	40.8333	-0.9000	Provincia de Teruel, Aragonien	ES
+Río de la Rivilla	a	40.8667	-4.8500	Provincia de Ávila, Kastilien-Leon	ES
+Río de la Salada	a	41.4333	1.2333	Província de Tarragona, Katalonien	ES
+Río de la Soledad	a	42.1670	-3.1020		ES
+Río de la Sosa	a	41.9119	0.2122	Provincia de Huesca, Aragonien	ES
+Río de la Trinidad	a	42.3970	-3.0959		ES
+Río de la Umbría	a	42.1500	-3.1667		ES
+Río de la Vansa	a	42.2442	1.3456	Província de Lleida, Katalonien	ES
+Río de la Vega	a	36.0289	-5.6239	Provincia de Cádiz, Andalusien	ES
+Río de la Vega	a	38.0311	-3.1261	Provincia de Jaén, Andalusien	ES
+Río de la Vega	a	38.4873	-2.4023	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de la Vega	a	39.7500	-2.1333	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de la Vega	a	40.1039	-6.9337	Provincia de Cáceres, Extremadura	ES
+Río de la Vega	a	40.1911	-6.8868	Provincia de Cáceres, Extremadura	ES
+Río de la Vega	a	40.3500	-2.8000	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río de la Vega	a	40.6667	-2.6500	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río de la Vega	a	41.9478	-3.2533	Provincia de Burgos, Kastilien-Leon	ES
+Río de la Venta	a	36.9816	-4.8805	Provincia de Málaga, Andalusien	ES
+Río de la Villa	a	37.0504	-4.5800	Provincia de Málaga, Andalusien	ES
+Río de las Casas	a	42.1735	-7.4238	Provincia de Ourense, Galicien	ES
+Río de las Cañas	a	36.1725	-5.4311	Provincia de Cádiz, Andalusien	ES
+Río de las Crucetas	a	38.6000	-2.5500	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de las Cuevas	a	36.8888	-4.9789	Provincia de Málaga, Andalusien	ES
+Río de las Cuevas	a	41.6983	-6.5438	Provincia de Zamora, Kastilien-Leon	ES
+Río de las Gargantas	a	41.9892	-3.1006	Provincia de Burgos, Kastilien-Leon	ES
+Río de las Guajaras	a	36.8073	-3.5450	Provincia de Granada, Andalusien	ES
+Río de las Herrerías	a	37.3486	-2.5456	Almería, Andalusien	ES
+Río de las Hoyas	a	38.5739	-2.3297	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de las Juntas	a	37.5667	-3.7167	Provincia de Jaén, Andalusien	ES
+Río de las Moreras	a	38.6617	-2.5457	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de las Navas	a	39.4137	-4.2103		ES
+Río de las Pasaderas	a	38.6616	-4.5641	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río de las Pozas	a	41.0947	-3.8457	Provincia de Segovia, Kastilien-Leon	ES
+Río de las Puentecillas	a	38.6634	-2.2655	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de las Vegas	a	40.4907	-6.4483	Provincia de Salamanca, Kastilien-Leon	ES
+Río de las Yeguas	a	37.3729	-4.7514		ES
+Río de las Yeguas	a	38.0403	-4.2497		ES
+Río de las Ánimas	a	39.3592	-2.8198	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río de los Ausines	a	42.2853	-3.8487	Provincia de Burgos, Kastilien-Leon	ES
+Río de los Carris	a	43.5573	-7.8423	Provincia da Coruña, Galicien	ES
+Río de los Codos	a	36.3058	-5.4831	Provincia de Cádiz, Andalusien	ES
+Río de los Endrinales	a	38.5649	-2.3339	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de los Frailes	a	37.5000	-6.0500	Provincia de Sevilla, Andalusien	ES
+Río de los Horcajos	a	36.6881	-4.9063	Provincia de Málaga, Andalusien	ES
+Río de los Jaramillos	a	41.0667	-3.3494	Provincia de Guadalajara, Kastilien-La Mancha	ES
+Río de los Paraísos	a	40.0500	-0.8667	Provincia de Teruel, Aragonien	ES
+Río de los Peces	a	42.3252	-5.9159	Provincia de León, Kastilien-Leon	ES
+Río de los Templarios	a	42.2667	-4.9500	Provincia de León, Kastilien-Leon	ES
+Río de los Términos	a	38.1885	-7.1073		ES
+Río de los Vadillos	a	38.5328	-2.2192	Provincia de Albacete, Kastilien-La Mancha	ES
+Río de los Ángeles	a	40.3198	-6.1296	Provincia de Cáceres, Extremadura	ES
+Río del Arquillo	a	38.7407	-2.3853	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Cabo	a	42.3142	-6.4905	Provincia de León, Kastilien-Leon	ES
+Río del Castor	a	36.4414	-5.0965	Provincia de Málaga, Andalusien	ES
+Río del Castro	a	43.0000	-9.2500	Provincia da Coruña, Galicien	ES
+Río del Cilleruelo	a	38.7465	-2.3679	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Coto	a	43.1431	-6.5831	Province of Asturias, Asturien	ES
+Río del Cubillo	a	38.8002	-2.3326	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Escorial	a	38.6463	-2.4663	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Escudo	a	43.3549	-4.3854	Provincia de Cantabria, Kantabrien	ES
+Río del Fontano	a	41.9444	-6.6205	Kastilien-Leon	ES
+Río del Gato	a	42.2499	-8.0592	Provincia de Ourense, Galicien	ES
+Río del Horcajo	a	40.2833	-5.8667	Provincia de Cáceres, Extremadura	ES
+Río del Hoyo del Bote	a	36.5675	-4.9606	Provincia de Málaga, Andalusien	ES
+Río del Jardín	a	38.8224	-2.2736	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Masegoso	a	38.7748	-2.2914	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Mencal	a	38.6077	-2.2641	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Montero	a	36.4611	-5.6421	Provincia de Cádiz, Andalusien	ES
+Río del Obispillo	a	39.6546	-5.3294	Provincia de Cáceres, Extremadura	ES
+Río del Ojuelo	a	38.5948	-2.5545	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Oro	a	43.1887	-6.8634	Province of Asturias, Asturien	ES
+Río del Padrón	a	36.4369	-5.1050	Provincia de Málaga, Andalusien	ES
+Río del Pesebre	a	38.8000	-2.3321	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Piojo	a	38.6842	-2.5079	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Plano	a	36.7187	-4.9012	Provincia de Málaga, Andalusien	ES
+Río del Pontón	a	39.8270	-2.3818	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río del Pontón	a	41.1523	-3.8238	Provincia de Segovia, Kastilien-Leon	ES
+Río del Pradal	a	42.5833	-3.9833	Provincia de Burgos, Kastilien-Leon	ES
+Río del Renegadero	a	38.2916	-3.6477	Provincia de Jaén, Andalusien	ES
+Río del Rumblar	a	38.0408	-3.8738	Provincia de Jaén, Andalusien	ES
+Río del Santo	a	39.9711	-2.4963	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río del Taray	a	39.3969	-2.7615	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río del Tobarejo	a	38.7065	-2.2287	Provincia de Albacete, Kastilien-La Mancha	ES
+Río del Toconar	a	39.6621	-2.7631	Provincia de Cuenca, Kastilien-La Mancha	ES
+Río del Tortillo	a	38.8179	-3.0749	Provincia de Ciudad Real, Kastilien-La Mancha	ES
+Río del Valle	a	36.0687	-5.6889	Provincia de Cádiz, Andalusien	ES
+Río del Valle	a	40.7680	-4.9200	Provincia de Ávila, Kastilien-Leon	ES
+Río del Vao	a	43.2190	-8.7805	Provincia da Coruña, Galicien	ES
+Río del Vedut	a	38.9000	-0.0667	Província de València, Valencia	ES
+Río del Velerín	a	36.4466	-5.0902	Provincia de Málaga, Andalusien	ES
+Río del Álamo	a	36.3500	-5.8000	Provincia de Cádiz, Andalusien	ES
+Río del Ángel	a	42.1159	-3.7533	Provincia de Burgos, Kastilien-Leon	ES
+Río do Con	a	42.5946	-8.7692	Provincia de Pontevedra, Galicien	ES
+Río do Eslobán	a	43.3284	-7.6838	Provincia de Lugo, Galicien	ES
+Río do Portiño	a	42.6511	-7.6292	Provincia de Lugo, Galicien	ES
+Río dos Muiños	a	43.0667	-8.1000	Provincia da Coruña, Galicien	ES

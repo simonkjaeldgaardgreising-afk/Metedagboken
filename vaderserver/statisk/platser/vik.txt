@@ -1,0 +1,1235 @@
+Vikingstad	T	58.3877	15.4365	Linköpings kommun	SE	2335
+Vikarbyn	T	60.9097	15.0344	Rättviks kommun	SE	1193
+Vikmanshyttan	T	60.2909	15.8292	Hedemora kommun	SE	840
+Stora Vika	T	58.9512	17.7889	Nynäshamns kommun	SE	695
+Vika	T	60.5132	15.7117	Falu kommun	SE	582
+Vik	T	55.6153	14.2922	Simrishamns kommun	SE
+Viksjöfors	T	61.3367	15.9501	Ovanåkers kommun	SE
+Vikindu	T	-7.0067	39.2985	Pwani	TZ	70000
+Vikārābād	T	17.3381	77.9044	Telangana	IN	53143
+Vikramasingapuram	T	8.7148	77.3903	Tamil Nadu	IN	47241
+Vikhorevka	T	56.1213	101.1777	Irkutsk	RU	22500
+Vik	T	60.2218	25.0239	Nyland	FI	15177	Viikki
+Vikāsnagar	T	30.4694	77.7728	Uttarakhand	IN	13055
+Vikravāndi	T	12.0369	79.5460	Tamil Nadu	IN	12022
+Viktring	T	46.5919	14.2692	Kärnten	AT	9407
+Vikulovo	T	56.8172	70.6057	Tiumen	RU	6952
+Vikramgad	T	19.7972	73.0948	Maharashtra	IN	5991
+Viktringer Vorstadt	T	46.6177	14.3093	Kärnten	AT	3436
+Vikersund	T	59.9684	9.9911	Buskerud	NO	3232
+Vik	T	61.0571	6.5781	Vestland fylke	NO	2899
+Vikýřovice	T	49.9779	17.0123	Olomouc Region	CZ	2064
+Vikno	T	48.5713	25.9724	Chernivtsi	UA	1592
+Viksstranden	T	60.2189	24.9873	Nyland	FI	1303	Viikinranta
+Viks Forskarpark	T	60.2250	25.0141	Nyland	FI	1292	Viikin Tiedepuisto
+Viking	T	53.0961	-111.7753	Alberta	CA	1106
+Viktoriia	T	50.2413	32.2842	Poltava oblast	UA	1042
+Vikeså	T	58.6376	6.0913	Rogaland fylke	NO	1017
+Viktorivka	T	47.4815	30.3035	Odessa oblast	UA	798
+Viktorivka	T	47.1646	30.9587	Odessa oblast	UA	767
+Vík	T	63.4194	-19.0097	Syd	IS	750	Vík í Mýrdal
+Viktorovka	T	44.7914	33.8035	Autonoma republiken Krim	UA	736
+Vikevåg	T	59.0975	5.6979	Rogaland fylke	NO	529
+Viktorsberg	T	47.3009	9.6748	Vorarlberg	AT	441
+Vik	T	65.3125	12.1673	Nordland fylke	NO	381
+Vik	T	60.0771	10.2791	Buskerud	NO
+Vikøyri	T	61.0871	6.5791	Vestland fylke	NO
+Lilla Viktjärnen	s	59.1047	11.9271	Nössemark, Dals-Ed kommun	SE
+Nedre Viksjön	s	62.8167	12.7333	Jämtland	SE
+Norra viken	s	59.0731	12.7068	Åmål, Åmåls kommun	SE
+Stor-Vikar	s	60.2511	18.4989	Börstil, Östhammars kommun	SE
+Stor-Vikaren	s	60.0640	18.6779	Häverö, Norrtälje kommun	SE
+Stora Viktjärnen	s	59.1037	11.9320	Nössemark, Dals-Ed kommun	SE
+Vik-Jans bäck	a	61.2223	15.0059	Orsa kommun	SE
+Vik-Jonasströmmen	a	63.7649	15.0558	Gåxsjö, Strömsunds kommun	SE
+Vika-Långtjärnet	s	59.7865	11.9852	Skillingmark, Eda kommun	SE
+Vikadiket	a	64.0945	20.0965	Umeå kommun	SE
+Vikagölen	s	58.0559	14.6178	Gränna, Jönköpings kommun	SE
+Vikahultebäcken	a	56.9207	14.9197	Gårdsby, Växjö kommun	SE
+Vikarbäcken	a	62.6602	16.3162	Torp, Ånge kommun	SE
+Vikaren	s	62.6685	16.3050	Torp, Ånge kommun	SE
+Vikaresjön	s	57.4102	13.6011	Norra Hestra, Gislaveds kommun	SE
+Vikarn	s	62.2685	17.1548	Attmar, Sundsvalls kommun	SE
+Vikarn	s	62.2717	17.0953	Attmar, Sundsvalls kommun	SE
+Vikarsjön	s	59.9497	18.8807	Väddö, Norrtälje kommun	SE
+Vikarsjön	s	61.6705	17.1454	Idenor, Hudiksvalls kommun	SE
+Vikarsjön	s	61.8267	16.0539	Ljusdal, Ljusdals kommun	SE
+Vikarsjön	s	62.3950	13.7136	Hede, Härjedalens kommun	SE
+Vikarvågen	s	61.6833	16.1771	Järvsö, Ljusdals kommun	SE
+Vikarälven	a	59.6554	12.6153	Arvika kommun	SE
+Vikasjön	s	56.7433	14.1787	Agunnaryd, Ljungby kommun	SE
+Vikasjön	s	56.9106	14.9310	Gårdsby, Växjö kommun	SE
+Vikasjön	s	57.3726	13.1233	Håcksvik, Svenljunga kommun	SE
+Vikasjön	s	58.8170	15.0975	Hammar, Askersunds kommun	SE
+Vikasjön	s	59.8724	19.0481	Björkö-Arholma, Norrtälje kommun	SE
+Vikasjön	s	60.2907	17.8689	Film, Östhammars kommun	SE
+Vikasjön	s	60.5009	15.7135	Vika, Falu kommun	SE
+Vikasundet	s	60.5020	15.7050	Vika, Falu kommun	SE
+Vikatjärnen	s	57.5580	12.6172	Hyssna, Marks kommun	SE
+Vikatjärnen	s	57.6235	12.3988	Björketorp, Härryda kommun	SE
+Vikatteenvarsijärvi	s	67.7214	21.6766	Kiruna kommun	SE
+Vikavan	s	62.8585	13.3401	Storsjö, Bergs kommun	SE
+Vikaviken	s	60.9385	14.4832	Mora kommun	SE
+Vikbotjärnen	s	65.3058	20.2544	Jörn, Skellefteå kommun	SE
+Vikbotten	s	63.2211	18.8039	Själevad, Örnsköldsviks kommun	SE
+Vikbottjärnen	s	63.2198	18.8135	Själevad, Örnsköldsviks kommun	SE
+Vikbäck	a	61.1318	15.1593	Ore, Rättviks kommun	SE
+Vikbäcken	a	59.4807	14.7405	Viker, Nora kommun	SE
+Vikbäcken	a	59.7272	14.3529	Färnebo, Filipstads kommun	SE
+Vikbäcken	a	60.0134	14.1077	Rämmen, Filipstads kommun	SE
+Vikbäcken	a	62.8642	14.5371	Hackås, Bergs kommun	SE
+Vikbäcken	a	62.9720	14.6580	Näs, Östersunds kommun	SE
+Vikbäcken	a	63.0898	16.3608	Ragunda kommun	SE
+Vikbäcken	a	63.2875	14.2656	Rödön, Krokoms kommun	SE
+Vikbäcken	a	63.3753	13.0876	Åre kommun	SE
+Vikbäcken	a	64.6645	13.8999	Frostviken, Strömsunds kommun	SE
+Vikbäcken	a	65.7772	21.3862	Överluleå, Bodens kommun	SE
+Vikbäcken	a	66.0985	22.7836	Töre, Kalix kommun	SE
+Vike Fiskelös	s	59.0599	11.7591	Nössemark, Dals-Ed kommun	SE
+Vikebotten	s	62.6811	16.5625	Holm, Sundsvalls kommun	SE
+Vikebäck	a	58.3786	11.6782	Skredsvik, Uddevalla kommun	SE
+Vikebäcken	a	62.6202	17.6661	Stigsjö, Härnösands kommun	SE
+Vikebäcken	a	63.2416	14.4651	Rödön, Krokoms kommun	SE
+Vikebäcken	a	64.1758	16.3510	Tåsjö, Strömsunds kommun	SE
+Vikedalebäcken	a	59.0504	11.7420	Nössemark, Dals-Ed kommun	SE
+Vikedaletjärnen	s	59.0448	11.7484	Dals-Ed kommun	SE
+Viken	s	58.5862	14.3971	Undenäs, Karlsborgs kommun	SE
+Viken	s	58.6006	14.2287	Beateberg, Töreboda kommun	SE
+Viken	s	58.6276	14.3632	Undenäs, Karlsborgs kommun	SE
+Viken	s	58.6539	14.2966	Undenäs, Karlsborgs kommun	SE
+Viken	s	58.6714	14.3295	Undenäs, Karlsborgs kommun	SE
+Viken	s	58.8940	14.8703	Askersund, Askersunds kommun	SE
+Viken	s	61.6984	17.3799	Rogsta, Hudiksvalls kommun	SE
+Viken	s	62.5022	17.8001	Häggdånger, Härnösands kommun	SE
+Viken	s	65.3524	21.2820	Piteå kommun	SE
+Viken	s	65.4249	21.7098	Norrfjärden, Piteå kommun	SE
+Viken	s	65.7069	21.7688	Överluleå, Bodens kommun	SE
+Vikenedulpan	s	59.7787	11.9939	Skillingmark, Eda kommun	SE
+Vikeneviken	s	59.6610	12.8929	Brunskog, Arvika kommun	SE
+Vikenviken	s	65.0546	16.2989	Vilhelmina kommun	SE
+Vikern	s	59.4925	14.9197	Nora kommun	SE
+Vikern	s	59.5027	14.9375	Nora kommun	SE
+Vikeroten	s	62.6141	17.5960	Stigsjö, Härnösands kommun	SE
+Vikerudstjärnet	s	58.9975	12.5063	Fröskog, Åmåls kommun	SE
+Vikessjön	s	63.3321	18.7698	Arnäs, Örnsköldsviks kommun	SE
+Vikeväjoki	a	66.6363	23.4727	Övertorneå kommun	SE
+Vikeväjärvi	s	66.6931	23.4940	Övertorneå kommun	SE
+Vikfjärd	s	63.4978	15.4958	Hammerdal, Strömsunds kommun	SE
+Vikflobäcken	a	63.4993	16.5319	Edsele, Sollefteå kommun	SE
+Vikforsen	a	64.6343	21.1129	Bureå, Skellefteå kommun	SE
+Vikholmen	s	56.5773	15.1801	Linneryd, Tingsryds kommun	SE
+Vikhyttsjön	s	60.3356	16.1462	Garpenberg, Hedemora kommun	SE
+Vikitteln	s	58.7938	16.3180	Kila, Nyköpings kommun	SE
+Vikkarlbäcken	a	60.8396	14.0460	Venjan, Mora kommun	SE
+Vikkarltjärnen	s	60.9166	13.6307	Venjan, Mora kommun	SE
+Viklundstjärnen	s	60.9171	15.5860	Rättvik, Rättviks kommun	SE
+Viklundstjärnen	s	63.6032	16.2474	Ramsele, Sollefteå kommun	SE
+Vikmanshyttesjön	s	60.2871	15.8199	Hedemora kommun	SE
+Vikmyrbäcken	a	64.0550	17.7312	Åsele kommun	SE
+Vikorran	s	55.7155	14.1464	Ravlunda, Simrishamns kommun	SE
+Vikrönningsbäcken	a	62.4718	16.1058	Torp, Ånge kommun	SE
+Viks kile	s	58.0518	11.5658	Klövedal, Tjörns kommun	SE
+Viksbäcken	a	63.0800	18.4833	Vibyggerå, Kramfors kommun	SE
+Viksbäcken	a	63.1828	18.2998	Nätra, Örnsköldsviks kommun	SE
+Vikselet	s	64.6361	21.1131	Bureå, Skellefteå kommun	SE
+Viksjöbäcken	a	60.4746	15.7776	Vika, Falu kommun	SE
+Viksjöbäcken	a	62.8323	12.8127	Storsjö, Bergs kommun	SE
+Viksjön	s	57.4167	13.6167	Jönköping	SE
+Viksjön	s	57.5274	16.5112	Misterhult, Oskarshamns kommun	SE
+Viksjön	s	57.8401	12.0258	Nödinge, Ale kommun	SE
+Viksjön	s	58.4828	11.8228	Valbo-Ryr, Munkedals kommun	SE
+Viksjön	s	58.8037	15.0943	Hammar, Askersunds kommun	SE
+Viksjön	s	58.9639	16.4478	Lerbo, Katrineholms kommun	SE
+Viksjön	s	59.7942	18.1482	Gottröra, Norrtälje kommun	SE
+Viksjön	s	59.8240	18.5497	Lohärad, Norrtälje kommun	SE
+Viksjön	s	60.0020	18.1318	Faringe, Uppsala kommun	SE
+Viksjön	s	60.9872	16.9597	Hamrånge, Gävle kommun	SE
+Viksjön	s	61.3424	15.9612	Alfta, Ovanåkers kommun	SE
+Viksjön	s	61.6396	17.0432	Njutånger, Hudiksvalls kommun	SE
+Viksjön	s	62.7976	17.4229	Viksjö, Härnösands kommun	SE
+Viksjön	s	62.8284	12.7616	Storsjö, Bergs kommun	SE
+Viksjöströmmen	a	61.3354	15.9585	Alfta, Ovanåkers kommun	SE
+Viksjötjärnen	s	62.9492	17.2217	Graninge, Sollefteå kommun	SE
+Viksjöån	a	62.7774	17.4259	Viksjö, Härnösands kommun	SE
+Viksnässundet	s	58.7148	13.6658	Torsö, Mariestads kommun	SE
+Vikstensbäcken	a	65.5527	21.3122	Norrfjärden, Piteå kommun	SE
+Vikstjärnbäcken	a	63.7017	18.9052	Trehörningsjö, Örnsköldsviks kommun	SE
+Vikstjärnen	s	63.7107	18.9073	Trehörningsjö, Örnsköldsviks kommun	SE
+Viksviken	s	59.9865	15.6814	Söderbärke, Smedjebackens kommun	SE
+Viksättsjön	s	63.0049	18.1196	Ullånger, Kramfors kommun	SE
+Viksättviken	s	63.0045	18.0306	Ullånger, Kramfors kommun	SE
+Viktjärnen	s	60.1655	13.9599	Gustav Adolf, Hagfors kommun	SE
+Viktjärnen	s	60.8643	17.1190	Hamrånge, Gävle kommun	SE
+Viktjärnen	s	61.9477	13.3548	Lillhärdal, Härjedalens kommun	SE
+Viktjärnen	s	62.5376	17.3848	Timrå kommun	SE
+Viktjärnen	s	63.2755	19.0197	Grundsunda, Örnsköldsviks kommun	SE
+Viktjärnen	s	64.5286	15.6713	Tåsjö, Strömsunds kommun	SE
+Viktjärnen	s	64.5289	19.1194	Degerfors, Vindelns kommun	SE
+Viktjärnen	s	64.6590	19.6566	Burträsk, Skellefteå kommun	SE
+Viktjärnen	s	65.0617	19.4310	Norsjö kommun	SE
+Viktjärnen	s	65.5169	20.9392	Älvsby, Älvsbyns kommun	SE
+Viktorstjärnen	s	61.3168	15.1602	Ore, Rättviks kommun	SE
+Viktortjärnen	s	66.0961	19.4137	Jokkmokk, Jokkmokks kommun	SE
+Vikängesbäcken	a	63.2229	18.6380	Nätra, Örnsköldsviks kommun	SE
+Vikån	a	58.6860	15.6024	Hällestad, Finspångs kommun	SE
+Vikån	a	63.4277	16.2755	Ramsele, Sollefteå kommun	SE
+Vikån	a	63.7516	15.5452	Hammerdal, Strömsunds kommun	SE
+Vikåsviken	s	60.9978	16.9311	Hamrånge, Gävle kommun	SE
+Vikörn	s	62.3053	16.0706	Torp, Ånge kommun	SE
+Vikörsån	a	62.2904	16.0858	Torp, Ånge kommun	SE
+Västra Vikflotjärnen	s	63.5163	16.5032	Ramsele, Sollefteå kommun	SE
+Östra Vikflotjärnen	s	63.5107	16.5163	Ramsele, Sollefteå kommun	SE
+Vika	a	68.4212	16.2825	Tjeldsund, Troms fylke	NO
+Vika	s	62.1546	11.0349	Tynset, Innlandet fylke	NO
+Vikabekken	a	59.4915	6.1670	Vindafjord, Rogaland fylke	NO
+Vikabekken	a	59.5580	5.5770	Vindafjord, Rogaland fylke	NO
+Vikabekken	a	60.2516	10.6014	Lunner, Akershus fylke	NO
+Vikabekken	a	62.7107	8.4979	Sunndal, Møre og Romsdal	NO
+Vikabekken	a	62.9749	8.4730	Surnadal, Møre og Romsdal	NO
+Vikabekken	a	63.1289	10.1437	Melhus, Trøndelag fylke	NO
+Vikabekken	a	63.1358	8.2259	Heim, Trøndelag fylke	NO
+Vikabekken	a	63.2148	9.2524	Heim, Trøndelag fylke	NO
+Vikabekken	a	63.2529	10.5563	Trondheim, Trøndelag fylke	NO
+Vikabekken	a	63.3353	9.2555	Trøndelag fylke	NO
+Vikabekken	a	63.3553	10.6437	Malvik, Trøndelag fylke	NO
+Vikabekken	a	63.4510	8.5783	Hitra, Trøndelag fylke	NO
+Vikabekken	a	63.4626	9.8923	Orkland, Trøndelag fylke	NO
+Vikabekken	a	63.5797	9.5790	Orkland, Trøndelag fylke	NO
+Vikabekken	a	63.6415	11.2350	Levanger, Trøndelag fylke	NO
+Vikabekken	a	63.8396	9.7774	Ørland, Trøndelag fylke	NO
+Vikabekken	a	63.9207	10.3870	Åfjord, Trøndelag fylke	NO
+Vikabekken	a	64.0104	12.0878	Steinkjer, Trøndelag fylke	NO
+Vikabekken	a	64.2039	10.3965	Åfjord, Trøndelag fylke	NO
+Vikabekken	a	64.9059	11.5017	Nærøysund, Trøndelag fylke	NO
+Vikabekken	a	66.3401	13.3831	Rana, Nordland fylke	NO
+Vikadalsvatnet,nedre	s	61.1837	7.8452	Årdal, Vestland fylke	NO
+Vikadalsvatnet,øvre	s	61.1756	7.8619	Årdal, Vestland fylke	NO
+Vikaelva	a	60.2007	5.3823	Bjørnafjorden, Vestland fylke	NO
+Vikaelva	a	61.3128	5.9961	Sunnfjord, Vestland fylke	NO
+Vikaelva	a	61.5652	6.4842	Sunnfjord, Vestland fylke	NO
+Vikaelva	a	61.7187	5.1921	Bremanger, Vestland fylke	NO
+Vikaelva	a	62.2401	5.7871	Herøy, Møre og Romsdal	NO
+Vikaelva	a	62.6854	6.7885	Molde, Møre og Romsdal	NO
+Vikaelva	a	62.8454	8.0980	Gjemnes, Møre og Romsdal	NO
+Vikaelva	a	64.5132	11.3169	Namsos, Trøndelag fylke	NO
+Vikaelva	a	65.2347	12.4284	Bindal, Nordland fylke	NO
+Vikaelva	a	66.1090	12.8150	Leirfjord, Nordland fylke	NO
+Vikaelva	a	66.1932	12.9540	Nesna, Nordland fylke	NO
+Vikaelva	a	68.4625	16.7146	Evenes, Nordland fylke	NO
+Vikaelva	a	69.0064	16.5118	Harstad, Troms fylke	NO
+Vikaelva	a	69.1985	17.9191	Senja, Troms fylke	NO
+Vikaelva	a	69.5637	18.1027	Tromsø, Troms fylke	NO
+Vikaelva	a	70.0617	19.8059	Karlsøy, Troms fylke	NO
+Vikaelva	a	70.8858	27.4327	Lebesby, Finnmark fylke	NO
+Vikagjølet	a	61.8442	6.8884	Stryn, Vestland fylke	NO
+Vikagrova	a	62.6349	7.4735	Rauma, Møre og Romsdal	NO
+Vikagrovi	a	60.8320	7.4966	Aurland, Vestland fylke	NO
+Vikagrovi	a	61.1403	6.8065	Vik, Vestland fylke	NO
+Vikahdelaksonoja	a	61.7404	21.6458	Pori, Satakunta	FI
+Vikajoki	a	66.6189	26.2617	Lappland	FI
+Vikajärvi	s	66.6372	26.2306	Lappland	FI
+Vikalangvatnet	s	64.5048	11.3475	Namsos, Trøndelag fylke	NO
+Vikalykkjbekken	a	63.2024	9.5531	Orkland, Trøndelag fylke	NO
+Vikanoja	a	61.3239	26.3938	Lahti, Päijänne-Tavastland	FI
+Vikarelvane	a	62.1910	7.1375	Fjord, Møre og Romsdal	NO
+Vikaråsbekken	a	63.3136	10.8413	Malvik, Trøndelag fylke	NO
+Vikaseterbekken	a	62.5893	9.4872	Oppdal, Trøndelag fylke	NO
+Vikastølvatnet	s	59.3980	5.9450	Suldal, Rogaland fylke	NO
+Vikasæterelva	a	62.2824	7.2785	Fjord, Møre og Romsdal	NO
+Vikateoja	a	66.2099	26.8343	Rovaniemi, Lappland	FI
+Vikateppingi	s	61.9048	8.7673	Lom, Innlandet fylke	NO
+Vikatjønna	s	63.1978	8.6186	Aure, Møre og Romsdal	NO
+Vikatjørna	s	61.1325	5.3604	Hyllestad, Vestland fylke	NO
+Vikatjørna	s	61.2803	5.4108	Fjaler, Vestland fylke	NO
+Vikatjørna	s	63.2123	9.2451	Heim, Trøndelag fylke	NO
+Vikatjørna	s	63.9988	10.0804	Åfjord, Trøndelag fylke	NO
+Vikatjørna	s	64.1770	11.7872	Steinkjer, Trøndelag fylke	NO
+Vikatjørna	s	64.5221	11.3673	Namsos, Trøndelag fylke	NO
+Vikatjørna	s	64.6236	12.1141	Høylandet, Trøndelag fylke	NO
+Vikatjørna	s	64.7447	11.5640	Nærøysund, Trøndelag fylke	NO
+Vikatjørni	s	60.6281	5.6093	Osterøy, Vestland fylke	NO
+Vikatmaanjärvi	s	60.5626	21.3202	Egentliga Finland	FI
+Vikatræbekken	a	59.6956	6.0241	Etne, Vestland fylke	NO
+Vikaunbekken	a	63.4801	10.8822	Stjørdal, Trøndelag fylke	NO
+Vikavannet	s	70.5310	23.3437	Hammerfest, Finnmark fylke	NO
+Vikavatnet	s	59.2117	6.1045	Hjelmeland, Rogaland fylke	NO
+Vikavatnet	s	59.6411	5.1782	Bømlo, Vestland fylke	NO
+Vikavatnet	s	60.4694	6.3460	Kvam, Vestland fylke	NO
+Vikavatnet	s	60.6653	5.2744	Alver, Vestland fylke	NO
+Vikavatnet	s	60.6812	5.7838	Vaksdal, Vestland fylke	NO
+Vikavatnet	s	61.2126	5.6778	Høyanger, Vestland fylke	NO
+Vikavatnet	s	61.2150	4.8315	Solund, Vestland fylke	NO
+Vikavatnet	s	61.8546	5.3638	Bremanger, Vestland fylke	NO
+Vikavatnet	s	63.2153	8.6283	Aure, Møre og Romsdal	NO
+Vikavatnet	s	63.6431	8.7134	Hitra, Trøndelag fylke	NO
+Vikavatnet	s	63.6656	9.0624	Hitra, Trøndelag fylke	NO
+Vikavatnet	s	63.8651	9.8986	Ørland, Trøndelag fylke	NO
+Vikavatnet	s	63.8729	10.8902	Inderøy, Trøndelag fylke	NO
+Vikavatnet	s	64.9030	11.4977	Nærøysund, Trøndelag fylke	NO
+Vikavatnet	s	66.0931	12.3941	Dønna, Nordland fylke	NO
+Vikavatnet	s	69.5679	18.0938	Tromsø, Troms fylke	NO
+Vikavatnet	s	69.8705	21.0923	Nordreisa, Troms fylke	NO
+Vikavatnet,nedre	s	66.1117	12.8369	Leirfjord, Nordland fylke	NO
+Vikavatnet,øvre	s	66.1082	12.8313	Leirfjord, Nordland fylke	NO
+Vikavollbekken	a	62.9930	8.2412	Tingvoll, Møre og Romsdal	NO
+Vikavågen	s	62.0425	6.4031	Volda, Møre og Romsdal	NO
+Vikaåga	a	66.5387	13.0686	Rødøy, Nordland fylke	NO
+Vikaåni	a	60.5387	7.8031	Hol, Buskerud	NO
+Vikbekken	a	59.0057	8.0321	Fyresdal, Telemark fylke	NO
+Vikbekken	a	60.1185	8.1758	Tinn, Telemark fylke	NO
+Vikbekken	a	60.2941	8.8690	Nore og Uvdal, Buskerud	NO
+Vikbekken	a	61.7718	11.1456	Rendalen, Innlandet fylke	NO
+Vikbekken	a	62.1624	11.0621	Tynset, Innlandet fylke	NO
+Vikbekken	a	62.4414	11.5732	Røros, Trøndelag fylke	NO
+Vikbekken	a	62.6596	11.5330	Røros, Trøndelag fylke	NO
+Vikbekken	a	62.6655	11.4215	Røros, Trøndelag fylke	NO
+Vikbutjønna,nedre	s	61.7838	11.6677	Engerdal, Innlandet fylke	NO
+Vikbutjørna	s	61.7822	11.6709	Engerdal, Innlandet fylke	NO
+Vikbäcken	a	62.2186	21.4337	Österbotten	FI		Viikinoja
+Vikbäcken	a	62.5829	21.2424	Sydösterbotten, Österbotten	FI
+Vikdalsvatnet	s	64.4440	10.7134	Flatanger, Trøndelag fylke	NO
+Vikebekken	a	59.2291	7.6827	Valle, Agder fylke	NO
+Vikebekken	a	60.4686	6.9218	Eidfjord, Vestland fylke	NO
+Vikebøtjørni	s	60.5647	5.0684	Alver, Vestland fylke	NO
+Vikedalselva River	a	59.4925	5.8616	Rogaland fylke	NO
+Vikeelva	a	59.8964	5.3346	Fitjar, Vestland fylke	NO
+Vikeelva	a	60.1730	5.6525	Bjørnafjorden, Vestland fylke	NO
+Vikeelva	a	62.5691	8.2030	Molde, Møre og Romsdal	NO
+Vikeelva	a	62.6033	6.4734	Ålesund, Møre og Romsdal	NO
+Vikeelva	a	62.6070	7.1577	Vestnes, Møre og Romsdal	NO
+Vikelandselvvatnet	s	68.8194	16.2311	Kvæfjord, Troms fylke	NO
+Vikelva	a	62.2195	6.1263	Ørsta, Møre og Romsdal	NO
+Vikelva	a	62.2344	5.6234	Sande, Møre og Romsdal	NO
+Vikelva	a	62.3261	6.8107	Sykkylven, Møre og Romsdal	NO
+Vikelva	a	62.4981	6.3238	Ålesund, Møre og Romsdal	NO
+Vikelva	a	62.4996	7.5748	Rauma, Møre og Romsdal	NO
+Vikelva	a	62.5789	7.0991	Vestnes, Møre og Romsdal	NO
+Vikelva	a	62.6921	7.4638	Molde, Møre og Romsdal	NO
+Vikelva	a	63.4050	10.5335	Trondheim, Trøndelag fylke	NO
+Vikelva	a	67.3817	14.8578	Bodø, Nordland fylke	NO
+Vikelva	a	67.8143	15.7211	Steigen, Nordland fylke	NO
+Vikelva	a	68.2248	14.0674	Vestvågøy, Nordland fylke	NO
+Vikelva	a	68.4733	16.8177	Evenes, Nordland fylke	NO
+Vikelva	a	68.4976	16.5084	Tjeldsund, Troms fylke	NO
+Vikelva	a	68.6209	14.8713	Hadsel, Nordland fylke	NO
+Vikelva	a	68.6945	17.5332	Gratangen, Troms fylke	NO
+Vikelva	a	68.7447	16.2910	Kvæfjord, Troms fylke	NO
+Vikelva	a	68.7596	15.2395	Sortland, Nordland fylke	NO
+Vikelva	a	68.7928	17.1105	Ibestad, Troms fylke	NO
+Vikelva	a	68.8577	14.9478	Øksnes, Nordland fylke	NO
+Vikelva	a	69.2947	18.5539	Målselv, Troms fylke	NO
+Vikelva	a	69.9121	19.7704	Karlsøy, Troms fylke	NO
+Vikelvtjønnen	s	68.2235	14.0720	Vestvågøy, Nordland fylke	NO
+Viken	s	60.1947	21.4247	Egentliga Finland	FI
+Viken	s	60.2352	22.7703	Egentliga Finland	FI
+Viken	s	63.1531	21.5589	Vaasa, Österbotten	FI
+Vikenbekken	a	60.3790	10.9955	Hurdal, Akershus fylke	NO
+Vikenvihkimälammit	s	68.3340	27.9774	Pohjois-Lappi, Lappland	FI
+Vikerauntjørna	s	63.4005	10.5118	Trondheim, Trøndelag fylke	NO
+Vikerbekken	a	60.3818	11.5851	Nord-Odal, Innlandet fylke	NO
+Vikervatnet	s	65.4774	12.0966	Brønnøy, Nordland fylke	NO
+Vikesdiket	a	63.2173	22.2722	Vaasa, Österbotten	FI
+Vikestadbekken	a	65.1243	12.2400	Bindal, Nordland fylke	NO
+Vikestadvatnet	s	64.9197	11.1972	Nærøysund, Trøndelag fylke	NO
+Vikestemmen	s	59.0992	5.7152	Stavanger, Rogaland fylke	NO
+Vikesträsket	s	63.3110	22.1226	Vaasa, Österbotten	FI
+Vikestråndbekken	a	59.6906	7.6237	Vinje, Telemark fylke	NO
+Vikestøbekken	a	58.6477	6.6470	Sirdal, Agder fylke	NO
+Vikestølsvatnet	s	59.2599	6.3261	Hjelmeland, Rogaland fylke	NO
+Vikestøtjønna	s	58.6423	6.6489	Sirdal, Agder fylke	NO
+Viketjern	s	59.8526	11.3594	Aurskog-Høland, Akershus fylke	NO
+Viketjørn	s	60.1380	9.1164	Nore og Uvdal, Buskerud	NO
+Viketjørna	s	60.9271	5.1058	Gulen, Vestland fylke	NO
+Vikevannet	s	59.5421	10.1110	Holmestrand, Vestfold fylke	NO
+Vikevatnet	s	58.7730	7.0870	Kvinesdal, Agder fylke	NO
+Vikevatnet	s	62.0558	5.5472	Vanylven, Møre og Romsdal	NO
+Vikevatnet	s	62.1178	5.8189	Vanylven, Møre og Romsdal	NO
+Vikevatnet	s	62.3313	5.6204	Herøy, Møre og Romsdal	NO
+Vikevatnet	s	68.6701	16.5199	Harstad, Troms fylke	NO
+Vikevatnet	s	68.7245	16.3200	Kvæfjord, Troms fylke	NO
+Vikevi	a	67.8219	25.1982	Tunturi-Lappi, Lappland	FI
+Vikevinniva	a	67.2328	26.8480	Pohjois-Lappi, Lappland	FI
+Vikevänniva	a	68.4156	24.1693	Tunturi-Lappi, Lappland	FI
+Vikfjärden	s	62.6329	21.0993	Sydösterbotten, Österbotten	FI
+Vikingstjenn	s	58.7576	9.2363	Risør, Agder fylke	NO
+Vikingsåe	a	59.8832	8.5115	Tinn, Telemark fylke	NO
+Vikis	a	55.2617	21.2699	Šilutė, Klaipėda	LT
+Vikiá Langás	a	35.2514	24.8368	Nomós Rethýmnis, Kreta	GR
+Vikjellbekken	a	61.1550	12.7062	Trysil, Innlandet fylke	NO
+Vikjordvatnet	s	68.2273	14.0622	Vestvågøy, Nordland fylke	NO
+Vikjølbekken	a	61.2634	12.4425	Trysil, Innlandet fylke	NO
+Vikjølkjelda	a	61.3463	12.6465	Trysil, Innlandet fylke	NO
+Vikka	a	60.1685	11.0745	Ullensaker, Akershus fylke	NO
+Vikkebekken	a	60.2758	11.0073	Nannestad, Akershus fylke	NO
+Vikkjelda	a	61.4721	12.5318	Trysil, Innlandet fylke	NO
+Viklabekken	a	65.9950	13.3785	Vefsn, Nordland fylke	NO
+Viklalammit	s	63.1357	29.3573	Joensuu, Norra Karelen	FI
+Viklapuro	a	63.5376	28.8156	Pielisen Karjala, Norra Karelen	FI
+Vikleivtjørna	s	58.6937	6.0077	Gjesdal, Rogaland fylke	NO
+Vikliloken	s	62.6502	11.5174	Røros, Trøndelag fylke	NO
+Viklonlampi	s	63.3318	30.7662	Pielisen Karjala, Norra Karelen	FI
+Viklonlampi	s	65.6507	28.3997	Koillismaa, Norra Österbotten	FI
+Vikminnet	a	60.1887	21.4245	Åboland-Turunmaa, Egentliga Finland	FI
+Vikmorbekken	a	61.2740	12.1310	Trysil, Innlandet fylke	NO
+Vikno	a	48.5807	25.4802	Ivano-Frankivsk oblast	UA
+Vikonių Tvenkinys	s	55.6715	25.3395	Anykščiai, Utena	LT
+Vikravatn	s	64.7914	-21.6504	Västra	IS
+Viksbekken	a	60.6242	11.2588	Stange, Innlandet fylke	NO
+Viksbergsträsket	s	60.4472	25.6773	Nyland	FI		Viksberginjärvi
+Viksdalsvatnet	s	61.3187	6.0267	Sunnfjord, Vestland fylke	NO
+Viksefjorden	s	59.4883	5.2872	Haugesund, Rogaland fylke	NO
+Vikselva	a	60.6205	11.2898	Stange, Innlandet fylke	NO
+Vikselva,in	a	70.0988	22.0673	Kvænangen, Troms fylke	NO
+Vikseterbekken	a	62.4431	8.6203	Sunndal, Møre og Romsdal	NO
+Viksetervatnet	s	62.4380	8.6353	Sunndal, Møre og Romsdal	NO
+Viksjärvi	s	66.5087	29.1462	Lappland	FI
+Viksjøen	s	59.9957	11.7830	Aurskog-Høland, Akershus fylke	NO
+Viksjøen	s	69.6387	30.7172	Sør-Varanger, Finnmark fylke	NO
+Viksteinstjørnane	s	58.7197	6.1125	Bjerkreim, Rogaland fylke	NO
+Vikstjern	s	59.7053	11.3570	Indre Østfold, Østfold fylke	NO
+Vikstjern	s	59.7587	11.0285	Enebakk, Akershus fylke	NO
+Vikstjerna	s	60.0679	9.6271	Sigdal, Buskerud	NO
+Vikstjernet	s	60.3829	9.9614	Ringerike, Buskerud	NO
+Vikstølvatnet	s	58.5889	7.9634	Evje og Hornnes, Agder fylke	NO
+Viksvatna	s	62.1000	7.5667	Møre og Romsdal	NO
+Viksvatna	s	64.2500	10.4000	Trøndelag fylke	NO
+Viksvatnet	s	58.1051	6.9064	Farsund, Agder fylke	NO
+Viksvė	a	55.5519	22.3194	Šilalė, Tauragė	LT
+Viksæterbekken	a	61.7680	11.0990	Rendalen, Innlandet fylke	NO
+Viktjelda	a	61.3069	12.4052	Trysil, Innlandet fylke	NO
+Viktjenn	s	58.7769	8.7265	Vegårshei, Agder fylke	NO
+Viktjernet	s	60.7981	9.9871	Nordre Land, Innlandet fylke	NO
+Viktjødn	s	58.2927	6.5661	Flekkefjord, Agder fylke	NO
+Viktjønna	s	61.8287	11.1265	Rendalen, Innlandet fylke	NO
+Vikträsk	s	60.1179	24.2763	Nyland	FI
+Vikträsk	s	60.1838	24.2632	Nyland	FI
+Vikutinis	a	55.8592	23.6163	Radviliškis, Šiauliai	LT
+Vikvasselva	a	60.1245	9.2755	Sigdal, Buskerud	NO
+Vikvatn	s	58.7515	8.5793	Åmli, Agder fylke	NO
+Vikvatn	s	58.8656	8.4259	Åmli, Agder fylke	NO
+Vikvatn	s	59.6120	8.2099	Vinje, Telemark fylke	NO
+Vikvatn	s	60.2171	8.3823	Nore og Uvdal, Buskerud	NO
+Vikvatnan	s	69.6318	19.2594	Tromsø, Troms fylke	NO
+Vikvatnet	s	58.7473	8.5737	Åmli, Agder fylke	NO
+Vikvatnet	s	60.1288	9.2718	Sigdal, Buskerud	NO
+Vikvatnet	s	62.7030	7.4943	Molde, Møre og Romsdal	NO
+Vikvatnet	s	63.6656	9.0626	Hitra, Trøndelag fylke	NO
+Vikvatnet	s	64.2506	10.3622	Åfjord, Trøndelag fylke	NO
+Vikvatnet	s	64.4503	10.7708	Flatanger, Trøndelag fylke	NO
+Vikvatnet	s	66.0030	12.3278	Herøy, Nordland fylke	NO
+Vikvatnet	s	68.1953	13.5805	Vestvågøy, Nordland fylke	NO
+Vikvatnet	s	68.4366	15.3708	Lødingen, Nordland fylke	NO
+Vikvatnet	s	68.7742	15.2215	Sortland, Nordland fylke	NO
+Vikvatnet	s	70.1401	23.2118	Alta, Finnmark fylke	NO
+Vikvatnet,fremste	s	62.0863	7.5693	Fjord, Møre og Romsdal	NO
+Vikvegbekken	a	62.6522	11.4522	Røros, Trøndelag fylke	NO
+Vikåa	a	61.2649	11.3609	Åmot, Innlandet fylke	NO
+Vikåi	a	59.0862	8.2436	Fyresdal, Telemark fylke	NO
+Vikåni	a	58.7073	7.7730	Bygland, Agder fylke	NO
+Vikšnupis	a	55.4733	23.6583	Radviliškis, Šiauliai	LT
+Vikšrupis	a	55.0070	23.0274	Sakiai, Marijampolė	LT
+Vikšrupis	a	55.2242	23.8450	Kėdainiai, Kaunas	LT
+Vikšrus	a	54.2094	23.9604	Lazdijai, Alytus	LT
+Vikšrynė	a	54.8459	23.4603	Kazlų Rūda Municipality, Marijampolė	LT
+Vikšrynė	a	55.0985	23.1018	Jurbarkas, Tauragė	LT
+Vikšupys	a	55.2224	24.6644	Ukmergė, Vilnius	LT
+Víkingavatn	s	66.1091	-16.8256	Norðurþing, Nordöst	IS
+Víkurvatn	s	64.8667	-13.7833	Öst	IS
+Víkurvatn	s	65.0260	-13.7398	Öst	IS
+Víkurá	a	64.4267	-14.6358	Öst	IS
+Víkurá	a	65.4000	-13.6667	Öst	IS
+Víkurá	a	65.4570	-21.2660	Húnaþing Vestra, Nordväst	IS
+Vīkslas Ezers	s	57.0087	23.0128	Tukums Municipality	LV
+Vīķu Ezers	s	56.5534	25.7001	Jēkabpils Municipality	LV
+Øvre Viksteintjørna	s	58.7185	6.1066	Bjerkreim, Rogaland fylke	NO
+Øvre Vikstjenn	s	60.0681	9.6202	Sigdal, Buskerud	NO
+Gamla Viker	o	59.4760	14.8426	Viker, Nora kommun	SE
+Gamla Vikö	o	57.7752	16.0624	Locknevi, Vimmerby kommun	SE
+Lilla Vik	o	58.1568	16.8213	Gryt, Valdemarsviks kommun	SE
+Lilla Vik	o	58.7039	16.3900	Kila, Nyköpings kommun	SE
+Lilla Vikare	o	57.4819	18.4543	Viklau, Gotland kommun	SE
+Lilla Viken	o	57.8627	12.0224	Nödinge, Ale kommun	SE
+Lilla Vikers	o	57.8184	18.8080	Lärbro, Gotland kommun	SE
+Lilla Vikers	o	57.8484	18.8172	Lärbro, Gotland kommun	SE
+Lilla Vikängen	o	58.5758	14.4688	Undenäs, Karlsborgs kommun	SE
+Nedre Vik	o	57.3746	12.5305	Öxnevalla, Marks kommun	SE
+Norra Vika	o	60.9602	14.4370	Mora kommun	SE
+Norra Vike	o	63.2500	14.4667	Krokoms kommun	SE
+Norra Viken	o	59.6811	13.6577	Älvsbacka, Karlstads kommun	SE
+Norra Viken	o	59.8810	13.0046	Sunne kommun	SE
+Norra Viken	o	60.1263	13.4892	Ekshärad, Hagfors kommun	SE
+Norra Viker	o	59.3077	11.9251	Trankil, Årjängs kommun	SE
+Norra Vikängen	o	58.7236	14.2400	Fredsberg, Töreboda kommun	SE
+Nya Viker	o	59.4655	14.8295	Viker, Nora kommun	SE
+Stora Vik	o	58.7010	16.3929	Krokek, Norrköpings kommun	SE
+Stora Vik	o	59.4515	16.8794	Fogdö, Strängnäs kommun	SE
+Stora Vikare	o	57.4612	18.4323	Viklau, Gotland kommun	SE
+Stora Vikare	o	57.4851	18.4327	Atlingbo, Gotland kommun	SE
+Stora Viken	o	57.8606	14.9363	Marbäck, Aneby kommun	SE
+Stora Viken	o	57.8696	12.0294	Nödinge, Ale kommun	SE
+Stora Vikers	o	57.8075	18.8360	Lärbro, Gotland kommun	SE
+Stora Vikers	o	57.8155	18.8086	Lärbro, Gotland kommun	SE
+Stora Vikers	o	57.8550	18.8202	Lärbro, Gotland kommun	SE
+Södra Vik	o	57.6734	12.9625	Borås kommun	SE
+Södra Vika	o	60.9325	14.4352	Mora kommun	SE
+Södra Vike	o	63.2500	14.4833	Krokoms kommun	SE
+Södra Viken	o	59.8638	13.0212	Sunne kommun	SE
+Södra Viken	o	60.1250	13.4898	Ekshärad, Hagfors kommun	SE
+Södra Viker	o	59.2943	11.9221	Trankil, Årjängs kommun	SE
+Södra Vikängen	o	58.7225	14.2413	Fredsberg, Töreboda kommun	SE
+Vik	o	56.1962	15.6080	Karlskrona kommun	SE
+Vik	o	56.8940	14.9508	Hemmesjö, Växjö kommun	SE
+Vik	o	56.9225	14.8614	Gårdsby, Växjö kommun	SE
+Vik	o	57.2033	12.6153	Nösslinge, Varbergs kommun	SE
+Vik	o	57.2230	12.4799	Skällinge, Varbergs kommun	SE
+Vik	o	57.2356	15.1227	Södra Solberga, Vetlanda kommun	SE
+Vik	o	57.2717	12.8805	Mjöbäck, Svenljunga kommun	SE
+Vik	o	57.3694	13.1243	Håcksvik, Svenljunga kommun	SE
+Vik	o	57.3850	12.5871	Öxnevalla, Marks kommun	SE
+Vik	o	57.3868	12.6524	Torestorp, Marks kommun	SE
+Vik	o	57.4158	13.6073	Norra Hestra, Gislaveds kommun	SE
+Vik	o	57.4629	12.4646	Fotskäl, Marks kommun	SE
+Vik	o	57.5319	11.9541	Släp, Kungsbacka kommun	SE
+Vik	o	57.5697	14.9119	Björkö, Vetlanda kommun	SE
+Vik	o	57.6041	13.5160	Dalstorp, Tranemo kommun	SE
+Vik	o	57.6911	13.3833	Södra Säm, Ulricehamns kommun	SE
+Vik	o	57.7498	14.4096	Lekeryd, Jönköpings kommun	SE
+Vik	o	57.7956	14.5408	Järsnäs, Jönköpings kommun	SE
+Vik	o	57.8461	12.4249	Skallsjö, Lerums kommun	SE
+Vik	o	58.0488	11.5629	Klövedal, Tjörns kommun	SE
+Vik	o	58.4583	11.3316	Tossene, Sotenäs kommun	SE
+Vik	o	58.4861	12.2183	Frändefors, Vänersborgs kommun	SE
+Vik	o	58.5075	16.1112	Västra Husby, Söderköpings kommun	SE
+Vik	o	58.5515	16.2059	Norrköping, Norrköpings kommun	SE
+Vik	o	58.6555	11.3012	Tanum, Tanums kommun	SE
+Vik	o	58.7579	16.6327	Kila, Nyköpings kommun	SE
+Vik	o	58.7720	15.4157	Tjällmo, Motala kommun	SE
+Vik	o	58.7779	16.1778	Simonstorp, Norrköpings kommun	SE
+Vik	o	58.7822	16.7162	Stigtomta, Nyköpings kommun	SE
+Vik	o	58.8657	11.2541	Skee, Strömstads kommun	SE
+Vik	o	58.9115	11.9132	Dals-Ed kommun	SE
+Vik	o	58.9133	16.6152	Bettna, Flens kommun	SE
+Vik	o	58.9446	12.0188	Håbol, Dals-Ed kommun	SE
+Vik	o	58.9671	16.4207	Lerbo, Katrineholms kommun	SE
+Vik	o	58.9749	14.8693	Snavlunda, Askersunds kommun	SE
+Vik	o	58.9917	16.5529	Vadsbro, Flens kommun	SE
+Vik	o	59.0684	15.9015	Västra Vingåker, Vingåkers kommun	SE
+Vik	o	59.0938	17.4548	Ytterjärna, Södertälje kommun	SE
+Vik	o	59.0997	16.5394	Mellösa, Flens kommun	SE
+Vik	o	59.1873	16.6777	Dunker, Flens kommun	SE
+Vik	o	59.1902	17.2683	Taxinge, Nykvarns kommun	SE
+Vik	o	59.3060	18.4649	Värmdö kommun	SE
+Vik	o	59.3150	12.0150	Blomskog, Årjängs kommun	SE
+Vik	o	59.4575	16.8930	Fogdö, Strängnäs kommun	SE
+Vik	o	59.5349	17.9394	Hammarby, Upplands Väsby kommun	SE
+Vik	o	59.6131	18.6484	Länna, Norrtälje kommun	SE
+Vik	o	59.6297	11.8609	Östervallskog, Årjängs kommun	SE
+Vik	o	59.6481	12.6128	Arvika kommun	SE
+Vik	o	59.6612	18.4032	Rö, Norrtälje kommun	SE
+Vik	o	59.6695	12.4227	Älgå, Arvika kommun	SE
+Vik	o	59.7364	17.4634	Balingsta, Uppsala kommun	SE
+Vik	o	59.8175	18.5486	Lohärad, Norrtälje kommun	SE
+Vik	o	59.8703	19.0471	Björkö-Arholma, Norrtälje kommun	SE
+Vik	o	59.8894	18.7294	Söderby-Karl, Norrtälje kommun	SE
+Vik	o	59.9830	15.6878	Söderbärke, Smedjebackens kommun	SE
+Vik	o	60.0280	18.4023	Bladåker, Uppsala kommun	SE
+Vik	o	60.4311	13.2318	Norra Ny, Torsby kommun	SE
+Vik	o	60.6012	15.7267	Stora Kopparberg, Falu kommun	SE
+Vik	o	60.7007	17.2278	Gävle kommun	SE
+Vik	o	61.3269	16.4167	Bollnäs kommun	SE
+Vik	o	61.6431	17.0211	Njutånger, Hudiksvalls kommun	SE
+Vik	o	61.6837	16.1912	Järvsö, Ljusdals kommun	SE
+Vik	o	61.6906	17.1301	Idenor, Hudiksvalls kommun	SE
+Vik	o	61.8218	16.0505	Ljusdal, Ljusdals kommun	SE
+Vik	o	61.9798	17.2888	Jättendal, Nordanstigs kommun	SE
+Vik	o	62.8567	14.3438	Berg, Bergs kommun	SE
+Vik	o	63.0511	17.7247	Torsåker, Kramfors kommun	SE
+Vik	o	63.0656	17.0032	Graninge, Sollefteå kommun	SE
+Vik	o	63.2361	18.3955	Nätra, Örnsköldsviks kommun	SE
+Vik	o	63.2962	18.0586	Sidensjö, Örnsköldsviks kommun	SE
+Vik	o	63.3854	13.1287	Åre kommun	SE
+Vika	o	57.1349	14.1662	Voxtorp, Värnamo kommun	SE
+Vika	o	57.3273	13.0524	Östra Frölunda, Svenljunga kommun	SE
+Vika	o	57.3405	13.4470	Båraryd, Gislaveds kommun	SE
+Vika	o	57.6257	12.3981	Björketorp, Härryda kommun	SE
+Vika	o	58.6425	15.2895	Kristberg, Motala kommun	SE
+Vika	o	59.8784	19.0492	Björkö-Arholma, Norrtälje kommun	SE
+Vika	o	60.2814	17.8853	Film, Östhammars kommun	SE
+Vika	o	60.3447	12.9458	Vitsand, Torsby kommun	SE
+Vika	o	60.9500	14.4500	Mora kommun	SE
+Vika	o	61.3059	15.9818	Alfta, Ovanåkers kommun	SE
+Vika	o	61.3863	15.9343	Ovanåker, Ovanåkers kommun	SE
+Vika-Pellas	o	61.3871	15.9500	Ovanåker, Ovanåkers kommun	SE
+Vikabodarna	o	64.2688	15.8837	Tåsjö, Strömsunds kommun	SE
+Vikadal	o	56.9123	14.9224	Gårdsby, Växjö kommun	SE
+Vikafors	o	57.3400	13.4422	Båraryd, Gislaveds kommun	SE
+Vikaholm	o	56.9149	14.6198	Lekaryd, Alvesta kommun	SE
+Vikan	o	60.3026	13.0523	Vitsand, Torsby kommun	SE
+Vikansjö	o	59.1151	11.9206	Nössemark, Dals-Ed kommun	SE
+Vikanäs	o	56.9172	14.9477	Gårdsby, Växjö kommun	SE
+Vikanäs	o	57.6562	13.1696	Hillared, Svenljunga kommun	SE
+Vikarbodarna	o	62.2029	17.4901	Njurunda, Sundsvalls kommun	SE
+Vikarbodarna	o	62.4056	15.2648	Haverö, Ånge kommun	SE
+Vikarby strand	o	60.9135	15.0468	Rättvik, Rättviks kommun	SE
+Vikarbyn	o	60.4015	16.1332	Husby, Hedemora kommun	SE
+Vikare	o	59.1180	17.7425	Grödinge, Botkyrka kommun	SE
+Vikarebo	o	58.2694	16.4314	Ringarum, Valdemarsviks kommun	SE
+Vikarheden	o	60.5371	14.3202	Järna, Vansbro kommun	SE
+Vikarhägnaden	o	60.2532	18.4841	Börstil, Östhammars kommun	SE
+Vikarkvarn	o	61.6737	17.1303	Idenor, Hudiksvalls kommun	SE
+Vikarna	o	56.6261	14.8678	Väckelsång, Tingsryds kommun	SE
+Vikarna	o	57.8468	16.7094	Loftahammar, Västerviks kommun	SE
+Vikarna	o	57.9720	16.6602	Västra Ed, Västerviks kommun	SE
+Vikarna	o	58.8538	11.1858	Tjärnö, Strömstads kommun	SE
+Vikarna	o	61.8364	14.0919	Lillhärdal, Härjedalens kommun	SE
+Vikars	o	60.2842	14.7519	Grangärde, Ludvika kommun	SE
+Vikars	o	61.7672	15.9612	Ljusdal, Ljusdals kommun	SE
+Vikarudden	o	60.2425	18.5016	Börstil, Östhammars kommun	SE
+Vikarvet	o	58.2685	11.4282	Lysekil, Lysekils kommun	SE
+Vikaryd	o	57.9548	12.4403	Alingsås kommun	SE
+Vikaränget	o	60.0910	15.5823	Söderbärke, Smedjebackens kommun	SE
+Vikaränget	o	60.9177	15.0423	Rättvik, Rättviks kommun	SE
+Vikatorp	o	59.0746	15.0707	Hallsberg, Hallsbergs kommun	SE
+Vikatorp	o	59.6235	14.8714	Nora kommun	SE
+Vikatorp	o	59.7221	14.8111	Hjulsjö, Hällefors kommun	SE
+Vikavallen	o	61.9001	17.3296	Harmånger, Nordanstigs kommun	SE
+Vikbacken	o	60.0816	14.9143	Grangärde, Ludvika kommun	SE
+Vikbacken	o	60.2338	17.7270	Tegelsmora, Tierps kommun	SE
+Vikbacken	o	65.4894	19.7479	Piteå kommun	SE
+Vikberg	o	63.2875	19.0446	Grundsunda, Örnsköldsviks kommun	SE
+Vikbo	o	58.8188	17.4708	Västerljung, Trosa kommun	SE
+Vikbo	o	59.5373	15.7714	Kolsva, Köpings kommun	SE
+Vikbo	o	65.3033	20.2547	Jörn, Skellefteå kommun	SE
+Vikbodarna	o	63.4732	15.3127	Hammerdal, Strömsunds kommun	SE
+Vikbohill	o	56.1655	14.6246	Gammalstorp, Sölvesborgs kommun	SE
+Vikboholm	o	59.1085	15.9024	Västra Vingåker, Vingåkers kommun	SE
+Vikbolandet	o	60.1539	16.8168	Nora, Heby kommun	SE
+Vikborg	o	64.8769	19.9823	Norsjö kommun	SE
+Vikbråten	o	60.2700	13.0623	Vitsand, Torsby kommun	SE
+Vikbygget	o	58.9894	14.1349	Södra Råda, Gullspångs kommun	SE
+Vikbyn	o	60.3188	16.0797	Hedemora kommun	SE
+Vikbäcken	o	62.8708	14.5267	Hackås, Bergs kommun	SE
+Vikbäcken	o	63.0882	16.3598	Ragunda kommun	SE
+Vikböle	o	63.3890	13.1085	Åre kommun	SE
+Vikdal	o	64.6269	21.1006	Bureå, Skellefteå kommun	SE
+Vikdalen	o	59.3137	18.1530	Nacka kommun	SE
+Vikdalen	o	59.3334	18.6418	Värmdö kommun	SE
+Vikdalen	o	59.4345	18.5517	Ljusterö, Österåkers kommun	SE
+Vikdrolet	o	63.0164	14.3831	Oviken, Bergs kommun	SE
+Vike	o	57.4358	18.8435	Östergarn, Gotland kommun	SE
+Vike	o	57.6379	18.7626	Boge, Gotland kommun	SE
+Vike	o	62.6201	17.6449	Stigsjö, Härnösands kommun	SE
+Vike	o	62.6957	16.5500	Holm, Sundsvalls kommun	SE
+Vike	o	63.2397	14.4768	Rödön, Krokoms kommun	SE
+Vike	o	63.2641	19.0120	Grundsunda, Örnsköldsviks kommun	SE
+Vike	o	63.3333	18.7500	Örnsköldsviks kommun	SE
+Vike	o	63.6937	13.6620	Offerdal, Krokoms kommun	SE
+Vike	o	64.1647	16.3664	Tåsjö, Strömsunds kommun	SE
+Vike hamn	o	57.9694	11.6474	Stenkyrka, Tjörns kommun	SE
+Vikebo	o	57.5726	11.9358	Askim, Göteborgs kommun	SE
+Vikebo	o	59.3900	11.9081	Västra Fågelvik, Årjängs kommun	SE
+Vikeboda	o	58.1677	16.6766	Gryt, Valdemarsviks kommun	SE
+Vikebotten	o	59.3473	12.0916	Silbodal, Årjängs kommun	SE
+Vikedal	o	55.7869	13.4240	Hurva, Eslövs kommun	SE
+Vikegård	o	57.0802	16.9685	Persnäs, Borgholms kommun	SE
+Vikegården	o	58.9713	12.4953	Fröskog, Åmåls kommun	SE
+Vikelyckan	o	57.8719	11.8553	Ytterby, Kungälvs kommun	SE
+Vikemaden	o	58.1078	12.3289	Ale-Skövde, Lilla Edets kommun	SE
+Viken	o	55.4276	12.9874	Stora Hammar, Vellinge kommun	SE
+Viken	o	55.7109	13.5511	Harlösa, Eslövs kommun	SE
+Viken	o	56.0952	14.2390	Österslöv, Kristianstads kommun	SE
+Viken	o	56.1473	12.5672	Viken, Höganäs kommun	SE
+Viken	o	56.3588	14.7910	Ringamåla, Karlshamns kommun	SE
+Viken	o	56.3730	15.6263	Sillhövda, Karlskrona kommun	SE
+Viken	o	56.5884	13.1414	Veinge, Laholms kommun	SE
+Viken	o	56.6972	12.6913	Harplinge, Halmstads kommun	SE
+Viken	o	56.9480	13.5495	Södra Unnaryd, Hylte kommun	SE
+Viken	o	56.9553	14.2231	Rydaholm, Värnamo kommun	SE
+Viken	o	56.9658	13.9971	Dörarp, Ljungby kommun	SE
+Viken	o	56.9792	13.3431	Långaryd, Hylte kommun	SE
+Viken	o	57.1491	15.1271	Nottebäck, Uppvidinge kommun	SE
+Viken	o	57.2693	14.2579	Fryele, Värnamo kommun	SE
+Viken	o	57.3462	12.0777	Ölmevalla, Kungsbacka kommun	SE
+Viken	o	57.3842	11.9722	Onsala, Kungsbacka kommun	SE
+Viken	o	57.4150	12.5780	Berghem, Marks kommun	SE
+Viken	o	57.4167	14.7347	Vallsjö, Sävsjö kommun	SE
+Viken	o	57.4620	16.6495	Misterhult, Oskarshamns kommun	SE
+Viken	o	57.5151	14.6835	Norra Sandsjö, Nässjö kommun	SE
+Viken	o	57.5595	12.6132	Hyssna, Marks kommun	SE
+Viken	o	57.6211	12.3934	Björketorp, Härryda kommun	SE
+Viken	o	57.6303	12.2386	Landvetter, Härryda kommun	SE
+Viken	o	57.7019	11.8636	Göteborgs stad	SE
+Viken	o	57.7046	12.7700	Sandhult, Borås kommun	SE
+Viken	o	57.8052	13.8819	Bottnaryd, Jönköpings kommun	SE
+Viken	o	57.9209	16.7486	Loftahammar, Västerviks kommun	SE
+Viken	o	57.9211	15.2091	Asby, Ydre kommun	SE
+Viken	o	57.9995	13.7642	Sandhem, Mullsjö kommun	SE
+Viken	o	58.0576	14.6125	Gränna, Jönköpings kommun	SE
+Viken	o	58.1124	12.3434	Ale-Skövde, Lilla Edets kommun	SE
+Viken	o	58.1500	14.9871	Ekeby, Boxholms kommun	SE
+Viken	o	58.1586	13.6110	Falköping, Falköpings kommun	SE
+Viken	o	58.2620	12.8916	Ryda, Vara kommun	SE
+Viken	o	58.2652	15.2401	Västra Harg, Mjölby kommun	SE
+Viken	o	58.3797	11.6348	Skredsvik, Uddevalla kommun	SE
+Viken	o	58.3921	15.9148	Askeby, Linköpings kommun	SE
+Viken	o	58.5116	14.2383	Ransberg, Tibro kommun	SE
+Viken	o	58.5268	16.0404	Kimstad, Norrköpings kommun	SE
+Viken	o	58.5786	15.7568	Vånga, Norrköpings kommun	SE
+Viken	o	58.7083	12.5016	Holm, Melleruds kommun	SE
+Viken	o	58.7459	11.1792	Tanum, Tanums kommun	SE
+Viken	o	58.8051	12.3549	Dalskog, Melleruds kommun	SE
+Viken	o	58.8349	12.5571	Ånimskog, Åmåls kommun	SE
+Viken	o	58.9320	12.1975	Steneby, Bengtsfors kommun	SE
+Viken	o	58.9488	16.7306	Årdala, Flens kommun	SE
+Viken	o	58.9595	12.2982	Steneby, Bengtsfors kommun	SE
+Viken	o	58.9602	14.9293	Snavlunda, Askersunds kommun	SE
+Viken	o	58.9648	12.4832	Fröskog, Åmåls kommun	SE
+Viken	o	58.9834	14.1280	Södra Råda, Gullspångs kommun	SE
+Viken	o	58.9853	15.0850	Lerbäck, Askersunds kommun	SE
+Viken	o	59.0088	18.1512	Muskö, Haninge kommun	SE
+Viken	o	59.0121	16.2270	Floda, Katrineholms kommun	SE
+Viken	o	59.0136	15.3922	Svennevad, Hallsbergs kommun	SE
+Viken	o	59.0245	15.2032	Hallsberg, Hallsbergs kommun	SE
+Viken	o	59.1776	16.3101	Näshulta, Eskilstuna kommun	SE
+Viken	o	59.1810	12.8564	Kila, Säffle kommun	SE
+Viken	o	59.1859	14.4987	Nysund, Degerfors kommun	SE
+Viken	o	59.2379	12.6016	Långserud, Säffle kommun	SE
+Viken	o	59.2439	17.2937	Taxinge, Nykvarns kommun	SE
+Viken	o	59.2913	15.3549	Rinkaby, Örebro kommun	SE
+Viken	o	59.2965	13.0146	Ed, Grums kommun	SE
+Viken	o	59.3074	13.1322	Ed, Grums kommun	SE
+Viken	o	59.3277	17.6807	Sånga, Ekerö kommun	SE
+Viken	o	59.3299	17.8758	Lovö, Ekerö kommun	SE
+Viken	o	59.3603	12.0136	Blomskog, Årjängs kommun	SE
+Viken	o	59.3732	15.2923	Axberg, Örebro kommun	SE
+Viken	o	59.3748	13.4999	Karlstad, Karlstads kommun	SE
+Viken	o	59.4188	14.2244	Varnum, Kristinehamns kommun	SE
+Viken	o	59.4191	13.1092	Grums kommun	SE
+Viken	o	59.4366	16.4130	Tumbo, Eskilstuna kommun	SE
+Viken	o	59.5188	15.3050	Lindesberg, Lindesbergs kommun	SE
+Viken	o	59.5543	12.4290	Glava, Arvika kommun	SE
+Viken	o	59.6157	14.4186	Kroppa, Filipstads kommun	SE
+Viken	o	59.6163	13.0521	Boda, Kils kommun	SE
+Viken	o	59.6544	13.3154	Stora Kil, Kils kommun	SE
+Viken	o	59.6833	13.6667	Karlstads kommun	SE
+Viken	o	59.6916	15.1102	Linde, Lindesbergs kommun	SE
+Viken	o	59.6919	18.2748	Närtuna, Norrtälje kommun	SE
+Viken	o	59.7087	12.8285	Mangskog, Arvika kommun	SE
+Viken	o	59.7854	13.1704	Östra Ämtervik, Sunne kommun	SE
+Viken	o	59.7914	18.1416	Gottröra, Norrtälje kommun	SE
+Viken	o	59.7962	13.2471	Sunne kommun	SE
+Viken	o	59.8396	18.1198	Almunge, Uppsala kommun	SE
+Viken	o	59.8811	12.6875	Gunnarskog, Arvika kommun	SE
+Viken	o	59.8875	18.5363	Edsbro, Norrtälje kommun	SE
+Viken	o	59.9000	18.8833	Norrtälje kommun	SE
+Viken	o	59.9033	14.9663	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Viken	o	59.9633	18.2821	Bladåker, Uppsala kommun	SE
+Viken	o	60.0089	12.8743	Gräsmark, Sunne kommun	SE
+Viken	o	60.0173	14.1149	Rämmen, Filipstads kommun	SE
+Viken	o	60.0660	15.9049	Norberg, Norbergs kommun	SE
+Viken	o	60.0944	13.0263	Fryksände, Torsby kommun	SE
+Viken	o	60.1226	17.7709	Lena, Uppsala kommun	SE
+Viken	o	60.1475	16.8158	Nora, Heby kommun	SE
+Viken	o	60.1931	12.8663	Fryksände, Torsby kommun	SE
+Viken	o	60.3043	17.1450	Hedesunda, Gävle kommun	SE
+Viken	o	60.3261	15.7305	Säter, Säters kommun	SE
+Viken	o	60.3506	15.9297	Hedemora kommun	SE
+Viken	o	60.3921	12.6017	Östmark, Torsby kommun	SE
+Viken	o	60.4902	15.5899	Torsång, Borlänge kommun	SE
+Viken	o	61.1365	15.1499	Ore, Rättviks kommun	SE
+Viken	o	61.1501	13.2663	Transtrand, Malung-Sälens kommun	SE
+Viken	o	61.3477	15.9638	Alfta, Ovanåkers kommun	SE
+Viken	o	62.0306	15.8274	Ramsjö, Ljusdals kommun	SE
+Viken	o	62.1238	16.7462	Hassela, Nordanstigs kommun	SE
+Viken	o	62.1601	15.6817	Ramsjö, Ljusdals kommun	SE
+Viken	o	62.1815	14.9495	Ytterhogdal, Härjedalens kommun	SE
+Viken	o	62.3587	17.4188	Alnö, Sundsvalls kommun	SE
+Viken	o	62.3846	15.1703	Haverö, Ånge kommun	SE
+Viken	o	62.4866	16.1465	Torp, Ånge kommun	SE
+Viken	o	62.9136	15.1856	Revsund, Bräcke kommun	SE
+Viken	o	62.9718	14.6517	Näs, Östersunds kommun	SE
+Viken	o	63.0089	14.3883	Oviken, Bergs kommun	SE
+Viken	o	63.0397	18.3691	Vibyggerå, Kramfors kommun	SE
+Viken	o	63.2131	14.5522	Frösö, Östersunds kommun	SE
+Viken	o	63.3719	14.0370	Alsen, Krokoms kommun	SE
+Viken	o	63.3742	12.6825	Åre kommun	SE
+Viken	o	63.3833	14.0130	Alsen, Krokoms kommun	SE
+Viken	o	63.4710	13.9760	Offerdal, Krokoms kommun	SE
+Viken	o	63.5170	15.3858	Hammerdal, Strömsunds kommun	SE
+Viken	o	63.5280	16.4767	Ramsele, Sollefteå kommun	SE
+Viken	o	63.9462	16.2508	Bodum, Strömsunds kommun	SE
+Viken	o	63.9992	15.3915	Ström, Strömsunds kommun	SE
+Viken	o	64.2403	15.8405	Tåsjö, Strömsunds kommun	SE
+Viken	o	64.3355	21.3591	Lövånger, Skellefteå kommun	SE
+Viken	o	64.6450	13.8599	Frostviken, Strömsunds kommun	SE
+Viken	o	64.7264	20.9430	Skellefteå kommun	SE
+Viken	o	65.2988	16.6343	Stensele, Storumans kommun	SE
+Viken	o	65.7986	16.8760	Sorsele kommun	SE
+Viken	o	65.8220	22.6985	Töre, Kalix kommun	SE
+Viken	o	65.8901	22.7165	Töre, Kalix kommun	SE
+Viken	o	65.9204	22.1547	Råneå, Luleå kommun	SE
+Viken	o	66.1599	21.5563	Råneå, Bodens kommun	SE
+Vikene	o	59.6687	12.8872	Brunskog, Arvika kommun	SE
+Vikene	o	59.8008	12.0096	Skillingmark, Eda kommun	SE
+Vikens	o	56.1989	14.1834	Hjärsås, Östra Göinge kommun	SE
+Vikens	o	57.7931	11.8911	Säve, Göteborgs kommun	SE
+Vikensbacken	o	63.0892	18.0375	Ullånger, Kramfors kommun	SE
+Vikensberg	o	58.9853	14.1242	Södra Råda, Gullspångs kommun	SE
+Vikensberg	o	59.7901	18.1394	Gottröra, Norrtälje kommun	SE
+Vikensnäs	o	58.6445	14.3742	Undenäs, Karlsborgs kommun	SE
+Vikenstorp	o	59.1223	17.7402	Grödinge, Botkyrka kommun	SE
+Vikensved	o	56.9025	14.9359	Gårdsby, Växjö kommun	SE
+Vikenäs	o	65.0556	16.3594	Vilhelmina kommun	SE
+Vikenäset	o	59.3743	11.9150	Västra Fågelvik, Årjängs kommun	SE
+Viker	o	59.2997	11.9167	Årjängs kommun	SE
+Vikeroten	o	62.6233	17.6048	Stigsjö, Härnösands kommun	SE
+Vikers	o	60.4389	15.7400	Stora Skedvi, Säters kommun	SE
+Vikersdal	o	59.4587	14.8416	Viker, Nora kommun	SE
+Vikersgården	o	59.4677	14.8663	Viker, Nora kommun	SE
+Vikersvik	o	59.4628	14.8617	Viker, Nora kommun	SE
+Vikersvik	o	60.1540	15.4385	Norrbärke, Smedjebackens kommun	SE
+Vikervålen	o	59.2975	11.9419	Trankil, Årjängs kommun	SE
+Vikeränget	o	63.2880	14.3391	Näskott, Krokoms kommun	SE
+Vikesand	o	58.9300	12.1964	Steneby, Bengtsfors kommun	SE
+Vikfors	o	60.5998	16.4934	Ovansjö, Sandvikens kommun	SE
+Vikfors	o	64.6331	21.1196	Bureå, Skellefteå kommun	SE
+Vikgärdan	o	64.8724	21.0324	Byske, Skellefteå kommun	SE
+Vikgård	o	56.9561	16.8491	Alböke, Borgholms kommun	SE
+Vikgård	o	57.0441	16.9080	Persnäs, Borgholms kommun	SE
+Vikgården	o	59.9040	14.9577	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Vikgården	o	64.3988	21.2873	Lövånger, Skellefteå kommun	SE
+Vikhagen	o	57.7052	18.7899	Othem, Gotland kommun	SE
+Vikhagen	o	58.1952	16.7145	Gryt, Valdemarsviks kommun	SE
+Vikhall	o	57.7873	11.8274	Björlanda, Göteborgs kommun	SE
+Vikhamn	o	59.2755	15.5631	Stora Mellösa, Örebro kommun	SE
+Vikhamra	o	58.1924	16.6319	Ringarum, Valdemarsviks kommun	SE
+Vikheden	o	65.8758	19.4684	Arvidsjaur, Arvidsjaurs kommun	SE
+Vikheden	o	66.1110	22.8097	Töre, Kalix kommun	SE
+Vikhem	o	56.0935	14.4348	Ivö, Kristianstads kommun	SE
+Vikhem	o	57.4379	12.4291	Fotskäl, Marks kommun	SE
+Vikhem	o	58.6799	14.3162	Undenäs, Karlsborgs kommun	SE
+Vikhem	o	65.1200	19.9270	Jörn, Skellefteå kommun	SE
+Vikhult	o	57.6924	12.7465	Bollebygd, Bollebygds kommun	SE
+Vikhus	o	59.4960	16.4014	Rytterne, Västerås kommun	SE
+Vikhus by	o	59.5088	16.4067	Rytterne, Västerås kommun	SE
+Vikhyttan	o	60.3336	16.1305	Garpenberg, Hedemora kommun	SE
+Vikhyttan	o	60.3343	16.1012	Hedemora kommun	SE
+Vikhög	o	55.7305	12.9540	Löddeköpinge, Kävlinge kommun	SE
+Vikhög	o	58.6374	16.6104	Kvarsebo, Norrköpings kommun	SE
+Vikingabacken	o	59.5301	18.2568	Össeby-Garn, Vallentuna kommun	SE
+Vikingsborg	o	59.0845	12.9345	Säffle kommun	SE
+Vikingsborg	o	59.4222	18.3579	Österåker, Vaxholms kommun	SE
+Vikingshill	o	59.3579	18.3025	Boo, Nacka kommun	SE
+Vikingstad	o	58.3778	15.3833	Sjögestad, Linköpings kommun	SE
+Vikkojan	o	63.0224	14.1474	Oviken, Bergs kommun	SE
+Viklund	o	60.2592	18.2772	Hökhuvud, Östhammars kommun	SE
+Viklunde	o	57.1240	18.3825	Grötlingbo, Gotland kommun	SE
+Viklundstorpet	o	63.2015	14.4853	Frösö, Östersunds kommun	SE
+Vikmanholmen	o	65.8101	23.2790	Nederkalix, Kalix kommun	SE
+Vikmans	o	57.5747	12.6102	Hyssna, Marks kommun	SE
+Vikmans	o	60.4731	18.4262	Gräsö, Östhammars kommun	SE
+Vikmansbodarna	o	63.8375	14.0027	Hotagen, Krokoms kommun	SE
+Vikmanstorp	o	59.0859	16.5297	Mellösa, Flens kommun	SE
+Vikmoren	o	64.7009	21.0848	Skellefteå kommun	SE
+Vikmuren	o	59.8447	16.0527	Ramnäs, Surahammars kommun	SE
+Vikmyran	o	64.6325	21.0677	Bureå, Skellefteå kommun	SE
+Viknerbygget	o	63.7595	15.2293	Hammerdal, Strömsunds kommun	SE
+Viknäs	o	64.4262	15.9599	Dorotea kommun	SE
+Viknäs	o	66.0020	22.0105	Råneå, Luleå kommun	SE
+Viknäset	o	64.4171	16.7896	Vilhelmina kommun	SE
+Viknäsmossen	o	58.5544	13.7485	Böja, Skövde kommun	SE
+Vikrönningen	o	61.9664	17.0853	Bergsjö, Nordanstigs kommun	SE
+Viks	o	61.2716	16.4903	Hanebo, Bollnäs kommun	SE
+Viks	o	61.3500	16.5814	Rengsjö, Bollnäs kommun	SE
+Viks	o	61.3796	16.1404	Alfta, Ovanåkers kommun	SE
+Viks	o	61.8486	15.9011	Ljusdal, Ljusdals kommun	SE
+Viks	o	61.9516	17.0616	Bergsjö, Nordanstigs kommun	SE
+Viks Ödegärde	o	58.0323	11.5257	Klövedal, Tjörns kommun	SE
+Viksberg	o	57.1877	16.4517	Döderhult, Oskarshamns kommun	SE
+Viksberg	o	57.2703	16.2522	Döderhult, Oskarshamns kommun	SE
+Viksberg	o	58.8139	16.8032	Stigtomta, Nyköpings kommun	SE
+Viksberg	o	59.0980	17.4407	Ytterjärna, Södertälje kommun	SE
+Viksberg	o	59.2495	17.6159	Salem, Södertälje kommun	SE
+Viksberg	o	59.3786	16.9457	Vansö, Strängnäs kommun	SE
+Viksberg	o	59.6709	13.1608	Västra Ämtervik, Sunne kommun	SE
+Viksberg	o	59.8285	16.7291	Tärna, Sala kommun	SE
+Viksberg	o	59.9451	16.5307	Sala kommun	SE
+Viksberg	o	59.9923	16.4763	Sala kommun	SE
+Viksberg	o	59.9925	15.6640	Söderbärke, Smedjebackens kommun	SE
+Viksberg	o	60.0435	17.0122	Huddunge, Heby kommun	SE
+Viksberg	o	60.0459	16.2405	Västerfärnebo, Sala kommun	SE
+Viksberg	o	60.1354	16.2739	Folkärna, Avesta kommun	SE
+Viksbodarna	o	63.1840	18.2971	Nätra, Örnsköldsviks kommun	SE
+Viksborg	o	57.0761	16.2277	Fliseryd, Mönsterås kommun	SE
+Viksborg	o	59.2358	16.7436	Ärla, Eskilstuna kommun	SE
+Viksbäcken	o	63.0446	17.7474	Torsåker, Kramfors kommun	SE
+Viksdal	o	59.1064	15.9023	Västra Vingåker, Vingåkers kommun	SE
+Viksfors	o	59.2639	12.6367	Långserud, Säffle kommun	SE
+Viksgärde	o	59.7500	17.4674	Balingsta, Uppsala kommun	SE
+Viksholm	o	56.9958	15.6320	Älghult, Uppvidinge kommun	SE
+Viksholm	o	57.4176	13.6218	Norra Hestra, Gislaveds kommun	SE
+Viksholm	o	58.0793	15.7881	Hägerstad, Kinda kommun	SE
+Viksholm	o	58.7705	15.4225	Tjällmo, Motala kommun	SE
+Viksholm	o	59.8808	18.7134	Söderby-Karl, Norrtälje kommun	SE
+Viksholm	o	60.0193	14.1315	Rämmen, Filipstads kommun	SE
+Vikshälla	o	62.9116	17.9228	Bjärtrå, Kramfors kommun	SE
+Viksjö	o	57.1740	16.9714	Högby, Borgholms kommun	SE
+Viksjö	o	59.0612	15.9052	Västra Vingåker, Vingåkers kommun	SE
+Viksjö	o	59.1137	16.4044	Floda, Katrineholms kommun	SE
+Viksjö	o	59.4141	17.7919	Järfälla kommun	SE
+Viksjö	o	59.6641	17.5515	Häggeby, Håbo kommun	SE
+Viksjö	o	60.9718	16.9063	Hamrånge, Gävle kommun	SE
+Viksjö	o	62.7713	17.4256	Viksjö, Härnösands kommun	SE
+Viksjöhult	o	57.5128	16.5164	Misterhult, Oskarshamns kommun	SE
+Viksjölund	o	59.6624	17.5446	Häggeby, Håbo kommun	SE
+Viksjövallen	o	62.8329	12.7457	Storsjö, Bergs kommun	SE
+Vikskär	o	59.1003	16.5893	Mellösa, Flens kommun	SE
+Vikslund	o	58.4555	12.7661	Friel, Lidköpings kommun	SE
+Vikslund	o	59.0847	15.9047	Västra Vingåker, Vingåkers kommun	SE
+Vikslund	o	60.1615	16.2921	Folkärna, Avesta kommun	SE
+Vikslätt	o	57.2213	12.4608	Grimmared, Varbergs kommun	SE
+Viksmon	o	63.0685	17.0057	Graninge, Sollefteå kommun	SE
+Viksmyra	o	61.1226	16.7245	Skog, Söderhamns kommun	SE
+Viksnäs	o	58.8212	17.4828	Västerljung, Trosa kommun	SE
+Viksnäs	o	58.8621	17.5100	Trosa-Vagnhärad, Trosa kommun	SE
+Viksnäs	o	59.7293	15.1382	Linde, Lindesbergs kommun	SE
+Viksnäs	o	59.7818	15.1577	Ramsberg, Lindesbergs kommun	SE
+Viksnäs	o	60.0068	15.6994	Söderbärke, Smedjebackens kommun	SE
+Viksnäs	o	60.4899	15.6048	Torsång, Borlänge kommun	SE
+Viksta	o	59.7786	14.7929	Hjulsjö, Hällefors kommun	SE
+Viksta	o	60.0833	17.6333	Uppsala kommun	SE
+Vikstaboda	o	60.1374	17.4735	Viksta, Uppsala kommun	SE
+Vikstaby	o	60.0717	17.6591	Viksta, Uppsala kommun	SE
+Vikstad	o	59.5134	13.3150	Stora Kil, Kils kommun	SE
+Viksten	o	58.7707	11.7830	Krokstad, Munkedals kommun	SE
+Vikstenstorpet	o	61.9174	15.4207	Färila, Ljusdals kommun	SE
+Vikstenstorpet	o	63.4890	13.1074	Kall, Åre kommun	SE
+Vikstorp	o	57.3746	12.6536	Torestorp, Marks kommun	SE
+Vikstorp	o	58.6427	15.3028	Kristberg, Motala kommun	SE
+Vikstorp	o	58.8703	16.2059	Stora Malm, Katrineholms kommun	SE
+Vikstorp	o	58.8898	16.1338	Östra Vingåker, Katrineholms kommun	SE
+Vikstorp	o	58.8978	14.4797	Finnerödja, Laxå kommun	SE
+Vikstorp	o	58.9584	16.4323	Lerbo, Katrineholms kommun	SE
+Vikstorp	o	59.1054	15.8984	Västra Vingåker, Vingåkers kommun	SE
+Vikstorp	o	59.1640	17.1711	Gåsinge-Dillnäs, Gnesta kommun	SE
+Vikstorpsstugan	o	58.8772	16.2123	Stora Malm, Katrineholms kommun	SE
+Vikströms	o	61.2677	16.5514	Hanebo, Bollnäs kommun	SE
+Vikströmstorp	o	59.4680	15.1026	Nora kommun	SE
+Vikstugan	o	58.7606	17.3565	Bälinge, Nyköpings kommun	SE
+Vikstugan	o	58.8891	17.2873	Tystberga, Nyköpings kommun	SE
+Vikstugan	o	58.9614	16.4322	Lerbo, Katrineholms kommun	SE
+Vikstugan	o	59.0538	16.5378	Flen, Flens kommun	SE
+Vikstugan	o	59.2098	16.9075	Dunker, Flens kommun	SE
+Vikstången	o	59.1121	11.3359	Lommeland, Strömstads kommun	SE
+Viksund	o	59.3831	17.7159	Hilleshög, Ekerö kommun	SE
+Viksund	o	60.3229	18.3051	Börstil, Östhammars kommun	SE
+Viksund	o	60.3858	18.4006	Gräsö, Östhammars kommun	SE
+Viksved	o	62.6753	14.7217	Berg, Bergs kommun	SE
+Viksäng	o	59.4698	17.0019	Aspö, Strängnäs kommun	SE
+Viksäng	o	59.5889	15.7492	Kolsva, Köpings kommun	SE
+Viksäng	o	59.6109	16.5783	Västerås kommun	SE
+Viksäng	o	59.6641	14.8227	Järnboås, Nora kommun	SE
+Viksäng	o	59.7316	17.3492	Giresta, Enköpings kommun	SE
+Viksäng	o	59.9634	15.9761	Västervåla, Fagersta kommun	SE
+Viksängen	o	58.3045	12.1545	Trollhättan kommun	SE
+Viksängen	o	58.3693	12.3892	Västra Tunhem, Vänersborgs kommun	SE
+Viksängen	o	59.1896	17.6390	Södertälje kommun	SE
+Viksäter	o	59.2401	17.6114	Salem, Södertälje kommun	SE
+Viksäter	o	63.0000	18.1000	Kramfors kommun	SE
+Viksättbodarna	o	63.0099	18.0159	Bjärtrå, Kramfors kommun	SE
+Viksätter	o	59.0937	16.0782	Julita, Katrineholms kommun	SE
+Viksätter	o	63.0056	18.0837	Ullånger, Kramfors kommun	SE
+Viksätters grindstuga	o	59.0992	16.0803	Julita, Katrineholms kommun	SE
+Vikså	o	59.1002	16.5287	Mellösa, Flens kommun	SE
+Viksögården	o	59.3116	12.0122	Blomskog, Årjängs kommun	SE
+Viktomta	o	56.1748	15.6359	Lösen, Karlskrona kommun	SE
+Viktor-Jons	o	64.5773	16.5071	Vilhelmina kommun	SE
+Viktorbodarna	o	63.8252	14.7344	Laxsjö, Krokoms kommun	SE
+Viktoria	o	59.5727	15.3319	Lindesberg, Lindesbergs kommun	SE
+Viktoriakyrkan	o	65.7000	16.2500	Sorsele kommun	SE
+Viktorp	o	58.2294	12.6869	Främmestad, Essunga kommun	SE
+Viktorp	o	59.9012	15.0005	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Viktorp	o	60.0723	14.9490	Grangärde, Ludvika kommun	SE
+Viktorp	o	64.4063	16.0304	Dorotea kommun	SE
+Viktorp	o	64.4164	16.7810	Vilhelmina kommun	SE
+Viktorpet	o	58.6261	11.4026	Kville, Tanums kommun	SE
+Viktorpet	o	59.8171	18.5394	Lohärad, Norrtälje kommun	SE
+Viktorpet	o	63.0216	18.1839	Ullånger, Kramfors kommun	SE
+Viktors	o	61.3055	16.3682	Bollnäs kommun	SE
+Viktors	o	61.5540	16.4649	Arbrå, Bollnäs kommun	SE
+Viktorsberg	o	58.5732	16.2711	Norrköping, Norrköpings kommun	SE
+Viktorsberg	o	59.0063	11.4431	Skee, Strömstads kommun	SE
+Viktorsberg	o	59.0642	17.2625	Frustuna, Gnesta kommun	SE
+Viktorsberg	o	59.3065	18.3645	Gustavsberg, Värmdö kommun	SE
+Viktorsberg	o	59.5949	15.2517	Lindesberg, Lindesbergs kommun	SE
+Viktorsberg	o	59.7899	16.8333	Simtuna, Enköpings kommun	SE
+Viktorsberg	o	59.8585	16.3448	Fläckebo, Sala kommun	SE
+Viktorslund	o	59.7766	16.4131	Haraker, Västerås kommun	SE
+Viktorsvik	o	59.3686	15.6997	Götlunda, Arboga kommun	SE
+Viktäppan	o	60.2981	15.2561	Silvberg, Säters kommun	SE
+Vikudden	o	59.3501	15.6918	Götlunda, Arboga kommun	SE
+Vikudden	o	59.6140	13.4043	Nedre Ullerud, Forshaga kommun	SE
+Vikudden	o	59.9464	14.2116	Rämmen, Filipstads kommun	SE
+Vikulla	o	57.4631	12.4894	Fotskäl, Marks kommun	SE
+Vikullen	o	57.5319	11.9466	Släp, Kungsbacka kommun	SE
+Vikvallen	o	63.4135	13.1553	Åre kommun	SE
+Vikvallen	o	65.7508	19.4329	Arvidsjaur, Arvidsjaurs kommun	SE
+Vikänden	o	57.9596	16.6062	Västra Ed, Västerviks kommun	SE
+Vikäng	o	57.4672	12.4603	Fotskäl, Marks kommun	SE
+Vikängen	o	58.5772	14.4718	Undenäs, Karlsborgs kommun	SE
+Vikängen	o	58.6197	14.1718	Fägre, Töreboda kommun	SE
+Vikängen	o	58.6400	14.2307	Halna, Töreboda kommun	SE
+Vikängen	o	61.4884	16.9772	Enånger, Hudiksvalls kommun	SE
+Vikänget	o	62.9994	17.8335	Bjärtrå, Kramfors kommun	SE
+Vikärr	o	58.3622	15.9767	Örtomta, Linköpings kommun	SE
+Vikärr	o	58.8213	15.4480	Hällestad, Finspångs kommun	SE
+Vikärret	o	60.0652	16.1978	Västerfärnebo, Sala kommun	SE
+Vikåsen	o	60.5950	16.3933	Ovansjö, Sandvikens kommun	SE
+Vikö	o	57.7766	16.0697	Locknevi, Vimmerby kommun	SE
+Västra Vik	o	57.6693	12.9290	Kinnarumma, Borås kommun	SE
+Västra Vike	o	63.3000	16.4500	Sollefteå kommun	SE
+Västra Viker	o	59.3849	11.8832	Västra Fågelvik, Årjängs kommun	SE
+Östra Viker	o	59.3970	11.8755	Västra Fågelvik, Årjängs kommun	SE
+Vikedal	o	59.4980	5.9059	Vindafjord, Rogaland fylke	NO	393
+Vik	o	58.3683	8.6227	Grimstad, Agder fylke	NO
+Vik	o	58.7130	5.5307	Klepp, Rogaland fylke	NO
+Vik	o	59.1000	8.9000	Drangedal, Telemark fylke	NO
+Vik	o	59.3000	5.6833	Tysvær, Rogaland fylke	NO
+Vik	o	59.3554	6.2167	Suldal, Rogaland fylke	NO
+Vik	o	59.4074	5.2476	Karmøy, Rogaland fylke	NO
+Vik	o	59.7294	5.6958	Kvinnherad, Vestland fylke	NO
+Vik	o	60.4333	9.4500	Flå, Buskerud	NO
+Vik	o	60.4501	5.6153	Osterøy, Vestland fylke	NO
+Vik	o	60.4725	4.9550	Øygarden, Vestland fylke	NO
+Vik	o	61.3500	5.1667	Askvoll, Vestland fylke	NO
+Vik	o	62.1000	5.7500	Vanylven, Møre og Romsdal	NO
+Vik	o	62.3833	6.5833	Sykkylven, Møre og Romsdal	NO
+Vik	o	62.4945	6.3289	Ålesund, Møre og Romsdal	NO
+Vik	o	62.6099	6.9408	Vestnes, Møre og Romsdal	NO
+Vik	o	63.2000	8.6167	Aure, Møre og Romsdal	NO
+Vik	o	63.5815	22.6152	Jakobstadsregionen, Österbotten	FI
+Vik	o	63.5833	22.5500	Jakobstadsregionen, Österbotten	FI
+Vik	o	64.2667	10.3667	Åfjord, Trøndelag fylke	NO
+Vik	o	64.4560	10.7592	Flatanger, Trøndelag fylke	NO
+Vik	o	66.2017	12.9630	Nesna, Nordland fylke	NO
+Vik	o	67.1247	15.3827	Saltdal, Nordland fylke	NO
+Vik	o	68.1947	13.5489	Vestvågøy, Nordland fylke	NO
+Vik	o	68.3167	14.1000	Vågan, Nordland fylke	NO
+Vik	o	68.6177	14.8661	Hadsel, Nordland fylke	NO
+Vik	o	68.7622	15.2883	Sortland, Nordland fylke	NO
+Vik	o	68.8017	17.1099	Ibestad, Troms fylke	NO
+Vik Søndre	o	59.4188	10.4233	Horten, Vestfold fylke	NO
+Vika	o	59.4158	10.2330	Tønsberg, Vestfold fylke	NO
+Vika	o	61.3167	11.8000	Åmot, Innlandet fylke	NO
+Vika	o	61.7667	11.1667	Rendalen, Innlandet fylke	NO
+Vika	o	62.6667	11.5333	Røros, Trøndelag fylke	NO
+Vika	o	63.2167	9.5667	Orkland, Trøndelag fylke	NO
+Vika	o	64.0461	11.2092	Steinkjer, Trøndelag fylke	NO
+Vika	o	64.5592	12.1422	Høylandet, Trøndelag fylke	NO
+Vika	o	65.6167	11.9167	Vega, Nordland fylke	NO
+Vika	o	66.3649	12.3602	Lurøy, Nordland fylke	NO
+Vika	o	68.0312	13.3440	Flakstad, Nordland fylke	NO
+Vika	o	68.8556	16.4847	Harstad, Troms fylke	NO
+Vika	o	69.0000	19.5500	Målselv, Troms fylke	NO
+Vika	o	69.1667	17.7667	Senja, Troms fylke	NO
+Vika	o	69.2583	17.9394	Senja, Troms fylke	NO
+Vikajärvi	o	66.6242	26.1939	Rovaniemi, Lappland	FI
+Vikaleira	o	63.5667	10.7333	Frosta, Trøndelag fylke	NO
+Vikan	o	62.9458	7.0177	Hustadvika, Møre og Romsdal	NO
+Vikan	o	63.3719	8.6891	Aure, Møre og Romsdal	NO
+Vikan	o	63.5167	10.1667	Indre Fosen, Trøndelag fylke	NO
+Vikan	o	63.5359	8.4023	Hitra, Trøndelag fylke	NO
+Vikan	o	64.1000	11.3833	Steinkjer, Trøndelag fylke	NO
+Vikan	o	67.3000	14.7000	Bodø, Nordland fylke	NO
+Vikan	o	70.1167	20.0667	Karlsøy, Troms fylke	NO
+Vikane	o	60.5120	5.2295	Alver, Vestland fylke	NO
+Vikane	o	60.9333	5.1167	Gulen, Vestland fylke	NO
+Vikanes	o	60.6985	5.5869	Alver, Vestland fylke	NO
+Vikars	o	60.1667	24.1000	Helsinki sub-region, Nyland	FI
+Vikasjøen	o	65.3167	12.1500	Sømna, Nordland fylke	NO
+Vikavågen	o	60.4692	4.9584	Øygarden, Vestland fylke	NO
+Vikby	o	63.0301	21.7388	Vaasa, Österbotten	FI
+Vikdal	o	64.4500	10.6833	Flatanger, Trøndelag fylke	NO
+Vike	o	59.9500	10.0167	Modum, Buskerud	NO
+Vike	o	60.7000	5.5667	Alver, Vestland fylke	NO
+Vikebukt	o	62.6161	7.1488	Vestnes, Møre og Romsdal	NO
+Vikebygd	o	59.5944	5.5875	Vindafjord, Rogaland fylke	NO
+Vikebygd	o	60.2466	6.5666	Ullensvang, Vestland fylke	NO
+Vikeland	o	58.2522	7.9643	Vennesla, Agder fylke	NO
+Viken	o	59.2000	7.5500	Valle, Agder fylke	NO
+Viken	o	62.1929	21.4851	Sydösterbotten, Österbotten	FI
+Vikene	o	59.2141	10.7929	Fredrikstad, Østfold fylke	NO
+Vikene,vestre	o	59.2180	10.7913	Fredrikstad, Østfold fylke	NO
+Vikene,østre	o	59.2097	10.8043	Fredrikstad, Østfold fylke	NO
+Viker	o	59.0383	10.9487	Hvaler, Østfold fylke	NO
+Viker	o	59.1887	10.8753	Fredrikstad, Østfold fylke	NO
+Vikerøya	o	59.0400	10.1451	Larvik, Vestfold fylke	NO
+Vikestad	o	65.1333	12.2667	Bindal, Nordland fylke	NO
+Vikgrend	o	60.2853	8.8797	Nore og Uvdal, Buskerud	NO
+Vikhals	o	63.4452	9.0360	Heim, Trøndelag fylke	NO
+Vikhamar	o	63.4373	10.6266	Malvik, Trøndelag fylke	NO
+Viki	o	60.3747	9.6271	Flå, Buskerud	NO
+Viki	o	60.6210	6.2819	Voss, Vestland fylke	NO
+Vikja	o	61.3000	4.7333	Askvoll, Vestland fylke	NO
+Vikja	o	61.3167	5.1167	Fjaler, Vestland fylke	NO
+Vikjorda	o	68.2333	14.0833	Vestvågøy, Nordland fylke	NO
+Vikkulla	o	60.2336	25.1678	Helsinki sub-region, Nyland	FI
+Vikkuri	o	68.4813	22.2029	Tunturi-Lappi, Lappland	FI
+Viknäs	o	61.4890	21.7140	Pori, Satakunta	FI		Viikinäinen
+Vikom	o	60.1887	21.9619	Åboland-Turunmaa, Egentliga Finland	FI
+Vikos	o	60.2153	21.3828	Åboland-Turunmaa, Egentliga Finland	FI
+Vikran	o	64.1513	11.9442	Steinkjer, Trøndelag fylke	NO
+Vikran	o	69.5500	18.8000	Tromsø, Troms fylke	NO
+Vikran	o	71.0522	24.0154	Måsøy, Finnmark fylke	NO
+Viksberg	o	60.4197	22.6253	Turku, Egentliga Finland	FI
+Viksberg	o	60.4241	22.6417	Turku, Egentliga Finland	FI		Hevonpää
+Viksdalen	o	61.3263	6.2692	Sunnfjord, Vestland fylke	NO
+Viksgård	o	60.2333	22.7667	Åboland-Turunmaa, Egentliga Finland	FI
+Vikso	o	60.1661	5.0375	Øygarden, Vestland fylke	NO
+Vikstrand	o	60.0664	23.2663	Nyland	FI
+Vikstraum	o	63.6333	8.7833	Hitra, Trøndelag fylke	NO
+Viksvidja	o	60.1720	22.8220	Åboland-Turunmaa, Egentliga Finland	FI
+Viksøyri	o	61.1667	6.5833	Sogndal, Vestland fylke	NO
+Vikten	o	68.1401	13.3163	Flakstad, Nordland fylke	NO
+Vikum	o	61.1667	5.7167	Høyanger, Vestland fylke	NO
+Gamla-Vikersviken	v	59.4713	14.8700	Viker, Nora kommun	SE
+Lilla vik	v	57.5155	15.6475	Lönneberga, Hultsfreds kommun	SE
+Lilla viken	v	57.8983	14.8053	Lommaryd, Aneby kommun	SE
+Lilla viken	v	58.0319	16.3814	Västra Ed, Västerviks kommun	SE
+Lilla viken	v	58.2964	16.1653	Yxnerum, Åtvidabergs kommun	SE
+Lilla viken	v	58.3808	16.8203	Sankt Anna, Söderköpings kommun	SE
+Lilla viken	v	58.7309	12.2829	Dalskog, Melleruds kommun	SE
+Lilla viken	v	58.7739	14.3663	Älgarås, Töreboda kommun	SE
+Norra Viken	v	59.3047	17.4403	Överenhörna, Södertälje kommun	SE
+Norra Viken	v	59.8200	19.1452	Björkö-Arholma, Norrtälje kommun	SE
+Norra vik	v	56.0616	15.7737	Torhamn, Karlskrona kommun	SE
+Norra vik	v	57.1394	13.6101	Reftele, Gislaveds kommun	SE
+Norra viken	v	56.7777	16.7739	Gärdslösa, Borgholms kommun	SE
+Norra viken	v	56.8100	16.4005	Ryssby, Kalmar kommun	SE
+Norra viken	v	56.8833	14.5638	Alvesta kommun	SE
+Norra viken	v	57.1235	17.0079	Källa, Borgholms kommun	SE
+Norra viken	v	58.7444	17.3295	Bälinge, Nyköpings kommun	SE
+Norra viken	v	58.8739	15.2441	Lerbäck, Askersunds kommun	SE
+Norra viken	v	59.0707	12.7130	Åmål, Åmåls kommun	SE
+Norra viken	v	59.1750	18.3937	Tyresö kommun	SE
+Norra viken	v	59.2029	18.4413	Dalarö, Haninge kommun	SE
+Norra viken	v	59.2037	18.4062	Tyresö kommun	SE
+Norra viken	v	59.5317	16.9706	Enköpings-Näs, Enköpings kommun	SE
+Norra viken	v	59.5558	16.5907	Västerås-Barkarö, Västerås kommun	SE
+Norra viken	v	60.3740	17.1697	Hedesunda, Gävle kommun	SE
+Stora Viken	v	59.6017	14.4239	Kroppa, Filipstads kommun	SE
+Stora viken	v	58.0305	16.3762	Västra Ed, Västerviks kommun	SE
+Stora viken	v	58.3782	16.8224	Sankt Anna, Söderköpings kommun	SE
+Stora viken	v	58.7769	14.3637	Älgarås, Töreboda kommun	SE
+Stora viken	v	59.4475	16.4999	Vallby, Eskilstuna kommun	SE
+Stora viken	v	59.5223	17.1801	Lillkyrka, Enköpings kommun	SE
+Södra Viken	v	59.8168	19.1447	Björkö-Arholma, Norrtälje kommun	SE
+Södra vik	v	56.0538	15.7727	Torhamn, Karlskrona kommun	SE
+Södra vik	v	57.5607	16.7190	Misterhult, Oskarshamns kommun	SE
+Södra vik	v	57.5712	16.6931	Misterhult, Oskarshamns kommun	SE
+Södra vik	v	57.9750	16.7444	Loftahammar, Västerviks kommun	SE
+Södra viken	v	56.2279	16.0135	Kristianopel, Karlskrona kommun	SE
+Södra viken	v	56.7755	16.7727	Gärdslösa, Borgholms kommun	SE
+Södra viken	v	57.0576	16.9618	Persnäs, Borgholms kommun	SE
+Södra viken	v	57.3735	13.5897	Källeryd, Gnosjö kommun	SE
+Södra viken	v	58.7151	17.2079	Svärta, Nyköpings kommun	SE
+Södra viken	v	58.7388	14.8037	Hammar, Askersunds kommun	SE
+Södra viken	v	58.7426	17.3378	Bälinge, Nyköpings kommun	SE
+Södra viken	v	58.7432	17.5016	Bälinge, Nyköpings kommun	SE
+Södra viken	v	59.1357	17.6707	Tveta, Södertälje kommun	SE
+Södra viken	v	59.1898	18.4582	Dalarö, Haninge kommun	SE
+Södra viken	v	59.2016	18.4086	Tyresö kommun	SE
+Södra viken	v	59.2757	15.4136	Stora Mellösa, Örebro kommun	SE
+Södra viken	v	59.5220	18.8783	Ljusterö, Österåkers kommun	SE
+Södra viken	v	59.5244	16.9675	Enköpings-Näs, Enköpings kommun	SE
+Södra viken	v	59.5485	16.5915	Västerås-Barkarö, Västerås kommun	SE
+Södra viken	v	59.5961	12.6143	Arvika kommun	SE
+Södra viken	v	59.8153	15.1122	Ramsberg, Lindesbergs kommun	SE
+Södra viken	v	60.3671	17.1753	Hedesunda, Gävle kommun	SE
+Vika sand	v	57.8093	13.8603	Bottnaryd, Jönköpings kommun	SE
+Vikabotten	v	58.5831	14.4377	Undenäs, Karlsborgs kommun	SE
+Vikabottnen	v	58.5504	14.4064	Mölltorp, Karlsborgs kommun	SE
+Vikabäcken	v	57.0726	15.4886	Älghult, Uppvidinge kommun	SE
+Vikanlyckan	v	61.1792	15.5148	Ore, Rättviks kommun	SE
+Vikansjöviken	v	59.1118	11.9213	Nössemark, Dals-Ed kommun	SE
+Vikareviken	v	57.1284	13.8910	Kärda, Värnamo kommun	SE
+Vikareviken	v	57.9741	16.6586	Västra Ed, Västerviks kommun	SE
+Vikareviken	v	59.8006	12.0155	Skillingmark, Eda kommun	SE
+Vikarna	v	58.2223	11.4158	Skaftö, Lysekils kommun	SE
+Vikarna	v	61.0039	17.2387	Hamrånge, Gävle kommun	SE
+Vikarna	v	63.2749	12.4452	Åre kommun	SE
+Vikarängsviken	v	62.2311	17.3179	Njurunda, Sundsvalls kommun	SE
+Vikasundet	v	60.5044	15.7016	Vika, Falu kommun	SE
+Vikaviken	v	57.8606	14.9391	Marbäck, Aneby kommun	SE
+Vikaviken	v	58.5073	14.2508	Ransberg, Tibro kommun	SE
+Vikaviken	v	58.6348	15.2775	Kristberg, Motala kommun	SE
+Vikaviken	v	60.9370	14.4944	Mora kommun	SE
+Vikbroviken	v	63.4742	13.9657	Offerdal, Krokoms kommun	SE
+Vikbäckviken	v	62.8778	14.5095	Hackås, Bergs kommun	SE
+Vike lera	v	58.4614	11.3256	Tossene, Sotenäs kommun	SE
+Vikebotten	v	62.6856	16.5719	Holm, Sundsvalls kommun	SE
+Vikedan	v	61.1516	13.2635	Transtrand, Malung-Sälens kommun	SE
+Vikefjord	v	58.4667	11.3098	Tossene, Sotenäs kommun	SE
+Vikegård	v	57.1023	16.6421	Mönsterås kommun	SE
+Viken	v	56.2654	14.4150	Vånga, Kristianstads kommun	SE
+Viken	v	56.3389	13.6665	Vittsjö, Hässleholms kommun	SE
+Viken	v	60.5746	13.8167	Malung, Malung-Sälens kommun	SE
+Viken	v	61.5372	13.3113	Särna, Älvdalens kommun	SE
+Viken	v	63.2668	13.8397	Mattmar, Åre kommun	SE
+Viken	v	64.0021	20.0683	Umeå kommun	SE
+Viken	v	64.4291	21.3902	Lövånger, Skellefteå kommun	SE
+Viken	v	64.4712	21.3015	Lövånger, Skellefteå kommun	SE
+Viken	v	64.5106	19.7433	Degerfors, Vindelns kommun	SE
+Viken	v	64.5137	21.0696	Lövånger, Skellefteå kommun	SE
+Viken	v	64.8087	20.6685	Skellefteå kommun	SE
+Viken	v	65.0122	21.3867	Byske, Skellefteå kommun	SE
+Viken	v	65.4024	21.6674	Norrfjärden, Piteå kommun	SE
+Viken	v	65.7426	22.9165	Töre, Kalix kommun	SE
+Viken	v	65.8892	22.7087	Töre, Kalix kommun	SE
+Viken	v	66.6350	19.7541	Jokkmokk, Jokkmokks kommun	SE
+Viken på mitt	v	59.8280	15.2266	Ramsberg, Lindesbergs kommun	SE
+Vikenviken	v	65.0559	16.2836	Vilhelmina kommun	SE
+Vikersbäcksviken	v	59.4494	14.8018	Viker, Nora kommun	SE
+Vikesandsviken	v	58.9266	12.1991	Steneby, Bengtsfors kommun	SE
+Viketjärnen	v	62.6181	17.6690	Stigsjö, Härnösands kommun	SE
+Vikevassen	v	58.8278	12.5619	Ånimskog, Åmåls kommun	SE
+Vikhamnsviken	v	59.2788	15.5606	Stora Mellösa, Örebro kommun	SE
+Vikhusviken	v	59.4976	16.4153	Rytterne, Västerås kommun	SE
+Viklundsviken	v	59.6872	18.2630	Närtuna, Norrtälje kommun	SE
+Vikmansundet	v	65.8110	23.2786	Nederkalix, Kalix kommun	SE
+Vikmyrviken	v	63.7562	18.8521	Trehörningsjö, Örnsköldsviks kommun	SE
+Viknoret	v	60.2138	13.2686	Ekshärad, Hagfors kommun	SE
+Viks kile	v	58.0550	11.5700	Klövedal, Tjörns kommun	SE
+Viksand	v	59.1820	12.8516	Kila, Säffle kommun	SE
+Viksbergsviken	v	59.2481	17.6032	Salem, Södertälje kommun	SE
+Viksfjärden	v	58.8212	17.4640	Västerljung, Trosa kommun	SE
+Vikshällsviken	v	59.5887	17.3693	Löt, Enköpings kommun	SE
+Viksnässundet	v	58.7151	13.6768	Torsö, Mariestads kommun	SE
+Viksnäsviken	v	58.8599	17.5122	Trosa-Vagnhärad, Trosa kommun	SE
+Viksviken	v	63.2318	18.3985	Nätra, Örnsköldsviks kommun	SE
+Viksviken	v	63.2937	18.0697	Sidensjö, Örnsköldsviks kommun	SE
+Viksättviken	v	63.0058	18.0324	Ullånger, Kramfors kommun	SE
+Vikvallviken	v	65.7555	19.4208	Arvidsjaur, Arvidsjaurs kommun	SE
+Vikviken	v	62.9768	14.6427	Näs, Östersunds kommun	SE
+Vikviken	v	63.2573	19.0259	Grundsunda, Örnsköldsviks kommun	SE
+Vikängesviken	v	62.7966	15.2201	Revsund, Bräcke kommun	SE
+Vikåsaviken	v	57.7838	12.9850	Fristad, Borås kommun	SE
+Vikåsviken	v	60.9992	16.9317	Hamrånge, Gävle kommun	SE
+Västra Viken	v	59.5990	12.6085	Arvika kommun	SE
+Västra Viken	v	59.8145	19.1140	Björkö-Arholma, Norrtälje kommun	SE
+Västra viken	v	58.1889	16.8820	Gryt, Valdemarsviks kommun	SE
+Västra viken	v	58.7274	17.1786	Svärta, Nyköpings kommun	SE
+Västra viken	v	58.9585	15.9626	Västra Vingåker, Vingåkers kommun	SE
+Västra viken	v	59.2710	16.1712	Öja, Eskilstuna kommun	SE
+Västra viken	v	59.5213	14.6667	Grythyttan, Hällefors kommun	SE
+Västra viken	v	59.6365	15.6719	Västra Skedvi, Köpings kommun	SE
+Västra viken	v	60.8319	13.9497	Malung, Malung-Sälens kommun	SE
+Östra Viken	v	59.8146	19.1177	Björkö-Arholma, Norrtälje kommun	SE
+Östra viken	v	58.0034	15.7355	Västra Eneby, Kinda kommun	SE
+Östra viken	v	58.7283	17.1918	Svärta, Nyköpings kommun	SE
+Östra viken	v	58.9448	18.1862	Utö, Haninge kommun	SE
+Östra viken	v	59.2479	15.7184	Götlunda, Arboga kommun	SE
+Östra viken	v	59.2613	16.0749	Öja, Eskilstuna kommun	SE
+Östra viken	v	59.2731	16.1782	Öja, Eskilstuna kommun	SE
+Östra viken	v	59.2871	15.8822	Västermo, Eskilstuna kommun	SE
+Östra viken	v	59.2957	15.4673	Glanshammar, Örebro kommun	SE

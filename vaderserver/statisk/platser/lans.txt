@@ -1,0 +1,221 @@
+Lansing	T	42.7325	-84.5555	Michigan	US	112644
+Lanshan	T	33.9361	117.7250	Jiangsu	CN	55442
+Lansing	T	41.5648	-87.5389	Illinois	US	28349
+Lansdowne	T	-33.9873	18.4975	Västra Kapprovinsen	ZA	17399
+Lansdale	T	40.2415	-75.2838	Pennsylvania	US	16512
+Lansing-Westgate	T	43.7543	-79.4248	Ontario	CA	16164
+Länsisatama	T	60.1553	24.9147	Nyland	FI	14542
+Lansing	T	39.2486	-94.9002	Kansas	US	11767
+Lansdowne	T	39.9382	-75.2719	Pennsylvania	US	10639
+Lanškroun	T	49.9122	16.6119	Pardubice Region	CZ	9845
+Vätra Hertonäs	T	60.2074	25.0398	Nyland	FI	8626	Länsi-Herttoniemi
+Lansdowne	T	39.2451	-76.6605	Maryland	US	8409
+Lansdowne	T	29.8418	78.6801	Uttarakhand	IN	8198
+Västra Baggböle	T	60.2415	24.9270	Nyland	FI	7001	Länsi-Pakila
+Västerkulla	T	60.2463	25.1178	Nyland	FI	5865	Länsimäki
+Västra Böle	T	60.1986	24.9231	Nyland	FI	5413	Länsi-Pasila
+Lanstrop	T	51.5750	7.5675	Nordrhein-Westfalen	DE	4176
+Lansford	T	40.8318	-75.8824	Pennsylvania	US	3798
+Lansing	T	42.4842	-76.4799	New York	US	3649
+Lansargues	T	43.6516	4.0725	Occitanie	FR	2629
+Lansvale	T	-33.9007	150.9508	New South Wales	AU	2534
+Lans-en-Vercors	T	45.1285	5.5860	Auvergne-Rhône-Alpes	FR	2365
+Väststranden	T	60.4392	22.2358	Egentliga Finland	FI	2319	Länsiranta
+Lansallos	T	50.3363	-4.5691	England	GB	1685
+Lansdowne	T	53.4889	-113.5486	Alberta	CA	1215
+Lans	T	47.2383	11.4314	Tyrolen	AT	1211
+Lansing	T	43.3622	-91.2165	Iowa	US	939
+Lans	T	46.7700	4.9220	Bourgogne-Franche-Comté	FR	871
+Lansac	T	45.0613	-0.5425	New Aquitaine	FR	696
+Lansing	T	40.0756	-80.7901	Ohio	US	634
+Lansdowne	T	-14.4314	132.3879	Northern Territory	AU	632
+Lanslebourg-Mont-Cenis	T	45.2856	6.8757	Auvergne-Rhône-Alpes	FR	598
+Lansdowne	T	-31.7827	152.5347	New South Wales	AU	566
+Lansanaya	T	11.3833	-10.8833	Faranah Region	GN	423
+Lanshan	T	35.0979	119.3440	Shandong	CN
+Lanshan	T	41.7994	124.0949	Liaoning	CN
+Lanshi	T	21.5164	110.8265	Guangdong	CN
+Lansagölarna	s	56.3193	15.2596	Ronneby kommun	SE
+Lansgöl	s	56.8678	15.8198	Madesjö, Nybro kommun	SE
+Lansån	a	66.5327	22.4295	Överkalix kommun	SE
+Lilla Länsan	s	60.4920	15.2598	Stora Tuna, Borlänge kommun	SE
+Länsasjön	s	56.6101	14.0563	Pjätteryd, Älmhults kommun	SE
+Länsbäcken	a	60.5212	15.2957	Stora Tuna, Borlänge kommun	SE
+Länsesjön	s	62.0167	16.5833	Gävleborg	SE
+Länsflon	a	60.7930	12.7775	Norra Finnskoga, Torsby kommun	SE
+Länsgölen	s	57.5025	13.9922	Byarum, Vaggeryds kommun	SE
+Länsi Matkajärvi	s	66.3130	23.2592	Hietaniemi, Övertorneå kommun	SE
+Länsi-Järvikäinen	s	67.3462	21.6728	Gällivare kommun	SE
+Länsi-Pahajärvi	s	66.4370	23.3665	Övertorneå kommun	SE
+Länsijoki	a	66.6830	21.4646	Gällivare kommun	SE
+Länsijokitammi	s	66.7248	21.4188	Gällivare kommun	SE
+Länsijärvi	s	66.9638	21.5292	Gällivare kommun	SE
+Länsman	s	60.2958	15.6640	Säter, Säters kommun	SE
+Länsmansbäcken	a	60.4079	14.3535	Nås, Vansbro kommun	SE
+Länsmansbäcken	a	60.5517	14.3426	Järna, Vansbro kommun	SE
+Länsmansbäcken	a	63.4137	16.6967	Edsele, Sollefteå kommun	SE
+Länsmansflån	s	60.5236	13.4045	Norra Ny, Torsby kommun	SE
+Länsmanslugnet	a	61.4910	15.3800	Voxna, Ovanåkers kommun	SE
+Länsmansmyrtjärnen	s	62.0690	15.2116	Ytterhogdal, Härjedalens kommun	SE
+Länsmansmyrtjärnen	s	64.1808	19.3662	Degerfors, Vindelns kommun	SE
+Länsmansselet	a	66.5203	21.7405	Gällivare kommun	SE
+Länsmansströmmen	a	61.1331	14.3910	Våmhus, Mora kommun	SE
+Länsmansströmmen	a	61.4877	15.3855	Voxna, Ovanåkers kommun	SE
+Länsmanstjärnen	s	59.5361	12.0990	Karlanda, Årjängs kommun	SE
+Länsmanstjärnen	s	60.5192	14.6112	Floda, Gagnefs kommun	SE
+Länsmanstjärnen	s	60.8880	12.8915	Norra Finnskoga, Torsby kommun	SE
+Länsmanstjärnen	s	63.3544	16.4221	Edsele, Sollefteå kommun	SE
+Länsmanstjärnen	s	64.9150	17.7035	Stensele, Storumans kommun	SE
+Länsmanstjärnet	s	59.0454	12.5776	Åmål, Åmåls kommun	SE
+Länsmanstjärnsbäcken	a	59.0437	12.5725	Åmål, Åmåls kommun	SE
+Länstersjön	s	62.5565	14.9649	Haverö, Ånge kommun	SE
+Länsterån	a	62.4921	14.9740	Haverö, Ånge kommun	SE
+Länstjärnen	s	57.9888	12.5489	Rödene, Alingsås kommun	SE
+Länsöån	a	60.3571	18.1744	Forsmark, Östhammars kommun	SE
+Norra Länsmansvattnet	s	64.1167	14.6918	Hotagen, Krokoms kommun	SE
+Stora Länsan	s	60.4957	15.2693	Stora Tuna, Borlänge kommun	SE
+Södra Länsmansvattnet	s	64.1044	14.7250	Hotagen, Krokoms kommun	SE
+Yttre Lansjärv	s	66.6153	22.2870	Överkalix kommun	SE
+Övre Lansjärv	s	66.6630	22.1977	Överkalix kommun	SE
+Jezioro Łańskie	s	53.5948	20.4867	Warmia-Mazury	PL
+Lanser See	s	47.2402	11.4185	Politischer Bezirk Innsbruck Land, Tyrolen	AT
+Lanski	s	61.0798	26.4169	Kouvola, Kymmenedalen	FI
+Lanskinjoki	a	60.7785	26.0572	Lahti, Päijänne-Tavastland	FI
+Lanskinoja	a	60.8201	26.0242	Lahti, Päijänne-Tavastland	FI
+Lanssilampi	s	65.6443	28.2023	Koillismaa, Norra Österbotten	FI
+Lanssilampi	s	66.2862	27.6643	Itä-Lappi, Lappland	FI
+Lanssinlampi	s	61.1645	26.4946	Kouvola, Kymmenedalen	FI
+Lanstøvatnet	s	68.0298	15.3829	Hamarøy, Nordland fylke	NO
+Länsihaara	a	65.6783	26.8300	Oulunkaari, Norra Österbotten	FI
+Länsihaara	a	66.9112	28.0145	Itä-Lappi, Lappland	FI
+Länsilahti	s	60.2961	21.9212	Egentliga Finland	FI
+Västerbyträsket	s	60.5182	26.6000	Kotka-Hamina, Kymmenedalen	FI		Länsikylänjärvi
+Lans	o	60.2732	12.7796	Östmark, Torsby kommun	SE
+Lans	o	61.9923	17.0468	Bergsjö, Nordanstigs kommun	SE
+Lansa	o	57.9157	19.0692	Fårö, Gotland kommun	SE
+Lansa	o	57.9334	19.1159	Fårö, Gotland kommun	SE
+Lansamyrkojan	o	62.0980	15.9634	Ljusdal, Ljusdals kommun	SE
+Lansastugan	o	59.1068	15.6409	Lännäs, Örebro kommun	SE
+Lansastugan	o	59.3018	15.3511	Rinkaby, Örebro kommun	SE
+Lansatorpet	o	58.0459	12.8778	Bråttensby, Herrljunga kommun	SE
+Lansberg	o	58.9064	11.7620	Töftedal, Dals-Ed kommun	SE
+Lansbo	o	58.4234	14.0105	Sventorp, Skövde kommun	SE
+Lansborg	o	58.3224	15.6480	Skeda, Linköpings kommun	SE
+Lansehemmanet	o	58.5641	11.2932	Kville, Tanums kommun	SE
+Lanserud	o	59.7526	12.2005	Köla, Eda kommun	SE
+Lanses	o	61.3225	16.4737	Bollnäs kommun	SE
+Lanses	o	61.3347	16.4545	Bollnäs kommun	SE
+Lanses	o	62.1626	16.9247	Hassela, Nordanstigs kommun	SE
+Lansgård	o	59.6688	17.0928	Vårfrukyrka, Enköpings kommun	SE
+Lansholmen	o	58.5821	13.4996	Fullösa, Götene kommun	SE
+Lansjärv	o	66.6531	22.2389	Överkalix kommun	SE
+Lanskojan	o	63.4005	13.7405	Alsen, Krokoms kommun	SE
+Lanstorp	o	58.5035	15.2613	Lönsås, Motala kommun	SE
+Lanstorp	o	59.2973	17.0626	Åker, Strängnäs kommun	SE
+Lansåheden	o	66.5045	22.4745	Överkalix kommun	SE
+Lansån	o	66.4924	22.4741	Överkalix kommun	SE
+Länsbodarna	o	60.4866	15.6699	Vika, Falu kommun	SE
+Länsbygget	o	56.6066	13.4170	Hinneryd, Markaryds kommun	SE
+Länserud	o	60.8967	12.3331	Norra Finnskoga, Torsby kommun	SE
+Länsgränsen	o	65.3162	20.2128	Jörn, Skellefteå kommun	SE
+Länshult	o	56.6086	14.0619	Pjätteryd, Älmhults kommun	SE
+Länsi-Nikkala	o	65.8071	23.8037	Nedertorneå, Haparanda kommun	SE
+Länsmans	o	60.1733	17.8067	Dannemora, Östhammars kommun	SE
+Länsmans	o	61.8888	16.4420	Bjuråker, Hudiksvalls kommun	SE
+Länsmans	o	62.8544	14.3400	Berg, Bergs kommun	SE
+Länsmans-Bärby	o	59.7226	17.3178	Giresta, Enköpings kommun	SE
+Länsmansberget	o	60.8754	13.4205	Lima, Malung-Sälens kommun	SE
+Länsmansberget	o	61.9371	12.2036	Idre, Älvdalens kommun	SE
+Länsmansbol	o	60.0089	17.9050	Rasbokil, Uppsala kommun	SE
+Länsmansbråten	o	59.5163	11.8173	Töcksmark, Årjängs kommun	SE
+Länsmansgården	o	55.4336	13.0234	Håslöv, Vellinge kommun	SE
+Länsmansgården	o	55.6031	13.3211	Lyngby, Lunds kommun	SE
+Länsmansgården	o	56.5476	16.1729	Hagby, Kalmar kommun	SE
+Länsmansgården	o	56.7160	14.7257	Kalvsvik, Växjö kommun	SE
+Länsmansgården	o	56.7563	16.2508	Förlösa, Kalmar kommun	SE
+Länsmansgården	o	57.7345	11.8890	Göteborg, Göteborgs kommun	SE
+Länsmansgården	o	58.0656	14.3674	Visingsö, Jönköpings kommun	SE
+Länsmansgården	o	58.0692	14.5132	Gränna, Jönköpings kommun	SE
+Länsmansgården	o	58.2628	13.6530	Segerstad, Falköpings kommun	SE
+Länsmansgården	o	58.3952	15.0173	Bjälbo, Mjölby kommun	SE
+Länsmansgården	o	58.3961	12.7085	Särestad, Grästorps kommun	SE
+Länsmansgården	o	58.4147	14.9785	Orlunda, Vadstena kommun	SE
+Länsmansgården	o	58.4269	14.8359	Örberga, Vadstena kommun	SE
+Länsmansgården	o	58.4607	13.0523	Kållands-Åsaka, Lidköpings kommun	SE
+Länsmansgården	o	58.5116	13.4954	Vättlösa, Götene kommun	SE
+Länsmansgården	o	58.5215	13.3629	Husaby, Götene kommun	SE
+Länsmansgården	o	58.5542	13.9540	Flistad, Skövde kommun	SE
+Länsmansgården	o	58.5707	11.3640	Kville, Tanums kommun	SE
+Länsmansgården	o	58.8651	14.2137	Hova, Gullspångs kommun	SE
+Länsmansgården	o	59.0195	16.0111	Västra Vingåker, Vingåkers kommun	SE
+Länsmansgården	o	59.1908	15.5280	Stora Mellösa, Örebro kommun	SE
+Länsmansgården	o	59.5183	11.9469	Holmedal, Årjängs kommun	SE
+Länsmansgården	o	59.8193	18.8947	Vätö, Norrtälje kommun	SE
+Länsmansgården	o	59.8563	18.7580	Roslags-Bro, Norrtälje kommun	SE
+Länsmansgården	o	59.8654	13.1361	Sunne kommun	SE
+Länsmansgården	o	60.1589	16.8027	Nora, Heby kommun	SE
+Länsmansgården	o	60.4393	13.2391	Norra Ny, Torsby kommun	SE
+Länsmanshus	o	55.9180	13.2474	Torrlösa, Svalövs kommun	SE
+Länsmanshöjden	o	59.8971	13.8515	Sunnemo, Hagfors kommun	SE
+Länsmansmöllan	o	55.9587	13.4919	Höör, Höörs kommun	SE
+Länsmanstorp	o	58.6269	14.9780	Västra Ny, Motala kommun	SE
+Länstersjö	o	62.5667	14.9833	Ånge kommun	SE
+Länstersjön	o	62.5728	15.0005	Haverö, Ånge kommun	SE
+Länsterån	o	62.4606	14.9626	Haverö, Ånge kommun	SE
+Länsängen	o	60.5166	13.1061	Norra Ny, Torsby kommun	SE
+Länsö	o	60.3441	18.1678	Forsmark, Östhammars kommun	SE
+Lånsbol	o	59.1211	12.6817	Mo, Åmåls kommun	SE
+Lånsta	o	59.8299	16.5352	Kila, Sala kommun	SE
+Lånstorp	o	58.6061	12.5417	Bolstad, Melleruds kommun	SE
+Yttre Lansjärv	o	66.5947	22.2404	Överkalix kommun	SE
+Lansor	o	63.1132	21.8748	Vaasa, Österbotten	FI
+Länsi-Aure	o	61.9800	23.3695	Tampere, Birkaland	FI
+Länsi-Kalmari	o	62.7928	24.9509	Saarijärvi-Viitasaari, Mellersta Finland	FI
+Länsi-Laukkala	o	63.3927	26.4870	Ylä-Savo, Landskapet Norra Savolax	FI
+Länsi-Saamainen	o	62.6366	27.8197	Varkaus, Landskapet Norra Savolax	FI
+Länsi-Säkylä	o	61.0815	22.2373	Satakunta	FI
+Länsi-Säviä	o	63.2154	26.5190	Ylä-Savo, Landskapet Norra Savolax	FI
+Länsi-Teisko	o	61.7497	23.7000	Tampere, Birkaland	FI
+Länsi-Vuokko	o	63.4031	29.0704	Joensuu, Norra Karelen	FI
+Länsikallio	o	62.3167	22.9000	Seinäjoki, Södra Österbotten	FI
+Länsikoski	o	65.9321	24.6937	Kemi-Tornio, Lappland	FI
+Länsikylä	o	60.5279	27.4550	Kotka-Hamina, Kymmenedalen	FI
+Länsikylä	o	62.8505	23.7711	Järviseutu, Södra Österbotten	FI
+Länsikylä	o	62.9101	22.8433	Seinäjoki, Södra Österbotten	FI
+Länsimäki	o	60.3321	21.9825	Turku, Egentliga Finland	FI
+Länsiperä	o	62.2270	22.4834	Suupohja, Södra Österbotten	FI
+Länsipää	o	61.1333	23.0000	Lounais-Pirkanmaa, Birkaland	FI
+Länsipää	o	66.0727	24.1459	Kemi-Tornio, Lappland	FI
+Länsiranta	o	62.3983	25.6092	Jyväskylä, Mellersta Finland	FI
+Länsiranta	o	62.8052	23.4594	Kuusiokunnat, Södra Österbotten	FI
+Länsiranta	o	64.4164	27.4189	Kajaani, Kajanaland	FI
+Länsiranta	o	64.5405	27.1276	Norra Österbotten	FI
+Länsiranta	o	65.2474	27.2532	Oulunkaari, Norra Österbotten	FI
+Länsiranta	o	67.4036	26.1439	Pohjois-Lappi, Lappland	FI
+Länsirinne	o	60.5562	26.9694	Kotka-Hamina, Kymmenedalen	FI
+Västerby	o	60.5081	26.6704	Kotka-Hamina, Kymmenedalen	FI		Länsikylä
+Västerby	o	60.5102	21.4267	Vakka-Suomi, Egentliga Finland	FI		Länsikylä
+Västersundom	o	60.2542	25.1472	Helsinki sub-region, Nyland	FI		Länsisalmi
+Lansoviken	v	60.2352	13.8891	Malung, Malung-Sälens kommun	SE
+Länsan	v	58.3848	12.3316	Vänersborg, Vänersborgs kommun	SE
+Länsan	v	59.0954	11.2616	Hogdal, Strömstads kommun	SE
+Länsisalmi	v	65.7927	23.7916	Nedertorneå, Haparanda kommun	SE
+Länsmanshålet	v	58.4745	11.2734	Svenneby, Tanums kommun	SE
+Länsmanssundet	v	57.6844	16.0916	Frödinge, Vimmerby kommun	SE
+Länsmanssundet	v	58.8601	15.9361	Skedevi, Finspångs kommun	SE
+Länsmansviken	v	57.1541	15.1278	Nottebäck, Uppvidinge kommun	SE
+Länsmansviken	v	57.3080	13.8145	Kulltorp, Gnosjö kommun	SE
+Länsmansviken	v	58.9471	17.1829	Ludgo, Nyköpings kommun	SE
+Länsmansviken	v	59.3756	12.3959	Sillerud, Årjängs kommun	SE
+Länsmansviken	v	59.4069	18.3717	Vaxholm, Vaxholms kommun	SE
+Länsmansviken	v	59.5698	11.9606	Holmedal, Årjängs kommun	SE
+Länsmansviken	v	62.8907	18.2945	Nordingrå, Kramfors kommun	SE
+Länsmansviken	v	63.6802	18.3992	Björna, Örnsköldsviks kommun	SE
+Länsmansviken	v	65.7478	23.1397	Nederkalix, Kalix kommun	SE
+Länsråviken	v	62.1652	17.0942	Attmar, Sundsvalls kommun	SE
+Länssundet	v	59.5120	12.4422	Glava, Arvika kommun	SE
+Länsterdammsillret	v	62.5255	14.9809	Haverö, Ånge kommun	SE
+Länsösundet	v	60.2283	18.4385	Harg, Östhammars kommun	SE
+Lånskarsviken	v	59.2512	14.0064	Varnum, Kristinehamns kommun	SE
+Västra Länsviken	v	60.3280	13.7926	Malung, Malung-Sälens kommun	SE
+Östra Länsviken	v	60.3240	13.7921	Malung, Malung-Sälens kommun	SE

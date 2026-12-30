@@ -1,0 +1,75 @@
+Norrfjärden	T	65.4174	21.4819	Piteå kommun	SE	1562
+Inre Norrfjärden	s	60.4906	18.4150	Gräsö, Östhammars kommun	SE
+Norrfjärden	s	59.4229	18.9184	Möja, Värmdö kommun	SE
+Norrfjärden	s	59.4718	16.8876	Fogdö, Strängnäs kommun	SE
+Norrfjärden	s	59.5881	18.7489	Blidö, Norrtälje kommun	SE
+Norrfjärden	s	59.6465	18.9949	Blidö, Norrtälje kommun	SE
+Norrfjärden	s	59.8601	19.0866	Björkö-Arholma, Norrtälje kommun	SE
+Norrfjärden	s	60.2891	18.5120	Börstil, Östhammars kommun	SE
+Norrfjärden	s	60.4420	18.4396	Gräsö, Östhammars kommun	SE
+Norrfjärden	s	61.3138	17.1362	Söderhamn, Söderhamns kommun	SE
+Norrfjärden	s	62.4067	17.2295	Selånger, Sundsvalls kommun	SE
+Norrfjärden	s	63.0421	18.4240	Vibyggerå, Kramfors kommun	SE
+Norrfjärden	s	64.6320	21.2232	Bureå, Skellefteå kommun	SE
+Norrfladen	s	59.2092	18.8477	Nämdö, Värmdö kommun	SE
+Norrflärken	s	62.8472	17.9664	Nora, Kramfors kommun	SE
+Norrforsen	a	65.8564	22.2799	Råneå, Luleå kommun	SE
+Norrforsidan	a	63.8816	20.0335	Umeå kommun	SE
+Norrfäbodtjärnen	s	60.9316	16.9616	Hamrånge, Gävle kommun	SE
+Norrfjällträsk	s	60.1354	23.4348	Nyland	FI
+Norrfjärden	s	63.6129	22.5228	Jakobstadsregionen, Österbotten	FI
+Norrflagan	s	63.7879	22.9541	Kokkola, Mellersta Österbotten	FI
+Norrfall	o	59.7823	15.0321	Ljusnarsberg, Ljusnarsbergs kommun	SE
+Norrfallet	o	58.5739	15.6992	Vånga, Norrköpings kommun	SE
+Norrfennsta	o	59.4083	16.2181	Torpa, Kungsörs kommun	SE
+Norrfinnbo	o	60.4861	17.8507	Hållnäs, Tierps kommun	SE
+Norrfjolsta	o	62.2830	17.0693	Sundsvalls kommun	SE
+Norrfjäll	o	60.0460	18.7773	Väddö, Norrtälje kommun	SE
+Norrfjärden	o	62.0638	17.4648	Gnarp, Nordanstigs kommun	SE
+Norrfjärden	o	63.8635	20.7387	Bygdeå, Robertsfors kommun	SE
+Norrfly	o	61.2593	16.5335	Hanebo, Bollnäs kommun	SE
+Norrflärke	o	63.5096	18.0387	Anundsjö, Örnsköldsviks kommun	SE
+Norrfors	o	63.7607	19.0055	Nordmaling, Nordmalings kommun	SE
+Norrfors	o	63.8901	20.0618	Umeå kommun	SE
+Norrfors	o	64.2331	19.3531	Degerfors, Vindelns kommun	SE
+Norrfors	o	64.2426	18.2676	Fredrika, Åsele kommun	SE
+Norrfors	o	64.2882	20.6200	Bygdeå, Robertsfors kommun	SE
+Norrfors	o	64.4788	18.2051	Lycksele kommun	SE
+Norrfors	o	65.1431	20.9662	Byske, Skellefteå kommun	SE
+Norrfäboden	o	60.7452	16.3314	Svärdsjö, Falu kommun	SE
+Norrfällan	o	58.1974	15.2338	Åsbo, Boxholms kommun	SE
+Norrfällsviken	o	62.9762	18.5260	Nordingrå, Kramfors kommun	SE
+Norrfjärden	o	63.2441	21.8649	Vaasa, Österbotten	FI
+Norrfjorden	v	62.6726	15.8260	Borgsjö, Ånge kommun	SE
+Norrfjärden	v	59.1226	18.6208	Nämdö, Värmdö kommun	SE
+Norrfjärden	v	59.4257	18.9293	Möja, Värmdö kommun	SE
+Norrfjärden	v	59.4753	16.9032	Fogdö, Strängnäs kommun	SE
+Norrfjärden	v	59.5887	18.7576	Blidö, Norrtälje kommun	SE
+Norrfjärden	v	59.6534	18.7950	Länna, Norrtälje kommun	SE
+Norrfjärden	v	59.6545	18.9728	Blidö, Norrtälje kommun	SE
+Norrfjärden	v	59.6879	18.8516	Frötuna, Norrtälje kommun	SE
+Norrfjärden	v	59.8633	19.0940	Björkö-Arholma, Norrtälje kommun	SE
+Norrfjärden	v	60.1296	18.6795	Häverö, Norrtälje kommun	SE
+Norrfjärden	v	60.1979	18.7113	Singö, Norrtälje kommun	SE
+Norrfjärden	v	60.4932	18.4327	Gräsö, Östhammars kommun	SE
+Norrfjärden	v	61.0493	17.1529	Hamrånge, Gävle kommun	SE
+Norrfjärden	v	61.1566	17.1561	Söderala, Söderhamns kommun	SE
+Norrfjärden	v	61.3112	17.1525	Söderhamn, Söderhamns kommun	SE
+Norrfjärden	v	61.4353	17.1711	Enånger, Hudiksvalls kommun	SE
+Norrfjärden	v	61.9534	17.3568	Jättendal, Nordanstigs kommun	SE
+Norrfjärden	v	61.9923	17.4003	Jättendal, Nordanstigs kommun	SE
+Norrfjärden	v	62.0633	17.4498	Gnarp, Nordanstigs kommun	SE
+Norrfjärden	v	63.0492	18.4139	Vibyggerå, Kramfors kommun	SE
+Norrfjärden	v	63.0592	18.3666	Vibyggerå, Kramfors kommun	SE
+Norrfjärden	v	63.8600	20.7489	Bygdeå, Robertsfors kommun	SE
+Norrfjärden	v	65.8219	23.3591	Nederkalix, Kalix kommun	SE
+Norrfladen	v	59.3723	18.6921	Djurö, Värmdö kommun	SE
+Norrfladen	v	59.4263	19.3427	Blidö, Norrtälje kommun	SE
+Norrfladen	v	59.5113	18.8418	Ljusterö, Österåkers kommun	SE
+Norrfladen	v	59.5944	18.8419	Blidö, Norrtälje kommun	SE
+Norrfladen	v	59.6951	19.1484	Rådmansö, Norrtälje kommun	SE
+Norrfladen	v	59.8107	19.1275	Björkö-Arholma, Norrtälje kommun	SE
+Norrfladen	v	59.8548	19.0324	Björkö-Arholma, Norrtälje kommun	SE
+Norrflagen	v	58.3784	16.9170	Sankt Anna, Söderköpings kommun	SE
+Norrforsen	v	63.8779	20.0253	Umeå kommun	SE
+Norrfällsviken	v	62.9668	18.5219	Nordingrå, Kramfors kommun	SE

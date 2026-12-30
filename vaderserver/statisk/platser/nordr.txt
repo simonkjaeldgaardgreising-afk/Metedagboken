@@ -1,0 +1,521 @@
+Nordrach	T	48.4000	8.0833	Baden-Württemberg	DE	2027
+Norðragøta	T	62.2007	-6.7419	Eysturoy	FO	668
+Nordre Hålsjö	s	57.5219	12.2774	Fjärås, Kungsbacka kommun	SE
+Nordre Svansjön	s	57.1996	13.0995	Kalv, Svenljunga kommun	SE
+Nordre Toften	s	58.7582	14.6667	Tived, Laxå kommun	SE
+Nordre Vallstjärnen	s	60.4386	13.9263	Äppelbo, Vansbro kommun	SE
+Nordre älv	a	57.8070	11.8672	Säve, Göteborgs kommun	SE
+Nordre älv	a	57.8117	11.8690	Harestad, Kungälvs kommun	SE
+Nordre älvs fjord	s	57.7672	11.7315	Björlanda, Göteborgs kommun	SE
+Nordresjö	s	57.1655	12.7240	Ullared, Falkenbergs kommun	SE
+Nordresjön	s	57.2181	12.7170	Fagered, Falkenbergs kommun	SE
+Nördraningsbäcken	a	64.5317	19.1313	Degerfors, Vindelns kommun	SE
+Nördraningstjärnarna	s	64.5356	19.0816	Degerfors, Vindelns kommun	SE
+Nördraningstjärnarna	s	64.5358	19.1255	Degerfors, Vindelns kommun	SE
+Nördre Lemmsjön	s	61.6779	12.8968	Särna, Älvdalens kommun	SE
+Nördre Långsjön	s	61.7394	12.4859	Särna, Älvdalens kommun	SE
+Nördre Trollsjön	s	61.6833	12.7632	Särna, Älvdalens kommun	SE
+Nördre Vägsjön	s	61.7271	12.7755	Särna, Älvdalens kommun	SE
+Nördroddbäcken	a	65.0449	19.1149	Norsjö kommun	SE
+Nordra Albutjørna	s	58.4479	6.2090	Eigersund, Rogaland fylke	NO
+Nordra Kreppetjørna	s	59.3933	5.6481	Tysvær, Rogaland fylke	NO
+Nordra Krokavatnet	s	58.4973	5.8127	Hå, Rogaland fylke	NO
+Nordra Sundstjørna	s	60.2369	5.1253	Øygarden, Vestland fylke	NO
+Nordra Tjørna	s	60.7523	5.3530	Masfjorden, Vestland fylke	NO
+Nordra Tyta	s	60.4408	4.9749	Øygarden, Vestland fylke	NO
+Nordra Vardafjellstjørna	s	59.8328	5.2131	Bømlo, Vestland fylke	NO
+Nordrach	a	48.3438	8.0542	Baden-Württemberg	DE
+Nordradde	a	52.7107	7.2851	Niedersachsen	DE
+Nordratjørni	s	58.6398	6.1521	Bjerkreim, Rogaland fylke	NO
+Nordravatnet	s	60.3332	5.1802	Øygarden, Vestland fylke	NO
+Nordravatnet	s	60.3584	5.0669	Øygarden, Vestland fylke	NO
+Nordravatnet	s	60.5931	5.8080	Vaksdal, Vestland fylke	NO
+Nordravatnet	s	60.6548	5.6276	Osterøy, Vestland fylke	NO
+Nordravatnet	s	60.7172	5.2964	Alver, Vestland fylke	NO
+Nordre  Bjorbekken	a	58.6947	7.9908	Froland, Agder fylke	NO
+Nordre  Sandvatn	s	61.2182	5.3817	Hyllestad, Vestland fylke	NO
+Nordre - Botnatjørna	s	61.2799	5.1774	Fjaler, Vestland fylke	NO
+Nordre - Sellitjønna	s	64.1811	10.9160	Namsos, Trøndelag fylke	NO
+Nordre Abbortjern	s	59.2583	11.6079	Aremark, Østfold fylke	NO
+Nordre Anderstjern	s	60.1226	10.7233	Nittedal, Akershus fylke	NO
+Nordre Andfjelltjønna	s	66.4075	15.2981	Nordland fylke	NO
+Nordre Annetjernet	s	60.4360	9.9285	Ringerike, Buskerud	NO
+Nordre Askevann	s	59.3106	11.4993	Rakkestad, Østfold fylke	NO
+Nordre Auretjenn	s	60.5614	10.1554	Søndre Land, Innlandet fylke	NO
+Nordre Auretjern	s	59.6482	11.6377	Marker, Østfold fylke	NO
+Nordre Austeheibekken	a	58.8520	7.5330	Åseral, Agder fylke	NO
+Nordre Baksjøen	s	60.5040	12.5912	Grue, Innlandet fylke	NO
+Nordre Barlindtjern	s	59.1562	9.2877	Skien, Telemark fylke	NO
+Nordre Bekken	a	61.5263	12.5185	Trysil, Innlandet fylke	NO
+Nordre Bergtjern	s	59.3251	11.6430	Aremark, Østfold fylke	NO
+Nordre Billingen	s	60.0600	12.2700	Eidskog, Innlandet fylke	NO
+Nordre Bjøllåvatnet	s	66.8268	15.0428	Saltdal, Nordland fylke	NO
+Nordre Bjørnbekken	a	60.6180	11.3926	Stange, Innlandet fylke	NO
+Nordre Bjørndalsvatna	s	64.3080	10.5812	Osen, Trøndelag fylke	NO
+Nordre Bjørnselva	a	60.3888	5.4240	Bergen, Vestland fylke	NO
+Nordre Bjørsjøen	s	60.4988	12.2649	Grue, Innlandet fylke	NO
+Nordre Bjørtjennet	s	60.3268	11.4967	Nord-Odal, Innlandet fylke	NO
+Nordre Bjørtjørna	s	64.8651	12.3649	Høylandet, Trøndelag fylke	NO
+Nordre Blakstjønn	s	58.2199	7.6871	Lindesnes, Agder fylke	NO
+Nordre Bleiketjenn	s	59.6749	11.6808	Aurskog-Høland, Akershus fylke	NO
+Nordre Blekketjern	s	61.2436	10.3612	Lillehammer, Innlandet fylke	NO
+Nordre Blekktjernet	s	60.7295	10.4643	Søndre Land, Innlandet fylke	NO
+Nordre Blekua	a	61.4488	11.8812	Trysil, Innlandet fylke	NO
+Nordre Blekugrena	a	61.5136	11.8057	Trysil, Innlandet fylke	NO
+Nordre Blytjern	s	59.3145	11.4301	Rakkestad, Østfold fylke	NO
+Nordre Blæsterbekken	a	61.6080	11.0601	Stor-Elvdal, Innlandet fylke	NO
+Nordre Boksjø	s	59.0614	11.6695	Halden, Østfold fylke	NO
+Nordre Brannsbekken	a	60.1075	8.8329	Tinn, Telemark fylke	NO
+Nordre Brekkevatnet	s	59.2726	5.2593	Karmøy, Rogaland fylke	NO
+Nordre Brennevinstjønna	s	66.3708	14.5090	Rana, Nordland fylke	NO
+Nordre Brenntjennet	s	60.3218	11.8660	Sør-Odal, Innlandet fylke	NO
+Nordre Brutjern	s	59.4853	11.7175	Marker, Østfold fylke	NO
+Nordre Bukketjernet	s	60.5240	9.9082	Ringerike, Buskerud	NO
+Nordre Bustein	s	59.5002	11.4704	Indre Østfold, Østfold fylke	NO
+Nordre Busterødtjern	s	59.1838	11.7567	Aremark, Østfold fylke	NO
+Nordre Butjern	s	59.5111	11.7078	Marker, Østfold fylke	NO
+Nordre Bågåtjernet	s	60.3519	9.8915	Ringerike, Buskerud	NO
+Nordre Båsvann	s	59.6319	10.3410	Drammen, Buskerud	NO
+Nordre Bølsjøen	s	60.8496	12.0944	Våler, Innlandet fylke	NO
+Nordre Bøsætertjønn	s	61.3337	10.7331	Øyer, Innlandet fylke	NO
+Nordre Bøvre	a	62.3145	8.1795	Rauma, Møre og Romsdal	NO
+Nordre Dalavatnet	s	60.6188	10.1296	Søndre Land, Innlandet fylke	NO
+Nordre Damtjern	s	59.5007	11.5419	Marker, Østfold fylke	NO
+Nordre Damtjern	s	59.9505	9.4090	Rollag, Buskerud	NO
+Nordre Damtjern	s	60.2650	10.2145	Ringerike, Buskerud	NO
+Nordre Damtjern	s	60.8248	8.6918	Hemsedal, Buskerud	NO
+Nordre Damtjønn	s	59.7817	9.3530	Notodden, Telemark fylke	NO
+Nordre Damvatn	s	59.4973	9.4390	Midt-Telemark, Telemark fylke	NO
+Nordre Djupa	a	61.1799	11.0765	Åmot, Innlandet fylke	NO
+Nordre Djupdalstjernet	s	60.1529	10.6979	Lunner, Akershus fylke	NO
+Nordre Djupskorgrena	a	61.5590	11.8819	Trysil, Innlandet fylke	NO
+Nordre Dyretjern	s	60.6861	9.1156	Gol, Buskerud	NO
+Nordre Dyrskardvatna	s	59.8338	6.5943	Ullensvang, Vestland fylke	NO
+Nordre Dyvel	s	59.1967	11.6523	Aremark, Østfold fylke	NO
+Nordre Dølpbekken	a	61.5825	12.1636	Trysil, Innlandet fylke	NO
+Nordre Eidskogvatnet	s	60.7447	5.6158	Alver, Vestland fylke	NO
+Nordre Elgtjenn	s	59.2972	9.4309	Skien, Telemark fylke	NO
+Nordre Elgtjern	s	59.1975	11.7740	Aremark, Østfold fylke	NO
+Nordre Enertjern	s	59.0942	11.6868	Aremark, Østfold fylke	NO
+Nordre Ertevannet	s	59.5075	11.4408	Indre Østfold, Østfold fylke	NO
+Nordre Fagerbakktjørna	s	60.4803	5.1129	Askøy, Vestland fylke	NO
+Nordre Fallstjenn	s	59.6812	11.6971	Aurskog-Høland, Akershus fylke	NO
+Nordre Finndalstjønnæ	s	58.8750	7.4554	Åseral, Agder fylke	NO
+Nordre Finnvikelva	a	69.7333	18.9667	Tromsø, Troms fylke	NO
+Nordre Fisketjernan	s	60.5692	8.8809	Nesbyen, Buskerud	NO
+Nordre Fisketjønnan	s	59.7127	8.2984	Seljord, Telemark fylke	NO
+Nordre Fjellbekken	a	60.4965	9.8775	Ringerike, Buskerud	NO
+Nordre Fjellsjøen	s	60.2368	10.7836	Lunner, Akershus fylke	NO
+Nordre Fjellvatnet	s	60.6067	9.3199	Nesbyen, Buskerud	NO
+Nordre Fladgongsvatnæ	s	58.8444	7.5565	Åseral, Agder fylke	NO
+Nordre Flatnertjernet	s	60.1738	10.8878	Nannestad, Akershus fylke	NO
+Nordre Flinttjern	s	60.0458	11.6168	Nes, Akershus fylke	NO
+Nordre Flovollbekken	a	62.5376	11.0017	Os, Innlandet fylke	NO
+Nordre Flåtjern	s	60.4188	9.9467	Ringerike, Buskerud	NO
+Nordre Fossetertjern	s	59.6348	10.2828	Holmestrand, Vestfold fylke	NO
+Nordre Fosstjern	s	59.7941	11.3681	Aurskog-Høland, Akershus fylke	NO
+Nordre Fuglsjøen	s	61.3469	12.2652	Trysil, Innlandet fylke	NO
+Nordre Furenesvatnet	s	61.1497	5.0577	Solund, Vestland fylke	NO
+Nordre Geiteskalltjønn	s	60.0210	9.3388	Rollag, Buskerud	NO
+Nordre Glomsåtjønn	s	58.2373	7.4858	Lindesnes, Agder fylke	NO
+Nordre Gløvrevatnet	s	60.3577	5.4033	Bergen, Vestland fylke	NO
+Nordre Grasbekken	a	61.1415	11.5118	Åmot, Innlandet fylke	NO
+Nordre Grastjønn	s	59.3419	7.8517	Fyresdal, Telemark fylke	NO
+Nordre Gravdalstjenn	s	60.5622	10.2346	Søndre Land, Innlandet fylke	NO
+Nordre Gravtjenn	s	59.7765	11.3136	Lillestrøm, Akershus fylke	NO
+Nordre Grensetjern	s	69.6622	30.0980	Sør-Varanger, Finnmark fylke	NO
+Nordre Grindbekken	a	61.0611	11.3321	Åmot, Innlandet fylke	NO
+Nordre Grotjønn	s	66.3229	14.3763	Rana, Nordland fylke	NO
+Nordre Grunnevann	s	58.1773	7.7248	Kristiansand, Agder fylke	NO
+Nordre Grårova	a	60.5186	8.9085	Nesbyen, Buskerud	NO
+Nordre Grøndalstjernet	s	60.4816	9.2868	Nesbyen, Buskerud	NO
+Nordre Grønne	s	59.0877	11.6715	Halden, Østfold fylke	NO
+Nordre Gulsjøen	s	60.5324	10.5189	Gran, Innlandet fylke	NO
+Nordre Gutormelva	a	70.8005	27.8203	Gamvik, Finnmark fylke	NO
+Nordre Gårdsåstjønna	s	63.7547	10.7309	Indre Fosen, Trøndelag fylke	NO
+Nordre Gåstjenn	s	60.9659	10.1904	Gjøvik, Innlandet fylke	NO
+Nordre Hagetjern	s	59.2467	11.5753	Aremark, Østfold fylke	NO
+Nordre Halsatjørni	s	60.9954	8.0640	Lærdal, Vestland fylke	NO
+Nordre Halsnestjønna	s	63.1592	8.0889	Aure, Møre og Romsdal	NO
+Nordre Halstjern	s	59.8742	11.3539	Aurskog-Høland, Akershus fylke	NO
+Nordre Halstjønna	s	62.4218	10.4117	Tynset, Innlandet fylke	NO
+Nordre Harrbekken	a	61.5699	12.0929	Trysil, Innlandet fylke	NO
+Nordre Hattlibekken	a	61.8694	10.3526	Stor-Elvdal, Innlandet fylke	NO
+Nordre Haugetjern	s	59.6290	11.4695	Indre Østfold, Østfold fylke	NO
+Nordre Haukåa	a	61.9215	11.1310	Rendalen, Innlandet fylke	NO
+Nordre Heggelivann	s	60.0912	10.4615	Ringerike, Buskerud	NO
+Nordre Heievolbekken	a	61.4242	10.8870	Stor-Elvdal, Innlandet fylke	NO
+Nordre Heivann	s	59.2768	9.9982	Larvik, Vestfold fylke	NO
+Nordre Hellingstjennet	s	59.7615	11.8477	Aurskog-Høland, Akershus fylke	NO
+Nordre Hellumsetervann	s	59.6316	10.3506	Drammen, Buskerud	NO
+Nordre Hemtjønna	s	61.6531	12.1536	Engerdal, Innlandet fylke	NO
+Nordre Hestetjørni	s	60.5637	8.5629	Ål, Buskerud	NO
+Nordre Holsjø	s	60.4222	11.3549	Eidsvoll, Akershus fylke	NO
+Nordre Holtstjenn	s	58.6133	8.8625	Tvedestrand, Agder fylke	NO
+Nordre Honningen	s	59.4766	11.4306	Rakkestad, Østfold fylke	NO
+Nordre Hornfisktjenn	s	59.7602	11.8985	Aurskog-Høland, Akershus fylke	NO
+Nordre Hovdevatn	s	60.7384	10.0302	Nordre Land, Innlandet fylke	NO
+Nordre Hovdevatnet	s	61.6918	4.8755	Kinn, Vestland fylke	NO
+Nordre Huldertjenn	s	59.7614	11.3390	Lillestrøm, Akershus fylke	NO
+Nordre Huldertjern	s	60.5678	11.4492	Stange, Innlandet fylke	NO
+Nordre Hvitsandbekken	a	60.6257	11.4561	Stange, Innlandet fylke	NO
+Nordre Hyrjon	a	62.2036	8.4561	Lesja, Innlandet fylke	NO
+Nordre Håkalibekken	a	66.0513	13.7329	Hemnes, Nordland fylke	NO
+Nordre Hånådalsvatnet	s	62.2241	7.7511	Rauma, Møre og Romsdal	NO
+Nordre Håsjøen	s	61.0817	11.9850	Trysil, Innlandet fylke	NO
+Nordre Hærsjøen	s	60.1143	12.3735	Kongsvinger, Innlandet fylke	NO
+Nordre Høgkolltjern	s	59.8397	11.0357	Rælingen, Akershus fylke	NO
+Nordre Høltjern	s	59.8819	11.6631	Aurskog-Høland, Akershus fylke	NO
+Nordre Høykleivtjern	s	59.0736	11.7397	Aremark, Østfold fylke	NO
+Nordre Isglupen	s	62.4342	7.7649	Rauma, Møre og Romsdal	NO
+Nordre Israelstjønna	s	61.2532	12.5166	Trysil, Innlandet fylke	NO
+Nordre Istjenn	s	60.2805	9.3881	Sigdal, Buskerud	NO
+Nordre Jernbubekken	a	60.3925	8.8900	Nore og Uvdal, Buskerud	NO
+Nordre Jernbutjørni	s	60.3912	8.8998	Nore og Uvdal, Buskerud	NO
+Nordre Jonsvannet	s	59.4864	11.5920	Marker, Østfold fylke	NO
+Nordre Jøtnefotvatn	s	58.6809	7.5625	Evje og Hornnes, Agder fylke	NO
+Nordre Kabberudtjennet	a	60.1507	12.1120	Kongsvinger, Innlandet fylke	NO
+Nordre Kalvetjønn	s	58.1856	7.6427	Lindesnes, Agder fylke	NO
+Nordre Kalvsvatnet	s	60.7088	5.0710	Alver, Vestland fylke	NO
+Nordre Keikslitjønnet	s	61.3232	10.5256	Øyer, Innlandet fylke	NO
+Nordre Kisviktjennet	s	59.9342	11.8640	Eidskog, Innlandet fylke	NO
+Nordre Kjeldeelvvatna	s	66.6567	15.0274	Rana, Nordland fylke	NO
+Nordre Kjeldeelvvatna	s	66.6569	15.0265	Nordland fylke	NO
+Nordre Kjelen	s	59.4873	11.5009	Indre Østfold, Østfold fylke	NO
+Nordre Kjerrmåsatjern	s	59.8226	10.9860	Enebakk, Akershus fylke	NO
+Nordre Klovningvatnet	s	59.3795	5.4817	Tysvær, Rogaland fylke	NO
+Nordre Kløftvatnet	s	70.6894	29.2410	Berlevåg kommune, Finnmark fylke	NO
+Nordre Kløvtjenn	s	59.6960	11.8744	Aurskog-Høland, Akershus fylke	NO
+Nordre Knappvatnet	s	60.5249	9.9361	Ringerike, Buskerud	NO
+Nordre Knaustjønna	s	62.2958	10.9120	Tynset, Innlandet fylke	NO
+Nordre Knutsetertjern	s	60.6122	10.0425	Ringerike, Buskerud	NO
+Nordre Kroketbekken	a	62.0797	11.4898	Rendalen, Innlandet fylke	NO
+Nordre Krokevatn	s	58.8033	7.5971	Åseral, Agder fylke	NO
+Nordre Kroktjern	s	60.4148	10.1093	Ringerike, Buskerud	NO
+Nordre Krokvann	s	59.2506	11.5781	Aremark, Østfold fylke	NO
+Nordre Krokvatn	s	59.9923	9.0163	Rollag, Buskerud	NO
+Nordre Kråketjørni	s	60.2959	9.0706	Nore og Uvdal, Buskerud	NO
+Nordre Kråktjernet	s	61.0754	11.0573	Ringsaker, Innlandet fylke	NO
+Nordre Kuletjenn	s	59.7698	11.8906	Aurskog-Høland, Akershus fylke	NO
+Nordre Kvennbekken	a	61.6615	11.1776	Rendalen, Innlandet fylke	NO
+Nordre Kvennbekken	a	61.9700	10.0367	Folldal, Innlandet fylke	NO
+Nordre Kyttjern	s	59.8401	11.0186	Lørenskog, Akershus fylke	NO
+Nordre Kølabonntjern	s	59.4776	11.4479	Rakkestad, Østfold fylke	NO
+Nordre Landøyelva	a	69.3545	18.0120	Senja, Troms fylke	NO
+Nordre Langetjern	s	60.6702	9.1112	Gol, Buskerud	NO
+Nordre Langsjø	s	60.0586	9.9207	Modum, Buskerud	NO
+Nordre Langtjønna	s	61.1718	12.5427	Trysil, Innlandet fylke	NO
+Nordre Langtjønna	s	63.6045	10.3338	Indre Fosen, Trøndelag fylke	NO
+Nordre Langtjørn	s	58.4105	6.1158	Eigersund, Rogaland fylke	NO
+Nordre Larsbergelva	a	69.4324	20.3655	Storfjord, Troms fylke	NO
+Nordre Lasbekken	a	62.5050	10.3686	Tynset, Innlandet fylke	NO
+Nordre Leiktjern	s	60.3062	10.0596	Ringerike, Buskerud	NO
+Nordre Liartjørni	s	60.2861	9.0386	Nore og Uvdal, Buskerud	NO
+Nordre Libekken	a	61.6020	11.3711	Rendalen, Innlandet fylke	NO
+Nordre Linddalstjønn	s	58.1127	7.9239	Kristiansand, Agder fylke	NO
+Nordre Litjåa	a	62.2400	11.7168	Os, Innlandet fylke	NO
+Nordre Litlheilsbekken	a	65.1615	12.1339	Bindal, Nordland fylke	NO
+Nordre Lomtjennet	s	60.3918	12.4575	Grue, Innlandet fylke	NO
+Nordre Lomtjønna	s	61.1206	11.9125	Trysil, Innlandet fylke	NO
+Nordre Lomvatnet	s	66.7984	14.9728	Beiarn, Nordland fylke	NO
+Nordre Lontjenn	s	58.7475	8.7111	Vegårshei, Agder fylke	NO
+Nordre Loppetjern	s	60.3952	10.1237	Ringerike, Buskerud	NO
+Nordre Lømyrtjernet	s	60.8812	12.1061	Våler, Innlandet fylke	NO
+Nordre Løynfisktjønn	s	59.5091	9.4273	Midt-Telemark, Telemark fylke	NO
+Nordre Løysingvatnet	s	61.9859	5.7422	Volda, Møre og Romsdal	NO
+Nordre Malerødtjønn	s	59.0863	9.9348	Larvik, Vestfold fylke	NO
+Nordre Matbrønn	s	60.1395	11.8963	Sør-Odal, Innlandet fylke	NO
+Nordre Merratjern	s	59.8736	11.0590	Rælingen, Akershus fylke	NO
+Nordre Midtvatn	s	60.8590	10.1319	Nordre Land, Innlandet fylke	NO
+Nordre Mien	s	60.4737	5.0749	Askøy, Vestland fylke	NO
+Nordre Mjågesundvatn	s	59.4952	9.4418	Midt-Telemark, Telemark fylke	NO
+Nordre Mjøvatnet	s	60.6398	11.5426	Stange, Innlandet fylke	NO
+Nordre Mobekk	a	58.6533	7.4617	Åseral, Agder fylke	NO
+Nordre Morttjern	s	59.2473	11.2878	Sarpsborg, Østfold fylke	NO
+Nordre Morttjern	s	59.5851	11.6499	Marker, Østfold fylke	NO
+Nordre Mosevatnet	s	60.2291	12.5179	Kongsvinger, Innlandet fylke	NO
+Nordre Murua	a	61.6833	9.1833	Sel, Innlandet fylke	NO
+Nordre Nessetertjern	s	59.8581	11.0526	Rælingen, Akershus fylke	NO
+Nordre Nipetjenn	s	59.7182	11.7035	Aurskog-Høland, Akershus fylke	NO
+Nordre Nysætertjennet	s	60.0675	11.9539	Eidskog, Innlandet fylke	NO
+Nordre Oddevatnet	s	60.5964	9.3466	Nesbyen, Buskerud	NO
+Nordre Oppedalsvatn	s	61.9672	5.1018	Kinn, Vestland fylke	NO
+Nordre Opptjern	s	60.1460	11.5815	Nes, Akershus fylke	NO
+Nordre Osa	a	61.3000	11.7667	Åmot, Innlandet fylke	NO
+Nordre Osdalssjøen	s	61.6535	11.6721	Rendalen, Innlandet fylke	NO
+Nordre Poddetjørn	s	59.0198	7.4067	Valle, Agder fylke	NO
+Nordre Porstjenn	s	59.6721	11.8749	Aurskog-Høland, Akershus fylke	NO
+Nordre Posttjern	s	59.5222	11.5480	Marker, Østfold fylke	NO
+Nordre Pottjønn	s	58.1921	7.6385	Lindesnes, Agder fylke	NO
+Nordre Putt	s	59.9767	10.8180	Oslo	NO
+Nordre Putten	s	60.3820	9.8848	Ringerike, Buskerud	NO
+Nordre Puttjern	s	59.9203	10.8917	Oslo	NO
+Nordre Rafjelltjennet	s	60.3290	12.1354	Kongsvinger, Innlandet fylke	NO
+Nordre Rantetjern	s	60.4405	9.0790	Nesbyen, Buskerud	NO
+Nordre Raumyrtjenn	s	59.1145	9.2558	Drangedal, Telemark fylke	NO
+Nordre Reinvatn	s	69.7469	19.2751	Tromsø, Troms fylke	NO
+Nordre Renna	a	59.6226	10.1728	Holmestrand, Vestfold fylke	NO
+Nordre Rinnåstjern	s	61.1615	10.2095	Lillehammer, Innlandet fylke	NO
+Nordre Risbutjønn	s	59.7521	8.5994	Hjartdal, Telemark fylke	NO
+Nordre Rokovann	s	59.5925	11.4918	Indre Østfold, Østfold fylke	NO
+Nordre Roligtjern	s	60.1930	10.8490	Nannestad, Akershus fylke	NO
+Nordre Rollsjø	s	63.8429	11.8062	Verdal, Trøndelag fylke	NO
+Nordre Ropartjønna	s	62.0915	10.9455	Tynset, Innlandet fylke	NO
+Nordre Rotetjørn	s	60.5360	8.5738	Ål, Buskerud	NO
+Nordre Rotetjørni	s	60.5058	8.5627	Ål, Buskerud	NO
+Nordre Rotjern	s	58.9577	11.5556	Halden, Østfold fylke	NO
+Nordre Rotjern	s	59.8594	11.6367	Aurskog-Høland, Akershus fylke	NO
+Nordre Rudstjønna	s	59.7263	9.3411	Notodden, Telemark fylke	NO
+Nordre Sandåa	a	61.4446	9.1746	Nord-Fron, Innlandet fylke	NO
+Nordre Serklandstjønn	s	59.2555	9.7366	Siljan, Telemark fylke	NO
+Nordre Seterputt	s	60.3302	10.2222	Ringerike, Buskerud	NO
+Nordre Setertjern	s	59.4345	11.6251	Marker, Østfold fylke	NO
+Nordre Setertjern	s	59.6466	11.6816	Marker, Østfold fylke	NO
+Nordre Settumstjernet	s	60.7282	9.8905	Sør-Aurdal, Innlandet fylke	NO
+Nordre Sjulerudbekken	a	59.6082	9.9522	Holmestrand, Vestfold fylke	NO
+Nordre Skarsholttjønn	s	59.2808	10.0945	Sandefjord, Vestfold fylke	NO
+Nordre Skjerhøltjønn	s	60.1786	7.7970	Nore og Uvdal, Buskerud	NO
+Nordre Skotjern	s	60.2350	10.7930	Nannestad, Akershus fylke	NO
+Nordre Skreddartjennet	s	60.1692	12.3323	Kongsvinger, Innlandet fylke	NO
+Nordre Skultjødn	s	58.5355	6.6243	Flekkefjord, Agder fylke	NO
+Nordre Skurevasstjønnane	s	59.5860	7.5951	Tokke, Telemark fylke	NO
+Nordre Skurvåstjern	s	59.8908	11.0424	Rælingen, Akershus fylke	NO
+Nordre Skådalsbekken	a	61.6057	10.6416	Ringebu, Innlandet fylke	NO
+Nordre Skåfonntjønni	s	59.7597	7.2648	Vinje, Telemark fylke	NO
+Nordre Skårsbekken	a	62.3807	10.5217	Tynset, Innlandet fylke	NO
+Nordre Slemsjøen	s	61.3941	11.6213	Åmot, Innlandet fylke	NO
+Nordre Slorenna	a	59.3509	8.0665	Fyresdal, Telemark fylke	NO
+Nordre Slottjørna	s	60.8964	4.9995	Gulen, Vestland fylke	NO
+Nordre Slurpene	s	60.1195	11.6594	Nes, Akershus fylke	NO
+Nordre Slåbekken	a	61.8723	10.1645	Stor-Elvdal, Innlandet fylke	NO
+Nordre Småsjøen	s	61.2356	12.7939	Trysil, Innlandet fylke	NO
+Nordre Småtjønna	s	65.5335	14.1283	Hattfjelldal, Nordland fylke	NO
+Nordre Småvann	s	59.9735	10.7954	Oslo	NO
+Nordre Småvatnet	s	63.2527	8.6404	Aure, Møre og Romsdal	NO
+Nordre Sollitjønna	s	61.8008	11.9238	Engerdal, Innlandet fylke	NO
+Nordre Stangebråttjernet	s	59.0906	11.7150	Aremark, Østfold fylke	NO
+Nordre Starrelva	a	60.7371	11.2760	Stange, Innlandet fylke	NO
+Nordre Steinvatnet	s	70.3797	23.1921	Alta, Finnmark fylke	NO
+Nordre Storbekken	a	61.3063	10.9440	Stor-Elvdal, Innlandet fylke	NO
+Nordre Stuphelltjernet	s	60.0795	9.9233	Modum, Buskerud	NO
+Nordre Størtjønna	s	61.9766	11.1928	Rendalen, Innlandet fylke	NO
+Nordre Størtjønnbekken	a	61.9821	11.1943	Rendalen, Innlandet fylke	NO
+Nordre Svartkolltjern	s	59.1127	11.5105	Halden, Østfold fylke	NO
+Nordre Svarttjern	s	59.3959	10.9895	Sarpsborg, Østfold fylke	NO
+Nordre Svarttjern	s	59.4623	11.4601	Rakkestad, Østfold fylke	NO
+Nordre Svarttjern	s	60.3206	10.8095	Gran, Innlandet fylke	NO
+Nordre Svinasteinstjørna	s	60.1349	5.7608	Bjørnafjorden, Vestland fylke	NO
+Nordre Synstkjelda	a	61.3346	12.4241	Trysil, Innlandet fylke	NO
+Nordre Systen	a	62.2727	8.2529	Lesja, Innlandet fylke	NO
+Nordre Sætersjøen	s	60.6747	11.6712	Våler, Innlandet fylke	NO
+Nordre Sølvtjennet	s	60.2767	11.9433	Kongsvinger, Innlandet fylke	NO
+Nordre Sønderstødam	s	59.7161	10.6033	Frogn, Akershus fylke	NO
+Nordre Sørgulelva	a	61.7020	5.1221	Bremanger, Vestland fylke	NO
+Nordre Tangtjønna	s	61.0774	12.6797	Trysil, Innlandet fylke	NO
+Nordre Teistetjørn	s	59.0154	7.3961	Valle, Agder fylke	NO
+Nordre Tjernimellem	s	59.0878	11.6958	Aremark, Østfold fylke	NO
+Nordre Tjernslitjern	s	59.9625	10.3535	Bærum, Akershus fylke	NO
+Nordre Tjuventjern	s	60.1598	9.9632	Ringerike, Buskerud	NO
+Nordre Tjærevann	s	59.1016	9.2956	Skien, Telemark fylke	NO
+Nordre Tjønna	s	58.0022	7.5104	Lindesnes, Agder fylke	NO
+Nordre Tjønna	s	61.9377	11.1289	Rendalen, Innlandet fylke	NO
+Nordre Tjønne	s	62.0082	10.0186	Folldal, Innlandet fylke	NO
+Nordre Tjørni	s	60.6907	5.3703	Alver, Vestland fylke	NO
+Nordre Tobakkstjern	s	60.4206	10.2897	Gran, Innlandet fylke	NO
+Nordre Tobøltjennet	s	59.9727	12.0467	Eidskog, Innlandet fylke	NO
+Nordre Todalsvatnet	s	60.6240	9.1216	Nesbyen, Buskerud	NO
+Nordre Topptjønn	s	66.4259	14.1920	Rana, Nordland fylke	NO
+Nordre Topravatnet	s	60.6945	5.4873	Alver, Vestland fylke	NO
+Nordre Torgrimsbutjern	s	59.3533	11.7664	Marker, Østfold fylke	NO
+Nordre Totjern	s	60.2543	10.1143	Ringerike, Buskerud	NO
+Nordre Totjern	s	60.4951	10.1426	Ringerike, Buskerud	NO
+Nordre Tovstjern	s	59.7745	9.6381	Flesberg, Buskerud	NO
+Nordre Trestikelvann	s	59.6135	10.3112	Holmestrand, Vestfold fylke	NO
+Nordre Tretjenn	s	60.5463	10.2363	Søndre Land, Innlandet fylke	NO
+Nordre Tretjenn	s	60.6515	10.4619	Søndre Land, Innlandet fylke	NO
+Nordre Tretjennet	s	60.3257	11.5064	Nord-Odal, Innlandet fylke	NO
+Nordre Tretjern	s	59.2575	11.6143	Aremark, Østfold fylke	NO
+Nordre Trevatn	s	60.6477	10.4160	Søndre Land, Innlandet fylke	NO
+Nordre Trollabotstjørna	s	60.3190	5.7445	Bjørnafjorden, Vestland fylke	NO
+Nordre Trollstjønna	s	61.1235	12.4561	Trysil, Innlandet fylke	NO
+Nordre Trolltjønnsbekken	a	61.1288	12.4705	Trysil, Innlandet fylke	NO
+Nordre Trollåstjern	s	59.8372	9.9782	Øvre Eiker, Buskerud	NO
+Nordre Trytetjern	s	58.9606	9.0507	Drangedal, Telemark fylke	NO
+Nordre Trytetjern	s	59.2247	9.5259	Skien, Telemark fylke	NO
+Nordre Trytjern	s	59.4293	11.6277	Marker, Østfold fylke	NO
+Nordre Tulletjørn	s	60.7011	8.3031	Ål, Buskerud	NO
+Nordre Tuptelitjønn	s	58.3584	7.6686	Vennesla, Agder fylke	NO
+Nordre Tveitstøyl-bekken	a	59.1362	7.4930	Valle, Agder fylke	NO
+Nordre Tveitvatnet	s	59.4589	9.1721	Midt-Telemark, Telemark fylke	NO
+Nordre Tverr-Ulvåa	a	61.1842	11.7276	Elverum, Innlandet fylke	NO
+Nordre Ulvsjøen	s	61.2742	11.9732	Trysil, Innlandet fylke	NO
+Nordre Ulvtjennet	s	60.3351	11.5178	Nord-Odal, Innlandet fylke	NO
+Nordre Urdvann	s	59.0979	9.2585	Drangedal, Telemark fylke	NO
+Nordre Urtjern	s	60.4100	10.1738	Ringerike, Buskerud	NO
+Nordre Vadvatnet	s	59.3160	5.4426	Tysvær, Rogaland fylke	NO
+Nordre Valdrestjørnet	s	61.1902	9.9051	Gausdal, Innlandet fylke	NO
+Nordre Valvatn	s	59.2832	8.2435	Fyresdal, Telemark fylke	NO
+Nordre Varåveta	a	61.2739	12.0895	Trysil, Innlandet fylke	NO
+Nordre Veneren	s	60.2325	12.4975	Kongsvinger, Innlandet fylke	NO
+Nordre Ventetjern	s	59.6272	10.2968	Holmestrand, Vestfold fylke	NO
+Nordre Vesterdalselva	a	65.5417	12.7306	Vevelstad, Nordland fylke	NO
+Nordre Villbekken	a	61.1703	11.8641	Trysil, Innlandet fylke	NO
+Nordre Vinda	a	62.9367	10.5808	Midtre Gauldal, Trøndelag fylke	NO
+Nordre Vinholtjern	s	59.7880	11.0052	Enebakk, Akershus fylke	NO
+Nordre Vistvatnet	s	65.5762	12.9750	Nordland fylke	NO
+Nordre Vollbekken	a	61.4075	9.5483	Gausdal, Innlandet fylke	NO
+Nordre Vorsettjønn	s	59.9762	9.0770	Rollag, Buskerud	NO
+Nordre bekken	a	61.3277	12.3494	Trysil, Innlandet fylke	NO
+Nordre bekken	a	61.6580	10.6081	Ringebu, Innlandet fylke	NO
+Nordre dam	s	59.2116	10.9693	Fredrikstad, Østfold fylke	NO
+Nordre elva	a	62.8832	7.6994	Gjemnes, Møre og Romsdal	NO
+Nordre stebekk	a	68.9359	18.5004	Bardu, Troms fylke	NO
+Nordre tjønna	s	61.7773	12.1321	Engerdal, Innlandet fylke	NO
+Nordre Åbbortjønna	s	62.2367	10.6603	Tynset, Innlandet fylke	NO
+Nordre Åmotsbekken	a	60.3797	9.8487	Ringerike, Buskerud	NO
+Nordre Årobekken	a	61.9903	11.5136	Rendalen, Innlandet fylke	NO
+Nordre Åstjønn	s	58.7304	8.2895	Åmli, Agder fylke	NO
+Nordre Økteren	s	60.3563	9.1025	Nore og Uvdal, Buskerud	NO
+Nordre Ørketjern	s	59.4510	11.5001	Rakkestad, Østfold fylke	NO
+Nordre Ørsjøbekken	a	61.8785	11.6264	Rendalen, Innlandet fylke	NO
+Nordre Øvåtjønn	s	60.1635	8.6851	Tinn, Telemark fylke	NO
+Nordre Øyersjøen	s	60.2408	12.4538	Kongsvinger, Innlandet fylke	NO
+Nordre Øyevannet	s	59.8136	9.6947	Flesberg, Buskerud	NO
+Nordre Øytjernet	s	60.5165	10.1098	Ringerike, Buskerud	NO
+Nordre Øyungen	s	60.1785	12.1729	Kongsvinger, Innlandet fylke	NO
+Nordre Øyvatn	s	60.9417	9.8377	Nordre Land, Innlandet fylke	NO
+Nordre Øyvatnet	s	59.0849	8.5825	Nissedal, Telemark fylke	NO
+Nordre-Brennotjednet	s	60.8420	9.5392	Sør-Aurdal, Innlandet fylke	NO
+Nordrebekken	a	61.8444	10.1497	Stor-Elvdal, Innlandet fylke	NO
+Nordredalsbekken	a	60.6914	8.8114	Gol, Buskerud	NO
+Nordredemma	s	61.2205	7.3055	Sogndal, Vestland fylke	NO
+Nordrelitjern	s	60.7003	9.1460	Gol, Buskerud	NO
+Nordrestølbekken	a	60.8719	8.6635	Hemsedal, Buskerud	NO
+Nordrestølstjørna	s	59.0692	6.5803	Sandnes, Rogaland fylke	NO
+Nordretjødn	s	58.6712	6.9450	Kvinesdal, Agder fylke	NO
+Nordretjønna	s	60.6020	5.5401	Osterøy, Vestland fylke	NO
+Nordretjørn	s	58.2412	8.1556	Kristiansand, Agder fylke	NO
+Nordretjørna	s	59.8591	5.3427	Fitjar, Vestland fylke	NO
+Nordretjørna	s	65.2785	12.6682	Brønnøy, Nordland fylke	NO
+Nordrevatnet	s	58.5352	5.8004	Hå, Rogaland fylke	NO
+Nordrevatni	s	60.6598	7.1234	Ulvik, Vestland fylke	NO
+Nordrevotni	s	60.9262	5.7069	Masfjorden, Vestland fylke	NO
+Nordreåi	a	61.6378	8.6806	Lom, Innlandet fylke	NO
+Nordråkselva	a	60.7388	10.2175	Søndre Land, Innlandet fylke	NO
+Nørdre Bjønnåsbekken	a	61.4768	12.6039	Trysil, Innlandet fylke	NO
+Nørdre Bjørnhovdåne	a	60.9934	8.9249	Vestre Slidre, Innlandet fylke	NO
+Nørdre Bogåa	a	62.8535	10.6703	Midtre Gauldal, Trøndelag fylke	NO
+Nørdre Bolunga	a	62.9361	10.9899	Holtålen, Trøndelag fylke	NO
+Nørdre Domvatnet	s	62.7656	7.7934	Molde, Møre og Romsdal	NO
+Nørdre Dyrtjønna	s	61.4862	9.4204	Nord-Fron, Innlandet fylke	NO
+Nørdre Elve	a	61.7441	8.9567	Lom, Innlandet fylke	NO
+Nørdre Fjelltjednet	s	61.0125	9.4602	Nord-Aurdal, Innlandet fylke	NO
+Nørdre Fjelltjønna	s	61.6723	9.8501	Nord-Fron, Innlandet fylke	NO
+Nørdre Flybekken	a	61.4075	8.8990	Øystre Slidre, Innlandet fylke	NO
+Nørdre Fløtatjedenet	s	60.8349	9.0952	Nord-Aurdal, Innlandet fylke	NO
+Nørdre Fossbrekkgrove	a	61.8170	8.5807	Lom, Innlandet fylke	NO
+Nørdre Førsvatn	s	59.5903	7.0872	Bykle, Agder fylke	NO
+Nørdre Geiteskardstjernet	s	61.1758	8.2925	Vang, Innlandet fylke	NO
+Nørdre Glupetjernet	s	61.1883	8.6234	Vang, Innlandet fylke	NO
+Nørdre Grønlibekken	a	61.9199	8.9145	Vågå, Innlandet fylke	NO
+Nørdre Gymmergrove	a	61.9196	8.8381	Lom, Innlandet fylke	NO
+Nørdre Hølmetjednet	s	61.1593	9.2667	Øystre Slidre, Innlandet fylke	NO
+Nørdre Isløyptjønna	s	62.3580	8.3154	Molde, Møre og Romsdal	NO
+Nørdre Juva	a	61.8779	8.2270	Skjåk, Innlandet fylke	NO
+Nørdre Juvvatn	s	59.4802	7.5241	Bykle, Agder fylke	NO
+Nørdre Kaldsvatn	s	59.6386	7.3560	Bykle, Agder fylke	NO
+Nørdre Kleppdalsbekken	a	61.8267	8.8338	Lom, Innlandet fylke	NO
+Nørdre Klomsrobekken	a	61.9429	8.9247	Vågå, Innlandet fylke	NO
+Nørdre Kvitingje	a	61.9067	8.0739	Skjåk, Innlandet fylke	NO
+Nørdre Langtjørna	s	61.7421	9.7122	Nord-Fron, Innlandet fylke	NO
+Nørdre Leppsjøen	s	60.9120	9.7801	Etnedal, Innlandet fylke	NO
+Nørdre Liabekken	a	61.7934	9.2874	Vågå, Innlandet fylke	NO
+Nørdre Lislesettjern	s	60.5130	9.0245	Nesbyen, Buskerud	NO
+Nørdre Lægervatnet	s	62.0164	7.4343	Skjåk, Innlandet fylke	NO
+Nørdre Løypåa	a	62.3652	8.3210	Molde, Møre og Romsdal	NO
+Nørdre Magnillsjøen	s	62.4882	10.5491	Tolga, Innlandet fylke	NO
+Nørdre Murulonin	a	61.5685	9.2506	Nord-Fron, Innlandet fylke	NO
+Nørdre Pyttingsbekken	a	61.2617	8.8395	Øystre Slidre, Innlandet fylke	NO
+Nørdre Rauddalsåi	a	61.9249	7.6930	Skjåk, Innlandet fylke	NO
+Nørdre Reinåe	a	62.1771	9.0620	Lesja, Innlandet fylke	NO
+Nørdre Remslibekken	a	63.1099	12.0668	Tydal, Trøndelag fylke	NO
+Nørdre Ringåne	a	61.1040	9.1505	Øystre Slidre, Innlandet fylke	NO
+Nørdre Rjupa	a	61.3411	8.8182	Øystre Slidre, Innlandet fylke	NO
+Nørdre Salhøtjønna	s	62.3661	8.9705	Sunndal, Møre og Romsdal	NO
+Nørdre Senda	a	61.3343	8.8584	Øystre Slidre, Innlandet fylke	NO
+Nørdre Skarpåstjønna	s	62.3839	12.0243	Røros, Trøndelag fylke	NO
+Nørdre Skiftesbekken	a	61.4713	9.1330	Vågå, Innlandet fylke	NO
+Nørdre Skålbekken	a	61.4908	9.0282	Nord-Fron, Innlandet fylke	NO
+Nørdre Slåbekken	a	61.2530	10.5121	Øyer, Innlandet fylke	NO
+Nørdre Småvatn	s	60.4527	8.9940	Nesbyen, Buskerud	NO
+Nørdre Stedjebekken	a	59.4845	7.1660	Bykle, Agder fylke	NO
+Nørdre Storteppingje	s	61.8849	8.6131	Lom, Innlandet fylke	NO
+Nørdre Syndin	s	61.0905	8.6975	Vang, Innlandet fylke	NO
+Nørdre Såtetjønn	s	59.5870	7.5343	Bykle, Agder fylke	NO
+Nørdre Teppingstjørni	s	61.7478	8.4537	Lom, Innlandet fylke	NO
+Nørdre Tjuvholdtjørna	s	62.6444	10.6542	Tynset, Innlandet fylke	NO
+Nørdre Torfinna	a	61.7993	8.8764	Lom, Innlandet fylke	NO
+Nørdre Tverrdrøya	a	62.9023	11.2299	Holtålen, Trøndelag fylke	NO
+Nørdre Tverråa	a	62.9632	11.2680	Holtålen, Trøndelag fylke	NO
+Nørdre Tvørråne	a	61.1985	8.4986	Vang, Innlandet fylke	NO
+Nørdre Urdevatnet	s	60.4019	9.9447	Ringerike, Buskerud	NO
+Nørdre Vikavatnet	s	63.2177	8.6518	Aure, Møre og Romsdal	NO
+Nørdre Vindin	s	61.1944	9.0225	Øystre Slidre, Innlandet fylke	NO
+Nørdre Ytjørna	s	62.6770	10.6973	Midtre Gauldal, Trøndelag fylke	NO
+Nørdre Årstultjønnin	s	61.4393	9.7835	Sør-Fron, Innlandet fylke	NO
+Nørdrebekken	a	61.6254	10.5350	Ringebu, Innlandet fylke	NO
+Nørdrebekken	a	61.7392	10.4720	Stor-Elvdal, Innlandet fylke	NO
+Nørdrebotnen	s	61.7878	6.6796	Gloppen, Vestland fylke	NO
+Nørdredalsvatnet	s	62.1395	5.4863	Vanylven, Møre og Romsdal	NO
+Nørdresjøen	s	61.7017	12.1774	Engerdal, Innlandet fylke	NO
+Nørdretjørna	s	64.5833	13.4546	Lierne, Trøndelag fylke	NO
+nordra Tjødnå	s	58.4979	6.2893	Lund, Rogaland fylke	NO
+nordra Vatnet	s	58.7398	5.8932	Gjesdal, Rogaland fylke	NO
+nordre Bakkanuttjørn	s	58.6230	5.9790	Bjerkreim, Rogaland fylke	NO
+nordre Dokketjørn	s	58.4315	6.3946	Sokndal, Rogaland fylke	NO
+Nordregård	o	57.0905	12.7434	Okome, Falkenbergs kommun	SE
+Nordrona	o	59.7500	18.6500	Norrtälje kommun	SE
+Nordrönningen	o	59.5492	11.7527	Töcksmark, Årjängs kommun	SE
+Nordre Agåssæter	o	60.8573	11.7746	Elverum, Innlandet fylke	NO
+Nordre Bjørnåssætran	o	62.2353	10.2280	Folldal, Innlandet fylke	NO
+Nordre Botnen	o	61.7333	5.0000	Bremanger, Vestland fylke	NO
+Nordre Brattås	o	59.1900	9.9792	Larvik, Vestfold fylke	NO
+Nordre Brårud	o	59.4170	10.4796	Horten, Vestfold fylke	NO
+Nordre Dal	o	59.8532	10.8389	Oslo	NO
+Nordre Eik	o	59.3075	10.4291	Vestfold fylke	NO
+Nordre Fjellsætra	o	60.5969	11.6884	Våler, Innlandet fylke	NO
+Nordre Føyn	o	59.2357	10.4441	Vestfold fylke	NO
+Nordre Goppollen	o	61.4461	10.5264	Ringebu, Innlandet fylke	NO
+Nordre Hallangen	o	59.7182	10.6254	Frogn, Akershus fylke	NO
+Nordre Hamlagrø	o	60.5500	6.1167	Voss, Vestland fylke	NO
+Nordre Heggdal	o	62.7000	6.9500	Molde, Møre og Romsdal	NO
+Nordre Hjartøy	o	67.6500	15.0667	Steigen, Nordland fylke	NO
+Nordre Ilag	o	59.9937	12.1718	Eidskog, Innlandet fylke	NO
+Nordre Koppangskjølen	o	61.7254	10.9594	Stor-Elvdal, Innlandet fylke	NO
+Nordre Landsjøåsen	o	61.1911	12.4810	Trysil, Innlandet fylke	NO
+Nordre Otterstig	o	59.0917	10.4107	Færder, Vestfold fylke	NO
+Nordre Silda	o	62.0178	5.2054	Kinn, Vestland fylke	NO
+Nordre Steinsland	o	68.6178	16.5822	Tjeldsund, Troms fylke	NO
+Nordre Vartdal	o	62.3247	6.1433	Ørsta, Møre og Romsdal	NO
+Nordre Ødegården	o	59.8043	10.8219	Nordre Follo, Akershus fylke	NO
+Nordre Østensjø	o	59.8880	10.8341	Oslo	NO
+Nordremark	o	60.8991	4.8377	Gulen, Vestland fylke	NO
+Nordrerønningen	o	59.0140	10.1022	Larvik, Vestfold fylke	NO
+Nordrom	o	61.5500	10.0833	Ringebu, Innlandet fylke	NO
+Nordrup	o	55.4089	11.8877	Ringsted Kommune, Själland	DK
+Nordrup	o	55.4833	11.4333	Slagelse Kommune, Själland	DK
+Nørdre Grunke	o	60.9590	8.6904	Vestre Slidre, Innlandet fylke	NO
+Nørdre Nøsen	o	61.0300	8.7576	Vestre Slidre, Innlandet fylke	NO
+Nørdre Smørlie	o	61.0137	9.3878	Nord-Aurdal, Innlandet fylke	NO
+Nørdre Stronde	o	61.8480	8.6024	Lom, Innlandet fylke	NO
+Nørdre Trollhovd	o	61.0265	8.8676	Vestre Slidre, Innlandet fylke	NO
+Nørdre Trollåsen	o	61.1966	9.2382	Øystre Slidre, Innlandet fylke	NO
+Nørdrevåg	o	62.3413	5.6418	Herøy, Møre og Romsdal	NO
+Øvre Nordre Nes	o	59.2513	10.4532	Vestfold fylke	NO
+Nordra Holmshulet	v	57.9655	19.3450	Fårö, Gotland kommun	SE
+Nordre Sotebågen	v	58.4164	11.2218	Askum, Sotenäs kommun	SE
+Nordre hål	v	57.0330	12.2999	Tvååker, Varbergs kommun	SE
+Nordre hål	v	57.7053	11.6231	Öckerö kommun	SE
+Nordre vik	v	57.5631	11.9261	Askim, Göteborgs kommun	SE
+Nordre älvs fjord	v	57.7704	11.7292	Öckerö kommun	SE
+Nordre älvs fjord	v	57.7832	11.7915	Björlanda, Göteborgs kommun	SE
