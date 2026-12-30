@@ -44,18 +44,22 @@ class S3 {
   async close() {}
 }
 
-async function las(st, vag, omraden) {
+// f får en öppnad fil och kan läsa ur den flera gånger. Saknas filen blir svaret null.
+async function med(st, vag, f) {
   for (let forsok = 0; ; forsok++) try {
     const r = await OmFileReader.create(await new S3(vag, st).oppna());
     try {
-      const dim = r.getDimensions(), ranges = omraden(dim);
-      return ranges && await r.read({ type: OmDataType.FloatArray, ranges });
+      return await f(ranges => r.read({ type: OmDataType.FloatArray, ranges }), r.getDimensions());
     } finally { r.dispose(); }
   } catch (e) {
     if (e instanceof Saknas) return null;
     if (!(e instanceof Bytt) || forsok === 1) throw e;
   }
 }
+const las = (st, vag, omraden) => med(st, vag, (las, dim) => {
+  const o = omraden(dim);
+  return o && las(o);
+});
 
 const ett = i => ({ start: i, end: i + 1 });
 
@@ -69,14 +73,18 @@ export async function hojd(st, lat, lon) { // Copernicus DEM 90 m
 export async function punkt(st, modell, lat, lon, elev) {
   const g = GRID[modell], nara = g.near(lat, lon).map(([i, la, lo]) => ({ d: Math.hypot(la - lat, lo - lon), i }));
   const forst = nara.reduce((a, b) => b.d < a.d ? b : a);
-  const h = async p => (await las(st, `${modell}/static/HSURF.om`, () => [ett(Math.floor(p.i / g.nx)), ett(p.i % g.nx)]))[0];
-  let val = forst;
-  val.h = await h(forst);
-  if (!(Math.abs(val.h - elev) <= 100)) {
-    await Promise.all(nara.filter(p => p !== forst).map(async p => { p.h = await h(p); }));
+  const val = await med(st, `${modell}/static/HSURF.om`, async las => {
+    forst.h = (await las([ett(Math.floor(forst.i / g.nx)), ett(forst.i % g.nx)]))[0];
+    if (Math.abs(forst.h - elev) <= 100) return forst;
+    // De nio punkterna ligger i tre rader om tre intill varandra, så varje rad läses på en gång
+    await Promise.all([0, 3, 6].map(async k => {
+      const rad = nara.slice(k, k + 3), x = rad[0].i % g.nx;
+      const h = await las([ett(Math.floor(rad[0].i / g.nx)), { start: x, end: x + 3 }]);
+      rad.forEach((p, i) => { p.h = h[i]; });
+    }));
     const b = nara.filter(p => p.h > -999).map(p => [Math.abs(p.h - elev) + p.d * 111 * 30, p]).sort((x, y) => x[0] - y[0])[0];
-    if (b && b[0] <= 1500) val = b[1];
-  }
+    return b && b[0] <= 1500 ? b[1] : forst;
+  });
   return { i: val.i, h: val.h <= -999 ? 0 : val.h, elev };
 }
 
