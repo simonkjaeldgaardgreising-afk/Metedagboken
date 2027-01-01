@@ -1378,3 +1378,12 @@ details.grule[open]>summary>span:first-child::after{content:" ▾"}
 .kalen b{min-width:86px;text-align:right}
 .kacast{display:inline-flex}
 @media(min-width:900px){.kagrid{grid-template-columns:1fr 1fr}.kamap{height:auto;min-height:62dvh}.kapanel{grid-column:1/-1;max-width:900px}}
+/* Target Fish och ny individ */
+.tgt{display:inline-block;align-self:flex-start;font-size:12px;font-weight:600;line-height:1.4;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--fly) 20%,transparent)}.icinfo .tgt{margin-left:6px}
+.tgt.ok{background:color-mix(in srgb,#40c057 25%,transparent)}
+.ivtg{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--fly) 14%,transparent)}.ivtg.ok{background:color-mix(in srgb,#40c057 18%,transparent)}
+.extform label.acheck{flex-direction:row;align-items:flex-start;gap:10px;white-space:normal;font-weight:400}.extform label.acheck input{width:22px;height:22px;flex:none;margin:2px 0 0}
+.xsec{border-top:1px solid var(--line);margin-top:6px;padding-top:4px}.xsec p{margin:0}
+.goalrow.gtarget{grid-template-columns:auto 1fr auto;gap:12px;width:100%;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.gtarget .iph{width:64px;height:46px}.gtarget .iph.none{font-size:10px;text-align:center}.gtarget .gsub{display:block}
+#ivTarget[aria-pressed=true]{background:color-mix(in srgb,var(--fly) 25%,transparent);border-color:var(--fly)}

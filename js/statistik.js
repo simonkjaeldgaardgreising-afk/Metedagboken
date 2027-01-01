@@ -891,7 +891,7 @@ async function drawIndiv(cv,i,o){
     t(fit(v,kw-36,`700 ${story?64:54}px ${FC}`),X+22,y+(story?78:66),`700 ${story?64:54}px ${FC}`);t(fit(l,kw-36,`500 26px ${FB}`),X+22,y+kh-28,`500 26px ${FB}`,'#ffd2a0')});
   y+=kh+(story?50:36);
   /* viktkurva */
-  const ws=L.filter(z=>z.c.weight!=null);
+  const ws=L.filter(z=>z.d&&z.c.weight!=null);
   if(ws.length>=2&&Hh-y>(story?420:300)){const gh=story?200:150,gx=64,gw=W-128,t0=new Date(ws[0].d).getTime(),t1=new Date(ws[ws.length-1].d).getTime()||t0+1;
     const v0=Math.min(...ws.map(z=>z.c.weight)),v1=Math.max(...ws.map(z=>z.c.weight)),pad=(v1-v0)*.15||1;
     const px=z=>gx+30+(t1>t0?(new Date(z.d).getTime()-t0)/(t1-t0):.5)*(gw-60),py=z=>y+gh-20-((z.c.weight-(v0-pad))/((v1+pad)-(v0-pad)))*(gh-40);
@@ -903,7 +903,7 @@ async function drawIndiv(cv,i,o){
   /* fångsterna */
   const rows=[...L].reverse(),rh=story?62:54,room=Math.max(0,Math.floor((Hh-y-100)/rh));
   if(room){t('Fångster',64,y,`500 28px ${FB}`,'#ffb27a');y+=story?54:46;
-    for(const z of rows.slice(0,room)){t(shortDate(z.d)+(z.ext?' · annan fiskare':''),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
+    for(const z of rows.slice(0,room)){t((z.d?shortDate(z.d):'Okänt datum')+(z.ext?' · annan fiskare':''),64,y,`600 ${story?36:32}px ${FB}`,'#e9eef0');t(z.c.weight!=null?fmt(z.c.weight,3)+' kg':'ej vägd',W-64,y,`700 ${story?44:38}px ${FC}`,'#f3f7f6','right');y+=rh}
     if(rows.length>room)t(`+ ${rows.length-room} till`,64,y-8,`500 26px ${FB}`,'#ffd2a0')}
   t('Gjord med Metedagboken',W/2,Hh-56,`600 30px ${FB}`,'rgba(255,255,255,.85)','center');
 }
@@ -914,7 +914,7 @@ function openIndivCard(id){
   const draw=async()=>{
     $('#yrBody').innerHTML=`<h2 id="yrTitle" tabindex="-1" autofocus>Dela ${esc(i.name)}</h2>
       <div class="row yrctl"><div class="pseg"><button type="button" role="radio" aria-checked="${st.format==='story'}" data-yf="story">Story 9:16</button><button type="button" role="radio" aria-checked="${st.format==='feed'}" data-yf="feed">Inlägg 4:5</button></div>
-        ${n?`<select id="icPh" aria-label="Bild">${phs.map((p,k)=>`<option value="${k}"${st.ph===k?' selected':''}>Bild ${k+1}: ${esc(p.d)}${p.side?' · '+SIDE_LBL[p.side]:''}</option>`).join('')}<option value="-1"${st.ph<0?' selected':''}>Ingen bild</option></select>`:''}</div>
+        ${n?`<select id="icPh" aria-label="Bild">${phs.map((p,k)=>`<option value="${k}"${st.ph===k?' selected':''}>Bild ${k+1}: ${esc(p.d||'okänt datum')}${p.side?' · '+SIDE_LBL[p.side]:''}</option>`).join('')}<option value="-1"${st.ph<0?' selected':''}>Ingen bild</option></select>`:''}</div>
       <div class="row yropt"><label><input type="checkbox" id="icHide"${st.hideWater?' checked':''}> Dölj vattennamn</label></div>
       <div class="yrprev"><canvas id="yrCanvas"></canvas></div>
       <p class="sub">${n?'':'Individen har inga bilder än. '}Bilden skapas på telefonen och delas bara om du själv väljer det.</p>

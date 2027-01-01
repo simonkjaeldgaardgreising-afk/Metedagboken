@@ -97,6 +97,8 @@ function serve() {
   });
 }
 
+/* I januari öppnas annars rutan för årets mål mitt i testet (den har ett eget test med ställd klocka) */
+const noGoalAsk = ctx => ctx.addInitScript(() => { if (!localStorage.getItem('fd_goalask')) localStorage.setItem('fd_goalask', String(new Date().getFullYear())); });
 async function newApp(browser, base, drive, opts = {}) {
   const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1200, height: 850 }, colorScheme: 'dark', ...(opts.ctx || {}) });
   await setup(ctx, drive || createDrive(), { welcome: opts.welcome });
@@ -104,6 +106,7 @@ async function newApp(browser, base, drive, opts = {}) {
   ctx.on('console', m => { if (/Content Security Policy/.test(m.text())) { page.errors.push('CSP: ' + m.text().slice(0, 300)); console.log('  CSP', m.text().slice(0, 300)); } }); if (process.env.DBG) page.on('console', m => console.log('KONSOL', m.text()));
   page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
   if (opts.google !== false) await page.addInitScript(() => localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'));
+  await noGoalAsk(ctx);
   await page.goto(base + '/index.html'); await page.waitForTimeout(400);
   if (opts.welcome !== true && await page.$('#welcome[open]')) await page.click('#wClose');
   if (opts.import !== false) { await tab(page, 'sync'); await page.setInputFiles('#importFile', FIX); await page.waitForTimeout(900); }
@@ -702,7 +705,7 @@ const scenarios = {
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
   async 'Namn med HTML-tecken visas som text på kartorna'(b, base) {
-    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 } }); await setup(ctx, createDrive());
+    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 } }); await setup(ctx, createDrive()); await noGoalAsk(ctx);
     await ctx.route(/vendor\/leaflet\/leaflet\.(js|css)/, r => r.continue());   // riktiga Leaflet, inte låtsasversionen
     const page = await ctx.newPage(); page.errors = []; page.on('pageerror', e => page.errors.push(e.message));
     await page.goto(base + '/index.html'); await W(400);
@@ -1359,6 +1362,71 @@ const scenarios = {
     check('riktmärket och bilden synkas', !!mk && mk.name === 'Vänstra eken' && [...drive.files.values()].some(f => f.name.includes(mk.photos[0])), mk);
     check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
   },
+  async 'Ny individ från fliken och Target Fish'(b, base) {
+    const { ctx, page } = await newApp(b, base, null, { import: false });
+    await page.evaluate(async () => { const t = '2025-01-01T00:00:00.000Z', y = new Date().getFullYear();
+      const cv = document.createElement('canvas'); cv.width = 600; cv.height = 400; const g = cv.getContext('2d'); g.fillStyle = '#3d5a4a'; g.fillRect(0, 0, 600, 400); g.fillStyle = '#b08a3c'; g.beginPath(); g.ellipse(300, 210, 210, 80, 0, 0, 7); g.fill();
+      window.fiskB64 = cv.toDataURL('image/png').split(',')[1];
+      await put('passes', { id: 'p1', date: (y - 1) + '-06-01', water: 'Tjärnen', photos: [], catches: [{ id: 'c1', species: 'Karp', weight: 9, count: 1, indiv: 'ivO' }], updatedAt: t });
+      await put('passes', { id: 'ivO', kind: 'indiv', name: 'Gamling', species: 'Karp', water: 'Tjärnen', createdAt: t, updatedAt: t });
+      all = await getAll('passes'); refresh(); render(); });
+    const PIC = Buffer.from(await page.evaluate(() => fiskB64), 'base64');
+    const shot = async n => { if (!process.env.SHOT) return; for (const [k, w, h] of [['mobil', 390, 844], ['dator', 1200, 850]]) { await page.setViewportSize({ width: w, height: h }); await W(300); await page.screenshot({ path: `${process.env.SHOT}/tf-${n}-${k}.png` }); } };
+    const outside = () => page.evaluate(() => JSON.stringify([passes.length, passes.flatMap(p => p.catches).length, Object.entries(PB).map(([k, v]) => [k, v.w && v.w.c.weight])]));
+    const before = await outside();
+    await tab(page, 'indiv'); await W(300);
+    await page.click('#iNew'); await W(300);
+    check('rutan Ny individ', (await page.textContent('#extTitle')) === 'Ny individ');
+    await page.click('#xSave'); await W(150); check('art krävs', !!(await page.$('#extDlg[open]')));
+    await page.fill('#nSp', 'Karp'); await page.click('#xSave'); await W(150);
+    check('vatten krävs', !!(await page.$('#extDlg[open]')) && await page.evaluate(() => indivs.length) === 1);
+    await page.fill('#nName', 'Stora <b>Berta'); await page.fill('#nWa', 'tjärnen'); await page.fill('#nNotes', 'Hack i stjärtfenan'); await page.check('#nTarget');
+    await shot('ny-individ');
+    await page.fill('#xAngler', 'Kalle'); await page.fill('#xWeight', '18,2');
+    await page.setInputFiles('#xPh', { name: 'f.png', mimeType: 'image/png', buffer: PIC }); await page.waitForSelector('#xPhs [data-xs]');
+    await page.fill('#xDate', ''); await page.click('#xSave'); await W(500);
+    const b1 = await page.evaluate(() => { const i = indivs.find(x => x.name.includes('Berta')); return { id: i.id, sp: i.species, w: i.water, t: i.target, o: i.others, kind: i.kind }; });
+    check('sparad med vattnets stavning, mål och fångst utan datum', b1.w === 'Tjärnen' && b1.sp === 'Karp' && b1.t.had.length === 0 && b1.o.length === 1 && !b1.o[0].date && b1.o[0].weight === 18.2 && b1.o[0].indiv === b1.id, b1);
+    const body = () => page.textContent('#ivBody');
+    check('individen öppnas', !!(await page.$('#indView[open]')) && (await body()).includes('Okänt datum') && (await body()).includes('Du har inte fångat den än') && !/NaN|Invalid|undefined/.test(await body()), await body());
+    await shot('individ');
+    await page.click('#ivCard'); await W(700); check('delakortet klarar okänt datum', (await page.textContent('#yrBody')).includes('okänt datum')); await page.keyboard.press('Escape'); await W(300);
+    if (!(await page.$('#indView[open]'))) { await page.evaluate(id => openIndView(id), b1.id); await W(300); }
+    // Datum i efterhand: bara den daterade räknas i kurvan
+    await page.evaluate(async id => { await saveExt(id, { id: 'x2', indiv: id, species: 'Karp', date: '2024-07-01', weight: 17, photos: [] }); document.querySelector('#indView').close(); openIndView(id); }, b1.id); await W(300);
+    check('fångst utan datum är inte med i kurvan', !(await page.$('#ivBody .gsvg')) && (await body()).includes('Första med datum') && !/NaN|Invalid/.test(await body()));
+    // Art och vatten kan ändras när inget eget pass är kopplat
+    await page.click('#ivEdit'); await page.fill('#ivSp', 'Spegelkarp'); await page.click('#ivSave'); await W(300);
+    check('arten ändrad även på fångsterna', await page.evaluate(id => { const i = indivs.find(x => x.id === id); return i.species === baseName('Spegelkarp') && i.others.every(c => c.species === i.species); }, b1.id));
+    await page.click('#ivEdit'); await page.fill('#ivSp', 'Karp'); await page.click('#ivSave'); await W(300);
+    await page.click('#ivClose'); await W(200);
+    await page.click('[data-iv="ivO"]'); await W(200); await page.click('#ivEdit'); check('inte när egna pass är kopplade', !(await page.$('#ivSp')));
+    // En fisk man redan fångat blir mål: då krävs en ny fångst
+    await page.click('#ivTarget'); await W(300); check('fånga igen', (await body()).includes('fånga den igen')); await page.click('#ivClose'); await W(200);
+    await shot('fliken');
+    await page.selectOption('#ishow', 'not'); await W(200); check('filter Inte fångade av mig', (await page.$$('#indivList [data-iv]')).length === 1 && (await page.textContent('#indivList')).includes('Berta'));
+    await page.selectOption('#ishow', 'own'); await W(200); check('filter Fångade av mig', (await page.$$('#indivList [data-iv]')).length === 1 && (await page.textContent('#indivList')).includes('Gamling'));
+    await page.selectOption('#ishow', 'target'); await W(200); check('filter Target Fish', (await page.$$('#indivList [data-iv]')).length === 2);
+    check('statistik och rekord oförändrade', (await outside()) === before);
+    // Idag: syns bland målen, även utan andra mål
+    await tab(page, 'idag'); await W(400);
+    const row = () => page.textContent(`[data-goaliv="${b1.id}"]`);
+    check('bland målen på Idag', (await row()).includes('Berta') && (await row()).includes('Kvar') && (await page.$$('.gtarget')).length === 2, await page.textContent('#idag'));
+    await page.$eval('.goalcard', e => e.scrollIntoView({ block: 'center' })); await shot('idag');
+    // Sällskapets fångst räknas inte, den egna gör det
+    const fang = angler => page.evaluate(async ([id, angler]) => { await put('passes', { id: 'p2', date: todayStr(), water: 'Tjärnen', photos: [], catches: [{ id: 'c2', species: 'Karp', weight: 18.5, count: 1, indiv: id, ...(angler ? { angler } : {}) }], updatedAt: new Date().toISOString() }); all = await getAll('passes'); refresh(); renderIdag(); }, [b1.id, angler]);
+    await fang('Kalle'); check('sällskapets fångst når inte målet', (await row()).includes('Kvar'));
+    await fang(''); check('egen fångst når målet', (await row()).includes('✓') && (await row()).includes('18,5 kg'), await row());
+    check('gammal fångst räcker inte för fånga igen', (await page.textContent('[data-goaliv="ivO"]')).includes('Kvar'));
+    await page.click(`[data-goaliv="${b1.id}"]`); await W(300); check('öppnar individen', (await body()).includes('Target Fish fångad'));
+    await page.click('#ivTarget'); await W(300); await page.click('#ivClose'); await W(200); check('bort från målen', (await page.$$('.gtarget')).length === 1);
+    // Utan fångst och utan namn
+    await page.evaluate(() => openGoals(new Date().getFullYear())); await W(200); check('målrutan nämner Target Fish', (await page.textContent('#mqBody')).includes('Gamling')); await page.click('#glCancel');
+    await tab(page, 'indiv'); await page.selectOption('#ishow', ''); await page.click('#iNew'); await W(200); await page.fill('#nSp', 'Gädda'); await page.fill('#nWa', 'Nya sjön'); await page.click('#xSave'); await W(400);
+    check('utan fångst', await page.evaluate(() => { const i = indivs.find(x => x.water === 'Nya sjön'); return i.name === 'Gädda 1' && !i.others && !i.target; }) && !/NaN|Invalid|undefined/.test(await body())); await page.click('#ivClose'); await W(200);
+    check('kortet säger Inga fångster än', (await page.textContent('#indivList')).includes('Inga fångster än'));
+    check('inga sidfel', !page.errors.length, page.errors); await ctx.close();
+  },
   async 'Automatiska namn på individer'(b, base) {
     const { ctx, page } = await newApp(b, base, null, { import: false });
     // Namnlösa individer (äldre data) får namn vid start, ett egnamn som ser ut som "Gräskarp 4" krockar inte
@@ -1905,7 +1973,7 @@ const scenarios = {
     check('ingen kurva med en fångst', !(await page.$('#ivBody .gsvg')));
     await page.click('#ivExt'); await W(200);
     await page.click('#xSave'); await W(200);
-    check('datum krävs', !!(await page.$('#extDlg[open]')));
+    check('tomt formulär stoppas', !!(await page.$('#extDlg[open]')));
     await page.fill('#xDate', '2025-08-10'); await page.fill('#xWeight', 'abc'); await page.click('#xSave'); await W(200);
     check('ogiltig vikt stoppas', !!(await page.$('#extDlg[open]')));
     await page.fill('#xAngler', 'Kalle'); await page.fill('#xTime', '06:15'); await page.fill('#xWeight', '16,25'); await page.fill('#xLength', '108,5'); await page.fill('#xSpot', 'Vassen'); await page.fill('#xBait', 'Majs'); await page.fill('#xNotes', 'Via Messenger');
@@ -4295,7 +4363,7 @@ async function cloudScenario(b, base, prov) {
   const { createCloud, setupDropbox, setupOneDrive } = require('./mock');
   const cloud = createCloud(), name = prov === 'dropbox' ? 'Dropbox' : 'OneDrive';
   const open = async (doImport) => {
-    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' });
+    const ctx = await b.newContext({ viewport: { width: 1200, height: 850 }, colorScheme: 'dark' }); await noGoalAsk(ctx);
     await setup(ctx, createDrive()); await (prov === 'dropbox' ? setupDropbox : setupOneDrive)(ctx, cloud);
     const page = await ctx.newPage(); page.errors = []; if (process.env.DBG) page.on('console', m => console.log('KONSOL', m.text())); page.on('pageerror', e => page.errors.push(e.message + (process.env.DBG ? ' @ ' + (e.stack || '').split('\n').slice(0, 3).join(' | ') : '')));
     await page.addInitScript(() => { localStorage.setItem('fd_cid', 'test.apps.googleusercontent.com'); localStorage.setItem('fd_dbxkey', 'test-dbx-key'); localStorage.setItem('fd_odid', 'test-od-id'); });
